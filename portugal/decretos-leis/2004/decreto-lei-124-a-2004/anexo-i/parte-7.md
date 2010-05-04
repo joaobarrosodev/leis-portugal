@@ -473,3 +473,5 @@ CAPÍTULO 7.7
 Transporte de volumes de mão e de bagagem
 
 Em conformidade com o artigo 18, letra e), das Regras uniformes referentes ao contrato de transporte internacional ferroviário de passageiros e de bagagens (CIV), as matérias e objectos do RID são excluídos do transporte como bagagens, a menos que as tarifas admitam excepções.
+
+> Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 41-A/2010 - Diário da República n.º 83/2010, 1º Suplemento, Série I de 2010-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-a-2010-300828), em vigor a partir de 2010-05-04.

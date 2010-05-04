@@ -6771,3 +6771,5 @@ Um protótipo representativo da cisterna deve ser submetido aos ensaios especifi
 - a gama das temperaturas de cálculo deve ser sempre indicada.
 
 6.9.6.2 Além disso, são também aplicáveis as disposições especiais do 6.8.4 e) (TM) sempre que sejam indicadas relativamente a uma determinada rubrica na coluna (13) do quadro A do Capítulo 3.2.
+
+> Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 41-A/2010 - Diário da República n.º 83/2010, 1º Suplemento, Série I de 2010-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-a-2010-300828), em vigor a partir de 2010-05-04.

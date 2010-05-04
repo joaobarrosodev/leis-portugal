@@ -1339,3 +1339,5 @@ Os planos de emergência têm por objectivo garantir que, em caso de acidentes o
 As disposições deste capítulo são consideradas satisfeitas se a Ficha UIC 201-R for aplicada (ver nota 1).
 
 (nota 1) Esta regulamentação entra em vigor a 1 de Janeiro de 2004.
+
+> Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 41-A/2010 - Diário da República n.º 83/2010, 1º Suplemento, Série I de 2010-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-a-2010-300828), em vigor a partir de 2010-05-04.

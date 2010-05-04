@@ -1463,3 +1463,5 @@ e) o contentor-cisterna, incluindo caixas móveis cisternas, está em conformida
 4.4.2.2 A temperatura da matéria transportada não deve ultrapassar, no momento do enchimento, a temperatura máxima de serviço indicada na placa da cisterna, mencionada em 6.9.6.
 
 4.4.2.3 Se forem aplicáveis ao transporte em cisternas metálicas, as disposições especiais (TU) do 4.3.5 são também aplicáveis, como indicado na coluna (13) do quadro A do capítulo 3.2.
+
+> Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 41-A/2010 - Diário da República n.º 83/2010, 1º Suplemento, Série I de 2010-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-a-2010-300828), em vigor a partir de 2010-05-04.

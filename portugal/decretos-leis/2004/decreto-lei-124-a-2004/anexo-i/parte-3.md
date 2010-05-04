@@ -1089,3 +1089,5 @@ c) Cada volume leve de maneira clara e durável a marca indicada no 3.4.4 c).
 (ver quadro no documento original)
 
 3.4.7 As sobrembalagens que contêm volumes conformes com as subsecções 3.4.3, 3.4.4 ou 3.4.5 ostentarão uma etiquetagem segundo as prescrições do 3.4.4 c) por cada mercadoria perigosa contida no seu interior, a menos que as etiquetas correspondentes a todas as mercadorias perigosas contidas na sobrembalagem sejam visíveis.
+
+> Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 41-A/2010 - Diário da República n.º 83/2010, 1º Suplemento, Série I de 2010-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-a-2010-300828), em vigor a partir de 2010-05-04.
