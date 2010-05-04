@@ -6,4 +6,6 @@
 
 a) Preencher, no momento da aquisição, o nome do titular e o número da respectiva licença de pesca, no livro de guias;
 
-b) Manter, durante o prazo mínimo de 12 meses, as cópias das guias emitidas.
+b) Manter, durante o prazo mínimo de três anos civis, as cópias das guias emitidas.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 247/2010 - Diário da República n.º 85/2010, Série I de 2010-05-03](https://diariodarepublica.pt/dr/detalhe/portaria/247-2010-614302), em vigor a partir de 2010-05-04.
