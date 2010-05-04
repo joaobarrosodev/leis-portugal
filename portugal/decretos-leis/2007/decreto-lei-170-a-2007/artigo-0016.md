@@ -11,3 +11,5 @@
 5 - Os agentes de autoridade que procedam à imobilização e o Estado não respondem pelos danos surgidos no veículo ou na carga transportada, enquanto aquele se encontrar imobilizado, salvo se os mesmos forem causados por quaisquer acções imputáveis aos agentes e não necessárias à operação de imobilização.
 
 6 - À apreensão, ao bloqueamento e à remoção de veículos aplica-se o regime estabelecido no Código da Estrada e legislação complementar.
+
+> Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 41-A/2010 - Diário da República n.º 83/2010, 1º Suplemento, Série I de 2010-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-a-2010-300828), em vigor a partir de 2010-05-04.

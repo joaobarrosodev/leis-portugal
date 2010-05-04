@@ -1,3 +1,7 @@
+Decreto-Lei n.º 170-A/2007
+
+de 4 de Maio
+
 A reestruturação integral dos anexos técnicos do Acordo Europeu Relativo ao Transporte Internacional de Mercadorias Perigosas por Estrada (ADR), ocorrida no ano de 2001, e as revisões complementares ocorridas nos anos de 2003 e 2005 tiveram globalmente em vista facilitar a utilização das regras do transporte rodoviário de mercadorias perigosas pelos agentes económicos e promover o seu alinhamento com as regras aplicáveis aos outros modos de transporte.
 
 Os 40 países que são Partes Contratantes do Acordo devem, subsequentemente, proceder à adequação da sua regulamentação nacional ao ADR reestruturado, objectivo esse que, para os Estados membros da União Europeia, constitui um imperativo fixado pela Directiva n.º 94/55/CE, do Conselho, de 21 de Novembro.
@@ -15,3 +19,5 @@ Foi igualmente ouvida a Comissão Nacional do Transporte de Mercadorias Perigosa
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 41-A/2010 - Diário da República n.º 83/2010, 1º Suplemento, Série I de 2010-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-a-2010-300828), em vigor a partir de 2010-05-04.

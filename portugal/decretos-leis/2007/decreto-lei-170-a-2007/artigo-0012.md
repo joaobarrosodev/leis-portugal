@@ -13,3 +13,5 @@ a) Na categoria de risco I, o incumprimento das obrigações previstas nas alín
 b) Na categoria de risco II, o incumprimento das obrigações previstas nas alíneas e), h) e i) do n.º 1, nas alíneas c) e d) do n.º 2, no n.º 3, nas alíneas e) e i) do n.º 4 e nas alíneas a) e b) do n.º 5 do artigo 13.º, as quais devem conduzir à adopção das medidas correctivas apropriadas, tais como, se possível e adequado, a exigência de rectificação no local do controlo ou, o mais tardar, aquando da conclusão da operação de transporte em curso;
 
 c) Na categoria de risco III, o incumprimento das obrigações previstas na alínea l) do n.º 1 e nas alíneas f) e h) do n.º 4 do artigo 13.º, e ainda a não exibição, no acto da fiscalização, dos documentos a que se referem as alíneas b) e h) do n.º 1 e as alíneas b) e g) do n.º 4 do artigo 13.º, as quais podem conduzir a medidas correctivas a ser adoptadas posteriormente nas instalações da empresa.
+
+> Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 41-A/2010 - Diário da República n.º 83/2010, 1º Suplemento, Série I de 2010-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-a-2010-300828), em vigor a partir de 2010-05-04.

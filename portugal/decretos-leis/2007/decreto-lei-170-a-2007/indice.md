@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 41-A/2010 - Diário da República n.º 83/2010, 1º Suplemento, Série I de 2010-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-a-2010-300828), em vigor a partir de 2010-05-04.
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Âmbito de aplicação](artigo-0002.md)
@@ -24,11 +26,15 @@
 
 ### Capítulo II — Meios para a realização do transporte
 
+> Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 41-A/2010 - Diário da República n.º 83/2010, 1º Suplemento, Série I de 2010-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-a-2010-300828), em vigor a partir de 2010-05-04.
+
 [Artigo 10.º — Formação profissional](artigo-0010.md)
 
 [Artigo 11.º — Material de transporte](artigo-0011.md)
 
 ### Capítulo III — Fiscalização e regime sancionatório
+
+> Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 41-A/2010 - Diário da República n.º 83/2010, 1º Suplemento, Série I de 2010-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-a-2010-300828), em vigor a partir de 2010-05-04.
 
 [Artigo 12.º — Fiscalização](artigo-0012.md)
 
@@ -46,6 +52,8 @@
 
 ### Capítulo IV — Disposições finais e transitórias
 
+> Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 41-A/2010 - Diário da República n.º 83/2010, 1º Suplemento, Série I de 2010-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-a-2010-300828), em vigor a partir de 2010-05-04.
+
 [Artigo 19.º — Comité para o Transporte de Mercadorias Perigosas](artigo-0019.md)
 
 [Artigo 20.º — Taxas](artigo-0020.md)
@@ -53,44 +61,6 @@
 [Artigo 21.º — Norma revogatória](artigo-0021.md)
 
 [Assinatura](assinatura.md)
-
-## Quadro das matérias
-
-[Parte 1 — Disposições gerais](quadro-das-materias/parte-1.md)
-
-[Parte 2 — Classificação](quadro-das-materias/parte-2.md)
-
-[Parte 3 — Lista das mercadorias perigosas, disposições especiais e isenções relativas ao transporte de mercadorias perigosas embaladas em quantidades limitadas](quadro-das-materias/parte-3.md)
-
-[Parte 4 — Disposições relativas à utilização das embalagens e das cisternas](quadro-das-materias/parte-4.md)
-
-[Parte 5 — Procedimentos de expedição](quadro-das-materias/parte-5.md)
-
-[Parte 6 — Prescrições relativas à construção das embalagens, dos grandes recipientes para granel (GRG), das grandes embalagens e das cisternas e aos ensaios a que devem ser submetidos](quadro-das-materias/parte-6.md)
-
-[Parte 7 — Disposições relativas às condições de transporte, carga, descarga e manuseamento](quadro-das-materias/parte-7.md)
-
-[Parte 8 — Prescrições relativas à tripulação, ao equipamento, à operação e à documentação dos veículos](quadro-das-materias/parte-8.md)
-
-[Parte 9 — Prescrições relativas à construção e aprovação dos veículos](quadro-das-materias/parte-9.md)
-
-[Parte 1 — Disposições gerais](quadro-das-materias/parte-1-2.md)
-
-[Parte 2 — Classificação](quadro-das-materias/parte-2-2.md)
-
-[Parte 3 — Lista das mercadorias perigosas, disposições especiais e isenções relativas ao transporte de mercadorias perigosas embaladas em quantidades limitadas](quadro-das-materias/parte-3-2.md)
-
-[Parte 4 — Disposições relativas à utilização das embalagens e das cisternas](quadro-das-materias/parte-4-2.md)
-
-[Parte 5 — Procedimentos de expedição](quadro-das-materias/parte-5-2.md)
-
-[Parte 6 — Prescrições relativas à construção das embalagens, dos grandes recipientes para granel (GRG), das grandes embalagens e das cisternas e aos ensaios a que devem ser submetidos](quadro-das-materias/parte-6-2.md)
-
-[Parte 7 — Disposições relativas às condições de transporte, carga, descarga e manuseamento](quadro-das-materias/parte-7-2.md)
-
-[Parte 8 — Prescrições relativas à tripulação, ao equipamento, à operação e à documentação dos veículos](quadro-das-materias/parte-8-2.md)
-
-[Parte 9 — Prescrições relativas à construção e aprovação dos veículos](quadro-das-materias/parte-9-2.md)
 
 [Anexo I](anexo-i/anexo.md)
 

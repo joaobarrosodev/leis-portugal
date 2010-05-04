@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2008-04-08 | leis-portugal (ato por identificar) |
+| 2010-05-04 | Decreto-Lei n.º 41-A/2010 |
