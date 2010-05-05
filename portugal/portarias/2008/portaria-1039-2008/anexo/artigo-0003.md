@@ -34,7 +34,7 @@ o) Fomentar a animação turística regional, através da realização e apoio a
 
 p) Desenvolver planos conjuntos de animação e promoção turística em parceria com entidades locais, regionais e nacionais, com vista ao aumento da atractividade do destino;
 
-q) Criar e dinamizar postos de turismo na óptica da disponibilização de informação, vendas e apoio ao turista;
+q) Criar e dinamizar postos, lojas ou centros de informação turística na óptica da disponibilização de informação, vendas e apoio ao turista
 
 r) Implementar as medidas de gestão de oportunidades e ameaças, face a factores exógenos com implicações directas e indirectas na procura turística, em colaboração com outras entidades;
 
@@ -53,3 +53,5 @@ z) Exercer as demais competências que lhe forem atribuídas por lei.
 3 - Compete à Turismo do Porto e Norte de Portugal, em matéria de instalação, exploração e funcionamento da oferta turística, participar, por solicitação dos municípios interessados, na elaboração dos regulamentos municipais que se relacionem com a actividade turística, nomeadamente com o alojamento local.
 
 4 - A prossecução das atribuições da Turismo do Porto e Norte de Portugal será feita através de planos de actividades e orçamentos anuais ou plurianuais.
+
+> Alterado pelo/a [Aviso n.º 8966/2010](https://diariodarepublica.pt/dr/detalhe/aviso/8966-2010-2119578), publicado em 2010-05-05.

@@ -30,7 +30,7 @@ n) Suspender ou encerrar antecipadamente as reuniões, quando circunstâncias ex
 
 o) Decidir sobre todos os assuntos de administração e gestão correntes da Turismo do Porto e Norte de Portugal em conformidade com os planos, orçamentos e revisões orçamentais aprovados;
 
-p) Superintender o pessoal e serviços da Turismo do Porto e Norte de Portugal;
+p) Decidir todos os assuntos relacionados com a gestão e a direcção dos recursos humanos afectos aos serviços da Entidade Regional;
 
 q) Instaurar pleitos e defender-se neles, podendo confessar, desistir ou transigir se não houver ofensa de direitos de terceiros;
 
@@ -41,3 +41,5 @@ s) Participar, na qualidade de observador e sem direito a voto, nas reuniões do
 t) Promover a execução, por administração directa ou empreitada, das obras, assim como proceder à aquisição de bens e serviços, nos termos da lei;
 
 u) Proceder à marcação e justificação das faltas dos membros da direcção.
+
+> Alterado pelo/a [Aviso n.º 8966/2010](https://diariodarepublica.pt/dr/detalhe/aviso/8966-2010-2119578), publicado em 2010-05-05.

@@ -10,7 +10,7 @@ c) Os rendimentos de bens próprios;
 
 d) Os lucros de explorações comerciais e industriais;
 
-e) O produto resultante da prestação de serviços;
+e) O produto resultante da prestação de serviços e da comercialização dos bens;
 
 f) Os donativos;
 
@@ -39,3 +39,5 @@ b) Outros membros:
 i) Quota fixa, determinada pela assembleia geral, sob proposta da direcção.
 
 3 - Os valores atrás mencionados serão aprovados anualmente, com eficácia no exercício económico seguinte, na primeira reunião ordinária da assembleia geral.
+
+> Alterado pelo/a [Aviso n.º 8966/2010](https://diariodarepublica.pt/dr/detalhe/aviso/8966-2010-2119578), publicado em 2010-05-05.

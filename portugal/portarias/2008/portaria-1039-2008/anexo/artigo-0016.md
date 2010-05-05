@@ -56,13 +56,13 @@ j) Organizar e manter actualizado o inventário da produção de artesanato, bem
 
 l) Divulgar o património natural da região;
 
-m) Criar e manter serviços e postos de turismo para atendimento público.
+m) Criar e manter serviços e postos de turismo para atendimento ao público.
 
 4 - Compete à direcção no âmbito financeiro:
 
 a) Cobrar e arrecadar as receitas e autorizar as despesas de acordo com os orçamentos aprovados;
 
-b) Fixar os preços dos serviços prestados pela Turismo do Porto e Norte de Portugal;
+b) Fixar os preços dos serviços prestados pela Turismo do Porto e Norte de Portugal, bem como os preços dos bens, da Entidade ou de terceiros, comercializados pela mesma;
 
 c) Organizar os documentos de prestação de contas e submetê-los à aprovação da assembleia geral, após parecer do fiscal único;
 
@@ -89,3 +89,5 @@ d) Exercer as demais competências que lhe sejam atribuídas por lei ou que deco
 10 - A direcção pode assumir, também, as competências que decorrerem da contratualização com o membro do Governo com tutela sobre o turismo e com as autarquias integrantes da Turismo do Porto e Norte de Portugal.
 
 11 - Sempre que o exijam circunstâncias excepcionais e urgentes e não seja possível reunir extraordinariamente a direcção, o presidente pode praticar quaisquer actos da competência desta, mas tais actos ficam sujeitos a ratificação, na primeira reunião realizada após a sua prática, sob pena de anulabilidade.
+
+> Alterado pelo/a [Aviso n.º 8966/2010](https://diariodarepublica.pt/dr/detalhe/aviso/8966-2010-2119578), publicado em 2010-05-05.

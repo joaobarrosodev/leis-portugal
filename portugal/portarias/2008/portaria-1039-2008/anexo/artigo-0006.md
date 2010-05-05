@@ -49,3 +49,7 @@ m) Confederação Geral dos Trabalhadores Portugueses, para a área do turismo.
 7 - As entidades que integram a Turismo do Porto e Norte de Portugal pagam uma quotização anual, fixada pela assembleia geral, sob proposta da direcção,
 
 8 - Os trabalhos da assembleia geral são dirigidos pela mesa da assembleia geral.
+
+9 - A Turismo do Porto e Norte de Portugal, E.R. poderá ainda integrar outras entidades, públicas e privadas, mediante deliberação expressa nesse sentido.
+
+> Alterado pelo/a [Aviso n.º 8966/2010](https://diariodarepublica.pt/dr/detalhe/aviso/8966-2010-2119578), publicado em 2010-05-05.

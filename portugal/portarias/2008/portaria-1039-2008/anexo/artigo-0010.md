@@ -18,7 +18,7 @@ g) Deliberar sobre a participação da Turismo do Porto e Norte de Portugal em p
 
 h) Autorizar a Turismo do Porto e Norte de Portugal, nos termos da lei, a integrar-se em associações e a associar-se com outras entidades públicas, privadas ou cooperativas, em quaisquer dos casos, fixando as condições gerais dessa participação;
 
-i) Deliberar sobre a criação e instalação de delegações e postos de turismo, bem como do seu regime de funcionamento e pessoal;
+i) Deliberar sobre a criação e instalação de delegações e postos, lojas ou centros de informação turística, bem como do seu regime de funcionamento e pessoal;
 
 j) Apreciar o inventário de todos os bens, direitos e obrigações patrimoniais e respectiva avaliação;
 
@@ -43,3 +43,5 @@ t) Dar parecer sobre todos os assuntos de interesse turístico regional que seja
 u) Pronunciar-se sobre todos os demais aspectos que possam contribuir para o progresso turístico da Região;
 
 v) Exercer as demais competências resultantes das atribuições instituídas por lei.
+
+> Alterado pelo/a [Aviso n.º 8966/2010](https://diariodarepublica.pt/dr/detalhe/aviso/8966-2010-2119578), publicado em 2010-05-05.

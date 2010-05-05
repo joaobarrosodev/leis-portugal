@@ -14,7 +14,7 @@
 
 [Artigo 1.º — Designação, natureza jurídica e base territorial](anexo/artigo-0001.md)
 
-[Artigo 2.º — Sede, delegações e postos de turismo](anexo/artigo-0002.md)
+[Artigo 2.º — Sede, delegações e postos, lojas ou centros de informação turística](anexo/artigo-0002.md)
 
 [Artigo 3.º — Missão e atribuições](anexo/artigo-0003.md)
 
@@ -70,13 +70,13 @@
 
 ### CAPÍTULO III — Regime de pessoal
 
-[Artigo 28.º — Regime e quadros de pessoal](anexo/artigo-0028.md)
+[Artigo 28.º — Regime e mapas de pessoal](anexo/artigo-0028.md)
 
 [Artigo 29.º — Encargos com remunerações](anexo/artigo-0029.md)
 
 [Artigo 30.º — Transição de pessoal das regiões de turismo e das juntas de turismo](anexo/artigo-0030.md)
 
-[Artigo 31.º — Instrumentos de mobilidade](anexo/artigo-0031.md)
+[Artigo 31.º — Mobilidade](anexo/artigo-0031.md)
 
 [Artigo 32.º — Formas de provimento](anexo/artigo-0032.md)
 

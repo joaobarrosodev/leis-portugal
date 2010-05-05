@@ -2,7 +2,7 @@
 
 1 - As reuniões da direcção serão ordinárias e extraordinárias, sendo convocadas e coordenadas pelo seu presidente.
 
-2 - A direcção terá uma reunião ordinária quinzenal, salvo se reconhecer conveniência em que se efectue com outra periodicidade.
+2 - A direcção terá uma reunião ordinária mensal, salvo se reconhecer conveniência em que se efectue com outra periodicidade.
 
 3 - A direcção ou, na falta de deliberação desta, o respectivo presidente pode estabelecer dia e hora certos para as reuniões ordinárias.
 
@@ -17,3 +17,5 @@
 8 - Quando o presidente não efectue a convocação que lhe tenha sido requerida ou não o faça nos termos do n.º 7, podem os requerentes efectuá-la directamente, com invocação dessa circunstância, observando o disposto no número anterior, com as devidas adaptações.
 
 9 - As deliberações da direcção serão tomadas por maioria simples, sendo que, em caso de empate, o presidente tem voto de qualidade.
+
+> Alterado pelo/a [Aviso n.º 8966/2010](https://diariodarepublica.pt/dr/detalhe/aviso/8966-2010-2119578), publicado em 2010-05-05.
