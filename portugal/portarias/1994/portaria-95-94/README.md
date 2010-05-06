@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2002-02-06 | Portaria n.º 102/2002 |
 | 2002-07-29 | Portaria n.º 866/2002 |
 | 2003-01-02 | Decreto-Lei n.º 319/2002 |
+| 2010-05-06 | Portaria n.º 312/2010 - 2.ª Série |

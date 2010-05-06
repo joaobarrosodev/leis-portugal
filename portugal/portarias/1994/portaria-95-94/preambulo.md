@@ -8,9 +8,9 @@ Manda o Governo, pelo Ministro das Finanças, ao abrigo do n.º 1 do artigo 95.�
 
 a) Bancos - 3500000 contos;
 
-b) Caixas de crédito agrícola mútuo - 10000 ou 500000 contos, conforme façam ou não parte do sistema integrado de crédito agrícola mútuo;
+b) Caixas de crédito agrícola mútuo - (euro) 5 000 000 ou (euro) 7 500 000, conforme façam ou não parte do sistema integrado de crédito agrícola mútuo;
 
-c) Caixa Central de Crédito Agrícola Mútuo - 1500000 contos;
+c) Caixa Central de Crédito Agrícola Mútuo - (euro) 17 500 000;
 
 d) Sociedades de investimento - 1500000 contos;
 
@@ -49,3 +49,7 @@ r) Sociedades de garantia mútua — 500 mil contos.
 > Alterado pelo/a [Portaria n.º 866/2002 - Diário da República n.º 169/2002, Série I-B de 2002-07-24](https://diariodarepublica.pt/dr/detalhe/portaria/866-2002-188490), em vigor a partir de 2002-07-29
 
 > Alterado pelo/a Artigo 49.º do/a [Decreto-Lei n.º 319/2002 - Diário da República n.º 300/2002, Série I-A de 2002-12-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/319-2002-391198), em vigor a partir de 2003-01-02
+
+> Alterado pelo/a [Portaria n.º 746/2009 - Diário da República n.º 134/2009, Série I de 2009-07-14](https://diariodarepublica.pt/dr/detalhe/portaria/746-2009-492411), produz efeitos a partir de 2009-06-17
+
+> Alterado pelo/a [Portaria n.º 312/2010 - Diário da República n.º 87/2010, Série II de 2010-05-05](https://diariodarepublica.pt/dr/detalhe/portaria/312-2010-2119020), em vigor a partir de 2010-05-06
