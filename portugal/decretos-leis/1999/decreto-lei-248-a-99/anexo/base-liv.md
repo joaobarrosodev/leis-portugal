@@ -11,3 +11,5 @@
 5 - Excluem-se do âmbito da presente base as variantes urbanas e as estradas municipais, bem como quaisquer vias actuais ou futuras cuja definição do nível de serviço não seja da competência do Concedente.
 
 6 - O incumprimento pelo Concedente da obrigação assumida no n.º 4, ou a criação de novas vias rodoviárias alternativas não previstas no PRN 2000 e com nível de serviço igual ou superior ao estabelecido no n.º 3, de que comprovadamente resulte prejuízo substancial para a Concessionária, conferir-lhe-á o direito à reposição do equilíbrio financeiro da Concessão, nos termos da base LXXXIV.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 44-E/2010 - Diário da República n.º 87/2010, 1º Suplemento, Série I de 2010-05-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-e-2010-510861), em vigor a partir de 2010-05-06

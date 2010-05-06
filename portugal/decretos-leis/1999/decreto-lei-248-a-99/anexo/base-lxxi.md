@@ -1,9 +1,11 @@
 ###### Base LXXI — Controlo da construção das Auto-Estradas
 
-1 - A Concessionária obriga-se a apresentar semestralmente ao IEP os elementos do plano geral de trabalhos traçados sobre documentos que contenham o plano geral incluído no Programa de Trabalhos referidos na base XXXII.
+1 - A Concessionária obriga-se a apresentar ao Concedente, semestralmente, os elementos do plano geral de trabalhos traçados sobre documentos que contenham o plano geral incluído no Programa de Trabalhos referidos na base XXXII.
 
-2 - A Concessionária obriga-se a apresentar trimestralmente ao IEP os planos parcelares de trabalho traçados sobre documentos que também contenham planos parcelares e os cronogramas incluídos no Programa de Trabalhos.
+2 - A Concessionária obriga-se a apresentar ao Concedente, trimestralmente, os planos parcelares de trabalho traçados sobre documentos que também contenham planos parcelares e os cronogramas incluídos no Programa de Trabalhos.
 
-3 - Eventuais desvios deverão ser fundamentados nos documentos referidos nos números anteriores e, tratando-se de atrasos, deverão ser indicadas as medidas de recuperação previstas.
+3 - Os eventuais desvios devem ser fundamentados nos documentos referidos nos números anteriores e, tratando-se de atrasos, devem ser indicadas as medidas de recuperação previstas.
 
-4 - A Concessionária obriga-se ainda a fornecer, em complemento dos documentos referidos, todos os esclarecimentos e informações adicionais que lhe sejam razoavelmente solicitados pelo IEP.
+4 - A Concessionária obriga-se ainda a fornecer, em complemento dos documentos referidos, todos os esclarecimentos e informações adicionais que lhe sejam razoavelmente solicitados pelo Concedente.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 44-E/2010 - Diário da República n.º 87/2010, 1º Suplemento, Série I de 2010-05-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-e-2010-510861), em vigor a partir de 2010-05-06

@@ -1,6 +1,6 @@
 ###### Base II — Objecto da Concessão
 
-1 - A Concessão tem por objecto a concepção, projecto, construção, financiamento, exploração e conservação, em regime de portagem, dos Lanços:
+1 - A Concessão tem por objecto a concepção, projecto, construção, financiamento, exploração e conservação, com cobrança de portagens aos utentes, pela Concessionária, e em regime de disponibilidade, dos seguintes Lanços:
 
 a) A 7/IC 5 Póvoa de Varzim/Famalicão, desde o IC 1, na extensão aproximada de 18 km;
 
@@ -12,9 +12,9 @@ d) A 11/IC 14 Esposende/Barcelos/Braga, desde o IC 1, com a extensão aproximada
 
 e) A 11/IP 9 Braga/Guimarães/IP 4/A 4, com a extensão aproximada de 43 km.
 
-f) Variante à EN 207 (nó do IP 9)/Felgueiras (EN 101) com a extensão aproximada de 3 km.
+f) Variante à EN 207 (nó do IP 9)/Felgueiras (EN 101), com a extensão aproximada de 5 km.
 
-2 - Constituem ainda objecto da Concessão, para efeitos de exploração e conservação, os seguintes Lanços já construídos, ficando sujeitos ao regime de portagem, que reverterão para a Concessionária:
+2 - Constituem ainda objecto da Concessão, para efeitos de exploração e de conservação, os seguintes Lanços já construídos, com cobrança de portagens aos utentes, pela Concessionária, e em regime de disponibilidade:
 
 a) A 7/IC 5 Famalicão/Guimarães, com a extensão de 20,8 km;
 
@@ -33,5 +33,7 @@ b) Se o Lanço não tiver continuidade, observar-se-á o seguinte:
 i) Se uma das extremidades entroncar de nível com uma estrada da rede nacional, a sua extensão será determinada pela distância que medeia entre a linha do bordo extremo da berma da estrada que primeiro contacte o eixo da Auto-Estrada e o eixo da obra de arte da outra extremidade;
 
 ii) Enquanto não estiver prevista a construção do Lanço ou troço viário que lhe fique contíguo, a sua extensão será provisoriamente determinada pela distância que medeia entre o último perfil transversal de Auto-Estrada construído e a entrar em serviço e o eixo da obra de arte da outra extremidade.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 44-E/2010 - Diário da República n.º 87/2010, 1º Suplemento, Série I de 2010-05-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-e-2010-510861), em vigor a partir de 2010-05-06
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 147/2009 - Diário da República n.º 120/2009, Série I de 2009-06-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-2009-492176), em vigor a partir de 2009-06-25, produz efeitos a partir de 2006-06-15

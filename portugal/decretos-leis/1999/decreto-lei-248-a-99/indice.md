@@ -18,7 +18,7 @@
 
 ### Capítulo I — Objecto, tipo e prazos da concessão
 
-[Base I — Definições](anexo/base-i.md)
+[Base I — Definições e abreviaturas](anexo/base-i.md)
 
 [Base II — Objecto da Concessão](anexo/base-ii.md)
 
@@ -26,7 +26,7 @@
 
 [Base IV — Delimitação física da Concessão](anexo/base-iv.md)
 
-[Base V — Estabelecimento físico da Concessão](anexo/base-v.md)
+[Base V — Estabelecimento da Concessão](anexo/base-v.md)
 
 [Base VI — Bens que integram a Concessão](anexo/base-vi.md)
 
@@ -34,9 +34,11 @@
 
 [Base VIII — Outros bens utilizados na Concessão](anexo/base-viii.md)
 
-[Base IX — Prazo e termo da Concessão](anexo/base-ix.md)
+[Base IX — Prazo da Concessão](anexo/base-ix.md)
 
 ### Capítulo II — Sociedade Concessionária
+
+[Base XVII-A — Variação da tributação directa sobre o lucro das sociedades](anexo/base-xvii-a.md)
 
 [Base X — Objecto social](anexo/base-x.md)
 
@@ -56,6 +58,8 @@
 
 ### Capítulo III — Financiamento
 
+[Base XVIII-A — Refinanciamento da Concessão](anexo/base-xviii-a.md)
+
 [Base XVIII — Responsabilidade da Concessionária](anexo/base-xviii.md)
 
 [Base XIX — Obrigações do Concedente](anexo/base-xix.md)
@@ -69,6 +73,12 @@
 [Base XXII — Declaração de utilidade pública com carácter de urgência](anexo/base-xxii.md)
 
 [Base XXIII — Condução e controlo dos processos expropriativos](anexo/base-xxiii.md)
+
+### Capítulo IV-A — InIR, às bases da concessão da concepção, projecto, construção, financiamento, exploração e conservação de lanços de auto-estrada e conjuntos viários associados na zona norte de Portugal
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 44-E/2010 - Diário da República n.º 87/2010, 1º Suplemento, Série I de 2010-05-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-e-2010-510861), em vigor a partir de 2010-05-06
+
+[Base XVIII-A — Refinanciamento da Concessão](anexo/base-xviii-a-2.md)
 
 ### Capítulo V — Projecto e construção das Auto-Estradas
 
@@ -128,11 +138,11 @@
 
 [Base XLIX — Taxas de portagem](anexo/base-xlix.md)
 
-[Base L — Actualização das taxas de portagem](anexo/base-l.md)
+[Base L — Actualização das tarifas de portagem](anexo/base-l.md)
 
-[Base LI — Formas de pagamento das portagens](anexo/base-li.md)
+[Base LI — Formas de pagamento das taxas de portagem](anexo/base-li.md)
 
-[Base LII — Não pagamento das portagens](anexo/base-lii.md)
+[Base LII — Não pagamento das taxas de portagem](anexo/base-lii.md)
 
 [Base LIII — Isenções de portagem](anexo/base-liii.md)
 
@@ -158,9 +168,25 @@
 
 [Base LXIII — Outras autorizações do Concedente](anexo/base-lxiii.md)
 
-[Base LXIV — Autorizações e aprovações do Concedente](anexo/base-lxiv.md)
+[Base LXIV — Autorizações, aprovações e outros actos do Concedente](anexo/base-lxiv.md)
 
 [Base LXV — Instalações de terceiros](anexo/base-lxv.md)
+
+### Capítulo VIII-A — Receitas da Concessionária
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 44-E/2010 - Diário da República n.º 87/2010, 1º Suplemento, Série I de 2010-05-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-e-2010-510861), em vigor a partir de 2010-05-06
+
+[Base LXV-A — Receitas da Concessionária](anexo/base-lxv-a.md)
+
+[Base LXV-B — Pagamentos por disponibilidade](anexo/base-lxv-b.md)
+
+### Capítulo VIII-B — Receitas da EP
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 44-E/2010 - Diário da República n.º 87/2010, 1º Suplemento, Série I de 2010-05-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-e-2010-510861), em vigor a partir de 2010-05-06
+
+[Base LXV-C — Receitas de portagem](anexo/base-lxv-c.md)
+
+[Base LXV-D — Entrega das receitas das portagens à EP](anexo/base-lxv-d.md)
 
 ### Capítulo IX — Modificações subjectivas na Concessão
 
@@ -200,7 +226,7 @@
 
 [Base LXXVIII — Sequestro](anexo/base-lxxviii.md)
 
-[Base LXXIX — Rescisão](anexo/base-lxxix.md)
+[Base LXXIX — Resolução](anexo/base-lxxix.md)
 
 [Base LXXX — Caducidade](anexo/base-lxxx.md)
 
@@ -218,9 +244,13 @@
 
 [Base LXXXV — Direitos de propriedade industrial e intelectual](anexo/base-lxxxv.md)
 
-### Capítulo XVII — Vigência da Concessão
+### Capítulo XVII — Aplicação no tempo
 
-[Base LXXXVI — Entrada em vigor](anexo/base-lxxxvi.md)
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 44-E/2010 - Diário da República n.º 87/2010, 1º Suplemento, Série I de 2010-05-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-e-2010-510861), em vigor a partir de 2010-05-06
+
+[Base LXXXVI-A — Prazos e sua contagem](anexo/base-lxxxvi-a.md)
+
+[Base LXXXVI — Início da vigência da Concessão](anexo/base-lxxxvi.md)
 
 ### Capítulo XVIII — Resolução de diferendos
 

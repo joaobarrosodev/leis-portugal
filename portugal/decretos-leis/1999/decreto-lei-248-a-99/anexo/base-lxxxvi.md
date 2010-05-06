@@ -1,3 +1,5 @@
-###### Base LXXXVI — Entrada em vigor
+###### Base LXXXVI — Início da vigência da Concessão
 
-O Contrato de Concessão entrará em vigor no dia da sua assinatura pelas Partes, contando-se a partir dessa data o prazo de duração da Concessão.
+O Contrato de Concessão entra em vigor na Data de Assinatura do Contrato de Concessão, contando-se a partir dessa data o prazo da Concessão.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 44-E/2010 - Diário da República n.º 87/2010, 1º Suplemento, Série I de 2010-05-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-e-2010-510861), em vigor a partir de 2010-05-06
