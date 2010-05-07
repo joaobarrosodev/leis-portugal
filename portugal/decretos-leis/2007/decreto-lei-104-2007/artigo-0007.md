@@ -10,4 +10,8 @@ c) Relativamente a todas as actividades, no que se refere ao risco cambial e ao 
 
 d) Relativamente a todas as actividades, no que se refere ao risco operacional, os requisitos de fundos próprios determinados no presente decreto-lei e em aviso do Banco de Portugal.
 
+e) Relativamente a todas a actividades, no que se refere ao risco-país, os requisitos de fundos próprios determinados por Aviso do Banco de Portugal.
+
 2 - Os cálculos destinados a verificar o cumprimento, pelas instituições de crédito, das obrigações previstas no número anterior devem ser efectuados pelo menos duas vezes por ano, devendo ser comunicados ao Banco de Portugal os resultados e todos os elementos de cálculo necessários.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 45/2010 - Diário da República n.º 88/2010, Série I de 2010-05-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2010-613914), em vigor a partir de 2010-05-07

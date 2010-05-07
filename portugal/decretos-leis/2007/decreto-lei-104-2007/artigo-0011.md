@@ -8,7 +8,7 @@
 
 4 - No que se refere a posições sobre instituições, o Banco de Portugal estabelece por aviso qual o método a adoptar para cálculo dos montantes das posições ponderadas pelo risco: se o método baseado na qualidade de crédito da administração central do Estado em que a instituição está sediada ou se o método baseado na qualidade de crédito da instituição contraparte.
 
-5 - Com excepção das posições em risco, que dão origem a elementos positivos dos fundos próprios, referidas nas alíneas a) a h) do artigo 57.º da Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0048" title="Link para Directiva da Comunidade Europeia">2006/48/CE</a>, do Parlamento Europeu e do Conselho, de 14 de Junho, o Banco de Portugal pode, para efeitos do disposto no n.º 1, atribuir um coeficiente de ponderação de risco de 0% às posições de uma instituição de crédito sobre uma contraparte que seja sua empresa-mãe, sua filial ou filial da sua empresa-mãe, desde que se verifiquem as seguintes condições:
+5 - Com excepção das posições em risco, que dão origem a elementos positivos dos fundos próprios, referidos nas alíneas a) a h) do artigo 57.º da Directiva n.º 2006/48/CE, do Parlamento Europeu e do Conselho, de 14 de Junho, o Banco de Portugal pode, para efeitos do disposto no n.º 1, atribuir um coeficiente de ponderação de risco de 0% às posições de uma instituição de crédito sobre uma contraparte que seja sua empresa-mãe sua filial ou filial da sua empresa-mãe, desde que se verifiquem as seguintes condições:
 
 a) A contraparte ser uma instituição ou uma companhia financeira, uma instituição financeira, uma sociedade de gestão de activos ou uma empresa de serviços auxiliares sujeita a requisitos prudenciais adequados;
 
@@ -19,3 +19,5 @@ c) A contraparte estar sujeita aos mesmos procedimentos de avaliação, mediçã
 d) A contraparte estar estabelecida em Portugal; e
 
 e) Não existirem impedimentos significativos, de direito ou de facto, actuais ou previstos, a uma transferência rápida de fundos próprios ou ao pronto reembolso de passivos pela contraparte à instituição de crédito.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 53-B/2007 - Diário da República n.º 106/2007, 2º Suplemento, Série I de 2007-06-01](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/53-b-2007-653309), produz efeitos a partir de 2007-04-04

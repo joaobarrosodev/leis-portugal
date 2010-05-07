@@ -82,4 +82,6 @@
 
 [Artigo 40.º — Entrada em vigor](artigo-0040.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Critérios técnicos de organização e tratamento de riscos](anexo/anexo.md)

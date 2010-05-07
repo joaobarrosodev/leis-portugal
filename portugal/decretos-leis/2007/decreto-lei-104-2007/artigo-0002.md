@@ -16,11 +16,11 @@ f) «Risco de redução dos montantes a receber» o risco de um montante devido 
 
 g) «Risco operacional» o risco de perdas resultantes da inadequação ou deficiência de procedimentos, do pessoal ou dos sistemas internos ou de acontecimentos externos, incluindo os riscos jurídicos;
 
-h) «Autorização» o acto a que se refere o n.º 10.º do artigo 13.º do RGICSF;
+h) «Autorização» o acto a que se refere o n.º 11.º do artigo 13.º do RGICSF;
 
 i) «Autoridades competentes» as autoridades nacionais legalmente habilitadas a exercer a supervisão das instituições de crédito;
 
-j) «País ou Estado de origem e país ou Estado de acolhimento» os países ou Estados a que se referem, respectivamente, os n.os 8.º e 9.º do artigo 13.º do RGICSF;
+j) «País ou Estado de origem e país ou Estado de acolhimento» os países ou Estados a que se referem, respectivamente, os n.os 9.º e 10.º do artigo 13.º do RGICSF;
 
 l) «Filial e empresa-mãe» as pessoas colectivas a que se refere a alínea e) do n.º 2 do artigo 130.º do RGICSF;
 
@@ -47,3 +47,5 @@ v) «Titularização» a operação ou o mecanismo através do qual o risco de c
 Os pagamentos relativos à operação ou mecanismo dependem dos resultados obtidos pela posição ou conjunto de posições;
 
 A subordinação das tranches determina a distribuição das perdas durante o período de vigência da operação ou mecanismo.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 53-B/2007 - Diário da República n.º 106/2007, 2º Suplemento, Série I de 2007-06-01](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/53-b-2007-653309), produz efeitos a partir de 2007-04-04
