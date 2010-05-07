@@ -12,8 +12,10 @@ i) Trimestralmente, as sociedades corretoras, as sociedades mediadoras do mercad
 
 ii) Mensalmente, as instituições de crédito e as sociedades financeiras de corretagem;
 
-b) Em base consolidada ou, se for caso disso, em base subconsolidada, semestralmente.
+b) Em base consolidada ou, se for caso disso, em base subconsolidada, semestralmente, com excepção da informação sobre a adequação de fundos próprios cuja periodicidade é trimestral.
 
 4 - O Banco de Portugal define, por instrução, os prazos de prestação das informações previstas no número anterior.
 
 5 - As instituições são obrigadas a informar o Banco de Portugal, de forma imediata, de qualquer situação em que as suas contrapartes em vendas com acordo de recompra e compras com acordo de revenda ou em operações de concessão ou de obtenção de empréstimos de valores mobiliários ou de mercadorias faltem ao cumprimento das suas obrigações.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 45/2010 - Diário da República n.º 88/2010, Série I de 2010-05-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2010-613914), em vigor a partir de 2010-05-07

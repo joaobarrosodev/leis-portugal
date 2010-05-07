@@ -4,7 +4,7 @@ Para efeitos do presente decreto-lei, entende-se por:
 
 a) «Instituições de crédito» as instituições definidas no artigo 2.º do Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo Decreto-Lei n.º 298/92, de 31 de Dezembro, doravante designado RGICSF;
 
-b) «Empresas de investimento» as sociedades financeiras referidas no n.º 1 do artigo 2.º deste decreto-lei e todas as instituições, com sede em Estados membros da União Europeia, na acepção do ponto 1 do n.º 1 do artigo 4.º da Directiva n.º 2004/39/CE, do Parlamento Europeu e do Conselho, de 21 de Abril, relativa aos mercados de instrumentos financeiros, que estejam sujeitas aos requisitos previstos na mesma directiva, com excepção das instituições de crédito;
+b) «Empresas de investimento», as empresas na acepção do n.º 4 do artigo 199.º-A do Regime Geral das Instituições de Crédito e Sociedades Financeiras e, em concreto, as sociedades financeiras referidas no n.º 1 do artigo anterior;
 
 c) «Instituições» as entidades referidas no artigo anterior;
 
@@ -43,3 +43,5 @@ t) «Empresa-mãe, filial e instituição financeira» uma empresa-mãe, uma fil
 u) «Sociedade de gestão de activos» uma sociedade de gestão de activos tal como definida no ponto 5 do artigo 2.º da Directiva n.º 2002/87/CE, do Parlamento Europeu e do Conselho, de 16 de Dezembro;
 
 v) «Companhia financeira» uma companhia financeira em Portugal, companhia financeira em Portugal e na União Europeia e empresa de serviços auxiliares, tal como definidas no RGICSF ou no Decreto-Lei n.º 104/2007, de 3 de Abril, com a ressalva de que as referências a instituições de crédito devem ser entendidas como referências a instituições.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 45/2010 - Diário da República n.º 88/2010, Série I de 2010-05-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2010-613914), em vigor a partir de 2010-05-07
