@@ -1,0 +1,9 @@
+O Regulamento (CE) n.º 320/2006, do Conselho, de 20 de Fevereiro, alterado pelo Regulamento (CE) n.º 2011/2006, do Conselho, de 19 de Dezembro, e pelo Regulamento (CE) n.º 1261/2007, do Conselho, de 9 de Outubro, estabeleceu um regime temporário de reestruturação da indústria açucareira na Comunidade, com o objectivo de reduzir o excedente de açúcar na União Europeia, prevendo vários tipos de ajudas, nomeadamente ajudas à diversificação e ajudas suplementares à diversificação a aplicar nas regiões afectadas pelo encerramento das indústrias açucareiras.
+
+Tendo por objectivo a dinamização das regiões anteriormente envolvidas na produção de beterraba, o Ministério da Agricultura, do Desenvolvimento Rural e das Pescas elaborou, de acordo com o artigo 14.º do Regulamento (CE) n.º 968/2006, da Comissão, de 27 de Junho, o Programa Nacional de Reestruturação que define as medidas para a atribuição da ajuda à diversificação dirigida fundamentalmente às acções a desenvolver a jusante da actividade agrícola, e que se encontra disponível no sítio da Internet do Gabinete de Planeamento e Políticas (GPP).
+
+Por outro lado, para permitir a dinamização da actividade agrícola opta-se por atribuir a ajuda suplementar à diversificação aos produtores de beterraba sacarina que deixaram de produzir beterraba em resultado da reestruturação da indústria, ajuda que envolve um total de 7,4 milhões de euros, e que deve ser concedida tendo por base os direitos de contratação que os produtores deixaram de possuir em função da renúncia de quota de açúcar da fábrica em cada ano da reestruturação.
+
+Assim:
+
+Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, ao abrigo dos Regulamentos (CE) n.os 320/2006, do Conselho, de 20 de Fevereiro, e 968/2006, da Comissão, de 27 de Junho, o seguinte:
