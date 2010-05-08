@@ -290,48 +290,86 @@
 
 [Artigo 98.º — Entrada em vigor e aplicação](artigo-0098.md)
 
+## ANEXO I
+
+### PAGAMENTO ESPECÍFICO PARA O ARROZ
+
+[Cálculo do coeficiente de redução referido no artigo 8.º](anexo-i/calculo-do-coeficiente-de-reducao-referido-no-artigo-8-o.md)
+
+## ANEXO II
+
+[MÉTODO DE DETERMINAÇÃO DE TREMOÇOS AMARGOS REFERIDO NO ARTIGO 13.º](anexo-ii/metodo-de-determinacao-de-tremocos-amargos-referido-no-artig.md)
+
+## ANEXO III
+
+[ZONAS ELEGÍVEIS PARA O PRÉMIO POR CABRA](anexo-iii/zonas-elegiveis-para-o-premio-por-cabra.md)
+
+## ANEXO IV
+
+[LISTA DAS RAÇAS BOVINAS REFERIDAS NO ARTIGO 59.º](anexo-iv/lista-das-racas-bovinas-referidas-no-artigo-59-o.md)
+
+## ANEXO V
+
+[RENDIMENTO MÉDIO DE LEITE REFERIDO NO ARTIGO 63.º](anexo-v/rendimento-medio-de-leite-referido-no-artigo-63-o.md)
+
+## ANEXO VI
+
+[LIMITES MÁXIMOS NACIONAIS RELATIVOS AO PRÉMIO AO ABATE, REFERIDOS NO ARTIGO 81.º, N.º 1](anexo-vi/limites-maximos-nacionais-relativos-ao-premio-ao-abate-refer.md)
+
+## ANEXO VII
+
+[SUPERFÍCIE MÍNIMA ELEGÍVEL POR EXPLORAÇÃO AO ABRIGO DO REGIME DE PAGAMENTO ÚNICO POR SUPERFÍCIE](anexo-vii/superficie-minima-elegivel-por-exploracao-ao-abrigo-do-regim.md)
+
+## ANEXO VIII
+
+[SUPERFÍCIES AGRÍCOLAS ABRANGIDAS PELO REGIME DE PAGAMENTO ÚNICO POR SUPERFÍCIE](anexo-viii/superficies-agricolas-abrangidas-pelo-regime-de-pagamento-un.md)
+
+## ANEXO IX
+
+[Quadro de correspondência](anexo-ix/quadro-de-correspondencia.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/d77078d2-ca53-4da9-9484-e780f64b81af.0018.02/DOC_1#ntc1-L_2009316PT.01002701-E0001) [JO L 30 de 31.1.2009, p. 16](http://publications.europa.eu/resource/oj/JOL_2009_030_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/bb6f611f-d459-4ea5-ad1a-bcbe849a1fb6.0018.03/DOC_1#src.E0001)) JO L 30 de 31.1.2009, p. 16.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/d77078d2-ca53-4da9-9484-e780f64b81af.0018.02/DOC_1#ntc2-L_2009316PT.01002701-E0002) [JO L 270 de 21.10.2003, p. 1](http://publications.europa.eu/resource/oj/JOL_2003_270_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/bb6f611f-d459-4ea5-ad1a-bcbe849a1fb6.0018.03/DOC_1#src.E0002)) JO L 270 de 21.10.2003, p. 1.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/d77078d2-ca53-4da9-9484-e780f64b81af.0018.02/DOC_1#ntc3-L_2009316PT.01002701-E0003) [JO L 345 de 20.11.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_345_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/bb6f611f-d459-4ea5-ad1a-bcbe849a1fb6.0018.03/DOC_1#src.E0003)) JO L 345 de 20.11.2004, p. 1.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/d77078d2-ca53-4da9-9484-e780f64b81af.0018.02/DOC_1#ntc4-L_2009316PT.01002701-E0004) [JO L 299 de 16.11.2007, p. 1](http://publications.europa.eu/resource/oj/JOL_2007_299_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/bb6f611f-d459-4ea5-ad1a-bcbe849a1fb6.0018.03/DOC_1#src.E0004)) JO L 299 de 16.11.2007, p. 1.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/d77078d2-ca53-4da9-9484-e780f64b81af.0018.02/DOC_1#ntc5-L_2009316PT.01002701-E0005) [JO 125 de 11.7.1966, p. 2298/66](http://publications.europa.eu/resource/oj/JOP_1966_125_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/bb6f611f-d459-4ea5-ad1a-bcbe849a1fb6.0018.03/DOC_1#src.E0005)) JO 125 de 11.7.1966, p. 2298/66.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/d77078d2-ca53-4da9-9484-e780f64b81af.0018.02/DOC_1#ntc6-L_2009316PT.01002701-E0006) [JO 125 de 11.7.1966, p. 2309/66](http://publications.europa.eu/resource/oj/JOP_1966_125_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/bb6f611f-d459-4ea5-ad1a-bcbe849a1fb6.0018.03/DOC_1#src.E0006)) JO 125 de 11.7.1966, p. 2309/66.
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/d77078d2-ca53-4da9-9484-e780f64b81af.0018.02/DOC_1#ntc7-L_2009316PT.01002701-E0007) [JO L 193 de 20.7.2002, p. 74](http://publications.europa.eu/resource/oj/JOL_2002_193_R_TOC).
+> ([^7^](http://publications.europa.eu/resource/cellar/bb6f611f-d459-4ea5-ad1a-bcbe849a1fb6.0018.03/DOC_1#src.E0007)) JO L 193 de 20.7.2002, p. 74.
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/d77078d2-ca53-4da9-9484-e780f64b81af.0018.02/DOC_1#ntc8-L_2009316PT.01002701-E0008) [JO L 281 de 4.11.1999, p. 30](http://publications.europa.eu/resource/oj/JOL_1999_281_R_TOC).
+> ([^8^](http://publications.europa.eu/resource/cellar/bb6f611f-d459-4ea5-ad1a-bcbe849a1fb6.0018.03/DOC_1#src.E0008)) JO L 281 de 4.11.1999, p. 30.
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/d77078d2-ca53-4da9-9484-e780f64b81af.0018.02/DOC_1#ntc9-L_2009316PT.01002701-E0009) [JO L 204 de 11.8.2000, p. 1](http://publications.europa.eu/resource/oj/JOL_2000_204_R_TOC).
+> ([^9^](http://publications.europa.eu/resource/cellar/bb6f611f-d459-4ea5-ad1a-bcbe849a1fb6.0018.03/DOC_1#src.E0009)) JO L 204 de 11.8.2000, p. 1.
 
-> [(^10^)](http://publications.europa.eu/resource/cellar/d77078d2-ca53-4da9-9484-e780f64b81af.0018.02/DOC_1#ntc10-L_2009316PT.01002701-E0010) Ver página 1 do presente Jornal Oficial.
+> ([^10^](http://publications.europa.eu/resource/cellar/bb6f611f-d459-4ea5-ad1a-bcbe849a1fb6.0018.03/DOC_1#src.E0010)) Ver página 1 do presente Jornal Oficial.
 
-> [(^11^)](http://publications.europa.eu/resource/cellar/d77078d2-ca53-4da9-9484-e780f64b81af.0018.02/DOC_1#ntc11-L_2009316PT.01002701-E0011) Ver página 65 do presente Jornal Oficial.
+> ([^11^](http://publications.europa.eu/resource/cellar/bb6f611f-d459-4ea5-ad1a-bcbe849a1fb6.0018.03/DOC_1#src.E0011)) Ver página 65 do presente Jornal Oficial.
 
-> [(^12^)](http://publications.europa.eu/resource/cellar/d77078d2-ca53-4da9-9484-e780f64b81af.0018.02/DOC_1#ntc12-L_2009316PT.01002701-E0012) [JO L 171 de 1.7.2009, p. 6](http://publications.europa.eu/resource/oj/JOL_2009_171_R_TOC).
+> ([^12^](http://publications.europa.eu/resource/cellar/bb6f611f-d459-4ea5-ad1a-bcbe849a1fb6.0018.03/DOC_1#src.E0012)) JO L 171 de 1.7.2009, p. 6.
 
-> [(^13^)](http://publications.europa.eu/resource/cellar/d77078d2-ca53-4da9-9484-e780f64b81af.0018.02/DOC_1#ntc13-L_2009316PT.01002701-E0013) [JO L 339 de 24.12.2003, p. 36](http://publications.europa.eu/resource/oj/JOL_2003_339_R_TOC).
+> ([^13^](http://publications.europa.eu/resource/cellar/bb6f611f-d459-4ea5-ad1a-bcbe849a1fb6.0018.03/DOC_1#src.E0013)) JO L 339 de 24.12.2003, p. 36.
 
-> [(^14^)](http://publications.europa.eu/resource/cellar/d77078d2-ca53-4da9-9484-e780f64b81af.0018.02/DOC_1#ntc14-L_2009316PT.01002701-E0014) [JO L 297 de 21.11.1996, p. 29](http://publications.europa.eu/resource/oj/JOL_1996_297_R_TOC).
+> ([^14^](http://publications.europa.eu/resource/cellar/bb6f611f-d459-4ea5-ad1a-bcbe849a1fb6.0018.03/DOC_1#src.E0014)) JO L 297 de 21.11.1996, p. 29.
 
-> [(^15^)](http://publications.europa.eu/resource/cellar/d77078d2-ca53-4da9-9484-e780f64b81af.0018.02/DOC_1#ntc15-L_2009316PT.01002701-E0015) [JO L 297 de 21.11.1996, p. 49](http://publications.europa.eu/resource/oj/JOL_1996_297_R_TOC).
+> ([^15^](http://publications.europa.eu/resource/cellar/bb6f611f-d459-4ea5-ad1a-bcbe849a1fb6.0018.03/DOC_1#src.E0015)) JO L 297 de 21.11.1996, p. 49.
 
-> [(^16^)](http://publications.europa.eu/resource/cellar/d77078d2-ca53-4da9-9484-e780f64b81af.0018.02/DOC_1#ntc16-L_2009316PT.01002701-E0016) [JO L 215 de 30.7.1992, p. 85](http://publications.europa.eu/resource/oj/JOL_1992_215_R_TOC).
+> ([^16^](http://publications.europa.eu/resource/cellar/bb6f611f-d459-4ea5-ad1a-bcbe849a1fb6.0018.03/DOC_1#src.E0016)) JO L 215 de 30.7.1992, p. 85.
 
-> [(^17^)](http://publications.europa.eu/resource/cellar/d77078d2-ca53-4da9-9484-e780f64b81af.0018.02/DOC_1#ntc17-L_2009316PT.01002701-E0017) [JO L 160 de 26.6.1999, p. 80](http://publications.europa.eu/resource/oj/JOL_1999_160_R_TOC).
+> ([^17^](http://publications.europa.eu/resource/cellar/bb6f611f-d459-4ea5-ad1a-bcbe849a1fb6.0018.03/DOC_1#src.E0017)) JO L 160 de 26.6.1999, p. 80.
 
-> [(^18^)](http://publications.europa.eu/resource/cellar/d77078d2-ca53-4da9-9484-e780f64b81af.0018.02/DOC_1#ntc18-L_2009316PT.01002701-E0018) [JO L 277 de 21.10.2005, p. 1](http://publications.europa.eu/resource/oj/JOL_2005_277_R_TOC).
+> ([^18^](http://publications.europa.eu/resource/cellar/bb6f611f-d459-4ea5-ad1a-bcbe849a1fb6.0018.03/DOC_1#src.E0018)) JO L 277 de 21.10.2005, p. 1.
 
-> [(^19^)](http://publications.europa.eu/resource/cellar/d77078d2-ca53-4da9-9484-e780f64b81af.0018.02/DOC_1#ntc19-L_2009316PT.01002701-E0019) [JO L 214 de 4.8.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_214_R_TOC).
+> ([^19^](http://publications.europa.eu/resource/cellar/bb6f611f-d459-4ea5-ad1a-bcbe849a1fb6.0018.03/DOC_1#src.E0019)) JO L 214 de 4.8.2006, p. 1.
 
-> [(^20^)](http://publications.europa.eu/resource/cellar/d77078d2-ca53-4da9-9484-e780f64b81af.0018.02/DOC_1#ntc20-L_2009316PT.01002701-E0020) [JO L 337 de 16.12.2008, p. 3](http://publications.europa.eu/resource/oj/JOL_2008_337_R_TOC).
+> ([^20^](http://publications.europa.eu/resource/cellar/bb6f611f-d459-4ea5-ad1a-bcbe849a1fb6.0018.03/DOC_1#src.E0020)) JO L 337 de 16.12.2008, p. 3.
 
-> [(^21^)](http://publications.europa.eu/resource/cellar/d77078d2-ca53-4da9-9484-e780f64b81af.0018.02/DOC_1#ntc21-L_2009316PT.01002701-E0021) [JO L 213 de 8.8.2008, p. 31](http://publications.europa.eu/resource/oj/JOL_2008_213_R_TOC).
+> ([^21^](http://publications.europa.eu/resource/cellar/bb6f611f-d459-4ea5-ad1a-bcbe849a1fb6.0018.03/DOC_1#src.E0021)) JO L 213 de 8.8.2008, p. 31.
 
-> [(^22^)](http://publications.europa.eu/resource/cellar/d77078d2-ca53-4da9-9484-e780f64b81af.0018.02/DOC_1#ntc22-L_2009316PT.01002701-E0022) [JO L 83 de 27.3.1999, p. 1](http://publications.europa.eu/resource/oj/JOL_1999_083_R_TOC).
+> ([^22^](http://publications.europa.eu/resource/cellar/bb6f611f-d459-4ea5-ad1a-bcbe849a1fb6.0018.03/DOC_1#src.E0022)) JO L 83 de 27.3.1999, p. 1.

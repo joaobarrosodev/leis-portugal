@@ -1,0 +1,9 @@
+### Cálculo do coeficiente de redução referido no artigo 8.º
+
+1. Na apreciação de uma eventual superação da superfície de base referida no artigo 76.º do Regulamento (CE) n.º 73/2009, a autoridade competente do Estado-Membro tem em conta, por um lado, as superfícies ou subsuperfícies de base fixadas no artigo 75.º do mesmo regulamento e, por outro, as superfícies totais que foram objecto dos pedidos de ajuda referentes a essas superfícies ou subsuperfícies de base.
+
+2. Na determinação da superfície total objecto de pedidos de ajuda não são tidos em conta os pedidos ou partes de pedidos que, uma vez verificados, se tenham revelado manifestamente injustificados.
+
+3. Se for detectada uma superação de determinadas superfícies ou subsuperfícies de base, o Estado-Membro calcula a percentagem de superação correspondente, com duas casas decimais, no prazo fixado no artigo 6.º do presente regulamento. Quando seja de prever uma superação, o Estado-Membro informa imediatamente os agricultores.
+
+4. O coeficiente de redução do pagamento específico para o arroz é calculado em conformidade com o artigo 76.º do Regulamento (CE) n.º 73/2009, através da seguinte fórmula: Coeficiente de redução = divisão da superfície de referência da subsuperfície de base pela superfície total objecto dos pedidos de ajuda referentes a essa subsuperfície O pagamento específico para o arroz reduzido é calculado através da seguinte fórmula: Pagamento específico para o arroz reduzido = multiplicação do pagamento específico para o arroz pelo coeficiente de redução O coeficiente de redução e o pagamento específico para o arroz reduzido são calculados para cada subsuperfície de base, após a redistribuição prevista no artigo 76.º, n.º 2, do Regulamento (CE) n.º 73/2009. A redistribuição beneficia as subsuperfícies de base cujos limites tenham sido excedidos e é proporcional às superações observadas nessas mesmas subsuperfícies de base.

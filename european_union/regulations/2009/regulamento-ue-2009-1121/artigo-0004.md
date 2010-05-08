@@ -2,9 +2,9 @@
 
 1. Os Estados-Membros comunicam à Comissão, por via electrónica, segundo o modelo que lhes foi facultado pela Comissão, as seguintes informações:
 
-a) Até 1 de Setembro do ano em causa: i) A superfície total objecto de pedidos da ajuda no caso: — do pagamento específico para o arroz previsto no artigo 73.º do Regulamento (CE) n.º 73/2009, — do prémio às proteaginosas previsto no artigo 79.º do Regulamento (CE) n.º 73/2009, — dos pagamentos por superfície para as frutas de casca rija previstos no artigo 82.º do Regulamento (CE) n.º 73/2009, discriminada por categoria de árvores de frutas de casca rija, — do pagamento específico para o algodão previsto no artigo 88.º do Regulamento (CE) n.º 73/2009, — do regime de pagamento único por superfície previsto no artigo 122.º do Regulamento (CE) n.º 73/2009; ii) O número total de pedidos no caso dos prémios «ovinos e caprinos» previstos no artigo 99.º do Regulamento (CE) n.º 73/2009, discriminado por tipo de fêmea e tipo de prémio;
+a) Até 1 de Setembro do ano em causa:
 
-i) A superfície total objecto de pedidos da ajuda no caso: — do pagamento específico para o arroz previsto no artigo 73.º do Regulamento (CE) n.º 73/2009, — do prémio às proteaginosas previsto no artigo 79.º do Regulamento (CE) n.º 73/2009, — dos pagamentos por superfície para as frutas de casca rija previstos no artigo 82.º do Regulamento (CE) n.º 73/2009, discriminada por categoria de árvores de frutas de casca rija, — do pagamento específico para o algodão previsto no artigo 88.º do Regulamento (CE) n.º 73/2009, — do regime de pagamento único por superfície previsto no artigo 122.º do Regulamento (CE) n.º 73/2009;
+i) A superfície total objecto de pedidos da ajuda no caso:
 
 — do pagamento específico para o arroz previsto no artigo 73.º do Regulamento (CE) n.º 73/2009,
 
@@ -20,9 +20,9 @@ ii) O número total de pedidos no caso dos prémios «ovinos e caprinos» previs
 
 b) Até 15 de Outubro do ano em causa, a superfície total determinada no caso do prémio às proteaginosas previsto no artigo 79.º do Regulamento (CE) n.º 73/2009;
 
-c) Até 31 de Janeiro do ano seguinte: i) A superfície total determinada utilizada para o cálculo do coeficiente de redução no caso: — do pagamento específico para o arroz previsto no artigo 73.º do Regulamento (CE) n.º 73/2009, discriminada por superfície e subsuperfície de base, — dos pagamentos por superfície para as frutas de casca rija previstos no artigo 82.º do Regulamento (CE) n.º 73/2009, discriminada por categoria de árvores de frutas de casca rija, — do pagamento específico para o algodão previsto no artigo 88.º do Regulamento (CE) n.º 73/2009, — do regime de pagamento único por superfície previsto no artigo 122.º do Regulamento (CE) n.º 73/2009; ii) O número total de bovinos machos que foram objecto de pedido do prémio especial previsto no artigo 110.º do Regulamento (CE) n.º 73/2009, discriminado por classe etária e categoria de animal (touro ou boi); iii) O número total de vacas que foram objecto de pedido do prémio por vaca em aleitamento previsto no artigo 111.º do Regulamento (CE) n.º 73/2009, discriminado em função dos regimes referidos no artigo 111.º, n.º 2, alíneas a) e b);
+c) Até 31 de Janeiro do ano seguinte:
 
-i) A superfície total determinada utilizada para o cálculo do coeficiente de redução no caso: — do pagamento específico para o arroz previsto no artigo 73.º do Regulamento (CE) n.º 73/2009, discriminada por superfície e subsuperfície de base, — dos pagamentos por superfície para as frutas de casca rija previstos no artigo 82.º do Regulamento (CE) n.º 73/2009, discriminada por categoria de árvores de frutas de casca rija, — do pagamento específico para o algodão previsto no artigo 88.º do Regulamento (CE) n.º 73/2009, — do regime de pagamento único por superfície previsto no artigo 122.º do Regulamento (CE) n.º 73/2009;
+i) A superfície total determinada utilizada para o cálculo do coeficiente de redução no caso:
 
 — do pagamento específico para o arroz previsto no artigo 73.º do Regulamento (CE) n.º 73/2009, discriminada por superfície e subsuperfície de base,
 

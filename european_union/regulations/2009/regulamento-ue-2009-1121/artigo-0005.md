@@ -4,7 +4,7 @@
 
 No caso de Malta, os pagamentos directos referidos no artigo 1.º, n.º 1, alíneas a), c), e) e g), só são concedidos em relação a superfícies de cada tipo de cultura que tenham sido objecto de pedidos respeitantes a um mínimo de 0,1 hectares, nos quais cada parcela cultivada exceda a dimensão mínima fixada pelo Estado-Membro, respeitado o limite previsto no artigo 13.º, n.º 9, do Regulamento (CE) n.º 1122/2009.
 
-No caso da Grécia, os pagamentos transitórios para as frutas e produtos hortícolas referidos no artigo 1.º, n.º 1, alínea g), só são concedidos em relação a superfícies de cada tipo de cultura que tenham sido objecto de pedidos respeitantes a um mínimo de 0,1 hectares, nos quais cada parcela cultivada exceda a dimensão mínima fixada pelo Estado-Membro, respeitado o limite previsto no artigo 13.º, n.º 9, do Regulamento (CE) n.º 1122/2009.
+No caso da Grécia e de Chipre, os pagamentos transitórios para as frutas e produtos hortícolas referidos no artigo 1.º, n.º 1, alínea g), só são concedidos em relação a superfícies de cada tipo de cultura que tenham sido objecto de pedidos respeitantes a um mínimo de 0,1 ha, nos quais cada parcela cultivada exceda a dimensão mínima fixada pelo Estado-Membro, respeitado o limite previsto no artigo 13.º, n.º 9, do Regulamento (CE) n.º 1122/2009.
 
 Nos casos da Bulgária, Letónia, Hungria e Polónia, o pagamento para as frutas de bagas referido no artigo 1.º, n.º 1, alínea g), só é concedido em relação a superfícies de cada tipo de cultura que tenham sido objecto de pedidos respeitantes a um mínimo de 0,1 hectares, nos quais cada parcela cultivada exceda a dimensão mínima fixada pelo Estado-Membro, respeitado o limite previsto no artigo 13.º, n.º 9, do Regulamento (CE) n.º 1122/2009.
 

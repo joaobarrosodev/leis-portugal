@@ -10,7 +10,7 @@ b) Uma referência aos passaportes ou documentos administrativos que acompanham 
 
 a) No caso dos touros, pelo menos 7 meses;
 
-b) No caso dos bois: i) na primeira classe etária, pelo menos 7 meses e não mais de 19 meses, ii) na segunda classe etária, pelo menos 20 meses.
+b) No caso dos bois:
 
 i) na primeira classe etária, pelo menos 7 meses e não mais de 19 meses,
 

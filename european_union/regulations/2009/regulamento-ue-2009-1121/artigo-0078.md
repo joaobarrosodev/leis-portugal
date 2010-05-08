@@ -8,7 +8,7 @@ Os Estados-Membros podem admitir que os pedidos sejam apresentados por terceiros
 
 Além dos requisitos do sistema integrado, os pedidos devem incluir:
 
-a) Em caso de concessão aquando do abate, um atestado do matadouro – ou qualquer outro documento emitido ou visado pelo matadouro que contenha, no mínimo, as mesmas informações – que precise: i) o nome e o endereço do matadouro (ou um código equivalente), ii) a data de abate e os números de identificação e de abate de cada animal, iii) relativamente aos vitelos, o peso-carcaça (excepto em caso de aplicação do artigo 79.º, n.º 4);
+a) Em caso de concessão aquando do abate, um atestado do matadouro – ou qualquer outro documento emitido ou visado pelo matadouro que contenha, no mínimo, as mesmas informações – que precise:
 
 i) o nome e o endereço do matadouro (ou um código equivalente),
 
@@ -16,7 +16,7 @@ ii) a data de abate e os números de identificação e de abate de cada animal,
 
 iii) relativamente aos vitelos, o peso-carcaça (excepto em caso de aplicação do artigo 79.º, n.º 4);
 
-b) Em caso de exportação dos animais para um país terceiro: i) o nome e o endereço do exportador (ou um código equivalente), ii) o número de identificação de cada animal, iii) a declaração de exportação, que deve precisar a idade, no caso dos animais nascidos depois de 1 de Janeiro de 1998, e, tratando-se de vitelos, excepto em caso de aplicação do artigo 79.º, n.º 4, o peso-vivo, que não pode exceder 300 quilogramas, iv) uma prova de saída dos animais do território aduaneiro da Comunidade, apresentada tal como previsto para as restituições à exportação.
+b) Em caso de exportação dos animais para um país terceiro:
 
 i) o nome e o endereço do exportador (ou um código equivalente),
 
