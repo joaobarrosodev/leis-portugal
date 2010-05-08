@@ -12,13 +12,13 @@
 
 26.º A inutilização ou o extravio de estampilhas, devidos a caso fortuito ou de força maior, só podem ser justificados em face de prova reconhecida em despacho ministerial proferido em processo administrativo, devendo ser comunicados à estância aduaneira competente, para efeitos de confirmação, até ao 2.º dia útil imediato ao da sua ocorrência.
 
-27.º Para efeitos do n.º 7 do artigo 93.º do Código dos Impostos Especiais de Consumo, os produtos de tabaco manufacturado podem ser objecto de comercialização e venda ao público dentro dos seguintes prazos:
+27.º Para efeitos do disposto no n.º 7 do artigo 93.º do Código dos Impostos Especiais de Consumo, os produtos de tabaco manufacturado podem ser objecto de comercialização e venda ao público dentro dos seguintes prazos:
 
-a) Maços de cigarros: até ao final do 3.º mês do ano seguinte àquele a que corresponde a estampilha aposta;
+a) Maço de cigarros, até ao final do 3.º mês do ano seguinte ao que corresponde a estampilha aposta;
 
-b) Cigarrilhas, tabaco de corte fino destinado a cigarros de enrolar e restantes tabacos de fumar - até ao final do ano seguinte ao que corresponde a estampilha aposta;
+b) Tabaco de corte fino destinado a cigarros de enrolar e restantes tabacos de fumar, até ao final do ano seguinte ao que corresponde a estampilha aposta;
 
-c) Charutos - até ao final do 5.º ano seguinte ao que corresponde a estampilha aposta.
+c) Charutos e cigarrilhas, até ao final do 5.º ano seguinte ao que corresponde a estampilha aposta.
 
 28.º Sem prejuízo do disposto na alínea a) do número anterior, os maços de cigarros que tenham apostas as estampilhas especiais abaixo indicadas podem ser objecto de comercialização e venda ao público dentro dos seguintes prazos:
 
@@ -33,6 +33,8 @@ b) Estampilha especial, aprovada pela presente portaria, respeitante ao ano econ
 31.º As Portarias n.os 443/90, de 16 de Junho, e 67/94, de 31 de Janeiro, vigoram até 31 de Dezembro de 2007, sendo revogadas com a entrada em vigor da presente portaria.
 
 32.º O modelo de estampilha referido no n.º 2 da presente portaria só poderá ser utilizado nas embalagens de produtos de tabaco manufacturado introduzidas no consumo a partir de 1 de Janeiro de 2008.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 250-A/2010 - Diário da República n.º 85/2010, 1º Suplemento, Série I de 2010-05-03](https://diariodarepublica.pt/dr/detalhe/portaria/250-a-2010-290668), em vigor a partir de 2010-05-08, produz efeitos a partir de 2010-05-04
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1415/2009 - Diário da República n.º 242/2009, Série I de 2009-12-16](https://diariodarepublica.pt/dr/detalhe/portaria/1415-2009-482075), em vigor a partir de 2009-12-21, produz efeitos a partir de 2009-12-17
 

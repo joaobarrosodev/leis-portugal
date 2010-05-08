@@ -10,14 +10,16 @@
 
 10.º Os requisitantes são informados pela INCM das quantidades de estampilhas fornecidas, consoante o caso, através de meio electrónico ou outra via expedita.
 
-11.º As estampilhas podem ser fornecidas em papel, na versão autocolante ou não autocolante:
+11.º As estampilhas podem ser fornecidas:
 
-a) Em maços de 500 unidades;
+a) Em maços de 500 unidades e em bobina de 30 000 unidades, na versão não autocolante;
 
-b) Em bobina de 30 000 unidades.
+b) Em folha de 60 unidades, na versão autocolante.
 
 12.º No caso da selagem na origem os requisitantes devem declarar, por transmissão electrónica de dados, a localização das instalações fabris a que se destinam as estampilhas.
 
 13.º As requisições e restantes obrigações declarativas que, nos termos da presente portaria, se processem por transmissão electrónica de dados podem ser efectuadas pelo próprio operador ou por um representante devidamente habilitado para o efeito.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 250-A/2010 - Diário da República n.º 85/2010, 1º Suplemento, Série I de 2010-05-03](https://diariodarepublica.pt/dr/detalhe/portaria/250-a-2010-290668), em vigor a partir de 2010-05-08, produz efeitos a partir de 2010-05-04
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1415/2009 - Diário da República n.º 242/2009, Série I de 2009-12-16](https://diariodarepublica.pt/dr/detalhe/portaria/1415-2009-482075), em vigor a partir de 2009-12-21, produz efeitos a partir de 2009-12-17
