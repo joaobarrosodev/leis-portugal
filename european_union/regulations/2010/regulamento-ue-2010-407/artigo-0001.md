@@ -1,0 +1,3 @@
+###### Artigo 1.º — Objectivo e âmbito de aplicação
+
+Tendo em vista a preservação da estabilidade financeira da União Europeia, o presente regulamento estabelece as condições e os procedimentos ao abrigo dos quais um apoio financeiro da União pode ser concedido a um Estado-Membro da área do euro que se encontra afectado ou seriamente ameaçado por perturbações severas de natureza económica ou financeira causadas por ocorrências excepcionais que não possa controlar, tomando em conta o mecanismo existente de apoio financeiro a médio prazo às balanças de pagamentos dos Estados-Membros que não tiverem adoptado o euro, como previsto no Regulamento (CE) n.º 332/2002.
