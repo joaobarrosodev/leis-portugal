@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2010-05-12 | Regulamento (UE) n. o 407/2010 do Conselho, de 11 de Maio de 2010 |
+| 2010-05-13 | leis-portugal (ato por identificar) |

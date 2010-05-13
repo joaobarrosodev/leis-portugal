@@ -24,4 +24,4 @@
 
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/193b261a-cee9-4355-a246-9dbaff63357d.0018.02/DOC_1#ntc1-L_2010118PT.01000101-E0001) Regulamento (CE) n.º 332/2002 do Conselho, de 18 de Fevereiro de 2002, que estabelece um mecanismo de apoio financeiro a médio prazo às balanças de pagamentos dos Estados-Membros ([JO L 53 de 23.2.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_053_R_TOC)).
+> ([^1^](http://publications.europa.eu/resource/cellar/77f7a889-a8e5-46d1-ac63-ace11a398bb0.0003.03/DOC_1#src.E0001)) Regulamento (CE) n.º 332/2002 do Conselho, de 18 de Fevereiro de 2002, que estabelece um mecanismo de apoio financeiro a médio prazo às balanças de pagamentos dos Estados-Membros (JO L 53 de 23.2.2002, p. 1).

@@ -4,12 +4,4 @@ O presente regulamento entra em vigor no dia seguinte ao da sua publicação no 
 
 O presente regulamento é obrigatório em todos os seus elementos e directamente aplicável em todos os Estados-Membros.
 
-Feito em Bruxelas, em 11 de Maio de 2010.
-
-***Pelo Conselho***
-
-***A Presidente***
-
-**Á. GONZÁLEZ-SINDE REIG**
-
 ---
