@@ -138,6 +138,8 @@
 
 [Artigo 44.º-A — Resolução alternativa de litígios](artigo-0044-a.md)
 
+[Artigo 44.º-B — Instituições em regime fundacional](artigo-0044-b.md)
+
 [Artigo 45.º — (Dúvidas)](artigo-0045.md)
 
 [Assinatura](assinatura.md)
