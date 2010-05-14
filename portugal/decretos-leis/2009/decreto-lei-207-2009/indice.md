@@ -24,7 +24,15 @@
 
 [Artigo 8.º — Regime transitório de recrutamento de professores coordenadores](artigo-0008.md)
 
+[Artigo 8.º-A — Regime transitório excepcional](artigo-0008-a.md)
+
 [Artigo 9.º — Regime transitório de recrutamento de professores adjuntos](artigo-0009.md)
+
+[Artigo 9.º-A — Regime de transição - Especialistas](artigo-0009-a.md)
+
+[Artigo 9.º-B — Regime de transição - Outras situações](artigo-0009-b.md)
+
+[Artigo 9.º-C — Disposição transitória](artigo-0009-c.md)
 
 [Artigo 10.º — Processos de avaliação do desempenho](artigo-0010.md)
 
@@ -45,6 +53,10 @@
 [Artigo 17.º — Republicação](artigo-0017.md)
 
 [Artigo 18.º — Entrada em vigor](artigo-0018.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo — (republicação do Decreto-Lei n.º 185/81, de 1 de Julho)](anexo/anexo.md)
 
 [Artigo 1.º — Âmbito](anexo/artigo-0001.md)
 
@@ -181,5 +193,7 @@
 [Artigo 44.º — Precedência](anexo/artigo-0044.md)
 
 [Artigo 44.º-A — Resolução alternativa de litígios](anexo/artigo-0044-a.md)
+
+[Artigo 44.º-B — Instituições em regime fundacional](anexo/artigo-0044-b.md)
 
 [Artigo 45.º — Dúvidas](anexo/artigo-0045.md)

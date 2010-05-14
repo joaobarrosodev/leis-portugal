@@ -1,6 +1,6 @@
 ###### Artigo 7.º — Regime de transição dos assistentes
 
-1 - A categoria de assistente, com as funções previstas no n.º 1 do artigo 3.º do Estatuto, na redacção anterior à do presente decreto-lei, subsiste enquanto existirem trabalhadores que para ela tenham transitado nos termos do presente artigo.
+1 - A categoria de assistente, com funções previstas no n.º 1 do artigo 3.º do Estatuto, na redacção anterior à do Decreto-Lei n.º 207/2009, de 31 de Agosto, subsiste enquanto existirem trabalhadores que para ela tenham transitado nos termos do presente Estatuto, continuando a considerar-se os seus titulares integrados em carreira.
 
 2 - Os assistentes com contrato em vigor na data de entrada em vigor do presente decreto-lei transitam, sem outras formalidades, para o regime de contrato de trabalho em funções públicas na modalidade de contrato a termo resolutivo certo, sem prejuízo do disposto nos números seguintes.
 
@@ -22,14 +22,16 @@ a) Têm direito ao regime de dedicação exclusiva até ao termo do contrato res
 
 b) Beneficiam do disposto nos n.os 5 e 6 do artigo 36.º e do artigo 37.º do Estatuto, na redacção anterior à do presente decreto-lei.
 
-6 - No período transitório a que se refere o n.º 4, para os docentes a que se refere o n.º 2 que, à data da entrada em vigor do presente decreto-lei, sejam titulares do grau de doutor e contem, pelo menos, cinco anos continuados de serviço em regime de dedicação exclusiva ou de tempo integral, os contratos:
+6 - Os actuais assistentes titulares do grau de doutor e que exerçam funções docentes em regime de tempo integral ou dedicação exclusiva há mais de 10 anos transitam, sem outras formalidades, para o regime de contrato de trabalho em funções públicas na modalidade de contrato por tempo indeterminado na categoria de professor-adjunto.
 
-a) São renovados por períodos de dois a quatro anos;
+7 - Os actuais assistentes titulares do grau de doutor e que exerçam funções docentes em regime de tempo integral ou dedicação exclusiva há mais de três anos e que ainda não tenham completado 10 anos de serviço docente nesse regime transitam, sem outras formalidades, para o regime de contrato de trabalho em funções públicas na modalidade de contrato por tempo indeterminado na categoria de professor-adjunto com um período experimental de cinco anos, findo o qual se seguirá o procedimento previsto no artigo 10.º-B do Estatuto, com as devidas adaptações.
 
-b) São automaticamente renovados, salvo decisão expressa em contrário do órgão legal e estatutariamente competente da instituição de ensino superior, proferida sobre proposta do órgão técnico-científico fundamentada em avaliação negativa da actividade desenvolvida, e comunicada ao interessado até 90 dias antes do termo.
-
-7 - No período transitório a que se refere o n.º 4, para os docentes a que se refere o n.º 2 que estejam ou venham a estar inscritos numa instituição de ensino superior para a obtenção do grau de doutor, em programa de doutoramento validado através de um processo de avaliação externa, e contem, pelo menos, cinco anos continuados de serviço em regime de dedicação exclusiva ou de tempo integral, os contratos:
+8 - No período transitório a que se refere o n.º 4, para os docentes a que se refere o n.º 2 que, no dia 15 de Novembro de 2009, estejam inscritos numa instituição de ensino superior para a obtenção do grau de doutor, em programa de doutoramento validado através de um processo de avaliação externa, e contem com mais de cinco anos continuados de serviço em regime de dedicação exclusiva ou de tempo integral, os contratos:
 
 a) São inicialmente renovados pelo período de dois anos;
 
-b) São obrigatoriamente renovados por mais um período de dois anos, salvo decisão expressa em contrário do órgão legal e estatutariamente competente da instituição de ensino superior, proferida sobre proposta do órgão técnico-científico fundamentada em avaliação negativa da actividade desenvolvida, e comunicada ao interessado até 90 dias antes do termo.
+b) São obrigatoriamente renovados por mais dois períodos de dois anos, na respectiva categoria, salvo se o órgão máximo da instituição de ensino superior, sob proposta fundamentada aprovada por maioria dos membros em efectividade de funções de categoria superior e de categoria igual desde que não se encontrem em período experimental, do órgão legal e estatutariamente competente da instituição de ensino superior, decidir no sentido da sua cessação, sendo esta decisão comunicada ao interessado até 90 dias antes do termo do contrato.
+
+9 - Após a obtenção do grau de doutor, dentro do período da vigência dos contratos referidos nas alíneas do número anterior, os docentes transitam, sem outras formalidades, para o regime de contrato de trabalho em funções públicas na modalidade de contrato por tempo indeterminado na categoria de professor-adjunto, com um período experimental de cinco anos, findo o qual se seguirá o procedimento previsto no artigo 10.º-B do Estatuto, com as devidas adaptações.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 7/2010 - Diário da República n.º 93/2010, Série I de 2010-05-13](https://diariodarepublica.pt/dr/detalhe/lei/7-2010-615030), em vigor a partir de 2010-05-14

@@ -15,3 +15,5 @@ a) Se o professor não obteve o grau de doutor ou o título de especialista na �
 b) Se o professor obteve o grau de doutor ou o título de especialista na área ou área disciplinares para que foi aberto o concurso é contratado por tempo indeterminado com um período experimental de dois anos, ao qual é aplicável o disposto no artigo 10.º-B do Estatuto.
 
 4 - Findo o prazo a que se refere o n.º 2, se o professor entregou a tese para a obtenção do grau de doutor e ainda não realizou as provas, ou se requereu as provas para a obtenção do título de especialista e ainda não as realizou, o contrato é prorrogado até à realização das mesmas, sendo então aplicado o disposto no número anterior.
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 7/2010 - Diário da República n.º 93/2010, Série I de 2010-05-13](https://diariodarepublica.pt/dr/detalhe/lei/7-2010-615030), em vigor a partir de 2010-05-14
