@@ -240,6 +240,8 @@
 
 [Artigo 85.º — Votação nominal justificada](artigo-0085.md)
 
+[Artigo 85.º-A — Instituições em regime fundacional](artigo-0085-a.md)
+
 [Artigo 86.º — (Regime de instalação)](artigo-0086.md)
 
 ### Capítulo VII — Disposições finais e transitórias

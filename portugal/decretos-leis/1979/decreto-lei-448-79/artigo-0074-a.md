@@ -6,7 +6,7 @@
 
 a) Orientação, visando a melhoria da qualidade do desempenho dos docentes;
 
-b) Consideração de todas as vertentes da actividade dos docentes enunciadas no artigo 4.º;
+b) Consideração de todas as vertentes da actividade dos docentes enunciadas no artigo 4.º, na medida em que elas lhes tenham, em conformidade com a lei e o Estatuto, estado afectas no período a que se refere a avaliação;
 
 c) Consideração da especificidade de cada área disciplinar;
 
@@ -28,6 +28,10 @@ l) Homologação dos resultados da avaliação do desempenho pelo dirigente máx
 
 m) Previsão da audiência prévia dos interessados;
 
-n) Previsão da possibilidade de os interessados impugnarem judicialmente, nos termos gerais, o acto de homologação e a decisão sobre a reclamação.
+n) Previsão da possibilidade de os interessados impugnarem judicialmente, nos termos gerais, o acto de homologação e a decisão sobre a reclamação;
+
+o) Aplicação do regime de garantias de imparcialidade previsto nos artigos 44.º a 51.º do Código do Procedimento Administrativo e consagrado no presente Estatuto para concursos.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 8/2010 - Diário da República n.º 93/2010, Série I de 2010-05-13](https://diariodarepublica.pt/dr/detalhe/lei/8-2010-615031), em vigor a partir de 2010-05-14
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 205/2009 - Diário da República n.º 168/2009, Série I de 2009-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2009-488485), em vigor a partir de 2009-09-01
