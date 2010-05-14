@@ -1,39 +1,71 @@
 ## ANEXO II
 
-Os tribunais ou as autoridades competentes a que deve ser apresentado o requerimento mencionado no artigo 39.o são as seguintes:
+Tribunais ou autoridades competentes a quem deve ser apresentado o requerimento mencionado no artigo 39.º:
 
-- na Bélgica, o "Tribunal de première instance" ou "Rechtbank van eerste aanleg" ou "erstinstanzliches Gericht",
+— na Bélgica, o *«tribunal de première instance»* ou *«rechtbank van eerste aanleg»* ou *«erstinstanzliches Gericht»*,
 
-- na Alemanha, o presidente de uma câmara do "Landgericht",
+— na Bulgária, o *«окръжния съд»*,
 
-- na Grécia, "Μονομελές Πρωτοδικείο",
+— na República Checa, o *«okresní soud»* ou o *«soudní exekutor»*,
 
-- em Espanha, o "Juzgado de Primera Instancia",
+— na Alemanha:
 
-- em França, o presidente do "Tribunal de grande instance",
+a) o presidente de uma câmara do *«Landgericht»*;
 
-- na Irlanda, o "High Court",
+b) um notário, no âmbito de um procedimento de declaração de executoriedade de um acto autêntico,
 
-- em Itália, a "Corte d'appello",
+— na Estónia, o *«maakohus»* (tribunal de condado),
 
-- no Luxemburgo, o presidente do "Tribunal d'arrondissement",
+— na Grécia, o *«Μονομελές Πρωτοδικείο»*,
 
-- nos Países Baixos, o presidente de "Arrondissementsrechtbank",
+— em Espanha, o *«Juzgado de Primera Instancia»*,
 
-- na Áustria, o "Bezirksgericht",
+— em França:
 
-- em Portugal, o "Tribunal de Comarca",
+a) o *«greffier en chef du tribunal de grande instance»*;
 
-- na Finlândia, o "käräjäoikeus/tingsrätt",
+b) o *«président de la chambre départementale des notaires»*, no caso de um pedido de declaração de executoriedade de um acto notarial autêntico,
 
-- na Suécia, o "Svea hovrätt",
+— na Irlanda, o *«High Court»*,
 
-- no Reino Unido:
+— em Itália, o *«Corte d'appello»*,
 
-a) na Inglaterra e no País de Gales, o "High Court of Justice", ou, tratando-se de decisão em matéria de obrigação alimentar, o "Magistrates' Court", por intermédio do "Secretary of State",
+— em Chipre, o *«Επαρχιακό Δικαστήριο»* ou, tratando-se de decisão em matéria de obrigações alimentares, o *«Οικογενειακό Δικαστήριο»*,
 
-b) na Escócia, o "Court of Session", ou, tratando-se de decisão em matéria de obrigação alimentar, o "Sheriff Court", por intermédio do "Secretary of State",
+— na Letónia, o *«rajona (pilsētas) tiesa»*,
 
-c) na Irlanda do Norte, o "High Court of Justice", ou, tratando-se de decisão em matéria de obrigação alimentar, o "Magistrates' Court", por intermédio do "Secretary of State",
+— na Lituânia, o *«Lietuvos apeliacinis teismas»*,
 
-d) em Gibraltar, o Supremo Tribunal de Gibraltar, ou, tratando-se de decisão em matéria de obrigação alimentar, o "Magistrates' Court", por intermédio do "Attorney General" de Gibraltar.
+— no Luxemburgo, o presidente do *«Tribunal d'arrondissement»*,
+
+— na Hungria, o *«megyei bíróság székhelyén működő helyi bíróság»* e, em Budapeste, o *«Budai Központi Kerületi Bíróság»*,
+
+— em Malta, o *«Prim' Awla tal-Qorti Ċivili»* ou *«Qorti tal-Maġistrati ta' Għawdex fil-ġurisdizzjoni superjuri tagħha»* ou, tratando-se de decisão em matéria de obrigação alimentar, o *«Reġistratur tal-Qorti»*, por intermédio do *«Ministru responsabbli għall-Ġustizzja»*,
+
+— nos Países Baixos, o *«voorzieningenrechter van de rechtbank»*,
+
+— na Áustria, o *«Bezirksgericht»*,
+
+— na Polónia, o *«sąd okręgowy»*,
+
+— em Portugal, o Tribunal de Comarca,
+
+— na Roménia, o *«Tribunal»*,
+
+— na Eslovénia, o *«okrožno sodišče»*,
+
+— na Eslováquia, o *«okresný súd»*,
+
+— na Finlândia, o *«käräjäoikeus/tingsrätt»*,
+
+— na Suécia, o *«Svea hovrätt»*,
+
+— no Reino Unido:
+
+a) em Inglaterra e no País de Gales, o *«High Court of Justice»* ou, tratando-se de decisão em matéria de obrigação alimentar, o *«Magistrates' Court»*, por intermédio do *«Secretary of State»*;
+
+b) na Escócia, o *«Court of Session»* ou, tratando-se de decisão em matéria de obrigação alimentar, o *«Sheriff Court»*, por intermédio do *«Secretary of State»*;
+
+c) na Irlanda do Norte, o *«High Court of Justice»* ou, tratando-se de decisão em matéria de obrigação alimentar, o *«Magistrates' Court»*, por intermédio do *«Secretary of State»*;
+
+d) em Gibraltar, o *«Supreme Court of Gibraltar»* ou, tratando-se de decisão em matéria de obrigação alimentar, o *«Magistrates' Court»*, por intermédio do *«Attorney General»* de Gibraltar.

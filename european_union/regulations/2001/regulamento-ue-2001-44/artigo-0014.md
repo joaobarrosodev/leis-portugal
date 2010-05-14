@@ -1,6 +1,6 @@
 ###### Artigo 14.º
 
-Os riscos a que se refere o ponto 5 do artigo 13.o são os seguintes:
+Os riscos a que se refere o ponto 5 do artigo 13.º são os seguintes:
 
 1. Qualquer dano:
 
@@ -18,4 +18,4 @@ b) Pela perda ou pelos danos causados em mercadorias durante um transporte, nos 
 
 4. Qualquer risco ligado acessoriamente a um dos indicados nos pontos 1 a 3;
 
-5. Independentemente dos pontos 1 a 4 acima, todos os "grandes riscos" tal como definidos na Directiva 73/239/CEE do Conselho(7), alterada pelas Directivas 88/357/CEE(8) e 90/618/CEE(9), com as respectivas alterações em vigor.
+5. Independentemente dos pontos 1 a 4 acima, todos os «grandes riscos» tal como definidos na Directiva 73/239/CEE do Conselho ([^7^](http://publications.europa.eu/resource/cellar/84c04f49-bfdc-4d14-ad72-24246d243a62.0018.04/DOC_1#E0007)), alterada pelas Directivas 88/357/CEE ([^8^](http://publications.europa.eu/resource/cellar/84c04f49-bfdc-4d14-ad72-24246d243a62.0018.04/DOC_1#E0008)) e 90/618/CEE ([^9^](http://publications.europa.eu/resource/cellar/84c04f49-bfdc-4d14-ad72-24246d243a62.0018.04/DOC_1#E0009)), com as respectivas alterações em vigor.

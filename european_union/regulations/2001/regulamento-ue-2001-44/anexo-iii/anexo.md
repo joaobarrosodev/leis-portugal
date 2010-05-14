@@ -1,47 +1,73 @@
 ## ANEXO III
 
-Os tribunais dos Estados-Membros onde devem ser interpostos os recursos previstos no n.o 2 do artigo 43.o são os seguintes:
+Tribunais dos Estados-Membros onde devem ser interpostos os recursos previstos no artigo 43.º, n.º 2:
 
-- na Bélgica:
+— na Bélgica:
 
-a) no que se refere ao recurso do requerido: o "Tribunal de première instance" ou "Rechtbank van eerste aanleg" ou "erstinstanzliches Gericht",
+a) no que se refere ao recurso do requerido: o «tribunal de première instance» ou «rechtbank van eerste aanleg» ou «erstinstanzliches Gericht»;
 
-b) no que se refere ao recurso do requerente: a "Cour d'appel" ou "Hof van beroep",
+b) no que se refere ao recurso do requerente: a «Cour d’appel» ou «hof van beroep»,
 
-- na Alemanha, o "Oberlandesgericht",
+— na Bulgária, o «Апелативен съд — София»,
 
-- na Grécia, o "Εφετείο",
+— na República Checa, o tribunal de segunda instância, por intermédio do tribunal de primeira instância,
 
-- em Espanha, a "Audiencia Provincial",
+— na Alemanha, o «Oberlandesgericht»,
 
-- em França, a "Cour d'appel",
+— na Estónia, o «ringkonnakohus»,
 
-- na Irlanda, o "High Court",
+— na Grécia, o «Εφετείο»,
 
-- em Itália, a "Corte d'appello",
+— em Espanha, o «Juzgado de Primera Instancia» que proferiu a decisão recorrida, devendo a «Audiencia Provincial» pronunciar-se sobre o recurso,
 
-- no Luxemburgo, a "Cour supérieure de justice", decidindo em matéria civil,
+— em França:
 
-- nos Países Baixos:
+a) a «cour d'appel», relativamente a decisões que deferem o pedido;
 
-a) para o requerido: o "Arrondissementsrechtbank",
+b) o juiz-presidente do «tribunal de grande instance», relativamente às decisões que indeferem o pedido,
 
-b) para o requerente: o "Gerechtshof",
+— na Irlanda, o «High Court»,
 
-- na Áustria, o "Bezirksgericht",
+— na Islândia, o «heradsdomur»,
 
-- em Portugal, o "Tribunal de Relação",
+— em Itália, o «Corte d'appello»,
 
-- na Finlândia, o "hovioikeus/hovrätt",
+— em Chipre, o «Επαρχιακό Δικαστήριο» ou, tratando-se de decisão em matéria de obrigação alimentar, o «Οικογενειακό Δικαστήριο»,
 
-- na Suécia, o "Svea hovrätt",
+— na Letónia, o «Apgabaltiesa», por intermédio do «rajona (pilsētas) tiesa»,
 
-- no Reino Unido:
+— na Lituânia, o «Lietuvos apeliacinis teismas»,
 
-a) na Inglaterra e no País de Gales, o "High Court of Justice", ou, tratando-se de decisão em matéria de obrigação alimentar, o "Magistrates' Court",
+— no Luxemburgo, a «Cour supérieure de justice», decidindo em matéria civil,
 
-b) na Escócia, o "Court of Session", ou, tratando-se de decisão em matéria de obrigação alimentar, o "Sheriff Court",
+— na Hungria, o tribunal local situado na sede do tribunal de condado (em Budapeste, o tribunal central distrital de Buda); o recurso é apreciado pelo tribunal de condado (em Budapeste, o supremo tribunal),
 
-c) na Irlanda do Norte, o "High Court of Justice", ou, tratando-se de decisão em matéria de obrigação alimentar, o "Magistrates' Court",
+— em Malta, o «Qorti ta′ l-Appell», segundo o procedimento previsto em matéria de recursos no «Kodiċi ta′ Organizzazzjoni u Procedura Ċivili – Kap.12» ou, tratando-se de decisão em matéria de obrigação alimentar, pelo «ċitazzjoni» por intermédio do «Prim′ Awla tal-Qorti ivili jew il-Qorti tal-Maġistrati ta′ Għawdex fil-ġurisdizzjoni superjuri tagħha»,
 
-d) em Gibraltar, o Supremo Tribunal de Gibraltar, ou, tratando-se de decisão em matéria de obrigação alimentar, o "Magistrates' Court".
+— nos Países Baixos, o «rechtbank»,
+
+— na Áustria, o «Landesgericht» por intermédio do «Bezirksgericht»,
+
+— na Polónia, o «sąd apelacyjny» por intermédio do «sąd okręgowy»,
+
+— em Portugal, o Tribunal da Relação é o tribunal competente. Os recursos são interpostos, nos termos da legislação nacional em vigor, por meio de requerimento dirigido ao tribunal que proferiu a decisão recorrida,
+
+— na Roménia, o «Curte de Apel»,
+
+— na Eslovénia, o «okrožno sodišče»,
+
+— na Eslováquia, o tribunal de segunda instância por intermédio do tribunal de primeira instância cuja decisão é recorrida,
+
+— na Finlândia, o «hovioikeus/hovrät»,
+
+— na Suécia, o «Svea hovrätt»,
+
+— no Reino Unido:
+
+a) em Inglaterra e no País de Gales, o «High Court of Justice» ou, tratando-se de decisão em matéria de obrigação alimentar, o «Magistrates′ Court»,
+
+b) na Escócia, o «Court of Session» ou, tratando-se de decisão em matéria de obrigação alimentar, o «Sheriff Court»,
+
+c) na Irlanda do Norte, o «High Court of Justice» ou, tratando-se de decisão em matéria de obrigação alimentar, o «Magistrates′ Court»,
+
+d) Em Gibraltar, o «Supreme Court of Gibraltar» ou, tratando-se de decisão em matéria de obrigação alimentar, o «Magistrates′ Court».

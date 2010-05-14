@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2001-01-16 | Regulamento (CE) n.° 44/2001 do Conselho, de 22 de Dezembro de 2000 |
+| 2010-05-14 | M1 e mais 7 atos |
