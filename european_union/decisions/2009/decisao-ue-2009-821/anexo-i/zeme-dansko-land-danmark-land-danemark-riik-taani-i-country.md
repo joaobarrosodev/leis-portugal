@@ -12,7 +12,7 @@
 | Centre 2 | HC-T(FR)(1)(2) |  |  |  |  |
 | Billund | DK BLL 4 | A |  | HC-T(1)(2), NHC(2) | U, E, O |
 | [▼M2](http://publications.europa.eu/resource/celex/32009D0870) |  |  |  |  |  |
-| København | DK CPH 4 | A | Centre 1, SAS 1 (North) | HC(1)(2), NHC (*) |  |
+| København | DK CPH 4 | A | [**►M3**](http://publications.europa.eu/resource/celex/32010D0277) Centre 1, SAS 1 (North)**◄** | HC(1)(2), NHC (*) |  |
 | Centre 2, SAS 2 (East) | HC (*), NHC(2) |  |  |  |  |
 | Centre 3 |  | U, E, O |  |  |  |
 | Centre 4 | HC(2) |  |  |  |  |

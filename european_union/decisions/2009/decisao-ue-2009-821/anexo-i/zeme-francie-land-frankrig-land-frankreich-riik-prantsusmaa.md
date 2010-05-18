@@ -5,7 +5,8 @@
 | Bordeaux | FR BOD 4 | A |  | HC-T(1), HC-NT, NHC |  |
 | Bordeaux | FR BOD 1 | P |  | HC-NT |  |
 | Boulogne | FR BOL 1 | P |  | HC-T(1)(3), HC-NT(1)(3) |  |
-| Brest | FR BES 4 | A |  | HC-T(CH)(1)(2) |  |
+| [▼M3](http://publications.europa.eu/resource/celex/32010D0277) ————— |  |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Brest | FR BES 1 | P |  | HC-T(FR)(1), NHC-T(FR) |  |
 | Châteauroux-Déols | FR CHR 4 | A |  | HC-T(2) |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32009D0870) ————— |  |  |  |  |  |
@@ -18,13 +19,19 @@
 | EFBS | HC-T(FR)(1)(2) |  |  |  |  |
 | Fécamp | HC-NT(6), NHC-NT(6) |  |  |  |  |
 | Lorient | FR LRT 1 | P | CCIM | NHC-NT(4) |  |
-| Lyon-Saint Exupéry | FR LIO 4 | A |  | HC-T(1), HC-NT, NHC | O |
+| [▼M3](http://publications.europa.eu/resource/celex/32010D0277) |  |  |  |  |  |
+| Lyon-Saint Exupéry | FR LIO 4 | A |  | HC-T(1), HC-NT, NHC |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Marseille Port (15) | FR MRS 1 | P | Hangar 14 |  | E |
 | STEF | HC-T(1)(2), HC-NT(2) |  |  |  |  |
 | Marseille – Fos-sur-Mer | FR FOS 1 | P |  | HC-T(1), HC-NT, NHC |  |
-| Marseille aéroport | FR MRS 4 | A |  | HC-T(1), HC-NT | O |
+| [▼M3](http://publications.europa.eu/resource/celex/32010D0277) |  |  |  |  |  |
+| Marseille Aéroport | FR MRS 4 | A |  | HC-T(1), HC-NT |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Nantes – Saint-Nazaire | FR NTE 1 | P |  | HC-T(1), HC-NT, NHC-NT |  |
-| Nice | FR NCE 4 | A |  | HC-T(CH)(1)(2) | O |
+| [▼M3](http://publications.europa.eu/resource/celex/32010D0277) |  |  |  |  |  |
+| Nice | FR NCE 4 | A |  | HC-T(CH) (1) (2) | O (14) |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Orly | FR ORY 4 | A | SFS | HC-T(1)(2), HC-NT(2), NHC |  |
 | Réunion Port Réunion | FR LPT 1 | P |  | HC(1), NHC |  |
 | Réunion Roland-Garros | FR RUN 4 | A |  | HC(1), NHC | O |

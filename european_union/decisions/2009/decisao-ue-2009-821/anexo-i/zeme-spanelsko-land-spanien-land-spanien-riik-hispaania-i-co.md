@@ -8,9 +8,13 @@
 | Animales |  | U, E, O |  |  |  |
 | Alicante | ES ALC 4 | A |  | HC(2), NHC(2) | O |
 | Alicante | ES ALC 1 | P |  | HC, NHC-NT |  |
-| Almería (*) | ES LEI 4 | A |  | HC(2), NHC(2) (*) | O (*) |
+| [▼M3](http://publications.europa.eu/resource/celex/32010D0277) |  |  |  |  |  |
+| Almeria (*) | ES LEI 4 | A |  | HC(2) (*), NHC(2) (*) | O (*) |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Almería | ES LEI 1 | P |  | HC, NHC-NT |  |
-| Asturias | ES AST 4 | A |  | HC(2) |  |
+| [▼M3](http://publications.europa.eu/resource/celex/32010D0277) |  |  |  |  |  |
+| Asturias (*) | ES AST 4 | A |  | HC(2) (*) |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Barcelona | ES BCN 4 | A | Iberia | HC(2), NHC-T(CH)(2), NHC-NT(2) | O |
 | Flightcare | HC(2), NHC(2) | O |  |  |  |
 | Barcelona | ES BCN 1 | P |  | HC, NHC |  |
@@ -34,7 +38,9 @@
 | Málaga | ES AGP 4 | A |  | HC(2), NHC(2) | O |
 | Málaga | ES AGP 1 | P |  | HC, NHC | U, E, O |
 | Marín | ES MAR 1 | P |  | HC, NHC-T(FR), NHC-NT |  |
-| Palma de Mallorca | ES PMI 4 | A |  | HC-NT(2), HC-T(CH)(2), HC-T(FR)(2) (*) NHC-NT(2), NHC-T(CH)(2), NHC-T(FR)(2) (*) | O |
+| [▼M3](http://publications.europa.eu/resource/celex/32010D0277) |  |  |  |  |  |
+| Palma de Mallorca | ES PMI 4 | A |  | HC(2), NHC(2) | O |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Santa Cruz de Tenerife | ES SCT 1 | P | Dársena | HC |  |
 | Dique | NHC | U, E, O |  |  |  |
 | Santander | ES SDR 4 | A |  | HC(2), NHC(2) |  |
@@ -61,6 +67,8 @@
 | Vilagarcía–Ribeira–Caramiñal | ES RIB 1 | P | Vilagarcía | HC(2), NHC(2)(11) |  |
 | Ribeira | HC |  |  |  |  |
 | Caramiñal | HC |  |  |  |  |
-| Vitoria | ES VIT 4 | A | Productos | HC(2), NHC-NT(2), NHC-T(CH) |  |
+| [▼M3](http://publications.europa.eu/resource/celex/32010D0277) |  |  |  |  |  |
+| Vitoria | ES VIT 4 | A | Productos | HC(2), NHC-NT(2), NHC-T(CH)(2) |  |
 | Animales |  | U, E, O |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Zaragoza | ES ZAZ 4 | A |  | HC(2) |  |
