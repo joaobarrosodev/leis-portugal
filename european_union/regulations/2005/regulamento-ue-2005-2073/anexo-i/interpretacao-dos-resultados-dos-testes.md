@@ -2,7 +2,7 @@
 
 Os limites indicados referem-se a cada unidade de amostra testada, salvo no caso dos testes de *E. coli* em moluscos bivalves vivos e equinodermes, tunicados e gastrópodes vivos, em que o limite se refere a uma amostra colectiva.
 
-Os resultados dos testes revelam a qualidade microbiológica do lote testado ([^16^](http://publications.europa.eu/resource/cellar/41ae5245-3124-4cc1-9239-c740bc24c32a.0017.03/DOC_1#E0035)).
+Os resultados dos testes revelam a qualidade microbiológica do lote testado ([^16^](http://publications.europa.eu/resource/cellar/283cab43-8887-4321-9e16-32f4c8ad81e9.0017.03/DOC_1#E0035)).
 
 *L. monocytogenes* em alimentos prontos para consumo destinados a lactentes e a fins medicinais específicos:
 

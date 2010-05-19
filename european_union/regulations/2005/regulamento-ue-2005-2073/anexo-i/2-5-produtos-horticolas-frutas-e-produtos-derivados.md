@@ -1,6 +1,6 @@
 ### 2.5. Produtos hortícolas, frutas e produtos derivados
 
-| Categoria de alimentos | Microrganismos | Plano de amostragem [(^1^)](http://publications.europa.eu/resource/cellar/41ae5245-3124-4cc1-9239-c740bc24c32a.0017.03/DOC_1#E0059) | Limites | Método de análise de referência [(^2^)](http://publications.europa.eu/resource/cellar/41ae5245-3124-4cc1-9239-c740bc24c32a.0017.03/DOC_1#E0060) | Fase em que o critério se aplica | Medidas em caso de resultados insatisfatórios |  |  |
+| Categoria de alimentos | Microrganismos | Plano de amostragem [(^1^)](http://publications.europa.eu/resource/cellar/283cab43-8887-4321-9e16-32f4c8ad81e9.0017.03/DOC_1#E0059) | Limites | Método de análise de referência [(^2^)](http://publications.europa.eu/resource/cellar/283cab43-8887-4321-9e16-32f4c8ad81e9.0017.03/DOC_1#E0060) | Fase em que o critério se aplica | Medidas em caso de resultados insatisfatórios |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | n | c | m | M |  |  |  |  |  |
 | 2.5.1. Frutas e produtos hortícolas pré-cortados (prontos para consumo) | *E. coli* | 5 | 2 | 100 ufc/g | 1 000 ufc/g | ISO 16649-1 ou 2 | Processo de fabrico | Melhoria da higiene na produção e da selecção de matérias-primas |

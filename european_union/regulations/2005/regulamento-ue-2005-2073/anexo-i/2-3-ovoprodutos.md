@@ -1,6 +1,6 @@
 ### 2.3. Ovoprodutos
 
-| Categoria de alimentos | Microrganismos | Plano de amostragem [(^1^)](http://publications.europa.eu/resource/cellar/41ae5245-3124-4cc1-9239-c740bc24c32a.0017.03/DOC_1#E0055) | Limites | Método de análise de referência [(^2^)](http://publications.europa.eu/resource/cellar/41ae5245-3124-4cc1-9239-c740bc24c32a.0017.03/DOC_1#E0056) | Fase em que o critério se aplica | Medidas em caso de resultados insatisfatórios |  |  |
+| Categoria de alimentos | Microrganismos | Plano de amostragem [(^1^)](http://publications.europa.eu/resource/cellar/283cab43-8887-4321-9e16-32f4c8ad81e9.0017.03/DOC_1#E0055) | Limites | Método de análise de referência [(^2^)](http://publications.europa.eu/resource/cellar/283cab43-8887-4321-9e16-32f4c8ad81e9.0017.03/DOC_1#E0056) | Fase em que o critério se aplica | Medidas em caso de resultados insatisfatórios |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | n | c | m | M |  |  |  |  |  |
 | 2.3.1. Ovoprodutos | *Enterobacteriaceae* | 5 | 2 | 10 ufc/g ou ml | 100 ufc/g ou ml | ISO 21528-2 | Fim do processo de fabrico | Verificação da eficácia do tratamento térmico e prevenção da recontaminação |
