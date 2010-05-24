@@ -154,6 +154,8 @@ Foi ouvido o Conselho Nacional do Mercado de Valores Mobiliários e, individualm
 
 Assim, no uso da autorização legislativa concedida pela Lei n.º 106/99, de 26 de Julho, e nos termos das alíneas a) e b) do n.º 1 do artigo 198.º da Constituição, o Governo decreta, para valer como lei geral da República, o seguinte:
 
+> Alterado pelo/a [Decreto-Lei n.º 49/2010 - Diário da República n.º 97/2010, Série I de 2010-05-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2010-614975), em vigor a partir de 2010-05-24
+
 > Alterado pelo/a [Decreto-Lei n.º 185/2009 - Diário da República n.º 155/2009, Série I de 2009-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-2009-493506), em vigor a partir de 2009-08-17
 
 > Alterado pelo/a Artigo 11.º do/a [Lei n.º 28/2009 - Diário da República n.º 117/2009, Série I de 2009-06-19](https://diariodarepublica.pt/dr/detalhe/lei/28-2009-494791), em vigor a partir de 2009-06-20

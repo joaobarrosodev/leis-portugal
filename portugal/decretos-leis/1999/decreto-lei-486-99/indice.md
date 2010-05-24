@@ -112,11 +112,23 @@
 
 [Artigo 21.º-A — Equivalência](anexo/artigo-0021-a.md)
 
+[Artigo 21.º-B — Convocatória](anexo/artigo-0021-b.md)
+
+[Artigo 21.º-C — Informação prévia à assembleia geral](anexo/artigo-0021-c.md)
+
 #### Secção III — Deliberações sociais
 
 [Artigo 22.º — Voto por correspondência](anexo/artigo-0022.md)
 
 [Artigo 23.º — Procuração](anexo/artigo-0023.md)
+
+[Artigo 23.º-A — Direito a requerer a convocatória](anexo/artigo-0023-a.md)
+
+[Artigo 23.º-B — Inclusão de assuntos na ordem do dia e apresentação de propostas de deliberação](anexo/artigo-0023-b.md)
+
+[Artigo 23.º-C — Participação e votação na assembleia geral](anexo/artigo-0023-c.md)
+
+[Artigo 23.º-D — Acta da assembleia geral](anexo/artigo-0023-d.md)
 
 [Artigo 24.º — Suspensão de deliberação social](anexo/artigo-0024.md)
 
