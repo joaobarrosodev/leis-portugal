@@ -2,7 +2,7 @@
 
 1 - Não são admitidas contribuições de indústria.
 
-2 - Nas entradas em dinheiro só pode ser diferida a realização de 70% do valor nominal das acções; não pode ser diferido o pagamento do prémio de emissão, quando previsto.
+2 - Nas entradas em dinheiro só pode ser diferida a realização de 70 % do valor nominal ou do valor de emissão das acções, não podendo ser diferido o prémio de emissão, quando previsto.
 
 3 - A soma das entradas em dinheiro já realizadas deve ser depositada em instituição de crédito, numa conta aberta em nome da futura sociedade, até ao momento da celebração do contrato.
 
@@ -17,6 +17,8 @@ b) Depois de celebrado o contrato, caso os accionistas autorizem os administrado
 c) Para liquidação provocada pela inexistência ou nulidade do contrato ou pela falta do registo;
 
 d) Para a restituição prevista nos artigos 279.º, n.º 6, alínea h), e 280.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 49/2010 - Diário da República n.º 97/2010, Série I de 2010-05-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2010-614975), em vigor a partir de 2010-05-24
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
 

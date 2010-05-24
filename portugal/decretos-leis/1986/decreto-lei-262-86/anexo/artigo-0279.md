@@ -2,7 +2,7 @@
 
 1 - A constituição de sociedade anónima com apelo a subscrição pública de acções deve ser promovida por uma ou mais pessoas que assumem a responsabilidade estabelecida nesta lei.
 
-2 - Os promotores devem subscrever e realizar integralmente acções cujos valores nominais somem, pelo menos, o capital mínimo prescrito no artigo 276.º, n.º 3; essas acções são inalienáveis durante dois anos a contar do registo definitivo da sociedade e os negócios obrigacionais celebrados durante esse tempo sobre alienação ou oneração de tais acções são nulos.
+2 - Os promotores devem subscrever e realizar integralmente acções cuja soma dos valores nominais ou cuja soma dos valores de emissão de cada acção perfaçam, pelo menos, o capital mínimo prescrito no n.º 3 do artigo 276.º, sendo essas acções inalienáveis durante dois anos a contar do registo definitivo da sociedade e os negócios obrigacionais celebrados durante esse tempo sobre oneração ou alienação de acções nulos.
 
 3 - Os promotores devem elaborar o projecto completo de contrato de sociedade e requerer o seu registo provisório.
 
@@ -32,7 +32,7 @@ h) O montante da entrada a efectuar na altura da subscrição, o prazo e o modo 
 
 8 - Aos promotores não pode ser atribuída outra vantagem além da reserva de uma percentagem não superior a um décimo dos lucros líquidos da sociedade, por tempo não excedente a um terço da duração desta e nunca superior a cinco anos, a qual não poderá ser paga sem se acharem aprovadas as contas anuais.
 
-9 - (Revogado).
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 49/2010 - Diário da República n.º 97/2010, Série I de 2010-05-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2010-614975), em vigor a partir de 2010-05-24
 
 > Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 486/99 - Diário da República n.º 265/1999, Série I-A de 1999-11-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/486-1999-682983), em vigor a partir de 2000-03-01
 

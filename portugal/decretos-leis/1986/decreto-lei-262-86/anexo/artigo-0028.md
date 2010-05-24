@@ -14,11 +14,15 @@ c) Avaliar os bens, indicando os critérios utilizados para a avaliação;
 
 d) Declarar se os valores encontrados atingem ou não o valor nominal da parte, quota ou acções atribuídas aos sócios que efectuaram tais entradas, acrescido dos prémios de emissão, se for caso disso, ou a contrapartida a pagar pela sociedade.
 
+e) No caso de acções sem valor nominal, declarar se os valores encontrados atingem ou não o montante do capital social correspondentemente emitido.
+
 4 - O relatório deve reportar-se a uma data não anterior em 90 dias à do contrato de sociedade, mas o seu autor deve informar os fundadores da sociedade de alterações relevantes de valores, ocorridas durante aquele período, de que tenha conhecimento.
 
 5 - O relatório do revisor deve ser posto à disposição dos fundadores da sociedade pelo menos quinze dias antes da celebração do contrato; o mesmo se fará quanto à informação referida no n.º 4 até essa celebração.
 
 6 - O relatório do revisor, incluindo a informação referida no n.º 4, faz parte integrante da documentação sujeita às formalidades de publicidade prescritas nesta lei, podendo publicar-se apenas menção do depósito do relatório no registo comercial.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 49/2010 - Diário da República n.º 97/2010, Série I de 2010-05-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2010-614975), em vigor a partir de 2010-05-24
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
 

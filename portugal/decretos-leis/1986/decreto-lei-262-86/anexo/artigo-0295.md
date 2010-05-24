@@ -12,15 +12,17 @@ c) Importâncias correspondentes a bens obtidos a título gratuito, quando não 
 
 3 - Os ágios a que se refere a alínea a) do número anterior consistem:
 
-a) Quanto à emissão de acções, na diferença para mais entre o valor nominal e a quantia que os accionistas tiverem desembolsado para as adquirir;
+a) Quanto à emissão de acções, na diferença para mais entre o valor nominal e a quantia que os accionistas tiverem desembolsado para as adquirir ou, no caso de acções sem valor nominal, o montante do capital correspondentemente emitido;
 
 b) Quanto à emissão de obrigações com direito de subscrição de acções ou de obrigações convertíveis, na diferença para mais entre o valor de emissão e o valor por que tiverem sido reembolsadas;
 
-c) Quanto à troca de obrigações com direito de subscrição de acções ou de obrigações convertíveis em acções, na diferença para mais entre o valor da emissão daquelas e o valor nominal destas;
+c) Quanto à troca de obrigações com direito de subscrição de acções ou de obrigações convertíveis em acções, na diferença para mais entre o valor da emissão daquelas e o valor nominal destas ou, no caso de acções sem valor nominal, o montante do capital correspondentemente emitido;
 
-d) Quanto às entradas em espécie, na diferença para mais entre o valor atribuído aos bens em que a entrada consiste e o valor nominal das acções correspondentes.
+d) Quanto às entradas em espécie, na diferença para mais entre o valor atribuído aos bens em que a entrada consiste e o valor nominal das acções correspondentes ou, no caso de acções sem valor nominal, o montante do capital correspondentemente emitido.
 
 4 - Por portaria dos Ministros das Finanças e da Justiça podem ser dispensadas, no todo ou em parte, do regime estabelecido no n.º 2, as reservas constituídas pelos valores referidos na alínea a) daquele número.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 49/2010 - Diário da República n.º 97/2010, Série I de 2010-05-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2010-614975), em vigor a partir de 2010-05-24
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 343/98 - Diário da República n.º 257/1998, Série I-A de 1998-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/343-1998-223195), em vigor a partir de 1998-11-11
 

@@ -12,4 +12,8 @@
 
 6 - São nulos os actos pelos quais uma sociedade adquira acções referidas no n.º 2 às pessoas ali mencionadas, excepto em execução de crédito e se o devedor não tiver outros bens suficientes.
 
+7 - Consideram-se suspensos os direitos inerentes às acções subscritas por terceiro por conta da sociedade em violação deste preceito, enquanto não forem por ele cumpridas as obrigações de reembolso da sociedade e de restituição das quantias pagas pelos administradores para a sua liberação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 49/2010 - Diário da República n.º 97/2010, Série I de 2010-05-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2010-614975), em vigor a partir de 2010-05-24
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30

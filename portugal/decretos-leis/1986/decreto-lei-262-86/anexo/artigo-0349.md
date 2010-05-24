@@ -4,7 +4,7 @@
 
 2 - Para efeitos do número anterior, entende-se por capitais próprios o somatório do capital realizado, deduzidas as acções próprias, com as reservas, os resultados transitados e os ajustamentos de partes de capital em sociedades coligadas.
 
-3 - O cumprimento do limite de emissão deve ser verificado através de parecer do conselho fiscal ou do fiscal único.
+3 - O cumprimento do limite de emissão deve ser verificado através de parecer do conselho fiscal, do fiscal único, da comissão de auditoria ou do conselho geral e de supervisão.
 
 4 - O limite fixado nos números anteriores não se aplica:
 
@@ -17,5 +17,7 @@ c) Às emissões cujo reembolso seja assegurado por garantias especiais constitu
 5 - Salvo por motivo de perdas, a sociedade devedora de obrigações não pode reduzir o seu capital a montante inferior ao da sua dívida para com os obrigacionistas, embora a emissão tenha beneficiado da ampliação, nos termos do n.º 4 deste artigo ou de lei especial.
 
 6 - Reduzido o capital por motivo de perdas a montante inferior ao da dívida da sociedade para os obrigacionistas, todos os lucros distribuíveis serão aplicados a reforço da reserva legal até que a soma desta com o novo capital iguale o montante da referida dívida ou, tendo havido a ampliação prevista no n.º 3 deste artigo ou em lei especial, seja atingida a proporção de início estabelecida entre o capital e o montante das obrigações emitidas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 49/2010 - Diário da República n.º 97/2010, Série I de 2010-05-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2010-614975), em vigor a partir de 2010-05-24
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 52/2006 - Diário da República n.º 53/2006, Série I-A de 2006-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337), em vigor a partir de 2006-03-30

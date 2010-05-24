@@ -10,7 +10,7 @@
 
 5 - A contrapartida da remição de acções, incluindo o prémio, só pode ser retirada de fundos que, nos termos dos artigos 32.º e 33.º, possam ser distribuídos aos accionistas.
 
-6 - A partir da remição, uma importância igual ao valor nominal das acções remidas deve ser levada a uma reserva especial, que só pode ser utilizada para incorporação no capital social, sem prejuízo da sua eliminação no caso de o capital ser reduzido.
+6 - A remição é feita pelo valor nominal das acções ou, na falta de valor nominal, pelo seu valor de emissão, salvo se o contrato de sociedade previr a concessão de um prémio.
 
 7 - A remição de acções não importa redução do capital e, salvo disposição contrária do contrato de sociedade, podem ser emitidas por deliberação da assembleia geral novas acções da mesma espécie em substituição das acções remidas.
 
@@ -19,6 +19,8 @@
 9 - O contrato de sociedade pode prever sanções para o incumprimento pela sociedade da obrigação de remir na data nele fixada.
 
 10 - Na falta de disposição contratual, qualquer titular dessas acções pode requerer a dissolução da sociedade por via administrativa, depois de passado um ano sobre aquela data sem a remição ter sido efectuada.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 49/2010 - Diário da República n.º 97/2010, Série I de 2010-05-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2010-614975), em vigor a partir de 2010-05-24
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
 
