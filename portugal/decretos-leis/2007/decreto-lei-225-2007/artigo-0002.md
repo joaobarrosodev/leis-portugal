@@ -106,7 +106,7 @@ b) Para as centrais hídricas, aos primeiros 52 GWh entregues à rede, por megaw
 
 c) Para as centrais de energia solar, durante os primeiros 21 GWh entregues à rede por megawatt de potência de injecção na rede atribuído, até ao limite máximo dos primeiros 15 anos a contar desde o início do fornecimento de electricidade à rede;
 
-d) Para as centrais fotovoltaicas de microgeração quando instaladas em edifícios de natureza residencial, comercial, de serviços ou industrial, durante os primeiros 15 anos a contar desde o início do fornecimento de electricidade à rede;
+d) Para as centrais solares termoeléctricas e centrais fotovoltaicas de microgeração quando instaladas em edifícios de natureza residencial, de serviços ou industrial, durante os primeiros 15 anos a contar desde o início do fornecimento de electricidade à rede;
 
 e) Para as centrais cujo combustível seja biomassa florestal residual ou biomassa animal, durante os primeiros 25 anos a contar desde o início do fornecimento de electricidade à rede;
 
@@ -135,3 +135,5 @@ i) Para as instalações relativas às energias renováveis não referidas nas a
 28 - ...
 
 29 - ...
+
+> Retificado pelo/a [Declaração de Rectificação n.º 71/2007 - Diário da República n.º 141/2007, Série I de 2007-07-24](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/71-2007-636750), produz efeitos a partir de 2007-06-01
