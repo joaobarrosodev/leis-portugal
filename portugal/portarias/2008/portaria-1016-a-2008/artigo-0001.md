@@ -20,7 +20,11 @@ d) Até 15 de Junho de 2009, para entrada em vigor no dia 1 de Julho de 2009.
 
 e) Até 15 de Setembro de 2009, para entrada em vigor no dia 1 de Outubro de 2009.
 
-Até 15 de Dezembro de 2009, para entrada em vigor no dia 1 de Janeiro de 2010
+f) Até 15 de Dezembro de 2009, para entrada em vigor no dia 1 de Janeiro de 2010.
+
+g) Até 15 de Março de 2010, para entrada em vigor no dia 1 de Abril de 2010.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 283/2010 - Diário da República n.º 101/2010, Série I de 2010-05-25](https://diariodarepublica.pt/dr/detalhe/portaria/283-2010-332689), em vigor a partir de 2010-05-26
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 16/2010 - Diário da República n.º 5/2010, Série I de 2010-01-08](https://diariodarepublica.pt/dr/detalhe/portaria/16-2010-459914), em vigor a partir de 2010-01-09
 
