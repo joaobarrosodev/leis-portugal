@@ -1,5 +1,11 @@
-###### Artigo 6.º — Idoneidade e experiência profissional
+###### Artigo 6.º — Idoneidade e qualificação profissional
 
-1 - Os membros dos órgãos de administração e de fiscalização de sociedade de consultoria para investimento e as pessoas que dirigem efectivamente a sua actividade devem ser idóneos e possuir experiência adequada ao desempenho das respectivas funções, dando garantias de uma gestão sã e prudente.
+1 - Os membros dos órgãos de administração e de fiscalização de sociedade de consultoria para investimento e as pessoas que dirigem efectivamente a sua actividade devem ser idóneos e possuir qualificação profissional e disponibilidade adequadas ao desempenho das respectivas funções, dando garantias de uma gestão sã e prudente.
 
-2 - À apreciação, pela Comissão do Mercado de Valores Mobiliários (CMVM), dos requisitos de idoneidade e de experiência profissional são aplicáveis, com as devidas adaptações, os n.os 2 a 4 do artigo 30.º e o artigo 31.º do Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo Decreto-Lei n.º 298/92, de 31 de Dezembro.
+2 - À apreciação, pela CMVM, dos requisitos de idoneidade e de qualificação profissional são aplicáveis, com as devidas adaptações, os n.os 2 e 3 do artigo 30.º e o artigo 31.º do Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo Decreto-Lei n.º 298/92, de 31 de Dezembro.
+
+3 - A CMVM, para efeitos da verificação dos requisitos previstos no presente artigo, troca informações com o Banco de Portugal e com o Instituto de Seguros de Portugal.
+
+4 - Para efeitos do presente artigo, considera-se verificada a idoneidade dos membros dos órgãos de administração e fiscalização que se encontrem registados junto do Banco de Portugal ou do Instituto de Seguros de Portugal, quando esse registo esteja sujeito a condições de idoneidade, a menos que factos supervenientes à data do referido registo conduzam a CMVM a pronunciar -se em sentido contrário.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 52/2010 - Diário da República n.º 102/2010, Série I de 2010-05-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2010-332702), em vigor a partir de 2010-05-27
