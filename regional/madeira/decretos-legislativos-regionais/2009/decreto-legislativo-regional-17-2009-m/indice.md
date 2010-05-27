@@ -12,6 +12,8 @@
 
 [Artigo 5.º — Entrada em vigor](artigo-0005.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — Orgânica do Serviço Regional de Protecção Civil, IP-RAM
 
 [Artigo 1.º — Natureza](anexo/artigo-0001.md)
@@ -24,13 +26,13 @@
 
 [Artigo 5.º — Órgãos](anexo/artigo-0005.md)
 
-[Artigo 6.º — Presidente e vice-presidentes](anexo/artigo-0006.md)
+[Artigo 6.º — Presidente e vice-presidente](anexo/artigo-0006.md)
 
 [Artigo 7.º — Fiscal único](anexo/artigo-0007.md)
 
 [Artigo 8.º — Inspecção Regional de Bombeiros](anexo/artigo-0008.md)
 
-[Artigo 9.º — Competências dos inspectores](anexo/artigo-0009.md)
+[Artigo 9.º — Competências do inspector](anexo/artigo-0009.md)
 
 [Artigo 10.º — Conselho consultivo](anexo/artigo-0010.md)
 

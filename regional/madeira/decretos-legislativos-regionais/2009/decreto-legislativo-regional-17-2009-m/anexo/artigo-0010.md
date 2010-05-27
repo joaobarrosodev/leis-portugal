@@ -8,7 +8,7 @@
 
 a) O presidente do SRPC, IP-RAM, que preside;
 
-b) Os vice-presidentes do SRPC, IP-RAM;
+b) O vice-presidente do SRPC, IP-RAM;
 
 c) O inspector regional de Bombeiros;
 
@@ -37,3 +37,5 @@ o) O presidente do Conselho de Administração dos Portos da Região Autónoma d
 p) O presidente da Comissão Directiva dos Aeroportos da Madeira;
 
 q) O Presidente da Direcção do Sanas Madeira.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 8/2010/M - Diário da República n.º 102/2010, Série I de 2010-05-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/8-2010-332706), em vigor a partir de 2010-05-27
