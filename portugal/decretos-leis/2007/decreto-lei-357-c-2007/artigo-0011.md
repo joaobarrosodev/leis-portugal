@@ -1,7 +1,15 @@
-###### Artigo 11.º — Decisão
+###### Artigo 11.º — Cooperação
 
-1 - No prazo máximo de 30 dias contados da data da comunicação a que se refere o n.º 1 do artigo 9.º, a CMVM deduz oposição à aquisição ou reforço se considerar que não está demonstrado que a pessoa em causa reúne os requisitos aplicáveis de idoneidade.
+1 - A CMVM solicita o parecer da autoridade competente do Estado membro de origem, caso o proposto adquirente corresponda a um dos seguintes tipos de entidades:
 
-2 - O acto de não oposição caduca se a aquisição ou o reforço da participação não for realizado no prazo de 12 meses.
+a) Instituição de crédito, empresa de seguros, empresa de resseguros, empresa de investimento ou entidade gestora de organismos de investimento colectivo em valores mobiliários, na acepção do n.º 2 do artigo 1.º-A da Directiva n.º 85/611/CEE, do Conselho, de 20 de Dezembro, autorizada noutro Estado membro;
 
-3 - Se o interessado for uma empresa de investimento, uma instituição de crédito, uma empresa de seguros ou uma sociedade gestora de um organismo de investimento colectivo em valores mobiliários (OICVM) autorizada noutro Estado membro, ou pessoa que domine qualquer dessas entidades e se, em resultado da aquisição pretendida, se estabeleça uma relação de domínio sobre a sociedade gestora, a apreciação dessa aquisição está sujeita a consulta prévia da autoridade competente do Estado membro em causa.
+b) Empresa mãe de uma entidade referida na alínea anterior;
+
+c) Pessoa singular ou colectiva que controla uma entidade referida na alínea a).
+
+2 - A CMVM solicita o parecer do Banco de Portugal ou do Instituto de Seguros de Portugal, caso o proposto adquirente corresponda a um dos tipos de entidades previstas no número anterior, autorizadas em Portugal, respectivamente, pelo Banco de Portugal ou pelo Instituto de Seguros de Portugal.
+
+3 - Perante a recepção de pedido de parecer de outra autoridade competente, a CMVM comunica as informações essenciais à apreciação de projectos de aquisição de participações qualificadas, assim como, caso venham a ser solicitadas, outras informações relevantes.
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 52/2010 - Diário da República n.º 102/2010, Série I de 2010-05-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2010-332702)

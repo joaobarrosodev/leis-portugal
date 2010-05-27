@@ -26,9 +26,11 @@
 
 [Artigo 9.º — Participações qualificadas](artigo-0009.md)
 
-[Artigo 10.º — Requisitos de idoneidade](artigo-0010.md)
+[Artigo 10.º — Avaliação prudencial](artigo-0010.md)
 
-[Artigo 11.º — Decisão](artigo-0011.md)
+[Artigo 11.º — Cooperação](artigo-0011.md)
+
+[Artigo 11.º-A — Diminuição da participação](artigo-0011-a.md)
 
 [Artigo 12.º — Comunicação à CMVM](artigo-0012.md)
 
@@ -129,3 +131,5 @@
 [Artigo 51.º — Norma revogatória](artigo-0051.md)
 
 [Artigo 52.º — Entrada em vigor](artigo-0052.md)
+
+[Assinatura](assinatura.md)
