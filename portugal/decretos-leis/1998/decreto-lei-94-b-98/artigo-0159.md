@@ -14,15 +14,17 @@ d) Entidades incumbidas da gestão de processos de liquidação ou de fundos de 
 
 e) Bancos centrais, outras entidades de vocação semelhante enquanto autoridades monetárias e outras autoridades encarregadas da supervisão dos sistemas de pagamento.
 
-3 - O dever de sigilo profissional não impede o Instituto de Seguros de Portugal de solicitar, nem as pessoas e entidades a seguir indicadas de fornecer, as informações necessárias ao exercício da supervisão da actividade seguradora ou resseguradora, sem prejuízo da sujeição dessas informações ao dever de sigilo profissional:
+f) Pessoas encarregadas da revisão legal das contas ou auditoria às contas das empresas de seguros, das empresas de resseguros, das instituições de crédito, das empresas de investimento e de outras instituições financeiras, bem como as autoridades competentes para a supervisão dessas pessoas;
 
-a) Pessoas encarregadas da revisão legal das contas ou auditoria às contas das empresas de seguros, das empresas de resseguros, das instituições de crédito, das empresas de investimento e de outras instituições financeiras, bem como as autoridades competentes para a supervisão das pessoas encarregadas da revisão legal das contas destas entidades;
+g) Actuários responsáveis que exerçam, nos termos da lei, uma função de controlo sobre as empresas de seguros ou de resseguros, bem como entidades com competência para a supervisão desses actuários.
 
-b) Actuários responsáveis que exerçam, nos termos da lei, uma função de controlo sobre as empresas de seguros ou de resseguros, bem como entidades com competência para a supervisão desses actuários.
+3 - (Revogado.)
 
 4 - Sem prejuízo do disposto no n.º 1, se as informações referidas no n.º 2 forem provenientes de outro Estado membro, só poderão ser divulgadas com o acordo explícito das autoridades competentes que tiverem procedido à respectiva comunicação e, se for caso disso, exclusivamente para os fins relativamente aos quais as referidas autoridades tiverem dado o seu acordo, devendo ser-lhes comunicada a identidade e o mandato preciso das entidades a quem devem ser transmitidas essas informações.
 
-5 - A troca de informações necessárias ao exercício da supervisão da actividade seguradora ou resseguradora com autoridades competentes de países não membros da União Europeia ou com autoridades ou organismos destes países, definidos nas alíneas a), b) e d) dos n.os 2 e 3, está sujeita às garantias de sigilo profissional previstas na presente secção, estabelecidas e aceites reciprocamente, sendo-lhes aplicável o previsto no número anterior.
+5 - A troca de informações necessárias ao exercício da supervisão da actividade seguradora ou resseguradora com autoridades competentes de países não membros da União Europeia ou com autoridades ou organismos destes países, definidos nas alíneas a), b), d), f) e g) do n.º 2, está sujeita às garantias de sigilo profissional previstas na presente secção, estabelecidas e aceites reciprocamente, sendo-lhes aplicável o previsto no número anterior.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 52/2010 - Diário da República n.º 102/2010, Série I de 2010-05-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2010-332702), em vigor a partir de 2010-05-27
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
 

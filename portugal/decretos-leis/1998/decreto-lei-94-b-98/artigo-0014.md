@@ -6,7 +6,7 @@ a) Acta da reunião em que foi deliberada a constituição da sociedade;
 
 b) Projecto de contrato de sociedade ou de estatutos;
 
-c) Identificação dos accionistas iniciais, titulares de participação directa ou indirecta, sejam pessoas singulares ou colectivas, com especificação do montante do capital social correspondente a cada participação;
+c) Identificação dos accionistas iniciais, titulares de participação directa ou indirecta, sejam pessoas singulares ou colectivas, com especificação do capital social e dos direitos de voto correspondentes a cada participação;
 
 d) Acta do órgão social competente dos accionistas que revistam a natureza de pessoas colectivas deliberando a participação na empresa de seguros;
 
@@ -63,6 +63,8 @@ V) Previsão da margem de solvência e dos meios financeiros necessários à sua
 8 - Relativamente aos técnicos referidos no número anterior, devem os requerentes apresentar os respectivos currículos profissionais.
 
 9 - A instrução do processo deve incluir ainda um parecer de um actuário, que cumpra os requisitos aplicáveis ao actuário responsável, sobre a adequação das tarifas, das provisões técnicas e do resseguro.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 52/2010 - Diário da República n.º 102/2010, Série I de 2010-05-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2010-332702), em vigor a partir de 2010-05-27
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
 

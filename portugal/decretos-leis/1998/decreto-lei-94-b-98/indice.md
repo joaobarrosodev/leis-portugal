@@ -10,6 +10,10 @@
 
 [Artigo 3.º — Outras definições](artigo-0003.md)
 
+[Artigo 3.º-A — Imputação de direitos de voto](artigo-0003-a.md)
+
+[Artigo 3.º-B — Imputação de direitos de voto relativos a acções integrantes de organismos de investimento colectivo, de fundos de pensões ou de carteiras](artigo-0003-b.md)
+
 [Artigo 4.º — Exclusões](artigo-0004.md)
 
 [Artigo 5.º — Exercício do resseguro e entidades com objecto específico de titularização de riscos de seguros](artigo-0005.md)
@@ -125,6 +129,8 @@
 [Artigo 43.º — Comunicação prévia](artigo-0043.md)
 
 [Artigo 44.º — Apreciação](artigo-0044.md)
+
+[Artigo 44.º-A — Cooperação](artigo-0044-a.md)
 
 [Artigo 45.º — Comunicação subsequente](artigo-0045.md)
 

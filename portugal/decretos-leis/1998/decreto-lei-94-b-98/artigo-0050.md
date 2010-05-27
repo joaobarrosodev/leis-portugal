@@ -1,17 +1,19 @@
 ###### Artigo 50.º — Gestão sã e prudente
 
-Considera-se que não existem condições para garantir uma gestão sã e prudente, para efeitos do n.º 1 do artigo 44.º, quando, nomeadamente, se verifique alguma das seguintes circunstâncias:
+Para efeitos do disposto no n.º 1 do artigo 44.º, na apreciação das condições que garantam uma gestão sã e prudente da empresa de seguros, o Instituto de Seguros de Portugal tem em conta a adequação e influência provável do requerente na instituição em causa e a solidez financeira do projecto de aquisição em função dos seguintes critérios:
 
-a) Se o modo como a pessoa em causa gere habitualmente os seus negócios ou a natureza da sua actividade profissional revelarem propensão acentuada para assumir riscos excessivos;
+a) Idoneidade do requerente, tendo especialmente em consideração o disposto no n.º 2 do artigo 51.º, se se tratar de uma pessoa singular;
 
-b) Se houver fundadas dúvidas sobre a licitude da proveniência dos fundos utilizados na aquisição da participação ou sobre a verdadeira identidade do titular desses fundos;
+b) Idoneidade e qualificação profissional dos membros dos órgãos de administração da empresa de seguros, a designar em resultado da aquisição, nos termos dos artigos 51.º e 51.º-A;
 
-c) Se, ao tempo da aquisição, for inadequada a situação económico-financeira da pessoa em causa em função do montante da participação que se propõe deter;
+c) Solidez financeira do requerente, designadamente em função do tipo de actividade exercida ou a exercer na empresa de seguros;
 
-d) Se a estrutura e as características do grupo empresarial em que a empresa de seguros passaria a estar integrada inviabilizarem uma supervisão adequada;
+d) Capacidade da empresa de seguros para cumprir de forma continuada os requisitos prudenciais aplicáveis, tendo especialmente em consideração, caso integre um grupo, a existência de uma estrutura que permita o exercício de uma supervisão efectiva, a troca eficaz de informações entre as autoridades competentes e a determinação da repartição de responsabilidades entre as mesmas;
 
-e) Se a pessoa em causa recusar condições necessárias ao saneamento da empresa de seguros que tenham sido previamente estabelecidas pelo Instituto de Seguros de Portugal;
+e) Existência de razões suficientes para suspeitar que teve lugar, está em curso ou foi tentada uma operação susceptível de configurar a prática de actos de branqueamento de capitais ou de financiamento do terrorismo, na acepção do artigo 1.º da Directiva n.º 2005/60/CE, do Parlamento e do Conselho, de 26 de Outubro, relacionada com a aquisição projectada ou que a aquisição projectada pode aumentar o respectivo risco de ocorrência;
 
-f) Tratando-se de pessoa singular, se não se verificarem os requisitos previstos no artigo 51.º
+f) (Revogada.)
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 52/2010 - Diário da República n.º 102/2010, Série I de 2010-05-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2010-332702), em vigor a partir de 2010-05-27
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 8-A/2002 - Diário da República n.º 9/2002, 2º Suplemento, Série I-A de 2002-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-a-2002-570505), em vigor a partir de 2002-01-21
