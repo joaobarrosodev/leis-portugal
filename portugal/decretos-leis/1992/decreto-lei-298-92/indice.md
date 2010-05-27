@@ -46,7 +46,11 @@
 
 [Artigo 12.º-A — Prazos](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0012-a.md)
 
-[Artigo 13.º — Outras definições](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0013.md)
+[Artigo 13.º — Definições](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0013.md)
+
+[Artigo 13.º-A — Imputação de direitos de voto](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0013-a.md)
+
+[Artigo 13.º-B — Imputação de direitos de voto relativos a acções integrantes de organismos de investimento colectivo, de fundos de pensões ou de carteiras](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0013-b.md)
 
 ## Título II — Autorização das instituições de crédito com sede em Portugal
 
@@ -322,7 +326,9 @@
 
 [Artigo 102.º-A — Declaração oficiosa](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0102-a.md)
 
-[Artigo 103.º — Idoneidade dos detentores de participações qualificadas](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0103.md)
+[Artigo 103.º — Apreciação](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0103.md)
+
+[Artigo 103.º-A — Cooperação](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0103-a.md)
 
 [Artigo 104.º — Comunicação subsequente](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0104.md)
 

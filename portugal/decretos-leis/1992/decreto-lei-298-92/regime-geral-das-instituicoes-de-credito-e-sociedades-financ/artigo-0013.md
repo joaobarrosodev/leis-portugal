@@ -1,10 +1,10 @@
-###### Artigo 13.º — Outras definições
+###### Artigo 13.º — Definições
 
-Para efeitos deste diploma, entende-se por:
+Para efeitos do presente diploma, entende-se por:
 
-1.º Filial: pessoa colectiva relativamente à qual outra pessoa colectiva, designada por empresa-mãe, se encontre numa relação de domínio, considerando-se que a filial de uma filial é igualmente filial da empresa-mãe de que ambas dependem.
+1.º 'Filial' a pessoa colectiva relativamente à qual outra pessoa colectiva, designada por empresa mãe, se encontre numa relação de controlo ou de domínio, considerando-se que a filial de uma filial é igualmente filial da empresa mãe de que ambas dependem;
 
-2.º Relação de domínio: relação que se dá entre uma pessoa singular ou colectiva e uma sociedade quando:
+2.º 'Relação de controlo ou de domínio' a relação que se dá entre uma pessoa singular ou colectiva e uma sociedade quando:
 
 a) Se verifique alguma das seguintes situações:
 
@@ -16,7 +16,9 @@ III) Poder exercer influência dominante sobre a sociedade, por força de contra
 
 IV) Ser sócio da sociedade e controlar por si só, em virtude de acordo concluído com outros sócios desta, a maioria dos direitos de voto;
 
-V) Deter uma participação não inferior a 20% no capital da sociedade, desde que exerça efectivamente sobre esta uma influência dominante ou se encontrem ambas colocadas sob direcção única;
+V) Poder exercer, ou exercer efectivamente, influência dominante ou controlo sobre a sociedade;
+
+VI) No caso de pessoa colectiva, gerir a sociedade como se ambas constituíssem uma única entidade;
 
 b) Considera-se, para efeitos da aplicação dos números I), II) e IV), que:
 
@@ -34,39 +36,17 @@ c) Para efeitos da aplicação dos números I) e IV) da alínea a), deverão ser
 
 6.º Agência: sucursal, no país, de instituição de crédito ou sociedade financeira com sede em Portugal ou sucursal suplementar de instituição de crédito ou instituição financeira com sede no estrangeiro;
 
-7.º Participação qualificada: a participação, directa ou indirecta, isolada ou conjunta, que por qualquer motivo possibilite ao seu detentor, por si mesmo ou em virtude de especiais relações existentes com os direitos de voto de outro participante, exercer influência significativa na gestão da entidade participada. Para os efeitos da presente definição, presume-se haver influência significativa na gestão sempre que o participante detenha pelo menos 5% do capital ou dos direitos de voto da entidade participada. O Banco de Portugal só pode considerar ilidida esta presunção, tendo nomeadamente em conta os elementos apresentados pelo interessado, se a participação for inferior a 10%. Em qualquer caso, considerar-se-ão equiparados aos direitos de voto do participante:
+7.º Participação qualificada: a participação directa ou indirecta que represente percentagem não inferior a 10 % do capital ou dos direitos de voto da instituição participada ou que, por qualquer motivo, possibilite exercer influência significativa na gestão da instituição participada. Para efeitos da presente definição, ao cômputo dos direitos de voto é aplicável o disposto nos artigos 13.º-A e 13.º-B.
 
-a) Os detidos por pessoas ou sociedades referidas no n.º 2 do artigo 447.º do Código das Sociedades Comerciais;
+8.º País ou Estado de origem: país ou Estado no qual a instituição de crédito, a sociedade financeira ou a instituição financeira tenham sido autorizadas;
 
-b) Os detidos por outras pessoas ou entidades, em nome próprio ou alheio, mas por conta do participante;
+9.º País ou Estado de acolhimento: país ou Estado no qual a instituição de crédito, a sociedade financeira ou a instituição financeira tenham sucursal ou prestem serviços;
 
-c) Os detidos por sociedade dominadas pelo participante;
+10.º Autorização: acto emanado das autoridades competentes e que confere o direito de exercer a actividade de instituição de crédito, de sociedade financeira ou de instituição financeira;
 
-d) Os detidos por sociedades que se encontrem em relação de grupo com a sociedade participante;
+11.º Sociedade de serviços auxiliares: sociedade cujo objecto principal tenha natureza acessória relativamente à actividade principal de uma ou mais instituições de crédito, nomeadamente a detenção ou gestão de imóveis ou a gestão de serviços informáticos;
 
-e) Os detidos por terceiro com a qual o participante tenha celebrado acordo que obrigue a adoptar, através do exercício concertado dos respectivos direitos de voto, uma política comum em relação à gestão da sociedade em causa;
-
-f) Os detidos por terceiro, por força de acordo celebrado com o participante ou com uma das sociedades referidas nas alíneas c) e d) e no qual se preveja transferência provisória desses direitos de voto;
-
-g) Os inerentes a acções do participante entregues em garantia, excepto quando o credor detiver esses direitos e declarar a intenção de os exercer, caso em que serão considerados como próprios do credor;
-
-h) Os inerentes a acções de que o participante detenha o usufruto;
-
-i) Os que, por força de acordo, o participante ou uma das outras pessoas ou entidades referidas nas alíneas anteriores tenham o direito de adquirir por sua exclusiva iniciativa;
-
-j) Os inerentes a acções depositadas junto do participante e que este possa exercer como entender na ausência de instruções específicas dos respectivos detentores;
-
-8.º Participação conjunta: qualquer participação que deva considerar-se detida por mais de uma pessoa, por força de situações de comunhão ou contitularidade de direitos ou em virtude da existência de especiais relações que permitam o exercício de uma influência comum na gestão da entidade participada;
-
-9.º País ou Estado de origem: país ou Estado no qual a instituição de crédito, a sociedade financeira ou a instituição financeira tenham sido autorizadas;
-
-10.º País ou Estado de acolhimento: país ou Estado no qual a instituição de crédito, a sociedade financeira ou a instituição financeira tenham sucursal ou prestem serviços;
-
-11.º Autorização: acto emanado das autoridades competentes e que confere o direito de exercer a actividade de instituição de crédito, de sociedade financeira ou de instituição financeira;
-
-12.º Sociedade de serviços auxiliares: sociedade cujo objecto principal tenha natureza acessória relativamente à actividade principal de uma ou mais instituições de crédito, nomeadamente a detenção ou gestão de imóveis ou a gestão de serviços informáticos;
-
-13.º Relação de proximidade: relação entre duas ou mais pessoas, singulares ou colectivas:
+12.º Relação de proximidade: relação entre duas ou mais pessoas, singulares ou colectivas:
 
 a) Ligadas entre si através:
 
@@ -75,6 +55,8 @@ a1) De uma participação, entendida como a detenção, directa ou indirecta, de
 a2) De uma relação de domínio; ou
 
 b) Ligadas a uma terceira pessoa através de uma relação de domínio.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 52/2010 - Diário da República n.º 102/2010, Série I de 2010-05-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2010-332702), em vigor a partir de 2010-05-27
 
 > Alterado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 104/2007 - Diário da República n.º 66/2007, Série I de 2007-04-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2007-520193), em vigor a partir de 2007-04-04
 

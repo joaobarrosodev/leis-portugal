@@ -2,16 +2,16 @@
 
 1 - A pessoa singular ou colectiva que, directa ou indirectamente, pretenda deter participação qualificada numa instituição de crédito deve comunicar previamente ao Banco de Portugal o seu projecto.
 
-2 - Devem ainda ser comunicados previamente ao Banco de Portugal os actos que envolvam aumento de uma participação qualificada, sempre que deles possa resultar, consoante os casos, uma percentagem que atinja ou ultrapasse qualquer dos limiares de 5%, 10%, 20%, 33% ou 50% do capital ou dos direitos de voto na instituição participada, ou quando esta se transforme em filial da entidade adquirente.
+2 - Devem ainda ser comunicados previamente ao Banco de Portugal os actos que envolvam aumento de uma participação qualificada, sempre que deles possa resultar, consoante os casos, uma percentagem que atinja ou ultrapasse qualquer dos limiares de 10 %, 20 %, um terço ou 50 % do capital ou dos direitos de voto na instituição participada, ou quando esta se transforme em filial da entidade adquirente.
 
 3 - A comunicação prevista nos números anteriores deve ser feita sempre que da iniciativa ou do conjunto de iniciativas projectadas pela pessoa em causa possa resultar qualquer das situações indicadas, ainda que o resultado não esteja de antemão assegurado.
 
-4 - Sem prejuízo do disposto no n.º 1, os actos ou factos de que tenha resultado a aquisição de uma participação que atinja, pelo menos, 2% do capital ou dos direitos de voto na instituição participada devem ser comunicados ao Banco de Portugal no prazo de 15 dias a contar da respectiva verificação.
+4 - O Banco de Portugal estabelece, por aviso, os elementos e informações que devem acompanhar a comunicação prevista nos n.os 1 e 2.
 
-5 - No caso previsto no número anterior, o Banco de Portugal informará o interessado, no prazo de 30 dias, se considera que a participação adquirida tem carácter qualificado.
+5 - O Banco de Portugal informa o proposto adquirente, por escrito, da recepção da comunicação, se estiver instruída com todos os elementos e informações que a devem acompanhar, e da data do termo do prazo previsto no n.º 4 do artigo 103.º, no prazo de dois dias úteis a contar da data da recepção da referida comunicação.
 
-6 - Se o Banco de Portugal, nos casos previstos nos n.os 4 e 5, entender que a participação não tem carácter qualificado, poderá a todo o tempo exigir do respectivo titular a comunicação prévia ou subsequente de qualquer acto ou facto de que possa resultar ou tenha resultado, consoante os casos, a detenção de uma percentagem igual ou superior a 3% ou 4% do capital ou dos direitos de voto na instituição participada.
+6 - Se a comunicação efectuada nos termos do presente artigo não estiver devidamente instruída, o Banco de Portugal informa o proposto adquirente, por escrito, dos elementos ou informações em falta, no prazo de dois dias úteis a contar da data de recepção da referida comunicação.
 
-7 - As comunicações previstas no presente artigo devem especificar os actos ou factos jurídicos de que resultem ou possam resultar a detenção da participação, a identidade da contraparte nesses actos, quando determinável, e o montante da participação em causa.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 52/2010 - Diário da República n.º 102/2010, Série I de 2010-05-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2010-332702), em vigor a partir de 2010-05-27
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2002 - Diário da República n.º 223/2002, Série I-A de 2002-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2002-646111), em vigor a partir de 2002-10-01

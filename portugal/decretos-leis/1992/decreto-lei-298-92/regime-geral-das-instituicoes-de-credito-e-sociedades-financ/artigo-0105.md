@@ -1,24 +1,30 @@
 ###### Artigo 105.º — Inibição dos direitos de voto
 
-1 - Sempre que tenha conhecimento da constituição ou do aumento de uma participação sujeita a comunicação nos termos do artigo 102.º, sem que o interessado a ela haja procedido, o Banco de Portugal, independentemente das sanções aplicáveis e salvo o disposto no número seguinte, poderá determinar a inibição do exercício, na instituição de crédito participada, dos direitos de voto integrantes da referida participação, na medida necessária e adequada para impedir a influência na gestão que foi obtida através do acto não comunicado.
+1 - Sem prejuízo de outras sanções aplicáveis e salvo o disposto no número seguinte, o Banco de Portugal pode determinar a inibição do exercício dos direitos de voto integrantes de uma participação qualificada, na medida necessária e adequada para impedir a influência na gestão que foi obtida através do ato de que tenha resultado a aquisição ou o aumento da referida participação, desde que se verifique alguma das seguintes situações:
 
-2 - Se, nas situações a que se refere o número anterior, a comunicação em falta for feita antes de decidida a inibição dos direitos de voto, o Banco de Portugal procederá de acordo com os poderes que lhe são conferidos pelo artigo 103.º; se a mesma comunicação for posterior à decisão de inibição, esta cessará se o Banco de Portugal não deduzir oposição.
+a) Não ter o interessado cumprido a obrigação de comunicação prevista no artigo 102.º;
 
-3 - No caso de se verificar a constituição ou o aumento de uma participação qualificada contra a sua oposição, definitiva ou provisória, o Banco de Portugal, sem prejuízo das sanções aplicáveis, determinará a inibição do exercício, na instituição de crédito participada, dos direitos de voto integrantes da referida participação, na medida necessária e adequada para a realização dos fins que determinaram a oposição.
+b) Ter o interessado adquirido ou aumentado participação qualificada depois de ter procedido à comunicação referida no artigo 102.º, mas antes de o Banco de Portugal se ter pronunciado nos termos do artigo 103.º;
 
-4 - Em qualquer dos casos previstos nos números anteriores, o Banco de Portugal poderá, em alternativa, determinar que a inibição incida em entidade que detenha, directa ou indirectamente, direitos de voto na instituição de crédito participada, se essa medida for considerada suficiente para assegurar as condições de gestão sã e prudente nesta última e não envolver restrição grave do exercício de outras actividades económicas.
+c) Ter-se o Banco de Portugal oposto ao projeto de aquisição ou de aumento da participação comunicado.
 
-5 - O Banco de Portugal determinará igualmente em que medida a inibição abrange os direitos de voto exercidos pela instituição participada noutras instituições de crédito com as quais se encontre em relação de domínio, directo ou indirecto.
+2 - Se, nas situações a que se refere a alínea a) do número anterior, a comunicação em falta for feita antes de decidida a inibição dos direitos de voto, o Banco de Portugal procede de acordo com os poderes que lhe são conferidos pelo artigo 103.º; se a mesma comunicação for posterior à decisão de inibição, esta cessa se o Banco de Portugal não deduzir oposição.
 
-6 - As decisões proferidas ao abrigo dos números anteriores são notificadas ao interessado, nos termos gerais, e comunicadas ao órgão de administração da instituição de crédito participada e ao presidente da respectiva assembleia de accionistas, acompanhadas, quanto a este último, da determinação de que deve actuar de forma a impedir o exercício dos direitos de voto inibidos, de acordo com o disposto no número seguinte, e são também comunicadas, sempre que o objecto da instituição de crédito compreenda alguma actividade de intermediação em instrumentos financeiros, à Comissão do Mercado de Valores Mobiliários e, sempre que o interessado seja uma entidade sujeita a supervisão do Instituto de Seguros de Portugal, a este Instituto.
+3 - Em qualquer dos casos previstos nos números anteriores, o Banco de Portugal poderá, em alternativa, determinar que a inibição incida em entidade que detenha, direta ou indiretamente, direitos de voto na instituição de crédito participada, se essa medida for considerada suficiente para assegurar as condições de gestão sã e prudente nesta última e não envolver restrição grave do exercício de outras atividades económicas.
 
-7 - O presidente da assembleia geral a quem sejam comunicadas as decisões a que se refere o número anterior deve, no exercício das suas funções, assegurar que os direitos de voto inibidos não são, em qualquer circunstância, exercidos na assembleia de accionistas.
+4 - O Banco de Portugal determina igualmente em que medida a inibição abrange os direitos de voto exercidos pela instituição participada noutras instituições de crédito com as quais se encontre em relação de controlo ou domínio, direto ou indireto.
 
-8 - Se, não obstante o disposto no número anterior, se verificar que foram exercidos direitos de voto sujeitos a inibição, a deliberação tomada é anulável, salvo se se provar que teria sido tomada e teria sido idêntica ainda que esses direitos não tivessem sido exercidos.
+5 - As decisões proferidas ao abrigo dos números anteriores são notificadas ao interessado, nos termos gerais, e comunicadas ao órgão de administração da instituição de crédito participada e ao presidente da respetiva assembleia de acionistas, acompanhadas, quanto a este último, da determinação de que deve atuar de forma a impedir o exercício dos direitos de voto inibidos, de acordo com o disposto no número seguinte, e são também comunicadas, sempre que o objeto da instituição de crédito compreenda alguma atividade de intermediação em instrumentos financeiros, à Comissão do Mercado de Valores Mobiliários e, sempre que o interessado seja uma entidade sujeita a supervisão da Autoridade de Supervisão de Seguros e Fundos de Pensões, a esta Autoridade.
 
-9 - A anulabilidade pode ser arguida nos termos gerais, ou ainda pelo Banco de Portugal.
+6 - O presidente da assembleia geral a quem sejam comunicadas as decisões a que se refere o número anterior deve, no exercício das suas funções, assegurar que os direitos de voto inibidos não são, em qualquer circunstância, exercidos na assembleia de acionistas.
 
-10 - Se o exercício dos direitos de voto abrangidos pela inibição tiver sido determinante para a eleição dos órgãos de administração ou fiscalização, o Banco de Portugal deve, na pendência da acção de anulação da respectiva deliberação, recusar os respectivos registos.
+7 - Se, não obstante o disposto no número anterior, se verificar que foram exercidos direitos de voto sujeitos a inibição, a deliberação tomada é anulável, salvo se se provar que teria sido tomada e teria sido idêntica ainda que esses direitos não tivessem sido exercidos.
+
+8 - A anulabilidade pode ser arguida nos termos gerais, ou ainda pelo Banco de Portugal.
+
+9 - Se o exercício dos direitos de voto abrangidos pela inibição tiver sido determinante para a eleição dos órgãos de administração ou fiscalização, o Banco de Portugal deve, na pendência da ação de anulação da respetiva deliberação, recusar os respetivos registos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 52/2010 - Diário da República n.º 102/2010, Série I de 2010-05-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2010-332702), em vigor a partir de 2010-05-27
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, 2º Suplemento, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 
