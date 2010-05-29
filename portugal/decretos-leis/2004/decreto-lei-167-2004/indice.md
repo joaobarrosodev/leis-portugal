@@ -14,7 +14,7 @@
 
 [Artigo 6.º — Elementos que compõem a rotulagem nutricional](artigo-0006.md)
 
-[Artigo 7.º — Indicação do valor energético e do teor de nutrimentos](artigo-0007.md)
+[Artigo 7.º — Indicação do valor energético e do teor de nutrientes](artigo-0007.md)
 
 [Artigo 8.º — Vitaminas e minerais](artigo-0008.md)
 
@@ -32,14 +32,16 @@
 
 [Artigo 15.º — Sanções acessórias](artigo-0015.md)
 
-[Artigo 16.º — Levantamento dos autos, instrução dos processos e aplicação de sanções](artigo-0016.md)
+[Artigo 16.º — Fiscalização, instrução e decisão](artigo-0016.md)
 
-[Artigo 17.º — Repartição do produto das coimas](artigo-0017.md)
+[Artigo 17.º — Afectação do produto das coimas](artigo-0017.md)
 
 [Artigo 18.º — Norma revogatória](artigo-0018.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Vitaminas e minerais que podem ser declarados e respectiva dose diária recomendada (DDR)](anexo-i/anexo.md)
 
 [Anexo II — Factores de conversão relativos ao valor energético a indicar](anexo-ii/anexo.md)
 
-[Anexo III — Unidades a utilizar na declaração do valor energético e do teor de nutrimentos](anexo-iii/anexo.md)
+[Anexo III — Unidades a utilizar na declaração do valor energético e do teor de nutrientes](anexo-iii/anexo.md)

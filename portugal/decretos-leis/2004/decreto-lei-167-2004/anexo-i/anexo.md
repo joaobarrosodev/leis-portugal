@@ -4,34 +4,56 @@ Vitamina A ((mi)g) - 800.
 
 Vitamina D ((mi)g) - 5.
 
-Vitamina E (mg) - 10.
+Vitamina E (mg) - 12.
 
-Vitamina C (mg) - 60.
+Vitamina K ((mi)g) - 75.
 
-Tiamina (mg) - 1,4.
+Vitamina C (mg) - 80.
 
-Riboflavina (mg) - 1,6.
+Tiamina (mg) - 1,1.
 
-Niacina (mg) - 18.
+Riboflavina (mg) - 1,4.
 
-Vitamina B6 (mg) - 2.
+Niacina (mg) - 16.
+
+Vitamina B6 (mg) - 1,4.
 
 Ácido fólico ((mi)g) - 200.
 
-Vitamina B12 ((mi)g) - 1.
+Vitamina B12 ((mi)g) - 2,5.
 
-Biotina (mg) - 0,15.
+Biotina ((mi)g) - 50.
 
 Ácido pantoténico (mg) - 6.
 
+Potássio (mg) - 2 000.
+
+Cloreto (mg) - 800.
+
 Cálcio (mg) - 800.
 
-Fósforo (mg) - 800.
+Fósforo (mg) - 700.
+
+Magnésio (mg) - 375.
 
 Ferro (mg) - 14.
 
-Magnésio (mg) - 300.
+Zinco (mg) - 10.
 
-Zinco (mg) - 15.
+Cobre (mg) - 1.
+
+Manganês (mg) - 2.
+
+Fluoreto (mg) - 3,5.
+
+Selénio ((mi)g) - 55.
+
+Crómio ((mi)g) - 40.
+
+Molibdénio ((mi)g) - 50.
 
 Iodo ((mi)g) - 150.
+
+De um modo geral, a quantidade a tomar em consideração para decidir o que constitui uma quantidade significativa corresponde a 15 % da dose diária recomendada, especificada no presente anexo para 100 g ou 100 ml ou por embalagem, caso esta apenas contenha uma porção.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 54/2010 - Diário da República n.º 104/2010, Série I de 2010-05-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2010-332469), em vigor a partir de 2010-05-29

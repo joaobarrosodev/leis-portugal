@@ -1,7 +1,9 @@
-###### Artigo 16.º — Levantamento dos autos, instrução dos processos e aplicação de sanções
+###### Artigo 16.º — Fiscalização, instrução e decisão
 
-1 - O levantamento dos autos de contra-ordenação compete à Direcção-Geral de Fiscalização e Controlo da Qualidade Alimentar, sem prejuízo das competências atribuídas por lei a outras entidades.
+1 - Sem prejuízo das competências atribuídas por lei às autoridades policiais e fiscalizadoras, a fiscalização e a instrução dos processos por infracção ao disposto no presente decreto-lei competem à Autoridade de Segurança Alimentar e Económica (ASAE) e aos serviços competentes nas Regiões Autónomas.
 
-2 - A instrução dos processos de contra-ordenação por infracção ao disposto no presente diploma compete à entidade que levantar o auto de notícia.
+2 - Finda a instrução, os processos são remetidos à Comissão de Aplicação de Coimas em Matéria Económica e de Publicidade (CACMEP) para aplicação das coimas respectivas.
 
-3 - A aplicação das coimas e sanções acessórias no âmbito do presente diploma compete ao director-geral de Fiscalização e Controlo da Qualidade Alimentar.
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 54/2010 - Diário da República n.º 104/2010, Série I de 2010-05-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2010-332469), em vigor a partir de 2010-05-29
