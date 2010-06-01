@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1989-03-10 | Directiva 89/173/CEE do Conselho de 21 de Dezembro de 1988 |
+| 2010-06-01 | leis-portugal (ato por identificar) |
