@@ -25,3 +25,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-05-01 | DIRECTIVA 2008/107/CE e mais 3 atos |
 | 2009-09-01 | DIRECTIVA 2008/116/CE e mais 3 atos |
 | 2010-04-01 | leis-portugal (ato por identificar) |
+| 2010-06-01 | leis-portugal (ato por identificar) |
