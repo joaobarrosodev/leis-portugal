@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2010-03-09 | Decisão 2010/15/UE da Comissão, de 8 de Março de 2010 |
+| 2010-06-01 | leis-portugal (ato por identificar) |
