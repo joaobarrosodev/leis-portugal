@@ -14,8 +14,10 @@
 
 7 - A designação do director de aeródromo depende da posse de habilitações adequadas a definir pelo INAC em regulamentação complementar.
 
-8 - O manual do aeródromo deve identificar expressamente o substituto do respectivo director, nas suas ausências, bem como prever as competências que o mesmo delegue naquele, ou noutros funcionários ao serviço do aeródromo.
+8 - O manual do aeródromo deve identificar expressamente o substituto do respectivo director, nas suas ausências, bem como prever as competências que o mesmo delegue naquele, ou noutros funcionários ao serviço do aeródromo, em conformidade com o disposto em regulamentação complementar.
 
 9 - A violação dos deveres do director do aeródromo previstos nos n.os 4, 5 e 6 dá lugar à instauração e instrução de processo de inquérito pelo INAC com vista à eventual perda da titularidade do cargo, nos termos do artigo seguinte.
 
 10 - O disposto no presente artigo é também aplicável ao responsável de aeródromo previsto na alínea a) do n.º 2 do artigo 14.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 55/2010 - Diário da República n.º 105/2010, Série I de 2010-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2010-332462), em vigor a partir de 2010-06-01

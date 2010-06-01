@@ -16,10 +16,12 @@ f) Garantir a coordenação dos serviços de tráfego aéreo com o respectivo pr
 
 g) Desenvolver e implementar um sistema de segurança do aeródromo, a aprovar pelo INAC, nos termos do presente decreto-lei;
 
-h) Estabelecer um sistema de gestão de segurança operacional para o aeródromo que contenha a estrutura da organização, os deveres, poderes e responsabilidades dos quadros dessa estrutura, de forma a assegurar a eficácia das operações aeroportuárias;
+h) Estabelecer um sistema de gestão de segurança operacional para o aeródromo que contenha a estrutura da organização, os deveres, poderes e responsabilidades dos quadros dessa estrutura, de forma a garantir a segurança operacional das operações aeroportuárias;
 
 i) Exigir a todos os utilizadores do aeródromo, incluindo os prestadores de serviços em terra e entidades exploradoras de aerogares ou outros serviços de apoio, o cumprimento das regras de segurança e de segurança operacional aplicáveis ao aeródromo;
 
 j) Garantir a cooperação de todos os utilizadores referidos no número anterior, designadamente na prestação de informações sobre quaisquer acidentes, incidentes, defeitos ou falhas que possam ter repercussões na segurança operacional;
 
 l) Remover das áreas operacionais do aeródromo qualquer objecto estranho susceptível de constituir obstáculo, ou qualquer outra situação que potencialmente possa vir a pôr em risco a segurança operacional.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 55/2010 - Diário da República n.º 105/2010, Série I de 2010-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2010-332462), em vigor a partir de 2010-06-01

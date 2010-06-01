@@ -8,6 +8,8 @@ a) Apresentação de requerimento pelo futuro titular do certificado, com uma an
 
 b) Prova da transferência de titularidade do direito real sobre o aeródromo e de que se mantêm todas as condições que permitiram a emissão do certificado inicial.
 
+c) Apresentação de um novo manual de aeródromo conforme o disposto no n.º 1 do artigo 8.º para efeitos de aprovação nos termos do n.º 2 do mesmo artigo.
+
 3 - Durante o processo de transferência da titularidade do certificado, o INAC pode emitir um certificado provisório, desde que a sua emissão seja de interesse público e estejam garantidas as condições de segurança das operações aéreas e o cumprimento do programa de segurança do aeródromo.
 
 4 - O certificado provisório previsto no número anterior caduca nas seguintes condições:
@@ -17,3 +19,5 @@ a) Na data em que for transferida a titularidade do certificado de aeródromo;
 b) Na data indicada no certificado provisório;
 
 c) Na data do indeferimento do requerimento apresentado ao INAC.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 55/2010 - Diário da República n.º 105/2010, Série I de 2010-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2010-332462), em vigor a partir de 2010-06-01

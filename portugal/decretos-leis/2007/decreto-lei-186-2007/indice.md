@@ -18,7 +18,7 @@
 
 [Artigo 5.º — Apreciação prévia de viabilidade](artigo-0005.md)
 
-[Artigo 6.º — Projecto de execução](artigo-0006.md)
+[Artigo 6.º — Projecto](artigo-0006.md)
 
 #### Secção II — Certificação
 
@@ -96,10 +96,16 @@
 
 [Artigo 37.º — Processos de certificação pendentes](artigo-0037.md)
 
+[Artigo 37.º-A — Pistas e heliportos](artigo-0037-a.md)
+
 [Artigo 38.º — Registo e cadastro dos aeródromos](artigo-0038.md)
+
+[Artigo 38.º-A — Contratos de concessão](artigo-0038-a.md)
 
 [Artigo 39.º — Regulamentação](artigo-0039.md)
 
 [Artigo 40.º — Norma revogatória](artigo-0040.md)
 
 [Artigo 41.º — Entrada em vigor](artigo-0041.md)
+
+[Assinatura](assinatura.md)

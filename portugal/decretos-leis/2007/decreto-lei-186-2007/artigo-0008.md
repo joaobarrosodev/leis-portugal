@@ -52,6 +52,10 @@ xviii) Sistema de gestão de segurança operacional;
 
 xix) Administração do aeródromo.
 
+xx) Acordos ou protocolos com outras entidades no âmbito dos procedimentos e medidas de segurança operacional.
+
 2 - Os elementos referidos no número anterior são especificados em regulamentação complementar.
 
 3 - O manual de aeródromo previsto no presente artigo é aprovado pelo INAC, no âmbito do procedimento de certificação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 55/2010 - Diário da República n.º 105/2010, Série I de 2010-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2010-332462), em vigor a partir de 2010-06-01

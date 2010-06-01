@@ -2,15 +2,15 @@
 
 1 - A classificação dos aeródromos em classe III depende da verificação dos seguintes requisitos operacionais:
 
-a) Existência de uma ATZ, publicitada em publicações de informação aeronáutica pertinentes;
+a) Existência de uma ATZ, ou CTR, publicitada em publicações de informação aeronáutica pertinentes;
 
 b) Existência de instalações adequadas, nomeadamente de observação de área de manobra e da vizinhança do aeródromo, equipamentos e pessoal devidamente habilitado para prestação de AFIS;
 
 c) Existência de equipamento de ajuda rádio e procedimento de aproximação aprovado e publicado no AIP e demais publicações de informação aeronáutica pertinentes;
 
-d) Existência de sistemas de sinalização visual e luminosa de acordo com o tipo de operações a efectuar;
+d) Existência de sistemas de sinalização visual e luminosa de acordo com o tipo de operações a efectuar, nos termos das normas constantes do anexo 14 à Convenção de Chicago;
 
-e) Existência de serviços de emergência durante as operações que satisfaçam os requisitos e procedimentos de protecção, emergência, socorro e combate a incêndios previstos no anexo n.º 14 à Convenção de Chicago e demais regulamentação complementar;
+e) Existência de serviços de emergência durante as operações que satisfaçam os requisitos e procedimentos de protecção, emergência, socorro e combate a incêndios previstos nas normas constantes do anexo 14 à Convenção de Chicago e demais regulamentação complementar;
 
 f) Existência de equipamento, meios ou pessoal devidamente habilitado, designadamente para operar comunicações com os órgãos prestadores dos serviços de tráfego aéreo adjacentes, coordenação de voos, emissão de planos de voo, transmissão e recepção de mensagens de AFTN e com os serviços de emergência;
 
@@ -24,7 +24,7 @@ j) Existência de sistema de energia eléctrica de emergência compatível com o
 
 l) Existência de um programa de manutenção do aeródromo;
 
-m) Existência de meios que impeçam a aterragem de aeronaves sempre que o aeródromo estiver encerrado;
+m) Existência de dispositivos de sinalização para aviso a aeronaves de que o aeródromo não está em condições operacionais;
 
 n) Vedação das áreas operacionais de forma a impedir a intrusão de vida animal ou de pessoas não autorizadas.
 
@@ -53,3 +53,5 @@ a) Realização de voos extracomunitários, desde que autorizados previamente pe
 b) Realização de voos intracomunitários, desde que previamente autorizados pela autoridade de fronteira, pelo director do aeródromo e pelo INAC;
 
 c) Realização de voos Schengen, desde que previamente autorizados pelo INAC e pelo director do aeródromo e com notificação prévia do voo à autoridade de fronteira.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 55/2010 - Diário da República n.º 105/2010, Série I de 2010-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2010-332462), em vigor a partir de 2010-06-01

@@ -2,7 +2,7 @@
 
 1 - Sempre que sejam programadas obras de beneficiação, reconstrução, ampliação ou modificação do aeródromo que pela sua natureza e duração possam conduzir à degradação da segurança da operação, o operador deve apresentar ao INAC um plano operacional de trabalhos, para efeitos de aceitação prévia, no prazo máximo de 15 dias a contar da data da entrega do plano acima mencionado para o efeito de emissão de parecer.
 
-2 - No caso do número anterior, o INAC deverá remeter à autoridade nacional competente no domínio da meteorologia o plano operacional de trabalhos para o efeito de apreciação.
+2 - No caso do número anterior, o INAC deve remeter à autoridade nacional competente no domínio da meteorologia o plano operacional de trabalhos para o efeito de apreciação.
 
 3 - O plano referido no n.º 1 deve ser remetido ao INAC com a antecedência mínima de 75 dias.
 
@@ -28,6 +28,8 @@ h) Medidas de segurança aeroportuária contra actos de interferência ilícita;
 
 i) Alteração de procedimentos relativos à operação de aeronaves;
 
-j) Proposta de NOTAM a emitir;
+j) Proposta de NOTAM a emitir, ou identificação da necessidade de emissão de NOTAM e a respectiva solicitação;
 
 l) Quaisquer outros elementos que o operador considere relevantes para o plano.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 55/2010 - Diário da República n.º 105/2010, Série I de 2010-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2010-332462), em vigor a partir de 2010-06-01

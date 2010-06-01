@@ -1,9 +1,9 @@
-###### Artigo 6.º — Projecto de execução
+###### Artigo 6.º — Projecto
 
-1 - O projecto de execução da construção, ampliação ou modificação de um aeródromo carece da aprovação do INAC.
+1 - Cada uma das fases do projecto referidas no artigo anterior carece de aprovação do INAC.
 
-2 - A aprovação do INAC prevista no número anterior consiste na verificação da conformidade do projecto de execução com os requisitos estabelecidos no anexo n.º 14 à Convenção de Chicago, no Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R2320" title="Link para Regulamento da Comunidade Europeia">2320/2002</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro, alterado pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0849" title="Link para Regulamento da Comunidade Europeia">849/2004</a>, do Parlamento Europeu e do Conselho, de 29 de Abril, no Programa Nacional de Segurança da Aviação Civil e ainda com os requisitos previstos em regulamentação complementar.
+2 - A aprovação do INAC prevista no número anterior consiste na verificação da conformidade das fases do projecto com as normas estabelecidas no anexo 14 à Convenção de Chicago, no Regulamento (CE) n.º 2320/2002, do Parlamento Europeu e do Conselho, de 16 de Dezembro de 2002, alterado pelo Regulamento (CE) n.º 849/2004, do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, no Programa Nacional de Segurança da Aviação Civil e ainda com os requisitos previstos em regulamentação complementar.
 
-3 - O projecto de execução submetido ao INAC deve ser elaborado com um grau de pormenor que permita demonstrar que estão reunidos todos os requisitos referidos no número anterior.
+3 - Os prazos de aprovação de cada uma das fases referidas no presente artigo são definidos em regulamentação complementar, tendo em conta a complexidade de cada fase, não podendo nenhum dos prazos exceder 90 dias seguidos, contados a partir da data da entrega de todos os elementos que integram essa fase.
 
-4 - A aprovação prevista no presente artigo deve ser decidida no prazo de 90 dias úteis a contar da data da entrega do projecto, devidamente instruído.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 55/2010 - Diário da República n.º 105/2010, Série I de 2010-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2010-332462), em vigor a partir de 2010-06-01

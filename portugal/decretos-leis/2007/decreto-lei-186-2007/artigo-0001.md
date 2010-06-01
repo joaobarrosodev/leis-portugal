@@ -14,4 +14,8 @@ c) As pistas para fins agrícolas;
 
 d) Os heliportos utilizados exclusivamente em emergência médica;
 
-e) As pistas e heliportos utilizados exclusivamente por meios aéreos de combate a incêndios ou outros fins de protecção civil.
+e) As pistas e heliportos utilizados por meios aéreos de combate a incêndios ou outros fins de protecção civil.
+
+4 - A certificação das infra-estruturas previstas nas alíneas b) a e) do número anterior é objecto de legislação ou regulamentação específica, dadas as particularidades das actividades a que se destinam.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 55/2010 - Diário da República n.º 105/2010, Série I de 2010-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2010-332462), em vigor a partir de 2010-06-01

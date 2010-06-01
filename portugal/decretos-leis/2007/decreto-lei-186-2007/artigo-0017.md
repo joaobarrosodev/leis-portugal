@@ -8,9 +8,9 @@ b) Ter em funcionamento os equipamentos mínimos devidamente certificados e nece
 
 c) Existência de torre de controlo, equipamento e pessoal qualificado e devidamente certificado pelo INAC para o exercício do controlo de tráfego aéreo do aeródromo e equipamento adequado ao exercício das suas funções, incluindo a emissão de planos de voo, transmissão e recepção de mensagens de AFTN e gravação das comunicações relativas a esses serviços;
 
-d) Existência de sistemas de sinalização visual e luminosa de acordo com o tipo de operações a efectuar, nos termos do anexo n.º 14 à Convenção de Chicago;
+d) Existência de sistemas de sinalização visual e luminosa de acordo com o tipo de operações a efectuar, nos termos das normas constantes do anexo 14 à Convenção de Chicago;
 
-e) Existência de serviços de emergência próprios e permanentes que satisfaçam os requisitos e procedimentos de protecção, emergência, socorro e combate a incêndios previstos no anexo n.º 14 à Convenção de Chicago e demais regulamentação complementar;
+e) Existência de serviços de emergência permanentes que satisfaçam os requisitos e procedimentos de protecção, emergência, socorro e combate a incêndios previstos nas normas constantes do anexo 14 à Convenção de Chicago e demais regulamentação complementar;
 
 f) Existência de serviço de informação aeronáutica de aeródromo ou de equipamentos ou meios que permitam fornecer às tripulações a pertinente informação aeronáutica de apoio;
 
@@ -20,7 +20,7 @@ h) Existência de um sistema de gestão de segurança operacional;
 
 i) Existência de um programa de manutenção do aeródromo;
 
-j) Existência de meios que impeçam a aterragem de aeronaves sempre que o aeródromo estiver encerrado;
+j) Existência de dispositivos de sinalização para aviso a aeronaves de que o aeródromo não está em condições operacionais;
 
 l) Vedação das áreas operacionais de forma a impedir a intrusão de vida animal ou de pessoas não autorizadas;
 
@@ -42,4 +42,6 @@ b) Existência de instalações, equipamentos e recursos humanos adequados ao ex
 
 c) Existência de instalações, equipamentos, serviços de apoio e pessoal devidamente habilitado para o despacho de forma regular de tripulações, passageiros, respectiva bagagem, carga aérea e correio adequadas à procura de tráfego;
 
-d) Existência de zonas específicas destinadas ao embarque, desembarque, transferência ou trânsito de passageiros e sua bagagem de mão, nos termos do Regulamento n.º 1823/92, da Comissão, de 3 de Julho, relativo à supressão dos controlos e formalidades aplicáveis às bagagens de mão e às bagagens de porão das pessoas que efectuam um voo intracomunitário.
+d) Existência de zonas específicas destinadas ao embarque, desembarque, transferência ou trânsito de passageiros e sua bagagem de mão, nos termos do Regulamento (CEE) n.º 1823/92, da Comissão, de 3 de Julho, relativo à supressão dos controlos e formalidades aplicáveis às bagagens de mão e às bagagens de porão das pessoas que efectuam um voo intracomunitário.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 55/2010 - Diário da República n.º 105/2010, Série I de 2010-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2010-332462), em vigor a partir de 2010-06-01

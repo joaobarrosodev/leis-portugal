@@ -10,7 +10,7 @@ c) «AIP» (Aeronautical Information Publication) a publicação de informação
 
 d) «AIS» (Aeronautical Information Service) os serviços de informação aeronáutica;
 
-e) «AITA» o auxiliar de informação de tráfego de aeródromo;
+e) 'AITA' o agente de informação de tráfego de aeródromo;
 
 f) «ASA» a autoridade de segurança do aeródromo;
 
@@ -47,3 +47,5 @@ v) «TAF» (Terminal Aerodrome Forecast) a informação meteorológica de termin
 x) «VOLMET» (Volume Meteorological) a informação meteorológica para aeronaves em voo;
 
 z) «WGS 84» (World Geodetic System) o sistema geodésico mundial.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 55/2010 - Diário da República n.º 105/2010, Série I de 2010-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2010-332462), em vigor a partir de 2010-06-01

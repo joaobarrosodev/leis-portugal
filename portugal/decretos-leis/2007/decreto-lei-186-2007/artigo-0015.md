@@ -4,11 +4,11 @@
 
 a) Existência de meios de comunicação que permitam às tripulações contactar com os órgãos prestadores dos serviços de tráfego aéreo adjacentes, de forma a garantir a coordenação e a informação mínima necessárias à realização dos voos;
 
-b) Existência de equipamento de combate a incêndio e garantia da possibilidade da presença, durante as operações, de equipamento e pessoal da corporação de bombeiros mais próxima ou outra, desde que devidamente habilitados, em conformidade com o previsto no anexo n.º 14 à Convenção de Chicago e demais regulamentação complementar;
+b) Existência de equipamento de combate a incêndio e garantia da possibilidade da presença, durante as operações, de equipamento e pessoal da corporação de bombeiros mais próxima ou outra, desde que devidamente habilitados, em conformidade com as normas constantes do anexo 14 da Convenção de Chicago e demais regulamentação complementar;
 
 c) Existência de sistema de energia eléctrica de emergência compatível com o tipo de operações pretendidas;
 
-d) Existência de meios que impeçam a aterragem de aeronaves sempre que o aeródromo estiver encerrado;
+d) Existência de dispositivos de sinalização para aviso a aeronaves de que o aeródromo não está em condições operacionais;
 
 e) Existência de telefone e fax no aeródromo;
 
@@ -45,3 +45,5 @@ d) Operações de transporte aéreo limitadas a uma média anual não superior a
 7 - A derrogação prevista no número anterior é requerida ao INAC pelo operador de aeródromo, devendo o mesmo comprovar estarem reunidas as condições objectivas de apreciação ali previstas.
 
 8 - A derrogação é concedida pelo conselho directivo do INAC, no âmbito do procedimento de certificação do aeródromo, nas condições que vierem a ser determinadas e após submissão do respectivo pedido à Autoridade Nacional de Segurança da Aviação Civil, que, para o efeito, ouvirá a Comissão Europeia, nos termos do n.º 4 do artigo 4.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R2320" title="Link para Regulamento da Comunidade Europeia">2320/2002</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro, alterado pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0849" title="Link para Regulamento da Comunidade Europeia">849/2004</a>, do Parlamento Europeu e do Conselho, de 29 de Abril.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 55/2010 - Diário da República n.º 105/2010, Série I de 2010-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2010-332462), em vigor a partir de 2010-06-01

@@ -24,6 +24,10 @@ g) Parecer técnico vinculativo, emitido pela autoridade nacional competente no 
 
 5 - A contagem do prazo referido no número anterior apenas se inicia quando se verifique que o requerimento inicial se encontra devidamente instruído nos termos do n.º 2.
 
-6 - Da decisão do INAC devem constar todos os requisitos de natureza operacional, económica, financeira, organizativa, ambiental, de segurança e de facilitação aplicáveis ao projecto.
+6 - Da decisão do INAC devem constar todos os requisitos de natureza operacional, económica, financeira, organizativa, ambiental, de segurança e de facilitação aplicáveis ao projecto, bem como a identificação das fases do projecto necessárias à instrução do processo de certificação.
 
-7 - Da decisão do INAC cabe recurso tutelar para o membro do Governo responsável pelo sector da aviação civil.
+7 - As fases do projecto referidas no número anterior e os elementos a apresentar nessas fases, têm como referência geral o disposto na secção vi do capítulo ii da Portaria n.º 701-H/2008, de 29 de Julho.
+
+8 - Da decisão do INAC cabe recurso tutelar para o membro do Governo responsável pelo sector da aviação civil.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 55/2010 - Diário da República n.º 105/2010, Série I de 2010-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2010-332462), em vigor a partir de 2010-06-01
