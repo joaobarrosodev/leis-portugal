@@ -17,3 +17,5 @@ O artigo 6.º do Decreto-Lei n.º 118/92, de 25 de Junho, com a redacção confe
 5 - O PVP dos novos medicamentos genéricos a entrar nos grupos homogéneos deve ser inferior em 3% relativamente ao PVP do medicamento genérico de preço mais baixo, com pelo menos 10% de quota do mercado de medicamentos genéricos no grupo homogéneo.
 
 6 - Para efeitos do disposto no número anterior, considera-se 'quota do mercado de medicamentos genéricos no grupo homogéneo' o peso das vendas totais de cada medicamento genérico no total de vendas dos medicamentos genéricos nesse grupo.»
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 48-A/2010 - Diário da República n.º 93/2010, 1º Suplemento, Série I de 2010-05-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-a-2010-227779), em vigor a partir de 2010-06-01

@@ -10,7 +10,7 @@
 
 [Artigo 3.º — Regime de preços e descontos](artigo-0003.md)
 
-[Artigo 4.º — Autoridade competente para fixar o preço dos medicamentos](artigo-0004.md)
+[Artigo 4.º — Autoridade competente para autorizar o preço dos medicamentos](artigo-0004.md)
 
 ### Capítulo II — Formação dos preços
 
@@ -22,7 +22,7 @@
 
 [Artigo 7.º — Revisão anual dos preços](artigo-0007.md)
 
-[Artigo 8.º — Estabilidade de preços](artigo-0008.md)
+[Artigo 8.º — Preços provisórios](artigo-0008.md)
 
 #### Secção II — Regime especial aplicável aos medicamentos genéricos
 
@@ -36,15 +36,15 @@
 
 #### Secção IV — Margens de comercialização
 
-[Artigo 12.º — Fixação das margens máximas de comercialização](artigo-0012.md)
+[Artigo 12.º — Margens máximas de comercialização](artigo-0012.md)
 
 ### Capítulo III — Disposições finais e transitórias
 
 #### Secção I — Disposições finais
 
-[Artigo 13.º-A — Redução dos preços dos medicamentos](artigo-0013-a.md)
-
 [Artigo 13.º — Revisão excepcional de preço](artigo-0013.md)
+
+[Artigo 13.º-A — Redução dos preços dos medicamentos](artigo-0013-a.md)
 
 [Artigo 14.º — Alteração ao Decreto-Lei n.º 118/92, de 25 de Junho](artigo-0014.md)
 
