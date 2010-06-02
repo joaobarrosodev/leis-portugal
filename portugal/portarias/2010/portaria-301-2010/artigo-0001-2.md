@@ -1,0 +1,3 @@
+###### Artigo 1.º — Âmbito e objecto
+
+O presente Regulamento estabelece um regime de apoio à cessação temporária das actividades de pesca dos pescadores e dos armadores das embarcações de pesca, abrangidas pelo Plano de Recuperação da Pescada Branca do Sul e do Lagostim adoptado, a nível comunitário, pelo Regulamento (CE) n.º [2166/2005](http://data.europa.eu/eli/reg/2005/2166/oj?locale=pt), do Conselho, de 20 de Dezembro, pelo plano de ajustamento do esforço de pesca da pescada branca do sul, adiante designada pescada, e do lagostim e pelo Regulamento (CE) n.º [53/2010](http://data.europa.eu/eli/reg/2010/53/oj?locale=pt), do Conselho, de 14 de Janeiro.
