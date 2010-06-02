@@ -4,6 +4,8 @@
 
 2 - A autorização de funcionamento resulta de aprovação em processo de candidatura e da contratualização dos objectivos para o GIP, de acordo com as actividades previstas no artigo anterior.
 
-3 - A autorização referida no n.º 1 tem a validade de dois anos, podendo a entidade promotora candidatar-se a novo processo de autorização.
+3 - A autorização referida no n.º 1 tem a validade de um ano, podendo a entidade promotora candidatar-se a novo processo de autorização.
 
 4 - A autorização de funcionamento pode ser prolongada até ao encerramento dp período de candidatura imediatamente subsequente, caso caduque fora dos períodos de candidatura.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 298/2010 - Diário da República n.º 106/2010, Série I de 2010-06-01](https://diariodarepublica.pt/dr/detalhe/portaria/298-2010-332681), em vigor a partir de 2010-06-02

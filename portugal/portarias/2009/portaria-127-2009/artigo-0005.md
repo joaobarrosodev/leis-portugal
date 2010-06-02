@@ -10,7 +10,7 @@ c) Acompanhamento personalizado dos desempregados em fase de inserção ou reins
 
 d) Captação de ofertas junto de entidades empregadoras;
 
-e) Divulgação de ofertas de emprego e actividades de colocação;
+e) Divulgação de ofertas de emprego e colocação de desempregados ou candidatos a emprego nas ofertas disponíveis e adequadas;
 
 f) Encaminhamento para ofertas de qualificação;
 
@@ -25,3 +25,5 @@ j) Controlo de apresentação periódica dos beneficiários das prestações de 
 k) Outras actividades consideradas necessárias aos desempregados inscritos nos centros de emprego.
 
 2 - O Instituto do Emprego e Formação Profissional, I. P., é responsável por desenvolver sistemas de informação adequados ao eficaz desenvolvimento das actividades contratadas com o GIP.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 298/2010 - Diário da República n.º 106/2010, Série I de 2010-06-01](https://diariodarepublica.pt/dr/detalhe/portaria/298-2010-332681), em vigor a partir de 2010-06-02
