@@ -10,10 +10,18 @@
 
 [Artigo 4.º — Manutenção e conversão da relação jurídica de emprego público](artigo-0004.md)
 
+[Artigo 4.º-A — Aplicação de diplomas de revisão de carreiras e corpos especiais](artigo-0004-a.md)
+
 [Artigo 5.º — Concursos, reclassificações e reconversões](artigo-0005.md)
+
+[Artigo 5.º-A — Sistema centralizado de gestão](artigo-0005-a.md)
+
+[Artigo 5.º-B — Recrutamento](artigo-0005-b.md)
 
 [Artigo 6.º — Complemento regional de remuneração](artigo-0006.md)
 
 [Artigo 7.º — Norma de prevalência](artigo-0007.md)
 
 [Artigo 8.º — Entrada em vigor e produção de efeitos](artigo-0008.md)
+
+[Assinatura](assinatura.md)
