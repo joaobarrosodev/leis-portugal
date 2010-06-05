@@ -22,13 +22,13 @@ b) Prosseguir os objectivos de redução da sinistralidade e de sustentabilidade
 
 6.8 - A Concessionária não pode, enquanto não se verificar o termo inicial, nos termos definidos no n.º 5 da presente cláusula, onerar as receitas futuras das vias que integram a Rede Concessionada, salvo no quadro da celebração de Contratos de Financiamento Relevante previsto no n.º 2 da cláusula 52.
 
-6.9 - Os pagamentos a efectuar pelo Estado e os recebimentos a arrecadar por este, na qualidade de concedente, nos termos dos Contratos de Concessão do Estado referentes às Concessões SCUT, são assumidos pela Concessionária.
+6.9 - Compete ainda à concessionária o desenvolvimento da actividade de cobrança de taxas de portagem aos utilizadores na Rede Concessionada, quando essa actividade lhe seja expressamente atribuída nas bases de concessões integradas naquela Rede e nos correspondentes contratos de concessão.
 
-6.10 - Os pagamentos e os recebimentos referidos no número anterior são tidos em conta para efeitos da compensação financeira prevista no n.º 6 da presente cláusula, bem como da alteração da renda nos termos do n.º 16 da cláusula 70.
+6.10 - Sem prejuízo de as receitas e as despesas associadas à actividade referida no número anterior constituírem receitas e despesas próprias da Concessionária, o respectivo saldo líquido é contabilizado para efeitos de obtenção de direitos sobre benefícios económicos futuros, nos termos do disposto no n.º 6.7.
 
-6.11 - Os valores a considerar nos cálculos previstos no número anterior resultam da aplicação, aos montantes dos pagamentos realizados nos termos do n.º 9 da presente cláusula, do IPC correspondente aos anos que medeiem o respectivo pagamento e a verificação do termo inicial referido no n.º 5 da presente cláusula.
+6.11 - Os pagamentos a efectuar pelo Estado e os recebimentos a arrecadar por este, na qualidade de concedente, nos termos dos Contratos de Concessão do Estado referentes às Concessões SCUT, são assumidos pela Concessionária.
 
-6.12 -Pela celebração do presente Contrato, a Concessionária paga ao Estado, no ano de 2008, a quantia de (euro) 24 037 150, a qual é dividida em 12 prestações mensais.
+6.12 - Os pagamentos e os recebimentos referidos no número anterior são tidos em conta para efeitos da compensação financeira prevista no n.º 6 da presente cláusula, bem como da alteração da renda nos termos do n.º 16 da cláusula 70.
 
 7 - Receitas
 
@@ -36,13 +36,15 @@ A Concessionária tem direito a receber:
 
 a) O valor das taxas de portagem cobradas nas Vias Portajadas;
 
-b) O produto da Contribuição de Serviço Rodoviário;
+b) O valor das taxas de portagem devidas na Rede Concessionada, nos termos do n.º 6.9 e do disposto nos respectivos contratos de concessão;
 
-c) Os rendimentos de exploração do Estabelecimento da Concessão e do Empreendimento Concessionado, obtidos, nomeadamente, através do subconcessionamento parcial da Concessão;
+c) O produto da Contribuição de Serviço Rodoviário;
 
-d) Outros rendimentos, desde que previstos no presente contrato e obtidos no âmbito da Concessão; e
+d) Os rendimentos de exploração do Estabelecimento da Concessão e do Empreendimento Concessionado, obtidos, nomeadamente, através do subconcessionamento parcial da Concessão;
 
-e) Outros montantes, desde que se encontrem previstos na lei.
+e) Outros rendimentos, desde que previstos no presente contrato e obtidos no âmbito da Concessão; e
+
+f) Outros montantes, desde que se encontrem previstos na lei.
 
 8 - Serviço público
 
@@ -105,3 +107,5 @@ b) Pelas obras de arte incorporadas nas Vias e pelos terrenos para implantação
 11.11 - Revertem automaticamente para o Concedente, no Termo da Concessão, e sem qualquer indemnização, custo ou preço a suportar por este, todos os bens e direitos que integram a Concessão.
 
 11.12 - Os bens e direitos da Concessionária não abrangidos nos números anteriores e que sejam utilizados no desenvolvimento das actividades integradas na Concessão, podem ser livremente alienados, onerados e substituídos pela Concessionária.
+
+> Alterado pelo/a Anexo do/a [Resolução do Conselho de Ministros n.º 39-A/2010 - Diário da República n.º 108/2010, 1º Suplemento, Série I de 2010-06-04](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/39-a-2010-167405), em vigor a partir de 2010-06-05.

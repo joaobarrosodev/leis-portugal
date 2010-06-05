@@ -4,6 +4,8 @@
 
 [Assinatura](assinatura.md)
 
+[Anexo — Contrato de concessão](anexo/anexo.md)
+
 [Capítulo I — Disposições gerais](anexo/capitulo-i.md)
 
 [Capítulo II — Da Concessão](anexo/capitulo-ii.md)
