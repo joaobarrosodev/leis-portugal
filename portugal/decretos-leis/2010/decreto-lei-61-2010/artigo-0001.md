@@ -1,0 +1,3 @@
+###### Artigo 1.º — Objecto
+
+O presente decreto-lei estabelece as regras a que deve obedecer a colocação no mercado das embalagens aerossóis, transpondo para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2008&id=308L0047" title="Link para Directiva da Comunidade Europeia">2008/47/CE</a>, da Comissão, de 8 de Abril, que altera, para fins de adaptação ao progresso técnico, a Directiva n.º <a href="eurlex.asp?ano=1975&id=375L0324" title="Link para Directiva da Comunidade Europeia">75/324/CEE</a>, do Conselho, relativa à aproximação das legislações dos Estados membros respeitantes às embalagens aerossóis.
