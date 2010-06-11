@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2002-03-09 | Directiva 2002/3/CE do Parlamento Europeu e do Conselho, de 12 de Fevereiro de 2002 |
+| 2010-06-11 | leis-portugal (ato por identificar) |
