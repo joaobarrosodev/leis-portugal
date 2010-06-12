@@ -58,13 +58,15 @@
 
 ##### Subsecção II — Ligação e acesso às infra-estruturas da RNTIAT
 
-##### Subsecção III — Relacionamento comercial
+[Artigo 23.º — Ligação à RNTGN](artigo-0023.md)
 
 [Artigo 24.º — Acesso às infra-estruturas da RNTIAT](artigo-0024.md)
 
-##### Subsecção IV — Planeamento
+##### Subsecção III — Relacionamento comercial
 
 [Artigo 25.º — Relacionamento das concessionárias da RNTIAT](artigo-0025.md)
+
+##### Subsecção IV — Planeamento
 
 [Artigo 26.º — Planeamento da RNTIAT](artigo-0026.md)
 
@@ -201,3 +203,5 @@
 [Artigo 73.º — Norma revogatória](artigo-0073.md)
 
 [Artigo 74.º — Entrada em vigor](artigo-0074.md)
+
+[Assinatura](assinatura.md)
