@@ -1,6 +1,8 @@
-###### Artigo 21.º — Obrigações das concessionárias ou licenciadas de rede de distribuição
+###### Artigo 21.º — Direitos e obrigações
 
-Sem prejuízo das outras obrigações referidas no presente decreto-lei, são obrigações da concessionária ou licenciada de rede de distribuição, nomeadamente:
+1 - O disposto no n.º 1 do artigo 8.º do presente decreto-lei é aplicável, com as necessárias adaptações, às entidades titulares das licenças de serviço público de distribuição local de gás natural exercidas em regime de exclusivo público, nos termos do artigo 22.º
+
+2 - Sem prejuízo das outras obrigações referidas no presente decreto-lei, são obrigações da concessionária ou licenciada de rede de distribuição, nomeadamente:
 
 a) Assegurar a exploração e a manutenção das respectivas infra-estruturas de distribuição em condições de segurança, fiabilidade e qualidade de serviço;
 
@@ -19,3 +21,5 @@ g) Facultar aos utilizadores da respectiva rede de distribuição as informaçõ
 h) Fornecer ao operador de qualquer outra rede à qual esteja ligada e aos agentes de mercado as informações necessárias para permitir um desenvolvimento coordenado das diversas redes e um funcionamento seguro e eficiente do SNGN;
 
 i) Assegurar o tratamento de dados de utilização da rede no respeito pelas disposições legais de protecção de dados pessoais e preservar a confidencialidade das informações comercialmente sensíveis obtidas no exercício da sua actividade.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 65/2008 - Diário da República n.º 70/2008, Série I de 2008-04-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2008-249846)

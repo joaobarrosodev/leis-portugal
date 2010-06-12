@@ -56,7 +56,7 @@
 
 [Artigo 20.º — Âmbito](artigo-0020.md)
 
-[Artigo 21.º — Obrigações das concessionárias ou licenciadas de rede de distribuição](artigo-0021.md)
+[Artigo 21.º — Direitos e obrigações](artigo-0021.md)
 
 [Artigo 22.º — Licenças em regime de serviço público](artigo-0022.md)
 
@@ -185,6 +185,8 @@
 [Artigo 76.º — Norma revogatória](artigo-0076.md)
 
 [Artigo 77.º — Entrada em vigor](artigo-0077.md)
+
+[Assinatura](assinatura.md)
 
 ## Anexo I — (a que se refere o n.º 1 do artigo 68.º) Bases da concessão da actividade de transporte de gás natural através da Rede Nacional de Transporte de Gás Natural
 
