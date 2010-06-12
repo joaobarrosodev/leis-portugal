@@ -43,3 +43,5 @@ Foram ouvidos os órgãos de governo próprio das Regiões Autónomas e a Associ
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66/2010 - Diário da República n.º 112/2010, Série I de 2010-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2010-335465), em vigor a partir de 2010-06-12
