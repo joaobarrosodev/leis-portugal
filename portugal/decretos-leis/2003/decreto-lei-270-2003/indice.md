@@ -250,6 +250,8 @@
 
 [Artigo 66.º-P — Obrigações de notificação e comunicação](artigo-0066-p.md)
 
+[Artigo 66.º-Q — Relatório anual de segurança](artigo-0066-q.md)
+
 ### Capítulo VII — Entidade reguladora
 
 [Artigo 67.º — Exercício do poder regulamentar](artigo-0067.md)
