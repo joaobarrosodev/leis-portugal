@@ -1,0 +1,5 @@
+###### Artigo 66.º-Q — Relatório anual de segurança
+
+Para os efeitos dos artigos 66.º-C e 66.º-O do presente decreto-lei, caso sejam detectados novos factos ou erros após a apresentação do relatório anual de segurança, o Instituto da Mobilidade e dos Transportes Terrestres, I. P. (IMTT, I. P.), ou as empresas de transporte ferroviário, devem alterar ou corrigir os indicadores, o mais tardar até à apresentação do relatório anual seguinte
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 62/2010 - Diário da República n.º 111/2010, Série I de 2010-06-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2010-335456), em vigor a partir de 2010-06-14.

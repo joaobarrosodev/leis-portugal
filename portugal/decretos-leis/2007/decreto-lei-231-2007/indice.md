@@ -264,6 +264,8 @@
 
 [Artigo 66.º-P — Obrigações de notificação e comunicação](anexo/artigo-0066-p.md)
 
+[Artigo 66.º-Q — Relatório anual de segurança](anexo/artigo-0066-q.md)
+
 ### Capítulo VII — Entidade reguladora
 
 [Artigo 67.º — Exercício do poder regulamentar](anexo/artigo-0067.md)
@@ -336,4 +338,4 @@
 
 [Anexo IV — Autorização de colocação em serviço de material circulante em utilização](anexo-iv/anexo.md)
 
-[Anexo V — Indicadores comuns de segurança](anexo-v/anexo.md)
+[Anexo V — A) Indicadores comuns de segurança](anexo-v/anexo.md)
