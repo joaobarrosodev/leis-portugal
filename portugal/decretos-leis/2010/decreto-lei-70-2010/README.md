@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 70/2010
+
+Estabelece as regras para a determinação da condição de recursos a ter em conta na atribuição e manutenção das prestações
+
+- Identificador: `pt:dre:335683:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2010-34478775)
+- Registo no leis-portugal: `data/portugal/decretos-leis/2010/decreto-lei-70-2010.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2010-06-16 | Decreto-Lei n.º 70/2010 |
