@@ -8,7 +8,7 @@ b) Integração das pessoas referidas no artigo 6.º, cuja permanência no Estad
 
 c) Reforço da capacidade dos Estados-Membros para desenvolver, acompanhar e avaliar as suas políticas de asilo à luz das suas obrigações ao abrigo da actual e futura legislação comunitária relativa ao sistema comum europeu de asilo, tendo especialmente em vista as actividades de cooperação prática entre os Estados-Membros;
 
-d) Reinstalação das pessoas referidas na alínea e) do artigo 6. Para efeitos da presente decisão, por reinstalação entende-se o processo pelo qual os nacionais de países terceiros ou os apátridas são transferidos, a pedido do ACNUR baseado na necessidade de protecção internacional dessas pessoas, de um país terceiro para um Estado-Membro no qual serão autorizados a residir por força de um dos seguintes estatutos: i) Estatuto de refugiado na acepção da alínea d) do artigo 2.º da Directiva 2004/83/CE, ou ii) Estatuto que, por força da legislação nacional e comunitária, oferece os mesmos direitos e benefícios que o estatuto de refugiado;
+d) Reinstalação das pessoas referidas na alínea e) do artigo 6. Para efeitos da presente decisão, por reinstalação entende-se o processo pelo qual os nacionais de países terceiros ou os apátridas são transferidos, a pedido do ACNUR baseado na necessidade de protecção internacional dessas pessoas, de um país terceiro para um Estado-Membro no qual serão autorizados a residir por força de um dos seguintes estatutos:
 
 i) Estatuto de refugiado na acepção da alínea d) do artigo 2.º da Directiva 2004/83/CE, ou
 
