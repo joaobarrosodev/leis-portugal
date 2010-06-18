@@ -1,8 +1,8 @@
 ###### Artigo 14.º
 
-Aquando da circulação, o proprietário ou a pessoa singular responsável pelo animal de companhia deve poder apresentar às autoridades responsáveis pelos controlos um passaporte ou o certificado referido no n.o 2 do artigo 8.o que comprove que o animal preenche as condições impostas para a circulação em causa.
+Aquando da circulação, o proprietário ou a pessoa singular responsável pelo animal de companhia deve poder apresentar às autoridades responsáveis pelos controlos um passaporte ou o certificado referido no n.º 2 do artigo 8.º que comprove que o animal preenche as condições impostas para a circulação em causa.
 
-Em especial, no caso referido na alínea b) do n.o 1 do artigo 4.o, sempre que o transpondedor não cumpra o disposto na norma ISO 11784 ou no anexo A da norma ISO 11785, o proprietário ou a pessoa singular responsável pelo animal de companhia deve, aquando de qualquer controlo, fornecer os meios necessários para a leitura do transpondedor.
+No caso referido na alínea b) do primeiro parágrafo do n.º 1 do artigo 4.º, se o transpondedor não estiver em conformidade com os requisitos estabelecidos no Anexo I-A, o proprietário ou a pessoa singular responsável pelo animal de companhia em nome do proprietário deve, aquando de qualquer inspecção, fornecer os meios necessários para a leitura do transpondedor.
 
 Se os controlos revelarem que o animal não satisfaz as exigências estabelecidas pelo presente regulamento, a autoridade competente decidirá, em consulta com o veterinário oficial:
 
