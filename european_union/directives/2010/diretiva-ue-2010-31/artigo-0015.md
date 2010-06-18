@@ -1,0 +1,15 @@
+###### Artigo 15.º — Inspecção dos sistemas de ar condicionado
+
+1. Os Estados-Membros estabelecem as medidas necessárias para a realização de inspecções periódicas às partes acessíveis dos sistemas de ar condicionado com potência nominal útil superior a 12 kW. As inspecções incluem uma avaliação do rendimento do sistema de ar condicionado e da adequação da sua potência em função dos requisitos de climatização do edifício. A avaliação da adequação da potência do sistema de ar condicionado não precisa de ser repetida se não forem efectuadas modificações no sistema ou em algo que altere as necessidades de arrefecimento do edifício.
+
+Os Estados-Membros podem reduzir a frequência dessas inspecções ou aligeirá-las, conforme adequado, sempre que exista um sistema electrónico de monitorização e controlo.
+
+2. Os Estados-Membros podem estabelecer frequências de inspecção diferentes em função do tipo e da potência nominal útil do sistema de ar condicionado, tendo devidamente em conta os custos da inspecção do sistema de ar condicionado e as poupanças de energia estimadas susceptíveis de resultar da inspecção.
+
+3. Ao estabelecerem as medidas referidas nos n.^os^ 1 e 2 do presente artigo, os Estados-Membros asseguram, tanto quanto económica e tecnicamente viável, que as inspecções sejam efectuadas em consonância com a inspecção dos sistemas de aquecimento e de outros sistemas técnicos a que se refere o artigo 14.º da presente directiva, e com a inspecção de fugas a que se refere o Regulamento (CE) n.º 842/2006 do Parlamento Europeu e do Conselho, de 17 de Maio de 2006, relativo a determinados gases fluorados com efeito de estufa [([^17])](http://publications.europa.eu/resource/cellar/3d6e31e5-6fcc-48df-8b49-bcfed2164774.0018.02/DOC_1#ntr17-L_2010153PT.01001301-E0017).
+
+4. Em vez de aplicarem os n.^os^ 1 e 2, os Estados-Membros podem decidir tomar medidas para assegurar que os utilizadores sejam aconselhados quanto à substituição dos sistemas de ar condicionado ou quanto a outras modificações do sistema de ar condicionado, o que pode passar por inspecções para avaliar a eficiência e a potência adequada do sistema de ar condicionado. O impacto geral desta abordagem é equivalente ao que resulta do disposto nos n.^os^ 1, 2 e 3.
+
+Os Estados-Membros que decidam aplicar as medidas referidas no primeiro parágrafo devem apresentar à Comissão, até 30 de Junho de 2011, um relatório sobre a equivalência entre essas medidas e as medidas a que se referem os n.^os^ 1, 2 e 3 do presente artigo. Os Estados-Membros apresentam estes relatórios à Comissão de três em três anos. Os relatórios podem ser incluídos nos planos de acção para a eficiência energética a que se refere o n.º 2 do artigo 14.º da Directiva 2006/32/CE.
+
+5. Após receber o relatório nacional de um Estado-Membro sobre a aplicação da opção descrita no n.º 4, a Comissão pode solicitar mais informações específicas acerca dos requisitos e da equivalência das medidas estabelecidas nesse número. Nesse caso, o Estado-Membro em causa apresenta as informações solicitadas, ou propõe alterações, num prazo de nove meses.
