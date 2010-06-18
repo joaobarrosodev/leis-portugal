@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2006-06-26 | Despacho Normativo n.º 36/2006 |
+| 2010-06-18 | Despacho Normativo n.º 16/2006 e mais 1 ato |
