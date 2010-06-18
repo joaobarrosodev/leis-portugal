@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2005-04-07 | Despacho Normativo n.º 23/2005 |
+| 2010-06-18 | Declaração de Rectificação n.º 1172/2010 |
