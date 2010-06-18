@@ -86,22 +86,22 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/cc473db5-757a-4a51-9847-1e9a1f6813dd.0018.03/DOC_1#src.E0001)) JO C 255 de 14.10.2005, p. 91.
+> ([^1^](http://publications.europa.eu/resource/cellar/ece82624-278d-4613-942f-473532434e3e.0019.03/DOC_2#src.E0001)) JO C 255 de 14.10.2005, p. 91.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/cc473db5-757a-4a51-9847-1e9a1f6813dd.0018.03/DOC_1#src.E0002)) JO C 231 de 20.9.2005, p. 19.
+> ([^2^](http://publications.europa.eu/resource/cellar/ece82624-278d-4613-942f-473532434e3e.0019.03/DOC_2#src.E0002)) JO C 231 de 20.9.2005, p. 19.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/cc473db5-757a-4a51-9847-1e9a1f6813dd.0018.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 6 de Julho de 2005 (ainda não publicado no Jornal Oficial), posição comum do Conselho de 12 de Junho de 2006 (ainda não publicada no Jornal Oficial) e posição do Parlamento Europeu de 4 de Julho de 2006 (ainda não publicada no Jornal Oficial).
+> ([^3^](http://publications.europa.eu/resource/cellar/ece82624-278d-4613-942f-473532434e3e.0019.03/DOC_2#src.E0003)) Parecer do Parlamento Europeu de 6 de Julho de 2005 (ainda não publicado no Jornal Oficial), posição comum do Conselho de 12 de Junho de 2006 (ainda não publicada no Jornal Oficial) e posição do Parlamento Europeu de 4 de Julho de 2006 (ainda não publicada no Jornal Oficial).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/cc473db5-757a-4a51-9847-1e9a1f6813dd.0018.03/DOC_1#src.E0004)) Ver página 25 do presente Jornal Oficial.
+> ([^4^](http://publications.europa.eu/resource/cellar/ece82624-278d-4613-942f-473532434e3e.0019.03/DOC_2#src.E0004)) Ver página 25 do presente Jornal Oficial.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/cc473db5-757a-4a51-9847-1e9a1f6813dd.0018.03/DOC_1#src.E0005)) JO L 161 de 26.6.1999, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 173/2005 (JO L 29 de 2.2.2005, p. 3).
+> ([^5^](http://publications.europa.eu/resource/cellar/ece82624-278d-4613-942f-473532434e3e.0019.03/DOC_2#src.E0005)) JO L 161 de 26.6.1999, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 173/2005 (JO L 29 de 2.2.2005, p. 3).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/cc473db5-757a-4a51-9847-1e9a1f6813dd.0018.03/DOC_1#src.E0006)) Ver página 12 do presente Jornal Oficial.
+> ([^6^](http://publications.europa.eu/resource/cellar/ece82624-278d-4613-942f-473532434e3e.0019.03/DOC_2#src.E0006)) Ver página 12 do presente Jornal Oficial.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/cc473db5-757a-4a51-9847-1e9a1f6813dd.0018.03/DOC_1#src.E0007)) Ver página 79 do presente Jornal Oficial.
+> ([^7^](http://publications.europa.eu/resource/cellar/ece82624-278d-4613-942f-473532434e3e.0019.03/DOC_2#src.E0007)) Ver página 79 do presente Jornal Oficial.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/cc473db5-757a-4a51-9847-1e9a1f6813dd.0018.03/DOC_1#src.E0008)) JO L 277 de 21.10.2005, p. 1.
+> ([^8^](http://publications.europa.eu/resource/cellar/ece82624-278d-4613-942f-473532434e3e.0019.03/DOC_2#src.E0008)) JO L 277 de 21.10.2005, p. 1.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/cc473db5-757a-4a51-9847-1e9a1f6813dd.0018.03/DOC_1#src.E0009)) JO L 213 de 13.8.1999, p. 1.
+> ([^9^](http://publications.europa.eu/resource/cellar/ece82624-278d-4613-942f-473532434e3e.0019.03/DOC_2#src.E0009)) JO L 213 de 13.8.1999, p. 1.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/cc473db5-757a-4a51-9847-1e9a1f6813dd.0018.03/DOC_1#src.E0010)) Ver página 19 do presente Jornal Oficial.
+> ([^10^](http://publications.europa.eu/resource/cellar/ece82624-278d-4613-942f-473532434e3e.0019.03/DOC_2#src.E0010)) Ver página 19 do presente Jornal Oficial.

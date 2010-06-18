@@ -10,4 +10,4 @@ Os Estados-Membros participantes podem decidir por unanimidade que a autoridade 
 
 Os auditores são independentes do sistema de controlo a que se refere o n.º 1 do artigo 16.º
 
-3. Cada Estado-Membro que participe no programa operacional nomeia representantes para o comité de acompanhamento previsto no artigo 62.º do Regulamento (CE) n.º 1083/2006.
+3. Cada Estado-Membro que participe no programa operacional nomeia representantes [**►C1**](http://publications.europa.eu/resource/celex/32006R1080R%2803%29) para o comité de acompanhamento previsto no artigo 63.º do Regulamento (CE) n.º 1083/2006.**◄**
