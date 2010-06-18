@@ -12,8 +12,12 @@ d) Taxa máxima de juro de mora: taxa máxima aplicada pelo Turismo de Portugal,
 
 2 - O prazo de carência de capital integra-se no prazo máximo de reembolso.
 
-3 - A taxa de cobertura dos investimentos por capital próprio não deve ser inferior a 10 %.
+3 - A taxa de cobertura dos investimentos por capital próprio não pode ser inferior a 10 %, salvo, por razões devidamente justificadas e autorizadas pelo membro do Governo responsável pela área do turismo, no caso de projectos desenvolvidos pelas entidades a que se refere a alínea a) do artigo 4.º do presente Regulamento.
 
-4 - Por motivos devidamente fundamentados e desde que as características dos respectivos projectos o justifiquem, pode o membro do Governo responsável pela área do turismo autorizar que os financiamentos a conceder excedam os prazos máximos a que se referem as alíneas a) e b) do n.º 1.
+4 - Por motivos devidamente fundamentados e desde que as características dos respectivos projectos o justifiquem, pode o membro do Governo responsável pela área do turismo autorizar que os financiamentos a conceder excedam, no máximo, em um terço os prazos máximos a que se referem as alíneas a) e b) do n.º 1 do presente artigo.
 
-5 - O reembolso dos financiamentos é assegurado por garantia bancária ou hipoteca, podendo o Turismo de Portugal, I. P., fundamentadamente, aceitar outras garantias admitidas em direito.
+5 - Sem prejuízo do disposto no número seguinte, o reembolso dos financiamentos é assegurado por garantia bancária.
+
+6 - O Turismo de Portugal, I. P., pode, fundamentadamente, admitir a dispensa de prestação de garantia às entidades regionais de turismo.
+
+> Alterado pelo/a [Despacho Normativo n.º 16/2010](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2010-3620231), publicado em 2010-06-18.
