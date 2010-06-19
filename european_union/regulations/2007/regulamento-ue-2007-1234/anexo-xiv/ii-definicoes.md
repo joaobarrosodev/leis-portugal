@@ -8,7 +8,7 @@ Sem prejuízo de outras definições a estabelecer pela Comissão para efeitos d
 
 3. «Carne congelada de aves de capoeira»: carne de aves de capoeira que deve ser congelada logo que possível no âmbito dos procedimentos de abate normais e mantida permanentemente a uma temperatura não superior a – 12 °C;
 
-4. «Carne ultracongelada de aves de capoeira»: carne de aves de capoeira que deve ser mantida permanentemente a uma temperatura que não exceda os –18ºC, com a tolerância prevista na Directiva 89/108/CEE do Conselho, de 21 de Dezembro de 1988, relativa à aproximação das legislações dos Estados-membros respeitantes aos alimentos ultracongelados destinados à alimentação humana ([^97^](http://publications.europa.eu/resource/cellar/53444a17-a60f-491a-8786-4ae59543359d.0018.03/DOC_1#E0105));
+4. «Carne ultracongelada de aves de capoeira»: carne de aves de capoeira que deve ser mantida permanentemente a uma temperatura que não exceda os –18ºC, com a tolerância prevista na Directiva 89/108/CEE do Conselho, de 21 de Dezembro de 1988, relativa à aproximação das legislações dos Estados-membros respeitantes aos alimentos ultracongelados destinados à alimentação humana ([^97^](http://publications.europa.eu/resource/cellar/b7a8cce4-1cee-4a09-acb3-05d9aa2ef53b.0018.03/DOC_1#E0105));
 
 5. «Preparação de carne de aves de capoeira»: carne de aves de capoeira na acepção do presente regulamento, incluindo carne de aves de capoeira que tenha sido reduzida a fragmentos, a que foram adicionados outros géneros alimentícios, condimentos ou aditivos ou que foi submetida a um processamento insuficiente para alterar a estrutura das suas fibras musculares e eliminar assim as características de carne crua;
 

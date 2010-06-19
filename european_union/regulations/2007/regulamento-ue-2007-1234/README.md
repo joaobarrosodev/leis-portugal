@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-07-01 | leis-portugal (ato por identificar) |
 | 2009-08-01 | REGULAMENTO (CE) N. o 435/2009 e mais 1 ato |
 | 2010-05-01 | REGULAMENTO (CE) N. o 1047/2009 e mais 1 ato |
+| 2010-06-19 | REGULAMENTO (UE) N. o 513/2010 |

@@ -11,8 +11,8 @@
 | Irlanda | 0 |  |  |
 | Grécia | 158 702,0 | 0 |  |
 | Espanha | 498 480,2 | 53 810,2 |  |
-| França (metrópole) | 2 956 786,7 |  | 0 |
-| Departamentos ultramarinos franceses | 480 244,5 |  |  |
+| França (metrópole) | 3 004 811,15 |  | 0 |
+| Departamentos ultramarinos franceses | 432 220,05 |  |  |
 | Itália | 508 379,0 | 32 492,5 |  |
 | Letónia | 0 |  |  |
 | Lituânia | 90 252,0 |  |  |
