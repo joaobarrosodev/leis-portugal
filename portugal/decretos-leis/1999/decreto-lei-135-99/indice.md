@@ -34,6 +34,8 @@
 
 [Artigo 13.º — Formalidades administrativas](artigo-0013.md)
 
+[Artigo 13.º-A — Simplificação de procedimentos administrativos](artigo-0013-a.md)
+
 [Artigo 14.º — Suportes de comunicação administrativa](artigo-0014.md)
 
 [Artigo 15.º — Convocatórias e avisos](artigo-0015.md)
