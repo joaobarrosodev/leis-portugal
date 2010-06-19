@@ -2,10 +2,12 @@
 
 1 - A emissão de moeda metálica, independentemente do tipo de acabamento, compete ao Estado, através da Direcção-Geral do Tesouro e Finanças, de acordo com o volume de emissão aprovado pelo Banco Central Europeu.
 
-2 - As emissões comemorativas de moedas correntes e as emissões de moeda de colecção são aprovadas por resolução do Conselho de Ministros, ouvido o Banco de Portugal.
+2 - As emissões comemorativas de moedas correntes e as emissões de moeda de colecção são aprovadas por portaria do membro do Governo responsável pela área das finanças, ouvido o Banco de Portugal.
 
-3 - A resolução do Conselho de Ministros referida no número anterior que aprove a emissão comemorativa de moeda corrente fixa as características visuais e a face nacional da moeda, os tipos de acabamento e o respectivo volume de emissão, com observância dos procedimentos estabelecidos a nível comunitário.
+3 - A portaria referida no número anterior que aprove a emissão comemorativa de moeda corrente fixa as características visuais e a face nacional da moeda, os tipos de acabamento e o respectivo volume de emissão, observando os procedimentos estabelecidos a nível comunitário.
 
-4 - A resolução do Conselho de Ministros referida no n.º 2 que aprove a emissão de moeda de colecção fixa as características visuais, os tipos de acabamento, o valor facial e as especificações técnicas da moeda, bem como o respectivo volume de emissão.
+4 - A portaria referida no n.º 2 que aprove a emissão de moeda de colecção fixa as características visuais, os tipos de acabamento, o valor facial e as especificações técnicas da moeda, bem como o respectivo volume de emissão.
 
 5 - Compete à Imprensa Nacional-Casa da Moeda, S. A., adiante designada por INCM, propor à Direcção-Geral do Tesouro e Finanças as emissões comemorativas de moedas correntes e de moeda de colecção.
+
+> Alterado pelo/a Artigo 82.º do/a [Decreto-Lei n.º 72-A/2010 - Diário da República n.º 117/2010, 1º Suplemento, Série I de 2010-06-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-a-2010-569757), em vigor a partir de 2010-06-19, produz efeitos a partir de 2010-01-01

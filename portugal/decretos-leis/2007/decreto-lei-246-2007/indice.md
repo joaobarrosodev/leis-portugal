@@ -53,3 +53,5 @@
 [Artigo 21.º — Comercialização de moedas metálicas denominadas em escudos](artigo-0021.md)
 
 [Artigo 22.º — Norma revogatória](artigo-0022.md)
+
+[Assinatura](assinatura.md)
