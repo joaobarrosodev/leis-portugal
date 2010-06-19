@@ -7,3 +7,5 @@
 3 - O disposto no número anterior não se aplica às chamadas de conteúdo meramente informativo.
 
 4 - A definição dos elementos que devem constar do registo histórico, bem como o tratamento a dar aos dados pessoais recolhidos, são aprovados por portaria do membro do Governo responsável pela área da defesa do consumidor, com observância das regras relativas ao tratamento de dados pessoais e à protecção da privacidade no sector das comunicações electrónicas.
+
+> Revogado pelo/a Artigo 92.º do/a [Decreto-Lei n.º 72-A/2010 - Diário da República n.º 117/2010, 1º Suplemento, Série I de 2010-06-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-a-2010-569757), em vigor a partir de 2010-06-19, produz efeitos a partir de 2010-01-01
