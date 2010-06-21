@@ -16,4 +16,6 @@ f) Dispor de um processo relativo à operação, com toda a documentação relac
 
 g) Proceder à reposição dos montantes objecto de correcção financeira decididos pelas entidades competentes, nos termos definidos pelas mesmas e que constarão, discriminadamente, da notificação formal da constituição de dívida;
 
-h) Cumprir os normativos nacionais e comunitários em matéria de ambiente, higiene e bem-estar animal.
+h) Cumprir as disposições nacionais e comunitárias aplicáveis em matéria de ambiente, higiene e bem-estar animal, aplicáveis ao investimento.
+
+> Alterado pelo/a [Decreto-Lei n.º 69/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2010-335686), publicado em 2010-06-16.

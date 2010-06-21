@@ -26,4 +26,6 @@ j) Montante da participação do beneficiário no custo elegível da operação 
 
 l) Explicitação das fontes de financiamento comunitário e nacional e respectivas taxas de comparticipação.
 
-3 - As alterações aos elementos constantes das alíneas a), h), i) e j) do número anterior, quer sejam anteriores ou posteriores à celebração do contrato de financiamento, devem dar origem a nova decisão de aprovação.
+3 - As alterações aos elementos constantes das alíneas a) e i) do número anterior, quer sejam anteriores ou posteriores à celebração do contrato de financiamento, devem dar origem a nova decisão de aprovação.
+
+> Alterado pelo/a [Decreto-Lei n.º 69/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2010-335686), publicado em 2010-06-16.

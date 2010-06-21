@@ -10,4 +10,6 @@
 
 5 - A reposição de quantias devidas nos termos dos números anteriores é realizada pelo beneficiário no prazo de 30 dias contados da data da notificação, findo o qual são devidos juros de mora sobre o montante devido.
 
-6 - Os termos e efeitos da resolução, da modificação ou da denúncia do contrato, designadamente, a obrigação de reposição de quantias já pagas ao beneficiário, são objecto de decisão da autoridade de gestão, sob proposta da entidade contratante.
+6 - Sem prejuízo do disposto no n.º 4 do artigo 16.º do presente decreto-lei, os termos e efeitos da resolução, da modificação ou da denúncia do contrato, designadamente a obrigação de reposição de quantias já pagas ao beneficiário, são objecto de decisão da autoridade de gestão, sob proposta da entidade contratante.
+
+> Alterado pelo/a [Decreto-Lei n.º 69/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2010-335686), publicado em 2010-06-16.
