@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2008-03-05 | Decreto-Lei n.º 37-A/2008 |
+| 2010-06-21 | Decreto-Lei n.º 66/2009 e mais 1 ato |
