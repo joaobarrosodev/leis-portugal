@@ -6,7 +6,7 @@
 
 3 - Em regulamento específico são previstas as situações em que o contrato de financiamento pode ser substituído por um termo de aceitação.
 
-4 - Os contratos de financiamento são celebrados de acordo com modelos aprovados pela autoridade de gestão, deles devendo constar, para além dos elementos indicados no n.º 2 do artigo 8.º, os seguintes elementos:
+4 - Os contratos de financiamento, para além dos elementos indicados no n.º 2 do artigo 8.º, devem conter os seguintes elementos:
 
 a) Os objectivos, prazos de realização da operação e os indicadores de realização e resultado, quando aplicável, a alcançar pela operação;
 
@@ -18,7 +18,7 @@ d) Os prazos de pagamento ao beneficiário;
 
 e) O conteúdo e a periodicidade dos relatórios de execução da operação a apresentar pelo beneficiário à outra parte contratante ou à autoridade de gestão, quando aplicável;
 
-f) A obrigação de o beneficiário efectuar todos os pagamentos relativo à operação através de transferência bancária e, excepcionalmente, por cheque, até ao montante máximo previsto em regulamento específico;
+f) A obrigação de o beneficiário efectuar todos os pagamentos relativos à operação através de transferência bancária, por débito em conta ou por cheque, nos termos previstos em regulamento específico;
 
 g) A especificação das consequências de eventuais incumprimentos, incluindo a rescisão;
 
@@ -31,3 +31,5 @@ j) A obrigação por parte do beneficiário de cumprir as disposições que se l
 5 - Após a recepção do contrato de financiamento, o beneficiário dispõe do prazo definido em regulamento específico para a devolução do mesmo, devidamente firmado.
 
 6 - A não devolução do contrato no prazo referido no número anterior determina a caducidade da decisão de aprovação quando não tenha sido apresentada uma justificação pelo beneficiário ou esta não tenha sido aceite pela autoridade de gestão.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2009-605545), publicado em 2009-03-20.
