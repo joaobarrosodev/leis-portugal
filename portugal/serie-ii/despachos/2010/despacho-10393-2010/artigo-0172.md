@@ -1,0 +1,3 @@
+###### Artigo 172.º — Fiscalização do exercício da caça
+
+Na fiscalização da caça, em virtude de os indivíduos a fiscalizar serem portadores de armas de fogo, é indispensável tomarem-se medidas especiais de segurança, destacando-se, de entre essas medidas, as que tendam a neutralizar as armas, devendo, para tanto, o comandante da patrulha, ao avistar caçadores, à distância conveniente, mandar fazer alto, deporem as armas no chão ou em local adequado existente nas imediações e que se afastem das mesmas. Só após o cumprimento destas ordens se procede às verificações que se devam efectuar, enquanto um dos elementos da patrulha garante a segurança da força.

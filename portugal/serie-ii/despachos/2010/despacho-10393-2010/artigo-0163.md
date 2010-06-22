@@ -1,0 +1,3 @@
+###### Artigo 163.º — Segurança durante os patrulhamentos
+
+Sendo preocupação do efectivo, em todos os seus actos, usar e aplicar as medidas de segurança individual com vista à salvaguarda da sua integridade física e de terceiros, do material e equipamento que utiliza, devem os elementos das patrulhas, face à forma como têm de desenvolver a sua actividade, ter sempre a preocupação da sua segurança, tanto durante os deslocamentos como quando estacionados, tomando, em cada momento, as medidas mais adequadas àquele fim, sem prejuízo das missões a cumprir, procedendo de acordo com o Manual de Operações da Guarda.
