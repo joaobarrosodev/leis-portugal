@@ -1,6 +1,6 @@
 ###### Artigo 60.º — Regulamentação
 
-Compete igualmente à CMVM a elaboração dos regulamentos necessários à concretização e ao desenvolvimento do disposto no presente diploma, nomeadamente no que respeita às seguintes matérias:
+Compete igualmente à CMVM a elaboração dos regulamentos necessários à concretização e ao desenvolvimento do disposto no presente decreto-lei, nomeadamente no que respeita às seguintes matérias:
 
 a) Critérios de dispersão das unidades de participação de cada fundo de investimento;
 
@@ -42,6 +42,14 @@ t) Subcontratação de funções compreendidas na actividade de administração 
 
 u) Afectação de receitas e proveitos pagos à entidade gestora ou a outras entidades em consequência do exercício da actividade daquela;
 
-v) Aquisição e detenção pelos fundos de investimento de participações em sociedades imobiliárias para além das condições previstas neste diploma.
+v) Aquisição e detenção pelos fundos de investimento de participações em sociedades imobiliárias para além das condições previstas neste diploma;
+
+x) Termos e condições em que os FII e as SIIMO podem tornar público, sob qualquer forma, medidas ou índices de rendibilidade e risco dos fundos ou sociedades de investimento e as regras a que obedece o cálculo dessas medidas ou índices;
+
+z) Critérios de dispersão das acções de cada SIIMO;
+
+aa) Conteúdo do contrato de sociedade das SIIMO.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 71/2010 - Diário da República n.º 117/2010, Série I de 2010-06-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2010-335466), em vigor a partir de 2010-06-23
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 13/2005 - Diário da República n.º 5/2005, Série I-A de 2005-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2005-456834), em vigor a partir de 2005-01-12

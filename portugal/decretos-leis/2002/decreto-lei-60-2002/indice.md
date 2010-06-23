@@ -78,9 +78,9 @@
 
 [Artigo 21.º — Constituição dos fundos](anexo/artigo-0021.md)
 
-#### Secção II — Do exercício da actividade em geral
-
 [Artigo 21.º-A — Eficácia das alterações aos contratos](anexo/artigo-0021-a.md)
+
+#### Secção II — Do exercício da actividade em geral
 
 [Artigo 22.º — Regulamento de gestão](anexo/artigo-0022.md)
 
@@ -172,7 +172,51 @@
 
 [Artigo 58.º — Publicidade e informações](anexo/artigo-0058.md)
 
-### Capítulo VII — Supervisão e regulamentação
+### Capítulo VII — Sociedades de investimento imobiliário
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 71/2010 - Diário da República n.º 117/2010, Série I de 2010-06-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2010-335466), em vigor a partir de 2010-06-23
+
+#### Secção I — Sociedades de investimento imobiliário
+
+> Aditado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 71/2010 - Diário da República n.º 117/2010, Série I de 2010-06-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2010-335466), em vigor a partir de 2010-06-23
+
+[Artigo 58.º-A — Sociedades de investimento imobiliário](anexo/artigo-0058-a.md)
+
+[Artigo 58.º-B — Noção de SIIMO](anexo/artigo-0058-b.md)
+
+[Artigo 58.º-C — Denominação e espécie](anexo/artigo-0058-c.md)
+
+[Artigo 58.º-D — Acções](anexo/artigo-0058-d.md)
+
+[Artigo 58.º-E — Capital social e património](anexo/artigo-0058-e.md)
+
+[Artigo 58.º-F — Fundos próprios](anexo/artigo-0058-f.md)
+
+#### Secção II — Acesso e exercício da actividade
+
+> Aditado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 71/2010 - Diário da República n.º 117/2010, Série I de 2010-06-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2010-335466), em vigor a partir de 2010-06-23
+
+[Artigo 58.º-G — Autorização](anexo/artigo-0058-g.md)
+
+[Artigo 58.º-H — Caducidade da autorização](anexo/artigo-0058-h.md)
+
+[Artigo 58.º-I — Gestão](anexo/artigo-0058-i.md)
+
+[Artigo 58.º-J — Deveres e responsabilidades dos membros dos órgãos de administração e de fiscalização das SIIMO e das respectivas entidades gestoras](anexo/artigo-0058-j.md)
+
+[Artigo 58.º-L — Depositário](anexo/artigo-0058-l.md)
+
+[Artigo 58.º-M — Aquisições proibidas por conta das SIIMO](anexo/artigo-0058-m.md)
+
+[Artigo 58.º-N — Regulamento de gestão](anexo/artigo-0058-n.md)
+
+[Artigo 58.º-O — Assembleia de accionistas](anexo/artigo-0058-o.md)
+
+[Artigo 58.º-P — Liquidação e partilha](anexo/artigo-0058-p.md)
+
+### Capítulo VIII — Supervisão e regulamentação
+
+> Aditado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 71/2010 - Diário da República n.º 117/2010, Série I de 2010-06-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2010-335466), em vigor a partir de 2010-06-23
 
 [Artigo 59.º — Supervisão](anexo/artigo-0059.md)
 
