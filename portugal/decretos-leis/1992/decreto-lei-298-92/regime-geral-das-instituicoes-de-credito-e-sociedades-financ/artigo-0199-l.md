@@ -46,10 +46,12 @@ b) Não são aplicáveis as alíneas d), e) e f) do n.º 1 do artigo 49.º;
 
 c) Nos artigos 52.º e 60.º, a referência às operações constantes da lista anexa à Directiva n.º 2006/48/CE, do Parlamento Europeu e do Conselho, de 14 de Junho, é substituída pela referência à actividade e serviços enumerados nos n.os 2 e 3 do artigo 5.º da Directiva n.º 85/611/CEE, de 20 de Dezembro, tal como modificada pela Directiva n.º 2001/107/CE, do Parlamento Europeu e do Conselho, de 21 de Janeiro;
 
-d) As normas a que se refere o n.º 1 do artigo 53.º são as normas de conduta, as que regem a forma e o conteúdo das acções publicitárias e as que regulam a comercialização de unidades de participação de fundos de investimento mobiliário, bem como as relativas às obrigações de informação, de declaração e de publicação;
+d) As normas a que se refere o n.º 1 do artigo 53.º são as normas de conduta, as que regem a forma e o conteúdo das acções publicitárias e as que regulam a comercialização de unidades de participação de fundos de investimento mobiliário ou de acções de sociedades de investimento mobiliário, bem como as relativas às obrigações de informação, de declaração e de publicação;
 
 e) Na medida em que tal se mostre necessário para o exercício das competências das autoridades de supervisão dos Estados membros de origem, e a pedido destas, a Comissão do Mercado de Valores Mobiliários informá-las-á de todas as providências que tenham sido adoptadas nos termos do n.º 6 do artigo 53.º;
 
 f) Em caso de modificação do plano de actividades a que se refere o n.º 1 do artigo 61.º, a sociedade gestora comunicá-lo-á previamente à Comissão do Mercado de Valores Mobiliários, podendo esta, sendo caso disso, indicar à empresa qualquer alteração ou complemento em relação às informações que tiverem sido comunicadas nos termos do n.º 1 do artigo 50.º
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 71/2010 - Diário da República n.º 117/2010, Série I de 2010-06-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2010-335466), em vigor a partir de 2010-06-23
 
 > Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, 2º Suplemento, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
