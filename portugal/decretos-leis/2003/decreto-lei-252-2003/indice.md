@@ -2,10 +2,6 @@
 
 [Diploma](preambulo.md)
 
-[Artigo 45.º-A — Instrumentos financeiros derivados](artigo-0045-a.md)
-
-[Artigo 44.º-A — Instrumentos do mercado monetário](artigo-0044-a.md)
-
 [Artigo 1.º — Regime jurídico dos organismos de investimento colectivo](artigo-0001.md)
 
 [Artigo 2.º — Regime transitório](artigo-0002.md)
@@ -152,7 +148,11 @@
 
 [Artigo 44.º — Valores mobiliários](anexo/artigo-0044.md)
 
+[Artigo 44.º-A — Instrumentos do mercado monetário](artigo-0044-a.md)
+
 [Artigo 45.º — Instrumentos financeiros elegíveis](anexo/artigo-0045.md)
+
+[Artigo 45.º-A — Instrumentos financeiros derivados](artigo-0045-a.md)
 
 [Artigo 45.º-B — Índices financeiros](anexo/artigo-0045-b.md)
 
@@ -251,6 +251,50 @@
 [Artigo 80.º — Agrupamentos](anexo/artigo-0080.md)
 
 [Artigo 81.º — OIC garantidos](anexo/artigo-0081.md)
+
+### Capítulo VI — Sociedades de investimento mobiliário
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 71/2010 - Diário da República n.º 117/2010, Série I de 2010-06-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2010-335466), em vigor a partir de 2010-06-23
+
+#### Secção I — Disposições gerais
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 71/2010 - Diário da República n.º 117/2010, Série I de 2010-06-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2010-335466), em vigor a partir de 2010-06-23
+
+[Artigo 81.º-A — Sociedades de investimento mobiliário](anexo/artigo-0081-a.md)
+
+[Artigo 81.º-B — Denominação e espécie](anexo/artigo-0081-b.md)
+
+[Artigo 81.º-C — Acções](anexo/artigo-0081-c.md)
+
+[Artigo 81.º-D — Capital social e património](anexo/artigo-0081-d.md)
+
+[Artigo 81.º-E — Fundos próprios](anexo/artigo-0081-e.md)
+
+#### Secção II — Acesso e exercício da actividade
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 71/2010 - Diário da República n.º 117/2010, Série I de 2010-06-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2010-335466), em vigor a partir de 2010-06-23
+
+[Artigo 81.º-F — Autorização e constituição](anexo/artigo-0081-f.md)
+
+[Artigo 81.º-G — Caducidade da autorização](anexo/artigo-0081-g.md)
+
+[Artigo 81.º-H — Gestão](anexo/artigo-0081-h.md)
+
+[Artigo 81.º-I — Deveres e responsabilidades dos membros dos órgãos de administração e de fiscalização das SIM e das respectivas entidades gestoras](anexo/artigo-0081-i.md)
+
+[Artigo 81.º-J — Depositário](anexo/artigo-0081-j.md)
+
+[Artigo 81.º-L — Aquisições proibidas por conta das SIM](anexo/artigo-0081-l.md)
+
+[Artigo 81.º-M — Regulamento de gestão](anexo/artigo-0081-m.md)
+
+[Artigo 81.º-N — Compartimentos patrimoniais autónomos](anexo/artigo-0081-n.md)
+
+[Artigo 81.º-O — Assembleia de accionistas](anexo/artigo-0081-o.md)
+
+[Artigo 81.º-P — Dissolução](anexo/artigo-0081-p.md)
+
+[Artigo 81.º-Q — Liquidação e partilha](anexo/artigo-0081-q.md)
 
 ## Título IV — Supervisão e regulamentação
 

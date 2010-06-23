@@ -1,6 +1,6 @@
 ###### Artigo 83.º — Regulamentação
 
-Sem prejuízo das competências do Banco de Portugal, compete à CMVM regulamentar o disposto no presente diploma, nomeadamente, quanto às seguintes matérias:
+Sem prejuízo das competências do Banco de Portugal, compete à CMVM regulamentar o disposto no presente diploma, nomeadamente quanto às seguintes matérias:
 
 a) Tipologia e condições de funcionamento dos OIC;
 
@@ -46,6 +46,14 @@ v) Comercialização em Portugal de unidades de participação de OIC domiciliad
 
 x) Agrupamentos de OIC;
 
-z) OIC com património ou rendimentos garantidos e regime da garantia.
+z) OIC com património ou rendimentos garantidos e regime da garantia;
+
+aa) Termos e condições em que os OIC e as SIM podem tornar público, sob qualquer forma, medidas ou índices de rendibilidade e risco dos organismos ou sociedades de investimento e as regras a que obedece o cálculo dessas medidas ou índices;
+
+bb) Critérios de dispersão das acções de cada SIM;
+
+cc) Conteúdo do contrato de sociedade das SIM.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 71/2010 - Diário da República n.º 117/2010, Série I de 2010-06-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2010-335466), em vigor a partir de 2010-06-23
 
 > Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, 2º Suplemento, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
