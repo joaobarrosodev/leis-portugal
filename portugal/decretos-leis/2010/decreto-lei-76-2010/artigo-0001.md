@@ -1,0 +1,3 @@
+###### Artigo 1.º — Objecto
+
+O presente decreto-lei estabelece as regras de execução, a nível nacional, do Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1019" title="Link para Regulamento da Comunidade Europeia">1019/2002</a>, da Comissão, de 13 de Junho, relativo às normas de comercialização do azeite, com a última redacção dada pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R0182" title="Link para Regulamento da Comunidade Europeia">182/2009</a>, da Comissão, de 6 de Março, e estabelece as condições a observar na obtenção, tratamento e comercialização do azeite e do óleo de bagaço de azeitona.
