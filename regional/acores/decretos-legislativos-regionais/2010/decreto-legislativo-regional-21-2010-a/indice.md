@@ -1,0 +1,35 @@
+# Decreto Legislativo Regional n.º 21/2010/A
+
+[Diploma](preambulo.md)
+
+### Capítulo I — Princípios gerais
+
+[Artigo 1.º — Objecto e âmbito](artigo-0001.md)
+
+[Artigo 2.º — Currículo regional da educação básica](artigo-0002.md)
+
+### Capítulo II — Organização e gestão do currículo regional
+
+[Artigo 3.º — Princípios orientadores](artigo-0003.md)
+
+[Artigo 4.º — Organização](artigo-0004.md)
+
+[Artigo 5.º — Formações transdisciplinares](artigo-0005.md)
+
+[Artigo 6.º — Línguas estrangeiras](artigo-0006.md)
+
+[Artigo 7.º — Língua portuguesa como segunda língua](artigo-0007.md)
+
+[Artigo 8.º — Actividades de enriquecimento do currículo](artigo-0008.md)
+
+[Artigo 9.º — Regulamentação](artigo-0009.md)
+
+[Artigo 10.º — Produção de efeitos](artigo-0010.md)
+
+[Anexo I — Matriz curricular do pré-escolar](anexo-i/anexo.md)
+
+[Anexo II — Matriz curricular do 1.º ciclo](anexo-ii/anexo.md)
+
+[Anexo III — Matriz curricular do 2.º ciclo](anexo-iii/anexo.md)
+
+[Anexo IV — Matriz curricular do 3.º ciclo](anexo-iv/anexo.md)
