@@ -11,3 +11,5 @@ a) Uma declaração de despesas relativa às operações a que se refere o n.º 
 b) Uma declaração de encerramento parcial nos termos da subalínea iii) da alínea d) do n.º 1 do artigo 62.º
 
 3. As correcções financeiras eventualmente efectuadas em conformidade com os artigos 98.º e 99.º no que respeita às operações que são objecto de encerramento parcial são consideradas correcções financeiras líquidas.
+
+Contudo, nos casos em que as irregularidades das operações que tenham sido objecto de uma declaração de encerramento parcial sejam detectadas pelo Estado-Membro, aplicam-se o n.º 2 e o n.º 3 do artigo 98.º. A declaração de despesas referida na alínea a) do n.º 2 do presente artigo deve ser ajustada em conformidade.

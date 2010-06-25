@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-01-01 | M1 |
 | 2008-12-25 | REGULAMENTO (CE) N. o 1341/2008 |
 | 2009-04-09 | REGULAMENTO (CE) N. o 284/2009 |
+| 2010-06-25 | REGULAMENTO (UE) N. o 539/2010 |

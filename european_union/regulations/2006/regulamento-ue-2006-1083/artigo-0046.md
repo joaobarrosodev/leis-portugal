@@ -10,6 +10,6 @@ O BEI ou o FEI podem, a pedido dos Estados–Membros, participar nas acções de
 
 2. Para cada um dos três objectivos, as medidas de assistência técnica, dentro dos limites estabelecidos no n.º 1, devem, em princípio, ser tomadas no quadro de cada programa operacional. A título complementar, todavia, estas medidas podem ser tomadas parcialmente e no âmbito dos limites globais da assistência técnica prevista no n.º 1 sob a forma de um programa operacional específico.
 
-3. Se o Estado-Membro decidir tomar medidas de assistência técnica no âmbito de cada programa operacional, a percentagem do montante total das despesas de assistência técnica para cada programa operacional não deve exceder os limites estabelecidos no n.º 1.
+3. Se o Estado-Membro decidir tomar medidas de assistência técnica no âmbito de cada programa operacional, a percentagem do montante total afectado à assistência técnica para cada programa operacional não deve exceder os limites estabelecidos no n.º 1.
 
-Neste caso, sempre que as medidas de assistência técnica também sejam tomadas sob a forma de um programa operacional específico, o montante total das despesas de assistência técnica nesse programa específico não deve ter por consequência que a percentagem total dos fundos afectados à assistência técnica exceda os limites estabelecidos no n.º 1.
+Neste caso, sempre que as medidas de assistência técnica também sejam tomadas sob a forma de um programa operacional específico, o montante total afectado à assistência técnica nesse programa específico não deve ter por consequência que a percentagem total dos fundos afectados à assistência técnica exceda os limites estabelecidos no n.º 1.

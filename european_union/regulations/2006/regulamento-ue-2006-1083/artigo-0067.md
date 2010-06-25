@@ -6,13 +6,11 @@
 
 a) Progressos realizados na execução do programa operacional e seus eixos prioritários em relação aos seus objectivos específicos e verificáveis, incluindo, se e quando tal seja possível, uma quantificação utilizando os indicadores referidos na alínea c) do n.º 1 do artigo 37.º a nível do eixo prioritário;
 
-b) Dados relativos à execução financeira do programa operacional, que devem incluir, para cada um dos eixos prioritários:
+b) Quantificação dos indicadores financeiros referidos no n.º 2 do artigo 66.º, com dados relativos à execução financeira cumulativa do programa operacional, discriminando, para cada um dos eixos prioritários:
 
-i) as despesas pagas pelos beneficiários incluídas nos pedidos de pagamento transmitidos à autoridade de gestão e a participação pública correspondente,
+i) o montante total da despesa elegível certificada paga pelos beneficiários e a participação pública correspondente;
 
-ii) os pagamentos totais recebidos da Comissão, bem como uma quantificação dos indicadores financeiros referidos no n.º 2 do artigo 66.º, e
-
-iii) as despesas pagas pelo organismo responsável pelos pagamentos aos beneficiários,
+ii) o rácio entre o montante total da despesa elegível certificada paga pelos beneficiários e o financiamento total do programa, incluindo o financiamento da União e a contrapartida nacional.
 
 c) Exclusivamente para efeitos de informação, a repartição indicativa dos fundos por categoria, de acordo com as regras de execução aprovadas pela Comissão nos termos do n.º 3 do artigo 103.º;
 

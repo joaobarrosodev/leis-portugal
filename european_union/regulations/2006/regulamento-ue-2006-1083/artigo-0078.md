@@ -6,9 +6,11 @@ Todavia, no que respeita apenas aos regimes de auxílios na acepção do artigo 
 
 2. Em derrogação do n.º 1, no que se refere aos auxílios estatais na acepção do artigo 87.º do Tratado, a declaração de despesas pode incluir os adiantamentos pagos aos beneficiários pelo organismo que concede o auxílio, desde que sejam respeitadas cumulativamente as seguintes condições:
 
-a) Os adiantamentos estão sujeitos a uma garantia bancária ou a um mecanismo de financiamento público com efeito equivalente;
+a) Os adiantamentos estão sujeitos a uma garantia bancária apresentada por um banco ou outra instituição financeira estabelecida num Estado-Membro;
 
 c) Os adiantamentos estão cobertos pelas despesas pagas pelos beneficiários na execução do projecto e são comprovados por facturas, ou por documentos contabilísticos com valor probatório equivalente, o mais tardar três anos após o ano de pagamento do adiantamento ou em 31 de Dezembro de 2015, consoante a data que ocorrer primeiro; caso contrário, a declaração de despesas seguinte é corrigida em conformidade.
+
+O instrumento apresentado como garantia por uma entidade pública ou pelo próprio Estado-Membro é considerado equivalente às garantias referidas no primeiro parágrafo da alínea a).
 
 3. As declarações de despesas devem indicar, em relação a cada programa operacional, os elementos referidos no n.º 1 no que respeita às regiões que beneficiam de apoio transitório.
 
@@ -26,12 +28,20 @@ b) Quaisquer pagamentos para investimento em empresas a partir dos fundos acima 
 
 c) Quaisquer garantias prestadas, incluindo montantes autorizados como garantias por fundos de garantia, e
 
-d) Custos de gestão elegíveis.
+d) Custos ou taxas de gestão elegíveis, e
+
+e) Quaisquer empréstimos ou garantias para investimentos reembolsáveis de fundos ou outros regimes de incentivo a empréstimos, garantias para investimentos reembolsáveis ou instrumentos equivalentes, para a eficiência energética e a utilização de energia proveniente de fontes renováveis em edifícios, incluindo em habitações existentes.
 
 A taxa de co-financiamento é aplicada à despesa elegível paga pelo beneficiário.
 
 A declaração de despesas correspondente deve ser rectificada em conformidade.
 
-7. Os juros gerados pelos pagamentos dos programas operacionais a fundos definidos no artigo 44.º são utilizados para financiar projectos de desenvolvimento urbano, no caso de fundos de desenvolvimento urbano, ou instrumentos de engenharia financeira para pequenas e médias empresas, nos restantes casos.
+7. Os juros gerados pelos pagamentos dos programas operacionais a fundos definidos no artigo 44.º são utilizados para financiar:
 
-Os recursos restituídos à operação, provenientes de investimentos realizados por fundos definidos no artigo 44.º ou remanescentes depois de terem sido honradas todas as garantias, devem ser reutilizados pelas autoridades competentes dos Estados-Membros em causa em benefício de projectos de desenvolvimento urbano ou de pequenas e médias empresas.
+a) Projectos de desenvolvimento urbano no caso de fundos de desenvolvimento urbano;
+
+b) Instrumentos de engenharia financeira para pequenas e médias empresas;
+
+c) No caso de fundos ou outros regimes de incentivo a empréstimos, garantias para investimentos reembolsáveis, ou instrumentos equivalentes, para a eficiência energética e a utilização de energia proveniente de fontes renováveis em edifícios, incluindo em habitações existentes.
+
+Os recursos restituídos à operação a partir de investimentos realizados por fundos definidos no artigo 44.º ou remanescentes depois de terem sido honradas todas as garantias são reutilizados pelas autoridades competentes dos Estados-Membros em causa em benefício de projectos de desenvolvimento urbano ou de pequenas e médias empresas, ou para a eficiência energética e a utilização de energia proveniente de fontes renováveis em edifícios, incluindo em habitações existentes.

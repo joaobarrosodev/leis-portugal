@@ -12,9 +12,9 @@ Nos casos em que não seja elegível para co-financiamento a totalidade do custo
 
 No cálculo, a autoridade de gestão tem em conta o período de referência adequado para a categoria de investimento em causa, a categoria do projecto, a rentabilidade normalmente prevista nesta categoria de investimento, a aplicação do princípio do poluidor-pagador e, se for caso disso, considerações de equidade relacionadas com a prosperidade relativa do Estado-Membro em causa.
 
-3. Sempre que não seja objectivamente possível estimar com antecedência as receitas, as receitas geradas nos cinco anos seguintes à conclusão de uma operação devem ser deduzidas das despesas declaradas à Comissão. A dedução deve ser efectuada pela autoridade de certificação o mais tardar no momento do encerramento parcial ou final do programa operacional. O pedido de pagamento final deve ser corrigido em conformidade.
+3. Caso não seja objectivamente possível estimar com antecedência as receitas, as receitas líquidas geradas nos cinco anos seguintes à conclusão de uma operação devem ser deduzidas das despesas declaradas à Comissão.
 
-4. Quando, no prazo máximo de três anos a contar do encerramento do programa operacional, se determinar que uma operação gerou receitas não tidas em conta nos termos dos n.^os^ 2 e 3, essas receitas devem ser restituídas ao Orçamento Geral da União Europeia na proporção da participação dos fundos.
+4. Caso se apure que uma operação gerou receitas líquidas não tidas em conta nos termos dos n.^os^ 2 e 3, essas receitas devem ser deduzidas pela autoridade de certificação, o mais tardar aquando da apresentação dos documentos para o programa operacional a que se refere a alínea a) do n.º 1 do artigo 89.º. O pedido de pagamento do saldo final deve ser corrigido em conformidade.
 
 5. Os n.^os^ 1 a 4 do presente artigo aplicam-se exclusivamente às operações co-financiadas pelo FEDER ou pelo Fundo de Coesão cujo custo total seja superior a 1 000 000 de EUR.
 
