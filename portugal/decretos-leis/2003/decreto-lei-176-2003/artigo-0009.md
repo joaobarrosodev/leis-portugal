@@ -6,26 +6,14 @@ a) No caso do abono de família para crianças e jovens, pelo número de titular
 
 b) No caso do abono de família pré-natal, pelo número de titulares de direito ao abono, inseridos no agregado familiar, acrescido de um e de mais o número dos nascituros.
 
-2 - Na determinação do total de rendimentos dos elementos do agregado familiar nos termos do número anterior são tidos em consideração os seguintes rendimentos anuais ilíquidos:
+2 - (Revogado).
 
-a) Rendimentos do trabalho dependente;
+3 - (Revogado).
 
-b) Rendimentos empresariais e profissionais;
+4 - (Revogado).
 
-c) Rendimentos de capitais;
+5 - (Revogado).
 
-d) Rendimentos prediais;
-
-e) (Revogada);
-
-f) Pensões;
-
-g) Quaisquer outras prestações compensatórias da perda ou inexistência de rendimentos garantidas pelos subsistemas previdencial ou de solidariedade.
-
-3 - Os rendimentos compreendidos no âmbito das categorias enunciadas nas alíneas a) a f) do número anterior são os estabelecidos para as correspondentes categorias na legislação que regula o imposto sobre os rendimentos das pessoas singulares (IRS).
-
-4 - A determinação dos rendimentos previstos na alínea b) do n.º 2 efectua-se de acordo com o estabelecido na lei que determina a forma de apuramento do rendimento anual relevante no domínio das actividades dos trabalhadores independentes, para efeitos de aplicação dos regimes jurídicos de prestações do sistema de segurança social.
-
-5 - Não são considerados os rendimentos relativos às prestações garantidas no âmbito do subsistema de protecção familiar.
+> Alterado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 70/2010 - Diário da República n.º 115/2010, Série I de 2010-06-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2010-335683), em vigor a partir de 2010-08-01
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 245/2008 - Diário da República n.º 244/2008, Série I de 2008-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/245-2008-443898), em vigor a partir de 2009-01-01
