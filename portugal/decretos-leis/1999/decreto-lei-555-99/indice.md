@@ -14,11 +14,11 @@
 
 #### Secção I — Âmbito e competência
 
-[Artigo 4.º — Licença](artigo-0004.md)
+[Artigo 4.º — Licença, comunicação prévia e autorização de utilização](artigo-0004.md)
 
 [Artigo 5.º — Competência](artigo-0005.md)
 
-[Artigo 6.º — Isenção de licença](artigo-0006.md)
+[Artigo 6.º — Isenção de controlo prévio](artigo-0006.md)
 
 [Artigo 6.º-A — Obras de escassa relevância urbanística](artigo-0006-a.md)
 
@@ -168,7 +168,7 @@
 
 [Artigo 60.º — Edificações existentes](artigo-0060.md)
 
-[Artigo 61.º — Identificação do director técnico da obra](artigo-0061.md)
+[Artigo 61.º — Identificação do director de obra](artigo-0061.md)
 
 ##### Subsecção IV — Utilização de edifícios ou suas fracções
 

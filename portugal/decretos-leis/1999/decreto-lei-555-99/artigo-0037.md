@@ -6,4 +6,6 @@
 
 3 - Os prazos para a câmara municipal decidir sobre os pedidos de informação prévia, de licença ou comunicação prévia a operações urbanísticas previstas no n.º 1 contam-se a partir da data da entrega pelo requerente do documento referido no número anterior.
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 26/2010 - Diário da República n.º 62/2010, Série I de 2010-03-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2010-612626), em vigor a partir de 2010-06-28.
+
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 60/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/60-2007-640138), em vigor a partir de 2008-03-02.

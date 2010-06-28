@@ -1,12 +1,12 @@
 ###### Artigo 7.º — Operações urbanísticas promovidas pela Administração Pública
 
-1 - Estão igualmente isentas de licença:
+1 - Estão igualmente isentas de controlo prévio:
 
 a) As operações urbanísticas promovidas pelas autarquias locais e suas associações em área abrangida por plano municipal de ordenamento do território;
 
 b) As operações urbanísticas promovidas pelo Estado relativas a equipamentos ou infra-estruturas destinados à instalação de serviços públicos ou afectos ao uso directo e imediato do público, sem prejuízo do disposto no n.º 4;
 
-c) As obras de edificação ou demolição promovidas pelos institutos públicos que tenham por atribuições específicas a salvaguarda do património cultural ou a promoção e gestão do parque habitacional do Estado e que estejam directamente relacionadas com a prossecução destas atribuições;
+c) As obras de edificação ou demolição promovidas por institutos públicos ou entidades da Administração Pública que tenham por atribuições específicas a salvaguarda do património cultural ou a promoção e gestão do parque habitacional do Estado e que estejam directamente relacionadas com a prossecução destas atribuições;
 
 d) As obras de edificação ou demolição promovidas por entidades públicas que tenham por atribuições específicas a administração das áreas portuárias ou do domínio público ferroviário ou aeroportuário, quando realizadas na respectiva área de jurisdição e directamente relacionadas com a prossecução daquelas atribuições;
 
@@ -27,6 +27,8 @@ f) As operações urbanísticas promovidas por empresas públicas relativamente 
 7 - À realização das operações urbanísticas previstas neste artigo aplica-se ainda, com as devidas adaptações, o disposto nos artigos 10.º, 12.º e 78.º
 
 > Nota: [Artigo 127.º, Lei n.º 5/2004 - Diário da República n.º 34/2004, Série I-A de 2004-02-10](https://diariodarepublica.pt/dr/detalhe/lei/5-2004-581061) A concessionária do serviço público de telecomunicações é excluída do âmbito de aplicação da alínea e) do n.º 1 do presente artigo.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 26/2010 - Diário da República n.º 62/2010, Série I de 2010-03-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2010-612626), em vigor a partir de 2010-06-28.
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 60/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/60-2007-640138), em vigor a partir de 2008-03-02.
 

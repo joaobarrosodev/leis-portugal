@@ -1,6 +1,6 @@
 ###### Artigo 59.º — Execução por fases
 
-1 - O requerente pode optar pela execução faseada da obra, devendo para o efeito, em caso de operação urbanística sujeita a licenciamento, identificar no projecto de arquitectura os trabalhos incluídos em cada uma das fases e indicar os prazos, a contar da data de aprovação daquele projecto, em que se propõe requerer a aprovação dos projectos da engenharia de especialidades relativos a cada uma dessas fases, podendo a câmara municipal fixar diferentes prazos por motivo de interesse público devidamente fundamentado.
+1 - O requerente pode optar pela execução faseada da obra, devendo para o efeito, em caso de operação urbanística sujeita a licenciamento, identificar no projecto de arquitectura os trabalhos incluídos em cada uma das fases e indicar os prazos, a contar da data de aprovação daquele projecto, em que se propõe requerer a aprovação dos projectos das especialidades e outros estudos relativos a cada uma dessas fases, podendo a câmara municipal fixar diferentes prazos por motivo de interesse público devidamente fundamentado.
 
 2 - Cada fase deve corresponder a uma parte da edificação passível de utilização autónoma.
 
@@ -13,5 +13,7 @@
 6 - Admitida a execução por fases, o alvará abrange apenas a primeira fase das obras, implicando cada fase subsequente um aditamento ao alvará.
 
 7 - Quando se trate de operação urbanística sujeita a comunicação prévia, o interessado identifica na comunicação as fases em que pretende proceder à execução da obra, aplicando-se com as necessárias adaptações o disposto nos n.ºs 1 e 2.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 26/2010 - Diário da República n.º 62/2010, Série I de 2010-03-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2010-612626), em vigor a partir de 2010-06-28.
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 60/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/60-2007-640138), em vigor a partir de 2008-03-02.

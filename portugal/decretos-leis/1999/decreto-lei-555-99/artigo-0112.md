@@ -18,7 +18,9 @@
 
 9 - Decorrido o prazo fixado pelo Tribunal sem que se mostre praticado o acto devido, o interessado pode prevalecer-se do disposto no artigo 113.º, com excepção do disposto no número seguinte.
 
-10 - Na situação prevista no número anterior, tratando-se de aprovação do projecto de arquitectura, o interessado pode juntar os projectos de especialidade ou, caso já o tenha feito no requerimento inicial, inicia-se a contagem do prazo previsto na alínea c) do n.º 1 do artigo 23.º
+10 - Na situação prevista no número anterior, tratando-se de aprovação do projecto de arquitectura, o interessado pode juntar os projectos das especialidades e outros estudos ou, caso já o tenha feito no requerimento inicial, inicia-se a contagem do prazo previsto na alínea c) do n.º 1 do artigo 23.º
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 26/2010 - Diário da República n.º 62/2010, Série I de 2010-03-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2010-612626), em vigor a partir de 2010-06-28.
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 4-A/2003 - Diário da República n.º 42/2003, 1º Suplemento, Série I-A de 2003-02-19](https://diariodarepublica.pt/dr/detalhe/lei/4-a-2003-476347), em vigor a partir de 2003-02-20.
 
