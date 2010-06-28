@@ -32,7 +32,7 @@ f) Submeter a aprovação pelo membro do Governo responsável pela área da cult
 
 4 - A comissão de classificação reúne em plenário ordinariamente uma vez por ano e extraordinariamente sempre que convocada pelo seu presidente ou a pedido do membro do Governo responsável pela área da cultura.
 
-5 - A composição, competências, periodicidade e demais regras de funcionamento das sessões especializadas e da subcomissão de recurso será definida em regulamento interno aprovado por despacho do membro do Governo responsável pela área da cultura.
+5 - A composição, competências, periodicidade e demais regras de funcionamento das secções especializadas e da subcomissão de recurso será definida em regulamento interno aprovado por despacho do membro do Governo responsável pela área da cultura.
 
 6 - Das deliberações das secções especializadas de classificação cabe recurso para a subcomissão de recurso, a qual aprecia o teor das referidas deliberações mantendo ou alterando a classificação atribuída, de acordo com as seguintes regras:
 
@@ -41,3 +41,5 @@ a) O prazo para interposição de recurso é de cinco dias úteis a contar da da
 b) Tem legitimidade para interpor recurso qualquer dos membros da referida secção especializada desde que não tenha participado na votação da deliberação objecto de recurso ou que, tendo participado, tenha votado vencido.
 
 7 - As deliberações da subcomissão de recurso são tomadas por maioria dos seus membros, cabendo ao presidente voto de desempate.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 85-B/2007 - Diário da República n.º 188/2007, 1º Suplemento, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/85-b-2007-398498), produz efeitos a partir de 2007-08-01

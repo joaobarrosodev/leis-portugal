@@ -35,3 +35,7 @@
 [Artigo 16.º — Norma revogatória](artigo-0016.md)
 
 [Artigo 17.º — Entrada em vigor](artigo-0017.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo — MAPA](anexo/anexo.md)
