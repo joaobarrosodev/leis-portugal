@@ -100,6 +100,8 @@
 
 [Artigo 41.º — Entrada em vigor](artigo-0041.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Lagoas ou lagos de águas públicas](anexo-i/anexo.md)
 
 [Anexo II — Normas técnicas de referência a observar na elaboração dos planos de ordenamento de albufeiras de águas públicas (POAAP) que tenham por objecto albufeiras de águas públicas.](anexo-ii/anexo.md)
