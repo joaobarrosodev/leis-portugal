@@ -56,13 +56,13 @@ z) «Núcleo de produção (NP)» a estrutura produtiva, integrada numa explora�
 
 aa) «Outros efluentes das actividades pecuárias» outros fluxos de poluentes emitidos pelas actividades pecuárias para a água, para o solo ou para o ar;
 
-bb) «Pessoa responsável» a pessoa singular que na exploração pecuária, entreposto ou centro de agrupamento detido por pessoa colectiva ou por um terceiro é o responsável directo pela gestão da exploração, entreposto ou centro de agrupamento pela implementação das normas de licenciamento, sanitárias, de bem-estar animal (BEA) e de protecção do ambiente;
+bb) «Pessoa responsável» a pessoa singular que na exploração pecuária, entreposto ou centro de agrupamento detido por pessoa colectiva é o responsável directo pela gestão da exploração, entreposto ou centro de agrupamento pela implementação das normas de licenciamento, sanitárias, de bem-estar animal (BEA) e de protecção do ambiente;
 
 cc) «Produção extensiva» a que utiliza o pastoreio no seu processo produtivo e cujo encabeçamento não ultrapasse 1,4 CN/ha, podendo este valor ser estendido até 2,8 CN/ha desde que sejam assegurados dois terços das necessidades alimentares do efectivo em pastoreio, bem como a que desenvolve a actividade pecuária com baixa intensidade produtiva ou com baixa densidade animal, no caso das espécies pecuárias não herbívoras;
 
 dd) «Produção intensiva» o sistema de produção que não seja enquadrável na produção extensiva;
 
-ee) «Produtor» qualquer pessoa, singular ou colectiva, a quem está confiado o exercício de uma actividade pecuária e se responsabiliza pela mesma, independentemente de ser o proprietário ou detentor dos animais ou o titular da licença ou do título da actividade;
+ee) «Produtor» qualquer pessoa singular ou colectiva que exerce uma actividade pecuária e se responsabiliza pela mesma;
 
 ff) «Responsável sanitário» o médico veterinário acreditado junto da Direcção-Geral de Veterinária (DGV) e que, sob a responsabilidade desta, providencia a aplicação das normas hígio-sanitárias e de bem-estar animal na exploração pecuária, no entreposto ou no centro de agrupamento;
 
@@ -72,8 +72,10 @@ hh) «Sistema de gestão das condições hígio-sanitárias e de bem-estar anima
 
 ii) «Sistema de gestão de segurança e saúde do trabalho» o sistema que possibilita a gestão dos riscos para a segurança e saúde do trabalho relacionados com as actividades da organização e compreendendo a estrutura operacional, as actividades de planeamento, as responsabilidades, as práticas, os procedimentos, os processos e os recursos para desenvolver e implementar as condições de segurança e saúde no trabalho;
 
-jj) «Titular» a pessoa singular ou colectiva habilitada ao exercício de uma actividade pecuária, ou actividade complementar às actividades pecuárias, por um título bastante, nos termos dos n.os 2 do artigo 28.º, 1 do artigo 36.º ou 3 do artigo 38.º, podendo ou não ser o produtor;
+jj) «Titular» a pessoa singular ou colectiva habilitada ao exercício de uma actividade pecuária, ou actividade complementar às actividades pecuárias, por um título bastante, nos termos do n.º 2 do artigo 28.º, do n.º 1 do artigo 36.º ou do n.º 5 do artigo 38.º;
 
 ll) «Título de exploração» o documento que habilita ao exercício de actividade pecuária uma exploração, entreposto, centro de agrupamento ou uma unidade autónoma de gestão de efluentes pecuários, sujeito ao regime de declaração prévia ou de registo, previstos no presente decreto-lei.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 78/2010 - Diário da República n.º 122/2010, Série I de 2010-06-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2010-334894), em vigor a partir de 2010-06-30
 
 > Retificado pelo/a [Declaração de Rectificação n.º 1-A/2009 - Diário da República n.º 6/2009, 1º Suplemento, Série I de 2009-01-09](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/1-a-2009-144795), produz efeitos a partir de 2009-02-08

@@ -184,6 +184,10 @@
 
 [Artigo 68.º — Instrução do regime excepcional de regularização](artigo-0068.md)
 
+[Artigo 68.º-A — Medidas administrativas](artigo-0068-a.md)
+
+[Artigo 68.º-B — Articulação com outros regimes](artigo-0068-b.md)
+
 [Artigo 69.º — Grupo de trabalho](artigo-0069.md)
 
 [Artigo 70.º — Consulta a outras entidades públicas](artigo-0070.md)

@@ -40,13 +40,11 @@ Indicação do número de trabalhadores e do regime de laboração;
 
 Descrição das instalações de carácter social, sanitários, lavabos e balneários e de primeiros socorros;
 
-Indicação das principais fontes de emissão de ruído e cheiros e sistemas de segurança, das máquinas e equipamentos instalados;
+Indicação das principais fontes de emissão de ruído e cheiros e sistemas de segurança das máquinas e equipamentos instalados;
 
 Indicação da origem da água utilizada/consumida, respectivos caudais e sistemas de tratamento associados, evidenciando a sua utilização racional;
 
 Identificação das fontes de emissão de efluentes pecuários e de outros efluentes das actividades pecuárias e geradoras de resíduos;
-
-Caracterização qualitativa e quantitativa dos efluentes pecuários ou de outros efluentes das actividades pecuárias produzidos, com a indicação dos sistemas de monitorização utilizados, dimensionamento dos sistemas de retenção e de gestão existentes, medidas destinadas à sua minimização, tratamento e eliminação ou à valorização agrícola própria, no âmbito do Plano de Gestão de Efluentes Pecuários;
 
 C) Peças desenhadas - peças desenhadas a apresentar, sem prejuízo de outras exigidas no âmbito de legislação específica:
 
@@ -98,8 +96,6 @@ Descrição das instalações de carácter social, sanitários (quando aplicáve
 
 Indicação da origem da água utilizada/consumida, respectivos caudais e sistemas de tratamento;
 
-Caracterização qualitativa e quantitativa dos efluentes pecuários produzidos ou de outros efluentes das actividades pecuárias, com indicação dos sistemas de monitorização utilizados, dimensionamento dos sistemas de retenção e de gestão existentes, medidas destinadas à sua minimização, tratamento e eliminação ou à valorização agrícola própria, no âmbito do Plano de Gestão de Efluentes Pecuários;
-
 C) Peças desenhadas - peças desenhadas a apresentar, sem prejuízo de outras exigidas no âmbito de legislação específica:
 
 Cópia de carta, em escala não inferior a 1:25 000, indicando a localização das instalações da actividade pecuária e abrangendo um raio de 1 km a partir da mesma, com a indicação da zona de protecção e da localização de outras edificações envolventes;
@@ -115,5 +111,7 @@ Nas explorações pecuárias extensivas e intensivas com capacidade inferior a 7
 5 - Se o procedimento recorrer à tramitação em papel, a instrução da declaração prévia é apresentada em triplicado se for aplicável o n.º 1 do artigo 32.º e em quintuplicado nos restantes casos, sem prejuízo de ser sempre entregue uma cópia em formato digital.
 
 6 - No caso previsto no número anterior, o pedido de autorização é apresentado em impresso a ser editado e divulgado pela entidade coordenadora.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 78/2010 - Diário da República n.º 122/2010, Série I de 2010-06-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2010-334894), em vigor a partir de 2010-06-30
 
 > Retificado pelo/a [Declaração de Rectificação n.º 1-A/2009 - Diário da República n.º 6/2009, 1º Suplemento, Série I de 2009-01-09](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/1-a-2009-144795), produz efeitos a partir de 2009-02-08
