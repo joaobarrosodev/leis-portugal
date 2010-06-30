@@ -8,7 +8,7 @@ Na Dinamarca - Advokat;
 
 Na Alemanha - Rechtsanwalt;
 
-Na Grécia - (ver texto em língua grega no documento original);
+Na Grécia - dijgcóqoy;
 
 Em Espanha - Abogado/Advocat/Avogado/Abokatu;
 
@@ -34,7 +34,7 @@ Na República Checa - Advokát;
 
 Na Estónia - Vandeadvokaat;
 
-No Chipre - (ver texto em língua cipriota no documento original);
+No Chipre - dijgcóqoy;
 
 Na Letónia - Zverinats advokáts;
 
@@ -48,4 +48,10 @@ Na Polónia - Advwokat/Radca prawny;
 
 Na Eslovénia - Odvetnik/Odvetnica;
 
-Na Eslováquia - Advokát/Komer*ÿ právnik.
+Na Eslováquia - Advokát/Komer*y' právnik;
+
+Na Bulgária - (ver documento original);
+
+Na Roménia - Avocat.
+
+> Alterado pelo/a Artigo único do/a [Lei n.º 12/2010 - Diário da República n.º 122/2010, Série I de 2010-06-25](https://diariodarepublica.pt/dr/detalhe/lei/12-2010-334880), em vigor a partir de 2010-06-30
