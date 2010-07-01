@@ -192,6 +192,8 @@
 
 [Artigo 84.º — Alteração ao Código do Imposto sobre o Rendimento das Pessoas Singulares](artigo-0084.md)
 
+[Artigo 85.º — Aditamento ao Código do IRS](artigo-0085.md)
+
 [Artigo 86.º — Revogação de normas do código do IRS](artigo-0086.md)
 
 [Artigo 87.º — Alteração ao Decreto-Lei n.º 42/91, de 22 de Janeiro](artigo-0087.md)
@@ -414,4 +416,8 @@
 
 [Artigo 176.º — Entrada em vigor](artigo-0176.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo](anexo/anexo.md)
+
+[MAPAS I a XXI](mapas-i-a-xxi/anexo.md)
