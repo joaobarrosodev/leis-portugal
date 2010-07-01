@@ -1,3 +1,9 @@
 ###### Artigo 13.º — Recurso
 
-Das decisões finais proferidas pela DGS, nos termos dos artigos 7.º e 8.º deste diploma, cabe recurso para o Ministro da Saúde, a interpor no prazo de 20 dias a contar da notificação.
+(Revogado.)
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 81/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2010-334961), publicado em 2010-06-30.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 81/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2010-334961), publicado em 2010-06-30.
+
+> Revogado pelo/a [Decreto-Lei n.º 81/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2010-334961), publicado em 2010-06-30.

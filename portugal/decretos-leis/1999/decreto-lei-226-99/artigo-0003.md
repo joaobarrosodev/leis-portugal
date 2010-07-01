@@ -1,19 +1,17 @@
-###### Artigo 3.º — Entidades competentes
+###### Artigo 3.º — Autoridade competente
 
-1 - No âmbito do presente diploma, compete à Direcção-Geral da Saúde (DGS):
+1 - O Gabinete de Planeamento e Políticas é o organismo responsável pelas medidas de política relativas à qualidade e segurança dos produtos abrangidos pelo presente decreto-lei, adiante designado autoridade competente, competindo-lhe, designadamente:
 
-a) Recolher as informações e documentos para os efeitos previstos no artigo 7.º e exigir, se necessário, esclarecimentos suplementares aos fabricantes ou importadores;
+a) Seleccionar e aplicar as opções apropriadas de prevenção e controlo no âmbito do Regulamento (CE) n.º [178/2002](http://data.europa.eu/eli/reg/2002/178/oj?locale=pt), do Parlamento Europeu e do Conselho, de 28 de Janeiro;
 
-b) Suspender ou limitar provisoriamente a comercialização dos produtos, nos termos do artigo 8.º;
+b) Recolher as informações e documentos necessários para os efeitos de comercialização e notificação e exigir, se necessário, esclarecimentos suplementares aos fabricantes ou importadores;
 
-c) Comunicar às instâncias comunitárias e aos restantes Estados membros da Comunidade Europeia as decisões tomadas ao abrigo do artigo 8.º;
+c) Comunicar às instâncias comunitárias e aos restantes Estados membros da Comissão Europeia as decisões relativas à suspensão ou restrição provisória da comercialização dos produtos abrangidos pelo presente decreto-lei;
 
-d) Fiscalizar e controlar o cumprimento das disposições do presente diploma, nomeadamente através das autoridades de saúde;
+d) Elaborar e coordenar a execução do plano de controlo oficial para verificação do cumprimento das normas previstas no presente decreto-lei.
 
-e) Aplicar as medidas de ordem sanitária que as actividades de fiscalização revelem necessárias.
+2 - Os serviços competentes nas Regiões Autónomas e as direcções regionais de agricultura e pescas executam o plano de controlo oficial previsto no número anterior.
 
-2 - No cumprimento das funções de fiscalização e controlo referidas na alínea d) do número anterior, a DGS é coadjuvada:
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 81/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2010-334961), publicado em 2010-06-30.
 
-a) Pelo Instituto Nacional de Saúde Dr. Ricardo Jorge (INSA), para efeitos de apoio laboratorial;
-
-b) Pela Inspecção-Geral das Actividades Económicas (IGAE), para efeitos do disposto no artigo 11.º
+> Alterado pelo/a [Decreto-Lei n.º 81/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2010-334961), publicado em 2010-06-30.

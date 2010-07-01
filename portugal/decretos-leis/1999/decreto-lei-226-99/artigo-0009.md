@@ -1,6 +1,6 @@
 ###### Artigo 9.º — Contra-ordenações
 
-1 - Constitui contra-ordenação, punível com coima mínima de 10000$00 e máxima de 750000$00 ou 3000000$00, consoante se trate de pessoa singular ou colectiva:
+1 - Constitui contra-ordenação punível com coima mínima de (euro) 100 a (euro) 3740 ou de (euro) 250 a (euro) 44 890, consoante o infractor seja pessoa singular ou colectiva:
 
 a) A comercialização de produtos cuja composição não obedece aos critérios referidos no artigo 4.º;
 
@@ -12,4 +12,6 @@ d) A comercialização dos produtos em contravenção ao disposto nos n.os 3 e 4
 
 e) A falta das comunicações a que se refere o artigo 7.º
 
-2 - A negligencia é sempre punível.
+2 - A negligência é punível, sendo os limites máximos e mínimos das coimas reduzidos para metade.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 81/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2010-334961), publicado em 2010-06-30.

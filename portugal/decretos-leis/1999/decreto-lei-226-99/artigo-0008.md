@@ -1,5 +1,5 @@
 ###### Artigo 8.º — Restrições
 
-1 - Sem prejuízo do procedimento contra-ordenacional a que houver lugar, a DGS pode suspender ou limitar provisoriamente a comercialização dos produtos abrangidos por este diploma, ainda que circulem livremente em qualquer outro Estado membro da Comunidade Europeia, desde que verifique, fundamentadamente, que não obedecem aos critérios de composição definidos no artigo 4.º ou que põem em perigo a saúde humana.
+(Revogado.)
 
-2 - A DGS comunica de imediato à Comissão das Comunidades Europeias a decisão, devidamente fundamentada, de suspender ou limitar a comercialização dos produtos.
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 81/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2010-334961), publicado em 2010-06-30.

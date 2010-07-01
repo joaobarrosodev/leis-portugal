@@ -1,5 +1,9 @@
 ###### Artigo 12.º — Regiões Autónomas
 
-1 - As competências previstas no artigo 11.º serão exercidas, nas Regiões Autónomas, pelos organismos definidos pelos órgãos de governo próprio.
+(Revogado.)
 
-2 - As percentagens previstas no n.º 3 do artigo anterior, provenientes das coimas aplicadas nas Regiões Autónomas dos Açores e da Madeira, constituem receita própria de cada uma delas.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 81/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2010-334961), publicado em 2010-06-30.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 81/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2010-334961), publicado em 2010-06-30.
+
+> Revogado pelo/a [Decreto-Lei n.º 81/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2010-334961), publicado em 2010-06-30.
