@@ -1,6 +1,6 @@
 ###### Artigo 30.º — Montante do subsídio social de desemprego
 
-1 - O montante diário do subsídio social de desemprego é indexado ao valor da retribuição mínima mensal garantida e calculado na base de 30 dias por mês, nos termos seguintes:
+1 - O montante diário do subsídio social de desemprego é indexado ao valor do indexante dos apoios sociais (IAS) e calculado na base de 30 dias por mês, nos termos seguintes:
 
 a) 100% para os beneficiários com agregado familiar;
 
@@ -11,3 +11,5 @@ b) 80% para os beneficiários isolados.
 3 - Para efeitos do disposto no número anterior, a remuneração de referência diária é definida por R/180, em que R é igual à soma das remunerações registadas nos primeiros seis meses civis que precedem o 2.º mês anterior ao da data do desemprego, observando-se o disposto no n.º 3 do artigo 28.º
 
 4 - O montante mensal do subsídio social de desemprego subsequente não pode ser superior ao valor do subsídio de desemprego que o antecedeu.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 72/2010 - Diário da República n.º 117/2010, Série I de 2010-06-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2010-335467), em vigor a partir de 2010-07-01

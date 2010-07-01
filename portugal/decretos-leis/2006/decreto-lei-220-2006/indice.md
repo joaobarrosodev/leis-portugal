@@ -82,7 +82,7 @@
 
 [Artigo 34.º — Montante único das prestações de desemprego](artigo-0034.md)
 
-[Artigo 35.º — Actualização dos valores da retribuição mínima](artigo-0035.md)
+[Artigo 35.º — Actualização do valor do indexante dos apoios sociais](artigo-0035.md)
 
 ### Capítulo V — Duração das prestações
 
@@ -198,7 +198,7 @@
 
 [Artigo 75.º — Intervenção supletiva da Inspecção-Geral do Trabalho](artigo-0075.md)
 
-[Artigo 76.º — Meios de prova específicos do subsídio social de desemprego](artigo-0076.md)
+[Artigo 76.º — Meios de prova específicos do subsídio social de desemprego e do subsídio de desemprego parcial](artigo-0076.md)
 
 [Artigo 77.º — Suspensão do prazo para requerer](artigo-0077.md)
 

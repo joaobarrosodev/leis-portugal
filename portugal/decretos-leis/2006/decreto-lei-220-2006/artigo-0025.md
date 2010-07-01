@@ -13,3 +13,5 @@
 6 - São equiparados a descendentes do beneficiário os tutelados ou adoptados restritamente pelo próprio, pelo cônjuge ou pela pessoa que com ele viva em união de facto, os menores que lhe estejam confiados por decisão dos tribunais ou entregues no âmbito de medida de promoção e protecção e os menores confiados administrativa ou judicialmente com vista a adopção.
 
 7 - São equiparados a ascendentes do beneficiário os afins do 1.º grau da linha recta e os adoptantes do próprio, do cônjuge ou da pessoa que com ele viva em união de facto.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 72/2010 - Diário da República n.º 117/2010, Série I de 2010-06-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2010-335467), em vigor a partir de 2010-08-01
