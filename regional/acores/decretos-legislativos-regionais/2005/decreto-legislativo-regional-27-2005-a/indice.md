@@ -161,3 +161,5 @@
 [Artigo 62.º — Norma revogatória](artigo-0062.md)
 
 [Artigo 63.º — Entrada em vigor](artigo-0063.md)
+
+[Assinatura](assinatura.md)

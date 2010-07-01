@@ -32,4 +32,6 @@ n) Cemitérios.
 
 3 - Em salas localizadas na área de protecção a que se refere o n.º 1 não é permitido o licenciamento dos espectáculos de variedades ou diversões a que se refere o artigo 13.º do Decreto Legislativo Regional n.º 5/2003/A, de 11 de Março.
 
-4 - Para efeitos de aplicação da regulamentação sobre ruído, os edifícios escolares e seus logradouros e a respectiva zona de protecção são considerados zonas sensíveis para os efeitos do disposto no n.º 1 do artigo 8.º do Regulamento Geral do Ruído, aprovado pelo Decreto-Lei n.º 292/2000, de 14 de Novembro.
+4 - Para efeitos de aplicação da regulamentação sobre ruído, os edifícios escolares e seus logradouros e a respectiva zona de protecção são considerados zonas sensíveis para efeitos do disposto no Regulamento Geral de Ruído e de Controlo da Poluição Sonora.
+
+> Alterado pelo/a Artigo 72.º do/a [Decreto Legislativo Regional n.º 23/2010/A - Diário da República n.º 125/2010, Série I de 2010-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2010-334973), em vigor a partir de 2010-07-01
