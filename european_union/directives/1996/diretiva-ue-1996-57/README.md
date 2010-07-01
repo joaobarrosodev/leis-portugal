@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1996-09-18 | Directiva 96/57/CE do Parlamento Europeu e do Conselho de 3 de Setembro de 1996 |
+| 2010-07-01 | leis-portugal (ato por identificar) |
