@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1995-01-01 | Lei n.º 39-B/94 |
 | 2005-07-01 | Lei n.º 39/2005 |
 | 2008-07-01 | Lei n.º 26-A/2008 |
+| 2010-07-01 | Lei n.º 12-A/2010 |
