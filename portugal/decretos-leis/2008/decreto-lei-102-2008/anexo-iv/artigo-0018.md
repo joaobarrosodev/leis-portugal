@@ -2,15 +2,15 @@
 
 1 - As taxas do imposto são as seguintes:
 
-a) Para as importações, transmissões de bens e prestações de serviços constantes da lista i anexa a este diploma, a taxa de 5 %;
+a) Para as importações, transmissões de bens e prestações de serviços constantes da lista i anexa a este diploma, a taxa de 6 %;
 
-b) Para as importações, transmissões de bens e prestações de serviços constantes da lista ii anexa a este diploma, a taxa de 12 %;
+b) Para as importações, transmissões de bens e prestações de serviços constantes da lista ii anexa a este diploma, a taxa de 13 %;
 
-c) Para as restantes importações, transmissões de bens e prestações de serviços, a taxa de 20 %.
+c) Para as restantes importações, transmissões de bens e prestações de serviços, a taxa de 21 %.
 
 2 - Estão sujeitas à taxa a que se refere a alínea a) do n.º 1 as importações e transmissões de objectos de arte previstas em legislação especial.
 
-3 - As taxas a que se referem as alíneas a), b) e c) do n.º 1 são, respectivamente, de 4 %, 8 % e 14 %, relativamente às operações que, de acordo com a legislação especial, se considerem efectuadas nas Regiões Autónomas dos Açores e da Madeira.
+3 - As taxas a que se referem as alíneas a), b) e c) do n.º 1 são, respectivamente, de 4 %, 9 % e 15 %, relativamente às operações que, de acordo com a legislação especial, se considerem efectuadas nas Regiões Autónomas dos Açores e da Madeira.
 
 4 - Nas transmissões de bens constituídos pelo agrupamento de várias mercadorias, formando um produto comercial distinto, aplicam-se as seguintes taxas:
 
@@ -27,6 +27,8 @@ b) Quando as mercadorias que compõem a unidade de venda sofram alterações da 
 8 - Quando não isentas, ao abrigo do artigo 13.º ou de outros diplomas, às importações de mercadorias que sejam objecto de pequenas remessas enviadas a particulares ou que sejam contidas nas bagagens pessoais dos viajantes, sujeitas ao direito aduaneiro forfetário previsto nas disposições preliminares da Pauta Aduaneira Comum, aplica-se a taxa referida na alínea c) do n.º 1, independentemente da sua natureza.
 
 9 - A taxa aplicável é a que vigora no momento em que o imposto se torna exigível.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 12-A/2010 - Diário da República n.º 125/2010, 1º Suplemento, Série I de 2010-06-30](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2010-292110), em vigor a partir de 2010-07-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 186/2009 - Diário da República n.º 155/2009, Série I de 2009-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2009-493507), em vigor a partir de 2010-01-01
 
