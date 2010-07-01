@@ -6,7 +6,7 @@
 
 [Artigo 2.º — Definições](artigo-0002.md)
 
-[Artigo 3.º — Entidades competentes](artigo-0003.md)
+[Artigo 3.º — Autoridade competente](artigo-0003.md)
 
 [Artigo 4.º — Composição](artigo-0004.md)
 
@@ -14,7 +14,7 @@
 
 [Artigo 6.º — Rotulagem, apresentação e publicidade](artigo-0006.md)
 
-[Artigo 7.º — Comercialização](artigo-0007.md)
+[Artigo 7.º — Comercialização e notificação](artigo-0007.md)
 
 [Artigo 8.º — Restrições](artigo-0008.md)
 
