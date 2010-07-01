@@ -15,7 +15,3 @@ e) «Leitor»: um emissor-receptor sincrónico ou não-sincrónico, capaz de, pe
 i) ler os identificadores, e
 
 ii) indicar o código do país e o código de identificação nacional;
-
-f) «Emissor-receptor sincrónico»: emissor-receptor que respeita plenamente a norma ISO 11785 e é capaz de detectar a presença de outros emissores-receptores;
-
-g) «Emissor-receptor não-sincrónico»: emissor-receptor que não respeita o ponto 6 da norma ISO 11785 e não é capaz de detectar a presença de outros emissores-receptores.
