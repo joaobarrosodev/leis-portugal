@@ -65,3 +65,5 @@ b) O não início da construção da obra no período dos seis meses posteriores
 a) Em 50% do seu montante, logo que se encontrem realizadas, e após vistoria da respectiva autoridade competente, no local da instalação, obras que correspondam a mais de 50% do investimento previsto;
 
 b) Na totalidade do seu montante, após emissão do parecer favorável da autoridade competente e respectiva vistoria.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 82/2010 - Diário da República n.º 127/2010, Série I de 2010-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2010-335184), em vigor a partir de 2010-07-03
