@@ -1,11 +1,12 @@
-### LISTA DAS TRANSPORTADORAS AÉREAS CUJAS OPERAÇÕES SÃO OBJECTO DE PROIBIÇÃO NA COMUNIDADE ([^29^](http://publications.europa.eu/resource/cellar/6b7183b5-f1fe-44c9-aa0a-88b4fad23833.0018.03/DOC_1#E0029))
+### LISTA DAS TRANSPORTADORAS AÉREAS CUJAS OPERAÇÕES SÃO OBJECTO DE PROIBIÇÃO NA UE ([^29^](http://publications.europa.eu/resource/cellar/06b539fe-6abe-44d4-9585-e777e4880bb9.0018.03/DOC_1#E0029))
 
-| Nome da entidade jurídica da transportadora aérea, conforme consta do seu COA (e sua designação comercial, caso seja diferente) | Número do certificado de operador aéreo (COA) ou número da licença de exploração | Número ICAO que designa a companhia aérea | Estado do operador |
+| Nome da pessoa jurídica da transportadora aérea, conforme consta do seu COA (e sua designação comercial, caso seja diferente) | Número do certificado de operador aéreo (COA) ou número da licença de exploração | Número ICAO que designa a companhia aérea | Estado do operador |
 | --- | --- | --- | --- |
 | ARIANA AFGHAN AIRLINES | AOC 009 | AFG | Afeganistão |
+| BLUE WING AIRLINES | SRBWA-01/2002 | BWI | Suriname |
 | SIEM REAP AIRWAYS INTERNATIONAL | AOC/013/00 | SRH | Reino do Camboja |
 | SILVERBACK CARGO FREIGHTERS | Desconhecido | VRB | República do Ruanda |
-| **Todas as transportadoras aéreas certificadas pelas autoridades de Angola responsáveis pela supervisão regulamentar, com excepção da TAAG – Linhas Aéreas de Angola, que consta do anexo B, incluindo:** |  |  | República de Angola |
+| **Todas as transportadoras aéreas certificadas pelas autoridades de Angola responsáveis pela supervisão regulamentar, à excepção da TAAG – Linhas Aéreas de Angola, que consta do anexo B, incluindo:** |  |  | República de Angola |
 | AEROJET | 015 | Desconhecido | República de Angola |
 | AIR26 | 004 | DCD | República de Angola |
 | AIR GEMINI | 002 | GLL | República de Angola |
@@ -25,14 +26,14 @@
 | SERVISAIR | 018 | Desconhecido | República de Angola |
 | SONAIR | 014 | SOR | República de Angola |
 | **Todas as transportadoras aéreas certificadas pelas autoridades do Benim responsáveis pela supervisão regulamentar, incluindo:** |  | — | República do Benim |
-| AERO BENIN | PEA N.º 014/MDCTTTATP-PR/ANAC/DEA/SCS | Desconhecido | República do Benim |
+| AERO BENIN | PEA No 014/MDCTTTATP-PR/ANAC/DEA/SCS | Desconhecido | República do Benim |
 | AFRICA AIRWAYS | Desconhecido | AFF | República do Benim |
-| ALAFIA JET | PEA N.º 014/ANAC/MDCTTTATP-PR/DEA/SCS | N/A | República do Benim |
-| BENIN GOLF AIR | PEA N.º 012/MDCTTP-PR/ANAC/DEA/SCS. | Desconhecido | República do Benim |
-| BENIN LITTORAL AIRWAYS | PEA N.º 013/MDCTTTATP-PR/ANAC/DEA/SCS. | LTL | República do Benim |
-| COTAIR | PEA N.º 015/MDCTTTATP-PR/ANAC/DEA/SCS. | COB | República do Benim |
-| ROYAL AIR | PEA N.º 11/ANAC/MDCTTP-PR/DEA/SCS | BNR | República do Benim |
-| TRANS AIR BENIN | PEA N.º 016/MDCTTTATP-PR/ANAC/DEA/SCS | TNB | República do Benim |
+| ALAFIA JET | PEA No 014/ANAC/MDCTTTATP-PR/DEA/SCS | Não disponível | República do Benim |
+| BENIN GOLF AIR | PEA No 012/MDCTTP-PR/ANAC/DEA/SCS. | Desconhecido | República do Benim |
+| BENIN LITTORAL AIRWAYS | PEA No 013/MDCTTTATP-PR/ANAC/DEA/SCS. | LTL | República do Benim |
+| COTAIR | PEA No 015/MDCTTTATP-PR/ANAC/DEA/SCS. | COB | República do Benim |
+| ROYAL AIR | PEA No 11/ANAC/MDCTTP-PR/DEA/SCS | BNR | República do Benim |
+| TRANS AIR BENIN | PEA No 016/MDCTTTATP-PR/ANAC/DEA/SCS | TNB | República do Benim |
 | **Todas as transportadoras aéreas certificadas pelas autoridades da República do Congo responsáveis pela supervisão regulamentar, incluindo:** |  |  | República do Congo |
 | AERO SERVICE | RAC06-002 | RSR | República do Congo |
 | EQUAFLIGHT SERVICES | RAC 06-003 | EKA | República do Congo |
@@ -40,7 +41,7 @@
 | TRANS AIR CONGO | RAC 06-001 | Desconhecido | República do Congo |
 | **Todas as transportadoras aéreas certificadas pelas autoridades da República Democrática do Congo (RDC) responsáveis pela supervisão regulamentar, incluindo:** |  | — | República Democrática do Congo (RDC) |
 | AFRICAN AIR SERVICES COMMUTER | 409/CAB/MIN/TVC/051/09 | Desconhecido | República Democrática do Congo (RDC) |
-| AIR KASAI | 409/CAB/MIN/ TVC/036/08 | Desconhecido | República Democrática do Congo (RDC) |
+| AIR KASAI | 409/CAB/MIN/TVC/036/08 | Desconhecido | República Democrática do Congo (RDC) |
 | AIR KATANGA | 409/CAB/MIN/TVC/031/08 | Desconhecido | República Democrática do Congo (RDC) |
 | AIR TROPIQUES | 409/CAB/MIN/TVC/029/08 | Desconhecido | República Democrática do Congo (RDC) |
 | BLUE AIRLINES | 409/CAB/MIN/TVC/028/08 | BUL | República Democrática do Congo (RDC) |
@@ -49,6 +50,7 @@
 | BUSY BEE CONGO | 409/CAB/MIN/TVC/052/09 | Desconhecido | República Democrática do Congo (RDC) |
 | CETRACA AVIATION SERVICE | 409/CAB/MIN/TVC/026/08 | CER | República Democrática do Congo (RDC) |
 | CHC STELLAVIA | 409/CAB/MIN/TC/0050/2006 | Desconhecido | República Democrática do Congo (RDC) |
+| CONGO EXPRESS | 409/CAB/MIN/TVC/083/2009 | EXY | República Democrática do Congo (RDC) |
 | COMPAGNIE AFRICAINE D’AVIATION (CAA) | 409/CAB/MIN/TVC/035/08 | Desconhecido | República Democrática do Congo (RDC) |
 | DOREN AIR CONGO | 409/CAB/MIN/TVC/0032/08 | Desconhecido | República Democrática do Congo (RDC) |
 | ENTREPRISE WORLD AIRWAYS (EWA) | 409/CAB/MIN/TVC/003/08 | EWS | República Democrática do Congo (RDC) |
@@ -60,7 +62,7 @@
 | HEWA BORA AIRWAYS (HBA) | 409/CAB/MIN/TVC/038/08 | ALX | República Democrática do Congo (RDC) |
 | INTERNATIONAL TRANS AIR BUSINESS (ITAB) | 409/CAB/MIN/TVC/033/08 | Desconhecido | República Democrática do Congo (RDC) |
 | KIN AVIA | 409/CAB/MIN/TVC/042/09 | Desconhecido | República Democrática do Congo (RDC) |
-| LIGNES AÉRIENNES CONGOLAISES (LAC) | Assinatura ministerial (despacho n.º 78/205) | LCG | República Democrática do Congo (RDC) |
+| LIGNES AÉRIENNES CONGOLAISES (LAC) | Assinatura ministerial (ordonnance n.º 78/205) | LCG | República Democrática do Congo (RDC) |
 | MALU AVIATION | 409/CAB/MIN/TVC/04008 | Desconhecido | República Democrática do Congo (RDC) |
 | MANGO AVIATION | 409/CAB/MIN/TVC/034/08 | Desconhecido | República Democrática do Congo (RDC) |
 | SAFE AIR COMPANY | 409/CAB/MIN/TVC/025/08 | Desconhecido | República Democrática do Congo (RDC) |
@@ -69,21 +71,21 @@
 | TMK AIR COMMUTER | 409/CAB/MIN/TVC/044/09 | Desconhecido | República Democrática do Congo (RDC) |
 | TRACEP CONGO AVIATION | 409/CAB/MIN/TVC/046/09 | Desconhecido | República Democrática do Congo (RDC) |
 | TRANS AIR CARGO SERVICES | 409/CAB/MIN/TVC/024/08 | Desconhecido | República Democrática do Congo (RDC) |
-| WIMBI DIRA AIRWAYS | 409/CAB/MIN/ TVC/039/08 | WDA | República Democrática do Congo (RDC) |
+| WIMBI DIRA AIRWAYS | 409/CAB/MIN/TVC/039/08 | WDA | República Democrática do Congo (RDC) |
 | ZAABU INTERNATIONAL | 409/CAB/MIN/TVC/049/09 | Desconhecido | República Democrática do Congo (RDC) |
-| **Todas as transportadoras aéreas certificadas pelas autoridades de Jibuti responsáveis pela supervisão regulamentar, incluindo:** |  |  | Jibuti |
+| **Todas as transportadoras aéreas certificadas pelas autoridades do Jibuti responsáveis pela supervisão regulamentar, incluindo:** |  |  | Jibuti |
 | DAALLO AIRLINES | Desconhecido | DAO | Jibuti |
 | **Todas as transportadoras aéreas certificadas pelas autoridades da Guiné Equatorial responsáveis pela supervisão regulamentar, incluindo:** |  |  | Guiné Equatorial |
 | CRONOS AIRLINES | Desconhecido | Desconhecido | Guiné Equatorial |
 | CEIBA INTERCONTINENTAL | Desconhecido | CEL | Guiné Equatorial |
 | EGAMS | Desconhecido | EGM | Guiné Equatorial |
-| EUROGUINEANA DE AVIACIÓN Y TRANSPORTES | 2006/001/MTTCT/DGAC/SOPS | EUG | Guiné Equatorial |
-| GENERAL WORK AVIACIÓN | 002/ANAC | Indisponível | Guiné Equatorial |
+| EUROGUINEANA DE AVIACION Y TRANSPORTES | 2006/001/MTTCT/DGAC/SOPS | EUG | Guiné Equatorial |
+| GENERAL WORK AVIACION | 002/ANAC | Não disponível | Guiné Equatorial |
 | GETRA - GUINEA ECUATORIAL DE TRANSPORTES AEREOS | 739 | GET | Guiné Equatorial |
-| GUINEA AIRWAYS | 738 | Indisponível | Guiné Equatorial |
+| GUINEA AIRWAYS | 738 | Não disponível | Guiné Equatorial |
 | STAR EQUATORIAL AIRLINES | Desconhecido | Desconhecido | Guiné Equatorial |
-| UTAGE – UNIÓN DE TRANSPORT AEREO DE GUINEA ECUATORIAL | 737 | UTG | Guiné Equatorial |
-| **Todas as transportadoras aéreas certificadas pelas autoridades da Indonésia responsáveis pela supervisão regulamentar, com excepção da Garuda Indonesia, Airfast Indonesia, Mandala Airlines e Ekspres Transportasi Antarbenua, incluindo:** |  |  | República da Indonésia |
+| UTAGE – UNION DE TRANSPORT AEREO DE GUINEA ECUATORIAL | 737 | UTG | Guiné Equatorial |
+| **Todas as transportadoras aéreas certificadas pelas autoridades da Indonésia responsáveis pela supervisão regulamentar, à excepção da Garuda Indonesia, da Airfast Indonesia, da Mandala Airlines, da Ekspres Transportasi Antarbenua, da Indonesia Air Asia e da Metro Batavia, incluindo:** |  |  | República da Indonésia |
 | AIR PACIFIC UTAMA | 135-020 | Desconhecido | República da Indonésia |
 | ALFA TRANS DIRGANTATA | 135-012 | Desconhecido | República da Indonésia |
 | ASCO NUSA AIR | 135-022 | Desconhecido | República da Indonésia |
@@ -96,18 +98,16 @@
 | DIRGANTARA AIR SERVICE | 135-014 | DIR | República da Indonésia |
 | EASTINDO | 135-038 | Desconhecido | República da Indonésia |
 | GATARI AIR SERVICE | 135-018 | GHS | República da Indonésia |
-| INDONESIA AIR ASIA | 121-009 | AWQ | República da Indonésia |
 | INDONESIA AIR TRANSPORT | 135-034 | IDA | República da Indonésia |
 | INTAN ANGKASA AIR SERVICE | 135-019 | Desconhecido | República da Indonésia |
 | JOHNLIN AIR TRANSPORT | 135-043 | Desconhecido | República da Indonésia |
 | KAL STAR | 121-037 | KLS | República da Indonésia |
 | KARTIKA AIRLINES | 121-003 | KAE | República da Indonésia |
 | KURA-KURA AVIATION | 135-016 | KUR | República da Indonésia |
-| LION MENTARI ARILINES | 121-010 | LNI | República da Indonésia |
+| LION MENTARI AIRLINES | 121-010 | LNI | República da Indonésia |
 | MANUNGGAL AIR SERVICE | 121-020 | Desconhecido | República da Indonésia |
 | MEGANTARA | 121-025 | MKE | República da Indonésia |
 | MERPATI NUSANTARA AIRLINES | 121-002 | MNA | República da Indonésia |
-| METRO BATAVIA | 121-007 | BTV | República da Indonésia |
 | MIMIKA AIR | 135-007 | Desconhecido | República da Indonésia |
 | NATIONAL UTILITY HELICOPTER | 135-011 | Desconhecido | República da Indonésia |
 | NUSANTARA AIR CHARTER | 121-022 | Desconhecido | República da Indonésia |
@@ -131,7 +131,7 @@
 | TRIGANA AIR SERVICE | 121-006 | TGN | República da Indonésia |
 | UNINDO | 135-040 | Desconhecido | República da Indonésia |
 | WING ABADI AIRLINES | 121-012 | WON | República da Indonésia |
-| **Todas as transportadoras aéreas certificadas pelas autoridades do Cazaquistão responsáveis pela supervisão regulamentar, com excepção da Air Astana, que consta do anexo B, incluindo:** |  |  | República do Cazaquistão |
+| **Todas as transportadoras aéreas certificadas pelas autoridades do Cazaquistão responsáveis pela supervisão regulamentar, à excepção da Air Astana, que consta do anexo B, incluindo:** |  |  | República do Cazaquistão |
 | AERO AIR COMPANY | Desconhecido | Desconhecido | República do Cazaquistão |
 | AEROPRAKT KZ | Desconhecido | APK | República do Cazaquistão |
 | AIR ALMATY | AK-0331-07 | LMY | República do Cazaquistão |
@@ -191,33 +191,34 @@
 | ZHETYSU AIRCOMPANY | Desconhecido | JTU | República do Cazaquistão |
 | ZHERSU AVIA | Desconhecido | RZU | República do Cazaquistão |
 | ZHEZKAZGANAIR | Desconhecido | Desconhecido | República do Cazaquistão |
-| **Todas as transportadoras aéreas certificadas pelas autoridades da República do Quirguizistão responsáveis pela supervisão regulamentar, incluindo:** |  |  | República do Quirguizistão |
-| AIR MANAS | 17 | MBB | República do Quirguizistão |
-| ASIAN AIR | Desconhecido | AAZ | República do Quirguizistão |
-| AVIA TRAFFIC COMPANY | 23 | AVJ | República do Quirguizistão |
-| AEROSTAN (EX BISTAIR-FEZ BISHKEK) | 08 | BSC | República do Quirguizistão |
-| CLICK AIRWAYS | 11 | CGK | República do Quirguizistão |
-| DAMES | 20 | DAM | República do Quirguizistão |
-| EASTOK AVIA | 15 | EEE | República do Quirguizistão |
-| GOLDEN RULE AIRLINES | 22 | GRS | República do Quirguizistão |
-| ITEK AIR | 04 | IKA | República do Quirguizistão |
-| KYRGYZ TRANS AVIA | 31 | KTC | República do Quirguizistão |
-| KYRGYZSTAN | 03 | LYN | República do Quirguizistão |
-| MAX AVIA | 33 | MAI | República do Quirguizistão |
-| S GROUP AVIATION | 6 | SGL | República do Quirguizistão |
-| SKY GATE INTERNATIONAL AVIATION | 14 | SGD | República do Quirguizistão |
-| SKY WAY AIR | 21 | SAB | República do Quirguizistão |
-| TENIR AIRLINES | 26 | TEB | República do Quirguizistão |
-| TRAST AERO | 05 | TSJ | República do Quirguizistão |
-| VALOR AIR | 07 | VAC | República do Quirguizistão |
+| **Todas as transportadoras aéreas certificadas pelas autoridades da República do Quirguistão responsáveis pela supervisão regulamentar, incluindo:** |  |  | República do Quirguistão |
+| AIR MANAS | 17 | MBB | República do Quirguistão |
+| ASIAN AIR | Desconhecido | AAZ | República do Quirguistão |
+| AVIA TRAFFIC COMPANY | 23 | AVJ | República do Quirguistão |
+| AEROSTAN (EX BISTAIR-FEZ BISHKEK) | 08 | BSC | República do Quirguistão |
+| CLICK AIRWAYS | 11 | CGK | República do Quirguistão |
+| DAMES | 20 | DAM | República do Quirguistão |
+| EASTOK AVIA | 15 | EEA | República do Quirguistão |
+| GOLDEN RULE AIRLINES | 22 | GRS | República do Quirguistão |
+| ITEK AIR | 04 | IKA | República do Quirguistão |
+| KYRGYZ TRANS AVIA | 31 | KTC | República do Quirguistão |
+| KYRGYZSTAN | 03 | LYN | República do Quirguistão |
+| KYRGYZSTAN AIRLINE | Desconhecido | KGA | República do Quirguistão |
+| MAX AVIA | 33 | MAI | República do Quirguistão |
+| S GROUP AVIATION | 6 | SGL | República do Quirguistão |
+| SKY GATE INTERNATIONAL AVIATION | 14 | SGD | República do Quirguistão |
+| SKY WAY AIR | 21 | SAB | República do Quirguistão |
+| TENIR AIRLINES | 26 | TEB | República do Quirguistão |
+| TRAST AERO | 05 | TSJ | República do Quirguistão |
+| VALOR AIR | 07 | VAC | República do Quirguistão |
 | **Todas as transportadoras aéreas certificadas pelas autoridades da Libéria responsáveis pela supervisão regulamentar** |  | — | Libéria |
-| **Todas as transportadoras aéreas certificadas pelas autoridades da República do Gabão responsáveis pela supervisão regulamentar, com excepção da Gabon Airlines, da Afrijet de da SN2AG, que constam do anexo B, incluindo:** |  |  | República do Gabão |
-| AIR SERVICES SA | 0002/MTACCMDH/SGACC/DTA | AGB | República do Gabão |
-| AIR TOURIST (ALLEGIANCE) | 0026/MTACCMDH/SGACC/DTA | NIL | República do Gabão |
-| NATIONALE ET REGIONALE TRANSPORT (NATIONALE) | 0020/MTACCMDH/SGACC/DTA | Desconhecido | República do Gabão |
-| SCD AVIATION | 0022/MTACCMDH/SGACC/DTA | Desconhecido | República do Gabão |
-| SKY GABON | 0043/MTACCMDH/SGACC/DTA | SKG | República do Gabão |
-| SOLENTA AVIATION GABON | 0023/MTACCMDH/SGACC/DTA | Desconhecido | República do Gabão |
+| **Todas as transportadoras aéreas certificadas pelas autoridades da República do Gabão responsáveis pela supervisão regulamentar, à excepção da Gabon Airlines, da Afrijet e da SN2AG, que constam do anexo B, incluindo:** |  |  | República do Gabão |
+| AIR SERVICES SA | 004/MTAC/ANAC-G/DSA | RVS | República do Gabão |
+| AIR TOURIST (ALLEGIANCE) | 007/MTAC/ANAC-G/DSA | LGE | República do Gabão |
+| NATIONALE ET REGIONALE TRANSPORT (NATIONALE) | 008/MTAC/ANAC-G/DSA | NRG | República do Gabão |
+| SCD AVIATION | 005/MTAC/ANAC-G/DSA | SCY | República do Gabão |
+| SKY GABON | 009/MTAC/ANAC-G/DSA | SKG | República do Gabão |
+| SOLENTA AVIATION GABON | 006/MTAC/ANAC-G/DSA | Desconhecido | República do Gabão |
 | **Todas as transportadoras aéreas certificadas pelas autoridades das Filipinas responsáveis pela supervisão regulamentar, incluindo:** |  |  | República das Filipinas |
 | AEROWURKS AERIAL SPRAYING SERVICES | 4AN2008003 | Desconhecido | República das Filipinas |
 | AIR PHILIPPINES CORPORATION | 2009006 | Desconhecido | República das Filipinas |
@@ -240,7 +241,6 @@
 | HUMA CORPORATION | 2009014 | Desconhecido | República das Filipinas |
 | INAEC AVIATION CORP. | 4AN2002004 | Desconhecido | República das Filipinas |
 | ISLAND AVIATION | 2009009 | Desconhecido | República das Filipinas |
-| INTERISLAND AIRLINES, INC. | 2010023 | Desconhecido | República das Filipinas |
 | ISLAND TRANSVOYAGER | 2010022 | Desconhecido | República das Filipinas |
 | LION AIR, INCORPORATED | 2009019 | Desconhecido | República das Filipinas |
 | MACRO ASIA AIR TAXI SERVICES | 4AN9800035 | Desconhecido | República das Filipinas |
@@ -285,7 +285,7 @@
 | PARAMOUNT AIRLINES, LTD | Desconhecido | PRR | Serra Leoa |
 | SEVEN FOUR EIGHT AIR SERVICES LTD | Desconhecido | SVT | Serra Leoa |
 | TEEBAH AIRWAYS | Desconhecido | Desconhecido | Serra Leoa |
-| **Todas as transportadoras aéreas certificadas pelas autoridades do Sudão responsáveis pela supervisão regulamentar, incluindo:** |  |  | República do Sudão |
+| **Todas as transportadoras aéreas certificadas pelas autoridades do Sudão responsáveis pela supervisão regulamentar** |  |  | República do Sudão |
 | SUDAN AIRWAYS | Desconhecido |  | República do Sudão |
 | SUN AIR COMPANY | Desconhecido |  | República do Sudão |
 | MARSLAND COMPANY | Desconhecido |  | República do Sudão |

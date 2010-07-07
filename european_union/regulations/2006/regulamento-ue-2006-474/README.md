@@ -27,3 +27,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-07-16 | REGULAMENTO (CE) N. o 619/2009 |
 | 2009-11-28 | REGULAMENTO (CE) N. o 1144/2009 |
 | 2010-04-01 | REGULAMENTO (UE) N. o 273/2010 |
+| 2010-07-07 | REGULAMENTO (UE) N. o 590/2010 |
