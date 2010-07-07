@@ -6,7 +6,7 @@ A pedido da Comissão, os Estados-Membros enviam-lhe uma folha de cálculo com o
 | --- | --- | --- | --- |
 | (1) | (2) | (3) | (4) |
 
-| Designação do campo | Número máximo de caracteres/dígitos | Alinhamento [(^1^)](http://publications.europa.eu/resource/cellar/121eeaa8-b6ac-425d-ad62-e2d1b09eec6d.0018.03/DOC_1#E0261) E(squerda)/D(ireita) | Definição e observações |
+| Designação do campo | Número máximo de caracteres/dígitos | Alinhamento [(^1^)](http://publications.europa.eu/resource/cellar/4a2e7d67-a70c-461a-88aa-cbd990f924ac.0018.03/DOC_1#E0265) E(squerda)/D(ireita) | Definição e observações |
 | --- | --- | --- | --- |
 | (1) País | 3 |  | Estado-Membro (código ISO alfa-3) em que o navio está registado |
 | (2) Arte | 2 |  | Um dos seguintes tipos de artes TR = redes de arrasto, redes de cerco dinamarquesas e artes similares ≥ 32 mm GN = redes de emalhar ≥ 60 mm LL = palangres de fundo |
@@ -19,7 +19,7 @@ A pedido da Comissão, os Estados-Membros enviam-lhe uma folha de cálculo com o
 | N.º 1 | N.º 2 | N.º 3 | … | N.º 1 | N.º 2 | N.º 3 | … | N.º 1 | N.º 2 | N.º 3 | … | N.º 1 | N.º 2 | N.º 3 | … |  |  |  |  |  |
 | (1) | (2) | (3) | (4) | (5) | (5) | (5) | (5) | (6) | (6) | (6) | (6) | (7) | (7) | (7) | (7) | (8) | (8) | (8) | (8) | (9) |
 
-| Designação do campo | Número máximo de caracteres/dígitos | Alinhamento [(^1^)](http://publications.europa.eu/resource/cellar/121eeaa8-b6ac-425d-ad62-e2d1b09eec6d.0018.03/DOC_1#E0262) E(squerda)/D(ireita) | Definição e observações |
+| Designação do campo | Número máximo de caracteres/dígitos | Alinhamento [(^1^)](http://publications.europa.eu/resource/cellar/4a2e7d67-a70c-461a-88aa-cbd990f924ac.0018.03/DOC_1#E0266) E(squerda)/D(ireita) | Definição e observações |
 | --- | --- | --- | --- |
 | (1) País | 3 |  | Estado-Membro (código ISO alfa-3) em que o navio está registado |
 | (2) FCF | 12 |  | Número do ficheiro da frota de pesca da UE Número único de identificação de um navio de pesca. Estado-Membro (código ISO alfa-3) seguido de uma sequência de identificação (9 caracteres). Se uma série tiver menos de 9 caracteres, inserir zeros suplementares à esquerda. |

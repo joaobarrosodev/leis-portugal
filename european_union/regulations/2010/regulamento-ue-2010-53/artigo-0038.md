@@ -1,6 +1,6 @@
 ###### Artigo 38.º — Alteração ao Regulamento (CE) n.º 1226/2009
 
-O Artigo 2.º do Regulamento (CE) n.º 1226/2009 do Conselho, de 20 de Novembro de 2009, que fixa para 2010, em relação a determinadas unidades populacionais de peixes e grupos de unidades populacionais de peixes, as possibilidades de pesca e as condições associadas aplicáveis no mar Báltico ([^45^](http://publications.europa.eu/resource/cellar/121eeaa8-b6ac-425d-ad62-e2d1b09eec6d.0018.03/DOC_1#E0046)) passa a ter a seguinte redacção:
+O Artigo 2.º do Regulamento (CE) n.º 1226/2009 do Conselho, de 20 de Novembro de 2009, que fixa para 2010, em relação a determinadas unidades populacionais de peixes e grupos de unidades populacionais de peixes, as possibilidades de pesca e as condições associadas aplicáveis no mar Báltico ([^45^](http://publications.europa.eu/resource/cellar/4a2e7d67-a70c-461a-88aa-cbd990f924ac.0018.03/DOC_1#E0046)) passa a ter a seguinte redacção:
 
 1. O presente regulamento é aplicável aos navios de pesca comunitários (“navios comunitários”) que pescam no Mar Báltico.
 

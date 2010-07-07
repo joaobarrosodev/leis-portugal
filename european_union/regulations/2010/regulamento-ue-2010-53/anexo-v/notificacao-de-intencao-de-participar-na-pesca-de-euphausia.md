@@ -14,9 +14,9 @@ Nível de capturas previsto (toneladas):
 |  Bombagem para limpeza do saco |  |
 |  Outros métodos aprovados: especificar |  |
 
-Produtos a derivar das capturas e respectivos factores de conversão [(48)](http://publications.europa.eu/resource/cellar/121eeaa8-b6ac-425d-ad62-e2d1b09eec6d.0018.03/DOC_1#E0275):
+Produtos a derivar das capturas e respectivos factores de conversão [(48)](http://publications.europa.eu/resource/cellar/4a2e7d67-a70c-461a-88aa-cbd990f924ac.0018.03/DOC_1#E0281):
 
-| Tipo de produto | % de capturas | Factor de conversão [(^2^)](http://publications.europa.eu/resource/cellar/121eeaa8-b6ac-425d-ad62-e2d1b09eec6d.0018.03/DOC_1#E0276) |
+| Tipo de produto | % de capturas | Factor de conversão [(^2^)](http://publications.europa.eu/resource/cellar/4a2e7d67-a70c-461a-88aa-cbd990f924ac.0018.03/DOC_1#E0282) |
 | --- | --- | --- |
 | (^1^)Informação a prestar na medida do possível. (^2^)Factor de conversão = peso bruto/peso transformado. |  |  |
 

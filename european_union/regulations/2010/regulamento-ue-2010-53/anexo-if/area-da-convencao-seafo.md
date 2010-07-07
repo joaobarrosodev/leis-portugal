@@ -6,7 +6,7 @@ Estes TAC não são atribuídos aos membros da SEAFO, pelo que a parte da União
 | --- | --- | --- | --- | --- |
 | TAC | 200 |  |  | TAC analítico. |
 
-| **Espécie:** | Caranguejos da fundura *Chaceon* (Geryon) quinquedens | **Zona:** | Subdivisão SEAFO B1 [(^1^)](http://publications.europa.eu/resource/cellar/121eeaa8-b6ac-425d-ad62-e2d1b09eec6d.0018.03/DOC_1#E0255) (CRR/F47NAM) |  |
+| **Espécie:** | Caranguejos da fundura *Chaceon* (Geryon) quinquedens | **Zona:** | Subdivisão SEAFO B1 [(^1^)](http://publications.europa.eu/resource/cellar/4a2e7d67-a70c-461a-88aa-cbd990f924ac.0018.03/DOC_1#E0259) (CRR/F47NAM) |  |
 | --- | --- | --- | --- | --- |
 | TAC | 0 |  |  | TAC analítico. |
 | (^1^)Para fins de aplicação deste TAC, a zona aberta à pesca é assim delimitada:— a oeste, pela longitude 0.ºE, — a norte, pela latitude 20.ºS, — a sul, pela latitude 28.ºS e — a leste, pelos limites exteriores da ZEE da Namíbia. |  |  |  |  |
@@ -19,7 +19,7 @@ Estes TAC não são atribuídos aos membros da SEAFO, pelo que a parte da União
 | --- | --- | --- | --- | --- |
 | TAC | 200 |  |  | TAC analítico. |
 
-| **Espécie:** | Olho de vidro laranja *Hoplostethus atlanticus* | **Zona:** | Subdivisão SEAFO B1 [(^1^)](http://publications.europa.eu/resource/cellar/121eeaa8-b6ac-425d-ad62-e2d1b09eec6d.0018.03/DOC_1#E0256) (ORY/F47NAM) |  |
+| **Espécie:** | Olho de vidro laranja *Hoplostethus atlanticus* | **Zona:** | Subdivisão SEAFO B1 [(^1^)](http://publications.europa.eu/resource/cellar/4a2e7d67-a70c-461a-88aa-cbd990f924ac.0018.03/DOC_1#E0260) (ORY/F47NAM) |  |
 | --- | --- | --- | --- | --- |
 | TAC | 0 |  |  | TAC analítico. |
 | (^1^)Para fins de aplicação deste Anexo, a zona aberta à pesca é assim delimitada:— a oeste, pela longitude 0.ºE, — a norte, pela latitude 20.ºS, — a sul, pela latitude 28.ºS e — a leste, pelos limites exteriores da ZEE da Namíbia. |  |  |  |  |

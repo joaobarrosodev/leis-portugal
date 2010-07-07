@@ -1,6 +1,6 @@
 ###### Artigo 39.º — Alteração ao Regulamento (CE) N.º 1287/2009
 
-O artigo 2.º do Regulamento (CE) n.º 1287/2009 do Conselho, de 27 de Novembro de 2009, que fixa, para 2010, em relação a determinadas populações de peixes, as possibilidades de pesca e as condições associadas aplicáveis no Mar Báltico ([^46^](http://publications.europa.eu/resource/cellar/121eeaa8-b6ac-425d-ad62-e2d1b09eec6d.0018.03/DOC_1#E0047)) passa a ter a seguinte redacção:
+O artigo 2.º do Regulamento (CE) n.º 1287/2009 do Conselho, de 27 de Novembro de 2009, que fixa, para 2010, em relação a determinadas populações de peixes, as possibilidades de pesca e as condições associadas aplicáveis no Mar Báltico ([^46^](http://publications.europa.eu/resource/cellar/4a2e7d67-a70c-461a-88aa-cbd990f924ac.0018.03/DOC_1#E0047)) passa a ter a seguinte redacção:
 
 1. O presente regulamento é aplicável aos navios de pesca comunitários (“navios comunitários”) que pescam no Mar Báltico.
 
