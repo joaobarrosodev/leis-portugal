@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2008-11-04 | Regulamento (CE) n. o 1077/2008 da Comissão, de 3 de Novembro de 2008 |
+| 2010-07-10 | REGULAMENTO (UE) N. o 599/2010 |

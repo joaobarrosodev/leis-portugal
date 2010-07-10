@@ -64,16 +64,24 @@
 
 [Artigo 19.º — Entrada em vigor](artigo-0019.md)
 
+[ANEXO (^7^)](anexo-7/anexo.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/b4c92b8a-3ceb-4a27-b331-fc3eb0c9b93b.0018.02/DOC_1#ntc1-L_2008295PT.01000301-E0001) [JO L 409 de 30.12.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_409_R_TOC). Rectificação no [JO L 36 de 8.2.2007, p. 3](http://publications.europa.eu/resource/oj/JOL_2007_036_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/a473f8d3-6e08-48a7-818c-42ae5a453876.0018.03/DOC_1#src.E0001)) JO L 409 de 30.12.2006, p. 1. Rectificação no JO L 36 de 8.2.2007, p. 3.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/b4c92b8a-3ceb-4a27-b331-fc3eb0c9b93b.0018.02/DOC_1#ntc2-L_2008295PT.01000301-E0002) [JO L 358 de 31.12.2002, p. 59](http://publications.europa.eu/resource/oj/JOL_2002_358_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/a473f8d3-6e08-48a7-818c-42ae5a453876.0018.03/DOC_1#src.E0002)) JO L 358 de 31.12.2002, p. 59.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/b4c92b8a-3ceb-4a27-b331-fc3eb0c9b93b.0018.02/DOC_1#ntc3-L_2008295PT.01000301-E0003) [JO L 261 de 20.10.1993, p. 1](http://publications.europa.eu/resource/oj/JOL_1993_261_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/a473f8d3-6e08-48a7-818c-42ae5a453876.0018.03/DOC_1#src.E0003)) JO L 261 de 20.10.1993, p. 1.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/b4c92b8a-3ceb-4a27-b331-fc3eb0c9b93b.0018.02/DOC_1#ntc4-L_2008295PT.01000301-E0004) [JO L 351 de 28.12.2002, p. 6](http://publications.europa.eu/resource/oj/JOL_2002_351_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/a473f8d3-6e08-48a7-818c-42ae5a453876.0018.03/DOC_1#src.E0004)) JO L 351 de 28.12.2002, p. 6.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/b4c92b8a-3ceb-4a27-b331-fc3eb0c9b93b.0018.02/DOC_1#ntc5-L_2008295PT.01000301-E0005) [JO L 128 de 21.5.2005, p. 1](http://publications.europa.eu/resource/oj/JOL_2005_128_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/a473f8d3-6e08-48a7-818c-42ae5a453876.0018.03/DOC_1#src.E0005)) JO L 128 de 21.5.2005, p. 1.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/b4c92b8a-3ceb-4a27-b331-fc3eb0c9b93b.0018.02/DOC_1#ntc6-L_2008295PT.01000301-E0006) [JO L 340 de 22.12.2007, p. 46](http://publications.europa.eu/resource/oj/JOL_2007_340_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/a473f8d3-6e08-48a7-818c-42ae5a453876.0018.03/DOC_1#src.E0006)) JO L 340 de 22.12.2007, p. 46.
+
+> ([^7^](http://publications.europa.eu/resource/cellar/a473f8d3-6e08-48a7-818c-42ae5a453876.0018.03/DOC_1#src.E0007)) O presente anexo substitui na íntegra o anexo do Regulamento (CE) n.º 1566/2007 da Comissão, de 21 de Dezembro de 2007, que estabelece normas de execução do Regulamento (CE) n.º 1966/2006 do Conselho relativo ao registo e à transmissão electrónicos de dados sobre as actividades de pesca e aos sistemas de teledetecção.
+
+> ([^8^](http://publications.europa.eu/resource/cellar/a473f8d3-6e08-48a7-818c-42ae5a453876.0018.03/DOC_1#src.E0008)) Obrigatório se exigido pela regulamentação comunitária ou por acordos internacionais ou bilaterais.
+
+> ([^9^](http://publications.europa.eu/resource/cellar/a473f8d3-6e08-48a7-818c-42ae5a453876.0018.03/DOC_1#src.E0009)) Quando a condição CIF não se aplica, o atributo é facultativo.
