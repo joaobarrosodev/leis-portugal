@@ -8,6 +8,16 @@
 
 [Artigo 3.º](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
+## Anexo — REGULAMENTO DOS INTERNOS DOUTORANDOS
+
+[Artigo 1.º — Objecto](anexo/artigo-0001.md)
+
+[Artigo 2.º — Âmbito](anexo/artigo-0002.md)
+
+[Artigo 3.º — Candidatura a programas de doutoramento com base em investigação clínica](anexo/artigo-0003.md)
+
 [Artigo 4.º — Reconhecimento da qualidade de interno doutorando](anexo/artigo-0004.md)
 
 [Artigo 5.º — Frequência do internato médico](anexo/artigo-0005.md)
