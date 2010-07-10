@@ -1,0 +1,3 @@
+###### Artigo 6.º — Novos participantes
+
+Entre a data em que o documento de informação previsto no artigo 43.º, n.º 1, da Directiva 2009/65/CE é fornecido aos participantes e a data em que a fusão produz efeitos, o documento de informação e a informação fundamental actualizada destinada aos investidores respeitantes ao OICVM incorporante são disponibilizados a cada pessoa que adquira ou subscreva unidades de participação do OICVM incorporante ou no OICVM incorporado ou que solicite o regulamento de gestão ou os documentos constitutivos, o prospecto ou a informação fundamental destinada aos investidores de qualquer um dos OICVM.
