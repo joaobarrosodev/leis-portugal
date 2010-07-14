@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2006-07-31 | Regulamento (CE) n. o 1085/2006 do Conselho, de 17 de Julho de 2006 |
+| 2010-07-14 | REGULAMENTO (UE) N. o 540/2010 |
