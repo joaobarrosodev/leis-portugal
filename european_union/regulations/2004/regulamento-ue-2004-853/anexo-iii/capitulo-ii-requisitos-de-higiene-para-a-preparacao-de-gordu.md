@@ -1,4 +1,4 @@
-#### CAPÍTULO II: REQUISITOS DE HIGIENE PARA A PREPARAÇÃO DE GORDURAS ANIMAIS FUNDIDAS E TORRESMOS
+### CAPÍTULO II: REQUISITOS DE HIGIENE PARA A PREPARAÇÃO DE GORDURAS ANIMAIS FUNDIDAS E TORRESMOS
 
 Os operadores das empresas do sector alimentar que preparem gorduras animais fundidas e torresmos devem assegurar o cumprimento dos seguintes requisitos:
 
@@ -21,7 +21,7 @@ d) Até à extracção das gorduras, ser transportadas e armazenadas em boas con
 |  | Ruminantes | Suínos | Outras gorduras animais |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Sebo comestível | Sebo para refinação | Gorduras comestíveis | Banha e outras gorduras para renação | Cestíveis | Para refinação |  |  |  |
-| Primeira extracção [(^1^)](http://publications.europa.eu/resource/cellar/b6c1a4c4-d21d-49f9-be2f-2184212c7b66.0018.03/DOC_1#E0035) | Outra | Banha [(^2^)](http://publications.europa.eu/resource/cellar/b6c1a4c4-d21d-49f9-be2f-2184212c7b66.0018.03/DOC_1#E0036) | Outra |  |  |  |  |  |
+| Primeira extracção [(^1^)](http://publications.europa.eu/resource/cellar/7f30674f-31a7-4a6d-9286-6035807c3e70.0018.03/DOC_1#E0035) | Outra | Banha [(^2^)](http://publications.europa.eu/resource/cellar/7f30674f-31a7-4a6d-9286-6035807c3e70.0018.03/DOC_1#E0036) | Outra |  |  |  |  |  |
 | Ácidos gordos livres (m/m % de ácido oleico), no máximo | 0,75 | 1,25 | 3,0 | 0,75 | 1,25 | 2,0 | 1,25 | 3,0 |
 | Peróxido, no máximo | 4 meq/kg | 4 meq/kg | 6 meq/kg | 4 meq/kg | 4 meq/kg | 6 meq/kg | 4 meq/kg | 10 meq/kg |
 | Impurezas insolúveis totais | 0,15 %, no máximo | 0,5 %, no máximo |  |  |  |  |  |  |

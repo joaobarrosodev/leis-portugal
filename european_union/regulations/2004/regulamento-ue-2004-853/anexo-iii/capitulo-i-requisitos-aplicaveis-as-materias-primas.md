@@ -1,8 +1,8 @@
-#### CAPÍTULO I: REQUISITOS APLICÁVEIS ÀS MATÉRIAS-PRIMAS
+### CAPÍTULO I: REQUISITOS APLICÁVEIS ÀS MATÉRIAS-PRIMAS
 
 1. Para a produção de gelatina destinada a ser utilizada nos géneros alimentícios podem ser utilizadas as seguintes matérias-primas:
 
-a) Ossos;
+a) Ossos, que não sejam matérias de risco especificadas tal como definidas no artigo 3.º, n.º 1, alínea g), do Regulamento (CE) n.º 999/2001 do Parlamento Europeu e do Conselho ([^31^](http://publications.europa.eu/resource/cellar/7f30674f-31a7-4a6d-9286-6035807c3e70.0018.03/DOC_1#E0037));
 
 b) Peles e couros de ruminantes de criação;
 

@@ -1,0 +1,9 @@
+### IV. Meio de transporte: …
+
+Feito em …, em …
+
+…
+
+*(Assinatura do operador do estabelecimento de origem ou dos seus representantes)*
+
+---

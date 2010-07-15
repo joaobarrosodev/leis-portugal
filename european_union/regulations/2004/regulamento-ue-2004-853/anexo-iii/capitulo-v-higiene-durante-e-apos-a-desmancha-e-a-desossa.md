@@ -1,4 +1,4 @@
-#### CAPÍTULO V: HIGIENE DURANTE E APÓS A DESMANCHA E A DESOSSA
+### CAPÍTULO V: HIGIENE DURANTE E APÓS A DESMANCHA E A DESOSSA
 
 Os operadores das empresas do sector alimentar devem garantir que a desmancha e a desossa de carne de aves de capoeira e de lagomorfos sejam efectuadas em conformidade com os seguintes requisitos.
 
@@ -16,6 +16,14 @@ a) Directamente das instalações de abate;
 
 b) Após um período de espera numa câmara de refrigeração.
 
-3. Assim que estiver desmanchada e, se for caso disso, embalada, a carne deve ser refrigerada até atingir a temperatura referida na alínea b) do ponto 1.
+3. Assim que estiver desmanchada e, se for caso disso, embalada, a carne deve ser refrigerada até atingir uma temperatura não superior a 4 °C.
 
-4. A carne exposta deve ser armazenada e transportada separadamente da carne embalada, a menos que seja armazenada ou transportada em alturas diferentes ou de forma a que o material de embalagem e o modo de armazenagem ou de transporte não possam ser fonte de contaminação para a carne.
+4. A carne deve atingir uma temperatura não superior a 4 °C antes do transporte e ser mantida a essa temperatura durante o transporte. No entanto, se a autoridade competente assim o autorizar, os fígados destinados à produção de *foie gras* podem ser transportados a uma temperatura superior a 4 °C, desde que:
+
+a) Esse transporte seja efectuado de acordo com os requisitos especificados pela autoridade competente no que respeita ao transporte de um determinado estabelecimento para outro; e
+
+b) A carne deixe imediatamente o matadouro, ou uma sala de desmancha, e o transporte não dure mais de duas horas.
+
+5. A carne de aves de capoeira e de lagomorfos destinada a congelação deve ser congelada sem demora injustificada.
+
+6. A carne exposta deve ser armazenada e transportada separadamente da carne embalada, a menos que seja armazenada ou transportada em alturas diferentes ou de forma a que o material de embalagem e o modo de armazenagem ou de transporte não possam ser fonte de contaminação para a carne.

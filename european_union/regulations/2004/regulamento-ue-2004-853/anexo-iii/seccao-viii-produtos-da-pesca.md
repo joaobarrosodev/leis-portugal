@@ -1,6 +1,6 @@
 ### SECÇÃO VIII: PRODUTOS DA PESCA
 
-1. A presente secção não é aplicável a moluscos bivalves, equinodermes, tunicados e gastrópodes marinhos destinados a serem colocados vivos no mercado. À excepção dos capítulos I e II, é aplicável a esses animais quando estes não são colocados vivos no mercado, devendo nesse caso ter sido obtidos de acordo com a secção VII.
+1. A presente secção não é aplicável a moluscos bivalves, equinodermes, tunicados e gastrópodes marinhos se forem colocados no mercado vivos. À excepção dos capítulos I e II, é aplicável a esses animais quando estes não são colocados no mercado vivos, devendo nesse caso ter sido obtidos de acordo com a secção VII.
 
 2. O capítulo III, partes A, C e D, o capítulo IV, parte A, e o capítulo V são aplicáveis ao comércio retalhista.
 
