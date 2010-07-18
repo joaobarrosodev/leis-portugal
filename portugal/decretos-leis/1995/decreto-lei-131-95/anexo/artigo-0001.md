@@ -18,20 +18,24 @@ g) A inibição ou suspensão do exercício do poder paternal e as providências
 
 h) A interdição e inabilitação definitivas, a tutela de menores ou interditos, a administração de bens de menores e a curadoria de inabilitados;
 
-i) A curadoria provisória ou definitiva de ausentes e a morte presumida;
+i) O apadrinhamento civil e a sua revogação;
 
-j) A declaração de insolvência, o indeferimento do respectivo pedido, nos casos de designação prévia de administrador judicial provisório, e o encerramento do processo de insolvência;
+j) A curadoria provisória ou definitiva de ausentes e a morte presumida;
 
-l) A nomeação e cessação de funções do administrador judicial e do administrador judicial provisório da insolvência, a atribuição ao devedor da administração da massa insolvente, assim como a proibição da prática de certos actos sem o consentimento do administrador da insolvência e a cessação dessa administração;
+l) A declaração de insolvência, o indeferimento do respectivo pedido, nos casos de designação prévia de administrador judicial provisório, e o encerramento do processo de insolvência;
 
-m) A inabilitação e a inibição do insolvente para o exercício do comércio e de determinados cargos;
+m) A nomeação e cessação de funções do administrador judicial e do administrador judicial provisório da insolvência, a atribuição ao devedor da administração da massa insolvente, assim como a proibição da prática de certos actos sem o consentimento do administrador da insolvência e a cessação dessa administração;
 
-n) A exoneração do passivo restante, assim como o início e cessação antecipada do respectivo procedimento e a revogação da exoneração;
+n) A inabilitação e a inibição do insolvente para o exercício do comércio e de determinados cargos;
 
-o) O óbito;
+o) A exoneração do passivo restante, assim como o início e cessação antecipada do respectivo procedimento e a revogação da exoneração;
 
-p) Os que determinem a modificação ou extinção de qualquer dos factos indicados e os que decorram de imposição legal.
+p) O óbito;
+
+q) Os que determinem a modificação ou extinção de qualquer dos factos indicados e os que decorram de imposição legal.
 
 2 - Os factos respeitantes a estrangeiros só estão sujeitos a registo obrigatório quando ocorram em território português.
+
+> Alterado pelo/a Artigo 29.º do/a [Lei n.º 103/2009 - Diário da República n.º 177/2009, Série I de 2009-09-11](https://diariodarepublica.pt/dr/detalhe/lei/103-2009-489737), em vigor a partir de 2010-10-28
 
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 53/2004 - Diário da República n.º 66/2004, Série I-A de 2004-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2004-538423), em vigor a partir de 2004-09-14
