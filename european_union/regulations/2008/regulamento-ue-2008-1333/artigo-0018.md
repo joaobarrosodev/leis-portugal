@@ -4,7 +4,7 @@
 
 a) Num género alimentício composto, que não os referidos no anexo II, em que o aditivo alimentar seja autorizado num dos ingredientes do género alimentício composto;
 
-b) Num género alimentício a que tenha sido adicionado um aditivo alimentar, uma enzima alimentar ou um aroma alimentar, caso o aditivo alimentar: i) Seja autorizado no aditivo, enzima ou aroma alimentar ao abrigo do presente regulamento; e ii) Tenha sido transferido para o género alimentício através do aditivo alimentar, enzima alimentar ou aroma alimentar; e iii) Não tenha qualquer função tecnológica no produto final;
+b) Num género alimentício a que tenha sido adicionado um aditivo alimentar, uma enzima alimentar ou um aroma alimentar, caso o aditivo alimentar:
 
 i) Seja autorizado no aditivo, enzima ou aroma alimentar ao abrigo do presente regulamento; e
 

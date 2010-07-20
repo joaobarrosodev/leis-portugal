@@ -4,7 +4,7 @@
 
 a) O teor de utilização é fixado no nível mais baixo necessário à obtenção do efeito desejado;
 
-b) Os teores têm em conta: i) Qualquer dose diária admissível, ou avaliação equivalente, estabelecida para o aditivo alimentar, bem como o seu consumo diário provável a partir de todas as fontes; ii) No caso de o aditivo alimentar se destinar a ser utilizado em géneros alimentícios consumidos por grupos especiais de consumidores, o consumo diário possível desse aditivo para esses grupos de consumidores.
+b) Os teores têm em conta:
 
 i) Qualquer dose diária admissível, ou avaliação equivalente, estabelecida para o aditivo alimentar, bem como o seu consumo diário provável a partir de todas as fontes;
 
