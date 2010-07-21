@@ -16,13 +16,13 @@ e) Armazenar produtos tributáveis em entreposto fiscal diferente do especialmen
 
 f) Misturar produtos tributáveis distintos sem prévia autorização da estância aduaneira competente;
 
-g) Apresentar perdas de produtos tributáveis em percentagens superiores às franquiadas por lei;
+g) (Revogada).
 
-h) Expedir produtos tributáveis, em regime suspensivo, de um entreposto fiscal de armazenagem com destino a outro entreposto fiscal de armazenagem, situado no território do continente, sem autorização prévia do director da alfândega respectiva, quando esta seja exigível;
+h) Não cumprir as regras de funcionamento dos entrepostos fiscais previstas no Código dos Impostos Especiais de Consumo, na entrada e na saída de produtos tributáveis;
 
-i) Expedir produtos tributáveis já introduzidos no consumo, titulando essa expedição com facturas ou documentos equivalentes que não contenham os elementos referidos no artigo 105.º do Código dos Impostos Especiais sobre o Consumo;
+i) (Revogada).
 
-j) Omitir a comunicação do não apuramento do regime de circulação em suspensão do imposto, findo o prazo de dois meses a contar da data de expedição dos produtos;
+j) (Revogada).
 
 l) Não actualizar os certificados de calibração e não mantiver em bom estado de operacionalidade os instrumentos de medida, tubagens, indicadores automáticos de nível e válvulas, tal como exigido por lei;
 
@@ -53,6 +53,8 @@ e) Obtiver benefício ou vantagem fiscal em veículos tributáveis por meio de f
 5 - O montante da coima é reduzido a metade no caso de os produtos objecto da infracção serem tributados à taxa zero.
 
 6 - O montante máximo da coima é agravado para o dobro nos casos previstos na alínea p) do n.º 2.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 73/2010 - Diário da República n.º 118/2010, Série I de 2010-06-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2010-335474), em vigor a partir de 2010-07-21
 
 > Alterado pelo/a Artigo 113.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, Suplemento n.º 1, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01
 
