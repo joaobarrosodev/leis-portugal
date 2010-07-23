@@ -1,4 +1,4 @@
-### Lista de espécies, referidas no n.º 2, alínea b), do artigo 1.º, que devem obedecer aos princípios directores da UPOV
+### Lista de espécies, referidas no artigo 1.º, n.º 2, alínea b), que devem obedecer aos princípios directores da UPOV
 
 | Nome científico | Denominação comum | Princípios directores UPOV |
 | --- | --- | --- |
@@ -29,13 +29,14 @@
 | *Medicago* x *varia* T. Martyn | Luzerna-híbrida | TG/6/5 de 6.4.2005 |
 | *Trifolium pratense* L. | Trevo-violeta | TG/5/7 de 4.4.2001 |
 | *Trifolium repens* L. | Trevo-branco | TG/38/7 de 9.4.2003 |
+| *Vicia faba* L. | Favarola | TG/8/6 de 17.4.2002 |
 | *Vicia sativa* L. | Ervilhaca vulgar | TG/32/6 de 21.10.1988 |
-| *Brassica napus* L. var. *napobrassica* (L.) Rchb. | Rutabaga | TG/89/6 de 4.4.2001 |
-| *Raphanus sativus* L. var. *oleiformis* Pers. | Rábano | TG/178/3 de 4.4.2001 |
+| *Brassica napus* L. var. *napobrassica* (L.) Rchb. | Rutabaga | TG/89/6rev. de 4.4.2001 + 1.4.2009 |
+| *Raphanus sativus* L. var. *oleiformis* Pers. | Rabanete oleaginoso | TG/178/3 de 4.4.2001 |
 | *Arachis hypogea* L. | Amendoim | TG/93/3 de 13.11.1985 |
-| *Brassica rapa* L. var. *silvestris* (Lam.) Briggs | Nabo | TG/185/3 de 17.4.2002 |
+| *Brassica rapa* L. var. *silvestris* (Lam.) Briggs | Nabita | TG/185/3 de 17.4.2002 |
 | *Carthamus tinctorius* L. | Cártamo | TG/134/3 de 12.10.1990 |
-| *Gossypium spp.* | Algodão | TG/88/6 de 4.4.2001 |
+| Gossypium spp. | Algodão | TG/88/6 de 4.4.2001 |
 | *Papaver somniferum* L. | Papoila-dormideira | TG/166/3 de 24.3.1999 |
 | *Sinapis alba* L. | Mostarda branca | TG/179/3 de 4.4.2001 |
 | *Glycine max* (L.) Merrill | Soja | TG/80/6 de 1.4.1998 |
