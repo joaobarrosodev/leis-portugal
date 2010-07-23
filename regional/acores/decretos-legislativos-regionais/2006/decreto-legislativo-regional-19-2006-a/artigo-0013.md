@@ -11,3 +11,5 @@ b) No caso de recurso a meio informático, ao Observatório do Emprego e Formaç
 3 - O Observatório do Emprego e Formação Profissional remete anualmente em ficheiro informático os relatórios ao departamento de estatística do ministério responsável pela área laboral, para efeitos estatísticos.
 
 4 - O serviço referido no número anterior remete ainda cópia do ficheiro informático à Inspecção Regional do Trabalho e à Direcção Regional de Saúde.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto Legislativo Regional n.º 24/2010/A - Diário da República n.º 141/2010, Série I de 2010-07-22](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/24-2010-334109), em vigor a partir de 2010-07-23

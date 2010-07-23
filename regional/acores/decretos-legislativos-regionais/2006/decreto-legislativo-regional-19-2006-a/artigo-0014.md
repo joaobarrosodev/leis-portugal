@@ -15,3 +15,5 @@ a) Ao departamento de estatística do ministério responsável pela área labora
 b) Às estruturas representativas dos trabalhadores e associações de empregadores com assento na Comissão Permanente de Concertação Estratégica do Conselho Regional de Concertação Estratégica.
 
 4 - O serviço referido no número anterior remete ainda os quadros de pessoal a que se refere a alínea b) do n.º 1 do presente artigo à Inspecção Regional do Trabalho.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto Legislativo Regional n.º 24/2010/A - Diário da República n.º 141/2010, Série I de 2010-07-22](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/24-2010-334109), em vigor a partir de 2010-07-23
