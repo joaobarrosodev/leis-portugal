@@ -48,6 +48,8 @@
 
 [Artigo 18.º — Entrada em vigor](artigo-0018.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I](anexo-i/anexo.md)
 
 [Anexo II — Pontuações a atribuir cumulativamente a cursos ou acções de formação contínua](anexo-ii/anexo.md)
