@@ -14,6 +14,8 @@
 
 [Artigo 3.º — Departamento de Divulgação e Exposição Permanente](anexo/artigo-0003.md)
 
+[Artigo 3.º-A — Casa do Cinema do Porto](anexo/artigo-0003-a.md)
+
 [Artigo 4.º](anexo/artigo-0004.md)
 
 [Divisão de Gestão](anexo/divisao-de-gestao.md)

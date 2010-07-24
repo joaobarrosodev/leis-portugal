@@ -1,6 +1,6 @@
 ###### Artigo 3.º — Departamento de Divulgação e Exposição Permanente
 
-1 - Ao Departamento de Exposição Permanente, abreviadamente designado por DDEP, compete:
+1 - Ao Departamento de Divulgação e Exposição Permanente, abreviadamente designado por DDEP, compete:
 
 a) Promover a exposição e exibição de obras cinematográficas, dentro de critérios de museografia da obra fílmica e de programação, que favoreçam e estimulem a visão comparativa dos diversos períodos, épocas, géneros e escolas da história do cinema;
 
