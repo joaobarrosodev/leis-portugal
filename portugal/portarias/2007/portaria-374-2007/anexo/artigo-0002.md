@@ -4,7 +4,7 @@
 
 a) Receber em regime de depósito, incluindo o depósito legal obrigatório, imagens em movimento em qualquer suporte e de qualquer época, formato, género, regime de produção ou proveniência;
 
-b) Propor a aquisição de imagens em movimento em qualquer suporte e de qualquer época, formato, género, regime de produção ou proveniência, devendo as propostas de aquisição de obras de produção estrangeira ser efectuadas em articulação com o Departamento de Exposição Permanente;
+b) Propor a aquisição de imagens em movimento em qualquer suporte e de qualquer época, formato, género, regime de produção ou proveniência, devendo as propostas de aquisição de obras de produção estrangeira ser efectuadas em articulação com o Departamento de Divulgação e Exposição Permanente;
 
 c) Conservar as imagens em movimento nele arquivadas de acordo com as regras e processos técnicos mais adequados, nomeadamente os que são preconizados pela Federação Internacional dos Arquivos de Filmes (FIAF);
 
@@ -39,3 +39,5 @@ r) Participar na produção de imagens em movimento de carácter cultural e did�
 s) Publicar documentos bibliográficos relacionados com a técnica e a conservação das imagens em movimento.
 
 2 - O ANIM funciona em Loures.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 50/2007](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/50-2007-638531), publicado em 2007-05-29.
