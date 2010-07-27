@@ -70,3 +70,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-09-28 | Decreto-Lei n.º 249/2009 |
 | 2009-10-18 | Decreto-Lei n.º 292/2009 |
 | 2010-04-29 | Lei n.º 3-B/2010 |
+| 2010-07-27 | Lei n.º 15/2010 |

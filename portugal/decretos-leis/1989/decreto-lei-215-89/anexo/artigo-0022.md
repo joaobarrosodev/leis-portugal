@@ -72,6 +72,10 @@ d) Os rendimentos que dão direito ao crédito de imposto devem ser considerados
 
 e) As sociedades gestoras dos fundos de investimento são obrigadas a manter um registo apropriado que evidencie os montantes dos rendimentos obtidos no estrangeiro, discriminados por país, e os montantes do imposto sobre o rendimento efectivamente pago.
 
+16 - O saldo positivo entre as mais-valias e menos-valias resultante da alienação de acções detidas por fundos de investimento durante mais de 12 meses, obrigações e outros títulos de dívida, está excluído de tributação, excepto quando obtido por fundos de investimento mistos ou fechados de subscrição particular aos quais se aplicam as regras previstas no Código do IRS.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 15/2010 - Diário da República n.º 143/2010, Série I de 2010-07-26](https://diariodarepublica.pt/dr/detalhe/lei/15-2010-334098), em vigor a partir de 2010-07-27
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 108/2008 - Diário da República n.º 122/2008, Série I de 2008-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221), em vigor a partir de 2008-07-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 192/2005 - Diário da República n.º 213/2005, Série I-A de 2005-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-2005-583434), em vigor a partir de 2006-01-01

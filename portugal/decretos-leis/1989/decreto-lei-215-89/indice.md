@@ -244,4 +244,6 @@
 
 [Artigo 71.º — Incentivos à reabilitação urbana](anexo/artigo-0071.md)
 
+[Artigo 72.º — Pequenos investidores](anexo/artigo-0072.md)
+
 [Anexo — Tabelas a que se refere a alínea e) do artigo 2.º do decreto-lei que aprova o Estatuto dos Benefícios Fiscais](anexo-2/anexo.md)
