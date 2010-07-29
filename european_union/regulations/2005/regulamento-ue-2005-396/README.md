@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-03-28 | REGULAMENTO (CE) N. o 256/2009 |
 | 2009-11-07 | REGULAMENTO (CE) N. o 822/2009 e mais 1 ato |
 | 2010-06-07 | leis-portugal (ato por identificar) |
+| 2010-07-29 | REGULAMENTO (CE) N. o 1097/2009 e mais 2 atos |
