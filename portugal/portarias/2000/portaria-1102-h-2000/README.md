@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2001-04-19 | Portaria n.º 386/2001 |
 | 2007-07-08 | Portaria n.º 759/2007 |
 | 2009-09-08 | Portaria n.º 983/2009 |
+| 2010-07-30 | Portaria n.º 594/2010 |
