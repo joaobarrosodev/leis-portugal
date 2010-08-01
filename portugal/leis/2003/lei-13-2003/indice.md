@@ -44,6 +44,8 @@
 
 [Artigo 18.º — Elaboração e conteúdo do programa de inserção](artigo-0018.md)
 
+[Artigo 18.º-A — Medidas de activação](artigo-0018-a.md)
+
 [Artigo 19.º — Apoios complementares](artigo-0019.md)
 
 [Artigo 20.º — Apoios à contratação](artigo-0020.md)

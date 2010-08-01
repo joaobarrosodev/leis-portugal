@@ -32,4 +32,6 @@ e) Os afins;
 
 f) Os adoptantes.
 
+> Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 70/2010 - Diário da República n.º 115/2010, Série I de 2010-06-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2010-335683), em vigor a partir de 2010-08-01
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 45/2005 - Diário da República n.º 165/2005, Série I-A de 2005-08-29](https://diariodarepublica.pt/dr/detalhe/lei/45-2005-245296), em vigor a partir de 2005-10-28
