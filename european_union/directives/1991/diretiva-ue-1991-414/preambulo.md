@@ -1,4 +1,4 @@
-> 1991L0414 — PT — 01.06.2010 — 023.001
+> 1991L0414 — PT — 01.08.2010 — 024.002
 
 > Este documento constitui um instrumento de documentação e não vincula as instituições
 
