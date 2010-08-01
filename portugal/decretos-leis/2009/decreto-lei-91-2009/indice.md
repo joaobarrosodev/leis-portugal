@@ -231,3 +231,5 @@
 [Artigo 87.º — Produção de efeitos](artigo-0087.md)
 
 [Artigo 88.º — Entrada em vigor](artigo-0088.md)
+
+[Assinatura](assinatura.md)
