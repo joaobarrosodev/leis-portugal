@@ -1,0 +1,9 @@
+###### Artigo 13.º — Avaliação dos planos de desempenho e revisão dos objectivos
+
+1. A Comissão avalia os planos de desempenho, os seus objectivos e, em particular, a sua compatibilidade e contributo adequado para os objectivos de desempenho a nível da União Europeia, com base nos critérios constantes do anexo III, tendo em conta a evolução da situação que possa ter ocorrido entre a data de adopção dos objectivos a nível da União Europeia e a data de avaliação do plano de desempenho.
+
+2. Se os objectivos de desempenho contidos num plano de desempenho forem considerados compatíveis e contribuírem de forma adequada para os objectivos a nível da União Europeia, a Comissão notifica o(s) Estado(s)-Membro(s) desse facto no prazo máximo de quatro meses a contar da data de recepção do plano.
+
+3. Se os objectivos de desempenho contidos num plano de desempenho forem considerados incompatíveis e não contribuírem de forma adequada para os objectivos a nível da União Europeia, a Comissão pode, no prazo máximo de quatro meses a contar da data de recepção do plano e em conformidade com o procedimento referido no artigo 5.º, n.º 2, do Regulamento (CE) n.º 549/2004, decidir emitir uma recomendação ao(s) Estado(s)-Membro(s) em questão no sentido da adopção de objectivos de desempenho revistos. Tal decisão é tomada após consulta do(s) Estado(s)-Membro(s) em questão e deve identificar com precisão o(s) objectivo(s) que carece(m) de revisão, assim como as razões para a avaliação da Comissão.
+
+4. Nesse caso, no prazo máximo de dois meses a contar da data de emissão da recomendação, o(s) Estado(s)-Membro(s) em questão adopta(m) objectivos de desempenho revistos, tendo em conta os pontos de vista da Comissão, em conjunto com as medidas adequadas para a consecução dos referidos objectivos, e notifica(m) a Comissão desse facto.

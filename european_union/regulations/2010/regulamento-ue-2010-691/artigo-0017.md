@@ -1,0 +1,7 @@
+###### Artigo 17.º — Controlo permanente e relatórios
+
+1. As autoridades supervisoras nacionais, a nível nacional ou dos blocos funcionais de espaço aéreo, e a Comissão controlam a aplicação dos planos de desempenho. Se, durante o período de referência, os objectivos não forem atingidos, as autoridades supervisoras nacionais aplicam as medidas adequadas que estão definidas no plano de desempenho, a fim de corrigirem a situação. Para este efeito, são utilizados os valores anuais do plano de desempenho.
+
+2. Caso a Comissão constate uma quebra significativa e persistente no desempenho de um Estado-Membro ou bloco funcional de espaço aéreo, que afecte outros Estados participantes no céu único europeu e/ou a totalidade do espaço aéreo europeu, pode solicitar aos Estados-Membros em questão, à autoridade supervisora nacional ou do bloco funcional de espaço aéreo ou ao organismo em causa que defina, aplique e comunique à Comissão medidas adequadas para atingir os objectivos estabelecidos no plano de desempenho respectivo.
+
+3. Pelo menos uma vez por ano e sempre que exista o risco de os objectivos de desempenho não serem atingidos, os Estados-Membros apresentam relatórios à Comissão sobre o controlo dos planos e objectivos de desempenho pelas suas autoridades supervisoras nacionais ou dos blocos funcionais de espaço aéreo. A Comissão apresenta, pelo menos uma vez por ano, um relatório ao Comité do Céu Único sobre a consecução dos objectivos de desempenho.
