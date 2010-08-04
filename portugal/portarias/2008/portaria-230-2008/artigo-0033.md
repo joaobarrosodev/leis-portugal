@@ -8,6 +8,8 @@
 
 4 - O diploma previsto no número anterior é ainda atribuído no caso da frequência com aproveitamento de Cursos EFA nos termos do previsto nos n.os 3 e 4 do artigo 1.º e que permita a conclusão, respectivamente, do ensino básico ou secundário ou de um nível de qualificação.
 
-5 - Os modelos de certificado e diploma referidos nos números anteriores constam do anexo n.º 6 do presente diploma, dele fazendo parte integrante, sendo disponibilizados no SIGO.
+5 - (Revogado.)
 
-6 - O diploma referido no número anterior deverá ser impresso em modelo exclusivo da Imprensa Nacional-Casa da Moeda.
+6 - (Revogado.)
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 612/2010 - Diário da República n.º 149/2010, Série I de 2010-08-03](https://diariodarepublica.pt/dr/detalhe/portaria/612-2010-333827), em vigor a partir de 2010-08-04

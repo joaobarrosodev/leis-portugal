@@ -25,11 +25,3 @@ Assim:
 Nos termos do disposto no n.º 3 do artigo 9.º do Decreto-Lei n.º 396/2007, de 31 de Dezembro, nos artigos 2.º e 17.º do Decreto-Lei n.º 213/2006, de 27 de Outubro, no artigo 2.º e no n.º 2 do artigo 5.º do Decreto-Lei n.º 211/2006, de 27 de Outubro, nos artigos 2.º, 7.º, 9.º e 22.º da Lei n.º 46/86, de 14 de Outubro, alterada pela Lei n.º 1154/97, de 19 de Setembro, e pela Lei n.º 49/2005, de 30 de Agosto:
 
 Manda o Governo, pelos Secretários de Estado do Emprego e da Formação Profissional e da Educação, o seguinte:
-
-> Nota: [Declaração de Retificação n.º 9/2022 - Diário da República n.º 51/2022, Série I de 2022-03-14](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/9-2022-180365472) Os cursos EFA que se encontrem a decorrer bem como aqueles que tenham autorização de funcionamento à data de 7 de fevereiro de 2022 e cujo início de funcionamento ocorra até 7 de julho de 2022, regem-se, até à sua conclusão, pelo disposto no presente diploma.
-
-> Nota: [Declaração de Retificação n.º 11/2022 - Diário da República n.º 51/2022, Série I de 2022-03-14](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/11-2022-180365474) As formações modulares certificadas que se encontrem em funcionamento a 2 de fevereiro de 2022 e aquelas cujo início de funcionamento ocorra até 3 de maio de 2022, regem-se, até à sua conclusão, pelo disposto no presente diploma.
-
-> Nota: [Artigo 22.º, Portaria n.º 86/2022 - Diário da República n.º 25/2022, Série I de 2022-02-04](https://diariodarepublica.pt/dr/detalhe/portaria/86-2022-178660787) O presente diploma é revogado pelo artigo 23.º da Portaria n.º 86/2022, na parte respeitante aos cursos EFA. No entanto, os cursos EFA que se encontrem em funcionamento a 7 de fevereiro de 2022, regem-se pelo disposto no presente diploma, até à sua conclusão.
-
-> Nota: [Artigo 19.º, Portaria n.º 66/2022 - Diário da República n.º 22/2022, Série I de 2022-02-01](https://diariodarepublica.pt/dr/detalhe/portaria/66-2022-178478636) O presente diploma é revogado pelo artigo 20.º da Portaria n.º 66/2022, na parte respeitante às formações modulares. No entanto, as formações modulares certificadas que se encontrem em funcionamento à data de 2 de fevereiro de 2022, regem-se pelo disposto no presente diploma, até à sua conclusão.

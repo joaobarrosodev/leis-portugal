@@ -1,0 +1,1 @@
+O Secretário de Estado do Emprego e da Formação Profissional, Fernando Medina Maciel Almeida Correia, em 7 de Fevereiro de 2008. - O Secretário de Estado da Educação, Valter Victorino Lemos, em 25 de Fevereiro de 2008.

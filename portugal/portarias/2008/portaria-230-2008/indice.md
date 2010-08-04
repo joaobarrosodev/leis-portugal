@@ -132,6 +132,8 @@
 
 [Artigo 53.º — Norma revogatória](artigo-0053.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo N.º 1 — Cursos de educação e formação de adultos de nível básico e nível 1 e 2 de formação](anexo-n-o-1/anexo.md)
 
 [Anexo N.º 2 — Cursos de educação e formação de adultos de nível básico e nível 1 e 2 de formação](anexo-n-o-2/anexo.md)

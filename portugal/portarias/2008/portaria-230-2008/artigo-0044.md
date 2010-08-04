@@ -4,6 +4,8 @@
 
 2 - A conclusão, com aproveitamento, de uma qualificação prevista no Catálogo Nacional de Qualificações no âmbito da formação modular, dá ainda lugar à emissão de um certificado de qualificações onde constam todas as unidades de competência ou de formação de curta duração concluídas com aproveitamento que permitiram obter essa qualificação, adiante designado de certificado final de qualificações, bem como o respectivo diploma.
 
-3 - Os modelos de certificado e diploma referidos nos números anteriores são os mesmos definidos para os Cursos EFA, com as devidas adaptações, sendo disponibilizados pela Agência Nacional para a Qualificação, I. P.
+3 - (Revogado.)
 
-4 - O diploma referido no número anterior deverá ser impresso em modelo exclusivo da Imprensa Nacional-Casa da Moeda.
+4 - (Revogado.)
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 612/2010 - Diário da República n.º 149/2010, Série I de 2010-08-03](https://diariodarepublica.pt/dr/detalhe/portaria/612-2010-333827), em vigor a partir de 2010-08-04
