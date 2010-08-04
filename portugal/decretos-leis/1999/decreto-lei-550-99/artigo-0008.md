@@ -13,3 +13,7 @@ b) Inspector com experiência técnica e profissional em actividades do sector a
 4 - O director técnico e o responsável da qualidade devem estar vinculados, em exclusivo, a uma só entidade ou agrupamento complementar de empresas.
 
 5 - O director técnico pode acumular as suas funções com as de responsável da qualidade, salvo no caso de entidades autorizadas que exerçam a actividade em centros de inspecção da categoria B previstos no artigo 21.º
+
+> Reposto em Vigor pelo/a [Resolução da Assembleia da República n.º 83/2010 - Diário da República n.º 147/2010, Série I de 2010-07-30](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/83-2010-334083), em vigor a partir de 2010-08-04
+
+> Revogado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 48/2010 - Diário da República n.º 91/2010, Série I de 2010-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2010-615051), em vigor a partir de 2010-08-09

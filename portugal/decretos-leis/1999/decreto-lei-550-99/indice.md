@@ -4,13 +4,25 @@
 
 ### Capítulo I — Disposições gerais
 
+> Reposto em Vigor pelo/a [Resolução da Assembleia da República n.º 83/2010 - Diário da República n.º 147/2010, Série I de 2010-07-30](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/83-2010-334083), em vigor a partir de 2010-08-04
+
+> Revogado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 48/2010 - Diário da República n.º 91/2010, Série I de 2010-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2010-615051), em vigor a partir de 2010-08-09
+
 [Artigo 1.º — Âmbito](artigo-0001.md)
 
 [Artigo 2.º — Tipos de inspecção](artigo-0002.md)
 
 ### Capítulo II — Actividade de inspecção de veículos
 
+> Reposto em Vigor pelo/a [Resolução da Assembleia da República n.º 83/2010 - Diário da República n.º 147/2010, Série I de 2010-07-30](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/83-2010-334083), em vigor a partir de 2010-08-04
+
+> Revogado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 48/2010 - Diário da República n.º 91/2010, Série I de 2010-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2010-615051), em vigor a partir de 2010-08-09
+
 #### Secção I — Autorização para o exercício da actividade
+
+> Reposto em Vigor pelo/a [Resolução da Assembleia da República n.º 83/2010 - Diário da República n.º 147/2010, Série I de 2010-07-30](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/83-2010-334083), em vigor a partir de 2010-08-04
+
+> Revogado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 48/2010 - Diário da República n.º 91/2010, Série I de 2010-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2010-615051), em vigor a partir de 2010-08-09
 
 [Artigo 3.º — Autorização](artigo-0003.md)
 
@@ -50,6 +62,10 @@
 
 #### Secção II — Centros de inspecção
 
+> Reposto em Vigor pelo/a [Resolução da Assembleia da República n.º 83/2010 - Diário da República n.º 147/2010, Série I de 2010-07-30](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/83-2010-334083), em vigor a partir de 2010-08-04
+
+> Revogado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 48/2010 - Diário da República n.º 91/2010, Série I de 2010-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2010-615051), em vigor a partir de 2010-08-09
+
 [Artigo 21.º — Definição e tipos de centros](artigo-0021.md)
 
 [Artigo 22.º — Vínculo](artigo-0022.md)
@@ -78,11 +94,19 @@
 
 #### Secção III — Pessoal de inspecção
 
+> Reposto em Vigor pelo/a [Resolução da Assembleia da República n.º 83/2010 - Diário da República n.º 147/2010, Série I de 2010-07-30](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/83-2010-334083), em vigor a partir de 2010-08-04
+
+> Revogado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 48/2010 - Diário da República n.º 91/2010, Série I de 2010-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2010-615051), em vigor a partir de 2010-08-09
+
 [Artigo 34.º — Inspectores](artigo-0034.md)
 
 [Artigo 35.º — Responsável técnico e inspectores](artigo-0035.md)
 
 ### Capítulo III — Sanções
+
+> Reposto em Vigor pelo/a [Resolução da Assembleia da República n.º 83/2010 - Diário da República n.º 147/2010, Série I de 2010-07-30](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/83-2010-334083), em vigor a partir de 2010-08-04
+
+> Revogado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 48/2010 - Diário da República n.º 91/2010, Série I de 2010-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2010-615051), em vigor a partir de 2010-08-09
 
 [Artigo 36.º — Contra-ordenações e coimas](artigo-0036.md)
 
@@ -98,6 +122,10 @@
 
 ### Capítulo IV — Disposições finais e transitórias
 
+> Reposto em Vigor pelo/a [Resolução da Assembleia da República n.º 83/2010 - Diário da República n.º 147/2010, Série I de 2010-07-30](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/83-2010-334083), em vigor a partir de 2010-08-04
+
+> Revogado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 48/2010 - Diário da República n.º 91/2010, Série I de 2010-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2010-615051), em vigor a partir de 2010-08-09
+
 [Artigo 42.º — Revogação e legislação regulamentar transitória](artigo-0042.md)
 
 [Artigo 43.º — Normas transitórias](artigo-0043.md)
@@ -105,3 +133,5 @@
 [Artigo 44.º — Remissão](artigo-0044.md)
 
 [Artigo 45.º — Entrada em vigor](artigo-0045.md)
+
+[Assinatura](assinatura.md)

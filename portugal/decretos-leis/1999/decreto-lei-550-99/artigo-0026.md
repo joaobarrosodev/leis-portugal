@@ -11,3 +11,7 @@
 5 - O prazo previsto no número anterior pode ser prorrogado por mais três meses quando tal se justifique para completar acções em curso com vista à acreditação do sistema de qualidade.
 
 6 - Após a acreditação do sistema de qualidade pelo Instituto Português da Qualidade e cumpridos todos os requisitos regulamentares, a Direcção-Geral de Viação concede a aprovação final do respectivo centro.
+
+> Reposto em Vigor pelo/a [Resolução da Assembleia da República n.º 83/2010 - Diário da República n.º 147/2010, Série I de 2010-07-30](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/83-2010-334083), em vigor a partir de 2010-08-04
+
+> Revogado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 48/2010 - Diário da República n.º 91/2010, Série I de 2010-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2010-615051), em vigor a partir de 2010-08-09

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1999-12-15 | Decreto-Lei n.º 550/99 |
+| 2010-08-04 | Resolução da Assembleia da República n.º 83/2010 |

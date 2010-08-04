@@ -11,3 +11,7 @@ a) As autorizações concedidas a autoridades e entidades que à data da entrada
 b) As aprovações dos centros que não satisfaçam o previsto no número anterior, salvo se tiver havido suspensão de actividade de um centro sendo, neste caso, aquele prazo contado a partir da data do reínicio da actividade.
 
 4 - As autorizações e aprovações para mudança de instalações concedidas antes da entrada em vigor deste diploma mantêm-se válidas por um período de seis meses.
+
+> Reposto em Vigor pelo/a [Resolução da Assembleia da República n.º 83/2010 - Diário da República n.º 147/2010, Série I de 2010-07-30](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/83-2010-334083), em vigor a partir de 2010-08-04
+
+> Revogado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 48/2010 - Diário da República n.º 91/2010, Série I de 2010-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2010-615051), em vigor a partir de 2010-08-09
