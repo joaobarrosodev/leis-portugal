@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-03-19 | DECISÃO DA COMISSÃO de 18 de Março de 2009 |
 | 2009-08-21 | DECISÃO DA COMISSÃO de 20 de Agosto de 2009 |
 | 2010-05-12 | DECISÃO DA COMISSÃO de 11 de Maio de 2010 |
+| 2010-08-07 | Decisão da Comissão de 6 de Agosto de 2010 |
