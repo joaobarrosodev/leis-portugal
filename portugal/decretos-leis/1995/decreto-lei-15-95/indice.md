@@ -4,11 +4,37 @@
 
 ### Capítulo I — Dos agentes da propriedade industrial
 
+#### Secção I — Disposições gerais
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 17/2010 - Diário da República n.º 150/2010, Série I de 2010-08-04](https://diariodarepublica.pt/dr/detalhe/lei/17-2010-333519), em vigor a partir de 2010-08-09.
+
 [Artigo 1.º — Agentes oficiais da propriedade industrial](artigo-0001.md)
+
+[Artigo 1.º-A — Forma e tramitação dos pedidos](artigo-0001-a.md)
+
+[Artigo 1.º-B — Princípio da cooperação](artigo-0001-b.md)
+
+#### Secção II — Aquisição da qualidade de agente oficial da propriedade industrial
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 17/2010 - Diário da República n.º 150/2010, Série I de 2010-08-04](https://diariodarepublica.pt/dr/detalhe/lei/17-2010-333519), em vigor a partir de 2010-08-09.
 
 [Artigo 2.º — Condições de acesso](artigo-0002.md)
 
 [Artigo 3.º — Exame de prestação de provas](artigo-0003.md)
+
+#### Secção III — Reconhecimento das qualificações profissionais
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 17/2010 - Diário da República n.º 150/2010, Série I de 2010-08-04](https://diariodarepublica.pt/dr/detalhe/lei/17-2010-333519), em vigor a partir de 2010-08-09.
+
+[Artigo 3.º-A — Liberdade de estabelecimento em Portugal](artigo-0003-a.md)
+
+[Artigo 3.º-B — Liberdade de prestação de serviços](artigo-0003-b.md)
+
+#### Secção IV — Exercício da actividade dos agentes oficiais da propriedade industrial
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 17/2010 - Diário da República n.º 150/2010, Série I de 2010-08-04](https://diariodarepublica.pt/dr/detalhe/lei/17-2010-333519), em vigor a partir de 2010-08-09.
+
+[Artigo 3.º-C — Uso de título profissional e exercício de actividade](artigo-0003-c.md)
 
 [Artigo 4.º — Júri do exame](artigo-0004.md)
 
