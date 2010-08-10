@@ -7,5 +7,5 @@
 | [▼M5](http://publications.europa.eu/resource/celex/32009D0869) ————— |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32006D0552) |  |  |
 | GB | Reino Unido | Merial, S.A.S., Pirbright Laboratory, Pirbright |
-| [▼M5](http://publications.europa.eu/resource/celex/32009D0869) |  |  |
-| NL | Países Baixos | Lelystad Biologicals BV, Lelystad |
+| [▼M6](http://publications.europa.eu/resource/celex/32010D0435) |  |  |
+| NL | Países Baixos | Merial S.A.S., Lelystad Laboratory, Lelystad |

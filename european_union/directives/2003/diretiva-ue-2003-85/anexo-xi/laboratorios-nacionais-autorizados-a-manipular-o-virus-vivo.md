@@ -5,7 +5,8 @@
 | Código ISO | Nome |  |  |
 | AT | Áustria | Österreichische Agentur für Gesundheit und Ernährungssicherheit Veterinärmedizinische Untersuchungen Mödling | Áustria |
 | BE | Bélgica | Veterinary and Agrochemical Research Centre CODA-CERVA-VAR Uccle | Bélgica Luxemburgo |
-| BG | Bulgária | Национален диагностичен научноизследователски ветеринарно-медицински институт Проф. д-р Георги Павлов, Национална референтна лаборатория Шап и везикулозна болест по свинете (National Diagnostic Veterinary Research Institute Prof. Dr. Georgi Pavlov, National Reference Laboratory for Foot-and-Mouth Disease and Swine Vesicular Diseases) | Bulgária |
+| [▼M6](http://publications.europa.eu/resource/celex/32010D0435) ————— |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32008D0339) |  |  |  |
 | CZ | República Checa | Statní veterinární ústav Praha, Praha | República Checa |
 | DE | Alemanha | Friedrich-Loeffler-Institut Bundesforschungsinstitut für Tiergesundheit, Greifswald - Insel Riems | Alemanha Eslováquia |
 | DK | Dinamarca | Danmarks Tekniske Universitet, Veterinærinstituttet Afdeling for Virologi, Lindholm Danish Technical University, Veterinary Institute, Department of Virology, Lindholm | Dinamarca Finlândia Suécia |
