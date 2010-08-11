@@ -16,7 +16,7 @@ d) O fornecimento de gás através de uma rede de gás natural situada no territ
 
 e) A entrega de bens efectuada pelo sujeito passivo no território do Estado-Membro nas condições previstas nos artigos 138.º, 146.º, 147.º, 148.º, 151.º e 152.º;
 
-f) A prestação de serviços efectuada para o sujeito passivo, que tenha por objecto trabalhos relativos aos bens em questão, executados materialmente no território do Estado-Membro de chegada da expedição ou do transporte dos bens, desde que, após os trabalhos, os bens sejam reexpedidos com destino a esse sujeito passivo para o Estado-Membro a partir do qual haviam sido inicialmente expedidos ou transportados;
+f) A prestação de serviços efectuada para o sujeito passivo que tenha por objecto peritagens ou trabalhos relativos aos bens em questão, executados materialmente no território do Estado-Membro de chegada da expedição ou do transporte dos bens, desde que, após a peritagem ou os trabalhos, os bens sejam reexpedidos com destino a esse sujeito passivo para o Estado-Membro a partir do qual haviam sido inicialmente expedidos ou transportados;
 
 g) A utilização temporária de bens, no território do Estado-Membro de chegada da expedição ou do transporte, para fins de prestação de serviços efectuada pelo sujeito passivo estabelecido no Estado-Membro de partida da expedição ou do transporte dos bens;
 

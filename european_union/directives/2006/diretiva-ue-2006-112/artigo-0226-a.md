@@ -1,0 +1,3 @@
+###### Artigo 226.º-A
+
+Quando a factura for emitida por um sujeito passivo não estabelecido no Estado-Membro em que o imposto é devido ou a entrega de bens ou prestação de serviços tiver sido efectuada sem a intervenção de um estabelecimento de que o fornecedor ou prestador disponha no território desse Estado-Membro, na acepção do artigo 192.º-A, e que efectue uma entrega de bens ou prestação de serviços a um adquirente ou destinatário que seja devedor do IVA, o sujeito passivo pode omitir as menções referidas nos pontos 8., 9. e 10. do artigo 226.º e, em vez disso, indicar, por referência à quantidade ou extensão dos bens entregues ou dos serviços prestados e à sua natureza, o valor tributável desses bens ou serviços.

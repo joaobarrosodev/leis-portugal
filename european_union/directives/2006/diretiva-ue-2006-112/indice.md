@@ -400,6 +400,8 @@
 
 [Artigo 103.º](artigo-0103.md)
 
+[Artigo 104.º](artigo-0104.md)
+
 [Artigo 104.ºA](artigo-0104-a.md)
 
 [Artigo 105.º](artigo-0105.md)
@@ -598,6 +600,8 @@
 
 [Artigo 167.º](artigo-0167.md)
 
+[Artigo 167.º-A](artigo-0167-a.md)
+
 [Artigo 168.º](artigo-0168.md)
 
 [Artigo 168.º-A](artigo-0168-a.md)
@@ -762,7 +766,11 @@
 
 ### Emissão de facturas
 
+[Artigo 219.º-A](artigo-0219-a.md)
+
 [Artigo 220.º](artigo-0220.md)
+
+[Artigo 220.º-A](artigo-0220-a.md)
 
 [Artigo 221.º](artigo-0221.md)
 
@@ -780,25 +788,23 @@
 
 [Artigo 226.º](artigo-0226.md)
 
-[Artigo 227.º](artigo-0227.md)
+[Artigo 226.º-A](artigo-0226-a.md)
 
-[Artigo 228.º](artigo-0228.md)
+[Artigo 226.º-B](artigo-0226-b.md)
+
+[Artigo 227.º](artigo-0227.md)
 
 [Artigo 229.º](artigo-0229.md)
 
 [Artigo 230.º](artigo-0230.md)
 
-[Artigo 231.º](artigo-0231.md)
-
 ## Secção 5
 
-### Transmissão das facturas por via electrónica
+### Facturas em suporte papel e facturas electrónicas
 
 [Artigo 232.º](artigo-0232.md)
 
 [Artigo 233.º](artigo-0233.md)
-
-[Artigo 234.º](artigo-0234.md)
 
 [Artigo 235.º](artigo-0235.md)
 
@@ -842,8 +848,6 @@
 
 [Artigo 245.º](artigo-0245.md)
 
-[Artigo 246.º](artigo-0246.md)
-
 [Artigo 247.º](artigo-0247.md)
 
 [Artigo 248.º](artigo-0248.md)
@@ -851,6 +855,8 @@
 ## Secção 4
 
 ### Direito de acesso às facturas armazenadas por via electrónica noutro Estado-Membro
+
+[Artigo 248.º-A](artigo-0248-a.md)
 
 [Artigo 249.º](artigo-0249.md)
 
@@ -1446,34 +1452,38 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/5a77216f-f154-46a9-9bf9-9526d3f84410.0018.03/DOC_1#src.E0001)) [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) JO L 145 de 13.6.1977, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2006/98/CE (JO L 363 de 20.12.2006, p. 129).**◄**
+> ([^1^](http://publications.europa.eu/resource/cellar/08aa0d26-e01c-4d7b-aeb5-19d2dba29d08.0018.03/DOC_1#src.E0001)) [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) JO L 145 de 13.6.1977, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2006/98/CE (JO L 363 de 20.12.2006, p. 129).**◄**
 
-> ([^2^](http://publications.europa.eu/resource/cellar/5a77216f-f154-46a9-9bf9-9526d3f84410.0018.03/DOC_1#src.E0002)) [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) JO 71 de 14.4.1967, p. 1301. Directiva com a redacção que lhe foi dada pela Directiva 77/388/CEE.**◄**
+> ([^2^](http://publications.europa.eu/resource/cellar/08aa0d26-e01c-4d7b-aeb5-19d2dba29d08.0018.03/DOC_1#src.E0002)) [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) JO 71 de 14.4.1967, p. 1301. Directiva com a redacção que lhe foi dada pela Directiva 77/388/CEE.**◄**
 
-> ([^3^](http://publications.europa.eu/resource/cellar/5a77216f-f154-46a9-9bf9-9526d3f84410.0018.03/DOC_1#src.E0003)) JO L 253 de 7.10.2000, p. 42.
+> ([^3^](http://publications.europa.eu/resource/cellar/08aa0d26-e01c-4d7b-aeb5-19d2dba29d08.0018.03/DOC_1#src.E0003)) JO L 253 de 7.10.2000, p. 42.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/5a77216f-f154-46a9-9bf9-9526d3f84410.0018.03/DOC_1#src.E0004)) [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) JO L 76 de 23.3.1992, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2004/106/CE (JO L 359 de 4.12.2004, p. 30).**◄**
+> ([^4^](http://publications.europa.eu/resource/cellar/08aa0d26-e01c-4d7b-aeb5-19d2dba29d08.0018.03/DOC_1#src.E0004)) [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) JO L 76 de 23.3.1992, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2004/106/CE (JO L 359 de 4.12.2004, p. 30).**◄**
 
-> ([^5^](http://publications.europa.eu/resource/cellar/5a77216f-f154-46a9-9bf9-9526d3f84410.0018.03/DOC_1#src.E0005)) Directiva 69/169/CEE do Conselho, de 28 de Maio de 1969, relativa à harmonização das disposições legislativas, regulamentares e administrativas respeitantes às franquias dos impostos sobre consumos específicos cobrados na importação no tráfego internacional de viajantes (JO L 133 de 4.6.1969, p. 6). Directiva com a última redacção que lhe foi dada pela Directiva 2005/93/CE (JO L 346 de 29.12.2005, p. 16).
+> ([^5^](http://publications.europa.eu/resource/cellar/08aa0d26-e01c-4d7b-aeb5-19d2dba29d08.0018.03/DOC_1#src.E0005)) Directiva 69/169/CEE do Conselho, de 28 de Maio de 1969, relativa à harmonização das disposições legislativas, regulamentares e administrativas respeitantes às franquias dos impostos sobre consumos específicos cobrados na importação no tráfego internacional de viajantes (JO L 133 de 4.6.1969, p. 6). Directiva com a última redacção que lhe foi dada pela Directiva 2005/93/CE (JO L 346 de 29.12.2005, p. 16).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/5a77216f-f154-46a9-9bf9-9526d3f84410.0018.03/DOC_1#src.E0006)) Directiva 83/181/CEE do Conselho, de 28 de Março de 1983, que determina o âmbito de aplicação do n.º 1, alínea d), do artigo 14.º da Directiva 77/388/CEE, no que diz respeito à isenção do imposto sobre o valor acrescentado de certas importações definitivas de bens (JO L 105 de 23.4.1983, p. 38). Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 1994.
+> ([^6^](http://publications.europa.eu/resource/cellar/08aa0d26-e01c-4d7b-aeb5-19d2dba29d08.0018.03/DOC_1#src.E0006)) Directiva 83/181/CEE do Conselho, de 28 de Março de 1983, que determina o âmbito de aplicação do n.º 1, alínea d), do artigo 14.º da Directiva 77/388/CEE, no que diz respeito à isenção do imposto sobre o valor acrescentado de certas importações definitivas de bens (JO L 105 de 23.4.1983, p. 38). Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 1994.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/5a77216f-f154-46a9-9bf9-9526d3f84410.0018.03/DOC_1#src.E0007)) Directiva 2006/79/CE do Conselho, de 5 de Outubro de 2006, relativa às isenções fiscais aplicáveis na importação de mercadorias objecto de pequenas remessas sem carácter comercial provenientes de países terceiros (versão codificada) (JO L 286 de 17.10.2006, p. 15).
+> ([^7^](http://publications.europa.eu/resource/cellar/08aa0d26-e01c-4d7b-aeb5-19d2dba29d08.0018.03/DOC_1#src.E0007)) Directiva 2006/79/CE do Conselho, de 5 de Outubro de 2006, relativa às isenções fiscais aplicáveis na importação de mercadorias objecto de pequenas remessas sem carácter comercial provenientes de países terceiros (versão codificada) (JO L 286 de 17.10.2006, p. 15).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/5a77216f-f154-46a9-9bf9-9526d3f84410.0018.03/DOC_1#src.E0008)) Décima Terceira Directiva 86/560/CEE do Conselho, de 17 de Novembro de 1986, relativa à harmonização das legislações dos Estados-Membros respeitantes aos impostos sobre o volume de negócios — modalidades de reembolso do imposto sobre o valor acrescentado aos sujeitos passivos não estabelecidos no território da Comunidade (JO L 326 de 21.11.1986, p. 40).
+> ([^8^](http://publications.europa.eu/resource/cellar/08aa0d26-e01c-4d7b-aeb5-19d2dba29d08.0018.03/DOC_1#src.E0008)) Décima Terceira Directiva 86/560/CEE do Conselho, de 17 de Novembro de 1986, relativa à harmonização das legislações dos Estados-Membros respeitantes aos impostos sobre o volume de negócios — modalidades de reembolso do imposto sobre o valor acrescentado aos sujeitos passivos não estabelecidos no território da Comunidade (JO L 326 de 21.11.1986, p. 40).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/5a77216f-f154-46a9-9bf9-9526d3f84410.0018.03/DOC_1#src.E0009)) Directiva 2008/9/CE do Conselho, de 12 de Fevereiro de 2008, que define as modalidades de reembolso do imposto sobre o valor acrescentado previsto na Directiva 2006/112/CE a sujeitos passivos não estabelecidos no Estado-Membro de reembolso, mas estabelecidos noutro Estado-Membro (JO L 44 de 20.2.2008, p. 23).
+> ([^9^](http://publications.europa.eu/resource/cellar/08aa0d26-e01c-4d7b-aeb5-19d2dba29d08.0018.03/DOC_1#src.E0009)) Directiva 2008/9/CE do Conselho, de 12 de Fevereiro de 2008, que define as modalidades de reembolso do imposto sobre o valor acrescentado previsto na Directiva 2006/112/CE a sujeitos passivos não estabelecidos no Estado-Membro de reembolso, mas estabelecidos noutro Estado-Membro (JO L 44 de 20.2.2008, p. 23).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/5a77216f-f154-46a9-9bf9-9526d3f84410.0018.03/DOC_1#src.E0010)) JO L 275 de 25.10.2003, p. 32.
+> ([^10^](http://publications.europa.eu/resource/cellar/08aa0d26-e01c-4d7b-aeb5-19d2dba29d08.0018.03/DOC_1#src.E0010)) JO L 275 de 25.10.2003, p. 32.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/5a77216f-f154-46a9-9bf9-9526d3f84410.0018.03/DOC_1#src.E0011)) Directiva 76/308/CEE do Conselho, de 15 de Março de 1976, relativa à assistência mútua em matéria de cobrança de créditos respeitantes a certas quotizações, direitos, impostos e outras medidas (JO L 73 de 19.3.1976, p. 18). Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
+> ([^11^](http://publications.europa.eu/resource/cellar/08aa0d26-e01c-4d7b-aeb5-19d2dba29d08.0018.03/DOC_1#src.E0011)) Directiva 76/308/CEE do Conselho, de 15 de Março de 1976, relativa à assistência mútua em matéria de cobrança de créditos respeitantes a certas quotizações, direitos, impostos e outras medidas (JO L 73 de 19.3.1976, p. 18). Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/5a77216f-f154-46a9-9bf9-9526d3f84410.0018.03/DOC_1#src.E0012)) Regulamento (CE) n.º 1798/2003 do Conselho, de 7 de Outubro de 2003, relativo à cooperação administrativa no domínio do imposto sobre o valor acrescentado (JO L 264 de 15.10.2003, p. 1). Regulamento com a redacção que lhe foi dada pelo Regulamento (CE) n.º 885/2004 (JO L 168 de 1.5.2004, p. 1).
+> ([^12^](http://publications.europa.eu/resource/cellar/08aa0d26-e01c-4d7b-aeb5-19d2dba29d08.0018.03/DOC_1#src.E0012)) Regulamento (CE) n.º 1798/2003 do Conselho, de 7 de Outubro de 2003, relativo à cooperação administrativa no domínio do imposto sobre o valor acrescentado (JO L 264 de 15.10.2003, p. 1). Regulamento com a redacção que lhe foi dada pelo Regulamento (CE) n.º 885/2004 (JO L 168 de 1.5.2004, p. 1).
 
-> ([^13^](http://publications.europa.eu/resource/cellar/5a77216f-f154-46a9-9bf9-9526d3f84410.0018.03/DOC_1#src.E0013)) JO L 13 de 19.1.2000, p. 12.
+> ([^13^](http://publications.europa.eu/resource/cellar/08aa0d26-e01c-4d7b-aeb5-19d2dba29d08.0018.03/DOC_1#src.E0013)) Directiva 2010/24/UE do Conselho de 16 de Março de 2010 relativa à assistência mútua em matéria de cobrança de créditos respeitantes a impostos, direitos e outras medidas (JO L 84 de 31.3.2010, p. 1).
 
-> ([^14^](http://publications.europa.eu/resource/cellar/5a77216f-f154-46a9-9bf9-9526d3f84410.0018.03/DOC_1#src.E0014)) JO L 338 de 28.12.1994, p. 98.
+> ([^14^](http://publications.europa.eu/resource/cellar/08aa0d26-e01c-4d7b-aeb5-19d2dba29d08.0018.03/DOC_1#src.E0014)) Regulamento (CE) n.º 1798/2003 do Conselho, de 7 de Outubro de 2003, relativo à cooperação administrativa no domínio do imposto sobre o valor acrescentado (JO L 264 de 15.10.2003, p. 1).
 
-> ([^15^](http://publications.europa.eu/resource/cellar/5a77216f-f154-46a9-9bf9-9526d3f84410.0018.03/DOC_1#src.E0015)) JO 71 de 14.4.1967, p. 1303/67. Directiva revogada pela Directiva 77/388/CEE.
+> ([^15^](http://publications.europa.eu/resource/cellar/08aa0d26-e01c-4d7b-aeb5-19d2dba29d08.0018.03/DOC_1#src.E0015)) JO L 13 de 19.1.2000, p. 12.
 
-> ([^16^](http://publications.europa.eu/resource/cellar/5a77216f-f154-46a9-9bf9-9526d3f84410.0018.03/DOC_1#src.E0016)) JO L 309 de 25.11.2005, p. 15.
+> ([^16^](http://publications.europa.eu/resource/cellar/08aa0d26-e01c-4d7b-aeb5-19d2dba29d08.0018.03/DOC_1#src.E0016)) JO L 338 de 28.12.1994, p. 98.
+
+> ([^17^](http://publications.europa.eu/resource/cellar/08aa0d26-e01c-4d7b-aeb5-19d2dba29d08.0018.03/DOC_1#src.E0017)) JO 71 de 14.4.1967, p. 1303/67. Directiva revogada pela Directiva 77/388/CEE.
+
+> ([^18^](http://publications.europa.eu/resource/cellar/08aa0d26-e01c-4d7b-aeb5-19d2dba29d08.0018.03/DOC_1#src.E0018)) JO L 309 de 25.11.2005, p. 15.

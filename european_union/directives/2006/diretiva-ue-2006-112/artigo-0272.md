@@ -12,7 +12,7 @@ d) Os sujeitos passivos que beneficiem da isenção para as pequenas empresas pr
 
 e) Os sujeitos passivos que beneficiem do regime comum forfetário dos produtores agrícolas.
 
-Os Estados-Membros não podem dispensar os sujeitos passivos referidos na alínea b) do primeiro parágrafo das obrigações de facturação previstas nos artigos 220.º a 236.º, 238.º, 239.º e 240.º.
+Os Estados-Membros não podem dispensar os sujeitos passivos referidos na alínea b) do primeiro parágrafo das obrigações de facturação previstas nas secções 3 a 6 do capítulo 3 e na secção 3 do capítulo 4.
 
 2. Quando fizerem uso da faculdade prevista na alínea e) do primeiro parágrafo do n.º 1, os Estados-Membros devem tomar as medidas necessárias à aplicação correcta do regime transitório de tributação das operações intracomunitárias.
 

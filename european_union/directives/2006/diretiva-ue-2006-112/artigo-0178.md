@@ -2,11 +2,11 @@
 
 Para poder exercer o direito à dedução, o sujeito passivo deve satisfazer as seguintes condições:
 
-a) Relativamente à dedução referida na alínea a) do artigo 168.º, no que respeita às entregas de bens e às prestações de serviços, possuir uma factura emitida em conformidade com os artigos 220.º a 236.º, 238.º, 239.º e 240.º;
+a) Relativamente à dedução referida na alínea a) do artigo 168.º, no que respeita às entregas de bens e às prestações de serviços, possuir uma factura emitida nos termos das secções 3 a 6 do capítulo 3 do título XI;
 
 b) Relativamente à dedução referida na alínea b) do artigo 168.º, no que respeita às operações assimiladas a entregas de bens e a prestações de serviços, cumprir as formalidades estabelecidas por cada Estado–Membro;
 
-c) Relativamente à dedução referida na alínea c) do artigo 168.º, no que respeita às aquisições intracomunitárias de bens, ter incluído na declaração de IVA prevista no artigo 250.º todos os dados necessários para determinar o montante do IVA devido relativamente às suas aquisições de bens e possuir uma factura emitida em conformidade com os artigos 220.º a 236.º;
+c) Relativamente à dedução referida na alínea c) do artigo 168.º, no que respeita às aquisições intracomunitárias de bens, ter incluído na declaração de IVA prevista no artigo 250.º todos os dados necessários para determinar o montante do IVA devido relativamente a essas aquisições de bens e possuir uma factura emitida nos termos das secções 3 a 5 do capítulo 3 do título XI;
 
 d) Relativamente à dedução referida na alínea d) do artigo 168.º, no que respeita às operações assimiladas a aquisições intracomunitárias de bens, cumprir as formalidades estabelecidas por cada Estado-Membro;
 
