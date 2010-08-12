@@ -56,7 +56,7 @@
 
 [Artigo 17.º — Pesca com rede de emalhar de um pano fundeada](anexo/artigo-0017.md)
 
-[Artigo 18.º — Condicionamento ao exercício da pesca com rede de emalhar fundeada de um pano](anexo/artigo-0018.md)
+[Artigo 18.º — Condicionalismos ao exercício da pesca com rede de emalhar de um pano](anexo/artigo-0018.md)
 
 [Artigo 19.º — Redes de emalhar de um pano, de deriva](anexo/artigo-0019.md)
 
