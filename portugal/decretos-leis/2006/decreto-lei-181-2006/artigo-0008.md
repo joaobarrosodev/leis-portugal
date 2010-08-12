@@ -1,11 +1,15 @@
 ###### Artigo 8.º — Contra-ordenações
 
-1 - Constitui contra-ordenação, punível com coima de (euro) 500 a (euro) 3740, no caso de pessoas singulares, e de (euro) 2500 a (euro) 44890, no caso de pessoas colectivas:
+1 - Constituem contra-ordenações ambientais graves, puníveis nos termos da Lei n.º 50/2006, de 29 de Agosto, alterada pela Lei n.º 89/2009, de 31 de Agosto:
 
-a) A colocação no mercado nacional de produtos enumerados no anexo I que não respeitem os valores limite de COV previstos no anexo II ou as obrigações de rotulagem, em violação do disposto no n.º 1 do artigo 3.º;
+a) A colocação no mercado nacional de produtos enumerados no anexo i que não respeitem os valores limite de COV previstos no anexo ii ou as obrigações de rotulagem, em violação do disposto no n.º 1 do artigo 3.º;
 
-b) A colocação no mercado nacional de produtos que não respeitem os valores limite de COV previstos no anexo II sem a autorização a que se refere o n.º 5 do artigo 3.º ou em desconformidade com o teor da mesma;
+b) A colocação no mercado nacional de produtos que não respeitem os valores limite de COV previstos no anexo ii sem a autorização a que se refere o n.º 5 do artigo 3.º ou em desconformidade com o teor da mesma;
 
-c) A colocação no mercado nacional dos produtos abrangidos pelo presente decreto-lei, produzidos antes das datas indicadas no anexo II, depois do prazo referido no n.º 7 do artigo 3.º
+c) A colocação no mercado nacional dos produtos abrangidos pelo presente decreto-lei, produzidos antes das datas indicadas no anexo ii, depois do prazo referido no n.º 7 do artigo 3.º
 
-2 - A tentativa e a negligência são puníveis, sendo nesse caso reduzidos para metade os limites mínimos e máximos das coimas referidos no presente artigo.
+2 - Constitui contra-ordenação ambiental leve, punível nos termos da Lei n.º 50/2006, de 29 de Agosto, alterada pela Lei n.º 89/2009, de 31 de Agosto, o incumprimento do prazo de envio de dados estabelecido no programa de controlo referido no n.º 1 do artigo 6.º
+
+3 - A tentativa e a negligência são puníveis.
+
+> Alterado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 98/2010 - Diário da República n.º 155/2010, Série I de 2010-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-2010-343084), em vigor a partir de 2010-08-12

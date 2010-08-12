@@ -10,9 +10,9 @@ c) «Composto orgânico volátil (COV)» um composto orgânico cujo ponto de ebu
 
 d) «Película» uma camada contínua resultante da aplicação de uma ou mais camadas de revestimento a um substrato;
 
-e) «Preparação» a mistura ou solução composta por duas ou mais substâncias;
+e) 'Mistura' uma mistura ou solução composta por duas ou mais substâncias, nos termos do n.º 2 do Regulamento (CE) n.º 1272/2008, do Parlamento Europeu e do Conselho, de 16 de Dezembro;
 
-f) «Produto de revestimento» uma preparação, incluindo os solventes orgânicos ou as preparações que contenham os solventes orgânicos necessários à sua aplicação, utilizada para aplicar a uma superfície uma película com um efeito decorativo ou protector ou outro efeito funcional;
+f) 'Produto de revestimento' uma mistura incluindo os solventes orgânicos ou as misturas que contenham solventes orgânicos necessários a sua aplicação, utilizada para aplicar a uma superfície uma película com um efeito decorativo ou protector ou outro efeito funcional;
 
 g) «Produto de revestimento de base aquosa (BA)» um produto de revestimento cuja viscosidade seja ajustada por meio de água;
 
@@ -23,3 +23,5 @@ i) «Solvente orgânico» um COV utilizado, isoladamente ou combinado com outros
 j) «Substância» um elemento químico e seus compostos, no estado natural ou produzido industrialmente, na forma sólida, líquida ou gasosa;
 
 l) «Teor de COV» a massa de compostos orgânicos voláteis, expressa em gramas por litro (g/l), na formulação do produto pronto a utilizar, excluindo-se desta noção a massa de compostos orgânicos voláteis que, num dado produto, reage quimicamente durante a secagem, integrando-se no revestimento.
+
+> Alterado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 98/2010 - Diário da República n.º 155/2010, Série I de 2010-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-2010-343084), em vigor a partir de 2010-08-12

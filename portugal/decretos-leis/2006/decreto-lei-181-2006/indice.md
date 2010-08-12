@@ -18,7 +18,7 @@
 
 [Artigo 8.º — Contra-ordenações](artigo-0008.md)
 
-[Artigo 9.º — Sanções acessórias](artigo-0009.md)
+[Artigo 9.º — Sanções acessórias e apreensão cautelar](artigo-0009.md)
 
 [Artigo 10.º — Instrução e decisão dos processos](artigo-0010.md)
 
@@ -27,6 +27,8 @@
 [Artigo 12.º — Aplicação às Regiões Autónomas](artigo-0012.md)
 
 [Artigo 13.º — Norma revogatória](artigo-0013.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — (a que se refere o n.º 1 do artigo 1.º)](anexo-i/anexo.md)
 
