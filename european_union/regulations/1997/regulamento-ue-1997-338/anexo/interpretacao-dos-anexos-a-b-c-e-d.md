@@ -8,17 +8,17 @@ b) Pelo conjunto das espécies pertencentes a um táxon superior ou a uma parte 
 
 2. A abreviatura «spp.» é utilizada para designar todas as espécies de um táxon superior.
 
-3. As outras referências a taxa superiores à espécie são dadas unicamente a título de informação ou para fins de classificação.
+3. As outras referências a táxones superiores à espécie são dadas unicamente a título de informação ou para fins de classificação.
 
-4. As espécies cujo nome se encontra impresso a negrito no anexo A constam desse anexo em virtude do estatuto de espécies protegidas previsto pela Directiva 79/409/CEE do Conselho (Directiva Aves) ou pela Directiva 92/43/CEE do Conselho (Directiva Habitats).
+4. As espécies cujo nome se encontra impresso a negrito no anexo A constam desse anexo em virtude do estatuto de espécies protegidas previsto pela Directiva 2009/147/CE do Conselho (Directiva Aves) ou pela Directiva 92/43/CEE do Conselho (Directiva Habitats).
 
-5. As seguintes abreviaturas são utilizadas para os taxa vegetais inferiores à espécie:
+5. As seguintes abreviaturas são utilizadas para os táxones vegetais inferiores à espécie:
 
 a) «ssp.» é utilizada para designar uma subespécie;
 
-b) «var(s)» é utilizada para designar uma variedade ou variedades;
+b) «var(s).» é utilizada para designar uma variedade ou variedades;
 
-c) «fa» é utilizada para designar uma forma.
+c) «fa.» é utilizada para designar uma forma.
 
 6. Os símbolos «(I)», «(II)» e «(III)» colocados depois do nome de uma espécie ou de um táxon superior indicam os anexos da Convenção em que se incluem essas espécies, conforme indicado nas notas 7 a 9. Na ausência de qualquer uma destas anotações, as espécies em causa não constam dos anexos da convenção.
 
@@ -32,13 +32,13 @@ c) «fa» é utilizada para designar uma forma.
 
 11. Sempre que uma espécie seja incluída no anexo A, B ou C, todas as partes e produtos derivados dessa espécie são também incluídas no mesmo anexo, a não ser quando a referência à espécie inclua a anotação de que só certas partes ou produtos derivados da espécie são abrangidos. Nos termos da alínea t) do artigo 2.º do presente regulamento, o símbolo «#» seguido de um número colocado depois do nome de uma espécie ou de um táxon superior incluído no anexo B ou C designa partes ou produtos derivados que, para efeitos do regulamento, são especificados da seguinte forma:
 
-#1 Designa todas as partes e produtos derivados, excepto: a) Sementes, esporos e pólen (incluindo as polínias); b) Plântulas ou culturas de tecidos obtidas *in vitro*, em meio sólido ou líquido, transportadas em recipientes esterilizados; c) Flores cortadas de plantas reproduzidas artificialmente; e d) Frutos, suas partes e produtos derivados de plantas reproduzidas artificialmente do género *Vanilla*.
+#1 Designa todas as partes e produtos derivados, excepto: a) sementes, esporos e pólen (incluindo as polínias); b) plântulas ou culturas de tecidos obtidas *in vitro*, em meio sólido ou líquido, transportadas em recipientes esterilizados; c) flores cortadas de plantas reproduzidas artificialmente; e d) frutos, suas partes e produtos derivados, de plantas reproduzidas artificialmente do género *Vanilla*.
 
-#2 Designa todas as partes e produtos derivados, excepto: a) Sementes e pólen; e b) Produtos acabados, embalados e prontos para comercialização a retalho.
+#2 Designa todas as partes e produtos derivados, excepto: a) sementes e pólen; e b) produtos acabados, embalados e prontos para comercialização a retalho.
 
 #3 Designa raízes inteiras ou cortadas e partes de raízes.
 
-#4 Designa todas as partes e produtos derivados, excepto: a) Sementes, com excepção das sementes de cactos mexicanos provenientes do México, e pólen; b) Plântulas ou culturas de tecidos obtidas *in vitro*, em meio sólido ou líquido, transportadas em recipientes esterilizados; c) Flores cortadas de plantas reproduzidas artificialmente; d) Frutos, suas partes e produtos, derivados de plantas naturalizadas ou reproduzidas artificialmente; e e) Elementos de caules (raquetas), suas partes e produtos derivados, de plantas naturalizadas ou reproduzidas artificialmente do género *Opuntia*, subgénero *Opuntia*.
+#4 Designa todas as partes e produtos derivados, excepto: a) sementes (incluindo cápsulas de Orchidaceae), esporos e pólen (incluindo as polínias). A isenção não é aplicável às sementes de Cactaceae spp. exportadas do México nem às sementes de *Beccariophoenix madagascariensis* e *Neodypsis decaryi* exportadas de Madagáscar; b) plântula ou culturas de tecidos obtidas *in vitro*, em meio sólido ou líquido, transportadas em recipientes esterilizados; c) flores cortadas de plantas reproduzidas artificialmente; d) frutos, suas partes e produtos derivados, de plantas naturalizadas ou reproduzidas artificialmente do género *Vanilla* (Orchidaceae) e da família Cactaceae; e) caules, flores, suas partes e produtos derivados, de plantas naturalizadas ou reproduzidas artificialmente dos géneros *Opuntia*, subgénero *Opuntia*, e *Selenicereus* (Cactaceae); e f) produtos acabados de *Euphorbia antisyphilitica*, embalados e prontos para comercialização a retalho.
 
 #5 Designa toros, madeira de serração e folheados de madeira.
 
@@ -48,15 +48,17 @@ c) «fa» é utilizada para designar uma forma.
 
 #8 Designa partes subterrâneas (ou seja, raízes, rizomas): inteiras, partes e em pó.
 
-#9 Designa todas as partes e produtos derivados, com excepção dos que ostentam uma etiqueta com o texto «Produced from *Hoodia* spp. material obtained through controlled harvesting and production in collaboration with the CITES Management Authorities of Botswana/Namibia/South Africa under agreement No BW/NA/ZA xxxxxx»
+#9 Designa todas as partes e produtos derivados, com excepção dos que ostentam uma etiqueta com o texto «Produced from *Hoodia* spp. material obtained through controlled harvesting and production in collaboration with the CITES Management Authorities of Botswana/Namibia/South Africa under agreement n.º BW/NA/ZA xxxxxx».
 
 #10 Designa toros, madeira de serração e folheados de madeira, incluindo artigos de madeira não acabados, utilizados para o fabrico de arcos para instrumentos musicais de cordas.
 
 #11 Designa toros, madeira de serração, folheados de madeira, contraplacado, serradura e extractos.
 
+#12 Designa toros, madeira de serração, folheados de madeira, contraplacado e óleos essenciais, com excepção dos produtos acabados, embalados e prontos para comercialização a retalho.
+
 12. Dado que nenhuma das espécies nem dos táxones superiores da flora incluídos no anexo A contém a anotação de que os seus híbridos devem ser tratados em conformidade com o disposto no n.º 1 do artigo 4.º do regulamento, os híbridos reproduzidos artificialmente a partir de uma ou mais dessas espécies ou táxones podem ser comercializados com um certificado de reprodução artificial e as sementes e o pólen (incluindo as polínias), as flores cortadas e as plântulas ou culturas de tecidos obtidas *in vitro*, em meio sólido ou líquido, obtidas a partir desses híbridos e transportadas em recipientes esterilizados não são abrangidas pelas disposições do presente regulamento.
 
-13. A urina, as fezes e o âmbar-cinzento que sejam produtos residuais obtidos sem a manipulação do animal em causa não estão subordinados às disposições do presente regulamento.
+13. A urina, as fezes e o âmbar-cinzento que sejam produtos residuais obtidos sem a manipulação do animal em causa, não estão subordinados às disposições do presente regulamento.
 
 14. No que respeita às espécies da fauna incluídas no anexo D, as disposições previstas só são aplicáveis aos espécimes vivos e a espécimes mortos inteiros ou quase inteiros, com excepção dos táxones que contenham a seguinte anotação, comprovativa de que também se encontram abrangidas outras partes ou produtos derivados:
 
@@ -81,30 +83,30 @@ c) «fa» é utilizada para designar uma forma.
 | **Bovidae** |  |  |  | **Bovídeos** |
 | *Addax nasomaculatus* (I) |  |  | Adax |  |
 |  | *Ammotragus lervia* (II) |  | Carneiro da Berbéria |  |
-|  |  | *Antilope cervicapra* (III Nepal) | Antílope negro |  |
+|  |  | *Antílope cervicapra* (III Nepal) | Antílope negro |  |
 |  | *Bison bison athabascae* (II) |  | Bisonte europeu |  |
-| *Bos gaurus* (I) (exclui a forma domesticada designada *Bos frontalis*, que não está sujeita às disposições do presente regulamento) |  |  | Bisonte indiano / Gauro |  |
+| *Bos gaurus* (I) (exclui a forma domesticada designada *Bos frontalis*, que não está sujeita às disposições do presente regulamento) |  |  | Bisonte indiano/gauro |  |
 | *Bos mutus* (I) (exclui a forma domesticada designada *Bos grunniens*, que não está sujeita às disposições do presente regulamento) |  |  | Iaque selvagem |  |
-| *Bos sauveli* (I) |  |  | Couprei / Boi das florestas do Camboja |  |
-|  |  | *Bubalus arnee* (III Nepal) (exclui a forma domesticada designada *Bubalus bubalis*, que não está sujeita às disposições do presente regulamento) | Búfalo indiano / Búfalo selvagem aquático |  |
+| *Bos sauveli* (I) |  |  | Couprei/boi das florestas do Camboja |  |
+|  |  | *Bubalus arnee* (III Nepal) (exclui a forma domesticada designada *Bubalus bubalis*, que não está sujeita às disposições do presente regulamento) | Búfalo indiano/búfalo selvagem aquático |  |
 | *Bubalus depressicornis* (I) |  |  | Anoa |  |
 | *Bubalus mindorensis* (I) |  |  | Tamarau |  |
 | *Bubalus quarlesi* (I) |  |  | Anoa de montanha |  |
 |  | *Budorcas taxicolor* (II) |  | Taquim |  |
-| *Capra falconeri* (I) |  |  | Cabra selvagem da Índia / Markhor |  |
+| *Capra falconeri* (I) |  |  | Cabra selvagem da Índia/markhor |  |
 | *Capricornis milneedwardsii* (I) |  |  | Serow chinês |  |
 | *Capricornis rubidus* (I) |  |  | Serow vermelho |  |
-| *Capricornis sumatraensis* (I) |  |  | Serow de Sumatra / Serow de crina |  |
+| *Capricornis sumatraensis* (I) |  |  | Serow de Sumatra/serow de crina |  |
 | *Capricornis thar* (I) |  |  | Serow do Himalaia |  |
-|  | *Cephalophus brookei* (II) |  | Cefalofo / Cabrito de Brooke |  |
-|  | *Cephalophus dorsalis* (II) |  | Cefalofo / Cabrito do mato de Bay |  |
-| *Cephalophus jentinki* (I) |  |  | Cefalofo / Cabrito de Jentink |  |
-|  | *Cephalophus ogilbyi* (II) |  | Cefalofo / Cabrito de Ogilby |  |
-|  | *Cephalophus silvicultor* (II) |  | Cefalofo / Cabrito de dorso amarelo |  |
-|  | *Cephalophus zebra* (II) |  | Cefalofo / Cabrito zebra |  |
+|  | *Cephalophus brookei* (II) |  | Cefalofo/cabrito de Brooke |  |
+|  | *Cephalophus dorsalis* (II) |  | Cefalofo/cabrito do mato de Bay |  |
+| *Cephalophus jentinki* (I) |  |  | Cefalofo/cabrito de Jentink |  |
+|  | *Cephalophus ogilbyi* (II) |  | Cefalofo/cabrito de Ogilby |  |
+|  | *Cephalophus silvicultor* (II) |  | Cefalofo/cabrito de dorso amarelo |  |
+|  | *Cephalophus zebra* (II) |  | Cefalofo/cabrito zebra |  |
 |  | *Damaliscus pygargus pygargus* (II) |  | Bontebok |  |
-| *Gazella cuvieri* (I) |  |  | Gazela de Cuvier / Gazela do Atlas / Edmi |  |
-|  |  | *Gazella dorcas* (III Argélia / Tunísia) | Gazela dorcas |  |
+| *Gazella cuvieri* (I) |  |  | Gazela de Cuvier/gazela do Atlas/edmi |  |
+|  |  | *Gazella dorcas* (III Argélia/Tunísia) | Gazela dorcas |  |
 | *Gazella leptoceros* (I) |  |  | Gazela de cornos finos |  |
 | *Hippotragus niger variani* (I) |  |  | Palanca negra |  |
 |  | *Kobus leche* (II) |  | Cobo Leche |  |
@@ -112,7 +114,7 @@ c) «fa» é utilizada para designar uma forma.
 | *Naemorhedus caudatus* (I) |  |  | Goral de cauda comprida |  |
 | *Naemorhedus goral* (I) |  |  | Goral do Himalaia |  |
 | *Naemorhedus griseus* (I) |  |  | Goral cinzento |  |
-| *Nanger dama* (I) |  |  | Gazela dama / Gazela de pescoço vermelho |  |
+| *Nanger dama* (I) |  |  | Gazela dama/gazela de pescoço vermelho |  |
 | *Oryx dammah* (I) |  |  | Orix branco |  |
 | *Oryx leucoryx* (I) |  |  | Oryx da Arábia |  |
 |  | *Ovis ammon* (II) (excepto para as subespécies incluídas no anexo A) |  | Muflão |  |
@@ -122,7 +124,7 @@ c) «fa» é utilizada para designar uma forma.
 | *Ovis orientalis ophion* (I) |  |  | Muflão do Chipre |  |
 |  | *Ovis vignei* (II) (excepto para as subespécies incluídas no anexo A) |  | Urial |  |
 | *Ovis vignei vignei* (I) |  |  | Muflão de Ladakh |  |
-| *Pantholops hodgsonii* (I) |  |  | Chiru / Antílope do Tibete |  |
+| *Pantholops hodgsonii* (I) |  |  | Chiru/antílope do Tibete |  |
 |  | *Philantomba monticola* (II) |  | Cabrito azul |  |
 | *Pseudoryx nghetinhensis* (I) |  |  | Siola |  |
 | *Rupicapra pyrenaica ornata* (I) |  |  | Camurça |  |
@@ -130,20 +132,20 @@ c) «fa» é utilizada para designar uma forma.
 |  | *Saiga tatarica* (II) |  | Saiga das estepes |  |
 |  |  | *Tetracerus quadricornis* (III Nepal) | Antílope de quatro cornos |  |
 | **Camelidae** |  |  |  | **Camelídeos** |
-|  | *Lama glama guanicoe* (II) |  | Guanaco |  |
-| *Vicugna vicugna* (I) [excepto para as populações: da Argentina (a população das províncias de Jujuy e Catamarca e as populações em semicativeiro das províncias de Jujuy, Salta, Catamarca, La Rioja e San Juan); da Bolívia (toda a população); do Chile (população da Região de Primera); e do Peru (toda a população); essas populações são incluídas no anexo B] | *Vicugna vicugna* (II) [apenas as populações; da **Argentina** [(^1^)](http://publications.europa.eu/resource/cellar/021e3b61-eec1-4ee5-a039-8baad695356f.0018.02/DOC_1#E0010) (a população das províncias de Jujuy e Catamarca e as populações em semicativeiro das províncias de Jujuy, Salta, Catamarca, La Rioja e San Juan); **Bolívia** [(^2^)](http://publications.europa.eu/resource/cellar/021e3b61-eec1-4ee5-a039-8baad695356f.0018.02/DOC_1#E0011) (toda a população); **Chile** [(^3^)](http://publications.europa.eu/resource/cellar/021e3b61-eec1-4ee5-a039-8baad695356f.0018.02/DOC_1#E0012) (população da Região de Primera); **Peru** [(^4^)](http://publications.europa.eu/resource/cellar/021e3b61-eec1-4ee5-a039-8baad695356f.0018.02/DOC_1#E0013) (toda a população); as restantes populações estão incluídas no anexo A] |  | Vicunha |  |
+|  | *Lama guanicoe* (II) |  | Guanaco |  |
+| *Vicugna vicugna* (I)[excepto para as populações: da Argentina (as populações das províncias de Jujuy e Catamarca e as populações em semicativeiro das províncias de Jujuy, Salta, Catamarca, La Rioja e San Juan); da Bolívia (toda a população); do Chile (população da Região de Primera); e do Peru [toda a população); essas populações são incluídas no anexo B] | *Vicugna vicugna* (II) [apenas as populações da **Argentina [(^1^)](http://publications.europa.eu/resource/cellar/dae0c36c-9884-44be-98a1-f1010b93bbc3.0018.03/DOC_1#E0010)**(as populações das províncias de Jujuy e Catamarca e as populações em semicativeiro das províncias de Jujuy, Salta, Catamarca, La Rioja e San Juan); **Bolívia [(^2^)](http://publications.europa.eu/resource/cellar/dae0c36c-9884-44be-98a1-f1010b93bbc3.0018.03/DOC_1#E0011)**(toda a população); **Chile [(^3^)](http://publications.europa.eu/resource/cellar/dae0c36c-9884-44be-98a1-f1010b93bbc3.0018.03/DOC_1#E0012)**(população da Região de Primera); **Peru [(^4^)](http://publications.europa.eu/resource/cellar/dae0c36c-9884-44be-98a1-f1010b93bbc3.0018.03/DOC_1#E0013)**(toda a população); as restantes populações estão incluídas no anexo A] |  | Vicunha |  |
 | **Cervidae** |  |  |  | **Cervídeos** |
-| *Axis calamianensis* (I) |  |  | Veado das Ilhas Calamianes |  |
+| *Axis calamianensis* (I) |  |  | Veado das ilhas Calamianes |  |
 | *Axis kuhlii* (I) |  |  | Veado de Kuhl |  |
 | *Axis porcinus annamiticus* (I) |  |  | Veado pequeno da Tailândia |  |
 | *Blastocerus dichotomus* (I) |  |  | Veado dos pântanos |  |
 |  | *Cervus elaphus bactrianus* (II) |  | Veado do Turquistão |  |
-|  |  | *Cervus elaphus barbarus* (III Argélia / Tunísia) | Veado da Berbéria |  |
+|  |  | *Cervus elaphus barbarus* (III Argélia/Tunísia) | Veado da Berbéria |  |
 | *Cervus elaphus hanglu* (I) |  |  | Hangul |  |
 | *Dama dama mesopotamica* (I) |  |  | Gamo persa |  |
-| *Hippocamelus* spp. (I) |  |  | Veados dos Andes / Guemal |  |
+| *Hippocamelus* spp. (I) |  |  | Veados dos Andes/guemal |  |
 |  |  | *Mazama temama cerasina* (III Guatemala) | Mazama vermelho centro-americano |  |
-| *Muntiacus crinifrons* (I) |  |  | Muntjac negro / Muntjac de crina |  |
+| *Muntiacus crinifrons* (I) |  |  | Muntjac negro/muntjac de crina |  |
 | *Muntiacus vuquangensis* (I) |  |  | Muntjac gigante |  |
 |  |  | *Odocoileus virginianus mayensis* (III Guatemala) | Veado de cauda branca da Guatemala |  |
 | *Ozotoceros bezoarticus* (I) |  |  | Veado das Pampas |  |
@@ -155,7 +157,7 @@ c) «fa» é utilizada para designar uma forma.
 |  | *Hexaprotodon liberiensis* (II) |  | Hipopótamo pigmeu |  |
 |  | *Hippopotamus amphibius* (II) |  | Hipopótamo comum |  |
 | **Moschidae** |  |  |  | **Musquídeos** |
-| [**►C4**](http://publications.europa.eu/resource/celex/32009R0407R%2804%29) *Moschus* spp. (I) (apenas as populações de Afeganistão, Butão, Índia, Mianmar, Nepal e Paquistão; as restantes populações são incluídas no anexo B)**◄** | *Moschus* spp. (II) (excepto para as populações do Afeganistão, Butão, Índia, Mianmar, Nepal e Paquistão que são incluídas no anexo A) |  | Veados almiscarados |  |
+| *Moschus* spp. (II) (apenas as populações do Afeganistão, Butão, Índia, Mianmar, Nepal e Paquistão; as restantes populações são incluídas no anexo B) | *Moschus* spp. (II) (excepto para as populações do Afeganistão, Butão, Índia, Mianmar, Nepal e Paquistão que são incluídas no anexo A) |  | Veados almiscarados |  |
 | **Suidae** |  |  |  | **Suídeos** |
 | *Babyrousa babyrussa* (I) |  |  | Babirussa comum |  |
 | *Babyrousa bolabatuensis* (I) |  |  | Babirussa de bola-batu |  |
@@ -167,39 +169,39 @@ c) «fa» é utilizada para designar uma forma.
 | *Catagonus wagneri* (I) |  |  | Pecari do Chaco |  |
 | *CARNIVORA* |  |  |  |  |
 | **Ailuridae** |  |  |  | **Ailurídeos** |
-|  | *Ailurus fulgens* (I) |  |  | Panda vermelho |
+| *Ailurus fulgens* (I) |  |  | Panda vermelho |  |
 | **Canidae** |  |  |  | **Canídeos** |
 |  |  | *Canis aureus* (III Índia) | Chacal dourado |  |
-| ***Canis lupus*** (**I/II**) (todas as populações, excepto as de Espanha, a norte do Douro, e da Grécia, a norte do paralelo 39º; as populações do Butão, Índia, Nepal e Paquistão são incluídas no anexo I;as restantes populações são incluídas no anexo II) | *Canis lupus* (II) (populações de Espanha, a norte do Douro, e da Grécia, a norte do paralelo 39º) |  | Lobo |  |
-| *Canis simensis* |  |  | Lobo da Etiópia / Chacal de Simen |  |
+| ***Canis lupus (I/II)*** (Todas as populações, excepto as de Espanha, a norte do Douro, e da Grécia, a norte do paralelo 39º; as populações do Butão, Índia, Nepal e Paquistão são incluídas no anexo I; as restantes populações são incluídas no anexo II. Exclui a forma domesticada e o dingo que são referidos como *Canis lupus familiaris* e *Canis lupus dingo*) | *Canis lupus* (II) (Populações de Espanha, a norte do Douro, e da Grécia, a norte do paralelo 39º. Exclui a forma domesticada e o dingo que são referidas como *Canis lupus familiaris* e *Canis lupus dingo*) |  | Lobo |  |
+| *Canis simensis* |  |  | Lobo da Etiópia/chacal de Simen |  |
 |  | *Cerdocyon thous* (II) |  | Raposa do mato |  |
 |  | *Chrysocyon brachyurus* (II) |  | Lobo de crina |  |
-|  | *Cuon alpinus* (II) |  | Raposa asiática dos montes / Cão vermelho |  |
+|  | *Cuon alpinus* (II) |  | Raposa asiática dos montes/cão vermelho |  |
 |  | *Lycalopex culpaeus* (II) |  | Raposa caranguejeira |  |
 |  | *Lycalopex fulvipes* (II) |  | Raposa de Darwin |  |
-|  | *Lycalopex griseus* (II) |  | Raposa cinzenta sul americana |  |
+|  | *Lycalopex griseus* (II) |  | Raposa cinzenta sul-americana |  |
 |  | *Lycalopex gymnocercus* (II) |  | Raposa das pampas |  |
 | *Speothos venaticus* (I) |  |  | Cão do mato |  |
 |  |  | *Vulpes bengalensis* (III Índia) | Raposa de Bengala |  |
 |  | *Vulpes cana* (II) |  | Raposa de Blanford |  |
 |  | *Vulpes zerda* (II) |  | Feneco |  |
 | **Eupleridae** |  |  |  | **Euplerídeos** |
-|  |  | *Cryptoprocta ferox* (II) |  | Fossa grande |
-|  |  | *Eupleres goudotii* (II) |  | Mangusso de Goudot / Fanaluc |
-|  |  | *Fossa fossana* (II) |  | Fossa almiscarada / Fossana |
+|  | *Cryptoprocta ferox* (II) |  | Fossa grande |  |
+|  | *Eupleres goudotii* (II) |  | Mangusso de Goudot/fanaluc |  |
+|  | *Fossa fossana* (II) |  | Fossa almiscarada/fossana |  |
 | **Felidae** |  |  |  | **Felídeos** |
 |  | Felidae spp. (II) (excepto para as espécies incluídas no anexo A; os espécimes da forma doméstica não são abrangidos pelo presente regulamento) |  | Gatos |  |
-| *Acinonyx jubatus* (I) (as quotas anuais de exportação para os espécimes vivos e troféus de caça são as seguintes: Botswana: 5; Namíbia: 150; Zimbabwe: 50. O comércio desses espécimes é abrangido pelo n.º 1 do artigo 4.º do presente regulamento) |  |  | Chita |  |
+| *Acinonyx jubatus*(I) (as quotas anuais de exportação para os espécimes vivos e troféus de caça são as seguintes: Botswana: 5; Namíbia: 150; Zimbabwe: 50. O comércio desses espécimes é abrangido pelo n.º 1 do artigo 4.º do presente regulamento) |  |  | Chita |  |
 | *Caracal caracal* (I) (apenas a população asiática; as restantes populações são incluídas no anexo B) |  |  | Caracal |  |
 | *Catopuma temminckii* (I) |  |  | Gato bravo dourado da Ásia |  |
 | *Felis nigripes* (I) |  |  | Gato bravo de patas negras |  |
-| ***Felis silvestris* (II)** |  |  | Gato bravo / Gato selvagem |  |
+| ***Felis silvestris (II)*** |  |  | Gato bravo/gato selvagem |  |
 | *Leopardus geoffroyi* (I) |  |  | Gato de Geoffroy |  |
 | *Leopardus jacobitus* (I) |  |  | Gato bravo dos Andes |  |
 | *Leopardus pardalis* (I) |  |  | Ocelote |  |
-| *Leopardus tigrinus* (I) |  |  | Ocelote pequeno tigrado / Gato ocelote |  |
+| *Leopardus tigrinus* (I) |  |  | Ocelote pequeno tigrado/gato ocelote |  |
 | *Leopardus wiedii* (I) |  |  | Margaí |  |
-| ***Lynx lynx* (II)** |  |  | Lince europeu |  |
+| ***Lynx lynx (II)*** |  |  | Lince europeu |  |
 | *Lynx pardinus* (I) |  |  | Lince ibérico |  |
 | *Neofelis nebulosa* (I) |  |  | Pantera nebulosa |  |
 | *Panthera leo persica* (I) |  |  | Leão asiático |  |
@@ -207,8 +209,8 @@ c) «fa» é utilizada para designar uma forma.
 | *Panthera pardus* (I) |  |  | Leopardo |  |
 | *Panthera tigris* (I) |  |  | Tigre |  |
 | *Pardofelis marmorata* (I) |  |  | Gato bravo marmoreado |  |
-| *Prionailurus bengalensis bengalensis* (I) (apenas as populações do Bangladesh, Índia e Tailândia; as restantes populações são incluídas no anexo B) |  |  | Gato leopardo chinês / Gato de Bengala |  |
-| *Prionailurus iriomotensis* (II) |  |  | Gato leopardo de Iriomote / Gato de Ryukyu |  |
+| *Prionailurus bengalensis bengalensis* (I) (apenas as populações do Bangladesh, Índia e Tailândia; as restantes populações são incluídas no anexo B) |  |  | Gato leopardo chinês/gato de Bengala |  |
+| *Prionailurus iriomotensis* (II) |  |  | Gato leopardo de Iriomote/gato de Ryukyu |  |
 | *Prionailurus planiceps* (I) |  |  | Gato bravo de cabeça plana |  |
 | *Prionailurus rubiginosus* (I) (apenas a população da Índia; as restantes populações são incluídas no anexo B) |  |  | Gato vermelho malhado |  |
 | *Puma concolor coryi* (I) |  |  | Puma da Florida |  |
@@ -217,16 +219,16 @@ c) «fa» é utilizada para designar uma forma.
 | *Puma yaguarondi* (I) (apenas as populações da América Central e do Norte; as restantes populações são incluídas no anexo B) |  |  | Jaguarundi |  |
 | *Uncia uncia* (I) |  |  | Leopardo das neves |  |
 | **Herpestidae** |  |  |  | **Herpestídeos** |
-|  |  | *Herpestes fuscus* (III Índia) | Mangusto castanho indiano / Mangusto de cauda curta |  |
+|  |  | *Herpestes fuscus* (III Índia) | Mangusto castanho indiano/mangusto de cauda curta |  |
 |  |  | *Herpestes edwardsi* (III Índia) | Mangusto cinzento indiano |  |
-|  |  | *Herpestes javanicus auropunctatus* (III Índia) | Mangusto pequeno indiano / Mangusto de Java |  |
-|  |  | *Herpestes smithii* (III Índia) | Mangusto Smith / Mangusto ruivo |  |
+|  |  | *Herpestes javanicus auropunctatus* (III Índia) | Mangusto pequeno indiano/mangusto de Java |  |
+|  |  | *Herpestes smithii* (III Índia) | Mangusto Smith/mangusto ruivo |  |
 |  |  | *Herpestes urva* (III Índia) | Mangusto caranguejeiro |  |
 |  |  | *Herpestes vitticollis* (III Índia) | Mangusto de pescoço estriado |  |
 | **Hyaenidae** |  |  |  | **Hienídeos** |
 |  |  | *Proteles cristata* (III Botswana) | Protelo |  |
 | **Mephitidae** |  |  |  | **Mefitídeos** |
-|  | *Conepatus humboldtii* (II) |  | Mofeta / Gambá da Patagónia |  |
+|  | *Conepatus humboldtii* (II) |  | Mofeta/gambá da Patagónia |  |
 | **Mustelídeos** |  |  |  | **Mustelídeos** |
 | **Lutrinae** |  |  |  | **Lontras** |
 |  | Lutrinae spp. (II) (excepto para as espécies incluídas no anexo A) |  | Lontras |  |
@@ -245,15 +247,15 @@ c) «fa» é utilizada para designar uma forma.
 |  |  | *Martes foina intermedia* (III Índia) | Marta comum |  |
 |  |  | *Martes gwatkinsii* (III Índia) | Marta de Nilgiri |  |
 |  |  | *Mellivora capensis* (III Botswana) | Ratel africano |  |
-| *Mustela nigripes* (I) |  |  | Toirão / Furão de patas negras |  |
+| *Mustela nigripes* (I) |  |  | Toirão/furão de patas negras |  |
 | **Odobenidae** |  |  |  | **Odobenídeos** |
 |  | *Odobenus rosmarus* (III Canadá) |  | Morsa |  |
 | **Otariidae** |  |  |  | **Otarídeos** |
-|  | *Arctocephalus* spp (II) (excepto para as espécies incluídas no anexo A) |  | Otárias / Ursos marinhos |  |
-| *Arctocephalus philippii* (II) |  |  | Otária das Ilhas Juan Fernández |  |
+|  | *Arctocephalus* spp. (II) (excepto para as espécies incluídas no anexo A) |  | Otárias/ursos marinhos |  |
+| *Arctocephalus philippii* (II) |  |  | Otária das ilhas Juan Fernández |  |
 | *Arctocephalus townsendi* (I) |  |  | Otária da Guadalupe |  |
 | **Phocidae** |  |  |  | **Focídeos** |
-|  | *Mirounga leonina* (II) |  | Elefante marinho meridional |  |
+|  | *Mirounga leonina* (II) |  | Elefante-marinho meridional |  |
 | *Monachus* spp. (I) |  |  | Foca monge |  |
 | **Procyonidae** |  |  |  | **Procionídeos** |
 |  |  | *Bassaricyon gabbii* (III Costa Rica) | Olingo |  |
@@ -267,12 +269,12 @@ c) «fa» é utilizada para designar uma forma.
 | *Helarctos malayanus* (I) |  |  | Urso malaio |  |
 | *Melursus ursinus* (I) |  |  | Urso beiçudo |  |
 | *Tremarctos ornatus* (I) |  |  | Urso de lunetas |  |
-| ***Ursus arctos*** (**I/II**) (só estão incluídas no anexo I as populações do Butão, China, México e Mongólia e a subespécie *Ursus arctus isabellinus*; as restantes populações e subespécies são incluidas no anexo II) |  |  | Urso pardo |  |
+| ***Ursus arctos (I/II)*** (Só estão incluídas no anexo I as populações do Butão, China, México e Mongólia e a subespécie *Ursus arctus isabellinus*; as restantes populações e subespécies são incluidas no anexo II) |  |  | Urso pardo |  |
 | *Ursus thibetanus* (I) |  |  | Urso tibetano |  |
 | **Viverridae** |  |  |  | **Viverrídeos** |
 |  |  | *Arctictis binturong* (III Índia) | Binturongue |  |
 |  |  | *Civettictis civetta* (III Botswana) | Civeta africana |  |
-|  | *Cynogale bennettii* (II) |  | Civeta lontra almiscarada |  |
+|  | *Cynogale bennettii* (II) |  | Civeta-lontra almiscarada |  |
 |  | *Hemigalus derbyanus* (II) |  | Civeta das palmeiras listada |  |
 |  |  | *Paguma larvata* (III Índia) | Civeta das palmeiras mascarada |  |
 |  |  | *Paradoxurus hermaphroditus* (III Índia) | Civeta das palmeiras asiática |  |
@@ -283,7 +285,7 @@ c) «fa» é utilizada para designar uma forma.
 |  |  | *Viverra zibetha* (III Índia) | Civeta grande indiana |  |
 |  |  | *Viverricula indica* (III Índia) | Civeta pequena indiana |  |
 | *CETACEA* |  |  |  | **Cetáceos** |
-| **CETACEA spp. (I/II)** [(^5^)](http://publications.europa.eu/resource/cellar/021e3b61-eec1-4ee5-a039-8baad695356f.0018.02/DOC_1#E0014) |  |  | Cetáceos |  |
+| **Cetacea spp. (I/II)** [(^5^)](http://publications.europa.eu/resource/cellar/dae0c36c-9884-44be-98a1-f1010b93bbc3.0018.03/DOC_1#E0014) |  |  | Cetáceos |  |
 | *CHIROPTERA* |  |  |  |  |
 | **Phyllostomidae** |  |  |  | **Filostomídeos** |
 |  |  | *Platyrrhinus lineatus* (III Uruguai) | Morcego de linhas brancas |  |
@@ -308,7 +310,7 @@ c) «fa» é utilizada para designar uma forma.
 | **Dasypodidae** |  |  |  | **Dasipodídeos** |
 |  |  | *Cabassous centralis* (III Costa Rica) | Tatu de cauda nua do Norte |  |
 |  |  | *Cabassous tatouay* (III Uruguai) | Tatu de cauda nua grande |  |
-|  | *Chaetophractus nationi* (II) (foi estabelecida uma quota de exportação anual zero. Todos os espécimes serão considerados espécimes de espécies incluídas no anexo A e o seu comércio será regulado em conformidade) |  | Tatu Peludo grande |  |
+|  | *Chaetophractus nationi*(II) (foi estabelecida uma quota de exportação anual zero. Todos os espécimes serão considerados espécimes de espécies incluídas no anexo A e o seu comércio será regulado em conformidade) |  | Tatu peludo grande |  |
 | *Priodontes maximus* (I) |  |  | Tatu gigante |  |
 | *DASYUROMORPHIA* |  |  |  |  |
 | **Dasyuridae** |  |  |  | **Dasiurídeos** |
@@ -319,7 +321,7 @@ c) «fa» é utilizada para designar uma forma.
 | *DIPROTODONTIA* |  |  |  |  |
 | **Macropodidae** |  |  |  | **Macropodídeos** |
 |  | *Dendrolagus inustus* (II) |  | Canguru arborícola cinzento |  |
-|  | *Dendrolagus ursinus* (II) |  | Canguru arborícola negro |  |
+|  | *Dendrolagus ursinus* (II) |  | Canguru arboricola negro |  |
 | *Lagorchestes hirsutus* (I) |  |  | Lebre wallaby ruiva |  |
 | *Lagostrophus fasciatus* (I) |  |  | Lebre wallaby raiada |  |
 | *Onychogalea fraenata* (I) |  |  | Wallaby de cauda pontiaguda |  |
@@ -328,7 +330,7 @@ c) «fa» é utilizada para designar uma forma.
 |  | *Phalanger intercastellanus* (II) |  | Cuscus comum oriental |  |
 |  | *Phalanger mimicus* (II) |  | Cuscus comum do Sul |  |
 |  | *Phalanger orientalis* (II) |  | Cuscus cinzento |  |
-|  | *Spilocuscus kraemeri* (II) |  | Cuscus comum oriental da Ilha Admiralty |  |
+|  | *Spilocuscus kraemeri* (II) |  | Cuscus comum oriental da ilha Admiralty |  |
 |  | *Spilocuscus maculatus* (II) |  | Cuscus malhado |  |
 |  | *Spilocuscus papuensis* (II) |  | Cuscus de Waigeou |  |
 | **Potoroidae** |  |  |  | **Potoroídeos** |
@@ -347,10 +349,10 @@ c) «fa» é utilizada para designar uma forma.
 | **Chaeropodidae** |  |  |  | **Queropodídeos** |
 | *Chaeropus ecaudatus* (possivelmente extinta) (I) |  |  | Bandicoot de pés de porco |  |
 | **Peramelidae** |  |  |  | **Peramelídeos** |
-|  | *Perameles bougainville* (I) |  |  | Bandicoot de Bougainville |
+| *Perameles bougainville* (I) |  |  | Bandicoot de Bougainville |  |
 | **Thylacomyidae** |  |  |  | **Estilacomíedeos** |
-|  | *Macrotis lagotis* (I) |  |  | Bandicoot de orelhas de coelho |
-|  | *Macrotis leucura* (I) |  |  | Bandicoot de orelhas e cauda branca |
+| *Macrotis lagotis* (I) |  |  | Bandicoot de orelhas de coelho |  |
+| *Macrotis leucura* (I) |  |  | Bandicoot de orelhas e cauda branca |  |
 | *PERISSODACTYLA* |  |  |  |  |
 | **Equidae** |  |  |  | **Equídeos** |
 | *Equus africanus* (I) (exclui a forma domesticada designada *Equus asinus*, que não é abrangida pelo presente regulamento) |  |  | Burro africano |  |
@@ -361,46 +363,46 @@ c) «fa» é utilizada para designar uma forma.
 |  | *Equus zebra hartmannae* (II) |  | Zebra de Hartmann |  |
 | *Equus zebra zebra* (I) |  |  | Zebra de montanha do Cabo |  |
 | **Rhinocerotidae** |  |  |  | **Rinocerotídeos** |
-| Rhinocerotidae *spp.* (I) (excepto para as subespécies incluídas no anexo B) |  |  | Rinocerontes |  |
+| Rhinocerotidae spp. (I) (excepto para as subespécies incluídas no anexo B) |  |  | Rinocerontes |  |
 |  | *Ceratotherium simum simum* (II) (apenas as populações da África do Sul e da Suazilândia; as restantes populações são incluídas no anexo A. Exclusivamente para o efeito de autorizar o comércio internacional de animais vivos para destinos apropriados e aceitáveis e o comércio de troféus de caça. Os restantes espécimes são considerados espécimes de espécies incluídas no anexo A e o seu comércio será regulado em conformidade) |  | Rinoceronte branco |  |
 | **Tapiridae** |  |  |  | **Tapirídeos** |
 | Tapiridae spp. (I) (excepto para as subespécies incluídas no anexo B) |  |  | Tapires |  |
 |  | *Tapirus terrestris* (II) |  | Tapir amazónico |  |
 | *PHOLIDOTA* |  |  |  |  |
 | **Manidae** |  |  |  | **Manídeos** |
-|  | *Manis* spp. (II) (foi estabelecida uma quota zero de exportação anual para *Manis crassicaudata, Manis culionensis, Manis javanica* e *Manis pentadactyla* no que se refere a espécimes retirados do seu meio natural e transacionados para fins principalmente comerciais) |  | Pangolins |  |
+|  | *Manis* spp. (II) (foi estabelecida uma quota zero de exportação anual para *Manis crassicaudata, Manis culionensis, Manis javanica* e *Manis pentadactyla* no que se refere a espécimes retirados do seu meio natural e transaccionados para fins principalmente comerciais) |  | Pangolins |  |
 | *PILOSA* |  |  |  |  |
 | **Bradypodidae** |  |  |  | **Bradipodídeos** |
 |  | *Bradypus variegatus* (II) |  | Preguiça de garganta castanha |  |
 | **Megalonychidae** |  |  |  | **Megaloniquídeos** |
 |  |  | *Choloepus hoffmanni* (III Costa Rica) | Preguiça real |  |
 | **Myrmecophagidae** |  |  |  | **Mirmecofagídeos** |
-|  | *Myrmecophaga tridactyla* (II) |  | Urso formigueiro gigante |  |
+|  | *Myrmecophaga tridactyla* (II) |  | Urso-formigueiro gigante |  |
 |  |  | *Tamandua mexicana* (III Guatemala) | Tamanduá |  |
-| *PRIMATES* |  |  |  |  |
+| *PRIMATES* |  |  |  | **Primatas** |
 |  | PRIMATES spp. (II) (excepto para as espécies incluídas no anexo A) |  | Primatas |  |
 | **Atelidae** |  |  |  | **Atelídeos** |
-| *Alouatta coibensis* (I) |  |  | Macaco uivador da Ilha Coiba |  |
+| *Alouatta coibensis* (I) |  |  | Macaco uivador da ilha Coiba |  |
 | *Alouatta palliata* (I) |  |  | Macaco uivador de manto |  |
 | *Alouatta pigra* (I) |  |  | Macaco uivador negro |  |
-| *Ateles geoffroyi frontatus* (I) |  |  | Macaco aranha de mãos negras de Geoffroy |  |
+| *Ateles geoffroyi frontatus* (I) |  |  | Macaco-aranha de mãos negras de Geoffroy |  |
 | *Ateles geoffroyi panamensis* (I) |  |  | Macaco aranha de mãos negras vermelho |  |
-| *Brachyteles arachnoides* (I) |  |  | Macaco aranha lanudo do Sul |  |
-| *Brachyteles hypoxanthus* (I) |  |  | Macaco aranha lanudo do Norte |  |
+| *Brachyteles arachnoides* (I) |  |  | Macaco-aranha lanudo do Sul |  |
+| *Brachyteles hypoxanthus* (I) |  |  | Macaco-aranha lanudo do Norte |  |
 | *Oreonax flavicauda* (I) |  |  | Macaco lanudo de cauda amarela |  |
 | **Cebidae** |  |  |  | **Cebídeos** |
 | *Callimico goeldii* (I) |  |  | Mico de Goeldi |  |
 | *Callithrix aurita* (I) |  |  | Titi de orelhas brancas |  |
-| *Callithrix flaviceps* (I) |  |  | Titi de Cabeça amarela |  |
+| *Callithrix flaviceps* (I) |  |  | Titi de cabeça amarela |  |
 | *Leontopithecus* spp. (I) |  |  | Mico leão |  |
 | *Saguinus bicolor* (I) |  |  | Sagui bicolor |  |
 | *Saguinus geoffroyi* (I) |  |  | Sagui de Geoffroy |  |
 | *Saguinus leucopus* (I) |  |  | Sagui de patas brancas |  |
 | *Saguinus martinsi* (I) |  |  | Sagui de Martins |  |
-| *Saguinus oedipus* (I) |  |  | Sagui de face branca / Sagui de cabeça de algodão |  |
-| *Saimiri oerstedii* (I) |  |  | Macaco esquilo da América Central |  |
+| *Saguinus oedipus* (I) |  |  | Sagui de face branca/Sagui de cabeça de algodão |  |
+| *Saimiri oerstedii* (I) |  |  | Macaco-esquilo da América Central |  |
 | **Cercopithecidae** |  |  |  | **Cercopitecídeos** |
-| *Cercocebus galeritus* (I) |  |  | Macaco do rio Tana / Cercocebo de cara preta |  |
+| *Cercocebus galeritus* (I) |  |  | Macaco do rio Tana/Cercocebo de cara preta |  |
 | *Cercopithecus diana* (I) |  |  | Macaco Diana |  |
 | *Cercopithecus roloway* (I) |  |  | Macaco de Roloway |  |
 | *Cercopithecus solatus* (II) |  |  | Macaco de cauda dourada |  |
@@ -414,17 +416,17 @@ c) «fa» é utilizada para designar uma forma.
 | *Piliocolobus kirkii* (I) |  |  | Colobo vermelho de Zanzibar |  |
 | *Piliocolobus pennantii* (II) |  |  | Colobo vermelho de Pennant |  |
 | *Piliocolobus preussi* (II) |  |  | Colobo vermelho de Preuss |  |
-| *Piliocolobus rufomitratus* (I) |  |  | Colobo vermelho do Rio Tana |  |
+| *Piliocolobus rufomitratus* (I) |  |  | Colobo vermelho do rio Tana |  |
 | *Piliocolobus tephrosceles* (II) |  |  | Colobo vermelho do Uganda |  |
 | *Piliocolobus tholloni* (II) |  |  | Colobo vermelho de Thollon |  |
 | *Presbytis potenziani* (I) |  |  | Langur das ilhas Mentawai |  |
 | *Pygathrix* spp. (I) |  |  | Langures grandes |  |
 | *Rhinopithecus* spp. (I) |  |  | Macacos de nariz grande |  |
-| *Semnopithecus ajax* (I) |  |  | Langur cinzento de Cachemira |  |
+| *Semnopithecus ajax* (I) |  |  | Langur cinzento de Caxemira |  |
 | *Semnopithecus dussumieri* (I) |  |  | Langur cinzento das planícies |  |
 | *Semnopithecus entellus* (I) |  |  | Langur comum |  |
 | *Semnopithecus hector* (I) |  |  | Langur pequeno |  |
-| *Semnopithecus hypoleucos* (I) |  |  | Langur cinzento de pés negros / Langur do Malabar |  |
+| *Semnopithecus hypoleucos* (I) |  |  | Langur cinzento de pés negros/langur do Malabar |  |
 | *Semnopithecus priam* (I) |  |  | Langur cinzento |  |
 | *Semnopithecus schistaceus* (I) |  |  | Langur cinzento de pés claros |  |
 | *Simias concolor* (I) |  |  | Langur de cauda de porco |  |
@@ -438,7 +440,7 @@ c) «fa» é utilizada para designar uma forma.
 | *Trachypithecus poliocephalus* (II) |  |  | Langur de cabeça branca |  |
 | *Trachypithecus shortridgei* (I) |  |  | Langur de Shortridge |  |
 | **Cheirogaleidae** |  |  |  | **Queirogaleídeos** |
-| *Cheirogaleidae* spp. (I) |  |  | Lémures rato |  |
+| *Cheirogaleidae* spp. (I) |  |  | Lémures-rato |  |
 | **Daubentoniidae** |  |  |  | **Daubentonídeos** |
 | *Daubentonia madagascariensis* (I) |  |  | Aye-aye |  |
 | **Hominidae** |  |  |  | **Hominídeos** |
@@ -469,22 +471,22 @@ c) «fa» é utilizada para designar uma forma.
 | *PROBOSCIDEA* |  |  |  |  |
 | **Elephantidae** |  |  |  | **Elefantídeos** |
 | *Elephas maximus* (I) |  |  | Elefante asiático |  |
-| *Loxodonta africana* (I) (excepto para as populações do Botswana, Namíbia, África do Sul e Zimbabwe, que são incluídas no anexo B) | *Loxodonta africana* (II) (apenas as populações do Botswana, Namíbia, África do Sul e Zimbabwe [(^6^)](http://publications.europa.eu/resource/cellar/021e3b61-eec1-4ee5-a039-8baad695356f.0018.02/DOC_1#E0015); as restantes populações estão incluídas no anexo A) |  | Elefante africano |  |
+| *Loxodonta africana*(I) (excepto para as populações do Botswana, Namíbia, África do Sul e Zimbabwe, que são incluídas no anexo B) | *Loxodonta africana* (II) (apenas as populações do Botswana, Namíbia, África do Sul e Zimbabwe [(^6^)](http://publications.europa.eu/resource/cellar/dae0c36c-9884-44be-98a1-f1010b93bbc3.0018.03/DOC_1#E0015); as restantes populações estão incluídas no anexo A) |  | Elefante africano |  |
 | *RODENTIA* |  |  |  |  |
 | **Chinchillidae** |  |  |  | **Chinchilídeos** |
-| *Chinchilla* spp. (I) (os espécimes da forma doméstica não são abrangidos pelo presente regulamento) |  |  | Chinchilas |  |
+| *Chinchilla* spp.(I) (Os espécimes da forma doméstica não são abrangidos pelo presente regulamento) |  |  | Chinchilas |  |
 | **Cuniculidae** |  |  |  | **Cuniculídeos** |
 |  |  | *Cuniculus paca* (III Honduras) | Paca |  |
 | **Dasyproctidae** |  |  |  | **Dasiproctídeos** |
 |  |  | *Dasyprocta punctata* (III Honduras) | Agouti |  |
 | **Erethizontidae** |  |  |  | **Eretizontídeos** |
-|  |  | *Sphiggurus mexicanus* (III Honduras) | Porco espinho cabeludo do México |  |
-|  |  | *Sphiggurus spinosus* (III Uruguai) | Porco espinho cabeludo do Paraguai |  |
+|  |  | *Sphiggurus mexicanus* (III Honduras) | Porco-espinho cabeludo do México |  |
+|  |  | *Sphiggurus spinosus* (III Uruguai) | Porco-espinho cabeludo do Paraguai |  |
 | **Hystricidae** |  |  |  | **Histricídeos** |
-| ***Hystrix cristata*** |  |  | Porco espinho africano |  |
+| ***Hystrix cristata*** |  |  | Porco-espinho africano |  |
 | **Muridae** |  |  |  | **Murídeos** |
 | *Leporillus conditor* (I) |  |  | Rato arquitecto |  |
-| *Pseudomys fieldi praeconis* (I) |  |  | Rato da Baía dos Tubarões |  |
+| *Pseudomys fieldi praeconis* (I) |  |  | Rato da baía dos Tubarões |  |
 | *Xeromys myoides* (I) |  |  | Falso rato de água |  |
 | *Zyzomys pedunculatus* (I) |  |  | Rato de cauda grossa |  |
 | **Sciuridae** |  |  |  | **Sciurídeos** |
@@ -494,30 +496,29 @@ c) «fa» é utilizada para designar uma forma.
 |  | *Ratufa* spp. (II) |  | Esquilo gigante |  |
 |  |  | *Sciurus deppei* (III Costa Rica) | Esquilo de Deppe |  |
 | *SCANDENTIA* |  |  |  |  |
-|  |  | SCANDENTIA spp. (II) |  | **Tupaias** |
+|  |  | Scandentia spp. (II) |  | Tupaias |
 | *SIRENIA* |  |  |  |  |
 | **Dugongidae** |  |  |  | **Dugongídeos** |
 | *Dugong dugon* (I) |  |  | Dugongo |  |
 | **Trichechidae** |  |  |  | **Triquequídeos** |
 | Trichechidae spp. (I/II) (*Trichechus inunguis* e *Trichechus manatus* são incluídas no anexo I. *Trichechus senegalensis* é incluída no anexo II) |  |  | Manatins |  |
-| ***AVES*** |  |  |  | Aves |
+| ***AVES*** |  |  |  | AVES |
 | *ANSERIFORMES* |  |  |  |  |
 | **Anatidae** |  |  |  | **Anatídeos** |
-| *Anas aucklandica* (I) |  |  | Marrequinho das Ilhas Auckland |  |
+| *Anas aucklandica* (I) |  |  | Marrequinho das ilhas Auckland |  |
 |  | *Anas bernieri* (II) |  | Marrequinho de Madagáscar |  |
 | *Anas chlorotis* (I) |  |  | Marrequinho castanho |  |
 |  | *Anas formosa* (II) |  | Pato de Baikal |  |
 | *Anas laysanensis* (I) |  |  | Pato de Laysan |  |
-| *Anas nesiotis* (I) |  |  | Marreco da Ilha Campbell |  |
-| *Anas oustaleti* (I) |  |  | Pato das Ilhas Marianas |  |
+| *Anas nesiotis* (I) |  |  | Marreco da ilha Campbell |  |
 | ***Anas querquedula*** |  |  | Marreco comum |  |
 | *Asarcornis scutulata* (I) |  |  | Pato de asas brancas |  |
 | *Aythya innotata* |  |  | Zarro de Madagáscar |  |
 | ***Aythya nyroca*** |  |  | Zarro castanho |  |
 | *Branta canadensis leucopareia* (I) |  |  | Ganso do Canadá das Ilhas Aleutas |  |
-| ***Branta ruficollis* (II)** |  |  | Ganso de pescoço ruivo |  |
+| ***Branta ruficollis*** (II) |  |  | Ganso de pescoço ruivo |  |
 | *Branta sandvicensis* (I) |  |  | Ganso do Havai |  |
-|  |  | *Cairina moschata* (III Honduras) | Pato mudo |  |
+|  |  | *Cairina moschata* (III Honduras) | Pato-mudo |  |
 |  | *Coscoroba coscoroba* (II) |  | Cisne Coscoroba |  |
 |  | *Cygnus melancoryphus* (II) |  | Cisne de pescoço negro |  |
 |  | *Dendrocygna arborea* (II) |  | Pato arborícola das Caraíbas |  |
@@ -525,13 +526,13 @@ c) «fa» é utilizada para designar uma forma.
 |  |  | *Dendrocygna bicolor* (III Honduras) | Pato arborícola fulvo |  |
 | *Mergus octosetaceus* |  |  | Merganso do Brasil |  |
 |  | *Oxyura jamaicensis* |  | Pato de rabo alçado americano |  |
-| *Oxyura leucocephala* (II) |  |  | Pato de rabo alçado de cabeça branca |  |
-| *Rhodonessa caryophyllacea* (possivelmente extinta) (I) |  |  | Pato de cabeça rosada |  |
+| ***Oxyura leucocephala (II)*** |  |  | Pato de rabo alçado de cabeça branca |  |
+| *Rhodonessa caryophyllacea*(possivelmente extinta) (I) |  |  | Pato de cabeça rosada |  |
 |  | *Sarkidiornis melanotos* (II) |  | Pato de bico nodoso |  |
 | *Tadorna cristata* |  |  | Pato de crista |  |
 | *APODIFORMES* |  |  |  |  |
 | **Trochilidae** |  |  |  | **Troquilídeos** |
-|  | Trochilidae spp. (II) (excepto para as espécies incluídas no anexo A) |  | Colibris |  |
+|  | Trochilidae spp.(II) (excepto para as espécies incluídas no anexo A) |  | Colibris |  |
 | *Glaucis dohrnii* (I) |  |  | Colibri de Dohrn |  |
 | *CHARADRIIFORMES* |  |  |  |  |
 | **Burhinidae** |  |  |  | **Burrinídeos** |
@@ -550,32 +551,32 @@ c) «fa» é utilizada para designar uma forma.
 | **Balaenicipitidae** |  |  |  | **Balaenicipitídeos** |
 |  | *Balaeniceps rex* (II) |  | Bico de sapato |  |
 | **Ciconiidae** |  |  |  | **Ciconídeos** |
-| *Ciconia boyciana* (I) |  |  | Cegonha de bico nego |  |
-| ***Ciconia nigra* (II)** |  |  | Cegonha negra |  |
+| *Ciconia boyciana* (I) |  |  | Cegonha de bico negro |  |
+| ***Ciconia nigra (II)*** |  |  | Cegonha negra |  |
 | *Ciconia stormi* |  |  | Cegonha de Storm |  |
 | *Jabiru mycteria* (I) |  |  | Jabiru |  |
 | *Leptoptilos dubius* |  |  | Marabu indiano |  |
 | *Mycteria cinerea* (I) |  |  | Cegonha leitosa |  |
 | **Phoenicopteridae** |  |  |  | **Foenicopterídeos** |
 |  | Phoenicopteridae spp. (II) (excepto para as espécies incluídas no anexo A) |  | Flamingos |  |
-| ***Phoenicopterus ruber* (II)** |  |  | Flamingo Comum |  |
+| ***Phoenicopterus ruber (II)*** |  |  | Flamingo Comum |  |
 | **Threskiornithidae** |  |  |  | **Tresquiornitídeos** |
 |  | *Eudocimus ruber* (II) |  | Íbis escarlate |  |
 | *Geronticus calvus* (II) |  |  | Íbis calvo |  |
 | *Geronticus eremita* (I) |  |  | Íbis eremita |  |
 | *Nipponia nippon* (I) |  |  | Íbis branco do Japão |  |
-| ***Platalea leucorodia* (II)** |  |  | Colhereiro europeu |  |
+| ***Platalea leucorodia (II)*** |  |  | Colhereiro europeu |  |
 | *Pseudibis gigantea* |  |  | Íbis gigante |  |
 | *COLUMBIFORMES* |  |  |  |  |
 | **Columbidae** |  |  |  | **Columbídeos** |
 | *Caloenas nicobarica* (I) |  |  | Pombo de Nicobar |  |
-| *Claravis godefrida* |  |  | Pombo espelho |  |
+| *Claravis godefrida* |  |  | Pombo-espelho |  |
 | ***Columba livia*** |  |  | Pombo das rochas |  |
 | *Ducula mindorensis* (I) |  |  | Pombo imperial de Mindoro |  |
 |  | *Gallicolumba luzonica* (II) |  | Rola apunhalada |  |
 |  | *Goura* spp. (II) |  | Pombo coroado |  |
 | *Leptotila wellsi* |  |  | Rola de Granada |  |
-|  |  | *Nesoenas mayeri* (III Maurícias) | Paloma de Maurício |  |
+|  |  | *Nesoenas mayeri* (III Maurícias) | Pombo das Maurícias |  |
 | ***Streptopelia turtur*** |  |  | Rola brava |  |
 | *CORACIIFORMES* |  |  |  |  |
 | **Bucerotidae** |  |  |  | **Bucerotídeos** |
@@ -592,89 +593,86 @@ c) «fa» é utilizada para designar uma forma.
 | *Rhyticeros subruficollis* (I) |  |  | Calau de garganta plana |  |
 | *CUCULIFORMES* |  |  |  |  |
 | **Musophagidae** |  |  |  | **Musofagídeos** |
-|  | *Tauraco* spp. (II) (excepto para as espécies incluídas no anexo A) |  | Turacos |  |
+|  | *Tauraco* spp.(II) (excepto para as espécies incluídas no anexo A) |  | Turacos |  |
 | *Tauraco bannermani* (II) |  |  | Turaco de Bannerman |  |
 | *FALCONIFORMES* |  |  |  | **Falconiformes** |
-|  | FALCONIFORMES spp. (II) (excepto para as espécies incluídas no anexo A e para uma espécie da família *Cathartidae* incluída no anexo C; as outras espécies dessa família não são incluídas nos anexos do presente regulamento) |  | Aves de rapina diurnas |  |
+|  | Falconiformes spp. (II) (excepto para as espécies incluídas no anexo A e para uma espécie da família *Cathartidae* incluída no anexo C; as outras espécies dessa família não são incluídas nos anexos do presente regulamento) |  | Aves de rapina diurnas |  |
 | **Accipitridae** |  |  |  | **Acipitrídeos** |
-| ***Accipiter brevipes* (II)** |  |  | Gavião grego |  |
-| ***Accipiter gentilis* (II)** |  |  | Açor |  |
-| ***Accipiter nisus* (II)** |  |  | Gavião |  |
-| ***Aegypius monachus* (II)** |  |  | Abutre negro |  |
+| ***Accipiter brevipes (II)*** |  |  | Gavião grego |  |
+| ***Accipiter gentilis (II)*** |  |  | Açor |  |
+| ***Accipiter nisus (II)*** |  |  | Gavião |  |
+| ***Aegypius monachus (II)*** |  |  | Abutre negro |  |
 | *Aquila adalberti* (I) |  |  | Águia imperial ibérica |  |
-| ***Aquila chrysaetos* (II)** |  |  | Águia real |  |
-| ***Aquila clanga* (II)** |  |  | Águia gritadeira |  |
+| ***Aquila chrysaetos (II)*** |  |  | Águia real |  |
+| ***Aquila clanga (II)*** |  |  | Águia gritadeira |  |
 | *Aquila heliaca* (I) |  |  | Águia imperial |  |
-| ***Aquila pomarina* (II)** |  |  | Águia pomarina |  |
-| ***Buteo buteo* (II)** |  |  | Águia de asa redonda |  |
-| ***Buteo lagopus* (II)** |  |  | Buteo calçado |  |
-| ***Buteo rufinus* (II)** |  |  | Buteo mouro |  |
+| ***Aquila pomarina (II)*** |  |  | Águia pomarina |  |
+| ***Buteo buteo (II)*** |  |  | Águia de asa redonda |  |
+| ***Buteo lagopus (II)*** |  |  | Buteo calçado |  |
+| ***Buteo rufinus (II)*** |  |  | Buteo mouro |  |
 | *Chondrohierax uncinatus wilsonii* (I) |  |  | Águia de Wilson |  |
-| ***Circaetus gallicus* (II)** |  |  | Águia cobreira |  |
-| ***Circus aeruginosus* (II)** |  |  | Águia sapeira |  |
-| ***Circus cyaneus* (II)** |  |  | Tartaranhão azulado |  |
-| ***Circus macrourus* (II)** |  |  | Tartaranhão de peito branco |  |
-| ***Circus pygargus* (II)** |  |  | Tartaranhão caçador |  |
-| ***Elanus caeruleus* (II)** |  |  | Peneireiro cinzento |  |
+| ***Circaetus gallicus (II)*** |  |  | Águia cobreira |  |
+| ***Circus aeruginosus (II)*** |  |  | Águia sapeira |  |
+| ***Circus cyaneus (II)*** |  |  | Tartaranhão azulado |  |
+| ***Circus macrourus (II)*** |  |  | Tartaranhão de peito branco |  |
+| ***Circus pygargus (II)*** |  |  | Tartaranhão caçador |  |
+| ***Elanus caeruleus (II)*** |  |  | Peneireiro cinzento |  |
 | *Eutriorchis astur* (II) |  |  | Águia das serpentes de Madagáscar |  |
-| ***Gypaetus barbatus* (II)** |  |  | Quebra-ossos |  |
-| ***Gyps fulvus* (II)** |  |  | Grifo |  |
+| ***Gypaetus barbatus (II)*** |  |  | Quebra-ossos |  |
+| ***Gyps fulvus (II)*** |  |  | Grifo |  |
 | *Haliaeetus* spp. (I/II) (a espécie *Haliaeetus albicilla* consta do anexo I, as restantes espécies constam do anexo II) |  |  | Pigargos |  |
 | *Harpia harpyja* (I) |  |  | Águia harpia |  |
-| ***Hieraaetus fasciatus* (II)** |  |  | Águia de Bonelli |  |
-| ***Hieraaetus pennatus* (II)** |  |  | Águia calçada |  |
+| ***Hieraaetus fasciatus (II)*** |  |  | Águia de Bonelli |  |
+| ***Hieraaetus pennatus (II)*** |  |  | Águia calçada |  |
 | *Leucopternis occidentalis* (II) |  |  | Açor de costas cinzentas |  |
-| ***Milvus migrans* (II)** |  |  | Milhafre negro |  |
-| ***Milvus milvus* (II)** |  |  | Milhafre real |  |
-| ***Neophron percnopterus* (II)** |  |  | Abutre do Egipto |  |
-| ***Pernis apivorus* (II)** |  |  | Falcão abelheiro |  |
+| ***Milvus migrans (II))*** (excepto para a *Milvus migrans lineatus*, que é incluída no anexo B) |  |  | Milhafre negro |  |
+| ***Milvus milvus (II)*** |  |  | Milhafre real |  |
+| ***Neophron percnopterus (II)*** |  |  | Abutre do Egipto |  |
+| ***Pernis apivorus (II)*** |  |  | Falcão abelheiro |  |
 | *Pithecophaga jefferyi* (I) |  |  | Águia dos macacos das Filipinas |  |
 | **Cathartidae** |  |  |  | **Catartídeos** |
 | *Gymnogyps californianus* (I) |  |  | Condor da Califórnia |  |
-|  |  | *Sarcoramphus papa* (III Honduras) | Abutre rei |  |
+|  |  | *Sarcoramphus papa* (III Honduras) | Abutre-rei |  |
 | *Vultur gryphus* (I) |  |  | Condor dos Andes |  |
 | **Falconidae** |  |  |  | **Falconídeos** |
-| *Falco araeus* (I) |  |  | Peneireiro das Seychelles |  |
-| ***Falco biarmicus* (II)** |  |  | Falcão borni |  |
-| ***Falco cherrug* (II)** |  |  | Falcão sacre |  |
-| ***Falco columbarius* (II)** |  |  | Esmerilhão |  |
-| ***Falco eleonorae* (II)** |  |  | Falcão da rainha |  |
+| *Falco araeus* (I) |  |  | Peneireiro das Seicheles |  |
+| ***Falco biarmicus (II)*** |  |  | Falcão borni |  |
+| ***Falco cherrug (II)*** |  |  | Falcão sacre |  |
+| ***Falco columbarius (II)*** |  |  | Esmerilhão |  |
+| ***Falco eleonorae (II)*** |  |  | Falcão da rainha |  |
 | *Falco jugger* (I) |  |  | Falcão Laggar |  |
-| ***Falco naumanni* (II)** |  |  | Peneireiro das torres |  |
+| ***Falco naumanni (II)*** |  |  | Peneireiro das torres |  |
 | *Falco newtoni* (I) (apenas a população das Seicheles) |  |  | Peneireiro de Aldabra |  |
 | *Falco pelegrinoides* (I) |  |  | Falcão da Berbéria |  |
-| *Falco peregrinus* (I) |  |  | Falcão peregrino |  |
-| *Falco punctatus* (I) |  |  | Peneireiro das Ilhas Maurícias |  |
+| *Falco peregrinus* (I) |  |  | Falcão-peregrino |  |
+| *Falco punctatus* (I) |  |  | Peneireiro das ilhas Maurícias |  |
 | *Falco rusticolus* (I) |  |  | Falcão gerifalte |  |
-| ***Falco subbuteo* (II)** |  |  | Falcão tagarote / Ógea |  |
-| ***Falco tinnunculus* (II)** |  |  | Peneireiro vulgar |  |
-| ***Falco vespertinus* (II)** |  |  | Falcão de pés vermelhos |  |
+| ***Falco subbuteo (II)*** |  |  | Falcão tagarote/Ógea |  |
+| ***Falco tinnunculus (II)*** |  |  | Peneireiro vulgar |  |
+| ***Falco vespertinus (II)*** |  |  | Falcão de pés vermelhos |  |
 | **Pandionidae** |  |  |  | **Pandionídeos** |
-| ***Pandion haliaetus* (II)** |  |  | Águia pesqueira |  |
+| ***Pandion haliaetus (II)*** |  |  | Águia pesqueira |  |
 | *GALLIFORMES* |  |  |  |  |
 | **Cracidae** |  |  |  | **Cracídeos** |
-|  |  | *Crax fasciolata* |  | Mutum de penacho / Mutum pinima |
-|  | *Crax alberti* (III Colômbia) |  |  | Mutum de bico azul |
-|  | *Crax blumenbachii* (I) |  |  | Mutum de bico vermelho |
-|  |  |  | *Crax daubentoni* (III Colômbia) | Mutum de bico amarelo |
-|  |  |  | *Crax globulosa* (III Colômbia) | Mutum de fava |
-|  |  |  | *Crax rubra* (III Colômbia, Costa Rica, Guatemala e Honduras) | Mutum grande |
-|  | *Mitu mitu* (I) |  |  | Mutum de Alagoas |
-|  | *Oreophasis derbianus* (I) |  |  | Mutum cornudo |
-|  |  |  | *Ortalis vetula* (III Guatemala / Honduras) | Chachalaca |
-|  |  |  | *Pauxi pauxi* (III Colômbia) | Mutum de capacete |
-|  | *Penelope albipennis* (I) |  |  | Guan de asas brancas |
-|  |  |  | *Penelope purpurascens* (III Honduras) | Jacu |
-|  |  |  | *Penelopina nigra* (III Guatemala) | Guan das montanhas |
-|  | *Pipile jacutinga* (I) |  |  | Jacutinga |
-|  | *Pipile pipile* (I) |  |  | Jacupara |
+| *Crax alberti* (III Colômbia) |  |  | Mutum de bico azul |  |
+| *Crax blumenbachii* (I) |  |  | Mutum de bico vermelho |  |
+|  |  | *Crax daubentoni* (III Colômbia) | Mutum de bico amarelo |  |
+|  | *Crax fasciolata* |  | Mutum de penacho/Mutum pinima |  |
+|  |  | *Crax globulosa* (III Colômbia) | Mutum de fava |  |
+|  |  | *Crax rubra* (III Colômbia, Costa Rica, Guatemala e Honduras) | Mutum grande |  |
+| *Mitu mitu* (I) |  |  | Mutum de Alagoas |  |
+| *Oreophasis derbianus* (I) |  |  | Mutum cornudo |  |
+|  |  | *Ortalis vetula* (III Guatemala/Honduras) | Chachalaca |  |
+|  |  | *Pauxi pauxi* (III Colômbia) | Mutum de capacete |  |
+| *Penelope albipennis* (I) |  |  | Guan de asas brancas |  |
+|  |  | *Penelope purpurascens* (III Honduras) | Jacu |  |
+|  |  | *Penelopina nigra* (III Guatemala) | Guan das montanhas |  |
+| *Pipile jacutinga* (I) |  |  | Jacutinga |  |
+| *Pipile pipile* (I) |  |  | Jacupara |  |
 | **Megapodiidae** |  |  |  | **Megapodiídeos** |
 | *Macrocephalon maleo* (I) |  |  | Maleo |  |
 | **Phasianidae** |  |  |  | **Fasianídeos** |
-|  |  | *Arborophila campbelli* (III Malásia) | Perdiz de peito cinzento |  |
-|  |  | *Arborophila charltonii* (III Malásia) | Perdiz de pescoço manchado |  |
 |  | *Argusianus argus* (II) |  | Faisão argos |  |
-|  |  | *Caloperdix oculeus* (III Malásia) | Perdiz ferrugínea |  |
 | *Catreus wallichii* (I) |  |  | Faisão de Wallich |  |
 | *Colinus virginianus ridgwayi* (I) |  |  | Codorniz da Virgínia |  |
 | *Crossoptilon crossoptilon* (I) |  |  | Faisão branco da Manchúria |  |
@@ -685,26 +683,19 @@ c) «fa» é utilizada para designar uma forma.
 | *Lophophorus lhuysii* (I) |  |  | Faisão monal da China |  |
 | *Lophophorus sclateri* (I) |  |  | Faisão monal de Sclater |  |
 | *Lophura edwardsi* (I) |  |  | Faisão de Edward |  |
-|  |  | *Lophura erythrophthalma* (III Malásia) | Faisão sem crista |  |
 |  | *Lophura hatinhensis* |  | Faisão do Vietname |  |
-|  |  | *Lophura ignita* (III Malásia) | Faisão de crista |  |
 | *Lophura imperialis* (I) |  |  | Faisão imperial |  |
 | *Lophura swinhoii* (I) |  |  | Faisão de Swinhoe |  |
-|  |  | *Melanoperdix niger* (III Malásia) | Perdiz negra |  |
 |  |  | *Meleagris ocellata* (III Guatemala) | Peru ocelado |  |
 | *Odontophorus strophium* |  |  | Codorniz dos bosques de gola |  |
-| *Ophrysia superciliosa* |  |  | Codorniz do Himalaia |  |
+| *Ophrysia superciliosa* |  |  | Codorniz dos Himalaias |  |
 |  | *Pavo muticus* (II) |  | Pavão verde |  |
 |  | *Polyplectron bicalcaratum* (II) |  | Faisão esporeiro cinzento |  |
 |  | *Polyplectron germaini* (II) |  | Faisão esporeiro de Germain |  |
-|  |  | *Polyplectron inopinatum* (III Malásia) | Faisão esporeiro de montanha |  |
 |  | *Polyplectron malacense* (II) |  | Faisão esporeiro da Malásia |  |
 | *Polyplectron napoleonis* (I) |  |  | Faisão esporeiro de Palawan |  |
 |  | *Polyplectron schleiermacheri* (II) |  | Faisão esporeiro de Bornéu |  |
 | *Rheinardia ocellata* (I) |  |  | Faisão argos de crista |  |
-|  |  | *Rhizothera dulitensis* (III Malásia) | Codorniz de Hose |  |
-|  |  | *Rhizothera longirostris* (III Malásia) | Codorniz de bico comprido |  |
-|  |  | *Rollulus rouloul* (III Malásia) | Rul rul |  |
 | *Syrmaticus ellioti* (I) |  |  | Faisão de Elliot |  |
 | *Syrmaticus humiae* (I) |  |  | Faisão de Hume |  |
 | *Syrmaticus mikado* (I) |  |  | Faisão Mikado |  |
@@ -719,8 +710,8 @@ c) «fa» é utilizada para designar uma forma.
 | **Gruidae** |  |  |  | **Grouídeos** |
 |  | Gruidae spp. (II) (excepto para as espécies incluídas no anexo A) |  | Grous |  |
 | *Grus americana* (I) |  |  | Grou branco da América |  |
-| *Grus canadensis (I/II)* (a espécie é incluída no anexo II mas as subespécies *Grus canadensis nesiotes* e *Grus canadensis pulla* constam do anexo I) |  |  | Grou do Canadá |  |
-| ***Grus grus* (II)** |  |  | Grou comum |  |
+| *Grus canadensis (I/II)*(a espécie é incluída no anexo II mas as subespécies *Grus canadensis nesiotes* e *Grus canadensis pulla* constam do anexo I) |  |  | Grou do Canadá |  |
+| ***Grus grus (II)*** |  |  | Grou comum |  |
 | *Grus japonensis* (I) |  |  | Grou da Manchúria |  |
 | *Grus leucogeranus* (I) |  |  | Grou siberiano |  |
 | *Grus monacha* (I) |  |  | Grou monge |  |
@@ -729,14 +720,14 @@ c) «fa» é utilizada para designar uma forma.
 | **Otididae** |  |  |  | **Otidídeos** |
 |  | Otididae spp. (II) (excepto para as espécies incluídas no anexo A) |  | Abetardas |  |
 | *Ardeotis nigriceps* (I) |  |  | Abetarda indiana grande |  |
-| *Chlamydotis macqueenii* (I) |  |  | Abetarda moura de Macqueen |  |
+| *Chlamydotis macqueenii* (I) |  |  | Abetarda moura de MacQueen |  |
 | *Chlamydotis undulata* (I) |  |  | Houbara |  |
 | *Houbaropsis bengalensis* (I) |  |  | Abetarda de Bengala |  |
-| ***Otis tarda* (II)** |  |  | Abetarda comum |  |
+| ***Otis tarda (II)*** |  |  | Abetarda comum |  |
 | *Sypheotides indicus* (II) |  |  | Abetarda indiana pequena |  |
-| ***Tetrax tetrax* (II)** |  |  | Sisão |  |
+| ***Tetrax tetrax (II)*** |  |  | Sisão |  |
 | **Rallidae** |  |  |  | **Ralídeos** |
-| *Gallirallus sylvestris* (I) |  |  | Frango de água da Ilha Lord Howe |  |
+| *Gallirallus sylvestris* (I) |  |  | Frango de água da ilha Lord Howe |  |
 | **Rhynochetidae** |  |  |  | **Rinoquetídeos** |
 | *Rhynochetos jubatus* (I) |  |  | Cagu |  |
 | *PASSERIFORMES* |  |  |  |  |
@@ -766,13 +757,14 @@ c) «fa» é utilizada para designar uma forma.
 | **Icteridae** |  |  |  | **Icterídeos** |
 | *Xanthopsar flavus* (I) |  |  | Pássaro negro de capuz amarelo |  |
 | **Meliphagidae** |  |  |  | **Melifagídeos** |
-| *Lichenostomus melanops cassidix* (I) |  |  | Melifagídeo de capacete |  |
+| *Lichenostomus melanops cassidix* (I) |  |  | Melifagideo de capacete |  |
 | **Muscicapidae** |  |  |  | **Muscicapídeos** |
 | *Acrocephalus rodericanus* (III Maurícias) |  |  | Felosa dos arbustos de Rodrigues |  |
-|  | *Cyornis ruckii* (II) |  | Papa moscas azul de Ruck |  |
+|  | *Cyornis ruckii* (II) |  | Papa-moscas azul de Ruck |  |
 | *Dasyornis broadbenti litoralis* (possivelmente extinta) (I) |  |  | Pássaro de pêlo castanho |  |
 | *Dasyornis longirostris* (I) |  |  | Felosa ruiva do Oeste |  |
-|  | *Garrulax canorus* (II) |  | Tordo ruidoso canoro |  |
+|  | *Garrulax canorus* (II) |  | Tordo ruidoso canoro da China |  |
+|  | *Garrulax taewanus* (II) |  | Tordo ruidoso canoro de Taiwan |  |
 |  | *Leiothrix argentauris* (II) |  | Rouxinol da China |  |
 |  | *Leiothrix lutea* (II) |  | Rouxinol do Japão |  |
 |  | *Liocichla omeiensis* (II) |  | Rouxinol de Omei Shan |  |
@@ -795,11 +787,11 @@ c) «fa» é utilizada para designar uma forma.
 | *Zosterops albogularis* (I) |  |  | Pássaro de lunetas de peito branco |  |
 | *PELECANIFORMES* |  |  |  |  |
 | **Fregatidae** |  |  |  | **Fregatídeos** |
-| *Fregata andrewsi* (I) |  |  | Fragata da Ilha Christmas |  |
+| *Fregata andrewsi* (I) |  |  | Fragata da ilha Christmas |  |
 | **Pelecanidae** |  |  |  | **Pelecanídeos** |
 | *Pelecanus crispus* (I) |  |  | Pelicano frisado |  |
 | **Sulidae** |  |  |  | **Sulídeos** |
-| *Papasula abbotti* (I) |  |  | Ganso patola de Abbott |  |
+| *Papasula abbotti* (I) |  |  | Ganso-patola de Abbott |  |
 | *PICIFORMES* |  |  |  |  |
 | **Capitonidae** |  |  |  | **Capitunídeos** |
 |  |  | *Semnornis ramphastinus* (III Colômbia) | Tucano barbudo |  |
@@ -823,10 +815,10 @@ c) «fa» é utilizada para designar uma forma.
 | *PROCELLARIIFORMES* |  |  |  |  |
 | **Diomedeidae** |  |  |  | **Diomedeídeos** |
 | *Phoebastria albatrus* (I) |  |  | Albatroz de cauda curta |  |
-| *PSITTACIFORMES* |  |  |  | **Psitacídeos / Bicos curvos** |
-|  | PSITTACIFORMES spp. (II) (excepto para as espécies incluídas no anexo A e excluindo as espécies *Agapornis roseicollis, Melopsittacus undulatus, Nymphicus hollandicus* e *Psittacula krameri*, que não são incluídas nos anexos do presente regulamento) |  | Papagaios, etc. |  |
+| *PSITTACIFORMES* |  |  |  | **Psitacídeos/Bicos curvos** |
+|  | Psittaciformes spp. (II) (excepto para as espécies incluídas no anexo A e excluindo as espécies *Agapornis roseicollis*, *Melopsittacus undulatus*, *Nymphicus hollandicus* e *Psittacula krameri*, que não são incluídas nos anexos do presente regulamento) |  | Papagaios, etc. |  |
 | **Cacatuidae** |  |  |  | **Cacatuídeos** |
-| *Cacatua goffini* (I) |  |  | Catatua de Goffini |  |
+| *Cacatua goffiniana* (I) |  |  | Catatua de Goffini |  |
 | *Cacatua haematuropygia* (I) |  |  | Catatua das Filipinas |  |
 | *Cacatua moluccensis* (I) |  |  | Catatua das Molucas |  |
 | *Cacatua sulphurea* (I) |  |  | Catatua de crista amarela |  |
@@ -889,27 +881,27 @@ c) «fa» é utilizada para designar uma forma.
 |  | *Spheniscus demersus* (II) |  | Pinguim de Angola |  |
 | *Spheniscus humboldti* (I) |  |  | Pinguim de Humboldt |  |
 | *STRIGIFORMES* |  |  |  | **Estrigiformes** |
-|  | STRIGIFORMES spp. (II) (excepto para as espécies incluídas no anexo A) |  | Mochos e Corujas |  |
+|  | Strigiformes spp. (II) (excepto para as espécies incluídas no anexo A) |  | Mochos e corujas |  |
 | **Strigidae** |  |  |  | **Strigídeos** |
-| ***Aegolius funereus* (II)** |  |  | Mocho de Tengmalm |  |
-| ***Asio flammeus* (II)** |  |  | Coruja do nabal |  |
-| ***Asio otus* (II)** |  |  | Bufo pequeno de orelhas |  |
-| ***Athene noctua* (II)** |  |  | Mocho galego |  |
-| ***Bubo bubo* (II)** |  |  | Bufo real |  |
-| ***Glaucidium passerinum* (II)** |  |  | Mocho pigmeu |  |
+| ***Aegolius funereus (II)*** |  |  | Mocho de Tengmalm |  |
+| ***Asio flammeus (II)*** |  |  | Coruja do nabal |  |
+| ***Asio otus (II)*** |  |  | Bufo pequeno de orelhas |  |
+| ***Athene noctua (II)*** |  |  | Mocho galego |  |
+| ***Bubo bubo (II)*** (excepto para a *Bubo bubo bengalensis*, que é incluída no anexo B) |  |  | Bufo real |  |
+| ***Glaucidium passerinum (II)*** |  |  | Mocho pigmeu |  |
 | *Heteroglaux blewitti* (I) |  |  | Mocho das florestas |  |
 | *Mimizuku gurneyi* (I) |  |  | Mocho de Gurney |  |
 | *Ninox natalis* (I) |  |  | Coruja lavradora das Molucas |  |
 | *Ninox novaeseelandiae undulata* (I) |  |  | Coruja lavradora de Norfolk |  |
-| ***Nyctea scandiaca* (II)** |  |  | Coruja das neves |  |
+| ***Nyctea scandiaca (II)*** |  |  | Coruja das neves |  |
 | *Otus ireneae* (II) |  |  | Mocho de orelhas de Sokoke |  |
-| ***Otus scops* (II)** |  |  | Mocho de orelhas |  |
-| ***Strix aluco* (II)** |  |  | Coruja do mato / Mocho nival |  |
-| ***Strix nebulosa* (II)** |  |  | Coruja lapónica |  |
-| ***Strix uralensis* (II)** |  |  | Coruja dos Urais |  |
-| ***Surnia ulula* (II)** |  |  | Coruja gavião |  |
+| ***Otus scops (II)*** |  |  | Mocho de orelhas |  |
+| ***Strix aluco (II)*** |  |  | Coruja do mato/Mocho nival |  |
+| ***Strix nebulosa (II)*** |  |  | Coruja lapónica |  |
+| ***Strix uralensis (II)*** (excepto para a *Strix uralensis davidi*, que é incluída no anexo B) |  |  | Coruja dos Urais |  |
+| ***Surnia ulula (II)*** |  |  | Coruja-gavião |  |
 | **Tytonidae** |  |  |  | **Titonídeos** |
-| ***Tyto alba* (II)** |  |  | Coruja das Torres |  |
+| ***Tyto alba (II)*** |  |  | Coruja das Torres |  |
 | *Tyto soumagnei* (I) |  |  | Coruja de Madagáscar |  |
 | *STRUTHIONIFORMES* |  |  |  |  |
 | **Struthionidae** |  |  |  | **Estrutionídeos** |
@@ -920,23 +912,23 @@ c) «fa» é utilizada para designar uma forma.
 | *TROGONIFORMES* |  |  |  |  |
 | **Trogonidae** |  |  |  | **Trogonídeos** |
 | *Pharomachrus mocinno* (I) |  |  | Quetzal |  |
-| ***REPTILIA*** |  |  |  | **Répteis** |
+| ***REPTILIA*** |  |  |  | RÉPTEIS |
 | *CROCODYLIA* |  |  |  | **Crocodilos, caimões, aligatores** |
-|  | CROCODYLIA spp. (II) (excepto para as espécies incluídas no anexo A) |  | Crocodilos e caimões |  |
-| **Alligatoridae** |  |  |  | **Alligatorídeos** |
+|  | Crocodylia spp. (II) (excepto para as espécies incluídas no anexo A) |  | Crocodilos e caimões |  |
+| ***Alligatoridae*** |  |  |  | **Alligatorídeos** |
 | *Alligator sinensis* (I) |  |  | Aligator da China |  |
-| *Caiman crocodilus apaporiensis* (I) |  |  | Aligator do Rio Apaporis |  |
+| *Caiman crocodilus apaporiensis* (I) |  |  | Aligator do rio Apaporis |  |
 | *Caiman latirostris* (I) (excepto para a população da Argentina, que é incluída no anexo B) |  |  | Jacaré de focinho longo |  |
 | *Melanosuchus niger* (I) (excepto para a população do Brasil, que é incluída no anexo B, e para a população do Equador, que é incluída no anexo B e é sujeita a uma quota anual de exportação zero até à aprovação de uma quota anual de exportação pelo Secretariado CITES e pelo «*Crocodile Specialist Group*» da IUCN/SSC) |  |  | Caimão negro |  |
 | **Crocodylidae** |  |  |  | **Crocodilídeos** |
 | *Crocodylus acutus* (I) (excepto para a população de Cuba, que é incluída no anexo B) |  |  | Crocodilo americano |  |
 | *Crocodylus cataphractus* (I) |  |  | Falso gavial africano |  |
-| *Crocodylus intermedius* (I) |  |  | Crocodilo do Orenoco |  |
+| *Crocodylus intermedius* (I) |  |  | Crocodilo de Orenoco |  |
 | *Crocodylus mindorensis* (I) |  |  | Crocodilo das Filipinas |  |
-| *Crocodylus moreletii* (I) |  |  | Crocodilo de Morelet |  |
-| *Crocodylus niloticus* (I) [excepto para as populações do Botswana, Etiópia, Quénia, Madagáscar, Malawi, Moçambique, Namíbia, África do Sul, Uganda, República Unida da Tanzânia (com uma quota anual de exportação não superior a 1 600 espécimes selvagens, incluindo troféus de caça, além de espécimes criados em cativeiro), Zâmbia e Zimbabwe; essas populações são incluídas no anexo B] |  |  | Crocodilo do Nilo |  |
+| *Crocodylus moreletii* (I) (excepto para as populações do Belize e do México, que são incluídas no anexo B, com uma quota zero para os espécimes selvagens transaccionados para fins comerciais) |  |  | Crocodilo de Morelet |  |
+| *Crocodylus niloticus* (I) [excepto para as populações do Botswana, Egipto (sujeitas a uma quota zero para os espécimes selvagens transaccionados para fins comerciais), Etiópia, Quénia, Madagáscar, Malawi, Moçambique, Namíbia, África do Sul, Uganda, República Unida da Tanzânia (com uma quota anual de exportação não superior a 1 600 espécimes selvagens, incluindo troféus de caça, além de espécimes criados em cativeiro), Zâmbia e Zimbabwe; essas populações são incluídas no anexo B] |  |  | Crocodilo do Nilo |  |
 | *Crocodylus palustris* (I) |  |  | Crocodilo dos pântanos |  |
-| *Crocodylus porosus* (I) (excepto para as populações da Austrália, Indonésia e Papuásia-Nova Guiné, que são incluídas no anexo B) |  |  | Crocodilo poroso / Crocodilo dos estuários / Crocodilo marinho |  |
+| *Crocodylus porosus* (I) (excepto para as populações da Austrália, Indonésia e Papuásia-Nova Guiné, que são incluídas no anexo B) |  |  | Crocodilo poroso/Crocodilo dos estuários/Crocodilo marinho |  |
 | *Crocodylus rhombifer* (I) |  |  | Crocodilo de Cuba |  |
 | *Crocodylus siamensis* (I) |  |  | Crocodilo da Tailândia |  |
 | *Osteolaemus tetraspis* (I) |  |  | Crocodilo anão |  |
@@ -955,38 +947,47 @@ c) «fa» é utilizada para designar uma forma.
 | *Brookesia perarmata* (I) |  |  | Camaleão espinhoso pequeno |  |
 |  | *Calumma* spp. (II) |  | Camaleões de Madagáscar |  |
 |  | *Chamaeleo* spp. (II) (excepto para as espécies incluídas no anexo A) |  | Camaleões |  |
-| ***Chamaeleo chamaeleon* (II)** |  |  | Camaleão europeu |  |
+| ***Chamaeleo chamaeleon (II)*** |  |  | Camaleão europeu |  |
 |  | *Furcifer* spp. (II) |  | Camaleões de Madagáscar |  |
+|  | *Kinyongia* spp. (II) |  | Camaleões pequenos |  |
+|  | *Nadzikambia* spp. (II) |  | Camaleões pequenos |  |
 | **Cordylidae** |  |  |  | **Cordilídeos** |
 |  | *Cordylus* spp. (II) |  | Lagartos cintados |  |
-| **Gekkonidae** |  |  |  | **Geconídeos** |
-|  | *Cyrtodactylus serpensinsula* (II) |  | Geco da Ilha Serpente |  |
+| **Gekkonidae** |  |  |  | **Gekonídeos** |
+|  | *Cyrtodactylus serpensinsula* (II) |  | Geco da ilha Serpente |  |
 |  |  | *Hoplodactylus* spp. (III Nova Zelândia) | Gecos de dedos colados |  |
 |  |  | *Naultinus* spp. (III Nova Zelândia) | Gecos arborícolas da Nova Zelândia |  |
 |  | *Phelsuma* spp. (II) (excepto para as espécies incluídas no anexo A) |  | Gecos diurnos |  |
-| *Phelsuma guentheri* (II) |  |  | Geco diurno da Ilha Round |  |
+| *Phelsuma guentheri* (II) |  |  | Geco diurno da ilha Round |  |
 |  | *Uroplatus* spp. (II) |  | Gecos de caudas planas |  |
 | **Helodermatidae** |  |  |  | **Helodermatídeos** |
 |  | *Heloderma* spp. (II) (excepto para as subespécies incluídas no anexo A) |  | Lagarto de Gila |  |
 | *Heloderma horridum charlesbogerti* (I) |  |  | Lagarto de contas da Guatemala |  |
 | **Iguanidae** |  |  |  | **Iguanídeos** |
 |  | *Amblyrhynchus cristatus* (II) |  | Iguana marinha das Galápagos |  |
-| *Brachylophus* spp. (I) |  |  | Iguana das Ilhas Fiji |  |
+| *Brachylophus* spp. (I) |  |  | Iguana das ilhas Fiji |  |
 |  | *Conolophus* spp. (II) |  | Iguanas terrestres das Galápagos |  |
+|  | *Ctenosaura bakeri* (II) |  | Iguana de cauda de chicote de Utila |  |
+|  | *Ctenosaura oedirhina* (II) |  | Iguana de cauda de chicote de Roatan |  |
+|  | *Ctenosaura melanosterna* (II) |  | Iguana de cauda de chicote do vale do rio Aguan |  |
+|  | *Ctenosaura palearis* (II) |  | Iguana de cauda de chicote da Guatemala |  |
 | *Cyclura* spp. (I) |  |  | Iguanas terrestres |  |
 |  | *Iguana* spp. (II) |  | Iguanas |  |
+|  | *Phrynosoma blainvillii* (II) |  |  |  |
+|  | *Phrynosoma cerroense* (II) |  |  |  |
 |  | *Phrynosoma coronatum* (II) |  | Lagarto corredor de garganta laranja |  |
-| *Sauromalus varius* (I) |  |  | Chuckwalla da Ilha San Esteban |  |
+|  | *Phrynosoma wigginsi* (II) |  |  |  |
+| *Sauromalus varius* (I) |  |  | Chuckwalla da ilha San Esteban |  |
 | **Lacertidae** |  |  |  | **Lacertídeos** |
 | *Gallotia simonyi* (I) |  |  | Lagarto gigante de ferro |  |
-| ***Podarcis lilfordi* (II)** |  |  | Lagartixa das Baleares |  |
-| ***Podarcis pityusensis* (II)** |  |  | Lagartixa das paredes de Ibiza |  |
+| ***Podarcis lilfordi (II)*** |  |  | Lagartixa das Baleares |  |
+| ***Podarcis pityusensis (II)*** |  |  | Lagartixa das paredes de Ibiza |  |
 | **Scincidae** |  |  |  | **Scincídeos** |
 |  | *Corucia zebrata* (II) |  | Lagarto de cauda preênsil |  |
 | **Teiidae** |  |  |  | **Teiídeos** |
 |  | *Crocodilurus amazonicus* (II) |  | Lagarto dragão |  |
 |  | *Dracaena* spp. (II) |  | Lagartos caimão |  |
-|  | *Tupinambis* spp.(II) |  | Tegus |  |
+|  | *Tupinambis* spp. (II) |  | Tegus |  |
 | **Varanidae** |  |  |  | **Varanídeos** |
 |  | *Varanus* spp. (II) (excepto para as espécies incluídas no anexo A) |  | Varanos |  |
 | *Varanus bengalensis* (I) |  |  | Varano indiano |  |
@@ -1000,17 +1001,17 @@ c) «fa» é utilizada para designar uma forma.
 | *SERPENTES* |  |  |  | Cobras |
 | **Boidae** |  |  |  | **Boídeos** |
 |  | Boidae spp. (II) (excepto para as espécies incluídas no anexo A) |  | Gibóias |  |
-| *Acrantophis* spp. (I) |  |  | Gibóias de Madagáscar |  |
+| *Acrantophis* spp. (I) |  |  | Gibóia de Madagáscar |  |
 | *Boa constrictor occidentalis* (I) |  |  | Gibóia argentina |  |
 | *Epicrates inornatus* (I) |  |  | Gibóia de Porto Rico |  |
-| *Epicrates monensis* (I) |  |  | Gibóia arborícola das Ilhas Virgens |  |
+| *Epicrates monensis* (I) |  |  | Gibóia arborícola das ilhas Virgens |  |
 | *Epicrates subflavus* (I) |  |  | Gibóia da Jamaica |  |
-| ***Eryx jaculus* (II)** |  |  | Gibóia dos desertos manchada |  |
+| ***Eryx jaculus (II)*** |  |  | Gibóia dos desertos manchada |  |
 | *Sanzinia madagascariensis* (I) |  |  | Gibóia arborícola de Madagáscar |  |
 | **Bolyeriidae** |  |  |  | **Bolieriídeos** |
-|  | Bolyeriidae spp. (II) (excepto para as espécies incluídas no anexo A) |  | Boas da Ilha Round |  |
-| *Bolyeria multocarinata* (I) |  |  | Boa da Ilha Round |  |
-| *Casarea dussumieri* (I) |  |  | Boa de quilha de escamas da Ilha Round |  |
+|  | Bolyeriidae spp. (II) (excepto para as espécies incluídas no anexo A) |  | Boas da ilha Round |  |
+| *Bolyeria multocarinata* (I) |  |  | Boa da ilha Round |  |
+| *Casarea dussumieri* (I) |  |  | Boa de quilha de escamas da ilha Round |  |
 | **Colubridae** |  |  |  | **Colobrídeos** |
 |  |  | *Atretium schistosum* (III Índia) | Cobra de quilha verde |  |
 |  |  | *Cerberus rynchops* (III Índia) | Cobra aquática de cabeça de cão |  |
@@ -1044,8 +1045,8 @@ c) «fa» é utilizada para designar uma forma.
 |  | Tropidophiidae spp. (II) |  | Boas dos bosques |  |
 | **Viperidae** |  |  |  | **Viperídeos** |
 |  |  | *Crotalus durissus* (III Honduras) | Cascavel neotropical |  |
-|  | *Crotalus durissus unicolor* |  | Cascavel de Aruba |  |
-|  |  | *Daboia russelii* (III Índia) |  |  |
+|  | *Crotalus durissusunicolor* |  | Cascavel de Aruba |  |
+|  |  | *Daboia russelii* (III Índia) | Víbora russa |  |
 | *Vipera latifii* |  |  | Víbora de Latifi |  |
 | *Vipera ursinii* (I) (apenas a população da Europa, excepto da zona da ex-URSS; as populações dessa zona não são incluídas nos anexos do presente regulamento) |  |  | Víbora de Orsini |  |
 |  | *Vipera wagneri* (II) |  | Víbora de Wagner |  |
@@ -1071,41 +1072,41 @@ c) «fa» é utilizada para designar uma forma.
 |  | *Terrapene* spp. (II) (excepto para as espécies incluídas no anexo A) |  | Tartarugas de caixa |  |
 | *Terrapene coahuila* (I) |  |  | Cágado de caixa |  |
 |  | *Trachemys scripta elegans* |  | Tartaruga da Florida |  |
-| **Geoemydidae** |  |  |  | Geoemydídeos |
-|  | *Batagur baska* (I) |  |  | Cágado fluvial indiano |
-|  |  | *Callagur borneoensis* (II) |  | Cágado pintado |
-|  |  | *Cuora* spp. (II) |  | Tartarugas de caixa asiática |
-|  | *Geoclemys hamiltonii* (I) |  |  | Cágado de Hamilton |
-|  |  |  | *Geoemyda spengleri* (III China) | Tartaruga folha manchada de negro |
-|  |  | *Heosemys annandalii* (II) |  | Tartaruga templo de cabeça amarela |
-|  |  | *Heosemys depressa* (II) |  | Tartaruga da floresta de Arakan |
-|  |  | *Heosemys grandis* (II) |  | Tartaruga gigante asiática |
-|  |  | *Heosemys spinosa* (II) |  | Tartaruga espinhosa |
-|  |  | *Kachuga* spp. (II) |  | Tartarugas de tectos |
-|  |  | *Leucocephalon yuwonoi* (II) |  | Tartaruga das florestas de Sulawesi |
-|  |  | *Malayemys macrocephala* (II) |  | Tartaruga comedoras de caracóis |
-|  |  | *Malayemys subtrijuga* (II) |  | Tartaruga dos arrozais |
-|  |  | *Mauremys annamensis* (II) |  | Cágado de Annam |
-|  |  |  | *Mauremys iversoni* (III China) | Cágado de Fujian |
-|  |  |  | *Mauremys megalocephala* (III China) | Cágado de cabeça grande |
-|  |  | *Mauremys mutica* (II) |  | Cágado amarelo |
-|  |  |  | *Mauremys nigricans* (III China) | Cágado de pescoço vermelho |
-|  |  |  | *Mauremys pritchardi* (III China) | Cágado de Pritchard |
-|  |  |  | *Mauremys reevesii* (III China) | Cágado de Reeves |
-|  |  |  | *Mauremys sinensis* (III China) | Tartaruga de pescoço estriado da China |
-|  | *Melanochelys tricarinata* (I) |  |  | Tartaruga da terra de três quilhas |
-|  | *Morenia ocellata* (I) |  |  | Cágado da Birmânia |
-|  |  | *Notochelys platynota* (II) |  | Tartaruga de concha plana da Malásia |
-|  |  |  | *Ocadia glyphistoma* (III China) | Tartaruga de pescoço estriado de boca cortada |
-|  |  |  | *Ocadia philippeni* (III China) | Tartaruga de pescoço estriado das Filipinas |
-|  |  | *Orlitia borneensis* (II) |  | Tartaruga gigante malaia |
-|  |  | *Pangshura* spp. (excepto para as espécies incluídas no anexo A) |  | Cágados de tecto |
-|  | *Pangshura tecta* (I) |  |  | Cágado de tecto indiano |
-|  |  |  | *Sacalia bealei* (III China) | Tartaruga de olho de Beal |
-|  |  |  | *Sacalia pseudocellata* (III China) | Tartaruga chinesa de olho falso |
-|  |  |  | *Sacalia quadriocellata* (III China) | Tartaruga de quarto olhos |
-|  |  | *Siebenrockiella crassicollis* (II) |  | Tartaruga negra |
-|  |  | *Siebenrockiella leytensis* (II) |  | Tartaruga das Filipinas |
+| **Geoemydidae** |  |  |  | **Geoemydídeos** |
+| *Batagur affinis* (I) |  |  | Cágado fluvial indonésio |  |
+| *Batagur baska* (I) |  |  | Cágado fluvial indiano |  |
+|  | *Batagur* spp. (excepto para as espécies incluídas no anexo A) |  |  |  |
+|  | *Cuora* spp. (II) |  | Tartarugas de caixa asiática |  |
+| *Geoclemys hamiltonii* (I) |  |  | Cágado de Hamilton |  |
+|  |  | *Geoemyda spengleri* (III China) | Tartaruga folha manchada de negro |  |
+|  | *Heosemys annandalii* (II) |  | Tartaruga templo de cabeça amarela |  |
+|  | *Heosemys depressa* (II) |  | Tartaruga da floresta de Arakan |  |
+|  | *Heosemys grandis* (II) |  | Tartaruga gigante asiática |  |
+|  | *Heosemys spinosa* (II) |  | Tartaruga espinhosa |  |
+|  | *Leucocephalon yuwonoi* (II) |  | Tartaruga das florestas de Sulawesi |  |
+|  | *Malayemys macrocephala* (II) |  | Tartaruga comedoras de caracóis |  |
+|  | *Malayemys subtrijuga* (II) |  | Tartaruga dos arrozais |  |
+|  | *Mauremys annamensis* (II) |  | Cágado de Annam |  |
+|  |  | *Mauremys iversoni* (III China) | Cágado de Fujian |  |
+|  |  | *Mauremys megalocephala* (III China) | Cágado de cabeça grande |  |
+|  | *Mauremys mutica* (II) |  | Cágado amarelo |  |
+|  |  | *Mauremys nigricans* (III China) | Cágado de pescoço vermelho |  |
+|  |  | *Mauremys pritchardi* (III China) | Cágado de Pritchard |  |
+|  |  | *Mauremys reevesii* (III China) | Cágado de Reeves |  |
+|  |  | *Mauremys sinensis* (III China) | Tartaruga de pescoço estriado da China |  |
+| *Melanochelys tricarinata* (I) |  |  | Tartaruga da terra de três quilhas |  |
+| *Morenia ocellata* (I) |  |  | Cágado da Birmânia |  |
+|  | *Notochelys platynota* (II) |  | Tartaruga de concha plana da Malásia |  |
+|  |  | *Ocadia glyphistoma* (III China) | Tartaruga de pescoço estriado de boca cortada |  |
+|  |  | *Ocadia philippeni* (III China) | Tartaruga de pescoço estriado das Filipinas |  |
+|  | *Orlitia borneensis* (II) |  | Tartaruga gigante malaia |  |
+|  | *Pangshura* spp. (II) (excepto para as espécies incluídas no anexo A) |  | Cágados de tecto |  |
+| *Pangshura tecta* (I) |  |  | Cágado de tecto indiano |  |
+|  |  | *Sacalia bealei* (III China) | Tartaruga de olho de Beal |  |
+|  |  | *Sacalia pseudocellata* (III China) | Tartaruga chinesa de olho falso |  |
+|  |  | *Sacalia quadriocellata* (III China) | Tartaruga de quatro olhos |  |
+|  | *Siebenrockiella crassicollis* (II) |  | Tartaruga negra |  |
+|  | *Siebenrockiella leytensis* (II) |  | Tartaruga das Filipinas |  |
 | **Platysternidae** |  |  |  | **Platisternídeos** |
 |  | *Platysternon megacephalum* (II) |  | Tartaruga de cabeça grande |  |
 | **Podocnemididae** |  |  |  | **Podocnmidídeos** |
@@ -1113,7 +1114,7 @@ c) «fa» é utilizada para designar uma forma.
 |  | *Peltocephalus dumerilianus* (II) |  | Tartaruga de pescoço listado de cabeça grande |  |
 |  | *Podocnemis* spp. (II) |  | Tartarugas de rio |  |
 | **Testudinidae** |  |  |  | **Testudinídeos** |
-|  | Testudinidae spp. (II) (excepto para as espécies incluídas no anexo A; foi estabelecida uma quota de exportação anual zero para *Geochelone sulcata*, para os espécimes retirados do seu meio natural e transaccionados para fins principalmente comerciais) |  | Tartarugas terrestre |  |
+|  | Testudinidae spp. (II) (excepto para as espécies incluídas no anexo A; foi estabelecida uma quota de exportação anual zero para *Geochelone sulcata*, para os espécimes retirados do seu meio natural e transaccionados para fins principalmente comerciais) |  | Tartaruga terrestre |  |
 | *Astrochelys radiata* (I) |  |  | Tartaruga raiada |  |
 | *Astrochelys yniphora* (I) |  |  | Tartaruga de esporão |  |
 | *Chelonoidis nigra* (I) |  |  | Tartaruga gigante das Galápagos |  |
@@ -1122,10 +1123,10 @@ c) «fa» é utilizada para designar uma forma.
 | *Psammobates geometricus* (I) |  |  | Tartaruga geométrica |  |
 | *Pyxis arachnoides* (I) |  |  | Tartaruga aranha de Madagáscar |  |
 | *Pyxis planicauda* (I) |  |  | Tartaruga de carapaça chata de Madagáscar |  |
-| ***Testudo graeca* (II)** |  |  | Tartaruga grega |  |
-| ***Testudo hermanni* (II)** |  |  | Tartaruga de Hermann |  |
+| ***Testudo graeca (II)*** |  |  | Tartaruga grega |  |
+| ***Testudo hermanni (II)*** |  |  | Tartaruga de Hermann |  |
 | *Testudo kleinmanni* (I) |  |  | Tartaruga do Egipto |  |
-| ***Testudo marginata* (II)** |  |  | Tartaruga marginal |  |
+| ***Testudo marginata (II)*** |  |  | Tartaruga marginal |  |
 | **Trionychidae** |  |  |  | **Trioniquídeos** |
 |  | *Amyda cartilaginea* (II) |  | Tartaruga de carapaça mole do sudeste asiático |  |
 | *Apalone spinifera atra* (I) |  |  | Tartaruga de carapaça mole escura |  |
@@ -1133,7 +1134,7 @@ c) «fa» é utilizada para designar uma forma.
 | *Aspideretes hurum* (I) |  |  | Tartaruga de carapaça mole pavão |  |
 | *Aspideretes nigricans* (I) |  |  | Tartaruga de carapaça mole negra |  |
 |  | *Chitra* spp. (II) |  | Tartarugas de carapaça mole de cabeça pequena |  |
-|  | *Lissemys punctata* (II) |  | Tartaruga de carapaça de mão indo-ganjeática |  |
+|  | *Lissemys punctata* (II) |  | Tartaruga de carapaça de mão indo-gangeática |  |
 |  | *Lissemys scutata* (II) |  | Tartaruga de carapaça de mão da Birmânia |  |
 |  |  | *Palea steindachneri* (III China) | Tartaruga de carapaça mole de pescoço encerado |  |
 |  | *Pelochelys* spp. (II) |  | Tartarugas de carapaça mole gigantes |  |
@@ -1141,7 +1142,7 @@ c) «fa» é utilizada para designar uma forma.
 |  |  | *Pelodiscus maackii* (III China) | Tartaruga de carapaça mole do Amur |  |
 |  |  | *Pelodiscus parviformis* (III China) | Tartaruga de carapaça mole chinesa |  |
 |  |  | *Rafetus swinhoei* (III China) | Tartaruga de carapaça mole do Yangtze |  |
-| ***AMPHIBIA*** |  |  |  | Amfíbios |
+| ***AMPHIBIA*** |  |  |  | **ANFÍBIOS** |
 | *ANURA* |  |  |  | Rãs e sapos |
 | **Bufonidae** |  |  |  | **Bufonídeos** |
 | *Altiphrynoides* spp. (I) |  |  | Sapos etíopes de Malcolm |  |
@@ -1158,47 +1159,51 @@ c) «fa» é utilizada para designar uma forma.
 |  | *Dendrobates* spp. (II) |  | Rãs venenosas |  |
 |  | *Epipedobates* spp. (II) |  | Rãs venenosas |  |
 |  | *Phyllobates* spp. (II) |  | Rãs venenosas |  |
+| **Hylidae** |  |  |  |  |
+|  | *Agalychnis* spp. (II) |  |  |  |
 | **Mantellidae** |  |  |  | **Mantellídeos** |
 |  | *Mantella* spp. (II) |  | Mantelas |  |
 | **Microhylidae** |  |  |  | **Microhilídeos** |
-| *Dyscophus antongilii* (I) |  |  | Rã tomate |  |
+| *Dyscophus antongilii* (I) |  |  | Rã-tomate |  |
 |  | *Scaphiophryne gottlebei* (II) |  | Rã vermelha da chuva |  |
 | **Ranidae** |  |  |  | **Ranídeos** |
 |  | *Conraua goliath* |  | Rã Golias |  |
 |  | *Euphlyctis hexadactylus* (II) |  | Rã de seis dedos |  |
-|  | *Hoplobatrachus tigerinus* (II) |  | Rã tigre |  |
-|  | *Rana catesbeiana* |  | Rã touro |  |
+|  | *Hoplobatrachus tigerinus* (II) |  | Rã-tigre |  |
+|  | *Rana catesbeiana* |  | Rã-touro |  |
 | **Rheobatrachidae** |  |  |  | **Reobatraquídeos** |
 |  | *Rheobatrachus* spp. (II) (excepto para as espécies incluídas no anexo A) |  | Sapos parteiros estomacais |  |
 | *Rheobatrachus silus* (II) |  |  | Sapo parteiro estomacal chato |  |
 | *CAUDATA* |  |  |  |  |
-| **Ambystomatidae** |  |  |  | Ambistumídeos |
-|  | *Ambystoma dumerilii* (II) |  | Salamandra do Lago Patzcuaro |  |
+| **Ambystomatidae** |  |  |  | **Ambistumídeos** |
+|  | *Ambystoma dumerilii* (II) |  | Salamandra do lago Patzcuaro |  |
 |  | *Ambystoma mexicanum* (II) |  | Axolote |  |
 | **Cryptobranchidae** |  |  |  | **Criptobranquídeos** |
 | *Andrias* spp. (I) |  |  | Salamandra gigante |  |
-| ***ELASMOBRANCHII*** |  |  |  | Tubarões e raias |
+| **Salamandridae** |  |  |  | **Salamandrídeos** |
+| *Neurergus kaiseri* (I) |  |  | Tritão malhado de Kaiser |  |
+| **ELASMOBRANCHII** |  |  |  | Tubarões e raias |
 | *LAMNIFORMES* |  |  |  |  |
 | **Cetorhinidae** |  |  |  | **Cetorhinídeos** |
 |  | *Cetorhinus maximus* (II) |  | Tubarão frade |  |
 | **Lamnidae** |  |  |  | **Lamnídeos** |
-|  | *Carcharodon carcharias* (II) |  | Tubarão branco / Tubarão de São Tomé |  |
+|  | *Carcharodon carcharias* (II) |  | Tubarão branco/Tubarão de São Tomé |  |
 | *ORECTOLOBIFORMES* |  |  |  |  |
 | **Rhincodontidae** |  |  |  | **Rincodontídeos** |
-|  | *Rhincodon typus* (II) |  | Tubarão baleia |  |
+|  | *Rhincodon typus* (II) |  | Tubarão-baleia |  |
 | *RAJIFORMES* |  |  |  |  |
 | **Pristidae** |  |  |  | **Pristídeos** |
 | Pristidae spp. (I) (excepto para as espécies incluídas no anexo B) |  |  | Peixes-serra |  |
 |  | *Pristis microdon* (II) (exclusivamente para o efeito de autorizar o comércio internacional de animais vivos para aquários adequados e aceitáveis, fundamentalmente para fins de conservação. Os restantes espécimes serão considerados espécimes de espécies incluídas no anexo A e o seu comércio deverá ser regulado em conformidade) |  | Peixe-serra de dentes largos |  |
 | ***ACTINOPTERYGII*** |  |  |  | Peixes |
 | *ACIPENSERIFORMES* |  |  |  |  |
-|  |  | ACIPENSERIFORMES spp. (II) (excepto para as espécies incluídas no anexo A) |  | Esturjões e spatulas |
+|  |  | ACIPENSERIFORMES spp. (II) (excepto para as espécies incluídas no anexo A) |  | Esturjões e espátulas |
 | **Acipenseridae** |  |  |  | **Acipenserídeos** |
 | *Acipenser brevirostrum* (I) |  |  | Esturjão de focinho curto |  |
 | *Acipenser sturio* (I) |  |  | Esturjão comum |  |
 | *ANGUILLIFORMES* |  |  |  |  |
-| **Anguillidae** |  |  |  | **Anguilídeos** |
-|  | *Anguilla anguilla* (II) (esta inclusão entra em vigor em 13 de Março de 2009) |  | Enguia europeia |  |
+| **Anguillidae** |  |  |  | **Anguillídeos** |
+|  | *Anguilla anguilla* (II) |  | Enguia europeia |  |
 | *CYPRINIFORMES* |  |  |  |  |
 | **Catostomidae** |  |  |  | **Catostomídeos** |
 | *Chasmistes cujus* (I) |  |  | Cui-ui |  |
@@ -1207,7 +1212,7 @@ c) «fa» é utilizada para designar uma forma.
 | *Probarbus jullieni* (I) |  |  | Ikan |  |
 | *OSTEOGLOSSIFORMES* |  |  |  |  |
 | **Osteoglossidae** |  |  |  | **Osteoglossídeos** |
-|  | *Arapaima gigas* (II) |  | Piracucu / Arapaima |  |
+|  | *Arapaima gigas* (II) |  | Piracucu/Arapaima |  |
 | *Scleropages formosus* (I) |  |  | Esclerópago asiático |  |
 | *PERCIFORMES* |  |  |  |  |
 | **Labridae** |  |  |  | **Labrídeos** |
@@ -1215,31 +1220,31 @@ c) «fa» é utilizada para designar uma forma.
 | **Sciaenidae** |  |  |  | **Sciaenídeos** |
 | *Totoaba macdonaldi* (I) |  |  | Totoaba |  |
 | *SILURIFORMES* |  |  |  |  |
-| **Pangasiidae** |  |  |  | Pangasiídeos |
+| **Pangasiidae** |  |  |  | **Pangasiídeos** |
 | *Pangasianodon gigas* (I) |  |  | Peixe-gato gigante |  |
 | *SYNGNATHIFORMES* |  |  |  |  |
 | **Syngnathidae** |  |  |  | **Singnatídeos** |
 |  | *Hippocampus* spp. (II) |  | Cavalos-marinhos |  |
-| ***SARCOPTERYGII*** |  |  |  | Peixes pulmonados |
+| **SARCOPTERYGII** |  |  |  | Peixes pulmonados |
 | *CERATODONTIFORMES* |  |  |  |  |
 | **Ceratodontidae** |  |  |  | **Ceratodontídeos** |
-|  | *Neoceratodus forsteri* (II) |  | Peixe pulmonado australiano / Dipneusta |  |
+|  | *Neoceratodus forsteri* (II) |  | Peixe pulmonado australiano/Dipneusta |  |
 | *COELACANTHIFORMES* |  |  |  |  |
 | **Latimeriidae** |  |  |  | **Latimeriídeos** |
 | *Latimeria* spp. (I) |  |  | Celacantos |  |
 | ECHINODERMATA (EQUINODERMES) |  |  |  |  |
-| ***HOLOTHUROIDEA*** |  |  |  | Pepinos do mar |
+| **HOLOTHUROIDEA** |  |  |  | **PEPINOS DO MAR** |
 | *ASPIDOCHIROTIDA* |  |  |  |  |
 | **Stichopodidae** |  |  |  | **Sticopodídeos** |
-|  |  | *Isostichopus fuscus* (III Equador) | **Pepino do mar castanho** |  |
+|  |  | *Isostichopus fuscus* (III Equador) | Pepino do mar castanho |  |
 | ARTHROPODA (ARTRÓPODES) |  |  |  |  |
-| ***ARACHNIDA*** |  |  |  | Aranhas e escorpiões |
-| *ARANEAE* |  |  |  | Aranhas |
+| **ARACHNIDA** |  |  |  | **ARANHAS E ESCORPIÕES** |
+| *ARANEAE* |  |  |  | ARANHAS |
 | **Theraphosidae** |  |  |  | **Theraphosídeos** |
 |  | *Aphonopelma albiceps* (II) |  | Tarântula de patas brancas |  |
 |  | *Aphonopelma pallidum* (II) |  | Tarântula rosa-acinzentada de Chihuahua |  |
 |  | *Brachypelma* spp. (II) |  | Tarântulas da América Central |  |
-| *SCORPIONES* |  |  |  | Escorpiões |
+| *SCORPIONES* |  |  |  | ESCORPIÕES |
 | **Scorpionidae** |  |  |  | **Scorpionídeos** |
 |  | *Pandinus dictator* (II) |  | Escorpião ditador |  |
 |  | *Pandinus gambiensis* (II) |  | Escorpião gigante do Senegal |  |
@@ -1248,6 +1253,8 @@ c) «fa» é utilizada para designar uma forma.
 | *COLEOPTERA* |  |  |  | Escaravelhos |
 | **Lucanidae** |  |  |  | **Lucamídeos** |
 |  |  | *Colophon* spp. (III África do Sul) | Escaravelho do Cabo |  |
+| **Scarabaeidae** |  |  |  | **Escarabídeos** |
+|  | *Dynastes satanas* (II) |  | Escaravelho gigante de Yungas |  |
 | *LEPIDOPTERA* |  |  |  | Borboletas |
 | **Papilionidae** |  |  |  | **Papilionídeos** |
 |  | *Atrophaneura jophon* (II) |  |  |  |
@@ -1267,20 +1274,21 @@ c) «fa» é utilizada para designar uma forma.
 |  | *Papilio neumoegeni* |  |  |  |
 |  | *Parides ascanius* |  |  |  |
 |  | *Parides hahneli* |  |  |  |
-| ***Parnassius apollo* (II)** |  |  |  |  |
+| ***Parnassius apollo (II)*** |  |  |  |  |
 |  | *Teinopalpus* spp. (II) |  |  |  |
 |  | *Trogonoptera* spp. (II) |  |  |  |
 |  | *Troides* spp. (II) |  |  |  |
 | ANNELIDA (ANELÍDEOS) |  |  |  |  |
-| ***HIRUDINOIDEA*** |  |  |  | **Sanguessugas** |
+| ***HIRUDINOIDEA*** |  |  |  | **SANGUESSUGAS** |
 | *ARHYNCHOBDELLIDA* |  |  |  |  |
 | **Hirudinidae** |  |  |  | **Hirudinídeos** |
-|  | *Hirudo medicinalis* (II) |  | Sanguessuga medicinal |  |
+|  | *Hirudo medicinalis* (II) |  | Sanguessuga medicinal do Norte |  |
+|  | *Hirudo verbana* (II) |  | Sanguessuga medicinal do Sul |  |
 | MOLLUSCA (MOLUSCOS) |  |  |  |  |
 | ***BIVALVIA*** |  |  |  | Bivalves |
 | *MYTILOIDA* |  |  |  |  |
 | **Mytilidae** |  |  |  | **Mitilídeos** |
-|  | *Lithophaga lithophaga* (II) |  | Mexilhão tâmara europeu |  |
+|  | *Lithophaga lithophaga* (II) |  | Mexilhão-tâmara europeu |  |
 | *UNIONOIDA* |  |  |  |  |
 | **Unionidae** |  |  |  | **Unionídeos** |
 | *Conradilla caelata* (I) |  |  |  |  |
@@ -1308,7 +1316,7 @@ c) «fa» é utilizada para designar uma forma.
 | *Potamilus capax* (I) |  |  |  |  |
 | *Quadrula intermedia* (I) |  |  |  |  |
 | *Quadrula sparsa* (I) |  |  |  |  |
-| *Toxolasma cylindrellus* (I) |  |  |  |  |
+| *Toxolasma cylindrella* (I) |  |  |  |  |
 | *Unio nickliniana* (I) |  |  |  |  |
 | *Unio tampicoensis tecomatensis* (I) |  |  |  |  |
 | *Villosa trabalis* (I) |  |  |  |  |
@@ -1316,9 +1324,6 @@ c) «fa» é utilizada para designar uma forma.
 | **Tridacnidae** |  |  |  | **Tridacnídeos** |
 |  | Tridacnidae spp. (II) |  | Tridacnas |  |
 | ***GASTROPODA*** |  |  |  | Gasterópodes |
-| *ARCHAEOGASTROPODA* |  |  |  |  |
-| **Haliotidae** |  |  |  | Haliotídeos |
-|  |  | *Haliotis midae* (III South Africa) | Abalone |  |
 | *MESOGASTROPODA* |  |  |  |  |
 | **Strombidae** |  |  |  | **Strombídeos** |
 |  | *Strombus gigas* (II) |  | Concha rainha |  |
@@ -1328,9 +1333,9 @@ c) «fa» é utilizada para designar uma forma.
 | **Camaenidae** |  |  |  | **Camaenídeos** |
 |  | *Papustyla pulcherrima* (II) |  | Caracol arborícola verde de Manus |  |
 | CNIDARIA (CNIDÁRIOS) |  |  |  |  |
-| ***ANTHOZOA*** |  |  |  | Corais e anémonas do mar |
+| **ANTHOZOA** |  |  |  | Corais e anémonas do mar |
 | *ANTIPATHARIA* |  |  |  |  |
-|  |  | ANTIPATHARIA spp. (II) |  | Corais negros |
+|  |  | Antipatharia spp. (II) |  | Corais negros |
 | *GORGONACEAE* |  |  |  |  |
 | **Coralliidae** |  |  |  |  |
 |  |  | *Corallium elatius* (III China) | Corais vermelhos |  |
@@ -1339,51 +1344,54 @@ c) «fa» é utilizada para designar uma forma.
 |  |  | *Corallium secundum* (III China) | Corais vermelhos |  |
 | *HELIOPORACEA* |  |  |  |  |
 | **Helioporidae** |  |  |  |  |
-|  | Helioporidae spp. (II) (só está incluída a espécie *Heliopora coerulea*) [(^7^)](http://publications.europa.eu/resource/cellar/021e3b61-eec1-4ee5-a039-8baad695356f.0018.02/DOC_1#E0016) |  | Corais azuis |  |
+|  | Helioporidae spp. (II) (só está incluída a espécie *Heliopora coerulea*) [(^7^)](http://publications.europa.eu/resource/cellar/dae0c36c-9884-44be-98a1-f1010b93bbc3.0018.03/DOC_1#E0016) |  | **Corais azuis** |  |
 | *SCLERACTINIA* |  |  |  |  |
-|  |  | SCLERACTINIA spp. (II) [(^7^)](http://publications.europa.eu/resource/cellar/021e3b61-eec1-4ee5-a039-8baad695356f.0018.02/DOC_1#E0016) |  | Corais rocha |
+|  |  | Scleractinia spp. (II) |  | Corais rocha |
 | *STOLONIFERA* |  |  |  |  |
 | **Tubiporidae** |  |  |  | **Tubiporídeos** |
-|  | Tubiporidae spp. (II) [(^7^)](http://publications.europa.eu/resource/cellar/021e3b61-eec1-4ee5-a039-8baad695356f.0018.02/DOC_1#E0016) |  | Corais tuboríferos |  |
+|  | Tubiporidae spp. (II) |  | Corais tuboríferos |  |
 | ***HYDROZOA*** |  |  |  | Corais de fogo, medusas |
 | *MILLEPORINA* |  |  |  |  |
 | **Milleporidae** |  |  |  | **Milleporídeos** |
-|  | Milleporidae spp. (II) [(^7^)](http://publications.europa.eu/resource/cellar/021e3b61-eec1-4ee5-a039-8baad695356f.0018.02/DOC_1#E0016) |  | Corais de fogo Wello |  |
+|  | Milleporidae spp. (II) |  | Corais de fogo Wello |  |
 | *STYLASTERINA* |  |  |  |  |
 | **Stylasteridae** |  |  |  | **Stilasterídeos** |
-|  | Stylasteridae spp. (II) [(^7^)](http://publications.europa.eu/resource/cellar/021e3b61-eec1-4ee5-a039-8baad695356f.0018.02/DOC_1#E0016) |  | Corais renda |  |
+|  | Stylasteridae spp. (II) |  | Corais renda |  |
 | **FLORA** |  |  |  |  |
 | *AGAVACEAE* |  |  |  | **Agaváceas** |
 | *Agave parviflora* (I) |  |  |  |  |
-|  | *Agave victoriae-reginae* (II) #1 |  |  |  |
+|  | *Agave victoriae-reginae* (II) #4 |  |  |  |
 |  | *Nolina interrata* (II) |  |  |  |
 | *AMARYLLIDACEAE* |  |  |  | **Amarilidáceas** |
-|  | *Galanthus* spp. (II) #1 |  |  |  |
-|  | *Sternbergia* spp. (II) #1 |  |  |  |
-| *APOCYNACEAE* |  |  |  | **Aponináceas** |
+|  | *Galanthus* spp. (II) #4 |  |  |  |
+|  | *Sternbergia* spp. (II) #4 |  |  |  |
+| *ANACARDIACEAE* |  |  |  |  |
+|  | *Operculicarya hyphaenoides* (II) |  | Jabihy |  |
+|  | *Operculicarya pachypus* (II) |  | Tabily |  |
+| *APOCYNACEAE* |  |  |  |  |
 |  | *Hoodia* spp. (II) #9 |  |  |  |
-|  | *Pachypodium* spp. (II) (excepto para as espécies incluídas no anexo A) #1 |  |  |  |
+|  | *Pachypodium* spp. (II) (excepto para as espécies incluídas no anexo A) #4 |  |  |  |
 | *Pachypodium ambongense* (I) |  |  |  |  |
 | *Pachypodium baronii* (I) |  |  |  |  |
 | *Pachypodium decaryi* (I) |  |  |  |  |
 |  | *Rauvolfia serpentina* (II) #2 |  |  |  |
-| *ARALIACEAE* |  |  |  | Araleáceas |
-|  |  | *Panax ginseng* (II) (apenas a população da Federação Russa; não são incluídas outras populações nos anexos do presente regulamento) #3 |  | Ginseng |
-|  |  | *Panax quinquefolius* (II) #3 |  | Ginseng americano |
+| *ARALIACEAE* |  |  |  | **Araleáceas** |
+|  | *Panax ginseng* (II) (apenas a população da Federação Russa; não são incluídas outras populações nos anexos do presente regulamento) #3 |  | Ginseng |  |
+|  | *Panax quinquefolius* (II) #3 |  | Ginseng americano |  |
 | *ARAUCARIACEAE* |  |  |  | **Araucariáceas** |
 | *Araucaria araucana* (I) |  |  | Araucária do Chile |  |
 | *BERBERIDACEAE* |  |  |  | **Berberidáceas** |
 |  | *Podophyllum hexandrum* (II) #2 |  |  |  |
-| *BROMELIACEAE* |  |  |  | **Plantas aéreas, bromeliáceas, bromélias** |
-|  | *Tillandsia harrisii* (II) #1 |  |  |  |
-|  | *Tillandsia kammii* (II) #1 |  |  |  |
-|  | *Tillandsia kautskyi* (II) #1 |  |  |  |
-|  | *Tillandsia mauryana* (II) #1 |  |  |  |
-|  | *Tillandsia sprengeliana* (II) #1 |  |  |  |
-|  | *Tillandsia sucrei* (II) #1 |  |  |  |
-|  | *Tillandsia xerographica* (II) #1 |  |  |  |
+| *BROMELIACEAE* |  |  |  | **Plantas aéreas, Bromeliáceas, bromélias** |
+|  | *Tillandsia harrisii* (II) #4 |  |  |  |
+|  | *Tillandsia kammii* (II) #4 |  |  |  |
+|  | *Tillandsia kautskyi* (II) #4 |  |  |  |
+|  | *Tillandsia mauryana* (II) #4 |  |  |  |
+|  | *Tillandsia sprengeliana* (II) #4 |  |  |  |
+|  | *Tillandsia sucrei* (II) #4 |  |  |  |
+|  | *Tillandsia xerographica* (II) #4 |  |  |  |
 | *CACTACEAE* |  |  |  | **Cactáceas** |
-|  | CACTACEAE spp. (II) (excepto para as espécies incluídas incluídas no anexo A e para *Pereskia* spp., *Pereskiopsis* spp. e *Quiabentia* spp.) [(^8^)](http://publications.europa.eu/resource/cellar/021e3b61-eec1-4ee5-a039-8baad695356f.0018.02/DOC_1#E0017) #4 |  |  |  |
+|  | Cactaceae spp. (II) (excepto para as espécies incluídas incluídas no anexo A e para *Pereskia* spp., *Pereskiopsis* spp. e *Quiabentia* spp.) [(^8^)](http://publications.europa.eu/resource/cellar/dae0c36c-9884-44be-98a1-f1010b93bbc3.0018.03/DOC_1#E0017) #4 |  | Cactos |  |
 | *Ariocarpus* spp. (I) |  |  |  |  |
 | *Astrophytum asterias* (I) |  |  |  |  |
 | *Aztekium ritteri* (I) |  |  |  |  |
@@ -1407,7 +1415,7 @@ c) «fa» é utilizada para designar uma forma.
 | *Pediocactus peeblesianus* (I) |  |  |  |  |
 | *Pediocactus sileri* (I) |  |  |  |  |
 | *Pelecyphora* spp. (I) |  |  |  |  |
-| *Sclerocactus brevihamatus* ssp. *tobuschii* (I) |  |  |  |  |
+| *Sclerocactus brevihamatus* ssp*. tobuschii* (I) |  |  |  |  |
 | *Sclerocactus erectocentrus* (I) |  |  |  |  |
 | *Sclerocactus glaucus* (I) |  |  |  |  |
 | *Sclerocactus mariposensis* (I) |  |  |  |  |
@@ -1420,76 +1428,81 @@ c) «fa» é utilizada para designar uma forma.
 | *Turbinicarpus* spp. (I) |  |  |  |  |
 | *Uebelmannia* spp. (I) |  |  |  |  |
 | *CARYOCARACEAE* |  |  |  | **Cariocariáceas** |
-|  | *Caryocar costaricense* (II) #1 |  |  |  |
+|  | *Caryocar costaricense* (II) #4 |  |  |  |
 | *COMPOSITAE (ASTERACEAE)* |  |  |  | **Asteráceas** |
-| *Saussurea costus* (I) (também conhecida como *S. lappa* ou *Aucklandia costus*) |  |  |  |  |
+| *Saussurea costus* (I) (também conhecida como *S. lappa*, *Aucklandia lappa* ou *A. costus*) |  |  |  |  |
 | *CRASSULACEAE* |  |  |  | **Crassuláceas** |
 |  | *Dudleya stolonifera* (II) |  |  |  |
 |  | *Dudleya traskiae* (II) |  |  |  |
+| *CUCURBITACEAE* |  |  |  |  |
+|  |  | *Zygosicyos pubescens* (II) (também conhecida como *Xerosicyos pubescens*) |  | Tobory |
+|  |  | *Zygosicyos tripartitus* (II) |  | Betoboky |
 | *CUPRESSACEAE* |  |  |  | **Cupressáceas** |
 | *Fitzroya cupressoides* (I) |  |  | Cipreste da Patagónia |  |
 | *Pilgerodendron uviferum* (I) |  |  |  |  |
 | *CYATHEACEAE* |  |  |  | **Ciateáceas** |
-|  | *Cyathea* spp. (II) #1 |  | Fetos árvore |  |
+|  | *Cyathea* spp. (II) #4 |  | Fetos-árvore |  |
 | *CYCADACEAE* |  |  |  | **Cicadáceas** |
-|  | CYCADACEAE spp. (II) (excepto para as espécies incluídas no anexo A) #1 |  | Cicas |  |
+|  | Cycadaceae spp. (II) (excepto para as espécies incluídas no anexo A) #4 |  | Cicas |  |
 | *Cycas beddomei* (I) |  |  | Cica de Beddome |  |
 | *DICKSONIACEAE* |  |  |  | **Dicksoniáceas** |
-|  | *Cibotium barometz* (II) #1 |  |  |  |
-|  | *Dicksonia* spp. (II) (apenas as populações das Américas; não são incluídas outras populações nos anexos do presente regulamento; inclui a *Dicksonia berteriana, a D. externa, D. sellowiana* e a *D. stuebelli*) #1 |  | Fetos árvore |  |
+|  | *Cibotium barometz* (II) #4 |  |  |  |
+|  | *Dicksonia* spp. (II) (apenas as populações das Américas; não são incluídas outras populações nos anexos do presente regulamento; inclui a *Dicksonia berteriana*, *D. externa*, *D. sellowiana* e *D. stuebelli*) #4 |  | Fetos-árvore |  |
 | *DIDIEREACEAE* |  |  |  | **Didereáceas** |
-|  | DIDIEREACEAE spp. (II) #1 |  |  |  |
+|  | Didireaceae spp. (II) #4 |  |  |  |
 | *DIOSCOREACEAE* |  |  |  | **Dioscoreáceas** |
-|  | *Dioscorea deltoidea* (II) #1 |  |  |  |
+|  | *Dioscorea deltoidea* (II) #4 |  |  |  |
 | *DROSERACEAE* |  |  |  | **Drosereáceas** |
-|  | *Dionaea muscipula* (II) #1 |  |  |  |
+|  | *Dionaea muscipula* (II) #4 |  |  |  |
 | *EUPHORBIACEAE* |  |  |  | **Euforbiáceas** |
-|  | *Euphorbia* spp. (II) (excepto para as espécies incluídas no anexo A; apenas para as espécies suculentas; os espécimes de cultivares de *Euphorbia trigona* reproduzidos artificialmente, os espécimes de *Euphorbia lactea* reproduzidos artificialmente, cristados, em forma de leque ou mutantes cromáticos, enxertados em porta-enxertos de *Euphorbia* neriifólia reproduzidos artificialmente e os espécimes de cultivares de Euphorbia «Millii» reproduzidos artificialmente, quando comercializados em remessas de 100 ou mais plantas e facilmente identifcáveis como espécimes reproduzidos artificialmente, não são abrangidos pelo presente regulamento) #1 |  | Eufórbias |  |
+|  | *Euphorbia* spp. (II) (espécies suculentas apenas, excepto *Euphorbia misera* e espécies incluídas no anexo A; os espécimes de cultivares de *Euphorbia trigona* reproduzidos artificialmente, os espécimes de *Euphorbia lactea* reproduzidos artificialmente, cristados, em forma de leque ou mutantes cromáticos, enxertados em porta-enxertos de Euphorbia neriifolia reproduzidos artificialmente e os espécimes de cultivares de *Euphorbia*«Millii» reproduzidos artificialmente, quando comercializados em remessas de 100 ou mais plantas e facilmente identifcáveis como espécimes reproduzidos artificialmente, não são abrangidos pelo presente regulamento) #4 |  | Eufórbias |  |
 | *Euphorbia ambovombensis* (I) |  |  |  |  |
 | *Euphorbia capsaintemariensis* (I) |  |  |  |  |
-| *Euphorbia cremersii* (I) |  |  |  |  |
-| *Euphorbia cylindrifolia* (I) |  |  |  |  |
-| *Euphorbia decaryi* (I) |  |  |  |  |
+| *Euphorbia cremersii* (I) (inclui a forma *viridifolia* e a var. *rakotozafyi*) |  |  |  |  |
+| *Euphorbia cylindrifolia* (I) (inclui a ssp. *tuberifera*) |  |  |  |  |
+| *Euphorbia decaryi* (I) (inclui as vars. *ampanihyensis*, *robinsonii* e *sprirosticha*) |  |  |  |  |
 | *Euphorbia francoisii* (I) |  |  |  |  |
-| ***Euphorbia handiensis* (II)** |  |  |  |  |
-| ***Euphorbia lambii* (II)** |  |  |  |  |
-| *Euphorbia moratii* (I) |  |  |  |  |
+| ***Euphorbia handiensis (II)*** |  |  |  |  |
+| ***Euphorbia lambii (II)*** |  |  |  |  |
+| *Euphorbia moratii* (I) (inclui as vars. *antsingiensis*, *bemarahensis* e *multiflora*) |  |  |  |  |
 | *Euphorbia parvicyathophora* (I) |  |  |  |  |
 | *Euphorbia quartziticola* (I) |  |  |  |  |
-| ***Euphorbia stygiana* (II)** |  |  |  |  |
+| ***Euphorbia stygiana (II)*** |  |  |  |  |
 | *Euphorbia tulearensis* (I) |  |  |  |  |
 | *FOUQUIERIACEAE* |  |  |  | **Foquieriáceas** |
-|  | *Fouquieria columnaris* (II) #1 |  |  |  |
+|  | *Fouquieria columnaris* (II) #4 |  |  |  |
 | *Fouquieria fasciculata* (I) |  |  |  |  |
 | *Fouquieria purpusii* (I) |  |  |  |  |
 | *GNETACEAE* |  |  |  | **Gnetáceas** |
 |  |  | *Gnetum montanum* (III Nepal) #1 |  |  |
 | *JUGLANDACEAE* |  |  |  | **Juglandáceas** |
-|  | *Oreomunnea pterocarpa* (II) #1 |  |  |  |
+|  | *Oreomunnea pterocarpa* (II) #4 |  |  |  |
+| *LAURACEAE* |  |  |  |  |
+|  | *Aniba rosaeodora* (II) (também conhecida como *A. duckei*) #12 |  | Pau-rosa |  |
 | *LEGUMINOSAE* *(FABACEAE)* |  |  |  | **Fabáceas** |
 |  | *Caesalpinia echinata* (II) #10 |  | Pau-brasil |  |
 | *Dalbergia nigra* (I) |  |  | Pau-preto, pau-rosa, jacarandá |  |
-|  |  | *Dalbergia retusa* (III population of Guatemala) #5 | Cocobolo |  |
-|  |  | *Dalbergia stevensonii* (III population of Guatemala) #5 | Pau-rosa das Honduras |  |
-|  |  | *Dipteryx panamensis* (III Costa Rica / Nicaragua) |  |  |
+|  |  | *Dalbergia retusa* (III População da Guatemala) #5 | Cocobolo |  |
+|  |  | *Dalbergia stevensonii* (III População da Guatemala) #5 | Pau-rosa das Honduras |  |
+|  |  | *Dipteryx panamensis* (III Costa Rica/Nicarágua) |  |  |
 |  | *Pericopsis elata* (II) #5 |  | Assamela |  |
-|  | *Platymiscium pleiostachyum* (II) #1 |  |  |  |
+|  | *Platymiscium pleiostachyum* (II) #4 |  |  |  |
 |  | *Pterocarpus santalinus* (II) #7 |  | Sândalo vermelho |  |
 | *LILIACEAE* |  |  |  | **Liliáceas** |
-|  | *Aloe* spp. (II) (excepto para as espécies incluídas no anexo A e para *Aloe vera*, igualmente conhecida como *Aloe barbadensis*, que não é incluída nos anexos do presente regulamento) #1 |  | Aloés |  |
+|  | *Aloe* spp. (II) (excepto para as espécies incluídas no anexo A e para *Aloe vera*, também conhecida como *Aloe barbadensis*, que não é incluída nos anexos do presente regulamento) #4 |  | Aloés |  |
 | *Aloe albida* (I) |  |  |  |  |
 | *Aloe albiflora* (I) |  |  |  |  |
 | *Aloe alfredii* (I) |  |  |  |  |
 | *Aloe bakeri* (I) |  |  |  |  |
 | *Aloe bellatula* (I) |  |  |  |  |
 | *Aloe calcairophila* (I) |  |  |  |  |
-| *Aloe compressa* (I) |  |  |  |  |
+| *Aloe compressa* (I) (inclui as vars. *paucituberculata*, *rugosquamosa* e *schistophila*) |  |  |  |  |
 | *Aloe delphinensis* (I) |  |  |  |  |
 | *Aloe descoingsii* (I) |  |  |  |  |
 | *Aloe fragilis* (I) |  |  |  |  |
-| *Aloe haworthioides* (I) |  |  |  |  |
+| *Aloe haworthioides* (I) (inclui a var. *aurantiaca*) |  |  |  |  |
 | *Aloe helenae* (I) |  |  |  |  |
-| *Aloe laeta* (I) |  |  |  |  |
+| *Aloe laeta* (I) (inclui a var. *maniaensis*) |  |  |  |  |
 | *Aloe parallelifolia* (I) |  |  |  |  |
 | *Aloe parvula* (I) |  |  |  |  |
 | *Aloe pillansii* (I) |  |  |  |  |
@@ -1501,112 +1514,114 @@ c) «fa» é utilizada para designar uma forma.
 | *MAGNOLIACEAE* |  |  |  | **Magnoliáceas** |
 |  |  | *Magnolia liliifera* var. *obovata* (III Nepal) #1 |  |  |
 | *MELIACEAE* |  |  |  | **Meliáceas** |
-|  |  | *Cedrela odorata* (III populações de Colômbia, Guatemala e Peru) #5 | Cedro cheiroso |  |
-|  | *Swietenia humilis* (II) #1 |  | Mogno das Honduras |  |
+|  |  | *Cedrela odorata* (III Populações da Colômbia, Guatemala e Peru) #5 | Cedro cheiroso |  |
+|  | *Swietenia humilis* (II) #4 |  | Mogno das Honduras |  |
 |  | *Swietenia macrophylla* (II) (população dos neotrópicos – inclui a América Central, a América do Sul e as Caraíbas) #6 |  | Mogno de folha larga |  |
 |  | *Swietenia mahagoni* (II) #5 |  | Mogno das Caraíbas |  |
 | *NEPENTHACEAE* |  |  |  | **Nepentáceas** |
-|  | *Nepenthes* spp. (II) (excepto para as espécies incluídas no anexo A) #1 |  |  |  |
+|  | *Nepenthes* spp. (II) (excepto para as espécies incluídas no anexo A) #4 |  |  |  |
 | *Nepenthes khasiana* (I) |  |  |  |  |
 | *Nepenthes rajah* (I) |  |  |  |  |
 | *ORCHIDACEAE* |  |  |  | **Orquidáceas** |
-|  | ORCHIDACEAE spp. (II) (excepto para as espécies incluídas no anexo A) [(^9^)](http://publications.europa.eu/resource/cellar/021e3b61-eec1-4ee5-a039-8baad695356f.0018.02/DOC_1#E0018) #1 |  | Orquídeas |  |
-| Para todas as espécies a seguir enumeradas incluídas no anexo A, os propágulos e as culturas de tecidos *in vitro*, em meio sólido ou líquido e transportadas em recipientes esterilizados não são abrangidas pelo presente regulamento. |  |  |  |  |
+|  | Orchidaceae spp. (II) (excepto para as espécies incluídas no anexo A) [(^9^)](http://publications.europa.eu/resource/cellar/dae0c36c-9884-44be-98a1-f1010b93bbc3.0018.03/DOC_1#E0018) #4 |  | Orquídeas |  |
+| Para todas as espécies a seguir enumeradas incluídas no anexo A, os propágulos e as culturas de tecidos *in vitro*, em meio sólido ou líquido e transportados em recipientes esterilizados não são abrangidos pelo presente regulamento apenas se os espécimes corresponderem à definição de «reproduzidos artificialmente» em conformidade com o artigo 56.º do Regulamento (CE) n.º 865/2006 da Comissão |  |  |  |  |
 | *Aerangis ellisii* (I) |  |  |  |  |
-| ***Cephalanthera cucullata* (II)** |  |  |  |  |
-| ***Cypripedium calceolus* (II)** |  |  |  |  |
+| ***Cephalanthera cucullata (II)*** |  |  |  |  |
+| ***Cypripedium calceolus (II)*** |  |  |  |  |
 | *Dendrobium cruentum* (I) |  |  |  |  |
-| ***Goodyera macrophylla* (II)** |  |  |  |  |
+| ***Goodyera macrophylla (II)*** |  |  |  |  |
 | *Laelia jongheana* (I) |  |  |  |  |
 | *Laelia lobata* (I) |  |  |  |  |
-| ***Liparis loeselii* (II)** |  |  |  |  |
-| ***Ophrys argolica* (II)** |  |  |  |  |
-| ***Ophrys lunulata* (II)** |  |  |  |  |
-| ***Orchis scopulorum* (II)** |  |  |  |  |
+| ***Liparis loeselii (II)*** |  |  |  |  |
+| ***Ophrys argolica (II)*** |  |  |  |  |
+| ***Ophrys lunulata (II)*** |  |  |  |  |
+| ***Orchis scopulorum (II)*** |  |  |  |  |
 | *Paphiopedilum* spp. (I) |  |  |  |  |
 | *Peristeria elata* (I) |  |  |  |  |
 | *Phragmipedium* spp. (I) |  |  |  |  |
 | *Renanthera imschootiana* (I) |  |  |  |  |
-| ***Spiranthes aestivalis* (II)** |  |  |  |  |
+| ***Spiranthes aestivalis (II)*** |  |  |  |  |
 | *OROBANCHACEAE* |  |  |  | **Orobancáceas** |
-|  | *Cistanche deserticola* (II) #1 |  |  |  |
+|  | *Cistanche deserticola* (II) #4 |  |  |  |
 | *PALMAE* *(ARECACEAE)* |  |  |  | **Arecáceas** |
-|  | *Beccariophoenix madagascariensis* (II) #1 |  |  |  |
+|  | *Beccariophoenix madagascariensis* (II) #4 |  | Manarano |  |
 | *Chrysalidocarpus decipiens* (I) |  |  |  |  |
 |  | *Lemurophoenix halleuxii* (II) |  |  |  |
 |  | *Marojejya darianii* (II) |  |  |  |
-|  | *Neodypsis decaryi* (II) #1 |  |  |  |
-|  | *Ravenea louvelii*(II) |  |  |  |
+|  | *Neodypsis decaryi* (II) #4 |  | Palmeira-triângulo |  |
+|  | *Ravenea louvelii* (II) |  |  |  |
 |  | *Ravenea rivularis* (II) |  |  |  |
 |  | *Satranala decussilvae* (II) |  |  |  |
 |  | *Voanioala gerardii* (II) |  |  |  |
 | *PAPAVERACEAE* |  |  |  | **Papaveráceas** |
 |  |  | *Meconopsis regia* (III Nepal) #1 |  |  |
+| *PASSIFLORACEAE* |  |  |  |  |
+|  | *Adenia olaboensis* (II) |  | Vahisasety |  |
 | *PINACEAE* |  |  |  | **Pináceas** |
 | *Abies guatemalensis* (I) |  |  | Abeto mexicano |  |
 | *PODOCARPACEAE* |  |  |  | **Podocarpáceas** |
 |  |  | *Podocarpus neriifolius* (III Nepal) #1 | Pinho bravo |  |
 | *Podocarpus parlatorei* (I) |  |  | Pinho do monte |  |
 | *PORTULACACEAE* |  |  |  | **Portucaláceas** |
-|  | *Anacampseros* spp. (II) #1 |  |  |  |
-|  | *Avonia* spp. #1 |  |  |  |
-|  | *Lewisia serrata* (II) #1 |  |  |  |
-| *PRIMULACEAE* |  |  |  | **Prímulas, ciclámens** |
-|  | *Cyclamen* spp. (II) [(^10^)](http://publications.europa.eu/resource/cellar/021e3b61-eec1-4ee5-a039-8baad695356f.0018.02/DOC_1#E0019) #1 |  | Ciclámens |  |
-| *PROTEACEAE* |  |  |  | **Proteáceas** |
-|  | *Orothamnus zeyheri* (II) #1 |  |  |  |
-|  | *Protea odorata* (II) #1 |  |  |  |
+|  | *Anacampseros* spp. (II) #4 |  |  |  |
+|  | *Avonia* spp. #4 |  |  |  |
+|  | *Lewisia serrata* (II) #4 |  |  |  |
+| *PRIMULACEAE* |  |  |  | **Primulas, ciclámens** |
+|  | *Cyclamen* spp. (II) [(^10^)](http://publications.europa.eu/resource/cellar/dae0c36c-9884-44be-98a1-f1010b93bbc3.0018.03/DOC_1#E0019) #4 |  | Ciclámens |  |
 | *RANUNCULACEAE* |  |  |  | **Ranunculáceas** |
 |  | *Adonis vernalis* (II) #2 |  |  |  |
 |  | *Hydrastis canadensis* (II) #8 |  |  |  |
-| *ROSACEAE* |  |  |  | Rosáceas |
-|  |  | *Prunus africana* (II) #1 |  | Cerejeira africana |
-| *RUBIACEAE* |  |  |  | Ribiáceas |
+| *ROSACEAE* |  |  |  | **Rosáceas** |
+|  | *Prunus africana* (II) #4 |  | Cerejeira africana |  |
+| *RUBIACEAE* |  |  |  | **Ribiáceas** |
 | *Balmea stormiae* (I) |  |  |  |  |
 | *SARRACENIACEAE* |  |  |  | **Serraceneáceas** |
-|  | *Sarracenia* spp. (II) (excepto para as espécies incluídas no anexo A) #1 |  |  |  |
+|  | *Sarracenia* spp. (II) (excepto para as espécies incluídas no anexo A) #4 |  |  |  |
 | *Sarracenia oreophila* (I) |  |  |  |  |
-| *Sarracenia rubra* ssp. *alabamensis* (I) |  |  |  |  |
-| *Sarracenia rubra* ssp. *jonesii* (I) |  |  |  |  |
+| *Sarracenia rubra* ssp*. alabamensis* (I) |  |  |  |  |
+| *Sarracenia rubra* ssp*. jonesii* (I) |  |  |  |  |
 | *SCROPHULARIACEAE* |  |  |  | **Scrofulariáceas** |
 |  | *Picrorhiza kurrooa* (II) (excluindo *Picrorhiza scrophulariiflora*) #2 |  |  |  |
 | *STANGERIACEAE* |  |  |  | **Stangeriáceas** |
-|  | *Bowenia* spp. (II) #1 |  |  |  |
+|  | *Bowenia* spp. (II) #4 |  |  |  |
 | *Stangeria eriopus* (I) |  |  |  |  |
 | *TAXACEAE* |  |  |  | **Taxáceas** |
-|  | *Taxus chinensis* (II) #2 |  | Teixo da China |  |
-|  | [**►C4**](http://publications.europa.eu/resource/celex/32009R0407R%2804%29) *Taxus cuspidata* (II) [(^11^)](http://publications.europa.eu/resource/cellar/021e3b61-eec1-4ee5-a039-8baad695356f.0018.02/DOC_1#E0020) #2**◄** |  | Teixo do Japão |  |
-|  | *Taxus fuana* (II) #2 |  | Teixo do Tibete |  |
-|  | *Taxus sumatrana* (II) #2 |  | Teixo de Sumatra |  |
+|  | *Taxus chinensis* e táxones infra-específicos desta espécie (II) #2 |  | Teixo da China |  |
+|  | *Taxus cuspidata* e táxones infra-específicos desta espécie (II) [(^11^)](http://publications.europa.eu/resource/cellar/dae0c36c-9884-44be-98a1-f1010b93bbc3.0018.03/DOC_1#E0020) #2 |  | Teixo do Japão |  |
+|  | *Taxus fuana* e táxones infra-específicos desta espécie (II) #2 |  | Teixo do Tibete |  |
+|  | *Taxus sumatrana* e táxones infra-específicos desta espécie (II) #2 |  | Teixo de Sumatra |  |
 |  | *Taxus wallichiana* (II) #2 |  | Teixo do Himalaia |  |
-| *THYMELAEACEAE* *(AQUILARIACEAE)* |  |  |  | Timeleáceas |
-|  | *Aquilaria* spp. (II) #1 |  | Madeira de agar / Aquilária |  |
-|  | *Gonystylus* spp. (II) #1 |  | Ramim |  |
-|  | *Gyrinops* spp. (II) #1 |  | Madeira de agar |  |
+| *THYMELAEACEAE* *(AQUILARIACEAE)* |  |  |  | **Timeleáceas** |
+|  | *Aquilaria* spp. (II) #4 |  | Madeira de ágar/Aquilária |  |
+|  | *Gonystylus* spp. (II) #4 |  | Ramim |  |
+|  | *Gyrinops* spp. (II) #4 |  | Madeira de ágar |  |
 | *TROCHODENDRACEAE* *(TETRACENTRACEAE)* |  |  |  | **Trocodendráceas** |
 |  |  | *Tetracentron sinense* (III Nepal) #1 |  |  |
 | *VALERIANACEAE* |  |  |  | **Valerianáceas** |
-|  | *Nardostachys grandiflora* #2 |  |  |  |
+|  | *Nardostachys grandiflora* (II) #2 |  |  |  |
+| *VITACEAE* |  |  |  |  |
+|  |  | *Cyphostemma elephantopus* (II) |  | Lazampasika |
+|  |  | *Cyphostemma montagnacii* (II) |  | Lazambohitra |
 | *WELWITSCHIACEAE* |  |  |  | **Velvitsquiáceas** |
-|  | *Welwitschia mirabilis* (II) #1 |  |  |  |
+|  | *Welwitschia mirabilis* (II) #4 |  |  |  |
 | *ZAMIACEAE* |  |  |  | **Zamiáceas** |
-|  | ZAMIACEAE spp. (II) (excepto para as espécies incluídas no anexo A) #1 |  | Cicas |  |
+|  | Zamiaceae spp. (II) (excepto para as espécies incluídas no anexo A) #4 |  | Cicas |  |
 | *Ceratozamia* spp. (I) |  |  |  |  |
 | *Chigua* spp. (I) |  |  |  |  |
 | *Encephalartos* spp. (I) |  |  |  |  |
 | *Microcycas calocoma* (I) |  |  |  |  |
 | *ZINGIBERACEAE* |  |  |  | **Zingiberáceas** |
-|  | *Hedychium philippinense* (II) #1 |  |  |  |
-| *ZYGOPHYLLACEAE* |  |  |  | **Zigofiláceas** |
+|  | *Hedychium philippinense* (II) #4 |  |  |  |
+| *ZYGOPHYLLACEAE* |  |  |  | **Zigofilláceas** |
+|  | *Bulnesia sarmientoi* (II) #11 |  | Pau-santo |  |
 |  | *Guaiacum* spp. (II) #2 |  | Pau da vida, pau-santo |  |
-|  |  | *Bulnesia sarmientoi* (III Argentina) #11 | Pau-santo |  |
-| (^1^) População da Argentina (incluída no anexo B): (^2^) População da Bolívia (incluída no anexo B): (^3^) População do Chile (incluída no anexo B): (^4^) População do Peru (incluída no anexo B): (^5^) Todas as espécies são incluídas no anexo II, excepto *Balaena mysticetus, Eubalaena* spp., *Balaenoptera acutorostrata* (excepo a população da Gronelândia Ocidental), *Balaenoptera bonaerensis, Balaenoptera borealis, Balaenoptera edeni, Balaenoptera musculus, Balaenoptera physalus, Megaptera novaeangliae, Orcaella brevirostris, Sotalia* spp., *Sousa* spp., *Eschrichtius robustus, Lipotes vexillifer, Caperea marginata, Neophocaena phocaenoides, Phocoena sinus, Physeter catodon, Platanista* spp., *Berardius* spp. e *Hyperoodon* spp., incluídas no anexo I. Os espécimes das espécies incluídas no anexo II da Convenção, incluindo produtos e derivados diversos dos produtos derivados da carne para fins comerciais, capturados pela população da Gronelândia sob licença concedida pela autoridade competente em causa, serão tratados como pertencendo ao anexo B. É estabelecida uma quota zero de exportação anual para espécimes vivos de *Tursiops truncatus* da população do Mar Negro retirados do seu meio natural e transaccionados para fins principalmente comerciais. (^6^) Populações de Botswana, Namíbia, África do Sul e Zimbabwe (incluídas no anexo B):(^7^) Não são abrangidos pelo presente regulamento:Fósseis Areia coralífera, isto é, material que consiste inteira ou parcialmente em fragmentos de coral morto de granulometria fina, com diâmetro não superior a 2 mm, e que pode igualmente conter, entre outros elementos, restos de conchas de foraminíferos e moluscos, esqueletos de crustáceos e algas coralinas Fragmentos de coral (incluindo seixo fino a grosso), isto é, fragmentos não consolidados de coral morto digitiforme e outro material de diâmetro compreendido entre 2 e 30 mm.(^8^) Os espécimes propagados artificialmente dos híbridos e/ou cultivares a seguir enumerados não são abrangidos pelo presente regulamento: *Hatiora* x *graeseri* *Schlumbergera* x *buckleyi* *Schlumbergera russelliana* x *Schlumbergera truncata* *Schlumbergera orssichiana* x *Schlumbergera truncata* *Schlumbergera opuntioides* x *Schlumbergera truncata* *Schlumbergera truncata* (cultivares) Mutantes cromáticos de *Cactaceae* spp. sem clorofila, enxertados em: *Harrisia «Jusbertii», Hylocereus trigonus ou Hylocereus undatus* *Opuntia microdasys* (cultivares).(^9^) Os espécimes propagados artificialmente dos géneros a seguir enumerados não são abrangidos pelo presente regulamento, desde que estejam cumpridas as condições a seguir enumeradas nas alíneas a) e b): *Cymbidium, Dendrobium, Phalaenopsis* e *Vanda*:a) Os espécimes são facilmente identificáveis como espécimes reproduzidos artificialmente e não mostram sinais de terem sido colhidos no meio natural, como por exemplo danos mecânicos ou desidratação pronunciada resultantes da colheita, crescimento irregular e forma ou tamanho heterogéneos num mesmo taxon ou remessa, algas ou outros organismos epifílicos nas folhas ou danos causados por insectos ou outras pragas; eb) i) quando a remessa é feita sem ser em estado de floração, os espécimes devem ser comercializados em remessas compostas por contentores individuais (como pacotes, caixas, caixotes ou prateleiras individuais de recipientes CC), cada uma das quais com 20 ou mais plantas do mesmo híbrido; as plantas embaladas num mesmo contentor devem apresentar um elevado grau de uniformidade e de estado de saúde; e as remessas devem ser acompanhadas por documentação, por exemplo facturas, que indique claramente o número de plantas de cada híbrido; ou ii) quando a remessa é feita em estado de floração, com pelo menos uma flor totalmente aberta por espécime, não é exigido nenhum número mínimo de espécimes por remessa, mas os espécimes devem apresentar-se profissionalmente processados para venda a retalho, ou seja, etiquetados com etiquetas impressas ou embalados em embalagens etiquetadas, indicando a denominação do híbrido e o país de processamento final. Esses elementos devem estar claramente visíveis, de modo a permitir a sua fácil verificação. As plantas que não reúnem claramente as condições necessárias para beneficiar da isenção devem ser acompanhadas de documentos CITES adequados. (^10^) Os espécimes reproduzidos artificialmente de cultivares de *Cyclamen persicum* não são abrangidos pelo presente regulamento. Esta derrogação não é, no entanto, aplicável aos espécimes comercializados sob a forma de tubérculos em período latente. (^11^) Os híbridos e cultivares de *Taxus cuspidata* reproduzidos artificialmente, vivos, em vasos ou outros contentores pequenos, sendo cada remessa acompanhada por uma etiqueta ou um documento indicando o nome do táxon ou táxones e incluindo o texto «reprodução artificial», não são abrangidos pelo presente regulamento. |  |  |  |  |
+| (^1^) População da Argentina (incluída no anexo B): (^2^) População da Bolívia (incluída no anexo B): (^3^) População do Chile (incluída no anexo B): (^4^) População do Peru (incluída no anexo B): (^5^) Todas as espécies são incluídas no anexo II, excepto *Balaena mysticetus, Eubalaena* spp., *Balaenoptera acutorostrat*a (excepo a população da Gronelândia Ocidental), *Balaenoptera bonaerensis, Balaenoptera borealis, Balaenoptera edeni, Balaenoptera musculus, Balaenoptera omurai, Balaenoptera physalus, Megaptera novaeangliae, Orcaella brevirostris, Orcaella heinsohni, Sotalia* spp., *Sousa* spp., *Eschrichtius robustus, Lipotes vexillifer, Caperea marginata, Neophocaena phocaenoides, Phocoena sinus, Physeter macrocephalus, Platanista* spp., *Berardius* spp. e *Hyperoodon* spp., incluídas no anexo I. Os espécimes das espécies incluídas no anexo II da Convenção, incluindo produtos e derivados diversos dos produtos derivados da carne para fins comerciais, capturados pela população da Gronelândia sob licença concedida pela autoridade competente em causa, serão tratados como pertencendo ao anexo B. É estabelecida uma quota zero de exportação anual para espécimes vivos de *Tursiops truncatus* da população do Mar Negro retirados do seu meio natural e transaccionados para fins principalmente comerciais. (^6^) Populações do Botswana, Namíbia, África do Sul e Zimbabwe (incluídas no anexo B):(^7^) Não são abrangidos pelo presente regulamento:Fósseis; Areia coralífera, isto é, material que consiste inteira ou parcialmente em fragmentos de coral morto de granulometria fina, com diâmetro não superior a 2 mm, e que pode igualmente conter, entre outros elementos, restos de conchas de foraminíferos e moluscos, esqueletos de crustáceos e algas coralinas; Fragmentos de coral (incluindo seixo fino a grosso), isto é, fragmentos não consolidados de coral morto digitiforme e outro material com dimensão entre 2 e 30 mm, medidos em qualquer direcção.(^8^) Os espécimes propagados artificialmente dos híbridos e/ou cultivares a seguir enumerados não são abrangidos pelo presente regulamento: *Hatiora* x *graeseri*; *Schlumbergera* x *buckleyi* *Schlumbergera russelliana* x *Schlumbergera truncata*; *Schlumbergera orssichiana* x *Schlumbergera truncata*; *Schlumbergera opuntioides* x *Schlumbergera truncata*; *Schlumbergera truncata* (cultivares); Mutantes cromáticos de *Cactaceae* spp., enxertados em: *Harrisia «Jusbertii», Hylocereus trigonus* ou *Hylocereus undatus*; *Opuntia microdasys* (cultivares):(^9^) Os híbridos reproduzidos artificialmente dos géneros a seguir enumerados não são abrangidos pelo presente regulamento, desde que estejam cumpridas as condições a seguir enumeradas nas alíneas a) e b): *Cymbidium, Dendrobium, Phalaenopsis* e *Vanda*:a) Os espécimes são facilmente identificáveis como espécimes reproduzidos artificialmente e não mostram sinais de terem sido colhidos no meio natural, como por exemplo danos mecânicos ou desidratação pronunciada resultantes da colheita, crescimento irregular e forma ou tamanho heterogéneos num mesmo táxon ou remessa, algas ou outros organismos epifílicos nas folhas ou danos causados por insectos ou outras pragas; eb) i) quando a remessa é feita sem ser em estado de floração, os espécimes devem ser comercializados em remessas compostas por contentores individuais (como pacotes, caixas, caixotes ou prateleiras individuais de recipientes CC), cada uma das quais com 20 ou mais plantas do mesmo híbrido; as plantas embaladas num mesmo contentor devem apresentar um elevado grau de uniformidade e de estado de saúde; e as remessas devem ser acompanhadas por documentação, por exemplo facturas, que indique claramente o número de plantas de cada híbrido; ou ii) quando a remessa é feita em estado de floração, com pelo menos uma flor totalmente aberta por espécime, não é exigido nenhum número mínimo de espécimes por remessa, mas os espécimes devem apresentar-se profissionalmente processados para venda a retalho, ou seja, etiquetados com etiquetas impressas ou embalados em embalagens etiquetadas, indicando a denominação do híbrido e o país de processamento final. Esses elementos devem estar claramente visíveis, de modo a permitir a sua fácil verificação.As plantas que não reúnem claramente as condições necessárias para beneficiar da isenção devem ser acompanhadas de documentos CITES adequados. (^10^) Os espécimes reproduzidos artificialmente de cultivares de *Cyclamen persicum* não são abrangidos pelo presente regulamento. Esta derrogação não é, no entanto, aplicável aos espécimes comercializados sob a forma de tubérculos em período latente. (^11^) Os híbridos e cultivares de *Taxus cuspidata* reproduzidos artificialmente, vivos, em vasos ou outros contentores pequenos, sendo cada remessa acompanhada por uma etiqueta ou um documento indicando o nome do táxon ou táxones e incluindo o texto «reprodução artificial», não são abrangidos pelo presente regulamento. |  |  |  |  |
 
 |  | *Anexo D* | *Nomes vulgares* |
 | --- | --- | --- |
 | **FAUNA** |  |  |
 | CHORDATA (CORDADOS) |  |  |
-| ***MAMMALIA*** |  | MAMÍFEROS |
+| ***MAMMALIA*** |  | Mamíferos |
 | *CARNIVORA* |  |  |
 | **Canidae** |  | **Canídeos** |
 | *Vulpes vulpes griffithi* (III Índia) §1 | Raposa vermelha de Caxemira |  |
@@ -1624,7 +1639,7 @@ c) «fa» é utilizada para designar uma forma.
 | *Dendrolagus matschiei* | Canguru arborícola de Matsche |  |
 | *Dendrolagus pulcherrimus* | Canguru arborícola de manto dourado |  |
 | *Dendrolagus stellarum* | Canguru arborícola de Lumholtz |  |
-| ***AVES*** |  | Aves |
+| **AVES** |  | **AVES** |
 | *ANSERIFORMES* |  |  |
 | **Anatidae** |  | **Anatídeos** |
 | *Anas melleri* | Pato de Madagáscar |  |
@@ -1639,10 +1654,10 @@ c) «fa» é utilizada para designar uma forma.
 | *GALLIFORMES* |  |  |
 | **Cracidae** |  | **Cracídeos** |
 | *Crax alector* | Mutum negro |  |
-| *Pauxi unicornis* | Mutum cornudo do Sul |  |
+| *Pauxi unicornis* | Mutum cornudo do sul |  |
 | *Penelope pileata* | Guan de crista branca |  |
 | **Megapodiidae** |  | **Megapodiídeos** |
-| Eulipoa wallacei | Megapódio das Molucas |  |
+| *Eulipoa wallacei* | Megapódio das Molucas |  |
 | **Phasianidae** |  | **Fasianídeos** |
 | *Arborophila gingica* | Perdiz de Rickett |  |
 | *Lophura bulweri* | Faisão de Bulwer |  |
@@ -1671,8 +1686,8 @@ c) «fa» é utilizada para designar uma forma.
 | *Erythrura viridifacies* | Diamante de faces verdes |  |
 | *Estrilda quartinia* (frequentemente comercializado como *Estrilda melanotis*) | Bico de lacre tropical |  |
 | *Hypargos niveoguttatus* | Bengalim de Peter |  |
-| *Lonchura griseicapilla* | Bico de chumbo de cabeça cinzenta |  |
-| *Lonchura punctulata* | Bico de chumbo malhado |  |
+| *Lonchura griseicapilla* | Bico-de-chumbo de cabeça cinzenta |  |
+| *Lonchura punctulata* | Bico-de-chumbo malhado |  |
 | *Lonchura stygia* | Capuchinho preto |  |
 | **Fringillidae** |  | **Fringilídeos** |
 | *Carduelis ambigua* | Verdilhão de cabeça negra |  |
@@ -1703,11 +1718,15 @@ c) «fa» é utilizada para designar uma forma.
 | *Cosmopsarus regius* | Estorninho real |  |
 | *Mino dumontii* | Mainá de faces amarelas |  |
 | *Sturnus erythropygius* | Estorninho de cabeça branca |  |
-| ***REPTILIA*** |  | RÉPTEIS |
+| **REPTILIA** |  | RÉPTEIS |
 | *TESTUDINES* |  |  |
 | **Geoemydidae** |  | **Testunídeos** |
 | *Melanochelys trijuga* | Tartaruga negra indiana |  |
 | *SAURIA* |  |  |
+| **Agamidae** |  |  |
+| *Physignathus cocincinus* | **Dragão d’-água** |  |
+| **Anguidae** |  |  |
+| *Abronia graminea* | Lagarto alicante terrestre |  |
 | **Cordylidae** |  | **Cordilídeos** |
 | *Zonosaurus karsteni* | Lagarto plano de Karsten |  |
 | *Zonosaurus quadrilineatus* | Lagarto plano de quatro estrias |  |
@@ -1717,6 +1736,8 @@ c) «fa» é utilizada para designar uma forma.
 | *Rhacodactylus leachianus* | Geco gigante da Nova Caledónia |  |
 | *Teratoscincus microlepis* | Geco do deserto de Baloch |  |
 | *Teratoscincus scincus* | Geco de olhos de rã |  |
+| **Iguanidae** |  |  |
+| *Ctenosaura quinquecarinata* | Iguana de cauda de chicote |  |
 | **Scincidae** |  | **Scindídeos** |
 | *Tribolonotus gracilis* | Escinco crocodilo da Nova Guiné |  |
 | *Tribolonotus novaeguineae* | Escinco crocodilo de olhos vermelhos |  |
@@ -1735,13 +1756,13 @@ c) «fa» é utilizada para designar uma forma.
 | *Lapemis curtus* (Inclui *Lapemis hardwickii*) §1 | Serpente marinha dourada |  |
 | **Viperidae** |  | **Viperídeos** |
 | *Calloselasma rhodostoma* §1 | Víbora malaia |  |
-| **AMPHIBIA** |  | Anfíbios |
+| **AMPHIBIA** |  | ANFÍBIOS |
 | *ANURA* |  | Rãs e sapos |
-| **Hylidae** |  | Hilídeos |
-| *Phyllomedusa sauvagii* | Rã macaco do Chaco |  |
-| **Leptodactylidae** |  | Leptodactilídeos |
-| *Leptodactylus laticeps* | Rã coral / Rã da chuva |  |
-| **Ranidae** |  | Ranídeos |
+| **Hylidae** |  | **Hilídeos** |
+| *Phyllomedusa sauvagii* | Rã-macaco do Chaco |  |
+| **Leptodactylidae** |  | **Leptodactilídeos** |
+| *Leptodactylus laticeps* | Rã coral/rã da chuva |  |
+| **Ranidae** |  | **Ranídeos** |
 | *Limnonectes macrodon* | Rã malaia de verrugas |  |
 | *Rana shqiperica* | Rã dos charcos dos Balcãs |  |
 | *CAUDATA* |  |  |
@@ -1756,10 +1777,10 @@ c) «fa» é utilizada para designar uma forma.
 | *Paramesotriton* spp. | Tritão de verrugas |  |
 | *Salamandra algira* | Salamandra de fogo argelina |  |
 | *Tylototriton* spp. | Tritão de corcunda |  |
-| ***ACTINOPTERYGII*** |  | Peixes |
+| **ACTINOPTERYGII** |  | **PEIXES** |
 | *PERCIFORMES* |  |  |
 | **Apogonidae** |  | **Apogonídeos** |
-|  | *Pterapogon kauderni* | Peixe cardinal de Banghai |
+| *Pterapogon kauderni* | Peixe-cardinal de Banghai |  |
 | ARTHROPODA (ARTRÓPODES) |  |  |
 | ***INSECTA*** |  | Insectos |
 | *LEPIDOPTERA* |  | Borboletas |
@@ -1777,9 +1798,9 @@ c) «fa» é utilizada para designar uma forma.
 | *Arisaema galeatum* |  |  |
 | *Arisaema nepenthoides* |  |  |
 | *Arisaema sikokianum* |  |  |
-| *Arisaema thunbergii* var. *urashima* |  |  |
+| *Arisaema thunbergii* var*. urashima* |  |  |
 | *Arisaema tortuosum* |  |  |
-| *Biarum davisii* ssp. *marmarisense* |  |  |
+| *Biarum davisii* ssp*. marmarisense* |  |  |
 | *Biarum ditschianum* |  |  |
 | *COMPOSITAE (ASTERACEAE)* |  | **Asteráceas** |
 | *Arnica montana* §3 |  |  |
@@ -1797,32 +1818,32 @@ c) «fa» é utilizada para designar uma forma.
 | *Dalbergia granadillo* §4 |  |  |
 | *Dalbergia retusa* (excepto para as populações incluídas no anexo C) §4 |  |  |
 | *Dalbergia stevensonii* (excepto para as populações incluídas no anexo C) §4 |  |  |
+| *LILIACEAE* |  | **Liliáceas** |
+| *Trillium pusillum* |  |  |
+| *Trillium rugelii* |  |  |
+| *Trillium sessile* |  |  |
 | *LYCOPODIACEAE* |  | **Licopodiáceas** |
 | *Lycopodium clavatum* §3 |  |  |
 | *MELIACEAE* |  | **Meliáceas** |
-| *Cedrela fissilis* §4 | Cedro-batata / cedro-rosa |  |
-| *Cedrela lilloi (C. angustifolia)*) §4 |  |  |
+| *Cedrela fissilis* §4 | Cedro-batata/cedro-rosa |  |
+| *Cedrela lilloi (C. angustifolia)* §4 |  |  |
 | *Cedrela montana* §4 |  |  |
 | *Cedrela oaxacensis* §4 |  |  |
 | *Cedrela odorata* (excepto para as populações incluídas no anexo C) §4 | Cedro-cheiroso |  |
 | *Cedrela salvadorensis* §4 |  |  |
 | *Cedrela tonduzii* §4 |  |  |
-| MENYANTHACEAE |  | **Meniantáceas** |
+| *MENYANTHACEAE* |  | **Meniantáceas** |
 | *Menyanthes trifoliata* §3 |  |  |
-| *PARMELIACEAE* |  | Parmeliáceas |
-|  | *Cetraria islandica* §3 |  |
+| *PARMELIACEAE* |  | **Parmeliáceas** |
+| *Cetraria islandica* §3 |  |  |
 | *PASSIFLORACEAE* |  | **Passifloráceas** |
 | *Adenia glauca* |  |  |
 | *Adenia pechuelli* |  |  |
-| *PORTULACACEAE* |  | **Portulacáceas** |
-| *Ceraria carrissoana* |  |  |
-| *Ceraria fruticulosa* |  |  |
-| *LILIACEAE* |  | **Liliáceas** |
-|  | *Trillium pusillum* |  |
-|  | *Trillium rugelii* |  |
-|  | *Trillium sessile* |  |
 | *PEDALIACEAE* |  | **Pedaliáceas** |
 | *Harpagophytum* spp. §3 |  |  |
+| *PORTULACACEAE* |  | **Portula cáceas** |
+| *Ceraria carrissoana* |  |  |
+| *Ceraria fruticulosa* |  |  |
 | *SELAGINELLACEAE* |  | **Selagineláceas** |
 | *Selaginella lepidophylla* | Rosa de Jericó |  |
 
