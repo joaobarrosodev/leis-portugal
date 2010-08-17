@@ -10,7 +10,11 @@
 
 [Artigo 4.º — Notificação da recepção do ficheiro de resposta](artigo-0004.md)
 
+[Artigo 4.º-A — Reenvio de dados pelo juiz](artigo-0004-a.md)
+
 [Artigo 5.º — Segurança da informação](artigo-0005.md)
+
+[Artigo 5.º-A — Harmonização de prazos de conservação distintos](artigo-0005-a.md)
 
 [Artigo 6.º — Envio electrónico de outros pedidos](artigo-0006.md)
 

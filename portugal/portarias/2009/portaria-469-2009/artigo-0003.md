@@ -1,6 +1,6 @@
 ###### Artigo 3.º — Resposta dos fornecedores ao pedido de dados
 
-1 - Após recepção de um pedido de dados, o fornecedor de serviços de comunicações electrónicas publicamente disponíveis ou de uma rede pública de comunicações («o fornecedor») procede imediatamente à pesquisa dos mesmos, de acordo com a ordem cronológica de recepção do pedido ou o grau de urgência determinado no despacho fundamentado do juiz.
+1 - Após recepção de um pedido de dados, o fornecedor de serviços de comunicações electrónicas publicamente disponíveis ou de uma rede pública de comunicações ('o fornecedor') procede imediatamente à pesquisa dos mesmos, de acordo com a ordem cronológica de recepção do pedido ou o grau de urgência determinado.
 
 2 - Logo que a pesquisa de dados esteja concluída, o fornecedor:
 
@@ -18,6 +18,8 @@ c) São encriptados mediante chaves assimétricas, disponibilizadas através de 
 
 4 - O fornecedor solicita, através da aplicação informática, que o pedido de dados seja rectificado ou completado quando:
 
-a) Se verifique uma divergência entre o despacho fundamentado do juiz e o preenchimento do formulário electrónico;
+a) Se verifique uma divergência entre a ordem do juiz e os restantes dados constantes do formulário electrónico;
 
 b) Falte algum dos elementos referidos no n.º 3 do artigo 2.º
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 694/2010 - Diário da República n.º 158/2010, Série I de 2010-08-16](https://diariodarepublica.pt/dr/detalhe/portaria/694-2010-343153), em vigor a partir de 2010-08-17
