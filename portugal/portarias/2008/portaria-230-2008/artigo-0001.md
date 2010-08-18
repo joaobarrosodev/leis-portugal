@@ -6,6 +6,8 @@
 
 3 - Os Cursos EFA e as formações modulares desenvolvem-se segundo percursos de dupla certificação, nos termos da alínea c) do artigo 3.º do Decreto-Lei n.º 396/2007, de 31 de Dezembro, e, sempre que tal se revele adequado ao perfil e história de vida dos adultos, apenas de habilitação escolar.
 
-4 - Sem prejuízo do disposto no número anterior, para os adultos já detentores do 3.º ciclo do ensino básico ou do nível secundário de educação, que pretendam obter uma dupla certificação, pode, a título excepcional, ser desenvolvida apenas a componente de formação tecnológica do curso EFA correspondente.
+4 - Sem prejuízo do disposto no número anterior, para os adultos, já detentores do 3º ciclo do ensino básico ou do nível secundário de educação, que pretendam obter uma dupla certificação, pode, sempre que se mostre adequado, ser desenvolvida apenas a componente de formação tecnológica do curso EFA correspondente.
 
 5 - As formações modulares são capitalizáveis para a obtenção de uma ou mais de uma qualificação constante no Catálogo Nacional de Qualificações e permitem a criação de percursos flexíveis de duração variada, caracterizados pela adaptação a diferentes modalidades de formação, públicos-alvo, metodologias, contextos formativos e formas de avaliação.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 711/2010 - Diário da República n.º 159/2010, Série I de 2010-08-17](https://diariodarepublica.pt/dr/detalhe/portaria/711-2010-342840), em vigor a partir de 2010-08-18

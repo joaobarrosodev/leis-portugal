@@ -16,6 +16,8 @@ e) Manter uma estreita cooperação com os demais elementos da equipa pedagógic
 
 3 - É aplicável ao grupo de formadores dos Cursos EFA, com as necessárias adaptações, o regime previsto para os formadores que integram a equipa técnico-pedagógica dos centros novas oportunidades e que desenvolvem processos de RVCC de nível básico e de nível secundário, nos termos do respectivo despacho.
 
-4 - Os formadores da componente de formação de base dos Cursos EFA de nível secundário devem, sempre que necessário, assegurar o exercício das suas funções em regime de co-docência, entendida esta como a leccionação da unidade, em simultâneo, por mais de um formador, relativamente a, pelo menos, 50 % da carga horária de cada unidade de formação de curta duração dessa componente.
+4 - (Revogado.)
 
 5 - Os formadores da componente tecnológica devem satisfazer os requisitos do regime de acesso e exercício da respectiva função, nos termos da legislação em vigor.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 711/2010 - Diário da República n.º 159/2010, Série I de 2010-08-17](https://diariodarepublica.pt/dr/detalhe/portaria/711-2010-342840), em vigor a partir de 2010-08-18
