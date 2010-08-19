@@ -10,6 +10,8 @@
 
 [Artigo 2.º](artigo-0002.md)
 
+[Artigo 2.º-A](artigo-0002-a.md)
+
 ## CAPÍTULO II
 
 ### REGRAS E ÂMBITO DE APLICAÇÃO DA NOTIFICAÇÃO
@@ -35,6 +37,10 @@
 [Artigo 10.º](artigo-0010.md)
 
 [Artigo 11.º](artigo-0011.md)
+
+[Artigo 11.º-A](artigo-0011-a.md)
+
+[Artigo 11.º-B](artigo-0011-b.md)
 
 [Artigo 12.º](artigo-0012.md)
 
@@ -62,18 +68,22 @@
 
 [Artigo 19.º](artigo-0019.md)
 
+[ANEXO I](anexo-i/anexo.md)
+
+[ANEXO II](anexo-ii/anexo.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/2c0f7612-1bcf-4aff-b34b-a80517154b0e.0018.02/DOC_1#ntc1-L_2009145PT.01000101-E0001) Parecer emitido em 21 de Outubro de 2008 (ainda não publicado no Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/4bfefccf-acd6-420b-b8ed-03e703b09ca5.0018.03/DOC_1#src.E0001)) Parecer emitido em 21 de Outubro de 2008 (ainda não publicado no Jornal Oficial).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/2c0f7612-1bcf-4aff-b34b-a80517154b0e.0018.02/DOC_1#ntc2-L_2009145PT.01000101-E0002) [JO C 88 de 9.4.2008, p. 1](http://publications.europa.eu/resource/oj/JOC_2008_088_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/4bfefccf-acd6-420b-b8ed-03e703b09ca5.0018.03/DOC_1#src.E0002)) JO C 88 de 9.4.2008, p. 1.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/2c0f7612-1bcf-4aff-b34b-a80517154b0e.0018.02/DOC_1#ntc3-L_2009145PT.01000101-E0003) [JO L 332 de 31.12.1993, p. 7](http://publications.europa.eu/resource/oj/JOL_1993_332_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/4bfefccf-acd6-420b-b8ed-03e703b09ca5.0018.03/DOC_1#src.E0003)) JO L 332 de 31.12.1993, p. 7.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/2c0f7612-1bcf-4aff-b34b-a80517154b0e.0018.02/DOC_1#ntc4-L_2009145PT.01000101-E0004) Ver anexo I.
+> ([^4^](http://publications.europa.eu/resource/cellar/4bfefccf-acd6-420b-b8ed-03e703b09ca5.0018.03/DOC_1#src.E0004)) Ver anexo I.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/2c0f7612-1bcf-4aff-b34b-a80517154b0e.0018.02/DOC_1#ntc5-L_2009145PT.01000101-E0005) [JO L 310 de 30.11.1996, p. 1](http://publications.europa.eu/resource/oj/JOL_1996_310_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/4bfefccf-acd6-420b-b8ed-03e703b09ca5.0018.03/DOC_1#src.E0005)) JO L 310 de 30.11.1996, p. 1.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/2c0f7612-1bcf-4aff-b34b-a80517154b0e.0018.02/DOC_1#ntc6-L_2009145PT.01000101-E0006) [JO L 112 de 29.4.1997, p. 56](http://publications.europa.eu/resource/oj/JOL_1997_112_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/4bfefccf-acd6-420b-b8ed-03e703b09ca5.0018.03/DOC_1#src.E0006)) JO L 112 de 29.4.1997, p. 56.
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/2c0f7612-1bcf-4aff-b34b-a80517154b0e.0018.02/DOC_1#ntc7-L_2009145PT.01000101-E0007) [JO L 52 de 22.2.1997, p. 1](http://publications.europa.eu/resource/oj/JOL_1997_052_R_TOC).
+> ([^7^](http://publications.europa.eu/resource/cellar/4bfefccf-acd6-420b-b8ed-03e703b09ca5.0018.03/DOC_1#src.E0007)) JO L 87 de 31.3.2009, p. 164.
