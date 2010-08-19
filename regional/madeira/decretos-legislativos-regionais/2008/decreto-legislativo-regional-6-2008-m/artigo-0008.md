@@ -6,8 +6,8 @@ a) Mantêm a redução em função da idade e tempo de serviço;
 
 b) Os docentes que já tiverem beneficiado da redução de oito horas da componente lectiva mantêm essa redução, não podendo beneficiar das reduções previstas no n.º 1 do artigo 75.º do Estatuto da Carreira Docente da Região Autónoma da Madeira;
 
-c) Os docentes que já tiverem beneficiado da redução de duas, quatro ou seis horas da componente lectiva mantêm essa redução, podendo beneficiar das reduções previstas no n.º 1 do artigo 75.º do Estatuto da Carreira Docente da Região Autónoma da Madeira;
-
-até ao limite de oito horas, quando preencherem os requisitos ali previstos.
+c) Os docentes que já tiverem beneficiado da redução de duas, quatro ou seis horas da componente lectiva mantêm essa redução, podendo beneficiar das reduções previstas no n.º 1 do artigo 75.º do Estatuto da Carreira Docente da Região Autónoma da Madeira até ao limite de oito horas, quando preencherem os requisitos ali previstos.
 
 2 - O disposto no n.º 3 do artigo 75.º do Estatuto da Carreira Docente da Região Autónoma da Madeira não se aplica aos docentes da educação pré-escolar e do 1.º ciclo do ensino básico que sejam abrangidos pelo regime transitório de aposentação previsto nos n.os 7 a 9 do artigo 5.º do Decreto-Lei n.º 229/2005, de 29 de Dezembro.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 21/2008 - Diário da República n.º 81/2008, Série I de 2008-04-24](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/21-2008-249550), em vigor a partir de 2008-02-26

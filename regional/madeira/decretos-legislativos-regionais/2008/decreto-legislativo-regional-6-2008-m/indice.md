@@ -30,6 +30,8 @@
 
 [Artigo 12.º — Entrada em vigor](artigo-0012.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se refere o artigo 1.º do presente decreto legislativo regional)](anexo-i/anexo.md)
 
 ### Capítulo I — Princípios gerais
@@ -122,6 +124,20 @@
 
 ### Capítulo VII — Carreira docente
 
+### Subcapítulo I — Princípios gerais
+
+[Artigo 37.º — Natureza e estrutura da carreira docente](anexo-i/artigo-0037.md)
+
+[Artigo 38.º — Conteúdo funcional](anexo-i/artigo-0038.md)
+
+[Artigo 39.º — Ingresso](anexo-i/artigo-0039.md)
+
+[Artigo 40.º — Progressão](anexo-i/artigo-0040.md)
+
+[Artigo 41.º — Transição para o 6.º escalão](anexo-i/artigo-0041.md)
+
+[Subcapítulo II — Condições de progressão e transição](anexo-i/subcapitulo-ii.md)
+
 #### Secção I — Contagem de tempo de serviço
 
 [Artigo 42.º — Exercício de funções não docentes](anexo-i/artigo-0042.md)
@@ -191,6 +207,36 @@
 [Artigo 70.º — Acumulação de funções](anexo-i/artigo-0070.md)
 
 ### Capítulo X — Condições de trabalho
+
+### Subcapítulo I — Princípios gerais
+
+[Artigo 71.º — Regime geral](anexo-i/artigo-0071.md)
+
+### Subcapítulo II — Duração de trabalho
+
+[Artigo 72.º — Duração semanal](anexo-i/artigo-0072.md)
+
+[Artigo 73.º — Componente lectiva](anexo-i/artigo-0073.md)
+
+[Artigo 74.º — Organização da componente lectiva](anexo-i/artigo-0074.md)
+
+[Artigo 75.º — Redução da componente lectiva](anexo-i/artigo-0075.md)
+
+[Artigo 76.º — Exercício de outras funções pedagógicas](anexo-i/artigo-0076.md)
+
+[Artigo 77.º — Dispensa da componente lectiva](anexo-i/artigo-0077.md)
+
+[Artigo 78.º — Componente não lectiva](anexo-i/artigo-0078.md)
+
+[Artigo 79.º — Serviço docente extraordinário](anexo-i/artigo-0079.md)
+
+[Artigo 80.º — Serviço docente nocturno](anexo-i/artigo-0080.md)
+
+[Artigo 81.º — Tempo parcial](anexo-i/artigo-0081.md)
+
+### Subcapítulo III — Férias, faltas e licenças
+
+[Artigo 82.º — Regime geral](anexo-i/artigo-0082.md)
 
 #### Secção I — Férias
 
