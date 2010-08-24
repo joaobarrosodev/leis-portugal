@@ -1,5 +1,7 @@
 ## Anexo I — Unidades territoriais no continente
 
+Unidades territoriais no continente
+
 Região do Norte
 
 Unidade territorial do Minho-Lima
@@ -54,7 +56,7 @@ Alvaiázere, Ansião, Arganil, Castanheira de Pêra, Figueiró dos Vinhos, Góis
 
 Unidade territorial do Pinhal Interior Sul
 
-Mação, Oleiros, Proença-a-Nova, Sertã e Vila de Rei.
+Oleiros, Proença-a-Nova, Sertã e Vila de Rei.
 
 Unidade territorial do Dão-Lafões
 
@@ -92,7 +94,7 @@ Almeirim, Alpiarça, Azambuja, Benavente, Cartaxo, Chamusca, Coruche, Golegã, R
 
 Unidade territorial do Médio Tejo
 
-Abrantes, Alcanena, Constância, Entroncamento, Ferreira do Zêzere, Ourém, Sardoal, Tomar, Torres Novas e Vila Nova da Barquinha.
+Abrantes, Alcanena, Constância, Entroncamento, Ferreira do Zêzere, Mação, Ourém, Sardoal, Tomar, Torres Novas e Vila Nova da Barquinha.
 
 Unidade territorial do Oeste
 
@@ -121,5 +123,7 @@ Região do Algarve
 Unidade territorial do Algarve
 
 Albufeira, Alcoutim, Aljezur, Castro Marim, Faro, Lagoa, Lagos, Loulé, Monchique, Olhão, Portimão, São Brás de Alportel, Silves, Tavira, Vila do Bispo e Vila Real de Santo António.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 21/2010 - Diário da República n.º 163/2010, Série I de 2010-08-23](https://diariodarepublica.pt/dr/detalhe/lei/21-2010-343580), em vigor a partir de 2010-08-24
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 85/2009 - Diário da República n.º 66/2009, Série I de 2009-04-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2009-603260), em vigor a partir de 2009-04-04
