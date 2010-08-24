@@ -28,7 +28,7 @@ Pinhal Litoral (cinco municípios; 1753 km2; 223000 habitantes): Batalha, Leiria
 
 Pinhal Interior Norte (catorze municípios; 2614 km2; 157000 habitantes): Arganil, Góis, Lousã, Miranda do Corvo, Oliveira do Hospital, Pampilhosa da Serra, Penela, Tábua, Vila Nova de Poiares, Alvaiázere, Ansião, Castanheira de Pêra, Figueiró dos Vinhos e Pedrógão Grande.
 
-Pinhal Interior Sul (cinco municípios; 1924 km2; 60000 habitantes): Oleiros, Proença-a-Nova, Sertã, Vila de Rei e Mação.
+Pinhal Interior Sul (4 municípios; 1502 km2; 35 204 habitantes): Oleiros, Proença-a-Nova, Sertã e Vila de Rei.
 
 Dão-Lafões (quinze municípios; 3486 km2; 298000 habitantes): Aguiar da Beira, Carregal do Sal, Castro Daire, Mangualde, Mortágua, Nelas, Oliveira de Frades, Penalva do Castelo, Santa Comba Dão, São Pedro do Sul, Sátão, Tondela, Vila Nova de Paiva, Viseu e Vouzela.
 
@@ -48,7 +48,7 @@ Grande Lisboa (oito municípios; 1046 km2; 1899000 habitantes): Amadora, Cascais
 
 Península de Setúbal (nove municípios; 1529 km2; 661000 habitantes): Alcochete, Almada, Barreiro, Moita, Montijo, Palmela, Seixal, Sesimbra e Setúbal.
 
-Médio Tejo (dez municípios; 2297 km2; 230000 habitantes): Abrantes, Alcanena, Constância, Entroncamento, Ferreira do Zêzere, Sardoal, Tomar, Torres Novas, Vila Nova da Barquinha e Vila Nova de Ourém.
+Médio Tejo (11 municípios; 2707 km2; 235 670 habitantes): Abrantes, Alcanena, Constância, Entroncamento, Ferreira do Zêzere, Mação, Sardoal, Tomar, Torres Novas, Vila Nova da Barquinha e Vila Nova de Ourém.
 
 Lezíria do Tejo (onze municípios; 4277 km2; 238000 habitantes): Azambuja, Almeirim, Alpiarça, Benavente, Cartaxo, Chamusca, Coruche, Golegã, Rio Maior, Salvaterra de Magos e Santarém.
 
@@ -67,6 +67,8 @@ Algarve
 Algarve (dezasseis municípios; 4960 km2; 339000 habitantes): Albufeira, Alcoutim, Aljezur, Castro Marim, Faro, Lagoa, Lagos, Loulé, Monchique, Olhão, Portimão, São Brás de Alportel, Silves, Tavira, Vila do Bispo e Vila Real de Santo António.
 
 (ver documento original)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 21/2010 - Diário da República n.º 163/2010, Série I de 2010-08-23](https://diariodarepublica.pt/dr/detalhe/lei/21-2010-343580), em vigor a partir de 2010-08-24
 
 > Alterado pelo/a [Decreto-Lei n.º 317/99 - Diário da República n.º 186/1999, Série I-A de 1999-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-1999-423062), em vigor a partir de 1999-08-16
 
