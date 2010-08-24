@@ -88,9 +88,9 @@ c) Proporcione divulgações adicionais quando o cumprimento dos requisitos espe
 
 2.3 - Regime de periodização económica:
 
-2.3.1 - Uma entidade deve preparar as suas demonstrações financeiras, excepto para informação de fluxos de caixa, utilizando o regime contabilístico de periodização económica.
+2.3.1 - Uma entidade deve preparar as suas demonstrações financeiras, excepto para informação de fluxos de caixa, utilizando o regime contabilístico de acréscimo (periodização económica).
 
-2.3.2 - Ao ser usado o regime contabilístico de periodização económica, os itens são reconhecidos como activos, passivos, capital próprio, rendimentos e gastos (os elementos das demonstrações financeiras) quando satisfaçam as definições e os critérios de reconhecimento para esses elementos contidos na estrutura conceptual.
+2.3.2 - Ao ser usado o regime contabilístico de acréscimo (periodização económica), os itens são reconhecidos como activos, passivos, capital próprio, rendimentos e gastos (os elementos das demonstrações financeiras) quando satisfaçam as definições e os critérios de reconhecimento para esses elementos contidos na estrutura conceptual.
 
 2.4 - Consistência de apresentação:
 
@@ -203,3 +203,5 @@ c) Notas de enquadramento.
 7.1 - Sempre que as circunstâncias o justifiquem e para esclarecimento e, ou para orientação sobre o conteúdo dos restantes instrumentos que integram o SNC serão produzidas normas interpretativas (NI).
 
 7.2 - As NI são propostas pela CNC e publicadas através de aviso no Diário da República, depois de homologadas pelo membro do Governo responsável pela área das finanças, com a faculdade de delegar, sendo de aplicação obrigatória a partir da data de entrada em vigor indicada em cada uma delas.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 67-B/2009 - Diário da República n.º 177/2009, 1º Suplemento, Série I de 2009-09-11](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/67-b-2009-239469), produz efeitos a partir de 2010-01-01

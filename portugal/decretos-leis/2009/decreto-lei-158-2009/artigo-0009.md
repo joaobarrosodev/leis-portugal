@@ -1,12 +1,12 @@
 ###### Artigo 9.º — Pequenas entidades
 
-1 - A «Norma contabilística e de relato financeiro para pequenas entidades» (NCRF-PE), compreendida no SNC, apenas pode ser adoptada, em alternativa ao restante normativo, pelas entidades, de entre as referidas no artigo 3.º e excluindo as situações dos artigos 4.º e 5.º, que não ultrapassem dois dos três limites seguintes, salvo quando por razões legais ou estatutárias tenham as suas demonstrações financeiras sujeitas a certificação legal de contas:
+1 - A 'Norma contabilística e de relato financeiro para pequenas entidades' (NCRF-PE), compreendida no Sistema de Normalização Contabilística (SNC), apenas pode ser adoptada, em alternativa ao restante normativo, pelas entidades, de entre as referidas no artigo 3.º e excluindo as situações dos artigos 4.º e 5.º, que não ultrapassem dois dos três limites seguintes, salvo quando por razões legais ou estatutárias tenham as suas demonstrações financeiras sujeitas a certificação legal de contas:
 
-a) Total do balanço: (euro) 500 000;
+a) Total de balanço: (euro) 1 500 000;
 
-b) Total de vendas líquidas e outros rendimentos: (euro) 1 000 000;
+b) Total de vendas líquidas e outros rendimentos: (euro) 3 000 000;
 
-c) Número de trabalhadores empregados em média durante o exercício: 20.
+c) Número de trabalhadores empregados em média durante o exercício: 50.
 
 2 - Os limites previstos no número anterior operam da seguinte forma:
 
@@ -22,4 +22,4 @@ e) Sempre que os limites deixem de ser ultrapassados num determinado exercício,
 
 3 - Nos casos em que uma pequena entidade integre o perímetro de consolidação de uma entidade que apresente demonstrações financeiras consolidadas, aquela não pode aplicar o regime previsto na NCRF-PE.
 
-> Nota: [Artigo 3.º, Decreto-Lei n.º 126-B/2025 - Diário da República n.º 235/2025, Suplemento, Série I de 2025-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-b-2025-964514221) As alterações são aplicáveis às demonstrações financeiras relativas a exercícios com início em, ou após, 1 de janeiro de 2026.
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 20/2010 - Diário da República n.º 163/2010, Série I de 2010-08-23](https://diariodarepublica.pt/dr/detalhe/lei/20-2010-343473), em vigor a partir de 2010-08-24

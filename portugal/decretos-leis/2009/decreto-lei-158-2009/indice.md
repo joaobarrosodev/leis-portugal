@@ -34,4 +34,6 @@
 
 [Artigo 16.º — Produção de efeitos](artigo-0016.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Sistema de Normalização Contabilística](anexo/anexo.md)
