@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1996-09-09 | Decisão nº 1692/96/CE do Parlamento Europeu e do Conselho de 23 de Julho de 1996 |
+| 2010-08-25 | leis-portugal (ato por identificar) |
