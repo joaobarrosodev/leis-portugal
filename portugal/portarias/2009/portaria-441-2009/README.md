@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2010-05-07 | leis-portugal (ato por identificar) |
+| 2010-08-27 | Portaria n.º 813/2010 |
