@@ -22,8 +22,10 @@ e) Membros da sociedade civil, tais como mulheres, jovens, consumidores, agentes
 
 6 - Os GAL ou a EG devem ainda:
 
-a) Ter a situação regularizada face à administração fiscal e à segurança social;
+a) [Revogada;]
 
 b) Não estar abrangidos por quaisquer disposições de exclusão resultantes de incumprimento de obrigações decorrentes de operações co-financiadas, realizadas desde 2000;
 
 c) Indicar, nominalmente, os parceiros que compõem o órgão de gestão e seus representantes.
+
+> Alterado pelo/a Artigo 38.º do/a [Portaria n.º 814/2010 - Diário da República n.º 167/2010, Série I de 2010-08-27](https://diariodarepublica.pt/dr/detalhe/portaria/814-2010-343948), em vigor a partir de 2010-08-28

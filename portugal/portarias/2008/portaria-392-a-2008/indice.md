@@ -56,7 +56,7 @@
 
 [Artigo 19.º — Apresentação dos pedidos de pagamento](anexo/artigo-0019.md)
 
-[Artigo 20.º — Análise dos pedidos de pagamento e autorização de despesa](anexo/artigo-0020.md)
+[Artigo 20.º — Análise dos pedidos de pagamento](anexo/artigo-0020.md)
 
 [Artigo 21.º — Pagamentos](anexo/artigo-0021.md)
 

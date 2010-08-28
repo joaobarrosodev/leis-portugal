@@ -20,7 +20,7 @@ e) Representar o GAL junto das autoridades nacionais e comunitárias;
 
 f) Aprovar o «Manual de procedimentos» proposto pela ETL, garantindo que o mesmo incorpora as orientações técnicas da autoridade de gestão do PRODER;
 
-g) Apresentar à autoridade de gestão do PRODER os pedidos de apoio e pedidos de pagamento, no âmbito das medidas n.os 3.4 e 3.5;
+g) Apresentar à autoridade de gestão do PRODER os pedidos de apoio no âmbito das medidas n.os 3.4 e 3.5;
 
 h) Elaborar e submeter à aprovação da autoridade de gestão do PRODER as propostas dos avisos de abertura de concursos referentes às medidas n.os 3.1 e 3.2;
 
@@ -29,3 +29,5 @@ i) Definir os critérios de selecção a aplicar, no âmbito das medidas n.os 3.
 j) Aprovar os relatórios de execução anual da ELD.
 
 5 - As alterações à composição deste órgão, posteriores ao reconhecimento como GAL, devem ser comunicadas à autoridade de gestão do PRODER para validação e devem respeitar a proporcionalidade referida no n.º 1 do presente artigo, bem como a representatividade referida no n.º 5 do artigo 3.º
+
+> Alterado pelo/a Artigo 7.º do/a [Portaria n.º 814/2010 - Diário da República n.º 167/2010, Série I de 2010-08-27](https://diariodarepublica.pt/dr/detalhe/portaria/814-2010-343948), em vigor a partir de 2010-08-28
