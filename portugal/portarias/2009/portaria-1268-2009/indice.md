@@ -40,9 +40,11 @@
 
 [Artigo 12.º — Apresentação dos pedidos de apoio](anexo/artigo-0012.md)
 
-[Artigo 13.º — Avisos de abertura](anexo/artigo-0013.md)
+[Artigo 13.º — Avisos de abertura e anúncios](anexo/artigo-0013.md)
 
 [Artigo 14.º — Análise e decisão dos pedidos de apoio](anexo/artigo-0014.md)
+
+[Artigo 14.º-A — Readmissão de pedidos de apoio](anexo/artigo-0014-a.md)
 
 [Artigo 15.º — Contrato de financiamento](anexo/artigo-0015.md)
 
