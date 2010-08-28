@@ -6,4 +6,10 @@
 
 3 - Para os pedidos de apoio referidos no n.º 1, a conversão das espécies animais em CN para efeitos da alínea d) do n.º 1 do artigo 7.º e do n.º 2 do artigo 10.º é efectuada de acordo com a tabela constante do anexo iii do presente Regulamento.
 
+4 - Os beneficiários que se encontrem na situação prevista no n.º 3 do artigo 8.º e optem por não apresentar pedido de apoio, por deixarem de cumprir a condição de encabeçamento máximo a partir do ano de 2011, podem desistir do compromisso sem devolução dos montantes anteriormente recebidos.
+
+5 - Para efeito do disposto no número anterior, os respectivos pedidos devem ser comunicados ao IFAP, I. P., por escrito, no prazo de 10 dias úteis findo o período para apresentação da candidatura, o qual pode ser prorrogado, mediante justificação aceite pelo IFAP, I. P.
+
 > Nota: [Artigo 39.º, Portaria n.º 814/2010 - Diário da República n.º 167/2010, Série I de 2010-08-27](https://diariodarepublica.pt/dr/detalhe/portaria/814-2010-343948) A alteração ao presente artigo é aplicável à campanha de 2009 e aos compromissos em curso.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 814/2010 - Diário da República n.º 167/2010, Série I de 2010-08-27](https://diariodarepublica.pt/dr/detalhe/portaria/814-2010-343948), em vigor a partir de 2010-08-28

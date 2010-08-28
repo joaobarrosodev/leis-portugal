@@ -16,4 +16,8 @@ c) Manter a vegetação arbórea e arbustiva ao longo das linhas de água, sem p
 
 3 - A obrigação referida na alínea a) do n.º 1 deve ser cumprida pelo beneficiário durante um período de cinco anos a contar do ano a que respeita o primeiro pagamento compensatório às zonas desfavorecidas, no âmbito deste Regulamento ou de anteriores programas, ainda que não apresente novo pedido de apoio.
 
+4 - Findo o período de tempo referido no número anterior, os beneficiários que reúnam os critérios de elegibilidade previstos no artigo 7.º podem apresentar candidaturas anuais, seguidas ou interpoladas, aos apoios previstos neste Regulamento.
+
 > Nota: [Artigo 39.º, Portaria n.º 814/2010 - Diário da República n.º 167/2010, Série I de 2010-08-27](https://diariodarepublica.pt/dr/detalhe/portaria/814-2010-343948) A alteração ao presente artigo é aplicável à campanha de 2009 e aos compromissos em curso.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 814/2010 - Diário da República n.º 167/2010, Série I de 2010-08-27](https://diariodarepublica.pt/dr/detalhe/portaria/814-2010-343948), em vigor a partir de 2010-08-28

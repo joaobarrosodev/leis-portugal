@@ -8,6 +8,8 @@
 
 [Artigo 3.º](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — REGULAMENTO DE APLICAÇÃO DA MEDIDA «MANUTENÇÃO DA ACTIVIDADE AGRÍCOLA EM ZONAS DESFAVORECIDAS»
 
 ### Capítulo I — Disposições gerais
@@ -20,7 +22,7 @@
 
 [Artigo 4.º — Definições](anexo/artigo-0004.md)
 
-[Artigo 5.º — Condicionalidade](anexo/artigo-0005.md)
+[Artigo 5.º — Condicionalidade e requisitos mínimos](anexo/artigo-0005.md)
 
 [Artigo 6.º — Beneficiários](anexo/artigo-0006.md)
 
@@ -45,6 +47,8 @@
 [Artigo 14.º — Extinção das obrigações](anexo/artigo-0014.md)
 
 [Artigo 15.º — Redução ou exclusão dos apoios](anexo/artigo-0015.md)
+
+[Artigo 15.º-A — Cessão da posição contratual](anexo/artigo-0015-a.md)
 
 ### Capítulo IV — Disposição transitória
 

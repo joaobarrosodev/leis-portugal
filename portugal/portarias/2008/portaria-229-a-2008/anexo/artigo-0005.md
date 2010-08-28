@@ -1,5 +1,7 @@
-###### Artigo 5.º — Condicionalidade
+###### Artigo 5.º — Condicionalidade e requisitos mínimos
 
-Os apoios previstos no presente Regulamento estão subordinados ao cumprimento dos requisitos legais de gestão e às boas condições agrícolas e ambientais, em conformidade com os artigos 4.º e 5.º e os anexos iii e iv do Regulamento (CE) n.º <a href="eurlex.asp?ano=2003&id=303R1782" title="Link para Regulamento da Comunidade Europeia">1782/2003</a>, do Conselho, de 29 de Setembro, e com a correspondente legislação nacional.
+Os beneficiários devem cumprir na exploração os requisitos legais de gestão e as boas condições agrícolas e ambientais, em conformidade com os artigos 5.º, 6.º e 8.º e os anexos ii e iii do Regulamento (CE) n.º 73/2009, do Conselho, de 19 de Janeiro, e com a correspondente legislação nacional.
 
 > Nota: [Artigo 39.º, Portaria n.º 814/2010 - Diário da República n.º 167/2010, Série I de 2010-08-27](https://diariodarepublica.pt/dr/detalhe/portaria/814-2010-343948) A alteração ao presente artigo é aplicável à campanha de 2009 e aos compromissos em curso.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 814/2010 - Diário da República n.º 167/2010, Série I de 2010-08-27](https://diariodarepublica.pt/dr/detalhe/portaria/814-2010-343948), em vigor a partir de 2010-08-28
