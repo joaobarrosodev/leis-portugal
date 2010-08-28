@@ -42,6 +42,10 @@
 
 [Artigo 14.º — Decisão dos pedidos de apoio](anexo/artigo-0014.md)
 
+[Artigo 14.º-A — Avisos de abertura e anúncios](anexo/artigo-0014-a.md)
+
+[Artigo 14.º-B — Readmissão de pedidos de apoio](anexo/artigo-0014-b.md)
+
 [Artigo 15.º — Contrato de financiamento](anexo/artigo-0015.md)
 
 [Artigo 16.º — Execução das operações](anexo/artigo-0016.md)
@@ -50,7 +54,7 @@
 
 [Artigo 18.º — Apresentação dos pedidos de pagamento](anexo/artigo-0018.md)
 
-[Artigo 19.º — Análise dos pedidos de pagamento e autorização da despesa](anexo/artigo-0019.md)
+[Artigo 19.º — Análise dos pedidos de pagamento](anexo/artigo-0019.md)
 
 [Artigo 20.º — Pagamento](anexo/artigo-0020.md)
 

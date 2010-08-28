@@ -12,7 +12,7 @@ d) Cumprir as obrigações legais, designadamente as fiscais e relativas à segu
 
 e) Cumprir as normas legais aplicáveis em matéria de segurança e higiene no trabalho;
 
-f) Manter um sistema de contabilidade nos termos previstos no artigo 6.º;
+f) Ter um sistema de contabilidade organizada ou simplificada de acordo com o legalmente exigido;
 
 g) Manter a actividade e as condições legais necessárias ao exercício da mesma, até ao termo da operação;
 
@@ -27,3 +27,5 @@ l) Manter, devidamente organizados e até três anos após a data de encerrament
 m) Garantir que todos os pagamentos e recebimentos referentes à operação são feitos através da conta bancária específica para o efeito;
 
 n) Assegurar, por si ou por outra entidade pública ou privada, a gestão, exploração e conservação das infra-estruturas após a conclusão da obra nos termos da legislação hidroagrícola em vigor.
+
+> Alterado pelo/a Artigo 9.º do/a [Portaria n.º 814/2010 - Diário da República n.º 167/2010, Série I de 2010-08-27](https://diariodarepublica.pt/dr/detalhe/portaria/814-2010-343948), em vigor a partir de 2010-08-28

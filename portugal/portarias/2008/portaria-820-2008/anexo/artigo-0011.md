@@ -13,3 +13,7 @@ d) Complementaridade da operação com as intervenções realizadas ou a realiza
 2 - A cada critério de selecção são atribuídos pontos, numa escala de 0 a 5, podendo cada pedido de apoio perfazer 20 pontos no total.
 
 3 - Não são aprovados os pedidos de apoio cuja pontuação seja inferior a 10.
+
+4 - A alteração dos critérios de selecção referidos nos números anteriores, aprovada em conformidade com o procedimento legalmente previsto, é divulgada no sítio do PRODER, em www.proder.pt.
+
+> Alterado pelo/a Artigo 9.º do/a [Portaria n.º 814/2010 - Diário da República n.º 167/2010, Série I de 2010-08-27](https://diariodarepublica.pt/dr/detalhe/portaria/814-2010-343948), em vigor a partir de 2010-08-28

@@ -8,8 +8,10 @@ b) Cumprirem as condições legais necessárias ao exercício da respectiva acti
 
 c) Disporem de capacidade técnica adequada;
 
-d) Terem a situação regularizada face à administração fiscal e à segurança social;
+d) [Revogada.]
 
 e) Não estarem abrangidos por quaisquer disposições de exclusão resultantes do incumprimento de obrigações decorrentes de operações co-financiadas, realizadas desde 2000;
 
-f) Disporem de contabilidade actualizada e organizada de acordo com as especificações do Plano Oficial de Contabilidade.
+f) [Revogada.]
+
+> Alterado pelo/a Artigo 38.º do/a [Portaria n.º 814/2010 - Diário da República n.º 167/2010, Série I de 2010-08-27](https://diariodarepublica.pt/dr/detalhe/portaria/814-2010-343948), em vigor a partir de 2010-08-28, produz efeitos a partir de 2010-01-01
