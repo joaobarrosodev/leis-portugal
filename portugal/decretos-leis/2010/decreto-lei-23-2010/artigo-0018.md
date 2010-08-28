@@ -4,7 +4,7 @@
 
 a) Entregar e receber energia eléctrica de acordo com as normas técnicas aplicáveis e de modo a não introduzir perturbações no normal funcionamento da RESP;
 
-b) Estabelecer contratos de venda e aquisição de energia eléctrica com os clientes finais ou com os comercializadores ou, se for o caso, com o CUR;
+b) Estabelecer contratos de venda total ou parcial e aquisição de energia eléctrica com os clientes finais ou com os comercializadores ou, se for caso disso, com o CUR, sendo que o regime de opção pela modalidade especial exclui a modalidade geral, excepto nos fornecimentos de energia eléctrica a cliente ou clientes directamente ligados a instalação de cogeração;
 
 c) Observar as condições técnicas e de segurança de ligação às redes de transporte e distribuição da RESP, em conformidade com os regulamentos aplicáveis;
 
@@ -15,3 +15,5 @@ e) Adquirir e instalar o equipamento de telecontagem para a produção de energi
 2 - Caso a potência de ligação seja superior a 10 MW e o fornecimento da energia eléctrica não seja efectuado em mercados organizados ou através de contratação bilateral, comunicar ao gestor da RESP envolvida, e ou à concessionária da RNT na sua função de gestor global do Sistema Eléctrico Nacional (SEN), com uma antecedência mínima de 36 horas em relação ao início de um determinado dia, o regime de produção da energia eléctrica que prevê injectar na RESP nesse dia.
 
 3 - A participação do cogerador nos diversos mercados requer a obtenção do estatuto de agente de mercado nos termos previstos no Regulamento de Relações Comerciais, ou a sua representação por agente de mercado que assuma, em seu nome, os correspondentes deveres e direitos perante o mercado.
+
+> Alterado pelo/a [Lei n.º 19/2010 - Diário da República n.º 163/2010, Série I de 2010-08-23](https://diariodarepublica.pt/dr/detalhe/lei/19-2010-343464), em vigor a partir de 2010-08-28

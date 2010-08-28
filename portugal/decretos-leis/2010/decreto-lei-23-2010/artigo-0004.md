@@ -28,12 +28,28 @@ c) Um prémio de eficiência, calculado em função da poupança de energia prim
 
 d) Um prémio de energia renovável, em função da proporção de combustíveis de origem renovável consumidos.
 
-4 - Os termos da tarifa de referência, do cálculo do prémio de eficiência, do prémio de energia renovável e do prémio de participação no mercado são definidos por portaria do membro do Governo responsável pela área da energia, ouvida a ERSE, cujo parecer deve ser emitido no prazo máximo de 30 dias.
+4 - O regime de opção pela modalidade especial exclui a modalidade geral, excepto nos fornecimentos de energia eléctrica a cliente ou clientes directamente ligados à instalação de cogeração.
 
-5 - Os prémios de eficiência e de energia renovável incidem sobre a energia eléctrica produzida pela instalação de cogeração, excluindo os consumos nos sistemas auxiliares internos de produção energética, que é considerada no cálculo da poupança de energia primária de acordo com o anexo iii.
+5 - Os termos da tarifa de referência, da depreciação da tarifa de referência, do cálculo do prémio de eficiência, do prémio de energia renovável e do prémio de participação no mercado são definidos por portaria do membro do Governo responsável pela área da energia, ouvida a ERSE, cujo parecer deve ser emitido no prazo máximo de 30 dias.
 
-6 - O prémio de eficiência, o prémio de energia renovável e o prémio de participação no mercado podem ser diferenciados segundo a poupança de energia primária obtida pela instalação de cogeração, a potência, a tecnologia, o tipo de energia primária e o tipo de procura de calor útil.
+6 - Tendo em conta a natureza específica da cogeração, a tarifa de referência deve obedecer aos seguintes requisitos:
 
-7 - O prémio de eficiência, o prémio de energia renovável e o prémio de participação no mercado são determinados e pagos mensalmente pelo CUR, o qual é ressarcido através da tarifa de uso global do sistema, nos termos do disposto no artigo 55.º do Decreto-Lei n.º 172/2006, de 23 de Agosto, alterado pelos Decretos-Leis n.os 237-B/2006, de 18 de Dezembro, 199/2007, de 18 de Maio, 226-A/2007, de 31 de Maio, 264/2007, de 24 de Julho, e 23/2009, de 20 de Janeiro, e do artigo 62.º do Decreto-Lei n.º 29/2006, de 15 de Fevereiro.
+a) Não discriminar, favorável ou desfavoravelmente, uns combustíveis em detrimento de outros;
 
-8 - O prémio de eficiência, o prémio de energia renovável e o prémio de participação no mercado não são devidos durante o período de ensaios da instalação de cogeração, cabendo ao cogerador comunicar à DGEG e ao CUR a data em que termina esse período.
+b) Estar indexada à evolução internacional do preço do combustível, à evolução do índice de preços no consumidor e à evolução cambial;
+
+c) Reflectir os benefícios ambientais, as perdas evitadas nas redes de transporte e distribuição, a reduzida utilização da rede de transporte e o perfil horário de funcionamento da produção de energia eléctrica, que no seu conjunto reflectem a síntese da distinção do contributo global da cogeração para a poupança de energia primária.
+
+7 - A depreciação da tarifa de referência aplica-se a todas as instalações de cogeração que beneficiem da prorrogação do regime remuneratório previsto na segunda parte do n.º 1 do artigo 5.º
+
+8 - A depreciação da tarifa de referência não pode exceder 1 % por cada ano para os cogeradores cujas instalações tenham uma potência eléctrica instalada inferior ou igual a 20 MW.
+
+9 - Os prémios de eficiência e de energia renovável incidem sobre a energia eléctrica produzida pela instalação de cogeração, excluindo os consumos nos sistemas auxiliares internos de produção energética, que é considerada no cálculo da poupança de energia primária de acordo com o anexo iii.
+
+10 - O prémio de eficiência, o prémio de energia renovável e o prémio de participação no mercado podem ser diferenciados segundo a poupança de energia primária obtida pela instalação de cogeração, a potência, a tecnologia, o tipo de energia primária e o tipo de procura de calor útil.
+
+11 - O prémio de eficiência, o prémio de energia renovável e o prémio de participação no mercado são determinados e pagos mensalmente pelo CUR, o qual é ressarcido através da tarifa de uso global do sistema, nos termos do disposto no artigo 55.º do Decreto-Lei n.º 172/2006, de 23 de Agosto, alterado pelos Decretos-Leis n.os 237-B/2006, de 18 de Dezembro, 199/2007, de 18 de Maio, 226-A/2007, de 31 de Maio, 264/2007, de 24 de Julho, e 23/2009, de 20 de Janeiro, e do artigo 62.º do Decreto-Lei n.º 29/2006, de 15 de Fevereiro.
+
+12 - O prémio de eficiência, o prémio de energia renovável e o prémio de participação no mercado não são devidos durante o período de ensaios da instalação de cogeração, cabendo ao cogerador comunicar à DGEG e ao CUR a data em que termina esse período.
+
+> Alterado pelo/a [Lei n.º 19/2010 - Diário da República n.º 163/2010, Série I de 2010-08-23](https://diariodarepublica.pt/dr/detalhe/lei/19-2010-343464), em vigor a partir de 2010-08-28

@@ -104,6 +104,8 @@
 
 [Artigo 40.º — Norma revogatória](artigo-0040.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Tecnologias de cogeração abrangidas pelo presente decreto-lei](anexo-i/anexo.md)
 
 [Anexo II — Cálculo da electricidade produzida em cogeração](anexo-ii/anexo.md)
