@@ -36,7 +36,7 @@
 
 [Artigo 10.º — Análise e decisão dos pedidos de apoio](anexo/artigo-0010.md)
 
-[Artigo 11.º — Transição de pedidos](anexo/artigo-0011.md)
+[Artigo 11.º — Readmissão de pedidos de apoio](anexo/artigo-0011.md)
 
 [Artigo 12.º — Contrato de financiamento](anexo/artigo-0012.md)
 

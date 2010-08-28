@@ -8,7 +8,7 @@ b) Possuírem a aptidão e competência profissional adequada de acordo com os r
 
 c) Deterem a titularidade da exploração agrícola objecto da primeira instalação;
 
-d) Deterem um sistema de contabilidade organizada, ou um sistema de contabilidade simplificada, aplicado nos termos das normas RICA, ou outros equiparados e reconhecidos para o efeito.
+d) [Revogada.]
 
 2 - Os candidatos devem apresentar um plano empresarial relativo a um período de cinco anos, com coerência técnica, económica e financeira para uma exploração que apresente viabilidade económica de acordo com os critérios constantes do anexo ii, do qual conste, nomeadamente, o seguinte:
 
@@ -21,3 +21,5 @@ c) Descrição de acções ou serviços necessários ao desenvolvimento da activ
 d) Descrição detalhada dos investimentos, designadamente os necessários para dar cumprimento às normas comunitárias em vigor, se aplicável.
 
 3 - Os candidatos devem ainda apresentar um plano de formação, com a identificação da formação necessária para adquirir a aptidão e competência profissional adequada quando, à data da apresentação do pedido de apoio, não a possuírem, bem como da formação complementar de interesse relevante para o exercício das actividades da exploração agrícola.
+
+> Alterado pelo/a Artigo 38.º do/a [Portaria n.º 814/2010 - Diário da República n.º 167/2010, Série I de 2010-08-27](https://diariodarepublica.pt/dr/detalhe/portaria/814-2010-343948), em vigor a partir de 2010-08-28.

@@ -8,18 +8,6 @@ I - REL (igual ou maior que) SMN
 
 II - VALcf/UTA (igual ou maior que) 1,5 x SMN
 
-III - VALinv (maior que) 0
+III - (Revogado.)
 
-onde:
-
-REL - rendimento empresarial líquido;
-
-SMN - salário mínimo nacional;
-
-VALcf - valor acrescentado líquido a custo de factores;
-
-UTA - unidade de trabalho ano;
-
-VALinv - valor actualizado líquido do investimento.
-
-A expressão referida em iii é aplicável quando o plano empresarial preveja investimentos a realizar.
+> Alterado pelo/a Artigo 38.º do/a [Portaria n.º 814/2010 - Diário da República n.º 167/2010, Série I de 2010-08-27](https://diariodarepublica.pt/dr/detalhe/portaria/814-2010-343948), em vigor a partir de 2010-08-28.
