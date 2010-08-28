@@ -24,3 +24,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2010-03-20 | Lei n.º 2/2010 |
 | 2010-04-29 | Lei n.º 3-B/2010 |
 | 2010-07-01 | Lei n.º 12-A/2010 |
+| 2010-08-28 | Lei n.º 22/2010 |

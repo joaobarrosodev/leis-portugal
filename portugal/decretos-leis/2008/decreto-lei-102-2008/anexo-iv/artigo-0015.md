@@ -48,6 +48,8 @@ c) Por um sujeito passivo, nos termos previstos nas alíneas l), m) e n) do n.º
 
 9 - Se os proprietários dos veículos adquiridos com a isenção conferida pelo número anterior ou importados com isenção ao abrigo da alínea j) do n.º 1 do artigo 13.º pretenderem proceder à sua alienação antes de decorridos cinco anos sobre a data de aquisição ou de importação, devem pagar, junto das entidades competentes para a cobrança do imposto sobre veículos, o imposto sobre o valor acrescentado correspondente ao preço de venda, que não pode ser inferior ao que resulta da aplicação ao preço do veículo novo à data de venda, com exclusão do IVA, das percentagens referidas no n.º 2 do artigo 3.º-A do Decreto-Lei n.º 143/86, de 16 de Junho.
 
-10 - Estão isentas do imposto as transmissões de bens a título gratuito, para posterior distribuição a pessoas carenciadas, efectuadas a instituições particulares de solidariedade social e a organizações não governamentais sem fins lucrativos.
+10 - Estão isentas do imposto as transmissões de bens a título gratuito, para posterior distribuição a pessoas carenciadas, efectuadas a instituições particulares de solidariedade social e a organizações não governamentais sem fins lucrativos, bem como as transmissões de livros a título gratuito efectuadas ao departamento governamental na área da cultura, a instituições de carácter cultural e educativo, a centros educativos de reinserção social e a estabelecimentos prisionais.
+
+> Alterado pelo/a Artigo único do/a [Lei n.º 22/2010 - Diário da República n.º 163/2010, Série I de 2010-08-23](https://diariodarepublica.pt/dr/detalhe/lei/22-2010-343581), em vigor a partir de 2010-08-28
 
 > Alterado pelo/a Artigo 75.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01
