@@ -40,7 +40,7 @@
 
 [Artigo 12.º — Forma e apresentação dos pedidos](anexo/artigo-0012.md)
 
-[Artigo 13.º — Avisos de abertura](anexo/artigo-0013.md)
+[Artigo 13.º — Avisos de abertura e anúncios](anexo/artigo-0013.md)
 
 [Artigo 14.º — Análise e decisão dos pedidos](anexo/artigo-0014.md)
 
@@ -50,7 +50,7 @@
 
 [Artigo 17.º — Apresentação dos pedidos de pagamento](anexo/artigo-0017.md)
 
-[Artigo 18.º — Análise dos pedidos de pagamento e autorização de despesa](anexo/artigo-0018.md)
+[Artigo 18.º — Análise dos pedidos de pagamento](anexo/artigo-0018.md)
 
 [Artigo 19.º — Pagamento de apoios](anexo/artigo-0019.md)
 

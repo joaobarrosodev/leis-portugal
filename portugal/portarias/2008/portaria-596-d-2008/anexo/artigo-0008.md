@@ -19,3 +19,7 @@ ii) Na óptica curricular do candidato;
 iii) Na óptica curricular dos formadores;
 
 b) Avaliação do plano de formação relativamente aos conteúdos do aviso do concurso, bem como na relação do custo por hora de formação.
+
+3 - A alteração dos critérios de selecção referidos nos números anteriores, aprovada em conformidade com o procedimento legalmente previsto, é divulgada no sítio do PRODER, em www.proder.pt.
+
+> Alterado pelo/a Artigo 8.º do/a [Portaria n.º 814/2010 - Diário da República n.º 167/2010, Série I de 2010-08-27](https://diariodarepublica.pt/dr/detalhe/portaria/814-2010-343948), em vigor a partir de 2010-08-28
