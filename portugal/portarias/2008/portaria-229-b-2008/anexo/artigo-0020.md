@@ -34,10 +34,12 @@ ii) Segunda - outras unidades de produção.
 
 4 - A decisão é comunicada pelo IFAP, I. P., aos beneficiários até 15 de Setembro do ano do pedido de apoio.
 
-5 - Nos termos do n.º 3 do artigo 10.º do Decreto-Lei n.º 37-A/2008, de 5 de Março, a concessão do apoio é formalizada através da assinatura de um termo de aceitação pelo beneficiário.
+5 - Nos termos do n.º 3 do artigo 10.º do Decreto-Lei n.º 37-A/2008, de 5 de Março, a concessão do apoio é formalizada através da assinatura de um termo de aceitação pelo beneficiário, com a apresentação do primeiro pedido de pagamento.
 
 6 - Sem prejuízo do n.º 3, no caso da acção 'Conservação do solo', são aprovados pedidos de apoio até que se atinja uma área de rotação sob compromisso de 60 000 ha.
 
 7 - A decisão mencionada no n.º 3 fica condicionada à apresentação de cópia do contrato referido na alínea c) do n.º 1 do artigo 8.º aquando da assinatura do termo de aceitação.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 814/2010 - Diário da República n.º 167/2010, Série I de 2010-08-27](https://diariodarepublica.pt/dr/detalhe/portaria/814-2010-343948), em vigor a partir de 2010-08-28
 
 > Alterado pelo/a Artigo 4.º do/a [Portaria n.º 427-A/2009 - Diário da República n.º 79/2009, 1º Suplemento, Série I de 2009-04-23](https://diariodarepublica.pt/dr/detalhe/portaria/427-a-2009-619768), em vigor a partir de 2009-04-24

@@ -22,7 +22,7 @@
 
 [Artigo 4.º — Duração dos compromissos](anexo/artigo-0004.md)
 
-[Artigo 5.º — Condicionalidade](anexo/artigo-0005.md)
+[Artigo 5.º — Condicionalidade e requisitos mínimos](anexo/artigo-0005.md)
 
 [Artigo 6.º — Tabelas de referência](anexo/artigo-0006.md)
 
@@ -67,6 +67,8 @@
 [Artigo 18.º-D — Forma do apoio](anexo/artigo-0018-d.md)
 
 [Artigo 18.º-E — Montantes e limites do apoio](anexo/artigo-0018-e.md)
+
+[Artigo 18.º-F — Declaração das associações de criadores de raças autóctones](anexo/artigo-0018-f.md)
 
 ### Capítulo IV — Procedimento
 

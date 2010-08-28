@@ -10,11 +10,11 @@ c) Celebrem contrato, antes do início do compromisso, com organismo de controlo
 
 d) Sem prejuízo do previsto no normativo aplicável ao respectivo modo de produção, tenham um encabeçamento de animais em pastoreio inferior ou igual a:
 
-i) 3,000 CN por hectare de superfície agrícola e agro-florestal, no caso de unidades de produção em que mais de 50 % desta superfície se localize em zonas de montanha ou de unidades de produção até 2 ha de superfície agrícola e agro-florestal, incluindo áreas de baldio;
+i) 2,000 CN por hectare de superfície agrícola e agro-florestal, no caso de unidades de produção em que mais de 50 % desta superfície se localize em zonas de montanha ou de unidades de produção até 2 ha de superfície agrícola e agro-florestal, incluindo áreas de baldio;
 
 ii) 2,000 CN/ha de superfície forrageira nos restantes casos;
 
-e) Apresentem, no caso de a unidade de produção utilizar áreas de baldio, declaração do órgão de gestão do baldio em como essa área se encontra submetida a um dos modos de produção e controlada por OC reconhecido, estando limitada à utilização por animais no mesmo modo de produção, e se responsabiliza, nessas áreas, pelo cumprimento dos requisitos identificados no artigo 5.º e dos compromissos referidos na subalínea iii) da alínea b) do n.º 1 do artigo 9.º
+e) Apresentem, no caso de a unidade de produção utilizar áreas de baldio, declaração do órgão de gestão do baldio em como essa área se encontra submetida a um dos modos de produção e controlada por OC reconhecido, estando limitada à utilização por animais no mesmo modo de produção, a menos que se possa provar que foram devidamente segregados de quaisquer outros animais de criação convencional ou diferente modo de produção, e que se responsabiliza, nessas áreas, pelo cumprimento dos requisitos identificados no artigo 5.º e dos compromissos referidos na subalínea iii) da alínea b) do n.º 1 do artigo 9.º
 
 2 - Para efeitos de aplicação da alínea a) do número anterior, os beneficiários devem submeter ao mesmo modo de produção:
 
@@ -53,5 +53,9 @@ v) Frutos secos e olival - 60 árvores por hectare;
 vi) Vinha - 2000 cepas por hectare, excepto nos casos de áreas ocupadas com vinha conduzida em pérgula ou de áreas situadas na Região Demarcada dos Vinhos Verdes, em que a densidade mínima é de 1000 cepas por hectare.
 
 6 - Sem prejuízo do disposto nas alíneas b) e d) do n.º 2, os animais de outrem que pastoreiem parcelas da unidade de produção com áreas forrageiras em sob coberto devem ser de espécie distinta dos animais do próprio existentes na unidade de produção, podendo não estar submetidos ao normativo de PRODI ou MPB desde que não coloquem em causa o cumprimento dos normativos específicos a que está sujeita a unidade de produção.
+
+> Nota: [Artigo 39.º, Portaria n.º 814/2010 - Diário da República n.º 167/2010, Série I de 2010-08-27](https://diariodarepublica.pt/dr/detalhe/portaria/814-2010-343948) O disposto na subalínea i) da alínea d) do n.º 1 do presente artigo é aplicável a partir da campanha de 2011 para novos compromissos.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 814/2010 - Diário da República n.º 167/2010, Série I de 2010-08-27](https://diariodarepublica.pt/dr/detalhe/portaria/814-2010-343948), em vigor a partir de 2010-08-28
 
 > Alterado pelo/a Artigo 4.º do/a [Portaria n.º 427-A/2009 - Diário da República n.º 79/2009, 1º Suplemento, Série I de 2009-04-23](https://diariodarepublica.pt/dr/detalhe/portaria/427-a-2009-619768), em vigor a partir de 2009-04-24

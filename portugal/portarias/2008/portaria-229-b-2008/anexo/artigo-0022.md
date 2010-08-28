@@ -26,12 +26,14 @@ d) Epizootia que afecte parte dos efectivos ou razões sanitárias de ordem fito
 
 e) Roubo ou outras razões imputáveis a circunstâncias naturais da vida da manada ou rebanho, designadamente morte do animal em consequência de doença ou na sequência de acidente cuja responsabilidade não possa ser imputada ao beneficiário, quando não seja possível cumprir o compromisso de manter os animais objecto de ajuda nem proceder à sua substituição no âmbito da acção 'Protecção da biodiversidade doméstica'.
 
-6 - Os beneficiários devem, aquando da apresentação do pedido de pagamento anual a que se refere o n.º 1 do artigo anterior, proceder à alteração do pedido de apoio, no caso de redução de área ou animais objecto de apoio, o que determina a devolução dos apoios recebidos indevidamente.
+6 - Os beneficiários podem, aquando da apresentação do pedido de pagamento anual a que se refere o n.º 1 do artigo anterior, proceder à alteração do pedido de apoio, em caso de redução de área ou de efectivo pecuário, quando esta não exceda 20 % relativamente à área inicial de compromisso, havendo lugar à devolução dos correspondentes apoios recebidos.
 
-7 - Para efeitos do número anterior, o montante a que o beneficiário tem direito resulta da aplicação, por acção, ao montante de cada anuidade anteriormente paga, do quociente entre as áreas determinadas, por tipo de cultura, nesse ano e em cada um dos anos anteriores ou do quociente entre o número de animais verificados nesse ano e em cada um dos anos anteriores, devendo devolver a diferença relativamente ao montante que anteriormente lhe foi pago.
+7 - Para efeitos do número anterior, o montante a que o beneficiário tem direito resulta da aplicação, por acção e, no caso da acção n.º 2.2.1, por modo de produção, ao montante de cada anuidade anteriormente paga, do quociente entre as áreas determinadas nesse ano e em cada um dos anos anteriores ou do quociente entre o número de animais verificados nesse ano e em cada um dos anos anteriores, devendo devolver a diferença relativamente ao montante que anteriormente lhe foi pago.
 
 8 - Os seareiros devem, aquando da apresentação do pedido de pagamento anual a que se refere o n.º 1 do artigo anterior, proceder à identificação das parcelas arrendadas para a respectiva campanha agrícola, não havendo lugar à devolução do apoio no caso de redução de área, desde que mantenha pelo menos 1 ha.
 
 9 - Para aumentos de área superiores aos limites referidos no n.º 4, o beneficiário deve apresentar um novo pedido de apoio relativo à totalidade da área da unidade de produção, iniciando-se, caso venha a ser admitido, um novo período de compromisso de cinco anos que determina a extinção automática dos compromissos anteriores.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 814/2010 - Diário da República n.º 167/2010, Série I de 2010-08-27](https://diariodarepublica.pt/dr/detalhe/portaria/814-2010-343948), em vigor a partir de 2010-08-28
 
 > Alterado pelo/a Artigo 4.º do/a [Portaria n.º 427-A/2009 - Diário da República n.º 79/2009, 1º Suplemento, Série I de 2009-04-23](https://diariodarepublica.pt/dr/detalhe/portaria/427-a-2009-619768), em vigor a partir de 2009-04-24

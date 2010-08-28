@@ -42,4 +42,6 @@ t) «Unidade de produção» o conjunto de parcelas agrícolas, agro-florestais 
 
 u) «Zona de montanha» as regiões definidas na Portaria n.º 377/88, de 11 de Junho, de acordo com a Directiva n.º <a href="eurlex.asp?ano=1975&id=375L0268" title="Link para Directiva da Comunidade Europeia">75/268/CEE</a>, do Conselho, de 28 de Abril.
 
-> Nota: [Artigo 4.º, Portaria n.º 47/2013 - Diário da República n.º 24/2013, Série I de 2013-02-04](https://diariodarepublica.pt/dr/detalhe/portaria/47-2013-258082) As alterações ao presente artigo são aplicáveis a partir da campanha de 2011.
+v) «Requisitos mínimos relativos à utilização de adubos e produtos fitossanitários» as condições base exigidas para o acesso e atribuição dos apoios agro-ambientais, relativas à utilização dos adubos e produtos fitossanitários e em zonas classificadas como protecção às captações de água para abastecimento público, complementares às normas obrigatórias estabelecidas nos termos dos artigos 5.º e 6.º e os anexos ii e iii do Regulamento (CE) n.º 73/2009, do Conselho, de 19 de Janeiro.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 814/2010 - Diário da República n.º 167/2010, Série I de 2010-08-27](https://diariodarepublica.pt/dr/detalhe/portaria/814-2010-343948), em vigor a partir de 2010-08-28
