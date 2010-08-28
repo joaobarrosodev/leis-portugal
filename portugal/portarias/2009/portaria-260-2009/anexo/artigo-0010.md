@@ -6,15 +6,15 @@ a) Modo de produção biológico (MPB);
 
 b) Denominação de origem protegida (DOP):
 
-i) Mais de duas categorias de produtos certificados;
+i) Três ou mais produtos certificados;
 
-ii) Uma a duas categorias de produtos certificados;
+ii) Um a dois produtos certificados;
 
 c) Indicação geográfica protegida (IGP):
 
-i) Mais de duas categorias de produtos certificados;
+i) Três ou mais produtos certificados;
 
-ii) Uma a duas categorias de produtos certificados;
+ii) Um a dois produtos certificados;
 
 d) Especialidade tradicional garantida (ETG);
 
@@ -29,3 +29,5 @@ e) Produção integrada (PRODI).
 5 - Nos termos do n.º 3 do artigo 10.º do Decreto-Lei n.º 37-A/2008, de 5 de Março, a concessão do apoio é formalizada através da assinatura de um termo de aceitação pelo beneficiário.
 
 > Nota: [Artigo 39.º, Portaria n.º 814/2010 - Diário da República n.º 167/2010, Série I de 2010-08-27](https://diariodarepublica.pt/dr/detalhe/portaria/814-2010-343948) As alterações ao presente artigo, são aplicáveis a partir da campanha de 2010.
+
+> Alterado pelo/a Artigo 22.º do/a [Portaria n.º 814/2010 - Diário da República n.º 167/2010, Série I de 2010-08-27](https://diariodarepublica.pt/dr/detalhe/portaria/814-2010-343948), em vigor a partir de 2010-08-28
