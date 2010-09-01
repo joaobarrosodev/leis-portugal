@@ -6,4 +6,4 @@
 
 a) Adjuvantes tecnológicos;
 
-b) Medicamentos veterinários, tal como definidos na Directiva 2001/82/CE ([^12^](http://publications.europa.eu/resource/cellar/43b86892-c235-43fa-a499-6683afa5108e.0018.03/DOC_1#E0012)), com excepção dos coccidiostáticos e dos histomonostáticos utilizados como aditivos para a alimentação animal.
+b) Medicamentos veterinários, tal como definidos na Directiva 2001/82/CE ([^12^](http://publications.europa.eu/resource/cellar/cee0b6cc-6a01-4827-9115-8bb0afd8d571.0018.03/DOC_1#E0012)), com excepção dos coccidiostáticos e dos histomonostáticos utilizados como aditivos para a alimentação animal.

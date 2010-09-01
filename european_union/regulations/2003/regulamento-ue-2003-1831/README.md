@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2005-03-25 | REGULAMENTO (CE) N. o 378/2005 |
 | 2009-06-02 | REGULAMENTO (CE) N. o 386/2009 |
 | 2009-08-07 | REGULAMENTO (CE) N. o 596/2009 |
+| 2010-09-01 | REGULAMENTO (CE) N. o 767/2009 |
