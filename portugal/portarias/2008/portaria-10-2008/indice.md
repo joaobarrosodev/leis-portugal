@@ -22,7 +22,15 @@
 
 [Artigo 7.º — Pluralidade de processos resultantes do mesmo facto](artigo-0007.md)
 
-[Artigo 8.º — Encargos decorrentes da concessão de apoio judiciário](artigo-0008.md)
+[Artigo 8.º — Encargos e despesas decorrentes da concessão de apoio judiciário](artigo-0008.md)
+
+[Artigo 8.º-A — Deslocações efectuadas nas Regiões Autónomas](artigo-0008-a.md)
+
+[Artigo 8.º-B — Adiantamento do pagamento de despesas nas Regiões Autónomas](artigo-0008-b.md)
+
+[Artigo 8.º-C — Comprovativo da realização de despesas nas Regiões Autónomas](artigo-0008-c.md)
+
+[Artigo 8.º-D — Reembolso de despesas](artigo-0008-d.md)
 
 [Artigo 9.º — Estruturas de resolução alternativa de litígios](artigo-0009.md)
 
@@ -73,6 +81,8 @@
 [Artigo 27.º — Tabela de compensação da consulta jurídica](artigo-0027.md)
 
 [Artigo 28.º — Processamento e meio de pagamento da compensação](artigo-0028.md)
+
+[Artigo 28.º-A — Constituição de mandatário](artigo-0028-a.md)
 
 ### Capítulo V — Sistema de gestão, monitorização e informação do acesso ao direito
 
