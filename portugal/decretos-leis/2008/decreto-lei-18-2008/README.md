@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-07-30 | Declaração de Retificação n.º 36-A/2017 e mais 2 atos |
 | 2009-01-01 | Lei n.º 59/2008 |
 | 2009-10-07 | Decreto-Lei n.º 278/2009 |
+| 2010-09-01 | Lei n.º 3/2010 |

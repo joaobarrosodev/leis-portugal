@@ -786,6 +786,8 @@
 
 [Artigo 299.º — Prazo de pagamento](anexo/artigo-0299.md)
 
+[Artigo 299.º-A — Vencimento das obrigações pecuniárias](anexo/artigo-0299-a.md)
+
 [Artigo 300.º — Revisão de preços](anexo/artigo-0300.md)
 
 [Artigo 301.º — Prémios por cumprimento antecipado](anexo/artigo-0301.md)
