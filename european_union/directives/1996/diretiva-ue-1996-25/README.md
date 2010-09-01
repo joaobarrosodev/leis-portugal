@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1996-05-23 | Directiva 96/25/CE do Conselho, de 29 de Abril de 1996 |
 | 2009-04-20 | DIRECTIVA 98/67/CE e mais 6 atos |
+| 2010-09-01 | leis-portugal (ato por identificar) |
