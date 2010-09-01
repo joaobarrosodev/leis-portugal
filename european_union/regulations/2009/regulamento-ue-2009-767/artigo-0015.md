@@ -2,7 +2,7 @@
 
 Nenhuma matéria-prima para alimentação animal ou alimento composto para animais podem ser colocados no mercado sem que constem da rotulagem os seguintes elementos:
 
-a) Tipo de alimento para animais: «matéria-prima para alimentação animal», «alimento completo para animais» ou «alimento complementar para animais», conforme o apropriado; — relativamente aos «alimentos completos para animais» pode ser usada, se for caso disso, a designação «alimento completo substituto do leite»; — relativamente aos «alimentos complementares para animais» podem ser usadas, se for caso disso, as seguintes designações: «alimento mineral para animais» ou «alimento complementar substituto do leite»; — para os animais da companhia, à excepção de cães e gatos, «alimento completo para animais» ou «alimento complementar para animais» podem ser substituídos pela menção «alimento composto para animais»;
+a) Tipo de alimento para animais: «matéria-prima para alimentação animal», «alimento completo para animais» ou «alimento complementar para animais», conforme o apropriado;
 
 — relativamente aos «alimentos completos para animais» pode ser usada, se for caso disso, a designação «alimento completo substituto do leite»;
 

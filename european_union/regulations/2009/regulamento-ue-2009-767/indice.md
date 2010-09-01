@@ -92,58 +92,116 @@
 
 [Artigo 33.º — Entrada em vigor](artigo-0033.md)
 
+## ANEXO I
+
+[Disposições técnicas relativas a impurezas, alimentos substitutos do leite, matérias-primas aglomerantes ou desnaturantes e teores de cinzas e de humidade a que se refere o artigo 4.º](anexo-i/disposicoes-tecnicas-relativas-a-impurezas-alimentos-substit.md)
+
+## ANEXO II
+
+[Disposições gerais de rotulagem a que se refere o n.º 4 do artigo 11.º](anexo-ii/disposicoes-gerais-de-rotulagem-a-que-se-refere-o-n-o-4-do-a.md)
+
+## ANEXO III
+
+[Lista de substâncias cujas colocação no mercado ou utilização na alimentação animal são restritas ou proibidas, nos termos do artigo 6.º](anexo-iii/lista-de-substancias-cujas-colocacao-no-mercado-ou-utilizaca.md)
+
+## ANEXO IV
+
+### Tolerâncias autorizadas aplicáveis à rotulagem da composição de matérias-primas para alimentação animal ou de alimentos compostos para animais nos termos do artigo 11.º, n.º 5
+
+[Parte A: Tolerâncias para os constituintes analíticos referidos nos anexos I, V, VI e VII](anexo-iv/parte-a-tolerancias-para-os-constituintes-analiticos-referid.md)
+
+[Parte B: Tolerâncias aplicáveis aos aditivos para a alimentação animal rotulados de acordo com os anexos I, V, VI e VII](anexo-iv/parte-b-tolerancias-aplicaveis-aos-aditivos-para-a-alimentac.md)
+
+[ANEXO V](anexo-v/anexo.md)
+
+## ANEXO VI
+
+### Elementos de rotulagem aplicáveis às matérias-primas dos alimentos para animais e alimentos compostos para animais utilizados na alimentação humana
+
+[Capítulo I: rotulagem de aditivos para alimentação animal a que se refere a alínea f) artigo 15.º e do n.º 1 do artigo 22.º](anexo-vi/capitulo-i-rotulagem-de-aditivos-para-alimentacao-animal-a-q.md)
+
+[Capítulo II: rotulagem dos constituintes analíticos a que se refere a alínea f) do n.º 1 do artigo 17.º e do n.º 1 do artigo 22.º](anexo-vi/capitulo-ii-rotulagem-dos-constituintes-analiticos-a-que-se.md)
+
+## ANEXO VII
+
+### Elementos de rotulagem aplicáveis às matérias-primas dos alimentos para animais e alimentos compostos para animais não utilizados na alimentação humana
+
+[Capítulo I: rotulagem de aditivos para alimentação animal a que se refere a alínea f) do artigo 15.º e do n.º 1 do artigo 22.º](anexo-vii/capitulo-i-rotulagem-de-aditivos-para-alimentacao-animal-a-q.md)
+
+[Capítulo II: rotulagem dos constituintes analíticos a que se refere a alínea f) do n.º 1 do artigo 17.º e do n.º 1 do artigo 22.º](anexo-vii/capitulo-ii-rotulagem-dos-constituintes-analiticos-a-que-se.md)
+
+## ANEXO VIII
+
+[Disposições específicas em matéria de rotulagem de alimentos para animais que não satisfaçam os requisitos do direito comunitário a que se refere o n.º 1 do artigo 20.º](anexo-viii/disposicoes-especificas-em-materia-de-rotulagem-de-alimentos.md)
+
+[ANEXO IX](anexo-ix/anexo.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/8ae984e4-562c-48b5-a551-ca6bbd8a5636.0019.02/DOC_1#ntc1-L_2009229PT.01000101-E0001) [JO C 77 de 31.3.2009, p. 84](http://publications.europa.eu/resource/oj/JOC_2009_077_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/e7fe9c66-d28a-4aa9-8c1b-7d3c4b0c18af.0019.03/DOC_1#src.E0001)) JO C 77 de 31.3.2009, p. 84.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/8ae984e4-562c-48b5-a551-ca6bbd8a5636.0019.02/DOC_1#ntc2-L_2009229PT.01000101-E0002) Parecer do Parlamento Europeu de 5 de Fevereiro de 2009 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 22 de Junho de 2009.
+> ([^2^](http://publications.europa.eu/resource/cellar/e7fe9c66-d28a-4aa9-8c1b-7d3c4b0c18af.0019.03/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 5 de Fevereiro de 2009 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 22 de Junho de 2009.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/8ae984e4-562c-48b5-a551-ca6bbd8a5636.0019.02/DOC_1#ntc3-L_2009229PT.01000101-E0003) [JO L 31 de 1.2.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_031_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/e7fe9c66-d28a-4aa9-8c1b-7d3c4b0c18af.0019.03/DOC_1#src.E0003)) JO L 31 de 1.2.2002, p. 1.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/8ae984e4-562c-48b5-a551-ca6bbd8a5636.0019.02/DOC_1#ntc4-L_2009229PT.01000101-E0004) [JO L 268 de 18.10.2003, p. 29](http://publications.europa.eu/resource/oj/JOL_2003_268_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/e7fe9c66-d28a-4aa9-8c1b-7d3c4b0c18af.0019.03/DOC_1#src.E0004)) JO L 268 de 18.10.2003, p. 29.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/8ae984e4-562c-48b5-a551-ca6bbd8a5636.0019.02/DOC_1#ntc5-L_2009229PT.01000101-E0005) [JO L 92 de 7.4.1990, p. 42](http://publications.europa.eu/resource/oj/JOL_1990_092_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/e7fe9c66-d28a-4aa9-8c1b-7d3c4b0c18af.0019.03/DOC_1#src.E0005)) JO L 92 de 7.4.1990, p. 42.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/8ae984e4-562c-48b5-a551-ca6bbd8a5636.0019.02/DOC_1#ntc6-L_2009229PT.01000101-E0006) [JO L 86 de 6.4.1979, p. 30](http://publications.europa.eu/resource/oj/JOL_1979_086_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/e7fe9c66-d28a-4aa9-8c1b-7d3c4b0c18af.0019.03/DOC_1#src.E0006)) JO L 86 de 6.4.1979, p. 30.
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/8ae984e4-562c-48b5-a551-ca6bbd8a5636.0019.02/DOC_1#ntc7-L_2009229PT.01000101-E0007) [JO L 237 de 22.9.1993, p. 23](http://publications.europa.eu/resource/oj/JOL_1993_237_R_TOC).
+> ([^7^](http://publications.europa.eu/resource/cellar/e7fe9c66-d28a-4aa9-8c1b-7d3c4b0c18af.0019.03/DOC_1#src.E0007)) JO L 237 de 22.9.1993, p. 23.
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/8ae984e4-562c-48b5-a551-ca6bbd8a5636.0019.02/DOC_1#ntc8-L_2009229PT.01000101-E0008) [JO L 125 de 23.5.1996, p. 35](http://publications.europa.eu/resource/oj/JOL_1996_125_R_TOC).
+> ([^8^](http://publications.europa.eu/resource/cellar/e7fe9c66-d28a-4aa9-8c1b-7d3c4b0c18af.0019.03/DOC_1#src.E0008)) JO L 125 de 23.5.1996, p. 35.
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/8ae984e4-562c-48b5-a551-ca6bbd8a5636.0019.02/DOC_1#ntc9-L_2009229PT.01000101-E0009) [JO L 213 de 21.7.1982, p. 8](http://publications.europa.eu/resource/oj/JOL_1982_213_R_TOC).
+> ([^9^](http://publications.europa.eu/resource/cellar/e7fe9c66-d28a-4aa9-8c1b-7d3c4b0c18af.0019.03/DOC_1#src.E0009)) JO L 213 de 21.7.1982, p. 8.
 
-> [(^10^)](http://publications.europa.eu/resource/cellar/8ae984e4-562c-48b5-a551-ca6bbd8a5636.0019.02/DOC_1#ntc10-L_2009229PT.01000101-E0010) [JO L 126 de 13.5.1983, p. 23](http://publications.europa.eu/resource/oj/JOL_1983_126_R_TOC).
+> ([^10^](http://publications.europa.eu/resource/cellar/e7fe9c66-d28a-4aa9-8c1b-7d3c4b0c18af.0019.03/DOC_1#src.E0010)) JO L 126 de 13.5.1983, p. 23.
 
-> [(^11^)](http://publications.europa.eu/resource/cellar/8ae984e4-562c-48b5-a551-ca6bbd8a5636.0019.02/DOC_1#ntc11-L_2009229PT.01000101-E0011) [JO L 126 de 21.5.1980, p. 14](http://publications.europa.eu/resource/oj/JOL_1980_126_R_TOC).
+> ([^11^](http://publications.europa.eu/resource/cellar/e7fe9c66-d28a-4aa9-8c1b-7d3c4b0c18af.0019.03/DOC_1#src.E0011)) JO L 126 de 21.5.1980, p. 14.
 
-> [(^12^)](http://publications.europa.eu/resource/cellar/8ae984e4-562c-48b5-a551-ca6bbd8a5636.0019.02/DOC_1#ntc12-L_2009229PT.01000101-E0012) [JO L 334 de 31.12.1993, p. 17](http://publications.europa.eu/resource/oj/JOL_1993_334_R_TOC).
+> ([^12^](http://publications.europa.eu/resource/cellar/e7fe9c66-d28a-4aa9-8c1b-7d3c4b0c18af.0019.03/DOC_1#src.E0012)) JO L 334 de 31.12.1993, p. 17.
 
-> [(^13^)](http://publications.europa.eu/resource/cellar/8ae984e4-562c-48b5-a551-ca6bbd8a5636.0019.02/DOC_1#ntc13-L_2009229PT.01000101-E0013) [JO L 270 de 14.12.1970, p. 1](http://publications.europa.eu/resource/oj/JOL_1970_270_R_TOC).
+> ([^13^](http://publications.europa.eu/resource/cellar/e7fe9c66-d28a-4aa9-8c1b-7d3c4b0c18af.0019.03/DOC_1#src.E0013)) JO L 270 de 14.12.1970, p. 1.
 
-> [(^14^)](http://publications.europa.eu/resource/cellar/8ae984e4-562c-48b5-a551-ca6bbd8a5636.0019.02/DOC_1#ntc14-L_2009229PT.01000101-E0014) [JO L 35 de 8.2.2005, p. 1](http://publications.europa.eu/resource/oj/JOL_2005_035_R_TOC).
+> ([^14^](http://publications.europa.eu/resource/cellar/e7fe9c66-d28a-4aa9-8c1b-7d3c4b0c18af.0019.03/DOC_1#src.E0014)) JO L 35 de 8.2.2005, p. 1.
 
-> [(^15^)](http://publications.europa.eu/resource/cellar/8ae984e4-562c-48b5-a551-ca6bbd8a5636.0019.02/DOC_1#ntc15-L_2009229PT.01000101-E0015) [JO L 165 de 30.4.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_165_R_TOC).
+> ([^15^](http://publications.europa.eu/resource/cellar/e7fe9c66-d28a-4aa9-8c1b-7d3c4b0c18af.0019.03/DOC_1#src.E0015)) JO L 165 de 30.4.2004, p. 1.
 
-> [(^16^)](http://publications.europa.eu/resource/cellar/8ae984e4-562c-48b5-a551-ca6bbd8a5636.0019.02/DOC_1#ntc16-L_2009229PT.01000101-E0016) [JO L 67 de 5.3.2004, p. 31](http://publications.europa.eu/resource/oj/JOL_2004_067_R_TOC).
+> ([^16^](http://publications.europa.eu/resource/cellar/e7fe9c66-d28a-4aa9-8c1b-7d3c4b0c18af.0019.03/DOC_1#src.E0016)) JO L 67 de 5.3.2004, p. 31.
 
-> [(^17^)](http://publications.europa.eu/resource/cellar/8ae984e4-562c-48b5-a551-ca6bbd8a5636.0019.02/DOC_1#ntc17-L_2009229PT.01000101-E0017) [JO L 62 de 6.3.2008, p. 9](http://publications.europa.eu/resource/oj/JOL_2008_062_R_TOC).
+> ([^17^](http://publications.europa.eu/resource/cellar/e7fe9c66-d28a-4aa9-8c1b-7d3c4b0c18af.0019.03/DOC_1#src.E0017)) JO L 62 de 6.3.2008, p. 9.
 
-> [(^18^)](http://publications.europa.eu/resource/cellar/8ae984e4-562c-48b5-a551-ca6bbd8a5636.0019.02/DOC_1#ntc18-L_2009229PT.01000101-E0018) [JO L 63 de 6.3.2002, p. 23](http://publications.europa.eu/resource/oj/JOL_2002_063_R_TOC).
+> ([^18^](http://publications.europa.eu/resource/cellar/e7fe9c66-d28a-4aa9-8c1b-7d3c4b0c18af.0019.03/DOC_1#src.E0018)) JO L 63 de 6.3.2002, p. 23.
 
-> [(^19^)](http://publications.europa.eu/resource/cellar/8ae984e4-562c-48b5-a551-ca6bbd8a5636.0019.02/DOC_1#ntc19-L_2009229PT.01000101-E0019) [JO L 157 de 30.4.2004, p. 45](http://publications.europa.eu/resource/oj/JOL_2004_157_R_TOC).
+> ([^19^](http://publications.europa.eu/resource/cellar/e7fe9c66-d28a-4aa9-8c1b-7d3c4b0c18af.0019.03/DOC_1#src.E0019)) JO L 157 de 30.4.2004, p. 45.
 
-> [(^20^)](http://publications.europa.eu/resource/cellar/8ae984e4-562c-48b5-a551-ca6bbd8a5636.0019.02/DOC_1#ntc20-L_2009229PT.01000101-E0020) [JO L 140 de 30.5.2002, p. 10](http://publications.europa.eu/resource/oj/JOL_2002_140_R_TOC).
+> ([^20^](http://publications.europa.eu/resource/cellar/e7fe9c66-d28a-4aa9-8c1b-7d3c4b0c18af.0019.03/DOC_1#src.E0020)) JO L 140 de 30.5.2002, p. 10.
 
-> [(^21^)](http://publications.europa.eu/resource/cellar/8ae984e4-562c-48b5-a551-ca6bbd8a5636.0019.02/DOC_1#ntc21-L_2009229PT.01000101-E0021) [JO L 184 de 17.7.1999, p. 23](http://publications.europa.eu/resource/oj/JOL_1999_184_R_TOC).
+> ([^21^](http://publications.europa.eu/resource/cellar/e7fe9c66-d28a-4aa9-8c1b-7d3c4b0c18af.0019.03/DOC_1#src.E0021)) JO L 184 de 17.7.1999, p. 23.
 
-> [(^22^)](http://publications.europa.eu/resource/cellar/8ae984e4-562c-48b5-a551-ca6bbd8a5636.0019.02/DOC_1#ntc22-L_2009229PT.01000101-E0022) [JO L 147 de 31.5.2001, p. 1](http://publications.europa.eu/resource/oj/JOL_2001_147_R_TOC).
+> ([^22^](http://publications.europa.eu/resource/cellar/e7fe9c66-d28a-4aa9-8c1b-7d3c4b0c18af.0019.03/DOC_1#src.E0022)) JO L 147 de 31.5.2001, p. 1.
 
-> [(^23^)](http://publications.europa.eu/resource/cellar/8ae984e4-562c-48b5-a551-ca6bbd8a5636.0019.02/DOC_1#ntc23-L_2009229PT.01000101-E0023) [JO L 273 de 10.10.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_273_R_TOC).
+> ([^23^](http://publications.europa.eu/resource/cellar/e7fe9c66-d28a-4aa9-8c1b-7d3c4b0c18af.0019.03/DOC_1#src.E0023)) JO L 273 de 10.10.2002, p. 1.
 
-> [(^24^)](http://publications.europa.eu/resource/cellar/8ae984e4-562c-48b5-a551-ca6bbd8a5636.0019.02/DOC_1#ntc24-L_2009229PT.01000101-E0024) [JO L 268 de 18.10.2003, p. 1](http://publications.europa.eu/resource/oj/JOL_2003_268_R_TOC).
+> ([^24^](http://publications.europa.eu/resource/cellar/e7fe9c66-d28a-4aa9-8c1b-7d3c4b0c18af.0019.03/DOC_1#src.E0024)) JO L 268 de 18.10.2003, p. 1.
 
-> [(^25^)](http://publications.europa.eu/resource/cellar/8ae984e4-562c-48b5-a551-ca6bbd8a5636.0019.02/DOC_1#ntc25-L_2009229PT.01000101-E0025) [JO L 268 de 18.10.2003, p. 24](http://publications.europa.eu/resource/oj/JOL_2003_268_R_TOC).
+> ([^25^](http://publications.europa.eu/resource/cellar/e7fe9c66-d28a-4aa9-8c1b-7d3c4b0c18af.0019.03/DOC_1#src.E0025)) JO L 268 de 18.10.2003, p. 24.
 
-> [(^26^)](http://publications.europa.eu/resource/cellar/8ae984e4-562c-48b5-a551-ca6bbd8a5636.0019.02/DOC_1#ntc26-L_2009229PT.01000101-E0026) [JO L 189 de 20.7.2007, p. 1](http://publications.europa.eu/resource/oj/JOL_2007_189_R_TOC).
+> ([^26^](http://publications.europa.eu/resource/cellar/e7fe9c66-d28a-4aa9-8c1b-7d3c4b0c18af.0019.03/DOC_1#src.E0026)) JO L 189 de 20.7.2007, p. 1.
 
-> [(^27^)](http://publications.europa.eu/resource/cellar/8ae984e4-562c-48b5-a551-ca6bbd8a5636.0019.02/DOC_1#ntc27-L_2009229PT.01000101-E0027) [JO L 144 de 4.6.1997, p. 19](http://publications.europa.eu/resource/oj/JOL_1997_144_R_TOC).
+> ([^27^](http://publications.europa.eu/resource/cellar/e7fe9c66-d28a-4aa9-8c1b-7d3c4b0c18af.0019.03/DOC_1#src.E0027)) JO L 144 de 4.6.1997, p. 19.
+
+> ([^28^](http://publications.europa.eu/resource/cellar/e7fe9c66-d28a-4aa9-8c1b-7d3c4b0c18af.0019.03/DOC_1#src.E0028)) JO L 35 de 8.2.2005, p. 1.»;
+
+> ([^29^](http://publications.europa.eu/resource/cellar/e7fe9c66-d28a-4aa9-8c1b-7d3c4b0c18af.0019.03/DOC_1#src.E0029)) JO L 229 de 1.9.2009, p. 1».
+
+> ([^30^](http://publications.europa.eu/resource/cellar/e7fe9c66-d28a-4aa9-8c1b-7d3c4b0c18af.0019.03/DOC_1#src.E0030)) JO L 123 de 24.4.1998, p. 1.
+
+> ([^31^](http://publications.europa.eu/resource/cellar/e7fe9c66-d28a-4aa9-8c1b-7d3c4b0c18af.0019.03/DOC_1#src.E0031)) JO L 135 de 30.5.1991, p. 40.
+
+> ([^32^](http://publications.europa.eu/resource/cellar/e7fe9c66-d28a-4aa9-8c1b-7d3c4b0c18af.0019.03/DOC_1#src.E0032)) A expressão «águas residuais» não abrange as «águas de processo», isto é, a água que circula em circuitos independentes integrados em unidades de produção de géneros alimentícios ou de alimentos para animais; quando estes circuitos forem abastecidos com água, não poderá utilizar-se água na alimentação animal a menos que seja água salubre e limpa, conforme especificado no artigo 4.º da Directiva 98/83/CE do Conselho, de 3 de Novembro de 1998, relativa à qualidade da água destinada ao consumo humano (JO L 330 de 5.12.1998, p. 32). No caso das indústrias da pesca, esses circuitos também podem ser alimentados com água do mar limpa, na acepção do artigo 2.º do Regulamento (CE) n.º 852/2004 do Parlamento europeu e do Conselho de 29 de Abril de 2004, relativo à higiene dos géneros alimentícios (JO L 139 de 30.4.2004, p. 1). As águas de processo não podem ser usadas na alimentação animal a menos que contenham matérias provenientes de alimentos para animais ou géneros alimentícios e que se apresentem tecnicamente isentas de agentes de limpeza, desinfectantes e outras substâncias não autorizadas pela legislação em matéria de alimentação animal.
+
+> ([^33^](http://publications.europa.eu/resource/cellar/e7fe9c66-d28a-4aa9-8c1b-7d3c4b0c18af.0019.03/DOC_1#src.E0033)) A expressão «resíduos urbanos sólidos» não se refere aos restos de cozinha e de mesa na acepção do Regulamento (CE) n.º 1774/2002.
+
+> ([^34^](http://publications.europa.eu/resource/cellar/e7fe9c66-d28a-4aa9-8c1b-7d3c4b0c18af.0019.03/DOC_1#src.E0034)) 1 unidade neste ponto é igual a 1 mg, 1 000 UI, 1 × 10^9^ UFC ou 100 unidades de actividade enzimática do respectivo aditivo por kg de alimento, conforme o caso.

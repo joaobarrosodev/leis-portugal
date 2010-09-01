@@ -6,13 +6,13 @@ a) Espécie ou categorias de animais às quais o alimento composto se destina;
 
 b) Instruções para uma utilização adequada que indique o fim a que o alimento se destina; essas instruções deverão, se for caso disso, ser conformes com o ponto 4 do anexo II;
 
-c) Nos casos em que o produtor não seja o responsável pela rotulagem, devem ser fornecidos os seguintes elementos: — nome ou designação comercial e endereço do produtor, ou — número de aprovação do produtor, tal como previsto na alínea c) do artigo 15.º ou um número de identificação nos termos dos artigos 9.º, 23.º ou 24.º do Regulamento (CE) n.º 183/2005; se esse número não estiver disponível, número de identificação atribuído a pedido dos produtores ou dos operadores da empresa importadora do sector dos alimentos para animais, em conformidade com o formato estabelecido no capítulo II do anexo V do Regulamento (CE) n.º 183/2005;
+c) Nos casos em que o produtor não seja o responsável pela rotulagem, devem ser fornecidos os seguintes elementos:
 
 — nome ou designação comercial e endereço do produtor, ou
 
 — número de aprovação do produtor, tal como previsto na alínea c) do artigo 15.º ou um número de identificação nos termos dos artigos 9.º, 23.º ou 24.º do Regulamento (CE) n.º 183/2005; se esse número não estiver disponível, número de identificação atribuído a pedido dos produtores ou dos operadores da empresa importadora do sector dos alimentos para animais, em conformidade com o formato estabelecido no capítulo II do anexo V do Regulamento (CE) n.º 183/2005;
 
-d) Indicação da data de durabilidade em conformidade com os seguintes requisitos: — «consumir antes de …», seguindo-se a data indicando um dia determinado, em caso de alimentos para animais altamente perecíveis devido a processos de degradação; — «consumir de preferência antes de …», seguindo-se a data indicando um mês determinado, no caso de outros alimentos para animais. Caso a data de fabrico conste do rótulo, a data de durabilidade também pode ser indicada da seguinte maneira: «… (número de dias ou meses) após a data de fabrico»;
+d) Indicação da data de durabilidade em conformidade com os seguintes requisitos:
 
 — «consumir antes de …», seguindo-se a data indicando um dia determinado, em caso de alimentos para animais altamente perecíveis devido a processos de degradação;
 

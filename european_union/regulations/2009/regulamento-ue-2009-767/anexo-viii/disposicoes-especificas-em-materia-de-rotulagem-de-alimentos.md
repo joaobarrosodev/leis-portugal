@@ -1,0 +1,5 @@
+### Disposições específicas em matéria de rotulagem de alimentos para animais que não satisfaçam os requisitos do direito comunitário a que se refere o n.º 1 do artigo 20.º
+
+1. A rotulagem dos alimentos para animais contaminados deve incluir a seguinte menção: «alimento para animais com teor(es) excessivo(s) de … [designação da(s) substância(s) indesejável(eis) em conformidade com o anexo I da Directiva 2002/32/CE] — só pode ser utilizado como alimento para animais após descontaminação em estabelecimentos autorizados». A autorização destes estabelecimentos deve respeitar os n.^os^ 2 ou 3 do artigo 10.º do Regulamento (CE) n.º 183/2005.
+
+2. Caso se pretenda reduzir ou eliminar a contaminação através de limpeza, a rotulagem de substâncias contaminadas deve conter a seguinte menção adicional: «alimentos para animais com teor(es) excessivo(s) de … [designação da(s) substância(s) indesejável(eis) em conformidade com o anexo I da Directiva 2002/32/CE] — só podem ser utilizados após limpeza adequada».
