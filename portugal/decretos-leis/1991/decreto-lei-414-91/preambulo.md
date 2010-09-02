@@ -15,15 +15,3 @@ Importa ainda referir que foram ouvidas as associações sindicais representativ
 Assim:
 
 Ao abrigo do disposto no n.º 1 da base XXXI da Lei n.º 48/90, de 24 de Agosto, e nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
-
-> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 229/2005 - Diário da República n.º 249/2005, Série I-A de 2005-12-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/229-2005-469069), em vigor a partir de 2006-01-01
-
-> Alterado pelo/a [Portaria n.º 1359/2003 - Diário da República n.º 287/2003, Série I-B de 2003-12-13](https://diariodarepublica.pt/dr/detalhe/portaria/1359-2003-431239), em vigor a partir de 2003-12-18
-
-> Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 501/99 - Diário da República n.º 270/1999, Série I-A de 1999-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/501-1999-634934), em vigor a partir de 1999-11-20
-
-> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 9/98 - Diário da República n.º 13/1998, Série I-A de 1998-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-1998-239580), em vigor a partir de 1996-09-27
-
-> Alterado pelo/a [Decreto-Lei n.º 241/94 - Diário da República n.º 220/1994, Série I-A de 1994-09-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/241-1994-604441), em vigor a partir de 1994-09-27
-
-> Alterado pelo/a [Decreto-Lei n.º 240/93 - Diário da República n.º 158/1993, Série I-A de 1993-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/240-1993-375434), em vigor a partir de 1993-07-13

@@ -24,7 +24,7 @@ Licenciaturas em Biologia, Bioquímica, Ciências Farmacêuticas, Química, Quí
 
 Ramo de nutrição:
 
-Licenciatura em Ciências de Nutrição;
+Licenciaturas em Ciências de Nutrição e Dietética e Nutrição, da Faculdade de Medicina da Universidade de Lisboa.
 
 Ramo de veterinária:
 
@@ -39,6 +39,8 @@ Licenciatura em Psicologia e em Psicologia Clínica.
 3 - Por portaria conjunta dos Ministros da Saúde e das Finanças podem incluir-se no âmbito da carreira prevista neste diploma outros ramos de actividade.
 
 4 - O elenco das licenciaturas previstas no n.º 1 deste artigo pode ser alterado por portaria do Ministro da Saúde.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 838/2010 - Diário da República n.º 170/2010, Série I de 2010-09-01](https://diariodarepublica.pt/dr/detalhe/portaria/838-2010-344395), em vigor a partir de 2010-09-02, produz efeitos a partir de 2010-09-02
 
 > Alterado pelo/a Artigo único do/a [Portaria n.º 1359/2003 - Diário da República n.º 287/2003, Série I-B de 2003-12-13](https://diariodarepublica.pt/dr/detalhe/portaria/1359-2003-431239), em vigor a partir de 2003-12-18
 
