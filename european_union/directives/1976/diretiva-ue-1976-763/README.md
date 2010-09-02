@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1976-09-27 | Directiva 76/763/CEE do Conselho, de 27 de Julho de 1976 |
+| 2010-09-02 | DIRECTIVA DO CONSELHO 82/890/CEE de 17 de Dezembro de 1982 e mais 3 atos |
