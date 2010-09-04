@@ -22,7 +22,7 @@
 
 [Artigo 7.º — Titulares do direito às prestações](artigo-0007.md)
 
-[Artigo 8.º — Situação de facto análoga à dos cônjuges](artigo-0008.md)
+[Artigo 8.º — Uniões de facto](artigo-0008.md)
 
 [Artigo 9.º — Situações especiais dos cônjuges e ex-cônjuges](artigo-0009.md)
 
