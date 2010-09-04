@@ -6,11 +6,13 @@
 
 [Artigo 2.º — Excepções](artigo-0002.md)
 
+[Artigo 2.º-A — Prova da união de facto](artigo-0002-a.md)
+
 [Artigo 3.º — Efeitos](artigo-0003.md)
 
-[Artigo 4.º — Casa de morada de família e residência comum](artigo-0004.md)
+[Artigo 4.º — Protecção da casa de morada da família em caso de ruptura](artigo-0004.md)
 
-[Artigo 5.º — Transmissão do arrendamento por morte](artigo-0005.md)
+[Artigo 5.º — Protecção da casa de morada da família em caso de morte](artigo-0005.md)
 
 [Artigo 6.º — Regime de acesso às prestações por morte](artigo-0006.md)
 
@@ -23,3 +25,5 @@
 [Artigo 10.º — Revogação](artigo-0010.md)
 
 [Artigo 11.º — Entrada em vigor](artigo-0011.md)
+
+[Assinatura](assinatura.md)

@@ -1,5 +1,9 @@
 ###### Artigo 6.º — Regime de acesso às prestações por morte
 
-1 - Beneficia dos direitos estipulados nas alíneas e), f) e g) do artigo 3.º, no caso de uniões de facto previstas na presente lei, quem reunir as condições constantes no artigo 2020.º do Código Civil, decorrendo a acção perante os tribunais cíveis.
+1 - O membro sobrevivo da união de facto beneficia dos direitos previstos nas alíneas e), f) e g) do artigo 3.º, independentemente da necessidade de alimentos.
 
-2 - Em caso de inexistência ou insuficiência de bens da herança, ou nos casos referidos no número anterior, o direito às prestações efectiva-se mediante acção proposta contra a instituição competente para a respectiva atribuição.
+2 - A entidade responsável pelo pagamento das prestações previstas nas alíneas e), f) e g) do artigo 3.º, quando entenda que existem fundadas dúvidas sobre a existência da união de facto, deve promover a competente acção judicial com vista à sua comprovação.
+
+3 - Exceptuam-se do previsto no n.º 2 as situações em que a união de facto tenha durado pelo menos dois anos após o decurso do prazo estipulado no n.º 2 do artigo 1.º
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 23/2010 - Diário da República n.º 168/2010, Série I de 2010-08-30](https://diariodarepublica.pt/dr/detalhe/lei/23-2010-343919)

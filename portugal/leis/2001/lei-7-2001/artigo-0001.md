@@ -1,5 +1,7 @@
 ###### Artigo 1.º — Objecto
 
-1 - A presente lei regula a situação jurídica de duas pessoas, independentemente do sexo, que vivam em união de facto há mais de dois anos.
+1 - A presente lei adopta medidas de protecção das uniões de facto.
 
-2 - Nenhuma norma da presente lei prejudica a aplicação de qualquer outra disposição legal ou regulamentar em vigor tendente à protecção jurídica de uniões de facto ou de situações de economia comum.
+2 - A união de facto é a situação jurídica de duas pessoas que, independentemente do sexo, vivam em condições análogas às dos cônjuges há mais de dois anos.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 23/2010 - Diário da República n.º 168/2010, Série I de 2010-08-30](https://diariodarepublica.pt/dr/detalhe/lei/23-2010-343919)

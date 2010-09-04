@@ -1,25 +1,23 @@
-###### Artigo 5.º — Transmissão do arrendamento por morte
+###### Artigo 5.º — Protecção da casa de morada da família em caso de morte
 
-O artigo 85.º do Decreto-Lei n.º 321-B/90, de 15 de Outubro, que aprova o Regime do Arrendamento Urbano, passa a ter a seguinte redacção:
+1 - Em caso de morte do membro da união de facto proprietário da casa de morada da família e do respectivo recheio, o membro sobrevivo pode permanecer na casa, pelo prazo de cinco anos, como titular de um direito real de habitação e de um direito de uso do recheio.
 
-«Artigo 85.º
+2 - No caso de a união de facto ter começado há mais de cinco anos antes da morte, os direitos previstos no número anterior são conferidos por tempo igual ao da duração da união.
 
-[...]
+3 - Se os membros da união de facto eram comproprietários da casa de morada da família e do respectivo recheio, o sobrevivo tem os direitos previstos nos números anteriores, em exclusivo.
 
-1 - ...
+4 - Excepcionalmente, e por motivos de equidade, o tribunal pode prorrogar os prazos previstos nos números anteriores considerando, designadamente, cuidados dispensados pelo membro sobrevivo à pessoa do falecido ou a familiares deste, e a especial carência em que o membro sobrevivo se encontre, por qualquer causa.
 
-a) ...
+5 - Os direitos previstos nos números anteriores caducam se o interessado não habitar a casa por mais de um ano, salvo se a falta de habitação for devida a motivo de força maior.
 
-b) ...
+6 - O direito real de habitação previsto no n.º 1 não é conferido ao membro sobrevivo se este tiver casa própria na área do respectivo concelho da casa de morada da família; no caso das áreas dos concelhos de Lisboa ou do Porto incluem-se os concelhos limítrofes.
 
-c) Pessoa que com ele viva em união de facto há mais de dois anos, quando o arrendatário não seja casado ou esteja separado judicialmente de pessoas e bens;
+7 - Esgotado o prazo em que beneficiou do direito de habitação, o membro sobrevivo tem o direito de permanecer no imóvel na qualidade de arrendatário, nas condições gerais do mercado, e tem direito a permanecer no local até à celebração do respectivo contrato, salvo se os proprietários satisfizerem os requisitos legalmente estabelecidos para a denúncia do contrato de arrendamento para habitação, pelos senhorios, com as devidas adaptações.
 
-d) [Anterior alínea c).]
+8 - No caso previsto no número anterior, na falta de acordo sobre as condições do contrato, o tribunal pode fixá-las, ouvidos os interessados.
 
-e) [Anterior alínea d).]
+9 - O membro sobrevivo tem direito de preferência em caso de alienação do imóvel, durante o tempo em que o habitar a qualquer título.
 
-2 - Caso ao arrendatário não sobrevivam pessoas na situação prevista na alínea b) do n.º 1, ou estas não pretendam a transmissão, é equiparada ao cônjuge a pessoa que com ele vivesse em união de facto.
+10 - Em caso de morte do membro da união de facto arrendatário da casa de morada da família, o membro sobrevivo beneficia da protecção prevista no artigo 1106.º do Código Civil.
 
-3 - ...
-
-4 - ...»
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 23/2010 - Diário da República n.º 168/2010, Série I de 2010-08-30](https://diariodarepublica.pt/dr/detalhe/lei/23-2010-343919)
