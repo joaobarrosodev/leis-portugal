@@ -12,6 +12,8 @@ d) A identificação dos testamentos, convenções antenupciais e doações que 
 
 e) Outra informação que o requerente considere pertinente para o desenvolvimento do processo.
 
-2 - O modelo do requerimento de inventário é aprovado por despacho do presidente do Instituto dos Registos e do Notariado, I. P. (IRN, I. P.).
+2 - O modelo do requerimento de inventário é aprovado por portaria do membro do Governo responsável pela área da justiça.
 
 3 - Para efeito do disposto no n.º 1 do artigo 4.º, o requerimento de inventário e documentação anexa são enviados, por via electrónica, ao tribunal.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 44/2010 - Diário da República n.º 172/2010, Série I de 2010-09-03](https://diariodarepublica.pt/dr/detalhe/lei/44-2010-344382), em vigor a partir de 2010-09-04, produz efeitos a partir de 2010-07-18

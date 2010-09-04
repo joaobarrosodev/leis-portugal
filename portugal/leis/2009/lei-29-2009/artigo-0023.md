@@ -15,3 +15,7 @@
 7 - O conservador e o notário podem, oficiosamente ou a requerimento, solicitar a instituição bancária, intermediário financeiro, ou emitente, a prestação de informações sobre depósitos bancários e instrumentos financeiros de que o falecido fosse titular ou co-titular.
 
 8 - No caso previsto no número anterior, a prestação das informações solicitadas não pode ser recusada com base em sigilo profissional.
+
+9 - No âmbito da realização das diligências para a elaboração da relação de bens, aplicam-se, com as necessárias adaptações, os n.os 3 a 7 do artigo 833.º-A do Código de Processo Civil, nos termos definidos por portaria do membro do Governo responsável pela área da justiça.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 44/2010 - Diário da República n.º 172/2010, Série I de 2010-09-03](https://diariodarepublica.pt/dr/detalhe/lei/44-2010-344382), em vigor a partir de 2010-09-04, produz efeitos a partir de 2010-07-18

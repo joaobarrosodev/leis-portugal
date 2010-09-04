@@ -4,4 +4,6 @@
 
 2 - O disposto no número anterior é aplicável à comprovação da existência de perfilhação, quando tenha sido declarada, bem como das convenções antenupciais lavradas em conservatória do registo civil.
 
-3 - A comprovação do teor dos testamentos, convenções antenupciais lavradas por notário e escrituras de doação deve ser efectuada através de meios electrónicos, caso existam, ou por meio de certidão solicitada oficiosamente ao notário que tiver lavrado tais actos.
+3 - A comprovação do teor dos testamentos, convenções antenupciais lavradas por notário e escrituras de doação deve ser efectuada através de meios electrónicos, caso existam, ou por meio de certidão solicitada oficiosamente ao notário ou a qualquer outra entidade competente que tiver lavrado tais actos.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 44/2010 - Diário da República n.º 172/2010, Série I de 2010-09-03](https://diariodarepublica.pt/dr/detalhe/lei/44-2010-344382), em vigor a partir de 2010-09-04, produz efeitos a partir de 2010-07-18

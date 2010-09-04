@@ -18,6 +18,8 @@
 
 [Artigo 6.º — Intervenção judicial](artigo-0006.md)
 
+[Artigo 6.º-A — Remessa do processo para tramitação judicial](artigo-0006-a.md)
+
 [Artigo 7.º — Acesso ao processo](artigo-0007.md)
 
 [Artigo 8.º — Constituição obrigatória de advogado](artigo-0008.md)
@@ -44,7 +46,7 @@
 
 [Artigo 19.º — Questões definitivamente resolvidas no inventário](artigo-0019.md)
 
-[Artigo 20.º — Arquivamento do processo](artigo-0020.md)
+[Artigo 20.º — Arquivamento e reabertura do processo de inventário](artigo-0020.md)
 
 #### Secção II — Requerimento de inventário e oposição dos interessados
 
