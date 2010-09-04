@@ -40,11 +40,11 @@
 
 [Artigo 15.º — (Exigibilidade da quota)](artigo-0015.md)
 
-[Artigo 16.º — (Desconto da quota)](artigo-0016.md)
+[Artigo 16.º — (Relação contributiva)](artigo-0016.md)
 
-[Artigo 17.º — (Entrega directa do desconto)](artigo-0017.md)
+[Artigo 17.º — (Entrega de valores)](artigo-0017.md)
 
-[Artigo 18.º — (Relação de descontos)](artigo-0018.md)
+[Artigo 18.º — (Funcionamento)](artigo-0018.md)
 
 [Artigo 19.º — (Pagamento directo de quota)](artigo-0019.md)
 
