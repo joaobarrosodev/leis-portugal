@@ -52,7 +52,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 25. «Valorização»: o reprocessamento de uma substância regulamentada recuperada a fim de satisfazer um nível de desempenho equivalente ao da substância virgem, tendo em conta o fim a que se destina;
 
-26. «Empresa»: qualquer pessoa singular ou colectiva que: a) Produza, recupere, recicle, valorize, utilize ou destrua substâncias regulamentadas ou novas substâncias; b) Importe essas substâncias; c) Exporte essas substâncias; d) Coloque essas substâncias no mercado; ou e) Explore equipamentos de refrigeração, ar condicionado ou bomba de calor, ou sistemas de protecção contra incêndios, que contenham substâncias regulamentadas;
+26. «Empresa»: qualquer pessoa singular ou colectiva que:
 
 a) Produza, recupere, recicle, valorize, utilize ou destrua substâncias regulamentadas ou novas substâncias;
 
@@ -64,7 +64,7 @@ d) Coloque essas substâncias no mercado; ou
 
 e) Explore equipamentos de refrigeração, ar condicionado ou bomba de calor, ou sistemas de protecção contra incêndios, que contenham substâncias regulamentadas;
 
-27. «Aplicações de quarentena»: os tratamentos destinados a prevenir a introdução, o estabelecimento ou a propagação de pragas de quarentena (incluindo doenças) ou a assegurar o seu controlo oficial, sendo: — o controlo oficial efectuado ou autorizado por uma autoridade nacional de protecção vegetal, animal ou ambiental ou por uma autoridade sanitária, — pragas de quarentena as pragas de potencial importância para as zonas por elas ameaçadas e ainda não presentes nessas zonas, ou nelas presentes mas não amplamente disseminadas, e oficialmente controladas;
+27. «Aplicações de quarentena»: os tratamentos destinados a prevenir a introdução, o estabelecimento ou a propagação de pragas de quarentena (incluindo doenças) ou a assegurar o seu controlo oficial, sendo:
 
 — o controlo oficial efectuado ou autorizado por uma autoridade nacional de protecção vegetal, animal ou ambiental ou por uma autoridade sanitária,
 

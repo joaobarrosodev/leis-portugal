@@ -10,7 +10,7 @@ a) O nome e endereço do importador e do exportador;
 
 b) O país de importação e de exportação;
 
-c) No caso das importações ou exportações de substâncias regulamentadas, a descrição de cada substância regulamentada, indicando: i) a designação comercial, ii) a descrição e código da Nomenclatura Combinada indicados no anexo IV, iii) se a substância é virgem, recuperada, reciclada ou valorizada, iv) a quantidade da substância, em quilogramas métricos, v) no caso dos halons, uma declaração de que estes serão importados ou exportados para satisfazer uma utilização crítica prevista no n.º 1 do artigo 13.º, especificando qual a utilização a satisfazer;
+c) No caso das importações ou exportações de substâncias regulamentadas, a descrição de cada substância regulamentada, indicando:
 
 i) a designação comercial,
 
@@ -22,7 +22,7 @@ iv) a quantidade da substância, em quilogramas métricos,
 
 v) no caso dos halons, uma declaração de que estes serão importados ou exportados para satisfazer uma utilização crítica prevista no n.º 1 do artigo 13.º, especificando qual a utilização a satisfazer;
 
-d) No caso das importações ou exportações de produtos e equipamentos que contenham substâncias regulamentadas ou que delas dependam, as seguintes indicações: i) o tipo e a natureza dos produtos e do equipamento, ii) para os artigos que se possam contar, o número de unidades, a descrição e a quantidade por unidade em quilogramas de cada substância regulamentada, iii) para os artigos que não se possam contar, a quantidade total de produto, a descrição e a massa líquida total, em quilogramas, de cada substância regulamentada, iv) o país ou os países de destino final dos produtos e equipamentos, v) se a substância é virgem, reciclada, recuperada ou valorizada, vi) no caso da importação ou exportação de produtos e equipamentos que contenham halons ou deles dependam, uma declaração de que estes serão importados ou exportados para satisfazer uma utilização crítica prevista no n.º 1 do artigo 13.º, especificando qual a utilização a satisfazer, vii) no caso dos produtos e equipamentos que contenham hidroclorofluorocarbonetos ou deles dependam, a referência à autorização da Comissão prevista no n.º 3 do artigo 17.º, viii) o código da Nomenclatura Combinada do produto ou equipamento a importar ou a exportar;
+d) No caso das importações ou exportações de produtos e equipamentos que contenham substâncias regulamentadas ou que delas dependam, as seguintes indicações:
 
 i) o tipo e a natureza dos produtos e do equipamento,
 
