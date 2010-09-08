@@ -314,7 +314,7 @@
 
 [Artigo 124.º — Competência](artigo-0124.md)
 
-[Artigo 125.º — Extensão da competência](artigo-0125.md)
+[Artigo 125.º — Competência do juiz](artigo-0125.md)
 
 ##### Subsecção VIII — Juízos de execução
 
