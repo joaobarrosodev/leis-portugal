@@ -10,12 +10,6 @@ b) A definição dos postos de venda obrigatórios dos dispositivos electrónico
 
 3 - As concessionárias ou subconcessionárias de infra-estruturas rodoviárias podem submeter à aprovação da SIEV - Sistema de Identificação Electrónica de Veículos, S. A. (SIEV, S. A.), outros meios de pagamento, no âmbito da respectiva concessão, além dos referidos na alínea a) do número anterior, de forma a diversificar os sistemas de pagamento disponíveis.
 
-4 - Nas vias a que se refere o n.º 1, as concessionárias ou subconcessionárias divulgam, nas condições necessárias ao seu adequado conhecimento, nomeadamente através de painéis informativos na plena via, as seguintes informações:
+4 - (Revogado.)
 
-a) Que se trata de uma via em que é devido o pagamento de uma taxa de portagem;
-
-b) Que a via apenas dispõe de um sistema de cobrança electrónica de portagens;
-
-c) As formas de pagamento disponíveis para os veículos de matrícula estrangeira que nela circulem;
-
-d) Os meios e os locais onde pode ser efectuado o respectivo pagamento.
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 46/2010 - Diário da República n.º 174/2010, Série I de 2010-09-07](https://diariodarepublica.pt/dr/detalhe/lei/46-2010-344242), em vigor a partir de 2010-09-08

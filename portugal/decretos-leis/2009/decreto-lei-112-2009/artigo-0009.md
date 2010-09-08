@@ -31,3 +31,5 @@ b) Para todos os veículos automóveis e seus reboques, para todos os motociclos
 13 - Findo o prazo a que se refere o n.º 8, a Via Verde Portugal, S. A., relativamente a todos os proprietários que aceitaram, expressa ou tacitamente, a respectiva proposta negocial nos termos do número anterior, comunica ao IMTT, I. P., o número de série de todos os identificadores associados ao sistema Via Verde convertidos em dispositivo electrónico de matrícula, associando-os ao número de matrícula, para efeitos de actualização da base de dados de dispositivos electrónicos de matrícula a que se refere o n.º 4 do artigo 17.º do Regulamento.
 
 14 - Para os veículos a que se refere a alínea b) do n.º 1 que não estejam associados ao sistema Via Verde, ou nos casos previstos no n.º 12, a distribuição inicial do dispositivo electrónico de matrícula é gratuita nos primeiros seis meses do prazo ali previsto.
+
+> Revogado pelo/a Artigo 7.º do/a [Lei n.º 46/2010 - Diário da República n.º 174/2010, Série I de 2010-09-07](https://diariodarepublica.pt/dr/detalhe/lei/46-2010-344242), em vigor a partir de 2010-09-08

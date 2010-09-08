@@ -10,6 +10,8 @@
 
 [Artigo 4.º — Alteração ao anexo ii do Decreto-Lei n.º 554/99, de 16 de Dezembro](artigo-0004.md)
 
+[Artigo 4.º-A — Pagamento de portagens](artigo-0004-a.md)
+
 [Artigo 5.º — Prazo para emissão de regulamentação](artigo-0005.md)
 
 [Artigo 6.º — Entidade competente](artigo-0006.md)
@@ -20,9 +22,13 @@
 
 [Artigo 9.º — Disposições finais e transitórias](artigo-0009.md)
 
+[Artigo 9.º-A — Transmissão da propriedade do veículo](artigo-0009-a.md)
+
 [Artigo 10.º — Republicação](artigo-0010.md)
 
 [Artigo 11.º — Entrada em vigor](artigo-0011.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — REPUBLICAÇÃO DO REGULAMENTO DE MATRÍCULA DOS AUTOMÓVEIS, SEUS REBOQUES, MOTOCICLOS, CICLOMOTORES, TRICICLOS, QUADRICICLOS, MÁQUINAS INDUSTRIAIS E MÁQUINAS INDUSTRIAIS REBOCÁVEIS](anexo/anexo.md)
 
