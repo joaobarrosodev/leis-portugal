@@ -10,6 +10,10 @@ c) A existência de sistemas de pagamento, no âmbito da cobrança electrónica 
 
 d) Que é vedado qualquer emprego da identificação e detecção electrónica dos veículos para efectuar uma vigilância em tempo real ou a partir de registos sucessivos dos movimentos dos veículos.
 
-2 - Sem prejuízo do disposto no número anterior, em caso de infracção ao Código da Estrada, à Lei n.º 25/2006, de 30 de Junho, alterada pela Lei n.º 67-A/2007, de 31 de Dezembro, e demais legislação rodoviária, as entidades com atribuições de fiscalização daquelas normas podem proceder ao relacionamento de dados nos termos da legislação aplicável.
+2 - Sem prejuízo do disposto no número anterior, em caso de infracção à Lei n.º 25/2006, de 30 de Junho, na sua redacção actual, e demais legislação rodoviária, as entidades com atribuições de fiscalização daquelas normas podem proceder ao relacionamento de dados nos termos da legislação aplicável.
+
+3 - A identificação ou detecção electrónica confina-se à zona de implantação das praças ou dos pórticos de portagens e destina-se exclusivamente ao pagamento electrónico de portagens em infra-estruturas rodoviárias, sem prejuízo do disposto no n.º 11 do artigo 17.º
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 46/2010 - Diário da República n.º 174/2010, Série I de 2010-09-07](https://diariodarepublica.pt/dr/detalhe/lei/46-2010-344242), em vigor a partir de 2010-09-08
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 112/2009 - Diário da República n.º 95/2009, Série I de 2009-05-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2009-608684), em vigor a partir de 2009-05-19

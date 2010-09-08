@@ -2,11 +2,11 @@
 
 Para efeitos do disposto no presente Regulamento e legislação complementar, os seguintes termos têm o significado que aqui lhes é atribuído:
 
-a) «Matrícula» é o elemento de identificação do veículo constituído pelo número de matrícula que consta da chapa de matrícula e, no que respeita a automóveis e seus reboques, a motociclos, bem como a triciclos autorizados a circular em auto-estradas ou vias equiparadas, de um dispositivo electrónico de matrícula;
+a) «Matrícula» é o elemento de identificação do veículo constituído pelo número de matrícula que consta da chapa de matrícula, sem prejuízo da possibilidade de associação de um dispositivo electrónico de matrícula nos termos e para os efeitos previstos na lei;
 
 b) «Número de matrícula» o número atribuído pela entidade competente a um veículo correspondente à sua matrícula;
 
-c) «Dispositivo electrónico de matrícula» é o dispositivo electrónico instalado no veículo onde se inscrevem, de forma electrónica, um código que permite a detecção e identificação automáticas, por entidades legalmente autorizadas, do referido dispositivo, a classe do veículo, bem como, se os proprietários do veículo assim o entenderem, outras características do veículo, devendo obedecer aos requisitos técnicos legais previstos na portaria a que se refere o artigo 20.º do presente Regulamento;
+c) «Dispositivo electrónico de matrícula» é o dispositivo electrónico instalado no veículo onde se inscrevem, de forma electrónica, um código que permite a detecção e identificação automáticas, por entidades legalmente autorizadas, do referido dispositivo, a classe do veículo, bem como, se os proprietários do veículo assim o entenderem, outras características do veículo, e, se for o caso, os elementos relativos às formas de isenção ou de desconto aplicáveis, devendo obedecer aos requisitos técnicos legais previstos na portaria a que se refere o artigo 20.º do presente Regulamento;
 
 d) «Chapa de matrícula» o dispositivo aprovado para ser afixado num veículo com o seu número de matrícula;
 
@@ -15,5 +15,7 @@ e) «Fabricante» a pessoa ou entidade responsável perante a entidade que conce
 f) «Manipulador» a pessoa ou entidade responsável pela inscrição do número de matrícula de um veículo numa chapa de matrícula;
 
 g) «Ponto de venda autorizado» o estabelecimento onde são vendidas ao público as chapas de matrícula, devidamente autorizado nos termos do presente Regulamento.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 46/2010 - Diário da República n.º 174/2010, Série I de 2010-09-07](https://diariodarepublica.pt/dr/detalhe/lei/46-2010-344242), em vigor a partir de 2010-09-08
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 112/2009 - Diário da República n.º 95/2009, Série I de 2009-05-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2009-608684), em vigor a partir de 2009-05-19
