@@ -24,16 +24,44 @@
 
 [Artigo 11.º](artigo-0011.md)
 
+## ANEXO I
+
+### SOLVENTES DE EXTRACÇÃO QUE PODEM SER UTILIZADOS DURANTE O PROCESSAMENTO DE MATÉRIAS-PRIMAS, DE GÉNEROS ALIMENTÍCIOS OU DE COMPONENTES ALIMENTARES OU DE INGREDIENTES ALIMENTARES
+
+#### PARTE I
+
+[Solventes de extracção a utilizar respeitando as boas práticas de fabrico, para todos os usos (^7^)](anexo-i/solventes-de-extraccao-a-utilizar-respeitando-as-boas-pratic.md)
+
+#### PARTE II
+
+[Solventes de extracção cujas condições de utilização são especificadas](anexo-i/solventes-de-extraccao-cujas-condicoes-de-utilizacao-sao-esp.md)
+
+#### PARTE III
+
+[Solventes de extracção cujas condições de utilização são especificadas](anexo-i/solventes-de-extraccao-cujas-condicoes-de-utilizacao-sao-esp-2.md)
+
+## ANEXO II
+
+[PARTE A](anexo-ii/parte-a.md)
+
+[PARTE B](anexo-ii/parte-b.md)
+
+[ANEXO III](anexo-iii/anexo.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/cbf632d5-30e6-44f5-85fb-0bfe6c3caf69.0018.02/DOC_1#ntc1-L_2009141PT.01000301-E0001) [JO C 224 de 30.8.2008, p. 87](http://publications.europa.eu/resource/oj/JOC_2008_224_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/186c6d4b-a784-4b6e-b6e8-d0bec044a66c.0019.03/DOC_1#src.E0001)) JO C 224 de 30.8.2008, p. 87.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/cbf632d5-30e6-44f5-85fb-0bfe6c3caf69.0018.02/DOC_1#ntc2-L_2009141PT.01000301-E0002) Parecer do Parlamento Europeu de 23 de Setembro de 2008 (ainda não publicado no Jornal Oficial) e Decisão do Conselho de 23 de Março de 2009.
+> ([^2^](http://publications.europa.eu/resource/cellar/186c6d4b-a784-4b6e-b6e8-d0bec044a66c.0019.03/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 23 de Setembro de 2008 (ainda não publicado no Jornal Oficial) e Decisão do Conselho de 23 de Março de 2009.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/cbf632d5-30e6-44f5-85fb-0bfe6c3caf69.0018.02/DOC_1#ntc3-L_2009141PT.01000301-E0003) [JO L 157 de 24.6.1988, p. 28](http://publications.europa.eu/resource/oj/JOL_1988_157_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/186c6d4b-a784-4b6e-b6e8-d0bec044a66c.0019.03/DOC_1#src.E0003)) JO L 157 de 24.6.1988, p. 28.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/cbf632d5-30e6-44f5-85fb-0bfe6c3caf69.0018.02/DOC_1#ntc4-L_2009141PT.01000301-E0004) Ver parte A do anexo II.
+> ([^4^](http://publications.europa.eu/resource/cellar/186c6d4b-a784-4b6e-b6e8-d0bec044a66c.0019.03/DOC_1#src.E0004)) Ver parte A do anexo II.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/cbf632d5-30e6-44f5-85fb-0bfe6c3caf69.0018.02/DOC_1#ntc5-L_2009141PT.01000301-E0005) [JO L 184 de 17.7.1999, p. 23](http://publications.europa.eu/resource/oj/JOL_1999_184_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/186c6d4b-a784-4b6e-b6e8-d0bec044a66c.0019.03/DOC_1#src.E0005)) JO L 184 de 17.7.1999, p. 23.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/cbf632d5-30e6-44f5-85fb-0bfe6c3caf69.0018.02/DOC_1#ntc6-L_2009141PT.01000301-E0006) [JO L 31 de 1.2.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_031_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/186c6d4b-a784-4b6e-b6e8-d0bec044a66c.0019.03/DOC_1#src.E0006)) JO L 31 de 1.2.2002, p. 1.
+
+> ([^7^](http://publications.europa.eu/resource/cellar/186c6d4b-a784-4b6e-b6e8-d0bec044a66c.0019.03/DOC_1#src.E0007)) Considera-se que um solvente de extracção é utilizado respeitando as boas práticas de fabrico se o seu emprego levar apenas à presença de resíduos ou de derivados em quantidades tecnicamente inevitáveis e que não representem riscos para a saúde humana.
+
+> ([^8^](http://publications.europa.eu/resource/cellar/186c6d4b-a784-4b6e-b6e8-d0bec044a66c.0019.03/DOC_1#src.E0008)) É proibido o uso de acetona na refinação de óleo de bagaço de azeitona.

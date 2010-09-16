@@ -12,13 +12,11 @@ Tendo em conta o Tratado que institui a Comunidade Europeia, nomeadamente o arti
 
 Tendo em conta a proposta da Comissão,
 
-Tendo em conta o parecer do Comité Económico e Social Europeu [([^1])](http://publications.europa.eu/resource/cellar/cbf632d5-30e6-44f5-85fb-0bfe6c3caf69.0018.02/DOC_1#ntr1-L_2009141PT.01000301-E0001),
+Tendo em conta o parecer do Comité Económico e Social Europeu ([^1^](http://publications.europa.eu/resource/cellar/186c6d4b-a784-4b6e-b6e8-d0bec044a66c.0019.03/DOC_1#E0001)),
 
-Deliberando nos termos do artigo 251.º do Tratado [([^2])](http://publications.europa.eu/resource/cellar/cbf632d5-30e6-44f5-85fb-0bfe6c3caf69.0018.02/DOC_1#ntr2-L_2009141PT.01000301-E0002),
+Deliberando nos termos do artigo 251.º do Tratado ([^2^](http://publications.europa.eu/resource/cellar/186c6d4b-a784-4b6e-b6e8-d0bec044a66c.0019.03/DOC_1#E0002)),
 
-Considerando o seguinte:
-
-(1) A Directiva 88/344/CEE do Conselho, de 13 de Junho de 1988, relativa à aproximação das legislações dos Estados-Membros sobre os solventes de extracção utilizados no fabrico de géneros alimentícios e dos respectivos ingredientes [([^3])](http://publications.europa.eu/resource/cellar/cbf632d5-30e6-44f5-85fb-0bfe6c3caf69.0018.02/DOC_1#ntr3-L_2009141PT.01000301-E0003), foi por diversas vezes alterada de modo substancial [([^4])](http://publications.europa.eu/resource/cellar/cbf632d5-30e6-44f5-85fb-0bfe6c3caf69.0018.02/DOC_1#ntr4-L_2009141PT.01000301-E0004). Uma vez que são necessárias novas alterações, deverá proceder-se, por razões de clareza, à sua reformulação.
+(1) A Directiva 88/344/CEE do Conselho, de 13 de Junho de 1988, relativa à aproximação das legislações dos Estados-Membros sobre os solventes de extracção utilizados no fabrico de géneros alimentícios e dos respectivos ingredientes ([^3^](http://publications.europa.eu/resource/cellar/186c6d4b-a784-4b6e-b6e8-d0bec044a66c.0019.03/DOC_1#E0003)), foi por diversas vezes alterada de modo substancial ([^4^](http://publications.europa.eu/resource/cellar/186c6d4b-a784-4b6e-b6e8-d0bec044a66c.0019.03/DOC_1#E0004)). Uma vez que são necessárias novas alterações, deverá proceder-se, por razões de clareza, à sua reformulação.
 
 (2) As diferenças entre as legislações nacionais sobre solventes de extracção entravam a livre circulação dos géneros alimentícios e podem originar condições desiguais de concorrência, o que tem uma incidência directa sobre o funcionamento do mercado interno.
 
@@ -40,7 +38,7 @@ Considerando o seguinte:
 
 (11) Se a utilização de um solvente de extracção previsto na presente directiva parecer, à luz de novas informações, acarretar um risco para a saúde, os Estados-Membros deverão poder suspendê-lo ou limitar a sua utilização ou ainda reduzir os limites previstos enquanto aguardam uma decisão a nível comunitário.
 
-(12) As medidas necessárias à execução da presente directiva deverão ser aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão [([^5])](http://publications.europa.eu/resource/cellar/cbf632d5-30e6-44f5-85fb-0bfe6c3caf69.0018.02/DOC_1#ntr5-L_2009141PT.01000301-E0005).
+(12) As medidas necessárias à execução da presente directiva deverão ser aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^5^](http://publications.europa.eu/resource/cellar/186c6d4b-a784-4b6e-b6e8-d0bec044a66c.0019.03/DOC_1#E0005)).
 
 (13) Em especial, deverá ser atribuída competência à Comissão para alterar a lista dos solventes de extracção cuja utilização é autorizada para o tratamento de matérias-primas, de géneros alimentícios ou de compostos de géneros alimentícios ou de ingredientes alimentares e para especificar as respectivas condições de utilização e dos limites máximos dos resíduos, para estabelecer os critérios de pureza específicos para os solventes de extracção e os métodos de análise necessários ao controlo da observância dos critérios de pureza gerais e específicos, bem como para estabelecer o processo de colheita de amostras e os métodos de análise dos solventes de extracção utilizados nos géneros alimentícios. Atendendo a que têm alcance geral e se destinam a alterar elementos não essenciais da presente directiva, nomeadamente completando-a mediante o aditamento de novos elementos não essenciais, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo previsto no artigo 5.º-A da Decisão 1999/468/CE.
 
