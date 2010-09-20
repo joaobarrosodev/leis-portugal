@@ -10,9 +10,11 @@ Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pe
 
 1.º Pela presente portaria esta zona de caça, bem como a respectiva transferência de gestão, são renovadas, por um período de seis anos, englobando vários terrenos cinegéticos, sitos nas freguesias de São Matias, Santa Maria da Feira, Salvador, São João Batista e Santiago Maior, município de Beja, com a área de 3998 ha.
 
-2.º São anexados à presente zona de caça vários terrenos cinegéticos sitos nas freguesias de São Matias e São Brissos, município de Beja com a área de 811 ha.
+2.º São anexados à presente zona de caça vários terrenos cinegéticos sitos nas freguesias de São Matias e São Brissos, município de Beja, com a área de 718 ha.
 
-3.º Esta zona de caça, após a sua renovação e anexação dos terrenos acima referidos, ficará com a área total de 4809 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+3.º Esta zona de caça, após a sua renovação e anexação dos terrenos acima referidos, ficará com a área total de 4716 ha, conforme planta anexa a esta portaria e que dela faz parte integrante.
+
+> Alterado pelo/a [Portaria n.º 907/2010](https://diariodarepublica.pt/dr/detalhe/portaria/907-2010-341819), publicado em 2010-09-15.
 
 4.º A presente portaria produz efeitos a partir do dia 12 de Agosto de 2009.
 
