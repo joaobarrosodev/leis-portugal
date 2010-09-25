@@ -6,7 +6,9 @@ Ouvido o Conselho Cinegético Municipal de Fronteira:
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de 12 anos, a António Xavier de Lima, com o número de pessoa colectiva 502509953, com sede na Rua de 25 de Abril, 11 e 11-A, Paivas, 2845-389 Amora, a zona de caça turística da Herdade da Raposeira e anexas (processo n.º 4597-DGRF), englobando vários prédios rústicos cujos limites constam da planta anexa à presente portaria, que dela faz parte integrante, sitos na freguesia de Cabeço de Vide, município de Fronteira, com a área de 989 ha.
+1.º Pela presente portaria é concessionada, pelo período de 12 anos, a António Xavier de Lima - Empreendimentos Imobiliários e Turísticos, S. A., com o número de identificação de pessoa colectiva 502509953, com sede na Rua de 25 de Abril, 11 e 11-A, Paivas, 2845-389 Amora, a zona de caça turística da Herdade da Raposeira e anexas (processo n.º 4597-AFN), englobando vários prédios rústicos cujos limites constam da planta anexa à presente portaria, que dela faz parte integrante, sitos na freguesia de Cabeço de Vide, município de Fronteira, com a área de 989 ha.
+
+> Alterado pelo/a [Portaria n.º 929/2010](https://diariodarepublica.pt/dr/detalhe/portaria/929-2010-341869), publicado em 2010-09-20.
 
 2.º A zona de caça concessionada pela presente portaria produz efeitos relativamente a terceiros com a instalação da respectiva sinalização.
 
