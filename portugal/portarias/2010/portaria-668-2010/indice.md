@@ -4,6 +4,8 @@
 
 [Artigo 1.º — Denominação de origem](artigo-0001.md)
 
+[Artigo 1.º-A — Âmbito de protecção](artigo-0001-a.md)
+
 [Artigo 2.º — Delimitação da região](artigo-0002.md)
 
 [Artigo 3.º — Sub-regiões produtoras](artigo-0003.md)
@@ -44,9 +46,13 @@
 
 [Artigo 21.º — Controlo](artigo-0021.md)
 
+[Artigo 21.º-A — Sancionamento das infracções](artigo-0021-a.md)
+
 [Artigo 22.º — Disposições transitórias](artigo-0022.md)
 
 [Artigo 23.º — Entrada em vigor](artigo-0023.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — (a que se refere o artigo 2.º)](anexo-i/anexo.md)
 

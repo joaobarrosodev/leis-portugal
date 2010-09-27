@@ -28,6 +28,8 @@ c) Título alcoométrico volúmico natural mínimo de 15 % vol;
 
 d) Título alcoométrico volúmico adquirido máximo de 14 % vol.
 
-3 - Do ponto de vista organoléptico, os vinhos objectos da presente portaria devem satisfazer os requisitos apropriados quanto à cor, limpidez, aroma e sabor, nos termos a definir pela entidade certificadora.
+3 - Do ponto de vista organoléptico, os vinhos objecto da presente portaria devem satisfazer os requisitos apropriados quanto à cor, limpidez, aroma e sabor, nos termos a definir pela entidade certificadora.
 
 4 - Os vinhos que após a certificação e engarrafamento apresentem depósito só podem ser comercializados se na rotulagem for utilizada a expressão «Sujeito a depósito» ou menção equivalente.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 949/2010 - Diário da República n.º 185/2010, Série I de 2010-09-22](https://diariodarepublica.pt/dr/detalhe/portaria/949-2010-342111), em vigor a partir de 2010-09-27, produz efeitos a partir de 2010-08-12
