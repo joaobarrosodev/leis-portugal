@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2008-06-13 | Portaria n.º 424-E/2008 |
+| 2010-09-29 | Portaria n.º 988/2010 |
