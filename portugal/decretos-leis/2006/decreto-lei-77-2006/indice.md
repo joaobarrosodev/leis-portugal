@@ -18,6 +18,8 @@
 
 [Artigo 8.º — Lista de substâncias prioritárias](artigo-0008.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Caracterização de águas superficiais e de águas subterrâneas](anexo-i/anexo.md)
 
 [Anexo II — Condições de referência específicas para os tipos de massas de águas superficiais](anexo-ii/anexo.md)
@@ -36,4 +38,4 @@
 
 [Anexo IX — Lista indicativa dos principais poluentes](anexo-ix/anexo.md)
 
-[Anexo X — Lista das substâncias prioritárias no domínio da política da água (*)](anexo-x/anexo.md)
+[Anexo X — Lista das substâncias prioritárias no domínio da política da água](anexo-x/anexo.md)
