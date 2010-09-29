@@ -20,14 +20,28 @@
 
 [Artigo 9.º](artigo-0009.md)
 
+## ANEXO I
+
+[1. Velocidade máxima por construção](anexo-i/1-velocidade-maxima-por-construcao.md)
+
+[2. Plataforma de carga](anexo-i/2-plataforma-de-carga.md)
+
+## ANEXO II
+
+[Parte A](anexo-ii/parte-a.md)
+
+[Parte B](anexo-ii/parte-b.md)
+
+[ANEXO III](anexo-iii/anexo.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/3a0f51fb-2494-41bd-ac97-ea7ff7fcf652.0018.02/DOC_1#ntc1-L_2009198PT.01001501-E0001) [JO C 161 de 13.7.2007, p. 37](http://publications.europa.eu/resource/oj/JOC_2007_161_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/9fd47a81-e64c-49d9-beb3-51e3045c09c5.0019.03/DOC_1#src.E0001)) JO C 161 de 13.7.2007, p. 37.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/3a0f51fb-2494-41bd-ac97-ea7ff7fcf652.0018.02/DOC_1#ntc2-L_2009198PT.01001501-E0002) Parecer do Parlamento Europeu de 19 de Junho de 2007 ([JO C 146 E de 12.6.2008, p. 74](http://publications.europa.eu/resource/oj/JOC_2008_146_E_TOC)) e decisão do Conselho de 22 de Junho de 2009.
+> ([^2^](http://publications.europa.eu/resource/cellar/9fd47a81-e64c-49d9-beb3-51e3045c09c5.0019.03/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 19 de Junho de 2007 (JO C 146 E de 12.6.2008, p. 74) e decisão do Conselho de 22 de Junho de 2009.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/3a0f51fb-2494-41bd-ac97-ea7ff7fcf652.0018.02/DOC_1#ntc3-L_2009198PT.01001501-E0003) [JO L 84 de 28.3.1974, p. 33](http://publications.europa.eu/resource/oj/JOL_1974_084_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/9fd47a81-e64c-49d9-beb3-51e3045c09c5.0019.03/DOC_1#src.E0003)) JO L 84 de 28.3.1974, p. 33.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/3a0f51fb-2494-41bd-ac97-ea7ff7fcf652.0018.02/DOC_1#ntc4-L_2009198PT.01001501-E0004) Ver anexo II, parte A.
+> ([^4^](http://publications.europa.eu/resource/cellar/9fd47a81-e64c-49d9-beb3-51e3045c09c5.0019.03/DOC_1#src.E0004)) Ver anexo II, parte A.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/3a0f51fb-2494-41bd-ac97-ea7ff7fcf652.0018.02/DOC_1#ntc5-L_2009198PT.01001501-E0005) [JO L 171 de 9.7.2003, p. 1](http://publications.europa.eu/resource/oj/JOL_2003_171_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/9fd47a81-e64c-49d9-beb3-51e3045c09c5.0019.03/DOC_1#src.E0005)) JO L 171 de 9.7.2003, p. 1.
