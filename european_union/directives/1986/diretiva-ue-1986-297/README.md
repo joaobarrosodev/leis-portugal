@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1986-07-08 | Directiva 86/297/CEE do Conselho de 26 de Maio de 1986 |
+| 2010-09-29 | M1 e mais 1 ato |

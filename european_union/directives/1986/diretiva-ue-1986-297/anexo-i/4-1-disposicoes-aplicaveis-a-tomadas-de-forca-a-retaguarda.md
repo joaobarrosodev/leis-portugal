@@ -1,0 +1,9 @@
+### 4.1 Disposições aplicáveis a tomadas de força à retaguarda
+
+As especificações contidas nas normas ISO 500-1:2004, em conjunto com a rectificação técnica de 1:2005, e ISO 500-2:2004 são aplicáveis aos tractores com tomadas de força à retaguarda, em conformidade com o quadro 1.
+
+| Norma aplicável | T1 C1 | T2 C2 | T3 C3 | T4.1 C4.1 | T4.2 C4.2 | T4.3 C4.3 | T5 C5 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ISO 500-1:2004 [(^1^)](http://publications.europa.eu/resource/cellar/9616580d-ca67-4cdc-b21b-adcd72e9d1bb.0018.03/DOC_1#E0007) [(^3^)](http://publications.europa.eu/resource/cellar/9616580d-ca67-4cdc-b21b-adcd72e9d1bb.0018.03/DOC_1#E0009) | X | -- | X1) | X1) | X1) | X | X1) |
+| ISO 500-2:2004 [(^2^)](http://publications.europa.eu/resource/cellar/9616580d-ca67-4cdc-b21b-adcd72e9d1bb.0018.03/DOC_1#E0008) | -- | X | X2) | X2) | X2) | -- | X2) |
+| (^1^)Na norma ISO 500-1:2004, não é aplicável a última frase do ponto 6.2. (^2^)Para efeitos da presente directiva, esta norma é igualmente aplicável a tractores com uma tomada de força cuja potência é superior a 20 kW, medidos em conformidade com a norma ISO 7891:1990. (^3^)Para as tomadas de força do tipo 3, e quando for possível reduzir a dimensão da abertura do resguardo, a fim de se adaptar aos equipamentos de engate a utilizar, o manual de utilizador deve conter as seguintes informações:— Aviso relativo às consequências e aos riscos resultantes da reduzida dimensão do resguardo; — Instruções e avisos específicos relativos ao acoplamento e desacoplamento às tomadas de força; — Instruções e avisos específicos relativos à utilização de ferramentas ou máquinas acopladas à tomada de força da retaguarda. X Norma aplicável. -- Norma não aplicável. X1) Norma aplicável a tractores em que a via mínima do eixo é superior a 1 150 mm. X2) Norma aplicável a tractores em que a via mínima do eixo é igual, ou inferior, a 1 150 mm. |  |  |  |  |  |  |  |
