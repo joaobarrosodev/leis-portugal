@@ -35,3 +35,5 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 264/2007 - Diário da República n.º 141/2007, Série I de 2007-07-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/264-2007-636739), em vigor a partir de 2007-07-25
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 23/2009 - Diário da República n.º 13/2009, Série I de 2009-01-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2009-602570), em vigor a partir de 2009-01-21
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 104/2010 - Diário da República n.º 190/2010, Série I de 2010-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2010-342644), em vigor a partir de 2010-09-30
