@@ -24,6 +24,16 @@
 
 ### Capítulo II — Organização, regime de actividades e funcionamento
 
+[Artigo 10.º — Sistema eléctrico nacional](artigo-0010.md)
+
+[Artigo 11.º — Rede Eléctrica de Serviço Público](artigo-0011.md)
+
+[Artigo 12.º — Utilidade pública das instalações da RESP](artigo-0012.md)
+
+[Artigo 13.º — Actividades do sistema eléctrico nacional](artigo-0013.md)
+
+[Artigo 14.º — Intervenientes no SEN](artigo-0014.md)
+
 #### Secção I — Produção de electricidade
 
 ##### Subsecção I — Regime de exercício e classificação
@@ -209,3 +219,5 @@
 [Artigo 79.º — Norma revogatória](artigo-0079.md)
 
 [Artigo 80.º — Entrada em vigor](artigo-0080.md)
+
+[Assinatura](assinatura.md)
