@@ -41,3 +41,7 @@ g) Alterações ao contrato de sociedade, estatutos, acordo parassocial e contra
 5 - No caso previsto na alínea f) do número anterior, cabe à entidade delegante pagar o défice correspondente à empresa municipal delegatária.
 
 6 - A entidade reguladora é ouvida sobre as peças do procedimento e a minuta dos contratos a celebrar com o parceiro privado, nos termos do n.º 6 do artigo 11.º
+
+7 - Na verificação do preenchimento de requisitos ou condições impostos aos concorrentes devem ser atendidos os requisitos, condições ou controlos equivalentes ou comparáveis quanto à finalidade a que os concorrentes já tenham sido submetidos em Portugal ou noutro Estado membro.
+
+> Alterado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 92/2010 - Diário da República n.º 143/2010, Série I de 2010-07-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2010-334094), em vigor a partir de 2010-10-01
