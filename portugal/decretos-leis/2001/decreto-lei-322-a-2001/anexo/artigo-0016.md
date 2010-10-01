@@ -10,7 +10,9 @@ c) Conferência de fotocópias, nos termos do Decreto-Lei n.º 30/2000, de 13 de
 
 d) Certidões, fotocópias e comunicações que decorram do cumprimento de obrigações legais e que não devam entrar em regra de custas.
 
-e) Os registos de actualização ou de transmissão de direitos efectuados na sequência de uma operação de fusão ou cisão.
+e) (Revogada.)
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 99/2010 - Diário da República n.º 171/2010, Série I de 2010-09-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2010-344272), em vigor a partir de 2010-10-01
 
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 185/2009 - Diário da República n.º 155/2009, Série I de 2009-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-2009-493506), em vigor a partir de 2009-08-17
 

@@ -52,6 +52,8 @@ aa) Assentos, certidões ou quaisquer outros actos ou documentos que tenham de s
 
 ab) Conferência de fotocópias, nos termos do Decreto-Lei n.º 30/2000, de 13 de Março.
 
+ac) Procedimento de aquisição de nacionalidade a quem foi identificado como português por erro imputável à administração.
+
 2 - São, ainda, gratuitos os actos de registo e os documentos necessários à instrução dos processos de atribuição do estatuto de igualdade luso-brasileiro contido no Tratado de Amizade, Cooperação e Consulta, de 22 de Abril de 2000.
 
 3 - Beneficiam ainda de gratuitidade dos actos de registo civil ou de nacionalidade, dos processos e declarações que lhes respeitem, dos documentos necessários e processos relativos ao suprimento destes, bem como das certidões requeridas para quaisquer fins, os indivíduos que provem a sua insuficiência económica pelos seguintes meios:
@@ -61,6 +63,8 @@ a) Documento emitido pela competente autoridade administrativa;
 b) Declaração passada por instituição pública de assistência social onde o indivíduo se encontre internado.
 
 4 - Para efeitos do disposto no número anterior, nos actos, processos e procedimentos requeridos por mais de uma pessoa em que apenas um dos requerentes beneficie de gratuitidade, é devido pelo requerente não beneficiário o pagamento de metade do emolumento previsto para o acto ou processo.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 99/2010 - Diário da República n.º 171/2010, Série I de 2010-09-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2010-344272), em vigor a partir de 2010-10-01
 
 > Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527), em vigor a partir de 2007-09-29
 
