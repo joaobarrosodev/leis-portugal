@@ -1,5 +1,9 @@
 ###### Artigo 26.º — Aptidão dos laboratórios de ensaios
 
-1 - Os ensaios de controlo da qualidade da água nos pontos de amostragem referidos no n.º 2 do artigo 10.º relativos à verificação do cumprimento do presente decreto-lei só podem ser realizados por laboratórios de ensaios considerados como aptos pela autoridade competente, nos termos do presente decreto-lei.
+1 - Apenas se consideram aptos para a realização dos ensaios de controlo da qualidade da água nos pontos de amostragem referidos no n.º 2 do artigo 10.º, relativos à verificação do cumprimento do presente decreto-lei, os laboratórios de ensaios acreditados para o efeito.
 
-2 - A autoridade competente divulga a lista actualizada dos laboratórios de ensaios referidos no número anterior através do seu sítio na Internet.
+2 - A colheita de amostras deve ser realizada por laboratórios acreditados para o efeito, ou, em alternativa, ser da responsabilidade da entidade gestora e, neste caso, realizada por técnicos de amostragem de água devidamente certificados para o efeito por um organismo de certificação acreditado.
+
+3 - A acreditação deve ser concedida por um organismo nacional de acreditação, na acepção dada pelo Regulamento (CE) n.º 765/2008, de 9 de Julho, do Parlamento Europeu e do Conselho, signatário do Acordo de Reconhecimento Mútuo relevante da infra-estrutura europeia de acreditação prevista no referido regulamento.
+
+> Alterado pelo/a Artigo 35.º do/a [Decreto-Lei n.º 92/2010 - Diário da República n.º 143/2010, Série I de 2010-07-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2010-334094), em vigor a partir de 2010-10-01

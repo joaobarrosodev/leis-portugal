@@ -64,7 +64,7 @@
 
 [Artigo 26.º — Aptidão dos laboratórios de ensaios](artigo-0026.md)
 
-[Artigo 27.º — Aprovação de credenciais dos laboratórios de ensaios](artigo-0027.md)
+[Artigo 27.º — Prova de acreditação](artigo-0027.md)
 
 [Artigo 28.º — Utilização de métodos analíticos](artigo-0028.md)
 
@@ -90,6 +90,8 @@
 
 [Artigo 37.º — Regime transitório](artigo-0037.md)
 
+[Artigo 37.º-A — Balcão único e registos informáticos](artigo-0037-a.md)
+
 [Artigo 38.º — Regiões Autónomas](artigo-0038.md)
 
 [Artigo 39.º — Norma transitória](artigo-0039.md)
@@ -97,6 +99,8 @@
 [Artigo 40.º — Norma revogatória](artigo-0040.md)
 
 [Artigo 41.º — Entrada em vigor](artigo-0041.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — (a que se refere o n.º 1 do artigo 6.º)](anexo-i/anexo.md)
 

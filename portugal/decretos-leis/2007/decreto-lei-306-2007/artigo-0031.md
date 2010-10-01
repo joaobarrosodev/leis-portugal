@@ -70,10 +70,12 @@ f) A não comunicação das situações de incumprimento à entidade gestora e d
 
 g) A não comunicação da informação, nos termos do n.º 6 do artigo 19.º;
 
-h) A não prestação de informação, nos termos do n.º 7 do artigo 19.º
+h) A não prestação de informação, nos termos do n.º 7 do artigo 19.º;
+
+i) A não actualização do documento comprovativo de acreditação, nos termos do n.º 4 do artigo 27.º
 
 3 - A negligência e a tentativa são puníveis nos termos da lei geral, sendo reduzidos para metade os montantes máximos e mínimos das coimas aplicáveis.
 
 4 - Sempre que a contra-ordenação consista na omissão de um dever, o pagamento da coima não dispensa o infractor do seu cumprimento se este ainda for possível.
 
-> Nota: [Artigo 55.º, Decreto-Lei n.º 69/2023 - Diário da República n.º 161/2023, Série I de 2023-08-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2023-220113533) mantém em vigor o disposto nas alíneas m), n), o) e p) do n.º 2 do presente artigo, até 31 de dezembro de 2027.
+> Alterado pelo/a Artigo 35.º do/a [Decreto-Lei n.º 92/2010 - Diário da República n.º 143/2010, Série I de 2010-07-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2010-334094), em vigor a partir de 2010-10-01

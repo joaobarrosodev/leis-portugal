@@ -4,7 +4,7 @@
 
 2 - Sem prejuízo do disposto no número anterior, a autoridade competente promove, após a entrada em vigor do presente decreto-lei, uma caracterização radiológica nacional das águas subterrâneas e superficiais tendente à definição das áreas geográficas em relação às quais passe a ser obrigatória a determinação dos parâmetros radiológicos.
 
-3 - O estudo referido no número anterior é objecto de divulgação no sítio da Internet da autoridade competente.
+3 - O estudo referido no número anterior é objecto de divulgação no sítio da Internet da autoridade competente, acessível através do Portal do Cidadão e do Portal da Empresa.
 
 4 - Para os efeitos do disposto no n.º 4 do artigo 16.º, os instrumentos de delegação ou concessão já existentes à data de entrada em vigor do presente decreto-lei podem ser alterados para contemplar as obrigações previstas no n.º 1 do mesmo artigo, sendo, até esse momento, o seu cumprimento da responsabilidade do delegante ou concedente.
 
@@ -14,6 +14,8 @@
 
 7 - A autoridade competente deve criar o esquema de aprovação nacional a que se refere o n.º 3 do artigo 21.º no prazo de um ano a contar da data da sua entrada em vigor.
 
-8 - A partir de 1 de Janeiro de 2010, as determinações analíticas dos parâmetros conducentes ao cumprimento do presente decreto-lei, em termos do controlo da qualidade da água, excepto as referentes ao controlo operacional e à vigilância sanitária, bem como a recolha de amostras nos pontos de amostragem definidos no n.º 2 do artigo 10.º, só podem ser realizadas por laboratórios de análises acreditados para o efeito.
+8 - (Revogado.)
 
-9 - A partir de 1 de Janeiro de 2010, nos casos em que a recolha de amostras não seja realizada por laboratórios nos termos definidos no número anterior, devem os técnicos de amostragem estar devidamente certificados para o efeito por organismos de certificação acreditados ou reconhecidos pelo IPAC.
+9 - (Revogado.)
+
+> Alterado pelo/a Artigo 35.º do/a [Decreto-Lei n.º 92/2010 - Diário da República n.º 143/2010, Série I de 2010-07-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2010-334094), em vigor a partir de 2010-10-01
