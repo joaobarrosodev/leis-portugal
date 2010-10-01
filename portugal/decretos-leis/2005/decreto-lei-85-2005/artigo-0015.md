@@ -6,4 +6,6 @@
 
 3 - No caso de indeferimento da licença de exploração, a autoridade competente comunica ao operador, fundamentando quais são as condições da licença de instalação cuja comprovação é necessária, e fixa o prazo para o respectivo cumprimento, cabendo ao operador solicitar nova vistoria à instalação.
 
-4 - A autoridade competente dá conhecimento ao Instituto dos Resíduos das licenças de exploração emitidas nos termos do disposto no presente artigo, nos casos em que o Instituto dos Resíduos não participe no procedimento, bem como à Inspecção-Geral do Ambiente.
+4 - A autoridade competente dá conhecimento por meios electrónicos à APA das licenças de exploração emitidas nos termos do disposto no presente artigo, nos casos em que aquela não participe no procedimento, bem como à IGAOT.
+
+> Alterado pelo/a Artigo 40.º do/a [Decreto-Lei n.º 92/2010 - Diário da República n.º 143/2010, Série I de 2010-07-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2010-334094), em vigor a partir de 2010-10-01

@@ -1,17 +1,9 @@
 ###### Artigo 42.º — Sanções acessórias
 
-1 - A entidade competente para a aplicação das coimas previstas no artigo anterior pode determinar ainda, nos termos da lei geral, a aplicação das seguintes sanções acessórias:
+1 - Sempre que a gravidade da infracção o justifique, pode a autoridade competente, simultaneamente com a coima, determinar a aplicação das sanções acessórias que se mostrem adequadas, nos termos previstos na Lei n.º 50/2006, de 29 de Agosto, alterada pela Lei n.º 89/2009, de 31 de Agosto.
 
-a) Perda a favor do Estado de objectos pertencentes ao agente e utilizados na prática da infracção;
+2 - Pode ser objecto de publicidade, nos termos do disposto no artigo 38.º da Lei n.º 50/2006, de 29 de Agosto, alterada pela Lei n.º 89/2009, de 31 de Agosto, a condenação pela prática das infracções muito graves previstas no n.º 1 do artigo 41.º, bem como a condenação pela prática das infracções graves previstas no n.º 2 do mesmo artigo, quando a medida concreta da coima aplicada ultrapasse metade do montante máximo da coima abstractamente aplicável.
 
-b) Interdição do exercício da actividade que dependa de título público ou de autorização ou homologação de autoridade pública;
+3 - A autoridade administrativa pode ainda, sempre que necessário, determinar a apreensão provisória de bens e documentos, nos termos previstos no artigo 42.º da Lei n.º 50/2006, de 29 de Agosto, alterada pela Lei n.º 89/2009, de 31 de Agosto.
 
-c) Privação do direito a subsídios ou benefícios outorgados por entidades ou serviços públicos;
-
-d) Privação do direito de participar em concursos públicos que tenham por objecto o fornecimento de bens e serviços, a concessão de serviços públicos e a atribuição de licenças e alvarás;
-
-e) Encerramento da instalação sujeita a autorização ou licença de autoridade administrativa;
-
-f) Suspensão de autorizações, licenças e alvarás.
-
-2 - As sanções mencionadas nas alíneas b) a f) do número anterior têm a duração máxima de dois anos contados da decisão condenatória definitiva.
+> Alterado pelo/a Artigo 40.º do/a [Decreto-Lei n.º 92/2010 - Diário da República n.º 143/2010, Série I de 2010-07-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2010-334094), em vigor a partir de 2010-10-01

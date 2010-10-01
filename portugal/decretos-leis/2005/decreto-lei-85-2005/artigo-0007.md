@@ -4,11 +4,11 @@ Os elementos que instruem o pedido de licença de instalações de incineração
 
 1) Elementos constantes do requerimento:
 
-a) Identificação do requerente: nome, NIF, CAE, endereço, telefone, fax e endereço electrónico;
+a) Identificação do requerente: nome, número de identificação fiscal, código da actividade económica, endereço, telefone, fax e endereço electrónico, podendo estes dados ser substituídos pelo código de acesso à certidão permanente do registo comercial e do endereço electrónico;
 
 b) Objectivo do pedido, com descrição sumária da instalação que se pretende e sua localização geográfica, indicando se se trata de uma instalação nova ou de ampliação ou alteração de uma instalação existente;
 
-c) Estimativa do investimento a realizar;
+c) (Revogada)r;
 
 2) Elementos que acompanham o requerimento:
 
@@ -32,8 +32,10 @@ e) As técnicas de medição propostas para as emissões para a atmosfera observ
 
 f) A direcção do funcionamento da instalação seja atribuída a um técnico com formação superior e experiência técnica adequadas para o efeito, demonstradas em currículo anexo ao requerimento;
 
-4) O pedido de licença da instalação deve, ainda, incluir um resumo não técnico dos dados enumerados nos números anteriores, com vista a facilitar a consulta do público;
+4) O pedido de licença da instalação deve, ainda, incluir um resumo não técnico dos dados enumerados nos números anteriores, com vista a facilitar a consulta do público, que pode ser disponibilizado por via electrónica;
 
-5) Sempre que o operador disponha de dados ou informações fornecidos à Administração em cumprimento de legislação em vigor no domínio do ambiente, incluindo em matéria de segurança, tais dados ou informações podem ser retomados no pedido de licença da instalação.
+5) Sempre que o operador disponha de dados ou informações fornecidos à administração em cumprimento de legislação em vigor no domínio do ambiente, incluindo em matéria de segurança, tais dados ou informações podem ser usados para efeitos de instrução do pedido devendo o operador indicar quais os dados ou informações já disponibilizadas e em que âmbito.
+
+> Alterado pelo/a Artigo 40.º do/a [Decreto-Lei n.º 92/2010 - Diário da República n.º 143/2010, Série I de 2010-07-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2010-334094), em vigor a partir de 2010-10-01
 
 > Alterado pelo/a Artigo 79.º do/a [Decreto-Lei n.º 178/2006 - Diário da República n.º 171/2006, Série I de 2006-09-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-2006-540016), em vigor a partir de 2006-09-10

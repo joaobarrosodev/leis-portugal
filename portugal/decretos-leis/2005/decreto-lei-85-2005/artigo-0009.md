@@ -4,9 +4,9 @@
 
 2 - No âmbito do procedimento de apreciação técnica, a autoridade competente requer a outras entidades e organismos da Administração os pareceres e ou as licenças específicos que estes devam emitir no cumprimento das atribuições que lhes estão conferidas, nomeadamente aqueles a que se refere o n.º 1 do artigo 28.º do Decreto-Lei n.º 178/2006, de 5 de Setembro, a licença de descarga de efluentes, se aplicável, bem como aqueles que entenda necessários para a adequada instrução do processo, os quais devem ser-lhe enviados no prazo de 30 dias úteis contados da data da solicitação.
 
-3 - Para os efeitos do número anterior, nos casos previstos nas alíneas a) e b) do artigo 4.º, a concessão da licença de instalação depende de parecer favorável do Instituto dos Resíduos, emitido nos termos do presente diploma.
+3 - Para os efeitos do número anterior, nos casos previstos nas alíneas a) e b) do artigo 4.º, a concessão da licença de instalação depende de parecer favorável da Agência Portuguesa do Ambiente (APA), emitido nos termos do presente diploma no prazo de 30 dias úteis contados da data da solicitação.
 
-4 - No caso previsto na alínea c) do artigo 4.º, a concessão da licença de instalação depende de parecer favorável da comissão de coordenação e desenvolvimento regional territorialmente competente e da Direcção-Geral de Veterinária, emitidos nos termos do presente diploma.
+4 - No caso previsto na alínea c) do artigo 4.º, a concessão da licença de instalação depende de parecer favorável da comissão de coordenação e desenvolvimento regional territorialmente competente e da Direcção-Geral de Veterinária, emitidos nos termos do presente diploma, no prazo de 30 dias úteis contados da data da solicitação.
 
 5 - A autoridade competente e as entidades consultadas podem solicitar ao operador, em qualquer fase do procedimento de apreciação técnica, os esclarecimentos e ou documentos adicionais necessários, suspendendo-se os prazos do procedimento até à recepção dos mesmos.
 
@@ -16,8 +16,10 @@
 
 8 - Caso a decisão final seja no sentido do indeferimento do pedido, há lugar à audiência prévia do interessado, nos termos da lei geral.
 
-9 - A autoridade competente dá conhecimento da decisão final relativa à licença de instalação à Inspecção-Geral do Ambiente e aos demais organismos consultados.
+9 - A autoridade competente dá conhecimento da decisão final relativa à licença de instalação à Inspecção-Geral do Ambiente e do Ordenamento do Território (IGAOT) e aos demais organismos consultados, por meios electrónicos.
 
 10 - São nulos os actos praticados com desrespeito pelo disposto nos n.os 3 e 4 do presente artigo.
+
+> Alterado pelo/a Artigo 40.º do/a [Decreto-Lei n.º 92/2010 - Diário da República n.º 143/2010, Série I de 2010-07-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2010-334094), em vigor a partir de 2010-10-01
 
 > Alterado pelo/a Artigo 79.º do/a [Decreto-Lei n.º 178/2006 - Diário da República n.º 171/2006, Série I de 2006-09-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-2006-540016), em vigor a partir de 2006-09-10

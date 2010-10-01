@@ -1,6 +1,6 @@
 ###### Artigo 10.º — Conteúdo da licença de instalação
 
-1 - Sem prejuízo do disposto quanto a requisitos legalmente aplicáveis, no respeito pelo Decreto-Lei n.º 152/97, de 19 de Junho, na redacção dada pelos Decretos-Leis n.os 236/98, de 1 de Agosto, e 243/2001, de 5 de Setembro, no Decreto-Lei n.º 276/99, de 23 de Julho, no Decreto-Lei n.º 194/2000, de 21 de Agosto, e no Decreto-Lei n.º 152/2002, de 23 de Maio, a licença de instalação estabelece as condições em que, nos termos do presente diploma, a instalação de incineração ou de co-incineração pode ser autorizada, nomeadamente:
+1 - Sem prejuízo do disposto quanto a requisitos legalmente aplicáveis, no respeito pelo disposto no Decreto-Lei n.º 236/98, de 1 de Agosto, alterado pelo Decreto-Lei n.º 243/2001, de 5 de Setembro, e pelo Decreto-Lei n.º 135/2009, de 3 de Junho, na Lei n.º 58/2005, de 29 de Dezembro, alterada pelo Decreto-Lei n.º 245/2009, de 22 de Setembro, no Decreto-Lei n.º 276/99, de 23 de Julho, alterado pelo Decreto-Lei n.º 279/2007, de 6 de Agosto, no Decreto-Lei n.º 173/2008, de 26 de Agosto, e no Decreto-Lei n.º 183/2009, de 10 de Agosto, a licença de instalação estabelece as condições em que, nos termos do presente decreto-lei, a instalação de incineração ou de co-incineração pode ser licenciada, nomeadamente:
 
 a) A enumeração expressa das categorias de resíduos que podem ser tratados na instalação, a qual, sempre que possível, deve ser efectuada de acordo com as categorias constantes da Lista Europeia de Resíduos e incluir informação sobre a quantidade de resíduos;
 
@@ -16,7 +16,7 @@ f) As condições adoptadas para a monitorização dos poluentes atmosféricos n
 
 g) A especificação do período máximo admissível a que faz referência o n.º 1 do artigo 35.º;
 
-h) O prazo de validade da licença, nunca superior a cinco anos.
+h) O prazo de validade da licença, o qual, por razões de segurança das populações e de protecção do ambiente, não pode exceder o prazo de cinco anos.
 
 2 - Tratando-se de instalações de incineração ou de co-incineração que utilizem resíduos perigosos, a licença deve incluir, para além dos elementos referidos nos números anteriores:
 
@@ -31,3 +31,5 @@ b) A especificação dos fluxos, mínimos e máximos, em massa destes resíduos 
 a) Que as técnicas de medição propostas para as emissões para a atmosfera observam o disposto no anexo III do presente diploma e, no que respeita às águas, o disposto nos n.os 1 e 2 do referido anexo;
 
 b) Que a direcção técnica da instalação fica entregue a um técnico apto para gerir essa instalação.
+
+> Alterado pelo/a Artigo 40.º do/a [Decreto-Lei n.º 92/2010 - Diário da República n.º 143/2010, Série I de 2010-07-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2010-334094), em vigor a partir de 2010-10-01

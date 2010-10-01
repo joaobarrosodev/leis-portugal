@@ -6,4 +6,6 @@
 
 3 - O processo instruído com os elementos necessários é apreciado tecnicamente, nos termos do artigo seguinte.
 
-4 - Para efeito do disposto nos n.os 1 e 2 do artigo 36.º, a autoridade competente envia um exemplar do processo à comissão de coordenação e desenvolvimento regional territorialmente competente.
+4 - Para efeito do disposto nos n.os 1 e 2 do artigo 36.º, a autoridade competente envia electronicamente o processo à comissão de coordenação e desenvolvimento regional territorialmente competente.
+
+> Alterado pelo/a Artigo 40.º do/a [Decreto-Lei n.º 92/2010 - Diário da República n.º 143/2010, Série I de 2010-07-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2010-334094), em vigor a partir de 2010-10-01

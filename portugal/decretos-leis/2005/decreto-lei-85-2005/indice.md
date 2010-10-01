@@ -96,6 +96,8 @@
 
 [Artigo 35.º — Condições anormais de exploração](artigo-0035.md)
 
+[Artigo 35.º-A — Balcão único e registos informáticos](artigo-0035-a.md)
+
 ### Capítulo IV — Participação pública e relatórios
 
 [Artigo 36.º — Acesso à informação e participação pública](artigo-0036.md)
