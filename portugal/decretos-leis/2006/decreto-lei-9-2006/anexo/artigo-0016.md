@@ -2,7 +2,7 @@
 
 1 - A observação de cetáceos com fins científicos carece de autorização, a emitir pelo ICN.
 
-2 - O requerimento deve ser apresentado, no mínimo, com 30 dias úteis de antecedência, especificando:
+2 - O requerimento deve ser apresentado através de formulário electrónico, com a antecedência mínima de 30 dias úteis, especificando:
 
 a) A identificação completa dos responsáveis;
 
@@ -23,3 +23,5 @@ h) A inventariação dos riscos e das soluções adoptadas para os minimizar, be
 3 - O ICN pode solicitar informações adicionais ou pareceres acerca dos projectos apresentados.
 
 4 - Os observadores embarcados devem ser investigadores habilitados ou estudantes à sua responsabilidade.
+
+> Alterado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 92/2010 - Diário da República n.º 143/2010, Série I de 2010-07-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2010-334094), em vigor a partir de 2010-10-01

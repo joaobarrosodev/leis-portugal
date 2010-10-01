@@ -1,15 +1,9 @@
-###### Artigo 25.º — Sanções acessórias
+###### Artigo 25.º — Sanções acessórias e apreensão cautelar
 
-Em função da natureza e gravidade da infracção e a culpa do agente, podem ser aplicadas, simultaneamente com a coima e nos termos do disposto no regime geral do ilícito de mera ordenação social, as seguintes sanções acessórias:
+1 - Sempre que a gravidade da infracção o justifique, pode a autoridade competente, simultaneamente com a coima, determinar a aplicação das sanções acessórias que se mostrem adequadas, nos termos previstos na Lei n.º 50/2006, de 29 de Agosto, alterada pela Lei n.º 89/2009, de 31 de Agosto.
 
-a) Perda de objectos pertencentes ao agente;
+2 - Pode ser objecto de publicidade, nos termos do disposto no artigo 38.º da Lei n.º 50/2006, de 29 de Agosto, alterada pela Lei n.º 89/2009, de 31 de Agosto, a condenação pela prática das infracções muito graves e graves previstas no artigo anterior, quando a medida concreta da coima aplicada ultrapasse metade do montante máximo da coima abstractamente aplicável.
 
-b) Interdição do exercício de profissões ou actividades cujo exercício dependa de autorização de autoridade pública;
+3 - A autoridade administrativa pode ainda, sempre que necessário, determinar a apreensão provisória de bens e documentos, nos termos previstos no artigo 42.º da Lei n.º 50/2006, de 29 de Agosto, alterada pela Lei n.º 89/2009, de 31 de Agosto.
 
-c) Privação do direito a subsídio ou benefício outorgado por entidades ou serviços públicos;
-
-d) Privação do direito de participar em concursos públicos que tenham por objecto o fornecimento de bens ou serviços, a concessão de serviços públicos ou a atribuição de licenças e alvarás;
-
-e) Encerramento de estabelecimento cujo funcionamento esteja sujeito a autorização ou licença da autoridade administrativa;
-
-f) Suspensão de autorizações.
+> Alterado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 92/2010 - Diário da República n.º 143/2010, Série I de 2010-07-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2010-334094), em vigor a partir de 2010-10-01

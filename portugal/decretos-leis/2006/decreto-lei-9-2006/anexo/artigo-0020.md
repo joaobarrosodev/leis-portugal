@@ -2,7 +2,7 @@
 
 1 - A realização de operações de registo áudio-visual carece de autorização, a emitir pelo ICN.
 
-2 - O requerimento deve ser apresentado, no mínimo, com 30 dias úteis de antecedência, especificando:
+2 - O requerimento deve ser apresentado através de formulário electrónico e enviado com a antecedência mínima de 30 dias úteis, especificando:
 
 a) A identificação completa dos responsáveis;
 
@@ -21,3 +21,5 @@ g) O tipo de contacto que pretendam efectuar com os cetáceos e quais as condiç
 h) A inventariação dos riscos e das soluções adoptadas para os minimizar, bem como a avaliação da probabilidade de sucesso.
 
 3 - A autorização pode ser condicionada à presença de um observador a bordo, independente da produção, e ao fornecimento ao ICN de exemplares do produto final da operação.
+
+> Alterado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 92/2010 - Diário da República n.º 143/2010, Série I de 2010-07-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2010-334094), em vigor a partir de 2010-10-01

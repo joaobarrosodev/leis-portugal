@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Entrada em vigor](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — Regulamento da Actividade de Observação de Cetáceos nas Águas de Portugal Continental
 
 ### Capítulo I — Disposições gerais
@@ -76,7 +78,7 @@
 
 [Artigo 24.º — Contra-ordenações](anexo/artigo-0024.md)
 
-[Artigo 25.º — Sanções acessórias](anexo/artigo-0025.md)
+[Artigo 25.º — Sanções acessórias e apreensão cautelar](anexo/artigo-0025.md)
 
 [Artigo 26.º — Instrução dos processos](anexo/artigo-0026.md)
 
@@ -85,3 +87,5 @@
 [Artigo 28.º — Medidas cautelares](anexo/artigo-0028.md)
 
 [Artigo 29.º — Apreensão das embarcações ou aeronaves](anexo/artigo-0029.md)
+
+[Artigo 30.º — Balcão único e registos informáticos](anexo/artigo-0030.md)
