@@ -6,7 +6,9 @@ a) O funcionário civil;
 
 b) O agente administrativo; e
 
-c) Quem, mesmo provisória ou temporariamente, mediante remuneração ou a título gratuito, voluntária ou obrigatoriamente, tiver sido chamado a desempenhar ou a participar no desempenho de uma actividade compreendida na função pública administrativa ou jurisdicional, ou, nas mesmas circunstâncias, desempenhar funções em organismos de utilidade pública ou nelas participar.
+c) Os árbitros, jurados e peritos; e
+
+d) Quem, mesmo provisória ou temporariamente, mediante remuneração ou a título gratuito, voluntária ou obrigatoriamente, tiver sido chamado a desempenhar ou a participar no desempenho de uma actividade compreendida na função pública administrativa ou jurisdicional, ou, nas mesmas circunstâncias, desempenhar funções em organismos de utilidade pública ou nelas participar.
 
 2 - Ao funcionário são equiparados os gestores, titulares dos órgãos de fiscalização e trabalhadores de empresas públicas, nacionalizadas, de capitais públicos ou com participação maioritária de capital público e ainda de empresas concessionárias de serviços públicos.
 
@@ -21,6 +23,8 @@ c) Todos os que exerçam funções idênticas às descritas no n.º 1 no âmbito
 d) Todos os que exerçam funções no âmbito de procedimentos de resolução extrajudicial de conflitos.
 
 4 - A equiparação a funcionário, para efeito da lei penal, de quem desempenhe funções políticas é regulada por lei especial.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 32/2010 - Diário da República n.º 171/2010, Série I de 2010-09-02](https://diariodarepublica.pt/dr/detalhe/lei/32-2010-344253), em vigor a partir de 2011-03-01
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/59-2007-640142), em vigor a partir de 2007-09-15
 

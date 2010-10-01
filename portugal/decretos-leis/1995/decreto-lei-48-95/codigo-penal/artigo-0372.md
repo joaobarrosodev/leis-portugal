@@ -1,9 +1,11 @@
-###### Artigo 372.º — Corrupção passiva para acto ilícito
+###### Artigo 372.º — Recebimento indevido de vantagem
 
-1 - O funcionário que por si, ou por interposta pessoal, com o seu consentimento ou ratificação, solicitar ou aceitar, para si ou para terceiro, sem que lhe seja devida, vantagem patrimonial ou não patrimonial, ou a sua promessa, para um qualquer acto ou omissão contrários aos deveres do cargo, ainda que anteriores àquela solicitação ou aceitação, é punido com pena de prisão de 1 a 8 anos.
+1 - O funcionário que, no exercício das suas funções ou por causa delas, por si, ou por interposta pessoa, com o seu consentimento ou ratificação, solicitar ou aceitar, para si ou para terceiro, vantagem patrimonial ou não patrimonial, que não lhe seja devida, é punido com pena de prisão até cinco anos ou com pena de multa até 600 dias.
 
-2 - Se o agente, antes da prática do facto, voluntariamente repudiar o oferecimento ou a promessa que aceitara, ou restituir a vantagem, ou, tratando-se de coisa fungível, o seu valor, é dispensado de pena.
+2 - Quem, por si ou por interposta pessoa, com o seu consentimento ou ratificação, der ou prometer a funcionário, ou a terceiro por indicação ou conhecimento daquele, vantagem patrimonial ou não patrimonial, que não lhe seja devida, no exercício das suas funções ou por causa delas, é punido com pena de prisão até três anos ou com pena de multa até 360 dias.
 
-3 - A pena é especialmente atenuada se o agente auxiliar concretamente na recolha das provas decisivas para a identificação ou a captura de outros responsáveis.
+3 - Excluem-se dos números anteriores as condutas socialmente adequadas e conformes aos usos e costumes.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 32/2010 - Diário da República n.º 171/2010, Série I de 2010-09-02](https://diariodarepublica.pt/dr/detalhe/lei/32-2010-344253), em vigor a partir de 2011-03-01
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 108/2001 - Diário da República n.º 276/2001, Série I-A de 2001-11-28](https://diariodarepublica.pt/dr/detalhe/lei/108-2001-568551), em vigor a partir de 2002-01-01

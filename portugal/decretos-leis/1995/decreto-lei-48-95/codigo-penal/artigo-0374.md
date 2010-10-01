@@ -1,7 +1,7 @@
 ###### Artigo 374.º — Corrupção activa
 
-1 - Quem por si, ou por interposta pessoa com o seu consentimento ou ratificação, der ou prometer a funcionário, ou a terceiro com conhecimento daquele, vantagem patrimonial ou não patrimonial que ao funcionário não seja devida, com o fim indicado no artigo 372.º, é punido com pena de prisão de 6 meses a 5 anos.
+1 - Quem, por si ou por interposta pessoa, com o seu consentimento ou ratificação, der ou prometer a funcionário, ou a terceiro por indicação ou com conhecimento daquele, vantagem patrimonial ou não patrimonial com o fim indicado no n.º 1 do artigo 373.º, é punido com pena de prisão de um a cinco anos.
 
-2 - Se o fim for o indicado no artigo 373.º, o agente é punido com pena de prisão até 6 meses ou com pena de multa até 60 dias.
+2 - Se o fim for o indicado no n.º 2 do artigo 373.º, o agente é punido com pena de prisão até três anos ou com pena de multa até 360 dias.
 
-3 - É correspondentemente aplicável o disposto na alínea b) do artigo 364.º
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 32/2010 - Diário da República n.º 171/2010, Série I de 2010-09-02](https://diariodarepublica.pt/dr/detalhe/lei/32-2010-344253), em vigor a partir de 2011-03-01

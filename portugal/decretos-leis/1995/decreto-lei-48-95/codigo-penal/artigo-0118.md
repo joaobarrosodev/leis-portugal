@@ -2,7 +2,7 @@
 
 1 - O procedimento criminal extingue-se, por efeito de prescrição, logo que sobre a prática do crime tiverem decorrido os seguintes prazos:
 
-a) 15 anos, quando se tratar de crimes puníveis com pena de prisão cujo limite máximo for superior a 10 anos;
+a) 15 anos, quando se tratar de crimes puníveis com pena de prisão cujo limite máximo for superior a 10 anos ou dos crimes previstos nos artigos 372.º, 373.º, 374.º, 374.º-A, 375.º, n.º 1, 377.º, n.º 1, 379.º, n.º 1, 382.º, 383.º e 384.º do Código Penal, 16.º, 17.º, 18.º e 19.º da Lei n.º 34/87, de 16 de Julho, alterada pelas Leis n.os 108/2001, de 28 de Novembro, e 30/2008, de 10 de Julho, e 8.º, 9.º, 10.º e 11.º da Lei n.º 50/2007, de 31 de Agosto, e ainda do crime de fraude na obtenção de subsídio ou subvenção;
 
 b) 10 anos, quando se tratar de crimes puníveis com pena de prisão cujo limite máximo for igual ou superior a 5 anos, mas que não exceda 10 anos;
 
@@ -17,6 +17,8 @@ d) 2 anos, nos casos restantes.
 4 - Quando a lei estabelecer para qualquer crime, em alternativa, pena de prisão ou de multa, só a primeira é considerada para efeito do disposto neste artigo.
 
 5 - Nos crimes contra a liberdade e autodeterminação sexual de menores, o procedimento criminal não se extingue, por efeito de prescrição, antes de o ofendido perfazer 23 anos.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 32/2010 - Diário da República n.º 171/2010, Série I de 2010-09-02](https://diariodarepublica.pt/dr/detalhe/lei/32-2010-344253), em vigor a partir de 2011-03-01
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/59-2007-640142), em vigor a partir de 2007-09-15
 

@@ -768,6 +768,10 @@
 
 [Artigo 278.º — Danos contra a natureza](codigo-penal/artigo-0278.md)
 
+[Artigo 278.º-A — Violação de regras urbanísticas](codigo-penal/artigo-0278-a.md)
+
+[Artigo 278.º-B — Dispensa ou atenuação da pena](codigo-penal/artigo-0278-b.md)
+
 [Artigo 279.º — Poluição](codigo-penal/artigo-0279.md)
 
 [Artigo 280.º — Poluição com perigo comum](codigo-penal/artigo-0280.md)
@@ -1000,11 +1004,15 @@
 
 #### Secção I — Da corrupção
 
-[Artigo 372.º — Corrupção passiva para acto ilícito](codigo-penal/artigo-0372.md)
+[Artigo 372.º — Recebimento indevido de vantagem](codigo-penal/artigo-0372.md)
 
-[Artigo 373.º — Corrupção passiva para acto lícito](codigo-penal/artigo-0373.md)
+[Artigo 373.º — Corrupção passiva](codigo-penal/artigo-0373.md)
 
 [Artigo 374.º — Corrupção activa](codigo-penal/artigo-0374.md)
+
+[Artigo 374.º-A — Agravação](codigo-penal/artigo-0374-a.md)
+
+[Artigo 374.º-B — Dispensa ou atenuação de pena](codigo-penal/artigo-0374-b.md)
 
 #### Secção II — Do peculato
 
@@ -1025,6 +1033,8 @@
 [Artigo 381.º — Recusa de cooperação](codigo-penal/artigo-0381.md)
 
 [Artigo 382.º — Abuso de poder](codigo-penal/artigo-0382.md)
+
+[Artigo 382.º-A — Violação de regras urbanísticas por funcionário](codigo-penal/artigo-0382-a.md)
 
 #### Secção IV — Da violação de segredo
 
