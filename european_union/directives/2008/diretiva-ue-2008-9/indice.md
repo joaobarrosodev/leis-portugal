@@ -66,14 +66,14 @@
 
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/43f0a70a-29a2-4461-8347-2ca6687e45c6.0018.02/DOC_1#ntc1-L_2008044PT.01002301-E0001) [JO C 285 E de 22.11.2006, p. 122](http://publications.europa.eu/resource/oj/JOC_2006_285_E_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/5415d4c5-9e49-4b18-b10e-7df1013587c0.0019.03/DOC_1#src.E0001)) JO C 285 E de 22.11.2006, p. 122.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/43f0a70a-29a2-4461-8347-2ca6687e45c6.0018.02/DOC_1#ntc2-L_2008044PT.01002301-E0002) [JO C 28 de 3.2.2006, p. 86](http://publications.europa.eu/resource/oj/JOC_2006_028_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/5415d4c5-9e49-4b18-b10e-7df1013587c0.0019.03/DOC_1#src.E0002)) JO C 28 de 3.2.2006, p. 86.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/43f0a70a-29a2-4461-8347-2ca6687e45c6.0018.02/DOC_1#ntc3-L_2008044PT.01002301-E0003) [JO L 331 de 27.12.1979, p. 11](http://publications.europa.eu/resource/oj/JOL_1979_331_R_TOC). Directiva com a última redacção que lhe foi dada pela Directiva 2006/98/CE ([JO L 363 de 20.12.2006, p. 129](http://publications.europa.eu/resource/oj/JOL_2006_363_R_TOC)).
+> ([^3^](http://publications.europa.eu/resource/cellar/5415d4c5-9e49-4b18-b10e-7df1013587c0.0019.03/DOC_1#src.E0003)) JO L 331 de 27.12.1979, p. 11. Directiva com a última redacção que lhe foi dada pela Directiva 2006/98/CE (JO L 363 de 20.12.2006, p. 129).
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/43f0a70a-29a2-4461-8347-2ca6687e45c6.0018.02/DOC_1#ntc4-L_2008044PT.01002301-E0004) [JO L 347 de 11.12.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_347_R_TOC). Directiva com a última redacção que lhe foi dada pela Directiva 2007/75/CE ([JO L 346 de 29.12.2007, p. 13](http://publications.europa.eu/resource/oj/JOL_2007_346_R_TOC)).
+> ([^4^](http://publications.europa.eu/resource/cellar/5415d4c5-9e49-4b18-b10e-7df1013587c0.0019.03/DOC_1#src.E0004)) JO L 347 de 11.12.2006, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2007/75/CE (JO L 346 de 29.12.2007, p. 13).
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/43f0a70a-29a2-4461-8347-2ca6687e45c6.0018.02/DOC_1#ntc5-L_2008044PT.01002301-E0005) [JO C 321 de 31.12.2003, p. 1](http://publications.europa.eu/resource/oj/JOC_2003_321_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/5415d4c5-9e49-4b18-b10e-7df1013587c0.0019.03/DOC_1#src.E0005)) JO C 321 de 31.12.2003, p. 1.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/43f0a70a-29a2-4461-8347-2ca6687e45c6.0018.02/DOC_1#ntc6-L_2008044PT.01002301-E0006) [JO L 264 de 15.10.2003, p. 1](http://publications.europa.eu/resource/oj/JOL_2003_264_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/5415d4c5-9e49-4b18-b10e-7df1013587c0.0019.03/DOC_1#src.E0006)) JO L 264 de 15.10.2003, p. 1.
