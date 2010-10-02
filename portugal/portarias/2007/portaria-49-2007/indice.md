@@ -14,7 +14,7 @@
 
 ### Capítulo II — Candidaturas
 
-[Artigo 5.º — Proposta de oferta formativa](artigo-0005.md)
+[Artigo 5.º — Proposta de oferta formativa a financiar](artigo-0005.md)
 
 [Artigo 6.º — Formalização da candidatura](artigo-0006.md)
 
@@ -48,7 +48,7 @@
 
 [Artigo 19.º — Processo contabilístico](artigo-0019.md)
 
-[Artigo 20.º — Propinas](artigo-0020.md)
+[Artigo 20.º — Propinas e outras taxas](artigo-0020.md)
 
 ### Capítulo V — Disposições finais
 
@@ -58,4 +58,6 @@
 
 [Artigo 23.º — Entrada em vigor e produção de efeitos](artigo-0023.md)
 
-[Anexo — Proposta de oferta formativa](anexo/anexo.md)
+[Assinatura](assinatura.md)
+
+[Anexo — (a que se refere o n.º 2 do artigo 7.º)](anexo/anexo.md)
