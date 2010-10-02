@@ -10,17 +10,19 @@
 
 [Artigo 4.º — Aditamento ao livro x do Código de Processo Penal](artigo-0004.md)
 
-[Artigo 5.º — Alteração à Lei n.º 3/99, de 13 de Janeiro](artigo-0005.md)
+[Artigo 5.º — Alteração à Lei n.º 3/99, de 13 de Janeiro, que aprova a Lei de Organização e Funcionamento dos Tribunais Judiciais](artigo-0005.md)
 
 [Artigo 6.º — Alteração à Lei n.º 144/99, de 31 de Agosto](artigo-0006.md)
 
-[Artigo 7.º — Alteração à Lei n.º 52/2008, de 28 de Agosto](artigo-0007.md)
+[Artigo 7.º — Alteração à Lei n.º 52/2008, de 28 de Agosto, que aprova a Lei de Organização e Funcionamento dos Tribunais Judiciais](artigo-0007.md)
 
 [Artigo 8.º — Norma revogatória](artigo-0008.md)
 
 [Artigo 9.º — Disposições transitórias](artigo-0009.md)
 
 [Artigo 10.º — Entrada em vigor](artigo-0010.md)
+
+[Assinatura](assinatura.md)
 
 ## Anexo — CÓDIGO DA EXECUÇÃO DAS PENAS E MEDIDAS PRIVATIVAS DA LIBERDADE
 
@@ -474,6 +476,8 @@
 
 [Artigo 172.º — Tramitação](anexo/artigo-0172.md)
 
+[Artigo 172.º-A — Processo de homologação](anexo/artigo-0172-a.md)
+
 ### Capítulo V — Liberdade condicional
 
 #### Secção I — Concessão
@@ -602,8 +606,6 @@
 
 ### Capítulo X — Indulto
 
-### Capítulo XI — Cancelamento provisório do registo criminal
-
 [Artigo 223.º — Legitimidade](anexo/artigo-0223.md)
 
 [Artigo 224.º — Apresentação do pedido](anexo/artigo-0224.md)
@@ -616,7 +618,7 @@
 
 [Artigo 228.º — Revogação](anexo/artigo-0228.md)
 
-### Capítulo XII — Processo supletivo
+### Capítulo XI — Cancelamento provisório do registo criminal
 
 [Artigo 229.º — Finalidade do cancelamento e legitimidade](anexo/artigo-0229.md)
 
@@ -627,6 +629,8 @@
 [Artigo 232.º — Notificação e comunicação da sentença](anexo/artigo-0232.md)
 
 [Artigo 233.º — Revogação](anexo/artigo-0233.md)
+
+### Capítulo XII — Processo supletivo
 
 [Artigo 234.º — Tramitação](anexo/artigo-0234.md)
 
