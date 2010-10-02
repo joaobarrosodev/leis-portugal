@@ -10,6 +10,8 @@
 
 [Artigo 3.º — Regime de preços e descontos](artigo-0003.md)
 
+[Artigo 3.º-A — Deduções](artigo-0003-a.md)
+
 [Artigo 4.º — Autoridade competente para autorizar o preço dos medicamentos](artigo-0004.md)
 
 ### Capítulo II — Formação dos preços
