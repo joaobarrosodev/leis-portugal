@@ -1,6 +1,6 @@
 ###### Artigo 13.º — Comunicações sobre comercialização
 
-1 - Após a notificação prevista no artigo anterior, o titular da autorização de introdução no mercado comunica ao INFARMED, I. P., por via electrónica, com uma antecedência não inferior a 15 nem superior a 30 dias, a data em que efectivamente inicia a comercialização do medicamento.
+1 - Após a notificação prevista no n.º 1 do artigo anterior, o titular da autorização de introdução no mercado comunica ao INFARMED, I. P., por via electrónica, com uma antecedência não inferior a 15 nem superior a 30 dias, a data em que efectivamente inicia a comercialização do medicamento.
 
 2 - O início da comercialização comunicada ao INFARMED, I. P., deve coincidir com o 1.º dia de cada mês, tendo em consideração todas as apresentações comparticipadas.
 
@@ -9,3 +9,5 @@
 4 - O disposto nos números anteriores e no artigo seguinte é aplicável a todos os medicamentos actualmente comparticipados e não suspende nem interrompe os prazos de caducidade da comparticipação, nos termos do artigo 18.º
 
 5 - Os medicamentos comparticipados devem estar obrigatoriamente disponíveis para dispensa nas farmácias, em conformidade com a notificação do início de comercialização.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 106-A/2010 - Diário da República n.º 192/2010, 1º Suplemento, Série I de 2010-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-a-2010-480967), em vigor a partir de 2010-10-02

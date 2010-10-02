@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2010-05-13 | Decreto-Lei n.º 48-A/2010 |
+| 2010-10-02 | Decreto-Lei n.º 106-A/2010 |

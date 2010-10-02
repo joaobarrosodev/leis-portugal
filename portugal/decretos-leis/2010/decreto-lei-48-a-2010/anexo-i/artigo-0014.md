@@ -8,4 +8,6 @@
 
 4 - Das listas e ficheiros referidos nos números anteriores devem constar o nome do medicamento, a denominação comum internacional da substância activa, a dosagem, a forma farmacêutica, a apresentação, o preço, o escalão e o valor da comparticipação, bem como as informações relativas a quaisquer condições especiais dessa comparticipação.
 
-5 - A inclusão ou exclusão das listas produz efeitos na data prevista no n.º 1 do artigo anterior, excepto quando a exclusão resulte de iniciativa da entidade competente, designadamente com fundamento em razões de saúde pública, caso em que produz efeitos na data fixada na decisão.
+5 - A inclusão ou exclusão das listas produz efeitos na data prevista no n.º 2 do artigo anterior, excepto quando a exclusão resulte de iniciativa da entidade competente, designadamente com fundamento em razões de saúde pública, caso em que produz efeitos na data fixada na decisão.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 106-A/2010 - Diário da República n.º 192/2010, 1º Suplemento, Série I de 2010-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-a-2010-480967), em vigor a partir de 2010-10-02

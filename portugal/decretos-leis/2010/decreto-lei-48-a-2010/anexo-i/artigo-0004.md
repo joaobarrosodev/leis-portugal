@@ -1,6 +1,10 @@
 ###### Artigo 4.º — Condições de comparticipação de medicamentos
 
-1 - A comparticipação de medicamentos está condicionada à demonstração técnico-científica do seu valor terapêutico acrescentado para as indicações terapêuticas reclamadas ou à demonstração da sua vantagem económica.
+1 - A comparticipação de medicamentos está condicionada, cumulativamente:
+
+a) À demonstração técnico-científica do seu valor terapêutico acrescentado, ou da sua equivalência terapêutica, para as indicações terapêuticas reclamadas;
+
+b) À demonstração da sua vantagem económica.
 
 2 - A comparticipação depende igualmente da verificação de uma das seguintes situações:
 
@@ -19,3 +23,5 @@ f) Associações medicamentosas de substâncias activas que não existam no merc
 3 - Sem prejuízo do disposto nos números anteriores, os medicamentos aprovados ao abrigo do artigo 22.º do Decreto-Lei n.º 176/2006, de 30 de Agosto, podem ser comparticipados se apresentarem preço igual ao do medicamento de referência e desde que solicitada a comparticipação em simultâneo com este último.
 
 4 - A comparticipação pode ser condicionada à melhor adequação da dimensão da embalagem autorizada, relativamente ao tratamento a que o medicamento se destina, reconhecida em parecer fundamentado emitido no âmbito do processo de avaliação do pedido de comparticipação.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 106-A/2010 - Diário da República n.º 192/2010, 1º Suplemento, Série I de 2010-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-a-2010-480967), em vigor a partir de 2010-10-02
