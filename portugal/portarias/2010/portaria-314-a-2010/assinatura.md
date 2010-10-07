@@ -1,0 +1,1 @@
+O Ministro da Administração Interna, Rui Carlos Pereira, em 21 de Maio de 2010. - O Ministro da Justiça, Alberto de Sousa Martins, em 28 de Maio de 2010. - O Ministro das Obras Públicas, Transportes e Comunicações, António Augusto da Ascenção Mendonça, em 20 de Maio de 2010.

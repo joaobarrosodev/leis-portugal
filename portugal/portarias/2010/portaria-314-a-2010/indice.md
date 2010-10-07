@@ -6,11 +6,13 @@
 
 [Artigo 2.º — Bases de dados e responsáveis pelo seu tratamento](artigo-0002.md)
 
+[Artigo 2.º-A — Equiparação](artigo-0002-a.md)
+
 [Artigo 3.º — Base de dados do DEM](artigo-0003.md)
 
 [Artigo 4.º — Base de dados de eventos públicos de tráfego](artigo-0004.md)
 
-[Artigo 5.º — Base de dados de estado de adequação operacional do DEM](artigo-0005.md)
+[Artigo 5.º — Base de dados de estado de adequação operacional do DE](artigo-0005.md)
 
 [Artigo 6.º — Acesso às bases de dados](artigo-0006.md)
 
@@ -29,3 +31,5 @@
 [Artigo 13.º — Entrada em vigor](artigo-0013.md)
 
 [Artigo 14.º — Produção de efeitos](artigo-0014.md)
+
+[Assinatura](assinatura.md)
