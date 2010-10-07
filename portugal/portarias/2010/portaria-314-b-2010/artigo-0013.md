@@ -1,9 +1,17 @@
-###### Artigo 13.º — Cancelamento do DEM
+###### Artigo 13.º — Cancelamento dos DE
 
-1 - Nos casos de avaria definitiva, por causas naturais ou acidentais, ou de perda, furto ou roubo, do DEM, o proprietário deve adquirir um novo DEM junto da ECP associada, se aplicável, ou junto de distribuidor retalhista autorizado, procedendo ao cancelamento do anterior dispositivo.
+1 - Nos casos de avaria definitiva, por causas naturais ou acidentais, ou de perda, furto ou roubo do DE, o proprietário deve proceder ao cancelamento do mesmo junto da ECP respectiva.
 
-2 - No momento da entrega do novo DEM, as entidades mencionadas no número anterior devem registar por via electrónica, junto do IMTT, I. P., a associação do respectivo código de identificação ao número de matrícula, registando simultaneamente o cancelamento do anterior, aplicando-se, em qualquer caso, o disposto nos n.os 3 e 4 do artigo 9.º
+2 - A rescisão do contrato com a ECP a que o proprietário associou o seu DE, por incumprimento do contrato ou a pedido do proprietário, determina sempre o cancelamento do DE.
 
-3 - No acto de cancelamento, o proprietário do veículo deve entregar o DEM que pretende cancelar ou, em caso de extravio, de furto ou de roubo do DEM, a respectiva justificação em declaração própria.
+3 - Quando tenha lugar o cancelamento da matrícula de um veículo que tenha instalado um DEM, a entrega daquele dispositivo nos serviços do IMTT, I. P., prevista no n.º 12 do artigo 119.º do Código da Estrada, aprovado pelo Decreto-Lei n.º 114/94, de 3 de Maio, com a redacção dada pela Lei n.º 46/2010, de 7 de Setembro, só é necessária se previamente ao cancelamento o proprietário do veículo não tiver procedido ao cancelamento do DEM junto da ECP com a qual tinha celebrado contrato.
 
-4 - O cancelamento do DEM não prejudica os direitos e as responsabilidades, de natureza pecuniária ou outra, que nos termos da lei ou de contrato, se tenham constituído na esfera jurídica do proprietário do veículo antes do respectivo pedido.
+4 - O cancelamento do DE determina:
+
+a) No caso de um DEM, a anulação da associação entre o código de identificação do dispositivo e a matrícula do veículo;
+
+b) No caso de um DECP, a anulação do bloqueio da matrícula do veículo.
+
+5 - O cancelamento do DE não prejudica os direitos e as responsabilidades, de natureza pecuniária ou outra, que, nos termos da lei ou de contrato, se tenham constituído na esfera jurídica do proprietário do veículo antes do respectivo pedido.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 1033-C/2010 - Diário da República n.º 194/2010, 1º Suplemento, Série I de 2010-10-06](https://diariodarepublica.pt/dr/detalhe/portaria/1033-c-2010-405304), em vigor a partir de 2010-10-07

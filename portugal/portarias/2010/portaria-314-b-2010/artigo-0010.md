@@ -1,11 +1,13 @@
-###### Artigo 10.º — Manutenção do DEM
+###### Artigo 10.º — Manutenção dos DE
 
-1 - A manutenção do DEM só pode ser realizada por entidades reparadoras devidamente autorizadas pela SIEV, S. A.
+1 - A manutenção dos DE só pode ser realizada por entidades reparadoras devidamente autorizadas pela SIEV, S. A.
 
-2 - A manutenção do DEM envolve, designadamente:
+2 - A manutenção dos DE envolve, designadamente, quando aplicável:
 
-a) A eliminação do alarme de remoção do DEM;
+a) A eliminação do alarme de remoção dos DE;
 
-b) A substituição da bateria do DEM;
+b) A substituição da bateria dos DE;
 
-c) A personalização do DEM, nos termos do artigo seguinte.
+c) A personalização dos DE, nos termos do artigo seguinte.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 1033-C/2010 - Diário da República n.º 194/2010, 1º Suplemento, Série I de 2010-10-06](https://diariodarepublica.pt/dr/detalhe/portaria/1033-c-2010-405304), em vigor a partir de 2010-10-07

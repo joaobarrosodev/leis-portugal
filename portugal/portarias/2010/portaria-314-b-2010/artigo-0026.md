@@ -1,11 +1,13 @@
-###### Artigo 26.º — Distribuição inicial do DEM
+###### Artigo 26.º — Conversão em DEM
 
-1 - A distribuição inicial do DEM para os veículos previstos no artigo 1.º da presente portaria, com excepção dos que se encontram previstos na alínea a) do n.º 1 do artigo 9.º do Decreto-Lei n.º 112/2009, de 18 de Maio, é gratuita nos seis meses seguintes à data da entrada em vigor da mesma, nos termos do disposto no n.º 14 do artigo 9.º do Decreto-Lei n.º 112/2009, de 18 de Maio.
+1 - Os proprietários dos veículos que tenham instalado um dispositivo associado ao sistema Via Verde podem optar pela conversão do seu dispositivo em DEM, solicitando a associação entre o código de identificação do dispositivo e a matrícula do veículo.
 
-2 - Não perdem o direito à gratuitidade da distribuição inicial do DEM os proprietários dos veículos que demonstrem através do pedido de reserva do DEM, previsto no artigo 24.º, ter requisitado um DEM no período legalmente previsto e o mesmo não ter sido entregue por razões que não lhes são imputáveis.
+2 - A conversão referida no número anterior é realizada pela Via Verde Portugal - Gestão de Sistemas Electrónicos de Cobrança, S. A., a pedido dos aderentes que o pretendam, nos termos do artigo 9.º-D.
 
-3 - A distribuição inicial do DEM é sempre precedida de um pedido de reserva, em conformidade com o disposto no artigo 24.º
+3 - (Revogado.)
 
-4 - Os proprietários dos veículos referidos no n.º 1 do presente artigo têm de aderir a um dos sistemas de pagamento previstos no artigo 16.º, no momento do pedido da reserva do DEM.
+4 - (Revogado.)
 
-5 - Durante o período inicial de distribuição dos DEM, previsto no presente artigo, os proprietários dos veículos são subsidiados, no momento da distribuição ou do pedido de reserva, no montante correspondente ao valor de (euro) 19, sem IVA, por cada DEM distribuído.
+5 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 1033-C/2010 - Diário da República n.º 194/2010, 1º Suplemento, Série I de 2010-10-06](https://diariodarepublica.pt/dr/detalhe/portaria/1033-c-2010-405304), em vigor a partir de 2010-10-07
