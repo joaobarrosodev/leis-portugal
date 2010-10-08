@@ -20,7 +20,7 @@ A separação de dois códigos por ponto e vírgula significa que são abrangido
 
 | a) | b) | c) | d) |
 | --- | --- | --- | --- |
-| todos os resíduos enumerados no anexo III do Regulamento (CE) n.º 1013/2006 |  |  |  |
+|  | todos os resíduos enumerados no anexo III do Regulamento (CE) n.º 1013/2006 |  |  |
 
 | a) | b) | c) | d) |
 | --- | --- | --- | --- |
@@ -43,7 +43,7 @@ A separação de dois códigos por ponto e vírgula significa que são abrangido
 | B1240 |  |  |  |
 |  | B1250 - B2110 |  |  |
 | B2120; B2130 |  |  |  |
-| da rubrica B3010: — Sucatas plásticas dos seguintes polímeros e co polímeros não halogenados:— — álcool polivinílico — Resíduos curados de resinas ou produtos de condensação — Resíduos de polímeros fluoretados [(^1^)](http://publications.europa.eu/resource/cellar/6bdfb025-e23d-4bc5-9c47-550ecab38cf8.0018.03/DOC_1#E0003) | da rubrica B3010: todos os outros resíduos |  |  |
+| da rubrica B3010: — Sucatas plásticas dos seguintes polímeros e co polímeros não halogenados:— — álcool polivinílico — Resíduos curados de resinas ou produtos de condensação — Resíduos de polímeros fluoretados [(^1^)](http://publications.europa.eu/resource/cellar/79da0037-598e-415e-bdbd-3340ddce4e27.0018.03/DOC_1#E0003) | da rubrica B3010: todos os outros resíduos |  |  |
 | da rubrica B3020: — papel ou painéis de cartão fundamentalmente compostos por pasta mecânica (jornais, revistas e outro material impresso semelhante), — outros, nomeadamente: 2. escórias não triadas. | da rubrica B3020: todos os outros resíduos |  |  |
 |  | B3030; B3035 |  | B3030; B3035 |
 |  | B3040; B3050 |  |  |
@@ -117,7 +117,7 @@ A separação de dois códigos por ponto e vírgula significa que são abrangido
 |  | B2100; B2110 |  |  |
 | da rubrica B2120: resíduos de soluções ácidas e básicas que contenham substâncias especificadas pela Bielorrússia | da rubrica B2120: todos os resíduos, excepto os resíduos de soluções ácidas e básicas que contenham substâncias especificadas pela Bielorrússia |  |  |
 |  |  | B2130 |  |
-|  | da rubrica B3010: — Sucatas plásticas dos seguintes polímeros e co-polímeros não halogenados:— — etileno — estireno — polipropileno — tereftalato de polietileno — acrilonitrilo — butadieno — poliamidas — tereftalato de polibutileno — policarbonatos — polímeros acrílicos — poliuretano (isento de CFC) — polimetacrilato de metilo — álcool polivinílico — polivinilibutiral — acetato de polivinilo — Resíduos curados de resinas ou produtos de condensação | da rubrica B3010: — Sucatas plásticas dos seguintes polímeros e co-polímeros não halogenados:— — poliacetais — poliéteres — sulfuretos de polifenileno — alcanos C10-C13 (plastificante) — polisiloxanos— — Os seguintes resíduos de polímeros fluoretados [(^1^)](http://publications.europa.eu/resource/cellar/6bdfb025-e23d-4bc5-9c47-550ecab38cf8.0018.03/DOC_1#E0004):— — perfluoroetileno/propileno (FEP) — perfluoroalcoxialcanos — tetrafluoroetileno/éter perfluorovinílico (PFA) — tetrafluoroetileno/éter perfluorometilvinílico (MFA) — polifluoreto de vinilo (PVF) — polifluoreto de vinilideno (PVDF) |  |
+|  | da rubrica B3010: — Sucatas plásticas dos seguintes polímeros e co-polímeros não halogenados:— — etileno — estireno — polipropileno — tereftalato de polietileno — acrilonitrilo — butadieno — poliamidas — tereftalato de polibutileno — policarbonatos — polímeros acrílicos — poliuretano (isento de CFC) — polimetacrilato de metilo — álcool polivinílico — polivinilibutiral — acetato de polivinilo — Resíduos curados de resinas ou produtos de condensação | da rubrica B3010: — Sucatas plásticas dos seguintes polímeros e co-polímeros não halogenados:— — poliacetais — poliéteres — sulfuretos de polifenileno — alcanos C10-C13 (plastificante) — polisiloxanos— — Os seguintes resíduos de polímeros fluoretados [(^1^)](http://publications.europa.eu/resource/cellar/79da0037-598e-415e-bdbd-3340ddce4e27.0018.03/DOC_1#E0004):— — perfluoroetileno/propileno (FEP) — perfluoroalcoxialcanos — tetrafluoroetileno/éter perfluorovinílico (PFA) — tetrafluoroetileno/éter perfluorometilvinílico (MFA) — polifluoreto de vinilo (PVF) — polifluoreto de vinilideno (PVDF) |  |
 |  |  | B3020 |  |
 |  | da rubrica B3030: — Resíduos de lã ou de pêlos finos ou grosseiros de animais, incluindo resíduos de fios mas com exclusão de farrapos | da rubrica B3030: todos os outros resíduos |  |
 |  |  | B3035 |  |
@@ -236,48 +236,41 @@ A separação de dois códigos por ponto e vírgula significa que são abrangido
 
 | a) | b) | c) | d) |
 | --- | --- | --- | --- |
-| da rubrica B1010: — Metais preciosos (ouro, prata, grupo das platinas, com exclusão do mercúrio) — Sucata de molibdénio — Sucata de cobalto — Sucata de bismuto — Sucata de zircónio — Sucata de manganês — Sucata de germânio — Sucata de vanádio — Sucata de háfnio, índio, nióbio, rénio e gálio — Sucata de tório — Sucata de terras raras — Sucata de crómio |  |  | da rubrica B1010: — Sucata de ferro e de aço — Sucata de cobre — Sucata de níquel — Sucata de alumínio — Sucata de zinco — Sucata de estanho — Sucata de tungsténio — Sucata de tântalo — Sucata de magnésio — Sucata de titânio |
-| da rubrica B1020: todos os outros resíduos |  |  | da rubrica B1020: — Metais de transição — caso contenham mais de 10 % de V2O5 |
-| B1030 |  |  |  |
-| da rubrica B1031: todos os outros resíduos |  |  | da rubrica B1031: tungsténio, titânio, tântalo |
-| B1040 |  |  |  |
+| da rubrica B1010: — metais preciosos (com exclusão do ouro e da platina) — sucata de molibdénio — sucata de cobalto — sucata de manganês — sucata de índio — sucata de tório — sucata de terras raras — sucata de crómio |  |  | da rubrica B1010: — metais preciosos (ouro, platina) — sucata de ferro e de aço — sucata de cobre — sucata de níquel — sucata de alumínio — sucata de zinco — sucata de estanho — sucata de tungsténio — sucata de tântalo — sucata de magnésio — sucata de bismuto — sucata de titânio — sucata de zircónio — sucata de germânio — sucata de vanádio — sucata de háfnio, nióbio, rénio e gálio |
+| B1020-B1040 |  |  |  |
 |  |  |  | B1050 |
 | B1060 |  |  |  |
-|  |  |  | B1070; B1080 |
-| B1090 |  |  |  |
-| da rubrica B1100: todos os outros resíduos |  |  | da rubrica B1100: — Mates de galvanização |
+|  |  |  | B1070 |
+| B1080-B1100 |  |  |  |
 |  |  |  | B1115 |
-| da rubrica B1120: — Lantanídeos (terras raras) |  |  | da rubrica B1120: todos os outros resíduos |
-| B1130 - B1200 |  |  |  |
+| da rubrica B1120: todos os outros resíduos |  |  | da rubrica B1120: Metais de transição caso contenham mais de 10 % de V2O5, com exclusão de resíduos de catalisadores (catalisadores usados, catalisadores líquidos usados e outros catalisadores) incluídos na lista A |
+| B1130-B1200 |  |  |  |
 |  |  |  | B1210 |
 | B1220 |  |  |  |
 |  |  |  | B1230 |
 | B1240 |  |  |  |
 |  |  |  | B1250 |
-| B2010; B2020 |  |  |  |
-| da rubrica B2030: — Resíduos e escórias de «cermet» (compósito cerâmica/metal), excepto resíduos de carboneto de tungsténio (WC) todos os outros resíduos |  |  | da rubrica B2030: — Resíduos e escórias de «cermet» (compósito cerâmica/metal) Unicamente resíduos de carboneto de tungsténio (WC) |
-| B2040 - B2130 |  |  |  |
-| da rubrica B3010: — Os seguintes resíduos curados de resinas ou produtos de condensação:— — resinas de ureia-formaldeído — resinas de melamina-formaldeído — resinas epoxídicas — resinas alquídicas |  |  | da rubrica B3010: — Sucatas plásticas de polímeros e co polímeros não halogenados — Os seguintes resíduos curados de resinas ou produtos de condensação:— — resinas de fenol formaldeído — poliamidas — Os seguintes resíduos de polímeros fluoretados [(^1^)](http://publications.europa.eu/resource/cellar/6bdfb025-e23d-4bc5-9c47-550ecab38cf8.0018.03/DOC_1#E0005):— — perfluoroetileno/propileno (FEP) — perfluoroalcoxialcanos — tetrafluoroetileno/éter perfluorovinílico (PFA) — tetrafluoroetileno/éter perfluorometilvinílico (MFA) — polifluoreto de vinilo (PVF) — polifluoreto de vinilideno (PVDF) |
+| da rubrica B2010: todos os outros resíduos |  |  | da rubrica B2010: desperdícios de mica |
+| B2020 |  |  |  |
+| da rubrica B2030: todos os outros resíduos |  |  | da rubrica B2030: unicamente sucata de carboneto de tungsténio |
+| B2040 |  |  |  |
+| B2060-B2130 |  |  |  |
+| da rubrica B3010: Resíduos curados de resinas ou produtos de condensação, incluindo os seguintes: — resinas de ureia-formaldeído — resinas de melamina-formaldeído — resinas epoxídicas — resinas alquídicas |  |  | da rubrica B3010 – todos os outros resíduos desde que sejam termoplásticos |
 |  |  |  | B3020 |
-| da rubrica B3030: todos os outros |  |  | da rubrica B3030: — Os seguintes desperdícios de algodão:— — resíduos de fios (incluindo resíduos de cordas) — outros resíduos — Os seguintes resíduos (incluindo cabo, estopa e farrapos) de fibras fabricadas pelo homem:— — fibras sintéticas — fibras artificiais |
-| B3035; B3040 |  |  |  |
+| da rubrica B3030 – todos os outros resíduos |  |  | da rubrica B3030: — desperdícios de lã ou de pêlos finos ou grosseiros de animais, incluindo os desperdícios de fios e excluindo os fiapos — desperdícios de algodão (incluindo os desperdícios de fios e fiapos) — desperdícios de fibras sintéticas ou artificiais (incluindo os desperdícios da penteação, os de fios e os fiapos) |
+| B3035 |  |  |  |
+| da rubrica B3040 – todos os outros resíduos |  |  | da rubrica B3040: unicamente borracha não vulcanizada |
 |  |  |  | B3050 |
-| da rubrica B3060: todos os outros |  |  | da rubrica B3060: — Resíduos de ossos e de núcleos córneos, em bruto, desengordurados, simplesmente preparados (mas não cortados sob forma determinada), acidulados ou degelatinados |
-| B3065 - B4030 |  |  |  |
-| da rubrica GB040: 71122620 302620 90:todos os outros resíduos |  |  | da rubrica GB040: 71122620 302620 90:unicamente escórias de processamento de cobre |
+| B3060-B3070 |  |  |  |
+| da rubrica B3080 – todos os outros resíduos |  |  | da rubrica B3080: unicamente borracha não vulcanizada |
+| B3090-B4030 |  |  |  |
+| da rubrica GB040 – todos os outros resíduos |  |  | da rubrica GB040 – unicamente escórias de convertidor provenientes da fundição de cobre que contenham > 10 % de cobre |
 |  |  |  | GC010 |
-| da rubrica GC020: todos os outros resíduos |  |  | da rubrica GC020: unicamente fios de metal, resíduos de motores |
-|  |  |  | GC030: |
-| GC050 |  |  |  |
-| GE020 ex70 01ex70 19 39 |  |  |  |
-| GF010 |  |  |  |
-| GG030 |  |  |  |
-| GG040 |  |  |  |
-|  |  |  | GH013 3915 30ex39 04 10-40 |
-| GN010 |  |  |  |
-| GN020 |  |  |  |
-| GN030 |  |  |  |
-| (^1^)Ver nota de rodapé na página 64 do Regulamento (CE) n.º 1013/2006 do Parlamento Europeu e do Conselho (JO L 190 de 12.7.2006, p. 1). |  |  |  |
+| da rubrica GC020 – todos os outros resíduos |  |  | da rubrica GC020 – unicamente cabos e fios de metal, resíduos de motores eléctricos |
+|  |  |  | GC030 |
+| GC050-GG040 |  |  |  |
+|  |  |  | GH013 |
+| GN010-GN030 |  |  |  |
 
 | a) | b) | c) | d) |
 | --- | --- | --- | --- |
@@ -309,7 +302,7 @@ A separação de dois códigos por ponto e vírgula significa que são abrangido
 
 | a) | b) | c) | d) |
 | --- | --- | --- | --- |
-|  | todos os resíduos enumerados no anexo III do Regulamento (CE) n.º 1013/2006 |  | todos os resíduos enumerados no anexo III do Regulamento (CE) n.º 1013/2006 |
+|  |  |  | todos os resíduos enumerados no anexo III do Regulamento (CE) n.º 1013/2006 |
 
 | a) | b) | c) | d) |
 | --- | --- | --- | --- |
@@ -514,12 +507,7 @@ A separação de dois códigos por ponto e vírgula significa que são abrangido
 
 | a) | b) | c) | d) |
 | --- | --- | --- | --- |
-|  |  |  | da rubrica B1010: — Sucata de ferro e de aço — Sucata de cobre — Sucata de níquel — Sucata de alumínio — Sucata de zinco — Sucata de estanho — Sucata de magnésio |
-|  |  | B1020 |  |
-|  | da rubrica B3010: todos os outros resíduos | da rubrica B3010: — Sucatas plásticas dos seguintes polímeros e co-polímeros não halogenados:— — tereftalato de polietileno |  |
-|  |  | B3020 |  |
-|  | da rubrica B3030: todos os outros resíduos |  | da rubrica B3030: — Trapos, resíduos de cordel, cordagens, corda e cabos usados e artigos fabricados com cordel, cordagens, corda e cabos têxteis já gastos |
-|  | todos os outros resíduos enumerados no anexo III do Regulamento (CE) n.º 1013/2006 |  |  |
+|  |  |  | todos os resíduos enumerados no anexo III do Regulamento (CE) n.º 1013/2006 |
 
 | a) | b) | c) | d) |
 | --- | --- | --- | --- |
@@ -574,7 +562,7 @@ A separação de dois códigos por ponto e vírgula significa que são abrangido
 |  | B1150 - B2030 |  | B1150 - B2030 |
 | da rubrica B2040: todos os outros resíduos | da rubrica B2040: — Escória proveniente da produção de cobre, quimicamente estabilizada, com um teor de ferro superior a 20 % e transformada de acordo com especificações industriais (por exemplo, DIN 4301 e DIN 8201), utilizada principalmente na construção e como abrasivo |  | B2040 |
 | B2060 - B2130 |  |  | B2060 - B2130 |
-| da rubrica B3010: — Sucatas plásticas dos seguintes polímeros e co-polímeros não halogenados:— — álcool polivinílico — polivinilibutira — acetato de polivinilo — Resíduos curados de resinas ou produtos de condensação — Os seguintes resíduos de polímeros fluoretados [(^1^)](http://publications.europa.eu/resource/cellar/6bdfb025-e23d-4bc5-9c47-550ecab38cf8.0018.03/DOC_1#E0007):— — perfluoroetileno/propileno (FEP) — perfluoroalcoxialcanos — tetrafluoroetileno/éter perfluorovinílico (PFA) — tetrafluoroetileno/éter perfluorometilvinílico (MFA) — polifluoreto de vinilo (PVF) — polifluoreto de vinilideno (PVDF) | da rubrica B3010: — Sucatas plásticas dos seguintes polímeros e co-polímeros não halogenados:— — etileno — estireno — polipropileno — tereftalato de polietileno — acrilonitrilo — butadieno — poliacetais — poliamidas — tereftalato de polibutileno — policarbonatos — poliéteres — sulfuretos de polifenilen — polímeros acrílicos — alcanos C10-C13 (plastificante) — poliuretano (isento de CFC) — polisiloxanos — polimetacrilato de metilo |  | B3010: |
+| da rubrica B3010: — Sucatas plásticas dos seguintes polímeros e co-polímeros não halogenados:— — álcool polivinílico — polivinilibutira — acetato de polivinilo — Resíduos curados de resinas ou produtos de condensação — Os seguintes resíduos de polímeros fluoretados [(^1^)](http://publications.europa.eu/resource/cellar/79da0037-598e-415e-bdbd-3340ddce4e27.0018.03/DOC_1#E0006):— — perfluoroetileno/propileno (FEP) — perfluoroalcoxialcanos — tetrafluoroetileno/éter perfluorovinílico (PFA) — tetrafluoroetileno/éter perfluorometilvinílico (MFA) — polifluoreto de vinilo (PVF) — polifluoreto de vinilideno (PVDF) | da rubrica B3010: — Sucatas plásticas dos seguintes polímeros e co-polímeros não halogenados:— — etileno — estireno — polipropileno — tereftalato de polietileno — acrilonitrilo — butadieno — poliacetais — poliamidas — tereftalato de polibutileno — policarbonatos — poliéteres — sulfuretos de polifenilen — polímeros acrílicos — alcanos C10-C13 (plastificante) — poliuretano (isento de CFC) — polisiloxanos — polimetacrilato de metilo |  | B3010: |
 |  | B3020 - B3130 |  | B3020 - B3130 |
 | B3140 |  |  | B3140 |
 |  | B4010 - B4030 |  | B4010 - B4030 |
@@ -592,6 +580,10 @@ A separação de dois códigos por ponto e vírgula significa que são abrangido
 |  | GN020 |  | GN020 |
 |  | GN030 |  | GN030 |
 | (^1^)Ver nota de rodapé na página 64 do Regulamento (CE) n.º 1013/2006 do Parlamento Europeu e do Conselho (JO L 190 de 12.7.2006, p. 1). |  |  |  |
+
+| a) | b) | c) | d) |
+| --- | --- | --- | --- |
+|  |  |  | B3020 |
 
 | a) | b) | c) | d) |
 | --- | --- | --- | --- |
@@ -682,7 +674,7 @@ A separação de dois códigos por ponto e vírgula significa que são abrangido
 |  |  |  | B2010 - B2020 |
 |  | da rubrica B2030: — Fibras com base cerâmica não especificadas nem incluídas noutra rubrica da presente lista |  | da rubrica B2030: — Resíduos e escórias de «cermet» (compósito cerâmica/metal) |
 |  | B2040 - B2130 |  |  |
-|  | da rubrica B3010: — Sucatas plásticas dos seguintes polímeros e co-polímeros não halogenados:— — estireno — butadieno — poliacetais — poliamidas — tereftalato de polibutileno — policarbonatos — poliéteres — sulfuretos de polifenileno — polímeros acrílicos — lcanos C10-C13 (plastificante) — polisiloxanos — polimetacrilato de metilo — polivinilibutiral — acetato de polivinilo — Os seguintes resíduos de polímeros fluoretados [(^1^)](http://publications.europa.eu/resource/cellar/6bdfb025-e23d-4bc5-9c47-550ecab38cf8.0018.03/DOC_1#E0008):— — perfluoroetileno/propileno (FEP) — perfluoroalcoxialcanos — tetrafluoroetileno/éter perfluorovinílico (PFA) — tetrafluoroetileno/éter perfluorometilvinílico (MFA) — polifluoreto de vinilo (PVF) — polifluoreto de vinilideno (PVDF) |  | da rubrica B3010 — Sucatas plásticas dos seguintes polímeros e co polímeros não halogenados:— — etileno — polipropileno — tereftalato de polietileno — acrilonitrilo — poliuretano (isento de CFC) — álcool polivinílico — Resíduos curados de resinas ou produtos de condensação |
+|  | da rubrica B3010: — Sucatas plásticas dos seguintes polímeros e co-polímeros não halogenados:— — estireno — butadieno — poliacetais — poliamidas — tereftalato de polibutileno — policarbonatos — poliéteres — sulfuretos de polifenileno — polímeros acrílicos — lcanos C10-C13 (plastificante) — polisiloxanos — polimetacrilato de metilo — polivinilibutiral — acetato de polivinilo — Os seguintes resíduos de polímeros fluoretados [(^1^)](http://publications.europa.eu/resource/cellar/79da0037-598e-415e-bdbd-3340ddce4e27.0018.03/DOC_1#E0007):— — perfluoroetileno/propileno (FEP) — perfluoroalcoxialcanos — tetrafluoroetileno/éter perfluorovinílico (PFA) — tetrafluoroetileno/éter perfluorometilvinílico (MFA) — polifluoreto de vinilo (PVF) — polifluoreto de vinilideno (PVDF) |  | da rubrica B3010 — Sucatas plásticas dos seguintes polímeros e co polímeros não halogenados:— — etileno — polipropileno — tereftalato de polietileno — acrilonitrilo — poliuretano (isento de CFC) — álcool polivinílico — Resíduos curados de resinas ou produtos de condensação |
 |  |  |  | B3020 - B3050 |
 |  | da rubrica B3060: todos os outros resíduos |  | da rubrica B3060: — Cascas, películas e outros desperdícios de cacau |
 |  |  |  | B3065 |
@@ -816,7 +808,7 @@ A separação de dois códigos por ponto e vírgula significa que são abrangido
 |  | B2080; B2090 |  |  |
 |  |  | B2100 |  |
 |  | B2110 - B2130 |  |  |
-|  | da rubrica B3010: — Sucatas plásticas de polímeros e co polímeros não halogenados — Os seguintes resíduos de polímeros fluoretados [(^1^)](http://publications.europa.eu/resource/cellar/6bdfb025-e23d-4bc5-9c47-550ecab38cf8.0018.03/DOC_1#E0009):— — perfluoroetileno/propileno (FEP) — perfluoroalcoxialcanos — tetrafluoroetileno/éter perfluorovinílico (PFA) — tetrafluoroetileno/éter perfluorometilvinílico (MFA) — polifluoreto de vinilo (PVF) — polifluoreto de vinilideno (PVDF) | da rubrica B3010: — Resíduos curados de resinas ou produtos de condensação |  |
+|  | da rubrica B3010: — Sucatas plásticas de polímeros e co polímeros não halogenados — Os seguintes resíduos de polímeros fluoretados [(^1^)](http://publications.europa.eu/resource/cellar/79da0037-598e-415e-bdbd-3340ddce4e27.0018.03/DOC_1#E0008):— — perfluoroetileno/propileno (FEP) — perfluoroalcoxialcanos — tetrafluoroetileno/éter perfluorovinílico (PFA) — tetrafluoroetileno/éter perfluorometilvinílico (MFA) — polifluoreto de vinilo (PVF) — polifluoreto de vinilideno (PVDF) | da rubrica B3010: — Resíduos curados de resinas ou produtos de condensação |  |
 |  |  | B3020 |  |
 |  | da rubrica B3030: — Resíduos (incluindo cabo, estopa e farrapos) de fibras fabricadas pelo homem — Trapos, resíduos de cordel, cordagens, corda e cabos usados e artigos fabricados com cordel, cordagens, corda e cabos têxteis já gastos | da rubrica B3030: todos os outros |  |
 |  | B3035 |  |  |
@@ -888,7 +880,7 @@ A separação de dois códigos por ponto e vírgula significa que são abrangido
 | B2020; B2030 |  |  |  |
 | da rubrica B2040: todos os outros resíduos | da rubrica B2040: — Castinas provenientes da produção de cianamida cálcica (pH < 9) — Sódio, potássio, cloretos de cálcio — Carborundum (carboneto de silício) |  |  |
 | B2060 - B2130 |  |  |  |
-| da rubrica B3010: — Os seguintes resíduos de polímeros fluoretados [(^1^)](http://publications.europa.eu/resource/cellar/6bdfb025-e23d-4bc5-9c47-550ecab38cf8.0018.03/DOC_1#E0010):— — perfluoroetileno/propileno (FEP) — perfluoroalcoxialcanos — tetrafluoroetileno/éter perfluorovinílico (PFA) — tetrafluoroetileno/éter perfluorometilvinílico (MFA) — polifluoreto de vinilo (PVF) — polifluoreto de vinilideno (PVDF) | da rubrica B3010: — Sucatas plásticas de polímeros e co polímeros não halogenados — Resíduos curados de resinas ou produtos de condensação |  |  |
+| da rubrica B3010: — Os seguintes resíduos de polímeros fluoretados [(^1^)](http://publications.europa.eu/resource/cellar/79da0037-598e-415e-bdbd-3340ddce4e27.0018.03/DOC_1#E0009):— — perfluoroetileno/propileno (FEP) — perfluoroalcoxialcanos — tetrafluoroetileno/éter perfluorovinílico (PFA) — tetrafluoroetileno/éter perfluorometilvinílico (MFA) — polifluoreto de vinilo (PVF) — polifluoreto de vinilideno (PVDF) | da rubrica B3010: — Sucatas plásticas de polímeros e co polímeros não halogenados — Resíduos curados de resinas ou produtos de condensação |  |  |
 |  | B3020 |  |  |
 |  | da rubrica B3030: todos os outros | da rubrica B3030: — Artefactos de matérias têxteis, calçado, chapéus e artefactos de uso semelhante, usados |  |
 |  | B3035 - B3065 |  |  |
