@@ -12,7 +12,9 @@ Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pe
 
 2.º São anexados à presente zona de caça vários prédios rústicos com a área de 255 ha, sitos na mesma freguesia e município.
 
-3.º Esta zona de caça, após a sua renovação e anexação dos terrenos acima referidos, ficará com a área total de 725 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+3.º Esta zona de caça, após a sua renovação e anexação dos terrenos acima referidos, ficará com a área total de 710 ha, conforme a planta anexa a esta portaria e que dela faz parte integrante.
+
+> Alterado pelo/a [Portaria n.º 1027/2010](https://diariodarepublica.pt/dr/detalhe/portaria/1027-2010-342777), publicado em 2010-10-06.
 
 4.º Esta anexação só produz efeitos relativamente a terceiros com a instalação da respectiva sinalização.
 
