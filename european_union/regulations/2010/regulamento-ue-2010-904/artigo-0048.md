@@ -1,0 +1,9 @@
+###### Artigo 48.º
+
+1. Quando a autoridade competente do Estado-Membro de estabelecimento receber um pedido de reembolso do IVA ao abrigo do artigo 5.º da Directiva 2008/9/CE, e não for aplicável o artigo 18.º dessa directiva, deve transmitir o pedido por via electrónica, no prazo de 15 dias de calendário a contar da recepção do mesmo, às autoridades competentes de cada Estado-Membro de reembolso em causa, com a confirmação de que o requerente, tal como definido no n.º 5 do artigo 2.º da Directiva 2008/9/CE, é sujeito passivo para efeitos do IVA e de que o número de identificação ou de registo fornecido por essa pessoa é válido para o período de reembolso.
+
+2. As autoridades competentes de cada Estado-Membro de reembolso notificam por via electrónica as autoridades competentes dos outros Estados-Membros de quaisquer informações que estes tenham solicitado ao abrigo do n.º 2 do artigo 9.º da Directiva 2008/9/CE. Os pormenores técnicos, incluindo uma mensagem electrónica comum para a transmissão destas informações, são fixados nos termos do n.º 2 do artigo 58.º do presente regulamento.
+
+3. As autoridades competentes de cada Estado-Membro de reembolso notificam por via electrónica as autoridades competentes dos outros Estados-Membros caso pretendam fazer uso da faculdade de exigir que o requerente apresente a descrição da actividade profissional por meio de códigos harmonizados, tal como referido no artigo 11.º da Directiva 2008/9/CE.
+
+Os códigos harmonizados a que se refere o primeiro parágrafo são fixados nos termos do n.º 2 do artigo 58.º do presente regulamento com base na classificação NACE estabelecida pelo Regulamento (CE) n.º 1893/2006 do Parlamento Europeu e do Conselho, de 20 de Dezembro de 2006, que estabelece a nomenclatura estatística das actividades económicas NACE Revisão 2 [([^8])](http://publications.europa.eu/resource/cellar/aa43e4f2-2557-4db6-b774-9e732f091a43.0006.02/DOC_1#ntr8-L_2010268PT.01000101-E0008).

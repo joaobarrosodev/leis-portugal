@@ -1,0 +1,7 @@
+###### Artigo 45.º
+
+1. A declaração com os dados referidos nos artigos 365.º e 369.º-G da Directiva 2006/112/CE deve ser apresentada por via electrónica. Os pormenores técnicos, incluindo uma mensagem electrónica comum, são fixados nos termos do n.º 2 do artigo 58.º do presente regulamento.
+
+2. O Estado-Membro de identificação transmite essas informações por via electrónica à autoridade competente do Estado-Membro de consumo em causa o mais tardar no prazo de 10 dias após o final do mês em que foi recebida a declaração. A informação prevista no segundo parágrafo do artigo 369.º-G da Directiva 2006/112/CE é também transmitida à autoridade competente do Estado-Membro de estabelecimento em causa. Os Estados-Membros que exigirem que a declaração de imposto seja expressa numa moeda nacional diferente do euro devem converter os montantes em euros utilizando a taxa de câmbio válida para a última data do período de referência. O câmbio deve ser efectuado de acordo com as taxas de câmbio desse dia publicadas pelo Banco Central Europeu ou, caso não haja publicação nesse dia, do dia de publicação seguinte. Os pormenores técnicos para a transmissão destas informações são fixados nos termos do n.º 2 do artigo 58.º do presente regulamento.
+
+3. O Estado-Membro de identificação transmite por via electrónica ao Estado-Membro de consumo as informações necessárias para associar cada pagamento à declaração fiscal trimestral correspondente.

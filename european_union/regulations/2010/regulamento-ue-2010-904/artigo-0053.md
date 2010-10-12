@@ -1,0 +1,5 @@
+###### Artigo 53.º
+
+A Comissão e os Estados-Membros devem assegurar a operacionalidade dos sistemas de comunicação e de troca de informações já existentes ou novos que sejam necessários para possibilitar as trocas de informações descritas no presente regulamento. Deve ser determinado em conformidade com o procedimento previsto no n.º 2 do artigo 58.º um acordo de nível de serviço que garanta a qualidade técnica e a quantidade dos serviços a prestar pela Comissão e pelos Estados-Membros para o funcionamento destes sistemas de comunicação e de troca de informações. A Comissão é responsável por todas as adaptações da rede CCN/CSI que sejam necessárias para permitir a troca das informações em causa entre Estados-Membros. Os Estados-Membros são responsáveis por todas as adaptações dos respectivos sistemas que sejam necessárias para permitir que essa informação seja trocada através da rede CCN/CSI.
+
+Os Estados-Membros renunciam a qualquer pedido de reembolso das despesas resultantes da aplicação do presente regulamento, com excepção, se for caso disso, dos honorários pagos a peritos.
