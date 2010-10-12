@@ -40,9 +40,13 @@
 
 ### Capítulo II — Procedimento
 
-[Artigo 13 — Apresentação dos pedidos de apoio](anexo/artigo-0013.md)
+[Artigo 13.º — Apresentação dos pedidos de apoio](anexo/artigo-0013.md)
+
+[Artigo 13.º-A — Avisos de abertura e anúncios](anexo/artigo-0013-a.md)
 
 [Artigo 14.º — Análise e decisão sobre os pedidos de apoio](anexo/artigo-0014.md)
+
+[Artigo 14.º-A — Readmissão de pedidos de apoio](anexo/artigo-0014-a.md)
 
 [Artigo 15.º — Execução e avaliação dos Programas](anexo/artigo-0015.md)
 
@@ -50,7 +54,7 @@
 
 [Artigo 17.º — Apresentação dos pedidos de pagamento](anexo/artigo-0017.md)
 
-[Artigo 18.º — Análise dos pedidos de pagamento e autorização de despesa](anexo/artigo-0018.md)
+[Artigo 18.º — Análise dos pedidos de pagamento](anexo/artigo-0018.md)
 
 [Artigo 19.º — Pagamentos](anexo/artigo-0019.md)
 

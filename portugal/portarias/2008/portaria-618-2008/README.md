@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2010-08-28 | leis-portugal (ato por identificar) |
+| 2010-10-12 | Portaria n.º 1049/2010 |

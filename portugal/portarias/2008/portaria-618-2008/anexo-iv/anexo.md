@@ -34,9 +34,9 @@
 
 4.3.3 - Medição:
 
-4.3.3.1 - Mensurável nos candidatos à selecção? Parentes?
+4.3.3.1 - Mensurável nos candidatos à selecção; parentes;
 
-4.3.3.2 - Facilidade? Custo? Idade, registos repetidos, etc.
+4.3.3.2 - Facilidade; custo; idade; registos repetidos.
 
 5 - Avaliação de esquemas alternativos:
 
@@ -107,3 +107,5 @@
 8.4 - Programação dos acasalamentos;
 
 8.5 - Utilização de marcadores genéticos.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1049/2010 - Diário da República n.º 197/2010, Série I de 2010-10-11](https://diariodarepublica.pt/dr/detalhe/portaria/1049-2010-342802), em vigor a partir de 2010-10-12.
