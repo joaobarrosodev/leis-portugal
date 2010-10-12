@@ -6,29 +6,33 @@ Assim, com fundamento no disposto no artigo 133.º do [Decreto-Lei n.º 136/96](
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
+Artigo 1.º
+
+Constituição
+
+> Aditado pelo/a [Portaria n.º 732/2010](https://diariodarepublica.pt/dr/detalhe/portaria/732-2010-2177093), publicado em 2010-10-12.
+
 1 - O Conselho Cinegético Municipal de Barrancos é constituído pelos seguintes vogais:
 
-Representantes dos caçadores:
+a) Representantes dos caçadores:
 
-José Domingos Gomes Escoval;
+i) José Domingos Gomes Escoval;
 
-José Manuel Chamorro Fernandes;
+ii) José Manuel Chamorro Fernandes;
 
-Representantes dos agricultores:
+b) Representantes dos agricultores:
 
-António Maria de Sousa Cabral Fialho;
+i) António Maria de Sousa Cabral Fialho;
 
-Luís Fernando da Moita Pinheiro;
+ii) Luís Fernando da Moita Pinheiro;
 
-Francisco Cândido Pinto Pulido;
+iii) Francisco Cândido Pinto Pulido;
 
-Autarca de freguesia:
+c) Autarca de freguesia, Luís Fialho Alcario;
 
-Luís Fialho Alcario;
+d) Representante da Autoridade Florestal Nacional, José Caimoto e Sousa.
 
-Representante dos serviços regionais do Ministério da Agricultura, do Desenvolvimento Rural e das Pescas:
-
-Domingos Fernandes Garcia.
+> Alterado pelo/a [Portaria n.º 732/2010](https://diariodarepublica.pt/dr/detalhe/portaria/732-2010-2177093), publicado em 2010-10-12.
 
 2 - Em caso de impedimento de qualquer dos vogais, pode o mesmo fazer-se representar por um substituto devidamente credenciado pela organização que representa.
 
