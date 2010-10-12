@@ -6,31 +6,33 @@ Com fundamento no disposto no artigo 154.º do [Decreto-Lei n.º 227-B/2000](htt
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
+Artigo 1.º
+
+Constituição
+
+> Aditado pelo/a [Portaria n.º 731/2010](https://diariodarepublica.pt/dr/detalhe/portaria/731-2010-2177092), publicado em 2010-10-12.
+
 1.º O Conselho Cinegético Municipal de Almodôvar é constituído pelos seguintes vogais:
 
-Representantes dos caçadores:
+a) Representantes dos caçadores:
 
-Jaime Manuel Gonçalves Murta.
+i) Jaime Manuel Gonçalves Murta;
 
-Joaquim José Estevens da Silva.
+ii) Joaquim José Estevens da Silva;
 
-Representantes dos agricultores:
+b) Representantes dos agricultores:
 
-Pedro Manuel Vale Soares Rodrigues Palma.
+i) Pedro Manuel Vale Soares Rodrigues Palma;
 
-António José Francisco da Palma.
+ii) António José Francisco da Palma;
 
-Autarca de freguesia:
+c) Autarca de freguesia, João Carlos Rodrigues;
 
-José Mário Martins Alves.
+d) Representante da Autoridade Florestal Nacional, Silvestre Manuel Valente Marques;
 
-Representante da Direcção Regional de Agricultura do Alentejo:
+e) Representante do Instituto da Conservação da Natureza e da Biodiversidade, Pedro Nuno Azeda Rocha.
 
-Luís Manuel Gomes Glória Fialho.
-
-Representante do Instituto da Conservação da Natureza:
-
-Pedro Nuno Azenha Rocha.
+> Alterado pelo/a [Portaria n.º 731/2010](https://diariodarepublica.pt/dr/detalhe/portaria/731-2010-2177092), publicado em 2010-10-12.
 
 2.º Em caso de impedimento de qualquer dos vogais, pode o mesmo fazer-se representar por um substituto devidamente credenciado pela organização que representa.
 
