@@ -10,4 +10,6 @@ a) A notificação tiver sido enviada dentro do prazo indicado no primeiro pará
 
 b) A intervenção manual proposta se limitar a anular os efeitos da operação considerada como tendo sido iniciada por erro ou de forma não intencional e não implique a anulação dos efeitos de operações posteriores relacionadas com as mesmas licenças ou unidades de Quioto.
 
+2-A. Se o administrador de um registo tiver iniciado, de forma não intencional ou por erro, uma atribuição ao abrigo do artigo 46.º que tenha resultado na atribuição de licenças a uma instalação que já não estava em funcionamento no momento da operação de atribuição, a autoridade competente pode comunicar o seu pedido ao administrador central para proceder a uma intervenção manual a fim de reverter a operação nos prazos previstos no n.º 2.
+
 3. O administrador de registo não pode anular operações nos termos do artigo 52.º e 53.º se, em resultado dessa anulação, um operador passar a ser considerado como não-conforme em relação a um ano anterior.

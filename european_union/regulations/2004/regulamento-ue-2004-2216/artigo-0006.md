@@ -9,3 +9,5 @@ O administrador central activará o elo de comunicação após a conclusão bem 
 3. A Comissão pode dar instruções ao administrador central para que suspenda temporariamente um processo referido nos anexos VIII ou IX iniciado por um registo se esse processo não estiver a ser executado em conformidade com os artigos 32.º a 37.º
 
 A Comissão pode dar instruções ao administrador central para que suspenda temporariamente o elo de comunicação entre um registo e o diário independente de operações da Comunidade ou para que suspenda todos ou alguns dos processos referidos nos anexos VIII e IX, se o registo em causa não for operado e mantido em conformidade com o disposto no presente regulamento.
+
+4. O administrador central pode estabelecer um elo de comunicação restrita entre o DIOC e o registo de um país em fase de adesão, com vista a permitir a esses registos comunicarem com o diário independente de operações da CQNUAC por intermédio do DIOC e registarem dados de emissões verificadas de operadores no DIOC. Esses registos devem completar com êxito todos os ensaios e procedimentos de inicialização exigidos para os registos.

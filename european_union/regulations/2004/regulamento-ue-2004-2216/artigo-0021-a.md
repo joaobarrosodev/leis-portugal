@@ -1,0 +1,9 @@
+###### Artigo 21.º-A — Encerramento de contas e remoção do representante autorizado do registo por iniciativa do administrador
+
+1. Se a situação que deu origem à suspensão do acesso a contas nos termos estabelecidos do artigo 67.º não tiver sido resolvida num período razoável de tempo, apesar de notificações repetidas, a autoridade competente pode dar instruções ao administrador do registo para proceder ao encerramento dessas contas de depósito pessoais cujo acesso está suspenso.
+
+2. O titular da conta pode opor-se, no prazo de 30 dias de calendário, ao encerramento da sua conta em conformidade com o estabelecido no n.º 1 junto da autoridade competente, a qual deve dar instruções ao administrador do registo para restabelecer a conta ou confirmar o encerramento em decisão fundamentada.
+
+3. Se o saldo de licenças ou unidades de Quioto numa conta a encerrar pelo administrador do registo após a suspensão ao abrigo do estabelecido no artigo 67.º, n.º 1, for positivo, o administrador do registo deve primeiro solicitar ao titular da conta que indique outra conta administrada pelo mesmo administrador para a qual as licenças ou unidades de Quioto em causa devem ser depois transferidas. Se o titular da conta não responder ao pedido do administrador no prazo de 40 dias úteis, o administrador pode transferir as licenças ou unidades de Quioto para a sua conta nacional de depósito de licenças.
+
+4. Se houver um saldo positivo de licenças ou unidades de Quioto numa conta que foi suspensa em conformidade com o estabelecido no artigo 67.º, n.º 1-B, a autoridade competente pode exigir nas suas instruções, em conformidade com o estabelecido no n.º 1, que essas licenças ou unidades de Quioto sejam imediatamente transferidas para a conta nacional de depósito de licenças e a conta de depósito de Parte PQ relevantes.

@@ -78,6 +78,8 @@
 
 [Artigo 21.º — Encerramento de contas de depósito pessoais](artigo-0021.md)
 
+[Artigo 21.º-A — Encerramento de contas e remoção do representante autorizado do registo por iniciativa do administrador](artigo-0021-a.md)
+
 [Artigo 22.º — Notificação](artigo-0022.md)
 
 [Artigo 23.º — Representantes autorizados](artigo-0023.md)
@@ -140,22 +142,6 @@
 
 ## OPERAÇÕES
 
-## SECÇÃO 1
-
-## Atribuição e emissão de licenças para o período 2005-2007
-
-[Artigo 38.º — Tabela relativa ao plano nacional de atribuição para o período 2005-2007](artigo-0038.md)
-
-[Artigo 39.º — Emissão de licenças](artigo-0039.md)
-
-[Artigo 40.º — Atribuição de licenças a operadores](artigo-0040.md)
-
-[Artigo 41.º — Devolução de licenças por ordem da autoridade competente](artigo-0041.md)
-
-[Artigo 42.º — Atribuição de licenças a novos intervenientes](artigo-0042.md)
-
-[Artigo 43.º — Emissão de licenças de força maior](artigo-0043.md)
-
 ## SECÇÃO 2
 
 ## Atribuição e emissão de licenças para o período 2008-2012 e períodos de cinco anos subsequentes
@@ -194,8 +180,6 @@
 
 [Artigo 53.º — Utilização de RCE e URE](artigo-0053.md)
 
-[Artigo 54.º — Devolução de licenças de força maior](artigo-0054.md)
-
 [Artigo 55.º — Cálculo dos valores relativos ao estado de conformidade](artigo-0055.md)
 
 [Artigo 56.º — Indicação de valores na tabela «Estado de conformidade»](artigo-0056.md)
@@ -206,17 +190,7 @@
 
 ## Anulação e retirada
 
-[Artigo 58.º — Anulação e retirada de licenças devolvidas e licenças de força maior para o período 2005-2007](artigo-0058.md)
-
 [Artigo 59.º — Anulação e retirada de licenças devolvidas para o período 2008-2012 e períodos subsequentes](artigo-0059.md)
-
-## SECÇÃO 7
-
-## Anulação e substituição
-
-[Artigo 60.º — Anulação e substituição de licenças emitidas para o período 2005-2007](artigo-0060.md)
-
-[Artigo 61.º — Anulação e substituição de licenças emitidas para o período 2008-2012 e períodos subsequentes](artigo-0061.md)
 
 ## SECÇÃO 8
 
@@ -320,7 +294,11 @@
 
 ## ANEXO IV
 
-[Informações relativas às contas referidas nos n.^os^ 1, 3 e 4 do artigo 11.º e às contas de depósito pessoais a fornecer ao administrador de registo](anexo-iv/informacoes-relativas-as-contas-referidas-nos-n-os-1-3-e-4-d.md)
+[Informações relativas às contas de depósito pessoais a fornecer ao administrador do registo](anexo-iv/informacoes-relativas-as-contas-de-deposito-pessoais-a-forne.md)
+
+## ANEXO IV-A
+
+[Informações relativas aos representantes autorizados e aos representantes autorizados adicionais a fornecer ao administrador do registo](anexo-iv-a/informacoes-relativas-aos-representantes-autorizados-e-aos-r.md)
 
 ## ANEXO V
 
@@ -478,16 +456,16 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/421eabe9-234a-4049-bd6f-9a83e76a2e5d.0018.04/DOC_1#src.E0001)) JO L 275 de 25.10.2003, p. 32.
+> ([^1^](http://publications.europa.eu/resource/cellar/2c5f13c1-8759-44d7-be1f-f372e8af986a.0018.04/DOC_1#src.E0001)) JO L 275 de 25.10.2003, p. 32.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/421eabe9-234a-4049-bd6f-9a83e76a2e5d.0018.04/DOC_1#src.E0002)) JO L 49 de 19.2.2004, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/2c5f13c1-8759-44d7-be1f-f372e8af986a.0018.04/DOC_1#src.E0002)) JO L 49 de 19.2.2004, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/421eabe9-234a-4049-bd6f-9a83e76a2e5d.0018.04/DOC_1#src.E0003)) JO L 41 de 14.2.2003, p. 26.
+> ([^3^](http://publications.europa.eu/resource/cellar/2c5f13c1-8759-44d7-be1f-f372e8af986a.0018.04/DOC_1#src.E0003)) JO L 41 de 14.2.2003, p. 26.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/421eabe9-234a-4049-bd6f-9a83e76a2e5d.0018.04/DOC_1#src.E0004)) JO L 281 de 23.11.1995, p. 31.
+> ([^4^](http://publications.europa.eu/resource/cellar/2c5f13c1-8759-44d7-be1f-f372e8af986a.0018.04/DOC_1#src.E0004)) JO L 281 de 23.11.1995, p. 31.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/421eabe9-234a-4049-bd6f-9a83e76a2e5d.0018.04/DOC_1#src.E0005)) JO L 201 de 31.7.2002, p. 37.
+> ([^5^](http://publications.europa.eu/resource/cellar/2c5f13c1-8759-44d7-be1f-f372e8af986a.0018.04/DOC_1#src.E0005)) JO L 201 de 31.7.2002, p. 37.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/421eabe9-234a-4049-bd6f-9a83e76a2e5d.0018.04/DOC_1#src.E0006)) JO L 8 de 12.1.2001, p. 1.
+> ([^6^](http://publications.europa.eu/resource/cellar/2c5f13c1-8759-44d7-be1f-f372e8af986a.0018.04/DOC_1#src.E0006)) JO L 8 de 12.1.2001, p. 1.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/421eabe9-234a-4049-bd6f-9a83e76a2e5d.0018.04/DOC_1#src.E0007)) JO L 316 de 16.11.2006, p. 12.
+> ([^7^](http://publications.europa.eu/resource/cellar/2c5f13c1-8759-44d7-be1f-f372e8af986a.0018.04/DOC_1#src.E0007)) JO L 316 de 16.11.2006, p. 12.
