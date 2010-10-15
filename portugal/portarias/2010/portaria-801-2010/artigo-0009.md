@@ -6,7 +6,7 @@ a) A idoneidade do requerente, a qual, no caso de se tratar de pessoa colectiva,
 
 b) A idoneidade profissional do enfermeiro responsável e demais pessoal;
 
-c) O cumprimento dos requisitos que permitam a garantia da qualidade técnica dos cuidados e tratamentos a prestar, bem como dos equipamentos de que ficarão dotados.
+c) O cumprimento dos requisitos que permitam a garantia da qualidade técnica dos cuidados a prestar, bem como dos equipamentos de que ficarão dotados.
 
 2 - Para efeitos do disposto no presente diploma, são consideradas idóneas as pessoas relativamente às quais se não verifique algum dos seguintes impedimentos:
 
@@ -17,3 +17,5 @@ b) Condenação, com trânsito em julgado, qualquer que tenha sido a natureza do
 c) Inibição do exercício da actividade profissional pela respectiva Ordem ou associação profissional durante o período determinado.
 
 3 - O disposto no número anterior deixa de produzir efeitos após reabilitação ou pelo decurso do prazo de interdição fixado pela decisão condenatória.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1056-A/2010 - Diário da República n.º 200/2010, 1º Suplemento, Série I de 2010-10-14](https://diariodarepublica.pt/dr/detalhe/portaria/1056-a-2010-359557), em vigor a partir de 2010-10-15

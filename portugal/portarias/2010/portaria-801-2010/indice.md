@@ -52,11 +52,13 @@
 
 ### Capítulo VI — Disposições finais
 
-[Artigo 20.º — Outros serviços de acção médica](artigo-0020.md)
+[Artigo 20.º — Outros serviços de saúde](artigo-0020.md)
 
 [Artigo 21.º — Livro de reclamações](artigo-0021.md)
 
 [Artigo 22.º — Início de vigência](artigo-0022.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — (a que se refere o artigo 19.º)](anexo-i/anexo.md)
 
