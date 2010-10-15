@@ -18,8 +18,8 @@
 | Porto di Voltri (Voltri) | HC(2), NHC-NT(2) |  |  |  |  |
 | Ponte Paleocapa | NHC-NT(6) |  |  |  |  |
 | Genova | IT GOA 4 | A |  | HC(2), NHC(2) | O |
-| [▼M2](http://publications.europa.eu/resource/celex/32009D0870) |  |  |  |  |  |
-| Gioia Tauro | IT GIT 1 | P |  | HC(2), NHC-NT(2) |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32010D0617) |  |  |  |  |  |
+| Gioia Tauro | IT GIT 1 | P |  | HC, NHC-NT |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | La Spezia | IT SPE 1 | P |  | HC, NHC | U, E |
 | Livorno-Pisa | IT LIV 1 | P | Porto Commerciale | HC, NHC-NT |  |
@@ -40,17 +40,19 @@
 | Palermo (*) | IT PMO 4 | A |  | HC-T (*) |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Palermo | IT PMO 1 | P |  | HC |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32010D0617) |  |  |  |  |  |
 | Ravenna | IT RAN 1 | P | Sapir 1 | NHC-NT(6) |  |
 | TCR | HC-T(FR)(2), HC-NT(2), NHC-NT(2) |  |  |  |  |
 | Setramar | NHC-NT(4) |  |  |  |  |
-| Docks Cereali | NHC-NT |  |  |  |  |
+| Docks Cereali(*) | NHC-NT(*) |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Reggio Calabria (*) | IT REG 1 | P |  | HC (*), NHC (*) |  |
 | [▼M3](http://publications.europa.eu/resource/celex/32010D0277) |  |  |  |  |  |
 | Reggio Calabria (*) | IT REG 4 | A |  | HC (*), NHC (*) |  |
-| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
-| Roma-Fiumicino | IT FCO 4 | A | Alitalia | HC(2), NHC-NT(2) | O(14) |
-| Cargo City ADR | HC, NHC |  |  |  |  |
-| Isola Veterinaria |  | U, E, O |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32010D0617) |  |  |  |  |  |
+| Roma-Fiumicino | IT FCO 4 | A | Nuova Alitalia | HC(2), NHC-NT(2) | O(14) |
+| Argol S.P.A. | HC, NHC |  |  |  |  |
+| Isola Veterinaria ADR |  | U, E, O |  |  |  |
 | [▼M3](http://publications.europa.eu/resource/celex/32010D0277) |  |  |  |  |  |
 | Rimini (*) | IT RMI 4 | A |  | HC(2) (*), NHC(2) (*) |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |

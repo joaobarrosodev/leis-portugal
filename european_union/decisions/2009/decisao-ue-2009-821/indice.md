@@ -222,7 +222,51 @@
 
 [ЦЕНТРАЛНА ЕДИНИЦА – CENTRINIS VIENETAS – ÚSTŘEDNÍ JEDNOTKA – KÖZPONTI EGYSÉG – CENTRALENHED – UNITÀ ĊENTRALI – ZENTRALE EINHEIT – CENTRALE EENHEID – KESKASUTUS – JEDNOSTKA CENTRALNA – ΚΕΝΤΡΙΚΗ ΜΟΝΑΔΑ – UNIDADE CENTRAL – CENTRAL UNIT – UNITATE CENTRALĂ – UNIDAD CENTRAL – ÚSTREDNÁ JEDNOTKA – UNITÉ CENTRALE – GLAVNI URAD – UNITÀ CENTRALE – KESKUSYKSIKKÖ – CENTRĀLĀ VIENĪBA – CENTRALENHET](anexo-ii/centrinis-vienetas-ustredni-jednotka-kozponti-egyseg-central-10.md)
 
-[ЛОКАЛНА ЕДИНИЦА – VIETINIAI VIENETAI – MÍSTNÍ JEDNOTKA – HELYI EGYSÉGEK – LOKALE ENHEDER – UNITÀ LOKALI – ÖRTLICHE EINHEITEN – LOKALE EENHEDEN – KOHALIK ASUTUS – JEDNOSTKA LOKALNA – ΤΟΠΙΚΕΣ ΜΟΝΑΔΕΣ – UNIDADES LOCAIS – LOCAL UNITS – UNITĂȚI LOCALE – UNIDADES LOCALES – MIESTNA JEDNOTKA – UNITÉS LOCALES – OBMOČNA ENOTA – UNITÀ LOCALI – PAIKALLISET YKSIKÖT – LOKĀLĀ VIENĪBA – LOKALA ENHETER](anexo-ii/vietiniai-vienetai-mistni-jednotka-helyi-egysegek-lokale-enh-6.md)
+#### ЛОКАЛНА ЕДИНИЦА – VIETINIAI VIENETAI – MÍSTNÍ JEDNOTKA – HELYI EGYSÉGEK – LOKALE ENHEDER – UNITÀ LOKALI – ÖRTLICHE EINHEITEN – LOKALE EENHEDEN – KOHALIK ASUTUS – JEDNOSTKA LOKALNA – ΤΟΠΙΚΕΣ ΜΟΝΑΔΕΣ – UNIDADES LOCAIS – LOCAL UNITS – UNITĂȚI LOCALE – UNIDADES LOCALES – MIESTNA JEDNOTKA – UNITÉS LOCALES – OBMOČNA ENOTA – UNITÀ LOCALI – PAIKALLISET YKSIKÖT – LOKĀLĀ VIENĪBA – LOKALA ENHETER
+
+[FR00001 ALSACE](anexo-ii/fr00001-alsace.md)
+
+[FR00002 AQUITAINE](anexo-ii/fr00002-aquitaine.md)
+
+[FR00003 AUVERGNE](anexo-ii/fr00003-auvergne.md)
+
+[FR00004 BASSE-NORMANDIE](anexo-ii/fr00004-basse-normandie.md)
+
+[FR00005 BOURGOGNE](anexo-ii/fr00005-bourgogne.md)
+
+[FR00006 BRETAGNE](anexo-ii/fr00006-bretagne.md)
+
+[FR00007 CENTRE](anexo-ii/fr00007-centre.md)
+
+[FR00008 CHAMPAGNE-ARDENNE](anexo-ii/fr00008-champagne-ardenne.md)
+
+[FR00009 CORSE](anexo-ii/fr00009-corse.md)
+
+[FR00010 FRANCHE-COMTÉ](anexo-ii/fr00010-franche-comte.md)
+
+[FR00011 HAUTE-NORMANDIE](anexo-ii/fr00011-haute-normandie.md)
+
+[FR00012 ÎLE-DE-FRANCE](anexo-ii/fr00012-ile-de-france.md)
+
+[FR00013 LANGUEDOC ROUSSILLON](anexo-ii/fr00013-languedoc-roussillon.md)
+
+[FR00014 LIMOUSIN](anexo-ii/fr00014-limousin.md)
+
+[FR00015 LORRAINE](anexo-ii/fr00015-lorraine.md)
+
+[FR00016 MIDI-PYRÉNÉES](anexo-ii/fr00016-midi-pyrenees.md)
+
+[FR00017 NORD-PAS-DE-CALAIS](anexo-ii/fr00017-nord-pas-de-calais.md)
+
+[FR00018 PAYS-DE-LA-LOIRE](anexo-ii/fr00018-pays-de-la-loire.md)
+
+[FR00019 PICARDIE](anexo-ii/fr00019-picardie.md)
+
+[FR00020 POITOU-CHARENTES](anexo-ii/fr00020-poitou-charentes.md)
+
+[FR00021 PROVINCE-ALPES-CÔTE-D’AZUR](anexo-ii/fr00021-province-alpes-cote-dazur.md)
+
+[FR00022 RHÔNE-ALPES](anexo-ii/fr00022-rhone-alpes.md)
 
 ### Страна: ИТАЛИЯ – Šalis: ITALIJA – Země: ITÁLIE – Ország: OLASZORSZÁG – Land: ITALIEN – Pajjiż: ITALJA – Land: ITALIEN – Land: ITALIË – Riik: ITAALIA – Kraj: WŁOCHY – Χώρα: ΙΤΑΛIA– País: ITÁLIA – Country: ITALY – Țara: ITALIA – País: ITALIA – Krajina: TALIANSKO – Pays: ITALIE – Država: ITALIJA – Paese: ITALIA – Maa: ITALIA – Valsts: ITĀLIJA – Land: ITALIEN
 
@@ -274,37 +318,37 @@
 
 [ЦЕНТРАЛНА ЕДИНИЦА – CENTRINIS VIENETAS – ÚSTŘEDNÍ JEDNOTKA – KÖZPONTI EGYSÉG – CENTRALENHED – UNITÀ ĊENTRALI – ZENTRALE EINHEIT – CENTRALE EENHEID – KESKASUTUS – JEDNOSTKA CENTRALNA – ΚΕΝΤΡΙΚΗ ΜΟΝΑΔΑ – UNIDADE CENTRAL – CENTRAL UNIT – UNITATE CENTRALĂ – UNIDAD CENTRAL – ÚSTREDNÁ JEDNOTKA – UNITÉ CENTRALE – GLAVNI URAD – UNITÀ CENTRALE – KESKUSYKSIKKÖ – CENTRĀLĀ VIENĪBA – CENTRALENHET](anexo-ii/centrinis-vienetas-ustredni-jednotka-kozponti-egyseg-central-12.md)
 
-[ЛОКАЛНА ЕДИНИЦА – VIETINIAI VIENETAI – MÍSTNÍ JEDNOTKA – HELYI EGYSÉGEK – LOKALE ENHEDER – UNITÀ LOKALI – ÖRTLICHE EINHEITEN – LOKALE EENHEDEN – KOHALIK ASUTUS – JEDNOSTKA LOKALNA – ΤΟΠΙΚΕΣ ΜΟΝΑΔΕΣ – UNIDADES LOCAIS – LOCAL UNITS – UNITĂȚI LOCALE – UNIDADES LOCALES – MIESTNA JEDNOTKA – UNITÉS LOCALES – OBMOČNA ENOTA – UNITÀ LOCALI – PAIKALLISET YKSIKÖT – LOKĀLĀ VIENĪBA – LOKALA ENHETER](anexo-ii/vietiniai-vienetai-mistni-jednotka-helyi-egysegek-lokale-enh-7.md)
+[ЛОКАЛНА ЕДИНИЦА – VIETINIAI VIENETAI – MÍSTNÍ JEDNOTKA – HELYI EGYSÉGEK – LOKALE ENHEDER – UNITÀ LOKALI – ÖRTLICHE EINHEITEN – LOKALE EENHEDEN – KOHALIK ASUTUS – JEDNOSTKA LOKALNA – ΤΟΠΙΚΕΣ ΜΟΝΑΔΕΣ – UNIDADES LOCAIS – LOCAL UNITS – UNITĂȚI LOCALE – UNIDADES LOCALES – MIESTNA JEDNOTKA – UNITÉS LOCALES – OBMOČNA ENOTA – UNITÀ LOCALI – PAIKALLISET YKSIKÖT – LOKĀLĀ VIENĪBA – LOKALA ENHETER](anexo-ii/vietiniai-vienetai-mistni-jednotka-helyi-egysegek-lokale-enh-6.md)
 
 ### Страна: ЛАТВИЯ – Šalis: LATVIJA – Země: LOTYŠSKO – Ország: LETTORSZÁG – Land: LETLAND – Pajjiż: LATVJA – Land: LETTLAND – Land: LETLAND – Riik: LÄTI – Kraj: ŁOTWA – Χώρα: ΛΕΤΤΟΝIA– País: LETÓNIA – Country: LATVIA – Țara: LETONIA – País: LETONIA – Krajina: LOTYŠSKO – Pays: LETTONIE – Država: LATVIJA – Paese: LETTONIA – Maa: LATVIA – Valsts: LATVIJA – Land: LETTLAND
 
 [ЦЕНТРАЛНА ЕДИНИЦА – CENTRINIS VIENETAS – ÚSTŘEDNÍ JEDNOTKA – KÖZPONTI EGYSÉG – CENTRALENHED – UNITÀ ĊENTRALI – ZENTRALE EINHEIT – CENTRALE EENHEID – KESKASUTUS – JEDNOSTKA CENTRALNA – ΚΕΝΤΡΙΚΗ ΜΟΝΑΔΑ – UNIDADE CENTRAL – CENTRAL UNIT – UNITATE CENTRALĂ – UNIDAD CENTRAL – ÚSTREDNÁ JEDNOTKA – UNITÉ CENTRALE – GLAVNI URAD – UNITÀ CENTRALE – KESKUSYKSIKKÖ – CENTRĀLĀ VIENĪBA – CENTRALENHET](anexo-ii/centrinis-vienetas-ustredni-jednotka-kozponti-egyseg-central-13.md)
 
-[ЛОКАЛНА ЕДИНИЦА – VIETINIAI VIENETAI – MÍSTNÍ JEDNOTKA – HELYI EGYSÉGEK – LOKALE ENHEDER – UNITÀ LOKALI – ÖRTLICHE EINHEITEN – LOKALE EENHEDEN – KOHALIK ASUTUS – JEDNOSTKA LOKALNA – ΤΟΠΙΚΕΣ ΜΟΝΑΔΕΣ – UNIDADES LOCAIS – LOCAL UNITS – UNITĂȚI LOCALE – UNIDADES LOCALES – MIESTNA JEDNOTKA – UNITÉS LOCALES – OBMOČNA ENOTA – UNITÀ LOCALI – PAIKALLISET YKSIKÖT – LOKĀLĀ VIENĪBA – LOKALA ENHETER](anexo-ii/vietiniai-vienetai-mistni-jednotka-helyi-egysegek-lokale-enh-8.md)
+[ЛОКАЛНА ЕДИНИЦА – VIETINIAI VIENETAI – MÍSTNÍ JEDNOTKA – HELYI EGYSÉGEK – LOKALE ENHEDER – UNITÀ LOKALI – ÖRTLICHE EINHEITEN – LOKALE EENHEDEN – KOHALIK ASUTUS – JEDNOSTKA LOKALNA – ΤΟΠΙΚΕΣ ΜΟΝΑΔΕΣ – UNIDADES LOCAIS – LOCAL UNITS – UNITĂȚI LOCALE – UNIDADES LOCALES – MIESTNA JEDNOTKA – UNITÉS LOCALES – OBMOČNA ENOTA – UNITÀ LOCALI – PAIKALLISET YKSIKÖT – LOKĀLĀ VIENĪBA – LOKALA ENHETER](anexo-ii/vietiniai-vienetai-mistni-jednotka-helyi-egysegek-lokale-enh-7.md)
 
 ### Страна: ЛИТВА – Šalis: LIETUVA – Země: LITVA – Ország: LITVÁNIA – Land: LITAUEN – Pajjiż: LITWANJA – Land: LITAUEN – Land: LITOUWEN – Riik: LEEDU – Kraj: LITWA – Χώρα: ΛΙΘΟΥΑΝIA – País: LITUÂNIA – Country: LITHUANIA – Țara: LITUANIA – País: LITUANIA – Krajina: LITVA – Pays: LITUANIE – Država: LITVA – Paese: LITUANIA – Maa: LIETTUA – Valsts: LIETUVA – Land: LITAUEN
 
 [ЦЕНТРАЛНА ЕДИНИЦА – CENTRINIS VIENETAS – ÚSTŘEDNÍ JEDNOTKA – KÖZPONTI EGYSÉG – CENTRALENHED – UNITÀ ĊENTRALI – ZENTRALE EINHEIT – CENTRALE EENHEID – KESKASUTUS – JEDNOSTKA CENTRALNA – ΚΕΝΤΡΙΚΗ ΜΟΝΑΔΑ – UNIDADE CENTRAL – CENTRAL UNIT – UNITATE CENTRALĂ – UNIDAD CENTRAL – ÚSTREDNÁ JEDNOTKA – UNITÉ CENTRALE – GLAVNI URAD – UNITÀ CENTRALE – KESKUSYKSIKKÖ – CENTRĀLĀ VIENĪBA – CENTRALENHET](anexo-ii/centrinis-vienetas-ustredni-jednotka-kozponti-egyseg-central-14.md)
 
-[ЛОКАЛНА ЕДИНИЦА – VIETINIAI VIENETAI – MÍSTNÍ JEDNOTKA – HELYI EGYSÉGEK – LOKALE ENHEDER – UNITÀ LOKALI – ÖRTLICHE EINHEITEN – LOKALE EENHEDEN – KOHALIK ASUTUS – JEDNOSTKA LOKALNA – ΤΟΠΙΚΕΣ ΜΟΝΑΔΕΣ – UNIDADES LOCAIS – LOCAL UNITS – UNITĂȚI LOCALE – UNIDADES LOCALES – MIESTNA JEDNOTKA – UNITÉS LOCALES – OBMOČNA ENOTA – UNITÀ LOCALI – PAIKALLISET YKSIKÖT – LOKĀLĀ VIENĪBA – LOKALA ENHETER](anexo-ii/vietiniai-vienetai-mistni-jednotka-helyi-egysegek-lokale-enh-9.md)
+[ЛОКАЛНА ЕДИНИЦА – VIETINIAI VIENETAI – MÍSTNÍ JEDNOTKA – HELYI EGYSÉGEK – LOKALE ENHEDER – UNITÀ LOKALI – ÖRTLICHE EINHEITEN – LOKALE EENHEDEN – KOHALIK ASUTUS – JEDNOSTKA LOKALNA – ΤΟΠΙΚΕΣ ΜΟΝΑΔΕΣ – UNIDADES LOCAIS – LOCAL UNITS – UNITĂȚI LOCALE – UNIDADES LOCALES – MIESTNA JEDNOTKA – UNITÉS LOCALES – OBMOČNA ENOTA – UNITÀ LOCALI – PAIKALLISET YKSIKÖT – LOKĀLĀ VIENĪBA – LOKALA ENHETER](anexo-ii/vietiniai-vienetai-mistni-jednotka-helyi-egysegek-lokale-enh-8.md)
 
 ### Страна: ЛЮКСЕМБУРГ – Šalis: LIUKSEMBURGAS – Země: LUCEMBURSKO – Ország: LUXEMBURG – Land: LUXEMBOURG – Pajjiż: LUSSEMBURGU – Land: LUXEMBURG – Land: LUXEMBURG – Riik: LUKSEMBURG – Kraj: LUKSEMBURG – Χώρα: ΛΟΥΞΕΜΒΟΥΡΓΟ – País: LUXEMBURGO – Country: LUXEMBOURG – Țara: LUXEMBURG – País: LUXEMBURGO – Krajina: LUXEMBURSKO – Pays: LUXEMBOURG – Država: LUKSEMBURG – Paese: LUSSEMBURGO – Maa: LUXEMBURG – Valsts: LUKSEMBURGA – Land: LUXEMBURG
 
 [ЦЕНТРАЛНА ЕДИНИЦА – CENTRINIS VIENETAS – ÚSTŘEDNÍ JEDNOTKA – KÖZPONTI EGYSÉG – CENTRALENHED – UNITÀ ĊENTRALI – ZENTRALE EINHEIT – CENTRALE EENHEID – KESKASUTUS – JEDNOSTKA CENTRALNA – ΚΕΝΤΡΙΚΗ ΜΟΝΑΔΑ – UNIDADE CENTRAL – CENTRAL UNIT – UNITATE CENTRALĂ – UNIDAD CENTRAL – ÚSTREDNÁ JEDNOTKA – UNITÉ CENTRALE – GLAVNI URAD – UNITÀ CENTRALE – KESKUSYKSIKKÖ – CENTRĀLĀ VIENĪBA – CENTRALENHET](anexo-ii/centrinis-vienetas-ustredni-jednotka-kozponti-egyseg-central-15.md)
 
-[ЛОКАЛНА ЕДИНИЦА – VIETINIAI VIENETAI – MÍSTNÍ JEDNOTKA – HELYI EGYSÉGEK – LOKALE ENHEDER – UNITÀ LOKALI – ÖRTLICHE EINHEITEN – LOKALE EENHEDEN – KOHALIK ASUTUS – JEDNOSTKA LOKALNA – ΤΟΠΙΚΕΣ ΜΟΝΑΔΕΣ – UNIDADES LOCAIS – LOCAL UNITS – UNITĂȚI LOCALE – UNIDADES LOCALES – MIESTNA JEDNOTKA – UNITÉS LOCALES – OBMOČNA ENOTA – UNITÀ LOCALI – PAIKALLISET YKSIKÖT – LOKĀLĀ VIENĪBA – LOKALA ENHETER](anexo-ii/vietiniai-vienetai-mistni-jednotka-helyi-egysegek-lokale-enh-10.md)
+[ЛОКАЛНА ЕДИНИЦА – VIETINIAI VIENETAI – MÍSTNÍ JEDNOTKA – HELYI EGYSÉGEK – LOKALE ENHEDER – UNITÀ LOKALI – ÖRTLICHE EINHEITEN – LOKALE EENHEDEN – KOHALIK ASUTUS – JEDNOSTKA LOKALNA – ΤΟΠΙΚΕΣ ΜΟΝΑΔΕΣ – UNIDADES LOCAIS – LOCAL UNITS – UNITĂȚI LOCALE – UNIDADES LOCALES – MIESTNA JEDNOTKA – UNITÉS LOCALES – OBMOČNA ENOTA – UNITÀ LOCALI – PAIKALLISET YKSIKÖT – LOKĀLĀ VIENĪBA – LOKALA ENHETER](anexo-ii/vietiniai-vienetai-mistni-jednotka-helyi-egysegek-lokale-enh-9.md)
 
 ### Страна: УНГАРИЯ – Šalis: VENGRIJA – Země: MAĎARSKO – Ország: MAGYARORSZÁG – Land: UNGARN – Pajjiż: UNGERIJA – Land: UNGARN – Land: HONGARIJE – Riik: UNGARI – Kraj: WĘGRY – Χώρα: ΟΥΓΓΑΡIA– País: HUNGRIA – Country: HUNGARY – Țara: UNGARIA – País: HUNGRÍA – Krajina: MAĎARSKO – Pays: HONGRIE – Država: MADŽARSKA – Paese: UNGHERIA – Maa: UNKARI – Valsts: UNGĀRIJA – Land: UNGERN
 
 [ЦЕНТРАЛНА ЕДИНИЦА – CENTRINIS VIENETAS – ÚSTŘEDNÍ JEDNOTKA – KÖZPONTI EGYSÉG – CENTRALENHED – UNITÀ ĊENTRALI – ZENTRALE EINHEIT – CENTRALE EENHEID – KESKASUTUS – JEDNOSTKA CENTRALNA – ΚΕΝΤΡΙΚΗ ΜΟΝΑΔΑ – UNIDADE CENTRAL – CENTRAL UNIT – UNITATE CENTRALĂ – UNIDAD CENTRAL – ÚSTREDNÁ JEDNOTKA – UNITÉ CENTRALE – GLAVNI URAD – UNITÀ CENTRALE – KESKUSYKSIKKÖ – CENTRĀLĀ VIENĪBA – CENTRALENHET](anexo-ii/centrinis-vienetas-ustredni-jednotka-kozponti-egyseg-central-16.md)
 
-[ЛОКАЛНА ЕДИНИЦА – VIETINIAI VIENETAI – MÍSTNÍ JEDNOTKA – HELYI EGYSÉGEK – LOKALE ENHEDER – UNITÀ LOKALI – ÖRTLICHE EINHEITEN – LOKALE EENHEDEN – KOHALIK ASUTUS – JEDNOSTKA LOKALNA – ΤΟΠΙΚΕΣ ΜΟΝΑΔΕΣ – UNIDADES LOCAIS – LOCAL UNITS – UNITĂȚI LOCALE – UNIDADES LOCALES – MIESTNA JEDNOTKA – UNITÉS LOCALES – OBMOČNA ENOTA – UNITÀ LOCALI – PAIKALLISET YKSIKÖT – LOKĀLĀ VIENĪBA – LOKALA ENHETER](anexo-ii/vietiniai-vienetai-mistni-jednotka-helyi-egysegek-lokale-enh-11.md)
+[ЛОКАЛНА ЕДИНИЦА – VIETINIAI VIENETAI – MÍSTNÍ JEDNOTKA – HELYI EGYSÉGEK – LOKALE ENHEDER – UNITÀ LOKALI – ÖRTLICHE EINHEITEN – LOKALE EENHEDEN – KOHALIK ASUTUS – JEDNOSTKA LOKALNA – ΤΟΠΙΚΕΣ ΜΟΝΑΔΕΣ – UNIDADES LOCAIS – LOCAL UNITS – UNITĂȚI LOCALE – UNIDADES LOCALES – MIESTNA JEDNOTKA – UNITÉS LOCALES – OBMOČNA ENOTA – UNITÀ LOCALI – PAIKALLISET YKSIKÖT – LOKĀLĀ VIENĪBA – LOKALA ENHETER](anexo-ii/vietiniai-vienetai-mistni-jednotka-helyi-egysegek-lokale-enh-10.md)
 
 ### Страна: МАЛТА – Šalis: MALTA – Země: MALTA – Ország: MÁLTA – Land: MALTA – Pajjiż: MALTA – Land: MALTA – Land: MALTA – Riik: MALTA – Kraj: MALTA – Χώρα: ΜAΛΤΑ – País: MALTA – Country: MALTA – Țara: MALTA – País: MALTA – Krajina: MALTA – Pays: MALTE – Država: MALTA – Paese: MALTA – Maa: MALTA – Valsts: MALTA – Land: MALTA
 
 [ЦЕНТРАЛНА ЕДИНИЦА – CENTRINIS VIENETAS – ÚSTŘEDNÍ JEDNOTKA – KÖZPONTI EGYSÉG – CENTRALENHED – UNITÀ ĊENTRALI – ZENTRALE EINHEIT – CENTRALE EENHEID – KESKASUTUS – JEDNOSTKA CENTRALNA – ΚΕΝΤΡΙΚΗ ΜΟΝΑΔΑ – UNIDADE CENTRAL – CENTRAL UNIT – UNITATE CENTRALĂ – UNIDAD CENTRAL – ÚSTREDNÁ JEDNOTKA – UNITÉ CENTRALE – GLAVNI URAD – UNITÀ CENTRALE – KESKUSYKSIKKÖ – CENTRĀLĀ VIENĪBA – CENTRALENHET](anexo-ii/centrinis-vienetas-ustredni-jednotka-kozponti-egyseg-central-17.md)
 
-[ЛОКАЛНА ЕДИНИЦА – VIETINIAI VIENETAI – MÍSTNÍ JEDNOTKA – HELYI EGYSÉGEK – LOKALE ENHEDER – UNITÀ LOKALI – ÖRTLICHE EINHEITEN – LOKALE EENHEDEN – KOHALIK ASUTUS – JEDNOSTKA LOKALNA – ΤΟΠΙΚΕΣ ΜΟΝΑΔΕΣ – UNIDADES LOCAIS – LOCAL UNITS – UNITĂȚI LOCALE – UNIDADES LOCALES – MIESTNA JEDNOTKA – UNITÉS LOCALES – OBMOČNA ENOTA – UNITÀ LOCALI – PAIKALLISET YKSIKÖT – LOKĀLĀ VIENĪBA – LOKALA ENHETER](anexo-ii/vietiniai-vienetai-mistni-jednotka-helyi-egysegek-lokale-enh-12.md)
+[ЛОКАЛНА ЕДИНИЦА – VIETINIAI VIENETAI – MÍSTNÍ JEDNOTKA – HELYI EGYSÉGEK – LOKALE ENHEDER – UNITÀ LOKALI – ÖRTLICHE EINHEITEN – LOKALE EENHEDEN – KOHALIK ASUTUS – JEDNOSTKA LOKALNA – ΤΟΠΙΚΕΣ ΜΟΝΑΔΕΣ – UNIDADES LOCAIS – LOCAL UNITS – UNITĂȚI LOCALE – UNIDADES LOCALES – MIESTNA JEDNOTKA – UNITÉS LOCALES – OBMOČNA ENOTA – UNITÀ LOCALI – PAIKALLISET YKSIKÖT – LOKĀLĀ VIENĪBA – LOKALA ENHETER](anexo-ii/vietiniai-vienetai-mistni-jednotka-helyi-egysegek-lokale-enh-11.md)
 
 ### Страна: НИДЕРЛАНДИЯ – Šalis: NYDERLANDAI – Země: NIZOZEMSKO – Ország: HOLLANDIA – Land: NEDERLANDENE – Pajjiż: OLANDA – Land: NIEDERLANDE – Land: NEDERLAND – Riik: HOLLAND – Kraj: NIDERLANDY – Χώρα: ΚAΤΩ ΧΩΡΕΣ – País: PAÍSES BAIXOS – Country: NETHERLANDS – Țara: ȚĂRILE DE JOS – País: PAÍSES BAJOS – Krajina: HOLANDSKO – Pays: PAYS-BAS – Država: NIZOZEMSKA – Paese: PAESI BASSI – Maa: ALANKOMAAT – Valsts: NĪDERLANDE – Land: NEDERLÄNDERNA
 
@@ -408,25 +452,25 @@
 
 [ЦЕНТРАЛНА ЕДИНИЦА – CENTRINIS VIENETAS – ÚSTŘEDNÍ JEDNOTKA – KÖZPONTI EGYSÉG – CENTRALENHED – UNITÀ ĊENTRALI – ZENTRALE EINHEIT – CENTRALE EENHEID – KESKASUTUS – JEDNOSTKA CENTRALNA – ΚΕΝΤΡΙΚΗ ΜΟΝΑΔΑ – UNIDADE CENTRAL – CENTRAL UNIT – UNITATE CENTRALĂ – UNIDAD CENTRAL – ÚSTREDNÁ JEDNOTKA – UNITÉ CENTRALE – GLAVNI URAD – UNITÀ CENTRALE – KESKUSYKSIKKÖ – CENTRĀLĀ VIENĪBA – CENTRALENHET](anexo-ii/centrinis-vienetas-ustredni-jednotka-kozponti-egyseg-central-22.md)
 
-[ЛОКАЛНА ЕДИНИЦА – VIETINIAI VIENETAI – MÍSTNÍ JEDNOTKA – HELYI EGYSÉGEK – LOKALE ENHEDER – UNITÀ LOKALI – ÖRTLICHE EINHEITEN – LOKALE EENHEDEN – KOHALIK ASUTUS – JEDNOSTKA LOKALNA – ΤΟΠΙΚΕΣ ΜΟΝΑΔΕΣ – UNIDADES LOCAIS – LOCAL UNITS – UNITĂȚI LOCALE – UNIDADES LOCALES – MIESTNA JEDNOTKA – UNITÉS LOCALES – OBMOČNA ENOTA – UNITÀ LOCALI – PAIKALLISET YKSIKÖT – LOKĀLĀ VIENĪBA – LOKALA ENHETER](anexo-ii/vietiniai-vienetai-mistni-jednotka-helyi-egysegek-lokale-enh-13.md)
+[ЛОКАЛНА ЕДИНИЦА – VIETINIAI VIENETAI – MÍSTNÍ JEDNOTKA – HELYI EGYSÉGEK – LOKALE ENHEDER – UNITÀ LOKALI – ÖRTLICHE EINHEITEN – LOKALE EENHEDEN – KOHALIK ASUTUS – JEDNOSTKA LOKALNA – ΤΟΠΙΚΕΣ ΜΟΝΑΔΕΣ – UNIDADES LOCAIS – LOCAL UNITS – UNITĂȚI LOCALE – UNIDADES LOCALES – MIESTNA JEDNOTKA – UNITÉS LOCALES – OBMOČNA ENOTA – UNITÀ LOCALI – PAIKALLISET YKSIKÖT – LOKĀLĀ VIENĪBA – LOKALA ENHETER](anexo-ii/vietiniai-vienetai-mistni-jednotka-helyi-egysegek-lokale-enh-12.md)
 
 ### Страна: СЛОВЕНИЯ – Šalis: SLOVĖNIJA – Země: SLOVINSKO – Ország: SZLOVÉNIA – Land: SLOVENIEN – Pajjiż: SLOVENJA – Land: SLOWENIEN – Land: SLOVENIË – Riik: SLOVEENIA – Kraj: SŁOWENIA – Χώρα: ΣΛΟΒΕΝIΑ – País: ESLOVÉNIA – Country: SLOVENIA – Țara: SLOVENIA – País: ESLOVENIA – Krajina: SLOVINSKO – Pays: SLOVÉNIE – Država: SLOVENIJA – Paese: SLOVENIA – Maa: SLOVENIA – Valsts: SLOVĒNIJA – Land: SLOVENIEN
 
 [ЦЕНТРАЛНА ЕДИНИЦА – CENTRINIS VIENETAS – ÚSTŘEDNÍ JEDNOTKA – KÖZPONTI EGYSÉG – CENTRALENHED – UNITÀ ĊENTRALI – ZENTRALE EINHEIT – CENTRALE EENHEID – KESKASUTUS – JEDNOSTKA CENTRALNA – ΚΕΝΤΡΙΚΗ ΜΟΝΑΔΑ – UNIDADE CENTRAL – CENTRAL UNIT – UNITATE CENTRALĂ – UNIDAD CENTRAL – ÚSTREDNÁ JEDNOTKA – UNITÉ CENTRALE – GLAVNI URAD – UNITÀ CENTRALE – KESKUSYKSIKKÖ – CENTRĀLĀ VIENĪBA – CENTRALENHET](anexo-ii/centrinis-vienetas-ustredni-jednotka-kozponti-egyseg-central-23.md)
 
-[ЛОКАЛНА ЕДИНИЦА – VIETINIAI VIENETAI – MÍSTNÍ JEDNOTKA – HELYI EGYSÉGEK – LOKALE ENHEDER – UNITÀ LOKALI – ÖRTLICHE EINHEITEN – LOKALE EENHEDEN – KOHALIK ASUTUS – JEDNOSTKA LOKALNA – ΤΟΠΙΚΕΣ ΜΟΝΑΔΕΣ – UNIDADES LOCAIS – LOCAL UNITS – UNITĂȚI LOCALE – UNIDADES LOCALES – MIESTNA JEDNOTKA – UNITÉS LOCALES – OBMOČNA ENOTA – UNITÀ LOCALI – PAIKALLISET YKSIKÖT – LOKĀLĀ VIENĪBA – LOKALA ENHETER](anexo-ii/vietiniai-vienetai-mistni-jednotka-helyi-egysegek-lokale-enh-14.md)
+[ЛОКАЛНА ЕДИНИЦА – VIETINIAI VIENETAI – MÍSTNÍ JEDNOTKA – HELYI EGYSÉGEK – LOKALE ENHEDER – UNITÀ LOKALI – ÖRTLICHE EINHEITEN – LOKALE EENHEDEN – KOHALIK ASUTUS – JEDNOSTKA LOKALNA – ΤΟΠΙΚΕΣ ΜΟΝΑΔΕΣ – UNIDADES LOCAIS – LOCAL UNITS – UNITĂȚI LOCALE – UNIDADES LOCALES – MIESTNA JEDNOTKA – UNITÉS LOCALES – OBMOČNA ENOTA – UNITÀ LOCALI – PAIKALLISET YKSIKÖT – LOKĀLĀ VIENĪBA – LOKALA ENHETER](anexo-ii/vietiniai-vienetai-mistni-jednotka-helyi-egysegek-lokale-enh-13.md)
 
 ### Страна: СЛОВАКИЯ – Šalis: SLOVAKIJA – Země: SLOVENSKO – Ország: SZLOVÁKIA – Land: SLOVAKIET – Pajjiż: SLOVAKJA – Land: SLOWAKEI – Land: SLOWAKIJE – Riik: SLOVAKKIA – Kraj: SŁOWACJA – Χώρα: ΣΛΟΒΑΚIΑ – País: ESLOVÁQUIA – Country: SLOVAKIA – Țara: SLOVACIA – País: ESLOVAQUIA – Krajina: SLOVENSKO – Pays: SLOVAQUIE – Država: SLOVAŠKA – Paese: SLOVACCHIA – Maa: SLOVAKIA – Valsts: SLOVĀKIJA – Land: SLOVAKIEN
 
 [ЦЕНТРАЛНА ЕДИНИЦА – CENTRINIS VIENETAS – ÚSTŘEDNÍ JEDNOTKA – KÖZPONTI EGYSÉG – CENTRALENHED – UNITÀ ĊENTRALI – ZENTRALE EINHEIT – CENTRALE EENHEID – KESKASUTUS – JEDNOSTKA CENTRALNA – ΚΕΝΤΡΙΚΗ ΜΟΝΑΔΑ – UNIDADE CENTRAL – CENTRAL UNIT – UNITATE CENTRALĂ – UNIDAD CENTRAL – ÚSTREDNÁ JEDNOTKA – UNITÉ CENTRALE – GLAVNI URAD – UNITÀ CENTRALE – KESKUSYKSIKKÖ – CENTRĀLĀ VIENĪBA – CENTRALENHET](anexo-ii/centrinis-vienetas-ustredni-jednotka-kozponti-egyseg-central-24.md)
 
-[ЛОКАЛНА ЕДИНИЦА – VIETINIAI VIENETAI – MÍSTNÍ JEDNOTKA – HELYI EGYSÉGEK – LOKALE ENHEDER – UNITÀ LOKALI – ÖRTLICHE EINHEITEN – LOKALE EENHEDEN – KOHALIK ASUTUS – JEDNOSTKA LOKALNA – ΤΟΠΙΚΕΣ ΜΟΝΑΔΕΣ – UNIDADES LOCAIS – LOCAL UNITS – UNITĂȚI LOCALE – UNIDADES LOCALES – MIESTNA JEDNOTKA – UNITÉS LOCALES – OBMOČNA ENOTA – UNITÀ LOCALI – PAIKALLISET YKSIKÖT – LOKĀLĀ VIENĪBA – LOKALA ENHETER](anexo-ii/vietiniai-vienetai-mistni-jednotka-helyi-egysegek-lokale-enh-15.md)
+[ЛОКАЛНА ЕДИНИЦА – VIETINIAI VIENETAI – MÍSTNÍ JEDNOTKA – HELYI EGYSÉGEK – LOKALE ENHEDER – UNITÀ LOKALI – ÖRTLICHE EINHEITEN – LOKALE EENHEDEN – KOHALIK ASUTUS – JEDNOSTKA LOKALNA – ΤΟΠΙΚΕΣ ΜΟΝΑΔΕΣ – UNIDADES LOCAIS – LOCAL UNITS – UNITĂȚI LOCALE – UNIDADES LOCALES – MIESTNA JEDNOTKA – UNITÉS LOCALES – OBMOČNA ENOTA – UNITÀ LOCALI – PAIKALLISET YKSIKÖT – LOKĀLĀ VIENĪBA – LOKALA ENHETER](anexo-ii/vietiniai-vienetai-mistni-jednotka-helyi-egysegek-lokale-enh-14.md)
 
 ### Страна: ФИНЛАНДИЯ – Šalis: SUOMIJA – Země: FINSKO – Ország: FINNORSZÁG – Land: FINLAND – Pajjiż: FINLANDJA – Land: FINNLAND – Land: FINLAND – Riik: SOOME – Kraj: FINLANDIA – Χώρα: ΦΙΝΛΑΝΔIΑ – País: FINLÂNDIA – Country: FINLAND – Țara: FINLANDA – País: FINLANDIA – Krajina: FÍNSKO – Pays: FINLANDE – Država: FINSKA – Paese: FINLANDIA – Maa: SUOMI – Valsts: SOMIJA – Land: FINLAND
 
 [ЦЕНТРАЛНА ЕДИНИЦА – CENTRINIS VIENETAS – ÚSTŘEDNÍ JEDNOTKA – KÖZPONTI EGYSÉG – CENTRALENHED – UNITÀ ĊENTRALI – ZENTRALE EINHEIT – CENTRALE EENHEID – KESKASUTUS – JEDNOSTKA CENTRALNA – ΚΕΝΤΡΙΚΗ ΜΟΝΑΔΑ – UNIDADE CENTRAL – CENTRAL UNIT – UNITATE CENTRALĂ – UNIDAD CENTRAL – ÚSTREDNÁ JEDNOTKA – UNITÉ CENTRALE – GLAVNI URAD – UNITÀ CENTRALE – KESKUSYKSIKKÖ – CENTRĀLĀ VIENĪBA – CENTRALENHET](anexo-ii/centrinis-vienetas-ustredni-jednotka-kozponti-egyseg-central-25.md)
 
-[ЛОКАЛНА ЕДИНИЦА – VIETINIAI VIENETAI – MÍSTNÍ JEDNOTKA – HELYI EGYSÉGEK – LOKALE ENHEDER – UNITÀ LOKALI – ÖRTLICHE EINHEITEN – LOKALE EENHEDEN – KOHALIK ASUTUS – JEDNOSTKA LOKALNA – ΤΟΠΙΚΕΣ ΜΟΝΑΔΕΣ – UNIDADES LOCAIS – LOCAL UNITS – UNITĂȚI LOCALE – UNIDADES LOCALES – MIESTNA JEDNOTKA – UNITÉS LOCALES – OBMOČNA ENOTA – UNITÀ LOCALI – PAIKALLISET YKSIKÖT – LOKĀLĀ VIENĪBA – LOKALA ENHETER](anexo-ii/vietiniai-vienetai-mistni-jednotka-helyi-egysegek-lokale-enh-16.md)
+[ЛОКАЛНА ЕДИНИЦА – VIETINIAI VIENETAI – MÍSTNÍ JEDNOTKA – HELYI EGYSÉGEK – LOKALE ENHEDER – UNITÀ LOKALI – ÖRTLICHE EINHEITEN – LOKALE EENHEDEN – KOHALIK ASUTUS – JEDNOSTKA LOKALNA – ΤΟΠΙΚΕΣ ΜΟΝΑΔΕΣ – UNIDADES LOCAIS – LOCAL UNITS – UNITĂȚI LOCALE – UNIDADES LOCALES – MIESTNA JEDNOTKA – UNITÉS LOCALES – OBMOČNA ENOTA – UNITÀ LOCALI – PAIKALLISET YKSIKÖT – LOKĀLĀ VIENĪBA – LOKALA ENHETER](anexo-ii/vietiniai-vienetai-mistni-jednotka-helyi-egysegek-lokale-enh-15.md)
 
 ### Страна: ШВЕЦИЯ – Šalis: ŠVEDIJA – Země: ŠVÉDSKO – Ország: SVÉDORSZÁG – Land: SVERIGE – Pajjiż: SVEZJA – Land: SCHWEDEN – Land: ZWEDEN – Riik: ROOTSI – Kraj: SZWECJA – Χώρα: ΣΟΥΗΔIΑ – País: SUÉCIA – Country: SWEDEN – Țara: SUEDIA – País: SUECIA – Krajina: ŠVÉDSKO – Pays: SUÈDE – Država: ŠVEDSKA – Paese: SVEZIA – Maa: RUOTSI – Valsts: ZVIEDRIJA – Land: SVERIGE
 
@@ -486,34 +530,34 @@
 
 [GB00004 NORTHERN IRELAND — DEPARTMENT OF AGRICULTURE AND RURAL DEVELOPMENT](anexo-ii/gb00004-northern-ireland.md)
 
-[GB00003 SCOTLAND — SCOTTISH EXECUTIVE, ENVIRONMENT AND RURAL AFFAIRS DEPARTMENT](anexo-ii/gb00003-scotland.md)
+[GB00003 SCOTTISH GOVERNMENT](anexo-ii/gb00003-scottish-government.md)
 
-[GB00002 WALES — NATIONAL ASSEMBLY FOR WALES, AGRICULTURE DEPARTMENT](anexo-ii/gb00002-wales.md)
+[GB00002 WELSH ASSEMBLY GOVERNMENT](anexo-ii/gb00002-welsh-assembly-government.md)
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/0e66d4b4-19f6-444f-8d86-15ef7413fec3.0018.03/DOC_1#src.E0001)) JO L 224 de 18.8.1990, p. 29.
+> ([^1^](http://publications.europa.eu/resource/cellar/6f547b77-0760-4edc-93d4-df175b1ae8e4.0018.03/DOC_1#src.E0001)) JO L 224 de 18.8.1990, p. 29.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/0e66d4b4-19f6-444f-8d86-15ef7413fec3.0018.03/DOC_1#src.E0002)) JO L 268 de 24.9.1991, p. 56.
+> ([^2^](http://publications.europa.eu/resource/cellar/6f547b77-0760-4edc-93d4-df175b1ae8e4.0018.03/DOC_1#src.E0002)) JO L 268 de 24.9.1991, p. 56.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/0e66d4b4-19f6-444f-8d86-15ef7413fec3.0018.03/DOC_1#src.E0003)) JO L 24 de 30.1.1998, p. 9.
+> ([^3^](http://publications.europa.eu/resource/cellar/6f547b77-0760-4edc-93d4-df175b1ae8e4.0018.03/DOC_1#src.E0003)) JO L 24 de 30.1.1998, p. 9.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/0e66d4b4-19f6-444f-8d86-15ef7413fec3.0018.03/DOC_1#src.E0004)) JO L 191 de 28.5.2004, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/6f547b77-0760-4edc-93d4-df175b1ae8e4.0018.03/DOC_1#src.E0004)) JO L 191 de 28.5.2004, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/0e66d4b4-19f6-444f-8d86-15ef7413fec3.0018.03/DOC_1#src.E0005)) JO L 326 de 11.12.2001, p. 44.
+> ([^5^](http://publications.europa.eu/resource/cellar/6f547b77-0760-4edc-93d4-df175b1ae8e4.0018.03/DOC_1#src.E0005)) JO L 326 de 11.12.2001, p. 44.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/0e66d4b4-19f6-444f-8d86-15ef7413fec3.0018.03/DOC_1#src.E0006)) JO L 146 de 13.6.2003, p. 1.
+> ([^6^](http://publications.europa.eu/resource/cellar/6f547b77-0760-4edc-93d4-df175b1ae8e4.0018.03/DOC_1#src.E0006)) JO L 146 de 13.6.2003, p. 1.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/0e66d4b4-19f6-444f-8d86-15ef7413fec3.0018.03/DOC_1#src.E0007)) JO L 77 de 24.3.2009, p. 1.
+> ([^7^](http://publications.europa.eu/resource/cellar/6f547b77-0760-4edc-93d4-df175b1ae8e4.0018.03/DOC_1#src.E0007)) JO L 77 de 24.3.2009, p. 1.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/0e66d4b4-19f6-444f-8d86-15ef7413fec3.0018.03/DOC_1#src.E0008)) JO L 38 de 12.2.1998, p. 10.
+> ([^8^](http://publications.europa.eu/resource/cellar/6f547b77-0760-4edc-93d4-df175b1ae8e4.0018.03/DOC_1#src.E0008)) JO L 38 de 12.2.1998, p. 10.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/0e66d4b4-19f6-444f-8d86-15ef7413fec3.0018.03/DOC_1#src.E0009)) JO L 221 de 9.8.1991, p. 30.
+> ([^9^](http://publications.europa.eu/resource/cellar/6f547b77-0760-4edc-93d4-df175b1ae8e4.0018.03/DOC_1#src.E0009)) JO L 221 de 9.8.1991, p. 30.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/0e66d4b4-19f6-444f-8d86-15ef7413fec3.0018.03/DOC_1#src.E0010)) JO L 159 de 17.6.2002, p. 27.
+> ([^10^](http://publications.europa.eu/resource/cellar/6f547b77-0760-4edc-93d4-df175b1ae8e4.0018.03/DOC_1#src.E0010)) JO L 159 de 17.6.2002, p. 27.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/0e66d4b4-19f6-444f-8d86-15ef7413fec3.0018.03/DOC_1#src.E0011)) JO L 243 de 25.8.1992, p. 27.
+> ([^11^](http://publications.europa.eu/resource/cellar/6f547b77-0760-4edc-93d4-df175b1ae8e4.0018.03/DOC_1#src.E0011)) JO L 243 de 25.8.1992, p. 27.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/0e66d4b4-19f6-444f-8d86-15ef7413fec3.0018.03/DOC_1#src.E0012)) JO L 8 de 14.1.2003, p. 44.
+> ([^12^](http://publications.europa.eu/resource/cellar/6f547b77-0760-4edc-93d4-df175b1ae8e4.0018.03/DOC_1#src.E0012)) JO L 8 de 14.1.2003, p. 44.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/0e66d4b4-19f6-444f-8d86-15ef7413fec3.0018.03/DOC_1#src.E0013)) JO L 94 de 31.3.2004, p. 63.
+> ([^13^](http://publications.europa.eu/resource/cellar/6f547b77-0760-4edc-93d4-df175b1ae8e4.0018.03/DOC_1#src.E0013)) JO L 94 de 31.3.2004, p. 63.

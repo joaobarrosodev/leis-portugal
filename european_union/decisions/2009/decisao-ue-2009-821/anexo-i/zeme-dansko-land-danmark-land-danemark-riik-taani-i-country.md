@@ -4,8 +4,10 @@
 | --- | --- | --- | --- | --- | --- |
 | Aalborg 1 (Greenland Port) 1 | DK AAL 1a | P |  | HC-T(FR)(1)(2) |  |
 | Aalborg 2 (Greenland Port) | DK AAL 1b | P |  | HC(2), NHC(2) |  |
-| Århus | DK AAR 1 | P |  | HC(1)(2), NHC-T(FR) NHC-NT(2)(11) |  |
-| Esbjerg | DK EBJ 1 | P |  | HC-T(FR)(1)(2), NHC-T(FR)(2), NHC-NT(11) |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32010D0617) |  |  |  |  |  |
+| Århus | DK AAR 1 | P |  | HC(1)(2), NHC(2) |  |
+| Esbjerg | DK EBJ 1 | P |  | HC-T(FR)(1)(2), HC-NT(6), NHC-T(FR)(2), NHC-NT(6)(11) |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Fredericia | DK FRC 1 | P |  | HC(1)(2), NHC(2), NHC-NT(11) |  |
 | Hanstholm | DK HAN 1 | P |  | HC-T(FR)(1)(3) |  |
 | Hirtshals | DK HIR 1 | P | Centre 1 | HC-T(FR)(1)(2) |  |

@@ -37,7 +37,9 @@
 | WFS: World Wide Flight Services | HC(2), NHC-T(CH)(2), NHC-NT | O |  |  |  |
 | Málaga | ES AGP 4 | A |  | HC(2), NHC(2) | O |
 | Málaga | ES AGP 1 | P |  | HC, NHC | U, E, O |
+| [▼M4](http://publications.europa.eu/resource/celex/32010D0617) |  |  |  |  |  |
 | Marín | ES MAR 1 | P |  | HC, NHC-T(FR), NHC-NT |  |
+| Protea Productos del Mar | HC-T(FR)(3) |  |  |  |  |
 | [▼M3](http://publications.europa.eu/resource/celex/32010D0277) |  |  |  |  |  |
 | Palma de Mallorca | ES PMI 4 | A |  | HC(2), NHC(2) | O |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
@@ -50,10 +52,14 @@
 | Sevilla | ES SVQ 4 | A |  | HC(2), NHC(2) | O |
 | Sevilla | ES SVQ 1 | P |  | HC, NHC |  |
 | Tarragona | ES TAR 1 | P |  | HC, NHC |  |
-| Tenerife Norte | ES TFN 4 | A |  | HC(2) |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32010D0617) |  |  |  |  |  |
+| Tenerife Norte(*) | ES TFN 4 | A |  | HC(2)(*) |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Tenerife Sur | ES TFS 4 | A | Productos | HC(2), NHC(2) |  |
 | Animales |  | U, E, O |  |  |  |
-| Valencia (*) | ES VLC 4 | A |  | HC(2) (*), NHC(2) (*) | O (*) |
+| [▼M4](http://publications.europa.eu/resource/celex/32010D0617) |  |  |  |  |  |
+| Valencia | ES VLC 4 | A |  | HC(2), NHC(2) | O(10) |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Valencia | ES VLC 1 | P |  | HC, NHC |  |
 | Vigo | ES VGO 4 | A |  | HC(2), NHC(2) |  |
 | Vigo | ES VGO 1 | P | T.C. Guixar | HC, NHC-T(FR), NHC-NT |  |

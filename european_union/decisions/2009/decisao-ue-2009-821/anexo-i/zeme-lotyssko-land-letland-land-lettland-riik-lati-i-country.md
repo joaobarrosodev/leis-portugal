@@ -7,9 +7,9 @@
 | Patarnieki | LV PAT 3 | R | IC 1 | HC, NHC-T(CH), NHC-NT |  |
 | IC 2 |  | U, E, O |  |  |  |
 | Rēzekne(13) | LV REZ 2 | F |  | HC(2), NHC-NT(2) |  |
-| [▼M3](http://publications.europa.eu/resource/celex/32010D0277) |  |  |  |  |  |
-| Riga (*Riga port*) | LV RIX 1a | P |  | HC(2), NHC(2) |  |
-| Kravu termināls | HC-T(FR)(2), HC-NT(2) |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32010D0617) |  |  |  |  |  |
+| Riga *(Riga port)* | LV RLX 1a | P |  | HC(2), NHC(2) |  |
+| Kravu terminãls(*) | HC-T(FR)(2)(*), HC-NT(2)(*) |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Rīga (*BFT*) | LV RIX 1b | P |  | HC-T(FR)(2) |  |
 | [▼M3](http://publications.europa.eu/resource/celex/32010D0277) ————— |  |  |  |  |  |
