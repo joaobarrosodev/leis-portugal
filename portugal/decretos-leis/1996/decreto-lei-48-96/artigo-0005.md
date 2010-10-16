@@ -4,12 +4,18 @@
 
 2 - Constitui contra-ordenação, punível com coima:
 
-a) De 30000$00 a 90000$00, para pessoas singulares, e de 90000$00 a 300000$00, para pessoas colectivas, a infracção do disposto no número anterior;
+a) De (euro) 150 a (euro) 450, para pessoas singulares, e de (euro) 450 a (euro) 1500, para pessoas colectivas, a infracção do disposto no número anterior;
 
-b) De 50000$00 a 750000$00, para pessoas singulares, e de 500000$00 a 5000000$00, para pessoas colectivas, o funcionamento fora do horário estabelecido.
+b) De (euro) 250 a (euro) 3740, para pessoas singulares, e de (euro) 2500 a (euro) 25 000, para pessoas colectivas, o funcionamento fora do horário estabelecido.
 
-3 - A grande superfície comercial contínua que funcione, durante seis domingos e feriados, seguidos ou interpolados, fora do horário estabelecido para os domingos e feriados na portaria de regulamentação do Ministro da Economia, nos termos do n.º 6 do artigo 1.º, pode ainda ser sujeita à aplicação de uma sanção acessória, que consiste no encerramento do estabelecimento durante um período não inferior a três meses e não superior a dois anos.
+3 - (Revogado.)
 
-4 - A aplicação das coimas e da sanção acessória a que se referem os números anteriores, nos termos da legislação respectiva, compete ao presidente da câmara municipal da área em que se situa o estabelecimento, revertendo as receitas provenientes da sua aplicação para a respectiva câmara municipal.
+4 - A fiscalização do cumprimento do disposto no presente decreto-lei, a instrução dos processos de contra-ordenação, bem como a aplicação das coimas e de sanções acessórias, competem ao presidente da câmara municipal da área em que se situa o estabelecimento.
+
+5 - O produto das coimas reverte para a câmara municipal da área em que se situa o estabelecimento.
+
+6 - Em caso de reincidência e quando a culpa do agente e a gravidade da infracção o justifique, para além das coimas previstas no n.º 2, pode ser aplicada a sanção acessória de encerramento do estabelecimento durante um período não inferior a três meses e não superior a dois anos.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 111/2010 - Diário da República n.º 201/2010, Série I de 2010-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2010-307827), em vigor a partir de 2010-10-16
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 126/96 - Diário da República n.º 185/1996, Série I-A de 1996-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-1996-405682), em vigor a partir de 1996-08-11

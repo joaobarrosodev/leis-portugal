@@ -10,6 +10,8 @@
 
 5 - São exceptuados dos limites fixados nos n.os 1 e 2 os estabelecimentos situados em estações e terminais rodoviários, ferroviários, aéreos ou marítimos, bem como em postos abastecedores de combustível de funcionamento permanente.
 
-6 - O horário de funcionamento das grandes superfícies comerciais contínuas, tal como definidas no Decreto-Lei n.º 258/92, de 20 de Novembro, com a redacção dada pelo Decreto-Lei n.º 83/95, de 26 de Abril, será regulamentado através de portaria do Ministro da Economia.
+6 - (Revogado).
 
-7 - No caso de estabelecimentos situados em centros comerciais, aplicar-se-á o horário de funcionamento previsto e estatuído no n.º 1, salvo se os mesmos atingirem áreas de venda contínua, tal como definidas no mencionado Decreto-Lei n.º 258/92, de 20 de Novembro, com a redacção dada pelo Decreto-Lei n.º 83/95, de 26 de Abril, caso em que terão de observar o horário a estabelecer na portaria de regulamentação mencionada no número anterior.
+7 - (Revogado).
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 111/2010 - Diário da República n.º 201/2010, Série I de 2010-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2010-307827), em vigor a partir de 2010-10-16

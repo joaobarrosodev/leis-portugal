@@ -1,7 +1,9 @@
 ###### Artigo 3.º
 
-Com excepção dos limites horários a fixar para as grandes superfícies comerciais contínuas, através de portaria do Ministro da Economia, nos termos do n.º 6 do artigo 1.º, podem as câmaras municipais, ouvidos os sindicatos, as associações patronais e as associações de consumidores, restringir ou alargar os limites fixados no citado artigo 1.º, a vigorar em todas as épocas do ano ou apenas em épocas determinadas, nos termos seguintes:
+As câmaras municipais, ouvidos os sindicatos, as associações patronais, as associações de consumidores e a junta de freguesia onde o estabelecimento se situe, podem:
 
-a) As restrições aos limites fixados no artigo 1.º apenas poderão ocorrer em casos devidamente justificados e que se prendam com razões de segurança ou de protecção da qualidade de vida dos cidadãos;
+a) Restringir os limites fixados no artigo 1.º, a vigorar em todas as épocas do ano ou apenas em épocas determinadas, em casos devidamente justificados e que se prendam com razões de segurança ou de protecção da qualidade de vida dos cidadãos;
 
-b) Os alargamentos aos limites fixados no artigo 1.º apenas poderão ter lugar em localidades em que os interesses de certas actividades profissionais, nomeadamente ligadas ao turismo, o justifiquem.
+b) Alargar os limites fixados no artigo 1.º, a vigorar em todas as épocas do ano ou apenas em épocas determinadas, em localidades em que os interesses de certas actividades profissionais, nomeadamente ligadas ao turismo, o justifiquem.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 111/2010 - Diário da República n.º 201/2010, Série I de 2010-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2010-307827), em vigor a partir de 2010-10-16
