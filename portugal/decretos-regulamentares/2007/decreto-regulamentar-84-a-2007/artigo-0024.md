@@ -1,6 +1,6 @@
 ###### Artigo 24.º — Candidatura integrada de formação
 
-1 - Considera-se candidatura integrada de formação um conjunto estruturado de acções de carácter formativo, promovido e coordenado pelos parceiros sociais com assento na Comissão Permanente de Concertação Social, desde que realizada por estes e ou por organizações sectoriais e regionais suas associadas, com recurso a estruturas de formação certificadas.
+1 - Considera-se candidatura integrada de formação um conjunto estruturado de acções de carácter formativo, promovido e coordenado pelos parceiros sociais com assento na Comissão Permanente de Concertação Social ou, a título excepcional e salvo para efeitos do disposto no n.º 12, por outras entidades, equiparadas por despacho do Ministro do Trabalho e da Solidariedade Social a parceiro social, de dimensão e representatividade apropriadas com assento no Conselho Económico e Social, cuja realização seja assegurada por estes e ou por organizações sectoriais e regionais suas associadas, com recurso a estruturas de formação certificadas.
 
 2 - Uma candidatura integrada de formação pode ser apresentada a uma ou a mais tipologias de intervenção, desde que estas se integrem num único eixo de um mesmo PO, devendo ser apresentadas por um parceiro social com assento na Comissão Permanente de Concertação Social.
 

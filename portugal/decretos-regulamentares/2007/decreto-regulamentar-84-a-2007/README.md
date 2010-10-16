@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2007-12-10 | Decreto Regulamentar n.º 84-A/2007 |
+| 2010-10-16 | Decreto Regulamentar n.º 13/2008 e mais 2 atos |
