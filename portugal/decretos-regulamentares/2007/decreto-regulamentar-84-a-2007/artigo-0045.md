@@ -1,8 +1,8 @@
 ###### Artigo 45.º — Restituições
 
-1 - Quando se verifique que entidades beneficiárias receberam indevidamente ou não justificaram os apoios recebidos, há lugar a restituição dos mesmos, a promover por iniciativa das entidades ou das autoridades de gestão, através de compensação com créditos já apurados, no âmbito do respectivo PO.
+1 - Quando se verifique que as entidades beneficiárias receberam indevidamente ou não justificaram os apoios recebidos, há lugar à restituição dos mesmos, a promover por iniciativa dessas entidades ou das autoridades de gestão, através de compensação com montantes aprovados em sede de reembolsos intermédios ou de saldo, no âmbito do respectivo PO.
 
-2 - Na impossibilidade da compensação de créditos a que se refere o número anterior, as autoridades de gestão devem comunicar ao IGFSE, I. P., de imediato, os montantes a restituir, devendo este promover a restituição dos mesmos, através da compensação, sempre que possível, com créditos apurados no âmbito do FSE.
+2 - Na impossibilidade da compensação a que se refere o número anterior, as autoridades de gestão devem comunicar ao IGFSE, I. P., de imediato, os montantes a restituir, devendo este promover a restituição dos mesmos, através da compensação, sempre que possível, com créditos apurados no âmbito do FSE.
 
 3 - As entidades beneficiárias devem restituir os montantes em causa no prazo de 30 dias a contar da respectiva notificação efectuada pelo IGFSE, I. P., em execução da decisão da autoridade de gestão, após o que os mesmos são acrescidos de juros de mora à taxa em vigor para as dívidas fiscais ao Estado e aplicados da mesma forma.
 
@@ -23,3 +23,5 @@
 11 - Sempre que as entidades obrigadas à restituição de qualquer quantia recebida no âmbito das comparticipações do FSE e do Estado Português não cumpram a sua obrigação no prazo estipulado, é a mesma realizada através de execução fiscal, a promover pelo IGFSE, I. P., nos termos da legislação aplicável.
 
 12 - Em sede de execução fiscal são subsidiariamente responsáveis pela restituição dos montantes em dívida os administradores, directores, gerentes e outras pessoas que exerçam, ainda que somente de facto, funções de administração ou gestão de pessoas colectivas e entes fiscalmente equiparados, nos termos previstos na lei geral tributária.
+
+> Alterado pelo/a [Decreto Regulamentar n.º 4/2010](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/4-2010-307840), publicado em 2010-10-15.

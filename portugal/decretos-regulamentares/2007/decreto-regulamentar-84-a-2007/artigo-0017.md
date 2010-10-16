@@ -27,3 +27,9 @@ e) Encontrarem-se certificadas nos domínios para os quais solicitam apoio finan
 8 - Em caso de aplicação do disposto no artigo 65.º do Decreto-Lei n.º 312/2007, de 17 de Setembro, a verificação dos requisitos de acesso previstos no presente artigo reporta-se ao organismo que assume a qualidade de beneficiário responsável pela execução de políticas públicas.
 
 9 - A revogação do estatuto de certificação da entidade, de acordo com o previsto na legislação nacional relativa à certificação de entidades formadoras, no decurso da execução de uma candidatura já aprovada não prejudica a elegibilidade das acções que a integram e que já se tenham iniciado à data dessa revogação.
+
+10 - As entidades beneficiárias em relação às quais tenha sido feita, nos termos do n.º 4, participação criminal podem, na pendência do processo e na ausência de dedução de acusação em processo crime, solicitar, em candidaturas diversas daquela onde foram apurados os factos que originaram a participação, um pagamento anual de reembolso, desde que precedido de acção de controlo que conclua pela inexistência de situações de irregularidade.
+
+11 - O pagamento referido no número anterior é efectuado com dispensa de prestação da respectiva garantia, ou com liberação da garantia anteriormente prestada, deduzindo-se qualquer quantia já recebida.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 4/2010](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/4-2010-307840), publicado em 2010-10-15.

@@ -2,18 +2,26 @@
 
 1 - O financiamento dos custos elegíveis de uma operação, concretizada através de candidatura, depende do modelo de declaração dos custos que for aplicado, de acordo com as seguintes opções:
 
-a) Base real;
+a) Custos reais, em conformidade com o n.º 1 do artigo anterior;
 
-b) Base forfetária.
+b) Base forfetária, em conformidade com a alínea a) do n.º 2 do artigo anterior;
+
+c) Custos unitários, em conformidade com a alínea b) do n.º 2 do artigo anterior;
+
+d) Montante fixo, em conformidade com a alínea c) do n.º 2 do artigo anterior.
 
 2 - Na opção de base real, prevista na alínea a) do n.º 1, todos os custos elegíveis, nos termos do n.º 1 do artigo anterior, são declarados e justificados de acordo com o disposto no artigo 31.º deste decreto regulamentar.
 
-3 - Na opção de base forfetária, prevista na alínea b) do n.º 1, os custos directos elegíveis, nos termos do n.º 1 do artigo anterior, são declarados com base em custos reais e justificados nos termos do artigo 31.º deste decreto regulamentar, sendo os custos indirectos elegíveis, nos termos do n.º 2 do artigo anterior, declarados numa base fixa, sem necessidade de a entidade beneficiária apresentar justificação, de acordo com as condições fixadas no despacho normativo ou em regulamentação específica e constantes da decisão de aprovação da candidatura.
+3 - Na opção de base forfetária, prevista na alínea b) do n.º 1, os custos directos são declarados com base em custos reais, nos termos do n.º 1 do artigo anterior, e justificados nos termos do artigo 31.º, ficando o montante relativo aos custos indirectos dispensado da apresentação de documentos comprovativos de despesa.
 
-4 - A opção de base forfetária é feita na fase de apresentação da candidatura e consta do termo de aceitação, após o que se torna irrevogável.
+4 - As condições de aplicação dos modelos de declaração de custos previstos nas alíneas b), c) e d) do n.º 1 devem constar do termo de aceitação correspondente, momento a partir do qual não é admissível a adopção de outra modalidade de financiamento.
 
-5 - Na opção de base forfetária, sempre que os custos directos sejam objecto de quaisquer reduções, em função da execução da candidatura ou determinadas em sede de auditoria e controlo, o montante dos custos indirectos é recalculado em conformidade.
+5 - No caso da alínea b) do n.º 1, sempre que os custos directos sejam objecto de quaisquer reduções, em função da execução da candidatura ou determinadas em sede de verificação ou controlo, o montante dos custos indirectos é recalculado em conformidade.
 
-6 - Na opção de base forfetária, a entidade beneficiária está dispensada de fornecer quaisquer elementos comprovativos relativamente aos custos indirectos declarados, não havendo consequentemente lugar a verificações pelos serviços de auditoria e controlo quanto aos mesmos, no âmbito do FSE.
+6 - Nos modelos de declaração de custos previstos nas alíneas c) e d) do n.º 1, a entidade beneficiária está dispensada de fornecer quaisquer elementos comprovativos, relativamente aos custos co-financiados nessas modalidades, incidindo as actividades de acompanhamento e controlo na verificação das quantidades declaradas.
 
-7 - Os regulamentos específicos devem expressamente identificar em que condições é admitida a utilização do modelo definido na alínea b) do n.º 1.
+7 - (Revogado.)
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 4/2010](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/4-2010-307840), publicado em 2010-10-15.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 4/2010](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/4-2010-307840), publicado em 2010-10-15.
