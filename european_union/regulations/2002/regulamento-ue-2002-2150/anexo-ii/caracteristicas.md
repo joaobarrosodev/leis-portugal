@@ -1,11 +1,11 @@
-### Características
+#### Características
 
-As características relativamente às quais deverão ser compiladas estatísticas sobre as operações de valorização e eliminação referidas no ponto 2 da secção 8 são as constantes do quadro a seguir apresentado.
+Devem ser elaboradas estatísticas sobre as seguintes características e de acordo com a seguinte discriminação:
 
-| Número e capacidade das operações de valorização e eliminação por região |  |
-| --- | --- |
-| Número do artigo | Descrição |
-| 1 | Número de unidades de operação, nível NUTS 2 |
-| 2 | Capacidade em unidades de acordo com as operações, nível NUTS 2 |
-| Resíduos tratados por operação de valorização e eliminação, incluindo importações |  |
-| 3 | Quantidade total de resíduos tratada, pelas categorias de resíduos específicas para cada operação referidas na secção 2, excluindo a reciclagem de resíduos no local em que os resíduos foram gerados, nível NUTS 1 |
+| Artigo | Descrição | Nível regional |
+| --- | --- | --- |
+| 1 | As quantidades de resíduos tratados por cada uma das categorias de resíduos enumeradas na secção 2 e para cada artigo das operações de valorização e eliminação enumeradas no ponto 2 da secção 8, excluindo os resíduos reciclados no local em que foram gerados. | Nacional |
+| 2 | Número e capacidade das instalações para o artigo 4 do ponto 2 da secção 8, com discriminação por: a) resíduos perigosos, b) resíduos não perigosos e c) resíduos inertes. | Nacional |
+| 3 | Número de instalações para o artigo 4 do ponto 2 da secção 8, encerradas (sem depósito) desde o último ano de referência, com discriminação por: a) resíduos perigosos, b) resíduos não perigosos e c) resíduos inertes. | Nacional |
+| 4 | Número de instalações para as operações de valorização e eliminação enumeradas no ponto 2 da secção 8, excluindo o artigo n.º 5. | NUTS2 |
+| 5 | Capacidade das instalações para as operações de valorização e eliminação enumeradas no ponto 2 da secção 8, excluindo os artigos n.^os^ 3 e 5. | NUTS2 |

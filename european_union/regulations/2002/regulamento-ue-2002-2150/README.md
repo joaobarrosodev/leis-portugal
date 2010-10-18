@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2005-06-14 | REGULAMENTO (CE) N. o 574/2004 e mais 1 ato |
 | 2008-01-01 | REGULAMENTO (CE) N. o 1893/2006 |
 | 2009-04-20 | REGULAMENTO (CE) N. o 221/2009 |
+| 2010-10-18 | REGULAMENTO (UE) N. o 849/2010 |

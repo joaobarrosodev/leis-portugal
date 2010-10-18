@@ -1,36 +1,34 @@
-## ANEXO III
+### como referida no artigo 1.º, n.º 5, do Regulamento (CE) n.º 2150/2002, entre a CER-Stat/Versão 4 (nomenclatura estatística dos resíduos orientada principalmente para as substâncias) e a lista europeia de resíduos estabelecida pela Decisão 2000/532/CE da Comissão ([^18^](http://publications.europa.eu/resource/cellar/c694ef08-6b29-40a6-9124-4b6d3f82883d.0018.03/DOC_1#E0018))
 
 | 01 Resíduos de compostos químicos |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
 | 01.1 Solventes usados |  |  |  |  |  |
 | 01.11 Solventes usados halogenados |  |  |  |  |  |
 | 1 Perigosos |  |  |  |  |  |
-|  |  |  |  | 07 01 03* | solventes, líquidos de lavagem e licores-mãe orgânicos halogenados |
-|  |  |  |  | 07 02 03* | solventes, líquidos de lavagem e licores-mãe orgânicos halogenados |
-|  |  |  |  | 07 03 03* | solventes, líquidos de lavagem e licores-mãe orgânicos halogenados |
-|  |  |  |  | 07 04 03* | solventes, líquidos de lavagem e licores-mãe orgânicos halogenados |
-|  |  |  |  | 07 05 03* | solventes, líquidos de lavagem e licores-mãe orgânicos halogenados |
-|  |  |  |  | 07 06 03* | solventes, líquidos de lavagem e licores-mãe orgânicos halogenados |
-|  |  |  |  | 07 07 03* | solventes, líquidos de lavagem e licores-mãe orgânicos halogenados |
+|  |  |  |  | 07 01 03* | solventes, líquidos de lavagem e licores–mãe orgânicos halogenados |
+|  |  |  |  | 07 02 03* | solventes, líquidos de lavagem e licores–mãe orgânicos halogenados |
+|  |  |  |  | 07 03 03* | solventes, líquidos de lavagem e licores–mãe orgânicos halogenados |
+|  |  |  |  | 07 04 03* | solventes, líquidos de lavagem e licores–mãe orgânicos halogenados |
+|  |  |  |  | 07 05 03* | solventes, líquidos de lavagem e licores–mãe orgânicos halogenados |
+|  |  |  |  | 07 06 03* | solventes, líquidos de lavagem e licores–mãe orgânicos halogenados |
+|  |  |  |  | 07 07 03* | solventes, líquidos de lavagem e licores–mãe orgânicos halogenados |
 |  |  |  |  | 14 06 01* | clorofluorcarbonetos, HCFC, HFC |
 |  |  |  |  | 14 06 02* | outros solventes e misturas de solventes halogenados |
 |  |  |  |  | 14 06 04* | lamas ou resíduos sólidos, contendo solventes halogenados |
 | 01.12 Solventes usados não halogenados |  |  |  |  |  |
 | 1 Perigosos |  |  |  |  |  |
-|  |  |  |  | 07 01 04* | outros solventes, líquidos de lavagem e licores-mãe orgânicos |
-|  |  |  |  | 07 02 04* | outros solventes, líquidos de lavagem e licores-mãe orgânicos |
-|  |  |  |  | 07 03 04* | outros solventes, líquidos de lavagem e licores-mãe orgânicos |
-|  |  |  |  | 07 04 04* | outros solventes, líquidos de lavagem e licores-mãe orgânicos |
-|  |  |  |  | 07 05 04* | outros solventes, líquidos de lavagem e licores-mãe orgânicos |
-|  |  |  |  | 07 06 04* | outros solventes, líquidos de lavagem e licores-mãe orgânicos |
-|  |  |  |  | 07 07 04* | outros solventes, líquidos de lavagem e licores-mãe orgânicos |
+|  |  |  |  | 07 01 04* | outros solventes, líquidos de lavagem e licores–mãe orgânicos |
+|  |  |  |  | 07 02 04* | outros solventes, líquidos de lavagem e licores–mãe orgânicos |
+|  |  |  |  | 07 03 04* | outros solventes, líquidos de lavagem e licores–mãe orgânicos |
+|  |  |  |  | 07 04 04* | outros solventes, líquidos de lavagem e licores–mãe orgânicos |
+|  |  |  |  | 07 05 04* | outros solventes, líquidos de lavagem e licores–mãe orgânicos |
+|  |  |  |  | 07 06 04* | outros solventes, líquidos de lavagem e licores–mãe orgânicos |
+|  |  |  |  | 07 07 04* | outros solventes, líquidos de lavagem e licores–mãe orgânicos |
 |  |  |  |  | 14 06 03* | outros solventes e misturas de solventes |
 |  |  |  |  | 14 06 05* | lamas ou resíduos sólidos, contendo outros solventes |
 |  |  |  |  | 20 01 13* | solventes |
 | 01.2 Resíduos ácidos, alcalinos ou salinos |  |  |  |  |  |
 | 01.21 Resíduos ácidos |  |  |  |  |  |
-| 0 Não perigosos |  |  |  |  |  |
-|  |  |  |  | 06 01 99 | outros resíduos não anteriormente especificados |
 | 1 Perigosos |  |  |  |  |  |
 |  |  |  |  | 06 01 01* | ácido sulfúrico e ácido sulfuroso |
 |  |  |  |  | 06 01 02* | ácido clorídrico |
@@ -39,7 +37,7 @@
 |  |  |  |  | 06 01 05* | ácido nítrico e ácido nitroso |
 |  |  |  |  | 06 01 06* | outros ácidos |
 |  |  |  |  | 06 07 04* | soluções e ácidos, por exemplo, ácido de contacto |
-|  |  |  |  | 08 03 16* | resíduos de soluções de águas-fortes |
+|  |  |  |  | 08 03 16* | resíduos de soluções de águas–fortes |
 |  |  |  |  | 09 01 04* | banhos de fixação |
 |  |  |  |  | 09 01 05* | banhos de branqueamento e de fixadores de branqueamento |
 |  |  |  |  | 10 01 09* | ácido sulfúrico |
@@ -50,7 +48,6 @@
 | 01.22 Resíduos alcalinos |  |  |  |  |  |
 | 0 Não perigosos |  |  |  |  |  |
 |  |  |  |  | 03 03 09 | resíduos de lamas de cal |
-|  |  |  |  | 06 02 99 | outros resíduos não anteriormente especificados |
 |  |  |  |  | 11 01 14 | resíduos de desengorduramento, não abrangidos em 11 01 13 |
 | 1 Perigosos |  |  |  |  |  |
 |  |  |  |  | 05 01 11* | resíduos da limpeza de combustíveis com bases |
@@ -72,10 +69,7 @@
 |  |  |  |  | 05 07 02 | resíduos contendo enxofre |
 |  |  |  |  | 06 03 14 | sais no estado sólido e em soluções, não abrangidos em 06 03 11 e 06 03 13 |
 |  |  |  |  | 06 03 16 | óxidos metálicos não abrangidos em 06 03 15 |
-|  |  |  |  | 06 03 99 | outros resíduos não anteriormente especificados |
-|  |  |  |  | 06 04 99 | outros resíduos não anteriormente especificados |
 |  |  |  |  | 06 06 03 | resíduos contendo sulfuretos não abrangidos em 06 06 02 |
-|  |  |  |  | 06 06 99 | outros resíduos não anteriormente especificados |
 |  |  |  |  | 11 02 06 | resíduos de processos hidrometalúrgicos do cobre, não abrangidos em 11 02 05 |
 | 1 Perigosos |  |  |  |  |  |
 |  |  |  |  | 06 03 11* | sais no estado sólido e em soluções, contendo cianetos |
@@ -164,27 +158,22 @@
 |  |  |  |  | 20 01 31* | medicamentos citotóxicos e citostáticos |
 | 02.13 Resíduos de tintas, vernizes, tintas de impressão e adesivos |  |  |  |  |  |
 | 0 Não perigosos |  |  |  |  |  |
-|  |  |  |  | 03 01 99 | outros resíduos não anteriormente especificados |
 |  |  |  |  | 04 02 17 | corantes e pigmentos, não abrangidos em 04 02 16 |
 |  |  |  |  | 08 01 12 | resíduos de tintas e vernizes, não abrangidos em 08 01 11 |
 |  |  |  |  | 08 01 14 | lamas de tintas e vernizes, não abrangidas em 08 01 13 |
 |  |  |  |  | 08 01 16 | lamas aquosas contendo tintas e vernizes, não abrangidas em 08 01 15 |
 |  |  |  |  | 08 01 18 | resíduos da remoção de tintas e vernizes, não abrangidos em 08 01 17 |
 |  |  |  |  | 08 01 20 | suspensões aquosas contendo tintas e vernizes, não abrangidos em 08 01 19 |
-|  |  |  |  | 08 01 99 | outros resíduos não anteriormente especificados |
 |  |  |  |  | 08 02 01 | resíduos de revestimentos na forma pulverulenta |
-|  |  |  |  | 08 02 99 | outros resíduos não anteriormente especificados |
 |  |  |  |  | 08 03 07 | lamas aquosas contendo tintas de impressão |
 |  |  |  |  | 08 03 08 | resíduos líquidos aquosos contendo tintas de impressão |
 |  |  |  |  | 08 03 13 | resíduos de tintas, não abrangidos em 08 03 12 |
 |  |  |  |  | 08 03 15 | lamas de tintas de impressão, não abrangidas em 08 03 14 |
 |  |  |  |  | 08 03 18 | resíduos de *toner* de impressão, não abrangidos em 08 03 17 |
-|  |  |  |  | 08 03 99 | outros resíduos não anteriormente especificados |
 |  |  |  |  | 08 04 10 | resíduos de colas ou vedantes, não abrangidos em 08 04 09 |
 |  |  |  |  | 08 04 12 | lamas de colas ou vedantes, não abrangidas em 08 04 11 |
 |  |  |  |  | 08 04 14 | lamas aquosas contendo colas ou vedantes, não abrangidas em 08 04 13 |
 |  |  |  |  | 08 04 16 | resíduos líquidos aquosos contendo colas ou vedantes, não abrangidos em 08 04 15 |
-|  |  |  |  | 08 04 99 | outros resíduos não anteriormente especificados |
 |  |  |  |  | 20 01 28 | tintas, produtos adesivos, colas e resinas, não abrangidos em 20 01 27 |
 | 1 Perigosos |  |  |  |  |  |
 |  |  |  |  | 04 02 16* | corantes e pigmentos contendo substâncias perigosas |
@@ -207,16 +196,11 @@
 |  |  |  |  | 03 02 99 | agentes de preservação da madeira não anteriormente especificados |
 |  |  |  |  | 04 01 09 | resíduos da confecção e acabamentos |
 |  |  |  |  | 04 02 15 | resíduos dos acabamentos, não abrangidos em 04 02 14 |
-|  |  |  |  | 06 07 99 | outros resíduos não anteriormente especificados |
-|  |  |  |  | 06 08 99 | outros resíduos não anteriormente especificados |
-|  |  |  |  | 06 10 99 | outros resíduos não anteriormente especificados |
-|  |  |  |  | 06 11 99 | outros resíduos não anteriormente especificados |
 |  |  |  |  | 07 02 15 | resíduos de aditivos, não abrangidos em 07 02 14 |
 |  |  |  |  | 07 02 17 | resíduos contendo silicones, não abrangidos em 07 02 16 |
 |  |  |  |  | 10 09 16 | resíduos de agentes indicadores de fendilhação, não abrangidos em 10 09 15 |
 |  |  |  |  | 10 10 14 | resíduos de aglutinantes, não abrangidos em 10 10 13 |
 |  |  |  |  | 10 10 16 | resíduos de agentes indicadores de fendilhação, não abrangidos em 10 10 15 |
-|  |  |  |  | 11 05 99 | outros resíduos não anteriormente especificados |
 |  |  |  |  | 16 01 15 | fluidos anticongelantes não abrangidos em 16 01 14 |
 |  |  |  |  | 16 05 05 | gases em recipientes sob pressão, não abrangidos em 16 05 04 |
 |  |  |  |  | 18 01 07 | produtos químicos não abrangidos em 18 01 06 |
@@ -243,7 +227,7 @@
 |  |  |  |  | 10 10 15* | resíduos de agentes indicadores de fendilhação, contendo substâncias perigosas |
 |  |  |  |  | 11 01 16* | resinas de permuta iónica, saturadas ou usadas |
 |  |  |  |  | 11 01 98* | outros resíduos contendo substâncias perigosas |
-|  |  |  |  | 16 01 13* | fluídos de travões |
+|  |  |  |  | 16 01 13* | fluidos de travões |
 |  |  |  |  | 16 01 14* | fluidos anticongelantes contendo substâncias perigosas |
 |  |  |  |  | 16 05 04* | gases em recipientes sob pressão (incluindo *halons*), contendo substâncias perigosas |
 |  |  |  |  | 16 09 03* | peróxidos, por exemplo, água oxigenada |
@@ -268,12 +252,6 @@
 |  |  |  |  | 16 05 06* | produtos químicos de laboratório, contendo ou compostos por substâncias perigosas, incluindo misturas de produtos químicos de laboratório |
 |  |  |  |  | 16 05 07* | produtos químicos inorgânicos de laboratório, contendo ou compostos por substâncias perigosas |
 |  |  |  |  | 16 05 08* | produtos químicos orgânicos fora de uso, contendo ou compostos por substâncias perigosas |
-| 02.32 Resíduos químicos misturados para tratamento |  |  |  |  |  |
-| 1 Perigosos |  |  |  |  |  |
-|  |  |  |  | 19 02 04* | misturas de resíduos, contendo, pelo menos, um resíduo perigoso |
-|  |  |  |  | 19 02 08* | resíduos combustíveis líquidos contendo substâncias perigosas |
-|  |  |  |  | 19 02 09* | resíduos combustíveis sólidos contendo substâncias perigosas |
-|  |  |  |  | 19 02 11* | outros resíduos contendo substâncias perigosas |
 | 02.33 Embalagens poluídas por substâncias perigosas |  |  |  |  |  |
 | 1 Perigosos |  |  |  |  |  |
 |  |  |  |  | 15 01 10* | embalagens contendo ou contaminadas por resíduos de substâncias perigosas |
@@ -282,7 +260,6 @@
 | 03.11 Alcatrões e resíduos carbonados |  |  |  |  |  |
 | 0 Não perigosos |  |  |  |  |  |
 |  |  |  |  | 05 01 17 | betumes |
-|  |  |  |  | 05 06 99 | outros resíduos não anteriormente especificados |
 |  |  |  |  | 06 13 03 | negro de fumo |
 |  |  |  |  | 10 01 25 | resíduos do armazenamento de combustíveis e da preparação de centrais eléctricas a carvão |
 |  |  |  |  | 10 03 02 | resíduos de ânodos |
@@ -300,7 +277,7 @@
 |  |  |  |  | 10 03 17* | resíduos do fabrico de ânodos, contendo alcatrão |
 |  |  |  |  | 10 08 12* | resíduos do fabrico de ânodos, contendo alcatrão |
 |  |  |  |  | 19 11 02* | alcatrões ácidos |
-| 3.12 Lamas de emulsões oleoaquosas |  |  |  |  |  |
+| 03.12 Lamas de emulsões oleoaquosas |  |  |  |  |  |
 | 1 Perigosos |  |  |  |  |  |
 |  |  |  |  | 05 01 06* | lamas contendo hidrocarbonetos, provenientes de operações de manutenção das instalações ou equipamentos |
 |  |  |  |  | 13 04 01* | óleos de porão de navios de navegação interior |
@@ -324,43 +301,33 @@
 |  |  |  |  | 03 03 02 | lamas da lixívia verde (provenientes da valorização da lixívia de cozimento) |
 |  |  |  |  | 04 01 04 | licores de curtimenta, contendo crómio |
 |  |  |  |  | 04 01 05 | licores de curtimenta, sem crómio |
-|  |  |  |  | 06 09 99 | outros resíduos não anteriormente especificados |
-|  |  |  |  | 06 13 99 | outros resíduos não anteriormente especificados |
-|  |  |  |  | 07 01 99 | outros resíduos não anteriormente especificados |
-|  |  |  |  | 07 02 99 | outros resíduos não anteriormente especificados |
-|  |  |  |  | 07 03 99 | outros resíduos não anteriormente especificados |
-|  |  |  |  | 07 04 99 | outros resíduos não anteriormente especificados |
-|  |  |  |  | 07 05 99 | outros resíduos não anteriormente especificados |
-|  |  |  |  | 07 06 99 | outros resíduos não anteriormente especificados |
-|  |  |  |  | 07 07 99 | outros resíduos não anteriormente especificados |
 |  |  |  |  | 11 01 12 | líquidos de lavagem aquosos, não abrangidos em 11 01 11 |
 | 1 Perigosos |  |  |  |  |  |
 |  |  |  |  | 04 01 03* | resíduos de desengorduramento, contendo solventes sem fase aquosa |
 |  |  |  |  | 06 07 03* | lamas de sulfato de bário, contendo mercúrio |
-|  |  |  |  | 07 01 01* | líquidos de lavagem e licores-mãe aquosos |
+|  |  |  |  | 07 01 01* | líquidos de lavagem e licores–mãe aquosos |
 |  |  |  |  | 07 01 07* | resíduos de destilação e resíduos de reacção halogenados |
 |  |  |  |  | 07 01 08* | outros resíduos de destilação e resíduos de reacção |
-|  |  |  |  | 07 02 01* | líquidos de lavagem e licores-mãe aquosos |
+|  |  |  |  | 07 02 01* | líquidos de lavagem e licores–mãe aquosos |
 |  |  |  |  | 07 02 07* | resíduos de destilação e resíduos de reacção halogenados |
 |  |  |  |  | 07 02 08* | outros resíduos de destilação e resíduos de reacção |
-|  |  |  |  | 07 03 01* | líquidos de lavagem e licores-mãe aquosos |
+|  |  |  |  | 07 03 01* | líquidos de lavagem e licores–mãe aquosos |
 |  |  |  |  | 07 03 07* | resíduos de destilação e resíduos de reacção halogenados |
 |  |  |  |  | 07 03 08* | outros resíduos de destilação e resíduos de reacção |
-|  |  |  |  | 07 04 01* | líquidos de lavagem e licores-mãe aquosos |
+|  |  |  |  | 07 04 01* | líquidos de lavagem e licores–mãe aquosos |
 |  |  |  |  | 07 04 07* | resíduos de destilação e resíduos de reacção halogenados |
 |  |  |  |  | 07 04 08* | outros resíduos de destilação e resíduos de reacção |
-|  |  |  |  | 07 05 01* | líquidos de lavagem e licores-mãe aquosos |
+|  |  |  |  | 07 05 01* | líquidos de lavagem e licores–mãe aquosos |
 |  |  |  |  | 07 05 07* | resíduos de destilação e resíduos de reacção halogenados |
 |  |  |  |  | 07 05 08* | outros resíduos de destilação e resíduos de reacção |
-|  |  |  |  | 07 06 01* | líquidos de lavagem e licores-mãe aquosos |
+|  |  |  |  | 07 06 01* | líquidos de lavagem e licores–mãe aquosos |
 |  |  |  |  | 07 06 07* | resíduos de destilação e resíduos de reacção halogenados |
 |  |  |  |  | 07 06 08* | outros resíduos de destilação e resíduos de reacção |
-|  |  |  |  | 07 07 01* | líquidos de lavagem e licores-mãe aquosos |
+|  |  |  |  | 07 07 01* | líquidos de lavagem e licores–mãe aquosos |
 |  |  |  |  | 07 07 07* | resíduos de destilação e resíduos de reacção halogenados |
 |  |  |  |  | 07 07 08* | outros resíduos de destilação e resíduos de reacção |
 |  |  |  |  | 09 01 13* | resíduos líquidos aquosos da recuperação local de prata, não abrangidos em 09 01 06 |
 |  |  |  |  | 11 01 11* | líquidos de lavagem aquosos, contendo substâncias perigosas |
-|  |  |  |  | 19 04 03* | fase sólida não vitrificada |
 | 03.14 Materiais de filtragem e absorventes usados |  |  |  |  |  |
 | 0 Não perigosos |  |  |  |  |  |
 |  |  |  |  | 15 02 03 | absorventes, materiais filtrantes, panos de limpeza e vestuário de protecção, não abrangidos em 15 02 02 |
@@ -397,6 +364,7 @@
 | 03.21 Lamas industriais e do tratamento de efluentes |  |  |  |  |  |
 | 0 Não perigosos |  |  |  |  |  |
 |  |  |  |  | 03 03 05 | lamas de destintagem, provenientes da reciclagem de papel |
+|  |  |  |  | 03 03 10 | rejeitados de fibras e lamas de fibras, *fílers* e revestimentos, provenientes da separação mecânica |
 |  |  |  |  | 04 01 06 | lamas, em especial do tratamento local de efluentes, contendo crómio |
 |  |  |  |  | 04 01 07 | lamas, em especial do tratamento local de efluentes, sem crómio |
 |  |  |  |  | 04 02 20 | lamas do tratamento local de efluentes, não abrangidas em 04 02 19 |
@@ -425,21 +393,14 @@
 |  |  |  |  | 10 11 20 | resíduos sólidos do tratamento local de efluentes, não abrangidos em 10 11 19 |
 |  |  |  |  | 10 12 13 | lamas do tratamento local de efluentes |
 |  |  |  |  | 11 01 10 | lamas e bolos de filtração, não abrangidos em 11 01 09 |
-|  |  |  |  | 11 02 99 | outros resíduos não anteriormente especificados |
 |  |  |  |  | 12 01 15 | lamas de maquinagem, não abrangidas em 12 01 14 |
-|  |  |  |  | 16 10 02 | resíduos líquidos aquosos não abrangidos em 16 10 01 |
-|  |  |  |  | 16 10 04 | concentrados aquosos não abrangidos em 16 10 03 |
-|  |  |  |  | 19 02 06 | lamas de tratamento físico-químico, não abrangidas em 19 02 05 |
-|  |  |  |  | 19 04 04 | resíduos líquidos aquosos da têmpera de resíduos vitrificados |
-|  |  |  |  | 19 06 99 | outros resíduos não anteriormente especificados |
-|  |  |  |  | 19 07 03 | lixiviados de aterros, não abrangidos em 19 07 02 |
+|  |  |  |  | 16 10 02 | resíduos líquidos aquosos, não abrangidos em 16 10 01 |
+|  |  |  |  | 16 10 04 | concentrados aquosos, não abrangidos em 16 10 03 |
 |  |  |  |  | 19 08 12 | lamas do tratamento biológico de águas residuais industriais, não abrangidas em 19 08 11 |
 |  |  |  |  | 19 08 14 | lamas de outros tratamentos de águas residuais industriais, não abrangidas em 19 08 13 |
-|  |  |  |  | 19 08 99 | outros resíduos não anteriormente especificados |
-|  |  |  |  | 19 11 06 | lamas do tratamento local de efluentes, não abrangidas em 19 11 05 |
 |  |  |  |  | 19 13 04 | lamas da descontaminação de solos, não abrangidas em 19 13 03 |
 |  |  |  |  | 19 13 06 | lamas da descontaminação de águas freáticas, não abrangidas em 19 13 05 |
-|  |  |  |  | 19 13 08 | resíduos líquidos aquosos e concentrados aquosos da descontaminação de águas freáticas, não abrangidas em 19 13 07 |
+|  |  |  |  | 19 13 08 | resíduos líquidos aquosos e concentrados aquosos da descontaminação de águas freáticas, não abrangidos em 19 13 07 |
 | 1 Perigosos |  |  |  |  |  |
 |  |  |  |  | 04 02 19* | lamas do tratamento local de efluentes, contendo substâncias perigosas |
 |  |  |  |  | 05 01 09* | lamas do tratamento local de efluentes, contendo substâncias perigosas |
@@ -459,19 +420,12 @@
 |  |  |  |  | 12 01 14* | lamas de maquinagem, contendo substâncias perigosas |
 |  |  |  |  | 16 10 01* | resíduos líquidos aquosos contendo substâncias perigosas |
 |  |  |  |  | 16 10 03* | concentrados aquosos contendo substâncias perigosas |
-|  |  |  |  | 19 02 05* | lamas de tratamento físico-químico, contendo substâncias perigosas |
-|  |  |  |  | 19 07 02* | lixiviados de aterros, contendo substâncias perigosas |
 |  |  |  |  | 19 08 11* | lamas do tratamento biológico de águas residuais industriais, contendo substâncias perigosas |
 |  |  |  |  | 19 08 13* | lamas de outros tratamentos de águas residuais industriais, contendo substâncias perigosas |
-|  |  |  |  | 19 11 05* | lamas do tratamento local de efluentes, contendo substâncias perigosas |
 |  |  |  |  | 19 13 03* | lamas da descontaminação de solos, contendo substâncias perigosas |
 |  |  |  |  | 19 13 05* | lamas da descontaminação de águas freáticas, contendo substâncias perigosas |
 |  |  |  |  | 19 13 07* | resíduos líquidos aquosos e concentrados aquosos da descontaminação de águas freáticas, contendo substâncias perigosas |
 | 03.22 Lamas com hidrocarbonetos |  |  |  |  |  |
-| 0 Não perigosos |  |  |  |  |  |
-|  |  |  |  | 05 01 99 | outros resíduos não anteriormente especificados |
-|  |  |  |  | 05 07 99 | outros resíduos não anteriormente especificados |
-|  |  |  |  | 19 11 99 | outros resíduos não anteriormente especificados |
 | 1 Perigosos |  |  |  |  |  |
 |  |  |  |  | 01 05 05* | lamas e outros resíduos de perfuração contendo hidrocarbonetos |
 |  |  |  |  | 10 02 11* | resíduos do tratamento da água de arrefecimento, contendo hidrocarbonetos |
@@ -486,6 +440,23 @@
 |  |  |  |  | 16 07 08* | resíduos contendo hidrocarbonetos |
 |  |  |  |  | 19 08 10* | misturas de gorduras e óleos, da separação óleo/água, não abrangidas em 19 08 09 |
 |  |  |  |  | 19 11 03* | resíduos líquidos aquosos |
+| 03.3 Lamas e resíduos líquidos do tratamento de resíduos |  |  |  |  |  |
+| 03.31 Lamas e resíduos líquidos do tratamento de resíduos |  |  |  |  |  |
+| 0 Não perigosos |  |  |  |  |  |
+|  |  |  |  | 19 02 06 | lamas de tratamento físico–químico, não abrangidas em 19 02 05 |
+|  |  |  |  | 19 04 04 | resíduos líquidos aquosos da têmpera de resíduos vitrificados |
+|  |  |  |  | 19 06 03 | licores do tratamento anaeróbio de resíduos urbanos e equiparados |
+|  |  |  |  | 19 06 04 | lamas e lodos de digestores de tratamento anaeróbio de resíduos urbanos e equiparados |
+|  |  |  |  | 19 06 05 | licores do tratamento anaeróbio de resíduos animais e vegetais |
+|  |  |  |  | 19 06 06 | lamas e lodos de digestores de tratamento anaeróbio de resíduos animais e vegetais |
+|  |  |  |  | 19 07 03 | lixiviados de aterros, não abrangidos em 19 07 02 |
+|  |  |  |  | 19 11 06 | lamas do tratamento local de efluentes, não abrangidas em 19 11 05 |
+| 1 Perigosos |  |  |  |  |  |
+|  |  |  |  | 19 02 05* | lamas de tratamento físico–químico, contendo substâncias perigosas |
+|  |  |  |  | 19 02 08* | resíduos combustíveis líquidos contendo substâncias perigosas |
+|  |  |  |  | 19 02 11* | outros resíduos contendo substâncias perigosas |
+|  |  |  |  | 19 07 02* | lixiviados de aterros, contendo substâncias perigosas |
+|  |  |  |  | 19 11 05* | lamas do tratamento local de efluentes, contendo substâncias perigosas |
 | 05 Resíduos da prestação de cuidados de saúde e da investigação biológica |  |  |  |  |  |
 | 05.1 Resíduos infecciosos da prestação de cuidados de saúde |  |  |  |  |  |
 | 05.11 Resíduos infecciosos da prestação de cuidados de saúde a pessoas |  |  |  |  |  |
@@ -505,7 +476,7 @@
 |  |  |  |  | 18 02 01 | objectos cortantes e perfurantes (excepto 18 02 02) |
 |  |  |  |  | 18 02 03 | resíduos cuja recolha e eliminação não está sujeita a requisitos específicos tendo em vista a prevenção de infecções |
 | 06 Resíduos metálicos |  |  |  |  |  |
-| 06.1 Resíduos e escórias de metais ferrosos |  |  |  |  |  |
+| 06.1 Resíduos metálicos ferrosos |  |  |  |  |  |
 | 06.11 Resíduos e escórias de metais ferrosos |  |  |  |  |  |
 | 0 Não perigosos |  |  |  |  |  |
 |  |  |  |  | 10 02 10 | escamas de laminagem |
@@ -517,11 +488,7 @@
 |  |  |  |  | 19 01 02 | materiais ferrosos removidos das cinzas |
 |  |  |  |  | 19 10 01 | resíduos de ferro ou aço |
 |  |  |  |  | 19 12 02 | metais ferrosos |
-| 06.2 Resíduos e escórias de metais não ferrosos |  |  |  |  |  |
-| 06.21 Resíduos de metais preciosos |  |  |  |  |  |
-| 1 Perigosos |  |  |  |  |  |
-|  |  |  |  | 09 01 06* | resíduos contendo prata, do tratamento local de resíduos fotográficos |
-|  |  |  |  | 18 01 10* | resíduos de amálgamas de tratamentos dentários |
+| 06.2 Resíduos metálicos não ferrosos |  |  |  |  |  |
 | 06.23 Outros resíduos de alumínio |  |  |  |  |  |
 | 0 Não perigosos |  |  |  |  |  |
 |  |  |  |  | 17 04 02 | alumínio |
@@ -534,27 +501,23 @@
 | 06.26 Resíduos de outros metais |  |  |  |  |  |
 | 0 Não perigosos |  |  |  |  |  |
 |  |  |  |  | 11 05 01 | escórias de zinco |
+|  |  |  |  | 12 01 03 | aparas e limalhas de metais não ferrosos |
+|  |  |  |  | 12 01 04 | poeiras e partículas de metais não ferrosos |
+|  |  |  |  | 16 01 18 | metais não ferrosos |
 |  |  |  |  | 17 04 04 | zinco |
 |  |  |  |  | 17 04 06 | estanho |
-| 06.3 Resíduos mistos de metais |  |  |  |  |  |
+|  |  |  |  | 17 04 11 | cabos não abrangidos em 17 04 10 |
+|  |  |  |  | 19 10 02 | resíduos não ferrosos |
+|  |  |  |  | 19 12 03 | metais não ferrosos |
+| 06.3 Resíduos mistos de metais ferrosos e não ferrosos |  |  |  |  |  |
 | 06.31 Embalagens metálicas mistas |  |  |  |  |  |
 | 0 Não perigosos |  |  |  |  |  |
 |  |  |  |  | 15 01 04 | embalagens de metal |
 | 06.32 Outros resíduos de metal misturados |  |  |  |  |  |
 | 0 Não perigosos |  |  |  |  |  |
 |  |  |  |  | 02 01 10 | resíduos metálicos |
-|  |  |  |  | 10 10 99 | outros resíduos não anteriormente especificados |
-|  |  |  |  | 12 01 03 | aparas e limalhas de metais não ferrosos |
-|  |  |  |  | 12 01 04 | poeiras e partículas de metais não ferrosos |
-|  |  |  |  | 16 01 18 | metais não ferrosos |
 |  |  |  |  | 17 04 07 | mistura de metais |
-|  |  |  |  | 17 04 11 | cabos não abrangidos em 17 04 10 |
-|  |  |  |  | 19 10 02 | resíduos não ferrosos |
-|  |  |  |  | 19 12 03 | metais não ferrosos |
 |  |  |  |  | 20 01 40 | metais |
-| 1 Perigosos |  |  |  |  |  |
-|  |  |  |  | 17 04 09* | resíduos metálicos contaminados com substâncias perigosas |
-|  |  |  |  | 17 04 10* | cabos contendo hidrocarbonetos, alcatrão ou outras substâncias perigosas |
 | 07 Resíduos não metálicos |  |  |  |  |  |
 | 07.1 Resíduos de vidro |  |  |  |  |  |
 | 07.11 Vidro de embalagem |  |  |  |  |  |
@@ -575,8 +538,6 @@
 |  |  |  |  | 15 01 01 | embalagens de papel e cartão |
 | 07.23 Outros resíduos de papel e cartão |  |  |  |  |  |
 | 0 Não perigosos |  |  |  |  |  |
-|  |  |  |  | 03 03 10 | rejeitados de fibras e lamas de fibras, *fílers* e revestimentos, provenientes da separação mecânica |
-|  |  |  |  | 03 03 99 | outros resíduos não anteriormente especificados |
 |  |  |  |  | 19 12 01 | papel e cartão |
 |  |  |  |  | 20 01 01 | papel e cartão |
 | 07.3 Resíduos de borracha |  |  |  |  |  |
@@ -632,10 +593,9 @@
 | 0 Não perigosos |  |  |  |  |  |
 |  |  |  |  | 04 01 01 | resíduos das operações de descarna e divisão de tripa |
 |  |  |  |  | 04 01 02 | resíduos da operação de calagem |
-|  |  |  |  | 04 01 08 | resíduos de pele curtida (aparas azuis, surragem, poeiras) contendo crómio |
-|  |  |  |  | 04 01 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 04 01 08 | resíduos da operação de calagem resíduos de pele curtida (aparas azuis, surragem, poeiras) contendo crómio |
 | 07.7 Resíduos contendo PCB |  |  |  |  |  |
-| 07.71 07.71 Óleos contendo PCB |  |  |  |  |  |
+| 07.71 Óleos contendo PCB |  |  |  |  |  |
 | 1 Perigosos |  |  |  |  |  |
 |  |  |  |  | 13 01 01* | óleos hidráulicos contendo PCB |
 |  |  |  |  | 13 03 01* | óleos isolantes e de transmissão de calor, contendo PCB |
@@ -677,7 +637,7 @@
 |  |  |  |  | 20 01 34 | pilhas e acumuladores, não abrangidos em 20 01 33 |
 | 1 Perigosos |  |  |  |  |  |
 |  |  |  |  | 16 06 01* | pilhas de chumbo |
-|  |  |  |  | 16 06 02* | pilhas de níquel-cádmio |
+|  |  |  |  | 16 06 02* | pilhas de níquel–cádmio |
 |  |  |  |  | 16 06 03* | pilhas contendo mercúrio |
 |  |  |  |  | 20 01 33* | pilhas e acumuladores abrangidos em 16 06 01, 16 06 02 ou 16 06 03 e pilhas e acumuladores, não triados, contendo essas pilhas ou acumuladores |
 | 08.43 Outras máquinas e componentes de equipamento fora de uso |  |  |  |  |  |
@@ -685,7 +645,6 @@
 |  |  |  |  | 16 01 12 | pastilhas de travões, não abrangidas em 16 01 11 |
 |  |  |  |  | 16 01 16 | depósitos para gás liquefeito |
 |  |  |  |  | 16 01 22 | componentes não anteriormente especificados |
-|  |  |  |  | 16 01 99 | outros resíduos não anteriormente especificados |
 |  |  |  |  | 16 02 16 | componentes retirados de equipamento fora de uso, não abrangidos em 16 02 15 |
 | 1 Perigosos |  |  |  |  |  |
 |  |  |  |  | 16 01 07* | filtros de óleo |
@@ -695,52 +654,47 @@
 |  |  |  |  | 16 02 15* | componentes perigosos retirados de equipamento fora de uso |
 |  |  |  |  | 20 01 21* | lâmpadas fluorescentes e outros resíduos contendo mercúrio |
 | 09 Resíduos de origem animal e vegetal |  |  |  |  |  |
-| 09.1 Resíduos da confecção de alimentos e de produtos alimentares |  |  |  |  |  |
+| 09.1 Resíduos de origem animal e mistos de alimentos |  |  |  |  |  |
 | 09.11 Resíduos da confecção de alimentos e de produtos alimentares de origem animal |  |  |  |  |  |
 | 0 Não perigosos |  |  |  |  |  |
 |  |  |  |  | 02 01 02 | resíduos de tecidos animais |
 |  |  |  |  | 02 02 01 | lamas provenientes da lavagem e limpeza |
 |  |  |  |  | 02 02 02 | resíduos de tecidos animais |
-| 09.12 Resíduos da confecção de alimentos e de produtos alimentares de origem vegetal |  |  |  |  |  |
+|  |  |  |  | 02 02 03 | materiais impróprios para consumo ou processamento |
+|  |  |  |  | 02 05 01 | materiais impróprios para consumo ou processamento |
+| 09.12 Resíduos mistos da confecção de alimentos e de produtos alimentares |  |  |  |  |  |
+| 0 Não perigosos |  |  |  |  |  |
+|  |  |  |  | 02 03 02 | resíduos de agentes conservantes |
+|  |  |  |  | 02 06 02 | resíduos de agentes conservantes |
+|  |  |  |  | 19 08 09 | misturas de gorduras e óleos, da separação óleo/água, contendo apenas óleos e gorduras alimentares |
+|  |  |  |  | 20 01 08 | resíduos biodegradáveis de cozinhas e cantinas |
+|  |  |  |  | 20 01 25 | óleos e gorduras alimentares |
+| 09.2 Resíduos vegetais |  |  |  |  |  |
+| 09.21 Resíduos vegetais |  |  |  |  |  |
+| 0 Não perigosos |  |  |  |  |  |
+|  |  |  |  | 02 01 07 | resíduos silvícolas |
+|  |  |  |  | 20 02 01 | resíduos biodegradáveis |
+| 09.22 Resíduos da confecção de alimentos e de produtos alimentares de origem vegetal |  |  |  |  |  |
 | 0 Não perigosos |  |  |  |  |  |
 |  |  |  |  | 02 01 01 | lamas provenientes da lavagem e limpeza |
 |  |  |  |  | 02 01 03 | resíduos de tecidos vegetais |
 |  |  |  |  | 02 03 01 | lamas de lavagem, limpeza, descasque, centrifugação e separação |
 |  |  |  |  | 02 03 03 | resíduos da extracção por solventes |
 |  |  |  |  | 02 03 04 | materiais impróprios para consumo ou processamento |
-|  |  |  |  | 02 03 99 | outros resíduos não anteriormente especificados |
-|  |  |  |  | 02 04 99 | outros resíduos não anteriormente especificados |
-|  |  |  |  | 02 07 01 | resíduos da lavagem, limpeza e redução mecânica das matérias-primas |
-|  |  |  |  | 02 07 02 | resíduos da destilação de álcool |
-| 09.13 Resíduos mistos da confecção de alimentos e de produtos alimentares |  |  |  |  |  |
-| 0 Não perigosos |  |  |  |  |  |
-|  |  |  |  | 02 01 99 | outros resíduos não anteriormente especificados |
-|  |  |  |  | 02 02 03 | materiais impróprios para consumo ou processamento |
-|  |  |  |  | 02 02 99 | outros resíduos não anteriormente especificados |
-|  |  |  |  | 02 03 02 | resíduos de agentes conservantes |
-|  |  |  |  | 02 05 01 | materiais impróprios para consumo ou processamento |
-|  |  |  |  | 02 05 99 | outros resíduos não anteriormente especificados |
 |  |  |  |  | 02 06 01 | materiais impróprios para consumo ou processamento |
-|  |  |  |  | 02 06 02 | resíduos de agentes conservantes |
+|  |  |  |  | 02 07 01 | resíduos da lavagem, limpeza e redução mecânica das matérias–primas |
+|  |  |  |  | 02 07 02 | resíduos da destilação de álcool |
 |  |  |  |  | 02 07 04 | materiais impróprios para consumo ou processamento |
-|  |  |  |  | 19 08 09 | misturas de gorduras e óleos, da separação óleo/água, contendo apenas óleos e gorduras alimentares |
-|  |  |  |  | 20 01 08 | resíduos biodegradáveis de cozinhas e cantinas |
-|  |  |  |  | 20 01 25 | óleos e gorduras alimentares |
-|  |  |  |  | 20 03 02 | resíduos de mercados |
-| 09.2 Resíduos vegetais |  |  |  |  |  |
-| 09.21 Resíduos vegetais |  |  |  |  |  |
-| 0 Não perigosos |  |  |  |  |  |
-|  |  |  |  | 02 01 07 | resíduos silvícolas |
-|  |  |  |  | 20 02 01 | resíduos biodegradáveis |
 | 09.3 Pasta e estrume |  |  |  |  |  |
 | 09.31 Pasta e estrume |  |  |  |  |  |
 | 0 Não perigosos |  |  |  |  |  |
 |  |  |  |  | 02 01 06 | fezes, urina, e estrume de animais (incluindo palha suja), efluentes recolhidos separadamente e tratados noutro local |
-| 10 Resíduos ordinários mistos |  |  |  |  |  |
+| 10 Resíduos mistos |  |  |  |  |  |
 | 10.1 Resíduos domésticos e similares |  |  |  |  |  |
 | 10.11 Resíduos domésticos |  |  |  |  |  |
 | 0 Não perigosos |  |  |  |  |  |
 |  |  |  |  | 20 03 01 | misturas de resíduos urbanos e equiparados |
+|  |  |  |  | 20 03 02 | resíduos de mercados |
 |  |  |  |  | 20 03 07 | monstros |
 |  |  |  |  | 20 03 99 | resíduos urbanos e equiparados não anteriormente especificados |
 | 10.12 Resíduos da limpeza de ruas |  |  |  |  |  |
@@ -753,44 +707,104 @@
 |  |  |  |  | 15 01 06 | misturas de embalagens |
 | 10.22 Outros materiais mistos e não diferenciados |  |  |  |  |  |
 | 0 Não perigosos |  |  |  |  |  |
+|  |  |  |  | 01 03 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 01 04 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 01 05 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 02 01 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 02 02 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 02 03 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 02 04 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 02 05 99 | outros resíduos não anteriormente especificados |
 |  |  |  |  | 02 06 99 | outros resíduos não anteriormente especificados |
 |  |  |  |  | 02 07 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 03 01 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 03 03 07 | rejeitados mecanicamente separados, do fabrico de pasta a partir de papel e cartão usado |
+|  |  |  |  | 03 03 08 | resíduos da triagem de papel e cartão destinados a reciclagem |
+|  |  |  |  | 03 03 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 04 01 99 | outros resíduos não anteriormente especificados |
 |  |  |  |  | 04 02 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 05 01 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 05 06 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 05 07 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 06 01 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 06 02 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 06 03 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 06 04 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 06 06 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 06 07 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 06 08 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 06 09 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 06 10 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 06 11 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 06 13 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 07 01 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 07 02 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 07 03 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 07 04 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 07 05 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 07 06 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 07 07 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 08 01 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 08 02 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 08 03 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 08 04 99 | outros resíduos não anteriormente especificados |
 |  |  |  |  | 09 01 07 | película e papel fotográfico com prata ou compostos de prata |
 |  |  |  |  | 09 01 08 | película e papel fotográfico sem prata ou compostos de prata |
 |  |  |  |  | 09 01 99 | outros resíduos não anteriormente especificados |
 |  |  |  |  | 10 01 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 10 02 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 10 03 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 10 04 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 10 05 99 | outros resíduos não anteriormente especificados |
 |  |  |  |  | 10 06 99 | outros resíduos não anteriormente especificados |
 |  |  |  |  | 10 07 99 | outros resíduos não anteriormente especificados |
 |  |  |  |  | 10 08 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 10 09 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 10 10 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 10 11 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 10 12 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 10 13 99 | outros resíduos não anteriormente especificados |
 |  |  |  |  | 11 01 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 11 02 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 11 05 99 | outros resíduos não anteriormente especificados |
 |  |  |  |  | 12 01 13 | resíduos de soldadura |
 |  |  |  |  | 12 01 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 16 01 99 | outros resíduos não anteriormente especificados |
 |  |  |  |  | 16 03 04 | resíduos inorgânicos não abrangidos em 16 03 03 |
 |  |  |  |  | 16 03 06 | resíduos orgânicos não abrangidos em 16 03 05 |
 |  |  |  |  | 16 07 99 | outros resíduos não anteriormente especificados |
-|  |  |  |  | 19 02 03 | misturas de resíduos, contendo apenas resíduos não perigosos |
-|  |  |  |  | 19 02 10 | resíduos combustíveis não abrangidos em 19 02 08 e 19 02 09 |
+|  |  |  |  | 19 01 99 | outros resíduos não anteriormente especificados |
 |  |  |  |  | 19 02 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 19 05 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 19 06 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 19 08 01 | gradados |
+|  |  |  |  | 19 08 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 19 09 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 19 11 99 | outros resíduos não anteriormente especificados |
 |  |  |  |  | 20 01 99 | outras fracções não anteriormente especificadas |
 | 1 Perigosos |  |  |  |  |  |
+|  |  |  |  | 09 01 06* | resíduos contendo prata, do tratamento local de resíduos fotográficos |
 |  |  |  |  | 16 03 03* | resíduos inorgânicos contendo substâncias perigosas |
 |  |  |  |  | 16 03 05* | resíduos orgânicos contendo substâncias perigosas |
+|  |  |  |  | 17 04 09* | resíduos metálicos contaminados com substâncias perigosas |
+|  |  |  |  | 17 04 10* | cabos contendo hidrocarbonetos, alcatrão ou outras substâncias perigosas |
+|  |  |  |  | 18 01 10* | resíduos de amálgamas de tratamentos dentários |
 | 10.3 Resíduos de triagem |  |  |  |  |  |
 | 10.32 Outros resíduos de triagem |  |  |  |  |  |
 | 0 Não perigosos |  |  |  |  |  |
-|  |  |  |  | 03 03 07 | rejeitados mecanicamente separados, do fabrico de pasta a partir de papel e cartão usado |
-|  |  |  |  | 03 03 08 | resíduos da triagem de papel e cartão destinados a reciclagem |
+|  |  |  |  | 19 02 03 | misturas de resíduos, contendo apenas resíduos não perigosos |
+|  |  |  |  | 19 02 10 | resíduos combustíveis não abrangidos em 19 02 08 e 19 02 09 |
 |  |  |  |  | 19 05 01 | fracção não compostada de resíduos urbanos e similares |
 |  |  |  |  | 19 05 02 | fracção não compostada de resíduos animais e vegetais |
 |  |  |  |  | 19 05 03 | composto fora de especificação |
-|  |  |  |  | 19 05 99 | outros resíduos não anteriormente especificados |
-|  |  |  |  | 19 08 01 | gradados |
 |  |  |  |  | 19 10 04 | fracções leves e poeiras, não abrangidas em 19 10 03 |
 |  |  |  |  | 19 10 06 | outras fracções, não abrangidas em 19 10 05 |
 |  |  |  |  | 19 12 10 | resíduos combustíveis (combustíveis derivados de resíduos) |
 |  |  |  |  | 19 12 12 | outros resíduos (incluindo misturas de materiais) do tratamento mecânico de resíduos, não abrangidos em 19 12 11 |
 | 1 Perigosos |  |  |  |  |  |
+|  |  |  |  | 19 02 04* | misturas de resíduos, contendo, pelo menos, um resíduo perigoso |
+|  |  |  |  | 19 02 09* | resíduos combustíveis sólidos contendo substâncias perigosas |
+|  |  |  |  | 19 04 03* | fase sólida não vitrificada |
 |  |  |  |  | 19 10 03* | fracções leves e poeiras, contendo substâncias perigosas |
 |  |  |  |  | 19 10 05* | outras fracções, contendo substâncias perigosas |
 |  |  |  |  | 19 12 11* | outros resíduos (incluindo misturas de materiais) do tratamento mecânico de resíduos, contendo substâncias perigosas |
@@ -798,10 +812,6 @@
 | 11.1 Lamas do tratamento de água de esgoto |  |  |  |  |  |
 | 11.11 Lamas do tratamento das águas de esgotos urbanos |  |  |  |  |  |
 | 0 Não perigosos |  |  |  |  |  |
-|  |  |  |  | 19 06 03 | licores do tratamento anaeróbio de resíduos urbanos e equiparados |
-|  |  |  |  | 19 06 04 | lamas e lodos de digestores de tratamento anaeróbio de resíduos urbanos e equiparados |
-|  |  |  |  | 19 06 05 | licores do tratamento anaeróbio de resíduos animais e vegetais |
-|  |  |  |  | 19 06 06 | lamas e lodos de digestores de tratamento anaeróbio de resíduos animais e vegetais |
 |  |  |  |  | 19 08 05 | lamas do tratamento de águas residuais urbanas |
 | 11.12 Lamas biodegradáveis do tratamento das águas de outros esgotos |  |  |  |  |  |
 | 0 Não perigosos |  |  |  |  |  |
@@ -817,11 +827,6 @@
 | 0 Não perigosos |  |  |  |  |  |
 |  |  |  |  | 05 01 13 | lamas do tratamento de água para abastecimento de caldeiras |
 |  |  |  |  | 19 09 02 | lamas de clarificação da água |
-|  |  |  |  | 19 09 99 | outros resíduos anteriormente não especificados |
-| 11.3 Lamas de dragagem não poluídas |  |  |  |  |  |
-| 11.31 Lamas de dragagem não poluídas |  |  |  |  |  |
-| 0 Não perigosos |  |  |  |  |  |
-|  |  |  |  | 17 05 06 | lamas de dragagem, não abrangidas em 17 05 05 |
 | 11.4 Conteúdo de fossas |  |  |  |  |  |
 | 11.41 Conteúdo de fossas |  |  |  |  |  |
 | 0 Não perigosos |  |  |  |  |  |
@@ -831,17 +836,15 @@
 | 12.1 Resíduos de construção e demolição |  |  |  |  |  |
 | 12.11 Resíduos de betão, tijolos e gesso |  |  |  |  |  |
 | 0 Não perigosos |  |  |  |  |  |
-|  |  |  |  | 10 12 08 | resíduos do fabrico de peças cerâmicas, tijolos, ladrilhos, telhas e produtos de construção (após o processo térmico) |
-|  |  |  |  | 10 12 99 | outros resíduos não anteriormente especificados |
-|  |  |  |  | 10 13 14 | resíduos de betão e de lamas de betão |
-|  |  |  |  | 10 13 99 | outros resíduos não anteriormente especificados |
 |  |  |  |  | 17 01 01 | betão |
 |  |  |  |  | 17 01 02 | tijolos |
 |  |  |  |  | 17 01 03 | ladrilhos, telhas e materiais cerâmicos |
 |  |  |  |  | 17 01 07 | misturas de betão, tijolos, ladrilhos, telhas e materiais cerâmicos, não abrangidas em 17 01 06 |
+|  |  |  |  | 17 05 08 | balastros de linhas de caminho–de–ferro, não abrangidos em 17 05 07 |
 |  |  |  |  | 17 08 02 | materiais de construção à base de gesso, não abrangidos em 17 08 01 |
 | 1 Perigosos |  |  |  |  |  |
 |  |  |  |  | 17 01 06* | misturas ou fracções separadas de betão, tijolos, ladrilhos, telhas e materiais cerâmicos, contendo substâncias perigosas |
+|  |  |  |  | 17 05 07* | balastros de linhas de caminho–de–ferro, contendo substâncias perigosas |
 |  |  |  |  | 17 08 01* | materiais de construção à base de gesso, contaminados com substâncias perigosas |
 | 12.12 Resíduos de materiais de revestimento rodoviário hidrocarbonizados |  |  |  |  |  |
 | 0 Não perigosos |  |  |  |  |  |
@@ -876,32 +879,24 @@
 |  |  |  |  | 01 01 02 | resíduos da extracção de minérios não metálicos |
 |  |  |  |  | 01 03 06 | rejeitados não abrangidos em 01 03 04 e 01 03 05 |
 |  |  |  |  | 01 03 08 | poeiras e pós, não abrangidos em 01 03 07 |
-|  |  |  |  | 01 03 09 | lamas vermelhas da produção de alumina, não abrangidas em 01 03 |
-|  |  |  |  | 01 03 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 01 03 09 | lamas vermelhas da produção de alumina, não abrangidas em 01 03 07 |
 |  |  |  |  | 01 04 08 | gravilhas e fragmentos de rocha, não abrangidos em 01 04 07 |
 |  |  |  |  | 01 04 09 | areias e argilas |
 |  |  |  |  | 01 04 10 | poeiras e pós, não abrangidos em 01 04 07 |
-|  |  |  |  | 01 04 11 | resíduos da preparação de minérios de potássio e de sal-gema, não abrangidos em 01 04 07 |
+|  |  |  |  | 01 04 11 | resíduos da preparação de minérios de potássio e de sal–gema, não abrangidos em 01 04 07 |
 |  |  |  |  | 01 04 12 | rejeitados e outros resíduos, resultantes da lavagem e limpeza de minérios, não abrangidos em 01 04 07 e 01 04 11 |
 |  |  |  |  | 01 04 13 | resíduos do corte e serragem de pedra, não abrangidos em 01 04 07 |
-|  |  |  |  | 01 04 99 | outros resíduos não anteriormente especificados |
 |  |  |  |  | 01 05 04 | lamas e outros resíduos de perfuração, contendo água doce |
 |  |  |  |  | 01 05 07 | lamas e outros resíduos de perfuração, contendo sais de bário, não abrangidos em 01 05 05 e 01 05 06 |
 |  |  |  |  | 01 05 08 | lamas e outros resíduos de perfuração, contendo cloretos, não abrangidos em 01 05 05 e 01 05 06 |
-|  |  |  |  | 01 05 99 | outros resíduos não anteriormente especificados |
 |  |  |  |  | 02 04 01 | terras provenientes da limpeza e lavagem da beterraba |
 |  |  |  |  | 08 02 02 | lamas aquosas contendo materiais cerâmicos |
 |  |  |  |  | 10 11 10 | resíduos da preparação da mistura (antes do processo térmico), não abrangidos em 10 11 09 |
-|  |  |  |  | 10 12 01 | resíduos da preparação da mistura (antes do processo térmico) |
+|  |  |  |  | 10 12 01 | resíduos da preparação de misturas antes do tratamento térmico |
 |  |  |  |  | 10 13 01 | resíduos da preparação de misturas antes do tratamento térmico |
-|  |  |  |  | 17 05 04 | solos e rochas, não abrangidos em 17 05 03 |
-|  |  |  |  | 17 05 08 | balastros de linhas de caminho-de-ferro, não abrangidos em 17 05 07 |
-|  |  |  |  | 19 01 99 | outros resíduos não anteriormente especificados |
 |  |  |  |  | 19 08 02 | resíduos do desarenamento |
 |  |  |  |  | 19 09 01 | resíduos sólidos de gradagens e filtração primária |
-|  |  |  |  | 19 12 09 | substâncias minerais (por exemplo, areia, rochas) |
 |  |  |  |  | 19 13 02 | resíduos sólidos da descontaminação de solos, não abrangidos em 19 13 01 |
-|  |  |  |  | 20 02 02 | terras e pedras |
 |  |  |  |  | 20 02 03 | outros resíduos não biodegradáveis |
 | 1 Perigosos |  |  |  |  |  |
 |  |  |  |  | 01 03 04* | rejeitados geradores de ácidos, resultantes da transformação de sulfuretos |
@@ -922,7 +917,7 @@
 |  |  |  |  | 10 03 20 | poeiras de gases de combustão, não abrangidas em 10 03 19 |
 |  |  |  |  | 10 03 24 | resíduos sólidos do tratamento de gases, não abrangidos em 10 03 23 |
 |  |  |  |  | 10 03 26 | lamas e bolos de filtração do tratamento de gases, não abrangidos em 10 03 25 |
-|  |  |  |  | 10 07 03 | resíduos sólidos do tratamento de gases |
+|  |  |  |  | 10 07 03 | resíduos sólidos provenientes do tratamento de gases |
 |  |  |  |  | 10 07 05 | lamas e bolos de filtração do tratamento de gases |
 |  |  |  |  | 10 08 16 | poeiras de gases de combustão, não abrangidas em 10 08 15 |
 |  |  |  |  | 10 08 18 | lamas e bolos de filtração do tratamento de gases de combustão, não abrangidos em 10 08 17 |
@@ -942,7 +937,7 @@
 |  |  |  |  | 10 03 23* | resíduos sólidos do tratamento de gases, contendo substâncias perigosas |
 |  |  |  |  | 10 03 25* | lamas e bolos de filtração do tratamento de gases, contendo substâncias perigosas |
 |  |  |  |  | 10 04 04* | poeiras de gases de combustão |
-|  |  |  |  | 10 04 06* | resíduos sólidos do tratamento de gases |
+|  |  |  |  | 10 04 06* | resíduos sólidos provenientes do tratamento de gases |
 |  |  |  |  | 10 04 07* | lamas e bolos de filtração do tratamento de gases |
 |  |  |  |  | 10 05 03* | poeiras de gases de combustão |
 |  |  |  |  | 10 05 05* | resíduos sólidos do tratamento de gases |
@@ -960,19 +955,14 @@
 |  |  |  |  | 10 13 12* | resíduos sólidos do tratamento de gases, contendo substâncias perigosas |
 |  |  |  |  | 10 14 01* | resíduos de limpeza de gases, contendo mercúrio |
 |  |  |  |  | 11 05 03* | resíduos sólidos do tratamento de gases |
-|  |  |  |  | 19 01 05* | bolos de filtração provenientes do tratamento de gases |
-|  |  |  |  | 19 01 06* | resíduos líquidos aquosos provenientes do tratamento de gases e outros resíduos líquidos aquosos |
-|  |  |  |  | 19 01 07* | resíduos sólidos provenientes do tratamento de gases |
-|  |  |  |  | 19 04 02* | cinzas volantes e outros resíduos do tratamento de gases de combustão |
-|  |  |  |  | 19 11 07* | resíduos da limpeza de gases de combustão |
 | 12.42 Escórias e cinzas de tratamentos térmicos e de combustão |  |  |  |  |  |
 | 0 Não perigosos |  |  |  |  |  |
 |  |  |  |  | 06 09 02 | escórias com fósforo |
 |  |  |  |  | 10 01 01 | cinzas, escórias e poeiras de caldeiras (excluindo as poeiras de caldeiras, abrangidas em 10 01 04) |
 |  |  |  |  | 10 01 02 | cinzas volantes da combustão de carvão |
 |  |  |  |  | 10 01 03 | cinzas volantes da combustão de turfa ou madeira não tratada |
-|  |  |  |  | 10 01 15 | cinzas, escórias e poeiras de caldeiras de co-incineração, não abrangidas em 10 01 14 |
-|  |  |  |  | 10 01 17 | cinzas volantes de co-incineração, não abrangidas em 10 01 16 |
+|  |  |  |  | 10 01 15 | cinzas, escórias e poeiras de caldeiras de co–incineração, não abrangidas em 10 01 14 |
+|  |  |  |  | 10 01 17 | cinzas volantes de co–incineração, não abrangidas em 10 01 16 |
 |  |  |  |  | 10 01 24 | areias de leitos fluidizados |
 |  |  |  |  | 10 02 01 | resíduos do processamento de escórias |
 |  |  |  |  | 10 02 02 | escórias não processadas |
@@ -997,16 +987,11 @@
 |  |  |  |  | 10 10 12 | outras partículas não abrangidas em 10 10 11 |
 |  |  |  |  | 10 12 03 | partículas e poeiras |
 |  |  |  |  | 11 05 02 | cinzas de zinco |
-|  |  |  |  | 19 01 12 | cinzas e escórias, não abrangidas em 19 01 11 |
-|  |  |  |  | 19 01 14 | cinzas volantes não abrangidas em 19 01 13 |
-|  |  |  |  | 19 01 16 | cinzas de caldeiras, não abrangidas em 19 01 15 |
-|  |  |  |  | 19 01 18 | resíduos de pirólise, não abrangidos em 19 01 17 |
-|  |  |  |  | 19 01 19 | areias de leitos fluidizados |
 | 1 Perigosos |  |  |  |  |  |
 |  |  |  |  | 10 01 04* | cinzas volantes e poeiras de caldeiras, da combustão de hidrocarbonetos |
 |  |  |  |  | 10 01 13* | cinzas volantes da combustão de hidrocarbonetos emulsionados utilizados como combustível |
-|  |  |  |  | 10 01 14* | cinzas, escórias e poeiras de caldeiras de co-incineração, contendo substâncias perigosas |
-|  |  |  |  | 10 01 16* | cinzas volantes de co-incineração, contendo substâncias perigosas |
+|  |  |  |  | 10 01 14* | cinzas, escórias e poeiras de caldeiras de co–incineração, contendo substâncias perigosas |
+|  |  |  |  | 10 01 16* | cinzas volantes de co–incineração, contendo substâncias perigosas |
 |  |  |  |  | 10 03 04* | escórias da produção primária |
 |  |  |  |  | 10 03 09* | impurezas negras da produção secundária |
 |  |  |  |  | 10 03 15* | escumas inflamáveis ou que, em contacto com a água, libertam gases inflamáveis em quantidades perigosas |
@@ -1020,10 +1005,6 @@
 |  |  |  |  | 10 08 10* | impurezas e escumas inflamáveis ou que, em contacto com a água, libertam gases inflamáveis em quantidades perigosas |
 |  |  |  |  | 10 09 11* | outras partículas contendo substâncias perigosas |
 |  |  |  |  | 10 10 11* | outras partículas contendo substâncias perigosas |
-|  |  |  |  | 19 01 11* | cinzas e escórias, contendo substâncias perigosas |
-|  |  |  |  | 19 01 13* | cinzas volantes contendo substâncias perigosas |
-|  |  |  |  | 19 01 15* | cinzas de caldeiras, contendo substâncias perigosas |
-|  |  |  |  | 19 01 17* | resíduos de pirólise, contendo substâncias perigosas |
 | 12.5 Resíduos minerais vários |  |  |  |  |  |
 | 12.51 Resíduos de minerais artificiais |  |  |  |  |  |
 | 0 Não perigosos |  |  |  |  |  |
@@ -1031,21 +1012,18 @@
 |  |  |  |  | 06 09 04 | resíduos cálcicos de reacção, não abrangidos em 06 09 03 |
 |  |  |  |  | 06 11 01 | resíduos cálcicos de reacção, da produção de dióxido de titânio |
 |  |  |  |  | 08 02 03 | suspensões aquosas contendo materiais cerâmicos |
-|  |  |  |  | 10 02 99 | outros resíduos não anteriormente especificados |
 |  |  |  |  | 10 03 05 | resíduos de alumina |
-|  |  |  |  | 10 03 99 | outros resíduos não anteriormente especificados |
-|  |  |  |  | 10 04 99 | outros resíduos não anteriormente especificados |
-|  |  |  |  | 10 05 99 | outros resíduos não anteriormente especificados |
 |  |  |  |  | 10 09 14 | resíduos de aglutinantes, não abrangidos em 10 09 13 |
 |  |  |  |  | 10 11 03 | resíduos de materiais fibrosos à base de vidro |
 |  |  |  |  | 10 11 05 | partículas e poeiras |
 |  |  |  |  | 10 11 14 | lamas de polimento e rectificação, de vidro, não abrangidas em 10 11 13 |
-|  |  |  |  | 10 11 99 | outros resíduos não anteriormente especificados |
+|  |  |  |  | 10 12 08 | resíduos do fabrico de peças cerâmicas, tijolos, ladrilhos, telhas e produtos de construção (após o processo térmico) |
 |  |  |  |  | 10 12 12 | resíduos de vitrificação, não abrangidos em 10 12 11 |
 |  |  |  |  | 10 13 04 | resíduos da calcinação e hidratação da cal |
 |  |  |  |  | 10 13 06 | partículas e poeiras (excepto 10 13 12 e 10 13 13) |
 |  |  |  |  | 10 13 10 | resíduos do fabrico de fibrocimento, não abrangidos em 10 13 09 |
 |  |  |  |  | 10 13 11 | resíduos de materiais compósitos à base de cimento, não abrangidos em 10 13 09 e 10 13 10 |
+|  |  |  |  | 10 13 14 | resíduos de betão e de lamas de betão |
 |  |  |  |  | 12 01 17 | resíduos de materiais de granalhagem, não abrangidos em 12 01 16 |
 |  |  |  |  | 12 01 21 | mós e materiais de rectificação usados, não abrangidos em 12 01 20 |
 | 1 Perigosos |  |  |  |  |  |
@@ -1059,7 +1037,6 @@
 | 0 Não perigosos |  |  |  |  |  |
 |  |  |  |  | 10 09 06 | machos e moldes de fundição não vazados, não abrangidos em 10 09 05 |
 |  |  |  |  | 10 09 08 | machos e moldes de fundição vazados, não abrangidos em 10 09 07 |
-|  |  |  |  | 10 09 99 | outros resíduos não anteriormente especificados |
 |  |  |  |  | 10 10 06 | machos e moldes de fundição não vazados, não abrangidos em 10 10 05 |
 |  |  |  |  | 10 10 08 | machos e moldes de fundição vazados, não abrangidos em 10 10 07 |
 |  |  |  |  | 16 11 02 | revestimentos de fornos e refractários à base de carbono, não abrangidos em 16 11 01 |
@@ -1073,15 +1050,39 @@
 |  |  |  |  | 16 11 01* | revestimentos de fornos e refractários à base de carbono, provenientes de processos metalúrgicos, contendo substâncias perigosas |
 |  |  |  |  | 16 11 03* | outros revestimentos de fornos e refractários, provenientes de processos metalúrgicos, contendo substâncias perigosas |
 |  |  |  |  | 16 11 05* | revestimentos de fornos e refractários, provenientes de processos não metalúrgicos, contendo substâncias perigosas |
-| 12.6 Solos contaminados e lamas de dragagem poluídas |  |  |  |  |  |
-| 12.61 Solos e entulhos poluídos |  |  |  |  |  |
+| 12.6 Solos |  |  |  |  |  |
+| 12.61 Solos |  |  |  |  |  |
+| 0 Não perigosos |  |  |  |  |  |
+|  |  |  |  | 17 05 04 | solos e rochas, não abrangidos em 17 05 03 |
+|  |  |  |  | 20 02 02 | terras e pedras |
 | 1 Perigosos |  |  |  |  |  |
 |  |  |  |  | 05 01 05* | derrames de hidrocarbonetos |
 |  |  |  |  | 17 05 03* | solos e rochas, contendo substâncias perigosas |
-|  |  |  |  | 17 05 07* | balastros de linhas de caminho-de-ferro, contendo substâncias perigosas |
-| 12.62 Lamas de dragagem poluídas |  |  |  |  |  |
+| 12.7 Lamas de dragagem |  |  |  |  |  |
+| 12.71 Lamas de dragagem |  |  |  |  |  |
+| 0 Não perigosos |  |  |  |  |  |
+|  |  |  |  | 17 05 06 | lamas de dragagem, não abrangidas em 17 05 05 |
 | 1 Perigosos |  |  |  |  |  |
 |  |  |  |  | 17 05 05* | lamas de dragagem, contendo substâncias perigosas |
+| 12.8 Resíduos do tratamento de resíduos |  |  |  |  |  |
+| 12.81 Resíduos do tratamento de resíduos |  |  |  |  |  |
+| 0 Não perigosos |  |  |  |  |  |
+|  |  |  |  | 19 01 12 | cinzas e escórias, não abrangidas em 19 01 11 |
+|  |  |  |  | 19 01 14 | cinzas volantes não abrangidas em 19 01 13 |
+|  |  |  |  | 19 01 16 | cinzas de caldeiras, não abrangidas em 19 01 15 |
+|  |  |  |  | 19 01 18 | resíduos de pirólise, não abrangidos em 19 01 17 |
+|  |  |  |  | 19 01 19 | areias de leitos fluidizados |
+|  |  |  |  | 19 12 09 | substâncias minerais (por exemplo, areia, rochas) |
+| 1 Perigosos |  |  |  |  |  |
+|  |  |  |  | 19 01 05* | bolos de filtração provenientes do tratamento de gases |
+|  |  |  |  | 19 01 06* | resíduos líquidos aquosos provenientes do tratamento de gases e outros resíduos líquidos aquosos |
+|  |  |  |  | 19 01 07* | resíduos sólidos do tratamento de gases |
+|  |  |  |  | 19 01 11* | cinzas e escórias, contendo substâncias perigosas |
+|  |  |  |  | 19 01 13* | cinzas volantes contendo substâncias perigosas |
+|  |  |  |  | 19 01 15* | cinzas de caldeiras, contendo substâncias perigosas |
+|  |  |  |  | 19 01 17* | resíduos de pirólise, contendo substâncias perigosas |
+|  |  |  |  | 19 04 02* | cinzas volantes e outros resíduos do tratamento de gases de combustão |
+|  |  |  |  | 19 11 07* | resíduos da limpeza de gases de combustão |
 | 13 Resíduos solidificados, estabilizados ou vitrificados |  |  |  |  |  |
 | 13.1 Resíduos solidificados ou estabilizados |  |  |  |  |  |
 | 13.11 Resíduos solidificados ou estabilizados |  |  |  |  |  |
