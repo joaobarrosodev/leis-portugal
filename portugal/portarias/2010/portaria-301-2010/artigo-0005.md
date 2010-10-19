@@ -6,4 +6,6 @@ a) Uma compensação financeira cujo beneficiário é o armador, atribuída em f
 
 b) Uma compensação salarial destinada aos tripulantes durante o período de imobilização temporária da actividade da embarcação, nos termos do quadro ii do anexo do presente Regulamento.
 
-2 - O pagamento da compensação salarial referida na alínea b) é efectuado aos armadores, após comprovação de estes terem pago o montante correspondente aos tripulantes respectivos, mediante transferência bancária, nos termos referidos na alínea b) do artigo 9.º, e não prejudica o pagamento de quaisquer prestações com natureza remuneratória que sejam contratualmente devidas, sempre que a embarcação se encontre em porto.
+2 - O pagamento da compensação salarial referida na alínea b) é efectuado aos armadores, mediante transferência bancária, nos termos referidos no artigo 9.º, e não prejudica o pagamento de quaisquer prestações com natureza remuneratória que sejam contratualmente devidas, sempre que a embarcação se encontre em porto.
+
+> Alterado pelo/a [Portaria n.º 1053/2010](https://diariodarepublica.pt/dr/detalhe/portaria/1053-2010-307674), publicado em 2010-10-14.
