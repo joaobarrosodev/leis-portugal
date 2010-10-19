@@ -522,7 +522,7 @@
 
 [Artigo 202.º — Resolução de aprovação](artigo-0202.md)
 
-[Artigo 203.º — Reapreciação de norma constante de tratado ou acordo](artigo-0203.md)
+[Artigo 203.º — Reapreciação de norma constante de tratado](artigo-0203.md)
 
 [Artigo 204.º — Resolução com alterações](artigo-0204.md)
 
@@ -562,7 +562,7 @@
 
 #### Secção I — Apreciação do programa do Governo
 
-[Artigo 214.º — Reunião para apresentação do programa de Governo](artigo-0214.md)
+[Artigo 214.º — Reunião para apresentação do programa do Governo](artigo-0214.md)
 
 [Artigo 215.º — Apreciação do programa do Governo](artigo-0215.md)
 
@@ -724,6 +724,10 @@
 
 [Artigo 270.º — Anexos ao Regimento](artigo-0270.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Grelhas de tempos](anexo-i/anexo.md)
 
 [Anexo II — 1 - Grelhas de direitos potestativos por sessão legislativa:](anexo-ii/anexo.md)
+
+[Anexo III — (a que se refere o n.º 7 do artigo 211.º do Regimento)](anexo-iii/anexo.md)

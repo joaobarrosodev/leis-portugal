@@ -2,7 +2,7 @@
 
 Interpelações ao Governo:
 
-Cada Grupo Parlamentar - 2 interpelações;
+Cada grupo parlamentar - 2 interpelações;
 
 Debates de urgência:
 
@@ -14,11 +14,11 @@ Por cada décimo do número de Deputados - mais 2 debates;
 
 Fixação da ordem do dia:
 
-Grupos Parlamentares representados no Governo:
+Grupos parlamentares representados no Governo:
 
 Por cada décimo do número de Deputados - 1 reunião;
 
-Grupos Parlamentares não representados no Governo:
+Grupos parlamentares não representados no Governo:
 
 Até 10 Deputados - 1 reunião;
 
@@ -26,7 +26,7 @@ Até 15 Deputados - 2 reuniões;
 
 Até um quinto do número de Deputados - 4 reuniões;
 
-Por cada decimo do número de Deputados - mais 2 reuniões;
+Por cada Por cada décimo do número de Deputados - mais 2 reuniões;
 
 Debates de actualidade:
 
@@ -67,3 +67,5 @@ Até um quinto do número de Deputados - 4 debates;
 Um quinto ou mais do número de Deputados - 5 debates.
 
 Nota. - Esta distribuição de direitos potestativos corresponde a uma série que se repete ao longo da legislatura.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 96-A/2007 - Diário da República n.º 202/2007, 1º Suplemento, Série I de 2007-10-19](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/96-a-2007-420609), em vigor a partir de 2007-09-01

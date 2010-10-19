@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2007-08-20 | Regimento da Assembleia da República n.º 1/2007 |
+| 2010-10-19 | Regimento da Assembleia da República n.º 1/2010 |

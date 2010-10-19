@@ -2,7 +2,7 @@
 
 Grelha para o Processo Legislativo Comum
 
-Cada Grupo Parlamentar e o Governo dispõe de 3 minutos.
+Cada grupo parlamentar e o Governo dispõem de 3 minutos.
 
 (ver documento original)
 
@@ -43,3 +43,5 @@ Estado da Nação;
 Debate de urgência;
 
 Debate temático.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 96-A/2007 - Diário da República n.º 202/2007, 1º Suplemento, Série I de 2007-10-19](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/96-a-2007-420609), em vigor a partir de 2007-09-01
