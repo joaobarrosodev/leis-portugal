@@ -1,6 +1,12 @@
 ###### Artigo 385.º — Libertação do arguido
 
-1 - Se a apresentação ao juiz não tiver lugar em acto seguido à detenção em flagrante delito, o arguido só continua detido se houver razões para crer que não se apresentará espontaneamente perante a autoridade judiciária no prazo que lhe for fixado.
+1 - Se a apresentação ao juiz não tiver lugar em acto seguido à detenção em flagrante delito, o arguido só continua detido se houver razões para crer que:
+
+a) Não se apresentará voluntariamente perante a autoridade judiciária na data e hora que lhe forem fixadas;
+
+b) Quando se verificar em concreto alguma das circunstâncias previstas no artigo 204.º que apenas a manutenção da detenção permita acautelar; ou
+
+c) Se tal se mostrar imprescindível para a protecção da vítima.
 
 2 - Em qualquer caso, o arguido é de imediato libertado quando se concluir que não poderá ser apresentado a juiz no prazo de quarenta e oito horas.
 
@@ -9,6 +15,8 @@
 a) A audiência de julgamento em processo sumário, com a advertência de que esta se realizará, mesmo que não compareça, sendo representado por defensor; ou
 
 b) A primeiro interrogatório judicial e eventual aplicação de medida de coacção ou de garantia patrimonial.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 26/2010 - Diário da República n.º 168/2010, Série I de 2010-08-30](https://diariodarepublica.pt/dr/detalhe/lei/26-2010-343929), em vigor a partir de 2010-10-29
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2007 - Diário da República n.º 166/2007, Série I de 2007-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2007-641082), em vigor a partir de 2007-09-15
 

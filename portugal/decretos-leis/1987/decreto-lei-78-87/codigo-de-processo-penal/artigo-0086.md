@@ -12,7 +12,7 @@
 
 6- A publicidade do processo implica, nos termos definidos pela lei e, em especial, pelos artigos seguintes, os direitos de:
 
-a) Assistência, pelo público em geral, à realização dos actos processuais;
+a) Assistência, pelo público em geral, à realização do debate instrutório e dos actos processuais na fase de julgamento;
 
 b) Narração dos actos processuais, ou reprodução dos seus termos, pelos meios de comunicação social;
 
@@ -32,7 +32,7 @@ a) Conveniente ao esclarecimento da verdade; ou
 
 b) Indispensável ao exercício de direitos pelos interessados.
 
-10 - As pessoas referidas no número anterior ficam, em todo o caso, vinculadas pelo segredo de justiça.
+10 - As pessoas referidas no número anterior são identificadas no processo, com indicação do acto ou documento de cujo conteúdo tomam conhecimento e ficam, em todo o caso, vinculadas pelo segredo de justiça.
 
 11 - A autoridade judiciária pode autorizar a passagem de certidão em que seja dado conhecimento do conteúdo de acto ou de documento em segredo de justiça, desde que necessária a processo de natureza criminal ou à instrução de processo disciplinar de natureza pública, bem como à dedução do pedido de indemnização civil.
 
@@ -47,6 +47,8 @@ b) Do auto de notícia do acidente levantado por entidade policial para efeitos 
 a) A pedido de pessoas publicamente postas em causa; ou
 
 b) Para garantir a segurança de pessoas e bens ou a tranquilidade pública.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 26/2010 - Diário da República n.º 168/2010, Série I de 2010-08-30](https://diariodarepublica.pt/dr/detalhe/lei/26-2010-343929), em vigor a partir de 2010-10-29
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2007 - Diário da República n.º 166/2007, Série I de 2007-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2007-641082), em vigor a partir de 2007-09-15
 

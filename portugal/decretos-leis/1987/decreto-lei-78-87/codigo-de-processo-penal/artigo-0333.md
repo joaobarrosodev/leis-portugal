@@ -10,7 +10,11 @@
 
 5 - No caso previsto nos n.os 2 e 3, havendo lugar a audiência na ausência do arguido, a sentença é notificada ao arguido logo que seja detido ou se apresente voluntariamente. O prazo para a interposição de recurso pelo arguido conta-se a partir da notificação da sentença.
 
-6 - É correspondentemente aplicável o disposto nos artigos 116.º, n.os 1 e 2, e 254.º e nos n.os 4 e 5 do artigo seguinte.
+6 - Na notificação prevista no número anterior o arguido é expressamente informado do direito a recorrer da sentença e do respectivo prazo.
+
+7 - É correspondentemente aplicável o disposto nos artigos 116.º, n.os 1 e 2, e 254.º e nos n.os 4 e 5 do artigo seguinte.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 26/2010 - Diário da República n.º 168/2010, Série I de 2010-08-30](https://diariodarepublica.pt/dr/detalhe/lei/26-2010-343929), em vigor a partir de 2010-10-29
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 320-C/2000 - Diário da República n.º 288/2000, 2º Suplemento, Série I-A de 2000-12-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-c-2000-393231), em vigor a partir de 2001-01-01
 

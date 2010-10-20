@@ -8,7 +8,7 @@ a) Os actos processuais relativos a arguidos detidos ou presos, ou indispensáve
 
 b) Os actos de inquérito e de instrução, bem como os debates instrutórios e audiências relativamente aos quais for reconhecida, por despacho de quem a elas presidir, vantagem em que o seu início, prosseguimento ou conclusão ocorra sem aquelas limitações.
 
-c) Os actos relativos a processos sumários e abreviados;
+c) Os actos relativos a processos sumários e abreviados, até à sentença em primeira instância;
 
 d) Os actos processuais relativos aos conflitos de competência, requerimentos de recusa e pedidos de escusa;
 
@@ -25,6 +25,8 @@ b) Quando o próprio arguido o solicite.
 4 - O interrogatório do arguido tem a duração máxima de quatro horas, podendo ser retomado, em cada dia, por uma só vez e idêntico prazo máximo, após um intervalo mínimo de sessenta minutos.
 
 5 - São nulas, não podendo ser utilizadas como prova, as declarações prestadas para além dos limites previstos nos n.os 3 e 4.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 26/2010 - Diário da República n.º 168/2010, Série I de 2010-08-30](https://diariodarepublica.pt/dr/detalhe/lei/26-2010-343929), em vigor a partir de 2010-10-29
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2007 - Diário da República n.º 166/2007, Série I de 2007-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2007-641082), em vigor a partir de 2007-09-15
 

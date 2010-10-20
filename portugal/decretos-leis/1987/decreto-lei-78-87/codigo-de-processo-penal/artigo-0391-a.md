@@ -4,13 +4,15 @@
 
 2 - São ainda julgados em processo abreviado, nos termos do número anterior, os crimes puníveis com pena de prisão de limite máximo superior a 5 anos, mesmo em caso de concurso de infracções, quando o Ministério Público, na acusação, entender que não deve ser aplicada, em concreto, pena de prisão superior a 5 anos.
 
-3 - Para efeitos do disposto no n.º 1, considera-se que há provas simples e evidentes quando, nomeadamente:
+3 - Para efeitos do disposto no n.º 1, considera-se que há provas simples e evidentes quando:
 
 a) O agente tenha sido detido em flagrante delito e o julgamento não puder efectuar-se sob a forma de processo sumário;
 
 b) A prova for essencialmente documental e possa ser recolhida no prazo previsto para a dedução da acusação; ou
 
 c) A prova assentar em testemunhas presenciais com versão uniforme dos factos.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 26/2010 - Diário da República n.º 168/2010, Série I de 2010-08-30](https://diariodarepublica.pt/dr/detalhe/lei/26-2010-343929), em vigor a partir de 2010-10-29
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2007 - Diário da República n.º 166/2007, Série I de 2007-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2007-641082), em vigor a partir de 2007-09-15
 

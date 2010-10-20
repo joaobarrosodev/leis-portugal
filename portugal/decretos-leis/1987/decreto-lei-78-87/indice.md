@@ -500,7 +500,7 @@
 
 [Artigo 193.º — Princípios da necessidade, adequação e proporcionalidade](codigo-de-processo-penal/artigo-0193.md)
 
-[Artigo 194.º — (Despacho de aplicação e sua notificação)](codigo-de-processo-penal/artigo-0194.md)
+[Artigo 194.º — Audição do arguido e despacho de aplicação](codigo-de-processo-penal/artigo-0194.md)
 
 [Artigo 195.º — (Determinação da pena)](codigo-de-processo-penal/artigo-0195.md)
 
@@ -970,6 +970,8 @@
 
 [Artigo 389.º — (Tramitação)](codigo-de-processo-penal/artigo-0389.md)
 
+[Artigo 389.º-A — Sentença](codigo-de-processo-penal/artigo-0389-a.md)
+
 [Artigo 390.º — Reenvio para outra forma de processo](codigo-de-processo-penal/artigo-0390.md)
 
 [Artigo 391.º — (Recorribilidade)](codigo-de-processo-penal/artigo-0391.md)
@@ -984,11 +986,13 @@
 
 [Artigo 391.º-C — Saneamento do processo](codigo-de-processo-penal/artigo-0391-c.md)
 
-[Artigo 391.º-D — Audiência](codigo-de-processo-penal/artigo-0391-d.md)
+[Artigo 391.º-D — Reenvio para outra forma de processo](codigo-de-processo-penal/artigo-0391-d.md)
 
 [Artigo 391.º-E — Julgamento](codigo-de-processo-penal/artigo-0391-e.md)
 
-[Artigo 391.º-F — Recorribilidade](codigo-de-processo-penal/artigo-0391-f.md)
+[Artigo 391.º-F — Sentença](codigo-de-processo-penal/artigo-0391-f.md)
+
+[Artigo 391.º-G — Recorribilidade](codigo-de-processo-penal/artigo-0391-g.md)
 
 ## Título III — Do processo sumaríssimo
 
