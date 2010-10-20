@@ -1,0 +1,3 @@
+###### Artigo 15.º — Candidatos autorizados
+
+Não obstante o disposto no n.º 1 do artigo 16.º da Directiva 2001/14/CE, os candidatos que não sejam empresas ferroviárias ou agrupamentos internacionais de que as mesmas façam parte, nomeadamente os carregadores, os transitários e os operadores de transportes combinados, podem solicitar os canais horários internacionais pré-estabelecidos previstos no n.º 3 do artigo 14.º e a reserva de capacidade prevista no n.º 5 do mesmo artigo. A fim de utilizar esses canais para o transporte de mercadorias no corredor, os candidatos em causa devem encarregar uma empresa ferroviária de celebrar um contrato com o gestor da infra-estrutura, de acordo com o disposto no n.º 5 do artigo 10.º da Directiva 91/440/CEE.
