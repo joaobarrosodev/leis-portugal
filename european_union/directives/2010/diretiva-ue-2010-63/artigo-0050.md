@@ -1,0 +1,3 @@
+###### Artigo 50.º — Adaptação dos anexos ao progresso técnico
+
+A fim de assegurar que o disposto nos anexos I e III a VIII reflecte o estado do progresso técnico e científico, tendo em conta a experiência adquirida com a aplicação da presente directiva, em especial através da comunicação de informações a que se refere o n.º 1 do artigo 54.º, a Comissão pode adoptar, por via de actos delegados nos termos do artigo 51.º e sem prejuízo das condições previstas nos artigos 52.º e 53.º, alterações a esses anexos, com excepção do disposto nas secções I e II do anexo VIII. As datas referidas na secção B do anexo III não podem ser avançadas. Quando adoptar os referidos actos delegados, a Comissão procede nos termos das disposições aplicáveis da presente directiva.
