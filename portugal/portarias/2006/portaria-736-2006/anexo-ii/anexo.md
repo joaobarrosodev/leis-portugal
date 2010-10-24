@@ -2,6 +2,8 @@
 
 (ver documento original)
 
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1068/2010 - Diário da República n.º 203/2010, Série I de 2010-10-19](https://diariodarepublica.pt/dr/detalhe/portaria/1068-2010-307862), em vigor a partir de 2010-10-24, produz efeitos a partir de 2010-01-01
+
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 191/2010 - Diário da República n.º 68/2010, Série I de 2010-04-08](https://diariodarepublica.pt/dr/detalhe/portaria/191-2010-612388), em vigor a partir de 2010-04-13, produz efeitos a partir de 2009-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1548/2008 - Diário da República n.º 252/2008, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/portaria/1548-2008-444242), em vigor a partir de 2009-01-05, produz efeitos a partir de 2008-01-01
