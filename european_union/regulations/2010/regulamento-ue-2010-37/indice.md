@@ -2,12 +2,16 @@
 
 [preambulo](preambulo.md)
 
-[Artigo 1.o](artigo-0001.md)
+[Artigo 1.º](artigo-0001.md)
 
-[Artigo 2.o](artigo-0002.md)
+[Artigo 2.º](artigo-0002.md)
+
+## ANEXO
+
+[Substâncias farmacologicamente activas e respectiva classificação no que respeita aos limites máximos de resíduos (LMR)](anexo/substancias-farmacologicamente-activas-e-respectiva-classifi.md)
 
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/cfa7a5a9-b6bb-4a53-a2d9-62dd573ecc84.0018.02/DOC_1#ntc1-L_2010015PT.01000101-E0001) [JO L 152 de 16.6.2009, p. 11](http://publications.europa.eu/resource/oj/JOL_2009_152_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/1bbd7d49-84fa-47d9-b5ec-fb19ea2c0ec1.0018.03/DOC_1#src.E0001)) JO L 152 de 16.6.2009, p. 11.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/cfa7a5a9-b6bb-4a53-a2d9-62dd573ecc84.0018.02/DOC_1#ntc2-L_2010015PT.01000101-E0002) [JO L 224 de 18.8.1990, p. 1](http://publications.europa.eu/resource/oj/JOL_1990_224_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/1bbd7d49-84fa-47d9-b5ec-fb19ea2c0ec1.0018.03/DOC_1#src.E0002)) JO L 224 de 18.8.1990, p. 1.
