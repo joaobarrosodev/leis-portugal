@@ -1,0 +1,3 @@
+###### Artigo 6.º — Matérias-primas agrícolas provenientes dos Estados membros
+
+As matérias-primas agrícolas cultivadas em território dos Estados membros e utilizadas para a produção de biocombustíveis e biolíquidos têm de cumprir os requisitos e normas na rubrica «Ambiente» da parte A e no n.º 9 do anexo ii do Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R0073" title="Link para Regulamento da Comunidade Europeia">73/2009</a>, do Conselho, de 19 de Janeiro, e os requisitos mínimos de boas condições agrícolas e ambientais definidos no n.º 1 do artigo 6.º do mesmo regulamento, bem como os critérios fixados nos artigos seguintes.
