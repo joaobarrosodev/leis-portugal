@@ -74,7 +74,9 @@ s) Decreto-Lei n.º 111 /99, de 9 de Abril, e legislação complementar, relativ
 
 t) Decreto-Lei n.º 284/94, de 11 de Novembro, Decreto-Lei n.º 94/98, de 15 de Abril, na sua actual redacção e complementado pelo Decreto-Lei n.º 341 /98, de 4 de Novembro, e ainda legislação complementar, relativos a produtos fitofarmacêuticos.
 
-v) Decreto-Lei n.º 189/2000, de 12 de Agosto, alterado pelos Decretos-Leis n.os 311/2002, de 20 de Dezembro, e 76/2006, de 27 de Março, relativos aos dispositivos para diagnóstico in vitro.
+u) Decreto-Lei n.º 189/2000, de 12 de Agosto, alterado pelos Decretos-Leis n.os 311/2002, de 20 de Dezembro, e 76/2006, de 27 de Março, relativos aos dispositivos para diagnóstico in vitro.
+
+v) (Revogada.)
 
 4 - O presente diploma é ainda aplicável, sem prejuízo do disposto em actos comunitários pertinentes de aplicação directa na ordem jurídica interna ou de legislação nacional que os transponha, e em especial pelo:
 
@@ -91,5 +93,7 @@ e) Decreto-Lei n.º 441 /91, de 14 de Novembro, na sua actual redacção, relati
 f) Decreto-Lei n.º 330/90, de 23 de Outubro, na redacção actual, que aprova o Código da Publicidade.
 
 5 - As disposições relativas à classificação, embalagem e rotulagem dos produtos biocidas não se aplicam ao seu transporte por via ferroviária, rodoviária, fluvial, marítima ou aérea.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 112/2010 - Diário da República n.º 204/2010, Série I de 2010-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2010-307850), em vigor a partir de 2010-10-25
 
 > Alterado pelo/a Artigo 71.º do/a [Decreto-Lei n.º 145/2009 - Diário da República n.º 115/2009, Série I de 2009-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2009-494558), em vigor a partir de 2010-03-21
