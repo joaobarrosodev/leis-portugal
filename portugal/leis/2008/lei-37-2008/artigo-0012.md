@@ -8,12 +8,10 @@ b) A realização de revistas e buscas, com excepção das domiciliárias e das 
 
 c) Apreensões, excepto de correspondência, ou as que tenham lugar em escritório de advogado, em consultório médico ou em estabelecimento hospitalar ou bancário;
 
-d) A detenção fora do flagrante delito nos casos em que seja admissível a prisão preventiva e:
+d) (Revogada).
 
-i) Existam elementos que tornam fundado o receio de fuga ou não for possível, dada a situação de urgência e de perigo de demora, esperar pela intervenção da autoridade judiciária; ou
-
-ii) No decurso de revistas ou de buscas sejam apreendidos ao suspeito objectos que tiverem servido ou estivessem destinados a servir a prática de um crime ou constituam seu produto, lucro, preço ou recompensa.
-
-2 - A realização de qualquer dos actos previstos no número anterior obedece, subsidiariamente, à tramitação do Código de Processo Penal, tem de ser de imediato comunicada à autoridade judiciária titular da direcção do processo para os efeitos e sob as cominações da lei processual penal e, no caso da alínea d) do número anterior, o detido tem de ser apresentado no prazo legalmente previsto à autoridade judiciária competente, sem prejuízo de esta, se assim o entender, determinar a apresentação imediata.
+2 - A realização de qualquer dos actos previstos no número anterior obedece, subsidiariamente, à tramitação do Código de Processo Penal e tem de ser de imediato comunicada à autoridade judiciária titular da direcção do processo para os efeitos e sob as cominações da lei processual penal.
 
 3 - A todo o tempo, a autoridade judiciária titular da direcção do processo pode condicionar o exercício ou avocar as competências previstas no n.º 1, nos termos da Lei de Organização da Investigação Criminal.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 26/2010 - Diário da República n.º 168/2010, Série I de 2010-08-30](https://diariodarepublica.pt/dr/detalhe/lei/26-2010-343929), em vigor a partir de 2010-10-29
