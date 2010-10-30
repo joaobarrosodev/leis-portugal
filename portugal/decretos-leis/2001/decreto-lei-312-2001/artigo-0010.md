@@ -22,4 +22,8 @@
 
 11 - Os pedidos não atendidos por falta de capacidade das redes serão tidos em conta, pelos operadores, na concepção dos próximos planos de investimentos das redes do SEP, sem prejuízo da necessária optimização das respectivas capacidades.
 
-12 - A apresentação de pedidos de informação prévia prevista no n.º 2 pode ser suspensa, a título excepcional, por despacho do director-geral da Energia, quando exigido para salvaguarda da boa gestão do processo de avaliação.
+12 - A apresentação de pedidos de informação prévia prevista no n.º 2 pode ser suspensa, limitada ou recalendarizada, mediante despacho do director-geral de Energia e Geologia, homologado pelo membro do Governo responsável pela área da energia, para propiciar o cumprimento de prioridades e objectivos da política energética ou a relação com outras políticas sectoriais, nomeadamente o equilíbrio regional, ou assegurar a optimização da gestão das capacidades de injecção e recepção de electricidade na RESP.
+
+13 - A decisão prevista no número anterior pode ainda ser acompanhada do estabelecimento de requisitos para a atribuição de pontos de recepção e critérios de selecção.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 118-A/2010 - Diário da República n.º 207/2010, 1º Suplemento, Série I de 2010-10-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-a-2010-646164), em vigor a partir de 2010-10-30
