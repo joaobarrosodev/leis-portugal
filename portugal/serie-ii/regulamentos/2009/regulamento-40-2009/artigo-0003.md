@@ -4,7 +4,7 @@
 
 2 - O requerimento previsto no número anterior deve ser instruído com informação sobre:
 
-a) Passageiros/carga transportados fora do território nacional, nos 12 meses anteriores, discriminando-os por origem/destino;
+a) Passageiros/carga transportados fora do território nacional e de fora para dentro do território nacional e do território nacional para fora do mesmo, nos 12 meses anteriores, discriminando-os por origem/destino;
 
 b) Volume de negócios referente a transporte aéreo internacional no exercício económico anterior.
 
@@ -13,3 +13,7 @@ b) Volume de negócios referente a transporte aéreo internacional no exercício
 4 - Sempre que o INAC, I. P., solicitar esclarecimentos adicionais sobre a informação prestada, é interrompido o prazo previsto no número anterior.
 
 5 - O INAC, I. P., reserva-se o direito de solicitar comprovativos da informação prestada à empresa requerente ou a qualquer outra entidade.
+
+> Alterado pelo/a Artigo 2.º do/a [Regulamento n.º 821/2010](https://diariodarepublica.pt/dr/detalhe/regulamento/821-2010-3282938), publicado em 2010-10-29.
+
+> Alterado pelo/a [Regulamento n.º 821/2010](https://diariodarepublica.pt/dr/detalhe/regulamento/821-2010-3282938), publicado em 2010-10-29.
