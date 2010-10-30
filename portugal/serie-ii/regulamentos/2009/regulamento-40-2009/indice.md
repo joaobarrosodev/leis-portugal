@@ -14,6 +14,6 @@
 
 [Artigo 6.º — Contratos de wet lease entre operadores](artigo-0006.md)
 
-[Artigo 8.º — Disposições transitórias](artigo-0008.md)
+[Artigo 7.º — Disposições transitórias](artigo-0007.md)
 
-[Artigo 9.º — Entrada em vigor](artigo-0009.md)
+[Artigo 8.º — Entrada em vigor](artigo-0008.md)

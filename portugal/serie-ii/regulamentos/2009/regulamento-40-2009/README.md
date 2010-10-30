@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-01-20 | Regulamento n.º 40/2009 |
+| 2010-10-30 | Regulamento n.º 821/2010 e mais 1 ato |

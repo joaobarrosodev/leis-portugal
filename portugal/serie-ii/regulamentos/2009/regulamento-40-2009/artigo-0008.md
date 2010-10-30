@@ -1,3 +1,5 @@
-###### Artigo 8.º — Disposições transitórias
+###### Artigo 8.º — Entrada em vigor
 
-Aos processos de emissão de declaração em curso no INAC, I. P., e aos requerimentos formulados e entregues no INAC, I. P., antes da data da entrada em vigor do presente regulamento são aplicáveis as regras, critérios e procedimentos em vigor até àquela data.
+O presente regulamento entra em vigor no dia da sua aprovação.
+
+9 de Janeiro de 2009. - O Presidente do Conselho Directivo, Luís A. Fonseca de Almeida.
