@@ -18,7 +18,7 @@
 
 [Artigo 7.º — Competências da DGEG](artigo-0007.md)
 
-[Artigo 8.º — Actividade de instalação](artigo-0008.md)
+[Artigo 8.º — Entidades instaladoras da microprodução](artigo-0008.md)
 
 ### Capítulo II — Remuneração e facturação
 
@@ -28,25 +28,31 @@
 
 [Artigo 11.º — Regime bonificado](artigo-0011.md)
 
+[Artigo 11.º-A — Registos de interesse público](artigo-0011-a.md)
+
 [Artigo 12.º — Facturação, contabilidade e relacionamento comercial](artigo-0012.md)
+
+[Artigo 12.º-A — SRM](artigo-0012-a.md)
 
 ### Capítulo III — Registo e ligação à rede
 
-[Artigo 13.º — Registo](artigo-0013.md)
+[Artigo 13.º — Procedimento de registo no SRM](artigo-0013.md)
+
+[Artigo 13.º-A — Condomínios](artigo-0013-a.md)
 
 [Artigo 14.º — Inspecção](artigo-0014.md)
 
-[Artigo 15.º — Segunda inspecção](artigo-0015.md)
+[Artigo 15.º — Reinspecção](artigo-0015.md)
 
 [Artigo 16.º — Dispensa de inspecção](artigo-0016.md)
 
-[Artigo 17.º — Contagem de electricidade](artigo-0017.md)
+[Artigo 17.º — Contagem e disponibilização de dados](artigo-0017.md)
 
-[Artigo 18.º — Controlo de equipamentos](artigo-0018.md)
+[Artigo 18.º — Controlo de certificação de equipamentos](artigo-0018.md)
 
 [Artigo 19.º — Contrato de compra e venda de electricidade e ligação à rede](artigo-0019.md)
 
-[Artigo 20.º — Alteração de titularidade](artigo-0020.md)
+[Artigo 20.º — Averbamento de alterações ao registo](artigo-0020.md)
 
 [Artigo 21.º — Reconhecimento de investimentos e custos](artigo-0021.md)
 

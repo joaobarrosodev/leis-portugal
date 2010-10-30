@@ -14,14 +14,16 @@ e) «Potência contratada» o limite da potência estabelecida no dispositivo co
 
 f) «Potência instalada» a potência, em quilowatt, dos equipamentos de produção de electricidade;
 
-g) «Potência de ligação» a potência máxima, em quilowatt, que o produtor pode injectar na Rede Eléctrica de Serviço Público (RESP), que no caso de instalações com inversor é equivalente à potência instalada máxima deste equipamento;
+g) «Potência de ligação» a potência máxima ou, no caso de instalações com inversor, a potência nominal de saída deste equipamento, em quilowatt, que o produtor pode injectar na Rede Eléctrica de Serviço Público (RESP);
 
-h) «Ponto de ligação» o ponto que liga a unidade de microprodução à RESP;
+h) «Ponto de ligação» o ponto que estabelece a fronteira entre a instalação de microprodução e a rede a que se encontra ligada;
 
-i) «Produtor» a entidade que produz electricidade por intermédio de uma unidade de microprodução;
+i) «Produtor» a entidade titular de um registo para a produção de electricidade por intermédio de uma unidade de microprodução, nos termos do presente decreto-lei;
 
 j) «RESP» a Rede Eléctrica de Serviço Público;
 
-l) «SRM» o Sistema de Registo de Microprodução, que constitui uma plataforma electrónica de interacção entre a Administração Pública e os produtores;
+l) «SRM» o Sistema de Registo de Microprodução, que constitui uma plataforma electrónica de interacção entre a Administração Pública e os produtores, acessível através do Portal Renováveis na Hora;
 
-m) «Unidades do grupo i» a instalação de produção de electricidade monofásica em baixa tensão com potência de ligação até 5,75 kW.
+m) (Revogada.)
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 118-A/2010 - Diário da República n.º 207/2010, 1º Suplemento, Série I de 2010-10-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-a-2010-646164), em vigor a partir de 2010-12-09

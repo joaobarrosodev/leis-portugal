@@ -1,13 +1,15 @@
 ###### Artigo 14.º — Inspecção
 
-1 - O certificado de exploração é emitido na sequência de inspecção, que deve ser efectuada nos 20 dias subsequentes ao pedido previsto no n.º 3 do artigo anterior, com marcação de dia e hora em que a mesma se vai realizar, devendo esta ser comunicada ao produtor e técnico responsável pelos meios electrónicos disponíveis.
+1 - O certificado de exploração é emitido na sequência de inspecção.
 
-2 - Na inspecção é verificado se as unidades de microprodução estão executadas de acordo com o disposto no presente decreto-lei e regulamentação em vigor, se a instalação de utilização cumpre os requisitos previstos na alínea b) do n.º 1 do artigo 9.º para acesso ao regime bonificado, se o respectivo contador cumpre as especificações e está correctamente instalado e devidamente selado e são efectuados os ensaios necessários para verificar o adequado funcionamento dos equipamentos.
+2 - A inspecção é efectuada nos 10 dias subsequentes ao pedido de inspecção, devendo o dia e a hora da sua realização ser comunicados ao produtor e técnico responsável através do SRM.
 
-3 - Os ensaios previstos no número anterior destinam-se a verificar os valores fixados no prEN50438, de Julho de 2005, relativamente a máximo e mínimo de tensão, máximo e mínimo de frequência, flicker e harmónicas e outros que venham a ser definidos por despacho do director-geral de Energia e Geologia, previsto no n.º 3 do artigo 7.º
+3 - Na inspecção é verificado se a unidade de microprodução está executada de acordo com o disposto no presente decreto-lei e regulamentação em vigor, se a instalação de utilização cumpre os requisitos previstos nos artigos 9.º e 11.º para acesso ao regime bonificado, se o respectivo contador cumpre as especificações e está correctamente instalado e devidamente selado de origem, e são efectuados os ensaios necessários para verificar o adequado funcionamento dos equipamentos.
 
-4 - Na inspecção deve estar sempre presente o técnico responsável por instalações eléctricas de serviço particular, ao serviço da entidade instaladora, ao qual compete esclarecer todas as dúvidas que possam ser suscitadas no acto da inspecção.
+4 - Na inspecção deve estar sempre presente o técnico responsável por instalações eléctricas de serviço particular ou seu substituto credenciado, ao serviço da entidade instaladora, ao qual compete esclarecer todas as dúvidas que possam ser suscitadas no acto da inspecção.
 
-5 - Se a unidade de microprodução estiver em condições de ser ligada à RESP, é entregue pelo inspector ao produtor ou ao técnico responsável presente, no final da inspecção, o relatório de inspecção que, em caso de parecer favorável, substitui o certificado de exploração a remeter posteriormente ao produtor pela entidade responsável pelo SRM.
+5 - Concluída a inspecção, o inspector entrega ao técnico responsável cópia do relatório da inspecção e suas conclusões, registando-os no SRM.
 
-6 - No caso de não emissão de parecer favorável é entregue no próprio dia da inspecção uma nota com as cláusulas que devem ser cumpridas para colmatar as deficiências encontradas.
+6 - Se o relatório da inspecção concluir pela existência de não conformidades, o produtor deve proceder no sentido de colmatar as deficiências indicadas.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 118-A/2010 - Diário da República n.º 207/2010, 1º Suplemento, Série I de 2010-10-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-a-2010-646164), em vigor a partir de 2010-12-09

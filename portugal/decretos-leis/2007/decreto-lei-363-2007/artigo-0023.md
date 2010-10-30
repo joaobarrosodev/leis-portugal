@@ -4,8 +4,12 @@
 
 a) Registo da instalação de microprodução;
 
-b) Realização de uma segunda inspecção.
+b) (Revogada.)
+
+c) Averbamento de alterações ao registo, previstas no artigo 20.º
 
 2 - As taxas previstas no número anterior são liquidadas à entidade responsável pelo SRM, constituindo receita desta.
 
-3 - Os montantes das taxas são definidas por portaria do membro do Governo responsável pela área da economia, a publicar no prazo de 30 dias da entrada em vigor do presente decreto-lei.
+3 - Os montantes das taxas são definidos por portaria do membro do Governo responsável pela área da energia.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 118-A/2010 - Diário da República n.º 207/2010, 1º Suplemento, Série I de 2010-10-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-a-2010-646164), em vigor a partir de 2010-12-09

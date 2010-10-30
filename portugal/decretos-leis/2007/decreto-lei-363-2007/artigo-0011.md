@@ -1,33 +1,35 @@
 ###### Artigo 11.º — Regime bonificado
 
-1 - Para cada produtor no regime bonificado é definida uma tarifa única de referência aplicável à energia produzida no ano da instalação e nos cinco anos civis seguintes.
+1 - No regime bonificado, o produtor é remunerado com base na tarifa de referência que vigorar à data da emissão do certificado de exploração.
 
-2 - A tarifa única de referência aplicável a cada produtor nos termos do número anterior é a seguinte:
+2 - A tarifa é devida desde o início do fornecimento à rede.
 
-a) Aos primeiros 10 MW de potência de ligação registados a nível nacional, a tarifa de referência é de (euro) 650/MWh;
+3 - A tarifa é aplicável durante um total de 15 anos contados desde o 1.º dia do mês seguinte ao do início do fornecimento, subdivididos em dois períodos, o primeiro com a duração de 8 anos e o segundo com a duração dos subsequentes 7 anos.
 
-b) Por cada 10 MW adicionais de potência de ligação registada a nível nacional, a tarifa única aplicável é sucessivamente reduzida de 5 %.
+4 - A aplicação do regime remuneratório bonificado caduca quando o produtor comunique ao SRM a renúncia à sua aplicação, ou no final do período de 15 anos referido no número anterior, ingressando o produtor no regime remuneratório geral.
 
-3 - Após o período de 5 anos previsto no n.º 1 e durante o período adicional de 10 anos, aplica-se à instalação de microprodução, anualmente, a tarifa única correspondente à que seja aplicável, no dia 1 de Janeiro desse ano, às novas instalações que sejam equivalentes.
+5 - A tarifa de referência é fixada em (euro) 400/MWh para o primeiro período e em (euro) 240/MWh para o segundo período, nos termos do n.º 3, sendo o valor de ambas as tarifas sucessivamente reduzido anualmente em (euro) 20/MWh.
 
-4 - Após o período previsto no número anterior, aplica-se à instalação de microprodução o regime geral previsto no artigo anterior.
-
-5 - O tarifário de referência previsto no n.º 2 depende do tipo de energia renovável utilizada, mediante a aplicação das seguintes percentagens à tarifa de referência:
+6 - O tarifa a aplicar varia consoante o tipo de energia primária utilizada, sendo determinada mediante a aplicação das seguintes percentagens:
 
 a) Solar - 100 %;
 
-b) Eólica - 70 %;
+b) Eólica - 80 %;
 
-c) Hídrica - 30 %;
+c) Hídrica - 40 %;
 
-d) Cogeração a biomassa - 30 %;
+d) Co-geração a biomassa - 70 %;
 
 e) Pilhas de combustível com base em hidrogénio proveniente de microprodução renovável - percentagem prevista nas alíneas anteriores aplicável ao tipo de energia renovável utilizado para a produção do hidrogénio;
 
-f) Combinação das fontes de energia previstas nas alíneas anteriores na mesma unidade - a média ponderada das percentagens individuais aplicáveis utilizando como factor de ponderação os limites máximos de energia aplicáveis nos termos previstos no n.º 6.
+f) Co-geração não renovável - 40 %.
 
-6 - A electricidade vendida nos termos do número anterior é limitada a 2,4 MWh/ano, no caso da alínea a) do número anterior, e a 4 MWh/ano, no caso das restantes alíneas do mesmo número, por cada quilowatt instalado.
+7 - A electricidade vendida nos termos dos números anteriores é limitada a 2,4 MWh/ano no caso das alíneas a) e b) do número anterior, e a 4 MWh/ano no caso das restantes alíneas deste mesmo número, por cada quilowatt instalado.
 
-7 - A potência de ligação registada no regime bonificado é sujeita a um limite anual.
+8 - A potência de ligação que, em cada ano civil, pode ser objecto de registo para microprodução, no âmbito do regime bonificado, não pode ser superior à quota anual de 25 MW.
 
-8 - O limite previsto no número anterior é de 10 MW no ano de entrada em vigor do presente decreto-lei, sendo aumentado, anual e sucessivamente, em 20 %.
+9 - O SRM encerra automaticamente o procedimento de registo, no âmbito do regime bonificado, logo que a soma das potências resultantes das inscrições realizadas num dado ano atinja o valor correspondente ao somatório da quota anual que estiver estabelecida nos termos do número anterior para esse ano, acrescida de metade da quota anual prevista para o ano seguinte.
+
+10 - Mediante despacho a publicar no SRM até 31 de Dezembro de cada ano, o director-geral da Energia e Geologia divulga o valor da tarifa aplicável no ano seguinte e a quota de potência de ligação a alocar nesse ano, tendo em conta o disposto nos n.os 5 e 8 do presente artigo e no n.º 1 do artigo 11.º-A, e eventuais saldos de potência resultantes de anos anteriores, estabelecendo ainda a programação temporal da referida alocação de potência para a totalidade do ano a que respeita, através do sistema de registos.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 118-A/2010 - Diário da República n.º 207/2010, 1º Suplemento, Série I de 2010-10-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-a-2010-646164), em vigor a partir de 2010-12-09

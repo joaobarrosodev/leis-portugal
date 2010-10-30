@@ -1,17 +1,27 @@
 ###### Artigo 9.º — Regimes remuneratórios
 
-1 - Os produtores têm acesso a dois regimes remuneratórios:
+1 - O produtor está sujeito a um dos seguintes regimes remuneratórios:
 
-a) Regime geral, aplicável a todos os que tenham acesso à actividade, nos termos do artigo 4.º;
+a) O regime geral, aplicável a todos os que tenham acedido à actividade de microprodução e não se enquadrem no regime bonificado, nos termos do presente decreto-lei;
 
-b) Regime bonificado, para unidades de microprodução com potência de ligação até 3,68 kW que utilizem as fontes de energia previstas no n.º 5 do artigo 11.º, aplicável nas seguintes condições:
+b) O regime bonificado.
 
-i) No caso das entidades que pretendam instalar unidades de cogeração a biomassa, desde que esta esteja integrada no aquecimento do edifício;
+2 - O regime previsto na alínea b) do número anterior é aplicável a produtores que preencham cumulativamente os seguintes requisitos:
 
-ii) No caso das entidades que pretendam instalar unidades de microprodução que utilizem outras fontes de energia, diferentes da prevista na subalínea anterior, desde que estas disponham de colectores solares térmicos para aquecimento de água na instalação de consumo, com um mínimo de 2 m² de área de colector;
+a) A potência de ligação da respectiva unidade de microprodução não seja superior a 3,68 kW ou no caso dos condomínios, a 11,04 kW;
 
-iii) No caso dos condomínios, desde que estes realizem uma auditoria energética ao edifício e que tenham implementado as medidas de eficiência energética identificadas nesta auditoria com período de retorno até dois anos.
+b) A unidade de microprodução utilize uma das fontes de energia previstas no n.º 6 do artigo 11.º;
 
-2 - O acesso ao regime bonificado é realizado mediante solicitação do promotor no formulário do registo previsto no n.º 1 do artigo 13.º e verificação do cumprimento das condições previstas no número anterior no acto da inspecção, nos termos do artigo 14.º
+c) O local de consumo associado à microprodução disponha de colectores solares térmicos com um mínimo de 2 m2 de área útil de colector ou de caldeira a biomassa com produção anual de energia térmica equivalente.
 
-3 - No âmbito do presente decreto-lei apenas é remunerada a energia activa entregue à RESP.
+3 - O regime bonificado é ainda aplicável:
+
+a) Aos produtores que preencham os requisitos previstos nas alíneas a) e b) do número anterior e cuja unidade de microprodução seja uma co-geração e esteja integrada no aquecimento do edifício;
+
+b) Aos condomínios, mediante uma auditoria energética e desde que a implementação de medidas de eficiência energética identificadas na auditoria preveja um retorno até dois anos.
+
+4 - O acesso a um dos regimes remuneratórios previstos no n.º 1 é solicitado pelo promotor aquando do registo e está sujeito à verificação do cumprimento do disposto nos números anteriores.
+
+5 - No âmbito do presente decreto-lei apenas é remunerada a energia activa entregue à RESP.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 118-A/2010 - Diário da República n.º 207/2010, 1º Suplemento, Série I de 2010-10-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-a-2010-646164), em vigor a partir de 2010-12-09

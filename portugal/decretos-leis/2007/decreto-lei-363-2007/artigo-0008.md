@@ -1,9 +1,11 @@
-###### Artigo 8.º — Actividade de instalação
+###### Artigo 8.º — Entidades instaladoras da microprodução
 
-1 - Podem exercer a actividade de instalação de unidades de microprodução empresários em nome individual ou sociedades comerciais, com alvará ou título de registo no InCI, Instituto da Construção e do Imobiliário, I. P., para a execução de instalações de produção de electricidade.
+1 - A actividade de instalação de unidades de microprodução é desenvolvida por entidades instaladoras da microprodução e depende de registo no SRM.
 
-2 - Todas as entidades instaladoras, empresários em nome individual ou sociedades comerciais, que pretendam exercer a actividade de instalação de unidades de microprodução, devem proceder ao seu registo no SRM, mediante o preenchimento de formulário electrónico a aprovar por despacho do director-geral de Energia e Geologia disponibilizado no sítio da Internet da DGEG ou da entidade com competências delegadas por esta.
+2 - Podem exercer a actividade de instalação de unidades de microprodução empresários em nome individual ou sociedades comerciais, com alvará emitido pelo InCI - Instituto da Construção e do Imobiliário, I. P., para a execução de instalações de produção de electricidade.
 
-3 - O registo das entidades instaladoras é válido por um período de três anos, findo o qual caduca automaticamente, salvo se estas procederem, antecipadamente, a novo registo.
+3 - Cada entidade instaladora deve dispor de um técnico responsável pela execução de instalações eléctricas de serviço particular.
 
-4 - Cada entidade instaladora deve dispor de um técnico responsável por instalações eléctricas de serviço particular, nos termos do Decreto Regulamentar n.º 31/83, de 18 de Abril.
+4 - A DGEG, ou a entidade designada por esta, actualiza periodicamente a lista das entidades instaladoras registadas no SRM.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 118-A/2010 - Diário da República n.º 207/2010, 1º Suplemento, Série I de 2010-10-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-a-2010-646164), em vigor a partir de 2010-12-09
