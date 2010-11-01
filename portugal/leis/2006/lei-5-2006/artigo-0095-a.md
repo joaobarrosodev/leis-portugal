@@ -10,4 +10,6 @@
 
 5 - É aplicável ao arguido a prisão preventiva quando houver fortes indícios da prática de crime doloso previsto no n.º 1, punível com pena de prisão no máximo superior a 3 anos, verificadas as demais condições de aplicação da medida.
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 26/2010 - Diário da República n.º 168/2010, Série I de 2010-08-30](https://diariodarepublica.pt/dr/detalhe/lei/26-2010-343929), em vigor a partir de 2010-11-01
+
 > Aditado pelo/a Artigo 2.º do/a [Lei n.º 17/2009 - Diário da República n.º 87/2009, Série I de 2009-05-06](https://diariodarepublica.pt/dr/detalhe/lei/17-2009-608053), em vigor a partir de 2009-06-05
