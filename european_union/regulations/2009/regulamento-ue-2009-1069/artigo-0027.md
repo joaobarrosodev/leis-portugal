@@ -10,7 +10,7 @@ c) Condições e requisitos técnicos para a manipulação, tratamento, transfor
 
 d) Provas a apresentar pelo operador para efeitos de validação do tratamento, transformação e processamento de subprodutos animais ou produtos derivados, no que se refere à sua capacidade para prevenir riscos para a saúde pública e animal;
 
-e) Condições para a manipulação de subprodutos animais ou produtos derivados de mais de uma categoria referida nos artigos 8.º, 9.º ou 10.º no mesmo estabelecimento ou instalação: i) sempre que tais operações sejam realizadas separadamente, ii) sempre que tais operações sejam realizadas temporariamente em determinadas circunstâncias;
+e) Condições para a manipulação de subprodutos animais ou produtos derivados de mais de uma categoria referida nos artigos 8.º, 9.º ou 10.º no mesmo estabelecimento ou instalação:
 
 i) sempre que tais operações sejam realizadas separadamente,
 

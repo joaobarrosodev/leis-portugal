@@ -28,7 +28,7 @@ Essas medidas, que têm por objecto alterar elementos não essenciais do present
 
 2. Na pendência da aprovação de regras referidas:
 
-a) Nas alíneas c), f) e g) do primeiro parágrafo do n.º 1, os Estados-Membros podem aprovar ou manter regras nacionais para: i) a produção e manipulação dos subprodutos animais referidos na alínea c) do artigo 10.º, ii) a transformação de subprodutos animais referidos na alínea p) do artigo 10.º, e iii) a ensilagem de matérias provenientes de animais aquáticos;
+a) Nas alíneas c), f) e g) do primeiro parágrafo do n.º 1, os Estados-Membros podem aprovar ou manter regras nacionais para:
 
 i) a produção e manipulação dos subprodutos animais referidos na alínea c) do artigo 10.º,
 

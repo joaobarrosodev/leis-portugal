@@ -4,7 +4,7 @@
 
 a) Ao abrigo da legislação veterinária comunitária; ou
 
-b) Devido à presença de uma doença transmissível grave i) constante do anexo I da Directiva 92/119/CEE, ou ii) definida nos termos do segundo parágrafo.
+b) Devido à presença de uma doença transmissível grave
 
 i) constante do anexo I da Directiva 92/119/CEE, ou
 

@@ -4,7 +4,7 @@
 
 a) A subprodutos animais e produtos derivados excluídos do consumo humano ao abrigo da legislação comunitária; e
 
-b) Aos seguintes produtos que, por decisão irreversível de um operador, se destinem a fins diferentes do consumo humano: i) produtos de origem animal que podem ser destinados ao consumo humano ao abrigo da legislação comunitária, ii) matérias-primas para o fabrico de produtos de origem animal.
+b) Aos seguintes produtos que, por decisão irreversível de um operador, se destinem a fins diferentes do consumo humano:
 
 i) produtos de origem animal que podem ser destinados ao consumo humano ao abrigo da legislação comunitária,
 
@@ -24,7 +24,7 @@ e) Leite cru, colostro e produtos derivados obtidos, mantidos, eliminados ou uti
 
 f) Conchas de moluscos aos quais foi removido o tecido mole e a carne;
 
-g) Restos de cozinha e de mesa, excepto se: i) forem provenientes de meios de transporte que efectuem transportes internacionais, ii) estiverem destinados para fins de alimentação animal, iii) estiverem destinados para esterilização sob pressão ou para processamento pelos métodos referidos no artigo 15.º, n.º 1, primeiro parágrafo, alínea b) ou para transformação em biogás ou composto;
+g) Restos de cozinha e de mesa, excepto se:
 
 i) forem provenientes de meios de transporte que efectuem transportes internacionais,
 

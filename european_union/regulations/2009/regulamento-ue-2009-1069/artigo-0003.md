@@ -12,7 +12,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 5. «Animais», quaisquer animais invertebrados ou vertebrados;
 
-6. «Animais de criação», a) Qualquer animal mantido, engordado ou criado por seres humanos e utilizado para a produção de alimentos, lã, peles com pêlo, penas, couros e peles ou quaisquer outros produtos que provenham de animais ou para quaisquer outros fins de criação; b) Equídeos;
+6. «Animais de criação»,
 
 a) Qualquer animal mantido, engordado ou criado por seres humanos e utilizado para a produção de alimentos, lã, peles com pêlo, penas, couros e peles ou quaisquer outros produtos que provenham de animais ou para quaisquer outros fins de criação;
 

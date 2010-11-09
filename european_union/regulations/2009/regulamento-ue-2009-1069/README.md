@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-11-14 | Regulamento (CE) n. o 1069/2009 do Parlamento Europeu e do Conselho, de 21 de Outubro de 2009 |
+| 2010-11-09 | DIRECTIVA 2010/63/UE |

@@ -4,7 +4,7 @@
 
 A autoridade competente deve em particular, em conformidade com a natureza e a gravidade das deficiências e dos potenciais riscos para a saúde pública e animal:
 
-a) Suspender as aprovações de estabelecimentos e instalações aprovados nos termos do presente regulamento: i) se as condições que levaram à aprovação ou ao funcionamento do estabelecimento instalação deixarem de estar reunidas, ii) se puder esperar que o operador consiga remediar as deficiências num prazo razoável, e iii) se os riscos potenciais para a saúde pública e animal não exigirem acção nos termos da alínea b);
+a) Suspender as aprovações de estabelecimentos e instalações aprovados nos termos do presente regulamento:
 
 i) se as condições que levaram à aprovação ou ao funcionamento do estabelecimento instalação deixarem de estar reunidas,
 
@@ -12,11 +12,11 @@ ii) se puder esperar que o operador consiga remediar as deficiências num prazo 
 
 iii) se os riscos potenciais para a saúde pública e animal não exigirem acção nos termos da alínea b);
 
-b) Retirar as aprovações de estabelecimentos e instalações aprovados nos termos do presente regulamento: i) se as condições que levaram à aprovação ou ao funcionamento do estabelecimento ou instalação deixarem de estar reunidas, e ii) se não se puder esperar que o operador consiga corrigir as deficiências num prazo razoável — por razões referentes à infra-estrutura do estabelecimento ou da instalação, — por razões referentes à capacidade pessoal do operador ou do pessoal sob a sua supervisão, ou — devido a riscos graves para a saúde pública e animal que exijam ajustamentos importantes ao funcionamento do estabelecimento ou instalação antes de o operador poder solicitar uma nova aprovação;
+b) Retirar as aprovações de estabelecimentos e instalações aprovados nos termos do presente regulamento:
 
 i) se as condições que levaram à aprovação ou ao funcionamento do estabelecimento ou instalação deixarem de estar reunidas, e
 
-ii) se não se puder esperar que o operador consiga corrigir as deficiências num prazo razoável — por razões referentes à infra-estrutura do estabelecimento ou da instalação, — por razões referentes à capacidade pessoal do operador ou do pessoal sob a sua supervisão, ou — devido a riscos graves para a saúde pública e animal que exijam ajustamentos importantes ao funcionamento do estabelecimento ou instalação antes de o operador poder solicitar uma nova aprovação;
+ii) se não se puder esperar que o operador consiga corrigir as deficiências num prazo razoável
 
 — por razões referentes à infra-estrutura do estabelecimento ou da instalação,
 

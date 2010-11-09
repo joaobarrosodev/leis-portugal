@@ -4,7 +4,7 @@
 
 a) Antes de iniciar as operações, notificar a autoridade competente de quaisquer estabelecimentos ou instalações sob o seu controlo que estejam activos em qualquer fase da produção, transporte, manuseamento, tratamento, processamento, armazenamento, colocação no mercado, distribuição, utilização ou eliminação de subprodutos animais e produtos derivados;
 
-b) Fornecer à autoridade competente informações sobre: i) a categoria de subprodutos animais ou produtos derivados sob o seu controlo, ii) a natureza das operações executadas que utilizam subprodutos animais ou produtos derivados como matéria-prima.
+b) Fornecer à autoridade competente informações sobre:
 
 i) a categoria de subprodutos animais ou produtos derivados sob o seu controlo,
 

@@ -8,7 +8,7 @@ a) Recusar a recepção da remessa;
 
 b) Aceitar incondicionalmente a remessa; ou
 
-c) Aceitar a remessa nas seguintes condições: i) se os produtos derivados não tiverem sido submetidos a esterilização sob pressão, devem ser submetidos a esse tratamento, ou ii) os subprodutos animais ou os produtos derivados devem cumprir quaisquer condições para a expedição da remessa que sejam justificadas para a protecção da saúde pública e animal, a fim de assegurarem que os subprodutos animais e os produtos derivados são manipulados em conformidade com o presente regulamento.
+c) Aceitar a remessa nas seguintes condições:
 
 i) se os produtos derivados não tiverem sido submetidos a esterilização sob pressão, devem ser submetidos a esse tratamento, ou
 

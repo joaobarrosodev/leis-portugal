@@ -2,7 +2,7 @@
 
 As matérias de categoria 1 incluem os seguintes subprodutos animais:
 
-a) Corpos inteiros e todas as partes do corpo, incluindo couros e peles, dos seguintes animais: i) animais suspeitos de estarem infectados com uma EET nos termos do Regulamento (CE) n.º 999/2001 ou nos quais a presença de uma EET tenha sido oficialmente confirmada, ii) animais abatidos no âmbito de medidas de erradicação de EET, iii) animais não incluídos nas categorias dos animais de criação e dos animais selvagens, como, por exemplo, os animais de companhia, os animais de jardim zoológico e os animais de circo, iv) animais utilizados para experiências, na acepção da alínea d) do artigo 2.º da Directiva 86/609/CEE, sem prejuízo do n.º 2 do artigo 3.º do Regulamento (CE) n.º 1831/2003, v) animais selvagens, quando se suspeite estarem infectados com doenças transmissíveis aos seres humanos ou aos animais;
+a) Corpos inteiros e todas as partes do corpo, incluindo couros e peles, dos seguintes animais:
 
 i) animais suspeitos de estarem infectados com uma EET nos termos do Regulamento (CE) n.º 999/2001 ou nos quais a presença de uma EET tenha sido oficialmente confirmada,
 
@@ -10,11 +10,11 @@ ii) animais abatidos no âmbito de medidas de erradicação de EET,
 
 iii) animais não incluídos nas categorias dos animais de criação e dos animais selvagens, como, por exemplo, os animais de companhia, os animais de jardim zoológico e os animais de circo,
 
-iv) animais utilizados para experiências, na acepção da alínea d) do artigo 2.º da Directiva 86/609/CEE, sem prejuízo do n.º 2 do artigo 3.º do Regulamento (CE) n.º 1831/2003,
+iv) animais utilizados num procedimento ou procedimentos definidos no artigo 3.º da Directiva 2010/63/UE do Parlamento Europeu e do Conselho, de 22 de Setembro de 2010, relativa à protecção dos animais utilizados para fins científicos ([^40^](http://publications.europa.eu/resource/cellar/cd2b6c68-b889-46b0-8edc-5787397a0a40.0018.03/DOC_1#E0040)), nos casos em que a autoridade competente decida que esses animais ou quaisquer partes do seu corpo podem causar riscos graves de saúde para os seres humanos ou para outros animais, em resultado desse procedimento ou procedimentos, sem prejuízo do n.º 2 do artigo 3.º do Regulamento (CE) n.º 1831/2003,
 
 v) animais selvagens, quando se suspeite estarem infectados com doenças transmissíveis aos seres humanos ou aos animais;
 
-b) As matérias seguintes: i) matérias de risco especificadas, ii) corpos inteiros ou partes de animais mortos que aquando da eliminação contenham matérias de risco especificadas;
+b) As matérias seguintes:
 
 i) matérias de risco especificadas,
 
@@ -24,7 +24,7 @@ c) Subprodutos animais derivados de animais que foram submetidos a tratamento il
 
 d) Subprodutos animais que contenham resíduos de outras substâncias e contaminantes do ambiente enumerados no ponto 3 do grupo B do anexo I da Directiva 96/23/CE, se esses resíduos excederem o limite permitido estabelecido pela legislação comunitária ou, na ausência desta, pela legislação nacional;
 
-e) Subprodutos animais recolhidos durante o tratamento das águas residuais exigido pelas regras de execução aprovadas nos termos da alínea c) do primeiro parágrafo do artigo 27.º: i) provenientes de estabelecimentos ou instalações de processamento de matérias de categoria 1, ou ii) provenientes de outros estabelecimentos ou instalações onde estejam a ser removidas as matérias de risco especificadas;
+e) Subprodutos animais recolhidos durante o tratamento das águas residuais exigido pelas regras de execução aprovadas nos termos da alínea c) do primeiro parágrafo do artigo 27.º:
 
 i) provenientes de estabelecimentos ou instalações de processamento de matérias de categoria 1, ou
 

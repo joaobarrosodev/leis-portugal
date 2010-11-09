@@ -2,13 +2,13 @@
 
 As matérias de categoria 1 são:
 
-a) Eliminadas como resíduos por incineração: i) directamente sem processamento prévio, ou ii) após processamento, por esterilização sob pressão se a autoridade competente assim o exigir, e marcação permanente das matérias resultantes;
+a) Eliminadas como resíduos por incineração:
 
 i) directamente sem processamento prévio, ou
 
 ii) após processamento, por esterilização sob pressão se a autoridade competente assim o exigir, e marcação permanente das matérias resultantes;
 
-b) Recuperadas ou eliminadas por co-incineração, caso as matérias de categoria 1 sejam resíduos: i) directamente sem processamento prévio, ou ii) após processamento, por esterilização sob pressão se a autoridade competente assim o exigir, e marcação permanente das matérias resultantes;
+b) Recuperadas ou eliminadas por co-incineração, caso as matérias de categoria 1 sejam resíduos:
 
 i) directamente sem processamento prévio, ou
 

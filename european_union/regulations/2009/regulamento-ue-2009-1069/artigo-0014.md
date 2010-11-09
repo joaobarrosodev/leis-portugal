@@ -8,7 +8,7 @@ b) Recuperadas ou eliminadas por co-incineração com ou sem processamento prév
 
 c) Eliminadas num aterro autorizado, após processamento;
 
-d) Objecto de processamento, excepto no caso de matérias de categoria 3 que se alteraram através de decomposição ou deterioração, de forma a apresentar um risco inaceitável para a saúde pública ou animal, através do referido produto, e utilizadas: i) para o fabrico de alimentos para a alimentação de animais de criação, à excepção dos destinados à produção de peles com pêlo, destinados a colocação no mercado nos termos do artigo 31.º, excepto no caso de matérias referidas nas alíneas n), o) e p) do artigo 10.º, ii) para o fabrico de alimentos para animais destinados à produção de peles com pêlo, destinados à colocação no mercado nos termos do artigo 36.º, iii) para o fabrico de alimentos para animais de companhia, destinados à colocação no mercado nos termos do artigo 35.º, ou iv) para o fabrico de fertilizantes orgânicos ou de correctivos orgânicos do solo, destinados à colocação no mercado nos termos do artigo 32.º;
+d) Objecto de processamento, excepto no caso de matérias de categoria 3 que se alteraram através de decomposição ou deterioração, de forma a apresentar um risco inaceitável para a saúde pública ou animal, através do referido produto, e utilizadas:
 
 i) para o fabrico de alimentos para a alimentação de animais de criação, à excepção dos destinados à produção de peles com pêlo, destinados a colocação no mercado nos termos do artigo 31.º, excepto no caso de matérias referidas nas alíneas n), o) e p) do artigo 10.º,
 

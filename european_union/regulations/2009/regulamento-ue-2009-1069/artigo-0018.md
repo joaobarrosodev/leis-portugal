@@ -28,7 +28,7 @@ b) A alimentação com matérias de categoria 1 referidas na subalínea ii) da a
 
 a) As condições de acordo com as quais a recolha e utilização referidas no n.º 1 possam ser autorizadas no que diz respeito ao movimento, armazenamento e utilização de matérias de categoria 2 e de categoria 3 na alimentação animal, incluindo no caso de riscos emergentes; e
 
-b) As condições em que, em determinados casos em derrogação à obrigação estabelecida no n.º 1 do artigo 21.º, a alimentação de animais com matérias de categoria 1, referida no n.º 2 do presente artigo, possa ser autorizada, incluindo: i) as espécies em vias de extinção ou protegidas de aves necrófagas e outras espécies em determinados Estados-Membros que podem ser alimentadas com tais matérias, ii) as medidas de prevenção de riscos para a saúde pública e animal.
+b) As condições em que, em determinados casos em derrogação à obrigação estabelecida no n.º 1 do artigo 21.º, a alimentação de animais com matérias de categoria 1, referida no n.º 2 do presente artigo, possa ser autorizada, incluindo:
 
 i) as espécies em vias de extinção ou protegidas de aves necrófagas e outras espécies em determinados Estados-Membros que podem ser alimentadas com tais matérias,
 
