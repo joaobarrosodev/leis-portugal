@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2010-10-20 | Directiva 2010/63/UE do Parlamento Europeu e do Conselho, de 22 de Setembro de 2010 |
+| 2010-11-09 | leis-portugal (ato por identificar) |

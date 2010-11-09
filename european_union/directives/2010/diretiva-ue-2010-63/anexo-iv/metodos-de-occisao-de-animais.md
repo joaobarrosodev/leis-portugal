@@ -1,0 +1,18 @@
+### MÉTODOS DE OCCISÃO DE ANIMAIS
+
+1. No processo de occisão de animais, são utilizados os métodos enumerados no Quadro que se segue. Podem ser utilizados outros métodos que não sejam os enumerados no quadro: a) Em animais inconscientes, desde que o animal não recupere a consciência antes da morte; b) Em animais utilizados em investigação agrícola, quando o objectivo do projecto exige que os animais sejam mantidos em condições semelhantes àquelas em que os animais de criação são mantidos para fins comerciais; estes animais podem ser abatidos de acordo com os requisitos estabelecidos no anexo I do Regulamento (CE) n.º 1099/2009 do Conselho, de 24 de Setembro de 2009, relativo à protecção dos animais no momento da occisão ([^16^](http://publications.europa.eu/resource/cellar/03219e5a-3d72-463b-b307-050e4e727b26.0006.03/DOC_2#E0051)).
+
+2. A occisão de animais é completada por um dos seguintes métodos: a) Confirmação da cessação permanente da circulação; b) Destruição do cérebro; c) Desconjunção do pescoço; d) Sangria; ou e) Confirmação do início do *rigor mortis*
+
+| 3. | Quadro Observações relativas às espécies/métodos Peixes Anfíbios Répteis Aves Roedores Coelhos Cães, gatos, furões e raposas Grandes mamíferos Primatas não humanos Sobredose de anestésico (1) (1) (1) (1) (1) (1) (1) (1) (1) Pistola de êmbolo (2) Dióxido de carbono (3) Deslocação cervical (4) (5) (6) Concussão/Golpe percussor na cabeça Golpe percussor na cabeça (7) (8) (9) (10) Decapitação (11) (12) Atordoamento eléctrico (13) (13) (13) (13) (13) (13) Gases inertes (Ar, N2) (14) Morte por bala com recurso a espingardas, armas de fogo e munições adequadas (15) (16) (15) Requisitos 1. Devem, se necessário, ser utilizados com sedação prévia. 2. A utilizar unicamente nos grandes répteis. 3. Só deve ser utilizado em doses graduais. Não utilizar em roedores fetais e recém-nascidos. 4. A utilizar unicamente nas aves com menos de 1 kg. As aves com mais de 250 g devem ser sedadas. 5. A utilizar unicamente em roedores com menos de 1 kg. Os roedores com mais de 150 g devem ser sedados. 6. A utilizar unicamente em coelhos com menos de 1 kg. Os coelhos com mais de 150 g devem ser sedados. 7. A utilizar unicamente em aves com menos de 5 kg. 8. A utilizar unicamente em roedores com menos de 1 kg. 9. A utilizar unicamente em coelhos com menos de 5 kg. 10. A utilizar unicamente em recém-nascidos. 11. A utilizar unicamente em aves com menos de 250 g. 12. A utilizar unicamente se não forem possíveis outros métodos. 13. Exige equipamento especializado. 14. A utilizar unicamente em porcos. 15. A utilizar unicamente em condições de campo por um atirador experiente. 16. A utilizar unicamente em condições de terreno por atiradores experientes quando não forem possíveis outros métodos. |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Observações relativas às espécies/métodos | Peixes | Anfíbios | Répteis | Aves | Roedores | Coelhos | Cães, gatos, furões e raposas | Grandes mamíferos | Primatas não humanos |
+| Sobredose de anestésico | (1) | (1) | (1) | (1) | (1) | (1) | (1) | (1) | (1) |
+| Pistola de êmbolo |  |  | (2) |  |  |  |  |  |  |
+| Dióxido de carbono |  |  |  |  | (3) |  |  |  |  |
+| Deslocação cervical |  |  |  | (4) | (5) | (6) |  |  |  |
+| Concussão/Golpe percussor na cabeça Golpe percussor na cabeça |  |  |  | (7) | (8) | (9) | (10) |  |  |
+| Decapitação |  |  |  | (11) | (12) |  |  |  |  |
+| Atordoamento eléctrico | (13) | (13) |  | (13) |  | (13) | (13) | (13) |  |
+| Gases inertes (Ar, N2) |  |  |  |  |  |  |  | (14) |  |
+| Morte por bala com recurso a espingardas, armas de fogo e munições adequadas |  |  | (15) |  |  |  | (16) | (15) |  |

@@ -20,7 +20,7 @@ A supressão da dor, do sofrimento, da angústia ou de dano duradouro graças à
 
 3. A presente directiva aplica-se aos seguintes animais:
 
-a) Animais vertebrados vivos não humanos, incluindo: i) formas larvares de alimentação autónoma; e ii) formas fetais de mamíferos a partir do último terço do seu desenvolvimento normal;
+a) Animais vertebrados vivos não humanos, incluindo:
 
 i) formas larvares de alimentação autónoma; e
 
@@ -44,4 +44,4 @@ e) Práticas destinadas, como primeira intenção, à identificação dos animai
 
 f) Práticas não passíveis de causar dor, sofrimento, angústia ou dano duradouro equivalentes ou superiores aos provocados pela introdução de uma agulha em conformidade com as boas práticas veterinárias.
 
-6. A presente directiva aplica-se sem prejuízo da Directiva 76/768/CEE do Conselho, de 27 de Julho de 1976, relativa à aproximação das legislações dos Estados-Membros respeitantes aos produtos cosméticos [([^8])](http://publications.europa.eu/resource/cellar/169b16db-cb47-46e3-aff5-caa8009ec295.0015.02/DOC_1#ntr8-L_2010276PT.01003301-E0008).
+6. A presente directiva aplica-se sem prejuízo da Directiva 76/768/CEE do Conselho, de 27 de Julho de 1976, relativa à aproximação das legislações dos Estados-Membros respeitantes aos produtos cosméticos ([^8^](http://publications.europa.eu/resource/cellar/03219e5a-3d72-463b-b307-050e4e727b26.0006.03/DOC_2#E0008)).

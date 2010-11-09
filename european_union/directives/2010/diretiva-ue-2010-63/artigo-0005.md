@@ -4,7 +4,7 @@ Só podem ser realizados procedimentos que tenham os seguintes objectivos:
 
 a) Investigação fundamental;
 
-b) Investigação transnacional ou aplicada tendo em vista um dos seguintes objectivos: i) Prevenção, profilaxia, diagnóstico ou tratamento de doenças, de problemas de saúde ou de outras situações anormais ou dos seus efeitos nos seres humanos, nos animais ou nas plantas; ii) Avaliação, detecção, regulação ou alteração das condições fisiológicas nos seres humanos, nos animais ou nas plantas; ou iii) O bem-estar dos animais e a melhoria das condições de produção dos animais criados para fins agrícolas.
+b) Investigação translacional ou aplicada tendo em vista um dos seguintes objetivos:
 
 i) Prevenção, profilaxia, diagnóstico ou tratamento de doenças, de problemas de saúde ou de outras situações anormais ou dos seus efeitos nos seres humanos, nos animais ou nas plantas;
 

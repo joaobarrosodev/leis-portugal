@@ -2,7 +2,7 @@
 
 Para efeitos da presente directiva, entende-se por:
 
-1. «Procedimento», qualquer utilização, invasiva ou não invasiva, de um animal para fins experimentais ou outros fins científicos, com resultados conhecidos ou não, ou para fins educativos, susceptível de lhe causar um nível de dor, sofrimento, angústia ou dano duradouro equivalente ou superior ao provocado pela introdução de uma agulha em conformidade com as boas práticas veterinárias. Inclui qualquer acção destinada ou susceptível de conduzir ao nascimento ou à incubação de um animal, ou à criação e manutenção de uma linhagem animal geneticamente modificada em tais condições, mas exclui o abate de animais unicamente para utilização dos seus órgãos ou tecidos;
+1. «Procedimento», qualquer utilização, invasiva ou não invasiva, de um animal para fins experimentais ou outros fins científicos, com resultados conhecidos ou não, ou para fins educativos, susceptível de lhe causar um nível de dor, sofrimento, angústia ou dano duradouro equivalente ou superior ao provocado pela introdução de uma agulha em conformidade com as boas práticas veterinárias.
 
 2. «Projecto», um programa de trabalho com um objectivo científico definido e que envolva um ou mais procedimentos;
 
