@@ -12,4 +12,8 @@ b) Prestar consentimento para o INPI, através da consulta nos sítios da Intern
 
 c) Enviar os documentos comprovativos das despesas realizadas, em formato digital, devendo os respectivos originais ser enviados no INPI, no prazo máximo de cinco dias úteis a contar da notificação da decisão.
 
-4 - O período de apresentação de candidaturas à LAIP termina no dia 11 de Dezembro de 2009, podendo terminar em data anterior se for atingido o limite da dotação orçamental da LAIP prevista no artigo 9.º
+4 - O período de apresentação de candidaturas à LAIP termina no dia 10 de Dezembro de 2010, podendo terminar em data anterior, se for atingido o limite da dotação orçamental da LAIP prevista no artigo 9.º
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 1169/2010](https://diariodarepublica.pt/dr/detalhe/portaria/1169-2010-309035), publicado em 2010-11-10.
+
+> Alterado pelo/a [Portaria n.º 1169/2010](https://diariodarepublica.pt/dr/detalhe/portaria/1169-2010-309035), publicado em 2010-11-10.
