@@ -1,0 +1,5 @@
+###### Artigo 6.º — Categorias subsistentes
+
+1 - Subsistem, nos termos do artigo 106.º da Lei n.º 12-A/2008, de 27 de Fevereiro, as categorias de enfermeiro-chefe e de enfermeiro-supervisor da carreira de enfermagem, previstas no Decreto-Lei n.º 437/91, de 8 de Novembro.
+
+2 - Os enfermeiros-chefes e enfermeiros-supervisores titulares das categorias referidas no número anterior mantêm o conteúdo funcional previsto no Decreto-Lei n.º 437/91, de 8 de Novembro.
