@@ -1,0 +1,7 @@
+###### Artigo 13.º — Preservação dos elementos de prova
+
+1. Cabe ao Estado-Membro em cujo território ocorreu o acidente ou o incidente grave garantir o tratamento seguro de todos os elementos de prova e tomar todas as medidas razoáveis para os proteger e para manter sob custódia a aeronave, o seu conteúdo e os seus destroços durante todo o período necessário para efeitos de uma investigação de segurança. A protecção dos elementos de prova inclui a preservação, em suporte fotográfico ou outro, de todas as provas que possam ser eliminadas, apagadas, perdidas ou destruídas. A custódia inclui a protecção contra outros danos, acesso de pessoas não autorizadas, furto e deterioração.
+
+2. Enquanto se aguarda a chegada dos investigadores de segurança, é proibido alterar o estado do local do acidente, recolher amostras do local, deslocar a aeronave, o seu conteúdo ou os seus destroços ou recolher amostras dos mesmos, a não ser que tal se justifique por razões de segurança ou de assistência aos feridos, ou se faça com o consentimento expresso das autoridades que detêm o controlo do local e, se possível, em consulta com a autoridade responsável pela investigação de segurança.
+
+3. As pessoas envolvidas tomam todas as medidas necessárias para conservar os documentos, materiais e gravações relacionadas com o evento, nomeadamente para impedir que as gravações de conversas e mensagens de alerta sejam apagadas após o voo.

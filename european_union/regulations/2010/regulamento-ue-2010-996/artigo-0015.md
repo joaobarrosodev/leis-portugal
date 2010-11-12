@@ -1,0 +1,11 @@
+###### Artigo 15.º — Comunicação de informações
+
+1. O pessoal da autoridade responsável pelas investigações de segurança, ou qualquer outra pessoa convidada a participar ou a contribuir para a investigação de segurança, é vinculado pelas regras aplicáveis ao sigilo profissional, inclusive no que diz respeito ao anonimato das pessoas envolvidas num acidente ou incidente grave, nos termos da legislação em vigor.
+
+2. Sem prejuízo das obrigações previstas nos artigos 16.º e 17.º, a autoridade responsável pelas investigações de segurança comunica as informações que considerar relevantes para a prevenção de acidentes ou de incidentes graves às pessoas responsáveis pelo fabrico ou pela manutenção das aeronaves ou do seu equipamento aeronáutico e às pessoas ou entidades jurídicas responsáveis pela operação das aeronaves ou pela formação do pessoal.
+
+3. Sem prejuízo das obrigações estabelecidas nos artigos 16.º e 17.º, a autoridade responsável pelas investigações de segurança e o representante ou representantes acreditados a que se refere o artigo 8.º comunicam à AESA e às autoridades nacionais da aviação civil as informações factuais pertinentes obtidas durante a investigação de segurança, com excepção das informações referidas no artigo n.º 1 do artigo 14.º, ou de informações que possam causar conflitos de interesses. As informações recebidas pela AESA e pelas autoridades nacionais da aviação civil são protegidas ao abrigo do artigo 14.º, dos actos jurídicos aplicáveis da União e da legislação nacional.
+
+4. A autoridade responsável pelas investigações de segurança está autorizada a informar as vítimas e os seus familiares ou as suas associações representativas, ou a publicar informações sobre as observações factuais, os procedimentos da investigação de segurança, eventuais relatórios ou conclusões preliminares e/ou recomendações de segurança, desde que essas informações não comprometam os objectivos da investigação de segurança e respeitem integralmente a legislação aplicável à protecção dos dados pessoais.
+
+5. Antes de tornar públicas as informações referidas no n.º 4, a autoridade responsável pelas investigações de segurança envia essas informações às vítimas e aos seus familiares, ou às suas associações representativas, de forma que não comprometa os objectivos da investigação de segurança.

@@ -1,0 +1,5 @@
+###### Artigo 10.º — Participação dos Estados-Membros nas investigações de segurança
+
+1. Ao serem notificados por outro Estado-Membro ou por um país terceiro da ocorrência de um acidente ou incidente grave, os Estados-Membros que sejam Estado de registo, Estado do operador, Estado de projecto e Estado de fabrico comunicam, logo que possível, ao Estado-Membro ou ao país terceiro em cujo território tenha ocorrido o acidente ou incidente grave se pretendem nomear um representante acreditado, em conformidade com as normas e práticas recomendadas internacionais. Se esse representante acreditado for nomeado, o seu nome e as suas coordenadas são também comunicados, bem como a data prevista de chegada, caso o representante acreditado tencione deslocar-se ao país que enviou a notificação.
+
+2. Os representantes acreditados do Estado de projecto são nomeados pela autoridade responsável pelas investigações de segurança do Estado-Membro em cujo território se situa o estabelecimento principal do titular do certificado de tipo da aeronave ou do grupo motopropulsor.

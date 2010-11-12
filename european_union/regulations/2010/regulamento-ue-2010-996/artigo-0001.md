@@ -1,0 +1,5 @@
+###### Artigo 1.º — Objecto
+
+1. O presente regulamento visa reforçar a segurança da aviação, garantindo níveis de eficácia, de celeridade e de qualidade elevados nas investigações de segurança da aviação civil europeia, cujo único objectivo é a prevenção de futuros acidentes e incidentes, sem apurar culpas nem imputar responsabilidades, inclusive através da criação de uma rede europeia de autoridades responsáveis pelas investigações de segurança na aviação civil. Além disso, estabelece normas sobre a disponibilização atempada de informações relativas a todas as pessoas e mercadorias perigosas a bordo de uma aeronave envolvida num acidente. Visa igualmente melhorar a assistência às vítimas de acidentes aéreos e aos seus familiares.
+
+2. A aplicação do presente regulamento ao aeroporto de Gibraltar entende-se sem prejuízo das posições jurídicas do Reino de Espanha e do Reino Unido da Grã-Bretanha e da Irlanda do Norte relativamente ao diferendo sobre a soberania do território em que o aeroporto se encontra situado.
