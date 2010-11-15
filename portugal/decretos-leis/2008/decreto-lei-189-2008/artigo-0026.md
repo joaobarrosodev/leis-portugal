@@ -20,10 +20,20 @@ h) Dados relativos aos ensaios em animais realizados pelo fabricante, os seus ag
 
 2 - Sem prejuízo da protecção de segredos comerciais, industriais ou profissionais ou de segredos relativos a direitos de propriedade industrial ou intelectual, o fabricante dos produtos cosméticos, o seu mandatário ou o responsável pela colocação do produto no mercado devem ter as informações exigidas ao abrigo das alíneas a) e f) do número anterior facilmente acessíveis ao público através de meios adequados, incluindo meios electrónicos.
 
-3 - As informações quantitativas exigidas ao abrigo da alínea a) do n.º 1, a serem disponibilizadas ao público, devem limitar-se às substâncias perigosas na acepção da Directiva n.º 67/548/CEE, transposta para a ordem jurídica nacional através do Regulamento para a Notificação de Substâncias Químicas e para a Classificação, Embalagem e Rotulagem de Substâncias Perigosas, aprovado pela Portaria n.º 732-A/96, de 11 de Dezembro, com a última redacção resultante do Decreto-Lei n.º 72-M/2003, de 14 de Abril.
+3 - As informações quantitativas exigidas ao abrigo da alínea a) do n.º 1, a serem disponibilizadas ao público, devem limitar-se às substâncias que preencham os critérios para qualquer das seguintes classes ou categorias de perigo estabelecidas no anexo i do Regulamento (CE) n.º 1272/2008, de 16 de Dezembro, alterado pelo Regulamento (CE) n.º 790/2009, de 10 de Agosto:
+
+a) Classes de perigo 2.1 a 2.4, 2.6, 2.7 e 2.8 dos tipos A e B, 2.9, 2.10, 2.12 e 2.13 das categorias 1 e 2, 2.14 das categorias 1 e 2 e 2.15 dos tipos A a F;
+
+b) Classes de perigo 3.1 a 3.6, 3.7 (efeitos nocivos para a função sexual e a fertilidade ou para o desenvolvimento), 3.8 (efeitos não narcóticos), 3.9 e 3.10;
+
+c) Classe de perigo 4.1;
+
+d) Classe de perigo 5.1.
 
 4 - A avaliação da segurança para a saúde humana a que se refere a alínea d) do n.º 1 deve ser realizada de acordo com as boas práticas de laboratório, nos termos previstos na legislação aplicável, designadamente no Decreto-Lei n.º 99/2000, de 30 de Maio.
 
 5 - No caso de um mesmo produto cosmético ser fabricado em vários locais situados no território de Estados membros, o fabricante pode escolher um único local de fabrico onde essas informações estejam disponíveis e facilmente acessíveis, devendo, mediante pedido para efeitos de controlo, indicar ao INFARMED, I. P., o local escolhido.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 113/2010 - Diário da República n.º 205/2010, Série I de 2010-10-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2010-308098), em vigor a partir de 2010-12-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 115/2009 - Diário da República n.º 95/2009, Série I de 2009-05-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2009-608693), em vigor a partir de 2009-05-23

@@ -4,7 +4,7 @@
 
 a) A autorização seja concedida por um período que não exceda três anos, sem prejuízo do disposto no n.º 3;
 
-b) Seja assegurado o controlo oficial e regular sobre os produtos cosméticos fabricados com a ajuda da substância ou preparação cuja utilização autoriza;
+b) Seja assegurado o controlo oficial e regular sobre os produtos cosméticos fabricados com a ajuda da substância ou mistura cuja utilização autoriza;
 
 c) Os produtos cosméticos assim fabricados contenham uma indicação específica, em termos a definir na respectiva autorização.
 
@@ -15,3 +15,5 @@ c) Os produtos cosméticos assim fabricados contenham uma indicação específic
 4 - Até ao termo do prazo referido na alínea a) do n.º 1, o INFARMED, I. P., pode solicitar à Comissão Europeia a inscrição da substância numa lista de substâncias autorizadas.
 
 5 - No caso previsto no número anterior, a autorização concedida pelo INFARMED, I. P., mantém-se em vigor até à decisão da Comissão Europeia, considerando-se revogada se a decisão for desfavorável, a partir da data da respectiva notificação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 113/2010 - Diário da República n.º 205/2010, Série I de 2010-10-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2010-308098), em vigor a partir de 2010-11-15

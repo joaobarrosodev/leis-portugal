@@ -20,7 +20,7 @@ h) «Estado terceiro» o Estado ou território não abrangido pelo disposto na a
 
 i) «Folheto informativo» a informação escrita que se destina ao utilizador e que acompanha o produto cosmético, contendo informações complementares e instruções de uso;
 
-j) «Ingrediente cosmético» qualquer substância química ou preparação de origem sintética ou natural que entre na composição de um produto cosmético, com excepção de compostos odoríficos e aromáticos;
+j) «Ingrediente cosmético» qualquer substância química ou mistura de origem sintética ou natural que entre na composição de um produto cosmético, com excepção de compostos odoríficos e aromáticos;
 
 l) «Lote de fabrico» a quantidade de produto que possui propriedades ou características comuns, que é fabricado e acondicionado em condições uniformes e cuja identificação é assegurada por codificação apropriada;
 
@@ -30,7 +30,7 @@ n) «Período após abertura» o período durante o qual o produto cosmético, d
 
 o) «Período de validade» o tempo decorrido entre a data de fabrico e a data de durabilidade mínima;
 
-p) «Produto cosmético» qualquer substância ou preparação destinada a ser posta em contacto com as diversas partes superficiais do corpo humano, designadamente epiderme, sistemas piloso e capilar, unhas, lábios e órgãos genitais externos, ou com os dentes e as mucosas bucais, com a finalidade de, exclusiva ou principalmente, os limpar, perfumar, modificar o seu aspecto, proteger, manter em bom estado ou de corrigir os odores corporais;
+p) «Produto cosmético» qualquer substância ou mistura destinada a ser posta em contacto com as diversas partes superficiais do corpo humano, designadamente epiderme, sistemas piloso e capilar, unhas, lábios e órgãos genitais externos, ou com os dentes e as mucosas bucais, com a finalidade de, exclusiva ou principalmente, os limpar, perfumar, modificar o seu aspecto, proteger, manter em bom estado ou de corrigir os odores corporais;
 
 q) «Produto cosmético acabado» o produto cosmético na sua formulação final, tal como é colocado no mercado à disposição do utilizador ou consumidor final, ou o seu protótipo;
 
@@ -39,3 +39,5 @@ r) «Protótipo» o primeiro modelo ou projecto que não tenha sido produzido em
 s) «Recipiente» o elemento que contém o produto cosmético e que com este está em contacto directo;
 
 t) «Rotulagem» o conjunto de menções e indicações, incluindo imagens ou marcas de fabrico e de comércio, que se referem ao produto e figuram em rótulo, etiqueta, cinta, gargantilha ou em folheto informativo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 113/2010 - Diário da República n.º 205/2010, Série I de 2010-10-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2010-308098), em vigor a partir de 2010-11-15

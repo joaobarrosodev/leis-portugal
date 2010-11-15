@@ -20,11 +20,11 @@
 
 10 - Ácido tricloroacético.
 
-11 - Aconitum napellus L. (folhas, raízes e preparações galénicas).
+11 - Aconitum napellus L. (folhas, raízes e misturas galénicas).
 
 12 - Aconitina (alcalóide principal do Aconitum napellus L.) e seus sais.
 
-13 - Adonis vernalis L. e suas preparações.
+13 - Adonis vernalis L. e suas misturas.
 
 14 - Epinefrina (*).
 
@@ -68,7 +68,7 @@
 
 34 - 9-(3-metil-2-buteniloxi)-7H-furo[3,2-g] [1] benzopirano-7-ona (amidina).
 
-35 - Ammi majus L. e suas preparações galénicas.
+35 - Ammi majus L. e suas misturas galénicas.
 
 36 - Amileno clorado (2,3-dicloro-2-metilbutano).
 
@@ -80,13 +80,13 @@
 
 40 - Antimónio e seus compostos.
 
-41 - Apocynum cannabinum L. e suas preparações.
+41 - Apocynum cannabinum L. e suas misturas.
 
 42 - 5,6,6a,7-tetra-hidro-6-metil-4H-dibenzo [de,g] quinolina 10,11-diol (apomorfina) e seus sais.
 
 43 - Arsénio e seus compostos.
 
-44 - Atropa belladonna L. e suas preparações.
+44 - Atropa belladonna L. e suas misturas.
 
 45 - Atropina, seus sais e seus derivados.
 
@@ -194,9 +194,9 @@
 
 97 - Crómio, ácido crómico e seus sais.
 
-98 - Claviceps purpurea Tul., seus alcalóides e suas preparações galénicas.
+98 - Claviceps purpurea Tul., seus alcalóides e suas misturas galénicas.
 
-99 - Conium maculatum L. (frutos, pó e preparações galénicas).
+99 - Conium maculatum L. (frutos, pó e misturas galénicas).
 
 100 - Gliciclamida (*).
 
@@ -206,7 +206,7 @@
 
 103 - Colchicosido e seus derivados.
 
-104 - Colchicum autumnale L. e suas preparações galénicas.
+104 - Colchicum autumnale L. e suas misturas galénicas.
 
 105 - Convalatoxina.
 
@@ -420,7 +420,7 @@
 
 210 - Hiosciamina, seus sais e seus derivados.
 
-211 - Hyoscyamus niger L. (folhas, sementes, pó e preparações galénicas).
+211 - Hyoscyamus niger L. (folhas, sementes, pó e misturas galénicas).
 
 212 - Pemolina (*) e seus sais.
 
@@ -428,13 +428,13 @@
 
 214 - Sais de bis-1,10 (trimetilamónio)-decano, entre os quais brometo de decametónio (*).
 
-215 - Ipeca (Uragoga ipecacuanha Baill) e espécies aparentadas (raízes e suas preparações galénicas).
+215 - Ipeca (Uragoga ipecacuanha Baill) e espécies aparentadas (raízes e suas misturas galénicas).
 
 216 - Isopropilalilacetilureia (apronalida).
 
 217 - Santonina.
 
-218 - Lobelia inflata L., e preparações galénicas.
+218 - Lobelia inflata L., e misturas galénicas.
 
 219 - Lobelina (*) e seus sais.
 
@@ -586,7 +586,7 @@
 
 293 - Substâncias radioactivas, definidas na legislação nacional que transpõe para a ordem jurídica interna a Directiva n.º 96/29/EURATOM (JO, série L, de 29 de Junho de 1996, p. 1), que fixa as normas de segurança de base relativas à protecção sanitária da população e dos trabalhadores contra os perigos resultantes das radiações ionizantes, em particular no Decreto-Lei n.º 165/2002, de 17 de Julho.
 
-294 - Juniperus sabina L. (folhas, óleo essencial e preparações galénicas).
+294 - Juniperus sabina L. (folhas, óleo essencial e misturas galénicas).
 
 295 - Escopolamina, seus sais e seus derivados.
 
@@ -594,21 +594,21 @@
 
 297 - Selénio e seus compostos, com excepção do bissulfureto de selénio nas condições previstas no anexo iii, primeira parte, n.º 49.
 
-298 - Solanum nigrum L. e suas preparações galénicas.
+298 - Solanum nigrum L. e suas misturas galénicas.
 
 299 - Esparteína e seus sais.
 
 300 - Glucocorticóides.
 
-301 - Datura stramonium L. e suas preparações galénicas.
+301 - Datura stramonium L. e suas misturas galénicas.
 
 302 - Estrofantinas, suas geninas (estrofantidinas) e seus derivados respectivos.
 
-303 - Strophanthus (espécies) e suas preparações galénicas.
+303 - Strophanthus (espécies) e suas misturas galénicas.
 
 304 - Estricnina e seus sais.
 
-305 - Strychnos (espécies) e suas preparações galénicas.
+305 - Strychnos (espécies) e suas misturas galénicas.
 
 306 - Estupefacientes: todas as substâncias enumeradas nos quadros i e ii da Convenção única sobre os estupefacientes, assinada em Nova Iorque em 30 de Março de 1961.
 
@@ -620,7 +620,7 @@
 
 310 - Tiotepa (*).
 
-311 - Pilocarpus jaborandi Holmes e suas preparações galénicas.
+311 - Pilocarpus jaborandi Holmes e suas misturas galénicas.
 
 312 - Telúrio e seus compostos.
 
@@ -658,13 +658,13 @@
 
 329 - Trietiodeto de galamina (*).
 
-330 - Urginea scilla Stern e suas preparações galénicas.
+330 - Urginea scilla Stern e suas misturas galénicas.
 
-331 - Veratrina, seus sais e preparações galénicas.
+331 - Veratrina, seus sais e misturas galénicas.
 
-332 - Schoenocaulon officinale Lind, sementes e preparações galénicas.
+332 - Schoenocaulon officinale Lind, sementes e misturas galénicas.
 
-333 - Veratum (espécies) e suas preparações galénicas.
+333 - Veratum (espécies) e suas misturas galénicas.
 
 334 - Cloreto de vinilo monómero.
 
@@ -688,7 +688,7 @@
 
 344 - Morfolina e seus sais.
 
-345 - Pyrethrum album L. e suas preparações galénicas.
+345 - Pyrethrum album L. e suas misturas galénicas.
 
 346 - Maleato de pirianisamina.
 
@@ -728,7 +728,7 @@
 
 364 - 2,4-diaminotolueno e seus sais.
 
-365 - Ácido aristolóquico e seus sais, Aristolochia spp. e suas preparações.
+365 - Ácido aristolóquico e seus sais, Aristolochia spp. e suas misturas.
 
 366 - Clorofórmio.
 
@@ -746,7 +746,7 @@
 
 373 - 3,4',5-tribromossalicilanilida (tribromsalan).
 
-374 - Phytolacca spp. e suas preparações.
+374 - Phytolacca spp. e suas misturas.
 
 375 - Tretinoína (*) (ácido retinóico e seus sais).
 
@@ -894,7 +894,7 @@
 
 449 - 3,6,10-trimetil-3,5,9-undecatrieno-2-ona (número CAS 1117-41-5), quando usado como ingrediente de perfumaria.
 
-450 - Óleo de verbena (Lippia citriodora Kunth) (número CAS 8024-12-2), quando usado como ingrediente de perfumaria.
+450 - Óleos essenciais de verbena (Lippia citriodora Kunth) e produtos derivados com excepção do absoluto (número CAS 8024-12-2), quando usados como ingredientes de perfumaria.
 
 451 - Metileugenol (número CAS 93-15-2), excepto o teor normal nas essências naturais utilizadas e desde que a concentração não exceda:
 
@@ -2751,5 +2751,7 @@ e) 0,0002 % noutros produtos não destinados a serem removidos e em produtos de 
 (1) Para o ingrediente específico, v. o número de ordem 364.
 
 (2) Para o ingrediente específico, v. o número de ordem 413.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 113/2010 - Diário da República n.º 205/2010, Série I de 2010-10-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2010-308098), em vigor a partir de 2011-02-15
 
 > Alterado pelo/a Anexo do/a [Decreto-Lei n.º 115/2009 - Diário da República n.º 95/2009, Série I de 2009-05-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2009-608693)

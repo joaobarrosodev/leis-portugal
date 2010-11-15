@@ -1,5 +1,9 @@
 ## Anexo IX — Lista de métodos validados alternativos à experimentação animal
 
-O presente anexo enuncia os métodos alternativos validados pelo Centro Europeu de Validação de Métodos Alternativos (CEVMA) do Centro Comum de Investigação existentes que cumprem os requisitos impostos pela legislação relativa aos produtos cosméticos e não constam do anexo v da Directiva n.º 67/548/CEE, do Conselho, de 27 de Junho, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados membros respeitantes à classificação, embalagem e rotulagem de substâncias perigosas. Dado que a experimentação animal pode não ser integralmente substituída por um método alternativo, deve referir-se no presente anexo se o método alternativo substitui integral ou parcialmente a experimentação animal.
+O presente anexo enuncia os métodos alternativos validados pelo Centro Europeu de Validação de Métodos Alternativos (CEVMA) do Centro Comum de Investigação existentes,
+
+que cumprem os requisitos da Directiva n.º 76/768/CEE e não constam do Regulamento (CE) n.º 440/2008, da Comissão, de 30 de Maio, que estabelece métodos de ensaio nos termos do Regulamento (CE) n.º 1907/2006, do Parlamento Europeu e do Conselho, relativo ao registo, avaliação, autorização e restrição de substâncias químicas (REACH).
 
 (ver documento original)
+
+> Alterado pelo/a Anexo III do/a [Decreto-Lei n.º 113/2010 - Diário da República n.º 205/2010, Série I de 2010-10-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2010-308098), em vigor a partir de 2010-11-15

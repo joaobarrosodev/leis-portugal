@@ -28,4 +28,6 @@ Lista dos conservantes admitidos provisoriamente
 
 Nota. - Presentemente não existe qualquer conservante inscrito nesta lista.
 
+> Alterado pelo/a Anexo II do/a [Decreto-Lei n.º 113/2010 - Diário da República n.º 205/2010, Série I de 2010-10-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2010-308098)
+
 > Retificado pelo/a [Declaração de Rectificação n.º 69/2008 - Diário da República n.º 227/2008, Série I de 2008-11-21](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/69-2008-439811), produz efeitos a partir de 2008-09-25
