@@ -12,8 +12,6 @@ d) Assegurar as demais componentes do financiamento, cumprindo, pontualmente, as
 
 e) Manter integralmente os requisitos da atribuição dos apoios, designadamente os constantes do projecto, não alterando nem modificando o mesmo sem prévia autorização do gestor;
 
-f) Constituir um seguro pelo montante mínimo correspondente ao valor dos apoios concedidos à construção ou aquisição de edifícios e de equipamentos até à data da conclusão material do projecto, contada a partir da data de última factura, mantendo-o válido por um período de cinco anos.
+f) (Revogada.)
 
-> Nota: [Artigo 3.º, Portaria n.º 178/2012 - Diário da República n.º 106/2012, Série I de 2012-05-31](https://diariodarepublica.pt/dr/detalhe/portaria/178-2012-177793) As alterações introduzidas na alínea b) do n.º 1 e nos n.ºs 2 e 3 do presente artigo, aplicam-se a todas as candidaturas já apresentadas, desde que os correspondentes apoios ainda não tenham sido integralmente pagos.
-
-> Nota: [Artigo 3.º, Portaria n.º 178/2012 - Diário da República n.º 106/2012, Série I de 2012-05-31](https://diariodarepublica.pt/dr/detalhe/portaria/178-2012-177793) A alteração introduzida na alínea f) do presente artigo, aplica-se às candidaturas já apresentadas e ainda não decididas.
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1175/2010 - Diário da República n.º 222/2010, Série I de 2010-11-16](https://diariodarepublica.pt/dr/detalhe/portaria/1175-2010-308726), em vigor a partir de 2010-11-17

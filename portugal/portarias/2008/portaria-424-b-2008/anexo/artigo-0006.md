@@ -30,7 +30,7 @@ n) Instalação para vigilante, desde que se localize dentro da área de implant
 
 o) Aquisição de equipamentos sociais de que o promotor seja obrigado a dispor por determinação legal;
 
-p) Aquisição de embarcações de serviço específicas para a actividade aquícola;
+p) Aquisição ou adaptação de embarcações de serviço específicas para a actividade aquícola;
 
 q) Despesas de formação profissional directamente relacionada com os objectivos do projecto, nos termos e limites fixados pelo despacho normativo n.º 4-A/2008, de 24 de Janeiro;
 
@@ -47,3 +47,5 @@ v) Custos associados às garantias exigidas pela autoridade de gestão no âmbit
 2 - O montante da despesa elegível prevista na alínea s) do n.º 1 não pode ultrapassar 20 % das despesas elegíveis previstas nas alíneas a) a p).
 
 3 - O montante global das despesas elegíveis previstas nas alíneas t) a v) do n.º 1 não pode ultrapassar 8 % das despesas elegíveis previstas nas alíneas a) a p).
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1175/2010 - Diário da República n.º 222/2010, Série I de 2010-11-16](https://diariodarepublica.pt/dr/detalhe/portaria/1175-2010-308726), em vigor a partir de 2010-11-17
