@@ -1,0 +1,9 @@
+###### Artigo 44.º — Pagamentos efectuados pelos licitantes vencedores e transferência das receitas para os Estados-Membros
+
+1. Cada licitante vencedor ou o(s) seu(s) legítimo(s) sucessor(es), incluindo quaisquer intermediários que actuem em seu nome, deve pagar o montante que lhe foi devidamente notificado nos termos do artigo 61.º, n.º 3, alínea c), pelas licenças de emissão obtidas conforme notificadas nos termos do artigo 61.º, n.º 3, alínea a), mediante a transferência ou ordem de transferência do montante devido, através do sistema de compensação ou de liquidação, para a conta bancária designada do leiloeiro em fundos compensados antes ou, o mais tardar, quando da entrega das licenças de emissão transferidas para a conta de detenção designada do licitante ou para a conta de detenção designada do seu legítimo sucessor.
+
+2. Uma plataforma de leilões, incluindo o(s) sistema(s) de compensação ou de liquidação a ela ligado, deve proceder à transferência dos pagamentos efectuados pelos licitantes ou pelos seus legítimos sucessores, na sequência da venda em leilão das licenças de emissão abrangidas pelos capítulos II e III da Directiva 2003/87/CE para os leiloeiros que procederam à venda em leilão das licenças de emissão em causa.
+
+3. Os pagamentos aos leiloeiros são efectuados em euros ou na divisa do Estado-Membro de designação quando esse Estado-Membro não participa na área do euro, ao critério do Estado-Membro em causa, independentemente da divisa em que são efectuados os pagamentos pelos licitantes, desde que o sistema de compensação ou de liquidação em causa seja capaz de operar com a divisa nacional em causa.
+
+A taxa de câmbio é a publicada numa agência de notícias financeiras reconhecida disponível em linha, especificada no contrato de designação da plataforma de leilões em questão, imediatamente após o encerramento do período de licitação.

@@ -1,0 +1,7 @@
+###### Artigo 47.º — Entrega das licenças leiloadas
+
+1. O sistema de compensação ou de liquidação atribui cada licença de emissão leiloada por um Estado-Membro a um licitante vencedor, até o volume total atribuído corresponder ao volume de licenças notificadas ao licitante nos termos do artigo 61.º, n.º 3, alínea a).
+
+Podem ser atribuídas a um licitante licenças de emissão provenientes de mais de um Estado-Membro, vendidas no mesmo leilão, se tal for necessário para completar o volume de licenças que lhe foram notificadas nos termos do artigo 61.º, n.º 3, alínea a).
+
+2. Após o pagamento do montante devido, nos termos do artigo 44.º, n.º 1, são entregues aos licitantes vencedores ou aos seus legítimos sucessores, logo que possível, as licenças de emissão que lhes foram atribuídas e, em qualquer caso, o mais tardar antes do termo do prazo previsto para a sua entrega, mediante a transferência do total ou de parte das licenças notificadas ao licitante nos termos do artigo 61.º, n.º 3, alínea a), de uma conta de detenção designada em que estão conservadas em depósito pelo sistema de compensação ou de liquidação, na sua qualidade de depositário, para uma ou várias contas de detenção designadas do licitante vencedor ou dos seus legítimos sucessores ou para uma conta de detenção designada detida por um sistema de compensação ou de liquidação, na sua qualidade de depositário do licitante vencedor ou dos seus legítimos sucessores.
