@@ -50,6 +50,8 @@
 
 [Artigo 24.º — Entrada em vigor](artigo-0024.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo I — Republicação do Decreto Legislativo Regional n.º 50/2006/A, de 12 de Dezembro - Bolsa de emprego público - Açores
 
 [Artigo 1.º — Objecto](anexo-i/artigo-0001.md)
