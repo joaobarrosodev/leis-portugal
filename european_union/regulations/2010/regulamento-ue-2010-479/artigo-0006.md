@@ -2,15 +2,15 @@
 
 1. Os Estados-Membros notificam à Comissão todos os dias úteis, até às 18 horas, as seguintes informações:
 
-a) As quantidades, repartidas por código da nomenclatura dos produtos lácteos para as restituições à exportação e por código de destino, para as quais tenham sido solicitados, nesse dia, certificados: i) referidos no artigo 1.º, n.º 2, alínea b), subalínea ii), do Regulamento (CE) n.º 376/2008, com excepção dos referidos nos artigos 15.º e 29.º do Regulamento (CE) n.º 1178/2009, ii) referidos no artigo 15.º do Regulamento (CE) n.º 1187/2009;
+a) As quantidades, repartidas por código da nomenclatura dos produtos lácteos para as restituições à exportação e por código de destino, para as quais tenham sido solicitados, nesse dia, certificados:
 
 i) referidos no artigo 1.º, n.º 2, alínea b), subalínea ii), do Regulamento (CE) n.º 376/2008, com excepção dos referidos nos artigos 15.º e 29.º do Regulamento (CE) n.º 1178/2009,
 
 ii) referidos no artigo 15.º do Regulamento (CE) n.º 1187/2009;
 
-b) Se for caso disso, que não foram, nesse dia, solicitados certificados, excepto no caso de não ter sido fixada uma restituição ou de ter sido fixada uma restituição à taxa zero para qualquer dos produtos referidos no anexo I, parte 9, do Regulamento (CEE) n.º 3846/87 da Comissão [([^9])](http://publications.europa.eu/resource/cellar/716cf897-316f-4f99-a7e8-7f4cd20361b1.0018.02/DOC_1#ntr9-L_2010135PT.01002601-E0009);
+b) Se for caso disso, que não foram, nesse dia, solicitados certificados, excepto quando nenhum dos produtos referidos no anexo I, parte 9, do Regulamento (CEE) n.º 3846/87 da Comissão ([^9^](http://publications.europa.eu/resource/cellar/6686489e-d434-4bca-bd86-abf0f77e5dce.0018.03/DOC_1#E0009)) esteja sujeito a restituição ou quando esta tenha sido fixada à taxa zero;
 
-c) As quantidades, repartidas por pedido, por código da nomenclatura dos produtos lácteos para as restituições à exportação e por código de destino, para as quais tenham sido solicitados, nesse dia, certificados provisórios referidos no artigo 8.º do Regulamento (CE) n.º 1187/2009, indicando: i) a data-limite para a apresentação de propostas, acompanhada de uma cópia do documento que confirma o concurso para as quantidades solicitadas, ii) a quantidade de produtos abrangida pelo concurso;
+c) As quantidades, repartidas por pedido, por código da nomenclatura dos produtos lácteos para as restituições à exportação e por código de destino, para as quais tenham sido solicitados, nesse dia, certificados provisórios referidos no artigo 8.º do Regulamento (CE) n.º 1187/2009, indicando:
 
 i) a data-limite para a apresentação de propostas, acompanhada de uma cópia do documento que confirma o concurso para as quantidades solicitadas,
 
