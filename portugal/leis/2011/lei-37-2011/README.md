@@ -1,0 +1,16 @@
+# Lei n.º 37/2011
+
+Simplifica os procedimentos aplicáveis à transmissão e à circulação de produtos relacionados com a defesa, transpõe
+
+- Identificador: `pt:dre:670066:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2011-67011904)
+- Registo no leis-portugal: `data/portugal/leis/2011/lei-37-2011.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2010-11-24 | leis-portugal (ato por identificar) |
