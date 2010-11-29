@@ -91,15 +91,15 @@ Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o s
 
 Tendo em conta o Tratado que institui a Comunidade Europeia da Energia Atómica e, nomeadamente, o seu artigo 183.º,
 
-Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/881749e1-55fd-43a7-acfc-f6dbae95f69a.0018.03/DOC_2#E0001)),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/ebe2dd36-9649-499a-be6a-f668f177c90f.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/881749e1-55fd-43a7-acfc-f6dbae95f69a.0018.03/DOC_2#E0002)),
+Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/ebe2dd36-9649-499a-be6a-f668f177c90f.0018.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Tribunal de Contas ([^3^](http://publications.europa.eu/resource/cellar/881749e1-55fd-43a7-acfc-f6dbae95f69a.0018.03/DOC_2#E0003)),
+Tendo em conta o parecer do Tribunal de Contas ([^3^](http://publications.europa.eu/resource/cellar/ebe2dd36-9649-499a-be6a-f668f177c90f.0018.03/DOC_1#E0003)),
 
-Tendo em conta o parecer do Comité Económico e Social ([^4^](http://publications.europa.eu/resource/cellar/881749e1-55fd-43a7-acfc-f6dbae95f69a.0018.03/DOC_2#E0004)),
+Tendo em conta o parecer do Comité Económico e Social ([^4^](http://publications.europa.eu/resource/cellar/ebe2dd36-9649-499a-be6a-f668f177c90f.0018.03/DOC_1#E0004)),
 
-(1) Uma vez que o contexto em que foi aprovado o Regulamento Financeiro, de 21 de Dezembro de 1977, aplicável ao orçamento geral das Comunidades Europeias ([^5^](http://publications.europa.eu/resource/cellar/881749e1-55fd-43a7-acfc-f6dbae95f69a.0018.03/DOC_2#E0005)) sofreu consideráveis alterações, nomeadamente na sequência do enquadramento do orçamento pelas perspectivas financeiras e da evolução institucional, bem como dos sucessivos alargamentos, o referido regulamento foi por diversas vezes substancialmente alterado. A fim de ter em conta, em especial, as exigências de simplificação legislativa e administrativa, bem como um maior rigor na gestão das finanças comunitárias, torna-se necessário, por uma questão de clareza, proceder a uma reformulação do Regulamento Financeiro de 21 de Dezembro de 1977.
+(1) Uma vez que o contexto em que foi aprovado o Regulamento Financeiro, de 21 de Dezembro de 1977, aplicável ao orçamento geral das Comunidades Europeias ([^5^](http://publications.europa.eu/resource/cellar/ebe2dd36-9649-499a-be6a-f668f177c90f.0018.03/DOC_1#E0005)) sofreu consideráveis alterações, nomeadamente na sequência do enquadramento do orçamento pelas perspectivas financeiras e da evolução institucional, bem como dos sucessivos alargamentos, o referido regulamento foi por diversas vezes substancialmente alterado. A fim de ter em conta, em especial, as exigências de simplificação legislativa e administrativa, bem como um maior rigor na gestão das finanças comunitárias, torna-se necessário, por uma questão de clareza, proceder a uma reformulação do Regulamento Financeiro de 21 de Dezembro de 1977.
 
 (2) O presente regulamento deve limitar-se a enunciar os grandes princípios e regras de base que regem o conjunto do domínio orçamental abrangido pelo Tratado, devendo as disposições de aplicação ser remetidas para um regulamento que instituirá as normas de execução, por forma a assegurar uma melhor hierarquia das normas e a melhorar a legibilidade do Regulamento Financeiro. Por conseguinte, importa habilitar a Comissão a aprovar as normas de execução.
 
@@ -181,7 +181,7 @@ Tendo em conta o parecer do Comité Económico e Social ([^4^](http://publicatio
 
 (41) No que diz respeito às dotações do FEOGA e às dotações administrativas, afigura-se necessário prever a possibilidade de autorizações antecipadas a partir de 15 de Novembro do ano que precede o exercício em causa.
 
-(42) No que diz respeito aos fundos estruturais, é conveniente manter o reembolso de pagamentos por conta e a reconstituição de dotações nas condições previstas na declaração da Comissão anexa ao Regulamento (CE) n.º 1260/1999 do Conselho, de 21 de Junho de 1999, que estabelece disposições gerais sobre os fundos estruturais ([^6^](http://publications.europa.eu/resource/cellar/881749e1-55fd-43a7-acfc-f6dbae95f69a.0018.03/DOC_2#E0006)), com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1447/2001 ([^7^](http://publications.europa.eu/resource/cellar/881749e1-55fd-43a7-acfc-f6dbae95f69a.0018.03/DOC_2#E0007)).
+(42) No que diz respeito aos fundos estruturais, é conveniente manter o reembolso de pagamentos por conta e a reconstituição de dotações nas condições previstas na declaração da Comissão anexa ao Regulamento (CE) n.º 1260/1999 do Conselho, de 21 de Junho de 1999, que estabelece disposições gerais sobre os fundos estruturais ([^6^](http://publications.europa.eu/resource/cellar/ebe2dd36-9649-499a-be6a-f668f177c90f.0018.03/DOC_1#E0006)), com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1447/2001 ([^7^](http://publications.europa.eu/resource/cellar/ebe2dd36-9649-499a-be6a-f668f177c90f.0018.03/DOC_1#E0007)).
 
 (43) No que diz respeito à investigação, há que harmonizar a apresentação do orçamento com as disposições relativas à elaboração do orçamento por actividades, preservando simultaneamente a flexibilidade de gestão reconhecida actualmente ao Centro Comum de Investigação (CCI).
 

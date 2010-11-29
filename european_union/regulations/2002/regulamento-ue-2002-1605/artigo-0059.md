@@ -9,3 +9,5 @@
 3. As delegações ou subdelegações das funções de gestor orçamental só podem ser conferidas a agentes.
 
 4. Os gestores orçamentais delegados ou subdelegados só podem actuar dentro dos limites fixados pelo acto de delegação ou de subdelegação. O gestor orçamental delegado ou subdelegado competente pode ser coadjuvado nas suas tarefas por um ou mais agentes incumbidos de efectuar, sob a responsabilidade do primeiro, certas operações necessárias à execução do orçamento e à prestação de contas.
+
+5. Sempre que os chefes das delegações da União agirem na qualidade de gestores orçamentais subdelegados ao abrigo do segundo parágrafo do artigo 51.º, respondem perante a Comissão enquanto instituição responsável pela definição, pelo exercício, pelo controlo e pela avaliação das suas obrigações e responsabilidades de gestores orçamentais subdelegados. A Comissão informa simultaneamente do facto o Alto Representante.

@@ -1,6 +1,6 @@
 ###### Artigo 28.º
 
-1. Qualquer proposta ou iniciativa submetida à autoridade legislativa pela Comissão ou por um Estado-Membro em conformidade com as disposições pertinentes do Tratado CE ou do Tratado da União Europeia (TUE), que seja susceptível de ter incidência orçamental, inclusivamente sobre o número de postos de trabalho, deve ser acompanhada de uma ficha financeira e da avaliação prevista no n.º 4 do artigo 27.º do presente regulamento.
+[**►M3**](http://publications.europa.eu/resource/celex/32010R1081) 1. Todas as propostas ou iniciativas submetidas à autoridade legislativa pela Comissão, pelo Alto Representante da União para os Negócios Estrangeiros e a Política de Segurança (a seguir designado «Alto Representante») ou por um Estado-Membro que sejam susceptíveis de ter incidência orçamental, inclusivamente sobre o número de postos de trabalho, devem ser acompanhadas por uma ficha financeira e pela avaliação prevista no n.º 4 do artigo 27.º.**◄**
 
 Qualquer alteração substancial a uma proposta ou iniciativa submetida à autoridade legislativa que seja susceptível de ter consequências substanciais para o orçamento, inclusivamente sobre o número de postos de trabalho, deve ser acompanhada de uma ficha financeira elaborada pela instituição que propõe a alteração.
 

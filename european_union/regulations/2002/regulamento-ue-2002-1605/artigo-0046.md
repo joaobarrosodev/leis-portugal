@@ -46,4 +46,6 @@ ii) As operações de capital e a gestão da dívida no exercício orçamental e
 
 5. As rubricas orçamentais das receitas e das despesas necessárias para a utilização do Fundo de Garantia relativo às acções externas.
 
+6. O montante total das despesas da Política Externa e de Segurança Comum («PESC») é inscrito num capítulo orçamental intitulado PESC com artigos orçamentais específicos. Esses artigos cobrem as despesas da PESC e incluem rubricas orçamentais específicas que identifiquem pelo menos as missões mais importantes.
+
 2. Para além dos documentos mencionados no n.º 1, a autoridade orçamental pode anexar ao orçamento qualquer outro documento pertinente.

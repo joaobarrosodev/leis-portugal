@@ -14,6 +14,10 @@ e) Pela definição e validação dos sistemas contabilísticos, bem como, se fo
 
 f) Pela gestão da tesouraria.
 
+As responsabilidades do contabilista do SEAE dizem exclusivamente respeito à secção orçamental do SEAE, executada pelo SEAE. O contabilista da Comissão continua a ser responsável pela totalidade da secção orçamental relativa à Comissão, incluindo as operações contabilísticas relacionadas com as dotações cuja gestão é confiada, por subdelegação, aos chefes das delegações da União.
+
+O contabilista da Comissão desempenha igualmente as funções de contabilista do SEAE no que diz respeito à execução da secção orçamental relativa ao SEAE, sem prejuízo do disposto no artigo 186.º-A.
+
 2. O contabilista receberá dos gestores orçamentais, que garantirão a respectiva fiabilidade, todas as informações necessárias à elaboração de contas que apresentem uma imagem fiel do património das Comunidades e da execução orçamental.
 
 2-a. Antes da sua aprovação pela instituição, o contabilista assinará as contas, certificando que estas apresentam uma imagem razoavelmente verdadeira e fiel da situação financeira da instituição.
