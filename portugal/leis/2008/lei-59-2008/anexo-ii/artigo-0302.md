@@ -1,3 +1,5 @@
 ###### Artigo 302.º — Regulamento de funcionamento
 
 O regulamento de funcionamento da Comissão para Igualdade no Trabalho e no Emprego é aprovado por despacho conjunto dos ministros responsáveis pelas áreas das finanças e laboral.
+
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 124/2010 - Diário da República n.º 223/2010, Série I de 2010-11-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2010-308762), em vigor a partir de 2010-12-01

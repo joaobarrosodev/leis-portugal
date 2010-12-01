@@ -19,3 +19,5 @@ g) Analisar as comunicações dos empregadores sobre a não renovação de contr
 2 - No exercício da sua competência a Comissão para a Igualdade no Trabalho e no Emprego pode solicitar informações e pareceres a qualquer entidade pública ou privada, bem como a colaboração de assessores de que careça.
 
 3 - As informações e os pareceres referidos no número anterior devem ser fornecidos com a maior brevidade e de forma tão completa quanto possível.
+
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 124/2010 - Diário da República n.º 223/2010, Série I de 2010-11-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2010-308762), em vigor a partir de 2010-12-01
