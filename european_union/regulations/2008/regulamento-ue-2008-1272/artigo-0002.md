@@ -1,4 +1,6 @@
-###### Artigo 2.º — Definições
+###### Artigo 2.º
+
+Definições
 
 Para efeitos do presente regulamento, entende-se por:
 
@@ -8,7 +10,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 3) «Pictograma de perigo», uma composição gráfica que inclui um símbolo e outros elementos gráficos, tais como um bordo, um motivo de fundo ou uma cor destinados a transmitir informações específicas sobre o perigo em causa;
 
-4) «Palavra-sinal», uma palavra que indica o nível relativo de gravidade dos perigos a fim de alertar o leitor para potenciais perigos; distinguem-se os seguintes dois níveis: a) «Perigo»: uma palavra-sinal que indica as categorias de perigo mais graves; b) «Atenção»: uma palavra-sinal que indica as categorias de perigo menos graves;
+4) «Palavra-sinal», uma palavra que indica o nível relativo de gravidade dos perigos a fim de alertar o leitor para potenciais perigos; distinguem-se os seguintes dois níveis:
 
 a) «Perigo»: uma palavra-sinal que indica as categorias de perigo mais graves;
 
@@ -26,7 +28,7 @@ b) «Atenção»: uma palavra-sinal que indica as categorias de perigo menos gra
 
 10) «Produtor de um artigo», qualquer pessoa singular ou colectiva que faz ou procede à montagem de um artigo na Comunidade;
 
-11) «Polímero», uma substância composta por moléculas caracterizadas por sequências de um ou mais tipos de unidades monoméricas. As referidas moléculas devem distribuir-se por uma gama de massas moleculares em que as diferenças decorram sobretudo das diferenças no número de unidades monoméricas que as constituem. Um polímero contém: a) Uma maioria ponderal simples de moléculas com, pelo menos, três unidades monoméricas unidas por ligação covalente a, pelo menos, outra unidade monomérica ou outro reagente; b) Menos que a maioria ponderal simples de moléculas com a mesma massa molecular. No contexto desta definição, «unidade monomérica» significa a forma reactiva do monómero de partida dentro do polímero;
+11) «Polímero», uma substância composta por moléculas caracterizadas por sequências de um ou mais tipos de unidades monoméricas. As referidas moléculas devem distribuir-se por uma gama de massas moleculares em que as diferenças decorram sobretudo das diferenças no número de unidades monoméricas que as constituem. Um polímero contém:
 
 a) Uma maioria ponderal simples de moléculas com, pelo menos, três unidades monoméricas unidas por ligação covalente a, pelo menos, outra unidade monomérica ou outro reagente;
 

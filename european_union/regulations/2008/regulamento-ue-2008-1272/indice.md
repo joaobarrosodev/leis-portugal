@@ -6,13 +6,13 @@
 
 ### ASPECTOS GERAIS
 
-[Artigo 1.º — Objectivo e âmbito de aplicação](artigo-0001.md)
+[Artigo 1.º](artigo-0001.md)
 
-[Artigo 2.º — Definições](artigo-0002.md)
+[Artigo 2.º](artigo-0002.md)
 
-[Artigo 3.º — Substâncias e misturas perigosas e especificação de classes de perigo](artigo-0003.md)
+[Artigo 3.º](artigo-0003.md)
 
-[Artigo 4.º — Obrigações gerais de classificação, rotulagem e embalagem](artigo-0004.md)
+[Artigo 4.º](artigo-0004.md)
 
 ## TÍTULO II
 
@@ -22,33 +22,33 @@
 
 ### Identificação e análise das informações
 
-[Artigo 5.º — Identificação e análise das informações disponíveis sobre substâncias](artigo-0005.md)
+[Artigo 5.º](artigo-0005.md)
 
-[Artigo 6.º — Identificação e análise das informações disponíveis sobre misturas](artigo-0006.md)
+[Artigo 6.º](artigo-0006.md)
 
-[Artigo 7.º — Ensaios em animais e em seres humanos](artigo-0007.md)
+[Artigo 7.º](artigo-0007.md)
 
-[Artigo 8.º — Geração de novas informações sobre substâncias e misturas](artigo-0008.md)
+[Artigo 8.º](artigo-0008.md)
 
 ## CAPÍTULO 2
 
 ### Avaliação das informações sobre os perigos e decisão sobre a classificação
 
-[Artigo 9.º — Avaliação das informações sobre os perigos das substâncias e misturas](artigo-0009.md)
+[Artigo 9.º](artigo-0009.md)
 
-[Artigo 10.º — Limites de concentração e factores-M para a classificação de substâncias e misturas](artigo-0010.md)
+[Artigo 10.º](artigo-0010.md)
 
-[Artigo 11.º — Valores-limite](artigo-0011.md)
+[Artigo 11.º](artigo-0011.md)
 
-[Artigo 12.º — Casos específicos que exigem um complemento de avaliação](artigo-0012.md)
+[Artigo 12.º](artigo-0012.md)
 
-[Artigo 13.º — Decisão de classificar substâncias e misturas](artigo-0013.md)
+[Artigo 13.º](artigo-0013.md)
 
-[Artigo 14.º — Regras específicas para a classificação de misturas](artigo-0014.md)
+[Artigo 14.º](artigo-0014.md)
 
-[Artigo 15.º — Revisão da classificação das substâncias e misturas](artigo-0015.md)
+[Artigo 15.º](artigo-0015.md)
 
-[Artigo 16.º — Classificação de substâncias incluídas no inventário de classificação e rotulagem](artigo-0016.md)
+[Artigo 16.º](artigo-0016.md)
 
 ## TÍTULO III
 
@@ -58,51 +58,51 @@
 
 ### Conteúdo do rótulo
 
-[Artigo 17.º — Regras gerais](artigo-0017.md)
+[Artigo 17.º](artigo-0017.md)
 
-[Artigo 18.º — Identificadores do produto](artigo-0018.md)
+[Artigo 18.º](artigo-0018.md)
 
-[Artigo 19.º — Pictogramas de perigo](artigo-0019.md)
+[Artigo 19.º](artigo-0019.md)
 
-[Artigo 20.º — Palavras-sinal](artigo-0020.md)
+[Artigo 20.º](artigo-0020.md)
 
-[Artigo 21.º — Advertências de perigo](artigo-0021.md)
+[Artigo 21.º](artigo-0021.md)
 
-[Artigo 22.º — Recomendações de prudência](artigo-0022.md)
+[Artigo 22.º](artigo-0022.md)
 
-[Artigo 23.º — Derrogações dos requisitos de rotulagem em casos especiais](artigo-0023.md)
+[Artigo 23.º](artigo-0023.md)
 
-[Artigo 24.º — Pedido de utilização de um nome químico alternativo](artigo-0024.md)
+[Artigo 24.º](artigo-0024.md)
 
-[Artigo 25.º — Informações suplementares no rótulo](artigo-0025.md)
+[Artigo 25.º](artigo-0025.md)
 
-[Artigo 26.º — Princípios de precedência aplicáveis aos pictogramas de perigo](artigo-0026.md)
+[Artigo 26.º](artigo-0026.md)
 
-[Artigo 27.º — Princípios de precedência relativos às advertências de perigo](artigo-0027.md)
+[Artigo 27.º](artigo-0027.md)
 
-[Artigo 28.º — Princípios de precedência relativos às recomendações de prudência](artigo-0028.md)
+[Artigo 28.º](artigo-0028.md)
 
-[Artigo 29.º — Derrogações dos requisitos de rotulagem e de embalagem](artigo-0029.md)
+[Artigo 29.º](artigo-0029.md)
 
-[Artigo 30.º — Actualização das informações constantes dos rótulos](artigo-0030.md)
+[Artigo 30.º](artigo-0030.md)
 
 ## CAPÍTULO 2
 
 ### Colocação dos rótulos
 
-[Artigo 31.º — Regras gerais para a colocação dos rótulos](artigo-0031.md)
+[Artigo 31.º](artigo-0031.md)
 
-[Artigo 32.º — Localização das informações no rótulo](artigo-0032.md)
+[Artigo 32.º](artigo-0032.md)
 
-[Artigo 33.º — Regras específicas relativas à rotulagem das embalagens exteriores, interiores e únicas](artigo-0033.md)
+[Artigo 33.º](artigo-0033.md)
 
-[Artigo 34.º — Relatório sobre a comunicação relativa à utilização segura de produtos químicos](artigo-0034.md)
+[Artigo 34.º](artigo-0034.md)
 
 ## TÍTULO IV
 
 ### EMBALAGEM
 
-[Artigo 35.º — Embalagem](artigo-0035.md)
+[Artigo 35.º](artigo-0035.md)
 
 ## TÍTULO V
 
@@ -112,126 +112,342 @@
 
 ### Estabelecimento da classificação e rotulagem harmonizadas de substâncias
 
-[Artigo 36.º — Harmonização da classificação e rotulagem de substâncias](artigo-0036.md)
+[Artigo 36.º](artigo-0036.md)
 
-[Artigo 37.º — Procedimento de harmonização da classificação e rotulagem de substâncias](artigo-0037.md)
+[Artigo 37.º](artigo-0037.md)
 
-[Artigo 38.º — Conteúdo dos pareceres e decisões relativos à classificação e rotulagem harmonizadas na parte 3 do anexo VI; acessibilidade das informações](artigo-0038.md)
+[Artigo 38.º](artigo-0038.md)
 
 ## CAPÍTULO 2
 
 ### Inventário de classificação e rotulagem
 
-[Artigo 39.º — Âmbito de aplicação](artigo-0039.md)
+[Artigo 39.º](artigo-0039.md)
 
-[Artigo 40.º — Obrigação de notificar a Agência](artigo-0040.md)
+[Artigo 40.º](artigo-0040.md)
 
-[Artigo 41.º — Acordo sobre as entradas](artigo-0041.md)
+[Artigo 41.º](artigo-0041.md)
 
-[Artigo 42.º — Inventário de classificação e rotulagem](artigo-0042.md)
+[Artigo 42.º](artigo-0042.md)
 
 ## TÍTULO VI
 
 ### AUTORIDADES COMPETENTES E CONTROLO DO CUMPRIMENTO
 
-[Artigo 43.º — Nomeação das autoridades competentes e das autoridades responsáveis pelo controlo do cumprimento e cooperação entre autoridades](artigo-0043.md)
+[Artigo 43.º](artigo-0043.md)
 
-[Artigo 44.º — Serviços de assistência](artigo-0044.md)
+[Artigo 44.º](artigo-0044.md)
 
-[Artigo 45.º — Nomeação dos organismos responsáveis pela recepção das informações relativas à resposta de emergência na área da saúde](artigo-0045.md)
+[Artigo 45.º](artigo-0045.md)
 
-[Artigo 46.º — Controlo do Cumprimento e relatórios](artigo-0046.md)
+[Artigo 46.º](artigo-0046.md)
 
-[Artigo 47.º — Sanções por incumprimento](artigo-0047.md)
+[Artigo 47.º](artigo-0047.md)
 
 ## TÍTULO VII
 
 ### DISPOSIÇÕES COMUNS E FINAIS
 
-[Artigo 48.º — Publicidade](artigo-0048.md)
+[Artigo 48.º](artigo-0048.md)
 
-[Artigo 49.º — Obrigação de conservar informações e pedidos de informação](artigo-0049.md)
+[Artigo 49.º](artigo-0049.md)
 
-[Artigo 50.º — Tarefas da Agência](artigo-0050.md)
+[Artigo 50.º](artigo-0050.md)
 
-[Artigo 51.º — Cláusula de livre circulação](artigo-0051.md)
+[Artigo 51.º](artigo-0051.md)
 
-[Artigo 52.º — Cláusula de salvaguarda](artigo-0052.md)
+[Artigo 52.º](artigo-0052.md)
 
-[Artigo 53.º — Adaptação ao progresso técnico](artigo-0053.md)
+[Artigo 53.º](artigo-0053.md)
 
-[Artigo 54.º — Procedimento de comité](artigo-0054.md)
+[Artigo 54.º](artigo-0054.md)
 
-[Artigo 55.º — Alterações à Directiva 67/548/CEE](artigo-0055.md)
+[Artigo 55.º](artigo-0055.md)
 
-[Artigo 56.º — Alterações à Directiva 1999/45/CE](artigo-0056.md)
+[Artigo 56.º](artigo-0056.md)
 
-[Artigo 57.º — Alterações ao Regulamento (CE) n.º 1907/2006 a partir da entrada em vigor do presente regulamento](artigo-0057.md)
+[Artigo 57.º](artigo-0057.md)
 
-[Artigo 58.º — Alterações ao Regulamento (CE) n.º 1907/2006 a partir de 1 de Dezembro de 2010](artigo-0058.md)
+[«Nota A:](nota-a.md)
 
-[Artigo 59.º — Alterações ao Regulamento (CE) n.º 1907/2006 a partir de 1 de Junho de 2015](artigo-0059.md)
+[«Nota D:](nota-d.md)
 
-[Artigo 60.º — Revogação](artigo-0060.md)
+[«Nota H:](nota-h.md)
 
-[Artigo 61.º — Disposições transitórias](artigo-0061.md)
+[«Nota K:](nota-k.md)
 
-[Artigo 62.º — Entrada em vigor](artigo-0062.md)
+[«Nota S:](nota-s.md)
+
+[Artigo 58.º](artigo-0058.md)
+
+[Artigo 59.º](artigo-0059.md)
+
+[Artigo 60.º](artigo-0060.md)
+
+[Artigo 61.º](artigo-0061.md)
+
+[Artigo 62.º](artigo-0062.md)
+
+## ANEXO I
+
+[REQUISITOS DE CLASSIFICAÇÃO E ROTULAGEM PARA SUBSTÂNCIAS E MISTURAS PERIGOSAS](anexo-i/requisitos-de-classificacao-e-rotulagem-para-substancias-e-m.md)
+
+### 1. PARTE 1: PRINCÍPIOS GERAIS DE CLASSIFICAÇÃO E ROTULAGEM
+
+[1.0. Definições](anexo-i/1-0-definicoes.md)
+
+[1.1. Classificação de substâncias e misturas](anexo-i/1-1-classificacao-de-substancias-e-misturas.md)
+
+[1.2. Rotulagem](anexo-i/1-2-rotulagem.md)
+
+[1.3. Derrogações aos requisitos de rotulagem para casos especiais](anexo-i/1-3-derrogacoes-aos-requisitos-de-rotulagem-para-casos-espec.md)
+
+[1.4. Pedido de utilização de um nome químico alternativo](anexo-i/1-4-pedido-de-utilizacao-de-um-nome-quimico-alternativo.md)
+
+[1.5. Derrogações aos requisitos de rotulagem e de embalagem](anexo-i/1-5-derrogacoes-aos-requisitos-de-rotulagem-e-de-embalagem.md)
+
+### 2. PARTE 2: PERIGOS FÍSICOS
+
+[2.1. Explosivos](anexo-i/2-1-explosivos.md)
+
+[2.2. Gases inflamáveis](anexo-i/2-2-gases-inflamaveis.md)
+
+[2.3. Aerossóis inflamáveis](anexo-i/2-3-aerossois-inflamaveis.md)
+
+[2.4. Gases comburentes](anexo-i/2-4-gases-comburentes.md)
+
+[2.5. Gases sob pressão](anexo-i/2-5-gases-sob-pressao.md)
+
+[2.6. Líquidos inflamáveis](anexo-i/2-6-liquidos-inflamaveis.md)
+
+[2.7. Sólidos inflamáveis](anexo-i/2-7-solidos-inflamaveis.md)
+
+[2.8. Substâncias e misturas auto-reactivas](anexo-i/2-8-substancias-e-misturas-auto-reactivas.md)
+
+[2.9. Líquidos pirofóricos](anexo-i/2-9-liquidos-piroforicos.md)
+
+[2.10. Sólidos pirofóricos](anexo-i/2-10-solidos-piroforicos.md)
+
+[2.11. Substâncias e misturas susceptíveis de auto-aquecimento](anexo-i/2-11-substancias-e-misturas-susceptiveis-de-auto-aquecimento.md)
+
+[2.12. Substâncias e misturas que, em contacto com a água, libertam gases inflamáveis](anexo-i/2-12-substancias-e-misturas-que-em-contacto-com-a-agua-liber.md)
+
+[2.13. Líquidos comburentes](anexo-i/2-13-liquidos-comburentes.md)
+
+[2.14. Sólidos comburentes](anexo-i/2-14-solidos-comburentes.md)
+
+[2.15. Peróxidos orgânicos](anexo-i/2-15-peroxidos-organicos.md)
+
+[2.16. Corrosivo para os metais](anexo-i/2-16-corrosivo-para-os-metais.md)
+
+### 3. PARTE 3: PERIGOS PARA A SAÚDE
+
+[3.1. Toxicidade aguda](anexo-i/3-1-toxicidade-aguda.md)
+
+[3.2. Corrosão/irritação cutânea](anexo-i/3-2-corrosao-irritacao-cutanea.md)
+
+[3.3. Lesões oculares graves/irritação ocular](anexo-i/3-3-lesoes-oculares-graves-irritacao-ocular.md)
+
+[3.4. Sensibilização respiratória ou cutânea](anexo-i/3-4-sensibilizacao-respiratoria-ou-cutanea.md)
+
+[3.5. Mutagenicidade em células germinativas](anexo-i/3-5-mutagenicidade-em-celulas-germinativas.md)
+
+[3.6. Carcinogenicidade](anexo-i/3-6-carcinogenicidade.md)
+
+[3.7. Toxicidade reprodutiva](anexo-i/3-7-toxicidade-reprodutiva.md)
+
+[3.8. Toxicidade para órgãos-alvo específicos — exposição única](anexo-i/3-8-toxicidade-para-orgaos-alvo-especificos.md)
+
+[3.9. Toxicidade para órgãos-alvo específicos — exposição repetida](anexo-i/3-9-toxicidade-para-orgaos-alvo-especificos.md)
+
+[3.10. Perigo de aspiração](anexo-i/3-10-perigo-de-aspiracao.md)
+
+### 4. PARTE 4: PERIGOS PARA O AMBIENTE
+
+[4.1. Perigoso para o ambiente aquático](anexo-i/4-1-perigoso-para-o-ambiente-aquatico.md)
+
+### 5. PARTE 5: CLASSE DE PERIGO SUPLEMENTAR DA UE
+
+[5.1. Perigoso para a camada de ozono](anexo-i/5-1-perigoso-para-a-camada-de-ozono.md)
+
+## ANEXO II
+
+[REGRAS ESPECIAIS APLICÁVEIS À ROTULAGEM E EMBALAGEM DE DETERMINADAS SUBSTÂNCIAS E MISTURAS](anexo-ii/regras-especiais-aplicaveis-a-rotulagem-e-embalagem-de-deter.md)
+
+[1. PARTE 1: INFORMAÇÕES SUPLEMENTARES SOBRE OS PERIGOS](anexo-ii/1-parte-1-informacoes-suplementares-sobre-os-perigos.md)
+
+[1.1. Propriedades físicas](anexo-ii/1-1-propriedades-fisicas.md)
+
+[1.2. Propriedades que afectam a saúde](anexo-ii/1-2-propriedades-que-afectam-a-saude.md)
+
+[2. PARTE 2: REGRAS ESPECIAIS PARA OS ELEMENTOS SUPLEMENTARES DO RÓTULO PARA DETERMINADAS MISTURAS](anexo-ii/2-parte-2-regras-especiais-para-os-elementos-suplementares-d.md)
+
+[2.1. Misturas que contenham chumbo](anexo-ii/2-1-misturas-que-contenham-chumbo.md)
+
+[2.2. Misturas que contenham cianoacrilatos](anexo-ii/2-2-misturas-que-contenham-cianoacrilatos.md)
+
+[2.3. Cimentos e misturas com cimento](anexo-ii/2-3-cimentos-e-misturas-com-cimento.md)
+
+[2.4. Misturas que contenham isocianatos](anexo-ii/2-4-misturas-que-contenham-isocianatos.md)
+
+[2.5. Misturas que contenham componentes epoxídicos de massa molecular média não superior a 700](anexo-ii/2-5-misturas-que-contenham-componentes-epoxidicos-de-massa-m.md)
+
+[2.6. Misturas que contenham cloro activo e sejam vendidas ao grande público](anexo-ii/2-6-misturas-que-contenham-cloro-activo-e-sejam-vendidas-ao.md)
+
+[2.7. Misturas que contenham (ligas de) cádmio e se destinem a ser utilizadas em soldadura (incluindo a brasagem)](anexo-ii/2-7-misturas-que-contenham-ligas-de-cadmio-e-se-destinem-a-s.md)
+
+[2.8. Misturas não classificadas como sensibilizantes mas que contenham pelo menos uma substância sensibilizante](anexo-ii/2-8-misturas-nao-classificadas-como-sensibilizantes-mas-que.md)
+
+[2.9. Misturas líquidas que contenham hidrocarbonetos halogenados](anexo-ii/2-9-misturas-liquidas-que-contenham-hidrocarbonetos-halogena.md)
+
+[2.10. Misturas não destinadas ao grande público](anexo-ii/2-10-misturas-nao-destinadas-ao-grande-publico.md)
+
+[2.11 Aerossóis](anexo-ii/2-11-aerossois.md)
+
+### 3. PARTE 3: REGRAS ESPECIAIS PARA AS EMBALAGENS
+
+[3.1. Disposições relativas aos fechos de segurança para as crianças](anexo-ii/3-1-disposicoes-relativas-aos-fechos-de-seguranca-para-as-cr.md)
+
+[3.2. Avisos tácteis](anexo-ii/3-2-avisos-tacteis.md)
+
+[4. PARTE 4: REGRA ESPECIAL PARA A ROTULAGEM DOS PRODUTOS FITOFARMACÊUTICOS](anexo-ii/4-parte-4-regra-especial-para-a-rotulagem-dos-produtos-fitof.md)
+
+[5. PARTE 5: LISTA DE SUBSTÂNCIAS E MISTURAS PERIGOSAS ÀS QUAIS SE APLICA O N.º 3 DO ARTIGO 29.º](anexo-ii/5-parte-5-lista-de-substancias-e-misturas-perigosas-as-quais.md)
+
+## ANEXO III
+
+### LISTA DE ADVERTÊNCIAS DE PERIGO, INFORMAÇÕES SUPLEMENTARES SOBRE OS PERIGOS E ELEMENTOS SUPLEMENTARES DO RÓTULO
+
+[1. Parte 1: advertências de perigo](anexo-iii/1-parte-1-advertencias-de-perigo.md)
+
+[2. Part 2: supplemental hazard information](anexo-iii/2-part-2-supplemental-hazard-information.md)
+
+[3. Part 3: supplemental label elements/information on certain substances and mixtures](anexo-iii/3-part-3-supplemental-label-elements-information-on-certain.md)
+
+## ANEXO IV
+
+[LISTA DAS RECOMENDAÇÕES DE PRUDÊNCIA](anexo-iv/lista-das-recomendacoes-de-prudencia.md)
+
+[1. Parte 1: critérios aplicáveis à selecção de recomendações de prudência](anexo-iv/1-parte-1-criterios-aplicaveis-a-seleccao-de-recomendacoes-d.md)
+
+[2. Parte 2: recomendações de prudência](anexo-iv/2-parte-2-recomendacoes-de-prudencia.md)
+
+## ANEXO V
+
+### PICTOGRAMAS DE PERIGO
+
+[INTRODUÇÃO](anexo-v/introducao.md)
+
+[1. PARTE 1: PERIGOS FÍSICOS](anexo-v/1-parte-1-perigos-fisicos.md)
+
+[2. PARTE 2: PERIGOS PARA A SAÚDE](anexo-v/2-parte-2-perigos-para-a-saude.md)
+
+[3. PARTE 3: PERIGOS PARA O AMBIENTE](anexo-v/3-parte-3-perigos-para-o-ambiente.md)
+
+## ANEXO VI
+
+[Classificação e rotulagem harmonizadas de determinadas substâncias perigosas](anexo-vi/classificacao-e-rotulagem-harmonizadas-de-determinadas-subst.md)
+
+### 1. PARTE 1: INTRODUÇÃO À LISTA DE CLASSIFICAÇÕES E ROTULAGENS HARMONIZADAS
+
+[1.1. Informações dadas para cada entrada](anexo-vi/1-1-informacoes-dadas-para-cada-entrada.md)
+
+[1.2. Classificações e advertências de perigo do Quadro 3.1 sujeitas a determinadas considerações na conversão das classificações constantes do Anexo i da Directiva 67/548/CEE](anexo-vi/1-2-classificacoes-e-advertencias-de-perigo-do-quadro-3-1-su.md)
+
+[2. PARTE 2: PROCESSOS PARA A CLASSIFICAÇÃO E ROTULAGEM HARMONIZADAS](anexo-vi/2-parte-2-processos-para-a-classificacao-e-rotulagem-harmoni.md)
+
+[3. PARTE 3: QUADROS DE CLASSIFICAÇÕES E ROTULAGENS HARMONIZADAS](anexo-vi/3-parte-3-quadros-de-classificacoes-e-rotulagens-harmonizada.md)
+
+## ANEXO VII
+
+[Quadro de correspondência entre a classificação estabelecida pela Directiva 67/548/CEE e a classificação estabelecida pelo presente regulamento](anexo-vii/quadro-de-correspondencia-entre-a-classificacao-estabelecida.md)
+
+[1. Quadro de correspondência](anexo-vii/1-quadro-de-correspondencia.md)
 
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/6bf54b59-7673-461b-b8e1-f24c545cbd3c.0019.05/DOC_1#ntc1-L_2008353PT.01000101-E0001) [JO C 204 de 9.8.2008, p. 47](http://publications.europa.eu/resource/oj/JOC_2008_204_R_TOC).
+> () JO C 204 de 9.8.2008, p. 47.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/6bf54b59-7673-461b-b8e1-f24c545cbd3c.0019.05/DOC_1#ntc2-L_2008353PT.01000101-E0002) Parecer do Parlamento Europeu de 3 de Setembro de 2008 (ainda não publicado no Jornal Oficial).
+> () Parecer do Parlamento Europeu de 3 de Setembro de 2008 (ainda não publicado no Jornal Oficial).
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/6bf54b59-7673-461b-b8e1-f24c545cbd3c.0019.05/DOC_1#ntc3-L_2008353PT.01000101-E0003) [JO L 262 de 27.9.1976, p. 169](http://publications.europa.eu/resource/oj/JOL_1976_262_R_TOC).
+> () JO L 262 de 27.9.1976, p. 169.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/6bf54b59-7673-461b-b8e1-f24c545cbd3c.0019.05/DOC_1#ntc4-L_2008353PT.01000101-E0004) [JO L 213 de 21.7.1982, p. 8](http://publications.europa.eu/resource/oj/JOL_1982_213_R_TOC).
+> () JO L 213 de 21.7.1982, p. 8.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/6bf54b59-7673-461b-b8e1-f24c545cbd3c.0019.05/DOC_1#ntc5-L_2008353PT.01000101-E0005) [JO L 184 de 15.7.1988, p. 61](http://publications.europa.eu/resource/oj/JOL_1988_184_R_TOC).
+> () JO L 184 de 15.7.1988, p. 61.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/6bf54b59-7673-461b-b8e1-f24c545cbd3c.0019.05/DOC_1#ntc6-L_2008353PT.01000101-E0006) [JO L 40 de 11.2.1989, p. 27](http://publications.europa.eu/resource/oj/JOL_1989_040_R_TOC).
+> () JO L 40 de 11.2.1989, p. 27.
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/6bf54b59-7673-461b-b8e1-f24c545cbd3c.0019.05/DOC_1#ntc7-L_2008353PT.01000101-E0007) [JO L 189 de 20.7.1990, p. 17](http://publications.europa.eu/resource/oj/JOL_1990_189_R_TOC).
+> () JO L 189 de 20.7.1990, p. 17.
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/6bf54b59-7673-461b-b8e1-f24c545cbd3c.0019.05/DOC_1#ntc8-L_2008353PT.01000101-E0008) [JO L 169 de 12.7.1993, p. 1](http://publications.europa.eu/resource/oj/JOL_1993_169_R_TOC).
+> () JO L 169 de 12.7.1993, p. 1.
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/6bf54b59-7673-461b-b8e1-f24c545cbd3c.0019.05/DOC_1#ntc9-L_2008353PT.01000101-E0009) [JO L 331 de 7.12.1998, p. 1](http://publications.europa.eu/resource/oj/JOL_1998_331_R_TOC).
+> () JO L 331 de 7.12.1998, p. 1.
 
-> [(^10^)](http://publications.europa.eu/resource/cellar/6bf54b59-7673-461b-b8e1-f24c545cbd3c.0019.05/DOC_1#ntc10-L_2008353PT.01000101-E0010) [JO L 84 de 27.3.1999, p. 1](http://publications.europa.eu/resource/oj/JOL_1999_084_R_TOC).
+> () JO L 84 de 27.3.1999, p. 1.
 
-> [(^11^)](http://publications.europa.eu/resource/cellar/6bf54b59-7673-461b-b8e1-f24c545cbd3c.0019.05/DOC_1#ntc11-L_2008353PT.01000101-E0011) [JO L 311 de 28.11.2001, p. 1](http://publications.europa.eu/resource/oj/JOL_2001_311_R_TOC).
+> () JO L 311 de 28.11.2001, p. 1.
 
-> [(^12^)](http://publications.europa.eu/resource/cellar/6bf54b59-7673-461b-b8e1-f24c545cbd3c.0019.05/DOC_1#ntc12-L_2008353PT.01000101-E0012) [JO L 311 de 28.11.2001, p. 67](http://publications.europa.eu/resource/oj/JOL_2001_311_R_TOC).
+> () JO L 311 de 28.11.2001, p. 67.
 
-> [(^13^)](http://publications.europa.eu/resource/cellar/6bf54b59-7673-461b-b8e1-f24c545cbd3c.0019.05/DOC_1#ntc13-L_2008353PT.01000101-E0013) [JO L 31 de 1.2.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_031_R_TOC).
+> () JO L 31 de 1.2.2002, p. 1.
 
-> [(^14^)](http://publications.europa.eu/resource/cellar/6bf54b59-7673-461b-b8e1-f24c545cbd3c.0019.05/DOC_1#ntc14-L_2008353PT.01000101-E0014) [JO L 268 de 18.10.2003, p. 29](http://publications.europa.eu/resource/oj/JOL_2003_268_R_TOC).
+> () JO L 268 de 18.10.2003, p. 29.
 
-> [(^15^)](http://publications.europa.eu/resource/cellar/6bf54b59-7673-461b-b8e1-f24c545cbd3c.0019.05/DOC_1#ntc15-L_2008353PT.01000101-E0015) [JO L 396 de 30.12.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_396_R_TOC) (rectificação no [JO L 136 de 29.5.2007, p. 3](http://publications.europa.eu/resource/oj/JOL_2007_136_R_TOC)).
+> () JO L 396 de 30.12.2006, p. 1 (rectificação no JO L 136 de 29.5.2007, p. 3).
 
-> [(^16^)](http://publications.europa.eu/resource/cellar/6bf54b59-7673-461b-b8e1-f24c545cbd3c.0019.05/DOC_1#ntc16-L_2008353PT.01000101-E0016) [JO 196 de 16.8.1967, p. 1](http://publications.europa.eu/resource/oj/JOP_1967_196_R_TOC).
+> () JO 196 de 16.8.1967, p. 1.
 
-> [(^17^)](http://publications.europa.eu/resource/cellar/6bf54b59-7673-461b-b8e1-f24c545cbd3c.0019.05/DOC_1#ntc17-L_2008353PT.01000101-E0017) [JO L 200 de 30.7.1999, p. 1](http://publications.europa.eu/resource/oj/JOL_1999_200_R_TOC).
+> () JO L 200 de 30.7.1999, p. 1.
 
-> [(^18^)](http://publications.europa.eu/resource/cellar/6bf54b59-7673-461b-b8e1-f24c545cbd3c.0019.05/DOC_1#ntc18-L_2008353PT.01000101-E0018) [JO L 358 de 18.12.1986, p. 1](http://publications.europa.eu/resource/oj/JOL_1986_358_R_TOC).
+> () JO L 358 de 18.12.1986, p. 1.
 
-> [(^19^)](http://publications.europa.eu/resource/cellar/6bf54b59-7673-461b-b8e1-f24c545cbd3c.0019.05/DOC_1#ntc19-L_2008353PT.01000101-E0019) [JO L 142 de 31.5.2008, p. 1](http://publications.europa.eu/resource/oj/JOL_2008_142_R_TOC).
+> () JO L 142 de 31.5.2008, p. 1.
 
-> [(^20^)](http://publications.europa.eu/resource/cellar/6bf54b59-7673-461b-b8e1-f24c545cbd3c.0019.05/DOC_1#ntc20-L_2008353PT.01000101-E0020) [JO L 50 de 20.2.2004, p. 44](http://publications.europa.eu/resource/oj/JOL_2004_050_R_TOC).
+> () JO L 50 de 20.2.2004, p. 44.
 
-> [(^21^)](http://publications.europa.eu/resource/cellar/6bf54b59-7673-461b-b8e1-f24c545cbd3c.0019.05/DOC_1#ntc21-L_2008353PT.01000101-E0021) [JO L 230 de 19.8.1991, p. 1](http://publications.europa.eu/resource/oj/JOL_1991_230_R_TOC).
+> () JO L 230 de 19.8.1991, p. 1.
 
-> [(^22^)](http://publications.europa.eu/resource/cellar/6bf54b59-7673-461b-b8e1-f24c545cbd3c.0019.05/DOC_1#ntc22-L_2008353PT.01000101-E0022) [JO L 123 de 24.4.1998, p. 1](http://publications.europa.eu/resource/oj/JOL_1998_123_R_TOC).
+> () JO L 123 de 24.4.1998, p. 1.
 
-> [(^23^)](http://publications.europa.eu/resource/cellar/6bf54b59-7673-461b-b8e1-f24c545cbd3c.0019.05/DOC_1#ntc23-L_2008353PT.01000101-E0023) [JO C 364 de 18.12.2000, p. 1](http://publications.europa.eu/resource/oj/JOC_2000_364_R_TOC).
+> () JO C 364 de 18.12.2000, p. 1.
 
-> [(^24^)](http://publications.europa.eu/resource/cellar/6bf54b59-7673-461b-b8e1-f24c545cbd3c.0019.05/DOC_1#ntc24-L_2008353PT.01000101-E0024) [JO L 184 de 17.7.1999, p. 23](http://publications.europa.eu/resource/oj/JOL_1999_184_R_TOC). Rectificação no [JO L 269 de 19.10.1999, p. 45](http://publications.europa.eu/resource/oj/JOL_1999_269_R_TOC).
+> () JO L 184 de 17.7.1999, p. 23. Rectificação no JO L 269 de 19.10.1999, p. 45.
 
-> [(^25^)](http://publications.europa.eu/resource/cellar/6bf54b59-7673-461b-b8e1-f24c545cbd3c.0019.05/DOC_1#ntc25-L_2008353PT.01000101-E0025) [JO L 159 de 29.6.1996, p. 1](http://publications.europa.eu/resource/oj/JOL_1996_159_R_TOC).
+> () JO L 159 de 29.6.1996, p. 1.
 
-> [(^26^)](http://publications.europa.eu/resource/cellar/6bf54b59-7673-461b-b8e1-f24c545cbd3c.0019.05/DOC_1#ntc26-L_2008353PT.01000101-E0026) [JO L 114 de 27.4.2006, p. 9](http://publications.europa.eu/resource/oj/JOL_2006_114_R_TOC).
+> () JO L 114 de 27.4.2006, p. 9.
 
-> [(^27^)](http://publications.europa.eu/resource/cellar/6bf54b59-7673-461b-b8e1-f24c545cbd3c.0019.05/DOC_1#ntc27-L_2008353PT.01000101-E0027) [JO L 147 de 9.6.1975, p. 40](http://publications.europa.eu/resource/oj/JOL_1975_147_R_TOC).
+> () JO L 147 de 9.6.1975, p. 40.
 
-> [(^28^)](http://publications.europa.eu/resource/cellar/6bf54b59-7673-461b-b8e1-f24c545cbd3c.0019.05/DOC_1#ntc28-L_2008353PT.01000101-E0028) [JO L 144 de 4.6.1997, p. 19](http://publications.europa.eu/resource/oj/JOL_1997_144_R_TOC).
+> () JO L 144 de 4.6.1997, p. 19.
+
+> ([^*1^](http://publications.europa.eu/resource/cellar/96121758-5e7e-4afe-991f-40ee0d8ca77e.0018.03/DOC_1#src.E0029)) JO L 353 de 31.12.2008, p. 1»;
+
+> ([^*2^](http://publications.europa.eu/resource/cellar/96121758-5e7e-4afe-991f-40ee0d8ca77e.0018.03/DOC_1#src.E0030)) JO L 353 de 31.12.2008, p. 1».
+
+> ([^*3^](http://publications.europa.eu/resource/cellar/96121758-5e7e-4afe-991f-40ee0d8ca77e.0018.03/DOC_1#src.E0031)) JO L 353 de 31.12.2008, p. 1»
+
+> () Até à data, o método de cálculo encontra-se validado para as misturas que contenham menos de 6 componentes voláteis. Esses componentes podem ser líquidos inflamáveis como os hidrocarbonetos, éteres, alcóois, ésteres (com excepção dos acrilatos) e água. Contudo, não se encontra ainda validado para as misturas que contenham compostos sulfurosos halogenados e/ou componentes fosfóricos, bem como acrilatos reactivos.
+
+> () Se o ponto de inflamação calculado for, pelo menos, 5 ºC superior ao critério de classificação relevante, o método de cálculo não pode ser utilizado e o ponto de inflamação deve ser determinado experimentalmente.
+
+> () Ver pontos 28.1, 28.2 e 28.3 e Quadro 28.3 das Recomendações da ONU relativas ao Transporte de Mercadorias Perigosas, Manual de Ensaios e Critérios das Nações Unidas.
+
+> () Ver pontos 28.1, 28.2 e 28.3 e Quadro 28.3 das Recomendações da ONU relativas ao Transporte de Mercadorias Perigosas, Manual de Ensaios e Critérios.
+
+> () Conforme determinado pelos ensaios da série E prescritos na Parte II das Recomendações da ONU relativas ao Transporte de Mercadorias Perigosas, Manual de Ensaios e Critérios.
+
+> () Em relação aos ingredientes com estimativas de toxicidade aguda disponíveis para vias de exposição diferentes das mais adequadas, os valores podem ser extrapolados da(s) via(s) de exposição disponível para a via mais adequada. Nem todos os ingredientes exigem dados da exposição por via cutânea e inalatória. Todavia, no caso de os requisitos em matéria de dados respeitantes a ingredientes específicos incluírem estimativas de toxicidade aguda para a via de exposição cutânea e inalatória, os valores a utilizar na fórmula devem ser os da via de exposição requerida.
+
+> () Actualmente, não existem modelos animais reconhecidos para testar a hipersensibilidade respiratória.
+
+> () Não se conhecem completamente os mecanismos que levam as substâncias a induzir sintomas de asma. Como medida preventiva, essas substâncias são consideradas sensibilizantes respiratórios. No entanto, se se puder demonstrar, com base em provas, que essas substâncias induzem sintomas de asma por irritação apenas em pessoas com hiper-reactividade brônquica, não deviam ser consideradas sensibilizantes respiratórios.
+
+> () Reconhece-se que o índice de acasalamento e o índice de fertilidade podem também ser afectados pelo macho.
+
+> () A Agência fornecerá orientações específicas sobre o modo como estes dados respeitantes a essas substâncias podem ser usados de modo a respeitarem os requisitos dos critérios de classificação.
+
+> () JO L 244 de 29.9.2000, p. 1.
+
+> () JO C 146 A de 15.6.1990.
