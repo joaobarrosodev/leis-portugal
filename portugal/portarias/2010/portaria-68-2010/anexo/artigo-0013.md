@@ -7,3 +7,5 @@
 3 - Para efeitos do valor a atribuir aos direitos a pagamento referidos no número anterior e em aplicação do artigo 36.º do Regulamento (CE) n.º 1120/2009, o valor unitário do direito é estabelecido em (euro) 150.
 
 4 - Os montantes e o número definitivo de direitos ao pagamento são estabelecidos até 1 de Fevereiro do ano seguinte ao ano da candidatura ao regime.
+
+> Alterado pelo/a [Portaria n.º 1229/2010 - Diário da República n.º 235/2010, Série I de 2010-12-06](https://diariodarepublica.pt/dr/detalhe/portaria/1229-2010-306658), em vigor a partir de 2010-12-07.

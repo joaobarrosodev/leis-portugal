@@ -6,6 +6,8 @@
 
 a) Explorações com espaço agro-florestal não arborizado com aproveitamento forrageiro, declarado no pedido único, correspondente a parcelas elegíveis declaradas como superfície forrageira no período de referência e, como superfície forrageira temporária, pastagem permanente ou pastagem pobre nos pedidos de 2005 a 2007;
 
-b) Explorações que na sequência de um projecto de investimento aprovado no âmbito dos programas nacionais ou comunitários de reestruturação ou de desenvolvimento rural reconverteram parte da sua área elegível para efeitos do RPU para floresta.
+b) Explorações que, na sequência de um projecto de investimento aprovado no âmbito dos programas nacionais ou comunitários de reestruturação ou de desenvolvimento rural, reconverteram parte da sua área elegível a RPU para floresta, com excepção das parcelas beneficiárias do prémio destinado a compensar a perda de rendimento decorrente da florestação de terras agrícolas, atribuído no âmbito dos Regulamentos (CE) n.os 1257/1999 ou 1698/2005.
 
-3 - Aos direitos atribuídos nos termos do presente artigo são aplicáveis as regras do artigo 18.º do Regulamento (CE) n.º 1120/2009, podendo os agricultores recorrer a este mecanismo de ajustamento mais de uma vez, de acordo com o disposto no n.º 4 do mesmo artigo.
+3 - Aos direitos atribuídos nos termos do presente artigo são aplicáveis as regras do artigo 18.º do Regulamento (CE) n.º 1120/2009, podendo os agricultores recorrer a este mecanismo de ajustamento mais de uma vez, desde que, nos termos do n.º 4 do mesmo artigo, o número de hectares declarados no pedido único seja maior ou igual a 50 % do número total de hectares de que dispunham no período de referência.
+
+> Alterado pelo/a [Portaria n.º 1229/2010 - Diário da República n.º 235/2010, Série I de 2010-12-06](https://diariodarepublica.pt/dr/detalhe/portaria/1229-2010-306658), em vigor a partir de 2010-12-07.

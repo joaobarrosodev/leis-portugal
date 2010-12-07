@@ -7,3 +7,5 @@ a) 10 % do número de direitos ao pagamento transferidos por venda ou transferê
 b) 10 % do valor dos direitos ao pagamento sujeitos a condições especiais, desde que não transferidos na totalidade;
 
 2 - As retenções previstas nas alíneas do número anterior revertem para a reserva nacional.
+
+> Revogado pelo/a [Portaria n.º 1229/2010 - Diário da República n.º 235/2010, Série I de 2010-12-06](https://diariodarepublica.pt/dr/detalhe/portaria/1229-2010-306658), em vigor a partir de 2010-12-07.

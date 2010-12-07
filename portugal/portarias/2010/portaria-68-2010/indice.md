@@ -24,7 +24,7 @@
 
 [Artigo 3.º — Condição geral de acesso ao regime de pagamento único](anexo/artigo-0003.md)
 
-[Artigo 4.º — Situações sujeitas à apresentação prévia de um pedido de activação de direitos](anexo/artigo-0004.md)
+[Artigo 4.º — Activação de direitos ao pagamento por herança, cisão, fusão ou alteração de denominação ou estatuto legal](anexo/artigo-0004.md)
 
 ### Capítulo III — Elegibilidade das parcelas agrícolas e utilização dos direitos ao pagamento
 
@@ -55,7 +55,5 @@
 [Artigo 14.º — Retenções aplicáveis à transferência de direitos](anexo/artigo-0014.md)
 
 [Artigo 15.º — Pedido de transferência de direitos](anexo/artigo-0015.md)
-
-### Capítulo VII — Condições específicas dos regimes de apoio direto a integrar no RPU em 2012
 
 [Anexo I — Lista de concelhos e freguesias com risco de abandono agrícola](anexo-i/anexo.md)
