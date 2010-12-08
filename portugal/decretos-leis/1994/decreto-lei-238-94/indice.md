@@ -10,11 +10,13 @@
 
 [Artigo 4.º — Domínios abrangidos](artigo-0004.md)
 
-[Artigo 5.º — Padrões](artigo-0005.md)
+[Artigo 5.º — Padrões das unidades de medida legais](artigo-0005.md)
 
 [Artigo 6.º — Fiscalização](artigo-0006.md)
 
 [Artigo 7.º — Contra-ordenações](artigo-0007.md)
+
+[Artigo 7.º-A — Regiões Autónomas](artigo-0007-a.md)
 
 [Artigo 8.º — Revogações](artigo-0008.md)
 
