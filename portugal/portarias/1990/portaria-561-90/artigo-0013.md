@@ -16,7 +16,13 @@ f) Camarão de rio - de 1 de Novembro a 15 de Junho, inclusive;
 
 g) Solha - de 1 de Março a 31 de Maio, inclusive.
 
-2 - Dentro épocas hábeis de pesca pode, por despacho do Ministro da Agricultura, Pescas e Alimentação, ser restringida a utilização de determinadas artes, tendo em conta a necessidade de conservação e gestão dos recursos ocorrentes.
+h) (Revogada.)
+
+2 - Dentro das épocas hábeis de pesca, por despacho do membro do Governo competente em matéria de pescas, pode ser restringida a utilização de determinadas artes e estabelecidos defesos, tendo em conta a necessidade de conservação e gestão dos recursos ocorrentes.
+
+Artigo 16.º
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1220/2010 - Diário da República n.º 234/2010, Série I de 2010-12-03](https://diariodarepublica.pt/dr/detalhe/portaria/1220-2010-306641), em vigor a partir de 2010-12-08
 
 > Alterado pelo/a [Portaria n.º 80/2004 - Diário da República n.º 17/2004, Série I-B de 2004-01-21](https://diariodarepublica.pt/dr/detalhe/portaria/80-2004-607078), em vigor a partir de 2004-01-22
 

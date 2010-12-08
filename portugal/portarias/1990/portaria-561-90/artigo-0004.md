@@ -1,6 +1,6 @@
 ###### Artigo 4.º — Artes de pesca autorizadas
 
-1 - A pesca comercial na zona só pode ser exercida por meio de artes que estejam autorizadas e sejam licenciadas nos termos dos artigos 74.º e seguintes do Decreto Regulamentar n.º 43/87, de 17 de Julho.
+1 - A pesca comercial na zona só pode ser exercida por meio de artes que estejam autorizadas e sejam licenciadas nos termos dos artigos 74.º e seguintes do Decreto Regulamentar n.º 43/87, de 17 de Julho, na redacção dada pelo Decreto Regulamentar n.º 7/2000, de 30 de Maio.
 
 2 - Ao abrigo do disposto no n.º 4 do artigo 53.º do Decreto Regulamentar n.º 43/87, de 17 de Julho, na redacção dada pelo Decreto Regulamentar n.º 7/2000, de 30 de Maio, a pesca na zona só pode ser exercida com a utilização das seguintes artes:
 
@@ -22,7 +22,7 @@ Tresmalho de sável (para a captura de sável);
 
 Tresmalho de lampreia (para a captura de lampreia;
 
-f) Rapeta, peneira ou peneiro (para a captura de meixão);
+f) (Revogada.)
 
 g) Amostra, corrico ou corripo;
 
@@ -36,9 +36,13 @@ l) Mugeira (para a captura de tainha);
 
 m) Berbigoeiro (para a captura de berbigão e outros bivalves);
 
-n) Botilhão (para a captura de enguia).
+n) (Revogada.)
+
+o) Nassa, exclusivamente para a captura de caranguejo.
 
 3 - A descrição e características das artes referidas no número anterior constam do anexo I.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1220/2010 - Diário da República n.º 234/2010, Série I de 2010-12-03](https://diariodarepublica.pt/dr/detalhe/portaria/1220-2010-306641), em vigor a partir de 2010-12-08
 
 > Alterado pelo/a [Portaria n.º 80/2004 - Diário da República n.º 17/2004, Série I-B de 2004-01-21](https://diariodarepublica.pt/dr/detalhe/portaria/80-2004-607078), em vigor a partir de 2004-01-22
 

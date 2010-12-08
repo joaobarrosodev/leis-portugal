@@ -26,8 +26,6 @@
 
 #### Secção III — Outros condicionamentos ao exercício da pesca
 
-[Artigo 12.º-A — Pesca de moluscos bivalves](artigo-0012-a.md)
-
 [Artigo 8.º — Pesca do sável com tresmalho](artigo-0008.md)
 
 [Artigo 8.º-A — Pesca de lampreia com tresmalho](artigo-0008-a.md)
@@ -46,6 +44,8 @@
 
 [Artigo 12.º — Pesca e transporte de salmonídeos](artigo-0012.md)
 
+[Artigo 12.º-A — Pesca de moluscos bivalves](artigo-0012-a.md)
+
 [Artigo 13.º — Períodos de defeso](artigo-0013.md)
 
 [Artigo 14.º — Tamanhos mínimos](artigo-0014.md)
@@ -58,7 +58,9 @@
 
 [Artigo 17.º — Identificação das artes](artigo-0017.md)
 
-### Capítulo III — Pesca desportiva
+### Capítulo III — Pesca lúdica
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1220/2010 - Diário da República n.º 234/2010, Série I de 2010-12-03](https://diariodarepublica.pt/dr/detalhe/portaria/1220-2010-306641), em vigor a partir de 2010-12-08
 
 [Artigo 18.º — Exercício da pesca](artigo-0018.md)
 

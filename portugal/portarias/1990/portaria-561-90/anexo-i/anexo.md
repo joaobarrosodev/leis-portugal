@@ -48,17 +48,7 @@ Característica:
 
 Malhagem mínima - 50 mm.
 
-8 - Rapeta, peneira ou peneiro
-
-Descrição: arte de levantar de mão, constituída por um saco de rede entralhado num aro metálico, ligado, por sua vez, ao extremo de um cabo de madeira de comprimento variável.
-
-Características:
-
-Diâmetro máximo do aro - 1 m;
-
-Comprimento máximo do saco - 30 cm;
-
-Malhagem mínima do saco - 2 mm.
+8 -  (Revogado.)
 
 9 - Solheira
 
@@ -82,15 +72,17 @@ Comprimento máximo da rede - 50 m;
 
 Altura máxima da rede - 1,5 m;
 
-Malhagem mínima do pano central (miúdo) - 100 mm.
+Malhagem mínima no pano central (miúdo) - 100 mm.
 
 Características do tresmalho de lampreia:
 
-Comprimento máximo da rede - 80 m;
+Comprimento máximo da rede - 160 m;
 
 Altura máxima da rede - 3 m;
 
-Malhagem mínima do pano central (miúdo) - 70 mm.
+Malhagem mínima do pano central (miúdo) - 70 mm;
+
+Cada embarcação apenas pode ter a bordo e utilizar uma rede.
 
 11 - Xaqueira
 
@@ -108,25 +100,63 @@ Número máximo de anzóis por embarcação - 100.
 
 12 - Berbigoeiro
 
-Descrição: travessa de ferro com dentes, tendo a meio uma vara para servir de cabo e ligado a um arco, onde entralha o saco da rede.
+Descrição: arte constituída por uma travessa de ferro com pente de dentes, tendo a meio uma vara para servir de cabo e ligado a um arco, onde entralha o saco. Em alternativa, poderá ser constituída por uma armação metálica, forrada com rede rígida, de forma paralelepipédica, com pente de dentes na metade frontal inferior e ligada a uma vara para servir de cabo. Esta arte pode ser utilizada a bordo de uma embarcação parada ou a vau, sendo que, neste caso, a estrutura pode estar ligada a um puxador metálico em vez de uma vara.
+
+Quando a arte for utilizada a vau, a embarcação de apoio deverá encontrar-se junto ao operador, não podendo estar afastada daquele mais de 50 m.
+
+Espécies a capturar, em função da zona onde operam, berbigão (Cerastoderma edule), amêijoa-boa (Ruditapes decussatus) e amêijoa-macha (Venerupis pulastra).
 
 Características:
 
-Comprimento máximo da travessa - 130 cm;
+Vara - comprimento máximo de 10 m;
 
-Número máximo de dentes - 30;
+Boca do berbigoeiro:
 
 Comprimento máximo dos dentes - 15 cm;
 
-Comprimento máximo da vara - 800 cm;
+Espaçamento mínimo entre os dentes - 1,5 cm;
 
-Diâmetro máximo do saco - 100 cm;
+Comprimento máximo da travessa - 100 cm;
 
-Malhagem mínima do saco - 3,5 cm.
+Altura máxima do arco - 50 cm;
 
-13 - Botilhão
+Comprimento máximo da armação metálica - 50 cm;
 
-Descrição - armadilhas de abrigo constituídas por um saco de rede de malhagem mínima de 100 mm, cheio de bodelha (Fucus vesiculosus), calada junto ao fundo com o auxílio de pedras. Número máximo de armadilhas que podem ser caladas por embarcação: 25.
+Altura máxima da armação metálica - 20 cm;
+
+Saco de rede:
+
+Comprimento máximo - 150 cm;
+
+Malhagem mínima - 30 mm;
+
+Armação metálica:
+
+Profundidade máxima - 40 cm;
+
+Malhagem rígida mínima - 20 mm.
+
+13 - (Revogado.)
+
+14 - Nassa
+
+Descrição - armadilha, de forma variada, constituída por um suporte rígido coberto de rede e dispondo de uma ou mais aberturas. Pode ser calada individualmente ou em teias, com ou sem isco.
+
+Características:
+
+Comprimento máximo da armadilha - 70 cm;
+
+Altura máxima da armadilha - 30 cm;
+
+Largura máxima da armadilha - 30 cm;
+
+Malhagem mínima da rede - 30 mm;
+
+Número máximo de teias - 4;
+
+Número máximo de armadilhas - 40.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 1220/2010 - Diário da República n.º 234/2010, Série I de 2010-12-03](https://diariodarepublica.pt/dr/detalhe/portaria/1220-2010-306641), em vigor a partir de 2010-12-08
 
 > Alterado pelo/a [Portaria n.º 80/2004 - Diário da República n.º 17/2004, Série I-B de 2004-01-21](https://diariodarepublica.pt/dr/detalhe/portaria/80-2004-607078), em vigor a partir de 2004-01-22
 

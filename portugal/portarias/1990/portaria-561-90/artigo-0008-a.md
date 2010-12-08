@@ -2,15 +2,17 @@
 
 1 - A utilização de tresmalho de lampreia apenas é permitida a montante da linha que passa pela marina nova e é paralela à Ponte Velha.
 
-2 - Em cada semana só é permitido o uso de tresmalho de lampreia do nascer do Sol de segunda-feira ao nascer do Sol de sábado.
+2 - O exercício da pesca com tresmalho de deriva para a captura de lampreia, quando o número o justifique, terá lugar por meio de turnos.
 
-3 - No período nocturno, o uso de tresmalho para a captura de lampreia apenas é permitido a montante da zona referida no n.º 2 do artigo 8.º
+3 - Os turnos de pesca de lampreia deverão ser constituídos, na medida do possível, por igual número de tripulantes e de embarcações, num máximo de 36 inscritos marítimos.
 
-4 - O número máximo de embarcações a licenciar será fixado anualmente por despacho do membro do Governo responsável pelo sector das pescas, sob proposta da DGPA, mediante parecer do IPIMAR e ouvido o capitão do porto de Viana do Castelo.
+4 - (Revogado.)
 
-5 - Só será autorizado um tresmalho por embarcação, dando-se prioridade àquelas que tenham actividade de pesca devidamente justificada.
+5 - (Revogado.)
 
-6 - Para efeitos estatísticos e de acompanhamento da actividade, os proprietários das embarcações licenciadas para tresmalho na captura de lampreia deverão remeter à DGPA o mapa de registo de capturas devidamente preenchido, cujo modelo constitui anexo à presente portaria e dela faz parte integrante.
+6 - (Revogado.)
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1220/2010 - Diário da República n.º 234/2010, Série I de 2010-12-03](https://diariodarepublica.pt/dr/detalhe/portaria/1220-2010-306641), em vigor a partir de 2010-12-08
 
 > Alterado pelo/a [Portaria n.º 80/2004 - Diário da República n.º 17/2004, Série I-B de 2004-01-21](https://diariodarepublica.pt/dr/detalhe/portaria/80-2004-607078), em vigor a partir de 2004-01-22
 
