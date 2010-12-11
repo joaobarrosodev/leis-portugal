@@ -30,13 +30,15 @@
 
 [Artigo 12.º — Tamanhos mínimos](artigo-0012.md)
 
-### Capítulo III — Do cartão de apanhador e licenciamento da actividade
+### Capítulo III — Licenciamento
 
-[Artigo 13.º — Cartão de apanhador](artigo-0013.md)
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1228/2010 - Diário da República n.º 235/2010, Série I de 2010-12-06](https://diariodarepublica.pt/dr/detalhe/portaria/1228-2010-306657), em vigor a partir de 2010-12-11
 
-[Artigo 14.º — Validade e renovação](artigo-0014.md)
+[Artigo 13.º — Licença de apanhador](artigo-0013.md)
 
-[Artigo 15.º — Licença de apanhador](artigo-0015.md)
+[Artigo 14.º — Registo como apanhador](artigo-0014.md)
+
+[Artigo 15.º — Substituição do cartão de apanhador](artigo-0015.md)
 
 [Artigo 16.º — Registo](artigo-0016.md)
 
@@ -48,7 +50,7 @@
 
 [Anexo I — Espécies animais marinhas que podem ser objecto de apanha nos termos do artigo 3.º](anexo-i/anexo.md)
 
-[Anexo II — Zonas a que se refere o artigo 6.º](anexo-ii/anexo.md)
+[Anexo II — Períodos de defeso aplicáveis no continente, por espécies ou grupos de espécies, nos termos do n.º 1 do artigo 10.º](anexo-ii/anexo.md)
 
 [Anexo III — Reprodução dos utensílios e instrumentos auxiliares referidos no artigo 7.º](anexo-iii/anexo.md)
 

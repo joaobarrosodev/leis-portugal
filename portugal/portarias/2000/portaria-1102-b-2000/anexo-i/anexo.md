@@ -1,6 +1,6 @@
 ## Anexo I — Espécies animais marinhas que podem ser objecto de apanha nos termos do artigo 3.º
 
-I - Univalves ou gastrópodos:
+I - Univalves ou gastrópodes:
 
 a) Burrié (Gibbula spp., Littorina littorea e Monodonta lineata);
 
@@ -16,47 +16,27 @@ f) Orelha-do-mar (Haliotis spp.).
 
 II - Bivalves ou lamelibrânquios:
 
-a) Amêijoa-boa (Ruditapes decussatus);
+a) Amêijoas (Ruditapes spp., Venerupis spp.);
 
-b) Amêijoa-branca (Spisula solida);
+b) Amêijoa-relógio (Dosinia exoleta);
 
-c) Amêijoa-dourada (Spisula subtruncata);
+c) Berbigão (Cerastoderma spp., Laevicardium crassum);
 
-d) Amêijoa-cão (Venerupis aurea);
+d) Lambujinha (Scrobicularia plana);
 
-e) Amêijoa-macha (Venerupis pullastra);
+e) Longueirão (Ensis spp., Pharus legumen e Solen spp.);
 
-f) Amêijoa-relógio (Dosinia exoleta);
+f) Mexilhão (Mytilus spp.);
 
-g) Amêijoa-vermelha (Venerupis rhomboides);
+g) Ostra (Crassostrea spp., Ostrea spp.);
 
-h) Amêijola (Callista chione, Mactra spp.);
+h) Pé-de-burrico (Venus casina);
 
-i) Berbigão (Cerastoderma spp., Laevicardium crassum);
+i) Pé-de-burro (Venus verrucosa);
 
-j) Castanhola (Glycymeris glycymeris);
+j) Taralhão (Lutraria lutraria);
 
-l) Conquilha (Donax spp.);
-
-m) Funil (Pinna spp.);
-
-n) Lambujinha (Scrobicularia plana);
-
-o) Longueirão (Ensis spp., Pharus legumen e Solen spp.);
-
-p) Mexilhão (Mytilus spp.);
-
-q) Ostra (Crassostrea spp., Ostrea spp.);
-
-r) Pé-de-burro (Venus verrucosa);
-
-s) Pé-de-burrico (Venus casina);
-
-t) Pé-de-burrinho (Chamelea gallina);
-
-u) Taralhão (Lutraria lutraria);
-
-v) Vieira (Aequipecten opercularis, Chlamys spp., Pecten spp.).
+l) Vieira (Aequipecten opercularis, Chlamys spp. e Pecten spp.).
 
 III - Anelídeos e sipunculídeos:
 
@@ -68,9 +48,9 @@ c) Minhocas (Diopatra spp., Nereis spp. e Sipunculus spp.).
 
 IV - Equinodermes:
 
-a) Ouriço-do-mar (Echinus spp., Paracentrotus lividus e Sphaerechinus granularis);
+a) Ouriços (Echinus spp., Paracentrotus lividus e Sphaerechinus granularis);
 
-b) Pepino-do-mar (Holothuria forskal, Mesothuria intestinalis e Stichopus regalis).
+b) Pepinos-do-mar (Holothuria forskal, Mesothuria intestinalis e Sthichopus regalis).
 
 V - Crustáceos:
 
@@ -82,13 +62,15 @@ c) Cigarra-do-mar (Scyllarus arctus);
 
 d) Craca (Megabalanus azoricus);
 
-e) Navalheiras (Liocarcinus spp. e Necora spp.);
+e) Navalheiras (Liocarcinus spp. e Necora puber);
 
 f) Perceve (Pollicipes pollicipes);
 
 g) Ralo (Upogebia spp.);
 
 h) Santola (Maja squinado).
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 1228/2010 - Diário da República n.º 235/2010, Série I de 2010-12-06](https://diariodarepublica.pt/dr/detalhe/portaria/1228-2010-306657), em vigor a partir de 2010-12-11
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 144/2006 - Diário da República n.º 36/2006, Série I-B de 2006-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/144-2006-676832), em vigor a partir de 2000-02-21
 

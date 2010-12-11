@@ -1,19 +1,19 @@
-###### Artigo 13.º — Cartão de apanhador
+###### Artigo 13.º — Licença de apanhador
 
-1 - O cartão de apanhador, de modelo a aprovar pela DGPA, é concedido por este organismo aos indivíduos maiores de 16 anos.
+1 - No continente, o exercício da actividade de apanha está sujeito a licenciamento a requerer anualmente à DGPA, através de formulário próprio a estabelecer por este organismo, pelos apanhadores previamente registados na DGPA, na pesca sem embarcação, nos termos dos artigos 75.º e seguintes do Decreto Regulamentar n.º 43/87, de 17 de Julho, na redacção dada pelo Decreto Regulamentar n.º 7/2000, de 30 de Maio, sem prejuízo das especificidades constantes do presente Regulamento.
 
-2 - O pedido de cartão deve ser dirigido ao director-geral das Pescas e Aquicultura em requerimento de que devem constar a identificação do requerente e a sua residência, com a indicação da capitania respectiva, devendo ser acompanhado dos seguintes elementos:
+2 - As licenças são atribuídas para a apanha manual e ou utilização de um ou mais utensílios constantes do presente Regulamento, em águas oceânicas e interiores marítimas e para as diversas zonas de águas interiores não marítimas sob jurisdição das capitanias.
 
-a) Fotocópia do bilhete de identidade;
+3 - As licenças têm validade correspondente ao ano civil a que respeitam, devendo ser sempre acompanhadas do bilhete de identidade ou do cartão de cidadão.
 
-b) Fotocópia do cartão de contribuinte;
+4 - As licenças requeridas depois de 30 de Junho de cada ano apenas serão consideradas para o ano civil seguinte.
 
-c) Duas fotografias tipo passe;
+5 - A renovação da licença está condicionada ao cumprimento dos critérios e condições a fixar no despacho a proferir nos termos do artigo 74.º-A do Decreto Regulamentar n.º 43/87, de 17 de Julho, na redacção dada pelo Decreto Regulamentar n.º 7/2000, de 30 de Maio.
 
-d) Comprovativo da inscrição nas finanças, na actividade de pesca;
+6 - A menos que o apanhador demonstre, mediante a entrega de facturas ou cópia de documentos de acompanhamento, que o produto capturado no ano anterior em zona de estatuto sanitário C, identificada no despacho proferido ao abrigo da Portaria n.º 1421/2006, de 21 de Dezembro, teve por destino a indústria, aquando do pedido de renovação da licença para apanha de bivalves, esta será emitida com a referência 'excepto zona C', não podendo o apanhador licenciado exercer a actividade de apanha de bivalves nas zonas em causa.
 
-e) Atestado de residência.
+7 - O modelo da licença de apanhador de animais marinhos é aprovado por despacho do director-geral das Pescas e Aquicultura.
 
-3 - O cartão de apanhador é pessoal e intransmissível.
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1228/2010 - Diário da República n.º 235/2010, Série I de 2010-12-06](https://diariodarepublica.pt/dr/detalhe/portaria/1228-2010-306657), em vigor a partir de 2010-12-11
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 144/2006 - Diário da República n.º 36/2006, Série I-B de 2006-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/144-2006-676832), em vigor a partir de 2006-02-21
