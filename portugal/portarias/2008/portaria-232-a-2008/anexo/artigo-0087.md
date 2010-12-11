@@ -14,12 +14,14 @@ c) Morte ou incapacidade profissional superior a três meses do cônjuge ou de o
 
 d) Expropriação de uma parte importante da unidade de produção, se essa expropriação não era previsível na data em que o compromisso foi assumido;
 
-e) Catástrofe natural grave que afecte a superfície agrícola da unidade de produção;
+e) Catástrofe natural grave, acidente meteorológico grave ou incêndio, que afecte parte significativa da superfície agrícola da unidade de produção;
 
 f) Destruição das instalações pecuárias não imputável ao beneficiário;
 
-g) Epizootia que afecte a totalidade ou parte dos efectivos.
+g) Epizootia que afecte a totalidade ou parte do efectivo ou razões sanitárias de ordem fitotécnica ou de ordem zootécnica que não resultem da incúria do beneficiário.
 
 4 - Os casos de força maior e os respectivos comprovativos devem ser comunicados ao IFAP, I. P., pelo beneficiário ou pelo seu representante, por escrito e no prazo de 10 dias úteis a contar da data da ocorrência, podendo aquele prazo ser ultrapassado, desde que devidamente justificado e aceite pelo IFAP, I. P.
 
 5 - Sempre que o beneficiário não tenha podido respeitar os compromissos devido aos casos de força maior referidos no n.º 3, mantém o seu direito à totalidade do pagamento do ano em que o facto ocorreu, desde que tenha sido apresentado pedido de pagamento.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1234/2010 - Diário da República n.º 238/2010, Série I de 2010-12-10](https://diariodarepublica.pt/dr/detalhe/portaria/1234-2010-306889), em vigor a partir de 2010-12-11

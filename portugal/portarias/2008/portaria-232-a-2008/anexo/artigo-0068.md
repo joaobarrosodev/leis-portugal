@@ -1,21 +1,27 @@
 ###### Artigo 68.º — Montantes e limites dos apoios
 
-1 - Os montantes a conceder, por hectare e por ano, para cada uma dos apoios identificados no artigo 66.º, são os seguintes
+1 - Os montantes a conceder, por hectare e por ano, para cada um dos apoios previstos nesta subsecção são os seguintes:
 
-a) Apoio designado «Renaturalização de manchas florestais»:
-
-i) (euro) 200 - até 5 ha;
-
-ii) (euro) 150 - superior a 5 ha e até 25 ha;
-
-iii) (euro) 100 - superior a 25 ha e até 50 ha;
-
-b) Restantes apoios:
+a) Apoios designados «Renaturalização de manchas florestais», «Conservação e recuperação da diversidade interespecífica nos povoamentos florestais», «Manutenção de galerias ripícolas» e «Conservação da rede de corredores ecológicos»:
 
 i) (euro) 200 - até 5 ha;
 
 ii) (euro) 100 - superior a 5 ha e até 25 ha;
 
-iii) (euro) 50 - superior a 25 ha e até 50 ha.
+iii) (euro) 50 - superior a 25 ha e até 50 ha;
 
-2 - Os apoios são calculados pela aplicação sucessiva dos escalões, identificados no número anterior, à área elegível ao apoio, sujeita ao limite máximo de 50 ha.
+iv) (euro) 10 - superior a 50 ha;
+
+b) Apoio designado «Manutenção de maciços, bosquetes ou núcleos de espécies arbóreas ou arbustivas autóctones e de exemplares e formações reliquiais ou notáveis»:
+
+i) (euro) 200 - até 5 ha;
+
+ii) (euro) 100 - superior a 5 e até 25 ha;
+
+iii) (euro) 50 - superior a 25 e até 50 ha.
+
+2 - Os apoios são concedidos à totalidade da área elegível, sujeita aos limites máximos previstos no número anterior.
+
+3 - O cálculo do valor total de cada apoio faz-se pela aplicação sucessiva dos respectivos escalões, previstos no n.º 1, à área elegível.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1234/2010 - Diário da República n.º 238/2010, Série I de 2010-12-10](https://diariodarepublica.pt/dr/detalhe/portaria/1234-2010-306889), em vigor a partir de 2010-12-11

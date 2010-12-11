@@ -22,7 +22,7 @@
 
 [Artigo 4.º — Duração dos compromissos](anexo/artigo-0004.md)
 
-[Artigo 5.º — Condicionalidade](anexo/artigo-0005.md)
+[Artigo 5.º — Condicionalidade e requisitos mínimos](anexo/artigo-0005.md)
 
 [Artigo 6.º — Tabela de referência](anexo/artigo-0006.md)
 
@@ -200,6 +200,26 @@
 
 [Artigo 68.º — Montantes e limites dos apoios](anexo/artigo-0068.md)
 
+##### Subsecção III — Componente agro-ambiental - Baldios
+
+> Aditado pelo/a Artigo 2.º do/a [Portaria n.º 1234/2010 - Diário da República n.º 238/2010, Série I de 2010-12-10](https://diariodarepublica.pt/dr/detalhe/portaria/1234-2010-306889), em vigor a partir de 2010-12-11
+
+[Artigo 68.º-A — Critérios de elegibilidade](anexo/artigo-0068-a.md)
+
+[Artigo 68.º-B — Compromissos dos beneficiários](anexo/artigo-0068-b.md)
+
+[Artigo 68.º-C — Montantes e limites dos apoios](anexo/artigo-0068-c.md)
+
+##### Subsecção IV — Componente silvo-ambiental - Baldios
+
+> Aditado pelo/a Artigo 2.º do/a [Portaria n.º 1234/2010 - Diário da República n.º 238/2010, Série I de 2010-12-10](https://diariodarepublica.pt/dr/detalhe/portaria/1234-2010-306889), em vigor a partir de 2010-12-11
+
+[Artigo 68.º-D — Critérios de elegibilidade](anexo/artigo-0068-d.md)
+
+[Artigo 68.º-E — Compromissos dos beneficiários](anexo/artigo-0068-e.md)
+
+[Artigo 68.º-F — Montantes e limites dos apoios](anexo/artigo-0068-f.md)
+
 #### Secção VIII — Intervenção Territorial Integrada Castro Verde
 
 [Artigo 69.º — Área geográfica de aplicação](anexo/artigo-0069.md)
@@ -240,6 +260,58 @@
 
 [Artigo 82.º — Montantes e limites dos apoios](anexo/artigo-0082.md)
 
+#### Secção X — Intervenção Territorial Integrada de Monchique e Caldeirão
+
+> Aditado pelo/a Artigo 2.º do/a [Portaria n.º 1234/2010 - Diário da República n.º 238/2010, Série I de 2010-12-10](https://diariodarepublica.pt/dr/detalhe/portaria/1234-2010-306889), em vigor a partir de 2010-12-11
+
+[Artigo 82.º-A — Área geográfica de aplicação](anexo/artigo-0082-a.md)
+
+##### Subsecção I — Componente agro-ambiental - Unidades de produção
+
+> Aditado pelo/a Artigo 2.º do/a [Portaria n.º 1234/2010 - Diário da República n.º 238/2010, Série I de 2010-12-10](https://diariodarepublica.pt/dr/detalhe/portaria/1234-2010-306889), em vigor a partir de 2010-12-11
+
+[Artigo 82.º-B — Critérios de elegibilidade](anexo/artigo-0082-b.md)
+
+[Artigo 82.º-C — Compromissos dos beneficiários](anexo/artigo-0082-c.md)
+
+[Artigo 82.º-D — Montantes e limites dos apoios](anexo/artigo-0082-d.md)
+
+##### Subsecção II — Componente silvo-ambiental - Unidades de produção
+
+> Aditado pelo/a Artigo 2.º do/a [Portaria n.º 1234/2010 - Diário da República n.º 238/2010, Série I de 2010-12-10](https://diariodarepublica.pt/dr/detalhe/portaria/1234-2010-306889), em vigor a partir de 2010-12-11
+
+[Artigo 82.º-E — Critérios de elegibilidade](anexo/artigo-0082-e.md)
+
+[Artigo 82.º-F — Compromissos dos beneficiários](anexo/artigo-0082-f.md)
+
+[Artigo 82.º-G — Montantes e limites dos apoios](anexo/artigo-0082-g.md)
+
+#### Secção XI — Intervenção Territorial Integrada de Zonas de Rede Natura do Alentejo
+
+> Aditado pelo/a Artigo 2.º do/a [Portaria n.º 1234/2010 - Diário da República n.º 238/2010, Série I de 2010-12-10](https://diariodarepublica.pt/dr/detalhe/portaria/1234-2010-306889), em vigor a partir de 2010-12-11
+
+[Artigo 82.º-H — Área geográfica de aplicação](anexo/artigo-0082-h.md)
+
+##### Subsecção I — Componente agro-ambiental - Unidades de produção
+
+> Aditado pelo/a Artigo 2.º do/a [Portaria n.º 1234/2010 - Diário da República n.º 238/2010, Série I de 2010-12-10](https://diariodarepublica.pt/dr/detalhe/portaria/1234-2010-306889), em vigor a partir de 2010-12-11
+
+[Artigo 82.º-I — Critérios de elegibilidade](anexo/artigo-0082-i.md)
+
+[Artigo 82.º-J — Compromissos dos beneficiários](anexo/artigo-0082-j.md)
+
+[Artigo 82.º-L — Montantes e limites dos apoios](anexo/artigo-0082-l.md)
+
+##### Subsecção II — Componente silvo-ambiental - Unidades de produção
+
+> Aditado pelo/a Artigo 2.º do/a [Portaria n.º 1234/2010 - Diário da República n.º 238/2010, Série I de 2010-12-10](https://diariodarepublica.pt/dr/detalhe/portaria/1234-2010-306889), em vigor a partir de 2010-12-11
+
+[Artigo 82.º-M — Critérios de elegibilidade](anexo/artigo-0082-m.md)
+
+[Artigo 82.º-N — Compromissos dos beneficiários](anexo/artigo-0082-n.md)
+
+[Artigo 82.º-O — Montantes e limites dos apoios](anexo/artigo-0082-o.md)
+
 ### Capítulo III — Procedimento
 
 [Artigo 83.º — Apresentação](anexo/artigo-0083.md)
@@ -264,6 +336,10 @@
 
 [Artigo 91.º — Acumulação dos apoios](anexo/artigo-0091.md)
 
+[Artigo 91.º-A — Exclusão dos apoios](anexo/artigo-0091-a.md)
+
+[Artigo 91.º-B — Início dos compromissos](anexo/artigo-0091-b.md)
+
 [Artigo 92.º — Transição entre programas](anexo/artigo-0092.md)
 
 [Artigo 93.º — Estruturas locais de apoio](anexo/artigo-0093.md)
@@ -272,10 +348,14 @@
 
 [Anexo I — Tabela de conversão em cabeças normais (CN) a que se refere o artigo 6.º do Regulamento de Aplicação das Componentes Agro-Ambientais e Silvo-Ambientais da Medida n.º 2.4, «Intervenções Territoriais Integradas», do Subprograma n.º 2 do Programa de Desenvolvimento Rural do Continente, designado por PRODER](anexo-i/anexo.md)
 
-[Anexo II — Critérios de selecção - Prioridades a que se refere o n.º 1 do artigo 84.º do Regulamento de Aplicação das Componentes Agro-Ambientais e Silvo-Ambientais da Medida n.º 2.4, «Intervenções Territoriais Integradas», do Subprograma n.º 2 do Programa de Desenvolvimento Rural do Continente, designado por PRODER](anexo-ii/anexo.md)
+[Anexo II — Critérios de selecção - Prioridades a que se refere o n.º 1 do artigo 84.º](anexo-ii/anexo.md)
 
 [Anexo III — Incumprimentos que determinam a perda do apoio no próprio ano a que se referem os n.os 3 e 7 do artigo 90.º do Regulamento de Aplicação das Componentes Agro-Ambientais e Silvo-Ambientais da Medida n.º 2.4, «Intervenções Territoriais Integradas», do Subprograma n.º 2 do Programa de Desenvolvimento Rural do Continente, designado por PRODER](anexo-iii/anexo.md)
 
 [Anexo IV — Incumprimentos que determinam a redução do apoio no próprio ano unidades de produção - Componente agro-ambiental e componente silvo-ambiental a que se referem os n.os 4, 5 e 9 do artigo 90.º](anexo-iv/anexo.md)
 
 [Anexo V — Transição entre programas a que se refere o n.º 1 do artigo 92.º](anexo-v/anexo.md)
+
+[Anexo VI — Acumulação de apoios a que se refere o n.º 1 do artigo 91.º](anexo-vi/anexo.md)
+
+[Anexo VII — Acumulação de apoios a que se refere o n.º 2 do artigo 91.º](anexo-vii/anexo.md)

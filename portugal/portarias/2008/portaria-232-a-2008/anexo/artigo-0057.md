@@ -4,11 +4,11 @@
 
 a) Manter os critérios de elegibilidade;
 
-b) Manter a superfície agrícola e agro-florestal em boas condições de produção e livre de infestantes arbustivas, que não devem ocupar mais de 5 % da superfície da parcela ocupada com culturas temporárias, pousio ou pastagens permanentes;
+b) Manter a superfície agrícola livre de infestantes arbustivas e conduzida de acordo com as boas práticas indicadas pela ELA;
 
 c) Manter as árvores, muros de pedra posta e outros elementos patrimoniais importantes para a paisagem e ainda as sebes arbustivas ou arbóreas de espécies autóctones entre as parcelas ou nas suas extremas, não as tratando com herbicidas;
 
-d) Manter os pontos de água acessíveis à fauna, no período de Verão;
+d) Manter os pontos de água acessíveis à fauna;
 
 e) Manter a vegetação arbórea e arbustiva ao longo das linhas de água, sem prejuízo das limpezas e regularizações necessárias ao adequado escoamento;
 
@@ -16,13 +16,13 @@ f) Utilizar apenas os produtos fitofarmacêuticos aconselhados para a protecçã
 
 g) Não efectuar queimadas;
 
-h) Caso exista amendoal ou olival, realizar podas regulares;
+h) (Revogada.)
 
-i) Caso exista amendoal ou olival, não efectuar mobilizações do solo com charrua, grade de discos ou alfaia rotativa.
+i) (Revogada.)
 
-2 - Para além do disposto no número anterior e para toda a área objecto de apoio designado «Ajuda à conservação da estrutura ecológica de base», os beneficiários devem ainda comprometer-se nas culturas permanentes instaladas, não efectuar mobilizações do solo com reviramento de leiva em parcelas com IQFP maior que dois, excepto em parcelas armadas em socalcos ou terraços ou em várzeas.
+2 - Para além do disposto no número anterior e para toda a área objecto de apoio designado «Ajuda à conservação da estrutura ecológica de base», os beneficiários devem ainda comprometer-se nas culturas permanentes instaladas, não efectuar mobilizações do solo com reviramento de leiva em parcelas com IQFP maior que 2, excepto em parcelas armadas em socalcos ou terraços ou em várzeas.
 
-3 - Para além do disposto no n.º 1, os beneficiários, quando tenham acesso ao apoio designado «Manutenção da rotação de sequeiro cereal - Pousio», são obrigados a cumprir o seguinte:
+3 - Para além do disposto no n.º 1, os beneficiários, quando tenham acesso ao apoio designado «Manutenção da rotação de sequeiro cereal - pousio», são obrigados a cumprir o seguinte:
 
 a) Utilizar exclusivamente as rotações tradicionais, ou suas variantes, desde que aprovadas pela ELA;
 
@@ -30,13 +30,15 @@ b) Semear anualmente uma área de cereal praganoso entre 20 % a 50 % da área de
 
 c) Respeitar as datas e as técnicas a aplicar nos cortes a efectuar nas áreas da rotação e na mobilização de pousios, a indicar anualmente pela ELA, tendo em conta as características do ano agrícola e o estado do ciclo anual das espécies animais objecto da conservação;
 
-d) Efectuar as mobilizações de solo segundo as curvas de nível em parcelas com IQFP igual a dois ou três;
+d) Efectuar as mobilizações de solo segundo as curvas de nível em parcelas com IQFP igual a 2 ou 3;
 
 e) Não colher pelo menos 10 % da área semeada do cereal praganoso de sequeiro;
 
 f) Fazer no máximo uma mobilização anual sem reviramento de solo, excepto se autorizado pela ELA;
 
-g) Não construir cercas com altura superior a 1,5 m, nem efectuar instalação de pequenos bosquetes, sem parecer prévio da ELA.
+g) Não construir cercas com altura superior a 1,5 m, nem efectuar instalação de pequenos bosquetes, sem parecer prévio da ELA;
+
+h) Nas culturas anuais, manter faixas de solo não mobilizado, com largura não inferior a 5 m, orientadas em curva de nível e espaçadas por distância não superior a 20 m, se o IQFP for igual a 3 e a dimensão da parcela for maior que 1,50 ha, devendo a contagem das distâncias iniciar-se no ponto mais alto da parcela.
 
 4 - Sem prejuízo do disposto nos números anteriores, os beneficiários podem assumir nas áreas de compromisso previstas no n.º 3, o compromisso complementar de utilizar técnicas de sementeira directa ou mobilização na linha de forma continuada durante o período de compromisso, beneficiando nesse caso de um apoio adicional.
 
@@ -49,5 +51,7 @@ b) Outra técnica de mobilização, quando não exista alternativa viável e sem
 6 - As situações identificadas no número anterior não conferem direito à concessão do apoio referido no n.º 4, no ano em que se verifiquem.
 
 7 - O disposto nos números anteriores do presente artigo produz efeitos a partir de 1 de Outubro do ano do pedido de apoio.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1234/2010 - Diário da República n.º 238/2010, Série I de 2010-12-10](https://diariodarepublica.pt/dr/detalhe/portaria/1234-2010-306889), em vigor a partir de 2010-12-11
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 964-A/2008 - Diário da República n.º 166/2008, 1º Suplemento, Série I de 2008-08-28](https://diariodarepublica.pt/dr/detalhe/portaria/964-a-2008-483611), em vigor a partir de 2008-08-29

@@ -4,7 +4,7 @@
 
 a) Direcção regional de agricultura e pescas (DRAP), que preside;
 
-b) Direcção-Geral dos Recursos Florestais (DGRF);
+b) Autoridade Florestal Nacional (AFN);
 
 c) Instituto da Conservação da Natureza e Biodiversidade (ICNB);
 
@@ -15,3 +15,5 @@ e) Organizações não governamentais de ambiente (ONGA).
 2 - No prazo de cinco dias a contar da data de entrada em vigor do presente Regulamento são designados, pelos respectivos dirigentes máximos, os representantes das entidades referidas nas alíneas a) a c) do número anterior e pelo gestor do PRODER os restantes representantes, mediante proposta da DRAP respectiva e da Confederação Portuguesa das Associações de Defesa do Ambiente (CPADA).
 
 3 - Cada ELA é responsável pela dinamização e acompanhamento da respectiva ITI, nos termos a estabelecer por protocolo a celebrar com o gestor do PRODER.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1234/2010 - Diário da República n.º 238/2010, Série I de 2010-12-10](https://diariodarepublica.pt/dr/detalhe/portaria/1234-2010-306889), em vigor a partir de 2010-12-11
