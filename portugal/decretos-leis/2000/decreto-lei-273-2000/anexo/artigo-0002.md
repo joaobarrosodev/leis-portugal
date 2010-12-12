@@ -85,3 +85,7 @@ ac) «Sujeito passivo»: entidade sobre quem, numa relação jurídico-tributár
 ad) «Tarifa»: o conjunto de normas que fixam as taxas e as regras da sua aplicação;
 
 ae) «Taxa»: o preço devido pelas prestações de serviços públicos.
+
+af) 'Autoridade de controlo de circulação de pessoas nas fronteiras': o Serviço de Estrangeiros e Fronteiras, para efeitos do disposto no artigo 1.º e nas alíneas a) a d) do n.º 1 do artigo 2.º do Decreto-Lei n.º 252/2000, de 16 de Outubro, e das alíneas l) e u) do artigo 3.º e dos artigo 6.º e 8.º da Lei n.º 23/2007, de 4 de Julho.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 129/2010 - Diário da República n.º 236/2010, Série I de 2010-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/129-2010-306898), em vigor a partir de 2010-12-12

@@ -12,6 +12,8 @@
 
 [Artigo 5.º](artigo-0005.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — REGULAMENTO DO SISTEMA TARIFÁRIO DOS PORTOS DO CONTINENTE
 
 ### Capítulo I — Disposições gerais
@@ -141,6 +143,16 @@
 [Artigo 51.º — Definição](anexo/artigo-0051.md)
 
 [Artigo 52.º — Fixação](anexo/artigo-0052.md)
+
+### Capítulo XII-A — Tarifas
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 129/2010 - Diário da República n.º 236/2010, Série I de 2010-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/129-2010-306898), em vigor a partir de 2010-12-12
+
+[Artigo 52.º-A — Definição](anexo/artigo-0052-a.md)
+
+[Artigo 52.º-B — Fixação de taxas](anexo/artigo-0052-b.md)
+
+[Artigo 52.º-C — Isenção ou redução de taxas](anexo/artigo-0052-c.md)
 
 ### Capítulo XIII — Disposições finais e transitórias
 
