@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2010-01-20 | Regulamento (UE) n. o 37/2010 da Comissão de 22 de Dezembro de 2009 |
 | 2010-10-25 | REGULAMENTO (UE) N. o 758/2010 e mais 2 atos |
+| 2010-12-12 | REGULAMENTO (UE) N. o 914/2010 |

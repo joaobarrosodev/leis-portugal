@@ -610,8 +610,11 @@
 | Todas as espécies destinadas à produção de alimentos, à excepção de peixes de barbatana | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso tópico. |  |  |  |
 | Salicilato de hidroxietilo | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos, à excepção de peixes de barbatana | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso tópico | NENHUMA ENTRADA |
 | Salicilato de metilo | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos, à excepção de peixes | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso tópico | NENHUMA ENTRADA |
+| [▼M4](http://publications.europa.eu/resource/celex/32010R0914) |  |  |  |  |  |  |
 | Salicilato de sódio | NÃO SE APLICA | Bovinos, suínos | LMR não exigido | NÃO SE APLICA | Para uso oral. Não utilizar em animais produtores de leite para consumo humano. | NENHUMA ENTRADA |
-| Todas as espécies destinadas à produção de alimentos, à excepção de peixes de barbatana | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso tópico. |  |  |  |
+| Todas as espécies destinadas à produção de alimentos, à excepção de peixes de barbatana | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso tópico |  |  |  |
+| Ácido salicílico | Perus | 400 μg/kg 2 500 μg/kg 200 μg/kg 150 μg/kg | Músculo Pele e tecido adiposo Fígado Rim | Não utilizar em animais produtores de ovos para consumo humano. Limites máximos de resíduos provisórios; expiram em 1 de Janeiro de 2015. | Agentes anti-inflamatórios/Agentes anti-inflamatórios não esteróides |  |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | *Salviae folium* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | *Sambuci flos* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Saponinas de *Quillaia* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
