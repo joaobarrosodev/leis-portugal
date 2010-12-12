@@ -204,6 +204,8 @@
 
 [Artigo 94.º — Entrada em vigor](artigo-0094.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I](anexo-i/anexo.md)
 
 [Anexo II — (a que se refere o n.º 1 do artigo 78.º)](anexo-ii/anexo.md)
