@@ -10,9 +10,9 @@ A COMISSÃO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia,
 
-Tendo em conta a Directiva 93/74/CEE do Conselho, de 13 de Setembro de 1993, relativa aos alimentos para animais com objectivos nutricionais específicos ([^1^](http://publications.europa.eu/resource/cellar/385318ae-6329-4d7e-8220-461eb7af0223.0018.03/DOC_1#E0001)), nomeadamente a alínea a) do artigo 6.º,
+Tendo em conta a Directiva 93/74/CEE do Conselho, de 13 de Setembro de 1993, relativa aos alimentos para animais com objectivos nutricionais específicos ([^1^](http://publications.europa.eu/resource/cellar/3e094453-833b-44e0-ba6d-38ca9892a230.0018.03/DOC_1#E0001)), nomeadamente a alínea a) do artigo 6.º,
 
-(1) A Directiva 94/39/CE da Comissão, de 25 de Julho de 1994, que estabelece uma lista das utilizações previstas para os alimentos com objectivos nutricionais específicos destinados a animais ([^2^](http://publications.europa.eu/resource/cellar/385318ae-6329-4d7e-8220-461eb7af0223.0018.03/DOC_1#E0002)), foi por várias vezes alterada de modo substancial ([^3^](http://publications.europa.eu/resource/cellar/385318ae-6329-4d7e-8220-461eb7af0223.0018.03/DOC_1#E0003)), sendo conveniente, por uma questão de lógica e clareza, proceder à sua codificação.
+(1) A Directiva 94/39/CE da Comissão, de 25 de Julho de 1994, que estabelece uma lista das utilizações previstas para os alimentos com objectivos nutricionais específicos destinados a animais ([^2^](http://publications.europa.eu/resource/cellar/3e094453-833b-44e0-ba6d-38ca9892a230.0018.03/DOC_1#E0002)), foi por várias vezes alterada de modo substancial ([^3^](http://publications.europa.eu/resource/cellar/3e094453-833b-44e0-ba6d-38ca9892a230.0018.03/DOC_1#E0003)), sendo conveniente, por uma questão de lógica e clareza, proceder à sua codificação.
 
 (2) A Directiva 93/74/CEE prevê a elaboração de uma lista da qual constem as utilizações previstas para os alimentos com objectivos nutricionais específicos destinados aos animais. Essa lista deve indicar a utilização exacta do alimento, ou seja, o objectivo nutricional específico, as características nutricionais essenciais, as declarações de rotulagem e, quando adequado, as exigências especiais em matéria de rotulagem.
 

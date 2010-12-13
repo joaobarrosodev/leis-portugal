@@ -30,12 +30,12 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/385318ae-6329-4d7e-8220-461eb7af0223.0018.03/DOC_1#src.E0001)) JO L 237 de 22.9.1993, p. 23. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 806/2003 (JO L 122 de 16.5.2003, p. 1).
+> ([^1^](http://publications.europa.eu/resource/cellar/3e094453-833b-44e0-ba6d-38ca9892a230.0018.03/DOC_1#src.E0001)) JO L 237 de 22.9.1993, p. 23. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 806/2003 (JO L 122 de 16.5.2003, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/385318ae-6329-4d7e-8220-461eb7af0223.0018.03/DOC_1#src.E0002)) JO L 207 de 10.8.1994, p. 20. Directiva com a última redacção que lhe foi dada pela Directiva 2008/4/CE (JO L 6 de 10.1.2008, p. 4).
+> ([^2^](http://publications.europa.eu/resource/cellar/3e094453-833b-44e0-ba6d-38ca9892a230.0018.03/DOC_1#src.E0002)) JO L 207 de 10.8.1994, p. 20. Directiva com a última redacção que lhe foi dada pela Directiva 2008/4/CE (JO L 6 de 10.1.2008, p. 4).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/385318ae-6329-4d7e-8220-461eb7af0223.0018.03/DOC_1#src.E0003)) Ver a parte A do anexo II.
+> ([^3^](http://publications.europa.eu/resource/cellar/3e094453-833b-44e0-ba6d-38ca9892a230.0018.03/DOC_1#src.E0003)) Ver a parte A do anexo II.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/385318ae-6329-4d7e-8220-461eb7af0223.0018.03/DOC_1#src.E0004)) JO L 268 de 18.10.2003, p. 29.
+> ([^4^](http://publications.europa.eu/resource/cellar/3e094453-833b-44e0-ba6d-38ca9892a230.0018.03/DOC_1#src.E0004)) JO L 268 de 18.10.2003, p. 29.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/385318ae-6329-4d7e-8220-461eb7af0223.0018.03/DOC_1#src.E0005)) JO L 270 de 14.12.1970, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/3e094453-833b-44e0-ba6d-38ca9892a230.0018.03/DOC_1#src.E0005)) JO L 270 de 14.12.1970, p. 1.
