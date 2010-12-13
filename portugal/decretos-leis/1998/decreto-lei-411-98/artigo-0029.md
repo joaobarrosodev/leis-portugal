@@ -20,4 +20,8 @@ c) 25% para a Polícia de Segurança Pública.
 
 3 - Compete ao município ou à freguesia, consoante os casos, proceder à cobrança da coima e ao posterior rateio do respectivo produto pela forma estabelecida nos números anteriores.
 
+4 - A afectação do produto das coimas resultante da aplicação das contra-ordenações ambientais previstas no n.º 3 do artigo 25.º é feita nos termos do artigo 73.º da Lei n.º 50/2006, de 29 de Agosto, alterada pela Lei n.º 89/2009, de 31 de Agosto.
+
+> Alterado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 109/2010 - Diário da República n.º 200/2010, Série I de 2010-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-2010-307671), em vigor a partir de 2010-12-13
+
 > Alterado pelo/a Artigo 33.º do/a [Lei n.º 30/2006 - Diário da República n.º 132/2006, Série I de 2006-07-11](https://diariodarepublica.pt/dr/detalhe/lei/30-2006-537249), em vigor a partir de 2006-08-10

@@ -48,7 +48,11 @@ d) A trasladação de ossadas sem ser em caixa de zinco com a espessura mínima 
 
 e) A infracção às disposições imperativas de natureza administrativa constantes de regulamento de cemitério municipal ou paroquial, se sanção mais grave não for aplicável por força de outra norma do presente artigo.
 
-3 - A negligência e a tentativa são puníveis.
+3 - Constitui contra-ordenação ambiental grave, nos termos da Lei n.º 50/2006, de 29 de Agosto, alterada pela Lei n.º 89/2009, de 31 de Agosto, a prática das actividades de cremação fora dos locais previstos para o efeito ou em incumprimento das regras estabelecidas no artigo 18.º
+
+4 - A negligência e a tentativa são puníveis.
+
+> Alterado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 109/2010 - Diário da República n.º 200/2010, Série I de 2010-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-2010-307671), em vigor a partir de 2010-12-13
 
 > Alterado pelo/a Artigo 33.º do/a [Lei n.º 30/2006 - Diário da República n.º 132/2006, Série I de 2006-07-11](https://diariodarepublica.pt/dr/detalhe/lei/30-2006-537249), em vigor a partir de 2006-08-10
 

@@ -26,6 +26,10 @@ k) Viatura e recipiente apropriados: aqueles em que seja possível proceder ao t
 
 l) Período neonatal precoce: as primeiras cento e sessenta e oito horas de vida;
 
-m) Entidade responsável pela administração de um cemitério: a câmara municipal ou a junta de freguesia, consoante o cemitério em causa pertença ao município ou à freguesia.
+m) Entidade responsável pela administração de um cemitério: a câmara municipal ou a junta de freguesia, consoante o cemitério em causa pertença ao município ou à freguesia, ou as entidades a quem seja atribuída a administração do mesmo, por concessão de serviço público;
+
+n) Centro funerário: edifício destinado exclusivamente à prestação integrada de serviços fúnebres, podendo incluir, a conservação temporária e preparação de cadáveres, a celebração de exéquias fúnebres e a cremação de restos mortais não inumados ou provenientes de exumação.
+
+> Alterado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 109/2010 - Diário da República n.º 200/2010, Série I de 2010-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-2010-307671), em vigor a partir de 2010-12-13
 
 > Alterado pelo/a [Decreto-Lei n.º 5/2000 - Diário da República n.º 24/2000, Série I-A de 2000-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2000-405936), em vigor a partir de 2000-02-03

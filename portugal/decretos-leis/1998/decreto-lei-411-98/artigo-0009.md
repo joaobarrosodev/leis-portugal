@@ -12,8 +12,10 @@
 
 6 - Nos casos previstos no n.º 2 deve ser dado cumprimento ao disposto no artigo 192.º do Código do Registo Civil.
 
-7 - A entidade responsável pela administração do cemitério procede ao arquivamento do boletim de óbito.
+7 - A entidade responsável pela administração do cemitério ou do centro funerário procede ao arquivamento do boletim de óbito.
 
 8 - Sempre que ocorrer morte fetal com tempo de gestação igual ou superior a 22 semanas completas, é aplicável, com as necessárias adaptações, o disposto nos números anteriores.
+
+> Alterado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 109/2010 - Diário da República n.º 200/2010, Série I de 2010-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-2010-307671), em vigor a partir de 2010-12-13
 
 > Alterado pelo/a [Decreto-Lei n.º 5/2000 - Diário da República n.º 24/2000, Série I-A de 2000-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2000-405936), em vigor a partir de 2000-02-03
