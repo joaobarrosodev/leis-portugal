@@ -1,0 +1,41 @@
+###### Artigo 81.º — Revisão
+
+1. Até 2 de Janeiro de 2014 e, em seguida, de três em três anos, a Comissão publica um relatório geral sobre a experiência adquirida com o funcionamento da Autoridade e com os procedimentos estabelecidos no presente regulamento. Esse relatório deve avaliar, nomeadamente:
+
+a) O grau de convergência das práticas de supervisão alcançado pelas autoridades competentes: i) O grau de convergência da independência funcional das autoridades competentes e das normas correspondentes ao governo das empresas, ii) O grau de imparcialidade, objectividade e autonomia da Autoridade;
+
+i) O grau de convergência da independência funcional das autoridades competentes e das normas correspondentes ao governo das empresas,
+
+ii) O grau de imparcialidade, objectividade e autonomia da Autoridade;
+
+b) O funcionamento dos colégios de autoridades de supervisão;
+
+c) Os progressos realizados no sentido da convergência no domínio da prevenção, gestão e resolução de crises, incluindo mecanismos de financiamento da União;
+
+d) O papel da Autoridade no que se refere ao risco sistémico;
+
+e) A aplicação da cláusula de salvaguarda definida no artigo 38.º;
+
+f) O desempenho do papel de mediação juridicamente vinculativo definido no artigo 19.º.
+
+2. O relatório referido no n.º 1 deve também verificar:
+
+a) Se é conveniente manter uma supervisão separada dos sectores da banca, dos seguros, das pensões complementares de reforma, dos valores mobiliários e dos mercados financeiros;
+
+b) Se é conveniente efectuar separadamente a supervisão prudencial e a supervisão do exercício da actividade ou se estas devem ser efectuadas pela mesma autoridade de supervisão;
+
+c) Se é adequado simplificar e reforçar a arquitectura do SESF, com vista a aumentar a coerência entre os níveis macro e micro e entre as ESAs;
+
+d) Se a evolução do SESF é coerente com a evolução global;
+
+e) Se o SESF apresenta uma diversidade e um grau de excelência suficientes;
+
+f) Se são adequados os graus de responsabilização e de transparência no que diz respeito aos requisitos de divulgação;
+
+g) Se os recursos da Autoridade são adequados ao desempenho das suas funções;
+
+h) Se a localização da sede da Autoridade se deve manter ou se convém transferir as ESAs para uma sede única, a fim de melhorar a coordenação entre elas.
+
+3. Quanto à questão da supervisão directa das instituições ou infra-estruturas de alcance pan-europeu, e tendo em conta a evolução do mercado, a Comissão elabora um relatório anual sobre a pertinência de atribuir à Autoridade novas responsabilidades de supervisão neste domínio.
+
+4. O relatório e quaisquer propostas que o acompanhem são, na medida do necessário, transmitidos ao Parlamento Europeu e ao Conselho.

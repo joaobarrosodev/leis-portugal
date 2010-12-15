@@ -1,0 +1,29 @@
+###### Artigo 40.º — Composição
+
+1. O Conselho de Supervisores é composto:
+
+a) Pelo Presidente, sem direito a voto;
+
+b) Pelo mais alto dirigente da autoridade pública nacional competente para a supervisão das instituições de crédito em cada Estado Membro, que deve participar presencialmente nas reuniões pelo menos duas vezes por ano;
+
+c) Por um representante da Comissão, sem direito a voto;
+
+d) Por um representante do Banco Central Europeu, sem direito a voto;
+
+e) Por um representante do ESRB, sem direito a voto;
+
+f) Por um representante de cada uma das outras duas Autoridades Europeias de Supervisão, sem direito a voto.
+
+2. O Conselho de Supervisores convoca reuniões com o Grupo das Partes Interessadas do Sector Bancário regularmente, pelo menos duas vezes por ano.
+
+3. Cada autoridade competente é responsável pela nomeação de um alto funcionário na qualidade de suplente, que pode substituir o membro do Conselho de Supervisores referido na alínea b) do n.º 1 nas suas faltas e impedimentos.
+
+4. Caso a autoridade referida na alínea b) do n.º 1 não seja um banco central, o membro do Conselho de Supervisores referido nessa alínea pode decidir fazer-se acompanhar de um representante do Banco Central do Estado-Membro em questão, sem direito a voto.
+
+5. Nos Estados-Membros em que exista mais de uma autoridade competente para a supervisão nos termos do presente regulamento, essas autoridades escolhem, de comum acordo, o seu representante comum. Não obstante, nos casos em que uma questão a debater pelo Conselho de Supervisores não faça parte das competências da autoridade nacional representada pelo membro referido na alínea b) no n.º 1, esse membro pode fazer-se acompanhar de um representante da autoridade nacional competente, sem direito a voto.
+
+6. Para os efeitos da Directiva 94/19/CE, o membro do Conselho de Supervisores referido na alínea b) do n.º 1, pode, se necessário, ser acompanhado por um representante dos organismos responsáveis pela gestão dos sistemas de garantia de depósitos em cada Estado Membro, sem direito a voto.
+
+7. O Conselho de Supervisores pode decidir convidar observadores para as suas reuniões.
+
+O Director Executivo pode participar nas reuniões do Conselho de Supervisores, sem direito a voto.

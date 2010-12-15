@@ -1,0 +1,19 @@
+###### Artigo 37.º — Grupo das Partes Interessadas do Sector Bancário
+
+1. Para ajudar a facilitar a consulta com os interessados nos domínios relevantes para as atribuições da Autoridade, é criado um Grupo das Partes Interessadas do Sector Bancário. O Grupo das Partes Interessadas do Sector Bancário é consultado sobre as medidas tomadas nos termos dos artigos 10.º a 15.º, no que se refere às normas técnicas de regulamentação e de execução e, na medida em que estas não contemplem instituições financeiras individuais, nos termos do artigo 16.º, no que se refere às orientações e recomendações. Se for urgente tomar medidas e a consulta se tornar impossível, o Grupo das Partes Interessadas do Sector Bancário é informado o mais cedo possível.
+
+O Grupo das Partes Interessadas do Sector Bancário reúne-se pelo menos quatro vezes por ano.
+
+2. O Grupo das Partes Interessadas do Sector Bancário é composto por 30 membros que representam de forma equilibrada as instituições de crédito e empresas de investimento que operam na União e os representantes dos seus trabalhadores, bem como os consumidores, os utilizadores de serviços bancários e os representantes das PME. Pelo menos cinco dos seus membros devem ser personalidades académicas independentes de alto nível. Dez dos seus membros representam instituições financeiras, e três desses membros representam bancos cooperativos e caixas económicas.
+
+3. Os membros do Grupo das Partes Interessadas do Sector Bancário são nomeados pelo Conselho de Supervisores, com base em propostas a apresentar pelos interessados. Ao tomar a sua decisão, o Conselho de Supervisores deve assegurar, na medida do possível, um adequado equilíbrio geográfico e entre homens e mulheres e a representação das partes interessadas de toda a União.
+
+4. A Autoridade fornece toda a informação necessária, sob reserva do sigilo profissional previsto no artigo 70.º, e garante um apoio de secretariado adequado ao Grupo das Partes Interessadas do Sector Bancário. Deve ser prevista uma compensação adequada para os membros do grupo que representem organizações sem fins lucrativos, exceptuando os representantes do sector. O grupo pode criar grupos de trabalho sobre questões técnicas. Os membros do Grupo das Partes Interessadas do Sector Bancário têm um mandato de dois anos e meio, após o que tem lugar um novo processo de selecção.
+
+Os membros do Grupo das Partes Interessadas do Sector Bancário podem ser nomeados para dois mandatos consecutivos.
+
+5. O Grupo das Partes Interessadas do Sector Bancário pode apresentar pareceres e aconselhar a Autoridade sobre quaisquer questões relacionadas com as suas atribuições, centrando-se, em particular, nas especificadas nos artigos 10.º a 16.º 29.º, 30.º e 32.º.
+
+6. O Grupo das Partes Interessadas do Sector Bancário adopta o seu regulamento interno por maioria de dois terços dos seus membros.
+
+7. A Autoridade torna públicos os pareceres e o aconselhamento do Grupo das Partes Interessadas do Sector Bancário, bem como os resultados das suas consultas.
