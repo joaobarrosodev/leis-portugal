@@ -1,0 +1,5 @@
+###### Artigo 56.º — Posições e medidas comuns
+
+No âmbito das suas atribuições definidas no capítulo II e nomeadamente no que respeita à aplicação da Directiva 2002/87/CE, a Autoridade chega a acordo, se for caso disso, sobre uma posição comum com a Autoridade Europeia de Supervisão (Autoridade Bancária Europeia) e com a Autoridade Europeia de Supervisão (Autoridade Europeia dos Valores Mobiliários e dos Mercados), consoante o caso.
+
+Os actos adoptados ao abrigo dos artigos 10.º a 15.º, 17.º, 18.º ou 19.º do presente regulamento em relação à aplicação da Directiva 2002/87/CE e de quaisquer outros actos da União referidos no n.º 2 do artigo 1.º que também recaiam na esfera de competências da Autoridade Europeia de Supervisão (Autoridade Bancária Europeia) ou da Autoridade Europeia de Supervisão (Autoridade Europeia dos Valores Mobiliários e dos Mercados) são adoptados, em paralelo e se for caso disso, pela Autoridade, pela Autoridade Europeia de Supervisão (Autoridade Bancária Europeia) e pela Autoridade Europeia de Supervisão (Autoridade Europeia dos Valores Mobiliários e dos Mercados).

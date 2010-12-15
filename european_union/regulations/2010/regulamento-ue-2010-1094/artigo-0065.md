@@ -1,0 +1,3 @@
+###### Artigo 65.º — Regras financeiras
+
+Após consulta à Comissão, o Conselho de Administração aprova as regras financeiras aplicáveis à Autoridade. Essas regras só podem divergir do Regulamento (CE, Euratom) n.º 2343/2002 da Comissão, de 19 de Novembro de 2002, que institui o Regulamento Financeiro Quadro dos organismos referidos no artigo 185.º do Regulamento (CE, Euratom) n.º 1605/2002 do Conselho, que institui o Regulamento Financeiro aplicável ao orçamento geral das Comunidades Europeias [([^51])](http://publications.europa.eu/resource/cellar/4bd6de5a-ce58-4243-a5ad-bdd19d7cd556.0022.02/DOC_1#ntr51-L_2010331PT.01004801-E0051), se as exigências específicas do funcionamento da Autoridade a isso obrigarem e apenas com o acordo prévio da Comissão.
