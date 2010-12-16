@@ -82,18 +82,38 @@
 
 [Artigo 24.º](artigo-0024.md)
 
+## ANEXO I
+
+[Lista de géneros e espécies a que é aplicável a presente directiva](anexo-i/lista-de-generos-e-especies-a-que-e-aplicavel-a-presente-dir.md)
+
+## ANEXO II
+
+### PARTE A
+
+### Directiva revogada e sucessivas alterações
+
+[(a que se refere o artigo 22.º)](anexo-ii/a-que-se-refere-o-artigo-22-o.md)
+
+### PARTE B
+
+### Lista dos prazos de transposição para o direito interno e de aplicação
+
+[(a que se refere o artigo 22.º)](anexo-ii/a-que-se-refere-o-artigo-22-o-2.md)
+
+[ANEXO III](anexo-iii/anexo.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/88c67828-631c-4053-9dc9-bb92a7fa8f9c.0018.03/DOC_1#ntc1-L_2008267PT.01000801-E0001) Parecer emitido em 11 de Dezembro de 2007 (ainda não publicado no Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/d3f16992-0dd6-4654-ba9e-56dc3841c7f0.0018.03/DOC_1#src.E0001)) Parecer emitido em 11 de Dezembro de 2007 (ainda não publicado no Jornal Oficial).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/88c67828-631c-4053-9dc9-bb92a7fa8f9c.0018.03/DOC_1#ntc2-L_2008267PT.01000801-E0002) [JO L 157 de 10.6.1992, p. 10](http://publications.europa.eu/resource/oj/JOL_1992_157_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/d3f16992-0dd6-4654-ba9e-56dc3841c7f0.0018.03/DOC_1#src.E0002)) JO L 157 de 10.6.1992, p. 10.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/88c67828-631c-4053-9dc9-bb92a7fa8f9c.0018.03/DOC_1#ntc3-L_2008267PT.01000801-E0003) Ver parte A do anexo II.
+> ([^3^](http://publications.europa.eu/resource/cellar/d3f16992-0dd6-4654-ba9e-56dc3841c7f0.0018.03/DOC_1#src.E0003)) Ver parte A do anexo II.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/88c67828-631c-4053-9dc9-bb92a7fa8f9c.0018.03/DOC_1#ntc4-L_2008267PT.01000801-E0004) [JO L 169 de 10.7.2000, p. 1](http://publications.europa.eu/resource/oj/JOL_2000_169_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/d3f16992-0dd6-4654-ba9e-56dc3841c7f0.0018.03/DOC_1#src.E0004)) JO L 169 de 10.7.2000, p. 1.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/88c67828-631c-4053-9dc9-bb92a7fa8f9c.0018.03/DOC_1#ntc5-L_2008267PT.01000801-E0005) [JO L 106 de 17.4.2001, p. 1](http://publications.europa.eu/resource/oj/JOL_2001_106_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/d3f16992-0dd6-4654-ba9e-56dc3841c7f0.0018.03/DOC_1#src.E0005)) JO L 106 de 17.4.2001, p. 1.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/88c67828-631c-4053-9dc9-bb92a7fa8f9c.0018.03/DOC_1#ntc6-L_2008267PT.01000801-E0006) [JO L 268 de 18.10.2003, p. 1](http://publications.europa.eu/resource/oj/JOL_2003_268_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/d3f16992-0dd6-4654-ba9e-56dc3841c7f0.0018.03/DOC_1#src.E0006)) JO L 268 de 18.10.2003, p. 1.
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/88c67828-631c-4053-9dc9-bb92a7fa8f9c.0018.03/DOC_1#ntc7-L_2008267PT.01000801-E0007) [JO L 184 de 17.7.1999, p. 23](http://publications.europa.eu/resource/oj/JOL_1999_184_R_TOC).
+> ([^7^](http://publications.europa.eu/resource/cellar/d3f16992-0dd6-4654-ba9e-56dc3841c7f0.0018.03/DOC_1#src.E0007)) JO L 184 de 17.7.1999, p. 23.

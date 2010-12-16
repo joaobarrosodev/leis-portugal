@@ -8,7 +8,7 @@ a) Legalmente protegidas por um direito de obtenção de acordo com as disposiç
 
 b) Oficialmente registadas nos termos do n.º 4; ou
 
-c) Do conhecimento geral. Considera-se que uma variedade é do conhecimento geral se: i) tiver sido oficialmente registada noutro Estado-Membro, ii) for objecto de um pedido de registo oficial em qualquer Estado-Membro, ou de um pedido de direito de obtenção a que se refere a alínea a), ou iii) já tiver sido comercializada antes de 30 de Setembro de 2012 no território do Estado-Membro em causa ou de outro Estado-Membro, desde que tenha uma descrição oficialmente reconhecida. Podem também ser objecto de referência nos termos do n.º 1 variedades sem valor intrínseco para a produção vegetal comercial, desde que tenham uma descrição oficialmente reconhecida e que os materiais de propagação e fruteiras sejam comercializados como material CAC no território do Estado-Membro em causa e sejam identificados por uma referência à presente disposição no rótulo e/ou documento.
+c) Do conhecimento geral. Considera-se que uma variedade é do conhecimento geral se:
 
 i) tiver sido oficialmente registada noutro Estado-Membro,
 
