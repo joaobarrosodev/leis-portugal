@@ -1,0 +1,7 @@
+###### Artigo 23.º — Informações sobre os direitos dos passageiros
+
+1. Os transportadores, os operadores de terminais e, se for caso disso, as autoridades portuárias devem assegurar, nas áreas da sua competência, que as informações sobre os direitos conferidos aos passageiros nos termos do presente regulamento sejam disponibilizadas ao público a bordo dos navios, nos portos, se possível, e nos terminais portuários. As informações devem ser prestadas, na medida do possível, em formatos acessíveis e nas mesmas línguas em que as informações são geralmente disponibilizadas a todos os passageiros. Aquando da prestação dessas informações, devem ser especialmente tidas em conta as necessidades das pessoas com deficiência e das pessoas com mobilidade reduzida.
+
+2. A fim de darem cumprimento ao dever de informação a que se refere o n.º 1, os transportadores, os operadores de terminais e, se for caso disso, as autoridades portuárias podem utilizar uma síntese do presente regulamento, preparada pela Comissão em todas as línguas oficiais das instituições da União Europeia e posta à sua disposição.
+
+3. Os transportadores, os operadores de terminais e, se for caso disso, as autoridades portuárias devem informar os passageiros de forma adequada, a bordo dos navios, nos portos, se possível, e nos terminais portuários sobre as coordenadas dos organismos de aplicação designados pelos Estados-Membros em causa nos termos do n.º 1 do artigo 25.º.

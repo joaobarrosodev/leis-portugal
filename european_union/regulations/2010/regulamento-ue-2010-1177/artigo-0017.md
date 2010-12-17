@@ -1,0 +1,7 @@
+###### Artigo 17.º — Assistência em caso de partidas canceladas ou atrasadas
+
+1. Caso um transportador tenha boas razões para prever que a partida de um serviço de transporte de passageiros ou de um cruzeiro será cancelada ou terá um atraso superior a 90 minutos em relação à hora programada de partida, devem ser oferecidas gratuitamente aos passageiros que partam do terminal portuário refeições ligeiras, refeições ou bebidas em quantidade razoável em função do tempo de espera, desde que estejam disponíveis a bordo ou possam ser fornecidas em termos razoáveis.
+
+2. Em caso de cancelamento ou atraso da partida que obriguem a uma estadia de uma ou mais noites, ou ao prolongamento da estadia inicialmente prevista pelo passageiro, o transportador deve, se e quando for materialmente possível, oferecer gratuitamente aos passageiros que partam do terminal portuário alojamento adequado a bordo ou em terra, bem como transporte entre o terminal portuário e o local de alojamento, além das refeições ligeiras, das refeições e das bebidas previstas no n.º 1. O transportador pode limitar o custo total do alojamento em terra para cada passageiro, não incluindo o transporte entre o terminal portuário e o local de alojamento, a 80 EUR por noite, por um máximo de três noites.
+
+3. Na aplicação dos n.^os^ 1 e 2, o transportador deve ter especialmente em conta as necessidades das pessoas com deficiência e das pessoas com mobilidade reduzida e dos seus acompanhantes.
