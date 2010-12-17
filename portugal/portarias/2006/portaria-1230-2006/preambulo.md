@@ -11,3 +11,7 @@ Manda o Governo, pelo Secretário de Estado da Juventude e do Desporto, em cumpr
 > Alterado pelo/a [Declaração de Rectificação n.º 3/2007 - Diário da República n.º 1/2007, Série I de 2007-01-02](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/3-2007-262285), em vigor a partir de 2006-11-16
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 239/2007 - Diário da República n.º 49/2007, Série I de 2007-03-09](https://diariodarepublica.pt/dr/detalhe/portaria/239-2007-519236), em vigor a partir de 2007-03-10
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 834/2007 - Diário da República n.º 151/2007, Série I de 2007-08-07](https://diariodarepublica.pt/dr/detalhe/portaria/834-2007-637406), em vigor a partir de 2007-05-07
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 1276/2010 - Diário da República n.º 242/2010, Série I de 2010-12-16](https://diariodarepublica.pt/dr/detalhe/portaria/1276-2010-306936), em vigor a partir de 2010-12-17
