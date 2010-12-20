@@ -8,6 +8,10 @@
 
 [Artigo 1.º — (Capacidade eleitoral activa)](artigo-0001.md)
 
+[Artigo 1.º-A — Cidadãos em serviço ou em actividade de interesse público no estrangeiro](artigo-0001-a.md)
+
+[Artigo 1.º-B — Cidadãos residentes no estrangeiro](artigo-0001-b.md)
+
 [Artigo 2.º — (Portugueses plurinacionais)](artigo-0002.md)
 
 [Artigo 3.º — (Incapacidades eleitorais)](artigo-0003.md)
@@ -194,11 +198,13 @@
 
 [Artigo 70.º-A — Voto antecipado](artigo-0070-a.md)
 
-[Artigo 70.º-B — Modo de exercício do direito de voto antecipado por militares, agentes de forças e serviços de segurança, trabalhadores dos transportes e membros que representem oficialmente selecções nacionais, organizadas por federações desportivas dotadas de estatuto de utilidade pública desportiva.](artigo-0070-b.md)
+[Artigo 70.º-B — Modo de exercício do direito de voto antecipado por razões profissionais](artigo-0070-b.md)
 
 [Artigo 70.º-C — Modo de exercício do direito de voto antecipado por doentes internados e por presos](artigo-0070-c.md)
 
 [Artigo 70.º-D — Modo de exercício do direito de voto antecipado por eleitores deslocados no estrangeiro](artigo-0070-d.md)
+
+[Artigo 70.º — Modo de exercício do direito de voto antecipado por estudantes](artigo-0070-e.md)
 
 [Artigo 71.º — (Unicidade de voto)](artigo-0071.md)
 

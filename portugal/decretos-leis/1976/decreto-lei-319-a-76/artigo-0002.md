@@ -2,4 +2,8 @@
 
 1. Os portugueses havidos também como cidadãos de outro Estado não perdem por esse facto a qualidade de cidadãos eleitores.
 
-2. Para os efeitos do n.º 1, não perdem a qualidade de cidadãos eleitores os portugueses que estejam a residir no território eleitoral à data da abertura das operações de recenseamento e que anteriormente residiam em qualquer das antigas colónias tornadas independentes, desde que se encontrem abrangidos por qualquer das disposições do Decreto-Lei n.º 308-A/75, de 24 de Junho, com o esclarecimento do despacho da Presidência do Conselho de Ministros e do Ministério da Justiça datado de 8 de Setembro e publicado no Diário do Governo, de 16 do mesmo mês de 1975.
+2 - (Revogado).
+
+> Alterado pelo/a Artigo 4.º do/a [Lei Orgânica n.º 3/2010 - Diário da República n.º 241/2010, Série I de 2010-12-15](https://diariodarepublica.pt/dr/detalhe/lei-organica/3-2010-306947), em vigor a partir de 2010-12-20
+
+> Alterado pelo/a Artigo 1.º do/a [Lei Orgânica n.º 5/2005 - Diário da República n.º 173/2005, Série I-A de 2005-09-08](https://diariodarepublica.pt/dr/detalhe/lei-organica/5-2005-142521), em vigor a partir de 2005-09-13

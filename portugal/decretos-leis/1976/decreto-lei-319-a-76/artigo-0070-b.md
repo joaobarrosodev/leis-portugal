@@ -1,8 +1,8 @@
-###### Artigo 70.º-B — Modo de exercício do direito de voto antecipado por militares, agentes de forças e serviços de segurança, trabalhadores dos transportes e membros que representem oficialmente selecções nacionais, organizadas por federações desportivas dotadas de estatuto de utilidade pública desportiva.
+###### Artigo 70.º-B — Modo de exercício do direito de voto antecipado por razões profissionais
 
-1 - Qualquer eleitor que esteja nas condições previstas nas alíneas a), b) e c) do artigo anterior pode dirigir-se ao presidente da câmara do município em cuja área se encontre recenseado, entre o 10.º e o 5.º dias anteriores ao da eleição, manifestando a sua vontade de exercer antecipadamente o direito de sufrágio.
+1 - Os eleitores que se encontrem nas condições previstas nas alíneas a), b), c), f) e g) do n.º 1 do artigo anterior podem dirigir-se ao presidente da câmara do município em cuja área se encontrem recenseados, entre o 10.º e o 5.º dia anteriores ao da eleição, manifestando a sua vontade de exercer antecipadamente o direito de sufrágio.
 
-2 - O eleitor identifica-se por forma idêntica à prevista nos n.os 1 e 2 do artigo 87.º e faz prova do impedimento invocado, apresentando documentos autenticados pelo seu superior hierárquico ou pela entidade patronal, consoante os casos.
+2 - O eleitor identifica-se pela forma prevista nos n.os 1 e 2 do artigo 87.º e faz prova do impedimento invocado através de documento assinado pelo seu superior hierárquico, pela entidade patronal ou outro que comprove suficientemente a existência do impedimento ao normal exercício do direito de voto.
 
 3 - O presidente da câmara municipal entrega ao eleitor um boletim de voto e dois sobrescritos.
 
@@ -23,6 +23,8 @@
 11 - No caso de realização de segundo sufrágio as operações referidas nos n.os 1 a 7 efectuam-se entre o 8.º e o 5.º dias anteriores ao dia da eleição.
 
 > Nota: [Artigo 3.º, Lei n.º 11/95 - Diário da República n.º 95/1995, Série I-A de 1995-04-22](https://diariodarepublica.pt/dr/detalhe/lei/11-1995-223465) A Lei n.º 11/95, de 22 de abril, aprovou em anexo, o Modelo de recibo comprovativo do exercício antecipado do direito de voto (ver infra) previsto no n.º 7 do presente artigo. Recibo comprovativo do voto antecipado Para efeitos da Lei Eleitoral para o Presidente da República se declara que ... (nome do cidadão eleitor), residente em ..., portador do bilhete de identidade n.º ..., de ... de ... de ..., inscrito na assembleia de voto (ou secção de voto) de ..., com o n.º ..., exerceu antecipadamente o seu direito de voto no dia ... de ... de ... O Presidente da Câmara Municipal de ... ... (assinatura).
+
+> Alterado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 3/2010 - Diário da República n.º 241/2010, Série I de 2010-12-15](https://diariodarepublica.pt/dr/detalhe/lei-organica/3-2010-306947), em vigor a partir de 2010-12-20
 
 > Alterado pelo/a Artigo 1.º do/a [Lei Orgânica n.º 2/2001 - Diário da República n.º 197/2001, Série I-A de 2001-08-25](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2001-515638), em vigor a partir de 2001-08-30
 
