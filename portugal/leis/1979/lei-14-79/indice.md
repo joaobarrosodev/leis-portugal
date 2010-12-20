@@ -210,9 +210,13 @@
 
 [Artigo 79.º-A — Voto antecipado](artigo-0079-a.md)
 
-[Artigo 79.º-B — Modo de exercício do direito de voto antecipado por militares, agentes de forças e serviços de segurança, trabalhadores dos transportes e membros que representem oficialmente selecções nacionais, organizadas por federações desportivas dotadas de estatuto de utilidade pública desportiva.](artigo-0079-b.md)
+[Artigo 79.º-B — Modo de exercício do direito de voto antecipado por razões profissionais](artigo-0079-b.md)
 
-[Artigo 79.º-C — Modo de exercício por doentes internados e por presos](artigo-0079-c.md)
+[Artigo 79.º-C — Modo de exercício do direito de voto antecipado por doentes internados e por presos](artigo-0079-c.md)
+
+[Artigo 79.º-D — Modo de exercício do direito de voto antecipado por eleitores deslocados no estrangeiro](artigo-0079-d.md)
+
+[Artigo 79.º-E — Modo de exercício do voto por estudantes](artigo-0079-e.md)
 
 [Artigo 80.º — Unicidade do voto](artigo-0080.md)
 
@@ -222,7 +226,7 @@
 
 [Artigo 83.º — Requisitos do exercício do direito de voto](artigo-0083.md)
 
-[Artigo 84.º — Local de exercício de sufrágio](artigo-0084.md)
+[Artigo 84.º — (Local de exercício de sufrágio)](artigo-0084.md)
 
 [Artigo 85.º — Extravio do cartão de eleitor](artigo-0085.md)
 

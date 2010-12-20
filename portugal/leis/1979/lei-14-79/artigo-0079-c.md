@@ -1,6 +1,6 @@
-###### Artigo 79.º-C — Modo de exercício por doentes internados e por presos
+###### Artigo 79.º-C — Modo de exercício do direito de voto antecipado por doentes internados e por presos
 
-1 - Qualquer eleitor que esteja nas condições previstas nas alíneas d) e e) do n.º 1 do artigo 79.º-A pode requerer ao presidente da câmara do município em que se encontre recenseado, até ao 20.º dia anterior ao da eleição, a documentação necessária ao exercício do direito de voto, enviando fotocópias autenticadas do seu bilhete de identidade e do seu cartão de eleitor e juntando documento comprovativo do impedimento invocado, passado pelo médico assistente e confirmado pela direcção do estabelecimento hospitalar, ou documento emitido pelo director do estabelecimento prisional, conforme os casos.
+1 - Os eleitores que se encontrem nas condições previstas nas alíneas d) e e) do n.º 1 do artigo 79.º-A podem requerer, por meios electrónicos ou por via postal, ao presidente da câmara do município em que se encontrem recenseados, até ao 20.º dia anterior ao da eleição, a documentação necessária ao exercício do direito de voto, enviando cópias do seu cartão de cidadão ou bilhete de identidade e cartão ou certidão de eleitor, juntando documento comprovativo do impedimento invocado, passado pelo médico assistente e confirmado pela direcção do estabelecimento hospitalar, ou documento emitido pelo director do estabelecimento prisional, conforme os casos.
 
 2 - O presidente da câmara envia, por correio registado com aviso de recepção, até ao 17.º dia anterior ao da eleição:
 
@@ -17,5 +17,7 @@ b) Ao presidente da câmara do município onde se encontrem eleitores nas condi�
 6 - O presidente da câmara pode excepcionalmente fazer-se substituir, para o efeito da diligência prevista no número anterior, por qualquer vereador do município devidamente credenciado.
 
 7 - A junta de freguesia destinatária dos votos recebidos remete-os ao presidente da mesa da assembleia de voto até à hora prevista no artigo 41.º
+
+> Alterado pelo/a Artigo 5.º do/a [Lei Orgânica n.º 3/2010 - Diário da República n.º 241/2010, Série I de 2010-12-15](https://diariodarepublica.pt/dr/detalhe/lei-organica/3-2010-306947), em vigor a partir de 2010-12-20
 
 > Aditado pelo/a Artigo 2.º do/a [Lei n.º 10/95 - Diário da República n.º 83/1995, Série I-A de 1995-04-07](https://diariodarepublica.pt/dr/detalhe/lei/10-1995-230524), em vigor a partir de 1995-04-12
