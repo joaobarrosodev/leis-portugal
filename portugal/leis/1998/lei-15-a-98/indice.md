@@ -330,9 +330,13 @@
 
 [Artigo 128.º — A quem é facultado](artigo-0128.md)
 
-[Artigo 129.º — Modo de exercício por militares, agentes das forças de segurança e trabalhadores](artigo-0129.md)
+[Artigo 129.º — Modo de exercício do direito de voto antecipado por razões profissionais](artigo-0129.md)
 
 [Artigo 130.º — Modo de exercício por doentes e por presos](artigo-0130.md)
+
+[Artigo 130.º-A — Modo de exercício do direito de voto antecipado por eleitores deslocados no estrangeiro](artigo-0130-a.md)
+
+[Artigo 130.º-B — Modo de exercício do voto por estudantes](artigo-0130-b.md)
 
 #### Secção IV — Garantias de liberdade de sufrágio
 
