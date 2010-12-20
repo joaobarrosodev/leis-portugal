@@ -304,9 +304,13 @@
 
 [Artigo 118.º — A quem é facultado](artigo-0118.md)
 
-[Artigo 119.º — Modo de exercício por militares, agentes das forças de segurança e trabalhadores](artigo-0119.md)
+[Artigo 119.º — Modo de exercício do direito de voto antecipado por razões profissionais](artigo-0119.md)
 
 [Artigo 120.º — Modo de exercício por doentes e por presos](artigo-0120.md)
+
+[Artigo 120.º-A — Modo de exercício do direito de voto antecipado por eleitores deslocados no estrangeiro](artigo-0120-a.md)
+
+[Artigo 120.º-B — Modo de exercício do voto por estudantes](artigo-0120-b.md)
 
 #### Secção IV — Garantias de liberdade do sufrágio
 
@@ -565,3 +569,5 @@
 [Artigo 226.º — Direito supletivo](artigo-0226.md)
 
 [Artigo 227.º — Norma revogatória](artigo-0227.md)
+
+[Assinatura](assinatura.md)
