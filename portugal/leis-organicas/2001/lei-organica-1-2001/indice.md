@@ -310,7 +310,7 @@
 
 [Artigo 117.º — Requisitos](anexo/artigo-0117.md)
 
-[Artigo 118.º — Modo de exercício do direito de voto antecipado por militares, agentes de forças e serviços de segurança interna, membros de delegações oficiais e de membros que representem oficialmente selecções nacionais organizadas por federações desportivas dotadas de estatuto de utilidade pública desportiva e trabalhadores dos transportes.](anexo/artigo-0118.md)
+[Artigo 118.º — Modo de exercício do direito de voto antecipado por razões profissionais](anexo/artigo-0118.md)
 
 [Artigo 119.º — Modo de exercício por doentes internados e por presos](anexo/artigo-0119.md)
 

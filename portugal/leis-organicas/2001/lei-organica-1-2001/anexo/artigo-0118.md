@@ -1,8 +1,8 @@
-###### Artigo 118.º — Modo de exercício do direito de voto antecipado por militares, agentes de forças e serviços de segurança interna, membros de delegações oficiais e de membros que representem oficialmente selecções nacionais organizadas por federações desportivas dotadas de estatuto de utilidade pública desportiva e trabalhadores dos transportes.
+###### Artigo 118.º — Modo de exercício do direito de voto antecipado por razões profissionais
 
-1 - Qualquer eleitor que esteja nas condições previstas nas alíneas a), b), c) e d) do n.º 1 do artigo anterior pode dirigir-se ao presidente da câmara do município em cuja área se encontre recenseado, entre o 10.º e o 5.º dias anteriores ao da eleição, manifestando a sua vontade de exercer antecipadamente o direito de sufrágio.
+1 - Qualquer eleitor que esteja nas condições previstas nas alíneas a), b), c), d) e g) do n.º 1 do artigo anterior pode dirigir-se ao presidente da câmara do município em cuja área se encontre recenseado, entre o 10.º e o 5.º dias anteriores ao da eleição, manifestando a sua vontade de exercer antecipadamente o direito de sufrágio.
 
-2 - O eleitor identifica-se por forma idêntica à prevista nos n.os 1 e 2 do artigo 115.º e faz prova do impedimento invocado, apresentando documentos autenticados pelo seu superior hierárquico ou pela entidade patronal, consoante os casos.
+2 - O eleitor identifica-se pela forma prevista nos n.os 1 e 2 do artigo 115.º e faz prova do impedimento invocado através de documento assinado pelo seu superior hierárquico, pela entidade patronal ou outro que comprove suficientemente a existência do impedimento ao normal exercício do direito de voto.
 
 3 - O presidente da câmara entrega ao eleitor os boletins de voto e dois sobrescritos.
 
@@ -19,3 +19,5 @@
 9 - O presidente da câmara municipal envia, pelo seguro do correio, o sobrescrito azul à mesa da assembleia de voto em que o eleitor deveria exercer o direito de sufrágio, ao cuidado da respectiva junta de freguesia, até ao 4.º dia anterior ao da realização da eleição.
 
 10 - A junta de freguesia remete os votos recebidos ao presidente da mesa da assembleia de voto até à hora prevista no n.º 1 do artigo 105.º
+
+> Alterado pelo/a Artigo 7.º do/a [Lei Orgânica n.º 3/2010 - Diário da República n.º 241/2010, Série I de 2010-12-15](https://diariodarepublica.pt/dr/detalhe/lei-organica/3-2010-306947), em vigor a partir de 2010-12-20
