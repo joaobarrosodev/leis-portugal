@@ -10,7 +10,9 @@ Ouvido o Conselho Cinegético Municipal:
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria esta zona de caça bem como a transferência de gestão são renovadas, por um período de seis anos, englobando vários terrenos cinegéticos sitos na freguesia de São João de Negrilhos, município de Aljustrel, com a área de 800 ha.
+1.º Pela presente portaria esta zona de caça bem como a transferência de gestão são renovadas, por um período de seis anos, englobando vários terrenos cinegéticos sitos na freguesia de São João de Negrilhos, município de Aljustrel, com a área de 727 ha.
+
+> Alterado pelo/a [Portaria n.º 1282/2010](https://diariodarepublica.pt/dr/detalhe/portaria/1282-2010-306943), publicado em 2010-12-16.
 
 2.º A presente portaria produz efeitos a partir do dia 9 de Agosto de 2009.
 
