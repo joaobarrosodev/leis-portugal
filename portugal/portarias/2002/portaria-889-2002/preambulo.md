@@ -8,10 +8,12 @@ Cumpridos os preceitos legais, com fundamento no disposto no n.º 8 do artigo 44
 
 Manda o Governo, pelo Ministro da Agricultura, Desenvolvimento Rural e Pesca, o seguinte:
 
-1.º Pela presente portaria é renovada, por um período de 12 anos, a concessão da zona de caça associativa de Caria (processo n.º 965-DGF), abrangendo os prédios rústicos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Caria, município de Belmonte, com uma área de 2464,80 ha.
+1.º Pela presente portaria é renovada, por um período de 12 anos, renovável automaticamente por um único e igual período, a concessão da zona de caça associativa de Caria (processo n.º 965-AFN), abrangendo os prédios rústicos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Caria, município de Belmonte, com a área de 2464,80 ha.
+
+> Alterado pelo/a [Portaria n.º 1280/2010](https://diariodarepublica.pt/dr/detalhe/portaria/1280-2010-306941), publicado em 2010-12-16.
 
 2.º A presente portaria produz efeitos a partir do dia 9 de Julho de 2002.
 
 Pelo Ministro da Agricultura, Desenvolvimento Rural e Pescas, Fernando António de Miranda Guedes Bianchi de Aguiar, Secretário de Estado do Desenvolvimento Rural, em 4 de Julho de 2002.
 
-[(ver planta no documento original)](https://files.diariodarepublica.pt/1s/2002/07/172b00/55335533.pdf)
+[(ver planta no documento original)](https://files.diariodarepublica.pt/1s/2010/12/24200/0574405745.pdf)
