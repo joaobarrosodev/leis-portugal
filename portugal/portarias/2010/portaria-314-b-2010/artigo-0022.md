@@ -22,7 +22,7 @@ e) Tarifa de aprovação de DE, a ser suportada pelos fabricantes ou pelos distr
 
 f) Tarifa de aprovação de DDIE, a ser suportada pelos fabricantes ou pelos utilizadores do sistema que submetam à SIEV, S. A., um modelo de dispositivo ou sistema para aprovação como DDIE;
 
-g) Tarifa de transacção electrónica, a ser suportada pelas concessionárias, pelas subconcessionárias ou por outras entidades que, para pagamento dos seus serviços por parte dos utentes ou clientes, aceitem o DE como meio de cobrança, por cada transacção electrónica;
+g) Tarifa de transacção electrónica, a ser suportada pelas concessionárias, pelas subconcessionárias ou por outras entidades que, para pagamento dos seus serviços por parte dos utentes ou clientes, aceitem o DE como meio de cobrança, por cada transacção electrónica agregada ou não, consoante o caso, desde que não associada a uma isenção do pagamento de taxas de portagem, nos termos do artigo 18.º-A;
 
 h) (Revogada.)
 
@@ -31,5 +31,7 @@ h) (Revogada.)
 3 - O montante das tarifas referidas no n.º 1 está sujeito a actualização anual pelo índice de preços no consumidor, sem habitação, publicado pelo Instituto Nacional de Estatística, e é fixado para 2010 nos termos previstos no anexo iii à presente portaria, da qual faz parte integrante.
 
 4 - As tarifas previstas no anexo iii foram calculadas em função dos custos previsíveis da SIEV, S. A., devendo ser revistas caso se verifique um desequilíbrio entre a estrutura de despesas e de receitas.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 1296-A/2010 - Diário da República n.º 244/2010, 1º Suplemento, Série I de 2010-12-20](https://diariodarepublica.pt/dr/detalhe/portaria/1296-a-2010-555262), em vigor a partir de 2010-12-21
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 1033-C/2010 - Diário da República n.º 194/2010, 1º Suplemento, Série I de 2010-10-06](https://diariodarepublica.pt/dr/detalhe/portaria/1033-c-2010-405304), em vigor a partir de 2010-10-07
