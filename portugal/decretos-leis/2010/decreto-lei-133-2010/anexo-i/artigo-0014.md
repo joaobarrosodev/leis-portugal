@@ -1,0 +1,3 @@
+###### Artigo 14.º — Equivalência entre suspensões não pneumáticas e pneumáticas
+
+As condições relativas à equivalência entre certas suspensões não pneumáticas e as suspensões pneumáticas do eixo motor ou dos eixos motores do veículo constam do anexo ao presente Regulamento.
