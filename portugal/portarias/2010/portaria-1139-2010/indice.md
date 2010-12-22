@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Anexação](artigo-0003.md)
 
+[Artigo 3.º-A — Acesso dos caçadores](artigo-0003-a.md)
+
 [Artigo 4.º — Efeitos da sinalização](artigo-0004.md)
 
 [Artigo 5.º — Norma revogatória](artigo-0005.md)
