@@ -14,8 +14,8 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/3b35b24a-cacc-4fe2-bc6d-4231e20b9638.0018.03/DOC_1#src.E0001)) JO L 270 de 14.12.1970, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/b132331c-7c14-4adf-80cc-de9f67fb0066.0018.03/DOC_1#src.E0001)) JO L 270 de 14.12.1970, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/3b35b24a-cacc-4fe2-bc6d-4231e20b9638.0018.03/DOC_1#src.E0002)) JO L 194 de 27.7.1999, p. 17.
+> ([^2^](http://publications.europa.eu/resource/cellar/b132331c-7c14-4adf-80cc-de9f67fb0066.0018.03/DOC_1#src.E0002)) JO L 194 de 27.7.1999, p. 17.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/3b35b24a-cacc-4fe2-bc6d-4231e20b9638.0018.03/DOC_1#src.E0003)) JO L 235 de 17.9.1996, p. 39.
+> ([^3^](http://publications.europa.eu/resource/cellar/b132331c-7c14-4adf-80cc-de9f67fb0066.0018.03/DOC_1#src.E0003)) JO L 235 de 17.9.1996, p. 39.
