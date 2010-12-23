@@ -25,3 +25,7 @@ d) Se d for igual ou superior a 1,8 m: 20 t.
 a) Se D for inferior a 2,6 m: 21 t;
 
 b) Se D for igual ou superior a 2,6 m: 24 t.
+
+5 - O peso bruto máximo por eixo dos veículos a motor e dos reboques dos veículos a motor que efectuem o transporte de material lenhoso, papel, pasta de papel e produtos cerâmicos, nos termos do n.º 4 do artigo 8.º-A, é de 12 t, com excepção do eixo da frente que não deverá ultrapassar as 7,5 t.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 133/2010 - Diário da República n.º 246/2010, Série I de 2010-12-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2010-306463), em vigor a partir de 2010-12-23

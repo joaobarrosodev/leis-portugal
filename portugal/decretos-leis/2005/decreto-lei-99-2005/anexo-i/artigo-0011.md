@@ -8,16 +8,18 @@ a) Nos automóveis pesados, a linha vertical que passa pelo centro de gravidade 
 
 b) Nos automóveis ligeiros, basta que a linha referida na alínea anterior não fique situada atrás do eixo da retaguarda.
 
-3 - As caixas dos automóveis de mercadorias e dos pesados de passageiros só podem prolongar-se além do eixo da retaguarda até uma distância igual a dois terços da distância entre eixos, podendo, nos automóveis equipados com caixas especiais e mediante autorização da Direcção-Geral de Viação, o mesmo limite ser excedido, sem prejuízo do disposto no número anterior.
+3 - As caixas dos automóveis de mercadorias e dos pesados de passageiros só podem prolongar-se além do eixo da retaguarda até uma distância igual a dois terços da distância entre eixos, podendo, nos automóveis equipados com caixas especiais e mediante autorização do Instituto da Mobilidade e dos Transportes Terrestres (IMTT, I. P.), o mesmo limite ser excedido, sem prejuízo do disposto no número anterior.
 
 4 - Nos automóveis equipados com caixas especiais, nenhuma parte do veículo pode passar além de um plano vertical paralelo à face lateral do mesmo e distando desta 1200 mm quando o veículo descreve uma curva com o ângulo de viragem máximo das rodas directrizes.
 
 5 - Nos veículos de mercadorias com caixa aberta, no caso de existirem taipais, os mesmos não podem ter altura inferior a 200 mm, devendo ficar perpendiculares ao solo quando abertos.
 
-6 - Por despacho do director-geral de Viação são fixados os valores máximos que as caixas podem exceder relativamente à largura dos rodados mais largos.
+6 - Por deliberação do conselho directivo do IMTT, I. P., são fixados os valores máximos que as caixas podem exceder relativamente à largura dos rodados mais largos.
 
 7 - Todos os acessórios móveis devem ser fixados de forma a evitar que, em caso de oscilação, passem além do contorno envolvente dos veículos.
 
 8 - Os cubos das rodas e as lanternas dos veículos de tracção animal podem sobressair até ao limite de 200 mm sobre cada uma das faces laterais.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 133/2010 - Diário da República n.º 246/2010, Série I de 2010-12-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2010-306463), em vigor a partir de 2010-12-23
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 203/2007 - Diário da República n.º 102/2007, Série I de 2007-05-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-2007-638513), em vigor a partir de 2007-05-29

@@ -30,11 +30,13 @@ b) Veículos de transporte condicionado: 2,6 m.
 
 c) Máquinas com motor de propulsão ou rebocáveis - 3 m.
 
-4 - Altura máxima dos veículos:
+4 - Estabelece-se como altura máxima dos veículos:
 
 a) Veículos a motor e seus reboques - 4 m;
 
-b) Máquinas com motor ou rebocáveis - 4,5 m.
+b) Automóveis pesados de passageiros da classe i - 4,15 m;
+
+c) Máquinas com motor ou rebocáveis - 4,5 m.
 
 5 - Nas dimensões fixadas estão compreendidas as superstruturas amovíveis e os dispositivos de carga normalizados, como contentores.
 
@@ -61,5 +63,7 @@ b) As dimensões máximas do veículo a motor e do semi-reboque considerados ind
 10 - Os conjuntos a que se refere o número anterior devem obrigatoriamente dispor de sistemas de travagem ABS, conforme o disposto no Regulamento da Homologação do Sistema de Travagem dos Automóveis e Seus Reboques, aprovado pelo Decreto-Lei n.º 195/2000, de 22 de Agosto, com a alteração conferida pelo Decreto-Lei n.º 72-E/2003, de 14 de Abril.
 
 11 - Por portaria conjunta dos membros do Governo responsáveis pelas áreas da administração interna e dos transportes pode ser restringida a circulação dos conjuntos a que se refere o número anterior nas vias em que devido ao seu traçado a circulação destes conjuntos não se mostre adequada, bem como nos períodos de maior intensidade de trânsito.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 133/2010 - Diário da República n.º 246/2010, Série I de 2010-12-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2010-306463), em vigor a partir de 2010-12-23
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 203/2007 - Diário da República n.º 102/2007, Série I de 2007-05-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-2007-638513), em vigor a partir de 2007-05-29
