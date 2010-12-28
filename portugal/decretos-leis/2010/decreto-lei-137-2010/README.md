@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 137/2010
+
+Aprova um conjunto de medidas adicionais de redução de despesa com vista à consolidação orçamental prevista no Programa
+
+- Identificador: `pt:dre:306615:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2010-34469975)
+- Registo no leis-portugal: `data/portugal/decretos-leis/2010/decreto-lei-137-2010.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2010-12-28 | Decreto-Lei n.º 137/2010 |
