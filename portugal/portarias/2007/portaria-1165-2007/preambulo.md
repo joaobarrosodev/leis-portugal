@@ -84,6 +84,8 @@ Segundas vias, renovações e cedência de alvarás
 
 Pela emissão unitária de segundas vias de quaisquer autorizações, licenças e alvarás há lugar ao pagamento, à PSP, de uma taxa correspondente a 50 % do valor devido pela prática do acto originário, com excepção das previstas nos artigos 5.º e 13.º do presente Regulamento, as quais dão lugar ao pagamento de montante igual ao devido pela primeira emissão.»
 
-3.º
+3.º - (Revogado.)
 
-O anexo iii da tabela relativa às taxas para o Fundo de Fiscalização de Explosivos e Armamento a que se refere o n.º 4.º da [Portaria n.º 637/2005](https://diariodarepublica.pt/dr/detalhe/portaria/637-2005-240612), de 4 de Agosto, alterado pela [Portaria n.º 1148/2005](https://diariodarepublica.pt/dr/detalhe/portaria/1148-2005-582997), de 9 de Novembro, passa a ter a seguinte redacção:
+> Alterado pelo/a [Portaria n.º 1307/2010](https://diariodarepublica.pt/dr/detalhe/portaria/1307-2010-306471), publicado em 2010-12-23.
+
+O Secretário de Estado Adjunto e da Administração Interna, José Manuel dos Santos de Magalhães, em 31 de Agosto de 2007.

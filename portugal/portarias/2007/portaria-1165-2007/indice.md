@@ -2,8 +2,6 @@
 
 [preambulo](preambulo.md)
 
-[ANEXO III — (a que se refere o n.º 4)](anexo-iii/anexo.md)
-
 [Anexo I — (frente)](anexo-i/anexo.md)
 
 [Anexo II — (frente)](anexo-ii/anexo.md)
