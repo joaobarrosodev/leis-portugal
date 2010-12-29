@@ -176,7 +176,7 @@
 
 [Artigo 78.º — Incompatibilidades](estatuto-da-aposentacao/artigo-0078.md)
 
-[Artigo 79.º — Cumulação de remunerações](estatuto-da-aposentacao/artigo-0079.md)
+[Artigo 79.º — Cumulação de pensão e remuneração](estatuto-da-aposentacao/artigo-0079.md)
 
 [Artigo 80.º — Nova aposentação e revisão da pensão](estatuto-da-aposentacao/artigo-0080.md)
 
