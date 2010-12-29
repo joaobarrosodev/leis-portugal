@@ -7,3 +7,5 @@
 3 - O ICS submete os processos à apreciação da AACS no prazo de 45 dias após o termo do prazo de apresentação das candidaturas ou após o saneamento dos processos, ou no prazo de 7 dias após a recepção e saneamento, consoante se trate, respectivamente, de licenciamento ou de autorização de serviços de programas.
 
 4 - A AACS delibera no prazo de 60 ou de 15 dias, consoante se trate, respectivamente, de licenciamento ou de autorização de serviços de programas.
+
+> Revogado pelo/a Artigo 88.º do/a [Lei n.º 54/2010 - Diário da República n.º 248/2010, Série I de 2010-12-24](https://diariodarepublica.pt/dr/detalhe/lei/54-2010-306576), em vigor a partir de 2010-12-29

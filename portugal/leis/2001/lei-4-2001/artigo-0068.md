@@ -10,4 +10,6 @@ c) De (euro) 3000 a (euro) 15000, quando cometida por rádios de cobertura local
 
 d) De 2000000$00 a 20000000$00, a inobservância do disposto nos n.os 3 e 4 do artigo 7.º, nos n.os 1 e 2 do artigo 19.º, no artigo 30.º, nos n.os 1 e 2 do artigo 35.º, nos artigos 39.º e 40.º, no n.º 1 do artigo 41.º, no n.º 3 do artigo 71.º, a violação das obrigações de comunicação a que se referem o n.º 2 do artigo 7.º e o n.º 1 do artigo 18.º, a denegação do direito previsto no n.º 1 do artigo 59.º, assim como a violação dos limites máximos de potência de emissão fixados nos respectivos actos de licenciamento técnico.
 
+> Revogado pelo/a Artigo 88.º do/a [Lei n.º 54/2010 - Diário da República n.º 248/2010, Série I de 2010-12-24](https://diariodarepublica.pt/dr/detalhe/lei/54-2010-306576), em vigor a partir de 2010-12-29
+
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 7/2006 - Diário da República n.º 45/2006, Série I-A de 2006-03-03](https://diariodarepublica.pt/dr/detalhe/lei/7-2006-693066), em vigor a partir de 2006-03-08

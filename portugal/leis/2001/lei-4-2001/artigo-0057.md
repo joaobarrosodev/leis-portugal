@@ -9,3 +9,5 @@
 4 - Ao direito de réplica política são aplicáveis, com as devidas adaptações, os procedimentos previstos na presente lei para o exercício do direito de resposta.
 
 5 - Para efeitos do presente artigo, só se consideram as declarações de política geral ou sectorial feitas pelo Governo em seu nome e como tal identificáveis, não relevando, nomeadamente, as declarações de membros do Governo sobre assuntos relativos à gestão dos respectivos departamentos.
+
+> Revogado pelo/a Artigo 88.º do/a [Lei n.º 54/2010 - Diário da República n.º 248/2010, Série I de 2010-12-24](https://diariodarepublica.pt/dr/detalhe/lei/54-2010-306576), em vigor a partir de 2010-12-29

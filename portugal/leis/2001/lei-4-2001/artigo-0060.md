@@ -9,3 +9,5 @@
 4 - O conteúdo da resposta ou da rectificação é limitado pela relação directa e útil com as referências que as tiverem provocado, não podendo exceder 300 palavras, ou o número de palavras da intervenção que lhe deu origem, se for superior.
 
 5 - A resposta ou a rectificação não podem conter expressões desproporcionadamente desprimorosas ou que envolvam responsabilidade criminal ou civil, na qual só o autor da resposta ou da rectificação incorre.
+
+> Revogado pelo/a Artigo 88.º do/a [Lei n.º 54/2010 - Diário da República n.º 248/2010, Série I de 2010-12-24](https://diariodarepublica.pt/dr/detalhe/lei/54-2010-306576), em vigor a partir de 2010-12-29

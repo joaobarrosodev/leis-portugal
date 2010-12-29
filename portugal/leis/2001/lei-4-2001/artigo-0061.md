@@ -11,3 +11,5 @@
 5 - Só é admitida prova documental, sendo todos os documentos juntos com o requerimento inicial e com a contestação.
 
 6 - No caso de procedência do pedido, o serviço de programas emite a resposta ou a rectificação no prazo fixado no n.º 1 do artigo seguinte, acompanhada da menção de que é efectuada por decisão judicial ou da AACS.
+
+> Revogado pelo/a Artigo 88.º do/a [Lei n.º 54/2010 - Diário da República n.º 248/2010, Série I de 2010-12-24](https://diariodarepublica.pt/dr/detalhe/lei/54-2010-306576), em vigor a partir de 2010-12-29

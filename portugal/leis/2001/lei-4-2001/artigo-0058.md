@@ -9,3 +9,5 @@
 4 - O direito de resposta e o de rectificação ficam prejudicados se, com a concordância expressa do interessado, o responsável pelo respectivo serviço de programas tiver corrigido ou esclarecido o texto em questão, ou lhe tiver facultado outro meio de expor eficazmente a sua posição.
 
 5 - O direito de resposta e o de rectificação são independentes de procedimento criminal pelo facto da emissão, bem como do direito à indemnização pelos danos por ela causados.
+
+> Revogado pelo/a Artigo 88.º do/a [Lei n.º 54/2010 - Diário da República n.º 248/2010, Série I de 2010-12-24](https://diariodarepublica.pt/dr/detalhe/lei/54-2010-306576), em vigor a partir de 2010-12-29

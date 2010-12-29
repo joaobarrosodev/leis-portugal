@@ -7,3 +7,5 @@
 3 - No caso de emissões não consentidas, responde quem tiver determinado a respectiva transmissão.
 
 4 - Os técnicos ao serviço dos operadores radiofónicos não são responsáveis pelas emissões a que derem o seu contributo profissional, se não lhes for exigível a consciência do carácter criminoso do seu acto.
+
+> Revogado pelo/a Artigo 88.º do/a [Lei n.º 54/2010 - Diário da República n.º 248/2010, Série I de 2010-12-24](https://diariodarepublica.pt/dr/detalhe/lei/54-2010-306576), em vigor a partir de 2010-12-29

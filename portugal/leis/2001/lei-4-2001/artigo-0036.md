@@ -9,3 +9,5 @@
 4 - O exercício do direito à informação sobre acontecimentos desportivos, nomeadamente através do seu relato ou comentário radiofónico, não pode ser limitado ou condicionado pela exigência de quaisquer contrapartidas financeiras, salvo as que se destinem a suportar os custos resultantes da disponibilização de meios técnicos ou humanos para o efeito requeridos.
 
 5 - O disposto no número anterior aplica-se aos operadores radiofónicos licenciados ou autorizados por direito estrangeiro, desde que igual tratamento seja conferido aos operadores nacionais pela legislação ou autoridades a que estejam sujeitos, em acontecimentos desportivos de natureza semelhante.
+
+> Revogado pelo/a Artigo 88.º do/a [Lei n.º 54/2010 - Diário da República n.º 248/2010, Série I de 2010-12-24](https://diariodarepublica.pt/dr/detalhe/lei/54-2010-306576), em vigor a partir de 2010-12-29

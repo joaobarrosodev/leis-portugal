@@ -7,3 +7,5 @@
 3 - Para efeitos do n.º 1, considera-se existir controlo da empresa quando se verifique a possibilidade do exercício, isolado ou conjunto, e tendo em conta as circunstâncias de facto e de direito, de uma influência determinante sobre a sua actividade, designadamente através da existência de direitos de disposição sobre qualquer parte dos respectivos activos ou que confiram o poder de determinar a composição ou decisões dos órgãos da empresa.
 
 4 - O regime estabelecido nos números anteriores é aplicável, com as necessárias adaptações, à fusão de cooperativas, devendo a AACS, caso estejam reunidos os pressupostos para a realização da operação, promover as respectivas alterações ao título de habilitação para o exercício da actividade.
+
+> Revogado pelo/a Artigo 88.º do/a [Lei n.º 54/2010 - Diário da República n.º 248/2010, Série I de 2010-12-24](https://diariodarepublica.pt/dr/detalhe/lei/54-2010-306576), em vigor a partir de 2010-12-29

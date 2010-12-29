@@ -19,3 +19,5 @@ d) Dez minutos por outras entidades que tenham direito de antena atribuído por 
 5 - Os responsáveis pela programação devem organizar, com a colaboração dos titulares do direito de antena e de acordo com a presente lei, planos gerais da respectiva utilização.
 
 6 - Na impossibilidade insanável de acordo sobre os planos referidos no número anterior e a requerimento dos interessados, cabe a arbitragem à AACS.
+
+> Revogado pelo/a Artigo 88.º do/a [Lei n.º 54/2010 - Diário da República n.º 248/2010, Série I de 2010-12-24](https://diariodarepublica.pt/dr/detalhe/lei/54-2010-306576), em vigor a partir de 2010-12-29

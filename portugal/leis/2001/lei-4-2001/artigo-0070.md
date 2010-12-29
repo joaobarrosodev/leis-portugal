@@ -13,3 +13,5 @@ d) A realização de emissões em cadeia não autorizadas nos termos da presente
 e) A reincidência em comportamento que tenha determinado a aplicação de medida de suspensão da licença ou autorização ou, independentemente do facto que lhe deu origem, a aplicação de duas medidas de suspensão no prazo de três anos;
 
 f) A falência do operador radiofónico.
+
+> Revogado pelo/a Artigo 88.º do/a [Lei n.º 54/2010 - Diário da República n.º 248/2010, Série I de 2010-12-24](https://diariodarepublica.pt/dr/detalhe/lei/54-2010-306576), em vigor a partir de 2010-12-29

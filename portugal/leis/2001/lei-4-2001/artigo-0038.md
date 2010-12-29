@@ -7,3 +7,5 @@
 3 - As alterações introduzidas no estatuto editorial seguem os termos do disposto no número anterior.
 
 4 - No caso de serviços de programas que já tenham iniciado as suas emissões, o prazo referido no n.º 2 conta-se a partir da data da entrada em vigor da presente lei.
+
+> Revogado pelo/a Artigo 88.º do/a [Lei n.º 54/2010 - Diário da República n.º 248/2010, Série I de 2010-12-24](https://diariodarepublica.pt/dr/detalhe/lei/54-2010-306576), em vigor a partir de 2010-12-29

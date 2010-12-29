@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 88.º do/a [Lei n.º 54/2010 - Diário da República n.º 248/2010, Série I de 2010-12-24](https://diariodarepublica.pt/dr/detalhe/lei/54-2010-306576), em vigor a partir de 2010-12-29
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Definições](artigo-0002.md)
@@ -32,7 +34,11 @@
 
 ### Capítulo II — Acesso à actividade
 
+> Revogado pelo/a Artigo 88.º do/a [Lei n.º 54/2010 - Diário da República n.º 248/2010, Série I de 2010-12-24](https://diariodarepublica.pt/dr/detalhe/lei/54-2010-306576), em vigor a partir de 2010-12-29
+
 #### Secção I — Regras comuns
+
+> Revogado pelo/a Artigo 88.º do/a [Lei n.º 54/2010 - Diário da República n.º 248/2010, Série I de 2010-12-24](https://diariodarepublica.pt/dr/detalhe/lei/54-2010-306576), em vigor a partir de 2010-12-29
 
 [Artigo 14.º — Modalidades de acesso](artigo-0014.md)
 
@@ -52,17 +58,25 @@
 
 #### Secção II — Radiodifusão digital terrestre
 
+> Revogado pelo/a Artigo 88.º do/a [Lei n.º 54/2010 - Diário da República n.º 248/2010, Série I de 2010-12-24](https://diariodarepublica.pt/dr/detalhe/lei/54-2010-306576), em vigor a partir de 2010-12-29
+
 [Artigo 22.º — Emissões digitais](artigo-0022.md)
 
 #### Secção III — Radiodifusão analógica
 
+> Revogado pelo/a Artigo 88.º do/a [Lei n.º 54/2010 - Diário da República n.º 248/2010, Série I de 2010-12-24](https://diariodarepublica.pt/dr/detalhe/lei/54-2010-306576), em vigor a partir de 2010-12-29
+
 ##### Subsecção I — Ondas radioeléctricas
+
+> Revogado pelo/a Artigo 88.º do/a [Lei n.º 54/2010 - Diário da República n.º 248/2010, Série I de 2010-12-24](https://diariodarepublica.pt/dr/detalhe/lei/54-2010-306576), em vigor a partir de 2010-12-29
 
 [Artigo 23.º — Radiodifusão em ondas quilométricas e decamétricas](artigo-0023.md)
 
 [Artigo 24.º — Radiodifusão em ondas hectométricas e métricas](artigo-0024.md)
 
 ##### Subsecção II — Concurso público
+
+> Revogado pelo/a Artigo 88.º do/a [Lei n.º 54/2010 - Diário da República n.º 248/2010, Série I de 2010-12-24](https://diariodarepublica.pt/dr/detalhe/lei/54-2010-306576), em vigor a partir de 2010-12-29
 
 [Artigo 25.º — Abertura do concurso](artigo-0025.md)
 
@@ -78,17 +92,25 @@
 
 ##### Subsecção III — Conversão de serviços de programas
 
+> Revogado pelo/a Artigo 88.º do/a [Lei n.º 54/2010 - Diário da República n.º 248/2010, Série I de 2010-12-24](https://diariodarepublica.pt/dr/detalhe/lei/54-2010-306576), em vigor a partir de 2010-12-29
+
 [Artigo 31.º — Alteração da classificação](artigo-0031.md)
 
 [Artigo 32.º — Processo](artigo-0032.md)
 
 #### Secção IV — Actividade de radiodifusão via satélite e por cabo
 
+> Revogado pelo/a Artigo 88.º do/a [Lei n.º 54/2010 - Diário da República n.º 248/2010, Série I de 2010-12-24](https://diariodarepublica.pt/dr/detalhe/lei/54-2010-306576), em vigor a partir de 2010-12-29
+
 [Artigo 33.º — Autorização](artigo-0033.md)
 
 ### Capítulo III — Programação
 
+> Revogado pelo/a Artigo 88.º do/a [Lei n.º 54/2010 - Diário da República n.º 248/2010, Série I de 2010-12-24](https://diariodarepublica.pt/dr/detalhe/lei/54-2010-306576), em vigor a partir de 2010-12-29
+
 #### Secção I — Liberdade de programação e de informação
+
+> Revogado pelo/a Artigo 88.º do/a [Lei n.º 54/2010 - Diário da República n.º 248/2010, Série I de 2010-12-24](https://diariodarepublica.pt/dr/detalhe/lei/54-2010-306576), em vigor a partir de 2010-12-29
 
 [Artigo 34.º — Autonomia dos operadores](artigo-0034.md)
 
@@ -97,6 +119,8 @@
 [Artigo 36.º — Direito à informação](artigo-0036.md)
 
 #### Secção II — Obrigações dos operadores
+
+> Revogado pelo/a Artigo 88.º do/a [Lei n.º 54/2010 - Diário da República n.º 248/2010, Série I de 2010-12-24](https://diariodarepublica.pt/dr/detalhe/lei/54-2010-306576), em vigor a partir de 2010-12-29
 
 [Artigo 37.º — Responsável pelo conteúdo das emissões](artigo-0037.md)
 
@@ -115,6 +139,8 @@
 [Artigo 44.º — Publicidade](artigo-0044.md)
 
 #### Secção III — Música portuguesa
+
+> Revogado pelo/a Artigo 88.º do/a [Lei n.º 54/2010 - Diário da República n.º 248/2010, Série I de 2010-12-24](https://diariodarepublica.pt/dr/detalhe/lei/54-2010-306576), em vigor a partir de 2010-12-29
 
 > Aditado pelo/a Artigo 2.º do/a [Lei n.º 7/2006 - Diário da República n.º 45/2006, Série I-A de 2006-03-03](https://diariodarepublica.pt/dr/detalhe/lei/7-2006-693066), em vigor a partir de 2006-03-08
 
@@ -136,6 +162,8 @@
 
 ### Capítulo IV — Serviço público
 
+> Revogado pelo/a Artigo 88.º do/a [Lei n.º 54/2010 - Diário da República n.º 248/2010, Série I de 2010-12-24](https://diariodarepublica.pt/dr/detalhe/lei/54-2010-306576), em vigor a partir de 2010-12-29
+
 [Artigo 45.º — Âmbito da concessão](artigo-0045.md)
 
 [Artigo 46.º — Concessionária do serviço público](artigo-0046.md)
@@ -152,7 +180,11 @@
 
 ### Capítulo V — Direitos de antena e de resposta ou réplica política
 
+> Revogado pelo/a Artigo 88.º do/a [Lei n.º 54/2010 - Diário da República n.º 248/2010, Série I de 2010-12-24](https://diariodarepublica.pt/dr/detalhe/lei/54-2010-306576), em vigor a partir de 2010-12-29
+
 #### Secção I — Direito de antena
+
+> Revogado pelo/a Artigo 88.º do/a [Lei n.º 54/2010 - Diário da República n.º 248/2010, Série I de 2010-12-24](https://diariodarepublica.pt/dr/detalhe/lei/54-2010-306576), em vigor a partir de 2010-12-29
 
 [Artigo 52.º — Acesso ao direito de antena](artigo-0052.md)
 
@@ -166,9 +198,13 @@
 
 #### Secção II — Direito de resposta ou réplica política
 
+> Revogado pelo/a Artigo 88.º do/a [Lei n.º 54/2010 - Diário da República n.º 248/2010, Série I de 2010-12-24](https://diariodarepublica.pt/dr/detalhe/lei/54-2010-306576), em vigor a partir de 2010-12-29
+
 [Artigo 57.º — Direito de réplica política dos partidos da oposição](artigo-0057.md)
 
 ### Capítulo VI — Direitos de resposta e de rectificação
+
+> Revogado pelo/a Artigo 88.º do/a [Lei n.º 54/2010 - Diário da República n.º 248/2010, Série I de 2010-12-24](https://diariodarepublica.pt/dr/detalhe/lei/54-2010-306576), em vigor a partir de 2010-12-29
 
 [Artigo 58.º — Pressupostos dos direitos de resposta e de rectificação](artigo-0058.md)
 
@@ -182,7 +218,11 @@
 
 ### Capítulo VII — Normas sancionatórias
 
+> Revogado pelo/a Artigo 88.º do/a [Lei n.º 54/2010 - Diário da República n.º 248/2010, Série I de 2010-12-24](https://diariodarepublica.pt/dr/detalhe/lei/54-2010-306576), em vigor a partir de 2010-12-29
+
 #### Secção I — Formas de responsabilidade
+
+> Revogado pelo/a Artigo 88.º do/a [Lei n.º 54/2010 - Diário da República n.º 248/2010, Série I de 2010-12-24](https://diariodarepublica.pt/dr/detalhe/lei/54-2010-306576), em vigor a partir de 2010-12-29
 
 [Artigo 63.º — Responsabilidade civil](artigo-0063.md)
 
@@ -206,6 +246,8 @@
 
 #### Secção II — Disposições especiais de processo
 
+> Revogado pelo/a Artigo 88.º do/a [Lei n.º 54/2010 - Diário da República n.º 248/2010, Série I de 2010-12-24](https://diariodarepublica.pt/dr/detalhe/lei/54-2010-306576), em vigor a partir de 2010-12-29
+
 [Artigo 73.º — Forma do processo](artigo-0073.md)
 
 [Artigo 74.º — Competência territorial](artigo-0074.md)
@@ -216,9 +258,13 @@
 
 ### Capítulo VIII — Conservação do património radiofónico
 
+> Revogado pelo/a Artigo 88.º do/a [Lei n.º 54/2010 - Diário da República n.º 248/2010, Série I de 2010-12-24](https://diariodarepublica.pt/dr/detalhe/lei/54-2010-306576), em vigor a partir de 2010-12-29
+
 [Artigo 77.º — Registos de interesse público](artigo-0077.md)
 
 ### Capítulo IX — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 88.º do/a [Lei n.º 54/2010 - Diário da República n.º 248/2010, Série I de 2010-12-24](https://diariodarepublica.pt/dr/detalhe/lei/54-2010-306576), em vigor a partir de 2010-12-29
 
 [Artigo 78.º — Contagem dos tempos de emissão](artigo-0078.md)
 
