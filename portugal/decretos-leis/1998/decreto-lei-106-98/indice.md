@@ -91,3 +91,5 @@
 [Artigo 39.º — Responsabilidade](artigo-0039.md)
 
 [Artigo 40.º — Revogação](artigo-0040.md)
+
+[Assinatura](assinatura.md)
