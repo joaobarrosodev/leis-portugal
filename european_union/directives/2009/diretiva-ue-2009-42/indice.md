@@ -22,6 +22,12 @@
 
 [Artigo 10.º — Procedimento de comité](artigo-0010.md)
 
+[Artigo 10.ºA — Exercício da delegação](artigo-0010-a.md)
+
+[Artigo 10.ºB — Revogação da delegação](artigo-0010-b.md)
+
+[Artigo 10.°C — Objecções aos actos delegados](artigo-0010-c.md)
+
 [Artigo 11.º — Comunicação das disposições nacionais](artigo-0011.md)
 
 [Artigo 12.º — Revogação](artigo-0012.md)
@@ -78,16 +84,16 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/09302441-2c9a-4776-8f15-5270e90ab5ae.0018.03/DOC_1#src.E0001)) Parecer do Parlamento Europeu de 21 de Outubro de 2008 (ainda não publicado no Jornal Oficial) e Decisão do Conselho de 23 de Abril de 2009.
+> ([^1^](http://publications.europa.eu/resource/cellar/d58e6f2e-18d3-422c-8ed2-9f8d9a415fcb.0018.03/DOC_1#src.E0001)) Parecer do Parlamento Europeu de 21 de Outubro de 2008 (ainda não publicado no Jornal Oficial) e Decisão do Conselho de 23 de Abril de 2009.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/09302441-2c9a-4776-8f15-5270e90ab5ae.0018.03/DOC_1#src.E0002)) JO L 320 de 30.12.1995, p. 25.
+> ([^2^](http://publications.europa.eu/resource/cellar/d58e6f2e-18d3-422c-8ed2-9f8d9a415fcb.0018.03/DOC_1#src.E0002)) JO L 320 de 30.12.1995, p. 25.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/09302441-2c9a-4776-8f15-5270e90ab5ae.0018.03/DOC_1#src.E0003)) Ver parte A do anexo IX.
+> ([^3^](http://publications.europa.eu/resource/cellar/d58e6f2e-18d3-422c-8ed2-9f8d9a415fcb.0018.03/DOC_1#src.E0003)) Ver parte A do anexo IX.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/09302441-2c9a-4776-8f15-5270e90ab5ae.0018.03/DOC_1#src.E0004)) JO L 184 de 17.7.1999, p. 23.
+> ([^4^](http://publications.europa.eu/resource/cellar/d58e6f2e-18d3-422c-8ed2-9f8d9a415fcb.0018.03/DOC_1#src.E0004)) JO L 184 de 17.7.1999, p. 23.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/09302441-2c9a-4776-8f15-5270e90ab5ae.0018.03/DOC_1#src.E0005)) JO L 87 de 31.3.2009, p. 164.
+> ([^5^](http://publications.europa.eu/resource/cellar/d58e6f2e-18d3-422c-8ed2-9f8d9a415fcb.0018.03/DOC_1#src.E0005)) JO L 87 de 31.3.2009, p. 164.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/09302441-2c9a-4776-8f15-5270e90ab5ae.0018.03/DOC_1#src.E0009)) A versão actualmente em vigor é a estabelecida no Regulamento (CE) n.º 1833/2006 da Comissão, de 13 de Dezembro de 2006, relativo à nomenclatura dos países e territórios para as estatísticas do comércio externo da Comunidade e do comércio entre os seus Estados-Membros (JO L 354 de 14.12.2006, p. 19).
+> ([^6^](http://publications.europa.eu/resource/cellar/d58e6f2e-18d3-422c-8ed2-9f8d9a415fcb.0018.03/DOC_1#src.E0009)) A versão actualmente em vigor é a estabelecida no Regulamento (CE) n.º 1833/2006 da Comissão, de 13 de Dezembro de 2006, relativo à nomenclatura dos países e territórios para as estatísticas do comércio externo da Comunidade e do comércio entre os seus Estados-Membros (JO L 354 de 14.12.2006, p. 19).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/09302441-2c9a-4776-8f15-5270e90ab5ae.0018.03/DOC_1#src.E0010)) A versão actualmente em vigor é a estabelecida no Regulamento (CE) n.º 1833/2006 da Comissão, de 13 de Dezembro de 2006, relativo à nomenclatura dos países e territórios para as estatísticas do comércio externo da Comunidade e do comércio entre os seus Estados-Membros (JO L 354 de 14.12.2006, p. 19)."
+> ([^7^](http://publications.europa.eu/resource/cellar/d58e6f2e-18d3-422c-8ed2-9f8d9a415fcb.0018.03/DOC_1#src.E0010)) A versão actualmente em vigor é a estabelecida no Regulamento (CE) n.º 1833/2006 da Comissão, de 13 de Dezembro de 2006, relativo à nomenclatura dos países e territórios para as estatísticas do comércio externo da Comunidade e do comércio entre os seus Estados-Membros (JO L 354 de 14.12.2006, p. 19)."

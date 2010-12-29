@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2009-06-06 | Directiva 2009/42/CE do Parlamento Europeu e do Conselho, de 6 de Maio de 2009 |
 | 2010-04-16 | DECISÃO DA COMISSÃO de 14 de Abril de 2010 |
+| 2010-12-29 | REGULAMENTO (UE) N. o 1090/2010 |

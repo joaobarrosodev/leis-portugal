@@ -2,7 +2,7 @@
 
 1. Para efeitos da presente directiva, a Comissão elabora uma lista de portos, codificados e classificados por país e por zonas costeiras marítimas.
 
-Essas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, completando-a, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 10.º
+A Comissão pode adoptar essas medidas através de actos delegados nos termos do artigo 10.º-A e nas condições estabelecidas nos artigos 10.º-B e 10.º-C..
 
 2. Cada Estado-Membro deve seleccionar os portos da lista referida no n.º 1 que lidem anualmente com mais de um milhão de toneladas de mercadorias ou registem mais de 200 000 movimentos de passageiros.
 

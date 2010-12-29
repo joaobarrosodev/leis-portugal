@@ -14,4 +14,4 @@ Podem ser excluídos da recolha de dados os navios de arqueação bruta inferior
 
 4. A Comissão adapta as características da recolha de dados e o conteúdo dos anexos I a VIII às evoluções económica e técnica, desde que esta adaptação não implique um aumento significativo dos custos para os Estados-Membros nem do encargo que recai sobre os inquiridos.
 
-Essas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, completando-a, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 10.º
+A Comissão pode adoptar essas medidas através de actos delegados nos termos do artigo 10.º-A e nas condições estabelecidas nos artigos 10.º-B e 10.º-C..

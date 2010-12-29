@@ -1,6 +1,6 @@
 ###### Artigo 7.º — Transmissão dos resultados da recolha de dados
 
-1. Os Estados-Membros transmitem à Comissão (Eurostat) os resultados da recolha de dados referidos no artigo 3.º, incluindo os dados declarados confidenciais pelos Estados-Membros por força da legislação ou de práticas nacionais relativas à confidencialidade estatística, nos termos do Regulamento (CE) n.º 223/2009 do Parlamento Europeu e do Conselho, de 11 de Março de 2009, relativo às Estatísticas Europeias ([^5^](http://publications.europa.eu/resource/cellar/09302441-2c9a-4776-8f15-5270e90ab5ae.0018.03/DOC_1#E0005)).
+1. Os Estados-Membros transmitem à Comissão (Eurostat) os resultados da recolha de dados referidos no artigo 3.º, incluindo os dados declarados confidenciais pelos Estados-Membros por força da legislação ou de práticas nacionais relativas à confidencialidade estatística, nos termos do Regulamento (CE) n.º 223/2009 do Parlamento Europeu e do Conselho, de 11 de Março de 2009, relativo às Estatísticas Europeias ([^5^](http://publications.europa.eu/resource/cellar/d58e6f2e-18d3-422c-8ed2-9f8d9a415fcb.0018.03/DOC_1#E0005)).
 
 2. Os resultados são transmitidos de acordo com a estrutura dos conjuntos de dados estatísticos definida no anexo VIII. As regras técnicas de transmissão dos resultados são fixadas pelo procedimento de gestão a que se refere o n.º 2 do artigo 10.º
 

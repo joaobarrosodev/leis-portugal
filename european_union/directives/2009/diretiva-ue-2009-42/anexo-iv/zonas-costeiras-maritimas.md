@@ -1,6 +1,6 @@
 ### ZONAS COSTEIRAS MARÍTIMAS
 
-A nomenclatura a utilizar é a Geonomenclatura (nomenclatura de países e territórios para as estatísticas do comércio externo da Comunidade e do comércio entre os seus Estados-Membros) ([^6^](http://publications.europa.eu/resource/cellar/09302441-2c9a-4776-8f15-5270e90ab5ae.0018.03/DOC_1#E0009)) em vigor no ano ao qual os dados se referirem.
+A nomenclatura a utilizar é a Geonomenclatura (nomenclatura de países e territórios para as estatísticas do comércio externo da Comunidade e do comércio entre os seus Estados-Membros) ([^6^](http://publications.europa.eu/resource/cellar/d58e6f2e-18d3-422c-8ed2-9f8d9a415fcb.0018.03/DOC_1#E0009)) em vigor no ano ao qual os dados se referirem.
 
 O código é constituído por quatro caracteres: os dois caracteres alfabéticos do código ISO de base de cada país da nomenclatura acima referida, seguidos de dois zeros (código GR00 para a Grécia, por exemplo), excepto para os países que estão divididos em várias zonas costeiras marítimas, que serão caracterizadas por um quarto carácter diferente de zero (de 1 a 7), como indicado a seguir:
 

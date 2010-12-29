@@ -4,4 +4,4 @@ Os métodos de recolha de dados devem ser elaborados por forma a que os dados es
 
 A Comissão aprova as normas de exactidão.
 
-Essas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, completando-a, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 10.º
+A Comissão pode adoptar essas medidas através de actos delegados nos termos do artigo 10.º-A e nas condições estabelecidas nos artigos 10.º-B e 10.º-C..
