@@ -12,6 +12,8 @@
 
 [Artigo 5.º — Entrada em vigor](artigo-0005.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — Bases da concessão do eixo ferroviário norte-sul
 
 [Base I — Objecto da concessão](anexo/base-i.md)
@@ -19,6 +21,8 @@
 [Base II — Outras actividades do concessionário](anexo/base-ii.md)
 
 [Base III — Prazo da concessão](anexo/base-iii.md)
+
+[Base III-A — Contrapartida em caso de não denúncia](anexo/base-iii-a.md)
 
 [Base IV — Prestações de serviço público](anexo/base-iv.md)
 
@@ -30,7 +34,9 @@
 
 [Base VIII — Tarifas pela utilização da infra-estrutura e outros pagamentos](anexo/base-viii.md)
 
-[Base IX — Tarifário](anexo/base-ix.md)
+[Base IX — Regime tarifário base](anexo/base-ix.md)
+
+[Base IX-A — Regime tarifário facultativo](anexo/base-ix-a.md)
 
 [Base X — Exclusividade](anexo/base-x.md)
 

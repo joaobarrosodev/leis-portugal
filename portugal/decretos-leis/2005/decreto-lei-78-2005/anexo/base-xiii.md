@@ -7,3 +7,5 @@
 3 - O contrato de concessão deve prever a aceitação clara e irretratável do concessionário quanto à transferência da propriedade do material circulante para a entidade locadora ou outra entidade a ser indicada pelo concedente.
 
 4 - Caso a implementação da estrutura de locação ou outra estrutura alternativa não ocorra até 30 de Junho de 2006, o Estado ou entidade por este a designar adquirirá o material circulante, nos termos a definir no contrato de concessão.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 138-B/2010 - Diário da República n.º 250/2010, 1º Suplemento, Série I de 2010-12-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-b-2010-666881), em vigor a partir de 2010-12-29

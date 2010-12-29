@@ -6,7 +6,7 @@
 
 3 - As acções representativas do capital social do concessionário são obrigatoriamente nominativas e só podem ser transmitidas entre accionistas ou a terceiros, ou oneradas em favor dos mesmos, mediante autorização do concedente.
 
-4 - Considera-se tacitamente autorizada a oneração de acções em favor das instituições financeiras referidas no contrato de concessão, nos precisos termos aí estabelecidos e até a alienação do material circulante pelo concessionário nos termos previstos na base XIII.
+4 - Considera-se tacitamente autorizada a oneração de acções em favor das instituições financeiras referidas no contrato de concessão, nos precisos termos estabelecidos nesse contrato e nos correspondentes acordos de financiamento.
 
 5 - Qualquer deliberação de fusão ou de cisão do concessionário depende de autorização do concedente.
 
@@ -15,3 +15,5 @@
 7 - O concessionário deve enviar ao concedente, no prazo de 30 dias após a celebração do contrato de concessão, a lista discriminada das participações qualificadas nas sociedades detentoras das suas participações sociais; sempre que tal lista for objecto de alterações, devem estas ser notificadas ao concedente no prazo de 30 dias a contar da respectiva formalização.
 
 8 - Para os efeitos do disposto no número anterior, «participação qualificada» tem o significado estabelecido no n.º 7 do artigo 13.º do Decreto-Lei n.º 298/92, de 31 de Dezembro, com a redacção vigente à data da publicação das presentes bases.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 138-B/2010 - Diário da República n.º 250/2010, 1º Suplemento, Série I de 2010-12-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-b-2010-666881), em vigor a partir de 2010-12-29
