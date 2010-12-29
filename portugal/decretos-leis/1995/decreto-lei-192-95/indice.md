@@ -2,7 +2,7 @@
 
 [Diploma](preambulo.md)
 
-[Artigo 1.º — Objecto](artigo-0001.md)
+[Artigo 1.º — Objecto e âmbito de aplicação](artigo-0001.md)
 
 [Artigo 2.º — Abono das ajudas de custo](artigo-0002.md)
 
@@ -21,3 +21,5 @@
 [Artigo 9.º — Abonos adiantados](artigo-0009.md)
 
 [Artigo 10.º — Pessoal das missões no estrangeiro e postos consulares](artigo-0010.md)
+
+[Assinatura](assinatura.md)
