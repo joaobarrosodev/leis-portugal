@@ -1,3 +1,5 @@
 ###### Artigo 25.º — Ensino particular e cooperativo
 
-O cálculo dos encargos decorrentes da aplicação do presente diploma ao ensino particular e cooperativo e a assumir por conta das dotações do Estado será feito com base nos custos relativos ao ensino oficial.
+(Revogado.)
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 138-C/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-c-2010-666882), publicado em 2010-12-28.
