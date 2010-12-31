@@ -28,7 +28,7 @@ V - Risco de concentração
 
 VI - Riscos de titularização
 
-8 - Os riscos decorrentes das operações de titularização em relação às quais as instituições de crédito sejam cedentes ou patrocinadoras serão avaliados e tratados no âmbito de políticas e procedimentos adequados, a fim de assegurar nomeadamente que a realidade económica da operação em causa seja plenamente tomada em consideração na apreciação dos riscos e nas decisões de gestão.
+8 - Os riscos decorrentes das operações de titularização em relação às quais as instituições de crédito sejam investidoras, cedentes ou patrocinadoras, incluindo riscos de reputação (nomeadamente os que emergem no contexto de estruturas ou produtos complexos), são avaliados e tratados através de políticas e procedimentos adequados a fim de assegurar, nomeadamente, que a realidade económica da operação em causa seja plenamente tida em conta na avaliação dos riscos e nas decisões de gestão.
 
 9 - Nas instituições de crédito cedentes de operações de titularização renováveis que comportem uma cláusula relativa ao reembolso antecipado devem existir planos de liquidez destinados a ter em conta as repercussões dos reembolsos programados e antecipados.
 
@@ -48,8 +48,24 @@ IX - Risco operacional
 
 X - Risco de liquidez
 
-14 - A instituição de crédito deve dispor de políticas e procedimentos para avaliar e gerir a sua situação de financiamento líquido e os seus requisitos de fundos próprios líquidos numa base contínua e prospectiva. Deve ter em conta outros cenários e reexaminar regularmente as hipóteses subjacentes às decisões relativas à sua situação de financiamento líquida.
+14 - Devem ser implementadas estratégias, políticas, processos e sistemas robustos para a identificação, medição, gestão e monitorização do risco de liquidez ao longo de horizontes temporais apropriados, incluindo o intradiário, de forma a garantir que as instituições de crédito mantêm níveis adequados de liquidez. Essas estratégias, políticas, processos e sistemas devem ser concebidos à medida das linhas de negócio, moedas e entidades e incluir mecanismos adequados de repartição dos custos, benefícios e riscos relativos à liquidez.
 
-15 - Devem ser instituídos planos de emergência para fazer face a uma eventual crise de liquidez.
+15 - As estratégias, políticas, processos e sistemas referidos no n.º 14 devem ser proporcionais à complexidade, ao perfil de risco, ao tipo das operações da instituição de crédito e à tolerância de risco definida pelo organismo de gestão e reflectir a importância da instituição de crédito em cada um dos Estados membros em que exerce a sua actividade. As instituições de crédito devem comunicar a tolerância ao risco de todas as linhas de negócio relevantes.
 
-> Nota: [Artigo 8.º, Decreto-Lei n.º 88/2011 - Diário da República n.º 138/2011, Série I de 2011-07-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2011-669328) As alterações introduzidas ao presente anexo, aplicam-se: a) Às remunerações devidas com base em contratos celebrados antes de 1 de Janeiro de 2011 e concedidas ou pagas após essa data; e b) Às remunerações concedidas, mas ainda não pagas, antes de 1 de Janeiro de 2011, relativamente a serviços prestados em 2010.
+16 - As instituições de crédito devem desenvolver metodologias para a identificação, avaliação, gestão e monitorização do seu financiamento. Tais metodologias devem incluir fluxos de caixa materiais, actuais e previstos, nos activos, responsabilidades, elementos extrapatrimoniais, incluindo responsabilidades condicionais, e deles decorrentes, e o impacte possível do risco de reputação.
+
+17 - As instituições de crédito devem distinguir entre activos onerados e activos livres de encargos e que estão sempre disponíveis, especialmente em situações de emergência. Devem também ter em conta a entidade legal que detém os activos, o país em que os activos estão legalmente inscritos num registo ou numa conta e a sua elegibilidade e devem monitorizar o modo como os activos podem ser mobilizados em tempo útil.
+
+18 - As instituições de crédito devem também ter em conta as limitações legais, regulamentares e operacionais a potenciais transferências de liquidez e de activos livres de encargos entre entidades, tanto dentro como fora do espaço económico europeu.
+
+19 - As instituições de crédito devem considerar diferentes instrumentos de redução do risco de liquidez, incluindo um sistema de limites e reservas de liquidez, de modo a conseguirem fazer face a condições problemáticas, bem como uma estrutura de financiamento adequadamente diversificada e acesso a fontes de financiamento. Essas disposições devem ser revistas regularmente.
+
+20 - Devem ser considerados cenários alternativos sobre a posição de liquidez e factores de redução do risco, devendo os princípios subjacentes a decisões relativas ao financiamento ser revistos regularmente. Para esses efeitos, os cenários alternativos devem abordar especialmente os elementos extrapatrimoniais e outras responsabilidades condicionais, incluindo as das entidades com objecto específico de titularização (EOET) ou outras entidades com objectivos específicos em relação às quais a entidade de crédito actue como patrocinador ou forneça apoio material de liquidez.
+
+21 - As instituições de crédito devem considerar o impacte potencial de cenários idiossincráticos, de mercado e combinação de cenários alternativos. Devem ser considerados vários horizontes temporais e diversos níveis de condições problemáticas.
+
+22 - As instituições de crédito devem ajustar as suas estratégias, políticas internas e limites do risco de liquidez e desenvolver planos de contingência eficazes, tendo em conta os resultados dos cenários alternativos referidos no n.º 19.
+
+23 - De modo a lidar com as crises de liquidez, as instituições de crédito devem ter planos de contingência que definam estratégias adequadas e medidas de execução correctas para lidar com possíveis défices de liquidez. Estes planos devem ser testados regularmente, actualizados segundo os resultados dos cenários alternativos descritos no n.º 19, reportados e aprovados pelo órgão de administração, para que as políticas e processos internos possam ser ajustados em conformidade.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 140-A/2010 - Diário da República n.º 252/2010, 2º Suplemento, Série I de 2010-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-a-2010-617129), em vigor a partir de 2010-12-31
