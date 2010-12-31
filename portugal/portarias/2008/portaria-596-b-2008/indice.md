@@ -44,7 +44,7 @@
 
 [Artigo 14.º — Apresentação dos pedidos de pagamento](anexo/artigo-0014.md)
 
-[Artigo 15.º — Análise dos pedidos de pagamento e autorização de despesa](anexo/artigo-0015.md)
+[Artigo 15.º — Análise dos pedidos de pagamento](anexo/artigo-0015.md)
 
 [Artigo 16.º — Pagamentos](anexo/artigo-0016.md)
 
