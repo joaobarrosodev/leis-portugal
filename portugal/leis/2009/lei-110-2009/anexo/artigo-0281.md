@@ -76,11 +76,7 @@ vii) 2016 em 27,3 % cabendo respectivamente 18,7 % e 8,6 % à entidade empregado
 
 viii) 2017 em 28,3 % cabendo respectivamente 19,7 % e 8,6 % à entidade empregadora e ao trabalhador;
 
-f) A taxa contributiva a cargo das entidades contratantes que adquiram prestação de serviços prevista no n.º 4 do artigo 168.º é fixada para o ano de:
-
-i) 2010 em 2,5 %;
-
-ii) 2011 em 5 %;
+f) (Revogada).
 
 g) A taxa contributiva relativa aos beneficiários do seguro social voluntário prevista no n.º 1 do artigo 184.º é fixada para o ano de:
 
@@ -141,3 +137,5 @@ iv) 2013 em 26 %;
 v) 2014 em 27,4 %.
 
 2 - A convergência das taxas contributivas nos termos previstos no número anterior produz efeitos no dia 1 de Janeiro do ano em causa.
+
+> Alterado pelo/a Artigo 71.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, Suplemento n.º 1, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01

@@ -4,6 +4,8 @@
 
 2 - O pagamento da contribuição prevista no número anterior é mensal e é efectuado até ao dia 20 do mês seguinte àquele a que respeita.
 
-3 - As contribuições das entidades contratantes reportam-se a trimestres do ano civil e o prazo para o seu pagamento é fixado do dia 10 ao dia 20 do mês seguinte ao trimestre a que respeita.
+3 - As contribuições das entidades contratantes reportam-se ao ano civil anterior e o prazo para o seu pagamento é fixado até ao dia 20 do mês seguinte ao da emissão do documento de cobrança.
 
 4 - A violação do disposto nos números anteriores constitui contra-ordenação leve quando seja cumprida nos 30 dias subsequentes ao termo do prazo e constitui contra-ordenação grave nas demais situações.
+
+> Alterado pelo/a Artigo 69.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, Suplemento n.º 1, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01

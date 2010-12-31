@@ -82,4 +82,8 @@ qq) A Portaria n.º 292/2009, de 23 de Março;
 
 rr) O Despacho Normativo n.º 208/83, de 22 de Novembro.
 
+ss) O Decreto-Lei n.º 299/86, de 19 de Setembro.
+
 2 - Até à entrada em vigor da regulamentação mantêm-se transitoriamente em vigor as disposições procedimentais dos diplomas revogados no número anterior que não contrariem o disposto no Código.
+
+> Alterado pelo/a Artigo 69.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, Suplemento n.º 1, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01

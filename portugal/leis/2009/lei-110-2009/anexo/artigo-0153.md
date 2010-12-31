@@ -5,3 +5,5 @@
 2 - A declaração referida no número anterior é efectuada por referência aos serviços prestados em cada trimestre do ano civil em curso e deve ser apresentada até ao dia 10 do mês seguinte ao fim do trimestre a que respeita.
 
 3 - A violação do disposto no presente artigo constitui contra-ordenação leve quando seja cumprida nos 30 dias subsequentes ao termo do prazo e constitui contra-ordenação grave nas demais situações.
+
+> Revogado pelo/a Artigo 71.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, Suplemento n.º 1, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01

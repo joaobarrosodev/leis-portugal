@@ -1,7 +1,5 @@
-###### Artigo 47.º — Outras prestações base de incidência
+###### Artigo 47.º — Conceito de regularidade
 
-Integram ainda a base de incidência contributiva, além das prestações a que se refere o artigo anterior, todas as que sejam atribuídas ao trabalhador, com carácter de regularidade, em dinheiro ou em espécie, directa ou indirectamente como contrapartida da prestação do trabalho quando ocorram os seguintes pressupostos:
+Considera-se que uma prestação reveste carácter de regularidade quando constitui direito do trabalhador, por se encontrar pré-estabelecida segundo critérios objectivos e gerais, ainda que condicionais, por forma que este possa contar com o seu recebimento, independentemente da frequência da concessão.
 
-a) A atribuição das mesmas se encontre prevista segundo critérios de objectividade, ainda que sujeita a condições;
-
-b) Constituam um direito do trabalhador e este possa contar com o seu recebimento independentemente da frequência da concessão.
+> Alterado pelo/a Artigo 69.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, Suplemento n.º 1, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01

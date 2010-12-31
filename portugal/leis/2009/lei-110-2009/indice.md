@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Obrigação de informar](artigo-0003.md)
 
+[Artigo 3.º-A — Trabalhadores bancários a integrar no regime geral de segurança social](artigo-0003-a.md)
+
 [Artigo 4.º — Regulamentação](artigo-0004.md)
 
 [Artigo 5.º — Norma revogatória](artigo-0005.md)
@@ -136,7 +138,9 @@
 
 [Artigo 46.º — Delimitação da base de incidência contributiva](anexo/artigo-0046.md)
 
-[Artigo 47.º — Outras prestações base de incidência](anexo/artigo-0047.md)
+[Artigo 46.º-A — Uso pessoal de viatura automóvel](anexo/artigo-0046-a.md)
+
+[Artigo 47.º — Conceito de regularidade](anexo/artigo-0047.md)
 
 [Artigo 48.º — Valores excluídos da base de incidência](anexo/artigo-0048.md)
 
@@ -408,7 +412,7 @@
 
 [Artigo 151.º — Obrigação contributiva](anexo/artigo-0151.md)
 
-[Artigo 152.º — Declaração de serviços prestados](anexo/artigo-0152.md)
+[Artigo 152.º — Declaração do valor da actividade](anexo/artigo-0152.md)
 
 [Artigo 153.º — Declaração de serviços adquiridos](anexo/artigo-0153.md)
 

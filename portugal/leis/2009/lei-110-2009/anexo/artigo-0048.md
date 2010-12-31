@@ -1,6 +1,6 @@
 ###### Artigo 48.º — Valores excluídos da base de incidência
 
-Não integram a base de incidência contributiva:
+Não integram a base de incidência contributiva, designadamente:
 
 a) Os valores compensatórios pela não concessão de férias ou de dias de folga;
 
@@ -16,8 +16,10 @@ f) Os valores das refeições tomadas pelos trabalhadores em refeitórios das re
 
 g) As importâncias atribuídas ao trabalhador a título de indemnização, por força de declaração judicial da ilicitude do despedimento;
 
-h) A compensação por cessação do contrato de trabalho no caso de despedimento colectivo, por extinção do posto de trabalho e por inadaptação;
+h) A compensação por cessação do contrato de trabalho no caso de despedimento colectivo, por extinção do posto de trabalho, por inadaptação, por não concessão de aviso prévio, por caducidade e por resolução por parte do trabalhador;
 
 i) A indemnização paga ao trabalhador pela cessação, antes de findo o prazo convencional, do contrato de trabalho a prazo;
 
 j) As importâncias referentes ao desconto concedido aos trabalhadores na aquisição de acções da própria entidade empregadora ou de sociedades dos grupos empresariais da entidade empregadora.
+
+> Alterado pelo/a Artigo 69.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, Suplemento n.º 1, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01
