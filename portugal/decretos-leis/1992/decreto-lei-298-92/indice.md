@@ -58,6 +58,8 @@
 
 [Artigo 14.º — Requisitos gerais](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0014.md)
 
+[Artigo 14.º-A — Isenções](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0014-a.md)
+
 [Artigo 15.º — Composição do órgão de administração](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0015.md)
 
 ### Capítulo II — Processo de autorização
@@ -132,6 +134,8 @@
 
 [Artigo 40.º — Alteração dos elementos comunicados](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0040.md)
 
+[Artigo 40.º-A — Supervisão de sucursais significativas](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0040-a.md)
+
 [Artigo 41.º — Âmbito de aplicação](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0041.md)
 
 [Artigo 42.º — Sucursais em países terceiros](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0042.md)
@@ -181,6 +185,8 @@
 [Artigo 55.º — Contabilidade e escrituração](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0055.md)
 
 [Artigo 56.º — Associações empresariais](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0056.md)
+
+[Artigo 56.º-A — Sucursal significativa](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0056-a.md)
 
 #### Secção II — Regime especial
 
@@ -418,7 +424,11 @@
 
 [Artigo 135.º — Colaboração de autoridades de supervisão de outros países comunitários com o Banco de Portugal](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0135.md)
 
-[Artigo 135.º-A — Competências do Banco de Portugal a nível da União Europeia](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0135-a.md)
+[Artigo 135.º-A — Competências do Banco de Portugal ao nível da União Europeia](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0135-a.md)
+
+[Artigo 135.º-B — Colégios de autoridades de supervisão](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0135-b.md)
+
+[Artigo 135.º-C — Processos de decisão conjunta](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0135-c.md)
 
 [Artigo 136.º — Colaboração do Instituto de Seguros de Portugal](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0136.md)
 

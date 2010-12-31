@@ -1,6 +1,6 @@
 ###### Artigo 199.º-E — Actividade, em Portugal, de empresas de investimento com sede em outros Estados membros da Comunidade Europeia
 
-1 - O estabelecimento de sucursais e a prestação de serviços, em Portugal, por empresas de investimento com sede em outros Estados membros da Comunidade Europeia rege-se, com as necessárias adaptações, pelo disposto nos artigos 44.º, 46.º a 49.º, 50.º, n.º 2, 52.º, 54.º a 56.º, 60.º e 61.º, n.os 1 e 2, com as seguintes modificações:
+1 - O estabelecimento de sucursais e a prestação de serviços, em Portugal, por empresas de investimento com sede em outros Estados membros da União Europeia rege-se, com as necessárias adaptações, pelo disposto nos artigos 44.º e 46.º a 49.º, no n.º 2 do artigo 50.º, nos artigos 52.º, 54.º a 56.º-A e 60.º e nos n.os 1 e 2 do artigo 61.º, com as seguintes modificações:
 
 a) A competência conferida ao Banco de Portugal nos artigos 46.º, 47.º, 49.º, 50.º, n.º 2, e 61.º, n.os 1 e 2, é atribuída à Comissão do Mercado de Valores Mobiliários;
 
@@ -23,6 +23,8 @@ i) Se do conteúdo da comunicações referida no n.º 1 do artigo 61.º resultar
 2 - O recurso a um agente vinculado estabelecido em Portugal é equiparado, para todos os efeitos, ao estabelecimento de uma sucursal da empresa de investimento em território português.
 
 3 - Para efeitos do presente artigo, entende-se como autoridade de supervisão do Estado membro de origem aquela que, no Estado membro da Comunidade Europeia em causa, tenha sido designada como ponto de contacto nos termos do artigo 56.º da Directiva n.º 2004/39/CE, do Parlamento Europeu e do Conselho, de 21 de Abril.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 140-A/2010 - Diário da República n.º 252/2010, 2º Suplemento, Série I de 2010-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-a-2010-617129), em vigor a partir de 2010-12-31, produz efeitos a partir de 2010-12-31
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, 2º Suplemento, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 

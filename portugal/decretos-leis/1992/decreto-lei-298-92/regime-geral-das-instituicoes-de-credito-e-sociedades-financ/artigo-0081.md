@@ -12,11 +12,13 @@ d) Autoridades de supervisão dos Estados membros da Comunidade Europeia, quanto
 
 e) (Revogada.)
 
-f) Bancos centrais e outros organismos de vocação similar, enquanto autoridades monetárias, e outras autoridades com competência para a supervisão dos sistemas de pagamento.
+f) Bancos centrais do Sistema Europeu de Bancos Centrais e outros organismos com uma função similar na sua qualidade de autoridades monetárias, caso as informações sejam relevantes para o exercício das respectivas tarefas legais, nomeadamente a aplicação da política monetária e a correspondente provisão de liquidez, a fiscalização dos sistemas de pagamento, compensação e liquidação e a salvaguarda da estabilidade do sistema financeiro;
+
+g) Outras autoridades com competências para a supervisão dos sistemas de pagamentos.
 
 2 - O Banco de Portugal pode trocar informações, no âmbito de acordos de cooperação que haja celebrado, com autoridades de supervisão de Estados que não sejam membros da Comunidade Europeia, em regime de reciprocidade, quanto às informações necessárias à supervisão, em base individual ou consolidada, das instituições de crédito com sede em Portugal e das instituições de natureza equivalente com sede naqueles Estados.
 
-3 - O Banco de Portugal pode ainda trocar informações com autoridades, organismos e pessoas que exerçam funções equivalentes às das autoridades mencionadas no corpo do n.º 1 e nas alíneas a) a c) e f) do mesmo número em países não membros da Comunidade Europeia, devendo observar-se o disposto no número anterior.
+3 - O Banco de Portugal pode ainda trocar informações com autoridades, organismos e pessoas que exerçam funções equivalentes às das autoridades mencionadas no proémio do n.º 1 e nas alíneas a) a c), f) e g) do mesmo número em países não membros da Comunidade Europeia, devendo observar-se o disposto no número anterior.
 
 4 - Ficam sujeitas a dever de segredo todas as autoridades, organismos e pessoas que participem nas trocas de informações referidas nos números anteriores.
 
@@ -33,6 +35,8 @@ d) No âmbito de recursos interpostos de decisões do Ministro das Finanças ou 
 e) Para efeitos da política monetária e do funcionamento ou supervisão dos sistemas de pagamento.
 
 6 - O Banco de Portugal só pode comunicar informações que tenha recebido de entidades de outro Estado membro da Comunidade Europeia ou de países não membros com o consentimento expresso dessas entidades.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 140-A/2010 - Diário da República n.º 252/2010, 2º Suplemento, Série I de 2010-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-a-2010-617129), em vigor a partir de 2010-12-31, produz efeitos a partir de 2010-12-31
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 1/2008 - Diário da República n.º 2/2008, Série I de 2008-01-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2008-386799)
 
