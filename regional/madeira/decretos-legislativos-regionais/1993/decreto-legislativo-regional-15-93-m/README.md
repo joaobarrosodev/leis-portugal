@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1996-07-05 | leis-portugal (ato por identificar) |
+| 2010-12-31 | Decreto Legislativo Regional n.º 25/2010/M |
