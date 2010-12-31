@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2007-11-28 | Directiva 2007/68/CE da Comissão, de 27 de Novembro de 2007 |
 | 2009-05-28 | REGULAMENTO (CE) N. o 415/2009 |
+| 2010-12-31 | REGULAMENTO (UE) N. o 1266/2010 |

@@ -2,9 +2,9 @@
 
 1. Cereais que contêm glúten, nomeadamente trigo, centeio, cevada, aveia, espelta, *kamut* ou as suas estirpes hibridizadas, e produtos à base de cereais, exceptuando:
 
-a) Xaropes de glicose, incluindo dextrose, à base de trigo ([^4^](http://publications.europa.eu/resource/cellar/700842da-8181-4cb7-847c-f0200db81d63.0018.03/DOC_1#E0004));
+a) Xaropes de glicose, incluindo dextrose, à base de trigo ([^3^](http://publications.europa.eu/resource/cellar/60b64b9e-b9c9-4ffb-bf00-bedc99c4d9db.0018.03/DOC_1#E0003));
 
-b) Maltodextrinas à base de trigo [(4)](http://publications.europa.eu/resource/cellar/700842da-8181-4cb7-847c-f0200db81d63.0018.03/DOC_1#E0004);
+b) Maltodextrinas à base de trigo [(3)](http://publications.europa.eu/resource/cellar/60b64b9e-b9c9-4ffb-bf00-bedc99c4d9db.0018.03/DOC_1#E0003);
 
 c) Xaropes de glicose à base de cevada;
 
@@ -24,7 +24,7 @@ b) Gelatina de peixe ou ictiocola usada como clarificante da cerveja e do vinho.
 
 6. Soja e produtos à base de soja, exceptuando:
 
-a) Óleo e gordura de soja totalmente refinados [(4)](http://publications.europa.eu/resource/cellar/700842da-8181-4cb7-847c-f0200db81d63.0018.03/DOC_1#E0004);
+a) Óleo e gordura de soja totalmente refinados [(3)](http://publications.europa.eu/resource/cellar/60b64b9e-b9c9-4ffb-bf00-bedc99c4d9db.0018.03/DOC_1#E0003);
 
 b) Tocoferóis mistos naturais (E 306), D-alfa-tocoferol natural, acetato de D-alfa-tocoferol natural e succinato de D-alfa-tocoferol natural derivados de soja;
 
