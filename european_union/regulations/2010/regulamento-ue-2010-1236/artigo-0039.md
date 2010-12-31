@@ -1,0 +1,7 @@
+###### Artigo 39.º — Inspecções no mar
+
+1. Os inspectores da NEAFC solicitam autorização para abordar e inspeccionar os navios de Partes não Contratantes observados ou identificados por outros meios por uma Parte Contratante no exercício de actividades de pesca na área da Convenção. Se o capitão consentir na abordagem e na inspecção do navio, a inspecção deve ser documentada por meio do relatório de inspecção a que se refere o n.º 9 do artigo 20.º.
+
+2. Os inspectores da NEAFC transmitem sem demora uma cópia do relatório de inspecção à Comissão ou ao organismo por ela designado, ao Secretário da NEAFC e ao capitão do navio da Parte não Contratante. Se os elementos de prova do referido relatório o justificarem, os Estados-Membros podem tomar as medidas adequadas em conformidade com o direito internacional. Os Estados-Membros são incentivados a examinar se a sua regulamentação nacional é adequada no que se refere ao exercício da sua jurisdição sobre os navios em causa.
+
+3. Se o capitão não consentir na abordagem e na inspecção do navio ou não cumprir uma das obrigações previstas nas alíneas a) a d) do artigo 21.º, presume-se que o navio exerceu actividades de pesca ilegal, não declarada e não regulamentada («actividades IUU»). Os inspectores da NEAFC informam sem demora a Comissão ou o organismo por ela designado. Por sua vez, a Comissão ou o organismo por ela designado informam prontamente o Secretário da NEAFC.

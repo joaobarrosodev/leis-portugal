@@ -1,0 +1,3 @@
+###### Artigo 22.º — Âmbito de aplicação
+
+Sem prejuízo do Regulamento (CE) n.º 1224/2009 e do Regulamento (CE) n.º 1005/2008 do Conselho, de 29 de Setembro de 2008, que estabelece um regime comunitário para prevenir, impedir e eliminar a pesca ilegal, não declarada e não regulamentada [([^10])](http://publications.europa.eu/resource/cellar/bf4f5b76-6c47-4cc1-a482-0a3bb76f9d38.0016.02/DOC_1#ntr10-L_2010348PT.01001701-E0010), as disposições do presente capítulo são aplicáveis ao desembarque e ao transbordo, nos portos dos Estados-Membros, de recursos haliêuticos congelados após a captura na área da Convenção por navios de pesca que arvorem pavilhão de outra Parte Contratante.

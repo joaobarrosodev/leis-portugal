@@ -1,0 +1,5 @@
+###### Artigo 34.º — Relatório e seguimento dado às infracções
+
+1. Até 15 de Fevereiro de cada ano, os Estados-Membros apresentam à Comissão ou ao organismo por ela designado um relatório sobre o estado de adiantamento dos processos relativos às infracções a medidas de conservação e de gestão adoptadas pela NEAFC que tenham sido cometidas no ano civil anterior. As infracções continuam a constar de cada relatório posterior até à conclusão do processo em conformidade com as disposições pertinentes da legislação nacional. A Comissão ou o organismo por ela designado transmitem os relatórios ao Secretário da NEAFC antes de 1 de Março do mesmo ano.
+
+2. Do relatório a que se refere o n.º 1 deve constar o estado dos processos e, designadamente, se o caso está pendente, em fase de recurso ou ainda em fase de inquérito. O relatório deve descrever de forma detalhada as sanções impostas, indicando nomeadamente o montante das coimas, o valor do pescado e/ou da arte apresada e quaisquer advertências escritas, e, caso não tenha sido tomada nenhuma medida, deve indicar as razões para o facto.

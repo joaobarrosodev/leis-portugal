@@ -1,0 +1,9 @@
+###### Artigo 18.º — Meios para a realização das inspecções
+
+1. Os Estados-Membros põem à disposição dos seus inspectores da NEAFC meios adequados que lhes permitam desempenhar as suas funções de vigilância e inspecção. Para o efeito, afectam ao regime navios e aeronaves de inspecção.
+
+2. A Comissão ou o organismo por ela designado enviam ao Secretário da NEAFC, antes de 1 de Janeiro de cada ano, os pormenores do plano, juntamente com os nomes dos inspectores e dos navios de inspecção especiais da NEAFC, assim como os tipos e os elementos de identificação das aeronaves (número de registo, nome, indicativo de chamada rádio) que os Estados-Membros afectem ao regime nesse ano. Se for caso disso, estas informações são extraídas da lista de inspectores a que se refere o n.º 1 do artigo 79.º do Regulamento (CE) n.º 1224/2009. Os Estados-Membros enviam todas as alterações feitas a essa lista à Comissão ou ao organismo por ela designado, que por sua vez as transmite ao Secretário da NEAFC e aos outros Estados-Membros um mês antes de as alterações produzirem efeitos.
+
+3. Os navios afectos ao regime que transportem a bordo inspectores da NEAFC, bem como os seus botes de abordagem, devem ostentar o sinal especial de inspecção da NEAFC para indicar que os inspectores da NEAFC a bordo podem exercer funções de inspecção de acordo com o regime. As aeronaves afectas ao programa devem ostentar claramente o seu indicativo de chamada rádio internacional. O formato desse sinal especial é aprovado nos termos do n.º 2 do artigo 50.º.
+
+4. A Comissão ou o organismo por ela designado mantêm um registo dos navios e das aeronaves de inspecção da União afectos ao regime em que se indicam as datas e as horas do início e do termo das operações realizadas no âmbito do regime, segundo o formato aprovado nos termos do n.º 2 do artigo 50.º.
