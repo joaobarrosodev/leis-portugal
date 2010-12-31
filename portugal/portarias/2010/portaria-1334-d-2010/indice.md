@@ -1,0 +1,31 @@
+# Portaria n.º 1334-D/2010
+
+[Diploma](preambulo.md)
+
+[Artigo 1.º — Certificado de registo](artigo-0001.md)
+
+[Artigo 2.º — Documento e cartão de residência](artigo-0002.md)
+
+[Artigo 3.º — Taxas](artigo-0003.md)
+
+[Artigo 4.º — Repartição das taxas](artigo-0004.md)
+
+[Artigo 5.º — Menores](artigo-0005.md)
+
+[Artigo 6.º — Emissão](artigo-0006.md)
+
+[Artigo 7.º — Serviço externo](artigo-0007.md)
+
+[Artigo 8.º — Norma revogatória](artigo-0008.md)
+
+[Artigo 9.º — Produção de efeitos](artigo-0009.md)
+
+[Artigo 10.º — Entrada em vigor](artigo-0010.md)
+
+[Anexo I](anexo-i/anexo.md)
+
+[Anexo II](anexo-ii/anexo.md)
+
+[Anexo III](anexo-iii/anexo.md)
+
+[Anexo IV](anexo-iv/anexo.md)
