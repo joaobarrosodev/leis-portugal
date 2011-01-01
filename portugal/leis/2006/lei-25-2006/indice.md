@@ -46,6 +46,8 @@
 
 [Artigo 17.º — Distribuição do produto das coimas](artigo-0017.md)
 
+[Artigo 17.º-A — Natureza e execução dos créditos](artigo-0017-a.md)
+
 [Artigo 18.º — Direito subsidiário](artigo-0018.md)
 
 ### Capítulo IV — Disposições finais e transitórias
