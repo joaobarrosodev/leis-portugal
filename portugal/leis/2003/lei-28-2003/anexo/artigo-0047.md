@@ -11,3 +11,5 @@
 5 - Os grupos parlamentares originários de partidos que tenham concorrido em determinada coligação ao acto eleitoral serão considerados como um só grupo parlamentar para os efeitos do número anterior.
 
 6 - As subvenções referidas no presente artigo são pagas em duodécimos, por conta de dotações especiais inscritas no orçamento da Assembleia da República.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 55/2010 - Diário da República n.º 248/2010, Série I de 2010-12-24](https://diariodarepublica.pt/dr/detalhe/lei/55-2010-306575), em vigor a partir de 2011-01-01
