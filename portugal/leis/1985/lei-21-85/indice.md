@@ -80,6 +80,8 @@
 
 [Artigo 32.º — (Disposições subsidiárias)](artigo-0032.md)
 
+[Artigo 32.º-A — Redução remuneratória](artigo-0032-a.md)
+
 ### Capítulo III — CLASSIFICAÇÕES
 
 [Artigo 33.º — (Classificação de juízes de direito)](artigo-0033.md)
