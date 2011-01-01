@@ -86,4 +86,6 @@
 
 [Artigo 36.º — Norma revogatória](artigo-0036.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — MAPA I](anexo/anexo.md)

@@ -2,7 +2,7 @@
 
 1 - As receitas e despesas da CNPD, que goza de autonomia administrativa, constam de orçamento anual.
 
-2 - Além das dotações que lhe forem atribuídas no orçamento da Assembleia da República, nos termos da Lei n.º 59/90, de 21 de Novembro, constituem receitas da CNPD:
+2 - Além das dotações que lhe sejam atribuídas no Orçamento da Assembleia da República, nos termos da Lei n.º 59/90, de 21 de Novembro, constituem receitas da Comissão Nacional de Protecção de Dados a inscrever directamente no Orçamento do Estado:
 
 a) O produto das taxas cobradas;
 
@@ -23,3 +23,5 @@ g) Quaisquer outras receitas que lhe sejam atribuídas por lei ou contrato.
 4 - O orçamento anual, as respectivas alterações bem como as contas são aprovados pela CNPD.
 
 5 - As contas da CNPD ficam sujeitas, nos termos gerais, ao controlo do Tribunal de Contas.
+
+> Alterado pelo/a Artigo 184.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01
