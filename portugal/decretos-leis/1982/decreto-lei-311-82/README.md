@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1982-08-04 | Decreto-Lei n.º 311/82 |
 | 1996-03-28 | Lei n.º 10-B/96 |
 | 1997-01-01 | Lei n.º 52-C/96 |
+| 2011-01-01 | Lei n.º 55-A/2010 |
