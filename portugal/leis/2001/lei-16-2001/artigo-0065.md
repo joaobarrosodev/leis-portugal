@@ -1,7 +1,9 @@
 ###### Artigo 65.º — Isenção do imposto sobre o valor acrescentado
 
-1 - As igrejas e comunidades religiosas radicadas no País, os institutos de vida consagrada e outros institutos com a natureza de associações ou fundações, por aquelas fundados ou reconhecidos, e ainda as federações e as associações em que as mesmas se integrem podem pedir a restituição do imposto sobre o valor acrescentado no período a que respeita a colecta, nos termos previstos no artigo 1.º do Decreto-Lei n.º 20/90, de 13 de Janeiro, enquanto o mesmo vigorar.
+1 - As igrejas e comunidades religiosas radicadas no País, os institutos de vida consagrada e outros institutos com a natureza de associações ou fundações por aquelas fundados ou reconhecidos, e ainda as federações e as associações em que as mesmas se integrem, podem optar pelo regime previsto no n.º 1 do artigo 1.º do Decreto-Lei n.º 20/90, de 13 de Janeiro, alterado pela Lei n.º 52-C/96, de 27 de Dezembro, pelo Decreto-Lei n.º 323/98, de 30 de Outubro, pela Lei n.º 30-C/2000, de 29 de Dezembro, e pelo Decreto-Lei n.º 238/2006, de 20 de Dezembro, enquanto vigorar, não se lhes aplicando, nesse caso, o n.º 4 do artigo 32.º da presente lei.
 
-2 - As instituições particulares de solidariedade social podem pedir a restituição do imposto sobre o valor acrescentado no período a que respeita a colecta, nos termos previstos no artigo 2.º do Decreto-Lei n.º 20/90, de 13 de Janeiro, enquanto o mesmo vigorar.
+2 - (Revogado).
+
+> Alterado pelo/a Artigo 131.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 91/2009 - Diário da República n.º 168/2009, Série I de 2009-08-31](https://diariodarepublica.pt/dr/detalhe/lei/91-2009-488488)
