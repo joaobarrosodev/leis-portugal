@@ -10,7 +10,7 @@ b) Transferência de bens para serem objecto de transmissão a bordo de um navio
 
 c) Transferência de bens que consista em operações de exportação e operações assimiladas previstas no artigo 14.º do Código do IVA ou em transmissões isentas nos termos do artigo 14.º;
 
-d) Transferência de gás, através do sistema de distribuição de gás natural, e de electricidade;
+d) Transferência de gás, através de uma rede de gás natural ou de qualquer rede a ela ligada, e transferência de electricidade, de calor ou de frio através de redes de aquecimento ou arrefecimento;
 
 e) Transferência de bens para serem objecto de peritagens ou quaisquer trabalhos que consistam em prestações de serviços a efectuar ao sujeito passivo, materialmente executadas no Estado membro de chegada da expedição ou transporte dos bens, desde que, após a execução dos referidos trabalhos, os bens sejam reexpedidos para o território nacional com destino ao sujeito passivo;
 
@@ -19,6 +19,8 @@ f) Transferência de bens para serem temporariamente utilizados em prestações 
 g) Transferência de bens para serem temporariamente utilizados pelo sujeito passivo, por um período que não exceda 24 meses, no território de outro Estado membro no interior do qual a importação do mesmo bem proveniente de um país terceiro, com vista a uma utilização temporária, beneficiaria do regime de importação temporária com isenção total de direitos.
 
 3 - Sempre que se deixe de verificar alguma das condições necessárias para poder beneficiar do disposto no número anterior, considera-se que os bens são transferidos para outro Estado membro nos termos do n.º 1 no momento em que a condição deixar de ser preenchida.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 134/2010 - Diário da República n.º 249/2010, Série I de 2010-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/134-2010-306581), em vigor a partir de 2011-01-01
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 102/2008 - Diário da República n.º 118/2008, Série I de 2008-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2008-449902), em vigor a partir de 2008-06-25
 

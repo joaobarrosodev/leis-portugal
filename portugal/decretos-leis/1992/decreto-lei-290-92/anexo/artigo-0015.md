@@ -6,7 +6,7 @@ a) As aquisições intracomunitárias de bens cuja transmissão no território n
 
 b) As aquisições intracomunitárias de bens cuja importação seja isenta do imposto nos termos do artigo 13.º do Código do IVA;
 
-c) As aquisições intracomunitárias de bens efectuadas por um sujeito passivo que se encontre em condições de beneficiar do reembolso de imposto previsto no Decreto-Lei n.º 408/87, de 31 de Dezembro, em aplicação do disposto na alínea b) do n.º 1 do artigo 20.º do Código do IVA e no n.º 2 do artigo 19.º
+c) As aquisições intracomunitárias de bens efectuadas por um sujeito passivo que se encontre em condições de beneficiar do reembolso de imposto previsto no regime do reembolso do IVA a sujeitos passivos não estabelecidos no Estado membro de reembolso, em aplicação do disposto na alínea b) do n.º 1 do artigo 20.º do Código do IVA e no n.º 2 do artigo 19.º
 
 2 - Estão ainda isentas do imposto as aquisições intracomunitárias de bens cujo lugar de chegada da expedição ou transporte se situe no território nacional, quando se verifiquem, simultaneamente, as seguintes condições:
 
@@ -19,6 +19,8 @@ c) Os bens tenham sido adquiridos para serem objecto de uma transmissão subsequ
 d) A transmissão dos bens seja efectuada para um sujeito passivo registado para efeitos do imposto sobre o valor acrescentado no território nacional;
 
 e) O sujeito passivo adquirente seja expressamente designado, na factura emitida pelo vendedor, como devedor do imposto pela transmissão de bens efectuada no território nacional.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 134/2010 - Diário da República n.º 249/2010, Série I de 2010-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/134-2010-306581), em vigor a partir de 2011-01-01
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 102/2008 - Diário da República n.º 118/2008, Série I de 2008-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2008-449902), em vigor a partir de 2008-06-25
 
