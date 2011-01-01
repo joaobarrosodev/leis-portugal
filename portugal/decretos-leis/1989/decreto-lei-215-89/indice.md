@@ -68,6 +68,8 @@
 
 [Artigo 15.º — Transmissão dos benefícios fiscais](anexo/artigo-0015.md)
 
+[Artigo 15.º-A — Divulgação da utilização de benefícios fiscais](anexo/artigo-0015-a.md)
+
 ## Parte II — Benefícios fiscais com carácter estrutural
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 198/2001 - Diário da República n.º 152/2001, Série I-A de 2001-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2001-347542), em vigor a partir de 2001-07-08
@@ -245,5 +247,9 @@
 [Artigo 71.º — Incentivos à reabilitação urbana](anexo/artigo-0071.md)
 
 [Artigo 72.º — Pequenos investidores](anexo/artigo-0072.md)
+
+[Artigo 73.º — Equipamentos de energias renováveis](anexo/artigo-0073.md)
+
+[Artigo 74.º — Seguros de saúde](anexo/artigo-0074.md)
 
 [Anexo — Tabelas a que se refere a alínea e) do artigo 2.º do decreto-lei que aprova o Estatuto dos Benefícios Fiscais](anexo-2/anexo.md)
