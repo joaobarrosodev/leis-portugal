@@ -14,7 +14,7 @@ e) Não participe em nenhum dos acordos, decisões ou práticas concertadas a qu
 
 2. Antes do reconhecimento, os Estados-Membros notificam a Comissão das organizações interprofissionais que tenham apresentado pedidos de reconhecimento, fazendo acompanhar essa notificação de todas as informações pertinentes sobre a representatividade e as diferentes actividades das mesmas, bem como de todos os outros elementos de apreciação necessários.
 
-A Comissão pode opor-se ao reconhecimento, no prazo de dois meses a contar da data da notificação dessas informações.
+2. A Comissão pode opor-se ao reconhecimento, no prazo de dois meses a contar da data da notificação dessas informações.
 
 3. Os Estados-Membros:
 
@@ -34,7 +34,7 @@ d) Notificam à Comissão, no prazo de dois meses, todas as decisões de concess
 
 4. A Comissão estabelece os termos e condições em que os Estados-Membros a devem informar das actividades das organizações interprofissionais e a frequência com que o devem fazer.
 
-Em face dos resultados de verificações efectuadas, a Comissão pode solicitar a um Estado-Membro que retire um reconhecimento.
+4. Em face dos resultados de verificações efectuadas, a Comissão pode solicitar a um Estado-Membro que retire um reconhecimento.
 
 5. O reconhecimento confere autorização para a realização das actividades referidas na alínea c) do n.º 3 do artigo 123.º, sob reserva das condições do presente regulamento.
 

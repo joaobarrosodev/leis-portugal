@@ -1,8 +1,10 @@
-###### Artigo 27.º — Distribuição às pessoas mais necessitadas da Comunidade
+###### Artigo 27.º
+
+Distribuição às pessoas mais necessitadas da Comunidade
 
 1. São postos à disposição de determinadas organizações designadas, de acordo com um plano anual, produtos que fazem parte das existências de intervenção, a fim de permitir a distribuição de géneros alimentícios às pessoas mais necessitadas da Comunidade.
 
-A distribuição é efectuada:
+1. A distribuição é efectuada:
 
 a) Gratuitamente; ou
 

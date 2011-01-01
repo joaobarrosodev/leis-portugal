@@ -4,7 +4,7 @@ Preço garantido
 
 1. Os preços garantidos fixados para o açúcar ACP/Índia são aplicáveis às importações de açúcar branco e de açúcar bruto, da qualidade-tipo, provenientes:
 
-a) Dos países menos avançados, no âmbito do regime referido nos artigos 12.º e 13.º do Regulamento (CE) n.º 980/2005 do Conselho ([^82^](http://publications.europa.eu/resource/cellar/b7a8cce4-1cee-4a09-acb3-05d9aa2ef53b.0018.03/DOC_1#E0082));
+a) Dos países menos avançados, no âmbito do regime referido nos artigos 12.º e 13.º do Regulamento (CE) n.º 980/2005 do Conselho ([^82^](http://publications.europa.eu/resource/cellar/8f4268d7-4fff-4957-8bb4-18f44c022dd5.0018.03/DOC_1#E0082));
 
 b) Dos Estados enumerados no Anexo XIX, no que respeita à quantidade complementar referida no n.º 4 do artigo 153.º.
 

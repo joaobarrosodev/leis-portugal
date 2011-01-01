@@ -6,19 +6,27 @@ Disposições nacionais específicas
 
 2. Sob reserva de autorização da Comissão, a Finlândia pode conceder ajudas para determinadas quantidades de sementes, com excepção das sementes de rabo-de-gato (*Phleum pratense* L.), e determinadas quantidades de sementes de cereais produzidas apenas nesse Estado-Membro, até à colheita de 2010, inclusive.
 
-Até 31 de Dezembro de 2008, a Finlândia transmite à Comissão um relatório pormenorizado sobre os resultados das ajudas autorizadas.
+2. Até 31 de Dezembro de 2008, a Finlândia transmite à Comissão um relatório pormenorizado sobre os resultados das ajudas autorizadas.
 
 3. Os Estados-Membros que reduzam a sua quota de açúcar de mais de 50% da quota de açúcar fixada em 20 de Fevereiro de 2006 no Anexo III ao Regulamento (CE) n.º 318/2006 podem conceder uma ajuda estatal temporária durante o período pelo qual está a ser paga a ajuda transitória aos produtores de beterraba açucareira nos termos do Capítulo 10-F do Título IV do Regulamento (CE) n.º 1782/2003. A Comissão decide, com base no pedido do Estado-Membro em causa, do montante total da ajuda estatal disponível para esta medida.
 
-No caso da Itália, a ajuda temporária a que se refere o primeiro parágrafo não pode exceder um total de EUR 11 por campanha de comercialização e por tonelada de beterraba açucareira, a conceder aos produtores de beterraba açucareira e ao transporte de beterraba açucareira.
+3. No caso da Itália, a ajuda temporária a que se refere o primeiro parágrafo não pode exceder um total de EUR 11 por campanha de comercialização e por tonelada de beterraba açucareira, a conceder aos produtores de beterraba açucareira e ao transporte de beterraba açucareira.
 
-A Finlândia pode conceder aos produtores de beterraba açucareira uma ajuda no montante máximo de EUR 350 por hectare e por campanha de comercialização.
+3. A Finlândia pode conceder aos produtores de beterraba açucareira uma ajuda no montante máximo de EUR 350 por hectare e por campanha de comercialização.
 
-Os Estados-Membros em causa devem informar a Comissão, no prazo de 30 dias a contar do final de cada campanha de comercialização, do montante da ajuda estatal efectivamente concedida nessa campanha de comercialização.
+3. Os Estados-Membros em causa devem informar a Comissão, no prazo de 30 dias a contar do final de cada campanha de comercialização, do montante da ajuda estatal efectivamente concedida nessa campanha de comercialização.
 
-4. Sem prejuízo da aplicação do n.º 1 do artigo 88.º e do primeiro período do n.º 3 do artigo 88.º do Tratado, até 31 de Dezembro de 2010, a Alemanha pode conceder ajudas, no âmbito do monopólio alemão do álcool, relativamente aos produtos comercializados pelo monopólio, após transformação, como álcool etílico de origem agrícola abrangido pelo Anexo I do Tratado. O montante total da ajuda não pode exceder EUR 110 milhões anuais.
+4. A excepção prevista no segundo parágrafo do artigo 180.º do presente regulamento aplica-se aos auxílios concedidos pela Alemanha, no quadro nacional actual do monopólio alemão do álcool (adiante designado por «monopólio»), relativamente aos produtos comercializados pelo monopólio, após transformação, como álcool etílico de origem agrícola abrangido pelo Anexo I do Tratado sobre o Funcionamento da União Europeia (TFUE). Esta excepção aplica-se até 31 de Dezembro de 2017, sem prejuízo do n.º 1 do artigo 108.º e da primeira parte do n.º 3 do artigo 108 do TFUE e está subordinada ao respeito das seguintes disposições:
 
-A Alemanha apresenta anualmente à Comissão, antes de 30 de Junho, um relatório sobre o funcionamento do sistema.
+a) A produção total de álcool etílico no âmbito do monopólio, beneficiária do auxílio, decresce gradualmente do máximo de 600 000 hl em 2011, para 420 000 hl em 2012 e 240 000 hl em 2013, podendo atingir, no máximo, 60 000 hl anuais entre 1 de Janeiro de 2014 e 31 de Dezembro de 2017, data em que o monopólio deixa de vigorar;
+
+b) A produção beneficiária do auxílio, proveniente de destilarias agrícolas seladas, decresce gradualmente de 540 000 hl em 2011, para 360 000 hl em 2012 e 180 000 hl em 2013. Em 31 de Dezembro de 2013, todas as destilarias agrícolas seladas terão saído da alçada do monopólio. Ao saírem do monopólio, estas destilarias podem receber um auxílio compensatório de 257,50 EUR por hectolitro de direitos de destilação nominais ao abrigo da legislação alemã aplicável. Este auxílio compensatório pode ser concedido até 31 de Dezembro de 2013, mas poderá ser pago em diversas prestações até 31 de Dezembro de 2017;
+
+c) As pequenas destilarias sujeitas à produção de quantidades fixas, os utilizadores de destilarias e as destilarias de cooperativas frutícolas podem beneficiar do auxílio concedido no âmbito do monopólio até 31 de Dezembro de 2017, desde que a produção beneficiária do auxílio não exceda 60 000 hl anuais;
+
+d) O montante total dos auxílios pagos entre 1 de Janeiro de 2011 e 31 de Dezembro de 2013 não pode exceder 269,9 milhões de EUR e o montante total dos auxílios pagos entre 1 de Janeiro de 2014 e 31 de Dezembro de 2017 não pode exceder 268 milhões de EUR; e
+
+e) Antes de 30 de Junho de cada ano, a Alemanha apresenta à Comissão um relatório sobre o funcionamento do monopólio e os auxílios concedidos no ano anterior no âmbito do mesmo. A Comissão envia esse relatório ao Parlamento Europeu e ao Conselho.Os relatórios anuais a apresentar de 2013 a 2016 devem incluir ainda um plano anual de abandono progressivo para o ano imediato relativo às pequenas destilarias sujeitas à produção de quantidades fixas, aos utilizadores de destilarias e às destilarias de cooperativas frutícolas.
 
 5. Os Estados-Membros podem continuar a pagar ajudas estatais ao abrigo de quaisquer regimes em vigor em relação à produção e ao comércio de batatas, frescas ou refrigeradas, do código NC 0701 até 31 de Dezembro de 2011.
 

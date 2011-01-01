@@ -14,9 +14,9 @@ c) Não forem tornadas obrigatórias por mais de três campanhas de comercializa
 
 2. Para efeitos da presente subsecção, entende-se por «circunscrição económica» uma zona geográfica constituída por regiões de produção limítrofes ou vizinhas em que as condições de produção e comercialização são homogéneas.
 
-Os Estados-Membros notificam à Comissão a lista das circunscrições económicas.
+2. Os Estados-Membros notificam à Comissão a lista das circunscrições económicas.
 
-No prazo de um mês a contar dessa notificação, a Comissão aprova a lista ou, após consulta do Estado-Membro em causa, toma uma decisão sobre as alterações a efectuar por este último à lista. A Comissão coloca a lista aprovada à disposição do público pelos métodos que considere apropriados.
+2. No prazo de um mês a contar dessa notificação, a Comissão aprova a lista ou, após consulta do Estado-Membro em causa, toma uma decisão sobre as alterações a efectuar por este último à lista. A Comissão coloca a lista aprovada à disposição do público pelos métodos que considere apropriados.
 
 3. Considera-se que uma organização de produtores é representativa, na acepção do n.º 1, se congregar pelo menos 50 % dos produtores da circunscrição económica na qual opera e abranger pelo menos 60 % do volume de produção dessa circunscrição. Sem prejuízo do disposto no n.º 5, no cálculo dessas percentagens não são tomados em conta os produtores nem a produção de produtos biológicos abrangidos, até 31 de Dezembro de 2008, pelo Regulamento (CEE) n.º 2092/91 e, a partir de 1 de Janeiro de 2009, pelo Regulamento (CE) n.º 834/2007.
 

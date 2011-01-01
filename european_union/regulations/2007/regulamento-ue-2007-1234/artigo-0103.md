@@ -20,8 +20,8 @@ b) 100%, para os investimentos em activos imobilizados, e 75% para as outras act
 
 c) 75%, para os programas de trabalho executados em pelo menos três países terceiros ou Estados-Membros não produtores por organizações de operadores aprovadas de, pelo menos, dois Estados-Membros produtores, nos domínios referidos nas alíneas d) e e) do n.º 1, e 50% para as outras actividades nesses domínios.
 
-O Estado-Membro assegura um financiamento complementar até 50% dos custos não cobertos pelo financiamento comunitário.
+2. O Estado-Membro assegura um financiamento complementar até 50% dos custos não cobertos pelo financiamento comunitário.
 
-A Comissão estabelece as regras de execução do presente artigo, nomeadamente os procedimentos de aprovação dos programas de trabalho adoptados pelos Estados-Membros e os tipos de actividades elegíveis ao abrigo de tais programas.
+2. A Comissão estabelece as regras de execução do presente artigo, nomeadamente os procedimentos de aprovação dos programas de trabalho adoptados pelos Estados-Membros e os tipos de actividades elegíveis ao abrigo de tais programas.
 
 3. Sem prejuízo de quaisquer disposições específicas que possam ser adoptadas pela Comissão em conformidade com o artigo 194.º, os Estados-Membros verificam a observância das condições de concessão do financiamento comunitário. Para o efeito, efectuam uma auditoria dos programas de trabalho e executam um plano de controlo em relação a uma amostra determinada com base numa análise de riscos, constituída por um mínimo de 30% por ano das organizações de produtores e todas as demais organizações de operadores beneficiárias de financiamentos comunitários a título do presente artigo.

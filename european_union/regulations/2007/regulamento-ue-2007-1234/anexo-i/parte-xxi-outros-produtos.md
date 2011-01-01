@@ -4,7 +4,7 @@
 | --- | --- |
 | ex01 01 | Animais vivos das espécies cavalar, asinina e mular: |
 | 0101 10 | – Reprodutores de raça pura: |
-| 0101 10 10 | – – Cavalos [()](http://publications.europa.eu/resource/cellar/b7a8cce4-1cee-4a09-acb3-05d9aa2ef53b.0018.03/DOC_1#E0089) |
+| 0101 10 10 | – – Cavalos [()](http://publications.europa.eu/resource/cellar/8f4268d7-4fff-4957-8bb4-18f44c022dd5.0018.03/DOC_1#E0088) |
 | 0101 10 90 | – – Outros |
 | 0101 90 | – Outros: |
 | – – Gado cavalar: |  |
@@ -15,7 +15,7 @@
 | ex01 02 90 | – Excepto reprodutores de raça pura: |
 | 0102 90 90 | – – Excepto das espécies domésticas |
 | ex01 03 | Animais vivos da espécie suína: |
-| 0103 10 00 | – Reprodutores de raça pura [()](http://publications.europa.eu/resource/cellar/b7a8cce4-1cee-4a09-acb3-05d9aa2ef53b.0018.03/DOC_1#E0090) |
+| 0103 10 00 | – Reprodutores de raça pura [()](http://publications.europa.eu/resource/cellar/8f4268d7-4fff-4957-8bb4-18f44c022dd5.0018.03/DOC_1#E0089) |
 | – Outros: |  |
 | ex01 03 91 | – – De peso inferior a 50 kg: |
 | 0103 91 90 | – – – Excepto das espécies domésticas |
@@ -40,33 +40,33 @@
 | ex02 05 00 | Carnes de animais das espécies asinina e muar, frescas, refrigeradas ou congeladas |
 | ex02 06 | Miudezas comestíveis de animais das espécies bovina, suína, ovina, caprina, cavalar, asinina e muar, frescas, refrigeradas ou congeladas: |
 | ex02 06 10 | – Da espécie bovina, frescas ou refrigeradas |
-| 0206 10 10 | – – Destinadas à fabricação de produtos farmacêuticos [()](http://publications.europa.eu/resource/cellar/b7a8cce4-1cee-4a09-acb3-05d9aa2ef53b.0018.03/DOC_1#E0089) |
+| 0206 10 10 | – – Destinadas à fabricação de produtos farmacêuticos [()](http://publications.europa.eu/resource/cellar/8f4268d7-4fff-4957-8bb4-18f44c022dd5.0018.03/DOC_1#E0088) |
 | – Da espécie bovina, congeladas: |  |
 | ex020622 00 | – – Fígados: |
-| – – – Destinadas à fabricação de produtos farmacêuticos [()](http://publications.europa.eu/resource/cellar/b7a8cce4-1cee-4a09-acb3-05d9aa2ef53b.0018.03/DOC_1#E0089) |  |
+| – – – Destinadas à fabricação de produtos farmacêuticos [()](http://publications.europa.eu/resource/cellar/8f4268d7-4fff-4957-8bb4-18f44c022dd5.0018.03/DOC_1#E0088) |  |
 | ex02 06 29 | – – Outros: |
-| 0206 29 10 | – – – Destinadas à fabricação de produtos farmacêuticos [()](http://publications.europa.eu/resource/cellar/b7a8cce4-1cee-4a09-acb3-05d9aa2ef53b.0018.03/DOC_1#E0089) |
+| 0206 29 10 | – – – Destinadas à fabricação de produtos farmacêuticos [()](http://publications.europa.eu/resource/cellar/8f4268d7-4fff-4957-8bb4-18f44c022dd5.0018.03/DOC_1#E0088) |
 | ex020630 00 | – Da espécie suína, frescas ou refrigeradas: |
-| – – – Destinadas à fabricação de produtos farmacêuticos [()](http://publications.europa.eu/resource/cellar/b7a8cce4-1cee-4a09-acb3-05d9aa2ef53b.0018.03/DOC_1#E0089) |  |
+| – – – Destinadas à fabricação de produtos farmacêuticos [()](http://publications.europa.eu/resource/cellar/8f4268d7-4fff-4957-8bb4-18f44c022dd5.0018.03/DOC_1#E0088) |  |
 | – – Outros: |  |
 | – – – Excepto da espécie suína doméstica |  |
 | – Da espécie suína, congeladas: |  |
 | ex020641 00 | – – Fígados: |
-| – – – – Destinados à fabricação de produtos farmacêuticos [()](http://publications.europa.eu/resource/cellar/b7a8cce4-1cee-4a09-acb3-05d9aa2ef53b.0018.03/DOC_1#E0089) |  |
+| – – – – Destinados à fabricação de produtos farmacêuticos [()](http://publications.europa.eu/resource/cellar/8f4268d7-4fff-4957-8bb4-18f44c022dd5.0018.03/DOC_1#E0088) |  |
 | – – – Outros: |  |
 | – – – – Excepto da espécie suína doméstica |  |
 | [▼M9](http://publications.europa.eu/resource/celex/32009R0435) |  |
 | ex020649 00 | – – Outras |
 | – – – Da espécie suína doméstica: |  |
-| – – – – Destinadas à fabricação de produtos farmacêuticos (c) [()](http://publications.europa.eu/resource/cellar/b7a8cce4-1cee-4a09-acb3-05d9aa2ef53b.0018.03/DOC_1#E0089) |  |
+| – – – – Destinadas à fabricação de produtos farmacêuticos [()](http://publications.europa.eu/resource/cellar/8f4268d7-4fff-4957-8bb4-18f44c022dd5.0018.03/DOC_1#E0088) |  |
 | [▼B](http://publications.europa.eu/resource/celex/32007R1234) |  |
 | [**►M9**](http://publications.europa.eu/resource/celex/32009R0435) **◄** | – – – Outros |
 | ex02 06 80 | – Outras, frescas ou refrigeradas: |
-| 0206 80 10 | – – Destinadas à fabricação de produtos farmacêuticos [()](http://publications.europa.eu/resource/cellar/b7a8cce4-1cee-4a09-acb3-05d9aa2ef53b.0018.03/DOC_1#E0089) |
+| 0206 80 10 | – – Destinadas à fabricação de produtos farmacêuticos [()](http://publications.europa.eu/resource/cellar/8f4268d7-4fff-4957-8bb4-18f44c022dd5.0018.03/DOC_1#E0088) |
 | – – Outros: |  |
 | 0206 80 91 | – – – Das espécies cavalar, asinina ou muar |
 | ex02 06 90 | – Outros, congelados: |
-| 0206 90 10 | – – Destinadas à fabricação de produtos farmacêuticos [()](http://publications.europa.eu/resource/cellar/b7a8cce4-1cee-4a09-acb3-05d9aa2ef53b.0018.03/DOC_1#E0089) |
+| 0206 90 10 | – – Destinadas à fabricação de produtos farmacêuticos [()](http://publications.europa.eu/resource/cellar/8f4268d7-4fff-4957-8bb4-18f44c022dd5.0018.03/DOC_1#E0088) |
 | – – Outros: |  |
 | 0206 90 91 | – – – Das espécies cavalar, asinina ou muar |
 | 0208 | Outras carnes e miudezas comestíveis, frescas, refrigeradas ou congeladas |
@@ -94,14 +94,14 @@
 | ex04 08 | Ovos de aves, sem casca, e gemas de ovos, frescos, secos, cozidos em água ou vapor, moldados, congelados ou conservados de outro modo, mesmo adicionados de açúcar ou de outros edulcorantes: |
 | – Gemas de ovos: |  |
 | ex04 08 11 | – – Seca: |
-| 0408 11 20 | – – – Impróprios para usos alimentares [()](http://publications.europa.eu/resource/cellar/b7a8cce4-1cee-4a09-acb3-05d9aa2ef53b.0018.03/DOC_1#E0090) |
+| 0408 11 20 | – – – Impróprios para usos alimentares [()](http://publications.europa.eu/resource/cellar/8f4268d7-4fff-4957-8bb4-18f44c022dd5.0018.03/DOC_1#E0089) |
 | ex04 08 19 | – – Outros: |
-| 0408 19 20 | – – – Impróprios para usos alimentares [()](http://publications.europa.eu/resource/cellar/b7a8cce4-1cee-4a09-acb3-05d9aa2ef53b.0018.03/DOC_1#E0090) |
+| 0408 19 20 | – – – Impróprios para usos alimentares [()](http://publications.europa.eu/resource/cellar/8f4268d7-4fff-4957-8bb4-18f44c022dd5.0018.03/DOC_1#E0089) |
 | – Outros: |  |
 | ex04 08 91 | – – Secos: |
-| 0408 91 20 | – – – Impróprios para usos alimentares [()](http://publications.europa.eu/resource/cellar/b7a8cce4-1cee-4a09-acb3-05d9aa2ef53b.0018.03/DOC_1#E0090) |
+| 0408 91 20 | – – – Impróprios para usos alimentares [()](http://publications.europa.eu/resource/cellar/8f4268d7-4fff-4957-8bb4-18f44c022dd5.0018.03/DOC_1#E0089) |
 | ex04 08 99 | – – Outros: |
-| 0408 99 20 | – – – Impróprios para usos alimentares [()](http://publications.europa.eu/resource/cellar/b7a8cce4-1cee-4a09-acb3-05d9aa2ef53b.0018.03/DOC_1#E0090) |
+| 0408 99 20 | – – – Impróprios para usos alimentares [()](http://publications.europa.eu/resource/cellar/8f4268d7-4fff-4957-8bb4-18f44c022dd5.0018.03/DOC_1#E0089) |
 | 0410 00 00 | Produtos comestíveis de origem animal, não especificados nem compreendidos noutras posições |
 | 0504 00 00 | Tripas, bexigas e estômagos, de animais, (excepto de peixes), inteiros ou em pedaços, frescos, refrigerados, congelados, salgados ou em salmoura, secos ou fumados |
 | ex05 11 | Produtos de origem animal, não especificados nem compreendidos noutras posições; animais mortos dos capítulos 1 ou 3, impróprios para alimentação humana: |
@@ -114,8 +114,8 @@
 | ex07 09 | Outros produtos hortícolas, frescos ou refrigerados: |
 | ex07 09 60 | – Pimentos secos, dos géneros *Capsicum* ou *Pimenta*: |
 | – – Outros: |  |
-| 0709 60 91 | – – – – Do género *Capsicum* destinados à fabricação de capsicina ou de tinturas de oleorresinas de *Capsicum* [()](http://publications.europa.eu/resource/cellar/b7a8cce4-1cee-4a09-acb3-05d9aa2ef53b.0018.03/DOC_1#E0089) |
-| 0709 60 95 | – – – Destinados à fabricação industrial de óleos essenciais ou de resinóides [()](http://publications.europa.eu/resource/cellar/b7a8cce4-1cee-4a09-acb3-05d9aa2ef53b.0018.03/DOC_1#E0089) |
+| 0709 60 91 | – – – – Do género *Capsicum* destinados à fabricação de capsicina ou de tinturas de oleorresinas de *Capsicum* [()](http://publications.europa.eu/resource/cellar/8f4268d7-4fff-4957-8bb4-18f44c022dd5.0018.03/DOC_1#E0088) |
+| 0709 60 95 | – – – Destinados à fabricação industrial de óleos essenciais ou de resinóides [()](http://publications.europa.eu/resource/cellar/8f4268d7-4fff-4957-8bb4-18f44c022dd5.0018.03/DOC_1#E0088) |
 | 0709 60 99 | – – – Outros |
 | ex07 10 | Produtos hortícolas, não cozidos ou cozidos em água ou vapor, congelados: |
 | ex07 10 80 | – Outros produtos hortícolas: |
@@ -196,7 +196,7 @@
 | – Luzerna, sanfeno, trevo, tremoço, ervilhaca e outros produtos forrageiros semelhantes, desidratados por secagem artificial pelo calor, com excepção do feno e das couves forrageiras, bem como dos produtos que contenham feno |  |
 | – Luzerna, sanfeno, trevo, tremoço, ervilhaca, anafa, chícaro comum e serradela, secos de outro modo e moídos |  |
 | ex15 02 00 | Gorduras de animais das espécies bovina, ovina ou caprina, excepto as da posição 1503: |
-| ex150200 10 | – Destinadas a usos industriais, excepto a fabricação de produtos para a alimentação humana, excluídas as gorduras de ossos e as gorduras de resíduos [()](http://publications.europa.eu/resource/cellar/b7a8cce4-1cee-4a09-acb3-05d9aa2ef53b.0018.03/DOC_1#E0089) |
+| ex150200 10 | – Destinadas a usos industriais, excepto a fabricação de produtos para a alimentação humana, excluídas as gorduras de ossos e as gorduras de resíduos [()](http://publications.europa.eu/resource/cellar/8f4268d7-4fff-4957-8bb4-18f44c022dd5.0018.03/DOC_1#E0088) |
 | 1503 00 | Estearina solar, óleo de banha de porco, óleo-estearina, óleo-margarina e óleo de sebo, não emulsionados nem misturados, nem preparados de outro modo |
 | 1504 | Gorduras, óleos e respectivas fracções, de peixes ou de mamíferos marinhos, mesmo refinados, mas não quimicamente modificados |
 | 1507 | Óleo de soja e respectivas fracções, mesmo refinados, mas não quimicamente modificados |
@@ -208,7 +208,7 @@
 | ex15 15 | Outras gorduras e óleos vegetais (incluindo o óleo de jojoba da subposição ex151590 11) e respectivas fracções, fixos, mesmo refinados, mas não quimicamente modificados |
 | ex15 16 | Gorduras e óleos animais ou vegetais e respectivas fracções, parcial ou totalmente hidrogenados, interesterificados, reesterificados ou elaidinizados, mesmo refinados, mas não preparados de outro modo (excluindo os óleos de rícino hidrogenados, denominados «opalwax», da subposição 1516 20 10) |
 | ex15 17 | Margarina; misturas ou preparações alimentícias de gorduras ou de óleos animais ou vegetais ou de fracções das diferentes gorduras ou óleos do presente capítulo, excepto as gorduras e óleos alimentícios, e respectivas fracções, da posição 1516, excluindo as subposições 1517 10 10, 1517 90 10 e 1517 90 93 |
-| 1518 00 31 1518 00 39 | Óleos vegetais fixos, fluidos, simplesmente misturados, destinados a usos técnicos ou industriais, excepto fabricação de produtos para alimentação humana [()](http://publications.europa.eu/resource/cellar/b7a8cce4-1cee-4a09-acb3-05d9aa2ef53b.0018.03/DOC_1#E0089) |
+| 1518 00 31 1518 00 39 | Óleos vegetais fixos, fluidos, simplesmente misturados, destinados a usos técnicos ou industriais, excepto fabricação de produtos para alimentação humana [()](http://publications.europa.eu/resource/cellar/8f4268d7-4fff-4957-8bb4-18f44c022dd5.0018.03/DOC_1#E0088) |
 | 1522 00 91 | Borras de óleos; pastas de neutralização (soapstocks) provenientes do tratamento de matérias gordas ou de ceras animais ou vegetais, excluindo as que contenham óleos com características de azeite de oliveira |
 | 1522 00 99 | Outros resíduos provenientes do tratamento das matérias gordas ou das ceras animais ou vegetais, com exclusão daqueles que contenham óleo com características de azeite de oliveira |
 | ex16 02 | Outras preparações e conservas de carnes, miudezas ou sangue: |
@@ -224,36 +224,4 @@
 | 1602 90 31 | – – – De caça ou de coelho |
 | [▼M9](http://publications.europa.eu/resource/celex/32009R0435) ————— |  |
 | [▼B](http://publications.europa.eu/resource/celex/32007R1234) |  |
-| [**►M9**](http://publications.europa.eu/resource/celex/32009R0435) 1602 90 99**◄** | – – – – – – Excepto de ovinos ou de caprinos |
-| 1603 00 | Extractos e sucos de carne, peixes ou crustáceos, moluscos ou de outros invertebrados aquáticos |
-| 1801 00 00 | Cacau inteiro ou partido, em bruto ou torrado |
-| 1802 00 00 | Cascas, películas e outros desperdícios de cacau |
-| ex20 01 | Produtos hortícolas, frutas e outras partes comestíveis de plantas, preparados ou conservados em vinagre ou em ácido acético: |
-| ex20 01 90 | – Outros: |
-| 2001 90 20 | – – Frutos do género *Capsicum*, excepto pimentos doces ou pimentões |
-| ex20 05 | Outros produtos hortícolas preparados ou conservados, excepto em vinagre ou em ácido acético, não congelados, com excepção dos produtos da posição 2006: |
-| ex20 05 99 | – Outros produtos hortícolas e misturas de produtos hortícolas: |
-| 2005 99 10 | – – Frutos do género *Capsicum*, excepto pimentos doces ou pimentões |
-| ex22 06 | Outras bebidas fermentadas (sidra, perada, hidromel, por exemplo); misturas de bebidas fermentadas e misturas de bebidas fermentadas com bebidas não alcoólicas, não especificadas nem compreendidas noutras posições: |
-| 2206 00 31 a 2206 00 89 | – Excepto água-pé |
-| ex23 01 | Farinhas, pós e pellets, de carnes, miudezas, de peixes ou crustáceos, moluscos ou outros invertebrados aquáticos, impróprios para alimentação humana; torresmos: |
-| 2301 10 00 | – Farinhas, pós e pellets, de carnes ou de miudezas; torresmos |
-| ex23 02 | Sêmeas, farelos e outros resíduos, mesmo em pellets, da peneiração, moagem ou outros tratamentos de cereais ou de leguminosas: |
-| 2302 50 00 | – De leguminosas |
-| 2304 00 00 | Bagaços e outros resíduos sólidos, mesmo triturados ou em pellets, da extracção do óleo de soja |
-| 2305 00 00 | Bagaços e outros resíduos sólidos, mesmo triturados ou em pellets, da extracção do óleo de amendoim |
-| ex23 06 | Bagaços e outros resíduos sólidos, mesmo triturados ou em pellets, da extracção de gorduras ou óleos vegetais, excepto os das posições 2304 ou 2305, com excepção das subposições NC 2306 90 05 (bagaços e outros resíduos sólidos da extracção de germe de milho) e 2306 90 11 e 2306 90 19 (bagaços e outros resíduos sólidos da extracção de azeite) |
-| ex23 07 00 | tártaro em bruto; tártaro em bruto: |
-| 2307 00 90 | – Tártaro em bruto |
-| ex23 08 00 | Matérias vegetais e desperdícios vegetais, resíduos e subprodutos vegetais, mesmo em pellets, dos tipos utilizados na alimentação de animais, não especificados nem compreendidos noutras posições: |
-| 2308 00 90 | – – Excepto bagaço de uvas, bolotas de carvalho e castanhas-da-Índia e outros bagaços de frutas |
-| ex23 09 | Preparações dos tipos utilizados na alimentação de animais: |
-| ex23 09 10 | – Alimentos para cães e gatos, acondicionados para venda a retalho: |
-| 2309 10 90 | – – Excepto os que contenham amido ou fécula, glicose ou xarope de glicose, maltodextrina ou xarope de maltodextrina, classificáveis pelas subposições 1702 30 51 a 1702 30 99, 1702 40 90, 1702 90 50 e 2106 90 55, ou produtos lácteos |
-| ex23 09 90 | – Outros: |
-| 2309 90 10 | – – Produtos denominados «solúveis» de peixe ou de mamíferos marinhos |
-| – – Outras, incluídas as pré-misturas: |  |
-| ex230990 91 a 2309 90 99 | – – – Excepto as que contenham amido ou fécula, glicose ou xarope de glicose, maltodextrina ou xarope de maltodextrina, classificáveis pelas subposições 1702 30 51 a 1702 30 99, 1702 40 90, 1702 90 50 e 2106 90 55, ou produtos lácteos, excluindo: |
-| – Concentrados de proteínas obtidos a partir de sumo de luzerna e de sumo de erva |  |
-| – Produtos desidratados obtidos exclusivamente a partir de desperdícios sólidos e sumos resultantes da preparação dos concentrados referidos no primeiro travessão |  |
-| (^1^)A classificação nesta subposição está sujeita às condições previstas nas disposições comunitárias em vigor na matéria [ver Directiva 94/28/CE do Conselho (JO L 178 de 12.7.1994, p. 66); Decisão 93/623/CEE da Comissão (JO L 298 de 3.12.1993, p. 45)]. (^2^)A classificação nesta subposição está sujeita às condições previstas nas disposições comunitárias em vigor na matéria [ver Directiva 88/661/CEE do Conselho (JO L 382 de 31.12.1988, p. 36); Directiva 94/28/CE do Conselho (JO L 178 de 12.7.1994, p. 66; Decisão 96/510/CE da Comissão (JO L 210 de 20.8.1996, p. 53)]. (^3^)A classificação nesta subposição está sujeita às condições previstas nas disposições comunitárias em vigor na matéria [ver artigos 291.º a 300.º do Regulamento (CEE) n.º 2454/93 da Comissão (JO L 253 de 11.10.1993, p. 1) e respectivas modificações]. (^4^)A classificação nesta subposição está sujeita às condições previstas na secção II, letra F, das disposições preliminares da Nomenclatura Combinada. |  |
+| (^1^) A classificação nesta subposição está sujeita às condições previstas nas disposições comunitárias em vigor na matéria [ver Directiva 94/28/CE do Conselho (JO L 178 de 12.7.1994, p. 66); Decisão 93/623/CEE da Comissão (JO L 298 de 3.12.1993, p. 45)]. (^2^) A classificação nesta subposição está sujeita às condições previstas nas disposições comunitárias em vigor na matéria [ver Directiva 88/661/CEE do Conselho (JO L 382 de 31.12.1988, p. 36); Directiva 94/28/CE do Conselho (JO L 178 de 12.7.1994, p. 66; Decisão 96/510/CE da Comissão (JO L 210 de 20.8.1996, p. 53)]. (^3^) A classificação nesta subposição está sujeita às condições previstas nas disposições comunitárias em vigor na matéria [ver artigos 291.º a 300.º do Regulamento (CEE) n.º 2454/93 da Comissão (JO L 253 de 11.10.1993, p. 1) e respectivas modificações]. (^4^) A classificação nesta subposição está sujeita às condições previstas na secção II, letra F, das disposições preliminares da Nomenclatura Combinada. |  |

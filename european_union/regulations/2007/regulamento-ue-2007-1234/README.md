@@ -21,3 +21,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-08-01 | REGULAMENTO (CE) N. o 435/2009 e mais 1 ato |
 | 2010-05-01 | REGULAMENTO (CE) N. o 1047/2009 e mais 1 ato |
 | 2010-06-19 | REGULAMENTO (UE) N. o 513/2010 |
+| 2011-01-01 | Regulamento (UE) n. o 1234/2010 |

@@ -14,6 +14,6 @@ f) Carne de suíno;
 
 g) Carne de ovino e de caprino.
 
-A Comissão pode alterar a lista dos produtos enumerados na alínea c) do primeiro parágrafo se a situação do mercado o exigir.
+1. A Comissão pode alterar a lista dos produtos enumerados na alínea c) do primeiro parágrafo se a situação do mercado o exigir.
 
 2. A Comissão fixa a ajuda à armazenagem privada estabelecida no n.º 1 previamente ou por concurso.

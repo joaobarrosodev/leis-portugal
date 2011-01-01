@@ -1,8 +1,10 @@
-###### Artigo 178.º — Carácter obrigatório de acordos e práticas concertadas para não membros no sector do tabaco
+###### Artigo 178.º
+
+Carácter obrigatório de acordos e práticas concertadas para não membros no sector do tabaco
 
 1. As organizações interprofissionais no sector do tabaco podem solicitar que, nas zonas em que exercem as suas actividades, alguns dos seus acordos ou práticas concertadas sejam tornados obrigatórios, durante um período limitado, para os operadores individuais e agrupamentos do sector económico em causa não membros dos ramos profissionais por elas representados.
 
-Para obterem uma extensão da aplicação das suas regras, as organizações interprofissionais devem representar pelo menos dois terços da produção e/ou comércio em causa. Caso o projecto de extensão das regras tenha um âmbito inter-regional, as organizações interprofissionais devem comprovar um mínimo de representatividade em relação a cada um dos ramos associados, em cada uma das regiões abrangidas.
+1. Para obterem uma extensão da aplicação das suas regras, as organizações interprofissionais devem representar pelo menos dois terços da produção e/ou comércio em causa. Caso o projecto de extensão das regras tenha um âmbito inter-regional, as organizações interprofissionais devem comprovar um mínimo de representatividade em relação a cada um dos ramos associados, em cada uma das regiões abrangidas.
 
 2. As regras para as quais é solicitada uma extensão do âmbito de aplicação devem estar em vigor há, pelo menos um ano, e incidir num dos seguintes elementos:
 

@@ -1,4 +1,6 @@
-###### Artigo 62.º — Açúcar industrial
+###### Artigo 62.º
+
+Açúcar industrial
 
 1. O açúcar industrial, a isoglicose industrial e o xarope de inulina industrial ficam reservados para a produção de um dos produtos referidos no n.º 2 se:
 
@@ -8,7 +10,7 @@ b) Forem entregues ao utilizador o mais tardar em 30 de Novembro da campanha de 
 
 2. A Comissão elabora uma lista dos produtos em cujo fabrico são utilizados açúcar, isoglicose ou xarope de inulina industriais.
 
-A lista inclui, nomeadamente:
+2. A lista inclui, nomeadamente:
 
 a) Bioetanol, álcool, rum, leveduras vivas e quantidades de xaropes para barrar e de xaropes para transformar em «*Rinse appelstroop*»;
 

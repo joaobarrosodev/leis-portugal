@@ -1,8 +1,10 @@
-###### Artigo 39.º — Regras relativas à armazenagem
+###### Artigo 39.º
+
+Regras relativas à armazenagem
 
 1. Os organismos pagadores só podem armazenar fora do território do Estado-Membro a cuja jurisdição estão submetidos produtos que tenham comprado depois de a isso terem sido autorizados pela Comissão.
 
-Para efeitos do presente artigo, os territórios da Bélgica e do Luxemburgo são considerados um único Estado-Membro.
+1. Para efeitos do presente artigo, os territórios da Bélgica e do Luxemburgo são considerados um único Estado-Membro.
 
 2. A autorização é concedida se a armazenagem for indispensável e tendo em conta:
 

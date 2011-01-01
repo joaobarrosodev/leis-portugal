@@ -6,7 +6,7 @@ Entrada em vigor
 
 2. O presente regulamento é aplicável a partir de 1 de Janeiro de 2008.
 
-É, contudo, aplicável:
+2. É, contudo, aplicável:
 
 a) No que se refere aos sectores dos cereais, das sementes, do lúpulo, do azeite e da azeitona de mesa, do linho e do cânhamo, do tabaco em rama, da carne de bovino, da carne de suíno, da carne de ovino e caprino, dos ovos e da carne de aves de capoeira, a partir de 1 de Julho de 2008;
 
@@ -24,7 +24,7 @@ g) No que se refere ao sistema de contenção da produção de leite estabelecid
 
 h) No que se refere às grelhas comunitárias de classificação de carcaças a que se refere o n.º 1 do artigo 39.º, a partir de 1 de Janeiro de 2009.
 
-Os artigos 27.º, 39.º e 172.º são aplicáveis a partir de 1 de Janeiro de 2008 e os artigos 149.º a 152.º a partir de 1 de Julho de 2008 para todos os produtos em causa.
+2. Os artigos 27.º, 39.º e 172.º são aplicáveis a partir de 1 de Janeiro de 2008 e os artigos 149.º a 152.º a partir de 1 de Julho de 2008 para todos os produtos em causa.
 
 3. No que se refere ao sector do açúcar, o Título I da Parte II são aplicáveis até ao fim da campanha de comercialização de açúcar de 2014/2015.
 

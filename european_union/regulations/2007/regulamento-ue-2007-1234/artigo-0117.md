@@ -1,4 +1,6 @@
-###### Artigo 117.º — Certificação do lúpulo
+###### Artigo 117.º
+
+Certificação do lúpulo
 
 1. Os produtos do sector do lúpulo, colhidos ou preparados na Comunidade, são submetidos a um procedimento de certificação.
 
@@ -14,7 +16,7 @@ c) A(s) variedade(s).
 
 4. Os produtos do sector do lúpulo só podem ser comercializados ou exportados se tiver sido emitido o certificado referido nos n.^os^ 1, 2 e 3.
 
-No caso de produtos do sector do lúpulo importados, o atestado previsto no n.º 2 do artigo 158.º é reconhecido como equivalente ao certificado.
+4. No caso de produtos do sector do lúpulo importados, o atestado previsto no n.º 2 do artigo 158.º é reconhecido como equivalente ao certificado.
 
 5. Podem ser adoptadas pela Comissão medidas derrogatórias do disposto no n.º 4:
 
@@ -22,7 +24,7 @@ a) Com vista a satisfazer as exigências comerciais de certos países terceiros;
 
 b) Para produtos destinados a utilizações especiais.
 
-As medidas referidas no primeiro parágrafo:
+5. As medidas referidas no primeiro parágrafo:
 
 a) Não devem prejudicar a comercialização normal dos produtos para os quais tenha sido emitido o certificado;
 

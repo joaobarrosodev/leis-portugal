@@ -34,7 +34,7 @@ d) Na falta de um acordo do tipo referido nas alíneas a) ou b), os acordos real
 
 — do Protocolo n.º 3 do Anexo V do Acordo de Parceria ACP-CE, ou
 
-— do Acordo entre a Comunidade Europeia e a República da Índia sobre o Açúcar de Cana ([^88^](http://publications.europa.eu/resource/cellar/b7a8cce4-1cee-4a09-acb3-05d9aa2ef53b.0018.03/DOC_1#E0093));
+— do Acordo entre a Comunidade Europeia e a República da Índia sobre o Açúcar de Cana ([^88^](http://publications.europa.eu/resource/cellar/8f4268d7-4fff-4957-8bb4-18f44c022dd5.0018.03/DOC_1#E0092));
 
 13. «Refinaria a tempo inteiro»: uma unidade de produção:
 

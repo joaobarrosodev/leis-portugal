@@ -44,7 +44,7 @@ No que respeita aos cereais, o presente regulamento abrange os produtos indicado
 | – – Outros: |  |  |
 | – – – Outros: |  |  |
 | [▼M9](http://publications.europa.eu/resource/celex/32009R0435) |  |  |
-|  | ex170230 50 | – – Outros: Em pó branco cristalino, mesmo aglomerado, contendo em peso, no estado seco, menos de 99 % de glicose |
+|  | ex170230 50 | – – Outros: – – – Em pó branco cristalino, mesmo aglomerado, contendo em peso, no estado seco, menos de 99 % de glicose |
 |  | ex170230 90 | – – – Outros, contendo em peso, no estado seco, menos de 99 % de glicose |
 | [▼B](http://publications.europa.eu/resource/celex/32007R1234) |  |  |
 |  | ex17 02 40 | – Glicose e xarope de glicose, contendo em peso, no estado seco um teor de frutose (levulose) igual ou superior a 20% e inferior a 50%, excepto açúcar invertido: |
@@ -76,4 +76,3 @@ No que respeita aos cereais, o presente regulamento abrange os produtos indicado
 |  | 2309 90 20 | [**►M9**](http://publications.europa.eu/resource/celex/32009R0435) – Produtos referidos na nota complementar 5 do capítulo 23 da Nomenclatura Combinada **◄** |
 | [**►M9**](http://publications.europa.eu/resource/celex/32009R0435) – Outras, incluídas as pré-misturas: **◄** |  |  |
 |  | 2309 90 31 2309 90 33 2309 90 41 2309 90 43 2309 90 51 2309 90 53 | [**►M9**](http://publications.europa.eu/resource/celex/32009R0435) – – Contendo amido ou fécula, glicose ou xarope de glicose, maltodextrina ou xarope de maltodextrina das subposições 1702 30 50, 1702 30 90, 1702 40 90, 1702 90 50 e 2106 90 55, ou produtos lácteos: **◄** |
-| (^1^)Para aplicação desta subposição, entende-se por «produtos lácteos» os produtos classificáveis nas posições 0401 a 0406, assim como nas subposições 1702 11, 1702 19 e 2106 90 51. |  |  |

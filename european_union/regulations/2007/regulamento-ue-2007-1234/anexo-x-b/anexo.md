@@ -9,7 +9,7 @@
 | EL | 14 286 | 19 167 | 19 840 | 24 237 | 23 945 | 23 963 |
 | ES | 213 820 | 284 219 | 279 038 | 358 000 | 352 774 | 353 081 |
 | FR | 171 909 | 226 814 | 224 055 | 284 299 | 280 311 | 280 545 |
-| IT [(^1^)](http://publications.europa.eu/resource/cellar/b7a8cce4-1cee-4a09-acb3-05d9aa2ef53b.0018.03/DOC_1#E0097) | 238 223 | 298 263 | 294 135 | 341 174 | 336 736 | 336 997 |
+| IT [(^1^)](http://publications.europa.eu/resource/cellar/8f4268d7-4fff-4957-8bb4-18f44c022dd5.0018.03/DOC_1#E0096) | 238 223 | 298 263 | 294 135 | 341 174 | 336 736 | 336 997 |
 | CY | 2 749 | 3 704 | 3 801 | 4 689 | 4 643 | 4 646 |
 | LT | 30 | 37 | 45 | 45 | 45 | 45 |
 | LU | 344 | 467 | 485 | 595 | 587 | 588 |
@@ -21,4 +21,4 @@
 | SI | 3 522 | 3 770 | 3 937 | 5 119 | 5 041 | 5 045 |
 | SK | 2 938 | 4 022 | 4 160 | 5 147 | 5 082 | 5 085 |
 | UK | 0 | 61 | 67 | 124 | 120 | 120 |
-| (^1^)Os limites máximos nacionais constantes do anexo VIII do Regulamento (CE) n.º 1782/2003 para a Itália correspondentes aos exercícios de 2008, 2009 e 2010 são reduzidos num montante de 20 milhões de EUR; este montante foi incluído nos montantes do orçamento da Itália para os exercícios de 2009, 2010 e 2011 previstos no presente quadro. |  |  |  |  |  |  |
+| (^*^) Os limites máximos nacionais constantes do anexo VIII do Regulamento (CE) n.º 1782/2003 para a Itália correspondentes aos exercícios de 2008, 2009 e 2010 são reduzidos num montante de 20 milhões de EUR; este montante foi incluído nos montantes do orçamento da Itália para os exercícios de 2009, 2010 e 2011 previstos no presente quadro. |  |  |  |  |  |  |
