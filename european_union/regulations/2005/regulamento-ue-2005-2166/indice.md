@@ -30,33 +30,11 @@
 
 [Artigo 8.º — Limitação do esforço](artigo-0008.md)
 
-## CAPÍTULO IV
-
-### CONTROLO, INSPECÇÃO E VIGILÂNCIA
-
-[Artigo 9.º — Margem de tolerância](artigo-0009.md)
-
-[Artigo 10.º — Pesagem das quantidades desembarcadas](artigo-0010.md)
-
-[Artigo 11.º — Notificação prévia](artigo-0011.md)
-
-[Artigo 12.º — Estiva separada da pescada do Sul e dos lagostins](artigo-0012.md)
-
-[Artigo 13.º — Transporte de pescada do Sul e de lagostins](artigo-0013.md)
-
-[Artigo 14.º — Programa de controlo específico](artigo-0014.md)
-
 ## CAPÍTULO V
 
 ### ALTERAÇÕES DO REGULAMENTO (CE) N.º 850/98
 
 [Artigo 15.º — Restrições aplicáveis à pesca de lagostins](artigo-0015.md)
-
-[«Artigo 29.º-B — Restrições aplicáveis à pesca de lagostins](artigo-29-o-b.md)
-
-## Notas
-
-> [(^*1^)](http://publications.europa.eu/resource/cellar/636b3e72-911b-4788-9cbc-56d2ede4916f.0016.03/DOC_1#ntc*1-L_2005345PT.01000501-E0007) [JO L 358 de 31.12.2002, p. 59](http://publications.europa.eu/resource/oj/JOL_2002_358_R_TOC).»."
 
 [Artigo 16.º — Relatório sobre o plano de recuperação](artigo-0016.md)
 
@@ -65,3 +43,21 @@
 ### DISPOSIÇÕES FINAIS
 
 [Artigo 17.º — Entrada em vigor](artigo-0017.md)
+
+## ANEXO
+
+[Método de cálculo de um TAC para as divisões CIEM VIIIc e IXa aplicável à pescada do Sul no caso de só existir uma previsão científica de capturas para uma parte da zona](anexo/metodo-de-calculo-de-um-tac-para-as-divisoes-ciem-viiic-e-ix.md)
+
+## Notas
+
+> ([^1^](http://publications.europa.eu/resource/cellar/b806a8e2-b988-41f9-b759-bab69887f92e.0018.03/DOC_1#src.E0001)) Parecer emitido em 14 de Abril de 2005 (Ainda não publicado no Jornal Oficial).
+
+> ([^2^](http://publications.europa.eu/resource/cellar/b806a8e2-b988-41f9-b759-bab69887f92e.0018.03/DOC_1#src.E0002)) JO L 358 de 31.12.2002, p. 59.
+
+> ([^3^](http://publications.europa.eu/resource/cellar/b806a8e2-b988-41f9-b759-bab69887f92e.0018.03/DOC_1#src.E0003)) JO L 261 de 20.10.1993, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 768/2005 (JO L 128 de 21.5.2005, p. 1).
+
+> ([^4^](http://publications.europa.eu/resource/cellar/b806a8e2-b988-41f9-b759-bab69887f92e.0018.03/DOC_1#src.E0004)) JO L 125 de 27.4.1998, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1568/2005 (JO L 252 de 28.9.2005, p. 2).
+
+> ([^5^](http://publications.europa.eu/resource/cellar/b806a8e2-b988-41f9-b759-bab69887f92e.0018.03/DOC_1#src.E0005)) JO L 12 de 14.1.2005, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1936/2005 (JO L 311 de 26.11.2005, p. 1).
+
+> ([^6^](http://publications.europa.eu/resource/cellar/b806a8e2-b988-41f9-b759-bab69887f92e.0018.03/DOC_1#src.E0007)) JO L 358 de 31.12.2002, p. 59.».

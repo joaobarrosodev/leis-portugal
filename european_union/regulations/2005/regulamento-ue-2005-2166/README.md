@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2006-06-29 | Regulamento (CE) n. o 2166/2005 do Conselho, de 20 de Dezembro de 2005 |
+| 2011-01-01 | REGULAMENTO (CE) N. o 1224/2009 |
