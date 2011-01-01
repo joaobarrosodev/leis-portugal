@@ -1,18 +1,20 @@
 ###### Artigo 11.º — Taxas - categoria C
 
-As taxas aplicáveis aos veículos da categoria C são as seguintes:
+1 - As taxas aplicáveis aos veículos da categoria C são as seguintes:
 
 Veículos de peso bruto inferior a 12 t
 
 (ver documento original)
 
-Veículos a motor de peso bruto (igual ou maior que) 12 t
+Veículos a motor de peso bruto superior ou igual a 12 t
 
 (ver documento original)
 
 Veículos articulados e conjuntos de veículos
 
 (ver documento original)
+
+> Alterado pelo/a Artigo 114.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01
 
 > Alterado pelo/a Artigo 107.º do/a [Lei n.º 3-B/2010 - Diário da República n.º 82/2010, 1º Suplemento, Série I de 2010-04-28](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), em vigor a partir de 2010-04-29
 

@@ -162,7 +162,7 @@
 
 [Artigo 51.º — Serviço de incêndio, funções de autoridade e afectação ao parque do Estado](anexo-i/artigo-0051.md)
 
-[Artigo 52.º — Pessoas colectivas de utilidade pública e instituições particulares de solidariedade social](anexo-i/artigo-0052.md)
+[Artigo 52.º — Instituições particulares de solidariedade social](anexo-i/artigo-0052.md)
 
 [Artigo 53.º — Táxis e veículos afectos à actividade de aluguer](anexo-i/artigo-0053.md)
 

@@ -1,6 +1,6 @@
 ###### Artigo 11.º — Taxas - veículos usados
 
-1 - O imposto incidente sobre veículos portadores de matrículas definitivas comunitárias atribuídas por outros Estados membros da União Europeia é objecto de liquidação provisória, com base na aplicação das percentagens de redução, previstas na tabela D, ao imposto resultante da componente cilindrada da tabela respectiva, as quais estão associadas à desvalorização social média dos veículos no mercado nacional, calculada com referência à desvalorização comercial média corrigida do respectivo custo de impacte ambiental:
+1 - O imposto incidente sobre veículos portadores de matrículas definitivas comunitárias atribuídas por outros Estados membros da União Europeia é objecto de liquidação provisória, com base na aplicação das percentagens de redução previstas na tabela D ao imposto resultante da tabela respectiva, as quais estão associadas à desvalorização social média dos veículos no mercado nacional, calculada com referência à desvalorização comercial média corrigida do respectivo custo de impacte ambiental:
 
 TABELA D
 
@@ -8,9 +8,9 @@ TABELA D
 
 2 - Para efeitos de aplicação do número anterior, entende-se por «tempo de uso» o período decorrido desde a atribuição da primeira matrícula e respectivos documentos pela entidade competente até ao termo do prazo para apresentação da declaração aduaneira de veículos.
 
-3 - Sem prejuízo da liquidação provisória efectuada, sempre que o sujeito passivo entenda que o montante do imposto apurado nos termos do n.º 1 excede o imposto calculado por aplicação da fórmula a seguir indicada, pode requerer ao director da alfândega, até ao termo do prazo de pagamento a que se refere o n.º 1 do artigo 27.º, que a mesma seja aplicada à tributação do veículo, tendo em vista a liquidação definitiva do imposto.
+3 - Sem prejuízo da liquidação provisória efectuada, sempre que o sujeito passivo entenda que o montante do imposto apurado nos termos do n.º 1 excede o imposto calculado por aplicação da fórmula a seguir indicada, pode requerer ao director da alfândega, mediante o pagamento prévio de taxa a fixar por portaria do membro do Governo responsável pela área das finanças, e até ao termo do prazo de pagamento a que se refere o n.º 1 do artigo 27.º, que a mesma seja aplicada à tributação do veículo, tendo em vista a liquidação definitiva do imposto:
 
-ISV = (V/VR) x Y + C
+ISV = (V/VR) x (Y + C)
 
 em que:
 
@@ -27,5 +27,7 @@ C é o 'custo de impacte ambiental', aplicável a veículos sujeitos à tabela A
 4 - Na falta de pedido de avaliação formulado nos termos do número anterior presume--se que o sujeito passivo aceita como definitiva a liquidação do imposto feita por aplicação da tabela constante do n.º 1.
 
 5 - (Revogado.)
+
+> Alterado pelo/a Artigo 113.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01
 
 > Alterado pelo/a Artigo 89.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01

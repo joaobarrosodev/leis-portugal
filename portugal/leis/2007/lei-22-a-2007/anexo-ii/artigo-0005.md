@@ -16,7 +16,7 @@ e) Automóveis ligeiros de passageiros que se destinem ao serviço de aluguer co
 
 a) Pessoas com deficiência cujo grau de incapacidade seja igual ou superior a 60% em relação a veículos das categorias A, B e E e nas condições previstas no n.º 5;
 
-b) Pessoas colectivas de utilidade pública e instituições particulares de solidariedade social, nas condições previstas no n.º 6.
+b) Instituições particulares de solidariedade social, nas condições previstas no n.º 6.
 
 3 - A isenção a que se refere a alínea b) do n.º 1 é reconhecida mediante despacho do Director-Geral dos Impostos sobre pedido acompanhado por declaração do Ministério dos Negócios Estrangeiros que comprove os pressupostos da isenção.
 
@@ -31,6 +31,8 @@ b) Pessoas colectivas de utilidade pública e instituições particulares de sol
 a) Os veículos da categoria D, quando autorizados ou licenciados para o transporte de grandes objectos;
 
 b) Os veículos das categorias C e D que efectuem transporte exclusivamente na área territorial de uma região autónoma.
+
+> Alterado pelo/a Artigo 114.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01
 
 > Alterado pelo/a Artigo 107.º do/a [Lei n.º 3-B/2010 - Diário da República n.º 82/2010, 1º Suplemento, Série I de 2010-04-28](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), em vigor a partir de 2010-04-29
 

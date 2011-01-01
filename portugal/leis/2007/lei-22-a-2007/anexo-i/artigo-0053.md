@@ -10,7 +10,7 @@
 
 5 - Os automóveis ligeiros de passageiros e de utilização mista não previstos nos artigos 8.º e 9.º, novos, que se destinem ao exercício de actividades de aluguer sem condutor, beneficiam, na introdução no consumo, de uma redução correspondente a 50 % do montante do imposto, nas condições seguintes:
 
-a) Os veículos devem possuir um nível de emissão de CO(índice 2) até 130 g/km, confirmadas pelo respectivo certificado de conformidade;
+a) Os veículos devem possuir um nível de emissão de CO(índice 2) até 120 g/km, confirmado pelo respectivo certificado de conformidade;
 
 b) As empresas beneficiárias locadoras devem estar licenciadas para o exercício exclusivo da actividade de aluguer de automóveis;
 
@@ -19,6 +19,8 @@ c) Os veículos objecto de redução do imposto não podem ser alugados ou cedid
 d) Os alugueres devem ser titulados por contrato, devendo os veículos circular acompanhados de documento emitido pela locadora, que identifique o locatário, a residência e o período de tempo de aluguer do veículo.
 
 6 - O estatuto de entidade beneficiária exige a inscrição prévia na Direcção-Geral das Alfândegas e dos Impostos Especiais sobre o Consumo, instruído com cópia do alvará para o exercício da actividade e prova da qualidade da forma societária do sujeito passivo, sendo as reduções do imposto para os veículos requeridas através de formulário próprio, anterior ou concomitante à apresentação da declaração aduaneira de veículos (DAV).
+
+> Alterado pelo/a Artigo 113.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01
 
 > Alterado pelo/a Artigo 104.º do/a [Lei n.º 3-B/2010 - Diário da República n.º 82/2010, 1º Suplemento, Série I de 2010-04-28](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), em vigor a partir de 2010-04-29
 
