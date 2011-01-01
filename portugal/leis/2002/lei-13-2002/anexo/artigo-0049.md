@@ -16,7 +16,7 @@ b) Da impugnação de decisões de aplicação de coimas e sanções acessórias
 
 c) Das acções destinadas a obter o reconhecimento de direitos ou interesses legalmente protegidos em matéria fiscal;
 
-d) Dos incidentes, embargos de terceiro, verificação e graduação de créditos, anulação da venda, oposições e impugnação de actos lesivos, bem como de todas as questões relativas à legitimidade dos responsáveis subsidiários, levantadas nos processos de execução fiscal;
+d) Dos incidentes, embargos de terceiro, reclamação da verificação e graduação de créditos, anulação da venda, oposições e impugnação de actos lesivos, bem como de todas as questões relativas à legitimidade dos responsáveis subsidiários, levantadas nos processos de execução fiscal;
 
 e) Dos seguintes pedidos:
 
@@ -39,6 +39,8 @@ f) Das demais matérias que lhes sejam deferidas por lei.
 2 - Compete ainda aos tribunais tributários cumprir os mandatos emitidos pelo Supremo Tribunal Administrativo ou pelos tribunais centrais administrativos e satisfazer as diligências pedidas por carta, ofício ou outros meios de comunicação que lhe sejam dirigidos por outros tribunais tributários.
 
 3 - Sem prejuízo das competências próprias dos órgãos da administração tributária, nas execuções que sejam da competência dos tribunais tributários, as funções de agente de execução são desempenhadas por oficial de justiça.
+
+> Alterado pelo/a Artigo 129.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 166/2009 - Diário da República n.º 147/2009, Série I de 2009-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2009-493057), em vigor a partir de 2010-01-01
 

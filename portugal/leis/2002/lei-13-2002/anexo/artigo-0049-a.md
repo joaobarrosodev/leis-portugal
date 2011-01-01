@@ -12,7 +12,7 @@ iii) Dos actos administrativos respeitantes a questões fiscais que não sejam a
 
 b) Das acções destinadas a obter o reconhecimento de direitos ou interesses legalmente protegidos em matéria fiscal, cujo valor ultrapasse 10 vezes o valor da alçada dos Tribunais da Relação;
 
-c) De providências cautelares para garantia de créditos fiscais, cujo valor ultrapasse 10 vezes o valor da alçada dos Tribunais da Relação;
+c) Dos incidentes, embargos de terceiro, reclamação da verificação e graduação de créditos, anulação da venda, oposições e impugnação de actos lesivos, bem como de todas as questões relativas à legitimidade dos responsáveis subsidiários, levantadas nos processos de execução fiscal, cujo valor ultrapasse dez vezes o valor da alçada dos Tribunais da Relação;
 
 d) Dos seguintes pedidos:
 
@@ -40,7 +40,7 @@ v) Dos actos administrativos respeitantes a questões fiscais que não sejam atr
 
 b) Das acções destinadas a obter o reconhecimento de direitos ou interesses legalmente protegidos em matéria fiscal, cujo valor ultrapasse duas vezes o valor da alçada dos Tribunais da Relação;
 
-c) Dos incidentes, embargos de terceiro, verificação e graduação de créditos, anulação da venda, oposições e impugnação de actos lesivos, bem como de todas as questões relativas à legitimidade dos responsáveis subsidiários, levantadas nos processos de execução fiscal, cujo valor ultrapasse duas vezes o valor da alçada dos Tribunais da Relação;
+c) Dos incidentes, embargos de terceiro, reclamação da verificação e graduação de créditos, anulação da venda, oposições e impugnação de actos lesivos, bem como de todas as questões relativas à legitimidade dos responsáveis subsidiários, levantadas nos processos de execução fiscal, cujo valor ultrapasse duas vezes o valor da alçada dos Tribunais da Relação;
 
 d) De providências cautelares para garantia de créditos fiscais, cujo valor ultrapasse duas vezes o valor da alçada dos Tribunais da Relação;
 
@@ -72,7 +72,7 @@ v) Dos actos administrativos respeitantes a questões fiscais que não sejam atr
 
 b) Das acções destinadas a obter o reconhecimento de direitos ou interesses legalmente protegidos em matéria fiscal, cujo valor não ultrapasse duas vezes o valor da alçada dos Tribunais da Relação;
 
-c) Dos incidentes, embargos de terceiro, verificação e graduação de créditos, anulação da venda, oposições e impugnação de actos lesivos, bem como de todas as questões relativas à legitimidade dos responsáveis subsidiários, levantadas nos processos de execução fiscal, cujo valor não ultrapasse duas vezes o valor da alçada dos Tribunais da Relação;
+c) Dos incidentes, embargos de terceiro, reclamação da verificação e graduação de créditos, anulação da venda, oposições e impugnação de actos lesivos, bem como de todas as questões relativas à legitimidade dos responsáveis subsidiários, levantadas nos processos de execução fiscal, cujo valor não ultrapasse duas vezes o valor da alçada dos Tribunais da Relação;
 
 d) De providências cautelares para garantia de créditos fiscais, cujo valor não ultrapasse duas vezes o valor da alçada dos Tribunais da Relação;
 
@@ -91,5 +91,7 @@ f) Das demais matérias que lhes sejam deferidas por lei.
 4 - O juízo de pequena instância tributária funciona sempre com juiz singular.
 
 5 - As competências referidas no n.º 2 do artigo anterior consideram-se deferidas ao juízo de média instância tributária.
+
+> Alterado pelo/a Artigo 129.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 166/2009 - Diário da República n.º 147/2009, Série I de 2009-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2009-493057), em vigor a partir de 2010-01-01
