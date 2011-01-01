@@ -12,6 +12,12 @@ Canfecloro — código 1000000: soma dos três compostos indicadores Parlar n.º
 
 > Clordano — código 1000000: soma dos isómeros cis e trans e do oxiclordano, expressa em clordano
 
+> Clortalonil (R) — código 1012000: SDS-3701
+
+> Clortalonil (R) — código 1013000: SDS-3701
+
+> Clortalonil (R) — código 1014000: SDS-3701
+
 > Clorprofame — código 0211000: clorprofame
 
 > Clorprofame — código 1000000: clorprofame e ácido 4’-hidroxicloroprofame-O-sulfónico (4-HSA), expressos em clorprofame
