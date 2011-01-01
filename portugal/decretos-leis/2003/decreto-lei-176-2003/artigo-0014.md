@@ -2,7 +2,7 @@
 
 1 - O montante do abono de família para crianças e jovens é variável em função do nível de rendimentos, da composição do agregado familiar em que se insere o titular do direito à prestação e da respectiva idade.
 
-2 - Para efeito da determinação do montante do abono de família para crianças e jovens são estabelecidos os seguintes escalões de rendimentos indexados ao valor do indexante dos apoios sociais (IAS), em vigor à data a que se reportam os rendimentos apurados:
+2 - Para efeitos da determinação do montante do abono de família para crianças e jovens são estabelecidos os seguintes escalões de rendimentos indexados ao valor do indexante dos apoios sociais (IAS), em vigor à data a que se reportam os rendimentos apurados:
 
 1.º escalão - rendimentos iguais ou inferiores a 0,5;
 
@@ -10,11 +10,7 @@
 
 3.º escalão - rendimentos superiores a 1 e iguais ou inferiores a 1,5;
 
-4.º escalão - rendimentos superiores a 1,5 e iguais ou inferiores a 2,5;
-
-5.º escalão - rendimentos superiores a 2,5 e iguais ou inferiores a 5;
-
-6.º escalão - rendimentos superiores a 5.
+4.º escalão - rendimentos superiores a 1,5.
 
 3 - O valor anual dos rendimentos a considerar para efeitos do número anterior corresponde a 14 vezes o valor do IAS.
 
@@ -27,6 +23,8 @@
 7 - Sempre que haja modificação da composição do agregado familiar que determina a alteração dos rendimentos de referência, o escalão de rendimentos de que depende a modulação dos montantes do abono de família para crianças e jovens deve ser reavaliado.
 
 8 - Os efeitos decorrentes da reavaliação, prevista no número anterior, produzem-se a partir do mês seguinte àquele em que ocorreram os factos determinantes da alteração do escalão.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 116/2010 - Diário da República n.º 206/2010, Série I de 2010-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2010-308078), produz efeitos a partir de 2010-11-01
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 245/2008 - Diário da República n.º 244/2008, Série I de 2008-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/245-2008-443898), em vigor a partir de 2009-01-01
 
