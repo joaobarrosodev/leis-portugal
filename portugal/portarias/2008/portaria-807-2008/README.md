@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2008-08-08 | Portaria n.º 807/2008 |
+| 2011-01-01 | Lei n.º 3-B/2010 e mais 1 ato |
