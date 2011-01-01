@@ -4,12 +4,4 @@ O presente regulamento entra em vigor vinte dias após a sua publicação no *Jo
 
 O presente regulamento é obrigatório em todos os seus elementos e directamente aplicável em todos os Estados-Membros.
 
-Feito em Bruxelas, em 23 de Fevereiro de 2006.
-
-***Pelo Conselho***
-
-***A Presidente***
-
-**E. GEHRER**
-
 ---

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2006-09-29 | Regulamento (CE) n. o 388/2006 do Conselho, de 23 de Fevereiro de 2006 |
+| 2011-01-01 | REGULAMENTO (CE) N. o 1224/2009 |

@@ -8,13 +8,11 @@ Tendo em conta o Tratado que institui a Comunidade Europeia, nomeadamente o arti
 
 Tendo em conta a proposta da Comissão,
 
-Tendo em conta o parecer do Parlamento Europeu [([^1])](http://publications.europa.eu/resource/cellar/3db24c14-5983-4ffd-9c65-514f8f604dc2.0016.03/DOC_1#ntr1-L_2006065PT.01000101-E0001),
-
-Considerando o seguinte:
+Tendo em conta o parecer do Parlamento Europeu ([^1^](http://publications.europa.eu/resource/cellar/240c3fd1-93ec-495e-9c24-2293848ee145.0018.03/DOC_1#E0001)),
 
 (1) Um parecer científico recente, emitido pelo Conselho Internacional de Exploração do Mar (CIEM), indica que os níveis de mortalidade por pesca das unidades populacionais de linguado nas divisões CIEM VIIIa e VIIIb têm vindo a provocar a erosão das quantidades de peixes adultos presentes no mar, a ponto de comprometer a reconstituição por reprodução das unidades populacionais, que estão, por conseguinte, ameaçadas de ruptura.
 
-(2) É igualmente necessário adoptar medidas para estabelecer um plano plurianual para a gestão das unidades populacionais de linguado no Golfo da Biscaia, em conformidade com o artigo 5.º do Regulamento (CE) n.º 2371/2002, de 20 de Dezembro de 2002, relativo à conservação e à exploração sustentável dos recursos haliêuticos no âmbito da Política Comum das Pescas [([^2])](http://publications.europa.eu/resource/cellar/3db24c14-5983-4ffd-9c65-514f8f604dc2.0016.03/DOC_1#ntr2-L_2006065PT.01000101-E0002).
+(2) É igualmente necessário adoptar medidas para estabelecer um plano plurianual para a gestão das unidades populacionais de linguado no Golfo da Biscaia, em conformidade com o artigo 5.º do Regulamento (CE) n.º 2371/2002, de 20 de Dezembro de 2002, relativo à conservação e à exploração sustentável dos recursos haliêuticos no âmbito da Política Comum das Pescas ([^2^](http://publications.europa.eu/resource/cellar/240c3fd1-93ec-495e-9c24-2293848ee145.0018.03/DOC_1#E0002)).
 
 (3) O plano tem como objectivo garantir uma exploração do linguado do Golfo da Biscaia que crie condições sustentáveis nos planos económico, ambiental e social.
 
@@ -28,6 +26,6 @@ Considerando o seguinte:
 
 (8) A unidade populacional de linguado do Golfo da Biscaia está próxima dos níveis da biomassa de precaução e para atingir esses níveis a curto prazo não é necessária a aplicação plena de um regime de gestão do esforço. No entanto, é conveniente estabelecer medidas para limitar a capacidade total das principais frotas de pesca desta unidade populacional por forma a reduzir essa capacidade ao longo do tempo, a assegurar a recuperação dos recursos e a evitar futuros aumentos do esforço da pesca.
 
-(9) Para assegurar a observância das medidas estabelecidas no presente regulamento, são necessárias medidas de controlo suplementares às estabelecidas no Regulamento (CEE) n.º 2847/93 do Conselho, de 12 de Outubro de 1993, que institui um regime de controlo aplicável à política comum das pescas [([^3])](http://publications.europa.eu/resource/cellar/3db24c14-5983-4ffd-9c65-514f8f604dc2.0016.03/DOC_1#ntr3-L_2006065PT.01000101-E0003),
+(9) Para assegurar a observância das medidas estabelecidas no presente regulamento, são necessárias medidas de controlo suplementares às estabelecidas no Regulamento (CEE) n.º 2847/93 do Conselho, de 12 de Outubro de 1993, que institui um regime de controlo aplicável à política comum das pescas ([^3^](http://publications.europa.eu/resource/cellar/240c3fd1-93ec-495e-9c24-2293848ee145.0018.03/DOC_1#E0003)),
 
 ADOPTOU O PRESENTE REGULAMENTO:
