@@ -18,7 +18,9 @@ d) «Criação líquida de postos de trabalho» a diferença positiva, num dado 
 
 5 - A majoração referida no n.º 1 aplica-se durante um período de cinco anos a contar do início da vigência do contrato de trabalho, não sendo cumulável, quer com outros benefícios fiscais da mesma natureza, quer com outros incentivos de apoio ao emprego previstos noutros diplomas, quando aplicáveis ao mesmo trabalhador ou posto de trabalho.
 
-6 - O regime previsto no n.º 1 só pode ser concedido uma vez em relação ao mesmo trabalhador, qualquer que seja a entidade patronal.
+6 - O regime previsto no n.º 1 só pode ser concedido uma única vez por trabalhador admitido nessa entidade ou noutra entidade com a qual existam relações especiais nos termos do artigo 63.º do Código do IRC.
+
+> Alterado pelo/a Artigo 119.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01
 
 > Alterado pelo/a Artigo 11.º do/a [Lei n.º 10/2009 - Diário da República n.º 48/2009, Série I de 2009-03-10](https://diariodarepublica.pt/dr/detalhe/lei/10-2009-604822), em vigor a partir de 2009-01-01
 

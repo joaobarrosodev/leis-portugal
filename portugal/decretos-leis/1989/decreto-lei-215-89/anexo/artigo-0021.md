@@ -22,7 +22,7 @@ b) De acordo com as regras aplicáveis aos rendimentos da categoria E de IRS, in
 
 c) De acordo com as regras estabelecidas nas alíneas anteriores, nos casos em que se verifiquem, simultaneamente, as modalidades nelas referidas.
 
-4 - A fruição do benefício previsto no n.º 2 fica sem efeito, devendo as importâncias deduzidas, majoradas em 10 %, por cada ano ou fracção, decorrido desde aquele em que foi exercido o direito à dedução, ser acrescidas à colecta do IRS do ano da verificação dos factos, se aos participantes for atribuído qualquer rendimento ou for concedido o reembolso dos certificados, salvo em caso de morte do subscritor ou quando tenham decorrido, pelo menos, cinco anos a contar da respectiva entrega e ocorra qualquer uma das situações definidas na lei.
+4 - A fruição do benefício previsto no n.º 2 fica sem efeito, devendo ser acrescida à colecta do IRS do ano em que ocorrer o pagamento um montante correspondente a 1 % das importâncias pagas a título de capital, se aos participantes for atribuído qualquer rendimento ou for concedido o reembolso dos certificados, salvo em caso de morte do subscritor ou quando tenham decorrido, pelo menos, cinco anos a contar da respectiva entrega e ocorra qualquer uma das situações previstas na lei.
 
 5 - A fruição do benefício previsto no n.º 3 fica sem efeito quando o reembolso dos certificados ocorrer fora de qualquer uma das situações definidas na lei, devendo o rendimento ser tributado, autonomamente, à taxa de 20 %, de acordo com as regras aplicáveis aos rendimentos da categoria E de IRS, incluindo as relativas a retenções na fonte, sem prejuízo da eventual aplicação das alíneas a) e b) do n.º 3 do artigo 5.º do Código do IRS, quando o montante das entregas pagas na primeira metade de vigência do plano representar, pelo menos, 35 % da totalidade daquelas.
 
@@ -35,6 +35,8 @@ c) De acordo com as regras estabelecidas nas alíneas anteriores, nos casos em q
 9 - Para efeitos do n.º 2, considera-se a idade do sujeito passivo à data de 1 de Janeiro do ano em que efectue a aplicação.
 
 10 - Não são dedutíveis à colecta do IRS, nos termos do n.º 2, os valores aplicados pelos sujeitos passivos após a data da passagem à reforma.
+
+> Alterado pelo/a Artigo 119.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 108/2008 - Diário da República n.º 122/2008, Série I de 2008-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221), em vigor a partir de 2008-07-01
 

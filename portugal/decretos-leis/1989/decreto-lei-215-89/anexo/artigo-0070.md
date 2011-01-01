@@ -2,15 +2,15 @@
 
 1 - Fica isenta de imposto a diferença positiva entre as mais-valias e as menos-valias resultantes da transmissão onerosa de:
 
-a) Veículos afectos ao transporte público de passageiros, com lotação igual ou superior a 22 lugares, por sujeitos passivos de IRC licenciados, pelo IMTT, I. P., sempre que, no próprio exercício ou até ao fim do segundo exercício seguinte, seja efectuado o reinvestimento da totalidade do valor de realização na aquisição de veículos novos, com lotação igual ou superior a 22 lugares, com data de fabrico de, pelo menos, 2009, afectos a idêntica finalidade;
+a) Veículos afectos ao transporte público de passageiros com lotação igual ou superior a 22 lugares, por sujeitos passivos de IRC licenciados pelo Instituto da Mobilidade e dos Transportes Terrestres, I. P. (IMTT, I. P.), sempre que no próprio exercício ou até ao fim do segundo exercício seguinte seja efectuado o reinvestimento da totalidade do valor de realização na aquisição de veículos novos, com lotação igual ou superior a 22 lugares, com data de fabrico não anterior a 2010 e afectos a idêntica finalidade;
 
-b) Veículos afectos ao transporte em táxi, pertencentes a empresas devidamente licenciadas para esse fim, sempre que, no próprio exercício ou até ao fim do segundo exercício seguinte, seja efectuado o reinvestimento da totalidade do valor de realização na aquisição de veículos com data de fabrico de, pelo menos, 2009, afectos a idêntica finalidade;
+b) Veículos afectos ao transporte em táxi, pertencentes a empresas devidamente licenciadas para esse fim, sempre que, no próprio exercício ou até ao fim do segundo exercício seguinte, seja efectuado o reinvestimento da totalidade do valor de realização na aquisição de veículos com data de fabrico não anterior a 2010 e afectos a idêntica finalidade;
 
-c) Veículos de mercadorias com peso bruto igual ou superior a 12 t, adquiridos antes de 1 de Julho de 2009 e com a primeira matrícula anterior a esta data, afectos ao transporte rodoviário de mercadorias público ou por conta de outrem, sempre que, no próprio exercício ou até ao fim do segundo exercício seguinte, a totalidade do valor da realização seja reinvestido em veículos de mercadorias com peso bruto igual ou superior a 12 t e primeira matrícula posterior a 1 de Julho de 2009, que sejam afectos ao transporte rodoviário de mercadorias, público ou por conta de outrem.
+c) Veículos de mercadorias com peso bruto igual ou superior a 12 t, adquiridos antes de 1 de Julho de 2009 e com a primeira matrícula anterior a esta data, afectos ao transporte rodoviário de mercadorias público ou por conta de outrem, sempre que, no próprio exercício ou até ao fim do segundo exercício seguinte, a totalidade do valor da realização seja reinvestido em veículos de mercadorias com peso bruto igual ou superior a 12 t e primeira matrícula posterior a 1 de Janeiro de 2010, que sejam afectos ao transporte rodoviário de mercadorias público ou por conta de outrem.
 
 2 - Os veículos objecto do benefício referido no número anterior devem permanecer registados como elementos do activo imobilizado dos sujeitos passivos beneficiários pelo período de cinco anos.
 
-3 - O benefício previsto no n.º 1 não prejudica a aplicação dos n.os 5 e 6 do artigo 45.º do Código de IRC.
+3 - O benefício previsto no n.º 1 não prejudica a aplicação dos n.os 5 e 6 do artigo 48.º do Código do IRC.
 
 4 - Os custos suportados com a aquisição, em território português, de combustíveis para abastecimento de veículos são dedutíveis, em valor correspondente a 120 % do respectivo montante, para efeitos da determinação do lucro tributável, quando se trate de:
 
@@ -20,7 +20,9 @@ b) Veículos afectos ao transporte rodoviário de mercadorias público ou por co
 
 c) Veículos afectos ao transporte em táxi, registados como elementos do activo imobilizado dos sujeitos passivos de IRS ou de IRC, com contabilidade organizada e que estejam devidamente licenciados.
 
-5 - Os benefícios fiscais previstos no presente artigo são aplicáveis durante o período de tributação de 2010.
+5 - Os benefícios fiscais previstos no presente artigo são aplicáveis durante o período de tributação de 2011.
+
+> Alterado pelo/a Artigo 119.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01
 
 > Alterado pelo/a Artigo 109.º do/a [Lei n.º 3-B/2010 - Diário da República n.º 82/2010, 1º Suplemento, Série I de 2010-04-28](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), em vigor a partir de 2010-04-29
 
