@@ -5,6 +5,8 @@ As taxas de conversão irrevogavelmente fixadas entre o euro e as moedas dos Est
 | 1 euro | = | 40,3399 | francos belgas |
 | --- | --- | --- | --- |
 | = | 1,95583 | marcos alemães |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32010R0671) |  |  |  |
+| = | 15,6466 | coroas estónias |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32000R1478) |  |  |  |
 | = | 340,750 | dracmas gregas |  |
 | [▼B](http://publications.europa.eu/resource/celex/31998R2866) |  |  |  |

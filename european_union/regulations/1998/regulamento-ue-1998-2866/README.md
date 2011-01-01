@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-01-01 | REGULAMENTO (CE) N. o 1478/2000 e mais 1 ato |
 | 2008-01-01 | REGULAMENTO (CE) N. o 1135/2007 e mais 1 ato |
 | 2009-01-01 | REGULAMENTO (CE) N. o 694/2008 |
+| 2011-01-01 | REGULAMENTO (UE) N. o 671/2010 |
