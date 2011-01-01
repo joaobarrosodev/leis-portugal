@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1981-03-31 | Decreto-Lei n.º 56/81 |
 | 2002-11-03 | Decreto-Lei n.º 232/2002 |
+| 2011-01-01 | Lei n.º 55-A/2010 |
