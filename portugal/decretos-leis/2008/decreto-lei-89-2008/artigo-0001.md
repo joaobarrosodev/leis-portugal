@@ -1,5 +1,11 @@
 ###### Artigo 1.º — Objecto
 
-1 - O presente decreto-lei estabelece as normas referentes às especificações técnicas aplicáveis ao propano, butano, GPL auto, gasolinas, petróleos, gasóleos rodoviários, gasóleo colorido e marcado, gasóleo de aquecimento e fuelóleos, definindo as regras para o controlo de qualidade dos carburantes rodoviários e as condições para a comercialização de misturas de biocombustíveis com gasolina e gasóleo em percentagens superiores a 5 %.
+1 - O presente decreto-lei transpõe a Directiva n.º 2009/30/CE, do Parlamento Europeu e do Conselho, de 23 de Abril, no que se refere às especificações da gasolina e do gasóleo rodoviário e não rodoviário e à introdução de um mecanismo de monitorização e de redução das emissões de gases com efeito de estufa destes produtos.
 
-2 - Este decreto-lei, ao proceder a uma consolidação normativa, continua a dar cumprimento à transposição da Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0017" title="Link para Directiva da Comunidade Europeia">2003/17/CE</a> , do Parlamento Europeu e do Conselho, de 3 de Março, rectificada pela declaração de rectificação de 24 de Julho de 2003, que alterou a Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0070" title="Link para Directiva da Comunidade Europeia">98/70/CE</a>, do Parlamento Europeu e do Conselho, de 13 de Outubro, transposição que foi efectuada pelo Decreto-Lei n.º 235/2004, de 16 de Dezembro.
+2 - O presente decreto-lei tem ainda como objecto:
+
+a) Estabelecer as normas referentes às especificações técnicas aplicáveis ao propano, butano, GPL auto, gasolinas, petróleos, gasóleos rodoviários, gasóleo colorido e marcado, gasóleo de aquecimento e fuelóleos;
+
+b) Definir as regras para o controlo de qualidade dos carburantes rodoviários e as condições para a comercialização de misturas de biocombustíveis com gasolina e gasóleo para a propulsão de veículos, em concentrações de biocombustíveis superiores a 10 % em volume de bioetanol ou superiores a 7 % em volume de FAME.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 142/2010 - Diário da República n.º 253/2010, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-2010-306625), em vigor a partir de 2011-01-01

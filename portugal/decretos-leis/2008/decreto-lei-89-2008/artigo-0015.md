@@ -4,14 +4,24 @@
 
 a) A introdução no consumo ou a comercialização de combustíveis que não cumpram as especificações estabelecidas nos artigos 4.º, 5.º, 6.º, 7.º, 8.º, 9.º e 10.º;
 
-b) O incumprimento do disposto no n.º 2 do artigo 8.º;
+b) A falta de inscrição prevista no n.º 5 do artigo 5.º e no n.º 4 do artigo 10.º;
 
-c) A falta de inscrição prevista no n.º 4 do artigo 10.º;
+c) A falta de informação e de disponibilização de informação prevista nos n.os 8 e 9 do artigo 5.º e nos n.os 6 e 7 do artigo 7.º;
 
-d) O incumprimento do previsto no n.º 5 do artigo 10.º;
+d) O incumprimento do disposto no n.º 2 do artigo 8.º;
 
-e) A recusa ou atraso na prestação de informações solicitadas ao abrigo do n.º 6 do artigo 13.º;
+e) O incumprimento do previsto no n.º 5 do artigo 10.º;
 
-f) A violação da obrigação prevista nos n.os 7 e 8 do artigo 13.º
+f) O incumprimento dos limites e obrigações previstos no artigo 10.º-A;
+
+g) A recusa ou atraso na prestação de informações solicitadas ao abrigo do n.º 7 do artigo 13.º;
+
+h) A violação da obrigação prevista nos n.os 8 e 9 do artigo 13.º;
+
+i) A falta de informação e de apresentação do relatório previsto no n.º 2 do artigo 14.º-A;
+
+j) O incumprimento do disposto nos n.os 3, 4, 5 e 6 do artigo 14.º-A.
 
 2 - A tentativa e a negligência são puníveis.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 142/2010 - Diário da República n.º 253/2010, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-2010-306625), em vigor a partir de 2011-01-01

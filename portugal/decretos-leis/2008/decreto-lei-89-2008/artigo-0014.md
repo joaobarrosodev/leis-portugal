@@ -6,8 +6,10 @@ a) Recolher e tratar a informação sobre o controlo do cumprimento das especifi
 
 b) Preparar os relatórios sobre os dados nacionais relativos à qualidade dos combustíveis em cada ano civil, de forma a permitir o seu envio à Comissão, até 30 de Junho do ano seguinte, de acordo com a norma europeia aplicável, a que se refere o n.º 1 do artigo 13.º;
 
-c) Preparar anualmente, para envio à Comissão Europeia, um relatório dos volumes totais de gasolina e de combustível para motores de ignição por compressão comercializados no território, bem como dos volumes comercializados e da disponibilidade, numa base geográfica devidamente equilibrada, de gasolina sem chumbo e de combustível para motores de ignição por compressão com um teor máximo de enxofre de 10 mg/kg;
+c) Preparar anualmente, para envio à Comissão Europeia, um relatório dos volumes totais de gasolina e de combustível para motores de ignição por compressão comercializados no território;
 
 d) Coordenar a execução do sistema de controlo pelas DRE;
 
 e) Dar conhecimento à Agência Portuguesa do Ambiente (APA) dos relatórios mencionados na alínea b).
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 142/2010 - Diário da República n.º 253/2010, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-2010-306625), em vigor a partir de 2011-01-01

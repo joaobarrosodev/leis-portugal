@@ -26,6 +26,8 @@
 
 [Artigo 10.º — Especificações das misturas de biocombustíveis com gasolina e gasóleo rodoviário](artigo-0010.md)
 
+[Artigo 10.º-A — Aditivos metálicos](artigo-0010-a.md)
+
 ### Capítulo III — Disposições especiais
 
 [Artigo 11.º — Situações de crise de abastecimento](artigo-0011.md)
@@ -37,6 +39,8 @@
 [Artigo 13.º — Sistema de controlo da qualidade](artigo-0013.md)
 
 [Artigo 14.º — Coordenação do sistema de controlo da qualidade](artigo-0014.md)
+
+[Artigo 14.º-A — Redução das emissões de gases com efeito de estufa](artigo-0014-a.md)
 
 ### Capítulo V — Contra-ordenações
 
@@ -54,6 +58,8 @@
 
 [Artigo 20.º — Entrada em vigor](artigo-0020.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Especificações dos gases de petróleo liquefeitos](anexo-i/anexo.md)
 
 [Anexo II — Especificações do GPL carburante](anexo-ii/anexo.md)
@@ -67,3 +73,5 @@
 [Anexo VI — Especificações do gasóleo de aquecimento](anexo-vi/anexo.md)
 
 [Anexo VII — Especificações dos fuelóleos](anexo-vii/anexo.md)
+
+[Anexo VIII — Valores autorizados por derrogação para a tensão de vapor da gasolina que contém bioetanol](anexo-viii/anexo.md)
