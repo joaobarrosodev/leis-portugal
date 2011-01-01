@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1986-06-14 | Decreto-Lei n.º 140-D/86 |
+| 2011-01-01 | leis-portugal (ato por identificar) |
