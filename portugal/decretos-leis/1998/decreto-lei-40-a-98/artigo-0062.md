@@ -8,4 +8,6 @@
 
 4 - Se o funcionário diplomático em comissão de serviço vier a ser colocado no posto em que se encontra a desempenhar a comissão, receberá o respectivo abono de instalação.
 
-5 - Os funcionários diplomáticos transferidos para os serviços internos têm direito a um abono para despesas de instalação igual a cinco vezes a remuneração ilíquida da respectiva categoria.
+5 - (Revogado.)
+
+> Alterado pelo/a Artigo 179.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01

@@ -10,10 +10,12 @@ c) O transporte dos seus bens;
 
 d) O pagamento de um montante correspondente aos abonos mensais referidos nas alíneas a) e b) do n.º 1 do artigo 61.º;
 
-e) O pagamento de um montante correspondente ao subsídio de instalação a que o funcionário diplomático teria direito se regressasse com vida a Portugal.
+e) O pagamento de um montante igual a cinco vezes a remuneração ilíquida da respectiva categoria.
 
 2 - Os montantes a que se referem as alíneas d) e e) do número anterior são liquidados pelo Ministério dos Negócios Estrangeiros em favor dos herdeiros, por uma só vez.
 
 3 - Caso o falecimento se verifique no decurso do ano lectivo, os filhos dependentes terão direito, até conclusão daquele, a 50% do montante do abono a que se refere a alínea a) do n.º 1 do artigo 61.º e à totalidade do abono referido na alínea e) do mesmo número e artigo.
 
 4 - Em caso de falecimento no estrangeiro de um funcionário diplomático que, embora colocado nos serviços internos, se haja deslocado em missão de serviço público, constituem encargo do Ministério dos Negócios Estrangeiros as despesas com o funeral, a trasladação do féretro para Portugal e as viagens do cônjuge sobrevivo de forma a este poder acompanhar o féretro no seu regresso ao País.
+
+> Alterado pelo/a Artigo 179.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01
