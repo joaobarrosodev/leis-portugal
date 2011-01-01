@@ -2,6 +2,20 @@
 
 [Diploma](preambulo.md)
 
+[Artigo 1.º — Alterações à Lei n.º 77/88, de 1 de Julho, na redacção dada pela Lei n.º 59/93, de 17 de Agosto](artigo-0001.md)
+
+[Artigo 2.º — Revogação e reinserção sistemática](artigo-0002.md)
+
+[Artigo 3.º — Regulamentação](artigo-0003.md)
+
+[Artigo 4.º — Entrada em vigor e regras transitórias](artigo-0004.md)
+
+[Artigo 5.º — Consolidação do texto da nova Lei de Organização e Funcionamento dos Serviços da Assembleia da República](artigo-0005.md)
+
+[Assinatura](assinatura.md)
+
+## Anexo — Lei de Organização e Funcionamento dos Serviços da Assembleia da República (LOFAR)
+
 ### Capítulo I — Âmbito
 
 [Artigo 1.º — Objecto](anexo/artigo-0001.md)
@@ -81,6 +95,8 @@
 #### Secção III — Outros serviços
 
 [Artigo 27.º — Unidades orgânicas](anexo/artigo-0027.md)
+
+[Artigo 27.º-A — Unidade Técnica de Apoio Orçamental](anexo/artigo-0027-a.md)
 
 #### Secção IV — Serviço de Segurança
 
