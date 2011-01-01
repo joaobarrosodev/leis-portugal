@@ -26,6 +26,10 @@ b) No recibo de pagamento de IVA que faz parte das declarações de importação
 
 6 - Para efeitos do exercício do direito à dedução, consideram-se passados em forma legal as facturas ou documentos equivalentes que contenham os elementos previstos no artigo 36.º
 
+7 - Não pode deduzir-se o imposto relativo a bens imóveis afectos à empresa, na parte em que esses bens sejam destinados a uso próprio do titular da empresa, do seu pessoal ou, em geral, a fins alheios à mesma.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 134/2010 - Diário da República n.º 249/2010, Série I de 2010-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/134-2010-306581), em vigor a partir de 2011-01-01
+
 > Alterado pelo/a Artigo 93.º do/a [Lei n.º 3-B/2010 - Diário da República n.º 82/2010, 1º Suplemento, Série I de 2010-04-28](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), em vigor a partir de 2010-04-29
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 186/2009 - Diário da República n.º 155/2009, Série I de 2009-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2009-493507), em vigor a partir de 2010-01-01

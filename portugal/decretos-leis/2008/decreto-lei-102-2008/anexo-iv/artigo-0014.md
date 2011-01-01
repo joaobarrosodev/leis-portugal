@@ -24,7 +24,7 @@ j) As prestações de serviços não mencionadas nas alíneas f) e g) do present
 
 l) As transmissões de bens e as prestações de serviços efectuadas no âmbito de relações diplomáticas e consulares, cuja isenção resulte de acordos e convénios internacionais celebrados por Portugal;
 
-m) As transmissões de bens e as prestações de serviços destinadas a organismos internacionais reconhecidos por Portugal ou por qualquer outro Estado membro da Comunidade Europeia, ou a membros dos mesmos organismos, nos limites fixados nos acordos e convénios internacionais que instituíram esses organismos ou nos respectivos acordos de sede;
+m) As transmissões de bens e as prestações de serviços destinadas a organizações internacionais reconhecidas por Portugal ou por qualquer outro Estado membro da Comunidade Europeia, ou a membros dessas organizações, nos limites e nas condições fixados nas convenções internacionais que instituíram as referidas organizações ou nos acordos de sede, incluindo os organismos aos quais seja aplicável o Protocolo de 8 de Abril de 1965, relativo aos Privilégios e Imunidades das Comunidades Europeias, nos limites e nas condições desse Protocolo, dos acordos relativos à sua aplicação ou dos acordos de sede, desde que daí não resultem distorções de concorrência;
 
 n) As transmissões de bens e as prestações de serviços efectuadas no âmbito do Tratado do Atlântico Norte às forças armadas dos outros Estados que são Partes no referido Tratado, para uso dessas forças armadas ou do elemento civil que as acompanha ou para o aprovisionamento das suas messes ou cantinas, quando as referidas forças se encontrem afectas ao esforço comum de defesa;
 
@@ -58,4 +58,4 @@ c) Os produtos acessórios destinados à preparação, tratamento e conservaçã
 
 5 - As isenções das alíneas d) e f) do n.º 1 não se aplicam às operações aí referidas quando se destinem ou respeitem a barcos desportivos ou de recreio.
 
-> Nota: [Artigo 290.º, Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662) determina que a isenção introduzida na alínea z) do n.º 1 do presente artigo produz efeitos desde 1 de janeiro de 2021 e que alterações introduzidas nas alíneas aa) e bb) do mesmo número aplicam-se a partir de 1 de julho de 2022.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 134/2010 - Diário da República n.º 249/2010, Série I de 2010-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/134-2010-306581), em vigor a partir de 2011-01-01

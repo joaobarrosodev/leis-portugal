@@ -26,7 +26,7 @@ g) «Lugar de chegada» o lugar onde termina efectivamente o transporte dos bens
 
 h) «Serviços de telecomunicações» os que possibilitem a transmissão, a emissão ou a recepção de sinais, texto, imagem e som ou de informações de todo o tipo através de fios, da rádio, de meios ópticos ou de outros meios electromagnéticos, incluindo a cessão ou a concessão com elas correlacionadas de direitos de utilização de instalações de transmissão, emissão ou recepção e a disponibilização do acesso a redes de informação mundiais;
 
-i) «Sujeito passivo revendedor de gás ou de electricidade» a pessoa singular ou colectiva cuja actividade consista na aquisição de gás, através do sistema de distribuição de gás natural, ou de electricidade para revenda, e cujo consumo próprio desses bens não seja significativo.
+i) 'Sujeito passivo revendedor de gás, de electricidade, de calor ou de frio' a pessoa singular ou colectiva cuja actividade consista na aquisição, para revenda, de gás, de electricidade, de calor ou de frio, e cujo consumo próprio desses bens não seja significativo;
 
 j) «Locação de curta duração de um meio de transporte», a locação de um meio de transporte por um período não superior a 30 dias ou, tratando-se de uma embarcação, por um período não superior a 90 dias.
 
@@ -43,5 +43,7 @@ d) «Transporte de ida e volta» dois transportes distintos, um para o trajecto 
 4 - As operações efectuadas a partir de, ou com destino a, Principado do Mónaco, Ilha de Man e zonas de soberania do Reino Unido de Akrotiri e Dhekelia consideram-se como efectuadas a partir de, ou com destino, respectivamente, à República Francesa, ao Reino Unido da Grã-Bretanha e da Irlanda do Norte e à República do Chipre.
 
 5 - É equiparado a um transporte intracomunitário de bens qualquer transporte de bens cujos lugares de partida e de chegada se situem no território nacional ou no interior de um outro Estado membro, sempre que esse transporte se encontre directamente ligado a um transporte intracomunitário dos mesmos bens.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 134/2010 - Diário da República n.º 249/2010, Série I de 2010-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/134-2010-306581), em vigor a partir de 2011-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 186/2009 - Diário da República n.º 155/2009, Série I de 2009-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2009-493507), em vigor a partir de 2010-01-01
