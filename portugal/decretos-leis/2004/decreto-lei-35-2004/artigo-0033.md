@@ -44,19 +44,19 @@ c) O não cumprimento das obrigações, formalidades e requisitos estabelecidos 
 
 4 - Quando cometidas por pessoas colectivas, as contra-ordenações previstas nos números anteriores são punidas com as seguintes coimas:
 
-a) De (euro) 1000 a (euro) 5000, no caso das contra-ordenações leves;
+a) De (euro) 1500 a (euro) 7500, no caso das contra-ordenações leves;
 
-b) De (euro) 5000 a (euro) 25000, no caso das contra-ordenações graves;
+b) De (euro) 7500 a (euro) 37 500, no caso das contra-ordenações graves;
 
-c) De (euro) 10000 a (euro) 40000, no caso das contra-ordenações muito graves.
+c) De (euro) 15 000 a (euro) 44 500, no caso das contra-ordenações muito graves.
 
 5 - Quando cometidas por pessoas singulares, as contra-ordenações previstas nos n.os 1 a 3 são punidas com as seguintes coimas:
 
-a) De (euro) 100 a (euro) 500, no caso das contra-ordenações leves;
+a) De (euro) 150 a (euro) 750, no caso das contra-ordenações leves;
 
-b) De (euro) 200 a (euro) 1000, no caso das contra-ordenações graves;
+b) De (euro) 300 a (euro) 1500, no caso das contra-ordenações graves;
 
-c) De (euro) 400 a (euro) 2000, no caso das contra-ordenações muito graves.
+c) De (euro) 600 a (euro) 3000, no caso das contra-ordenações muito graves.
 
 6 - Se a contra-ordenação tiver sido cometida por um órgão de pessoa colectiva ou de associação sem personalidade jurídica, no exercício das suas funções e no interesse do representado, é aplicada a este a coima correspondente, sem prejuízo da responsabilidade individual do agente da contra-ordenação.
 
@@ -65,5 +65,7 @@ c) De (euro) 400 a (euro) 2000, no caso das contra-ordenações muito graves.
 8 - A tentativa e a negligência são puníveis.
 
 9 - Nos casos de cumplicidade e de tentativa, bem como nas demais situações em que houver lugar à atenuação especial da sanção, os limites máximo e mínimo da coima são reduzidos para metade.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 135/2010 - Diário da República n.º 249/2010, Série I de 2010-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-2010-306578), em vigor a partir de 2011-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 38/2008 - Diário da República n.º 153/2008, Série I de 2008-08-08](https://diariodarepublica.pt/dr/detalhe/lei/38-2008-455125), em vigor a partir de 2008-08-13

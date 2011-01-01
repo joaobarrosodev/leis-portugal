@@ -19,3 +19,9 @@ d) O alvará e a licença emitidos ao abrigo da alínea e) do n.º 1 do artigo 2
 5 - Enquanto não forem aprovadas as portarias previstas nas alíneas e) e f) do n.º 2 do artigo 26.º, é apenas exigível a cobertura dos riscos aí previstos nos montantes aí indicados.
 
 6 - Mantêm-se em vigor as Portarias n.os 969/98, de 16 de Novembro, 1325/2001, de 4 de Dezembro, 971/98, de 16 de Novembro, alterada pela Portaria n.º 485/2003, de 17 de Junho, 135/99, de 26 de Fevereiro, 25/99, de 16 de Janeiro, 972/98, de 16 de Novembro, e 1522-B/2002 e 1522-C/2002, ambas de 20 de Dezembro, publicadas ao abrigo do Decreto-Lei n.º 231/98, de 22 de Julho, na parte em que não forem materialmente incompatíveis com o presente diploma, até serem substituídas.
+
+7 - Os alvarás e licenças que em 2011 perfaçam cinco ou mais anos de vigência devem ser renovados nesse ano até ao dia e mês da data da sua emissão.
+
+8 - Os alvarás e licenças não contemplados no número anterior devem ser renovados quando completem cinco anos de vigência até ao dia e mês da data da sua emissão.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 135/2010 - Diário da República n.º 249/2010, Série I de 2010-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-2010-306578), em vigor a partir de 2011-01-01
