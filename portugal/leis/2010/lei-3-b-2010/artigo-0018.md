@@ -170,4 +170,6 @@ Artigo 106.º
 
 2 - O disposto no n.º 1 do artigo 63.º da Lei n.º 12-A/2008, de 27 de Fevereiro, na redacção conferida pela presente lei, aplica-se a todas as situações de mobilidade interna existente à data de entrada em vigor da presente lei.
 
-3 - Da aplicação conjugada do disposto no artigo 1.º do Decreto-Lei n.º 269/2009, de 30 de Setembro, e no n.º 1 do artigo 63.º da Lei n.º 12-A/2008, de 27 de Fevereiro, na redacção conferida pela presente lei, não podem resultar situações de mobilidade interna com duração superior a dois anos.
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 186.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01
