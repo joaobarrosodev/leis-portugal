@@ -11,3 +11,7 @@
 A presente disposição não se aplica às actividades de pesca com redes de arrasto de parelha efectuadas por navios comunitários.
 
 2. As regras de execução do presente artigo serão adoptadas atendendo às observações dos Estados-membros interessados, de acordo com o procedimento previsto no artigo 36.º
+
+O presente regulamento é obrigatório em todos os seus elementos e directamente aplicável em todos os Estados-membros.
+
+---

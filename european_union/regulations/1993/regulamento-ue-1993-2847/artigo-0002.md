@@ -1,5 +1,0 @@
-###### Artigo 2.º
-
-1. A fim de assegurar a observância do conjunto da regulamentação em vigor, cada Estado-membro controlará, inspeccionará e vigiará, no seu território e nas águas marítimas sob a sua soberania ou jurisdição, todas as actividades do sector das pescas, e nomeadamente o exercício da pesca, as actividades de transbordo e de desembarque, de comercialização, de transporte e de armazenagem dos produtos da pesca, bem como o registo dos desembarques e das vendas. Os Estados-membros deverão adoptar as medidas necessárias para assegurar o melhor controlo possível no respectivo território e nas águas marítimas sob a sua soberania ou jurisdição, tendo em conta a sua situação específica.
-
-2. Cada Estado-membro garantirá que, fora da zona de pesca comunitária, as actividades dos seus navios de pesca estejam sujeitas ao devido controlo e, se existirem tais obrigações comunitárias, a inspecção e vigilância, com vista a assegurar o cumprimento da regulamentação comunitária aplicável nessas águas.
