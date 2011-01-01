@@ -74,7 +74,7 @@
 
 [Artigo 22.º — Fardamento, alojamento, alimentação e transporte](regulamento-de-incentivos-a-prestacao-de-servico-militar-nos/artigo-0022.md)
 
-[Artigo 23.º — Subsídios para estudos superiores](regulamento-de-incentivos-a-prestacao-de-servico-militar-nos/artigo-0023.md)
+[Artigo 23.º — Subsídio para pagamento de propinas de ensino](regulamento-de-incentivos-a-prestacao-de-servico-militar-nos/artigo-0023.md)
 
 [Artigo 24.º — Procedimentos](regulamento-de-incentivos-a-prestacao-de-servico-militar-nos/artigo-0024.md)
 
