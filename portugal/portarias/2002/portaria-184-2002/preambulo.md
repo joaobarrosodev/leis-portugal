@@ -10,8 +10,16 @@ Assim:
 
 Manda o Governo, pelo Ministro das Finanças, nos termos da alínea j) do n.º 1 do artigo 42.º do Código do IRC, o seguinte:
 
-1.º Para os efeitos previstos na alínea j) do n.º 1 do artigo 42.º do Código do IRC, na redacção que lhe foi dada pela [Lei n.º 85/2001](https://diariodarepublica.pt/dr/detalhe/lei/85-2001-522865), de 4 de Agosto, é fixado em 1,5% o spread a acrescer à taxa EURIBOR a 12 meses do dia da constituição da dívida.
+1.º Para os efeitos previstos na alínea j) do n.º 1 do artigo 45.º do Código do IRC, na redacção que lhe foi dada pela Lei n.º 85/2001, de 4 de Agosto, é fixado em 1,5 % o spread a acrescer à taxa EURIBOR a 12 meses do dia da constituição da dívida, sem prejuízo do disposto no artigo seguinte.
 
-2.º Às situações a que seja aplicável o regime estabelecido no artigo 58.º do Código do IRC e na [Portaria n.º 1446-C/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1446-c-2001-319769), de 21 de Dezembro, e ainda às abrangidas por normas convencionais relativas a preços de transferência não é aplicável o disposto na alínea j) do n.º 1 do artigo 42.º do Código do IRC.
+> Alterado pelo/a [Lei n.º 55-A/2010](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), publicado em 2010-12-31.
+
+2.º Sempre que se trate de juros e outras formas de remuneração de suprimentos e empréstimos feitos pelos sócios a PME, tal como definidas no anexo ao Decreto-Lei n.º 372/2007, de 6 de Novembro, é fixado em 6 % o spread a acrescer à taxa EURIBOR a 12 meses do dia da constituição da dívida.
+
+> Aditado pelo/a [Lei n.º 55-A/2010](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), publicado em 2010-12-31.
+
+3.º Às situações a que seja aplicável o regime estabelecido no artigo 58.º do Código do IRC e na [Portaria n.º 1446-C/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1446-c-2001-319769), de 21 de Dezembro, e ainda às abrangidas por normas convencionais relativas a preços de transferência não é aplicável o disposto na alínea j) do n.º 1 do artigo 42.º do Código do IRC.
+
+> Alterado pelo/a [Lei n.º 55-A/2010](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), publicado em 2010-12-31.
 
 O Ministro das Finanças, Guilherme d'Oliveira Martins, em 6 de Fevereiro de 2002.
