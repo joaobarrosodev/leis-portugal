@@ -6,8 +6,16 @@
 
 3 - Nos casos de coligação eleitoral, a subvenção devida a cada um dos partidos nela integrados é igual à subvenção que, nos termos do número anterior, corresponder à respectiva coligação eleitoral, distribuída proporcionalmente em função dos deputados eleitos por cada partido, salvo disposição expressa em sentido distinto constante de acordo da coligação.
 
-4 - A subvenção é paga em duodécimos, por conta de dotações especiais para esse efeito inscritas no orçamento da Assembleia da República.
+4 - A cada grupo parlamentar, ao deputado único representante de um partido e ao deputado não inscrito em grupo parlamentar da Assembleia da República é atribuída, anualmente, uma subvenção para encargos de assessoria aos deputados e outras despesas de funcionamento correspondente a quatro vezes o IAS anual, mais metade do valor do mesmo, por deputado, a ser paga mensalmente, nos termos do n.º 6.
 
-5 - A subvenção prevista nos números anteriores é também concedida aos partidos que, tendo concorrido à eleição para a Assembleia da República e não tendo conseguido representação parlamentar, obtenham um número de votos superior a 50000, desde que a requeiram ao Presidente da Assembleia da República.
+5 - Os grupos parlamentares originários de partidos que tenham concorrido em coligação ao acto eleitoral são considerados como um só grupo parlamentar para efeitos do número anterior.
+
+6 - As subvenções anteriormente referidas são pagas em duodécimos, por conta de dotações especiais para esse efeito inscritas no Orçamento da Assembleia da República.
+
+7 - A subvenção prevista nos números anteriores é também concedida aos partidos que, tendo concorrido à eleição para a Assembleia da República e não tendo conseguido representação parlamentar, obtenham um número de votos superior a 50000, desde que a requeiram ao Presidente da Assembleia da República.
+
+8 - A fiscalização relativa às subvenções públicas auferidas por grupos parlamentares ou deputado único representante de um partido e aos deputados não inscritos em grupo parlamentar ou aos deputados independentes na Assembleia da República e nas assembleias legislativas das regiões autónomas, ou por seu intermédio, para a actividade política e partidária em que participem, cabe exclusivamente ao Tribunal Constitucional, nos termos do artigo 23.º
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 55/2010 - Diário da República n.º 248/2010, Série I de 2010-12-24](https://diariodarepublica.pt/dr/detalhe/lei/55-2010-306575), em vigor a partir de 2011-01-01
 
 > Alterado pelo/a Artigo 152.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01

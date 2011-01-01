@@ -1,6 +1,6 @@
 ###### Artigo 27.º — Apreciação das contas das campanhas eleitorais
 
-1 - No prazo máximo de 90 dias a partir da data da proclamação oficial dos resultados, cada candidatura presta ao Tribunal Constitucional as contas discriminadas da sua campanha eleitoral, nos termos da presente lei.
+1 - No prazo máximo de 90 dias, no caso das eleições autárquicas, e de 60 dias, nos demais casos, após o integral pagamento da subvenção pública, cada candidatura presta ao Tribunal Constitucional as contas discriminadas da sua campanha eleitoral, nos termos da presente lei.
 
 2 - No domínio das eleições autárquicas, cada partido ou coligação, se concorrer a várias autarquias, apresentará contas discriminadas como se de uma só candidatura nacional se tratasse, sem prejuízo do disposto no n.º 2 do artigo 15.º
 
@@ -11,3 +11,5 @@
 5 - O Tribunal Constitucional pode, nas eleições autárquicas, notificar as candidaturas para que, no prazo máximo de 90 dias, lhe seja apresentada conta de âmbito local.
 
 6 - O Tribunal Constitucional, quando verificar qualquer irregularidade nas contas, deverá notificar a candidatura para apresentar, no prazo de 15 dias, as contas devidamente regularizadas.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 55/2010 - Diário da República n.º 248/2010, Série I de 2010-12-24](https://diariodarepublica.pt/dr/detalhe/lei/55-2010-306575), em vigor a partir de 2011-01-01

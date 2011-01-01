@@ -8,4 +8,6 @@
 
 4 - Em iguais penas incorrem os dirigentes de partidos políticos, as pessoas singulares e os administradores de pessoas colectivas que pessoalmente participem nas infracções previstas no número anterior.
 
-5 - O procedimento criminal depende de queixa da entidade prevista no artigo 24.º
+5 - (Revogado).
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 55/2010 - Diário da República n.º 248/2010, Série I de 2010-12-24](https://diariodarepublica.pt/dr/detalhe/lei/55-2010-306575), em vigor a partir de 2011-01-01

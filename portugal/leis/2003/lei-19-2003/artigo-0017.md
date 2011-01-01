@@ -18,6 +18,10 @@ c) 4000 vezes o valor do IAS para as eleições para as Assembleias Legislativas
 
 6 - A subvenção é solicitada ao Presidente da Assembleia da República nos 15 dias posteriores à declaração oficial dos resultados eleitorais, devendo, em eleições autárquicas, os mandatários identificar o município ou os municípios a que o respectivo grupo de cidadãos eleitores, partido ou coligação apresentou candidatura.
 
-7 - Caso a subvenção não seja paga no prazo de 90 dias a contar da entrega do requerimento previsto no número anterior, vencerá juros de mora à taxa legal aplicável às dívidas do Estado.
+7 - A Assembleia da República procede ao adiantamento, no prazo máximo de 15 dias a contar da entrega da solicitação referida no número anterior, do montante correspondente a 50 % do valor estimado para a subvenção.
+
+8 - Caso, subsequentemente ao adiantamento referido no número anterior, a parte restante da subvenção não seja paga no prazo de 60 dias a contar da entrega da solicitação prevista no n.º 6, vencerá juros de mora à taxa legal aplicável às dívidas do Estado.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 55/2010 - Diário da República n.º 248/2010, Série I de 2010-12-24](https://diariodarepublica.pt/dr/detalhe/lei/55-2010-306575), em vigor a partir de 2011-01-01
 
 > Alterado pelo/a Artigo 152.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01

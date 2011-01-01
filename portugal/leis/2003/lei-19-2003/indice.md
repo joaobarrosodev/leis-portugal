@@ -34,6 +34,8 @@
 
 [Artigo 14.º — Contas](artigo-0014.md)
 
+[Artigo 14.º-A — Número de identificação fiscal](artigo-0014-a.md)
+
 ### Capítulo III — Financiamento das campanhas eleitorais
 
 [Artigo 15.º — Regime e tratamento de receitas e de despesas](artigo-0015.md)

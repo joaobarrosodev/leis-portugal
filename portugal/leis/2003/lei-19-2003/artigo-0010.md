@@ -6,9 +6,9 @@ a) Imposto do selo;
 
 b) Imposto sobre sucessões e doações;
 
-c)(Revogada);
+c) Imposto municipal sobre as transmissões onerosas de imóveis, pela aquisição de imóveis destinados à sua actividade própria e pelas transmissões resultantes de fusão ou cisão;
 
-d) Contribuição autárquica sobre o valor tributável dos imóveis ou de parte de imóveis de sua propriedade e destinados à sua actividade;
+d) Imposto municipal sobre imóveis, sobre o valor tributável dos imóveis ou de parte de imóveis de sua propriedade e destinados à sua actividade;
 
 e) Demais impostos sobre o património previstos no n.º 3 do artigo 104.º da Constituição;
 
@@ -21,5 +21,7 @@ h) Imposto sobre o valor acrescentado nas transmissões de bens e serviços em i
 2 - Haverá lugar à tributação dos actos previstos nas alíneas c) e d) se cessar a afectação do bem a fins partidários.
 
 3 - Os partidos beneficiam de isenção de taxas de justiça e de custas judiciais.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 55/2010 - Diário da República n.º 248/2010, Série I de 2010-12-24](https://diariodarepublica.pt/dr/detalhe/lei/55-2010-306575), em vigor a partir de 2011-01-01
 
 > Alterado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 287/2003 - Diário da República n.º 262/2003, Série I-A de 2003-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-2003-447325), em vigor a partir de 2003-11-17
