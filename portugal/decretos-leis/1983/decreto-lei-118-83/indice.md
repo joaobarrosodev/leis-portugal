@@ -136,6 +136,8 @@
 
 [Artigo 47.º — Descontos nas pensões](artigo-0047.md)
 
+[Artigo 47.º-A — Contribuição para a ADSE da entidade patronal ou equiparada](artigo-0047-a.md)
+
 [Artigo 48.º — Destino das importâncias descontadas](artigo-0048.md)
 
 [Artigo 49.º — Constituição](artigo-0049.md)
