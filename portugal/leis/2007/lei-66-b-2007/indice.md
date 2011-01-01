@@ -206,7 +206,7 @@
 
 [Artigo 79.º — Página electrónica](artigo-0079.md)
 
-[Artigo 80.º — Regime transitório](artigo-0080.md)
+[Artigo 80.º — Avaliação com base nas competências](artigo-0080.md)
 
 [Artigo 81.º — Estratégia de aplicação](artigo-0081.md)
 
