@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Âmbito de aplicação](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I](anexo-i/anexo.md)
 
 [Anexo II](anexo-ii/anexo.md)

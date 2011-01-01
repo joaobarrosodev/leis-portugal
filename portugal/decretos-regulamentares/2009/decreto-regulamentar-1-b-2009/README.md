@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-01-05 | Decreto Regulamentar n.º 1-B/2009 |
+| 2011-01-01 | Decreto Regulamentar n.º 5/2010 |
