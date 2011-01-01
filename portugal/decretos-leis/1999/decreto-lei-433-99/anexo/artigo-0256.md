@@ -1,6 +1,6 @@
 ###### Artigo 256.º — Formalidades da venda
 
-A venda obedece ainda aos seguintes requisitos:
+1 - A venda obedece ainda aos seguintes requisitos:
 
 a) Não podem ser adquirentes, por si, por interposta pessoa ou por entidade jurídica em que participem, os magistrados e os funcionários da administração tributária;
 
@@ -10,14 +10,20 @@ c) Das vendas de bens móveis, efectuadas no mesmo dia e no mesmo processo, lavr
 
 d) Nas vendas de bens imóveis lavrar-se-á um auto por cada prédio;
 
-e) O funcionário competente passará guia para o adquirente depositar a totalidade do preço, ou parte deste, não inferior a um terço, em operações de tesouraria à ordem do órgão da execução fiscal, e, não sendo feito todo o depósito, a parte restante será depositada no prazo de 15 dias, sob pena das sanções previstas na lei do processo civil;
+e) O funcionário competente passa guia para o adquirente depositar a totalidade do preço à ordem do órgão da execução fiscal, no prazo de 15 dias a contar do fim do prazo para entrega de propostas, sob pena das sanções previstas na lei do processo civil;
 
-f) Nas aquisições de valor superior a 500 vezes a unidade de conta, o prazo referido na alínea anterior pode ser prorrogado até seis meses, mediante requerimento fundamentado do adquirente;
+f) Nas aquisições de valor superior a 500 vezes a unidade de conta, mediante requerimento fundamentado do adquirente, entregue no prazo máximo de cinco dias a contar do fim do prazo para entrega de propostas, pode ser autorizado o depósito, no prazo referido na alínea anterior, de apenas parte do preço, não inferior a um terço, obrigando-se à entrega da parte restante no prazo máximo de oito meses;
 
 g) Efectuado o depósito, juntar-se-á ao processo um duplicado da guia;
 
 h) O adquirente, ainda que demonstre a sua qualidade de credor, nunca será dispensado do depósito do preço;
 
 i) O Estado, os institutos públicos e as instituições de segurança social não estão sujeitos à obrigação do depósito do preço, enquanto tal não for necessário para pagamento de credores mais graduados no processo de reclamação de créditos.
+
+2 - O adquirente pode, com base no título de transmissão, requerer ao órgão de execução fiscal, contra o detentor e no próprio processo, a entrega dos bens.
+
+3 - O órgão de execução fiscal pode solicitar o auxílio das autoridades policiais para a entrega do bem adjudicado ao adquirente.
+
+> Alterado pelo/a Artigo 126.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01
 
 > Alterado pelo/a Artigo 7.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05
