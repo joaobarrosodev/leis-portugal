@@ -84,6 +84,8 @@
 
 ##### Subsecção I — Aquisição onerosa
 
+[Artigo 31.º — Formas de aquisição](artigo-0031.md)
+
 [Artigo 32.º — Competência](artigo-0032.md)
 
 [Artigo 33.º — Consulta prévia](artigo-0033.md)
@@ -131,6 +133,8 @@
 [Artigo 51.º — Operações urbanísticas posteriores](artigo-0051.md)
 
 #### Secção II — Administração
+
+[Artigo 52.º — Noção](artigo-0052.md)
 
 ##### Subsecção I — Cedência de utilização
 
@@ -282,6 +286,8 @@
 
 [Artigo 113.º — Programa de Gestão do Património Imobiliário](artigo-0113.md)
 
+[Artigo 113.º-A — Execução do Programa de Gestão do Património Imobiliário](artigo-0113-a.md)
+
 [Artigo 114.º — Programa de inventariação](artigo-0114.md)
 
 [Artigo 115.º — Informação à Assembleia da República](artigo-0115.md)
@@ -317,3 +323,5 @@
 [Artigo 128.º — Norma revogatória](artigo-0128.md)
 
 [Artigo 129.º — Entrada em vigor](artigo-0129.md)
+
+[Assinatura](assinatura.md)
