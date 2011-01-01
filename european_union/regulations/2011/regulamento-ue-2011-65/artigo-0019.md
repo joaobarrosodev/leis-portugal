@@ -1,0 +1,7 @@
+###### Artigo 19.º — Princípios gerais
+
+1. Sem prejuízo do disposto no artigo 51.º, n.º 3, do Regulamento (CE) n.º 1698/2005, entende-se por «condicionalidade» o respeito dos requisitos legais de gestão e das boas condições agrícolas e ambientais referidas no artigo 50.º-A, n.º 1, do mesmo regulamento, bem como dos requisitos mínimos relativos à utilização de adubos e produtos fitossanitários a que se refere o artigo 51.º, n.º 1, segundo parágrafo, do referido regulamento.
+
+2. O artigo 22.º do Regulamento (CE) n.º 73/2009 e o artigo 2.º, segundo parágrafo, pontos 2 e 32 a 37, os artigos 8.º, 47.º, 48.º e 49.º, o artigo 50.º com excepção do n.º 1, primeiro parágrafo, o artigo 51.º, n.^os^ 1, 2 e 3, os artigos 52.º, 53.º e 54º, o artigo 70.º, n.^os^ 3, 4, 6 e 7, e os artigos 71.º e 72.º do Regulamento (CE) n.º 1122/2009 são aplicáveis *mutatis mutandis* no que se refere à condicionalidade.
+
+3. Para o cálculo da redução a que se refere o artigo 21.º do presente regulamento, considera-se que os requisitos mínimos relativos à utilização de adubos e produtos fitossanitários a que se refere o artigo 39.º, n.º 3, do Regulamento (CE) n.º 1698/2005 dizem respeito aos domínios do «ambiente» e da «saúde pública, saúde animal e fitossanidade», respectivamente, nos termos do artigo 5.º, n.º 1, do Regulamento (CE) n.º 73/2009. Esses dois requisitos mínimos serão considerados como um «acto», na acepção do artigo 2.º, segundo parágrafo, ponto 33, do Regulamento (CE) n.º 1122/2009.

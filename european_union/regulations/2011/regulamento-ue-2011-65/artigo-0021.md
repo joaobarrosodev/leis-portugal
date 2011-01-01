@@ -1,0 +1,3 @@
+###### Artigo 21.º — Reduções e exclusões
+
+Sem prejuízo do disposto no artigo 51.º, n.º 2, do Regulamento (CE) n.º 1698/2005, se for constatado um caso de incumprimento, as reduções e exclusões referidas no artigo 19.º, n.º 2, do presente regulamento são aplicadas ao montante global da ajuda a título do artigo 36.º, alínea a), subalíneas i) a v), e alínea b), subalíneas i), iv) e v), do Regulamento (CE) n.º 1698/2005 que tenha sido, ou deva ser, concedido ao beneficiário em questão, na sequência de pedidos de pagamento que o mesmo tenha apresentado, ou venha a apresentar, durante o ano civil em que o incumprimento é constatado.

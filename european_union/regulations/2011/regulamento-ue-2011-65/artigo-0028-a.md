@@ -1,0 +1,3 @@
+###### Artigo 28.º-A — Reforma antecipada
+
+Em relação à medida prevista no artigo 23.º do Regulamento (CE) n.º 1698/2005, os Estados-Membros avaliam o cumprimento dos requisitos do artigo 23.º, n.º 2, alínea b), e do artigo 23.º, n.º 3, do mesmo regulamento, após a transferência da exploração agrícola. Os Estados-Membros podem prescindir dos controlos *in loco* após o primeiro pagamento do apoio, desde que os controlos administrativos, incluindo controlos cruzados adequados, nomeadamente com as informações contidas na base de dados informatizada referida no artigo 16º do Regulamento (CE) n.º 73/2009, ofereçam as necessárias garantias da legalidade e regularidade dos pagamentos.
