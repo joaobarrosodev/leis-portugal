@@ -1,10 +1,12 @@
 ###### Artigo 1.º
 
-1 - São fixadas em 4 %, 9 % e 15 %, respectivamente, as taxas do imposto sobre o valor acrescentado a que se referem as alíneas a), b) e c) do n.º 1 do artigo 18.º do Código do Imposto sobre o Valor Acrescentado, aprovado pelo Decreto-Lei n.º 394-B/84, de 26 de Dezembro, a aplicar às transmissões de bens e prestações de serviços que se considerem efectuadas nas Regiões Autónomas dos Açores e da Madeira e nas importações cujo desembaraço alfandegário tenha lugar nas mesmas regiões.
+1 - São fixadas em 4 %, 9 % e 16 %, respectivamente, as taxas do imposto sobre o valor acrescentado a que se referem as alíneas a), b) e c) do n.º 1 do artigo 18.º do Código sobre o Valor Acrescentado, aprovado pelo Decreto-Lei n.º 394-B/84, de 26 de Dezembro, a aplicar às transmissões de bens e prestações de serviços que se considerem efectuadas nas Regiões Autónomas dos Açores e da Madeira e nas importações cujo desembaraço alfandegário tenha lugar nas mesmas Regiões.
 
 2 - Para efeitos do disposto no número anterior, as operações tributáveis considerar-se-ão localizadas no continente ou nas Regiões Autónomas dos Açores e da Madeira, de acordo com os critérios estabelecidos pelo artigo 6.º do Código do Imposto sobre o Valor Acrescentado, com as devidas adaptações.
 
 3 - Não obstante o disposto no n.º 2, as prestações de serviços de transporte entre o continente e as Regiões Autónomas dos Açores e da Madeira e vice-versa serão consideradas, para efeitos do presente diploma, como tributáveis no local do estabelecimento estável a partir do qual são efectuadas.
+
+> Alterado pelo/a Artigo 106.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 12-A/2010 - Diário da República n.º 125/2010, 1º Suplemento, Série I de 2010-06-30](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2010-292110), em vigor a partir de 2010-07-01
 
