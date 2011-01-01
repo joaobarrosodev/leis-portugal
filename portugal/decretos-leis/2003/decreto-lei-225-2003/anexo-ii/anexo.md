@@ -24,8 +24,10 @@ Os açúcares definidos na legislação em vigor sobre determinados açúcares d
 
 O xarope de frutose;
 
-c) Sumos de frutos os açúcares enumerados na alínea b) que contenham menos de 2% de água.
+c) Sumos de frutos: os açúcares enumerados na alínea b) que contenham menos de 2% de água.
 
 5 - «Mel» o produto definido na legislação relativa ao mel.
 
 6 - «Polpa ou células» os produtos obtidos a partir das partes comestíveis de frutos da mesma espécie, sem eliminação do sumo. No caso dos citrinos, a polpa ou as células são os sacos de sumo obtidos a partir do endocarpo.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 18/2003 - Diário da República n.º 270/2003, Série I-A de 2003-11-21](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/18-2003-438043), produz efeitos a partir de 2003-09-25

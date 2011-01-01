@@ -24,7 +24,7 @@
 
 [Artigo 11.º — Autoridade competente](artigo-0011.md)
 
-[Artigo 12.º — Levantamento, instrução e decisão das contra-ordenações](artigo-0012.md)
+[Artigo 12.º — Fiscalização, instrução e decisão](artigo-0012.md)
 
 [Artigo 13.º — Afectação do produto das coimas](artigo-0013.md)
 
@@ -34,6 +34,8 @@
 
 [Artigo 16.º — Entrada em vigor](artigo-0016.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Denominações de venda, definições e características dos produtos](anexo-i/anexo.md)
 
 [Anexo II — Definições das matérias-primas](anexo-ii/anexo.md)
@@ -41,3 +43,5 @@
 [Anexo III — Denominações específicas para determinados produtos enumerados no anexo I](anexo-iii/anexo.md)
 
 [Anexo IV — Disposições específicas relativas aos néctares de frutos](anexo-iv/anexo.md)
+
+[Anexo V](anexo-v/anexo.md)

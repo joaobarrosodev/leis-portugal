@@ -18,6 +18,8 @@ g) A reconstituição dos produtos definidos na parte I do anexo I, utilizando a
 
 h) A adição ao sumo de frutos de polpa ou de células definidas no anexo II deste diploma, que dele faz parte integrante, deve ser indicada na rotulagem;
 
-i) No caso das misturas de sumos de frutos e de sumos de frutos obtidos a partir de um produto concentrado e dos néctares de frutos obtidos total ou parcialmente a partir de um ou mais produtos concentrados, deve constar da rotulagem a indicação «Fabricado à base de sumo(s) concentrado(s)» ou «Parcialmente fabricado à base de sumo(s) concentrado(s)», consoante o caso, figurando esta indicação na proximidade imediata da denominação de venda, em caracteres claramente visíveis e destacada dos restantes elementos da rotulagem;
+i) No caso das misturas de sumos de frutos e de sumos de frutos obtidos a partir de um produto concentrado e dos néctares de frutos obtidos total ou parcialmente a partir de um ou mais produtos concentrados, deve constar da rotulagem a indicação 'Proveniente de concentrado(s)' e 'Parcialmente proveniente de concentrados(s)', consoante o caso, figurando esta indicação na proximidade imediata da denominação de venda, em caracteres claramente visíveis e destacada dos restantes elementos da rotulagem;
 
 j) No caso dos néctares de frutos, o teor mínimo de sumo de frutos, de polme de frutos ou de uma mistura destes ingredientes deve constar da rotulagem através da indicação «Teor mínimo de frutos: ...%», figurando esta indicação no mesmo campo visual em que se encontra a denominação de venda.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 101/2010 - Diário da República n.º 184/2010, Série I de 2010-09-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-2010-342077), em vigor a partir de 2011-01-01

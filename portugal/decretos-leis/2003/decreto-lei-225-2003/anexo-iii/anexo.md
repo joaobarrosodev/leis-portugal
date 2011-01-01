@@ -2,7 +2,7 @@
 
 a) «Vruchtendrank» - néctares de frutos.
 
-b) «(ver documento original)» a denominação «(ver documento original)» só pode ser utilizada juntamente com as denominações «Fruchtsaft» ou «Fruchtnektar»:
+b) «(ver documento original)» - a denominação «(ver documento original)» só pode ser utilizada juntamente com as denominações «Fruchtsaft» ou «Fruchtnektar».
 
 Néctares de frutos obtidos exclusivamente a partir de sumos de frutos, de sumos de frutos concentrados ou de misturas destes produtos, de paladar pouco agradável no estado natural devido à sua elevada acidez;
 
@@ -21,3 +21,5 @@ e):
 f) «Äpplemust» - sumo de maçã sem adição de açúcares.
 
 g) «Mosto» - sinónimo de sumo de uva.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 18/2003 - Diário da República n.º 270/2003, Série I-A de 2003-11-21](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/18-2003-438043), produz efeitos a partir de 2003-09-25
