@@ -8,6 +8,8 @@
 
 4 - Não é sujeito passivo quem:
 
-a) Suporte o encargo do imposto por repercussão legal, sem prejuízo do direito de reclamação, recurso ou impugnação nos termos das leis tributárias;
+a) Suporte o encargo do imposto por repercussão legal, sem prejuízo do direito de reclamação, recurso, impugnação ou de pedido de pronúncia arbitral nos termos das leis tributárias;
 
 b) Deva prestar informações sobre assuntos tributários de terceiros, exibir documentos, emitir laudo em processo administrativo ou judicial ou permitir o acesso a imóveis ou locais de trabalho.
+
+> Alterado pelo/a Artigo 123.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01

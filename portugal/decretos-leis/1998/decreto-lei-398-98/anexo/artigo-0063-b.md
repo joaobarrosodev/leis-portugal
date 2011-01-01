@@ -14,7 +14,7 @@ e) Quando exista a necessidade de controlar os pressupostos de regimes fiscais p
 
 f) Quando se verifique a impossibilidade de comprovação e quantificação directa e exacta da matéria tributável, nos termos do artigo 88.º, e, em geral, quando estejam verificados os pressupostos para o recurso a uma avaliação indirecta.
 
-g) Quando se verifique a existência comprovada de dívidas à segurança social.
+g) Quando se verifique a existência comprovada de dívidas à administração fiscal ou à segurança social.
 
 2 - A administração tributária tem, ainda, o poder de aceder directamente aos documentos bancários, nas situações de recusa da sua exibição ou de autorização para a sua consulta, quando se trate de familiares ou terceiros que se encontrem numa relação especial com o contribuinte.
 
@@ -35,6 +35,8 @@ g) Quando se verifique a existência comprovada de dívidas à segurança social
 10 - Para os efeitos desta lei, considera-se documento bancário qualquer documento ou registo, independentemente do respectivo suporte, em que se titulem, comprovem ou registem operações praticadas por instituições de crédito ou sociedades financeiras no âmbito da respectiva actividade, incluindo os referentes a operações realizadas mediante utilização de cartões de crédito.
 
 11 - A administração tributária presta ao ministério da tutela informação anual de carácter estatístico sobre os processos em que ocorreu o levantamento do sigilo bancário, a qual é remetida à Assembleia da República com a apresentação da proposta de lei do Orçamento do Estado.
+
+> Alterado pelo/a Artigo 123.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 37/2010 - Diário da República n.º 171/2010, Série I de 2010-09-02](https://diariodarepublica.pt/dr/detalhe/lei/37-2010-344257), em vigor a partir de 2010-09-03
 
