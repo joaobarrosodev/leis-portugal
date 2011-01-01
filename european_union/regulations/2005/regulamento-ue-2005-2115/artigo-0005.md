@@ -1,6 +1,6 @@
 ###### Artigo 5.º — Autorizações de pesca especiais para a unidade populacional de alabote da Gronelândia
 
-1. Os Estados-Membros velam por que os navios para os quais foi emitida a autorização de pesca especial referida no artigo 4.º sejam incluídos numa lista com indicação do seu nome e do número de registo comunitário de embarcações de pesca, em conformidade com o anexo I do Regulamento (CE) n.º 26/2004 da Comissão, de 30 de Dezembro de 2003, relativo ao ficheiro da frota de pesca comunitária ([^7^](http://publications.europa.eu/resource/cellar/b02bb8b7-a686-4ff5-a2b1-43999598b410.0018.03/DOC_1#E0007)).
+1. Os Estados-Membros velam por que os navios para os quais foi emitida a autorização de pesca especial referida no artigo 4.º sejam incluídos numa lista com indicação do seu nome e do número de registo comunitário de embarcações de pesca, em conformidade com o anexo I do Regulamento (CE) n.º 26/2004 da Comissão, de 30 de Dezembro de 2003, relativo ao ficheiro da frota de pesca comunitária ([^7^](http://publications.europa.eu/resource/cellar/15d7bfe8-1f8d-44c4-a396-a5811c1071df.0018.03/DOC_1#E0007)).
 
 2. Cada Estado-Membro envia à Comissão a lista a que se refere o n.º 1, assim como todas as suas alterações posteriores, em suporte informático.
 
