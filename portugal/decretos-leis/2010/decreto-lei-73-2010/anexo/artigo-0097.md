@@ -2,6 +2,8 @@
 
 1 - Os locais de produção dos biocombustíveis referidos no n.º 1 do artigo 90.º são considerados entrepostos fiscais de transformação.
 
-2 - Na circulação nacional, os titulares de entrepostos fiscais de transformação não podem expedir nem receber biocombustíveis em regime de suspensão do imposto.
+2 - (revogado.)
 
-3 - A entrada de biocombustíveis em entreposto fiscal de produção ou armazenagem é registada com base na declaração de introdução no consumo processada pelo entreposto fiscal de transformação donde são procedentes.
+3 - (revogado.)
+
+> Alterado pelo/a Artigo 111.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01

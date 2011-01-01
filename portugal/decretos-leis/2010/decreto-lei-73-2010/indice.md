@@ -18,6 +18,8 @@
 
 [Artigo 8.º — Entrada em vigor](artigo-0008.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — CÓDIGO DOS IMPOSTOS ESPECIAIS DE CONSUMO
 
 ## Parte I — Parte geral

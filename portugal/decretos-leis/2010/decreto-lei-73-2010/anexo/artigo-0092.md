@@ -6,7 +6,7 @@
 
 2 - O gasóleo misturado por razões técnicas ou operacionais com o fuelóleo é tributado com a taxa aplicável ao fuelóleo que for utilizado na mistura, desde que a operação seja aprovada pela autoridade aduaneira e realizada sob controlo aduaneiro.
 
-3 - A taxa aplicável ao metano e aos gases de petróleo usados como carburante é de (euro) 109,65/1000 kg e, quando usados como combustível, é fixada entre (euro) 7,81 e (euro) 9/1000 kg, sendo igualmente aplicável ao acetileno usado como combustível.
+3 - A taxa aplicável ao metano e aos gases de petróleo usados como carburante é de (euro) 125,00/1000 kg e, quando usados como combustível, é fixada entre (euro) 7,81 e (euro) 9,00/1000 kg, sendo igualmente aplicável ao acetileno usado como combustível.
 
 4 - A taxa aplicável ao gás natural usado como carburante é de (euro) 2,78/gJ.
 
@@ -38,6 +38,4 @@ g) Com a taxa compreendida entre (euro) 100 e (euro) 260/1000 l, o gasóleo de a
 
 11 - Os aditivos classificados pelo código NC 3811 90 00 estão sujeitos à taxa aplicável aos produtos petrolíferos e energéticos nos quais se destinam a ser incorporados.
 
-> Nota: [Artigo 8.º, Lei n.º 24-E/2022 - Diário da República n.º 251/2022, 3º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-e-2022-205557185) revoga o disposto na quarta linha da tabela prevista no presente artigo.
-
-> Nota: [Artigo 1.º, Lei n.º 10-A/2022 - Diário da República n.º 82/2022, 1º Suplemento, Série I de 2022-04-28](https://diariodarepublica.pt/dr/detalhe/lei/10-a-2022-182727789) Estão suspensos, até 31.12.2022, os limites mínimos das taxas unitárias do imposto sobre os produtos petrolíferos e energéticos (ISP) estabelecidos no presente artigo, aplicáveis à gasolina sem chumbo e ao gasóleo.
+> Alterado pelo/a Artigo 110.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01
