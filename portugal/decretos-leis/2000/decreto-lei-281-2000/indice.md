@@ -18,7 +18,7 @@
 
 [Artigo 4.º-A — Teor de enxofre máximo nos combustíveis navais utilizados em zonas de controlo das emissões de SOx e pelos navios de passageiros que efectuam serviços regulares com partida ou destino em portos da Comunidade.](artigo-0004-a.md)
 
-[Artigo 4.º-B — Teor de enxofre máximo nos combustíveis navais utilizados pelos navios de navegação interior e navios atracados em portos comunitários](artigo-0004-b.md)
+[Artigo 4.º-B — Teor máximo de enxofre dos combustíveis navais utilizados pelos navios atracados em portos comunitários](artigo-0004-b.md)
 
 [Artigo 4.º-C — Experimentação e utilização de novas tecnologias de redução de emissões](artigo-0004-c.md)
 

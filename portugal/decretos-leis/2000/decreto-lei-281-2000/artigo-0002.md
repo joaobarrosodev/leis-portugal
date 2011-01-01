@@ -16,7 +16,7 @@ i) Qualquer combustível líquido derivado do petróleo, com exclusão dos combu
 
 ii) Qualquer combustível líquido derivado do petróleo, com exclusão dos combustíveis navais, do qual menos de 65 % em volume (incluindo perdas) destile a 250ºC e pelo menos 85 % em volume (incluindo perdas) destile a 350ºC pelo método ASTM D86;
 
-d) Combustível naval, qualquer combustível líquido derivado do petróleo destinado a utilização ou utilizado a bordo de um navio, incluindo os combustíveis definidos na norma ISO 8217;
+d) Combustível naval, qualquer combustível líquido derivado do petróleo destinado à utilização ou utilizado a bordo de um navio, incluindo os combustíveis definidos na norma ISO 8217, e qualquer combustível líquido derivado do petróleo utilizado a bordo de embarcações de navegação interior ou de recreio, definidas na Directiva n.º 97/68/CE, do Parlamento Europeu e do Conselho, de 16 de Dezembro, e na Directiva n.º 94/25/CE, do Parlamento Europeu e do Conselho, de 16 de Junho;
 
 e) Óleo diesel naval, qualquer combustível naval cuja viscosidade ou densidade se situem nos intervalos definidos para as categorias DMB e DMC na tabela i da norma ISO 8217;
 
@@ -46,11 +46,7 @@ n) Navio de guerra, qualquer navio pertencente às forças armadas, que ostente 
 
 o) Navio atracado, um navio amarrado com segurança ou atracado num porto comunitário em operações de carga ou descarga e em estada hotelling, inclusivamente quando não está a efectuar operações de carga;
 
-p) Navio de navegação interior, um navio particularmente destinado a utilização numa via navegável interior definida na Directiva n.º 82/714/CEE, do Conselho, de 4 de Outubro, que estabelece as prescrições técnicas das embarcações de navegação interior, na redacção que lhe foi dada pelo Acto de Adesão de 2003, incluindo qualquer navio;
-
-i) Detentor de um certificado comunitário para embarcações de navegação interior, conforme definido na Directiva n.º 82/714/CEE;
-
-ii) Detentor de um certificado emitido nos termos do artigo 22.º da Convenção revista para a navegação do Reno;
+p) (Revogada.)
 
 q) Colocação no mercado, o fornecimento ou disponibilização a terceiros, a título oneroso ou gratuito, em qualquer ponto sob a jurisdição nacional, de combustíveis navais para efeitos de combustão a bordo, excluindo-se o fornecimento ou disponibilização de combustíveis navais para efeitos de exportação em tanques de carga de navios;
 
@@ -67,5 +63,7 @@ t) Métodos ASTM - os métodos definidos pela American Society for Testing and M
 a) O combustível para motores diesel, tal como definido na alínea b) do artigo 2.º do Decreto-Lei n.º 235/2004, de 16 de Dezembro;
 
 b) Os combustíveis usados em máquinas móveis não rodoviárias e em tractores agrícolas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 142/2010 - Diário da República n.º 253/2010, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-2010-306625), em vigor a partir de 2011-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 69/2008 - Diário da República n.º 73/2008, Série I de 2008-04-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2008-249816), em vigor a partir de 2008-04-15

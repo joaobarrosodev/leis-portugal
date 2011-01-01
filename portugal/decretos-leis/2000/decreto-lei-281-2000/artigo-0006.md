@@ -16,7 +16,7 @@ b) Amostragem e análise do teor de enxofre do combustível naval para queima a 
 
 c) Vistoria do diário de navegação, diário do serviço de máquinas ou de outro diário do navio e das guias de entrega de combustível.
 
-6 - A amostragem deve ser realizada com a frequência necessária, em quantidade suficiente e de modo a que as amostras sejam representativas do combustível utilizado pelos navios nas zonas marítimas, nos portos e nas vias navegáveis interiores pertinentes.
+6 - A amostragem deve ser realizada com a frequência necessária, em quantidade suficiente e de modo a que as amostras sejam representativas do combustível analisado e do combustível utilizado pelos navios nas zonas marítimas e nos portos pertinentes.
 
 7 - A amostragem referida no número anterior é iniciada na data de entrada em vigor do limite para o teor de enxofre máximo dos combustíveis referidos no n.º 3.
 
@@ -29,5 +29,7 @@ a) Método EN ISO 8754 e EN ISO 14596 para o fuelóleo pesado e os combustíveis
 b) Método EN 24260, EN ISO 8754 e EN ISO 14596, para o gasóleo;
 
 c) Nas arbitragens é aplicado o método EN ISO 14596. A interpretação estatística dos resultados da verificação do teor de enxofre dos gasóleos utilizados é feita de acordo com a norma ISO 4259.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 142/2010 - Diário da República n.º 253/2010, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-2010-306625), em vigor a partir de 2011-01-01
 
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 69/2008 - Diário da República n.º 73/2008, Série I de 2008-04-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2008-249816), em vigor a partir de 2008-04-15
