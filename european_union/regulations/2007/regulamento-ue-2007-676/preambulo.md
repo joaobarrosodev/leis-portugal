@@ -8,9 +8,7 @@ Tendo em conta o Tratado que institui a Comunidade Europeia, nomeadamente o arti
 
 Tendo em conta a proposta da Comissão,
 
-Tendo em conta o parecer do Parlamento Europeu [([^1])](http://publications.europa.eu/resource/cellar/f7c2db62-7eb6-4df3-9c3f-ecfe9210b62f.0018.02/DOC_1#ntr1-L_2007157PT.01000101-E0001),
-
-Considerando o seguinte:
+Tendo em conta o parecer do Parlamento Europeu ([^1^](http://publications.europa.eu/resource/cellar/78aa4456-52da-4cd1-a647-263dbb77b1dc.0018.03/DOC_1#E0001)),
 
 (1) De acordo com um parecer científico recente do Conselho Internacional para o Estudo do Mar (CIEM), os níveis de mortalidade por pesca das unidades populacionais de solha e de linguado do Mar do Norte têm sido superiores ao nível que o CIEM considera compatível com a abordagem de precaução, e a sustentabilidade da pesca destas unidades populacionais está em perigo.
 
@@ -22,7 +20,7 @@ Considerando o seguinte:
 
 (5) O plano tem por objectivo garantir, numa primeira fase, a reposição dos limites biológicos seguros das unidades populacionais de solha e de linguado do Mar do Norte e, numa segunda fase, depois de o Conselho ter devidamente analisado os métodos de execução adequados para o efeito, assegurar que essas unidades populacionais sejam exploradas com base no rendimento máximo sustentável e em condições sustentáveis dos pontos de vista económico, ambiental e social.
 
-(6) O Regulamento (CE) n.º 2371/2002 do Conselho, de 20 de Dezembro de 2002, relativo à conservação e à exploração sustentável dos recursos haliêuticos no âmbito da Política Comum das Pescas [([^2])](http://publications.europa.eu/resource/cellar/f7c2db62-7eb6-4df3-9c3f-ecfe9210b62f.0018.02/DOC_1#ntr2-L_2007157PT.01000101-E0002), exige nomeadamente que, para atingir esse objectivo, a Comunidade aplique a abordagem de precaução ao adoptar medidas para proteger e conservar a unidade populacional, garantir a sua exploração sustentável e reduzir ao mínimo o impacto das actividades de pesca nos ecossistemas marinhos.
+(6) O Regulamento (CE) n.º 2371/2002 do Conselho, de 20 de Dezembro de 2002, relativo à conservação e à exploração sustentável dos recursos haliêuticos no âmbito da Política Comum das Pescas ([^2^](http://publications.europa.eu/resource/cellar/78aa4456-52da-4cd1-a647-263dbb77b1dc.0018.03/DOC_1#E0002)), exige nomeadamente que, para atingir esse objectivo, a Comunidade aplique a abordagem de precaução ao adoptar medidas para proteger e conservar a unidade populacional, garantir a sua exploração sustentável e reduzir ao mínimo o impacto das actividades de pesca nos ecossistemas marinhos.
 
 (7) O presente regulamento deverá visar a aplicação progressiva de uma abordagem baseada no ecossistema na gestão das pescas, e deverá contribuir para o desenvolvimento de actividades de pesca eficazes no quadro de uma indústria pesqueira economicamente viável e competitiva, assegurando um nível de vida adequado às populações que dependem da pesca da solha e do linguado do Mar do Norte e tendo em conta os interesses dos consumidores. A Comunidade baseia parcialmente a sua política nas recomendações estratégicas do Conselho Consultivo Regional (CCR) competente. Grande parte das capturas de solha do Mar do Norte é efectuada simultaneamente com capturas de linguado. A gestão da solha não pode ser feita independentemente da gestão do linguado.
 
@@ -34,7 +32,7 @@ Considerando o seguinte:
 
 (11) Este plano deverá constituir o principal instrumento para a gestão das unidades populacionais de peixe chato do Mar do Norte e contribuir para a recuperação de outras espécies, entre as quais o bacalhau.
 
-(12) Para assegurar o cumprimento das medidas estabelecidas no presente regulamento, são necessárias medidas de controlo para além das previstas no Regulamento (CE) n.º 2847/93 do Conselho, de 12 de Outubro de 1993, que institui um regime de controlo aplicável à política comum das pescas [([^3])](http://publications.europa.eu/resource/cellar/f7c2db62-7eb6-4df3-9c3f-ecfe9210b62f.0018.02/DOC_1#ntr3-L_2007157PT.01000101-E0003).
+(12) Para assegurar o cumprimento das medidas estabelecidas no presente regulamento, são necessárias medidas de controlo para além das previstas no Regulamento (CE) n.º 2847/93 do Conselho, de 12 de Outubro de 1993, que institui um regime de controlo aplicável à política comum das pescas ([^3^](http://publications.europa.eu/resource/cellar/78aa4456-52da-4cd1-a647-263dbb77b1dc.0018.03/DOC_1#E0003)).
 
 (13) Em 2006, a Comissão lançou o debate sobre uma estratégia comunitária de redução gradual da mortalidade por pesca em todas as principais pescarias, apresentando uma comunicação respeitante à consecução do objectivo do rendimento máximo sustentável até 2015. A Comissão apresentou essa comunicação, para parecer, aos CCR.
 
