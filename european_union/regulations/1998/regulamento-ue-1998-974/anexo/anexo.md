@@ -4,6 +4,9 @@
 | --- | --- | --- | --- |
 | Bélgica | 1 de Janeiro de 1999 | 1 de Janeiro de 2002 | n/a |
 | Alemanha | 1 de Janeiro de 1999 | 1 de Janeiro de 2002 | n/a |
+| [▼M7](http://publications.europa.eu/resource/celex/32010R0670) |  |  |  |
+| Estónia | 1 de Janeiro de 2011 | 1 de Janeiro de 2011 | Não |
+| [▼M2](http://publications.europa.eu/resource/celex/32005R2169) |  |  |  |
 | Grécia | 1 de Janeiro de 2001 | 1 de Janeiro de 2002 | n/a |
 | Espanha | 1 de Janeiro de 1999 | 1 de Janeiro de 2002 | n/a |
 | França | 1 de Janeiro de 1999 | 1 de Janeiro de 2002 | n/a |
