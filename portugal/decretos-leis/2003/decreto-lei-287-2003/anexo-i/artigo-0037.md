@@ -4,13 +4,15 @@
 
 2 - À declaração referida no número anterior deve o sujeito passivo juntar plantas de arquitectura das construções correspondentes às telas finais aprovadas pela competente câmara municipal ou fotocópias das mesmas autenticadas e, no caso de construções não licenciadas, plantas da sua responsabilidade.
 
-3 - Em relação aos terrenos para construção, deve ser apresentada fotocópia do alvará de loteamento, que deve ser substituída, caso não exista loteamento, por fotocópia do alvará de licença de construção, projecto aprovado ou documento comprovativo da viabilidade construtiva.
+3 - Em relação aos terrenos para construção, deve ser apresentada fotocópia do alvará de loteamento, que deve ser substituída, caso não exista loteamento, por fotocópia do alvará de licença de construção, projecto aprovado, comunicação prévia, informação prévia favorável ou documento comprovativo de viabilidade construtiva.
 
 4 - A avaliação reporta-se à data do pedido de inscrição ou actualização do prédio na matriz.
 
 5 - Na avaliação de prédios urbanos é aplicável o disposto no artigo 35.º
 
 6 - Quando as telas finais e os projectos de loteamento referidos nos n.os 2 e 3 sejam entregues na câmara municipal em suporte digital e aí devidamente aprovadas, tal facto deve constar da declaração a que se refere o n.º 1, ficando o sujeito passivo dispensado de proceder à sua entrega no serviço de finanças.
+
+> Alterado pelo/a Artigo 115.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01
 
 > Alterado pelo/a Artigo 93.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01
 

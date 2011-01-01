@@ -12,9 +12,9 @@
 
 6 - Se caducar qualquer isenção ou redução de taxas, o imposto deve ser pago no prazo previsto no n.º 1 do artigo 34.º
 
-7 - Nas partilhas judiciais e extrajudiciais, o imposto deve ser pago nos 30 dias posteriores à notificação.
+7 - Nas partilhas judiciais e extrajudiciais, o imposto deve ser pago nos 30 dias posteriores ao acto.
 
-8 - Se o IMT for liquidado conjuntamente com o imposto do selo, o seu pagamento deve ser feito no prazo de pagamento deste imposto.
+8 - Sempre que o IMT seja liquidado conjuntamente com o imposto do selo, o seu pagamento deve ser efectuado no prazo da respectiva notificação.
 
 9 - No caso previsto na alínea e) do n.º 3 do artigo 2.º, o imposto deve ser pago nos termos seguintes:
 
@@ -29,3 +29,5 @@ a) Tratando-se de prédios a construir, antes da celebração do contrato;
 b) Nas demais situações, no prazo de 30 dias a contar da data da aquisição pelo alienante.
 
 11 - Nos casos em que houver prazo de pagamento fixado em legislação especial, o IMT deve ser pago nesse prazo.
+
+> Alterado pelo/a Artigo 116.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01
