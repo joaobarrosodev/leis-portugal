@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-01-01 | REGULAMENTO (CE) N. o 1396/2007 |
 | 2009-01-01 | REGULAMENTO (CE) N. o 484/2009 |
 | 2010-01-01 | leis-portugal (ato por identificar) |
+| 2011-01-01 | leis-portugal (ato por identificar) |
