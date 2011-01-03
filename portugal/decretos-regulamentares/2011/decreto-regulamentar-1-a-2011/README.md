@@ -1,0 +1,16 @@
+# Decreto Regulamentar n.º 1-A/2011
+
+Procede à regulamentação do Código dos Regimes Contributivos do Sistema Previdencial de Segurança Social, aprovado
+
+- Identificador: `pt:dre:406905:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-regulamentar/2011-56720826)
+- Registo no leis-portugal: `data/portugal/decretos-regulamentares/2011/decreto-regulamentar-1-a-2011.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2011-01-03 | Decreto Regulamentar n.º 1-A/2011 |
