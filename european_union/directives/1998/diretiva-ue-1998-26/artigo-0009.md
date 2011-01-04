@@ -10,6 +10,6 @@ c) Uma contraparte dos bancos centrais dos Estados-Membros ou do Banco Central E
 
 d) Qualquer terceiro que tenha constituído as garantias.
 
-As garantias podem ser executadas para satisfação daqueles direitos.
+1. As garantias podem ser executadas para satisfação daqueles direitos.
 
 2. Caso sejam prestados valores mobiliários (incluindo direitos sobre valores mobiliários) como garantia aos participantes, aos operadores dos sistemas, aos bancos centrais dos Estados-Membros ou ao Banco Central Europeu nos termos referidos no n.º 1 e o direito destes (ou o de qualquer mandatário, agente ou terceiro agindo em seu nome) relativamente aos valores esteja legalmente inscrito num registo, conta ou sistema de depósito centralizado situado num Estado-Membro, a determinação dos direitos dessas entidades como titulares da garantia relativa a esses valores rege-se pela legislação desse Estado-Membro.
