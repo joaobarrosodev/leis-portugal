@@ -30,7 +30,7 @@ A fusão ou cisão de um OICVM principal só produzirá efeitos se o OICVM princ
 
 Salvo autorização das autoridades competentes do Estado-Membro de origem do OICVM de alimentação nos termos da alínea a) do primeiro parágrafo, os OICVM principais autorizam os OICVM de alimentação a readquirir ou reembolsar todas as unidades de participação do OICVM principal antes de a fusão ou cisão do OICVM principal produzir efeitos.
 
-6. A Comissão pode aprovar medidas de execução que especifiquem:
+6. A Comissão pode adoptar, através de actos delegados nos termos dos n.^os^ 2, 3 e 4 do artigo 112.º e nas condições previstas nos artigos 112.º-A e 112.º-B, medidas destinadas a especificar:
 
 a) O conteúdo do acordo ou das normas de conduta interna referidas no n.º 1;
 
@@ -38,4 +38,6 @@ b) As medidas referidas no n.º 2 que se consideram adequadas; e
 
 c) Os procedimentos a que estão sujeitas as aprovações necessárias, nos termos dos n.^os^ 4 e 5, em caso de, fusão ou cisão de um OICVM principal.
 
-Estas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, completando-a, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2 do artigo 112.º
+7. A fim de assegurar condições uniformes de aplicação do presente artigo, a ESMA pode elaborar projectos de normas técnicas de execução destinadas a determinar as condições de aplicação dos actos delegados adoptados pela Comissão no que respeita aos acordos, medidas e procedimentos referidos no n.º 6.
+
+É atribuída à Comissão competência para adoptar as normas técnicas de execução a que se refere o primeiro parágrafo, nos termos do artigo 15.º do Regulamento (UE) n.º 1095/2010.

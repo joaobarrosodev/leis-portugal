@@ -1,6 +1,6 @@
 ###### Artigo 97.º
 
-1. Os Estados-Membros designam as autoridades competentes encarregadas de exercer as atribuições previstas na presente directiva e informam a Comissão a este respeito, indicando a eventual repartição das referidas atribuições.
+1. Os Estados-Membros designam as autoridades competentes encarregadas de exercer as atribuições previstas na presente directiva e informam a ESMA e a Comissão desse facto, indicando a eventual repartição das referidas atribuições.
 
 2. As autoridades competentes devem ser autoridades públicas ou organismos designados por autoridades públicas.
 

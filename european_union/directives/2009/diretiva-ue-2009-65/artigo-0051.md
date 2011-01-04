@@ -6,6 +6,8 @@ As sociedades gestoras ou de investimento devem aplicar processos de avaliação
 
 As sociedades gestoras ou de investimento devem informar regularmente as autoridades competentes do seu Estado-Membro de origem dos tipos de instrumentos derivados, dos riscos subjacentes, dos limites quantitativos e dos métodos utilizados para calcular os riscos associados à transacção de instrumentos derivados de cada OICVM por elas gerido.
 
+As autoridades nacionais competentes devem assegurar que, relativamente a todas as sociedades gestoras ou empresas de investimento cuja supervisão está a seu cargo, todas as informações obtidas nos termos do terceiro parágrafo sejam acessíveis à ESMA nos termos do artigo 35.º do Regulamento (UE) n.º 1095/2010 e ao Comité Europeu do Risco Sistémico (a seguir designado «ESRB») criado pelo Regulamento (UE) n.º 1092/2010 do Parlamento Europeu e do Conselho, de 24 de Novembro de 2010, relativo à supervisão macroprudencial do sistema financeiro na União Europeia e que cria o Comité Europeu do Risco Sistémico ([^16^](http://publications.europa.eu/resource/cellar/4a41e03d-8e91-4e7c-a4a7-60d7c4c290b3.0018.03/DOC_1#E0016)) nos termos do artigo 15.º desse regulamento para efeitos de monitorização dos riscos sistémicos a nível da União.
+
 2. Os Estados-Membros podem autorizar os OICVM a utilizar técnicas e instrumentos ligados a valores mobiliários e instrumentos do mercado monetário nas condições e dentro dos limites que fixarem, desde que essas técnicas e instrumentos sejam utilizados para efeitos de uma gestão eficaz da carteira.
 
 Caso as referidas operações digam respeito à utilização de instrumentos derivados, as condições e limites devem estar de acordo com as disposições da presente directiva.
@@ -20,12 +22,14 @@ Os OICVM podem investir, no âmbito da sua política de investimento e dentro do
 
 Caso um valor mobiliário ou instrumento do mercado monetário incorpore um derivado, o derivado deve ser tido em conta no cumprimento dos requisitos do presente artigo.
 
-4. Sem prejuízo do artigo 116.º, a Comissão aprova, até 1 de Julho de 2010, medidas de execução especificando o seguinte:
+4. Sem prejuízo do disposto no artigo 116.º, a Comissão adopta, através de actos delegados nos termos dos n.^os^ 2, 3 e 4 do artigo 112.º e nas condições previstas nos artigos 112.º-A e 112.º-B, medidas destinadas a especificar o seguinte:
 
-a) Os critérios para avaliar a adequação do processo de gestão de riscos utilizado pela sociedade gestora, nos termos do primeiro parágrafo do n.º 1;
+a) Os critérios para avaliar a adequação do processo de gestão de riscos utilizado pela sociedade gestora nos termos do primeiro parágrafo do n.º 1;
 
-b) As regras pormenorizadas relativas à avaliação precisa e independente do valor dos instrumentos derivados do mercado de balcão;
+b) As regras pormenorizadas relativas à avaliação exacta e independente do valor dos instrumentos derivados do mercado de balcão; e
 
-c) As regras pormenorizadas relativas ao conteúdo e ao processo a seguir para comunicar informações às autoridades competentes do Estado-Membro de origem da sociedade gestora a informação referida no terceiro parágrafo do n.º 1.
+c) As regras pormenorizadas relativas ao conteúdo e ao processo a seguir para comunicar às autoridades competentes do Estado-Membro de origem da sociedade gestora a informação referida no terceiro parágrafo do n.º 1.
 
-Estas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, completando-a, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2 do artigo 112.º
+5. A fim de assegurar condições uniformes de aplicação do presente artigo, a ESMA pode elaborar projectos de normas técnicas de execução destinadas a determinar as condições de aplicação dos actos delegados adoptados pela Comissão no que respeita aos critérios e regras referidos no n.º 4.
+
+É atribuída à Comissão competência para adoptar as normas técnicas de execução a que se refere o primeiro parágrafo, nos termos do artigo 15.º do Regulamento (UE) n.º 1095/2010.

@@ -8,6 +8,10 @@ As autoridades competentes utilizam os respectivos poderes para efeitos de coope
 
 2. As autoridades competentes dos Estados-Membros procedem de imediato à transmissão mútua das informações necessárias para o exercício das respectivas funções no âmbito da presente directiva.
 
+2-A. As autoridades competentes cooperam com a ESMA para efeitos da presente directiva, nos termos do Regulamento (UE) n.º 1095/2010.
+
+As autoridades competentes facultam, sem demora, à ESMA todas as informações necessárias ao cumprimento das suas obrigações, nos termos do artigo 35.º do Regulamento (UE) n.º 1095/2010.
+
 3. Caso uma autoridade competente de um Estado-Membro tenha motivos justificados para suspeitar de que estão a ser ou foram cometidos, no território de outro Estado-Membro, actos contrários ao disposto na presente directiva por entidades não sujeitas à sua supervisão, deve notificar desse facto as autoridades competentes do outro Estado-Membro de forma tão pormenorizada quanto possível. As autoridades competentes deste último Estado-Membro devem tomar as medidas adequadas e devem informar a autoridade competente que as notificou do resultado dessas medidas e, tanto quanto possível, da evolução entretanto verificada. O presente número não prejudica as competências da autoridade competente que emitiu a notificação.
 
 4. As autoridades competentes de um Estado-Membro podem requerer a cooperação das autoridades competentes de outro Estado-Membro para uma actividade de supervisão, para uma verificação no local ou para uma investigação no território deste último no âmbito dos respectivos poderes decorrentes da presente directiva. Quando lhe for solicitada a realização de uma verificação no local ou de uma investigação, a autoridade competente deve:
@@ -32,14 +36,14 @@ c) Já existir sentença transitada em julgado, no Estado-Membro requerido, rela
 
 7. As autoridades competentes requeridas notificam as autoridades competentes requerentes da decisão tomada ao abrigo do n.º 6. Essa notificação deve conter informações sobre os motivos da decisão.
 
-8. As autoridades competentes podem levar ao conhecimento do Comité das Autoridades de Regulamentação dos Mercados Europeus de Valores Mobiliários criado pela Decisão 2009/77/CE da Comissão [([^15])](http://publications.europa.eu/resource/cellar/0baaf4bd-450e-4b61-8bfd-6d7bad1f97cf.0018.02/DOC_1#ntr15-L_2009302PT.01003201-E0015), quaisquer situações em que um pedido de:
+8. As autoridades competentes podem remeter para a ESMA as situações em que um pedido de:
 
 a) Troca de informações feito nos termos do artigo 109.º tenha sido rejeitado ou em que não lhe tenha sido dado seguimento num prazo razoável;
 
-b) Realização de uma investigação ou verificação no local feito nos termos do artigo 110.º tenha sido rejeitado ou em que não lhe tenha sido dado seguimento num prazo razoável; ou
+b) Realização de uma investigação ou verificação no local nos termos do artigo 110.º tenha sido rejeitado ou em que não lhe tenha sido dado seguimento num prazo razoável; ou
 
 c) Autorização para que membros do seu pessoal possam acompanhar os das autoridades competentes do outro Estado-Membro tenha sido rejeitado ou em que não lhe tenha sido dado seguimento num prazo razoável.
 
-9. A Comissão pode aprovar medidas de execução relativas aos procedimentos a seguir para as verificações no local e para as investigações.
+9. A fim de assegurar condições uniformes de aplicação do presente artigo, a ESMA pode elaborar projectos de normas técnicas de execução destinadas a estabelecer procedimentos comuns para a cooperação das autoridades competentes mas verificações no local e investigações a que se referem os n.^os^ 4 e 5.
 
-Estas medidas são aprovadas pelo procedimento de regulamentação a que se refere o n.º 3 do artigo 112.º
+É atribuída à Comissão competência para adoptar as normas técnicas de execução a que se refere o primeiro parágrafo, nos termos do artigo 15.º do Regulamento (UE) n.º 1095/2010.

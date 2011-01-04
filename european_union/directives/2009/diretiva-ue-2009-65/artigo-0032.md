@@ -34,4 +34,4 @@ Pelo menos duas vezes por mês, deve ser certificado por um auditor independente
 
 Na mesma ocasião, o auditor deve certificar-se de que os activos da sociedade são investidos segundo as regras previstas pela lei e pelos documentos constitutivos da sociedade.
 
-6. Os Estados-Membros comunicam à Comissão a identificação das sociedades de investimento que beneficiam das derrogações previstas nos n.^os^ 4 e 5.
+6. Os Estados-Membros comunicam à ESMA e à Comissão a identificação das empresas de investimento que beneficiam das derrogações previstas nos n.^os^ 4 e 5.

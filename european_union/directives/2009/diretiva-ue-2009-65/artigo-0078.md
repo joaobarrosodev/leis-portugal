@@ -24,22 +24,24 @@ Estes elementos essenciais devem ser compreensíveis para os investidores sem qu
 
 6. As informações fundamentais destinadas aos consumidores devem ser usadas sem alteração ou aditamentos, com excepção da tradução, em todos os Estados-Membros em que o OICVM tenha notificado, nos termos do artigo 93.º, a comercialização das suas unidades de participação.
 
-7. A Comissão aprova medidas de execução que especifiquem o seguinte:
+7. A Comissão adopta, através de actos delegados nos termos dos n.^os^ 2, 3 e 4 do artigo 112.º e nas condições previstas nos artigos 112.º-A e 112.º-B, medidas que especifiquem o seguinte:
 
 a) O teor pormenorizado e exaustivo das informações fundamentais que devem ser prestadas aos investidores por força dos n.^os^ 2, 3 e 4;
 
-b) O teor pormenorizado e exaustivo das informações fundamentais que devem ser prestadas aos investidores nos seguintes casos específicos: i) caso se trate de OICVM com diferentes compartimentos de investimento, as informações fundamentais que devem ser prestadas aos investidores que subscrevam um compartimento de investimento específico, nomeadamente quanto às formas de passagem de um compartimento para outro e respectivos custos, ii) caso se trate de OICVM com diferentes categorias de acções, as informações fundamentais que devem ser prestadas aos investidores que subscrevam uma categoria de acções específica, iii) caso se trate de estruturas de fundos de fundos, as informações fundamentais que devem ser prestadas aos investidores que subscrevam um OICVM que, por seu turno, invista noutros OICVM ou outros organismos de investimento colectivo referidos na alínea e) do n.º 1 do artigo 50.º, iv) caso se trate de estruturas do tipo OICVM principal-OICVM de alimentação, as informações fundamentais que devem ser prestadas aos investidores que subscrevam um OICVM de alimentação, v) caso se trate de OICVM estruturados, com protecção do capital ou outros comparáveis, as informações fundamentais que devem ser prestadas aos investidores relativamente às características especiais de tais OICVM;
+b) O teor pormenorizado e exaustivo das informações fundamentais que devem ser prestadas aos investidores nos seguintes casos específicos:
 
 i) caso se trate de OICVM com diferentes compartimentos de investimento, as informações fundamentais que devem ser prestadas aos investidores que subscrevam um compartimento de investimento específico, nomeadamente quanto às formas de passagem de um compartimento para outro e respectivos custos,
 
 ii) caso se trate de OICVM com diferentes categorias de acções, as informações fundamentais que devem ser prestadas aos investidores que subscrevam uma categoria de acções específica,
 
-iii) caso se trate de estruturas de fundos de fundos, as informações fundamentais que devem ser prestadas aos investidores que subscrevam um OICVM que, por seu turno, invista noutros OICVM ou outros organismos de investimento colectivo referidos na alínea e) do n.º 1 do artigo 50.º,
+iii) caso se trate de estruturas de fundos de fundos, as informações fundamentais que devem ser prestadas aos investidores que subscrevam um OICVM que, por seu turno, invista noutros OICVM ou noutros organismos de investimento colectivo referidos na alínea e) do n.º 1 do artigo 50.º,
 
-iv) caso se trate de estruturas do tipo OICVM principal-OICVM de alimentação, as informações fundamentais que devem ser prestadas aos investidores que subscrevam um OICVM de alimentação,
+iv) caso se trate de estruturas de tipo principal-de alimentação, as informações fundamentais que devem ser prestadas aos investidores que subscrevam um OICVM de alimentação, e
 
-v) caso se trate de OICVM estruturados, com protecção do capital ou outros comparáveis, as informações fundamentais que devem ser prestadas aos investidores relativamente às características especiais de tais OICVM;
+v) caso se trate de OICVM estruturados, com protecção do capital ou outros comparáveis, as informações fundamentais que devem ser prestadas aos investidores relativamente às características especiais de tais OICVM, bem como
 
 c) Especificações quanto ao formato e à apresentação das informações fundamentais que devem ser prestadas aos investidores nos termos do n.º 5.
 
-Estas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, completando-a, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2 do artigo 112.º
+8. A fim de assegurar condições uniformes de aplicação do presente artigo, a ESMA pode elaborar projectos de normas técnicas de execução destinadas a determinar as condições de aplicação dos actos delegados adoptados pela Comissão, nos termos do n.º 7, no que respeita às informações referidas no n.º 3.
+
+É atribuída à Comissão competência para adoptar as normas técnicas de execução a que se refere o primeiro parágrafo, nos termos do artigo 15.º do Regulamento (UE) n.º 1095/2010.

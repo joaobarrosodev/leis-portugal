@@ -31,3 +31,11 @@ Caso uma sociedade gestora pretenda exercer a actividade de gestão colectiva de
 9. Em caso de alteração das informações comunicadas nos termos do primeiro parágrafo do n.º 3, as autoridades competentes do Estado-Membro de origem da sociedade gestora informam desse facto as autoridades competentes do respectivo Estado-Membro de acolhimento.
 
 As autoridades competentes do Estado-Membro de origem da sociedade gestora actualizam as informações constantes da certidão referida no terceiro parágrafo do n.º 3 e informam as autoridades competentes do respectivo Estado-Membro de acolhimento caso haja alteração do âmbito da autorização da sociedade gestora ou dos dados de quaisquer restrições aos tipos de OICVM que a sociedade gestora está autorizada a gerir.
+
+10. A fim de assegurar uma harmonização coerente do presente artigo, a ESMA pode elaborar projectos de normas técnicas de regulamentação destinadas a especificar a informação a notificar nos termos dos n.^os^ 1, 2, 3, 8 e 9.
+
+É delegado na Comissão o poder de adoptar as normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.
+
+A fim de assegurar condições uniformes de aplicação do presente artigo, a ESMA pode elaborar projectos de normas técnicas de execução destinadas a criar formulários, modelos e procedimentos normalizados para a transmissão de informações nos termos dos n.^os^ 3 e 9.
+
+É atribuída à Comissão competência para adoptar as normas técnicas de execução a que se refere o terceiro parágrafo, nos termos do artigo 15.º do Regulamento (UE) n.º 1095/2010.

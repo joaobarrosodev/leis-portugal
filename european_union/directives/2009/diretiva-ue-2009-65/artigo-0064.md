@@ -16,10 +16,12 @@ As informações referidas são comunicadas pelo menos 30 dias antes da data ref
 
 3. Cabe aos Estados-Membros assegurar que o OICVM de alimentação não invista em unidades de participação do OICVM principal para além do limite aplicável nos termos do n.º 1 do artigo 55.º antes do termo do período de 30 dias referido no segundo parágrafo do n.º 1.
 
-4. A Comissão pode aprovar medidas de execução que especifiquem:
+4. A Comissão pode adoptar, através de actos delegados nos termos dos n.^os^ 2, 3 e 4 do artigo 112.º e nas condições previstas nos artigos 112.º-A e 112.º-B, medidas que especifiquem:
 
 a) O formato e as formas de comunicação das informações referidas no n.º 1; ou
 
 b) Se o OICVM de alimentação transferir a totalidade ou parte dos seus activos para o OICVM principal em troca de unidades de participação, o processo de avaliação e auditoria de tal contribuição em espécie e o papel do depositário do OICVM de alimentação nesse processo.
 
-Estas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, completando-a, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2 do artigo 112.º
+5. A fim de assegurar condições uniformes de prestação das informações, a ESMA pode elaborar projectos de normas técnicas de execução destinadas a determinar as condições de aplicação dos actos delegados adoptados pela Comissão no que respeita ao formato e à forma como as informações devem ser prestadas e ao procedimento referidos no n.º 4.
+
+É atribuída à Comissão competência para adoptar as normas técnicas de execução a que se refere o primeiro parágrafo, nos termos do artigo 15.º do Regulamento (UE) n.º 1095/2010.

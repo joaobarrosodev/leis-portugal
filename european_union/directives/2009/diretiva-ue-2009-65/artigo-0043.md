@@ -22,6 +22,8 @@ e) Um exemplar das informações fundamentais destinadas aos investidores, a que
 
 4. Se os OICVM incorporados ou o OICVM incorporante tiverem sido notificados nos termos do artigo 93.º, as informações referidas no n.º 3 devem ser redigidas na língua ou numa das línguas oficiais do Estado-Membro de acolhimento do OICVM em causa ou noutra língua autorizada pelas respectivas autoridades competentes. A tradução é efectuada sob a responsabilidade do OICVM ao qual incumbe prestar as informações e deve reflectir fielmente o teor das informações originais.
 
-5. A Comissão pode aprovar medidas de execução que especifiquem em pormenor o teor, o formato e a forma como devem ser prestadas as informações referidas nos n.^os^ 1 e 3.
+5. A Comissão pode adoptar, através de actos delegados nos termos dos n.º 2, 3 e 4 do artigo 112.º e nas condições previstas nos artigos 112.º-A e 112.º-B, medidas que especifiquem em pormenor o teor, o formato e a forma como devem ser prestadas as informações referidas nos n.^os^ 1 e 3.
 
-Estas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, completando-a, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2 do artigo 112.º
+6. A fim de assegurar condições uniformes de aplicação do presente artigo, a ESMA pode elaborar projectos de normas técnicas de execução destinadas a determinar as condições de aplicação dos actos delegados adoptados pela Comissão no que respeita ao conteúdo, ao formato e à forma como devem ser prestadas as informações referidas nos n.^os^ 1 e 3 do presente artigo.
+
+É atribuída à Comissão competência para adoptar as normas técnicas de execução a que se refere o primeiro parágrafo, nos termos do artigo 15.º do Regulamento (UE) n.º 1095/2010.

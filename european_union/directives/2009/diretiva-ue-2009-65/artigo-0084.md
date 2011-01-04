@@ -11,3 +11,7 @@ b) O Estado-Membro de origem do OICVM pode permitir às respectivas autoridades 
 A suspensão provisória a que se refere a alínea a) do primeiro parágrafo só pode ser prevista em casos excepcionais, quando as circunstâncias o exigirem e se a suspensão for justificada pelos interesses dos participantes;
 
 3. Em caso de suspensão temporária ao abrigo da alínea a) do primeiro parágrafo do n.º 2, o OICVM dá a conhecer sem demora a sua decisão às autoridades competentes do seu Estado-Membro de origem e, se comercializar as suas unidades de participação noutros Estados-Membros, às autoridades competentes destes últimos.
+
+4. A fim de assegurar uma harmonização coerente do presente artigo, a ESMA pode elaborar projectos de normas técnicas de regulamentação destinadas a especificar as condições a satisfazer pelo OICVM após a adopção da suspensão provisória da reaquisição ou do reembolso das unidades de participação do OICVM a que se refere a alínea a) do n.º 2, uma vez decidida a suspensão.
+
+É delegado na Comissão o poder de adoptar as normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.

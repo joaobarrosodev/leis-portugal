@@ -4,7 +4,7 @@
 
 Todavia, caso um OICVM ou uma empresa que concorra para a sua actividade tenha sido declarado falido ou a sua liquidação forçada tiver sido ordenada judicialmente, as informações confidenciais que não envolvam terceiros implicados em tentativas de recuperação dessa empresa podem ser divulgadas no âmbito de processos judiciais de natureza civil ou comercial.
 
-2. O disposto no n.º 1 não obsta a que as autoridades competentes dos Estados-Membros procedam às trocas de informações previstas na presente directiva e demais legislação comunitária aplicável aos OICVM ou às empresas que concorram para a sua actividade. Essas informações ficam sujeitas ao segredo profissional a que se refere o n.º 1.
+2. O disposto no n.º 1 não obsta a que as autoridades competentes dos Estados-Membros procedam às trocas de informações previstas na presente directiva e demais legislação da União aplicável aos OICVM ou às empresas que concorram para a sua actividade, ou à transmissão das mesmas à ESMA, nos termos do Regulamento (UE) n.º 1095/2010, ou ao ESRB. Essas informações ficam sujeitas ao sigilo profissional a que se refere o n.º 1 do presente artigo.
 
 As autoridades competentes que, ao abrigo da presente directiva, troquem informações com outras autoridades competentes podem declarar, ao comunicar as informações, que estas não devem ser divulgadas sem o seu consentimento expresso, caso em que tais informações apenas poderão ser trocadas para os fins para os quais essas autoridades derem o seu consentimento.
 
@@ -28,7 +28,9 @@ a) Autoridades investidas da missão pública de supervisão das instituições 
 
 b) Organismos intervenientes em processos de liquidação ou falência e outros processos análogos contra OICVM ou empresas que concorrem para a sua actividade;
 
-c) Pessoas responsáveis pela revisão legal das contas de empresas de seguros, instituições de crédito, empresas de investimento e outras instituições financeiras.
+c) Pessoas responsáveis pela revisão legal das contas de empresas de seguros, instituições de crédito, empresas de investimento e outras instituições financeiras;
+
+d) A ESMA, a Autoridade Europeia de Supervisão (Autoridade Bancária Europeia) criada pelo Regulamento (UE) n.º 1093/2010 do Parlamento Europeu e do Conselho ([^17^](http://publications.europa.eu/resource/cellar/4a41e03d-8e91-4e7c-a4a7-60d7c4c290b3.0018.03/DOC_1#E0017)), a Autoridade Europeia de Supervisão (Autoridade Europeia dos Seguros e Pensões Complementares de Reforma) criada pelo Regulamento (UE) n.º 1094/2010 do Parlamento Europeu e do Conselho ([^18^](http://publications.europa.eu/resource/cellar/4a41e03d-8e91-4e7c-a4a7-60d7c4c290b3.0018.03/DOC_1#E0018)) e o ESRB.
 
 O disposto nos n.^os^ 1 e 4 não obsta, nomeadamente, ao exercício, pelas autoridades competentes acima enumeradas, das suas funções de supervisão, nem à transmissão, aos organismos encarregados da gestão dos sistemas de indemnização, das informações necessárias ao desempenho das suas funções.
 

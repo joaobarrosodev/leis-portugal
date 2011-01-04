@@ -12,8 +12,10 @@ b) Esteja estruturada e organizada por forma a minimizar os riscos de os interes
 
 a) Não podem investir a totalidade ou parte da carteira de um investidor em unidades de participação de um organismo de investimento colectivo sob a sua gestão, salvo com o consentimento geral prévio do cliente;
 
-b) Ficam sujeitas, no que se refere aos serviços previstos no n.º 3 do artigo 6.º, às disposições da Directiva 97/9/CE do Parlamento Europeu e do Conselho, de 3 de Março de 1997, relativa aos sistemas de indemnização dos investidores [([^12])](http://publications.europa.eu/resource/cellar/0baaf4bd-450e-4b61-8bfd-6d7bad1f97cf.0018.02/DOC_1#ntr12-L_2009302PT.01003201-E0012).
+b) Ficam sujeitas, no que se refere aos serviços previstos no n.º 3 do artigo 6.º, às disposições da Directiva 97/9/CE do Parlamento Europeu e do Conselho, de 3 de Março de 1997, relativa aos sistemas de indemnização dos investidores ([^13^](http://publications.europa.eu/resource/cellar/4a41e03d-8e91-4e7c-a4a7-60d7c4c290b3.0018.03/DOC_1#E0013)).
 
-3. Sem prejuízo do disposto no artigo 116.º, a Comissão aprova, até 1 de Julho de 2010, medidas de execução destinadas a especificar os procedimentos e regras referidos na alínea a) do segundo parágrafo do n.º 1 e as estruturas e requisitos organizativos necessários para minimizar os conflitos de interesses referidos na alínea b) do segundo parágrafo do n.º 1.
+3. Sem prejuízo do disposto no artigo 116.º, a Comissão adopta, através de actos delegados nos termos dos n.^os^ 2, 3 e 4 do artigo 112.º, e nas condições previstas nos artigos 112.º-A e 112.º-B, medidas destinadas a especificar os procedimentos e as regras referidos na alínea a) do segundo parágrafo do n.º 1 e as estruturas e requisitos organizativos necessários para minimizar os conflitos de interesses referidos na alínea b) do segundo parágrafo do n.º 1.
 
-Essas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, completando-a, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2 do artigo 112.º.
+4. A fim de assegurar condições uniformes de aplicação do presente artigo, a ESMA pode elaborar projectos de normas técnicas de execução destinadas a determinar as condições de aplicação dos actos delegados adoptados pela Comissão no que respeita aos procedimentos, regras, estruturas e requisitos organizativos referidos no n.º 3.
+
+É atribuída à Comissão competência para adoptar as normas técnicas de execução a que se refere o primeiro parágrafo, nos termos do artigo 15.º do Regulamento (UE) n.º 1095/2010.

@@ -29,3 +29,15 @@ c) Deixar de reunir as condições de concessão da autorização;
 d) Tiver infringido séria ou sistematicamente as disposições legais aprovadas nos termos da presente directiva; ou
 
 e) Incorrer num dos casos previstos na legislação nacional para a revogação da aprovação.
+
+5. A fim de assegurar uma harmonização coerente da presente directiva, a ESMA pode elaborar projectos de normas técnicas de regulamentação destinadas a especificar:
+
+a) As informações a prestar às autoridades competentes no pedido de autorização da sociedade gestora, incluindo o programa de actividades; e
+
+b) Os obstáculos que podem comprometer o efectivo exercício das funções de supervisão da autoridade competente previstas na alínea c) do n.º 1.
+
+É delegado na Comissão o poder de adoptar as normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.
+
+6. A fim de assegurar condições uniformes de aplicação do presente artigo, a ESMA pode elaborar projectos de normas técnicas de execução destinadas a criar formulários, modelos e procedimentos normalizados para a transmissão de informações a que se refere a alínea a) do primeiro parágrafo do n.º 5.
+
+É atribuída à Comissão competência para adoptar as normas técnicas de execução a que se refere o primeiro parágrafo, nos termos do artigo 15.º do Regulamento (UE) n.º 1095/2010.

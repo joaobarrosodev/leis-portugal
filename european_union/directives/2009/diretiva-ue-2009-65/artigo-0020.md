@@ -21,3 +21,11 @@ c) Não apresentar a documentação referida no n.º 1.
 Antes de recusar o pedido, as autoridades competentes do Estado-Membro de origem do OICVM devem consultar as autoridades competentes do Estado-Membro de origem da sociedade gestora.
 
 4. Quaisquer alterações materiais subsequentes da documentação referida no n.º 1 devem ser notificadas pela sociedade gestora às autoridades competentes do Estado-Membro de origem do OICVM.
+
+5. A fim de assegurar uma harmonização coerente do presente artigo, a ESMA pode elaborar projectos de normas técnicas de regulamentação destinadas a determinar a informação a transmitir às autoridades competentes no pedido de gestão de OICVM estabelecidos noutro Estado-Membro.
+
+A Comissão pode adoptar as normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.
+
+A fim de assegurar condições uniformes de aplicação do presente artigo, a ESMA pode elaborar projectos de normas técnicas de execução destinadas a criar formulários, modelos e procedimentos normalizados para a transmissão dessa informação.
+
+É atribuída à Comissão competência para adoptar as normas técnicas de execução a que se refere o terceiro parágrafo, nos termos do artigo 15.º do Regulamento (UE) n.º 1095/2010.

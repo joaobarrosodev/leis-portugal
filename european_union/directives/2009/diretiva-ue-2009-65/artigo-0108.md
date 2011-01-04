@@ -14,8 +14,8 @@ Todavia, as autoridades do Estado-Membro de acolhimento do OICVM podem tomar med
 
 a) Após informarem as autoridades competentes do Estado-Membro de origem do OICVM, tomar todas as medidas que se revelem necessárias para proteger os investidores, incluindo a possibilidade de impedir o OICVM em questão de continuar a comercializar as suas unidades de participação no território do Estado-Membro de acolhimento do OICVM; ou
 
-b) Se necessário, levar a questão ao conhecimento do Comité das Autoridades de Regulamentação dos Mercados Europeus de Valores Mobiliários.
+b) Se necessário, remeter a questão para a ESMA, que pode agir no exercício das competências que lhe são conferidas pelo artigo 19.º do Regulamento (UE) n.º 1095/2010.
 
-A Comissão deve ser informada de imediato de quaisquer medidas tomadas nos termos da alínea a) do primeiro parágrafo.
+A Comissão e a ESMA devem ser informadas de imediato de quaisquer medidas tomadas nos termos da alínea a) do primeiro parágrafo.
 
 6. Os Estados-Membros asseguram que, no seu território, possam ser legalmente notificados ao OICVM os documentos legais necessários à aplicação das medidas que o Estado-Membro de acolhimento do OICVM possa tomar nos termos dos n.^os^ 2 a 5.

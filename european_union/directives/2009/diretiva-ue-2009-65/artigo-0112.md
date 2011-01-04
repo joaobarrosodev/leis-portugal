@@ -1,9 +1,9 @@
 ###### Artigo 112.º
 
-1. A Comissão é assistida pelo Comité Europeu dos Valores Mobiliários criado pela Decisão 2001/528/CE da Comissão [([^16])](http://publications.europa.eu/resource/cellar/0baaf4bd-450e-4b61-8bfd-6d7bad1f97cf.0018.02/DOC_1#ntr16-L_2009302PT.01003201-E0016).
+1. A Comissão é assistida pelo Comité Europeu dos Valores Mobiliários criado pela Decisão 2001/528/CE da Comissão.
 
-2. Sempre que se faça referência ao presente número, são aplicáveis os n.^os^ 1 a 4 do artigo 5.ºA e o artigo 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no seu artigo 8.º
+2. O poder de adoptar os actos delegados referidos nos artigos 12.º, 14.º, 23.º, 33.º, 43.º, 51.º, 60.º, 61.º, 62.º, 64.º, 75.º, 78.º, 81.º, 95.º e 111.º é conferido à Comissão por um período de quatro anos a contar de 4 de Janeiro de 2011. A Comissão elabora um relatório sobre os poderes delegados pelo menos seis meses antes do final do período de quatro anos. A delegação de poderes é renovada automaticamente por períodos de igual duração, salvo se o Parlamento Europeu ou o Conselho a revogarem ao abrigo do artigo 112.º-A.
 
-3. Sempre que se faça referência ao presente número, são aplicáveis os artigos 5.º e 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no seu artigo 8.º
+3. Assim que adoptar um acto delegado, a Comissão notifica-o simultaneamente ao Parlamento Europeu e ao Conselho.
 
-O prazo previsto no n.º 6 do artigo 5.º da Decisão 1999/468/CE é de três meses.
+4. O poder de adoptar actos delegados conferido à Comissão está sujeito às condições estabelecidas nos artigos 112.º-A e 112.º-B.

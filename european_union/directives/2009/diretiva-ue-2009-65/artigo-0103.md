@@ -14,7 +14,7 @@ b) As informações recebidas ficarem sujeitas ao sigilo profissional a que se r
 
 c) Caso as informações sejam provenientes de outro Estado-Membro, só poderem ser transmitidas com o consentimento expresso das autoridades competentes que as comunicaram e, se for o caso, exclusivamente para os fins para os quais as referidas autoridades tenham dado o referido consentimento.
 
-3. Os Estados-Membros comunicam à Comissão e aos restantes Estados-Membros a identidade das autoridades que podem receber informações nos termos do n.º 1.
+3. Os Estados-Membros comunicam à ESMA, à Comissão e aos demais Estados-Membros a identidade das autoridades que podem receber informações nos termos do n.º 1.
 
 4. Não obstante o disposto nos n.^os^ 1 a 4 do artigo 102.º, os Estados-Membros podem, com o objectivo de reforçar a estabilidade do sistema financeiro e a respectiva integridade, autorizar a troca de informações entre as autoridades competentes e as autoridades ou organismos responsáveis por lei pela detecção e investigação de infracções ao direito das sociedades.
 
@@ -30,4 +30,4 @@ Para os efeitos da alínea c) do primeiro parágrafo, as autoridades ou organism
 
 6. Se num Estado-Membro as autoridades ou organismos referidos no n.º 4 exercerem as suas funções de detecção ou investigação recorrendo, por força das suas competências específicas, a pessoas mandatadas para o efeito que não pertençam à função pública, a possibilidade de troca de informações prevista naquele número pode ser tornada extensiva a essas pessoas nas condições estabelecidas no n.º 5.
 
-7. Os Estados-Membros comunicam à Comissão e aos restantes Estados-Membros a identidade das autoridades ou organismos que podem receber informações nos termos do n.º 4.
+7. Os Estados-Membros comunicam à ESMA, à Comissão e aos demais Estados-Membros a identidade das autoridades ou dos organismos que podem receber informações nos termos do n.º 4.

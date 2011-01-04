@@ -2,6 +2,8 @@
 
 1. O acesso à actividade das sociedades gestoras está sujeito à concessão prévia de autorização pelas autoridades competentes do respectivo Estado-Membro de origem. As autorizações concedidas às sociedades gestoras ao abrigo do disposto na presente directiva são válidas em todos os Estados-Membros.
 
+A ESMA deve ser notificada de todas as autorizações concedidas e publicar no seu sítio Web uma lista das sociedades gestoras autorizadas, devendo mantê-la actualizada.
+
 2. As actividades das sociedades gestoras devem circunscrever-se à gestão de OICVM autorizados nos termos da presente directiva, com excepção da gestão em paralelo de outros organismos de investimento colectivo não abrangidos pela presente directiva e em relação aos quais a sociedade gestora esteja sujeita a supervisão prudencial mas cujas unidades de participação não possam ser comercializados noutros Estados-Membros nos termos da presente directiva.
 
 Para efeitos da presente directiva, a actividade de gestão de OICVM engloba as funções referidas no anexo II.
@@ -10,7 +12,7 @@ Para efeitos da presente directiva, a actividade de gestão de OICVM engloba as 
 
 a) Com base em mandatos conferidos pelos investidores, gestão discricionária e individualizada de carteiras de investimento, incluindo as correspondentes a fundos de pensões, caso essas carteiras incluam pelo menos um dos instrumentos enumerados na secção C do anexo I da Directiva 2004/39/CE;
 
-b) Enquanto serviços acessórios: i) consultoria em matéria de investimentos relativamente a um ou mais dos instrumentos enumerados na secção C do anexo I da Directiva 2004/39/CE, ii) guarda e administração de unidades de participação de organismos de investimento colectivo.
+b) Enquanto serviços acessórios:
 
 i) consultoria em matéria de investimentos relativamente a um ou mais dos instrumentos enumerados na secção C do anexo I da Directiva 2004/39/CE,
 

@@ -1,5 +1,5 @@
 ###### Artigo 105.º
 
-A Comissão pode aprovar medidas de execução relativas aos procedimentos a seguir para a troca de informações entre autoridades competentes.
+A fim de assegurar condições uniformes de aplicação das disposições da presente directiva relativas à troca de informações, a ESMA pode elaborar projectos de normas técnicas de execução destinadas a determinar as condições de aplicação relativas aos procedimentos a seguir para a troca de informações entre autoridades competentes e entre estas últimas e a ESMA.
 
-Essas medidas são aprovadas pelo procedimento de regulamentação a que se refere o n.º 3 do artigo 112.º
+É atribuída à Comissão competência para adoptar as normas técnicas de execução a que se refere o primeiro parágrafo, nos termos do artigo 15.º do Regulamento (UE) n.º 1095/2010.

@@ -2,11 +2,11 @@
 
 1. Sem prejuízo de outras condições gerais estabelecidas na lei nacional, as autoridades competentes só autorizam uma sociedade gestora se:
 
-a) Essa sociedade gestora dispuser de um capital inicial mínimo de 125 000 EUR, tendo em conta o seguinte: i) quando o valor das suas carteiras exceder 250 000 000 EUR, a sociedade gestora deve ser obrigada a constituir um montante suplementar de fundos próprios igual a 0,02 % do montante em que o valor das carteiras da sociedade gestora exceder 250 000 000 EUR; todavia, a soma do capital inicial e do montante suplementar exigidos não pode exceder 10 000 000 EUR; ii) para efeitos do presente número, são consideradas carteiras da sociedade gestora as seguintes carteiras: — fundos comuns de investimento geridos pela sociedade gestora, incluindo as carteiras em relação às quais tenha delegado as funções de gestão, mas excluindo as carteiras que gerir por delegação, — sociedades de investimento para as quais a sociedade gestora seja a sociedade gestora designada, — outros organismos de investimento colectivo geridos pela sociedade gestora, incluindo as carteiras em relação às quais tenha delegado as funções de gestão, mas excluindo as carteiras que gerir por delegação, iii) independentemente do montante destes requisitos, os fundos próprios da sociedade gestora nunca podem ser inferiores ao montante prescrito no artigo 21.º da Directiva 2006/49/CE;
+a) Essa sociedade gestora dispuser de um capital inicial mínimo de 125 000 EUR, tendo em conta o seguinte:
 
 i) quando o valor das suas carteiras exceder 250 000 000 EUR, a sociedade gestora deve ser obrigada a constituir um montante suplementar de fundos próprios igual a 0,02 % do montante em que o valor das carteiras da sociedade gestora exceder 250 000 000 EUR; todavia, a soma do capital inicial e do montante suplementar exigidos não pode exceder 10 000 000 EUR;
 
-ii) para efeitos do presente número, são consideradas carteiras da sociedade gestora as seguintes carteiras: — fundos comuns de investimento geridos pela sociedade gestora, incluindo as carteiras em relação às quais tenha delegado as funções de gestão, mas excluindo as carteiras que gerir por delegação, — sociedades de investimento para as quais a sociedade gestora seja a sociedade gestora designada, — outros organismos de investimento colectivo geridos pela sociedade gestora, incluindo as carteiras em relação às quais tenha delegado as funções de gestão, mas excluindo as carteiras que gerir por delegação,
+ii) para efeitos do presente número, são consideradas carteiras da sociedade gestora as seguintes carteiras:
 
 — fundos comuns de investimento geridos pela sociedade gestora, incluindo as carteiras em relação às quais tenha delegado as funções de gestão, mas excluindo as carteiras que gerir por delegação,
 
@@ -47,3 +47,17 @@ d) Deixar de cumprir o disposto na Directiva 2006/49/CE, se a autorização abra
 e) Tiver infringido séria ou sistematicamente as disposições legais aprovadas nos termos da presente directiva; ou
 
 f) Incorrer num dos casos previstos na legislação nacional para a revogação da aprovação.
+
+6. A fim de assegurar uma harmonização coerente do presente artigo, a ESMA pode elaborar projectos de normas técnicas de regulamentação destinadas a especificar:
+
+a) As informações a prestar às autoridades competentes no pedido de autorização da sociedade gestora, incluindo o programa de actividades;
+
+b) Os requisitos aplicáveis à sociedade gestora, nos termos do n.º 2, e a informação para as notificações previstas no n.º 3;
+
+c) Os requisitos aplicáveis aos accionistas e sócios que detenham participações qualificadas, bem como os obstáculos que possam impedir o exercício efectivo das funções de supervisão da autoridade competente, nos termos previstos no n.º 1 do artigo 8.º da presente directiva e nos n.^os^ 1 e 2 do artigo 10.º da Directiva 2004/39/CE, de acordo com o disposto no artigo 11.º da presente directiva.
+
+É delegado na Comissão o poder de adoptar as normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.
+
+A fim de assegurar condições uniformes de aplicação do presente artigo, a ESMA pode elaborar projectos de normas técnicas de execução destinadas a criar formulários, modelos e procedimentos normalizados para a notificação e a transmissão das informações a que se referem as alíneas a) e b) do primeiro parágrafo.
+
+É atribuída à Comissão competência para adoptar as normas técnicas de execução a que se refere o terceiro parágrafo, nos termos do artigo 15.º do Regulamento (UE) n.º 1095/2010.

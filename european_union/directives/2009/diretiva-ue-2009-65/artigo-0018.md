@@ -17,3 +17,11 @@ Não obstante o disposto nos artigos 20.º e 93.º, a sociedade gestora pode ent
 3. As sociedades gestoras que exerçam actividades ao abrigo da liberdade de prestação de serviços devem cumprir as regras de conduta estabelecidas pelo respectivo Estado-Membro de origem por força do artigo 14.º.
 
 4. Caso venham a ser alterados alguns dos elementos comunicados nos termos da alínea b) do n.º 1, a sociedade gestora notifica desse facto, por escrito, as autoridades competentes do seu Estado-Membro de origem e do seu Estado-Membro de acolhimento antes de as alterações produzirem efeitos. As autoridades competentes do Estado-Membro de origem da sociedade gestora actualizam as informações constantes da certidão referida no n.º 2 e informam as autoridades competentes do respectivo Estado-Membro de acolhimento caso haja alteração do âmbito da autorização da sociedade gestora ou dos dados de quaisquer restrições aos tipos de OICVM que a sociedade gestora está autorizada a gerir.
+
+5. A fim de assegurar uma harmonização coerente do presente artigo, a ESMA pode elaborar projectos de normas técnicas de regulamentação destinadas a especificar a informação a notificar nos termos dos n.^os^ 1, 2 e 4.
+
+É delegado na Comissão o poder de adoptar as normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.
+
+A fim de assegurar condições uniformes de aplicação do presente artigo, a ESMA pode elaborar projectos de normas técnicas de execução destinadas a criar formulários, modelos e procedimentos normalizados para a transmissão de informações nos termos dos n.^os^ 2 e 4.
+
+É atribuída à Comissão competência para adoptar os projectos de normas técnicas de execução a que se refere o terceiro parágrafo, nos termos do artigo 15.º do Regulamento (UE) n.º 1095/2010.

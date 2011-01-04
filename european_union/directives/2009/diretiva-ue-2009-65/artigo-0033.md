@@ -10,6 +10,4 @@
 
 5. Se o Estado-Membro de origem da sociedade gestora não for o Estado-Membro de origem do OICVM, o depositário celebra um acordo escrito com a sociedade gestora que regule o fluxo de informações considerado necessário para lhe permitir exercer as funções referidas no artigo 32.º e nas demais disposições legais, regulamentares ou administrativas aplicáveis aos depositários no Estado-Membro de origem do OICVM.
 
-6. A Comissão pode aprovar medidas de execução em relação às medidas a tomar pelos depositários para cumprirem as suas obrigações relativamente a OICVM geridos por sociedades gestoras estabelecidas noutro Estado-Membro, nomeadamente sobre os dados que devem constar dos acordos a celebrar entre depositários e sociedades gestoras nos termos do n.º 5.
-
-Essas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, completando-a, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2 do artigo 112.º.
+6. A Comissão pode adoptar, através de actos delegados nos termos dos n.^os^ 2, 3 e 4 do artigo 112.º e nas condições previstas nos artigos 112.º-A e 112.º-B, medidas relativas às medidas a tomar pelos depositários para cumprirem as suas obrigações relativamente a OICVM geridos por sociedades gestoras estabelecidas noutro Estado-Membro, nomeadamente sobre os dados que devem constar dos acordos-tipo a celebrar entre depositários e sociedades gestoras nos termos do n.º 5.

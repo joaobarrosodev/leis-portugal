@@ -12,11 +12,9 @@ Tendo em conta o Tratado que institui a Comunidade Europeia, nomeadamente o n.º
 
 Tendo em conta a proposta da Comissão,
 
-Deliberando nos termos do artigo 251.º do Tratado [([^1])](http://publications.europa.eu/resource/cellar/0baaf4bd-450e-4b61-8bfd-6d7bad1f97cf.0018.02/DOC_1#ntr1-L_2009302PT.01003201-E0001),
+Deliberando nos termos do artigo 251.º do Tratado ([^1^](http://publications.europa.eu/resource/cellar/4a41e03d-8e91-4e7c-a4a7-60d7c4c290b3.0018.03/DOC_1#E0001)),
 
-Considerando que:
-
-(1) A Directiva 85/611/CEE do Conselho, de 20 de Dezembro de 1985, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento colectivo em valores mobiliários (OICVM) [([^2])](http://publications.europa.eu/resource/cellar/0baaf4bd-450e-4b61-8bfd-6d7bad1f97cf.0018.02/DOC_1#ntr2-L_2009302PT.01003201-E0002), foi por várias vezes alterada de modo substancial [([^3])](http://publications.europa.eu/resource/cellar/0baaf4bd-450e-4b61-8bfd-6d7bad1f97cf.0018.02/DOC_1#ntr3-L_2009302PT.01003201-E0003). Uma vez que são necessárias novas alterações, deverá proceder-se, por razões de clareza, à sua reformulação.
+(1) A Directiva 85/611/CEE do Conselho, de 20 de Dezembro de 1985, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento colectivo em valores mobiliários (OICVM) ([^2^](http://publications.europa.eu/resource/cellar/4a41e03d-8e91-4e7c-a4a7-60d7c4c290b3.0018.03/DOC_1#E0002)), foi por várias vezes alterada de modo substancial ([^3^](http://publications.europa.eu/resource/cellar/4a41e03d-8e91-4e7c-a4a7-60d7c4c290b3.0018.03/DOC_1#E0003)). Uma vez que são necessárias novas alterações, deverá proceder-se, por razões de clareza, à sua reformulação.
 
 (2) A Directiva 85/611/CEE contribuiu marcadamente para o desenvolvimento e êxito do sector europeu dos fundos de investimento. No entanto, a despeito dos melhoramentos introduzidos desde a sua aprovação, e especialmente em 2001, foi-se tornando progressivamente mais claro que é necessário introduzir alterações no enquadramento legal dos OICVM, a fim de o adaptar aos mercados financeiros do século XXI. O livro verde da Comissão, de 12 de Julho de 2005, sobre o reforço do enquadramento que rege os fundos de investimento na UE lançou um debate público sobre a forma como se deveria proceder à revisão da Directiva 85/611/CEE para fazer face aos novos desafios. Este procedimento intensivo de consulta levou à conclusão, amplamente partilhada, de que é necessário efectuar alterações substanciais à Directiva 85/611/CEE.
 
@@ -28,7 +26,7 @@ Considerando que:
 
 (6) Caso uma disposição da presente directiva preveja que um OICVM pratique um determinado acto, essa obrigação deverá ser entendida como aplicando-se à sociedade gestora se o OICVM tiver sido constituído como fundo comum por uma sociedade gestora e se esse fundo não tiver personalidade jurídica e não puder, consequentemente, agir por sua própria iniciativa.
 
-(7) As unidades de participação dos OICVM são consideradas instrumentos financeiros para efeitos da Directiva 2004/39/CE do Parlamento Europeu e do Conselho, de 21 de Abril de 2004, relativa aos mercados de instrumentos financeiros [([^4])](http://publications.europa.eu/resource/cellar/0baaf4bd-450e-4b61-8bfd-6d7bad1f97cf.0018.02/DOC_1#ntr4-L_2009302PT.01003201-E0004).
+(7) As unidades de participação dos OICVM são consideradas instrumentos financeiros para efeitos da Directiva 2004/39/CE do Parlamento Europeu e do Conselho, de 21 de Abril de 2004, relativa aos mercados de instrumentos financeiros ([^4^](http://publications.europa.eu/resource/cellar/4a41e03d-8e91-4e7c-a4a7-60d7c4c290b3.0018.03/DOC_1#E0004)).
 
 (8) As autorizações concedidas às sociedades gestoras no seu Estado-Membro de origem deverão assegurar a protecção dos investidores e a solvência das sociedades gestoras, a fim de contribuir para a estabilidade do sistema financeiro. A abordagem adoptada na presente directiva consiste em conseguir a harmonização essencial necessária e suficiente para garantir o reconhecimento mútuo da autorização e dos mecanismos de supervisão prudencial, tornando possível a concessão de uma autorização única válida em toda a Comunidade e a aplicação do princípio da supervisão pelo Estado-Membro de origem.
 
@@ -80,7 +78,7 @@ Considerando que:
 
 (32) É especialmente importante que os participantes recebam informação adequada sobre a fusão projectada e que os seus direitos sejam suficientemente protegidos. Embora os interesses dos participantes do OICVM incorporado sejam os mais directamente afectados pela fusão, os interesses dos participantes do OICVM incorporante deverão também ser salvaguardados.
 
-(33) As disposições da presente directiva relativas a fusões são aplicáveis sem prejuízo da legislação relativa ao controlo das concentrações entre empresas, nomeadamente o Regulamento (CE) n.º 139/2004 do Conselho, de 20 de Janeiro de 2004, relativo ao controlo das concentrações entre empresas (o regulamento das concentrações comunitárias) [([^5])](http://publications.europa.eu/resource/cellar/0baaf4bd-450e-4b61-8bfd-6d7bad1f97cf.0018.02/DOC_1#ntr5-L_2009302PT.01003201-E0005).
+(33) As disposições da presente directiva relativas a fusões são aplicáveis sem prejuízo da legislação relativa ao controlo das concentrações entre empresas, nomeadamente o Regulamento (CE) n.º 139/2004 do Conselho, de 20 de Janeiro de 2004, relativo ao controlo das concentrações entre empresas (o regulamento das concentrações comunitárias) ([^5^](http://publications.europa.eu/resource/cellar/4a41e03d-8e91-4e7c-a4a7-60d7c4c290b3.0018.03/DOC_1#E0005)).
 
 (34) A livre comercialização das unidades de participação dos OICVM autorizados a colocar até 100 % dos seus activos em valores mobiliários emitidos por um mesmo emitente (o Estado, autoridades locais, etc.) não deverá ter por efeito perturbar, directa ou indirectamente, o funcionamento do mercado de capitais ou o financiamento dos Estados-Membros.
 
@@ -102,7 +100,7 @@ Considerando que:
 
 (43) Os OICVM deverão ser expressamente autorizados a investir em instrumentos financeiros derivados, no âmbito da sua política global de investimento ou para efeitos de cobertura de riscos, a fim de alcançarem um objectivo financeiro predeterminado ou o perfil de risco indicado no prospecto. Para assegurar a protecção dos investidores, é necessário impor limites máximos de exposição potencial ao risco em relação a instrumentos derivados, por forma a que tal risco não exceda o valor líquido total da carteira do OICVM. A fim de assegurar um conhecimento constante dos riscos e compromissos decorrentes das transacções de instrumentos derivados e verificar o respeito dos limites de investimento, tais riscos e compromissos deverão ser avaliados e controlados de forma contínua. Por último, para assegurar a protecção dos investidores por meio de uma informação adequada, os OICVM deverão divulgar as estratégias, técnicas e limites de investimento a que obedecem as suas operações em instrumentos derivados.
 
-(44) São necessárias medidas destinadas a eliminar um eventual desalinhamento de interesses no caso de produtos em que o risco de crédito é transferido através de titularizações, como previsto no que diz respeito à Directiva 2006/48/CE do Parlamento Europeu e do Conselho, de 14 de Junho de 2006, relativa ao acesso à actividade das instituições de crédito e ao seu exercício [([^6])](http://publications.europa.eu/resource/cellar/0baaf4bd-450e-4b61-8bfd-6d7bad1f97cf.0018.02/DOC_1#ntr6-L_2009302PT.01003201-E0006), e à Directiva 2006/49/CE do Parlamento Europeu e do Conselho, de 14 de Junho de 2006, relativa à adequação dos fundos próprios das empresas de investimento e das instituições de crédito [([^7])](http://publications.europa.eu/resource/cellar/0baaf4bd-450e-4b61-8bfd-6d7bad1f97cf.0018.02/DOC_1#ntr7-L_2009302PT.01003201-E0007), para se ser consistente e coerente em toda a regulamentação do sector financeiro aplicável.
+(44) São necessárias medidas destinadas a eliminar um eventual desalinhamento de interesses no caso de produtos em que o risco de crédito é transferido através de titularizações, como previsto no que diz respeito à Directiva 2006/48/CE do Parlamento Europeu e do Conselho, de 14 de Junho de 2006, relativa ao acesso à actividade das instituições de crédito e ao seu exercício ([^6^](http://publications.europa.eu/resource/cellar/4a41e03d-8e91-4e7c-a4a7-60d7c4c290b3.0018.03/DOC_1#E0006)), e à Directiva 2006/49/CE do Parlamento Europeu e do Conselho, de 14 de Junho de 2006, relativa à adequação dos fundos próprios das empresas de investimento e das instituições de crédito ([^7^](http://publications.europa.eu/resource/cellar/4a41e03d-8e91-4e7c-a4a7-60d7c4c290b3.0018.03/DOC_1#E0007)), para se ser consistente e coerente em toda a regulamentação do sector financeiro aplicável.
 
 (45) No que diz respeito aos instrumentos derivados do mercado de balcão, deverão ser definidos requisitos no que diz respeito à elegibilidade das contrapartes e dos instrumentos, à liquidez e à avaliação contínua da respectiva posição. Esses requisitos destinam-se a assegurar um nível adequado de protecção dos investidores, próximo do proporcionado pelos instrumentos derivados negociados em mercados regulamentados.
 
@@ -182,7 +180,7 @@ Considerando que:
 
 (83) A presente directiva não deverá afectar as normas nacionais em matéria de tributação, incluindo as medidas que possam ser impostas pelos Estados-Membros para assegurar o cumprimento dessas normas de conduta no seu território.
 
-(84) As medidas necessárias à execução da presente directiva deverão ser aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão [([^8])](http://publications.europa.eu/resource/cellar/0baaf4bd-450e-4b61-8bfd-6d7bad1f97cf.0018.02/DOC_1#ntr8-L_2009302PT.01003201-E0008).
+(84) As medidas necessárias à execução da presente directiva deverão ser aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^8^](http://publications.europa.eu/resource/cellar/4a41e03d-8e91-4e7c-a4a7-60d7c4c290b3.0018.03/DOC_1#E0008)).
 
 (85) Em especial, deverá ser atribuída competência à Comissão para aprovar as medidas de execução da presente directiva adiante indicadas. No que se refere às sociedades gestoras, deverá ser atribuída competência à Comissão para aprovar medidas destinadas a especificar os pormenores em matéria de requisitos organizativos, gestão de riscos, conflitos de interesses e normas de conduta. No que se refere aos depositários, deverá ser atribuída competência à Comissão para aprovar medidas destinadas a especificar as medidas a tomar pelos depositários para cumprirem os seus deveres relativos a OICVM geridos por sociedades gestoras em Estado-Membro diverso do Estado-Membro de origem do OICVM, bem como os elementos do acordo entre o depositário e a sociedade gestora. Estas medidas de execução devem facilitar uma aplicação uniforme das obrigações das sociedades gestoras e dos depositários, mas não devem representar uma condição prévia do exercício, pelas sociedades gestoras, do direito de exercerem em toda a Comunidade a actividade para a qual foram autorizadas no seu Estado-Membro de origem, quer através do estabelecimento de sucursais quer ao abrigo da liberdade de prestação de serviços, incluindo a gestão de OICVM noutro Estado-Membro.
 
@@ -204,129 +202,50 @@ Considerando que:
 
 (94) A presente directiva não deverá prejudicar as obrigações dos Estados-Membros relativas aos prazos de transposição para o direito nacional e de aplicação das directivas, indicados na parte B do anexo III.
 
-(95) De acordo com o ponto 34 do Acordo Interinstitucional «Legislar Melhor» [([^9])](http://publications.europa.eu/resource/cellar/0baaf4bd-450e-4b61-8bfd-6d7bad1f97cf.0018.02/DOC_1#ntr9-L_2009302PT.01003201-E0009), os Estados-Membros são encorajados a elaborar, para si próprios e no interesse da Comunidade, as suas próprias tabelas, que ilustrem, na medida do possível, a concordância entre a presente directiva e as medidas de transposição, e a publicá-las,
+(95) De acordo com o ponto 34 do Acordo Interinstitucional «Legislar Melhor» ([^9^](http://publications.europa.eu/resource/cellar/4a41e03d-8e91-4e7c-a4a7-60d7c4c290b3.0018.03/DOC_1#E0009)), os Estados-Membros são encorajados a elaborar, para si próprios e no interesse da Comunidade, as suas próprias tabelas, que ilustrem, na medida do possível, a concordância entre a presente directiva e as medidas de transposição, e a publicá-las,
 
 APROVARAM A PRESENTE DIRECTIVA:
 
-| CAPÍTULO I | OBJECTO, ÂMBITO DE APLICAÇÃO E DEFINIÇÕES | Artigos 1.o a 4.o |
-| --- | --- | --- |
-
-| CAPÍTULO II | AUTORIZAÇÃO DOS OICVM | Artigo 5.o |
-| --- | --- | --- |
-
-| CAPÍTULO III | OBRIGAÇÕES RELATIVAS ÀS SOCIEDADES GESTORAS |  |
-| --- | --- | --- |
-
-| SECÇÃO 1 | Condições de acesso à actividade | Artigos 6.o a 8.o |
-| --- | --- | --- |
-
-| SECÇÃO 2 | Relações com países terceiros | Artigo 9.o |
-| --- | --- | --- |
-
-| SECÇÃO 3 | Condições de exercício da actividade | Artigos 10.o a 15.o |
-| --- | --- | --- |
-
-| SECÇÃO 4 | Direito de estabelecimento e liberdade de prestação de serviços | Artigos 16.o a 21.o |
-| --- | --- | --- |
-
-| CAPÍTULO IV | OBRIGAÇÕES RESPEITANTES AO DEPOSITÁRIO | Artigos 22.o a 26.o |
-| --- | --- | --- |
-
-| CAPÍTULO V | OBRIGAÇÕES RESPEITANTES ÀS SOCIEDADES DE INVESTIMENTO |  |
-| --- | --- | --- |
-
-| SECÇÃO 1 | Condições de acesso à actividade | Artigos 27.o a 29.o |
-| --- | --- | --- |
-
-| SECÇÃO 2 | Condições de exercício da actividade | Artigos 30.o e 31.o |
-| --- | --- | --- |
-
-| SECÇÃO 3 | Obrigações respeitantes ao depositário | Artigos 32.o a 36.o |
-| --- | --- | --- |
-
-| CAPÍTULO VI | FUSÕES DE OICVM |  |
-| --- | --- | --- |
-
-| SECÇÃO 1 | Princípio, autorização e aprovação | Artigos 37.o a 40.o |
-| --- | --- | --- |
-
-| SECÇÃO 2 | Controlo por terceiros, informações aos participantes e outros direitos dos participantes | Artigos 41.o a 45.o |
-| --- | --- | --- |
-
-| SECÇÃO 3 | Custo e entrada em vigor | Artigos 46.o a 48.o |
-| --- | --- | --- |
-
-| CAPÍTULO VII | OBRIGAÇÕES RESPEITANTES À POLÍTICA DE INVESTIMENTO DOS OICVM | Artigos 49.o a 57.o |
-| --- | --- | --- |
-
-| CAPÍTULO VIII | ESTRUTURAS DE TIPO PRINCIPAL – DE ALIMENTAÇÃO (MASTER-FEEDER) |  |
-| --- | --- | --- |
-
-| SECÇÃO 1 | Âmbito e aprovação | Artigos 58.o e 59.o |
-| --- | --- | --- |
-
-| SECÇÃO 2 | Disposições comuns aos OICVM de alimentação e principais | Artigo 60.o |
-| --- | --- | --- |
-
-| SECÇÃO 3 | Depositários e auditores | Artigos 61.o e 62.o |
-| --- | --- | --- |
-
-| SECÇÃO 4 | Informações obrigatórias e comunicações promocionais do OICVM de alimentação | Artigo 63.o |
-| --- | --- | --- |
-
-| SECÇÃO 5 | Conversão de OICVM já existentes em OICVM de alimentação e mudanças de OICVM principal | Artigo 64.o |
-| --- | --- | --- |
-
-| SECÇÃO 6 | Obrigações e autoridades competentes | Artigos 65.o a 67.o |
-| --- | --- | --- |
-
-| CAPÍTULO IX | OBRIGAÇÕES RESPEITANTES À INFORMAÇÃO A PRESTAR AOS INVESTIDORES |  |
-| --- | --- | --- |
-
-| SECÇÃO 1 | Publicação de um prospecto e de relatórios periódicos | Artigos 68.o a 75.o |
-| --- | --- | --- |
-
-| SECÇÃO 2 | Publicação de outras informações | Artigos 76.o e 77.o |
-| --- | --- | --- |
-
-| SECÇÃO 3 | Informações fundamentais destinadas aos investidores | Artigos 78.o a 82.o |
-| --- | --- | --- |
-
-| CAPÍTULO X | OBRIGAÇÕES GERAIS DO OICVM | Artigos 83.o a 90.o |
-| --- | --- | --- |
-
-| CAPÍTULO XI | DISPOSIÇÕES ESPECIAIS APLICÁVEIS AOS OICVM QUE COMERCIALIZEM AS SUAS UNIDADES DE PARTICIPAÇÃO EM ESTADOS-MEMBROS DIVERSOS DAQUELES EM QUE ESTÃO ESTABELECIDOS | Artigos 91.o a 96.o |
-| --- | --- | --- |
-
-| CAPÍTULO XII | DISPOSIÇÕES RELATIVAS ÀS AUTORIDADES ENCARREGADAS DA AUTORIZAÇÃO E DA SUPERVISÃO | Artigos 97.o a 110.o |
-| --- | --- | --- |
-
-| CAPÍTULO XIII | COMITÉ EUROPEU DOS VALORES MOBILIÁRIOS | Artigos 111.o e 112.o |
-| --- | --- | --- |
-
-| CAPÍTULO XIV | DISPOSIÇÕES DERROGATÓRIAS, TRANSITÓRIAS E FINAIS |  |
-| --- | --- | --- |
-
-| SECÇÃO 1 | Disposições derrogatórias | Artigos 113.o e 114.o |
-| --- | --- | --- |
-
-| SECÇÃO 2 | Disposições transitórias e finais | Artigos 115.o a 119.o |
-| --- | --- | --- |
-
-| ANEXO I | Esquemas A e B |  |
-| --- | --- | --- |
-
-| ANEXO II | Funções incluídas na actividade de gestão colectiva de carteiras |  |
-| --- | --- | --- |
-
-| ANEXO III |  |  |
-| --- | --- | --- |
-
-| Parte A | Directiva revogada com a lista das respectivas alterações |  |
-| --- | --- | --- |
-
-| Parte B | Lista dos prazos de transposição para o direito nacional e de aplicação |  |
-| --- | --- | --- |
-
-| ANEXO IV | Tabela de correspondência |  |
-| --- | --- | --- |
+| CONTEÚDO |  |
+| --- | --- |
+| CAPÍTULO I | OBJECTO, ÂMBITO DE APLICAÇÃO E DEFINIÇÕES |
+| CAPÍTULO II | AUTORIZAÇÃO DOS OICVM |
+| CAPÍTULO III | OBRIGAÇÕES RELATIVAS ÀS SOCIEDADES GESTORAS |
+| SECÇÃO 1 | Condições de acesso à actividade |
+| SECÇÃO 2 | Relações com países terceiros |
+| SECÇÃO 3 | Condições de exercício da actividade |
+| SECÇÃO 4 | Direito de estabelecimento e liberdade de prestação de serviços |
+| CAPÍTULO IV | OBRIGAÇÕES RESPEITANTES AO DEPOSITÁRIO |
+| CAPÍTULO V | OBRIGAÇÕES RESPEITANTES ÀS SOCIEDADES DE INVESTIMENTO |
+| SECÇÃO 1 | Condições de acesso à actividade |
+| SECÇÃO 2 | Condições de exercício da actividade |
+| SECÇÃO 3 | Obrigações respeitantes ao depositário |
+| CAPÍTULO VI | FUSÕES DE OICVM |
+| SECÇÃO 1 | Princípio, autorização e aprovação |
+| SECÇÃO 2 | Controlo por terceiros, informações aos participantes e outros direitos dos participantes |
+| SECÇÃO 3 | Custo e entrada em vigor |
+| CAPÍTULO VII | OBRIGAÇÕES RESPEITANTES À POLÍTICA DE INVESTIMENTO DOS OICVM |
+| CAPÍTULO VIII | ESTRUTURAS DE TIPO PRINCIPAL – DE ALIMENTAÇÃO (MASTER-FEEDER) |
+| SECÇÃO 1 | Âmbito e aprovação |
+| SECÇÃO 2 | Disposições comuns aos OICVM de alimentação e principais |
+| SECÇÃO 3 | Depositários e auditores |
+| SECÇÃO 4 | Informações obrigatórias e comunicações promocionais do OICVM de alimentação |
+| SECÇÃO 5 | Conversão de OICVM já existentes em OICVM de alimentação e mudanças de OICVM principal |
+| SECÇÃO 6 | Obrigações e autoridades competentes |
+| CAPÍTULO IX | OBRIGAÇÕES RESPEITANTES À INFORMAÇÃO A PRESTAR AOS INVESTIDORES |
+| SECÇÃO 1 | Publicação de um prospecto e de relatórios periódicos |
+| SECÇÃO 2 | Publicação de outras informações |
+| SECÇÃO 3 | Informações fundamentais destinadas aos investidores |
+| CAPÍTULO X | OBRIGAÇÕES GERAIS DO OICVM |
+| CAPÍTULO XI | DISPOSIÇÕES ESPECIAIS APLICÁVEIS AOS OICVM QUE COMERCIALIZEM AS SUAS UNIDADES DE PARTICIPAÇÃO EM ESTADOS-MEMBROS DIVERSOS DAQUELES EM QUE ESTÃO ESTABELECIDOS |
+| CAPÍTULO XII | DISPOSIÇÕES RELATIVAS ÀS AUTORIDADES ENCARREGADAS DA AUTORIZAÇÃO E DA SUPERVISÃO |
+| CAPÍTULO XIII | ACTOS DELEGADOS E COMPETÊNCIAS DE EXECUÇÃO |
+| CAPÍTULO XIV | DISPOSIÇÕES DERROGATÓRIAS, TRANSITÓRIAS E FINAIS |
+| SECÇÃO 1 | Disposições derrogatórias |
+| SECÇÃO 2 | Disposições transitórias e finais |
+| ANEXO I | Esquemas A e B |
+| ANEXO II | Funções incluídas na actividade de gestão colectiva de carteiras |
+| ANEXO III |  |
+| Parte A | Directiva revogada com a lista das respectivas alterações |
+| Parte B | Lista dos prazos de transposição para o direito nacional e de aplicação |
+| ANEXO IV | Tabela de correspondência |
