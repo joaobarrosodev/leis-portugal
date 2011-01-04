@@ -28,8 +28,6 @@
 
 [Artigo 9.º — Validade do prospecto, prospecto de base e documento de registo](artigo-0009.md)
 
-[Artigo 10.º — Informação](artigo-0010.md)
-
 [Artigo 11.º — Inserção mediante remissão](artigo-0011.md)
 
 [Artigo 12.º — Prospecto composto por documentos separados](artigo-0012.md)
@@ -78,6 +76,12 @@
 
 [Artigo 24.º — Processo do comité](artigo-0024.md)
 
+[Artigo 24.ºA — Exercício da delegação](artigo-0024-a.md)
+
+[Artigo 24.ºB — Revogação da delegação](artigo-0024-b.md)
+
+[Artigo 24.ºC — Objecções aos actos delegados](artigo-0024-c.md)
+
 [Artigo 25.º — Sanções](artigo-0025.md)
 
 [Artigo 26.º — Direito de recurso](artigo-0026.md)
@@ -110,7 +114,7 @@
 
 [III. Dados quantitativos e calendário previsto para a oferta](anexo-i/iii-dados-quantitativos-e-calendario-previsto-para-a-oferta.md)
 
-[IV. Informações fundamentais](anexo-i/iv-informacoes-fundamentais.md)
+[IV. ►M2 Informações essenciais◄](anexo-i/iv-m2-informacoes-essenciais.md)
 
 [V. Informação sobre a empresa](anexo-i/v-informacao-sobre-a-empresa.md)
 
@@ -132,7 +136,7 @@
 
 [I. Identidade dos membros dos órgãos de administração, quadros superiores, consultores e auditores](anexo-ii/i-identidade-dos-membros-dos-orgaos-de-administracao-quadros.md)
 
-[II. Informações fundamentais sobre o emitente](anexo-ii/ii-informacoes-fundamentais-sobre-o-emitente.md)
+[II. ►M2 Informações essenciais◄ sobre o emitente](anexo-ii/ii-m2-informacoes-essenciais-sobre-o-emitente.md)
 
 [III. Informação sobre a empresa](anexo-ii/iii-informacao-sobre-a-empresa.md)
 
@@ -154,7 +158,7 @@
 
 [II. Dados quantitativos e calendário previsto para a oferta](anexo-iii/ii-dados-quantitativos-e-calendario-previsto-para-a-oferta.md)
 
-[III. Informações fundamentais sobre o emitente](anexo-iii/iii-informacoes-fundamentais-sobre-o-emitente.md)
+[III. ►M2 Informações essenciais◄ sobre o emitente](anexo-iii/iii-m2-informacoes-essenciais-sobre-o-emitente.md)
 
 [IV. Interesses de peritos](anexo-iii/iv-interesses-de-peritos.md)
 
@@ -168,32 +172,40 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/687fa3a6-d06a-40ff-ba34-2db098b4436e.0018.03/DOC_1#src.E0001)) JO C 240 E de 28.8.2001, p. 272, e JO C 20 E de 28.1.2003, p. 122.
+> ([^1^](http://publications.europa.eu/resource/cellar/c9e0ab8b-5a72-46ca-b5bd-0edcd772d09d.0018.03/DOC_1#src.E0001)) JO C 240 E de 28.8.2001, p. 272, e JO C 20 E de 28.1.2003, p. 122.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/687fa3a6-d06a-40ff-ba34-2db098b4436e.0018.03/DOC_1#src.E0002)) JO C 80 de 3.4.2002, p. 52.
+> ([^2^](http://publications.europa.eu/resource/cellar/c9e0ab8b-5a72-46ca-b5bd-0edcd772d09d.0018.03/DOC_1#src.E0002)) JO C 80 de 3.4.2002, p. 52.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/687fa3a6-d06a-40ff-ba34-2db098b4436e.0018.03/DOC_1#src.E0003)) JO C 344 de 6.12.2001, p. 4.
+> ([^3^](http://publications.europa.eu/resource/cellar/c9e0ab8b-5a72-46ca-b5bd-0edcd772d09d.0018.03/DOC_1#src.E0003)) JO C 344 de 6.12.2001, p. 4.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/687fa3a6-d06a-40ff-ba34-2db098b4436e.0018.03/DOC_1#src.E0004)) Parecer do Parlamento Europeu de 14 de Março de 2002 (JO C 47 E de 27.2.2003, p. 417), posição comum do Conselho de 24 de Março de 2003 (JO C 125 E de 27.5.2003, p. 21), posição do Parlamento Europeu de 2 de Julho de 2003 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 15 de Julho de 2003.
+> ([^4^](http://publications.europa.eu/resource/cellar/c9e0ab8b-5a72-46ca-b5bd-0edcd772d09d.0018.03/DOC_1#src.E0004)) Parecer do Parlamento Europeu de 14 de Março de 2002 (JO C 47 E de 27.2.2003, p. 417), posição comum do Conselho de 24 de Março de 2003 (JO C 125 E de 27.5.2003, p. 21), posição do Parlamento Europeu de 2 de Julho de 2003 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 15 de Julho de 2003.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/687fa3a6-d06a-40ff-ba34-2db098b4436e.0018.03/DOC_1#src.E0005)) JO L 100 de 17.4.1980, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 94/18/CE do Parlamento Europeu e do Conselho (JO L 135 de 31.5.1994, p. 1).
+> ([^5^](http://publications.europa.eu/resource/cellar/c9e0ab8b-5a72-46ca-b5bd-0edcd772d09d.0018.03/DOC_1#src.E0005)) JO L 100 de 17.4.1980, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 94/18/CE do Parlamento Europeu e do Conselho (JO L 135 de 31.5.1994, p. 1).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/687fa3a6-d06a-40ff-ba34-2db098b4436e.0018.03/DOC_1#src.E0006)) JO L 124 de 5.5.1989, p. 8.
+> ([^6^](http://publications.europa.eu/resource/cellar/c9e0ab8b-5a72-46ca-b5bd-0edcd772d09d.0018.03/DOC_1#src.E0006)) JO L 124 de 5.5.1989, p. 8.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/687fa3a6-d06a-40ff-ba34-2db098b4436e.0018.03/DOC_1#src.E0007)) JO L 184 de 6.7.2001, p. 1.
+> ([^7^](http://publications.europa.eu/resource/cellar/c9e0ab8b-5a72-46ca-b5bd-0edcd772d09d.0018.03/DOC_1#src.E0007)) JO L 184 de 6.7.2001, p. 1.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/687fa3a6-d06a-40ff-ba34-2db098b4436e.0018.03/DOC_1#src.E0008)) JO L 141 de 11.6.1993, p. 27. Directiva com a última redacção que lhe foi dada pela Directiva 2000/64/CE do Parlamento Europeu e do Conselho (JO L 290 de 17.11.2000, p. 27).
+> ([^8^](http://publications.europa.eu/resource/cellar/c9e0ab8b-5a72-46ca-b5bd-0edcd772d09d.0018.03/DOC_1#src.E0008)) JO L 141 de 11.6.1993, p. 27. Directiva com a última redacção que lhe foi dada pela Directiva 2000/64/CE do Parlamento Europeu e do Conselho (JO L 290 de 17.11.2000, p. 27).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/687fa3a6-d06a-40ff-ba34-2db098b4436e.0018.03/DOC_1#src.E0009)) «International Disclosure Standards for cross-border offering and initial listings by foreign issuers», parte I, Organização Internacional das Comissões de Valores Mobiliários, Setembro de 1998.
+> ([^9^](http://publications.europa.eu/resource/cellar/c9e0ab8b-5a72-46ca-b5bd-0edcd772d09d.0018.03/DOC_1#src.E0009)) «International Disclosure Standards for cross-border offering and initial listings by foreign issuers», parte I, Organização Internacional das Comissões de Valores Mobiliários, Setembro de 1998.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/687fa3a6-d06a-40ff-ba34-2db098b4436e.0018.03/DOC_1#src.E0010)) JO L 191 de 13.7.2001, p. 45.
+> ([^10^](http://publications.europa.eu/resource/cellar/c9e0ab8b-5a72-46ca-b5bd-0edcd772d09d.0018.03/DOC_1#src.E0010)) JO L 191 de 13.7.2001, p. 45.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/687fa3a6-d06a-40ff-ba34-2db098b4436e.0018.03/DOC_1#src.E0011)) JO L 184 de 17.7.1999, p. 23.
+> ([^11^](http://publications.europa.eu/resource/cellar/c9e0ab8b-5a72-46ca-b5bd-0edcd772d09d.0018.03/DOC_1#src.E0011)) JO L 184 de 17.7.1999, p. 23.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/687fa3a6-d06a-40ff-ba34-2db098b4436e.0018.03/DOC_1#src.E0012)) JO L 135 de 31.5.1994, p. 5.
+> ([^12^](http://publications.europa.eu/resource/cellar/c9e0ab8b-5a72-46ca-b5bd-0edcd772d09d.0018.03/DOC_1#src.E0012)) JO L 135 de 31.5.1994, p. 5.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/687fa3a6-d06a-40ff-ba34-2db098b4436e.0018.03/DOC_1#src.E0013)) JO L 126 de 26.5.2000, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2000/28/CE (JO L 275 de 27.10.2000, p. 37).
+> ([^13^](http://publications.europa.eu/resource/cellar/c9e0ab8b-5a72-46ca-b5bd-0edcd772d09d.0018.03/DOC_1#src.E0013)) JO L 145 de 30.4.2004, p. 1.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/687fa3a6-d06a-40ff-ba34-2db098b4436e.0018.03/DOC_1#src.E0014)) JO L 125 de 5.5.2001, p. 15.
+> ([^14^](http://publications.europa.eu/resource/cellar/c9e0ab8b-5a72-46ca-b5bd-0edcd772d09d.0018.03/DOC_1#src.E0014)) JO L 126 de 26.5.2000, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2000/28/CE (JO L 275 de 27.10.2000, p. 37).
 
-> ([^15^](http://publications.europa.eu/resource/cellar/687fa3a6-d06a-40ff-ba34-2db098b4436e.0018.03/DOC_1#src.E0015)) JO L 243 de 11.9.2002, p. 1.
+> ([^15^](http://publications.europa.eu/resource/cellar/c9e0ab8b-5a72-46ca-b5bd-0edcd772d09d.0018.03/DOC_1#src.E0015)) JO L 96 de 12.4.2003, p. 16.
+
+> ([^16^](http://publications.europa.eu/resource/cellar/c9e0ab8b-5a72-46ca-b5bd-0edcd772d09d.0018.03/DOC_1#src.E0016)) JO L 390 de 31.12.2004, p. 38.
+
+> ([^17^](http://publications.europa.eu/resource/cellar/c9e0ab8b-5a72-46ca-b5bd-0edcd772d09d.0018.03/DOC_1#src.E0017)) JO L 331 de 15.12.2010, p. 84.
+
+> ([^18^](http://publications.europa.eu/resource/cellar/c9e0ab8b-5a72-46ca-b5bd-0edcd772d09d.0018.03/DOC_1#src.E0018)) JO L 125 de 5.5.2001, p. 15.
+
+> ([^19^](http://publications.europa.eu/resource/cellar/c9e0ab8b-5a72-46ca-b5bd-0edcd772d09d.0018.03/DOC_1#src.E0020)) JO L 331 de 15.12.2010, p. 1.

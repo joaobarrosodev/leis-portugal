@@ -4,4 +4,4 @@
 
 2. Os Estados-Membros devem assegurar que as suas disposições legislativas, regulamentares e administrativas em matéria de responsabilidade civil sejam aplicáveis às pessoas responsáveis pela informação fornecida num prospecto.
 
-No entanto, os Estados-Membros devem garantir que ninguém possa ser tido por civilmente responsável meramente com base no sumário, ou em qualquer tradução deste, salvo se o mesmo contiver menções enganosas, inexactas ou incoerentes quando lido em conjunto com as outras partes do prospecto.
+No entanto, os Estados-Membros devem assegurar que ninguém possa ser tido por civilmente responsável meramente com base no sumário, ou em qualquer tradução deste, salvo se o mesmo contiver menções enganosas, inexactas ou incoerentes, quando lido em conjunto com as outras partes do prospecto, ou não preste as informações fundamentais, quando lido em conjunto com as outras partes do prospecto, para permitir que os investidores determinem se e quando devem investir nesses valores mobiliários. O sumário deve conter uma advertência clara a esse respeito.

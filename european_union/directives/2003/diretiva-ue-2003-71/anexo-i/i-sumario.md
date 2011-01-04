@@ -6,7 +6,7 @@ A. Identidade dos membros dos órgãos de administração, quadros superiores, c
 
 B. Dados quantitativos e calendário previsto para a oferta
 
-C. Informações fundamentais sobre os dados financeiros seleccionados; capitalização e endividamento; motivos da oferta e afectação das receitas; factores de risco
+C. [**►M2**](http://publications.europa.eu/resource/celex/32010L0073) Informações essenciais**◄** sobre os dados financeiros seleccionados; capitalização e endividamento; motivos da oferta e afectação das receitas; factores de risco
 
 D. Informação sobre o emitente
 

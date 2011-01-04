@@ -6,7 +6,7 @@ O sumário deve apresentar, num número reduzido de páginas, as informações m
 
 — dados quantitativos e calendário previsto para a oferta
 
-— informações fundamentais sobre os dados financeiros seleccionados; capitalização e endividamento; motivos da oferta e afectação das receitas; factores de risco
+— [**►M2**](http://publications.europa.eu/resource/celex/32010L0073) informações essenciais**◄** sobre os dados financeiros seleccionados; capitalização e endividamento; motivos da oferta e afectação das receitas; factores de risco
 
 — informação sobre o emitente
 
