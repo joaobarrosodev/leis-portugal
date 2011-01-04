@@ -10,7 +10,7 @@ As acções devem ser agrupadas em categorias, com base na média aritmética do
 
 O mercado de cada acção é constituído por todas as ordens executadas na União Europeia relativamente à acção em questão, com exclusão das ordens que sejam de volume elevado relativamente ao volume normal de mercado para essa acção.
 
-2. A autoridade competente do mercado mais relevante em termos de liquidez para cada acção, definida nos termos do artigo 25.º, deve determinar, pelo menos anualmente, com base na média aritmética do valor das ordens executadas no mercado da acção em questão, a categoria de acções a que a mesma pertence. Esta informação deve ser divulgada a todos os participantes no mercado.
+2. A autoridade competente do mercado mais relevante em termos de liquidez para cada acção, definido nos termos do artigo 25.º, deve determinar, pelo menos anualmente, com base na média aritmética do valor das ordens executadas no mercado da acção em questão, a categoria de acções a que a mesma pertence. Esta informação deve ser divulgada a todos os participantes no mercado e transmitida à ESMA*, que deve publicá-la no seu sítio Web.
 
 3. Os internalizadores sistemáticos devem divulgar publicamente as suas ofertas de preços de modo regular e contínuo durante o horário normal de negociação. Têm o direito de actualizar as suas ofertas de preços em qualquer momento. É-lhes também permitido, em condições de mercado excepcionais, retirar as suas ofertas de preços.
 
@@ -34,7 +34,7 @@ b) se as empresas de investimento cumprem as condições relativas à melhoria d
 
 6. A fim de limitarem o risco de ficarem expostos a múltiplas transacções do mesmo cliente, os internalizadores sistemáticos serão autorizados a limitar de maneira não discriminatória o número de transacções do mesmo cliente que se comprometem a efectuar nas condições publicadas. Serão também autorizados a limitar, de maneira não discriminatória e nos termos do artigo 22.º, o número total de transacções de clientes diferentes ao mesmo tempo, mas não o podendo fazer senão quando o número e/ou o volume de ordens dos clientes exceda consideravelmente a norma.
 
-7. A fim de assegurar a aplicação uniforme dos n.ºs 1 a 6 de um modo que permita a avaliação eficaz das acções e maximize a possibilidade de as empresas de investimento obterem o melhor resultado possível para os seus clientes, a Comissão adoptará,[**►M3**](http://publications.europa.eu/resource/celex/308L0010) —————º—————º **◄**, medidas de execução que:
+7. A fim de assegurar a aplicação uniforme dos n.ºs 1 a 6 de um modo que permita a avaliação eficaz das acções e maximize a possibilidade de as empresas de investimento obterem o melhor resultado possível para os seus clientes, a Comissão adoptará, [**►M3**](http://publications.europa.eu/resource/celex/32008L0010) —————º—————º **◄**, medidas de execução que:
 
 a) Especifiquem os critérios de aplicação dos n.ºs 1 e 2;
 

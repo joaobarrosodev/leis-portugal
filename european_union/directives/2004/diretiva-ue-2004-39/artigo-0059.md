@@ -8,4 +8,4 @@ b) Tiver já sido intentada acção judicial relativamente aos mesmos actos e à
 
 c) Já existir uma decisão transitada em julgado, no Estado-Membro em questão, relativamente às mesmas pessoas e aos mesmos actos.
 
-Caso se verifique essa recusa, a autoridade competente deve notificar desse facto a autoridade competente requerente, fornecendo-lhe informações tão pormenorizadas quanto possível.
+Caso se verifique essa recusa, a autoridade competente deve notificar desse facto a autoridade competente requerente e a ESMA, fornecendo-lhes informações tão pormenorizadas quanto possível.

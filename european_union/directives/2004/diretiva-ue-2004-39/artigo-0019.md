@@ -14,11 +14,11 @@
 
 — dos custos e encargos associados,
 
-3. que lhes permitam razoavelmente compreender a natureza e os riscos inerentes ao serviço de investimento e ao tipo específico de instrumento financeiro que é oferecido e, por conseguinte, tomar decisões de investimento de forma informada. Estas informações podem ser fornecidas em formato normalizado.
+que lhes permitam razoavelmente compreender a natureza e os riscos inerentes ao serviço de investimento e ao tipo específico de instrumento financeiro que é oferecido e, por conseguinte, tomar decisões de investimento de forma informada. Estas informações podem ser fornecidas em formato normalizado.
 
 4. Ao prestar serviços de consultoria para investimento ou de gestão de carteiras, a empresa de investimento deve obter as informações necessárias relativas aos conhecimentos e experiência do cliente ou cliente potencial em matéria de investimento no que respeita ao tipo específico de produto ou serviço em questão, bem como as relativas à sua situação financeira e aos seus objectivos de investimento, de modo a permitir à empresa recomendar ao cliente ou cliente potencial os serviços de investimento e os instrumentos financeiros que lhe são mais adequados.
 
-5. Os Estados-Membros devem assegurar que, ao prestarem serviços de investimento diferentes dos referidos no n.º 4, as empresas de investimento solicitem ao cliente ou potencial cliente que lhes forneça informações sobre os seus conhecimentos e experiência em matéria de investimento no que respeita ao tipo específico de produto ou serviço oferecido ou solicitado, de modo a permitir à empresa determinar se o produto ou o serviço de [**►C1**](http://publications.europa.eu/resource/celex/304L0039R%2802%29) investimento considerado lhe é adequado.**◄**
+5. Os Estados-Membros devem assegurar que, ao prestarem serviços de investimento diferentes dos referidos no n.º 4, as empresas de investimento solicitem ao cliente ou potencial cliente que lhes forneça informações sobre os seus conhecimentos e experiência em matéria de investimento no que respeita ao tipo específico de produto ou serviço oferecido ou solicitado, de modo a permitir à empresa determinar se o produto ou o serviço de [**►C1**](http://publications.europa.eu/resource/celex/32004L0039R%2802%29) investimento considerado lhe é adequado.**◄**
 
 Se, com base nas informações recebidas ao abrigo do parágrafo anterior, a empresa de investimento considerar que o produto ou serviço não é adequado ao cliente ou potencial cliente, deve avisá-lo desse facto. Este aviso pode ser feito em formato normalizado.
 
@@ -26,7 +26,7 @@ No caso de o cliente ou cliente potencial decidir não fornecer as informações
 
 6. Os Estados-Membros devem autorizar as empresas de investimento, quando prestem serviços de investimento que consistam exclusivamente na execução de ordens do cliente e/ou na sua recepção e transmissão, com ou sem serviços auxiliares, a prestar esses serviços de investimento aos seus clientes sem necessidade de obter as informações ou efectuar a determinação a que se refere o n.º 5, sempre que sejam preenchidas as seguintes condições:
 
-— os serviços acima referidos dizerem respeito a acções admitidas à negociação num mercado regulamentado ou num mercado equivalente num país terceiro, instrumentos do mercado monetário, obrigações ou outras formas de dívida titularizada (excluindo as obrigações ou dívida titularizada que incorporam derivados), OICVM e outros instrumentos financeiros não complexos. Considerar-se-á um mercado de um país terceiro como equivalente a um mercado regulamentado se cumpre requisitos equivalentes aos estabelecidas no Título III. A Comissão deve publicar uma lista dos mercados que devam ser considerados como equivalentes. Esta lista deve ser actualizada periodicamente,
+— os serviços referidos na parte introdutória dizerem respeito a acções admitidas à negociação num mercado regulamentado ou num mercado equivalente num país terceiro, instrumentos do mercado monetário, obrigações ou outras formas de dívida titularizada (excluindo as obrigações ou dívida titularizada que incorporem derivados), OICVM e outros instrumentos financeiros não complexos. Considera-se um mercado de um país terceiro como equivalente a um mercado regulamentado se cumpre requisitos equivalentes aos estabelecidos no título III. A Comissão e a ESMA devem publicar nos seus sítios Web uma lista dos mercados que devem ser considerados equivalentes. Essa lista deve ser actualizada periodicamente. A ESMA assiste a Comissão na avaliação dos mercados dos países terceiros,
 
 — o serviço ser prestado por iniciativa do cliente ou cliente potencial,
 
@@ -40,7 +40,7 @@ No caso de o cliente ou cliente potencial decidir não fornecer as informações
 
 9. No caso de um serviço de investimento ser proposto no quadro de um produto financeiro que já esteja sujeito a outras disposições da legislação comunitária ou a normas europeias comuns relativas às instituições de crédito e aos créditos ao consumidor no que respeita à avaliação de risco dos clientes e/ou aos requisitos de informação, esse serviço não deve ser adicionalmente sujeito às obrigações estabelecidas no presente artigo.
 
-10. A fim de assegurar a necessária protecção dos investidores e uma aplicação uniforme dos n.ºs 1 a 8, a Comissão adoptará[**►M3**](http://publications.europa.eu/resource/celex/308L0010) —————º—————º **◄**, medidas de execução destinadas a garantir que as empresas de investimento respeitem os princípios acima enunciados ao prestarem serviços de investimento ou auxiliares aos seus clientes. Essas medidas de execução devem ter em conta:
+10. A fim de assegurar a necessária protecção dos investidores e uma aplicação uniforme dos n.ºs 1 a 8, a Comissão adoptará [**►M3**](http://publications.europa.eu/resource/celex/32008L0010) —————º—————º **◄**, medidas de execução destinadas a garantir que as empresas de investimento respeitem os princípios acima enunciados ao prestarem serviços de investimento ou auxiliares aos seus clientes. Essas medidas de execução devem ter em conta:
 
 a) A natureza do serviço ou serviços oferecidos ou prestados ao cliente ou cliente potencial, tendo em conta o tipo, objecto, volume e frequência das transacções;
 

@@ -1,4 +1,4 @@
-###### Artigo 32.o — Estabelecimento de uma sucursal
+###### Artigo 32.º — Estabelecimento de uma sucursal
 
 1. Os Estados-Membros devem assegurar que possam ser prestados serviços e/ou actividades de investimento e serviços auxiliares nos respectivos territórios em conformidade com a presente directiva e com a Directiva 2001/12/CE, através do estabelecimento de uma sucursal, desde que esses serviços e actividades estejam abrangidos pela autorização concedida à empresa de investimento ou à instituição de crédito no Estado-Membro de origem. Os serviços auxiliares só podem ser prestados conjuntamente com um serviço e/ou uma actividade de investimento.
 
@@ -31,3 +31,11 @@ A autoridade competente do Estado-Membro onde se situe a sucursal tem o direito 
 8. Cada Estado-Membro deve assegurar que, sempre que uma empresa de investimento autorizada noutro Estado-Membro tenha estabelecido uma sucursal no seu território, a autoridade competente do Estado-Membro de origem dessa empresa de investimento possa, no exercício das suas competências e após ter informado a autoridade competente do Estado-Membro de acolhimento, proceder a verificações no local relativamente a essa sucursal.
 
 9. Em caso de alteração do conteúdo de qualquer das informações notificadas nos termos do n.º 2, a empresa de investimento comunicará por escrito essa alteração à autoridade competente do Estado-Membro de origem, pelo menos um mês antes de a implementar. A autoridade competente do Estado-Membro de acolhimento deve ser também informada dessa alteração pela autoridade competente do Estado-Membro de origem.
+
+10. A fim de assegurar uma harmonização coerente do presente artigo, a ESMA pode elaborar projectos de normas técnicas de regulamentação destinadas a especificar a informação a notificar nos termos dos n.^os^ 2, 4 e 9.
+
+É delegado na Comissão o poder de adoptar as normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.
+
+A fim de assegurar condições uniformes de aplicação do presente artigo, a ESMA pode elaborar projectos de normas técnicas de execução destinadas à elaboração de formulários, modelos e procedimentos normalizados para a transmissão de informações nos termos dos n.^os^ 3 e 9.
+
+É atribuída à Comissão a competência para adoptar as normas técnicas de execução a que se refere o terceiro parágrafo, nos termos do artigo 15.º do Regulamento (UE) n.º 1095/2010.

@@ -4,7 +4,7 @@
 
 2. Caso as medidas a nível organizativo ou administrativo, adoptadas pela empresa de investimento nos termos do n.º 3 do artigo 13.º para gerir conflitos de interesses, não sejam suficientes para garantir, com um grau de certeza razoável, que serão evitados os riscos de os interesses dos clientes serem prejudicados, a empresa de investimento deve informar claramente o cliente, antes de efectuar uma operação em seu nome, da natureza genérica e/ou das fontes destes conflitos de interesses.
 
-3. A fim de atender à evolução técnica dos mercados financeiros e para assegurar uma aplicação uniforme dos n.ºs 1 e 2, a Comissão adoptará[**►M3**](http://publications.europa.eu/resource/celex/308L0010) —————º—————º **◄**, medidas de execução destinadas a:
+3. A fim de atender à evolução técnica dos mercados financeiros e para assegurar uma aplicação uniforme dos n.ºs 1 e 2, a Comissão adoptará [**►M3**](http://publications.europa.eu/resource/celex/32008L0010) —————º—————º **◄**, medidas de execução destinadas a:
 
 a) Definir as diligências que é razoável esperar que as empresas de investimento empreendam para identificar, impedir, gerir e/ou divulgar eventuais conflitos de interesses na prestação dos diferentes serviços de investimento e auxiliares, ou de combinações desses serviços;
 

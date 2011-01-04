@@ -4,7 +4,7 @@
 
 2. Os Estados-Membros devem exigir que as informações divulgadas ao público em conformidade com o n.º 1, bem como os prazos nos quais são publicadas, respeitem os requisitos adoptados nos termos do artigo 45.º. Nos casos em que as medidas adoptadas em conformidade com o artigo 45.º prevejam uma divulgação diferida para determinadas categorias de transacções em acções, essa possibilidade aplica-se, com as necessárias adaptações, a essas transacções, quando efectuadas fora dos mercados regulamentados ou dos MTF.
 
-3. A fim de assegurar o funcionamento transparente e ordenado dos mercados e a aplicação uniforme do n.º 1, a Comissão adoptará[**►M3**](http://publications.europa.eu/resource/celex/308L0010) —————º—————º **◄**, medidas de execução que:
+3. A fim de assegurar o funcionamento transparente e ordenado dos mercados e a aplicação uniforme do n.º 1, a Comissão adoptará [**►M3**](http://publications.europa.eu/resource/celex/32008L0010) —————º—————º **◄**, medidas de execução que:
 
 a) Especifiquem os meios através dos quais as empresas de investimento podem satisfazer as obrigações que lhes incumbem por força do n.º 1, incluindo as seguintes possibilidades:
 

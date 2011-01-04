@@ -6,9 +6,9 @@
 
 Nos termos dos n.ºs 6, 7 e 8 do artigo 13.º, os Estados-Membros podem autorizar os agentes vinculados registados no seu território a proceder ao processamento de fundos e/ ou instrumentos financeiros do cliente em nome e sob plena responsabilidade da empresa de investimento para a qual actuam no respectivo território ou, em caso de operações transfronteiras, no território do Estado-Membro que autoriza o agente vinculado a proceder ao processamento de fundos do cliente.
 
-Os Estados-Membros devem exigir que as empresas de investimento controlem as actividades dos seus agentes vinculados de modo [**►C1**](http://publications.europa.eu/resource/celex/304L0039R%2802%29) a garantir que aquelas empresas continuam a cumprir**◄** com o disposto na presente directiva sempre que actuem através de agentes vinculados.
+Os Estados-Membros devem exigir que as empresas de investimento controlem as actividades dos seus agentes vinculados de modo [**►C1**](http://publications.europa.eu/resource/celex/32004L0039R%2802%29) a garantir que aquelas empresas continuam a cumprir**◄** com o disposto na presente directiva sempre que actuem através de agentes vinculados.
 
-3. Os Estados-Membros que decidam permitir às empresas de investimento nomear agentes vinculados devem constituir um registo público. Os agentes vinculados devem ser inscritos no registo público do Estado-Membro em que estão estabelecidos.
+3. Os Estados-Membros que permitam que as empresas de investimento nomeiem agentes vinculados devem constituir um registo público. Os agentes vinculados devem ser inscritos no registo público do Estado-Membro em que estão estabelecidos. A ESMA deve publicar no seu sítio Web referências ou hiperligações aos registos públicos constituídos nos termos do presente artigo pelos Estados-Membros que permitam que as empresas de investimento nomeiem agentes vinculados.
 
 Caso o Estado-Membro em que está estabelecido o agente vinculado tenha decidido, em conformidade com o disposto no n.º1, não permitir às empresas de investimento autorizadas pelas respectivas autoridades competentes nomear agentes vinculados, esses agentes devem ser registados junto da autoridade competente do Estado-Membro de origem da empresa de investimento em nome da qual actuam.
 

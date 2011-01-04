@@ -14,7 +14,7 @@ Os Estados-Membros devem assegurar que a empresa de investimento, quando efectua
 
 Os Estados-Membros podem também reconhecer como contrapartes elegíveis empresas de países terceiros tais como as referidas no n.º 3, nas mesmas condições e sujeitas aos mesmos requisitos que os estabelecidos no n.º 3.
 
-5. A fim de assegurar uma aplicação uniforme dos n.ºs 2, 3 e 4 e à luz da evolução das práticas do mercado, bem como para promover o funcionamento eficaz do mercado único, a Comissão pode adoptar[**►M3**](http://publications.europa.eu/resource/celex/308L0010) —————º—————º **◄**, medidas de execução que definam:
+5. A fim de assegurar uma aplicação uniforme dos n.ºs 2, 3 e 4 e à luz da evolução das práticas do mercado, bem como para promover o funcionamento eficaz do mercado único, a Comissão pode adoptar [**►M3**](http://publications.europa.eu/resource/celex/32008L0010) —————º—————º **◄**, medidas de execução que definam:
 
 a) Os procedimentos para requerer tratamento como clientes nos termos do n.º 2;
 

@@ -4,7 +4,7 @@
 
 2. As disposições a seguir indicadas aplicam-se igualmente às instituições de crédito autorizadas nos termos da Directiva 2001/12/CE, quando prestem um ou mais serviços de investimento e/ou actividades de investimento:
 
-— [**►C1**](http://publications.europa.eu/resource/celex/304L0039R%2802%29) n.º 2 do artigo 2.º e artigos 11.º, 13.º e 14.º,**◄**
+— [**►C1**](http://publications.europa.eu/resource/celex/32004L0039R%2802%29) n.º 2 do artigo 2.º e artigos 11.º, 13.º e 14.º,**◄**
 
 — Capítulo II do Título II, com exclusão do segundo parágrafo do n.º 2 do artigo 23.º,
 

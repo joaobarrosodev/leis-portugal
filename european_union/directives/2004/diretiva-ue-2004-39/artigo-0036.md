@@ -27,3 +27,5 @@ c) Deixar de preencher as condições ao abrigo das quais a autorização foi co
 d) Tiver infringido de forma grave e sistemática as disposições aprovadas nos termos da presente directiva;
 
 e) For abrangido por um dos casos em que a legislação nacional prevê a revogação.
+
+6. A ESMA deve ser notificada de todas as revogações de autorização.

@@ -1,4 +1,4 @@
-###### Artigo 58.o — Troca de informações
+###### Artigo 58.º — Troca de informações
 
 1. As autoridades competentes dos Estados-Membros que tenham sido designadas como pontos de contacto para efeitos da presente directiva, nos termos do n.º 1 do artigo 56.º, devem proceder de imediato à transmissão mútua das informações solicitadas de modo a que as autoridades competentes, designadas nos termos do n.º 1 do artigo 48.º, exerçam as respectivas atribuições, especificadas nas disposições adoptadas em conformidade com a presente directiva.
 
@@ -20,6 +20,8 @@ e) Em processos judiciais intentados ao abrigo do artigo 52.º; ou
 
 f) No mecanismo extrajudicial para as queixas dos investidores previsto no artigo 53.º.
 
-4. A Comissão pode adoptar,[**►M3**](http://publications.europa.eu/resource/celex/308L0010) nos termos do n.º 3 do artigo 64.º **◄**, medidas de execução relativas aos procedimentos para a troca de informações entre autoridades competentes.
+4. A fim de assegurar condições uniformes de aplicação dos n.^os^ 1 e 2, a ESMA pode elaborar projectos de normas técnicas de execução destinadas a criar formulários, modelos e procedimentos normalizados para a troca de informações.
 
-5. O presente artigo e os artigos 54.º e 63.º não obstam a que uma autoridade competente transmita aos bancos centrais, ao Sistema Europeu de Bancos Centrais e ao Banco Central Europeu, enquanto autoridades monetárias, e, se for caso disso, a outras autoridades públicas competentes em matéria de superintendência dos sistemas de pagamento e de liquidação, as informações confidenciais destinadas ao desempenho das suas funções; do mesmo modo, as referidas autoridades ou organismos não podem ser impedidas de comunicar às autoridades competentes as informações de que possam necessitar para o desempenho das suas funções previstas na presente directiva.
+É atribuída à Comissão competência para adoptar as normas técnicas de execução a que se refere o primeiro parágrafo, nos termos do artigo 15.º do Regulamento (UE) n.º 1095/2010.
+
+5. Nem o presente artigo nem os artigos 54.º e 63.º obstam a que uma autoridade competente transmita à ESMA, ao Comité Europeu do Risco Sistémico (a seguir designado «ESRB»), aos bancos centrais, ao Sistema Europeu de Bancos Centrais e ao Banco Central Europeu, enquanto autoridades monetárias, e, se for caso disso, a outras autoridades públicas competentes em matéria de controlo de sistemas de pagamento e de liquidação, informações confidenciais destinadas ao desempenho das suas funções; do mesmo modo, as referidas autoridades ou organismos não podem ser impedidos de comunicar às autoridades competentes as informações de que estas possam necessitar para o desempenho das suas funções previstas na presente directiva.

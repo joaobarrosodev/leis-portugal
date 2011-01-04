@@ -14,7 +14,7 @@ Os Estados-Membros devem exigir que, caso a política de execução de ordens pr
 
 5. Os Estados-Membros devem exigir das empresas de investimento que possam demonstrar aos seus clientes, a pedido destes, que executaram as suas ordens em conformidade com a política de execução da empresa.
 
-6. A fim de assegurar a necessária protecção dos investidores e o funcionamento equitativo e ordenado dos mercados e garantir uma aplicação uniforme dos n.ºs 1, 3 e 4, a Comissão adoptará[**►M3**](http://publications.europa.eu/resource/celex/308L0010) —————º—————º **◄**, medidas de execução que definam nomeadamente:
+6. A fim de assegurar a necessária protecção dos investidores e o funcionamento equitativo e ordenado dos mercados e garantir uma aplicação uniforme dos n.ºs 1, 3 e 4, a Comissão adoptará [**►M3**](http://publications.europa.eu/resource/celex/32008L0010) —————º—————º **◄**, medidas de execução que definam nomeadamente:
 
 a) Os critérios para determinar a importância relativa dos diferentes factores que, nos termos do n.º 1, podem ser tidos em conta para determinar o melhor resultado possível tendo em conta o volume e o tipo de ordem e a natureza do cliente (cliente não profissional ou cliente profissional);
 

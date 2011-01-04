@@ -11,3 +11,5 @@ c) Deixar de satisfazer as condições em que foi concedida a autorização, tai
 d) Tiver infringido de maneira grave e reiterada as disposições adoptadas em execução da presente directiva no que diz respeito às condições de exercício da actividade das empresas de investimento;
 
 e) Se encontrar em qualquer dos outros casos em que a legislação nacional, relativamente a questões fora do âmbito da presente directiva, preveja a revogação da autorização.
+
+Todas as revogações de autorizações devem ser notificadas à ESMA.

@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2006-04-28 | Directiva 2006/31/CE |
 | 2007-09-21 | Directiva 2007/44/CE |
 | 2008-03-20 | Directiva 2008/10/CE |
+| 2011-01-04 | Directiva 2006/31/CE e mais 3 atos |

@@ -1,4 +1,4 @@
-###### Artigo 42.o — Acesso ao mercado regulamentado
+###### Artigo 42.º — Acesso ao mercado regulamentado
 
 1. Os Estados-Membros devem exigir ao mercado regulamentado que estabeleça e mantenha regras transparentes e não discriminatórias, baseadas em critérios objectivos, que regulem o acesso ao próprio mercado ou à qualidade de membro.
 
@@ -30,7 +30,7 @@ d) Tenham recursos suficientes para as funções que irão exercer, tendo em con
 
 6. Os Estados-Membros devem autorizar, sem qualquer requisito legal ou administrativo adicional, os mercados regulamentados de outros Estados-Membros a providenciarem mecanismos adequados no seu território, por forma a facilitar o acesso e a negociação nesses mercados por parte dos membros ou participantes remotos estabelecidos no seu território.
 
-O mercado regulamentado deve comunicar à autoridade competente do seu Estado-Membro de origem o Estado-Membro em que tenciona oferecer esses mecanismos. A autoridade competente do Estado-Membro de origem deve comunicar, no prazo de um mês, essas informações ao Estado-Membro em que o mercado regulamentado tenciona oferecer esses mecanismos.
+O mercado regulamentado deve comunicar à autoridade competente do seu Estado-Membro de origem o Estado-Membro em que tenciona oferecer esses mecanismos. A autoridade competente do Estado-Membro de origem deve comunicar, no prazo de um mês, essas informações ao Estado-Membro em que o mercado regulamentado tenciona oferecer esses mecanismos. A ESMA pode requerer o acesso a essas informações pelo procedimento e nas condições a que se refere o artigo 35.º do Regulamento (UE) n.º 1095/2010.
 
 A autoridade competente do Estado-Membro de origem do mercado regulamentado deve comunicar, a pedido da autoridade competente do Estado-Membro de acolhimento e dentro de um prazo razoável, a identidade dos membros ou participantes do mercado regulamentado estabelecidos nesse Estado-Membro.
 
