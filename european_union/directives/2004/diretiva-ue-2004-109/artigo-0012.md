@@ -36,9 +36,7 @@ Não obstante, os artigos 9.º e 10.º são aplicáveis sempre que a empresa-mã
 
 7. O Estado-Membro de origem pode isentar os emitentes da obrigação imposta no n.º 6 se as informações incluídas na notificação forem publicadas pela sua autoridade competente, nas condições do artigo 21.º, após recepção da notificação e, no máximo, após três dias de negociação.
 
-8. A fim de ter em conta a evolução técnica dos mercados financeiros e assegurar a aplicação uniforme dos n.^os^ 1, 2, 4, 5 e 6, a Comissão adoptará, [**►M1**](http://publications.europa.eu/resource/celex/32008L0022) —————º **◄**, medidas de execução:
-
-a) Destinadas a elaborar um formulário normalizado a utilizar em toda a Comunidade, para efeitos de notificação ao emitente das informações exigidas nos termos do n.º 1 ou para depósito de informações em conformidade com o n.º 3 do artigo 19.º;
+8. A fim de ter em conta a evolução técnica dos mercados financeiros e especificar os requisitos previstos nos n.^os^ 1, 2, 4, 5 e 6 do presente artigo, a Comissão adopta medidas, nos termos dos n.^os^ 2-A, 2-B e 2-C do artigo 27.º e nas condições previstas nos artigos 27.º-A e 27.º-B:
 
 b) Destinadas a determinar o calendário dos «dias de negociação» para todos os Estados-Membros;
 
@@ -48,4 +46,6 @@ d) Destinadas a clarificar em que circunstâncias o accionista ou a pessoa singu
 
 e) Destinadas a clarificar as condições de independência a serem respeitadas pelas sociedades de gestão e respectivas empresas-mãe ou pelas empresas de investimento e respectivas empresas-mãe, por forma a beneficiarem das isenções previstas nos n.^os^ 4.º e 5.º
 
-Estas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, completando-a, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2-A do artigo 27.º
+9. A fim de assegurar condições uniformes de aplicação do presente artigo e de ter em conta a evolução técnica dos mercados financeiros, a Autoridade Europeia de Supervisão (Autoridade Europeia dos Valores Mobiliários e dos Mercados) (a seguir designada «ESMA»), criada pelo Regulamento (UE) n.º 1095/2010 do Parlamento Europeu e do Conselho ([^18^](http://publications.europa.eu/resource/cellar/4f707817-e8fa-4f89-9f73-3a5ff97bc23a.0018.03/DOC_1#E0018)), pode elaborar projectos de normas técnicas de execução destinadas a criar formulários, modelos e procedimentos normalizados para efeitos de notificação ao emitente das informações exigidas nos termos do n.º 1 do presente artigo ou para apresentação de informações nos termos do n.º 3 do artigo 19.º.
+
+É atribuída à Comissão competência para adoptar as normas técnicas de execução a que se refere o primeiro parágrafo, nos termos do artigo 15.º do Regulamento (UE) n.º 1095/2010.

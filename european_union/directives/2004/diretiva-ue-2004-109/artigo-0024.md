@@ -1,6 +1,6 @@
 ###### Artigo 24.º — Autoridades competentes e respectivos poderes
 
-1. Cada Estado-Membro deve designar a autoridade central referida no n.º 1 do artigo 21.ºda Directiva 2003/71/CE como autoridade administrativa central competente para o desempenho das funções previstas na presente directiva e encarregada de assegurar a aplicação das disposições adoptadas em conformidade com a mesma. Os Estados-Membros devem informar a Comissão desse facto.
+1. Cada Estado-Membro deve designar a autoridade central referida no n.º 1 do artigo 21.º da Directiva 2003/71/CE como a autoridade administrativa central competente para o desempenho das funções previstas na presente directiva e encarregada de assegurar a aplicação das disposições adoptadas nos termos da mesma. Os Estados-Membros devem informar a Comissão e a ESMA desse facto.
 
 Contudo, para efeitos da alínea h) do n.º 4, os Estados-Membros podem designar outra autoridade competente, diferente da autoridade competente central referida no primeiro parágrafo.
 
@@ -8,7 +8,7 @@ Contudo, para efeitos da alínea h) do n.º 4, os Estados-Membros podem designar
 
 Essas condições devem incluir uma cláusula que exija à entidade em questão que se encontre organizada por forma a evitar conflitos de interesses e a evitar que as informações obtidas no exercício das funções que lhe são delegadas sejam utilizadas de forma desleal ou susceptível de impedir a concorrência. Em qualquer caso, a responsabilidade final pelo controlo do cumprimento do disposto na presente directiva e nas medidas de execução adoptadas em conformidade com a mesma recai na autoridade competente designada nos termos do n.º 1.
 
-3. Os Estados-Membros devem informar a Comissão e as autoridades competentes dos demais Estados-Membros de quaisquer acordos que tenham celebrado no que diz respeito à delegação de funções, incluindo as condições específicas aplicáveis a tal delegação.
+3. Os Estados-Membros devem informar a Comissão, a ESMA, nos termos do n.º 4 do artigo 28.º do Regulamento (UE) n.º 1095/2010, e as autoridades competentes dos demais Estados-Membros de quaisquer acordos que tenham celebrado no que diz respeito à delegação de funções, incluindo as condições específicas aplicáveis a tal delegação.
 
 4. Cada autoridade competente deve ser investida de todos os poderes necessários para o exercício das suas funções. Terá no mínimo poderes para:
 
