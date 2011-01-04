@@ -22,6 +22,6 @@ c) A instituição faltar gravemente ao respeito das obrigações decorrentes da
 
 d) Em caso de actividades transfronteiriças, a instituição não respeitar as exigências de direito laboral e social do Estado-Membro de acolhimento relevantes no domínio das pensões profissionais.
 
-Qualquer decisão de proibição das actividades da instituição deve ser devidamente fundamentada e notificada à instituição em causa.
+Qualquer decisão de proibição das actividades de uma instituição deve ser circunstanciadamente fundamentada e notificada à instituição em causa. Deve igualmente ser notificada a EIOPA.
 
 5. Os Estados-Membros devem garantir que, das decisões tomadas relativamente a uma instituição nos termos das disposições legislativas, regulamentares e administrativas adoptadas nos termos da presente directiva, caiba recurso judicial.

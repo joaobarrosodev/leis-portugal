@@ -12,9 +12,9 @@ a) O montante mínimo das provisões técnicas é calculado segundo um método a
 
 b) As taxas máximas de juro utilizadas são escolhidas de forma prudente e fixadas de acordo com as regras aplicáveis do Estado-Membro de origem. Essas taxas de juro prudentes devem ser fixadas tendo em conta:
 
-- o rendimento dos activos correspondentes detidos pela instituição e os rendimentos do investimento futuro, e/ou
+— o rendimento dos activos correspondentes detidos pela instituição e os rendimentos do investimento futuro, e/ou
 
-- a rendibilidade de mercado das obrigações de elevada qualidade ou das obrigações do Estado;
+— a rendibilidade de mercado das obrigações de elevada qualidade ou das obrigações do Estado;
 
 c) As tabelas biométricas utilizadas para o cálculo das provisões técnicas devem basear-se em princípios prudenciais, tendo em conta as características principais do grupo de membros e os planos de pensões, em particular, as variações esperadas dos riscos pertinentes;
 
@@ -22,6 +22,6 @@ d) O método e a base de cálculo das provisões técnicas mantêm-se, geralment
 
 5. O Estado-Membro de origem pode sujeitar o cálculo das provisões técnicas a requisitos adicionais e mais pormenorizados, a fim de garantir uma protecção adequada dos interesses dos membros e beneficiários.
 
-6. Tendo em vista uma maior harmonização das regras aplicáveis ao cálculo das provisões técnicas que possa ser justificada - especialmente as taxas de juro e outros pressupostos que influam no nível das provisões técnicas -, a Comissão deve apresentar, de dois em dois anos ou a pedido de um Estado-Membro, um relatório sobre a situação relativa ao desenvolvimento das actividades transfronteiriças.
+6. Tendo em vista uma maior harmonização das regras aplicáveis ao cálculo das provisões técnicas que possa ser justificada – especialmente as taxas de juro e outros pressupostos que influam no nível das provisões técnicas –, a Comissão, com base no aconselhamento da EIOPA, deve apresentar, de dois em dois anos ou a pedido de um Estado-Membro, um relatório sobre a situação relativa ao desenvolvimento de actividades transfronteiriças.
 
 A Comissão proporá eventuais medidas necessárias para prevenir eventuais distorções causadas pelas diferenças de nível das taxas de juro e para proteger os interesses dos beneficiários e membros dos diversos planos.

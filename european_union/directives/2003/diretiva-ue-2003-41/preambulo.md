@@ -6,11 +6,11 @@ O PARLAMENTO EUROPEU E O CONSELHO DA UNIÃO EUROPEIA,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o n.º 2 do seu artigo 47.º, o seu artigo 55.º e o n.º 1 do seu artigo 95.º,
 
-Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/c8495299-07db-4560-a4f4-dbcc660e68eb.0018.03/DOC_1#E0001)),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/d60ccf20-1232-46bc-ac1d-2a22538c59f7.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social Europeu ([^2^](http://publications.europa.eu/resource/cellar/c8495299-07db-4560-a4f4-dbcc660e68eb.0018.03/DOC_1#E0002)),
+Tendo em conta o parecer do Comité Económico e Social Europeu ([^2^](http://publications.europa.eu/resource/cellar/d60ccf20-1232-46bc-ac1d-2a22538c59f7.0018.03/DOC_1#E0002)),
 
-Deliberando nos termos do artigo 251.º do Tratado ([^3^](http://publications.europa.eu/resource/cellar/c8495299-07db-4560-a4f4-dbcc660e68eb.0018.03/DOC_1#E0003)),
+Deliberando nos termos do artigo 251.º do Tratado ([^3^](http://publications.europa.eu/resource/cellar/d60ccf20-1232-46bc-ac1d-2a22538c59f7.0018.03/DOC_1#E0003)),
 
 (1) Um verdadeiro mercado interno dos serviços financeiros é fundamental para o crescimento económico e a criação de emprego na Comunidade.
 
@@ -68,7 +68,7 @@ Deliberando nos termos do artigo 251.º do Tratado ([^3^](http://publications.eu
 
 (28) A existência de activos suficientes e adequados para a cobertura das provisões técnicas protege os interesses dos membros e beneficiários do plano de pensões, em caso de insolvência da empresa contribuinte. Concretamente, quando haja actividades transfronteiriças, o reconhecimento mútuo dos princípios de supervisão aplicados nos Estados-Membros implica o financiamento pleno e permanente das provisões técnicas.
 
-(29) Se a instituição não desenvolver actividades transfronteiriças, os Estados-Membros devem poder autorizar o subfinanciamento, desde que seja definido um plano adequado para o restabelecimento do pleno financiamento e sem prejuízo do disposto na Directiva 80/987/CEE do Conselho, de 20 de Outubro de 1980, relativa à aproximação das legislações dos Estados-Membros respeitantes à protecção dos trabalhadores assalariados em caso de insolvência do empregador ([^4^](http://publications.europa.eu/resource/cellar/c8495299-07db-4560-a4f4-dbcc660e68eb.0018.03/DOC_1#E0004)).
+(29) Se a instituição não desenvolver actividades transfronteiriças, os Estados-Membros devem poder autorizar o subfinanciamento, desde que seja definido um plano adequado para o restabelecimento do pleno financiamento e sem prejuízo do disposto na Directiva 80/987/CEE do Conselho, de 20 de Outubro de 1980, relativa à aproximação das legislações dos Estados-Membros respeitantes à protecção dos trabalhadores assalariados em caso de insolvência do empregador ([^4^](http://publications.europa.eu/resource/cellar/d60ccf20-1232-46bc-ac1d-2a22538c59f7.0018.03/DOC_1#E0004)).
 
 (30) Em muitos casos, poderá ser a empresa contribuinte e não a instituição em si a assegurar a cobertura de riscos biométricos ou a garantir determinadas prestações ou níveis de rendimento do investimento. Nalguns casos, no entanto, é a própria instituição que assegura essa cobertura ou que presta tais garantias, circunscrevendo-se normalmente as obrigações dos contribuintes ao pagamento das contribuições necessárias. Nesse caso, os produtos propostos são análogos aos das empresas de seguros de vida. Aquelas instituições deverão, por conseguinte, deter pelo menos os mesmos fundos próprios adicionais que as empresas de seguros de vida.
 

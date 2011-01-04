@@ -8,7 +8,7 @@ a) Primeiro resultado:
 
 b) Segundo resultado:
 
-3. Para os seguros complementares referidos na subalínea iii) da alínea a) do n.º 3 do artigo 2.º da Directiva 2009/138/CE do Parlamento Europeu e do Conselho de 25 de Novembro de 2009 relativa ao acesso à actividade de seguros e resseguros e ao seu exercício (Solvência II) ([^12^](http://publications.europa.eu/resource/cellar/c8495299-07db-4560-a4f4-dbcc660e68eb.0018.03/DOC_1#E0012)), a margem de solvência exigida é igual à margem de solvência exigida para as instituições nos termos do artigo 17.º-D.
+3. Para os seguros complementares referidos na subalínea iii) da alínea a) do n.º 3 do artigo 2.º da Directiva 2009/138/CE do Parlamento Europeu e do Conselho de 25 de Novembro de 2009 relativa ao acesso à actividade de seguros e resseguros e ao seu exercício (Solvência II) ([^13^](http://publications.europa.eu/resource/cellar/d60ccf20-1232-46bc-ac1d-2a22538c59f7.0018.03/DOC_1#E0013)), a margem de solvência exigida é igual à margem de solvência exigida para as instituições nos termos do artigo 17.º-D.
 
 4. Para as operações de capitalização referidas na subalínea ii) da alínea b) do n.º 3 do artigo 2.º da Directiva 2009/138/CE, a margem de solvência exigida é igual a 4 % das provisões matemáticas calculadas nos termos da alínea a) do n.º 2.
 

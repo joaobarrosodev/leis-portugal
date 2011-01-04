@@ -1,6 +1,6 @@
 ###### Artigo 13.º — Informações a prestar às autoridades competentes
 
-Em relação a qualquer instituição situada no seu território, cada Estado-Membro assegura que as suas autoridades competentes disponham dos poderes e dos meios necessários para:
+[**►M2**](http://publications.europa.eu/resource/celex/32010L0078) 1.**◄** Em relação a qualquer instituição situada no seu território, cada Estado-Membro assegura que as suas autoridades competentes disponham dos poderes e dos meios necessários para:
 
 a) Exigir que a instituição, os membros do seu Conselho de Administração e outros gestores, directores ou pessoas que controlem a instituição forneçam informações sobre todas as questões respeitantes às suas actividades ou transmitam todos os documentos correspondentes;
 
@@ -18,6 +18,10 @@ iv) elementos comprovativos da coerência com os princípios em matéria de pol�
 
 v) elementos comprovativos de que as contribuições foram pagas como previsto,
 
-vi) relatório das pessoas responsáveis pela revisão das contas anuais referidas no artigo 10.o
+vi) relatório das pessoas responsáveis pela revisão das contas anuais referidas no artigo 10.º
 
 d) Proceder a inspecções nas instalações da instituição e, se for caso disso, à inspecção das funções externalizadas, para controlar se as actividades são realizadas segundo as regras de supervisão.
+
+2. A EIOPA pode elaborar projectos de normas técnicas de execução respeitantes às formas e formatos dos documentos indicados nos pontos i) a vi) da alínea c) do n.º 1.
+
+É atribuída à Comissão competência para adoptar as normas técnicas de execução a que se refere o primeiro parágrafo, nos termos do artigo 15.º do Regulamento (UE) n.º 1094/2010.
