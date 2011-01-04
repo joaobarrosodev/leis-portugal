@@ -41,3 +41,7 @@ Os Estados-Membros devem exigir que os emitentes, ou as pessoas que actuam em se
 — as modalidades técnicas segundo as quais as pessoas referidas no n.º 9 devem notificar a autoridade competente.
 
 Estas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, completando-a, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2-A do artigo 17.º
+
+11. A ESMA pode elaborar projectos de normas técnicas de execução a fim de assegurar condições uniformes de aplicação dos actos adoptados pela Comissão ao abrigo do sexto travessão do primeiro parágrafo do n.º 10.
+
+É atribuída à Comissão competência para adoptar as normas técnicas de execução a que se refere o primeiro parágrafo, nos termos do artigo 15.º do Regulamento (UE) n.º 1095/2010.

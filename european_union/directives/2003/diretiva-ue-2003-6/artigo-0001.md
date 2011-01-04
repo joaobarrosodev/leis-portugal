@@ -26,7 +26,7 @@ c) Divulgação de informações através dos meios de comunicação, incluindo 
 
 3. «Instrumento financeiro»
 
-— os valores mobiliários tal como definidos na Directiva 93/22/CEE do Conselho, de 10 de Maio de 1993, relativa aos serviços de investimento no domínio dos valores mobiliários ([^9^](http://publications.europa.eu/resource/cellar/e81ffdd0-271a-44a3-8850-893ff7b1abde.0018.03/DOC_1#E0009)),
+— os valores mobiliários tal como definidos na Directiva 93/22/CEE do Conselho, de 10 de Maio de 1993, relativa aos serviços de investimento no domínio dos valores mobiliários ([^9^](http://publications.europa.eu/resource/cellar/40f75bb1-a1d4-40d6-88d7-69ede388f254.0018.03/DOC_1#E0009)),
 
 — as unidades de participação em organismos de investimento colectivo,
 
