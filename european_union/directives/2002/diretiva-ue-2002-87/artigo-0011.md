@@ -6,15 +6,17 @@ a) Coordenar a recolha e difusão das informações pertinentes ou essenciais, t
 
 b) Avaliar a situação financeira de um conglomerado financeiro e proceder à sua supervisão;
 
-c) Avaliar a conformidade com as regras relativas à adequação dos fundos próprios, a concentração de riscos e as operações intragrupo referidas nos artigos 6.o, 7.o e 8.o;
+c) Avaliar a conformidade com as regras relativas à adequação dos fundos próprios, a concentração de riscos e as operações intragrupo referidas nos artigos 6.º, 7.º e 8.º;
 
-d) Avaliar a estrutura, a organização e os sistemas de controlo interno do conglomerado financeiro tal como definidos no artigo 9.o;
+d) Avaliar a estrutura, a organização e os sistemas de controlo interno do conglomerado financeiro tal como definidos no artigo 9.º;
 
 e) Planificar e coordenar as actividades de supervisão, tanto a nível das questões correntes como das situações de emergência, em cooperação com as autoridades competentes relevantes envolvidas;
 
 f) Realizar quaisquer outras tarefas ou tomar medidas ou decisões atribuídas ao coordenador pela presente directiva ou em consequência da aplicação da presente directiva.
 
-A fim de facilitar e fundamentar a supervisão complementar numa ampla base jurídica, o coordenador e as demais autoridades competentes relevantes e, se necessário, outras autoridades competentes interessadas estabelecem acordos de coordenação. Nesses acordos podem ser confiadas tarefas suplementares ao coordenador e especificadas as regras do processo de tomada de decisões entre as autoridades competentes relevantes, tal como referido nos artigos 3.o e 4.o, no n.o 4 do artigo 5.o, no artigo 6.o, no n.o 2 do artigo 12.o e nos artigos 16.o e 18.o, bem como as regras de cooperação com outras autoridades competentes.
+A fim de facilitar e fundar a supervisão complementar numa ampla base jurídica, o coordenador e as demais autoridades competentes relevantes e, se necessário, outras autoridades competentes interessadas celebram acordos de coordenação. Nesses acordos podem ser confiadas tarefas adicionais ao coordenador e especificadas as regras do processo de tomada de decisões entre as autoridades competentes relevantes referidas nos artigos 3.º e 4.º, no n.º 4 do artigo 5.º, no artigo 6.º, no n.º 2 do artigo 12.º e nos artigos 16.º e 18.º, bem como as regras de cooperação com outras autoridades competentes.
+
+Nos termos do artigo 8.º e do procedimento previsto nos artigos 56.º do Regulamento (UE) n.º 1093/2010, do Regulamento (UE) n.º 1094/2010 e do Regulamento (UE) n.º 1095/2010, as ESAs, por intermédio do Comité Conjunto, elaboram orientações destinadas a assegurar a convergência das práticas de supervisão relativamente à coerência dos acordos de coordenação, nos termos do artigo 131.º-A da Directiva 2006/48/CE e do n.º 4 do artigo 248.º da Directiva 2009/138/CE.
 
 2. Quando necessite de informações já prestadas a outra autoridade competente de acordo com as regras sectoriais, o coordenador deveria, sempre que possível, dirigir-se a essa autoridade, a fim de evitar a duplicação da prestação de informações às diferentes autoridades envolvidas na supervisão.
 

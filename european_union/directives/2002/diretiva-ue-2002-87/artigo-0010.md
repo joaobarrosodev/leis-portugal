@@ -1,6 +1,6 @@
 ###### Artigo 10.º — Autoridade competente responsável pelo exercício da supervisão complementar (coordenador)
 
-1. A fim de garantir uma supervisão complementar adequada das entidades regulamentadas de um conglomerado financeiro, é nomeado um único coordenador, responsável pela coordenação e pelo exercício da supervisão complementar. Esse coordenador é escolhido de entre as autoridades competentes dos Estados-Membros interessados, incluindo as do Estado-Membro em que a companhia financeira mista tenha a sua sede.
+1. A fim de garantir uma supervisão complementar adequada das entidades regulamentadas de um conglomerado financeiro, é nomeado um único coordenador, responsável pela coordenação e pelo exercício da supervisão complementar. Esse coordenador é escolhido de entre as autoridades competentes dos Estados-Membros interessados, incluindo as do Estado-Membro em que a companhia financeira mista tenha a sua sede. A identidade do coordenador é publicada no sítio Web do Comité Conjunto.
 
 2. A nomeação baseia-se nos seguintes critérios:
 

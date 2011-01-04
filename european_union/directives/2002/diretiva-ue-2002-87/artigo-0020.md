@@ -14,4 +14,6 @@ e) Coordenação das disposições aprovadas nos termos dos artigos 7.º e 8.º 
 
 Estas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, nomeadamente completando-a, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2 do artigo 21.º
 
+Estas medidas não incluem o objecto dos poderes delegados e conferidos à Comissão no que se refere aos elementos enumerados no artigo 21.º-A.
+
 2. A Comissão informa o público de quaisquer propostas apresentadas nos termos do presente artigo e consulta as partes interessadas antes de apresentar os projectos de medidas ao Comité dos Conglomerados Financeiros a que se refere o artigo 21.º
