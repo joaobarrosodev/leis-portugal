@@ -4,7 +4,7 @@
 
 2. A proibição imposta no n.º 1 não se aplica à divulgação às autoridades competentes referidas no artigo 37.º, incluindo os organismos de auto-regulação, nem à divulgação para efeitos de aplicação da lei.
 
-3. A proibição imposta no n.º 1 não impede a divulgação entre instituições dos Estados-Membros, ou de países terceiros desde que preencham as condições previstas no n.º 1 do artigo 11.º, que pertençam ao mesmo grupo, na acepção do n.º 12 do artigo 2.º da Directiva 2002/87/CE do Parlamento Europeu e do Conselho, de 16 de Dezembro de 2002, relativa à supervisão complementar de instituições, empresas de seguros e empresas de investimento de um conglomerado financeiro ([^18^](http://publications.europa.eu/resource/cellar/e0952f0a-f6bd-43de-8c4d-e0dd2984df31.0018.03/DOC_1#E0018)).
+3. A proibição imposta no n.º 1 não impede a divulgação entre instituições dos Estados-Membros, ou de países terceiros desde que preencham as condições previstas no n.º 1 do artigo 11.º, que pertençam ao mesmo grupo, na acepção do n.º 12 do artigo 2.º da Directiva 2002/87/CE do Parlamento Europeu e do Conselho, de 16 de Dezembro de 2002, relativa à supervisão complementar de instituições, empresas de seguros e empresas de investimento de um conglomerado financeiro ([^21^](http://publications.europa.eu/resource/cellar/8f7736a2-c6a7-4f00-9c76-0185cab48bdc.0018.03/DOC_1#E0021)).
 
 4. A proibição imposta no n.º 1 não impede a divulgação entre pessoas referidas no artigo 2.º, n.º 1, ponto 3), alíneas a) e b), dos Estados-Membros, ou de países terceiros que imponham requisitos equivalentes aos estabelecidos na presente directiva, que exerçam a sua actividade profissional, como trabalhadores assalariados ou não, no interior da mesma pessoa colectiva ou de uma rede. Para os efeitos do presente artigo, entende-se por «rede» uma estrutura mais vasta a que pertence a pessoa e que partilha a mesma propriedade, gestão ou controlo da conformidade.
 
@@ -12,4 +12,4 @@
 
 6. O facto de as pessoas referidas no artigo 2.º, n.º 1, ponto 3), alíneas a) e b), tentarem dissuadir um cliente de realizar uma actividade ilegal não constitui uma divulgação na acepção do n.º 1.
 
-7. Os Estados-Membros devem informar-se mutuamente e informar a Comissão dos casos em que considerem que um país terceiro preenche as condições estabelecidas nos n.^os^ 3, 4 ou 5.
+7. Os Estados-Membros devem informar-se mutuamente, informar as ESAs, na medida do necessário para efeitos da presente directiva e de acordo com as disposições aplicáveis do Regulamento (UE) n.º 1093/2010, do Regulamento (UE) n.º 1094/2010 e do Regulamento (UE) n.º 1095/2010, e informar a Comissão dos casos em que considerem que um país terceiro preenche as condições estabelecidas nos n.^os^ 3, 4 ou 5.
