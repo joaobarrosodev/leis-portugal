@@ -1,6 +1,6 @@
 ###### Artigo 20.º — Alterações introduzidas nas instalações pelos operadores
 
-1. Os Estados-Membros tomam as medidas necessárias para que o operador comunique à autoridade competente quaisquer alterações previstas das características ou do funcionamento da instalação, ou uma ampliação da mesma, que possam ter consequências ambientais. Se necessário, a autoridade competente actualiza a licença. Se necessário, a autoridade competente actualiza a licença.
+1. Os Estados-Membros tomam as medidas necessárias para que o operador comunique à autoridade competente quaisquer alterações previstas das características ou do funcionamento da instalação, ou uma ampliação da mesma, que possam ter consequências ambientais. Se necessário, a autoridade competente atualiza a licença.
 
 2. Os Estados-Membros tomam as medidas necessárias para que não seja introduzida nenhuma alteração substancial prevista pelo operador sem uma licença concedida nos termos da presente directiva.
 

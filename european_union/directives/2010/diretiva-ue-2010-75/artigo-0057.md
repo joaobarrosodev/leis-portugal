@@ -10,7 +10,7 @@ Para efeitos do presente capítulo, entende-se por:
 
 4. «Emissões totais», a soma das emissões evasivas e das emissões de gases residuais;
 
-5. «Mistura», uma mistura na acepção do ponto 2 do artigo 3.º do Regulamento (CE) n.º 1907/2006 do Parlamento Europeu e do Conselho, de 18 de Dezembro de 2006, relativo ao registo, avaliação, autorização e restrição de substâncias químicas (REACH), que cria a Agência Europeia dos Produtos Químicos [([^38])](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntr38-L_2010334PT.01001701-E0038);
+5. «Mistura», uma mistura na acepção do ponto 2 do artigo 3.º do Regulamento (CE) n.º 1907/2006 do Parlamento Europeu e do Conselho, de 18 de Dezembro de 2006, relativo ao registo, avaliação, autorização e restrição de substâncias químicas (REACH), que cria a Agência Europeia dos Produtos Químicos ([^38^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#E0038));
 
 6. «Adesivo», qualquer mistura, incluindo todos os solventes orgânicos ou misturas que contenham solventes orgânicos necessários à sua adequada aplicação, utilizada para colar partes distintas de um determinado produto;
 

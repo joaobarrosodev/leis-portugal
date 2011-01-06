@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2010-12-17 | Directiva 2010/75/UE do Parlamento Europeu e do Conselho, de 24 de Novembro de 2010 |
+| 2011-01-06 | leis-portugal (ato por identificar) |

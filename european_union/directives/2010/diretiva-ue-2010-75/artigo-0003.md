@@ -2,13 +2,13 @@
 
 Para efeitos da presente directiva, entende-se por:
 
-1. «Substância», qualquer elemento químico e seus compostos, com excepção das seguintes substâncias: a) Substâncias radioactivas, na acepção do artigo 1.º da Directiva 96/29/Euratom do Conselho, de 13 de Maio de 1996, que fixa as normas de segurança de base relativas à protecção sanitária da população e dos trabalhadores contra os perigos resultantes das radiações ionizantes [([^20])](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntr20-L_2010334PT.01001701-E0020); b) Microrganismos geneticamente modificados, na acepção da alínea b) do artigo 2.º da Directiva 2009/41/CE do Parlamento Europeu e do Conselho, de 6 de Maio de 2009, relativa à utilização confinada de microrganismos geneticamente modificados [([^21])](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntr21-L_2010334PT.01001701-E0021); c) Organismos geneticamente modificados, na acepção do ponto 2 do artigo 2.º da Directiva 2001/18/CE do Parlamento Europeu e do Conselho, de 12 de Março de 2001, relativa à libertação deliberada no ambiente de organismos geneticamente modificados [([^22])](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntr22-L_2010334PT.01001701-E0022);
+1. «Substância», qualquer elemento químico e seus compostos, com excepção das seguintes substâncias:
 
-a) Substâncias radioactivas, na acepção do artigo 1.º da Directiva 96/29/Euratom do Conselho, de 13 de Maio de 1996, que fixa as normas de segurança de base relativas à protecção sanitária da população e dos trabalhadores contra os perigos resultantes das radiações ionizantes [([^20])](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntr20-L_2010334PT.01001701-E0020);
+a) Substâncias radioactivas, na acepção do artigo 1.º da Directiva 96/29/Euratom do Conselho, de 13 de Maio de 1996, que fixa as normas de segurança de base relativas à protecção sanitária da população e dos trabalhadores contra os perigos resultantes das radiações ionizantes ([^20^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#E0020));
 
-b) Microrganismos geneticamente modificados, na acepção da alínea b) do artigo 2.º da Directiva 2009/41/CE do Parlamento Europeu e do Conselho, de 6 de Maio de 2009, relativa à utilização confinada de microrganismos geneticamente modificados [([^21])](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntr21-L_2010334PT.01001701-E0021);
+b) Microrganismos geneticamente modificados, na acepção da alínea b) do artigo 2.º da Directiva 2009/41/CE do Parlamento Europeu e do Conselho, de 6 de Maio de 2009, relativa à utilização confinada de microrganismos geneticamente modificados ([^21^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#E0021));
 
-c) Organismos geneticamente modificados, na acepção do ponto 2 do artigo 2.º da Directiva 2001/18/CE do Parlamento Europeu e do Conselho, de 12 de Março de 2001, relativa à libertação deliberada no ambiente de organismos geneticamente modificados [([^22])](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntr22-L_2010334PT.01001701-E0022);
+c) Organismos geneticamente modificados, na acepção do ponto 2 do artigo 2.º da Directiva 2001/18/CE do Parlamento Europeu e do Conselho, de 12 de Março de 2001, relativa à libertação deliberada no ambiente de organismos geneticamente modificados ([^22^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#E0022));
 
 2. «Poluição», a introdução directa ou indirecta, por acção humana, de substâncias, de vibrações, de calor ou de ruído no ar, na água ou no solo, susceptíveis de prejudicar a saúde humana ou a qualidade do ambiente e de causar deteriorações dos bens materiais ou deterioração ou entraves ao usufruto do ambiente ou a outras utilizações legítimas deste último;
 
@@ -26,7 +26,7 @@ c) Organismos geneticamente modificados, na acepção do ponto 2 do artigo 2.º 
 
 9. «Alteração substancial», uma alteração da natureza ou do funcionamento, ou uma ampliação, de uma instalação ou de uma instalação de combustão, de uma instalação de incineração de resíduos ou de uma instalação de co-incineração de resíduos que possa ter efeitos nocivos significativos na saúde humana ou no ambiente;
 
-10. «Melhores técnicas disponíveis», a fase de desenvolvimento mais eficaz e avançada das actividades e dos seus modos de exploração, que demonstre a aptidão prática de técnicas específicas para constituírem a base dos valores-limite de emissão e de outras condições do licenciamento com vista a evitar e, quando tal não seja possível, a reduzir as emissões e o impacto no ambiente no seu todo: a) «Técnicas», tanto a tecnologia utilizada como o modo como a instalação é projectada, construída, conservada, explorada e desactivada; b) «Técnicas disponíveis», as técnicas desenvolvidas a uma escala que possibilite a sua aplicação no contexto do sector industrial em causa, em condições económica e tecnicamente viáveis, tendo em conta os custos e os benefícios, quer sejam ou não utilizadas ou produzidas no território do Estado-Membro em questão, desde que sejam acessíveis ao operador em condições razoáveis; c) «Melhores técnicas», as técnicas mais eficazes para alcançar um nível geral elevado de protecção do ambiente no seu todo;
+10. «Melhores técnicas disponíveis», a fase de desenvolvimento mais eficaz e avançada das actividades e dos seus modos de exploração, que demonstre a aptidão prática de técnicas específicas para constituírem a base dos valores-limite de emissão e de outras condições do licenciamento com vista a evitar e, quando tal não seja possível, a reduzir as emissões e o impacto no ambiente no seu todo:
 
 a) «Técnicas», tanto a tecnologia utilizada como o modo como a instalação é projectada, construída, conservada, explorada e desactivada;
 
@@ -48,17 +48,17 @@ c) «Melhores técnicas», as técnicas mais eficazes para alcançar um nível g
 
 17. «Público interessado», o público afectado ou susceptível de ser afectado pela tomada de uma decisão sobre a concessão ou a actualização de uma licença ou das condições de licenciamento, ou interessado nessa decisão; para efeitos da presente definição, consideram-se interessadas as organizações não governamentais que promovem a protecção do ambiente e que cumprem os requisitos previstos na legislação nacional;
 
-18. «Substâncias perigosas», substâncias ou misturas na acepção dos pontos 7 e 8 do artigo 2.º do Regulamento (CE) n.º 1272/2008 do Parlamento Europeu e do Conselho, de 16 de Dezembro de 2008, relativo à classificação, rotulagem e embalagem de substâncias e misturas [([^23])](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntr23-L_2010334PT.01001701-E0023);
+[**►C2**](http://publications.europa.eu/resource/celex/32010L0075R%2807%29) 18. «Substâncias perigosas», substâncias ou misturas na aceção do artigo 3.º do Regulamento (CE) n.º 1272/2008 do Parlamento Europeu e do Conselho,**◄** de 16 de Dezembro de 2008, relativo à classificação, rotulagem e embalagem de substâncias e misturas ([^23^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#E0023));
 
 19. «Relatório de base», informação sobre o estado de contaminação do solo e das águas subterrâneas por substâncias perigosas relevantes;
 
-20. «Águas subterrâneas», as águas subterrâneas na acepção do ponto 2 do artigo 2.º da Directiva 2000/60/CE do Parlamento Europeu e do Conselho, de 23 de Outubro de 2000, que estabelece um quadro de acção comunitária no domínio da política da água [([^24])](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntr24-L_2010334PT.01001701-E0024);
+20. «Águas subterrâneas», as águas subterrâneas na acepção do ponto 2 do artigo 2.º da Directiva 2000/60/CE do Parlamento Europeu e do Conselho, de 23 de Outubro de 2000, que estabelece um quadro de acção comunitária no domínio da política da água ([^24^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#E0024));
 
 21. «Solo», a camada superior da crosta terrestre situada entre a rocha-mãe e a superfície. O solo é composto por partículas minerais, matéria orgânica, água, ar e organismos vivos;
 
 22. «Inspecção do ambiente», todas as inspecções, incluindo visitas a locais, controlo das emissões e verificação dos relatórios internos e dos documentos de acompanhamento, verificação do auto-controlo, verificação das técnicas utilizadas e da adequação da gestão ambiental da instalação, efectuadas pela autoridade competente ou em seu nome para verificar e promover a conformidade das instalações com as condições de licenciamento e, se necessário, para monitorizar o seu impacto ambiental;
 
-23. «Aves de capoeira», as aves de capoeira na acepção do ponto 1 do artigo 2.º da Directiva 90/539/CEE do Conselho, de 15 de Outubro de 1990, relativa às condições de polícia sanitária que regem o comércio intracomunitário e as importações de aves de capoeira e de ovos para incubação provenientes de países terceiros [([^25])](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntr25-L_2010334PT.01001701-E0025);
+23. «Aves de capoeira», as aves de capoeira na acepção do ponto 1 do artigo 2.º da Directiva 90/539/CEE do Conselho, de 15 de Outubro de 1990, relativa às condições de polícia sanitária que regem o comércio intracomunitário e as importações de aves de capoeira e de ovos para incubação provenientes de países terceiros ([^25^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#E0025));
 
 24. «Combustível», qualquer matéria combustível sólida, líquida ou gasosa;
 
@@ -74,11 +74,11 @@ c) «Melhores técnicas», as técnicas mais eficazes para alcançar um nível g
 
 30. «Combustível determinante», o combustível que, de todos os combustíveis utilizados em instalações de combustão equipadas com fornos mistos que queimem resíduos de destilação e de conversão da refinação de petróleo bruto para consumo próprio, com ou sem outros combustíveis, tenha o valor-limite de emissão mais elevado fixado na Parte 1 do anexo V ou, no caso de vários combustíveis terem o mesmo valor-limite de emissão, o combustível com a potência térmica mais elevada de todos os combustíveis utilizados;
 
-31. «Biomassa», qualquer um dos seguintes produtos: a) Produtos compostos por uma matéria vegetal agrícola ou silvícola susceptível de ser utilizada como combustível para efeitos de valorização do seu teor energético; b) Os seguintes resíduos: i) Resíduos vegetais agrícolas e silvícolas, ii) Resíduos vegetais provenientes da indústria de transformação de produtos alimentares, se o calor gerado for valorizado, iii) Resíduos vegetais fibrosos provenientes da produção de pasta virgem e da produção de papel a partir de pasta, se forem co-incinerados no local de produção e se o calor gerado for valorizado, iv) Resíduos de cortiça, v) Resíduos de madeira, com excepção dos resíduos de madeira que possam conter compostos orgânicos halogenados ou metais pesados resultantes de tratamento com conservantes de madeira ou com revestimento, incluindo, nomeadamente, os resíduos de madeira deste tipo provenientes de resíduos de construção e demolição;
+31. «Biomassa», qualquer um dos seguintes produtos:
 
 a) Produtos compostos por uma matéria vegetal agrícola ou silvícola susceptível de ser utilizada como combustível para efeitos de valorização do seu teor energético;
 
-b) Os seguintes resíduos: i) Resíduos vegetais agrícolas e silvícolas, ii) Resíduos vegetais provenientes da indústria de transformação de produtos alimentares, se o calor gerado for valorizado, iii) Resíduos vegetais fibrosos provenientes da produção de pasta virgem e da produção de papel a partir de pasta, se forem co-incinerados no local de produção e se o calor gerado for valorizado, iv) Resíduos de cortiça, v) Resíduos de madeira, com excepção dos resíduos de madeira que possam conter compostos orgânicos halogenados ou metais pesados resultantes de tratamento com conservantes de madeira ou com revestimento, incluindo, nomeadamente, os resíduos de madeira deste tipo provenientes de resíduos de construção e demolição;
+b) Os seguintes resíduos:
 
 i) Resíduos vegetais agrícolas e silvícolas,
 
@@ -98,13 +98,13 @@ v) Resíduos de madeira, com excepção dos resíduos de madeira que possam cont
 
 35. «Motor diesel», um motor de combustão interna que funciona segundo o ciclo de Diesel e que utiliza ignição por compressão para queimar combustível;
 
-36. «Pequena rede isolada», uma pequena rede isolada na acepção do ponto 26 do artigo 2.º da Directiva 2003/54/CE do Parlamento Europeu e do Conselho, de 26 de Junho de 2003, que estabelece regras comuns para o mercado interno da electricidade [([^26])](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntr26-L_2010334PT.01001701-E0026);
+36. «Pequena rede isolada», uma pequena rede isolada na acepção do ponto 26 do artigo 2.º da Directiva 2003/54/CE do Parlamento Europeu e do Conselho, de 26 de Junho de 2003, que estabelece regras comuns para o mercado interno da electricidade ([^26^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#E0026));
 
-37. «Resíduo», um resíduo, na acepção do ponto 1 do artigo 3.º da Directiva 2008/98/CE do Parlamento Europeu e do Conselho, de 19 de Novembro de 2008, relativa aos resíduos [([^27])](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntr27-L_2010334PT.01001701-E0027);
+37. «Resíduo», um resíduo, na acepção do ponto 1 do artigo 3.º da Directiva 2008/98/CE do Parlamento Europeu e do Conselho, de 19 de Novembro de 2008, relativa aos resíduos ([^27^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#E0027));
 
 38. «Resíduo perigoso», um resíduo perigoso, na acepção do ponto 2 do artigo 3.º da Directiva 2008/98/CE;
 
-39. «Resíduos urbanos mistos», os resíduos domésticos e os resíduos comerciais, industriais e institucionais que, pela sua natureza e pela sua composição, são análogos aos resíduos domésticos, mas excluindo as fracções referidas na posição 20 01 do anexo da Decisão 2000/532/CE [([^28])](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntr28-L_2010334PT.01001701-E0028), que são recolhidas separadamente na fonte, e os outros resíduos referidos na posição 20 02 desse anexo;
+39. «Resíduos urbanos mistos», os resíduos domésticos e os resíduos comerciais, industriais e institucionais que, pela sua natureza e pela sua composição, são análogos aos resíduos domésticos, mas excluindo as fracções referidas na posição 20 01 do anexo da Decisão 2000/532/CE ([^28^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#E0028)), que são recolhidas separadamente na fonte, e os outros resíduos referidos na posição 20 02 desse anexo;
 
 40. «Instalação de incineração de resíduos», qualquer unidade ou equipamento técnico fixo ou móvel destinado ao tratamento térmico de resíduos, com ou sem valorização do calor gerado pela combustão, através da incineração dos resíduos por oxidação e outros processos de tratamento térmico, como a pirólise, a gaseificação ou processos de plasma, se as substâncias resultantes do tratamento forem subsequentemente incineradas;
 
@@ -118,7 +118,7 @@ v) Resíduos de madeira, com excepção dos resíduos de madeira que possam cont
 
 45. «Composto orgânico volátil», um composto orgânico, bem como a fracção de creosoto, com uma pressão de vapor igual ou superior a 0,01 kPa a 293,15 K ou com uma volatilidade equivalente nas condições de utilização específicas;
 
-46. «Solvente orgânico», qualquer composto orgânico volátil utilizado para um dos seguintes fins: a) Sozinho ou combinado com outros agentes, sem sofrer alteração química, para dissolver matérias-primas, produtos ou resíduos; b) Como agente de limpeza para dissolver a sujidade; c) Como dissolvente; d) Como meio de dispersão; e) Para o ajustamento da viscosidade; f) Para o ajustamento da tensão superficial; g) Como plastificante; h) Como conservante;
+46. «Solvente orgânico», qualquer composto orgânico volátil utilizado para um dos seguintes fins:
 
 a) Sozinho ou combinado com outros agentes, sem sofrer alteração química, para dissolver matérias-primas, produtos ou resíduos;
 
@@ -136,4 +136,4 @@ g) Como plastificante;
 
 h) Como conservante;
 
-47. «Revestimento», um revestimento na acepção do ponto 8 do artigo 2.º da Directiva 2004/42/CE do Parlamento Europeu e do Conselho, de 21 de Abril de 2004, relativa à limitação das emissões de compostos orgânicos voláteis resultantes da utilização de solventes orgânicos em determinadas tintas e vernizes e em produtos de retoque de veículos [([^29])](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntr29-L_2010334PT.01001701-E0029).
+47. «Revestimento», um revestimento na acepção do ponto 8 do artigo 2.º da Directiva 2004/42/CE do Parlamento Europeu e do Conselho, de 21 de Abril de 2004, relativa à limitação das emissões de compostos orgânicos voláteis resultantes da utilização de solventes orgânicos em determinadas tintas e vernizes e em produtos de retoque de veículos ([^29^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#E0029)).

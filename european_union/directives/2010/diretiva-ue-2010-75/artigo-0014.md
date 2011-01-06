@@ -8,13 +8,13 @@ a) Valores-limite de emissão para as substâncias poluentes constantes do anexo
 
 b) Requisitos adequados que garantam a protecção do solo e das águas subterrâneas e medidas relativas à monitorização e à gestão dos resíduos gerados pela instalação;
 
-c) Requisitos adequados para a monitorização das emissões, especificando: i) a metodologia da medição, a sua frequência e o processo de avaliação, e ii) quando for aplicada a alínea b) do n.º 3 do artigo 15.º, que os resultados da monitorização das emissões estão disponíveis para os mesmos períodos e para as mesmas condições de referência que os valores de emissão associados às melhores técnicas disponíveis;
+c) Requisitos adequados para a monitorização das emissões, especificando:
 
 i) a metodologia da medição, a sua frequência e o processo de avaliação, e
 
 ii) quando for aplicada a alínea b) do n.º 3 do artigo 15.º, que os resultados da monitorização das emissões estão disponíveis para os mesmos períodos e para as mesmas condições de referência que os valores de emissão associados às melhores técnicas disponíveis;
 
-d) A obrigação de comunicar periodicamente à autoridade competente, pelo menos uma vez por ano: i) informações baseadas nos resultados da monitorização das emissões a que se refere a alínea c) e outros dados necessários que permitam à autoridade competente verificar o cumprimento das condições de licenciamento, e ii) sempre que for aplicada a alínea b) do n.º 3 do artigo 15.º, um resumo dos resultados da monitorização das emissões que permita uma comparação com os valores de emissão associados às melhores técnicas disponíveis;
+d) A obrigação de comunicar periodicamente à autoridade competente, pelo menos uma vez por ano:
 
 i) informações baseadas nos resultados da monitorização das emissões a que se refere a alínea c) e outros dados necessários que permitam à autoridade competente verificar o cumprimento das condições de licenciamento, e
 

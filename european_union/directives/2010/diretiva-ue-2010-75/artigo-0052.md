@@ -16,7 +16,7 @@ c) As características de risco associadas aos resíduos, as substâncias com as
 
 4. Antes da recepção dos resíduos perigosos na instalação de incineração ou de co-incineração de resíduos, o operador observa pelo menos os seguintes procedimentos:
 
-a) Verificação dos documentos exigidos pela Directiva 2008/98/CE e, se for caso disso, pelo Regulamento (CE) n.º 1013/2006 do Parlamento Europeu e do Conselho, de 14 de Junho de 2006, relativo a transferências de resíduos [([^37])](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntr37-L_2010334PT.01001701-E0037), e pela legislação relativa ao transporte de mercadorias perigosas;
+a) Verificação dos documentos exigidos pela Directiva 2008/98/CE e, se for caso disso, pelo Regulamento (CE) n.º 1013/2006 do Parlamento Europeu e do Conselho, de 14 de Junho de 2006, relativo a transferências de resíduos ([^37^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#E0037)), e pela legislação relativa ao transporte de mercadorias perigosas;
 
 b) Recolha de amostras representativas, salvo quando for inadequado, tanto quanto possível antes da descarga, para verificar a conformidade com as informações previstas no n.º 3, através da realização de controlos, e permitir às autoridades competentes identificar a natureza dos resíduos tratados.
 

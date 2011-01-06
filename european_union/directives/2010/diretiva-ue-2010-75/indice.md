@@ -198,80 +198,262 @@
 
 [Artigo 84.º — Destinatários](artigo-0084.md)
 
+## ANEXO I
+
+[Categorias de actividades referidas no artigo 10.º](anexo-i/categorias-de-actividades-referidas-no-artigo-10-o.md)
+
+[1. Indústrias do sector da energia](anexo-i/1-industrias-do-sector-da-energia.md)
+
+[2. Produção e transformação de metais](anexo-i/2-producao-e-transformacao-de-metais.md)
+
+[3. Indústria dos minérios](anexo-i/3-industria-dos-minerios.md)
+
+[4. Indústria química](anexo-i/4-industria-quimica.md)
+
+[5. Gestão de resíduos](anexo-i/5-gestao-de-residuos.md)
+
+[6. Outras actividades](anexo-i/6-outras-actividades.md)
+
+## ANEXO II
+
+### Lista das substâncias poluentes
+
+[ATMOSFERA](anexo-ii/atmosfera.md)
+
+[ÁGUA](anexo-ii/agua.md)
+
+## ANEXO III
+
+[Critérios para a determinação das melhores técnicas disponíveis](anexo-iii/criterios-para-a-determinacao-das-melhores-tecnicas-disponiv.md)
+
+## ANEXO IV
+
+[Participação do público na tomada de decisões](anexo-iv/participacao-do-publico-na-tomada-de-decisoes.md)
+
+## ANEXO V
+
+### Disposições técnicas relacionadas com as instalações de combustão
+
+### PARTE 1
+
+[Valores-limite de emissão para as instalações de combustão a que se refere o n.º 2 do artigo 30.º](anexo-v/valores-limite-de-emissao-para-as-instalacoes-de-combustao-a.md)
+
+### PARTE 2
+
+[Valores-limite de emissão para as instalações de combustão a que se refere o n.º 3 do artigo 30.º](anexo-v/valores-limite-de-emissao-para-as-instalacoes-de-combustao-a-2.md)
+
+### PARTE 3
+
+[Monitorização das emissões](anexo-v/monitorizacao-das-emissoes.md)
+
+### PARTE 4
+
+[Avaliação do cumprimento de valores-limite de emissão](anexo-v/avaliacao-do-cumprimento-de-valores-limite-de-emissao.md)
+
+### PARTE 5
+
+[Taxa mínima de dessulfurização](anexo-v/taxa-minima-de-dessulfurizacao.md)
+
+### PARTE 6
+
+[Cumprimento da taxa de dessulfurização](anexo-v/cumprimento-da-taxa-de-dessulfurizacao.md)
+
+### PARTE 7
+
+[Os valores-limite médios de emissão (mg/Nm^3^) de SO2 para instalações de combustão equipadas com fornos mistos a funcionar em refinarias](anexo-v/os-valores-limite-medios-de-emissao-mg-nm-3-de-so2-para-inst.md)
+
+## ANEXO VI
+
+### Disposições técnicas relacionadas com as instalações de incineração e co-incineração de resíduos
+
+### PARTE 1
+
+[Definições](anexo-vi/definicoes.md)
+
+### PARTE 2
+
+[Factores de equivalência para dibenzo-p-dioxinas e dibenzofuranos](anexo-vi/factores-de-equivalencia-para-dibenzo-p-dioxinas-e-dibenzofu.md)
+
+### PARTE 3
+
+[Valores-limite de emissão para a atmosfera das instalações de incineração de resíduos](anexo-vi/valores-limite-de-emissao-para-a-atmosfera-das-instalacoes-d.md)
+
+### PARTE 4
+
+[Determinação dos valores-limite de emissão para a atmosfera respeitantes à co-incineração de resíduos](anexo-vi/determinacao-dos-valores-limite-de-emissao-para-a-atmosfera.md)
+
+### PARTE 5
+
+[Valores-limite de emissão para as descargas de águas residuais provenientes da depuração de gases residuais](anexo-vi/valores-limite-de-emissao-para-as-descargas-de-aguas-residua.md)
+
+### PARTE 6
+
+### Monitorização das emissões
+
+[1. Técnicas de medição](anexo-vi/1-tecnicas-de-medicao.md)
+
+[2. Medições relacionadas com as substâncias poluentes atmosféricas](anexo-vi/2-medicoes-relacionadas-com-as-substancias-poluentes-atmosfe.md)
+
+[3. Medições relacionadas com as substâncias poluentes da água](anexo-vi/3-medicoes-relacionadas-com-as-substancias-poluentes-da-agua.md)
+
+### PARTE 7
+
+[Fórmula para calcular a concentração de emissões](anexo-vi/formula-para-calcular-a-concentracao-de-emissoes.md)
+
+### PARTE 8
+
+### Avaliação do cumprimento dos valores-limite de emissão
+
+[1. Valores-limite de emissão para a atmosfera](anexo-vi/1-valores-limite-de-emissao-para-a-atmosfera.md)
+
+[2. Valores-limite de emissão para a água](anexo-vi/2-valores-limite-de-emissao-para-a-agua.md)
+
+## ANEXO VII
+
+### Disposições técnicas relativas às instalações e actividades que usam solventes orgânicos
+
+### PARTE 1
+
+[Actividades](anexo-vii/actividades.md)
+
+### PARTE 2
+
+[Limiares e valores-limite de emissão](anexo-vii/limiares-e-valores-limite-de-emissao.md)
+
+### PARTE 3
+
+[Valores-limite de emissão para as instalações da indústria de revestimento de veículos](anexo-vii/valores-limite-de-emissao-para-as-instalacoes-da-industria-d.md)
+
+### PARTE 4
+
+[Valores-limite de emissão para os compostos orgânicos voláteis acompanhados de frases de risco específicas](anexo-vii/valores-limite-de-emissao-para-os-compostos-organicos-volate.md)
+
+### PARTE 5
+
+[Plano de redução das emissões](anexo-vii/plano-de-reducao-das-emissoes.md)
+
+### PARTE 6
+
+[Monitorização das emissões](anexo-vii/monitorizacao-das-emissoes.md)
+
+### PARTE 7
+
+### Plano de gestão de solventes
+
+[1. Princípios](anexo-vii/1-principios.md)
+
+[2. Definições](anexo-vii/2-definicoes.md)
+
+### PARTE 8
+
+[Avaliação do cumprimento dos valores-limite de emissão nos gases residuais](anexo-vii/avaliacao-do-cumprimento-dos-valores-limite-de-emissao-nos-g.md)
+
+## ANEXO VIII
+
+### Disposições técnicas para as instalações que produzem dióxido de titânio
+
+### PARTE 1
+
+[Valores-limite de emissão para a água](anexo-viii/valores-limite-de-emissao-para-a-agua.md)
+
+### PARTE 2
+
+[Valores-limite de emissão para a atmosfera](anexo-viii/valores-limite-de-emissao-para-a-atmosfera.md)
+
+### PARTE 3
+
+[Monitorização das emissões](anexo-viii/monitorizacao-das-emissoes.md)
+
+## ANEXO IX
+
+[PARTE A](anexo-ix/parte-a.md)
+
+[PARTE B](anexo-ix/parte-b.md)
+
+## ANEXO X
+
+[Tabela de correspondência](anexo-x/tabela-de-correspondencia.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntc1-L_2010334PT.01001701-E0001) [JO C 182 de 4.8.2009, p. 46](http://publications.europa.eu/resource/oj/JOC_2009_182_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0001)) JO C 182 de 4.8.2009, p. 46.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntc2-L_2010334PT.01001701-E0002) [JO C 325 de 19.12.2008, p. 60](http://publications.europa.eu/resource/oj/JOC_2008_325_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0002)) JO C 325 de 19.12.2008, p. 60.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntc3-L_2010334PT.01001701-E0003) Posição do Parlamento Europeu de 10 de Março 2009 ([JO C 87 E de 1.4.2010, p. 191](http://publications.europa.eu/resource/oj/JOC_2010_087_E_TOC)) e posição do Conselho em primeira leitura de 15 de Fevereiro de 2010 ([JO C 107 E de 27.4.2010, p. 1](http://publications.europa.eu/resource/oj/JOC_2010_107_E_TOC)). Posição do Parlamento Europeu de 7 de Julho de 2010 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 8 de Novembro de 2010.
+> ([^3^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0003)) Posição do Parlamento Europeu de 10 de Março 2009 (JO C 87 E de 1.4.2010, p. 191) e posição do Conselho em primeira leitura de 15 de Fevereiro de 2010 (JO C 107 E de 27.4.2010, p. 1). Posição do Parlamento Europeu de 7 de Julho de 2010 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 8 de Novembro de 2010.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntc4-L_2010334PT.01001701-E0004) [JO L 54 de 25.2.1978, p. 19](http://publications.europa.eu/resource/oj/JOL_1978_054_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0004)) JO L 54 de 25.2.1978, p. 19.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntc5-L_2010334PT.01001701-E0005) [JO L 378 de 31.12.1982, p. 1](http://publications.europa.eu/resource/oj/JOL_1982_378_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0005)) JO L 378 de 31.12.1982, p. 1.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntc6-L_2010334PT.01001701-E0006) [JO L 409 de 31.12.1992, p. 11](http://publications.europa.eu/resource/oj/JOL_1992_409_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0006)) JO L 409 de 31.12.1992, p. 11.
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntc7-L_2010334PT.01001701-E0007) [JO L 85 de 29.3.1999, p. 1](http://publications.europa.eu/resource/oj/JOL_1999_085_R_TOC).
+> ([^7^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0007)) JO L 85 de 29.3.1999, p. 1.
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntc8-L_2010334PT.01001701-E0008) [JO L 332 de 28.12.2000, p. 91](http://publications.europa.eu/resource/oj/JOL_2000_332_R_TOC).
+> ([^8^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0008)) JO L 332 de 28.12.2000, p. 91.
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntc9-L_2010334PT.01001701-E0009) [JO L 309 de 27.11.2001, p. 1](http://publications.europa.eu/resource/oj/JOL_2001_309_R_TOC).
+> ([^9^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0009)) JO L 309 de 27.11.2001, p. 1.
 
-> [(^10^)](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntc10-L_2010334PT.01001701-E0010) [JO L 24 de 29.1.2008, p. 8](http://publications.europa.eu/resource/oj/JOL_2008_024_R_TOC).
+> ([^10^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0010)) JO L 24 de 29.1.2008, p. 8.
 
-> [(^11^)](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntc11-L_2010334PT.01001701-E0011) [JO L 242 de 10.9.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_242_R_TOC).
+> ([^11^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0011)) JO L 242 de 10.9.2002, p. 1.
 
-> [(^12^)](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntc12-L_2010334PT.01001701-E0012) [JO L 275 de 25.10.2003, p. 32](http://publications.europa.eu/resource/oj/JOL_2003_275_R_TOC).
+> ([^12^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0012)) JO L 275 de 25.10.2003, p. 32.
 
-> [(^13^)](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntc13-L_2010334PT.01001701-E0013) [JO L 175 de 5.7.1985, p. 40](http://publications.europa.eu/resource/oj/JOL_1985_175_R_TOC).
+> ([^13^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0013)) JO L 175 de 5.7.1985, p. 40.
 
-> [(^14^)](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntc14-L_2010334PT.01001701-E0014) [JO L 10 de 14.1.1997, p. 13](http://publications.europa.eu/resource/oj/JOL_1997_010_R_TOC).
+> ([^14^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0014)) JO L 10 de 14.1.1997, p. 13.
 
-> [(^15^)](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntc15-L_2010334PT.01001701-E0015) [JO L 124 de 17.5.2005, p. 4](http://publications.europa.eu/resource/oj/JOL_2005_124_R_TOC).
+> ([^15^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0015)) JO L 124 de 17.5.2005, p. 4.
 
-> [(^16^)](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntc16-L_2010334PT.01001701-E0016) [JO L 309 de 27.11.2001, p. 22](http://publications.europa.eu/resource/oj/JOL_2001_309_R_TOC).
+> ([^16^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0016)) JO L 309 de 27.11.2001, p. 22.
 
-> [(^17^)](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntc17-L_2010334PT.01001701-E0017) [JO L 33 de 4.2.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_033_R_TOC).
+> ([^17^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0017)) JO L 33 de 4.2.2006, p. 1.
 
-> [(^18^)](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntc18-L_2010334PT.01001701-E0018) [JO L 184 de 17.7.1999, p. 23](http://publications.europa.eu/resource/oj/JOL_1999_184_R_TOC).
+> ([^18^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0018)) JO L 184 de 17.7.1999, p. 23.
 
-> [(^19^)](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntc19-L_2010334PT.01001701-E0019) [JO C 321 de 31.12.2003, p. 1](http://publications.europa.eu/resource/oj/JOC_2003_321_R_TOC).
+> ([^19^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0019)) JO C 321 de 31.12.2003, p. 1.
 
-> [(^20^)](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntc20-L_2010334PT.01001701-E0020) [JO L 159 de 29.6.1996, p. 1](http://publications.europa.eu/resource/oj/JOL_1996_159_R_TOC).
+> ([^20^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0020)) JO L 159 de 29.6.1996, p. 1.
 
-> [(^21^)](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntc21-L_2010334PT.01001701-E0021) [JO L 125 de 21.5.2009, p. 75](http://publications.europa.eu/resource/oj/JOL_2009_125_R_TOC).
+> ([^21^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0021)) JO L 125 de 21.5.2009, p. 75.
 
-> [(^22^)](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntc22-L_2010334PT.01001701-E0022) [JO L 106 de 17.4.2001, p. 1](http://publications.europa.eu/resource/oj/JOL_2001_106_R_TOC).
+> ([^22^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0022)) JO L 106 de 17.4.2001, p. 1.
 
-> [(^23^)](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntc23-L_2010334PT.01001701-E0023) [JO L 353 de 31.12.2008, p. 1](http://publications.europa.eu/resource/oj/JOL_2008_353_R_TOC).
+> ([^23^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0023)) JO L 353 de 31.12.2008, p. 1.
 
-> [(^24^)](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntc24-L_2010334PT.01001701-E0024) [JO L 327 de 22.12.2000, p. 1](http://publications.europa.eu/resource/oj/JOL_2000_327_R_TOC).
+> ([^24^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0024)) JO L 327 de 22.12.2000, p. 1.
 
-> [(^25^)](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntc25-L_2010334PT.01001701-E0025) [JO L 303 de 31.10.1990, p. 6](http://publications.europa.eu/resource/oj/JOL_1990_303_R_TOC).
+> ([^25^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0025)) JO L 303 de 31.10.1990, p. 6.
 
-> [(^26^)](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntc26-L_2010334PT.01001701-E0026) [JO L 176 de 15.7.2003, p. 37](http://publications.europa.eu/resource/oj/JOL_2003_176_R_TOC).
+> ([^26^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0026)) JO L 176 de 15.7.2003, p. 37.
 
-> [(^27^)](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntc27-L_2010334PT.01001701-E0027) [JO L 312 de 22.11.2008, p. 3](http://publications.europa.eu/resource/oj/JOL_2008_312_R_TOC).
+> ([^27^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0027)) JO L 312 de 22.11.2008, p. 3.
 
-> [(^28^)](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntc28-L_2010334PT.01001701-E0028) Decisão 2000/532/CE da Comissão, de 3 de Maio de 2000, que substitui a Decisão 94/3/CE, que estabelece uma lista de resíduos em conformidade com a alínea a) do artigo 1.º da Directiva 75/442/CEE do Conselho relativa aos resíduos, e Decisão 94/904/CE do Conselho, que estabelece uma lista de resíduos perigosos em conformidade com o n.º 4 do artigo 1.º da Directiva 91/689/CEE do Conselho relativa aos resíduos perigosos ([JO L 226 de 6.9.2000, p. 3](http://publications.europa.eu/resource/oj/JOL_2000_226_R_TOC)).
+> ([^28^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0028)) Decisão 2000/532/CE da Comissão, de 3 de Maio de 2000, que substitui a Decisão 94/3/CE, que estabelece uma lista de resíduos em conformidade com a alínea a) do artigo 1.º da Directiva 75/442/CEE do Conselho relativa aos resíduos, e Decisão 94/904/CE do Conselho, que estabelece uma lista de resíduos perigosos em conformidade com o n.º 4 do artigo 1.º da Directiva 91/689/CEE do Conselho relativa aos resíduos perigosos (JO L 226 de 6.9.2000, p. 3).
 
-> [(^29^)](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntc29-L_2010334PT.01001701-E0029) [JO L 143 de 30.4.2004, p. 87](http://publications.europa.eu/resource/oj/JOL_2004_143_R_TOC).
+> ([^29^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0029)) JO L 143 de 30.4.2004, p. 87.
 
-> [(^30^)](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntc30-L_2010334PT.01001701-E0030) [JO L 143 de 30.4.2004, p. 56](http://publications.europa.eu/resource/oj/JOL_2004_143_R_TOC).
+> ([^30^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0030)) JO L 143 de 30.4.2004, p. 56.
 
-> [(^31^)](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntc31-L_2010334PT.01001701-E0031) [JO L 372 de 27.12.2006, p. 19](http://publications.europa.eu/resource/oj/JOL_2006_372_R_TOC).
+> ([^31^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0031)) JO L 372 de 27.12.2006, p. 19.
 
-> [(^32^)](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntc32-L_2010334PT.01001701-E0032) Regulamento (CE) n.º 1221/2009 do Parlamento Europeu e do Conselho, de 25 de Novembro de 2009, que permite a participação voluntária de organizações num sistema comunitário de ecogestão e auditoria (EMAS) ([JO L 342 de 22.12.2009, p. 1](http://publications.europa.eu/resource/oj/JOL_2009_342_R_TOC)).
+> ([^32^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0032)) Regulamento (CE) n.º 1221/2009 do Parlamento Europeu e do Conselho, de 25 de Novembro de 2009, que permite a participação voluntária de organizações num sistema comunitário de ecogestão e auditoria (EMAS) (JO L 342 de 22.12.2009, p. 1).
 
-> [(^33^)](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntc33-L_2010334PT.01001701-E0033) [JO L 41 de 14.2.2003, p. 26](http://publications.europa.eu/resource/oj/JOL_2003_041_R_TOC).
+> ([^33^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0033)) JO L 41 de 14.2.2003, p. 26.
 
-> [(^34^)](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntc34-L_2010334PT.01001701-E0034) [JO L 140 de 5.6.2009, p. 114](http://publications.europa.eu/resource/oj/JOL_2009_140_R_TOC).
+> ([^34^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0034)) JO L 140 de 5.6.2009, p. 114.
 
-> [(^35^)](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntc35-L_2010334PT.01001701-E0035) [JO L 273 de 10.10.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_273_R_TOC).
+> ([^35^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0035)) JO L 273 de 10.10.2002, p. 1.
 
-> [(^36^)](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntc36-L_2010334PT.01001701-E0036) [JO L 121 de 11.5.1999, p. 13](http://publications.europa.eu/resource/oj/JOL_1999_121_R_TOC).
+> ([^36^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0036)) JO L 121 de 11.5.1999, p. 13.
 
-> [(^37^)](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntc37-L_2010334PT.01001701-E0037) [JO L 190 de 12.7.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_190_R_TOC).
+> ([^37^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0037)) JO L 190 de 12.7.2006, p. 1.
 
-> [(^38^)](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntc38-L_2010334PT.01001701-E0038) [JO L 396 de 30.12.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_396_R_TOC).
+> ([^38^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0038)) JO L 396 de 30.12.2006, p. 1.
+
+> ([^39^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0039)) JO L 135 de 30.5.1991, p. 40.
+
+> ([^40^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0040)) JO L 182 de 16.7.1999, p. 1.
+
+> ([^41^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#src.E0050)) JO L 263 de 9.10.2007, p. 1.

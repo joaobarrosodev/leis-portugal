@@ -12,7 +12,7 @@
 
 a) 31 de Dezembro de 2015, relativamente às instalações de combustão a que se refere o n.º 2 do artigo 30.º;
 
-b) 7 de Janeiro de 2013, relativamente às instalações de combustão a que se refere o n.º 3 do artigo 30.º.
+b) 6 de janeiro de 2013, relativamente às instalações de combustão a que se refere o n.º 3 do artigo 30.º.
 
 6. O ponto 3.2 da parte 4 do anexo VI é aplicável em relação às instalações de combustão que co-incineram resíduos a partir de:
 

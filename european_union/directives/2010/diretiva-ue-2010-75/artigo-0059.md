@@ -20,7 +20,7 @@ Os Estados-Membros apresentam à Comissão, nos termos do n.º 1 do artigo 72.º
 
 a) No que respeita às substâncias abrangidas pelo n.º 5, obedecer, em relação a cada actividade, aos requisitos constantes do mesmo número;
 
-b) No que respeita às restantes substâncias: i) em relação a cada actividade, respeitar os requisitos constantes do n.º 1, ou ii) ter emissões totais de compostos orgânicos voláteis que não excedam as que resultariam da aplicação do disposto na subalínea i).
+b) No que respeita às restantes substâncias:
 
 i) em relação a cada actividade, respeitar os requisitos constantes do n.º 1, ou
 

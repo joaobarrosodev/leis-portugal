@@ -32,7 +32,7 @@ a) O impacto potencial e efectivo das instalações em causa na saúde humana e 
 
 b) O historial do cumprimento das condições de licenciamento;
 
-c) A participação do operador no sistema de eco-gestão e auditoria da União (EMAS), em conformidade com o Regulamento (CE) n.º 1221/2009 [([^32])](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntr32-L_2010334PT.01001701-E0032).
+c) A participação do operador no sistema de eco-gestão e auditoria da União (EMAS), em conformidade com o Regulamento (CE) n.º 1221/2009 ([^32^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#E0032)).
 
 A Comissão pode aprovar orientações relativas aos critérios para a apreciação dos riscos ambientais.
 
@@ -40,6 +40,6 @@ A Comissão pode aprovar orientações relativas aos critérios para a apreciaç
 
 6. Na sequência de cada visita no local, a autoridade competente elabora um relatório em que se descrevam as constatações pertinentes feitas no que respeita à conformidade da instalação com os requisitos da licença e se apresentem conclusões sobre a necessidade de tomar outras medidas.
 
-O relatório é comunicado ao operador em causa no prazo de dois meses a contar da realização da visita no local. O relatório é colocado à disposição do público pela autoridade competente nos termos da Directiva 2003/4/CE do Parlamento Europeu e do Conselho, de 28 de Janeiro de 2003, relativa ao acesso do público às informações ambientais [([^33])](http://publications.europa.eu/resource/cellar/c7191b72-4e07-4712-86d6-d3ae5e4f0082.0006.02/DOC_1#ntr33-L_2010334PT.01001701-E0033), no prazo de quatro meses após a realização da visita no local.
+O relatório é comunicado ao operador em causa no prazo de dois meses a contar da realização da visita no local. O relatório é colocado à disposição do público pela autoridade competente nos termos da Directiva 2003/4/CE do Parlamento Europeu e do Conselho, de 28 de Janeiro de 2003, relativa ao acesso do público às informações ambientais ([^33^](http://publications.europa.eu/resource/cellar/ed51596d-0659-4f28-8b13-92061786abac.0018.03/DOC_9#E0033)), no prazo de quatro meses após a realização da visita no local.
 
 Sem prejuízo do disposto no n.º 2 do artigo 8.º, a autoridade competente assegura que o operador tome todas as medidas necessárias identificadas no relatório num prazo razoável.
