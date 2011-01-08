@@ -12,8 +12,8 @@
 | DK | Dinamarca | Danmarks Tekniske Universitet, Veterinærinstituttet Afdeling for Virologi, Lindholm Danish Technical University, Veterinary Institute, Department of Virology, Lindholm | Dinamarca Finlândia Suécia |
 | EL | Grécia | Ινστιτούτο αφθώδους πυρετού, Αγία Παρασκευή Αττικής | Grécia |
 | ES | Espanha | Laboratorio Central de Sanidad Animal, Madrid | Espanha |
-| [▼M5](http://publications.europa.eu/resource/celex/32009D0869) |  |  |  |
-| FR | França | Agence française de sécurité sanitaire des aliments (AFSSA), Laboratoire d’études et de recherches en pathologie animale et zoonoses, Maisons-Alfort | França |
+| [▼M7](http://publications.europa.eu/resource/celex/32011D0007) |  |  |  |
+| FR | França | Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES), Laboratoire de santé animale de Maisons-Alfort | França |
 | [▼M4](http://publications.europa.eu/resource/celex/32008D0339) |  |  |  |
 | HU | Hungria | Országos Állategészségügyi Intézet (OÁI), Budapest | Hungria |
 | IT | Itália | Istituto zooprofilattico sperimentale della Lombardia e dell'Emilia-Romagna, Brescia | Itália Chipre |
