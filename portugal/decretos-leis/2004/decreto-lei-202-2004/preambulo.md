@@ -12,6 +12,8 @@ Assim:
 
 No desenvolvimento do regime jurídico estabelecido pela Lei n.º 173/99, de 21 de Setembro, e nos termos da alínea c) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 2/2011 - Diário da República n.º 4/2011, Série I de 2011-01-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2011-485605), em vigor a partir de 2011-01-10
+
 > Alterado pelo/a [Decreto-Lei n.º 9/2009 - Diário da República n.º 6/2009, Série I de 2009-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2009-396926), em vigor a partir de 2009-01-14
 
 > Alterado pelo/a Artigo 82.º do/a [Decreto-Lei n.º 214/2008 - Diário da República n.º 218/2008, Série I de 2008-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-2008-439393), em vigor a partir de 2009-02-08

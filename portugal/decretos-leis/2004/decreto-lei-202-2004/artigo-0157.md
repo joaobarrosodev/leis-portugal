@@ -18,6 +18,8 @@ f) Um representante da DGRF sem direito a voto;
 
 g) Um representante do ICN, no caso da área do município abranger áreas classificadas, sem direito a voto.
 
-3 - A composição de cada conselho é fixada por despacho do Ministro da Agricultura, Desenvolvimento Rural e Pescas.
+3 - A composição de cada conselho é fixada por despacho do membro do Governo responsável pelas áreas da agricultura e do desenvolvimento rural.
 
 4 - A duração do mandato dos membros destes conselhos é de quatro anos.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 2/2011 - Diário da República n.º 4/2011, Série I de 2011-01-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2011-485605), em vigor a partir de 2011-01-10

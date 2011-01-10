@@ -8,7 +8,7 @@ b) O exercício da caça em local que não seja permitido;
 
 c) Efectuar repovoamentos, reforços cinegéticos e largadas fora das condições previstas no artigo 5.º;
 
-d) A violação dos critérios de proporcionalidade no acesso dos caçadores às ZCN e ZCM fixados nas respectivas portarias de constituição de ZCM e nas portarias de transferência de gestão de ZCN e do disposto na alínea e) do artigo 19.º;
+d) A violação dos critérios de proporcionalidade no acesso dos caçadores às ZCN e ZCM fixados nos respectivos despachos de constituição de ZCM e nos despachos de transferência de gestão de ZCN e do disposto na alínea e) do artigo 19.º;
 
 e) O não cumprimento pelas respectivas entidades gestoras de ZCN e ZCM das obrigações constantes nas alíneas f) e i) do artigo 19.º;
 
@@ -103,5 +103,7 @@ f) De (euro) 500 a (euro) 3700, no caso das alíneas a), b), c), f), i), o), bb)
 3 - No caso de se tratar de pessoas colectivas, o montante máximo das coimas definidas nas alíneas a), b), c), d) e e) do número anterior é de (euro) 22400.
 
 4 - A tentativa e a negligência são puníveis.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 2/2011 - Diário da República n.º 4/2011, Série I de 2011-01-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2011-485605), em vigor a partir de 2011-01-10
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29

@@ -20,8 +20,10 @@ d) Verificar o cumprimento cabal das obrigações previstas no artigo 19.º
 
 6 - Sem prejuízo da aplicação de outras sanções previstas na lei, o incumprimento das obrigações das entidades gestoras de ZCM pode constituir causa de suspensão do exercício da caça, a determinar por despacho do director-geral dos Recursos Florestais, que estabelece o prazo para a supressão da falta que a determinou.
 
-7 - A extinção da zona de caça é determinada por portaria do Ministro da Agricultura, Desenvolvimento Rural e Pescas.
+7 - A extinção da zona de caça é determinada por despacho do membro do Governo responsável pelas áreas da agricultura e do desenvolvimento rural.
 
-8 - Sempre que as entidades gestoras requeiram atempadamente a renovação e os processos não tenham ficado concluídos até ao termo da transferência de gestão, fica suspenso o exercício da caça até à publicação da portaria de renovação, pelo prazo máximo de seis meses.
+8 - Sempre que as entidades gestoras requeiram atempadamente a renovação e os processos não tenham ficado concluídos até ao termo da transferência de gestão, fica suspenso o exercício da caça até à publicação do despacho de renovação, pelo prazo máximo de seis meses.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 2/2011 - Diário da República n.º 4/2011, Série I de 2011-01-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2011-485605), em vigor a partir de 2011-01-10
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29

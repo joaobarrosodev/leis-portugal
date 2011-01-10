@@ -104,7 +104,7 @@
 
 [Artigo 40.º — Decisão final](artigo-0040.md)
 
-[Artigo 41.º — Conteúdo da portaria de concessão](artigo-0041.md)
+[Artigo 41.º — Conteúdo do despacho de concessão](artigo-0041.md)
 
 [Artigo 42.º — Obrigações dos titulares de zonas de caça](artigo-0042.md)
 
@@ -411,6 +411,8 @@
 [Artigo 168.º — Informação](artigo-0168.md)
 
 [Artigo 169.º — Regiões Autónomas](artigo-0169.md)
+
+[Artigo 169.º-A — Publicação de despachos sobre matéria cinegética](artigo-0169-a.md)
 
 [Artigo 170.º — Revogação](artigo-0170.md)
 
