@@ -1,0 +1,11 @@
+# Decreto-Lei n.º 5/2011
+
+[Diploma](preambulo.md)
+
+[Artigo 1.º — Objecto e âmbito](artigo-0001.md)
+
+[Artigo 2.º — Deveres dos produtores de centrais de biomassa florestal](artigo-0002.md)
+
+[Artigo 3.º — Incentivo à exploração de centrais de biomassa florestal](artigo-0003.md)
+
+[Artigo 4.º — Entrada em vigor](artigo-0004.md)
