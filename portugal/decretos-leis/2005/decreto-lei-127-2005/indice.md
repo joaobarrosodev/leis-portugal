@@ -34,6 +34,8 @@
 
 [Artigo 12.º — Alteração e extinção das zonas de intervenção florestal](artigo-0012.md)
 
+[Artigo 12.º-A — Publicidade dos actos](artigo-0012-a.md)
+
 ### Capítulo III — Funcionamento das zonas de intervenção florestal
 
 [Artigo 13.º — Gestão das zonas de intervenção florestal](artigo-0013.md)
