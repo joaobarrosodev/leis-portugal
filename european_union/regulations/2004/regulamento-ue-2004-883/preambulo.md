@@ -8,17 +8,17 @@ O PARLAMENTO EUROPEU E O CONSELHO DA UNIÃO EUROPEIA,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia, e, nomeadamente, os seus artigos 42.º e 308.º,
 
-Tendo em conta a proposta da Comissão, apresentada após consulta aos parceiros sociais e à Comissão Administrativa para a Segurança Social dos Trabalhadores Migrantes ([^1^](http://publications.europa.eu/resource/cellar/a6c029a1-a0f9-4215-9d0b-337a96234594.0018.03/DOC_1#E0001)),
+Tendo em conta a proposta da Comissão, apresentada após consulta aos parceiros sociais e à Comissão Administrativa para a Segurança Social dos Trabalhadores Migrantes ([^1^](http://publications.europa.eu/resource/cellar/55b0cd39-2c4e-465b-9d0d-a460a0abfdf2.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social Europeu ([^2^](http://publications.europa.eu/resource/cellar/a6c029a1-a0f9-4215-9d0b-337a96234594.0018.03/DOC_1#E0002)),
+Tendo em conta o parecer do Comité Económico e Social Europeu ([^2^](http://publications.europa.eu/resource/cellar/55b0cd39-2c4e-465b-9d0d-a460a0abfdf2.0018.03/DOC_1#E0002)),
 
-Deliberando nos termos do artigo 251.º do Tratado ([^3^](http://publications.europa.eu/resource/cellar/a6c029a1-a0f9-4215-9d0b-337a96234594.0018.03/DOC_1#E0003)),
+Deliberando nos termos do artigo 251.º do Tratado ([^3^](http://publications.europa.eu/resource/cellar/55b0cd39-2c4e-465b-9d0d-a460a0abfdf2.0018.03/DOC_1#E0003)),
 
 (1) As regras de coordenação dos sistemas nacionais de segurança social inscrevem-se no âmbito da livre circulação de pessoas e devem contribuir para a melhoria do seu nível de vida e das suas condições de emprego.
 
 (2) O Tratado não estabelece outros poderes além dos do artigo 308.º para a adopção de medidas adequadas em matéria de segurança social para pessoas que não sejam trabalhadores por conta de outrem.
 
-(3) O Regulamento (CEE) n.º 1408/71 do Conselho, de 14 de Junho de 1971, relativo à aplicação dos regimes de segurança social aos trabalhadores assalariados, aos trabalhadores não assalariados e aos membros das suas famílias que se deslocam no interior da Comunidade ([^4^](http://publications.europa.eu/resource/cellar/a6c029a1-a0f9-4215-9d0b-337a96234594.0018.03/DOC_1#E0004)), foi alterado e actualizado em numerosas ocasiões, a fim de ter em conta não só a evolução verificada a nível comunitário, nomeadamente os acórdãos do Tribunal de Justiça, mas também as alterações introduzidas nas legislações a nível nacional. Esses factores contribuíram para tornar complexas e extensas as regras comunitárias de coordenação. Por conseguinte, a substituição dessas regras por outras mais modernas e simplificadas é essencial para alcançar o objectivo da livre circulação de pessoas.
+(3) O Regulamento (CEE) n.º 1408/71 do Conselho, de 14 de Junho de 1971, relativo à aplicação dos regimes de segurança social aos trabalhadores assalariados, aos trabalhadores não assalariados e aos membros das suas famílias que se deslocam no interior da Comunidade ([^4^](http://publications.europa.eu/resource/cellar/55b0cd39-2c4e-465b-9d0d-a460a0abfdf2.0018.03/DOC_1#E0004)), foi alterado e actualizado em numerosas ocasiões, a fim de ter em conta não só a evolução verificada a nível comunitário, nomeadamente os acórdãos do Tribunal de Justiça, mas também as alterações introduzidas nas legislações a nível nacional. Esses factores contribuíram para tornar complexas e extensas as regras comunitárias de coordenação. Por conseguinte, a substituição dessas regras por outras mais modernas e simplificadas é essencial para alcançar o objectivo da livre circulação de pessoas.
 
 (4) É necessário respeitar as características próprias das legislações nacionais de segurança social e elaborar unicamente um sistema de coordenação.
 

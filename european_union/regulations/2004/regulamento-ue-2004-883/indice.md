@@ -332,7 +332,9 @@
 
 ## ANEXO II
 
-### DISPOSIÇÕES DE CONVENÇÕES MANTIDAS EM VIGOR E, CONFORME O CASO, LIMITADAS ÀS PESSOAS ABRANGIDAS POR ESSAS CONVENÇÕES (n.º 1 do artigo 8.O)
+### DISPOSIÇÕES DE CONVENÇÕES MANTIDAS EM VIGOR E, CONFORME O CASO, LIMITADAS ÀS PESSOAS ABRANGIDAS POR ESSAS CONVENÇÕES
+
+### (n.º 1 do artigo 8.O)
 
 [Observações gerais](anexo-ii/observacoes-gerais.md)
 
@@ -456,7 +458,9 @@
 
 ## ANEXO VIII
 
-### CASOS EM QUE O CÁLCULO PROPORCIONAL NÃO É EFECTUADO OU NÃO É APLICÁVEL (n.^os^ 4 e 5 do artigo 52.º)
+### CASOS EM QUE O CÁLCULO PROPORCIONAL NÃO É EFECTUADO OU NÃO É APLICÁVEL
+
+### (n.^os^ 4 e 5 do artigo 52.º)
 
 ### Parte I: Casos em que o cálculo proporcional não é efectuado nos termos do n.º 4 do artigo 52.º
 
@@ -499,6 +503,8 @@
 [ÁUSTRIA](anexo-viii/austria-2.md)
 
 [POLÓNIA](anexo-viii/polonia-2.md)
+
+[PORTUGAL](anexo-viii/portugal-2.md)
 
 [ESLOVÉNIA](anexo-viii/eslovenia.md)
 
@@ -558,7 +564,9 @@
 
 ## ANEXO X
 
-### PRESTAÇÕES PECUNIÁRIAS ESPECIAIS DE CARÁCTER NÃO CONTRIBUTIVO [alínea c) do n.º 2 do artigo 70.º]
+### PRESTAÇÕES PECUNIÁRIAS ESPECIAIS DE CARÁCTER NÃO CONTRIBUTIVO
+
+### [alínea c) do n.º 2 do artigo 70.º]
 
 [BÉLGICA](anexo-x/belgica.md)
 
@@ -652,20 +660,20 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/a6c029a1-a0f9-4215-9d0b-337a96234594.0018.03/DOC_1#src.E0001)) JO C 38 de 12.2.1999, p. 10.
+> ([^1^](http://publications.europa.eu/resource/cellar/55b0cd39-2c4e-465b-9d0d-a460a0abfdf2.0018.03/DOC_1#src.E0001)) JO C 38 de 12.2.1999, p. 10.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/a6c029a1-a0f9-4215-9d0b-337a96234594.0018.03/DOC_1#src.E0002)) JO C 75 de 15.3.2000, p. 29.
+> ([^2^](http://publications.europa.eu/resource/cellar/55b0cd39-2c4e-465b-9d0d-a460a0abfdf2.0018.03/DOC_1#src.E0002)) JO C 75 de 15.3.2000, p. 29.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/a6c029a1-a0f9-4215-9d0b-337a96234594.0018.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 3 de Setembro de 2003 (ainda não publicado no Jornal Oficial), posição comum do Conselho de 26 de Janeiro de 2004 (JO C 79 E de 30.3.2004, p. 15) e posição do Parlamento Europeu de 20 de Abril de 2004 (ainda não publicada no Jornal Oficial). Decisão do Conselho de 26 de Abril de 2004.
+> ([^3^](http://publications.europa.eu/resource/cellar/55b0cd39-2c4e-465b-9d0d-a460a0abfdf2.0018.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 3 de Setembro de 2003 (ainda não publicado no Jornal Oficial), posição comum do Conselho de 26 de Janeiro de 2004 (JO C 79 E de 30.3.2004, p. 15) e posição do Parlamento Europeu de 20 de Abril de 2004 (ainda não publicada no Jornal Oficial). Decisão do Conselho de 26 de Abril de 2004.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/a6c029a1-a0f9-4215-9d0b-337a96234594.0018.03/DOC_1#src.E0004)) JO L 149 de 5.7.1971, p. 2. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 631/2004 do Parlamento Europeu e do Conselho (JO L 100 de 6.4.2004, p. 1).
+> ([^4^](http://publications.europa.eu/resource/cellar/55b0cd39-2c4e-465b-9d0d-a460a0abfdf2.0018.03/DOC_1#src.E0004)) JO L 149 de 5.7.1971, p. 2. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 631/2004 do Parlamento Europeu e do Conselho (JO L 100 de 6.4.2004, p. 1).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/a6c029a1-a0f9-4215-9d0b-337a96234594.0018.03/DOC_1#src.E0005)) JO L 124 de 20.5.2003, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/55b0cd39-2c4e-465b-9d0d-a460a0abfdf2.0018.03/DOC_1#src.E0005)) JO L 124 de 20.5.2003, p. 1.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/a6c029a1-a0f9-4215-9d0b-337a96234594.0018.03/DOC_1#src.E0006)) JO L 160 de 20.6.1985, p. 7.
+> ([^6^](http://publications.europa.eu/resource/cellar/55b0cd39-2c4e-465b-9d0d-a460a0abfdf2.0018.03/DOC_1#src.E0006)) JO L 160 de 20.6.1985, p. 7.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/a6c029a1-a0f9-4215-9d0b-337a96234594.0018.03/DOC_1#src.E0007)) JO L 1 de 3.1.1994, p. 1.
+> ([^7^](http://publications.europa.eu/resource/cellar/55b0cd39-2c4e-465b-9d0d-a460a0abfdf2.0018.03/DOC_1#src.E0007)) JO L 1 de 3.1.1994, p. 1.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/a6c029a1-a0f9-4215-9d0b-337a96234594.0018.03/DOC_1#src.E0008)) JO L 114 de 30.4.2002, p. 76. Acordo com a última redacção que lhe foi dada pela Decisão n.º 2/2003 do Comité UE-Suíça (JO L 187 de 26.7.2003, p. 55).
+> ([^8^](http://publications.europa.eu/resource/cellar/55b0cd39-2c4e-465b-9d0d-a460a0abfdf2.0018.03/DOC_1#src.E0008)) JO L 114 de 30.4.2002, p. 76. Acordo com a última redacção que lhe foi dada pela Decisão n.º 2/2003 do Comité UE-Suíça (JO L 187 de 26.7.2003, p. 55).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/a6c029a1-a0f9-4215-9d0b-337a96234594.0018.03/DOC_1#src.E0009)) JO L 209 de 25.7.1998, p. 46.
+> ([^9^](http://publications.europa.eu/resource/cellar/55b0cd39-2c4e-465b-9d0d-a460a0abfdf2.0018.03/DOC_1#src.E0009)) JO L 209 de 25.7.1998, p. 46.

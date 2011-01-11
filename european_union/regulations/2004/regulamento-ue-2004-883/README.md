@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2010-05-01 | leis-portugal (ato por identificar) |
+| 2011-01-11 | Regulamento (UE) n. o 1244/2010 |

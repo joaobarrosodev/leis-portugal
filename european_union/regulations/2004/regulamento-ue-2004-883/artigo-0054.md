@@ -12,4 +12,4 @@ i) quer com uma prestação do mesmo tipo, salvo se tiver sido celebrado um acor
 
 ii) quer com uma prestação referida na alínea a).
 
-As prestações e os acordos referidos nas alíneas a) e b) são enumerados no anexo IX.
+2. As prestações e os acordos referidos nas alíneas a) e b) são enumerados no anexo IX.

@@ -4,4 +4,4 @@
 
 2. Os familiares de um trabalhador fronteiriço têm direito a prestações em espécie durante a sua estada no Estado-Membro competente.
 
-No entanto, se o Estado-Membro competente constar da lista do anexo III, os familiares de um trabalhador fronteiriço que residam no mesmo Estado-Membro que este só terão direito a prestações em espécie nas condições previstas no n.º 1 do artigo 19.º.
+2. No entanto, se o Estado-Membro competente constar da lista do anexo III, os familiares de um trabalhador fronteiriço que residam no mesmo Estado-Membro que este só terão direito a prestações em espécie nas condições previstas no n.º 1 do artigo 19.º.

@@ -5,28 +5,27 @@
 | Regime geral | Regime minero | Regime dos marítimos | OSSOM |  |  |  |
 | Invalidez geral | Invalidez profissional |  |  |  |  |  |
 | FRANÇA | 1. Regime geral: |  |  |  |  |  |
-| - terceiro grupo (assistência a terceiros) | Concordância | Concordância | Concordância | Concordância | Não concordância |  |
-| - segundo grupo | Concordância | Concordância | Concordância | Concordância | Não concordância |  |
-| - primeiro grupo | Concordância | Concordância | Concordância | Concordância | Não concordância |  |
+| – terceiro grupo (assistência a terceiros) | Concordância | Concordância | Concordância | Concordância | Não concordância |  |
+| – segundo grupo | Concordância | Concordância | Concordância | Concordância | Não concordância |  |
+| – primeiro grupo | Concordância | Concordância | Concordância | Concordância | Não concordância |  |
 | 2. Regime agrícola: |  |  |  |  |  |  |
-| - invalidez geral total | Concordância | Concordância | Concordância | Concordância | Não concordância |  |
-| - invalidez geral de dois terços | Concordância | Concordância | Concordância | Concordância | Não concordância |  |
-| - Assistência a terceiros | Concordância | Concordância | Concordância | Concordância | Não concordância |  |
+| – invalidez geral total | Concordância | Concordância | Concordância | Concordância | Não concordância |  |
+| – invalidez geral de dois terços | Concordância | Concordância | Concordância | Concordância | Não concordância |  |
+| – Assistência a terceiros | Concordância | Concordância | Concordância | Concordância | Não concordância |  |
 | 3. Regime mineiro: |  |  |  |  |  |  |
-| - invalidez geral parcial | Concordância | Concordância | Concordância | Concordância | Não concordância |  |
-| - assistência a terceiros | Concordância | Concordância | Concordância | Concordância | Não concordância |  |
-| - invalidez profissional | Não concordância | Não concordância | Concordância | Não concordância | Não concordância |  |
+| – invalidez geral parcial | Concordância | Concordância | Concordância | Concordância | Não concordância |  |
+| – assistência a terceiros | Concordância | Concordância | Concordância | Concordância | Não concordância |  |
+| – invalidez profissional | Não concordância | Não concordância | Concordância | Não concordância | Não concordância |  |
 | 4. Regime dos marítimos: |  |  |  |  |  |  |
-| - invalidez geral | Concordância | Concordância | Concordância | Concordância | Não concordância |  |
-| - assistência a terceiros | Concordância | Concordância | Concordância | Concordância | Não concordância |  |
-| - invalidez profissional | Não concordância | Não concordância | Não concordância | Não concordância | Não concordância |  |
+| – invalidez geral | Concordância | Concordância | Concordância | Concordância | Não concordância |  |
+| – assistência a terceiros | Concordância | Concordância | Concordância | Concordância | Não concordância |  |
+| – invalidez profissional | Não concordância | Não concordância | Não concordância | Não concordância | Não concordância |  |
 | ITÁLIA | 1. Regime geral: |  |  |  |  |  |
 | – Invalidez dos operários | Não concordância | Concordância | Concordância | Concordância | Não concordância |  |
 | – Invalidez dos empregados | Não concordância | Concordância | Concordância | Concordância | Não concordância |  |
 | 2. Regime dos marítimos: |  |  |  |  |  |  |
 | – inaptidão para a navegação | Não concordância | Não concordância | Não concordância | Não concordância | Não concordância |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0988) ————— |  |  |  |  |  |  |
-| [▼B](http://publications.europa.eu/resource/celex/32004R0883) |  |  |  |  |  |  |
 
 | Estados-Membros | Regimes aplicados pelas instituições dos Estados-Membros que tenham tomado a decisão de reconhecer o estado de invalidez | Regimes aplicados pelas instituições francesas vinculados pela decisão em caso de concordância |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -35,16 +34,15 @@
 | BÉLGICA | 1. Regime geral | Concordância | Não concordância | Não concordância | Concordância | Não concordância | Não concordância | Concordância | Não concordância | Não concordância | Não concordância | Não concordância | Não concordância |
 | 2. Regime mineiro |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | – invalidez geral parcial | Concordância | Não concordância | Não concordância | Concordância | Não concordância | Não concordância | Concordância | Não concordância | Não concordância | Não concordância | Não concordância | Não concordância |  |
-| – invalidez profissional | Não concordância | Não concordância | Não concordância | Não concordância | Não concordância | Não concordância | Não concordância | Não concordância | Concordância [(^2^)](http://publications.europa.eu/resource/cellar/a6c029a1-a0f9-4215-9d0b-337a96234594.0018.03/DOC_1#E0012) |  |  |  |  |
-| 3. Regime dos marítimos | Concordância [(^1^)](http://publications.europa.eu/resource/cellar/a6c029a1-a0f9-4215-9d0b-337a96234594.0018.03/DOC_1#E0011) | Não concordância | Não concordância | Concordância [(^1^)](http://publications.europa.eu/resource/cellar/a6c029a1-a0f9-4215-9d0b-337a96234594.0018.03/DOC_1#E0011) | Não concordância | Não concordância | Concordância [(^1^)](http://publications.europa.eu/resource/cellar/a6c029a1-a0f9-4215-9d0b-337a96234594.0018.03/DOC_1#E0011) | Não concordância | Não concordância | Não concordância | Não concordância | Não concordância |  |
+| – invalidez profissional | Não concordância | Não concordância | Não concordância | Não concordância | Não concordância | Não concordância | Não concordância | Não concordância | Concordância [(^2^)](http://publications.europa.eu/resource/cellar/55b0cd39-2c4e-465b-9d0d-a460a0abfdf2.0018.03/DOC_1#E0012) |  |  |  |  |
+| 3. Regime dos marítimos | Concordância [(^1^)](http://publications.europa.eu/resource/cellar/55b0cd39-2c4e-465b-9d0d-a460a0abfdf2.0018.03/DOC_1#E0011) | Não concordância | Não concordância | Concordância [(^1^)](http://publications.europa.eu/resource/cellar/55b0cd39-2c4e-465b-9d0d-a460a0abfdf2.0018.03/DOC_1#E0011) | Não concordância | Não concordância | Concordância [(^1^)](http://publications.europa.eu/resource/cellar/55b0cd39-2c4e-465b-9d0d-a460a0abfdf2.0018.03/DOC_1#E0011) | Não concordância | Não concordância | Não concordância | Não concordância | Não concordância |  |
 | ITÁLIA | 1. Regime geral |  |  |  |  |  |  |  |  |  |  |  |  |
 | – invalidez dos operários | Concordância | Não concordância | Não concordância | Concordância | Não concordância | Não concordância | Concordância | Não concordância | Não concordância | Não concordância | Não concordância | Não concordância |  |
 | – invalidez dos empregados | Concordância | Não concordância | Não concordância | Concordância | Não concordância | Não concordância | Concordância | Não concordância | Não concordância | Não concordância | Não concordância | Não concordância |  |
 | 2. Regime dos marítimos |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | – inaptidão para a navegação | Não concordância | Não concordância | Não concordância | Não concordância | Não concordância | Não concordância | Não concordância | Não concordância | Não concordância | Não concordância | Não concordância | Não concordância |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0988) ————— |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| [▼B](http://publications.europa.eu/resource/celex/32004R0883) |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| (^1^)Desde que a invalidez reconhecida pelas instituições belgas seja geral. (^2^)Apenas se a instituição belga reconheceu a inaptidão para o trabalho no fundo e à superfície. |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| (^1^) Desde que a invalidez reconhecida pelas instituições belgas seja geral. (^2^) Apenas se a instituição belga reconheceu a inaptidão para o trabalho no fundo e à superfície. |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 | Estados-Membros | Regimes aplicados pelas instituições dos Estados-Membros que tenham tomado a decisão de reconhecer o estado de invalidez | Regimes aplicados pelas instituições italianas vinculados pela decisão em caso de concordância |  |  |
 | --- | --- | --- | --- | --- |
