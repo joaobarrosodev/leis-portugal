@@ -58,6 +58,8 @@
 
 [Artigo 23.º — Entrada em vigor](artigo-0023.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Estrutura da carreira especial de inspecção](anexo-i/anexo.md)
 
 [Anexo II — (n.º 1 do artigo 17.º)](anexo-ii/anexo.md)
