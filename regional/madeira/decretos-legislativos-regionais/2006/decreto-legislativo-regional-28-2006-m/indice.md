@@ -6,6 +6,8 @@
 
 [Artigo 2.º](artigo-0002.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo
 
 ### Capítulo I — Objecto
@@ -155,6 +157,8 @@
 [Artigo 51.º — Suspensão ou perda do suplemento](anexo/artigo-0051.md)
 
 [Artigo 52.º — Gestão e movimentação dos montantes](anexo/artigo-0052.md)
+
+[Artigo 52.º-A — Alterações](anexo/artigo-0052-a.md)
 
 ### Capítulo VI — Disposições finais e transitórias
 
