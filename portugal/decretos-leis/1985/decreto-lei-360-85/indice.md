@@ -59,3 +59,5 @@
 [Artigo 28.º](artigo-0028.md)
 
 [Artigo 29.º](artigo-0029.md)
+
+[Assinatura](assinatura.md)
