@@ -6,8 +6,6 @@ Afeganistão
 
 África do Sul
 
-Albânia
-
 Angola
 
 Arábia Saudita
@@ -31,8 +29,6 @@ Bielorrússia
 Birmânia/Myanmar
 
 Bolívia
-
-Bósnia-Herzegovina
 
 Botsuana
 
@@ -141,8 +137,6 @@ Malavi
 Maldivas
 
 Mali
-
-Marianas do Norte (Ilhas)
 
 Marrocos
 
@@ -257,8 +251,6 @@ Zimbabué
 2. ENTIDADES E AUTORIDADES TERRITORIAIS NÃO RECONHECIDAS COMO ESTADOS PELO MENOS POR UM ESTADO-MEMBRO
 
 Autoridade Palestiniana
-
-Taiwan
 
 Kosovo, na acepção da Resolução 1244 do Conselho de Segurança das Nações Unidas, de 10 de Junho de 1999
 

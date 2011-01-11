@@ -2,19 +2,23 @@
 
 1. ESTADOS
 
-antiga República Jugoslava da Macedónia ([^9^](http://publications.europa.eu/resource/cellar/5c09597d-ffd2-4e95-8d56-1b83e416bb5f.0018.03/DOC_1#E0009))
+Albânia ([^9^](http://publications.europa.eu/resource/cellar/1cd582e8-8d80-4908-8fc2-d3406ace19b6.0018.03/DOC_1#E0009))
+
+antiga República Jugoslava da Macedónia ([^10^](http://publications.europa.eu/resource/cellar/1cd582e8-8d80-4908-8fc2-d3406ace19b6.0018.03/DOC_1#E0010))
 
 Andorra
 
-Antígua e Barbuda ([^10^](http://publications.europa.eu/resource/cellar/5c09597d-ffd2-4e95-8d56-1b83e416bb5f.0018.03/DOC_1#E0010))
+Antígua e Barbuda ([^11^](http://publications.europa.eu/resource/cellar/1cd582e8-8d80-4908-8fc2-d3406ace19b6.0018.03/DOC_1#E0011))
 
 Argentina
 
 Austrália
 
-Bahamas [(10)](http://publications.europa.eu/resource/cellar/5c09597d-ffd2-4e95-8d56-1b83e416bb5f.0018.03/DOC_1#E0010)
+Bahamas [(11)](http://publications.europa.eu/resource/cellar/1cd582e8-8d80-4908-8fc2-d3406ace19b6.0018.03/DOC_1#E0011)
 
-Barbados [(10)](http://publications.europa.eu/resource/cellar/5c09597d-ffd2-4e95-8d56-1b83e416bb5f.0018.03/DOC_1#E0010)
+Barbados [(11)](http://publications.europa.eu/resource/cellar/1cd582e8-8d80-4908-8fc2-d3406ace19b6.0018.03/DOC_1#E0011)
+
+Bósnia e Herzegovina [(11)](http://publications.europa.eu/resource/cellar/1cd582e8-8d80-4908-8fc2-d3406ace19b6.0018.03/DOC_1#E0009)
 
 Brasil
 
@@ -42,13 +46,13 @@ Japão
 
 Malásia
 
-Maurícia [(10)](http://publications.europa.eu/resource/cellar/5c09597d-ffd2-4e95-8d56-1b83e416bb5f.0018.03/DOC_1#E0010)
+Maurícia [(11)](http://publications.europa.eu/resource/cellar/1cd582e8-8d80-4908-8fc2-d3406ace19b6.0018.03/DOC_1#E0011)
 
 México
 
 Mónaco
 
-Montenegro [(10)](http://publications.europa.eu/resource/cellar/5c09597d-ffd2-4e95-8d56-1b83e416bb5f.0018.03/DOC_1#E0005)
+Montenegro [(11)](http://publications.europa.eu/resource/cellar/1cd582e8-8d80-4908-8fc2-d3406ace19b6.0018.03/DOC_1#E0010)
 
 Nicarágua
 
@@ -60,13 +64,13 @@ Paraguai
 
 Salvador
 
-São Cristóvão e Nevis [(10)](http://publications.europa.eu/resource/cellar/5c09597d-ffd2-4e95-8d56-1b83e416bb5f.0018.03/DOC_1#E0010)
+São Cristóvão e Nevis [(11)](http://publications.europa.eu/resource/cellar/1cd582e8-8d80-4908-8fc2-d3406ace19b6.0018.03/DOC_1#E0011)
 
 São Marinho
 
-Seicheles [(10)](http://publications.europa.eu/resource/cellar/5c09597d-ffd2-4e95-8d56-1b83e416bb5f.0018.03/DOC_1#E0010)
+Seicheles [(11)](http://publications.europa.eu/resource/cellar/1cd582e8-8d80-4908-8fc2-d3406ace19b6.0018.03/DOC_1#E0011)
 
-Sérvia [excluindo os titulares de passaportes sérvios emitidos pela Direcção de Coordenação Ssérvia (em sérvio: *Koordinaciona uprava*)] [(10)](http://publications.europa.eu/resource/cellar/5c09597d-ffd2-4e95-8d56-1b83e416bb5f.0018.03/DOC_1#E0005)
+Sérvia [excluindo os titulares de passaportes sérvios emitidos pela Direcção de Coordenação Ssérvia (em sérvio: *Koordinaciona uprava*)] [(11)](http://publications.europa.eu/resource/cellar/1cd582e8-8d80-4908-8fc2-d3406ace19b6.0018.03/DOC_1#E0010)
 
 Singapura
 
@@ -78,10 +82,12 @@ Venezuela
 
 2. REGIÕES ADMINISTRATIVAS ESPECIAIS DA REPÚBLICA POPULAR DA CHINA
 
-Região Administrativa Especial de Hong Kong ([^11^](http://publications.europa.eu/resource/cellar/5c09597d-ffd2-4e95-8d56-1b83e416bb5f.0018.03/DOC_1#E0012))
+Região Administrativa Especial de Hong Kong ([^12^](http://publications.europa.eu/resource/cellar/1cd582e8-8d80-4908-8fc2-d3406ace19b6.0018.03/DOC_1#E0013))
 
-Região Administrativa Especial de Macau ([^12^](http://publications.europa.eu/resource/cellar/5c09597d-ffd2-4e95-8d56-1b83e416bb5f.0018.03/DOC_1#E0013))
+Região Administrativa Especial de Macau ([^13^](http://publications.europa.eu/resource/cellar/1cd582e8-8d80-4908-8fc2-d3406ace19b6.0018.03/DOC_1#E0014))
 
 3. CIDADÃOS BRITÂNICOS QUE NÃO SEJAM NACIONAIS DO REINO UNIDO DA GRÃ-BRETANHA E DA IRLANDA DO NORTE NA ACEPÇÃO DO DIREITO COMUNITÁRIO:
+
+4. ENTIDADES E AUTORIDADES TERRITORIAIS NÃO RECONHECIDAS COMO ESTADOS POR PELO MENOS UM ESTADO-MEMBRO:
 
 ---

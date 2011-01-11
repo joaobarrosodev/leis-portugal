@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2005-06-24 | REGULAMENTO (CE) N. o 2414/2001 e mais 3 atos |
 | 2007-01-19 | REGULAMENTO (CE) N. o 1791/2006 e mais 1 ato |
 | 2009-12-19 | REGULAMENTO (CE) N. o 1244/2009 |
+| 2011-01-11 | REGULAMENTO (UE) N. o 1091/2010 e mais 1 ato |
