@@ -4,7 +4,7 @@
 
 a) A duração e a continuidade da presença no território dos Estados-Membros em causa;
 
-b) A situação pessoal do interessado, incluindo: i) a natureza e as características específicas de qualquer actividade exercida, em especial o local em que a actividade é habitualmente exercida, a natureza estável da actividade e a duração de qualquer contrato de trabalho; ii) a sua situação familiar e os laços familiares; iii) o exercício de qualquer actividade não remunerada; iv) no caso dos estudantes, a fonte de rendimentos; v) a situação relativa à habitação, em especial a sua natureza permanente; vi) o Estado-Membro em que a pessoa é considerada residente para efeitos fiscais.
+b) A situação pessoal do interessado, incluindo:
 
 i) a natureza e as características específicas de qualquer actividade exercida, em especial o local em que a actividade é habitualmente exercida, a natureza estável da actividade e a duração de qualquer contrato de trabalho;
 

@@ -8,15 +8,13 @@ O PARLAMENTO EUROPEU E O CONSELHO DA UNIÃO EUROPEIA,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia, nomeadamente os artigos 42.º e 308.º,
 
-Tendo em conta o Regulamento (CE) n.º 883/2004 do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, relativo à coordenação dos sistemas de segurança social [([^1])](http://publications.europa.eu/resource/cellar/225fb4a7-3453-46f4-b1ed-ffe449c7ad43.0019.02/DOC_1#ntr1-L_2009284PT.01000101-E0001), nomeadamente o artigo 89.º,
+Tendo em conta o Regulamento (CE) n.º 883/2004 do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, relativo à coordenação dos sistemas de segurança social ([^1^](http://publications.europa.eu/resource/cellar/1cb8bb8d-3370-4889-a03f-924da9af7318.0018.03/DOC_1#E0001)), nomeadamente o artigo 89.º,
 
 Tendo em conta a proposta da Comissão,
 
-Tendo em conta o parecer do Comité Económico e Social Europeu [([^2])](http://publications.europa.eu/resource/cellar/225fb4a7-3453-46f4-b1ed-ffe449c7ad43.0019.02/DOC_1#ntr2-L_2009284PT.01000101-E0002),
+Tendo em conta o parecer do Comité Económico e Social Europeu ([^2^](http://publications.europa.eu/resource/cellar/1cb8bb8d-3370-4889-a03f-924da9af7318.0018.03/DOC_1#E0002)),
 
-Deliberando nos termos do artigo 251.º do Tratado [([^3])](http://publications.europa.eu/resource/cellar/225fb4a7-3453-46f4-b1ed-ffe449c7ad43.0019.02/DOC_1#ntr3-L_2009284PT.01000101-E0003),
-
-Considerando o seguinte:
+Deliberando nos termos do artigo 251.º do Tratado ([^3^](http://publications.europa.eu/resource/cellar/1cb8bb8d-3370-4889-a03f-924da9af7318.0018.03/DOC_1#E0003)),
 
 (1) O Regulamento (CE) n.º 883/2004 moderniza as regras da coordenação dos regimes nacionais de segurança social dos Estados-Membros especificando as medidas e os procedimentos de aplicação e promovendo a respectiva simplificação em benefício de todos os interessados. É necessário aprovar as respectivas normas de aplicação.
 
@@ -54,7 +52,7 @@ Considerando o seguinte:
 
 (18) É fundamental existirem procedimentos mais vinculativos que reduzam os prazos de pagamento destes créditos entre as instituições dos Estados-Membros para manter a confiança nos intercâmbios e responder ao imperativo de boa gestão que se impõe aos sistemas de segurança social dos Estados-Membros. Importa, por conseguinte, reforçar os procedimentos que envolvem o processamento dos créditos no contexto das prestações por doença e por desemprego.
 
-(19) Os procedimentos relativos a assistência mútua entre as instituições em matéria de cobrança de créditos da segurança social deverão ser reforçados a fim de garantir uma cobrança mais eficaz e o bom funcionamento das regras de coordenação. Uma cobrança mais eficaz é também um meio de evitar e fazer face aos abusos e fraudes e uma maneira de assegurar a sustentabilidade dos regimes de segurança social. Isso implica que sejam aprovados novos procedimentos, tendo como fundamento as disposições existentes da Directiva 2008/55/CE do Conselho, de 26 de Maio de 2008, relativa à relativa à assistência mútua em matéria de cobrança de créditos respeitantes a certas quotizações, direitos, impostos e outras medidas [([^4])](http://publications.europa.eu/resource/cellar/225fb4a7-3453-46f4-b1ed-ffe449c7ad43.0019.02/DOC_1#ntr4-L_2009284PT.01000101-E0004). Estes novos procedimentos de cobrança deverão ser revistos à luz da experiência adquirida após cinco anos de aplicação e adaptados, se necessário, em particular para assegurar que são plenamente operacionais.
+(19) Os procedimentos relativos a assistência mútua entre as instituições em matéria de cobrança de créditos da segurança social deverão ser reforçados a fim de garantir uma cobrança mais eficaz e o bom funcionamento das regras de coordenação. Uma cobrança mais eficaz é também um meio de evitar e fazer face aos abusos e fraudes e uma maneira de assegurar a sustentabilidade dos regimes de segurança social. Isso implica que sejam aprovados novos procedimentos, tendo como fundamento as disposições existentes da Directiva 2008/55/CE do Conselho, de 26 de Maio de 2008, relativa à relativa à assistência mútua em matéria de cobrança de créditos respeitantes a certas quotizações, direitos, impostos e outras medidas ([^4^](http://publications.europa.eu/resource/cellar/1cb8bb8d-3370-4889-a03f-924da9af7318.0018.03/DOC_1#E0004)). Estes novos procedimentos de cobrança deverão ser revistos à luz da experiência adquirida após cinco anos de aplicação e adaptados, se necessário, em particular para assegurar que são plenamente operacionais.
 
 (20) Para efeitos das disposições relativas a assistência mútua em matéria de recuperação de prestações pagas mas não devidas, recuperação dos pagamentos provisórios e de contribuições, compensação e assistência em matéria de cobrança, a competência jurisdicional do Estado-Membro requerido circunscreve-se às acções que dizem respeito a medidas de execução. Quaisquer outras acções são da competência jurisdicional do Estado-Membro requerente.
 
@@ -64,6 +62,6 @@ Considerando o seguinte:
 
 (23) Atendendo a que o objectivo do presente regulamento, a saber, a adopção de medidas de coordenação destinadas a garantir o exercício efectivo do direito à livre circulação de pessoas, não pode ser suficientemente realizado pelos Estados-Membros e pode, pois, devido à dimensão e aos efeitos da acção prevista, ser mais bem alcançado ao nível comunitário, a Comunidade pode tomar medidas em conformidade com o princípio da subsidiariedade consagrado no artigo 5.º do Tratado. Em conformidade com o princípio da proporcionalidade, consagrado no mesmo artigo, o presente regulamento não excede o necessário para atingir aquele objectivo.
 
-(24) O presente regulamento deverá substituir o Regulamento (CEE) n.º 574/72 do Conselho, de 21 de Março de 1972, que estabelece as modalidades de aplicação do Regulamento (CEE) n.º 1408/71 relativo à aplicação dos regimes de segurança social aos trabalhadores assalariados, aos trabalhadores não assalariados e aos membros da sua família que se deslocam no interior da Comunidade [([^5])](http://publications.europa.eu/resource/cellar/225fb4a7-3453-46f4-b1ed-ffe449c7ad43.0019.02/DOC_1#ntr5-L_2009284PT.01000101-E0005),
+(24) O presente regulamento deverá substituir o Regulamento (CEE) n.º 574/72 do Conselho, de 21 de Março de 1972, que estabelece as modalidades de aplicação do Regulamento (CEE) n.º 1408/71 relativo à aplicação dos regimes de segurança social aos trabalhadores assalariados, aos trabalhadores não assalariados e aos membros da sua família que se deslocam no interior da Comunidade ([^5^](http://publications.europa.eu/resource/cellar/1cb8bb8d-3370-4889-a03f-924da9af7318.0018.03/DOC_1#E0005)),
 
 APROVARAM O PRESENTE REGULAMENTO:

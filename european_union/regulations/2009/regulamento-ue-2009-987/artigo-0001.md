@@ -10,7 +10,7 @@ c) São aplicáveis as definições do regulamento de base.
 
 2. Para além das definições referidas no n.º 1, entende-se por:
 
-a) «Ponto de acesso», uma entidade que forneça: i) um ponto de contacto electrónico, ii) encaminhamento automático baseado no endereço, e iii) encaminhamento inteligente baseado em aplicações informáticas que permitam a verificação e o encaminhamento automático (por exemplo, uma aplicação de inteligência artificial) e/ou intervenção humana;
+a) «Ponto de acesso», uma entidade que forneça:
 
 i) um ponto de contacto electrónico,
 

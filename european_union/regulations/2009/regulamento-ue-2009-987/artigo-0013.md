@@ -4,14 +4,15 @@
 
 a) O período a utilizar como base para a conversão é comunicado pela instituição do Estado-Membro ao abrigo de cuja legislação foi cumprido o período;
 
-| b) | No caso de regimes em que os períodos são expressos em dias, a conversão dos dias noutras unidades, e vice-versa, bem como entre diferentes regimes baseados em dias, é calculada de acordo com o seguinte quadro: Regime baseado em 1 dia corresponde a: 1 semana corresponde a: 1 mês corresponde a: 1 trimestre corresponde a: Máximo de dias num ano civil: 5 dias 9 horas 5 dias 22 dias 66 dias 264 dias 6 dias 8 horas 6 dias 26 dias 78 dias 312 dias 7 dias 6 horas 7 dias 30 dias 90 dias 360 dias |  |  |  |  |
-| --- | --- | --- | --- | --- | --- |
+b) No caso de regimes em que os períodos são expressos em dias, a conversão dos dias noutras unidades, e vice-versa, bem como entre diferentes regimes baseados em dias, é calculada de acordo com o seguinte quadro:
+
 | Regime baseado em | 1 dia corresponde a: | 1 semana corresponde a: | 1 mês corresponde a: | 1 trimestre corresponde a: | Máximo de dias num ano civil: |
+| --- | --- | --- | --- | --- | --- |
 | 5 dias | 9 horas | 5 dias | 22 dias | 66 dias | 264 dias |
 | 6 dias | 8 horas | 6 dias | 26 dias | 78 dias | 312 dias |
 | 7 dias | 6 horas | 7 dias | 30 dias | 90 dias | 360 dias |
 
-c) No caso de regimes em que os períodos são expressos noutras unidades que não sejam dias, i) três meses ou treze semanas são equivalentes a um trimestre e vice-versa; ii) um ano é equivalente a quatro trimestres, doze meses ou cinquenta e duas semanas e vice-versa; iii) para a conversão das semanas em meses e vice-versa, as semanas e os meses são convertidos em dias, segundo as regras de conversão relativas aos regimes baseados em seis dias a que se refere o quadro constante da alínea b);
+c) No caso de regimes em que os períodos são expressos noutras unidades que não sejam dias,
 
 i) três meses ou treze semanas são equivalentes a um trimestre e vice-versa;
 

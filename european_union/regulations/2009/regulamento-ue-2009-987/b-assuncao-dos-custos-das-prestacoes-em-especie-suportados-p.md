@@ -1,0 +1,5 @@
+### B) Assunção dos custos das prestações em espécie suportados pela pessoa segurada
+
+6. Sem prejuízo do disposto no ponto 7, aplicam-se, com as necessárias adaptações, os pontos 4 e 5 do artigo 25.º do regulamento de aplicação.
+
+7. Se a pessoa segurada tiver efectivamente suportado, ela própria, os custos, na totalidade ou em parte, dos cuidados de saúde autorizados, e se os custos que a instituição competente é obrigada a reembolsar à instituição do lugar de estada ou à pessoa segurada, nos termos do n.º 6 (custo real), forem inferiores aos custos que teria de assumir pelos mesmos cuidados de saúde no Estado-Membro competente (custo teórico), a instituição competente deve reembolsar à pessoa segurada, a pedido desta, os custos dos cuidados de saúde suportados por essa pessoa até ao montante da diferença entre o custo teórico e o custo real. No entanto, o montante do reembolso não pode exceder o montante das despesas efectivamente suportadas pela pessoa segurada, e pode ter em conta o montante que a pessoa segurada teria que pagar se o tratamento tivesse sido efectuado no Estado-Membro competente.
