@@ -87,3 +87,5 @@
 [Artigo 32.º — Prevalência de normas](artigo-0032.md)
 
 [Artigo 33.º — Entrada em vigor](artigo-0033.md)
+
+[Assinatura](assinatura.md)
