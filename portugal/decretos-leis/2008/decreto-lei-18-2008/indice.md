@@ -240,6 +240,8 @@
 
 [Artigo 78.º — Anúncio da adjudicação](anexo/artigo-0078.md)
 
+[Artigo 78.º-A — Anúncio voluntário de transparência](anexo/artigo-0078-a.md)
+
 [Artigo 79.º — Causas de não adjudicação](anexo/artigo-0079.md)
 
 [Artigo 80.º — Revogação da decisão de contratar](anexo/artigo-0080.md)
@@ -752,6 +754,8 @@
 
 [Artigo 283.º — Invalidade consequente de actos procedimentais inválidos](anexo/artigo-0283.md)
 
+[Artigo 283.º-A — Anulação de contratos com fundamento em vícios procedimentais](anexo/artigo-0283-a.md)
+
 [Artigo 284.º — Invalidade própria do contrato](anexo/artigo-0284.md)
 
 [Artigo 285.º — Regime de invalidade](anexo/artigo-0285.md)
@@ -1200,7 +1204,7 @@
 
 [Artigo 471.º — Contagem dos prazos na fase de execução dos contratos](anexo/artigo-0471.md)
 
-[Artigo 472.º — Obrigações estatísticas](anexo/artigo-0472.md)
+[Artigo 472.º — Obrigações perante a Comissão Europeia](anexo/artigo-0472.md)
 
 [Artigo 473.º — Imposto sobre o valor acrescentado](anexo/artigo-0473.md)
 

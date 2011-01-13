@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-01-01 | Lei n.º 59/2008 |
 | 2009-10-07 | Decreto-Lei n.º 278/2009 |
 | 2010-09-01 | Lei n.º 3/2010 |
+| 2011-01-13 | Decreto-Lei n.º 131/2010 |
