@@ -1,0 +1,23 @@
+###### Artigo 6.º — Derrogações para substâncias não incluídas na lista da União
+
+1. Em derrogação ao disposto no artigo 5.º, podem usar-se como adjuvantes de polimerização substâncias que não constem da lista da União no fabrico de camadas de plástico em materiais e objectos de matéria plástica, nos termos das legislações nacionais.
+
+2. Em derrogação ao disposto no artigo 5.º, podem usar-se corantes e solventes no fabrico de camadas de plástico em materiais e objectos de matéria plástica, nos termos das legislações nacionais.
+
+3. As substâncias indicadas a seguir, não incluídas na lista da União, estão autorizadas, sob reserva das normas previstas nos artigos 8.º, 9.º, 10.º, 11.º e 12.º:
+
+a) Sais (incluindo sais duplos e sais ácidos) de alumínio, amónio, bário, cálcio, cobalto, cobre, ferro, lítio, magnésio, manganês, potássio, sódio e zinco de ácidos, fenóis ou álcoois autorizados;
+
+b) Misturas de substâncias autorizadas em que os componentes não tenham reagido quimicamente entre si;
+
+c) Quando utilizadas como aditivos, substâncias poliméricas naturais ou sintéticas de peso molecular superior a 1 000 Da, excepto macromoléculas obtidas por fermentação microbiana, que cumpram os requisitos do presente regulamento, se puderem constituir o componente estrutural principal de materiais e objectos finais;
+
+d) Quando utilizados como monómeros ou outras substâncias iniciadoras, pré-polímeros e substâncias macromoleculares naturais ou sintéticas, assim como as suas misturas, excepto macromoléculas obtidas por fermentação microbiana, se os monómeros ou as substâncias iniciadoras necessários para a sua síntese constarem da lista da União.
+
+4. As substâncias indicadas a seguir, não incluídas na lista da União, podem estar presentes nas camadas de plástico dos materiais e objectos de matéria plástica:
+
+a) Substâncias não intencionalmente adicionadas;
+
+b) Auxiliares de polimerização.
+
+5. Em derrogação ao disposto no artigo 5.º, os aditivos não incluídos na lista da União podem continuar a ser usados, nos termos das legislações nacionais, após 1 de Janeiro de 2010, até que seja tomada uma decisão para os incluir, ou não, na lista da União, desde que constem da lista provisória referida no artigo 7.º.
