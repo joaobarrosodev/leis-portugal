@@ -8,11 +8,11 @@
 
 [Artigo 3.º — Período de funcionamento diário](artigo-0003.md)
 
-[Artigo 4.º — Período de funcionamento semanal](artigo-0004.md)
+[Artigo 4.º — Período de Funcionamento](artigo-0004.md)
 
 [Artigo 5.º — Fixação dos períodos de funcionamento](artigo-0005.md)
 
-[Artigo 6.º — Comunicação](artigo-0006.md)
+[Artigo 6.º — Comunicação dos períodos de funcionamento](artigo-0006.md)
 
 [Artigo 7.º — Divulgação](artigo-0007.md)
 
@@ -22,7 +22,7 @@
 
 [Artigo 10.º — Turno de regime de disponibilidade](artigo-0010.md)
 
-[Artigo 11.º — Farmácias de turno](artigo-0011.md)
+[Artigo 11.º — Funcionamento das farmácias de turno](artigo-0011.md)
 
 [Artigo 12.º — Regime de dispensa](artigo-0012.md)
 
@@ -33,3 +33,5 @@
 [Artigo 15.º — Regulamentação](artigo-0015.md)
 
 [Artigo 16.º — Disposições transitórias](artigo-0016.md)
+
+[Assinatura](assinatura.md)
