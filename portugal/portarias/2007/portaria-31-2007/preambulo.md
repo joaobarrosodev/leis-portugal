@@ -22,7 +22,9 @@ Ao abrigo do disposto no artigo 17.º do [Decreto n.º 187/71](https://diariodar
 
 2.º A taxa de acesso é cobrada pelo Instituto da Conservação da Natureza entre 1 de Junho e 30 de Setembro de cada ano.
 
-3.º Estão insentos da taxa de acesso os condutores que sejam residentes ou naturais do concelho de Terras de Bouro, mediante a apresentação de bilhete de identidade ou de outro documento comprovativo da sua naturalidade ou residência.
+3.º - (Revogado.)
+
+> Alterado pelo/a [Portaria n.º 39/2011](https://diariodarepublica.pt/dr/detalhe/portaria/39-2011-280893), publicado em 2011-01-18.
 
 4.º A taxa de acesso constitui receita própria do Instituto da Conservação da Natureza, devendo ser afecta a acções de gestão e conservação da biodiversidade na Mata de Albergaria.
 
