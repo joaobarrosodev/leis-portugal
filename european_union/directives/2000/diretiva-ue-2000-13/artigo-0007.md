@@ -30,7 +30,7 @@ c) Nos casos referidos no n.º 5, quarto e quinto travessões, do artigo 6.º;
 
 d) Nos casos determinados pela Comissão; a determinação destes casos, que constitui uma medida que tem por objecto alterar elementos não essenciais da presente directiva, completando-a, é aprovada pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 20.º.
 
-4. A quantidade mencionada, expressa em percentagem, corresponde à quantidade do ou dos ingredientes no momento da sua utilização. Todavia, as disposições comunitárias podem prever derrogações a este princípio para certos géneros alimentícios. [**►M7**](http://publications.europa.eu/resource/celex/32009R0596) Estas disposições comunitárias são aprovadas pela Comissão. Esta medida, que tem por objecto alterar elementos não essenciais da presente directiva, completando-a, é aprovada pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 20.º.**◄**
+4. A quantidade mencionada, expressa em percentagem, corresponde à quantidade do ou dos ingredientes no momento da sua utilização. Todavia, as disposições comunitárias podem prever derrogações a este princípio para certos géneros alimentícios. [**►M8**](http://publications.europa.eu/resource/celex/32009R0596) Estas disposições comunitárias são aprovadas pela Comissão. Esta medida, que tem por objecto alterar elementos não essenciais da presente directiva, completando-a, é aprovada pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 20.º.**◄**
 
 5. A menção referida no n.º 1 figura na denominação de venda do género alimentício, na proximidade imediata dessa denominação ou na lista dos ingredientes relacionados com o ingrediente ou com a categoria de ingredientes em causa.
 
