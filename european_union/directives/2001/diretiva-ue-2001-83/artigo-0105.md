@@ -1,7 +1,5 @@
 ###### Artigo 105.º
 
-1. A Agência, em colaboração com os Estados-Membros e a Comissão, cria uma rede informática para facilitar o intercâmbio de informações sobre farmacovigilância relativas aos medicamentos comercializados na Comunidade, com o objectivo de permitir que as autoridades competentes partilhem a informação ao mesmo tempo.
+A gestão dos fundos destinados às actividades de farmacovigilância, ao funcionamento das redes de comunicação e à fiscalização do mercado está sujeita ao controlo permanente das autoridades nacionais competentes, a fim de garantir a sua independência na realização dessas actividades de farmacovigilância.
 
-2. Através do recurso à rede prevista no n.º 1, os Estados-Membros devem assegurar que a comunicação de suspeitas de reacções adversas graves ocorridas nos respectivos territórios se faça prontamente à Agência e aos outros Estados-Membros, o mais tardar 15 dias após a comunicação.
-
-3. Os Estados-Membros devem assegurar que a comunicação de suspeitas de reacções adversas graves nos respectivos territórios seja enviada prontamente ao titular da autorização de introdução no mercado, o mais tardar 15 dias após a comunicação.
+O primeiro parágrafo não obsta a que as autoridades nacionais competentes cobrem taxas aos titulares de autorizações de introdução no mercado pela realização dessas actividades pelas autoridades nacionais competentes, desde que a sua independência na realização dessas actividades de farmacovigilância seja rigorosamente salvaguardada.

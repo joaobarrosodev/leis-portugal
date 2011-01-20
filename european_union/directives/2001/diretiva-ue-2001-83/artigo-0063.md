@@ -10,4 +10,4 @@ No caso de certos medicamentos órfãos, as menções previstas no artigo 54.º 
 
 O disposto no primeiro parágrafo não obsta a que o folheto informativo seja redigido em várias línguas, desde que as mesmas informações figurem em todas as línguas utilizadas.
 
-3. Sempre que o medicamento não se destinar a ser fornecido ao doente, as autoridades competentes podem prever a não-obrigatoriedade de incluir determinadas menções na rotulagem e no folheto informativo de certos medicamentos e de redigir o folheto informativo na ou nas línguas oficiais do Estado-Membro em que o medicamento é colocado no mercado.
+3. Caso o medicamento não se destine a ser fornecido directamente ao doente, ou caso existam problemas graves de disponibilidade do medicamento, as autoridades competentes podem prever, nas condições que considerem necessárias à salvaguarda da vida humana, uma dispensa da obrigação de incluir determinadas menções no rótulo e no folheto informativo de certos medicamentos. Podem também prever uma derrogação total ou parcial da obrigação de redigir o rótulo e o folheto informativo na língua ou línguas oficiais do Estado-Membro em que o medicamento é colocado no mercado.

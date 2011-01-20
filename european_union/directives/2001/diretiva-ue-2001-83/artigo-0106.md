@@ -1,9 +1,13 @@
 ###### Artigo 106.º
 
-1. Para facilitar o intercâmbio de informações relativas à farmacovigilância a nível da Comunidade, a Comissão, após consulta à Agência, aos Estados-Membros e às partes interessadas, elabora directrizes sobre a recolha, a verificação e a apresentação dos relatórios sobre reacções adversas, incluindo sobre os requisitos técnicos de intercâmbio electrónico de informações relativas à farmacovigilância em conformidade com os formatos internacionalmente aprovados, e publica uma referência a uma terminologia médica internacionalmente aceite.
+Cada Estado-Membro cria e gere um portal nacional sobre medicamentos na Web que deve estar ligado ao portal europeu sobre medicamentos criado nos termos do artigo 26.º do Regulamento (CE) n.º 726/2004. Nos portais nacionais sobre medicamentos, os Estados-Membros publicam pelo menos as seguintes informações:
 
-De acordo com as directrizes, os titulares de autorizações de introdução no mercado devem utilizar a terminologia médica internacionalmente aceite para o envio dos relatórios sobre reacções adversas.
+a) Relatórios de avaliação públicos, juntamente com o respectivo resumo;
 
-Estas directrizes serão publicadas no volume 9 das *Regras que regem os medicamentos na Comunidade Europeia* e terão em conta os trabalhos de harmonização internacional no domínio da farmacovigilância.
+b) Resumos das características do medicamento e folhetos informativos;
 
-2. O titular da autorização de introdução no mercado e as autoridades competentes devem reportar-se às directrizes referidas no n.º 1 para efeito da interpretação das definições previstas nos pontos 11) a 16) do artigo 1.º e dos princípios constantes do presente Título.
+c) Resumos dos planos de gestão dos riscos para medicamentos autorizados em conformidade com a presente directiva;
+
+d) A lista de medicamentos referida no artigo 23.º do Regulamento (CE) n.º 726/2004;
+
+e) Informações sobre as diferentes formas de notificação de suspeitas de reacções adversas a medicamentos às autoridades nacionais competentes pelos profissionais de saúde e pelos doentes, incluindo os formulários normalizados acessíveis em linha referidos no artigo 25.º do Regulamento (CE) n.º 726/2004.

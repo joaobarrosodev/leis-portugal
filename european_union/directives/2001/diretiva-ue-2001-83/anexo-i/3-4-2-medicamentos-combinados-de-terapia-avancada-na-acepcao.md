@@ -8,9 +8,9 @@ Deve apresentar-se informação relativa ao dispositivo médico ou dispositivo m
 
 a) Informação sobre a escolha do dispositivo médico ou do dispositivo médico implantável activo e a função a que se destina, bem como uma demonstração da compatibilidade do dispositivo com outros componentes do medicamento.
 
-b) Demonstração da conformidade do dispositivo médico com os requisitos essenciais estabelecidos no anexo I da Directiva 93/42/CEE do Conselho ([^47^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#E0047)), ou da conformidade do dispositivo médico implantável activo com os requisitos essenciais estabelecidos no anexo 1 da Directiva 90/385/CEE do Conselho ([^48^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#E0048)).
+b) Demonstração da conformidade do dispositivo médico com os requisitos essenciais estabelecidos no anexo I da Directiva 93/42/CEE do Conselho ([^46^](http://publications.europa.eu/resource/cellar/30286bb3-9946-44f6-97ed-d2a579e7a370.0018.03/DOC_1#E0046)), ou da conformidade do dispositivo médico implantável activo com os requisitos essenciais estabelecidos no anexo 1 da Directiva 90/385/CEE do Conselho ([^47^](http://publications.europa.eu/resource/cellar/30286bb3-9946-44f6-97ed-d2a579e7a370.0018.03/DOC_1#E0047)).
 
-c) Se for caso disso, a demonstração da conformidade do dispositivo médico ou do dispositivo médico implantável com os requisitos em matéria de EEB/EET estabelecidos na Directiva 2003/32/CE da Comissão ([^49^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#E0049)).
+c) Se for caso disso, a demonstração da conformidade do dispositivo médico ou do dispositivo médico implantável com os requisitos em matéria de EEB/EET estabelecidos na Directiva 2003/32/CE da Comissão ([^48^](http://publications.europa.eu/resource/cellar/30286bb3-9946-44f6-97ed-d2a579e7a370.0018.03/DOC_1#E0048)).
 
 d) Se for caso disso, os resultados de qualquer avaliação do dispositivo médico ou do dispositivo médico implantável activo por um organismo notificado em conformidade com a Directiva 93/42/CEE ou a Directiva 90/385/CEE.
 

@@ -1,6 +1,6 @@
 ###### Artigo 55.º
 
-1. Os acondicionamentos primários não referidos nos n.^os^ 2 e 3 devem conter as menções previstas [**►M4**](http://publications.europa.eu/resource/celex/304L0027) no artigo 54.º **◄**
+1. Os acondicionamentos primários não referidos nos n.^os^ 2 e 3 devem conter as menções previstas [**►M4**](http://publications.europa.eu/resource/celex/32004L0027) no artigo 54.º **◄**
 
 2. Quando contidos em embalagens externas em conformidade com o disposto nos artigos 54.º e 62.º, os acondicionamentos primários sob a forma de *blisters* devem incluir, pelo menos, as seguintes menções:
 

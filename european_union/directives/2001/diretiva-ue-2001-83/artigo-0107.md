@@ -1,11 +1,19 @@
 ###### Artigo 107.º
 
-1. Caso um Estado-Membro considere, na sequência da avaliação de dados de farmacovigilância, que a autorização de introdução no mercado deve ser suspensa, revogada ou alterada de acordo com as directrizes referidas no n.º 1 do artigo 106.º, deve informar imediatamente do facto a Agência, os restantes Estados-Membros e o titular da autorização de introdução no mercado.
+1. Os titulares de autorizações de introdução no mercado devem registar todas as suspeitas de reacções adversas na União ou em países terceiros de que tenham conhecimento, quer tenham sido assinaladas espontaneamente por doentes ou por profissionais de saúde, ou tenham ocorrido no âmbito de estudos após autorização.
 
-2. Em caso de necessidade de uma acção urgente para proteger a saúde pública, o Estado-Membro em causa pode suspender a autorização de introdução no mercado de um medicamento, desde que notifique a Agência, a Comissão e os restantes Estados-Membros, o mais tardar no dia útil seguinte.
+Os titulares de autorizações de introdução no mercado devem garantir que estas notificações se encontrem disponíveis num único ponto na União.
 
-Uma vez informada a Agência em conformidade com o n.º 1, relativamente a qualquer suspensão ou revogação, ou com o primeiro parágrafo do presente número, o Comité deve dar parecer num prazo a determinar em função da urgência da questão. No que se refere às alterações, o Comité pode dar parecer, a pedido de um Estado-Membro.
+Em derrogação do primeiro parágrafo, as suspeitas de reacções adversas ocorridas no âmbito de ensaios clínicos são registadas e notificadas nos termos da Directiva 2001/20/CE.
 
-Com base nesse parecer, a Comissão pode solicitar a todos os Estados-Membros em que o medicamento seja comercializado que tomem imediatamente medidas provisórias.
+2. Os titulares de autorizações de introdução no mercado não podem recusar-se a tomar em consideração notificações de suspeitas de reacções adversas enviadas por via electrónica ou por qualquer outra via adequada por doentes ou profissionais de saúde.
 
-A decisão sobre as medidas finais respeitantes ao produto é aprovada nos termos do n.º 3 do artigo 121.º
+3. Os titulares de autorizações de introdução no mercado devem transmitir por via electrónica à base de dados e à rede de tratamento de dados referida no artigo 24.º do Regulamento (CE) n.º 726/2004 (adiante designada «base de dados Eudravigilance») informações sobre todas as suspeitas de reacções adversas graves ocorridas na União e em países terceiros no prazo de 15 dias a contar do dia seguinte àquele em que o titular da autorização de introdução mercado em questão teve conhecimento do sucedido.
+
+Os titulares de autorizações de introdução no mercado devem transmitir por via electrónica à base de dados Eudravigilance informações sobre todas as suspeitas de reacções adversas sem gravidade ocorridas na União no prazo de 90 dias a contar do dia seguinte àquele em que o titular da autorização de introdução mercado em questão teve conhecimento do sucedido.
+
+No caso de medicamentos que contenham as substâncias activas referidas na lista de publicações acompanhadas pela Agência nos termos do artigo 27.º do Regulamento (CE) n.º 726/2004, os titulares de autorizações de introdução no mercado não precisam de notificar a base de dados Eudravigilance das suspeitas de reacções adversas incluídas na literatura médica repertoriada, mas devem acompanhar a restante literatura médica e notificar todas as suspeitas de reacções adversas.
+
+4. Os titulares de autorizações de introdução no mercado devem estabelecer procedimentos destinados a obter dados precisos e verificáveis para a avaliação científica das notificações de suspeitas de reacções adversas. Devem coligir também as informações recebidas no âmbito do acompanhamento das notificações e comunicar as actualizações à base de dados Eudravigilance.
+
+5. Os titulares de autorizações de introdução no mercado colaboram com a Agência e com os Estados-Membros na detecção de duplicações das notificações de suspeitas de reacções adversas.

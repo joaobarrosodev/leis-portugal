@@ -1,6 +1,6 @@
 ###### Artigo 76.º
 
-Sem prejuízo do artigo 6.º, os Estados-Membros tomarão todas as medidas necessárias para que, no seu território, apenas sejam distribuídos medicamentos para os quais tenha sido emitida uma autorização de introdução no mercado conforme ao direito comunitário.
+[**►M4**](http://publications.europa.eu/resource/celex/32004L0027) 1.**◄** Sem prejuízo do artigo 6.º, os Estados-Membros tomarão todas as medidas necessárias para que, no seu território, apenas sejam distribuídos medicamentos para os quais tenha sido emitida uma autorização de introdução no mercado conforme ao direito comunitário.
 
 2. No que se refere às actividades de distribuição por grosso e de armazenagem, o medicamento deve ser objecto de uma autorização de introdução no mercado concedida em conformidade com o Regulamento (CE) n.º 726/2004 ou pelas autoridades competentes de um Estado-Membro, nos termos da presente directiva.
 

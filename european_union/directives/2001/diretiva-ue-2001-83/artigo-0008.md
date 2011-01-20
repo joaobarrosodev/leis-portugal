@@ -32,7 +32,19 @@ i) Resultados dos ensaios:
 
 — clínicos;
 
-i-A) Descrição circunstanciada do sistema de farmacovigilância e, se for caso disso, do sistema de gestão de riscos que o requerente vai aplicar;
+i-A) Um resumo do sistema de farmacovigilância do requerente, que deve incluir o seguinte:
+
+— prova de que o requerente dispõe dos serviços de uma pessoa qualificada responsável pela farmacovigilância,
+
+— os Estados-Membros de residência e actividade da pessoa qualificada,
+
+— as coordenadas da pessoa qualificada,
+
+— uma declaração, assinada pelo requerente, atestando que dispõe dos meios necessários para cumprir as tarefas e as responsabilidades constantes do título IX,
+
+— uma referência ao local onde se encontra o dossiê principal do sistema de farmacovigilância relativo ao medicamento em causa;
+
+i-AA) O plano de gestão dos riscos descrevendo o sistema de gestão de riscos que o requerente irá aplicar para o medicamento em causa, juntamente com o resumo desse plano de gestão dos riscos;
 
 i-B) Comprovativo de que os ensaios clínicos realizados fora da União Europeia respeitam os requisitos éticos da Directiva 2001/20/CE;
 
@@ -40,10 +52,18 @@ j) Um resumo das características do medicamento, em conformidade com o artigo 1
 
 k) Um documento que demonstre que o fabricante está autorizado a produzir medicamentos no seu país;
 
-l) Cópias de toda e qualquer autorização de introdução no mercado do medicamento em questão emitida por outro Estado-Membro ou país terceiro, bem como uma lista dos Estados-Membros em que se estiver a proceder à análise de pedidos de autorização apresentados nos termos da presente directiva; cópias do resumo das características do produto proposto pelo requerente em conformidade com o artigo 11.º, ou aprovado pela autoridade competente do Estado-Membro em conformidade com o artigo 21.º; cópias do folheto informativo proposto nos termos do artigo 59.º ou aprovado pela autoridade competente do Estado-Membro nos termos do artigo 61.º; informações pormenorizadas sobre toda e qualquer decisão de recusa de autorização, quer na Comunidade quer num país terceiro, e respectiva fundamentação.
+l) Cópias dos seguintes documentos:
 
-m) Uma cópia de qualquer designação do medicamento como medicamento órfão ao abrigo do Regulamento (CE) n.º 141/2000 do Parlamento Europeu e do Conselho, de 16 de Dezembro de 1999, relativo aos medicamentos órfãos ([^27^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#E0027)), acompanhada de uma cópia do respectivo parecer da Agência;
+— todas as autorizações de introdução no mercado obtidas noutro Estado-Membro ou num país terceiro, um resumo dos dados relativos à segurança, incluindo os dados constantes dos relatórios periódicos actualizados de segurança, caso existam, e as notificações de suspeitas de reacções adversas, juntamente com uma lista dos Estados-Membros que estejam a proceder à análise de pedidos de autorização apresentados nos termos da presente directiva,
 
-n) Prova de que o requerente dispõe dos serviços de uma pessoa qualificada responsável pela farmacovigilância e dos meios necessários para notificar qualquer suspeita de reacção adversa que ocorra, quer na Comunidade, quer num país terceiro.
+— o resumo das características do medicamento proposto pelo requerente nos termos do artigo 11.º ou aprovado pela autoridade competente do Estado-Membro nos termos do artigo 21.º e o folheto informativo proposto nos termos do artigo 59.º ou aprovado pela autoridade competente do Estado-Membro nos termos do artigo 61.º,
+
+— informações pormenorizadas sobre todas as decisões de recusa de autorização, quer na União quer num país terceiro, e a respectiva fundamentação;
+
+m) Uma cópia de qualquer designação do medicamento como medicamento órfão ao abrigo do Regulamento (CE) n.º 141/2000 do Parlamento Europeu e do Conselho, de 16 de Dezembro de 1999, relativo aos medicamentos órfãos ([^27^](http://publications.europa.eu/resource/cellar/30286bb3-9946-44f6-97ed-d2a579e7a370.0018.03/DOC_1#E0027)), acompanhada de uma cópia do respectivo parecer da Agência;
 
 Os documentos e as informações relativos aos resultados dos ensaios farmacêuticos, pré-clínicos e clínicos referidos na alínea i) do primeiro parágrafo devem ser acompanhados de resumos pormenorizados elaborados em conformidade com o disposto no artigo 12.º
+
+O sistema de gestão de riscos referido na alínea i-AA) do primeiro parágrafo é proporcional aos riscos identificados e aos riscos potenciais do medicamento, e à necessidade de dados de segurança após autorização.
+
+As informações referidas no primeiro parágrafo são actualizadas se e quando apropriado.

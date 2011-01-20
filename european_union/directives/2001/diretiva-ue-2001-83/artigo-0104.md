@@ -1,27 +1,23 @@
 ###### Artigo 104.º
 
-1. O titular da autorização de introdução no mercado deve manter registos pormenorizados de todas as suspeitas de reacções adversas que ocorram, quer na Comunidade, quer em países terceiros.
+1. Para o cumprimento das suas tarefas de farmacovigilância, os titulares de autorizações de introdução no mercado devem aplicar um sistema de farmacovigilância equivalente ao sistema de farmacovigilância do Estado-Membro relevante previsto no n.º 1 do artigo 101.º
 
-Salvo em circunstâncias excepcionais, essas reacções são comunicadas sob a forma de relatório por via electrónica, em conformidade com as directrizes referidas no n.º 1 do artigo 106.º
+2. Com base no sistema de farmacovigilância referido no n.º 1, os titulares de autorizações de introdução no mercado procedem à avaliação científica de todas as informações, ponderam opções de minimização e prevenção dos riscos e tomam as medidas reguladoras necessárias.
 
-2. O titular da autorização de introdução no mercado deve registar todas as suspeitas de reacções adversas graves para as quais tenha sido alertado por profissionais de saúde, devendo comunicá-las prontamente à autoridade competente do Estado-Membro em cujo território se tenha produzido o incidente, e o mais tardar 15 dias após ter recebido a informação.
+Os titulares de autorizações de introdução no mercado devem efectuar auditorias periódicas dos seus sistemas de farmacovigilância. Registam no dossiê principal do sistema de farmacovigilância as conclusões principais dessa auditoria e, com base nessas conclusões, asseguram a elaboração e a aplicação das medidas correctivas adequadas. Depois de todas as medidas correctivas terem sido executadas, as menções registadas podem ser retiradas.
 
-3. O titular da autorização de introdução no mercado deve registar todas as outras suspeitas de reacções adversas graves, que preencham os critérios de notificação de acordo com as directrizes referidas no n.º 1 do artigo 106.º, de que devesse, razoavelmente, ter tido conhecimento, devendo comunicá-las prontamente à autoridade competente do Estado-Membro em cujo território se tenha produzido o incidente, e o mais tardar 15 dias após ter recebido a informação.
+3. No âmbito do sistema de farmacovigilância, o titular da autorização de introdução no mercado deve:
 
-4. O titular da autorização de introdução no mercado deve assegurar que todas as suspeitas de reacções adversas graves inesperadas, bem como todas as suspeitas de transmissão de um agente infeccioso através de um medicamento ocorridas num país terceiro, sejam prontamente comunicadas, em conformidade com as directrizes referidas no n.º 1 do artigo 106.º, a fim de que a Agência e as autoridades competentes dos Estados-Membros em que o medicamento está autorizado delas possam ter conhecimento, e o mais tardar 15 dias após ter recebido a informação.
+a) Dispor, de modo permanente e contínuo, de uma pessoa responsável pela farmacovigilância que possua as qualificações adequadas;
 
-5. Em derrogação dos n.^os^ 2, 3 e 4, no que respeita aos medicamentos que sejam abrangidos pela Directiva 87/22/CEE, que tenham beneficiado de procedimentos nos termos dos artigos 28.º e 29.º da presente directiva ou que tenham sido objecto dos procedimentos previstos nos artigos 32.º, 33.º e 34.º da presente directiva, o titular da autorização de introdução no mercado deve igualmente assegurar que todas as suspeitas de reacções adversas graves ocorridas na Comunidade sejam comunicadas por forma a serem acessíveis ao Estado-Membro de referência ou a uma autoridade competente que aja na qualidade de Estado-Membro de referência. O Estado-Membro de referência deve assumir a responsabilidade da análise e do acompanhamento das referidas reacções adversas.
+b) Gerir e disponibilizar, a pedido, o dossiê principal do sistema de farmacovigilância;
 
-6. A menos que tenham sido estabelecidas outras obrigações como condição para a concessão da autorização de comercialização ou, subsequentemente, tal como indicado nas directrizes referidas no n.º 1 do artigo 106.º, a comunicação de quaisquer reacções adversas deve ser feita à autoridade competente, sob a forma de relatório periódico actualizado de segurança, imediatamente, mediante pedido, ou pelo menos de seis em seis meses após a concessão de autorização e até à colocação no mercado. Os relatórios periódicos actualizados de segurança serão também imediatamente apresentados mediante pedido ou, pelos menos, de seis em seis meses durante os primeiros dois anos subsequentes à primeira colocação no mercado e anualmente durante os dois anos seguintes e, posteriormente, de três em três anos, ou imediatamente, mediante pedido.
+c) Aplicar um sistema de gestão de riscos para cada medicamento;
 
-Dos relatórios periódicos actualizados de segurança deve constar uma avaliação científica da relação risco-benefício do medicamento.
+d) Controlar os resultados das medidas de minimização dos riscos previstas no plano de gestão dos riscos ou estabelecidas como condições para a autorização de introdução no mercado nos termos dos artigos 21.º-A, 22.º ou 22.º-A;
 
-7. A Comissão pode alterar o n.º 6 tendo em conta a experiência adquirida com a sua aplicação. Essa medida, que tem por objecto alterar elementos não essenciais da presente directiva, é aprovada pelo procedimento de regulamentação com controlo a que se refere o n.º 2-A do artigo 121.º
+e) Actualizar o sistema de gestão de riscos e controlar os dados de farmacovigilância para determinar se existem novos riscos ou se os riscos se alteraram, ou se existem alterações na relação risco-benefício dos medicamentos.
 
-8. Após a concessão da autorização de introdução no mercado, o respectivo titular pode requerer a modificação dos prazos referidos no n.º 6, nos termos do Regulamento (CE) n.º 1084/2003 da Comissão ([^30^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#E0030)).
+A pessoa qualificada referida na alínea a) do primeiro parágrafo deve residir e exercer a sua actividade na União, e é responsável pela criação e gestão do sistema de farmacovigilância. O titular da autorização de introdução no mercado comunica o nome e as coordenadas da pessoa qualificada à autoridade competente e à Agência.
 
-9. O titular de uma autorização de introdução no mercado não pode comunicar ao público em geral informações sobre questões de farmacovigilância relativas ao seu medicamento autorizado sem que haja prévia ou simultaneamente notificado a autoridade competente.
-
-Em qualquer dos casos, o titular de uma autorização de introdução no mercado deve assegurar-se de que essas informações são apresentadas de forma objectiva e não são enganosas.
-
-Os Estados-Membros tomam as medidas necessárias para assegurar que o titular de uma autorização de introdução no mercado que não cumpra estas obrigações seja passível de sanções efectivas, proporcionadas e dissuasivas.
+4. Não obstante o disposto no n.º 3, as autoridades nacionais competentes podem solicitar a nomeação de uma pessoa de contacto sobre questões de farmacovigilância a nível nacional, que informará a pessoa qualificada responsável pelas actividades de farmacovigilância.

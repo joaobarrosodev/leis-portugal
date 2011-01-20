@@ -8,7 +8,7 @@ b) A composição qualitativa e quantitativa em substâncias activas por unidade
 
 c) A apresentação e conteúdo em peso, volume ou unidades de administração;
 
-d) A lista dos excipientes com acção ou efeito notórios previstos nas [**►M4**](http://publications.europa.eu/resource/celex/304L0027) indicações pormenorizadas**◄** publicadas por força do artigo 65.º No entanto, se se tratar de um produto injectável, de uma preparação tópica ou de um colírio, devem ser mencionadas todas as substâncias;
+d) A lista dos excipientes com acção ou efeito notórios previstos nas [**►M4**](http://publications.europa.eu/resource/celex/32004L0027) indicações pormenorizadas**◄** publicadas por força do artigo 65.º No entanto, se se tratar de um produto injectável, de uma preparação tópica ou de um colírio, devem ser mencionadas todas as substâncias;
 
 e) O modo e, se necessário, a via de administração; deve ser previsto um espaço na embalagem que permita ao farmacêutico indicar a posologia prescrita;
 

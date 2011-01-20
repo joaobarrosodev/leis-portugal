@@ -4,9 +4,9 @@
 
 2. A autorização de introdução no mercado pode ser renovada ao fim de cinco anos com base numa reavaliação da relação risco-benefício pela autoridade competente do Estado-Membro de autorização.
 
-Para o efeito, o titular da autorização de introdução no mercado deve fornecer à autoridade competente uma versão consolidada do processo no que respeita à qualidade, segurança e eficácia, incluindo todas as alterações introduzidas desde que foi concedida a autorização de introdução no mercado, pelo menos seis meses antes de a autorização de introdução no mercado caducar de acordo com o n.º 1.
+Para o efeito, o titular da autorização de introdução no mercado fornece à autoridade nacional competente uma versão consolidada do processo no que respeita à qualidade, à segurança e à eficácia, incluindo a avaliação dos dados constantes das comunicações de suspeitas de reacções adversas e dos relatórios periódicos actualizados de segurança apresentados em conformidade com o título IX, bem como informações sobre todas as alterações introduzidas desde a concessão da autorização de introdução no mercado, pelo menos nove meses antes de a autorização de introdução no mercado caducar, de acordo com o n.º 1.
 
-3. Uma vez renovada, a autorização de introdução no mercado é válida por um período ilimitado, a menos que a autoridade competente, por motivos justificados relacionados com a farmacovigilância, decida prever uma renovação adicional de cinco anos, de acordo com o n.º 2.
+3. Uma vez renovada, a autorização de introdução no mercado é válida por um período ilimitado, a menos que a autoridade nacional competente, por motivos justificados relacionados com a farmacovigilância, nomeadamente a exposição de um número insuficiente de doentes ao medicamento em causa, decida prever uma renovação suplementar de cinco anos, de acordo com o n.º 2.
 
 4. Caducará a autorização que, nos três anos a seguir à sua concessão, não seja seguida da efectiva comercialização do medicamento autorizado no Estado-Membro que o autorizou.
 

@@ -1,0 +1,3 @@
+###### Artigo 107.ºO
+
+Após o início de um estudo, todas as alterações substanciais do protocolo devem ser apresentadas, antes da sua execução, à autoridade nacional competente ou ao Comité de Avaliação do Risco de Farmacovigilância, conforme o caso. A autoridade nacional competente ou o Comité de Avaliação do Risco de Farmacovigilância, conforme o caso, analisam as alterações e informam o titular da autorização de introdução no mercado da sua aprovação ou da sua oposição. Se adequado, o titular da autorização de introdução no mercado informa os Estados-Membros em que o estudo está a ser realizado.

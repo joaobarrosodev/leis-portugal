@@ -2,7 +2,7 @@
 
 1. Os Estados-Membros tomam todas as medidas adequadas para que as autoridades competentes em causa transmitam entre si as informações apropriadas para garantir o respeito pelas exigências fixadas para as autorizações referidas nos artigos 40.º e 77.º, para os certificados referidos no n.º 5 do artigo 111.º ou para a autorização de introdução no mercado.
 
-2. Mediante pedido fundamentado, os Estados-Membros comunicam imediatamente os relatórios referidos no n.º 3 do artigo 111.º às autoridades competentes de outro Estado-Membro.
+2. Mediante pedido fundamentado, os Estados-Membros enviam todos os relatórios referidos no n.º 3 do artigo 111.º às autoridades competentes de outro Estado-Membro ou à Agência por via electrónica.
 
 3. As conclusões obtidas nos termos do n.º 1 do artigo 111.º são válidas em toda a Comunidade.
 

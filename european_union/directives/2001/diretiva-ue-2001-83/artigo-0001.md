@@ -1,14 +1,12 @@
 ###### Artigo 1.º
 
-Para efeitos da presente directiva, entende-se por:
-
 2) «Medicamento»: a) Toda a substância ou associação de substâncias apresentada como possuindo propriedades curativas ou preventivas relativas a doenças em seres humanos; ou b) Toda a substância ou associação de substâncias que possa ser utilizada ou administrada em seres humanos com vista a estabelecer um diagnóstico médico ou a restaurar, corrigir ou modificar funções fisiológicas ao exercer uma acção farmacológica, imunológica ou metabólica, ou a estabelecer um diagnóstico médico.
 
 3) «Substância»: Toda a matéria, seja qual for a sua origem, podendo esta ser: — humana, tal como — o sangue humano e os produtos derivados do sangue humano, — animal, tal como — os microrganismos, animais inteiros, partes de órgãos, secreções animais, toxinas, substâncias obtidas por extracção, produtos derivados do sangue, — vegetal, tal como — os microrganismos, plantas, partes de plantas, secreções vegetais, substâncias obtidas por extracção, — química, tal como — os elementos, as matérias químicas naturais e os produtos químicos de transformação e de síntese.
 
 4) «Medicamento imunológico»: Qualquer medicamento que consista em vacinas, toxinas, soros ou alergénios: a) Vacinas, toxinas ou soros, abrangendo: i) os agentes utilizados com vista a provocar uma imunidade activa tais como a vacina anticolérica, a BCG, a vacina antipoliomielítica, a vacina antivariólica, ii) os agentes utilizados com vista a diagnosticar o grau de imunidade, compreendendo nomeadamente a tuberculina, assim como a tuberculina PPD, as toxinas utilizadas para os testes de *Schick* e de *Dick*, a brucelina, iii) os agentes utilizados com vista a provocar uma imunidade passiva tais como a antitoxina diftérica, a globulina antivariólica, a globulina antilinfocitária; b) Produtos alergénios tal como qualquer medicamento destinado a identificar ou induzir uma alteração adquirida específica na resposta imunológica a um agente alergénio.
 
-4-A) *«Medicamento de terapia avançada»*: Produto definido no artigo 2.º do Regulamento (CE) n.º 1394/2007 do Parlamento Europeu e do Conselho, de 13 de Novembro de 2007, relativo a medicamentos de terapia avançada ([^20^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#E0020)).
+4-A) *«Medicamento de terapia avançada»*: Produto definido no artigo 2.º do Regulamento (CE) n.º 1394/2007 do Parlamento Europeu e do Conselho, de 13 de Novembro de 2007, relativo a medicamentos de terapia avançada ([^20^](http://publications.europa.eu/resource/cellar/30286bb3-9946-44f6-97ed-d2a579e7a370.0018.03/DOC_1#E0020)).
 
 5) «Medicamento homeopático»: Qualquer medicamento obtido a partir de substâncias denominadas *stocks* homeopáticos, em conformidade com um processo de fabrico homeopático descrito na Farmacopeia Europeia ou, na falta de tal descrição, nas farmacopeias actualmente utilizadas de modo oficial nos Estados-Membros. Os medicamentos homeopáticos podem conter vários princípios.
 
@@ -16,21 +14,19 @@ Para efeitos da presente directiva, entende-se por:
 
 7) «Gerador de radionuclídeos»: Qualquer sistema que contenha um radionuclídeo genitor específico a partir do qual se produz um radionuclídeo de filiação obtido por eluição ou por outro método e utilizado num medicamento radiofarmacêutico.
 
-8) [**►M4**](http://publications.europa.eu/resource/celex/304L0027) «Kit»**◄**: Qualquer preparado destinado a ser reconstituído ou combinado com radionuclídeos no medicamento radiofarmacêutico final, normalmente antes da sua administração.
+8) [**►M4**](http://publications.europa.eu/resource/celex/32004L0027) «Kit»**◄**: Qualquer preparado destinado a ser reconstituído ou combinado com radionuclídeos no medicamento radiofarmacêutico final, normalmente antes da sua administração.
 
 9) «Precursor de radionuclídeos»: Qualquer outro radionuclídeo produzido para a rotulagem radioactiva de uma outra substância antes da sua administração.
 
 10) «Medicamentos derivados do sangue ou do plasma humanos»: Medicamentos à base de componentes de sangue preparados industrialmente por estabelecimentos públicos ou privados; tais medicamentos compreendem nomeadamente a albumina, os factores de coagulação e as imunoglobulinas de origem humana.
 
-11) «Reacção adversa»: Qualquer reacção nociva e involuntária a um medicamento que ocorra com doses geralmente utilizadas no ser humano na profilaxia, diagnóstico ou tratamento de doenças ou na recuperação, correcção ou modificação de funções fisiológicas.
+11) «Reacção adversa»: Uma reacção nociva e não intencional a um medicamento.
 
 12) «Reacção adversa grave»: Qualquer reacção adversa que conduza à morte, ponha a vida em perigo, requeira a hospitalização ou o prolongamento da hospitalização, conduza a incapacidade persistente ou significativa ou envolva uma anomalia congénita.
 
 13) «Reacção adversa inesperada»: Qualquer reacção adversa cuja natureza, gravidade ou consequências não sejam compatíveis com os dados constantes do resumo das características do produto.
 
-14) «Relatórios periódicos actualizados de segurança»: As comunicações periódicas dos registos referidos no artigo 104.º
-
-15) «Estudo de segurança pós-autorização»: Um estudo farmacoepidemiológico ou um ensaio clínico efectuado em conformidade com os termos da autorização de introdução no mercado, destinado a identificar ou quantificar um risco de segurança associado a um medicamento autorizado.
+15) «Estudo de segurança após autorização»: Um estudo sobre um medicamento autorizado destinado a identificar, caracterizar ou quantificar um risco de segurança, a confirmar o perfil de segurança do medicamento ou a medir a eficácia das medidas de gestão dos riscos.
 
 16) «Abuso de medicamentos»: A utilização intencional e excessiva, persistente ou esporádica, de medicamentos associada a consequências físicas ou psicológicas lesivas.
 
@@ -56,11 +52,19 @@ Para efeitos da presente directiva, entende-se por:
 
 26) «Folheto informativo»: A literatura com informações destinadas ao utilizador, que acompanha o medicamento.
 
-27) «Agência»: A Agência Europeia de Medicamentos, criada pelo Regulamento (CE) n.º 726/2004 ([^21^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#E0021)).
+27) «Agência»: A Agência Europeia de Medicamentos, criada pelo Regulamento (CE) n.º 726/2004 ([^21^](http://publications.europa.eu/resource/cellar/30286bb3-9946-44f6-97ed-d2a579e7a370.0018.03/DOC_1#E0021)).
 
 28) «Risco associado ao uso do medicamento»: — Qualquer risco para a saúde dos doentes ou a saúde pública relacionado com a qualidade, a segurança e a eficácia do medicamento; — Qualquer risco de efeitos indesejados sobre o ambiente.
 
 28-A) «Relação risco-benefício»: Uma avaliação dos efeitos terapêuticos positivos do medicamento em relação ao risco definido no primeiro travessão do ponto 28).
+
+28-B) Sistema de gestão de riscos: um conjunto de actividades e medidas de farmacovigilância destinadas a identificar, caracterizar, prevenir ou minimizar os riscos relacionados com um medicamento, incluindo a avaliação da eficácia dessas actividades e medidas.
+
+28-C) Plano de gestão dos riscos: uma descrição detalhada do sistema de gestão de riscos.
+
+28-D) Sistema de farmacovigilância: um sistema utilizado pelo titular de uma autorização de introdução no mercado e pelos Estados-Membros a fim de cumprir as tarefas e as responsabilidades constantes do título IX, tendo em vista o acompanhamento da segurança dos medicamentos autorizados e a detecção de alterações na respectiva relação risco-benefício.
+
+28-E) Dossiê principal do sistema de farmacovigilância: Uma descrição pormenorizada do sistema de farmacovigilância utilizado pelo titular da autorização de introdução no mercado no que diz respeito a um ou vários medicamentos autorizados.
 
 29) Medicamento tradicional à base de plantas: Qualquer medicamento à base de plantas que observe as condições do n.º 1 do artigo 16.ºA.
 

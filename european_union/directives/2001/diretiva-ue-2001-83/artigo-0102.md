@@ -1,7 +1,17 @@
 ###### Artigo 102.º
 
-A fim de garantir a aprovação de decisões regulamentares adequadas e harmonizadas relativamente aos medicamentos autorizados na Comunidade, tendo em conta as informações obtidas sobre suspeitas de reacções adversas aos medicamentos em condições normais de utilização, os Estados-Membros devem criar um sistema de farmacovigilância. Este sistema deve ser utilizado para recolher informações úteis para a vigilância dos medicamentos, nomeadamente sobre as reacções adversas nos seres humanos, e para proceder à avaliação científica dessas informações.
+Os Estados-Membros:
 
-Os Estados-Membros asseguram que as informações pertinentes recolhidas através do referido sistema sejam comunicadas aos outros Estados-Membros e à Agência. Estas informações são registadas na base de dados referida no artigo 51.º, n.º 1, segundo parágrafo, alínea l), do Regulamento (CE) n.º 726/2004 e devem poder ser consultadas em permanência por todos os Estados-Membros e de imediato pelo público.
+a) Tomam todas as medidas adequadas para incentivar os doentes, os médicos, os farmacêuticos e outros profissionais de saúde a notificarem as suspeitas de reacções adversas à autoridade nacional competente; as organizações representativas dos consumidores, dos doentes e dos profissionais de saúde podem, se necessário, participar nestas medidas;
 
-Este sistema deve ter igualmente em conta eventuais informações sobre a utilização indevida e abusiva dos medicamentos com possível impacto na avaliação dos respectivos benefícios e riscos.
+b) Facilitam a notificação dessas suspeitas pelos doentes pondo à sua disposição, para além de meios de declaração em linha, outros modos de declaração;
+
+c) Tomam todas as medidas adequadas para obter dados precisos e verificáveis para a avaliação científica das notificações de suspeitas de reacções adversas;
+
+d) Garantem que o público disponha, em tempo útil, de informações importantes sobre questões de farmacovigilância relativas à utilização de determinado medicamento, mediante a respectiva publicação numa página da Internet e, se necessário, através de outros meios públicos de informação;
+
+e) Asseguram, através de métodos de recolha de informações e, se necessário, através do acompanhamento das notificações de suspeitas de reacções adversas, que sejam tomadas todas as medidas apropriadas para identificar todos os medicamentos biológicos receitados, distribuídos ou vendidos no seu território que sejam alvo de uma tal notificação, tendo na devida conta a denominação do medicamento, nos termos do n.º 1 do artigo 20.º, e o número do lote;
+
+f) Tomam as medidas necessárias para assegurar que os titulares de autorizações de introdução no mercado que não cumpram as obrigações estabelecidas no presente título sejam objecto de sanções efectivas, proporcionadas e dissuasivas.
+
+Para efeitos da aplicação das alíneas a) e e) do primeiro parágrafo, os Estados-Membros podem impor obrigações específicas a médicos, farmacêuticos e outros profissionais de saúde.
