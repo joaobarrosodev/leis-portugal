@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2010-12-31 | Directiva 2010/84/UE do Parlamento Europeu e do Conselho, de 15 de Dezembro de 2010 |
+| 2011-01-20 | leis-portugal (ato por identificar) |

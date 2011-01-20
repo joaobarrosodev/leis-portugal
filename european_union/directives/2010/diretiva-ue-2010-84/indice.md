@@ -4,6 +4,50 @@
 
 [Artigo 1.º — Alterações da Directiva 2001/83/CE](artigo-0001.md)
 
+## «TÍTULO IX
+
+### FARMACOVIGILÂNCIA
+
+## CAPÍTULO 1
+
+[Disposições Gerais](disposicoes-gerais.md)
+
+## CAPÍTULO 2
+
+[Transparência e comunicação](transparencia-e-comunicacao.md)
+
+## CAPÍTULO 3
+
+### Registo, comunicação e avaliação de dados de farmacovigilância
+
+## Secção 1
+
+[Registo e comunicação de suspeitas de reacções adversas](registo-e-comunicacao-de-suspeitas-de-reaccoes-adversas.md)
+
+## Secção 2
+
+[Relatórios periódicos actualizados de segurança](relatorios-periodicos-actualizados-de-seguranca.md)
+
+## Secção 3
+
+[Detecção dos sinais](deteccao-dos-sinais.md)
+
+## Secção 4
+
+[Procedimento de urgência da União](procedimento-de-urgencia-da-uniao.md)
+
+## Secção 5
+
+[Publicação de avaliações](publicacao-de-avaliacoes.md)
+
+## CAPÍTULO 4
+
+[Supervisão dos estudos de segurança após autorização](supervisao-dos-estudos-de-seguranca-apos-autorizacao.md)
+
+## CAPÍTULO 5
+
+[Execução, delegação e orientações](execucao-delegacao-e-orientacoes.md)
+
 [Artigo 2.º — Disposições transitórias](artigo-0002.md)
 
 [Artigo 3.º — Transposição](artigo-0003.md)
@@ -14,28 +58,30 @@
 
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/80b9a78d-aeea-4977-8b4c-b56bcd4b3b0c.0012.03/DOC_1#ntc1-L_2010348PT.01007401-E0001) [JO C 306 de 16.12.2009, p. 28](http://publications.europa.eu/resource/oj/JOC_2009_306_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/38408e8a-b7bc-467b-8b54-22309d9710e0.0018.03/DOC_1#src.E0001)) JO C 306 de 16.12.2009, p. 28.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/80b9a78d-aeea-4977-8b4c-b56bcd4b3b0c.0012.03/DOC_1#ntc2-L_2010348PT.01007401-E0002) [JO C 79 de 27.3.2010, p. 50](http://publications.europa.eu/resource/oj/JOC_2010_079_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/38408e8a-b7bc-467b-8b54-22309d9710e0.0018.03/DOC_1#src.E0002)) JO C 79 de 27.3.2010, p. 50.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/80b9a78d-aeea-4977-8b4c-b56bcd4b3b0c.0012.03/DOC_1#ntc3-L_2010348PT.01007401-E0003) [JO C 229 de 23.9.2009, p. 19](http://publications.europa.eu/resource/oj/JOC_2009_229_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/38408e8a-b7bc-467b-8b54-22309d9710e0.0018.03/DOC_1#src.E0003)) JO C 229 de 23.9.2009, p. 19.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/80b9a78d-aeea-4977-8b4c-b56bcd4b3b0c.0012.03/DOC_1#ntc4-L_2010348PT.01007401-E0004) Posição do Parlamento Europeu de 22 de Setembro de 2010 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 29 de Novembro de 2010.
+> ([^4^](http://publications.europa.eu/resource/cellar/38408e8a-b7bc-467b-8b54-22309d9710e0.0018.03/DOC_1#src.E0004)) Posição do Parlamento Europeu de 22 de Setembro de 2010 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 29 de Novembro de 2010.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/80b9a78d-aeea-4977-8b4c-b56bcd4b3b0c.0012.03/DOC_1#ntc5-L_2010348PT.01007401-E0005) [JO C 311 de 28.11.2001, p. 67](http://publications.europa.eu/resource/oj/JOC_2001_311_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/38408e8a-b7bc-467b-8b54-22309d9710e0.0018.03/DOC_1#src.E0005)) JO C 311 de 28.11.2001, p. 67.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/80b9a78d-aeea-4977-8b4c-b56bcd4b3b0c.0012.03/DOC_1#ntc6-L_2010348PT.01007401-E0006) [JO C 136 de 30.4.2004, p. 1](http://publications.europa.eu/resource/oj/JOC_2004_136_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/38408e8a-b7bc-467b-8b54-22309d9710e0.0018.03/DOC_1#src.E0006)) JO C 136 de 30.4.2004, p. 1.
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/80b9a78d-aeea-4977-8b4c-b56bcd4b3b0c.0012.03/DOC_1#ntc7-L_2010348PT.01007401-E0007) [JO L 121 de 1.5.2001, p. 34](http://publications.europa.eu/resource/oj/JOL_2001_121_R_TOC).
+> ([^7^](http://publications.europa.eu/resource/cellar/38408e8a-b7bc-467b-8b54-22309d9710e0.0018.03/DOC_1#src.E0007)) JO L 121 de 1.5.2001, p. 34.
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/80b9a78d-aeea-4977-8b4c-b56bcd4b3b0c.0012.03/DOC_1#ntc8-L_2010348PT.01007401-E0008) [JO C 281 de 23.11.1995, p. 31](http://publications.europa.eu/resource/oj/JOC_1995_281_R_TOC).
+> ([^8^](http://publications.europa.eu/resource/cellar/38408e8a-b7bc-467b-8b54-22309d9710e0.0018.03/DOC_1#src.E0008)) JO C 281 de 23.11.1995, p. 31.
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/80b9a78d-aeea-4977-8b4c-b56bcd4b3b0c.0012.03/DOC_1#ntc9-L_2010348PT.01007401-E0009) [JO C 8 de 12.1.2001, p. 1](http://publications.europa.eu/resource/oj/JOC_2001_008_R_TOC).
+> ([^9^](http://publications.europa.eu/resource/cellar/38408e8a-b7bc-467b-8b54-22309d9710e0.0018.03/DOC_1#src.E0009)) JO C 8 de 12.1.2001, p. 1.
 
-> [(^10^)](http://publications.europa.eu/resource/cellar/80b9a78d-aeea-4977-8b4c-b56bcd4b3b0c.0012.03/DOC_1#ntc10-L_2010348PT.01007401-E0010) [JO C 218 de 13.8.2008, p. 30](http://publications.europa.eu/resource/oj/JOC_2008_218_R_TOC).
+> ([^10^](http://publications.europa.eu/resource/cellar/38408e8a-b7bc-467b-8b54-22309d9710e0.0018.03/DOC_1#src.E0010)) JO C 218 de 13.8.2008, p. 30.
 
-> [(^11^)](http://publications.europa.eu/resource/cellar/80b9a78d-aeea-4977-8b4c-b56bcd4b3b0c.0012.03/DOC_1#ntc11-L_2010348PT.01007401-E0011) [JO L 184 de 17.7.1999, p. 23](http://publications.europa.eu/resource/oj/JOL_1999_184_R_TOC).
+> ([^11^](http://publications.europa.eu/resource/cellar/38408e8a-b7bc-467b-8b54-22309d9710e0.0018.03/DOC_1#src.E0011)) JO L 184 de 17.7.1999, p. 23.
 
-> [(^12^)](http://publications.europa.eu/resource/cellar/80b9a78d-aeea-4977-8b4c-b56bcd4b3b0c.0012.03/DOC_1#ntc12-L_2010348PT.01007401-E0012) [JO C 321 de 31.12.2003, p. 1](http://publications.europa.eu/resource/oj/JOC_2003_321_R_TOC).
+> ([^12^](http://publications.europa.eu/resource/cellar/38408e8a-b7bc-467b-8b54-22309d9710e0.0018.03/DOC_1#src.E0012)) JO C 321 de 31.12.2003, p. 1.
 
-> [(^13^)](http://publications.europa.eu/resource/cellar/80b9a78d-aeea-4977-8b4c-b56bcd4b3b0c.0012.03/DOC_1#ntc13-L_2010348PT.01007401-E0014) Ver página 1 do presente Jornal Oficial.
+> ([^13^](http://publications.europa.eu/resource/cellar/38408e8a-b7bc-467b-8b54-22309d9710e0.0018.03/DOC_1#src.E0013)) JO L 262 de 14.10.2003, p. 22.».
+
+> ([^14^](http://publications.europa.eu/resource/cellar/38408e8a-b7bc-467b-8b54-22309d9710e0.0018.03/DOC_1#src.E0014)) Ver página 1 do presente Jornal Oficial.
