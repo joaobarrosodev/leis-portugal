@@ -20,11 +20,15 @@
 
 [Artigo 9.º — Plano de segurança](artigo-0009.md)
 
+[Artigo 9.º-A — Instruções aos passageiros](artigo-0009-a.md)
+
+[Artigo 9.º-B — Rol de chamada e instruções em caso de emergência](artigo-0009-b.md)
+
 [Artigo 10.º — Marcações nos meios de salvação](artigo-0010.md)
 
 [Artigo 11.º — Acondicionamento de meios de salvação em locais fechados](artigo-0011.md)
 
-[Artigo 12.º — Manutenção e inspecções periódicas](artigo-0012.md)
+[Artigo 12.º — Manutenção, inspecções e exercícios periódicos](artigo-0012.md)
 
 [Artigo 13.º — Meios de salvação em situações especiais](artigo-0013.md)
 
@@ -116,7 +120,9 @@
 
 ### Capítulo 2 — Rebocadores
 
-### Subcapítulo 1 — Rebocadores registados no alto com arqueação bruta inferior a 500
+### Subcapítulo 1 — Rebocadores registados no alto
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 9/2011 - Diário da República n.º 12/2011, Série I de 2011-01-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2011-280895), em vigor a partir de 2011-01-23
 
 [Artigo 25.º — Embarcações de sobrevivência](anexo-n-o-1/artigo-0025.md)
 
@@ -212,7 +218,9 @@
 
 ### Capítulo 5 — Embarcações de pesca
 
-### Subcapítulo 1 — Embarcações registadas na pesca do largo
+### Subcapítulo 1 — Embarcações registadas na pesca do largo com comprimento igual ou superior a 24 m
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 9/2011 - Diário da República n.º 12/2011, Série I de 2011-01-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2011-280895), em vigor a partir de 2011-01-23
 
 [Artigo 58.º — Embarcações de sobrevivência](anexo-n-o-1/artigo-0058.md)
 

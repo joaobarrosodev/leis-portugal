@@ -4,7 +4,7 @@
 
 a) Regulamento - o Regulamento dos Meios de Salvação, constante do anexo n.º 1 a este diploma;
 
-b) Convenção - a Convenção Internacional para a Salvaguarda da Vida Humana no Mar, de 1974;
+b) Convenção - a Convenção Internacional para a Salvaguarda da Vida Humana no Mar, de 1974, bem como as respectivas alterações, na sua actual redacção;
 
 c) Meios de salvação - os equipamentos individuais, colectivos e de alerta colocados a bordo dos navios para utilização em caso de sinistro;
 
@@ -43,3 +43,5 @@ s) Fato de imersão - o fato protector que reduz a perda de calor do corpo de um
 t) Ajuda térmica - o saco ou fato de material impermeável e de baixa condutibilidade térmica.
 
 2 - Para os efeitos previstos no presente diploma, são ainda susceptíveis da aplicação outras definições constantes da Convenção.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 9/2011 - Diário da República n.º 12/2011, Série I de 2011-01-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2011-280895), em vigor a partir de 2011-01-23

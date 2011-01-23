@@ -18,8 +18,10 @@ a) Manter a boiar uma pessoa exausta ou inconsciente com a boca acima de água a
 
 b) Poder voltar na água o corpo de uma pessoa inconsciente, em qualquer posição, para que a boca fique fora de água em menos de cinco segundos.
 
-4 - Os coletes de salvação destinados a adultos devem ter uma flutuabilidade de, pelo menos, 155 N e os destinados a crianças de 66,7 N, não devendo a mesma diminuir mais de 5% depois de uma imersão em água doce durante vinte e quatro horas.
+4 - Os coletes de salvação destinados a adultos devem ter uma flutuabilidade de, pelo menos, 150 N e os destinados a crianças de 66,7 N, não devendo a flutuabilidade diminuir mais de 5 % depois de uma imersão em água doce durante 24 horas.
 
 5 - Os coletes de salvação devem permitir às pessoas que os usem nadar uma distância curta e subir para bordo de uma embarcação de sobrevivência.
 
 6 - Cada colete de salvação deve ser provido de um apito firmemente ligado por um fiel.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 9/2011 - Diário da República n.º 12/2011, Série I de 2011-01-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2011-280895), em vigor a partir de 2011-01-23
