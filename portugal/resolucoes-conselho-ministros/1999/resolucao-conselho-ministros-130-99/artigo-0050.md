@@ -10,6 +10,14 @@ b) Índice de construção: 0,02;
 
 c) Área máxima de pavimentos a edificar, incluindo anexos: 400 m2;
 
-d) O abastecimento domiciliário de água e a drenagem de esgotos devem ser assegurados pela constituição de sistemas autónomos de promoção privada, não sendo imputável à autarquia a extensão das redes públicas.
+d) Sem prejuízo da legislação em vigor respeitante à RAN e das alíneas anteriores, nos espaços agrícolas é autorizada a construção de habitação própria do proprietário agricultor da exploração agrícola, de acordo com os seguintes critérios:
+
+i) O requerente é agricultor, nos termos regulamentares sectoriais, responsável pela exploração agrícola e proprietário do prédio onde se pretende localizar a habitação, facto que deve ser comprovado pelas entidades competentes;
+
+ii) A área mínima do prédio é de 4ha;
+
+iii) Os prédios que constituem a exploração agrícola em que se localiza a edificação são inalienáveis durante o prazo de 10 anos subsequentes à construção, salvo por dívidas relacionadas com a aquisição de bens imóveis da exploração e de que esta seja garantia, ou por dívidas fiscais devendo esse ónus constar do registo predial da habitação. Este ónus não se aplica quando a transmissão de quaisquer direitos reais sobre esses prédios ocorrer entre agricultores e desde que se mantenha a afectação da edificação ao uso exclusivo da habitação para residência própria do adquirente - agricultor.
 
 3 - Sem prejuízo da legislação em vigor, nas áreas em que haja sobreposição com áreas integradas na REN é aplicado o disposto no artigo 23.º do presente Regulamento.
+
+> Alterado pelo/a Artigo 1.º do/a [Aviso n.º 2649/2011](https://diariodarepublica.pt/dr/detalhe/aviso/2649-2011-1859584), publicado em 2011-01-25.
