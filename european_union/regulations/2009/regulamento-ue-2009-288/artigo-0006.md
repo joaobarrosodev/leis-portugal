@@ -12,8 +12,8 @@ c) Fornecedores e/ou distribuidores dos produtos;
 
 d) Organizações que ajam em nome de um ou mais estabelecimentos de ensino ou autoridades educativas e que tenham sido constituídas especificamente para esse fim;
 
-e) Qualquer outra entidade pública ou privada que gira: i) A distribuição de frutas e produtos hortícolas, frutas e produtos hortícolas transformados, bananas e produtos derivados a estabelecimentos de ensino no quadro de um regime de distribuição de fruta nas escolas instituído ao abrigo do presente regulamento ou conforme ao presente regulamento; ii) A avaliação e/ou a comunicação.
+e) Qualquer outra entidade pública ou privada que gira:
 
 i) A distribuição de frutas e produtos hortícolas, frutas e produtos hortícolas transformados, bananas e produtos derivados a estabelecimentos de ensino no quadro de um regime de distribuição de fruta nas escolas instituído ao abrigo do presente regulamento ou conforme ao presente regulamento;
 
-ii) A avaliação e/ou a comunicação.
+ii) A monitorização, a avaliação e/ou a comunicação.

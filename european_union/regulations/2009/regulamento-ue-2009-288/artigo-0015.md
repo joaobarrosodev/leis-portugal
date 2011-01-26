@@ -4,7 +4,7 @@
 
 A partir de 2010, os Estados-Membros comunicam à Comissão anualmente, após o termo do período referido no n.º 1 do artigo 4.º e até 30 de Novembro do ano de termo desse período:
 
-a) Os resultados do exercício de monitorização, caso isso esteja previsto em conformidade com o artigo 12.º;
+a) Os resultados do exercício de monitorização, previsto no artigo 12.º, n.º 1;
 
 b) As verificações *in loco* efectuadas em conformidade com os artigos 13.º e 16.º e as constatações correspondentes.
 
@@ -12,4 +12,4 @@ b) As verificações *in loco* efectuadas em conformidade com os artigos 13.º e
 
 3. A Comissão publica com regularidade as estratégias dos Estados-Membros e os resultados dos exercícios de monitorização e de avaliação que estes levem a efeito.
 
-4. Caso um Estado-Membro modifique a estratégia referida no artigo 3.º, comunica sem demora à Comissão a sua nova estratégia, por correio electrónico, para o endereço indicado no primeiro parágrafo do n.º 1.
+4. Caso um Estado-Membro modifique a estratégia referida no artigo 3.º, comunica à Comissão a sua nova estratégia, por correio electrónico, para o endereço indicado no n.º 1, primeiro parágrafo, até 31 de Janeiro do ano seguinte.

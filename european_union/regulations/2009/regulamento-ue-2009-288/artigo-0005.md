@@ -1,10 +1,10 @@
 ###### Artigo 5.º — Custos elegíveis
 
-1. São elegíveis para a ajuda comunitária referida no artigo 103.º-GA do Regulamento (CE) n.º 1234/2007 os seguintes custos:
+1. [**►M1**](http://publications.europa.eu/resource/celex/32011R0034) São elegíveis para a ajuda da União referida no artigo 103.º-GA do Regulamento (CE) n.º 1234/2007 os seguintes custos, excluído o imposto sobre o valor acrescentado (IVA):**◄**
 
 a) Custo das frutas e produtos hortícolas, frutas e produtos hortícolas transformados, bananas e produtos derivados, abrangidos pelo regime de distribuição de fruta nas escolas referido no n.º 1 do artigo 3.º, entregues aos estabelecimentos de ensino;
 
-b) Custos conexos, ou seja, directamente ligados à aplicação do regime de distribuição de fruta nas escolas, circunscritos: i) Aos custos da compra, arrendamento, aluguer e locação financeira de equipamento, se a estratégia o previr; ii) Aos custos da monitorização e avaliação referidas no artigo 12.º, directamente ligadas ao regime de distribuição de fruta nas escolas; iii) Aos custos de comunicação, nos quais se incluem os do cartaz referido no n.º 1 do artigo 14.º
+b) Custos conexos, ou seja, directamente ligados à aplicação do regime de distribuição de fruta nas escolas, circunscritos:
 
 i) Aos custos da compra, arrendamento, aluguer e locação financeira de equipamento, se a estratégia o previr;
 

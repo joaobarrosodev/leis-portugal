@@ -26,13 +26,13 @@ Se o número de requerentes num Estado-Membro for inferior a cinco, são sujeito
 
 O relatório de controlo divide-se nas seguintes partes:
 
-a) Uma parte geral, na qual são indicados, nomeadamente, os seguintes elementos: i) O regime em causa, o período abrangido, os pedidos de ajuda em que incidiu o controlo, as quantidades de produtos abrangidas pelo regime de distribuição de fruta nas escolas, os estabelecimentos de ensino participantes, uma estimativa, baseada nos dados disponíveis, do número de crianças a título das quais foi paga a ajuda e o montante em causa; ii) Os nomes dos responsáveis presentes;
+a) Uma parte geral, na qual são indicados, nomeadamente, os seguintes elementos:
 
 i) O regime em causa, o período abrangido, os pedidos de ajuda em que incidiu o controlo, as quantidades de produtos abrangidas pelo regime de distribuição de fruta nas escolas, os estabelecimentos de ensino participantes, uma estimativa, baseada nos dados disponíveis, do número de crianças a título das quais foi paga a ajuda e o montante em causa;
 
 ii) Os nomes dos responsáveis presentes;
 
-b) Uma parte na qual são descritas separadamente as verificações efectuadas e são indicados, nomeadamente, os seguintes elementos: i) Os documentos verificados; ii) A natureza e extensão das verificações efectuadas; iii) Observações e constatações.
+b) Uma parte na qual são descritas separadamente as verificações efectuadas e são indicados, nomeadamente, os seguintes elementos:
 
 i) Os documentos verificados;
 
@@ -40,6 +40,6 @@ ii) A natureza e extensão das verificações efectuadas;
 
 iii) Observações e constatações.
 
-9. Para efeitos da recuperação de pagamentos indevidos, aplicam-se *mutatis mutandis* os n.^os^ 1, 3, 4 e 8 do artigo 73.º do Regulamento (CE) n.º 796/2004 da Comissão [([^3])](http://publications.europa.eu/resource/cellar/cc65715c-8a37-4b4e-a2fc-90e296a0a85b.0018.03/DOC_1#ntr3-L_2009094PT.01003801-E0003).
+9. Para efeitos da recuperação de pagamentos indevidos, aplicam-se *mutatis mutandis* os n.^os^ 1, 3, 4 e 8 do artigo 73.º do Regulamento (CE) n.º 796/2004 da Comissão ([^3^](http://publications.europa.eu/resource/cellar/0db860ac-d149-4959-b29f-29a5166e001b.0018.03/DOC_1#E0003)).
 
 10. Sem prejuízo do artigo 9.º, em caso de fraude ou de negligência grave por que seja responsável, o requerente paga, além dos montantes correspondentes à recuperação de pagamentos indevidos em conformidade com o n.º 9, um montante igual à diferença entre o montante pago inicialmente e o montante a que tenha direito.

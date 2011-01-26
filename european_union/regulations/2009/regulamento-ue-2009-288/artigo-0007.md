@@ -4,6 +4,8 @@ A aprovação fica subordinada aos seguintes compromissos, a assumir por escrito
 
 a) Utilização dos produtos financiados no quadro de um regime de distribuição de fruta nas escolas instituído ao abrigo do presente regulamento ou conforme ao presente regulamento para consumo pelas crianças do seu estabelecimento de ensino ou dos estabelecimentos de ensino para os quais solicite uma ajuda;
 
+a-A) Utilização da ajuda para monitorização e avaliação do regime de distribuição de fruta nas escolas, conforme referido no artigo 12.º, ou para comunicação;
+
 b) Reembolso das ajudas pagas indevidamente para as quantidades em questão, caso se verifique que os produtos em causa não foram distribuídos às crianças referidas no artigo 2.º ou que a ajuda foi paga para produtos não elegíveis a título do presente regulamento;
 
 c) Pagamento, em caso de fraude ou de negligência grave, de um montante igual à diferença entre o montante pago inicialmente e o montante a que tenha direito;

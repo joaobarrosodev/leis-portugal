@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-04-08 | Regulamento (CE) n. o 288/2009 da Comissão, de 7 de Abril de 2009 |
+| 2011-01-26 | REGULAMENTO (UE) N. o 34/2011 |

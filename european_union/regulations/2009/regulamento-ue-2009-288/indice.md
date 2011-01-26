@@ -36,10 +36,22 @@
 
 [Artigo 17.º — Entrada em vigor](artigo-0017.md)
 
+## ANEXO I
+
+[Lista dos produtos a excluir dos regimes de distribuição de fruta nas escolas co-financiados pela Comunidade](anexo-i/lista-dos-produtos-a-excluir-dos-regimes-de-distribuicao-de.md)
+
+[ANEXO II](anexo-ii/anexo.md)
+
+[ANEXO II-A](anexo-ii-a/anexo.md)
+
+## ANEXO III
+
+[Requisitos mínimos do cartaz alusivo ao regime europeu de distribuição de fruta nas escolas](anexo-iii/requisitos-minimos-do-cartaz-alusivo-ao-regime-europeu-de-di.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/cc65715c-8a37-4b4e-a2fc-90e296a0a85b.0018.03/DOC_1#ntc1-L_2009094PT.01003801-E0001) [JO L 299 de 16.11.2007, p. 1](http://publications.europa.eu/resource/oj/JOL_2007_299_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/0db860ac-d149-4959-b29f-29a5166e001b.0018.03/DOC_1#src.E0001)) JO L 299 de 16.11.2007, p. 1.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/cc65715c-8a37-4b4e-a2fc-90e296a0a85b.0018.03/DOC_1#ntc2-L_2009094PT.01003801-E0002) [JO L 5 de 9.1.2009, p. 1](http://publications.europa.eu/resource/oj/JOL_2009_005_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/0db860ac-d149-4959-b29f-29a5166e001b.0018.03/DOC_1#src.E0002)) JO L 5 de 9.1.2009, p. 1.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/cc65715c-8a37-4b4e-a2fc-90e296a0a85b.0018.03/DOC_1#ntc3-L_2009094PT.01003801-E0003) [JO L 141 de 30.4.2004, p. 18](http://publications.europa.eu/resource/oj/JOL_2004_141_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/0db860ac-d149-4959-b29f-29a5166e001b.0018.03/DOC_1#src.E0003)) JO L 141 de 30.4.2004, p. 18.

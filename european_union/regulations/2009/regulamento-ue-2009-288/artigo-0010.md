@@ -6,7 +6,9 @@ a) Quantidades distribuídas;
 
 b) Nome e endereço ou número de identificação do estabelecimento de ensino ou da autoridade educativa a que dizem respeito os elementos referidos na alínea a);
 
-c) Número de crianças do estabelecimento de ensino correspondente, pertencentes ao grupo-alvo previsto na estratégia do Estado-Membro.
+c) Número de crianças do estabelecimento de ensino correspondente, pertencentes ao grupo-alvo previsto na estratégia do Estado-Membro;
+
+d) Documentos justificativos a definir pelos Estados-Membros.
 
 2. Os Estados-Membros estabelecem a frequência da apresentação de pedidos em conformidade com as suas estratégias, mas um período de apresentação de pedidos de ajuda não pode dizer respeito a mais de 5 meses. Se um regime se prolongar por mais de 6 meses do período referido no n.º 1 do artigo 4.º, o número mínimo de pedidos de ajuda por período é de três.
 
