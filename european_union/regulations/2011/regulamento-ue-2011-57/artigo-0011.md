@@ -1,0 +1,5 @@
+###### Artigo 11.º — Limites de captura e de esforço na pesca de profundidade
+
+1. O artigo 3.º do Regulamento (CE) n.º 2347/2002 [([^30])](http://publications.europa.eu/resource/cellar/83694933-0007-43f8-8816-90b044e713cb.0019.03/DOC_1#ntr30-L_2011024PT.01000101-E0030) é aplicável ao alabote da Gronelândia. A captura, a manutenção a bordo, o transbordo e o desembarque de alabote da Gronelândia estão sujeitos às condições referidas nesse artigo.
+
+2. Os Estados-Membros devem garantir que, em 2011, os níveis de esforço de pesca, expressos em quilowatts-dias de ausência do porto, dos navios que possuem uma autorização de pesca de profundidade referidos no artigo 3.º do Regulamento (CE) n.º 2347/2002 não excedam 65 % da média do esforço de pesca anual desenvolvido pelos seus navios em 2003 nas viagens para as quais possuíam autorizações de pesca de profundidade ou em que capturaram espécies de profundidade, indicadas nos Anexos I e II desse regulamento. O presente número só é aplicável às viagens de pesca em que sejam capturados mais de 100 kg de espécies de profundidade, com exclusão da argentina dourada.
