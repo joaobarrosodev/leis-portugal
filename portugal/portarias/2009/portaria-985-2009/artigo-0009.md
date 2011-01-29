@@ -6,9 +6,9 @@
 
 3 - Os instrumentos de acesso ao crédito referidos nos números anteriores contemplam, designadamente, duas tipologias de operações de crédito:
 
-a) MICROINVEST, para operações de crédito até (euro) 15 000, para financiamento de projectos de investimento até (euro) 15 000;
+a) MICROINVEST, para operações de crédito até (euro) 20 000, para financiamento de projectos de investimento até (euro) 20.000,00;
 
-b) INVEST+, para operações de crédito de montante superior a (euro) 15 000 e até (euro) 100 000, para financiamento de projectos de investimento superior a (euro) 15 000 e até (euro) 200 000.
+b) INVEST+, para operações de crédito de montante até (euro) 100 000 para financiamento de projectos de investimento superior a (euro) 20 000 e até (euro) 200 000.
 
 4 - Sem prejuízo do disposto na alínea b) do número anterior, os créditos a conceder, no âmbito da tipologia INVEST+, têm como limites 95 % do investimento total e (euro) 50 000 por posto de trabalho criado, a tempo completo.
 
@@ -19,3 +19,5 @@ b) INVEST+, para operações de crédito de montante superior a (euro) 15 000 e 
 7 - As responsabilidades financeiras do Instituto do Emprego e Formação Profissional, I. P., relativas à contragarantia, são realizadas por dotação directa ao Fundo de Contragarantia Mútuo.
 
 8 - A gestão dos instrumentos de acesso ao crédito, designadamente das linhas de crédito a instituir, é da responsabilidade do Instituto do Emprego e Formação Profissional, I. P., que pode, através dos adequados mecanismos de contratualização, atribuí-la a entidade externa.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 58/2011 - Diário da República n.º 20/2011, Série I de 2011-01-28](https://diariodarepublica.pt/dr/detalhe/portaria/58-2011-280186), em vigor a partir de 2011-01-29

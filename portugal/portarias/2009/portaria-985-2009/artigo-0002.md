@@ -8,4 +8,6 @@ b) Apoio técnico à criação e consolidação dos projectos;
 
 c) Pagamento, por uma só vez, do montante global das prestações de desemprego;
 
-d) Apoio complementar ao referido na alínea c), sob a forma de subsídio a fundo perdido.
+d) (Revogada).
+
+> Alterado pelo/a Artigo 5.º do/a [Portaria n.º 58/2011 - Diário da República n.º 20/2011, Série I de 2011-01-28](https://diariodarepublica.pt/dr/detalhe/portaria/58-2011-280186), em vigor a partir de 2011-01-29

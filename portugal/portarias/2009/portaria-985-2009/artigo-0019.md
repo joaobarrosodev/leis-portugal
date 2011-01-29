@@ -23,3 +23,5 @@ Artigo 24.º
 5 - (Anterior n.º 4.)
 
 6 - (Anterior n.º 5.)»
+
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 58/2011 - Diário da República n.º 20/2011, Série I de 2011-01-28](https://diariodarepublica.pt/dr/detalhe/portaria/58-2011-280186), em vigor a partir de 2011-01-29

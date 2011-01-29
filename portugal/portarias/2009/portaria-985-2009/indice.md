@@ -32,6 +32,16 @@
 
 [Artigo 11.º — Apoio técnico à criação e consolidação de projectos](artigo-0011.md)
 
+### Capítulo II-A — Programa Nacional de Microcrédito
+
+> Aditado pelo/a Artigo 3.º do/a [Portaria n.º 58/2011 - Diário da República n.º 20/2011, Série I de 2011-01-28](https://diariodarepublica.pt/dr/detalhe/portaria/58-2011-280186), em vigor a partir de 2011-01-29
+
+[Artigo 11.º-A — Destinatários](artigo-0011-a.md)
+
+[Artigo 11.º-B — Crédito ao investimento bonificado e garantido](artigo-0011-b.md)
+
+[Artigo 11.º-C — Apoio técnico à criação e consolidação dos projectos](artigo-0011-c.md)
+
 ### Capítulo III — Apoio à criação do próprio emprego por beneficiários de prestações de desemprego
 
 [Artigo 12.º — Antecipação das prestações de desemprego](artigo-0012.md)
@@ -59,3 +69,5 @@
 [Artigo 22.º — Norma revogatória](artigo-0022.md)
 
 [Artigo 23.º — Entrada em vigor](artigo-0023.md)
+
+[Assinatura](assinatura.md)
