@@ -8,6 +8,8 @@
 
 [Artigo 1.º — Natureza](artigo-0001.md)
 
+[Artigo 1.º-A — Atribuição e reconhecimento da qualidade de notário](artigo-0001-a.md)
+
 [Artigo 2.º — Classe única de notários](artigo-0002.md)
 
 [Artigo 3.º — Dependência](artigo-0003.md)
@@ -108,7 +110,21 @@
 
 [Artigo 40.º — Ausência de tomada de posse](artigo-0040.md)
 
-### Capítulo VI — Cessação da actividade notarial e seus efeitos
+### Capítulo VI — Reconhecimento de qualificações profissionais
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 15/2011 - Diário da República n.º 17/2011, Série I de 2011-01-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2011-280947), em vigor a partir de 2011-01-30
+
+[Artigo 40.º-A — Liberdade de estabelecimento em Portugal](artigo-0040-a.md)
+
+[Artigo 40.º-B — Liberdade de prestação de serviços](artigo-0040-b.md)
+
+[Artigo 40.º-C — Uso de título profissional](artigo-0040-c.md)
+
+[Artigo 40.º-D — Responsabilidade disciplinar](artigo-0040-d.md)
+
+### Capítulo VII — Cessação da actividade notarial e seus efeitos
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 15/2011 - Diário da República n.º 17/2011, Série I de 2011-01-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2011-280947), em vigor a partir de 2011-01-30
 
 #### Secção I — Cessação de actividade e readmissão
 
@@ -136,7 +152,9 @@
 
 [Artigo 51.º — Depósito dos livros e documentos notariais](artigo-0051.md)
 
-### Capítulo VII — Conselho do Notariado
+### Capítulo VIII — Conselho do Notariado
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 15/2011 - Diário da República n.º 17/2011, Série I de 2011-01-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2011-280947), em vigor a partir de 2011-01-30
 
 [Artigo 52.º — Conselho do Notariado](artigo-0052.md)
 
@@ -148,7 +166,9 @@
 
 [Artigo 56.º — Apoio administrativo e financeiro](artigo-0056.md)
 
-### Capítulo VIII — Fiscalização
+### Capítulo IX — Fiscalização
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 15/2011 - Diário da República n.º 17/2011, Série I de 2011-01-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2011-280947), em vigor a partir de 2011-01-30
 
 [Artigo 57.º — Fiscalização da actividade notarial](artigo-0057.md)
 
@@ -156,7 +176,9 @@
 
 [Artigo 59.º — Medidas urgentes ou de carácter disciplinar](artigo-0059.md)
 
-### Capítulo IX — Disciplina
+### Capítulo X — Disciplina
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 15/2011 - Diário da República n.º 17/2011, Série I de 2011-01-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2011-280947), em vigor a partir de 2011-01-30
 
 #### Secção I — Disposições gerais
 
@@ -266,7 +288,9 @@
 
 [Artigo 105.º — Direito subsidiário](artigo-0105.md)
 
-### Capítulo X — Regime transitório
+### Capítulo XI — Regime transitório
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 15/2011 - Diário da República n.º 17/2011, Série I de 2011-01-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2011-280947), em vigor a partir de 2011-01-30
 
 #### Secção I — Período de transição
 
