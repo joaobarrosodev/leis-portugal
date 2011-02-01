@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2003-02-16 | Decreto Regulamentar Regional n.º 10/2003/A |
 | 2004-07-02 | Decreto Regulamentar Regional n.º 21/2004/A |
 | 2008-03-11 | Decreto Regulamentar Regional n.º 4/2008/A |
+| 2011-02-01 | Decreto Regulamentar Regional n.º 4/2011/A |
