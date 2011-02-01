@@ -10,4 +10,6 @@
 
 5 - Para os anos consecutivos, aplicam-se as regras previstas nos números anteriores.
 
+> Revogado pelo/a Artigo 14.º do/a [Portaria n.º 52/2011 - Diário da República n.º 19/2011, Série I de 2011-01-27](https://diariodarepublica.pt/dr/detalhe/portaria/52-2011-280956), em vigor a partir de 2011-02-01
+
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 639/2006 - Diário da República n.º 120/2006, Série I-B de 2006-06-23](https://diariodarepublica.pt/dr/detalhe/portaria/639-2006-359512), em vigor a partir de 2006-06-24

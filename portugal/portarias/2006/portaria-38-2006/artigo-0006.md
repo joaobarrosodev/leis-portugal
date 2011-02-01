@@ -7,3 +7,5 @@
 3 - Cabe à ERS, no interesse dos utentes e dos operadores referidos no artigo 1.º da presente portaria, garantir a actualização do registo obrigatório, tomando todas as medidas necessárias à prossecução deste objectivo.
 
 4 - No cumprimento do disposto no número anterior, a ERS pode proceder ao cancelamento do registo que não reúna as condições exigidas, após a notificação da entidade e subsistindo a falta desta, uma vez decorrido o prazo de 15 dias corridos.
+
+> Revogado pelo/a Artigo 14.º do/a [Portaria n.º 52/2011 - Diário da República n.º 19/2011, Série I de 2011-01-27](https://diariodarepublica.pt/dr/detalhe/portaria/52-2011-280956), em vigor a partir de 2011-02-01

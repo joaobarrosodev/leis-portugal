@@ -11,3 +11,5 @@
 5 - Findo o prazo referido no número anterior, sem despacho de rejeição por parte da ERS, o registo transforma-se automaticamente em efectivo.
 
 6 - Sempre que seja necessário recolher informação de entidades externas à ERS, incluindo da própria entidade a registar, ou qualquer outro tipo de diligência, tal facto será comunicado a esta entidade, reiniciando-se a contagem do prazo do n.º 4 supra.
+
+> Revogado pelo/a Artigo 14.º do/a [Portaria n.º 52/2011 - Diário da República n.º 19/2011, Série I de 2011-01-27](https://diariodarepublica.pt/dr/detalhe/portaria/52-2011-280956), em vigor a partir de 2011-02-01

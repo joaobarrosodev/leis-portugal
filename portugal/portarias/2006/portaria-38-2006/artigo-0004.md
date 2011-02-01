@@ -17,3 +17,5 @@ f) Identificação dos responsáveis técnicos dos estabelecimentos e seus servi
 g) Contratos de gestão, acordos e convenções, em que cada entidade e ou os seus estabelecimentos estejam envolvidos.
 
 2 - As pessoas singulares estão dispensadas dos elementos constantes das alíneas b), c), d) e f) do número anterior.
+
+> Revogado pelo/a Artigo 14.º do/a [Portaria n.º 52/2011 - Diário da República n.º 19/2011, Série I de 2011-01-27](https://diariodarepublica.pt/dr/detalhe/portaria/52-2011-280956), em vigor a partir de 2011-02-01

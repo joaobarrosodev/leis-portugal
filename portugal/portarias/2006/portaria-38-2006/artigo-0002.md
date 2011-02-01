@@ -11,3 +11,5 @@ c) «Entidade» pessoa singular ou colectiva que tutela, gere ou detém estabele
 d) «Estabelecimento» toda a instalação, de carácter fixo e permanente, onde seja exercida, de modo habitual e profissional, a actividade de prestação de cuidados de saúde;
 
 e) «Serviço» a unidade funcional que presta cuidados de saúde específicos no estabelecimento.
+
+> Revogado pelo/a Artigo 14.º do/a [Portaria n.º 52/2011 - Diário da República n.º 19/2011, Série I de 2011-01-27](https://diariodarepublica.pt/dr/detalhe/portaria/52-2011-280956), em vigor a partir de 2011-02-01
