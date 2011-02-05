@@ -24,7 +24,7 @@ g) Quando o recibo emitido pelo terminal do sistema de registo e validação inf
 
 5 - As ordens de pagamento não reclamadas de valor superior a (euro) 150 têm de ser devolvidas pelos mediadores dos jogos da Santa Casa da Misericórdia de Lisboa, ao Departamento de Jogos, 45 dias após a data do concurso.
 
-6 - Os prémios iguais ou superiores a (euro) 1000 são pagos após o julgamento das reclamações.
+6 - Os prémios iguais ou superiores a (euro) 5000 são pagos após o julgamento das reclamações.
 
 7 - O direito aos prémios caduca decorridos 90 dias sobre a data da realização do último jogo do concurso a que respeita.
 
@@ -33,5 +33,7 @@ g) Quando o recibo emitido pelo terminal do sistema de registo e validação inf
 9 - Os prémios atribuídos a incapazes só podem ser pagos aos seus legais representantes.
 
 10 - Sempre que o prémio seja de valor igual ou superior ao estabelecido na Lei n.º 11/2004, de 27 de Março, é obrigatória a identificação do apresentante do título através de documento de identificação com fotografia, nos termos ali estabelecidos.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 65/2011 - Diário da República n.º 25/2011, Série I de 2011-02-04](https://diariodarepublica.pt/dr/detalhe/portaria/65-2011-280488), em vigor a partir de 2011-02-05
 
 > Alterado pelo/a [Portaria n.º 867/2006 - Diário da República n.º 165/2006, Série I de 2006-08-28](https://diariodarepublica.pt/dr/detalhe/portaria/867-2006-540804), em vigor a partir de 2006-09-02, produz efeitos a partir de 2006-07-12
