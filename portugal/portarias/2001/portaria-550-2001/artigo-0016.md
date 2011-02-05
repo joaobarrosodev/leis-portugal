@@ -20,6 +20,8 @@ d) Números de impressão e de registo do bilhete ou números de controlo;
 
 e) Motivo da reclamação.
 
-6 - O prazo para apresentação de reclamação conta-se a partir da data do concurso e é de 12 dias para os prémios de valor igual ou superior a (euro) 1000 e de 60 dias para os outros, salvo no caso de acumulação com prémios de valor superior a (euro) 1000, em que o prazo é de 12 dias.
+6 - O prazo para apresentação de reclamação conta-se a partir da data do concurso e é de 12 dias para os prémios de valor igual ou superior a (euro) 5000 e de 60 dias para os outros, salvo no caso de acumulação com prémios de valor superior a (euro) 5000, em que o prazo é de 12 dias.
 
 7 - O prazo é de caducidade, não sendo considerada qualquer reclamação que dê entrada no Departamento de Jogos fora do prazo.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 65/2011 - Diário da República n.º 25/2011, Série I de 2011-02-04](https://diariodarepublica.pt/dr/detalhe/portaria/65-2011-280488), em vigor a partir de 2011-02-05

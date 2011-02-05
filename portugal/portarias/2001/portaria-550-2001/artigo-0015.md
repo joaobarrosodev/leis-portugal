@@ -54,7 +54,7 @@ e) Quando haja lugar à apresentação de credencial, em lugar do recibo extravi
 
 12 - Os prémios de apostas registadas através do sistema de registo e validação mecânico inferiores a (euro) 1000 - salvo nos casos de acumulação com prémios de valor superior no mesmo bilhete - são postos a pagamento a partir do 5.º dia e até 90 dias após a data do concurso.
 
-13 - Os prémios iguais ou superiores a (euro) 1000 são pagos após o julgamento das reclamações para as apostas registadas através de ambos os sistemas.
+13 - Os prémios iguais ou superiores a (euro) 5000 são pagos após o julgamento das reclamações para as apostas registadas através de ambos os sistemas.
 
 14 - As ordens de pagamento correspondentes a prémios do JOKER atribuídos a apostas em bilhetes de «5 semanas», no sistema de registo e validação mecânico, são processadas em simultâneo com as do concurso a que os prémios dizem respeito.
 
@@ -65,6 +65,8 @@ e) Quando haja lugar à apresentação de credencial, em lugar do recibo extravi
 17 - Os prémios atribuídos a incapazes só podem ser pagos aos seus legais representantes.
 
 18 - Sempre que o prémio seja de valor igual ou superior ao estabelecido na Lei n.º 11/2004, de 27 de Março, é obrigatória a identificação do apresentante do título através de documento de identificação com fotografia, nos termos aí estabelecidos.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 65/2011 - Diário da República n.º 25/2011, Série I de 2011-02-04](https://diariodarepublica.pt/dr/detalhe/portaria/65-2011-280488), em vigor a partir de 2011-02-05
 
 > Alterado pelo/a [Portaria n.º 699/2009 - Diário da República n.º 126/2009, Série I de 2009-07-02](https://diariodarepublica.pt/dr/detalhe/portaria/699-2009-491913), em vigor a partir de 2009-07-05
 
