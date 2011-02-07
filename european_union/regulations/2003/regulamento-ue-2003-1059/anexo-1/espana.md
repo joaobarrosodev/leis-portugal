@@ -1,8 +1,8 @@
-### ESPAÑA
+#### ESPAÑA
 
 | Código | NUTS 1 | NUTS 2 | NUTS 3 |
 | --- | --- | --- | --- |
-| **ES** |  |  |  |
+| ES |  |  |  |
 | ES1 | NOROESTE |  |  |
 | ES11 |  | Galicia |  |
 | ES111 |  |  | A Coruña |
@@ -29,7 +29,7 @@
 | ES3 | COMUNIDAD DE MADRID |  |  |
 | ES30 |  | Comunidad de Madrid |  |
 | ES300 |  |  | Madrid |
-| ES4 | CENTRO (E) |  |  |
+| ES4 | CENTRO (ES) |  |  |
 | ES41 |  | Castilla y León |  |
 | ES411 |  |  | Ávila |
 | ES412 |  |  | Burgos |
@@ -56,9 +56,9 @@
 | ES513 |  |  | Lleida |
 | ES514 |  |  | Tarragona |
 | ES52 |  | Comunidad Valenciana |  |
-| ES521 |  |  | Alicante/Alacant |
-| ES522 |  |  | Castellón/Castelló |
-| ES523 |  |  | Valencia/València |
+| ES521 |  |  | Alicante / Alacant |
+| ES522 |  |  | Castellón / Castelló |
+| ES523 |  |  | Valencia / València |
 | ES53 |  | Illes Balears |  |
 | ES531 |  |  | Eivissa y Formentera |
 | ES532 |  |  | Mallorca |
@@ -88,6 +88,6 @@
 | ES707 |  |  | La Palma |
 | ES708 |  |  | Lanzarote |
 | ES709 |  |  | Tenerife |
-| ESZ | EXTRA-REGIO |  |  |
-| ESZZ |  | Extra-Regio |  |
-| ESZZZ |  |  | Extra-Regio |
+| ESZ | EXTRA-REGIO NUTS 1 |  |  |
+| ESZZ |  | Extra-Regio NUTS 2 |  |
+| ESZZZ |  |  | Extra-Regio NUTS 3 |

@@ -1,8 +1,8 @@
-### ROMÂNIA
+#### ROMÂNIA
 
-| CÓDIGO | NUTS 1 | NUTS 2 | NUTS 3 |
+| Código | NUTS 1 | NUTS 2 | NUTS 3 |
 | --- | --- | --- | --- |
-| **RO** |  |  |  |
+| RO |  |  |  |
 | RO1 | MACROREGIUNEA UNU |  |  |
 | RO11 |  | Nord-Vest |  |
 | RO111 |  |  | Bihor |
@@ -34,7 +34,7 @@
 | RO225 |  |  | Tulcea |
 | RO226 |  |  | Vrancea |
 | RO3 | MACROREGIUNEA TREI |  |  |
-| RO31 |  | Sud — Muntenia |  |
+| RO31 |  | Sud-Muntenia |  |
 | RO311 |  |  | Argeș |
 | RO312 |  |  | Călărași |
 | RO313 |  |  | Dâmbovița |
@@ -42,7 +42,7 @@
 | RO315 |  |  | Ialomița |
 | RO316 |  |  | Prahova |
 | RO317 |  |  | Teleorman |
-| RO32 |  | București — Ilfov |  |
+| RO32 |  | București-Ilfov |  |
 | RO321 |  |  | București |
 | RO322 |  |  | Ilfov |
 | RO4 | MACROREGIUNEA PATRU |  |  |
@@ -57,6 +57,6 @@
 | RO422 |  |  | Caraș-Severin |
 | RO423 |  |  | Hunedoara |
 | RO424 |  |  | Timiș |
-| ROZ | EXTRA-REGIO |  |  |
-| ROZZ |  | Extra-Regio |  |
-| ROZZZ |  |  | Extra-Regio |
+| ROZ | EXTRA-REGIO NUTS 1 |  |  |
+| ROZZ |  | Extra-Regio NUTS 2 |  |
+| ROZZZ |  |  | Extra-Regio NUTS 3 |

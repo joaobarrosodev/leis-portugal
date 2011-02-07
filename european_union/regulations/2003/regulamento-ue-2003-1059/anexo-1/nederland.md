@@ -1,8 +1,8 @@
-### NEDERLAND
+#### NEDERLAND
 
 | Código | NUTS 1 | NUTS 2 | NUTS 3 |
 | --- | --- | --- | --- |
-| **NL** |  |  |  |
+| NL |  |  |  |
 | NL1 | NOORD-NEDERLAND |  |  |
 | NL11 |  | Groningen |  |
 | NL111 |  |  | Oost-Groningen |
@@ -40,12 +40,12 @@
 | NL326 |  |  | Groot-Amsterdam |
 | NL327 |  |  | Het Gooi en Vechtstreek |
 | NL33 |  | Zuid-Holland |  |
-| NL331 |  |  | Agglomeratie Leiden en Bollenstreek |
 | NL332 |  |  | Agglomeratie 's-Gravenhage |
 | NL333 |  |  | Delft en Westland |
-| NL334 |  |  | Oost-Zuid-Holland |
-| NL335 |  |  | Groot-Rijnmond |
-| NL336 |  |  | Zuidoost-Zuid-Holland |
+| NL337 |  |  | Agglomeratie Leiden en Bollenstreek |
+| NL338 |  |  | Oost-Zuid-Holland |
+| NL339 |  |  | Groot-Rijnmond |
+| NL33A |  |  | Zuidoost-Zuid-Holland |
 | NL34 |  | Zeeland |  |
 | NL341 |  |  | Zeeuwsch-Vlaanderen |
 | NL342 |  |  | Overig Zeeland |
@@ -59,6 +59,6 @@
 | NL421 |  |  | Noord-Limburg |
 | NL422 |  |  | Midden-Limburg |
 | NL423 |  |  | Zuid-Limburg |
-| NLZ | EXTRA-REGIO |  |  |
-| NLZZ |  | Extra-Regio |  |
-| NLZZZ |  |  | Extra-Regio |
+| NLZ | EXTRA-REGIO NUTS 1 |  |  |
+| NLZZ |  | Extra-Regio NUTS 2 |  |
+| NLZZZ |  |  | Extra-Regio NUTS 3 |

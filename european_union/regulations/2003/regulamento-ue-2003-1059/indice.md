@@ -20,63 +20,63 @@
 
 [Artigo 9.º — Entrada em vigor](artigo-0009.md)
 
-## ANEXO I
+## ANEXO 1
 
 ### Classificação NUTS (Código — Nome)
 
-[BELGIQUE-BELGIË](anexo-i/belgique-belgie.md)
+[BELGIQUE-BELGIË](anexo-1/belgique-belgie.md)
 
-[БЪЛГАРИЯ](anexo-i/texto.md)
+[БЪЛГАРИЯ](anexo-1/texto.md)
 
-[ČESKÁ REPUBLIKA](anexo-i/ceska-republika.md)
+[ČESKÁ REPUBLIKA](anexo-1/ceska-republika.md)
 
-[DANMARK](anexo-i/danmark.md)
+[DANMARK](anexo-1/danmark.md)
 
-[DEUTSCHLAND](anexo-i/deutschland.md)
+[DEUTSCHLAND](anexo-1/deutschland.md)
 
-[EESTI](anexo-i/eesti.md)
+[EESTI](anexo-1/eesti.md)
 
-[ΕΛΛΑΔΑ](anexo-i/texto-2.md)
+[ÉIRE/IRELAND](anexo-1/eire-ireland.md)
 
-[ESPAÑA](anexo-i/espana.md)
+[ΕΛΛΑΔΑ](anexo-1/texto-2.md)
 
-[FRANCE](anexo-i/france.md)
+[ESPAÑA](anexo-1/espana.md)
 
-[IRELAND](anexo-i/ireland.md)
+[FRANCE](anexo-1/france.md)
 
-[ITALIA](anexo-i/italia.md)
+[ITALIA](anexo-1/italia.md)
 
-[ΚΥΠΡΟΣ/KIBRIS](anexo-i/kibris.md)
+[ΚΥΠΡΟΣ/KIBRIS](anexo-1/kibris.md)
 
-[LATVIJA](anexo-i/latvija.md)
+[LATVIJA](anexo-1/latvija.md)
 
-[LIETUVA](anexo-i/lietuva.md)
+[LIETUVA](anexo-1/lietuva.md)
 
-[LUXEMBOURG (GRAND-DUCHÉ)](anexo-i/luxembourg-grand-duche.md)
+[LUXEMBOURG](anexo-1/luxembourg.md)
 
-[MAGYARORSZÁG](anexo-i/magyarorszag.md)
+[MAGYARORSZÁG](anexo-1/magyarorszag.md)
 
-[MALTA](anexo-i/malta.md)
+[MALTA](anexo-1/malta.md)
 
-[NEDERLAND](anexo-i/nederland.md)
+[NEDERLAND](anexo-1/nederland.md)
 
-[ÖSTERREICH](anexo-i/osterreich.md)
+[ÖSTERREICH](anexo-1/osterreich.md)
 
-[POLSKA](anexo-i/polska.md)
+[POLSKA](anexo-1/polska.md)
 
-[PORTUGAL](anexo-i/portugal.md)
+[PORTUGAL](anexo-1/portugal.md)
 
-[ROMÂNIA](anexo-i/romania.md)
+[ROMÂNIA](anexo-1/romania.md)
 
-[SLOVENIJA](anexo-i/slovenija.md)
+[SLOVENIJA](anexo-1/slovenija.md)
 
-[SLOVENSKÁ REPUBLIKA](anexo-i/slovenska-republika.md)
+[SLOVENSKO](anexo-1/slovensko.md)
 
-[SUOMI/FINLAND](anexo-i/suomi-finland.md)
+[SUOMI/FINLAND](anexo-1/suomi-finland.md)
 
-[SVERIGE](anexo-i/sverige.md)
+[SVERIGE](anexo-1/sverige.md)
 
-[UNITED KINGDOM](anexo-i/united-kingdom.md)
+[UNITED KINGDOM](anexo-1/united-kingdom.md)
 
 ## ANEXO II
 
@@ -88,18 +88,18 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/2a073ca1-6cdb-4797-a7cc-6bbc9b61ba66.0018.03/DOC_1#src.E0001)) JO C 180 E de 26. 6.2001, p. 108.
+> ([^1^](http://publications.europa.eu/resource/cellar/75907902-2745-4329-ac8c-6fb1a8999c4a.0018.03/DOC_1#src.E0001)) JO C 180 E de 26. 6.2001, p. 108.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/2a073ca1-6cdb-4797-a7cc-6bbc9b61ba66.0018.03/DOC_1#src.E0002)) JO C 260 de 17.9.2001, p. 57.
+> ([^2^](http://publications.europa.eu/resource/cellar/75907902-2745-4329-ac8c-6fb1a8999c4a.0018.03/DOC_1#src.E0002)) JO C 260 de 17.9.2001, p. 57.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/2a073ca1-6cdb-4797-a7cc-6bbc9b61ba66.0018.03/DOC_1#src.E0003)) JO C 107 de 3.5.2002, p. 54.
+> ([^3^](http://publications.europa.eu/resource/cellar/75907902-2745-4329-ac8c-6fb1a8999c4a.0018.03/DOC_1#src.E0003)) JO C 107 de 3.5.2002, p. 54.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/2a073ca1-6cdb-4797-a7cc-6bbc9b61ba66.0018.03/DOC_1#src.E0004)) Parecer do Parlamento Europeu de 24 de Outubro de 2001 (JO C 112 E de 9.5.2002, p. 146), posição comum do Conselho de 9 de Dezembro de 2002 (JO C 32 E de 11.2.2003, p. 26 e decisão do Parlamento Europeu de 8 de Abril de 2003 (ainda não publicada no Jornal Oficial).
+> ([^4^](http://publications.europa.eu/resource/cellar/75907902-2745-4329-ac8c-6fb1a8999c4a.0018.03/DOC_1#src.E0004)) Parecer do Parlamento Europeu de 24 de Outubro de 2001 (JO C 112 E de 9.5.2002, p. 146), posição comum do Conselho de 9 de Dezembro de 2002 (JO C 32 E de 11.2.2003, p. 26 e decisão do Parlamento Europeu de 8 de Abril de 2003 (ainda não publicada no Jornal Oficial).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/2a073ca1-6cdb-4797-a7cc-6bbc9b61ba66.0018.03/DOC_1#src.E0005)) JO L 240 de 29.8.1991, p. 36.
+> ([^5^](http://publications.europa.eu/resource/cellar/75907902-2745-4329-ac8c-6fb1a8999c4a.0018.03/DOC_1#src.E0005)) JO L 240 de 29.8.1991, p. 36.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/2a073ca1-6cdb-4797-a7cc-6bbc9b61ba66.0018.03/DOC_1#src.E0006)) JO L 52 de 22.2.1997, p. 1.
+> ([^6^](http://publications.europa.eu/resource/cellar/75907902-2745-4329-ac8c-6fb1a8999c4a.0018.03/DOC_1#src.E0006)) JO L 52 de 22.2.1997, p. 1.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/2a073ca1-6cdb-4797-a7cc-6bbc9b61ba66.0018.03/DOC_1#src.E0007)) JO L 184 de 17.7.1999, p. 23.
+> ([^7^](http://publications.europa.eu/resource/cellar/75907902-2745-4329-ac8c-6fb1a8999c4a.0018.03/DOC_1#src.E0007)) JO L 184 de 17.7.1999, p. 23.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/2a073ca1-6cdb-4797-a7cc-6bbc9b61ba66.0018.03/DOC_1#src.E0008)) JO L 181 de 28.6.1989, p. 47.
+> ([^8^](http://publications.europa.eu/resource/cellar/75907902-2745-4329-ac8c-6fb1a8999c4a.0018.03/DOC_1#src.E0008)) JO L 181 de 28.6.1989, p. 47.

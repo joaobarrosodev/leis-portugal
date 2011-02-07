@@ -1,10 +1,10 @@
-### ÖSTERREICH
+#### ÖSTERREICH
 
 | Código | NUTS 1 | NUTS 2 | NUTS 3 |
 | --- | --- | --- | --- |
-| **AT** |  |  |  |
+| AT |  |  |  |
 | AT1 | OSTÖSTERREICH |  |  |
-| AT11 |  | Burgenland (A) |  |
+| AT11 |  | Burgenland (AT) |  |
 | AT111 |  |  | Mittelburgenland |
 | AT112 |  |  | Nordburgenland |
 | AT113 |  |  | Südburgenland |
@@ -50,6 +50,6 @@
 | AT34 |  | Vorarlberg |  |
 | AT341 |  |  | Bludenz-Bregenzer Wald |
 | AT342 |  |  | Rheintal-Bodenseegebiet |
-| ATZ | EXTRA-REGIO |  |  |
-| ATZZ |  | Extra-Regio |  |
-| ATZZZ |  |  | Extra-Regio |
+| ATZ | EXTRA-REGIO NUTS 1 |  |  |
+| ATZZ |  | Extra-Regio NUTS 2 |  |
+| ATZZZ |  |  | Extra-Regio NUTS 3 |

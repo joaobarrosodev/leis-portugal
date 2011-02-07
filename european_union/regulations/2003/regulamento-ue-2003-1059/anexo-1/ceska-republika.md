@@ -1,8 +1,8 @@
-### ČESKÁ REPUBLIKA
+#### ČESKÁ REPUBLIKA
 
 | Código | NUTS 1 | NUTS 2 | NUTS 3 |
 | --- | --- | --- | --- |
-| **CZ** |  |  |  |
+| CZ |  |  |  |
 | CZ0 | ČESKÁ REPUBLIKA |  |  |
 | CZ01 |  | Praha |  |
 | CZ010 |  |  | Hlavní město Praha |
@@ -26,6 +26,6 @@
 | CZ072 |  |  | Zlínský kraj |
 | CZ08 |  | Moravskoslezsko |  |
 | CZ080 |  |  | Moravskoslezský kraj |
-| CZZ | EXTRA-REGIO |  |  |
-| CZZZ |  | Extra-Regio |  |
-| CZZZZ |  |  | Extra-Regio |
+| CZZ | EXTRA-REGIO NUTS 1 |  |  |
+| CZZZ |  | Extra-Regio NUTS 2 |  |
+| CZZZZ |  |  | Extra-Regio NUTS 3 |

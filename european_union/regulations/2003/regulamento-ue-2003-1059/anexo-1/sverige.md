@@ -1,8 +1,8 @@
-### SVERIGE
+#### SVERIGE
 
 | Código | NUTS 1 | NUTS 2 | NUTS 3 |
 | --- | --- | --- | --- |
-| **SE** |  |  |  |
+| SE |  |  |  |
 | SE1 | ÖSTRA SVERIGE |  |  |
 | SE11 |  | Stockholm |  |
 | SE110 |  |  | Stockholms län |
@@ -35,6 +35,6 @@
 | SE33 |  | Övre Norrland |  |
 | SE331 |  |  | Västerbottens län |
 | SE332 |  |  | Norrbottens län |
-| SEZ | EXTRA-REGIO |  |  |
-| SEZZ |  | Extra-Regio |  |
-| SEZZZ |  |  | Extra-Regio |
+| SEZ | EXTRA-REGIO NUTS 1 |  |  |
+| SEZZ |  | Extra-Regio NUTS 2 |  |
+| SEZZZ |  |  | Extra-Regio NUTS 3 |

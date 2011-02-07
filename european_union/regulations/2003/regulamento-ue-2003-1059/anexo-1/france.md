@@ -1,8 +1,8 @@
-### FRANCE
+#### FRANCE
 
 | Código | NUTS 1 | NUTS 2 | NUTS 3 |
 | --- | --- | --- | --- |
-| **FR** |  |  |  |
+| FR |  |  |  |
 | FR1 | ÎLE DE FRANCE |  |  |
 | FR10 |  | Île de France |  |
 | FR101 |  |  | Paris |
@@ -42,10 +42,10 @@
 | FR262 |  |  | Nièvre |
 | FR263 |  |  | Saône-et-Loire |
 | FR264 |  |  | Yonne |
-| FR3 | NORD — PAS-DE-CALAIS |  |  |
-| FR30 |  | Nord — Pas-de-Calais |  |
+| FR3 | NORD-PAS DE CALAIS |  |  |
+| FR30 |  | Nord-Pas de Calais |  |
 | FR301 |  |  | Nord |
-| FR302 |  |  | Pas-de-Calais |
+| FR302 |  |  | Pas de Calais |
 | FR4 | EST |  |  |
 | FR41 |  | Lorraine |  |
 | FR411 |  |  | Meurthe-et-Moselle |
@@ -138,6 +138,6 @@
 | FR930 |  |  | Guyane |
 | FR94 |  | Réunion |  |
 | FR940 |  |  | Réunion |
-| FRZ | EXTRA-REGIO |  |  |
-| FRZZ |  | Extra-Regio |  |
-| FRZZZ |  |  | Extra-Regio |
+| FRZ | EXTRA-REGIO NUTS 1 |  |  |
+| FRZZ |  | Extra-Regio NUTS 2 |  |
+| FRZZZ |  |  | Extra-Regio NUTS 3 |

@@ -1,8 +1,8 @@
-### UNITED KINGDOM
+#### UNITED KINGDOM
 
 | Código | NUTS 1 | NUTS 2 | NUTS 3 |
 | --- | --- | --- | --- |
-| **UK** |  |  |  |
+| UK |  |  |  |
 | UKC | NORTH EAST (ENGLAND) |  |  |
 | UKC1 |  | Tees Valley and Durham |  |
 | UKC11 |  |  | Hartlepool and Stockton-on-Tees |
@@ -17,9 +17,6 @@
 | UKD1 |  | Cumbria |  |
 | UKD11 |  |  | West Cumbria |
 | UKD12 |  |  | East Cumbria |
-| UKD2 |  | Cheshire |  |
-| UKD21 |  |  | Halton and Warrington |
-| UKD22 |  |  | Cheshire CC |
 | UKD3 |  | Greater Manchester |  |
 | UKD31 |  |  | Greater Manchester South |
 | UKD32 |  |  | Greater Manchester North |
@@ -27,11 +24,15 @@
 | UKD41 |  |  | Blackburn with Darwen |
 | UKD42 |  |  | Blackpool |
 | UKD43 |  |  | Lancashire CC |
-| UKD5 |  | Merseyside |  |
-| UKD51 |  |  | East Merseyside |
-| UKD52 |  |  | Liverpool |
-| UKD53 |  |  | Sefton |
-| UKD54 |  |  | Wirral |
+| UKD6 |  | Cheshire |  |
+| UKD61 |  |  | Warrington |
+| UKD62 |  |  | Cheshire East |
+| UKD63 |  |  | Cheshire West and Chester |
+| UKD7 |  | Merseyside |  |
+| UKD71 |  |  | East Merseyside |
+| UKD72 |  |  | Liverpool |
+| UKD73 |  |  | Sefton |
+| UKD74 |  |  | Wirral |
 | UKE | YORKSHIRE AND THE HUMBER |  |  |
 | UKE1 |  | East Yorkshire and Northern Lincolnshire |  |
 | UKE11 |  |  | Kingston upon Hull, City of |
@@ -46,7 +47,8 @@
 | UKE4 |  | West Yorkshire |  |
 | UKE41 |  |  | Bradford |
 | UKE42 |  |  | Leeds |
-| UKE43 |  |  | Calderdale, Kirklees and Wakefield |
+| UKE44 |  |  | Calderdale and Kirklees |
+| UKE45 |  |  | Wakefield |
 | UKF | EAST MIDLANDS (ENGLAND) |  |  |
 | UKF1 |  | Derbyshire and Nottinghamshire |  |
 | UKF11 |  |  | Derby |
@@ -58,7 +60,8 @@
 | UKF2 |  | Leicestershire, Rutland and Northamptonshire |  |
 | UKF21 |  |  | Leicester |
 | UKF22 |  |  | Leicestershire CC and Rutland |
-| UKF23 |  |  | Northamptonshire |
+| UKF24 |  |  | West Northamptonshire |
+| UKF25 |  |  | North Northamptonshire |
 | UKF3 |  | Lincolnshire |  |
 | UKF30 |  |  | Lincolnshire |
 | UKG | WEST MIDLANDS (ENGLAND) |  |  |
@@ -75,8 +78,10 @@
 | UKG31 |  |  | Birmingham |
 | UKG32 |  |  | Solihull |
 | UKG33 |  |  | Coventry |
-| UKG34 |  |  | Dudley and Sandwell |
-| UKG35 |  |  | Walsall and Wolverhampton |
+| UKG36 |  |  | Dudley |
+| UKG37 |  |  | Sandwell |
+| UKG38 |  |  | Walsall |
+| UKG39 |  |  | Wolverhampton |
 | UKH | EAST OF ENGLAND |  |  |
 | UKH1 |  | East Anglia |  |
 | UKH11 |  |  | Peterborough |
@@ -85,20 +90,21 @@
 | UKH14 |  |  | Suffolk |
 | UKH2 |  | Bedfordshire and Hertfordshire |  |
 | UKH21 |  |  | Luton |
-| UKH22 |  |  | Bedfordshire CC |
 | UKH23 |  |  | Hertfordshire |
+| UKH24 |  |  | Bedford |
+| UKH25 |  |  | Central Bedfordshire |
 | UKH3 |  | Essex |  |
 | UKH31 |  |  | Southend-on-Sea |
 | UKH32 |  |  | Thurrock |
 | UKH33 |  |  | Essex CC |
 | UKI | LONDON |  |  |
 | UKI1 |  | Inner London |  |
-| UKI11 |  |  | Inner London — West |
-| UKI12 |  |  | Inner London — East |
+| UKI11 |  |  | Inner London - West |
+| UKI12 |  |  | Inner London - East |
 | UKI2 |  | Outer London |  |
-| UKI21 |  |  | Outer London — East and North East |
-| UKI22 |  |  | Outer London — South |
-| UKI23 |  |  | Outer London — West and North West |
+| UKI21 |  |  | Outer London - East and North East |
+| UKI22 |  |  | Outer London - South |
+| UKI23 |  |  | Outer London - West and North West |
 | UKJ | SOUTH EAST (ENGLAND) |  |  |
 | UKJ1 |  | Berkshire, Buckinghamshire and Oxfordshire |  |
 | UKJ11 |  |  | Berkshire |
@@ -185,6 +191,6 @@
 | UKN03 |  |  | East of Northern Ireland |
 | UKN04 |  |  | North of Northern Ireland |
 | UKN05 |  |  | West and South of Northern Ireland |
-| UKZ | EXTRA-REGIO |  |  |
-| UKZZ |  | Extra-Regio |  |
-| UKZZZ |  |  | Extra-Regio |
+| UKZ | EXTRA-REGIO NUTS 1 |  |  |
+| UKZZ |  | Extra-Regio NUTS 2 |  |
+| UKZZZ |  |  | Extra-Regio NUTS 3 |

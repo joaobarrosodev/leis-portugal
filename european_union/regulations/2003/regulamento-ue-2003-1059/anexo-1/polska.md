@@ -1,8 +1,8 @@
-### POLSKA
+#### POLSKA
 
 | Código | NUTS 1 | NUTS 2 | NUTS 3 |
 | --- | --- | --- | --- |
-| **PL** |  |  |  |
+| PL |  |  |  |
 | PL1 | REGION CENTRALNY |  |  |
 | PL11 |  | Łódzkie |  |
 | PL113 |  |  | Miasto Łódź |
@@ -91,6 +91,6 @@
 | PL633 |  |  | Trójmiejski |
 | PL634 |  |  | Gdański |
 | PL635 |  |  | Starogardzki |
-| PLZ | EXTRA-REGIO |  |  |
-| PLZZ |  | Extra-Regio |  |
-| PLZZZ |  |  | Extra-Regio |
+| PLZ | EXTRA-REGIO NUTS 1 |  |  |
+| PLZZ |  | Extra-Regio NUTS 2 |  |
+| PLZZZ |  |  | Extra-Regio NUTS 3 |

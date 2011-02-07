@@ -1,8 +1,8 @@
-### DEUTSCHLAND
+#### DEUTSCHLAND
 
 | Código | NUTS 1 | NUTS 2 | NUTS 3 |
 | --- | --- | --- | --- |
-| **DE** |  |  |  |
+| DE |  |  |  |
 | DE1 | BADEN-WÜRTTEMBERG |  |  |
 | DE11 |  | Stuttgart |  |
 | DE111 |  |  | Stuttgart, Stadtkreis |
@@ -67,7 +67,7 @@
 | DE21B |  |  | Freising |
 | DE21C |  |  | Fürstenfeldbruck |
 | DE21D |  |  | Garmisch-Partenkirchen |
-| DE21E |  |  | Landsberg a. Lech |
+| DE21E |  |  | Landsberg am Lech |
 | DE21F |  |  | Miesbach |
 | DE21G |  |  | Mühldorf a. Inn |
 | DE21H |  |  | München, Landkreis |
@@ -160,26 +160,25 @@
 | DE30 |  | Berlin |  |
 | DE300 |  |  | Berlin |
 | DE4 | BRANDENBURG |  |  |
-| DE41 |  | Brandenburg — Nordost |  |
-| DE411 |  |  | Frankfurt (Oder), Kreisfreie Stadt |
-| DE412 |  |  | Barnim |
-| DE413 |  |  | Märkisch-Oderland |
-| DE414 |  |  | Oberhavel |
-| DE415 |  |  | Oder-Spree |
-| DE416 |  |  | Ostprignitz-Ruppin |
-| DE417 |  |  | Prignitz |
-| DE418 |  |  | Uckermark |
-| DE42 |  | Brandenburg — Südwest |  |
-| DE421 |  |  | Brandenburg an der Havel, Kreisfreie Stadt |
-| DE422 |  |  | Cottbus, Kreisfreie Stadt |
-| DE423 |  |  | Potsdam, Kreisfreie Stadt |
-| DE424 |  |  | Dahme-Spreewald |
-| DE425 |  |  | Elbe-Elster |
-| DE426 |  |  | Havelland |
-| DE427 |  |  | Oberspreewald-Lausitz |
-| DE428 |  |  | Potsdam-Mittelmark |
-| DE429 |  |  | Spree-Neiße |
-| DE42A |  |  | Teltow-Fläming |
+| DE40 |  | Brandenburg |  |
+| DE401 |  |  | Brandenburg an der Havel, Kreisfreie Stadt |
+| DE402 |  |  | Cottbus, Kreisfreie Stadt |
+| DE403 |  |  | Frankfurt (Oder), Kreisfreie Stadt |
+| DE404 |  |  | Potsdam, Kreisfreie Stadt |
+| DE405 |  |  | Barnim |
+| DE406 |  |  | Dahme-Spreewald |
+| DE407 |  |  | Elbe-Elster |
+| DE408 |  |  | Havelland |
+| DE409 |  |  | Märkisch-Oderland |
+| DE40A |  |  | Oberhavel |
+| DE40B |  |  | Oberspreewald-Lausitz |
+| DE40C |  |  | Oder-Spree |
+| DE40D |  |  | Ostprignitz-Ruppin |
+| DE40E |  |  | Potsdam-Mittelmark |
+| DE40F |  |  | Prignitz |
+| DE40G |  |  | Spree-Neiße |
+| DE40H |  |  | Teltow-Fläming |
+| DE40I |  |  | Uckermark |
 | DE5 | BREMEN |  |  |
 | DE50 |  | Bremen |  |
 | DE501 |  |  | Bremen, Kreisfreie Stadt |
@@ -280,7 +279,7 @@
 | DE947 |  |  | Aurich |
 | DE948 |  |  | Cloppenburg |
 | DE949 |  |  | Emsland |
-| DE94A |  |  | Friesland (D) |
+| DE94A |  |  | Friesland (DE) |
 | DE94B |  |  | Grafschaft Bentheim |
 | DE94C |  |  | Leer |
 | DE94D |  |  | Oldenburg, Landkreis |
@@ -306,11 +305,9 @@
 | DEA1E |  |  | Viersen |
 | DEA1F |  |  | Wesel |
 | DEA2 |  | Köln |  |
-| DEA21 |  |  | Aachen, Kreisfreie Stadt |
 | DEA22 |  |  | Bonn, Kreisfreie Stadt |
 | DEA23 |  |  | Köln, Kreisfreie Stadt |
 | DEA24 |  |  | Leverkusen, Kreisfreie Stadt |
-| DEA25 |  |  | Aachen, Kreis |
 | DEA26 |  |  | Düren |
 | DEA27 |  |  | Rhein-Erft-Kreis |
 | DEA28 |  |  | Euskirchen |
@@ -318,6 +315,7 @@
 | DEA2A |  |  | Oberbergischer Kreis |
 | DEA2B |  |  | Rheinisch-Bergischer Kreis |
 | DEA2C |  |  | Rhein-Sieg-Kreis |
+| DEA2D |  |  | Städteregion Aachen |
 | DEA3 |  | Münster |  |
 | DEA31 |  |  | Bottrop, Kreisfreie Stadt |
 | DEA32 |  |  | Gelsenkirchen, Kreisfreie Stadt |
@@ -364,8 +362,8 @@
 | DEB2 |  | Trier |  |
 | DEB21 |  |  | Trier, Kreisfreie Stadt |
 | DEB22 |  |  | Bernkastel-Wittlich |
-| DEB23 |  |  | Bitburg-Prüm |
-| DEB24 |  |  | Daun |
+| DEB23 |  |  | Eifelkreis Bitburg-Prüm |
+| DEB24 |  |  | Vulkaneifel |
 | DEB25 |  |  | Trier-Saarburg |
 | DEB3 |  | Rheinhessen-Pfalz |  |
 | DEB31 |  |  | Frankenthal (Pfalz), Kreisfreie Stadt |
@@ -390,45 +388,29 @@
 | DEB3K |  |  | Südwestpfalz |
 | DEC | SAARLAND |  |  |
 | DEC0 |  | Saarland |  |
-| DEC01 |  |  | Stadtverband Saarbrücken |
+| DEC01 |  |  | Regionalverband Saarbrücken |
 | DEC02 |  |  | Merzig-Wadern |
 | DEC03 |  |  | Neunkirchen |
 | DEC04 |  |  | Saarlouis |
 | DEC05 |  |  | Saarpfalz-Kreis |
 | DEC06 |  |  | St. Wendel |
 | DED | SACHSEN |  |  |
-| DED1 |  | Chemnitz |  |
-| DED11 |  |  | Chemnitz, Kreisfreie Stadt |
-| DED12 |  |  | Plauen, Kreisfreie Stadt |
-| DED13 |  |  | Zwickau, Kreisfreie Stadt |
-| DED14 |  |  | Annaberg |
-| DED15 |  |  | Chemnitzer Land |
-| DED16 |  |  | Freiberg |
-| DED17 |  |  | Vogtlandkreis |
-| DED18 |  |  | Mittlerer Erzgebirgskreis |
-| DED19 |  |  | Mittweida |
-| DED1A |  |  | Stollberg |
-| DED1B |  |  | Aue-Schwarzenberg |
-| DED1C |  |  | Zwickauer Land |
 | DED2 |  | Dresden |  |
 | DED21 |  |  | Dresden, Kreisfreie Stadt |
-| DED22 |  |  | Görlitz, Kreisfreie Stadt |
-| DED23 |  |  | Hoyerswerda, Kreisfreie Stadt |
-| DED24 |  |  | Bautzen |
-| DED25 |  |  | Meißen |
-| DED26 |  |  | Niederschlesischer Oberlausitzkreis |
-| DED27 |  |  | Riesa-Großenhain |
-| DED28 |  |  | Löbau-Zittau |
-| DED29 |  |  | Sächsische Schweiz |
-| DED2A |  |  | Weißeritzkreis |
-| DED2B |  |  | Kamenz |
-| DED3 |  | Leipzig |  |
-| DED31 |  |  | Leipzig, Kreisfreie Stadt |
-| DED32 |  |  | Delitzsch |
-| DED33 |  |  | Döbeln |
-| DED34 |  |  | Leipziger Land |
-| DED35 |  |  | Muldentalkreis |
-| DED36 |  |  | Torgau-Oschatz |
+| DED2C |  |  | Bautzen |
+| DED2D |  |  | Görlitz |
+| DED2E |  |  | Meißen |
+| DED2F |  |  | Sächsische Schweiz-Osterzgebirge |
+| DED4 |  | Chemnitz |  |
+| DED41 |  |  | Chemnitz, Kreisfreie Stadt |
+| DED42 |  |  | Erzgebirgskreis |
+| DED43 |  |  | Mittelsachsen |
+| DED44 |  |  | Vogtlandkreis |
+| DED45 |  |  | Zwickau |
+| DED5 |  | Leipzig |  |
+| DED51 |  |  | Leipzig, Kreisfreie Stadt |
+| DED52 |  |  | Leipzig |
+| DED53 |  |  | Nordsachsen |
 | DEE | SACHSEN-ANHALT |  |  |
 | DEE0 |  | Sachsen-Anhalt |  |
 | DEE01 |  |  | Dessau-Roßlau, Kreisfreie Stadt |
@@ -438,11 +420,11 @@
 | DEE05 |  |  | Anhalt-Bitterfeld |
 | DEE06 |  |  | Jerichower Land |
 | DEE07 |  |  | Börde |
-| DEE08 |  |  | Burgenland (D) |
+| DEE08 |  |  | Burgenlandkreis |
 | DEE09 |  |  | Harz |
 | DEE0A |  |  | Mansfeld-Südharz |
 | DEE0B |  |  | Saalekreis |
-| DEE0C |  |  | Salzland |
+| DEE0C |  |  | Salzlandkreis |
 | DEE0D |  |  | Stendal |
 | DEE0E |  |  | Wittenberg |
 | DEF | SCHLESWIG-HOLSTEIN |  |  |
@@ -487,6 +469,6 @@
 | DEG0M |  |  | Altenburger Land |
 | DEG0N |  |  | Eisenach, Kreisfreie Stadt |
 | DEG0P |  |  | Wartburgkreis |
-| DEZ | EXTRA-REGIO |  |  |
-| DEZZ |  | Extra-Regio |  |
-| DEZZZ |  |  | Extra-Regio |
+| DEZ | EXTRA-REGIO NUTS 1 |  |  |
+| DEZZ |  | Extra-Regio NUTS 2 |  |
+| DEZZZ |  |  | Extra-Regio NUTS 3 |

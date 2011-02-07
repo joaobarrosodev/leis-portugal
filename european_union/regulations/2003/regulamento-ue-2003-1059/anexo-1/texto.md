@@ -1,8 +1,8 @@
-### БЪЛГАРИЯ
+#### БЪЛГАРИЯ
 
-| CÓDIGO | NUTS 1 | NUTS 2 | NUTS 3 |
+| Código | NUTS 1 | NUTS 2 | NUTS 3 |
 | --- | --- | --- | --- |
-| **BG** |  |  |  |
+| BG |  |  |  |
 | BG3 | СЕВЕРНА И ЮГОИЗТОЧНА БЪЛГАРИЯ |  |  |
 | BG31 |  | Северозападен |  |
 | BG311 |  |  | Видин |
@@ -39,6 +39,6 @@
 | BG423 |  |  | Пазарджик |
 | BG424 |  |  | Смолян |
 | BG425 |  |  | Кърджали |
-| BGZ | EXTRA-REGIO |  |  |
-| BGZZ |  | Extra-Regio |  |
-| BGZZZ |  |  | Extra-Regio |
+| BGZ | EXTRA-REGIO NUTS 1 |  |  |
+| BGZZ |  | Extra-Regio NUTS 2 |  |
+| BGZZZ |  |  | Extra-Regio NUTS 3 |

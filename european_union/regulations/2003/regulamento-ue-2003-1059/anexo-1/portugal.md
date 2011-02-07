@@ -1,8 +1,8 @@
-### PORTUGAL
+#### PORTUGAL
 
 | Código | NUTS 1 | NUTS 2 | NUTS 3 |
 | --- | --- | --- | --- |
-| **PT** |  |  |  |
+| PT |  |  |  |
 | PT1 | CONTINENTE |  |  |
 | PT11 |  | Norte |  |
 | PT111 |  |  | Minho-Lima |
@@ -15,12 +15,12 @@
 | PT118 |  |  | Alto Trás-os-Montes |
 | PT15 |  | Algarve |  |
 | PT150 |  |  | Algarve |
-| PT16 |  | Centro (P) |  |
+| PT16 |  | Centro (PT) |  |
 | PT161 |  |  | Baixo Vouga |
 | PT162 |  |  | Baixo Mondego |
 | PT163 |  |  | Pinhal Litoral |
 | PT164 |  |  | Pinhal Interior Norte |
-| PT165 |  |  | Dâo-Lafôes |
+| PT165 |  |  | Dão-Lafões |
 | PT166 |  |  | Pinhal Interior Sul |
 | PT167 |  |  | Serra da Estrela |
 | PT168 |  |  | Beira Interior Norte |
@@ -43,6 +43,6 @@
 | PT3 | Região Autónoma da MADEIRA |  |  |
 | PT30 |  | Região Autónoma da Madeira |  |
 | PT300 |  |  | Região Autónoma da Madeira |
-| PTZ | EXTRA-REGIO |  |  |
-| PTZZ |  | Extra-Regio |  |
-| PTZZZ |  |  | Extra-Regio |
+| PTZ | EXTRA-REGIO NUTS 1 |  |  |
+| PTZZ |  | Extra-Regio NUTS 2 |  |
+| PTZZZ |  |  | Extra-Regio NUTS 3 |

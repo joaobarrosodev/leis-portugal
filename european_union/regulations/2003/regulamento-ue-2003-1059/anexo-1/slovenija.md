@@ -1,8 +1,8 @@
-### SLOVENIJA
+#### SLOVENIJA
 
 | Código | NUTS 1 | NUTS 2 | NUTS 3 |
 | --- | --- | --- | --- |
-| **SI** |  |  |  |
+| SI |  |  |  |
 | SI0 | SLOVENIJA |  |  |
 | SI01 |  | Vzhodna Slovenija |  |
 | SI011 |  |  | Pomurska |
@@ -18,6 +18,6 @@
 | SI022 |  |  | Gorenjska |
 | SI023 |  |  | Goriška |
 | SI024 |  |  | Obalno-kraška |
-| SIZ | EXTRA-REGIO |  |  |
-| SIZZ |  | Extra-Regio |  |
-| SIZZZ |  |  | Extra-Regio |
+| SIZ | EXTRA-REGIO NUTS 1 |  |  |
+| SIZZ |  | Extra-Regio NUTS 2 |  |
+| SIZZZ |  |  | Extra-Regio NUTS 3 |

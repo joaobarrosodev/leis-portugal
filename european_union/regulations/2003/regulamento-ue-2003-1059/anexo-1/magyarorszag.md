@@ -1,8 +1,8 @@
-### MAGYARORSZÁG
+#### MAGYARORSZÁG
 
 | Código | NUTS 1 | NUTS 2 | NUTS 3 |
 | --- | --- | --- | --- |
-| **HU** |  |  |  |
+| HU |  |  |  |
 | HU1 | KÖZÉP-MAGYARORSZÁG |  |  |
 | HU10 |  | Közép-Magyarország |  |
 | HU101 |  |  | Budapest |
@@ -33,6 +33,6 @@
 | HU331 |  |  | Bács-Kiskun |
 | HU332 |  |  | Békés |
 | HU333 |  |  | Csongrád |
-| HUZ | EXTRA-REGIO |  |  |
-| HUZZ |  | Extra-Regio |  |
-| HUZZZ |  |  | Extra-Regio |
+| HUZ | EXTRA-REGIO NUTS 1 |  |  |
+| HUZZ |  | Extra-Regio NUTS 2 |  |
+| HUZZZ |  |  | Extra-Regio NUTS 3 |

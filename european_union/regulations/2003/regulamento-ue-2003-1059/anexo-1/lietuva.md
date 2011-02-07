@@ -1,8 +1,8 @@
-### LIETUVA
+#### LIETUVA
 
 | Código | NUTS 1 | NUTS 2 | NUTS 3 |
 | --- | --- | --- | --- |
-| **LT** |  |  |  |
+| LT |  |  |  |
 | LT0 | LIETUVA |  |  |
 | LT00 |  | Lietuva |  |
 | LT001 |  |  | Alytaus apskritis |
@@ -15,6 +15,6 @@
 | LT008 |  |  | Telšių apskritis |
 | LT009 |  |  | Utenos apskritis |
 | LT00A |  |  | Vilniaus apskritis |
-| LTZ | EXTRA-REGIO |  |  |
-| LTZZ |  | Extra-Regio |  |
-| LTZZZ |  |  | Extra-Regio |
+| LTZ | EXTRA-REGIO NUTS 1 |  |  |
+| LTZZ |  | Extra-Regio NUTS 2 |  |
+| LTZZZ |  |  | Extra-Regio NUTS 3 |
