@@ -14,11 +14,23 @@ Ao abrigo do disposto no n.º 6 da Portaria n.º 104/ 2008, de 5 de Fevereiro, a
 
 1 - Os tipos e montantes de apoios extraordinários a atribuir são os constantes do quadro seguinte:
 
-[(ver documento original)](https://files.diariodarepublica.pt/2s/2009/01/015000000/0323003231.pdf)
+| Tipo de apoio | Montante do apoio (euros) |
+| --- | --- |
+| Aniversário de homologação da AHB |  |
+| 25 anos | 10 000,00 |
+| 50 anos | 15 000,00 |
+| 75 anos | 20 000,00 |
+| 100 anos | 50 000,00 |
+| 125 anos | 30 000,00 |
+| 150 anos | 35 000,00 |
+
+> Alterado pelo/a [Despacho n.º 2613/2011](https://diariodarepublica.pt/dr/detalhe/despacho/2613-2011-2649494), publicado em 2011-02-07.
 
 2 - Os montantes referidos no número anterior destinam-se a apoiar a aquisição de equipamentos para desenvolvimento das missões operacionais dos Corpos de Bombeiros, no âmbito das actividades de formação, instrução, protecção e socorro, com exclusão das de emergência pré-hospitalar e de transporte de doentes.
 
-3 - Os pagamentos pela ANPC dos montantes atribuídos são efectuados mediante a apresentação do comprovativo da despesa realizada durante o período de 120 dias, anterior à data do aniversário, criação, inauguração ou constituição.
+3 - Os pagamentos pela ANPC dos montantes atribuídos são efectuados mediante a apresentação do comprovativo da despesa realizada nos 12 meses anteriores à data do aniversário, criação, inauguração ou constituição.
+
+> Alterado pelo/a [Despacho n.º 13876/2010](https://diariodarepublica.pt/dr/detalhe/despacho/13876-2010-3215718), publicado em 2010-09-01.
 
 4 - O presente despacho reporta os seus efeitos à data de 1 de Janeiro de 2009.
 
