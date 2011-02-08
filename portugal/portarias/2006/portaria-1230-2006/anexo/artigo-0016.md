@@ -6,4 +6,6 @@
 
 3 - Finda a auditoria, é elaborado um relatório que avalia o cumprimento da candidatura quanto à realização das actividades previstas e aplicação das verbas atribuídas.
 
-4 - Sempre que se verifique alguma irregularidade, podem os auditores propor à comissão executiva do IPJ a aplicação de alguma, ou algumas, das sanções previstas no artigo 44.º do presente Regulamento.
+4 - Sempre que se verifique alguma irregularidade, podem os auditores propor à presidente do IPJ a aplicação de alguma, ou algumas, das sanções previstas no artigo 44.º do presente Regulamento.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 68/2011 - Diário da República n.º 26/2011, Série I de 2011-02-07](https://diariodarepublica.pt/dr/detalhe/portaria/68-2011-280486), em vigor a partir de 2011-02-08

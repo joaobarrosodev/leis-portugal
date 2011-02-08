@@ -4,11 +4,11 @@
 
 a) Na modalidade de apoio anual e no ano seguinte ao da candidatura:
 
-i) Elaborar e entregar obrigatoriamente um relatório intercalar até 15 de Novembro do ano de execução da candidatura, em formato a disponibilizar pelo IPJ, I. P.;
+i) Elaborar e entregar obrigatoriamente um relatório intercalar até 15 de Novembro do ano de execução da candidatura, em formato a disponibilizar pelo IPJ;
 
 ii) 30 % até 30 de Setembro;
 
-iii) Substituir, excepcionalmente, o relatório intercalar pelo relatório final, a entregar até 1 de Novembro, sempre que a conclusão do projecto se verifique até 1 de Novembro;
+iii) Substituir, excepcionalmente, o relatório intercalar pelo relatório final, a entregar até 15 de Novembro, sempre que a conclusão do projecto se verifique até 1 de Novembro;
 
 b) Na modalidade de apoio pontual:
 
@@ -21,5 +21,7 @@ i) Elaborar e entregar obrigatoriamente um relatório final, em formato a dispon
 4 - Quando da avaliação do relatório intercalar resultar que a execução financeira da primeira e da segunda prestações é inferior a 40 %, a associação é penalizada em 5 % do valor pago no somatório das duas prestações a subtrair ao valor da terceira prestação.
 
 5 - Não é de aplicar o previsto no número anterior nos casos em que o valor a cativar seja inferior a (euro) 100.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 68/2011 - Diário da República n.º 26/2011, Série I de 2011-02-07](https://diariodarepublica.pt/dr/detalhe/portaria/68-2011-280486), em vigor a partir de 2011-02-08
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1276/2010 - Diário da República n.º 242/2010, Série I de 2010-12-16](https://diariodarepublica.pt/dr/detalhe/portaria/1276-2010-306936), em vigor a partir de 2010-12-17

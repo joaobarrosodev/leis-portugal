@@ -42,7 +42,7 @@ Associações que desenvolvam actividades com carácter regular em mais de três
 
 Associações que desenvolvam actividades com carácter regular em pelo menos três distritos do País = 1.
 
-Apura-se o valor FMR tendo em conta a ponderação dos seguintes critérios, todos eles com três intervalos. A cada intervalo corresponderá uma pontuação a definir anualmente pela comissão executiva do IPJ:
+Apura-se o valor FMR tendo em conta a ponderação dos seguintes critérios, todos eles com três intervalos. A cada intervalo corresponderá uma pontuação a definir anualmente pelo presidente do IPJ:
 
 Capacidade de autofinanciamento:
 
@@ -148,4 +148,4 @@ c) Ao valor base (VB) de cada federação juvenil acresce um valor remanescente 
 
 VR = (DN - Somatório do valor base de todas as federações de associações juvenis do País)/Número de federações de associações juvenis apoiadas
 
-> Nota: [Artigo 8.º, Portaria n.º 286/2020 - Diário da República n.º 241/2020, Série I de 2020-12-14](https://diariodarepublica.pt/dr/detalhe/portaria/286-2020-151036061) Para efeitos do disposto na alínea a) do n.º 1 do artigo 10.º do Regulamento dos Programas de Apoio Financeiro ao Associativismo jovem, aprovado pela Portaria n.º 1230/2006, de 15 de novembro, na determinação do valor dos apoios a conceder no ano de 2021, é considerado, para apuramento do valor base aí previsto, o valor recebido no ano de 2019.
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 68/2011 - Diário da República n.º 26/2011, Série I de 2011-02-07](https://diariodarepublica.pt/dr/detalhe/portaria/68-2011-280486), em vigor a partir de 2011-02-08

@@ -42,7 +42,7 @@ Associações que desenvolvam actividades com carácter regular em mais de três
 
 Associações que desenvolvam actividades com carácter regular em pelo menos três distritos do País = 1.
 
-Apura-se o valor FMR tendo em conta a ponderação dos seguintes critérios, todos eles com três intervalos. A cada intervalo corresponderá uma pontuação a definir pela comissão executiva do IPJ:
+Apura-se o valor FMR tendo em conta a ponderação dos seguintes critérios, todos eles com três intervalos. A cada intervalo corresponderá uma pontuação a definir pelo presidente do IPJ:
 
 Capacidade de autofinanciamento:
 
@@ -147,3 +147,5 @@ sendo de apurar os factores FMR, FV e FD de acordo com os critérios previstos n
 c) Ao valor base (VB) de cada federação juvenil acresce um valor remanescente (VR) resultante da seguinte fórmula:
 
 VR = (2 x DN - Somatório do valor base de todas as federações de associações juvenis do País)/Número de federações de associações juvenis apoiadas
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 68/2011 - Diário da República n.º 26/2011, Série I de 2011-02-07](https://diariodarepublica.pt/dr/detalhe/portaria/68-2011-280486), em vigor a partir de 2011-02-08

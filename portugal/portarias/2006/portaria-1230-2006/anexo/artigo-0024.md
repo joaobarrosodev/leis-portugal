@@ -14,7 +14,7 @@ b) Na modalidade de apoio bienal:
 
 i) Elaborar e entregar obrigatoriamente um relatório intercalar até 1 de Março, no 2.º ano de execução de candidatura, em formato a disponibilizar pelo IPJ;
 
-ii) Elaborar e entregar obrigatoriamente um relatório final, em formato a disponibilizar pelo IPJ, até 1 de Março do ano seguinte ao da transferência da segunda tranche, contendo elementos quantitativos e qualitativos quanto às actividades desenvolvidas e aplicação do subsídio atribuído, acompanhado de um relatório e contas dos anos económicos em causa, certificado por um técnico oficial de contas e aprovado em reunião de assembleia geral, bem como documentos comprovativos das despesas efectuadas.
+ii) Elaborar e entregar obrigatoriamente um relatório final, em formato a disponibilizar pelo IPJ, até 1 de Março do ano seguinte ao da transferência da segunda prestação, contendo elementos quantitativos e qualitativos quanto às actividades desenvolvidas e aplicação do subsídio atribuído, acompanhado de um relatório e contas dos anos económicos em causa, certificado por um técnico oficial de contas e aprovado em reunião de assembleia geral, bem como documentos comprovativos das despesas efectuadas.
 
 2 - Sem prejuízo do disposto nos números anteriores, os relatórios intercalares e finais a entregar no âmbito das medidas n.os 1 e 2 do presente Programa, em caso de reparações e construções, devem ser igualmente acompanhado de cópia dos autos de medição das obras executadas, com justificativos das verbas pagas.
 
@@ -29,5 +29,7 @@ ii) Elaborar e entregar obrigatoriamente um relatório final, em formato a dispo
 7 - O previsto no número anterior não se aplica às aquisições de prédios rústicos e urbanos, bem como cedência de direito de superfície.
 
 8 - Não é de aplicar o disposto no n.º 6 nos casos em que o valor a cativar seja inferior a (euro) 100.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 68/2011 - Diário da República n.º 26/2011, Série I de 2011-02-07](https://diariodarepublica.pt/dr/detalhe/portaria/68-2011-280486), em vigor a partir de 2011-02-08
 
 > Rectificado pelo/a [Declaração de Rectificação n.º 3/2007 - Diário da República n.º 1/2007, Série I de 2007-01-02](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/3-2007-262285), em vigor a partir de 2006-11-16

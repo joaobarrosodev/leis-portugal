@@ -14,7 +14,7 @@ c) Para associações de estudantes que representem estabelecimentos de ensino q
 
 VB (valor base) = 6 salários mínimos + 1/60 x salário mínimo x número de alunos do estabelecimento de ensino que a associação representa + Majoração
 
-Para o cálculo da majoração ponderam-se os seguintes critérios, todos eles com três intervalos. A cada intervalo corresponderá uma pontuação a definir anualmente pela comissão executiva do IPJ.
+Para o cálculo da majoração ponderam-se os seguintes critérios, todos eles com três intervalos. A cada intervalo corresponderá uma pontuação a definir anualmente pelo presidente do IPJ.
 
 A majoração máxima será variável até 5%, sendo que 5% corresponde à pontuação máxima de 100 pontos:
 
@@ -77,3 +77,5 @@ De uma até três parcerias no projecto;
 Nenhuma parceria no projecto.
 
 Ao valor base (VB) de cada associação de estudantes acresce uma majoração máxima variável até 5%, sendo que 5% corresponde à pontuação máxima de 100 pontos.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 68/2011 - Diário da República n.º 26/2011, Série I de 2011-02-07](https://diariodarepublica.pt/dr/detalhe/portaria/68-2011-280486), em vigor a partir de 2011-02-08
