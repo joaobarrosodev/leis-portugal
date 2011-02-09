@@ -24,7 +24,7 @@ d) Nas áreas de infiltração máxima são proibidas todas as acções que cont
 
 e) Nas áreas com riscos de erosão são proibidas todas as acções susceptíveis de provocar ou agravar directa ou indirectamente a erosão do solo.
 
-3 - Exceptuam-se do disposto nos números anteriores o seguinte:
+3 - Exceptua-se do disposto nos números anteriores o seguinte:
 
 a) A realização de acções de reconhecido interesse público, nacional, regional ou local, desde que seja demonstrado não haver alternativa económica aceitável para a sua realização;
 
@@ -34,24 +34,58 @@ c) As instalações de interesse para a defesa nacional, como tal reconhecidas p
 
 d) As operações relativas à florestação e exploração florestal, quando decorrentes de projectos aprovados ou autorizados pelas entidades competentes.
 
+e) Empreendimentos turísticos isolados nas tipologias de estabelecimentos hoteleiros associados a temáticas específicas (saúde, desporto, actividades cinegéticas, da natureza, educativas, culturais, sociais, etc.), empreendimentos de TER, empreendimentos de turismo de habitação, parques de campismo, de caravanismo, de autocaravanismo e estações de serviço e empreendimentos de turismo da natureza, bem como os previstos no artigo 17.º do presente Regulamento, devendo ser respeitados os seguintes requisitos:
+
+i) Os edifícios não podem ter mais que dois pisos acima da cota de soleira;
+
+ii) O índice de impermeabilização do solo não pode ser superior a 0,2 (20 % da área total do prédio), excepto nos empreendimentos de turismo no espaço rural, nas modalidades de casas de campo e agro -turismo e nos empreendimentos de turismo de habitação;
+
+iii) A capacidade máxima admitida, com excepção para os Parques de Campismo e Caravanismo, é de 200 camas;
+
+iv) Parques de Campismo, Caravanismo, Autocaravanismo e estações de serviço, os quais deverão responder aos seguintes requisitos complementares aos estabelecidos em legislação específica:
+
+Adaptação ao relevo existente de todas as componentes do parque de campismo: áreas para acampamento, vias, caminhos de peões, estacionamentos e instalações complementares - de forma a garantir a drenagem natural, a predominância de superfícies permeáveis e a adequada integração no local;
+
+Organização criteriosa do espaço, equilibrando a privacidade e o sossego das instalações, com a animação e segurança dos espaços de uso comum;
+
+Adopção de soluções ecologicamente sustentáveis e eficientes para as origens e redes de abastecimento, saneamento, energia, resíduos e acessibilidades;
+
+Utilização de materiais apropriados à sua adequada integração paisagística;
+
+Valorização de vistas, do território e da respectiva inserção paisagística.
+
 4 - Constituem ainda excepção as seguintes acções:
 
-a) Remodelações, beneficiações e ampliações de instalações agrícolas e de habitações para os proprietários ou titulares dos direitos de exploração e trabalhadores permanentes e as destinadas ao turismo rural, turismo de habitação e agro-turismo, nos termos da legislação aplicável;
+a) Remodelações, beneficiações e ampliações de instalações agrícolas e de habitações para os proprietários ou titulares dos direitos de exploração e trabalhadores permanentes e as destinadas ao turismo rural, turismo de habitação, agro-turismo, turismo de aldeia e casas de campo, nos termos da legislação aplicável;
 
-b) O licenciamento de construção nas propriedades constituídas exclusivamente por solos da Reserva Ecológica Nacional só será permitido desde que as construções requeridas se destinem a obras com finalidade exclusivamente agrícola ou para habitação dos agricultores ou trabalhadores permanentes na exploração.
-
-Nas áreas de máxima infiltração, leitos dos cursos de água, zonas ameaçadas pelas cheias e margens de albufeiras não será permitido qualquer tipo de construção;
+b) O licenciamento de construção nas propriedades constituídas exclusivamente por solos da Reserva Ecológica Nacional só será permitido desde que as construções requeridas se destinem a obras com finalidade exclusivamente agrícola ou para habitação do proprietário-agricultor de exploração agrícola.
 
 c) O arranque ou destruição do coberto vegetal, desde que integrado nas técnicas normais de produção vegetal;
 
-d) O índice de construção (IC) nestas áreas é de 0,006, incluindo a habitação e os anexos, até um máximo de 300 m2.
+d) (Revogada.)
 
 5 - As construções requeridas ao abrigo do número anterior só poderão ser autorizadas desde que:
 
 a) As obras com finalidade exclusivamente agrícola se integrem em explorações que as justifiquem e não excedam a altura de 3,5 m, exceptuando-se silos, depósitos de água e instalações tecnicamente justificadas;
 
-b) As construções para habitação dos agricultores se integrem numa propriedade com uma área igual ou superior à definida pela legislação em vigor, sejam em edifício único e não excedam dois fogos;
+b) As construções para habitação dos agricultores sejam em edifício único e não excedam dois fogos, respeitando as seguintes condições:
+
+i) O requerente é agricultor, nos termos regulamentares sectoriais, responsável pela exploração agrícola e proprietário do prédio onde se pretende localizar a habitação, facto que deve ser comprovado pelas entidades competentes;
+
+ii) A área mínima do prédio não poderá ser inferior a 4 ha;
+
+iii) A área de construção máxima admitida para habitação é de 250 m2;
+
+iv) A área de construção máxima admitida para anexos agrícolas é de 300 m2;
+
+v) O número máximo de pisos admitido acima da cota de soleira é dois;
+
+vi) Os prédios que constituem a exploração agrícola em que se localiza a edificação são inalienáveis durante o prazo de 10 anos subsequentes à construção, salvo por dívidas relacionadas com a aquisição de bens imóveis da exploração e de que esta seja garantia, ou por dívidas fiscais, devendo esse ónus constar do registo predial da habitação. Este ónus não se aplica quando a transmissão de quaisquer direitos reais sobre esses prédios ocorrer entre agricultores e desde que se mantenha a afectação da edificação ao uso exclusivo da habitação para residência própria do adquirente-agricultor;
+
+Nas áreas de máxima infiltração, leitos dos cursos de água, zonas ameaçadas pelas cheias e margens de albufeiras não será permitido qualquer tipo de construção;
 
 c) Nas zonas de cabeceira das linhas de água e nas áreas de riscos de erosão sejam utilizados sistemas de tratamento adequados para as descargas de poluentes de qualquer natureza;
 
 d) Nas zonas declivosas com riscos de erosão os aterros e escavações, que se tornem indispensáveis para a implantação das construções e caminhos, sejam acompanhados de medidas minimizadoras e de protecção contra a erosão.
+
+> Alterado pelo/a [Aviso n.º 4215/2011](https://diariodarepublica.pt/dr/detalhe/aviso/4215-2011-2913620), publicado em 2011-02-09.
