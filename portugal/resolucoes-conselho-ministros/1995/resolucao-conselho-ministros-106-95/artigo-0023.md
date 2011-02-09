@@ -12,6 +12,4 @@ A delimitação desta unidade baseia-se na necessidade de integrar a conservaç�
 
 3 - O enquadramento regulamentar desta área far-se-á recorrendo quer à legislação ambiental - Lei de Bases do Ambiente - quer à legislação relativa ao património edificado e arqueológico - Lei do Património.
 
-4 - As alterações ao uso do solo, bem como as transformações de bens imóveis, na área a que se refere o presente artigo carecem de parecer das entidades competentes em razão de matéria, nomeadamente a Comissão de Coordenação da Região do Alentejo, a Direcção Regional do Ambiente e Recursos Naturais do Alentejo e o Instituto Português do Património Arquitectónico e Arqueológico, bem como dos serviços culturais da Câmara Municipal.
-
-5 - Exceptua-se ao disposto no número anterior as áreas incluídas nos perímetros urbanos.
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 10/99](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/10-1999-165191), publicado em 1999-02-27.
