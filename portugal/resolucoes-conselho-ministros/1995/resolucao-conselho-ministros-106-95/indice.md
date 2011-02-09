@@ -40,7 +40,7 @@
 
 [Artigo 16.º — Espaços-canais](artigo-0016.md)
 
-[Artigo 17.º — Localizações de elevado potencial turístico](artigo-0017.md)
+[Artigo 17.º — Áreas com aptidão para a implantação de empreendimentos turísticos](artigo-0017.md)
 
 ### CAPÍTULO III — Condicionamentos ao uso e transformação do solo
 
