@@ -2,7 +2,9 @@
 
 | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- |
-| Belfast | GB BEL 4 | A |  | HC-T(1)(2), HC-NT(2), NHC(2) |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32011D0093) |  |  |  |  |  |
+| Belfast | GB BEL 4 | A |  | NHC-NT(2), NHC-T(CH)(2) |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Belfast | GB BEL 1 | P |  | HC-T(FR)(1)(2), NHC-T(FR)(2) |  |
 | Bristol | GB BRS 1 | P |  | HC-T(FR)(1), HC-NT(1), NHC-NT |  |
 | Falmouth | GB FAL 1 | P |  | HC-T(1), HC-NT(1) |  |
@@ -23,8 +25,10 @@
 | Manchester | GB MNC 4 | A | IC 1 |  | O(14) |
 | IC 2 | HC-T(1)(2), HC-NT(1)(2) |  |  |  |  |
 | IC 3 | NHC(2), |  |  |  |  |
-| Manston | GB MSE 4 | A |  | HC(1)(2), NHC(2) |  |
-| Nottingham East Midlands | GB EMA 4 | A |  | HC-T(1), HC-NT(1), NHC-T(FR), NHC-NT |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32011D0093) ————— |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32011D0093) |  |  |  |  |  |
+| East Midlands | GB EMA 4 | A |  | HC-T(CH)(1)(2), HC-NT(1)(2), NHC-NT(2) |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Peterhead | GB PHD 1 | P |  | HC-T(FR)(1,2,3) |  |
 | Prestwick | GB PIK 4 | A |  |  | U, E |
 | Southampton | GB SOU 1 | P |  | HC-T(1), HC-NT(1), NHC |  |

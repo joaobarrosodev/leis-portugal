@@ -94,11 +94,11 @@
 
 #### РЕГИОНАЛНИ И ЛОКАЛНИ УЧАСТЪЦИ – REGIONINIAI IR VIETINIAI VIENETAI – KRAJSKÁ A MÍSTNÍ JEDNOTKA – REGIONÁLIS ÉS HELYI EGYSÉGEK – REGIONALE OG LOKALE ENHEDER – UNITA' REĠJONALI U LOKALI – REGIONALE UND ÖRTLICHE EINHEITEN – REGIONALE EN LOKALE EENHEDEN – PIIRKONDLIKUD JA KOHALIKUD ASUTUSED – REGIONALNE I LOKALNE JEDNOSTKI – ΠΕΡΙΦΕΡΕΙΑΚΕΣ ΚΑΙ ΤΟΠΙΚΕΣ ΜΟΝΑΔΕΣ – UNIDADES LOCAIS E REGIONAIS – REGIONAL AND LOCAL UNITS – UNITĂȚI LOCALE ȘI REGIONALE – UNIDADES REGIONALES Y LOCALES – REGIONÁLNE A MIESTNE JEDNOTKY – UNITÉS RÉGIONALES ET LOCALES – REGIONALNI IN OBMOČNI URADI – UNITÀ REGIONALI E LOCALI – ALUEELLISET JA PAIKALLISET YKSIKÖT – LOKĀLĀ VIENĪBA – REGIONALA OCH LOKALA ENHETER
 
-[BE200001 REGIO VLAANDEREN/RÉGION FLAMANDE](anexo-ii/be200001-regio-vlaanderen-region-flamande.md)
+[BE20001 REGIO VLAANDEREN/RÉGION FLAMANDE](anexo-ii/be20001-regio-vlaanderen-region-flamande.md)
 
-[BE200002 REGIO BRUSSEL/RÉGION BRUXELLES](anexo-ii/be200002-regio-brussel-region-bruxelles.md)
+[BE20002 REGIO BRUSSEL/RÉGION BRUXELLES](anexo-ii/be20002-regio-brussel-region-bruxelles.md)
 
-[BE200003 RÉGION WALLONNE/REGIO WALLONIË](anexo-ii/be200003-region-wallonne-regio-wallonie.md)
+[BE20003 RÉGION WALLONNE/REGIO WALLONIË](anexo-ii/be20003-region-wallonne-regio-wallonie.md)
 
 ### Страна: БЪЛГАРИЯ – Šalis: BULGARIJA – Země: BULHARSKO – Ország: BULGÁRIA – Land: BULGARIEN – Pajjiż: BULGARIJA – Land: BULGARIEN – Land: BULGARIJE – Riik: BULGAARIA – Kraj: BUŁGARIA – Χώρα: ΒΟΥΛΓΑΡIA – País: BULGÁRIA – Country: BULGARIA – Țara: BULGARIA – País: BULGARIA – Krajina: BULHARSKO – Pays: BULGARIE – Država: BOLGARIJA – Paese: BULGARIA – Maa: BULGARIA – Valsts: BULGĀRIJA – Land: BULGARIEN
 
@@ -536,28 +536,28 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/6f547b77-0760-4edc-93d4-df175b1ae8e4.0018.03/DOC_1#src.E0001)) JO L 224 de 18.8.1990, p. 29.
+> ([^1^](http://publications.europa.eu/resource/cellar/e79d7825-2243-487c-a5db-2ee15a0eaa40.0018.03/DOC_1#src.E0001)) JO L 224 de 18.8.1990, p. 29.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/6f547b77-0760-4edc-93d4-df175b1ae8e4.0018.03/DOC_1#src.E0002)) JO L 268 de 24.9.1991, p. 56.
+> ([^2^](http://publications.europa.eu/resource/cellar/e79d7825-2243-487c-a5db-2ee15a0eaa40.0018.03/DOC_1#src.E0002)) JO L 268 de 24.9.1991, p. 56.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/6f547b77-0760-4edc-93d4-df175b1ae8e4.0018.03/DOC_1#src.E0003)) JO L 24 de 30.1.1998, p. 9.
+> ([^3^](http://publications.europa.eu/resource/cellar/e79d7825-2243-487c-a5db-2ee15a0eaa40.0018.03/DOC_1#src.E0003)) JO L 24 de 30.1.1998, p. 9.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/6f547b77-0760-4edc-93d4-df175b1ae8e4.0018.03/DOC_1#src.E0004)) JO L 191 de 28.5.2004, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/e79d7825-2243-487c-a5db-2ee15a0eaa40.0018.03/DOC_1#src.E0004)) JO L 191 de 28.5.2004, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/6f547b77-0760-4edc-93d4-df175b1ae8e4.0018.03/DOC_1#src.E0005)) JO L 326 de 11.12.2001, p. 44.
+> ([^5^](http://publications.europa.eu/resource/cellar/e79d7825-2243-487c-a5db-2ee15a0eaa40.0018.03/DOC_1#src.E0005)) JO L 326 de 11.12.2001, p. 44.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/6f547b77-0760-4edc-93d4-df175b1ae8e4.0018.03/DOC_1#src.E0006)) JO L 146 de 13.6.2003, p. 1.
+> ([^6^](http://publications.europa.eu/resource/cellar/e79d7825-2243-487c-a5db-2ee15a0eaa40.0018.03/DOC_1#src.E0006)) JO L 146 de 13.6.2003, p. 1.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/6f547b77-0760-4edc-93d4-df175b1ae8e4.0018.03/DOC_1#src.E0007)) JO L 77 de 24.3.2009, p. 1.
+> ([^7^](http://publications.europa.eu/resource/cellar/e79d7825-2243-487c-a5db-2ee15a0eaa40.0018.03/DOC_1#src.E0007)) JO L 77 de 24.3.2009, p. 1.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/6f547b77-0760-4edc-93d4-df175b1ae8e4.0018.03/DOC_1#src.E0008)) JO L 38 de 12.2.1998, p. 10.
+> ([^8^](http://publications.europa.eu/resource/cellar/e79d7825-2243-487c-a5db-2ee15a0eaa40.0018.03/DOC_1#src.E0008)) JO L 38 de 12.2.1998, p. 10.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/6f547b77-0760-4edc-93d4-df175b1ae8e4.0018.03/DOC_1#src.E0009)) JO L 221 de 9.8.1991, p. 30.
+> ([^9^](http://publications.europa.eu/resource/cellar/e79d7825-2243-487c-a5db-2ee15a0eaa40.0018.03/DOC_1#src.E0009)) JO L 221 de 9.8.1991, p. 30.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/6f547b77-0760-4edc-93d4-df175b1ae8e4.0018.03/DOC_1#src.E0010)) JO L 159 de 17.6.2002, p. 27.
+> ([^10^](http://publications.europa.eu/resource/cellar/e79d7825-2243-487c-a5db-2ee15a0eaa40.0018.03/DOC_1#src.E0010)) JO L 159 de 17.6.2002, p. 27.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/6f547b77-0760-4edc-93d4-df175b1ae8e4.0018.03/DOC_1#src.E0011)) JO L 243 de 25.8.1992, p. 27.
+> ([^11^](http://publications.europa.eu/resource/cellar/e79d7825-2243-487c-a5db-2ee15a0eaa40.0018.03/DOC_1#src.E0011)) JO L 243 de 25.8.1992, p. 27.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/6f547b77-0760-4edc-93d4-df175b1ae8e4.0018.03/DOC_1#src.E0012)) JO L 8 de 14.1.2003, p. 44.
+> ([^12^](http://publications.europa.eu/resource/cellar/e79d7825-2243-487c-a5db-2ee15a0eaa40.0018.03/DOC_1#src.E0012)) JO L 8 de 14.1.2003, p. 44.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/6f547b77-0760-4edc-93d4-df175b1ae8e4.0018.03/DOC_1#src.E0013)) JO L 94 de 31.3.2004, p. 63.
+> ([^13^](http://publications.europa.eu/resource/cellar/e79d7825-2243-487c-a5db-2ee15a0eaa40.0018.03/DOC_1#src.E0013)) JO L 94 de 31.3.2004, p. 63.

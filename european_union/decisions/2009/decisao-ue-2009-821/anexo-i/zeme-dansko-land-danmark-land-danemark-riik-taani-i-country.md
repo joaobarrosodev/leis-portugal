@@ -10,9 +10,11 @@
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Fredericia | DK FRC 1 | P |  | HC(1)(2), NHC(2), NHC-NT(11) |  |
 | Hanstholm | DK HAN 1 | P |  | HC-T(FR)(1)(3) |  |
-| Hirtshals | DK HIR 1 | P | Centre 1 | HC-T(FR)(1)(2) |  |
-| Centre 2 | HC-T(FR)(1)(2) |  |  |  |  |
-| Billund | DK BLL 4 | A |  | HC-T(1)(2), NHC(2) | U, E, O |
+| [▼M5](http://publications.europa.eu/resource/celex/32011D0093) |  |  |  |  |  |
+| Hirtshals | DK HIR 1 | P |  | HC-T(FR)(1)(2) |  |
+| Billund | DK BLL 4 | A |  |  | U, E, O |
+| [▼M5](http://publications.europa.eu/resource/celex/32011D0093) |  |  |  |  |  |
+| Kalundborg | DK KAL 1 | P |  | NHC-NT(6) |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32009D0870) |  |  |  |  |  |
 | København | DK CPH 4 | A | [**►M3**](http://publications.europa.eu/resource/celex/32010D0277) Centre 1, SAS 1 (North)**◄** | HC(1)(2), NHC (*) |  |
 | Centre 2, SAS 2 (East) | HC (*), NHC(2) |  |  |  |  |

@@ -9,8 +9,10 @@
 | Athens International Airport | GR ATH 4 | A |  | HC(2), NHC-NT(2) | U, E, O |
 | Idomeni | GR EID 2 | F |  |  | U, E |
 | Kakavia | GR KKV 3 | R |  | HC(2), NHC-NT |  |
-| Neos Kafkassos | GR NKF 2 | F |  | HC(2), NHC-NT | U, E |
-| Neos Kafkassos | GR NKF 3 | R |  | HC, NHC-NT | U, E |
+| [▼M5](http://publications.europa.eu/resource/celex/32011D0093) ————— |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32011D0093) |  |  |  |  |  |
+| Neos Kafkassos | GR NKF 3 | R |  | HC, NHC-NT |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Peplos | GR PEP 3 | R |  | HC(2), NHC-NT | E |
 | Pireas | GR PIR 1 | P |  | HC(2), NHC-NT |  |
 | Thessaloniki | GR SKG 4 | A |  | HC-T(CH)(2), NHC-NT | O |

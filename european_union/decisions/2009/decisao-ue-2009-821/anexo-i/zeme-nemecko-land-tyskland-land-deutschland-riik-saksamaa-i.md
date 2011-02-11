@@ -12,9 +12,11 @@
 | Frankfurt/Main | DE FRA 4 | A |  | HC, NHC | U, E, O |
 | Hahn Airport | DE HNH 4 | A |  | HC(2), NHC(2) | O |
 | Hamburg Flughafen | DE HAM 4 | A |  | HC, NHC | O |
+| [▼M5](http://publications.europa.eu/resource/celex/32011D0093) |  |  |  |  |  |
 | Hamburg Hafen | DE HAM 1 | P | Burchardkai | HC, NHC-NT, NHC-T(FR) |  |
-| Frigo Altenwerder | HC |  |  |  |  |
+| Altenwerder Kirchtal | HC, NHC-NT, NHC-T(FR) |  |  |  |  |
 | Reiherdamm | HC, NHC-T(FR), NHC-NT |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Hannover–Langenhagen | DE HAJ 4 | A |  | HC(2), NHC(2) | O |
 | [▼M2](http://publications.europa.eu/resource/celex/32009D0870) ————— |  |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |

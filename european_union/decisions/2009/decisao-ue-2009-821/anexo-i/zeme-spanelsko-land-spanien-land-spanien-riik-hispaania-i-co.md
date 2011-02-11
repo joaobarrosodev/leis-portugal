@@ -14,9 +14,11 @@
 | Almería | ES LEI 1 | P |  | HC, NHC-NT |  |
 | [▼M3](http://publications.europa.eu/resource/celex/32010D0277) |  |  |  |  |  |
 | Asturias (*) | ES AST 4 | A |  | HC(2) (*) |  |
-| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32011D0093) |  |  |  |  |  |
 | Barcelona | ES BCN 4 | A | Iberia | HC(2), NHC-T(CH)(2), NHC-NT(2) | O |
 | Flightcare | HC(2), NHC(2) | O |  |  |  |
+| WFS | HC(2) |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Barcelona | ES BCN 1 | P |  | HC, NHC |  |
 | Bilbao | ES BIO 4 | A |  | HC(2), NHC(2), | O |
 | Bilbao | ES BIO 1 | P |  | HC, NHC |  |
