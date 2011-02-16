@@ -16,6 +16,8 @@
 
 [Artigo 7.º — Contrato e remuneração](artigo-0007.md)
 
+[Artigo 7.º-A — Protocolo](artigo-0007-a.md)
+
 [Artigo 8.º — Identificação](artigo-0008.md)
 
 [Artigo 9.º — Comandante do corpo de bombeiros](artigo-0009.md)
@@ -31,3 +33,5 @@
 [Artigo 14.º — Suspensão de pagamento](artigo-0014.md)
 
 [Artigo 15.º — Entrada em vigor](artigo-0015.md)
+
+[Assinatura](assinatura.md)
