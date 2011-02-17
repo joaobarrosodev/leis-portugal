@@ -1,0 +1,19 @@
+###### Artigo 16.º — Procedimento de elaboração da declaração CE de verificação
+
+1 - Para efeitos de elaboração da declaração CE de verificação, a entidade adjudicante, o fabricante ou o respectivo mandatário requerem ao organismo notificado que tiverem escolhido para o efeito a abertura do processo de verificação CE indicado no anexo vi do presente decreto-lei.
+
+2 - As competências do organismo notificado responsável pela verificação CE de um subsistema iniciam-se na fase de projecto e abrangem todo o período de construção até à fase de recepção, antes da entrada em serviço do subsistema.
+
+3 - As competências abrangem ainda a verificação das interfaces do subsistema em questão, relativamente ao sistema em que se integra, baseando-se nas informações disponíveis na ETI em questão e nos registos previstos nos artigos 31.º a 33.º do presente decreto-lei.
+
+4 - O organismo notificado é responsável pela organização do processo técnico que deve acompanhar a declaração CE de verificação e que contém:
+
+a) Os documentos necessários relativos às características do subsistema e, se necessário, todos os elementos de certificação da conformidade dos componentes de interoperabilidade;
+
+b) Os elementos relativos às condições e restrições de utilização e às instruções de manutenção, fiscalização contínua ou periódica, regulação e conservação.
+
+5 - O organismo notificado pode emitir declarações de verificação intermédias para abranger determinadas fases do procedimento de verificação ou determinadas partes do subsistema, aplicando-se nestes casos o procedimento indicado no anexo vi ao presente decreto-lei, do qual faz parte integrante.
+
+6 - No caso de as ETI aplicáveis permitirem, o IMTT, I. P., pode emitir certificados de conformidade para séries de subsistemas ou determinadas partes desses subsistemas.
+
+7 - Considera-se organismo notificado a entidade independente com competência técnica para proceder à avaliação da conformidade dos produtos sujeitos ao cumprimento de legislação específica e cuja listagem é publicitada no sítio da Internet do IMTT, I. P.
