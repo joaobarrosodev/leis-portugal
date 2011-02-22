@@ -52,6 +52,14 @@ aa) «Transporte regional» o transporte destinado a dar resposta às necessidad
 
 ab) «Transporte urbano e suburbano» o transporte destinado a dar resposta às necessidades de um centro urbano ou de uma aglomeração, bem como às necessidades de transporte entre esse centro ou essa aglomeração e os respectivos subúrbios.
 
+ac) 'Detentor' a pessoa ou entidade que explora um veículo enquanto meio de transporte, quer seja proprietário do veículo, quer tenha o direito de o utilizar, e que está registada como tal no Registo de Matrícula Nacional (RMN) previsto no artigo 31.º do Decreto-Lei n.º 27/2011, de 17 de Fevereiro;
+
+ad) 'Entidade responsável pela manutenção' a entidade responsável pela manutenção de um veículo, registada como tal no RMN;
+
+ae) 'Veículo' um veículo ferroviário apto a circular com as suas próprias rodas em linhas férreas, com ou sem tracção, sendo composto por um ou mais subsistemas ou partes de subsistemas estruturais e funcionais.
+
+> Alterado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 27/2011 - Diário da República n.º 34/2011, Série I de 2011-02-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2011-279843), em vigor a partir de 2011-02-22
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 231/2007 - Diário da República n.º 113/2007, Série I de 2007-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2007-639146), em vigor a partir de 2007-06-15
 
 > Rectificado pelo/a [Declaração de Rectificação n.º 26/2003 - Diário da República n.º 298/2003, Série I-A de 2003-12-27](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/26-2003-424104), em vigor a partir de 2003-11-02
