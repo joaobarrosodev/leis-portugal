@@ -252,6 +252,10 @@
 
 [Artigo 66.º-Q — Relatório anual de segurança](artigo-0066-q.md)
 
+[Artigo 66.º-R — Manutenção de veículos](artigo-0066-r.md)
+
+[Artigo 66.º-S — Sistema de certificação da manutenção](artigo-0066-s.md)
+
 ### Capítulo VII — Entidade reguladora
 
 [Artigo 67.º — Exercício do poder regulamentar](artigo-0067.md)
