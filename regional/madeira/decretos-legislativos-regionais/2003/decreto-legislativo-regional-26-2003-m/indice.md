@@ -16,7 +16,7 @@
 
 [Artigo 6.º — Princípios relativos à execução dos planos](artigo-0006.md)
 
-[Artigo 7.º — Acompanhamento e avaliação da execução dos planos](artigo-0007.md)
+[Artigo 7.º — Acompanhamento da execução dos planos](artigo-0007.md)
 
 ### Capítulo II — Órgãos e serviços
 
@@ -34,7 +34,7 @@
 
 [Artigo 13.º — Apresentação dos planos](artigo-0013.md)
 
-[Artigo 14.º — Aprovação pela Assembleia Legislativa Regional](artigo-0014.md)
+[Artigo 14.º — Aprovação pela ALRAM](artigo-0014.md)
 
 [Artigo 15.º — Alterações ao plano anual](artigo-0015.md)
 
@@ -51,3 +51,5 @@
 ### Capítulo VI — Disposições finais
 
 [Artigo 19.º — Entrada em vigor](artigo-0019.md)
+
+[Assinatura](assinatura.md)

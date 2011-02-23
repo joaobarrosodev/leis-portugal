@@ -6,7 +6,7 @@ a) Um diagnóstico de carácter prospectivo sobre a situação sócio-económica
 
 b) Os objectivos que enquadram a estratégia de desenvolvimento a prosseguir;
 
-c) As grandes linhas de actuação;
+c) As prioridades e as orientações estratégicas;
 
 d) As medidas e acções que deverão corporizar a estratégia de desenvolvimento delineada;
 
@@ -20,4 +20,6 @@ b) Os objectivos e as linhas de actuação sectoriais a prosseguir no respectivo
 
 c) A descrição da política de investimentos;
 
-d) A apresentação da programação financeira dos projectos de investimento, incluindo os da responsabilidade dos fundos e serviços autónomos, das autarquias locais realizados em cooperação com o Governo Regional, bem como os investimentos da responsabilidade das sociedades constituídas com capitais exclusivamente públicos, com agregação por programa, por sector e por concelho.
+d) A apresentação da programação financeira dos projectos de investimento promovidos pelos serviços do Governo Regional, incluindo os organismos dotados de autonomia administrativa e financeira, com agregação por programa, por medida e por concelho.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 3/2011/M - Diário da República n.º 37/2011, Série I de 2011-02-22](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2011-279826), em vigor a partir de 2011-02-23
