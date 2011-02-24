@@ -1,0 +1,5 @@
+###### Artigo 2.º — Transposição
+
+1. Os Estados-Membros põem em vigor, no prazo de 12 meses a contar da data de entrada em vigor da presente directiva, as disposições legislativas, regulamentares e administrativas necessárias para lhe dar cumprimento, sem prejuízo da data de transposição prevista no artigo 2.º, n.º 1, da Directiva 2009/17/CE do Parlamento Europeu e do Conselho [([^2])](http://publications.europa.eu/resource/cellar/1cc7f048-acb7-47cc-bfbb-e1e3846f6113.0010.03/DOC_2#ntr2-L_2011049PT.01003301-E0002) no que diz respeito aos navios de pesca. Os Estados-Membros comunicam imediatamente à Comissão o texto dessas disposições. Quando os Estados-Membros adoptarem tais disposições, estas devem incluir uma referência à presente directiva ou ser acompanhadas dessa referência aquando da sua publicação oficial. As modalidades dessa referência serão adoptadas pelos Estados-Membros.
+
+2. Os Estados-Membros comunicam à Comissão o texto das principais disposições de direito interno que adoptarem nas matérias reguladas pela presente directiva.
