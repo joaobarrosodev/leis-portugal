@@ -1,0 +1,16 @@
+# Regulamento (UE) n. ° 142/2011 da Comissão, de 25 de Fevereiro de 2011
+
+Regulamento (UE) n. ° 142/2011 da Comissão, de 25 de Fevereiro de 2011 , que aplica o Regulamento (CE) n. ° 1069/2009
+
+- Identificador: `eu:celex:32011R0142:por`
+- Texto consolidado: [EUR-Lex](https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A02011R0142-20251029)
+- Registo no leis-portugal: `data/european_union/regulations/2011/regulamento-ue-2011-142.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Jornal Oficial da União Europeia.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2011-02-26 | Regulamento (UE) n. ° 142/2011 da Comissão, de 25 de Fevereiro de 2011 |
