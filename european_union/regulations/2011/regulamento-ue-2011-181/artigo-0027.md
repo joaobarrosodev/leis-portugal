@@ -1,0 +1,3 @@
+###### Artigo 27.º — Apresentação de reclamações
+
+Sem prejuízo dos pedidos de indemnização apresentados nos termos do artigo 7.º, caso um passageiro abrangido pelo presente regulamento pretenda apresentar uma reclamação ao transportador, deve fazê-lo no prazo de três meses a contar da data da prestação do serviço regular ou da data em que o serviço regular deveria ter sido prestado. O transportador informa o passageiro, no prazo de um mês a contar da recepção da reclamação, de que a mesma foi aceite, foi rejeitada ou está ainda a ser analisada. O prazo para a apresentação da resposta definitiva não pode ser superior a três meses a contar da data de recepção da reclamação.

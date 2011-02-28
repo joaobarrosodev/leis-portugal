@@ -1,0 +1,5 @@
+###### Artigo 25.º — Informações sobre os direitos dos passageiros
+
+1. Os transportadores e os organismos gestores dos terminais garantem, dentro das respectivas esferas de competência, que sejam prestadas aos passageiros informações adequadas e compreensíveis sobre os seus direitos ao abrigo do presente regulamento o mais tardar no momento da partida. Estas informações são prestadas nos terminais e, se aplicável, na internet. A pedido das pessoas com deficiência ou das pessoas com mobilidade reduzida, as informações são prestadas, caso seja viável, num formato acessível. Estas informações incluem os contactos do organismo ou organismos de aplicação designados pelos Estados-Membros nos termos do n.º 1 do artigo 28.º.
+
+2. A fim de dar cumprimento ao dever de informação a que se refere o n.º 1, os transportadores e os organismos gestores dos terminais podem utilizar uma síntese das disposições do presente regulamento, elaborada pela Comissão em todas as línguas oficiais das instituições da União Europeia, que lhes tenha sido disponibilizada.
