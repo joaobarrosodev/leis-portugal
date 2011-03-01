@@ -14,6 +14,8 @@
 
 [Artigo 6.º — Comunicação e tratamento de dados para efeitos estatísticos](artigo-0006.md)
 
-[Artigo 7.º — Disposição transitória](artigo-0007.md)
+[Artigo 7.º — Protocolo de cooperação](artigo-0007.md)
 
 [Artigo 8.º — Entrada em vigor](artigo-0008.md)
+
+[Assinatura](assinatura.md)
