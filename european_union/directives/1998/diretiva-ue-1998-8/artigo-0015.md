@@ -8,7 +8,7 @@
 
 — é de pressupor que o produto biocida satisfaça as condições constantes do n.º 1, alíneas b) a d), do artigo 5.º,
 
-e se nenhum outro Estado-membro, com base no resumo que recebeu, levantar objecções legítimas, em conformidade com o disposto no n.º 2 do artigo 18.º, quanto ao carácter completo dos processos. Caso sejam levantadas objecções, será adoptada sem atrasos indevidos uma decisão quanto ao carácter completo dos processos, em conformidade com o procedimento previsto no n.º 2 do artigo 28.º
+2. e se nenhum outro Estado-membro, com base no resumo que recebeu, levantar objecções legítimas, em conformidade com o disposto no n.º 2 do artigo 18.º, quanto ao carácter completo dos processos. Caso sejam levantadas objecções, será adoptada sem atrasos indevidos uma decisão quanto ao carácter completo dos processos, em conformidade com o procedimento previsto no n.º 2 do artigo 28.º
 
 Se, na sequência do procedimento previsto no artigo 27.º e no n.º 2 do artigo 28.º, se decidir que a substância activa não cumpre os requisitos constantes do artigo 10.º, o Estado-membro em questão deverá assegurar que a autorização temporária seja retirada.
 

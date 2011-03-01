@@ -14,7 +14,7 @@ b) Foi demonstrado um grau inaceitável de tolerância ou resistência do organi
 
 c) As circunstâncias pertinentes de utilização, tais como o clima ou o período de reprodução da espécie a que se destina o produto, diferem significativamente das do Estado-membro em que o produto biocida foi inicialmente autorizado e, por conseguinte, uma autorização nos mesmos moldes pode apresentar riscos inaceitáveis para o ser humano ou o ambiente,
 
-esse Estado-membro pode requerer que algumas condições referidas no n.º 3, alíneas e), f), h), j) e l), do artigo 20.º sejam adaptadas a essas circunstâncias diferentes, por forma a que sejam cumpridas as condições de concessão das autorizações previstas no artigo 5.º
+2. esse Estado-membro pode requerer que algumas condições referidas no n.º 3, alíneas e), f), h), j) e l), do artigo 20.º sejam adaptadas a essas circunstâncias diferentes, por forma a que sejam cumpridas as condições de concessão das autorizações previstas no artigo 5.º
 
 3. Quando um Estado-membro considerar que um produto biocida de baixo risco registado por outro Estado-membro não está de acordo com a definição constante do n.º 1, alínea b), do artigo 2.º, pode recusar provisoriamente o registo do produto biocida de baixo risco e deve comunicar sem demora as suas preocupações à autoridade competente responsável pela verificação do processo.
 
