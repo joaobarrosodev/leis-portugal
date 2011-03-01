@@ -12,4 +12,6 @@ c) Tiver contribuído decisivamente para a descoberta da verdade.
 
 3 - É correspondentemente aplicável o disposto no artigo 280.º do Código de Processo Penal.
 
+> Revogado pelo/a Artigo 3.º do/a [Lei n.º 32/2010 - Diário da República n.º 171/2010, Série I de 2010-09-02](https://diariodarepublica.pt/dr/detalhe/lei/32-2010-344253), em vigor a partir de 2011-03-01
+
 > Aditado pelo/a Artigo 2.º do/a [Lei n.º 90/99 - Diário da República n.º 159/1999, Série I-A de 1999-07-10](https://diariodarepublica.pt/dr/detalhe/lei/90-1999-375452), em vigor a partir de 1999-07-15
