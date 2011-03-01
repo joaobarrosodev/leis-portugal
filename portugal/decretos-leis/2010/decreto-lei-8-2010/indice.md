@@ -22,7 +22,7 @@
 
 [Artigo 8.º — Tipologia das unidades e equipas](artigo-0008.md)
 
-[Artigo 9.º — Caracterização](artigo-0009.md)
+[Artigo 9.º — Unidades residenciais](artigo-0009.md)
 
 [Artigo 10.º — Residência de treino de autonomia](artigo-0010.md)
 
@@ -32,11 +32,11 @@
 
 [Artigo 13.º — Residência de apoio máximo](artigo-0013.md)
 
-[Artigo 14.º — Caracterização](artigo-0014.md)
+[Artigo 14.º — Unidades sócio-ocupacionais](artigo-0014.md)
 
 [Artigo 15.º — Serviços](artigo-0015.md)
 
-[Artigo 16.º — Caracterização](artigo-0016.md)
+[Artigo 16.º — Equipas de apoio domiciliário](artigo-0016.md)
 
 [Artigo 17.º — Serviços](artigo-0017.md)
 
