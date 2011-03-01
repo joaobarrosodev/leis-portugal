@@ -10,7 +10,7 @@ c) Variedade;
 
 d) Local de produção;
 
-e) Referência da parcela no sistema integrado de gestão e de controlo (SIGC), previsto no artigo 17.º do Regulamento (CE) n.º 1782/2003 do Conselho [([^4])](http://publications.europa.eu/resource/cellar/3957e6e8-db4b-4ea3-aa43-16ac7fea2abd.0016.03/DOC_1#ntr4-L_2006355PT.01007201-E0004), ou o registo cadastral ou indicação oficial equivalente;
+e) Referência da parcela no sistema integrado de gestão e de controlo (SIGC), previsto no artigo 17.º do Regulamento (CE) n.º 1782/2003 do Conselho ([^4^](http://publications.europa.eu/resource/cellar/0f6acfdc-490c-4d62-b0e5-5731965d72f2.0018.03/DOC_1#E0004)), ou o registo cadastral ou indicação oficial equivalente;
 
 f) Número de volumes que compõem a remessa.
 

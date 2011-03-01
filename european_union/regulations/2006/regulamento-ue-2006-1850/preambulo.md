@@ -6,13 +6,11 @@ A COMISSÃO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia,
 
-Tendo em conta o Regulamento (CE) n.º 1952/2005 do Conselho, de 23 de Novembro de 2005, que estabelece a organização comum de mercado no sector do lúpulo e revoga os Regulamentos (CEE) n.º 1696/71, (CEE) n.º 1037/72, (CEE) n.º 879/73 e (CEE) n.º 1981/82 [([^1])](http://publications.europa.eu/resource/cellar/3957e6e8-db4b-4ea3-aa43-16ac7fea2abd.0016.03/DOC_1#ntr1-L_2006355PT.01007201-E0001), nomeadamente o artigo 17.º,
-
-Considerando o seguinte:
+Tendo em conta o Regulamento (CE) n.º 1952/2005 do Conselho, de 23 de Novembro de 2005, que estabelece a organização comum de mercado no sector do lúpulo e revoga os Regulamentos (CEE) n.º 1696/71, (CEE) n.º 1037/72, (CEE) n.º 879/73 e (CEE) n.º 1981/82 ([^1^](http://publications.europa.eu/resource/cellar/0f6acfdc-490c-4d62-b0e5-5731965d72f2.0018.03/DOC_1#E0001)), nomeadamente o artigo 17.º,
 
 (1) O n.º 1 do artigo 4.º do Regulamento (CE) n.º 1952/2005 dispõe que os produtos referidos no artigo 1.º do mesmo regulamento, colhidos ou elaborados na Comunidade, são submetidos a um procedimento de certificação.
 
-(2) As normas de execução relativas à certificação do lúpulo foram estabelecidas pelos Regulamentos (CEE) n.º 1784/77 do Conselho, de 19 de Julho de 1977, relativo à certificação do lúpulo [([^2])](http://publications.europa.eu/resource/cellar/3957e6e8-db4b-4ea3-aa43-16ac7fea2abd.0016.03/DOC_1#ntr2-L_2006355PT.01007201-E0002), e (CEE) n.º 890/78 da Comissão, de 28 de Abril de 1978, relativo às modalidades de certificação do lúpulo [([^3])](http://publications.europa.eu/resource/cellar/3957e6e8-db4b-4ea3-aa43-16ac7fea2abd.0016.03/DOC_1#ntr3-L_2006355PT.01007201-E0003). Uma vez que se impõe a introdução de novas alterações, afigura-se adequado, por razões de clareza, revogar os Regulamentos (CEE) n.º 1784/77 e (CEE) n.º 890/78 e substituí-los por um único regulamento.
+(2) As normas de execução relativas à certificação do lúpulo foram estabelecidas pelos Regulamentos (CEE) n.º 1784/77 do Conselho, de 19 de Julho de 1977, relativo à certificação do lúpulo ([^2^](http://publications.europa.eu/resource/cellar/0f6acfdc-490c-4d62-b0e5-5731965d72f2.0018.03/DOC_1#E0002)), e (CEE) n.º 890/78 da Comissão, de 28 de Abril de 1978, relativo às modalidades de certificação do lúpulo ([^3^](http://publications.europa.eu/resource/cellar/0f6acfdc-490c-4d62-b0e5-5731965d72f2.0018.03/DOC_1#E0003)). Uma vez que se impõe a introdução de novas alterações, afigura-se adequado, por razões de clareza, revogar os Regulamentos (CEE) n.º 1784/77 e (CEE) n.º 890/78 e substituí-los por um único regulamento.
 
 (3) Para assegurar uma aplicação substancialmente uniforme do procedimento de certificação nos Estados-Membros, convém definir os produtos que a ele estão sujeitos, as operações envolvidas e as indicações que devem constar dos documentos que acompanham os produtos.
 

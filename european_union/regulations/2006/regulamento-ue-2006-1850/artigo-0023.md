@@ -1,15 +1,11 @@
-###### Artigo 23.º — Comunicações
+###### Artigo 23.º — Notificação à Comissão
 
-1. Os Estados-Membros devem comunicar à Comissão até 30 de Junho de 2007:
+1. Os Estados-Membros produtores notificam à Comissão, até 30 de Junho de cada ano, as seguintes informações:
 
-a) O nome e o endereço da autoridade certificadora competente;
+a) Lista das áreas de produção de lúpulo;
 
-b) As medidas tomadas para aplicar o presente regulamento.
+b) Lista dos centros de certificação e do código de cada centro;
 
-2. Os Estados-Membros devem comunicar à Comissão, até 30 de Junho de cada ano:
+c) Nomes e endereços das autoridades certificadoras competentes.
 
-a) A lista das áreas de produção de lúpulo;
-
-b) A lista dos centros de certificação e o código de cada centro;
-
-c) As alterações de nomes e endereços das autoridades certificadoras competentes ocorridas no ano anterior.
+2. As notificações referidas no n.º 1 são efectuadas em conformidade com o Regulamento (CE) n.º 792/2009 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/0f6acfdc-490c-4d62-b0e5-5731965d72f2.0018.03/DOC_1#E0005)).
