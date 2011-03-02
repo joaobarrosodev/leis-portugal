@@ -14,7 +14,7 @@
 
 [Artigo 3.º — Competências](artigo-0003.md)
 
-[Artigo 4.º — Taxas de circulação](artigo-0004.md)
+[Artigo 4.º — Taxas de circulação e de exploração](artigo-0004.md)
 
 [Artigo 5.º — Definições](artigo-0005.md)
 
