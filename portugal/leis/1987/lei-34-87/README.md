@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1987-07-16 | Lei n.º 34/87 |
 | 2002-01-01 | Lei n.º 108/2001 |
 | 2008-08-01 | Lei n.º 30/2008 |
+| 2011-03-02 | Lei n.º 4/2011 e mais 1 ato |

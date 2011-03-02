@@ -10,6 +10,8 @@
 
 [Artigo 3.º — Cargos políticos](artigo-0003.md)
 
+[Artigo 3.º-A — Altos cargos públicos](artigo-0003-a.md)
+
 [Artigo 4.º — Punibilidade da tentativa](artigo-0004.md)
 
 [Artigo 5.º — Agravação especial](artigo-0005.md)
@@ -36,13 +38,17 @@
 
 [Artigo 15.º — Suspensão ou restrição ilícitas de direitos, liberdades e garantias](artigo-0015.md)
 
-[Artigo 16.º — Corrupção passiva para acto ilícito](artigo-0016.md)
+[Artigo 16.º — Recebimento indevido de vantagem](artigo-0016.md)
 
-[Artigo 17.º — Corrupção passiva para acto lícito](artigo-0017.md)
+[Artigo 17.º — Corrupção passiva](artigo-0017.md)
 
 [Artigo 18.º — Corrupção activa](artigo-0018.md)
 
-[Artigo 19.º — Dispensa ou atenuação da pena](artigo-0019.md)
+[Artigo 18.º-A — Violação de regras urbanísticas](artigo-0018-a.md)
+
+[Artigo 19.º — Agravação](artigo-0019.md)
+
+[Artigo 19.º-A — Dispensa ou atenuação de pena](artigo-0019-a.md)
 
 [Artigo 20.º — Peculato](artigo-0020.md)
 
