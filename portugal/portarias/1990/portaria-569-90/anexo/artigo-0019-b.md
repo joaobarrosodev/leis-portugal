@@ -1,6 +1,6 @@
 ###### Artigo 19.º-B — Exercício da pesca com a arte de ganchorra manobrada com sarilho
 
-1 - O exercício da pesca com a arte de ganchorra manobrada com sarilho é proibido entre 15 de Janeiro e 15 de Fevereiro, bem como aos domingos e nos dias feriados de 1 de Janeiro, 25 de Abril, 1 de Maio, 10 de Junho e 25 de Dezembro.
+1 - O exercício da pesca com a arte de ganchorra manobrada com sarilho é proibido aos sábados e domingos e nos dias feriados de 1 de Janeiro, 25 de Abril, 1 de Maio, 10 de Junho e 25 de Dezembro.
 
 2 - A pesca com a Parte de ganchorra manobrada com sarilho fica sujeita às seguintes condições:
 
@@ -16,6 +16,8 @@ c) A captura de bivalves por embarcação fica limitada a 80 kg/dia.
 
 5 - As embarcações autorizadas para o exercício desta actividade ficam obrigadas a uma única cor, laranja, com a inscrição de 'apanha de bivalves' situada a meio da embarcação, o mais afastado possível da linha de água, devendo as letras da inscrição ser de cor preta e ter uma altura mínima de 10 cm.
 
-6 - Os condicionalismos referidos nos números anteriores poderão ser revistos um ano após a entrada em vigor da presente portaria.
+6 - (Revogado.)
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 85/2011 - Diário da República n.º 40/2011, Série I de 2011-02-25](https://diariodarepublica.pt/dr/detalhe/portaria/85-2011-278910), em vigor a partir de 2011-03-02.
 
 > Aditado pelo/a Artigo 1.º do/a [Portaria n.º 618/2006 - Diário da República n.º 120/2006, Série I-B de 2006-06-23](https://diariodarepublica.pt/dr/detalhe/portaria/618-2006-359497), em vigor a partir de 2006-06-28.

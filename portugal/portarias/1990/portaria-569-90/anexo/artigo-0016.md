@@ -10,6 +10,8 @@ c) No troço do rio limitado a montante pela linha Doca da Marinha-Doca Grande d
 
 d) No tracto marginal desde 200 m a jusante da Doca de Pesca até Caxias e a uma distância de 200 m da margem.
 
-2 - De acordo com o disposto no anexo I ao Regulamento CEE n.º 3094/86, de 7 de Outubro, na pesca do camarão (Crangon crangon) com a arte designada por arrasto de vara, a composição das capturas efectuadas e retidas a bordo deve ser de modo que a percentagem mínima da referida espécie seja de 30%, não podendo a percentagem máxima das espécies protegidas enumeradas no anexo IV ao Decreto Regulamentar n.º 43/87, de 17 de Julho, exceder 50%.
+2 - A composição das capturas efectuadas e retidas a bordo deve incluir, no mínimo, 30 % de camarão da espécie Crangon crangon.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 85/2011 - Diário da República n.º 40/2011, Série I de 2011-02-25](https://diariodarepublica.pt/dr/detalhe/portaria/85-2011-278910), em vigor a partir de 2011-03-02.
 
 > Alterado pelo/a [Portaria n.º 900/95 - Diário da República n.º 163/1995, Série I-B de 1995-07-17](https://diariodarepublica.pt/dr/detalhe/portaria/900-1995-462385), em vigor a partir de 1995-07-22.

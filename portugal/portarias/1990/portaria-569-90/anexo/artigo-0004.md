@@ -32,7 +32,11 @@ i) Rede de emalhar de um pano, fundeada ou de deriva.
 
 j) Ganchorra manobrada com sarilho.
 
+l) Berbigoeiro para a captura de bivalves.
+
 3 - A descrição e características das artes referidas no n.º 2 constam do anexo I.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 85/2011 - Diário da República n.º 40/2011, Série I de 2011-02-25](https://diariodarepublica.pt/dr/detalhe/portaria/85-2011-278910), em vigor a partir de 2011-03-02.
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 618/2006 - Diário da República n.º 120/2006, Série I-B de 2006-06-23](https://diariodarepublica.pt/dr/detalhe/portaria/618-2006-359497), em vigor a partir de 2006-06-28.
 

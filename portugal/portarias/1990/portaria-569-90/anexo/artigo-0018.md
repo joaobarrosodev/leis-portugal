@@ -1,4 +1,4 @@
-###### Artigo 18.º — Condicionalismos ao exercício da pesca com rede de emalhar de um pano
+###### Artigo 18.º — Condicionamentos no exercido da pesca com rede de emalhar fundeada de um pano
 
 1 - A utilização de redes de emalhar de um pano de classe de malhagem 60 mm a 119 mm deve obedecer aos seguintes condicionalismos:
 
@@ -12,9 +12,11 @@ c) No período referido na alínea anterior é autorizado o uso da rede de emalh
 
 a) É utilizada fundeada e obedece às características definidas no n.º 10 do anexo i;
 
-b) É autorizada no período entre 1 de Março a 31 de Outubro;
+b) É autorizada no período entre 1 de Março e 31 de Dezembro;
 
 c) Não é autorizada em simultâneo com redes de tresmalho, pelo que o licenciamento para ambas as artes deve ser feito em períodos desfasados.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 85/2011 - Diário da República n.º 40/2011, Série I de 2011-02-25](https://diariodarepublica.pt/dr/detalhe/portaria/85-2011-278910), em vigor a partir de 2011-03-02.
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 670/2010 - Diário da República n.º 155/2010, Série I de 2010-08-11](https://diariodarepublica.pt/dr/detalhe/portaria/670-2010-343130), em vigor a partir de 2010-08-12.
 

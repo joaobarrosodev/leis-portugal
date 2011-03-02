@@ -56,13 +56,15 @@
 
 [Artigo 17.º — Pesca com rede de emalhar de um pano fundeada](anexo/artigo-0017.md)
 
-[Artigo 18.º — Condicionalismos ao exercício da pesca com rede de emalhar de um pano](anexo/artigo-0018.md)
+[Artigo 18.º — Condicionamentos no exercido da pesca com rede de emalhar fundeada de um pano](anexo/artigo-0018.md)
 
 [Artigo 19.º — Redes de emalhar de um pano, de deriva](anexo/artigo-0019.md)
 
 [Artigo 19.º-A — Cumulação das artes](anexo/artigo-0019-a.md)
 
 [Artigo 19.º-B — Exercício da pesca com a arte de ganchorra manobrada com sarilho](anexo/artigo-0019-b.md)
+
+[Artigo 19.º-C — Exercício da apanha e da pesca com berbigoeiro](anexo/artigo-0019-c.md)
 
 [Artigo 20.º — Trânsito de embarcações](anexo/artigo-0020.md)
 
