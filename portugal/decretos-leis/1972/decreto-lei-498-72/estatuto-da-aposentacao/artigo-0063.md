@@ -18,8 +18,10 @@ e) Os demais serviços ou entidades, dotados de receitas próprias e que reúnam
 
 4. O encargo, com a parte da pensão a que se refere a alínea b) do n.º 3 do artigo 53.º, é suportado pela respectiva instituição de previdência.
 
-5. Os encargos referidos nos números anteriores serão pagos à Caixa até ao fim do mês seguinte àquele a que a pensão respeita.
+5. (Revogado).
 
 6. A responsabilidade prevista neste artigo não prejudica a obrigação de pagamento pelo subscritor de quotas e indemnizações devidas nos termos do presente Estatuto.
 
 7. Os encargos com as pensões de aposentação pelo ultramar do pessoal que tenha sido subscritor da Caixa são suportados por esta e pelos serviços e entidades referidos nos n.os 1, 2 e 4, em função do tempo de serviço respectivo, competindo à Caixa, quando tiver arrecadado as quotas correspondentes, a transferência para os serviços ultramarinos das importâncias destinadas a satisfazer esses encargos.
+
+> Alterado pelo/a Artigo 73.º do/a [Decreto-Lei n.º 29-A/2011 - Diário da República n.º 42/2011, 1º Suplemento, Série I de 2011-03-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-a-2011-144217), em vigor a partir de 2011-03-02, produz efeitos a partir de 2011-01-01

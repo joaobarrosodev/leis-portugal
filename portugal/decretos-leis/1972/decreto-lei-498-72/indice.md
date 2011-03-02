@@ -144,6 +144,8 @@
 
 [Artigo 63.º — (Atribuição dos encargos da aposentação)](estatuto-da-aposentacao/artigo-0063.md)
 
+[Artigo 63.º-A — Encargos com pensões da CGA, I. P.](estatuto-da-aposentacao/artigo-0063-a.md)
+
 [Artigo 64.º — (Pagamento da pensão)](estatuto-da-aposentacao/artigo-0064.md)
 
 [Artigo 65.º — (Suplementos à pensão)](estatuto-da-aposentacao/artigo-0065.md)
