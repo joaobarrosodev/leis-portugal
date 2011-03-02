@@ -93,3 +93,5 @@
 [Artigo 38.º — Legislação revogada](artigo-0038.md)
 
 [Artigo 39.º — Manutenção em vigor](artigo-0039.md)
+
+[Assinatura](assinatura.md)
