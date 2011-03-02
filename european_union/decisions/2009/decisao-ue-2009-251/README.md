@@ -13,3 +13,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2009-03-20 | eu:celex:32009D0251:por |
 | 2010-03-12 | DECISÃO DA COMISSÃO de 11 de Março de 2010 |
+| 2011-03-02 | Decisão da Comissão de 1 de Março de 2011 |

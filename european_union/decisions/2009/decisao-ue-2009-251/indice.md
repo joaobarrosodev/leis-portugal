@@ -14,18 +14,18 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/4164b7d0-5ed8-49a5-a6d5-78f838c622cb.0018.03/DOC_1#src.E0001)) JO L 11 de 15.1.2002, p. 4.
+> ([^1^](http://publications.europa.eu/resource/cellar/02c6df75-4f20-4fa1-b416-4db7416d96b9.0018.03/DOC_1#src.E0001)) JO L 11 de 15.1.2002, p. 4.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/4164b7d0-5ed8-49a5-a6d5-78f838c622cb.0018.03/DOC_1#src.E0002)) Williams JDL, *et al* (2008) «An outbreak of furniture dermatitis in the U.K.», *British Journal of Dermatology* 159: 233-234.
+> ([^2^](http://publications.europa.eu/resource/cellar/02c6df75-4f20-4fa1-b416-4db7416d96b9.0018.03/DOC_1#src.E0002)) Williams JDL, *et al* (2008) «An outbreak of furniture dermatitis in the U.K.», *British Journal of Dermatology* 159: 233-234.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/4164b7d0-5ed8-49a5-a6d5-78f838c622cb.0018.03/DOC_1#src.E0003)) Rantanen T (2008): a epidemia de dermatite relacionada com os sofás/cadeirões chineses é provavelmente causada por uma alergia de contacto ao fumarato de dimetilo, um novo e potente sensibilizador por contacto. Comunicação concisa, *British Journal of Dermatology* 159: 218-221.
+> ([^3^](http://publications.europa.eu/resource/cellar/02c6df75-4f20-4fa1-b416-4db7416d96b9.0018.03/DOC_1#src.E0003)) Rantanen T (2008): a epidemia de dermatite relacionada com os sofás/cadeirões chineses é provavelmente causada por uma alergia de contacto ao fumarato de dimetilo, um novo e potente sensibilizador por contacto. Comunicação concisa, *British Journal of Dermatology* 159: 218-221.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/4164b7d0-5ed8-49a5-a6d5-78f838c622cb.0018.03/DOC_1#src.E0004)) Ministério da Economia, Indústria e Emprego, decreto de 4 de Dezembro de 2008 que suspende a colocação no mercado de assentos e calçado que contenham DMF. JORF (Jornal Oficial francês), de 10 de Dezembro de 2008, texto 17 de 108.
+> ([^4^](http://publications.europa.eu/resource/cellar/02c6df75-4f20-4fa1-b416-4db7416d96b9.0018.03/DOC_1#src.E0004)) Ministério da Economia, Indústria e Emprego, decreto de 4 de Dezembro de 2008 que suspende a colocação no mercado de assentos e calçado que contenham DMF. JORF (Jornal Oficial francês), de 10 de Dezembro de 2008, texto 17 de 108.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/4164b7d0-5ed8-49a5-a6d5-78f838c622cb.0018.03/DOC_1#src.E0005)) Ministro da Saúde Pública e Ministro da Defesa do Consumidor, decreto ministerial relativo à proibição da colocação no mercado de artigos e produtos que contenham DMF. Belgisch Staatsblad/Moniteur belge (Jornal Oficial belga), de 12 de Janeiro de 2009.
+> ([^5^](http://publications.europa.eu/resource/cellar/02c6df75-4f20-4fa1-b416-4db7416d96b9.0018.03/DOC_1#src.E0005)) Ministro da Saúde Pública e Ministro da Defesa do Consumidor, decreto ministerial relativo à proibição da colocação no mercado de artigos e produtos que contenham DMF. Belgisch Staatsblad/Moniteur belge (Jornal Oficial belga), de 12 de Janeiro de 2009.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/4164b7d0-5ed8-49a5-a6d5-78f838c622cb.0018.03/DOC_1#src.E0006)) Resolução de 22 de Dezembro de 2008 do Instituto Nacional do Consumidor. BOE (Jornal Oficial espanhol) n.º 18, de 21 de Janeiro de 2009, sec. V-B, p. 5474.
+> ([^6^](http://publications.europa.eu/resource/cellar/02c6df75-4f20-4fa1-b416-4db7416d96b9.0018.03/DOC_1#src.E0006)) Resolução de 22 de Dezembro de 2008 do Instituto Nacional do Consumidor. BOE (Jornal Oficial espanhol) n.º 18, de 21 de Janeiro de 2009, sec. V-B, p. 5474.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/4164b7d0-5ed8-49a5-a6d5-78f838c622cb.0018.03/DOC_1#src.E0007)) JO L 123 de 24.4.1998, p. 1.
+> ([^7^](http://publications.europa.eu/resource/cellar/02c6df75-4f20-4fa1-b416-4db7416d96b9.0018.03/DOC_1#src.E0007)) JO L 123 de 24.4.1998, p. 1.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/4164b7d0-5ed8-49a5-a6d5-78f838c622cb.0018.03/DOC_1#src.E0008)) JO L 396 de 30.12.2006, p. 1. Rectificação no JO L 136 de 29.5.2007, p. 3.
+> ([^8^](http://publications.europa.eu/resource/cellar/02c6df75-4f20-4fa1-b416-4db7416d96b9.0018.03/DOC_1#src.E0008)) JO L 396 de 30.12.2006, p. 1. Rectificação no JO L 136 de 29.5.2007, p. 3.
