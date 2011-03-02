@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1996-09-15 | Lei n.º 10-B/96 |
 | 1996-10-14 | Decreto-Lei n.º 190/96 |
 | 2005-01-01 | Lei n.º 55-B/2004 |
+| 2011-03-02 | Decreto-Lei n.º 29-A/2011 |

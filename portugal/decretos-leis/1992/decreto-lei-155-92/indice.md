@@ -82,6 +82,10 @@
 
 [Artigo 31.º — Prazo](artigo-0031.md)
 
+[Artigo 31.º-A — Confirmação da situação tributária e contributiva no âmbito dos pagamentos por entidades públicas](artigo-0031-a.md)
+
+[Artigo 31.º-B — Contratos de locação financeira](artigo-0031-b.md)
+
 ##### Subsecção V — Despesas em conta de fundos de maneio, em moeda estrangeira e de anos anteriores
 
 [Artigo 32.º — Despesas em conta de fundos de maneio](artigo-0032.md)
