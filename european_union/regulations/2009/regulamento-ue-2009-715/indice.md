@@ -78,13 +78,19 @@
 
 [2.2. Procedimentos de gestão de congestionamentos em caso de congestionamento contratual](anexo-i/2-2-procedimentos-de-gestao-de-congestionamentos-em-caso-de.md)
 
-### 3. Definição da informação técnica necessária aos utilizadores da rede para obterem acesso efectivo à rede, definição de todos os pontos relevantes em termos de requisitos de transparência, informação a publicar em todos os pontos relevantes e calendário de publicação dessa informação
+### 3. Definição da informação técnica necessária aos utilizadores da rede para obterem acesso efectivo à rede e definição de todos os pontos relevantes em termos de requisitos de transparência, incluindo a informação a publicar em todos os pontos relevantes e o calendário de publicação dessa informação
 
-[3.1. Definição da informação técnica necessária aos utilizadores da rede para obterem acesso efectivo à rede](anexo-i/3-1-definicao-da-informacao-tecnica-necessaria-aos-utilizado.md)
+### 3.1. Definição da informação técnica necessária aos utilizadores da rede para obterem acesso efectivo à rede
+
+[3.1.1. Forma de publicação](anexo-i/3-1-1-forma-de-publicacao.md)
+
+[3.1.2. Conteúdo da publicação](anexo-i/3-1-2-conteudo-da-publicacao.md)
 
 [3.2. Definição de todos os pontos relevantes em termos de requisitos de transparência](anexo-i/3-2-definicao-de-todos-os-pontos-relevantes-em-termos-de-req.md)
 
 [3.3. Informação a publicar em todos os pontos relevantes e calendário de publicação dessa informação](anexo-i/3-3-informacao-a-publicar-em-todos-os-pontos-relevantes-e-ca.md)
+
+[3.4. Informação a publicar sobre a rede de transporte e calendário de publicação dessa informação](anexo-i/3-4-informacao-a-publicar-sobre-a-rede-de-transporte-e-calen.md)
 
 ## ANEXO II
 
@@ -92,20 +98,20 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/442d827b-bb4e-423a-aad5-eae4b45ed997.0019.03/DOC_1#src.E0001)) JO C 211 de 19.8.2008, p. 23.
+> ([^1^](http://publications.europa.eu/resource/cellar/c7b7c5bc-acb0-47ab-bff9-3f8bf8e12ade.0018.03/DOC_1#src.E0001)) JO C 211 de 19.8.2008, p. 23.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/442d827b-bb4e-423a-aad5-eae4b45ed997.0019.03/DOC_1#src.E0002)) JO C 172 de 5.7.2008, p. 55.
+> ([^2^](http://publications.europa.eu/resource/cellar/c7b7c5bc-acb0-47ab-bff9-3f8bf8e12ade.0018.03/DOC_1#src.E0002)) JO C 172 de 5.7.2008, p. 55.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/442d827b-bb4e-423a-aad5-eae4b45ed997.0019.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 9 de Julho de 2008 (ainda não publicada no Jornal Oficial), posição comum do Conselho de 9 de Janeiro de 2009 (JO C 75 E de 31.3.2009, p 38) e posição do Parlamento Europeu de 22 de Abril de 2009 (ainda não publicada no Jornal Oficial). Decisão do Conselho de 25 de Junho de 2009.
+> ([^3^](http://publications.europa.eu/resource/cellar/c7b7c5bc-acb0-47ab-bff9-3f8bf8e12ade.0018.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 9 de Julho de 2008 (ainda não publicada no Jornal Oficial), posição comum do Conselho de 9 de Janeiro de 2009 (JO C 75 E de 31.3.2009, p 38) e posição do Parlamento Europeu de 22 de Abril de 2009 (ainda não publicada no Jornal Oficial). Decisão do Conselho de 25 de Junho de 2009.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/442d827b-bb4e-423a-aad5-eae4b45ed997.0019.03/DOC_1#src.E0004)) JO L 176 de 15.7.2003, p. 57.
+> ([^4^](http://publications.europa.eu/resource/cellar/c7b7c5bc-acb0-47ab-bff9-3f8bf8e12ade.0018.03/DOC_1#src.E0004)) JO L 176 de 15.7.2003, p. 57.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/442d827b-bb4e-423a-aad5-eae4b45ed997.0019.03/DOC_1#src.E0005)) JO L 289 de 3.11.2005, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/c7b7c5bc-acb0-47ab-bff9-3f8bf8e12ade.0018.03/DOC_1#src.E0005)) JO L 289 de 3.11.2005, p. 1.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/442d827b-bb4e-423a-aad5-eae4b45ed997.0019.03/DOC_1#src.E0006)) Ver página 94 do presente Jornal Oficial.
+> ([^6^](http://publications.europa.eu/resource/cellar/c7b7c5bc-acb0-47ab-bff9-3f8bf8e12ade.0018.03/DOC_1#src.E0006)) Ver página 94 do presente Jornal Oficial.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/442d827b-bb4e-423a-aad5-eae4b45ed997.0019.03/DOC_1#src.E0007)) Ver página 1 do presente Jornal Oficial.
+> ([^7^](http://publications.europa.eu/resource/cellar/c7b7c5bc-acb0-47ab-bff9-3f8bf8e12ade.0018.03/DOC_1#src.E0007)) Ver página 1 do presente Jornal Oficial.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/442d827b-bb4e-423a-aad5-eae4b45ed997.0019.03/DOC_1#src.E0008)) JO L 184 de 17.7.1999, p. 23.
+> ([^8^](http://publications.europa.eu/resource/cellar/c7b7c5bc-acb0-47ab-bff9-3f8bf8e12ade.0018.03/DOC_1#src.E0008)) JO L 184 de 17.7.1999, p. 23.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/442d827b-bb4e-423a-aad5-eae4b45ed997.0019.03/DOC_1#src.E0009)) JO L 262 de 22.9.2006, p. 1.
+> ([^9^](http://publications.europa.eu/resource/cellar/c7b7c5bc-acb0-47ab-bff9-3f8bf8e12ade.0018.03/DOC_1#src.E0009)) JO L 262 de 22.9.2006, p. 1.

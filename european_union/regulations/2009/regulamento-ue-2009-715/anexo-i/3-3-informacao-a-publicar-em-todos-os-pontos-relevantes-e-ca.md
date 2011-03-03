@@ -1,17 +1,25 @@
 ### 3.3. Informação a publicar em todos os pontos relevantes e calendário de publicação dessa informação
 
-1. Os operadores da rede de transporte devem publicar na Internet a seguinte informação relativa à situação da capacidade diária numa base regular contínua e de forma facilmente utilizável e normalizada: a) A capacidade técnica máxima dos fluxos em ambas as direcções; b) A capacidade contratada e interruptível total; e c) A capacidade disponível.
+1. Em todos os pontos relevantes, os operadores de redes de transporte devem publicar as informações referidas nas alíneas a) a g) *infra* para todos os serviços prestados, incluindo os serviços auxiliares (em particular informações sobre misturas, diluições e conversões). Estas informações devem ser publicadas em valores numéricos, por períodos horários ou diários iguais ao período de referência mais pequeno para a reserva de capacidade e a (re)nomeação e ao período de liquidação mais pequeno em relação ao qual são calculados os encargos de compensação. Se o período de referência mais pequeno não for um período diário, as informações referidas nas alíneas a) a g) devem ser disponibilizadas também em relação ao período diário. Essas informações e as respectivas actualizações devem ser publicadas assim que o operador da rede delas disponha («tempo quase real»).
 
-2. Os operadores da rede de transporte devem publicar, relativamente a todos os pontos relevantes, as capacidades disponíveis com 18 meses de antecedência, no mínimo, e actualizar essa informação, pelo menos mensalmente ou com maior frequência, caso se torne disponível nova informação.
+a) Capacidade técnica de fluxo em ambas as direcções;
 
-3. Os operadores da rede de transporte devem publicar diariamente actualizações da disponibilidade de serviços a curto prazo (com um dia ou uma semana de antecedência), baseadas, designadamente, em nomeações, compromissos contratuais em vigor e previsões periódicas a longo prazo das capacidades disponíveis num horizonte máximo de dez anos relativamente a todos os pontos relevantes.
+b) Capacidade total contratada firme e interruptível em ambas as direcções;
 
-4. Os operadores da rede de transporte devem publicar, numa base contínua, as taxas históricas, máximas e mínimas, de utilização mensal da capacidade e os fluxos médios anuais em todos os pontos relevantes nos últimos três anos.
+c) Nomeações e renomeações em ambas as direcções;
 
-5. Os operadores da rede de transporte devem manter um registo diário do somatório dos fluxos efectivos por um período mínimo de três meses.
+d) Capacidade disponível firme e interruptível em ambas as direcções;
 
-6. Os operadores da rede de transporte devem manter registos efectivos de todos os contratos de capacidade e de todas as outras informações relevantes relacionadas com o cálculo e a concessão de acesso às capacidades disponíveis, devendo as entidades nacionais competentes ter acesso a esses registos para cumprirem as obrigações que lhes incumbem.
+e) Fluxos físicos reais;
 
-7. Os operadores da rede de transporte devem disponibilizar instrumentos de fácil utilização para o cálculo das tarifas relativas aos serviços disponíveis e para a verificação em linha da capacidade disponível.
+f) Interrupção planeada e efectiva da capacidade interruptível;
 
-8. Caso os operadores da rede de transporte não consigam publicar a informação nos termos do disposto nos pontos 1, 3 e 7, devem consultar as respectivas autoridades nacionais competentes e estabelecer um plano de acção para aplicação no mais breve prazo e, o mais tardar, até 31 de Dezembro de 2006.
+g) Interrupções planeadas e não planeadas de serviços firmes, assim como informações sobre o restabelecimento dos serviços firmes (entre outros, a manutenção da rede e a duração provável de qualquer interrupção para manutenção). As interrupções planeadas devem ser publicadas com pelo menos 42 dias de antecedência.
+
+2. Em todos os pontos relevantes, as informações referidas no ponto 3.3.1, alíneas a), b) e d), devem ser publicadas com uma antecedência de, pelo menos, 18 meses.
+
+3. Em todos os pontos relevantes, os operadores de redes de transporte devem publicar permanentemente informações históricas sobre os requisitos do ponto 3.3.1, alíneas a) a g), em relação aos últimos cinco anos.
+
+4. Os operadores de redes de transporte devem publicar diariamente os valores medidos do poder calorífico superior ou do índice de Wobbe em todos os pontos relevantes. Devem ser publicados números preliminares pelo menos três dias após o respectivo dia de gás. Os números finais devem ser publicados no prazo máximo de três meses após o final do mês respectivo.
+
+5. Para todos os pontos relevantes, os operadores de redes de transporte devem publicar uma vez por ano, pelo menos, em relação aos próximos 10 anos, as capacidades disponíveis, reservadas e técnicas em todos os anos em que esteja contratada capacidade, mais um ano. Essa informação deve ser actualizada, pelo menos, todos os meses, ou mais frequentemente se ficarem disponíveis novas informações. A publicação deve reflectir o período a que se reporta a oferta de capacidade ao mercado.
