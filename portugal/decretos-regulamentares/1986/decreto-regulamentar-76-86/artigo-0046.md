@@ -1,6 +1,6 @@
 ###### Artigo 46.º — Disposição revogatória
 
-Fica revogado o [Decreto Regulamentar n.º 41/82](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/41-1982-394162), de 16 de Julho, e o artigo 4.º do [Decreto Regulamentar n.º 18/85](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/18-1985-326945), de 19 de Março.
+(Revogado.)
 
 Aníbal António Cavaco Silva - João de Deus Rogado Salvador Pinheiro.
 
