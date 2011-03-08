@@ -108,6 +108,18 @@ H41 - fim de túnel: indicação de que terminou o túnel.
 
 H42 - velocidade média: indicação de via sujeita a controlo de velocidade, através do cálculo da velocidade média.
 
+H43 - Velocidade instantânea: indicação de via sujeita a fiscalização de velocidade;
+
+H44a - Lanço com cobrança electrónica de portagem: indicação de um lanço de auto-estrada sujeito a cobrança electrónica de portagem;
+
+H44b - Lanço com cobrança electrónica de portagem: indicação de um lanço de auto-estrada sujeito a cobrança electrónica de portagem, situado à distância, em metros, indicada no sinal;
+
+H44c - Lanço com cobrança electrónica de portagem: indicação de um lanço de auto-estrada sujeito a cobrança electrónica de portagem, na direcção da via de saída indicada pela seta;
+
+H45 - Fim de lanço com cobrança electrónica de portagem: indicação de que terminou o lanço de auto-estrada sujeito a cobrança electrónica de portagem.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 2/2011 - Diário da República n.º 44/2011, Série I de 2011-03-03](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2011-279431), em vigor a partir de 2011-03-08, produz efeitos a partir de 2011-03-04
+
 > Alterado pelo/a Artigo 55.º do/a [Decreto-Lei n.º 39/2010 - Diário da República n.º 80/2010, Série I de 2010-04-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2010-614137), em vigor a partir de 2010-05-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 41/2002 - Diário da República n.º 191/2002, Série I-B de 2002-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/41-2002-171679), em vigor a partir de 2002-08-25
