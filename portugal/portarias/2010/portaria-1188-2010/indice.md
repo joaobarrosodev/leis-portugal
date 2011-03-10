@@ -14,6 +14,8 @@
 
 [Artigo 6.º — Entrada em vigor](artigo-0006.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Coordenadas das captações](anexo-i/anexo.md)
 
 [Anexo II — Zona de protecção imediata](anexo-ii/anexo.md)
