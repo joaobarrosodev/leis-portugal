@@ -24,4 +24,8 @@ b) As demonstrações financeiras consolidadas referidas na alínea anterior, be
 
 c) As demonstrações financeiras consolidadas referidas na alínea a) e o relatório consolidado de gestão referido na alínea anterior, bem como o documento de revisão legal dessas contas, serem objecto de publicidade por parte da empresa dispensada, em língua portuguesa;
 
-5 - As dispensas referidas nos n.os 1 e 3 não se aplicam caso uma das entidades a consolidar seja uma sociedade cujos valores mobiliários tenham sido admitidos ou estejam em processo de vir a ser admitidos à negociação num mercado regulamentado de qualquer Estado membro da União Europeia.
+5 - As dispensas referidas no presente artigo não se aplicam caso uma das entidades a consolidar seja uma sociedade cujos valores mobiliários tenham sido admitidos ou estejam em processo de vir a ser admitidos à negociação num mercado regulamentado de qualquer Estado membro da União Europeia.
+
+6 - É ainda dispensada de elaborar contas consolidadas a empresa mãe que apenas possua subsidiárias que não sejam materialmente relevantes para a realização do objectivo das demonstrações financeiras darem uma imagem verdadeira e apropriada da posição financeira, do desempenho financeiro e dos fluxos de caixa do conjunto das empresas compreendidas na consolidação, tanto individualmente quanto no seu conjunto.
+
+> Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 36-A/2011 - Diário da República n.º 48/2011, 1º Suplemento, Série I de 2011-03-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-a-2011-647296), em vigor a partir de 2011-03-10
