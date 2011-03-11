@@ -26,4 +26,10 @@ i) Os animais abatidos forem enviados para o matadouro juntamente com uma declar
 
 j) Durante o transporte para o estabelecimento aprovado, os animais abatidos forem acompanhados de um atestado emitido e assinado pelo veterinário oficial ou pelo veterinário autorizado que ateste o resultado favorável da inspecção *ante mortem*, o abate e sangria correctos e a data e hora do abate.
 
+3A. Em derrogação ao disposto no ponto 3, alínea j), a autoridade competente pode autorizar que a atestação da correcta realização do abate e da sangria, assim como da data e hora do abate conste apenas da declaração efectuada pelo operador da empresa do sector alimentar referida no ponto 3, alínea i), desde que:
+
+a) A exploração se situe num Estado-Membro ou numa região, tal como definida no artigo 2.º, n.º 2, alínea p), da Directiva 64/432/CEE, que não esteja submetido a restrições sanitárias nos termos da legislação da União ou nacional;
+
+b) O operador da empresa do sector alimentar tenha demonstrado um nível adequado de competência para abater animais sem lhes causar qualquer dor, aflição ou sofrimento evitáveis, em conformidade com o disposto no artigo 7.º, n.º 2, do Regulamento (CE) n.º 1099/2009 e sem prejuízo do artigo 12.º desse regulamento.
+
 4. Em circunstâncias excepcionais, os operadores das empresas do sector alimentar podem igualmente abater bisontes na exploração, em conformidade com o ponto 3.
