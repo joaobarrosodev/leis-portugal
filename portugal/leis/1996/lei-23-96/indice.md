@@ -30,7 +30,7 @@
 
 [Artigo 14.º — Direito ressalvado](artigo-0014.md)
 
-[Artigo 15.º — Resolução de litígios](artigo-0015.md)
+[Artigo 15.º — Resolução de litígios e arbitragem necessária](artigo-0015.md)
 
 [Artigo 16.º — Disposições finais](artigo-0016.md)
 
