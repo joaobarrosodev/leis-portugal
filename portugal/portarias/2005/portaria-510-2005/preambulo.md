@@ -14,7 +14,7 @@ Manda o Governo, pelos Ministros de Estado e das Finanças e da Economia e da In
 
 2.º (Revogado.)
 
-3.º A taxa do ISP aplicável ao petróleo, classificado pelos códigos NC 2710 19 21 a 2710 19 25, é igual a (euro) 308,04 por 1000 l.
+3.º (Revogado.)
 
 4.º A taxa do ISP aplicável ao petróleo colorido e marcado, classificado pelo código NC 2710 19 25, é igual a (euro) 110,64 por 1000 l.
 
@@ -24,9 +24,9 @@ Manda o Governo, pelos Ministros de Estado e das Finanças e da Economia e da In
 
 7.º A taxa do ISP aplicável ao gasóleo colorido e marcado, classificado pelos códigos NC 2710 19 41 a 2710 19 49, é igual a (euro) 77,51 por 1000 l.
 
-8.º A taxa do ISP aplicável ao fuelóleo com teor de enxofre inferior ou igual a 1%, classificado pelo código NC 2710 19 61, é igual a (euro) 15,30 por 1000 kg.
+8.º(Revogado.)
 
-9.º A taxa do ISP aplicável ao fuelóleo com teor de enxofre superior a 1%, classificado pelos códigos NC 2710 19 63 a 2710 19 69, é igual a (euro) 29,25 por 1000 kg.
+9.º(Revogado.)
 
 10.º A taxa do ISP aplicável aos produtos petrolíferos e energéticos classificados pelos códigos NC 2710 19 83 a 2710 19 93 é igual a (euro) 4,78 por 1000 kg.
 
@@ -41,3 +41,7 @@ Em 31 de Maio de 2005.
 > Alterado pelo/a [Portaria n.º 75-A/2006 - Diário da República n.º 13/2006, 1º Suplemento, Série I-B de 2006-01-18](https://diariodarepublica.pt/dr/detalhe/portaria/75-a-2006-475904), em vigor a partir de 2006-01-19
 
 > Alterado pelo/a [Portaria n.º 211/2007 - Diário da República n.º 38/2007, Série I de 2007-02-22](https://diariodarepublica.pt/dr/detalhe/portaria/211-2007-517825), em vigor a partir de 2007-02-23
+
+> Alterado pelo/a [Portaria n.º 16-C/2008 - Diário da República n.º 6/2008, 1º Suplemento, Série I de 2008-01-09](https://diariodarepublica.pt/dr/detalhe/portaria/16-c-2008-242876), em vigor a partir de 2008-01-01
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 99/2011 - Diário da República n.º 50/2011, Série I de 2011-03-11](https://diariodarepublica.pt/dr/detalhe/portaria/99-2011-278176), em vigor a partir de 2011-03-12
