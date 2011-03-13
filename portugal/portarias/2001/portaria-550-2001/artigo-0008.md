@@ -32,7 +32,7 @@ g) Números de código e de controlo;
 
 h) Dia e hora em que é efectuado o registo e validação no sistema central.
 
-6 - Quando o jogo principal é o EUROMILHÕES o terminal emite dois recibos autónomos para cada um dos jogos, e do recibo do JOKER constam os seguintes dados:
+6 - Quando o jogo principal é o Totoloto ou o EUROMILHÕES, o terminal emite um recibo autónomo para o JOKER, no qual constam os seguintes dados:
 
 a) Concurso(s) e semana(s) em que participa;
 
@@ -79,6 +79,8 @@ b) A cópia de segurança dos ditos suportes se encontre em poder do júri dos c
 20 - O Departamento de Jogos poderá autorizar outros meios e suportes para o registo de apostas, nomeadamente telefone fixo ou móvel, Internet, televisão ou qualquer outro que venha a ser decidido e publicitado pela Direcção do Departamento de Jogos.
 
 21 - Relativamente às apostas efectuadas com utilização dos meios previstos no número anterior, as únicas provas de participação nos concursos são os registos informáticos do sistema central da Santa Casa da Misericórdia de Lisboa.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 102/2011 - Diário da República n.º 50/2011, Série I de 2011-03-11](https://diariodarepublica.pt/dr/detalhe/portaria/102-2011-278178), em vigor a partir de 2011-03-13
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 65/2011 - Diário da República n.º 25/2011, Série I de 2011-02-04](https://diariodarepublica.pt/dr/detalhe/portaria/65-2011-280488), em vigor a partir de 2011-02-05
 
