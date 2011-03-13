@@ -12,14 +12,20 @@
 
 6 - A subvenção é paga em parcelas, nas seguintes condições:
 
-a) 30% após a aprovação do programa sanitário anual;
+a) 40 % do valor do programa sanitário anual após a sua aprovação;
 
-b) 25% a partir da 1.ª semana de Abril desde que a OPP faça prova de que executou pelo menos 40% do programa sanitário;
+b) 25 % do valor do programa sanitário anual, desde que o cálculo do valor dos animais já controlados e justificados à data seja igual ou superior ao valor acumulado das parcelas emitidas e a OPP faça prova que executou pelo menos 60 % do programa sanitário em cada doença, até 30 de Novembro;
 
-c) 25% a partir da 1.ª semana de Junho desde que a OPP faça prova de que executou pelo menos 70% do programa sanitário;
+c) Acerto final, após a conclusão do programa sanitário anual até 31 de Dezembro, tendo em consideração a taxa total de execução.
 
-d) Acerto final após a conclusão do programa sanitário anual e tendo em consideração a taxa total de execução.
+d) Acerto final, após a conclusão do programa sanitário anual até 31 de Dezembro, tendo em consideração a taxa total de execução.
 
 7 - Após a primeira parcela, os restantes pagamentos têm por base o efectivo elegível já controlado e justificado, de acordo com as taxas de execução alcançadas, tendo por base as explorações propostas no programa sanitário.
 
-> Nota: [Artigo 14.º, Portaria n.º 239/2022 - Diário da República n.º 180/2022, Série I de 2022-09-16](https://diariodarepublica.pt/dr/detalhe/portaria/239-2022-201115523) determina que o presente artigo se mantém em vigor até à data do termo dos protocolos celebrados para efeitos de execução do programa sanitário de 2022.
+8 - Quando a OPP não cumpra o previsto na alínea b) do n.º 6, aplica-se apenas o disposto na alínea c) do mesmo número.
+
+9 - A apresentação do último pedido de pagamento referente ao acerto final referido na alínea c) do n.º 6 deverá ocorrer no prazo de 30 dias após a conclusão do programa sanitário, não podendo ultrapassar o dia 31 de Janeiro do ano civil seguinte.
+
+> Alterado pelo/a [Portaria n.º 96/2011 - Diário da República n.º 47/2011, Série I de 2011-03-08](https://diariodarepublica.pt/dr/detalhe/portaria/96-2011-279425), em vigor a partir de 2011-03-13
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1004/2010 - Diário da República n.º 192/2010, Série I de 2010-10-01](https://diariodarepublica.pt/dr/detalhe/portaria/1004-2010-342793), em vigor a partir de 2007-10-02

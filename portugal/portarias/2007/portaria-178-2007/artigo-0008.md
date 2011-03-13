@@ -6,14 +6,18 @@ a) A coordenação e controlo das intervenções sanitárias executadas nas expl
 
 b) Celebrar com cada OPP o protocolo para o desenvolvimento do programa sanitário anual a executar nas explorações dos seus associados;
 
-c) Aprovar os programas anuais apresentados pelas OPP no prazo de 30 dias após a sua recepção, nos serviços da DGV;
+c) Definir os procedimentos para a execução dos programas sanitários, que incluem, entre outros, as acções de formação exigidas aos médicos veterinários-coordenadores e executores das OPP, os quais serão divulgados através do sítio da Internet da DGV;
 
-d) Proceder à avaliação das acções desenvolvidas pelas OPP verificando, nomeadamente, a sua compatibilidade com os programas aprovados;
+d) Avaliar e aprovar os programas sanitários anuais apresentados pelas OPP, podendo solicitar os esclarecimentos que considerar necessários;
 
-e) Assegurar a coordenação do sistema informático de suporte ao registo das acções de profilaxia médica e sanitária realizadas;
+e) Proceder à avaliação das acções desenvolvidas pelas OPP verificando, nomeadamente, a sua compatibilidade com os programas aprovados;
 
-f) Promover a acreditação dos médicos veterinários coordenadores e executores;
+f) Assegurar a coordenação do sistema informático de suporte ao registo das acções de profilaxia médica e sanitária realizadas;
 
-g) Aplicar as eventuais sanções por incumprimento previsto na lei e nos protocolos de execução das acções de profilaxia médica e sanitária;
+g) Promover a acreditação dos médicos veterinários coordenadores e executores;
 
-h) Proceder à classificação sanitária de áreas com base na classificação sanitária das explorações.
+h) Aplicar as eventuais sanções por incumprimento previsto na lei e nos protocolos de execução das acções de profilaxia médica e sanitária;
+
+i) Proceder à classificação sanitária de áreas com base na classificação sanitária das explorações.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1004/2010 - Diário da República n.º 192/2010, Série I de 2010-10-01](https://diariodarepublica.pt/dr/detalhe/portaria/1004-2010-342793), em vigor a partir de 2007-10-02
