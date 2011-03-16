@@ -6,19 +6,19 @@ O PARLAMENTO EUROPEU E O CONSELHO DA UNIÃO EUROPEIA,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o n.º 2 do seu artigo 80.º,
 
-Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/8587c08f-935f-4af3-b26f-9706ffff1970.0018.03/DOC_1#E0001)),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/2e2f223f-f1ed-49ee-809a-30d5624e8dea.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/8587c08f-935f-4af3-b26f-9706ffff1970.0018.03/DOC_1#E0002)),
+Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/2e2f223f-f1ed-49ee-809a-30d5624e8dea.0018.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité das Regiões ([^3^](http://publications.europa.eu/resource/cellar/8587c08f-935f-4af3-b26f-9706ffff1970.0018.03/DOC_1#E0003)),
+Tendo em conta o parecer do Comité das Regiões ([^3^](http://publications.europa.eu/resource/cellar/2e2f223f-f1ed-49ee-809a-30d5624e8dea.0018.03/DOC_1#E0003)),
 
-Deliberando nos termos do artigo 251.º do Tratado ([^4^](http://publications.europa.eu/resource/cellar/8587c08f-935f-4af3-b26f-9706ffff1970.0018.03/DOC_1#E0004)),
+Deliberando nos termos do artigo 251.º do Tratado ([^4^](http://publications.europa.eu/resource/cellar/2e2f223f-f1ed-49ee-809a-30d5624e8dea.0018.03/DOC_1#E0004)),
 
 (1) A Comissão, na sua comunicação de 24 de Fevereiro de 1993 intitulada «Uma política comum de segurança marítima», refere, entre os objectivos a realizar a nível comunitário, a instituição de um sistema de informação obrigatório, graças ao qual os Estados-Membros teriam rapidamente acesso a todas as informações importantes relativas aos movimentos dos navios que transportam mercadorias perigosas e poluentes e à natureza exacta de tais mercadorias.
 
-(2) A Directiva 93/75/CEE do Conselho, de 13 de Setembro de 1993, relativa às condições mínimas exigidas aos navios com destino aos portos marítimos da Comunidade ou que deles saiam transportando mercadorias perigosas ou poluentes ([^5^](http://publications.europa.eu/resource/cellar/8587c08f-935f-4af3-b26f-9706ffff1970.0018.03/DOC_1#E0005)), estabelece um sistema de informação das autoridades competentes sobre os navios com destino aos portos da Comunidade ou que deles saiam transportando mercadorias perigosas ou poluentes e sobre os incidentes que ocorram no mar. Esta directiva prevê que a Comissão apresente novas propostas com o objectivo de introduzir um sistema de notificação mais completo a nível comunitário, eventualmente aplicável aos navios que transitem ao longo das costas dos Estados-Membros.
+(2) A Directiva 93/75/CEE do Conselho, de 13 de Setembro de 1993, relativa às condições mínimas exigidas aos navios com destino aos portos marítimos da Comunidade ou que deles saiam transportando mercadorias perigosas ou poluentes ([^5^](http://publications.europa.eu/resource/cellar/2e2f223f-f1ed-49ee-809a-30d5624e8dea.0018.03/DOC_1#E0005)), estabelece um sistema de informação das autoridades competentes sobre os navios com destino aos portos da Comunidade ou que deles saiam transportando mercadorias perigosas ou poluentes e sobre os incidentes que ocorram no mar. Esta directiva prevê que a Comissão apresente novas propostas com o objectivo de introduzir um sistema de notificação mais completo a nível comunitário, eventualmente aplicável aos navios que transitem ao longo das costas dos Estados-Membros.
 
-(3) A resolução do Conselho, de 8 de Junho de 1993, relativa a uma política comum de segurança marítima ([^6^](http://publications.europa.eu/resource/cellar/8587c08f-935f-4af3-b26f-9706ffff1970.0018.03/DOC_1#E0006)), preconiza que entre os objectivos principais da acção comunitária se deverá incluir a adopção de um sistema de informação mais completo.
+(3) A resolução do Conselho, de 8 de Junho de 1993, relativa a uma política comum de segurança marítima ([^6^](http://publications.europa.eu/resource/cellar/2e2f223f-f1ed-49ee-809a-30d5624e8dea.0018.03/DOC_1#E0006)), preconiza que entre os objectivos principais da acção comunitária se deverá incluir a adopção de um sistema de informação mais completo.
 
 (4) A instituição de um sistema comunitário de acompanhamento e de informação do tráfego de navios contribuirá para a prevenção dos acidentes e da poluição no mar e a minimização das suas consequências para o meio marinho e costeiro, a economia e a saúde das populações locais. A eficiência do tráfego marítimo, e em particular da gestão das escalas dos navios nos portos, passa igualmente pela comunicação pelos navios, com suficiente antecedência, da sua chegada ao porto.
 
@@ -50,7 +50,7 @@ Deliberando nos termos do artigo 251.º do Tratado ([^4^](http://publications.eu
 
 (18) A eficácia da presente directiva depende grandemente do exercício de um controlo estrito da sua aplicação pelos Estados-Membros. Para esse efeito, os Estados-Membros devem levar a cabo inspecções adequadas ou tomar quaisquer outras medidas para assegurar que as ligações de comunicação estabelecidas para os fins da presente directiva funcionem satisfatoriamente. Há igualmente que instituir um regime de sanções para garantir que as partes interessadas satisfaçam as obrigações de notificação ou de transporte de equipamentos previstas na presente directiva.
 
-(19) As medidas necessárias à execução da presente directiva serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^7^](http://publications.europa.eu/resource/cellar/8587c08f-935f-4af3-b26f-9706ffff1970.0018.03/DOC_1#E0007)).
+(19) As medidas necessárias à execução da presente directiva serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^7^](http://publications.europa.eu/resource/cellar/2e2f223f-f1ed-49ee-809a-30d5624e8dea.0018.03/DOC_1#E0007)).
 
 (20) Certas disposições da presente directiva poderão ser alteradas por meio do referido procedimento, a fim de ter em conta a evolução dos instrumentos comunitários e internacionais e a experiência adquirida com a aplicação da presente directiva, contanto que dessas alterações não resulte um alargamento do âmbito de aplicação da directiva. Um sistema adequado de prestação, pelos Estados-Membros, de informações sobre a aplicação da presente directiva facultará à Comissão um instrumento adequado de avaliação da experiência adquirida com essa aplicação.
 

@@ -12,7 +12,7 @@ a) Navios que, durante a viagem:
 
 b) Navios relativamente aos quais exista prova ou presunção de descarga deliberada de hidrocarbonetos ou de outras infracções à Convenção Marpol nas águas sob jurisdição de um Estado-Membro;
 
-c) Navios a que tenha sido recusado acesso aos portos dos Estados-Membros da Comunidade ou que tenham sido objecto de um relatório ou de notificação por um Estado-Membro em conformidade com o disposto no ponto 1 do anexo I da Directiva 95/21/CE do Conselho, de 19 de Junho de 1995, relativa à inspecção de navios pelo Estado do porto ([^9^](http://publications.europa.eu/resource/cellar/8587c08f-935f-4af3-b26f-9706ffff1970.0018.03/DOC_1#E0009));
+c) Navios a que tenha sido recusado acesso aos portos dos Estados-Membros da Comunidade ou que tenham sido objecto de um relatório ou de notificação por um Estado-Membro em conformidade com o disposto no ponto 1 do anexo I da Directiva 95/21/CE do Conselho, de 19 de Junho de 1995, relativa à inspecção de navios pelo Estado do porto ([^9^](http://publications.europa.eu/resource/cellar/2e2f223f-f1ed-49ee-809a-30d5624e8dea.0018.03/DOC_1#E0009));
 
 d) Navios que não possuam certificados de seguro nem garantias financeiras, nos termos da legislação comunitária e das normas internacionais, ou que não os tenham notificado;
 

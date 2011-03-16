@@ -118,17 +118,23 @@
 
 ## ANEXO II
 
-### PRESCRIÇÕES APLICÁVEIS AOS EQUIPAMENTOS DE BORDO
+### Prescrições aplicáveis aos equipamentos de bordo
 
-### I. Sistema de identificação automática (AIS)
+[I. NAVIOS DE PESCA](anexo-ii/i-navios-de-pesca.md)
 
-[1. Navios construídos em ou após 1 de Julho de 2002](anexo-ii/1-navios-construidos-em-ou-apos-1-de-julho-de-2002.md)
+[II. NAVIOS AFECTOS AO TRÁFEGO INTERNACIONAL](anexo-ii/ii-navios-afectos-ao-trafego-internacional.md)
 
-[2. Navios construídos antes de 1 de Julho de 2002](anexo-ii/2-navios-construidos-antes-de-1-de-julho-de-2002.md)
+### III. NAVIOS NÃO AFECTOS AO TRÁFEGO INTERNACIONAL
 
-[3. Navios de pesca](anexo-ii/3-navios-de-pesca.md)
+[1. Sistemas de identificação automática (AIS)](anexo-ii/1-sistemas-de-identificacao-automatica-ais.md)
 
-[II. Sistemas de registo dos dados de viagem (VDR)](anexo-ii/ii-sistemas-de-registo-dos-dados-de-viagem-vdr.md)
+[2. Sistemas de registo dos dados de viagem (VDR)](anexo-ii/2-sistemas-de-registo-dos-dados-de-viagem-vdr.md)
+
+### IV. ISENÇÕES
+
+[1. Dispensa da instalação de AIS a bordo](anexo-ii/1-dispensa-da-instalacao-de-ais-a-bordo.md)
+
+[2. Dispensa da instalação de VDR ou S-VDR a bordo](anexo-ii/2-dispensa-da-instalacao-de-vdr-ou-s-vdr-a-bordo.md)
 
 ## ANEXO III
 
@@ -156,34 +162,34 @@
 
 ### Medidas que os Estados-Membros podem tomar em caso de risco para a segurança marítima e a protecção do ambiente
 
-[(em aplicação do n.º 1 do artigo 19.º)](anexo-iv/em-aplicacao-do-n-o-1-do-artigo-19-o.md)
+[(em aplicação do artigo 19.º, n.º 1)](anexo-iv/em-aplicacao-do-artigo-19-o-n-o-1.md)
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/8587c08f-935f-4af3-b26f-9706ffff1970.0018.03/DOC_1#src.E0001)) JO C 120 E de 24.4.2001, p. 67 e
+> ([^1^](http://publications.europa.eu/resource/cellar/2e2f223f-f1ed-49ee-809a-30d5624e8dea.0018.03/DOC_1#src.E0001)) JO C 120 E de 24.4.2001, p. 67 e
 
 > JO C 362 E de 18.12.2001, p. 255.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/8587c08f-935f-4af3-b26f-9706ffff1970.0018.03/DOC_1#src.E0002)) JO C 221 de 7.8.2001, p. 54.
+> ([^2^](http://publications.europa.eu/resource/cellar/2e2f223f-f1ed-49ee-809a-30d5624e8dea.0018.03/DOC_1#src.E0002)) JO C 221 de 7.8.2001, p. 54.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/8587c08f-935f-4af3-b26f-9706ffff1970.0018.03/DOC_1#src.E0003)) JO C 357 de 14.12.2001, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/2e2f223f-f1ed-49ee-809a-30d5624e8dea.0018.03/DOC_1#src.E0003)) JO C 357 de 14.12.2001, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/8587c08f-935f-4af3-b26f-9706ffff1970.0018.03/DOC_1#src.E0004)) Parecer do Parlamento Europeu de 14 de Junho de 2001 (JO C 53 E de 28.2.2002, p. 304), posição comum do Conselho de 19 de Dezembro de 2001 (JO C 58 E de 5.3.2002, p. 14) e decisão do Parlamento Europeu de 10 de Abril de 2002 (ainda não publicada no Jornal Oficial). Decisão do Conselho de 25 de Junho de 2002.
+> ([^4^](http://publications.europa.eu/resource/cellar/2e2f223f-f1ed-49ee-809a-30d5624e8dea.0018.03/DOC_1#src.E0004)) Parecer do Parlamento Europeu de 14 de Junho de 2001 (JO C 53 E de 28.2.2002, p. 304), posição comum do Conselho de 19 de Dezembro de 2001 (JO C 58 E de 5.3.2002, p. 14) e decisão do Parlamento Europeu de 10 de Abril de 2002 (ainda não publicada no Jornal Oficial). Decisão do Conselho de 25 de Junho de 2002.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/8587c08f-935f-4af3-b26f-9706ffff1970.0018.03/DOC_1#src.E0005)) JO L 247 de 5.10.1993, p. 19. Directiva com a última redacção que lhe foi dada pela Directiva 98/74/CE da Comissão (JO L 276 de 13.10.1998, p. 7).
+> ([^5^](http://publications.europa.eu/resource/cellar/2e2f223f-f1ed-49ee-809a-30d5624e8dea.0018.03/DOC_1#src.E0005)) JO L 247 de 5.10.1993, p. 19. Directiva com a última redacção que lhe foi dada pela Directiva 98/74/CE da Comissão (JO L 276 de 13.10.1998, p. 7).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/8587c08f-935f-4af3-b26f-9706ffff1970.0018.03/DOC_1#src.E0006)) JO C 271 de 7.10.1993, p. 1.
+> ([^6^](http://publications.europa.eu/resource/cellar/2e2f223f-f1ed-49ee-809a-30d5624e8dea.0018.03/DOC_1#src.E0006)) JO C 271 de 7.10.1993, p. 1.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/8587c08f-935f-4af3-b26f-9706ffff1970.0018.03/DOC_1#src.E0007)) JO L 184 de 17.7.1999, p. 23 (rectificação no JO L 269 de 19.10.1999, p. 45).
+> ([^7^](http://publications.europa.eu/resource/cellar/2e2f223f-f1ed-49ee-809a-30d5624e8dea.0018.03/DOC_1#src.E0007)) JO L 184 de 17.7.1999, p. 23 (rectificação no JO L 269 de 19.10.1999, p. 45).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/8587c08f-935f-4af3-b26f-9706ffff1970.0018.03/DOC_1#src.E0008)) JO L 138 de 1.6.1999, p. 1.
+> ([^8^](http://publications.europa.eu/resource/cellar/2e2f223f-f1ed-49ee-809a-30d5624e8dea.0018.03/DOC_1#src.E0008)) JO L 138 de 1.6.1999, p. 1.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/8587c08f-935f-4af3-b26f-9706ffff1970.0018.03/DOC_1#src.E0009)) JO L 157 de 7.7.1995, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2002/106/CE do Parlamento Europeu e do Conselho (JO L 19 de 22.1.2002, p. 17).
+> ([^9^](http://publications.europa.eu/resource/cellar/2e2f223f-f1ed-49ee-809a-30d5624e8dea.0018.03/DOC_1#src.E0009)) JO L 157 de 7.7.1995, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2002/106/CE do Parlamento Europeu e do Conselho (JO L 19 de 22.1.2002, p. 17).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/8587c08f-935f-4af3-b26f-9706ffff1970.0018.03/DOC_1#src.E0010)) JO L 131 de 28.5.2009, p. 128
+> ([^10^](http://publications.europa.eu/resource/cellar/2e2f223f-f1ed-49ee-809a-30d5624e8dea.0018.03/DOC_1#src.E0010)) JO L 131 de 28.5.2009, p. 128
 
-> ([^11^](http://publications.europa.eu/resource/cellar/8587c08f-935f-4af3-b26f-9706ffff1970.0018.03/DOC_1#src.E0011)) JO L 324 de 29.11.2002, p. 1
+> ([^11^](http://publications.europa.eu/resource/cellar/2e2f223f-f1ed-49ee-809a-30d5624e8dea.0018.03/DOC_1#src.E0011)) JO L 324 de 29.11.2002, p. 1
 
-> ([^12^](http://publications.europa.eu/resource/cellar/8587c08f-935f-4af3-b26f-9706ffff1970.0018.03/DOC_1#src.E0012)) JO L 144 de 15.5.1998, p. 1.
+> ([^12^](http://publications.europa.eu/resource/cellar/2e2f223f-f1ed-49ee-809a-30d5624e8dea.0018.03/DOC_1#src.E0012)) JO L 163 de 25.6.2009, p. 1.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/8587c08f-935f-4af3-b26f-9706ffff1970.0018.03/DOC_1#src.E0013)) JO L 208 de 5.8.2002, p. 1.
+> ([^13^](http://publications.europa.eu/resource/cellar/2e2f223f-f1ed-49ee-809a-30d5624e8dea.0018.03/DOC_1#src.E0013)) JO L 208 de 5.8.2002, p. 1.

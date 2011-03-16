@@ -4,7 +4,7 @@
 
 a) As informações enumeradas no ponto 2 do anexo I;
 
-b) Relativamente às substâncias referidas no anexo I da Convenção MARPOL, a ficha de dados de segurança que discrimina as características físico-químicas dos produtos, incluindo, se for caso disso, a viscosidade expressa em cSt a 50 ºC e a densidade a 15 ºC, bem como os restantes dados contidos na ficha de dados de segurança, em conformidade com a Resolução MSC.150(77) da OMI;
+b) Relativamente às substâncias referidas no anexo I da Convenção MARPOL, a ficha de dados de segurança que discrimina as características físico-químicas dos produtos, incluindo, se for caso disso, a viscosidade expressa em cSt a 50 °C e a densidade a 15 °C, bem como os restantes dados contidos na ficha de dados de segurança, em conformidade com a Resolução OMI MSC.286(86);
 
 c) Os dados para chamada urgente do carregador ou de qualquer outra pessoa ou organismo que esteja na posse das informações sobre as características físico-químicas dos produtos e sobre as medidas a tomar em caso de emergência.
 
