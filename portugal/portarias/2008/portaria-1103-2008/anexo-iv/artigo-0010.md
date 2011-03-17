@@ -1,25 +1,39 @@
-###### Artigo 10.º — Despesas elegíveis
+###### Artigo 10.º — Bolsa de estágio e apoios
 
 1 - No âmbito do INOV-ART, são suportadas as seguintes despesas:
 
-a) Durante o curso de práticas internacionais:
+a) Durante o seminário de abertura:
 
-i) Bolsa de formação, determinada em função do indexante dos apoios sociais, de valor correspondente a duas vezes esse indexante;
+i) Subsídio no valor de (euro) 30/dia, incluindo subsídio de refeição;
 
-ii) Subsídio de alimentação, nos termos fixados para os trabalhadores da Administração Pública;
+ii) Seguro de acidentes pessoais;
 
-iii) Seguro de acidentes pessoais, até ao limite de (euro) 25, por mês;
+b) Durante o período de estágio no estrangeiro:
 
-iv) Custos com a comunicação electrónica (Internet), até ao limite de (euro) 50, por mês;
+i) Bolsa de estágio mensal, determinada em função do indexante dos apoios sociais, de valor correspondente a duas vezes esse indexante;
 
-b) Durante o período de estágio no estrangeiro, para além dos previstos na alínea anterior:
+ii) Subsídio de alojamento, o qual não pode ser superior a (euro) 660 mensais;
 
-i) Subsídio de alojamento, no qual se inclui o subsídio de alimentação previsto na subalínea ii) do número anterior, desde o dia da partida para o estrangeiro até ao último dia do estágio;
+iii) Subsídio de viagem no valor de (euro) 300 para os destinos dentro do espaço europeu e de (euro) 600 para destinos fora do espaço europeu;
 
-ii) Viagem de ida e volta entre Portugal e o país de destino do estágio;
+iv) Seguro de saúde, caso o estágio se realize num país onde não exista acordo de cuidados de saúde recíprocos com Portugal, e de acidentes pessoais;
 
-iii) Seguro de saúde até (euro) 60, por mês, caso o estágio se realize num país onde não exista acordo de cuidados de saúde recíprocos com Portugal.
+c) Durante o seminário de encerramento:
 
-2 - São ainda suportadas as despesas de funcionamento da plataforma digital de interligação dos recursos humanos envolvidos na medida, bem como as despesas com a formação em sala realizada em Portugal, com a divulgação do INOV-ART, com o recrutamento e selecção dos estagiários, e as acções de acolhimento e apoio à integração na vida activa dos estagiários.
+i) Subsídio no valor de (euro) 30/dia, incluindo subsídio de refeição;
 
-3 - As despesas referidas nos números anteriores serão financiadas nos termos a regular pelo protocolo referido no artigo 6.º
+ii) Seguro de acidentes pessoais.
+
+2 - O pagamento da bolsa de estágio não contempla:
+
+a) Dias passados no país de destino antes e depois do estágio;
+
+b) Dias em que se verifique que o estagiário se tenha ausentado da entidade de acolhimento sem aviso e autorização prévia da DGArtes;
+
+c) Outros em que se verifique que o estagiário tenha incumprido as regras estipuladas no Regulamento.
+
+3 - Caso as entidades de acolhimento interrompam a sua actividade, a DGArtes suspenderá o pagamento dos valores previstos na alínea b) do n.º 1 deste artigo.
+
+4 - O seguro de acidentes pessoais, referido no n.º 1, é contratado pela DGArtes, para todos os estagiários, cobrindo o período de estágio, incluindo os seminários de abertura e encerramento e os dias de viagem, excluindo deslocações a outros países, quando não comunicadas antecipadamente à seguradora e sem a aprovação prévia da DGArtes.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 110-A/2011 - Diário da República n.º 53/2011, Suplemento n.º 1, Série I de 2011-03-16](https://diariodarepublica.pt/dr/detalhe/portaria/110-a-2011-512452), em vigor a partir de 2011-03-17

@@ -1,14 +1,14 @@
 ###### Artigo 4.º — Destinatários
 
-1 - São destinatários do INOV-ART os jovens que preencham os seguintes requisitos:
+1 - São destinatários do INOV-ART os jovens que preencham, cumulativamente, os seguintes requisitos:
 
-a) Permaneçam legalmente em território nacional;
+a) Residam legalmente em território nacional há mais de um ano à data de início das candidaturas, comprovado pela apresentação de atestado de residência emitido pela junta de freguesia respectiva;
 
-b) Tenham maioridade e idade até 35 anos, ou que não exceda essa idade no ano em que concorram à medida;
+b) Sejam maiores de idade e não ultrapassem os 30 anos à data de início das candidaturas;
 
 c) Estejam desempregados, à procura do primeiro emprego ou de novo emprego;
 
-d) Possuam qualificação específica no domínio cultural e ou artístico, comprovada pela posse de diploma do ensino superior, certificado de formação artística especializada ou especiais aptidões e ou experiência nesses domínios, comprovadas pelos candidatos;
+d) Possuam qualificação específica relevante na área/subárea a que se candidatam comprovada pela posse de diploma do ensino superior ou certificado de formação artística especializada e ou experiência comprovada nessa área/subárea;
 
 e) Sejam fluentes em português e outra língua oficial da União Europeia;
 
@@ -16,26 +16,12 @@ f) Tenham domínio de informática na óptica do utilizador;
 
 g) Tenham disponibilidade para viver no estrangeiro e capacidade para, com total autonomia, garantir o normal cumprimento das obrigações decorrentes do presente Regulamento.
 
-2 - Entende-se por desempregado, para efeitos do número anterior, os jovens não empregados, disponíveis para trabalhar e que procuram activamente trabalho, comprovada pela inscrição num centro de emprego ou por declaração do próprio.
+2 - Entende-se por 'jovem desempregado à procura de novo emprego' o jovem em situação de desemprego e à procura de novo emprego tendo registos de remunerações na segurança social.
 
-3 - Entende-se por jovem à procura do primeiro emprego, para efeitos do n.º 1, os jovens, até 35 anos, que nunca prestaram actividade ao abrigo do contrato de trabalho sem termo.
+3 - Entende-se por 'jovem desempregado à procura do primeiro emprego' o jovem que procure emprego e não tenha registos de remunerações na segurança social.
 
-4 - São áreas prioritárias do INOV-ART as que a seguir se indicam, podendo as mesmas ser alvo de revisão anual pela entidade gestora da medida:
+4 - Não podem ser destinatários desta medida INOV quaisquer beneficiários desta ou de outras medidas INOV nos três anos imediatamente anteriores ou os beneficiários de bolsas, apoios ou subsídios prestados por outras entidades, públicas ou privadas, com vigência coincidente com o período de execução do estágio no estrangeiro.
 
-a) Criação e produção nas áreas da literatura, música, teatro, dança, artes visuais, cinema, áudio-visual, novos media, televisão e transdisciplinares;
+5 - A medida INOV-ART não se destina igualmente a dar continuidade a qualquer relação profissional entre o candidato e a entidade de acolhimento, quando a mesma tenha tido duração igual ou superior a três meses.
 
-b) Gestão de organizações culturais e de empresas no âmbito das indústrias criativas;
-
-c) Design, nomeadamente, industrial;
-
-d) Serviços educativos de organizações culturais e actividades artísticas em meio educativo;
-
-e) Artes e tecnologias;
-
-f) Marketing cultural;
-
-g) Mercado de artes, designadamente antiguidades, galerias e agenciamento;
-
-h) Arquitectura, incluindo arquitectura de espaços efémeros;
-
-i) Restauro de património móvel e imóvel.
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 110-A/2011 - Diário da República n.º 53/2011, Suplemento n.º 1, Série I de 2011-03-16](https://diariodarepublica.pt/dr/detalhe/portaria/110-a-2011-512452), em vigor a partir de 2011-03-17
