@@ -72,9 +72,11 @@ ii) substituir o abate e a destruição total dos animais referidos na subalíne
 
 e) Será determinado o genótipo da proteína do prião dos ovinos, no máximo 50, mortos e destruídos ou abatidos para consumo humano em conformidade com as subalíneas i) e iii) da alínea b);
 
-f) Quando a frequência do alelo ARR na raça ou na exploração for baixa ou este estiver ausente, ou quando se considerar necessário para evitar a consanguinidade, um Estado-Membro pode decidir adiar a destruição dos animais referidos na alínea b), subalíneas i) e ii), do ponto 2.3, até um período máximo de cinco anos de criação, desde que não estejam presentes na exploração machos reprodutores que não sejam do genótipo ARR/ARR.
+f) Quando a frequência do alelo ARR na raça ou na exploração for baixa ou este estiver ausente, ou quando se considerar necessário para evitar a consanguinidade, um Estado-Membro pode decidir adiar o abate e a destruição total dos animais referidos na alínea b), subalíneas i) e ii), do ponto 2.3, até um período máximo de cinco anos de criação a contar da data de confirmação do caso índice, desde que não estejam presentes na exploração machos reprodutores que não sejam do genótipo ARR/ARR.
 
 2.4. Se o animal infectado tiver provindo de outra exploração, um Estado-Membro pode decidir, com base nos antecedentes do caso, aplicar medidas de erradicação na exploração de origem para além, ou em vez, da exploração em que a infecção foi confirmada; no caso da terra usada para pastagem comum por mais de um efectivo, os Estados-Membros podem decidir limitar a aplicação dessas medidas a um único efectivo, com base na ponderação fundamentada de todos os factores epidemiológicos; se numa exploração existir mais do que um efectivo, os Estados-Membros podem decidir limitar a aplicação das medidas ao efectivo em que se confirmou a EET, desde que se tenha verificado que os efectivos permaneceram isolados um do outro e que é improvável a propagação da infecção entre os efectivos, através de contacto directo ou indirecto.
+
+2.5. Na pendência do abate e da destruição total dos animais referidos na alínea b), subalíneas i) e ii), do ponto 2.3, incluindo os animais cujo abate e destruição total tenham sido adiados nos termos do ponto 2.3, alínea f), aplicam-se na exploração as medidas estabelecidas no ponto 3.1, alíneas a) e b), no ponto 3.2 e no ponto 3.3, alínea a), primeiro travessão da alínea b) e alínea d).
 
 3. Na sequência da aplicação a uma exploração das medidas referidas na alínea a) e nas subalíneas i) e ii) da alínea b) do ponto 2.3:
 
