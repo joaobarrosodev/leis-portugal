@@ -29,3 +29,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-12-31 | Decreto-Lei n.º 247-B/2008 |
 | 2009-05-31 | Decreto-Lei n.º 100/2009 |
 | 2010-07-18 | Lei n.º 29/2009 |
+| 2011-03-20 | Lei n.º 7/2011 |

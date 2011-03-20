@@ -16,6 +16,8 @@ e) A alteração resultante do exercício dos direitos previstos no artigo 1876.
 
 f) A alteração que consista na mera adopção do nome inicialmente pretendido pelos interessados, quando o assento de nascimento tenha sido lavrado na pendência de consulta onomástica sobre a sua admissibilidade.
 
+g) A alteração do nome próprio resultante da mudança da menção do sexo.
+
 3 - O averbamento de alteração não dependente da autorização prevista no n.º 1 é efectuado a requerimento do interessado que, quando for apresentado verbalmente, deve ser reduzido a auto.
 
 4 - No caso previsto na parte final da alínea d) do n.º 2, o averbamento é realizado oficiosamente.
@@ -27,5 +29,7 @@ f) A alteração que consista na mera adopção do nome inicialmente pretendido 
 7 - O averbamento de conservação de apelidos por parte do cônjuge viúvo que contrair novas núpcias é feito em face de declaração prestada perante o conservador, em auto, no processo de casamento.
 
 8 - As alterações de nome dos registados averbadas aos respectivos assentos de nascimento são comunicadas ao serviço de identificação nos termos estabelecidos por despacho do presidente do IRN, I. P.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 7/2011 - Diário da República n.º 52/2011, Série I de 2011-03-15](https://diariodarepublica.pt/dr/detalhe/lei/7-2011-278187), em vigor a partir de 2011-03-20
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527), em vigor a partir de 2007-09-29
