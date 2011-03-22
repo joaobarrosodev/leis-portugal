@@ -4,7 +4,7 @@ Para efeitos do disposto na presente decisão, entende-se por:
 
 1) «Isqueiro», um dispositivo accionado manualmente para fins da produção de uma chama, usado normalmente para acender, de forma deliberada, sobretudo cigarros, charutos e cachimbos e que pode previsivelmente ser utilizado para inflamar materiais como papel, pavios, velas e candeias, fabricado com um depósito de combustível destinado a ser ou não recarregado.
 
-— uma garantia escrita do produtor de, pelo menos, dois anos para cada isqueiro, nos termos da Directiva 1999/44/CE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/ed189f3c-98fa-4899-822a-8667db76cc83.0018.03/DOC_1#E0003)),
+— uma garantia escrita do produtor de, pelo menos, dois anos para cada isqueiro, nos termos da Directiva 1999/44/CE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/86772e9f-e37d-41f2-aa66-55ae9baab7b3.0018.03/DOC_1#E0003)),
 
 — a possibilidade, na prática, de serem reparados e recarregados com segurança, durante todo o tempo de vida útil, incluindo um mecanismo de ignição susceptível de ser reparado,
 
