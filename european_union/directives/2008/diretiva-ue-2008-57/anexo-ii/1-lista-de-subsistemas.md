@@ -1,21 +1,23 @@
 ### 1. Lista de subsistemas
 
-Para efeitos do disposto na presente directiva, o sistema que constitui o sistema ferroviário subdivide-se nos seguintes subsistemas, que correspondem:
+Para efeitos do disposto na presente directiva, o sistema ferroviário pode subdividir-se nos seguintes subsistemas:
 
-a) Quer a domínios de carácter estrutural:
+a) de natureza estrutural:
 
 — infra-estrutura,
 
 — energia,
 
-— controlo-comando e sinalização,
+— controlo-comando e sinalização de via,
+
+— controlo-comando e sinalização de bordo,
 
 — material circulante;
 
-b) Quer a domínios de carácter funcional:
+b) de natureza funcional:
 
 — exploração e gestão do tráfego,
 
 — manutenção,
 
-— instrumentos telemáticos ao serviço dos passageiros e do transporte de mercadorias.
+— aplicações telemáticas para os serviços de passageiros e de mercadorias.

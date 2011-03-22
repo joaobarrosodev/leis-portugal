@@ -8,4 +8,4 @@
 
 — no que diz respeito aos outros aspectos técnicos, são aplicáveis as regras nacionais notificadas ao abrigo do n.º 3 do artigo 17.º da presente directiva e do artigo 8.º da Directiva 2004/49/CE.
 
-A primeira autorização é válida apenas na rede do Estado-Membro que a conceder.
+2. A primeira autorização é válida apenas na rede do Estado-Membro que a conceder.
