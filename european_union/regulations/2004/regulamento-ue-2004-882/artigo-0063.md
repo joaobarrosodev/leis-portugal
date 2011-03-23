@@ -6,7 +6,7 @@
 
 — de definir os alimentos para animais que devem ser considerados como alimentos para animais de origem animal para efeitos do presente regulamento,
 
-e especificações complementares dos requisitos estabelecidos nas disposições do presente regulamento, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 4 do artigo 62.º.
+1. e especificações complementares dos requisitos estabelecidos nas disposições do presente regulamento, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 4 do artigo 62.º.
 
 Outras medidas de transição e de aplicação necessárias para garantir a aplicação uniforme do presente regulamento podem ser estabelecidas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 62.º. Trata-se, em especial:
 

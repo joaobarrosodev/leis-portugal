@@ -8,7 +8,7 @@ b) A formação do pessoal encarregado dos controlos, prevista no artigo 51.º;
 
 c) O financiamento de outras medidas destinadas a assegurar a execução do presente regulamento,
 
-devem ser autorizadas anualmente no quadro do processo orçamental.
+1. devem ser autorizadas anualmente no quadro do processo orçamental.
 
 2. As medidas referidas na alínea c) do n.º 1 devem incluir, nomeadamente, a organização de conferências, a criação de bases de dados, a publicação de informações e a organização de estudos e de reuniões para preparar as sessões do Comité Permanente da Cadeia Alimentar e da Saúde Animal.
 

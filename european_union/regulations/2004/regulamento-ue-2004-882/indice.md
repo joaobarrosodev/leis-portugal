@@ -306,103 +306,91 @@
 
 ## ANEXO VII
 
-### Laboratórios comunitários de referência
+### LABORATÓRIOS DE REFERÊNCIA DA UNIÃO EUROPEIA (UE)
 
-### I. Laboratórios comunitários de referência no domínio dos géneros alimentícios e dos alimentos para animais:
+### (Anteriormente designados «LABORATÓRIOS COMUNITÁRIOS DE REFERÊNCIA»)
 
-[1. Laboratório comunitário de referência no domínio do leite e dos produtos lácteos:](anexo-vii/1-laboratorio-comunitario-de-referencia-no-dominio-do-leite.md)
+### I. LABORATÓRIOS DE REFERÊNCIA DA UE NO DOMÍNIO DOS GÉNEROS ALIMENTÍCIOS E DOS ALIMENTOS PARA ANIMAIS
 
-[2. Laboratórios comunitários de referência no domínio da análise e dos testes relativos a zoonoses (salmonelas):](anexo-vii/2-laboratorios-comunitarios-de-referencia-no-dominio-da-anal.md)
+[1. Laboratório de referência da UE no domínio do leite e dos produtos lácteos](anexo-vii/1-laboratorio-de-referencia-da-ue-no-dominio-do-leite-e-dos.md)
 
-[3. Laboratório comunitário de referência no domínio da vigilância das biotoxinas marinhas:](anexo-vii/3-laboratorio-comunitario-de-referencia-no-dominio-da-vigila.md)
+[2. Laboratórios de referência da UE para a análise e os testes de zoonoses (salmonelas)](anexo-vii/2-laboratorios-de-referencia-da-ue-para-a-analise-e-os-teste.md)
 
-[4. Laboratório comunitário de referência no domínio do controlo das contaminações bacterianas e virais dos moluscos bivalves:](anexo-vii/4-laboratorio-comunitario-de-referencia-no-dominio-do-contro.md)
+[3. Laboratório de referência da UE no domínio da vigilância das biotoxinas marinhas](anexo-vii/3-laboratorio-de-referencia-da-ue-no-dominio-da-vigilancia-d.md)
 
-[5. Laboratório comunitário de referência no domínio da Listeria monocytogenes:](anexo-vii/5-laboratorio-comunitario-de-referencia-no-dominio-da-lister.md)
+[4. Laboratório de referência da UE no domínio do controlo das contaminações bacterianas e virais dos moluscos bivalves](anexo-vii/4-laboratorio-de-referencia-da-ue-no-dominio-do-controlo-das.md)
 
-[6. Laboratório comunitário de referência no domínio dos estafilococos coagulase positivos, incluindo Staphylococccus aureus:](anexo-vii/6-laboratorio-comunitario-de-referencia-no-dominio-dos-estaf.md)
+[5. Laboratório de referência da UE no domínio da Listeria monocytogenes](anexo-vii/5-laboratorio-de-referencia-da-ue-no-dominio-da-listeria-mon.md)
 
-[7. Laboratório comunitário de referência no domínio da Escherichia coli, incluindo E. coli verotoxinogénica (VTEC):](anexo-vii/7-laboratorio-comunitario-de-referencia-no-dominio-da-escher.md)
+[6. Laboratório de referência da UE no domínio dos estafilococos coagulase positivos, incluindo Staphylococccus aureus](anexo-vii/6-laboratorio-de-referencia-da-ue-no-dominio-dos-estafilococ.md)
 
-[8. Laboratório comunitário de referência no domínio da Campylobacter:](anexo-vii/8-laboratorio-comunitario-de-referencia-no-dominio-da-campyl.md)
+[7. Laboratório de referência da UE para Escherichia coli, incluindo E. coli verotoxinogénica (VTEC)](anexo-vii/7-laboratorio-de-referencia-da-ue-para-escherichia-coli-incl.md)
 
-[9. Laboratório comunitário de referência no domínio dos parasitas (nomeadamente triquinas, Echinococcus e Anisakis):](anexo-vii/9-laboratorio-comunitario-de-referencia-no-dominio-dos-paras.md)
+[8. Laboratório de referência da UE no domínio da Campylobacter](anexo-vii/8-laboratorio-de-referencia-da-ue-no-dominio-da-campylobacte.md)
 
-[10. Laboratório comunitário de referência no domínio da resistência antimicrobiana:](anexo-vii/10-laboratorio-comunitario-de-referencia-no-dominio-da-resis.md)
+[9. Laboratório de referência da UE no domínio dos parasitas (nomeadamente triquinas, Echinococcus e Anisakis)](anexo-vii/9-laboratorio-de-referencia-da-ue-no-dominio-dos-parasitas-n.md)
 
-[11. Laboratório comunitário de referência no domínio das proteínas animais em alimentos para animais:](anexo-vii/11-laboratorio-comunitario-de-referencia-no-dominio-das-prot.md)
+[10. Laboratório de referência da UE no domínio da resistência antimicrobiana](anexo-vii/10-laboratorio-de-referencia-da-ue-no-dominio-da-resistencia.md)
 
-### 12. Laboratórios comunitários de referência no domínio dos resíduos de medicamentos veterinários e dos contaminantes em géneros alimentícios de origem animal:
+[11. Laboratório de referência da UE no domínio das proteínas animais em alimentos para animais](anexo-vii/11-laboratorio-de-referencia-da-ue-no-dominio-das-proteinas.md)
 
-[a) No domínio dos resíduos enumerados no anexo I, grupo A, 1, 2, 3, 4, grupo B 2 d) e grupo B 3 d) da Directiva 96/23/CE do Conselho:](anexo-vii/a-no-dominio-dos-residuos-enumerados-no-anexo-i-grupo-a-1-2.md)
+[12. Laboratórios de referência da UE no domínio dos resíduos de medicamentos veterinários e dos contaminantes em géneros alimentícios de origem animal](anexo-vii/12-laboratorios-de-referencia-da-ue-no-dominio-dos-residuos.md)
 
-[b) No domínio dos resíduos enumerados no anexo I, grupo B 1 e B 3 e), da Directiva 96/23/CE e carbadox e olaquindox:](anexo-vii/b-no-dominio-dos-residuos-enumerados-no-anexo-i-grupo-b-1-e.md)
+[13. Laboratório de referência da UE no domínio das encefalopatias espongiformes transmissíveis (EET)](anexo-vii/13-laboratorio-de-referencia-da-ue-no-dominio-das-encefalopa.md)
 
-[c) No domínio dos resíduos enumerados no anexo I, grupo A 5 e grupo B 2 a), b) e e), da Directiva 96/23/CE:](anexo-vii/c-no-dominio-dos-residuos-enumerados-no-anexo-i-grupo-a-5-e.md)
+[14. Laboratório de referência da UE para os aditivos utilizados na alimentação animal](anexo-vii/14-laboratorio-de-referencia-da-ue-para-os-aditivos-utilizad.md)
 
-[d) No domínio dos resíduos enumerados no anexo I, grupo B 3 c) da Directiva 96/23/CE:](anexo-vii/d-no-dominio-dos-residuos-enumerados-no-anexo-i-grupo-b-3-c.md)
+[15. Laboratório de referência da UE para os organismos geneticamente modificados (OGM)](anexo-vii/15-laboratorio-de-referencia-da-ue-para-os-organismos-geneti.md)
 
-[13. Laboratório comunitário de referência no domínio das encefalopatias espongiformes transmissíveis (EET):](anexo-vii/13-laboratorio-comunitario-de-referencia-no-dominio-das-ence.md)
+[16. Laboratório de referência da UE no domínio dos materiais destinados a entrar em contacto com géneros alimentícios](anexo-vii/16-laboratorio-de-referencia-da-ue-no-dominio-dos-materiais.md)
 
-[14. Laboratório comunitário de referência no domínio dos aditivos destinados à alimentação animal:](anexo-vii/14-laboratorio-comunitario-de-referencia-no-dominio-dos-adit.md)
+[17. Laboratórios de referência da UE no domínio dos resíduos de pesticidas](anexo-vii/17-laboratorios-de-referencia-da-ue-no-dominio-dos-residuos.md)
 
-[15. Laboratório comunitário de referência no domínio dos organismos geneticamente modificados (OGM):](anexo-vii/15-laboratorio-comunitario-de-referencia-no-dominio-dos-orga.md)
+[18. Laboratório de referência da UE no domínio dos metais pesados nos alimentos para animais e nos géneros alimentícios](anexo-vii/18-laboratorio-de-referencia-da-ue-no-dominio-dos-metais-pes.md)
 
-[16. Laboratório comunitário de referência no domínio dos materiais destinados a entrar em contacto com géneros alimentícios:](anexo-vii/16-laboratorio-comunitario-de-referencia-no-dominio-dos-mate.md)
+[19. Laboratório de referência da UE no domínio das micotoxinas](anexo-vii/19-laboratorio-de-referencia-da-ue-no-dominio-das-micotoxina.md)
 
-### 17. Laboratório comunitário de referência no domínio dos resíduos de pesticidas:
+[20. Laboratório de referência da UE no domínio dos hidrocarbonetos aromáticos policíclicos (HAP)](anexo-vii/20-laboratorio-de-referencia-da-ue-no-dominio-dos-hidrocarbo.md)
 
-[a) Cereais e alimentos para animais:](anexo-vii/a-cereais-e-alimentos-para-animais.md)
+[21. Laboratório de referência da UE no domínio das dioxinas e dos PCB nos alimentos para animais e nos géneros alimentícios](anexo-vii/21-laboratorio-de-referencia-da-ue-no-dominio-das-dioxinas-e.md)
 
-[b) Géneros alimentícios de origem animal e produtos alimentares com elevado teor de gordura:](anexo-vii/b-generos-alimenticios-de-origem-animal-e-produtos-alimentar.md)
+### II. LABORATÓRIOS DE REFERÊNCIA DA UE NO DOMÍNIO DA SAÚDE ANIMAL E DOS ANIMAIS VIVOS
 
-[c) Frutas e produtos hortícolas, incluindo produtos alimentares com elevado teor de água e de ácidos:](anexo-vii/c-frutas-e-produtos-horticolas-incluindo-produtos-alimentare.md)
+[1. Laboratório de referência da UE no domínio da peste suína clássica](anexo-vii/1-laboratorio-de-referencia-da-ue-no-dominio-da-peste-suina.md)
 
-[d) Métodos relativos a resíduos únicos:](anexo-vii/d-metodos-relativos-a-residuos-unicos.md)
+[2. Laboratório de referência da UE no domínio da peste equina](anexo-vii/2-laboratorio-de-referencia-da-ue-no-dominio-da-peste-equina.md)
 
-[18. Laboratório comunitário de referência no domínio dos metais pesados nos alimentos para animais e nos géneros alimentícios:](anexo-vii/18-laboratorio-comunitario-de-referencia-no-dominio-dos-meta.md)
+[3. Laboratório de referência da UE para a gripe aviária](anexo-vii/3-laboratorio-de-referencia-da-ue-para-a-gripe-aviaria.md)
 
-[19. Laboratório comunitário de referência no domínio das micotoxinas:](anexo-vii/19-laboratorio-comunitario-de-referencia-no-dominio-das-mico.md)
+[4. Laboratório de referência da UE no domínio da doença de Newcastle](anexo-vii/4-laboratorio-de-referencia-da-ue-no-dominio-da-doenca-de-ne.md)
 
-[20. Laboratório comunitário de referência no domínio dos hidrocarbonetos aromáticos policíclicos (HAP):](anexo-vii/20-laboratorio-comunitario-de-referencia-no-dominio-dos-hidr.md)
+[5. Laboratório de referência da UE no domínio da doença vesiculosa do suíno](anexo-vii/5-laboratorio-de-referencia-da-ue-no-dominio-da-doenca-vesic.md)
 
-[21. Laboratório comunitário de referência no domínio das dioxinas e dos PCB nos alimentos para animais e nos géneros alimentícios:](anexo-vii/21-laboratorio-comunitario-de-referencia-no-dominio-das-diox.md)
+[6. Laboratório de referência da UE no domínio das doenças dos peixes](anexo-vii/6-laboratorio-de-referencia-da-ue-no-dominio-das-doencas-dos.md)
 
-### II. Laboratórios comunitários de referência no domínio da saúde animal e dos animais vivos:
+[7. Laboratório de referência da UE no domínio das doenças dos moluscos](anexo-vii/7-laboratorio-de-referencia-da-ue-no-dominio-das-doencas-dos.md)
 
-[1. Laboratório comunitário de referência no domínio da peste suína clássica:](anexo-vii/1-laboratorio-comunitario-de-referencia-no-dominio-da-peste.md)
+[8. Laboratório de referência da UE no domínio do controlo da eficácia da vacinação anti-rábica](anexo-vii/8-laboratorio-de-referencia-da-ue-no-dominio-do-controlo-da.md)
 
-[2. Laboratório comunitário de referência no domínio da peste equina:](anexo-vii/2-laboratorio-comunitario-de-referencia-no-dominio-da-peste.md)
+[9. Laboratório de referência da UE no domínio da febre catarral](anexo-vii/9-laboratorio-de-referencia-da-ue-no-dominio-da-febre-catarr.md)
 
-[3. Laboratório comunitário de referência no domínio da gripe aviária:](anexo-vii/3-laboratorio-comunitario-de-referencia-no-dominio-da-gripe.md)
+[10. Laboratório de referência da UE no domínio da peste suína africana](anexo-vii/10-laboratorio-de-referencia-da-ue-no-dominio-da-peste-suina.md)
 
-[4. Laboratório comunitário de referência no domínio da doença de Newcastle:](anexo-vii/4-laboratorio-comunitario-de-referencia-no-dominio-da-doenca.md)
+[11. Laboratório de referência da UE para a zootecnia](anexo-vii/11-laboratorio-de-referencia-da-ue-para-a-zootecnia.md)
 
-[5. Laboratório comunitário de referência no domínio da doença vesiculosa do suíno:](anexo-vii/5-laboratorio-comunitario-de-referencia-no-dominio-da-doenca.md)
+[12. Laboratório de referência da UE no domínio da febre aftosa](anexo-vii/12-laboratorio-de-referencia-da-ue-no-dominio-da-febre-aftos.md)
 
-[6. Laboratório comunitário de referência no domínio das doenças dos peixes:](anexo-vii/6-laboratorio-comunitario-de-referencia-no-dominio-das-doenc.md)
+[13. Laboratório de referência da UE no domínio da brucelose](anexo-vii/13-laboratorio-de-referencia-da-ue-no-dominio-da-brucelose.md)
 
-[7. Laboratório comunitário de referência no domínio das doenças dos moluscos bivalves:](anexo-vii/7-laboratorio-comunitario-de-referencia-no-dominio-das-doenc.md)
+[14. Laboratório de referência da UE para as doenças dos equídeos que não a peste equina](anexo-vii/14-laboratorio-de-referencia-da-ue-para-as-doencas-dos-equid.md)
 
-[8. Laboratório comunitário de referência no domínio do controlo da eficácia da vacinação anti-rábica:](anexo-vii/8-laboratorio-comunitario-de-referencia-no-dominio-do-contro.md)
+[15. Laboratório de referência da UE no domínio das doenças dos crustáceos](anexo-vii/15-laboratorio-de-referencia-da-ue-no-dominio-das-doencas-do.md)
 
-[9. Laboratório comunitário de referência no domínio da febre catarral:](anexo-vii/9-laboratorio-comunitario-de-referencia-no-dominio-da-febre.md)
+[16. Laboratório de referência da UE no domínio da raiva](anexo-vii/16-laboratorio-de-referencia-da-ue-no-dominio-da-raiva.md)
 
-[10. Laboratório comunitário de referência no domínio da peste suína africana:](anexo-vii/10-laboratorio-comunitario-de-referencia-no-dominio-da-peste.md)
+[17. Laboratório de referência da UE no domínio da tuberculose bovina](anexo-vii/17-laboratorio-de-referencia-da-ue-no-dominio-da-tuberculose.md)
 
-[11. Laboratório comunitário de referência para a zootecnia:](anexo-vii/11-laboratorio-comunitario-de-referencia-para-a-zootecnia.md)
-
-[12. Laboratório comunitário de referência no domínio da febre aftosa:](anexo-vii/12-laboratorio-comunitario-de-referencia-no-dominio-da-febre.md)
-
-[13. Laboratório comunitário de referência no domínio da brucelose:](anexo-vii/13-laboratorio-comunitario-de-referencia-no-dominio-da-bruce.md)
-
-[14. Laboratório comunitário de referência para as doenças dos equídeos que não a peste equina](anexo-vii/14-laboratorio-comunitario-de-referencia-para-as-doencas-dos.md)
-
-### 15. Laboratório comunitário de referência no domínio das doenças dos crustáceos
-
-### 16. Laboratório comunitário de referência no domínio da raiva
-
-### 17. Laboratório comunitário de referência no domínio da tuberculose bovina
+[18. Laboratório de referência da UE no domínio da saúde das abelhas](anexo-vii/18-laboratorio-de-referencia-da-ue-no-dominio-da-saude-das-a.md)
 
 ## ANEXO VIII
 
@@ -410,156 +398,152 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0001)) JO C 234 de 30.9.2003, p. 25.
+> ([^1^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0001)) JO C 234 de 30.9.2003, p. 25.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0002)) JO C 23 de 27.1.2004, p. 14.
+> ([^2^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0002)) JO C 23 de 27.1.2004, p. 14.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 9 de Março de 2004 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 26 de Abril de 2004.
+> ([^3^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 9 de Março de 2004 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 26 de Abril de 2004.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0004)) JO L 31 de 1.2.2002, p. 1. Regulamento alterado pelo Regulamento (CE) n.º 1642/2003 (JO L 245 de 29.9.2003, p. 4).
+> ([^4^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0004)) JO L 31 de 1.2.2002, p. 1. Regulamento alterado pelo Regulamento (CE) n.º 1642/2003 (JO L 245 de 29.9.2003, p. 4).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0005)) JO L 169 de 10.7.2000, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2004/31/CE da Comissão (JO L 85 de 23.3.2004, p. 18).
+> ([^5^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0005)) JO L 169 de 10.7.2000, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2004/31/CE da Comissão (JO L 85 de 23.3.2004, p. 18).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0006)) JO L 198 de 22.7.1991, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 392/2004 (JO L 65 de 3.3.2004, p. 1).
+> ([^6^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0006)) JO L 198 de 22.7.1991, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 392/2004 (JO L 65 de 3.3.2004, p. 1).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0007)) JO L 208 de 24.7.1992, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 806/2003 (JO L 122 de 16.5.2003, p. 1).
+> ([^7^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0007)) JO L 208 de 24.7.1992, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 806/2003 (JO L 122 de 16.5.2003, p. 1).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0008)) JO L 208 de 24.7.1992, p. 9. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 806/2003.
+> ([^8^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0008)) JO L 208 de 24.7.1992, p. 9. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 806/2003.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0009)) Directiva 97/78/CE do Conselho, de 18 de Dezembro de 1997, que fixa os princípios relativos à organização dos controlos veterinários dos produtos provenientes de países terceiros introduzidos na Comunidade (JO L 24 de 30.1.1998, p. 9).
+> ([^9^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0009)) Directiva 97/78/CE do Conselho, de 18 de Dezembro de 1997, que fixa os princípios relativos à organização dos controlos veterinários dos produtos provenientes de países terceiros introduzidos na Comunidade (JO L 24 de 30.1.1998, p. 9).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0010)) Directiva 91/496/CEE do Conselho, de 15 de Julho de 1991, que fixa os princípios relativos à organização dos controlos veterinários dos animais provenientes de países terceiros introduzidos na Comunidade (JO L 268 de 24.9.1991, p. 56). Directiva com a última redacção que lhe foi dada pela Directiva 96/43/CE (JO L 162 de 1.7.1996, p. 1).
+> ([^10^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0010)) Directiva 91/496/CEE do Conselho, de 15 de Julho de 1991, que fixa os princípios relativos à organização dos controlos veterinários dos animais provenientes de países terceiros introduzidos na Comunidade (JO L 268 de 24.9.1991, p. 56). Directiva com a última redacção que lhe foi dada pela Directiva 96/43/CE (JO L 162 de 1.7.1996, p. 1).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0011)) JO L 265 de 8.11.1995, p. 17. Directiva com a última redacção que lhe foi dada pela Directiva 2001/46/CE do Parlamento Europeu e do Conselho (JO L 234 de 1.9.2001, p. 55).
+> ([^11^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0011)) JO L 265 de 8.11.1995, p. 17. Directiva com a última redacção que lhe foi dada pela Directiva 2001/46/CE do Parlamento Europeu e do Conselho (JO L 234 de 1.9.2001, p. 55).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0012)) JO L 302 de 19.10.1992, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CEE) n.º 2700/2000 do Parlamento Europeu e do Conselho (JO L 311 de 12.12.2000, p. 17).
+> ([^12^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0012)) JO L 302 de 19.10.1992, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CEE) n.º 2700/2000 do Parlamento Europeu e do Conselho (JO L 311 de 12.12.2000, p. 17).
 
-> ([^13^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0013)) JO L 40 de 17.2.1993, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 806/2003.
+> ([^13^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0013)) JO L 40 de 17.2.1993, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 806/2003.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0014)) JO L 139 de 30.4.2004, p. 55.
+> ([^14^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0014)) JO L 139 de 30.4.2004, p. 55.
 
-> ([^15^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0015)) JO L 332 de 30.12.1995, p. 5. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 806/2003.
+> ([^16^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0015)) JO L 332 de 30.12.1995, p. 5. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 806/2003.
 
-> ([^16^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0016)) Directiva 96/22/CE do Conselho, de 29 de Abril de 1996, relativa à proibição de utilização de certas substâncias com efeitos hormonais ou tireostáticos e de substâncias ß-agonistas em produção animal (JO L 125 de 23.5.1996, p. 3). Directiva com a última redacção que lhe foi dada pela Directiva 2003/74/CE do Parlamento Europeu e do Conselho (JO L 262 de 14.10.2003, p. 17).
+> ([^17^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0016)) Directiva 96/22/CE do Conselho, de 29 de Abril de 1996, relativa à proibição de utilização de certas substâncias com efeitos hormonais ou tireostáticos e de substâncias ß-agonistas em produção animal (JO L 125 de 23.5.1996, p. 3). Directiva com a última redacção que lhe foi dada pela Directiva 2003/74/CE do Parlamento Europeu e do Conselho (JO L 262 de 14.10.2003, p. 17).
 
-> ([^17^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0017)) Directiva 96/23/CE do Conselho, de 29 de Abril de 1996, relativa às medidas de controlo a aplicar a certas substâncias e aos seus resíduos nos animais vivos e respectivos produtos (JO L 125 de 23.5.1996, p. 10). Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 806/2003.
+> ([^18^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0017)) Directiva 96/23/CE do Conselho, de 29 de Abril de 1996, relativa às medidas de controlo a aplicar a certas substâncias e aos seus resíduos nos animais vivos e respectivos produtos (JO L 125 de 23.5.1996, p. 10). Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 806/2003.
 
-> ([^18^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0018)) Regulamento (CE) n.º 854/2004 do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, que estabelece as regras de execução dos controlos oficiais de produtos de origem animal destinados ao consumo humano (JO L 139 de 30.4.2004, p. 206).
+> ([^19^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0018)) Regulamento (CE) n.º 854/2004 do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, que estabelece as regras de execução dos controlos oficiais de produtos de origem animal destinados ao consumo humano (JO L 139 de 30.4.2004, p. 206).
 
-> ([^19^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0019)) Regulamento (CE) n.º 999/2001 do Parlamento Europeu e do Conselho, de 22 de Maio de 2001, que estabelece regras para a prevenção, o controlo e a erradicação de determinadas encefalopatias espongiformes transmissíveis (JO L 147 de 31.5.2001, p. 1). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2245/2003 (JO L 333 de 20.12.2003, p. 28).
+> ([^20^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0019)) Regulamento (CE) n.º 999/2001 do Parlamento Europeu e do Conselho, de 22 de Maio de 2001, que estabelece regras para a prevenção, o controlo e a erradicação de determinadas encefalopatias espongiformes transmissíveis (JO L 147 de 31.5.2001, p. 1). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2245/2003 (JO L 333 de 20.12.2003, p. 28).
 
-> ([^20^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0020)) Regulamento (CE) n.º 2160/2003 do Parlamento Europeu e do Conselho, de 17 de Novembro de 2003, relativo ao controlo de salmonelas e outros agentes zoonóticos de origem (JO L 325 de 12.12.2003, p. 1).
+> ([^21^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0020)) Regulamento (CE) n.º 2160/2003 do Parlamento Europeu e do Conselho, de 17 de Novembro de 2003, relativo ao controlo de salmonelas e outros agentes zoonóticos de origem (JO L 325 de 12.12.2003, p. 1).
 
-> ([^21^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0021)) Directiva 86/362/CEE do Conselho, de 24 de Julho de 1986, relativa à fixação de limites máximos para os resíduos de pesticidas à superfície e no interior dos cereais (JO L 221 de 7.8.1986, p. 37). Directiva com a última redacção que lhe foi dada pela Directiva 2004/2/CE da Comissão (JO L 14 de 21.1.2004, p. 10).
+> ([^22^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0021)) Directiva 86/362/CEE do Conselho, de 24 de Julho de 1986, relativa à fixação de limites máximos para os resíduos de pesticidas à superfície e no interior dos cereais (JO L 221 de 7.8.1986, p. 37). Directiva com a última redacção que lhe foi dada pela Directiva 2004/2/CE da Comissão (JO L 14 de 21.1.2004, p. 10).
 
-> ([^22^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0022)) Directiva 90/642/CEE do Conselho, de 27 de Novembro de 1990, relativa à fixação de limites máximos de resíduos de pesticidas nos e sobre determinados produtos de origem vegetal, incluindo frutas e produtos hortícolas (JO L 350 de 14.12.1990, p. 71). Directiva com a última redacção que lhe foi dada pela Directiva 2004/2/CE da Comissão.
+> ([^23^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0022)) Directiva 90/642/CEE do Conselho, de 27 de Novembro de 1990, relativa à fixação de limites máximos de resíduos de pesticidas nos e sobre determinados produtos de origem vegetal, incluindo frutas e produtos hortícolas (JO L 350 de 14.12.1990, p. 71). Directiva com a última redacção que lhe foi dada pela Directiva 2004/2/CE da Comissão.
 
-> ([^23^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0023)) Directiva 92/1/CEE da Comissão, de 13 de Janeiro de 1992, relativa ao controlo das temperaturas nos meios de transporte e nas instalações de depósito e armazenagem de alimentos ultracongelados destinados à alimentação humana (JO L 34 de 11.2.1992, p. 28).
+> ([^24^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0023)) Directiva 92/1/CEE da Comissão, de 13 de Janeiro de 1992, relativa ao controlo das temperaturas nos meios de transporte e nas instalações de depósito e armazenagem de alimentos ultracongelados destinados à alimentação humana (JO L 34 de 11.2.1992, p. 28).
 
-> ([^24^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0024)) Directiva 92/2/CEE da Comissão, de 13 de Janeiro de 1992, que estabelece o procedimento de amostragem e o método de análise comunitário para o controlo oficial das temperaturas de alimentos ultracongelados destinados à alimentação humana (JO L 34 de 11.2.1992, p. 30).
+> ([^25^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0024)) Directiva 92/2/CEE da Comissão, de 13 de Janeiro de 1992, que estabelece o procedimento de amostragem e o método de análise comunitário para o controlo oficial das temperaturas de alimentos ultracongelados destinados à alimentação humana (JO L 34 de 11.2.1992, p. 30).
 
-> ([^25^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0025)) Directiva 70/373/CEE do Conselho, de 20 de Julho de 1970, relativa à introdução de modos de colheita de amostras e de métodos de análise comunitários para o controlo oficial dos alimentos para animais (JO L 170 de 3.8.1970, p. 2). Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 807/2003 (JO L 122 de 16.5.2003, p. 36).
+> ([^26^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0025)) Directiva 70/373/CEE do Conselho, de 20 de Julho de 1970, relativa à introdução de modos de colheita de amostras e de métodos de análise comunitários para o controlo oficial dos alimentos para animais (JO L 170 de 3.8.1970, p. 2). Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 807/2003 (JO L 122 de 16.5.2003, p. 36).
 
-> ([^26^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0026)) Directiva 85/591/CEE do Conselho, de 20 de Dezembro de 1985, relativa à introdução de modos de colheita de amostras e de métodos de análise comunitários para o controlo dos géneros destinados à alimentação humana (JO L 372 de 31.12.1985, p. 50). Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003 do Parlamento Europeu e do Conselho (JO L 284 de 31.10.2003, p. 1).
+> ([^27^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0026)) Directiva 85/591/CEE do Conselho, de 20 de Dezembro de 1985, relativa à introdução de modos de colheita de amostras e de métodos de análise comunitários para o controlo dos géneros destinados à alimentação humana (JO L 372 de 31.12.1985, p. 50). Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003 do Parlamento Europeu e do Conselho (JO L 284 de 31.10.2003, p. 1).
 
-> ([^27^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0027)) Directiva 89/397/CEE do Conselho, de 14 de Junho de 1989, relativa ao controlo oficial dos géneros alimentícios (JO L 186 de 30.6.1989, p. 23).
+> ([^28^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0027)) Directiva 89/397/CEE do Conselho, de 14 de Junho de 1989, relativa ao controlo oficial dos géneros alimentícios (JO L 186 de 30.6.1989, p. 23).
 
-> ([^28^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0028)) Directiva 93/99/CEE do Conselho, de 29 de Outubro de 1993, relativa a medidas adicionais respeitantes ao controlo oficial dos géneros alimentícios (JO L 290 de 24.11.1993, p. 14). Directiva com a redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003.
+> ([^29^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0028)) Directiva 93/99/CEE do Conselho, de 29 de Outubro de 1993, relativa a medidas adicionais respeitantes ao controlo oficial dos géneros alimentícios (JO L 290 de 24.11.1993, p. 14). Directiva com a redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003.
 
-> ([^29^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0029)) Decisão 93/383/CEE do Conselho, de 14 de Junho de 1993, relativa aos laboratórios de referência para o controlo das biotoxinas marinhas (JO L 166 de 8.7.1993, p. 31). Decisão com a última redacção que lhe foi dada pela Decisão 1999/312/CE (JO L 120 de 8.5.1999, p. 37).
+> ([^30^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0029)) Decisão 93/383/CEE do Conselho, de 14 de Junho de 1993, relativa aos laboratórios de referência para o controlo das biotoxinas marinhas (JO L 166 de 8.7.1993, p. 31). Decisão com a última redacção que lhe foi dada pela Decisão 1999/312/CE (JO L 120 de 8.5.1999, p. 37).
 
-> ([^30^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0030)) Directiva 96/43/CE do Conselho, de 26 de Junho de 1996, que altera e codifica a Directiva 85/73/CEE para garantir o financiamento das inspecções e controlos veterinários de animais vivos e de certos produtos de origem animal (JO L 162 de 1.7.1996, p. 1).
+> ([^31^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0030)) Directiva 96/43/CE do Conselho, de 26 de Junho de 1996, que altera e codifica a Directiva 85/73/CEE para garantir o financiamento das inspecções e controlos veterinários de animais vivos e de certos produtos de origem animal (JO L 162 de 1.7.1996, p. 1).
 
-> ([^31^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0031)) Decisão 98/728/CE do Conselho, de 14 de Dezembro de 1998, relativa a um sistema comunitário de taxas no sector da alimentação animal (JO L 346 de 22.12.1998, p. 51).
+> ([^32^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0031)) Decisão 98/728/CE do Conselho, de 14 de Dezembro de 1998, relativa a um sistema comunitário de taxas no sector da alimentação animal (JO L 346 de 22.12.1998, p. 51).
 
-> ([^32^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0032)) Decisão 1999/313/CE do Conselho, de 29 de Abril de 1999, relativa aos laboratórios de referência para o controlo das contaminações bacterianas e virais dos moluscos bivalves (JO L 120 de 8.5.1999, p. 40).
+> ([^33^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0032)) Decisão 1999/313/CE do Conselho, de 29 de Abril de 1999, relativa aos laboratórios de referência para o controlo das contaminações bacterianas e virais dos moluscos bivalves (JO L 120 de 8.5.1999, p. 40).
 
-> ([^33^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0033)) JO L 184 de 17.7.1999, p. 23. (Rectificação: JO L 269 de 19.10.1999, p. 45).
+> ([^34^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0033)) JO L 184 de 17.7.1999, p. 23. (Rectificação: JO L 269 de 19.10.1999, p. 45).
 
-> ([^34^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0034)) JO L 281 de 23.11.1995, p. 31. Directiva alterada pelo Regulamento (CE) n.º 1882/2003.
+> ([^35^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0034)) JO L 281 de 23.11.1995, p. 31. Directiva alterada pelo Regulamento (CE) n.º 1882/2003.
 
-> ([^35^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0035)) JO L 145 de 31.5.2001, p. 43.
+> ([^36^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0035)) JO L 145 de 31.5.2001, p. 43.
 
-> ([^36^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0036)) JO L 224 de 18.8.1990, p. 19. Decisão com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 806/2003.
+> ([^37^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0036)) JO L 224 de 18.8.1990, p. 19. Decisão com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 806/2003.
 
-> ([^37^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0037)) JO L 351 de 2.12.1989, p. 34.
+> ([^38^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0037)) JO L 351 de 2.12.1989, p. 34.
 
-> ([^38^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0038)) JO L 165 de 30.4.2004, p. 1.»
+> ([^39^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0038)) JO L 165 de 30.4.2004, p. 1.»
 
-> ([^39^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0039)) JO L 165 de 30.4.2004, p. 1.»
+> ([^40^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0039)) JO L 165 de 30.4.2004, p. 1.»
 
-> ([^40^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0040)) JO L 273 de 10.10.2002, p. 1.
+> ([^41^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0040)) JO L 273 de 10.10.2002, p. 1.
 
-> ([^41^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0041)) JO L 18 de 23.1.2003, p. 11.
+> ([^42^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0041)) JO L 18 de 23.1.2003, p. 11.
 
-> ([^42^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0042)) JO L 139 de 30.4.2004.»
+> ([^43^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0042)) JO L 139 de 30.4.2004.»
 
-> ([^43^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0043)) JO L 165 de30.4.2004, p. 1.
+> ([^44^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0043)) JO L 165 de30.4.2004, p. 1.
 
-> ([^44^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0044)) JO L 165 de 30.4.2004, p. 1.»
+> ([^45^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0044)) JO L 165 de 30.4.2004, p. 1.»
 
-> ([^45^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0045)) JO L 340 de 9.12.1976, p. 25.
+> ([^46^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0045)) JO L 340 de 9.12.1976, p. 25.
 
-> ([^46^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0046)) JO L 268 de 18.10.2003, p. 29. Regulamento alterado pelo Regulamento (CE) n.º 378/2005 da Comissão (JO L 59 de 5.3.2005, p. 8).
+> ([^47^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0046)) JO L 268 de 18.10.2003, p. 29.
 
-> ([^47^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0047)) JO L 268 de 18.10.2003, p. 1.
+> ([^48^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0047)) JO L 268 de 18.10.2003, p. 1.
 
-> ([^48^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0048)) JO L 316 de 1.12.2001, p. 5. Directiva alterada pelo Acto de Adesão de 2003.
+> ([^49^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0048)) JO L 316 de 1.12.2001, p. 5.
 
-> ([^49^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0049)) JO L 157 de 10.6.1992, p. 19. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 806/2003 (JO L 122 de 16.5.2003, p. 1).
+> ([^50^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0049)) JO L 157 de 10.6.1992, p. 19.
 
-> ([^50^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0050)) JO L 10 de 14.1.2006, p. 16.
+> ([^51^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0050)) JO L 10 de 14.1.2006, p. 16.
 
-> ([^51^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0051)) JO L 260 de 5.9.1992, p. 1. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 806/2003.
+> ([^52^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0051)) JO L 260 de 5.9.1992, p. 1.
 
-> ([^52^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0052)) JO L 62 de 15.3.1993, p. 69. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 806/2003.
+> ([^53^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0052)) JO L 62 de 15.3.1993, p. 69.
 
-> ([^53^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0053)) JO L 175 de 19.7.1993, p. 23. Directiva alterada pelo Acto de Adesão de 2003.
+> ([^54^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0053)) JO L 79 de 30.3.2000, p. 40.
 
-> ([^54^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0054)) JO L 332 de 30.12.1995, p. 33. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 806/2003.
+> ([^55^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0054)) JO L 327 de 22.12.2000, p. 74.
 
-> ([^55^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0055)) JO L 79 de 30.3.2000, p. 40. Decisão alterada pela Decisão 2003/60/CE da Comissão (JO L 23 de 28.1.2003, p. 30).
+> ([^56^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0055)) JO L 192 de 20.7.2002, p. 27.
 
-> ([^56^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0056)) JO L 327 de 22.12.2000, p. 74.
+> ([^57^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0056)) JO L 192 de 2.8.1996, p. 19.
 
-> ([^57^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0057)) JO L 192 de 20.7.2002, p. 27. Directiva alterada pelo Acto de Adesão de 2003.
+> ([^58^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0057)) JO L 306 de 22.11.2003, p. 1.
 
-> ([^58^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0058)) JO L 192 de 2.8.1996, p. 19.
+> ([^59^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0058)) JO L 155 de 12.7.1971, p. 13. Directiva com a última redacção que lhe foi dada pela Directiva 1999/27/CE da Comissão (JO L 118 de 6.5.1999, p. 36).
 
-> ([^59^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0059)) JO L 306 de 22.11.2003, p. 1. Directiva alterada pela Decisão 2005/615/CE da Comissão (JO L 213 de 18.8.2005, p. 14).
+> ([^60^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0059)) JO L 279 de 20.12.1971, p. 7. Directiva com a última redacção que lhe foi dada pela Directiva 98/64/CE da Comissão (JO L 257 de 19.9.1998, p. 14).
 
-> ([^60^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0060)) JO L 155 de 12.7.1971, p. 13. Directiva com a última redacção que lhe foi dada pela Directiva 1999/27/CE da Comissão (JO L 118 de 6.5.1999, p. 36).
+> ([^61^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0060)) JO L 123 de 29.5.1972, p. 6. Directiva com a última redacção que lhe foi dada pela Directiva 1999/79/CE da Comissão (JO L 209 de 7.8.1999, p. 23).
 
-> ([^61^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0061)) JO L 279 de 20.12.1971, p. 7. Directiva com a última redacção que lhe foi dada pela Directiva 98/64/CE da Comissão (JO L 257 de 19.9.1998, p. 14).
+> ([^62^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0061)) JO L 83 de 30.3.1973, p. 21. Directiva com a última redacção que lhe foi dada pela Directiva 1999/27/CE da Comissão (JO L 118 de 6.5.1999, p. 36).
 
-> ([^62^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0062)) JO L 123 de 29.5.1972, p. 6. Directiva com a última redacção que lhe foi dada pela Directiva 1999/79/CE da Comissão (JO L 209 de 7.8.1999, p. 23).
+> ([^63^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0062)) JO L 102 de 15.4.1976, p. 1.
 
-> ([^63^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0063)) JO L 83 de 30.3.1973, p. 21. Directiva com a última redacção que lhe foi dada pela Directiva 1999/27/CE da Comissão (JO L 118 de 6.5.1999, p. 36).
+> ([^64^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0063)) JO L 102 de 15.4.1976, p. 8. Directiva com a última redacção que lhe foi dada pela Directiva 94/14/CE da Comissão (JO L 94 de 13.4.1994, p. 30).
 
-> ([^64^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0064)) JO L 102 de 15.4.1976, p. 1.
+> ([^65^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0064)) JO L 206 de 29.7.1978 p. 43. Directiva com a última redacção que lhe foi dada pela Directiva 84/4/CEE da Comissão (JO L 15 de 18.1.1984, p. 28).
 
-> ([^65^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0065)) JO L 102 de 15.4.1976, p. 8. Directiva com a última redacção que lhe foi dada pela Directiva 94/14/CE da Comissão (JO L 94 de 13.4.1994, p. 30).
+> ([^66^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0065)) JO L 257 de 10.9.1981, p. 38.
 
-> ([^66^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0066)) JO L 206 de 29.7.1978 p. 43. Directiva com a última redacção que lhe foi dada pela Directiva 84/4/CEE da Comissão (JO L 15 de 18.1.1984, p. 28).
+> ([^67^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0066)) JO L 238 de 6.9.1984, p. 34.
 
-> ([^67^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0067)) JO L 257 de 10.9.1981, p. 38.
+> ([^68^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0067)) JO L 234 de 17.9.1993, p. 17.
 
-> ([^68^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0068)) JO L 238 de 6.9.1984, p. 34.
+> ([^69^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0068)) JO L 329 de 30.12.1993, p. 54.
 
-> ([^69^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0069)) JO L 234 de 17.9.1993, p. 17.
+> ([^70^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0069)) JO L 257 de 19.9.1998, p. 14.
 
-> ([^70^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0070)) JO L 329 de 30.12.1993, p. 54.
+> ([^71^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0070)) JO L 339 de 24.12.2003, p. 78.
 
-> ([^71^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0071)) JO L 257 de 19.9.1998, p. 14.
+> ([^72^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0071)) JO L 118 de 6.5.1999, p. 36.
 
-> ([^72^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0072)) JO L 339 de 24.12.2003, p. 78.
+> ([^73^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0072)) JO L 207 de 6.8.1999, p. 13.
 
-> ([^73^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0073)) JO L 118 de 6.5.1999, p. 36.
+> ([^74^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0073)) JO L 174 de 13.7.2000, p. 32.
 
-> ([^74^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0074)) JO L 207 de 6.8.1999, p. 13.
+> ([^75^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0074)) JO L 209 de 6.8.2002, p. 15.
 
-> ([^75^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0075)) JO L 174 de 13.7.2000, p. 32.
-
-> ([^76^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0076)) JO L 209 de 6.8.2002, p. 15.
-
-> ([^77^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#src.E0077)) JO L 261 de 24.9.1998, p. 32.
+> ([^76^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#src.E0075)) JO L 261 de 24.9.1998, p. 32.

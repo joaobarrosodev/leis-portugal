@@ -10,7 +10,7 @@ b) Na sua falta, outros métodos adequados para cumprir o objectivo pretendido o
 
 3. Os métodos de análise devem, sempre que possível, ser caracterizados pelos critérios adequados enunciados no anexo III.
 
-As medidas de execução a seguir enunciadas podem ser estabelecidas pela Comissão:
+4. As medidas de execução a seguir enunciadas podem ser estabelecidas pela Comissão:
 
 a) Os métodos de amostragem e de análise, incluindo os métodos de confirmação ou de referência a utilizar em caso de litígio,
 

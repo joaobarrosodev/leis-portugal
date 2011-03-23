@@ -1,6 +1,6 @@
 ###### Artigo 30.º — Certificação oficial
 
-Sem prejuízo dos requisitos relativos à certificação oficial adoptados para fins de saúde animal ou de bem-estar dos animais, podem ser adoptados pela Comissão requisitos:
+1. Sem prejuízo dos requisitos relativos à certificação oficial adoptados para fins de saúde animal ou de bem-estar dos animais, podem ser adoptados pela Comissão requisitos:
 
 a) Às condições em que é exigida a certificação oficial;
 
