@@ -30,6 +30,8 @@
 
 [Artigo 14.º — Financiamento](artigo-0014.md)
 
+[Artigo 14.º-A — Reforço da linha de crédito](artigo-0014-a.md)
+
 [Artigo 15.º — Inelegibilidade no âmbito do Decreto-Lei n.º 74/2009, de 31 de Março](artigo-0015.md)
 
 [Artigo 16.º — Alteração ao Decreto-Lei n.º 74/2009, de 31 de Março](artigo-0016.md)
