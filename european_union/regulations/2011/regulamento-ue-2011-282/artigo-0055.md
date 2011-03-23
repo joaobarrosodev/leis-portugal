@@ -1,0 +1,5 @@
+###### Artigo 55.º
+
+Para as operações a que se refere o artigo 262.º da Directiva 2006/112/CE, os sujeitos passivos aos quais tenha sido atribuído um número individual de identificação IVA nos termos do artigo 214.º da referida directiva e as pessoas colectivas que não sejam sujeitos passivos registadas para efeitos do IVA são obrigados a comunicar, quando actuem nessa qualidade, o seu número de identificação IVA aos respectivos fornecedores de bens ou prestadores de serviços logo que disponham desse número.
+
+Os sujeitos passivos a que se refere a alínea b) do n.º 1 do artigo 3.º da Directiva 2006/112/CE que beneficiem da não tributação das suas aquisições intracomunitárias de bens nos termos do primeiro parágrafo do artigo 4.º do presente regulamento não são obrigados a comunicar o seu número individual de identificação IVA aos respectivos fornecedores de bens quando lhes tenha sido atribuído um número de identificação IVA nos termos das alíneas d) ou e) do n.º 1 do artigo 214.º da referida directiva.

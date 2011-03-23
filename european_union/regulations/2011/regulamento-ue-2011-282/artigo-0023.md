@@ -1,0 +1,5 @@
+###### Artigo 23.º
+
+1. A partir de 1 de Janeiro de 2013, quando, nos termos do primeiro parágrafo do n.º 2 do artigo 56.º da Directiva 2006/112/CE, uma prestação de serviços for tributável no lugar onde o destinatário está estabelecido ou, na falta de estabelecimento, no lugar onde o mesmo tem domicílio ou residência habitual, o prestador deve determinar esse lugar com base na informação factual prestada pelo destinatário e verificar essa informação através de medidas de segurança comerciais normais, tais como as relativas aos controlos de identidade ou de pagamento.
+
+2. Quando, nos termos dos artigos 58.º e 59.º da Directiva 2006/112/CE, uma prestação de serviços for tributável no lugar onde o destinatário está estabelecido ou, na falta de estabelecimento, no lugar onde o mesmo tem domicílio ou residência habitual, o prestador deve determinar esse lugar com base na informação factual prestada pelo destinatário e verificar essa informação através de medidas de segurança comerciais normais, tais como as relativas aos controlos de identidade ou de pagamento.

@@ -1,0 +1,5 @@
+###### Artigo 58.º
+
+Se, no decurso de um trimestre civil, um sujeito passivo não estabelecido que utilize o regime especial dos serviços prestados por via electrónica referido nos artigos 357.º a 369.º da Directiva 2006/112/CE preencher pelo menos um dos critérios de exclusão definidos no artigo 363.º da referida directiva, o Estado-Membro de identificação exclui esse sujeito passivo do regime especial. Neste caso, o sujeito passivo não estabelecido pode posteriormente, em qualquer momento durante o trimestre, ser excluído do benefício do regime especial.
+
+No que respeita aos serviços prestados por via electrónica antes da data de exclusão mas durante o trimestre civil em que a mesma ocorreu, o sujeito passivo não estabelecido apresenta, para a totalidade do trimestre, uma declaração de IVA nos termos do artigo 364.º da Directiva 2006/112/CE. A obrigação de apresentar a referida declaração não tem qualquer efeito sobre a eventual obrigação de estar registado para efeitos de IVA num Estado-Membro em conformidade com as disposições gerais aplicáveis.
