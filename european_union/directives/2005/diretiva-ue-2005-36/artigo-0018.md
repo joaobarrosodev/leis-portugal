@@ -6,7 +6,7 @@ a) Durante cinco anos consecutivos por conta própria ou como dirigente de empre
 
 b) Durante três anos consecutivos por conta própria ou como dirigente de empresa, desde que o beneficiário prove que, para exercer a actividade em questão, recebeu uma formação prévia de pelo menos três anos, sancionada por um certificado reconhecido por esse Estado-Membro ou considerado plenamente válido por um organismo profissional competente; ou
 
-cl) Durante quatro anos consecutivos por conta própria ou como dirigente de empresa, desde que o beneficiário prove que, para exercer a actividade em questão, recebeu uma formação prévia de pelo menos dois anos, sancionada por um certificado reconhecido por esse Estado-Membro ou considerado plenamente válido por um organismo profissional competente; ou
+c) Durante quatro anos consecutivos por conta própria ou como dirigente de empresa, desde que o beneficiário prove que, para exercer a actividade em questão, recebeu uma formação prévia de pelo menos dois anos, sancionada por um certificado reconhecido por esse Estado-Membro ou considerado plenamente válido por um organismo profissional competente; ou
 
 d) Durante três anos consecutivos por conta própria ou como dirigente de empresa, desde que o beneficiário prove que exerceu a actividade em questão por conta de outrem durante, pelo menos, cinco anos; ou
 

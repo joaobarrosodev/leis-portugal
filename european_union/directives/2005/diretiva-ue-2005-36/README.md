@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-08-21 | REGULAMENTO (CE) N. o 755/2008 |
 | 2008-12-11 | REGULAMENTO (CE) N. o 1137/2008 |
 | 2009-04-27 | REGULAMENTO (CE) N. o 279/2009 |
+| 2011-03-24 | Regulamento (UE) n. o 213/2011 |

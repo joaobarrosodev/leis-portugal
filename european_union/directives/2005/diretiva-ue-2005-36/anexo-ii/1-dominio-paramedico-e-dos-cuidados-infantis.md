@@ -6,7 +6,7 @@ na Alemanha:
 
 — enfermeiro/a puericultor/a e em saúde infantil e pediátrica («Gesundheits- und Kinderkrankenpfleger/in»)
 
-— fisioterapeuta [«Krankengymnast(in)/Physiotherapeut(in)»] ([^28^](http://publications.europa.eu/resource/cellar/2a496cfc-f4cc-479e-8f06-7b43bf0e91a0.0017.03/DOC_1#E0028))
+— fisioterapeuta [«Krankengymnast(in)/Physiotherapeut(in)»] ([^30^](http://publications.europa.eu/resource/cellar/1597ed99-6935-49b4-bc54-0ed0a1b8e76d.0018.03/DOC_1#E0028))
 
 — terapeuta do trabalho/ergoterapeuta («Beschäftigungs- und Arbeitstherapeut/Ergotherapeut»)
 
@@ -155,6 +155,28 @@ que corresponde a um ciclo de estudos e de formação com uma duração total de
 — educador(a) («Erzieher»)
 
 que correspondem a um ciclo de esudos e de formação com uma duração total de 13 anos, incluindo cinco anos de formação profissional numa escola especializada, sancionados por um exame
+
+— formação específica para enfermeiros pediátricos e especializados no tratamento de adolescentes («Sonderausbildung in der Kinder- und Jugendlichenpflege»),
+
+— formação específica para enfermeiros psiquiátricos («Sonderausbildung in der psychiatrischen Gesundheits- und Krankenpflege»),
+
+— formação específica para enfermeiros em cuidados intensivos («Sonderausbildung in der Intensivpflege»),
+
+— formação específica para enfermeiros em cuidados intensivos pediátricos («Sonderausbildung in der Kinderintensivpflege»),
+
+— formação específica para enfermeiros em anestesiologia («Sonderausbildung in der Anästhesiepflege»),
+
+— formação específica para enfermeiros em terapias de substituição renal («Sonderausbildung in der Pflege bei Nierenersatztherapie»),
+
+— formação específica para enfermeiros em cirurgia («Sonderausbildung in der Pflege im Operationsbereich»),
+
+— formação específica em higiene hospitalar («Sonderausbildung in der Krankenhaushygiene»),
+
+— formação específica para pessoal docente de enfermagem («Sonderausbildung für Lehraufgaben in der Gesundheits- und Krankenpflege»),
+
+— formação específica para pessoal de gestão de enfermagem («Sonderausbildung für Führungsaufgaben in der Gesundheits- und Krankenpflege»),
+
+que correspondem a ciclos de estudos e de formação com uma duração mínima total de treze anos e seis meses a catorze anos, incluindo pelo menos dez anos de ensino escolar geral e três anos de formação de base numa escola pública superior de enfermagem e seis a doze meses de formação específica numa área de especialização, ensino ou gestão.
 
 na Eslováquia:
 
