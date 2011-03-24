@@ -78,4 +78,8 @@ aa) «Zonas protegidas» as zonas definidas na alínea jjj) do artigo 4.º da Le
 
 ab) «Zonas vulneráveis a nitratos de origem agrícola» as áreas que drenam para as águas identificadas nos termos do artigo 4.º do Decreto-Lei n.º 235/97, de 3 de Setembro, alterado pelo Decreto-Lei n.º 68/99, de 11 de Março, nas quais se pratiquem actividades agrícolas susceptíveis de contribuir para a poluição das mesmas.
 
-2 - Para efeitos da definição constante da alínea v) do número anterior, as estações de tratamento de águas residuais (ETAR) não são consideradas unidades técnicas de efluentes pecuários.
+2 - Para efeitos da definição constante da alínea v) do número anterior as estações de tratamento de águas residuais (ETAR) não são consideradas unidades técnicas de efluentes pecuários, sem prejuízo do disposto no número seguinte.
+
+3 - Em situações excepcionais, enquadradas em soluções colectivas de gestão de efluentes pecuários, existentes ao abrigo de protocolos ou acordos assinados entre entidades do sector directamente envolvidas no desenvolvimento da solução final e o Estado, podem considerar-se, a título provisório e excepcional, como unidade técnica de efluentes pecuários as soluções técnicas provisórias de gestão de efluentes pecuários previstas nos referidos protocolos ou acordos.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 114-A/2011 - Diário da República n.º 58/2011, 1º Suplemento, Série I de 2011-03-23](https://diariodarepublica.pt/dr/detalhe/portaria/114-a-2011-403303), em vigor a partir de 2011-03-24

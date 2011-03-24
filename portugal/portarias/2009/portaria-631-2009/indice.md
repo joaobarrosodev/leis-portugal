@@ -20,6 +20,8 @@
 
 [Artigo 6.º — Licenciamento](artigo-0006.md)
 
+[Artigo 6.º-A — Condições especiais de licenciamento](artigo-0006-a.md)
+
 [Artigo 7.º — Aprovação e funcionamento das unidades técnicas, de compostagem e de biogás de efluentes pecuários](artigo-0007.md)
 
 ### Capítulo IV — Valorização agrícola dos efluentes pecuários e dos fertilizantes orgânicos deles derivados ou que contenham SPOAT
@@ -43,6 +45,8 @@
 [Artigo 15.º — Processos de licenciamento pendentes](artigo-0015.md)
 
 [Artigo 16.º — Entrada em vigor](artigo-0016.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Armazenamento de efluentes pecuários](anexo-i/anexo.md)
 
