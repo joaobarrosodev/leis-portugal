@@ -1,8 +1,8 @@
 ###### Artigo 5.º — Condições de participação
 
-1 - A participação no EUROMILHÕES processa-se pela inscrição das apostas em bilhetes de modelo adoptado pelo Departamento de Jogos da Santa Casa da Misericórdia de Lisboa, através de apostas aleatórias ou da plataforma de acesso multicanal, aprovada pelo Decreto-Lei n.º 282/2003, de 8 de Novembro, e pelo pagamento do preço correspondente.
+1 - A participação no EUROMILHÕES processa-se pela inscrição das apostas em bilhetes de modelo adoptado pelo Departamento de Jogos da Santa Casa da Misericórdia de Lisboa ou pela escolha de números ou de apostas aleatórias, através da plataforma de acesso multicanal, aprovada pelo Decreto-Lei n.º 282/2003, de 8 de Novembro, e pelo pagamento do preço correspondente.
 
-2 - As apostas e o respectivo preço podem ser entregues directamente ao Departamento de Jogos da Santa Casa da Misericórdia de Lisboa ou a mediadores por este autorizados, nos termos do Regulamento dos Mediadores, aprovado pela Portaria n.º 313/2004, de 23 de Março.
+2 - As apostas e o respectivo preço podem ser entregues directamente ao Departamento de Jogos da Santa Casa da Misericórdia de Lisboa ou aos mediadores por este autorizados, nos termos do regulamento dos mediadores dos jogos sociais do Estado, aprovado pela Portaria n.º 313/2004, de 23 de Março.
 
 3 - Os mediadores são mandatários dos concorrentes.
 
@@ -33,3 +33,5 @@ l) Prazos de caducidade.
 5 - A participação no EUROMILHÕES implica a adesão às normas constantes do respectivo regulamento.
 
 6 - No verso dos bilhetes de participação no EUROMILHÕES deverá constar um extracto das suas normas essenciais, nos termos do n.º 4.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 44/2011 - Diário da República n.º 59/2011, Série I de 2011-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2011-278879), em vigor a partir de 2011-03-25

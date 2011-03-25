@@ -35,3 +35,5 @@
 [Artigo 16.º — Alteração ao Decreto-Lei n.º 64/95, de 7 de Abril](artigo-0016.md)
 
 [Artigo 17.º — Entrada em vigor](artigo-0017.md)
+
+[Assinatura](assinatura.md)

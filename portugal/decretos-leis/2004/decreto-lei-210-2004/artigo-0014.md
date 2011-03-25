@@ -1,9 +1,11 @@
 ###### Artigo 14.º — Processo e competência contra-ordenacional
 
-1 - Compete à direcção do Departamento de Jogos, no âmbito das suas atribuições, a apreciação e aplicação de coimas ou outras sanções acessórias dos processos de contra-ordenação que vierem a ser instaurados com vista à aplicação das penalidades previstas no presente decreto-lei.
+1 - Compete ao Departamento de Jogos da Santa Casa da Misericórdia de Lisboa a apreciação e a aplicação de coimas e de sanções acessórias dos processos de contra-ordenação que sejam instaurados no âmbito do presente decreto-lei.
 
-2 - A instrução dos processos segue o disposto no Decreto-Lei n.º 433/82, de 27 de Outubro, na redacção dada pelo Decreto-Lei n.º 356/89, de 17 de Outubro e pelo Decreto-Lei n.º 244/95, de 14 de Setembro, e compete ao Departamento de Jogos da Santa Casa da Misericórdia de Lisboa.
+2 - A instrução dos processos segue o disposto no Decreto-Lei n.º 433/82, de 27 de Outubro, alterado pelos Decretos-Leis n.os 356/89, de 17 de Outubro, 244/95, de 14 de Setembro, e 323/2001, de 17 de Dezembro, e pela Lei n.º 109/2001, de 24 de Dezembro, e compete ao Departamento de Jogos da Santa Casa da Misericórdia de Lisboa.
 
 3 - O produto das coimas e da venda dos bens e valores apreendidos integrará o resultado líquido da exploração do EUROMILHÕES, ainda que cobrado em juízo.
 
 4 - O pagamento da coima aplicada será efectuado ao Departamento de Jogos da Santa Casa da Misericórdia de Lisboa.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 44/2011 - Diário da República n.º 59/2011, Série I de 2011-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2011-278879), em vigor a partir de 2011-03-25

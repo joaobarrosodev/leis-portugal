@@ -1,3 +1,5 @@
 ###### Artigo 3.º — Lei reguladora da exploração do jogo
 
-A exploração do EUROMILHÕES rege-se pelo presente diploma, pelo Decreto-Lei n.º 433/82, de 27 de Outubro, na redacção dada pelo Decreto-Lei n.º 356/89, de 17 de Outubro, e pelos Decretos-Leis n.os 244/95, de 14 de Setembro, 84/85, de 28 de Março, 322/91, de 26 de Agosto, na redacção dada pelo Decreto-Lei n.º 469/99, de 6 de Novembro, e 282/2003, de 8 de Novembro, pela Portaria n.º 313/2004, de 23 de Março, e pela portaria a que se refere o n.º 2 do artigo 2.º
+A exploração do EUROMILHÕES rege-se pelo presente diploma, pelo Decreto-Lei n.º 433/82, de 27 de Outubro, alterado pelos Decretos-Leis n.os 356/89, de 17 de Outubro, 244/95, de 14 de Setembro, e 323/2001, de 17 de Dezembro, e pela Lei n.º 109/2001, de 24 de Dezembro, e pelos Decretos-Leis n.os 84/85, de 28 de Março, 282/2003, de 8 de Novembro, e 235/2008, de 3 de Dezembro, pelo regulamento dos mediadores dos jogos sociais do Estado, aprovado pela Portaria n.º 313/2004, de 23 de Março, e pelo regulamento do jogo previsto no n.º 2 do artigo 2.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 44/2011 - Diário da República n.º 59/2011, Série I de 2011-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2011-278879), em vigor a partir de 2011-03-25

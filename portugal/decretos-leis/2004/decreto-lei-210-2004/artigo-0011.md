@@ -6,10 +6,14 @@ a) A promoção, organização ou exploração, independentemente dos meios util
 
 b) A realização, independentemente dos meios utilizados, nomeadamente o electrónico, de sorteios publicitários ou promocionais de instituições, bens ou serviços, de qualquer espécie, que habilitem a um prémio em dinheiro ou coisa com valor económico superior a (euro) 25, explorados sob a forma de rifas numeradas ou outros sorteios de números sobre os resultados dos sorteios do EUROMILHÕES, ou sob a forma de bilhetes, que atribuam imediatamente o direito a um prémio ou à possibilidade de ganhar um prémio com base nesse sorteio;
 
-c) A introdução, a venda e ou a distribuição, independentemente dos meios utilizados, nomeadamente o electrónico, no território nacional, dos suportes de participação no jogo EUROMILHÕES de outro Estado; a angariação de apostas para o referido jogo, ainda que em bilhetes diferentes dos permitidos nos Estados a que respeitem, bem como a publicidade ou qualquer outra forma de prestação de serviços relativa à exploração de jogos estrangeiros similares, incluindo a divulgação regular e periódica dos resultados dos sorteios respectivos;
+c) A introdução, a venda e ou a distribuição, independentemente dos meios utilizados, nomeadamente o electrónico, no território nacional, dos suportes de participação no jogo EUROMILHÕES de outro Estado;
 
-d) A participação, independentemente dos meios utilizados, nomeadamente o electrónico, em concursos de apostas mútuas ou sorteios idênticos, com violação do regime de exclusivo estabelecido no artigo 1.º, cuja exploração seja punível nos termos das alíneas a) e b);
+d) A angariação de apostas para o jogo EUROMILHÕES, ainda que em bilhetes diferentes dos permitidos nos Estados a que respeitem, bem como a publicidade ou qualquer outra forma de prestação de serviços relativa à exploração de jogos estrangeiros similares, incluindo a divulgação regular e periódica dos resultados dos sorteios respectivos;
 
-e) A participação, a partir do território nacional, em concursos de apostas mútuas do tipo EUROMILHÕES ou sorteios similares estrangeiros, cuja exploração seja punível nos termos da alínea c).
+e) A participação, independentemente dos meios utilizados, nomeadamente o electrónico, em concursos de apostas mútuas ou sorteios idênticos, com violação do regime de exclusivo estabelecido no artigo 1.º, cuja exploração seja punível nos termos das alíneas a) e b);
+
+f) A participação, a partir do território nacional, em concursos de apostas mútuas do tipo EUROMILHÕES ou sorteios similares estrangeiros, cuja exploração seja punível nos termos das alíneas c) e d).
 
 2 - A tentativa e a negligência são puníveis.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 44/2011 - Diário da República n.º 59/2011, Série I de 2011-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2011-278879), em vigor a partir de 2011-03-25
