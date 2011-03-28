@@ -2,7 +2,9 @@
 
 (ver quadro no documento original)
 
-O trabalho a desenvolver pelos alunos integrará, obrigatoriamente, actividades experimentais e actividades de pesquisa adequadas à natureza das diferentes áreas ou disciplinas, nomeadamente no ensino das ciências.
+O trabalho a desenvolver pelos alunos integra, obrigatoriamente, actividades experimentais e actividades de pesquisa adequadas à natureza das diferentes áreas, nomeadamente no ensino das ciências.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 18/2011 - Diário da República n.º 23/2011, Série I de 2011-02-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2011-280496), produz efeitos a partir de 2011-09-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 209/2002 - Diário da República n.º 240/2002, Série I-A de 2002-10-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2002-432450), em vigor a partir de 2002-10-18
 

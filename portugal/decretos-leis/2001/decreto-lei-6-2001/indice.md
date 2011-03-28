@@ -16,6 +16,8 @@
 
 [Artigo 5.º — Organização](artigo-0005.md)
 
+[Artigo 5.º-A — Estudo acompanhado](artigo-0005-a.md)
+
 [Artigo 6.º — Formações transdisciplinares](artigo-0006.md)
 
 [Artigo 7.º — Línguas estrangeiras](artigo-0007.md)
