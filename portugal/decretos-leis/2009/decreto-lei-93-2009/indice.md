@@ -16,6 +16,8 @@
 
 ### Capítulo II — Sistema de Atribuição de Produtos de Apoio
 
+[Artigo 6.º — Composição](artigo-0006.md)
+
 #### Secção I — Da prescrição
 
 [Artigo 7.º — Entidades prescritoras](artigo-0007.md)
@@ -38,6 +40,10 @@
 
 [Artigo 14.º — Base de dados](artigo-0014.md)
 
+[Artigo 14.º-A — Regime transitório](artigo-0014-a.md)
+
 ### Capítulo III — Disposição final
 
 [Artigo 15.º — Entrada em vigor](artigo-0015.md)
+
+[Assinatura](assinatura.md)
