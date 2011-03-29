@@ -15,3 +15,5 @@
 [Artigo 6.º — Regulamentação](artigo-0006.md)
 
 [Artigo 7.º — Produção de efeitos](artigo-0007.md)
+
+[Assinatura](assinatura.md)
