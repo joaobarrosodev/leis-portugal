@@ -152,6 +152,10 @@
 
 [Artigo 57.º — Destino da receita das coimas](artigo-0057.md)
 
+[Artigo 57.º-A — Contra-ordenações ambientais](artigo-0057-a.md)
+
+[Artigo 57.º-B — Sanções acessórias e apreensão cautelar](artigo-0057-b.md)
+
 ### Capítulo IX — Taxas
 
 [Artigo 58.º — Taxas e despesas de controlo](artigo-0058.md)

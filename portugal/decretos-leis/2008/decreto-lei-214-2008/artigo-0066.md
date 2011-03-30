@@ -1,6 +1,6 @@
 ###### Artigo 66.º — Período transitório
 
-1 - As actividades pecuárias já licenciadas ou autorizadas ao abrigo da legislação anterior devem promover junto da entidade coordenadora, até 31 de Março de 2011, a actualização dos registos das explorações e solicitar a reclassificação das suas actividades pecuárias, com a actualização do cadastro de acordo com as disposições do presente decreto-lei e das respectivas portarias.
+1 - As actividades pecuárias já licenciadas ou autorizadas ao abrigo da legislação anterior devem promover junto da entidade coordenadora, até 31 de Dezembro de 2011, a actualização dos registos das explorações e solicitar a reclassificação das suas actividades pecuárias, com a actualização do cadastro de acordo com as disposições do presente decreto-lei e das respectivas portarias.
 
 2 - De forma complementar, as actividades pecuárias já licenciadas ou autorizadas devem promover as necessárias adaptações até ao prazo fixado para o seu reexame, tendo em consideração os prazos previstos no artigo 45.º, após a emissão da licença ou título da actividade pecuária prevista no presente decreto-lei, sem prejuízo de assegurar a adaptação da actividade pecuária ao cumprimento das normas regulamentares e de gestão dos efluentes pecuários no prazo de 18 meses a contar do termo do prazo estabelecido no número anterior.
 
@@ -11,6 +11,10 @@
 5 - Uma licença ou um título de exploração, comprovativo da reclassificação da actividade pecuária, é atribuído após decisão de instrução favorável do processo.
 
 6 - A reclassificação das actividades pecuárias prevista neste artigo não tem custos para o seu titular caso seja solicitada e instruída favoravelmente no prazo previsto no n.º 1, sem prejuízo da aplicação das taxas das licenças ou títulos complementares que sejam solicitados.
+
+7 - O prazo previsto no n.º 1 não prejudica a obrigatoriedade de cumprimento do disposto no artigo 10.º da Portaria n.º 631/2009, de 9 de Junho.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 45/2011 - Diário da República n.º 60/2011, Série I de 2011-03-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2011-277655), em vigor a partir de 2011-03-30, produz efeitos a partir de 2011-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 78/2010 - Diário da República n.º 122/2010, Série I de 2010-06-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2010-334894), em vigor a partir de 2010-06-30
 

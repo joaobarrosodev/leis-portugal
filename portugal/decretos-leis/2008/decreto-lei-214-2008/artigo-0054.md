@@ -26,8 +26,12 @@ l) A inobservância do disposto no artigo 66.º relativamente ao período transi
 
 m) A inobservância do disposto no artigo 67.º e 73.º relativamente ao regime excepcional de regularização, para as explorações já existentes à data de publicação do presente decreto-lei;
 
-n) O incumprimento das normas constantes das portarias referidas no artigo 4.º
+n) O incumprimento das normas constantes da portaria referida no n.º 2 do artigo 4.º;
+
+o) O incumprimento das normas constantes da portaria referida no n.º 3 do artigo 4.º, com excepção das normas cuja violação constitua uma contra-ordenação ambiental nos termos dos artigos 57.º-A e 57.º-B.
 
 2 - No caso de as infracções serem praticadas por titular de actividade pecuária enquadrada na classe 1, os valores mínimos das coimas referidas no número anterior são agravadas para o dobro.
 
 3 - A negligência é punível, sendo os limites máximos e mínimos das coimas reduzidos a metade.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 45/2011 - Diário da República n.º 60/2011, Série I de 2011-03-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2011-277655), em vigor a partir de 2011-03-30, produz efeitos a partir de 2011-01-01
