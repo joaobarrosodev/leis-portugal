@@ -62,13 +62,13 @@
 
 [Assinatura](assinatura.md)
 
-[Anexo I](anexo-i/anexo.md)
+[Anexo I — Definições, símbolos e abreviaturas, marcações dos motores, especificações e ensaios, especificação das avaliações da conformidade da produção, parâmetros de definição da família de motores e escolha do motor precursor.](anexo-i/anexo.md)
 
 [Anexo II — Ficha de informações n.º ...](anexo-ii/anexo.md)
 
 [Anexo III — Método de ensaio](anexo-iii/anexo.md)
 
-[Anexo IV](anexo-iv/anexo.md)
+[Anexo IV — Características técnicas do combustível de referência prescrito para os ensaios de homologação e para verificar a conformidade da produção](anexo-iv/anexo.md)
 
 [Anexo V — Sistema de análise e de recolha de amostras](anexo-v/anexo.md)
 

@@ -1,35 +1,31 @@
-## Anexo IV
+## Anexo IV — Características técnicas do combustível de referência prescrito para os ensaios de homologação e para verificar a conformidade da produção
 
-Características técnicas do combustivel de referência prescrito para os ensaios de homologação e para verificar a conformidade da produção.
+1 - Combustível de referência para as máquinas móveis não rodoviárias com motores de ignição por compressão homologados para satisfazer os valores - limite das fases i e ii (1) e para os motores a utilizar em embarcações de navegação interior.
 
-1 - Combustível de referência para as máquinas móveis não rodoviárias com motores de ignição por compressão homologados para satisfazer os valores - limite das fases I e II (ver nota 1) e para os motores a utilizar em embarcações de navegação interior.
+(ver documento original)
 
-(ver quadro no documento original)
+(1) Se for necessário calcular o rendimento térmico de um motor ou veículo, o poder calorífico do combustível pode ser calculado a partir da seguinte fórmula:
 
-(nota 1) Se for necessário calcular o rendimento térmico de um motor ou veículo, o poder calorifico do combustível pode ser calculado a partir da seguinte fórmula:
-
-Energia específica (valor calorifico) ; (líquido) em MJ/kg = (46,423 - - 8,792 . d(elevado a 2) + 3,17 . d) x [1 - (x + y + s)] + 9,42 . s - 2,499 . x
+Energia específica (valor calorífico); (líquido) em MJ/kg = (46,423 - 8,792. d(elevado a 2) + 3,17. d) x [1 - (x + y + s)] + 9,42. s - 2,499. x
 
 em que:
 
-d: densidade a 288 K (15% C),
+d: densidade a 288 K (15 % C),
 
-x: proporção, em massa, de água (% dividida por 100),
+x: proporção, em massa, de água ( % dividida por 100),
 
-y: proporção, em massa, de cinzas (% dividida por 100),
+y: proporção, em massa, de cinzas ( % dividida por 100),
 
-s: proporção, em massa, de enxofre (% dividida por 100).
+s: proporção, em massa, de enxofre ( % dividida por 100).
 
-(ver notas referentes ao quadro no documento original)
+(ver documento original)
 
-(11) Todas as características e valores-limite do combustível devem ser mantidos em análise à luz das tendências dos mercados.
+2 - Combustível de referência para as máquinas móveis não rodoviárias com motores de ignição por compressão homologados para satisfazer os valores-limite da fase iii-A.
 
-(ver nota referentes ao quadro no documento original)
+(ver documento original)
 
-2 - Combustível de referência para as máquinas móveis não rodoviárias com motores de ignição por compressão homologados para satisfazer os valores-limite da fase III-A
+3 - Combustível de referência para as máquinas móveis não rodoviárias com motores de ignição por compressão homologados para satisfazer os valores-limite das fases iii-B e iv.
 
-(ver quadro no documento original)
+(ver documento original)
 
-3 - Combustível de referência para as máquinas móveis não rodoviárias com motores de ignição por compressão homologados para satisfazer os valores-limite das fases III-B e IV.
-
-(ver quadro no documento original)
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 46/2011 - Diário da República n.º 63/2011, Série I de 2011-03-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2011-277604), em vigor a partir de 2011-03-31
