@@ -13,3 +13,5 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º e do n.º 5 do artigo 112.º
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 40/2004 - Diário da República n.º 49/2004, Série I-A de 2004-02-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2004-568316), em vigor a partir de 2004-02-28
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 33/2005 - Diário da República n.º 32/2005, Série I-A de 2005-02-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2005-604193), em vigor a partir de 2005-07-27
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 33/2008 - Diário da República n.º 39/2008, Série I de 2008-02-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2008-247718), em vigor a partir de 2008-02-15

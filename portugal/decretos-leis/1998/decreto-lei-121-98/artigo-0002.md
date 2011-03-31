@@ -6,7 +6,7 @@ a) «Conservantes» as substâncias que prolongam a durabilidade dos géneros al
 
 b) «Antioxidantes» as substâncias que prolongam a durabilidade dos géneros alimentícios, protegendo-os contra a deterioração causada pela oxidação, tal como a rancidez das gorduras e as alterações de cor;
 
-c) «Agentes de transporte», incluindo os solventes de transporte, as substâncias utilizadas para dissolver, diluir, dispersar ou de outro modo modificar fisicamente um aditivo alimentar sem alterar a sua função tecnológica e sem que eles próprios exerçam quaisquer efeitos tecnológicos, a fim de facilitar o respectivo manuseamento, aplicação ou utilização;
+c) 'Agentes de transporte', incluindo os solventes de transporte, as substâncias utilizadas para dissolver, diluir, dispersar ou de outro modo modificar fisicamente um aditivo alimentar ou aroma sem alterar a sua função (e sem que eles próprios exerçam qualquer efeito tecnológico), a fim de facilitar o respectivo manuseamento, aplicação ou utilização;
 
 d) «Acidificantes» as substâncias que aumentam a acidez dos géneros alimentícios e ou lhes conferem um sabor acre;
 
@@ -53,6 +53,8 @@ z) «Espessantes» as substâncias que aumentam a viscosidade dos géneros alime
 3 - A expressão «quantum satis», constante nos anexos ao presente diploma, significa que não é especificado qualquer teor máximo, sendo, no entanto, os aditivos utilizados de acordo com as boas práticas de fabrico, em quantidade não superior à necessária para a obtenção do resultado pretendido e desde que não induzam em erro o consumidor.
 
 4 - Na acepção do presente diploma, a expressão «não preparados» significa que não foram submetidos a tratamento de que resulte uma alteração substancial do estado original dos géneros alimentícios, que podem, no entanto, ter sido, por exemplo, divididos, separados, cortados em fatias, desossados, picados, pelados, desbastados, descascados, triturados, cortados, limpos, aparados, ultracongelados ou congelados, refrigerados, moídos ou descorticados, e embalados ou não.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 33/2008 - Diário da República n.º 39/2008, Série I de 2008-02-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2008-247718), em vigor a partir de 2008-02-15
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 33/2005 - Diário da República n.º 32/2005, Série I-A de 2005-02-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2005-604193), em vigor a partir de 2005-07-27
 
