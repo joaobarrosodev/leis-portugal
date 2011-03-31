@@ -6,6 +6,8 @@
 
 a) 60% para o Estado;
 
-b) 30% para a IGAE;
+b) 30 % para a ASAE;
 
 c) 10% para a DGE.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 46/2011 - Diário da República n.º 63/2011, Série I de 2011-03-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2011-277604), em vigor a partir de 2011-03-31

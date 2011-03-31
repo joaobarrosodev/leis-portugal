@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2006-02-27 | Decreto-Lei n.º 47/2006 |
 | 2007-08-24 | Decreto-Lei n.º 302/2007 |
+| 2011-03-31 | Decreto-Lei n.º 46/2011 |

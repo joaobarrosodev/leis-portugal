@@ -14,19 +14,21 @@ e) Máquinas de corte portáteis dotadas de um motor de combustão interna - equ
 
 f) Motores de máquinas não portáteis da classe SN:3 dotados de veio horizontal, ou seja, exclusivamente motores não portáteis da classe SN:3 dotados de um veio horizontal, com uma potência igual ou superior 2,5 kW, e que são principalmente utilizados para fins industriais específicos, incluindo escarificadores, máquinas de cortar bobinas, arejadores de relva e geradores.
 
-2 - A aplicação dos requisitos previstos no n.º 3 do artigo 7.º e no n.º 1 do artigo 8.º é adiada por três anos no caso de pequenos fabricantes de motores, exceptuando-se os motores das classes indicadas na alínea a) do n.º 3 do artigo 7.º, cujo limite termina, respectivamente, em 1 de Agosto de 2007 e em 1 de Fevereiro de 2008.
+2 - Sem prejuízo do número anterior, é concedida uma prorrogação do período de isenção até 31 de Julho de 2013, na categoria de máquinas com uma pega na parte superior, para as máquinas portáteis de cortar sebes e as motosserras para a manutenção de árvores com uma pega na parte superior, para uso profissional e funcionando em posições múltiplas, equipadas de motores das classes SH:2 e SH:3.
 
-3 - No caso de pequenas famílias de motores até uma produção máxima de 25000 unidades e desde que as diversas famílias de motores em causa tenham diferentes cilindradas, a aplicação dos requisitos previstos no n.º 3 do artigo 7.º e no n.º 1 do artigo 8.º é substituída pela aplicação dos correspondentes requisitos da fase I.
+3 - A aplicação dos requisitos previstos no n.º 3 do artigo 7.º e no n.º 1 do artigo 8.º é adiada por três anos no caso de pequenos fabricantes de motores, exceptuando-se os motores das classes indicadas na alínea a) do n.º 3 do artigo 7.º, cujo limite termina, respectivamente, em 1 de Agosto de 2007 e em 1 de Fevereiro de 2008.
 
-4 - Não se aplicam as disposições do n.º 1 do artigo 8.º:
+4 - No caso de pequenas famílias de motores até uma produção máxima de 25000 unidades e desde que as diversas famílias de motores em causa tenham diferentes cilindradas, a aplicação dos requisitos previstos no n.º 3 do artigo 7.º e no n.º 1 do artigo 8.º é substituída pela aplicação dos correspondentes requisitos da fase I.
+
+5 - Não se aplicam as disposições do n.º 1 do artigo 8.º:
 
 a) Aos motores para uso das Forças Armadas;
 
 b) Aos motores que tenham sido isentos nos termos dos números seguintes.
 
-5 - Um motor de substituição deve satisfazer os valores limite que o motor a substituir satisfazia quando colocado originalmente no mercado, devendo a indicação «Motor de substituição» ser aposta numa etiqueta ligada ao motor ou inserida no manual do utilizador.
+6 - Um motor de substituição deve satisfazer os valores limite que o motor a substituir satisfazia quando colocado originalmente no mercado, devendo a indicação «Motor de substituição» ser aposta numa etiqueta ligada ao motor ou inserida no manual do utilizador.
 
-6 - A pedido do fabricante, a DGE pode isentar da aplicação das disposições do n.º 1 do artigo 8.º:
+7 - A pedido do fabricante, a DGE pode isentar da aplicação das disposições do n.º 1 do artigo 8.º:
 
 a) Os motores de fim de série ainda armazenados;
 
@@ -34,7 +36,7 @@ b) Os motores instalados em máquinas móveis não rodoviárias ainda armazenada
 
 c) Os motores que não tenham sido objecto de homologação, desde que tenham sido armazenados em território nacional.
 
-7 - O pedido do fabricante referido no n.º 6 deve:
+8 - O pedido do fabricante referido no n.º 6 deve:
 
 a) Ser apresentado antes da data limite aplicável;
 
@@ -42,14 +44,16 @@ b) Incluir uma lista, nos termos da alínea a) do n.º 5 do artigo 5.º, dos mot
 
 c) Especificar as razões técnicas e económicas que fundamentam o pedido.
 
-8 - Os motores para os quais seja apresentado um pedido nos termos dos n.os 6 e 7 devem:
+9 - Os motores para os quais seja apresentado um pedido nos termos dos n.os 6 e 7 devem:
 
 a) Estar em conformidade com um tipo ou família de motores para os quais a homologação já não seja válida ou que não tenham necessitado de homologação;
 
 b) Ter sido armazenados em território da União Europeia dentro do prazo aplicável.
 
-9 - Em cada ano, o número máximo de motores novos, de um ou mais tipos, colocados no mercado e abrangidos pela isenção referida no n.º 6 não deve exceder 10% do total dos motores novos de todos os tipos em questão colocados no mercado durante o ano anterior.
+10 - Em cada ano, o número máximo de motores novos, de um ou mais tipos, colocados no mercado e abrangidos pela isenção referida no n.º 6 não deve exceder 10% do total dos motores novos de todos os tipos em questão colocados no mercado durante o ano anterior.
 
-10 - O regime de isenção previsto nos n.os 6, 7 e 8 fica limitado a um período de 12 meses a contar da data em que os motores ficam sujeitos a este regime.
+11 - O regime de isenção previsto nos n.os 6, 7 e 8 fica limitado a um período de 12 meses a contar da data em que os motores ficam sujeitos a este regime.
 
-11 - A DGE emite para cada motor isento nos termos dos n.os 6 a 10 um certificado de conformidade em que se faz uma anotação especial relativa à isenção.
+12 - A DGE emite para cada motor isento nos termos dos n.os 6 a 10 um certificado de conformidade em que se faz uma anotação especial relativa à isenção.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 46/2011 - Diário da República n.º 63/2011, Série I de 2011-03-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2011-277604), em vigor a partir de 2011-03-31
