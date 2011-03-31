@@ -10,7 +10,17 @@
 
 [Artigo 3.º — Meios humanos, técnicos e materiais](artigo-0003.md)
 
-[Artigo 4.º — Comunicação dos titulares dos órgãos sociais e de participações qualificadas](artigo-0004.md)
+[Artigo 4.º — Comunicação relativa a membros dos órgãos de administração e fiscalização](artigo-0004.md)
+
+[Artigo 4.º-A — Aquisição e aumento de participações qualificadas](artigo-0004-a.md)
+
+[Artigo 4.º-B — Diminuição de participação qualificada](artigo-0004-b.md)
+
+[Artigo 4.º-C — Participações indirectas](artigo-0004-c.md)
+
+[Artigo 4.º-D — Apresentação de esclarecimentos e informações complementares](artigo-0004-d.md)
+
+[Artigo 4.º-E — Dispensa de apresentação de elementos de informação](artigo-0004-e.md)
 
 ### Capítulo II — Regras Prudenciais
 
@@ -48,10 +58,34 @@
 
 [Anexo II — Fundos próprios](anexo-ii/anexo.md)
 
-[Anexo III — Modelo A - Informação mensal](anexo-iii/anexo.md)
+[Anexo III — Questionário sobre qualificação profissional e idoneidade dos membros dos órgãos de administração e fiscalização](anexo-iii/anexo.md)
 
-[Modelo A - Informação mensal](anexo-iii/modelo-a-informacao-mensal.md)
+## Anexo IV — Informações Gerais
 
-[Modelo B - Ficheiros informáticos](anexo-iii/modelo-b-ficheiros-informaticos.md)
+> Alterado pelo/a Artigo 9.º do/a [Regulamento da CMVM n.º 1/2011 - Diário da República n.º 63/2011, Série II de 2011-03-30](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/1-2011-3464264), em vigor a partir de 2011-03-31.
 
-[Anexo IV — Informação mensal de fundos de garantia](anexo-iv/anexo.md)
+#### Secção I — Informação sobre o proposto adquirente
+
+> Aditado pelo/a Artigo 9.º do/a [Regulamento da CMVM n.º 1/2011 - Diário da República n.º 63/2011, Série II de 2011-03-30](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/1-2011-3464264), em vigor a partir de 2011-03-31.
+
+[A - Pessoas singulares](anexo-iv/a-pessoas-singulares.md)
+
+[B - Pessoas colectivas](anexo-iv/b-pessoas-colectivas.md)
+
+[Secção II — Informação sobre a aquisição](anexo-iv/seccao-ii.md)
+
+[Secção III — Informação sobre o financiamento da aquisição](anexo-iv/seccao-iii.md)
+
+## Anexo V — Informação adicional relacionada com a relevância da participação qualificada
+
+> Aditado pelo/a Artigo 9.º do/a [Regulamento da CMVM n.º 1/2011 - Diário da República n.º 63/2011, Série II de 2011-03-30](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/1-2011-3464264), em vigor a partir de 2011-03-31.
+
+[Secção I — Participação qualificada com alteração de controlo](anexo-v/seccao-i.md)
+
+[Secção II — Participação qualificada sem alteração no controlo](anexo-v/seccao-ii.md)
+
+[A - Participação qualificada inferior a 20 %](anexo-v/a-participacao-qualificada-inferior-a-20.md)
+
+[B - Participação qualificada entre 20 % e 50 %](anexo-v/b-participacao-qualificada-entre-20-e-50.md)
+
+[Anexo VI — Declaração](anexo-vi/anexo.md)

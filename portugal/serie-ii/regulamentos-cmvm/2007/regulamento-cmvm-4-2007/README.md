@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2007-12-11 | Regulamento da CMVM n.º 4/2007 |
 | 2009-01-14 | Regulamento da CMVM n.º 6/2008 - 2.ª Série |
+| 2011-03-31 | Regulamento da CMVM n.º 1/2011 - 2.ª Série |
