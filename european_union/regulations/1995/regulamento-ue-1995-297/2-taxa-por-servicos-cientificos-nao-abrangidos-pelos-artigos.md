@@ -2,14 +2,14 @@
 
 Aplica-se uma taxa por serviços científicos sempre que seja feito um pedido de parecer ou aconselhamento científico por um comité científico e esse pedido não estiver abrangido pelos artigos 3.º a 7.º nem pelo n.º 1 do artigo 8.º. Incluem-se nesta categoria as avaliações de medicamentos tradicionais à base de plantas, os pareceres sobre medicamentos para uso compassivo, as consultas sobre substâncias auxiliares, incluindo os derivados do sangue, incorporadas em dispositivos médicos, bem como qualquer avaliação de ficheiros principais do plasma e de ficheiros principais dos antigénios das vacinas.
 
-No que respeita aos medicamentos para uso humano, a taxa é de [**►M6**](http://publications.europa.eu/resource/celex/32010R0261) 254 100 EUR**◄**.
+No que respeita aos medicamentos para uso humano, a taxa é de [**►M7**](http://publications.europa.eu/resource/celex/32011R0301) 259 400 EUR**◄**.
 
-No que respeita aos medicamentos veterinários, a taxa é de [**►M6**](http://publications.europa.eu/resource/celex/32010R0261) 127 100 EUR**◄**.
+No que respeita aos medicamentos veterinários, a taxa é de [**►M7**](http://publications.europa.eu/resource/celex/32011R0301) 129 800 EUR**◄**.
 
 O artigo 3.º do presente regulamento aplica-se a qualquer parecer científico para avaliação de medicamentos para uso humano destinados a serem exclusivamente introduzidos em mercados fora da Comunidade, nos termos do artigo 58.º do Regulamento (CE) n.º 726/2004.
 
-Em derrogação ao segundo parágrafo, a determinados pareceres ou serviços científicos relativos a medicamentos para uso humano, aplica-se uma taxa por serviços científicos reduzida de um montante situado [**►M6**](http://publications.europa.eu/resource/celex/32010R0261) entre 2 700 e 219 000 EUR**◄**.
+Em derrogação ao segundo parágrafo, a determinados pareceres ou serviços científicos relativos a medicamentos para uso humano, aplica-se uma taxa por serviços científicos reduzida de um montante situado [**►M7**](http://publications.europa.eu/resource/celex/32011R0301) entre 2 800 e 223 600 EUR**◄**.
 
-Em derrogação ao terceiro parágrafo, a determinados pareceres ou serviços científicos relativos a medicamentos veterinários, aplica-se uma taxa por serviços científicos reduzida de um montante situado entre 2 500 e [**►M6**](http://publications.europa.eu/resource/celex/32010R0261) 109 600 EUR**◄**.
+Em derrogação ao terceiro parágrafo, a determinados pareceres ou serviços científicos relativos a medicamentos veterinários, aplica-se uma taxa por serviços científicos reduzida de um montante situado entre [**►M7**](http://publications.europa.eu/resource/celex/32011R0301) entre 2 800 e 111 900 EUR**◄**.
 
 Os pareceres ou serviços científicos referidos nos quinto e sexto parágrafos serão incluídos numa lista a elaborar em conformidade com o n.º 2 do artigo 11.º
