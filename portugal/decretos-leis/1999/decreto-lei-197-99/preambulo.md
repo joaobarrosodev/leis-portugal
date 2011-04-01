@@ -70,6 +70,8 @@ Assim:
 
 No uso da autorização legislativa concedida pelo artigo 20.º da Lei n.º 87-B/98, de 31 de Dezembro, e nos termos das alíneas a) e b) do n.º 1 do artigo 198.º da Constituição, o Governo decreta, para valer como lei geral da República, o seguinte:
 
+> Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 40/2011 - Diário da República n.º 57/2011, Série I de 2011-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2011-278762), em vigor a partir de 2011-04-01
+
 > Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
 
 > Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 1/2005 - Diário da República n.º 2/2005, Série I-A de 2005-01-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2005-457213), em vigor a partir de 2005-01-19

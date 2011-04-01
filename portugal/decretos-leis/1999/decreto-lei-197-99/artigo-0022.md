@@ -23,3 +23,5 @@ c) Seja devidamente declarado que no projecto de orçamento aplicável foi inscr
 6 - No caso da entidade adjudicante ser uma das referidas nas alíneas d) ou e) do artigo 2.º, a portaria a que se refere o n.º 1 é substituída por autorização do respectivo órgão deliberativo.
 
 7 - Podem ser excepcionados do disposto no presente artigo determinado tipo de contratos que se revelem imprescindíveis ao funcionamento das entidades referidas no artigo 2.º e que sejam incompatíveis com as regras relativas às despesas plurianuais, mediante despacho conjunto do Ministro das Finanças e do ministro da tutela.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 40/2011 - Diário da República n.º 57/2011, Série I de 2011-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2011-278762), em vigor a partir de 2011-04-01
