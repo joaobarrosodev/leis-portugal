@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-12-01 | REGULAMENTO (CE) N. o 823/2009 |
 | 2010-01-15 | REGULAMENTO (UE) N. o 17/2010 |
 | 2010-04-29 | REGULAMENTO (UE) N. o 361/2010 |
+| 2011-04-01 | Regulamento de Execução (UE) n. o 436/2011 |
