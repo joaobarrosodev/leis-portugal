@@ -1,0 +1,21 @@
+###### Artigo 13.º — Deveres dos importadores
+
+1. Os importadores só podem colocar no mercado da União produtos de construção que cumpram os requisitos aplicáveis previstos no presente regulamento.
+
+2. Antes de colocarem um produto de construção no mercado, os importadores devem certificar-se de que o fabricante procedeu à avaliação e verificação da regularidade do desempenho. Os importadores devem certificar-se de que o fabricante elaborou a documentação técnica referida no segundo parágrafo do n.º 1 do artigo 11.º e fez a declaração de desempenho nos termos do artigos 4.º e 6.º. Devem igualmente assegurar que, quando tal seja exigido, o produto ostente a marcação CE e seja acompanhado pelos documentos exigidos e o fabricante cumpra os requisitos previstos nos n.^os^ 4 e 5 do artigo 11.º
+
+Caso um importador considere ou tenha motivos para crer que o produto de construção não está conforme com a declaração de desempenho ou não cumpre qualquer outro requisito aplicável do presente regulamento, não pode colocar o produto de construção no mercado enquanto o mesmo não tiver sido posto em conformidade com a declaração de desempenho que o acompanha e não cumprir os outros requisitos aplicáveis previstos no presente regulamento, ou enquanto a declaração de desempenho não tiver sido corrigida. Além disso, se o produto de construção constituir um risco, o importador deve informar desse facto o fabricante e as autoridades de fiscalização do mercado.
+
+3. Os importadores devem indicar o seu nome, a sua designação comercial ou a sua marca comercial registada e o seu endereço de contacto no produto de construção, ou, se tal não for possível, na embalagem ou num documento que acompanhe o produto.
+
+4. Ao disponibilizarem um produto de construção no mercado, os importadores devem assegurar que o produto seja acompanhado por instruções e informações de segurança numa língua determinada pelo Estado-Membro em causa, facilmente compreensível pelos utilizadores.
+
+5. Enquanto um produto de construção estiver sob a sua responsabilidade, os importadores devem assegurar que as condições de armazenamento e de transporte não prejudiquem a sua conformidade com a declaração de desempenho nem o cumprimento dos outros requisitos aplicáveis previstos no presente regulamento.
+
+6. Sempre que tal seja adequado para assegurar a precisão, a fiabilidade e a estabilidade do desempenho declarado de um produto de construção, os importadores devem realizar ensaios por amostragem dos produtos de construção colocados ou disponibilizados no mercado, devem investigar e, se necessário, manter um registo das reclamações, dos produtos não conformes e dos produtos recolhidos, e devem manter os distribuidores informados de todas estas acções de controlo.
+
+7. Os importadores que considerem ou tenham motivos para crer que um produto de construção que colocaram no mercado não está conforme com a declaração de desempenho ou não cumpre qualquer outro requisito aplicável previsto no presente regulamento, devem tomar imediatamente as medidas correctivas necessárias para assegurar a conformidade do produto de construção ou, se for caso disso, para o retirar ou recolher. Além disso, se o produto constituir um risco, os importadores devem informar imediatamente desse facto as autoridades nacionais competentes dos Estados-Membros em que disponibilizaram o produto de construção, prestando-lhes informações detalhadas, sobretudo no que se refere à não conformidade e às medidas correctivas aplicadas.
+
+8. Durante o período referido no n.º 2 do artigo 11.º, os importadores devem manter uma cópia da declaração de desempenho à disposição das autoridades de fiscalização do mercado e assegurar que a documentação técnica seja facultada a essas autoridades, mediante pedido.
+
+9. Mediante pedido fundamentado de uma autoridade nacional competente, os importadores devem facultar-lhe toda a informação e documentação necessárias para demonstrar a conformidade do produto de construção com a declaração de desempenho e o cumprimento dos outros requisitos aplicáveis previstos no presente regulamento, numa língua que essa autoridade possa compreender facilmente. Devem ainda cooperar com a referida autoridade, a pedido desta, em qualquer acção destinada a eliminar os riscos provocados pelos produtos de construção que tenham colocado no mercado.
