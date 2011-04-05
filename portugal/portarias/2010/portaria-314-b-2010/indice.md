@@ -60,7 +60,9 @@
 
 [Artigo 18.º — Veículos de matrícula estrangeira](artigo-0018.md)
 
-[Artigo 18.º-A — Descontos e isenções de taxas de portagem](artigo-0018-a.md)
+[Artigo 18.º-A — Veículos em regime de aluguer sem condutor](artigo-0018-a.md)
+
+[Artigo 18.º-B](artigo-0018-b.md)
 
 ### Capítulo VI — Requisitos de segurança
 

@@ -4,9 +4,9 @@
 
 a) Custos administrativos de pagamento da taxa de portagem:
 
-i) Com adesão à opção prevista no n.º 12 do artigo 18.º - (euro) 0,25 por cada taxa de portagem em dívida;
+i) Com adesão à opção prevista nas alíneas a) e b) do n.º 13 do artigo 18.º - (euro) 0,25 por cada taxa de portagem em dívida;
 
-ii) Com adesão ao sistema de pós-pagamento da taxa de portagem - (euro) 0,25 por cada taxa de portagem em dívida, com um limite máximo de (euro) 2 por cada acto de pagamento;
+ii) Com adesão ao sistema de pós-pagamento da taxa de portagem ou à opção prevista na alínea c) do n.º 13 do artigo 18.º - (euro) 0,25 por cada taxa de portagem em dívida, com um limite máximo de (euro) 2 por cada acto de pagamento;
 
 b) Custos administrativos de pagamento da taxa de portagem em caso de contra-ordenação, os quais são devidos cumulativamente, consoante o momento do pagamento:
 
@@ -27,6 +27,8 @@ iv) Pagamento da taxa de portagem após o Instituto das Infra-Estruturas Rodovi�
 5 - O valor monetário dos custos administrativos referidos nos números anteriores está sujeito a actualização anual pelo índice de preços no consumidor, sem habitação, publicado pelo Instituto Nacional de Estatística.
 
 6 - Ao valor monetário dos custos administrativos referidos nos números anteriores acresce o imposto sobre o valor acrescentado à taxa legal em vigor.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 135-A/2011 - Diário da República n.º 66/2011, 1º Suplemento, Série I de 2011-04-04](https://diariodarepublica.pt/dr/detalhe/portaria/135-a-2011-319371), em vigor a partir de 2011-04-05
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 1296-A/2010 - Diário da República n.º 244/2010, 1º Suplemento, Série I de 2010-12-20](https://diariodarepublica.pt/dr/detalhe/portaria/1296-a-2010-555262), em vigor a partir de 2010-12-21
 
