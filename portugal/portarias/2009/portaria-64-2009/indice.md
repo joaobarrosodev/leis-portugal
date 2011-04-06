@@ -31,3 +31,5 @@
 [Artigo 14.º — Pagamento de serviços](artigo-0014.md)
 
 [Artigo 15.º — Inspecções às entidades credenciadas](artigo-0015.md)
+
+[Assinatura](assinatura.md)
