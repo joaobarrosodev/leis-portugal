@@ -4,13 +4,13 @@
 | --- | --- | --- |
 |  | 1. Ceres |  |
 | 1001 90 10 | *Triticum spelta* L. | 14,37 |
-| 1006 10 10 | *Oryza sativa* L. [(^1^)](http://publications.europa.eu/resource/cellar/80029755-ebb2-4eaf-b146-4aa1cefbcd5f.0018.03/DOC_1#E0046) |  |
+| 1006 10 10 | *Oryza sativa* L. [(^1^)](http://publications.europa.eu/resource/cellar/9ed7cc1b-593e-4f16-85d3-428d1d79373d.0018.04/DOC_1#E0046) |  |
 | — variedades de grãos longos com um comprimento superior a 6,0 milímetros e com uma relação comprimento/largura superior ou igual a 3 | 17,27 |  |
 | — outras variedades de grãos com um comprimento superior, inferior ou igual a 6,0milímetros e com uma relação comprimento/largura inferior a 3. | 14,85 |  |
 |  | 2. Oleagineae |  |
 | ex120400 10 | *Linum usitatissimum* L. (fibre flax) | 28,38 |
 | ex120400 10 | *Linum usitatissimum* L. (linseed) | 22,46 |
-| ex120799 10 | *Cannabis sativa* L. [(^2^)](http://publications.europa.eu/resource/cellar/80029755-ebb2-4eaf-b146-4aa1cefbcd5f.0018.03/DOC_1#E0047) (variedades com um teor em tetrahidrocanabinol não superior a 0,2 %) | 20,53 |
+| ex120799 10 | *Cannabis sativa* L. [(^2^)](http://publications.europa.eu/resource/cellar/9ed7cc1b-593e-4f16-85d3-428d1d79373d.0018.04/DOC_1#E0047) (variedades com um teor em tetrahidrocanabinol não superior a 0,2 %) | 20,53 |
 |  | 3. Gramineae |  |
 | ex120929 10 | *Agrostis canina* L. | 75,95 |
 | ex120929 10 | *Agrostis gigantea* Roth. | 75,95 |
@@ -48,4 +48,4 @@
 | ex071350 10 | *Vicia faba* L. (partim) (favarola) | 0 |
 | ex120929 10 | *Vicia sativa* L. | 30,67 |
 | ex120929 10 | *Vicia villosa* Roth. | 24,03 |
-| (^1^)A medição dos grãos é efectuada em arroz branqueado de acordo com o seguinte método:a) colheita de uma amostra representativa do lote; b) seleccionar, na amostra, os grãos inteiros, incluindo os imaturos; c) efectuar duas medições que incidam em 100 grãos cada e calcular a média; d) determinar o resultado em mm, arredondando a uma casa decimal. (^2^)O teor de tetrahidrocanabinol (THC) de uma variedade é determinado por análise de uma amostra de peso constante. O peso de THC relativamente ao peso da amostra não deve ser superior a 0,2 % para efeitos da concessão da ajuda. A amostra em questão é composta do terço superior de um número representativo de plantas colhidas aleatoriamente no final da sua floração e às quais tenham sido retirados os caules e as sementes. |  |  |
+| (^1^) A medição dos grãos é efectuada em arroz branqueado de acordo com o seguinte método:a) colheita de uma amostra representativa do lote; b) seleccionar, na amostra, os grãos inteiros, incluindo os imaturos; c) efectuar duas medições que incidam em 100 grãos cada e calcular a média; d) determinar o resultado em mm, arredondando a uma casa decimal. (^2^) O teor de tetrahidrocanabinol (THC) de uma variedade é determinado por análise de uma amostra de peso constante. O peso de THC relativamente ao peso da amostra não deve ser superior a 0,2 % para efeitos da concessão da ajuda. A amostra em questão é composta do terço superior de um número representativo de plantas colhidas aleatoriamente no final da sua floração e às quais tenham sido retirados os caules e as sementes. |  |  |
