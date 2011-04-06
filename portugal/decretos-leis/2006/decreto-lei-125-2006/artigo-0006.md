@@ -10,7 +10,7 @@ c) Opção por pacto ou acto constitutivo de modelo aprovado pelo director-geral
 
 d) Preenchimento electrónico dos elementos necessários à apresentação da declaração de início de actividade para efeitos fiscais;
 
-e) Caso ainda não haja sido efectuado, os sócios devem declarar, sob sua responsabilidade, que o depósito das entradas em dinheiro é realizado no prazo de cinco dias úteis a contar da disponibilização de prova gratuita do registo da constituição da sociedade prevista na alínea b) do n.º 3 do artigo 12.º;
+e) Caso ainda não haja sido efectuado, os sócios devem declarar, sob sua responsabilidade, que o depósito das entradas em dinheiro é realizado no prazo de cinco dias úteis a contar da disponibilização de prova gratuita do registo de constituição da sociedade prevista na alínea b) do n.º 3 do artigo 12.º ou, nos casos e termos em que a lei o permite, que as respectivas entradas em dinheiro são entregues nos cofres da sociedade, até ao final do primeiro exercício económico;
 
 f) Pagamento, através de meios electrónicos, dos encargos que se mostrem devidos.
 
@@ -29,6 +29,8 @@ c) No caso de se tratar de sociedade cujo capital seja realizado com recurso a e
 5 - Uma vez iniciado o procedimento ou aprovada a firma nos termos da parte final da alínea a) do n.º 1, o pedido online deve ser submetido pelos interessados no prazo máximo de vinte e quatro horas.
 
 6 - Todos os documentos entregues através de sítio na Internet, desde que tenham sido correctamente digitalizados e sejam integralmente apreensíveis, têm o mesmo valor probatório dos originais.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 33/2011 - Diário da República n.º 46/2011, Série I de 2011-03-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2011-279421), em vigor a partir de 2011-04-06
 
 > Alterado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 247-B/2008 - Diário da República n.º 251/2008, 1º Suplemento, Série I de 2008-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-b-2008-487360), em vigor a partir de 2008-12-31
 
