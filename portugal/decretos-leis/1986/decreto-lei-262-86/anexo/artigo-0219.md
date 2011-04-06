@@ -4,7 +4,7 @@
 
 2 - Em caso de divisão de quotas ou de aumento de capital, a cada sócio só pode caber uma nova quota. Na última hipótese, todavia, podem ser atribuídas ao sócio tantas quotas quantas as que já possuía.
 
-3 - Os valores nominais das quotas podem ser diversos, mas nenhum pode ser inferior a 100 euros, salvo quando a lei o permitir.
+3 - Os valores nominais das quotas podem ser diversos, mas nenhum pode ser inferior a (euro) 1.
 
 4 - A quota primitiva de um sócio e as que posteriormente adquirir são independentes. O titular pode, porém, unificá-las, desde que estejam integralmente liberadas e lhes não correspondam, segundo o contrato de sociedade, direitos e obrigações diversos.
 
@@ -13,6 +13,8 @@
 6 - A medida dos direitos e obrigações inerentes a cada quota determina-se segundo a proporção entre o valor nominal desta e o do capital, salvo se por força da lei ou do contrato houver de ser diversa.
 
 7 - Não podem ser emitidos títulos representativos de quotas.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 33/2011 - Diário da República n.º 46/2011, Série I de 2011-03-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2011-279421), em vigor a partir de 2011-04-06
 
 > Rectificado pelo/a [Declaração de Rectificação n.º 28-A/2006 - Diário da República n.º 102/2006, 1º Suplemento, Série I-A de 2006-05-26](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/28-a-2006-663705), em vigor a partir de 2006-06-30
 

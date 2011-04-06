@@ -534,7 +534,7 @@
 
 [Artigo 200.º — (Firma)](anexo/artigo-0200.md)
 
-[Artigo 201.º — (Montante do capital)](anexo/artigo-0201.md)
+[Artigo 201.º — Capital social livre](anexo/artigo-0201.md)
 
 ### Capítulo II — Obrigações e direitos dos sócios
 
