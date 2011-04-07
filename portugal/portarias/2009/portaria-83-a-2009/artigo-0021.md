@@ -16,6 +16,8 @@
 
 8 - A composição do júri pode ser alterada por motivos de força maior, devidamente fundamentados, nomeadamente em caso de falta de quórum.
 
-9 - No caso previsto no número anterior, a identificação do novo júri é publicitada pelos meios em que o tenha sido o procedimento concursal.
+9 - No caso previsto no número anterior, a identificação do novo júri é publicitada pelos meios previstos nas alíneas a), b) e c) do n.º 1 do artigo 19.º
 
 10 - O novo júri dá continuidade e assume integralmente todas as operações do procedimento já efectuadas.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 145-A/2011 - Diário da República n.º 68/2011, 1º Suplemento, Série I de 2011-04-06](https://diariodarepublica.pt/dr/detalhe/portaria/145-a-2011-515400), em vigor a partir de 2011-04-07

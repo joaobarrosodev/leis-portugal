@@ -20,7 +20,11 @@ b) Identificação do número de postos de trabalho a ocupar e da respectiva mod
 
 c) Identificação do local de trabalho onde as funções vão ser exercidas;
 
-d) Caracterização dos postos de trabalho, em conformidade com o estabelecido no mapa de pessoal aprovado, tendo em conta a atribuição, competência ou actividade a cumprir ou a executar, a carreira e categoria e, sendo a nomeação a modalidade da relação jurídica de emprego público a constituir, a posição remuneratória correspondente;
+d) Caracterização dos postos de trabalho, em conformidade com o estabelecido no mapa de pessoal aprovado, tendo em conta a atribuição, competência ou actividade a cumprir ou a executar, a carreira e categoria e:
+
+i) Não havendo lugar a negociação de posicionamento remuneratório, a posição remuneratória correspondente;
+
+ii) Havendo lugar a negociação de posicionamento remuneratório, a posição remuneratória de referência;
 
 e) Requisitos de admissão previstos no artigo 8.º da LVCR;
 
@@ -40,7 +44,7 @@ m) Forma e prazo de apresentação da candidatura;
 
 n) Local e endereço postal ou electrónico onde deve ser apresentada a candidatura;
 
-o) Métodos de selecção, incluindo a eventual identificação do requisito referido no n.º 2 do artigo 6.º, respectiva ponderação e sistema de valoração final, bem como as restantes indicações relativas aos métodos exigidas pela presente portaria;
+o) Métodos de selecção, incluindo a identificação da eventual utilização da faculdade conferida pelo n.º 4 do artigo 53.º da LVCR, respectiva ponderação e sistema de valoração final, bem como as restantes indicações relativas aos métodos exigidas pela presente portaria;
 
 p) Indicação da possibilidade de opção por métodos de selecção nos termos do n.º 2 do artigo 53.º da LVCR;
 
@@ -57,3 +61,5 @@ u) Identificação dos documentos exigidos para efeitos de admissão ou avaliaç
 v) Forma de publicitação da lista unitária de ordenação final dos candidatos.
 
 4 - A publicação por extracto deve mencionar a identificação da entidade que realiza o procedimento, o número e caracterização dos postos de trabalho a ocupar, identificando a carreira, categoria e área de formação académica ou profissional exigida, o prazo de candidatura, bem como a referência ao Diário da República onde se encontra a publicação integral.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 145-A/2011 - Diário da República n.º 68/2011, 1º Suplemento, Série I de 2011-04-06](https://diariodarepublica.pt/dr/detalhe/portaria/145-a-2011-515400), em vigor a partir de 2011-04-07

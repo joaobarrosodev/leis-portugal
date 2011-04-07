@@ -16,7 +16,11 @@ b) Na última fase do método, para os candidatos que o tenham completado, atrav
 
 6 - A entrevista profissional de selecção é avaliada segundo os níveis classificativos de Elevado, Bom, Suficiente, Reduzido e Insuficiente, aos quais correspondem, respectivamente, as classificações de 20, 16, 12, 8 e 4 valores.
 
-7 - Sempre que a entrevista profissional de selecção seja realizada pelo júri, a classificação a atribuir a cada parâmetro de avaliação resulta de votação nominal e por maioria, sendo o resultado final obtido através da média aritmética simples das classificações dos parâmetros a avaliar.
+7 - O resultado final da entrevista profissional de selecção determina-se da seguinte forma:
+
+a) Quando a entrevista seja realizada pelo júri, a classificação a atribuir a cada parâmetro de avaliação resulta de votação nominal e por maioria, sendo o resultado final obtido através da média aritmética simples das classificações dos parâmetros a avaliar;
+
+b) Quando a entrevista seja realizada pelos técnicos a que se refere a segunda parte do n.º 3 do artigo 13.º, a classificação final é obtida através da média aritmética simples das classificações dos parâmetros a avaliar.
 
 8 - A avaliação de competências por portfolio é expressa numa escala de 0 a 20 valores, com valoração até às centésimas.
 
@@ -29,3 +33,5 @@ b) Na última fase do método, para os candidatos que o tenham completado, atrav
 12 - Cada um dos métodos de selecção, bem como cada uma das fases que comportem, é eliminatório pela ordem enunciada na lei, quanto aos obrigatórios, e pela ordem constante na publicitação, quanto aos facultativos.
 
 13 - É excluído do procedimento o candidato que tenha obtido uma valoração inferior a 9,5 valores num dos métodos ou fases, não lhe sendo aplicado o método ou fase seguintes.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 145-A/2011 - Diário da República n.º 68/2011, 1º Suplemento, Série I de 2011-04-06](https://diariodarepublica.pt/dr/detalhe/portaria/145-a-2011-515400), em vigor a partir de 2011-04-07

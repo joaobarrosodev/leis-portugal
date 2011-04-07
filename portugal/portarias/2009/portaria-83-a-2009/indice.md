@@ -128,7 +128,7 @@
 
 [Artigo 50.º — Execução de decisão jurisdicional procedente](artigo-0050.md)
 
-[Artigo 51.º — Modelos de formulários](artigo-0051.md)
+[Artigo 51.º — Modelos de formulários e disposições regulamentares](artigo-0051.md)
 
 [Artigo 52.º — Aplicação no tempo](artigo-0052.md)
 
@@ -137,3 +137,5 @@
 [Artigo 54.º — Funcionamento transitório da ECCRC](artigo-0054.md)
 
 [Artigo 55.º — Entrada em vigor](artigo-0055.md)
+
+[Assinatura](assinatura.md)

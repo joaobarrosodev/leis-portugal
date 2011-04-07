@@ -12,4 +12,8 @@
 
 6 - As provas práticas e de simulação devem considerar parâmetros de avaliação tais como percepção e compreensão da tarefa, qualidade de realização, celeridade na execução e grau de conhecimentos técnicos demonstrados.
 
-7 - A bibliografia ou a legislação necessárias à preparação dos temas indicados na publicitação do procedimento é divulgada até 30 dias, contados continuamente, antes da realização da prova de conhecimentos.
+7 - Na realização das provas de conhecimentos colectivas, na forma escrita, deve ser garantido o anonimato para efeitos de correcção.
+
+8 - A bibliografia ou a legislação necessárias à preparação dos temas indicados na publicitação do procedimento é divulgada até 30 dias, contados continuamente, antes da realização da prova de conhecimentos.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 145-A/2011 - Diário da República n.º 68/2011, 1º Suplemento, Série I de 2011-04-06](https://diariodarepublica.pt/dr/detalhe/portaria/145-a-2011-515400), em vigor a partir de 2011-04-07

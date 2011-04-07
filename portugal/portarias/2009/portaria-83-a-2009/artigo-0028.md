@@ -16,14 +16,20 @@
 
 8 - Os documentos exigidos para efeitos de admissão ou avaliação dos candidatos são apresentados por via electrónica, quando expressamente previsto na publicitação, pessoalmente ou enviados por correio registado, com aviso de recepção, para o endereço postal do órgão ou serviço, até à data limite fixada na publicitação.
 
-9 - A não apresentação dos documentos exigidos, nos termos da presente portaria, determina:
+9 - A não apresentação dos documentos comprovativos da reunião dos requisitos legalmente exigidos determina:
 
-a) A exclusão do candidato do procedimento, quando, nos termos da publicitação, a falta desses documentos impossibilite a sua admissão ou avaliação;
+a) A exclusão do candidato do procedimento, quando a falta desses documentos impossibilite a sua admissão ou a avaliação;
 
 b) A impossibilidade de constituição da relação jurídica de emprego público, nos restantes casos.
 
 10 - O júri ou a entidade empregadora pública, conforme os casos, pode, por sua iniciativa ou a requerimento do candidato, conceder um prazo suplementar razoável para apresentação dos documentos exigidos quando seja de admitir que a sua não apresentação atempada se tenha devido a causas não imputáveis a dolo ou negligência do candidato.
 
-11 - A concessão do prazo referido no número anterior é obrigatória quando se trate de trabalhador colocado em situação de mobilidade especial cuja candidatura tenha sido apresentada apenas pela entidade gestora da mobilidade.
+11 - Sempre que se trate de trabalhador colocado em situação de mobilidade especial cuja candidatura tenha sido oficiosamente promovida pela entidade gestora da mobilidade deve observar-se o seguinte:
+
+a) É obrigatória a sua notificação, a efectuar nos termos do disposto no n.º 3 do artigo 30.º, para apresentação dos documentos exigíveis, em prazo suplementar não inferior a cinco dias úteis contados nos termos do disposto no n.º 1 do artigo 31.º;
+
+b) Não é exigível o preenchimento do formulário de candidatura e, aquando da candidatura ou no prazo suplementar a que se refere a alínea anterior, apenas é exigível a apresentação dos documentos indispensáveis à aplicação dos respectivos métodos de selecção, relegando-se para o momento da constituição da relação jurídica de emprego público, a que se refere a alínea b) do n.º 2 do artigo 25.º, a apresentação da restante documentação e ou comprovação da reunião dos requisitos legalmente exigidos.
 
 12 - A apresentação de documento falso determina a participação à entidade competente para efeitos de procedimento disciplinar e, ou, penal.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 145-A/2011 - Diário da República n.º 68/2011, 1º Suplemento, Série I de 2011-04-06](https://diariodarepublica.pt/dr/detalhe/portaria/145-a-2011-515400), em vigor a partir de 2011-04-07
