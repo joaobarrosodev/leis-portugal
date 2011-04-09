@@ -14,7 +14,7 @@
 
 [Artigo 4.º — Condições de exploração do empreendimento no regime de direito real de habitação periódica](artigo-0004.md)
 
-[Artigo 5.º — Autorização pela Direcção-Geral do Turismo](artigo-0005.md)
+[Artigo 5.º — Declaração de comunicação prévia](artigo-0005.md)
 
 #### Secção II — Constituição
 
@@ -24,7 +24,7 @@
 
 [Artigo 8.º — Registo](artigo-0008.md)
 
-[Artigo 9.º — Documento informativo](artigo-0009.md)
+[Artigo 9.º — Formulário normalizado de informação pré-contratual](artigo-0009.md)
 
 #### Secção III — Do certificado predial
 
@@ -38,6 +38,8 @@
 
 [Artigo 13.º — Documento complementar](artigo-0013.md)
 
+[Artigo 13.º-A — Dever especial de informação](artigo-0013-a.md)
+
 [Artigo 14.º — Sinal ou antecipação do pagamento](artigo-0014.md)
 
 [Artigo 15.º — Caução](artigo-0015.md)
@@ -46,7 +48,7 @@
 
 [Artigo 17.º — Contratos-promessa de transmissão de direitos reais de habitação periódica](artigo-0017.md)
 
-[Artigo 18.º — Requisitos](artigo-0018.md)
+[Artigo 18.º — Requisitos dos contratos-promessa de transmissão de direitos reais de habitação periódica](artigo-0018.md)
 
 [Artigo 19.º — Direito de resolução e caução](artigo-0019.md)
 
@@ -118,17 +120,25 @@
 
 [Artigo 47.º — Duração](artigo-0047.md)
 
+[Artigo 47.º-A — Formulário normalizado de informação pré-contratual](artigo-0047-a.md)
+
 [Artigo 48.º — Contrato de transmissão de direitos de habitação turística](artigo-0048.md)
 
 [Artigo 49.º — Direito de resolução](artigo-0049.md)
 
 [Artigo 50.º — Administração e conservação](artigo-0050.md)
 
+[Artigo 50.º-A — Pagamento escalonado](artigo-0050-a.md)
+
 [Artigo 51.º — Prestação periódica](artigo-0051.md)
 
 [Artigo 52.º — Cauções](artigo-0052.md)
 
-[Artigo 53.º — Remissão](artigo-0053.md)
+[Artigo 53.º — Extensão do regime](artigo-0053.md)
+
+[Artigo 53.º-B — Direitos de habitação turística em bens móveis](artigo-0053-b.md)
+
+[Artigo 53.º-A — Direitos de habitação turística em bens móveis](artigo-0053-a.md)
 
 ### Capítulo III — Das infracções e sua sanção
 
@@ -144,11 +154,15 @@
 
 [Artigo 59.º — Destino das coimas](artigo-0059.md)
 
-### Capítulo IV — Disposições finais e transitórias
-
 [Artigo 60.º — Aplicação no tempo e no espaço](artigo-0060.md)
 
+[Artigo 60.º-A — Informação ao consumidor e resolução extrajudicial de litígios](artigo-0060-a.md)
+
 [Artigo 61.º — Isenção de sisa](artigo-0061.md)
+
+[Artigo 61.º-A — Tramitação desmaterializada](artigo-0061-a.md)
+
+[Artigo 61.º-B — Cooperação administrativa](artigo-0061-b.md)
 
 [Artigo 62.º — Norma revogatória](artigo-0062.md)
 

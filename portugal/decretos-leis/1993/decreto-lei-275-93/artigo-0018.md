@@ -1,4 +1,4 @@
-###### Artigo 18.º — Requisitos
+###### Artigo 18.º — Requisitos dos contratos-promessa de transmissão de direitos reais de habitação periódica
 
 1 - Os contratos-promessa de alienação de direitos reais de habitação periódica em que o promitente-vendedor intervenha no exercício do comércio devem conter os seguintes elementos:
 
@@ -10,8 +10,10 @@ c) Os elementos constantes das alíneas c) a h), o) e q) a t) do n.º 2 do artig
 
 d) Os elementos constantes das alíneas a) e c) a f) do n.º 1 do artigo 11.º;
 
-e) Indicação expressa, aposta imediatamente antes da assinatura das partes, de que o promitente-adquirente do direito real de habitação periódica pode resolver o contrato, sem indicar o motivo e sem quaisquer encargos, no prazo de 10 dias úteis a contar da data de assinatura deste, por meio de carta registada, com aviso de recepção, enviada até ao termo daquele prazo.
+e) Indicação expressa, aposta imediatamente antes da assinatura das partes, de que o promitente-adquirente do direito real de habitação periódica pode resolver o contrato, sem indicar o motivo e sem quaisquer encargos, no prazo de 14 dias seguidos a contar da data de assinatura deste, enviada até ao termo daquele prazo.
 
-2 - É obrigatória a entrega ao promitente-adquirente do documento complementar previsto no n.º 2 do artigo 11.º e no artigo 13.º, observando-se, com as devidas adaptações, o disposto nos n.os 3 a 5 do artigo 11.º e nos n.os 2 e 3 do artigo 12.º
+2 - É obrigatória a entrega ao promitente-adquirente do documento complementar previsto no n.º 2 do artigo 11.º e no artigo 13.º, observando-se, com as devidas adaptações, o disposto nos n.os 3 a 5 do artigo 11.º e nos n.os 1 e 2 do artigo 13.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37/2011 - Diário da República n.º 49/2011, Série I de 2011-03-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2011-279446), em vigor a partir de 2011-04-09
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 180/99 - Diário da República n.º 119/1999, Série I-A de 1999-05-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/180-1999-321690), em vigor a partir de 1999-05-23

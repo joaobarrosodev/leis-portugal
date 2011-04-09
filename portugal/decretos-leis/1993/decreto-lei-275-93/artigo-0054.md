@@ -32,7 +32,7 @@ n) O incumprimento do disposto no n.º 5 do artigo 60.º
 
 a) A infracção ao disposto no n.º 3 do artigo 4.º;
 
-b) A infracção ao disposto nos n.os 1 e 2 do artigo 9.º;
+b) A infracção ao disposto nos n.os 1, 2 e 3 do artigo 9.º;
 
 c) A infracção ao disposto no n.º 2 do artigo 11.º;
 
@@ -46,13 +46,15 @@ g) A infracção ao disposto no n.º 1 do artigo 48.º, quando o vendedor tenha 
 
 h) A infracção ao disposto no n.º 2 do artigo 48.º;
 
-i) A infracção ao disposto no artigo 49.º;
+i) A violação dos direitos garantidos pelos n.os 1, 7 e 8 do artigo 16.º e pelo artigo 49.º;
 
 j) A infracção ao disposto no n.º 2 do artigo 50.º;
 
-l) O incumprimento do disposto no n.º 4 do artigo 60.º
+l) A infracção ao disposto nos n.os 1 a 4 do artigo 50.º-A.
 
 3 - A negligência e a tentativa são puníveis.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37/2011 - Diário da República n.º 49/2011, Série I de 2011-03-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2011-279446), em vigor a partir de 2011-04-09
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 22/2002 - Diário da República n.º 26/2002, Série I-A de 2002-01-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-2002-276449), em vigor a partir de 2002-02-01
 

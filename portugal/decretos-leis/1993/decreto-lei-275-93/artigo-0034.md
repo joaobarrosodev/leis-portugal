@@ -18,7 +18,7 @@ f) Deliberar sobre qualquer assunto do interesse dos titulares de direitos reais
 
 3 - A assembleia geral é convocada pela entidade responsável pela administração do empreendimento, salvo o disposto no n.º 5.
 
-4 - A assembleia geral deve ser convocada por carta registada, enviada pelo menos 30 dias antes da data prevista para a reunião, no 1.º trimestre de cada ano, para os efeitos, pelo menos, das matérias referidas nas alíneas b) a d) e f) do n.º 2.
+4 - A assembleia geral deve ser convocada por carta registada, ou por envio de e-mail com recibo de leitura para o endereço electrónico do titular do direito e publicação da convocatória no sítio da empresa na internet, pelo menos 30 dias antes da data prevista para a reunião, no 1.º trimestre de cada ano, para os efeitos, pelo menos, das matérias referidas nas alíneas b) a d) e f) do n.º 2.
 
 5 - A assembleia geral deve ser convocada pelo presidente sob proposta de titulares de direitos reais de habitação periódica que representem 5% dos votos correspndentes aos direitos transmitidos.
 
@@ -27,3 +27,5 @@ f) Deliberar sobre qualquer assunto do interesse dos titulares de direitos reais
 7 - A assembleia geral convocada nos termos do n.º 5 requer, para efeitos de deliberação em primeira convocatória, a presença de titulares de direitos que representem, pelo menos, um terço dos votos correspondentes aos direitos reais de habitação periódica constituídos.
 
 8 - O presidente da assembleia geral é eleito por dois anos renováveis.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37/2011 - Diário da República n.º 49/2011, Série I de 2011-03-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2011-279446), em vigor a partir de 2011-04-09

@@ -1,82 +1,26 @@
 ###### Artigo 4.º — Condições de exploração do empreendimento no regime de direito real de habitação periódica
 
-1 - A exploração de um empreendimento sujeito ao
+1 - A exploração de um empreendimento sujeito ao regime do direito real de habitação periódica requer que:
 
-regime do direito real de habitação periódica requer
+a) As unidades de alojamento, além de serem independentes, sejam distintas e isoladas entre si, com saída própria para uma parte comum do empreendimento ou para a via pública;
 
-que:
+b) Sobre pelo menos 30% das unidades de alojamento afectas à exploração turística, não sejam constituídos direitos reais de habitação periódica ou direitos de habitação turística, mantendo-se a exploração turística integrada da totalidade do empreendimento;
 
-a) As unidades de alojamento, além de serem independentes,
+c) O empreendimento turístico onde se situem as unidades de alojamento sujeitas ao regime de direitos reais de habitação periódica deve abranger a totalidade de um ou mais imóveis, excepto no caso dos hotéis-apartamentos e dos apartamentos
 
-sejam distintas e isoladas entre si,
-
-com saída própria para uma parte comum do
-
-empreendimento ou para a via pública;
-
-b) Sobre pelo menos 30% das unidades de alojamento
-
-afectas à exploração turística, não
-
-sejam constituídos direitos reais de habitação
-
-periódica ou direitos de habitação turística,
-
-mantendo-se a exploração turística integrada da
-
-totalidade do empreendimento;
-
-c) O empreendimento turístico onde se situem as
-
-unidades de alojamento sujeitas ao regime de
-
-direitos reais de habitação periódica deve abranger
-
-a totalidade de um ou mais imóveis, excepto
-
-no caso dos hotéis-apartamentos e dos apartamentos
-
-turísticos, em que apenas têm de ocupar
-
-a maioria das unidades de alojamento de
-
-um ou mais edifícios, no mínimo de 10, que
+turísticos, em que apenas têm de ocupar a maioria das unidades de alojamento de um ou mais edifícios, no mínimo de 10, que
 
 formem um conjunto urbanístico coerente;
 
-d) As unidades de alojamento dos hotéis-apartamentos
+d) As unidades de alojamento dos hotéis-apartamentos e dos apartamentos turísticos devem ser contíguas e funcionalmente independentes;
 
-e dos apartamentos turísticos devem ser
+e) As unidades de alojamento referidas na alínea c) devem ter um único proprietário e, quando o
 
-contíguas e funcionalmente independentes;
+prédio estiver submetido ao regime da propriedade horizontal, o respectivo título constitutivo deve garantir a utilização das instalações e equipamentos de uso comum por parte dos titulares de direitos reais de habitação periódica;
 
-e) As unidades de alojamento referidas na alínea c)
+f) [Revogada.]
 
-devem ter um único proprietário e, quando o
-
-prédio estiver submetido ao regime da propriedade
-
-horizontal, o respectivo título constitutivo
-
-deve garantir a utilização das instalações e equipamentos
-
-de uso comum por parte dos titulares
-
-de direitos reais de habitação periódica;
-
-f) O proprietário das unidades de alojamento referidas
-
-na alínea c) pode ser um estabelecimento
-
-individual de responsabilidade limitada, uma
-
-cooperativa ou uma sociedade comercial;
-
-g) Quando exista cessão de exploração do empreendimento
-
-turístico, haja um único cessionário que
-
-preencha os requisitos previstos na alínea anterior.
+g) Quando exista cessão de exploração do empreendimento turístico, haja um único cessionário que preencha os requisitos previstos na alínea anterior.
 
 2 - A percentagem prevista na alínea b) do número anterior pode ser alterada por decisão dos membros do Governo responsáveis pelas áreas do ordenamento do território e do turismo, sob proposta do director-geral do Turismo, quando, cumulativamente, estiverem reunidos os seguintes requisitos:
 
@@ -93,6 +37,8 @@ d) Os empreendimentos turísticos onde forem constituídos direitos reais de hab
 4 - Se a execução do empreendimento estiver prevista por fases, o disposto na alínea b) do n.º 1 aplica-se a cada uma das fases.
 
 5 - As unidades de alojamento dos empreendimentos turísticos previstos no artigo 1.º não se consideram retiradas da exploração de serviços de alojamento turístico pelo facto de se encontrarem sujeitas ao regime do direito real de habitação periódica.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 37/2011 - Diário da República n.º 49/2011, Série I de 2011-03-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2011-279446), em vigor a partir de 2011-04-09
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 22/2002 - Diário da República n.º 26/2002, Série I-A de 2002-01-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-2002-276449), em vigor a partir de 2002-02-01
 
