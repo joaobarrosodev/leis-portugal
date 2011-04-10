@@ -30,7 +30,7 @@ Caprinos 0,15 CN
 
 a) Os Estados-Membros solicitam a cada produtor que, antes de uma data a determinar pelo Estado-Membro, não posterior à data do pagamento, e com base no registo da exploração, declare o número de CN; e/ou
 
-b) Os Estados-Membros utilizam a base de dados informatizada estabelecida em conformidade com Regulamento (CE) n.º 1760/2000 do Parlamento Europeu e do Conselho ([^19^](http://publications.europa.eu/resource/cellar/a67c2da5-1744-4006-a006-dc8de009b184.0018.03/DOC_1#E0019)) para determinar o número de CN, desde que o Estado-Membro em causa considere que a sua base de dados oferece garantias bastantes de exactidão dos dados que contém, para efeitos do regime de pagamento único.
+b) Os Estados-Membros utilizam a base de dados informatizada estabelecida em conformidade com Regulamento (CE) n.º 1760/2000 do Parlamento Europeu e do Conselho ([^19^](http://publications.europa.eu/resource/cellar/5d13890b-c78c-4dee-928a-73edbbc935e8.0018.03/DOC_1#E0019)) para determinar o número de CN, desde que o Estado-Membro em causa considere que a sua base de dados oferece garantias bastantes de exactidão dos dados que contém, para efeitos do regime de pagamento único.
 
 5. Considera-se o requisito de actividade agrícola mínima respeitado quando o número de CN atinja 50 % durante um período ou em datas determinadas, a fixar pelos Estados-Membros. São tidos em conta todos os animais vendidos ou abatidos no ano civil em causa.
 
