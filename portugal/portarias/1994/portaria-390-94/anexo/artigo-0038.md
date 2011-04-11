@@ -5,3 +5,5 @@
 2 - Nos casos do atravessamento de cursos de água, desníveis ou similares, pode ser autorizada a utilização das obras de arte existentes, à excepção das estruturas metálicas importantes, sempre na condição de serem tomadas as medidas de segurança específicas de cada caso particular.
 
 3 - Nestes casos, os gasodutos não podem ser instalados em espaços não ventilados ou não acessíveis para inspecção e manutenção.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 142/2011 - Diário da República n.º 68/2011, Série I de 2011-04-06](https://diariodarepublica.pt/dr/detalhe/portaria/142-2011-278022), em vigor a partir de 2011-04-11

@@ -9,3 +9,5 @@
 4 - Pela categoria 1 são abrangidos os locais nos quais a densidade de edifícios por 10 km seja inferior a 8 e a densidade de edifícios por quilómetro inferior a 13.
 
 5 - Incluem-se na categoria 2 os locais em que a densidade de edifícios por 10 km seja igual ou superior a 8 e a densidade de edifícios por quilómetro seja igual ou superior a 13.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 142/2011 - Diário da República n.º 68/2011, Série I de 2011-04-06](https://diariodarepublica.pt/dr/detalhe/portaria/142-2011-278022), em vigor a partir de 2011-04-11

@@ -7,3 +7,5 @@
 3 - O ensaio propriamente dito só deve começar após ter sido atingido o equilíbrio de temperaturas, o que exige um período de condicionamento prévio.
 
 4 - Os instrumentos de medida devem dispor de certificado de calibração válido e ter a incerteza máxima de 0,5%.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 142/2011 - Diário da República n.º 68/2011, Série I de 2011-04-06](https://diariodarepublica.pt/dr/detalhe/portaria/142-2011-278022), em vigor a partir de 2011-04-11

@@ -9,3 +9,5 @@ b) 20 km, nas zonas correspondentes à categoria 2;
 c) 10 km, nas zonas correspondentes à categria 3;
 
 d) 5 km, nas zonas correspondentes à categoria 4.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 142/2011 - Diário da República n.º 68/2011, Série I de 2011-04-06](https://diariodarepublica.pt/dr/detalhe/portaria/142-2011-278022), em vigor a partir de 2011-04-11

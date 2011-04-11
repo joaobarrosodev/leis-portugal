@@ -9,3 +9,5 @@
 4 - Todas as reparações que impliquem a substituição de mais de três varas de tubagem obrigam à execução dos ensaios de resistência mecânica e de estanquidade mencionados no capítulo VI deste Regulamento.
 
 5 - Quando se proceda ao esvaziamento de gás de uma tubagem, devem tomar-se as medidas de segurança necessárias.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 142/2011 - Diário da República n.º 68/2011, Série I de 2011-04-06](https://diariodarepublica.pt/dr/detalhe/portaria/142-2011-278022), em vigor a partir de 2011-04-11

@@ -10,7 +10,11 @@
 
 ## Anexo — Regulamento Técnico Relativo ao Projecto, Construção, Exploração e Manutenção de Gasodutos de Transporte de Gases Combustíveis
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 142/2011 - Diário da República n.º 68/2011, Série I de 2011-04-06](https://diariodarepublica.pt/dr/detalhe/portaria/142-2011-278022), em vigor a partir de 2011-04-11
+
 ### Capítulo I — Disposições gerais
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 142/2011 - Diário da República n.º 68/2011, Série I de 2011-04-06](https://diariodarepublica.pt/dr/detalhe/portaria/142-2011-278022), em vigor a partir de 2011-04-11
 
 [Artigo 1.º — Objecto](anexo/artigo-0001.md)
 
@@ -29,6 +33,8 @@
 [Artigo 8.º — Corrosividade do gás](anexo/artigo-0008.md)
 
 ### Capítulo II — Disposições relativas ao fabrico dos tubos
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 142/2011 - Diário da República n.º 68/2011, Série I de 2011-04-06](https://diariodarepublica.pt/dr/detalhe/portaria/142-2011-278022), em vigor a partir de 2011-04-11
 
 [Artigo 9.º — Disposição geral](anexo/artigo-0009.md)
 
@@ -54,6 +60,8 @@
 
 ### Capítulo III — Curvas, uniões e outros acessórios
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 142/2011 - Diário da República n.º 68/2011, Série I de 2011-04-06](https://diariodarepublica.pt/dr/detalhe/portaria/142-2011-278022), em vigor a partir de 2011-04-11
+
 [Artigo 20.º — Materiais](anexo/artigo-0020.md)
 
 [Artigo 21.º — Prova hidráulica](anexo/artigo-0021.md)
@@ -63,6 +71,8 @@
 [Artigo 23.º — Ligações flangeadas](anexo/artigo-0023.md)
 
 ### Capítulo IV — Cálculo das tubagens, definição das categorias de localização e valor da tensão de tracção perimetral máxima admissível
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 142/2011 - Diário da República n.º 68/2011, Série I de 2011-04-06](https://diariodarepublica.pt/dr/detalhe/portaria/142-2011-278022), em vigor a partir de 2011-04-11
 
 [Artigo 24.º — Determinação da pressão de cálculo](anexo/artigo-0024.md)
 
@@ -81,6 +91,8 @@
 [Artigo 31.º — Localização do eixo longitudinal](anexo/artigo-0031.md)
 
 ### Capítulo V — Colocação em obra
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 142/2011 - Diário da República n.º 68/2011, Série I de 2011-04-06](https://diariodarepublica.pt/dr/detalhe/portaria/142-2011-278022), em vigor a partir de 2011-04-11
 
 [Artigo 32.º — Instalação das tubagens no subsolo](anexo/artigo-0032.md)
 
@@ -122,6 +134,8 @@
 
 ### Capítulo VI — Ensaios em obra
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 142/2011 - Diário da República n.º 68/2011, Série I de 2011-04-06](https://diariodarepublica.pt/dr/detalhe/portaria/142-2011-278022), em vigor a partir de 2011-04-11
+
 [Artigo 51.º — Disposições gerais](anexo/artigo-0051.md)
 
 [Artigo 52.º — Execução dos ensaios](anexo/artigo-0052.md)
@@ -134,6 +148,8 @@
 
 ### Capítulo VII — Entrada em serviço, inspecção e manutenção dos gasodutos
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 142/2011 - Diário da República n.º 68/2011, Série I de 2011-04-06](https://diariodarepublica.pt/dr/detalhe/portaria/142-2011-278022), em vigor a partir de 2011-04-11
+
 [Artigo 56.º — Disposições gerais](anexo/artigo-0056.md)
 
 [Artigo 57.º — Forma de introdução do gás](anexo/artigo-0057.md)
@@ -145,5 +161,7 @@
 [Artigo 60.º — Manutenção](anexo/artigo-0060.md)
 
 ### Capítulo VIII — Normalização e certificação
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 142/2011 - Diário da República n.º 68/2011, Série I de 2011-04-06](https://diariodarepublica.pt/dr/detalhe/portaria/142-2011-278022), em vigor a partir de 2011-04-11
 
 [Artigo 61.º — Normas técnicas aplicáveis](anexo/artigo-0061.md)

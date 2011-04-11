@@ -13,3 +13,5 @@ b) Resinas sintéticas.
 4 - A rigidez dieléctrica do revestimento dos tubos de aço deve ser de 5000 V, acrescida de 5000 V por milímetro de espessura de camada isolante, até um máximo de 25000 V.
 
 5 - Quando os gasodutos tiverem de ser implantados nas proximidades de estruturas de suporte de linhas aéreas de alta tensão ou em paralelo com cabos eléctricos enterrados, devem ser tomadas medidas que garantam a manutenção da protecção e do isolamento eléctricos dos gasodutos.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 142/2011 - Diário da República n.º 68/2011, Série I de 2011-04-06](https://diariodarepublica.pt/dr/detalhe/portaria/142-2011-278022), em vigor a partir de 2011-04-11

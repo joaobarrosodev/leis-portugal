@@ -13,3 +13,5 @@ c) Curvas feitas por soldadura de troços direitos, que só excepcionalmente dev
 a) Em tubagens previstas para serem utilizadas com pressões de serviço máximas, correspondendo a tensões de tracção perimetrais nos tubos direitos, iguais ou superiores a 40% do limite elástico mínimo especificado;
 
 b) Quando o ângulo entre os dois elementos direitos adjacentes da curva for superior a 12º 30'.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 142/2011 - Diário da República n.º 68/2011, Série I de 2011-04-06](https://diariodarepublica.pt/dr/detalhe/portaria/142-2011-278022), em vigor a partir de 2011-04-11

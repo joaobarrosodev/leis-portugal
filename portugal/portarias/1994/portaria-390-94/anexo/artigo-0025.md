@@ -13,3 +13,5 @@ c) A intensidade dos tráfegos ferroviário e rodoviário.
 a) O tipo de construção, caracterizado por um valor máximo determinado para o valor (sigma) admissível para os tubos, de acordo com as normas mencionadas no artigo 61.º;
 
 b) A distância mínima entre as tubagens e os edifícios, construções e obras de arte vizinhas.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 142/2011 - Diário da República n.º 68/2011, Série I de 2011-04-06](https://diariodarepublica.pt/dr/detalhe/portaria/142-2011-278022), em vigor a partir de 2011-04-11

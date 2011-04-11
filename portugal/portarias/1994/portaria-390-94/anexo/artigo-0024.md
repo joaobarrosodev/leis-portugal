@@ -22,4 +22,6 @@ F = factor de segurança correspondente à categoria do local de implantação d
 
 4 - O valor máximo da pressão de serviço não deve, em caso algum, ultrapassar o valor da pressão de cálculo.
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 142/2011 - Diário da República n.º 68/2011, Série I de 2011-04-06](https://diariodarepublica.pt/dr/detalhe/portaria/142-2011-278022), em vigor a partir de 2011-04-11
+
 > Retificado pelo/a [Declaração de Rectificação n.º 171/94 - Diário da República n.º 227/1994, 3º Suplemento, Série I-B de 1994-09-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/171-1994-354297), em vigor a partir de 1994-09-30

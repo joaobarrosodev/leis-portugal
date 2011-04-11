@@ -3,3 +3,5 @@
 1 - Cada troço do gasoduto de transporte compreendido entre duas válvulas deve poder ser isolado da rede, por forma a manter condições de segurança.
 
 2 - Devem ser instaladas uma ou mais válvulas de purga entre cada duas válvulas de seccionamento, por forma a poder purgar a tubagem com rapidez e segurança.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 142/2011 - Diário da República n.º 68/2011, Série I de 2011-04-06](https://diariodarepublica.pt/dr/detalhe/portaria/142-2011-278022), em vigor a partir de 2011-04-11

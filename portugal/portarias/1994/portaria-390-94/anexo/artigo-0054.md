@@ -7,3 +7,5 @@
 3 - Se o ensaio da resistência for feito com ar ou com o gás, o ensaio de estanquidade deve ser efectuado com o mesmo fluido à pressão de serviço máxima.
 
 4 - Os ensaios de estanquidade devem ter a duração mínima de seis horas, depois de estabilizada a temperatura do fluido.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 142/2011 - Diário da República n.º 68/2011, Série I de 2011-04-06](https://diariodarepublica.pt/dr/detalhe/portaria/142-2011-278022), em vigor a partir de 2011-04-11

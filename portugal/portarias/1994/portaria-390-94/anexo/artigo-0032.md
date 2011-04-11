@@ -9,3 +9,5 @@
 4 - Os revestimentos das tubagens devem ser inteiramente reparados ou completados, no caso de terem sido danificados ou estarem incompletos.
 
 5 - Os troços da tubagem, ao serem colocados nas valas, devem ser obturados com tampões provisórios, a retirar quando da sua interligação, ocasião em que se verificará da inexistência de corpos estranhos no seu interior.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 142/2011 - Diário da República n.º 68/2011, Série I de 2011-04-06](https://diariodarepublica.pt/dr/detalhe/portaria/142-2011-278022), em vigor a partir de 2011-04-11

@@ -11,3 +11,5 @@ b) 3 m, quando a tubagem do gás se situa a um nível inferior aos das outras tu
 3 - No caso de percursos paralelos entre tubagens de gás e outras canalizações preexistentes destinadas a outros fins, nomeadamente cabos eléctricos e telefónicos, águas ou esgotos, a distância mínima entre as duas superfícies externas deve ser igual ou superior à profundidade de implantação imposta no artigo 33.º, excepto se a tubagem de gás ficar protegida por uma barreira contínua de separação.
 
 4 - Os valores referidos no número anterior devem ser aumentados, por forma a serem obviados os riscos decorrentes da execução de quaisquer trabalhos de uma instalação sobre outra que se encontre na sua proximidade.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 142/2011 - Diário da República n.º 68/2011, Série I de 2011-04-06](https://diariodarepublica.pt/dr/detalhe/portaria/142-2011-278022), em vigor a partir de 2011-04-11
