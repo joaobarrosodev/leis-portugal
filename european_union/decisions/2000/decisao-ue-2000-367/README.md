@@ -12,3 +12,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2003-08-30 | leis-portugal (ato por identificar) |
+| 2011-04-12 | Decisão da Comissão de 27 de Agosto de 2003 e mais 1 ato |
