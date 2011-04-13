@@ -46,6 +46,8 @@
 
 [Artigo 12.º — Pedido de ajustamento de direitos através da reserva nacional](anexo/artigo-0012.md)
 
+[Artigo 12.º-A — Atribuição especial de direitos](anexo/artigo-0012-a.md)
+
 ### Capítulo V — Atribuição de direitos não provenientes da reserva nacional
 
 [Artigo 13.º — Condições específicas da integração do sector da vinha](anexo/artigo-0013.md)
@@ -56,4 +58,4 @@
 
 [Artigo 15.º — Pedido de transferência de direitos](anexo/artigo-0015.md)
 
-[Anexo I — Lista de concelhos e freguesias com risco de abandono agrícola](anexo-i/anexo.md)
+[Anexo I — Lista de concelhos e freguesias com risco de abandono agrícola para o ano de 2011](anexo-i/anexo.md)
