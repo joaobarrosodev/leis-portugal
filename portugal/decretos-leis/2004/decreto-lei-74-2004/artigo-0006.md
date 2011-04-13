@@ -16,10 +16,12 @@ e) As componentes de formação tecnológica, técnico-artística e técnica, re
 
 3 - As componentes curriculares dos cursos de nível secundário contribuem, na generalidade, para o desenvolvimento das competências do aluno ao nível do domínio oral e escrito do português, devendo ainda ser proporcionadas pelas escolas actividades curriculares específicas tendo por objectivo reforçar a aprendizagem do português, bem como a sua aprendizagem como segunda língua por alunos com outra língua materna.
 
-4 - A matriz curricular dos cursos científico-humanísticos, com excepção dos de ensino recorrente, inclui a Área de Projecto, que pretende mobilizar e integrar competências e saberes adquiridos nas diferentes disciplinas.
+4 - A matriz curricular dos cursos científico-humanísticos, com excepção dos do ensino recorrente, inclui a formação cívica, orientada para o desenvolvimento da educação para a cidadania, para a saúde e sexualidade.
 
 5 - A matriz curricular dos cursos científico-humanísticos, dos cursos tecnológicos e dos cursos artísticos especializados, com excepção dos de ensino recorrente, integra a disciplina de Educação Moral e Religiosa, de frequência facultativa.
 
 6 - A matriz curricular dos cursos artísticos especializados de ensino recorrente é aprovada em diploma próprio.
 
 7 - As matrizes curriculares dos cursos que se inscrevem no âmbito dos percursos de educação e formação previstos no n.º 3 do artigo 5.º são aprovadas pelo despacho conjunto dos Ministros da Educação e da Segurança Social e do Trabalho que determina a respectiva criação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 50/2011 - Diário da República n.º 70/2011, Série I de 2011-04-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-2011-276832), em vigor a partir de 2011-04-13
