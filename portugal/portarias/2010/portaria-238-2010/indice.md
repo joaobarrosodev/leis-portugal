@@ -16,6 +16,8 @@
 
 [Artigo 7.º — Regulamento da Medida INOV-Export](artigo-0007.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — Regulamento da Medida INOV-Export
 
 ### Capítulo I — Disposições gerais

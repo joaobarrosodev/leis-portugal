@@ -6,6 +6,8 @@
 
 a) Formalização do pedido de estágio, pelas entidades beneficiárias, através do preenchimento online da ficha de candidatura disponibilizada em página da Internet a indicar pela entidade gestora, ou no site do IEFP, I. P., confirmada com a recepção do número identificativo de inscrição, na qual deverá constar, designadamente, o ou os mercados alvo para os quais se pretende iniciar e ou intensificar a exportação de bens e ou serviços, com indicação de valores previstos, a definição do perfil de formação e de competências do ou dos destinatários, o respectivo plano de estágio e objectivos a alcançar com o mesmo, as perspectivas de empregabilidade, bem como o currículo do ou dos orientadores de estágio, e ainda o nome e currículo do ou dos candidatos propostos para o efeito;
 
-b) Apreciação e decisão da candidatura pela AICEP, E. P. E., com base no potencial de internacionalização e ou início/intensificação da exportação dos seus bens e ou serviços, apresentados pela entidade beneficiária e no perfil adequado ao desenvolvimento do plano de estágio apresentado, pelo candidato proposto, no prazo máximo de 45 dias úteis após o encerramento do período de candidaturas;
+b) Apreciação e decisão da candidatura pela AICEP, E. P. E., com base no potencial para melhorar a internacionalização da economia e ou início/intensificação da exportação de bens e ou serviços, apresentados pela entidade beneficiária e no perfil adequado ao desenvolvimento do plano de estágio apresentado, pelo candidato proposto, no prazo máximo de 45 dias úteis após o encerramento do período de candidaturas;
 
 c) Validação dos candidatos propostos pelas entidades beneficiárias ao estágio, em caso de aprovação da candidatura.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 148/2011 - Diário da República n.º 70/2011, Série I de 2011-04-08](https://diariodarepublica.pt/dr/detalhe/portaria/148-2011-276834), em vigor a partir de 2011-04-13, produz efeitos a partir de 2011-03-01
