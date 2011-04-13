@@ -1,12 +1,8 @@
-## PARTE A — Informações a prestar aos candidatos a dadores de sangue ou componentes sanguíneos
+### Informações a prestar aos candidatos a dadores de sangue ou componentes sanguíneos
 
 1. Material didáctico preciso, que possa ser compreendido pelo grande público, sobre a natureza essencial do sangue, o processo de dádiva de sangue, os componentes derivados das dádivas de sangue total e aférese, bem como os importantes benefícios para os doentes.
 
-2. Tanto no caso das dádivas homólogas como das autólogas, as razões pelas quais se exige um exame, a história clínica e a análise das dádivas e o significado do "consentimento informado".
-
-Relativamente às dádivas homólogas, à auto-exclusão e à suspensão temporária e permanente, as razões pelas quais os indivíduos não devem dar sangue nem componentes sanguíneos, caso possa haver risco para o receptor.
-
-Relativamente às dádivas autólogas, a possibilidade de suspensão e as razões pelas quais o procedimento não deveria realizar-se, por poder pôr em risco a saúde do doente enquanto dador ou receptor do sangue ou dos componentes sanguíneos autólogos.
+2. Tanto no caso das dádivas homólogas como das autólogas, as razões pelas quais se exige um exame, a história clínica e a análise das dádivas e o significado do «consentimento informado». Relativamente às dádivas homólogas, à auto-exclusão e à suspensão temporária e permanente, as razões pelas quais os indivíduos não devem dar sangue nem componentes sanguíneos, caso possa haver risco para o receptor. Relativamente às dádivas autólogas, a possibilidade de suspensão e as razões pelas quais o procedimento não deveria realizar-se, por poder pôr em risco a saúde do doente enquanto dador ou receptor do sangue ou dos componentes sanguíneos autólogos.
 
 3. Informação relativa à protecção dos dados pessoais: não autorização da revelação da identidade do dador, de informações relativas à saúde do dador, bem como dos resultados das análises efectuadas.
 

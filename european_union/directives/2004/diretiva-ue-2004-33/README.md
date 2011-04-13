@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2004-03-30 | Directiva 2004/33/CE da Comissão, de 22 de Março de 2004 |
+| 2011-04-13 | Directiva de Execução 2011/38/UE |
