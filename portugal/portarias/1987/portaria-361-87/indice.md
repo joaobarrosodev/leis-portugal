@@ -2,6 +2,8 @@
 
 [Diploma](preambulo.md)
 
+[Anexo — Adaptação do protocolo que criou o centro de formação profissional para o sector eléctrico e electrónico](anexo/anexo.md)
+
 [Capítulo I — Disposições gerais](anexo/capitulo-i.md)
 
 [Capítulo II — Estrutura orgânica](anexo/capitulo-ii.md)

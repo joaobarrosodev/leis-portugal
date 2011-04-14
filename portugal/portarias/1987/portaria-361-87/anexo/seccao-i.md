@@ -4,13 +4,13 @@ VII
 
 Composição
 
-1 - O CA é constituído por quatro elementos, sendo dois em representação do IEFP e os restantes em representação do segundo outorgante.
+1 - O CA é constituído por cinco elementos, sendo dois em representação do IEFP, I. P. (presidente e vogal), dois representantes da ANIMEE, com direito a um voto, e um representante da ACIE, com direito a um voto.
 
-2 - O presidente do CA do Centro é, necessariamente, um dos representantes do primeiro outorgante e nas suas faltas ou impedimentos será substituído pelo seu outro representante.
+2 - O presidente do CA do Centro é, necessariamente, um dos representantes do primeiro outorgante e nas suas faltas e impedimentos será substituído pelo seu outro representante.
 
-3 - O mandato dos membros do CA tem a duração de três anos, renováveis.
+3 - O mandato dos membros do CA tem a duração de três anos renováveis.
 
-4 - Os membros do CA são nomeados e exonerados por despacho do Ministro do Trabalho e Segurança Social (MTSS), sob proposta dos outorgantes.
+4 - Os membros do CA são nomeados e exonerados por despacho do Ministro do Trabalho e da Solidariedade Social, sob proposta dos outorgantes.
 
 VIII
 
@@ -47,3 +47,5 @@ Funcionamento
 6 - O CA ou qualquer dos seus membros pode solicitar a assistência e exame às actividades do Centro que entender necessárias, nomeadamente o IEFP.
 
 7 - De cada reunião será lavrada acta, a submeter à aprovação e assinatura do CA na reunião seguinte.
+
+> Alterado pelo/a Anexo I do/a [Portaria n.º 157/2011 - Diário da República n.º 73/2011, Série I de 2011-04-13](https://diariodarepublica.pt/dr/detalhe/portaria/157-2011-276803), em vigor a partir de 2011-04-14

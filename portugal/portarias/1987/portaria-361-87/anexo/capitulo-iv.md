@@ -4,7 +4,7 @@ XXIV
 
 Representação
 
-O Centro obrigar-se-á pelas assinaturas de dois membros do CA, devendo uma delas ser obrigatoriamente a do presidente efectivo ou substituto e a outra a de um dos representantes do outro outorgante.
+O Centro obrigar-se-á pelas assinaturas de dois membros do conselho de administração, devendo uma delas ser obrigatoriamente de um dos representantes do IEFP, I. P., e a outra de um dos representantes da ANIMEE, segunda outorgante.
 
 XXV
 
@@ -30,7 +30,7 @@ XXVIII
 
 Alterações ao protocolo
 
-O CA do IEFP poderá propor aos outorgantes as necessárias alterações e aditamentos a este protocolo, devendo, em caso de acordo, celebrar-se o respectivo adicional, a homologar e publicar nos mesmos termos deste protocolo.
+O CA do Centro poderá propor aos outorgantes as necessárias alterações e aditamentos a este protocolo, devendo, em caso de acordo, celebrar-se o respectivo adicional, a homologar e publicar nos mesmos termos deste protocolo.
 
 XXIX
 
@@ -53,3 +53,5 @@ Lisboa, Fevereiro de 1987. - O Ministro do Trabalho e Segurança Social, Luís F
 Homologo.
 
 23 de Fevereiro de 1987. - Luís Fernando Mira Amaral.
+
+> Alterado pelo/a Anexo I do/a [Portaria n.º 157/2011 - Diário da República n.º 73/2011, Série I de 2011-04-13](https://diariodarepublica.pt/dr/detalhe/portaria/157-2011-276803), em vigor a partir de 2011-04-14
