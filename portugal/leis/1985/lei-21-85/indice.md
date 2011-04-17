@@ -168,17 +168,17 @@
 
 #### Secção I — Aposentação
 
-[Artigo 64.º — (Aposentação a requerimento)](artigo-0064.md)
+[Artigo 64.º — Aposentação ou reforma a requerimento](artigo-0064.md)
 
-[Artigo 65.º — (Aposentação por incapacidade)](artigo-0065.md)
+[Artigo 65.º — Incapacidade](artigo-0065.md)
 
-[Artigo 66.º — (Efeitos da aposentação por incapacidade)](artigo-0066.md)
+[Artigo 66.º — Pensão por incapacidade](artigo-0066.md)
 
 [Artigo 67.º — (Jubilação)](artigo-0067.md)
 
-[Artigo 68.º — (Direitos e obrigações)](artigo-0068.md)
+[Artigo 68.º — Aposentação ou reforma](artigo-0068.md)
 
-[Artigo 69.º — (Regime supletivo e subsidiário)](artigo-0069.md)
+[Artigo 69.º — Regime subsidiário](artigo-0069.md)
 
 #### Secção II — Cessação e suspensão de funções
 
@@ -478,6 +478,12 @@
 
 [Artigo 188.º — (Integração definitiva na magistratura)](artigo-0188.md)
 
+[Artigo 188.º-A — Proibição de valorizações remuneratórias](artigo-0188-a.md)
+
 [Artigo 189.º — (Entrada em vigor)](artigo-0189.md)
 
 [Assinatura](assinatura.md)
+
+[Anexo II — (a que se refere o n.º 1 do artigo 67.º)](anexo-ii/anexo.md)
+
+[Anexo III — (a que se refere o artigo 68.º)](anexo-iii/anexo.md)
