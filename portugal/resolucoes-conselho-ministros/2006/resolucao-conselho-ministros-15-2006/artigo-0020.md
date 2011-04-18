@@ -1,5 +1,7 @@
 ###### Artigo 20.º — Ferrovia
 
-1 - Não é permitida a construção na faixa de 20 m medida para um e outro lado do eixo do caminho de ferro a manter.
+1 - (Revogado.)
 
 2 - No caminho de ferro a desactivar, eventuais novos atravessamentos devem acautelar a possibilidade de futuro desnivelamento.
+
+> Alterado pelo/a [Aviso n.º 9222/2011](https://diariodarepublica.pt/dr/detalhe/aviso/9222-2011-2168027), publicado em 2011-04-18.

@@ -6,8 +6,10 @@ a) Eliminação do atravessamento automóvel da praça na direcção norte-sul (
 
 b) Qualificação da praça.
 
-2 - A intervenção está sujeita às seguintes orientações:
+2 - A intervenção está sujeita às seguintes regras:
 
 a) Elaboração, pela CMPV, de estudo de circulação, transportes e estacionamento, que abranja a globalidade da área T1; deve ser garantido o acesso automóvel à praça, mas sem permitir o seu atravessamento (esquema/sugestão em anexo);
 
 b) Obras correspondentes, que devem incluir uma nova ligação entre a Praça do Almada e o Largo das Dores.
+
+> Alterado pelo/a [Aviso n.º 9222/2011](https://diariodarepublica.pt/dr/detalhe/aviso/9222-2011-2168027), publicado em 2011-04-18.

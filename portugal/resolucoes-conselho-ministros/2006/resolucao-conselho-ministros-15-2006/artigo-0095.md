@@ -10,8 +10,6 @@ c) Criação de uma nova centralidade (praças e construção marginal) entre o 
 
 d) Qualificação da Avenida de Nossa Senhora das Neves, com reforço da função pedonal.
 
-2 - A intervenção está sujeita às seguintes orientações:
+2 - (Revogado.)
 
-a) Constituição de unidades de execução por cooperação e ou imposição administrativa, procurando que a cada conjunto corresponda um índice de construção igual a 0,5;
-
-b) Na situação de propriedades atravessadas pelas vias, sem adquirirem capacidade construtiva, aquisição pelo município do terreno necessário.
+> Alterado pelo/a [Aviso n.º 9222/2011](https://diariodarepublica.pt/dr/detalhe/aviso/9222-2011-2168027), publicado em 2011-04-18.

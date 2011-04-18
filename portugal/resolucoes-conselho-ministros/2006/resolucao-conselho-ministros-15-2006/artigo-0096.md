@@ -1,11 +1,13 @@
 ###### Artigo 96.º — Aver-o-Mar, faixa a poente da marginal
 
-1 - Esta intervenção estratégica e prioritária obedece ao seguinte programa:
+1 - Esta intervenção estratégica e prioritária obedece ao programa que vier a ser estabelecido no Plano Municipal de Ordenamento do Território previsto no âmbito do Plano de Ordenamento da Orla Costeira Caminha-Espinho (UOPG n.º 7) e cuja elaboração deve acolher as regras nele estabelecidas.
 
-a) Ordenamento da área atendendo à sua articulação com a frente urbana e requalificando o espaço;
+a) (Revogada.)
 
-b) Definição das regras e parâmetros de afectação dos espaços públicos e privados, avaliando a possível reversão destes para o domínio público do Estado ou do município;
+b) (Revogada.)
 
-c) Previsão de equipamentos e áreas de apoio às praias, em função da sua carga de utilização, como, por exemplo, piscina oceânica, complexo desportivo (ténis, squash, recintos polidesportivos), ou mesmo museu ligado às actividades agro-marítimas.
+c) (Revogada.)
 
-2 - Constitui orientação para a presente intervenção a elaboração de plano de pormenor em articulação entre a CMPV e o Instituto da Água.
+2 - (Revogado.)
+
+> Alterado pelo/a [Aviso n.º 9222/2011](https://diariodarepublica.pt/dr/detalhe/aviso/9222-2011-2168027), publicado em 2011-04-18.

@@ -34,7 +34,7 @@ b) «Área de implantação» a soma das áreas resultantes da projecção no pl
 
 4 - Índices urbanísticos:
 
-a) «Índice bruto de construção» o quociente entre a ABC e a área do Plano a que esta se reporta (todo o solo urbano, no caso do índice médio; cada uma das classes, categorias ou zonas de solo, no caso da edificabilidade);
+a) «Índice bruto de construção» o quociente entre a ABC e a área do Plano a que esta se reporta;
 
 b) «Índice bruto de implantação» o quociente entre a área de implantação e a área do piano a que esta se reporta;
 
@@ -78,22 +78,24 @@ As áreas das fachadas da cave confinantes com o espaço privado não estejam ma
 
 h) «Sótão» o espaço entre a última laje e a cobertura.
 
-8 - Tipos de obra:
+8 - Os tipos de obra são os considerados e definidos no artigo 2.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de Dezembro, com a redacção actual:
 
-a) «Construção» as obras de criação de novas edificações;
+a) (Revogada.)
 
-b) «Reconstrução» as obras de construção subsequentes à demolição total ou parcial de uma edificação existente, das quais resulte a manutenção ou a reconstituição da estrutura das fachadas, da cércea e do número de pisos;
+b) (Revogada.)
 
-c) «Ampliação» as obras que resultem no aumento da área de pavimento ou de implantação, da cércea ou do volume de uma edificação existente;
+c) (Revogada.)
 
-d) «Alteração» as obras que resultem na modificação das características físicas de uma edificação existente ou sua fracção, designadamente a respectiva estrutura resistente, o número de fogos ou divisões interiores, ou a natureza e cor dos materiais de revestimento exterior, sem aumento da área de pavimento ou de implantação ou da cércea;
+d) (Revogada.)
 
-e) «Conservação» as obras destinadas a manter uma edificação nas condições existentes à data da sua construção, reconstrução, ampliação ou alteração;
+e) (Revogada.)
 
-f) «Restauro» as obras de manutenção, de reparação e de valorização de elementos estruturais e decorativos de um imóvel, tendo como referência a época ou épocas em que tenha sido construído;
+f) (Revogada.)
 
-g) «Reabilitação» as obras destinadas a melhorar as condições de habitabilidade de uma edificação, podendo implicar a sua alteração e ou ampliação, mas com conservação dos elementos estruturais e decorativos de interesse;
+g) (Revogada.)
 
-h) «Recuperação» as obras de conservação, restauro ou reabilitação;
+h) (Revogada.)
 
-i) «Demolição» as obras de destruição, total ou parcial, de uma edificação existente.
+i) (Revogada.)
+
+> Alterado pelo/a [Aviso n.º 9222/2011](https://diariodarepublica.pt/dr/detalhe/aviso/9222-2011-2168027), publicado em 2011-04-18.

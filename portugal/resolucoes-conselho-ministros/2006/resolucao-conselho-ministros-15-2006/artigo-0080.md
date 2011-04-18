@@ -1,5 +1,11 @@
 ###### Artigo 80.º — Índice médio de utilização
 
-1 - O índice médio de utilização relativo às áreas de expansão, conforme são delimitadas na planta de orientação executória, determinado através do quociente entre o somatório da ABC prevista para essas áreas (nas zonas habitacionais, terciárias e de actividades) e o somatório das superfícies dessas áreas, é igual a 0,5.
+1 - São fixados para a UOPG n.º 1 (Agro-Velho) e para a UOPG n.º 2 (Avenida 25 de Abril), definidas na planta de orientação executória, os seguintes índices médios de utilização:
 
-2 - O índice médio calculado em relação à totalidade da área do Plano é igualmente de 0,5.
+a) UOPG n.º 1 (Agro-Velho): 0,7 m2 de ABC por cada m2 de terreno;
+
+b) UOPG n.º 2 (Avenida 25 de Abril): 0,8 m2 de ABC por cada m2 de terreno.
+
+2 - (Revogado.)
+
+> Alterado pelo/a [Aviso n.º 9222/2011](https://diariodarepublica.pt/dr/detalhe/aviso/9222-2011-2168027), publicado em 2011-04-18.

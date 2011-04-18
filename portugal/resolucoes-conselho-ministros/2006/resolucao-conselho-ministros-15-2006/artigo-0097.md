@@ -12,7 +12,7 @@ d) Construção de escola básica (E45);
 
 e) Qualificação do conjunto urbano correspondente ao Feira Nova, constituindo praça (com terciário), a poente, e reformulando todo o acesso automóvel (T25).
 
-2 - A intervenção está sujeita às seguintes orientações:
+2 - A intervenção está sujeita às seguintes regras:
 
 a) Remodelação e qualificação do percurso a cargo da CMPV;
 
@@ -21,3 +21,5 @@ b) Dinamização pela CMPV de cada um dos proprietários da área de intervenç�
 c) Promoção pela CMPV da construção dos equipamentos de apoio local, sendo o terreno cedido em sede de operações de loteamento;
 
 d) Negociação com o Feira Nova, com vista à concretização da respectiva intervenção.
+
+> Alterado pelo/a [Aviso n.º 9222/2011](https://diariodarepublica.pt/dr/detalhe/aviso/9222-2011-2168027), publicado em 2011-04-18.

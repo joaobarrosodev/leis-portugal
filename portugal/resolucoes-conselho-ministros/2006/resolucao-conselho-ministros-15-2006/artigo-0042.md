@@ -4,7 +4,7 @@
 
 a) Cumprimento das regras estabelecidas no artigo 58.º, devendo ser dada a maior importância à melhoria qualitativa e quantitativa do espaço público pedonal;
 
-b) A construção e a alteração dos edifícios deve manter uma equilibrada mistura funcional, com o nível do rés-do-chão dominantemente afecto a funções terciárias e com função habitacional em, pelo menos, 50% da ABC, excepto se destinados a equipamentos;
+b) A construção de novos edifícios deve manter uma equilibrada mistura funcional, com o nível do rés-do-chão dominantemente afecto a funções terciárias e, pelo menos 50 % dos pisos superiores destinados a habitação, excepto se o edifício, independentemente do uso, constituir uma só unidade funcional;
 
 c) O número de pisos dos edifícios não pode ultrapassar o constante do anexo II do Regulamento, devendo, em qualquer caso, ser respeitado o disposto no artigo 59.º do Regulamento Geral das Edificações Urbanas (RGEU).
 
@@ -20,7 +20,7 @@ a) Assegurar passagem pública pedonal entre a estação do metro e a Praça do 
 
 b) Não pode ultrapassar os três pisos.
 
-4 - A zona T4, a integrar em plano de pormenor, nos termos previstos no artigo 34.º do Regulamento do Plano de Ordenamento da Orla Costeira Caminha-Espinho (aprovado pela [Resolução do Conselho de Ministros n.º 25/99](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/25-1999-549058), de 7 de Abril), está sujeita às seguintes regras:
+4 - A zona T4, a integrar em Plano Municipal de Ordenamento do Território, nos termos previstos no artigo 34.º do Regulamento do Plano de Ordenamento da Orla Costeira Caminha-Espinho, está sujeita às seguintes regras:
 
 a) Remate da edificação existente, configurando os espaços verdes contíguos propostos;
 
@@ -62,13 +62,19 @@ a) Funções terciárias no rés-do-chão do edificado, confrontando com praça 
 
 b) Cumprimento das regras urbanísticas estabelecidas no artigo 62.º
 
-11 - A zona T11 é uma área ocupada por uma unidade comercial e rematada por um edifício, de quatro pisos, destinando-se a funções terciárias e habitacionais.
+11 - A zona T11 é uma área ocupada por uma unidade comercial e rematada por um edifício, de 5 pisos, destinando-se a funções terciárias e habitacionais.
 
-12 - A zona T12, área actualmente ocupada pela fábrica Quintas & Quintas, S. A., pode ser afecta a funções habitacionais e terciárias, ficando sujeita às seguintes regras:
+12 - A zona T12, correspondente à urbanização da antiga fábrica Quintas & Quintas, SA, pode ser afecta a funções habitacionais e terciárias, estando sujeita às seguintes regras:
 
-a) Constituição de uma praça ao longo da EN 13, entre a Rua de Serpa Pinto e a Basílica do Sagrado Coração de Jesus, cuja presença deve ser sublinhada;
+a) Constituição de uma praça ao longo da EN 13, entre a Rua Serpa Pinto e a Basílica do Sagrado Coração de Jesus, cuja presença deve ser sublinhada;
 
-b) Cumprimento das regras urbanísticas estabelecidas no artigo 62.º, n.º 2.
+b) Construção de parque de estacionamento subterrâneo;
+
+c) Edifício de 6 a 8 pisos acima do solo, conformando a praça;
+
+d) Índice bruto de construção: (igual ou menor que) 1,73;
+
+e) Índice de implantação: 0,40.
 
 13 - A zona T13 está sujeita às seguintes regras:
 
@@ -82,23 +88,23 @@ a) Criação de praça, a nascente/norte, confrontante com uma banda contínua d
 
 b) Funções terciárias no rés-do-chão do edificado.
 
-15 - A zona T15 está sujeita às seguintes regras:
-
-a) Banda contínua de dois pisos confrontando com a zona verde;
-
-b) Funções terciárias no rés-do-chão do edificado.
+15 - (Revogado.)
 
 16 - A zona T16 está sujeita às seguintes regras:
 
-a) Quarteirão de quatro pisos, com funções terciárias no rés-do-chão do edificado;
+a) Quarteirão com edificação em banda com altura máxima de 5 pisos, com funções terciárias no rés-do-chão do edificado;
 
 b) Profundidade dos edifícios não superior a 15 m.
+
+c) Índice bruto de construção (igual ou menor que) 1,2.
 
 17 - A zona T17 está sujeita às seguintes regras:
 
-a) Banda dominantemente contínua, de quatro pisos, com funções terciárias no rés-do-chão do edificado;
+a) Banda dominantemente contínua, com altura máxima de 5 pisos, com funções terciárias no rés-do-chão do edificado;
 
 b) Profundidade dos edifícios não superior a 15 m.
+
+c) Índice bruto de construção (igual ou menor que) 1,2.
 
 18 - A zona T18, área edificada associada à Capela de Nossa Senhora de Belém, que mantém ainda o seu carácter rural, está sujeita às seguintes regras:
 
@@ -134,7 +140,7 @@ a) Banda contínua, de um piso, confrontante com a zona verde;
 
 b) Funções terciárias.
 
-23 - Na zona T23, que faz o remate da zona HE6, mantêm-se as regras urbanísticas desta zona (artigo 57.º), devendo ser garantida uma percentagem de funções terciárias nunca inferior a 30% do total da ABC e criada uma praça a norte, confrontante com o percurso verde e pedonal.
+23 - (Revogado.)
 
 24 - A zona T24 está sujeita às seguintes regras:
 
@@ -175,3 +181,5 @@ c) Uso exclusivamente terciário.
 a) Devem ser cumpridas as regras urbanísticas da zona HE3, sendo que as bandas contínuas confrontantes com o Largo das Dores têm quatro pisos e os restantes edifícios três pisos;
 
 b) Rés-do-chão afecto a funções terciárias e com função habitacional em, pelo menos, 50% da ABC.
+
+> Alterado pelo/a [Aviso n.º 9222/2011](https://diariodarepublica.pt/dr/detalhe/aviso/9222-2011-2168027), publicado em 2011-04-18.

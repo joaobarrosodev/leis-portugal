@@ -10,8 +10,6 @@ c) Urbanizações adjacentes;
 
 d) Construção de equipamentos escolares e de um centro local (E12 e E13).
 
-2 - A intervenção está sujeita às seguintes orientações:
+2 - (Revogado.)
 
-a) Constituição de unidade ou unidades de execução por imposição administrativa;
-
-b) Assunção pela Administração dos encargos com a construção das vias e equipamentos.
+> Alterado pelo/a [Aviso n.º 9222/2011](https://diariodarepublica.pt/dr/detalhe/aviso/9222-2011-2168027), publicado em 2011-04-18.

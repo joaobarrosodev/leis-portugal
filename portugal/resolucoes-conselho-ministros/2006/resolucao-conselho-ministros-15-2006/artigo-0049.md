@@ -10,4 +10,6 @@ b) Zonas habitacionais a conservar e ou consolidar (HC), as quais, consoante as 
 
 c) Zonas habitacionais a qualificar (HQ);
 
-d) Zonas habitacionais não tipificadas, H11 a H17, que devem obedecer a regras singulares, estabelecidas para cada uma.
+d) Zonas habitacionais não tipificadas, H11 a H22, que devem obedecer a regras singulares, estabelecidas para cada uma.
+
+> Alterado pelo/a [Aviso n.º 9222/2011](https://diariodarepublica.pt/dr/detalhe/aviso/9222-2011-2168027), publicado em 2011-04-18.

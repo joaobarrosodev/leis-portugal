@@ -4,7 +4,7 @@ Para cada uma das zonas de equipamento, são definidos, de forma indicativa, pod
 
 a) E1 - área afecta à Escola dos 2.º e 3.º Ciclos do Ensino Básico de Aver-o-Mar;
 
-b) E2 - área a afectar a espaço de feiras/parque de exposições; a ser edificada, o índice líquido de construção deve ser (igual ou menor que) 0,3;
+b) E2 - área a afectar a reserva de equipamentos; a ser edificada, o índice líquido de construção deve ser (igual ou menor que) 0,3;
 
 c) E3 - área a afectar a pólo desportivo, constituído por um grande campo de jogos (com pista de atletismo) e um polidesportivo descoberto;
 
@@ -28,13 +28,13 @@ m) E12 - área a afectar a escola do 2.º/3.º ciclos do ensino básico (com 30 
 
 n) E13 - área a afectar a escola do 1.º ciclo do ensino básico (com 12 salas);
 
-o) E14 - área a afectar a grande complexo desportivo («cidade desportiva»), integrando dois grandes campos de jogos (um deles com pista de atletismo), um pavilhão de desportos, um polidesportivo descoberto, duas piscinas ao ar livre, um circuito de manutenção e cinco campos de ténis; pode incluir, junto à via colectora, funções complementares (terciárias ou de alojamento);
+o) E14 - área a afectar a grande complexo desportivo («cidade desportiva»), integrando, para além do estádio desportivo municipal, outros equipamentos desportivos (públicos e privados), designadamente as novas instalações do Varzim Sport Clube e Clube Desportivo da Póvoa; pode incluir, junto à via colectora, funções complementares (terciárias ou de alojamento);
 
 p) E15 - área que deve integrar um parque de estacionamento (a norte) e um espaço de recepção do percurso verde pedonal (a sul);
 
 q) E16 - área a afectar a equipamento cultural, social e ou religioso; deve constituir remate e animação da zona verde;
 
-r) E17 - área a afectar a parque de estacionamento e equipamento de apoio (no remate da zona HC1);
+r) E17 - área a afectar a Parque de Estacionamento e equipamento de apoio (no remate da zona HC1), podendo incluir posto de recepção e atendimento, aluguer de bicicletas e estabelecimento de restauração e ou bebidas;
 
 s) E18 - área afecta às piscinas municipais, academia de ténis, equipamento lúdico e parques de estacionamento;
 
@@ -108,14 +108,22 @@ fff) E52 - área afecta ao parque de estacionamento da Praça do Almada;
 
 ggg) E53 - área afecta à estação do metro;
 
-hhh) E54 - área afecta aos equipamentos do Varzim Sport Clube, Clube Desportivo da Póvoa e praça de touros; admite-se que os equipamentos dos dois clubes possam ser transferidos para a «cidade desportiva» (E14), hipótese em que será realizado um processo de renovação urbana, a sujeitar a plano de pormenor, abrangendo a globalidade desta área e obedecendo ao seguinte programa:
+hhh) E54 - área afecta aos equipamentos do Varzim Sport Clube, Clube Desportivo da Póvoa e Praça de Touros; em resultado do Plano de Pormenor da Zona E54, publicado no Diário da República, 2.ª série, através do [Aviso n.º 18087/2009](https://diariodarepublica.pt/dr/detalhe/aviso/18087-2009-3032408), de 14 de Outubro, os equipamentos dos dois clubes, no âmbito do processo de renovação urbana previsto, serão transferidos para a «cidade desportiva» (E14);
 
-Ocupação mista com presença de hotelaria, equipamentos, funções terciárias e habitacionais;
+iii) E55 - área afecta ao Centro Social de Aver-o-Mar, integrando Jardim de Infância, Creche, ATL e Lar de Idosos;
 
-Criação de espaço de recepção da Avenida de Vasco da Gama, valorizando a presença da praça de touros e das piscinas municipais e rematando o tecido urbano existente a norte;
+jjj) E56 - área afecta ao Centro Empresarial Agros; conjunto edificado de diversos blocos de serviços funcionalmente autónomos mas com gestão integrada, envolvido por amplos espaços verdes;
 
-Valorização da função de encontro e de estada pedonal, garantindo desafogo de espaço público e estacionamento suficiente;
+lll) E57 - área afecta a equipamento de carácter turístico, designadamente do sector hoteleiro; está sujeita às seguintes regras:
 
-Índice de construção a definir pelo plano de pormenor, tendo como referência 1,2; este valor pode ser ultrapassado, no máximo de 50%, se tal se revelar compatível com os requisitos anteriores e se mostrar indispensável à viabilidade de construção dos novos equipamentos;
+Número de pisos acima da cota de soleira: (igual ou menor que) 2
 
-iii) E55 - área a afectar a instalações do Instituto Maria da Paz Varzim, integrando jardim-de-infância, creche, ATL e centro de acolhimento temporário.
+Índice bruto de construção: (igual ou menor que) 0,25
+
+Índice de implantação: (igual ou menor que) 0,25;
+
+mmm) E58 - área a afectar a equipamentos de carácter social e de apoio à função habitacional;
+
+nnn) E59 - área afecta ao Auditório de Apoio ao Festival de Música e à Sede Social do Grupo Recreativo Estrela do Bonfim.
+
+> Alterado pelo/a [Aviso n.º 9222/2011](https://diariodarepublica.pt/dr/detalhe/aviso/9222-2011-2168027), publicado em 2011-04-18.

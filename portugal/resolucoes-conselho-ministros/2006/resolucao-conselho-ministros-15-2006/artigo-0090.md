@@ -8,8 +8,10 @@ b) Urbanização adjacente a esta via;
 
 c) Remodelação/qualificação da Avenida de Mouzinho de Albuquerque e do Largo das Dores.
 
-2 - A intervenção está sujeita às seguintes orientações:
+2 - A intervenção está sujeita às seguintes regras:
 
 a) Construção e remodelação da via a cargo da CMPV;
 
-b) Construção adjacente a dinamizar pela CMPV, podendo ocorrer através de licenciamento ou autorização caso a caso.
+b) Construção adjacente a dinamizar pela CMPV, podendo ocorrer através de operações urbanísticas individuais.
+
+> Alterado pelo/a [Aviso n.º 9222/2011](https://diariodarepublica.pt/dr/detalhe/aviso/9222-2011-2168027), publicado em 2011-04-18.

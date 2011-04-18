@@ -26,18 +26,20 @@ i) Índice bruto de construção: 0,5 a 0,6;
 
 j) Índice líquido de implantação (igual ou menor que) 0,65;
 
-l) Número de pisos e implantação dos edifícios, conforme desenho e regras seguintes, salvo em projectos de execução assegurada que abranjam a totalidade de um troço de rua (entre cruzamentos, dos dois lados da via), caso em que será admitida qualquer solução unitária, com a limitação de que não pode ocorrer edificação com mais de dois pisos (cotas em metros):
+l) Número de pisos e implantação dos edifícios, conforme desenho e regras seguintes, salvo em projectos de execução assegurada que abranjam a totalidade de um troço de rua (entre cruzamentos e de um ou de ambos os lados), caso em que será admitida qualquer solução unitária que respeite o disposto no artigo 58.º (cotas em metros):
 
-[[[[[[[[[[[[[(ver desenho no documento original)](https://files.diariodarepublica.pt/1s/2006/01/020b00/06270650.pdf)](https://files.diariodarepublica.pt/1s/2006/01/020b00/06270650.pdf)](https://files.diariodarepublica.pt/1s/2006/01/020b00/06270650.pdf)](https://files.diariodarepublica.pt/1s/2006/01/020b00/06270650.pdf)](https://files.diariodarepublica.pt/1s/2006/01/020b00/06270650.pdf)](https://files.diariodarepublica.pt/1s/2006/01/020b00/06270650.pdf)](https://files.diariodarepublica.pt/1s/2006/01/020b00/06270650.pdf)](https://files.diariodarepublica.pt/1s/2006/01/020b00/06270650.pdf)](https://files.diariodarepublica.pt/1s/2006/01/020b00/06270650.pdf)](https://files.diariodarepublica.pt/1s/2006/01/020b00/06270650.pdf)](https://files.diariodarepublica.pt/1s/2006/01/020b00/06270650.pdf)](https://files.diariodarepublica.pt/1s/2006/01/020b00/06270650.pdf)](https://files.diariodarepublica.pt/1s/2006/01/020b00/06270650.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/2s/2011/04/076000000/1766417670.pdf)
 
-A área C não pode ser edificada.
+A área C não pode ser edificada;
 
-Os alinhamentos de A fronteiros aos arruamentos devem ser respeitados.
+Os alinhamentos de A fronteiros aos arruamentos devem ser respeitados;
 
-Na área A não pode ocorrer edificação com mais de dois pisos.
+Na área A não pode ocorrer edificação com mais de 2 pisos;
 
-Na área B não pode ocorrer edificação com mais de um piso; nesta área, a existir edificação, todos os seus vãos devem virar-se para o interior do lote e a sua cobertura não pode ultrapassar, em nenhum ponto, 4 m de altura.
+Na área B não pode ocorrer edificação com mais de 1 piso; nesta área, a existir edificação, todos os seus vãos devem virar-se para o interior do lote e a sua cobertura não pode ultrapassar, em nenhum ponto, os 4 m de altura.
 
 m) Lotes que integrem funções não habitacionais devem organizar-se em contínuo de fachada, em contacto directo com largo (pedonal);
 
 n) Muros confrontantes com o espaço público, de alvenaria, com altura entre 0,8 m e 1,2 m, podendo ser complementados com gradeamento discreto e ou sebe vegetal.
+
+> Alterado pelo/a [Aviso n.º 9222/2011](https://diariodarepublica.pt/dr/detalhe/aviso/9222-2011-2168027), publicado em 2011-04-18.

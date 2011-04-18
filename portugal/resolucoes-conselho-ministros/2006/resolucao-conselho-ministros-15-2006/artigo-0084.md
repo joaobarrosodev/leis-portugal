@@ -4,12 +4,14 @@
 
 2 - Os estudos, que devem ter o desenvolvimento suficiente para assegurar a harmonia, o enquadramento e a complementaridade das diversas iniciativas públicas e privadas, podem traduzir-se em:
 
-a) Planos de pormenor, tal como definidos na legislação que disciplina o regime jurídico dos planos municipais de ordenamento do território, incluindo as respectivas modalidades simplificadas;
+a) Planos de Pormenor, tal como definidos na legislação que disciplina o regime jurídico dos Planos Municipais de Ordenamento do Território, incluindo as respectivas modalidades específicas;
 
 b) Operações de loteamento urbano, nos termos do respectivo regime jurídico;
 
-c) Estudos de enquadramento, de natureza não vinculativa, que possam contribuir para a viabilização das diversas iniciativas.
+c) (Revogada.)
 
 3 - Os estudos a realizar devem compatibilizar os parâmetros urbanísticos estabelecidos com o princípio da igualdade, procurando obter a justa repartição de benefícios e encargos decorrentes das intervenções urbanísticas.
 
-4 - Os estudos de enquadramento são de responsabilidade municipal, sem prejuízo de eventual iniciativa particular, com sujeição a aprovação pela Câmara Municipal.
+4 - (Revogado.)
+
+> Alterado pelo/a [Aviso n.º 9222/2011](https://diariodarepublica.pt/dr/detalhe/aviso/9222-2011-2168027), publicado em 2011-04-18.

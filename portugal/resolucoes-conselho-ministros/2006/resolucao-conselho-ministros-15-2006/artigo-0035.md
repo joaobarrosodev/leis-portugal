@@ -10,7 +10,7 @@ c) Deve dispor de equipamentos e infra-estruturas de apoio ao lazer, nomeadament
 
 d) O índice de impermeabilização não pode ultrapassar 0,05;
 
-e) O projecto do parque deve articular-se com o da via colectora e com o da «cidade desportiva» (E14), através de modelação do terreno que atenue o impacte da via e assegure passagens pedonais de nível.
+e) O projecto do parque deve articular-se com o da via colectora, com o da «cidade desportiva» (E14), através de modelação do terreno que atenue o impacto da via e assegure passagens pedonais de nível, bem como com o projecto do E17.
 
 2 - O verde urbano/rural de Argivai (V2) é uma zona verde urbana na qual deve ser articulada uma utilização de recreio e lazer com uma imagem rural, podendo ser dotada de pequenos equipamentos.
 
@@ -38,8 +38,10 @@ b) Quando confrontados com edificações, devem articular-se com as funções ne
 
 c) Quando não se articulem directamente com o edificado, a sua cobertura deve ser dominantemente vegetal, o solo não pode ser impermeabilizado em mais de 15% e devem dispor de equipamentos e mobiliário de apoio.
 
-6 - O verde de protecção ao IC 1, que se estende até 35 m do seu eixo, está sujeito às seguintes regras:
+6 - O verde de protecção ao IC1, correspondente à zona non aedificandi definida pela servidão administrativa do IC1, está sujeito às seguintes regras:
 
 a) Pode ser público ou privado, neste caso integrado em lotes urbanos;
 
 b) Não é permitida qualquer construção nem armazenamento ao ar livre.
+
+> Alterado pelo/a [Aviso n.º 9222/2011](https://diariodarepublica.pt/dr/detalhe/aviso/9222-2011-2168027), publicado em 2011-04-18.

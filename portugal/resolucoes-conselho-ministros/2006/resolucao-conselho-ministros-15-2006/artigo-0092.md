@@ -10,4 +10,6 @@ c) Formatação e qualificação do actual espaço da feira (E28);
 
 d) Aquisição de terrenos para intermodal de transportes e feira.
 
-2 - Constitui orientação para a presente intervenção a criação de unidade de execução por cooperação, abrangendo a globalidade da UOPG.
+2 - (Revogado.)
+
+> Alterado pelo/a [Aviso n.º 9222/2011](https://diariodarepublica.pt/dr/detalhe/aviso/9222-2011-2168027), publicado em 2011-04-18.
