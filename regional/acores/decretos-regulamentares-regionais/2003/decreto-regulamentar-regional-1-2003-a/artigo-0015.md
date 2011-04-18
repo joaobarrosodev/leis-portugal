@@ -4,13 +4,13 @@
 
 a) (Revogada.)
 
-b) Tenham sido insuficientemente apoiados no âmbito de acções ou programas de apoio à habitação;
+b) As obras a candidatar não tenham sido consideradas elegíveis no âmbito de anteriores candidaturas a acções ou programas de apoio à habitação de que tenha beneficiado, quando tenham decorrido pelo menos cinco anos entre a concretização total do apoio à habitação concedido e a data da recandidatura;
 
 c) Tenha algum membro do respectivo agregado familiar sofrido doença incapacitante;
 
 d) Tenha falecido o elemento que constituía a principal fonte de rendimento desse agregado.
 
-2 - (Revogado.)
+2 - Para efeitos do disposto na alínea e) do n.º 1 do artigo 7.º do diploma ora regulamentado, poderão aceder aos apoios as pessoas singulares previstas nos n.os 1 e 2 do artigo 5.º daquele diploma, nos casos em que o tempo decorrido entre a concretização total do apoio concedido e a data da recandidatura seja superior a 10 anos.
 
 3 - No tocante às situações previstas na alínea b) do n.º 1, somente poderão ser elegíveis candidatos que reúnam cumulativamente as seguintes condições:
 
@@ -49,5 +49,7 @@ e) O titular do processo de recandidatura haja residido ininterruptamente na hab
 f) (Revogada.)
 
 6 - (Revogado.)
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 10/2011/A - Diário da República n.º 73/2011, Série I de 2011-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/10-2011-276801), em vigor a partir de 2011-04-18, produz efeitos a partir de 2011-04-14
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 17/2008/A - Diário da República n.º 131/2008, Série I de 2008-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/17-2008-456520), em vigor a partir de 2008-07-10

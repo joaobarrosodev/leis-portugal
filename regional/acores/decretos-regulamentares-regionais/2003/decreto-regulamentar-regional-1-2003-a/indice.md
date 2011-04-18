@@ -56,7 +56,7 @@
 
 #### Secção II — Situações especiais
 
-[Artigo 19.º — Comproprietários, usufrutuários, usuários e titulares do direito de habitação](artigo-0019.md)
+[Artigo 19.º — Limites máximos de comparticipação](artigo-0019.md)
 
 [Artigo 20.º — Recandidaturas](artigo-0020.md)
 
@@ -86,7 +86,7 @@
 
 [Artigo 30.º — Conteúdo e finalidade](artigo-0030.md)
 
-[Artigo 31.º — Direcção](artigo-0031.md)
+[Artigo 31.º — Instrução da candidatura](artigo-0031.md)
 
 [Artigo 32.º — Abertura da instrução](artigo-0032.md)
 
@@ -171,6 +171,8 @@
 [Artigo 67.º — Modelos de documentos](artigo-0067.md)
 
 [Artigo 68.º — Actualizações](artigo-0068.md)
+
+[Artigo 68.º-A — Plataforma informática](artigo-0068-a.md)
 
 [Artigo 69.º — Entrada em vigor](artigo-0069.md)
 
