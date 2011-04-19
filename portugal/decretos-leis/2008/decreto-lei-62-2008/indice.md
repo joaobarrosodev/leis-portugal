@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Definições](artigo-0003.md)
 
+[Artigo 3.º-A — Autoridade competente](artigo-0003-a.md)
+
 [Artigo 4.º — Limites de migração global](artigo-0004.md)
 
 [Artigo 5.º — Monómeros e outras substâncias iniciadoras](artigo-0005.md)
@@ -48,9 +50,9 @@
 
 [Anexo I — Lista de monómeros e outras substâncias iniciadoras que podem ser usados no fabrico de materiais e objectos de matéria plástica](anexo-i/anexo.md)
 
-[SECÇÃO B — Lista de monómeros e outras substâncias iniciadoras que podem continuar a ser usados enquanto se aguarda decisão sobre a sua inclusão no secção A](anexo-i/seccao-b.md)
-
 [SECÇÃO A — Lista de monómeros e de outras substâncias iniciadoras autorizadas](anexo-i/seccao-a.md)
+
+[SECÇÃO B — Lista de monómeros e outras substâncias iniciadoras que podem continuar a ser usados enquanto se aguarda decisão sobre a sua inclusão no secção A](anexo-i/seccao-b.md)
 
 [Anexo II — Lista incompleta dos aditivos que podem ser utilizados no fabrico de materiais e objectos de matéria plástica quando destinados a entrar em contacto com géneros alimentícios](anexo-ii/anexo.md)
 
