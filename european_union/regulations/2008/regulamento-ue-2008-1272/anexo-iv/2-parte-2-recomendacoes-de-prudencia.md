@@ -3537,3 +3537,29 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | SL | Odstraniti vsebino/posodo … |
 |  | FI | Hävitä sisältö/pakkaus … |
 |  | SV | Innehållet/behållaren lämnas till… |
+
+| P502 | Língua |  |
+| --- | --- | --- |
+|  | BG | Обърнете се към производителя/доставчика за информация относно възстановяването/рециклирането |
+|  | ES | Pedir información al fabricante o proveedor sobre su recuperación o reciclado |
+|  | CS | Informujte se u výrobce nebo dodavatele o regeneraci nebo recyklaci |
+|  | DA | Indhent oplysninger om genvinding/genanvendelse hos producenten/leverandøren |
+|  | DE | Informationen zur Wiederverwendung/Wiederverwertung beim Hersteller/Lieferanten erfragen |
+|  | ET | Hankida valmistajalt/tarnijalt teavet kemikaali taaskasutamise/ringlussevõtu kohta |
+|  | EL | Απευθυνθείτε στον παραγωγό/προμηθευτή για την ανάκτηση/ανακύκλωση |
+|  | EN | Refer to manufacturer/supplier for information on recovery/recycling |
+|  | FR | Se reporter au fabricant/fournisseur pour des informations concernant la récupération/le recyclage |
+|  | GA | Féach an fhaisnéis ón monaróir/soláthróir maidir le haisghabháil/athchúrsáil |
+|  | IT | Chiedere informazioni al produttore o fornitore per il recupero/riciclaggio |
+|  | LV | Informācija par rekuperāciju/pārstrādi saņemama pie ražotāja/piegādātāja |
+|  | LT | Kreiptis į gamintoją (tiekėją) informacijai apie šių medžiagų ar preparatų panaudojimą arba perdirbimą gauti |
+|  | HU | A gyártó/szállító határozza meg a hasznosításra és újrafeldolgozásra vonatkozó információkat |
+|  | MT | Irreferi għall-manifattur/fornitur rigward informazzjoni dwar l-irkupru/riċiklaġġ |
+|  | NL | Raadpleeg fabrikant/leverancier voor informatie over terugwinning/recycling |
+|  | PL | Przestrzegać wskazówek producenta lub dostawcy dotyczących odzysku lub wtórnego wykorzystania |
+|  | PT | Solicitar ao fabricante/fornecedor informações relativas à recuperação/reciclagem |
+|  | RO | Adresați-vă producătorului pentru informații privind recuperarea/reciclarea |
+|  | SK | Informujte sa u výrobcu alebo dodávateľa o regenerácii alebo recyklácii |
+|  | SL | Za podatke glede obnovitve/reciklaže se obrnite na proizvajalca/dobavitelja |
+|  | FI | Hanki valmistajalta/toimittajalta tietoja uudelleenkäytöstä/kierrätyksestä |
+|  | SV | Rådfråga tillverkare/leverantör om återvinning/återanvändning |

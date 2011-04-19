@@ -14,6 +14,8 @@
 
 3.10.1.6.2. Os critérios de classificação referem-se à viscosidade cinemática. Para proceder à conversão da viscosidade dinâmica em viscosidade cinemática utiliza-se a seguinte fórmula:
 
+3.10.1.6.2A. Embora a definição de aspiração constante do ponto 3.10.1.2 inclua a entrada de sólidos nas vias respiratórias, a classificação de acordo com a alínea b) no quadro 3.10.1 para a categoria 1 só se aplica às substâncias e misturas líquidas.
+
 A forma de aerossol ou névoa de uma substância ou mistura (produto) é habitualmente disponibilizada em recipientes sob pressão e vaporizadores de manípulo e de bomba. O aspecto essencial para a classificação destes produtos consiste na possibilidade de formação de uma acumulação de produto na boca, que pode em seguida ser aspirado. Se a névoa ou o aerossol provenientes de um recipiente sob pressão forem finos, pode não se acumular nenhum produto. Se, pelo contrário, o recipiente sob pressão distribuir o produto sob a forma de jorro, poderá haver uma acumulação de produto, que poderá ser aspirado. Habitualmente, a névoa produzida por vaporizadores de manípulo ou de bomba é constituída por gotas grossas, pelo que pode acumular-se produto que poderá ser aspirado. Se o mecanismo de bombeamento for amovível e o conteúdo puder ser engolido, deve considerar-se a classificação da substância ou da mistura.
 
 Categoria Critérios

@@ -78,7 +78,7 @@ A soma de todos os ingredientes de uma mistura classificados, respectivamente, c
 
 | Classificação | Categorias 1 A/1 B/1 C | Categoria 2 |
 | --- | --- | --- |
-| Pictogramas GHS |  |  |
+| Pictogramas GHS |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) **◄** |
 | Palavra-sinal | Perigo | Atenção |
 | Advertência de perigo | H314: Provoca queimaduras na pele e lesões oculares graves | H315: Provoca irritação cutânea |
 | Recomendação de prudência — Prevenção | P260 P264 P280 | P264 P280 |

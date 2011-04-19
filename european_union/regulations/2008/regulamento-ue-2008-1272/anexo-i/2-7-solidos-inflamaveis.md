@@ -16,6 +16,8 @@ Categoria Critérios
 
 O ensaio deve ser realizado com a substância ou mistura na forma física em que se apresenta. Se, por exemplo, para efeitos de abastecimento ou transporte, a mesma substância química se apresentar numa forma física diferente daquela em que foi submetida a ensaio e que seja susceptível de alterar substancialmente o seu desempenho num ensaio de classificação, a substância deve ser igualmente ensaiada na nova forma.
 
+Os aerossóis não devem ser classificados como sólidos inflamáveis; ver ponto 2.3.
+
 Os elementos do rótulo devem ser utilizados para substâncias ou misturas que preencham os critérios de classificação nesta classe de perigo de acordo com o Quadro 2.7.2.
 
 | Classificação | Categoria 1 | Categoria 2 |

@@ -10,7 +10,7 @@ Categoria Critérios
 
 2 Gases, com excepção dos da categoria 1, que, à temperatura de 20 ºC e à pressão normal de 101,3 kPa, têm uma faixa de inflamabilidade quando misturados com ar.
 
-Para a classificação dos aerossóis, ver 2.3.
+Os aerossóis não devem ser classificados como gases inflamáveis; ver ponto 2.3.
 
 Os elementos do rótulo serão utilizados para substâncias e misturas que preencham os critérios de classificação nesta classe de perigo de acordo com o Quadro 2.2.2.
 

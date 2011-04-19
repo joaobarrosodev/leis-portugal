@@ -10,31 +10,37 @@
 
 — toxicidade aguda por via inalatória.
 
-3.1.2.1. As substâncias podem ser classificadas numa das quatro categorias de toxicidade com base na toxicidade aguda por via oral, cutânea ou inalatória, de acordo com os critérios numéricos apresentados no Quadro 3.1.1. Os valores da toxicidade aguda são expressos como valores (aproximados) DL50 (por via oral, cutânea) ou CL50 (por via inalatória), ou como estimativas da toxicidade aguda (ATE). As notas explicativas são apresentadas a seguir ao Quadro 3.1.1.
+3.1.2.1. As substâncias podem ser classificadas numa das quatro categorias de toxicidade com base na toxicidade aguda por via oral, cutânea ou inalatória, de acordo com os critérios numéricos apresentados no quadro 3.1.1. Os valores da toxicidade aguda são expressos como valores (aproximados) DL50 (por via oral, cutânea) ou CL50 (por via inalatória), ou como estimativas da toxicidade aguda (ATE). As notas explicativas são apresentadas a seguir ao quadro 3.1.1.
 
-| Via de exposição | Categoria 1 | Categoria 2 | Categoria 3 | Categoria 4 |  |
-| --- | --- | --- | --- | --- | --- |
-| Oral (mg/kg de peso corporal Ver nota a) | ATE ≤ 5 | 5 < ATE ≤ 50 | 50 < ATE ≤ 300 | 300 < ATE ≤ 2 000 |  |
-| Cutânea (mg/kg de peso corporal Ver nota a) | ATE ≤ 50 | 50 < ATE ≤ 200 | 200 < ATE ≤ 1 000 | 1000 < ATE ≤ 2 000 |  |
-| Gás [ppmV [()](http://publications.europa.eu/resource/cellar/96121758-5e7e-4afe-991f-40ee0d8ca77e.0018.03/DOC_1#E0042)] |  |  |  |  |  |
-| Ver: | Nota b) Nota a) | ATE ≤ 100 | 100 < ATE ≤ 500 | 500 < ATE ≤ 2 500 | 2 500 < ATE ≤ 20 000 |
-| Vapor (mg/l) |  |  |  |  |  |
-| Ver: | Nota a) Nota b) Nota c) | ATE ≤ 0,5 | 0,5 < ATE ≤ 2,0 | 2,0 < ATE ≤ 10,0 | 10,0 < ATE ≤ 20,0 |
-| Poeiras e névoa |  |  |  |  |  |
-| Ver: | Nota a) Nota b) | ATE ≤ 0,05 | 0,05 < ATE ≤ 0,5 | 0,5 < ATE ≤ 1,0 | 1,0 < ATE ≤ 5,0 |
-| (^1^) As concentrações gasosas exprimem-se em partes por milhão em volume (ppmV). |  |  |  |  |  |
+| Via de exposição | Categoria 1 | Categoria 2 | Categoria 3 | Categoria 4 |
+| --- | --- | --- | --- | --- |
+| Oral (mg/kg de peso corporal) | ATE ≤ 5 | 5 < ATE ≤ 50 | 50 < ATE ≤ 300 | 300 < ATE ≤ 2 000 |
+| Ver: | Nota a) Nota b) |  |  |  |
+| Cutânea (mg/kg de peso corporal) | ATE ≤ 50 | 50 < ATE ≤ 200 | 200 < ATE ≤ 1 000 | 1 000 < ATE ≤ 2 000 |
+| Ver: | Nota a) Nota b) |  |  |  |
+| Gás (ppmV [(^1^)](http://publications.europa.eu/resource/cellar/d78af101-d8de-41cd-9dac-47aadb196cf6.0017.02/DOC_1#E0043)) | ATE ≤ 100 | 100 < ATE ≤ 500 | 500 < ATE ≤ 2 500 | 2 500 < ATE ≤ 20 000 |
+| Ver: | Nota a) Nota b) Nota c) |  |  |  |
+| Vapor (mg/l) | ATE ≤ 0,5 | 0,5 < ATE ≤ 2,0 | 2,0 < ATE ≤ 10,0 | 10,0 < ATE ≤ 20,0 |
+| Ver: | Nota a) Nota b) Nota c) Nota d) |  |  |  |
+| Poeiras e névoa (mg/l) | ATE ≤ 0,05 | 0,05 < ATE ≤ 0,5 | 0,5 < ATE ≤ 1,0 | 1,0 < ATE ≤ 5,0 |
+| Ver: | Nota a) Nota b) Nota c) |  |  |  |
+| (^1^) As concentrações gasosas exprimem-se em partes por milhão em volume (ppmV). |  |  |  |  |
 
-a) A estimativa da toxicidade aguda (ATE) é derivada, para efeitos de classificação de uma substância ou ingrediente numa mistura, utilizando:
+*Notas do quadro 3.1.1:*
+
+a) A estimativa da toxicidade aguda (ATE) para a classificação de uma substância é derivada utilizando, quando disponível, a DL50/CL50.
+
+b) A estimativa da toxicidade aguda (ATE) para a classificação de uma substância numa mistura é derivada utilizando:
 
 — quando disponível, a DL50/CL50,
 
-— o valor de conversão adequado, extraído do Quadro 3.1.2, que se relaciona com os resultados de um ensaio relativo a uma gama de estimativas, ou
+— o valor de conversão adequado, extraído do quadro 3.1.2, que se relaciona com os resultados de um ensaio relativo a uma gama de estimativas, ou
 
-— o valor de conversão adequado, extraído do Quadro 3.1.2, que se relaciona com uma categoria de classificação.
+— o valor de conversão adequado, extraído do quadro 3.1.2, que se relaciona com uma categoria de classificação.
 
-b) Os limites de concentração genéricos para a toxicidade por via inalatória, constantes do quadro, baseiam-se em exposições de ensaio de 4 horas. A conversão dos dados de toxicidade por via inalatória existentes que tiverem sido obtidos após uma exposição de 1 hora pode ser efectuada dividindo-se por um factor de 2, para gás e vapor, e por um factor de 4, para poeiras e névoa;
+c) Os limites de concentração genéricos para a toxicidade por via inalatória, constantes do quadro, baseiam-se em exposições de ensaio de 4 horas. A conversão dos dados de toxicidade por via inalatória existentes que tiverem sido obtidos após uma exposição de 1 hora pode ser efectuada dividindo-se por um factor de 2, para gás e vapor, e por um factor de 4, para poeiras e névoa.
 
-c) Em relação a algumas substâncias ou misturas, a atmosfera de ensaio não será apenas um vapor, mas consistirá numa mistura de fases líquida e de vapor. Em relação a outras substâncias ou misturas, a atmosfera de ensaio pode consistir num vapor próximo da fase gasosa. Nestes últimos casos, a classificação basear-se-á em ppmV, do seguinte modo: categoria 1 (100 ppmV), categoria 2 (500 ppmV), categoria 3 (2 500 ppmV), categoria 4 (20 000 ppmV).
+d) Em relação a algumas substâncias, a atmosfera de ensaio não será apenas um vapor, mas consistirá numa mistura de fases líquida e de vapor. Em relação a outras substâncias, a atmosfera de ensaio pode consistir num vapor próximo da fase gasosa. Nestes últimos casos, a classificação basear-se-á em ppmV, do seguinte modo: categoria 1 (100 ppmV), categoria 2 (500 ppmV), categoria 3 (2 500 ppmV), categoria 4 (20 000 ppmV).
 
 — Poeiras: partículas sólidas de uma substância ou mistura em suspensão num gás (habitualmente, o ar),
 
@@ -52,19 +58,23 @@ c) Em relação a algumas substâncias ou misturas, a atmosfera de ensaio não s
 
 3.1.3.1. Os critérios de classificação de substâncias em termos de toxicidade aguda, conforme salientado no ponto 3.1.2, baseiam-se nos dados da dose letal (ensaiada ou derivada). No tocante às misturas, é necessário obter ou derivar informações que permitam que os critérios se apliquem à mistura para efeitos de classificação. A abordagem da classificação em termos de toxicidade aguda é uma abordagem faseada, dependente da quantidade de informações disponíveis respeitantes à própria mistura e aos seus ingredientes. O fluxograma da Figura 3.1.1 apresenta o processo a seguir.
 
-3.1.3.2. Para a classificação das misturas em termos de toxicidade aguda, considerar-se-ão todas as vias de exposição, embora só seja necessária uma via de exposição desde que esta via (estimada ou ensaiada) seja seguida para todos os ingredientes. Se a toxicidade aguda for determinada para mais de uma via de exposição, será utilizada a categoria de perigo mais rigorosa para classificação. Devem ser consideradas todas as informações disponíveis e identificadas todas as vias de exposição pertinentes para a comunicação dos perigos.
+3.1.3.2. Para a classificação das misturas em termos de toxicidade aguda, considerar-se-ão todas as vias de exposição, embora só seja necessária uma via de exposição desde que esta via (estimada ou ensaiada) seja seguida para todos os componentes e não existam provas relevantes que indiciem uma toxicidade aguda devido a vias de exposição múltiplas. Se existirem provas relevantes de toxicidade aguda devido a vias de exposição múltiplas, deve proceder-se à classificação para todas as vias de exposição pertinentes. Devem considerar-se todas as informações disponíveis. O pictograma e a palavra-sinal usados devem reflectir a categoria de perigo mais severa e devem apresentar-se todas as advertências de perigo pertinentes.
 
 3.1.3.3. A fim de aproveitar todos os dados disponíveis para efeitos de classificação dos perigos das misturas, estabeleceram-se determinados pressupostos, que são aplicados, quando adequado, na abordagem faseada:
 
-a) Os «ingredientes importantes» de uma mistura são os que estão presentes em concentrações de 1 % (em p/p para sólidos, líquidos, poeiras, névoa e vapor e em v/v para gás) ou superiores, a menos que haja motivos para suspeitar de que um ingrediente presente numa concentração inferior a 1 % é ainda importante para classificar a toxicidade aguda da mistura (ver Quadro 1.1);
+a) Os «ingredientes importantes» de uma mistura são os que estão presentes em concentrações de 1 % (em p/p para sólidos, líquidos, poeiras, névoa e vapor e em v/v para gás) ou superiores, a menos que haja motivos para suspeitar de que um ingrediente presente numa concentração inferior a 1 % é ainda importante para classificar a toxicidade aguda da mistura (ver Quadro 1.1).
 
 b) Quando uma mistura classificada é utilizada como ingrediente de outra mistura, pode utilizar-se a estimativa da toxicidade aguda (ATE), real ou derivada, dessa mistura para calcular a classificação da nova mistura, usando as fórmulas indicadas nos pontos 3.1.3.6.1 e 3.1.3.6.2.3.
+
+c) Se, relativamente a todos os componentes de uma mistura, a conversão para a estimativa da toxicidade aguda num ponto determinado se situar dentro da mesma categoria, a mistura deve ser classificada nessa categoria;
+
+d) Se, no tocante aos componentes de uma mistura, apenas estiverem disponíveis dados relativamente a gamas de valores (ou informações relativas a categorias de perigo de toxicidade aguda), estes podem ser convertidos para estimativas em pontos determinados, de acordo com o quadro 3.1.2, para o cálculo da classificação da nova mistura usando as fórmulas constantes dos pontos 3.1.3.6.1 e 3.1.3.6.2.3.
 
 3.1.3.4.1. Se a própria mistura tiver sido ensaiada para a determinação da sua toxicidade aguda, será classificada de acordo com os critérios utilizados para as substâncias, apresentados no Quadro 3.1.1. Se não se dispuser de dados de ensaio da mistura, devem seguir-se os procedimentos apresentados nos pontos 3.1.3.5 e 3.1.3.6.
 
 3.1.3.5.1. Quando a própria mistura não tiver sido ensaiada para a determinação da sua toxicidade aguda, mas existirem dados suficientes sobre cada ingrediente e misturas similares já ensaiadas para caracterizar convenientemente os perigos da mistura, esses dados deverão ser utilizados de acordo com as regras de extrapolação mencionadas em 1.1.3.
 
-3.1.3.5.2. Se uma mistura for diluída com água ou outra matéria não tóxica, pode calcular-se a toxicidade da mistura a partir dos dados de ensaio da mistura não diluída.
+3.1.3.5.2. Se uma mistura ensaiada for diluída com um solvente que tenha uma classificação de toxicidade inferior à dos componentes menos tóxicos da mistura inicial e não se preveja que esse solvente afecte a toxicidade dos outros componentes, a nova mistura diluída pode ser classificada como equivalente à mistura ensaiada inicial. Alternativamente, pode aplicar-se a fórmula constante do ponto 3.1.3.6.1.
 
 Para assegurar que a classificação da mistura é exacta e que é necessário efectuar um só conjunto de cálculos para todos os sistemas, sectores e categorias, a estimativa da toxicidade aguda (ATE) dos ingredientes deve ser considerada do seguinte modo:
 
@@ -72,9 +82,9 @@ a) Incluir os ingredientes cuja toxicidade aguda é conhecida, abrangidos por um
 
 b) Ignorar os ingredientes que se presuma não serem gravemente tóxicos (p. ex.: água, açúcar);
 
-c) Ignorar os ingredientes se o ensaio para determinar os valores-limite por via oral não revelar toxicidade aguda com 2 000 mg/kg de peso corporal.
+c) Ignorar os componentes se os dados disponíveis provierem de um ensaio de dose-limite (no limiar superior da categoria 4 para a via de exposição pertinente tal como indicado no quadro 3.1.1) e não revelarem toxicidade aguda.
 
-Os ingredientes abrangidos pelo âmbito deste ponto são considerados como ingredientes com uma estimativa de toxicidade aguda (ATE) conhecida.
+Os componentes abrangidos pelo âmbito do presente ponto são considerados como componentes com uma estimativa de toxicidade aguda (ATE) conhecida. Ver a nota b) ao quadro 3.1.1, o ponto 3.1.3.3 para a aplicação correcta dos dados disponíveis à equação *infra*, assim como o ponto 3.1.3.6.2.3.
 
 A ATE da mistura é determinada por cálculo a partir dos valores ATE da toxicidade por via oral, cutânea ou inalatória para todos os ingredientes importantes, de acordo com a fórmula a seguir indicada:
 
@@ -94,7 +104,7 @@ em que:
 
 3.1.3.6.2.1 Quando não existir uma ATE para um dado ingrediente da mistura, mas estiverem disponíveis informações, como as enumeradas abaixo, que permitam obter um valor de conversão derivado conforme estabelecido, nomeadamente, no Quadro 3.1.2, deve aplicar-se a fórmula indicada no ponto 3.1.3.6.1.
 
-a) Fazer uma extrapolação entre as estimativas da toxicidade aguda por vira oral, cutânea e inalatória ([^34^](http://publications.europa.eu/resource/cellar/96121758-5e7e-4afe-991f-40ee0d8ca77e.0018.03/DOC_1#E0043)). Essa avaliação poderia exigir dados farmacodinâmicos e farmacocinéticos adequados;
+a) Fazer uma extrapolação entre as estimativas da toxicidade aguda por vira oral, cutânea e inalatória ([^34^](http://publications.europa.eu/resource/cellar/d78af101-d8de-41cd-9dac-47aadb196cf6.0017.02/DOC_1#E0044)). Essa avaliação poderia exigir dados farmacodinâmicos e farmacocinéticos adequados;
 
 b) Avaliar os dados da exposição humana que indiquem efeitos tóxicos mas não forneçam dados sobre a dose letal;
 
@@ -102,7 +112,7 @@ c) Avaliar os dados de outros ensaios/testes de toxicidade disponíveis acerca d
 
 d) Avaliar os dados de substâncias estreitamente análogas, utilizando relações de estrutura/actividade.
 
-3.1.3.6.2.2. Caso se utilize na mistura, a uma concentração de no mínimo 1 %, um ingrediente para o qual não existam nenhumas informações úteis, conclui-se que à mistura não pode ser atribuída uma estimativa de toxicidade aguda definitiva. Nesta situação, a mistura será classificada unicamente com base nos ingredientes conhecidos, acrescentando-se a frase suplementar de que x por cento da mistura consiste em ingrediente(s) de toxicidade desconhecida.
+3.1.3.6.2.2. Caso se utilize na mistura, a uma concentração de no mínimo 1 %, um componente para o qual não existam nenhumas informações úteis para efeitos da classificação, conclui-se que à mistura não pode ser atribuída uma estimativa de toxicidade aguda definitiva. Nesta situação, a mistura será classificada unicamente com base nos componentes conhecidos, acrescentando-se, no rótulo e na FDS a frase suplementar: «× por cento da mistura consiste em componente(s) de toxicidade desconhecida».
 
 3.1.3.6.2.3. Se a concentração total do ou dos ingredientes cuja toxicidade aguda se desconheça for ≤ 10 %, utilizar-se-á a fórmula apresentada no ponto 3.1.3.6.1. Se a concentração total do ou dos ingredientes cuja toxicidade aguda se desconheça for > 10 %, corrigir-se-á a fórmula apresentada no ponto 3.1.3.6.1, a fim de a adaptar à percentagem total do ou dos ingredientes desconhecidos, do seguinte modo:
 
@@ -116,11 +126,11 @@ d) Avaliar os dados de substâncias estreitamente análogas, utilizando relaçõ
 
 Estes valores foram concebidos para serem utilizados no cálculo da ATE para efeitos de classificação de misturas com base nos seus componentes e não representam resultados de ensaios.
 
-3.1.4.1. Os elementos do rótulo devem ser utilizados para substâncias ou misturas que preencham os critérios de classificação nesta classe de perigo de acordo com o Quadro 3.1.3.
+3.1.4.1. Os elementos do rótulo devem ser utilizados para substâncias ou misturas que preencham os critérios de classificação nesta classe de perigo de acordo com o Quadro 3.1.3. [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) Sem prejuízo do disposto no artigo 27.º, podem usar-se advertências de perigo combinadas em conformidade com o anexo III.**◄**
 
 | Classificação | Categoria 1 | Categoria 2 | Categoria 3 | Categoria 4 |
 | --- | --- | --- | --- | --- |
-| Pictogramas GHS |  |  |  |  |
+| Pictogramas GHS |  |  |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) **◄** |
 | Palavra-sinal | Perigo | Perigo | Perigo | Atenção |
 | Advertência de perigo: — Via oral | H300: Mortal por ingestão | H300: Mortal por ingestão | H301: Tóxico por ingestão | H302: Nocivo por ingestão |
 | — Via cutânea | H310: Mortal em contacto com a pele | H310: Mortal em contacto com a pele | H311: Tóxico em contacto com a pele | H312: Nocivo em contacto com a pele |

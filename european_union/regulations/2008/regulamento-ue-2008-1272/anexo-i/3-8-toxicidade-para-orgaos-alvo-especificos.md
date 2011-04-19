@@ -156,13 +156,13 @@ Se um tóxico para órgãos-alvo específicos da categoria 2 estiver presente, e
 
 3.8.3.4.4. Na presença de uma combinação de tóxicos que afectam mais de um sistema de órgãos, convém supervisionar cuidadosamente as interacções sinérgicas ou de potenciação, porque certas substâncias podem ser tóxicas para um órgão-alvo a uma concentração inferior a 1 %, se a mistura contiver outros ingredientes que reconhecidamente potenciem o seu efeito tóxico.
 
-3.8.3.4.5. A extrapolação dos dados sobre a toxicidade de uma mistura que contiver um ou vários ingredientes da categoria 3 deve ser efectuada com prudência. É adequado um limite de concentração genérico de 20 %; importa, porém, reconhecer que este limite de concentração pode ser superior ou inferior, consoante os componentes da categoria 3, e que certos efeitos, tais como a irritação das vias respiratórias, podem não ocorrer abaixo de uma certa concentração, enquanto outros, como os efeitos narcóticos, podem surgir abaixo deste valor de 20 %. Deverá recorrer-se ao parecer de peritos.
+3.8.3.4.5. A extrapolação dos dados sobre a toxicidade de uma mistura que contiver um ou vários ingredientes da categoria 3 deve ser efectuada com prudência. É adequado um limite de concentração genérico de 20 %; importa, porém, reconhecer que este limite de concentração pode ser superior ou inferior, consoante os componentes da categoria 3, e que certos efeitos, tais como a irritação das vias respiratórias, podem não ocorrer abaixo de uma certa concentração, enquanto outros, como os efeitos narcóticos, podem surgir abaixo deste valor de 20 %. Deverá recorrer-se ao parecer de peritos. [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) A irritação das vias respiratórias e os efeitos narcóticos devem ser avaliados separadamente, em conformidade com os critérios estabelecidos no ponto 3.8.2.2. Ao efectuar a classificação destes perigos, deve considerar-se que o contributo de cada componente é aditivo, a menos que existam provas de que os efeitos não são aditivos.**◄**
 
 3.8.4.1. Os elementos do rótulo devem ser utilizados para substâncias ou misturas que preencham os critérios de classificação nesta classe de perigo de acordo com o Quadro 3.8.4.
 
 | Classificação | Categoria 1 | Categoria 2 | Categoria 3 |
 | --- | --- | --- | --- |
-| Pictogramas GHS |  |  |  |
+| Pictogramas GHS |  |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) **◄** |
 | Palavra-sinal | Perigo | Atenção | Atenção |
 | Advertência de perigo | H370: Afecta os órgãos (ou indicar todos os órgãos afectados, se forem conhecidos) (indicar a via de exposição se existirem provas concludentes de que o perigo não decorre de nenhuma outra via de exposição) | H371: Pode afectar os órgãos (ou indicar todos os órgãos afectados, se forem conhecidos) (indicar a via de exposição se existirem provas concludentes de que o perigo não decorre de nenhuma outra via de exposição) | H335: Pode provocar irritação das vias respiratórias; ou H336: Pode provocar sonolência ou vertigens |
 | Recomendação de prudência — Prevenção | P260 P264 P270 | P260 P264 P270 | P261 P271 |

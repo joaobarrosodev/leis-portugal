@@ -2,7 +2,7 @@
 
 2.11.1.1. As substâncias ou misturas susceptíveis de auto-aquecimento são substâncias ou misturas, líquidas ou sólidas, com excepção dos líquidos ou sólidos pirofóricos, que, por reacção com o ar e sem fornecimento de energia, são capazes de auto-aquecimento; estas substâncias ou misturas diferem dos líquidos ou sólidos pirofóricos por se inflamarem apenas quando presentes em grandes quantidades (quilogramas) e após longos períodos (horas ou dias).
 
-2.11.1.2. O auto-aquecimento de substâncias ou misturas, na origem da combustão espontânea, deve-se à reacção da substância ou mistura com o oxigénio do ar e ao facto de o calor produzido não se libertar para o exterior de uma forma suficientemente rápida. A combustão espontânea produz-se quando a taxa de produção de calor for superior à taxa de libertação de calor e se alcançar a temperatura de auto-inflamação.
+2.11.1.2. O auto-aquecimento de uma substância ou mistura é um processo em que a reacção gradual da substância ou da mistura com oxigénio (presente no ar) gera calor. Se a taxa de produção de calor for superior à taxa de libertação de calor, a temperatura da substância ou da mistura sofre um aumento e, após um tempo de indução, pode conduzir à auto-inflamação e combustão.
 
 2.11.2.1. As substâncias ou misturas devem ser classificadas como substâncias ou misturas susceptíveis de auto-aquecimento desta classe, se, nos ensaios realizados de acordo com o método de ensaio incluído no ponto 33.3.1.6 da Parte III das Recomendações da ONU relativas ao Transporte de Mercadorias Perigosas, Manual de Ensaios e Critérios:
 

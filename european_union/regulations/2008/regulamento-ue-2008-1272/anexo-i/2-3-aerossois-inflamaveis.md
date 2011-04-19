@@ -10,9 +10,13 @@ Os *aerossóis*, ou seja, os *geradores de aerossóis* são recipientes não rec
 
 — sólidos inflamáveis (ver 2.7).
 
-Os componentes inflamáveis não abrangem substâncias nem misturas pirofóricas, susceptíveis de auto-aquecimento ou reactivas à água, porque o conteúdo dos aerossóis nunca incluem esses componentes.
+Os componentes inflamáveis não abrangem substâncias nem misturas pirofóricas, susceptíveis de auto-aquecimento ou reactivas à água, porque os aerossóis nunca incluem esses componentes.
+
+Os aerossóis inflamáveis não são abrangidos cumulativamente pelo âmbito de aplicação dos pontos 2.2 (gases inflamáveis), 2.6 (líquidos inflamáveis) e 2.7 (sólidos inflamáveis).
 
 2.3.2.2. Um aerossol inflamável deve ser classificado numa das duas categorias para esta classe, com base nos seus componentes, calor de combustão e, se for o caso, nos resultados do ensaio de espuma (para os aerossóis de espuma), do ensaio da distância de ignição e do ensaio em ambiente fechado (para os aerossóis de pulverização), em conformidade com a Figura 2.3.1 e os pontos 31.4, 31.5 e 31.6 da Parte III das Recomendações da ONU relativas ao Transporte de Mercadorias Perigosas, Manual de Ensaios e Critérios.
+
+Os aerossóis não submetidos aos procedimentos de classificação da inflamabilidade em conformidade com o presente ponto devem ser classificados como aerossóis inflamáveis da categoria 1.
 
 Os elementos do rótulo devem ser utilizados para substâncias ou misturas que preencham os critérios de classificação nesta classe de perigo de acordo com o Quadro 2.3.2.
 

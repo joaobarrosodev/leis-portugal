@@ -28,6 +28,8 @@ Os elementos do rótulo devem ser utilizados para substâncias ou misturas que p
 | Recomendação de prudência — Armazenamento | P410 + P403 | P410 + P403 | P403 | P410 + P403 |
 | Recomendação de prudência — Eliminação |  |  |  |  |
 
+O pictograma GHS04 não é exigido para gases sob pressão assinalados com o pictograma GHS02 ou GHS06.
+
 Para este grupo de gases, é necessário conhecer as seguintes informações:
 
 — a pressão de vapor a 50 ºC,

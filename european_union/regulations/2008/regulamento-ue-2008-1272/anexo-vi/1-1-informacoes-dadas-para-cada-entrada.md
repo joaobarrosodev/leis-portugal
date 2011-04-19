@@ -2,7 +2,7 @@
 
 As entradas da Parte 3 estão organizadas em função do número atómico do elemento mais característico das propriedades de cada substância. Dada a sua diversidade, os compostos orgânicos estão organizados por classes. O número de índice de cada substância é uma sequência numérica do tipo: ABC-RST-VW-Y. ABC corresponde ao número atómico do elemento mais característico ou do grupo orgânico mais característico da molécula. RST é o número de ordem da substância na série ABC. VW dá conta da forma na qual a substância é produzida ou colocada no mercado. Y é o algarismo de controlo, calculado segundo o método ISBN. Este número é indicado na coluna intitulada «Número de índice».
 
-O número CE, ou seja EINECS, ELINCS ou de «ex-polímeros», é o número oficial da substância na União Europeia. O número EINECS figura no inventário europeu das substâncias químicas existentes no mercado [(EINECS ([^40^](http://publications.europa.eu/resource/cellar/96121758-5e7e-4afe-991f-40ee0d8ca77e.0018.03/DOC_1#E0053))]. O número ELINCS figura na lista europeia das substâncias químicas notificadas (alterada) (EUR 22543 EN, Serviço das Publicações Oficiais das Comunidades Europeias, 2006, ISSN 1018-5593). O número de «ex-polímero» figura na lista de «ex-polímeros» (documento do Serviço das Publicações Oficiais das Comunidades Europeias, 1997, ISBN 92-827-8995-0). O número CE decorre de um sistema de sete algarismos do tipo XXX-XXX-X, que se inicia em 200-001-8 (EINECS), em 400-010-9 (ELINCS) e em 500-001-0 («ex-polímeros»). Este número é indicado na coluna intitulada «Número CE».
+O número CE, ou seja EINECS, ELINCS ou de «ex-polímeros», é o número oficial da substância na União Europeia. O número EINECS figura no inventário europeu das substâncias químicas existentes no mercado [(EINECS ([^39^](http://publications.europa.eu/resource/cellar/d78af101-d8de-41cd-9dac-47aadb196cf6.0017.02/DOC_1#E0057))]. O número ELINCS figura na lista europeia das substâncias químicas notificadas (alterada) (EUR 22543 EN, Serviço das Publicações Oficiais das Comunidades Europeias, 2006, ISSN 1018-5593). O número de «ex-polímero» figura na lista de «ex-polímeros» (documento do Serviço das Publicações Oficiais das Comunidades Europeias, 1997, ISBN 92-827-8995-0). O número CE decorre de um sistema de sete algarismos do tipo XXX-XXX-X, que se inicia em 200-001-8 (EINECS), em 400-010-9 (ELINCS) e em 500-001-0 («ex-polímeros»). Este número é indicado na coluna intitulada «Número CE».
 
 Como complemento da identificação da entrada, também é incluído o número do *Chemical Abstracts Service* (CAS). Note-se que o número EINECS abrange as formas anidra e hidratada das substâncias, sendo frequente que existam números CAS diferentes para cada uma destas formas. Em todos os casos, o número CAS incluído é o correspondente à forma anidra, pelo que este número nem sempre identifica a entrada tão rigorosamente como o número EINECS. Este número é indicado na coluna intitulada «Número CAS».
 
@@ -38,7 +38,7 @@ No Quadro 1.1 apresentam-se os códigos das classes e categorias de perigo usado
 | Gás inflamável | Flam. Gas 1 Flam. Gas 2 |
 | Aerossol inflamável | Flam. Aerosol 1 Flam. Aerosol 2 |
 | Gás comburente | Ox. Gas 1 |
-| Gases sob pressão | Press. Gas [(^*1^)](http://publications.europa.eu/resource/cellar/96121758-5e7e-4afe-991f-40ee0d8ca77e.0018.03/DOC_1#E0054) |
+| Gases sob pressão | Press. Gas [(^*1^)](http://publications.europa.eu/resource/cellar/d78af101-d8de-41cd-9dac-47aadb196cf6.0017.02/DOC_1#E0058) |
 | Líquido inflamável | Flam. Liq. 1 Flam. Liq. 2 Flam. Liq. 3 |
 | Sólido inflamável | Flam. Sol. 1 Flam. Sol. 2 |
 | Substância ou mistura auto-reactiva | Self-react. A Self-react. B Self-react. CD Self-react. EF Self-react. G |
@@ -53,16 +53,18 @@ No Quadro 1.1 apresentam-se os códigos das classes e categorias de perigo usado
 | Toxicidade aguda | Acute Tox. 1 Acute Tox. 2 Acute Tox. 3 Acute Tox. 4 |
 | Corrosão/irritação cutânea | Skin Corr. 1A Skin Corr. 1B Skin Corr. 1C Skin Irrit. 2 |
 | Lesões oculares graves/irritação ocular | Eye Dam. 1 Eye Irrit. 2 |
-| Sensibilização respiratória/cutânea | Resp. Sens. 1 Skin Sens. 1 |
+| Sensibilização respiratória/cutânea | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) Resp. Sens. 1, 1A, 1B**◄** [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) Skin. Sens. 1, 1A, 1B**◄** |
 | Mutagenicidade em células germinativas | Muta. 1A Muta. 1B Muta. 2 |
 | Carcinogenicidade | Carc. 1A Carc. 1B Carc. 2 |
 | Toxicidade reprodutiva | Repr. 1A Repr. 1B Repr. 2 Lact. |
 | Toxicidade para órgãos-alvo específicos — exposição única | STOT SE 1 STOT SE 2 STOT SE 3 |
-| Toxicidade para órgãos-alvo específicos — exposição repetida | STOT SE. 1 STOT SE 2 |
+| [▼C1](http://publications.europa.eu/resource/celex/32008R1272R%2804%29) |  |
+| Toxicidade para órgãos-alvo específicos — exposição repetida | STOT SE 1 STOT SE 2 |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |
 | Perigo de aspiração | Asp. Tox. 1 |
 | Perigoso para o ambiente aquático | Aquatic Acute 1 Aquatic Chronic 1 Aquatic Chronic 2 Aquatic Chronic 3 Aquatic Chronic 4 |
-| Perigoso para a camada de ozono | Ozone |
-| (^*1^) Ver Nota U no ponto 3.1.1. |  |
+| Perigoso para a camada de ozono | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) Ozone 1**◄** |
+| (^*1^) Ver Nota U no ponto 1.1.3. [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |
 
 Indicam-se os códigos das advertências de perigo, tal como constam do Anexo III, atribuídas nos termos da alínea b) do artigo 13.º. Adicionalmente, para determinadas advertências de perigo, são aditadas letras ao código de três algarismos. São usados os seguintes códigos adicionais:
 
@@ -98,7 +100,7 @@ Se forem diferentes dos limites de concentração genéricos constantes do Anexo
 
 Salvo se forem indicados de outra forma, os limites de concentração são expressos em percentagem ponderal da substância na mistura.
 
-No caso de se ter harmonizado um factor-M para substâncias classificadas como perigosas para o ambiente aquático nas categorias de perigo «aquático agudo 1» ou «aquático crónico 1», este factor-M é indicado na mesma coluna dos limites de concentração específicos. Relativamente a uma substância enumerada no Quadro 3.1 e para a qual não se indique o factor-M nesse quadro, o produtor, importador ou distribuidor deve estabelecer o factor-M com base nos dados disponíveis relativos à substância. Este factor-M será utilizado se uma mistura que contenha a substância for classificada pelo produtor, importador ou distribuidor com base no método da soma. Para o estabelecimento do factor-M, ver ponto 4.1.3.5.5.5 do Anexo I.
+No caso de se ter harmonizado um factor-M para substâncias classificadas como perigosas para o ambiente aquático nas categorias «toxicidade aquática aguda 1» ou «toxicidade aquática crónica 1», este factor-M é indicado no quadro 3.1 na mesma coluna que os limites de concentração específicos. Se tiver sido harmonizado um factor-M para «toxicidade aquática aguda 1» e outro factor-M para «toxicidade aquática crónica 1», cada factor-M deve constar da linha que corresponde à subdivisão em causa. Se do quadro 3.1 constar um único factor-M e a substância estiver classificada nas categorias «toxicidade aquática aguda 1» e «toxicidade aquática crónica 1», este factor-M deve ser usado pelo fabricante, importador ou utilizador a jusante na classificação dos perigos agudos e de longo prazo para o ambiente aquático de uma mistura que contenha essa substância, recorrendo ao método da soma. Se o quadro 3.1 não contiver qualquer factor-M, o fabricante, importador ou utilizador a jusante deve estabelecer um ou vários factores-M com base nos dados disponíveis para a substância. Para o estabelecimento e utilização dos factores-M, ver o ponto 4.1.3.5.5.5 do anexo I.
 
 Na coluna intitulada «Notas» enumeram-se as notas atribuídas a cada entrada. O significado das notas é o seguinte:
 
@@ -125,12 +127,6 @@ Contudo, as referidas substâncias são, por vezes, colocadas no mercado numa fo
 Estas substâncias podem conter um estabilizador. Se este modificar as propriedades perigosas da substância, indicadas pela classificação da Parte 3, deve prever-se uma classificação e uma rotulagem conformes às regras de classificação e rotulagem das misturas perigosas.
 
 Estas substâncias podem ser comercializadas numa forma explosiva; nesse caso, terão de ser testadas, utilizando métodos de ensaio apropriados. A classificação e a rotulagem deverão explicitar as suas propriedades explosivas.
-
-A classificação e a rotulagem desta substância dizem respeito à(s) propriedade(s) perigosa(s) correspondente(s) à(s) advertência(s) de perigo indicada(s) em combinação com a(s) classe(s) e categoria(s) de perigo referida(s). Os requisitos do artigo 4.º para os produtores, importadores e distribuidores desta substância aplicam-se a todas as restantes classes e categorias de perigo. Para as classes de perigo em que a via de exposição ou a natureza dos efeitos conduzir a uma diferenciação da classificação da classe de perigo, o produtor, importador ou distribuidor deve considerar as vias de exposição ou a natureza dos efeitos que ainda não tiverem sido considerados.
-
-O rótulo final deverá satisfazer os requisitos do artigo 17.º e do ponto 1.2 do Anexo I.
-
-A classificação e o rótulo desta substância dizem apenas respeito à(s) propriedade(s) perigosa(s) correspondente(s) à(s) advertência(s) de risco indicada(s). Os produtores, importadores e distribuidores desta substância devem proceder a uma investigação para tomar conhecimento dos dados pertinentes e acessíveis existentes sobre todas as outras propriedades para efeitos de classificação e rotulagem da substância. O rótulo final deverá satisfazer os requisitos da secção 7 do Anexo VI da Directiva 67/548/CEE.
 
 Não é necessário classificar a substância como cancerígena ou mutagénica se for possível provar que a substância contém menos de 0,1 % p/p de benzeno (número EINECS 200-753-7). A presente nota aplica-se apenas a determinadas substâncias complexas da Parte 3 derivadas do carvão e do petróleo.
 
@@ -223,7 +219,3 @@ Os limites de concentração e as classificações de natureza toxicológica que
 Salvo se forem indicados de outra forma, os limites de concentração são expressos em percentagem ponderal da substância na mistura.
 
 Quando não sejam indicados, os limites de concentração a utilizar na aplicação do método convencional de avaliação dos riscos para a saúde são os do Anexo II e na aplicação do método convencional de avaliação dos riscos ambientais são os do Anexo III da Directiva 1999/45/CE.
-
-Recomenda-se a actualização dos perigos físicos de algumas entradas do Quadro 3.2 no âmbito de uma próxima adaptação aos progressos técnicos.
-
-Até à actualização dessas entradas, os perigos físicos das entradas correspondentes de ambos os quadros não serão conformes. Essas entradas são indicadas com a referência no Quadro 3.2.

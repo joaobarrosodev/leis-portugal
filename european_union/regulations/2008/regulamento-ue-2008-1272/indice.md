@@ -266,7 +266,7 @@
 
 [4.1. Perigoso para o ambiente aquático](anexo-i/4-1-perigoso-para-o-ambiente-aquatico.md)
 
-### 5. PARTE 5: CLASSE DE PERIGO SUPLEMENTAR DA UE
+### 5. PARTE 5: PERIGOS ADICIONAIS
 
 [5.1. Perigoso para a camada de ozono](anexo-i/5-1-perigoso-para-a-camada-de-ozono.md)
 
@@ -296,7 +296,7 @@
 
 [2.7. Misturas que contenham (ligas de) cádmio e se destinem a ser utilizadas em soldadura (incluindo a brasagem)](anexo-ii/2-7-misturas-que-contenham-ligas-de-cadmio-e-se-destinem-a-s.md)
 
-[2.8. Misturas não classificadas como sensibilizantes mas que contenham pelo menos uma substância sensibilizante](anexo-ii/2-8-misturas-nao-classificadas-como-sensibilizantes-mas-que.md)
+[2.8. Misturas que contenham pelo menos uma substância sensibilizante](anexo-ii/2-8-misturas-que-contenham-pelo-menos-uma-substancia-sensibi.md)
 
 [2.9. Misturas líquidas que contenham hidrocarbonetos halogenados](anexo-ii/2-9-misturas-liquidas-que-contenham-hidrocarbonetos-halogena.md)
 
@@ -322,7 +322,7 @@
 
 [2. Part 2: supplemental hazard information](anexo-iii/2-part-2-supplemental-hazard-information.md)
 
-[3. Part 3: supplemental label elements/information on certain substances and mixtures](anexo-iii/3-part-3-supplemental-label-elements-information-on-certain.md)
+[3. Part 3: supplemental label elements/information on certain ►M2 —————◄ mixtures](anexo-iii/3-part-3-supplemental-label-elements-information-on-certain.md)
 
 ## ANEXO IV
 
@@ -343,6 +343,8 @@
 [2. PARTE 2: PERIGOS PARA A SAÚDE](anexo-v/2-parte-2-perigos-para-a-saude.md)
 
 [3. PARTE 3: PERIGOS PARA O AMBIENTE](anexo-v/3-parte-3-perigos-para-o-ambiente.md)
+
+[4. PARTE 4: PERIGOS ADICIONAIS](anexo-v/4-parte-4-perigos-adicionais.md)
 
 ## ANEXO VI
 
@@ -422,32 +424,32 @@
 
 > () JO L 144 de 4.6.1997, p. 19.
 
-> ([^*1^](http://publications.europa.eu/resource/cellar/96121758-5e7e-4afe-991f-40ee0d8ca77e.0018.03/DOC_1#src.E0029)) JO L 353 de 31.12.2008, p. 1»;
+> ([^*1^](http://publications.europa.eu/resource/cellar/d78af101-d8de-41cd-9dac-47aadb196cf6.0017.02/DOC_1#src.E0029)) JO L 353 de 31.12.2008, p. 1»;
 
-> ([^*2^](http://publications.europa.eu/resource/cellar/96121758-5e7e-4afe-991f-40ee0d8ca77e.0018.03/DOC_1#src.E0030)) JO L 353 de 31.12.2008, p. 1».
+> ([^*2^](http://publications.europa.eu/resource/cellar/d78af101-d8de-41cd-9dac-47aadb196cf6.0017.02/DOC_1#src.E0030)) JO L 353 de 31.12.2008, p. 1».
 
-> ([^*3^](http://publications.europa.eu/resource/cellar/96121758-5e7e-4afe-991f-40ee0d8ca77e.0018.03/DOC_1#src.E0031)) JO L 353 de 31.12.2008, p. 1»
+> ([^*3^](http://publications.europa.eu/resource/cellar/d78af101-d8de-41cd-9dac-47aadb196cf6.0017.02/DOC_1#src.E0031)) JO L 353 de 31.12.2008, p. 1»
 
-> () Até à data, o método de cálculo encontra-se validado para as misturas que contenham menos de 6 componentes voláteis. Esses componentes podem ser líquidos inflamáveis como os hidrocarbonetos, éteres, alcóois, ésteres (com excepção dos acrilatos) e água. Contudo, não se encontra ainda validado para as misturas que contenham compostos sulfurosos halogenados e/ou componentes fosfóricos, bem como acrilatos reactivos.
+> [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) ([^1^](http://publications.europa.eu/resource/cellar/d78af101-d8de-41cd-9dac-47aadb196cf6.0017.02/DOC_1#src.E0037)) Até à data, o método de cálculo encontra-se validado para as misturas que contenham menos de 6 componentes voláteis. Esses componentes podem ser líquidos inflamáveis como os hidrocarbonetos, éteres, álcoois, ésteres (com excepção dos acrilatos) e água. Contudo, não se encontra ainda validado para as misturas que contenham compostos sulfurosos halogenados e/ou componentes fosfóricos, bem como acrilatos reactivos.
 
-> () Se o ponto de inflamação calculado for, pelo menos, 5 ºC superior ao critério de classificação relevante, o método de cálculo não pode ser utilizado e o ponto de inflamação deve ser determinado experimentalmente.
+> ([^2^](http://publications.europa.eu/resource/cellar/d78af101-d8de-41cd-9dac-47aadb196cf6.0017.02/DOC_1#src.E0038)) Se o ponto de inflamação calculado exceder em menos de 5 °C o critério de classificação relevante, o método de cálculo não pode ser utilizado e o ponto de inflamação deve ser determinado experimentalmente.**◄**
 
-> () Ver pontos 28.1, 28.2 e 28.3 e Quadro 28.3 das Recomendações da ONU relativas ao Transporte de Mercadorias Perigosas, Manual de Ensaios e Critérios das Nações Unidas.
+> ([^2^](http://publications.europa.eu/resource/cellar/d78af101-d8de-41cd-9dac-47aadb196cf6.0017.02/DOC_1#src.E0040)) Ver pontos 28.1, 28.2 e 28.3 e Quadro 28.3 das Recomendações da ONU relativas ao Transporte de Mercadorias Perigosas, Manual de Ensaios e Critérios das Nações Unidas.
 
-> () Ver pontos 28.1, 28.2 e 28.3 e Quadro 28.3 das Recomendações da ONU relativas ao Transporte de Mercadorias Perigosas, Manual de Ensaios e Critérios.
+> ([^2^](http://publications.europa.eu/resource/cellar/d78af101-d8de-41cd-9dac-47aadb196cf6.0017.02/DOC_1#src.E0041)) Ver pontos 28.1, 28.2 e 28.3 e Quadro 28.3 das Recomendações da ONU relativas ao Transporte de Mercadorias Perigosas, Manual de Ensaios e Critérios.
 
-> () Conforme determinado pelos ensaios da série E prescritos na Parte II das Recomendações da ONU relativas ao Transporte de Mercadorias Perigosas, Manual de Ensaios e Critérios.
+> ([^2^](http://publications.europa.eu/resource/cellar/d78af101-d8de-41cd-9dac-47aadb196cf6.0017.02/DOC_1#src.E0042)) Conforme determinado pelos ensaios da série E prescritos na Parte II das Recomendações da ONU relativas ao Transporte de Mercadorias Perigosas, Manual de Ensaios e Critérios.
 
-> () Em relação aos ingredientes com estimativas de toxicidade aguda disponíveis para vias de exposição diferentes das mais adequadas, os valores podem ser extrapolados da(s) via(s) de exposição disponível para a via mais adequada. Nem todos os ingredientes exigem dados da exposição por via cutânea e inalatória. Todavia, no caso de os requisitos em matéria de dados respeitantes a ingredientes específicos incluírem estimativas de toxicidade aguda para a via de exposição cutânea e inalatória, os valores a utilizar na fórmula devem ser os da via de exposição requerida.
+> ([^2^](http://publications.europa.eu/resource/cellar/d78af101-d8de-41cd-9dac-47aadb196cf6.0017.02/DOC_1#src.E0044)) [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) Quando as misturas contêm componentes para os quais não se dispõe de dados de toxicidade aguda em relação a todas as vias de exposição, podem extrapolar-se estimativas de toxicidade aguda a partir dos dados disponíveis, aplicados às vias pertinentes (ver ponto 3.1.3.2). Todavia, legislação específica pode exigir que uma determinada via de exposição seja submetida a ensaio. Nestes casos, a classificação é efectuada para essa via, com base nas exigências legais.**◄**
 
-> () Actualmente, não existem modelos animais reconhecidos para testar a hipersensibilidade respiratória.
+> ([^3^](http://publications.europa.eu/resource/cellar/d78af101-d8de-41cd-9dac-47aadb196cf6.0017.02/DOC_1#src.E0046)) Actualmente, não existem modelos animais reconhecidos e validados para testar a hipersensibilidade respiratória. Em determinadas circunstâncias, os dados obtidos em estudos com animais podem proporcionar informações úteis para uma avaliação da suficiência da prova.
 
-> () Não se conhecem completamente os mecanismos que levam as substâncias a induzir sintomas de asma. Como medida preventiva, essas substâncias são consideradas sensibilizantes respiratórios. No entanto, se se puder demonstrar, com base em provas, que essas substâncias induzem sintomas de asma por irritação apenas em pessoas com hiper-reactividade brônquica, não deviam ser consideradas sensibilizantes respiratórios.
+> ([^4^](http://publications.europa.eu/resource/cellar/d78af101-d8de-41cd-9dac-47aadb196cf6.0017.02/DOC_1#src.E0047)) Não se conhecem completamente os mecanismos que levam as substâncias a induzir sintomas de asma. Como medida preventiva, essas substâncias são consideradas sensibilizantes respiratórios. No entanto, se se puder demonstrar, com base em provas, que essas substâncias induzem sintomas de asma por irritação apenas em pessoas com hiper-reactividade brônquica, não deviam ser consideradas sensibilizantes respiratórios.
 
-> () Reconhece-se que o índice de acasalamento e o índice de fertilidade podem também ser afectados pelo macho.
+> ([^4^](http://publications.europa.eu/resource/cellar/d78af101-d8de-41cd-9dac-47aadb196cf6.0017.02/DOC_1#src.E0049)) Reconhece-se que o índice de acasalamento e o índice de fertilidade podem também ser afectados pelo macho.
 
-> () A Agência fornecerá orientações específicas sobre o modo como estes dados respeitantes a essas substâncias podem ser usados de modo a respeitarem os requisitos dos critérios de classificação.
+> ([^*4^](http://publications.europa.eu/resource/cellar/d78af101-d8de-41cd-9dac-47aadb196cf6.0017.02/DOC_1#src.E0050)) A Agência Europeia dos Produtos Químicos emitiu orientações específicas sobre o modo como estes dados respeitantes a essas substâncias podem ser usados de modo a respeitarem os requisitos dos critérios de classificação.
 
-> () JO L 244 de 29.9.2000, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/d78af101-d8de-41cd-9dac-47aadb196cf6.0017.02/DOC_1#src.E0055)) JO L 286 de 31.10.2009, p. 1.
 
-> () JO C 146 A de 15.6.1990.
+> ([^5^](http://publications.europa.eu/resource/cellar/d78af101-d8de-41cd-9dac-47aadb196cf6.0017.02/DOC_1#src.E0057)) JO C 146 A de 15.6.1990.

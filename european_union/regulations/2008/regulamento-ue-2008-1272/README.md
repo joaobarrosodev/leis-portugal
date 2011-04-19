@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2008-12-31 | Regulamento (CE) n. o 1272/2008 do Parlamento Europeu e do Conselho, de 16 de Dezembro de 2008 |
 | 2010-12-01 | REGULAMENTO (CE) N. o 790/2009 |
+| 2011-04-19 | REGULAMENTO (UE) N. o 286/2011 |

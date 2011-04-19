@@ -311,29 +311,3 @@
 |  | SL | Jedko za dihalne poti. |
 |  | FI | Hengityselimiä syövyttävää. |
 |  | SV | Frätande på luftvägarna. |
-
-| EUH 059 | Língua | Additional EU Hazard Class |
-| --- | --- | --- |
-|  | BG | Опасно за озоновия слой. |
-|  | ES | Peligroso para la capa de ozono. |
-|  | CS | Nebezpečný pro ozonovou vrstvu. |
-|  | DA | Farlig for ozonlaget. |
-|  | DE | Die Ozonschicht schädigend. |
-|  | ET | Ohtlik osoonikihile. |
-|  | EL | Επικίνδυνο για τη στιβάδα του όζοντος. |
-|  | EN | Hazardous to the ozone layer. |
-|  | FR | Dangereux pour la couche d’ozone. |
-|  | GA | Guaiseach don chiseal ózóin. |
-|  | IT | Pericoloso per lo strato di ozono. |
-|  | LV | Bīstams ozona slānim. |
-|  | LT | Pavojinga ozono sluoksniui. |
-|  | HU | Veszélyes az ózonrétegre. |
-|  | MT | Perikoluż għas-saff ta' l-ożonu. |
-|  | NL | Gevaarlijk voor de ozonlaag. |
-|  | PL | Stwarza zagrożenie dla warstwy ozonowej. |
-|  | PT | Perigoso para a camada de ozono. |
-|  | RO | Periculos pentru stratul de ozon. |
-|  | SK | Nebezpečný pre ozónovú vrstvu. |
-|  | SL | Nevarno za ozonski plašč. |
-|  | FI | Vaarallista otsonikerrokselle. |
-|  | SV | Farligt för ozonskiktet. |

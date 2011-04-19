@@ -8,7 +8,7 @@ Categoria Critérios
 
 1 Qualquer gás que possa, em geral por fornecimento de oxigénio, causar ou contribuir mais do que o ar para a combustão de outras matérias.
 
-Os «gases que podem causar ou favorecer, mais do que o ar, a combustão de outras matérias» são gases puros ou misturas gasosas com um poder comburente superior a 23,5 % determinado segundo o método descrito na norma ISO 10156 alterada ou na norma ISO 10156-2 alterada.
+Os «gases que podem causar ou contribuir mais do que o ar para a combustão de outras matérias» são gases puros ou misturas gasosas com um poder comburente superior a 23,5 % determinado segundo o método descrito na norma ISO 10156 alterada ou na norma ISO 10156-2 alterada.
 
 Os elementos do rótulo devem ser utilizados para substâncias ou misturas que preencham os critérios de classificação nesta classe de perigo, de acordo com o Quadro 2.4.2.
 

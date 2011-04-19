@@ -2,7 +2,11 @@
 
 No rótulo das embalagens das misturas não classificadas como perigosas que contenham:
 
-— ≥ 0,1 % de uma substância classificada como sensibilizante cutâneo de categoria 1, sensibilizante respiratório de categoria 1 ou substância cancerígena de categoria 2; ou
+— ≥ 0,1 % de uma substância classificada como sensibilizante cutâneo de categoria 1 ou 1B, sensibilizante respiratório de categoria 1 ou 1B ou substância cancerígena de categoria 2, ou
+
+— ≥ 0,01 % de uma substância classificada como sensibilizante cutâneo de categoria 1A, sensibilizante respiratório de categoria 1A, ou
+
+— ≥ um décimo do limite de concentração específica para uma substância classificada como sensibilizante cutâneo ou sensibilizante respiratório cujo limite de concentração específica seja inferior a 0,1 %, ou
 
 — ≥ 0,1 % de uma substância classificada como tóxica para a reprodução das categorias 1A, 1B e 2, ou com efeitos sobre a lactação ou através dela; ou
 

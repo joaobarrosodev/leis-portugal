@@ -41,7 +41,7 @@ e) Divisão 1.5 Substâncias ou misturas muito insensíveis que apresentam perig
 | Categoria | Critérios |
 | --- | --- |
 | Explosivos instáveis ou explosivos das Divisões 1.1 a 1.6 | Em relação aos explosivos das Divisões 1.1 a 1.6, os ensaios essenciais que têm de ser realizados são os seguintes: |
-| Explosibilidade: de acordo com a Série de Ensaios 2 da ONU (secção 12 do Manual de Ensaios e Critérios das Recomendações da ONU relativas ao Transporte de Mercadorias Perigosas). Os explosivos intencionais [()](http://publications.europa.eu/resource/cellar/96121758-5e7e-4afe-991f-40ee0d8ca77e.0018.03/DOC_1#E0035) não serão submetidos aos ensaios da série 2 da ONU. |  |
+| Explosibilidade: de acordo com a Série de Ensaios 2 da ONU (secção 12 do Manual de Ensaios e Critérios das Recomendações da ONU relativas ao Transporte de Mercadorias Perigosas). Os explosivos intencionais [()](http://publications.europa.eu/resource/cellar/d78af101-d8de-41cd-9dac-47aadb196cf6.0017.02/DOC_1#E0035) não serão submetidos aos ensaios da série 2 da ONU. |  |
 | Sensibilidade: de acordo com a Série de Ensaios 3 da ONU (secção 13 do Manual de Ensaios e Critérios das Recomendações da ONU relativas ao Transporte de Mercadorias Perigosas). |  |
 | Estabilidade térmica: de acordo com o ensaio 3.c) da série de Ensaios da ONU (subsecção 13.6.1 do Manual de Ensaios e Critérios das Recomendações da ONU relativas ao Transporte de Mercadorias Perigosas). São necessários mais ensaios para a atribuição da divisão correcta |  |
 | (^1^) Incluem-se substâncias, misturas e artigos fabricados com vista a produzir um efeito prático explosivo ou pirotécnico. |  |
@@ -74,7 +74,7 @@ a menos que esteja demonstrado que o perigo corresponde a uma das categorias de 
 
 As propriedades explosivas estão associadas à presença de determinados grupos químicos numa molécula, que podem reagir e produzir aumentos muito rápidos da temperatura ou da pressão. O procedimento de despistagem permite detectar a presença desses grupos reactivos e identificar o potencial de libertação rápida de energia. Se o procedimento de despistagem permitir concluir que a substância ou mistura é potencialmente explosiva, terá de recorrer-se ao procedimento de aceitação (ver ponto 10.3 das Recomendações da ONU relativas ao Transporte de Mercadorias Perigosas, Manual de Ensaios e Critérios).
 
-Não são exigidos nem o ensaio de propagação da detonação da série 1, tipo a), nem o ensaio de sensibilidade ao choque detonador da série 2, tipo a), se a energia de decomposição exotérmica das matérias orgânicas for inferior a 800 J/g.
+Não são exigidos nem o ensaio de propagação da detonação da série 1, tipo a), nem o ensaio de sensibilidade ao choque detonador da série 2, tipo a), se a energia de decomposição exotérmica das matérias orgânicas for inferior a 800 J/g. Para as substâncias orgânicas e as misturas de substâncias orgânicas com uma energia de decomposição igual ou superior a 800 J/g, não é necessário realizar os ensaios 1 a) nem 2 a) se for «não» o resultado do ensaio de morteiro balístico Mk.IIId (F.1) ou o ensaio de morteiro balístico (F.2) ou o ensaio BAM Trauzl (F.3) com escorvamento com um detonador padrão n.º 8 (ver apêndice 1 do Manual de Ensaios e Critérios das Recomendações da ONU relativas ao Transporte de Mercadorias Perigosas). Neste caso, considera-se que os resultados dos ensaios 1 a) e 2 a) são «-».
 
 2.1.4.3. Uma substância ou mistura não será classificada como explosiva, se:
 

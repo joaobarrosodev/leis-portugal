@@ -20,4 +20,4 @@ a) Nenhuma das substâncias contidas na mistura apresenta nenhuma dessas proprie
 
 b) Em caso de alteração da composição de uma mistura, existem provas científicas que indicam que a avaliação das informações relativas à mistura não implicaria a alteração da classificação;
 
-c) No caso de ser colocada no mercado sob a forma de embalagem aerossol, a mistura satisfaz o disposto no n.º 1-A do artigo 8.º da Directiva 75/324/CEE do Conselho, de 20 de Maio de 1975, relativa à aproximação das legislações dos Estados-Membros respeitantes às embalagens aerossóis ([^27^](http://publications.europa.eu/resource/cellar/96121758-5e7e-4afe-991f-40ee0d8ca77e.0018.03/DOC_1#E0027)).
+c) No caso de ser colocada no mercado sob a forma de embalagem aerossol, a mistura satisfaz o disposto no n.º 1-A do artigo 8.º da Directiva 75/324/CEE do Conselho, de 20 de Maio de 1975, relativa à aproximação das legislações dos Estados-Membros respeitantes às embalagens aerossóis ([^27^](http://publications.europa.eu/resource/cellar/d78af101-d8de-41cd-9dac-47aadb196cf6.0017.02/DOC_1#E0027)).

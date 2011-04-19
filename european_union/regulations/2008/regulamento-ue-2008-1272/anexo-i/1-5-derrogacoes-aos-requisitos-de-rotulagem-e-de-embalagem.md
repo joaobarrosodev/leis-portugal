@@ -62,7 +62,7 @@ b) A substância ou mistura esteja classificada numa ou em várias das seguintes
 
 3) Perigoso para o ambiente aquático — toxicidade crónica da categoria 3 ou 4.
 
-1.5.2.1.3. O pictograma, a advertência de perigo e a recomendação de prudência associados às categorias de perigo a seguir enumeradas podem ser omitidos dos elementos do rótulo exigidos pelo artigo 17.º quando:
+1.5.2.1.3. [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) O pictograma, a palavra-sinal, a advertência de perigo e a recomendação de prudência associados às categorias de perigo a seguir enumeradas podem ser omitidos dos elementos do rótulo exigidos pelo artigo 17.º quando:**◄**
 
 a) O conteúdo do pacote não ultrapasse 125 ml; e
 
@@ -74,7 +74,7 @@ Os elementos do rótulo exigidos pelo artigo 17.º podem ser omitidos nas embala
 
 a) O conteúdo de cada embalagem solúvel não ultrapasse o volume de 25 ml;
 
-b) A classificação do conteúdo da embalagem solúvel corresponda exclusivamente a uma ou várias das categorias de perigo referidas na alínea b) do ponto 1.5.2.1.1; e
+b) A classificação do conteúdo da embalagem solúvel corresponda exclusivamente a uma ou várias das categorias de perigo referidas na alínea b) do ponto 1.5.2.1.1, na alínea b) do ponto 1.5.2.1.2 ou na alínea b) do ponto 1.5.2.1.3; e
 
 c) A embalagem solúvel esteja contida numa embalagem exterior que preencha integralmente os requisitos do artigo 17.º.
 

@@ -45,19 +45,19 @@ ii) Para as substâncias para as quais não tenha sido fixado um factor-M para a
 | Toxicidade aguda: |  |
 | — Categorias 1-3 | 0,1 % |
 | — Categoria 4 | 1 % |
-| Corrosão/irritação cutânea | 1 % [()](http://publications.europa.eu/resource/cellar/96121758-5e7e-4afe-991f-40ee0d8ca77e.0018.03/DOC_1#E0032) |
-| Lesões oculares graves/irritação ocular | 1 % [()](http://publications.europa.eu/resource/cellar/96121758-5e7e-4afe-991f-40ee0d8ca77e.0018.03/DOC_1#E0033) |
+| Corrosão/irritação cutânea | 1 % [()](http://publications.europa.eu/resource/cellar/d78af101-d8de-41cd-9dac-47aadb196cf6.0017.02/DOC_1#E0032) |
+| Lesões oculares graves/irritação ocular | 1 % [()](http://publications.europa.eu/resource/cellar/d78af101-d8de-41cd-9dac-47aadb196cf6.0017.02/DOC_1#E0033) |
 | Perigoso para o ambiente aquático |  |
-| — Toxicidade aguda da categoria 1 | 0,1 % [()](http://publications.europa.eu/resource/cellar/96121758-5e7e-4afe-991f-40ee0d8ca77e.0018.03/DOC_1#E0034) |
-| — Toxicidade crónica da categoria 1 | 0,1 % [()](http://publications.europa.eu/resource/cellar/96121758-5e7e-4afe-991f-40ee0d8ca77e.0018.03/DOC_1#E0034) |
+| — Toxicidade aguda da categoria 1 | 0,1 % [()](http://publications.europa.eu/resource/cellar/d78af101-d8de-41cd-9dac-47aadb196cf6.0017.02/DOC_1#E0034) |
+| — Toxicidade crónica da categoria 1 | 0,1 % [()](http://publications.europa.eu/resource/cellar/d78af101-d8de-41cd-9dac-47aadb196cf6.0017.02/DOC_1#E0034) |
 | — Toxicidade crónica das categorias 2-4 | 1 % |
 | (^1^) Ou < 1 % quando necessário, ver ponto 3.2.3.3.1. (^2^) Ou < 1 % quando necessário, ver ponto 3.3.3.3.1. (^3^) Ou < 0,1 % quando necessário, ver ponto 4.1.3.1. |  |
 
-Os valores-limite genéricos são percentagens em peso, excepto no caso de misturas gasosas, em que são percentagens em volume.
+Os valores-limite genéricos são percentagens em peso, excepto no caso de misturas gasosas, em que, para essas classes de perigo, podem ficar mais bem descritos como percentagens em volume.
 
 Se a própria mistura não tiver sido submetida a ensaios para determinação das suas propriedades perigosas, mas se existirem dados suficientes acerca de misturas semelhantes submetidas a ensaios e de substâncias perigosas individuais constituintes da mistura para caracterizar correctamente os perigos da mistura, esses dados devem ser usados em conformidade com os princípios de extrapolação referidos no n.º 4 do artigo 9.º para cada classe de perigo incluída nas Partes 3 e 4 do presente anexo, sob reserva de quaisquer disposições específicas aplicáveis às misturas incluídas em cada classe de perigo.
 
-Se uma mistura for diluída com uma substância (diluente) classificada numa categoria de perigo equivalente ou inferior ao ingrediente original menos perigoso e se não for de esperar que afecte a classificação de perigo de outros ingredientes, aplicar-se-á uma das seguintes alternativas:
+[**►M2**](http://publications.europa.eu/resource/celex/32011R0286) Se uma mistura submetida a ensaio**◄** for diluída com uma substância (diluente) classificada numa categoria de perigo equivalente ou inferior ao ingrediente original menos perigoso e se não for de esperar que afecte a classificação de perigo de outros ingredientes, aplicar-se-á uma das seguintes alternativas:
 
 — a nova mistura será classificada como equivalente à mistura original,
 
@@ -65,11 +65,11 @@ Se uma mistura for diluída com uma substância (diluente) classificada numa cat
 
 — no caso da toxicidade aguda, o método de classificação de misturas baseado em ingredientes da mistura (fórmula de aditividade).
 
-Pode pressupor-se que a categoria de perigo de um lote de produção de uma mistura é substancialmente equivalente à de outro lote de produção do mesmo produto comercializado, produzido pelo mesmo fornecedor ou sob o seu controlo, a menos que haja razões para crer que existe uma variação significativa tal que a classificação de perigo do lote tenha mudado. Caso se verifique esta última situação, é necessária uma nova avaliação.
+Pode pressupor-se que a categoria de perigo de um lote de produção de uma mistura submetido a ensaio é substancialmente equivalente à de outro lote de produção do mesmo produto comercializado não ensaiado, se tiver sido produzido pelo mesmo fornecedor ou sob o seu controlo, a menos que haja razões para crer que existe uma variação significativa tal que a classificação de perigo do lote não ensaiado tenha mudado. Caso se verifique esta última situação, é necessária uma nova avaliação.
 
-No caso da classificação de misturas abrangidas pelos pontos 3.1, 3.2, 3.3, 3.8, 3.9, 3.10 e 4.1, se uma mistura for classificada na categoria ou subcategoria de perigo mais elevada e se a concentração dos ingredientes da mistura que estiverem nessa categoria ou subcategoria aumentar, a nova mistura será classificada nessa categoria ou subcategoria sem ensaios adicionais.
+No caso da classificação de misturas abrangidas pelos pontos 3.1, 3.2, 3.3, 3.8, 3.9, 3.10 e 4.1, se uma mistura ensaiada for classificada na categoria ou subcategoria de perigo mais elevada e se a concentração dos componentes da mistura ensaiada que estiverem nessa categoria ou subcategoria aumentar, a mistura não ensaiada resultante será classificada nessa categoria ou subcategoria sem ensaios adicionais.
 
-No caso da classificação de misturas abrangidas pelos pontos 3.1, 3.2, 3.3, 3.8, 3.9, 3.10 e 4.1, para três misturas com ingredientes de perigosidade idêntica, em que as misturas A e B se encontrem na mesma categoria de perigo e a mistura C tenha os mesmos ingredientes activos perigosos com concentrações intermédias em relação às concentrações dos ingredientes perigosos presentes nas misturas A e B, então partir-se-á do princípio de que a mistura C se encontra na mesma categoria de perigo que as misturas A e B.
+No caso da classificação de misturas abrangidas pelos pontos 3.1, 3.2, 3.3, 3.8, 3.9, 3.10 e 4.1, para três misturas (A, B e C) com componentes idênticos, em que as misturas A e B tenham sido ensaiadas e se encontrem na mesma categoria de perigo e a mistura C não ensaiada tenha os mesmos componentes perigosos que as misturas A e B, mas em concentrações intermédias em relação às concentrações nas misturas A e B, então partir-se-á do princípio de que a mistura C se encontra na mesma categoria de perigo que as misturas A e B.
 
 Atendendo ao seguinte:
 
@@ -85,7 +85,7 @@ c) A concentração do ingrediente A na mistura i) é igual à do ingrediente C 
 
 d) Os dados relativos aos perigos respeitantes a A e a C estão disponíveis e são substancialmente equivalentes, ou seja, encontram-se na mesma categoria de perigo e não se espera que afectem a classificação de perigo de B.
 
-Se a mistura i) já estiver classificada numa determinada classe de perigo com base em dados de ensaios, a mistura ii) será classificada na mesma categoria de perigo.
+Se uma das misturas i) ou ii) já estiver classificada com base em dados de ensaios, então a outra mistura será classificada na mesma categoria de perigo.
 
 Definem-se as seguintes variações na concentração inicial para a aplicação da alínea a) do n.º 2 do artigo 15.º:
 

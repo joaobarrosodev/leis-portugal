@@ -71,7 +71,7 @@ Irritante para os olhos (Categoria 2) Se, quando aplicada no olho do animal, a s
 
 | Classificação | Categoria 1 | Categoria 2 |
 | --- | --- | --- |
-| Pictogramas GHS |  |  |
+| Pictogramas GHS |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) **◄** |
 | Palavra-sinal | Perigo | Atenção |
 | Advertência de perigo | H318: Provoca lesões oculares graves | H319: Provoca irritação ocular grave |
 | Recomendação de prudência — Prevenção | P280 | P264 P280 |

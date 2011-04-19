@@ -12,7 +12,9 @@ Os códigos usados são os que foram apresentados no Quadro 1.1 e no ponto 1.1.2
 | O; R8 | gasoso | Ox. Gas 1 | H270 |  |
 | O; R8 | líquido, sólido | Sem correspondência directa. |  |  |
 | O; R9 | líquido | Ox. Liq. 1 | H271 |  |
-| O; R9 | sólido | Ox.Liq. 1 | H271 |  |
+| [▼C1](http://publications.europa.eu/resource/celex/32008R1272R%2804%29) |  |  |  |  |
+| O; R9 | sólido | Ox. Sol. 1 | H271 |  |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |
 | R10 | líquido | Sem correspondência directa. Correspondência correcta de R10, líquido: — Flam. Liq. 1, H224 se o ponto de inflamação for < 23 ºC e o ponto de ebulição inicial for ≤ 35 ºC — Flam. Liq. 2, H225 se o ponto de inflamação for < 23 ºC e o ponto de ebulição inicial for > 35 ºC — Flam. Liq. 3, H226 se o ponto de inflamação for ≥ 23 ºC |  |  |
 | F; R11 | líquido | Sem correspondência directa. Correspondência correcta de F; R11, líquido: — Flam. Liq. 1, H224 se o ponto de ebulição inicial for ≤ 35 ºC — Flam. Liq. 2, H225 se o ponto de ebulição inicial for > 35 ºC |  |  |
 | F; R11 | sólido | Sem correspondência directa. |  |  |
@@ -24,21 +26,23 @@ Os códigos usados são os que foram apresentados no Quadro 1.1 e no ponto 1.1.2
 | F; R15 |  | Sem correspondência. |  |  |
 | F; R17 | líquido | Pyr. Liq. 1 | H250 |  |
 | F; R17 | sólido | Pyr. Sol. 1 | H250 |  |
-| Xn; R20 | gasoso | Acute Tox 4 | H332 | (1) |
-| Xn; R20 | vapor | Acute Tox 4 | H332 | (1) |
-| Xn; R20 | poeira/névoa | Acute Tox 4 | H332 |  |
-| Xn; R21 |  | Acute Tox 4 | H312 | (1) |
-| Xn; R22 |  | Acute Tox 4 | H302 | (1) |
-| T; R23 | gasoso | Acute Tox 3 | H331 | (1) |
-| T; R23 | vapor | Acute Tox 2 | H330 |  |
-| T; R23 | poeira/névoa | Acute Tox 3 | H331 | (1) |
-| T; R24 |  | Acute Tox 3 | H311 | (1) |
-| T; R25 |  | Acute Tox 3 | H301 | (1) |
-| T+; R26 | gasoso | Acute Tox 2 | H330 | (1) |
-| T+; R26 | vapor | Acute Tox 1 | H330 |  |
-| T+; R26 | poeira/névoa | Acute Tox 2 | H330 | (1) |
-| T+; R27 |  | Acute Tox 1 | H310 |  |
-| T+; R28 |  | Acute Tox 2 | H300 | (1) |
+| [▼C1](http://publications.europa.eu/resource/celex/32008R1272R%2804%29) |  |  |  |  |
+| Xn; R20 | gasoso | Acute Tox. 4 | H332 | (1) |
+| Xn; R20 | vapor | Acute Tox. 4 | H332 | (1) |
+| Xn; R20 | poeira/névoa | Acute Tox. 4 | H332 |  |
+| Xn; R21 |  | Acute Tox. 4 | H312 | (1) |
+| Xn; R22 |  | Acute Tox. 4 | H302 | (1) |
+| T; R23 | gasoso | Acute Tox. 3 | H331 | (1) |
+| T; R23 | vapor | Acute Tox. 2 | H330 |  |
+| T; R23 | poeira/névoa | Acute Tox. 3 | H331 | (1) |
+| T; R24 |  | Acute Tox. 3 | H311 | (1) |
+| T; R25 |  | Acute Tox. 3 | H301 | (1) |
+| T+; R26 | gasoso | Acute Tox. 2 | H330 | (1) |
+| T+; R26 | vapor | Acute Tox. 1 | H330 |  |
+| T+; R26 | poeira/névoa | Acute Tox. 2 | H330 | (1) |
+| T+; R27 |  | Acute Tox. 1 | H310 |  |
+| T+; R28 |  | Acute Tox. 2 | H300 | (1) |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |
 | R33 |  | STOT RE 2 | H373 | (3) |
 | C; R34 |  | Skin Corr. 1B | H314 | (2) |
 | C; R35 |  | Skin Corr. 1A | H314 |  |
@@ -88,12 +92,14 @@ Os códigos usados são os que foram apresentados no Quadro 1.1 e no ponto 1.1.2
 | Repr. Cat. 2; R60 Repr. Cat. 3; R63 |  | Repr. 1B | H360Fd |  |
 | Repr. Cat. 1; R61 Repr. Cat. 3; R62 |  | Repr. 1A | H360Df |  |
 | Repr. Cat. 2; R61 Repr. Cat. 3; R62 |  | Repr. 1B | H360Df |  |
-| N; R50 |  | Acute Aquatic. 1 | H400 |  |
-| N; R50-53 |  | Acute Aquatic. 1 Chronic Aquatic. 1 | H400 H410 |  |
-| N; R51-53 |  | Chronic Aquatic. 2 | H411 |  |
-| R52-53 |  | Chronic Aquatic. 3 | H412 |  |
-| R53 |  | Chronic Aquatic. 4 | H413 |  |
-| N; R59 |  | Ozone | EUH059 |  |
+| [▼C1](http://publications.europa.eu/resource/celex/32008R1272R%2804%29) |  |  |  |  |
+| N; R50 |  | Aquatic Acute 1 | H400 |  |
+| N; R50-53 |  | Aquatic Acute 1 Aquatic Chronic 1 | H400 H410 |  |
+| N; R51-53 |  | Aquatic Chronic 2 | H411 |  |
+| R52-53 |  | Aquatic Chronic 3 | H412 |  |
+| R53 |  | Aquatic Chronic 4 | H413 |  |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |
+| N; R59 |  | Ozone | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) H420**◄** |  |
 | Nota 1 Para estas classes, é possível usar as classificações mínimas recomendadas, tal como definido no ponto 1.2.1.1 do Anexo VI. Podem estar disponíveis dados ou outras informações que indiquem que é apropriada a reclassificação numa categoria mais rigorosa. Nota 2 Recomenda-se classificar na categoria 1B embora, em determinados casos, fosse também possível aplicar a classificação 1C. O recurso aos dados originais pode não permitir a distinção entre as categorias 1B ou 1C, uma vez que, segundo o Regulamento (CE) n.º 440/2008, o período de exposição teve normalmente até quatro horas de duração. Todavia, de futuro, quando os dados derivarem de ensaios efectuados segundo uma abordagem sequencial, tal como previsto no Regulamento (CE) n.º 440/2008, deve considerar-se a categoria 1C. Nota 3 Se estiver provado, de forma conclusiva, que nenhuma outra via de exposição pode causar o perigo, a via de exposição poderia, de futuro, ser incluída na advertência de perigo. Nota 4 As advertências de perigo H360 e H361 indicam um receio geral relativamente a ambas as propriedades ligadas à reprodução, os efeitos sobre a fertilidade e sobre o desenvolvimento; «Pode afectar a fertilidade ou o nascituro»/«Suspeito de afectar a fertilidade ou o nascituro». De acordo com os critérios de classificação (Anexo I, ponto 3.7), a advertência de perigo geral pode ser substituída pela advertência que indica apenas a propriedade preocupante, caso se prove que os efeitos quer sobre a fertilidade quer sobre o desenvolvimento não são relevantes. |  |  |  |  |
 
 Directiva 67/548/CEE Presente regulamento

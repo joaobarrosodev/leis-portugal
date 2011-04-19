@@ -51,13 +51,13 @@ e) Qualquer peróxido orgânico que, nos ensaios em laboratório, não detone ne
 
 f) Qualquer peróxido orgânico que, nos ensaios em laboratório, não detone no estado de cavitação, não deflagre e reaja pouco ou nada ao aquecimento em ambiente fechado e só manifeste uma potência explosiva fraca ou nula deve definir-se como peróxido orgânico do TIPO F;
 
-g) Qualquer peróxido orgânico que, nos ensaios em laboratório, não detone no estado de cavitação, não deflagre e não reaja ao aquecimento em ambiente fechado, nem manifeste nenhuma potência explosiva, desde que seja termicamente estável, isto é, a TDAA seja de, pelo menos, 60 ºC para um pacote de 50 kg ([^32^](http://publications.europa.eu/resource/cellar/96121758-5e7e-4afe-991f-40ee0d8ca77e.0018.03/DOC_1#E0040)), e, no caso de misturas líquidas, seja utilizado para dessensibilização um diluente com um ponto de ebulição não inferior a 150 ºC deve definir-se como peróxido orgânico do TIPO G. Se o peróxido orgânico não for termicamente estável ou se for utilizado para dessensibilização um diluente com um ponto de ebulição inferior a 150 ºC, o peróxido orgânico deve definir-se como peróxido orgânico do TIPO F.
+g) Qualquer peróxido orgânico que, nos ensaios em laboratório, não detone no estado de cavitação, não deflagre e não reaja ao aquecimento em ambiente fechado, nem manifeste nenhuma potência explosiva, desde que seja termicamente estável, isto é, a TDAA seja de, pelo menos, 60 ºC para um pacote de 50 kg ([^32^](http://publications.europa.eu/resource/cellar/d78af101-d8de-41cd-9dac-47aadb196cf6.0017.02/DOC_1#E0041)), e, no caso de misturas líquidas, seja utilizado para dessensibilização um diluente com um ponto de ebulição não inferior a 150 ºC deve definir-se como peróxido orgânico do TIPO G. Se o peróxido orgânico não for termicamente estável ou se for utilizado para dessensibilização um diluente com um ponto de ebulição inferior a 150 ºC, o peróxido orgânico deve definir-se como peróxido orgânico do TIPO F.
 
 Não é necessário submeter ao controlo de temperatura os peróxidos orgânicos seguintes:
 
 a) Peróxidos orgânicos dos Tipos B e C com uma TDAA ≤ 50 ºC;
 
-b) Peróxidos orgânicos do tipo D que manifestem uma reacção média durante o aquecimento em ambiente fechado ([^33^](http://publications.europa.eu/resource/cellar/96121758-5e7e-4afe-991f-40ee0d8ca77e.0018.03/DOC_1#E0041)) e com uma TDAA ≤ 50 ºC ou que manifestem uma reacção reduzida ou nula durante o aquecimento em ambiente fechado com uma Tdaa ≤ 45 ºC; e
+b) Peróxidos orgânicos do tipo D que manifestem uma reacção média durante o aquecimento em ambiente fechado ([^33^](http://publications.europa.eu/resource/cellar/d78af101-d8de-41cd-9dac-47aadb196cf6.0017.02/DOC_1#E0042)) e com uma TDAA ≤ 50 ºC ou que manifestem uma reacção reduzida ou nula durante o aquecimento em ambiente fechado com uma Tdaa ≤ 45 ºC; e
 
 c) Peróxidos orgânicos dos tipos E e F com uma TDAA ≤ 45 ºC.
 
