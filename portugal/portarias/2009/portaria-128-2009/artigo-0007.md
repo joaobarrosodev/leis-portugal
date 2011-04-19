@@ -6,8 +6,10 @@
 
 3 - O beneficiário que tenha prestado trabalho a qualquer título à entidade promotora nos dois anos anteriores à apresentação da candidatura não pode ser afecto a projecto de trabalho socialmente necessário organizado por esta.
 
-4 - O mesmo beneficiário não pode ser afecto a projectos sucessivos ou interpolados promovidos pela mesma entidade, salvo situações excepcionais, especialmente justificáveis e atendíveis.
+4 - O mesmo beneficiário não pode ser afecto a projectos sucessivos ou interpolados promovidos pela mesma entidade no âmbito de novos contratos celebrados na sequência de novas candidaturas.
 
-5 - Compete ao conselho directivo do Instituto do Emprego e Formação Profissional, I. P., apreciar as situações referidas no número anterior.
+5 - (Revogado.)
 
 6 - A existência de oferta de emprego conveniente ou de formação profissional adequada tem prioridade sobre o exercício de trabalho socialmente necessário.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 164/2011 - Diário da República n.º 76/2011, Série I de 2011-04-18](https://diariodarepublica.pt/dr/detalhe/portaria/164-2011-276811), em vigor a partir de 2011-04-19
