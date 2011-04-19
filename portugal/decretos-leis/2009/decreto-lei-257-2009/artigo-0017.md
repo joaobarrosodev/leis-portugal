@@ -1,10 +1,10 @@
 ###### Artigo 17.º — Restrições gerais à comercialização
 
-1 - Os lotes de semente e batata-semente de variedades de conservação só podem:
+1 - Os lotes de semente e batata-semente de variedades de conservação só podem ser comercializados:
 
-a) Ser comercializados se as variedades tiverem sido produzidas na sua região de origem ou numa região suplementar aprovada;
+a) Se as variedades tiverem sido produzidas na sua região de origem ou numa região suplementar, nos termos do artigo 13.º;
 
-b) Ser comercializados unicamente nas suas regiões de origem.
+b) Unicamente na sua região de origem.
 
 2 - Em derrogação à alínea b) do número anterior, a DGADR pode aprovar regiões suplementares, no País, para a comercialização de sementes de uma variedade de conservação desde que, as mesmas regiões sejam comparáveis à da região de origem no que diz respeito aos habitats naturais e seminaturais dessa variedade.
 
@@ -13,3 +13,5 @@ b) Ser comercializados unicamente nas suas regiões de origem.
 4 - A DGADR deve informar a Comissão Europeia e os outros Estados membros da aprovação dessas regiões suplementares.
 
 5 - Quando a DGADR aprovar regiões suplementares para a produção de sementes em conformidade com o artigo 13.º, não se aplica a derrogação prevista no n.º 2.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 54/2011 - Diário da República n.º 74/2011, Série I de 2011-04-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2011-276796), em vigor a partir de 2011-04-19

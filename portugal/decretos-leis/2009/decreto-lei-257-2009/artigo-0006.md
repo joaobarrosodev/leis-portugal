@@ -1,7 +1,17 @@
-###### Artigo 6.º — Restrições à admissão
+###### Artigo 6.º — Indeferimento do pedido de inscrição
 
-Não é admitida à inscrição no CNV uma variedade de conservação que:
+O pedido de inscrição de uma variedade abrangida pelo presente decreto-lei é indeferido quando a variedade:
 
-a) Esteja inscrita no Catálogo Comum de Variedades de Espécies Agrícolas (Catálogo Comum) ou no CNV enquanto variedade diferente de variedade de conservação ou se tiver sido excluída do Catálogo Comum ou do CNV nos dois últimos anos ou nos dois últimos anos a contar do termo do prazo concedido nos termos do n.º 2 do artigo 11.º do Decreto-Lei n.º 154/2004, de 30 de Junho;
+a) Esteja inscrita nos Catálogos Comuns de Variedades de Espécies Agrícolas e de Espécies Hortícolas (Catálogos Comuns);
 
-b) Esteja protegida por um direito comunitário de protecção das variedades vegetais, tal como previsto no Regulamento (CE) n.º <a href="eurlex.asp?ano=1994&id=394R2100" title="Link para Regulamento da Comunidade Europeia">2100/94</a>, do Conselho, de 27 de Julho, relativo ao regime comunitário de protecção das variedades vegetais ou por um direito nacional de protecção de variedades vegetais, de acordo com o Decreto-Lei n.º 213/90, de 28 de Junho, que estabelece o regime jurídico do direito de obtentor de variedades vegetais, ou se nestes quadros legais estiver pendente um pedido de um direito.
+b) Esteja inscrita no CNV enquanto variedade diferente de variedade de conservação;
+
+c) Tiver sido excluída dos Catálogos Comuns ou do CNV nos dois últimos anos;
+
+d) Tiver sido excluída dos Catálogos Comuns ou do CNV nos dois últimos anos a contar do termo do prazo concedido nos termos do n.º 2 do artigo 11.º do Decreto-Lei n.º 154/2004, de 30 de Junho;
+
+e) Esteja protegida por um direito comunitário de protecção das variedades vegetais ou cujo pedido de protecção esteja pendente, tal como previsto no Regulamento (CE) n.º 2100/94, do Conselho, de 27 de Julho;
+
+f) Esteja protegida por um direito nacional de protecção de variedades vegetais, tal como previsto no Decreto-Lei n.º 213/90, de 28 de Junho, que estabelece o regime jurídico do direito de obtentor de variedades vegetais.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 54/2011 - Diário da República n.º 74/2011, Série I de 2011-04-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2011-276796), em vigor a partir de 2011-04-19

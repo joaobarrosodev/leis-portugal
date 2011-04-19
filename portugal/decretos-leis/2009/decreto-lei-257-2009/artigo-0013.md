@@ -1,6 +1,6 @@
 ###### Artigo 13.º — Região de produção de sementes e batata-semente
 
-1 - A produção de semente e batata-semente deve ser feita unicamente na região de origem, a não ser que nessa região, devido a um problema ambiental específico, não seja possível garantir o cumprimento das condições de certificação previstas no artigo anterior no que respeita a qualidade mínima dos lotes de semente.
+1 - A produção de semente e batata-semente de variedades de conservação deve ser feita unicamente na região de origem, a não ser que nessa região, devido a um problema ambiental específico, não seja possível garantir o cumprimento das condições de certificação previstas no artigo anterior no que respeita à qualidade mínima dos lotes de semente.
 
 2 - Para aplicação da excepção prevista no número anterior, a DGADR pode aprovar regiões suplementares para que nelas se proceda à produção de sementes e batata-semente, tendo em conta as informações por si detidas ou as provenientes do INRB, enquanto serviços responsáveis pelos recursos fitogenéticos, ou de organizações reconhecidas para o efeito.
 
@@ -11,3 +11,5 @@
 5 - Caso não seja feito recurso à faculdade referida no número anterior, a DGADR aprova as regiões suplementares notificadas.
 
 6 - As sementes e batata-semente produzidas nessas regiões suplementares só podem ser utilizadas nas regiões de origem.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 54/2011 - Diário da República n.º 74/2011, Série I de 2011-04-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2011-276796), em vigor a partir de 2011-04-19

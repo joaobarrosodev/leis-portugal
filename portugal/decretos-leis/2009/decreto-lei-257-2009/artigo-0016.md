@@ -10,18 +10,24 @@ c) O ano de fecho e selagem expresso pela indicação «fechado e selado em ...�
 
 d) A espécie;
 
-e) A denominação da variedade de conservação;
+e) A denominação da variedade;
 
-f) A menção «variedade de conservação»;
+f) A menção "variedade de conservação", se for o caso;
 
-g) A região de origem;
+g) A expressão "sementes certificadas de uma variedade de conservação" ou "sementes standard de uma variedade de conservação", no caso das variedades de conservação de espécies hortícolas;
 
-h) A indicação da região de produção das sementes, caso esta seja diferente da região de origem;
+h) A expressão "variedades desenvolvidas para cultivo em determinadas condições", no caso das variedades desenvolvidas para cultivo em determinadas condições;
 
-i) O número de referência dado ao lote pela pessoa responsável pela aposição das etiquetas;
+i) A região de origem, no caso das variedades de conservação;
 
-j) O peso líquido ou bruto declarado ou, excepto no caso da batata-semente, o número de sementes declarado;
+j) A indicação da região de produção das sementes, no caso das variedades de conservação e se a região de produção das sementes for diferente da região de origem;
 
-l) Em caso de indicação do peso e de utilização de produtos fitofarmacêuticos granulados, de substâncias de revestimento ou de outros aditivos sólidos, a indicação da natureza do tratamento químico ou do aditivo, bem como da razão aproximada entre o peso de glomérulos ou de sementes puras e o peso total, excepto no caso de batata-semente;
+l) O número de referência dado ao lote pela pessoa responsável pela aposição das etiquetas;
 
-m) Passaporte fitossanitário, quando aplicável, de acordo com modelo previamente aprovado pela DGADR, atestando o cumprimento das exigências fitossanitárias em vigor.
+m) O peso líquido ou bruto declarado ou, excepto no caso da batata-semente, o número de sementes declarado;
+
+n) Em caso de indicação do peso e de utilização de produtos fitofarmacêuticos granulados, de substâncias de revestimento ou de outros aditivos sólidos, a indicação da natureza do tratamento químico ou do aditivo, bem como da razão aproximada entre o peso de glomérulos ou de sementes puras e o peso total, excepto no caso de batata-semente;
+
+o) Passaporte fitossanitário, quando aplicável, de acordo com modelo previamente aprovado pela DGADR, atestando o cumprimento das exigências fitossanitárias em vigor.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 54/2011 - Diário da República n.º 74/2011, Série I de 2011-04-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2011-276796), em vigor a partir de 2011-04-19
