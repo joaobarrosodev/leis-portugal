@@ -21,3 +21,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-08-26 | DECISÃO DA COMISSÃO de 1 de Agosto de 2008 |
 | 2010-02-25 | DECISÃO DA COMISSÃO de 23 de Fevereiro de 2010 |
 | 2010-12-01 | DIRECTIVA 2008/112/CE |
+| 2011-04-20 | Directiva 2011/37/UE |
