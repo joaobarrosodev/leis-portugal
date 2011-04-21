@@ -30,3 +30,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2010-07-07 | REGULAMENTO (UE) N. o 590/2010 |
 | 2010-09-09 | REGULAMENTO (UE) N. o 791/2010 |
 | 2010-11-24 | REGULAMENTO (UE) N. o 1071/2010 |
+| 2011-04-21 | Regulamento de Execução (UE) n. o 390/2011 |
