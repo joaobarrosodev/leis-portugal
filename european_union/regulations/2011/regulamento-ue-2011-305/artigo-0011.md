@@ -12,9 +12,9 @@ Se for caso disso, a Comissão pode, por meio de actos delegados nos termos do a
 
 Caso o considerem apropriado para assegurar a precisão, a fiabilidade e a estabilidade do desempenho declarado de um produto de construção, os fabricantes devem realizar ensaios por amostragem dos produtos de construção colocados ou disponibilizados no mercado, devem investigar e, se necessário, manter um registo das reclamações, dos produtos não conformes e dos produtos recolhidos, e devem manter os distribuidores informados de todas estas acções de controlo.
 
-4. Os fabricantes devem assegurar que os seus produtos de construção ostentem o número do tipo, do lote ou da série, ou quaisquer outros elementos que permitam a respectiva identificação, ou, se as dimensões ou a natureza do produto não o permitirem, que a informação exigida conste da embalagem ou de um documento que acompanhe o produto de construção.
+4. Os fabricantes devem assegurar que os seus produtos de construção ostentem [**►C1**](http://publications.europa.eu/resource/celex/32011R0305R%2805%29) o tipo, lote ou número da série, ou**◄** quaisquer outros elementos que permitam a respectiva identificação, ou, se as dimensões ou a natureza do produto não o permitirem, que a informação exigida conste da embalagem ou de um documento que acompanhe o produto de construção.
 
-5. Os fabricantes devem indicar o seu nome, a sua designação comercial ou marca comercial registada e o seu endereço de contacto no produto de construção, ou, caso tal não seja possível, na embalagem ou num documento que acompanhe o produto de construção. O endereço deve indicar um único Ponto de Contacto do fabricante.
+5. Os fabricantes devem indicar o seu nome, a sua designação comercial ou marca comercial registada e o seu endereço de contacto no produto de construção, ou, caso tal não seja possível, na embalagem ou num documento que acompanhe o produto de construção. O endereço deve indicar um único ponto onde o fabricante pode ser contactado.
 
 6. Ao disponibilizarem um produto de construção no mercado, os fabricantes devem assegurar que o produto seja acompanhado por instruções e informações de segurança numa língua determinada pelo Estado-Membro em causa, facilmente compreensível pelos utilizadores.
 

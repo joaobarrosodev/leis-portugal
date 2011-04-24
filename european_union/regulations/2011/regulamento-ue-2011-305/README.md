@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2011-04-04 | Regulamento (UE) n. ° 305/2011 do Parlamento Europeu e do Conselho, de 9 de Março de 2011 |
+| 2011-04-24 | leis-portugal (ato por identificar) |
