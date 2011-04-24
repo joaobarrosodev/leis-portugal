@@ -1,16 +1,16 @@
 ### PARTE A: Geral
 
-*Acipenser baeri* ([^14^](http://publications.europa.eu/resource/cellar/e981c333-5381-4c72-bd49-e8fe72fd0968.0018.03/DOC_1#E0028)), Esturjão da Sibéria
+*Acipenser baeri* ([^15^](http://publications.europa.eu/resource/cellar/a9c989da-fae4-4bb5-a6f1-ca0918abf545.0018.03/DOC_1#E0029)), Esturjão da Sibéria
 
-*A. gueldenstaeti* [(14)](http://publications.europa.eu/resource/cellar/e981c333-5381-4c72-bd49-e8fe72fd0968.0018.03/DOC_1#E0028), Esturjão do Danúbio
+*A. gueldenstaeti* ([^16^](http://publications.europa.eu/resource/cellar/a9c989da-fae4-4bb5-a6f1-ca0918abf545.0018.03/DOC_1)), Esturjão do Danúbio
 
-*A. nudiventris* [(14)](http://publications.europa.eu/resource/cellar/e981c333-5381-4c72-bd49-e8fe72fd0968.0018.03/DOC_1#E0028), Esturjão-ventre-nu
+*A. nudiventris* ([^17^](http://publications.europa.eu/resource/cellar/a9c989da-fae4-4bb5-a6f1-ca0918abf545.0018.03/DOC_1)), Esturjão-ventre-nu
 
-*A. ruthenus* [(14)](http://publications.europa.eu/resource/cellar/e981c333-5381-4c72-bd49-e8fe72fd0968.0018.03/DOC_1#E0028), Esturjão do Volga
+*A. ruthenus* ([^18^](http://publications.europa.eu/resource/cellar/a9c989da-fae4-4bb5-a6f1-ca0918abf545.0018.03/DOC_1)), Esturjão do Volga
 
-*A. stellatus* [(14)](http://publications.europa.eu/resource/cellar/e981c333-5381-4c72-bd49-e8fe72fd0968.0018.03/DOC_1#E0028), Esturjão estrelado
+*A. stellatus* ([^19^](http://publications.europa.eu/resource/cellar/a9c989da-fae4-4bb5-a6f1-ca0918abf545.0018.03/DOC_1)), Esturjão estrelado
 
-*A. sturio* [(14)](http://publications.europa.eu/resource/cellar/e981c333-5381-4c72-bd49-e8fe72fd0968.0018.03/DOC_1#E0028), Esturjão
+*A. sturio* ([^20^](http://publications.europa.eu/resource/cellar/a9c989da-fae4-4bb5-a6f1-ca0918abf545.0018.03/DOC_1)), Esturjão
 
 *Aristichthys nobilis*, Carpa cabeçuda
 
@@ -26,7 +26,7 @@
 
 *Cyprinus carpio*, Carpa comum
 
-*Huso huso* [(14)](http://publications.europa.eu/resource/cellar/e981c333-5381-4c72-bd49-e8fe72fd0968.0018.03/DOC_1#E0028), Esturjão-beluga
+*Huso huso* ([^21^](http://publications.europa.eu/resource/cellar/a9c989da-fae4-4bb5-a6f1-ca0918abf545.0018.03/DOC_1)), Esturjão-beluga
 
 *Hypophthalmichthys molitrix*, Carpa prateada
 

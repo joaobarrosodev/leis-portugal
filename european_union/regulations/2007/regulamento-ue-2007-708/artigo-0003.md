@@ -1,14 +1,26 @@
-###### Artigo 3.º
-
-Definições
+###### Artigo 3.º — Definições
 
 Para efeitos do presente regulamento, entende-se por:
 
-1. «Aquicultura», a actividade definida na alínea d) do artigo 3.º do Regulamento (CE) n.º 1198/2006 do Conselho, de 27 de Julho de 2006, relativo ao Fundo Europeu das Pescas ([^10^](http://publications.europa.eu/resource/cellar/e981c333-5381-4c72-bd49-e8fe72fd0968.0018.03/DOC_1#E0010)).
+1. «Aquicultura», a actividade definida na alínea d) do artigo 3.º do Regulamento (CE) n.º 1198/2006 do Conselho, de 27 de Julho de 2006, relativo ao Fundo Europeu das Pescas ([^11^](http://publications.europa.eu/resource/cellar/a9c989da-fae4-4bb5-a6f1-ca0918abf545.0018.03/DOC_1#E0011)).
 
 2. «Instalação aquícola aberta», uma instalação em que a aquicultura é praticada num meio aquático não separado do meio aquático selvagem por barreiras que impedem a fuga de espécimes cultivados ou de material biológico susceptível de sobreviver e, subsequentemente, de se reproduzir.
 
-3. «Instalação aquícola fechada», uma instalação em que a aquicultura é praticada num meio aquático com recirculação de água e separado do meio aquático selvagem por barreiras impenetráveis que impedem a fuga de espécimes cultivados ou de material biológico susceptível de sobreviver e, subsequentemente, de se reproduzir.
+3. «Instalação aquícola fechada», uma instalação localizada em terra:
+
+a) Em que:
+
+i) a aquicultura é praticada num meio aquático com recirculação de água, e
+
+ii) cujas descargas não entrem de forma alguma em contacto com águas exteriores sem serem sujeitas a gradagem e filtragem, ou percolação, e tratadas para impedir a libertação de resíduos sólidos para o meio aquático e a fuga da instalação de espécies cultivadas ou de espécies não alvo susceptíveis de sobreviver e, subsequentemente, de se reproduzir;
+
+b) E que:
+
+i) evite as perdas de espécimes cultivados ou de espécies não alvo e de outro material biológico, incluindo agentes patogénicos, devidas a factores como predadores (por exemplo, aves) e inundações (por exemplo, deve existir uma distância de segurança entre a instalação e as águas exteriores na sequência de uma avaliação adequada efectuada pelas autoridades competentes),
+
+ii) na medida do possível, evite as perdas de espécimes cultivados ou de outras espécies não alvo e de outro material biológico, incluindo agentes patogénicos, devidas a roubo e vandalismo, e
+
+iii) assegure uma eliminação adequada dos organismos mortos;
 
 4. «Organismos aquáticos», qualquer espécie que vive na água e pertence aos reinos Animalia, Plantae e Protista, incluindo qualquer parte, gâmeta, semente, ovo ou propágulo, de indivíduo susceptível de sobreviver e, subsequentemente, de se reproduzir.
 
@@ -38,7 +50,7 @@ b) os organismos poliplóides e as espécies férteis hibridizadas artificialmen
 
 15. «Instalação de quarentena», uma instalação na qual organismos aquáticos, assim como quaisquer organismos associados, podem ser mantidos totalmente isolados do meio circundante.
 
-16. «Movimento rotineiro», qualquer movimento de organismos aquáticos a partir de uma origem que tenha um baixo risco de transferência de espécies não alvo e que, tendo em conta as características dos organismos aquáticos e/ou o método de aquicultura a ser utilizado, como por exemplo os sistemas fechados, na acepção do ponto 3, não apresente efeitos ecológicos adversos.
+16. «Movimento rotineiro», qualquer movimento de organismos aquáticos a partir de uma origem que tenha um baixo risco de transferência de espécies não alvo e que, tendo em conta as características dos organismos aquáticos e/ou o método de aquicultura a utilizar, não apresente efeitos ecológicos adversos.
 
 17. «Movimento não rotineiro», qualquer movimento de organismos aquáticos que não satisfaça os critérios de um «movimento rotineiro».
 

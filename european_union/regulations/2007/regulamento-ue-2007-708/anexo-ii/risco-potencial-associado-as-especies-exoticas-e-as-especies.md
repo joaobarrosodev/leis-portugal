@@ -2,12 +2,12 @@
 
 É apresentado um valor único com base nas avaliações efectuadas nas etapas 1 e 2:
 
-| Componente | Potencial de risco (E, M, B) | Grau de certeza (ME, RE, RB, MB) | Observações em apoio da avaliação [(^1^)](http://publications.europa.eu/resource/cellar/e981c333-5381-4c72-bd49-e8fe72fd0968.0018.03/DOC_1#E0019) |
+| Componente | Potencial de risco (E, M, B) | Grau de certeza (ME, RE, RB, MB) | Observações em apoio da avaliação [(^1^)](http://publications.europa.eu/resource/cellar/a9c989da-fae4-4bb5-a6f1-ca0918abf545.0018.03/DOC_1#E0020) |
 | --- | --- | --- | --- |
 | Estabelecimento e disseminação (etapa 1) |  |  |  |
 | Consequências ecológicas (etapa 2) |  |  |  |
-| Classificação final do potencial de risco global [(^2^)](http://publications.europa.eu/resource/cellar/e981c333-5381-4c72-bd49-e8fe72fd0968.0018.03/DOC_1#E0020) |  |  |  |
-| (^1^)Como orientação, o avaliador deve consultar os apêndices A e B do Código de Práticas do CIEM. (^2^)A categorização final do potencial de risco corresponde ao valor da mais elevada das duas probabilidades quando não há qualquer incremento de probabilidade entre as duas estimativas (ou seja, se o risco de estabelecimento e de disseminação for elevado e o risco de consequências ecológicas for médio, a classificação final corresponderá ao valor mais alto das duas probabilidades, isto é, elevado. Quando há um incremento de probabilidade entre as duas estimativas (ou seja, uma mistura de elevado e baixo) o valor final é médio. |  |  |  |
+| Classificação final do potencial de risco global [(^2^)](http://publications.europa.eu/resource/cellar/a9c989da-fae4-4bb5-a6f1-ca0918abf545.0018.03/DOC_1#E0021) |  |  |  |
+| (^1^) Como orientação, o avaliador deve consultar os apêndices A e B do Código de Práticas do CIEM. (^2^) A categorização final do potencial de risco corresponde ao valor da mais elevada das duas probabilidades quando não há qualquer incremento de probabilidade entre as duas estimativas (ou seja, se o risco de estabelecimento e de disseminação for elevado e o risco de consequências ecológicas for médio, a classificação final corresponderá ao valor mais alto das duas probabilidades, isto é, elevado. Quando há um incremento de probabilidade entre as duas estimativas (ou seja, uma mistura de elevado e baixo) o valor final é médio. |  |  |  |
 
 O resultado desta avaliação será expresso em função dos seguintes níveis de risco:
 
