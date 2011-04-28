@@ -14,6 +14,8 @@
 
 [Artigo 6.º — Entrada em vigor](artigo-0006.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — Orgânica do Instituto de Administração da Saúde e Assuntos Sociais, IP-RAM
 
 [Artigo 1.º — Natureza](anexo/artigo-0001.md)
