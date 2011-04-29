@@ -72,6 +72,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/aabcbb97-bf8a-444c-b261-c9dfaa24ae79.0018.03/DOC_1#src.E0001)) JO L 97 de 9.4.2008, p. 72.
+> ([^1^](http://publications.europa.eu/resource/cellar/2e0c25d5-199b-429a-8148-a567cb21b9a5.0018.03/DOC_1#src.E0001)) JO L 97 de 9.4.2008, p. 72.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/aabcbb97-bf8a-444c-b261-c9dfaa24ae79.0018.03/DOC_1#src.E0002)) JO L 355 de 30.12.2002, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/2e0c25d5-199b-429a-8148-a567cb21b9a5.0018.03/DOC_1#src.E0002)) JO L 355 de 30.12.2002, p. 1.
