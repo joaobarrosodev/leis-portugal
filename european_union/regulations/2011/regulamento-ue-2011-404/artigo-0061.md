@@ -1,0 +1,9 @@
+###### Artigo 61.º — Certificação da potência do motor de propulsão
+
+1. A certificação da potência contínua máxima de um motor de propulsão novo, de um motor de propulsão de substituição e de um motor de propulsão que tenha sido objecto de modificação técnica, nos termos referidos no artigo 40.º, n.^os^ 1 e 2, do Regulamento Controlo, é realizada em conformidade com o Regulamento (CEE) n.º 2930/86 do Conselho [([^26])](http://publications.europa.eu/resource/cellar/03a384b9-83f3-438b-b34b-4a6ca52797f9.0016.03/DOC_1#ntr26-L_2011112PT.01000101-E0026).
+
+2. Considera-se que um motor de propulsão foi objecto de modificação técnica, nos termos do n.º 1, quando qualquer um dos seus componentes (peças), incluindo, entre outros, os equipamentos de injecção, válvulas, turbocompressores, êmbolos, camisas de cilindros, bielas e cabeças dos cilindros, foram modificados ou substituídos por peças novas com especificações técnicas diferentes que resultem numa alteração da potência nominal ou quando as regulações do motor, nomeadamente da injecção, da configuração dos turbocompressores ou das temporizações das válvulas, sofreram modificações. A natureza da modificação técnica é explicada de forma clara na certificação referida no n.º 1.
+
+3. Antes de instalar um motor de propulsão novo ou antes de substituir ou submeter a uma modificação técnica um motor de propulsão existente, o titular de uma licença de pesca deve informar desse facto as autoridades competentes.
+
+4. A partir de 1 de Janeiro de 2012, o presente artigo é aplicável aos navios de pesca sujeitos a um regime de esforço de pesca. A partir de 1 de Janeiro de 2013, é aplicável aos outros navios de pesca. Aplica-se unicamente aos navios de pesca nos quais tenham sido instalados novos motores de propulsão ou àqueles cujos motores de propulsão existentes tenham sido substituídos ou que tenham sido objecto de uma modificação técnica após a entrada em vigor do presente regulamento.
