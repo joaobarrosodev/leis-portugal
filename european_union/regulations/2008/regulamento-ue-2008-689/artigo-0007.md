@@ -4,11 +4,11 @@
 
 2. Caso um exportador preveja exportar, da Comunidade para uma parte ou outro país, um produto químico referido no n.º 1 pela primeira vez a partir da data em que tal produto químico passe a estar sujeito ao presente regulamento, deve notificar a autoridade nacional designada do Estado-Membro em que estiver estabelecido pelo menos 30 dias antes da data prevista para a exportação do referido produto químico. Em relação às exportações subsequentes, o exportador notifica a autoridade nacional designada da primeira exportação do produto químico efectuada em cada ano civil pelo menos 15 dias antes de esta ter lugar. A notificação deve cumprir os requisitos do anexo II.
 
-A autoridade nacional designada verifica a conformidade da informação com o disposto no anexo II e envia de imediato à Comissão a notificação recebida do exportador.
+2. A autoridade nacional designada verifica a conformidade da informação com o disposto no anexo II e envia de imediato à Comissão a notificação recebida do exportador.
 
-A Comissão toma as medidas necessárias para garantir que a autoridade nacional designada da parte importadora ou a autoridade competente do outro país importador receba a notificação pelo menos 15 dias antes da primeira exportação prevista do produto químico e, posteriormente, antes da primeira exportação efectuada em cada ano civil subsequente. A presente disposição é aplicável independentemente da utilização prevista para o produto químico na parte ou outro país importador em questão.
+2. A Comissão toma as medidas necessárias para garantir que a autoridade nacional designada da parte importadora ou a autoridade competente do outro país importador receba a notificação pelo menos 15 dias antes da primeira exportação prevista do produto químico e, posteriormente, antes da primeira exportação efectuada em cada ano civil subsequente. A presente disposição é aplicável independentemente da utilização prevista para o produto químico na parte ou outro país importador em questão.
 
-Cada notificação de exportação é registada com um número de identificação de referência de exportação na base de dados da Comissão. Deve ser mantida à disposição do público e distribuída às autoridades nacionais designadas dos Estados-Membros uma lista actualizada para cada ano civil dos produtos químicos em questão e das partes e outros países importadores.
+2. Cada notificação de exportação é registada com um número de identificação de referência de exportação na base de dados da Comissão. Deve ser mantida à disposição do público e distribuída às autoridades nacionais designadas dos Estados-Membros uma lista actualizada para cada ano civil dos produtos químicos em questão e das partes e outros países importadores.
 
 3. Caso não receba da parte ou outro país importador, no prazo de 30 dias após o envio da notificação, um aviso de recepção da primeira notificação de exportação efectuada após a inclusão do produto químico na parte 1 do anexo I, a Comissão envia uma segunda notificação. A Comissão envida todos os esforços razoáveis para assegurar que a autoridade nacional designada da parte importadora ou a autoridade competente do outro país importador receba a segunda notificação.
 
@@ -24,9 +24,9 @@ b) O país importador, caso seja parte na Convenção, enviar uma resposta ao Se
 
 c) A Comissão ser informada da resposta pelo Secretariado e transmitir essa informação aos Estados-Membros.
 
-O primeiro parágrafo não é aplicável caso o país importador, parte na Convenção, requeira expressamente, na sua decisão de importação ou de outro modo, que as partes exportadoras continuem a efectuar a notificação de exportação.
+6. O primeiro parágrafo não é aplicável caso o país importador, parte na Convenção, requeira expressamente, na sua decisão de importação ou de outro modo, que as partes exportadoras continuem a efectuar a notificação de exportação.
 
-As obrigações estabelecidas nos n.^os^ 2, 3 e 4 cessam igualmente caso se verifiquem as seguintes condições:
+6. As obrigações estabelecidas nos n.^os^ 2, 3 e 4 cessam igualmente caso se verifiquem as seguintes condições:
 
 a) A autoridade nacional designada da parte importadora ou a autoridade competente do outro país importador dispensar ser notificada antes da exportação do produto químico;
 

@@ -4,7 +4,7 @@
 
 2. Para determinar se uma medida regulamentar final de âmbito comunitário constitui uma proibição ou uma restrição severa, procede-se à avaliação dos seus efeitos ao nível das subcategorias das categorias «pesticidas» e «produtos químicos industriais». Se a medida regulamentar final proibir ou restringir severamente a utilização de um determinado produto químico em qualquer das subcategorias, este é incluído na lista da parte 1 do anexo I.
 
-Para determinar se uma medida regulamentar final de âmbito comunitário constitui uma proibição ou uma restrição severa que torne o produto químico passível de notificação PIC nos termos do artigo 10.º, procede-se à avaliação dos seus efeitos ao nível das categorias «pesticidas» e «produtos químicos industriais». Se a medida regulamentar final proibir ou restringir severamente a utilização de um determinado produto químico em qualquer daquelas categorias, este é também incluído na lista da parte 2 do anexo I.
+2. Para determinar se uma medida regulamentar final de âmbito comunitário constitui uma proibição ou uma restrição severa que torne o produto químico passível de notificação PIC nos termos do artigo 10.º, procede-se à avaliação dos seus efeitos ao nível das categorias «pesticidas» e «produtos químicos industriais». Se a medida regulamentar final proibir ou restringir severamente a utilização de um determinado produto químico em qualquer daquelas categorias, este é também incluído na lista da parte 2 do anexo I.
 
 3. A decisão de incluir produtos químicos no anexo I ou alterar as entradas existentes deve ser tomada sem demoras indevidas.
 

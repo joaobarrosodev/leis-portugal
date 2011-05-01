@@ -2,7 +2,7 @@
 
 1. A Comissão e os Estados-Membros facilitam, na medida do possível, a comunicação de informações científicas, técnicas, económicas e jurídicas sobre os produtos químicos abrangidos pelo presente regulamento, nomeadamente informações toxicológicas, ecotoxicológicas e de segurança.
 
-A Comissão, com o apoio dos Estados-Membros, assegura, consoante as necessidades:
+1. A Comissão, com o apoio dos Estados-Membros, assegura, consoante as necessidades:
 
 a) A comunicação de informações ao público sobre as medidas regulamentares finais relevantes para os objectivos da Convenção; e
 
@@ -10,7 +10,7 @@ b) O fornecimento de informações a outras partes e a outros países, directame
 
 2. A Comissão e os Estados-Membros protegem as informações confidenciais recebidas de outras partes ou países, conforme seja mutuamente acordado.
 
-3. No respeitante à transmissão de informações nos termos do presente regulamento, e sem prejuízo da Directiva 2003/4/CE do Parlamento Europeu e do Conselho, de 28 de Janeiro de 2003, relativa ao acesso do público às informações sobre ambiente ([^25^](http://publications.europa.eu/resource/cellar/b5810af9-910a-4e31-9850-f0cce9ceae03.0018.03/DOC_1#E0025)), não são consideradas confidenciais pelo menos as seguintes informações:
+3. No respeitante à transmissão de informações nos termos do presente regulamento, e sem prejuízo da Directiva 2003/4/CE do Parlamento Europeu e do Conselho, de 28 de Janeiro de 2003, relativa ao acesso do público às informações sobre ambiente ([^25^](http://publications.europa.eu/resource/cellar/dea35016-a753-406d-ac8a-ee7a43f86853.0018.03/DOC_1#E0025)), não são consideradas confidenciais pelo menos as seguintes informações:
 
 a) Informações previstas nos anexos II e IV;
 
@@ -26,4 +26,4 @@ f) O sumário dos resultados dos testes toxicológicos e ecotoxicológicos;
 
 g) Informações sobre o tratamento a dar às embalagens depois de retirados os produtos químicos.
 
-A Comissão elabora periodicamente, com base nos contributos dos Estados-Membros, uma compilação das informações transmitidas.
+3. A Comissão elabora periodicamente, com base nos contributos dos Estados-Membros, uma compilação das informações transmitidas.

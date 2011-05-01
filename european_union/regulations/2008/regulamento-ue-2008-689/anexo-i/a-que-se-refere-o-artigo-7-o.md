@@ -4,7 +4,7 @@ De salientar que, nos casos em que os produtos químicos incluídos na presente 
 
 É também de salientar que, nos casos em que os produtos químicos enumerados nesta parte do anexo são passíveis de notificação PIC devido à natureza da medida regulamentar final comunitária, estão também incluídos na lista da parte 2 do presente anexo. Esses produtos químicos são identificados pelo símbolo « + » na lista que se segue.
 
-| Produto químico | N.º CAS | N.º Einecs | Código NC | Subcategoria [(^1^)](http://publications.europa.eu/resource/cellar/b5810af9-910a-4e31-9850-f0cce9ceae03.0018.03/DOC_1#E0026) | Limitação de utilização [(^2^)](http://publications.europa.eu/resource/cellar/b5810af9-910a-4e31-9850-f0cce9ceae03.0018.03/DOC_1#E0027) | Países para os quais não é necessária notificação |
+| Produto químico | N.º CAS | N.º Einecs | Código NC | Subcategoria [(^1^)](http://publications.europa.eu/resource/cellar/dea35016-a753-406d-ac8a-ee7a43f86853.0018.03/DOC_1#E0026) | Limitação de utilização [(^2^)](http://publications.europa.eu/resource/cellar/dea35016-a753-406d-ac8a-ee7a43f86853.0018.03/DOC_1#E0027) | Países para os quais não é necessária notificação |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1,1,1-Tricloroetano | 71-55-6 | 200-756-3 | 2903 19 10 | i(2) | b |  |
 | 1,2-Dibromoetano (dibrometo de etileno) # | 106-93-4 | 203-444-5 | 2903 31 00 | p(1)-p(2) | b-b | Consultar a circular PIC em www.pic.int/ |
@@ -12,7 +12,7 @@ De salientar que, nos casos em que os produtos químicos incluídos na presente 
 |  | i(2) | b |  |  |  |  |
 | cis-1,3-Dicloropropeno ((1Z)-1,3-dicloroprop-1-eno) | 10061-01-5 | 233-195-8 | 2903 29 00 | p(1)-p(2) | b-b |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32010R0015) |  |  |  |  |  |  |
-| 1,3-Dicloropropeno [(^4^)](http://publications.europa.eu/resource/cellar/b5810af9-910a-4e31-9850-f0cce9ceae03.0018.03/DOC_1#E0029) | 542-75-6 | 208-826-5 | 2903 29 00 | p(1) | b |  |
+| 1,3-Dicloropropeno [(^2^)](http://publications.europa.eu/resource/cellar/dea35016-a753-406d-ac8a-ee7a43f86853.0018.03/DOC_1#E0029) | 542-75-6 | 208-826-5 | 2903 29 00 | p(1) | b |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |  |  |  |  |
 | 2-Aminobutano | 13952-84-6 | 237-732-7 | 2921 19 80 | p(1)-p(2) | b-b |  |
 | 2-Naftilamina (naftalen-2-amina) e respectivos sais + | 91-59-8, 553-00-4, 612-52-2 e outros | 202-080-4, 209-030-0, 210-313-6 e outros | 2921 45 00 | i(1) | b |  |
@@ -52,9 +52,12 @@ De salientar que, nos casos em que os produtos químicos incluídos na presente 
 | Benfuracarbe | 82560-54-1 |  | 2932 99 00 | p(1) | b |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |  |  |  |  |
 | Bensultape | 17606-31-4 |  | 2930 90 85 | p(1)-p(2) | b-b |  |
-| Benzeno [(^3^)](http://publications.europa.eu/resource/cellar/b5810af9-910a-4e31-9850-f0cce9ceae03.0018.03/DOC_1#E0028) | 71-43-2 | 200-753-7 | 2902 20 00 | i(2) | sr |  |
+| Benzeno [(^1^)](http://publications.europa.eu/resource/cellar/dea35016-a753-406d-ac8a-ee7a43f86853.0018.03/DOC_1#E0028) | 71-43-2 | 200-753-7 | 2902 20 00 | i(2) | sr |  |
 | Benzidina e respectivos sais + Derivados da benzidina + | 92-87-5, 36341-27-2 e outros | 202-199-1, 252-984-8 e outros | 2921 59 90 | i(1)– i(2) i(2) | sr–b b |  |
 |  | — | — |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32011R0214) |  |  |  |  |  |  |
+| Bifentrina | 82657-04-3 |  | 2916 20 00 | p(1) | b |  |
+| [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |  |  |  |  |
 | Binapacril # | 485-31-4 | 207-612-9 | 2916 19 50 | p(1)–p(2) i(2) | b-b b | Consultar a circular PIC em www.pic.int/ |
 | [▼M2](http://publications.europa.eu/resource/celex/32010R0196) |  |  |  |  |  |  |
 | Butralina | 33629-47-9 | 251-607-4 | 2921 49 00 | p(1) | b |  |
@@ -69,13 +72,14 @@ De salientar que, nos casos em que os produtos químicos incluídos na presente 
 | Carbossulfão + | 55285-14-8 | 259-565-9 | 2932 99 85 | p(1) | b |  |
 | Cartape | 15263-53-3 |  | 2930 20 00 | p(1)-p(2) | b-b |  |
 | Quinometionato | 2439-01-2 | 219-455-3 | 2934 99 90 | p(1)-p(2) | b-b |  |
-| Clordecona | 143-50-0 | 205-601-3 | 2914 70 00 | p(2) | sr |  |
-| Clordimeforme # | 6164-98-3 | 228-200-5 | 2925 21 00 | p(1)–p(2) | b-b | Consultar a circular PIC em www.pic.int/ |
-| Clorfenapir + | 122453-73-0 |  | 2933 99 90 | p(1) | b |  |
-| Clorfenvinfos | 470-90-6 | 207-432-0 | 2919 90 90 | p(1)-p(2) | b-b |  |
-| Clormefos | 24934-91-6 | 246-538-1 | 2930 90 85 | p(1)-p(2) | b-b |  |
-| Clorbenzilato # | 510-15-6 | 208-110-2 | 2918 18 00 | p(1)-p(2) | b-b | Consultar a circular PIC em www.pic.int/ |
-| Clorofórmio | 67-66-3 | 200-663-8 | 2903 13 00 | i(2) | b |  |
+| [▼M3](http://publications.europa.eu/resource/celex/32011R0186) |  |  |  |  |  |  |
+| Clorato + | 7775-09-9 | 231-887-4 | 2829 11 00 | p(1) | b |  |
+| 10137-74-3 | 233-378-2 | 2829 19 00 |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32011R0214) ————— |  |  |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32011R0214) |  |  |  |  |  |  |
+| Clortal-dimetilo + | 1861-32-1 | 217-464-7 | 2917 39 95 | p(1) | b |  |
+| [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |  |  |  |  |
 | Clozolinato + | 84332-86-5 | 282-714-4 | 2934 99 90 | p(1)-p(2) | b-b |  |
 | Colecalciferol | 67-97-0 | 200-673-2 | 2936 29 90 | p(1) | b |  |
 | Cumafurilo | 117-52-2 | 204-195-5 | 2932 29 85 | p(1)-p(2) | b-b |  |
@@ -98,6 +102,9 @@ De salientar que, nos casos em que os produtos químicos incluídos na presente 
 | Dicofol | 115-32-2 | 204-082-0 | 2906 29 00 | p(1)-p(2) | b-b |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |  |  |  |  |
 | Dicofol com teor de p, p'-dicofol inferior a 78 % ou teor de DDT e compostos afins inferior a 1 g/kg + | 115-32-2 | 204-082-0 | 2906 29 00 | p(1)-p(2) | b-b |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32011R0214) |  |  |  |  |  |  |
+| Difenilamina | 122-39-4 | 204-539-4 | 2921 44 00 | p(1) | b |  |
+| [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |  |  |  |  |
 | Dimetenamida | 87674-68-8 | n.a. | 2934 99 90 | p(1) | b |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32010R0196) |  |  |  |  |  |  |
 | Diniconazole-M | 83657-18-5 | n.a. | 2933 99 80 | p(1) | b |  |
@@ -108,13 +115,6 @@ De salientar que, nos casos em que os produtos químicos incluídos na presente 
 | Dinoterbe + | 1420-07-1 | 215-813-8 | 2908 99 90 | p(1)-p(2) | b-b |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32010R0015) ————— |  |  |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |  |  |  |  |
-| Formulações para aplicação em pó que contenham combinações de: |  |  | 3808 99 90 |  |  | Consultar a circular PIC em www.pic.int/ |
-| Benomil, numa concentração igual ou superior a 7 %, | 17804-35-2 | 241-775-7 | 2933 99 90 | p(1) | b |  |
-| Carbofurão, numa concentração igual ou superior a 10 %, e | 1563-66-2 | 216-353-0 | 2932 99 85 | p(2) | b |  |
-| Tirame, numa concentração igual ou superior a 15 %. # | 137-26-8 | 205-286-2 | 2930 30 00 |  |  |  |
-| Endossulfão + | 115-29-7 | 204-079-4 | 2920 90 85 | p(1) | b |  |
-| Etião | 563-12-2 | 209-242-3 | 2930 90 85 | p(1)-p(2) | b-b |  |
-| Óxido de etileno (oxirano) # | 75-21-8 | 200-849-9 | 2910 10 00 | p(1) | b | Consultar a circular PIC em www.pic.int/ |
 | [▼M1](http://publications.europa.eu/resource/celex/32010R0015) |  |  |  |  |  |  |
 | Fenarimol + | 60168-88-9 | 262-095-7 | 2933 59 95 | p(1) | b |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |  |  |  |  |
@@ -133,23 +133,25 @@ De salientar que, nos casos em que os produtos químicos incluídos na presente 
 | Furatiocarbe | 65907-30-4 | 265-974-3 | 2932 99 85 | p(1)-p(2) | b-b |  |
 | Haloxifope-R + | 95977-29-0 | n.a. | 2933 39 99 | p(1) | b |  |
 | (Haloxifope-P-metil éster) | (72619-32-0) | (406-250-0) | (2933 39 99) |  |  |  |
-| HCH/Hexaclorociclo-hexano (mistura de isómeros) # | 608-73-1 | 210-168-9 | 2903 51 00 | p(1)-p(2) | b-sr | Consultar a circular PIC em www.pic.int/ |
-| Hexacloroetano | 67-72-1 | 200-666-4 | 2903 19 80 | i(1) | sr |  |
-| Hexazinona | 51235-04-2 | 257-074-4 | 2933 69 80 | p(1)-p(2) | b-b |  |
-| Iminoctadina | 13516-27-3 | 236-855-3 | 2925 29 00 | p(1)-p(2) | b-b |  |
-| Isoxatião | 18854-01-8 | 242-624-8 | 2934 99 90 | p(1) | b |  |
-| Lindano (γ-HCH) # | 58-89-9 | 200-401-2 | 2903 51 00 | p(1)-p(2) | b-sr | Consultar a circular PIC em www.pic.int/ |
-| Malatião | 121-75-5 | 204-497-7 | 2930 90 85 | p(1) | b |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32011R0214) ————— |  |  |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32011R0214) ————— |  |  |  |  |  |  |
+| [▼M3](http://publications.europa.eu/resource/celex/32011R0186) |  |  |  |  |  |  |
+| Malatião | 121-75-5 | 204-497-7 | 2930 90 99 | p(2) | b |  |
+| [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |  |  |  |  |
 | a) Hidrazida maleica e respectivos sais, com excepção dos sais de colina, potássio e sódio; | 123-33-1 | 204-619-9 | 2933 99 90 | p(1) | b |  |
 | b) Sais de colina, potássio e sódio da hidrazida maleica, com teor de hidrazina livre, expresso em equivalente de ácido, superior a 1 mg/kg | 61167-10-0, 51542-52-0, 28330-26-9 | 257-261-0, 248-972-7 | 2933 99 90 |  |  |  |
-| Compostos de mercúrio, incluindo compostos inorgânicos de mercúrio, compostos de alquilmercúrio e compostos de alquiloxialquil e arilmercúrio # | 10112-91-1, 21908-53-2 e outros | 233-307-5, 244-654-7 e outros | 2852 00 00 | p(1)-p(2) | b-sr | Consultar a circular PIC em www.pic.int/ |
+| [▼M4](http://publications.europa.eu/resource/celex/32011R0214) |  |  |  |  |  |  |
+| Compostos de mercúrio, incluindo compostos inorgânicos de mercúrio, compostos de alquilmercú-rio e compostos de alquiloxial-quil e arilmercúrio, com excepção dos compostos de mercúrio constantes do anexo V # | 62-38-4, 26545-49-3 e outros | 200-532-5, 247-783-7 e outros | 2852 00 00 | p(1)-p(2) | b-b | Consultar a circular PIC em www.pic.int/ |
+| [▼M4](http://publications.europa.eu/resource/celex/32011R0214) |  |  |  |  |  |  |
+| Metame | 144-54-7 137-42-8 | 205-632-2 205-239-0 | 2930 20 00 | p(1) | b |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32010R0015) |  |  |  |  |  |  |
-| Metamidofos [(^5^)](http://publications.europa.eu/resource/cellar/b5810af9-910a-4e31-9850-f0cce9ceae03.0018.03/DOC_1#E0030) + | 10265-92-6 | 233-606-0 | 2930 50 00 | p(1) | b |  |
+| Metamidofos [(^3^)](http://publications.europa.eu/resource/cellar/dea35016-a753-406d-ac8a-ee7a43f86853.0018.03/DOC_1#E0030) + | 10265-92-6 | 233-606-0 | 2930 50 00 | p(1) | b |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |  |  |  |  |
 | Metamidofos (formulações líquidas solúveis da substância com teor do ingrediente activo superior a 600 g/l) # | 10265-92-6 | 233-606-0 | 2930 50 00 3808 50 00 | p(2) | b | Consultar a circular PIC em www.pic.int/ |
 | Metidatião | 950-37-8 | 213-449-4 | 2934 99 90 | p(1)-p(2) | b-b |  |
-| [▼M1](http://publications.europa.eu/resource/celex/32010R0015) |  |  |  |  |  |  |
-| Metomil | 16752-77-5 | 240-815-0 | 2930 90 85 | p(1)-p(2) | b-b |  |
+| [▼M3](http://publications.europa.eu/resource/celex/32011R0186) |  |  |  |  |  |  |
+| Metomil | 16752-77-5 | 240-815-0 | 2930 90 99 | p(2) | b |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |  |  |  |  |
 | Paratião-metilo + # | 298-00-0 | 206-050-1 | 2920 11 00 | p(1)-p(2) | b-b | Consultar a circular PIC em www.pic.int/ |
 | Metoxurão | 19937-59-8 | 243-433-2 | 2924 21 90 | p(1)-p(2) | b-b |  |
@@ -172,23 +174,18 @@ De salientar que, nos casos em que os produtos químicos incluídos na presente 
 | Éter octabromodifenílico + | 32536-52-0 | 251-087-9 | 2909 30 38 | i(1) | sr |  |
 | Ometoato | 1113-02-6 | 214-197-8 | 2930 90 85 | p(1)-p(2) | b-b |  |
 | Oxidemeton-metil | 301-12-2 | 206-110-7 | 2930 90 85 | p(1) | b |  |
-| [▼M1](http://publications.europa.eu/resource/celex/32010R0015) |  |  |  |  |  |  |
+| [▼M3](http://publications.europa.eu/resource/celex/32011R0186) |  |  |  |  |  |  |
 | Paraquato + | 4685-14-7 | 225-141-7 | 2933 39 99 | p(1) | b |  |
+| 1910-42-5 | 217-615-7 |  |  |  |  |  |
+| 2074-50-2 | 218-196-3 |  |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |  |  |  |  |
 | Paratião # | 56-38-2 | 200-271-7 | 2920 11 00 | p(1)-p(2) | b-b | Consultar a circular PIC em www.pic.int/ |
 | Pebulato | 1114-71-2 | 214-215-4 | 2930 20 00 | p(1)-p(2) | b-b |  |
-| Éter pentabromodifenílico + | 32534-81-9 | 251-084-2 | 2909 30 31 | i(1) | sr |  |
-| Pentaclorofenol e respectivos sais e ésteres # | 87-86-5 e outros | 201-778-6 e outros | 2908 11 00 2908 19 00 e outros | p(1)-p(2) | b-sr | Consultar a circular PIC em www.pic.int/ |
-| Perfluorooctanossulfonatos | 1763-23-1 | n.a. | 2904 90 20 | i(1) | sr |  |
-| (PFOS) | 2795-39-3 |  | 2904 90 20 |  |  |  |
-| C8F17SO2X | e outros |  | e outros |  |  |  |
-| (X = OH, sal metálico, halogeneto, amida e outros derivados, incluindo polímeros) +^(a)^ |  |  |  |  |  |  |
-| Permetrina | 52645-53-1 | 258-067-9 | 2916 20 00 | p(1) | b |  |
-| Fosalona + | 2310-17-0 | 218-996-2 | 2934 99 90 | p(1) | b |  |
-| Fosfamidão (formulações líquidas solúveis da substância, com teor do ingrediente activo superior a 1 000 g/l) # | 13171-21-6 (mistura dos isómeros E e Z) | 236-116-5 | 2924 12 00 3808 50 00 | p(1)-p(2) | b-b | Consultar a circular PIC em www.pic.int/ |
-|  | 23783-98-4 (isómero Z) |  |  |  |  |  |
-|  | 297-99-4 (isómero E) |  |  |  |  |  |
-| Bifenilos polibromados (PBB) # | 13654-09-6 36355-01-8 27858-07-7 e outros | 237-137-2 252-994-2248–696-7 | 2903 69 90 e outros | i(1) | sr | Consultar a circular PIC em www.pic.int/ |
+| [▼M4](http://publications.europa.eu/resource/celex/32011R0214) ————— |  |  |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32011R0214) |  |  |  |  |  |  |
+| Bifenilos polibromados (PBB) com excepção do hexabromo-bifenilo # | 13654-09-6, 27858-07-7 e outros | 237-137-2, 248-696-7 e outros | 2903 69 90 | i(1) | sr | Consultar a circular PIC em www.pic.int/ |
+| [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |  |  |  |  |
 | Terfenilos policlorados (PCT) # | 61788-33-8 | 262-968-2 | 2903 69 90 | i(1) | b | Consultar a circular PIC em www.pic.int/ |
 | [▼M1](http://publications.europa.eu/resource/celex/32010R0015) |  |  |  |  |  |  |
 | Procimidona + | 32809-16-8 | 251-233-1 | 2925 19 95 | p(1) | b |  |
@@ -215,6 +212,8 @@ De salientar que, nos casos em que os produtos químicos incluídos na presente 
 | Tolilfluanida + | 731-27-1 | 211-986-9 | 2930 90 85 | p(1) | b |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |  |  |  |  |
 | Triazofos | 24017-47-8 | 245-986-5 | 2933 99 90 | p(1)-p(2) | b-b |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32011R0214) |  |  |  |  |  |  |
+| Triazoxida | 72459-58-6 | 276-668-4 | 2933 29 90 | p(1) | b |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32010R0196) |  |  |  |  |  |  |
 | Todos os compostos de tributilestanho, incluindo: |  |  | 2931 00 95 | p(2) | b | Consultar a circular PIC em www.pic.int/ |
 | Óxido de tributilestanho | 56-35-9 | 200-268-0 | 2931 00 95 |  |  |  |
@@ -230,6 +229,8 @@ De salientar que, nos casos em que os produtos químicos incluídos na presente 
 | Triciclazole | 41814-78-2 | 255-559-5 | 2934 99 90 | p(1) | b |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |  |  |  |  |
 | Tridemorfe | 24602-86-6 | 246-347-3 | 2934 99 90 | p(1)-p(2) | b-b |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32011R0214) |  |  |  |  |  |  |
+| Triflumurão | 64628-44-0 | 264-980-3 | 2924 29 98 | p(1) | b |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32010R0015) |  |  |  |  |  |  |
 | Trifluralina | 1582-09-8 | 216-428-8 | 2921 43 00 | p(1) | b |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32010R0196) |  |  |  |  |  |  |
@@ -240,4 +241,4 @@ De salientar que, nos casos em que os produtos químicos incluídos na presente 
 | Vamidotião | 2275-23-2 | 218-894-8 | 2930 90 85 | p(1)-p(2) | b-b |  |
 | Vinclozolina | 50471-44-8 | 256-599-6 | 2934 99 90 | p(1) | b |  |
 | Zinebe | 12122-67-7 | 235-180-1 | 2930 20 00 ou 3824 90 97 | p(1) | b |  |
-| (^1^)Subcategoria p(1) — pesticida do grupo dos produtos fitofarmacêuticos, p(2) — outros pesticidas, incluindo biocidas; i(1) — produtos químicos industriais para utilização profissional, i(2) — produtos químicos industriais para utilização pelos consumidores em geral. (^2^)Limitações da utilização: sr — restrição severa, b — proibição (aplicável à subcategoria ou subcategorias em causa), nos termos da legislação comunitária. (^3^)Excepto os combustíveis para veículos a motor abrangidos pela Directiva 98/70/CE do Parlamento Europeu e do Conselho relativa à qualidade da gasolina e do combustível para motores diesel (JO L 350 de 28.12.1998, p. 58). Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003 (JO L 284 de 31.10.2003, p. 1). (^4^)Esta entrada não afecta a entrada relativa ao *cis*-1,3-dicloropropeno (N.º CAS 10061-01-5). (^5^)Esta entrada não afecta a entrada relativa às formulações líquidas solúveis da substância com teor do ingrediente activo superior a 600 g/l. N.º CAS N.o CASNúmero de registo do Chemical Abstracts Service. # Produtos químicos sujeitos, ou parcialmente sujeitos, ao procedimento PIC. + Produtos químicos passíveis de notificação PIC. ^a)^ Aplica-se a partir de 27 de Junho de 2008. |  |  |  |  |  |  |
+| (^*^) Subcategoria p(1) — pesticida do grupo dos produtos fitofarmacêuticos, p(2) — outros pesticidas, incluindo biocidas; i(1) — produtos químicos industriais para utilização profissional, i(2) — produtos químicos industriais para utilização pelos consumidores em geral. (^**^) Limitações da utilização: sr — restrição severa, b — proibição (aplicável à subcategoria ou subcategorias em causa), nos termos da legislação comunitária. (^3^) Excepto os combustíveis para veículos a motor abrangidos pela Directiva 98/70/CE do Parlamento Europeu e do Conselho relativa à qualidade da gasolina e do combustível para motores diesel (JO L 350 de 28.12.1998, p. 58). Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003 (JO L 284 de 31.10.2003, p. 1). (^4^) Esta entrada não afecta a entrada relativa ao *cis*-1,3-dicloropropeno (N.º CAS 10061-01-5). (^5^) Esta entrada não afecta a entrada relativa às formulações líquidas solúveis da substância com teor do ingrediente activo superior a 600 g/l. N.º CAS N.o CASNúmero de registo do Chemical Abstracts Service. # Produtos químicos sujeitos, ou parcialmente sujeitos, ao procedimento PIC. + Produtos químicos passíveis de notificação PIC. ^a)^ Aplica-se a partir de 27 de Junho de 2008. |  |  |  |  |  |  |

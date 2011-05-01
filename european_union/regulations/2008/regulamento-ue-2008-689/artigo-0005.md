@@ -4,7 +4,7 @@
 
 2. No que diz respeito à participação da Comunidade na Convenção no âmbito das funções administrativas da Convenção relativas ao procedimento PIC e à notificação de exportação, a Comissão age na qualidade de autoridade designada comum, em nome e em estreita cooperação e consulta com todas as autoridades nacionais designadas dos Estados-Membros.
 
-A Comissão é, nomeadamente, responsável pelo seguinte:
+2. A Comissão é, nomeadamente, responsável pelo seguinte:
 
 a) Transmissão das notificações de exportação da Comunidade às partes e outros países, nos termos do artigo 7.º;
 
@@ -14,9 +14,9 @@ c) Transmissão de informações sobre outras medidas regulamentares finais rela
 
 d) De um modo geral, recepção de informações provenientes do Secretariado.
 
-A Comissão comunica igualmente ao Secretariado as decisões da Comunidade respeitantes à importação de produtos químicos sujeitos ao procedimento PIC, nos termos do artigo 12.º
+2. A Comissão comunica igualmente ao Secretariado as decisões da Comunidade respeitantes à importação de produtos químicos sujeitos ao procedimento PIC, nos termos do artigo 12.º
 
-Além disso, a Comissão coordena os contributos da Comunidade sobre todas as questões técnicas relacionadas com:
+2. Além disso, a Comissão coordena os contributos da Comunidade sobre todas as questões técnicas relacionadas com:
 
 a) A Convenção;
 
@@ -26,6 +26,6 @@ c) O Comité de Revisão de Produtos Químicos criado nos termos do n.º 6 do ar
 
 d) Outros órgãos subsidiários.
 
-Se for caso disso, é criada uma rede de relatores dos Estados-Membros para a elaboração de documentos técnicos, tais como os documentos de orientação da decisão a que se refere o n.º 3 do artigo 7.º da Convenção.
+2. Se for caso disso, é criada uma rede de relatores dos Estados-Membros para a elaboração de documentos técnicos, tais como os documentos de orientação da decisão a que se refere o n.º 3 do artigo 7.º da Convenção.
 
 3. A Comissão e os Estados-Membros tomam as medidas necessárias para garantir uma representação adequada da Comunidade nos diversos órgãos de aplicação da Convenção.
