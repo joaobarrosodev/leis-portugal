@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2002-08-15 | Directiva 2002/72/CE da Comissão, de 6 de Agosto de 2002 |
+| 2011-05-01 | leis-portugal (ato por identificar) |
