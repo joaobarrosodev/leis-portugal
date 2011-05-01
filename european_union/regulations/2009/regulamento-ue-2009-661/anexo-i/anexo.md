@@ -1,0 +1,55 @@
+## ANEXO I
+
+| Assunto | Aplicabilidade |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| M1 | M2 | M3 | N1 | N2 | N3 | O1 | O2 | O3 | O4 |  |
+| Reservatórios de combustíveis/dispositivos de protecção à retaguarda | X | X | X | X | X | X | X | X | X | X |
+| Chapa de matrícula da retaguarda | X | X | X | X | X | X | X | X | X | X |
+| Esforço de direcção | X | X | X | X | X | X | X | X | X | X |
+| Fechos e dobradiças de portas | X |  |  | X | X | X |  |  |  |  |
+| Avisador sonoro | X | X | X | X | X | X |  |  |  |  |
+| Dispositivos para visão indirecta | X | X | X | X | X | X |  |  |  |  |
+| Travagem | X | X | X | X | X | X | X | X | X | X |
+| Interferências radioeléctricas (compatibilidade electromagnética) | X | X | X | X | X | X | X | X | X | X |
+| Arranjo interior | X |  |  |  |  |  |  |  |  |  |
+| Dispositivos anti-roubo e de imobilização | X | X | X | X | X | X |  |  |  |  |
+| Comportamento do dispositivo de direcção em caso de colisão | X |  |  | X |  |  |  |  |  |  |
+| Resistência dos bancos | X | X | X | X | X | X |  |  |  |  |
+| Saliências exteriores | X |  |  |  |  |  |  |  |  |  |
+| Aparelho indicador de velocidade | X | X | X | X | X | X |  |  |  |  |
+| Chapas (regulamentares) | X | X | X | X | X | X | X | X | X | X |
+| Fixações do cinto de segurança | X | X | X | X | X | X |  |  |  |  |
+| Instalação de dispositivos de iluminação e de sinalização luminosa | X | X | X | X | X | X | X | X | X | X |
+| Retrorreflectores | X | X | X | X | X | X | X | X | X | X |
+| Luzes delimitadoras, luzes de presença da frente, luzes de presença da retaguarda, luzes de travagem, luzes de presença laterais, luzes de circulação diurna | X | X | X | X | X | X | X | X | X | X |
+| Indicadores de mudança de direcção | X | X | X | X | X | X | X | X | X | X |
+| Dispositivos de iluminação da chapa de matrícula da retaguarda | X | X | X | X | X | X | X | X | X | X |
+| Faróis (incluindo lâmpadas) | X | X | X | X | X | X |  |  |  |  |
+| Luzes de nevoeiro da frente | X | X | X | X | X | X |  |  |  |  |
+| Ganchos de reboque | X | X | X | X | X | X |  |  |  |  |
+| Luzes de nevoeiro da retaguarda | X | X | X | X | X | X | X | X | X | X |
+| Luzes de marcha-atrás | X | X | X | X | X | X | X | X | X | X |
+| Luzes de estacionamento | X | X | X | X | X | X |  |  |  |  |
+| Cintos de segurança e sistemas de retenção | X | X | X | X | X | X |  |  |  |  |
+| Campo de visão para a frente | X |  |  |  |  |  |  |  |  |  |
+| Identificação dos comandos, avisadores e indicadores | X | X | X | X | X | X |  |  |  |  |
+| Degelo/desembaciamento | X | [(^1^)](http://publications.europa.eu/resource/cellar/28b2939d-e0cf-4447-b841-3face13a9786.0018.03/DOC_1#E0058) | [(^1^)](http://publications.europa.eu/resource/cellar/28b2939d-e0cf-4447-b841-3face13a9786.0018.03/DOC_1#E0058) | [(^1^)](http://publications.europa.eu/resource/cellar/28b2939d-e0cf-4447-b841-3face13a9786.0018.03/DOC_1#E0058) | [(^1^)](http://publications.europa.eu/resource/cellar/28b2939d-e0cf-4447-b841-3face13a9786.0018.03/DOC_1#E0058) | [(^1^)](http://publications.europa.eu/resource/cellar/28b2939d-e0cf-4447-b841-3face13a9786.0018.03/DOC_1#E0058) |  |  |  |  |
+| Limpa pára-brisas/lava pára-brisas | X | [(^2^)](http://publications.europa.eu/resource/cellar/28b2939d-e0cf-4447-b841-3face13a9786.0018.03/DOC_1#E0059) | [(^2^)](http://publications.europa.eu/resource/cellar/28b2939d-e0cf-4447-b841-3face13a9786.0018.03/DOC_1#E0059) | [(^2^)](http://publications.europa.eu/resource/cellar/28b2939d-e0cf-4447-b841-3face13a9786.0018.03/DOC_1#E0059) | [(^2^)](http://publications.europa.eu/resource/cellar/28b2939d-e0cf-4447-b841-3face13a9786.0018.03/DOC_1#E0059) | [(^2^)](http://publications.europa.eu/resource/cellar/28b2939d-e0cf-4447-b841-3face13a9786.0018.03/DOC_1#E0059) |  |  |  |  |
+| Sistemas de aquecimento | X | X | X | X | X | X | X | X | X | X |
+| Recobrimento das rodas | X |  |  |  |  |  |  |  |  |  |
+| Apoios de cabeça | X |  |  |  |  |  |  |  |  |  |
+| Protecção lateral |  |  |  |  | X | X |  |  | X | X |
+| Sistemas antiprojecção de água |  |  |  |  | X | X |  |  | X | X |
+| Vidraças de segurança | X | X | X | X | X | X | X | X | X | X |
+| Pneus | X | X | X | X | X | X | X | X | X | X |
+| Dispositivos de limitação da velocidade |  | X | X |  | X | X |  |  |  |  |
+| Massas e dimensões | X | X | X | X | X | X | X | X | X | X |
+| Saliências exteriores das cabinas |  |  |  | X | X | X |  |  |  |  |
+| Engates | X [(^3^)](http://publications.europa.eu/resource/cellar/28b2939d-e0cf-4447-b841-3face13a9786.0018.03/DOC_1#E0060) | X [(^3^)](http://publications.europa.eu/resource/cellar/28b2939d-e0cf-4447-b841-3face13a9786.0018.03/DOC_1#E0060) | X [(^3^)](http://publications.europa.eu/resource/cellar/28b2939d-e0cf-4447-b841-3face13a9786.0018.03/DOC_1#E0060) | X [(^3^)](http://publications.europa.eu/resource/cellar/28b2939d-e0cf-4447-b841-3face13a9786.0018.03/DOC_1#E0060) | X [(^3^)](http://publications.europa.eu/resource/cellar/28b2939d-e0cf-4447-b841-3face13a9786.0018.03/DOC_1#E0060) | X [(^3^)](http://publications.europa.eu/resource/cellar/28b2939d-e0cf-4447-b841-3face13a9786.0018.03/DOC_1#E0060) | X | X | X | X |
+| Inflamabilidade |  |  | X |  |  |  |  |  |  |  |
+| Autocarros |  | X | X |  |  |  |  |  |  |  |
+| Colisão frontal | X [(^4^)](http://publications.europa.eu/resource/cellar/28b2939d-e0cf-4447-b841-3face13a9786.0018.03/DOC_1#E0061) |  |  |  |  |  |  |  |  |  |
+| Colisão lateral | X [(^5^)](http://publications.europa.eu/resource/cellar/28b2939d-e0cf-4447-b841-3face13a9786.0018.03/DOC_1#E0062) |  |  | X [(^5^)](http://publications.europa.eu/resource/cellar/28b2939d-e0cf-4447-b841-3face13a9786.0018.03/DOC_1#E0062) |  |  |  |  |  |  |
+| Veículos destinados ao transporte de mercadorias perigosas |  |  |  | X [(^6^)](http://publications.europa.eu/resource/cellar/28b2939d-e0cf-4447-b841-3face13a9786.0018.03/DOC_1#E0063) | X [(^6^)](http://publications.europa.eu/resource/cellar/28b2939d-e0cf-4447-b841-3face13a9786.0018.03/DOC_1#E0063) | X [(^6^)](http://publications.europa.eu/resource/cellar/28b2939d-e0cf-4447-b841-3face13a9786.0018.03/DOC_1#E0063) | X [(^6^)](http://publications.europa.eu/resource/cellar/28b2939d-e0cf-4447-b841-3face13a9786.0018.03/DOC_1#E0063) | X [(^6^)](http://publications.europa.eu/resource/cellar/28b2939d-e0cf-4447-b841-3face13a9786.0018.03/DOC_1#E0063) | X [(^6^)](http://publications.europa.eu/resource/cellar/28b2939d-e0cf-4447-b841-3face13a9786.0018.03/DOC_1#E0063) | X [(^6^)](http://publications.europa.eu/resource/cellar/28b2939d-e0cf-4447-b841-3face13a9786.0018.03/DOC_1#E0063) |
+| Protecção à frente contra o encaixe |  |  |  |  | X | X |  |  |  |  |
+| (^1^)Os veículos desta categoria devem ser equipados com um dispositivo adequado de degelo e desembaciamento do pára-brisas. (^2^)Os veículos desta categoria devem ser equipados com dispositivos adequados de lavagem e limpeza do pára-brisas. (^3^)Os requisitos do presente regulamento só são aplicáveis aos veículos equipados com engates. (^4^)Massa máxima tecnicamente admissível não superior a 2,5 toneladas. (^5^)Aplicável unicamente a veículos cujo «ponto de referência do lugar sentado» (ponto «R») do banco mais baixo não esteja situado a mais de 700 mm de distância do solo. O ponto «R» está definido no Regulamento n.º 95 da UNECE. (^6^)Os requisitos do presente regulamento só são aplicáveis quando o fabricante apresenta um pedido de homologação de um veículo destinado ao transporte de mercadorias perigosas. |  |  |  |  |  |  |  |  |  |  |

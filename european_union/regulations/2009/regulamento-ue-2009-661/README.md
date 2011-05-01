@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-07-31 | Regulamento (CE) n. o 661/2009 do Parlamento Europeu e do Conselho, de 13 de Julho de 2009 |
+| 2011-05-01 | REGULAMENTO (UE) N. o 407/2011 |
