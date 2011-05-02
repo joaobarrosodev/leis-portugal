@@ -18,12 +18,6 @@ g) Salas de jogos manuais;
 
 h) Parques temáticos.
 
-2 - São ainda considerados como recintos de diversão os locais onde, de forma acessória, se realizem espectáculos de natureza artística, nomeadamente:
+2 - (Revogado).
 
-a) Bares;
-
-b) Discotecas;
-
-c) Restaurantes;
-
-d) Salões de festas.
+> Alterado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 48/2011 - Diário da República n.º 65/2011, Série I de 2011-04-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2011-277581), em vigor a partir de 2011-05-02
