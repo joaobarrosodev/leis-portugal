@@ -1,7 +1,9 @@
 ###### Artigo 36.º — Requisitos
 
-1 - As licenças só podem ser concedidas quando a instalação da agência ou posto de venda tenha lugar em estabelecimento privativo, com boas condições de apresentação e de higiene e ao qual o público tenha acesso, ou em secções de estabelecimentos de qualquer ramo de comércio que satisfaçam aqueles requisitos.
+1 - A venda de bilhetes para espectáculos ou divertimentos públicos em agências ou postos de venda deve ser efectuada em estabelecimento privativo, com boas condições de apresentação e de higiene e ao qual o público tenha acesso, ou em secções de estabelecimentos de qualquer ramo de comércio que satisfaçam aqueles requisitos.
 
 2 - Não podem funcionar agências ou postos de venda a menos de 100 m das bilheteiras de qualquer casa ou recinto de espectáculos ou divertimentos públicos.
 
-3 - É obrigatória a afixação nas agências ou postos de venda, em lugar bem visível, das tabelas de preços de cada casa ou recinto cujos bilhetes comercializem, autenticadas com o carimbo das respectivas empresas.
+3 - É obrigatória a afixação nas agências ou postos de venda, em lugar bem visível, das tabelas de preços de cada casa ou recinto cujos bilhetes comercializem.
+
+> Alterado pelo/a Artigo 35.º do/a [Decreto-Lei n.º 48/2011 - Diário da República n.º 65/2011, Série I de 2011-04-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2011-277581), em vigor a partir de 2011-05-02

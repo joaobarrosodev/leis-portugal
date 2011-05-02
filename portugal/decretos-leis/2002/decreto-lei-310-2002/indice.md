@@ -114,9 +114,11 @@
 
 [Artigo 34.º — Diversões carnavalescas proibidas](artigo-0034.md)
 
-### Capítulo VIII — Licenciamento do exercício da actividade de agências de venda de bilhetes para espectáculos públicos
+### Capítulo VIII — Regime do exercício da actividade de exploração de máquinas de diversão
 
-[Artigo 35.º — Licenciamento](artigo-0035.md)
+> Alterado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 48/2011 - Diário da República n.º 65/2011, Série I de 2011-04-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2011-277581), em vigor a partir de 2011-05-02
+
+[Artigo 35.º — Princípio geral](artigo-0035.md)
 
 [Artigo 36.º — Requisitos](artigo-0036.md)
 

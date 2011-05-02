@@ -13,3 +13,5 @@ b) Documento comprovativo da autorização concedida pelo respectivo proprietár
 4 - A licença é intransmissível e tem validade anual.
 
 5 - A apresentação do requerimento e o seu deferimento obedecem ao disposto no artigo 31.º
+
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 48/2011 - Diário da República n.º 65/2011, Série I de 2011-04-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2011-277581), em vigor a partir de 2011-05-02

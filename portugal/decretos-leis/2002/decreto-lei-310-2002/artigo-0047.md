@@ -20,13 +20,13 @@ h) A realização, sem licença, das actividades referidas no artigo 29.º, puni
 
 i) A realização, sem licença, das actividades previstas no artigo 30.º, punida com coima de (euro) 150 a (euro) 220;
 
-j) A venda de bilhetes para espectáculos públicos sem licença, punida com coima de (euro) 120 a (euro) 250;
+j) (Revogada.)
 
-k) A venda de bilhetes por preço superior ao permitido ou fora dos locais autorizados, punida com coima de (euro) 60 a (euro) 250;
+k) A venda de bilhetes por preço superior ao permitido ou fora dos locais permitidos, bem como a violação do disposto nas alíneas c) e d) do artigo 38.º, punidas com coima de (euro) 60 a (euro) 250;
 
 l) A realização, sem licença, das actividades previstas nos artigos 39.º e 40.º, punida com coima de (euro) 30 a (euro) 1000, quando da actividade proibida resulte perigo de incêndio, e de (euro) 30 a (euro) 270, nos demais casos;
 
-m) A realização de leilões sem licença, punida com coima de (euro) 200 a (euro) 500;
+m) (Revogada.)
 
 n) O não cumprimento dos deveres resultantes do capítulo XI, punida com coima de (euro) 80 a (euro) 250.
 
@@ -35,3 +35,5 @@ n) O não cumprimento dos deveres resultantes do capítulo XI, punida com coima 
 3 - A falta de exibição das licenças às entidades fiscalizadoras constitui contra-ordenação punida com coima de (euro) 70 a (euro) 200, salvo se estiverem temporariamente indisponíveis, por motivo atendível, e vierem a ser apresentadas ou for justificada a impossibilidade de apresentação no prazo de quarenta e oito horas.
 
 4 - A negligência e a tentativa são punidas.
+
+> Alterado pelo/a Artigo 35.º do/a [Decreto-Lei n.º 48/2011 - Diário da República n.º 65/2011, Série I de 2011-04-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2011-277581), em vigor a partir de 2011-05-02

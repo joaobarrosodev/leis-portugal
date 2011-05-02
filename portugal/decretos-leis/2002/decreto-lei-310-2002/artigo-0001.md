@@ -1,6 +1,6 @@
 ###### Artigo 1.º — Âmbito
 
-O presente diploma regula o regime jurídico do licenciamento do exercício e da fiscalização das seguintes actividades:
+O presente diploma regula o regime jurídico do exercício e da fiscalização das seguintes actividades:
 
 a) Guarda-nocturno;
 
@@ -18,4 +18,6 @@ g) Venda de bilhetes para espectáculos ou divertimentos públicos em agências 
 
 h) Realização de fogueiras e queimadas;
 
-i) Realização de leilões.
+i) (Revogada.)
+
+> Alterado pelo/a Artigo 35.º do/a [Decreto-Lei n.º 48/2011 - Diário da República n.º 65/2011, Série I de 2011-04-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2011-277581), em vigor a partir de 2011-05-02
