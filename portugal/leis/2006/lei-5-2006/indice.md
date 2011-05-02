@@ -64,11 +64,11 @@
 
 [Artigo 23.º — Exame médico](artigo-0023.md)
 
-[Artigo 24.º — Frequência dos cursos de formação para portadores de arma de fogo](artigo-0024.md)
+[Artigo 24.º — Curso de formação para portadores de armas de fogo](artigo-0024.md)
 
 [Artigo 25.º — Exames de aptidão](artigo-0025.md)
 
-[Artigo 26.º — Certificado de aprovação](artigo-0026.md)
+[Artigo 26.º — Certificado de aprovação e guia provisória](artigo-0026.md)
 
 #### Secção III — Renovação e caducidade das licenças
 
@@ -184,7 +184,7 @@
 
 [Artigo 64.º — Procedimentos aduaneiros](artigo-0064.md)
 
-[Artigo 65.º — Não regularização da situação aduaneira](artigo-0065.md)
+[Artigo 65.º — Ausência de autorização prévia](artigo-0065.md)
 
 [Artigo 66.º — Despacho de armas para diplomatas e acompanhantes de missões oficiais](artigo-0066.md)
 
@@ -296,6 +296,8 @@
 
 [Artigo 106.º — Competências e produto das coimas](artigo-0106.md)
 
+[Artigo 106.º-A — Exames técnicos](artigo-0106-a.md)
+
 #### Secção V — Apreensão de armas e cassação de licenças
 
 [Artigo 107.º — Apreensão de armas](artigo-0107.md)
@@ -325,6 +327,8 @@
 [Artigo 115.º — Manifesto voluntário e detenção domiciliária provisória](artigo-0115.md)
 
 [Artigo 116.º — Livro de registos de munições](artigo-0116.md)
+
+[Artigo 116.º-A — Armas de ar comprimido de aquisição condicionada](artigo-0116-a.md)
 
 [Artigo 117.º — Regulamentação a aprovar](artigo-0117.md)
 

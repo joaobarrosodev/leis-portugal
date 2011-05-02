@@ -6,7 +6,9 @@ a) Quando a licença de uso e porte de arma tiver cessado, por vontade expressa 
 
 b) Quando o direito de uso e porte de arma tiver cessado e o seu detentor não opte pela transmissão da arma abrangida;
 
-c) Quando as armas tenham sido adquiridas por sucessão mortis causa ou doação e o seu valor venal, artístico ou estimativo o justifique.
+c) Quando as armas tenham sido adquiridas por sucessão mortis causa ou doação e o seu valor venal, artístico ou estimativo o justifique;
+
+d) Quando se verifique o regresso de países terceiros, nos termos do n.º 4 do artigo 60.º
 
 2 - Os pedidos de concessão de licenças de detenção de arma no domicílio são formulados através de requerimento do qual conste o nome completo do requerente, número do bilhete de identidade, data e local de emissão, data de nascimento, profissão, estado civil, naturalidade e domicílio, bem como a justificação da pretensão.
 
@@ -25,3 +27,5 @@ c) Quando o requerente não reúna, cumulativamente, os requisitos constantes da
 6 - A apreciação da idoneidade do requerente é feita nos termos do disposto nos n.os 2 e 3 do artigo 14.º
 
 7 - Verificada alguma das circunstâncias referidas no n.º 5, tem o detentor das armas 180 dias para promover a transmissão das mesmas, sob pena de serem declaradas perdidas a favor do Estado.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 12/2011 - Diário da República n.º 81/2011, Série I de 2011-04-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2011-287143), em vigor a partir de 2011-05-02

@@ -4,7 +4,7 @@
 
 2 - Ficam excluídas do âmbito de aplicação da presente lei as actividades relativas a armas e munições destinadas às Forças Armadas, às forças e serviços de segurança, bem como a outros serviços públicos cuja lei expressamente as exclua, bem como aquelas que se destinem exclusivamente a fins militares.
 
-3 - Ficam ainda excluídas do âmbito de aplicação da presente lei as actividades referidas no n.º 1 relativas a armas de fogo e munições cuja data de fabrico seja anterior a 1 de Janeiro de 1891, bem como aquelas que utilizem munições obsoletas, constantes de portaria do Ministério da Administração Interna ou que obtenham essa classificação por peritagem individual da Polícia de Segurança Pública (PSP).
+3 - Ficam ainda excluídas do âmbito de aplicação da presente lei as actividades referidas no n.º 1 relativas a armas de fogo e munições cuja data de fabrico seja anterior a 1 de Janeiro de 1891, bem como aquelas que utilizem munições obsoletas, constantes de portaria do Ministério da Administração Interna, ou outras armas e munições de qualquer tipo que obtenham essa classificação por peritagem individual da Polícia de Segurança Pública (PSP).
 
 4 - Ficam também excluídos do âmbito de aplicação da presente lei:
 
@@ -13,5 +13,7 @@ a) As espadas, sabres, espadins, baionetas e outras armas tradicionalmente desti
 b) Os marcadores de paintball, respectivas partes e acessórios.
 
 5 - A detenção, uso e porte de arma por militares dos quadros permanentes das Forças Armadas e por membros das forças e serviços de segurança são regulados por lei própria.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 12/2011 - Diário da República n.º 81/2011, Série I de 2011-04-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2011-287143), em vigor a partir de 2011-05-02
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 17/2009 - Diário da República n.º 87/2009, Série I de 2009-05-06](https://diariodarepublica.pt/dr/detalhe/lei/17-2009-608053), em vigor a partir de 2009-06-05

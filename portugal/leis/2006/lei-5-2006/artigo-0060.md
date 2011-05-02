@@ -1,6 +1,6 @@
 ###### Artigo 60.º — Autorização prévia à importação e exportação
 
-1 - A importação e a exportação de armas de aquisição condicionada, partes essenciais de armas de fogo, munições, fulminantes, cartuchos ou invólucros com fulminantes, punhos para armas de fogo longas e coronhas retrácteis ou rebatíveis, estão sujeitas a prévia autorização do director nacional da PSP.
+1 - A importação e a exportação de armas de aquisição condicionada, munições, fulminantes, cartuchos ou invólucros com fulminantes, punhos para armas de fogo longas e coronhas retrácteis ou rebatíveis, partes essenciais de armas de fogo, com excepção da culatra, caixa da culatra e carcaça, estão sujeitas a prévia autorização do director nacional da PSP.
 
 2 - A autorização pode ser concedida:
 
@@ -23,5 +23,7 @@ c) Ao titular de licença B1, C, D, E ou F, para armas da classe permitida pela 
 8 - O parecer previsto no número anterior é vinculativo e enviado à PSP no prazo de 10 dias após o pedido.
 
 9 - Só podem ser admitidas em território nacional as armas homologadas por despacho do director nacional da PSP, nos termos do artigo 11.º-A.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 12/2011 - Diário da República n.º 81/2011, Série I de 2011-04-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2011-287143), em vigor a partir de 2011-05-02
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 17/2009 - Diário da República n.º 87/2009, Série I de 2009-05-06](https://diariodarepublica.pt/dr/detalhe/lei/17-2009-608053), em vigor a partir de 2009-06-05

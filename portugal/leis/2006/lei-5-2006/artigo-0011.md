@@ -1,6 +1,6 @@
 ###### Artigo 11.º — Armas e munições da classe G
 
-1 - A aquisição de armas veterinárias e lança-cabos pode ser autorizada, mediante declaração de compra e venda, a maiores de 18 anos que, por razões profissionais ou de prática desportiva, provem necessitar das mesmas.
+1 - A aquisição de armas veterinárias e lança-cabos é permitida, mediante declaração de compra e venda e prévia autorização da PSP, a maiores de 18 anos que, por razões profissionais ou de prática desportiva, provem necessitar das mesmas.
 
 2 - A aquisição de armas de sinalização é permitida, mediante declaração de compra e venda e prévia autorização da PSP, a quem desenvolver actividade que justifique o recurso a meios pirotécnicos de sinalização.
 
@@ -12,7 +12,7 @@
 
 6 - A detenção, o uso e o porte das armas referidas nos n.os 1 a 4, bem como das armas de starter e de alarme, só são permitidos no domicílio, transporte e para o exercício das actividades para as quais foi solicitada autorização de aquisição.
 
-7 - Sem prejuízo do disposto no número anterior, a detenção, uso, porte e transporte de reproduções de armas de fogo para práticas recreativas, ainda que não contendo as características previstas na alínea ag) do n.º 1 do artigo 2.º, podem ser temporariamente autorizadas a praticantes estrangeiros em provas internacionais realizadas em Portugal, pelo período necessário à sua participação nas provas, mediante requerimento instruído com prova da inscrição no evento, a formular junto da Direcção Nacional da PSP pela entidade promotora da iniciativa.
+7 - Sem prejuízo do disposto no número anterior, a detenção, uso, porte e transporte de reproduções de armas de fogo para práticas recreativas, ainda que não contendo as características previstas na alínea aae) do n.º 1 do artigo 2.º, podem ser temporariamente autorizadas a praticantes estrangeiros em provas internacionais realizadas em Portugal, pelo período necessário à sua participação nas provas, mediante requerimento instruído com prova da inscrição no evento, a formular junto da Direcção Nacional da PSP pela entidade promotora da iniciativa.
 
 8 - A aquisição de armas de starter pode ser autorizada a quem demonstrar, fundamentadamente, necessitar das mesmas para a prática desportiva ou de treino de caça.
 
@@ -20,8 +20,12 @@
 
 10 - A aquisição de armas de ar comprimido de aquisição livre é permitida aos maiores de 18 anos, mediante declaração aquisitiva.
 
-11 - A aquisição de armas de ar comprimido destinadas à prática de actividades desportivas é permitida mediante declaração aquisitiva e prova de inscrição numa federação de tiro desportivo que as reconheça como adequadas para a prática daquela modalidade desportiva.
+11 - A aquisição de armas de ar comprimido de aquisição livre destinadas à prática de actividades desportivas é permitida mediante declaração aquisitiva.
 
 12 - Não é permitido o uso e porte de armas de ar comprimido fora de propriedade privada e dos locais autorizados.
+
+13 - As reproduções de arma de fogo para práticas recreativas, previstas na alínea ag) do n.º 1 do artigo 2.º, poderão ser objecto de ocultação das partes pintadas exclusivamente durante o decurso das provas ou actividades, devendo essa alteração ser imediatamente reposta após o seu termo.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 12/2011 - Diário da República n.º 81/2011, Série I de 2011-04-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2011-287143), em vigor a partir de 2011-05-02
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 17/2009 - Diário da República n.º 87/2009, Série I de 2009-05-06](https://diariodarepublica.pt/dr/detalhe/lei/17-2009-608053), em vigor a partir de 2009-06-05

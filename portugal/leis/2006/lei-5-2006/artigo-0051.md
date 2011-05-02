@@ -30,7 +30,9 @@ f) Fabrico e montagem de armas;
 
 g) Reparação de armas;
 
-h) Existências de armas e munições.
+h) Existências de armas e munições;
+
+i) Armas à sua guarda, nos termos do n.º 14 do artigo 48.º
 
 3 - Em cada um dos registos referidos nas alíneas do número anterior são escrituradas, separadamente, as armas e munições por classes, indicando-se o seu fabricante, número, modelo, calibre, data e entidade com quem se efectuou a transacção, respectiva licença ou alvará, bem como o número da autorização de compra, quando exigida.
 
@@ -41,5 +43,7 @@ h) Existências de armas e munições.
 6 - O armeiro remete à PSP, até ao dia 5 de cada mês, uma cópia dos registos obrigatórios.
 
 7 - Os registos devem ser mantidos por um período de 20 anos.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 12/2011 - Diário da República n.º 81/2011, Série I de 2011-04-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2011-287143), em vigor a partir de 2011-05-02
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 17/2009 - Diário da República n.º 87/2009, Série I de 2009-05-06](https://diariodarepublica.pt/dr/detalhe/lei/17-2009-608053), em vigor a partir de 2009-06-05

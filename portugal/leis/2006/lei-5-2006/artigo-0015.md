@@ -4,18 +4,20 @@
 
 a) Se encontrem em pleno uso de todos os direitos civis;
 
-b) Demonstrem carecer da licença para a prática de actos venatórios de caça maior ou menor e se encontrem habilitados com carta de caçador com arma de fogo ou demonstrem fundamentadamente carecer da mesma por motivos profissionais;
+b) Demonstrem carecer de licença de uso e porte de arma dos tipos C ou D para a prática de actos venatórios, e se encontrem habilitados com carta de caçador com arma de fogo ou demonstrem fundamentadamente carecer da licença por motivos profissionais;
 
 c) Sejam idóneos;
 
-d) Sejam portadores de certificado médico;
+d) Sejam portadores de certificado médico, nos termos do artigo 23.º;
 
-e) Sejam portadores do certificado de aprovação para o uso e porte de armas de fogo.
+e) Obtenham aprovação em curso de formação técnica e cívica para o uso e porte de armas de fogo.
 
-2 - A apreciação da idoneidade do requerente é feita nos termos do disposto nos n.os 2 e 3 do artigo 14.º
+2 - A apreciação da idoneidade do requerente é feita nos termos do disposto nos n.os 2, 3 e 4 do artigo 14.º
 
 3 - Os pedidos de concessão de licenças de uso e porte de arma das classes C e D são formulados através de requerimento do qual conste o nome completo do requerente, número do bilhete de identidade, data e local de emissão, data de nascimento, profissão, estado civil, naturalidade, nacionalidade e domicílio.
 
 4 - O requerimento deve ser acompanhado do certificado de aprovação para o uso e porte de armas de fogo da classe C ou D.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 12/2011 - Diário da República n.º 81/2011, Série I de 2011-04-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2011-287143), em vigor a partir de 2011-05-02
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 17/2009 - Diário da República n.º 87/2009, Série I de 2009-05-06](https://diariodarepublica.pt/dr/detalhe/lei/17-2009-608053), em vigor a partir de 2009-06-05

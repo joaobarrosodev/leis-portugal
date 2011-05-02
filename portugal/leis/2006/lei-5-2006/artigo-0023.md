@@ -1,3 +1,7 @@
 ###### Artigo 23.º — Exame médico
 
-O exame médico, com incidência física e psíquica, destina-se a certificar se o requerente está apto, ou apto com restrições, à detenção, uso e porte de arma, bem como se está na posse de todas as suas faculdades psíquicas, sem historial clínico que deixe suspeitar poder vir a atentar contra a sua integridade física ou de terceiros.
+1- O exame médico, com incidência física e psíquica, destina-se a certificar se o requerente está apto, ou apto com restrições, à detenção, uso e porte de arma, bem como se está na posse de todas as suas faculdades psíquicas, sem historial clínico que deixe suspeitar poder vir a atentar contra a sua integridade física ou de terceiros.
+
+2 - No caso de aptidão com restrições, devem estas constar do certificado médico.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 12/2011 - Diário da República n.º 81/2011, Série I de 2011-04-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2011-287143), em vigor a partir de 2011-05-02

@@ -4,8 +4,12 @@
 
 2 - As armas de fogo curtas devem ser portadas em condições de segurança, em coldre ou estojo próprio para o seu porte, com dispositivo de segurança, sem qualquer munição introduzida na câmara, com excepção dos revólveres.
 
-3 - As armas de fogo devem ser transportadas de forma separada das respectivas munições, com cadeado de gatilho ou mecanismo que impossibilite o seu uso, ou desmontadas de forma a que não sejam facilmente utilizáveis, ou sem peça que possibilite o seu disparo, em bolsa ou estojo próprios para o modelo em questão, com adequadas condições de segurança.
+3 - As armas de fogo devem ser transportadas em bolsa ou estojo adequados ao modelo em questão, com adequadas condições de segurança, de forma separada das respectivas munições, com cadeado de gatilho ou mecanismo que impossibilite o seu uso ou desmontadas de forma que não sejam facilmente utilizáveis, ou sem peça cuja falta impossibilite o seu disparo, que deve ser transportada à parte.
 
 4 - O porte de arma de fogo, armas eléctricas, aerossóis de defesa e munições nas zonas restritas de segurança dos aeroportos e a bordo de uma aeronave carece de autorização da autoridade competente, sendo o seu transporte a bordo de aeronaves, como carga, sujeito ao disposto na Convenção da Aviação Civil Internacional.
+
+5 - O disposto no presente artigo aplica-se igualmente ao uso, porte e transporte de reproduções de armas de fogo para práticas recreativas.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 12/2011 - Diário da República n.º 81/2011, Série I de 2011-04-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2011-287143), em vigor a partir de 2011-05-02
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 17/2009 - Diário da República n.º 87/2009, Série I de 2009-05-06](https://diariodarepublica.pt/dr/detalhe/lei/17-2009-608053), em vigor a partir de 2009-06-05
