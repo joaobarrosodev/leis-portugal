@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Mensagens da propaganda](artigo-0003.md)
 
+[Artigo 3.º-A — Critérios elaborados por outras entidades](artigo-0003-a.md)
+
 [Artigo 4.º — Critérios de licenciamento e de exercício](artigo-0004.md)
 
 [Artigo 5.º — Licenciamento cumulativo](artigo-0005.md)
@@ -21,6 +23,8 @@
 [Artigo 9.º — Custos da remoção](artigo-0009.md)
 
 [Artigo 10.º — Contra-ordenações](artigo-0010.md)
+
+[Artigo 10.º-A — Sanções acessórias](artigo-0010-a.md)
 
 [Artigo 11.º — Competência regulamentar](artigo-0011.md)
 

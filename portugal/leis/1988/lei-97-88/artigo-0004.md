@@ -1,6 +1,6 @@
 ###### Artigo 4.º — Critérios de licenciamento e de exercício
 
-1 - Os critérios a estabelecer no licenciamento da publicidade, comercial assim como o exercício das actividades de propaganda, devem prosseguir os seguintes objectivos:
+1 - Os critérios a estabelecer no licenciamento da publicidade comercial e na afixação e inscrição de mensagens publicitárias não sujeitas a licenciamento nos termos das alíneas b) e c) do n.º 3 do artigo 1.º, assim como o exercício das actividades de propaganda, devem prosseguir os seguintes objectivos:
 
 a) Não provocar obstrução de perspectivas panorâmicas ou afectar a estética ou o ambiente dos lugares ou da paisagem;
 
@@ -16,6 +16,10 @@ f) Não prejudicar a circulação dos peões, designadamente dos deficientes.
 
 2 - É proibida a utilização, em qualquer caso, de materiais não biodegradáveis na afixação e inscrição de mensagens de publicidade e propaganda.
 
-3 - É proibida, em qualquer caso, a realização de inscrições ou pinturas murais em monumentos nacionais, edifícios religiosos, sedes de órgão de soberania, de regiões autónomas ou de autarquias locais, tal como em sinais de trânsito, placas de sinalização rodoviárias, interior de quaisquer repartições ou edifícios públicos ou franqueados ao público, incluindo estabelecimentos comerciais e centros históricos como tal declarados ao abrigo da competente regulamentação urbanística.
+3 - É proibido, em qualquer caso, a realização de inscrições ou pinturas murais em monumentos nacionais, edifícios religiosos, sedes de órgão de soberania, de regiões autónomas ou de autarquias locais, tal como em sinais de trânsito, placas de sinalização rodoviária, interior de quaisquer repartições ou edifícios públicos e centros históricos como tal declarados ao abrigo da competente regulamentação urbanística.
+
+4 - É proibida a afixação e a inscrição de mensagens publicitárias em qualquer bem sem o consentimento dos proprietários, possuidores ou detentores dos mesmos.
+
+> Alterado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 48/2011 - Diário da República n.º 65/2011, Série I de 2011-04-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2011-277581), em vigor a partir de 2011-05-02
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 23/2000 - Diário da República n.º 194/2000, Série I-A de 2000-08-23](https://diariodarepublica.pt/dr/detalhe/lei/23-2000-324144), em vigor a partir de 2001-08-28, produz efeitos a partir de 2001-01-01
