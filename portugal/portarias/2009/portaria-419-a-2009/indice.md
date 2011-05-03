@@ -134,4 +134,6 @@
 
 [Artigo 49.º — Entrada em vigor](artigo-0049.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I](anexo-i/anexo.md)

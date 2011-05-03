@@ -2,7 +2,7 @@
 
 1 - A taxa de justiça é paga de uma só vez por cada parte ou sujeito processual.
 
-2 - Independentemente do disposto no número anterior, até 31 de Dezembro de 2010, a parte ou sujeito processual pode ainda proceder ao pagamento da taxa de justiça devida pelo impulso processual em duas prestações, de igual valor, sendo a primeira devida no momento estabelecido no artigo 14.º do RCP e a segunda prestação nos 90 dias subsequentes.
+2 - Independentemente do disposto no número anterior, até 31 de Dezembro de 2011, a parte ou sujeito processual pode ainda proceder ao pagamento da taxa de justiça devida pelo impulso processual em duas prestações, de igual valor, sendo a primeira devida no momento estabelecido no artigo 14.º do RCP e a segunda prestação nos 90 dias subsequentes.
 
 3 - A possibilidade do pagamento a prestações não é aplicável:
 
@@ -17,3 +17,5 @@ c) Aos actos avulsos.
 5 - Considera-se que a taxa de justiça foi integralmente realizada com o pagamento da segunda prestação, produzindo os seus efeitos à data do primeiro pagamento.
 
 6 - As cominações previstas nas leis processuais e no RCP para os casos de omissão serão aplicáveis depois de expirado o prazo previsto na parte final do n.º 2, relevando, para o efeito, o valor da prestação em falta.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 179/2011 - Diário da República n.º 84/2011, Série I de 2011-05-02](https://diariodarepublica.pt/dr/detalhe/portaria/179-2011-286965), em vigor a partir de 2011-05-03
