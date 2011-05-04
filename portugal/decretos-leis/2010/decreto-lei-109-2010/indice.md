@@ -46,6 +46,8 @@
 
 [Artigo 18.º — Deveres das agências funerárias e das associações mutualistas](artigo-0018.md)
 
+[Artigo 18.º-A — Regime de incompatibilidades](artigo-0018-a.md)
+
 ### Capítulo V — Fiscalização e regime sancionatório
 
 [Artigo 19.º — Fiscalização](artigo-0019.md)
@@ -66,9 +68,13 @@
 
 [Artigo 26.º — Disposição transitória relativa à desmaterialização do processo de registo](artigo-0026.md)
 
+[Artigo 26.º-A — Disposição transitória relativa ao regime de incompatibilidades](artigo-0026-a.md)
+
 [Artigo 27.º — Norma revogatória](artigo-0027.md)
 
 [Artigo 28.º — Entrada em vigor](artigo-0028.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — [a que se refere a alínea d) do n.º 3 do artigo 2.º]](anexo-i/anexo.md)
 

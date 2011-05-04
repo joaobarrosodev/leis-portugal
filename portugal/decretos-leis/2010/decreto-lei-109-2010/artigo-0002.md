@@ -22,7 +22,7 @@ h) Gestão e exploração de capelas e centros funerários, próprios ou alheios
 
 i) Cremação em centro funerário de restos mortais não inumados ou provenientes de exumação;
 
-j) Gestão, exploração e conservação de cemitérios, nos termos das concessões de serviço público que vierem a ser aprovadas.
+j) Gestão, exploração e conservação de cemitérios, ao abrigo da concessão de serviços públicos, aprovados nos termos da lei.
 
 3 - Para efeitos do disposto no presente decreto-lei, entende-se por:
 
@@ -37,3 +37,5 @@ d) «Artigos funerários e religiosos» os artigos destinados a utilização em 
 e) «Agência funerária» a pessoa singular ou colectiva que tenha por actividade principal a actividade referida no n.º 1;
 
 f) «Centro funerário» o edifício destinado exclusivamente à prestação integrada de serviços fúnebres, podendo incluir a conservação temporária e a preparação de cadáveres, a celebração de exéquias fúnebres e a cremação de restos mortais não inumados ou provenientes de exumação.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 13/2011 - Diário da República n.º 83/2011, Série I de 2011-04-29](https://diariodarepublica.pt/dr/detalhe/lei/13-2011-287158), em vigor a partir de 2011-05-04
