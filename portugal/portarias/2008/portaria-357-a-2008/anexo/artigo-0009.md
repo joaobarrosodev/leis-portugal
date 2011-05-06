@@ -1,10 +1,10 @@
-###### Artigo 9.º — Apresentação dos pedidos de apoio
+###### Artigo 9.º — Despesas elegíveis e não elegíveis
 
-1 - Ao abrigo do disposto na alínea a) do n.º 2 do artigo 6.º do Decreto-Lei n.º 37-A/2008, de 5 de Março, os pedidos de apoio são submetidos anualmente entre 2 de Janeiro e 31 de Dezembro.
+1 - Para a determinação do valor do investimento elegível, as despesas elegíveis e não elegíveis são, designadamente, as constantes do anexo ii, considerando, para a transformação e comercialização dos produtos agrícolas da exploração, os sectores de actividades (CAE) aí mencionados.
 
-2 - (Revogado.)
+2 - Para a determinação do valor do investimento do plano empresarial (VIPE), as despesas elegíveis são, designadamente, as constantes dos anexos ii e iii.
 
-3 - A apresentação dos pedidos efectua-se através de formulário electrónico disponível no sítio da Internet do PRODER, em www.proder.pt, e estão sujeitos a confirmação por via electrónica, considerando-se a data de envio como a data de apresentação do pedido de apoio.
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 184/2011 - Diário da República n.º 87/2011, Série I de 2011-05-05](https://diariodarepublica.pt/dr/detalhe/portaria/184-2011-287108), em vigor a partir de 2011-05-06.
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1162/2009 - Diário da República n.º 192/2009, Série I de 2009-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2009-491192), em vigor a partir de 2009-10-03.
 

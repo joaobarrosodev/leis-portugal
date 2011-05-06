@@ -1,5 +1,7 @@
-###### Artigo 15.º — Reduções e exclusões
+###### Artigo 15.º — Contrato de financiamento
 
-1 - Em caso de incumprimento ou qualquer irregularidade detectada, nomeadamente no âmbito dos controlos realizados, são aplicáveis ao beneficiário as reduções e as exclusões previstas no Regulamento (CE) n.º 1975/2006, da Comissão, de 7 de Dezembro.
+1 - A concessão do apoio é formalizada em contrato escrito, a celebrar entre o beneficiário e o Instituto de Financiamento da Agricultura e Pescas, I. P. (IFAP, I. P.)
 
-2 - Em caso de incumprimento das metas físicas previstas no plano empresarial, face às efectivamente realizadas cinco anos após a data de celebração do contrato de financiamento, o apoio pode ser recuperado, de forma proporcional ao grau de incumprimento detectado, quando este seja superior a 5  %.
+2 - O IFAP, I. P., envia o contrato de financiamento ao beneficiário, no prazo de 10 dias úteis a contar da data de recepção da decisão do gestor, o qual dispõe de 20 dias úteis para devolução do mesmo devidamente firmado, sob pena de caducidade do direito à celebração do contrato, nos termos do disposto no n.º 6 do artigo 10.º do Decreto-Lei n.º 37-A/2008, de 5 de Março.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 184/2011 - Diário da República n.º 87/2011, Série I de 2011-05-05](https://diariodarepublica.pt/dr/detalhe/portaria/184-2011-287108), em vigor a partir de 2011-05-06.

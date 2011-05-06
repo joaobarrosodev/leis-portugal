@@ -1,39 +1,19 @@
 ## Anexo III — Cálculo da valia dos jovens agricultores
 
-(a que se refere o artigo 8.º)
+(a que se refere o n.º 2 do artigo 9.º)
 
-A valia dos jovens agricultores (VJA) é obtida por aplicação da seguinte fórmula:
+Despesas elegíveis para a determinação do VIPE
 
-VJA = 0,60 VPE + 0,40 VPF
+Para além de todas as despesas elegíveis no âmbito do investimento (anexo ii), são também elegíveis, nomeadamente, as seguintes despesas:
 
-na qual:
+1) Compra de animais;
 
-VPE - valia do plano empresarial;
+2) Aquisição de prédios rústicos e terrenos;
 
-VPF - valia do plano de formação.
+3) Aquisição de participações sociais em cooperativas ou outras formas de organização de produtores;
 
-Os pedidos de instalação que tenham uma VJA inferior a 4 não são aprovados.
+4) Aquisição de direitos de produção agrícola.
 
-As pontuações atribuídas às duas componentes do VJA são atribuídas da seguinte forma:
-
-I - Quanto à valia do plano empresarial:
-
-Produção de produtos estratégicos - 2;
-
-Utilização de energias renováveis - 2;
-
-Aumento do volume de vendas (maior que 20 %) - 2;
-
-VALcf/UTA (maior que) 2 SMN - 2;
-
-Análise SWOT detalhada e consistente - 2;
-
-Metas e objectivos de acordo com análise SWOT - 2.
-
-II - Quanto à valia do plano de formação:
-
-Formação adequada - 4;
-
-Formação complementar de interesse relevante para o exercício da actividade agrícola - 4.
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 184/2011 - Diário da República n.º 87/2011, Série I de 2011-05-05](https://diariodarepublica.pt/dr/detalhe/portaria/184-2011-287108), em vigor a partir de 2011-05-06.
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 496-A/2008 - Diário da República n.º 119/2008, 1º Suplemento, Série I de 2008-06-23](https://diariodarepublica.pt/dr/detalhe/portaria/496-a-2008-315340), em vigor a partir de 2008-05-10.
