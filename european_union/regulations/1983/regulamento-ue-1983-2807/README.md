@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1983-10-10 | Regulamento (CEE) nº 2807/83 da Comissão, de 22 de Setembro de 1983 |
+| 2011-05-07 | leis-portugal (ato por identificar) |
