@@ -1,6 +1,6 @@
 ###### Artigo 11.º — Beneficiários
 
-1 - Podem ser beneficiários do regime de subsídio ao preço do bilhete público os seguintes passageiros de serviços aéreos (de nacionalidade portuguesa ou de outro Estado da União Europeia):
+1 - Podem ser beneficiários do regime de subsídio ao preço do bilhete público os seguintes passageiros de serviços aéreos, independentemente da sua nacionalidade:
 
 a) Os residentes há pelo menos seis meses nas zonas e regiões mencionadas no artigo 1.º;
 
@@ -20,6 +20,10 @@ c) Os membros dos Governos Regionais da Madeira e dos Açores e os cidadãos req
 
 d) Os funcionários da Administração Pública, civis ou militares, quando deslocados em comissão de serviço requisição ou destacamento, nas regiões abrangidas, ainda que aí residam há menos de seis meses;
 
-e) Os trabalhadores nacionais e de qualquer outro Estado membro da União Europeia com menos de seis meses de residência nas regiões abrangidas que se encontrem vinculados por um contrato de trabalho com duração não inferior a um ano celebrado com entidade patronal com sede ou estabelecimento nas regiões abrangidas e ao abrigo do qual o local de prestação de trabalho seja uma dessas regiões.
+e) Os trabalhadores nacionais, com menos de seis meses de residência nas Regiões Autónomas que se encontrem vinculados por contrato de trabalho celebrado com entidade patronal com sede ou estabelecimento nessas regiões e ao abrigo do qual o local de trabalho seja uma dessas regiões;
+
+f) Os cidadãos que sejam titulares de autorização de residência válida e domicílio fiscal permanente nas regiões abrangidas.
 
 2 - Os subsídios podem ainda aplicar-se a estudantes deslocados que frequentem estabelecimentos de ensino noutro Estado da União Europeia.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 14/2011 - Diário da República n.º 84/2011, Série I de 2011-05-02](https://diariodarepublica.pt/dr/detalhe/lei/14-2011-286960), em vigor a partir de 2011-05-07
