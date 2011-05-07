@@ -22,11 +22,13 @@
 
 [Artigo 10.º — Distribuição das receitas para prémios](artigo-0010.md)
 
-[Artigo 11.º — Mediadores dos jogos](artigo-0011.md)
+[Artigo 11.º — Mediadores dos jogos sociais do Estado](artigo-0011.md)
 
 [Artigo 12.º — Realização das apostas](artigo-0012.md)
 
 [Artigo 13.º — Registo e validação das apostas no sistema central](artigo-0013.md)
+
+[Artigo 13.º-A — Cartão de jogador](artigo-0013-a.md)
 
 [Artigo 14.º — Júri dos concursos](artigo-0014.md)
 
