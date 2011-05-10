@@ -21,3 +21,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-10-27 | REGULAMENTO (CE) N. o 976/2008 |
 | 2010-10-28 | REGULAMENTO (UE) N. o 874/2010 e mais 1 ato |
 | 2010-12-23 | REGULAMENTO (UE) N. o 1118/2010 |
+| 2011-05-10 | Regulamento de Execução (UE) n. o 388/2011 |
