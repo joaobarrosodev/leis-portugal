@@ -12,6 +12,8 @@
 
 [Artigo 5.º — Produção de efeitos](artigo-0005.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Regulamento que Estabelece o Quadro para a Homologação CE de Modelo de Automóveis e Reboques, Seus Sistemas, Componentes e Unidades Técnicas](anexo-i/anexo.md)
 
 #### Secção I — Disposições gerais
@@ -139,3 +141,117 @@
 [Artigo 46.º — Modificações de modelos e alteração de homologação](anexo-i/artigo-0046.md)
 
 [Artigo 47.º — Notificação das decisões e vias de recurso](anexo-i/artigo-0047.md)
+
+[Anexo I — Lista completa de informações para efeitos de homologação CE de veículos](anexo-i-2/anexo.md)
+
+[Anexo II — Definições das categorias e modelos de veículos](anexo-ii/anexo.md)
+
+[A - — Definição de categoria de veículo](anexo-ii/a.md)
+
+[B - — Definição de modelo de veículo](anexo-ii/b.md)
+
+[C - — Definição de tipo de carroçaria](anexo-ii/c.md)
+
+[Anexo III — Ficha de informações para efeitos de homologação CE de veículos](anexo-iii/anexo.md)
+
+[Parte I](anexo-iii/parte-i.md)
+
+[A - — Para as categorias M e N](anexo-iii/a.md)
+
+[B - — Para a categoria O](anexo-iii/b.md)
+
+[Parte II — Tabela que indica as combinações admissíveis em versões de veículos dos elementos da parte i em relação aos quais há entradas múltiplas](anexo-iii/parte-ii.md)
+
+[Parte III — Números de homologação](anexo-iii/parte-iii.md)
+
+[Anexo IV — Lista de requisitos de homologação CE de um modelo de veículo](anexo-iv/anexo.md)
+
+[Parte I — Lista de directivas específicas](anexo-iv/parte-i.md)
+
+[Parte II](anexo-iv/parte-ii.md)
+
+[Anexo IV-A — Lista de requisitos para efeitos de homologação CE de veículos da categoria M(índice 1) produzidos em pequenas séries](anexo-iv-a/anexo.md)
+
+[Parte III](anexo-iv-a/parte-iii.md)
+
+[Anexo V — Procedimentos a seguir durante o processo de homologação CE de veículos](anexo-v/anexo.md)
+
+[Anexo V-A — Normas a respeitar pelas entidades referidas no artigo 38.º](anexo-v-a/anexo.md)
+
+[Anexo VI — (a que se referem os artigos 9.º, 22.º e 23.º do Regulamento)](anexo-vi/anexo.md)
+
+[Parte I](anexo-vi/parte-i.md)
+
+[Parte II](anexo-vi/parte-ii.md)
+
+[Anexo VII — Sistema de numeração dos certificados de homologação CE (1)](anexo-vii/anexo.md)
+
+[Anexo VII-A — Marca de homologação CE de componente ou de unidade técnica](anexo-vii-a/anexo.md)
+
+[Adenda ao Anexo VII-A](anexo-vii-a/adenda-ao-anexo-vii-a.md)
+
+[Anexo VIII — Resultados dos ensaios](anexo-viii/anexo.md)
+
+## Anexo IX — (a que se referem os artigos 3.º e 18.º do Regulamento)
+
+[Parte I — Certificado CE de conformidade (Veículos completos/completados (1))](anexo-ix/parte-i.md)
+
+[Parte II — Certificado CE de conformidade (Veículos incompletos)](anexo-ix/parte-ii.md)
+
+[Anexos — Certificado de conformidade para cada fase](anexos/anexo.md)
+
+[Anexo X — Conformidade dos processos de produção](anexo-x/anexo.md)
+
+[Anexo XI — Natureza dos veículos para fins especiais e disposições aplicáveis](anexo-xi/anexo.md)
+
+[Parte I — Autocaravanas, ambulâncias e carros funerários](anexo-xi/parte-i.md)
+
+[Parte II — Veículos blindados](anexo-xi/parte-ii.md)
+
+[Parte III — Veículos acessíveis em cadeira de rodas](anexo-xi/parte-iii.md)
+
+[Parte IV — Outros veículos para fins especiais (incluindo caravanas)](anexo-xi/parte-iv.md)
+
+[Parte V — Gruas móveis](anexo-xi/parte-v.md)
+
+[Anexo XII — Limites das pequenas séries e dos fins de série](anexo-xii/anexo.md)
+
+[A - — Limites das pequenas séries](anexo-xii/a.md)
+
+[B - — Limites dos fins de série](anexo-xii/b.md)
+
+[Anexo XIII — Lista das peças ou equipamentos susceptíveis de constituir um risco significativo para o correcto funcionamento de sistemas essenciais para a segurança do veículo ou para o seu desempenho ambiental, requisitos relativos ao seu desempenho, procedimentos de ensaio adequados e disposições relativas à marcação e à embalagem](anexo-xiii/anexo.md)
+
+[I - — Peças ou equipamentos com impacto significativo na segurança do veículo](anexo-xiii/i.md)
+
+[II - — Peças ou equipamentos com impacto significativo no desempenho ambiental do veículo](anexo-xiii/ii.md)
+
+[Anexo XIV — Lista de homologações CE emitidas com base em actos regulamentares](anexo-xiv/anexo.md)
+
+[Anexo XV — Lista dos actos regulamentares relativamente aos quais um fabricante pode ser designado como serviço técnico](anexo-xv/anexo.md)
+
+[Anexo XVI — Lista dos actos regulamentares relativamente aos quais o fabricante ou o serviço técnico podem utilizar métodos de ensaio virtual](anexo-xvi/anexo.md)
+
+[Anexo XVI-A — Condições gerais aplicáveis aos métodos de ensaio virtual](anexo-xvi-a/anexo.md)
+
+[Anexo XVI-B — Condições específicas aplicáveis aos métodos de ensaio virtual](anexo-xvi-b/anexo.md)
+
+[Anexo XVII — Procedimentos a seguir durante o processo de homologação CE em várias fases](anexo-xvii/anexo.md)
+
+[Anexo XVII-A — Modelo da chapa adicional do fabricante](anexo-xvii-a/anexo.md)
+
+[Anexo XVIII — Certificado de origem do veículo](anexo-xviii/anexo.md)
+
+## Anexo XIX — (a que se referem os artigos 44.º e 45.º do Regulamento)
+
+[Parte A — Ficha de informações n.º](anexo-xix/parte-a.md)
+
+[Parte B — Modelo](anexo-xix/parte-b.md)
+
+[Secção I](anexo-xix/seccao-i.md)
+
+[Secção II](anexo-xix/seccao-ii.md)
+
+[Adenda ao certificado de homologação CE n.º](anexo-xix/adenda-ao-certificado-de-homologacao-ce-n-o.md)
+
+[Anexo XX — Calendário de aplicação do presente Regulamento relativamente à homologação](anexo-xx/anexo.md)
