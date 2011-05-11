@@ -32,6 +32,8 @@
 
 [Artigo 13.º — Contingentes](artigo-0013.md)
 
+[Artigo 13.º-A — Monitorização do esforço de pesca](artigo-0013-a.md)
+
 [Artigo 14.º — Outras artes autorizadas](artigo-0014.md)
 
 [Artigo 15.º — Limites operacionais](artigo-0015.md)
