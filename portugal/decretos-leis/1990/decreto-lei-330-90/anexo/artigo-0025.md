@@ -18,6 +18,8 @@
 
 9 - Para efeitos do disposto no presente artigo, entende-se por duração programada de um programa o tempo efectivo do mesmo, descontando o período dedicado às interrupções, publicitárias e outras.
 
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 8/2011 - Diário da República n.º 71/2011, Série I de 2011-04-11](https://diariodarepublica.pt/dr/detalhe/lei/8-2011-276860), em vigor a partir de 2011-05-11
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 275/98 - Diário da República n.º 208/1998, Série I-A de 1998-09-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/275-1998-243884)
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 6/95 - Diário da República n.º 14/1995, Série I-A de 1995-01-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1995-146566)
