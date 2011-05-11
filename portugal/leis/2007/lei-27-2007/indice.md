@@ -6,11 +6,17 @@
 
 [Artigo 1.º — Objecto](artigo-0001.md)
 
+[Artigo 1.º-A — Regimes aplicáveis](artigo-0001-a.md)
+
 [Artigo 2.º — Definições](artigo-0002.md)
 
 [Artigo 3.º — Âmbito de aplicação](artigo-0003.md)
 
-[Artigo 4.º — Concorrência, concentração e transparência da propriedade](artigo-0004.md)
+[Artigo 4.º — Transparência da propriedade e da gestão](artigo-0004.md)
+
+[Artigo 4.º-A — Obrigações de identificação](artigo-0004-a.md)
+
+[Artigo 4.º-B — Concorrência, não concentração e pluralismo](artigo-0004-b.md)
 
 [Artigo 5.º — Serviço público](artigo-0005.md)
 
@@ -24,7 +30,9 @@
 
 [Artigo 10.º — Normas técnicas](artigo-0010.md)
 
-### Capítulo II — Acesso à actividade
+### Capítulo II — Acesso à actividade de televisão
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 8/2011 - Diário da República n.º 71/2011, Série I de 2011-04-11](https://diariodarepublica.pt/dr/detalhe/lei/8-2011-276860), em vigor a partir de 2011-05-11
 
 [Artigo 11.º — Requisitos dos operadores](artigo-0011.md)
 
@@ -80,9 +88,9 @@
 
 #### Secção II — Obrigações dos operadores
 
-[Artigo 34.º — Obrigações gerais dos operadores de televisão](artigo-0034.md)
+[Artigo 34.º — Obrigações gerais dos operadores](artigo-0034.md)
 
-[Artigo 35.º — Director](artigo-0035.md)
+[Artigo 35.º — Responsabilidade e autonomia editorial](artigo-0035.md)
 
 [Artigo 36.º — Estatuto editorial](artigo-0036.md)
 
@@ -92,11 +100,37 @@
 
 [Artigo 39.º — Número de horas de emissão](artigo-0039.md)
 
-#### Secção III — Publicidade
+#### Secção III — Comunicações comerciais audiovisuais
 
-[Artigo 40.º — Tempo reservado à publicidade](artigo-0040.md)
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 8/2011 - Diário da República n.º 71/2011, Série I de 2011-04-11](https://diariodarepublica.pt/dr/detalhe/lei/8-2011-276860), em vigor a partir de 2011-05-11
 
-[Artigo 41.º — Blocos de televenda](artigo-0041.md)
+##### Subsecção I — Publicidade televisiva e televenda
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 8/2011 - Diário da República n.º 71/2011, Série I de 2011-04-11](https://diariodarepublica.pt/dr/detalhe/lei/8-2011-276860), em vigor a partir de 2011-05-11
+
+[Artigo 40.º — Tempo reservado à publicidade televisiva e à televenda](artigo-0040.md)
+
+[Artigo 40.º-A — Identificação e separação](artigo-0040-a.md)
+
+[Artigo 40.º-B — Inserção](artigo-0040-b.md)
+
+[Artigo 40.º-C — Telepromoção](artigo-0040-c.md)
+
+##### Subsecção II — Outras formas de comunicação comercial audiovisual
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 8/2011 - Diário da República n.º 71/2011, Série I de 2011-04-11](https://diariodarepublica.pt/dr/detalhe/lei/8-2011-276860), em vigor a partir de 2011-05-11
+
+[Artigo 41.º — Patrocínio](artigo-0041.md)
+
+[Artigo 41.º-A — Colocação de produto e ajuda à produção](artigo-0041-a.md)
+
+[Artigo 41.º-B — Comunicações comerciais audiovisuais virtuais](artigo-0041-b.md)
+
+[Artigo 41.º-C — Tempo de emissão](artigo-0041-c.md)
+
+[Artigo 41.º-D — Interactividade](artigo-0041-d.md)
+
+[Artigo 41.º-E — Colocação de produto e ajuda à produção](artigo-0041-e.md)
 
 #### Secção IV — Identificação dos programas e gravação das emissões
 
@@ -118,7 +152,9 @@
 
 [Artigo 49.º — Dever de informação](artigo-0049.md)
 
-### Capítulo V — Serviço público de televisão
+### Capítulo V — Serviço público
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 8/2011 - Diário da República n.º 71/2011, Série I de 2011-04-11](https://diariodarepublica.pt/dr/detalhe/lei/8-2011-276860), em vigor a partir de 2011-05-11
 
 [Artigo 50.º — Princípios](artigo-0050.md)
 
@@ -178,7 +214,7 @@
 
 #### Secção II — Regime sancionatório
 
-[Artigo 71.º — Crimes cometidos por meio de televisão](artigo-0071.md)
+[Artigo 71.º — Crimes cometidos por meio de serviços de programas televisivos e de serviços audiovisuais a pedido](artigo-0071.md)
 
 [Artigo 72.º — Actividade ilegal de televisão](artigo-0072.md)
 
@@ -191,6 +227,8 @@
 [Artigo 76.º — Contra-ordenações graves](artigo-0076.md)
 
 [Artigo 77.º — Contra-ordenações muito graves](artigo-0077.md)
+
+[Artigo 77.º-A — Contra-ordenações praticadas por serviços audiovisuais a pedido](artigo-0077-a.md)
 
 [Artigo 78.º — Responsáveis](artigo-0078.md)
 
@@ -208,7 +246,11 @@
 
 [Artigo 85.º — Suspensão cautelar da transmissão](artigo-0085.md)
 
-[Artigo 86.º — Limitações à retransmissão](artigo-0086.md)
+[Artigo 86.º — Limitações à retransmissão de serviços de programas televisivos](artigo-0086.md)
+
+[Artigo 86.º-A — Deslocalização de emissões](artigo-0086-a.md)
+
+[Artigo 86.º-B — Limitações à oferta de serviços audiovisuais a pedido](artigo-0086-b.md)
 
 #### Secção III — Disposições especiais de processo
 
@@ -239,3 +281,5 @@
 [Artigo 97.º — Norma transitória](artigo-0097.md)
 
 [Artigo 98.º — Norma revogatória](artigo-0098.md)
+
+[Assinatura](assinatura.md)

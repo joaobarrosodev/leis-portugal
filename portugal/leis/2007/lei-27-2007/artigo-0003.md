@@ -1,5 +1,13 @@
 ###### Artigo 3.º — Âmbito de aplicação
 
-1 - Estão sujeitas às disposições da presente lei as emissões de televisão transmitidas por operadores que prossigam a actividade de televisão sob a jurisdição do Estado Português.
+1 - Estão sujeitos às disposições da presente lei:
 
-2 - Consideram-se sob jurisdição do Estado Português os operadores de televisão ou, com as necessárias adaptações, os operadores de distribuição, que satisfaçam os critérios definidos no artigo 2.º da Directiva n.º <a href="eurlex.asp?ano=1989&id=389L0552" title="Link para Directiva da Comunidade Europeia">89/552/CEE</a>, do Conselho, de 3 de Outubro, na redacção que lhe foi dada pela Directiva n.º <a href="eurlex.asp?ano=1997&id=397L0036" title="Link para Directiva da Comunidade Europeia">97/36/CE</a>, do Parlamento e do Conselho, de 30 de Junho.
+a) Os serviços de programas televisivos transmitidos por operadores que prossigam a actividade de televisão sob jurisdição do Estado Português;
+
+b) Os serviços audiovisuais a pedido disponibilizados por operadores que procedam à sua oferta sob jurisdição do Estado Português.
+
+2 - Consideram-se sob jurisdição do Estado Português os operadores de televisão e os operadores de serviços audiovisuais a pedido que satisfaçam os critérios definidos no artigo 2.º da Directiva n.º 89/552/CEE, do Conselho, de 3 de Outubro, alterado pelas Directivas n.os 97/36/CE, do Parlamento e do Conselho, de 30 de Junho, e 2007/65/CE, do Parlamento e do Conselho, de 11 de Dezembro.
+
+3 - O disposto no número anterior é aplicável, com as necessárias adaptações, aos operadores de distribuição.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 8/2011 - Diário da República n.º 71/2011, Série I de 2011-04-11](https://diariodarepublica.pt/dr/detalhe/lei/8-2011-276860), em vigor a partir de 2011-05-11

@@ -4,8 +4,10 @@
 
 2 - O prazo do número anterior suspende-se quando, por motivo de força maior, as pessoas nele referidas estiverem impedidas de fazer valer o direito cujo exercício estiver em causa.
 
-3 - O texto da resposta ou da rectificação deve ser entregue ao operador de televisão, com assinatura e identificação do autor, através de procedimento que comprove a sua recepção, invocando expressamente o direito de resposta ou de rectificação ou as competentes disposições legais.
+3 - O texto da resposta ou da rectificação deve ser entregue ao operador de televisão ou ao operador de serviços audiovisuais a pedido, com assinatura e identificação do autor, através de procedimento que comprove a sua recepção, invocando expressamente o direito de resposta ou de rectificação ou as competentes disposições legais.
 
 4 - O conteúdo da resposta ou da rectificação é limitado pela relação directa e útil com as referências que as tiverem provocado, não podendo exceder o número de palavras do texto que lhes deu origem.
 
 5 - A resposta ou a rectificação não podem conter expressões desproporcionadamente desprimorosas ou que envolvam responsabilidade criminal ou civil, a qual, neste caso, só ao autor da resposta ou rectificação pode ser exigida.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 8/2011 - Diário da República n.º 71/2011, Série I de 2011-04-11](https://diariodarepublica.pt/dr/detalhe/lei/8-2011-276860), em vigor a partir de 2011-05-11

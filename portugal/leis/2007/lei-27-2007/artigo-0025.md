@@ -18,4 +18,8 @@
 
 9 - As comunicações referidas no número anterior devem ser acompanhadas da menção da faculdade de resolução do contrato sempre que respeitem a alterações da composição ou do preço da oferta dos serviços de programas televisivos distribuídos.
 
-10 - A Entidade Reguladora para a Comunicação Social pode, nos termos dos respectivos Estatutos, adoptar decisões que assegurem o cumprimento das disposições do presente artigo.
+10 - Os operadores de distribuição devem ter acesso, sem prejuízo dos usos de mercado conforme as regras da concorrência, aos serviços de programas televisivos em condições transparentes, razoáveis e não discriminatórias, tendo em vista a respectiva distribuição.
+
+11 - A Entidade Reguladora para a Comunicação Social pode, nos termos dos respectivos Estatutos, adoptar decisões que assegurem o cumprimento das disposições do presente artigo.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 8/2011 - Diário da República n.º 71/2011, Série I de 2011-04-11](https://diariodarepublica.pt/dr/detalhe/lei/8-2011-276860), em vigor a partir de 2011-05-11

@@ -1,10 +1,10 @@
-###### Artigo 86.º — Limitações à retransmissão
+###### Artigo 86.º — Limitações à retransmissão de serviços de programas televisivos
 
-1 - A Entidade Reguladora para a Comunicação Social pode suspender a retransmissão de serviços de programas televisivos de acesso não condicionado livre ou não condicionado com assinatura, ou dos respectivos programas, quando:
+1 - A Entidade Reguladora para a Comunicação Social pode suspender a retransmissão de serviços de programas televisivos ou dos respectivos programas quando:
 
-a) Prejudiquem manifesta, séria e gravemente a livre formação da personalidade das crianças e adolescentes, nomeadamente com a emissão de programas que incluam cenas de pornografia ou de violência gratuita; ou
+a) Tratando-se de serviços de programas televisivos de acesso não condicionado livre, ou não condicionado com assinatura, prejudiquem manifesta, séria e gravemente a livre formação da personalidade de crianças e adolescentes, nomeadamente com a emissão de programas que incluam cenas de pornografia ou de violência gratuita; ou
 
-b) Incitem ao ódio, ao racismo ou à xenofobia;
+b) Independentemente da tipologia de serviço de programas, incitem ao ódio, ao racismo ou à xenofobia;
 
 e o operador de televisão transmissor tenha cometido tal violação pelo menos duas vezes no decurso dos 12 meses precedentes.
 
@@ -13,3 +13,7 @@ e o operador de televisão transmissor tenha cometido tal violação pelo menos 
 a) De notificação feita pela Entidade Reguladora para a Comunicação Social ao operador de televisão transmissor e à Comissão Europeia, na qual são identificadas as alegadas violações e as medidas que serão adoptadas, caso tais violações se verifiquem novamente;
 
 b) Em caso de persistência da violação, decorrido o prazo de 15 dias a contar da notificação da alínea anterior e após as consultas conciliatórias entre o Estado membro de transmissão e a Comissão Europeia, de notificação da Entidade Reguladora para a Comunicação Social à Comissão Europeia, ao Estado membro de transmissão e ainda ao operador de distribuição da suspensão da retranmissão dos programas que contrariem o disposto no número anterior.
+
+3 - A Entidade Reguladora para a Comunicação Social informa o membro do Governo responsável pela área da comunicação social dos pedidos e comunicações que efectue nos termos do número anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 8/2011 - Diário da República n.º 71/2011, Série I de 2011-04-11](https://diariodarepublica.pt/dr/detalhe/lei/8-2011-276860), em vigor a partir de 2011-05-11

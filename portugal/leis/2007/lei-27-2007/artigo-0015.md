@@ -16,9 +16,9 @@ d) À viabilidade económica e financeira dos projectos;
 
 e) Às obrigações de cobertura e ao respectivo faseamento;
 
-f) À suficiência e qualidade dos meios humanos e técnicos a afectar;
+f) À suficiência dos meios humanos e técnicos a afectar;
 
-g) À regularização da situação fiscal dos candidatos e perante a segurança social.
+g) À comprovação da situação tributária e contributiva regularizada, podendo a apresentação da respectiva certidão ser dispensada nos termos do Decreto-Lei n.º 114/2007, de 19 de Abril.
 
 4 - Para efeito de graduação das candidaturas a concurso e tratando-se de serviços de programas televisivos generalistas de âmbito nacional são ainda tomados em conta os seguintes critérios:
 
@@ -43,3 +43,5 @@ e) As linhas gerais da política de recursos humanos, nomeadamente quanto aos pl
 9 - A Entidade Reguladora para a Comunicação Social pronuncia-se prévia e obrigatoriamente sobre o objecto do concurso, respectivo regulamento e caderno de encargos no prazo de 20 dias úteis após a sua recepção.
 
 10 - Decorrido o prazo referido no número anterior, o projecto de regulamento é submetido, por um período de 30 dias, a apreciação pública, sendo para o efeito publicado na 2.ª série do Diário da República e no sítio electrónico do departamento governamental responsável.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 8/2011 - Diário da República n.º 71/2011, Série I de 2011-04-11](https://diariodarepublica.pt/dr/detalhe/lei/8-2011-276860), em vigor a partir de 2011-05-11

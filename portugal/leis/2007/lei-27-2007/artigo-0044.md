@@ -6,6 +6,10 @@
 
 3 - Sem prejuízo do disposto no número anterior, os serviços de programas nele referidos devem dedicar pelo menos 20 % do tempo das suas emissões à difusão de obras criativas de produção originária em língua portuguesa.
 
-4 - As percentagens previstas nos n.os 2 e 3 podem ser preenchidas, até um máximo de 25 %, por programas originários de outros países lusófonos para além de Portugal.
+4 - Para efeitos da contabilização da percentagem de programação referida no número anterior contam-se somente as primeiras cinco exibições de cada obra, independentemente do ano em que sejam exibidas.
 
-5 - Os operadores de televisão devem garantir que o cumprimento das percentagens referidas nos n.os 2 e 3 não se efectue em períodos de audiência reduzida.
+5 - As percentagens previstas nos n.os 2 e 3 podem ser preenchidas, até um máximo de 25 %, por programas originários de outros países lusófonos para além de Portugal.
+
+6 - Os operadores de televisão devem garantir que o cumprimento das percentagens referidas nos n.os 2 e 3 não se efectue em períodos de audiência reduzida.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 8/2011 - Diário da República n.º 71/2011, Série I de 2011-04-11](https://diariodarepublica.pt/dr/detalhe/lei/8-2011-276860), em vigor a partir de 2011-05-11

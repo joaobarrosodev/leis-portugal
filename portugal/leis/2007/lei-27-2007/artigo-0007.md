@@ -6,11 +6,11 @@ a) De forma predominante o território de outros países;
 
 b) A generalidade do território nacional, incluindo as Regiões Autónomas;
 
-c) Um conjunto de distritos no continente ou um conjunto de ilhas nas Regiões Autónomas, ou uma ilha com vários municípios, ou ainda uma área metropolitana;
+c) Um distrito ou um conjunto de distritos contíguos ou uma área metropolitana, no continente, ou um conjunto de ilhas, nas Regiões Autónomas;
 
-d) Um município ou um conjunto de municípios contíguos.
+d) Um município ou um conjunto de municípios contíguos e eventuais áreas limítrofes, de acordo com as exigências técnicas à necessária cobertura daqueles, no continente, ou uma ilha com vários municípios, nas Regiões Autónomas.
 
-2 - A área geográfica consignada a cada serviço de programas televisivo deve ser coberta com o mesmo programa e sinal recomendado, salvo autorização em contrário, a conceder por deliberação da entidade reguladora para a comunicação social, e sem prejuízo da utilização de meios de cobertura complementares, quando devidamente autorizada.
+2 - A área geográfica consignada a cada serviço de programas televisivo de âmbito nacional deve ser coberta com o mesmo programa e sinal recomendado, salvo autorização em contrário, a conceder por deliberação da Entidade Reguladora para a Comunicação Social, e sem prejuízo da utilização de meios de cobertura complementares, quando devidamente autorizada.
 
 3 - A deliberação referida no número anterior fixa o limite horário de descontinuidade da emissão até ao máximo de duas horas por dia, podendo ser alargado, nos termos nela previstos, em situações excepcionais e devidamente fundamentadas.
 
