@@ -36,6 +36,8 @@
 
 [Artigo 14.º — Produção de efeitos](artigo-0014.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — Estatutos da Rádio e Televisão de Portugal, S. A.
 
 ### Capítulo I — Denominação, sede, duração e objecto

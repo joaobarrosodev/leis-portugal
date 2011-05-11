@@ -10,12 +10,18 @@ c) Acompanhar a actividade, assim como pronunciar-se sobre o cumprimento do serv
 
 d) Apreciar a actividade da empresa no âmbito da cooperação com os países de expressão portuguesa e do apoio às comunidades portuguesas no estrangeiro;
 
-e) Emitir parecer sobre os contratos de concessão a celebrar com o Estado, designadamente quanto à qualificação das missões de serviço público;
+e) Emitir parecer sobre as iniciativas legislativas com incidência no serviço público de rádio e de televisão;
 
-f) Eleger, de entre os seus membros, o presidente;
+f) Emitir parecer sobre os contratos de concessão a celebrar com o Estado, designadamente quanto à qualificação das missões de serviço público;
 
-g) Pronunciar-se sobre quaisquer assuntos que os órgãos sociais entendam submeter-lhe a parecer;
+g) Emitir, após audição pelo conselho de administração da Rádio e Televisão de Portugal, S. A., parecer sobre a criação de quaisquer entidades que tenham como objectivo o acompanhamento da actividade do serviço público de rádio ou de televisão;
 
-h) Emitir parecer vinculativo sobre as pessoas indigitadas para os cargos de provedor do telespectador e de provedor do ouvinte.
+h) Eleger, de entre os seus membros, o presidente;
+
+i) Pronunciar-se sobre quaisquer assuntos que os órgãos sociais entendam submeter-lhe a parecer;
+
+j) Emitir parecer vinculativo sobre as pessoas indigitadas para os cargos de provedor do telespectador e de provedor do ouvinte.
 
 2 - Os órgãos sociais da sociedade, assim como os responsáveis pelas áreas da programação e da informação, devem colaborar com o conselho de opinião na prossecução das suas competências.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 8/2011 - Diário da República n.º 71/2011, Série I de 2011-04-11](https://diariodarepublica.pt/dr/detalhe/lei/8-2011-276860), em vigor a partir de 2011-05-11

@@ -18,4 +18,6 @@ f) Elaborar um relatório anual sobre a sua actividade.
 
 3 - Os pareceres e as conclusões referidos nas alíneas b) e c) do n.º 1 são sempre comunicados aos responsáveis pelos serviços e pessoas visados, que, no prazo fixado pelo provedor ou, na sua ausência, no prazo máximo de cinco dias, devem comunicar resposta fundamentada ao respectivo provedor e adoptar as medidas necessárias.
 
-4 - Os relatórios anuais do provedor do ouvinte e do provedor do telespectador devem ser enviados à Entidade Reguladora para a Comunicação Social até ao dia 31 de Janeiro de cada ano e divulgados anualmente, pelos operadores que actuem ao abrigo de concessão do serviço público de rádio e de televisão, através do respectivo sítio electrónico ou por qualquer outro meio julgado conveniente.
+4 - Os relatórios anuais do provedor do ouvinte e do provedor do telespectador devem ser enviados ao conselho de opinião e à Entidade Reguladora para a Comunicação Social até ao dia 31 de Janeiro de cada ano e divulgados anualmente pelos operadores que actuem ao abrigo de concessão de serviço público de rádio e televisão através do respectivo sítio electrónico ou por qualquer outro meio conveniente.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 8/2011 - Diário da República n.º 71/2011, Série I de 2011-04-11](https://diariodarepublica.pt/dr/detalhe/lei/8-2011-276860), em vigor a partir de 2011-05-11
