@@ -6,7 +6,7 @@
 
 a) O Código do Procedimento Administrativo, no que respeita à actividade de gestão pública, envolvendo o exercício de poderes de autoridade, a gestão da função pública ou do domínio público, ou a aplicação de outros regimes jurídico-administrativos;
 
-b) O regime jurídico da função pública ou o do contrato individual de trabalho, de acordo com o regime de pessoal aplicável;
+b) O regime jurídico aplicável aos trabalhadores que exercem funções públicas;
 
 c) O regime da administração financeira e patrimonial do Estado e da Região;
 
@@ -21,3 +21,5 @@ g) O regime da responsabilidade civil do Estado;
 h) As leis do contencioso administrativo, quando estejam em causa actos e contratos de natureza administrativa;
 
 i) O regime de jurisdição e controlo financeiro do Tribunal de Contas.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 13/2011/A - Diário da República n.º 91/2011, Série I de 2011-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2011-287823), em vigor a partir de 2011-05-12

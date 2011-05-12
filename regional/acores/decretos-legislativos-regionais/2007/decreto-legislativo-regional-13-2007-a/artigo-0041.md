@@ -16,15 +16,11 @@ b) A criação de delegações territorialmente desconcentradas;
 
 c) Outros actos previstos na lei ou nos estatutos.
 
-4 - Carecem de aprovação dos membros do Governo Regional responsáveis pela área das finanças e da tutela:
-
-a) Os regulamentos internos;
-
-b) Outros actos previstos na lei ou nos estatutos.
+4 - (Revogado.)
 
 5 - Carecem de autorização prévia dos membros do Governo Regional responsáveis pela área das finanças e da tutela:
 
-a) A negociação de acordos e convenções colectivas de trabalho;
+a) (Revogada.)
 
 b) A criação de entes de direito privado, a participação na sua criação, a aquisição de participações em tais entidades, quando esteja previsto na lei ou nos estatutos e se mostrar imprescindível para a prossecução das respectivas atribuições;
 
@@ -41,3 +37,5 @@ a) Exercer acção disciplinar sobre os membros dos órgãos dirigentes;
 b) Ordenar inquéritos ou sindicâncias aos serviços do instituto.
 
 9 - O membro do Governo Regional da tutela goza de tutela substitutiva na prática de actos legalmente devidos, em caso de inércia grave do órgão responsável.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 13/2011/A - Diário da República n.º 91/2011, Série I de 2011-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2011-287823)

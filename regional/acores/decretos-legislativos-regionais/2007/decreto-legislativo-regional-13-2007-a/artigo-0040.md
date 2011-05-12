@@ -5,3 +5,5 @@
 2 - O sistema deve englobar indicadores de economia, eficiência, eficácia e também de qualidade, caso prestem serviços directamente ao público.
 
 3 - Compete aos órgãos de controlo sectorial respectivos aferir a qualidade desses sistemas, bem como avaliar, anualmente, os resultados obtidos pelos institutos públicos regionais em função dos meios disponíveis, cujas conclusões são reportadas ao membro do Governo Regional da tutela.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 13/2011/A - Diário da República n.º 91/2011, Série I de 2011-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2011-287823), em vigor a partir de 2011-05-12
