@@ -8,4 +8,6 @@
 
 4 - A parte não pode ser simultaneamente condenada, pelo mesmo acto processual, em multa e em taxa sancionatória excepcional.
 
-5 - Da condenação em multa, penalidade ou taxa sancionatória excepcional fora dos casos legalmente admissíveis cabe sempre recurso, o qual, quando deduzido autonomamente, é apresentado nos cinco dias após a notificação do despacho que condenou a parte em multa ou penalidade.
+5 - Da condenação em multa, penalidade ou taxa sancionatória excepcional fora dos casos legalmente admissíveis cabe sempre recurso, o qual, quando deduzido autonomamente, é apresentado nos 15 dias após a notificação do despacho que condenou a parte em multa, penalidade ou taxa.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 52/2011 - Diário da República n.º 73/2011, Série I de 2011-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2011-276805), em vigor a partir de 2011-05-13.

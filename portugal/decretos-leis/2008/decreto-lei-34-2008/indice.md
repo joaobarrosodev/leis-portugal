@@ -2,13 +2,7 @@
 
 [Diploma](preambulo.md)
 
-[TABELA I](tabela-i/anexo.md)
-
-[TABELA II](anexo-tabela-ii/anexo.md)
-
-[TABELA III](anexo-tabela-iii/anexo.md)
-
-[TABELA IV](tabela-iv/anexo.md)
+[Artigo 26.º — Regime](anexo-iii/artigo-0026.md)
 
 ### Capítulo I — Objecto
 
@@ -148,10 +142,6 @@
 
 [Artigo 25.º — Nota justificativa](anexo-iii/artigo-0025.md)
 
-[Artigo 26.º — Regime](anexo-iii/artigo-0026.md)
-
-[Artigo 26.º — Regime](anexo-iii/artigo-0026-2.md)
-
 ### Capítulo V — Multas
 
 [Artigo 27.º — Disposições gerais](anexo-iii/artigo-0027.md)
@@ -189,3 +179,13 @@
 [Artigo 38.º — Responsabilidade do Estado por custas](anexo-iii/artigo-0038.md)
 
 [Artigo 39.º — Destino das custas processuais](anexo-iii/artigo-0039.md)
+
+[Artigo 40.º — Contagem dos prazos](anexo-iii/artigo-0040.md)
+
+[TABELA I — (a que se referem os artigos 6.º, 7.º, 11.º, 12.º e 13.º do Regulamento)](tabela-i/anexo.md)
+
+[TABELA II — (a que se referem os n.ºs 1, 3 e 5 do artigo 7.º do Regulamento)](anexo-tabela-ii/anexo.md)
+
+[TABELA III — (a que se referem os n.ºs 4 e 5 do artigo 8.º do Regulamento)](anexo-tabela-iii/anexo.md)
+
+[TABELA IV — (a que se referem os n.ºs 2 e 5 do artigo 17.º do Regulamento)](tabela-iv/anexo.md)

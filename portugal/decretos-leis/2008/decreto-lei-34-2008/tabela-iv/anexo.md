@@ -1,5 +1,3 @@
-## TABELA IV
-
-(a que se refere o artigo 17.º, n.os 2 e 5, do Regulamento)
+## TABELA IV — (a que se referem os n.ºs 2 e 5 do artigo 17.º do Regulamento)
 
 (ver documento original)

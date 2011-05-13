@@ -1,6 +1,6 @@
 ###### Artigo 25.º — Nota justificativa
 
-1 - Até cinco dias após o trânsito em julgado ou após a notificação de que foi obtida a totalidade do pagamento ou do produto da penhora, consoante os casos, as partes que tenham direito a custas de parte remetem para o tribunal e para a parte vencida a respectiva nota discriminativa e justificativa.
+1 - Até cinco dias após o trânsito em julgado ou após a notificação de que foi obtida a totalidade do pagamento ou do produto da penhora, consoante os casos, as partes que tenham direito a custas de parte remetem para o tribunal, para a parte vencida e para o agente de execução, quando aplicável, a respectiva nota discriminativa e justificativa.
 
 2 - Devem constar da nota justificativa os seguintes elementos:
 
@@ -13,3 +13,7 @@ c) Indicação, em rubrica autónoma, das quantias efectivamente pagas pela part
 d) Indicação, em rubrica autónoma, das quantias pagas a título de honorários de mandatário ou de agente de execução, salvo quando as quantias em causa sejam superiores ao valor indicado na alínea c) do n.º 3 do artigo 26.º;
 
 e) Indicação do valor a receber, nos termos do presente Regulamento.
+
+3 - Na acção executiva, a liquidação da responsabilidade do executado compreende as quantias indicadas na nota discriminativa, nos termos do número anterior.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 52/2011 - Diário da República n.º 73/2011, Série I de 2011-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2011-276805), em vigor a partir de 2011-05-13.

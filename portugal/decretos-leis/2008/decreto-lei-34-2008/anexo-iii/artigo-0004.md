@@ -20,7 +20,7 @@ h) Os trabalhadores ou familiares, em matéria de direito do trabalho, quando se
 
 i) Os menores ou respectivos representantes legais, nos recursos de decisões relativas à aplicação, alteração ou cessação de medidas tutelares, aplicadas em processos de jurisdição de menores;
 
-j) Os arguidos detidos, sujeitos a prisão preventiva ou a cumprimento de pena de prisão efectiva, em estabelecimento prisional, quando a secretaria do Tribunal conclua pela insuficiência económica nos termos da lei de acesso ao direito e aos tribunais, em quaisquer requerimentos ou oposições, nos habeas corpus e nos recursos interpostos em 1.ª instância, desde que a situação de prisão ou detenção se mantenha no momento do devido pagamento;
+j) Os arguidos detidos, sujeitos a prisão preventiva ou a cumprimento de pena de prisão efectiva, em estabelecimento criminal, quando a secretaria do Tribunal conclua pela insuficiência económica nos termos da lei de acesso ao direito e aos tribunais, em quaisquer requerimentos ou oposições, nos habeas corpus e nos recursos interpostos em 1.ª instância, desde que a situação de prisão ou detenção se mantenha no momento do devido pagamento;
 
 l) Os incapazes, ausentes e incertos quando representados pelo Ministério Público ou por defensor oficioso, mesmo que os processos decorram nas Conservatórias de Registo Civil;
 
@@ -28,7 +28,7 @@ m) O demandante e o arguido demandado, no pedido de indemnização civil apresen
 
 n) O Fundo de Garantia Automóvel, no exercício do direito de sub-rogação previsto no regime jurídico do seguro obrigatório de responsabilidade civil automóvel;
 
-o) O Fundo de Garantia Salarial, no processo judicial de insolvência apresentado nos termos da Lei n.º 35/2004, de 29 de Julho;
+o) O Fundo de Garantia Salarial, no requerimento judicial de falência ou recuperação de empresa apresentado nos termos do Decreto-Lei n.º 219/99, de 15 de Junho;
 
 p) O Fundo de Estabilização Financeira da Segurança Social, nos processos em que intervenha na defesa dos direitos dos trabalhadores, dos contribuintes e do património do Fundo;
 
@@ -42,31 +42,27 @@ t) As sociedades civis ou comerciais, as cooperativas e os estabelecimentos indi
 
 2 - Ficam também isentos:
 
-a) As remições obrigatórias de pensões;
+a) Os processos que devam correr no Tribunal Constitucional, salvo as excepções previstas no artigo 84.º da lei do Tribunal Constitucional, bem como os incidentes nestes suscitados;
 
-b) Os processos administrativos urgentes relativos ao pré-contencioso eleitoral quando se trate de eleições para órgãos de soberania e órgãos do poder regional ou local e à intimação para protecção de direitos, liberdades e garantias;
+b) As remições obrigatórias de pensões;
 
-c) Todos os processos que devam correr no Tribunal de Execução de Penas, quando o recluso esteja em situação de insuficiência económica, comprovada pela secretaria do tribunal, nos termos da lei de acesso ao direito e aos tribunais;
+c) Os processos administrativos urgentes relativos ao pré-contencioso eleitoral quando se trate de eleições para órgãos de soberania e órgãos do poder regional ou local e à intimação para protecção de direitos, liberdades e garantias;
 
-d) Os processos de liquidação e partilha de bens de instituições de previdência social e associações sindicais e de classe.
+d) Todos os processos que devam correr no Tribunal de Execução de Penas, quando o recluso esteja em situação de insuficiência económica, comprovada pela secretaria do tribunal, nos termos da lei de acesso ao direito e aos tribunais;
 
-e) ...
+e) Os processos de liquidação e partilha de bens de instituições de previdência social e associações sindicais e de classe;
 
 f) Os processos de confiança judicial de menor, tutela, adopção e outros de natureza análoga que visem a entrega do menor a pessoa idónea, em alternativa à institucionalização do mesmo.
-
-g) Os processos de inventário iniciados ao abrigo da Lei n.º 29/2009, de 29 de Junho.
 
 3 - Nos casos previstos nas alíneas c) e d) do n.º 1, a parte isenta fica obrigada ao pagamento de custas quando se conclua que os actos não foram praticados em virtude do exercício das suas funções ou quando tenha actuado dolosamente.
 
 4 - No caso previsto na alínea t) do n.º 1, a parte isenta é responsável pelo pagamento das custas, nos termos gerais, em todas as acções no âmbito das quais haja beneficiado da isenção, caso ocorra a desistência do pedido de insolvência ou quando este seja indeferido liminarmente ou por sentença.
 
-5 - Nos casos previstos nas alíneas b) e f) do n.º 1 e na alínea b) do n.º 2, a parte isenta é responsável pelo pagamento das custas, nos termos gerais, quando se conclua pela manifesta improcedência do pedido.
+5 - Nos casos previstos nas alíneas b) e f) do n.º 1 e na alínea c) do n.º 2, a parte isenta é responsável pelo pagamento das custas, nos termos gerais, quando se conclua pela manifesta improcedência do pedido.
 
-6 - Sem prejuízo do disposto no número anterior, nos casos previstos nas alíneas b), f), g), h), r) e s) do n.º 1 e na alínea b) do n.º 2, a parte isenta é responsável, a final, pelos encargos a que deu origem no processo, quando a respectiva pretensão for totalmente vencida.
+6 - Sem prejuízo do disposto no número anterior, nos casos previstos nas alíneas b), f), g), h), r) e s) do n.º 1 e na alínea c) do n.º 2, a parte isenta é responsável, a final, pelos encargos a que deu origem no processo, quando a respectiva pretensão for totalmente vencida.
 
 7 - As estruturas de resolução alternativa de litígios referidas na alínea h) do n.º 1 constam de portaria do membro do Governo responsável pela área da justiça.
-
-> Alterado pelo/a Artigo 163.º do/a [Lei n.º 3-B/2010 - Diário da República n.º 82/2010, 1º Suplemento, Série I de 2010-04-28](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), em vigor a partir de 2010-04-29
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 43/2008 - Diário da República n.º 165/2008, Série I de 2008-08-27](https://diariodarepublica.pt/dr/detalhe/lei/43-2008-453262), em vigor a partir de 2008-09-01
 
