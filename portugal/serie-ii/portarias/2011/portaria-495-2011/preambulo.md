@@ -12,7 +12,9 @@ Assim, ao abrigo do disposto no n.º 1 do artigo 12.º e das alíneas f) e n) do
 
 1 - Autorizar, com vista à participação nacional na operação Ocean Shield, o chefe do Estado-Maior-General das Forças Armadas (CEMGFA) a:
 
-a) Aprontar e empregar um destacamento aéreo constituído por uma aeronave P3, tripulação e pessoal de apoio em terra, num total de 42 militares a qual ficará colocada na sua dependência directa; a duração da missão terá um período máximo de dois meses, com início em Abril de 2011;
+a) Aprontar e empregar um destacamento aéreo constituído por uma aeronave P 3, tripulação e pessoal de apoio em terra, num total de 53 militares a qual ficará colocada na sua dependência directa; a duração da missão terá um período máximo de dois meses, com início em Abril de 2011;
+
+> Alterado pelo/a [Declaração de Rectificação n.º 850/2011](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/850-2011-2230068), publicado em 2011-05-17.
 
 b) Aprontar e empregar uma fragata da Marinha, e respectiva guarnição e uma equipa de abordagem, ficando a unidade naval colocada na sua dependência directa; a duração da missão terá um período máximo de dois meses, com início em Setembro de 2011.
 

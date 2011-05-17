@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2011-04-14 | Portaria n.º 495/2011 |
+| 2011-05-17 | Declaração de Rectificação n.º 850/2011 |
