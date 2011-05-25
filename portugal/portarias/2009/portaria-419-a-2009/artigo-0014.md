@@ -5,3 +5,5 @@
 2 - Os pedidos civis deduzidos em processo penal não são contabilizados nem agravados para efeitos da penalização do n.º 3 do artigo 13.º do RCP.
 
 3 - Após a notificação do sujeito passivo prevista no n.º 5 do artigo 13.º do RCP, este fica obrigado, durante o ano civil correspondente, à autoliquidação da taxa de justiça agravada, nos termos da tabela i-C do RCP, em todas as acções declarativas cíveis.
+
+> Revogado pelo/a Artigo 7.º do/a [Portaria n.º 200/2011 - Diário da República n.º 98/2011, Série I de 2011-05-20](https://diariodarepublica.pt/dr/detalhe/portaria/200-2011-287775), em vigor a partir de 2011-05-25, produz efeitos a partir de 2011-05-13
