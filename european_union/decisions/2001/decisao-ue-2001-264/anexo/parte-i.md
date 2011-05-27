@@ -1,3 +1,0 @@
-#### PARTE I
-
-**Princípios de base e normas mínimas de segurança**…

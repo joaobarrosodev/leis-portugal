@@ -1,29 +1,9 @@
-de 19 de Março de 2001
+> 2001D0264 — PT — 27.05.2011 — 005.001
 
-que aprova as regras de segurança do Conselho
+> Este documento constitui um instrumento de documentação e não vincula as instituições
 
-(2001/264/CE)
+[►B](http://publications.europa.eu/resource/celex/32001D0264) [DECISÃO DO CONSELHO](http://publications.europa.eu/resource/celex/32001D0264) [de 19 de Março de 2001](http://publications.europa.eu/resource/celex/32001D0264) [que aprova as regras de segurança do Conselho](http://publications.europa.eu/resource/celex/32001D0264) [(2001/264/CE)](http://publications.europa.eu/resource/celex/32001D0264) (JO L 101, 11.4.2001, p.1)
 
-O CONSELHO DA UNIÃO EUROPEIA,
+**revogado por:**
 
-Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o n.º 3 do seu do artigo 207.º,
-
-Tendo em conta a Decisão 2000/396/CE, CECA, Euratom do Conselho, de 5 de Junho de 2000, que aprova o Regulamento Interno do Conselho ([^1^](http://publications.europa.eu/resource/cellar/7e2f41d1-ad66-4d21-a24d-5c97991540a7.0018.03/DOC_1#E0001)) e, nomeadamente, o seu artigo 24.º,
-
-(1) A fim de desenvolver as actividades do Conselho em áreas que exigem confidencialidade, é necessário estabelecer um regime geral de segurança que abranja o Conselho, o seu Secretariado-Geral e os Estados-Membros.
-
-(2) Esse regime deverá combinar num texto único as matérias abrangidas por todas as decisões e disposições anteriores nesta matéria.
-
-(3) Na realidade, a maior parte das informações da UE com classificação «CONFIDENTIEL UE» ou superior dirá respeito à política comum de segurança e de defesa.
-
-(4) A fim de salvaguardar a eficácia do regime de segurança assim estabelecido, os Estados-Membros devem ser associados ao seu funcionamento, tomando as medidas nacionais necessárias para que as disposições da presente decisão sejam respeitadas sempre que as suas autoridades competentes e agentes tratem informações classificadas da UE.
-
-(5) O Conselho congratula-se com a intenção da Comissão de introduzir até à data em que a presente decisão passar a ser aplicável um regime global alinhado pelos anexos da presente decisão, com vista a assegurar o bom funcionamento do processo de tomada de decisões a nível da União.
-
-(6) O Conselho sublinha a importância de associar, sempre que preciso, o Parlamento Europeu e a Comissão às regras e normas de confidencialidade necessárias para proteger os interesses da União e dos seus Estados-Membros.
-
-(7) A presente decisão é aprovada sem prejuízo do artigo 255.º do Tratado nem dos instrumentos que o aplicam.
-
-(8) A presente decisão é aprovada sem prejuízo das práticas existentes nos Estados-Membros quanto a informar os Parlamentos nacionais das actividades da União,
-
-DECIDE:
+- [Decisão do Conselho de 31 de Março de 2011](http://publications.europa.eu/resource/celex/32011D0292) — L 141 — 17 — 27.5.2011

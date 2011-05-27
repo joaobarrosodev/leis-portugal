@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2005-07-23 | M1 e mais 1 ato |
 | 2005-12-29 | DECISÃO DO CONSELHO de 20 de Dezembro de 2005 |
 | 2007-06-26 | DECISÃO DO CONSELHO de 18 de Junho de 2007 |
+| 2011-05-27 | leis-portugal (ato por identificar) |
