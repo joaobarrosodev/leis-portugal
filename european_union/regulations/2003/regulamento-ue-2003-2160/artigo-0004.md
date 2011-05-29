@@ -38,7 +38,7 @@ O objectivo comunitário estabelecido para esse período transitório no que se 
 
 O período transitório aplicar-se-á a cada um dos objectivos comunitários para a redução da prevalência de salmonelas nas aves de capoeira. Terá uma duração de três anos em cada caso, a contar da data referida na coluna 5 do quadro constante do anexo I.
 
-[**►M5**](http://publications.europa.eu/resource/celex/32009R0596) a) O anexo I pode ser alterado pela Comissão para os fins enumerados na alínea b), depois de se terem tomado em consideração, principalmente, os critérios constantes da alínea c). Estas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 14.º.**◄**
+a) O anexo I pode ser alterado pela Comissão para os fins enumerados na alínea b), depois de se terem tomado em consideração, principalmente, os critérios constantes da alínea c). Estas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 14.º.
 
 b) As alterações ao anexo I podem modificar o âmbito dos requisitos relativos ao estabelecimento de objectivos comunitários aditando, restringindo ou modificando:
 
