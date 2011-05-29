@@ -1,0 +1,3 @@
+### 3.1.1. Transporte
+
+As amostras devem ser enviadas, de preferência, por correio expresso ou por serviço de correio privado aos laboratórios mencionados nos artigos 11.º e 12.º do Regulamento (CE) n.º 2160/2003 no prazo de 24 horas após a colheita. Se não forem enviadas nesse prazo, devem manter-se refrigeradas. O transporte pode ser efectuado à temperatura ambiente desde que sejam evitados calor excessivo (superior a 25 °C) e exposição à luz solar. No laboratório, as amostras devem conservar-se refrigeradas até à sua análise, a qual deve iniciar-se no prazo de 48 horas após a sua recepção e de 96 horas após a colheita.
