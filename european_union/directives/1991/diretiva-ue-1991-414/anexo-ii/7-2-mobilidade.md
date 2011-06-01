@@ -1,0 +1,5 @@
+### 7.2. Mobilidade
+
+Deve avaliar-se a possível propagação do microrganismo e dos seus produtos de degradação em diversos meios, excepto quando se possa provar que é improvável que determinados meios sejam expostos ao microrganismo. Nesse âmbito, a utilização pretendida (por exemplo, campo ou estufa, aplicação no solo ou nas culturas), as fases do ciclo de vida, incluindo a ocorrência de vectores, a persistência e a capacidade do organismo de colonizar habitats adjacentes são de especial interesse.
+
+A propagação, a persistência e as distâncias prováveis de disseminação requerem especial atenção se tiverem sido comunicadas toxicidade, infecciosidade ou patogenicidade ou se quaisquer outras informações sugerirem possíveis riscos para os seres humanos, os animais ou o ambiente. Nesse caso, as autoridades competentes podem exigir estudos semelhantes aos previstos na parte A. Antes de efectuar esses estudos, o requerente deve obter a aprovação das autoridades competentes para o tipo de estudo a efectuar.

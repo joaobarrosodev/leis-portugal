@@ -1,0 +1,9 @@
+### 9.1.2. Mobilidade no solo
+
+Objectivo de estudos
+
+O teste deve fornecer dados suficientes para avaliar a mobilidade e o potencial de lixiviação da substância activa e dos metabolitos e produtos de degradação e de reacção relevantes.
+
+9.1.2.1. Estudos laboratoriais Circunstâncias em que são exigidos A mobilidade dos produtos fitofarmacêuticos no solo só deve ser investigada se não for possível a sua extrapolação a partir dos dados obtidos em conformidade com as exigências dos pontos 7.1.2 e 7.1.3, do anexo II. Por exemplo, esta extrapolação não é possível no caso das formulações de libertação lenta. Método de ensaio SETAC — Métodos de avaliação do destino no ambiente e da ecotoxicidade dos pesticidas.
+
+9.1.2.2. Estudos em lesímetros e estudos de lixiviação no campo Objectivo dos estudos Os estudos devem fornecer dados quanto: — à mobilidade do produto fitofarmacêutico no solo, — ao potencial de lixiviação para as águas subterrâneas, — ao potencial de distribuição no solo. Circunstâncias em que são exigidos É necessário o parecer de especialistas para decidir se devem ser realizados os estudos de lixiviação no campo ou estudos em lisímetros, atendendo aos resultados dos estudos de degradação e de mobilidade e ao valor CAPs calculado. O tipo de estudo a realizar deve ser debatido com as autoridades competentes. Estes estudos devem ser realizados, excepto se for possível a extrapolação de resultados a partir dos dados obtidos com a substância activa e os metabolitos e produtos de degradação e de reacção relevantes, em conformidade com as exigências do ponto 7.1.3, do anexo II. Por exemplo, esta extrapolação não é possível no caso das formulações de libertação lenta. Condições de ensaio São aplicáveis as mesmas disposições que as previstas nos parágrafos correspondentes do ponto 7.1.3.3, do anexo II.

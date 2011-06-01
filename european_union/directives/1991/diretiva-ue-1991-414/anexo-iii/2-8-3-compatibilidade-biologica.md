@@ -1,0 +1,3 @@
+### 2.8.3. Compatibilidade biológica
+
+A compatibilidade biológica das misturas em tanques deve ser determinada e indicada. Devem ser descritos os efeitos (por exemplo, antagonismo, efeitos fungicidas) na actividade do microrganismo após mistura com outros microrganismos ou sustâncias químicas. A possível interacção do produto fitofarmacêutico com outros produtos químicos a aplicar às culturas nas condições esperadas de utilização da preparação deve ser investigada, com base nos dados relativos à eficácia. Os intervalos entre a aplicação do pesticida biológico e pesticidas químicos devem ser especificados, se for caso disso, a fim de evitar perda de eficácia.

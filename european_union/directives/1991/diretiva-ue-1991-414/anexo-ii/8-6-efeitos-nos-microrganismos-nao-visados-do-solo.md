@@ -1,0 +1,3 @@
+### 8.6. Efeitos nos microrganismos não visados do solo
+
+Deve ser comunicado o impacto em microrganismos não visados e respectivos predadores (por exemplo, protozoários para inoculantes bacterianos). É necessário um parecer especializado para decidir se são necessários estudos adicionais. Essa decisão deve ter em consideração as informações disponíveis no âmbito da presente e de outras secções, nomeadamente dados sobre a especificidade do microrganismo e a exposição esperada. As observações efectuadas aquando da realização de ensaios de eficácia podem também ser úteis. Deve ser dada especial atenção aos organismos utilizados na protecção integrada das culturas.

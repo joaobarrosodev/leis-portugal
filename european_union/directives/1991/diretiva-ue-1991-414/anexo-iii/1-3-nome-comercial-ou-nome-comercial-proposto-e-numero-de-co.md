@@ -1,0 +1,3 @@
+### 1.3. Nome comercial ou nome comercial proposto e número de código de desenvolvimento dado pelo fabricante à preparação, se for caso disso
+
+Devem ser indicados todos os nomes comerciais, antigos ou actuais, bem como os nomes comerciais propostos e fornecidos os números de código de desenvolvimento das preparações e os nomes e números actuais. Quando os nomes comerciais e os respectivos números de código se apliquem a preparações similares, mas diferentes, possivelmente em desuso, devem ser indicados todos os pormenores respeitantes a essas diferenças (o nome comercial proposto não deve dar origem a confusões com o nome comercial de produtos fitofarmacêuticos já registados).

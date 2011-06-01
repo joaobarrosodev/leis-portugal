@@ -1,0 +1,3 @@
+### 5.4.3. Estudos in vivo em células germinativas
+
+Se o resultado de qualquer dos ensaios *in vivo* efectuados em células somáticas for positivo, pode justificar-se a realização de testes *in vivo* para a detecção de efeitos em células germinativas. A necessidade de realizar estes testes será avaliada caso a caso, tendo em consideração informações relativas à toxicocinética, utilização e exposição previsível. Os testes, para serem adequados, devem incluir a análise da interacção com o ADN (tal como o ensaio de dominância letal), estudar possíveis efeitos hereditários e, eventualmente, proceder a uma avaliação quantitativa desses efeitos. Dada a sua grande complexidade, estes estudos quantitativos só serão realizados quando existir uma forte justificação.

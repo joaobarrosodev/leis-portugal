@@ -1,0 +1,3 @@
+### 5.2.4. Estudos com culturas de células
+
+Estes dados devem ser apresentados para os microrganismos com replicação intracelular, como os vírus, os viróides e determinadas bactérias e protozoários, a menos que os dados referidos nas secções 1 a 3 demonstrem claramente que o microrganismo se não multiplica em seres de sangue quente. Os estudos com culturas de células devem envolver culturas de células ou de tecidos de vários órgãos. A selecção pode basear-se nos órgãos-alvo previsíveis de infecção. Se não estiverem disponíveis culturas de células ou de tecidos humanos, podem ser utilizadas culturas de células e de tecidos de outros mamíferos. No que respeita aos vírus, a sua capacidade de interacção com o genoma humano é uma questão fundamental.

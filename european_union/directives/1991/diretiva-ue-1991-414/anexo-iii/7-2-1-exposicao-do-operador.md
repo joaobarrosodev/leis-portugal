@@ -1,0 +1,3 @@
+### 7.2.1. Exposição do operador
+
+Os riscos que incorrem aqueles que utilizam produtos fitofarmacêuticos dependem das propriedades físicas, químicas e toxicológicas do produto fitofarmacêutico, mas também do tipo de produto (diluído ou não), e da via, grau e duração da exposição. O relatório deve incluir informações suficientes para permitir avaliar a extensão provável da exposição à(s) substância(s) activa(s) e/ou aos compostos tóxicos relevantes existentes no produto fitofarmacêutico, nas condições propostas de utilização. As informações devem também servir de base para a determinação das medidas de protecção adequadas, incluindo a escolha do equipamento de protecção pessoal a utilizar pelos operadores e a indicar no rótulo.

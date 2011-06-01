@@ -1,0 +1,5 @@
+### 5.9.1. Vigilância médica do pessoal das instalações fabris
+
+Devem ser apresentados os relatórios dos programas de vigilância existentes no âmbito da medicina do trabalho e relativos à exposição à substância activa e a outros produtos químicos, devendo ser acompanhados de informações pormenorizadas quanto ao delineamento do programa. Estes relatórios devem, sempre que possível, incluir dados relativos ao mecanismo de acção da substância activa. Os relatórios devem incluir os dados disponíveis relativos a pessoas expostas à substância activa nas fábricas ou aquando de aplicações (por exemplo, em ensaios de eficácia).
+
+Devem ser fornecidas as informações disponíveis quanto à sensibilização, incluindo respostas alérgicas de trabalhadores e outros indivíduos expostos à substância activa e, se for caso disso, informações quanto à incidência de hipersensibilidade. Devem ser indicados a frequência, nível e duração da exposição, os sintomas observados e outras informações clínicas pertinentes.
