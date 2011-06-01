@@ -26,7 +26,7 @@
 
 [Artigo 8.º — Metodologias, modelos e principais pressupostos de notação](artigo-0008.md)
 
-[Artigo 9.º — Externalização](artigo-0009.md)
+[Artigo 9.º — Subcontratação](artigo-0009.md)
 
 [Artigo 10.º — Divulgação e apresentação das notações de risco](artigo-0010.md)
 
@@ -48,11 +48,11 @@
 
 [Artigo 15.º — Pedido de registo](artigo-0015.md)
 
-[Artigo 16.º — Análise dos pedidos de registo das agências de notação de risco pelas autoridades competentes](artigo-0016.md)
+[Artigo 16.º — Análise dos pedidos de registo de agências de notação de risco pela ESMA](artigo-0016.md)
 
-[Artigo 17.º — Análise dos pedidos de registo de grupos de agências de notação de risco pelas autoridades competentes](artigo-0017.md)
+[Artigo 17.º — Análise dos pedidos de registo de grupos de agências de notação de risco pela ESMA](artigo-0017.md)
 
-[Artigo 18.º — Notificação da decisão de concessão, recusa ou cancelamento do registo de uma agência de notação de risco](artigo-0018.md)
+[Artigo 18.º — Notificação de decisões de registo, recusa ou cancelamento do registo e publicação da lista das agências de notação de risco registadas](artigo-0018.md)
 
 [Artigo 19.º — Taxas de registo e de supervisão](artigo-0019.md)
 
@@ -60,37 +60,45 @@
 
 ## CAPÍTULO II
 
-### CARMEVM e autoridades competentes
+### Supervisão pela ESMA
 
-[Artigo 21.º — Comité das Autoridades de Regulamentação dos Mercados Europeus de Valores Mobiliários](artigo-0021.md)
+[Artigo 21.º — ESMA](artigo-0021.md)
 
 [Artigo 22.º — Autoridades competentes](artigo-0022.md)
 
-[Artigo 23.º — Poderes das autoridades competentes](artigo-0023.md)
+[Artigo 22.º-A — Fiscalização do cumprimento da obrigação de efectuar verificações a posteriori](artigo-0022-a.md)
 
-[Artigo 24.º — Medidas de supervisão das autoridades competentes do Estado-Membro de origem](artigo-0024.md)
+[Artigo 23.º — Não ingerência no teor das notações ou nas metodologias de notação](artigo-0023.md)
 
-[Artigo 25.º — Medidas de supervisão de autoridades competentes diferentes da autoridade competente do Estado-Membro de origem](artigo-0025.md)
+[Artigo 23.º-A — Exercício das competências a que se referem os artigos 23.º-B a 23.º-D](artigo-0023-a.md)
+
+[Artigo 23.º-B — Pedidos de informação](artigo-0023-b.md)
+
+[Artigo 23.º-C — Investigações de carácter geral](artigo-0023-c.md)
+
+[Artigo 23.º-D — Inspecções no local](artigo-0023-d.md)
+
+[Artigo 23.º-E — Regras processuais para a tomada de medidas de supervisão e a imposição de multas](artigo-0023-e.md)
+
+[Artigo 24.º — Medidas de supervisão da ESMA](artigo-0024.md)
+
+[Artigo 25.º — Audição dos interessados](artigo-0025.md)
+
+[Artigo 25.º-A — Autoridades sectoriais competentes responsáveis pela supervisão e aplicação do n.º 1 do artigo 4.º (utilização de notações de risco)](artigo-0025-a.md)
 
 ## CAPÍTULO III
 
-### Cooperação entre autoridades competentes
+### Cooperação entre a ESMA, as autoridades competentes e as autoridades sectoriais competentes
 
 [Artigo 26.º — Obrigação de cooperação](artigo-0026.md)
 
 [Artigo 27.º — Troca de informações](artigo-0027.md)
 
-[Artigo 28.º — Cooperação em caso de apresentação de pedidos de inspecção no local ou de investigação](artigo-0028.md)
+[Artigo 30.º — Delegação de competências da ESMA nas autoridades competentes](artigo-0030.md)
 
-[Artigo 29.º — Colégios de autoridades competentes](artigo-0029.md)
-
-[Artigo 30.º — Delegação de tarefas entre autoridades competentes](artigo-0030.md)
-
-[Artigo 31.º — Mediação](artigo-0031.md)
+[Artigo 31.º — Notificações e pedidos de suspensão apresentados pelas autoridades competentes](artigo-0031.md)
 
 [Artigo 32.º — Sigilo profissional](artigo-0032.md)
-
-[Artigo 33.º — Divulgação de informações provenientes de outro Estado-Membro](artigo-0033.md)
 
 ## CAPÍTULO IV
 
@@ -106,21 +114,41 @@
 
 ## CAPÍTULO I
 
-### Sanções, procedimento de comitologia e apresentação de relatórios
+### Sanções, multas, sanções pecuniárias compulsórias, procedimento de comité, delegação de poderes e apresentação de relatórios
 
 [Artigo 36.º — Sanções](artigo-0036.md)
+
+[Artigo 36.º-A — Multas](artigo-0036-a.md)
+
+[Artigo 36.º-B — Sanções pecuniárias compulsórias](artigo-0036-b.md)
+
+[Artigo 36.º-C — Audição das pessoas sujeitas ao processo](artigo-0036-c.md)
+
+[Artigo 36.º-D — Divulgação, natureza, execução e afectação das multas e sanções pecuniárias compulsórias](artigo-0036-d.md)
+
+[Artigo 36.º-E — Controlo da legalidade pelo Tribunal de Justiça da União Europeia](artigo-0036-e.md)
 
 [Artigo 37.º — Alteração dos anexos](artigo-0037.md)
 
 [Artigo 38.º — Procedimento de Comité](artigo-0038.md)
 
+[Artigo 38.º-A — Exercício da delegação](artigo-0038-a.md)
+
+[Artigo 38.º-B — Revogação da delegação](artigo-0038-b.md)
+
+[Artigo 38.º-C — Objecções aos actos delegados](artigo-0038-c.md)
+
 [Artigo 39.º — Relatórios](artigo-0039.md)
+
+[Artigo 39.º-A — Relatório da ESMA](artigo-0039-a.md)
 
 ## CAPÍTULO II
 
 ### Disposições transitórias e finais
 
 [Artigo 40.º — Disposição transitória](artigo-0040.md)
+
+[Artigo 40.º-A — Medidas transitórias relacionadas com a ESMA](artigo-0040-a.md)
 
 [Artigo 41.º — Entrada em vigor](artigo-0041.md)
 
@@ -162,62 +190,88 @@
 
 [INFORMAÇÕES A FORNECER NO PEDIDO DE REGISTO](anexo-ii/informacoes-a-fornecer-no-pedido-de-registo.md)
 
+## ANEXO III
+
+### Lista de infracções a que se referem o n.º 1 do artigo 24.º e o n.º 1 do artigo 36.º-A
+
+[I. Infracções relacionadas com conflitos de interesses e requisitos de organização ou funcionamento](anexo-iii/i-infraccoes-relacionadas-com-conflitos-de-interesses-e-requ.md)
+
+[II. Infracções relacionadas com obstáculos às actividades de supervisão](anexo-iii/ii-infraccoes-relacionadas-com-obstaculos-as-actividades-de.md)
+
+[III. Infracções relacionadas com disposições aplicáveis à divulgação de informações](anexo-iii/iii-infraccoes-relacionadas-com-disposicoes-aplicaveis-a-div.md)
+
+## ANEXO IV
+
+[Lista dos coeficientes de ajustamento ligados a circunstâncias agravantes ou atenuantes para a aplicação do n.º 3 do artigo 36.º-A](anexo-iv/lista-dos-coeficientes-de-ajustamento-ligados-a-circunstanci.md)
+
+[I. Coeficientes de ajustamento ligados a circunstâncias agravantes](anexo-iv/i-coeficientes-de-ajustamento-ligados-a-circunstancias-agrav.md)
+
+[II. Coeficientes de ajustamento ligados a circunstâncias atenuantes](anexo-iv/ii-coeficientes-de-ajustamento-ligados-a-circunstancias-aten.md)
+
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/29a60889-374f-49dd-91bd-1fd40ab5bb58.0019.03/DOC_1#src.E0001)) Parecer emitido em 13 de Maio de 2009 (ainda não publicado no Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/6fe1fb15-85e8-4de6-9554-c5e55040f09e.0018.03/DOC_1#src.E0001)) Parecer emitido em 13 de Maio de 2009 (ainda não publicado no Jornal Oficial).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/29a60889-374f-49dd-91bd-1fd40ab5bb58.0019.03/DOC_1#src.E0002)) JO C 115 de 20.5.2009, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/6fe1fb15-85e8-4de6-9554-c5e55040f09e.0018.03/DOC_1#src.E0002)) JO C 115 de 20.5.2009, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/29a60889-374f-49dd-91bd-1fd40ab5bb58.0019.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 23 de Abril de 2009 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 27 de Julho de 2009.
+> ([^3^](http://publications.europa.eu/resource/cellar/6fe1fb15-85e8-4de6-9554-c5e55040f09e.0018.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 23 de Abril de 2009 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 27 de Julho de 2009.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/29a60889-374f-49dd-91bd-1fd40ab5bb58.0019.03/DOC_1#src.E0004)) JO L 96 de 12.4.2003, p. 16.
+> ([^4^](http://publications.europa.eu/resource/cellar/6fe1fb15-85e8-4de6-9554-c5e55040f09e.0018.03/DOC_1#src.E0004)) JO L 96 de 12.4.2003, p. 16.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/29a60889-374f-49dd-91bd-1fd40ab5bb58.0019.03/DOC_1#src.E0005)) JO L 177 de 30.6.2006, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/6fe1fb15-85e8-4de6-9554-c5e55040f09e.0018.03/DOC_1#src.E0005)) JO L 177 de 30.6.2006, p. 1.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/29a60889-374f-49dd-91bd-1fd40ab5bb58.0019.03/DOC_1#src.E0006)) JO L 177 de 30.6.2006, p. 201.
+> ([^6^](http://publications.europa.eu/resource/cellar/6fe1fb15-85e8-4de6-9554-c5e55040f09e.0018.03/DOC_1#src.E0006)) JO L 177 de 30.6.2006, p. 201.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/29a60889-374f-49dd-91bd-1fd40ab5bb58.0019.03/DOC_1#src.E0007)) JO L 375 de 31.12.1985, p. 3. Directiva revogada com efeitos a partir de 1 de Julho de 2011 pela Directiva 2009/65/CE do Parlamento Europeu e do Conselho (Ver página 32 do presente Jornal Oficial).
+> ([^7^](http://publications.europa.eu/resource/cellar/6fe1fb15-85e8-4de6-9554-c5e55040f09e.0018.03/DOC_1#src.E0007)) JO L 375 de 31.12.1985, p. 3. Directiva revogada com efeitos a partir de 1 de Julho de 2011 pela Directiva 2009/65/CE do Parlamento Europeu e do Conselho (Ver página 32 do presente Jornal Oficial).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/29a60889-374f-49dd-91bd-1fd40ab5bb58.0019.03/DOC_1#src.E0008)) JO L 235 de 23.9.2003, p. 10.
+> ([^8^](http://publications.europa.eu/resource/cellar/6fe1fb15-85e8-4de6-9554-c5e55040f09e.0018.03/DOC_1#src.E0008)) JO L 235 de 23.9.2003, p. 10.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/29a60889-374f-49dd-91bd-1fd40ab5bb58.0019.03/DOC_1#src.E0009)) JO L 345 de 31.12.2003, p. 64.
+> ([^9^](http://publications.europa.eu/resource/cellar/6fe1fb15-85e8-4de6-9554-c5e55040f09e.0018.03/DOC_1#src.E0009)) JO L 345 de 31.12.2003, p. 64.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/29a60889-374f-49dd-91bd-1fd40ab5bb58.0019.03/DOC_1#src.E0010)) JO L 149 de 30.4.2004, p. 1.
+> ([^10^](http://publications.europa.eu/resource/cellar/6fe1fb15-85e8-4de6-9554-c5e55040f09e.0018.03/DOC_1#src.E0010)) JO L 149 de 30.4.2004, p. 1.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/29a60889-374f-49dd-91bd-1fd40ab5bb58.0019.03/DOC_1#src.E0011)) JO C 59 de 11.3.2006, p. 2.
+> ([^11^](http://publications.europa.eu/resource/cellar/6fe1fb15-85e8-4de6-9554-c5e55040f09e.0018.03/DOC_1#src.E0011)) JO C 59 de 11.3.2006, p. 2.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/29a60889-374f-49dd-91bd-1fd40ab5bb58.0019.03/DOC_1#src.E0012)) JO L 25 de 29.1.2009, p. 18.
+> ([^12^](http://publications.europa.eu/resource/cellar/6fe1fb15-85e8-4de6-9554-c5e55040f09e.0018.03/DOC_1#src.E0012)) JO L 25 de 29.1.2009, p. 18.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/29a60889-374f-49dd-91bd-1fd40ab5bb58.0019.03/DOC_1#src.E0013)) JO L 52 de 25.2.2005, p. 51.
+> ([^13^](http://publications.europa.eu/resource/cellar/6fe1fb15-85e8-4de6-9554-c5e55040f09e.0018.03/DOC_1#src.E0013)) JO L 52 de 25.2.2005, p. 51.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/29a60889-374f-49dd-91bd-1fd40ab5bb58.0019.03/DOC_1#src.E0014)) JO L 281 de 23.11.1995, p. 31.
+> ([^14^](http://publications.europa.eu/resource/cellar/6fe1fb15-85e8-4de6-9554-c5e55040f09e.0018.03/DOC_1#src.E0014)) JO L 281 de 23.11.1995, p. 31.
 
-> ([^15^](http://publications.europa.eu/resource/cellar/29a60889-374f-49dd-91bd-1fd40ab5bb58.0019.03/DOC_1#src.E0015)) JO L 184 de 17.7.1999, p. 23.
+> ([^15^](http://publications.europa.eu/resource/cellar/6fe1fb15-85e8-4de6-9554-c5e55040f09e.0018.03/DOC_1#src.E0015)) JO L 184 de 17.7.1999, p. 23.
 
-> ([^16^](http://publications.europa.eu/resource/cellar/29a60889-374f-49dd-91bd-1fd40ab5bb58.0019.03/DOC_1#src.E0016)) JO L 193 de 18.7.1983, p. 1.
+> ([^16^](http://publications.europa.eu/resource/cellar/6fe1fb15-85e8-4de6-9554-c5e55040f09e.0018.03/DOC_1#src.E0016)) JO L 193 de 18.7.1983, p. 1.
 
-> ([^17^](http://publications.europa.eu/resource/cellar/29a60889-374f-49dd-91bd-1fd40ab5bb58.0019.03/DOC_1#src.E0017)) JO L 145 de 30.4.2004, p. 1.
+> ([^17^](http://publications.europa.eu/resource/cellar/6fe1fb15-85e8-4de6-9554-c5e55040f09e.0018.03/DOC_1#src.E0017)) JO L 145 de 30.4.2004, p. 1.
 
-> ([^18^](http://publications.europa.eu/resource/cellar/29a60889-374f-49dd-91bd-1fd40ab5bb58.0019.03/DOC_1#src.E0018)) JO L 339 de 24.12.2003, p. 73.
+> ([^18^](http://publications.europa.eu/resource/cellar/6fe1fb15-85e8-4de6-9554-c5e55040f09e.0018.03/DOC_1#src.E0018)) JO L 339 de 24.12.2003, p. 73.
 
-> ([^19^](http://publications.europa.eu/resource/cellar/29a60889-374f-49dd-91bd-1fd40ab5bb58.0019.03/DOC_1#src.E0019)) Directiva 2006/73/CE da Comissão, de 10 de Agosto de 2006, que aplica a Directiva 2004/39/CE do Parlamento Europeu e do Conselho no que diz respeito aos requisitos em matéria de organização e às condições de exercício da actividade das empresas de investimento e aos conceitos definidos para efeitos da referida directiva (JO L 241 de 2.9.2006, p. 26).
+> ([^19^](http://publications.europa.eu/resource/cellar/6fe1fb15-85e8-4de6-9554-c5e55040f09e.0018.03/DOC_1#src.E0019)) Directiva 2006/73/CE da Comissão, de 10 de Agosto de 2006, que aplica a Directiva 2004/39/CE do Parlamento Europeu e do Conselho no que diz respeito aos requisitos em matéria de organização e às condições de exercício da actividade das empresas de investimento e aos conceitos definidos para efeitos da referida directiva (JO L 241 de 2.9.2006, p. 26).
 
-> ([^20^](http://publications.europa.eu/resource/cellar/29a60889-374f-49dd-91bd-1fd40ab5bb58.0019.03/DOC_1#src.E0020)) JO L 228 de 16.8.1973, p. 3.
+> ([^20^](http://publications.europa.eu/resource/cellar/6fe1fb15-85e8-4de6-9554-c5e55040f09e.0018.03/DOC_1#src.E0020)) JO L 228 de 16.8.1973, p. 3.
 
-> ([^21^](http://publications.europa.eu/resource/cellar/29a60889-374f-49dd-91bd-1fd40ab5bb58.0019.03/DOC_1#src.E0021)) JO L 345 de 19.12.2002, p. 1.
+> ([^21^](http://publications.europa.eu/resource/cellar/6fe1fb15-85e8-4de6-9554-c5e55040f09e.0018.03/DOC_1#src.E0021)) JO L 345 de 19.12.2002, p. 1.
 
-> ([^22^](http://publications.europa.eu/resource/cellar/29a60889-374f-49dd-91bd-1fd40ab5bb58.0019.03/DOC_1#src.E0022)) JO L 323 de 9.12.2005, p. 1.
+> ([^22^](http://publications.europa.eu/resource/cellar/6fe1fb15-85e8-4de6-9554-c5e55040f09e.0018.03/DOC_1#src.E0022)) JO L 323 de 9.12.2005, p. 1.
 
-> ([^23^](http://publications.europa.eu/resource/cellar/29a60889-374f-49dd-91bd-1fd40ab5bb58.0019.03/DOC_1#src.E0023)) JO L 25 de 29.1.2009, p. 23.
+> ([^23^](http://publications.europa.eu/resource/cellar/6fe1fb15-85e8-4de6-9554-c5e55040f09e.0018.03/DOC_1#src.E0023)) JO L 302 de 17.11.2009, p. 32.
 
-> ([^24^](http://publications.europa.eu/resource/cellar/29a60889-374f-49dd-91bd-1fd40ab5bb58.0019.03/DOC_1#src.E0024)) JO L 25 de 29.1.2009, p. 28.
+> ([^24^](http://publications.europa.eu/resource/cellar/6fe1fb15-85e8-4de6-9554-c5e55040f09e.0018.03/DOC_1#src.E0024)) JO L 331 de 15.12.2010, p. 84.
 
-> ([^25^](http://publications.europa.eu/resource/cellar/29a60889-374f-49dd-91bd-1fd40ab5bb58.0019.03/DOC_1#src.E0025)) JO L 191 de 13.7.2001, p. 45.
+> ([^25^](http://publications.europa.eu/resource/cellar/6fe1fb15-85e8-4de6-9554-c5e55040f09e.0018.03/DOC_1#src.E0025)) JO 17 de 6.10.1958, p. 385.
 
-> ([^26^](http://publications.europa.eu/resource/cellar/29a60889-374f-49dd-91bd-1fd40ab5bb58.0019.03/DOC_1#src.E0026)) Directiva 2004/72/CE da Comissão, de 29 de Abril de 2004, relativa às modalidades de aplicação da Directiva 2003/6/CE do Parlamento Europeu e do Conselho no que diz respeito às práticas de mercado aceites, à definição da informação privilegiada em relação aos instrumentos derivados sobre mercadorias, à elaboração de listas de iniciados, à notificação das operações efectuadas por pessoas com responsabilidades directivas e à notificação das operações suspeitas (JO L 162 de 30.4.2004, p. 70).
+> ([^26^](http://publications.europa.eu/resource/cellar/6fe1fb15-85e8-4de6-9554-c5e55040f09e.0018.03/DOC_1#src.E0026)) JO L 331 de 15.12.2010, p. 12.
 
-> ([^27^](http://publications.europa.eu/resource/cellar/29a60889-374f-49dd-91bd-1fd40ab5bb58.0019.03/DOC_1#src.E0027)) JO L 390 de 31.12.2004, p. 38.
+> ([^27^](http://publications.europa.eu/resource/cellar/6fe1fb15-85e8-4de6-9554-c5e55040f09e.0018.03/DOC_1#src.E0027)) JO L 331 de 15.12.2010, p. 48.
 
-> ([^28^](http://publications.europa.eu/resource/cellar/29a60889-374f-49dd-91bd-1fd40ab5bb58.0019.03/DOC_1#src.E0028)) JO L 222 de 14.8.1978, p. 11.
+> ([^28^](http://publications.europa.eu/resource/cellar/6fe1fb15-85e8-4de6-9554-c5e55040f09e.0018.03/DOC_1#src.E0028)) JO L 8 de 12.1.2001, p. 1.
 
-> ([^29^](http://publications.europa.eu/resource/cellar/29a60889-374f-49dd-91bd-1fd40ab5bb58.0019.03/DOC_1#src.E0029)) JO L 142 de 30.4.2004, p. 12.
+> ([^29^](http://publications.europa.eu/resource/cellar/6fe1fb15-85e8-4de6-9554-c5e55040f09e.0018.03/DOC_1#src.E0029)) JO L 191 de 13.7.2001, p. 45.
+
+> ([^30^](http://publications.europa.eu/resource/cellar/6fe1fb15-85e8-4de6-9554-c5e55040f09e.0018.03/DOC_1#src.E0030)) Directiva 2004/72/CE da Comissão, de 29 de Abril de 2004, relativa às modalidades de aplicação da Directiva 2003/6/CE do Parlamento Europeu e do Conselho no que diz respeito às práticas de mercado aceites, à definição da informação privilegiada em relação aos instrumentos derivados sobre mercadorias, à elaboração de listas de iniciados, à notificação das operações efectuadas por pessoas com responsabilidades directivas e à notificação das operações suspeitas (JO L 162 de 30.4.2004, p. 70).
+
+> ([^31^](http://publications.europa.eu/resource/cellar/6fe1fb15-85e8-4de6-9554-c5e55040f09e.0018.03/DOC_1#src.E0031)) JO L 390 de 31.12.2004, p. 38.
+
+> ([^32^](http://publications.europa.eu/resource/cellar/6fe1fb15-85e8-4de6-9554-c5e55040f09e.0018.03/DOC_1#src.E0032)) JO L 222 de 14.8.1978, p. 11.
+
+> ([^33^](http://publications.europa.eu/resource/cellar/6fe1fb15-85e8-4de6-9554-c5e55040f09e.0018.03/DOC_1#src.E0033)) JO L 142 de 30.4.2004, p. 12.

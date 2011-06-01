@@ -1,27 +1,25 @@
-###### Artigo 21.º — Comité das Autoridades de Regulamentação dos Mercados Europeus de Valores Mobiliários
+###### Artigo 21.º — ESMA
 
-1. O CARMEVM fornece aconselhamento às autoridades competentes nos casos previstos no presente regulamento. As autoridades competentes devem ter em conta esse aconselhamento antes da aprovação de qualquer decisão final ao abrigo do presente regulamento.
+1. Sem prejuízo do artigo 25.º-A, a ESMA deve assegurar a aplicação do presente regulamento.
 
-2. Até 7 de Junho de 2010, o CARMEVM fornece orientações em relação:
+2. Nos termos do artigo 16.º do Regulamento (UE) n.º 1095/2010, a ESMA emite e actualiza orientações sobre a cooperação entre a ESMA, as autoridades competentes e as autoridades sectoriais competentes para efeitos do presente regulamento e da legislação sectorial aplicável, nomeadamente no que se refere aos procedimentos e condições pormenorizados relativos à delegação de competências.
 
-a) Ao processo de registo e aos mecanismos de coordenação entre as autoridades competentes e o CARMEVM, incluindo as informações referidas no anexo II e o regime linguístico dos pedidos a apresentar ao CARMEVM;
+3. Nos termos do artigo 16.º do Regulamento (UE) n.º 1095/2010, a ESMA, em cooperação com a EBA e a EIOPA, emite e actualiza orientações sobre a aplicação do regime de validação previsto no n.º 3 do artigo 4.º do presente regulamento até 7 de Junho de 2011.
 
-b) Ao funcionamento dos colégios, incluindo os trâmites para determinar a participação nos colégios, a aplicação dos critérios de selecção do facilitador a que se referem as alíneas a) a d) do n.º 5 do artigo 29.º, as disposições escritas relativas ao funcionamento dos colégios e as formas da respectiva coordenação;
+4. Até 2 Janeiro 2012 JO: Inserir data correspondente a sete meses após a data de entrada em vigor do presente regulamento., a ESMA deve submeter à aprovação da Comissão, nos termos do artigo 10.º do Regulamento (UE) n.º 1095/2010, projectos de normas técnicas de regulamentação relativas:
 
-c) À aplicação do regime de validação previsto no n.º 3 do artigo 4.º pelas autoridades competentes; e
+a) Às informações que as agências de notação de risco devem fornecer no seu pedido de registo, nos termos do anexo II;
 
-d) Às normas comuns relativas à apresentação das informações, nomeadamente a estrutura, o formato, o método e o período de apresentação de relatórios, que as agências de notação de risco devem divulgar por força do n.º 2 do artigo 11.º e do ponto 1 da parte II da secção E do anexo I.
+b) Às informações que as agências de notação de risco devem fornecer para o pedido de certificação e para a avaliação da sua importância sistémica para a estabilidade financeira ou para a integridade dos mercados financeiros, a que faz referência o artigo 5.º;
 
-3. Até 7 de Setembro de 2010, o CARMEVM fornece orientações em relação:
+c) À apresentação das informações, nomeadamente a estrutura, o formato, o método e a frequência de apresentação de relatórios, que as agências de notação de risco devem divulgar por força do n.º 2 do artigo 11.º e do anexo 1, secção E, parte II, ponto 1;
 
-a) Às práticas de aplicação e actividades a empreender pelas autoridades competentes por força do presente regulamento;
+d) À avaliação da conformidade das metodologias de notação de risco com os requisitos estabelecidos no n.º 3 do artigo 8.º;
 
-b) Às normas comuns de avaliação da conformidade das metodologias de notação de risco com os requisitos estabelecidos no n.º 3 do artigo 8.º;
+e) Ao conteúdo e formato da comunicação periódica de dados de notação a solicitar às agências de notação de risco para a supervisão permanente pela ESMA.
 
-c) Aos tipos de medidas referidas na alínea d) do n.º 1 do artigo 24.º, destinadas a assegurar que as agências de notação de risco continuem a cumprir os requisitos legais; e
+5. A ESMA publica até 1 de Janeiro de 2012 e todos os anos a partir dessa data um relatório sobre a aplicação do presente regulamento. Do referido relatório deve constar, nomeadamente, uma avaliação da aplicação do anexo I pelas agências de notação de risco registadas nos termos do presente regulamento.
 
-d) Às informações que as agências de notação de risco devem prestar para a candidatura à certificação e para a avaliação da sua importância sistémica para a estabilidade financeira ou para a integridade dos mercados financeiros, previstas no artigo 5.º.
+6. A ESMA apresenta anualmente ao Parlamento Europeu, ao Conselho e à Comissão um relatório sobre as medidas de supervisão tomadas e as sanções aplicadas pela ESMA nos termos do presente regulamento, nomeadamente multas e sanções pecuniárias compulsórias.
 
-4. O CARMEVM publica até 7 de Dezembro de 2010 e todos os anos a partir dessa data um relatório sobre a aplicação do presente regulamento. Do referido relatório deve constar, nomeadamente, uma avaliação da aplicação do anexo I pelas agências de notação de risco registadas nos termos do presente regulamento.
-
-5. O CARMEVM deve cooperar com o Comité das Autoridades Europeias de Supervisão Bancária, criado pela Decisão 2009/78/CE da Comissão ([^23^](http://publications.europa.eu/resource/cellar/29a60889-374f-49dd-91bd-1fd40ab5bb58.0019.03/DOC_1#E0023)), e com o Comité das Autoridades Europeias de Supervisão dos Seguros e Pensões Complementares de Reforma, criado pela Decisão 2009/79/CE da Comissão ([^24^](http://publications.europa.eu/resource/cellar/29a60889-374f-49dd-91bd-1fd40ab5bb58.0019.03/DOC_1#E0024)), os quais deve consultar antes de publicar as orientações a que se referem os n.^os^ 2 e 3.
+7. A ESMA deve cooperar com a EBA e a EIOPA no exercício das suas atribuições e consultar as referidas autoridades antes de emitir e actualizar as orientações e de apresentar os projectos de normas técnicas de regulamentação previstos nos n.ºs 2, 3 e 4.

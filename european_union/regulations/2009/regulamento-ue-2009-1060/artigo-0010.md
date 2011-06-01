@@ -14,4 +14,4 @@ O primeiro parágrafo aplica-se também às notações de risco fornecidas por a
 
 As notações de risco não solicitadas devem ser identificadas como tais.
 
-6. As agências de notação de risco não podem utilizar o nome de nenhuma autoridade competente de uma forma que indique ou sugira a validação ou aprovação, por essa autoridade, das suas notações de risco ou de quaisquer das suas actividades de notação de risco.
+6. As agências de notação de risco não podem utilizar o nome da ESMA ou de uma autoridade competente de uma forma que indique ou sugira a validação ou aprovação, pela ESMA ou por uma autoridade competente, das suas notações de risco ou de quaisquer das suas actividades de notação de risco.

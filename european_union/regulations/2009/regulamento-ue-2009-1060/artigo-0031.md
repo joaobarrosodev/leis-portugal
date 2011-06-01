@@ -1,5 +1,9 @@
-###### Artigo 31.º — Mediação
+###### Artigo 31.º — Notificações e pedidos de suspensão apresentados pelas autoridades competentes
 
-1. O CARMEVM deve criar um mecanismo de mediação para facilitar a obtenção de uma posição comum entre as autoridades competentes interessadas.
+1. Caso uma autoridade competente de um Estado-Membro constate que estão a ser ou foram praticados no território desse ou de outro Estado-Membro actos contrários às disposições do presente regulamento, deve notificar do facto, o mais pormenorizadamente possível, a ESMA. Se considerar conveniente para fins de investigação, a autoridade competente pode também propor à ESMA que avalie a necessidade de fazer uso das competências previstas nos artigos 23.º-B e 23.º-C relativamente à agência de notação de risco implicada nos referidos actos.
 
-2. Na falta de acordo entre as autoridades competentes quanto a uma análise ou acção ao abrigo do presente regulamento, estas submetem a questão ao CARMEVM para mediação. As autoridades competentes interessadas tomam na devida conta a posição do CARMEVM e devem fundamentar devidamente qualquer desvio relativamente a essa posição.
+A ESMA adopta as medidas adequadas. Deve informar a autoridade competente notificante dos resultados da sua acção e, na medida do possível, de qualquer evolução relevante entretanto ocorrida.
+
+2. Sem prejuízo do dever de notificação previsto no n.º 1, caso a autoridade competente notificante de um Estado-Membro considere que uma agência de notação de risco registada cujas notações sejam utilizadas no território desse Estado-Membro não está a cumprir as obrigações decorrentes do presente regulamento e que as infracções são suficientemente graves e persistentes para terem um impacto significativo sobre a protecção dos investidores ou a estabilidade do sistema financeiro do referido Estado-Membro, a autoridade competente notificante pode requerer à ESMA que suspenda a utilização, para fins regulamentares, das notações de risco da agência de notação de risco em causa por parte das instituições financeiras e outras entidades referidas no n.º 1 do artigo 4.º. A autoridade competente notificante deve fundamentar devidamente o pedido apresentado à ESMA.
+
+Caso a ESMA considere o pedido injustificado, informa por escrito a autoridade competente notificante desse facto, dando a conhecer as suas razões. Caso considere o pedido justificado, toma as medidas adequadas para resolver a questão.
