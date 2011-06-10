@@ -8,6 +8,8 @@
 
 [Artigo 3.º](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo
 
 [Capítulo I — O DE REDES DE BANDA LARGA DE NOVA GERAÇÃO EM ZONAS RURAIS»](anexo/capitulo-i.md)
