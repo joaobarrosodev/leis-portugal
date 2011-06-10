@@ -56,6 +56,14 @@
 
 [Artigo 20.º — Análise dos pedidos de pagamento](anexo/artigo-0020.md)
 
+[Artigo 21.º — Pagamentos](anexo/artigo-0021.md)
+
+[Artigo 22.º — Controlo](anexo/artigo-0022.md)
+
+[Artigo 23.º — Exclusões e reduções](anexo/artigo-0023.md)
+
+[Artigo 24.º — Disposição transitória](anexo/artigo-0024.md)
+
 [Anexo I — Área geográfica de aplicação](anexo-i/anexo.md)
 
 [Anexo II — Despesas elegíveis e não elegíveis](anexo-ii/anexo.md)
