@@ -4,8 +4,10 @@
 
 2 - O nível dos apoios é calculado sobre o valor do investimento elegível, da seguinte forma:
 
-a) 50 % no caso da aquisição de equipamentos para melhoramento ambiental e de eficiência energética, quando a exploração se situe em zona desfavorecida;
+a) 50 % quando a exploração se situe em zona desfavorecida;
 
-b) 45 % no caso da aquisição de equipamentos e máquinas agrícolas, pequenas construções e pequenas plantações anuais, quando a exploração se situe em zona desfavorecida;
+b) (Revogada.)
 
 c) 40 % no caso de a exploração se situar em zona não desfavorecida.
+
+> Alterado pelo/a [Portaria n.º 814/2010](https://diariodarepublica.pt/dr/detalhe/portaria/814-2010-343948), publicado em 2010-08-27.

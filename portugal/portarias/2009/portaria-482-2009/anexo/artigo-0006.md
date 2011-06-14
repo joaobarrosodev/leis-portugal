@@ -6,12 +6,14 @@ a) Encontrarem-se legalmente constituídos, quando se trate de pessoas colectiva
 
 b) Cumprirem as condições legais necessárias ao exercício da respectiva actividade;
 
-c) Possuírem a situação regularizada face à administração fiscal e à segurança social;
+c) (Revogada.)
 
 d) Terem a titularidade da exploração agrícola;
 
-e) Terem um sistema de contabilidade organizada, ou um sistema de contabilidade simplificada, nos termos das normas RICA, ou outros equiparados e reconhecidos para o efeito;
+e) (Revogada.)
 
 f) Não estarem abrangidos por quaisquer disposições de exclusão resultantes do incumprimento de obrigações decorrentes de operações co-financiadas, realizadas desde 2000;
 
 g) Não estarem a receber ajudas cujos compromissos ou obrigações sejam incompatíveis com os investimentos propostos, nas parcelas onde estes vão ser realizados.
+
+> Alterado pelo/a [Portaria n.º 814/2010](https://diariodarepublica.pt/dr/detalhe/portaria/814-2010-343948), publicado em 2010-08-27.

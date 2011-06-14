@@ -6,7 +6,7 @@ a) Aquisição de equipamentos para melhoramento ambiental e de eficiência ener
 
 b) Aquisição de equipamentos e máquinas agrícolas;
 
-c) Pequenas construções;
+c) Pequenas construções e melhoramentos fundiários;
 
 d) Pequenas plantações plurianuais.
 
@@ -17,3 +17,7 @@ a) Pedidos apresentados por jovens agricultores, definidos nos termos da Portari
 b) Pedidos relativos a explorações situadas em zonas desfavorecidas;
 
 c) Pedidos enquadrados na produção de produtos de fileira estratégica.
+
+3 - A alteração dos critérios de selecção referidos nos números anteriores, aprovada em conformidade com o procedimento legalmente previsto, é divulgada no sítio do PRODER em www.proder.pt.
+
+> Alterado pelo/a [Portaria n.º 814/2010](https://diariodarepublica.pt/dr/detalhe/portaria/814-2010-343948), publicado em 2010-08-27.
