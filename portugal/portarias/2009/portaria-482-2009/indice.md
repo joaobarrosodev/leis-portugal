@@ -40,7 +40,7 @@
 
 [Artigo 14.º — Análise e decisão dos pedidos de apoio](anexo/artigo-0014.md)
 
-[Artigo 15.º — Transição de pedidos](anexo/artigo-0015.md)
+[Artigo 15.º — Readmissão de pedidos de apoio](anexo/artigo-0015.md)
 
 [Artigo 16.º — Contrato de financiamento](anexo/artigo-0016.md)
 
