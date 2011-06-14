@@ -38,7 +38,7 @@
 
 [Artigo 12.º — Análise e decisão dos pedidos de apoio](anexo/artigo-0012.md)
 
-[Artigo 13.º — Transição de pedidos](anexo/artigo-0013.md)
+[Artigo 13.º — Readmissão de pedidos de apoio](anexo/artigo-0013.md)
 
 [Artigo 14.º — Contrato de financiamento](anexo/artigo-0014.md)
 
