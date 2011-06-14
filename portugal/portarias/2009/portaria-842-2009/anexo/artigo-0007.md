@@ -12,4 +12,12 @@ a) Apresentar um plano de investimentos, com coerência técnica, económica e f
 
 b) Cumpram as disposições legais aplicáveis aos investimentos propostos, designadamente em matéria de licenciamentos;
 
-c) Tenham início após a data de apresentação do pedido de apoio, sem prejuízo do disposto no artigo 23.º
+c) (Revogada.)
+
+3 - São elegíveis as despesas das operações anteriores à apresentação do pedido de apoio, quando efectuadas após a data de encerramento do último concurso ou do último período de apresentação de pedidos de apoio a que respeitem.
+
+4 - Excepcionalmente, e dentro dos limites da elegibilidade temporal do programa, o aviso pode alargar o período de elegibilidade das despesas.
+
+> Alterado pelo/a Artigo 33.º do/a [Portaria n.º 814/2010](https://diariodarepublica.pt/dr/detalhe/portaria/814-2010-343948), publicado em 2010-08-27.
+
+> Alterado pelo/a [Portaria n.º 228/2011](https://diariodarepublica.pt/dr/detalhe/portaria/228-2011-670056), publicado em 2011-06-09.
