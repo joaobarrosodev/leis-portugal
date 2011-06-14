@@ -96,7 +96,9 @@ a) Contribuições em espécie;
 
 b) Investimentos excluídos definidos no artigo 24.º;
 
-c) Despesas realizadas antes da data de apresentação dos pedidos de apoio, excepto as referidas no n.º 5, as vedações referidas no n.º 1.1 e as encomendas (sinal) de bens móveis desde que a sua entrega não tenha lugar antes da data da entrega do pedido de apoio;
+c) (Revogada.)
+
+> Revogado pelo/a [Portaria n.º 253/2013](https://diariodarepublica.pt/dr/detalhe/portaria/253-2013-498497), publicado em 2013-08-07, com efeitos a partir de 2010-08-28.
 
 d) Bens cuja amortização a legislação fiscal permita ser efectuada num único ano. Considera-se, que as caixas e paletas têm uma duração de vida superior a 1 ano, sendo elegíveis na condição de se tratar de uma primeira aquisição ou de uma aquisição suplementar proporcional ao aumento de capacidade projectada, não podendo ser vendidas conjuntamente com a mercadoria;
 
