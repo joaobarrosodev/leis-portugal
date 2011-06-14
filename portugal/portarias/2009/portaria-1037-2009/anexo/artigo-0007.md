@@ -18,8 +18,16 @@ c) Apresentar parecer dos distribuidores locais de energia eléctrica, em caso d
 
 d) Indicar a entidade pública ou privada encarregue de assegurar a gestão e conservação das infra-estruturas objecto de cada pedido de apoio;
 
-e) Ter início após a data de apresentação do pedido de apoio, sem prejuízo do disposto no artigo 24.º
+e) (Revogada.)
 
 3 - As operações respeitantes a requalificação ambiental devem constituir intervenções de carácter colectivo fora da exploração agro-pecuária ou da unidade agro-industrial e demonstrar que se enquadram no PRGI referente ao respectivo núcleo de acção prioritária estabelecido no âmbito da ENEAPAI.
 
 4 - Na ausência de PRGI aprovado, o plano de desenvolvimento integrado para o território de intervenção referente às operações referidas no número anterior é submetido a parecer prévio da Estrutura Coordenação e Acompanhamento da ENEAPAI.
+
+5 - São elegíveis as despesas das operações anteriores à apresentação do pedido de apoio, quando efectuadas após a data de encerramento do último concurso ou do último período de apresentação de pedidos de apoio a que respeitem.
+
+6 - Excepcionalmente, e dentro dos limites da elegibilidade temporal do programa, o aviso pode alargar o período de elegibilidade das despesas.
+
+> Alterado pelo/a Artigo 35.º do/a [Portaria n.º 814/2010](https://diariodarepublica.pt/dr/detalhe/portaria/814-2010-343948), publicado em 2010-08-27.
+
+> Alterado pelo/a [Portaria n.º 228/2011](https://diariodarepublica.pt/dr/detalhe/portaria/228-2011-670056), publicado em 2011-06-09.
