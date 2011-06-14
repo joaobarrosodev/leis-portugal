@@ -6,8 +6,18 @@
 
 [Artigo 2.º](artigo-0002.md)
 
+## ANEXO
+
+### PARTE A
+
+[Substâncias activas consideradas como tendo sido aprovadas nos termos do regulamento (CE) n.º 1107/2009](anexo/substancias-activas-consideradas-como-tendo-sido-aprovadas-n.md)
+
+### PARTE B
+
+[Substâncias activas aprovadas nos termos do regulamento (CE) n.º 1107/2009](anexo/substancias-activas-aprovadas-nos-termos-do-regulamento-ce-n.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/170c9a93-dfdd-4154-a676-b88ddb7c9fbd.0010.03/DOC_1#ntc1-L_2011153PT.01000101-E0001) [JO L 309 de 24.11.2009, p. 1](http://publications.europa.eu/resource/oj/JOL_2009_309_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/2836c729-906f-4e5b-8e63-67433f2c5453.0018.03/DOC_1#src.E0001)) JO L 309 de 24.11.2009, p. 1.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/170c9a93-dfdd-4154-a676-b88ddb7c9fbd.0010.03/DOC_1#ntc2-L_2011153PT.01000101-E0002) [JO L 230 de 19.8.1991, p. 1](http://publications.europa.eu/resource/oj/JOL_1991_230_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/2836c729-906f-4e5b-8e63-67433f2c5453.0018.03/DOC_1#src.E0002)) JO L 230 de 19.8.1991, p. 1.
