@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2003-07-16 | Directiva 2003/68/CE da Comissão, de 11 de Julho de 2003 |
 | 2004-05-18 | leis-portugal (ato por identificar) |
+| 2011-06-14 | leis-portugal (ato por identificar) |
