@@ -1,31 +1,9 @@
-de 28 de Março de 2008
+> 02008L0040 — PT — 14.06.2011 — 002.001
 
-que altera a Directiva 91/414/CEE do Conselho com o objectivo de incluir as substâncias activas amidossulfurão e nicossulfurão
+> Este texto constitui um instrumento de documentação e não tem qualquer efeito jurídico. As Instituições da União não assumem qualquer responsabilidade pelo respetivo conteúdo. As versões dos atos relevantes que fazem fé, incluindo os respetivos preâmbulos, são as publicadas no Jornal Oficial da União Europeia e encontram-se disponíveis no EUR-Lex. É possível aceder diretamente a esses textos oficiais através das ligações incluídas no presente documento
 
-(Texto relevante para efeitos do EEE)
+[►B](http://publications.europa.eu/resource/celex/32008L0040) [DIRECTIVA 2008/40/CE DA COMISSÃO](http://publications.europa.eu/resource/celex/32008L0040) [de 28 de Março de 2008](http://publications.europa.eu/resource/celex/32008L0040) [que altera a Directiva 91/414/CEE do Conselho com o objectivo de incluir as substâncias activas amidossulfurão e nicossulfurão](http://publications.europa.eu/resource/celex/32008L0040) [(Texto relevante para efeitos do EEE)](http://publications.europa.eu/resource/celex/32008L0040) (JO L 087, 29.3.2008, p.5)
 
-A COMISSÃO DAS COMUNIDADES EUROPEIAS,
+**revogado por:**
 
-Tendo em conta o Tratado que institui a Comunidade Europeia,
-
-Tendo em conta a Directiva 91/414/CEE do Conselho, de 15 de Julho de 1991, relativa à colocação dos produtos fitofarmacêuticos no mercado ([^1^](http://publications.europa.eu/resource/cellar/6ce57c68-8ff8-47f1-a5f9-259c8d55863d.0018.03/DOC_1#E0001)), nomeadamente o n.º 1 do artigo 6.º,
-
-(1) Os Regulamentos (CE) n.º 451/2000 ([^2^](http://publications.europa.eu/resource/cellar/6ce57c68-8ff8-47f1-a5f9-259c8d55863d.0018.03/DOC_1#E0002)) e (CE) n.º 1490/2002 ([^3^](http://publications.europa.eu/resource/cellar/6ce57c68-8ff8-47f1-a5f9-259c8d55863d.0018.03/DOC_1#E0003)) da Comissão estabelecem normas de execução para a terceira fase do programa de trabalho referido no n.º 2 do artigo 8.º da Directiva 91/414/CEE e estabelecem uma lista de substâncias activas a avaliar, com vista à possível inclusão das mesmas no anexo I da Directiva 91/414/CEE. Essa lista inclui o amidossulfurão e o nicossulfurão.
-
-(2) Os efeitos destas substâncias activas na saúde humana e no ambiente foram avaliados em conformidade com o disposto nos Regulamentos (CE) n.º 451/2000 e (CE) n.º 1490/2002 no que respeita a uma certa gama de utilizações, proposta pelos notificadores. Por outro lado, estes regulamentos designam os Estados-Membros relatores que devem apresentar os respectivos relatórios de avaliação e recomendações à Autoridade Europeia para a Segurança dos Alimentos (AESA), em conformidade com o n.º 1 do artigo 10.º do Regulamento (CE) n.º 1490/2002. No que diz respeito ao amidossulfurão e ao nicossulfurão, foram designados Estados-Membros relatores a Áustria e o Reino Unido, tendo todas as informações pertinentes sido apresentadas em 31 de Maio de 2005 e 7 de Dezembro de 2005, respectivamente.
-
-(3) Os relatórios de avaliação foram revistos por peritos avaliadores dos Estados-Membros e da AESA e foram apresentados à Comissão em 22 de Janeiro de 2007, no que se refere ao amidossulfurão e ao nicossulfurão, no formato de relatórios científicos da AESA ([^4^](http://publications.europa.eu/resource/cellar/6ce57c68-8ff8-47f1-a5f9-259c8d55863d.0018.03/DOC_1#E0004)). Estes relatórios foram revistos pelos Estados-Membros e pela Comissão no âmbito do Comité Permanente da Cadeia Alimentar e da Saúde Animal e concluídos, em 22 de Janeiro de 2008, no formato de relatórios de revisão da Comissão sobre o amidossulfurão e o nicossulfurão.
-
-(4) As avaliações efectuadas permitiram concluir poder presumir-se que os produtos fitofarmacêuticos que contêm amidossulfurão e nicossulfurão satisfazem, em geral, as condições definidas nas alíneas a) e b) do n.º 1 do artigo 5.º da Directiva 91/414/CEE, designadamente no que respeita às utilizações examinadas e detalhadas nos relatórios de avaliação da Comissão. É, portanto, adequado incluir as substâncias activas em causa no anexo I, para assegurar que, em cada Estado-Membro, as autorizações de produtos fitofarmacêuticos que as contenham possam ser concedidas em conformidade com a referida directiva.
-
-(5) Deve prever-se um prazo razoável antes da inclusão de uma substância activa no anexo I para que os Estados-Membros e as partes interessadas possam preparar-se para cumprir os novos requisitos daí resultantes.
-
-(6) Sem prejuízo das obrigações definidas pela Directiva 91/414/CEE em consequência da inclusão de uma substância activa no anexo I, os Estados-Membros devem dispor de um período de seis meses após a inclusão para rever as autorizações existentes de produtos fitofarmacêuticos que contenham amidossulfurão e nicossulfurão, a fim de garantir o respeito das exigências previstas na Directiva 91/414/CEE, nomeadamente no artigo 13.º, e as condições aplicáveis estabelecidas no anexo I. Os Estados-Membros devem alterar, substituir ou retirar, consoante o caso, as autorizações existentes, em conformidade com o disposto na Directiva 91/414/CEE. Em derrogação ao prazo mencionado, deve ser previsto um período mais longo para a apresentação e avaliação do processo completo, previsto no anexo III, de cada produto fitofarmacêutico para cada utilização prevista, em conformidade com os princípios uniformes enunciados na Directiva 91/414/CEE.
-
-(7) A experiência adquirida com anteriores inclusões no anexo I da Directiva 91/414/CEE de substâncias activas avaliadas no âmbito do Regulamento (CEE) n.º 3600/92 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/6ce57c68-8ff8-47f1-a5f9-259c8d55863d.0018.03/DOC_1#E0005)) mostrou que podem surgir dificuldades com a interpretação das obrigações dos titulares das autorizações existentes no que respeita ao acesso aos dados. Assim, para evitar mais dificuldades, importa clarificar as obrigações dos Estados-Membros, especialmente a de verificar se o titular de uma autorização demonstra ter acesso a um processo que satisfaz as exigências do anexo II daquela directiva. Contudo, esta clarificação não impõe, nem aos Estados-Membros nem aos titulares de autorizações, mais obrigações do que as previstas nas directivas adoptadas até agora que alteram o anexo I.
-
-(8) Por conseguinte, a Directiva 91/414/CEE deve ser alterada em conformidade.
-
-(9) As medidas previstas na presente directiva estão em conformidade com o parecer do Comité Permanente da Cadeia Alimentar e da Saúde Animal,
-
-ADOPTOU A PRESENTE DIRECTIVA:
+- [Regulamento (CE) n.o 1107/2009 do Parlamento Europeu e do Conselho de 21 de Outubro de 2009](http://publications.europa.eu/resource/celex/32009R1107) — L 309 — 1 — 24.11.2009
