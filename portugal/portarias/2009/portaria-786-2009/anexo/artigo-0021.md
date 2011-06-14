@@ -1,3 +1,5 @@
 ###### Artigo 21.º — Disposição transitória
 
-As despesas efectuadas após 1 de Janeiro de 2009 são consideradas elegíveis apenas para a componente um e desde que sejam apresentadas até 31 de Dezembro de 2009.
+(Revogado.)
+
+> Revogado pelo/a [Portaria n.º 814/2010](https://diariodarepublica.pt/dr/detalhe/portaria/814-2010-343948), publicado em 2010-08-27.
