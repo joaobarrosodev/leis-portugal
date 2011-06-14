@@ -1,6 +1,6 @@
-###### Artigo 14.º — Avisos de abertura
+###### Artigo 14.º — Avisos de abertura e anúncios
 
-1 - Os avisos de abertura dos concursos são aprovados pelo gestor, após audição da autoridade de gestão, e homologação do Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, e indicam, nomeadamente, o seguinte:
+1 - Os avisos de abertura dos concursos e os anúncios dos períodos de apresentação dos pedidos de apoio são aprovados pelo gestor, após audição da comissão de gestão, e indicam, nomeadamente, o seguinte:
 
 a) Os objectivos e as prioridades visadas;
 
@@ -18,8 +18,10 @@ g) A tipologia dos beneficiários abrangidos;
 
 h) O número máximo de pedidos de apoio admitidos por beneficiário;
 
-i) As componentes dos factores da valia global da operação e respectiva ponderação, aplicáveis em função das prioridades e objectivos fixados para cada concurso;
+i) Os critérios de selecção e respectivos factores e fórmulas, em função dos objectivos e prioridade fixados;
 
 j) A forma, o nível e os limites dos apoios a conceder, respeitando o disposto no artigo 11.º
 
-2 - Os avisos de abertura dos concursos são divulgados em www.proder.pt e publicados em jornais de grande circulação ou num jornal regional relevante na área geográfica do respectivo concurso, quando se justifique.
+2 - Os avisos de abertura dos concursos e os anúncios dos períodos de apresentação dos pedidos de apoio são divulgados em www.proder.pt e publicitados em dois órgãos de comunicação social.
+
+> Alterado pelo/a [Portaria n.º 814/2010](https://diariodarepublica.pt/dr/detalhe/portaria/814-2010-343948), publicado em 2010-08-27.

@@ -1,7 +1,5 @@
-###### Artigo 16.º — Transição de pedidos
+###### Artigo 16.º — Readmissão de pedidos de apoio
 
-Os pedidos de apoio que tenham sido objecto de parecer favorável e que não tenham sido aprovados por insuficiência orçamental transitam automaticamente:
+Os pedidos de apoio que tenham sido objecto de parecer favorável e que não tenham sido aprovados por insuficiência orçamental podem, mediante decisão do gestor, ser aprovados em caso de disponibilidade orçamental, de acordo com a hierarquização obtida no respectivo concurso ou período.
 
-a) Para o concurso subsequente no qual sejam enquadráveis em função dos elementos do respectivo aviso de abertura, sendo definitivamente recusados caso não obtenham aprovação neste concurso, quando se trate de pedidos submetidos por concurso;
-
-b) Para o ano seguinte a contar da data da respectiva decisão, sendo definitivamente recusados caso não obtenham aprovação naquele ano, quando se trata de pedidos de apoio não submetidos por concurso.
+> Alterado pelo/a [Portaria n.º 814/2010](https://diariodarepublica.pt/dr/detalhe/portaria/814-2010-343948), publicado em 2010-08-27.
