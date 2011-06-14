@@ -21,3 +21,7 @@ b) Valia estratégica (VE), que valoriza a contribuição da operação para os 
 c) Valia dos utilizadores (VU), que valoriza a probabilidade de adesão dos agricultores ao regadio.
 
 4 - Os pedidos de apoio mencionados no número anterior são hierarquizados em função do cálculo da respectiva valia global, designada «valia global da operação» (VGO), calculada de acordo com a fórmula constante do anexo ii.
+
+5 - A alteração dos critérios de selecção referidos nos números anteriores, aprovada em conformidade com o procedimento legalmente previsto, é divulgada no sítio do PRODER, em www.proder.pt.
+
+> Alterado pelo/a [Portaria n.º 814/2010](https://diariodarepublica.pt/dr/detalhe/portaria/814-2010-343948), publicado em 2010-08-27.
