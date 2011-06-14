@@ -19,3 +19,7 @@ ii) A interligação com as medidas n.os 1.1, «Inovação e desenvolvimento emp
 iii) O grau de adesão das explorações agro-pecuárias e das agro-indústrias potencialmente beneficiadas pelas infra-estruturas e equipamentos objecto da operação.
 
 2 - Os pedidos de apoio mencionados nos números anteriores são hierarquizados em função do cálculo da respectiva valia global, designada «valia global da operação» (VGO), calculada de acordo com a fórmula constante no anexo iii ao presente Regulamento.
+
+3 - A alteração dos critérios de selecção referidos nos números anteriores, aprovada em conformidade com o procedimento legalmente previsto, é divulgada no sítio do PRODER, em www.proder.pt.
+
+> Alterado pelo/a Artigo 35.º do/a [Portaria n.º 814/2010](https://diariodarepublica.pt/dr/detalhe/portaria/814-2010-343948), publicado em 2010-08-27.

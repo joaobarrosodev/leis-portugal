@@ -12,7 +12,7 @@ d) Cumprir as obrigações legais, designadamente as fiscais e as relativas à s
 
 e) Cumprir as normas legais aplicáveis em matéria de segurança e higiene no trabalho;
 
-f) Manter um sistema de contabilidade nos termos previstos no artigo 6.º;
+f) Ter um sistema de contabilidade organizada ou simplificada de acordo com o legalmente exigido;
 
 g) Manter a actividade existente à data da candidatura e as condições legais necessárias ao exercício da mesma, durante o período de cinco anos a contar da data de celebração do contrato ou até ao termo da operação se tal termo ultrapassar os cinco anos;
 
@@ -21,3 +21,5 @@ h) Não locar, alienar ou por qualquer forma onerar os equipamentos e as instala
 i) Manter, devidamente organizados e até três anos após a data de encerramento do PRODER, todos os documentos originais susceptíveis de comprovar as informações e as declarações prestadas no âmbito do pedido de apoio, que fundamentaram as opções de investimento apresentadas, bem como os documentos comprovativos da realização das despesas, para consulta em qualquer momento pelos organismos intervenientes no processo de análise, acompanhamento e controlo das operações;
 
 j) Garantir que todos os pagamentos e recebimentos referentes à operação são feitos através de conta bancária específica para o efeito.
+
+> Alterado pelo/a Artigo 35.º do/a [Portaria n.º 814/2010](https://diariodarepublica.pt/dr/detalhe/portaria/814-2010-343948), publicado em 2010-08-27.
