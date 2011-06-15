@@ -1,0 +1,5 @@
+###### Artigo 6.º — Menções no estádio retalhista
+
+1. No estádio retalhista, as menções previstas no presente capítulo devem ser legíveis e visíveis. Para que um produto possa ser apresentado para venda, o retalhista deve exibir, na proximidade imediata do produto e de forma destacada e legível, de um modo que não induza o consumidor em erro, as menções relativas ao país de origem e, se for caso disso, à categoria e à variedade ou ao tipo comercial.
+
+2. No caso dos produtos pré-embalados, na acepção da Directiva 2000/13/CE do Parlamento Europeu e do Conselho [([^8])](http://publications.europa.eu/resource/cellar/222668cd-a996-4f67-ae1a-088b461adeb0.0009.03/DOC_1#ntr8-L_2011157PT.01000101-E0008), deve ser indicado o peso líquido, para além de todas as menções previstas nas normas de comercialização. Contudo, no caso dos produtos vendidos por conjunto de unidades, a obrigação de indicar o peso líquido não se aplica se o número de unidades puder ser visto claramente e contado facilmente do exterior ou se esse número for indicado na rotulagem.
