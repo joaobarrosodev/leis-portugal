@@ -1,0 +1,1 @@
+O Ministro de Estado e das Finanças, Fernando Teixeira dos Santos, em 5 de Abril de 2011. - Pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, Rui Pedro de Sousa Barreiro, Secretário de Estado das Florestas e Desenvolvimento Rural, em 7 de Fevereiro de 2011. - A Ministra da Educação, Maria Isabel Girão de Melo Veiga Vilar, em 8 de Fevereiro de 2011.
