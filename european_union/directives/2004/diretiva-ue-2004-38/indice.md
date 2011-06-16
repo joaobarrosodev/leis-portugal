@@ -124,30 +124,30 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/584f906b-c1e8-489f-8642-ecbaac62710b.0004.03/DOC_1#src.E0001)) JO C 270 E de 25.9.2001, p. 150.
+> ([^1^](http://publications.europa.eu/resource/cellar/daf73261-7b52-40d2-ab3f-158205d20c43.0019.03/DOC_1#src.E0001)) JO C 270 E de 25.9.2001, p. 150.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/584f906b-c1e8-489f-8642-ecbaac62710b.0004.03/DOC_1#src.E0002)) JO C 149 de 21.6.2002, p. 46.
+> ([^2^](http://publications.europa.eu/resource/cellar/daf73261-7b52-40d2-ab3f-158205d20c43.0019.03/DOC_1#src.E0002)) JO C 149 de 21.6.2002, p. 46.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/584f906b-c1e8-489f-8642-ecbaac62710b.0004.03/DOC_1#src.E0003)) JO C 192 de 12.8.2002, p. 17.
+> ([^3^](http://publications.europa.eu/resource/cellar/daf73261-7b52-40d2-ab3f-158205d20c43.0019.03/DOC_1#src.E0003)) JO C 192 de 12.8.2002, p. 17.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/584f906b-c1e8-489f-8642-ecbaac62710b.0004.03/DOC_1#src.E0004)) Parecer do Parlamento Europeu de 11 de Fevereiro de 2003 (JO C 43 E de 19.2.2004, p. 42), posição comum do Conselho de 5 de Dezembro de 2003 (JO C 54 E de 2.3.2004, p. 12) e posição do Parlamento Europeu de 10 de Março de 2004 (ainda não publicada no Jornal Oficial).
+> ([^4^](http://publications.europa.eu/resource/cellar/daf73261-7b52-40d2-ab3f-158205d20c43.0019.03/DOC_1#src.E0004)) Parecer do Parlamento Europeu de 11 de Fevereiro de 2003 (JO C 43 E de 19.2.2004, p. 42), posição comum do Conselho de 5 de Dezembro de 2003 (JO C 54 E de 2.3.2004, p. 12) e posição do Parlamento Europeu de 10 de Março de 2004 (ainda não publicada no Jornal Oficial).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/584f906b-c1e8-489f-8642-ecbaac62710b.0004.03/DOC_1#src.E0005)) JO L 257 de 19.10.1968, p. 2. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CEE) n.º 2434/92 (JO L 245 de 26.8.1992, p. 1).
+> ([^5^](http://publications.europa.eu/resource/cellar/daf73261-7b52-40d2-ab3f-158205d20c43.0019.03/DOC_1#src.E0005)) JO L 257 de 19.10.1968, p. 2. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CEE) n.º 2434/92 (JO L 245 de 26.8.1992, p. 1).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/584f906b-c1e8-489f-8642-ecbaac62710b.0004.03/DOC_1#src.E0006)) JO L 257 de 19.10.1968, p. 13. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
+> ([^6^](http://publications.europa.eu/resource/cellar/daf73261-7b52-40d2-ab3f-158205d20c43.0019.03/DOC_1#src.E0006)) JO L 257 de 19.10.1968, p. 13. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/584f906b-c1e8-489f-8642-ecbaac62710b.0004.03/DOC_1#src.E0007)) JO L 172 de 28.6.1973, p. 14.
+> ([^7^](http://publications.europa.eu/resource/cellar/daf73261-7b52-40d2-ab3f-158205d20c43.0019.03/DOC_1#src.E0007)) JO L 172 de 28.6.1973, p. 14.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/584f906b-c1e8-489f-8642-ecbaac62710b.0004.03/DOC_1#src.E0008)) JO L 180 de 13.7.1990, p. 26.
+> ([^8^](http://publications.europa.eu/resource/cellar/daf73261-7b52-40d2-ab3f-158205d20c43.0019.03/DOC_1#src.E0008)) JO L 180 de 13.7.1990, p. 26.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/584f906b-c1e8-489f-8642-ecbaac62710b.0004.03/DOC_1#src.E0009)) JO L 180 de 13.7.1990, p. 28.
+> ([^9^](http://publications.europa.eu/resource/cellar/daf73261-7b52-40d2-ab3f-158205d20c43.0019.03/DOC_1#src.E0009)) JO L 180 de 13.7.1990, p. 28.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/584f906b-c1e8-489f-8642-ecbaac62710b.0004.03/DOC_1#src.E0010)) JO L 317 de 18.12.1993, p. 59.
+> ([^10^](http://publications.europa.eu/resource/cellar/daf73261-7b52-40d2-ab3f-158205d20c43.0019.03/DOC_1#src.E0010)) JO L 317 de 18.12.1993, p. 59.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/584f906b-c1e8-489f-8642-ecbaac62710b.0004.03/DOC_1#src.E0011)) JO L 81 de 21.3.2001, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 453/2003 (JO L 69 de 13.3.2003, p. 10).
+> ([^11^](http://publications.europa.eu/resource/cellar/daf73261-7b52-40d2-ab3f-158205d20c43.0019.03/DOC_1#src.E0011)) JO L 81 de 21.3.2001, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 453/2003 (JO L 69 de 13.3.2003, p. 10).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/584f906b-c1e8-489f-8642-ecbaac62710b.0004.03/DOC_1#src.E0012)) JO L 142 de 30.6.1970, p. 24.
+> ([^12^](http://publications.europa.eu/resource/cellar/daf73261-7b52-40d2-ab3f-158205d20c43.0019.03/DOC_1#src.E0012)) JO L 142 de 30.6.1970, p. 24.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/584f906b-c1e8-489f-8642-ecbaac62710b.0004.03/DOC_1#src.E0013)) JO L 14 de 20.1.1975, p. 10.
+> ([^13^](http://publications.europa.eu/resource/cellar/daf73261-7b52-40d2-ab3f-158205d20c43.0019.03/DOC_1#src.E0013)) JO L 14 de 20.1.1975, p. 10.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/584f906b-c1e8-489f-8642-ecbaac62710b.0004.03/DOC_1#src.E0014)) JO 56 de 4.4.1964, p. 850. Directiva com a última redacção que lhe foi dada pela Directiva 75/35/CEE (JO L 14 de 20.1.1975, p. 14).
+> ([^14^](http://publications.europa.eu/resource/cellar/daf73261-7b52-40d2-ab3f-158205d20c43.0019.03/DOC_1#src.E0014)) JO 56 de 4.4.1964, p. 850. Directiva com a última redacção que lhe foi dada pela Directiva 75/35/CEE (JO L 14 de 20.1.1975, p. 14).
