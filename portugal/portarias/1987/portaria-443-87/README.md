@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1987-05-27 | Portaria n.º 443/87 |
+| 2011-06-16 | leis-portugal (ato por identificar) |

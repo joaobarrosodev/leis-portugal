@@ -1,0 +1,5 @@
+###### IV — Âmbito e duração
+
+O Centro exerce a sua competência no território continental e durará por tempo indeterminado.
+
+> Revogado pelo/a Artigo 8.º do/a [Portaria n.º 235/2011 - Diário da República n.º 114/2011, Série I de 2011-06-15](https://diariodarepublica.pt/dr/detalhe/portaria/235-2011-670019), em vigor a partir de 2011-06-16
