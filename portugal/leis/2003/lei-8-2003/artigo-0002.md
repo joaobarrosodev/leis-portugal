@@ -13,3 +13,5 @@ b) 14 vezes o montante correspondente a oito vezes o salário mínimo nacional m
 4 - Podem ser celebrados acordos e protocolos entre as empresas de seguros e as entidades empregadoras dos sinistrados, no sentido do estabelecimento de franquias em casos de incapacidades temporárias.
 
 5 - Às pensões anuais calculadas nos termos dos n.os 1 e 2 aplicam-se as regras de actualização anual das pensões previstas no n.º 1 do artigo 6.º do Decreto-Lei n.º 142/99, de 30 de Abril.
+
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2011 - Diário da República n.º 115/2011, Série I de 2011-06-16](https://diariodarepublica.pt/dr/detalhe/lei/27-2011-669999), em vigor a partir de 2011-06-17
