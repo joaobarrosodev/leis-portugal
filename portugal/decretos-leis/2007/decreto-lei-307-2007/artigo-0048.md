@@ -20,7 +20,7 @@ h) A existência de um quadro farmacêutico que não cumpra o disposto no n.º 1
 
 i) A existência de um quadro não farmacêutico que não cumpra o disposto no artigo 24.º;
 
-j) A abertura da farmácia ao público sem a atribuição do respectivo alvará ou a falta de averbamento em casos de alteração da propriedade ou de transferência da localização, previstas no artigo 25.º;
+j) A abertura da farmácia ao público sem a atribuição do respectivo alvará ou a falta de averbamento em casos de alteração da propriedade ou de transferência da localização, previstas no artigo 25.º, bem como a transferência da localização de farmácia sem a autorização prevista no artigo 26.º;
 
 l) O fornecimento ao público de produtos não autorizados, em violação do artigo 33.º;
 
@@ -33,3 +33,5 @@ o) A inexistência de livro de reclamações, em violação do disposto no artig
 p) A transformação de postos farmacêuticos permanentes em farmácias em violação do disposto no n.º 2 do artigo 43.º, ou que não reúnam as respectivas condições de funcionamento;
 
 q) A abertura de postos farmacêuticos móveis em violação do disposto no artigo 44.º
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 26/2011 - Diário da República n.º 115/2011, Série I de 2011-06-16](https://diariodarepublica.pt/dr/detalhe/lei/26-2011-670006), em vigor a partir de 2011-06-17
