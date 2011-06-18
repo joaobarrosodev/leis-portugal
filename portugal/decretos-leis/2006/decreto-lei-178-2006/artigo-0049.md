@@ -8,6 +8,14 @@ b) Quantidade, classificação e destino discriminados dos resíduos;
 
 c) Identificação das operações efectuadas;
 
-d) Informação relativa ao acompanhamento efectuado, contendo os dados recolhidos através de meios técnicos adequados.
+d) Identificação dos transportadores.
 
-2 - O procedimento de inscrição e o procedimento de acesso ao SIRER, o conteúdo da informação prestada e a periodicidade de actualização do registo constam do regulamento de funcionamento do SIRER.
+2 - Para efeitos de registo na plataforma, os produtores de produtos devem prestar, pelo menos, a seguinte informação:
+
+a) Identificação do produtor e marcas comercializadas, se aplicável;
+
+b) Identificação do tipo de produto e quantidades colocadas no mercado anualmente;
+
+c) Indicação do sistema de gestão de resíduos adoptado.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 73/2011 - Diário da República n.º 116/2011, Série I de 2011-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2011-670034), em vigor a partir de 2011-06-18

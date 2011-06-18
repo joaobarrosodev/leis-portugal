@@ -1,8 +1,12 @@
 ###### Artigo 28.º — Consultas
 
-1 - No prazo de 10 dias a contar da recepção do pedido ou da recepção dos elementos adicionais referidos nos n.os 2 a 4 do artigo anterior, a autoridade licenciadora promove a consulta das entidades que devam pronunciar-se no âmbito do procedimento de licenciamento, nomeadamente do organismo regional com responsabilidade pela gestão da água, relativamente à afectação dos recursos hídricos, e do serviço regional desconcentrado responsável pela área do ordenamento do território, quanto à compatibilidade da localização prevista com os instrumentos de gestão territorial respectivamente aplicáveis, quando esteja em causa a construção de uma nova instalação ou a ampliação de área de uma instalação já construída.
+1 - No prazo de 10 dias a contar da recepção do pedido ou da recepção dos elementos adicionais referidos nos n.os 2 a 4 do artigo anterior, a autoridade licenciadora promove a consulta das entidades que devam pronunciar-se no âmbito do procedimento de licenciamento, nomeadamente:
 
-2 - Pode ser ainda promovida, quando solicitado pelo requerente, a consulta da Direcção-Geral da Saúde e do Instituto para a Segurança, Higiene e Saúde no Trabalho.
+a) Do organismo regional com responsabilidade pela gestão da água, relativamente à afectação dos recursos hídricos;
+
+b) Do serviço regional desconcentrado responsável pela área do ordenamento do território, quanto à compatibilidade da localização prevista com os instrumentos de gestão territorial e com as servidões administrativas e restrições de utilidade pública respectivamente aplicáveis.
+
+2 - (Revogado).
 
 3 - No termo do prazo fixado no n.º 1 para a autoridade licenciadora promover as consultas às entidades que devam pronunciar-se no âmbito do procedimento, pode o requerente solicitar a passagem de certidão da promoção das consultas devidas, devendo esta ser emitida no prazo de 10 dias.
 
@@ -13,3 +17,5 @@
 6 - Quando os meios disponíveis o permitam e a entidade licenciadora o determine, os pareceres previstos no presente artigo podem ser emitidos em conferência de serviços, a qual pode decorrer por via electrónica.
 
 7 - Os pareceres referidos no número anterior são reduzidos a escrito em acta da conferência assinada por todos os presentes ou documentados através de outro meio que ateste a posição assumida pelo representante da entidade consultada.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 73/2011 - Diário da República n.º 116/2011, Série I de 2011-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2011-670034), em vigor a partir de 2011-06-18

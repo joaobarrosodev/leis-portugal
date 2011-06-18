@@ -14,4 +14,8 @@ e) A concessão de actos autorizativos nos casos legalmente previstos;
 
 f) A emissão de ordens, instruções, recomendações e advertências necessárias à manutenção do bom funcionamento do sistema informático.
 
-2 - O regulamento de funcionamento do SIRER consta de portaria aprovada pelo membro do Governo responsável pela área do ambiente.
+2 - O regulamento de funcionamento do SIRER é aprovado por portaria do membro do Governo responsável pela área do ambiente e dele devem constar, designadamente, os procedimentos de inscrição e registo bem como o regime de acesso e de utilização da plataforma.
+
+3 - A ANR pode transferir a gestão do SIRER, total ou parcialmente, a outra entidade, nos termos a fixar por portaria do membro do Governo responsável pela área do ambiente.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 73/2011 - Diário da República n.º 116/2011, Série I de 2011-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2011-670034), em vigor a partir de 2011-06-18

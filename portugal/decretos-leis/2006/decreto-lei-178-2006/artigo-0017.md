@@ -1,13 +1,13 @@
 ###### Artigo 17.º — Conteúdo dos planos de gestão de resíduos
 
-Os planos de gestão de resíduos dispõem, nomeadamente, sobre:
+1 - Os planos de gestão de resíduos devem integrar:
 
-a) Tipo, origem e quantidade dos resíduos a gerir;
+a) A análise da situação actual da gestão de resíduos;
 
-b) Normas técnicas gerais aplicáveis às operações de gestão de resíduos;
+b) A definição das medidas a adoptar para melhorar o tratamento de resíduos;
 
-c) Locais ou instalações apropriadas para a valorização ou eliminação;
+c) A avaliação do modo como o plano é susceptível de apoiar a execução dos objectivos do presente decreto-lei.
 
-d) Especificações técnicas e disposições especiais relativas a resíduos específicos;
+2 - A elaboração dos planos de gestão de resíduos deve obedecer ao disposto no anexo vi do presente decreto-lei, do qual faz parte integrante.
 
-e) Objectivos quantitativos e qualitativos a atingir, em conformidade com os objectivos definidos pela legislação nacional ou comunitária aplicável.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 73/2011 - Diário da República n.º 116/2011, Série I de 2011-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2011-670034), em vigor a partir de 2011-06-18

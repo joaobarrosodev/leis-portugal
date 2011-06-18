@@ -15,3 +15,5 @@
 7 - Sob solicitação de entidades judiciais, policiais ou de outras entidades públicas com competência específica na matéria, pode ser ainda excepcionalmente dispensada de licenciamento, por despacho do dirigente máximo da ANR e com fundamento em razões de ordem ou saúde públicas, a realização de operações de gestão de resíduos não perigosos com vista à sua eliminação.
 
 8 - A decisão a que se refere o número anterior fixa os termos e as condições de realização das operações em causa.
+
+> Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 73/2011 - Diário da República n.º 116/2011, Série I de 2011-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2011-670034), em vigor a partir de 2011-06-18

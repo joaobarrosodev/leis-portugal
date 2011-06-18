@@ -1,21 +1,31 @@
 ###### Artigo 2.º — Âmbito de aplicação
 
-1 - O presente decreto-lei aplica-se às operações de gestão de resíduos, compreendendo toda e qualquer operação de recolha, transporte, armazenagem, triagem, tratamento, valorização e eliminação de resíduos, bem como às operações de descontaminação de solos e à monitorização dos locais de deposição após o encerramento das respectivas instalações.
+1 - O presente decreto-lei é aplicável às operações de gestão de resíduos destinadas a prevenir ou reduzir a produção de resíduos, o seu carácter nocivo e os impactes adversos decorrentes da sua produção e gestão, bem como a diminuição dos impactes associados à utilização dos recursos, de forma a melhorar a eficiência da sua utilização e a protecção do ambiente e da saúde humana.
 
 2 - Excluem-se do âmbito de aplicação do presente decreto-lei:
 
-a) Os efluentes gasosos emitidos para a atmosfera;
+a) Os efluentes gasosos lançados na atmosfera, o dióxido de carbono captado e transportado para efeitos de armazenamento geológico e geologicamente armazenado, nos termos do regime jurídico relativo ao armazenamento geológico de dióxido de carbono, e o dióxido de carbono objecto de armazenamento geológico em quantidades totais inferiores a 100 000 t, destinado à investigação, desenvolvimento ou ensaio de novos produtos e processos;
 
-b) As águas residuais, com excepção dos resíduos em estado líquido;
+b) A terra (in situ), incluindo os solos contaminados não escavados e os edifícios com ligação permanente ao solo;
 
-c) A biomassa florestal e a biomassa agrícola;
+c) O solo não contaminado e outros materiais naturais resultantes de escavações no âmbito de actividades de construção desde que os materiais em causa sejam utilizados para construção no seu estado natural e no local em que foram escavados;
 
-d) Os resíduos a seguir identificados, quando sujeitos a legislação especial:
+d) Os resíduos radioactivos;
 
-i) Resíduos radioactivos;
+e) Os explosivos abatidos à carga ou em fim de vida;
 
-ii) Resíduos resultantes da prospecção, extracção, tratamento e armazenagem de recursos minerais, bem como da exploração de pedreiras;
+f) As matérias fecais não abrangidas pela alínea c) do n.º 3, as palhas e outro material natural não perigoso de origem agrícola ou silvícola que seja utilizado na agricultura ou na silvicultura ou para a produção de energia a partir dessa biomassa através de processos ou métodos que não prejudiquem o ambiente nem ponham em perigo a saúde humana;
 
-iii) Cadáveres de animais, ou suas partes, e resíduos agrícolas que sejam chorume e conteúdo do aparelho digestivo ou outras substâncias naturais não perigosas aproveitadas nas explorações agrícolas;
+g) Os sedimentos deslocados no interior das águas de superfície para efeitos de gestão das águas e dos cursos de água, de prevenção de inundações ou de atenuação dos efeitos de inundações e secas ou da recuperação de terras, caso se demonstre a sua não perigosidade.
 
-iv) Explosivos abatidos à carga ou em fim de vida.
+3 - São ainda excluídos do âmbito de aplicação do presente decreto-lei, nos termos da lei:
+
+a) As águas residuais;
+
+b) Resíduos resultantes da prospecção, extracção, tratamento e armazenagem de recursos minerais, bem como da exploração de pedreiras, abrangidos pelo Decreto-Lei n.º 10/2010, de 4 de Fevereiro;
+
+c) Os subprodutos animais, incluindo os produtos transformados abrangidos pelo Regulamento (CE) n.º 1069/2009, do Parlamento Europeu e do Conselho, de 21 de Outubro, com excepção dos destinados à incineração, à deposição em aterros ou à utilização numa unidade de biogás ou de compostagem;
+
+d) As carcaças de animais cuja morte não tenha resultado de abate, incluindo os animais mortos para erradicação de doenças epizoóticas, e que tenham sido eliminadas nos termos do Regulamento (CE) n.º 1069/2009, do Parlamento Europeu e do Conselho, de 21 de Outubro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 73/2011 - Diário da República n.º 116/2011, Série I de 2011-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2011-670034), em vigor a partir de 2011-06-18

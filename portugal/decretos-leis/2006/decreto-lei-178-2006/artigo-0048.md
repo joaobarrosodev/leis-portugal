@@ -1,21 +1,23 @@
-###### Artigo 48.º — Obrigatoriedade do registo
+###### Artigo 48.º — Obrigatoriedade de inscrição e de registo
 
-Estão sujeitos a registo no SIRER:
+1 - Estão sujeitos a inscrição e a registo de dados no SIRER:
 
-a) Os produtores:
+a) As pessoas singulares ou colectivas responsáveis por estabelecimentos que empreguem mais de 10 trabalhadores e que produzam resíduos não urbanos;
 
-i) De resíduos não urbanos que no acto da sua produção empreguem pelo menos 10 trabalhadores;
+b) As pessoas singulares ou colectivas responsáveis por estabelecimentos que produzam resíduos perigosos;
 
-ii) De resíduos urbanos cuja produção diária exceda 1100 l;
+c) As pessoas singulares ou colectivas que procedam ao tratamento de resíduos a título profissional;
 
-iii) De resíduos perigosos com origem na actividade agrícola e florestal, nos termos definidos em portaria conjunta dos membros do Governo responsáveis pela área do ambiente e da agricultura;
+d) As pessoas singulares ou colectivas que procedam à recolha ou ao transporte de resíduos a título profissional;
 
-iv) De outros resíduos perigosos;
+e) As entidades responsáveis pelos sistemas de gestão de resíduos urbanos;
 
-b) Os operadores de gestão de resíduos;
+f) As entidades responsáveis pela gestão de sistemas individuais ou integrados de fluxos específicos de resíduos;
 
-c) As entidades responsáveis pelos sistemas de gestão de resíduos;
+g) Os operadores que actuam no mercado de resíduos, designadamente como corretores ou comerciantes;
 
-d) Os operadores que actuem no mercado de resíduos;
+h) Os produtores de produtos sujeitos à obrigação de registo nos termos da legislação relativa a fluxos específicos.
 
-e) Os operadores e as operações de gestão de resíduos hospitalares.
+2 - Estão ainda sujeitos a inscrição produtores de resíduos que não se enquadrem no número anterior mas que se encontrem obrigados ao registo electrónico das guias de acompanhamento do transporte rodoviário de resíduos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 73/2011 - Diário da República n.º 116/2011, Série I de 2011-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2011-670034), em vigor a partir de 2011-06-18

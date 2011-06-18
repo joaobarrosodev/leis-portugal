@@ -1,32 +1,38 @@
 ###### Artigo 32.º — Licenciamento simplificado
 
-1 - Carecem de licença emitida em procedimento simplificado, analisado e decidido no prazo de 20 dias pela entidade licenciadora, as operações de:
+1 - São licenciados em procedimento de regime simplificado, analisado e decidido no prazo de 30 dias pela entidade licenciadora:
 
-a) Gestão de resíduos relativas a situações pontuais, dotadas de carácter não permanente ou em que os resíduos não resultem da normal actividade produtiva;
+a) O tratamento de resíduos relativo a situações pontuais, dotadas de carácter não permanente ou em que os resíduos não resultem da normal actividade produtiva;
 
 b) Armazenagem de resíduos, quando efectuadas no próprio local de produção, no respeito pelas especificações técnicas aplicáveis e por período superior a um ano;
 
-c) Armazenagem de resíduos, quando efectuadas em local análogo ao local de produção, pertencente à mesma entidade, no respeito pelas especificações técnicas aplicáveis e por período não superior a um ano;
+c) (Revogada).
 
-d) Armazenagem e triagem de resíduos em instalações que constituam centros de recepção integrados em sistemas de gestão de fluxos específicos;
+d) O armazenamento e a triagem de resíduos em centros de recepção que integram sistemas de gestão de fluxos específicos de resíduos;
 
-e) Armazenagem, triagem e tratamento mecânico de resíduos não perigosos;
+e) (Revogada).
 
-f) Valorização de resíduos realizadas em instalações experimentais ou a título experimental destinadas a fins de investigação, desenvolvimento e ensaio de medidas de aperfeiçoamento dos processos de gestão de resíduos;
+f) A valorização de resíduos realizada a título experimental destinada a fins de investigação, desenvolvimento e ensaio de medidas de aperfeiçoamento dos processos de gestão de resíduos, por um período máximo de 6 meses, prorrogável até 18 meses;
 
-g) Valorização não energética de resíduos não perigosos, quando efectuadas no próprio local de produção;
+g) A valorização de resíduos não perigosos que não seja efectuada pelo produtor dos resíduos, com excepção da valorização energética e da valorização orgânica;
 
-h) Valorização interna não energética de óleos usados;
+h) (Revogada).
 
 i) Valorização de resíduos inertes, de betão e de betuminosos;
 
 j) Valorização de resíduos tendo em vista a recuperação de metais preciosos;
 
-l) Recuperação de solventes quando efectuada no próprio local de produção;
+l) (Revogada).
 
 m) Co-incineração de resíduos combustíveis não perigosos resultantes do tratamento mecânico de resíduos.
 
-2 - O pedido de licenciamento simplificado é instruído com uma memória descritiva das operações em causa e do tipo e quantidade de resíduos envolvidos, bem como das medidas ambientais e de saúde pública a implementar.
+2 - O pedido de licenciamento simplificado é instruído com os seguintes elementos:
+
+a) Memória descritiva das operações em causa e do tipo e quantidade de resíduos envolvidos;
+
+b) Informação relativa à sua localização geográfica definida na portaria a que se refere a subalínea ii) da alínea a) do n.º 1 do artigo 27.º e que seja relevante para a apreciação do pedido;
+
+c) Identificação das medidas de protecção do ambiente e da saúde pública a implementar.
 
 3 - No prazo de 10 dias, a entidade licenciadora verifica se o pedido se encontra instruído com a totalidade dos elementos exigidos, podendo solicitar, por uma única vez, a prestação de informações ou elementos complementares, bem como o seu aditamento ou reformulação, suspendendo-se o prazo referido no n.º 1 do presente artigo.
 
@@ -34,14 +40,20 @@ m) Co-incineração de resíduos combustíveis não perigosos resultantes do tra
 
 5 - No caso de o requerente não juntar os elementos solicitados pela entidade licenciadora nos termos dos números anteriores no prazo de 30 dias a contar da notificação de pedido de elementos ou de os juntar de forma deficiente ou insuficiente, o pedido é liminarmente indeferido.
 
-6 - O licenciamento de operações de gestão de resíduos nos termos do presente artigo depende do cumprimento dos seguintes requisitos:
+6 - O licenciamento de operações de tratamento de resíduos nos termos do presente artigo depende do cumprimento dos seguintes requisitos:
 
-a) Conformidade do pedido com os princípios referidos no título I do presente decreto-lei e com os planos de gestão de resíduos aplicáveis; e
+a) Conformidade do pedido com os princípios referidos no título I do presente decreto-lei e com os planos de gestão de resíduos aplicáveis;
 
-b) Observância das normas técnicas a que se referem os artigos 20.º a 22.º
+b) Observância das normas técnicas a que se referem os artigos 20.º a 22º
 
-7 - Em caso de deferimento, a licença fixa o seu prazo de validade bem como as condições em que deve ser realizada a operação.
+c) Compatibilidade da localização pretendida com os instrumentos de gestão territorial e com as servidões administrativas e restrições de utilidade pública aplicáveis, de acordo com parecer emitido pelo serviço regional desconcentrado responsável pela área do ordenamento do território no decurso do procedimento de licenciamento simplificado.
 
-8 - Quando a entidade licenciadora seja uma ARR, esta remete uma cópia da licença à ANR no prazo de cinco dias a contar da data da sua emissão.
+7 - Em caso de deferimento, a licença é emitida nos termos do artigo 33.º
 
-9 - Sem prejuízo da possibilidade de exercício dos meios de garantia jurisdicional ao dispor do requerente para reagir à omissão administrativa, a falta de decisão da entidade licenciadora no prazo referido no n.º 1 do presente artigo concede ao requerente a faculdade de notificar para o efeito aquela entidade, a qual tem o prazo de oito dias contados da recepção da notificação para se pronunciar, equivalendo a falta de pronúncia à emissão de decisão favorável.
+2.º
+
+8 - Sem prejuízo da possibilidade de exercício dos meios de garantia jurisdicional ao dispor do requerente para reagir à omissão administrativa, a falta de decisão da entidade licenciadora no prazo referido no n.º 1 do presente artigo concede ao requerente a faculdade de notificar para o efeito aquela entidade, a qual tem o prazo de oito dias contados da recepção da notificação para se pronunciar, equivalendo a falta de pronúncia à emissão de decisão favorável.
+
+9 - As actividades abrangidas pelo licenciamento simplificado estão sujeitas a vistoria de controlo, efectuada pela entidade licenciadora no prazo máximo de seis meses após emissão do alvará, aplicando-se, com as necessárias adaptações, o disposto no artigo 30.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 73/2011 - Diário da República n.º 116/2011, Série I de 2011-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2011-670034), em vigor a partir de 2011-06-18

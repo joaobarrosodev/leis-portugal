@@ -1,17 +1,7 @@
-###### Artigo 68.º — Sanções acessórias
+###### Artigo 68.º — Sanções acessórias e apreensão cautelar
 
-1 - Às contra-ordenações previstas no artigo anterior podem, em simultâneo com a coima e nos termos da lei geral, ser aplicadas as seguintes sanções acessórias:
+1 - Sempre que a gravidade da infracção o justifique, pode a autoridade competente, simultaneamente com a coima, determinar a aplicação das sanções acessórias que se mostrem adequadas, nos termos previstos na Lei n.º 50/2006, de 29 de Agosto, alterada pela Lei n.º 89/2009, de 31 de Agosto, e rectificada pela Declaração de Rectificação n.º 70/2009, de 1 de Outubro, consoante o tipo de contra-ordenação aplicável.
 
-a) Perda a favor do Estado dos objectos pertencentes ao agente e utilizados na prática da infracção;
+2 - As entidades referidas no artigo 66.º podem ainda, sempre que necessário, determinar a apreensão provisória de bens e documentos, nos termos previstos no artigo 42.º da Lei n.º 50/2006, de 29 de Agosto, alterada pela Lei n.º 89/2009, de 31 de Agosto, e rectificada pela Declaração de Rectificação n.º 70/2009, de 1 de Outubro.
 
-b) Interdição do exercício de actividades de operação de gestão de resíduos que dependam de título público ou de autorização ou homologação de autoridade pública;
-
-c) Privação do direito a subsídio ou benefício outorgado por entidades ou serviços públicos;
-
-d) Privação do direito de participar em concursos públicos que tenham por objecto a empreitada ou a concessão de obras públicas, o fornecimento de bens e serviços, a concessão de serviços públicos e a atribuição de licenças ou alvarás;
-
-e) Encerramento de instalação ou estabelecimento sujeito a autorização ou licença de autoridade administrativa;
-
-f) Suspensão de autorizações, licenças e alvarás.
-
-2 - As sanções referidas nas alíneas b) a f) do número anterior têm a duração máxima de dois anos contados a partir da data da respectiva decisão condenatória definitiva.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 73/2011 - Diário da República n.º 116/2011, Série I de 2011-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2011-670034), em vigor a partir de 2011-06-18

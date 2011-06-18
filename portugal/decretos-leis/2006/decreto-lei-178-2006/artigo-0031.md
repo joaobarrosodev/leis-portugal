@@ -12,6 +12,8 @@ c) Cumprimento pela operação a realizar das normas técnicas a que se referem 
 
 3 - A decisão final estabelece os termos e as condições de que depende a realização da operação de gestão de resíduos licenciada.
 
-4 - Quando a entidade licenciadora seja uma ARR, esta remete uma cópia da licença à ANR no prazo de cinco dias a contar da data da sua emissão.
+4 - (Revogado).
 
 5 - Sem prejuízo da possibilidade de exercício dos meios de garantia jurisdicional ao dispor do requerente para reagir à omissão administrativa, a falta de decisão pela entidade licenciadora no prazo referido no n.º 1 do presente artigo concede ao requerente a faculdade de notificar para o efeito aquela entidade, a qual tem o prazo de oito dias contados da recepção da notificação para se pronunciar, equivalendo a falta de pronúncia à emissão de decisão favorável ao projecto.
+
+> Alterado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 73/2011 - Diário da República n.º 116/2011, Série I de 2011-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2011-670034), em vigor a partir de 2011-06-18

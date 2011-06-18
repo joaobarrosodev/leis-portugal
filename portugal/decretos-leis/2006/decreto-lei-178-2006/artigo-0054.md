@@ -6,22 +6,20 @@
 
 a) Licenciamento de entidades gestoras de sistemas integrados de gestão de resíduos - (euro) 25000;
 
-b) Licenciamento de entidades gestoras de registo - (euro) 20000;
+b) (Revogada).
 
-c) Licenciamento, autorização ou aprovação de sistemas individuais de gestão de resíduos - (euro) 10000;
+c) Autorização de sistemas individuais de gestão de resíduos - (euro) 5000;
 
-d) Autorização de funcionamento de centros de recepção de veículos em fim de vida - (euro) 5000;
+d) (Revogada).
 
-e) Autorização prévia ou específica de operações de tratamento de veículos em fim de vida ou de óleos usados - (euro) 1000;
+e) (Revogada).
 
-f) Registo de operadores de transporte - (euro) 1000;
+f) (Revogada).
 
-g) Auto de vistoria - (euro) 1000;
+g) (Revogada).
 
 h) Averbamento resultante da alteração das condições da licença ou autorização - (euro) 1000.
 
-3 - A receita das taxas de licenciamento previstas no número anterior, quando relativas aos fluxos dos óleos usados e dos veículos em fim de vida, é repartida da seguinte forma:
+3 - (Revogado).
 
-a) ANR - 70%;
-
-b) Demais entidades intervenientes no processo nos termos da legislação aplicável - rateio em partes iguais do remanescente.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 73/2011 - Diário da República n.º 116/2011, Série I de 2011-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2011-670034), em vigor a partir de 2011-06-18
