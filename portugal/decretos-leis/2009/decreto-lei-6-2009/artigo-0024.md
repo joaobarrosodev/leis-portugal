@@ -19,3 +19,5 @@ d) Taxas a cobrar pelo procedimento de registo;
 e) Procedimentos de informação periódica à APA;
 
 f) Meios de disponibilização pública da informação recolhida no registo.
+
+> Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 73/2011 - Diário da República n.º 116/2011, Série I de 2011-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2011-670034), em vigor a partir de 2011-06-18
