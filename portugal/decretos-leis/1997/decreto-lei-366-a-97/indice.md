@@ -26,9 +26,9 @@
 
 [Artigo 11.º — Contra-ordenações](artigo-0011.md)
 
-[Artigo 12.º — Sanções acessórias](artigo-0012.md)
+[Artigo 12.º — Sanções acessórias e apreensão cautelar](artigo-0012.md)
 
-[Artigo 13.º — Aplicação das coimas](artigo-0013.md)
+[Artigo 13.º — Produto das coimas](artigo-0013.md)
 
 [Artigo 14.º — Obrigação de indemnizar](artigo-0014.md)
 
