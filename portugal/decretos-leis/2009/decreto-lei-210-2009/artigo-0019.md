@@ -1,15 +1,9 @@
 ###### Artigo 19.º — Mecanismos de incentivo administrativo
 
-1 - Os utilizadores que adiram a uma plataforma de negociação autorizada pela APA nos termos do presente decreto-lei podem ficar dispensados de licenciamento de operações de valorização de resíduos não perigosos, nos termos definidos no n.º 1 do artigo 25.º do regime geral da gestão de resíduos, cumprindo à entidade gestora desse mercado a certificação perante a APA de:
+1 - Os utilizadores que adiram a uma plataforma de negociação autorizada pela APA nos termos do Decreto-Lei n.º 178/2006, de 6 de Setembro, alterado pela Lei n.º 64-A/2008, de 31 de Dezembro, e pelos Decretos-Leis n.os 183/2009, de 10 de Agosto, e 73/2011, de 17 de Junho, podem ficar isentas de licenciamento nos termos definidos no n.º 6 do artigo 23.º do mesmo decreto-lei.
 
-a) Normas de tratamento a adoptar;
+2 - (Revogado.)
 
-b) Tipos de operações a realizar;
+3 - (Revogado.)
 
-c) Características e quantidade de resíduos a valorizar;
-
-d) Requisitos de salvaguarda da protecção do ambiente e da saúde pública.
-
-2 - A APA deve comunicar às autoridades regionais de resíduos, no prazo máximo de cinco dias, os termos da aceitação do disposto no número anterior.
-
-3 - As entidades que pretendam beneficiar da dispensa de licenciamento devem seguir a tramitação definida nos n.os 2 e seguintes do artigo 25.º do regime geral da gestão de resíduos.
+> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 73/2011 - Diário da República n.º 116/2011, Série I de 2011-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2011-670034), em vigor a partir de 2011-06-18

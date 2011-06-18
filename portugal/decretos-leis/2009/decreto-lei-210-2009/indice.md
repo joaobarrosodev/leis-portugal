@@ -65,3 +65,5 @@
 [Artigo 25.º — Apresentação de requerimentos](artigo-0025.md)
 
 [Artigo 26.º — Aplicação às Regiões Autónomas](artigo-0026.md)
+
+[Assinatura](assinatura.md)
