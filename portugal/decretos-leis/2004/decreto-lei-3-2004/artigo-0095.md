@@ -20,11 +20,7 @@ e) Emissão de autorização provisória - (euro) 5000;
 
 f) Vistoria - (euro) 2500.
 
-5 - É ainda devida uma taxa pela actividade da entidade coordenadora e de funcionamento do Observatório no valor mínimo de entre um dos seguintes:
-
-a) 0,5% da respectiva facturação;
-
-b) (euro) 0,50 por cada tonelada de resíduo recebido.
+5 - (Revogado.)
 
 6 - No 1.º ano de exploração do CIRVER, a liquidação da taxa é feita por referência aos elementos apresentados pelo titular do alvará da licença de exploração no projecto licenciado.
 
@@ -35,5 +31,7 @@ b) (euro) 0,50 por cada tonelada de resíduo recebido.
 9 - Da liquidação das taxas cabe impugnação graciosa ou judicial, nos termos gerais aplicáveis.
 
 10 - O pagamento das taxas previstas no presente preceito não dispensa o pagamento daquelas que forem legalmente devidas pela intervenção de terceiras entidades.
+
+> Alterado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 73/2011 - Diário da República n.º 116/2011, Série I de 2011-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2011-670034), em vigor a partir de 2011-06-18
 
 > Revogado pelo/a Artigo 80.º do/a [Decreto-Lei n.º 178/2006 - Diário da República n.º 171/2006, Série I de 2006-09-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-2006-540016), em vigor a partir de 2006-09-10
