@@ -1,0 +1,39 @@
+## ANEXO X — (a que se referem os artigos 31.º, 40.º e 50.º)
+
+Pára-brisas de vidro temperado
+
+(características principais e secundárias de acordo com a secção iv ou secção ix do capítulo iv)
+
+Número de homologação: ... extensão n.º: ...
+
+Características principais:
+
+Categoria de forma: ...
+
+Categoria de espessura: ...
+
+Espessura nominal do pára-brisas: ...
+
+Natureza e tipo do(s) revestimento(s) plástico(s): ...
+
+Espessura do(s) revestimento(s) plástico(s): ...
+
+Características secundárias:
+
+Natureza do material (chapa de vidro polido, chapa de vidro flutuado, vidro para vidraças): ...
+
+Coloração do vidro: ...
+
+Coloração do(s) revestimento(s) plástico(s): ...
+
+Condutores incorporados (sim/não): ...
+
+Faixas de obscurecimento incorporadas (sim/não): ...
+
+Observações: ...
+
+Em anexo:
+
+Lista dos pára-brisas;
+
+V. anexo xvii ao presente decreto-lei.
