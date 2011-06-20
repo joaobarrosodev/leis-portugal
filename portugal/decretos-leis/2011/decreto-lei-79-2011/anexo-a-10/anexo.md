@@ -1,0 +1,3 @@
+## Anexo A — Doenças de declaração obrigatória
+
+(ver documento original)
