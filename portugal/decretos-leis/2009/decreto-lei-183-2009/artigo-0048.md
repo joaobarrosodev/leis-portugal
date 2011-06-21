@@ -2,7 +2,7 @@
 
 1 - Constitui contra-ordenação ambiental muito grave, nos termos da lei quadro das contra-ordenações ambientais, aprovada pela Lei n.º 50/2006, de 29 de Agosto, a prática dos seguintes actos:
 
-a) A admissão em aterro de resíduos que não preencham os requisitos previstos nas alíneas a) ou b) do artigo 5.º;
+a) A admissão em aterro de resíduos que não preencham os requisitos previstos nas alíneas a) ou b) do n.º 1 do artigo 5.º;
 
 b) A deposição de resíduos não admissíveis em aterro em violação do disposto nas alíneas a), b), c) e d) do n.º 1 do artigo 6.º;
 
@@ -34,11 +34,11 @@ p) A violação das obrigações relativas à manutenção e controlo da célula
 
 2 - Constitui contra-ordenação ambiental grave nos termos da lei quadro das contra-ordenações ambientais, aprovada pela Lei n.º 50/2006, de 29 de Agosto, a prática dos seguintes actos:
 
-a) O não cumprimento da obrigação de manutenção do contrato de seguro, nos termos do artigo 27.º;
+a) O não cumprimento da obrigação de manutenção do contrato de seguro, nos termos do artigo 26.º;
 
-b) O não cumprimento das condições impostas no alvará de licença previstas no n.º 2 do artigo 28.º;
+b) O não cumprimento das condições impostas no alvará de licença previstas no n.º 2 do artigo 27.º;
 
-c) A transmissão da licença em violação do disposto no n.º 1 do artigo 32.º
+c) A transmissão da licença em violação do disposto no n.º 1 do artigo 31.º;
 
 d) A admissão de resíduos em aterro em violação do disposto nos n.os 1, 5 e 8 do artigo 35.º;
 
@@ -50,7 +50,7 @@ g) A inexistência do registo das quantidades e características dos resíduos d
 
 h) A não disponibilização da informação, pelo operador, nos termos do n.º 2 do artigo 37.º;
 
-i) O não cumprimento das obrigações de acompanhamento e controlo do aterro previstas nas alíneas b) e e) do artigo 40.º;
+i) O não cumprimento das obrigações de acompanhamento e controlo do aterro previstas nas alíneas b) e e) do n.º 1 do artigo 40.º;
 
 j) A interrupção da exploração do aterro em violação do disposto no n.º 2 do artigo 41.º;
 
@@ -73,3 +73,5 @@ f) O não cumprimento das obrigações relativas à formação e actualização 
 g) O não cumprimento da obrigação de comunicar a interrupção de exploração do aterro prevista no n.º 1 do artigo 41.º
 
 4 - A condenação pela prática das contra-ordenações ambientais previstas nos n.os 1 e 2 pode ser objecto de publicidade, nos termos do disposto no artigo 38.º da lei quadro das contra-ordenações ambientais, aprovada pela Lei n.º 50/2006, de 29 de Agosto, quando a medida concreta da coima aplicada ultrapasse metade do montante máximo da coima abstracta aplicável.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 74/2009 - Diário da República n.º 196/2009, Série I de 2009-10-09](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/74-2009-491263)

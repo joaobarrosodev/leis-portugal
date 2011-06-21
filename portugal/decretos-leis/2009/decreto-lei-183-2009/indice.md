@@ -130,6 +130,8 @@
 
 [Artigo 52.º — Apresentação de documentos](artigo-0052.md)
 
+[Artigo 52.º-A — Balcão único e registos informáticos](artigo-0052-a.md)
+
 [Artigo 53.º — Envio de relatórios à Comissão Europeia](artigo-0053.md)
 
 [Artigo 54.º — Regime transitório relativo aos resíduos de indústrias extractivas](artigo-0054.md)
@@ -143,6 +145,8 @@
 [Artigo 58.º — Regiões Autónomas](artigo-0058.md)
 
 [Artigo 59.º — Norma revogatória](artigo-0059.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Requisitos técnicos para todas as classes de aterros a que se refere o artigo 11.º](anexo-i/anexo.md)
 

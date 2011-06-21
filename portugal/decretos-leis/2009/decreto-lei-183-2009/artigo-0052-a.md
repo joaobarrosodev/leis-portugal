@@ -1,0 +1,7 @@
+###### Artigo 52.º-A — Balcão único e registos informáticos
+
+1 - Sem prejuízo da possibilidade de recurso a outras formas de comunicação, todas as comunicações e notificações previstas no presente decreto-lei, bem como o envio de documentos, requerimentos ou informações, são realizadas por via electrónica, através do balcão único electrónico dos serviços.
+
+2 - Os registos que os operadores estão obrigados a manter ao abrigo do presente decreto-lei devem estar disponíveis em suporte informático.
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 84/2011 - Diário da República n.º 117/2011, Série I de 2011-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2011-670024), em vigor a partir de 2011-06-21

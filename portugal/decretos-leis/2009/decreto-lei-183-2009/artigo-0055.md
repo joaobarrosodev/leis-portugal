@@ -8,4 +8,6 @@
 
 4 - Os operadores de aterros que não obtenham licença para a operação de deposição de resíduos em aterro, nos termos do número anterior, até 16 de Julho de 2009, são notificados para proceder ao encerramento do aterro, cujo processo decorre de acordo com o disposto no artigo 42.º
 
-5 - Até à entrada em vigor da portaria referida no n.º 3 do artigo 24.º, mantém-se em vigor o n.º 1 do artigo 21.º do Decreto-Lei n.º 152/2002, de 23 de Maio.
+5 - Até à entrada em vigor da portaria referida no n.º 3 do artigo 26.º, mantém-se em vigor o n.º 1 do artigo 21.º do Decreto-Lei n.º 152/2002, de 23 de Maio.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 74/2009 - Diário da República n.º 196/2009, Série I de 2009-10-09](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/74-2009-491263)

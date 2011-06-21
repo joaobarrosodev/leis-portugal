@@ -10,7 +10,7 @@ Processos de determinação da admissibilidade de resíduos em aterro
 
 a) Caracterizar o resíduo;
 
-b) Compreender o comportamento do resíduo em aterro e as opções de tratamento referidas na alínea a) do artigo 4.º do presente decreto-lei;
+b) Compreender o comportamento do resíduo em aterro e as opções de tratamento referidas na alínea a) do artigo 5.º do presente decreto-lei;
 
 c) Avaliar o resíduo em função de valores limites para admissão em aterro;
 
@@ -108,7 +108,7 @@ a) A entidade licenciadora emita uma autorização, que deve ser averbada na lic
 
 b) As emissões (incluindo lixiviados) do aterro, atendendo aos limites para esses parâmetros específicos no presente ponto, não apresentem riscos suplementares para o ambiente em conformidade com uma avaliação de risco a apresentar pelo operador do aterro.
 
-III - O número anual de autorizações emitidas ao abrigo da presente disposição será comunicado à Comissão nos relatórios previstos no artigo 52.º
+III - O número anual de autorizações emitidas ao abrigo da presente disposição será comunicado à Comissão nos relatórios previstos no artigo 53.º
 
 1 - Critérios de admissão de resíduos em aterros para resíduos inertes:
 
@@ -290,7 +290,7 @@ h) Resíduos que contêm ou possam gerar germes patogénicos de doenças transmi
 
 4.2.1 - Princípios de segurança para todos os tipos de armazenagem subterrânea:
 
-4.2.1.1 - Importância da barreira geológica - o isolamento dos resíduos relativamente à biosfera é o objectivo último da eliminação final de resíduos em armazenagem subterrânea. Os resíduos, a barreira geológica e as cavidades, incluindo quaisquer estruturas construídas, constituem um sistema que, juntamente com todos os outros aspectos técnicos, deve satisfazer os requisitos correspondentes. Em particular, devem ser tomadas as medidas necessárias para impedir ou limitar a descarga directa de poluentes em águas subterrâneas. Com esse fim deve ser avaliada a segurança da instalação a longo prazo, conforme estabelecido na alínea g) do n.º 4.2.1.2.
+4.2.1.1 - Importância da barreira geológica - o isolamento dos resíduos relativamente à biosfera é o objectivo último da eliminação final de resíduos em armazenagem subterrânea. Os resíduos, a barreira geológica e as cavidades, incluindo quaisquer estruturas construídas, constituem um sistema que, juntamente com todos os outros aspectos técnicos, deve satisfazer os requisitos correspondentes. Em particular, devem ser tomadas as medidas necessárias para impedir ou limitar a descarga directa de poluentes em águas subterrâneas. Com esse fim deve ser avaliada a segurança da instalação a longo prazo, conforme estabelecido na alínea g) do n.º 4.2.1.2.5.
 
 4.2.1.2 - Avaliação de riscos específica do local:
 
@@ -426,7 +426,7 @@ b) Juntamente com os estratos superior e inferior de rocha impermeável (por exe
 
 4.2.3.1.3 - No caso da armazenagem em rochas duras, não é possível o confinamento total. Assim, é necessário que a instalação de armazenagem subterrânea seja construída de modo a que a atenuação natural dos estratos circundantes reduza o efeito dos poluentes a um nível tal que estes não tenham efeitos negativos irreversíveis no ambiente, o que significa que será a capacidade do ambiente próximo para atenuar ou degradar os poluentes que determinará a aceitabilidade de uma fuga a partir de uma instalação deste tipo.
 
-4.2.3.1.4 - É necessário demonstrar a segurança da instalação a longo prazo [ver alínea g) do n.º 4.2.1.2 anterior]. O comportamento de um sistema de armazenagem em profundidade deve ser avaliado de uma forma holística, tendo em conta o funcionamento coerente das diferentes componentes do sistema. A armazenagem em profundidade em rochas duras situar-se-á a um nível inferior ao do lençol freático. Na armazenagem em profundidade em rochas duras os requisitos de interdição geral de descarga directa de poluentes em águas subterrâneas e de se evitar a deterioração do estado de todas as massas de águas subterrâneas são respeitados na medida em que quaisquer descargas de substâncias perigosas provenientes da armazenagem não cheguem à biosfera, incluindo à parte superior do lençol freático aberto para a biosfera, em quantidades ou concentrações que possam provocar efeitos adversos. Em consequência, devem ser avaliadas as vias dos fluxos de águas para a biosfera e na biosfera. Deve ser avaliado o impacte da variabilidade no sistema hidrogeológico.
+4.2.3.1.4 - É necessário demonstrar a segurança da instalação a longo prazo [ver alínea g) do n.º 4.2.1.2.5 anterior]. O comportamento de um sistema de armazenagem em profundidade deve ser avaliado de uma forma holística, tendo em conta o funcionamento coerente das diferentes componentes do sistema. A armazenagem em profundidade em rochas duras situar-se-á a um nível inferior ao do lençol freático. Na armazenagem em profundidade em rochas duras os requisitos de interdição geral de descarga directa de poluentes em águas subterrâneas e de se evitar a deterioração do estado de todas as massas de águas subterrâneas são respeitados na medida em que quaisquer descargas de substâncias perigosas provenientes da armazenagem não cheguem à biosfera, incluindo à parte superior do lençol freático aberto para a biosfera, em quantidades ou concentrações que possam provocar efeitos adversos. Em consequência, devem ser avaliadas as vias dos fluxos de águas para a biosfera e na biosfera. Deve ser avaliado o impacte da variabilidade no sistema hidrogeológico.
 
 4.2.3.1.5 - Na armazenagem em profundidade em rochas duras poderá verificar-se a formação de gás decorrente da degradação a longo prazo dos resíduos, das embalagens e das estruturas construídas. Tal facto deverá ser tomado em consideração na concepção das instalações.
 
@@ -501,3 +501,5 @@ ENV 13370 - análise de eluatos - determinação de amónio, AOX, condutividade,
 prEN 14039 - determinação do teor de hidrocarbonetos na gama C10-C40 através de cromatografia gasosa.
 
 V - Outros métodos podem resultar de normas CEN.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 74/2009 - Diário da República n.º 196/2009, Série I de 2009-10-09](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/74-2009-491263)
