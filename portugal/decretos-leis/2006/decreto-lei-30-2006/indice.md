@@ -52,7 +52,15 @@
 
 [Artigo 20.º — Operador da rede de transporte](artigo-0020.md)
 
-[Artigo 21.º — Separação jurídica e patrimonial das actividades](artigo-0021.md)
+[Artigo 20.º-A — Separação jurídica do operador de terminal de GNL e do operador de armazenamento subterrâneo](artigo-0020-a.md)
+
+[Artigo 20.º-B — Programa de conformidade dos operadores de armazenamento e terminal de GNL](artigo-0020-b.md)
+
+[Artigo 21.º — Separação jurídica e patrimonial do operador da RNTGN](artigo-0021.md)
+
+[Artigo 21.º-A — Certificação do operador da RNTGN](artigo-0021-a.md)
+
+[Artigo 21.º-B — Reapreciação das condições de certificação do operador da RNTGN](artigo-0021-b.md)
 
 [Artigo 22.º — Qualidade de serviço](artigo-0022.md)
 
@@ -60,7 +68,9 @@
 
 [Artigo 23.º — Ligação à RNTGN](artigo-0023.md)
 
-[Artigo 24.º — Acesso às infra-estruturas da RNTIAT](artigo-0024.md)
+[Artigo 24.º — Acesso regulado às infra-estruturas da RNTIAT](artigo-0024.md)
+
+[Artigo 24.º-A — Infra-estruturas de armazenamento subterrâneo em regime de acesso negociado](artigo-0024-a.md)
 
 ##### Subsecção III — Relacionamento comercial
 
@@ -84,6 +94,8 @@
 
 [Artigo 31.º — Separação jurídica da actividade de distribuição](artigo-0031.md)
 
+[Artigo 31.º-A — Programa de conformidade dos operadores das redes de distribuição](artigo-0031-a.md)
+
 [Artigo 32.º — Qualidade de serviço](artigo-0032.md)
 
 ##### Subsecção II — Ligação e acesso às redes de distribuição
@@ -100,17 +112,31 @@
 
 [Artigo 36.º — Planeamento das redes de distribuição](artigo-0036.md)
 
+##### Subsecção V — Redes de distribuição fechadas
+
+> Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 77/2011 - Diário da República n.º 117/2011, Série I de 2011-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2011-670022)
+
+[Artigo 36.º-A — Redes de distribuição fechadas](artigo-0036-a.md)
+
 #### Secção IV — Comercialização de gás natural
 
 ##### Subsecção I — Regime do exercício
 
 [Artigo 37.º — Regime do exercício](artigo-0037.md)
 
+[Artigo 37.º-A — Reconhecimento de comercializadores](artigo-0037-a.md)
+
 [Artigo 38.º — Separação jurídica da actividade](artigo-0038.md)
+
+[Artigo 38.º-A — Direitos e deveres do comercializador](artigo-0038-a.md)
 
 ##### Subsecção II — Relacionamento comercial
 
 [Artigo 39.º — Relacionamento dos comercializadores de gás natural](artigo-0039.md)
+
+[Artigo 39.º-A — Relações com os clientes](artigo-0039-a.md)
+
+[Artigo 39.º-B — Informação sobre preços](artigo-0039-b.md)
 
 ##### Subsecção III — Comercializador de último recurso
 
@@ -144,9 +170,11 @@
 
 [Artigo 50.º — Finalidade da regulação do SNGN](artigo-0050.md)
 
-[Artigo 51.º — Incumbência da regulação](artigo-0051.md)
+[Artigo 51.º — Actividades sujeitas a regulação](artigo-0051.md)
 
-[Artigo 52.º — Atribuições da regulação](artigo-0052.md)
+[Artigo 51.º-A — Objectivos gerais da regulação da ERSE](artigo-0051-a.md)
+
+[Artigo 52.º — Atribuições e competências da regulação no âmbito do SNGN](artigo-0052.md)
 
 [Artigo 53.º — Direito de acesso à informação](artigo-0053.md)
 
@@ -167,6 +195,8 @@
 ### Capítulo VI — Prestação de informação
 
 [Artigo 59.º — Deveres](artigo-0059.md)
+
+[Artigo 59.º-A — Manutenção de dados e informações relevantes](artigo-0059-a.md)
 
 ### Capítulo VII — Regiões Autónomas
 
@@ -199,6 +229,10 @@
 [Artigo 71.º — Regulamentação](artigo-0071.md)
 
 [Artigo 72.º — Operação logística de mudança de comercializador de gás natural](artigo-0072.md)
+
+[Artigo 72.º-A — Biogás e outros tipos de gás](artigo-0072-a.md)
+
+[Artigo 72.º-B — Sistemas inteligentes](artigo-0072-b.md)
 
 [Artigo 73.º — Norma revogatória](artigo-0073.md)
 
