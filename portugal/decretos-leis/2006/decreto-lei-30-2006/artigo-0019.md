@@ -18,4 +18,8 @@ f) Preservar a confidencialidade das informações comercialmente sensíveis obt
 
 g) Receber dos operadores de mercados e de todos os agentes directamente interessados toda a informação necessária à gestão das infra-estruturas.
 
-3 - Não é permitido ao operador do armazenamento subterrâneo adquirir gás natural para comercialização.
+3 - Para efeitos do disposto nas alíneas d) e e) do número anterior, o operador de armazenamento divulga e comunica ao operador da rede de transporte para divulgação, nos respectivos sítios da Internet, a oferta disponível de instalações de armazenamento subterrâneo que explora.
+
+4- Não é permitido ao operador do armazenamento subterrâneo adquirir gás natural para comercialização.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 77/2011 - Diário da República n.º 117/2011, Série I de 2011-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2011-670022)

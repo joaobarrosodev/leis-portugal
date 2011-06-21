@@ -1,10 +1,10 @@
 ###### Artigo 55.º — Princípios aplicáveis ao cálculo e à fixação das tarifas
 
-O cálculo e a fixação das tarifas aplicáveis às diversas actividades obedecem aos seguintes princípios:
+1 - O cálculo e a fixação das tarifas reguladas aplicáveis às diversas actividades, considerando como tal as tarifas de uso das redes, armazenamento e terminal de GNL, de uso global do sistema e de comercialização de último recurso, obedecem aos seguintes princípios:
 
 a) Igualdade de tratamento e de oportunidades;
 
-b) Harmonização dos princípios tarifários, de modo que o mesmo sistema tarifário se aplique igualmente a todos os clientes;
+b) Uniformidade tarifária, de modo que o sistema tarifário se aplique universalmente a todos os clientes;
 
 c) Transparência na formulação e fixação das tarifas;
 
@@ -17,3 +17,11 @@ f) Protecção dos clientes face à evolução das tarifas, assegurando, simulta
 g) Criação de incentivos ao desempenho eficiente das actividades reguladas das empresas;
 
 h) Contribuição para a promoção da eficiência energética e da qualidade ambiental.
+
+2 - O cálculo e a fixação das tarifas e preços regulados são da competência da ERSE, entrando em vigor após a sua publicação nos termos previstos no Regulamento Tarifário.
+
+3 - A fixação das tarifas e preços no âmbito do acesso negociado de terceiros ao armazenamento subterrâneo e serviços auxiliares e da comercialização de gás natural em regime de mercado a clientes finais são da responsabilidade dos operadores de armazenamento e dos comercializadores de mercado.
+
+4 - Na fixação referida no número anterior deve ter-se em conta os princípios estabelecidos no n.º 1 naquilo que não for incompatível com o regime de acesso negociado ou da comercialização de mercado, conforme o caso.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 77/2011 - Diário da República n.º 117/2011, Série I de 2011-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2011-670022)

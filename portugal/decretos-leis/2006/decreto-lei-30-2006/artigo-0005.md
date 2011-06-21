@@ -12,4 +12,6 @@ b) A garantia de ligação dos clientes às redes nos termos previstos nos contr
 
 c) A protecção dos consumidores, designadamente quanto a tarifas e preços;
 
-d) A promoção da eficiência energética e da utilização racional e a protecção do ambiente.
+d) A promoção da eficiência energética e da utilização racional dos recursos e a protecção do ambiente.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 77/2011 - Diário da República n.º 117/2011, Série I de 2011-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2011-670022)
