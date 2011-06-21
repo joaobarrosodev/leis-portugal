@@ -16,7 +16,7 @@
 
 [Artigo 7.º — Funcionamento](artigo-0007.md)
 
-[Artigo 8.º — Regime de declaração prévia](artigo-0008.md)
+[Artigo 8.º — Mera comunicação prévia](artigo-0008.md)
 
 [Artigo 9.º — Requerimento](artigo-0009.md)
 
@@ -41,5 +41,7 @@
 [Artigo 19.º — Disposição transitória](artigo-0019.md)
 
 [Artigo 20.º — Conselho Nacional de Cartografia](artigo-0020.md)
+
+[Artigo 21.º — Balcão único e registos informáticos](artigo-0021.md)
 
 [Assinatura](assinatura.md)
