@@ -6,4 +6,6 @@
 
 3 - A DGGE apresenta ao Ministro da Economia e da Inovação, em data estabelecida em legislação complementar, uma proposta de relatório de monitorização, indicando, também, as medidas adoptadas e a adoptar tendo em vista reforçar a segurança do abastecimento do SEN.
 
-4 - O Governo faz publicar o relatório sobre a monitorização da segurança do abastecimento previsto no número anterior e dele dá conhecimento à Assembleia da República e à Comissão Europeia.
+4 - O Governo publica o relatório sobre a monitorização da segurança do abastecimento previsto no número anterior, dando conhecimento do mesmo à Comissão Europeia e à ERSE.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 78/2011 - Diário da República n.º 117/2011, Série I de 2011-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2011-670026), em vigor a partir de 2011-06-21

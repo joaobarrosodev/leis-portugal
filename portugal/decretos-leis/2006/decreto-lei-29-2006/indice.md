@@ -66,6 +66,10 @@
 
 [Artigo 25.º — Separação jurídica e patrimonial da actividade de transporte](artigo-0025.md)
 
+[Artigo 25.º-A — Certificação do operador da RNT](artigo-0025-a.md)
+
+[Artigo 25.º-B — Reapreciação das condições de certificação do operador da RNT](artigo-0025-b.md)
+
 [Artigo 26.º — Qualidade de serviço](artigo-0026.md)
 
 ##### Subsecção II — Ligação e acesso às redes de transporte
@@ -98,6 +102,8 @@
 
 [Artigo 36.º — Separação jurídica da actividade de distribuição](artigo-0036.md)
 
+[Artigo 36.º-A — Programa de conformidade do operador de rede de distribuição](artigo-0036-a.md)
+
 [Artigo 37.º — Qualidade de serviço](artigo-0037.md)
 
 ##### Subsecção II — Ligação e acesso às redes de distribuição
@@ -114,19 +120,33 @@
 
 [Artigo 41.º — Planeamento das redes de distribuição](artigo-0041.md)
 
+##### Subsecção V — Redes de distribuição fechadas
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 78/2011 - Diário da República n.º 117/2011, Série I de 2011-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2011-670026), em vigor a partir de 2011-06-21
+
+[Artigo 41.º-A — Redes de distribuição fechadas](artigo-0041-a.md)
+
 #### Secção IV — Comercialização de electricidade
 
 ##### Subsecção I — Regime do exercício
 
 [Artigo 42.º — Regime de exercício](artigo-0042.md)
 
+[Artigo 42.º-A — Reconhecimento de comercializadores](artigo-0042-a.md)
+
 [Artigo 43.º — Separação jurídica da actividade](artigo-0043.md)
+
+[Artigo 43.º-A — Direitos e deveres do comercializador](artigo-0043-a.md)
 
 ##### Subsecção II — Relacionamento comercial
 
 [Artigo 44.º — Relacionamento dos comercializadores de electricidade](artigo-0044.md)
 
 [Artigo 45.º — Rotulagem da electricidade](artigo-0045.md)
+
+[Artigo 45.º-A — Relações com os clientes](artigo-0045-a.md)
+
+[Artigo 45.º-B — Informação sobre preços](artigo-0045-b.md)
 
 ##### Subsecção III — Comercializador de último recurso
 
@@ -160,9 +180,11 @@
 
 [Artigo 56.º — Finalidade da regulação do sistema eléctrico nacional](artigo-0056.md)
 
-[Artigo 57.º — Incumbência da regulação](artigo-0057.md)
+[Artigo 57.º — Actividades sujeitas a regulação](artigo-0057.md)
 
-[Artigo 58.º — Atribuições da regulação](artigo-0058.md)
+[Artigo 57.º-A — Objectivos gerais da regulação da ERSE](artigo-0057-a.md)
+
+[Artigo 58.º — Atribuições e competências da regulação no âmbito do SEN](artigo-0058.md)
 
 [Artigo 59.º — Direito de acesso à informação](artigo-0059.md)
 
@@ -184,6 +206,8 @@
 
 [Artigo 65.º — Deveres](artigo-0065.md)
 
+[Artigo 65.º-A — Manutenção de dados e informações relevantes](artigo-0065-a.md)
+
 ### Capítulo VII — Regiões Autónomas
 
 [Artigo 66.º — Âmbito de aplicação e órgãos competentes](artigo-0066.md)
@@ -204,6 +228,8 @@
 
 [Artigo 73.º — Atribuição transitória da qualidade de comercializador de último recurso](artigo-0073.md)
 
+[Artigo 73.º-A — Repercussão dos sobrecustos com a aquisição de energia a produtores em regime especial](artigo-0073-a.md)
+
 ### Capítulo IX — Disposições finais
 
 [Artigo 74.º — Arbitragem](artigo-0074.md)
@@ -215,6 +241,8 @@
 [Artigo 77.º — Regulamentação](artigo-0077.md)
 
 [Artigo 78.º — Operação logística de mudança de comercializador de electricidade](artigo-0078.md)
+
+[Artigo 78.º-A — Sistemas inteligentes](artigo-0078-a.md)
 
 [Artigo 79.º — Norma revogatória](artigo-0079.md)
 
