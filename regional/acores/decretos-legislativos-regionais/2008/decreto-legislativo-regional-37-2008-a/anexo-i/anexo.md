@@ -145,3 +145,5 @@ Município das Velas
 Município da Calheta
 
 (ver documento original)
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 20/2011/A - Diário da República n.º 118/2011, Série I de 2011-06-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2011-670275), em vigor a partir de 2011-06-22
