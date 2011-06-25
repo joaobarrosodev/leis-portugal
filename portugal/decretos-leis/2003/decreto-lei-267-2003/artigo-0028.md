@@ -1,3 +1,5 @@
 ###### Artigo 28.º — Alteração ao anexo I ao anexo da Portaria n.º 577/95, de 16 de Junho
 
-No anexo I do Regulamento das Medidas Gerais de Luta contra Certas Doenças Animais, bem como Medidas Específicas Respeitantes à Doença Vesiculosa do Suíno, aprovado pela Portaria n.º 577/95, de 16 de Junho, o termo «doença de Teschen» é substituído por «peste suína africana».
+(Revogado.)
+
+> Revogado pelo/a Artigo 29.º do/a [Decreto-Lei n.º 131/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-2008-456785), publicado em 2008-07-21.
