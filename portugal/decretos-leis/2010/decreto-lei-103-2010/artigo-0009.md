@@ -4,7 +4,7 @@
 
 a) Ainda não teve lugar a mistura completa da substância descarregada com a água superficial cujas características de qualidade se pretendem determinar; e
 
-b) As concentrações de uma ou mais substâncias indicadas nos anexos i e ii do presente decreto-lei podem ultrapassar as respectivas NQA desde que não afectem a conformidade das restantes massas de águas superficiais em relação a essas NQA.
+b) As concentrações de uma ou mais substâncias indicadas nos anexos i e ii do presente decreto-lei podem ultrapassar as respectivas NQA desde que não afectem a conformidade da parte remanescente da massa de água superficial em relação a essas NQA.
 
 2 - O Instituto da Água, I. P., pode, mediante proposta fundamentada da ARH territorialmente competente, designar, na área adjacente ao ponto de descarga, zonas de mistura de substâncias indicadas nos anexos i e ii do presente decreto-lei.
 
@@ -17,3 +17,5 @@ b) Das medidas tomadas para reduzir a dimensão da zona de mistura, nomeadamente
 4 - A dimensão das zonas de mistura deve limitar-se à proximidade do ponto de descarga e ser proporcionada à rejeição, atendendo à concentração de poluentes no ponto de descarga, às normas de rejeição constantes das licenças de rejeição de águas residuais ou aos valores limite de emissão previstos na legislação em vigor para as rejeições não licenciadas.
 
 5 - Compete ao Instituto da Água, I. P., fornecer as orientações técnicas para a identificação das zonas de mistura de acordo com os procedimentos que venham a ser aprovados pela Comissão Europeia.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 83/2011 - Diário da República n.º 117/2011, Série I de 2011-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2011-670030), em vigor a partir de 2011-06-25

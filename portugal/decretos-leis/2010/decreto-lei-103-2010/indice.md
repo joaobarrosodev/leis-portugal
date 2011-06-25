@@ -36,6 +36,8 @@
 
 [Artigo 14.º — Regiões Autónomas](artigo-0014.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Lista das substâncias prioritárias no domínio da política da água](anexo-i/anexo.md)
 
 [Anexo II — Lista de outros poluentes no domínio da política da água](anexo-ii/anexo.md)
