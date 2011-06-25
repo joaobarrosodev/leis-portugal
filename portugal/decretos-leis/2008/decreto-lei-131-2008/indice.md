@@ -62,6 +62,8 @@
 
 [Artigo 30.º — Entrada em vigor](artigo-0030.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Lista das doenças de notificação obrigatória](anexo-i/anexo.md)
 
 [Anexo II — Medidas específicas e de luta e de erradicação contra certas doenças](anexo-ii/anexo.md)

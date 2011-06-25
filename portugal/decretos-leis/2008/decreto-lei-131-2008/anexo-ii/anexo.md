@@ -30,9 +30,7 @@ e) Se os exames ulteriores não revelarem sinais da doença e se se continuar a 
 
 f) A autoridade competente assegurar-se-á de que, à sua chegada ao matadouro, os suínos em questão são mantidos e abatidos separadamente dos outros suínos e as suas carnes são reservadas exclusivamente ao mercado nacional.
 
-5 - Laboratório de diagnóstico
-
-Laboratório Nacional de Investigação Veterinária (LNIV), Estrada de Benfica, 701, P-1549-011 Lisboa.
+5 -Revogado.
 
 6 - Laboratório comunitário de referência
 
@@ -203,3 +201,5 @@ i) Todos os suínos cheguem dentro de um período de oito dias, provenham de exp
 ii) Nenhum suíno possa abandonar a exploração durante um período de 60 dias após a chegada dos últimos suínos;
 
 iii) O efectivo repovoado seja objecto de um exame clínico serológico, em conformidade com as disposições fixadas pela autoridade competente. Este exame só poderá ser efectuado depois de decorridos pelo menos 28 dias.
+
+> Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 79/2011 - Diário da República n.º 117/2011, Série I de 2011-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2011-670027), em vigor a partir de 2011-06-25
