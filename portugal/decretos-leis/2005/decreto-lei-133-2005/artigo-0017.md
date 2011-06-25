@@ -1,13 +1,31 @@
 ###### Artigo 17.º — Contra-ordenações
 
-1 - Constitui contra-ordenação a prática dos seguintes actos:
+1 - Constitui contra-ordenação ambiental muito grave, punível nos termos da Lei n.º 50/2006, de 29 de Agosto, alterada pela Lei n.º 89/2009, de 31 de Agosto, e pela Declaração de Rectificação n.º 70/2009, de 1 de Outubro, o exercício de quaisquer trabalhos de pesquisa e captação de águas subterrâneas por quem não seja possuidor de licença válida emitida nos termos do presente decreto-lei.
 
-a) O exercício de quaisquer trabalhos de pesquisa, captação e montagem de equipamentos de extracção de água subterrânea por quem não seja possuidor de licença válida emitida nos termos do presente diploma;
+2 - Constitui contra-ordenação ambiental grave, punível nos termos da Lei n.º 50/2006, de 29 de Agosto, alterada pela Lei n.º 89/2009, de 31 de Agosto, e pela Declaração de Rectificação n.º 70/2009, de 1 de Outubro:
 
-b) A execução de trabalhos em desrespeito pelo disposto na legislação em vigor sobre pesquisa e captação de água subterrânea ou em incumprimento das condições estabelecidas no alvará de licença para a execução dos trabalhos;
+a) A execução de trabalhos de pesquisa e captação de águas subterrâneas em incumprimento das condições estabelecidas no alvará de licença, nos termos do artigo 9.º;
 
-c) O não cumprimento do disposto nos n.os 4 e 5 do artigo 12.º e nos artigos 14.º e 15.º do presente diploma.
+b) O incumprimento da obrigação de comunicação de substituição do técnico responsável ou da entrega do termo de responsabilidade do novo técnico responsável, nos termos do n.º 5 do artigo 12.º;
 
-2 - Compete às entidades fiscalizadoras do cumprimento do presente diploma, salvo às autoridades policiais, instruir os processos relativos às contra-ordenações referidas no número anterior e decidir da aplicação das coimas e sanções acessórias.
+c) O incumprimento da obrigação de afixação no local dos trabalhos da totalidade ou de parte da informação exigida nos termos da alínea a) do n.º 1 do artigo 14.º;
 
-3 - A tentativa e a negligência são puníveis nos termos da lei geral.
+d) O incumprimento do envio à autoridade licenciadora, até 15 de Fevereiro de cada ano, da listagem dos trabalhos realizados no ano anterior, nos termos da alínea c) do n.º 1 do artigo 14.º, ou o envio da listagem sem a menção referida no n.º 2 do artigo 14.º
+
+3 - Constitui contra-ordenação ambiental leve, punível nos termos da Lei n.º 50/2006, de 29 de Agosto, alterada pela Lei n.º 89/2009, de 31 de Agosto, e pela Declaração de Rectificação n.º 70/2009, de 1 de Outubro:
+
+a) O incumprimento da obrigação de possuir um livro de obra no local dos trabalhos ou não manter no livro de obra todas as reclamações e o registo de ocorrências, nos termos da alínea b) do n.º 1 do artigo 14.º;
+
+b) O incumprimento da obrigação de elaboração do relatório técnico, nos termos da alínea d) do n.º 1 do artigo 14.º;
+
+c) O incumprimento da obrigação de manter um registo de todas as pesquisas e captações efectuadas, nos termos da alínea e) do n.º 1 do artigo 14.º;
+
+d) O incumprimento da obrigação de remeter as eventuais reclamações à autoridade licenciadora, nos termos do artigo 15.º
+
+4 - A negligência e a tentativa são puníveis.
+
+5 - Compete às entidades fiscalizadoras do cumprimento do presente diploma, salvo às autoridades policiais, instruir os processos relativos às contra-ordenações referidas no número anterior e decidir da aplicação das coimas e sanções acessórias.
+
+6 - A afectação do produto das coimas previstas no presente decreto-lei efectua-se nos termos do artigo 73.º da Lei n.º 50/2006, de 29 de Agosto, alterada pela Lei n.º 89/2009, de 31 de Agosto, e pela Declaração de Rectificação n.º 70/2009, de 1 de Outubro.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 84/2011 - Diário da República n.º 117/2011, Série I de 2011-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2011-670024), em vigor a partir de 2011-06-25

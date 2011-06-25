@@ -18,7 +18,7 @@
 
 [Artigo 8.º — Meios materiais](artigo-0008.md)
 
-[Artigo 9.º — Licença](artigo-0009.md)
+[Artigo 9.º — Licença e alvará](artigo-0009.md)
 
 [Artigo 10.º — Alvará](artigo-0010.md)
 
@@ -28,9 +28,11 @@
 
 [Artigo 13.º — Informação reservada](artigo-0013.md)
 
-[Artigo 14.º — Obrigações das entidades licenciadas](artigo-0014.md)
+[Artigo 14.º — Obrigações do titular da licença](artigo-0014.md)
 
 [Artigo 15.º — Reclamações](artigo-0015.md)
+
+[Artigo 15.º-A — Balcão único e registos informáticos](artigo-0015-a.md)
 
 [Artigo 16.º — Fiscalização](artigo-0016.md)
 
@@ -38,10 +40,12 @@
 
 [Artigo 18.º — Coimas](artigo-0018.md)
 
-[Artigo 19.º — Sanções acessórias](artigo-0019.md)
+[Artigo 19.º — Sanções acessórias e apreensão cautelar](artigo-0019.md)
 
 [Artigo 20.º — Situações existentes](artigo-0020.md)
 
 [Artigo 21.º — Regiões Autónomas](artigo-0021.md)
 
 [Artigo 22.º — Entrada em vigor](artigo-0022.md)
+
+[Assinatura](assinatura.md)

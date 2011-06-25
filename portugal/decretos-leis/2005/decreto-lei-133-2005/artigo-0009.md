@@ -1,17 +1,19 @@
-###### Artigo 9.º — Licença
+###### Artigo 9.º — Licença e alvará
 
-Da licença deve constar:
+Da licença e do respectivo alvará devem constar:
 
 a) A identificação do seu titular, incluindo nome, número de identificação fiscal, bem como o objecto social, capital social e sede social e filiais, no caso de pessoas colectivas;
 
-b) O tipo de serviço que a entidade licenciada está autorizada a executar;
+b) O tipo de serviço que o titular da licença está autorizado a executar;
 
 c) O prazo da licença;
 
-d) O número total de funcionários que integram o quadro de pessoal da entidade licenciada, discriminando o número de dirigentes, técnicos, sondadores e encarregados;
+d) (Revogada.)
 
-e) O nome do técnico responsável pelos trabalhos e obras e respectivas habilitações académicas;
+e) O nome do técnico responsável pelos trabalhos e respectivas habilitações académicas;
 
-f) O número, marca e modelo dos equipamentos de perfuração e métodos de sondagem que estes permitem efectuar;
+f) Os métodos de perfuração;
 
-g) A discriminação do número e tipo de equipamento de ensaios da entidade licenciada, designadamente bombas, compressores, geradores e diagrafias.
+g) (Revogada.)
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 84/2011 - Diário da República n.º 117/2011, Série I de 2011-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2011-670024), em vigor a partir de 2011-06-25

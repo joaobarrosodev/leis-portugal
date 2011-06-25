@@ -1,18 +1,18 @@
 ###### Artigo 5.º — Pedido de licença
 
-1 - O pedido de licença para o exercício de actividades de pesquisa, captação e montagem de equipamentos de extracção de água subterrânea é apresentado junto da autoridade licenciadora territorialmente competente, instruído de:
+1 - O pedido de licença é apresentado junto da ARH através de formulário electrónico devidamente preenchido e instruído com:
 
-a) Cópia de documento de identificação da entidade requerente ou certidão actualizada da conservatória do registo comercial, no caso, respectivamente, de pessoas singulares ou colectivas;
+a) Número do documento de identificação civil ou indicação do código da certidão permanente do registo comercial ou, na sua falta, de documento equivalente;
 
-b) Cópia de documento de identificação fiscal;
+b) Indicação do número de identificação fiscal;
 
-c) Documento elaborado pelo requerente e assinado sob compromisso de honra por si ou por seu legal representante, caso se trate, respectivamente, de pessoa singular ou colectiva, de onde conste:
+c) Documento elaborado pelo requerente, e assinado sob compromisso de honra por si ou por seu legal representante, caso se trate, respectivamente, de pessoa singular ou colectiva, de onde conste:
 
-i) O número de trabalhadores que compõem o quadro de pessoal ao serviço do requerente, discriminando-os por categorias;
+i) (Revogada.)
 
-ii) O número de trabalhadores e outros colaboradores que prestem colaboração regular ao requerente, discriminando-os por categorias;
+ii) (Revogada.)
 
-iii) O inventário dos equipamentos de perfuração, bombagem, nomeadamente compressores, bombas submersíveis, bombas de injecção, e diagrafias, com indicação da marca, modelo, ano de fabrico e capacidade do equipamento, no que respeita a diâmetros e profundidade máxima atingível;
+iii) O inventário dos equipamentos de perfuração, bombagem, nomeadamente, compressores, bombas submersíveis, bombas de injecção, e diagrafias com indicação da marca, modelo, ano de fabrico e capacidade do equipamento, no que respeita a diâmetros e profundidade máxima atingível;
 
 iv) Os métodos de perfuração disponíveis;
 
@@ -24,4 +24,10 @@ vii) O tipo de serviços que o requerente se propõe executar;
 
 d) Outros documentos que a autoridade licenciadora solicite para realizar a análise do pedido.
 
-2 - A ausência, insuficiência, ou obscuridade da documentação apresentada pela entidade requerente nos termos do número anterior determina a necessidade de reformulação do pedido de licença, dando início a um novo procedimento.
+2 - No prazo de 10 dias contados da data de recepção do pedido de licença, a ARH verifica se este se encontra correctamente instruído com a totalidade dos elementos exigidos, podendo solicitar, por uma única vez, a prestação de informações ou elementos complementares, bem como o seu aditamento ou reformulação.
+
+3 - No caso previsto no número anterior o prazo de decisão final do pedido de licença estabelecido no artigo seguinte suspende-se e retoma o seu curso com a recepção de todos os elementos ou informações exigidos.
+
+4 - No caso de o requerente não remeter à ARH todos os elementos ou informações solicitados no prazo de 30 dias contados da notificação de pedido de elementos ou informações, ou os juntar de forma deficiente ou insuficiente, o pedido de licença é liminarmente indeferido.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 84/2011 - Diário da República n.º 117/2011, Série I de 2011-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2011-670024), em vigor a partir de 2011-06-25
