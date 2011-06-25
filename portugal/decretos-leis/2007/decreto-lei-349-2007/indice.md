@@ -48,6 +48,8 @@
 
 [Artigo 18.º — Entrada em vigor](artigo-0018.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Critérios para inscrição de bovinos nos livros genealógicos](anexo-i/anexo.md)
 
 [Anexo II — Condições para o reconhecimento das organizações e associações de criadores responsáveis pelos livros genealógicos dos bovinos reprodutores de raça pura](anexo-ii/anexo.md)

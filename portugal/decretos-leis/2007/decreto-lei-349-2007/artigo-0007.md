@@ -19,3 +19,7 @@ b) Cópia dos estatutos.
 5 - O reconhecimento é retirado pela DGV quando as organizações ou associações de criadores deixem de reunir, de forma permanente, as condições fixadas no anexo ii.
 
 6 - O reconhecimento de uma nova organização para uma mesma raça pode ser recusado pela DGV se este puser em perigo a conservação da raça ou comprometer o programa zootécnico em curso para essa raça numa outra organização.
+
+7 - Para efeitos de manutenção ou elaboração de livros genealógicos, a DGV deve aprovar e manter actualizada uma lista das organizações ou associações de criadores, reconhecidas nos termos do n.º 1, disponibilizando-a aos outros Estados membros e ao público.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 79/2011 - Diário da República n.º 117/2011, Série I de 2011-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2011-670027), em vigor a partir de 2011-06-25
