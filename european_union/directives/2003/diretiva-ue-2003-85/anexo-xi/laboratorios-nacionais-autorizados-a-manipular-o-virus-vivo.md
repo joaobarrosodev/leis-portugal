@@ -11,7 +11,8 @@
 | DE | Alemanha | Friedrich-Loeffler-Institut Bundesforschungsinstitut für Tiergesundheit, Greifswald - Insel Riems | Alemanha Eslováquia |
 | DK | Dinamarca | Danmarks Tekniske Universitet, Veterinærinstituttet Afdeling for Virologi, Lindholm Danish Technical University, Veterinary Institute, Department of Virology, Lindholm | Dinamarca Finlândia Suécia |
 | EL | Grécia | Ινστιτούτο αφθώδους πυρετού, Αγία Παρασκευή Αττικής | Grécia |
-| ES | Espanha | Laboratorio Central de Sanidad Animal, Madrid | Espanha |
+| [▼M8](http://publications.europa.eu/resource/celex/32011D0378) |  |  |  |
+| ES | Espanha | — Laboratorio Central de Sanidad Animal, Algete, Madrid; — Centro de Investigación en Sanidad Animal (CISA), Valdeolmos, Madrid; | Espanha |
 | [▼M7](http://publications.europa.eu/resource/celex/32011D0007) |  |  |  |
 | FR | França | Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES), Laboratoire de santé animale de Maisons-Alfort | França |
 | [▼M4](http://publications.europa.eu/resource/celex/32008D0339) |  |  |  |
