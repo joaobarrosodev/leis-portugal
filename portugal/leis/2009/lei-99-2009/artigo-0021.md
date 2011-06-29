@@ -1,6 +1,6 @@
 ###### Artigo 21.º — Processo sumaríssimo
 
-1 - Quando se trate de infracção menos grave ou grave, pode o ICP-ANACOM, antes de acusar formalmente o arguido, comunicar-lhe a decisão de proferir uma admoes-tação ou de lhe aplicar uma coima cuja medida concreta não exceda o triplo do limite mínimo da moldura abstractamente prevista para a infracção.
+1 - Quando se trate de infracção leve ou grave, pode o ICP-ANACOM, antes de acusar formalmente o arguido, comunicar-lhe a decisão de proferir uma admoes-tação ou de lhe aplicar uma coima cuja medida concreta não exceda o triplo do limite mínimo da moldura abstractamente prevista para a infracção.
 
 2 - Pode, ainda, ser determinado ao arguido que adopte o comportamento legalmente exigido, dentro do prazo que para o efeito seja fixado.
 
@@ -15,3 +15,5 @@
 7 - As decisões proferidas em processo sumaríssimo são irrecorríveis.
 
 8 - Não são devidas custas no processo sumaríssimo.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 75/2009 - Diário da República n.º 197/2009, Série I de 2009-10-12](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/75-2009-491678), produz efeitos a partir de 2009-10-04
