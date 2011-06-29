@@ -1,6 +1,6 @@
 ###### Artigo 13.º — Controlo jurisdicional
 
-1 - As decisões, despachos ou outras medidas, adoptadas pela ARN no âmbito de processos de contra-ordenação decorrentes da aplicação do regime jurídico das comunicações electrónicas, são impugnáveis junto dos tribunais de comércio.
+1 - As decisões, despachos ou outras medidas, adoptadas pela ARN no âmbito de processos de contra-ordenação decorrentes da aplicação do regime jurídico das comunicações electrónicas, são impugnáveis junto do tribunal da concorrência, regulação e supervisão.
 
 2 - Os restantes actos praticados pela ARN são impugnáveis junto dos tribunais administrativos, nos termos da legislação aplicável.
 
@@ -22,8 +22,10 @@
 
 11 - A ARN tem legitimidade para recorrer autonomamente das decisões proferidas no processo de impugnação que admitam recurso.
 
-12 - As decisões dos tribunais de comércio que admitam recurso, nos termos previstos no regime geral das contra-ordenações, são impugnáveis junto do tribunal da Relação competente.
+12 - As decisões do tribunal da concorrência, regulação e supervisão que admitam recurso, nos termos previstos no regime geral das contra-ordenações, são impugnáveis junto do tribunal da Relação territorialmente competente para a área da sede do tribunal da concorrência, regulação e supervisão.
 
 13 - O tribunal da Relação, no âmbito da competência prevista no número anterior, decide em última instância, não cabendo recurso ordinário dos seus acórdãos.
+
+> Alterado pelo/a Artigo 12.º do/a [Lei n.º 46/2011 - Diário da República n.º 120/2011, Série I de 2011-06-24](https://diariodarepublica.pt/dr/detalhe/lei/46-2011-670368), em vigor a partir de 2011-06-29
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 258/2009 - Diário da República n.º 187/2009, Série I de 2009-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/258-2009-490675), em vigor a partir de 2009-09-26

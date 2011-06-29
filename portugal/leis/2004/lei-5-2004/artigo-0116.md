@@ -10,7 +10,9 @@
 
 5 - O montante da sanção aplicada reverte para o Estado em 60% e para a ARN em 40%.
 
-6 - Dos actos da ARN praticados ao abrigo do presente artigo cabe recurso para os tribunais de comércio, quando praticados no âmbito de um processo de contra-ordenação, e para os tribunais administrativos, nos restantes casos.
+6 - Dos actos da ARN praticados ao abrigo do presente artigo cabe recurso para o tribunal da concorrência, regulação e supervisão, quando praticados no âmbito de um processo de contra-ordenação, e para os tribunais administrativos, nos restantes casos.
+
+> Alterado pelo/a Artigo 12.º do/a [Lei n.º 46/2011 - Diário da República n.º 120/2011, Série I de 2011-06-24](https://diariodarepublica.pt/dr/detalhe/lei/46-2011-670368), em vigor a partir de 2011-06-29
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 258/2009 - Diário da República n.º 187/2009, Série I de 2009-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/258-2009-490675), em vigor a partir de 2009-09-26
 
