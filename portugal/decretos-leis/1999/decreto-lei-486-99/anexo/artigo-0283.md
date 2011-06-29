@@ -10,4 +10,12 @@ b) Após a abertura do processo, se as ordens tiverem sido executadas no dia em 
 
 3 - O momento de abertura dos processos a que se refere o presente capítulo é aquele em que a autoridade competente profere a decisão de declaração de insolvência, de prosseguimento da acção de recuperação de empresa ou decisão equivalente.
 
+4 - No caso de sistemas interoperáveis, o momento da introdução das ordens no sistema é definido por cada sistema, devendo a coordenação do sistema interoperável ser assegurada entre todos os operadores do mesmo sistema.
+
+5 - Nos sistemas interoperáveis, as regras de cada sistema relativas ao momento de introdução de ordens de transferência não são afectadas pelas regras de outros sistemas com os quais o primeiro seja interoperável, salvo se as regras de todos os sistemas participantes nos sistemas interoperáveis em causa o prevejam expressamente.
+
+6 - A não retroactividade dos processos de insolvência da entidade garante previstos na presente secção aplica-se aos direitos e obrigações dos participantes em sistemas interoperáveis ou dos operadores de sistemas interoperáveis que não sejam participantes.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 85/2011 - Diário da República n.º 123/2011, Série I de 2011-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2011-670530), em vigor a partir de 2011-07-04
+
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
