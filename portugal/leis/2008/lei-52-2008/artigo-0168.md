@@ -41,3 +41,5 @@ Recurso das decisões do juízo de comércio
 3 - ...»
 
 > Nota: [Artigo 20.º, Lei n.º 46/2011 - Diário da República n.º 120/2011, Série I de 2011-06-24](https://diariodarepublica.pt/dr/detalhe/lei/46-2011-670368) A revogação do presente artigo produz efeitos a partir da data da instalação do tribunal da propriedade intelectual.
+
+> Revogado pelo/a Artigo 19.º do/a [Lei n.º 46/2011 - Diário da República n.º 120/2011, Série I de 2011-06-24](https://diariodarepublica.pt/dr/detalhe/lei/46-2011-670368)

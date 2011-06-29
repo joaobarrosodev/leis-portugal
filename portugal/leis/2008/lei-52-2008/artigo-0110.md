@@ -10,6 +10,8 @@ b) Exercer, no âmbito do processo de execução, as competências previstas no 
 
 c) Cumprir os mandados, cartas, ofícios e telegramas que lhes sejam dirigidos pelos tribunais ou autoridades competentes;
 
-d) Julgar os recursos das decisões das autoridades administrativas em processos de contra-ordenação, salvo o disposto nos artigos 119.º, 121.º, 122.º, 123.º, 132.º e 133.º, quando existam, na comarca, os respectivos juízos de competência especializada;
+d) Julgar os recursos das decisões das autoridades administrativas em processos de contra-ordenação, salvo os recursos expressamente atribuídos ao juízo da propriedade intelectual no artigo 122.º e ao juízo da concorrência, regulação e supervisão no artigo 122.º-A, e salvo o disposto nos artigos 119.º, 121.º, 123.º, 132.º e 133.º, quando existam, na comarca, os respectivos juízos de competência especializada;
 
 e) Exercer as demais competências conferidas por lei.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 46/2011 - Diário da República n.º 120/2011, Série I de 2011-06-24](https://diariodarepublica.pt/dr/detalhe/lei/46-2011-670368), em vigor a partir de 2011-06-29

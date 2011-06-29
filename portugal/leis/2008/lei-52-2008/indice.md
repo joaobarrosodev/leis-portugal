@@ -306,17 +306,29 @@
 
 [Artigo 122.º — Competência](artigo-0122.md)
 
-##### Subsecção VI — Juízos marítimos
+##### Subsecção VI — Juízos da concorrência, regulação e supervisão
+
+> Aditado pelo/a Artigo 6.º do/a [Lei n.º 46/2011 - Diário da República n.º 120/2011, Série I de 2011-06-24](https://diariodarepublica.pt/dr/detalhe/lei/46-2011-670368)
+
+[Artigo 122.º-A — Competência](artigo-0122-a.md)
+
+##### Subsecção VII — Juízos marítimos
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 46/2011 - Diário da República n.º 120/2011, Série I de 2011-06-24](https://diariodarepublica.pt/dr/detalhe/lei/46-2011-670368), em vigor a partir de 2011-06-29
 
 [Artigo 123.º — Competência](artigo-0123.md)
 
-##### Subsecção VII — Juízos de execução das penas
+##### Subsecção VIII — Juízos de execução das penas
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 46/2011 - Diário da República n.º 120/2011, Série I de 2011-06-24](https://diariodarepublica.pt/dr/detalhe/lei/46-2011-670368), em vigor a partir de 2011-06-29
 
 [Artigo 124.º — Competência](artigo-0124.md)
 
-[Artigo 125.º — Competência do juiz](artigo-0125.md)
+[Artigo 125.º — Extensão da competência](artigo-0125.md)
 
-##### Subsecção VIII — Juízos de execução
+##### Subsecção IX — Juízos de execução
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 46/2011 - Diário da República n.º 120/2011, Série I de 2011-06-24](https://diariodarepublica.pt/dr/detalhe/lei/46-2011-670368), em vigor a partir de 2011-06-29
 
 [Artigo 126.º — Competência](artigo-0126.md)
 
