@@ -27,3 +27,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-01-06 | Declaração de Rectificação n.º 17/2009 e mais 1 ato |
 | 2009-06-20 | Lei n.º 28/2009 |
 | 2010-05-27 | Decreto-Lei n.º 52/2010 |
+| 2011-06-29 | Lei n.º 46/2011 |

@@ -1,3 +1,5 @@
 ###### Artigo 231.º — Tribunal competente
 
-O Tribunal de Pequena Instância Criminal de Lisboa é o tribunal competente para conhecer do recurso das decisões, despachos e demais medidas tomadas pelas autoridades administrativas no decurso do processo, bem como para proceder à execução das decisões definitivas.
+O tribunal da concorrência, regulação e supervisão é o tribunal competente para conhecer o recurso, a revisão e a execução das decisões ou de quaisquer outras medidas legalmente susceptíveis de impugnação tomadas pelas autoridades administrativas em processo de contra-ordenação.
+
+> Alterado pelo/a Artigo 8.º do/a [Lei n.º 46/2011 - Diário da República n.º 120/2011, Série I de 2011-06-24](https://diariodarepublica.pt/dr/detalhe/lei/46-2011-670368), em vigor a partir de 2011-06-29
