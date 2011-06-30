@@ -26,15 +26,21 @@ l) Quaisquer vantagens especiais atribuídas aos peritos que intervenham na fus�
 
 m) Nas fusões em que seja anónima a sociedade incorporante ou a nova sociedade, as modalidades de entrega das acções dessas sociedades e a data a partir da qual estas acções dão direito a lucros, bem como as modalidades desse direito.
 
-2 - O balanço referido na alínea d) do número anterior é:
+2 - O balanço referido na alínea d) do número anterior pode ser:
 
-a) O balanço do último exercício, desde que tenha sido encerrado nos seis meses anteriores à data do projecto de fusão; ou
+a) O balanço do último exercício, desde que tenha sido encerrado nos seis meses anteriores à data do projecto de fusão;
 
-b) Um balanço reportado a uma data que não anteceda o 1.º dia do 3.º mês anterior à data do projecto de fusão.
+b) Um balanço reportado a uma data que não anteceda o trimestre anterior à data do projecto de fusão; ou
+
+c) O balanço do primeiro semestre do exercício em curso à data do projecto de fusão, caso a sociedade esteja obrigada a divulgar contas semestrais nos termos do n.º 1 do artigo 246.º do Código dos Valores Mobiliários.
 
 3 - O projecto ou um anexo a este indicará os critérios de avaliação adoptados, bem como as bases de relação de troca referida na alínea e) do n.º 1.
 
 4 - O projecto de fusão pode ser elaborado através de modelo electrónico disponível em página na Internet que permita a entrega de todos os documentos necessários e a promoção imediata do registo do projecto, nos termos a definir por portaria do membro do Governo responsável pela área da justiça.
+
+5 - Quando a atribuição de valores mobiliários, por ocasião de uma fusão, seja qualificada como oferta pública, o conteúdo do projecto de fusão deve ainda obedecer ao disposto no Regulamento (CE) n.º 809/2004, da Comissão, de 29 de Abril, ou, em alternativa, conter informações consideradas pela CMVM equivalentes às de um prospecto, para efeitos do disposto na alínea a) do n.º 2 do artigo 134.º do Código dos Valores Mobiliários.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 53/2011 - Diário da República n.º 73/2011, Série I de 2011-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2011-276804), em vigor a partir de 2006-06-30
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 185/2009 - Diário da República n.º 155/2009, Série I de 2009-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-2009-493506), em vigor a partir de 2009-08-17
 

@@ -266,7 +266,7 @@
 
 [Artigo 99.º — (Fiscalização do projecto)](anexo/artigo-0099.md)
 
-[Artigo 100.º — (Registo do projecto e convocação da assembleia)](anexo/artigo-0100.md)
+[Artigo 100.º — Registo e publicação do projecto e convocação da assembleia](anexo/artigo-0100.md)
 
 [Artigo 101.º — (Consulta de documentos)](anexo/artigo-0101.md)
 
@@ -357,6 +357,8 @@
 [Artigo 126.º — Cisão-dissolução. Extensão](anexo/artigo-0126.md)
 
 [Artigo 127.º — (Participação na nova sociedade)](anexo/artigo-0127.md)
+
+[Artigo 127.º-A — Dispensa de requisitos de informação](anexo/artigo-0127-a.md)
 
 [Artigo 128.º — (Requisitos especiais da cisão-fusão)](anexo/artigo-0128.md)
 
