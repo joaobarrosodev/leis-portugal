@@ -1,0 +1,5 @@
+###### Artigo 52.º — Divulgação de informações a países terceiros
+
+1. A autoridade competente de um Estado-Membro pode transmitir a um país terceiro dados, bem como a análise desses dados, numa base casuística, caso estejam satisfeitas as condições estabelecidas nos artigos 25.º e 26.º da Directiva 95/46/CE e a autoridade competente do Estado-Membro considere que a transmissão é necessária para os efeitos da presente directiva. O país terceiro não pode transferir os dados para outro país terceiro sem consentimento expresso, por escrito, da autoridade competente do Estado-Membro.
+
+2. A autoridade competente de um Estado-Membro só pode divulgar as informações recebidas da autoridade competente de outro Estado-Membro a uma autoridade de supervisão de um país terceiro com o acordo expresso da autoridade competente que tiver transmitido as informações e, se for o caso, se a divulgação das informações se destinar exclusivamente aos fins para os quais essa autoridade competente tiver dado o seu acordo.

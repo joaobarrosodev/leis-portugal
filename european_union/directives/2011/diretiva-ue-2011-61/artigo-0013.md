@@ -1,0 +1,7 @@
+###### Artigo 13.º — Remuneração
+
+1. Os Estados-Membros devem exigir que os GFIAs disponham de políticas e práticas remuneratórias para as categorias de pessoal, incluindo a direcção, os responsáveis pela assunção de riscos e funções de controlo e qualquer empregado que aufira uma remuneração total que o integre no mesmo grupo de remuneração dos órgãos de direcção e dos responsáveis pela assunção de riscos, cujas actividades profissionais tenham um impacto significativo no seu perfil de risco ou no perfil de risco dos FIAs por si geridos, que sejam consentâneas com uma gestão sólida e eficaz dos riscos, promovam uma gestão desse tipo e não encorajem a assunção de riscos incompatíveis com os perfis de risco, o regulamento ou os instrumentos constitutivos dos FIAs por si geridos.
+
+Os GFIAs devem fixar as políticas e práticas de remuneração de acordo com o anexo II.
+
+2. A ESMA deve assegurar a existência de orientações relativas a políticas de remuneração sãs que cumpram os princípios estabelecidos no anexo II. Estas orientações devem igualmente ter em consideração os princípios relativos a boas políticas de remuneração definidos na Recomendação 2009/384/CE, a dimensão dos GFIAs e dos FIAs por eles geridos, a sua organização interna e a natureza, âmbito e complexidade das suas actividades. A ESMA deve cooperar estreitamente com a Autoridade Europeia de Supervisão (Autoridade Bancária Europeia) (EBA).

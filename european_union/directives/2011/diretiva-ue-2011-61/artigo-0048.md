@@ -1,0 +1,7 @@
+###### Artigo 48.º — Sanções administrativas
+
+1. Os Estados-Membros fixam as regras relativas às medidas e sanções aplicáveis em caso de infracção às disposições legais nacionais adoptadas nos termos da presente directiva e tomam as medidas necessárias para garantir a aplicação daquelas regras. Sem prejuízo dos procedimentos destinados à revogação de uma autorização ou do direito de os Estados-Membros aplicarem sanções penais, os Estados-Membros devem assegurar, nos termos da respectiva legislação nacional, que possam ser tomadas as medidas administrativas adequadas ou ser aplicadas sanções administrativas contra as pessoas responsáveis, caso as disposições legais adoptadas nos termos da presente directiva não sejam cumpridas. Os Estados-Membros devem assegurar que tais medidas sejam eficazes, proporcionadas e dissuasivas.
+
+2. Os Estados-Membros devem prever que as autoridades competentes possam tornar públicas quaisquer medidas ou sanções que sejam aplicadas pela infracção das disposições legais adoptadas nos termos da presente directiva, a menos que essa publicação ponha seriamente em risco os mercados financeiros, seja prejudicial aos interesses dos investidores ou cause danos desproporcionados às partes envolvidas.
+
+3. A ESMA deve elaborar um relatório anual sobre a aplicação das medidas administrativas e a imposição de sanções em caso de infracção às disposições legais adoptadas nos termos da presente directiva nos diferentes Estados-Membros. As autoridades competentes devem prestar à ESMA todas as informações necessárias para este efeito.
