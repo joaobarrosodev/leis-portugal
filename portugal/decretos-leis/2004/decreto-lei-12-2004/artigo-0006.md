@@ -4,8 +4,10 @@
 
 2 - O título de registo é intransmissível, a qualquer título e para qualquer efeito.
 
-3 - Podem ser detentores de título de registo os empresários em nome individual e as sociedades comerciais sujeitas à lei pessoal portuguesa ou cuja sede se situe em qualquer Estado do espaço económico europeu.
+3 - Podem ser detentoras de título de registo as pessoas singulares ou colectivas cujo domicílio ou sede se situe em qualquer Estado do espaço económico europeu e, sendo pessoas colectivas, que tenham sido constituídas ao abrigo da lei de qualquer desses Estados.
 
 4 - Os títulos de registo são válidos por um período de cinco anos e revalidados por idênticos períodos.
 
 5 - A concessão e a revalidação do título de registo são regulamentadas por portaria do Ministro das Obras Públicas, Transportes e Habitação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 69/2011 - Diário da República n.º 114/2011, Série I de 2011-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2011-670018), em vigor a partir de 2011-07-01

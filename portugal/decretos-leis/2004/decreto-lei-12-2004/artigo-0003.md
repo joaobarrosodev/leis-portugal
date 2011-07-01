@@ -4,7 +4,7 @@ Para efeitos do presente diploma, entende-se por:
 
 a) «Obra» todo o trabalho de construção, reconstrução, ampliação, alteração, reparação, conservação, reabilitação, limpeza, restauro e demolição de bens imóveis, bem como qualquer outro trabalho que envolva processo construtivo;
 
-b) «Empreiteiro ou construtor, adiante também designado por empresa» o empresário em nome individual ou a sociedade comercial que, nos termos do presente diploma, se encontra habilitado a exercer a actividade da construção;
+b) 'Empreiteiro', 'construtor' ou 'empresa' a pessoa singular ou colectiva que, nos termos do presente diploma, se encontre habilitada a exercer a actividade da construção;
 
 c) «Categoria» a designação que relaciona um conjunto de subcategorias;
 
@@ -18,8 +18,10 @@ g) «Classe» o escalão de valores das obras que, em cada tipo de trabalhos, as
 
 h) «Habilitação» a qualificação em subcategoria de qualquer categoria ou em empreiteiro geral ou construtor geral, numa determinada classe;
 
-i) «Título de registo» o documento que habilita a empresa a realizar determinados trabalhos, quando o valor dos mesmos não exceda o limite para o efeito previsto no presente diploma;
+i) 'Título de registo' a autorização, emitida em suporte electrónico e comprovável mediante consulta na página electrónica do Instituto da Construção e do Imobiliário, I. P. (InCI, I. P.), acessível através do Portal do Cidadão e do Portal da Empresa, que habilita a empresa a realizar determinados trabalhos, nele elencados, quando o valor dos mesmos não exceda o limite para o efeito previsto no presente diploma;
 
-j) «Alvará» o documento que relaciona todas as habilitações detidas por uma empresa;
+j) 'Alvará' a autorização, emitida em suporte electrónico e comprovável mediante consulta na página electrónica do InCI, I. P., acessível através do Portal do Cidadão e do Portal da Empresa, que relaciona todas as habilitações detidas por uma empresa;
 
 l) «Declaração de execução de obra» o documento, em modelo próprio, que comprova a realização de uma obra, confirmada por dono de obra, entidade licenciadora ou empresa contratante, conforme o caso.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 69/2011 - Diário da República n.º 114/2011, Série I de 2011-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2011-670018), em vigor a partir de 2011-07-01

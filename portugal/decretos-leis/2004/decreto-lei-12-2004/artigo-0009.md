@@ -14,16 +14,12 @@ a) O número de técnicos na produção e os seus níveis de conhecimento, espec
 
 b) O número de profissionais afectos à gestão da segurança, higiene e saúde do trabalho, nos termos da legislação aplicável;
 
-c) O número de encarregados e operários por grupos de remuneração contratual.
+c) (Revogada.)
 
-4 - O quadro de pessoal das empresas deve integrar um número mínimo de técnicos, encarregados e operários, de acordo com o que vier a ser fixado em portaria do Ministro das Obras Públicas, Transportes e Habitação.
+4 - As empresas devem dispor de um número mínimo de pessoal técnico na área da segurança e da produção, de acordo com o fixado em portaria do membro do Governo responsável pelo sector da construção.
 
-5 - A avaliação dos meios técnicos tem em conta a disponibilidade demonstrada pela empresa no que se refere aos equipamentos de que necessita para a sua actividade.
+5 - (Revogado.)
 
-6 - A experiência da empresa na execução de obras é avaliada em função:
+6 - (Revogado.)
 
-a) Das obras executadas, por tipo de trabalhos;
-
-b) Das obras em curso, por tipo de trabalhos;
-
-c) Dos elementos constantes do registo de informações sobre as empresas de construção previsto no artigo 23.º
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 69/2011 - Diário da República n.º 114/2011, Série I de 2011-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2011-670018), em vigor a partir de 2011-07-01

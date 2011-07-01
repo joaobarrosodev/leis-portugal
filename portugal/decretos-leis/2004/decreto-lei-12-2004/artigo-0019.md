@@ -1,23 +1,27 @@
 ###### Artigo 19.º — Revalidação
 
-1 - Sem prejuízo do disposto no n.º 4 do presente artigo, o alvará é revalidado sempre que se verifiquem as condições mínimas de permanência definidas no artigo anterior e seja paga a respectiva taxa, bem como outras que se encontrem em dívida ao IMOPPI.
+1 - Salvo quando a empresa comunique ao InCI, I. P., que não pretende renovar o alvará, ou que pretende cessar a sua actividade nos termos da alínea e) do n.º 1 do artigo 25.º, o alvará é oficiosamente revalidado sempre que se verifiquem as condições mínimas de permanência definidas no artigo anterior e sejam pagas a respectiva taxa, as coimas aplicadas por decisão tornada definitiva e outras taxas que se encontrem em dívida ao InCI, I. P.
 
-2 - Para efeitos de revalidação, deve ser apresentado, até 31 de Julho de cada ano, e com referência ao exercício anterior, balanço e demonstração de resultados, tal como tenha sido apresentado para cumprimento das obrigações fiscais.
+2 - Para efeitos de revalidação do alvará, o InCI, I. P., recolhe e analisa, por via electrónica, o balanço e a demonstração de resultados referentes ao exercício anterior, nomeadamente através da Informação Empresarial Simplificada, apresentados pela empresa junto da entidade competente, no prazo fixado para o efeito nos termos do calendário fiscal.
 
-3 - Em caso de alteração do calendário fiscal para data posterior a 31 de Julho, o prazo previsto no número anterior será de 10 dias úteis após a nova data fixada.
+3 - (Revogado.)
 
-4 - As empresas que não cumpram o disposto nos n.os 2 e 3 do presente artigo poderão fazê-lo, mediante o pagamento de taxa agravada, até 31 de Dezembro do mesmo ano.
+4 - A revalidação do alvará das empresas que, não havendo cumprido atempadamente as obrigações fiscais a que se reporta o n.º 2, o venham a fazer até 31 de Dezembro, fica sujeita ao pagamento de taxa agravada.
 
-5 - No procedimento da revalidação, as habilitações relativamente às quais se verifique que a empresa não apresenta as condições exigidas para a classificação detida são automaticamente reclassificadas ou canceladas em conformidade com o demonstrado.
+5 - As empresas detentoras de alvará, cuja sede se situe noutro Estado membro da União Europeia, devem apresentar fotocópia, acompanhada de tradução, do balanço e da demonstração de resultados referentes ao exercício anterior, conforme entregue na entidade competente do Estado no qual se situe a sede da empresa, no prazo de 30 dias após solicitação do InCI, I. P.
 
-6 - O disposto no número anterior não obsta a que, em caso de não cumprimento do previsto na alínea e) do n.º 1 do artigo anterior, todas as habilitações detidas pela empresa sejam automaticamente reclassificadas na classe 1.
+6 - No procedimento da revalidação, as habilitações relativamente às quais se verifique que a empresa não apresenta as condições exigidas para a classificação detida são automaticamente reclassificadas ou canceladas em conformidade com o demonstrado.
 
-7 - O não cumprimento do disposto nos n.os 2 a 4 do presente artigo impede a verificação das condições mínimas de permanência, não sendo o alvará revalidado.
+7 - O disposto no número anterior não obsta a que, em caso de não cumprimento do previsto na alínea e) do n.º 1 do artigo anterior, todas as habilitações detidas pela empresa sejam automaticamente reclassificadas na classe 1.
 
-8 - Quando, nos termos do presente artigo, não haja lugar à revalidação do alvará, todas as habilitações são canceladas.
+8 - O não cumprimento do disposto nos n.os 2, 4 e 5 impede a verificação das condições mínimas de permanência, não sendo o alvará revalidado.
 
-9 - As habilitações reclassificadas ou canceladas nos termos do presente artigo não podem ser de novo requeridas antes do dia 1 de Agosto seguinte.
+9 - (Revogado.)
 
-10 - A reclassificação não prejudica a possibilidade de a empresa finalizar as obras que tem em curso, desde que com o acordo dos donos das obras, tendo os mesmos, contudo, em alternativa, o direito à resolução do contrato por impossibilidade culposa da empresa.
+10 - Quando, nos termos do presente artigo, não haja lugar à revalidação do alvará, caducam todas as habilitações no mesmo relacionadas.
 
-11 - O cancelamento parcial ou total das habilitações inibe a empresa de finalizar as obras em curso, com excepção, no primeiro caso, das obras enquadráveis em subcategorias não canceladas, implicando a imediata resolução por impossibilidade culposa da empresa de todos os contratos de empreitada celebrados referentes a obras em curso, sem prejuízo dos efeitos já produzidos.
+11 - A reclassificação não prejudica a possibilidade de a empresa finalizar as obras que tem em curso, desde que com o acordo dos donos das obras, tendo os mesmos, contudo, em alternativa, o direito à resolução do contrato por impossibilidade culposa da empresa.
+
+12 - O cancelamento parcial ou total das habilitações inibe a empresa de finalizar as obras em curso, com excepção, no primeiro caso, das obras enquadráveis em subcategorias não canceladas, implicando a imediata resolução por impossibilidade culposa da empresa de todos os contratos de empreitada celebrados referentes a obras em curso, sem prejuízo dos efeitos já produzidos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 69/2011 - Diário da República n.º 114/2011, Série I de 2011-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2011-670018), em vigor a partir de 2011-07-01

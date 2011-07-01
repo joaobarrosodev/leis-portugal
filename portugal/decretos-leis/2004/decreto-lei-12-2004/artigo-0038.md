@@ -10,8 +10,10 @@ c) Privação do direito de participar em feiras ou mercados;
 
 d) Privação do direito de participar em arrematações ou concursos públicos que tenham por objecto a empreitada ou a concessão de obras públicas e a concessão de serviços públicos.
 
-2 - A aplicação das sanções de suspensão ou interdição implica a entrega imediata do alvará ou título de registo e a invalidade de todas as suas eventuais reproduções, ficando ainda a empresa obrigada a comunicar ao IMOPPI as obras que tem em curso.
+2 - Em caso de aplicação das sanções de suspensão ou de interdição, a empresa fica obrigada a comunicar ao InCI, I. P., as obras que tem em curso, no prazo de 10 dias a contar da data em que a decisão se torne definitiva.
 
 3 - As sanções referidas no n.º 1 têm a duração máxima de dois anos contados a partir da decisão condenatória definitiva.
 
 4 - A empresa sujeita às sanções de suspensão ou interdição deve, para reinício da actividade, cumprir as condições exigidas pelo artigo 11.º do presente diploma.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 69/2011 - Diário da República n.º 114/2011, Série I de 2011-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2011-670018), em vigor a partir de 2011-07-01

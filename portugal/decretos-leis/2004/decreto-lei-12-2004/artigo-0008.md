@@ -1,8 +1,8 @@
 ###### Artigo 8.º — Idoneidade
 
-1 - O empresário em nome individual, as sociedades comerciais e os seus representantes legais devem possuir idoneidade comercial.
+1 - As pessoas singulares ou colectivas, requerentes ou titulares de alvará, bem como os seus representantes legais, devem possuir idoneidade comercial.
 
-2 - Para efeitos do disposto no número anterior, não são considerados comercialmente idóneos os empresários em nome individual e os representantes legais de sociedades comerciais que tenham sido condenados, por decisão transitada em julgado, em pena de prisão não suspensa por qualquer dos seguintes crimes:
+2 - Para efeitos do disposto no número anterior, não são considerados comercialmente idóneos as pessoas singulares e os representantes legais de pessoas colectivas que tenham sido condenados, por decisão transitada em julgado, em pena de prisão, não suspensa, por qualquer dos seguintes crimes:
 
 a) Ameaça, coacção, sequestro, rapto ou escravidão;
 
@@ -36,20 +36,26 @@ p) Crimes relativos a branqueamento de capitais;
 
 q) Crimes tributários.
 
-3 - Para além das situações referidas no número anterior, consideram-se ainda comercialmente não idóneos os empresários em nome individual, as sociedades comerciais e os seus representantes legais relativamente aos quais se verifique qualquer das seguintes situações:
+r) Crime por utilização indevida de trabalho de menor ou crime de desobediência por não cessação da actividade de menor.
 
-a) Proibição legal ou judicial do exercício do comércio e proibição legal, judicial ou administrativa do exercício da actividade da construção, durante o respectivo período de duração;
+3 - Consideram-se, ainda, comercialmente não idóneos, as pessoas singulares e as pessoas colectivas e seus representantes legais, relativamente aos quais se verifique qualquer das seguintes situações:
 
-b) Ter sido objecto da sanção acessória prevista no n.º 1 do artigo 5.º do Decreto-Lei n.º 396/91, de 16 de Outubro, tornada pública nos termos do n.º 2 do mesmo artigo, durante o período de inabilidade legalmente previsto;
+a) Terem sido proibidos do exercício do comércio ou da actividade da construção, durante o período em que a proibição vigore;
 
-c) Ter sido objecto de três decisões condenatórias definitivas pela prática dolosa de ilícitos de mera ordenação social muito graves, previstos no presente diploma;
+b) (Revogada.)
 
-d) Ter sido representante legal de empresa ou empresas de construção que, no exercício das suas funções, no conjunto, tenha ou tenham sido punida ou punidas nos mesmos termos da alínea anterior.
+c) Terem sido objecto de três decisões condenatórias definitivas pela prática dolosa de ilícitos de mera ordenação social muito graves, previstos no presente diploma;
 
-4 - As situações referidas nas alíneas c) e d) do número anterior não relevam após o decurso do prazo de dois anos contados do cumprimento integral das obrigações decorrentes da última decisão aplicada.
+d) (Revogada.)
 
-5 - Deixam de se considerar idóneos:
+4 - Para efeitos do disposto na alínea c) do número anterior consideram-se, cumulativamente, as condenações de pessoa singular, a título individual ou na qualidade de representante legal de pessoa colectiva, e as condenações de pessoa colectiva de que aquela pessoa singular tenha sido representante legal.
 
-a) Os empresários em nome individual e os representantes legais que venham a encontrar-se em qualquer das situações indicadas nos n.os 2 e 3 do presente artigo;
+5 - As situações referidas na alínea c) do n.º 3 não relevam após o decurso do prazo de dois anos contados do cumprimento integral das obrigações decorrentes da última decisão aplicada.
 
-b) As sociedades comerciais que venham a encontrar-se em qualquer das situações indicadas no n.º 3 do presente artigo e aquelas cujos representantes legais sejam considerados não idóneos nos termos do presente artigo e não procedam à sua substituição no prazo máximo de 30 dias a contar do conhecimento da situação.
+6 - Deixam de considerar-se idóneos:
+
+a) As pessoas singulares e os representantes legais de pessoas colectivas que venham a encontrar-se em qualquer das situações indicadas nos n.os 2 e 3;
+
+b) As pessoas colectivas que venham a encontrar-se em qualquer das situações indicadas no n.º 3, bem como aquelas cujos representantes legais sejam considerados não idóneos nos termos do presente artigo e não procedam à respectiva substituição no prazo máximo de 30 dias a contar do conhecimento do facto que determinou a perda de idoneidade.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 69/2011 - Diário da República n.º 114/2011, Série I de 2011-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2011-670018), em vigor a partir de 2011-07-01

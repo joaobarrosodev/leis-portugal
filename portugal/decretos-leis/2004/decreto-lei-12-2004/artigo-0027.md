@@ -2,8 +2,10 @@
 
 1 - Não é permitida a subcontratação total de qualquer obra nem a subcontratação a empresas que não estejam devidamente habilitadas nos termos do presente diploma.
 
-2 - As empresas que não detenham todas as habilitações necessárias para a execução da obra, e por esse facto recorram à subcontratação, aproveitam das habilitações detidas pelas subcontratadas.
+2 - As empresas que não detenham todas as habilitações necessárias para a execução da obra, e que por esse facto recorram à subcontratação, aproveitam das habilitações detidas pelas subcontratadas.
 
-3 - As empresas devem exigir a comprovação das habilitações detidas pelas suas subcontratadas.
+3 - As empresas devem comprovar as habilitações detidas pelas suas subcontratadas mediante consulta na página electrónica do InCI, I. P., acessível através do Portal do Cidadão e do Portal da Empresa e manter o comprovativo da realização dessa diligência.
 
 4 - As empresas devem confirmar as declarações de obra executada ou em curso, a pedido das subcontratadas, em modelos a definir pelo IMOPPI.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 69/2011 - Diário da República n.º 114/2011, Série I de 2011-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2011-670018), em vigor a partir de 2011-07-01

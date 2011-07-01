@@ -8,4 +8,6 @@ b) Desempenhar funções técnicas, a qualquer título, em entidades licenciador
 
 2 - As situações em que ocorra cessação de funções de técnicos ou em que os mesmos passem a estar abrangidos pelas incompatibilidades previstas na alínea b) do número anterior devem ser comunicadas ao IMOPPI no prazo de 15 dias contados da sua verificação e pode ser efectuada quer pela empresa quer pelo técnico, desde que quem comunique comprove perante o IMOPPI que deu conhecimento ao outro.
 
-3 - As empresas que se encontrem com quadro técnico insuficiente face à classificação que detêm, na sequência do previsto no número anterior, devem regularizar a situação no prazo de 22 dias a contar da data da ocorrência.
+3 - As empresas que disponham de número de pessoal técnico insuficiente face à classificação que detêm, na sequência do previsto no número anterior, devem regularizar a situação no prazo de 22 dias a contar da data da ocorrência.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 69/2011 - Diário da República n.º 114/2011, Série I de 2011-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2011-670018), em vigor a partir de 2011-07-01

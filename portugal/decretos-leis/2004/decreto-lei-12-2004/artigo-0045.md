@@ -2,6 +2,16 @@
 
 1 - As coimas aplicadas em processo de contra-ordenação, quando não pagas, são cobradas coercivamente.
 
-2 - As decisões definitivas de aplicação de coimas pela prática de ilícitos de mera ordenação social previstos no artigo 37.º, de aplicação de sanções acessórias previstas no artigo 38.º e da aplicação de medidas cautelares previstas no artigo 41.º são publicitadas no sítio do IMOPPI na Internet.
+2 - São publicitadas na página electrónica do InCI, I. P., acessível através do Portal do Cidadão e do Portal da Empresa, as sanções de natureza contra-ordenacional, bem como as medidas cautelares, aplicadas, no âmbito da actividade regulada, por decisão definitiva.
 
-3 - O presidente do conselho de administração do IMOPPI deve, ainda, determinar a publicação em jornal de difusão nacional, regional ou local das decisões definitivas de aplicação de coimas pela prática dos ilícitos de mera ordenação social muito graves previstos no n.º 2 do artigo 37.º, de aplicação das sanções acessórias previstas nas alíneas a) e b) do n.º 1 do artigo 38.º e da aplicação da medida cautelar prevista na alínea a) do n.º 1 artigo 41.º do presente diploma.
+3 - (Revogado.)
+
+4 - A publicitação das decisões de aplicação de sanções e das medidas cautelares deve ser mantida na página electrónica do InCI, I. P., acessível através do Portal do Cidadão e do Portal da Empresa, até à ocorrência de um dos seguintes factos:
+
+a) Nas sanções aplicadas, a título principal, em processo de contra-ordenação, o decurso de dois anos contados da definitividade ou do trânsito em julgado da decisão que as aplicou;
+
+b) Nas sanções acessórias, o decurso do prazo da duração das mesmas;
+
+c) Nas medidas cautelares, o decurso do prazo de duração das mesmas ou o seu levantamento ou revogação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 69/2011 - Diário da República n.º 114/2011, Série I de 2011-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2011-670018), em vigor a partir de 2011-07-01

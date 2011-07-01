@@ -1,4 +1,4 @@
-###### Artigo 25.º — Deveres para com o IMOPPI
+###### Artigo 25.º — Deveres para com o InCI, I. P.
 
 1 - As empresas são obrigadas a comunicar ao IMOPPI, no prazo de 22 dias:
 
@@ -8,9 +8,11 @@ b) As alterações à denominação e sede, assim como a nomeação ou demissão
 
 c) As alterações da firma comercial e do domicílio fiscal, quando se trate de empresários em nome individual;
 
-d) Os processos de recuperação ou de falência de que sejam objecto, a contar da data do conhecimento;
+d) Os processos de insolvência de que sejam objecto, a contar da data do conhecimento;
 
 e) A cessação da respectiva actividade.
+
+f) A criação de sucursais, agências, estabelecimentos, locais de atendimento ou outras formas de representação comercial de empresa, cuja actividade se encontre sujeita ao regime de autorização previsto no presente diploma.
 
 2 - As empresas são também obrigadas perante o IMOPPI, no prazo de 22 dias, a:
 
@@ -19,3 +21,5 @@ a) Enviar cópias das sentenças ou das decisões que ponham termo a processos e
 b) Prestar todas as informações relacionadas com a sua actividade, no âmbito do presente diploma, e disponibilizar toda a documentação a ela referente, quando solicitado.
 
 3 - As empresas são ainda obrigadas a facultar ao IMOPPI, no exercício da sua competência de inspecção, o acesso às instalações e estaleiros, bem como a toda a informação e documentação relacionada com a actividade.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 69/2011 - Diário da República n.º 114/2011, Série I de 2011-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2011-670018), em vigor a partir de 2011-07-01

@@ -18,6 +18,8 @@
 
 [Artigo 6.º — Título de registo](artigo-0006.md)
 
+[Artigo 6.º-A — Prestadores estabelecidos noutros Estados membros da União Europeia](artigo-0006-a.md)
+
 #### Secção II — Dos alvarás
 
 [Artigo 7.º — Requisitos de ingresso e permanência](artigo-0007.md)
@@ -60,19 +62,21 @@
 
 [Artigo 22.º — Tramitação](artigo-0022.md)
 
+[Artigo 22.º-A — Pedido de título de registo e de alvará de classe 1](artigo-0022-a.md)
+
 [Artigo 23.º — Informações sobre as empresas](artigo-0023.md)
 
 ### Capítulo IV — Do exercício da actividade
 
 [Artigo 24.º — Deveres no exercício da actividade](artigo-0024.md)
 
-[Artigo 25.º — Deveres para com o IMOPPI](artigo-0025.md)
+[Artigo 25.º — Deveres para com o InCI, I. P.](artigo-0025.md)
 
 [Artigo 26.º — Consórcios e agrupamentos de empresas](artigo-0026.md)
 
 [Artigo 27.º — Subcontratação](artigo-0027.md)
 
-[Artigo 28.º — Morte, interdição, inabilitação e falência](artigo-0028.md)
+[Artigo 28.º — Morte, interdição, inabilitação e insolvência](artigo-0028.md)
 
 ### Capítulo V — Do contrato de empreitada de obra particular
 
@@ -123,6 +127,8 @@
 ### Capítulo VIII — Das taxas
 
 [Artigo 49.º — Taxas](artigo-0049.md)
+
+[Artigo 49.º-A — Modelos](artigo-0049-a.md)
 
 [Artigo 50.º — Cobrança coerciva](artigo-0050.md)
 

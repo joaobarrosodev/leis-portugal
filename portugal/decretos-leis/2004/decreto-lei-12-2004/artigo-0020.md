@@ -1,18 +1,18 @@
 ###### Artigo 20.º — Reavaliação
 
-1 - A reavaliação consiste na apreciação da situação global da empresa, em função da idoneidade, da capacidade técnica e da capacidade económica e financeira, e tem em conta todos os elementos que o IMOPPI possa vir a obter com interesse para o efeito.
+1 - A reavaliação consiste na apreciação da situação global da empresa, em função da idoneidade, da capacidade técnica e da capacidade económica e financeira, e tem em conta todos os elementos que o InCI, I. P., possa vir a obter com interesse para o efeito.
 
 2 - As empresas podem ser sujeitas a reavaliação:
 
-a) Aquando deixem de ser consideradas idóneas nos termos do artigo 8.º do presente diploma;
+a) Quando deixarem de ser consideradas idóneas nos termos do artigo 8.º;
 
 b) Quando o capital próprio, em qualquer dos exercícios, seja negativo;
 
 c) Na sequência de acção de inspecção;
 
-d) Quando sejam objecto de processos de recuperação ou de falência;
+d) Quando sejam objecto de processo de insolvência;
 
-e) Na sequência de escolha aleatória, depois de ouvida a Comissão de Classificação de Empresas de Obras Públicas e Particulares;
+e) (Revogada.)
 
 f) Quando qualquer outra circunstância o aconselhe ou o IMOPPI o entenda.
 
@@ -26,4 +26,18 @@ f) Quando qualquer outra circunstância o aconselhe ou o IMOPPI o entenda.
 
 7 - O cancelamento parcial ou total das habilitações inibe a empresa de finalizar as obras em curso, com excepção, no primeiro caso, das obras enquadráveis em subcategorias não canceladas, implicando a imediata resolução por impossibilidade culposa da empresa de todos os contratos de empreitada celebrados referentes a obras em curso, sem prejuízo dos efeitos já produzidos.
 
-8 - Em caso de reclassificação ou cancelamento parcial ou total das habilitações, a empresa deve entregar o alvará no IMOPPI no prazo máximo de oito dias contados da data da notificação da decisão, findo o qual o alvará será apreendido pelas autoridades competentes.
+8 - (Revogado.)
+
+9 - Enquanto decorrer um procedimento de reavaliação suspendem-se pelo período máximo de nove meses a contar da notificação à empresa da instauração do mesmo:
+
+a) Os eventuais procedimentos de reclassificação que estiverem em curso ou que venham a ser requeridos pela empresa e em que não seja exclusivamente requerido o cancelamento de habilitações ou a diminuição da respectiva classe, salvo decisão fundamentada em contrário;
+
+b) O procedimento de revalidação que esteja em curso ou que venha a ser requerido pela empresa, devendo, caso entretanto seja proferida decisão no procedimento de reavaliação, ser na mesma conjuntamente apreciado o cumprimento, pela empresa, das condições previstas no artigo 18.º
+
+10 - A suspensão do procedimento de revalidação prevista na alínea b) do número anterior não prejudica a manutenção da obrigação de cumprimento do disposto nos n.os 2, 4 e 5 do artigo anterior.
+
+11 - A suspensão do procedimento de revalidação prevista na alínea b) do n.º 9, quando tenha sido declarada a insolvência da empresa sujeita a reavaliação, pode ser prorrogada por um período máximo de nove meses, por decisão fundamentada do conselho directivo do InCI, I. P., e desde que a empresa tenha comprovado, à data dessa decisão e em sede do procedimento de reavaliação, os requisitos de idoneidade e de capacidade técnica adequada à habilitação de que é detentora.
+
+12 - Enquanto durar a suspensão prevista nos números anteriores, mantém-se em vigor o alvará de que a empresa for detentora à data da notificação da instauração do procedimento de reavaliação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 69/2011 - Diário da República n.º 114/2011, Série I de 2011-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2011-670018), em vigor a partir de 2011-07-01
