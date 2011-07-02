@@ -12,7 +12,7 @@ d) Subsídios sociais no âmbito da parentalidade.
 
 2 - As regras previstas no presente decreto-lei são ainda aplicáveis aos seguintes apoios sociais ou subsídios, quando sujeitos a condição de recursos:
 
-a) Apoios no âmbito da acção social escolar e da acção social no ensino superior público e não público;
+a) (Eliminada);
 
 b) Comparticipação de medicamentos e pagamento de taxas moderadoras;
 
@@ -35,3 +35,5 @@ c) Decreto-Lei n.º 176/2003, de 2 de Agosto, alterado pelos Decretos-Leis n.os 
 d) Decreto-Lei n.º 283/2003, de 8 de Novembro, alterado pelo Decreto-Lei n.º 42/2006, de 23 de Fevereiro;
 
 e) Decreto-Lei n.º 91/2009, de 9 de Abril.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 15/2011 - Diário da República n.º 85/2011, Série I de 2011-05-03](https://diariodarepublica.pt/dr/detalhe/lei/15-2011-287076), em vigor a partir de 2011-07-02, produz efeitos a partir de 2011-07-02
