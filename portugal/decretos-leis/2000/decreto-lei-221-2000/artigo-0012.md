@@ -4,4 +4,6 @@
 
 2 - Na falta de estipulação em contrário, presume-se a sujeição à lei portuguesa quando a liquidação financeira tenha lugar em Portugal.
 
-3 - Sem prejuízo de regras especiais sobre a lei aplicável aos direitos dos titulares de garantias constituídas por valores mobiliários ou direitos sobre valores mobiliários, a lei portuguesa, quando aplicável, regula todos os direitos e obrigações decorrentes da participação no sistema, mesmo em caso de abertura de um processo de falência ou equivalente.
+3 - Sem prejuízo de regras especiais sobre a lei aplicável aos direitos dos titulares de garantias constituídas por valores mobiliários ou direitos sobre valores mobiliários, a lei portuguesa, quando aplicável, regula todos os direitos e obrigações decorrentes da participação no sistema, mesmo em caso de abertura de um processo de insolvência.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 85/2011 - Diário da República n.º 123/2011, Série I de 2011-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2011-670530), em vigor a partir de 2011-07-04

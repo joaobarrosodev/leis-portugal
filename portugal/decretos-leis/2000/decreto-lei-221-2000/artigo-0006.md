@@ -1,3 +1,17 @@
 ###### Artigo 6.º — Garantias
 
-As garantias constituídas no quadro de um sistema em favor de um participante ou de um banco integrante do sistema europeu de bancos centrais não são afectadas pela abertura do processo de falência e podem ser executadas pelos respectivos titulares, revertendo apenas para a massa falida o saldo remanescente.
+1 - As garantias constituídas no quadro de um sistema ou de um sistema interoperável em favor de um participante ou de um banco central integrante do sistema europeu de bancos centrais não são afectadas pela abertura de um processo de insolvência contra:
+
+a) Um participante;
+
+b) Um operador de um sistema interoperável que não seja participante;
+
+c) Uma contraparte de um banco central integrante de um sistema europeu de bancos centrais;
+
+d) Qualquer terceiro que tenha constituído as garantias.
+
+2 - As garantias referidas no número anterior podem ser executadas pelos respectivos titulares, revertendo o saldo remanescente para a massa falida.
+
+3 - Para os efeitos do presente diploma, considera-se garantia qualquer activo susceptível de execução, incluindo as garantias financeiras previstas no Decreto-Lei n.º 105/2004, de 8 de Maio, objecto de uma relação jurídica, nomeadamente de penhor ou de reporte, com o objectivo de tornar mais segura a posição jurídica dos participantes e dos bancos integrantes do sistema europeu de bancos centrais.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 85/2011 - Diário da República n.º 123/2011, Série I de 2011-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2011-670530), em vigor a partir de 2011-07-04
