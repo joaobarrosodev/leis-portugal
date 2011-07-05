@@ -25,7 +25,7 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32009D0870) ————— |  |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | München | DE MUC 4 | A |  | HC(2), NHC(2) | O |
-| Rostock | DE RSK 1 | P |  | HC, NHC | U, E, O |
+| [▼M6](http://publications.europa.eu/resource/celex/32011D0394) ————— |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32009D0870) ————— |  |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Schönefeld | DE SXF 4 | A |  | HC(2), NHC(2) | U, E, O |

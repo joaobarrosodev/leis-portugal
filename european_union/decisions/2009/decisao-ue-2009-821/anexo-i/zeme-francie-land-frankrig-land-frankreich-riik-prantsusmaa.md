@@ -6,8 +6,9 @@
 | Bordeaux | FR BOD 1 | P |  | HC-NT |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32011D0093) ————— |  |  |  |  |  |
 | [▼M3](http://publications.europa.eu/resource/celex/32010D0277) ————— |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32011D0394) |  |  |  |  |  |
+| Brest | FR BES 1 | P |  | HC(1)(2), NHC |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
-| Brest | FR BES 1 | P |  | HC-T(FR)(1), NHC-T(FR) |  |
 | Châteauroux-Déols | FR CHR 4 | A |  | HC-T(2) |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32009D0870) ————— |  |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |

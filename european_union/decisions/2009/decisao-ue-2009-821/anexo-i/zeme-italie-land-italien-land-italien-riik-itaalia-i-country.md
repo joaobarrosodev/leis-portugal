@@ -7,7 +7,9 @@
 | Garbage | NHC |  |  |  |  |
 | Bari | IT BRI 1 | P |  | HC, NHC-NT |  |
 | Bergamo | IT BGO 4 | A |  | HC, NHC |  |
-| Bologna-Borgo Panigale | IT BLQ 4 | A |  | HC(2), NHC(2) | O |
+| [▼M6](http://publications.europa.eu/resource/celex/32011D0394) |  |  |  |  |  |
+| Bologna-Borgo Panigale | IT BLQ 4 | A |  | HC(2), NHC(2) | O(14) |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Brescia Montichiari | IT MCH 4 | A |  | HC(2), NHC(2) |  |
 | Brindisi | IT BDS 1 | P |  | HC |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32009D0870) |  |  |  |  |  |
@@ -35,9 +37,7 @@
 | Napoli | IT NAP 1 | P | Molo Bausan | HC, NHC-NT |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Napoli | IT NAP 4 | A |  | HC, NHC-NT |  |
-| Olbia | IT OLB 1 | P |  | HC-T(FR)(3) |  |
-| [▼M3](http://publications.europa.eu/resource/celex/32010D0277) |  |  |  |  |  |
-| Palermo (*) | IT PMO 4 | A |  | HC-T (*) |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32011D0394) ————— |  |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Palermo | IT PMO 1 | P |  | HC |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32010D0617) |  |  |  |  |  |
@@ -45,16 +45,12 @@
 | TCR | HC-T(FR)(2), HC-NT(2), NHC-NT(2) |  |  |  |  |
 | Setramar | NHC-NT(4) |  |  |  |  |
 | Docks Cereali(*) | NHC-NT(*) |  |  |  |  |
-| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
-| Reggio Calabria (*) | IT REG 1 | P |  | HC (*), NHC (*) |  |
-| [▼M3](http://publications.europa.eu/resource/celex/32010D0277) |  |  |  |  |  |
-| Reggio Calabria (*) | IT REG 4 | A |  | HC (*), NHC (*) |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32011D0394) ————— |  |  |  |  |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32010D0617) |  |  |  |  |  |
 | Roma-Fiumicino | IT FCO 4 | A | Nuova Alitalia | HC(2), NHC-NT(2) | O(14) |
 | Argol S.P.A. | HC, NHC |  |  |  |  |
 | Isola Veterinaria ADR |  | U, E, O |  |  |  |
-| [▼M3](http://publications.europa.eu/resource/celex/32010D0277) |  |  |  |  |  |
-| Rimini (*) | IT RMI 4 | A |  | HC(2) (*), NHC(2) (*) |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32011D0394) ————— |  |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Salerno | IT SAL 1 | P |  | HC, NHC |  |
 | Taranto | IT TAR 1 | P |  | HC, NHC |  |

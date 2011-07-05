@@ -12,11 +12,13 @@
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Lisboa | PT LIS 1 | P | Liscont | HC(2), NHC |  |
 | Xabregas | HC, NHC-T(FR), NHC-NT |  |  |  |  |
-| Peniche | PT PEN 1 | P |  | HC-T(FR)(3) |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32011D0394) ————— |  |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Ponta Delgada (Açores) | PT PDL 4 | A |  | NHC-NT |  |
 | Ponta Delgada (Açores) | PT PDL 1 | P |  | HC-T(FR)(3), NHC-T(FR)(3) |  |
 | Porto | PT OPO 4 | A |  | HC-T(2), NHC-NT(2) | O |
 | Porto | PT OPO 1 | P |  | HC(2), NHC-NT |  |
-| Setúbal | PT SET 1 | P |  | HC(2), NHC |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32011D0394) ————— |  |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Sines | PT SIE 1 | P |  | HC(2), NHC |  |
 | Viana do Castelo | PT VDC 1 | P |  | HC-T(FR)(3) |  |

@@ -2,7 +2,9 @@
 
 | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- |
-| Budapest-Ferihegy | HU BUD 4 | A |  | HC(2), NHC-T(CH)(2), NHC-NT | O |
+| [▼M6](http://publications.europa.eu/resource/celex/32011D0394) |  |  |  |  |  |
+| Budapest-Liszt Ferenc Nemzetközi Repülőtér | HU BUD 4 | A |  | HC(2), NHC-T(CH)(2), NHC-NT(2) | O |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Eperjeske | HU EPE 2 | F |  | HC-T(CH)(2), HC-NT(2), NHC-T(CH)(2), NHC-NT(2) |  |
 | Gyékényes | HU GYE 2 | F |  | HC(2), NHC(2) |  |
 | Kelebia | HU KEL 2 | F |  | HC-T(CH)(2), HC-NT(2), NHC-T(CH)(2), NHC-NT(2) |  |

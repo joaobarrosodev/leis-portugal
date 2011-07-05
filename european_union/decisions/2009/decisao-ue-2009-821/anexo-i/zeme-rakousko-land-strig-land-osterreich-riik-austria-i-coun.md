@@ -2,5 +2,7 @@
 
 | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- |
-| Linz | AT LNZ 4 | A |  | HC(2), NHC(2) | O, E, U(8) |
+| [▼M6](http://publications.europa.eu/resource/celex/32011D0394) |  |  |  |  |  |
+| Linz | AT LNZ 4 | A |  | HC(2), NHC(2) | U, E, O |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Wien–Schwechat | AT VIE 4 | A |  | HC(2), NHC(2) | O |

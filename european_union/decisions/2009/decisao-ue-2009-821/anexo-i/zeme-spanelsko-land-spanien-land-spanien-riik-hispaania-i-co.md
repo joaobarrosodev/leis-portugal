@@ -8,8 +8,8 @@
 | Animales |  | U, E, O |  |  |  |
 | Alicante | ES ALC 4 | A |  | HC(2), NHC(2) | O |
 | Alicante | ES ALC 1 | P |  | HC, NHC-NT |  |
-| [▼M3](http://publications.europa.eu/resource/celex/32010D0277) |  |  |  |  |  |
-| Almeria (*) | ES LEI 4 | A |  | HC(2) (*), NHC(2) (*) | O (*) |
+| [▼M6](http://publications.europa.eu/resource/celex/32011D0394) |  |  |  |  |  |
+| Almería | ES LEI 4 | A |  | HC(2), NHC(2) | O |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Almería | ES LEI 1 | P |  | HC, NHC-NT |  |
 | [▼M3](http://publications.europa.eu/resource/celex/32010D0277) |  |  |  |  |  |
@@ -64,14 +64,15 @@
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Valencia | ES VLC 1 | P |  | HC, NHC |  |
 | Vigo | ES VGO 4 | A |  | HC(2), NHC(2) |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32011D0394) |  |  |  |  |  |
 | Vigo | ES VGO 1 | P | T.C. Guixar | HC, NHC-T(FR), NHC-NT |  |
-| Pantalan 3 | HC-T(FR)(2)(3) |  |  |  |  |
 | Frioya | HC-T(FR)(2)(3) |  |  |  |  |
 | Frigalsa | HC-T(FR)(2)(3) |  |  |  |  |
 | Pescanova | HC-T(FR)(2)(3) |  |  |  |  |
-| Vieirasa | HC-T(FR)(3) |  |  |  |  |
+| Puerto Vieira | HC-T(FR)(3) |  |  |  |  |
 | Fandicosta | HC-T(FR)(2)(3) |  |  |  |  |
 | Frig. Morrazo | HC-T(FR)(3) |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Vilagarcía–Ribeira–Caramiñal | ES RIB 1 | P | Vilagarcía | HC(2), NHC(2)(11) |  |
 | Ribeira | HC |  |  |  |  |
 | Caramiñal | HC |  |  |  |  |
