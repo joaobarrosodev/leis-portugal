@@ -1,5 +1,13 @@
-#### ÖSTERREICH
+### ÖSTERREICH
 
-— Das Konkursverfahren
+— Das Konkursverfahren (Insolvenzverfahren)
 
-— Das Ausgleichsverfahren
+— Das Sanierungsverfahren ohne Eigenverwaltung (Insolvenzverfahren)
+
+— Das Sanierungsverfahren mit Eigenverwaltung (Insolvenzverfahren)
+
+— Das Schuldenregulierungsverfahren
+
+— Das Abschöpfungsverfahren
+
+— Das Ausgleichsverfahren;

@@ -1,5 +1,5 @@
-#### LATVIJA
+### LATVIJA
 
-— Bankrota procedūra juridiskās personas maksātnespējas procesā
+— Juridiskās personas maksātnespējas process
 
-— Bankrota procedūra fizikās personas maksātnespējas procesā
+— Fiziskās personas maksātnespējas process

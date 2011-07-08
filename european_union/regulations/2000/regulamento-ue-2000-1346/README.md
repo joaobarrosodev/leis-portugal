@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-01-01 | REGULAMENTO (CE) N. o 681/2007 |
 | 2008-08-09 | REGULAMENTO (CE) N. o 788/2008 |
 | 2010-04-02 | REGULAMENTO DE EXECUÇÃO (UE) N. o 210/2010 |
+| 2011-07-08 | REGULAMENTO DE EXECUÇÃO (UE) N. o 583/2011 |

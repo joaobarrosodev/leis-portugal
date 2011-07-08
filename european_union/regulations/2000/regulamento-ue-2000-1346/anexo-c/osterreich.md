@@ -1,13 +1,19 @@
-#### ÖSTERREICH
+### ÖSTERREICH
 
 — Masseverwalter
 
+— Sanierungsverwalter
+
 — Ausgleichsverwalter
+
+— Besonderer Verwalter
+
+— Einstweiliger Verwalter
 
 — Sachwalter
 
 — Treuhänder
 
-— Besondere Verwalter
+— Insolvenzgericht
 
 — Konkursgericht

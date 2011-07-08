@@ -1,3 +1,3 @@
-#### ÖSTERREICH
+### ÖSTERREICH
 
-–– Das Konkursverfahren
+— Das Konkursverfahren (Insolvenzverfahren)

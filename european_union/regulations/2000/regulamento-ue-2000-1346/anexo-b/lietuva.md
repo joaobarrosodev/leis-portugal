@@ -1,5 +1,5 @@
-#### LIETUVA
+### LIETUVA
 
-— Imonės bankroto byla
+— Įmonės bankroto byla
 
-— Imonės bankroto procesas ne teismo tvarka
+— Įmonės bankroto procesas ne teismo tvarka

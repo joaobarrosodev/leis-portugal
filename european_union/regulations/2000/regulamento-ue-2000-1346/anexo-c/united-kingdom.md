@@ -1,10 +1,10 @@
-#### UNITED KINGDOM
+### UNITED KINGDOM
 
 — Liquidator
 
 — Supervisor of a voluntary arrangement
 
-— Administrator
+— Administrador
 
 — Official Receiver
 
@@ -12,6 +12,6 @@
 
 — Provisional Liquidator
 
-— Judicial factor
+— Judicial factor.
 
 ---
