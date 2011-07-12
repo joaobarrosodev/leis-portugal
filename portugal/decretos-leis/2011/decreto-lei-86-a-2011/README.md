@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 86-A/2011
+
+Aprova a Lei Orgânica do XIX Governo Constitucional
+
+- Identificador: `pt:dre:622306:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-63958036)
+- Registo no leis-portugal: `data/portugal/decretos-leis/2011/decreto-lei-86-a-2011.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2011-07-12 | Decreto-Lei n.º 86-A/2011 |
