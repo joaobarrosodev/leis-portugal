@@ -436,6 +436,9 @@
 | Inositol | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Iodo e compostos inorgânicos iodados incluindo: - iodeto de sódio e potássio - iodato de sódio e potássio - iodóforos, incluindo polivinilpirrolidona iodada | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Isobutano | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
+| [▼M6](http://publications.europa.eu/resource/celex/32011R0363) |  |  |  |  |  |  |
+| Isoeugenol | Isoeugenol | Peixes de barbatana | 6 000 μg/kg | Músculo e pele em proporções naturais | Não aplicável | Agentes activos a nível do sistema nervoso/Agentes activos a nível do sistema nervoso central |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Isoflurano | NÃO SE APLICA | Equídeos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso como anestésico | NENHUMA ENTRADA |
 | Isoleucina | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Isopropanol | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
@@ -503,8 +506,10 @@
 | Migliol | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | *Millefolii herba* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Monensina | Monensina A | Bovinos | 2 μg/kg 10 μg/kg 30 μg/kg 2 μg/kg 2 μg/kg | Músculo Tecido adiposo Fígado Rim Leite | NENHUMA ENTRADA | Agentes anti-infecciosos/antibióticos |
+| [▼M5](http://publications.europa.eu/resource/celex/32011R0362) |  |  |  |  |  |  |
 | Monepantel | Monepantel-sulfona | Ovinos | 700 μg/kg 7 000 μg/kg 5 000 μg/kg 2 000 μg/kg | Músculo Tecido adiposo Fígado Rim | Não utilizar em animais produtores de leite para consumo humano | Agentes antiparasitários/Agentes activos contra os endoparasitas |
-| Caprinos | 700 μg/kg 7 000 μg/kg 5 000 μg/kg 2 000 μg/kg | Músculo Tecido adiposo Fígado Rim | O limite máximo de resíduos provisório expira em 1 de Janeiro de 2011. Não utilizar em animais produtores de leite para consumo humano. |  |  |  |
+| Caprinos | 700 μg/kg 7 000 μg/kg 5 000 μg/kg 2 000 μg/kg | Músculo Tecido adiposo Fígado Rim | Os LMR provisórios expiram em 1 de Janeiro de 2012. Não utilizar em animais produtores de leite para consumo humano. | Agentes antiparasitários/Agentes activos contra os endoparasitas |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Monoestearato de alumínio | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Monooleato e trioleato de polioxietileno sorbitano | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Monotioglicerol | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
@@ -550,7 +555,7 @@
 | Óxido de magnésio | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Óxido de manganês | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso oral | NENHUMA ENTRADA |
 | Óxido de zinco | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
-| Oxitetraciclina | Soma do princípio activo e do seu 4-epímero | Todas as espécies destinadas à produção de alimentos | 100 μg/kg 300 μg/kg 600 μg/kg 100 μg/kg 200 μg/kg | Músculo Fígado Rim Leite Ovos | No tocante aos peixes de barbatana, o LMR para músculo refere-se a «músculo e pele em proporções naturais». Os LMR para o tecido adiposo, fígado e rim não se aplicam aos peixes de barbatana. | Agentes anti-infecciosos/antibióticos |
+| Oxitetraciclina | Soma do princípio activo e do seu 4-epímero | Todas as espécies destinadas à produção de alimentos | 100 μg/kg 300 μg/kg 600 μg/kg 100 μg/kg 200 μg/kg | Músculo Fígado Rim Leite Ovos | No tocante aos peixes de barbatana, o LMR para músculo refere-se a «músculo e pele em proporções naturais». [**►C1**](http://publications.europa.eu/resource/celex/32010R0037R%2801%29) Os LMR para fígado e rim não se aplicam aos peixes de barbatana. **◄** | Agentes anti-infecciosos/antibióticos |
 | Oxitocina | NÃO SE APLICA | Todos os mamíferos destinados à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Pancreatina | NÃO SE APLICA | Todos os mamíferos destinados à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso tópico | NENHUMA ENTRADA |
 | Pantotenato de cálcio | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
