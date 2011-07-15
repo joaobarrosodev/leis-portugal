@@ -38,22 +38,28 @@
 
 [Artigo 18.º — Entrada em vigor](artigo-0018.md)
 
+[ANEXO I](anexo-i/anexo.md)
+
+## ANEXO II
+
+[Alterações à Directiva 2007/46/CE](anexo-ii/alteracoes-a-directiva-2007-46-ce.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/c59784d8-bacd-4a23-8491-9682e6696ce9.0019.02/DOC_1#ntc1-L_2009188PT.01000101-E0001) [JO C 211 de 19.8.2008, p. 12](http://publications.europa.eu/resource/oj/JOC_2008_211_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/8c6b1090-9839-4786-9731-454997cd0611.0018.03/DOC_1#src.E0001)) JO C 211 de 19.8.2008, p. 12.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/c59784d8-bacd-4a23-8491-9682e6696ce9.0019.02/DOC_1#ntc2-L_2009188PT.01000101-E0002) Parecer do Parlamento Europeu de 16 de Dezembro de 2008 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 8 de Junho de 2009.
+> ([^2^](http://publications.europa.eu/resource/cellar/8c6b1090-9839-4786-9731-454997cd0611.0018.03/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 16 de Dezembro de 2008 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 8 de Junho de 2009.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/c59784d8-bacd-4a23-8491-9682e6696ce9.0019.02/DOC_1#ntc3-L_2009188PT.01000101-E0003) [JO L 263 de 9.10.2007, p. 1](http://publications.europa.eu/resource/oj/JOL_2007_263_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/8c6b1090-9839-4786-9731-454997cd0611.0018.03/DOC_1#src.E0003)) JO L 263 de 9.10.2007, p. 1.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/c59784d8-bacd-4a23-8491-9682e6696ce9.0019.02/DOC_1#ntc4-L_2009188PT.01000101-E0004) [JO L 242 de 10.9.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_242_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/8c6b1090-9839-4786-9731-454997cd0611.0018.03/DOC_1#src.E0004)) JO L 242 de 10.9.2002, p. 1.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/c59784d8-bacd-4a23-8491-9682e6696ce9.0019.02/DOC_1#ntc5-L_2009188PT.01000101-E0005) [JO L 375 de 31.12.1980, p. 46](http://publications.europa.eu/resource/oj/JOL_1980_375_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/8c6b1090-9839-4786-9731-454997cd0611.0018.03/DOC_1#src.E0005)) JO L 375 de 31.12.1980, p. 46.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/c59784d8-bacd-4a23-8491-9682e6696ce9.0019.02/DOC_1#ntc6-L_2009188PT.01000101-E0006) [JO L 171 de 29.6.2007, p. 1](http://publications.europa.eu/resource/oj/JOL_2007_171_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/8c6b1090-9839-4786-9731-454997cd0611.0018.03/DOC_1#src.E0006)) JO L 171 de 29.6.2007, p. 1.
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/c59784d8-bacd-4a23-8491-9682e6696ce9.0019.02/DOC_1#ntc7-L_2009188PT.01000101-E0007) Directiva 2005/55/CE do Parlamento Europeu e do Conselho, de 28 de Setembro de 2005, relativa à aproximação das legislações dos Estados-Membros respeitantes às medidas a tomar contra a emissão de gases e partículas poluentes provenientes dos motores de ignição por compressão utilizados em veículos e a emissão de gases poluentes provenientes dos motores de ignição comandada alimentados a gás natural ou a gás de petróleo liquefeito utilizados em veículo ([JO L 275 de 20.10.2005, p. 1](http://publications.europa.eu/resource/oj/JOL_2005_275_R_TOC)).
+> ([^7^](http://publications.europa.eu/resource/cellar/8c6b1090-9839-4786-9731-454997cd0611.0018.03/DOC_1#src.E0007)) Directiva 2005/55/CE do Parlamento Europeu e do Conselho, de 28 de Setembro de 2005, relativa à aproximação das legislações dos Estados-Membros respeitantes às medidas a tomar contra a emissão de gases e partículas poluentes provenientes dos motores de ignição por compressão utilizados em veículos e a emissão de gases poluentes provenientes dos motores de ignição comandada alimentados a gás natural ou a gás de petróleo liquefeito utilizados em veículo (JO L 275 de 20.10.2005, p. 1).
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/c59784d8-bacd-4a23-8491-9682e6696ce9.0019.02/DOC_1#ntc8-L_2009188PT.01000101-E0008) Directiva 2005/78/CE da Comissão, de 14 de Novembro de 2005, que aplica a Directiva 2005/55/CE e altera os seus anexos I, II, III, IV e VI ([JO L 313 de 29.11.2005, p. 1](http://publications.europa.eu/resource/oj/JOL_2005_313_R_TOC)).
+> ([^8^](http://publications.europa.eu/resource/cellar/8c6b1090-9839-4786-9731-454997cd0611.0018.03/DOC_1#src.E0008)) Directiva 2005/78/CE da Comissão, de 14 de Novembro de 2005, que aplica a Directiva 2005/55/CE e altera os seus anexos I, II, III, IV e VI (JO L 313 de 29.11.2005, p. 1).
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/c59784d8-bacd-4a23-8491-9682e6696ce9.0019.02/DOC_1#ntc9-L_2009188PT.01000101-E0009) [JO L 184 de 17.7.1999, p. 23](http://publications.europa.eu/resource/oj/JOL_1999_184_R_TOC).
+> ([^9^](http://publications.europa.eu/resource/cellar/8c6b1090-9839-4786-9731-454997cd0611.0018.03/DOC_1#src.E0009)) JO L 184 de 17.7.1999, p. 23.
