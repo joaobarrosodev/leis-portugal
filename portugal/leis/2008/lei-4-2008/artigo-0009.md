@@ -6,7 +6,7 @@
 
 3 - A outorga de poderes de representação ao chefe do grupo, para os efeitos previstos no número anterior, carece de forma escrita.
 
-4 - O contrato de trabalho com pluralidade de trabalhadores pode ser celebrado por tempo indeterminado, a termo certo ou incerto ou em regime de intermitência.
+4 - O contrato de trabalho com pluralidade de trabalhadores pode ser celebrado por tempo indeterminado, com ou sem regime de intermitência, e a termo resolutivo, certo ou incerto.
 
 5 - Da celebração do contrato de trabalho em grupo decorrem tantos vínculos laborais quantos os trabalhadores que integram o grupo.
 
@@ -15,3 +15,5 @@
 7 - A impossibilidade de prestação da actividade artística por um dos elementos contratados não implica a extinção do contrato de trabalho com os demais, salvo quando tal situação impossibilite a continuação da actividade.
 
 8 - Nas situações em que o contrato de trabalho seja outorgado através de representante comum, fica o empregador obrigado a entregar a cada um dos trabalhadores cópia do contrato.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 28/2011 - Diário da República n.º 115/2011, Série I de 2011-06-16](https://diariodarepublica.pt/dr/detalhe/lei/28-2011-670003), em vigor a partir de 2011-07-16

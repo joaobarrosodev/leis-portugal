@@ -9,3 +9,5 @@
 4 - A caducidade a que se refere o número anterior confere o direito à compensação prevista no artigo 401.º do Código do Trabalho, salvo se o trabalhador recusar injustificadamente a reclassificação.
 
 5 - Quando existam regimes especiais de segurança social, a caducidade do contrato de trabalho nos termos dos números anteriores não prejudica a aplicação desses regimes, tendo os trabalhadores direito à reforma por velhice logo que estejam preenchidos os respectivos requisitos.
+
+> Alterado pelo/a [Lei n.º 28/2011 - Diário da República n.º 115/2011, Série I de 2011-06-16](https://diariodarepublica.pt/dr/detalhe/lei/28-2011-670003)

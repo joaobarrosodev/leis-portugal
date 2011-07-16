@@ -14,4 +14,6 @@ d) Data de início do trabalho.
 
 3 - Em caso de violação do disposto em qualquer dos números anteriores, o contrato considera-se celebrado pelo prazo de seis meses, contando-se nesse prazo a duração de contratos anteriores celebrados ao abrigo dos mesmos preceitos.
 
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 28/2011 - Diário da República n.º 115/2011, Série I de 2011-06-16](https://diariodarepublica.pt/dr/detalhe/lei/28-2011-670003), em vigor a partir de 2011-07-16
+
 > Aditado pelo/a Artigo 36.º do/a [Lei n.º 105/2009 - Diário da República n.º 178/2009, Série I de 2009-09-14](https://diariodarepublica.pt/dr/detalhe/lei/105-2009-489755), em vigor a partir de 2009-09-15
