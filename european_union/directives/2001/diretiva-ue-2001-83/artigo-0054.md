@@ -28,4 +28,10 @@ l) O número da autorização de introdução no mercado;
 
 m) O número do lote de fabrico;
 
-n) A indicação de utilização para os medicamentos não sujeitos a receita médica.
+n) A indicação de utilização para os medicamentos não sujeitos a receita médica;
+
+o) Em relação aos medicamentos que não sejam os medicamentos radiofarmacêuticos referidos no n.º 1 do artigo 54.º-A, os dispositivos de segurança que permitem aos distribuidores por grosso e às pessoas autorizadas ou habilitadas a dispensar medicamentos ao público:
+
+— verificar a autenticidade do medicamento, e
+
+— identificar cada embalagem,

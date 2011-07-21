@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-07-20 | Directiva 2009/53/CE |
 | 2009-10-05 | Directiva 2009/120/CE |
 | 2011-01-20 | Directiva 2002/98/CE e mais 9 atos |
+| 2011-07-21 | Directiva 2011/62/UE |

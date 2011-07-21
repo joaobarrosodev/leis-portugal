@@ -1,6 +1,6 @@
 ### b) Conteúdo
 
-De acordo com o disposto no artigo 109.º, com a última redacção que lhe foi dada pela Directiva 2002/98/CE ([^43^](http://publications.europa.eu/resource/cellar/30286bb3-9946-44f6-97ed-d2a579e7a370.0018.03/DOC_1#E0043)), que se refere aos requisitos respeitantes aos dadores e à análise das dádivas, o dossier da matéria-prima plasmática deve incluir informações sobre o plasma utilizado como substância de base/matéria-prima, nomeadamente:
+De acordo com o disposto no artigo 109.º, com a última redacção que lhe foi dada pela Directiva 2002/98/CE ([^44^](http://publications.europa.eu/resource/cellar/9d00f2d1-2698-4471-9d6d-2e7588b94d63.0018.03/DOC_1#E0044)), que se refere aos requisitos respeitantes aos dadores e à análise das dádivas, o dossier da matéria-prima plasmática deve incluir informações sobre o plasma utilizado como substância de base/matéria-prima, nomeadamente:
 
 (1) Origem do plasma
 

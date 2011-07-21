@@ -1,12 +1,18 @@
 ###### Artigo 1.º
 
+Para efeitos da presente directiva, entende-se por:
+
 2) «Medicamento»: a) Toda a substância ou associação de substâncias apresentada como possuindo propriedades curativas ou preventivas relativas a doenças em seres humanos; ou b) Toda a substância ou associação de substâncias que possa ser utilizada ou administrada em seres humanos com vista a estabelecer um diagnóstico médico ou a restaurar, corrigir ou modificar funções fisiológicas ao exercer uma acção farmacológica, imunológica ou metabólica, ou a estabelecer um diagnóstico médico.
 
 3) «Substância»: Toda a matéria, seja qual for a sua origem, podendo esta ser: — humana, tal como — o sangue humano e os produtos derivados do sangue humano, — animal, tal como — os microrganismos, animais inteiros, partes de órgãos, secreções animais, toxinas, substâncias obtidas por extracção, produtos derivados do sangue, — vegetal, tal como — os microrganismos, plantas, partes de plantas, secreções vegetais, substâncias obtidas por extracção, — química, tal como — os elementos, as matérias químicas naturais e os produtos químicos de transformação e de síntese.
 
+3-A) «Substância activa»: Qualquer substância ou mistura de substâncias destinada a ser utilizada no fabrico de um medicamento e que, quando utilizada no seu fabrico, se torna um princípio activo desse medicamento, destinado a exercer uma acção farmacológica, imunológica ou metabólica com vista a restaurar, corrigir ou modificar funções fisiológicas ou a estabelecer um diagnóstico médico.
+
+3-B) «Excipiente»: Qualquer componente de um medicamento, que não a substância activa e o material da embalagem.
+
 4) «Medicamento imunológico»: Qualquer medicamento que consista em vacinas, toxinas, soros ou alergénios: a) Vacinas, toxinas ou soros, abrangendo: i) os agentes utilizados com vista a provocar uma imunidade activa tais como a vacina anticolérica, a BCG, a vacina antipoliomielítica, a vacina antivariólica, ii) os agentes utilizados com vista a diagnosticar o grau de imunidade, compreendendo nomeadamente a tuberculina, assim como a tuberculina PPD, as toxinas utilizadas para os testes de *Schick* e de *Dick*, a brucelina, iii) os agentes utilizados com vista a provocar uma imunidade passiva tais como a antitoxina diftérica, a globulina antivariólica, a globulina antilinfocitária; b) Produtos alergénios tal como qualquer medicamento destinado a identificar ou induzir uma alteração adquirida específica na resposta imunológica a um agente alergénio.
 
-4-A) *«Medicamento de terapia avançada»*: Produto definido no artigo 2.º do Regulamento (CE) n.º 1394/2007 do Parlamento Europeu e do Conselho, de 13 de Novembro de 2007, relativo a medicamentos de terapia avançada ([^20^](http://publications.europa.eu/resource/cellar/30286bb3-9946-44f6-97ed-d2a579e7a370.0018.03/DOC_1#E0020)).
+4-A) *«Medicamento de terapia avançada»*: Produto definido no artigo 2.º do Regulamento (CE) n.º 1394/2007 do Parlamento Europeu e do Conselho, de 13 de Novembro de 2007, relativo a medicamentos de terapia avançada ([^20^](http://publications.europa.eu/resource/cellar/9d00f2d1-2698-4471-9d6d-2e7588b94d63.0018.03/DOC_1#E0020)).
 
 5) «Medicamento homeopático»: Qualquer medicamento obtido a partir de substâncias denominadas *stocks* homeopáticos, em conformidade com um processo de fabrico homeopático descrito na Farmacopeia Europeia ou, na falta de tal descrição, nas farmacopeias actualmente utilizadas de modo oficial nos Estados-Membros. Os medicamentos homeopáticos podem conter vários princípios.
 
@@ -32,6 +38,8 @@
 
 17) «Distribuição por grosso de medicamentos»: Qualquer actividade que consista no abastecimento, posse, fornecimento ou exportação de medicamentos, excluindo o fornecimento de medicamentos ao público; tais actividades são efectuadas com fabricantes ou com os seus depositários, importadores, outros grossistas ou com os farmacêuticos ou pessoas autorizadas ou habilitadas para fornecer medicamentos ao público no Estado-Membro em causa.
 
+17-A) «Intermediação» de medicamentos: Todas as actividades ligadas à venda ou compra de medicamentos, com excepção da distribuição por grosso, que não incluam a manipulação física e que consistam na negociação, independentemente e por conta de outra pessoa singular ou colectiva.
+
 18) «Dever de serviço público»: A obrigação de os grossistas em causa garantirem permanentemente uma variedade de medicamentos aptos a responder às necessidades de um território geograficamente determinado e de assegurarem o fornecimento de encomendas em todo o território em prazos muito curtos.
 
 18-A) «Representante do titular da autorização de introdução no mercado»: A pessoa, normalmente denominada como representante local, designada pelo titular da autorização de introdução no mercado para o representar no Estado-Membro em questão.
@@ -52,7 +60,7 @@
 
 26) «Folheto informativo»: A literatura com informações destinadas ao utilizador, que acompanha o medicamento.
 
-27) «Agência»: A Agência Europeia de Medicamentos, criada pelo Regulamento (CE) n.º 726/2004 ([^21^](http://publications.europa.eu/resource/cellar/30286bb3-9946-44f6-97ed-d2a579e7a370.0018.03/DOC_1#E0021)).
+27) «Agência»: A Agência Europeia de Medicamentos, criada pelo Regulamento (CE) n.º 726/2004 ([^21^](http://publications.europa.eu/resource/cellar/9d00f2d1-2698-4471-9d6d-2e7588b94d63.0018.03/DOC_1#E0021)).
 
 28) «Risco associado ao uso do medicamento»: — Qualquer risco para a saúde dos doentes ou a saúde pública relacionado com a qualidade, a segurança e a eficácia do medicamento; — Qualquer risco de efeitos indesejados sobre o ambiente.
 
@@ -73,3 +81,5 @@
 31) Substâncias derivadas de plantas: Quaisquer plantas inteiras, fragmentadas ou cortadas, partes de plantas, algas, fungos e líquenes não transformados, geralmente secos, mas por vezes frescos. São igualmente considerados substâncias derivadas de plantas alguns exsudados não sujeitos a um tratamento específico. As substâncias derivadas de plantas são definidas de forma exacta através da parte da planta utilizada e da taxonomia botânica, de acordo com o sistema binomial (género, espécie, variedade e autor).
 
 32) Preparações à base de plantas: Preparações obtidas submetendo as substâncias derivadas de plantas a tratamentos como a extracção, a destilação, a expressão, o fraccionamento, a purificação, a concentração ou a fermentação. São disso exemplo as substâncias derivadas de plantas pulverizadas ou em pó, as tinturas, os extractos, os óleos essenciais, os sucos espremidos e os exsudados transformados.
+
+33) «Medicamento falsificado»: Qualquer medicamento com uma falsa apresentação: a) Da sua identidade, incluindo a sua embalagem, rotulagem, nome ou composição no que respeita a qualquer dos seus componentes, incluindo os excipientes, e a dosagem desses componentes; b) Da sua origem, incluindo o seu fabricante, país de fabrico, país de origem ou o titular da autorização de introdução no mercado; ou c) Da sua história, incluindo os registos e documentos relativos aos canais de distribuição utilizados. Esta definição não inclui defeitos de qualidade não intencionais e é aplicável sem prejuízo das infracções aos direitos de propriedade intelectual.

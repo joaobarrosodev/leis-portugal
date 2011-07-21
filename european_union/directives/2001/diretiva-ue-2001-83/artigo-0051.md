@@ -6,6 +6,8 @@ a) No caso de medicamentos fabricados no Estado-Membro em causa, cada lote de me
 
 b) No caso de medicamentos provenientes de países terceiros, mesmo que o respectivo fabrico tenha tido lugar na Comunidade, cada lote de fabrico importado tenha sido objecto, num Estado-Membro, de uma análise qualitativa completa, de uma análise quantitativa de, pelo menos, todas as substâncias activas e de todos os outros ensaios ou verificações necessários para assegurar a qualidade dos medicamentos, no respeito das exigências fixadas para a autorização de introdução no mercado.
 
+No caso de medicamentos destinados a serem colocados no mercado da União, a pessoa qualificada referida no artigo 48.º assegura que os dispositivos de segurança a que se refere a alínea o) do artigo 54.º sejam afixados na embalagem.
+
 Os lotes de medicamentos assim controlados num Estado-Membro ficam dispensados dos controlos referidos no n.º 1, alínea b), quando forem introduzidos no mercado de outro Estado-Membro, acompanhados dos relatórios de controlo assinados pela pessoa qualificada.
 
 2. No caso de medicamentos importados de um país terceiro, quando existam acordos adequados entre a Comunidade e o país exportador que garantam que o fabricante do medicamento aplica normas de boa prática de fabrico, no mínimo equivalentes às fixadas pela Comunidade, e que os controlos referidos na alínea b) do n.º 1 foram efectuados no país exportador, a pessoa qualificada pode ser dispensada da responsabilidade de efectuar tais controlos.

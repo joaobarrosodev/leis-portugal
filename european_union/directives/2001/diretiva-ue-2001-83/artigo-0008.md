@@ -24,6 +24,8 @@ g) Fundamentos na base de quaisquer medidas preventivas e de segurança a adopta
 
 h) Descrição do métodos de controlo utilizados pelo fabricante;
 
+h-A) Uma confirmação escrita de que o fabricante do medicamento verificou, mediante a realização de auditorias, o cumprimento, por parte do fabricante da substância activa, dos princípios e das directrizes de boas práticas de fabrico, nos termos da alínea f) do artigo 46.º. A confirmação escrita deve incluir uma referência à data da auditoria e uma declaração de que o resultado da mesma atesta que o processo de fabrico cumpre os princípios e as directrizes de boas práticas de fabrico;
+
 i) Resultados dos ensaios:
 
 — farmacêuticos (físico-químicos, biológicos ou microbiológicos),
@@ -60,7 +62,7 @@ l) Cópias dos seguintes documentos:
 
 — informações pormenorizadas sobre todas as decisões de recusa de autorização, quer na União quer num país terceiro, e a respectiva fundamentação;
 
-m) Uma cópia de qualquer designação do medicamento como medicamento órfão ao abrigo do Regulamento (CE) n.º 141/2000 do Parlamento Europeu e do Conselho, de 16 de Dezembro de 1999, relativo aos medicamentos órfãos ([^27^](http://publications.europa.eu/resource/cellar/30286bb3-9946-44f6-97ed-d2a579e7a370.0018.03/DOC_1#E0027)), acompanhada de uma cópia do respectivo parecer da Agência;
+m) Uma cópia de qualquer designação do medicamento como medicamento órfão ao abrigo do Regulamento (CE) n.º 141/2000 do Parlamento Europeu e do Conselho, de 16 de Dezembro de 1999, relativo aos medicamentos órfãos ([^27^](http://publications.europa.eu/resource/cellar/9d00f2d1-2698-4471-9d6d-2e7588b94d63.0018.03/DOC_1#E0027)), acompanhada de uma cópia do respectivo parecer da Agência;
 
 Os documentos e as informações relativos aos resultados dos ensaios farmacêuticos, pré-clínicos e clínicos referidos na alínea i) do primeiro parágrafo devem ser acompanhados de resumos pormenorizados elaborados em conformidade com o disposto no artigo 12.º
 

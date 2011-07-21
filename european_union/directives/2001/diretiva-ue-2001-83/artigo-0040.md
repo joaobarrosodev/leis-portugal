@@ -8,4 +8,4 @@ Todavia, a autorização não é exigida para as preparações, divisões, alter
 
 3. A autorização referida no n.º 1 é igualmente exigida num Estado-Membro para as importações provenientes de países terceiros; para este efeito, o presente título e o artigo 118.º aplicam-se a tais importações da mesma maneira que se aplicam ao fabrico.
 
-4. Os Estados-Membros devem enviar uma cópia da autorização referida no n.º 1 à Agência. A Agência introduz esta informação na base de dados comunitária referida no n.º 6 do artigo 111.º
+4. Os Estados-Membros devem registar a informação relativa à autorização referida no n.º 1 do presente artigo na base de dados da União a que se refere o n.º 6 do artigo 111.º.

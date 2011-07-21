@@ -4,6 +4,8 @@ Os princípios e directrizes de boas práticas de fabrico dos medicamentos refer
 
 A Comissão publicará directrizes circunstanciadas conformes a esses princípios, que serão, se necessário, revistas para tomar em conta o progresso científico e técnico.
 
-Os princípios relativos às boas práticas de fabrico das substâncias activas utilizadas como matérias-primas, referidas na alínea f) do artigo 46.º, são adoptados sob a forma de directrizes pormenorizadas.
+A Comissão adopta através de actos delegados, nos termos do artigo 121.º-A e nas condições previstas nos artigos 121.º-B e 121.º-C, os princípios e directrizes relativos às boas práticas de fabrico das substâncias activas referidas no primeiro parágrafo da alínea f) do artigo 46.º e no artigo 46.º-B.
 
-A Comissão publica igualmente directrizes sobre a forma e o conteúdo da autorização referida no n.º 1 do artigo 40.º, sobre os relatórios referidos no n.º 3 do artigo 111.º e sobre a forma e o conteúdo do certificado de boas práticas de fabrico referido no n.º 5 do artigo 111.º
+Os princípios relativos às boas práticas de distribuição das substâncias activas referidas no primeiro parágrafo da alínea f) do artigo 46.º são adoptados pela Comissão sob a forma de directrizes.
+
+A Comissão adopta directrizes relativas à avaliação formal dos riscos para a identificação das boas práticas de fabrico adequadas aplicáveis aos excipientes referida no segundo parágrafo da alínea f) do artigo 46.º.
