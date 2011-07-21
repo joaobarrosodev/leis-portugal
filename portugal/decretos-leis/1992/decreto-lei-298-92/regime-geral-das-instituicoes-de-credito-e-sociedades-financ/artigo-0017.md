@@ -12,9 +12,19 @@ d) Exposição fundamentada sobre a adequação da estrutura accionista à estab
 
 e) Declaração de compromisso de que no acto da constituição, e como condição dela, se mostrará depositado numa instituição de crédito o montante do capital social exigido por lei;
 
-f) Dispositivos sólidos em matéria de governo da sociedade, incluindo uma estrutura organizativa clara, com linhas de responsabilidade bem definidas, transparentes e coerentes, processos eficazes de identificação, gestão, controlo e comunicação dos riscos a que está ou possa vir a estar exposta e mecanismos adequados de controlo interno, incluindo procedimentos administrativos e contabilísticos sólidos, sendo que os dispositivos, procedimentos e mecanismos referidos devem ser completos e proporcionais à natureza, nível e complexidade das actividades de cada instituição de crédito.
+f) Dispositivos sólidos em matéria de governo da sociedade.
 
-2 - Devem ainda ser apresentadas as seguintes informações relativas a accionistas fundadores que sejam pessoas colectivas detentoras de participações qualificadas na instituição a constituir:
+2 - Os dispositivos sólidos em matéria de governo da sociedade devem incluir:
+
+a) Uma estrutura organizativa clara, com linhas de responsabilidade bem definidas, transparentes e coerentes;
+
+b) Processos eficazes de identificação, gestão, controlo e comunicação dos riscos a que está ou possa vir a estar exposta;
+
+c) Mecanismos adequados de controlo interno, incluindo procedimentos administrativos e contabilísticos sólidos e políticas e práticas de remuneração que promovam e sejam coerentes com uma gestão sã e prudente dos riscos.
+
+3 - Os dispositivos, procedimentos, mecanismos, políticas e práticas previstos no número anterior devem ser completos e proporcionais à natureza, nível e complexidade das actividades de cada instituição de crédito.
+
+4 - Devem ainda ser apresentadas as seguintes informações relativas a accionistas fundadores que sejam pessoas colectivas detentoras de participações qualificadas na instituição a constituir:
 
 a) Contrato de sociedade ou estatutos e relação dos membros do órgão de administração;
 
@@ -24,8 +34,10 @@ c) Relação dos sócios da pessoa colectiva participante que nesta sejam detent
 
 d) Relação das sociedades em cujo capital a pessoa colectiva participante detenha participações qualificadas, bem como exposição ilustrativa da estrutura do grupo a que pertença.
 
-3 - A apresentação de elementos referidos no número anterior poderá ser dispensada quando o Banco de Portugal deles já tenha conhecimento.
+5 - A apresentação de elementos referidos no número anterior poderá ser dispensada quando o Banco de Portugal deles já tenha conhecimento.
 
-4 - O Banco de Portugal poderá solicitar aos requerentes informações complementares e levar a efeito as averiguações que considere necessárias.
+6 - O Banco de Portugal poderá solicitar aos requerentes informações complementares e levar a efeito as averiguações que considere necessárias.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 88/2011 - Diário da República n.º 138/2011, Série I de 2011-07-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2011-669328), em vigor a partir de 2011-07-21, produz efeitos a partir de 2011-01-01
 
 > Alterado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 104/2007 - Diário da República n.º 66/2007, Série I de 2007-04-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2007-520193), em vigor a partir de 2007-04-04
