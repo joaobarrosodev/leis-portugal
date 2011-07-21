@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2009-11-17 | Directiva 2009/65/CE do Parlamento Europeu e do Conselho, de 13 de Julho de 2009 |
 | 2011-01-04 | DIRECTIVA 2010/78/UE |
+| 2011-07-21 | DIRECTIVA 2011/61/UE |

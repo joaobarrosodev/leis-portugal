@@ -22,7 +22,7 @@ i) «Relações estreitas», uma situação em que duas ou mais pessoas singular
 
 i) uma participação, ou seja, o facto de deter, directamente ou através de uma relação de controlo, 20 % ou mais dos direitos de voto ou do capital de uma empresa, ou
 
-ii) uma relação de controlo, ou seja, a relação existente entre uma empresa-mãe e uma filial, na acepção dos artigos 1.º e 2.º da Sétima Directiva 83/349/CEE do Conselho, de 13 de Junho de 1983, baseada no n.º 3, alínea g), do artigo 54.º do Tratado e relativa às contas consolidadas ([^10^](http://publications.europa.eu/resource/cellar/4a41e03d-8e91-4e7c-a4a7-60d7c4c290b3.0018.03/DOC_1#E0010)) e em todos os casos referidos nos n.^os^ 1 e 2 do artigo 1.º da mesma directiva, ou uma relação da mesma natureza entre qualquer pessoa singular ou colectiva e uma empresa;
+ii) uma relação de controlo, ou seja, a relação existente entre uma empresa-mãe e uma filial, na acepção dos artigos 1.º e 2.º da Sétima Directiva 83/349/CEE do Conselho, de 13 de Junho de 1983, baseada no n.º 3, alínea g), do artigo 54.º do Tratado e relativa às contas consolidadas ([^10^](http://publications.europa.eu/resource/cellar/d5e27809-47c8-4430-9f00-c562dae6b886.0018.03/DOC_1#E0010)) e em todos os casos referidos nos n.^os^ 1 e 2 do artigo 1.º da mesma directiva, ou uma relação da mesma natureza entre qualquer pessoa singular ou colectiva e uma empresa;
 
 j) «Participação qualificada», qualquer participação directa ou indirecta numa sociedade gestora que represente pelo menos 10 % do capital ou dos direitos de voto ou que permita exercer uma influência significativa na gestão da sociedade gestora em que é detida essa participação;
 
@@ -68,7 +68,7 @@ a) Qualquer filial de uma empresa filial é igualmente considerada filial da emp
 
 b) Uma situação em que duas ou mais pessoas singulares ou colectivas se encontram permanentemente ligadas a uma mesma pessoa através de uma relação de controlo é também considerada como constituindo uma relação estreita entre essas pessoas.
 
-5. Para efeitos da alínea j) do n.º 1, são tomados em consideração os direitos de voto a que se referem os artigos 9.º e 10.º da Directiva 2004/109/CE do Parlamento Europeu e do Conselho, de 15 de Dezembro de 2004, relativa à harmonização dos requisitos de transparência no que se refere às informações respeitantes aos emitentes cujos valores mobiliários estão admitidos à negociação num mercado regulamentado ([^11^](http://publications.europa.eu/resource/cellar/4a41e03d-8e91-4e7c-a4a7-60d7c4c290b3.0018.03/DOC_1#E0011)).
+5. Para efeitos da alínea j) do n.º 1, são tomados em consideração os direitos de voto a que se referem os artigos 9.º e 10.º da Directiva 2004/109/CE do Parlamento Europeu e do Conselho, de 15 de Dezembro de 2004, relativa à harmonização dos requisitos de transparência no que se refere às informações respeitantes aos emitentes cujos valores mobiliários estão admitidos à negociação num mercado regulamentado ([^11^](http://publications.europa.eu/resource/cellar/d5e27809-47c8-4430-9f00-c562dae6b886.0018.03/DOC_1#E0011)).
 
 6. Para efeitos da alínea l) do n.º 1, são aplicáveis, com as necessárias adaptações, os artigos 13.º a 16.º da Directiva 2006/49/CE.
 

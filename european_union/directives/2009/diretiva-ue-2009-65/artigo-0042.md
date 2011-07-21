@@ -1,6 +1,6 @@
 ###### Artigo 42.º
 
-1. A legislação do Estado-Membro de origem do OICVM incorporado atribui a um depositário ou a um auditor independente aprovado nos termos da Directiva 2006/43/CE do Parlamento Europeu e do Conselho, de 17 de Maio de 2006, relativa à revisão legal das contas anuais e consolidadas ([^14^](http://publications.europa.eu/resource/cellar/4a41e03d-8e91-4e7c-a4a7-60d7c4c290b3.0018.03/DOC_1#E0014)) a validação do seguinte:
+1. A legislação do Estado-Membro de origem do OICVM incorporado atribui a um depositário ou a um auditor independente aprovado nos termos da Directiva 2006/43/CE do Parlamento Europeu e do Conselho, de 17 de Maio de 2006, relativa à revisão legal das contas anuais e consolidadas ([^14^](http://publications.europa.eu/resource/cellar/d5e27809-47c8-4430-9f00-c562dae6b886.0018.03/DOC_1#E0014)) a validação do seguinte:
 
 a) Critérios adoptados para a avaliação do activo e, se for caso disso, do passivo, na data de cálculo dos termos de troca referida no n.º 1 do artigo 47.º;
 
