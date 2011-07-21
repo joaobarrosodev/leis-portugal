@@ -44,4 +44,10 @@ u) «Sociedade de gestão de activos» uma sociedade de gestão de activos tal c
 
 v) «Companhia financeira» uma companhia financeira em Portugal, companhia financeira em Portugal e na União Europeia e empresa de serviços auxiliares, tal como definidas no RGICSF ou no Decreto-Lei n.º 104/2007, de 3 de Abril, com a ressalva de que as referências a instituições de crédito devem ser entendidas como referências a instituições.
 
+x) «Posição de titularização» a posição de titularização definida no Decreto-Lei n.º 104/2007, de 3 de Abril;
+
+z) «Posição de retitularização» a posição de retitularização definida no Decreto-Lei n.º 104/2007, de 3 de Abril.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 88/2011 - Diário da República n.º 138/2011, Série I de 2011-07-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2011-669328), em vigor a partir de 2011-07-21
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 45/2010 - Diário da República n.º 88/2010, Série I de 2010-05-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2010-613914), em vigor a partir de 2010-05-07

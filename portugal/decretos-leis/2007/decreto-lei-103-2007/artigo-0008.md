@@ -2,9 +2,9 @@
 
 1 - Sem prejuízo do disposto no número seguinte, as instituições devem possuir, em permanência, fundos próprios pelo menos iguais à soma de todos os requisitos seguintes:
 
-a) Dos requisitos de fundos próprios, tendo em conta os limites aos grandes riscos, para risco de posição e para risco de contraparte/liquidação, conforme disposto em aviso do Banco de Portugal;
+a) Dos requisitos de fundos próprios, tendo em conta os limites aos grandes riscos, para risco de posição e para risco de contraparte, conforme disposto em aviso do Banco de Portugal;
 
-b) Dos requisitos de fundos próprios para cobertura dos riscos cambiais e de mercadorias, em relação ao conjunto da sua actividade, calculados de acordo com o disposto em aviso do Banco de Portugal;
+b) Dos requisitos de fundos próprios para cobertura dos riscos cambiais, de liquidação e de mercadorias, em relação ao conjunto da sua actividade, calculados de acordo com o disposto em aviso do Banco de Portugal;
 
 c) Dos requisitos de fundos próprios previstos no número seguinte.
 
@@ -21,3 +21,5 @@ c) A actividade da carteira de negociação não exceder 6% da sua actividade gl
 4 - Na avaliação dos elementos patrimoniais e extrapatrimoniais, os instrumentos de dívida devem ser avaliados pelo seu preço de mercado ou pelo seu valor nominal, os títulos de capital pelo seu preço de mercado e os instrumentos derivados de acordo com o seu valor nominal ou de mercado dos instrumentos subjacentes, devendo as posições longas e as posições curtas ser somadas independentemente do seu sinal.
 
 5 - Se uma instituição exceder um limite fixado nas alíneas a) e b) do n.º 2 por um período superior a 15 dias de calendário, ou qualquer dos limites estabelecidos na alínea c) do n.º 2, deve passar a cumprir os requisitos estabelecidos na alínea a) do n.º 1 relativamente à actividade da sua carteira de negociação e notificar o Banco de Portugal.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 88/2011 - Diário da República n.º 138/2011, Série I de 2011-07-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2011-669328), em vigor a partir de 2011-07-21
