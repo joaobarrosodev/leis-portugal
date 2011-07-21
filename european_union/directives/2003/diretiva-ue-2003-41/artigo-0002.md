@@ -4,9 +4,9 @@
 
 2. A presente directiva não é aplicável:
 
-a) Às instituições responsáveis pela gestão de regimes de segurança social abrangidos pelos Regulamentos (CEE) n.^os^ 1408/71 ([^5^](http://publications.europa.eu/resource/cellar/d60ccf20-1232-46bc-ac1d-2a22538c59f7.0018.03/DOC_1#E0005)) e (CEE) 574/72 ([^6^](http://publications.europa.eu/resource/cellar/d60ccf20-1232-46bc-ac1d-2a22538c59f7.0018.03/DOC_1#E0006));
+a) Às instituições responsáveis pela gestão de regimes de segurança social abrangidos pelos Regulamentos (CEE) n.^os^ 1408/71 ([^5^](http://publications.europa.eu/resource/cellar/57ef1001-7753-4bc5-8bfd-60cc8461f528.0018.03/DOC_1#E0005)) e (CEE) 574/72 ([^6^](http://publications.europa.eu/resource/cellar/57ef1001-7753-4bc5-8bfd-60cc8461f528.0018.03/DOC_1#E0006));
 
-b) Às instituições abrangidas pelas Directivas 73/239/CEE ([^7^](http://publications.europa.eu/resource/cellar/d60ccf20-1232-46bc-ac1d-2a22538c59f7.0018.03/DOC_1#E0007)), 85/611/CEE ([^8^](http://publications.europa.eu/resource/cellar/d60ccf20-1232-46bc-ac1d-2a22538c59f7.0018.03/DOC_1#E0008)), 93/22/CEE ([^9^](http://publications.europa.eu/resource/cellar/d60ccf20-1232-46bc-ac1d-2a22538c59f7.0018.03/DOC_1#E0009)), 2000/12/CE ([^10^](http://publications.europa.eu/resource/cellar/d60ccf20-1232-46bc-ac1d-2a22538c59f7.0018.03/DOC_1#E0010)) e 2002/83/CE ([^11^](http://publications.europa.eu/resource/cellar/d60ccf20-1232-46bc-ac1d-2a22538c59f7.0018.03/DOC_1#E0011));
+b) Às instituições abrangidas pelas Directivas 73/239/CEE ([^7^](http://publications.europa.eu/resource/cellar/57ef1001-7753-4bc5-8bfd-60cc8461f528.0018.03/DOC_1#E0007)), 85/611/CEE ([^8^](http://publications.europa.eu/resource/cellar/57ef1001-7753-4bc5-8bfd-60cc8461f528.0018.03/DOC_1#E0008)), 93/22/CEE ([^9^](http://publications.europa.eu/resource/cellar/57ef1001-7753-4bc5-8bfd-60cc8461f528.0018.03/DOC_1#E0009)), 2000/12/CE ([^10^](http://publications.europa.eu/resource/cellar/57ef1001-7753-4bc5-8bfd-60cc8461f528.0018.03/DOC_1#E0010)), 2002/83/CE ([^11^](http://publications.europa.eu/resource/cellar/57ef1001-7753-4bc5-8bfd-60cc8461f528.0018.03/DOC_1#E0011)) e 2011/61/UE ([^12^](http://publications.europa.eu/resource/cellar/57ef1001-7753-4bc5-8bfd-60cc8461f528.0018.03/DOC_1#E0012));
 
 c) Às instituições que operam em regime de repartição;
 
