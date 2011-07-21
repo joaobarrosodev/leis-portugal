@@ -4,7 +4,7 @@
 
 2. Caso um grupo de agências de notação de risco pretenda registar-se, os membros do grupo devem mandatar um dos seus membros para apresentar todos os pedidos à ESMA em nome do grupo. A agência de notação de risco mandatária deve fornecer as informações referidas no anexo II em relação a todos os membros do grupo.
 
-3. As agências de notação de risco podem apresentar os pedidos em qualquer uma das línguas oficiais das instituições da União. As disposições do Regulamento n.º 1, de 15 de Abril de 1958, que estabelece o regime linguístico da Comunidade Económica Europeia ([^25^](http://publications.europa.eu/resource/cellar/6fe1fb15-85e8-4de6-9554-c5e55040f09e.0018.03/DOC_1#E0025)), aplicam-se, com as necessárias adaptações, a todas as outras comunicações entre a ESMA e as agências de notação de risco e respectivo pessoal.
+3. As agências de notação de risco podem apresentar os pedidos em qualquer uma das línguas oficiais das instituições da União. As disposições do Regulamento n.º 1, de 15 de Abril de 1958, que estabelece o regime linguístico da Comunidade Económica Europeia ([^26^](http://publications.europa.eu/resource/cellar/72e69b1a-5fed-4543-99b9-9a57fe6a525d.0018.03/DOC_1#E0026)), aplicam-se, com as necessárias adaptações, a todas as outras comunicações entre a ESMA e as agências de notação de risco e respectivo pessoal.
 
 4. No prazo de vinte dias úteis a contar da recepção do pedido, a ESMA deve verificar se o mesmo está completo. Se o pedido não estiver completo, a ESMA fixa um prazo para a agência de notação de risco lhe fornecer informações adicionais.
 
