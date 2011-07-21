@@ -1,6 +1,6 @@
 ###### Artigo 15.º — Regras e condições de aposição da marcação CE
 
-1. A marcação CE deve ser aposta de modo visível, legível e indelével no EEE acabado ou na respectiva placa de identificação. Se a natureza do produto não o permitir ou justificar, a marcação CE deve ser aposta na embalagem ou nos documentos de acompanhamento.
+1. A marcação CE deve ser aposta de modo visível, legível e indelével no EEE acabado ou na respetiva placa de identificação. Se a natureza do produto não o permitir ou justificar, a marcação CE deve ser aposta na embalagem e nos documentos de acompanhamento.
 
 2. A marcação CE deve ser aposta antes de o EEE ser colocado no mercado.
 

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2011-07-01 | Directiva 2011/65/UE do Parlamento Europeu e do Conselho, de 8 de Junho de 2011 |
+| 2011-07-21 | leis-portugal (ato por identificar) |
