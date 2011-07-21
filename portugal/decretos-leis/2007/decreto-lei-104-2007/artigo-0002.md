@@ -48,4 +48,14 @@ Os pagamentos relativos à operação ou mecanismo dependem dos resultados obtid
 
 A subordinação das tranches determina a distribuição das perdas durante o período de vigência da operação ou mecanismo.
 
+x) 'Posição de titularização' a posição em risco sobre uma titularização;
+
+z) 'Retitularização' a titularização em que o risco associado a um conjunto de posições em risco subjacentes é estratificado e pelo menos uma das posições em risco subjacentes é uma posição de titularização;
+
+aa) 'Posição de retitularização' a posição em risco sobre uma retitularização;
+
+bb) 'Benefícios discricionários de pensão' os benefícios de pensão mais vantajosos concedidos por uma instituição de crédito a um colaborador, numa base discricionária, como parte do pacote de remuneração variável, e que não incluem benefícios obtidos por um colaborador e concedidos ao abrigo do regime de pensão de reforma da instituição.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 88/2011 - Diário da República n.º 138/2011, Série I de 2011-07-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2011-669328), em vigor a partir de 2011-07-21, produz efeitos a partir de 2011-01-01
+
 > Retificado pelo/a [Declaração de Rectificação n.º 53-B/2007 - Diário da República n.º 106/2007, 2º Suplemento, Série I de 2007-06-01](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/53-b-2007-653309), produz efeitos a partir de 2007-04-04
