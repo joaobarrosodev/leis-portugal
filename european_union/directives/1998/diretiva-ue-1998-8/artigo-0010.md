@@ -8,7 +8,7 @@
 
 — as substâncias de base abrangidas pela definição do n.º 1, alínea c), do artigo 2.º,
 
-1. preenchem as condições estabelecidas no n.º 1, alíneas b) a d), do artigo 5.º, tendo em conta se for caso disso, os efeitos cumulativos da utilização de produtos biocidas que contenham as mesmas substâncias activas.
+preenchem as condições estabelecidas no n.º 1, alíneas b) a d), do artigo 5.º, tendo em conta se for caso disso, os efeitos cumulativos da utilização de produtos biocidas que contenham as mesmas substâncias activas.
 
 Não pode ser incluída no anexo I A nenhuma substância activa classificada, de acordo com a Directiva 67/548/CEE, como:
 

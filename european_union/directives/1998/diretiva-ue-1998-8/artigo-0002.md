@@ -48,4 +48,4 @@ c) Investigação e desenvolvimento científicos;
 
 d) Investigação e desenvolvimento da produção,
 
-2. constantes do artigo 2.º da Directiva 67/548/CEE do Conselho, de 27 de Junho de 1967, relativa à aproximação das disposições legislativas, regulamentares e administrativas respeitantes à classificação, embalagem e rotulagem das substâncias perigosas ([^42^](http://publications.europa.eu/resource/cellar/b46415f8-776c-4b64-b8f9-c5a9af8dde1a.0018.03/DOC_1#E0042)).
+constantes do artigo 2.º da Directiva 67/548/CEE do Conselho, de 27 de Junho de 1967, relativa à aproximação das disposições legislativas, regulamentares e administrativas respeitantes à classificação, embalagem e rotulagem das substâncias perigosas ([^42^](http://publications.europa.eu/resource/cellar/90f5df64-a41b-461c-8a4e-0ccf62b5c08c.0018.03/DOC_1#E0042)).

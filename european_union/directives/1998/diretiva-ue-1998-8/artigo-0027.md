@@ -6,7 +6,7 @@ a) Seja uma avaliação e recomendações relativas a uma substância activa, ta
 
 b) Seja uma proposta de recusa de uma autorização ou registo e um documento explicativo, tal como previsto no n.º 4 do artigo 3.ºA,
 
-1. concederá um período de 90 dias durante o qual outros Estados-membros e o requerente podem apresentar observações escritas.
+concederá um período de 90 dias durante o qual outros Estados-membros e o requerente podem apresentar observações escritas.
 
 2. No final do período concedido para as observações, a Comissão deve elaborar um projecto de decisão nos termos dos n.^os^ 2 ou 4 do artigo 28.º, com base no conjunto dos seguintes elementos:
 
