@@ -3,7 +3,7 @@
 | Nome científico | Denominação comum | Protocolo ICVV |
 | --- | --- | --- |
 | *Pisum sativum* L. | Ervilha forrageira | TP 7/2 de 11.3.2010 |
-| *Brassica napus* L. | Colza | TP 36/1 de 25.3.2004 |
+| *Brassica napus L*. | Colza | TP 36/1 de 25.3.2004 |
 | *Helianthus annuus* L. | Girassol | TP 81/1 de 31.10.2002 |
 | *Linum usitatissimum* L. | Linho | TP 57/1 de 21.3.2007 |
 | *Avena nuda* L. | Aveia-nua | TP 20/1 de 6.11.2003 |
@@ -11,9 +11,9 @@
 | *Hordeum vulgare* L. | Cevada | TP 19/2rev. de 11.3.2010 |
 | *Oryza sativa* L. | Arroz | TP 16/1 de 18.11.2004 |
 | *Secale cereale* L. | Centeio | TP 58/1 de 31.10.2002 |
-| *xTriticosecale* Wittm. ex A. Camus | Híbridos resultantes do cruzamento de uma espécie do género *Triticum* com uma espécie do género *Secale* | TP 121/2 de 22.1.2007 |
-| *Triticum aestivum* L. | Trigo | TP 3/4rev. de 28.10.2009 |
-| Triticum durum Desf. | Trigo duro | TP 120/2 de 6.11.2003 |
+| *xTriticosecale* Wittm. ex A. Camus | Híbridos resultantes do cruzamento de uma espécie do género *Triticum* com uma espécie do género *Secale* | TP 121/2 rev. 1 de 16.2.2011 |
+| *Triticum aestivum* L. | Trigo | TP 3/4 rev. 2 de 16.2.2011 |
+| *Triticum durum* Desf. | Trigo duro | TP 120/2 de 6.11.2003 |
 | *Zea mays* L. | Milho | TP 2/3 de 11.3.2010 |
 | *Solanum tuberosum* L. | Batata | TP 23/2 de 1.12.2005 |
 
