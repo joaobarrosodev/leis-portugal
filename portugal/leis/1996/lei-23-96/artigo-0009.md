@@ -6,4 +6,10 @@
 
 3 - No caso do serviço de comunicações electrónicas, e a pedido do interessado, a factura deve traduzir com o maior pormenor possível os serviços prestados, sem prejuízo do legalmente estabelecido em matéria de salvaguarda dos direitos à privacidade e ao sigilo das comunicações.
 
+4 - Quanto ao serviço de fornecimento de energia eléctrica, a factura referida no n.º 1 deve discriminar, individualmente, o montante referente aos bens fornecidos ou serviços prestados, bem como cada custo referente a medidas de política energética, de sustentabilidade ou de interesse económico geral (geralmente denominado de custo de interesse económico geral), e outras taxas e contribuições previstas na lei.
+
+5 - O disposto no número anterior não poderá constituir um acréscimo do valor da factura.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 44/2011 - Diário da República n.º 119/2011, Série I de 2011-06-22](https://diariodarepublica.pt/dr/detalhe/lei/44-2011-670065), em vigor a partir de 2011-07-22
+
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 12/2008 - Diário da República n.º 40/2008, Série I de 2008-02-26](https://diariodarepublica.pt/dr/detalhe/lei/12-2008-247453), em vigor a partir de 2008-05-26
