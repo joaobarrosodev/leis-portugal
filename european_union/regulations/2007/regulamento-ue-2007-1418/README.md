@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-08-13 | REGULAMENTO (CE) N. o 740/2008 |
 | 2009-11-05 | REGULAMENTO (CE) N. o 967/2009 |
 | 2010-10-08 | REGULAMENTO (UE) N. o 837/2010 |
+| 2011-07-23 | REGULAMENTO (UE) N. o 661/2011 |
