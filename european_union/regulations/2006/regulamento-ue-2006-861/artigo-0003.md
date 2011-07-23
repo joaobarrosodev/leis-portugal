@@ -4,7 +4,7 @@ As medidas financeiras comunitárias a que se refere o capítulo III contribuem 
 
 a) Melhorar a capacidade administrativa e os meios de controlo e execução das regras da PCP;
 
-b) Melhorar a recolha dos dados necessários para a PCP;
+b) Melhorar a recolha, a gestão e a utilização dos dados necessários para a PCP;
 
 c) Melhorar a qualidade dos pareceres científicos para efeitos da PCP;
 

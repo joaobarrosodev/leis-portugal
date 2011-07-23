@@ -4,7 +4,7 @@ O presente regulamento é aplicável às medidas financeiras comunitárias nos s
 
 a) Controlo e execução das regras da PCP;
 
-b) Medidas de conservação, recolha de dados e melhoria dos pareceres científicos para efeitos de gestão sustentável dos recursos haliêuticos no âmbito da PCP;
+b) Medidas de conservação e recolha, gestão e utilização de dados para a formulação de pareceres científicos para a PCP;
 
 c) Governação da PCP;
 
