@@ -29,3 +29,7 @@ d) Uma oferta em mercado de bolsa das acções referidas no n.º 3 do artigo 3.�
 10 - A operação prevista no n.º 7 poderá realizar-se em momento anterior à alienação referida no n.º 1 ou em simultâneo com esta.
 
 11 - A PT requererá a admissão à negociação da totalidade das acções alienadas e das que venham a ser emitidas na sequência da operação prevista no n.º 7, no mercado de cotações oficiais da Bolsa de Valores de Lisboa e Porto e nas bolsas estrangeiras que venha a escolher.
+
+12 - A renúncia, por parte de outros accionistas da PT titulares de acções da categoria A, aos privilégios a estas inerentes produz os efeitos referidos no n.º 2 deste artigo, sendo eficaz mediante simples comunicação escrita, dirigida ao presidente da mesa da assembleia geral da PT.
+
+> Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 268-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/268-a-2000-508460), publicado em 2000-10-26.
