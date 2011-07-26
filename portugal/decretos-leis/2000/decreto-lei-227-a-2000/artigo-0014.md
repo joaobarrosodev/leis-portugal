@@ -14,4 +14,6 @@
 
 7 - Mantém-se em vigor o disposto no n.º 3 do artigo 19.º do [Decreto-Lei n.º 44/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-1995-188691), de 22 de Fevereiro.
 
-8 - A PARTEST - Participações do Estado, SGPS, S. A., é equiparada ao Estado para efeitos do disposto no n.º 3 do artigo 384.º do Código das Sociedades Comerciais.
+8 - (Revogado.)
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 90/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2011-669513), publicado em 2011-07-25.
