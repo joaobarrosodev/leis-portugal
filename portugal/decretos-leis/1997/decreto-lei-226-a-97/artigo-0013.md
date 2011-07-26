@@ -10,4 +10,6 @@ b) A limitação de contagem de votos legal ou estatutariamente estabelecida ref
 
 3 - Não é aplicável a entidades em nome das quais se encontrem inscritas acções da PT que sirvam de base a programas de ADR ou GDR a limitação de contagem dos votos emitidos por uma entidade em representação de outrem.
 
-4 - A PARTEST - Participações do Estado, SGPS, S. A., é equiparada ao Estado para efeitos do disposto no n.º 3 do artigo 384.º do Código das Sociedades Comerciais.
+4 - (Revogado.)
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 90/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2011-669513), publicado em 2011-07-25.
