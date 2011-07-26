@@ -1,3 +1,5 @@
 ###### Artigo 6.º — Direitos especiais do Estado
 
-Mantém-se em vigor o disposto no artigo 13.º do [Decreto-Lei n.º 141/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2000-320089), de 15 de Julho.
+(Revogado.)
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 90/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2011-669513), publicado em 2011-07-25.
