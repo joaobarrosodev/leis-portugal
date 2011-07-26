@@ -12,4 +12,6 @@ b) Às centrais internacionais de liquidação relativamente às acções da EDP
 
 4 - No âmbito de programas de american depositary receipts (ADR) ou de global depositary receipts (GDR) que venham a ser emitidos, serão havidos como accionistas da EDP, para os devidos efeitos, os titulares dos ADR ou GDR e, como mero representante destes, o respectivo depositário.
 
-5 - A PARTEST - Participações do Estado, SGPS, S. A., é equiparada ao Estado para efeitos do disposto no n.º 3 do artigo 384.º do Código das Sociedades Comerciais.
+5 - (Revogado.)
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 90/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2011-669513), publicado em 2011-07-25.
