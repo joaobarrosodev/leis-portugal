@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2000-09-09 | Decreto-Lei n.º 227-A/2000 |
+| 2011-07-26 | Decreto-Lei n.º 268-A/2000 e mais 1 ato |
