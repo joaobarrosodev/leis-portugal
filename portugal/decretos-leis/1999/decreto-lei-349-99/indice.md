@@ -10,6 +10,8 @@
 
 [Artigo 4.º — Disposição transitória](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — ESTATUTO DA ASSOCIAÇÃO NACIONAL DOS ENGENHEIROS TÉCNICOS
 
 ### Capítulo I — Disposições gerais
@@ -28,15 +30,17 @@
 
 [Artigo 6.º — Membros](anexo/artigo-0006.md)
 
-[Artigo 7.º — Membros efectivos](anexo/artigo-0007.md)
+[Artigo 7.º — Membros estudantes](anexo/artigo-0007.md)
 
-[Artigo 8.º — Membros honorários](anexo/artigo-0008.md)
+[Artigo 8.º — Membros estagiários](anexo/artigo-0008.md)
 
-[Artigo 9.º — Membros estudantes](anexo/artigo-0009.md)
+[Artigo 9.º — Membros efectivos](anexo/artigo-0009.md)
 
 [Artigo 10.º — Membros colectivos](anexo/artigo-0010.md)
 
 [Artigo 11.º — Demissão e suspensão](anexo/artigo-0011.md)
+
+[Artigo 11.º-A — Níveis de qualificação](anexo/artigo-0011-a.md)
 
 ### Capítulo III — Órgãos
 
@@ -60,7 +64,7 @@
 
 #### Secção II — Órgãos regionais
 
-[Artigo 20.º — São órgãos regionais da Associação:](anexo/artigo-0020.md)
+[Artigo 20.º — São órgãos regionais da Ordem:](anexo/artigo-0020.md)
 
 [Artigo 21.º — Assembleias de secção](anexo/artigo-0021.md)
 
@@ -134,7 +138,13 @@
 
 [Artigo 50.º — Efeitos](anexo/artigo-0050.md)
 
-### Capítulo VII — Deontologia
+### Capítulo VII — Provedor da Ordem
+
+> Aditado pelo/a Artigo 3.º do/a [Lei n.º 47/2011 - Diário da República n.º 121/2011, Série I de 2011-06-27](https://diariodarepublica.pt/dr/detalhe/lei/47-2011-670537), em vigor a partir de 2011-07-27
+
+[Artigo 50.º-A — Competências e forma de designação](anexo/artigo-0050-a.md)
+
+### Capítulo VIII — Deontologia
 
 #### Secção I — Direitos e deveres para com a Associação
 
@@ -156,7 +166,7 @@
 
 [Artigo 58.º — Deveres recíprocos dos engenheiros técnicos](anexo/artigo-0058.md)
 
-### Capítulo VIII — Responsabilidade disciplinar
+### Capítulo IX — Responsabilidade disciplinar
 
 [Artigo 59.º — Responsabilidade disciplinar](anexo/artigo-0059.md)
 
@@ -192,10 +202,18 @@
 
 [Artigo 75.º — Revisão](anexo/artigo-0075.md)
 
-### Capítulo IX — Receitas e despesas
+### Capítulo X — Receitas e despesas
 
 [Artigo 76.º — Receitas dos órgãos nacionais](anexo/artigo-0076.md)
 
 [Artigo 77.º — Receitas dos órgãos regionais](anexo/artigo-0077.md)
 
 [Artigo 78.º — Despesas](anexo/artigo-0078.md)
+
+[Artigo 79.º — Revisor oficial de contas](anexo/artigo-0079.md)
+
+### Capítulo XI — Revisão do Estatuto
+
+> Aditado pelo/a Artigo 3.º do/a [Lei n.º 47/2011 - Diário da República n.º 121/2011, Série I de 2011-06-27](https://diariodarepublica.pt/dr/detalhe/lei/47-2011-670537), em vigor a partir de 2011-07-27
+
+[Artigo 80.º — Revisão](anexo/artigo-0080.md)

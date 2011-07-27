@@ -1,3 +1,11 @@
-###### Artigo 9.º — Membros estudantes
+###### Artigo 9.º — Membros efectivos
 
-Os estudantes do último ano do bacharelato em Engenharia podem ser admitidos na qualidade de membros estudantes.
+1 - A admissão como membro efectivo depende de titularidade do grau académico referido no n.º 1 do artigo 1.º
+
+2 - A qualidade de membro efectivo é adquirida após a realização, com sucesso, do estágio profissional.
+
+3 - Os membros efectivos inscrevem-se no colégio de especialidade correspondente à do seu curso.
+
+4 - A inscrição na Ordem faz-se na secção regional do respectivo domicílio profissional.
+
+> Alterado pelo/a Artigo 9.º do/a [Lei n.º 47/2011 - Diário da República n.º 121/2011, Série I de 2011-06-27](https://diariodarepublica.pt/dr/detalhe/lei/47-2011-670537), em vigor a partir de 2011-07-27

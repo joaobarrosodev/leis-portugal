@@ -6,6 +6,10 @@
 
 a) O boletim de voto esteja dobrado em quatro e contido em sobrescrito fechado;
 
-b) Do referido sobrescrito conste o nome, o número de cédula profissional e a assinatura igual à existente na ficha de filiação;
+b) Dentro desse mesmo sobrescrito conste igualmente uma fotocópia simples do bilhete de identidade ou do cartão de cidadão do membro, devendo na mesma ser aposto o respectivo número de membro, e a sua assinatura conforme a do documento de identificação;
 
-c) O sobrescrito seja introduzido noutro e endereçado à mesa eleitoral, por meio de correio registado, até ao dia da votação, inclusive.
+c) O sobrescrito seja introduzido noutro e endereçado à mesa eleitoral, por via postal, e que tenha sido recebido na Ordem até ao dia da votação, inclusive.
+
+3 - O pagamento de todos os custos associados ao voto por correspondência é da inteira responsabilidade do membro.
+
+> Alterado pelo/a Artigo 41.º do/a [Lei n.º 47/2011 - Diário da República n.º 121/2011, Série I de 2011-06-27](https://diariodarepublica.pt/dr/detalhe/lei/47-2011-670537), em vigor a partir de 2011-07-27

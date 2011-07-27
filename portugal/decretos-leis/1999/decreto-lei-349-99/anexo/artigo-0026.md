@@ -1,10 +1,10 @@
 ###### Artigo 26.º — Definição e enumeração
 
-1 - A Associação integra colégios de especialidades, os quais agrupam os engenheiros técnicos que exercem a sua profissão no domínio correspondente a cada uma das especialidades.
+1 - A Ordem integra colégios de especialidades, os quais agrupam os engenheiros técnicos que exercem a sua profissão no domínio correspondente a cada uma das especialidades.
 
-2 - Entende-se por especialidade um domínio da actividade da engenharia técnica, com características técnicas e científicas próprias.
+2 - Entende-se por especialidade, que se pode organizar por áreas de conhecimento, um domínio da actividade da engenharia com características técnicas e científicas próprias.
 
-3 - Para além das que vierem a ser reconhecidas pelos órgãos competentes, são desde já criadas na Associação as seguintes especialidades:
+3 - Para além das que vierem a ser reconhecidas pelos órgãos competentes, são desde já criadas na Ordem as seguintes especialidades:
 
 a) Engenharia civil;
 
@@ -20,12 +20,30 @@ f) Engenharia informática;
 
 g) Engenharia geotécnica;
 
-h) Engenharia agrária.
+h) Engenharia agrária;
 
-4 - Os titulares de bacharelato em Engenharia, ou em área legalmente equiparada, com uma especialidade ainda não estruturada na Associação são inscritos naquela que o conselho da profissão considere como a mais adequada de entre as especialidades reconhecidas.
+i) Engenharia geográfica/topográfica;
+
+j) Engenharia de ambiente;
+
+k) Engenharia de segurança;
+
+l) Engenharia aeronáutica;
+
+m) Engenharia de transportes;
+
+n) Engenharia da protecção civil;
+
+o) Engenharia alimentar;
+
+p) Engenharia industrial e da qualidade.
+
+4 - Os titulares do grau académico referido no n.º 1 do artigo 1.º, com uma especialidade ainda não organizada na Ordem, são inscritos naquela que o conselho da profissão considere como a mais adequada de entre as especialidades reconhecidas.
 
 5 - A instituição de novas especialidades e dos respectivos colégios compete ao conselho directivo nacional, mediante parecer do conselho da profissão.
 
 6 - Cada um dos colégios pode associar mais de uma especialidade, de acordo com o voto maioritário dos membros de cada uma das especialidades interessadas.
 
-7 - Cada colégio dispõe de um secretariado.
+7 - (Revogado.)
+
+> Alterado pelo/a Artigo 26.º do/a [Lei n.º 47/2011 - Diário da República n.º 121/2011, Série I de 2011-06-27](https://diariodarepublica.pt/dr/detalhe/lei/47-2011-670537), em vigor a partir de 2011-07-27

@@ -2,4 +2,6 @@
 
 1 - Os cadernos eleitorais devem ser afixados nas sedes nacional e regionais 45 dias antes da data da realização das eleições.
 
-2 - Da inscrição irregular ou de omissão nos cadernos eleitorais pode qualquer eleitor reclamar para a mesa eleitoral nos 15 dias seguintes aos da afixação, devendo esta decidir da reclamação no prazo de quarenta e oito horas.
+2 - Da inscrição irregular ou de omissão nos cadernos eleitorais pode qualquer eleitor reclamar para a mesa eleitoral nos 15 dias seguintes aos da afixação, devendo esta decidir da reclamação no prazo de 4 dias.
+
+> Alterado pelo/a Artigo 33.º do/a [Lei n.º 47/2011 - Diário da República n.º 121/2011, Série I de 2011-06-27](https://diariodarepublica.pt/dr/detalhe/lei/47-2011-670537), em vigor a partir de 2011-07-27

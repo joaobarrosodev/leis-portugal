@@ -14,10 +14,18 @@ a) Discutir e propor planos de acção relativos a questões profissionais no â
 
 b) Discutir, dar parecer e propor planos de acção relativos à formação, actualização e especialização dos engenheiros técnicos;
 
-c) Dar parecer sobre matérias da especialização, bem como as de admissão e de qualificação;
+c) Propor a elaboração de regulamentos;
 
-d) Dar parecer sobre matérias da especialidade do colégio, ou outras referentes à Associação, quando solicitado pelo conselho directivo nacional ou pelo conselho da profissão;
+d) Dar parecer sobre matérias da especialização, bem como as de admissão e de qualificação;
 
-e) Apoiar o conselho directivo nacional no domínio da respectiva especialidade;
+e) Dar parecer sobre matérias da especialidade do colégio, ou outras referentes à Ordem, quando solicitado pelo conselho directivo nacional ou pelo conselho da profissão;
 
-f) Participar na actividade geral da Associação através do conselho da profissão.
+f) Apoiar o conselho directivo nacional no domínio da respectiva especialidade;
+
+g) Participar na actividade geral da Ordem através do conselho da profissão.
+
+6 - Os colégios de especialidades têm sede na secção regional a que o presidente do respectivo colégio pertence.
+
+7 - As despesas do colégio são assumidas pelas secções regionais onde o mesmo se encontra sediado.
+
+> Alterado pelo/a Artigo 27.º do/a [Lei n.º 47/2011 - Diário da República n.º 121/2011, Série I de 2011-06-27](https://diariodarepublica.pt/dr/detalhe/lei/47-2011-670537), em vigor a partir de 2011-07-27

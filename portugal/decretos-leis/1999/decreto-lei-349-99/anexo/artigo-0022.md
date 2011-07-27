@@ -1,10 +1,10 @@
 ###### Artigo 22.º — Conselhos directivos de secção
 
-1 - Os conselhos directivos de secção são constituídos por um presidente, um vice-presidente, um secretário, um tesoureiro e um vogal.
+1 - Os conselhos directivos de secção são constituídos por um presidente, um vice-presidente, um secretário, um tesoureiro e um vogal, eleitos em lista.
 
 2 - Compete aos conselhos directivos de secção:
 
-a) Promover acções tendentes à realização dos objectivos da Associação, de acordo com as grandes linhas de actuação definidas pelo conselho directivo nacional;
+a) Promover acções tendentes à realização dos objectivos da Ordem, de acordo com as grandes linhas de actuação definidas pelo conselho directivo nacional;
 
 b) Representar a respectiva secção regional, em juízo e fora dele;
 
@@ -28,6 +28,8 @@ l) Convocar reuniões de esclarecimento e debate relativas a referendos a realiz
 
 m) Receber e instruir os pedidos de inscrição e promover o registo dos membros;
 
-n) Propor membros honorários;
+n) (Revogada.)
 
 o) Elaborar e aprovar os regulamentos necessários ao funcionamento dos respectivos serviços.
+
+> Alterado pelo/a Artigo 22.º do/a [Lei n.º 47/2011 - Diário da República n.º 121/2011, Série I de 2011-06-27](https://diariodarepublica.pt/dr/detalhe/lei/47-2011-670537), em vigor a partir de 2011-07-27

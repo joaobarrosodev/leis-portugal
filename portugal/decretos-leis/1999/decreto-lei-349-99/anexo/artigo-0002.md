@@ -1,27 +1,35 @@
 ###### Artigo 2.º — Atribuições
 
-São atribuições da Associação:
+São atribuições da Ordem:
 
 a) Conceder o título de engenheiro técnico;
 
-b) Zelar pela função social, dignidade e prestígio da profissão de engenheiro técnico, promovendo a valorização profissional e científica dos seus associados e a defesa e o respeito pelos respectivos princípios deontológicos;
+b) Regular o acesso e exercício da profissão de engenheiro técnico;
 
-c) Efectuar o registo de todos os engenheiros técnicos;
+c) Criar níveis de qualificação profissional e atribuir títulos de especialista;
 
-d) Propor ao Governo a elaboração de regulamentação sobre a respectiva actividade profissional;
+d) Zelar pela função social, dignidade e prestígio da profissão de engenheiro técnico, promovendo a valorização profissional e científica dos seus associados e a defesa e o respeito pelos respectivos princípios deontológicos;
 
-e) Representar os engenheiros técnicos junto dos órgãos de soberania e colaborar com os órgãos da Administração Pública sempre que estejam em causa matérias que se relacionem com a prossecução dos seus fins;
+e) Efectuar o registo de todos os engenheiros técnicos;
 
-f) Contribuir para a defesa e promoção da engenharia técnica, sendo ouvida sobre os projectos de diplomas legislativos que interessem à prossecução dos seus fins;
+f) Elaborar a regulamentação sobre a respectiva actividade profissional;
 
-g) Defender os direitos e interesses legítimos dos seus membros;
+g) Representar os engenheiros técnicos junto dos órgãos de soberania e colaborar com os órgãos da Administração Pública sempre que esteja em causa matérias que se relacionem com a prossecução dos seus fins;
 
-h) Fazer respeitar o código deontológico e exercer jurisdição disciplinar sobre todos os engenheiros técnicos que exerçam a profissão no território nacional;
+h) Contribuir para a defesa e promoção da engenharia, sendo ouvida sobre os projectos de diplomas legislativos que interessem à Engenharia;
 
-i) Promover o intercâmbio de ideias e experiências entre os membros e com organismos congéneres estrangeiros, bem como acções de coordenação interdisciplinar;
+i) Defender os direitos e interesses legítimos dos seus membros;
 
-j) Promover, patrocinar e apoiar a edição de publicações que contribuam para um melhor esclarecimento público sobre as implicações e a relevância da engenharia técnica;
+j) Fazer respeitar o código deontológico e exercer jurisdição disciplinar sobre todos os engenheiros técnicos que exerçam a profissão no território nacional;
 
-l) Colaborar com escolas, institutos politécnicos, faculdades e outras instituições em iniciativas que visem a formação dos engenheiros técnicos;
+k) Promover o intercâmbio de ideias e experiências entre os membros e com organismos congéneres estrangeiros, bem como acções de coordenação interdisciplinar;
 
-m) Prestar serviços aos seus membros.
+l) Promover, patrocinar e apoiar a edição de publicações que contribuam para um melhor esclarecimento público sobre as implicações e a relevância da engenharia;
+
+m) Colaborar com escolas, universidades, institutos politécnicos, faculdades e outras instituições em iniciativas que visem a formação dos engenheiros técnicos;
+
+n) Prestar serviços aos seus membros;
+
+o) Participar no processo oficial de acreditação e avaliação dos cursos que dão acesso à profissão de engenheiro técnico.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 47/2011 - Diário da República n.º 121/2011, Série I de 2011-06-27](https://diariodarepublica.pt/dr/detalhe/lei/47-2011-670537), em vigor a partir de 2011-07-27

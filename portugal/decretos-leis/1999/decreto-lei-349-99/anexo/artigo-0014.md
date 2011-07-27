@@ -1,19 +1,23 @@
 ###### Artigo 14.º — Presidente
 
-1 - O presidente e os dois vice-presidentes da Associação são eleitos.
+1 - O bastonário e os três vice-presidentes da Ordem são eleitos em lista.
 
-2 - Compete ao presidente:
+2 - Compete ao bastonário:
 
-a) Representar a Associação, em juízo e fora dele;
+a) Representar a Ordem, em juízo e fora dele;
 
 b) Presidir, com voto de qualidade, ao conselho directivo nacional e à assembleia de representantes;
 
-c) Presidir ao conselho da profissão;
+c) (Revogada.)
 
 d) Convocar a assembleia de representantes;
 
-e) Despachar o expediente corrente do conselho directivo nacional.
+e) Despachar o expediente corrente do conselho directivo nacional;
 
-3 - O presidente é coadjuvado por dois vice-presidentes, que o substituem nas suas ausências ou impedimentos.
+f) Propor, ao conselho directivo nacional, a personalidade para ocupar o cargo de provedor da Ordem.
 
-4 - O presidente pode delegar competências nos vice-presidentes e nos presidentes dos conselhos directivos de secção.
+3 - O bastonário é coadjuvado por três vice-presidentes, que o substituem nas suas ausências ou impedimentos.
+
+4 - O bastonário pode delegar competências nos vice-presidentes e nos presidentes dos conselhos directivos de secção.
+
+> Alterado pelo/a Artigo 14.º do/a [Lei n.º 47/2011 - Diário da República n.º 121/2011, Série I de 2011-06-27](https://diariodarepublica.pt/dr/detalhe/lei/47-2011-670537), em vigor a partir de 2011-07-27

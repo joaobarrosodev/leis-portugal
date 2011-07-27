@@ -2,19 +2,23 @@
 
 1 - A assembleia de representantes é constituída por:
 
-a) O presidente e os vice-presidentes da Associação;
+a) O bastonário e os vice-presidentes da Ordem;
 
 b) Os restantes membros do conselho directivo nacional;
 
-c) Os presidentes das assembleias de secção;
+c) O presidente da mesa da assembleia geral;
 
-d) Os membros do conselho fiscal nacional;
+d) Os presidentes das mesas das assembleias de secção;
 
-e) Os presidentes dos colégios de especialidades.
+e) O presidente do conselho fiscal nacional;
 
-2 - A organização das reuniões da assembleia cabe à secção regional onde aquelas se realizem.
+f) O presidente do conselho de profissão;
 
-3 - A mesa da assembleia de representantes é formada pelos presidentes das assembleias de secção e presidida pelo presidente da assembleia de secção onde a reunião tiver lugar.
+g) Os presidentes dos colégios de especialidades.
+
+2 - (Revogado.)
+
+3 - A assembleia de representantes é presidida pelo bastonário da Ordem.
 
 4 - Compete à assembleia de representantes:
 
@@ -22,10 +26,12 @@ a) Deliberar sobre os assuntos que o conselho directivo nacional decida submeter
 
 b) Apreciar o plano de actividades e o orçamento anual, a submeter à assembleia geral;
 
-c) Fixar as jóias e quotas a cobrar pelas secções, bem como a percentagem destas receitas destinadas às secções;
+c) Fixar as jóias e quotas a cobrar aos membros, bem como a percentagem destas receitas destinadas às secções regionais;
 
 d) Aprovar todos os regulamentos mencionados no presente Estatuto respeitantes aos órgãos nacionais;
 
 e) Deliberar, mediante proposta do conselho directivo nacional, sobre a realização de referendos.
 
-5 - A assembleia de representantes, convocada pelo presidente, reúne ordinariamente até 30 de Novembro de cada ano, para os fins previstos nas alíneas b) e c) do número anterior, e extraordinariamente por iniciativa do conselho directivo nacional ou das assembleias de secção.
+5 - A assembleia de representantes, convocada pelo bastonário, reúne ordinariamente até 30 de Novembro de cada ano, para os fins previstos nas alíneas b) e c) do número anterior, e extraordinariamente por iniciativa do conselho directivo nacional.
+
+> Alterado pelo/a Artigo 15.º do/a [Lei n.º 47/2011 - Diário da República n.º 121/2011, Série I de 2011-06-27](https://diariodarepublica.pt/dr/detalhe/lei/47-2011-670537), em vigor a partir de 2011-07-27
