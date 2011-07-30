@@ -10,7 +10,7 @@ Para efeitos da presente decisão, entende-se por:
 
 4. «Regime de não interferências e não protecção», regime em que não é possível causar interferências prejudiciais a outros utilizadores da faixa e em que não pode ser reivindicada protecção contra interferências prejudiciais provocadas por outros sistemas ou serviços que funcionem na mesma faixa;
 
-5. «Data de referência», a data de 30 de Junho 2013;
+5. «Datas de referência», a data de 30 de Junho 2013 para as frequências entre 21,65 e 24,25 GHz e a data de 1 de Janeiro de 2018 para as frequências entre 24,25 e 26,65 GHz;
 
 6. «Data de transição», a data de 30 de Junho de 2007;
 

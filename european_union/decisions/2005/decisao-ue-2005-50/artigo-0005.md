@@ -8,10 +8,6 @@ b) Disponibilização ou não de informação adequada pelos Estados-Membros ou 
 
 c) Se a utilização individual ou cumulativa de radares de curto alcance para automóveis na faixa dos 24 GHz está a causar ou poderá causar, a curto prazo, interferências prejudiciais para outros utilizadores da faixa dos 24 GHz ou de faixas adjacentes em, pelo menos, um Estado-Membro ou se o limiar referido na alínea a) foi atingido;
 
-d) Contínua adequação da data de referência.
+d) Contínua adequação [**►M1**](http://publications.europa.eu/resource/celex/32011D0485) das datas de referência**◄**.
 
-2. Para além do processo de revisão previsto no n.º 1, será efectuada uma revisão de fundo o mais tardar até 31 de Dezembro de 2009, a fim de verificar a relevância dos pressupostos iniciais relativos ao funcionamento de radares de curto alcance na faixa dos 24 GHz, bem como de verificar se o desenvolvimento da tecnologia de radar de curto alcance para automóveis na faixa dos 79 GHz está a progredir de forma a garantir a disponibilidade de aplicações de radar de curto alcance a funcionar nessa faixa do espectro de radiofrequências até 1 de Julho de 2013.
-
-3. A revisão de fundo pode ser desencadeada mediante pedido fundamentado apresentado por um membro do Comité do Espectro de Radiofrequências ou por iniciativa própria da Comissão.
-
-4. Os Estados-Membros assistirão a Comissão na execução das revisões referidas nos n.^os^ 1 e 2, garantindo a recolha das informações necessárias e a sua entrega à Comissão atempadamente, em especial das informações enumeradas no anexo 1.
+4. Os Estados-Membros assistem a Comissão na observação a que se refere o n.º 1, garantindo a recolha das informações necessárias e o seu fornecimento atempado à Comissão, em especial as informações enumeradas no anexo.
