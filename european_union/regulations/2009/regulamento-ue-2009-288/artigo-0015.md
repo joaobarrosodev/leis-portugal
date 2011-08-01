@@ -4,9 +4,9 @@
 
 A partir de 2010, os Estados-Membros comunicam à Comissão anualmente, após o termo do período referido no n.º 1 do artigo 4.º e até 30 de Novembro do ano de termo desse período:
 
-a) Os resultados do exercício de monitorização, previsto no artigo 12.º, n.º 1;
+a) Os resultados do exercício de monitorização previsto no artigo 12.º, n.º 1, para o endereço de correio electrónico AGRI-HORT-SCHOOLFRUIT@ec.europa.eu;
 
-b) As verificações *in loco* efectuadas em conformidade com os artigos 13.º e 16.º e as constatações correspondentes.
+b) Os pormenores e resultados das verificações *in loco* efectuadas em conformidade com os artigos 13.º e 16.º para o endereço de correio electrónico AGRI-J2@ec.europa.eu.
 
 2. A forma e o conteúdo das comunicações referidas no n.º 1 são definidos por orientações disponibilizadas pela Comissão aos Estados-Membros. Esses modelos não são aplicáveis antes de o Comité de Gestão para a Organização Comum dos Mercados Agrícolas ser informado.
 

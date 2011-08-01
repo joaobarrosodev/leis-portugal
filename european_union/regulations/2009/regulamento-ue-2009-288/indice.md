@@ -14,9 +14,7 @@
 
 [Artigo 6.º — Condições gerais de concessão da ajuda](artigo-0006.md)
 
-[Artigo 7.º — Condições gerais de aprovação dos requerentes da ajuda](artigo-0007.md)
-
-[Artigo 8.º — Condições específicas de aprovação de determinados requerentes](artigo-0008.md)
+[Artigo 7.º — Condições de aprovação dos requerentes da ajuda](artigo-0007.md)
 
 [Artigo 9.º — Suspensão e revogação da aprovação](artigo-0009.md)
 
@@ -50,8 +48,8 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/0db860ac-d149-4959-b29f-29a5166e001b.0018.03/DOC_1#src.E0001)) JO L 299 de 16.11.2007, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/9b929dd4-97bf-4a4b-a65b-2c939d6e7419.0018.03/DOC_1#src.E0001)) JO L 299 de 16.11.2007, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/0db860ac-d149-4959-b29f-29a5166e001b.0018.03/DOC_1#src.E0002)) JO L 5 de 9.1.2009, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/9b929dd4-97bf-4a4b-a65b-2c939d6e7419.0018.03/DOC_1#src.E0002)) JO L 5 de 9.1.2009, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/0db860ac-d149-4959-b29f-29a5166e001b.0018.03/DOC_1#src.E0003)) JO L 141 de 30.4.2004, p. 18.
+> ([^3^](http://publications.europa.eu/resource/cellar/9b929dd4-97bf-4a4b-a65b-2c939d6e7419.0018.03/DOC_1#src.E0003)) JO L 141 de 30.4.2004, p. 18.
