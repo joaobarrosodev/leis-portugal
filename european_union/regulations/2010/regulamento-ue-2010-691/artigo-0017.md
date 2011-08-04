@@ -4,4 +4,6 @@
 
 2. Caso a Comissão constate uma quebra significativa e persistente no desempenho de um Estado-Membro ou bloco funcional de espaço aéreo, que afecte outros Estados participantes no céu único europeu e/ou a totalidade do espaço aéreo europeu, pode solicitar aos Estados-Membros em questão, à autoridade supervisora nacional ou do bloco funcional de espaço aéreo ou ao organismo em causa que defina, aplique e comunique à Comissão medidas adequadas para atingir os objectivos estabelecidos no plano de desempenho respectivo.
 
+2A. A Comissão acompanha a aplicação do plano de desempenho do gestor da rede. Se, durante o período de referência, os objectivos não forem atingidos, a Comissão aplica as medidas adequadas que estão especificadas no plano de desempenho, a fim de rectificar a situação. Para este efeito, são utilizados os valores anuais do plano de desempenho.
+
 3. Pelo menos uma vez por ano e sempre que exista o risco de os objectivos de desempenho não serem atingidos, os Estados-Membros apresentam relatórios à Comissão sobre o controlo dos planos e objectivos de desempenho pelas suas autoridades supervisoras nacionais ou dos blocos funcionais de espaço aéreo. A Comissão apresenta, pelo menos uma vez por ano, um relatório ao Comité do Céu Único sobre a consecução dos objectivos de desempenho.

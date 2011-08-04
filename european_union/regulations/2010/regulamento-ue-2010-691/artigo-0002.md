@@ -4,7 +4,7 @@ Para efeitos do presente regulamento, são aplicáveis as definições do artigo
 
 São, além disso, aplicáveis as seguintes definições:
 
-a) «Operador de aeroporto», «entidade gestora de um aeroporto» tal como definido no Regulamento (CEE) n.º 95/93 do Conselho, de 18 de Janeiro de 1993, relativo às normas comuns aplicáveis à atribuição de faixas horárias nos aeroportos da Comunidade [([^9])](http://publications.europa.eu/resource/cellar/216082b1-1808-4eb3-a4fd-41787111ebb9.0001.02/DOC_1#ntr9-L_2010201PT.01000101-E0009);
+a) «Operador de aeroporto», «entidade gestora de um aeroporto» tal como definido no Regulamento (CEE) n.º 95/93 do Conselho, de 18 de Janeiro de 1993, relativo às normas comuns aplicáveis à atribuição de faixas horárias nos aeroportos da Comunidade ([^9^](http://publications.europa.eu/resource/cellar/b2037bc3-81db-4846-881b-8bd2e5ee2dab.0018.03/DOC_1#E0009));
 
 b) «Dados», informações qualitativas, quantitativas e outras informações pertinentes relacionadas com o desempenho da navegação aérea, recolhidas e tratadas sistematicamente pela Comissão, ou em nome desta, para efeitos da aplicação do sistema de desempenho;
 

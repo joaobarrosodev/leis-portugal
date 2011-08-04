@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2010-08-03 | Regulamento (UE) n. ° 691/2010 da Comissão, de 29 de Julho de 2010 |
+| 2011-08-04 | REGULAMENTO (UE) N. o 677/2011 |

@@ -28,7 +28,9 @@ j) controlo, avaliação comparativa e análise do desempenho das funções de r
 
 k) controlo permanente do desempenho global da rede de gestão do tráfego aéreo (ATM), incluindo a preparação de relatórios anuais para o Comité do Céu Único;
 
-l) avaliação da consecução dos objectivos de desempenho no final de cada período de referência com vista à preparação do período seguinte.
+l) avaliação da consecução dos objectivos de desempenho no final de cada período de referência com vista à preparação do período seguinte;
+
+m) avaliação do plano de desempenho do gestor da rede, incluindo a sua coerência com os objectivos de desempenho a nível da União Europeia.
 
 4. A pedido da Comissão, o órgão de análise do desempenho fornece informações *ad hoc* ou relatórios sobre questões no domínio do desempenho.
 

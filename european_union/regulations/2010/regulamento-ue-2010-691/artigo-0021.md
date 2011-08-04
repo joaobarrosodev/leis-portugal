@@ -1,6 +1,6 @@
 ###### Artigo 21.º — Divulgação da informação
 
-1. A Comissão divulga informação geral para efeitos dos objectivos definidos no artigo 11.º do Regulamento (CE) n.º 549/204, em conformidade com o Regulamento (CE) n.º 1049/2001 do Parlamento Europeu e do Conselho, de 30 de Maio de 2001, relativo ao acesso do público aos documentos do Parlamento Europeu, do Conselho e da Comissão [([^11])](http://publications.europa.eu/resource/cellar/216082b1-1808-4eb3-a4fd-41787111ebb9.0001.02/DOC_1#ntr11-L_2010201PT.01000101-E0011), nomeadamente o seu artigo 4.º, e com o artigo 18.º do Regulamento (CE) n.º 550/2004.
+1. A Comissão divulga informação geral para efeitos dos objectivos definidos no artigo 11.º do Regulamento (CE) n.º 549/204, em conformidade com o Regulamento (CE) n.º 1049/2001 do Parlamento Europeu e do Conselho, de 30 de Maio de 2001, relativo ao acesso do público aos documentos do Parlamento Europeu, do Conselho e da Comissão ([^12^](http://publications.europa.eu/resource/cellar/b2037bc3-81db-4846-881b-8bd2e5ee2dab.0018.03/DOC_1#E0012)), nomeadamente o seu artigo 4.º, e com o artigo 18.º do Regulamento (CE) n.º 550/2004.
 
 2. A informação contemplada no artigo 3.º, n.º 3, alínea a), é colocada à disposição do público para consulta pelas partes interessadas, nomeadamente por meios electrónicos.
 

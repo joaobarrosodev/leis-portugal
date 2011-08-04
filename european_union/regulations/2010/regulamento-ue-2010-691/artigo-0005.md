@@ -8,7 +8,7 @@ a) garantem que o plano de desempenho está conforme com o modelo constante do a
 
 b) notificam a Comissão da autoridade supervisora nacional ou do organismo que é responsável pela coordenação a nível do bloco funcional de espaço aéreo e pelas relações com a Comissão no que respeita à aplicação do plano de desempenho;
 
-c) tomam as medidas necessárias para garantir que: i) seja definido um único objectivo para cada indicador de desempenho fundamental, ii) as medidas referidas no artigo 11.º, n.º 3, alínea d), do Regulamento (CE) n.º 549/2004 sejam definidas e aplicadas durante o período de referência nos casos em que os objectivos não sejam atingidos. Para este efeito, são utilizados os valores anuais do plano de desempenho, iii) as consequências do cumprimento ou incumprimento dos objectivos sejam adequadamente repartidas pelo bloco funcional de espaço aéreo;
+c) tomam as medidas necessárias para garantir que:
 
 i) seja definido um único objectivo para cada indicador de desempenho fundamental,
 
