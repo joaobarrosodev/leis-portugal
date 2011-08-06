@@ -10,4 +10,4 @@
 
 — azul de metileno: 0,40 gramas.
 
-À temperatura de 20 °C, o produto final, no seu estado inalterado, deverá atingir 93 % (vol.).
+À temperatura de 20 ºC, o produto final, no seu estado inalterado, deverá atingir 93 % (vol.).

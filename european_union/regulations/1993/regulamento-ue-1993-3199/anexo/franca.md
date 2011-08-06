@@ -12,7 +12,7 @@ Definição:
 
 Em conformidade com o decreto ministerial de 7 de Maio de 1955, adoptado após consulta do Serviço de Laboratório do Ministério dos Assuntos Económicos e das Finanças, o metileno da *Régie* deve preencher as seguintes condições:
 
-— deve titular 90 % vol a uma temperatura de 20 °C, com uma tolerância de 0,5,
+— deve titular 90 % vol a uma temperatura de 20 ºC, com uma tolerância de 0,5,
 
 — deve conter pelo menos 6 % de impurezas pirogénicas (exceptuando os produtos que podem ser saponificados pela soda, expressos em acetato de metilo),
 

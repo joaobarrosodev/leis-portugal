@@ -16,4 +16,4 @@ Por hectolitro de álcool puro (1 hl a.), adicionar:
 
 2 gramas de benzoato de denatónio.
 
-O hectolitro de álcool puro (hl a.) é medido à temperatura de 20 °C.
+O hectolitro de álcool puro (hl a.) é medido à temperatura de 20 ºC.
