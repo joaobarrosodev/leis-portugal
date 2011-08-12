@@ -8,6 +8,8 @@
 
 [Artigo 1.º-B — Enquadramento no sistema regional de gestão territorial](artigo-0001-b.md)
 
+[Artigo 1.º-C — Parques empresariais](artigo-0001-c.md)
+
 [Artigo 2.º — Publicação dos regulamentos municipais](artigo-0002.md)
 
 [Artigo 3.º — Competências da Região Autónoma da Madeira e do Governo Regional](artigo-0003.md)
