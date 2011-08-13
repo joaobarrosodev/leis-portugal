@@ -20,7 +20,7 @@ h) Pega-rabuda (Pica pica);
 
 i) Gralha-preta (Corvus corone);
 
-j) Melro (Turdus merula);
+j) (Revogado).
 
 k) Pato-real (Anas platyrhynchos);
 
@@ -77,3 +77,5 @@ jj) Veado (Cervus elaphus);
 kk) Corço (Capreolus capreolus);
 
 ll) Muflão (Ovis ammon).
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 260-B/2011 - Diário da República n.º 155/2011, 1º Suplemento, Série I de 2011-08-12](https://diariodarepublica.pt/dr/detalhe/portaria/260-b-2011-140557), em vigor a partir de 2011-08-13
