@@ -30,3 +30,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2010-11-30 | DIRECTIVA 2010/71/UE e mais 2 atos |
 | 2011-03-01 | Directiva 2011/10/UE e mais 3 atos |
 | 2011-07-22 | DIRECTIVA 2011/66/UE e mais 2 atos |
+| 2011-08-16 | DIRECTIVA 2011/71/UE |
