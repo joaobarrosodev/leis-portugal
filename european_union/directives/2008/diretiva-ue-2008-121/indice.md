@@ -68,18 +68,18 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/a6c37378-b6f5-431f-8929-2e186dc82951.0018.03/DOC_1#src.E0001)) JO C 162 de 25.6.2008, p. 40.
+> ([^1^](http://publications.europa.eu/resource/cellar/f11833fb-e570-4ac4-9569-0109a8274857.0018.03/DOC_1#src.E0001)) JO C 162 de 25.6.2008, p. 40.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/a6c37378-b6f5-431f-8929-2e186dc82951.0018.03/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 17 de Junho de 2008 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 16 de Dezembro de 2008.
+> ([^2^](http://publications.europa.eu/resource/cellar/f11833fb-e570-4ac4-9569-0109a8274857.0018.03/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 17 de Junho de 2008 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 16 de Dezembro de 2008.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/a6c37378-b6f5-431f-8929-2e186dc82951.0018.03/DOC_1#src.E0003)) JO L 32 de 3.2.1997, p. 38.
+> ([^3^](http://publications.europa.eu/resource/cellar/f11833fb-e570-4ac4-9569-0109a8274857.0018.03/DOC_1#src.E0003)) JO L 32 de 3.2.1997, p. 38.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/a6c37378-b6f5-431f-8929-2e186dc82951.0018.03/DOC_1#src.E0004)) Ver parte A do anexo VI.
+> ([^4^](http://publications.europa.eu/resource/cellar/f11833fb-e570-4ac4-9569-0109a8274857.0018.03/DOC_1#src.E0004)) Ver parte A do anexo VI.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/a6c37378-b6f5-431f-8929-2e186dc82951.0018.03/DOC_1#src.E0005)) JO L 184 de 17.7.1999, p. 23.
+> ([^5^](http://publications.europa.eu/resource/cellar/f11833fb-e570-4ac4-9569-0109a8274857.0018.03/DOC_1#src.E0005)) JO L 184 de 17.7.1999, p. 23.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/a6c37378-b6f5-431f-8929-2e186dc82951.0018.03/DOC_1#src.E0006)) JO L 32 de 3.2.1997, p. 1.
+> ([^6^](http://publications.europa.eu/resource/cellar/f11833fb-e570-4ac4-9569-0109a8274857.0018.03/DOC_1#src.E0006)) JO L 32 de 3.2.1997, p. 1.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/a6c37378-b6f5-431f-8929-2e186dc82951.0018.03/DOC_1#src.E0007)) JO L 83 de 30.3.1973, p. 1.
+> ([^7^](http://publications.europa.eu/resource/cellar/f11833fb-e570-4ac4-9569-0109a8274857.0018.03/DOC_1#src.E0007)) JO L 83 de 30.3.1973, p. 1.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/a6c37378-b6f5-431f-8929-2e186dc82951.0018.03/DOC_1#src.E0010)) Para os produtos constantes deste ponto e vendidos em partes cortadas, a etiquetagem global é a do rolo. Entre as cordas e cordame previstos neste ponto figuram, nomeadamente, os destinados a alpinismo e a desportos náuticos.
+> ([^8^](http://publications.europa.eu/resource/cellar/f11833fb-e570-4ac4-9569-0109a8274857.0018.03/DOC_1#src.E0010)) Para os produtos constantes deste ponto e vendidos em partes cortadas, a etiquetagem global é a do rolo. Entre as cordas e cordame previstos neste ponto figuram, nomeadamente, os destinados a alpinismo e a desportos náuticos.

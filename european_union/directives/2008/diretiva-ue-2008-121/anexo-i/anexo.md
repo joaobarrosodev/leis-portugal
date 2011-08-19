@@ -2,8 +2,8 @@
 
 | N.º | Denominação | Descrição das fibras |
 | --- | --- | --- |
-| 1 | lã [(^1^)](http://publications.europa.eu/resource/cellar/a6c37378-b6f5-431f-8929-2e186dc82951.0018.03/DOC_1#E0008) | Fibra do velo do ovino (*Ovis aries*) |
-| 2 | alpaca, lama, camelo, caxemira, mohair, angorá, vicunha, iaque, guanaco, caxegorá, castor e lontra, precedido ou não da denominação «lã» ou «pêlo» [(^1^)](http://publications.europa.eu/resource/cellar/a6c37378-b6f5-431f-8929-2e186dc82951.0018.03/DOC_1#E0008) | Pêlos dos seguintes animais: alpaca, lama, camelo, cabra caxemira, cabra angorá, coelho angorá, vicunha, iaque, guanaco, cabra caxegorá (cruzamento da cabra caxemira e da cabra angorá), castor e lontra |
+| 1 | lã [(^1^)](http://publications.europa.eu/resource/cellar/f11833fb-e570-4ac4-9569-0109a8274857.0018.03/DOC_1#E0008) | Fibra do velo do ovino (*Ovis aries*) |
+| 2 | alpaca, lama, camelo, caxemira, mohair, angorá, vicunha, iaque, guanaco, caxegorá, castor e lontra, precedido ou não da denominação «lã» ou «pêlo» [(^1^)](http://publications.europa.eu/resource/cellar/f11833fb-e570-4ac4-9569-0109a8274857.0018.03/DOC_1#E0008) | Pêlos dos seguintes animais: alpaca, lama, camelo, cabra caxemira, cabra angorá, coelho angorá, vicunha, iaque, guanaco, cabra caxegorá (cruzamento da cabra caxemira e da cabra angorá), castor e lontra |
 | 3 | pêlo ou crina com ou sem indicação da espécie animal (por exemplo pêlo de bovino, pêlo de cabra comum, crina de cavalo) | Pêlos de diversos animais não mencionados nos pontos 1 e 2 |
 | 4 | seda | Fibra proveniente exclusivamente dos insectos sericígenos |
 | 5 | algodão | Fibra proveniente da semente do algodoeiro (*Gossypium*) |
@@ -34,7 +34,7 @@
 | 30 | poliamida ou nylon | Fibra formada por macromoléculas lineares sintéticas contendo na cadeia a repetição de ligações amida, estando pelo menos 85 % ligadas a unidades alifáticas ou cicloalifáticas |
 | 31 | aramida | Fibra formada por macromoléculas lineares sintéticas constituídas por grupos aromáticos ligados entre si por ligações amida e imida, das quais pelo menos 85 % estão directamente unidas a dois núcleos aromáticos e cujo número de ligações imida, se existirem, não pode exceder o das ligações amida |
 | 32 | poliimida | Fibra formada por macromoléculas lineares sintéticas contendo na cadeia a repetição de unidades imida |
-| 33 | liocel [(^2^)](http://publications.europa.eu/resource/cellar/a6c37378-b6f5-431f-8929-2e186dc82951.0018.03/DOC_1#E0009) | Fibra de celulose regenerada obtida por um processo de dissolução e fiação em solvente orgânico, sem formação de derivados |
+| 33 | liocel [(^2^)](http://publications.europa.eu/resource/cellar/f11833fb-e570-4ac4-9569-0109a8274857.0018.03/DOC_1#E0009) | Fibra de celulose regenerada obtida por um processo de dissolução e fiação em solvente orgânico, sem formação de derivados |
 | 34 | polilactida | Fibra formada por macromoléculas lineares cuja cadeia contenha, pelo menos, 85 %, em massa, de unidades de éster do ácido láctico derivado de açúcares naturais e que possua uma temperatura de fusão de, pelo menos, 135 °C |
 | 35 | poliéster | Fibra formada por macromoléculas lineares cuja cadeia contenha, pelo menos, 85 %, em massa, dum éster de um diol e do ácido tereftálico |
 | 36 | polietileno | Fibra formada por macromoléculas lineares saturadas de hidrocarbonetos alifáticos não substituídos |
@@ -51,5 +51,7 @@
 | 47 | elastolefina | Fibra formada de pelo menos 95 % (em massa) de macromoléculas parcialmente reticuladas, compostas de etileno e pelo menos uma outra olefina e que, quando esticada até atingir uma vez e meia o seu comprimento inicial, recupera rápida e substancialmente este comprimento logo que a força de tracção deixa de ser aplicada |
 | [▼M1](http://publications.europa.eu/resource/celex/32009L0121) |  |  |
 | 48 | Melamina | Fibra formada de pelo menos 85 % em massa de macromoléculas reticuladas compostas de derivados de melamina |
+| [▼M2](http://publications.europa.eu/resource/celex/32011L0073) |  |  |
+| [**►C1**](http://publications.europa.eu/resource/celex/32011L0073R%2801%29) 49**◄** | [**►C1**](http://publications.europa.eu/resource/celex/32011L0073R%2801%29) bicomponente de polipropileno/poliamida**◄** | [**►C1**](http://publications.europa.eu/resource/celex/32011L0073R%2801%29) fibra bicomponente formada por 10 % a 25 %**◄** em massa de fibrilhas de poliamida incorporadas em matriz de polipropileno |
 | [▼B](http://publications.europa.eu/resource/celex/32008L0121) |  |  |
 | (^1^)A denominação «lã» que consta do ponto 1 pode igualmente ser utilizada para indicar uma mistura de fibras proveniente do velo do ovino e de pêlos indicados no ponto 2, terceira coluna. (^2^)Por «solvente orgânico» entende-se essencialmente uma mistura de produtos químicos orgânicos e água. |  |  |

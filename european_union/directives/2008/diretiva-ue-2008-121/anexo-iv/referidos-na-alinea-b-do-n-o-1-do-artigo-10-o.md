@@ -22,7 +22,7 @@
 
 11. Embalagens novas vendidas como tais
 
-12. Cordéis para embalagem e fins agrícolas: cordéis, cordas e cordame não referidos no ponto 38 do Anexo III ([^8^](http://publications.europa.eu/resource/cellar/a6c37378-b6f5-431f-8929-2e186dc82951.0018.03/DOC_1#E0010))
+12. Cordéis para embalagem e fins agrícolas: cordéis, cordas e cordame não referidos no ponto 38 do Anexo III ([^8^](http://publications.europa.eu/resource/cellar/f11833fb-e570-4ac4-9569-0109a8274857.0018.03/DOC_1#E0010))
 
 13. «Napperons»
 

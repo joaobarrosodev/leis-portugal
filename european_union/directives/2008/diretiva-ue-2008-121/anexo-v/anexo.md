@@ -4,10 +4,10 @@
 | --- | --- | --- |
 | 1-2 | Lã e pêlos: |  |
 | fibras penteadas | 18,25 |  |
-| fibras cardadas | 17,00 [(^1^)](http://publications.europa.eu/resource/cellar/a6c37378-b6f5-431f-8929-2e186dc82951.0018.03/DOC_1#E0011) |  |
+| fibras cardadas | 17,00 [(^1^)](http://publications.europa.eu/resource/cellar/f11833fb-e570-4ac4-9569-0109a8274857.0018.03/DOC_1#E0011) |  |
 | 3 | Pêlos: |  |
 | fibras penteadas | 18,25 |  |
-| fibras cardadas | 17,00 [(^1^)](http://publications.europa.eu/resource/cellar/a6c37378-b6f5-431f-8929-2e186dc82951.0018.03/DOC_1#E0011) |  |
+| fibras cardadas | 17,00 [(^1^)](http://publications.europa.eu/resource/cellar/f11833fb-e570-4ac4-9569-0109a8274857.0018.03/DOC_1#E0011) |  |
 | Crina: |  |  |
 | fibras penteadas | 16,00 |  |
 | fibras cardadas | 15,00 |  |
@@ -70,5 +70,7 @@
 | 47 | Elastolefina | 1,50 |
 | [▼M1](http://publications.europa.eu/resource/celex/32009L0121) |  |  |
 | 48 | Melamina | 7,00 |
+| [▼M2](http://publications.europa.eu/resource/celex/32011L0073) |  |  |
+| [**►C1**](http://publications.europa.eu/resource/celex/32011L0073R%2801%29) 49**◄** | [**►C1**](http://publications.europa.eu/resource/celex/32011L0073R%2801%29) bicomponente de polipropileno/poliamida**◄** | 1,00 |
 | [▼B](http://publications.europa.eu/resource/celex/32008L0121) |  |  |
 | (^1^)A taxa convencional de 17,00 % aplica-se nos casos em que não é possível determinar se o produto têxtil que contém lã e/ou pêlos pertence ao sistema de «penteado» ou «cardado». |  |  |
