@@ -4,11 +4,13 @@
 
 [Artigo 1.º — Objecto](artigo-0001.md)
 
-[Artigo 2.º — Processo e modalidades de reprivatização](artigo-0002.md)
+[Artigo 2.º — Modalidade e procedimentos](artigo-0002.md)
+
+[Artigo 2.º-A — Venda directa](artigo-0002-a.md)
 
 [Artigo 3.º — Concurso público](artigo-0003.md)
 
-[Artigo 4.º — Oferta de venda reservada a trabalhadores](artigo-0004.md)
+[Artigo 4.º — Capital reservado a trabalhadores](artigo-0004.md)
 
 [Artigo 5.º — Indisponibilidade das acções adquiridas por concurso público](artigo-0005.md)
 
