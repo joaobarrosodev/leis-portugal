@@ -451,3 +451,7 @@
 [Artigo 186.º — Norma revogatória](artigo-0186.md)
 
 [Artigo 187.º — Entrada em vigor](artigo-0187.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo — Quadro de alterações e transferências orçamentais](anexo/anexo.md)
