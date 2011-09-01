@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2007-12-31 | Regulamento (CE) n.° 1580/2007 da Comissão, de 21 de Dezembro de 2007 |
+| 2011-09-01 | leis-portugal (ato por identificar) |
