@@ -22,3 +22,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-06-11 | DECISÃO DA COMISSÃO de 4 de Junho de 2009 e mais 1 ato |
 | 2010-02-26 | DECISÃO DA COMISSÃO de 25 de Fevereiro de 2010 |
 | 2010-09-25 | DECISÃO DA COMISSÃO de 24 de Setembro de 2010 |
+| 2011-09-10 | DECISÃO DA COMISSÃO de 8 de Setembro de 2011 |

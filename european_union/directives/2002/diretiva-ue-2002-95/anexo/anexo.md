@@ -58,6 +58,9 @@
 | 7 c)-I | Componentes eléctricos e electrónicos com chumbo, em vidros ou materiais cerâmicos diversos de materiais cerâmicos de condensadores (p. ex. dispositivos piezoelectrónicos) ou numa matriz de vidro ou cerâmica |  |
 | 7 c)-II | Chumbo em materiais cerâmicos dieléctricos de condensadores com tensão nominal de 125 V AC, 250 V DC ou superior |  |
 | 7 c)-III | Chumbo em materiais cerâmicos dieléctricos de condensadores com tensão nominal inferior a 125 V AC ou 250 V DC | Caduca em 1 de Janeiro de 2013; após esta data, pode ser utilizado em peças sobresselentes de equipamentos eléctricos e electrónicos colocados no mercado antes de 1 de Janeiro de 2013 |
+| [▼M14](http://publications.europa.eu/resource/celex/32011D0534) |  |  |
+| 7 c)-IV | Chumbo em materiais cerâmicos dieléctricos de PZT para condensadores incorporados em circuitos integrados ou em semicondutores discretos |  |
+| [▼M13](http://publications.europa.eu/resource/celex/32010D0571) |  |  |
 | 8 a) | Cádmio e seus compostos em dispositivos de corte térmico de disparo único do tipo *pellet* | Caduca em 1 de Janeiro de 2012; após esta data, pode ser utilizado em peças sobresselentes de equipamentos eléctricos e electrónicos colocados no mercado antes de 1 de Janeiro de 2012 |
 | 8 b) | Cádmio e seus compostos em contactos eléctricos |  |
 | 9 | Crómio hexavalente como agente anticorrosão dos sistemas de arrefecimento de aço-carbono em frigoríficos de absorção (teor ponderal não superior a 0,75 % na solução refrigerante) |  |
@@ -81,7 +84,7 @@
 | 25 | Óxido de chumbo em ecrãs de emissão de electrões com condução em superfície (SED) utilizados em elementos estruturais, nomeadamente na frita de selagem e no anel de frita |  |
 | 26 | Óxido de chumbo no vidro das lâmpadas BLB (*Black Light Blue*) | Caduca em 1 de Junho de 2011 |
 | 27 | Ligas de chumbo como soldas para transdutores utilizados em altifalantes de alta potência (destinados a funcionar várias horas a potências sonoras iguais ou superiores a 125 db SPL) | Caducou em 1 de Julho de 2010 |
-| 29 | Chumbo do vidro cristal conforme definido no anexo I (categorias 1, 2, 3 e 4) da Directiva 69/493/CEE do Conselho [(^1^)](http://publications.europa.eu/resource/cellar/858d34e9-115d-4ca3-929d-b221d90aa33a.0018.03/DOC_1#E0011) |  |
+| 29 | Chumbo do vidro cristal conforme definido no anexo I (categorias 1, 2, 3 e 4) da Directiva 69/493/CEE do Conselho [(^1^)](http://publications.europa.eu/resource/cellar/e9c287da-94a7-45a8-b3e2-d9fcb558d090.0018.03/DOC_1#E0011) |  |
 | 30 | Ligas de cádmio como juntas de soldadura eléctrica/mecânica para condutores eléctricos situados directamente nas bobinas de som de transdutores utilizados em altifalantes de alta potência com níveis de pressão acústica iguais ou superiores a 100 dB (A) |  |
 | 31 | Chumbo nos materiais de soldadura das lâmpadas fluorescentes planas sem mercúrio (utilizadas, por exemplo, em ecrãs de cristais líquidos ou em iluminação decorativa ou industrial) |  |
 | 32 | Óxido de chumbo na frita de selagem utilizada na montagem de janelas para tubos *laser* de árgon e crípton |  |
@@ -91,6 +94,9 @@
 | 37 | Chumbo na camada de revestimento de díodos de alta tensão de vidro de borato de zinco |  |
 | 38 | Cádmio e óxido de cádmio em pastas de película espessa aplicadas sobre ligas de óxido de berílio e alumínio |  |
 | 39 | Cádmio presente nos LED II-VI de conversão de cor (teor inferior a 10 μg de Cd por mm^2^ de superfície de emissão de luz) para utilização em sistemas de iluminação de estado sólido ou de visualização | Caduca em 1 de Julho de 2014 |
+| [▼M14](http://publications.europa.eu/resource/celex/32011D0534) |  |  |
+| 40 | Cádmio em fotorresistências para acopladores ópticos analógicos aplicados em equipamento áudio profissional | Caduca em 31 de Dezembro de 2013 |
+| [▼M13](http://publications.europa.eu/resource/celex/32010D0571) |  |  |
 | (^1^)JO L 326 de 29.12.1969, p. 36. |  |  |
 
 *Nota:* Para os fins do artigo 5.º, n.º 1, alínea a), da Directiva 2002/95/CE, em materiais homogéneos, é tolerada uma concentração ponderal máxima de 0,1 % de chumbo, mercúrio, crómio hexavalente, bifenilos polibromados (PBB) e éteres difenílicos polibromados (PBDE), e de 0,01 % de cádmio.
