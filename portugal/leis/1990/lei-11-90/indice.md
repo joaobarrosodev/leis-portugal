@@ -2,7 +2,7 @@
 
 [Diploma](preambulo.md)
 
-[Artigo 1.º — Âmbito](artigo-0001.md)
+[Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Empresas excluídas](artigo-0002.md)
 
@@ -22,7 +22,7 @@
 
 [Artigo 10.º — Capital reservado a trabalhadores, pequenos subscritores e emigrantes](artigo-0010.md)
 
-[Artigo 11.º — Regime de aquisição ou subscrição de acções por pequenos subscritores e emigrantes](artigo-0011.md)
+[Artigo 11.º — Regime de aquisição ou subscrição de acções por pequenos subscritores](artigo-0011.md)
 
 [Artigo 12.º — Regime de aquisição ou subscrição de acções por trabalhadores](artigo-0012.md)
 
@@ -40,7 +40,7 @@
 
 [Artigo 19.º — Garantia dos direitos dos trabalhadores](artigo-0019.md)
 
-[Artigo 20.º — Comissão de Acompanhamento das Reprivatizações](artigo-0020.md)
+[Artigo 20.º — Comissões especiais](artigo-0020.md)
 
 [Artigo 21.º — Incompatibilidades](artigo-0021.md)
 
@@ -55,6 +55,8 @@
 [Artigo 26.º — Direito de exploração](artigo-0026.md)
 
 [Artigo 27.º — Disposição transitória](artigo-0027.md)
+
+[Artigo 27.º-A — Salvaguarda de interesses estratégicos nacionais](artigo-0027-a.md)
 
 [Artigo 28.º — Norma revogatória](artigo-0028.md)
 

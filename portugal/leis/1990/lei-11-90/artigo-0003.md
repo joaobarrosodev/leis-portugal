@@ -4,14 +4,16 @@ As reprivatizações obedecem aos seguintes objectivos essenciais:
 
 a) Modernizar as unidades económicas e aumentar a sua competitividade e contribuir para as estratégias de reestruturação sectorial ou empresarial;
 
-b) Reforçar a capacidade empresarial nacional;
+b) (Revogada.)
 
 c) Promover a redução do peso do Estado na economia;
 
-d) Contribuir para o desenvolvimento do mercado de capitais;
+d) (Revogada.)
 
-e) Possibilitar uma ampla participação dos cidadãos portugueses na titularidade do capital das empresas, através de uma adequada dispersão do capital, dando particular atenção aos trabalhadores das próprias empresas e aos pequenos subscritores;
+e) (Revogada.)
 
-f) Preservar os interesses patrimoniais do Estado e valorizar os outros interesses nacionais;
+f) (Revogada.)
 
 g) Promover a redução do peso da dívida pública na economia.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 50/2011 - Diário da República n.º 176/2011, Série I de 2011-09-13](https://diariodarepublica.pt/dr/detalhe/lei/50-2011-671005), em vigor a partir de 2011-09-14
