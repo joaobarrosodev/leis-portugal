@@ -8,11 +8,9 @@ O CONSELHO DA UNIÃO EUROPEIA,
 
 Tendo em conta o Tratado sobre o Funcionamento da União Europeia,
 
-Tendo em conta o Regulamento (UE) n.º 407/2010 do Conselho, de 11 de Maio de 2010, que cria um mecanismo europeu de estabilização financeira [([^1])](http://publications.europa.eu/resource/cellar/9abdf156-88e6-4021-9ea7-4c668bb116d4.0018.03/DOC_1#ntr1-L_2011159PT.01008801-E0001), nomeadamente o artigo 3.º, n.º 2,
+Tendo em conta o Regulamento (UE) n.º 407/2010 do Conselho, de 11 de Maio de 2010, que cria um mecanismo europeu de estabilização financeira ([^1^](http://publications.europa.eu/resource/cellar/380c9f69-0700-4af8-9376-9800a0d89fac.0018.03/DOC_1#E0001)), nomeadamente o artigo 3.º, n.º 2,
 
 Tendo em conta a proposta da Comissão Europeia,
-
-Considerando o seguinte:
 
 (1) Portugal tem sido recentemente sujeito a uma pressão crescente nos mercados financeiros, que suscita preocupações acrescidas sobre a sustentabilidade das suas finanças públicas. A crise actual teve, de facto, um impacto dramático nas finanças públicas portuguesas o que, em última análise, conduziu a uma forte subida dos *spreads* da dívida soberana. Num cenário de descidas consecutivas das notações das obrigações emitidas pelo Estado português pelas agências de notação de risco, o país tornou-se incapaz de se refinanciar a taxas compatíveis com a sustentabilidade orçamental a longo prazo. Paralelamente, o sector bancário, fortemente dependente do financiamento externo, especialmente da área do euro, viu-se cada vez mais afastado do financiamento pelo mercado.
 

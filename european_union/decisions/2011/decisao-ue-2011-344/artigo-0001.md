@@ -4,7 +4,7 @@
 
 2. A assistência financeira é disponibilizada durante três anos a contar do primeiro dia após a entrada em vigor da presente decisão.
 
-3. A assistência financeira da União é disponibilizada pela Comissão a Portugal, no máximo, em 14 fracções. Cada fracção pode ser disponibilizada em uma ou várias parcelas. O prazo de maturidade das parcelas da primeira fracção pode exceder o prazo médio máximo de maturidade referido no n.º 1. Nesse caso, os prazos de maturidade das parcelas seguintes devem ser estabelecidos de modo a cumprir o prazo médio máximo de maturidade referido no n.º 1 uma vez pagas todas as fracções.
+3. A assistência financeira da União é disponibilizada pela Comissão a Portugal, no máximo, em 14 fracções. Cada fracção pode ser disponibilizada em uma ou várias parcelas. O prazo de maturidade das parcelas das primeira e segunda fracções pode exceder o prazo médio máximo de maturidade referido no n.º 1. Nesse caso, os prazos de maturidade das parcelas seguintes devem ser estabelecidos de modo a cumprir o prazo médio máximo de maturidade referido no n.º 1 uma vez pagas todas as fracções.
 
 4. A disponibilização da primeira fracção fica subordinada à entrada em vigor do Acordo de Empréstimo e do Memorando de Entendimento. A disponibilização das outras fracções do empréstimo depende da análise favorável da Comissão, em consulta com o BCE, sobre o cumprimento por Portugal das condições gerais de política económica definidas na presente decisão e no Memorando de Entendimento.
 

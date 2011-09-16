@@ -12,3 +12,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2011-06-17 | eu:celex:32011D0344:por |
+| 2011-09-16 | DECISÃO DE EXECUÇÃO DO CONSELHO de 2 de Setembro de 2011 |
