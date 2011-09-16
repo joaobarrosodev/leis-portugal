@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2005-10-01 | Regulamento (CE) n.° 1564/2005 da Comissão, de 7 de Setembro de 2005 |
+| 2011-09-16 | leis-portugal (ato por identificar) |
