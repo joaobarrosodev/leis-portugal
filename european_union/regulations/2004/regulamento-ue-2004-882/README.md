@@ -21,3 +21,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-11-10 | REGULAMENTO (CE) N. o 1029/2008 |
 | 2009-08-07 | REGULAMENTO (CE) N. o 596/2009 |
 | 2011-03-23 | M8 e mais 1 ato |
+| 2011-09-23 | leis-portugal (ato por identificar) |

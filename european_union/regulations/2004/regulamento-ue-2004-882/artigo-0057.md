@@ -4,7 +4,7 @@ A Directiva 96/23/CE é alterada do seguinte modo:
 
 1. O n.º 2 do artigo 14.º passa a ter a seguinte redacção:
 
-«2. Os laboratórios comunitários de referência são os referidos na parte relevante do anexo V do Regulamento (CE) n.º 882/2004 do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, relativo aos controlos oficiais realizados para garantir a verificação do cumprimento da legislação relativa aos alimentos para animais e aos géneros alimentícios e das normas relativas à saúde e ao bem-estar dos animais ([^39^](http://publications.europa.eu/resource/cellar/09a2f044-966e-4098-93cf-aa6a219e8e1d.0018.03/DOC_1#E0038)).
+«2. Os laboratórios comunitários de referência são os referidos na parte relevante do anexo V do Regulamento (CE) n.º 882/2004 do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, relativo aos controlos oficiais realizados para garantir a verificação do cumprimento da legislação relativa aos alimentos para animais e aos géneros alimentícios e das normas relativas à saúde e ao bem-estar dos animais ([^38^](http://publications.europa.eu/resource/cellar/64d5200f-f206-453c-bd7d-2b0a8e427fe2.0018.03/DOC_1#E0038)).
 
 2. No artigo 30.º, o trecho do n.º 1 que se inicia com «Sempre que esses novos controlos revelarem …» e termina com «… ou a utilização para outros fins autorizados pela legislação comunitária, sem indemnização nem compensação» passa a ter a seguinte redacção:
 
