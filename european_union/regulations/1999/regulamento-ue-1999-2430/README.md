@@ -23,3 +23,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2010-12-23 | REGULAMENTO (UE) N. o 1118/2010 |
 | 2011-05-10 | Regulamento de Execução (UE) n. o 388/2011 |
 | 2011-06-21 | REGULAMENTO DE EXECUÇÃO (UE) N. o 532/2011 |
+| 2011-09-26 | REGULAMENTO DE EXECUÇÃO (UE) N. o 888/2011 |
