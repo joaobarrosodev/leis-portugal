@@ -96,9 +96,15 @@
 
 [Artigo 36.º — Entrada em vigor](artigo-0036.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Definições](anexo-i/anexo.md)
 
 ## Anexo II — Informações que os serviços de sangue devem prestar à ASST para efeitos de autorização
+
+[Parte A](anexo-ii/parte-a.md)
+
+[Parte B](anexo-ii/parte-b.md)
 
 [Anexo III — Normas e especificações do sistema de qualidade](anexo-iii/anexo.md)
 
@@ -107,6 +113,10 @@
 [Anexo V — Requisitos de base em matéria de análise das dádivas de sangue total e componentes](anexo-v/anexo.md)
 
 ## Anexo VI — Exigências em matéria de informação
+
+[Parte A](anexo-vi/parte-a.md)
+
+[Parte B](anexo-vi/parte-b.md)
 
 [Anexo VII — Critérios mínimos de elegibilidade de dadores de sangue total e de componentes sanguíneos](anexo-vii/anexo.md)
 

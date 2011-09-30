@@ -15,3 +15,5 @@
 2.4 - Em relação às dádivas autólogas, recomendam-se, mas não se exigem, os requisitos assinalados com um asterisco (*).
 
 (ver documento original)
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 100/2011 - Diário da República n.º 188/2011, Série I de 2011-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-2011-671205), em vigor a partir de 2011-09-30
