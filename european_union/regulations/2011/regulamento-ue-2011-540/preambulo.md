@@ -8,11 +8,11 @@ A COMISSÃO EUROPEIA,
 
 Tendo em conta o Tratado sobre o Funcionamento da União Europeia,
 
-Tendo em conta o Regulamento (CE) n.º 1107/2009 do Parlamento Europeu e do Conselho, de 21 de Outubro de 2009, relativo à colocação dos produtos fitofarmacêuticos no mercado e que revoga as Directivas 79/117/CEE e 91/414/CEE do Conselho ([^1^](http://publications.europa.eu/resource/cellar/2836c729-906f-4e5b-8e63-67433f2c5453.0018.03/DOC_1#E0001)), nomeadamente o artigo 78.º, n.º 3,
+Tendo em conta o Regulamento (CE) n.º 1107/2009 do Parlamento Europeu e do Conselho, de 21 de Outubro de 2009, relativo à colocação dos produtos fitofarmacêuticos no mercado e que revoga as Directivas 79/117/CEE e 91/414/CEE do Conselho ([^1^](http://publications.europa.eu/resource/cellar/8ecfedd2-6e28-4ba1-aa71-9eb43c321a05.0018.03/DOC_1#E0001)), nomeadamente o artigo 78.º, n.º 3,
 
 Após consulta do Comité Permanente da Cadeia Alimentar e da Saúde Animal,
 
-(1) Em conformidade com o Regulamento (CE) n.º 1107/2009, as substâncias activas incluídas no anexo I da Directiva 91/414/CEE do Conselho, de 15 de Julho de 1991, relativa à colocação dos produtos fitofarmacêuticos no mercado ([^2^](http://publications.europa.eu/resource/cellar/2836c729-906f-4e5b-8e63-67433f2c5453.0018.03/DOC_1#E0002)), são consideradas como tendo sido aprovadas ao abrigo do referido regulamento.
+(1) Em conformidade com o Regulamento (CE) n.º 1107/2009, as substâncias activas incluídas no anexo I da Directiva 91/414/CEE do Conselho, de 15 de Julho de 1991, relativa à colocação dos produtos fitofarmacêuticos no mercado ([^2^](http://publications.europa.eu/resource/cellar/8ecfedd2-6e28-4ba1-aa71-9eb43c321a05.0018.03/DOC_1#E0002)), são consideradas como tendo sido aprovadas ao abrigo do referido regulamento.
 
 (2) Por conseguinte, para a execução do Regulamento (CE) n.º 1107/2009, é necessário adoptar um regulamento que contenha a lista de substância activas incluídas no anexo I da Directiva 91/414/CEE no momento da adopção deste regulamento.
 

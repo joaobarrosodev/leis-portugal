@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2011-06-11 | Regulamento de Execução (UE) n. ° 540/2011 da Comissão, de 25 de Maio de 2011 |
 | 2011-06-14 | REGULAMENTO DE EXECUÇÃO (UE) N. o 541/2011 e mais 1 ato |
+| 2011-10-01 | REGULAMENTO DE EXECUÇÃO (UE) N. o 706/2011 e mais 2 atos |
