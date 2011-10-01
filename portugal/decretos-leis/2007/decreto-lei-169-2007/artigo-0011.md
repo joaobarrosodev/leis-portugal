@@ -25,3 +25,5 @@ i) Quaisquer outras receitas que por lei, contrato ou outro título lhe sejam at
 3 - As taxas e preços da venda de bens e serviços a que se refere o número anterior são aprovados, sob proposta do IDP, I. P., pelo membro do Governo responsável pela área do desporto.
 
 4 - As receitas próprias referidas no n.º 2 são consignadas à realização de despesas do IDP, I. P., durante a execução do orçamento do ano a que respeitam, podendo os saldos não utilizados transitar para o ano seguinte.
+
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 98/2011 - Diário da República n.º 182/2011, Série I de 2011-09-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-2011-671032), em vigor a partir de 2011-10-01

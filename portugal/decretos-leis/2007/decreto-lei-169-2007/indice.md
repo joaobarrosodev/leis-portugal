@@ -18,7 +18,7 @@
 
 [Artigo 8.º — Organização interna](artigo-0008.md)
 
-[Artigo 9.º — Estatuto dos membros do conselho directivo](artigo-0009.md)
+[Artigo 9.º — Estatuto do pessoal dirigente](artigo-0009.md)
 
 [Artigo 10.º — Regime de pessoal](artigo-0010.md)
 
@@ -37,3 +37,5 @@
 [Artigo 17.º — Norma revogatória](artigo-0017.md)
 
 [Artigo 18.º — Entrada em vigor](artigo-0018.md)
+
+[Assinatura](assinatura.md)
