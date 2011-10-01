@@ -2,8 +2,11 @@
 
 Esta lista inclui os produtos químicos passíveis de notificação PIC. Não inclui, em geral, produtos químicos já sujeitos ao procedimento PIC, que constam da parte 3 do presente anexo.
 
-| Produto Químico | N.º CAS | N.º Einecs | Código NC | Categoria [(^1^)](http://publications.europa.eu/resource/cellar/dea35016-a753-406d-ac8a-ee7a43f86853.0018.03/DOC_1#E0031) | Limitação de utilização [(^2^)](http://publications.europa.eu/resource/cellar/dea35016-a753-406d-ac8a-ee7a43f86853.0018.03/DOC_1#E0032) |
+| Produto Químico | N.º CAS | N.º Einecs | Código NC | Categoria [(^1^)](http://publications.europa.eu/resource/cellar/2b26e23c-9047-4f64-91d1-fc98ae0bb544.0018.03/DOC_1#E0031) | Limitação de utilização [(^2^)](http://publications.europa.eu/resource/cellar/2b26e23c-9047-4f64-91d1-fc98ae0bb544.0018.03/DOC_1#E0032) |
 | --- | --- | --- | --- | --- | --- |
+| [▼M5](http://publications.europa.eu/resource/celex/32011R0834) |  |  |  |  |  |
+| 1,3-Dicloropropeno | 542-75-6 | 208-826-5 | 2903 29 00 | p | b |
+| [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |  |  |  |
 | 2-Naftilamina (naftalen-2-amina) e respectivos sais | 91-59-8, 553-00-4, 612-52-2 e outros | 202-080-4, 209-030-0, 210-313-6 e outros | 2921 45 00 | i | b |
 | 4-Aminobifenilo (bifenil-4-amina) e respectivos sais | 92-67-1, 2113-61-3 e outros | 202-177-1 e outros | 2921 49 80 | i | b |
 | 4-Nitrobifenilo | 92-92-3 | 202-204-7 | 2904 20 00 | i | b |
@@ -60,6 +63,8 @@ Esta lista inclui os produtos químicos passíveis de notificação PIC. Não in
 | [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |  |  |  |
 | Dinoterbe | 1420-07-1 | 215-813-8 | 2908 99 90 | p | b |
 | Endossulfão | 115-29-7 | 204-079-4 | 2920 90 85 | p | b |
+| [▼M5](http://publications.europa.eu/resource/celex/32011R0834) |  |  |  |  |  |
+| Etalfluralina | 55283-68-6 | 259-564-3 | 2921 43 00 | p | b |
 | [▼M1](http://publications.europa.eu/resource/celex/32010R0015) |  |  |  |  |  |
 | Fenarimol | 60168-88-9 | 262-095-7 | 2933 59 95 | p | b |
 | Fenitrotião | 122-14-5 | 204-524-2 | 2920 19 00 | p | sr |
@@ -68,8 +73,13 @@ Esta lista inclui os produtos químicos passíveis de notificação PIC. Não in
 | Acetato de fentina | 900-95-8 | 212-984-0 | 2931 00 95 | p | b |
 | Hidróxido de fentina | 76-87-9 | 200-990-6 | 2931 00 95 | p | b |
 | [▼M3](http://publications.europa.eu/resource/celex/32011R0186) ————— |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32011R0834) |  |  |  |  |  |
+| Guazatina | 108173-90-6 115044-19-4 | 236-855-3 | 3808 99 90 | p | b |
+| [▼M1](http://publications.europa.eu/resource/celex/32010R0015) ————— |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32011R0834) |  |  |  |  |  |
+| Ácido indolilacético | 87-51-4 | 201-748-2 | 2933 99 80 | p | b |
 | [▼M1](http://publications.europa.eu/resource/celex/32010R0015) |  |  |  |  |  |
-| Metamidofos [(^1^)](http://publications.europa.eu/resource/cellar/dea35016-a753-406d-ac8a-ee7a43f86853.0018.03/DOC_1#E0033) | 10265-92-6 | 233-606-0 | 2930 50 00 | p | b |
+| Metamidofos [(^3^)](http://publications.europa.eu/resource/cellar/2b26e23c-9047-4f64-91d1-fc98ae0bb544.0018.03/DOC_1#E0033) | 10265-92-6 | 233-606-0 | 2930 50 00 | p | b |
 | [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |  |  |  |
 | Paratião-metilo # | 298-00-0 | 206-050-1 | 2920 11 00 | p | b |
 | Monometildibromo-difenilmetano; Denominação comercial: DBBT | 99688-47-8 | 401-210-1 | 2903 69 90 | i | b |
@@ -93,6 +103,9 @@ Esta lista inclui os produtos químicos passíveis de notificação PIC. Não in
 | 2074-50-2 | 218-196-3 |  |  |  |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R0214) ————— |  |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |  |  |  |
+| Perfluorooctanossulfonatos | 1763-23-1 | n.a. | 2904 90 20 | i | sr |
+| (PFOS)C8F17SO2X (X = OH, sal metálico, halogeneto, amida e outros derivados, incluindo polímeros) | 2795-39-3 e outros |  | 2904 90 20 e outros |  |  |
+| Fosalona | 2310-17-0 | 218-996-2 | 2934 99 90 | p | b |
 | [▼M1](http://publications.europa.eu/resource/celex/32010R0015) |  |  |  |  |  |
 | Procimidona | 32809-16-8 | 251-233-1 | 2925 19 95 | p | b |
 | [▼M2](http://publications.europa.eu/resource/celex/32010R0196) |  |  |  |  |  |
@@ -104,6 +117,9 @@ Esta lista inclui os produtos químicos passíveis de notificação PIC. Não in
 | Simazina + | 122-34-9 | 204-535-2 | 2933 69 10 | p | b |
 | [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |  |  |  |
 | Tecnazeno | 117-18-0 | 204-178-2 | 2904 90 85 | p | B |
+| [▼M5](http://publications.europa.eu/resource/celex/32011R0834) |  |  |  |  |  |
+| Tiobencarbe | 28249-77-6 | 248-924-5 | 2930 20 00 | p | b |
+| [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |  |  |  |
 | Tiodicarbe | 59669-26-0 | 261-848-7 | 2930 90 85 | p | b |
 | [▼M1](http://publications.europa.eu/resource/celex/32010R0015) |  |  |  |  |  |
 | Tolilfluanida | 731-27-1 | 211-986-9 | 2930 90 85 | p | sr |
@@ -118,4 +134,4 @@ Esta lista inclui os produtos químicos passíveis de notificação PIC. Não in
 | [▼M1](http://publications.europa.eu/resource/celex/32010R0015) |  |  |  |  |  |
 | Vinclozolina | 50471-44-8 | 256-599-6 | 2934 99 90 | p | b |
 | [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |  |  |  |
-| (^*^) Categoria: p — pesticidas; i — produto químico industrial. (^**^) Limitações da utilização: sr — restrição severa, b — proibição (aplicável à categoria ou categorias em causa). (^3^) Esta entrada não afecta a entrada da parte 3 do anexo I relativa a formulações líquidas solúveis da substância com teor do ingrediente activo superior a 600 g/l. N.º CAS N.o CASNúmero de registo do Chemical Abstracts Service. # Produtos químicos sujeitos, ou parcialmente sujeitos, ao procedimento internacional PIC. |  |  |  |  |  |
+| (^1^)Categoria: p — pesticidas; i — produto químico industrial. (^2^)Limitações da utilização: sr — restrição severa, b — proibição (aplicável à categoria ou categorias em causa). (^3^)Esta entrada não afecta a entrada da parte 3 do anexo I relativa a formulações líquidas solúveis da substância com teor do ingrediente activo superior a 600 g/l. N.º CAS N.o CASNúmero de registo do Chemical Abstracts Service. # Produtos químicos sujeitos, ou parcialmente sujeitos, ao procedimento internacional PIC. |  |  |  |  |  |

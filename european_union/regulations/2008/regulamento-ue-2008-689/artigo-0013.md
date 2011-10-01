@@ -16,13 +16,13 @@ a) Ter sido solicitado e recebido pelo exportador, através da autoridade nacion
 
 b) No caso de produtos químicos constantes da lista da parte 3 do anexo I, a última circular emitida pelo Secretariado nos termos do n.º 1 indicar que a parte importadora deu o seu consentimento à importação.
 
-6. No caso de produtos químicos constantes da lista da parte 2 do anexo I destinados a exportação para países da OCDE, a autoridade nacional designada do exportador, após consulta da Comissão, pode decidir, caso a caso, que não é necessário consentimento expresso se, no momento da importação para o país da OCDE em causa, o produto químico aí estiver licenciado, registado ou autorizado.
+No caso de produtos químicos constantes da lista da parte 2 do anexo I destinados a exportação para países da OCDE, a autoridade nacional designada do exportador, após consulta da Comissão, pode decidir, caso a caso, que não é necessário consentimento expresso se, no momento da importação para o país da OCDE em causa, o produto químico aí estiver licenciado, registado ou autorizado.
 
-6. Se tiver sido solicitado o consentimento expresso, nos termos da alínea a), e a Comissão ou a autoridade nacional designada do exportador não tiver recebido qualquer resposta ao seu pedido no prazo de 30 dias, a Comissão envia um segundo ofício. Caso não seja obtida resposta num prazo de 30 dias suplementares, a Comissão pode enviar novos ofícios, em função do necessário.
+Se tiver sido solicitado o consentimento expresso, nos termos da alínea a), e a Comissão ou a autoridade nacional designada do exportador não tiver recebido qualquer resposta ao seu pedido no prazo de 30 dias, a Comissão envia um segundo ofício. Caso não seja obtida resposta num prazo de 30 dias suplementares, a Comissão pode enviar novos ofícios, em função do necessário.
 
 7. No caso de produtos químicos enumerados nas partes 2 e 3 do anexo I, a autoridade nacional designada do exportador pode, após consulta da Comissão, decidir caso a caso o prosseguimento da exportação se, na sequência de todos os esforços razoáveis, não for recebida qualquer resposta ao pedido de consentimento expresso a que se refere a alínea a) do n.º 6 no prazo de 60 dias e existirem provas, provenientes de fontes oficiais da parte ou país importador, de que o produto químico foi licenciado, registado ou autorizado.
 
-7. Ao decidir sobre a exportação de produtos químicos enumerados na parte 3 do anexo I, a autoridade nacional designada, em consulta com a Comissão, deve ter em consideração o possível impacto da utilização do produto químico na saúde humana e no ambiente na parte ou outro país importador.
+Ao decidir sobre a exportação de produtos químicos enumerados na parte 3 do anexo I, a autoridade nacional designada, em consulta com a Comissão, deve ter em consideração o possível impacto da utilização do produto químico na saúde humana e no ambiente na parte ou outro país importador.
 
 8. A validade do consentimento expresso obtido nos termos da alínea a) do n.º 6, ou da derrogação concedida ao abrigo do n.º 7, é objecto de revisão periódica pela Comissão, em consulta com os Estados-Membros interessados, nos seguintes termos:
 
@@ -30,9 +30,9 @@ a) No respeitante ao consentimento expresso obtido nos termos da alínea a) do n
 
 b) Excepto se for entretanto recebida uma resposta ao pedido, a derrogação concedida nos termos do n.º 7 tem uma validade máxima de doze meses, após o que é necessário o consentimento expresso.
 
-8. Nos casos referidos na alínea a) do presente número, as exportações podem, contudo, prosseguir após o termo do prazo de validade aplicável, na pendência de resposta a novo pedido de consentimento expresso, por um novo prazo de doze meses.
+Nos casos referidos na alínea a) do presente número, as exportações podem, contudo, prosseguir após o termo do prazo de validade aplicável, na pendência de resposta a novo pedido de consentimento expresso, por um novo prazo de doze meses.
 
-8. Todos os novos pedidos devem ser encaminhados através da Comissão.
+Todos os novos pedidos devem ser encaminhados através da Comissão.
 
 9. A Comissão regista na sua base de dados todos os pedidos de consentimento expresso, bem como as respostas obtidas e as derrogações concedidas. É atribuído um número de identificação de referência a cada consentimento expresso obtido ou derrogação de consentimento expresso concedida, número esse que deve ser acompanhado de todas as informações relevantes sobre quaisquer condições conexas, prazos de validade, etc. As informações não confidenciais são postas à disposição do público através da internet.
 
