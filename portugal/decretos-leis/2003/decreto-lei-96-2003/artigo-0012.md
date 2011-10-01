@@ -17,3 +17,5 @@ e) Colaborar em acções de formação e investigação no âmbito da dopagem.
 3 - Sem prejuízo do disposto do número seguinte, o director técnico é equiparado, para efeitos remuneratórios, incluindo despesas de representação, a sub-director-geral da Administração Pública.
 
 4 - As condições de exercício de funções do director técnico, incluindo a respectiva remuneração, podem constar de contrato a celebrar com o Estado, para o efeito representado pelo ministro que tutela a área do desporto, devendo a respectiva minuta ser aprovada pelo Ministro das Finanças.
+
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 98/2011 - Diário da República n.º 182/2011, Série I de 2011-09-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-2011-671032), em vigor a partir de 2011-10-01
