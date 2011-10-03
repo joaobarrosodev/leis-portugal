@@ -1,5 +1,7 @@
 ###### Artigo 44.º — Condições de segurança contra incêndios
 
-1 - É aplicável às condições de segurança referidas no presente decreto-lei, com as necessárias adaptações, o disposto no Regulamento de Segurança contra Incêndios para Edifícios do Tipo Hospitalar, aprovado pelo Decreto-Lei n.º 409/98, de 23 de Dezembro, no Regulamento de Segurança contra Incêndios para Edifícios Escolares, aprovado pelo Decreto-Lei n.º 414/98, de 31 de Dezembro, ou no Regulamento de Segurança contra Incêndios em Edifícios de Habitação, aprovado pelo Decreto-Lei n.º 64/90, de 21 de Fevereiro, consoante as características do estabelecimento e nos termos dos diplomas previstos no artigo 5.º
+1 - É aplicável às condições de segurança referidas no presente decreto-lei, com as necessárias adaptações, o disposto no Decreto-Lei n.º 220/2008, de 12 de Novembro, e demais legislação em vigor na matéria.
 
-2 - Nos casos em que seja aplicável o Regulamento aprovado pelo Decreto-Lei n.º 64/90, de 21 de Fevereiro, as condições mínimas de segurança são ainda garantidas através da colocação, nas instalações dos estabelecimentos, dos meios de primeira intervenção em caso de incêndio a definir nos diplomas previstos no artigo 5.º
+2 - (Revogado).
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 99/2011 - Diário da República n.º 187/2011, Série I de 2011-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2011-671204), em vigor a partir de 2011-10-03

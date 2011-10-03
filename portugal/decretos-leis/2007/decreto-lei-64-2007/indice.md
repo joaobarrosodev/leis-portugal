@@ -98,7 +98,7 @@
 
 [Artigo 40.º — Publicidade dos actos](artigo-0040.md)
 
-[Artigo 41.º — Formulários](artigo-0041.md)
+[Artigo 41.º — Tramitação desmaterializada](artigo-0041.md)
 
 [Artigo 42.º — Estabelecimentos em funcionamento](artigo-0042.md)
 
@@ -113,3 +113,5 @@
 [Artigo 47.º — Norma revogatória](artigo-0047.md)
 
 [Artigo 48.º — Entrada em vigor](artigo-0048.md)
+
+[Assinatura](assinatura.md)

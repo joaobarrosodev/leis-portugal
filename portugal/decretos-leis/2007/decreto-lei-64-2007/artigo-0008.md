@@ -10,7 +10,7 @@ c) A adequação, do ponto de vista funcional e formal, das instalações projec
 
 d) A lotação máxima do estabelecimento.
 
-2 - O parecer do Serviço Nacional dos Bombeiros e Protecção Civil incide sobre a verificação do cumprimento das regras de segurança contra riscos de incêndio das instalações ou do edifício.
+2 - O parecer da Autoridade Nacional de Protecção Civil incide sobre a verificação do cumprimento das regras de segurança contra riscos de incêndio das instalações ou do edifício.
 
 3 - O parecer da autoridade de saúde incide sobre a verificação do cumprimento das normas de higiene e saúde.
 
@@ -21,3 +21,5 @@ d) A lotação máxima do estabelecimento.
 6 - O prazo previsto no número anterior pode ser prorrogado, uma só vez, por igual período, em condições excepcionais e devidamente fundamentadas.
 
 7 - Considera-se haver concordância das entidades consultadas se os respectivos pareceres não forem recebidos dentro do prazo fixado nos números anteriores.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 99/2011 - Diário da República n.º 187/2011, Série I de 2011-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2011-671204), em vigor a partir de 2011-10-03

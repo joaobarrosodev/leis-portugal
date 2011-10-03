@@ -1,6 +1,6 @@
 ###### Artigo 9.º — Vistoria conjunta
 
-1 - Concluídas as obras e equipado o estabelecimento em condições de iniciar o seu funcionamento, pode a câmara municipal, nos termos do disposto nos artigos 63.º e seguintes do Decreto-Lei n.º 555/99, de 16 de Dezembro, promover a realização de uma vistoria conjunta às instalações, no prazo de 30 dias após a comunicação da conclusão da obra pelos interessados e, sempre que possível, em data a acordar entre as partes.
+1 - Concluídas as obras e equipado o estabelecimento em condições de iniciar o seu funcionamento, pode a câmara municipal, nos termos do disposto nos artigos 64.º e seguintes do RJUE, promover a realização de uma vistoria conjunta às instalações, no prazo de 30 dias após a comunicação da conclusão da obra pelos interessados e, sempre que possível, em data a acordar entre as partes.
 
 2 - A vistoria é realizada por uma comissão composta por:
 
@@ -10,7 +10,7 @@ b) Dois representantes do Instituto da Segurança Social, I. P., devendo ser um 
 
 c) O delegado concelhio de saúde ou o adjunto do delegado concelhio de saúde;
 
-d) Um representante do Serviço Nacional de Bombeiros e Protecção Civil.
+d) Um representante da Autoridade Nacional de Protecção Civil.
 
 3 - O requerente da licença ou da autorização de utilização, os autores dos projectos e o técnico responsável pela direcção técnica da obra participam na vistoria sem direito a voto.
 
@@ -21,3 +21,5 @@ d) Um representante do Serviço Nacional de Bombeiros e Protecção Civil.
 6 - A comissão referida no n.º 2, depois de proceder à vistoria, elabora o respectivo auto, devendo entregar uma cópia ao requerente.
 
 7 - Quando o auto de vistoria conclua em sentido desfavorável ou quando seja desfavorável o voto, fundamentado, de um dos elementos referidos nas alíneas b), c) e d) do n.º 2, não pode ser concedida a licença ou a autorização de utilização.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 99/2011 - Diário da República n.º 187/2011, Série I de 2011-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2011-671204), em vigor a partir de 2011-10-03

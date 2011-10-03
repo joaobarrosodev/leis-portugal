@@ -1,3 +1,5 @@
 ###### Artigo 46.º — Aplicação às Regiões Autónomas
 
-O presente decreto-lei é aplicável às Regiões Autónomas dos Açores e da Madeira, nos termos do disposto no artigo 131.º da Lei n.º 32/2002, de 20 de Dezembro, com as necessárias adaptações, decorrentes nomeadamente da especificidade dos serviços competentes nesta matéria.
+O presente decreto-lei é aplicável às Regiões Autónomas dos Açores e da Madeira, nos termos do disposto no artigo 108.º da Lei n.º 4/2007, de 16 de Janeiro, com as necessárias adaptações, decorrentes nomeadamente da especificidade dos serviços competentes nesta matéria.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 99/2011 - Diário da República n.º 187/2011, Série I de 2011-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2011-671204), em vigor a partir de 2011-10-03
