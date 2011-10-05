@@ -2,12 +2,14 @@
 
 Para efeitos do presente diploma, entende-se por:
 
-a) «Género alimentício» toda a substância, seja ou não tratada, destinada à alimentação humana, englobando as bebidas e os produtos do tipo pastilhas elásticas, com todos os ingredientes utilizados no seu fabrico, preparação e tratamento;
+a) «Género alimentício ou alimento para consumo humano» qualquer substância ou produto, transformado, parcialmente transformado ou não transformado, destinado a ser ingerido pelo ser humano ou com razoáveis probabilidades de o ser, nos mesmos termos em que o artigo 2.º do Regulamento (CE) n.º 178/2002, do Parlamento Europeu e do Conselho, de 28 de Janeiro, define este termo;
 
 b) «Ingrediente» toda a substância, inclusive aditivo alimentar, incorporada intencionalmente como componente de um género alimentício durante o fabrico ou preparação e presente no produto acabado, embora modificado;
 
-c) «Auxiliar tecnológico» toda a substância utilizada intencionalmente para desempenhar uma dada função tecnológica durante a obtenção, tratamento ou transformação de matérias-primas, géneros alimentícios ou seus ingredientes e que pode ocasionar a presença involuntária, mas inevitável, de resíduos ou de seus derivados no produto acabado;
+c) «Auxiliar tecnológico» qualquer substância que não seja consumida como género alimentício em si mesma, seja intencionalmente utilizada na transformação das matérias-primas, dos géneros alimentícios ou dos seus ingredientes, para atingir determinado objectivo tecnológico durante o tratamento ou a transformação, e possa resultar na presença não intencional mas tecnicamente inevitável de resíduos da substância ou dos seus derivados no produto final, desde que esses resíduos não apresentem qualquer risco sanitário nem produzam efeitos tecnológicos sobre o produto final, nos mesmos termos em que a alínea b) do n.º 2 do artigo 3.º do Regulamento (CE) n.º 1333/2008, do Parlamento Europeu e do Conselho, de 16 de Dezembro, define este termo;
 
 d) «Solvente» qualquer substância própria para dissolver um género alimentício ou o composto de um género alimentício, incluindo o agente contaminador presente neste ou sobre este género alimentício;
 
 e) «Solvente de extracção» um solvente utilizado durante o processo de extracção, aquando do tratamento de matérias-primas de géneros alimentícios, de componentes ou de ingredientes destes produtos, que é eliminado e que pode provocar a presença involuntária mas tecnicamente inevitável de resíduos ou de derivados no género alimentício ou no ingrediente.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 103/2011 - Diário da República n.º 191/2011, Série I de 2011-10-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2011-671233), em vigor a partir de 2011-10-05

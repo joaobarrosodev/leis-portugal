@@ -1,6 +1,6 @@
 ###### Artigo 6.º — Menções de rotulagem
 
-1 - Na rotulagem dos auxiliares tecnológicos colocados no mercado devem constar nas embalagens ou recipientes, em caracteres bem visíveis, claramente visíveis e indeléveis, as seguintes indicações:
+1 - Na rotulagem dos auxiliares tecnológicos colocados no mercado devem constar das embalagens ou recipientes, em caracteres bem visíveis, claramente legíveis e indeléveis, as seguintes indicações:
 
 a) A denominação de venda indicada nos termos do anexo;
 
@@ -17,3 +17,5 @@ f) Se necessário, as condições especiais de conservação ou de utilização.
 2 - As referências indicadas nas alíneas c), d), e) e f) do n.º 1 podem constar apenas dos documentos comerciais relativos ao lote a fornecer antes ou no acto da entrega.
 
 3 - As disposições anteriores aplicam-se sem prejuízo da legislação em vigor relativa a metrologia e, ainda, à classificação, acondicionamento e rotulagem de substâncias e preparações perigosas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 103/2011 - Diário da República n.º 191/2011, Série I de 2011-10-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2011-671233), em vigor a partir de 2011-10-05
