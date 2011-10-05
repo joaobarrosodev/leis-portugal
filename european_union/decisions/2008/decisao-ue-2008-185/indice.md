@@ -40,8 +40,8 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/ba2148fc-42b9-4a45-ba05-2b1116890a67.0018.03/DOC_1#src.E0001)) JO 121 de 29.7.1964, p. 1977/64. Directiva com a última redacção que lhe foi dada pela Decisão 2007/729/CE da Comissão (JO L 294 de 13.11.2007, p. 26).
+> ([^1^](http://publications.europa.eu/resource/cellar/b87d231d-eb1a-45f2-8a18-8465b977e113.0018.03/DOC_1#src.E0001)) JO 121 de 29.7.1964, p. 1977/64. Directiva com a última redacção que lhe foi dada pela Decisão 2007/729/CE da Comissão (JO L 294 de 13.11.2007, p. 26).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/ba2148fc-42b9-4a45-ba05-2b1116890a67.0018.03/DOC_1#src.E0002)) JO L 215 de 9.8.2001, p. 48. Decisão com a última redacção que lhe foi dada pela Decisão 2007/729/CE.
+> ([^2^](http://publications.europa.eu/resource/cellar/b87d231d-eb1a-45f2-8a18-8465b977e113.0018.03/DOC_1#src.E0002)) JO L 215 de 9.8.2001, p. 48. Decisão com a última redacção que lhe foi dada pela Decisão 2007/729/CE.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/ba2148fc-42b9-4a45-ba05-2b1116890a67.0018.03/DOC_1#src.E0003)) Ver anexo V.
+> ([^3^](http://publications.europa.eu/resource/cellar/b87d231d-eb1a-45f2-8a18-8465b977e113.0018.03/DOC_1#src.E0003)) Ver anexo V.
