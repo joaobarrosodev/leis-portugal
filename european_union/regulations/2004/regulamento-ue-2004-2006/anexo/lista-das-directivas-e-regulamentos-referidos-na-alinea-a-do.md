@@ -1,22 +1,20 @@
-### Lista das directivas e regulamentos referidos na alínea a) do artigo 3.º ([^10^](http://publications.europa.eu/resource/cellar/8ed90879-cb96-4d30-8ea7-121db7f94617.0018.03/DOC_1#E0010))
+### Lista das directivas e regulamentos referidos na alínea a) do artigo 3.º ([^10^](http://publications.europa.eu/resource/cellar/51adc216-3ec8-4055-9232-78d0e5a05796.0018.03/DOC_1#E0010))
 
-1. Directiva 84/450/CEE do Conselho, de 10 de Setembro de 1984, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados-Membros em matéria de publicidade enganosa (JO L 250 de 19.9.1984, p. 17). Directiva com a última redacção que lhe foi dada pela Directiva 97/55/CE do Parlamento Europeu e do Conselho (JO L 290 de 23.10.1997, p. 18).
+1. Directiva 2006/114/CE do Parlamento Europeu e do Conselho, de 12 de Dezembro de 2006, relativa à publicidade enganosa e comparativa (JO L 376 de 27.12.2006, p. 21): artigos 1.º, 2.º, alínea c), 4.º, 5.º, 6.º, 7.º, 8.º.
 
 2. Directiva 85/577/CEE do Conselho, de 20 de Dezembro de 1985, relativa à protecção dos consumidores no caso de contratos negociados fora dos estabelecimentos comerciais (JO L 372 de 31.12.1985, p. 31).
 
-3. Directiva 87/102/CEE do Conselho, de 22 de Dezembro de 1986, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados-Membros relativas ao crédito ao consumo (JO L 42 de 12.2.1987, p. 48). Directiva com a última redacção que lhe foi dada pela Directiva 98/7/CE do Parlamento Europeu e do Conselho (JO L 101 de 1.4.1998, p. 17).
+3. Directiva 2008/48/CE do Parlamento Europeu e do Conselho, de 23 de Abril de 2008, relativa a contratos de crédito aos consumidores e que revoga a Directiva 87/102/CEE do Conselho (JO L 133 de 22.5.2008, p. 66).
 
-4. Directiva 89/552/CEE do Parlamento Europeu e do Conselho, de 3 de Outubro de 1989, relativa à coordenação de certas disposições legislativas, regulamentares e administrativas dos Estados-Membros respeitantes à oferta de serviços de comunicação social audiovisual (Directiva «Serviços de Comunicação Social Audiovisual») ([^11^](http://publications.europa.eu/resource/cellar/8ed90879-cb96-4d30-8ea7-121db7f94617.0018.03/DOC_1#E0011)): artigos 3.º-H e 3.º-I e artigos 10.º a 20.º. Directiva com a última redacção que lhe foi dada pela Directiva 2007/65/CE do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/8ed90879-cb96-4d30-8ea7-121db7f94617.0018.03/DOC_1#E0012)).
+4. Directiva 2010/13/UE do Parlamento Europeu e do Conselho, de 10 de Março de 2010, relativa à coordenação de certas disposições legislativas, regulamentares e administrativas dos Estados-Membros respeitantes à oferta de serviços de comunicação social audiovisual (Directiva Serviços de Comunicação Social Audiovisual) (JO L 95 de 15.4.2010, p. 1): artigos 9.º, 10.º, 11.º e 19.º a 26.º.
 
 5. Directiva 90/314/CEE do Conselho, de 13 de Junho de 1990, relativa às viagens organizadas, férias organizadas e circuitos organizados (JO L 158 de 23.6.1990, p. 59).
 
-6. Directiva 93/13/CEE do Conselho, de 5 de Abril de 1993, relativa às cláusulas abusivas nos contratos celebrados com os consumidores (JO L 95 de 21.4.1993, p. 29). Directiva alterada pela Decisão 2002/995/CE da Comissão (JO L 353 de 30.12.2002, p. 1).
+6. Directiva 93/13/CEE do Conselho, de 5 de Abril de 1993, relativa às cláusulas abusivas nos contratos celebrados com os consumidores (JO L 95 de 21.4.1993, p. 29).
 
-7. Directiva 94/47/CE do Parlamento Europeu e do Conselho, de 26 de Outubro de 1994, relativa à protecção dos adquirentes quanto a certos aspectos dos contratos de aquisição de um direito de utilização a tempo parcial de bens imóveis (JO L 280 de 29.10.1994, p. 83).
+7. Directiva 2008/122/CE do Parlamento Europeu e do Conselho, de 14 de Janeiro de 2009, sobre a protecção do consumidor relativamente a determinados aspectos dos contratos de utilização periódica de bens, de aquisição de produtos de férias de longa duração, de revenda e de troca (JO L 33 de 3.2.2009, p. 10).
 
 8. Directiva 97/7/CE do Parlamento Europeu e do Conselho, de 20 de Maio de 1997, relativa à protecção dos consumidores em matéria de contratos à distância (JO L 144 de 4.6.1997, p. 19). Directiva alterada pela Directiva 2002/65/CE (JO L 271 de 9.10.2002, p. 16).
-
-9. Directiva 97/55/CE do Parlamento Europeu e do Conselho, de 6 de Outubro de 1997, que altera a Directiva 84/450/CEE relativa à publicidade enganosa para incluir a publicidade comparativa.
 
 10. Directiva 98/6/CE do Parlamento Europeu e do Conselho, de 16 de Fevereiro de 1998, relativa à defesa dos consumidores em matéria de indicações dos preços dos produtos oferecidos aos consumidores (JO L 80 de 18.3.1998, p. 27).
 
