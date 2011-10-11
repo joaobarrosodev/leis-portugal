@@ -34,7 +34,7 @@
 
 [Artigo 16.º — Cartaz sobre o regime europeu de distribuição de leite às escolas](artigo-0016.md)
 
-[Artigo 17.º — Comunicações](artigo-0017.md)
+[Artigo 17.º — Notificações](artigo-0017.md)
 
 [Artigo 18.º — Revogação](artigo-0018.md)
 
@@ -68,26 +68,28 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/b88b5aa1-ae05-4ea7-9da6-b3a0955e5e7f.0018.03/DOC_1#src.E0001)) JO L 299 de 16.11.2007, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 510/2008 da Comissão (JO L 149 de 7.6.2008, p. 61).
+> ([^1^](http://publications.europa.eu/resource/cellar/96c9dc47-b045-491e-808d-92db0145b7ce.0018.03/DOC_1#src.E0001)) JO L 299 de 16.11.2007, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 510/2008 da Comissão (JO L 149 de 7.6.2008, p. 61).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/b88b5aa1-ae05-4ea7-9da6-b3a0955e5e7f.0018.03/DOC_1#src.E0002)) JO L 311 de 12.12.2000, p. 37. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1544/2007 (JO L 337 de 21.12.2007, p. 64).
+> ([^2^](http://publications.europa.eu/resource/cellar/96c9dc47-b045-491e-808d-92db0145b7ce.0018.03/DOC_1#src.E0002)) JO L 311 de 12.12.2000, p. 37. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1544/2007 (JO L 337 de 21.12.2007, p. 64).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/b88b5aa1-ae05-4ea7-9da6-b3a0955e5e7f.0018.03/DOC_1#src.E0003)) Ver anexo IV.
+> ([^3^](http://publications.europa.eu/resource/cellar/96c9dc47-b045-491e-808d-92db0145b7ce.0018.03/DOC_1#src.E0003)) Ver anexo IV.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/b88b5aa1-ae05-4ea7-9da6-b3a0955e5e7f.0018.03/DOC_1#src.E0004)) JO L 139 de 30.4.2004, p. 1. Rectificação no JO L 226 de 25.6.2004, p. 3.
+> ([^4^](http://publications.europa.eu/resource/cellar/96c9dc47-b045-491e-808d-92db0145b7ce.0018.03/DOC_1#src.E0004)) JO L 139 de 30.4.2004, p. 1. Rectificação no JO L 226 de 25.6.2004, p. 3.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/b88b5aa1-ae05-4ea7-9da6-b3a0955e5e7f.0018.03/DOC_1#src.E0005)) JO L 139 de 30.4.2004, p. 55. Rectificação no JO L 226 de 25.6.2004, p. 22. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1243/2007 da Comissão (JO L 281 de 25.10.2007, p. 8).
+> ([^5^](http://publications.europa.eu/resource/cellar/96c9dc47-b045-491e-808d-92db0145b7ce.0018.03/DOC_1#src.E0005)) JO L 139 de 30.4.2004, p. 55. Rectificação no JO L 226 de 25.6.2004, p. 22. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1243/2007 da Comissão (JO L 281 de 25.10.2007, p. 8).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/b88b5aa1-ae05-4ea7-9da6-b3a0955e5e7f.0018.03/DOC_1#src.E0006)) JO L 141 de 30.4.2004, p. 18.
+> ([^6^](http://publications.europa.eu/resource/cellar/96c9dc47-b045-491e-808d-92db0145b7ce.0018.03/DOC_1#src.E0006)) JO L 141 de 30.4.2004, p. 18.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/b88b5aa1-ae05-4ea7-9da6-b3a0955e5e7f.0018.03/DOC_1#src.E0007)) Incluindo bebidas à base de leite, sem lactose.
+> ([^7^](http://publications.europa.eu/resource/cellar/96c9dc47-b045-491e-808d-92db0145b7ce.0018.03/DOC_1#src.E0007)) JO L 228 de 1.9.2009, p. 3.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/b88b5aa1-ae05-4ea7-9da6-b3a0955e5e7f.0018.03/DOC_1#src.E0008)) Os sumos de frutos são utilizados em conformidade com a Directiva 2001/112/CE do Conselho, de 20 de Dezembro de 2001, relativa aos sumos de frutos e a determinados produtos similares destinados à alimentação humana.
+> ([^8^](http://publications.europa.eu/resource/cellar/96c9dc47-b045-491e-808d-92db0145b7ce.0018.03/DOC_1#src.E0008)) Incluindo bebidas à base de leite, sem lactose.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/b88b5aa1-ae05-4ea7-9da6-b3a0955e5e7f.0018.03/DOC_1#src.E0009)) Para efeitos desta categoria, entende-se por açúcares qualquer dos produtos abrangidos pelos códigos NC 1701 e 1702. Nos produtos abrangidos por esta categoria, os edulcorantes são utilizados em conformidade com a Directiva 94/35/CE do Parlamento Europeu e do Conselho, de 30 de Junho de 1994, relativa aos edulcorantes para utilização nos géneros alimentares.
+> ([^9^](http://publications.europa.eu/resource/cellar/96c9dc47-b045-491e-808d-92db0145b7ce.0018.03/DOC_1#src.E0009)) Os sumos de frutos são utilizados em conformidade com a Directiva 2001/112/CE do Conselho, de 20 de Dezembro de 2001, relativa aos sumos de frutos e a determinados produtos similares destinados à alimentação humana.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/b88b5aa1-ae05-4ea7-9da6-b3a0955e5e7f.0018.03/DOC_1#src.E0010)) Para efeitos desta categoria, os produtos lácteos com frutos contêm sempre frutos, polpa de frutos, polme de frutos ou sumos de frutos. Para efeitos desta categoria, entende-se por frutos qualquer dos produtos abrangidos pelo capítulo 8 da Nomenclatura Combinada. Os sumos de frutos, a polpa de frutos e o polme de frutos são utilizados em conformidade com a Directiva 2001/112/CE do Conselho, de 20 de Dezembro de 2001, relativa aos sumos de frutos e a determinados produtos similares destinados à alimentação humana.
+> ([^10^](http://publications.europa.eu/resource/cellar/96c9dc47-b045-491e-808d-92db0145b7ce.0018.03/DOC_1#src.E0010)) Para efeitos desta categoria, entende-se por açúcares qualquer dos produtos abrangidos pelos códigos NC 1701 e 1702. Nos produtos abrangidos por esta categoria, os edulcorantes são utilizados em conformidade com a Directiva 94/35/CE do Parlamento Europeu e do Conselho, de 30 de Junho de 1994, relativa aos edulcorantes para utilização nos géneros alimentares.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/b88b5aa1-ae05-4ea7-9da6-b3a0955e5e7f.0018.03/DOC_1#src.E0011)) Para efeitos desta categoria, entende-se por açúcares qualquer dos produtos abrangidos pelos códigos NC 1701 e 1702. Os açúcares adicionados aos frutos devem estar incluídos na percentagem máxima de 7 % de açúcares adicionados. Nos produtos abrangidos por esta categoria, os edulcorantes são utilizados em conformidade com a Directiva 94/35/CE do Parlamento Europeu e do Conselho, de 30 de Junho de 1994, relativa aos edulcorantes para utilização nos géneros alimentares.
+> ([^11^](http://publications.europa.eu/resource/cellar/96c9dc47-b045-491e-808d-92db0145b7ce.0018.03/DOC_1#src.E0011)) Para efeitos desta categoria, os produtos lácteos com frutos contêm sempre frutos, polpa de frutos, polme de frutos ou sumos de frutos. Para efeitos desta categoria, entende-se por frutos qualquer dos produtos abrangidos pelo capítulo 8 da Nomenclatura Combinada. Os sumos de frutos, a polpa de frutos e o polme de frutos são utilizados em conformidade com a Directiva 2001/112/CE do Conselho, de 20 de Dezembro de 2001, relativa aos sumos de frutos e a determinados produtos similares destinados à alimentação humana.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/b88b5aa1-ae05-4ea7-9da6-b3a0955e5e7f.0018.03/DOC_1#src.E0012)) Os produtos abrangidos por esta categoria têm de respeitar o disposto no ponto II do anexo XII do Regulamento (CE) n.º 1234/2007.
+> ([^12^](http://publications.europa.eu/resource/cellar/96c9dc47-b045-491e-808d-92db0145b7ce.0018.03/DOC_1#src.E0012)) Para efeitos desta categoria, entende-se por açúcares qualquer dos produtos abrangidos pelos códigos NC 1701 e 1702. Os açúcares adicionados aos frutos devem estar incluídos na percentagem máxima de 7 % de açúcares adicionados. Nos produtos abrangidos por esta categoria, os edulcorantes são utilizados em conformidade com a Directiva 94/35/CE do Parlamento Europeu e do Conselho, de 30 de Junho de 1994, relativa aos edulcorantes para utilização nos géneros alimentares.
+
+> ([^13^](http://publications.europa.eu/resource/cellar/96c9dc47-b045-491e-808d-92db0145b7ce.0018.03/DOC_1#src.E0013)) Os produtos abrangidos por esta categoria têm de respeitar o disposto no ponto II do anexo XII do Regulamento (CE) n.º 1234/2007.

@@ -40,6 +40,6 @@ ii) natureza e extensão das verificações efectuadas,
 
 iii) observações e conclusões.
 
-9. Para a recuperação de montantes pagos indevidamente, são aplicáveis *mutatis mutandis* os n.^os^ 1, 3, 4 e 8 do artigo 73.º do Regulamento (CE) n.º 796/2004 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/b88b5aa1-ae05-4ea7-9da6-b3a0955e5e7f.0018.03/DOC_1#E0006)).
+9. Para a recuperação de montantes pagos indevidamente, são aplicáveis *mutatis mutandis* os n.^os^ 1, 3, 4 e 8 do artigo 73.º do Regulamento (CE) n.º 796/2004 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/96c9dc47-b045-491e-808d-92db0145b7ce.0018.03/DOC_1#E0006)).
 
 10. Sem prejuízo do artigo 10.º, em caso de fraude, o requerente paga, além dos montantes correspondentes à recuperação de pagamentos indevidos em conformidade com o n.º 9, um montante igual à diferença entre o montante inicialmente pago e o montante a que o requerente teria direito.
