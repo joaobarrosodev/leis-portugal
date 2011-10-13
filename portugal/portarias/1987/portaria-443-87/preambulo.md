@@ -13,5 +13,3 @@ Por força das referidas disposições legais, torna-se agora necessário dotar 
 Nestes termos, ao abrigo do disposto nos n.os 2 e 3 do artigo 10.º do Decreto-Lei n.º 165/85, de 16 de Maio:
 
 Manda o Governo da República Portuguesa, pelo Ministro do Trabalho e Segurança Social, o seguinte:
-
-> Revogado pelo/a Artigo 8.º do/a [Portaria n.º 235/2011 - Diário da República n.º 114/2011, Série I de 2011-06-15](https://diariodarepublica.pt/dr/detalhe/portaria/235-2011-670019), em vigor a partir de 2011-06-16

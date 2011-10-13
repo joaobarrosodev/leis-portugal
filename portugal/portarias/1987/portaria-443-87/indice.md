@@ -12,6 +12,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Reposto em Vigor pelo/a Artigo 3.º do/a [Portaria n.º 276/2011 - Diário da República n.º 196/2011, Série I de 2011-10-12](https://diariodarepublica.pt/dr/detalhe/portaria/276-2011-671253), em vigor a partir de 2011-10-13
+
 > Revogado pelo/a Artigo 8.º do/a [Portaria n.º 235/2011 - Diário da República n.º 114/2011, Série I de 2011-06-15](https://diariodarepublica.pt/dr/detalhe/portaria/235-2011-670019), em vigor a partir de 2011-06-16
 
 [I — Denominação](anexo/i.md)
@@ -26,11 +28,15 @@
 
 ### Capítulo II — Estrutura orgânica
 
+> Reposto em Vigor pelo/a Artigo 3.º do/a [Portaria n.º 276/2011 - Diário da República n.º 196/2011, Série I de 2011-10-12](https://diariodarepublica.pt/dr/detalhe/portaria/276-2011-671253), em vigor a partir de 2011-10-13
+
 > Revogado pelo/a Artigo 8.º do/a [Portaria n.º 235/2011 - Diário da República n.º 114/2011, Série I de 2011-06-15](https://diariodarepublica.pt/dr/detalhe/portaria/235-2011-670019), em vigor a partir de 2011-06-16
 
 [VI — Órgãos](anexo/vi.md)
 
 #### Secção I — Do conselho de administração
+
+> Reposto em Vigor pelo/a Artigo 3.º do/a [Portaria n.º 276/2011 - Diário da República n.º 196/2011, Série I de 2011-10-12](https://diariodarepublica.pt/dr/detalhe/portaria/276-2011-671253), em vigor a partir de 2011-10-13
 
 > Revogado pelo/a Artigo 8.º do/a [Portaria n.º 235/2011 - Diário da República n.º 114/2011, Série I de 2011-06-15](https://diariodarepublica.pt/dr/detalhe/portaria/235-2011-670019), em vigor a partir de 2011-06-16
 
@@ -42,6 +48,8 @@
 
 #### Secção II — Do director
 
+> Reposto em Vigor pelo/a Artigo 3.º do/a [Portaria n.º 276/2011 - Diário da República n.º 196/2011, Série I de 2011-10-12](https://diariodarepublica.pt/dr/detalhe/portaria/276-2011-671253), em vigor a partir de 2011-10-13
+
 > Revogado pelo/a Artigo 8.º do/a [Portaria n.º 235/2011 - Diário da República n.º 114/2011, Série I de 2011-06-15](https://diariodarepublica.pt/dr/detalhe/portaria/235-2011-670019), em vigor a partir de 2011-06-16
 
 [X — Designação](anexo/x.md)
@@ -49,6 +57,8 @@
 [XI — Competência](anexo/xi.md)
 
 #### Secção III — Do conselho técnico-pedagógico
+
+> Reposto em Vigor pelo/a Artigo 3.º do/a [Portaria n.º 276/2011 - Diário da República n.º 196/2011, Série I de 2011-10-12](https://diariodarepublica.pt/dr/detalhe/portaria/276-2011-671253), em vigor a partir de 2011-10-13
 
 > Revogado pelo/a Artigo 8.º do/a [Portaria n.º 235/2011 - Diário da República n.º 114/2011, Série I de 2011-06-15](https://diariodarepublica.pt/dr/detalhe/portaria/235-2011-670019), em vigor a partir de 2011-06-16
 
@@ -60,6 +70,8 @@
 
 #### Secção IV — Da comissão de fiscalização
 
+> Reposto em Vigor pelo/a Artigo 3.º do/a [Portaria n.º 276/2011 - Diário da República n.º 196/2011, Série I de 2011-10-12](https://diariodarepublica.pt/dr/detalhe/portaria/276-2011-671253), em vigor a partir de 2011-10-13
+
 > Revogado pelo/a Artigo 8.º do/a [Portaria n.º 235/2011 - Diário da República n.º 114/2011, Série I de 2011-06-15](https://diariodarepublica.pt/dr/detalhe/portaria/235-2011-670019), em vigor a partir de 2011-06-16
 
 [XV — Composição](anexo/xv.md)
@@ -69,6 +81,8 @@
 [XVII — Funcionamento](anexo/xvii.md)
 
 ### Capítulo III — Disposições financeiras
+
+> Reposto em Vigor pelo/a Artigo 3.º do/a [Portaria n.º 276/2011 - Diário da República n.º 196/2011, Série I de 2011-10-12](https://diariodarepublica.pt/dr/detalhe/portaria/276-2011-671253), em vigor a partir de 2011-10-13
 
 > Revogado pelo/a Artigo 8.º do/a [Portaria n.º 235/2011 - Diário da República n.º 114/2011, Série I de 2011-06-15](https://diariodarepublica.pt/dr/detalhe/portaria/235-2011-670019), em vigor a partir de 2011-06-16
 
@@ -85,6 +99,8 @@
 [XXIII — Receitas e despesas](anexo/xxiii.md)
 
 ### Capítulo IV — Disposições diversas
+
+> Reposto em Vigor pelo/a Artigo 3.º do/a [Portaria n.º 276/2011 - Diário da República n.º 196/2011, Série I de 2011-10-12](https://diariodarepublica.pt/dr/detalhe/portaria/276-2011-671253), em vigor a partir de 2011-10-13
 
 > Revogado pelo/a Artigo 8.º do/a [Portaria n.º 235/2011 - Diário da República n.º 114/2011, Série I de 2011-06-15](https://diariodarepublica.pt/dr/detalhe/portaria/235-2011-670019), em vigor a partir de 2011-06-16
 
