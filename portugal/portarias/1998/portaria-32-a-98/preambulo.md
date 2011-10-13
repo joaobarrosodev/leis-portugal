@@ -30,8 +30,8 @@ Papel autocolante.
 
 Ministério da Cultura.
 
-> Nota: [Artigo 6.º, Decreto-Lei n.º 90/2019 - Diário da República n.º 127/2019, Série I de 2019-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2019-122960393) Até à entrada em vigor da portaria prevista no n.º 3 do artigo 21.º-A do Decreto-Lei n.º 23/2014, de 14 de fevereiro, na redação introduzida pelo presente decreto-lei, mantém-se em vigor a Portaria n.º 32-A/98, de 19 de janeiro.
-
-> Nota: [Artigo 1.º, Portaria n.º 304/2011 - Diário da República n.º 234/2011, Série I de 2011-12-07](https://diariodarepublica.pt/dr/detalhe/portaria/304-2011-145257) É repristinada a Portaria n.º 32-A/98, como efeito da revogação da Portaria n.º 237/2011 operada pela Portaria n.º 304/201. Esta repristinação produz efeitos em 29 de novembro de 2011.
-
 > Nota: [Artigo 2.º, Portaria n.º 277-A/2011 - Diário da República n.º 197/2011, 1º Suplemento, Série I de 2011-10-13](https://diariodarepublica.pt/dr/detalhe/portaria/277-a-2011-566624) A repristinação da presente portaria vigora pelo pelo prazo de 45 dias a contar da data da publicação da Portaria n.º 277-A/2011.
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 237/2011 - Diário da República n.º 114/2011, Série I de 2011-06-15](https://diariodarepublica.pt/dr/detalhe/portaria/237-2011-670016), em vigor a partir de 2011-10-13
+
+> Reposto em Vigor pelo/a Artigo 3.º do/a [Portaria n.º 277-A/2011 - Diário da República n.º 197/2011, 1º Suplemento, Série I de 2011-10-13](https://diariodarepublica.pt/dr/detalhe/portaria/277-a-2011-566624), em vigor a partir de 2011-10-14
