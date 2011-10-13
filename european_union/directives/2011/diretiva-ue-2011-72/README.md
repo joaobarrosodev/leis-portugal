@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2011-09-23 | Directiva 2011/72/UE do Parlamento Europeu e do Conselho, de 14 de Setembro de 2011 |
+| 2011-10-13 | leis-portugal (ato por identificar) |
