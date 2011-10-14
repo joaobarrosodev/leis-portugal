@@ -16,6 +16,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/380c9f69-0700-4af8-9376-9800a0d89fac.0018.03/DOC_1#src.E0001)) JO L 118 de 12.5.2010, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/88069033-f3b8-484e-8f5c-02d3acc45c32.0018.03/DOC_1#src.E0001)) JO L 118 de 12.5.2010, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/380c9f69-0700-4af8-9376-9800a0d89fac.0018.03/DOC_1#src.E0002)) JO L 48 de 23.2.2011, p.1.
+> ([^2^](http://publications.europa.eu/resource/cellar/88069033-f3b8-484e-8f5c-02d3acc45c32.0018.03/DOC_1#src.E0002)) JO L 48 de 23.2.2011, p.1.

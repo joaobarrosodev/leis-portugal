@@ -1,6 +1,6 @@
 ###### Artigo 1.º
 
-1. A União concede a Portugal um empréstimo no montante máximo de 26 mil milhões de EUR, com uma maturidade média máxima de 7,5 anos.
+1. A União Europeia coloca à disposição de Portugal um empréstimo no montante máximo de 26 mil milhões de EUR, com um prazo médio de vencimento não superior a 12,5 anos. O prazo de vencimento de cada uma das parcelas do empréstimo pode ir até 30 anos.
 
 2. A assistência financeira é disponibilizada durante três anos a contar do primeiro dia após a entrada em vigor da presente decisão.
 
@@ -8,7 +8,7 @@
 
 4. A disponibilização da primeira fracção fica subordinada à entrada em vigor do Acordo de Empréstimo e do Memorando de Entendimento. A disponibilização das outras fracções do empréstimo depende da análise favorável da Comissão, em consulta com o BCE, sobre o cumprimento por Portugal das condições gerais de política económica definidas na presente decisão e no Memorando de Entendimento.
 
-5. Por cada parcela, Portugal paga um valor equivalente ao custo do financiamento da União, acrescido de uma margem de 215 pontos de base, o que resulta em condições similares às da assistência concedida pelo FMI.
+5. Para cada parcela, Portugal assume o custo do financiamento da União.
 
 6. Adicionalmente, são cobrados a Portugal os encargos referidos no artigo 7.º do Regulamento (UE) n.º 407/2010.
 
