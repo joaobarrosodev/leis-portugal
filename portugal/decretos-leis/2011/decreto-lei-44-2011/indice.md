@@ -16,6 +16,8 @@
 
 [Artigo 7.º — Aplicação no tempo](artigo-0007.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Republicação do Decreto-Lei n.º 210/2004, de 20 de Agosto](anexo/anexo.md)
 
 [Artigo 1.º — Objecto](anexo/artigo-0001.md)
