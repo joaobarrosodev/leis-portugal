@@ -2,7 +2,9 @@
 
 | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- |
-| Göteborg | SE GOT 1 | P |  | HC(2), NHC(2)-NT | E (*),O (*) |
+| [▼M7](http://publications.europa.eu/resource/celex/32011D0707) |  |  |  |  |  |
+| Göteborg | SE GOT 1 | P |  | HC(2), NHC(2)-NT |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Göteborg-Landvetter | SE GOT 4 | A | IC 1 | HC(2), NHC(2) | O |
 | IC 2 |  | E |  |  |  |
 | Helsingborg | SE HEL 1 | P |  | HC(2), NHC-T(FR)(2), NHC-NT(2) |  |

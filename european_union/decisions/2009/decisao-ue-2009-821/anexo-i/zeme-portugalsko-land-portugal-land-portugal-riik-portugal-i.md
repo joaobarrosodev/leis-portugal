@@ -6,7 +6,7 @@
 | Faro | PT FAO 4 | A |  | HC-NT(2), HC-T(CH)(2) | O |
 | Funchal (Madeira) | PT FNC 4 | A |  | HC(2) |  |
 | Caniçal (Madeira) | PT CNL 1 | P |  | HC-T(2) |  |
-| Horta (Açores) | PT HOR 1 | P |  | HC-T(FR)(3) |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32011D0707) ————— |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32009D0870) |  |  |  |  |  |
 | Lisboa | PT LIS 4 | A |  | HC(2), NHC-NT(2) | O |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |

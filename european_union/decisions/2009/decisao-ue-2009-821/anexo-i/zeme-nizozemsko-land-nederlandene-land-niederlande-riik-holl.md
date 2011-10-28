@@ -21,6 +21,7 @@
 | Eurofrigo, Abel Tasmanstraat | HC |  |  |  |  |
 | Frigocare Rotterdam B.V. | HC-T(2) |  |  |  |  |
 | Wibaco | HC-T(FR)(2), HC-NT(2) |  |  |  |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32011D0707) |  |  |  |  |  |
+| Vlissingen | NL VLI 1 | P | Kloosterboer Denemarkenweg | HC-T(2), NHC-T(FR)(2) |  |
+| Kloosterboer Finlandweg | HC(2) |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
-| Vlissingen | NL VLI 1 | P | Daalimpex | HC-T(2), NHC-T(FR)(2) |  |
-| Kloosterboer | HC-T(2), HC-NT(2) |  |  |  |  |

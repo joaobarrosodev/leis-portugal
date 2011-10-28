@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2010-10-15 | DECISÃO DA COMISSÃO de 14 de Outubro de 2010 |
 | 2011-02-11 | DECISÃO DA COMISSÃO de 10 de Fevereiro de 2011 |
 | 2011-07-05 | DECISÃO DE EXECUÇÃO 2011/394/UE |
+| 2011-10-28 | DECISÃO DE EXECUÇÃO DA COMISSÃO de 26 de Outubro de 2011 |

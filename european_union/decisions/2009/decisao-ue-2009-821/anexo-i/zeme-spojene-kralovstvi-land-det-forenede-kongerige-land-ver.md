@@ -26,12 +26,17 @@
 | IC 2 | HC-T(1)(2), HC-NT(1)(2) |  |  |  |  |
 | IC 3 | NHC(2), |  |  |  |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32011D0093) ————— |  |  |  |  |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32011D0707) |  |  |  |  |  |
+| Manston | GB MSE 4 | A |  |  | U, E |
 | [▼M5](http://publications.europa.eu/resource/celex/32011D0093) |  |  |  |  |  |
 | East Midlands | GB EMA 4 | A |  | HC-T(CH)(1)(2), HC-NT(1)(2), NHC-NT(2) |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Peterhead | GB PHD 1 | P |  | HC-T(FR)(1,2,3) |  |
 | Prestwick | GB PIK 4 | A |  |  | U, E |
-| Southampton | GB SOU 1 | P |  | HC-T(1), HC-NT(1), NHC |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32011D0707) |  |  |  |  |  |
+| Southampton | GB SOU 1 | P | IC1 | HC-T(1)(2), HC-NT(1)(2) |  |
+| IC2 | NHC(2) |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Stansted | GB STN 4 | A |  | HC-NT(1)(2), NHC-NT(2) | U, E |
 | Thamesport | GB THP 1 | P |  | HC-T(1)(2), HC-NT(1)(2), NHC(2) |  |
 | Tilbury | GB TIL 1 | P |  | HC-T(1), HC-NT(1), NHC-T(FR), NHC-NT |  |

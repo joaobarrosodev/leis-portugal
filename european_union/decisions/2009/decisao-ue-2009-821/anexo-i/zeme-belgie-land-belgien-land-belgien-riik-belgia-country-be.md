@@ -6,12 +6,13 @@
 | Antwerpen Anvers | BE ANR 1 | P | GIP LO | HC(2), NHC |  |
 | Kaai 650 | HC(2) |  |  |  |  |
 | Afrulog | HC(2), NHC |  |  |  |  |
-| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
-| Brussel–Zaventem Bruxelles–Zaventem | BE BRU 4 | A | Flight Care | HC-T(2) |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32011D0707) |  |  |  |  |  |
+| Brussel-Zaventem Brussel-Zaventem | BE BRU 4 | A | Flight Care | HC-T(2) |  |
 | Flight Care 2 | NHC(2) | U, E, O |  |  |  |
-| Avia Partner | HC-T(2) |  |  |  |  |
+| Avia Partner | HC(2) |  |  |  |  |
 | WFS | HC-T(2) |  |  |  |  |
-| Swiss Port | HC-T(2) |  |  |  |  |
+| Swiss Port | HC(2) |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Gent Gand | BE GNE 1 | P |  | HC-NT(6), NHC-NT(6) |  |
 | Liège Luik | BE LGG 4 | A |  | HC, NHC-NT(2), NHC-T(FR) | U, E, O |
 | [▼C1](http://publications.europa.eu/resource/celex/32009D0870R%2801%29) |  |  |  |  |  |
