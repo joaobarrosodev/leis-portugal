@@ -10,13 +10,11 @@ Tendo em conta o Tratado que institui a Comunidade Europeia, nomeadamente o n.º
 
 Tendo em conta a proposta da Comissão,
 
-Tendo em conta o parecer do Comité Económico e Social Europeu [([^1])](http://publications.europa.eu/resource/cellar/55214a8a-6268-409c-ae5e-59c8241cf445.0017.03/DOC_1#ntr1-L_2006372PT.01001201-E0001),
+Tendo em conta o parecer do Comité Económico e Social Europeu ([^1^](http://publications.europa.eu/resource/cellar/01c55da7-5d85-43d7-8767-30f2a6797a16.0018.03/DOC_1#E0001)),
 
-Deliberando nos termos do artigo 251.º do Tratado [([^2])](http://publications.europa.eu/resource/cellar/55214a8a-6268-409c-ae5e-59c8241cf445.0017.03/DOC_1#ntr2-L_2006372PT.01001201-E0002),
+Deliberando nos termos do artigo 251.º do Tratado ([^2^](http://publications.europa.eu/resource/cellar/01c55da7-5d85-43d7-8767-30f2a6797a16.0018.03/DOC_1#E0002)),
 
-Considerando o seguinte:
-
-(1) A Directiva 93/98/CEE do Conselho, de 29 de Outubro de 1993, relativa à harmonização do prazo de protecção dos direitos de autor e de certos direitos conexos [([^3])](http://publications.europa.eu/resource/cellar/55214a8a-6268-409c-ae5e-59c8241cf445.0017.03/DOC_1#ntr3-L_2006372PT.01001201-E0003), foi alterada de modo substancial [([^4])](http://publications.europa.eu/resource/cellar/55214a8a-6268-409c-ae5e-59c8241cf445.0017.03/DOC_1#ntr4-L_2006372PT.01001201-E0004), sendo conveniente, por uma questão de lógica e clareza, proceder à sua codificação.
+(1) A Directiva 93/98/CEE do Conselho, de 29 de Outubro de 1993, relativa à harmonização do prazo de protecção dos direitos de autor e de certos direitos conexos ([^3^](http://publications.europa.eu/resource/cellar/01c55da7-5d85-43d7-8767-30f2a6797a16.0018.03/DOC_1#E0003)), foi alterada de modo substancial ([^4^](http://publications.europa.eu/resource/cellar/01c55da7-5d85-43d7-8767-30f2a6797a16.0018.03/DOC_1#E0004)), sendo conveniente, por uma questão de lógica e clareza, proceder à sua codificação.
 
 (2) Tanto a Convenção de Berna para a Protecção das Obras Literárias e Artísticas, como a Convenção Internacional para a Protecção dos Artistas Intérpretes ou Executantes, dos Produtores de Fonogramas e dos Organismos de Radiodifusão (Convenção de Roma), apenas prevêem prazos mínimos de protecção dos direitos a que se referem, deixando aos Estados Contratantes a possibilidade de proteger os referidos direitos por prazos mais longos. Certos Estados-Membros utilizaram esta faculdade. Por outro lado, alguns Estados-Membros ainda não aderiram à Convenção de Roma.
 

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2006-12-27 | Directiva 2006/116/CE do Parlamento Europeu e do Conselho, de 12 de Dezembro de 2006 |
+| 2011-10-31 | DIRECTIVA 2011/77/UE |

@@ -1,4 +1,6 @@
-###### Artigo 1.º — Duração do direito de autor
+###### Artigo 1.º
+
+Duração do direito de autor
 
 1. O prazo de protecção do direito de autor sobre obras literárias e artísticas, na acepção do artigo 2.º da Convenção de Berna, decorre durante a vida do autor e setenta anos após a sua morte, independentemente do momento em que a obra tenha sido licitamente tornada acessível ao público.
 
@@ -11,3 +13,5 @@
 5. Relativamente às obras publicadas em volumes, partes, fascículos, números ou episódios, cujo prazo de protecção decorre a partir do momento em que a obra foi licitamente tornada acessível ao público, o prazo de protecção decorre relativamente a cada elemento considerado individualmente.
 
 6. A protecção cessa relativamente às obras cujo prazo de protecção não seja calculado a partir da morte do autor ou autores e que não tenham sido licitamente tornadas acessíveis ao público no prazo de setenta anos a contar da sua criação.
+
+7. O prazo de protecção de uma composição musical com letra/libreto caduca 70 anos após a morte do último dos seguintes sobreviventes, quer estes sejam ou não designados como co-autores: o autor da letra/libreto e o compositor, desde que o contributo de ambos tenha sido criado especificamente para a referida composição musical que comporte letra/libreto.
