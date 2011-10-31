@@ -26,4 +26,4 @@ Mais especificamente nos Estados-Membros «tradicionalmente consumidores»:
 
 — modernização da imagem do produto, que tem um longo historial e assume uma dimensão cultural de grande importância.
 
-Sem prejuízo do n.º 3 do artigo 4.º, a informação relativa às qualidades nutricionais do azeite e das azeitonas de mesa deve ser baseada em dados científicos geralmente aceites e cumprir os critérios da Directiva 2000/13/CE do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/099c5133-3e4a-4bda-9cc7-0a3912cf2540.0018.03/DOC_1#E0014)).
+Sem prejuízo do n.º 3 do artigo 4.º, a informação relativa às qualidades nutricionais do azeite e das azeitonas de mesa deve ser baseada em dados científicos geralmente aceites e cumprir os critérios da Directiva 2000/13/CE do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/8065125d-f77b-42a2-a5b6-428bcfe6ab86.0018.03/DOC_1#E0014)).

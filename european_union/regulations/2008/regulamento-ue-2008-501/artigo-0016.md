@@ -20,6 +20,6 @@ A prova da constituição da garantia deve estar na posse do Estado-Membro antes
 
 4. A exigência principal, na acepção do artigo 20.º do Regulamento (CEE) n.º 2220/85, é a execução das medidas previstas no contrato.
 
-5. O Estado-Membro transmite imediatamente à Comissão uma cópia do contrato e a prova da constituição da garantia.
+5. Caso a Comissão lho solicite, o Estado-Membro transmite-lhe, no prazo de 10 dias úteis, uma cópia do contrato e prova da constituição da garantia.
 
-O Estado-Membro envia também à Comissão uma cópia do contrato celebrado pela organização proponente seleccionada com o organismo de execução. Este último contrato deve prever a obrigação de o organismo de execução se submeter aos controlos referidos no artigo 25.º
+Caso a Comissão lho solicite, o Estado-Membro transmite-lhe igualmente, no prazo de 10 dias úteis, uma cópia do contrato celebrado pela organização proponente seleccionada com o organismo de execução. Este contrato deve prever a obrigação de o organismo de execução se submeter aos controlos referidos no artigo 25.º.

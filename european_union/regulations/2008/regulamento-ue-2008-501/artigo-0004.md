@@ -6,6 +6,6 @@
 
 3. Nas mensagens a difundir, as referências a efeitos na saúde decorrentes do consumo dos produtos em causa baseiam-se em dados científicos geralmente reconhecidos.
 
-As mensagens que façam referência a tais efeitos devem ser aceites pela autoridade nacional competente em matéria de saúde pública.
+As mensagens que façam referência a tais efeitos têm de ser aceites pela autoridade nacional competente em matéria de saúde pública.
 
 A organização profissional ou interprofissional, a que se refere o n.º 1 do artigo 6.º do Regulamento (CE) n.º 3/2008, proponente de um programa põe à disposição do Estado-Membro em causa e da Comissão a lista dos estudos científicos e dos pareceres das instituições científicas autorizadas em que se baseiem as mensagens do programa que façam referência a efeitos na saúde.

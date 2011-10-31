@@ -2,7 +2,7 @@
 
 1. O Estado-Membro em causa lança anualmente convites à apresentação de propostas para a realização das acções integradas nos programas.
 
-As organizações profissionais ou interprofissionais da Comunidade representativas dos sectores pertinentes (adiante denominadas «organizações proponentes») apresentam os seus programas ao Estado-Membro até 30 de Novembro, no que diz respeito ao mercado interno, e 31 de Março, no que se refere aos países terceiros.
+As organizações profissionais ou interprofissionais da União representativas dos sectores pertinentes (adiante denominadas «organizações proponentes») apresentam os seus programas ao Estado-Membro até 30 de Setembro («primeira apresentação de programas») e até 15 de Abril («segunda apresentação de programas») de cada ano. No que respeita a 2012, a primeira apresentação de programas pode ter lugar até 30 de Novembro de 2011.
 
 Os programas são apresentados de acordo com um modelo definido pela Comissão e disponível no sítio internet desta. Esse modelo é anexado aos convites à apresentação de propostas a que se refere o primeiro parágrafo.
 
