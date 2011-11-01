@@ -8,4 +8,8 @@
 
 4 - O disposto no número anterior não se aplica a microempresas.
 
-5 - O disposto no n.º 3 aplica-se em caso de processo de insolvência que possa determinar o encerramento do estabelecimento.
+5 - Na situação prevista no n.º 2, o trabalhador tem direito à compensação nos termos do artigo 366.º ou, tratando-se de novos contratos de trabalho, nos termos do artigo 366.º-A.
+
+6 - O disposto no n.º 3 aplica-se em caso de processo de insolvência que possa determinar o encerramento do estabelecimento.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 53/2011 - Diário da República n.º 198/2011, Série I de 2011-10-14](https://diariodarepublica.pt/dr/detalhe/lei/53-2011-668541), em vigor a partir de 2011-11-01

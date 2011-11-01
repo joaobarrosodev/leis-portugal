@@ -950,6 +950,8 @@
 
 [Artigo 366.º — Compensação por despedimento colectivo](anexo/artigo-0366.md)
 
+[Artigo 366.º-A — Compensação para novos contratos de trabalho](anexo/artigo-0366-a.md)
+
 ##### Divisão III — Despedimento por extinção de posto de trabalho
 
 [Artigo 367.º — Noção de despedimento por extinção de posto de trabalho](anexo/artigo-0367.md)

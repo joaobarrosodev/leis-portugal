@@ -12,8 +12,10 @@ b) Quando outro motivo do interesse da empresa o exija e a transferência não i
 
 4 - O empregador deve custear as despesas do trabalhador decorrentes do acréscimo dos custos de deslocação e da mudança de residência ou, em caso de transferência temporária, de alojamento.
 
-5 - No caso de transferência definitiva, o trabalhador pode resolver o contrato se tiver prejuízo sério, tendo direito à compensação prevista no artigo 366.º
+5 - No caso de transferência definitiva, o trabalhador pode resolver o contrato se tiver prejuízo sério, tendo direito à compensação prevista no artigo 366.º ou no artigo 366.º-A, consoante o caso.
 
 6 - O disposto nos números anteriores pode ser afastado por instrumento de regulamentação colectiva de trabalho.
 
 7 - Constitui contra-ordenação grave a violação do disposto nos n.os 1 ou 4, no caso de transferência definitiva, e constitui contra-ordenação leve a violação do disposto no n.º 3.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 53/2011 - Diário da República n.º 198/2011, Série I de 2011-10-14](https://diariodarepublica.pt/dr/detalhe/lei/53-2011-668541), em vigor a partir de 2011-11-01

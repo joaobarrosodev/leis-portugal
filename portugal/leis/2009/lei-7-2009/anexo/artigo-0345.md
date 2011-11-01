@@ -6,6 +6,8 @@
 
 3 - Na falta da comunicação a que se refere o n.º 1, o empregador deve pagar ao trabalhador o valor da retribuição correspondente ao período de aviso prévio em falta.
 
-4 - Em caso de caducidade de contrato a termo incerto, o trabalhador tem direito a compensação calculada nos termos dos n.os 2 e 3 do artigo anterior.
+4 - Em caso de caducidade de contrato a termo incerto, o trabalhador tem direito a compensação calculada nos termos dos n.os 2 e 4 do artigo anterior ou do artigo 366.º-A, consoante o caso.
 
 5 - Constitui contra-ordenação grave a violação do disposto no número anterior.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 53/2011 - Diário da República n.º 198/2011, Série I de 2011-10-14](https://diariodarepublica.pt/dr/detalhe/lei/53-2011-668541), em vigor a partir de 2011-11-01
