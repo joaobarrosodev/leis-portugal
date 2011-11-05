@@ -56,15 +56,15 @@
 
 [Anexo II — Taxa anual devida pelo exercício da actividade de fornecedor de redes e serviços de comunicações electrónicas [alínea b) do n.º 1 do artigo 105.º da LCE]](anexo-ii/anexo.md)
 
-[Anexo III — Taxas de utilização de números [alínea e) do n.º 1 do artigo 105.º da LCE]](anexo-iii/anexo.md)
+[Anexo III — Taxas de utilização de números](anexo-iii/anexo.md)
 
-[Anexo IV — Taxas de radiocomunicações [alínea f) do n.º 1 do artigo 105.º da LCE]](anexo-iv/anexo.md)
+[Anexo IV — Taxas de radiocomunicações](anexo-iv/anexo.md)
 
 [Anexo V — Taxas dos Serviços de Amador e de Amador por Satélite (n.os 1 e 4 do artigo 19.º do Decreto-Lei n.º 53/2009, de 2 de Março)](anexo-v/anexo.md)
 
 [Anexo VI — Taxas do serviço Rádio Pessoal - Banda do Cidadão (CB) (n.º 1 do artigo 11.º do Decreto-Lei n.º 47/2000, de 24 de Março)](anexo-vi/anexo.md)
 
-[Anexo VII — Taxas aplicáveis à instalação de infra-estruturas de telecomunicações em edifícios (ITED) (n.º 1 do artigo 45.º do Decreto-Lei n.º 59/2000, de 19 de Abril)](anexo-vii/anexo.md)
+[Anexo VII — Taxas aplicáveis à construção de infra-estruturas de telecomunicações em loteamentos, urbanizações, conjuntos de edifícios e edifícios](anexo-vii/anexo.md)
 
 [Anexo VIII — Taxas de acesso e exercício da actividade de prestador de serviços de áudio-texto e de valor acrescentado baseados no envio de mensagem (n.os 1 e 2 do artigo 11.º do Decreto-Lei n.º 177/99, de 21 de Maio, alterado pela Lei n.º 95/2001, de 20 de Agosto, e pelo Decreto-Lei n.º 63/2009, de 10 de Março).](anexo-viii/anexo.md)
 
