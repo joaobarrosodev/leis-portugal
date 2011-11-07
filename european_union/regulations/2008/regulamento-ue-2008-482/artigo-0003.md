@@ -12,7 +12,7 @@ c) A implementação do *software* não contém funções que afectem adversamen
 
 d) O *software* da REGTA satisfaz os seus requisitos com um nível de confiança coerente com a importância crítica do *software*;
 
-e) São fornecidas garantias assegurando que os requisitos gerais de segurança estabelecidos nas alíneas a) a d) são satisfeitos, e os argumentos para demonstrar a garantias requeridas são sempre derivados de: i) uma versão do *software* conhecida e executável, ii) uma gama conhecida de dados de configuração, iii) um conjunto conhecido de produtos e descrições de *software*, incluindo especificações, utilizados na produção daquela versão.
+e) São fornecidas garantias assegurando que os requisitos gerais de segurança estabelecidos nas alíneas a) a d) são satisfeitos, e os argumentos para demonstrar a garantias requeridas são sempre derivados de:
 
 i) uma versão do *software* conhecida e executável,
 

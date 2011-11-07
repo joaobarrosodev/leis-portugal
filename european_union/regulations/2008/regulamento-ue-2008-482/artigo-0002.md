@@ -62,7 +62,7 @@ São também aplicáveis as seguintes definições:
 
 29. «Dados do ciclo de vida do *software*»: dados produzidos durante o ciclo de vida do *software* para planear, dirigir, explicar, definir, registar ou comprovar actividades; estes dados possibilitam os processos do ciclo de vida do *software*, a aprovação do sistema ou equipamento e a modificação pós-aprovação do produto de *software*;
 
-30. «Ciclo de vida do *software*»: a) Série ordenada de processos que uma organização determina como suficientes e adequados para produzir um produto de *software*; b) Intervalo de tempo que se inicia com a decisão de produzir ou modificar um produto de *software*e e termina quando o produto é retirado do serviço;
+30. «Ciclo de vida do *software*»:
 
 a) Série ordenada de processos que uma organização determina como suficientes e adequados para produzir um produto de *software*;
 

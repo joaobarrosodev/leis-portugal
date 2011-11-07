@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2008-05-31 | Regulamento (CE) n. o 482/2008 da Comissão, de 30 de Maio de 2008 |
+| 2011-11-07 | REGULAMENTO DE EXECUÇÃO (UE) N. o 1035/2011 |
