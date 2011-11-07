@@ -1,6 +1,6 @@
 ###### Artigo 5.º-A — Gestor da rede
 
-1. O gestor de rede previsto pelo artigo 3.º do Regulamento (UE) 677/2011 da Comissão ([^10^](http://publications.europa.eu/resource/cellar/b2037bc3-81db-4846-881b-8bd2e5ee2dab.0018.03/DOC_1#E0010)) desempenhará as seguintes tarefas no que respeita ao sistema de desempenho:
+1. O gestor de rede previsto pelo artigo 3.º do Regulamento (UE) 677/2011 da Comissão ([^10^](http://publications.europa.eu/resource/cellar/a103cf0c-cd2b-42a6-bc29-58d6b8b99cc2.0018.03/DOC_1#E0010)) desempenhará as seguintes tarefas no que respeita ao sistema de desempenho:
 
 a) apoiar a Comissão fornecendo-lhe dados pertinentes para a preparação dos objectivos de desempenho para toda a União Europeia antes dos períodos de referência e para a realização do acompanhamento durante o período de referência; em particular, o gestor da rede chama a atenção da Comissão para toda e qualquer quebra significativa e persistente do desempenho operacional;
 

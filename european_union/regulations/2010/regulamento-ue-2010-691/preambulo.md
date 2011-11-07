@@ -8,7 +8,7 @@ A COMISSÃO EUROPEIA,
 
 Tendo em conta o Tratado sobre o Funcionamento da União Europeia,
 
-Tendo em conta o Regulamento (CE) n.º 549/2004 do Parlamento Europeu e do Conselho, de 10 de Março de 2004, que estabelece o quadro para a realização do céu único europeu («regulamento-quadro») ([^1^](http://publications.europa.eu/resource/cellar/b2037bc3-81db-4846-881b-8bd2e5ee2dab.0018.03/DOC_1#E0001)), e, nomeadamente, o seu artigo 11.º,
+Tendo em conta o Regulamento (CE) n.º 549/2004 do Parlamento Europeu e do Conselho, de 10 de Março de 2004, que estabelece o quadro para a realização do céu único europeu («regulamento-quadro») ([^1^](http://publications.europa.eu/resource/cellar/a103cf0c-cd2b-42a6-bc29-58d6b8b99cc2.0018.03/DOC_1#E0001)), e, nomeadamente, o seu artigo 11.º,
 
 (1) O Regulamento (CE) n.º 549/2004 determina a criação de um sistema de desempenho para os serviços de navegação aérea e as funções de rede através de regras de execução.
 
@@ -38,15 +38,15 @@ Tendo em conta o Regulamento (CE) n.º 549/2004 do Parlamento Europeu e do Conse
 
 (14) Devem ser seleccionados indicadores de desempenho fundamentais que sejam específicos e mensuráveis e que permitam a atribuição de responsabilidade pela consecução dos objectivos de desempenho. Os objectivos associados devem ser exequíveis, realistas e oportunos, contribuindo de forma eficaz para o desempenho sustentável dos serviços de navegação aérea.
 
-(15) A aplicação de objectivos de desempenho vinculativos associados a incentivos, que podem ser de natureza financeira, exige a correcta articulação com o Regulamento (CE) n.º 1794/2006 da Comissão, de 6 de Dezembro de 2006, que estabelece o regime comum de tarifação dos serviços de navegação aérea ([^2^](http://publications.europa.eu/resource/cellar/b2037bc3-81db-4846-881b-8bd2e5ee2dab.0018.03/DOC_1#E0002)).
+(15) A aplicação de objectivos de desempenho vinculativos associados a incentivos, que podem ser de natureza financeira, exige a correcta articulação com o Regulamento (CE) n.º 1794/2006 da Comissão, de 6 de Dezembro de 2006, que estabelece o regime comum de tarifação dos serviços de navegação aérea ([^2^](http://publications.europa.eu/resource/cellar/a103cf0c-cd2b-42a6-bc29-58d6b8b99cc2.0018.03/DOC_1#E0002)).
 
-(16) A criação e a aplicação de indicadores de desempenho fundamentais e de objectivos de desempenho devem estar conformes com os objectivos e padrões de segurança estabelecidos no Regulamento (CE) n.º 216/2008 do Parlamento Europeu e do Conselho, de 20 de Fevereiro de 2008, relativo a regras comuns no domínio da aviação civil e que cria a Agência Europeia para a Segurança da Aviação, e que revoga a Directiva 91/670/CEE do Conselho, o Regulamento (CE) n.º 1592/2002 e a Directiva 2004/36/CE ([^3^](http://publications.europa.eu/resource/cellar/b2037bc3-81db-4846-881b-8bd2e5ee2dab.0018.03/DOC_1#E0003)), assim como com as respectivas regras de execução e as medidas tomadas pela União Europeia para atingir e manter esses objectivos.
+(16) A criação e a aplicação de indicadores de desempenho fundamentais e de objectivos de desempenho devem estar conformes com os objectivos e padrões de segurança estabelecidos no Regulamento (CE) n.º 216/2008 do Parlamento Europeu e do Conselho, de 20 de Fevereiro de 2008, relativo a regras comuns no domínio da aviação civil e que cria a Agência Europeia para a Segurança da Aviação, e que revoga a Directiva 91/670/CEE do Conselho, o Regulamento (CE) n.º 1592/2002 e a Directiva 2004/36/CE ([^3^](http://publications.europa.eu/resource/cellar/a103cf0c-cd2b-42a6-bc29-58d6b8b99cc2.0018.03/DOC_1#E0003)), assim como com as respectivas regras de execução e as medidas tomadas pela União Europeia para atingir e manter esses objectivos.
 
 (17) Durante os períodos de referência deve ser posto em prática um processo eficaz de controlo do desempenho, para que a evolução do desempenho permita cumprir os objectivos e, se necessário, para que sejam adoptadas as medidas necessárias.
 
 (18) Quando forem adoptados objectivos de desempenho a nível da União Europeia para o primeiro período de referência, a Comissão deve ter em conta a situação financeira real dos prestadores de serviços de navegação aérea resultante, em particular, das medidas de contenção de custos já tomadas, em especial desde 2009, bem como eventuais sobrerrecuperações ou sub-recuperações de taxas de rota transportadas de anos anteriores. Deve ainda ser tido em conta o progresso já registado pelos blocos funcionais de espaço aéreo existentes.
 
-(19) Nos termos do artigo 11.º, n.º 1, do Regulamento (CE) n.º 549/2004, o presente regulamento deve ser aplicável às funções de rede da gestão do tráfego aéreo referidas no artigo 6.º do Regulamento (CE) n.º 551/2004 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/b2037bc3-81db-4846-881b-8bd2e5ee2dab.0018.03/DOC_1#E0004)) através de uma alteração adequada do presente regulamento.
+(19) Nos termos do artigo 11.º, n.º 1, do Regulamento (CE) n.º 549/2004, o presente regulamento deve ser aplicável às funções de rede da gestão do tráfego aéreo referidas no artigo 6.º do Regulamento (CE) n.º 551/2004 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/a103cf0c-cd2b-42a6-bc29-58d6b8b99cc2.0018.03/DOC_1#E0004)) através de uma alteração adequada do presente regulamento.
 
 (20) As medidas previstas no presente regulamento estão conformes com o parecer do Comité do Céu Único,
 

@@ -22,7 +22,7 @@
 
 5.2.2. Para efeitos da análise do desempenho, as transportadoras aéreas fornecem os dados referidos no anexo IV, ponto 3.2.3, relativos a cada cancelamento operacional no âmbito geográfico do presente regulamento.
 
-5.2.3. Além dos dados fornecidos em cumprimento dos requisitos do anexo IV, parte B, da Directiva 2003/87/CE do Parlamento europeu e do Conselho, de 13 de Outubro de 2003, relativa à criação de um regime de comércio de licenças de emissão de gases com efeito de estufa na Comunidade e que altera a Directiva 96/61/CE do Conselho ([^18^](http://publications.europa.eu/resource/cellar/b2037bc3-81db-4846-881b-8bd2e5ee2dab.0018.03/DOC_1#E0018)), as transportadoras aéreas podem fornecer à Comissão os dados seguintes relativos a cada voo que operem no âmbito geográfico do presente regulamento:
+5.2.3. Além dos dados fornecidos em cumprimento dos requisitos do anexo IV, parte B, da Directiva 2003/87/CE do Parlamento europeu e do Conselho, de 13 de Outubro de 2003, relativa à criação de um regime de comércio de licenças de emissão de gases com efeito de estufa na Comunidade e que altera a Directiva 96/61/CE do Conselho ([^18^](http://publications.europa.eu/resource/cellar/a103cf0c-cd2b-42a6-bc29-58d6b8b99cc2.0018.03/DOC_1#E0018)), as transportadoras aéreas podem fornecer à Comissão os dados seguintes relativos a cada voo que operem no âmbito geográfico do presente regulamento:
 
 — Combustível consumido;
 

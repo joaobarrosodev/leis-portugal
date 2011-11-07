@@ -4,7 +4,7 @@
 
 O primeiro KPI em matéria de capacidade a nível da União Europeia são os minutos de atraso ATFM (gestão do fluxo de tráfego aéreo) em rota por voo, conforme definido a seguir:
 
-a) Por atraso ATFM em rota entende-se o atraso calculado pela unidade central de ATFM definida no Regulamento (UE) n.º 255/2010 da Comissão, de 25 de Março de 2010, que estabelece regras comuns de gestão do fluxo de tráfego aéreo ([^13^](http://publications.europa.eu/resource/cellar/b2037bc3-81db-4846-881b-8bd2e5ee2dab.0018.03/DOC_1#E0013)), e expresso sob a forma da diferença entre a hora de descolagem solicitada pelo operador da aeronave no último plano de voo apresentado e a hora de descolagem calculada que é atribuída pela unidade central de ATFM;
+a) Por atraso ATFM em rota entende-se o atraso calculado pela unidade central de ATFM definida no Regulamento (UE) n.º 255/2010 da Comissão, de 25 de Março de 2010, que estabelece regras comuns de gestão do fluxo de tráfego aéreo ([^13^](http://publications.europa.eu/resource/cellar/a103cf0c-cd2b-42a6-bc29-58d6b8b99cc2.0018.03/DOC_1#E0013)), e expresso sob a forma da diferença entre a hora de descolagem solicitada pelo operador da aeronave no último plano de voo apresentado e a hora de descolagem calculada que é atribuída pela unidade central de ATFM;
 
 b) O indicador abrange todos os voos IFR no espaço aéreo europeu e cobre as causas dos atrasos ATFM;
 
