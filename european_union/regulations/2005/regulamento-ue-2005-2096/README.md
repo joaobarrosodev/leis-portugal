@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-06-20 | REGULAMENTO (CE) N. o 482/2008 |
 | 2008-08-15 | REGULAMENTO (CE) N. o 668/2008 |
 | 2010-08-23 | REGULAMENTO (UE) N. o 691/2010 |
+| 2011-11-07 | leis-portugal (ato por identificar) |
