@@ -12,7 +12,7 @@ Manda o Governo, pelo Secretário de Estado dos Assuntos Fiscais, nos termos do 
 
 Para todos os efeitos previstos na lei, designadamente no n.º 3 do artigo 16.º do Código do IRS, no n.º 2 do artigo 59.º e no n.º 3 e na alínea c) do n.º 7 do artigo 60.º do Código do IRC, na alínea b) do artigo 26.º, no n.º 7 do artigo 41.º e no n.º 8 do artigo 42.º do EBF, no n.º 3 do artigo 7.º do Código do Imposto do Selo, no artigo 3.º do Decreto-Lei n.º 88/94, de 2 de Abril, no n.º 4 do artigo 2.º e no n.º 3 do artigo 4.º do Decreto-Lei n.º 219/2001, de 4 de Agosto, no n.º 7 do artigo 9.º e no n.º 3 do artigo 112.º do Código do Imposto Municipal sobre Imóveis (CIMI) e no n.º 4 do artigo 17.º do Código do Imposto Municipal sobre as Transmissões Onerosas de Imóveis (CIMT), a lista dos países, territórios e regiões com regimes de tributação privilegiada, claramente mais favoráveis, é a seguinte:
 
-1) Revogado;
+1) Andorra;
 
 2) Anguilha;
 
@@ -72,7 +72,7 @@ Para todos os efeitos previstos na lei, designadamente no n.º 3 do artigo 16.º
 
 30) Honduras;
 
-31) (Revogado);
+31) Hong Kong;
 
 32) Jamaica;
 
@@ -90,7 +90,7 @@ Para todos os efeitos previstos na lei, designadamente no n.º 3 do artigo 16.º
 
 39) Libéria;
 
-40) (Revogado);
+40) Liechtenstein;
 
 41) (Revogado.)
 
@@ -168,7 +168,7 @@ Para todos os efeitos previstos na lei, designadamente no n.º 3 do artigo 16.º
 
 78) Ilha Tuvalu;
 
-79) (Revogado);
+79) Uruguai;
 
 80) República de Vanuatu;
 
@@ -178,4 +178,6 @@ Para todos os efeitos previstos na lei, designadamente no n.º 3 do artigo 16.º
 
 83) República Árabe do Yémen.
 
-> Nota: [Artigo 290.º, Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586) São repostos da lista dos países, territórios e regiões com regimes de tributação privilegiada claramente mais favoráveis, aprovada pela Portaria n.º 150/2004, de 13 de fevereiro, a Ilha de Man, Jersey e o Uruguai, como consequência da revogação do disposto na Portaria n.º 345-A/2016 de 30 de dezembro, pela Lei n.º 114/2017, de 29 de dezembro.
+> Retificado pelo/a [Declaração de Rectificação n.º 31/2004 - Diário da República n.º 70/2004, Série I-B de 2004-03-23](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/31-2004-209621), em vigor a partir de 2004-02-18
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 292/2011 - Diário da República n.º 214/2011, Série I de 2011-11-08](https://diariodarepublica.pt/dr/detalhe/portaria/292-2011-146525), em vigor a partir de 2011-11-09
