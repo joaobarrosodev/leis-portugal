@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1987-03-11 | Decreto Legislativo Regional n.º 3/87/A |
+| 2011-11-16 | leis-portugal (ato por identificar) |
