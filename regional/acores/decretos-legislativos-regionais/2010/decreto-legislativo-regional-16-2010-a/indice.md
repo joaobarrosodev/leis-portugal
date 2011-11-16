@@ -24,7 +24,11 @@
 
 [Artigo 11.º — Normas transitórias](artigo-0011.md)
 
+[Artigo 11.º-A — Integração](artigo-0011-a.md)
+
 [Artigo 12.º — Entrada em vigor](artigo-0012.md)
+
+[Assinatura](assinatura.md)
 
 ## Anexo
 
