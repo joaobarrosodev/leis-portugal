@@ -1,0 +1,7 @@
+### 1.3. LISTA BASEADA NOS CRITÉRIOS QUANTITATIVOS PREVISTOS NO ARTIGO 10.º-A, N.º 16, ALÍNEA A), DA DIRECTIVA 2003/87/CE
+
+Código NACE Descrição
+
+2651 Fabricação de cimento
+
+2652 Fabricação de cal
