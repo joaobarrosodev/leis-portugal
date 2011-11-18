@@ -1,4 +1,4 @@
-> 1976L0768 — PT — 03.06.2011 — 029.001
+> 1976L0768 — PT — 18.11.2011 — 030.001
 
 > Este documento constitui um instrumento de documentação e não vincula as instituições
 
