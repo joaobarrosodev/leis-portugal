@@ -26,6 +26,8 @@
 
 [Artigo 12.º — Entrada em vigor](artigo-0012.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se refere o n.º 2 do artigo 2.º)](anexo/anexo.md)
 
 ### Capítulo I — Natureza, regime aplicável, objecto e património
@@ -43,6 +45,8 @@
 [Capítulo II — Órgãos sociais](anexo/capitulo-ii.md)
 
 #### Secção I — Conselho de administração
+
+[Artigo 6.º — Órgãos](anexo/artigo-0006.md)
 
 [Artigo 7.º — Composição e mandato](anexo/artigo-0007.md)
 
