@@ -48,6 +48,8 @@
 
 [Anexo I — (a que se refere o artigo 2.º)](anexo-i/anexo.md)
 
-[Anexo II — Critério para avaliação de situação financeira](anexo-ii/anexo.md)
+[Anexo II — Critério para avaliação de situação financeira pré-projecto](anexo-ii/anexo.md)
 
 [Anexo III — Metodologia para o cálculo da pontuação final (PF)](anexo-iii/anexo.md)
+
+[Anexo IV — Critério para avaliação de situação financeira pós-projecto](anexo-iv/anexo.md)

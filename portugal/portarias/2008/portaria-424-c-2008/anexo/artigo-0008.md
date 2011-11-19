@@ -12,7 +12,11 @@ a) (Revogada.)
 
 b) 15 % nos projectos que visem a exportação de, pelo menos, um terço da produção prevista;
 
-c) 5 % nos projectos que visem a concentração das actividades produtivas;
+c) 5 % nos projectos que visem, pelo menos, um dos seguintes objectivos:
+
+i) Introdução de novos produtos que representem, pelo menos, um terço da produção associada ao investimento;
+
+ii) Adopção de novos processos ou métodos de fabrico;
 
 d) 10  % nos projectos que criem, pelo menos:
 
@@ -27,5 +31,7 @@ iii) 15 novos postos de trabalho, mediante a celebração de contratos de trabal
 a) 40  % para os projectos localizados na região de Lisboa;
 
 b) 60  % para os projectos localizados nas regiões Norte, Centro, Alentejo e Algarve.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 298/2011 - Diário da República n.º 222/2011, Série I de 2011-11-18](https://diariodarepublica.pt/dr/detalhe/portaria/298-2011-146210), em vigor a partir de 2011-11-19
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1174/2010 - Diário da República n.º 222/2010, Série I de 2010-11-16](https://diariodarepublica.pt/dr/detalhe/portaria/1174-2010-308725), em vigor a partir de 2010-11-17
