@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2007-05-09 | leis-portugal (ato por identificar) |
 | 2008-09-26 | Decreto-Lei n.º 191/2008 |
+| 2011-11-22 | Decreto-Lei n.º 27/2011 |

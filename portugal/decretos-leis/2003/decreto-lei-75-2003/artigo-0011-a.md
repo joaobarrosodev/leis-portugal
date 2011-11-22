@@ -30,4 +30,6 @@ e) Dados críticos de segurança relativos ao calendário de manutenção do ve�
 
 5 - As especificações comuns do registo são adoptadas nos termos previstos na legislação comunitária, tendo por base um projecto elaborado pela Agência Ferroviária Europeia.
 
+> Revogado pelo/a Artigo 43.º do/a [Decreto-Lei n.º 27/2011 - Diário da República n.º 34/2011, Série I de 2011-02-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2011-279843), em vigor a partir de 2011-11-22.
+
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 177/2007 - Diário da República n.º 88/2007, Série I de 2007-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2007-520841), em vigor a partir de 2007-05-09.

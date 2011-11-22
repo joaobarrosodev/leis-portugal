@@ -16,4 +16,6 @@ f) Aos vagões que tenham proveniência ou destino em países não pertencentes 
 
 2 - Nos casos previstos no número anterior, a intenção de não aplicação será previamente comunicada pelo Instituto Nacional do Transporte Ferroviário (INTF) à Comissão Europeia, enviando-lhe um processo com as ETI ou as partes das ETI que se pretende não sejam aplicadas, bem como as especificações correspondentes que se pretende aplicar.
 
+> Revogado pelo/a Artigo 43.º do/a [Decreto-Lei n.º 27/2011 - Diário da República n.º 34/2011, Série I de 2011-02-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2011-279843), em vigor a partir de 2011-11-22.
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 177/2007 - Diário da República n.º 88/2007, Série I de 2007-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2007-520841), em vigor a partir de 2007-05-09.

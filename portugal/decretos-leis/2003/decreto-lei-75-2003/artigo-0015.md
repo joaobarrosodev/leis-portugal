@@ -7,3 +7,5 @@
 3 - Presumem-se conformes com os critérios referidos no número anterior os organismos que observem os critérios de avaliação previstos nas normas europeias pertinentes.
 
 4 - O INTF retirará a autorização a qualquer organismo que deixe de satisfazer os critérios enunciados no anexo VII, informando imediatamente do facto a Comissão e os restantes Estados membros da União Europeia.
+
+> Revogado pelo/a Artigo 43.º do/a [Decreto-Lei n.º 27/2011 - Diário da República n.º 34/2011, Série I de 2011-02-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2011-279843), em vigor a partir de 2011-11-22.

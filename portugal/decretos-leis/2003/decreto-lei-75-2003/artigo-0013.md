@@ -11,3 +11,5 @@
 a) Todos os documentos necessários relativos às características do subsistema, bem como, se necessário, todos os elementos de certificação da conformidade dos componentes de interoperabilidade;
 
 b) Todos os elementos relativos às condições e restrições de utilização e às instruções de manutenção, fiscalização contínua ou periódica, regulação e conservação.
+
+> Revogado pelo/a Artigo 43.º do/a [Decreto-Lei n.º 27/2011 - Diário da República n.º 34/2011, Série I de 2011-02-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2011-279843), em vigor a partir de 2011-11-22.

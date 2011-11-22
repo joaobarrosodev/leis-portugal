@@ -43,3 +43,5 @@ b) As aplicações ao serviço do transporte de mercadorias, que incluem os sist
 1.6 - Material circulante - estrutura, sistema de comando e controlo de todos os equipamentos do comboio, equipamentos de tracção e de transformação da energia, de frenagem, acoplamento, órgãos de rolamento (bogies, rodados) e a suspensão, as portas, as interfaces homem-máquina (maquinista, pessoal de bordo, passageiros, incluindo as necessidades das pessoas com mobilidade reduzida), dispositivos de segurança passivos ou activos, dispositivos necessários à saúde dos passageiros e do pessoal de bordo.
 
 1.7 - Manutenção - procedimentos, equipamentos associados, instalações logísticas de manutenção, reservas que permitem garantir as operações de manutenção correctiva e preventiva de carácter obrigatório previstas para assegurar a interoperabilidade do sistema ferroviário e os desempenhos necessários.
+
+> Revogado pelo/a Artigo 43.º do/a [Decreto-Lei n.º 27/2011 - Diário da República n.º 34/2011, Série I de 2011-02-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2011-279843), em vigor a partir de 2011-11-22.

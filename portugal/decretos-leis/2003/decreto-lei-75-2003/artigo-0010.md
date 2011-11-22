@@ -11,3 +11,5 @@
 5 - As obrigações previstas nos n.os 1, 2 e 3 recaem igualmente sobre quem montar componentes de interoperabilidade ou partes de componentes de interoperabilidade de origens diversas, ou fabricar componentes de interoperabilidade para uso próprio, no âmbito definido pelo presente diploma.
 
 6 - Sem prejuízo do disposto no artigo 9.º, a constatação de que a declaração «CE» foi indevidamente emitida obriga o fabricante, ou o respectivo mandatário, a colocar o componente de interoperabilidade em conformidade e a fazer cessar a infracção.
+
+> Revogado pelo/a Artigo 43.º do/a [Decreto-Lei n.º 27/2011 - Diário da República n.º 34/2011, Série I de 2011-02-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2011-279843), em vigor a partir de 2011-11-22.
