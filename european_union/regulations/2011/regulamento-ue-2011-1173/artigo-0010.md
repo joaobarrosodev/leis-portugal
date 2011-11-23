@@ -1,0 +1,3 @@
+###### Artigo 10.º — Distribuição do montante dos juros e das multas
+
+Os juros obtidos pela Comissão sobre os depósitos constituídos nos termos do artigo 5.º e as multas aplicadas ao abrigo dos artigos 6.º e 8.º constituem outras receitas, na acepção do artigo 311.º do TFUE, e devem ser consignadas ao Fundo Europeu de Estabilização Financeira. Após a criação pelos Estados-Membros cuja moeda é o euro de outro mecanismo de estabilidade destinado à prestação de assistência financeira com o objectivo de salvaguardar a estabilidade da área do euro no seu conjunto, o montante dos juros e multas passará a ser consignado a esse mecanismo.
