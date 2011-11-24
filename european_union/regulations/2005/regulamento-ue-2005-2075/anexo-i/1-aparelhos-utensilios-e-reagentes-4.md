@@ -10,7 +10,7 @@ d) Ácido clorídrico a 8,5% ± 0,5% em peso;
 
 e) Filtros de membrana de policarbonato transparente com um diâmetro de 50 mm, com poros de 14 mícrones;
 
-f) Pepsina em concentração 1: 10 000 NF (US National Formulary) correspondendo a 1: 12 500 BP (British Pharmacopoeia), e a 2 000 FIF (Federação Internacional de Farmácia);
+f) Pepsina em concentração 1: 10 000 NF (US National Formulary) correspondendo a 1: 12 500 BP (British Pharmacopoeia) e a 2 000 FIP (International Pharmaceutical Federation), ou pepsina líquida estabilizada com, pelo menos, 660 unidades da Farmacopeia Europeia/ml;
 
 g) Uma balança com uma precisão de 0,1 g;
 
