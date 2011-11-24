@@ -9,3 +9,5 @@
 4 - O relatório do instrutor é remetido ao presidente do conselho executivo que, de acordo com a medida disciplinar a aplicar e as competências para tal, exerce por si o poder disciplinar ou convoca, para esse efeito, o conselho de turma disciplinar, a reunir no prazo máximo de dois dias úteis.
 
 5 - O procedimento disciplinar inicia-se e desenvolve-se com carácter de urgência, tendo prioridade sobre os demais procedimentos correntes da escola.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 32/2011/A - Diário da República n.º 226/2011, Série I de 2011-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2011-146204), em vigor a partir de 2011-11-24

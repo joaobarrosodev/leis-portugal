@@ -7,3 +7,5 @@
 3 - Nenhuma medida disciplinar pode, por qualquer forma, ofender a integridade física, psíquica e moral do aluno nem revestir natureza pecuniária.
 
 4 - As medidas disciplinares devem ser aplicadas em coerência com as necessidades educativas do aluno e com os objectivos da sua educação e formação, no âmbito, tanto quanto possível, do desenvolvimento do plano de trabalho da turma e do projecto educativo da escola e nos termos do respectivo regulamento interno.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 32/2011/A - Diário da República n.º 226/2011, Série I de 2011-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2011-146204), em vigor a partir de 2011-11-24

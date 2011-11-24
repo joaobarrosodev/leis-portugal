@@ -13,3 +13,5 @@ d) Participação em eventos de relevante interesse cultural ou educativo, quand
 2 - Em cada ano lectivo, o aluno não pode beneficiar de dispensas, seguidas ou interpoladas, que perfaçam mais de 10 dias efectivos de leccionação, excepto se o conselho executivo conceder autorização excepcional baseada na mais-valia que, da participação no evento, resultar para o processo educativo do aluno.
 
 3 - O regulamento interno da unidade orgânica fixa os prazos a respeitar nos pedidos e a sua tramitação.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 32/2011/A - Diário da República n.º 226/2011, Série I de 2011-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2011-146204), em vigor a partir de 2011-11-24

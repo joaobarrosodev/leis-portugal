@@ -13,3 +13,5 @@
 6 - A notificação referida no número anterior deve mencionar o momento da execução da medida disciplinar, o qual não pode ser diferido para o ano lectivo subsequente, excepto se, por razões de calendário escolar, for essa a única possibilidade de assegurar a referida execução.
 
 7 - Nos casos em que, nos termos do artigo 77.º, o director regional competente em matéria de educação tenha de desenvolver os procedimentos destinados a assegurar a frequência pelo aluno de outro estabelecimento de ensino, por efeito da aplicação da medida disciplinar de transferência de escola, a decisão deve prever as medidas cautelares destinadas a assegurar o funcionamento normal das actividades da escola até à efectiva execução da decisão.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 32/2011/A - Diário da República n.º 226/2011, Série I de 2011-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2011-146204), em vigor a partir de 2011-11-24

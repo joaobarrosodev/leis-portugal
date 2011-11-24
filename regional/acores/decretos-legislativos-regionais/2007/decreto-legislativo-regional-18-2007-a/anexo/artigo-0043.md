@@ -41,3 +41,5 @@ s) Respeitar e cumprir a lei e o regulamento interno da unidade orgânica quanto
 t) Não transportar quaisquer materiais, instrumentos ou engenhos passíveis de, objectivamente, causarem danos físicos ao aluno ou a terceiros;
 
 u) Não praticar qualquer acto ilícito, nomeadamente qualquer tipo de tráfico ou facilitação de consumo de substâncias psicoactivas.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 32/2011/A - Diário da República n.º 226/2011, Série I de 2011-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2011-146204), em vigor a partir de 2011-11-24

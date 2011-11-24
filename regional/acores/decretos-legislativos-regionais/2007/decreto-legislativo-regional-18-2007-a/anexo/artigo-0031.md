@@ -49,3 +49,5 @@ b) Promover as medidas de encaminhamento que nos termos legais e regulamentares 
 8 - Quando, até 20 dias após o início do ano escolar, ou cumprido o estabelecido nos números anteriores, um aluno sujeito a escolaridade obrigatória se mantenha em situação de incumprimento da obrigação de frequência por mais de 10 dias seguidos ou interpolados, a unidade orgânica dá conhecimento da situação à direcção regional competente em matéria de educação.
 
 9 - A direcção regional competente em matéria de educação, em colaboração com a unidade orgânica e com as entidades que para tal sejam relevantes, desenvolve os esforços necessários para reconduzir o aluno à frequência da escola.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 32/2011/A - Diário da República n.º 226/2011, Série I de 2011-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2011-146204), em vigor a partir de 2011-11-24

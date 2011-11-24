@@ -25,3 +25,5 @@ i) Integrar activamente a comunidade educativa no desempenho das demais responsa
 j) Comparecer na escola sempre que julgue necessário e quando para tal for solicitado;
 
 l) Conhecer o regulamento interno da unidade orgânica e subscrever, fazendo subscrever igualmente aos seus filhos e educandos, declaração anual de aceitação do mesmo e de compromisso activo quanto ao seu cumprimento integral.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 32/2011/A - Diário da República n.º 226/2011, Série I de 2011-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2011-146204), em vigor a partir de 2011-11-24

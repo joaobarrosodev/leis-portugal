@@ -13,3 +13,5 @@
 6 - A inscrição tardia em qualquer disciplina não altera o regime de avaliação e de transição de ano que estiver fixado para a modalidade de ensino frequentada.
 
 7 - Caso a transferência implique mudança de escola, é aplicável o disposto no artigo 20.º do presente Estatuto.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 32/2011/A - Diário da República n.º 226/2011, Série I de 2011-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2011-146204), em vigor a partir de 2011-11-24

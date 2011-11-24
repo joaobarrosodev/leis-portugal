@@ -21,3 +21,5 @@ a) À realização de reuniões de turma;
 b) Às actividades de ocupação dos alunos na sequência de ordem de saída da sala de aula;
 
 c) Às actividades de integração na escola e ao condicionamento no acesso a espaços escolares, no âmbito das medidas disciplinares previstas no presente Estatuto.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 32/2011/A - Diário da República n.º 226/2011, Série I de 2011-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2011-146204), em vigor a partir de 2011-11-24

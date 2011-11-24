@@ -25,3 +25,5 @@ j) Cumprimento de obrigações legais;
 l) Outro facto impeditivo da presença na escola, desde que, comprovadamente, não seja imputável ao aluno ou seja, justificadamente, considerado atendível pelo director de turma, professor tutor ou professor titular.
 
 2 - Não são consideradas para quaisquer efeitos, excepto os estatísticos e de comprovação de presença, as faltas dadas pelos alunos por motivo do afastamento obrigatório para isolamento profilático previsto na alínea b) do número anterior.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 32/2011/A - Diário da República n.º 226/2011, Série I de 2011-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2011-146204), em vigor a partir de 2011-11-24

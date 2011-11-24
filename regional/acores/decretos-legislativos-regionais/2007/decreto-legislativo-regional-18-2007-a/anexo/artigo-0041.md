@@ -9,3 +9,5 @@
 4 - As escolas diligenciam no sentido de adequar os seus horários de forma a conciliar as actividades escolares com as necessidades específicas dos membros da comunidade educativa que assim o requeiram por razões de índole religiosa.
 
 5 - Para os efeitos do disposto nos números anteriores, o interessado, ou o seu encarregado de educação, deve expor, por escrito, ao órgão executivo da unidade orgânica o motivo da sua objecção ou pretensão e a sua fundamentação doutrinal, atestado pela entidade que superintende na respectiva igreja ou confissão religiosa.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 32/2011/A - Diário da República n.º 226/2011, Série I de 2011-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2011-146204), em vigor a partir de 2011-11-24

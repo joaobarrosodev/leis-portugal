@@ -13,3 +13,5 @@
 6 - Quando os intercâmbios escolares envolvam a permuta de alunos, estas deslocações são consideradas visitas de estudo, sendo-lhes aplicáveis as normas contidas no artigo seguinte, podendo contudo a sua duração ser prolongada até ao período que estiver estabelecido no protocolo que enquadre o intercâmbio.
 
 7 - Quando os intercâmbios envolvam a participação isolada de docentes ou de funcionários não docentes as deslocações são consideradas como inseridas no processo de formação contínua e realizadas nos termos para tal legal e regulamentarmente estabelecidos.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 32/2011/A - Diário da República n.º 226/2011, Série I de 2011-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2011-146204), em vigor a partir de 2011-11-24

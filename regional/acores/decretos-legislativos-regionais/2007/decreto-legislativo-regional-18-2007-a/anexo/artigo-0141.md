@@ -9,3 +9,5 @@
 4 - A participação de qualquer aluno numa visita de estudo depende de autorização escrita do encarregado de educação, excepto quando o aluno seja maior.
 
 5 - A autorização escrita prevista no número anterior é entregue ao órgão executivo da unidade orgânica antes da realização da visita e fica arquivada até final do ano escolar.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 32/2011/A - Diário da República n.º 226/2011, Série I de 2011-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2011-146204), em vigor a partir de 2011-11-24

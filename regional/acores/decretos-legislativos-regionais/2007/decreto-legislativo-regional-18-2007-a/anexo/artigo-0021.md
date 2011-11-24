@@ -9,3 +9,5 @@
 4 - Aos alunos do ensino secundário regular que, à data de início do ano escolar, já tenham atingido 18 anos de idade não é permitida em caso algum a frequência pela 4.ª vez na mesma modalidade do mesmo ano de qualquer disciplina.
 
 5 - Aos candidatos habilitados com qualquer curso do ensino secundário só é permitida a frequência de novo curso, ou novas disciplinas do mesmo curso, desde que, feita a distribuição de alunos, exista vaga nas turmas já constituídas.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 32/2011/A - Diário da República n.º 226/2011, Série I de 2011-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2011-146204), em vigor a partir de 2011-11-24

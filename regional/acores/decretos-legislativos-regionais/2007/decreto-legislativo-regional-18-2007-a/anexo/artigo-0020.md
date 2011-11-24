@@ -7,3 +7,5 @@
 3 - Apenas podem ser aceites transferências de alunos até ao fim do 1.º período lectivo, excepto quando a transferência resultar de mudança de residência ou de mudança de local de trabalho dos pais ou encarregado de educação, devidamente comprovadas.
 
 4 - Em caso de aceitação da transferência, a unidade orgânica que recebe o aluno informa a que o aluno frequenta, solicitando o envio do original do respectivo processo, devendo a unidade orgânica de origem manter uma cópia em arquivo até receber confirmação da recepção.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 32/2011/A - Diário da República n.º 226/2011, Série I de 2011-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2011-146204), em vigor a partir de 2011-11-24

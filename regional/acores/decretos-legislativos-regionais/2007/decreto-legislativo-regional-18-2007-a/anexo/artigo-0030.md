@@ -11,3 +11,5 @@ b) Solicitar a colaboração dos serviços de acção social da área de residê
 c) Informar os serviços com competência fiscalizadora em matéria laboral.
 
 3 - Quando esgotadas as diligências referidas nos números anteriores é enviada comunicação aos serviços com competência para o acompanhamento de crianças e jovens em risco.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 32/2011/A - Diário da República n.º 226/2011, Série I de 2011-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2011-146204), em vigor a partir de 2011-11-24

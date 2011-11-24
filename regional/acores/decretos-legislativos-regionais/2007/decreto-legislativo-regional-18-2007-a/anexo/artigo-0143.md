@@ -13,3 +13,5 @@
 6 - Verificadas as condições estabelecidas nos números anteriores, compete ao órgão executivo da unidade orgânica aprovar a realização de visitas de estudo, qualquer que seja a sua duração ou destino.
 
 7 - Até 30 dias após a realização da visita de estudo, os docentes que acompanham os alunos elaboram, em conjunto com estes, um relatório da visita, que é subscrito pelo professor, a submeter ao órgão executivo da unidade orgânica, que o aprecia.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 32/2011/A - Diário da República n.º 226/2011, Série I de 2011-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2011-146204), em vigor a partir de 2011-11-24

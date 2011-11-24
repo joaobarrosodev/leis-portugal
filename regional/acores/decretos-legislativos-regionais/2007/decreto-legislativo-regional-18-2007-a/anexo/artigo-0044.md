@@ -15,3 +15,5 @@ c) Não seja a última actividade do dia.
 4 - Através de declaração fundamentada do encarregado de educação, ou do aluno quando maior de 16 anos, pode ser dispensada a tomada de banho quando estejam em causa convicções de natureza religiosa ou moral, ou quando o aluno seja portador de deficiência ou de doença que interfira com o banho ou seja causa de constrangimento.
 
 5 - A existência de pediculose e de escabiose obriga o aluno a seguir as normas de profilaxia e higiene que a escola determine, podendo esta, no âmbito do seu sistema de acção social escolar, adquirir e fornecer gratuitamente ao aluno e sua família os meios profilácticos que considere adequados ou que sejam prescritos por entidade sanitária adequada.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 32/2011/A - Diário da República n.º 226/2011, Série I de 2011-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2011-146204), em vigor a partir de 2011-11-24

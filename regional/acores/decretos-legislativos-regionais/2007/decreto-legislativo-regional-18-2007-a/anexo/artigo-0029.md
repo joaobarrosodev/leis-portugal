@@ -29,3 +29,5 @@ b) Os resultados da avaliação e demais elementos informativos a ela referentes
 c) Na educação pré-escolar e no ensino básico, um juízo globalizante sobre o desenvolvimento das competências, capacidades e atitudes do aluno.
 
 8 - Os modelos dos suportes gráficos a utilizar no processo individual, no registo biográfico, na caderneta e na ficha de avaliação são fixados por deliberação do conselho executivo da unidade orgânica.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 32/2011/A - Diário da República n.º 226/2011, Série I de 2011-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2011-146204), em vigor a partir de 2011-11-24

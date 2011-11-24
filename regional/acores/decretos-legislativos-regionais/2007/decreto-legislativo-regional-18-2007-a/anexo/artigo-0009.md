@@ -11,3 +11,5 @@
 5 - A matrícula do aluno numa unidade orgânica distinta da área pedagógica correspondente à sua área de residência só não é aceite caso a escola de destino tenha fundamentada indisponibilidade para receber o aluno, sem aumento do número de turmas.
 
 6 - Os alunos que não frequentem a unidade orgânica que serve a sua área de residência apenas beneficiam do regime de transporte escolar fixado no presente Estatuto quando a frequência da escola de destino for justificada por uma oferta curricular distinta da disponível na unidade orgânica de origem.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 32/2011/A - Diário da República n.º 226/2011, Série I de 2011-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2011-146204), em vigor a partir de 2011-11-24

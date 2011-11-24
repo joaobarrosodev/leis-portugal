@@ -5,3 +5,5 @@
 2 - No exercício da competência referida no número anterior, o professor pode aplicar as medidas disciplinares de advertência, de ordem de saída da sala de aula, de repreensão e de repreensão registada, dando conhecimento ao director de turma, ao professor tutor ou ao professor titular, excepto no caso da advertência.
 
 3 - Fora da sala de aula, qualquer professor tem a obrigação de advertir o aluno de acordo com o disposto no artigo 62.º do presente Estatuto.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 32/2011/A - Diário da República n.º 226/2011, Série I de 2011-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2011-146204), em vigor a partir de 2011-11-24

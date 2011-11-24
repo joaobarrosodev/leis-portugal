@@ -5,3 +5,5 @@
 2 - Esta medida aplica-se apenas quando seja reconhecidamente a única forma de responsabilizar o aluno pelo cumprimento dos seus deveres.
 
 3 - A medida disciplinar de suspensão da escola pode, de acordo com a gravidade e as circunstâncias da infracção disciplinar, ter a duração de 1 a 10 dias.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 32/2011/A - Diário da República n.º 226/2011, Série I de 2011-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2011-146204), em vigor a partir de 2011-11-24

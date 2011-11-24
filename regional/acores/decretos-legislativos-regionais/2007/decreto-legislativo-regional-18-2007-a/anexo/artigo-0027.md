@@ -19,3 +19,5 @@ c) Até quatro fotografias tipo passe, excepto quando a escola disponha dos meio
 6 - O cartão de identificação do aluno, quando esteja completo com a necessária vinheta ou esteja validado electronicamente, é utilizável como título de transporte escolar.
 
 7 - O modelo do cartão de identificação e dos demais documentos administrativos a incluir no processo do aluno são aprovados pelo órgão executivo da unidade orgânica.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 32/2011/A - Diário da República n.º 226/2011, Série I de 2011-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2011-146204), em vigor a partir de 2011-11-24

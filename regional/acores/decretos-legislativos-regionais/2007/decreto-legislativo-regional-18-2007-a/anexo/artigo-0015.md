@@ -13,3 +13,5 @@ b) Do aluno, quando maior ou, nos termos da lei, emancipado, de acordo com o n.�
 4 - O adiamento a que se refere o número anterior não pode ser superior a um ano escolar e implica a inscrição obrigatória do aluno na educação pré-escolar.
 
 5 - À inscrição a que se refere o número anterior aplica-se o disposto no presente Estatuto quanto à obrigatoriedade de cumprimento do dever de matrícula, inscrição e frequência no ensino básico.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 32/2011/A - Diário da República n.º 226/2011, Série I de 2011-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2011-146204), em vigor a partir de 2011-11-24

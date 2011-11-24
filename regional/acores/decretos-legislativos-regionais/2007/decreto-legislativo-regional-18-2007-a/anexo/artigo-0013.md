@@ -27,3 +27,5 @@ e) No ensino recorrente.
 6 - No ensino profissional e profissionalizante não integrado nas escolas do ensino regular e no ensino recorrente, os candidatos à frequência optam livremente por efectuar a matrícula na escola da sua escolha, sujeitos às regras de admissão que para ela estejam estabelecidas.
 
 7 - A matrícula confere o estatuto de aluno, o qual compreende os direitos e deveres consagrados no presente Estatuto, para além dos resultantes do regulamento interno da unidade orgânica, bem como a sujeição ao poder disciplinar.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 32/2011/A - Diário da República n.º 226/2011, Série I de 2011-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2011-146204), em vigor a partir de 2011-11-24

@@ -5,3 +5,5 @@
 2 - Quando se trate de situação que previsivelmente se prolongue por um ou mais períodos lectivos, obtida informação do departamento onde se inclua a disciplina de educação física, compete ao órgão executivo conceder a dispensa total ou parcial da disciplina.
 
 3 - Seja o aluno total ou parcialmente dispensado compete ao professor da disciplina ou, nas situações previstas no número anterior, ao órgão executivo decidir da obrigatoriedade da presença do aluno na aula.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 32/2011/A - Diário da República n.º 226/2011, Série I de 2011-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2011-146204), em vigor a partir de 2011-11-24

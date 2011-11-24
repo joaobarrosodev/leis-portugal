@@ -12,9 +12,13 @@
 
 [Artigo 5.º — Norma revogatória](artigo-0005.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — Estatuto do Aluno dos Ensinos Básico e Secundário
 
 ### Capítulo I — Princípios gerais
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 32/2011/A - Diário da República n.º 226/2011, Série I de 2011-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2011-146204), em vigor a partir de 2011-11-24
 
 [Artigo 1.º — Objecto](anexo/artigo-0001.md)
 
@@ -26,6 +30,8 @@
 
 ### Capítulo II — Escolaridade obrigatória
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 32/2011/A - Diário da República n.º 226/2011, Série I de 2011-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2011-146204), em vigor a partir de 2011-11-24
+
 [Artigo 5.º — Cumprimento da escolaridade obrigatória](anexo/artigo-0005.md)
 
 [Artigo 6.º — Gratuitidade da componente educativa](anexo/artigo-0006.md)
@@ -36,6 +42,8 @@
 
 ### Capítulo III — Distribuição dos alunos pelas escolas e articulação entre unidades orgânicas
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 32/2011/A - Diário da República n.º 226/2011, Série I de 2011-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2011-146204), em vigor a partir de 2011-11-24
+
 [Artigo 9.º — Escolha de escola](anexo/artigo-0009.md)
 
 [Artigo 10.º — Opções do ensino secundário e profissional](anexo/artigo-0010.md)
@@ -45,6 +53,8 @@
 [Artigo 12.º — Articulação entre escolas](anexo/artigo-0012.md)
 
 ### Capítulo IV — Matrícula e inscrição
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 32/2011/A - Diário da República n.º 226/2011, Série I de 2011-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2011-146204), em vigor a partir de 2011-11-24
 
 [Artigo 13.º — Matrícula](anexo/artigo-0013.md)
 
@@ -78,6 +88,8 @@
 
 ### Capítulo V — Acompanhamento dos alunos sujeitos a escolaridade obrigatória
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 32/2011/A - Diário da República n.º 226/2011, Série I de 2011-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2011-146204), em vigor a partir de 2011-11-24
+
 [Artigo 28.º — Responsabilidade das unidades orgânicas](anexo/artigo-0028.md)
 
 [Artigo 29.º — Instrumentos de registo](anexo/artigo-0029.md)
@@ -87,6 +99,8 @@
 [Artigo 31.º — Seguimento na frequência](anexo/artigo-0031.md)
 
 ### Capítulo VI — Autonomia e responsabilidade
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 32/2011/A - Diário da República n.º 226/2011, Série I de 2011-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2011-146204), em vigor a partir de 2011-11-24
 
 [Artigo 32.º — Responsabilidade dos alunos](anexo/artigo-0032.md)
 
@@ -104,6 +118,8 @@
 
 ### Capítulo VII — Direitos e deveres do aluno
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 32/2011/A - Diário da República n.º 226/2011, Série I de 2011-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2011-146204), em vigor a partir de 2011-11-24
+
 [Artigo 39.º — Valores e cultura de cidadania](anexo/artigo-0039.md)
 
 [Artigo 40.º — Direitos do aluno](anexo/artigo-0040.md)
@@ -117,6 +133,8 @@
 [Artigo 44.º — Higiene pessoal](anexo/artigo-0044.md)
 
 ### Capítulo VIII — Assiduidade
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 32/2011/A - Diário da República n.º 226/2011, Série I de 2011-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2011-146204), em vigor a partir de 2011-11-24
 
 [Artigo 45.º — Frequência e assiduidade](anexo/artigo-0045.md)
 
@@ -146,11 +164,17 @@
 
 ### Capítulo X — Disciplina
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 32/2011/A - Diário da República n.º 226/2011, Série I de 2011-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2011-146204), em vigor a partir de 2011-11-24
+
 #### Secção I — Infracção disciplinar
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 32/2011/A - Diário da República n.º 226/2011, Série I de 2011-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2011-146204), em vigor a partir de 2011-11-24
 
 [Artigo 56.º — Qualificação de infracção disciplinar](anexo/artigo-0056.md)
 
 #### Secção II — Medidas disciplinares
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 32/2011/A - Diário da República n.º 226/2011, Série I de 2011-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2011-146204), em vigor a partir de 2011-11-24
 
 [Artigo 57.º — Finalidades das medidas disciplinares](anexo/artigo-0057.md)
 
@@ -184,6 +208,8 @@
 
 #### Secção III — Competência para a aplicação das medidas disciplinares
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 32/2011/A - Diário da República n.º 226/2011, Série I de 2011-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2011-146204), em vigor a partir de 2011-11-24
+
 [Artigo 72.º — Competência do pessoal não docente](anexo/artigo-0072.md)
 
 [Artigo 73.º — Competência do professor](anexo/artigo-0073.md)
@@ -197,6 +223,8 @@
 [Artigo 77.º — Competência do director regional](anexo/artigo-0077.md)
 
 #### Secção IV — Procedimento disciplinar
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 32/2011/A - Diário da República n.º 226/2011, Série I de 2011-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2011-146204), em vigor a partir de 2011-11-24
 
 [Artigo 78.º — Dependência de procedimento disciplinar](anexo/artigo-0078.md)
 
@@ -219,6 +247,8 @@
 [Artigo 87.º — Responsabilidades civil e criminal](anexo/artigo-0087.md)
 
 ### Capítulo XI — Regulamento interno da unidade orgânica
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 32/2011/A - Diário da República n.º 226/2011, Série I de 2011-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2011-146204), em vigor a partir de 2011-11-24
 
 [Artigo 88.º — Objecto do regulamento interno da unidade orgânica](anexo/artigo-0088.md)
 
@@ -354,6 +384,8 @@
 
 ### Capítulo XVI — Programas de intercâmbio escolar, visitas de estudo e viagens de finalistas
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 32/2011/A - Diário da República n.º 226/2011, Série I de 2011-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2011-146204), em vigor a partir de 2011-11-24
+
 [Artigo 138.º — Princípios gerais](anexo/artigo-0138.md)
 
 [Artigo 139.º — Geminação entre escolas](anexo/artigo-0139.md)
@@ -369,6 +401,8 @@
 [Artigo 144.º — Financiamento](anexo/artigo-0144.md)
 
 ### Capítulo XVII — Disposições finais
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 32/2011/A - Diário da República n.º 226/2011, Série I de 2011-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2011-146204), em vigor a partir de 2011-11-24
 
 [Artigo 145.º — Legislação subsidiária](anexo/artigo-0145.md)
 

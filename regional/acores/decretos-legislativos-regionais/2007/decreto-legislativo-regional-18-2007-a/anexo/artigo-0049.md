@@ -15,3 +15,5 @@
 7 - Da não aceitação da justificação da falta cabe recurso fundamentado ao conselho executivo da unidade orgânica, a interpor pelo encarregado de educação ou pelo aluno, se maior, no prazo de cinco dias úteis a contar do conhecimento da comunicação referida no número anterior.
 
 8 - O conselho executivo da unidade orgânica deliberará no prazo de três dias úteis, a contar da apresentação do recurso, dando conhecimento imediato da deliberação ao professor titular, director de turma ou professor tutor, ao encarregado de educação ou ao aluno, se maior.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 32/2011/A - Diário da República n.º 226/2011, Série I de 2011-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2011-146204), em vigor a partir de 2011-11-24

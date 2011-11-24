@@ -15,3 +15,5 @@ d) O aluno que, nas disciplinas ou actividades de natureza facultativa, nomeadam
 e) O aluno que frequente o ensino recorrente por blocos capitalizáveis, fica sujeito a decisão do conselho executivo da unidade orgânica sobre a exclusão ou manutenção da frequência no bloco em que o limite de faltas injustificadas tenha sido ultrapassado.
 
 3 - Os alunos que sejam excluídos por ultrapassagem do limite de faltas podem, nos termos legais e regulamentares aplicáveis, ser candidatos à realização de exame como autopropostos no mesmo ano escolar em que se verifique a exclusão.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 32/2011/A - Diário da República n.º 226/2011, Série I de 2011-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2011-146204), em vigor a partir de 2011-11-24

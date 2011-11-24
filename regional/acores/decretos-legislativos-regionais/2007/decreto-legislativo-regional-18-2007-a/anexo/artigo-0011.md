@@ -27,3 +27,5 @@ b) Recurso a estabelecimentos de ensino particular, cooperativo e solidário com
 c) Recurso a outros estabelecimentos de ensino particular e cooperativo com autonomia ou paralelismo pedagógico;
 
 d) Utilização de edifícios considerados provisoriamente como espaços de ensino.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 32/2011/A - Diário da República n.º 226/2011, Série I de 2011-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2011-146204), em vigor a partir de 2011-11-24

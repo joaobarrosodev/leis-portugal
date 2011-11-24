@@ -17,3 +17,5 @@
 8 - Não há lugar à marcação de falta quando o aluno se apresente na aula sem o material didáctico necessário à efectiva participação na mesma, devendo a unidade orgânica estabelecer no seu regulamento interno o procedimento disciplinar a adoptar nas situações em que, de forma reiterada e injustificada, o aluno incorra nessa conduta, só podendo ser aplicadas as medidas disciplinares, preventivas e de integração previstas nas alíneas a) e c) do n.º 2 do artigo 59.º do presente Estatuto.
 
 9 - Compete ao conselho executivo assegurar o registo de faltas dos alunos de modo que, a todo o tempo, este possa ser utilizado para fins pedagógicos e administrativos.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 32/2011/A - Diário da República n.º 226/2011, Série I de 2011-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2011-146204), em vigor a partir de 2011-11-24

@@ -19,3 +19,5 @@ a) Lista de todos os estabelecimentos de educação e de ensino onde se preveja 
 b) Uma estimativa, por escalão etário, das crianças cuja inscrição ou matrícula não pode ser aceite no estabelecimento de educação e de ensino da sua primeira escolha;
 
 c) Indicação da eventual existência de espaços onde possam ser instaladas salas de educação pré-escolar.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 32/2011/A - Diário da República n.º 226/2011, Série I de 2011-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2011-146204), em vigor a partir de 2011-11-24
