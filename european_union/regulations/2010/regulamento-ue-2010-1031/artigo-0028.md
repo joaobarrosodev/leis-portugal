@@ -10,7 +10,7 @@ c) A gestão do calendário dos leilões, em conformidade com o disposto nos art
 
 d) O anúncio e a notificação dos resultados dos leilões, nos termos do artigo 61.º;
 
-e) A disponibilização, nos termos das disposições vigentes no mercado secundário organizado pela plataforma de leilões - excepto no que respeita ao artigo 40.º, que é aplicável em qualquer caso, conforme alterado no contrato que a designa — do sistema de compensação ou de liquidação necessário para: i) o tratamento dos pagamentos efectuados pelos licitantes ou pelos seus legítimos sucessores e a distribuição das receitas dos leilões ao leiloeiro, ii) a entrega das licenças de emissão leiloadas aos licitantes vencedores ou aos seus legítimos sucessores, iii) a gestão das garantias, incluindo a eventual constituição de margens, constituídas pelo leiloeiro ou pelos licitantes;
+e) A disponibilização, nos termos das disposições vigentes no mercado secundário organizado pela plataforma de leilões - [**►M1**](http://publications.europa.eu/resource/celex/32011R1210) sem prejuízo dos artigos 44.º a 50.º **◄**, conforme alterado no contrato que a designa — do sistema de compensação ou de liquidação necessário para:
 
 i) o tratamento dos pagamentos efectuados pelos licitantes ou pelos seus legítimos sucessores e a distribuição das receitas dos leilões ao leiloeiro,
 
@@ -24,4 +24,8 @@ g) A supervisão dos leilões, a notificação de suspeitas de branqueamento de 
 
 2. No mínimo 20 dias de negociação antes do início do primeiro período de licitação gerido por uma plataforma de leilões designada nos termos do artigo 26.º, n.º 2, a plataforma em causa deve estar ligada a, pelo menos, um sistema de compensação ou de liquidação.
 
-3. O artigo 16.º, n.^os^ 2 e 3, os artigos 17.º, 19.º, 20.º, 21.º, 54.º, 55.º, 56.º, o artigo 60.º, n.º 3, o artigo 63.º, n.º 4, e o artigo 64.º não são aplicáveis aos leilões realizados por uma plataforma de leilões que vende os futuros ou produtos a prazo.
+3. Sem prejuízo do disposto nos n.^os^ 4 e 5, o artigo 16.º, n.^os^ 2 e 3, o artigo 17.º, os artigos 19.º a 21.º, os artigos 36.º a 43.º, os artigos 54.º a 56.º, o artigo 60.º, n.^os^ 3 e 4, e o artigo 64.º não são aplicáveis aos leilões realizados por plataformas designadas nos termos do artigo 26.º, n.º 2, ou do artigo 30.º, n.º 2.
+
+4. O disposto no n.º 3 não prejudica a aplicação do artigo 36.º, n.º 1, aos leilões de licenças de emissão sob a forma de produtos à vista a dois dias ou futuros a cinco dias que são instrumentos financeiros na acepção do artigo 1.º, n.º 3, da Directiva 2003/6/CE, sendo esses leilões realizados por plataformas designadas nos termos do artigo 26.º, n.º 2, ou do artigo 30.º, n.º 2, se o Estado-Membro no qual a plataforma de leilões está estabelecida tiver aplicado o artigo 36.º, n.º 1, do presente regulamento ou se tal aplicação não for necessária para a aplicação do artigo 36.º, n.º 1, do presente regulamento.
+
+5. O disposto no n.º 3 não prejudica a aplicação do artigo 36.º, n.º 2, e dos artigos 37.º a 43.º aos leilões de licenças de emissão sob a forma de produtos à vista a dois dias ou futuros a cinco dias que não são instrumentos financeiros na acepção do artigo 1.º, n.º 3, da Directiva 2003/6/CE, sendo esses leilões realizados por plataformas designadas nos termos do artigo 26.º, n.º 2, ou do artigo 30.º, n.º 2, se o Estado-Membro no qual a plataforma de leilões está estabelecida tiver aplicado o artigo 43.º do presente regulamento ou se tal aplicação não for necessária para a aplicação do artigo 43.º do presente regulamento.

@@ -2,9 +2,9 @@
 
 1. O volume mínimo de licitação é de um lote.
 
-Um lote de produtos à vista a dois dias ou futuros a cinco dias é de 500 licenças de emissão.
+Um lote leiloado por uma plataforma de leilões designada nos termos do artigo 26.º, n.º 1, ou do artigo 30.º, n.º 1, compreende 500 licenças de emissão.
 
-Um lote de futuros ou produtos a prazo é constituído por 1 000 licenças de emissão.
+Um lote leiloado por uma plataforma de leilões designada nos termos do artigo 26.º, n.º 2, ou do artigo 30.º, n.º 2, compreende 500 ou 1 000 licenças de emissão.
 
 2. Cada licitação deve incluir os seguintes elementos:
 

@@ -1,6 +1,6 @@
 ###### Artigo 56.º — Notificação de abuso de mercado
 
-1. Uma plataforma de leilões que vende os produtos à vista a dois dias ou futuros a cinco dias deve notificar as autoridades nacionais competentes designadas ao abrigo do artigo 43.º, n.º 2, da Directiva 2004/39/CE e responsáveis pela supervisão da plataforma de leilões ou competentes para a investigação e instauração de acções contra abusos de mercado que sejam cometidos na plataforma de leilões em questão ou através dos seus sistemas, de quaisquer suspeitas de abuso de mercado por parte de qualquer pessoa admitida a licitar nos leilões ou por qualquer pessoa em nome da qual a pessoa admitida a licitar nos leilões está a actuar.
+1. Uma plataforma de leilões designada nos termos do artigo 26.º, n.º 1, ou do artigo 30.º, n.º 1, notifica as autoridades nacionais competentes designadas ao abrigo do artigo 43.º, n.º 2, da Directiva 2004/39/CE e responsáveis pela supervisão da plataforma ou pela investigação e instauração de acções contra abusos de mercado cometidos na plataforma em causa ou através dos seus sistemas, de quaisquer suspeitas de abuso de mercado por parte de qualquer pessoa admitida a licitar nos leilões ou de qualquer pessoa em nome da qual actua a pessoa admitida a licitar nos leilões.
 
 São aplicáveis as medidas nacionais de transposição do artigo 25.º, n.º 2, da Directiva 2005/60/CE.
 

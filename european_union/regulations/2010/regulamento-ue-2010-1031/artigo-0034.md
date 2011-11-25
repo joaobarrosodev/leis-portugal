@@ -2,7 +2,7 @@
 
 1. Os Estados-Membros, ao designarem um leiloeiro ou o supervisor de leilões, devem ter em consideração em que medida os candidatos:
 
-a) Apresentam o menor risco de conflito de interesses ou de abuso de mercado relativamente a: i) todas as actividades no mercado secundário, ii) seus processos ou procedimentos internos para atenuar o risco de conflito de interesses ou de abuso de mercado;
+a) Apresentam o menor risco de conflito de interesses ou de abuso de mercado relativamente a:
 
 i) todas as actividades no mercado secundário,
 

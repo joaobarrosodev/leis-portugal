@@ -1,6 +1,6 @@
 ###### Artigo 20.º — Apresentação e tratamento de candidaturas de admissão a leilões
 
-1. Antes de apresentarem as suas primeiras licitações directamente através de qualquer plataforma de leilões que venda produtos à vista a dois dias e futuros a cinco dias, as pessoas elegíveis nos termos do artigo 18.º, n.^os^ 1 ou 2, devem apresentar à plataforma de leilões em questão uma candidatura de admissão a leilões.
+1. Antes de apresentarem as suas primeiras licitações directamente através de qualquer plataforma de leilões designada nos termos do artigo 26.º, n.º 1, ou do artigo 30.º, n.º 1, as pessoas elegíveis nos termos do artigo 18.º, n.º 1 ou 2, apresentam à plataforma em questão uma candidatura de admissão a leilões.
 
 Quando uma plataforma de leilões organiza um mercado secundário, os membros ou participantes no mercado secundário organizado pela plataforma de leilões em causa que cumpram os requisitos estabelecidos no artigo 19.º, n.º 1, são admitidos a leilões sem necessidade de apresentação de candidatura ao abrigo do primeiro parágrafo do presente número.
 
@@ -10,7 +10,7 @@ Quando uma plataforma de leilões organiza um mercado secundário, os membros ou
 
 4. A candidatura de admissão a leilões, incluindo os documentos justificativos, deve, mediante pedido, ser colocada à disposição para inspecção pelo supervisor de leilões, pelas autoridades nacionais competentes responsáveis pela aplicação da lei de um Estado-Membro que conduzam investigações nos termos do artigo 62.º, n.º 3, alínea e), bem como pelos organismos competentes da União que participem em investigações de âmbito transfronteiriço.
 
-5. Uma plataforma de leilões que venda produtos à vista a dois dias e futuros a cinco dias, pode recusar a admissão aos seus leilões se o candidato se recusar a cumprir qualquer dos seguintes requisitos:
+5. Uma plataforma de leilões designada nos termos do artigo 26.º, n.º 1, ou do artigo 30.º, n.º 1, pode recusar a admissão aos seus leilões se o candidato se recusar a cumprir qualquer dos seguintes requisitos:
 
 a) Dar seguimento a pedidos da plataforma de leilões sobre informações suplementares, esclarecimentos ou fundamentação das informações apresentadas;
 
@@ -22,15 +22,15 @@ d) Dar seguimento a pedidos da plataforma de leilões sobre informações exigid
 
 e) Atender pedidos da plataforma de leilões sobre informações necessárias para verificação do cumprimento dos requisitos estabelecidos no artigo 19.º, n.º 2.
 
-6. As plataformas de leilões que vendem produtos à vista a dois dias e futuros a cinco dias, do presente regulamento devem aplicar as medidas previstas no artigo 13.º, n.º 4, da Directiva 2005/60/CE no que se refere às suas transacções ou relações comerciais com pessoas politicamente expostas, independentemente do seu país de residência.
+6. Uma plataforma de leilões designada nos termos do artigo 26.º, n.º 1, ou do artigo 30.º, n.º 1, aplica as medidas previstas no artigo 13.º, n.º 4, da Directiva 2005/60/CE no que se refere às suas transacções ou relações comerciais com pessoas politicamente expostas, independentemente do seu país de residência.
 
-7. As plataformas de leilões que vendem produtos à vista a dois dias e futuros a cinco dias, devem exigir aos candidatos a admissão aos seus leilões que garantam que os seus clientes dêem seguimento a qualquer pedido efectuado nos termos do n.º 5 e que qualquer cliente dos clientes do candidato previstos no artigo 18.º, n.º 4, proceda de igual modo.
+7. Uma plataforma de leilões designada nos termos do artigo 26.º, n.º 1, ou do artigo 30.º, n.º 1, exige que os candidatos à admissão aos seus leilões garantam que os clientes dos referidos candidatos dão seguimento a qualquer pedido efectuado nos termos do n.º 5 e que os clientes dos clientes dos candidatos, na acepção do artigo 18.º, n.º 4, procedem de igual modo.
 
 8. Uma candidatura de admissão a leilões deve ser considerada retirada se o candidato não apresentar as informações solicitadas pela plataforma de leilões num prazo razoável especificado num pedido de informações apresentado, nos termos do n.º 5, alíneas a), d) ou e), pela plataforma de leilões em causa e que não deve ser inferior a cinco dias de negociação a partir da data do pedido de informação, ou se não responder ou se recusar a submeter-se ou a colaborar numa entrevista ou em eventuais investigações ou verificações previstas no n.º 5, alíneas b) ou c).
 
-9. O candidato não deve prestar informações falsas ou erróneas a uma plataforma de leilões que vende produtos à vista a dois dias e futuros a cinco dias. O candidato deve notificar a plataforma de leilões em questão de forma integral, franca e rápida de quaisquer alterações na sua situação susceptíveis de afectar a sua candidatura de admissão a leilões realizados por essa plataforma de leilões ou qualquer admissão a leilões que já lhe tenha sido concedida.
+9. O candidato não deve prestar informações falsas ou erróneas a uma plataforma de leilões designada nos termos do artigo 26.º, n.º 1, ou do artigo 30.º, n.º 1. O candidato comunica à plataforma de leilões em questão, de forma integral, franca e rápida, quaisquer alterações na sua situação susceptíveis de afectar a sua candidatura de admissão a leilões realizados por essa plataforma ou qualquer admissão a leilões que já lhe tenha sido concedida.
 
-10. Uma plataforma de leilões que venda produtos à vista a dois dias e futuros a cinco dias, deve decidir sobre as candidaturas que lhe são apresentadas e informar os candidatos da sua decisão.
+10. Uma plataforma de leilões designada nos termos do artigo 26.º, n.º 1, ou do artigo 30.º, n.º 1, decide sobre as candidaturas que lhe são apresentadas e informa os candidatos da sua decisão.
 
 A plataforma de leilões em questão pode:
 

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2010-11-18 | Regulamento (UE) n. ° 1031/2010 da Comissão de 12 de Novembro de 2010 |
+| 2011-11-25 | REGULAMENTO (UE) N. o 1210/2011 |

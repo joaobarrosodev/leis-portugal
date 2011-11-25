@@ -10,8 +10,6 @@ c) Quaisquer pareceres ou relatórios apresentados pelo supervisor de leilões r
 
 d) Relatórios ou qualquer proposta apresentada pela Comissão nos termos do artigo 10.º, n.º 5, e do artigo 12.º, n.º 1-A, da Directiva 2003/87/CE;
 
-e) Alterações ao presente regulamento ou à Directiva 2003/87/CE que tenham impacto no funcionamento do mercado do carbono, incluindo a execução dos leilões;
-
 f) A eventual revisão do presente regulamento, da Directiva 2003/87/CE ou do regulamento da Comissão adoptado ao abrigo do artigo 19.º, n.º 3, da referida directiva que tenha impacto no funcionamento do mercado do carbono, incluindo a execução dos leilões;
 
 g) Qualquer outra acção conjunta relativa ao funcionamento do mercado do carbono, incluindo a execução dos leilões acordada entre a Comissão e os Estados-Membros que participam na acção conjunta.

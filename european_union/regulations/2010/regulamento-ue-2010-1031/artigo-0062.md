@@ -6,13 +6,13 @@ a) O teor de uma licitação;
 
 b) O teor de eventuais instruções para licitação, mesmo quando não é apresentada qualquer licitação;
 
-c) Informação que revele ou com base na qual seja possível inferir a identidade do licitante em questão ou uma das seguintes informações: i) o número de licenças de emissão que um licitante pretende adquirir num leilão, ii) o preço que um licitante está disposto a pagar pelas referidas licenças de emissão;
+c) Informação que revele ou com base na qual seja possível inferir a identidade do licitante em questão ou uma das seguintes informações:
 
 i) o número de licenças de emissão que um licitante pretende adquirir num leilão,
 
 ii) o preço que um licitante está disposto a pagar pelas referidas licenças de emissão;
 
-d) Informação sobre ou derivada de uma ou várias licitações ou instruções para licitação que, individual ou colectivamente, seja passível de: i) dar uma indicação quanto à procura de licenças de emissão antes de qualquer leilão, ii) dar uma indicação quanto ao preço final de leilão antes de qualquer leilão;
+d) Informação sobre ou derivada de uma ou várias licitações ou instruções para licitação que, individual ou colectivamente, seja passível de:
 
 i) dar uma indicação quanto à procura de licenças de emissão antes de qualquer leilão,
 
@@ -40,11 +40,11 @@ c) Seja necessário divulgar ou disponibilizar ao público em cumprimento de uma
 
 d) Seja tornada pública em execução de uma decisão do tribunal;
 
-e) Seja tornada pública no âmbito de qualquer investigação ou procedimento criminal, administrativo ou judicial realizado na União;
+e) [**►M1**](http://publications.europa.eu/resource/celex/32011R1210) Seja divulgada ou tornada pública**◄** no âmbito de qualquer investigação ou procedimento criminal, administrativo ou judicial realizado na União;
 
 f) Seja divulgada por qualquer plataforma de leilões ao supervisor de leilões com o objectivo de permitir ou ajudar o supervisor de leilões a desempenhar as suas funções ou a cumprir as suas obrigações relativas aos leilões;
 
-g) Seja compilada ou redigida antes da sua divulgação, pelo que não é provável que seja perceptível a informação relativa aos seguintes elementos: i) licitações ou instruções de licitação individuais, ii) leilões individuais, iii) licitantes individuais, possíveis licitantes individuais ou candidatos a admissão a leilões, iv) candidaturas individuais de admissão a leilões, v) relações individuais com os licitantes;
+g) Seja compilada ou redigida antes da sua divulgação, pelo que não é provável que seja perceptível a informação relativa aos seguintes elementos:
 
 i) licitações ou instruções de licitação individuais,
 
@@ -60,7 +60,7 @@ h) Seja referida no n.º 1, alínea f), desde que seja divulgada ao público de 
 
 i) Seja referida no n.º 1, alínea g), desde que seja divulgada a pessoas que trabalhem para os Estados-Membros ou para a Comissão no âmbito do processo de concurso concorrencial referido no n.º 1, alínea g), que estão por sua vez vinculadas à obrigação de sigilo profissional, por força do seu contrato de trabalho;
 
-j) Seja tornada pública após o termo de um período de 30 meses, com início a partir de qualquer uma das seguintes datas, sob reserva de eventuais obrigações subsistentes de sigilo profissional ao abrigo do direito da União: i) a data de início do período de licitação do leilão em que a informação confidencial é revelada pela primeira vez relativamente à informação confidencial referida no n.º 1, alíneas a) a d), ii) a data do fim da relação estabelecida com um licitante no que respeita à informação confidencial referida no n.º 1, alínea e), iii) a data do relatório do supervisor de leilões no que respeita à informação confidencial referida no n.º 1, alínea f), iv) a data de apresentação da informação no processo de concurso concorrencial no que respeita à informação confidencial referida no n.º 1, alínea g).
+j) Seja tornada pública após o termo de um período de 30 meses, com início a partir de qualquer uma das seguintes datas, sob reserva de eventuais obrigações subsistentes de sigilo profissional ao abrigo do direito da União:
 
 i) a data de início do período de licitação do leilão em que a informação confidencial é revelada pela primeira vez relativamente à informação confidencial referida no n.º 1, alíneas a) a d),
 

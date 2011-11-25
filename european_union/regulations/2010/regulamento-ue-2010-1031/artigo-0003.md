@@ -2,7 +2,7 @@
 
 Para efeitos do presente regulamento, entende-se por:
 
-1. «Futuros»: as licenças de emissão leiloadas como instrumentos financeiros, nos termos do artigo 38.º, n.º 3, do Regulamento (CE) n.º 1287/2006 [([^10])](http://publications.europa.eu/resource/cellar/60677353-faed-442b-90ec-a5a4d9107f03.0004.02/DOC_1#ntr10-L_2010302PT.01000101-E0010), com entrega numa data futura acordada e ao preço final de leilão determinado de acordo com o estabelecido no artigo 7.º, n.º 2, do presente regulamento e em relação às quais as exigências de margens de variação a fim de reflectir as flutuações de preços são pagas em numerário;
+1. «Futuros»: as licenças de emissão leiloadas como instrumentos financeiros, nos termos do artigo 38.º, n.º 3, do Regulamento (CE) n.º 1287/2006 ([^10^](http://publications.europa.eu/resource/cellar/cfa61382-25c3-489c-99f2-71439ed1423f.0018.03/DOC_1#E0010)), com entrega numa data futura acordada e ao preço final de leilão determinado de acordo com o estabelecido no artigo 7.º, n.º 2, do presente regulamento e em relação às quais as exigências de margens de variação a fim de reflectir as flutuações de preços são pagas em numerário;
 
 2. «Produtos a prazo»: as licenças de emissão leiloadas como instrumentos financeiros, nos termos do artigo 38.º, n.º 3, do Regulamento (CE) n.º 1287/2006, com entrega numa data futura acordada e ao preço final de leilão determinado de acordo com o estabelecido no artigo 7.º, n.º 2, do presente regulamento e em relação às quais as exigências de margens de variação a fim de reflectir as flutuações de preços podem ser garantidas através de garantias não monetárias ou de uma garantia estatal acordada, à escolha da contraparte central;
 
@@ -18,19 +18,19 @@ Para efeitos do presente regulamento, entende-se por:
 
 8. «Empresa de investimento»: uma empresa na acepção estabelecida no artigo 4.º, n.º 1, ponto 1, da Directiva 2004/39/CE;
 
-9. «Instituição de crédito»: uma instituição na acepção do artigo 4.º, n.º 1, da Directiva 2006/48/CE do Parlamento Europeu e do Conselho [([^11])](http://publications.europa.eu/resource/cellar/60677353-faed-442b-90ec-a5a4d9107f03.0004.02/DOC_1#ntr11-L_2010302PT.01000101-E0011);
+9. «Instituição de crédito»: uma instituição na acepção do artigo 4.º, n.º 1, da Directiva 2006/48/CE do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/cfa61382-25c3-489c-99f2-71439ed1423f.0018.03/DOC_1#E0011));
 
 10. «Instrumento financeiro»: um instrumento na acepção do artigo 4.º, n.º 1, ponto 17, da Directiva 2004/39/CE, excepto quando estabelecido em contrário no presente regulamento;
 
 11. «Mercado secundário»: o mercado em que as pessoas podem comprar ou vender licenças de emissão, quer antes quer após a sua atribuição a título gratuito ou mediante leilão;
 
-12. «Empresa-mãe»: uma empresa na acepção do disposto nos artigos 1.º e 2.º da Directiva 83/349/CEE do Conselho [([^12])](http://publications.europa.eu/resource/cellar/60677353-faed-442b-90ec-a5a4d9107f03.0004.02/DOC_1#ntr12-L_2010302PT.01000101-E0012);
+12. «Empresa-mãe»: uma empresa na acepção do disposto nos artigos 1.º e 2.º da Directiva 83/349/CEE do Conselho ([^12^](http://publications.europa.eu/resource/cellar/cfa61382-25c3-489c-99f2-71439ed1423f.0018.03/DOC_1#E0012));
 
 13. «Empresa filial»: uma empresa na acepção dos artigos 1.º e 2.º da Directiva 83/349/CEE;
 
 14. «Empresa coligada»: uma empresa ligada a uma empresa-mãe ou a uma empresa filial por uma relação na acepção do artigo 12.º, n.º 1, da Directiva 83/349/CEE;
 
-15. «Controlo»: controlo na acepção do artigo 3.º, n.^os^ 2 e 3, do Regulamento (CE) n.º 139/2004 do Conselho [([^13])](http://publications.europa.eu/resource/cellar/60677353-faed-442b-90ec-a5a4d9107f03.0004.02/DOC_1#ntr13-L_2010302PT.01000101-E0013), conforme aplicado na Comunicação Consolidada da Comissão [([^14])](http://publications.europa.eu/resource/cellar/60677353-faed-442b-90ec-a5a4d9107f03.0004.02/DOC_1#ntr14-L_2010302PT.01000101-E0014). O considerando 22 daquele Regulamento e os pontos 52 e 53 da Comunicação Consolidada são aplicáveis na determinação da noção de controlo relativamente a empresas estatais;
+15. «Controlo»: controlo na acepção do artigo 3.º, n.^os^ 2 e 3, do Regulamento (CE) n.º 139/2004 do Conselho ([^13^](http://publications.europa.eu/resource/cellar/cfa61382-25c3-489c-99f2-71439ed1423f.0018.03/DOC_1#E0013)), conforme aplicado na Comunicação Consolidada da Comissão ([^14^](http://publications.europa.eu/resource/cellar/cfa61382-25c3-489c-99f2-71439ed1423f.0018.03/DOC_1#E0014)). O considerando 22 daquele Regulamento e os pontos 52 e 53 da Comunicação Consolidada são aplicáveis na determinação da noção de controlo relativamente a empresas estatais;
 
 16. «Processo de leilão»: o processo que abrange a fixação do calendário do leilão, os procedimentos de admissão a leilões, os procedimentos para apresentação de licitações, a realização do leilão, o cálculo e o anúncio dos resultados do leilão, as disposições para o pagamento do preço devido, a entrega das licenças de emissão e a gestão das garantias necessárias para cobrir todos os riscos das transacções, bem como a supervisão e o acompanhamento do funcionamento correcto dos leilões por parte da plataforma de leilões;
 
@@ -72,7 +72,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 35. «Contraparte central»: uma entidade que actua, quer directamente entre um leiloeiro e um licitante ou o seu legítimo sucessor, quer entre intermediários que os representam, como contraparte exclusiva de cada um deles, garantindo o pagamento das receitas do leilão ao leiloeiro ou a um intermediário que o represente, ou a entrega das licenças de emissão leiloadas ao licitante ou a um intermediário que o represente, sujeita ao disposto no artigo 48.º;
 
-36. «Sistema de liquidação»: qualquer infra-estrutura, ligada ou não à plataforma de leilões, que possa prestar serviços de liquidação, entre os quais podem figurar a compensação, a liquidação por compensação, a gestão de garantias ou quaisquer outros serviços necessários que, em última instância, permitem a entrega de licenças de emissão em nome de um leiloeiro ao licitante vencedor ou ao seu legítimo sucessor, bem como o pagamento do montante devido por um licitante vencedor ou pelo seu legítimo sucessor a um leiloeiro, por um dos seguintes meios: a) Sistema bancário e registo da União; b) Um ou vários agentes de liquidação que actuam em nome de um leiloeiro ou de um licitante ou do seu legítimo sucessor, os quais acedem de uma forma directa ou indirecta ao agente de liquidação através de membros do agente de liquidação que actuam como intermediários entre os seus clientes e o agente de liquidação;
+36. «Sistema de liquidação»: qualquer infra-estrutura, ligada ou não à plataforma de leilões, que possa prestar serviços de liquidação, entre os quais podem figurar a compensação, a liquidação por compensação, a gestão de garantias ou quaisquer outros serviços necessários que, em última instância, permitem a entrega de licenças de emissão em nome de um leiloeiro ao licitante vencedor ou ao seu legítimo sucessor, bem como o pagamento do montante devido por um licitante vencedor ou pelo seu legítimo sucessor a um leiloeiro, por um dos seguintes meios:
 
 a) Sistema bancário e registo da União;
 
@@ -80,17 +80,17 @@ b) Um ou vários agentes de liquidação que actuam em nome de um leiloeiro ou d
 
 37. «Agente de liquidação»: uma entidade que actua como agente que fornece à plataforma de leilões contas através das quais são executadas, em condições seguras, com carácter simultâneo ou quase simultâneo e de maneira garantida, as instruções do leiloeiro ou de um intermediário que o represente para a transferência das licenças de emissão leiloadas e as instruções dos licitantes vencedores, dos seus legítimos sucessores, ou de um intermediário que os represente para o pagamento do preço final de leilão;
 
-38. «Garantia»: as formas de garantia referidas no artigo 2.º, alínea m), da Directiva 98/26/CE do Parlamento Europeu e do Conselho [([^15])](http://publications.europa.eu/resource/cellar/60677353-faed-442b-90ec-a5a4d9107f03.0004.02/DOC_1#ntr15-L_2010302PT.01000101-E0015), incluindo eventuais licenças de emissão aceites como garantia pelo sistema de compensação ou de liquidação;
+38. «Garantia»: as formas de garantia referidas no artigo 2.º, alínea m), da Directiva 98/26/CE do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/cfa61382-25c3-489c-99f2-71439ed1423f.0018.03/DOC_1#E0015)), incluindo eventuais licenças de emissão aceites como garantia pelo sistema de compensação ou de liquidação;
 
 39. «Mercado regulamentado»: um mercado na acepção do artigo 4.º, n.º 1, ponto 14, da Directiva 2004/39/CE;
 
-40. «PME»: os operadores ou os operadores de aeronaves que são pequenas ou médias empresas na acepção da Recomendação 2003/361/CE da Comissão [([^16])](http://publications.europa.eu/resource/cellar/60677353-faed-442b-90ec-a5a4d9107f03.0004.02/DOC_1#ntr16-L_2010302PT.01000101-E0016);
+40. «PME»: os operadores ou os operadores de aeronaves que são pequenas ou médias empresas na acepção da Recomendação 2003/361/CE da Comissão ([^16^](http://publications.europa.eu/resource/cellar/cfa61382-25c3-489c-99f2-71439ed1423f.0018.03/DOC_1#E0016));
 
 41. «Pequenos emissores»: os operadores ou os operadores de aeronaves cuja média de emissões tenha sido igual ou inferior a 25 000 toneladas de equivalente dióxido de carbono nos três anos civis anteriores ao ano em que participem num leilão, conforme determinado pelas respectivas emissões verificadas;
 
 42. «Operador de mercado»: um operador na acepção do artigo 4.º, n.º 1, ponto 13, da Directiva 2004/39/CE;
 
-43. «Estabelecimento», um dos seguintes locais: a) O local de residência ou morada permanente na União para fins do disposto no artigo 6.º, n.º 3, terceiro parágrafo; b) O local na acepção do artigo 4.º, n.º 1, ponto 20, alínea a), da Directiva 2004/39/CE, tomando em consideração os requisitos estabelecidos no artigo 5.º, n.º 4, da referida directiva para fins do artigo 18.º, n.º 2, do presente regulamento; c) O local na acepção do artigo 4.º, n.º 1, ponto 20, alínea a), da Directiva 2004/39/CE, tomando em consideração os requisitos estabelecidos no artigo 5.º, n.º 4, da referida directiva para fins do artigo 18.º, n.º 3, do presente regulamento, no caso das pessoas referidas no artigo 18.º, n. 1, alínea b), do presente regulamento; d) O local na acepção do artigo 4.º, ponto 7, da Directiva 2006/48/CE para fins do artigo 18.º, n.º 3 do presente regulamento, no caso das pessoas referidas no artigo 18.º, n.º 1, alínea c), do presente regulamento; e) O local na acepção do artigo 4.º, n.º 1, ponto 20, alínea a), da Directiva 2004/39/CE para fins do artigo 19.º, n.º 2, no caso de agrupamentos de empresas referidos no artigo 18.º, n.º 1, alínea d), do presente regulamento; f) O local na acepção do artigo 4.º, n.º 1, ponto 20, alínea b), da Directiva 2004/39/CE para fins do artigo 35.º, n.^os^ 4, 5 e 6, e do artigo 42.º, n.º 1, do presente regulamento.
+43. «Estabelecimento», um dos seguintes locais:
 
 a) O local de residência ou morada permanente na União para fins do disposto no artigo 6.º, n.º 3, terceiro parágrafo;
 
@@ -102,4 +102,4 @@ d) O local na acepção do artigo 4.º, ponto 7, da Directiva 2006/48/CE para fi
 
 e) O local na acepção do artigo 4.º, n.º 1, ponto 20, alínea a), da Directiva 2004/39/CE para fins do artigo 19.º, n.º 2, no caso de agrupamentos de empresas referidos no artigo 18.º, n.º 1, alínea d), do presente regulamento;
 
-f) O local na acepção do artigo 4.º, n.º 1, ponto 20, alínea b), da Directiva 2004/39/CE para fins do artigo 35.º, n.^os^ 4, 5 e 6, e do artigo 42.º, n.º 1, do presente regulamento.
+f) O local na acepção do artigo 4.º, n.º 1, ponto 20, alínea b), da Directiva 2004/39/CE, para fins do artigo 28.º, n.^os^ 4 e 5, do artigo 35.º, n.^os^ 4, 5 e 6, e do artigo 42.º, n.º 1, do presente regulamento.

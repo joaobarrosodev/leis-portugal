@@ -18,6 +18,10 @@ g) Inclusão unilateral de actividades e gases adicionais, nos termos do artigo 
 
 h) Medidas adoptadas nos termos do artigo 29.º-A da Directiva 2003/87/CE;
 
-i) Entrada em vigor de alterações ao presente regulamento ou à Directiva 2003/87/CE.
+i) Entrada em vigor de alterações ao presente regulamento ou à Directiva 2003/87/CE;
+
+j) Não apresentação de licenças de emissão a leilão, nos termos do artigo 22.º, n.º 5, ou do artigo 24.º, n.º 1, segundo parágrafo;
+
+k) Necessidade de impedir que uma plataforma de leilões realize um leilão em violação do presente regulamento ou da Directiva 2003/87/CE.
 
 2. Sempre que as condições em que uma alteração deve ser executada não estejam previstas no presente regulamento, a plataforma de leilões em causa só pode aplicar essa alteração após consulta prévia à Comissão e obtenção do seu parecer sobre a matéria. A plataforma de leilões em causa deve ter na máxima consideração o parecer da Comissão.

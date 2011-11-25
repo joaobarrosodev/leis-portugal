@@ -1,24 +1,24 @@
 ###### Artigo 21.º — Recusa, revogação e suspensão da admissão a leilões
 
-1. As plataformas de leilões que vendam produtos à vista a dois dias e futuros a cinco dias, devem recusar a admissão aos seus leilões ou revogar ou suspender a admissão já concedida a qualquer pessoa que:
+1. Uma plataforma de leilões designada nos termos do artigo 26.º, n.º 1, ou do artigo 30.º, n.º 1, recusa a admissão aos seus leilões e revoga ou suspende uma admissão já concedida a pessoas que:
 
-a) Não seja ou tenha deixado de ser elegível para candidatura de admissão a leilões nos termos do artigo 18.º, n.^os^ 1 ou 2;
+a) Não sejam ou tenham deixado de ser elegíveis para candidatura de admissão a leilões nos termos do artigo 18.º, n.º 1 ou 2;
 
-b) Não cumpra ou tenha deixado de cumprir os requisitos previstos nos artigos 18.º, 19.º e 20.º;
+b) Não cumpram ou tenham deixado de cumprir o previsto nos artigos 18.º, 19.º e 20.º;
 
-c) Viole de forma intencional ou recorrente o presente regulamento, os termos e as condições da sua admissão aos leilões realizados pela plataforma de leilões em questão ou quaisquer outras instruções ou acordos conexos.
+c) Violem de forma intencional ou recorrente o presente regulamento, os termos e as condições da sua admissão aos leilões realizados pela plataforma em questão ou quaisquer outras instruções ou acordos conexos.
 
-2. Uma plataforma de leilões que venda produtos à vista a dois dias e futuros a cinco dias, deve recusar a admissão aos seus leilões, ou revogar ou suspender a admissão já concedida, em caso de suspeita de branqueamento de capitais, financiamento do terrorismo, actividade criminosa ou abuso de mercado em relação a um candidato, desde que seja improvável que tal recusa, revogação ou suspensão comprometa os esforços das autoridades nacionais competentes no sentido de instaurar acções ou deter os suspeitos de tais actividades.
+2. Uma plataforma de leilões designada nos termos do artigo 26.º, n.º 1, ou do artigo 30.º, n.º 1, recusa a admissão aos seus leilões e revoga ou suspende uma admissão já concedida, em caso de suspeita de branqueamento de capitais, financiamento do terrorismo, actividade criminosa ou abuso de mercado em relação a um candidato, desde que seja improvável que tal recusa, revogação ou suspensão comprometa os esforços das autoridades nacionais competentes no sentido de instaurar acções ou deter os suspeitos de tais actividades.
 
 Nesse caso, a plataforma de leilões em questão deve informar a unidade de informação financeira (UIF) referida no artigo 21.º da Directiva 2005/60/CE, em conformidade com o estabelecido no artigo 55.º, n.º 2, do presente regulamento.
 
-3. Uma plataforma de leilões que venda produtos à vista a dois dias e futuros a cinco dias, pode recusar a admissão aos seus leilões ou revogar ou suspender a admissão já concedida a qualquer pessoa que:
+3. Uma plataforma de leilões designada nos termos do artigo 26.º, n.º 1, ou do artigo 30.º, n.º 1, pode recusar a admissão aos seus leilões e revogar ou suspender uma admissão já concedida a pessoas que:
 
-a) Viole de forma negligente o presente regulamento, os termos e as condições da sua admissão aos leilões realizados pela plataforma de leilões em questão ou quaisquer outras instruções ou acordos conexos;
+a) Violem por negligência o presente regulamento, os termos e as condições da sua admissão aos leilões realizados pela plataforma de leilões em questão ou quaisquer outras instruções ou acordos conexos;
 
-b) Actue de molde a prejudicar a realização correcta ou eficiente de um leilão;
+b) De qualquer outra forma actuem de molde a prejudicar a realização correcta ou eficiente de um leilão;
 
-c) Esteja referido no artigo 18.º, n.º 1, alíneas b) ou c), ou no artigo 18.º, n.º 2, e não tenha apresentado licitações em leilões durante os 220 dias de negociação precedentes.
+c) Sejam objecto do disposto no artigo 18.º, n.º 1, alínea b) ou c), ou no artigo 18.º, n.º 2, e não tenham apresentado licitações em leilões durante os precedentes 220 dias de negociação.
 
 4. As pessoas referidas no n.º 3 devem ser notificadas da recusa de admissão ou da revogação ou suspensão da admissão, e ser-lhes concedido um prazo razoável especificado na decisão de recusa, revogação ou suspensão de admissão, para que respondam por escrito.
 

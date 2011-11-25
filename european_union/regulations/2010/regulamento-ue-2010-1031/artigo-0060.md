@@ -8,4 +8,4 @@ As informações que deixaram de ser pertinentes devem ser arquivadas. Os referi
 
 Os relatórios que já não sejam relevantes devem ser arquivados. Os referidos arquivos devem permanecer acessíveis através do sítio *web* da Comissão.
 
-3. A lista dos nomes, endereços, números de telefone e fax, endereços de correio electrónico e sítios *web* de todas as pessoas admitidas a licitar em nome de terceiros nas plataformas de leilão que vendem os produtos à vista a dois dias ou futuros a cinco dias, deve ser publicada no sítio *web* mantido pela plataforma de leilões em questão.
+3. A lista dos nomes, endereços, números de telefone e fax, endereços de correio electrónico e sítios web de todas as pessoas admitidas a licitar em nome de terceiros em plataformas de leilões designadas nos termos do artigo 26.º, n.º 1, ou do artigo 30.º, n.º 1, é publicada no sítio Web mantido pela plataforma de leilões em causa.
