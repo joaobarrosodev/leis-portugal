@@ -19,3 +19,5 @@ g) Elaborar processos, prestar informações e apresentar propostas que se const
 h) Organizar e manter actualizado um sistema de informação dos elementos caracterizadores dos recursos humanos do desporto, da actividade desportiva e do desporto escolar da ilha;
 
 i) Estudar, propor e coordenar as medidas que entender necessárias ao desenvolvimento desportivo e do desporto escolar.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 25/2011/A - Diário da República n.º 227/2011, Série I de 2011-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/25-2011-146201), em vigor a partir de 2011-11-26

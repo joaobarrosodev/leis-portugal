@@ -25,3 +25,5 @@ h) Coordenar os trabalhos de conservação e reparação dos imóveis onde estej
 i) Coordenar o apoio logístico e técnico aos serviços da direcção regional na área das telecomunicações e informática;
 
 j) Proceder ao controlo da assiduidade e pontualidade do pessoal ao serviço da direcção regional e processar os respectivos vencimentos.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 25/2011/A - Diário da República n.º 227/2011, Série I de 2011-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/25-2011-146201), em vigor a partir de 2011-11-26

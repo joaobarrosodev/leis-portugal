@@ -33,3 +33,5 @@ n) Promover a realização de estudos e projectos de investigação nas suas ár
 o) Celebrar os contratos-programa nos termos do Decreto Legislativo Regional n.º 14/2005/A, de 5 de Julho, autorizar e atribuir as correspondentes comparticipações financeiras;
 
 p) Autorizar e atribuir as transferências dos montantes decorrentes dos contratos ARAAL, de outros contratos e acordos que venham a ser celebrados e praticar todos os actos subsequentes.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 25/2011/A - Diário da República n.º 227/2011, Série I de 2011-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/25-2011-146201), em vigor a partir de 2011-11-26

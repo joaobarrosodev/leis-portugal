@@ -41,3 +41,5 @@ r) Autorizar e atribuir as transferências dos montantes decorrentes dos contrat
 s) Celebrar os contratos previstos no Decreto Legislativo Regional n.º 26/2005/A, de 4 de Novembro, autorizar e atribuir os pagamentos a que haja lugar e praticar todos os actos subsequentes.
 
 2 - É delegada no director regional da Educação competência para autorizar e atribuir as transferências e apoios financeiros, a qualquer título, do orçamento da DRE e do Plano para os Fundos Escolares das Unidades Orgânicas do Sistema Educativo.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 25/2011/A - Diário da República n.º 227/2011, Série I de 2011-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/25-2011-146201), em vigor a partir de 2011-11-26

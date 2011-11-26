@@ -10,6 +10,8 @@
 
 [Artigo 4.º — Entrada em vigor](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo
 
 ### Capítulo I — Natureza, missão e atribuições
@@ -35,6 +37,8 @@
 ##### Subsecção I — Divisão de Apoio Técnico-Administrativo
 
 [Artigo 7.º — Natureza e missão](anexo/artigo-0007.md)
+
+[Artigo 7.º-A — Centro de Informação](anexo/artigo-0007-a.md)
 
 ##### Subsecção II — Direcções regionais
 

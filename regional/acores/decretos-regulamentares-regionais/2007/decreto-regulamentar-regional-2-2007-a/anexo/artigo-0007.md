@@ -45,3 +45,5 @@ p) Propor e implementar a introdução de normas e procedimentos que visem a mel
 6 - O especialista de informática do quadro de pessoal da DATA está directamente dependente do chefe do Gabinete do Secretário Regional.
 
 7 - A DATA é dirigida por um chefe de divisão.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 25/2011/A - Diário da República n.º 227/2011, Série I de 2011-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/25-2011-146201), em vigor a partir de 2011-11-26

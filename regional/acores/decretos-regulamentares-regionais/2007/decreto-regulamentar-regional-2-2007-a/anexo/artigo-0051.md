@@ -23,3 +23,5 @@ i) Proceder à recolha, tratamento e divulgação de indicadores de referência 
 j) Promover e acompanhar a execução dos contratos-programa de desenvolvimento desportivo celebrados no âmbito da sua área de intervenção.
 
 2 - A DFRH é dirigida por um chefe de divisão.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 25/2011/A - Diário da República n.º 227/2011, Série I de 2011-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/25-2011-146201), em vigor a partir de 2011-11-26

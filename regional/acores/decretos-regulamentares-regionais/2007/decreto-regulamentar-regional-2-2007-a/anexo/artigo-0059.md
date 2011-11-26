@@ -17,3 +17,5 @@ f) Promover a elaboração e a permanente actualização do cadastro dos bens e 
 g) Aprovar a conta de gerência e remetê-la para julgamento da Secção Regional do Tribunal de Contas;
 
 h) Propor as linhas de orientação administrativas a que deve obedecer a organização e funcionamento de cada coordenação e dos seus serviços.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 25/2011/A - Diário da República n.º 227/2011, Série I de 2011-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/25-2011-146201), em vigor a partir de 2011-11-26

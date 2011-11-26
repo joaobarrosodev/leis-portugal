@@ -9,3 +9,5 @@
 4 - O professor que desempenhar as funções referidas no número anterior aufere o suplemento remuneratório previsto no n.º 7 do artigo 7.º do Decreto Legislativo Regional n.º 2/2005/A, de 9 de Maio.
 
 5 - Na ilha do Corvo, o SD funciona junto da Escola Básica Integrada Mouzinho da Silveira, a qual assegura o necessário apoio logístico e administrativo.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 25/2011/A - Diário da República n.º 227/2011, Série I de 2011-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/25-2011-146201), em vigor a partir de 2011-11-26

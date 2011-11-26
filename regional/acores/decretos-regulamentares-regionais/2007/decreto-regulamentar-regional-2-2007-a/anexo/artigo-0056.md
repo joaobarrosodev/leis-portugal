@@ -3,3 +3,5 @@
 1 - Os SD das ilhas do Faial, São Miguel e Terceira são serviços dotados de autonomia administrativa, têm como órgão o conselho administrativo e como serviços a secção de apoio administrativo, o serviço de coordenação do desporto e o serviço de coordenação do parque desportivo de ilha.
 
 2 - Os SD das ilhas do Corvo, Flores, Graciosa, Pico, Santa Maria e São Jorge são serviços executivos simples.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 25/2011/A - Diário da República n.º 227/2011, Série I de 2011-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/25-2011-146201), em vigor a partir de 2011-11-26
