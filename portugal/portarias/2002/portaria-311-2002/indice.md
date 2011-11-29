@@ -2,6 +2,10 @@
 
 [Diploma](preambulo.md)
 
+[Assinatura](assinatura.md)
+
+## Anexo — Coeficiente e fórmulas de cálculo das taxas de instalações eléctricas
+
 [Artigo 1.º — Objecto](anexo/artigo-0001.md)
 
 [Artigo 2.º — Cálculo das taxas de estabelecimento](anexo/artigo-0002.md)
