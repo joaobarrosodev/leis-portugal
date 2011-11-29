@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 113/2011
+
+Regula o acesso às prestações do Serviço Nacional de Saúde por parte dos utentes no que respeita ao regime das taxas
+
+- Identificador: `pt:dre:146061:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-67047307)
+- Registo no leis-portugal: `data/portugal/decretos-leis/2011/decreto-lei-113-2011.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2011-11-29 | Decreto-Lei n.º 113/2011 |
