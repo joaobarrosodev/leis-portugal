@@ -38,6 +38,36 @@
 
 [Artigo 15.º — Avaliação de prédios já inscritos na matriz](artigo-0015.md)
 
+[Artigo 15.º-A — Princípios da avaliação geral](artigo-0015-a.md)
+
+[Artigo 15.º-B — Administração operacional da avaliação geral](artigo-0015-b.md)
+
+[Artigo 15.º-C — Iniciativa do procedimento](artigo-0015-c.md)
+
+[Artigo 15.º-D — Valor patrimonial tributário](artigo-0015-d.md)
+
+[Artigo 15.º-E — Notificação do valor patrimonial tributário apurado na avaliação geral](artigo-0015-e.md)
+
+[Artigo 15.º-F — Segunda avaliação de prédios urbanos](artigo-0015-f.md)
+
+[Artigo 15.º-G — Impugnação](artigo-0015-g.md)
+
+[Artigo 15.º-H — Matriz predial](artigo-0015-h.md)
+
+[Artigo 15.º-I — Peritos locais da avaliação geral](artigo-0015-i.md)
+
+[Artigo 15.º-J — Peritos avaliadores independentes da avaliação geral](artigo-0015-j.md)
+
+[Artigo 15.º-L — Remunerações, impedimentos, posse e substituição dos peritos](artigo-0015-l.md)
+
+[Artigo 15.º-M — Financiamento da avaliação geral de prédios urbanos](artigo-0015-m.md)
+
+[Artigo 15.º-N — Prédios urbanos arrendados](artigo-0015-n.md)
+
+[Artigo 15.º-O — Regime de salvaguarda de prédios urbanos](artigo-0015-o.md)
+
+[Artigo 15.º-P — Direito subsidiário](artigo-0015-p.md)
+
 [Artigo 16.º — Actualização do valor patrimonial tributário](artigo-0016.md)
 
 [Artigo 17.º — Regime transitório para os prédios urbanos arrendados](artigo-0017.md)
