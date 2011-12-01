@@ -6,12 +6,14 @@
 
 3 - Os cortejos e os desfiles podem realizar-se em qualquer dia e hora, respeitando-se apenas os limites impostos pela liberdade de trabalho e de trânsito e pela manutenção da ordem pública, bem como os decorrentes do período de descanso dos cidadãos.
 
-4 - O auto a que alude o n.º 2 do artigo 5.º do citado diploma é enviado, por cópia, ao governador civil e, consoante os casos, às entidades referidas no n.º 2.
+4 - O auto a que alude o n.º 2 do artigo 5.º do citado diploma é enviado, por cópia, ao respectivo presidente da câmara municipal e, consoante os casos, às entidades referidas no n.º 2.
 
-5 - A ordem de alteração dos trajectos ou desfiles é dada pela autoridade competente, por escrito, às mesmas entidades e comunicada ao governador civil.
+5 - A ordem de alteração dos trajectos ou desfiles é dada pela autoridade competente, por escrito, às mesmas entidades e comunicada ao presidente da câmara municipal territorialmente competente.
 
 6 - A presença de agentes da autoridade em reuniões organizadas por qualquer candidatura apenas pode ser solicitada pelas entidades referidas no n.º 2, sendo estas responsáveis pela manutenção da ordem quando não façam tal solicitação.
 
 7 - O limite a que alude o artigo 11.º do Decreto-Lei n.º 406/74, de 29 de Agosto, é alargado até às 2 horas.
 
 8 - O recurso previsto no n.º 1 do artigo 14.º do diploma citado é interposto no prazo de quarenta e oito horas para o Tribunal Constitucional.
+
+> Alterado pelo/a Artigo 13.º do/a [Lei Orgânica n.º 1/2011 - Diário da República n.º 230/2011, Série I de 2011-11-30](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2011-146220), em vigor a partir de 2011-12-01

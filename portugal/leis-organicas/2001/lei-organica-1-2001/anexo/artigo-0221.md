@@ -10,11 +10,11 @@ c) Câmara municipal e assembleia municipal.
 
 2 - O exercício de funções nos órgãos autárquicos é incompatível com o desempenho efectivo dos cargos ou funções de:
 
-a) Governador e vice-governador civil e Ministro da República, nas Regiões Autónomas;
+a) Representante da República, nas Regiões Autónomas;
 
 b) Dirigente na Direcção-Geral do Tribunal de Contas, na Inspecção-Geral de Finanças e na Inspecção-Geral da Administração do Território;
 
-c) Secretário dos governos civis;
+c) (Revogada.)
 
 d) Dirigente e técnico superior nos serviços da Comissão Nacional de Eleições e do Secretariado Técnico dos Assuntos para o Processo Eleitoral.
 
@@ -25,3 +25,5 @@ d) Dirigente e técnico superior nos serviços da Comissão Nacional de Eleiçõ
 5 - É igualmente incompatível com o exercício de funções autárquicas a condenação, por sentença transitada em julgado, em pena privativa de liberdade, durante o período do respectivo cumprimento.
 
 6 - Quando for o caso e enquanto a incompatibilidade durar, o membro do órgão autárquico é substituído pelo cidadão imediatamente a seguir na ordem da respectiva lista.
+
+> Alterado pelo/a Artigo 13.º do/a [Lei Orgânica n.º 1/2011 - Diário da República n.º 230/2011, Série I de 2011-11-30](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2011-146220), em vigor a partir de 2011-12-01

@@ -4,6 +4,8 @@
 
 2 - As eleições gerais realizam-se entre os dias 22 de Setembro e 14 de Outubro do ano correspondente ao termo do mandato.
 
-3 - A marcação do dia da votação suplementar a que haja lugar por razões excepcionais previstas no presente diploma compete ao governador civil e, nas Regiões Autónomas, ao Ministro da República.
+3 - A marcação do dia da votação suplementar a que haja lugar por razões excepcionais previstas na presente lei compete ao presidente da câmara municipal.
 
 4 - O dia dos actos eleitorais é o mesmo em todos os círculos e recai em domingo ou feriado nacional, podendo recair também em dia feriado municipal o acto eleitoral suplementar.
+
+> Alterado pelo/a Artigo 13.º do/a [Lei Orgânica n.º 1/2011 - Diário da República n.º 230/2011, Série I de 2011-11-30](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2011-146220), em vigor a partir de 2011-12-01

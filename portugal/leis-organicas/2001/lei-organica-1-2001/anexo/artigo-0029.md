@@ -10,4 +10,6 @@
 
 5 - Quando não haja reclamações ou logo que tenham sido decididas as que hajam sido apresentadas, é publicada à porta do edifício do tribunal uma relação completa de todas as listas admitidas.
 
-6 - É enviada cópia das listas referidas no número anterior ao governador civil.
+6 - É enviada cópia das listas referidas no número anterior ao director-geral de Administração Interna.
+
+> Alterado pelo/a Artigo 13.º do/a [Lei Orgânica n.º 1/2011 - Diário da República n.º 230/2011, Série I de 2011-11-30](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2011-146220), em vigor a partir de 2011-12-01
