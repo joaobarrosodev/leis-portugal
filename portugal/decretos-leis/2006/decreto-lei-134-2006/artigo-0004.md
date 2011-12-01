@@ -20,6 +20,8 @@ c) Garantir que as entidades e instituições integrantes do CCOD accionam, no �
 
 d) Difundir comunicados e avisos às populações e às entidades e instituições, incluindo os órgãos de comunicação social;
 
-e) Avaliar a situação e propor ao governador civil do distrito medidas no âmbito da solicitação de ajuda nacional.
+e) Avaliar a situação e propor ao presidente da Autoridade Nacional de Protecção Civil medidas no âmbito da solicitação de ajuda nacional.
 
 7 - Compete à Autoridade Nacional de Protecção Civil garantir os recursos humanos, materiais e informacionais necessários ao funcionamento do CCOD.
+
+> Alterado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 114/2011 - Diário da República n.º 230/2011, Série I de 2011-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2011-146221), em vigor a partir de 2011-12-01
