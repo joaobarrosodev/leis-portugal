@@ -4,11 +4,11 @@
 
 a) Os membros do Governo;
 
-b) Os Ministros da República para as Regiões Autónomas;
+b) Os Representantes da República para as Regiões Autónomas;
 
-c) Os membros dos governos das Regiões Autónomas, bem como o Governador de Macau e respectivos secretários-adjuntos;
+c) Os membros dos Governos das Regiões Autónomas;
 
-d) Os deputados à Assembleia da República, às assembleias legislativas regionais e à Assembleia Legislativa de Macau;
+d) Os deputados à Assembleia da República;
 
 e) Os deputados ao Parlamento Europeu;
 
@@ -20,7 +20,7 @@ h) Os juízes em funções no Tribunal Constitucional, no Tribunal de Contas e n
 
 i) Os diplomatas em funções de representação nacional no estrangeiro;
 
-j) Os governadores e os vice-governadores civis;
+j) (Revogada.)
 
 k) Os presidentes e vereadores a tempo inteiro das câmaras municipais;
 
@@ -31,3 +31,5 @@ m) Os funcionários de organismos internacionais de que o País seja membro ocup
 2 - Para além dos cidadãos a que se refere o n.º 1, o diploma de mobilização militar pode dispensar do serviço militar efectivo os cidadãos mobilizados necessários ao funcionamento básico dos órgãos integrantes da organização do poder político do País e de actividades imprescindíveis ao interesse público, à economia ou às necessidades das Forças Armadas, ficando, porém, sujeitos à legislação militar aplicável enquanto não for desmobilizada a classe de mobilização a que pertençam.
 
 3 - Logo que cessem o exercício das funções previstas nos números anteriores, ficam os cidadãos imediatamente obrigados ao respeito do conteúdo integral do seu estatuto de mobilizados.
+
+> Alterado pelo/a Artigo 9.º do/a [Lei Orgânica n.º 1/2011 - Diário da República n.º 230/2011, Série I de 2011-11-30](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2011-146220), em vigor a partir de 2011-12-01
