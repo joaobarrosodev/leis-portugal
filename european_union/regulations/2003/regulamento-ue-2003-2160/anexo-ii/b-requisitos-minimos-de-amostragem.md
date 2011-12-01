@@ -13,8 +13,8 @@
 | — efectivos de reprodução | — pintos do dia |  |
 | — frangas duas semanas antes da passagem à fase ou unidade de postura |  |  |
 | — bandos de poedeiras | — de 15 em 15 semanas durante a fase de postura |  |
-| Todos os serotipos de salmonela significativos em matéria de saúde pública | Frangos | — Aves que partem para abate [(^1^)](http://publications.europa.eu/resource/cellar/b209d60f-9677-4983-a9d4-d4c5b05a53d5.0018.03/DOC_1#E0022) |
-| Todos os serotipos de salmonela significativos em matéria de saúde pública | Perus | — Aves que partem para abate [(^1^)](http://publications.europa.eu/resource/cellar/b209d60f-9677-4983-a9d4-d4c5b05a53d5.0018.03/DOC_1#E0022) |
+| Todos os serotipos de salmonela significativos em matéria de saúde pública | Frangos | — Aves que partem para abate [(^1^)](http://publications.europa.eu/resource/cellar/a5272521-351b-4870-86eb-13a8ad3bf48c.0018.03/DOC_1#E0022) |
+| Todos os serotipos de salmonela significativos em matéria de saúde pública | Perus | — Aves que partem para abate [(^1^)](http://publications.europa.eu/resource/cellar/a5272521-351b-4870-86eb-13a8ad3bf48c.0018.03/DOC_1#E0022) |
 | Todos os serotipos de salmonela significativos em matéria de saúde pública | Efectivos de suínos |  |
 | — de reprodução | — animais que partem para abate ou carcaças nos matadouros |  |
 | — para abate | — animais que partem para abate ou carcaças nos matadouros |  |
