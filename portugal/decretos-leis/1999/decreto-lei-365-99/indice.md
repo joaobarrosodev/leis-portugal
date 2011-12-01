@@ -103,3 +103,5 @@
 [Artigo 43.º — Norma revogatória](artigo-0043.md)
 
 [Artigo 44.º — Entrada em vigor](artigo-0044.md)
+
+[Assinatura](assinatura.md)
