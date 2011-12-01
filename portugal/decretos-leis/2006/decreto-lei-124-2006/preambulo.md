@@ -46,6 +46,8 @@ Assim:
 
 No uso da autorização legislativa concedida pelo artigo 1.º da Lei n.º 12/2006, de 4 de Abril, e nos termos das alíneas a) e b) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
+> Alterado pelo/a [Declaração de Rectificação n.º 20/2009 - Diário da República n.º 51/2009, Série I de 2009-03-13](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/20-2009-605319), em vigor a partir de 2009-02-13
+
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 15/2009 - Diário da República n.º 9/2009, Série I de 2009-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2009-397362), em vigor a partir de 2009-01-15
 
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 17/2009 - Diário da República n.º 9/2009, Série I de 2009-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2009-397360), em vigor a partir de 2009-02-13

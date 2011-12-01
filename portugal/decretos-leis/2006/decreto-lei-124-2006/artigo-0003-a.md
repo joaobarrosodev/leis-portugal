@@ -6,6 +6,8 @@
 
 3 - As comissões municipais podem agrupar-se em comissões intermunicipais, desde que correspondendo a uma área geográfica inserida no mesmo plano regional de ordenamento florestal, com vista à optimização dos recursos e ao planeamento integrado das acções.
 
-4 - As comissões distritais funcionam sob a coordenação do governador civil do distrito e as comissões municipais funcionam sob a coordenação do presidente da câmara municipal.
+4 - As comissões distritais funcionam sob a coordenação do responsável regional pela área das florestas e as comissões municipais funcionam sob a coordenação do presidente da câmara municipal.
+
+> Alterado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 114/2011 - Diário da República n.º 230/2011, Série I de 2011-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2011-146221), em vigor a partir de 2011-12-01
 
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 17/2009 - Diário da República n.º 9/2009, Série I de 2009-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2009-397360), em vigor a partir de 2009-02-13
