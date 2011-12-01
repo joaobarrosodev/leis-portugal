@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2010-06-02 | Regulamento (UE) n. ° 479/2010 da Comissão, de 1 de Junho de 2010 |
 | 2010-11-20 | REGULAMENTO (UE) N. o 1041/2010 |
 | 2011-03-01 | REGULAMENTO (UE) N. o 173/2011 |
+| 2011-12-01 | REGULAMENTO DE EXECUÇÃO (UE) N. o 1191/2011 |

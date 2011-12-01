@@ -9,8 +9,8 @@
 | 5. Manteiga — sem sal | 0405 10 19 | 25 kg |  |
 | 6. Manteiga — sem sal | 0405 10 11 | 250 g |  |
 | 7. *Butter oil* | 0405 90 10 | 200 kg |  |
-| 8. Cheddar, 45 a 50 % de matéria gorda na matéria seca | 0406 90 21 | [(^1^)](http://publications.europa.eu/resource/cellar/14be52ef-72db-4d8f-821e-3319e8018fd0.0018.03/DOC_1#E0012) |  |
-| 9. Gouda, 45 a 50 % de matéria gorda na matéria seca | 0406 90 78 | [(^1^)](http://publications.europa.eu/resource/cellar/14be52ef-72db-4d8f-821e-3319e8018fd0.0018.03/DOC_1#E0012) |  |
-| 10. Edam, 40 a 45 % de matéria gorda na matéria seca | 0406 90 23 | [(^1^)](http://publications.europa.eu/resource/cellar/14be52ef-72db-4d8f-821e-3319e8018fd0.0018.03/DOC_1#E0012) |  |
-| 11. Emmental, 45 a 50 % de matéria gorda na matéria seca | 0406 90 13 | [(^1^)](http://publications.europa.eu/resource/cellar/14be52ef-72db-4d8f-821e-3319e8018fd0.0018.03/DOC_1#E0012) |  |
+| 8. Cheddar, 45 a 50 % de matéria gorda na matéria seca | 0406 90 21 | [(^1^)](http://publications.europa.eu/resource/cellar/151abb4f-85db-478f-9629-45c9ef1a70e3.0018.03/DOC_1#E0012) |  |
+| 9. Gouda, 45 a 50 % de matéria gorda na matéria seca | 0406 90 78 | [(^1^)](http://publications.europa.eu/resource/cellar/151abb4f-85db-478f-9629-45c9ef1a70e3.0018.03/DOC_1#E0012) |  |
+| 10. Edam, 40 a 45 % de matéria gorda na matéria seca | 0406 90 23 | [(^1^)](http://publications.europa.eu/resource/cellar/151abb4f-85db-478f-9629-45c9ef1a70e3.0018.03/DOC_1#E0012) |  |
+| 11. Emmental, 45 a 50 % de matéria gorda na matéria seca | 0406 90 13 | [(^1^)](http://publications.europa.eu/resource/cellar/151abb4f-85db-478f-9629-45c9ef1a70e3.0018.03/DOC_1#E0012) |  |
 | (^1^)Em relação aos queijos, a notificação refere-se à unidade de embalagem mais representativa. |  |  |  |
