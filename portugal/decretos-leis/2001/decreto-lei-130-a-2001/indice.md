@@ -72,7 +72,7 @@
 
 [Artigo 35.º — Quórum](artigo-0035.md)
 
-[Artigo 36.º — Apoio do IPDT](artigo-0036.md)
+[Artigo 36.º — Apoio do IDT, I. P.](artigo-0036.md)
 
 [Artigo 37.º — Envio de informações](artigo-0037.md)
 
@@ -87,3 +87,5 @@
 [Artigo 42.º — Destino das substâncias apreendidas](artigo-0042.md)
 
 [Artigo 43.º — Direito subsidiário](artigo-0043.md)
+
+[Assinatura](assinatura.md)

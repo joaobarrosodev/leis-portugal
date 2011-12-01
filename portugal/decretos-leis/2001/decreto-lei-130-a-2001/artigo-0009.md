@@ -12,8 +12,10 @@ d) As diligências efectuadas, bem como os meios de prova conhecidos, nomeadamen
 
 2 - O auto de ocorrência é assinado pela entidade que o elaborou e enviado pelo meio mais célere à comissão que se afigure territorialmente competente, de modo que seja recebido até trinta e seis horas depois daquela ocorrência.
 
-3 - As autoridades policiais providenciam em ordem a evitar o desaparecimento de provas e apreendem as substâncias suspeitas, as quais constam do auto e são remetidas, no mais curto lapso de tempo, à comissão competente, para serem depositadas no governo civil.
+3 - As autoridades policiais providenciam em ordem a evitar o desaparecimento de provas e apreendem as substâncias suspeitas, as quais constam do auto e são remetidas, no mais curto lapso de tempo, à comissão competente, para serem depositadas no comando distrital da respectiva força.
 
 4 - Quando não for possível identificar o indiciado e conhecer o seu domicílio no local e no momento da prática do facto, as autoridades policiais podem proceder à sua detenção, a fim de o identificarem ou de garantirem a comparência perante a comissão, nos termos do regime legal da detenção para identificação.
 
 5 - No caso previsto no número anterior pode o indiciado contactar telefonicamente qualquer familiar e um advogado por si escolhido.
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 114/2011 - Diário da República n.º 230/2011, Série I de 2011-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2011-146221), em vigor a partir de 2011-12-01
