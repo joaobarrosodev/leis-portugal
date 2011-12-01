@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1974-08-29 | Decreto-Lei n.º 406/74 |
+| 2011-12-01 | Lei Orgânica n.º 1/2011 |

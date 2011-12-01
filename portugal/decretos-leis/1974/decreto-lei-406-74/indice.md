@@ -33,3 +33,5 @@
 [Artigo 15.º](artigo-0015.md)
 
 [Artigo 16.º — - 1. Este diploma não é aplicável às reuniões religiosas realizadas em recinto fechado.](artigo-0016.md)
+
+[Assinatura](assinatura.md)
