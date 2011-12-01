@@ -69,3 +69,5 @@
 [Artigo 28.º — (Carácter urgentíssimo)](artigo-0028.md)
 
 [Artigo 29.º — (Apreciação de aplicação da declaração)](artigo-0029.md)
+
+[Assinatura](assinatura.md)
