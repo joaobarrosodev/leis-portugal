@@ -84,7 +84,7 @@
 
 [Artigo 33.º — Primeiro-Ministro](artigo-0033.md)
 
-[Artigo 34.º — Governador civil](artigo-0034.md)
+[Artigo 34.º — Presidente da Autoridade Nacional de Protecção Civil](artigo-0034.md)
 
 [Artigo 35.º — Presidente da câmara municipal](artigo-0035.md)
 
@@ -153,3 +153,5 @@
 [Artigo 62.º — Contra-ordenações](artigo-0062.md)
 
 [Artigo 63.º — Norma revogatória](artigo-0063.md)
+
+[Assinatura](assinatura.md)
