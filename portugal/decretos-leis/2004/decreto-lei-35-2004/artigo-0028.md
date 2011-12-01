@@ -8,17 +8,15 @@ b) Sede social, filiais, delegações, estabelecimentos secundários e instalaç
 
 c) Indicação do despacho que aprovou o modelo de uniforme, se aplicável;
 
-d) Discriminação dos serviços de segurança autorizados;
-
-e) Identificação dos administradores, gerentes ou responsável pelos serviços de autoprotecção, consoante o caso;
-
-f) Validade do alvará ou da licença.
+d) Discriminação dos serviços de segurança autorizados.
 
 2 - As alterações aos elementos constantes do respectivo alvará ou licença fazem-se por meio de averbamento.
 
-3 - A Direcção Nacional da Polícia de Segurança Pública emite o alvará, a licença e respectivos averbamentos e comunica os seus termos ao Comando-Geral da Guarda Nacional Republicana, à Direcção Nacional da Polícia Judiciária, à Inspecção-Geral da Administração Interna e ao Governo Civil.
+3 - A Direcção Nacional da Polícia de Segurança Pública emite o alvará, a licença e respectivos averbamentos e comunica os seus termos ao Comando-Geral da Guarda Republicana, à Direcção Nacional da Polícia Judiciária e à Inspecção-Geral da Administração Interna.
 
 4 - Não é admitida a transmissão ou a cedência, a qualquer título, do alvará emitido.
+
+> Alterado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 114/2011 - Diário da República n.º 230/2011, Série I de 2011-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2011-146221), em vigor a partir de 2011-12-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 135/2010 - Diário da República n.º 249/2010, Série I de 2010-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-2010-306578), em vigor a partir de 2011-01-01
 
