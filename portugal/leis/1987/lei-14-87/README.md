@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1987-04-29 | Lei n.º 14/87 |
 | 1987-05-07 | Declaração |
 | 1994-03-10 | Lei n.º 4/94 |
+| 2011-12-01 | Lei Orgânica n.º 1/2011 |

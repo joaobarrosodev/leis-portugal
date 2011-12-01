@@ -6,7 +6,7 @@ a) O Presidente da República;
 
 b) O Primeiro-Ministro;
 
-c) Os governadores civis e vice-governadores civis em exercício de funções;
+c) (Revogada.)
 
 d) Os cidadãos abrangidos por qualquer das inelegibilidades gerais previstas na legislação aplicável à eleição dos deputados à Assembleia da República;
 
@@ -17,5 +17,7 @@ f) Os juízes em exercício de funções, não abrangidos pela alínea d);
 g) Os membros da Comissão Nacional de Eleições;
 
 h) Os cidadãos abrangidos por qualquer inelegibilidade prevista em normas comunitárias aplicáveis.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei Orgânica n.º 1/2011 - Diário da República n.º 230/2011, Série I de 2011-11-30](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2011-146220), em vigor a partir de 2011-12-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 4/94 - Diário da República n.º 57/1994, Série I-A de 1994-03-09](https://diariodarepublica.pt/dr/detalhe/lei/4-1994-275395)
