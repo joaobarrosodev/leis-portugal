@@ -8,10 +8,12 @@ b) Ajuramentação prevista no n.º 3 do artigo 54.º do Decreto-Lei n.º 39 870
 
 c) Presença em actos da actividade de prestamista, no âmbito do disposto nos artigos 22.º e 23.º do Decreto-Lei n.º 365/99, de 17 de Setembro;
 
-d) Passagem de certidões e fotocópias de documentos constantes em processos, termos e rubricas em livros.
+d) (Revogada).
 
 2 - Nos casos previstos nas alíneas a) a c) do número anterior, acrescem:
 
-a) Despesas de deslocação, quando necessária, do funcionário ao local da diligência e de regresso ao governo civil calculadas ao valor do subsídio de transporte em automóvel próprio em vigor na Administração Pública e de ajudas de custo, quando devidas;
+a) Despesas de deslocação, quando necessária, do funcionário ao local da diligência e de regresso ao local de trabalho, calculadas ao valor do subsídio de transporte em automóvel próprio em vigor na Administração Pública e de ajudas de custo, quando devidas;
 
 b) Custos com remuneração por trabalho extraordinário ou em dia de descanso que sejam devidos, se a deslocação se realizar fora do horário de trabalho ou se estender para além do mesmo.
+
+> Alterado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 114/2011 - Diário da República n.º 230/2011, Série I de 2011-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2011-146221), em vigor a partir de 2011-12-01

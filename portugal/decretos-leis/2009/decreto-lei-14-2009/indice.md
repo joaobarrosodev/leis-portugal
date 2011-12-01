@@ -15,3 +15,5 @@
 [Artigo 6.º — Alteração à Lei n.º 28/2006, de 4 de Julho](artigo-0006.md)
 
 [Artigo 7.º — Entrada em vigor](artigo-0007.md)
+
+[Assinatura](assinatura.md)

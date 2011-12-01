@@ -1,5 +1,5 @@
 ###### Artigo 4.º — Valor das taxas
 
-1 - Os valores das taxas previstas nas alíneas a), c) e d) do n.º 1 do artigo 2.º são fixados por portaria do membro do Governo responsável pela área da administração interna, a qual deve especificar, numa óptica de simplificação administrativa, as categorias de certidões e de documentos cuja emissão ou cópia estão sujeitas a pagamento de taxa.
+Os valores das taxas previstas no artigo 2.º são fixados por portaria do membro do Governo responsável pela área em que se encontre organicamente inserida a entidade competente para o acto respectivo.
 
-2 - O valor da taxa prevista na alínea b) do n.º 1 do artigo 2.º é fixado por portaria conjunta dos membros do Governo responsáveis pelas áreas da administração interna, das obras públicas e dos transportes.
+> Alterado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 114/2011 - Diário da República n.º 230/2011, Série I de 2011-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2011-146221), em vigor a partir de 2011-12-01
