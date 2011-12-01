@@ -8,13 +8,15 @@
 
 4. A impressão dos boletins de voto ficará a cargo do Estado, através da Imprensa Nacional-Casa da Moeda.
 
-5. O governador civil remeterá a cada presidente da câmara e comissão administrativa municipal ou, nos concelhos onde existirem bairros administrativos, ao administrador do bairro os boletins de voto para que estes cumpram o preceituado no n.º 2 do artigo 43.º
+5 - O director-geral de Administração Interna remeterá a cada presidente da câmara municipal os boletins de voto para que estes cumpram o preceituado no n.º 2 do artigo 43.º, disso informando o tribunal da comarca com jurisdição na sede do distrito ou Região Autónoma.
 
 6. O número de boletins de voto remetidos, em sobrescrito fechado e lacrado, será igual ao número de eleitores inscritos na assembleia ou secção de voto mais 20%.
 
-7. O presidente da câmara ou da comissão administrativa municipal ou, nos concelhos onde existirem bairros administrativos, o administrador de bairro e os presidentes das assembleias ou secções de voto prestarão contas ao governador civil dos boletins de voto que receberam, devendo os presidentes das assembleias ou secções de voto devolver-lhe, no dia seguinte ao da eleição, os boletins não utilizados e os boletins deteriorados ou inutilizados pelos eleitores.
+7 - O presidente da câmara municipal e os presidentes das assembleias ou secções de voto prestam contas ao tribunal da comarca com jurisdição na sede do distrito ou Região Autónoma dos boletins de voto que receberam, devendo os presidentes das assembleias ou secções de voto devolver-lhe, no dia seguinte ao da eleição, os boletins não utilizados e os boletins deteriorados ou inutilizados pelos eleitores.
 
 8 - Tratando-se de assembleias de voto que reúnam fora do território nacional, as competências do presidente da câmara municipal entender-se-ão deferidas ao presidente da comissão recenseadora.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 1/2011 - Diário da República n.º 230/2011, Série I de 2011-11-30](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2011-146220), em vigor a partir de 2011-12-01
 
 > Alterado pelo/a Artigo 1.º do/a [Lei Orgânica n.º 3/2000 - Diário da República n.º 195/2000, Série I-A de 2000-08-24](https://diariodarepublica.pt/dr/detalhe/lei-organica/3-2000-330213), em vigor a partir de 2000-08-29
 

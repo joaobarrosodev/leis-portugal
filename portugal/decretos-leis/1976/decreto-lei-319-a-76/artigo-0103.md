@@ -4,4 +4,6 @@
 
 2. Nas vinte e quatro horas posteriores à conclusão do apuramento distrital o presidente enviará dois exemplares da acta à assembleia de apuramento geral pelo seguro do correio ou por próprio, que cobrará recibo de entrega.
 
-3. O terceiro exemplar da acta, bem como toda a documentação presente à assembleia de apuramento distrital, será entregue ao governador civil, o qual o conservará e guardará sob a sua responsabilidade.
+3 - O terceiro exemplar da acta, bem como toda a documentação presente à assembleia de apuramento distrital, permanece com o tribunal da comarca com jurisdição na sede do distrito ou Região Autónoma, o qual o conservará e guardará sob a sua responsabilidade.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 1/2011 - Diário da República n.º 230/2011, Série I de 2011-11-30](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2011-146220), em vigor a partir de 2011-12-01

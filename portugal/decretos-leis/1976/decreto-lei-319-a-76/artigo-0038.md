@@ -8,13 +8,15 @@
 
 4. Aquela autoridade decidirá a reclamação em vinte e quatro horas e, se a atender, procederá imediatamente a nova designação através de sorteio efectuado no edifício da câmara municipal ou da administração de bairro e na presença dos delegados das candidaturas concorrentes à eleição na secção de voto em causa.
 
-5 - Até cinco dias antes do dia da eleição, o presidente da câmara municipal lavrará o alvará de nomeação dos membros das mesas das assembleias eleitorais e participará as nomeações ao governador civil e às juntas de freguesia competentes.
+5 - Até cinco dias antes do dia da eleição, o presidente da câmara municipal lavrará o alvará de nomeação dos membros das mesas das assembleias eleitorais e participará as nomeações às juntas de freguesia competentes.
 
 6 - Tratando-se de assembleias de voto que reúnam fora do território nacional, as competências do presidente da câmara municipal entender-se-ão deferidas ao presidente da comissão recenseadora.
 
 7 - Tratando-se de assembleias de voto que reúnam fora do território nacional, o edital a que se refere o n.º 3 será afixado à porta das instalações onde as mesmas devam reunir no dia da eleição.
 
 8 - No caso referido no número anterior, é dispensada a participação prevista no n.º 5.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 1/2011 - Diário da República n.º 230/2011, Série I de 2011-11-30](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2011-146220), em vigor a partir de 2011-12-01
 
 > Alterado pelo/a Artigo 1.º do/a [Lei Orgânica n.º 3/2000 - Diário da República n.º 195/2000, Série I-A de 2000-08-24](https://diariodarepublica.pt/dr/detalhe/lei-organica/3-2000-330213), em vigor a partir de 2000-08-29
 
