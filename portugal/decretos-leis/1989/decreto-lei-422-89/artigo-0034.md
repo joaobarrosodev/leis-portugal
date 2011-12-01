@@ -6,7 +6,7 @@ a) Dos titulares dos órgãos de soberania, bem como dos ministros da República
 
 b) Dos titulares dos órgãos de governo das regiões autónomas;
 
-c) Do governador civil do distrito onde esteja situada a sala de jogo;
+c) (Revogada.)
 
 d) Dos presidentes da assembleia municipal e da câmara municipal do município em que se localize a sala de jogo;
 
@@ -21,3 +21,5 @@ b) Os membros das direcções das associações representativas das empresas con
 3 - O inspector-geral de Jogos e os inspectores da Inspecção-Geral de Jogos podem autorizar, em circunstâncias especiais, o acesso às salas de jogos de pessoas às quais não esteja vedado, nos termos dos artigos seguintes, sem observância das formalidades neles prescritas, não lhes sendo, todavia, permitido jogar, directamente ou por interposta pessoa.
 
 4 - Compete à Inspecção-Geral de Jogos autorizar o director do serviço de jogos a usar da faculdade prevista no número precedente.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 114/2011 - Diário da República n.º 230/2011, Série I de 2011-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2011-146221), em vigor a partir de 2011-12-01
