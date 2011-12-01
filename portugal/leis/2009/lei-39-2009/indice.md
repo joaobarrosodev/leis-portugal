@@ -1,6 +1,6 @@
 # Lei n.º 39/2009
 
-[Diploma — Estabelece o regime jurídico da segurança e combate ao racismo, à xenofobia e à intolerância nos espetáculos desportivos](preambulo.md)
+[Diploma — Estabelece o regime jurídico do combate à violência, ao racismo, à xenofobia e à intolerância nos espectáculos desportivos, de forma a possibilitar a realização dos mesmos com segurança.](preambulo.md)
 
 ### Capítulo I — Disposições gerais
 
@@ -129,3 +129,5 @@
 [Artigo 52.º — Norma revogatória](artigo-0052.md)
 
 [Artigo 53.º — Entrada em vigor](artigo-0053.md)
+
+[Assinatura](assinatura.md)
