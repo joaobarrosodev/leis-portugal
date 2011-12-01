@@ -4,8 +4,10 @@
 
 2 - As confissões religiosas e as associações religiosas não católicas referidas no número anterior podem requerer a sua conversão em pessoa colectiva religiosa, verificando-se o preenchimento dos requisitos previstos, no prazo de três anos desde a entrada em vigor do presente diploma.
 
-3 - O requerimento de conversão é dirigido aos governos civis ou à Secretaria-Geral do Ministério da Justiça, que, verificando o preenchimento dos requisitos legais, o remete oficiosamente ao RNPC, acompanhado do processo respectivo.
+3 - O requerimento de conversão é dirigido à Secretaria-Geral do Ministério da Justiça, que, verificando o preenchimento dos requisitos legais, o remete oficiosamente ao RNPC, acompanhado do processo respectivo.
 
-4 - Decorrido o prazo referido no n.º 2 sem que a conversão tenha sido requerida pela forma e sob as condições previstas nos números anteriores, os governos civis e a Secretaria-Geral do Ministério da justiça remetem ao RNPC o processo respeitante à inscrição da entidade religiosa naquele serviço, constituído por cópias certificadas dos registos lavrados e pelos documentos que serviram de base a estes últimos, a fim de a mesma entidade ser oficiosamente inscrita no ficheiro central de pessoas colectivas, se antes o não tiver sido, nos termos regulados pelo regime do RNPC.
+4 - Decorrido o prazo referido no n.º 2 sem que a conversão tenha sido requerida pela forma e sob as condições previstas nos números anteriores, a Secretaria-Geral do Ministério da Justiça remete ao RNPC o processo respeitante à inscrição da entidade religiosa naquele serviço, constituído por cópias certificadas dos registos lavrados e pelos documentos que serviram de base a estes últimos, a fim de a mesma entidade ser oficiosamente inscrita no ficheiro central de pessoas colectivas, se antes o não tiver sido, nos termos regulados pelo regime do RNPC.
 
 5 - Passado o prazo previsto no n.º 2, é extinto o actual registo de confissões religiosas e associações religiosas não católicas do Ministério da Justiça.
+
+> Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 114/2011 - Diário da República n.º 230/2011, Série I de 2011-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2011-146221), em vigor a partir de 2011-12-01
