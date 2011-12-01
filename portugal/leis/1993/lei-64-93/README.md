@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1995-08-19 | Lei n.º 28/95 |
 | 1996-09-05 | Lei n.º 42/96 |
 | 2007-05-26 | Decreto-Lei n.º 71/2007 |
+| 2011-12-01 | Lei Orgânica n.º 1/2011 |
