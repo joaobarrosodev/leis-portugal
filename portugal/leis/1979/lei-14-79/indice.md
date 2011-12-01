@@ -18,7 +18,7 @@
 
 [Artigo 5.º — Inelegibilidades gerais](artigo-0005.md)
 
-[Artigo 6.º — Inelegibilidades especiais](artigo-0006.md)
+[Artigo 6.º — (Inelegibilidades especiais)](artigo-0006.md)
 
 [Artigo 7.º — Funcionários públicos](artigo-0007.md)
 
@@ -106,7 +106,7 @@
 
 [Artigo 38.º — Nova publicação das listas](artigo-0038.md)
 
-[Artigo 39.º — Desistência](artigo-0039.md)
+[Artigo 39.º — (Desistência)](artigo-0039.md)
 
 ### Capítulo III — Constituição das assembleias de voto
 
@@ -136,7 +136,7 @@
 
 [Artigo 51.º — Cadernos de recenseamento](artigo-0051.md)
 
-[Artigo 52.º — Outros elementos de trabalho da mesa](artigo-0052.md)
+[Artigo 52.º — (Outros elementos de trabalho da mesa)](artigo-0052.md)
 
 ## Título IV — Campanha eleitoral
 
@@ -168,13 +168,13 @@
 
 [Artigo 64.º — Publicações de carácter jornalístico](artigo-0064.md)
 
-[Artigo 65.º — Salas de espectáculos](artigo-0065.md)
+[Artigo 65.º — (Salas de espectáculos)](artigo-0065.md)
 
 [Artigo 66.º — Propaganda gráfica e sonora](artigo-0066.md)
 
 [Artigo 67.º — Utilização em comum ou troca](artigo-0067.md)
 
-[Artigo 68.º — Edifícios públicos](artigo-0068.md)
+[Artigo 68.º — (Edifícios públicos)](artigo-0068.md)
 
 [Artigo 69.º — Custo da utilização](artigo-0069.md)
 
@@ -294,13 +294,13 @@
 
 [Artigo 112.º — Proclamação e publicação dos resultados](artigo-0112.md)
 
-[Artigo 113.º — Acta do apuramento geral](artigo-0113.md)
+[Artigo 113.º — (Acta do apuramento geral)](artigo-0113.md)
 
-[Artigo 114.º — Destino da documentação](artigo-0114.md)
+[Artigo 114.º — (Destino da documentação)](artigo-0114.md)
 
 [Artigo 115.º — Mapa nacional da eleição](artigo-0115.md)
 
-[Artigo 116.º — Certidão ou fotocópia de apuramento](artigo-0116.md)
+[Artigo 116.º — (Certidão ou fotocópia de apuramento)](artigo-0116.md)
 
 ### Capítulo III — Contencioso eleitoral
 

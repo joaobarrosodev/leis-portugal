@@ -1,5 +1,5 @@
-###### Artigo 114.º — Destino da documentação
+###### Artigo 114.º — (Destino da documentação)
 
-1 - Os cadernos eleitorais e demais documentação presente à assembleia de apuramento geral são entregues ao governador civil ou, nas regiões autónomas, ao Ministro da República, que os conservam e guardam sob sua responsabilidade.
+Os cadernos eleitorais e demais documentação presente à assembleia de apuramento geral são entregues ao tribunal da comarca com jurisdição na sede do distrito ou Região Autónoma.
 
-2 - Terminado o prazo de recurso contencioso, ou decididos os recursos que tenham sido apresentados, o governador civil ou o Ministro da República remete às comissões de recenseamento os cadernos de recenseamento das freguesias respectivas e procede à destruição dos restantes documentos, com excepção das actas das assembleias eleitorais.
+> Alterado pelo/a Artigo 4.º do/a [Lei Orgânica n.º 1/2011 - Diário da República n.º 230/2011, Série I de 2011-11-30](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2011-146220), em vigor a partir de 2011-12-01
