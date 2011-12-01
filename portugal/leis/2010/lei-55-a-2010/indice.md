@@ -24,6 +24,8 @@
 
 [Artigo 9.º — Alterações orçamentais no âmbito do QREN, PROMAR, PRODER e PRRN](artigo-0009.md)
 
+[Artigo 9.º-A — Alterações orçamentais no âmbito do PREMAC](artigo-0009-a.md)
+
 [Artigo 10.º — Gestão de programas orçamentais](artigo-0010.md)
 
 [Artigo 11.º — Saldos das dotações de financiamento nacional associadas ao co-financiamento comunitário](artigo-0011.md)
@@ -354,6 +356,8 @@
 
 [Artigo 141.º — Contribuição sobre o sector bancário](artigo-0141.md)
 
+[Artigo 141.º-A — Receita da sobretaxa extraordinária](artigo-0141-a.md)
+
 #### Secção V — Autorizações legislativas
 
 [Artigo 142.º — Autorização legislativa relativa a notificações electrónicas efectuadas pela DGAIEC](artigo-0142.md)
@@ -447,6 +451,8 @@
 [Artigo 184.º — Alteração à Lei n.º 43/2004, de 18 de Agosto](artigo-0184.md)
 
 [Artigo 185.º — Entidades com autonomia administrativa que funcionam junto da Assembleia da República](artigo-0185.md)
+
+[Artigo 185.º-A — Norma interpretativa](artigo-0185-a.md)
 
 [Artigo 186.º — Norma revogatória](artigo-0186.md)
 
