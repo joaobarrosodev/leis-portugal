@@ -10,9 +10,11 @@ b) As entidades que, no âmbito da lei processual, recebam delegação de compet
 
 c) O Instituto de Mobilidade e Transportes Terrestres, I. P. (IMTT, I. P.), para efeitos de revalidação, troca, substituição e emissão de duplicado de título de condução;
 
-d) Os governos civis, com vista a facultar ao titular da informação o conhecimento do conteúdo do seu registo de infracções ou a emitir certidões desse registo.
+d) (Revogada).
 
 3 - A Guarda Nacional Republicana e a Polícia de Segurança Pública podem aceder indirectamente à base de dados, no âmbito de acções de fiscalização do trânsito, bem como quando exista obrigação ou autorização legal nesse sentido e, ainda, quando os dados sejam indispensáveis ao destinatário para o cumprimento das suas competências próprias e desde que a finalidade da recolha ou do tratamento dos dados pelo destinatário não seja incompatível com a finalidade determinante da recolha na origem ou com obrigações legais da ANSR.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 114/2011 - Diário da República n.º 230/2011, Série I de 2011-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2011-146221), em vigor a partir de 2011-12-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 130/2009 - Diário da República n.º 105/2009, Série I de 2009-06-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2009-494197), em vigor a partir de 2009-06-06
 
