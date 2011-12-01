@@ -22,3 +22,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2000-07-26 | Decreto-Lei n.º 153/2000 |
 | 2002-12-28 | Decreto-Lei n.º 317/2002 |
 | 2009-08-31 | Decreto-Lei n.º 200/2009 |
+| 2011-12-01 | Decreto-Lei n.º 114/2011 |
