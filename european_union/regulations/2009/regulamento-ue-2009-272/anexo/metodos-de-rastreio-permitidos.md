@@ -12,7 +12,9 @@ c) detector manual de metais (DMM);
 
 d) cães detectores de explosivos; e
 
-e) detector de vestígios de explosivos (DVE).
+e) detector de vestígios de explosivos (DVE);
+
+f) scâneres de segurança que não utilizem radiações ionizantes.
 
 2. Para o rastreio da bagagem de cabina, dos artigos transportados por outras pessoas que não os passageiros, do correio e dos materiais da própria transportadora aérea, excepto quando se destinem ao porão da aeronave, das provisões de bordo e das provisões do aeroporto:
 
