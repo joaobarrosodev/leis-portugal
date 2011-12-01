@@ -2,7 +2,7 @@
 
 1 - No caso de morte, renúncia, suspensão ou perda de mandato de algum membro da câmara municipal em efectividade de funções, é chamado a substituí-lo o cidadão imediatamente a seguir na ordem da respectiva lista, nos termos do artigo 79.º
 
-2 - Esgotada a possibilidade de substituição prevista no número anterior e desde que não esteja em efectividade de funções a maioria do número legal dos membros da câmara municipal, o presidente comunica o facto à assembleia municipal e ao governador civil, para que este proceda à marcação do dia de realização das eleições intercalares, sem prejuízo do disposto no artigo 99.º
+2 - Esgotada a possibilidade de substituição prevista no número anterior e desde que não esteja em efectividade de funções a maioria do número legal de membros da câmara municipal, o presidente comunica o facto à assembleia municipal e ao membro do Governo responsável pelas tutela das autarquias locais, para que este proceda à marcação do dia de realização das eleições intercalares, sem prejuízo do disposto no artigo 99.º
 
 3 - Esgotada, em definitivo, a possibilidade de preenchimento da vaga de presidente da câmara, cabe à assembleia municipal proceder de acordo com o número anterior, independentemente do número de membros da câmara municipal em efectividade de funções.
 
@@ -17,5 +17,7 @@ a) Pelos membros ainda em exercício da câmara municipal cessante, quando em n�
 b) Por uma comissão administrativa composta por cinco membros indicados pelos partidos ou coligações que detinham mandatos na câmara municipal cessante e nomeados pelo governo.
 
 7 - A distribuição pelos partidos ou coligações do número de membros da comissão administrativa previsto na alínea b) do número anterior será feita por aplicação do sistema proporcional pelo método da média mais alta de Hondt aos resultados da eleição da câmara municipal cessante, competindo ao partido ou coligação mais votada a indicação do presidente.
+
+> Alterado pelo/a Artigo 11.º do/a [Lei Orgânica n.º 1/2011 - Diário da República n.º 230/2011, Série I de 2011-11-30](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2011-146220), em vigor a partir de 2011-12-01
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 5-A/2002 - Diário da República n.º 9/2002, Suplemento n.º 1, Série I-A de 2002-01-11](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), em vigor a partir de 2002-01-16
