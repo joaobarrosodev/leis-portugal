@@ -6,4 +6,6 @@ a) Realização de uma nova votação no mesmo dia da semana seguinte;
 
 b) Realização do apuramento definitivo sem ter em conta a votação em falta, se se tiver revelado impossível a realização da votação prevista na alínea anterior.
 
-2 - O reconhecimento da impossibilidade definitiva da realização da votação ou o seu adiamento competem ao governador civil ou, no caso das Regiões Autónomas, ao ministro da República.
+2 - O reconhecimento da impossibilidade definitiva da realização da votação ou o seu adiamento compete ao tribunal da comarca com jurisdição na sede do distrito ou Região Autónoma.
+
+> Alterado pelo/a Artigo 10.º do/a [Lei Orgânica n.º 1/2011 - Diário da República n.º 230/2011, Série I de 2011-11-30](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2011-146220), em vigor a partir de 2011-12-01
