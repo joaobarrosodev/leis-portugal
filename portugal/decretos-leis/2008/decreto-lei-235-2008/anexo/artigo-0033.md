@@ -4,7 +4,7 @@
 
 a) O administrador executivo, ou um seu delegado, que preside;
 
-b) Um representante da autoridade administrativa, a nomear pelo Governo Civil do Distrito de Lisboa;
+b) Um representante da autoridade administrativa, a nomear pelo membro do Governo responsável pela área da administração interna;
 
 c) Um representante da Inspecção-Geral de Finanças.
 
@@ -17,3 +17,5 @@ c) Um representante da Inspecção-Geral de Finanças.
 5 - Das decisões do júri das extracções apenas há recurso para o júri de reclamações.
 
 6 - As condições e o quantitativo das gratificações dos membros do júri das extracções são fixados por despacho conjunto da tutela e do Ministro das Finanças, sob proposta da mesa.
+
+> Alterado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 114/2011 - Diário da República n.º 230/2011, Série I de 2011-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2011-146221), em vigor a partir de 2011-12-01
