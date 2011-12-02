@@ -1,0 +1,35 @@
+### 3. Grupo III: Corantes alimentares com um teor máximo em combinação
+
+Número E Designação
+
+E 100 Curcumina
+
+E 102 Tartarazina
+
+E 104 Amarelo de quinoleína
+
+E 110 Amarelo-sol FCF / amarelo alaranjado S
+
+E 120 Cochonilha, ácido carmínico, carminas
+
+E 122 Azorubina, carmosina
+
+E 124 Ponceau 4R, vermelho cochonilha A
+
+E 129 Vermelho allura AC
+
+E 131 Azul patenteado V
+
+E 132 Indigotina, carmim de índigo
+
+E 133 Azul brilhante FCF
+
+E 142 Verde S
+
+E 151 Negro brilhante BN, negro BN
+
+E 155 Castanho HT
+
+E 160e Beta-apo-8′-carotenal (C 30)
+
+E 161b Luteína

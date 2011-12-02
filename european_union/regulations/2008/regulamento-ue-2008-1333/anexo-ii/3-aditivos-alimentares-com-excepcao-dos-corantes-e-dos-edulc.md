@@ -1,0 +1,271 @@
+### 3. Aditivos alimentares, com excepção dos corantes e dos edulcorantes
+
+| Número E | Designação |
+| --- | --- |
+| E 170 | Carbonato de cálcio |
+| E 200 | Ácido sórbico |
+| E 202 | Sorbato de potássio |
+| E 203 | Sorbato de cálcio |
+| E 210 | Ácido benzóico [(^1^)](http://publications.europa.eu/resource/cellar/f0c1df79-fd42-4566-8436-572ce519311e.0018.03/DOC_1#E0046) |
+| E 211 | Benzoato de sódio [(^1^)](http://publications.europa.eu/resource/cellar/f0c1df79-fd42-4566-8436-572ce519311e.0018.03/DOC_1#E0046) |
+| E 212 | Benzoato de potássio [(^1^)](http://publications.europa.eu/resource/cellar/f0c1df79-fd42-4566-8436-572ce519311e.0018.03/DOC_1#E0046) |
+| E 213 | Benzoato de cálcio [(^1^)](http://publications.europa.eu/resource/cellar/f0c1df79-fd42-4566-8436-572ce519311e.0018.03/DOC_1#E0046) |
+| E 214 | *p*-Hidroxibenzoato de etilo |
+| E 215 | *p*-Hidroxibenzoato de etilo sódico |
+| E 218 | *p*-Hidroxibenzoato de metilo |
+| E 219 | *p*-Hidroxibenzoato de metilo sódico |
+| E 220 | Dióxido de enxofre |
+| E 221 | Sulfito de sódio |
+| E 222 | Hidrogenossulfito de sódio |
+| E 223 | Metabissulfito de sódio |
+| E 224 | Metabissulfito de potássio |
+| E 226 | Sulfito de cálcio |
+| E 227 | Hidrogenossulfito de cálcio |
+| E 228 | Hidrogenossulfito de potássio |
+| E 234 | Nisina |
+| E 235 | Natamicina |
+| E 239 | Hexametilenotetramina |
+| E 242 | Dicarbonato dimetílico |
+| E 249 | Nitrito de potássio |
+| E 250 | Nitrito de sódio |
+| E 251 | Nitrato de sódio |
+| E 252 | Nitrato de potássio |
+| E 260 | Ácido acético |
+| E 261 | Acetato de potássio |
+| E 262 | Acetatos de sódio |
+| E 263 | Acetato de cálcio |
+| E 270 | Ácido láctico |
+| E 280 | Ácido propiónico |
+| E 281 | Propionato de sódio |
+| E 282 | Propionato de cálcio |
+| E 283 | Propionato de potássio |
+| E 284 | Ácido bórico |
+| E 285 | Tetraborato de sódio (bórax) |
+| E 290 | Dióxido de carbono |
+| E 296 | Ácido málico |
+| E 297 | Ácido fumárico |
+| E 300 | Ácido ascórbico |
+| E 301 | Ascorbato de sódio |
+| E 302 | Ascorbato de cálcio |
+| E 304 | Ésteres de ácidos gordos do ácido ascórbico |
+| E 306 | Extracto rico em tocoferóis |
+| E 307 | Alfa-tocoferol |
+| E 308 | Gama-tocoferol |
+| E 309 | Delta-tocoferol |
+| E 310 | Galato de propilo |
+| E 311 | Galato de octilo |
+| E 312 | Galato de dodecilo |
+| E 315 | Ácido eritórbico |
+| E 316 | Eritorbato de sódio |
+| E 319 | *terc*-Butil-hidroquinona (TBHQ) |
+| E 320 | Butil-hidroxianisole (BHA) |
+| E 321 | Butil-hidroxitolueno (BHT) |
+| E 322 | Lecitinas |
+| E 325 | Lactato de sódio |
+| E 326 | Lactato de potássio |
+| E 327 | Lactato de cálcio |
+| E 330 | Ácido cítrico |
+| E 331 | Citratos de sódio |
+| E 332 | Citratos de potássio |
+| E 333 | Citratos de cálcio |
+| E 334 | Ácido L(+)-tartárico |
+| E 335 | Tartaratos de sódio |
+| E 336 | Tartaratos de potássio |
+| E 337 | Tartarato de sódio e potássio |
+| E 338 | Ácido fosfórico |
+| E 339 | Fosfatos de sódio |
+| E 340 | Fosfatos de potássio |
+| E 341 | Fosfatos de cálcio |
+| E 343 | Fosfatos de magnésio |
+| E 350 | Malatos de sódio |
+| E 351 | Malato de potássio |
+| E 352 | Malatos de cálcio |
+| E 353 | Ácido metatartárico |
+| E 354 | Tartarato de cálcio |
+| E 355 | Ácido adípico |
+| E 356 | Adipato de sódio |
+| E 357 | Adipato de potássio |
+| E 363 | Ácido succínico |
+| E 380 | Citrato triamónico |
+| E 385 | Etilenodiaminotetracetato de cálcio dissódico (EDTA de cálcio dissódico) |
+| E 392 | Extractos de rosmaninho |
+| E 400 | Ácido algínico |
+| E 401 | Alginato de sódio |
+| E 402 | Alginato de potássio |
+| E 403 | Alginato de amónio |
+| E 404 | Alginato de cálcio |
+| E 405 | Alginato de propilenoglicol (alginato de propano-1,2-diol) |
+| E 406 | Ágar-ágar |
+| E 407a | Algas *Eucheuma* transformadas |
+| E 407 | Carragenina |
+| E 410 | Farinha de sementes de alfarroba (goma de alfarroba) |
+| E 412 | Goma de guar |
+| E 413 | Tragacanto (goma adragante) |
+| E 414 | Goma arábica (goma de acácia) |
+| E 415 | Goma xantana |
+| E 416 | Goma *karaya* |
+| E 417 | Goma de tara |
+| E 418 | Goma gelana |
+| E 422 | Glicerol |
+| E 425 | *Konjac* |
+| E 426 | Hemicelulose de soja |
+| E 427 | Goma de cássia |
+| E 431 | Estearato de polioxietileno (40) |
+| E 432 | Monolaurato de polioxietileno sorbitano (polissorbato 20) |
+| E 433 | Mono-oleato de polioxietileno sorbitano (polissorbato 80) |
+| E 434 | Monopalmitato de polioxietileno sorbitano (polissorbato 40) |
+| E 435 | Monoestearato de polioxietileno sorbitano (polissorbato 60) |
+| E 436 | Triestearato de polioxietileno sorbitano (polissorbato 65) |
+| E 440 | Pectinas |
+| E 442 | Fosfatídeos de amónio |
+| E 444 | Acetoisobutirato de sacarose |
+| E 445 | Ésteres de glicerol de colofónia |
+| E 450 | Difosfatos |
+| E 451 | Trifosfatos |
+| E 452 | Polifosfatos |
+| E 459 | Beta-ciclodextrina |
+| E 460 | Celulose |
+| E 461 | Metilcelulose |
+| E 462 | Etilcelulose |
+| E 463 | Hidroxipropilcelulose |
+| E 464 | Hidroxipropilmetilcelulose |
+| E 465 | Etilmetilcelulose |
+| E 466 | Carboximetilcelulose, carboximetilcelulose de sódio, goma de celulose |
+| E 468 | Carboximetilcelulose de sódio reticulada, goma de celulose reticulada |
+| E 469 | Carboximetilcelulose hidrolisada enzimaticamente, goma de celulose hidrolisada enzimaticamente |
+| E 470a | Sais de cálcio, potássio e sódio de ácidos gordos |
+| E 470b | Sais de magnésio de ácidos gordos |
+| E 471 | Mono e diglicéridos de ácidos gordos |
+| E 472a | Ésteres acéticos de mono e diglicéridos de ácidos gordos |
+| E 472b | Ésteres lácticos de mono e diglicéridos de ácidos gordos |
+| E 472c | Ésteres cítricos de mono e diglicéridos de ácidos gordos |
+| E 472d | Ésteres tartáricos de mono e diglicéridos de ácidos gordos |
+| E 472e | Ésteres mono e diacetiltartáricos de mono e diglicéridos de ácidos gordos |
+| E 472f | Ésteres mistos acéticos e tartáricos de mono e diglicéridos de ácidos gordos |
+| E 473 | Ésteres de sacarose de ácidos gordos |
+| E 474 | Sacaroglicéridos |
+| E 475 | Ésteres de poliglicerol de ácidos gordos |
+| E 476 | Polirricinoleato de poliglicerol |
+| E 477 | Ésteres de propilenoglicol de ácidos gordos |
+| E 479b | Óleo de soja oxidado termicamente em interacção com mono e diglicéridos de ácidos gordos |
+| E 481 | Estearoíl-2-lactilato de sódio |
+| E 482 | Estearoíl-2-lactilato de cálcio |
+| E 483 | Tartarato de estearilo |
+| E 491 | Monoestearato de sorbitano |
+| E 492 | Triestearato de sorbitano |
+| E 493 | Monolaurato de sorbitano |
+| E 494 | Mono-oleato de sorbitano |
+| E 495 | Monopalmitato de sorbitano |
+| E 500 | Carbonatos de sódio |
+| E 501 | Carbonatos de potássio |
+| E 503 | Carbonatos de amónio |
+| E 504 | Carbonatos de magnésio |
+| E 507 | Ácido clorídrico |
+| E 508 | Cloreto de potássio |
+| E 509 | Cloreto de cálcio |
+| E 511 | Cloreto de magnésio |
+| E 512 | Cloreto estanoso |
+| E 513 | Ácido sulfúrico |
+| E 514 | Sulfatos de sódio |
+| E 515 | Sulfatos de potássio |
+| E 516 | Sulfato de cálcio |
+| E 517 | Sulfato de amónio |
+| E 520 | Sulfato de alumínio |
+| E 521 | Sulfato de alumínio e sódio |
+| E 522 | Sulfato de alumínio e potássio |
+| E 523 | Sulfato de alumínio e amónio |
+| E 524 | Hidróxido de sódio |
+| E 525 | Hidróxido de potássio |
+| E 526 | Hidróxido de cálcio |
+| E 527 | Hidróxido de amónio |
+| E 528 | Hidróxido de magnésio |
+| E 529 | Óxido de cálcio |
+| E 530 | Óxido de magnésio |
+| E 535 | Ferrocianeto de sódio |
+| E 536 | Ferrocianeto de potássio |
+| E 538 | Ferrocianeto de cálcio |
+| E 541 | Fosfato ácido de alumínio e sódio |
+| E 551 | Dióxido de silício (sílica) |
+| E 552 | Silicato de cálcio |
+| E 553a | Silicato de magnésio |
+| E 553b | Talco |
+| E 554 | Silicato de alumínio e sódio |
+| E 555 | Silicato de alumínio e potássio |
+| E 556 | Silicato de alumínio e cálcio |
+| E 558 | Bentonite |
+| E 559 | Silicato de alumínio (caulino) |
+| E 570 | Ácidos gordos |
+| E 574 | Ácido glucónico |
+| E 575 | Glucono-delta-lactona |
+| E 576 | Gluconato de sódio |
+| E 577 | Gluconato de potássio |
+| E 578 | Gluconato de cálcio |
+| E 579 | Gluconato ferroso |
+| E 585 | Lactato ferroso |
+| E 586 | 4-Hexilresorcinol |
+| E 620 | Ácido glutâmico |
+| E 621 | Glutamato monossódico |
+| E 622 | Glutamato monopotássico |
+| E 623 | Diglutamato de cálcio |
+| E 624 | Glutamato monoamónico |
+| E 625 | Diglutamato de magnésio |
+| E 626 | Ácido guanílico |
+| E 627 | Guanilato dissódico |
+| E 628 | Guanilato dipotássico |
+| E 629 | Guanilato de cálcio |
+| E 630 | Ácido inosínico |
+| E 631 | Inosinato dissódico |
+| E 632 | Inosinato dipotássico |
+| E 633 | Inosinato de cálcio |
+| E 634 | 5’-Ribonucleótidos de cálcio |
+| E 635 | 5’-Ribonucleótidos dissódicos |
+| E 640 | Glicina e seu sal de sódio |
+| E 650 | Acetato de zinco |
+| E 900 | Dimetilpolissiloxano |
+| E 901 | Cera de abelhas (branca e amarela) |
+| E 902 | Cera de candelilha |
+| E 903 | Cera de carnaúba |
+| E 904 | Goma laca |
+| E 905 | Cera microcristalina |
+| E 907 | Poli-1-deceno hidrogenado |
+| E 912 | Ésteres do ácido montânico |
+| E 914 | Cera de polietileno oxidada |
+| E 920 | L-Cisteína |
+| E 927b | Ureia (carbamida) |
+| E 938 | Árgon |
+| E 939 | Hélio |
+| E 941 | Azoto |
+| E 942 | Óxido nitroso |
+| E 943a | Butano |
+| E 943b | Isobutano |
+| E 944 | Propano |
+| E 948 | Oxigénio |
+| E 949 | Hidrogénio |
+| E 999 | Extracto de quilaia |
+| E 1103 | Invertase |
+| E 1105 | Lisozima |
+| E 1200 | Polidextrose |
+| E 1201 | Polivinilpirrolidona |
+| E 1202 | Polivinilpolipirrolidona |
+| E 1203 | Poli(álcool vinílico) (PVA) |
+| E 1204 | Pululana |
+| E 1205 | Copolímero de metacrilato básico |
+| E 1404 | Amido oxidado |
+| E 1410 | Fosfato de monoamido |
+| E 1412 | Fosfato de diamido |
+| E 1413 | Fosfato de diamido fosfatado |
+| E 1414 | Fosfato de diamido acetilado |
+| E 1420 | Amido acetilado |
+| E 1422 | Adipato de diamido acetilado |
+| E 1440 | Hidroxipropilamido |
+| E 1442 | Fosfato de hidroxipropildiamido |
+| E 1450 | Octenilsuccinato de amido sódico |
+| E 1451 | Amido oxidado acetilado |
+| E 1452 | Octenilsuccinato de amido alumínico |
+| E 1505 | Citrato trietílico |
+| E 1517 | Diacetato de glicerilo (diacetina) |
+| E 1518 | Triacetato de glicerilo (triacetina) |
+| E 1519 | Álcool benzílico |
+| E 1520 | Propano-1,2-diol (propilenoglicol) |
+| E 1521 | Polietilenoglicol |
+| (^1^)O ácido benzóico pode estar presente em determinados produtos fermentados como resultado dos processos de fermentação em condições de boas práticas de fabrico. |  |
