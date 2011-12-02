@@ -1,3 +1,0 @@
-###### Artigo 4.º
-
-Até [**►M7**](http://publications.europa.eu/resource/celex/32010D0714) 31 de Agosto de 2011**◄**, os Estados-Membros de importação facultarão à Comissão e aos outros Estados-Membros informações sobre as quantidades importadas em conformidade com a presente decisão, bem como um relatóriotécnico detalhado do exame oficial referido no ponto 2 do anexo. Serão transmitidas à Comissão cópias de todos os certificados fitossanitários. Em caso de notificação de ocorrência suspeita ou confirmada, conforme referido no ponto 4 do anexo, serão transmitidas, com a dita notificação, cópias dos certificados fitossanitários e dos respectivos documentos anexos.
