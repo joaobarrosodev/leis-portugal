@@ -292,4 +292,6 @@
 
 [Artigo 119.º — Entrada em vigor](artigo-0119.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Quadro dos cargos de direcção superior do CEJ a que se refere o artigo 107.º](anexo/anexo.md)
