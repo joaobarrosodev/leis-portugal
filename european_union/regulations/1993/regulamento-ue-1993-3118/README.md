@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1993-11-12 | Regulamento (CEE) nº 3118/93 do Conselho, de 25 de Outubro de 1993 |
+| 2011-12-04 | leis-portugal (ato por identificar) |
