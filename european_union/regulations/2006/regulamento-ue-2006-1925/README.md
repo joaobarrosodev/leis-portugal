@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2006-12-30 | Regulamento (CE) n. o 1925/ 2006 do Parlamento Europeu e do Conselho, de 20 de Dezembro de 2006 |
 | 2008-03-04 | REGULAMENTO (CE) N. o 108/2008 |
 | 2009-12-21 | REGULAMENTO (CE) N. o 1170/2009 |
+| 2011-12-05 | REGULAMENTO (UE) N. o 1161/2011 |

@@ -66,6 +66,10 @@ lactato ferroso
 
 sulfato ferroso
 
+fosfato de amónio ferroso
+
+EDTA de sódio férrico
+
 difosfato férrico (pirofosfato férrico)
 
 sacarato férrico
@@ -134,7 +138,7 @@ hidróxido de sódio
 
 sais de sódio do ácido ortofosfórico
 
-levedura enriquecida em selénio ([^11^](http://publications.europa.eu/resource/cellar/c444363f-de9a-4f14-8b86-e131c937693c.0018.03/DOC_1#E0011))
+levedura enriquecida em selénio ([^11^](http://publications.europa.eu/resource/cellar/60139180-403c-4337-aa0b-40acbdd3c973.0018.03/DOC_1#E0011))
 
 selenato de sódio
 
@@ -167,6 +171,8 @@ sais de potássio do ácido ortofosfórico
 cloreto de crómio (III) e a sua forma hexa-hidratada
 
 sulfato de crómio (III) e a sua forma hexa-hidratada
+
+picolinato de crómio
 
 molibdato de amónio [molibdénio (VI)]
 
