@@ -12,9 +12,9 @@ ii) vacina recombinante exprimindo a glicoproteína imunizante do vírus da raiv
 
 b) Caso seja administrada num Estado-Membro, deve ter sido objecto de uma autorização de introdução no mercado nos termos:
 
-i) da Directiva 2001/82/CE do Parlamento Europeu e do Conselho, de 6 de Novembro de 2001, que estabelece um código comunitário relativo aos medicamentos veterinários ([^13^](http://publications.europa.eu/resource/cellar/e3c8679d-8cc1-406d-a8dd-8ec327e15772.0018.03/DOC_1#E0013)), ou
+i) da Directiva 2001/82/CE do Parlamento Europeu e do Conselho, de 6 de Novembro de 2001, que estabelece um código comunitário relativo aos medicamentos veterinários ([^13^](http://publications.europa.eu/resource/cellar/b2431fbd-ee0b-44a5-9de9-f7831a89050b.0018.03/DOC_1#E0013)), ou
 
-ii) do Regulamento (CE) n.º 726/2004 do Parlamento Europeu e do Conselho, de 31 de Março de 2004, que estabelece procedimentos comunitários de autorização e de fiscalização de medicamentos para uso humano e veterinário e que institui uma Agência Europeia de Medicamentos ([^14^](http://publications.europa.eu/resource/cellar/e3c8679d-8cc1-406d-a8dd-8ec327e15772.0018.03/DOC_1#E0014));
+ii) do Regulamento (CE) n.º 726/2004 do Parlamento Europeu e do Conselho, de 31 de Março de 2004, que estabelece procedimentos comunitários de autorização e de fiscalização de medicamentos para uso humano e veterinário e que institui uma Agência Europeia de Medicamentos ([^14^](http://publications.europa.eu/resource/cellar/b2431fbd-ee0b-44a5-9de9-f7831a89050b.0018.03/DOC_1#E0014));
 
 c) Caso seja administrada num país terceiro, deve cumprir pelo menos os requisitos estabelecidos na parte C do capítulo 2.1.13 do Manual de Testes para Diagnóstico e de Vacinas para Animais Terrestres da Organização Mundial da Saúde Animal, Edição de 2008.
 
@@ -26,9 +26,9 @@ i) na secção IV do passaporte; ou
 
 ii) na secção apropriada do certificado de sanidade animal que acompanha cada animal;
 
-b) A data referida na alínea a) não preceder a data de introdução do *microchip* indicada:
+b) A data referida na alínea a) não deve preceder a data de introdução do *microchip* ou a data da tatuagem indicada:
 
-i) na secção III(2) do passaporte, ou
+i) na secção III(2) ou III(5) do passaporte, ou
 
 ii) na secção apropriada do certificado de sanidade animal que acompanha cada animal;
 
