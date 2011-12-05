@@ -110,6 +110,10 @@ L-pidolato ferroso
 
 fosfato ferroso
 
+fosfato de amónio ferroso
+
+EDTA de sódio férrico
+
 taurato de ferro (II)
 
 carbonato cúprico
@@ -204,6 +208,10 @@ hidróxido de sódio
 
 sais de sódio do ácido ortofosfórico
 
+sulfato de sódio
+
+sulfato de potássio
+
 bicarbonato de potássio
 
 carbonato de potássio
@@ -228,7 +236,7 @@ sais de potássio do ácido ortofosfórico
 
 L-selenometionina
 
-levedura enriquecida em selénio ([^14^](http://publications.europa.eu/resource/cellar/4296a99a-ecda-467e-a595-973c7c8a5480.0018.03/DOC_1#E0014))
+levedura enriquecida em selénio ([^14^](http://publications.europa.eu/resource/cellar/c3bf9448-ec2b-44b8-8672-d24fe77fcc8d.0018.03/DOC_1#E0014))
 
 ácido selenioso
 
@@ -270,6 +278,6 @@ borato de sódio
 
 dióxido de silício
 
-ácido silícico ([^15^](http://publications.europa.eu/resource/cellar/4296a99a-ecda-467e-a595-973c7c8a5480.0018.03/DOC_1#E0015))
+ácido silícico ([^15^](http://publications.europa.eu/resource/cellar/c3bf9448-ec2b-44b8-8672-d24fe77fcc8d.0018.03/DOC_1#E0015))
 
 ---

@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2006-04-21 | DIRECTIVA 2006/37/CE |
 | 2008-12-11 | REGULAMENTO (CE) N. o 1137/2008 |
 | 2009-12-21 | REGULAMENTO (CE) N. o 1170/2009 |
+| 2011-12-05 | REGULAMENTO (UE) N. o 1161/2011 |
