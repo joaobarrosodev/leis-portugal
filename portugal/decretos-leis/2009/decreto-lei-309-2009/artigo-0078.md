@@ -2,8 +2,10 @@
 
 1 - O regime previsto no presente decreto-lei aplica-se aos procedimentos em curso de classificação de bens imóveis em que ainda não tenha sido realizada a audiência prévia dos interessados.
 
-2 - Sem prejuízo do disposto no artigo 34.º, os procedimentos de classificação de bens imóveis em curso caducam se não for tomada a decisão final no prazo de um ano a partir da entrada em vigor do presente decreto-lei.
+2 - Sem prejuízo do disposto no artigo 34.º, o prazo para a conclusão dos procedimentos de classificação em curso abrangidos pelo número anterior, quando esteja em causa a classificação de bem imóvel de interesse nacional ou de interesse público, é prorrogado até 31 de Dezembro de 2012.
 
-3 - O prazo referido no número anterior pode ser prorrogado nos termos do artigo 19.º
+3 - Os procedimentos de classificação a que se refere o número anterior caducam, se não for tomada decisão final até à data referida.
 
 4 - O IGESPAR, I. P., e a direcção regional de cultura territorialmente competente divulgam nas respectivas páginas electrónicas os bens imóveis em vias de classificação na data de entrada em vigor do presente decreto-lei.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 115/2011 - Diário da República n.º 232/2011, Série I de 2011-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2011-145271), em vigor a partir de 2011-12-06

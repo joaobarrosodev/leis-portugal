@@ -187,3 +187,5 @@
 [Artigo 78.º — Bens imóveis em vias de classificação](artigo-0078.md)
 
 [Artigo 79.º — Entrada em vigor](artigo-0079.md)
+
+[Assinatura](assinatura.md)
