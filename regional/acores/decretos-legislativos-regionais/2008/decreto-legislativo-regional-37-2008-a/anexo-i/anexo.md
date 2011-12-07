@@ -146,4 +146,6 @@ Município da Calheta
 
 (ver documento original)
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 34/2011/A - Diário da República n.º 233/2011, Série I de 2011-12-06](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/34-2011-145251), em vigor a partir de 2011-12-07
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 20/2011/A - Diário da República n.º 118/2011, Série I de 2011-06-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2011-670275), em vigor a partir de 2011-06-22
