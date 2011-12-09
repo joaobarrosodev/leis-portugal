@@ -1,6 +1,6 @@
 ###### Artigo 25.º
 
-1. A Comissão é assistida pelo Comité Permanente das Sementes e Propágulos Agrícolas, Hortícolas e Florestais, instituído pelo artigo 1.º da Decisão 66/399/CEE do Conselho ([^7^](http://publications.europa.eu/resource/cellar/d9ad6271-cde6-4c9e-9eac-9f0532135497.0018.03/DOC_1#E0007)).
+1. A Comissão é assistida pelo Comité Permanente das Sementes e Propágulos Agrícolas, Hortícolas e Florestais, instituído pelo artigo 1.º da Decisão 66/399/CEE do Conselho ([^7^](http://publications.europa.eu/resource/cellar/ab78f01a-ea59-436a-b925-4939430540a8.0018.03/DOC_1#E0007)).
 
 2. Sempre que se faça referência ao presente número, são aplicáveis os artigos 4.º e 7.º
 
