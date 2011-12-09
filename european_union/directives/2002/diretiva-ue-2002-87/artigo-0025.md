@@ -14,4 +14,4 @@ A Directiva 92/96/CEE é alterada do seguinte modo:
 
 — eventualmente, a outras autoridades públicas competentes para a supervisão dos sistemas de pagamento,
 
-informaÁıes destinadas ao exercício das suas funÁçães, nem impede essas autoridades ou organismos de comunicar às autoridades competentes as informações de que necessitem para efeitos de aplicação do n.º 4. As informações recebidas neste contexto ficam sujeitas ao sigilo profissional a que se refere o presente artigo.».
+informações destinadas ao exercício das suas funções, nem impede essas autoridades ou organismos de comunicar às autoridades competentes as informações de que necessitem para efeitos de aplicação do n.º 4. As informações recebidas neste contexto ficam sujeitas ao sigilo profissional a que se refere o presente artigo.».

@@ -8,7 +8,15 @@ b) Ao n.º 17 do artigo 2.º, a fim de estabelecer os procedimentos ou especific
 
 c) Ao n.º 5 do artigo 3.º, a fim de especificar os parâmetros alternativos para a identificação de conglomerados financeiros;
 
+d) Ao artigo 6.º, n.º 2, a fim de assegurar um modelo uniforme (com instruções), determinar a frequência e, se for caso disso, as datas para comunicação.
+
 É delegado na Comissão o poder de adoptar as normas técnicas de regulamentação a que se refereo primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010, do Regulamento (UE) n.º 1094/2010 e do Regulamento (UE) n.º 1095/2010.
+
+1-A. A fim de assegurar uma aplicação coerente dos artigos 2.º, 7.º e 8.º e do anexo II, as ESAs, através do Comité Conjunto, elaboram projectos de normas técnicas de regulamentação destinadas a estabelecer uma formulação mais precisa das definições constantes do artigo 2.º e a coordenar as disposições aprovadas nos termos dos artigos 7.º e 8.º e do anexo II.
+
+O Comité Conjunto apresenta à Comissão esses projectos de normas técnicas de regulamentação até 1 de Janeiro de 2015.
+
+É delegado na Comissão o poder de adoptar as normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010, do Regulamento (UE) n.º 1094/2010 e do Regulamento (UE) n.º 1095/2010, respectivamente.
 
 2. A fim de assegurar condições uniformes de aplicação da presente directiva, as ESAs podem, nos termos do artigo 56.º do Regulamento (UE) n.º 1093/2010, do Regulamento (UE) n.º 1094/2010, e do Regulamento (UE) n.º 1095/2010, elaborar projectos de normas técnicas de execução no que respeita:
 
@@ -19,3 +27,5 @@ b) Ao n.º 2 do artigo 7.º, a fim de assegurar condições uniformes de aplica�
 c) Ao n.º 2 do artigo 8.º, a fim de assegurar condições uniformes de aplicação dos procedimentos de inclusão dos elementos que se enquadram no âmbito da definição de «operações intragrupo» na supervisão a que se refere o terceiro parágrafo daquele número.
 
 É atribuída à Comissão competência para adoptar as normas técnicas de execução a que se referem as alíneas a), b) e c) do primeiro parágrafo, nos termos do artigo 15.º do Regulamento (UE) n.º 1093/2010, do Regulamento (UE) n.º 1094/2010 e do Regulamento (UE) n.º 1095/2010.
+
+3. No prazo de dois anos a contar da adopção de normas técnicas de execução nos termos do n.º 2, alínea a), os Estados-Membros devem exigir um modelo uniforme e determinar a frequência e as datas de comunicação dos cálculos referidos no presente artigo.

@@ -10,7 +10,7 @@ a) O ponto 9 passa a ter a seguinte redacção:
 
 b) Os pontos 21 e 22 passam a ter a seguinte redacção:
 
-«21. “Companhia financeira”: uma instituição financeira cujas filiais são exclusiva ou principalmente instituições de crédito ou instituições financeiras, sendo pelo menos uma destas filiais uma instituição de crédito, e que não é uma companhia financeira mista na acepção da Directiva 2002/87/CE do Parlamento Europeu e do Conselho, de 16 de Dezembro de 2002, relativa à supervisão complementar de instituições de crédito, empresas de seguros e empresas de investimento de um conglomerado financeiro ([^35^](http://publications.europa.eu/resource/cellar/d1e12de7-f22b-44b3-9c17-dac67efd4167.0018.03/DOC_1#E0035)).
+«21. “Companhia financeira”: uma instituição financeira cujas filiais são exclusiva ou principalmente instituições de crédito ou instituições financeiras, sendo pelo menos uma destas filiais uma instituição de crédito, e que não é uma companhia financeira mista na acepção da Directiva 2002/87/CE do Parlamento Europeu e do Conselho, de 16 de Dezembro de 2002, relativa à supervisão complementar de instituições de crédito, empresas de seguros e empresas de investimento de um conglomerado financeiro ([^43^](http://publications.europa.eu/resource/cellar/f68e34d5-1554-42a6-9d4a-8252167defd3.0018.03/DOC_1#E0043)).
 
 22. “Companhia mista”: uma empresa-mãe que não é uma companhia financeira ou uma instituição de crédito ou uma companhia financeira mista na acepção da Directiva 2002/87/CE, sendo pelo menos uma das filiais uma instituição de crédito.
 
@@ -42,7 +42,7 @@ a) No primeiro parágrafo, os pontos 12 e 13 são substituídos pelo seguinte te
 
 15. As participações na acepção do ponto 9 do artigo 1.º detidas por uma instituição de crédito em:
 
-— empresas de seguros na acepção do artigo 6.º da Directiva 73/239/CEE, do artigo 6.º da Directiva 79/267/CEE ou da alínea b) do artigo 1.º da Directiva 98/78/CE do Parlamento Europeu e do Conselho ([^36^](http://publications.europa.eu/resource/cellar/d1e12de7-f22b-44b3-9c17-dac67efd4167.0018.03/DOC_1#E0036)),
+— empresas de seguros na acepção do artigo 6.º da Directiva 73/239/CEE, do artigo 6.º da Directiva 79/267/CEE ou da alínea b) do artigo 1.º da Directiva 98/78/CE do Parlamento Europeu e do Conselho ([^44^](http://publications.europa.eu/resource/cellar/f68e34d5-1554-42a6-9d4a-8252167defd3.0018.03/DOC_1#E0044)),
 
 — empresas de resseguros na acepção da alínea c) do artigo 1.º da Directiva 98/78/CE,
 
@@ -66,7 +66,7 @@ A presente disposição é válida para o conjunto das regras prudenciais harmon
 
 5. O n.º 3 do artigo 51.º passa a ter a seguinte redacção:
 
-«3. Os Estados-Membros podem não aplicar os limites fixados nos n.^os^ 1 e 2 às participaÁıes em empresas de seguros, tal como definidas nas Directivas 73/239/CEE e 79/267/CEE, ou em empresas de resseguros, tal como definidas na Directiva 98/78/CE.».
+«3. Os Estados-Membros podem não aplicar os limites fixados nos n.^os^ 1 e 2 às participações em empresas de seguros, tal como definidas nas Directivas 73/239/CEE e 79/267/CEE, ou em empresas de resseguros, tal como definidas na Directiva 98/78/CE.».
 
 6. No n.º 2 do artigo 52.º, a última frase passa a ter a seguinte redacção:
 

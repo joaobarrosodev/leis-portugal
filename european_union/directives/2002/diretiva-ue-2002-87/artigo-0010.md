@@ -10,9 +10,9 @@ b) Quando um conglomerado financeiro não for liderado por uma entidade regulame
 
 i) quando a empresa-mãe de uma entidade regulamentada for uma companhia financeira mista, a função de coordenador é desempenhada pela autoridade competente que autorizou essa entidade regulamentada ao abrigo das regras sectoriais em causa,
 
-ii) quando várias entidades regulamentadas sediadas na Comunidade tiverem como empresa-mãe a mesma companhia financeira mista e uma dessas entidades regulamentadas tiver sido autorizada no Estado-Membro em que a companhia financeira mista tem a sua sede, a função de coordenador é desempenhada pela autoridade competente do Estado-Membro que autorizou a referida entidade regulamentada.
+ii) quando pelo menos duas entidades regulamentadas com sede estatutária na União tiverem como empresa-mãe a mesma companhia financeira mista e uma dessas entidades tiver sido autorizada no Estado-Membro em que a companhia financeira mista tem a sua sede, a função de coordenador é exercida pela autoridade competente do Estado-Membro que autorizou a referida entidade regulamentada.
 
-iii) quando várias entidades regulamentadas sediadas na Comunidade tiverem como empresa-mãe a mesma companhia financeira mista e que nenhuma dessas entidades regulamentadas tiver sido autorizada no Estado-Membro em que a companhia financeira mista tem a sua sede, a função de coordenador é desempenhada pela autoridade competente que autorizou a entidade regulamentada com o total do balanço mais elevado do sector financeiro mais importante,
+iii) quando pelo menos duas entidades regulamentadas com sede estatutária na União tiverem como empresa-mãe a mesma companhia financeira mista e nenhuma dessas entidades tiver sido autorizada no Estado-Membro em que a companhia financeira mista tem a sua sede, a função de coordenador é exercida pela autoridade competente que autorizou a entidade regulamentada com o total do balanço mais elevado do sector financeiro mais importante;
 
 iv) quando o conglomerado financeiro for um grupo sem uma empresa-mãe, ou em qualquer outro caso, a função de coordenador é desempenhada pela autoridade competente que autorizou a entidade regulamentada com o total do balanço mais elevado do sector financeiro mais importante.
 

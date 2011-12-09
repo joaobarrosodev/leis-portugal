@@ -4,7 +4,7 @@
 
 Esta cooperação deve assegurar, no mínimo, a recolha e troca de informações relativas aos seguintes domínios:
 
-a) Identificação da estrutura do grupo, de todas as entidades importantes do conglomerado financeiro e das autoridades competentes das entidades regulamentadas do grupo;
+a) Identificação da estrutura jurídica e da estrutura organizativa e de governação do grupo, incluindo todas as entidades regulamentadas, filiais não regulamentadas e sucursais importantes que fazem parte do conglomerado financeiro, dos detentores de participações qualificadas ao nível da empresa-mãe do topo e das autoridades competentes das entidades regulamentadas do grupo;
 
 b) Política estratégica do conglomerado financeiro;
 
@@ -20,7 +20,7 @@ g) Dificuldades enfrentadas pelas entidades regulamentadas, ou por outras entida
 
 h) Sanções importantes e outras medidas excepcionais tomadas pelas autoridades competentes ao abrigo das regras sectoriais ou das disposições da presente directiva.
 
-As autoridades competentes podem trocar aquelas informações com as seguintes autoridades, sempre que tal seja necessário para o exercício das respectivas funções relativas a entidades regulamentadas de um conglomerado financeiro, de acordo com as regras sectoriais: bancos centrais, Sistema Europeu de Bancos Centrais, Banco Central Europeu e Comité Europeu do Risco Sistémico, nos termos do artigo 15.º do Regulamento (UE) n.º 1092/2010 do Parlamento Europeu e do Conselho, de 24 de Novembro de 2010, relativo à supervisão macroprudencial do sistema financeiro da União Europeia e que cria o Comité Europeu do Risco Sistémico ([^20^](http://publications.europa.eu/resource/cellar/d1e12de7-f22b-44b3-9c17-dac67efd4167.0018.03/DOC_1#E0020)).
+As autoridades competentes podem trocar aquelas informações com as seguintes autoridades, sempre que tal seja necessário para o exercício das respectivas funções relativas a entidades regulamentadas de um conglomerado financeiro, de acordo com as regras sectoriais: bancos centrais, Sistema Europeu de Bancos Centrais, Banco Central Europeu e Comité Europeu do Risco Sistémico, nos termos do artigo 15.º do Regulamento (UE) n.º 1092/2010 do Parlamento Europeu e do Conselho, de 24 de Novembro de 2010, relativo à supervisão macroprudencial do sistema financeiro da União Europeia e que cria o Comité Europeu do Risco Sistémico ([^28^](http://publications.europa.eu/resource/cellar/f68e34d5-1554-42a6-9d4a-8252167defd3.0018.03/DOC_1#E0028)).
 
 2. Sem prejuízo das respectivas responsabilidades, definidas nos termos das regras sectoriais, as autoridades competentes interessadas consultam-se mutuamente antes de tomarem uma decisão sobre os assuntos a seguir referidos, sempre que essas decisões sejam relevantes para as funções de supervisão exercidas pelas outras autoridades competentes:
 

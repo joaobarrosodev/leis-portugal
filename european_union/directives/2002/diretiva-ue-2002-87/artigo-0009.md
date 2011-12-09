@@ -18,6 +18,12 @@ a) Mecanismos adequados referentes à adequação de fundos próprios que permit
 
 b) Procedimentos de prestação de informações e contabilísticos sólidos que lhes permitam identificar, medir, acompanhar e controlar as operações intragrupo e as concentrações de riscos.
 
-4. Os Estados-Membros tomam medidas para que, nas empresas incluídas no âmbito da supervisão complementar em aplicação do artigo 5.º, existam mecanismos de controlo interno adequados para a produção de quaisquer dados e informações pertinentes para a supervisão complementar.
+4. Os Estados-Membros devem assegurar que, nas empresas incluídas no âmbito da supervisão complementar nos termos do artigo 5.º, existam mecanismos de controlo interno adequados para a produção de quaisquer dados e informações relevantes para a supervisão complementar.
+
+Os Estados-Membros devem exigir que as entidades regulamentadas ao nível do conglomerado financeiro forneçam regularmente às respectivas autoridades competentes dados pormenorizados sobre a sua estrutura jurídica e a sua estrutura organizativa e de governação, incluindo todas as entidades regulamentadas, filiais não regulamentadas e sucursais importantes.
+
+Os Estados-Membros devem exigir que as entidades regulamentadas publiquem anualmente, a nível do conglomerado financeiro, expressamente ou por remissão para informações equivalentes, uma descrição da sua estrutura jurídica e da sua estrutura organizativa e de governação.
 
 5. Os processos e mecanismos a que se referem os n.^os^ 1 a 4 são objecto de supervisão porparte do coordenador.
+
+6. As autoridades competentes devem alinhar a aplicação da supervisão complementar dos mecanismos de controlo interno e dos processos de gestão do risco nos termos do presente artigo com os processos de supervisão previstos no artigo 124.º da Directiva 2006/48/CE e no artigo 248.º da Directiva 2009/138/CE. Para tal, as ESAs emitem, através do Comité Conjunto, orientações comuns destinadas a fazer convergir as práticas de supervisão no que respeita à aplicação da supervisão complementar dos mecanismos de controlo interno e dos processos de gestão do risco nos termos do presente artigo, bem como no que respeita à coerência com os processos de supervisão previstos no artigo 124.º da Directiva 2006/48/CE e no artigo 248.º da Directiva 2009/138/CE. Emitem igualmente orientações comuns específicas para a aplicação do presente artigo a participações do conglomerado financeiro nos casos em que as disposições nacionais em matéria de direito das sociedades obstem à aplicação do artigo 14.º, n.º 2, da presente directiva.

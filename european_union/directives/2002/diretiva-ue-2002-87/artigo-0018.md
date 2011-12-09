@@ -1,11 +1,1 @@
-###### Artigo 18.º — Empresas-mãe sediadas fora da Comunidade
-
-1. Sem prejuízo das regras sectoriais, nos casos em que se aplique o n.º 3 do artigo 5.º as autoridades competentes verificam se as entidades regulamentadas cuja empresa-mãe esteja sediada num país terceiro estão sujeitas, por parte da autoridade competente desse país terceiro, a uma supervisão equivalente à prevista na presente directiva quanto à supervisão complementar das entidades regulamentadas a que se refere o n.º 2 do artigo 5.º. A verificação é efectuada pela autoridade competente que seria o coordenador caso fossem aplicáveis os critérios enunciados no n.º 2 do artigo 10.º, a pedido da empresa-mãe ou de qualquer das entidades regulamentadas autorizadas na União, ou por iniciativa própria.
-
-A referida autoridade competente consulta as demais autoridades competentes relevantes e envida todos os esforços no sentido de cumprir todas as orientações aplicáveis preparadas pelo Comité Conjunto nos termos dos artigos 16.º e 56.º do Regulamento (UE) n.º 1093/2010, do Regulamento (UE) n.º 1094/2010 e do Regulamento (UE) n.º 1095/2010.
-
-1-A. Caso uma autoridade competente discorde da decisão tomada por outra autoridade competente relevante nos termos do presente número, aplica-se o artigo 19.º do Regulamento (UE) n.º 1093/2010, do Regulamento (UE) n.º 1094/2010 e do Regulamento (UE) n.º 1095/2010.
-
-2. Na ausência de uma supervisão equivalente tal como referida no n.º 1, os Estados-Membros aplicam às entidades regulamentadas, por analogia, as disposições sobre a supervisão complementar das entidades regulamentadas referidas no n.º 2 do artigo5.º Em alternativa, as autoridades competentes podem recorrer a um dos métodos previstos no n.º 3.
-
-3. Os Estados-Membros autorizam as suas autoridades competentes a aplicar outros métodos que garantam uma supervisão complementar adequada das entidades regulamentadas de um conglomerado financeiro. Estes métodos são aprovados pelo coordenador, depois de consultadas as demais autoridades competentes relevantes. As autoridades competentes podem exigir nomeadamente a constituição de uma companhia financeira mista sediada na Comunidade e aplicar às entidades regulamentadas do conglomerado financeiro liderado por esta companhia financeira as disposições da presente directiva. Estes métodos devem permitir igualmente a prossecução dos objectivos da supervisão complementar, tal como definidos na presente directiva, sendo notificados às demais autoridades competentes envolvidas e à Comissão.
+###### Artigo 18.º

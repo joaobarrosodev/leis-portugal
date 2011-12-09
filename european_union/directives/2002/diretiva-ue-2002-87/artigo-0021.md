@@ -2,10 +2,6 @@
 
 1. A Comissão é assistida por um Comité dos Conglomerados Financeiros, a seguir designado «comité».
 
-2. Sempre que se faça referência ao presente número, são aplicáveis os n.^os^ 1 a 4 do artigo 5.º-A e o artigo 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no seu artigo 8.º
-
-3. Até 31 de Dezembro de 2010 e, posteriormente, pelo menos de três em três anos, a Comissão avalia as disposições relativas às suas competências de execução e apresenta um relatório ao Parlamento Europeu e ao Conselho sobre o respectivo funcionamento. O relatório aprecia, nomeadamente, a necessidade de a Comissão propor alterações à presente directiva tendo em vista garantir uma delimitação correcta das competências de execução que lhe estão atribuídas. A conclusão quanto à necessidade ou desnecessidade de proceder a alterações deve ser justificada de forma pormenorizada. Se necessário, o relatório é acompanhado de uma proposta legislativa destinada a alterar as disposições relativas às competências de execução atribuídas à Comissão.
-
 4. As ESAs, por intermédio do Comité Conjunto, podem formular orientações gerais destinadas a avaliar em que medida os regimes de supervisão complementar das autoridades competentes de países terceiros são susceptíveis de atingir os objectivos da supervisão complementar, definidos na presente directiva, relativamente às entidades regulamentadas de um conglomerado financeiro cuja empresa-mãe esteja sediada num país terceiro. O Comité Conjunto procede à revisão dessas orientações e tem em conta todas as alterações à supervisão complementar efectuada pelas referidas autoridades competentes.
 
-5. Até 1 de Dezembro de 2011, a Comissão deve rever o artigo 20.º e apresentar propostas legislativas adequadas para permitir, no que se refere à presente directiva, a plena aplicação de actos delegados adoptados nos termos do artigo 290.º do TFUE e de actos de execução adoptados nos termos do artigo 291.º do TFUE. Sem prejuízo das medidas de execução já adoptadas, as competências conferidas à Comissão no artigo 21.º para adoptar medidas de execução que tenham subsistido após a entrada em vigor do Tratado de Lisboa deixam de ser aplicáveis a 1 de Dezembro de 2012.
+6. Os Estados-Membros informam o comité sobre os princípios que aplicam em matéria de supervisão das operações intragrupo e de concentração de riscos.

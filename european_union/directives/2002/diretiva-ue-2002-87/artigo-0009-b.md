@@ -1,0 +1,5 @@
+###### Artigo 9.º-B — Testes de esforço
+
+1. Os Estados-Membros podem requerer ao coordenador que assegure a realização de testes de esforço adequados e regulares dos conglomerados financeiros. Os Estados-Membros devem requerer às autoridades competentes relevantes que cooperem plenamente com o coordenador.
+
+2. Para efeitos de realização de testes de esforço a nível da União, as ESAs podem, através do Comité Conjunto e em cooperação com o Comité Europeu do Risco Sistémico, criado pelo Regulamento (UE) n.º 1092/2010 do Parlamento Europeu e do Conselho, de 24 de Novembro de 2010, relativo à supervisão macroprudencial do sistema financeiro na União Europeia ([^27^](http://publications.europa.eu/resource/cellar/f68e34d5-1554-42a6-9d4a-8252167defd3.0018.03/DOC_1#E0027)), desenvolver parâmetros suplementares que permitam apreender os riscos específicos associados com os conglomerados financeiros, nos termos do Regulamento (UE) n.º 1093/2010, do Regulamento (UE) n.º 1094/2010 e do Regulamento (UE) n.º 1095/2010. O coordenador comunica os resultados dos testes de esforço ao Comité Conjunto.

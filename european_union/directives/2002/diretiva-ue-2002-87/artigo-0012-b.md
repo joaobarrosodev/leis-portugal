@@ -1,0 +1,5 @@
+###### Artigo 12.º-B — Orientações comuns
+
+1. As ESAs, através do Comité Conjunto, desenvolvem orientações comuns relativas à forma como as avaliações baseadas no risco dos conglomerados financeiros devem ser realizadas pela autoridade competente. Essas orientações devem, em particular, assegurar que as avaliações baseadas no risco incluam instrumentos adequados para avaliar os riscos de grupo que se colocam aos conglomerados financeiros.
+
+2. As ESAs, através do Comité Conjunto, emitem orientações comuns destinadas a desenvolver práticas de supervisão que permitam que a supervisão complementar das companhias financeiras mistas complemente adequadamente a supervisão do grupo nos termos da Directiva 98/78/CE e da Directiva 2009/138/CE, ou, se for o caso, a supervisão consolidada nos termos da Directiva 2006/48/CE. As referidas orientações devem permitir que todos os riscos relevantes sejam incorporados na supervisão, eliminando simultaneamente potenciais duplicações, quer prudenciais quer em matéria de supervisão.

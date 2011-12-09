@@ -1,69 +1,73 @@
 ###### Artigo 2.º — Definições
 
-Para efeitos da presente directiva, entende-se por:
+Para efeitos da presente directiva entende-se por:
 
-1. «Instituição de crédito», uma instituição de crédito na acepção do segundo parágrafo do ponto 1 do artigo 1.º da Directiva 2000/12/CE.
+1) «Instituição de crédito», uma instituição de crédito na acepção do artigo 4.º, ponto 1, da Directiva 2006/48/CE;
 
-2. «Empresa de seguros», uma empresa de seguros na acepção do artigo 6.º da Directiva 73/239/CEE, do artigo 6.º da Directiva 79/267/CEE ou da alínea b) do artigo 1.º da Directiva 98/78/CE.
+2) «Empresa de seguros», uma empresa de seguros na acepção do artigo 13.º, pontos 1, 2 ou 3, da Directiva 2009/138/CE;
 
-3. «Empresa de investimento», uma empresa de investimento na acepção do n.º 2 do artigo 1.º da Directiva 93/22/CEE, incluindo as empresas referidas no n.º 4 do artigo 2.º da Directiva 93/6/CEE.
+3) «Empresa de investimento», uma empresa de investimento na acepção do artigo 4.º, n.º 1, ponto 1, da Directiva 2004/39/CE, incluindo as empresas referidas no artigo 3.º, n.º 1, alínea d), da Directiva 2006/49/CE do Parlamento Europeu e do Conselho, de 14 de Junho de 2006, relativa à adequação dos fundos próprios das empresas de investimento e das instituições de crédito ([^21^](http://publications.europa.eu/resource/cellar/f68e34d5-1554-42a6-9d4a-8252167defd3.0018.03/DOC_1#E0021)), ou uma sociedade cuja sede estatutária se situe num país terceiro e que necessitaria de autorização ao abrigo da Directiva 2004/39/CE caso a sua sede estatutária se situasse na União;
 
-4. «Entidade regulamentada», uma instituição de crédito, uma empresa de seguros ou uma empresa de investimento.
+4) «Entidade regulamentada», uma instituição de crédito, uma empresa de seguros ou de resseguros, uma empresa de investimento, uma sociedade de gestão de activos ou um gestor de fundos de investimento alternativos;
 
-5. «Sociedade de gestão de activos», uma sociedade de gestão na acepção do n.º 2 do artigo 1.ºA da Directiva 85/611/CEE do Conselho, de 20 de Dezembro de 1985, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento colectivo em valores mobiliários (OICVM) ([^14^](http://publications.europa.eu/resource/cellar/d1e12de7-f22b-44b3-9c17-dac67efd4167.0018.03/DOC_1#E0014)), bem como uma sociedade cuja sede social se situe fora da Comunidade e que necessitaria de autorização nos termos do n.º 1 do artigo 5.º da mesma directiva, caso a sede social se situasse no território da Comunidade.
+5) «Sociedade de gestão de activos», uma sociedade gestora na acepção do artigo 2.º, n.º 1, alínea b), da Directiva 2009/65/CE, ou uma sociedade cuja sede estatutária se situe num país terceiro e que necessitaria de autorização ao abrigo dessa directiva caso a sua sede estatutária se situasse na União;
 
-6. «Empresa de resseguros», uma empresa de resseguros na acepção da alínea c) do artigo 1.º da Directiva 98/78/CE.
+5-A) «Gestor de fundos de investimento alternativos», um gestor de fundos de investimento alternativos na acepção do artigo 4.º, n.º 1, alíneas b), l) ou a-B), da Directiva 2011/61/UE, ou uma sociedade cuja sede estatutária se situe num país terceiro e que necessitaria de autorização nos termos dessa directiva caso a sua sede estatutária se situasse na União;
 
-7. «Regras sectoriais», a legislação comunitária relativa à supervisão prudencial das entidades regulamentadas estabelecida nomeadamente nas Directivas 73/239/CEE, 79/267/CEE, 98/78/CE, 93/6/CEE, 93/22/CEE e 2000/12/CE.
+6) «Empresa de resseguros», uma empresa de resseguros na acepção do artigo 13.º, pontos 4, 5 ou 6, da Directiva 2009/138/CE, ou uma entidade instrumental na acepção do artigo 13.º, ponto 26, da Directiva 2009/138/CE;
 
-8. «Sector financeiro», o sector composto por uma ou mais das seguintes entidades:
+7) «Regras sectoriais», a legislação da União relativa à supervisão prudencial das entidades regulamentadas, em especial as Directivas 2004/39/CE, 2006/48/CE, 2006/49/CE e 2009/138/CE;
 
-a) Instituições de crédito, instituições financeiras ou empresas de serviços bancários auxiliares na acepção dos pontos 5 e 23 do artigo 1.º da Directiva 2000/12/CE (sector bancário);
+8) «Sector financeiro», o sector composto por uma ou mais das seguintes entidades:
 
-b) Empresas de seguros, empresas de resseguros ou sociedades gestoras de participações no sector dos seguros na acepção da alínea i) do artigo 1.º da Directiva 98/78/CE (sector dos seguros);
+a) Instituições de crédito, instituições financeiras ou empresas de serviços auxiliares na acepção do artigo 4.º, pontos 1, 5 ou 21, da Directiva 2006/48/CE (a seguir colectivamente designadas “sector bancário»);
 
-c) Empresas de investimento ou instituições financeiras na acepção do ponto 7 do artigo 2.º da Directiva 93/6/CEE (sector dos serviços de investimento);
+b) Empresas de seguros, empresas de resseguros ou sociedades gestoras de participações no sector dos seguros na acepção do artigo 13.º, pontos 1, 2, 4 ou 5, ou do artigo 212.º, n.º 1, alínea f), da Directiva 2009/138/CE (a seguir colectivamente designadas «sector dos seguros»);
 
-d) Companhias financeiras mistas.
+c) Empresas de investimento na acepção do artigo 3.º, n.º 1, alínea b), da Directiva 2006/49/CE (a seguir colectivamente designadas «sector dos serviços de investimento»);
 
-9. «Empresa-mãe», uma empresa-mãe na acepção do artigo 1.º da sétima Directiva 83/349/CEE do Conselho, de 13 de Junho de 1983, relativa às contas consolidadas ([^15^](http://publications.europa.eu/resource/cellar/d1e12de7-f22b-44b3-9c17-dac67efd4167.0018.03/DOC_1#E0015)), e qualquer empresa que, no parecer das autoridades competentes, exerça efectivamente uma influência dominante sobre outra empresa.
+9) «Empresa-mãe», uma empresa-mãe na acepção do artigo 1.º da Sétima Directiva 83/349/CEE do Conselho, de 13 de Junho de 1983, relativa às contas consolidadas ([^22^](http://publications.europa.eu/resource/cellar/f68e34d5-1554-42a6-9d4a-8252167defd3.0018.03/DOC_1#E0022)), ou qualquer empresa que, no parecer das autoridades competentes, exerça efectivamente uma influência dominante sobre outra empresa;
 
-10. «Empresa filial», uma empresa filial na acepção do artigo 1.º da Directiva 83/349/CEE e qualquer empresa sobre a qual, no parecer das autoridades competentes, é efectivamente exercida uma influência dominante por uma empresa-mãe; todas as filiais de filiais devem ser igualmente consideradas filiais da empresa-mãe.
+10) «Empresa filial», uma empresa filial na acepção do artigo 1.º da Directiva 83/349/CEE ou qualquer empresa sobre a qual, no parecer das autoridades competentes, é efectivamente exercida uma influência dominante por uma empresa-mãe, ou todas as filiais dessas empresas filiais;
 
-11. «Participação», uma participação na acepção do primeiro período do artigo 17.º da quarta Directiva 78/660/CEE do Conselho, de 25 de Julho de 1978, relativa às contas anuais de certas formas de sociedades ([^16^](http://publications.europa.eu/resource/cellar/d1e12de7-f22b-44b3-9c17-dac67efd4167.0018.03/DOC_1#E0016)), ou o facto de deter, directa ou indirectamente, 20 % ou mais dos direitos de voto ou do capital de uma empresa.
+11) «Participação», uma participação na acepção do artigo 17.º, primeiro período, da Quarta Directiva 78/660/CEE do Conselho, de 25 de Julho de 1978, relativa às contas anuais de certas formas de sociedades ([^23^](http://publications.europa.eu/resource/cellar/f68e34d5-1554-42a6-9d4a-8252167defd3.0018.03/DOC_1#E0023)), ou o facto de deter, directa ou indirectamente, 20 % ou mais dos direitos de voto ou do capital de uma empresa;
 
-12. «Grupo», um grupo de empresas constituído por uma empresa-mãe, pelas suas filiais e pelas entidades em que a empresa-mãe e as suas filiais detenham uma participação, bem como pelas empresas ligadas entre si por uma relação na acepção do n.º 1 do artigo 12.º da Directiva 83/349/CEE.
+12) «Grupo», um grupo de empresas constituído por uma empresa-mãe, pelas suas filiais e pelas entidades em que a empresa-mãe e as suas filiais detenham uma participação, ou empresas ligadas entre si por uma relação na acepção do artigo 12.º, n.º 1, da Directiva 83/349/CEE, incluindo qualquer subgrupo das mesmas;
 
-13. «Relação estreita», uma relação em que duas ou mais pessoas singulares ou colectivas se encontrem ligadas através de:
+12-A) «Controlo», a relação entre uma empresa-mãe e uma empresa filial na acepção do artigo 1.º da Directiva 83/349/CEE, ou uma relação da mesma natureza entre qualquer pessoa singular ou colectiva e uma empresa;
 
-a) Uma participação, ou seja, o facto de deter, directamente ou através de uma relação de controlo, 20 % ou mais dos direitos de voto ou do capital de uma empresa; ou
+13) «Relação estreita», uma situação em que duas ou mais pessoas singulares ou colectivas se encontrem ligadas através de uma relação de controlo ou de uma participação, ou uma situação em que duas ou mais pessoas singulares ou colectivas se encontrem ligadas de modo duradouro a uma mesma pessoa através de uma relação de controlo;
 
-b) Uma relação de controlo, ou seja, a relação existente entre uma empresa-mãe e uma filial, tal como prevista nos n.^os^ 1 e 2 do artigo 1.º da Directiva 83/349/CEE, ou uma relação da mesma natureza entre qualquer pessoa singular ou colectiva e uma empresa; considera-se que a filial de uma filial é igualmente filial da empresa-mãe de que ambas dependem.
+14) «Conglomerado financeiro», um grupo ou subgrupo, liderado por uma entidade regulamentada ou em que pelo menos uma das filiais desse grupo ou subgrupo seja uma entidade regulamentada, que satisfaz as seguintes condições:
 
-14. «Conglomerado financeiro», um grupo que satisfaz, sob reserva do disposto no artigo 3.º, as seguintes condições:
+a) Se o grupo ou subgrupo é liderado por uma entidade regulamentada:
 
-a) O grupo é liderado por uma entidade regulamentada na acepção do artigo 1.º ou, pelo menos, uma das filiais do grupo é uma entidade regulamentada na acepção do artigo 1.º;
+i) esta ser uma empresa-mãe de uma entidade do sector financeiro, uma entidade que detém uma participação numa entidade do sector financeiro ou uma entidade ligada a uma entidade do sector financeiro por uma relação na acepção do artigo 12.º, n.º 1, da Directiva 83/349/CEE,
 
-b) Quando o grupo é liderado por uma entidade regulamentada na acepção do artigo 1.º, esta é uma empresa-mãe de uma entidade do sector financeiro, uma entidade que detém uma participação numa entidade do sector financeiro ou uma entidade ligada a uma entidade do sector financeiro por uma relação na acepção do n.º 1 do artigo 12.º da Directiva 83/349/CEE;
+ii) pelo menos uma das entidades do grupo ou subgrupo pertencer ao sector dos seguros e pelo menos uma ao sector bancário ou ao sector dos serviços de investimento, e
 
-c) Nos casos em que o grupo não é liderado por uma entidade regulamentada na acepção do artigo 1.º, quando as actividades do grupo decorrem principalmente no sector financeiro na acepção do n.º 1 do artigo 3.º;
+iii) as actividades consolidadas ou agregadas das entidades do grupo ou subgrupo no sector dos seguros e das entidades no sector bancário e dos serviços de investimento serem ambas significativas na acepção do artigo 3.º, n.^os^ 2 ou 3, da presente directiva; ou
 
-d) Pelo menos uma das entidades do grupo pertence ao sector dos seguros e pelo menos uma ao sector bancário ou ao sector dos serviços de investimento;
+b) Se o grupo ou subgrupo não é liderado por uma entidade regulamentada:
 
-e) As actividades consolidadas e/ou agregadas das entidades do grupo no sector dos seguros e as actividades consolidadas e/ou agregadas das entidades no sector bancário e dos serviços de investimento são ambas significativas na acepção do n.º 2 ou do n.º 3 do artigo 3.º;
+i) as actividades do grupo ou subgrupo decorrerem principalmente no sector financeiro na acepção do artigo 3.º, n.º 1, da presente directiva,
 
-15. «Companhia financeira mista», uma empresa-mãe, que não é uma entidade regulamentada, a qual em conjunto com as suas filiais, de que pelo menos uma é uma entidade regulamentada sediada na Comunidade, e com quaisquer outras entidades, constitui um conglomerado financeiro.
+ii) pelo menos uma das entidades do grupo ou subgrupo pertencer ao sector dos seguros e pelo menos uma ao sector bancário ou ao sector dos serviços de investimento, e
 
-16. «Autoridades competentes», as autoridades nacionais dos Estados-Membros dotadas dos poderes legais ou regulamentares para supervisionar as instituições de crédito, e/ou as empresas de seguros, e/ou as empresas de investimento, quer individualmente, quer a nível do grupo.
+iii) as actividades consolidadas ou agregadas das entidades do grupo ou subgrupo no sector dos seguros e das entidades no sector bancário e dos serviços de investimento serem ambas significativas na acepção do artigo 3.º, n.^os^ 2 ou 3, da presente directiva.
 
-17. «Autoridades competentes relevantes»
+15) «Companhia financeira mista», uma empresa-mãe que não seja uma entidade regulamentada, a qual, em conjunto com as suas filiais – em que pelo menos uma deve ser uma entidade regulamentada com sede estatutária na União – e outras entidades, constitui um conglomerado financeiro;
 
-a) As autoridades competentes dos Estados-Membros responsáveis pela supervisão sectorial a nível do grupo de qualquer das entidades regulamentadas de um conglomerado financeiro;
+16) «Autoridades competentes», as autoridades nacionais dos Estados-Membros dotadas dos poderes legais ou regulamentares para supervisionar as instituições de crédito, as empresas de seguros e de resseguros, as empresas de investimento, as sociedades de gestão de activos e os gestores de fundos de investimento alternativos, quer individualmente, quer a nível do grupo;
 
-b) O coordenador nomeado em conformidade com o artigo 10.º, se for diferente das autoridades referidas na alínea a);
+17) «Autoridades competentes relevantes»:
 
-c) Outras autoridades competentes interessadas, consideradas relevantes na opinião das autoridades referidas nas alíneas a) e b); essa opinião deve ter especialmente em conta a quota de mercado das entidades regulamentadas do conglomerado financeiro noutros Estados-Membros, em particular se for superior a 5 %, e a importância que qualquer entidade regulamentada de outro Estado-Membro possa ter nesse conglomerado.
+a) As autoridades competentes dos Estados-Membros responsáveis pela supervisão sectorial a nível do grupo de qualquer das entidades regulamentadas de um conglomerado financeiro, em particular da empresa-mãe no topo de um sector;
 
-18. «Operações intragrupo», todas as operações em que as entidades regulamentadas pertencentes a um conglomerado financeiro recorrem directa ou indirectamente a outras empresas do mesmo grupo ou a qualquer pessoa singular ou colectiva ligada às empresas pertencentes a esse grupo por «relações estreitas» para cumprimento de uma obrigação, contratual ou não, e a título oneroso ou não.
+b) O coordenador nomeado nos termos do artigo 10.º, se for diferente das autoridades referidas na alínea a);
 
-19. «Concentração de riscos», qualquer exposição a riscos que implique eventuais perdas a suportar pelas entidades de um conglomerado financeiro, desde que essa exposição seja suficientemente elevada para pôr em perigo a solvência ou a situação financeira geral das entidades regulamentadas do conglomerado financeiro; essa exposição pode resultar de riscos de contraparte/de crédito, de investimento, de seguro, de mercado ou de outros riscos ou de uma combinação ou interacção destes riscos.
+c) Se for caso disso, outras autoridades competentes consideradas relevantes na opinião das autoridades referidas nas alíneas a) e b);
+
+18) «Operações intragrupo», todas as operações em que as entidades regulamentadas de um conglomerado financeiro recorrem directa ou indirectamente a outras empresas do mesmo grupo ou a uma pessoa singular ou colectiva ligada às empresas desse grupo por relações estreitas para cumprimento de uma obrigação, contratual ou não, e a título oneroso ou gratuito;
+
+19) «Concentração de riscos», qualquer exposição a riscos que implique eventuais perdas suficientemente elevadas para ameaçar a solvência ou a situação financeira em geral das entidades regulamentadas de um conglomerado financeiro quer essas exposições resultem de risco de contraparte/risco de crédito, risco de investimento, risco de seguro, risco de mercado ou de outros riscos, ou de uma combinação ou interacção desses riscos.
