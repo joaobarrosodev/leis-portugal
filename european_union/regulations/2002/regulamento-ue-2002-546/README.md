@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2002-03-28 | Regulamento (CE) n.° 546/2002 do Conselho, de 25 de Março de 2002 |
 | 2004-05-01 | REGULAMENTO (CE) N. o 1782/2003 e mais 1 ato |
+| 2011-12-11 | leis-portugal (ato por identificar) |
