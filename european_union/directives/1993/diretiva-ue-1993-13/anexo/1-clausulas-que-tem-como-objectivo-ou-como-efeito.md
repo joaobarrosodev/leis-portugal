@@ -1,6 +1,4 @@
-## ANEXO
-
-CLÁUSULAS PREVISTAS NO No 3 DO ARTIGO 3o 1. Cláusulas que têm como objectivo ou como efeito:
+### 1. Cláusulas que têm como objectivo ou como efeito:
 
 a) Excluir ou limitar a responsabilidade legal do profissional em caso de morte de um consumidor ou danos corporais que tenha sofrido em resultado de um acto ou de uma omissão desse profissional;
 
@@ -35,19 +33,3 @@ o) Obrigar o consumidor a cumprir todas as suas obrigações, mesmo que o profis
 p) Prever a possibilidade de cessão da posição contratual por parte do profissional, se esse facto for susceptível de originar uma diminuição das garantias para o consumidor, sem que este tenha dado o seu acordo;
 
 q) Suprimir ou entravar a possibilidade de intentar acções judiciais ou seguir outras vias de recurso, por parte do consumidor, nomeadamente obrigando-o a submeter-se exclusivamente a uma jurisdição de arbitragem não abrangida por disposições legais, limitando indevidamente os meios de prova à sua disposição ou impondo-lhe um ónus da prova que, nos termos do direito aplicável, caberia normalmente a outra parte contratante.
-
-2. Alcance das alíneas g), j) e l)
-
-a) A alínea g) não prejudica as cláusulas pelas quais o fornecedor de serviços financeiros se reserva o direito de extinguir unilateralmente e sem pré-aviso, no caso de razão válida, um contrato de duração indeterminada, desde que fique a cargo do profissional a obrigação de informar imediatamente dessa decisão a ou as outras partes contratantes.
-
-b) A alínea j) não prejudica as cláusulas segundo as quais o fornecedor de serviços financeiros se reserva o direito de alterar a taxa de juro devida pelo ou ao consumidor ou o montante de quaisquer outros encargos relativos a serviços financeiros sem qualquer pré-aviso em caso de razão válida, desde que seja atribuída ao profissional a obrigação de informar desse facto a ou as outras partes contratantes o mais rapidamente possível, e que estas sejam livres de rescindir imediatamente o contrato.
-
-A alínea j) ambém não prejudica as cláusulas segundo as quais o profissional se reserva o direito de alterar unilateralmente as condições de um contrato de duração indeterminada desde que seja atribuída ao profissional a obrigação de informar desse facto o consumidor com um pré-aviso razoável e que este tenha a liberdade de rescindir o contrato.
-
-c) As alíneas g), j) e l) não se aplicam:
-
-- às transacções relativas a valores mobiliários e produtos ou serviços cujo preço dependa das flutuações de uma taxa de mercado financeiro que o profissional não controla,
-
-- aos contratos de compra ou venda de divisas, de cheques de viagem ou de vales postais internacionais expressos em divisas.
-
-d) A alínea l) não prejudica as cláusulas de indexação de preços, desde que as mesmas sejam lícitas e o processo de variação do preço nelas esteja explicitamente descrito.

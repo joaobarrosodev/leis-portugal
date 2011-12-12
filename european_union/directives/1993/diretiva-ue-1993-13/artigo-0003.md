@@ -1,4 +1,4 @@
-###### Artigo 3o
+###### Artigo 3.º
 
 1. Uma cláusula contratual que não tenha sido objecto de negociação individual é considerada abusiva quando, a despeito da exigência de boa fé, der origem a um desequilíbrio significativo em detrimento do consumidor, entre os direitos e obrigações das partes decorrentes do contrato.
 

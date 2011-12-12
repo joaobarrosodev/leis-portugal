@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1993-04-21 | Directiva 93/13/CEE do Conselho, de 5 de Abril de 1993 |
+| 2011-12-12 | DIRECTIVA 2011/83/UE |

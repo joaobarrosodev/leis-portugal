@@ -1,4 +1,4 @@
-###### Artigo 6o
+###### Artigo 6.º
 
 1. Os Estados-membros estipularão que, nas condições fixadas pelos respectivos direitos nacionais, as cláusulas abusivas constantes de um contrato celebrado com um consumidor por um profissional não vinculem o consumidor e que o contrato continue a vincular as partes nos mesmos termos, se puder subsistir sem as cláusulas abusivas.
 

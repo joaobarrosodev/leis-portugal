@@ -1,4 +1,4 @@
-###### Artigo 1o
+###### Artigo 1.º
 
 1. A presente directiva tem por objectivo a aproximação das disposições legislativas, regulamentares e administrativas dos Estados-membros relativas às cláusulas abusivas em contratos celebrados entre profissionais e consumidores.
 

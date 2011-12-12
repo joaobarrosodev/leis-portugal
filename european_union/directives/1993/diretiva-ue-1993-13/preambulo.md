@@ -1,16 +1,16 @@
-**Directiva 93/13/CEE do Conselho, de 5 de Abril de 1993, relativa às cláusulas abusivas nos contratos celebrados com os consumidores** *Jornal Oficial nº L 095 de 21/04/1993 p. 0029 - 0034 Edição especial finlandesa: Capítulo 15 Fascículo 12 p. 0169 Edição especial sueca: Capítulo 15 Fascículo 12 p. 0169*
+de 5 de Abril de 1993
 
-DIRECTIVA 93/13/CEE DO CONSELHO de 5 de Abril de 1993 relativa às cláusulas abusivas nos contratos celebrados com os consumidores
+relativa às cláusulas abusivas nos contratos celebrados com os consumidores
 
 O CONSELHO DAS COMUNIDADES EUROPEIAS,
 
-Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 100oA,
+Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 100.º A,
 
-Tendo em conta a proposta da Comissão (1),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/58215d6f-381b-4ff1-8566-a32538137b22.0019.03/DOC_1#E0001)),
 
-Em cooperação com o Parlamento Europeu (2),
+Em cooperação com o Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/58215d6f-381b-4ff1-8566-a32538137b22.0019.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social (3),
+Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/58215d6f-381b-4ff1-8566-a32538137b22.0019.03/DOC_1#E0003)),
 
 Considerando que é necessário adoptar as medidas destinadas a estabelecer progressivamente o mercado interno durante um período que expira em 31 de Dezembro de 1992; que o mercado interno compreende um espaço sem fronteiras internas, no qual a livre circulação das marcadorias, das pessoas, dos serviços e dos capitais é assegurada;
 
@@ -26,9 +26,9 @@ Considerando que, para facilitar o estabelecimento do mercado interno e proteger
 
 Considerando que os vendedores de bens e os prestadores de serviços serão, assim, ajudados na sua actividade de venda de bens e de prestação de serviços, tanto no seu próprio país como no mercado interno; que a concorrência será assim estimulada, contribuindo para uma maior possibilidade de escolha dos cidadãos da Comunidade, enquanto consumidores;
 
-Considerando que os dois programas comunitários no domínio da política de informação e defesa dos consumidores (4) sublinham a importância de os consumidores serem pretegidos contra cláusulas contratuais abusivas; que esta protecção deve ser assegurada por disposições legislativas e regulamentares, quer harmonizadas a nível comunitário quer directamente adoptadas ao mesmo nível;
+Considerando que os dois programas comunitários no domínio da política de informação e defesa dos consumidores ([^4^](http://publications.europa.eu/resource/cellar/58215d6f-381b-4ff1-8566-a32538137b22.0019.03/DOC_1#E0004)) sublinham a importância de os consumidores serem pretegidos contra cláusulas contratuais abusivas; que esta protecção deve ser assegurada por disposições legislativas e regulamentares, quer harmonizadas a nível comunitário quer directamente adoptadas ao mesmo nível;
 
-Considerando que, de acordo com o princípio estabelecido nesses dois programas sob o título « Protecção dos interesses económicos dos consumidores », os adquirentes de bens ou de serviços devem ser protegidos contra abusos de poder dos vendedors ou dos prestatários, nomeadamente contra os contratos de adesão e contra a exclusão abusiva de direitos essenciais nos contratos;
+Considerando que, de acordo com o princípio estabelecido nesses dois programas sob o título «Protecção dos interesses económicos dos consumidores», os adquirentes de bens ou de serviços devem ser protegidos contra abusos de poder dos vendedors ou dos prestatários, nomeadamente contra os contratos de adesão e contra a exclusão abusiva de direitos essenciais nos contratos;
 
 Considerando que se pode obter uma protecção mais eficaz dos consumidores através da adopção de regras uniformes em matéria de cláusulas abusivas; que essas regras devem ser aplicáveis a todos os contratos celebrados entre um profissional e um consumidor; que, por conseguinte, são nomeadamente excluídos da presente directiva os contratos de trabalho, os contratos relativos aos direitos sucessórios, os contratos relativos ao estatuto familiar, bem como os contratos relativos à constituição e aos estatutos das sociedades;
 
@@ -36,7 +36,7 @@ Considerando que o consumidor deve beneficiar da mesma protecção, tanto para u
 
 Considerando no entanto que, na actual situação das legislações nacionais, apenas se poderá prever uma harmonização parcial; que, nomeadamente, apenas as cláusulas contratuais que não tenham sido sujeitas a negociações individuais são visadas pela presente directiva; que há que deixar aos Estados-membros a possibilidade de, no respeito pelo Tratado CEE, assegurarem um nível de protecção mais elevado do consumidor através de disposições nacionais mais rigorosas do que as da presente directiva;
 
-Considerando que se parte do princípio de que as disposições legislativas ou regulamentares dos Estados-membros que estabelecem, directa ou indirectamente, as cláusulas contratuais com os consumidores não contêm cláusulas abusivas; que, consequentemente, se revela desnecessário submeter ao disposto na presente directiva as cláusulas que reflectem as disposições legislativas ou regulamentares imperativas bem como os princípios ou as disposições de convenções internacionais de que são parte os Estados-membros da Comunidade; que, neste contexto, a expressão « disposições legislativas ou regulamentares imperativas » que consta do no 2 do artigo 1o abrange igualmente as normas aplicáveis por lei às partes contratantes quando não tiverem sido acordadas quaisquer outras disposições;
+Considerando que se parte do princípio de que as disposições legislativas ou regulamentares dos Estados-membros que estabelecem, directa ou indirectamente, as cláusulas contratuais com os consumidores não contêm cláusulas abusivas; que, consequentemente, se revela desnecessário submeter ao disposto na presente directiva as cláusulas que reflectem as disposições legislativas ou regulamentares imperativas bem como os princípios ou as disposições de convenções internacionais de que são parte os Estados-membros da Comunidade; que, neste contexto, a expressão «disposições legislativas ou regulamentares imperativas» que consta do n.º 2 do artigo 1.º abrange igualmente as normas aplicáveis por lei às partes contratantes quando não tiverem sido acordadas quaisquer outras disposições;
 
 Considerando, contudo, que os Estados-membros devem providenciar para que tais cláusulas abusivas não figurem nos contratos, nomeadamente por a presente directiva se aplicar igualmente às actividades profissionais de carácter público;
 
@@ -48,7 +48,7 @@ Considerando que, pare efeitos da presente directiva, a lista das cláusulas con
 
 Considerando que a natureza dos bens ou serviços deverá influir na apreciação do carácter abusivo das cláusulas contratuais;
 
-Considerando que, para efeitos da presente directiva, a apreciação do carácter abusivo de uma cláusula não deve incidir sobre cláusulas que descrevam o objecto principal do contrato ou a relação qualidade/preço do fornecimento ou de prestação; que o objecto principal do contrato e a relação qualidade/preço podem todavia ser considerados na apreciação do carácter abusivo de outras cláusulas; que desse facto decorre, inter alia, que, no caso de contratos de seguros, as cláusulas que definem ou delimitam claramente o risco segurado e o compromisso do segurador não são objecto de tal apreciação desde que essas limitações sejam tidas em conta no cálculo do prémio a pagar pelo consumidor;
+Considerando que, para efeitos da presente directiva, a apreciação do carácter abusivo de uma cláusula não deve incidir sobre cláusulas que descrevam o objecto principal do contrato ou a relação qualidade/preço do fornecimento ou de prestação; que o objecto principal do contrato e a relação qualidade/preço podem todavia ser considerados na apreciação do carácter abusivo de outras cláusulas; que desse facto decorre, *inter alia*, que, no caso de contratos de seguros, as cláusulas que definem ou delimitam claramente o risco segurado e o compromisso do segurador não são objecto de tal apreciação desde que essas limitações sejam tidas em conta no cálculo do prémio a pagar pelo consumidor;
 
 Considerando que os contratos devem ser redigidos em termos claros e compreensíveis, que o consumidor deve efectivamente ter a oportunidade de tomar conhecimento de todas as cláusulas e que, em caso de dúvida, deve prevalecer a interpretação mais favorável ao consumidor;
 

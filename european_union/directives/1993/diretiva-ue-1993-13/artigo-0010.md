@@ -1,4 +1,4 @@
-###### Artigo 10o
+###### Artigo 10.º
 
 1. Os Estados-membros adoptarão as disposições legislativas, regulamentares e administrativas necessárias para dar cumprimento à presente directiva, o mais tardar, em 31 de Dezembro de 1994. Do facto informarão imediatamente a Comissão. As disposições adoptadas serão aplicáveis a todos os contratos celebrados após 31 de Dezembro de 1994.
 
