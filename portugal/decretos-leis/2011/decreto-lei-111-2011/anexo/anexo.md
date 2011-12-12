@@ -82,8 +82,6 @@ Porto de Mós.
 
 Unidade territorial do Pinhal Interior Sul:
 
-Mação;
-
 Oleiros;
 
 Proença-a-Nova;
@@ -174,6 +172,8 @@ Entroncamento;
 
 Ferreira do Zêzere;
 
+Mação;
+
 Ourém;
 
 Sardoal;
@@ -228,7 +228,7 @@ Guimarães;
 
 Mondim de Basto;
 
-Póvoa de Lanhoso;
+Póvoa do Lanhoso;
 
 Vieira do Minho;
 
@@ -260,9 +260,7 @@ Paredes;
 
 Penafiel;
 
-Resende;
-
-Ribeira de Pena.
+Resende.
 
 Unidade territorial do Entre Douro e Vouga:
 
@@ -388,8 +386,6 @@ Castro Daire;
 
 Mangualde;
 
-Mortágua;
-
 Nelas;
 
 Oliveira de Frades;
@@ -447,6 +443,8 @@ Lamego;
 Mesão Frio;
 
 Moimenta da Beira;
+
+Murça;
 
 Penedono;
 
@@ -556,8 +554,6 @@ Castro Daire;
 
 Mangualde;
 
-Mortágua;
-
 Nelas;
 
 Oliveira de Frades;
@@ -613,3 +609,5 @@ Belmonte;
 Covilhã;
 
 Fundão.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 34/2011 - Diário da República n.º 234/2011, Série I de 2011-12-07](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/34-2011-145256), em vigor a partir de 2011-12-12
