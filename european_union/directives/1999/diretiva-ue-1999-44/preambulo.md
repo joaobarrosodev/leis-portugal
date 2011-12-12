@@ -1,22 +1,18 @@
-**Directiva 1999/44/CE do Parlamento Europeu e do Conselho, de 25 de Maio de 1999, relativa a certos aspectos da venda de bens de consumo e das garantias a ela relativas** *Jornal Oficial nº L 171 de 07/07/1999 p. 0012 - 0016*
-
-DIRECTIVA 1999/44/CE DO PARLAMENTO EUROPEU E DO CONSELHO
-
 de 25 de Maio de 1999
 
 relativa a certos aspectos da venda de bens de consumo e das garantias a ela relativas
 
 O PARLAMENTO EUROPEU E O CONSELHO DA UNIÃO EUROPEIA,
 
-Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o seu artigo 195.o,
+Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o seu artigo 195.º,
 
-Tendo em conta a proposta da Comissão(1),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/9e310f12-ee1b-4b54-9c01-8dcbcd6724b6.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social(2),
+Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/9e310f12-ee1b-4b54-9c01-8dcbcd6724b6.0018.03/DOC_1#E0002)),
 
-Deliberando nos termos do artigo 251.o do Tratado, de acordo com o projecto comum aprovado pelo Comité de Conciliação em 18 de Março de 1999(3),
+Deliberando nos termos do artigo 251.º do Tratado, de acordo com o projecto comum aprovado pelo Comité de Conciliação em 18 de Março de 1999 ([^3^](http://publications.europa.eu/resource/cellar/9e310f12-ee1b-4b54-9c01-8dcbcd6724b6.0018.03/DOC_1#E0003)),
 
-(1) Considerando que o n.o 1 e 3 do artigo 153.o do Tratado estabelece que a Comunidade deve contribuir para a realização de um nível elevado de defesa dos consumidores através de medidas adoptadas nos termos do artigo 95.o;
+(1) Considerando que o n.º 1 e 3 do artigo 153.º do Tratado estabelece que a Comunidade deve contribuir para a realização de um nível elevado de defesa dos consumidores através de medidas adoptadas nos termos do artigo 95.º;
 
 (2) Considerando que o mercado interno comporta um espaço sem fronteiras internas no qual é assegurada a livre circulação de mercadorias, de pessoas, de serviços e de capitais; que a livre circulação de mercadorias não respeita apenas ao comércio profissional, mas também às transacções efectuadas pelos particulares; que implica que os consumidores residentes num Estado-Membro possam adquirir bens no território de outro Estado-Membro com base num conjunto mínimo de regras equitativas que regulem a venda de bens de consumo;
 
@@ -54,7 +50,7 @@ Deliberando nos termos do artigo 251.o do Tratado, de acordo com o projecto comu
 
 (19) Considerando que os Estados-Membros devem poder fixar um prazo durante o qual os consumidores devem informar o vendedor de qualquer falta de conformidade; que os Estados-Membros podem assegurar aos consumidores um nível de protecção mais elevado não introduzindo uma obrigação desse tipo; que, de qualquer modo, os consumidores comunitários devem dispor de, pelo menos, dois meses para informar o vendedor da existência da falta de conformidade;
 
-(20) Considerando que os Estados-Membros devem agir de modo a que esse prazo não coloque em desvantagem os consumidores que adquiram bens além-fronteiras; que todos os Estados-Membros devem informar a Comissão sobre o modo como aplicam esta disposição; que a Comissão deve controlar o efeito das diferentes aplicações desta disposição sobre os consumidores e no mercado interno; que as informações sobre o modo como os Estados-Membros as aplicam devem estar disponíveis para os restantes Estados-Membros, para os consumidores e para as organizações de consumidores em toda a Comunidade; que uma síntese da situação em todos os Estados-Membros deve, pois, ser publicada no Jornal Oficial das Comunidades Europeias;
+(20) Considerando que os Estados-Membros devem agir de modo a que esse prazo não coloque em desvantagem os consumidores que adquiram bens além-fronteiras; que todos os Estados-Membros devem informar a Comissão sobre o modo como aplicam esta disposição; que a Comissão deve controlar o efeito das diferentes aplicações desta disposição sobre os consumidores e no mercado interno; que as informações sobre o modo como os Estados-Membros as aplicam devem estar disponíveis para os restantes Estados-Membros, para os consumidores e para as organizações de consumidores em toda a Comunidade; que uma síntese da situação em todos os Estados-Membros deve, pois, ser publicada no *Jornal Oficial das Comunidades Europeias*;
 
 (21) Considerando que, quanto a determinadas categorias de bens, é prática corrente os vendedores e os produtores oferecerem garantias contra qualquer defeito que possa manifestar-se durante determinado prazo; que esta prática pode estimular a concorrência; que, constituindo embora práticas comerciais legítimas, essas garantias não devem induzir os consumidores em erro; que, para assegurar este objectivo, as garantias devem conter determinadas informações, incluindo uma declaração de que a garantia não afecta os direitos legais dos consumidores;
 
@@ -64,8 +60,8 @@ Deliberando nos termos do artigo 251.o do Tratado, de acordo com o projecto comu
 
 (24) Considerando que os Estados-Membros devem dispor da faculdade de adoptar ou de manter, no domínio regulado pela presente directiva, disposições mais estritas, com o objectivo de garantir um nível mais elevado de protecção dos consumidores;
 
-(25) Considerando que, segundo a recomendação da Comissão, de 30 de Março de 1998, relativa aos princípios aplicáveis aos organismos responsáveis pela resolução extrajudicial de litígios de consumo(4), os Estados-Membros podem criar organismos que garantam um tratamento imparcial e eficaz das queixas num contexto nacional e transfronteiras e a que os consumidores possam recorrer como mediadores;
+(25) Considerando que, segundo a recomendação da Comissão, de 30 de Março de 1998, relativa aos princípios aplicáveis aos organismos responsáveis pela resolução extrajudicial de litígios de consumo ([^4^](http://publications.europa.eu/resource/cellar/9e310f12-ee1b-4b54-9c01-8dcbcd6724b6.0018.03/DOC_1#E0004)), os Estados-Membros podem criar organismos que garantam um tratamento imparcial e eficaz das queixas num contexto nacional e transfronteiras e a que os consumidores possam recorrer como mediadores;
 
-(26) Considerando que, para a defesa dos interesses colectivos dos consumidores, é conveniente aditar a presente directiva à lista de directivas enunciada no anexo da Directiva 98/27/CE do Parlamento Europeu e do Conselho, de 19 de Maio de 1988, relativa às acções inibitórias em matéria de protecção dos interesses dos consumidores(5),
+(26) Considerando que, para a defesa dos interesses colectivos dos consumidores, é conveniente aditar a presente directiva à lista de directivas enunciada no anexo da Directiva 98/27/CE do Parlamento Europeu e do Conselho, de 19 de Maio de 1988, relativa às acções inibitórias em matéria de protecção dos interesses dos consumidores ([^5^](http://publications.europa.eu/resource/cellar/9e310f12-ee1b-4b54-9c01-8dcbcd6724b6.0018.03/DOC_1#E0005)),
 
 ADOPTARAM A PRESENTE DIRECTIVA:
