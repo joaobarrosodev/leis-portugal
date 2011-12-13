@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2008-12-11 | leis-portugal (ato por identificar) |
+| 2011-12-13 | DIRECTIVA 2011/97/UE DO CONSELHO de 5 de Dezembro de 2011 |

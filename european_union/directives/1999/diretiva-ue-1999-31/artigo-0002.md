@@ -6,7 +6,7 @@ a) *Resíduos:* qualquer substância ou objecto abrangido pela Directiva 75/442/
 
 b) *Resíduos urbanos:* os resíduos provenientes das habitações privadas bem como outros resíduos que, pela sua natureza ou composição, sejam semelhantes aos resíduos provenientes das habitações;
 
-c) *Resíduos perigosos:* os resíduos abrangidos pelo n.º 4 do artigo 1.º da Directiva 91/689/CEE, de 12 de Dezembro de 1991, relativa aos resíduos perigosos ([^7^](http://publications.europa.eu/resource/cellar/6fd78138-cf21-48a6-b81a-2bd28b92ff8f.0018.03/DOC_1#E0007));
+c) *Resíduos perigosos:* os resíduos abrangidos pelo n.º 4 do artigo 1.º da Directiva 91/689/CEE, de 12 de Dezembro de 1991, relativa aos resíduos perigosos ([^7^](http://publications.europa.eu/resource/cellar/8076bdc2-2d95-45e1-8381-14aa3b017d40.0018.03/DOC_1#E0007));
 
 d) *Resíduos não perigosos:*os resíduos não abrangidos pela alínea c);
 

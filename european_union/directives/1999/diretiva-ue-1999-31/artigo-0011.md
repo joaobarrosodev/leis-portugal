@@ -6,7 +6,7 @@ a) Antes da entrega ou por ocasião desta ou da primeira de uma série de entreg
 
 b) O operador cumpra os seguintes trâmites de admissão:
 
-— verificação da documentação relativa aos resíduos, incluindo os documentos exigidos no n.º 3 do artigo 5.º da Directiva 91/689/CEE e, sempre que aplicáveis, os exigidos no Regulamento (CEE) n.º 259/93 do Conselho, de 1 de Fevereiro de 1993, relativo à fiscalização e ao controlo das trasferências de resíduos no interior, à entrada e à saída da Comunidade Europeia ([^10^](http://publications.europa.eu/resource/cellar/6fd78138-cf21-48a6-b81a-2bd28b92ff8f.0018.03/DOC_1#E0010)),
+— verificação da documentação relativa aos resíduos, incluindo os documentos exigidos no n.º 3 do artigo 5.º da Directiva 91/689/CEE e, sempre que aplicáveis, os exigidos no Regulamento (CEE) n.º 259/93 do Conselho, de 1 de Fevereiro de 1993, relativo à fiscalização e ao controlo das trasferências de resíduos no interior, à entrada e à saída da Comunidade Europeia ([^10^](http://publications.europa.eu/resource/cellar/8076bdc2-2d95-45e1-8381-14aa3b017d40.0018.03/DOC_1#E0010)),
 
 — inspecção visual dos resíduos à entrada e no local de depósito e, sempre que tal se justifique, verificação da conformidade com a descrição constante da documentação fornecida pelo detentor; se, para dar cumprimento ao disposto no anexo II, nível 3, tiverem de ser colhidas amostras representativas, os resultados das respectivas análises deverão ser conservados e a amostragem deve ser feita nos temos do ponto 5 do anexo II. Estas amostras devem ser conservadas durante pelo menos um mês,
 

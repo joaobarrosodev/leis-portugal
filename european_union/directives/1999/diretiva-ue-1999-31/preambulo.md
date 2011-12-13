@@ -6,13 +6,13 @@ O CONSELHO DA UNIÃO EUROPEIA,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o n.º 1 do seu artigo 130.ºS,
 
-Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/6fd78138-cf21-48a6-b81a-2bd28b92ff8f.0018.03/DOC_1#E0001)),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/8076bdc2-2d95-45e1-8381-14aa3b017d40.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/6fd78138-cf21-48a6-b81a-2bd28b92ff8f.0018.03/DOC_1#E0002)),
+Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/8076bdc2-2d95-45e1-8381-14aa3b017d40.0018.03/DOC_1#E0002)),
 
-Deliberando nos termos do artigo 189.ºC do Tratado ([^3^](http://publications.europa.eu/resource/cellar/6fd78138-cf21-48a6-b81a-2bd28b92ff8f.0018.03/DOC_1#E0003)),
+Deliberando nos termos do artigo 189.ºC do Tratado ([^3^](http://publications.europa.eu/resource/cellar/8076bdc2-2d95-45e1-8381-14aa3b017d40.0018.03/DOC_1#E0003)),
 
-(1) Considerando que a resolução do Conselho, de 7 de Maio de 1990, relativa à política de resíduos ([^4^](http://publications.europa.eu/resource/cellar/6fd78138-cf21-48a6-b81a-2bd28b92ff8f.0018.03/DOC_1#E0004)), acolhe favoravelmente e apoia o documento de estratégia comunitária e convida a Comissão a propor critérios e normas para a eliminação de resíduos através da sua deposição em aterros;
+(1) Considerando que a resolução do Conselho, de 7 de Maio de 1990, relativa à política de resíduos ([^4^](http://publications.europa.eu/resource/cellar/8076bdc2-2d95-45e1-8381-14aa3b017d40.0018.03/DOC_1#E0004)), acolhe favoravelmente e apoia o documento de estratégia comunitária e convida a Comissão a propor critérios e normas para a eliminação de resíduos através da sua deposição em aterros;
 
 (2) Considerando que a resolução do Conselho, de 9 de Dezembro de 1996, relativa à política de resíduos, considera que, no futuro, apenas poderão ser realizadas actividades de deposição de resíduos em aterros, seguras e controladas;
 
@@ -28,7 +28,7 @@ Deliberando nos termos do artigo 189.ºC do Tratado ([^3^](http://publications.e
 
 (8) Considerando que tanto a quantidade como a perigosidade dos resíduos destinados a deposição em aterro deverão, quando necessário, ser reduzidas; que a manipulação dos resíduos deverá ser facilitada e a sua valorização reforçada; que, por conseguinte, deverá ser incentivado o recurso a processos de tratamento, para desse modo garantir uma deposição em aterro compatível com os objectivos da presente directiva; que a triagem está incluída na definição de tratamento;
 
-(9) Considerando que os Estados-membros deverão poder aplicar os princípios da proximidade e da auto-suficiência para procederem à eliminação dos seus resíduos tanto a nível comunitário como nacional, nos termos da Directiva 75/442/CEE do Conselho, de 15 de Julho de 1975, relativa aos resíduos ([^5^](http://publications.europa.eu/resource/cellar/6fd78138-cf21-48a6-b81a-2bd28b92ff8f.0018.03/DOC_1#E0005)); que importa prosseguir e precisar os objectivos dessa directiva, estabelecendo uma rede integrada e adequada de instalações de eliminação com base num elevado nível de protecção do ambiente;
+(9) Considerando que os Estados-membros deverão poder aplicar os princípios da proximidade e da auto-suficiência para procederem à eliminação dos seus resíduos tanto a nível comunitário como nacional, nos termos da Directiva 75/442/CEE do Conselho, de 15 de Julho de 1975, relativa aos resíduos ([^5^](http://publications.europa.eu/resource/cellar/8076bdc2-2d95-45e1-8381-14aa3b017d40.0018.03/DOC_1#E0005)); que importa prosseguir e precisar os objectivos dessa directiva, estabelecendo uma rede integrada e adequada de instalações de eliminação com base num elevado nível de protecção do ambiente;
 
 (10) Considerando que as disparidades entre as normas técnicas para eliminação de resíduos por deposição em aterros e os menores custos delas decorrentes poderão dar origem à eliminação preferencial de resíduos em instalações com um baixo padrão de protecção ambiental, criando assim uma séria ameaça potencial para o ambiente devido ao transporte de resíduos desnecessariamente longo e a práticas de eliminação inadequadas;
 
@@ -46,7 +46,7 @@ Deliberando nos termos do artigo 189.ºC do Tratado ([^3^](http://publications.e
 
 (17) Considerando que as medidas adoptadas para reduzir a deposição de resíduos biodegradáveis em aterro deverão igualmente destinar-se a promover a recolha separada de resíduos biodegradáveis em aterro, a triagem de modo geral, a valorização e a reciclagem;
 
-(18) Considerando que, em virtude das características particulares do método de eliminação que é a deposição em aterro, se torna necessário instaurar para todas as classes de aterros um processo de autorização específico que observe os requisitos gerais de autorização já constantes da Directiva 75/442/CEE e os requisitos gerais da Directiva 96/61/CE, de 24 de Setembro de 1996, relativa à prevenção e controlo integrados da poluição ([^6^](http://publications.europa.eu/resource/cellar/6fd78138-cf21-48a6-b81a-2bd28b92ff8f.0018.03/DOC_1#E0006)); que a conformidade do aterro com essa autorização terá de ser verificada pela autoridade competente, mediante inspecção a efectuar antes do início das operações de eliminação;
+(18) Considerando que, em virtude das características particulares do método de eliminação que é a deposição em aterro, se torna necessário instaurar para todas as classes de aterros um processo de autorização específico que observe os requisitos gerais de autorização já constantes da Directiva 75/442/CEE e os requisitos gerais da Directiva 96/61/CE, de 24 de Setembro de 1996, relativa à prevenção e controlo integrados da poluição ([^6^](http://publications.europa.eu/resource/cellar/8076bdc2-2d95-45e1-8381-14aa3b017d40.0018.03/DOC_1#E0006)); que a conformidade do aterro com essa autorização terá de ser verificada pela autoridade competente, mediante inspecção a efectuar antes do início das operações de eliminação;
 
 (19) Considerando que importa verificar, caso a caso, se os resíduos podem ou não ser depositados no aterro a que foram destinados, especialmente os resíduos perigosos;
 
