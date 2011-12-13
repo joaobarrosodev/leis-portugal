@@ -6,7 +6,7 @@
 
 Coluna I Coluna II
 
-«em regra, no prazo de quatro meses a contar das datas de notificação previstas nos n.^os^ 2 e 3 do artigo 4.º do Regulamento (CE) n.º 3605/93 do Conselho» (n.º 3 do artigo 3.º) «em regra, no prazo de seis meses a contar do final do exercício orçamental em que ocorreu o défice»
+«em regra, no prazo de quatro meses a contar das datas de notificação previstas nos [**►M2**](http://publications.europa.eu/resource/celex/32011R1177) artigo 3.º, n.^os^ 2 e 3, do Regulamento (CE) n.º 479/2009**◄** do Conselho» (n.º 3 do artigo 3.º) «em regra, no prazo de seis meses a contar do final do exercício orçamental em que ocorreu o défice»
 
 «no ano seguinte à sua identificação» (n.º 4 do artigo 3.º) «no exercício orçamental seguinte à sua identificação»
 

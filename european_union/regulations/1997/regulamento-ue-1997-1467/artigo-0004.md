@@ -1,5 +1,7 @@
 ###### Artigo 4.º
 
-1. As decisões do Conselho de tornar públicas as suas recomendações, em que se estabelece que não foram tomadas medidas eficazes nos termos do n.º 8 do artigo [**►M1**](http://publications.europa.eu/resource/celex/32005R1056) 104.º **◄**, devem ser tomadas imediatamente a seguir ao termo do prazo fixado nos termos do n.º 4 do artigo 3.º do presente regulamento.
+1. As decisões do Conselho, nos termos do artigo 126.º, n.º 8, do TFUE, no sentido de tornar públicas as suas recomendações, sempre que se verifique que não foram tomadas medidas eficazes devem ser adoptadas imediatamente a seguir ao termo do prazo fixado nos termos do artigo 3.º, n.º 4, do presente regulamento.
 
-2. Para determinar se foram tomadas medidas eficazes na sequência das recomendações formuladas nos termos do n.º 7 do artigo [**►M1**](http://publications.europa.eu/resource/celex/32005R1056) 104.º **◄**, o Conselho baseará a sua decisão nas decisões anunciadas publicamente pelo governo do Estado-membro em causa.
+2. Para determinar se foram tomadas medidas eficazes na sequência das recomendações adoptadas nos termos do artigo 126.º, n.º 7, do TFUE, o Conselho deve basear a sua decisão no relatório apresentado pelo Estado-Membro em causa nos termos do artigo 3.º, n.º 4-A, do presente regulamento e na respectiva execução, bem como noutras decisões tornadas públicas pelo governo do Estado-Membro em causa.
+
+Caso o Conselho verifique, nos termos do artigo 126.º, n.º 8, do TFUE, que o Estado-Membro em causa não tomou medidas eficazes, informa o Conselho Europeu em conformidade.
