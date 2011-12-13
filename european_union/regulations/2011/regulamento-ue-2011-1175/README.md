@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2011-11-23 | Regulamento (UE) n. o 1175/2011 do Parlamento Europeu e do Conselho, de 16 de Novembro de 2011 |
+| 2011-12-13 | leis-portugal (ato por identificar) |
