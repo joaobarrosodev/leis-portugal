@@ -1,5 +1,5 @@
 ###### Artigo 8.º
 
-1. Os programas de convergência serão apresentados antes de l de Março de 1999. Após essa data, serão apresentados anualmente programas actualizados.
+1. Os programas de convergência devem ser apresentados anualmente em Abril, de preferência até meados e no máximo até 30 de Abril.
 
-2. Os Estados-membros tornarão públicos os seus programas de convergência e os respectivos programas actualizados.
+2. Os Estados-Membros tornarão públicos os seus programas de convergência.

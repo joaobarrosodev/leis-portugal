@@ -1,7 +1,33 @@
-###### Artigo 2.ºA
+###### Artigo 2.º- –A
 
-Cada um dos Estados-Membros terá um objectivo de médio prazo diferenciado para a sua situação orçamental. Estes objectivos orçamentais de médio prazo, específicos de cada país, poderão divergir da exigência de uma situação orçamental próxima do equilíbrio ou excedentária. Tais objectivos facultarão uma margem de segurança em relação ao rácio de 3 % do PIB do défice orçamental. Permitirão progredir rapidamente na via da sustentabilidade orçamental e, tendo em conta este aspecto, proporcionarão uma margem de manobra orçamental, em especial para atender às necessidades de investimento público.
+1. A fim de garantir uma coordenação mais estreita das políticas económicas e uma convergência sustentada dos comportamentos das economias dos Estados-Membros, o Conselho procede à supervisão multilateral como parte integrante do Semestre Europeu para a coordenação das políticas económicas, de acordo com os objectivos e requisitos previstos no Tratado sobre o Funcionamento da União Europeia (TFUE).
 
-Tomando estes factores em consideração, para os Estados-Membros que adoptaram o euro e para os Estados-Membros do MTC2 será especificado um intervalo de variação definido para os objectivos de médio prazo específicos de cada país entre – 1 % do PIB e uma situação de equilíbrio ou excedentária, em termos corrigidos de variações cíclicas e líquidos de medidas pontuais e temporárias.
+2. O Semestre Europeu inclui:
 
-Os objectivos orçamentais de médio prazo de um Estado-Membro poderão ser revistos sempre que seja implementada uma reforma estrutural importante e, de qualquer forma, de quatro em quatro anos.
+a) A formulação e a supervisão da aplicação das orientações gerais das políticas económicas dos Estados-Membros e da União (Orientações Gerais para as Políticas Económicas), nos termos do artigo 121.º, n.º 2, do TFUE;
+
+b) A formulação e a apreciação da aplicação das orientações em matéria de emprego que os Estados-Membros devem ter em conta (orientações para o emprego), nos termos do artigo 148.º, n.º 2, do TFUE;
+
+c) A apresentação e a avaliação dos programas de estabilidade e convergência dos Estados-Membros, nos termos do presente regulamento;
+
+d) A apresentação e a avaliação dos programas nacionais de reforma dos Estados-Membros de prestação de apoio à estratégia da União para o crescimento e o emprego, estabelecidos em consonância com as orientações referidas nas alíneas a) e b) e com as orientações gerais emitidas pela Comissão e pelo Conselho Europeu para os Estados-Membros no início do ciclo anual de supervisão;
+
+e) A supervisão para prevenir e corrigir desequilíbrios macroeconómicos nos termos do Regulamento (UE) n.º 1176/2011 do Parlamento Europeu e do Conselho, de 16 de Novembro de 2011, relativo à prevenção e correcção dos desequilíbrios macroeconómicos ([^1^](http://publications.europa.eu/resource/cellar/29dc8d07-3f22-4497-9703-c9d803360a9f.0019.03/DOC_3#E0001)).
+
+3. Durante o Semestre Europeu, a fim de prestar aconselhamento político atempado e integrado relativamente às políticas macro-orçamentais e macro-estruturais previstas, o Conselho deve, por princípio, na sequência da avaliação destes programas com base em recomendações da Comissão, dar orientações aos Estados-Membros para fazendo pleno uso dos instrumentos legais previstos nos artigos 121.º e 148.º do TFUE, ao abrigo do presente regulamento e do Regulamento (UE) N.º 1176/2011.
+
+Os Estados-Membros devem ter na devida conta as orientações que lhes forem dadas no desenvolvimento das respectivas políticas económicas, orçamentais e de emprego, antes de tomarem decisões fundamentais sobre os seus orçamentos nacionais para os anos subsequentes. Os progressos efectuados devem ser acompanhados pela Comissão.
+
+O incumprimento, por parte de um Estado-Membro, das orientações que lhe foram dadas pode resultar:
+
+a) Em novas recomendações para que sejam tomadas medidas concretas;
+
+b) Numa advertência da Comissão nos termos do artigo 121.º, n.º 4, do TFUE;
+
+c) Na imposição de medidas ao abrigo do presente regulamento, do Regulamento (CE) n.º 1467/97 ou do Regulamento (UE) n.º 1176/2011.
+
+A aplicação das medidas fica sujeita a uma supervisão reforçada por parte da Comissão e pode incluir missões de supervisão nos termos do artigo –11.º do presente regulamento.
+
+4. O Parlamento Europeu deve participar de forma adequada no Semestre Europeu, a fim de aumentar a transparência, a apropriação e a responsabilização pelas decisões tomadas, nomeadamente através do diálogo económico instituído nos termos do artigo 2.º-AA do presente regulamento. O Comité Económico e Financeiro, o Comité de Política Económica, o Comité do Emprego e o Comité da Protecção Social devem ser consultados no âmbito do Semestre Europeu, caso tal se afigure adequado. As partes interessadas, nomeadamente os parceiros sociais, devem participar, no âmbito do Semestre Europeu, no debate das principais questões políticas, se for caso disso, nos termos do TFUE, da legislação nacional e das disposições políticas acordadas.
+
+O Presidente do Conselho e a Comissão, nos termos do artigo 121.º do TFUE, e, se necessário, o Presidente do Eurogrupo devem apresentar anualmente ao Parlamento Europeu e ao Conselho Europeu um relatório sobre os resultados da supervisão multilateral. Estes relatórios devem integrar o Diálogo Económico a que se refere o artigo 2.º-AA do presente regulamento.

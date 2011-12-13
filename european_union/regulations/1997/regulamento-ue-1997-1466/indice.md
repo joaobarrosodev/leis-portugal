@@ -10,11 +10,23 @@
 
 [Artigo 2.º](artigo-0002.md)
 
+## SECÇÃO 1- –A
+
+### SEMESTRE EUROPEU PARA A COORDENAÇÃO DAS POLÍTICAS ECONÓMICAS
+
+[Artigo 2.º- –A](artigo-0002-a.md)
+
+## SECÇÃO 1- –AA
+
+### DIÁLOGO ECONÓMICO
+
+[Artigo 2.º- –AB](artigo-0002-ab.md)
+
 ## SECÇÃO 1A
 
 ### OBJECTIVOS ORÇAMENTAIS DE MÉDIO PRAZO
 
-[Artigo 2.ºA](artigo-0002-a.md)
+[Artigo 2.º-A](artigo-0002-a-2.md)
 
 ## SECÇÃO 2
 
@@ -40,22 +52,30 @@
 
 [Artigo 10.º](artigo-0010.md)
 
+## SECÇÃO 3-A
+
+### PRINCÍPIO DA INDEPENDÊNCIA ESTATÍSTICA
+
+[Artigo 10.º-A](artigo-0010-a.md)
+
 ## SECÇÃO 4
 
 ### DISPOSIÇÕES COMUNS
 
-[Artigo 11.º](artigo-0011.md)
+[Artigo –11.º](artigo-0011.md)
+
+[Artigo 11.º](artigo-0011-2.md)
 
 [Artigo 12.º](artigo-0012.md)
+
+[Artigo 12.º-A](artigo-0012-a.md)
 
 [Artigo 13.º](artigo-0013.md)
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/7eb33380-cdc5-40df-bcf8-98125dbc2b7b.0018.03/DOC_1#src.E0001)) JO n.º C 368 de 6. 12. 1996, p. 9.
+> ([^1^](http://publications.europa.eu/resource/cellar/29dc8d07-3f22-4497-9703-c9d803360a9f.0019.03/DOC_3#src.E0001)) JO L 306 de 23.11.2011, p. 25.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/7eb33380-cdc5-40df-bcf8-98125dbc2b7b.0018.03/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 28 de Novembro de 1996 (JO n.º C 380 de 16. 12. 1996, p. 28), posição comum do Conselho de 14 de Abril de 1997 (JO n.º C 146 de 30. 5. 1997, p. 26) e decisão do Parlamento Europeu de 29 de Maio de 1997 (JO n.º C 182 de 16. 6. 1997).
+> ([^2^](http://publications.europa.eu/resource/cellar/29dc8d07-3f22-4497-9703-c9d803360a9f.0019.03/DOC_3#src.E0002)) JO L 306 de 23.11.2011, p. 41.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/7eb33380-cdc5-40df-bcf8-98125dbc2b7b.0018.03/DOC_1#src.E0003)) Ver página 6 do presente Jornal Oficial.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/7eb33380-cdc5-40df-bcf8-98125dbc2b7b.0018.03/DOC_1#src.E0004)) JO n.º C 236 de 2. 8. 1997, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/29dc8d07-3f22-4497-9703-c9d803360a9f.0019.03/DOC_3#src.E0003)) JO L 87 de 31.3.2009, p. 164.
