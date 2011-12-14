@@ -28,6 +28,8 @@ f) Os gastos gerais, desde que se baseiem em custos efectivos atribuíveis à ex
 
 g) A aquisição de terrenos por um montante equivalente a 10 %, no máximo, das despesas elegíveis da operação em causa.
 
+As despesas de funcionamento, incluindo os encargos com rendas, exclusivamente relacionadas com o período de co-financiamento da operação podem ser consideradas elegíveis numa base casuística.
+
 4. Para além da assistência técnica a favor do programa transfronteiriço referido no artigo 94.º, são elegíveis as seguintes despesas pagas pelas autoridades públicas no quadro da elaboração e da execução das operações:
 
 a) Os custos de serviços profissionais prestados por uma autoridade pública que não o beneficiário final no quadro da preparação ou execução das operações;

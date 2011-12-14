@@ -4,6 +4,6 @@ Para efeitos do presente título, para além das definições estabelecidas no a
 
 1. «Normas comunitárias»: as normas estabelecidas pela Comunidade nos domínios da protecção do ambiente, da saúde pública, da saúde animal e da fitossanidade, do bem-estar dos animais e da segurança no trabalho;
 
-2. «Zonas de montanha»: as zonas referidas no primeiro parágrafo do n.º 2 do artigo 50.º do Regulamento (CE) n.º 1698/2005 do Conselho ([^14^](http://publications.europa.eu/resource/cellar/656a2ebf-2a31-4bde-b7e7-0ad98960dd29.0018.03/DOC_1#E0014));
+2. «Zonas de montanha»: as zonas referidas no primeiro parágrafo do n.º 2 do artigo 50.º do Regulamento (CE) n.º 1698/2005 do Conselho ([^14^](http://publications.europa.eu/resource/cellar/edcbb765-c102-44db-8176-c4257a40c80f.0018.03/DOC_1#E0014));
 
 3. «Jovem agricultor»: um agricultor com menos de 40 anos de idade à data da decisão de concessão de apoio, que possua qualificações e capacidades profissionais adequadas.

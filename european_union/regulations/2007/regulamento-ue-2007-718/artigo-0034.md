@@ -18,7 +18,7 @@ c) Aquisição, arrendamento ou locação de terrenos e de construções existen
 
 d) Multas, sanções pecuniárias e despesas de contencioso;
 
-e) Despesas de funcionamento;
+e) despesas de funcionamento, salvo disposição em contrário ao abrigo de acordos-quadro concluídos com organizações internacionais;
 
 f) Equipamentos em segunda-mão;
 
