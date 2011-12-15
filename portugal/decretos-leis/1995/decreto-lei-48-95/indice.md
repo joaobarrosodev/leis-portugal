@@ -776,6 +776,8 @@
 
 [Artigo 280.º — Poluição com perigo comum](codigo-penal/artigo-0280.md)
 
+[Artigo 279.º-A — Actividades perigosas para o ambiente](codigo-penal/artigo-0279-a.md)
+
 [Artigo 281.º — Perigo relativo a animais ou vegetais](codigo-penal/artigo-0281.md)
 
 [Artigo 282.º — Corrupção de substâncias alimentares ou medicinais](codigo-penal/artigo-0282.md)

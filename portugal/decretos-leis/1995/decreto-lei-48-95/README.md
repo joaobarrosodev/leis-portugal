@@ -29,3 +29,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-11-30 | Lei n.º 61/2008 |
 | 2010-10-01 | Lei n.º 101/2019 |
 | 2011-03-01 | Lei n.º 4/2011 e mais 1 ato |
+| 2011-12-15 | Lei n.º 56/2011 |
