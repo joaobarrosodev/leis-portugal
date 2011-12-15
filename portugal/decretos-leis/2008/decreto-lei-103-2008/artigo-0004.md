@@ -1,6 +1,6 @@
 ###### Artigo 4.º — Colocação no mercado
 
-1 - As máquinas sujeitas à aplicação das disposições do presente decreto-lei só podem ser colocadas no mercado e ou entrar em serviço se cumprirem as disposições pertinentes nele estipuladas e não comprometerem a saúde e a segurança das pessoas e, se for o caso, dos animais domésticos ou dos bens, quando convenientemente instaladas e mantidas, e utilizadas de acordo com o fim a que se destinam ou em condições razoavelmente previsíveis.
+1 - As máquinas sujeitas à aplicação das disposições do presente decreto-lei só podem ser colocadas no mercado e entrar em serviço ou, quando aplicável, apenas entrar em serviço se cumprirem as disposições aplicáveis constantes do presente decreto-lei e não comprometerem a saúde e a segurança das pessoas e, se for o caso, dos animais domésticos e dos bens e, quando aplicável, do ambiente, quando convenientemente instaladas e mantidas, e utilizadas de acordo com o fim a que se destinam ou em condições razoavelmente previsíveis.
 
 2 - As quase-máquinas só podem ser colocadas no mercado se cumprirem as disposições pertinentes do presente decreto-lei e se destinarem, segundo declaração de incorporação do fabricante ou do seu mandatário, prevista na parte B do n.º 1 do anexo ii do presente decreto-lei, que dele faz parte integrante, a ser incorporadas numa máquina ou montadas com outras quase-máquinas com vista a constituir uma máquina.
 
@@ -9,3 +9,5 @@
 4 - Durante as demonstrações das máquinas ou quase-máquinas não conformes com o presente decreto-lei, permitidas nos termos do número anterior, devem ser tomadas medidas de segurança adequadas a fim de garantir a protecção das pessoas.
 
 5 - Caso seja necessário, podem ser estabelecidas, em diploma próprio, exigências suplementares para garantir a protecção das pessoas e, em especial, dos trabalhadores ao utilizarem as máquinas, desde que isso não implique modificações dessas máquinas em relação às disposições do presente decreto-lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 75/2011 - Diário da República n.º 117/2011, Série I de 2011-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2011-670021), em vigor a partir de 2011-12-15

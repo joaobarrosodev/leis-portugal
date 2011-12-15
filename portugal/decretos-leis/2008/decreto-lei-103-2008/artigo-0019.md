@@ -14,10 +14,12 @@ d) Manter a Comissão Europeia e os outros Estados membros permanentemente infor
 
 e) Retirar a notificação dos organismos designados, nos casos previstos no n.º 5 do artigo 9.º, e informar a Comissão Europeia e os outros Estados membros;
 
-f) Apresentar ao ministro que tutela a área da economia as propostas de medidas a tomar ao abrigo do n.º 1 do artigo 12.º;
+f) (Revogada.)
 
-g) Informar a Comissão Europeia e os outros Estados membros das medidas tomadas ao abrigo do n.º 1 do artigo 12.º, indicando os seus fundamentos;
+g) (Revogada.)
 
 h) Requerer à Comissão que analise a necessidade de adopção das medidas referidas no artigo 13.º;
 
 i) Informar a Comissão Europeia de alterações que venham a ser introduzidas ao regime de contra-ordenações definido no artigo 16.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 75/2011 - Diário da República n.º 117/2011, Série I de 2011-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2011-670021), em vigor a partir de 2011-12-15

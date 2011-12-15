@@ -32,7 +32,7 @@
 
 ### Capítulo IV — Medidas de salvaguarda
 
-[Artigo 12.º — Cláusula de salvaguarda](artigo-0012.md)
+[Artigo 12.º — Procedimento de salvaguarda](artigo-0012.md)
 
 [Artigo 13.º — Medidas específicas relativas a máquinas potencialmente perigosas](artigo-0013.md)
 
@@ -61,6 +61,8 @@
 [Artigo 23.º — Norma revogatória](artigo-0023.md)
 
 [Artigo 24.º — Produção de efeitos](artigo-0024.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Requisitos essenciais de saúde e de segurança relativos à concepção e ao fabrico de máquinas](anexo-i/anexo.md)
 

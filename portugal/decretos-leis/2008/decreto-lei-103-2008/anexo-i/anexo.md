@@ -20,7 +20,7 @@ Através do processo iterativo de avaliação e redução dos riscos acima refer
 
 3 - Os requisitos essenciais de saúde e de segurança enunciados no presente anexo são obrigatórios. No entanto, tendo em conta o estado da técnica, pode não ser possível atingir os objectivos por eles fixados. Nesse caso, a concepção e o fabrico da máquina devem, tanto quanto possível, tender para estes objectivos.
 
-4 - O presente anexo está organizado em várias partes. A primeira tem um objectivo geral e é aplicável a todos os tipos de máquinas. As outras partes referem-se a determinados tipos de perigos mais específicos. Não obstante, é essencial ter em conta a totalidade do presente anexo para garantir o cumprimento de todos os requisitos essenciais pertinentes. Aquando da concepção de uma máquina, devem ser tidos em conta os requisitos da parte geral e os de uma ou várias das outras partes, em função dos resultados da avaliação dos riscos efectuada em conformidade com o n.º 1 dos presentes princípios gerais.
+4 - O presente anexo está organizado em várias partes. A primeira tem um âmbito genérico e é aplicável a todos os tipos de máquinas. As outras partes referem-se a determinados tipos de perigos mais específicos. Não obstante, é essencial ter em conta a totalidade do presente anexo para garantir o cumprimento de todos os requisitos essenciais aplicáveis. Aquando da concepção de uma máquina, devem ser tidos em conta os requisitos da parte geral e os de uma ou várias das outras partes, em função dos resultados da avaliação dos riscos efectuada em conformidade com o n.º 1 dos presentes princípios gerais. Os requisitos essenciais de saúde e segurança para a protecção do ambiente aplicam-se apenas às máquinas referidas no n.º 2.4.
 
 1 - Requisitos essenciais de saúde e de segurança
 
@@ -614,7 +614,7 @@ v) Sempre que a máquina for susceptível de emitir radiações não ionizantes 
 
 2 - Requisitos essenciais complementares de saúde e de segurança para determinadas categorias de máquinas
 
-As máquinas destinadas à indústria alimentar, as máquinas destinadas à indústria de produtos cosméticos e farmacêuticos, as máquinas mantidas em posição e ou guiadas à mão, os aparelhos portáteis de fixação e outras máquinas de impacte, bem como as máquinas para madeira e materiais com características físicas semelhantes, devem cumprir todos os requisitos essenciais de saúde e de segurança descritos na presente parte (v. princípios gerais, n.º 4).
+As máquinas destinadas à indústria alimentar, as máquinas destinadas à indústria de produtos cosméticos e farmacêuticos, as máquinas mantidas em posição e ou guiadas à mão, os aparelhos portáteis de fixação e outras máquinas de impacto, bem como as máquinas para madeira e materiais com características físicas semelhantes e as máquinas de aplicação de pesticidas, devem cumprir todos os requisitos essenciais de saúde e de segurança descritos na presente parte (v. princípios gerais, n.º 4).
 
 2.1 - Máquinas destinadas à indústria alimentar e máquinas destinadas à indústria de produtos cosméticos e farmacêuticos:
 
@@ -699,6 +699,66 @@ b) Se a máquina for susceptível de ser utilizada em condições que provoquem 
 c) A máquina deve ser equipada com freios automáticos que imobilizem a ferramenta num espaço de tempo suficientemente curto no caso de haver risco de contacto com a ferramenta durante a imobilização;
 
 d) Sempre que a ferramenta esteja integrada numa máquina não completamente automática, esta deve ser concebida e fabricada de forma a eliminar ou reduzir o risco de lesões acidentais.
+
+2.4. - Máquinas de aplicação de pesticidas.
+
+2.4.1 - Definição. - 'Máquinas de aplicação de pesticidas': máquinas especificamente destinadas à aplicação de produtos fitofarmacêuticos, na acepção do n.º 1 do artigo 2.º do Regulamento (CE) n.º 1107/2009, do Parlamento Europeu e do Conselho, de 21 de Outubro, relativo à colocação dos produtos fitofarmacêuticos no mercado.
+
+2.4.2 - Generalidades. - O fabricante de máquinas de aplicação de pesticidas ou o seu mandatário deve assegurar que seja efectuada uma avaliação dos riscos de uma exposição não deliberada do ambiente a pesticidas, em conformidade com o processo de avaliação dos riscos e de redução dos riscos referido no n.º 1 dos princípios gerais.
+
+As máquinas de aplicação de pesticidas devem ser concebidas e fabricadas tendo em conta os resultados da avaliação dos riscos referida no 1.º parágrafo, de forma a poderem ser postas em funcionamento, reguladas e objecto de manutenção sem uma exposição não deliberada do ambiente a pesticidas.
+
+A ocorrência de fugas deve ser impedida de forma sistemática.
+
+2.4.3 - Comando e supervisão. - O comando e a supervisão da aplicação de pesticidas, bem como a sua cessação imediata, devem ser possíveis, de forma fácil e precisa, a partir dos postos de trabalho.
+
+2.4.4 - Enchimento e esvaziamento. - As máquinas devem ser concebidas e fabricadas de modo a facilitar o enchimento preciso com a quantidade necessária de pesticida e assegurar o esvaziamento fácil e completo, impedindo simultaneamente o derrame de pesticida e evitando a contaminação da fonte de água durante essas operações.
+
+2.4.5 - Aplicação de pesticidas:
+
+2.4.5.1 - Débito. - As máquinas devem ser dotadas de meios para regular o débito, com facilidade, precisão e fiabilidade.
+
+2.4.5.2 - Distribuição, depósito e dispersão de pesticidas. - As máquinas devem ser concebidas e fabricadas de modo a assegurar que os pesticidas são depositados nas áreas alvo, a minimizar as perdas em outras áreas e impedir a dispersão de pesticidas no ambiente. Quando adequado, deve ser assegurada uma distribuição regular e uma deposição homogénea dos pesticidas.
+
+2.4.5.3 - Ensaios. - A fim de verificar se as peças relevantes das máquinas satisfazem os requisitos estabelecidos nos n.os 2.4.5.1 e 2.4.5.2, o fabricante ou o seu mandatário deve efectuar ou mandar efectuar os ensaios apropriados para cada tipo de máquina.
+
+2.4.5.4 - Perdas durante a paragem. - As máquinas devem ser concebidas e fabricadas de modo a impedir perdas quando a função de aplicação de pesticidas é parada.
+
+2.4.6 - Manutenção:
+
+2.4.6.1 - Limpeza. - As máquinas devem ser concebidas e fabricadas de modo a permitir uma limpeza fácil e completa sem contaminação do ambiente.
+
+2.4.6.2 - Assistência. - As máquinas devem ser concebidas e fabricadas de modo a facilitar a substituição das peças gastas sem contaminação do ambiente.
+
+2.4.7 - Inspecções. - Deve ser possível ligar facilmente às máquinas os instrumentos de medição necessários para verificar o seu correcto funcionamento.
+
+2.4.8 - Marcação de bicos de pulverização, elementos filtrantes e filtros. - Os bicos de pulverização, elementos filtrantes e filtros devem ser marcados de forma que o seu tipo e dimensão possam ser claramente identificados.
+
+2.4.9 - Indicação do pesticida utilizado. - Se for caso disso, as máquinas devem ser dotadas de um suporte específico para o operador colocar o nome do pesticida que está a ser utilizado.
+
+2.4.10 - Instruções. - As instruções devem fornecer as seguintes informações:
+
+a) As precauções a tomar durante as operações de mistura, carregamento, aplicação, esvaziamento, limpeza, assistência e transporte para evitar a contaminação do ambiente;
+
+b) As condições de utilização discriminadas em função dos vários ambientes de operação considerados, incluindo a preparação e a regulação correspondente necessária para assegurar que o pesticida é depositado apenas nas áreas alvo, minimizando simultaneamente as perdas em outras áreas, a fim de impedir a dispersão no ambiente e, quando adequado, para assegurar uma distribuição regular e a deposição homogénea do pesticida;
+
+c) A gama de tipos e dimensões dos bicos de pulverização, elementos filtrantes e filtros que podem ser utilizados com as máquinas;
+
+d) A frequência das verificações e os critérios e métodos para a substituição de peças sujeitas a desgaste que afectam o correcto funcionamento das máquinas, nomeadamente os bicos de pulverização, elementos filtrantes e filtros;
+
+e) A especificação da calibração, a manutenção diária, a preparação para o Inverno e outras verificações necessárias para assegurar o correcto funcionamento das máquinas;
+
+f) Os tipos de pesticidas que podem causar um funcionamento incorrecto das máquinas;
+
+g) A indicação de que o operador deverá manter actualizado o nome do pesticida que está a ser utilizado no suporte específico referido no n.º 2.4.9;
+
+h) A ligação e a utilização de quaisquer equipamentos ou acessórios especiais e as necessárias precauções a tomar;
+
+i) A indicação de que as máquinas podem ser submetidas a requisitos nacionais de inspecção regular por organismos designados, nos termos da Directiva n.º 2009/128/CE, do Parlamento Europeu e do Conselho, de 21 de Outubro, que estabelece um quadro de acção a nível comunitário para uma utilização sustentável dos pesticidas, transposta na parte relativa aos equipamentos de aplicação de produtos fitofarmacêuticos pelo Decreto-Lei n.º 86/2010, de 15 de Julho, que estabelece o regime de inspecção obrigatória dos equipamentos de aplicação de produtos fitofarmacêuticos autorizados para uso profissional;
+
+j) As características das máquinas que devem ser inspeccionadas para assegurar o seu correcto funcionamento;
+
+l) Instruções de ligação dos instrumentos de medição necessários.
 
 3 - Requisitos essenciais complementares de saúde e de segurança para limitar os perigos associados à mobilidade das máquinas
 
@@ -1173,3 +1233,5 @@ A paragem assim accionada não deve provocar uma desaceleração perigosa para o
 - O número de pessoas autorizadas no habitáculo;
 
 - A carga máxima de utilização.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 75/2011 - Diário da República n.º 117/2011, Série I de 2011-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2011-670021), em vigor a partir de 2011-12-15
