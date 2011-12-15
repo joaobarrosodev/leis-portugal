@@ -54,7 +54,7 @@ s) «Posição de chegada», código de designação do primeiro local de estaci
 
 t) «Posição de partida», código de designação do último local de estacionamento da aeronave antes da partida do aeroporto;
 
-u) «Causas dos atrasos», códigos normalizados de atrasos da IATA definidos no anexo 2 do documento ECODA «Digest – Annual 2008 Delays to Air Transport in Europe» sobre atrasos no transporte aéreo na Europa ([^17^](http://publications.europa.eu/resource/cellar/a103cf0c-cd2b-42a6-bc29-58d6b8b99cc2.0018.03/DOC_1#E0017)), acompanhados da duração dos atrasos. Se houver várias causas imputáveis ao voo, deve ser fornecida a lista de causas dos atrasos;
+u) «Causas dos atrasos», códigos normalizados de atrasos da IATA definidos no anexo 2 do documento ECODA «Digest – Annual 2008 Delays to Air Transport in Europe» sobre atrasos no transporte aéreo na Europa ([^18^](http://publications.europa.eu/resource/cellar/bc97634b-584b-4f8b-adc3-441898ea553f.0018.03/DOC_1#E0018)), acompanhados da duração dos atrasos. Se houver várias causas imputáveis ao voo, deve ser fornecida a lista de causas dos atrasos;
 
 v) «Informações sobre degelo e antigelo», indicação da realização ou não de operações de degelo ou antigelo e, em caso afirmativo, do local em que foram efectuadas (antes da saída da posição de partida ou à distância desta, após a saída da aeronave da posição de partida, ou seja, após a remoção dos calços);
 
