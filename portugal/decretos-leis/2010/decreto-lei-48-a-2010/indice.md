@@ -32,6 +32,8 @@
 
 [Artigo 2.º — Competência](anexo-i/artigo-0002.md)
 
+[Artigo 2.º-A — Âmbito de apreciação e decisão](anexo-i/artigo-0002-a.md)
+
 [Artigo 3.º — Acesso à comparticipação de medicamentos](anexo-i/artigo-0003.md)
 
 ### Capítulo II — Regimes de comparticipação de medicamentos
