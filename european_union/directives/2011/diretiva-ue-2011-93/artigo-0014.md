@@ -1,0 +1,3 @@
+###### Artigo 14.º — Não instauração de processo penal ou não aplicação de sanções à vítima
+
+Os Estados-Membros tomam, de acordo com os princípios fundamentais do seu ordenamento jurídico, as medidas necessárias para garantir que as autoridades nacionais competentes tenham a possibilidade de não instaurar acções penais ou de não aplicar sanções às crianças vítimas de abuso sexual e de exploração sexual pela sua participação em actividades criminosas que tenham sido forçadas a cometer como consequência directa de estarem submetidas a um dos actos referidos nos artigos 4.º, n.^os^ 2, 3, 5 e 6, e no artigo 5.º, n.º 6.
