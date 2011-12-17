@@ -6,4 +6,10 @@
 
 3 - Os trabalhos realizados ou os bens ou serviços adquiridos após a celebração do contrato e até à data da notificação da recusa do visto poderão ser pagos após esta notificação, desde que o respectivo valor não ultrapasse a programação contratualmente estabelecida para o mesmo período.
 
+4 - Os actos, contratos e demais instrumentos sujeitos à fiscalização prévia do Tribunal de Contas cujo valor seja superior a (euro) 950 000 não produzem quaisquer efeitos antes do visto ou declaração de conformidade.
+
+5 - O disposto no número anterior não é aplicável aos contratos celebrados na sequência de procedimento de ajuste directo por motivos de urgência imperiosa resultante de acontecimentos imprevisíveis pela entidade adjudicante, que não lhe sejam em caso algum imputáveis, e não possam ser cumpridos os prazos inerentes aos demais procedimentos previstos na lei.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 61/2011 - Diário da República n.º 234/2011, Série I de 2011-12-07](https://diariodarepublica.pt/dr/detalhe/lei/61-2011-145255), em vigor a partir de 2011-12-17
+
 > Alterado pelo/a Artigo 82.º do/a [Lei n.º 87-B/98 - Diário da República n.º 301/1998, 5º Suplemento, Série I-A de 1998-12-31](https://diariodarepublica.pt/dr/detalhe/lei/87-b-1998-570520), em vigor a partir de 1999-01-01

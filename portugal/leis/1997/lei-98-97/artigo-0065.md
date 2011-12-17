@@ -22,9 +22,11 @@ i) Pela utilização de dinheiros ou outros valores públicos em finalidade dive
 
 j) Pelo não acatamento reiterado e injustificado das injunções e das recomendações do Tribunal;
 
-l) Pela violação de normas legais ou regulamentares relativas à admissão de pessoal.
+l) Pela violação de normas legais ou regulamentares relativas à contratação pública, bem como à admissão de pessoal;
 
-2 - As multas referidas no número anterior têm como limite mínimo o montante correspondente a 15 UC e como limite máximo o correspondente a 150 UC.
+m) Pelo não accionamento dos mecanismos legais relativos ao exercício do direito de regresso, à efectivação de penalizações ou a restituições devidas ao erário público.
+
+2 - As multas referidas no número anterior têm como limite mínimo o montante correspondente a 25 UC e como limite máximo o correspondente a 180 UC.
 
 3 - Se o responsável proceder ao pagamento da multa em fase anterior à de julgamento, o montante a liquidar é o mínimo.
 
@@ -43,6 +45,8 @@ a) Se evidenciar suficientemente que a falta só pode ser imputada ao seu autor 
 b) Não tiver havido antes recomendação do Tribunal de Contas ou de qualquer órgão de controlo interno ao serviço auditado para correcção da irregularidade do procedimento adoptado;
 
 c) Tiver sido a primeira vez que o Tribunal de Contas ou um órgão de controlo interno tenham censurado o seu autor pela sua prática.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 61/2011 - Diário da República n.º 234/2011, Série I de 2011-12-07](https://diariodarepublica.pt/dr/detalhe/lei/61-2011-145255), em vigor a partir de 2011-12-17
 
 > Alterado pelo/a [Lei n.º 35/2007 - Diário da República n.º 155/2007, Série I de 2007-08-13](https://diariodarepublica.pt/dr/detalhe/lei/35-2007-636951), em vigor a partir de 2007-08-18
 

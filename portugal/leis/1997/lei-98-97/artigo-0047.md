@@ -2,13 +2,13 @@
 
 1 - Excluem-se do disposto no artigo anterior:
 
-a) Os actos e contratos praticados ou celebrados pelas entidades referidas nos n.os 2 e 3 do artigo 2.º, sem prejuízo do disposto na alínea c) do n.º 1 do artigo 5.º, bem como os actos do Governo e dos Governos Regionais que não determinem encargos orçamentais ou de tesouraria e se relacionem exclusivamente com a tutela e gestão dessas entidades;
+a) Os actos e contratos praticados ou celebrados pelas entidades referidas nas alíneas a), b) e c) do n.º 2 do artigo 2.º, de valor inferior a (euro) 5 000 000, bem como os actos do Governo e dos Governos Regionais que não determinem encargos orçamentais ou de tesouraria e se relacionem exclusivamente com a tutela e gestão dessas entidades;
 
 b) Os títulos definitivos dos contratos precedidos de minutas visadas;
 
 c) Os contratos de arrendamento, bem como os de fornecimento de água, gás e electricidade ou celebrados com empresas de limpeza, de segurança de instalações e de assistência técnica;
 
-d) Os contratos adicionais aos contratos visados;
+d) Os actos ou contratos que, no âmbito de empreitadas de obras públicas já visadas, titulem a execução de trabalhos a mais ou de suprimento de erros e omissões, os quais ficam sujeitos a fiscalização concomitante e sucessiva;
 
 e) Os contratos destinados a estabelecer condições de recuperação de créditos do Estado;
 
@@ -16,7 +16,9 @@ f) Contratos de aquisição de serviços celebrados com instituições sem fins 
 
 g) Outros actos, diplomas, despachos ou contratos já especialmente previstos na lei.
 
-2 - Os contratos referidos na alínea d) do número anterior são remetidos ao Tribunal de Contas no prazo de 15 dias a contar do início da sua execução.
+2 - Os actos, contratos ou documentação referidos na alínea d) do número anterior são remetidos ao Tribunal de Contas no prazo de 60 dias a contar do início da sua execução.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 61/2011 - Diário da República n.º 234/2011, Série I de 2011-12-07](https://diariodarepublica.pt/dr/detalhe/lei/61-2011-145255), em vigor a partir de 2010-04-29
 
 > Alterado pelo/a Artigo 140.º do/a [Lei n.º 3-B/2010 - Diário da República n.º 82/2010, 1º Suplemento, Série I de 2010-04-28](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), em vigor a partir de 2010-04-29
 
