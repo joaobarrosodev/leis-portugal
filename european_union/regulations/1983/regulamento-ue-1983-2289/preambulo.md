@@ -1,15 +1,9 @@
-de 29 de Julho de 1983
+> 1983R2289 — PT — 19.12.2011 — 007.001
 
-que fixa as disposições de aplicação dos artigos 70.º a 78.º do Regulamento (CEE) n.º 918/83 do Conselho relativo ao estabelecimento do regime comunitário das franquias aduaneiras
+> Este documento constitui um instrumento de documentação e não vincula as instituições
 
-A COMISSÃO DAS COMUNIDADES EUROPEIAS,
+[►B](http://publications.europa.eu/resource/celex/31983R2289) [REGULAMENTO (CEE) N.º 2289/83 DA COMISSÃO](http://publications.europa.eu/resource/celex/31983R2289) [de 29 de Julho de 1983](http://publications.europa.eu/resource/celex/31983R2289) [que fixa as disposições de aplicação dos artigos 70.º a 78.º do Regulamento (CEE) n.º 918/83 do Conselho relativo ao estabelecimento do regime comunitário das franquias aduaneiras](http://publications.europa.eu/resource/celex/31983R2289) (JO L 220, 11.8.1983, p.15)
 
-Tendo em conta o Tratado que institui a Comunidade Económica Europeia,
+**revogado por:**
 
-Tendo em conta o Regulamento (CEE) n.º 918/83 do Conselho, de 28 de Março de 1983, relativo ao estabelecimento do regime comunitário das franquias aduaneiras ([^1^](http://publications.europa.eu/resource/cellar/6e6d27e1-7012-417b-8dd9-f49805bd1b54.0017.03/DOC_1#E0001)) e, nomeadamente, o seu artigo 143.º,
-
-Considerando que o Regulamento (CEE) n.º 918/83 substituiu, pelos seus artigos 70.º a 78.º, o Regulamento (CEE) n.º 1028/79 do Conselho, de 8 de Maio de 1979, relativo à importação com franquia dos direitos da pauta aduaneira comum de objectos destinados a pessoas deficientes ([^2^](http://publications.europa.eu/resource/cellar/6e6d27e1-7012-417b-8dd9-f49805bd1b54.0017.03/DOC_1#E0002)); que é, por consequência, necessário substituir o Regulamento (CEE) n.º 2783/79 da Comissão, de 12 de Dezembro de 1979, que fixa as disposições de aplicação do Regulamento (CEE) n.º 1028/79 ([^3^](http://publications.europa.eu/resource/cellar/6e6d27e1-7012-417b-8dd9-f49805bd1b54.0017.03/DOC_1#E0003)) por um novo regulamento fixando as disposições de aplicação dos artigos 70.º a 78.º do Regulamento (CEE) n.º 918/83;
-
-Considerando que as medidas previstas no presente regulamento estão conformes com o parecer do Comité das Franquais Aduaneiras,
-
-ADOPTOU O PRESENTE REGULAMENTO:
+- [Regulamento de Execução (UE) n.o 1224/2011 da Comissão de 28 de Novembro de 2011](http://publications.europa.eu/resource/celex/32011R1224) — L 314 — 14 — 29.11.2011
