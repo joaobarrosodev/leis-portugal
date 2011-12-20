@@ -1,3 +1,5 @@
 ###### Artigo 7.º — Órgão consultivo
 
-O Conselho Superior de Finanças é o órgão consultivo do MFAP.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 117/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-2011-145590), publicado em 2011-12-15.

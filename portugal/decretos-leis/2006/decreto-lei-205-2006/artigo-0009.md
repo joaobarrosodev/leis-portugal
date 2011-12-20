@@ -1,5 +1,5 @@
 ###### Artigo 9.º — Sector empresarial do Estado
 
-1 - Sem prejuízo dos poderes conferidos por lei ao Conselho de Ministros, a competência relativa à definição das orientações das empresas participadas, bem como ao acompanhamento da sua execução, é exercida pelo membro do Governo responsável pela área das Finanças em articulação com o membro do Governo responsável pela Economia e com o membro do Governo competente em razão da matéria.
+(Revogado.)
 
-2 - Sem prejuízo dos poderes conferidos por lei ao Conselho de Ministros e a outros ministros, o membro do Governo responsável pelas Finanças exerce em relação às demais entidades do sector empresarial do Estado as competências que lhe são atribuídas por lei.
+> Revogado pelo/a [Decreto-Lei n.º 117/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-2011-145590), publicado em 2011-12-15.

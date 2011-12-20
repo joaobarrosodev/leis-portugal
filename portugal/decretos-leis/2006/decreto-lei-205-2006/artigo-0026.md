@@ -1,3 +1,5 @@
 ###### Artigo 26.º — Banco de Portugal
 
-O Banco de Portugal é independente no exercício das suas funções, estando sujeito à tutela do MFAP, enquanto autoridade de supervisão e regulação do sector financeiro, nos termos previstos na lei e no respectivo estatuto.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 117/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-2011-145590), publicado em 2011-12-15.

@@ -1,3 +1,5 @@
 ###### Artigo 32.º — Quadro de pessoal dirigente
 
-São aprovados os mapas de dirigentes superiores da administração directa e indirecta do MFAP, constantes dos anexos I e II ao presente decreto-lei, respectivamente, do qual fazem parte integrante.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 117/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-2011-145590), publicado em 2011-12-15.

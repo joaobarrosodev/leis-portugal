@@ -1,7 +1,5 @@
 ###### Artigo 8.º — Outras estruturas
 
-No âmbito do MFAP funcionam ainda:
+(Revogado.)
 
-a) A Comissão de Acompanhamento das Reprivatizações;
-
-b) O Conselho de Garantias Financeiras à Exportação e ao Investimento.
+> Revogado pelo/a [Decreto-Lei n.º 117/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-2011-145590), publicado em 2011-12-15.

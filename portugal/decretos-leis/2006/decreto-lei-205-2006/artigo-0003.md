@@ -1,3 +1,5 @@
 ###### Artigo 3.º — Estrutura geral
 
-O MFAP prossegue as suas atribuições através de serviços integrados na administração directa do Estado, de organismos integrados na administração indirecta do Estado, de órgãos consultivos, de entidades integradas no sector empresarial do Estado e de outras estruturas.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 117/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-2011-145590), publicado em 2011-12-15.

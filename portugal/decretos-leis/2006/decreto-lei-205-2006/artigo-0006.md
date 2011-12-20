@@ -1,9 +1,5 @@
 ###### Artigo 6.º — Entidades administrativas independentes
 
-São entidades administrativas independentes de supervisão e regulação do sistema financeiro:
+(Revogado.)
 
-a) O Banco de Portugal;
-
-b) O Instituto de Seguros de Portugal;
-
-c) A Comissão do Mercado de Valores Mobiliários.
+> Revogado pelo/a [Decreto-Lei n.º 117/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-2011-145590), publicado em 2011-12-15.

@@ -1,3 +1,5 @@
 ###### Artigo 34.º — Referências legais
 
-As referências legais feitas aos serviços e organismos objecto de extinção, fusão e reestruturação referidos no artigo anterior, consideram-se feitas aos serviços e organismos que passam a integrar as respectivas atribuições.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 117/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-2011-145590), publicado em 2011-12-15.

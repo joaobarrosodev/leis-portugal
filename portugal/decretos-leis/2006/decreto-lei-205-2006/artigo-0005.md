@@ -1,9 +1,5 @@
 ###### Artigo 5.º — Administração indirecta do Estado
 
-Prosseguem atribuições do MFAP, sob superintendência e tutela do respectivo ministro, os seguintes organismos:
+(Revogado.)
 
-a) A Caixa Geral de Aposentações, I. P.;
-
-b) O Instituto Nacional de Administração, I. P.;
-
-c) O Instituto de Gestão do Crédito Público, I. P.
+> Revogado pelo/a [Decreto-Lei n.º 117/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-2011-145590), publicado em 2011-12-15.
