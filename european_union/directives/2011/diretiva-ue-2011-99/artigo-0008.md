@@ -1,0 +1,7 @@
+###### Artigo 8.º — Procedimento de transmissão
+
+1. Para transmitir a decisão europeia de protecção à autoridade competente do Estado de execução, a autoridade competente do Estado de emissão utiliza qualquer meio que permita conservar registo escrito, por forma a que a autoridade competente do Estado de execução possa verificar a sua autenticidade. Todas as comunicações oficiais são também efectuadas directamente entre essas autoridades competentes.
+
+2. Se a autoridade competente do Estado de execução ou do Estado de emissão não for conhecida da autoridade competente do outro Estado, esta última autoridade procede a todas as inquirições pertinentes, inclusive através dos pontos de contacto da Rede Judiciária Europeia referida na Decisão 2008/976/JAI do Conselho, de 16 de Dezembro de 2008, sobre a Rede Judiciária Europeia [([^9])](http://publications.europa.eu/resource/cellar/889ad315-bb9b-42a8-9941-13a5c6a54fb3.0010.03/DOC_1#ntr9-L_2011338PT.01000201-E0009), do membro nacional da Eurojust ou do sistema nacional de coordenação da Eurojust do seu Estado, a fim de obter as informações necessárias.
+
+3. Se uma autoridade do Estado de execução receber uma decisão europeia de protecção e não tiver competência para reconhecê-la, transmite oficiosamente essa decisão à autoridade competente e informa sem demora a autoridade competente do Estado de emissão por qualquer meio que permita conservar registo escrito.

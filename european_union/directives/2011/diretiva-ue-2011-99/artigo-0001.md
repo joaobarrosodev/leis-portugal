@@ -1,0 +1,3 @@
+###### Artigo 1.º — Objectivo
+
+A presente directiva estabelece regras que permitem a uma autoridade judicial ou equivalente de um Estado-Membro, no qual foi adoptada uma medida de protecção destinada a proteger uma pessoa contra um acto criminoso de outra pessoa que possa pôr em perigo a sua vida, integridade física ou psicológica, dignidade, liberdade pessoal ou integridade sexual, emitir uma decisão europeia de protecção que permita à autoridade competente de outro Estado-Membro dar continuidade à protecção da pessoa no território deste último, na sequência de uma conduta criminosa ou alegada conduta criminosa, de acordo com a legislação do Estado-Membro de emissão.

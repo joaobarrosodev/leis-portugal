@@ -1,0 +1,9 @@
+###### Artigo 9.º — Medidas no Estado de execução
+
+1. Ao receber uma decisão europeia de protecção transmitida nos termos do artigo 8.º, a autoridade competente do Estado de execução reconhece essa decisão sem demora injustificada e toma todas as medidas que seriam aplicáveis ao abrigo da sua legislação nacional num caso semelhante para assegurar a protecção da pessoa protegida, a menos que decida invocar um dos motivos de recusa do reconhecimento referidos no artigo 10.º. O Estado de execução pode aplicar, ao abrigo do seu direito nacional, medidas penais, administrativas ou civis.
+
+2. A medida adoptada pela autoridade competente do Estado de execução nos termos do n.º 1, bem como qualquer outra medida tomada com base numa decisão subsequente referida no artigo 11.º, deve corresponder, tanto quanto possível, à medida de protecção adoptada no Estado de emissão.
+
+3. A autoridade competente do Estado de execução informa a pessoa causadora de perigo, a autoridade competente do Estado de emissão e a pessoa protegida sobre todas as medidas adoptadas nos termos do n.º 1, bem como sobre os eventuais efeitos jurídicos do incumprimento destas medidas, tal como previsto na legislação nacional e nos termos do artigo 11.º, n.º 2. Não serão dados a conhecer à pessoa causadora do perigo o endereço ou outros dados de contacto da pessoa protegida, salvo se tal for necessário para a execução da medida adoptada nos termos do n.º 1.
+
+4. Se a autoridade competente do Estado de execução considerar que as informações transmitidas com a decisão europeia de protecção nos termos do artigo 7.º estão incompletas, informa sem demora a autoridade competente do Estado de emissão por qualquer meio que permita conservar registo escrito, estabelecendo um prazo razoável para que ela preste a informação em falta.
