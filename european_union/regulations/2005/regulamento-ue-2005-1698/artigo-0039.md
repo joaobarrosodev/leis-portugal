@@ -22,6 +22,6 @@ c) O beneficiário em causa seja informado desta possibilidade no momento em que
 
 4. Se for caso disso, os beneficiários podem ser seleccionados com base em concursos, segundo critérios de eficiência em termos económicos e ambientais.
 
-4. O apoio é limitado ao montante máximo estabelecido no [**►M5**](http://publications.europa.eu/resource/celex/309R0074) Anexo I**◄**.
+4. O apoio é limitado ao montante máximo estabelecido no [**►M5**](http://publications.europa.eu/resource/celex/32009R0074) Anexo I**◄**.
 
 5. Para a conservação dos recursos genéticos na agricultura, pode ser concedido apoio a operações não abrangidas por disposições ao abrigo dos n.^os^ 1 a 4.

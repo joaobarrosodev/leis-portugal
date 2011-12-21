@@ -30,6 +30,20 @@ Não obstante os limites máximos estabelecidos no n.º 3, a contribuição do F
 
 4-B. Em derrogação dos limites máximos fixados nos n.^os^ 3 e 4, a taxa de contribuição do FEADER para as despesas a pagar pelos Estados-Membros no decurso de 2009 pode ser aumentada de 10 pontos percentuais suplementares, no máximo. Os limites máximos fixados nos n.^os^ 3 e 4 devem, no entanto, ser respeitados para as despesas públicas totais efectuadas durante o período de programação.
 
+4-C. Em derrogação dos limites máximos fixados nos n.os 3, 4 e 5, a taxa de contribuição do Feader pode ser aumentada até um máximo de 95 % das despesas públicas elegíveis nas regiões elegíveis para o objectivo da convergência, nas regiões ultraperiféricas e nas ilhas menores do mar Egeu, e de 85 % das despesas públicas elegíveis nas restantes regiões. Estas taxas aplicam-se às novas despesas elegíveis referidas em cada declaração de despesas certificada e efectuadas durante o período em que o Estado-Membro cumpra uma das seguintes condições:
+
+a) Ser-lhe concedida assistência financeira ao abrigo do Regulamento (UE) n.º 407/2010 do Conselho, de 11 de Maio de 2010, que cria um mecanismo europeu de estabilização financeira ([^29^](http://publications.europa.eu/resource/cellar/fc7c571f-de8d-47e5-a206-b72fb8f39b5d.0018.03/DOC_1#E0029)) ou ter-lhe sido concedida ajuda financeira por outros Estados-Membros da área do euro antes da entrada em vigor do referido regulamento;
+
+b) Ser-lhe concedida assistência financeira a médio prazo ao abrigo do Regulamento (CE) n.º 332/2002 do Conselho, de 18 de Fevereiro de 2002, que estabelece um mecanismo de apoio financeiro a médio prazo às balanças de pagamentos dos Estados-Membros ([^30^](http://publications.europa.eu/resource/cellar/fc7c571f-de8d-47e5-a206-b72fb8f39b5d.0018.03/DOC_1#E0030));
+
+c) Ser-lhe concedida assistência financeira nos termos do Tratado que institui o Mecanismo Europeu de Estabilidade.
+
+Os Estados-Membros que pretendam beneficiar da derrogação prevista no primeiro parágrafo devem apresentar à Comissão o correspondente pedido de alteração do seu programa de desenvolvimento rural. A derrogação é aplicável após a aprovação pela Comissão da alteração do programa, e cessa quando o Estado-Membro deixar de cumprir as condições estabelecidas nas alíneas a), b) ou c) do primeiro parágrafo. Em qualquer caso, a derrogação prevista no primeiro parágrafo só se aplica às despesas efectuadas pelos organismos pagadores até 31 de Dezembro de 2013.
+
+Quando a derrogação prevista no primeiro parágrafo caducar, os Estados-Membros devem enviar à Comissão uma proposta de alteração do programa que inclua um novo plano de financiamento compatível com as taxas máximas aplicáveis antes da concessão da derrogação.
+
+Se o Estado-Membro não apresentar à Comissão uma proposta de alteração do seu programa de desenvolvimento rural que inclua um novo plano de financiamento na data em que, nos termos do segundo parágrafo, a derrogação caduque, ou se o plano de financiamento notificado não for compatível com as taxas máximas fixadas nos n.^os^ 3, 4 e 5, as referidas taxas aplicam-se automaticamente a partir dessa data.
+
 5. Para os Estados-Membros que optem por um programa específico nos termos do segundo parágrafo do n.º 3 do artigo 66.º, o limite máximo da contribuição do FEADER é de 50% das despesas públicas elegíveis.
 
 6. As medidas de assistência técnica tomadas por iniciativa da Comissão, ou em seu nome, podem ser financiadas a 100%.

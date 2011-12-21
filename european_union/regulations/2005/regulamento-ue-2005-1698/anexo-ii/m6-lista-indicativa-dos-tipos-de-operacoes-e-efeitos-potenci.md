@@ -1,4 +1,4 @@
-### [►M6](http://publications.europa.eu/resource/celex/309R0473) Lista indicativa dos tipos de operações e efeitos potenciais relacionados com as prioridades referidas nas alíneas a) a f) do n.º 1 do artigo 16.º-A.◄
+### [►M6](http://publications.europa.eu/resource/celex/32009R0473) Lista indicativa dos tipos de operações e efeitos potenciais relacionados com as prioridades referidas nas alíneas a) a f) do n.º 1 do artigo 16.º-A.◄
 
 | Prioridade: Atenuação e adaptação às alterações climáticas |  |  |
 | --- | --- | --- |

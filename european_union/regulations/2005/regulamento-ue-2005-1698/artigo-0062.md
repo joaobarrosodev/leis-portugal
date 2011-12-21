@@ -6,7 +6,7 @@ Grupos de acção local
 
 a) Devem propor uma estratégia local de desenvolvimento integrada baseada, no mínimo, nos elementos referidos nas alíneas a) a d) e g) do artigo 61.º e ser responsáveis pela sua execução;
 
-b) Devem ser um grupo já beneficiário das iniciativas Leader II ([^20^](http://publications.europa.eu/resource/cellar/f9730b05-26cc-482a-8c3b-9e418884962f.0018.03/DOC_1#E0020)) ou Leader + ([^21^](http://publications.europa.eu/resource/cellar/f9730b05-26cc-482a-8c3b-9e418884962f.0018.03/DOC_1#E0021)) ou constituído de acordo com a abordagem Leader, ou um novo grupo que represente parceiros dos vários sectores socioeconómicos locais no território em causa. Ao nível da tomada de decisões, os parceiros sociais e económicos, assim como outros representantes da sociedade civil, tais como agricultores, mulheres rurais, jovens e respectivas associações, devem representar, no mínimo, 50% da parceria local;
+b) Devem ser um grupo já beneficiário das iniciativas Leader II ([^20^](http://publications.europa.eu/resource/cellar/fc7c571f-de8d-47e5-a206-b72fb8f39b5d.0018.03/DOC_1#E0020)) ou Leader + ([^21^](http://publications.europa.eu/resource/cellar/fc7c571f-de8d-47e5-a206-b72fb8f39b5d.0018.03/DOC_1#E0021)) ou constituído de acordo com a abordagem Leader, ou um novo grupo que represente parceiros dos vários sectores socioeconómicos locais no território em causa. Ao nível da tomada de decisões, os parceiros sociais e económicos, assim como outros representantes da sociedade civil, tais como agricultores, mulheres rurais, jovens e respectivas associações, devem representar, no mínimo, 50% da parceria local;
 
 c) Devem demonstrar capacidade para definir e executar uma estratégia de desenvolvimento na zona;
 

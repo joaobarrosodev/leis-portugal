@@ -8,7 +8,7 @@ Disposições gerais
 
 3. A avaliação é organizada, consoante o caso, sob a responsabilidade dos Estados-Membros ou da Comissão.
 
-4. As avaliações referidas no n.º 1 são efectuadas por avaliadores independentes. Os resultados são facultados ao público nos termos do Regulamento (CE) n.º 1049/2001 do Parlamento Europeu e do Conselho, de 30 de Maio de 2001, relativo ao acesso do público aos documentos do Parlamento Europeu, do Conselho e da Comissão ([^30^](http://publications.europa.eu/resource/cellar/f9730b05-26cc-482a-8c3b-9e418884962f.0018.03/DOC_1#E0030)).
+4. As avaliações referidas no n.º 1 são efectuadas por avaliadores independentes. Os resultados são facultados ao público nos termos do Regulamento (CE) n.º 1049/2001 do Parlamento Europeu e do Conselho, de 30 de Maio de 2001, relativo ao acesso do público aos documentos do Parlamento Europeu, do Conselho e da Comissão ([^32^](http://publications.europa.eu/resource/cellar/fc7c571f-de8d-47e5-a206-b72fb8f39b5d.0018.03/DOC_1#E0032)).
 
 5. Os Estados-Membros disponibilizam os recursos humanos e financeiros necessários para a realização das avaliações, organizam a produção e recolha dos dados necessários e utilizam os vários elementos de informação fornecidos pelo sistema de acompanhamento.
 
