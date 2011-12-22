@@ -1,0 +1,3 @@
+## Anexo A — ESTATUTOS DA COMISSÃO DE RECRUTAMENTO E SELECÇÃO PARA A ADMINISTRAÇÃO PÚBLICA
+
+(a que se refere o artigo 5.º)
