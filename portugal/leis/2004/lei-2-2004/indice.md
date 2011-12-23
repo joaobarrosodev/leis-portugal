@@ -48,13 +48,17 @@
 
 [Artigo 17.º — Incompatibilidades, impedimentos e inibições](artigo-0017.md)
 
-### Capítulo II — Recrutamento, provimento e cessação de funções
+### Capítulo II — Recrutamento, selecção e provimento e cessação de funções
 
-#### Secção I — Recrutamento e provimento dos cargos de direcção superior
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 64/2011 - Diário da República n.º 244/2011, Série I de 2011-12-22](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), em vigor a partir de 2011-12-23
+
+#### Secção I — Recrutamento, selecção e provimento dos cargos de direcção superior
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 64/2011 - Diário da República n.º 244/2011, Série I de 2011-12-22](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), em vigor a partir de 2011-12-23
 
 [Artigo 18.º — Recrutamento para os cargos de direcção superior](artigo-0018.md)
 
-[Artigo 19.º — Provimento nos cargos de direcção superior](artigo-0019.md)
+[Artigo 19.º — Selecção e provimento nos cargos de direcção superior](artigo-0019.md)
 
 [Artigo 19.º-A — Carta de Missão](artigo-0019-a.md)
 
@@ -82,7 +86,7 @@
 
 #### Secção V — Substituição
 
-[Artigo 27.º — Nomeação em substituição](artigo-0027.md)
+[Artigo 27.º — Designação em substituição](artigo-0027.md)
 
 ### Capítulo III — Direitos e deveres
 

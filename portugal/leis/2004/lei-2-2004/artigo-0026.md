@@ -8,8 +8,10 @@
 
 4 - O direito à indemnização prevista nos números anteriores só é reconhecido nos casos em que à cessação da comissão de serviço não se siga imediatamente novo exercício de funções dirigentes em cargo de nível igual ou superior, ou exercício de outro cargo público com o nível remuneratório igual ou superior.
 
-5 - O exercício das funções referidas no número anterior, no período a que se reporta a indemnização, determina a obrigatoriedade da reposição da importância correspondente à diferença entre o número de meses a que respeite a indemnização percebida e o número de meses que mediar até à nova nomeação.
+5 - O exercício das funções referidas no número anterior, no período a que se reporta a indemnização, determina a obrigatoriedade da reposição da importância correspondente à diferença entre o número de meses a que respeite a indemnização percebida e o número de meses que mediar até à nova designação.
 
-6 - Para efeitos do disposto no número anterior, a nova nomeação será acompanhada de declaração escrita do interessado, de que não recebeu ou de que irá proceder à reposição da indemnização recebida, a qual será comunicada aos serviços processadores.
+6 - Para efeitos do disposto no número anterior, a nova designação será acompanhada de declaração escrita do interessado, de que não recebeu ou de que irá proceder à reposição da indemnização recebida, a qual será comunicada aos serviços processadores.
+
+> Republicado pelo/a Anexo B do/a [Lei n.º 64/2011 - Diário da República n.º 244/2011, Série I de 2011-12-22](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), em vigor a partir de 2011-12-23
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 51/2005 - Diário da República n.º 166/2005, Série I-A de 2005-08-30](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), em vigor a partir de 2005-09-04
