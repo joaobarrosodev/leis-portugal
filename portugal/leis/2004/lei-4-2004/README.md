@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-01-01 | Lei n.º 64-A/2008 |
 | 2011-11-29 | Lei n.º 57/2011 |
 | 2011-12-06 | Decreto-Lei n.º 116/2011 |
+| 2011-12-23 | Lei n.º 64/2011 |

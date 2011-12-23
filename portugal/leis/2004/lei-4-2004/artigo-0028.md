@@ -30,7 +30,9 @@ f) Os encargos orçamentais e respectivo cabimento orçamental.
 
 9 - É aplicável às comissões e aos grupos de trabalho e de projecto, com as necessárias adaptações, o disposto nos n.os 2 a 7.
 
-10 - Os responsáveis das estruturas de missão, das comissões e dos grupos de trabalho ou de projecto são livremente nomeados e exonerados, sendo-lhes aplicável, com as necessárias adaptações, o disposto no n.º 2 do artigo 24.º e na alínea h) do n.º 1 do artigo 25.º da Lei n.º 2/2004, de 15 de Janeiro.
+10 - Os responsáveis das estruturas de missão, das comissões e dos grupos de trabalho ou de projecto são livremente designados e exonerados.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 64/2011 - Diário da República n.º 244/2011, Série I de 2011-12-22](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), em vigor a partir de 2011-12-23
 
 > Alterado pelo/a Artigo 31.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01
 
