@@ -1,6 +1,6 @@
 ###### Artigo 14.º — Informação sobre os preços
 
-A Comissão informa mensalmente o Comité de Gestão para a Organização Comum dos Mercados Agrícolas do preço médio do açúcar branco registado no terceiro mês anterior à data da informação.
+A Comissão informa mensalmente o Comité de Gestão para a Organização Comum dos Mercados Agrícolas do preço médio do açúcar branco comunicado no mês anterior à data da informação.
 
 O preço é diferenciado por açúcar branco de quota e extra-quota.
 

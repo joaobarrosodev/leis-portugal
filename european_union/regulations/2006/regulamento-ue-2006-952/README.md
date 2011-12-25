@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-05-30 | REGULAMENTO (CE) N. o 551/2007 |
 | 2008-10-01 | REGULAMENTO (CE) N. o 707/2008 e mais 1 ato |
 | 2009-11-13 | REGULAMENTO (CE) N. o 1053/2009 |
+| 2011-12-25 | REGULAMENTO DE EXECUÇÃO (UE) N. o 1369/2011 |
