@@ -1,6 +1,6 @@
 ###### Artigo 4.º
 
-1. A Comissão fixa os montantes líquidos resultantes da aplicação da modulação voluntária com base:
+1. A Comissão fixa, sem aplicar o artigo 6.º-A, os montantes líquidos resultantes da aplicação da modulação voluntária por meio de actos de execução, com base:
 
 a) No caso da taxa única de modulação voluntária a nível nacional, num cálculo;
 

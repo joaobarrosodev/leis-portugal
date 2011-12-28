@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2007-04-05 | Regulamento (CE) n. o 378/2007 do Conselho, de 27 de Março de 2007 |
 | 2009-01-01 | REGULAMENTO (CE) N.O 73/2009 |
+| 2011-12-28 | REGULAMENTO (UE) N. o 1231/2011 |
