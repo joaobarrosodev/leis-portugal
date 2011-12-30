@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2011-10-26 | Declaração de Rectificação n.º 1603/2011 |
+| 2011-12-30 | Declaração de Rectificação n.º 1989/2011 |

@@ -6,7 +6,9 @@ Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n
 
 deve ler-se:
 
-«2 - O presente despacho produz efeitos a 1 de Julho de 2001.
+«2 - O presente despacho produz efeitos a 1 de Julho de 2011.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 1989/2011](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/1989-2011-3477660), publicado em 2011-12-30.
 
 3 - A funcionária é nomeada para o exercício do referido cargo por possuir reconhecida aptidão e experiência profissional adequada, conforme curriculum vitae em anexo.»
 
