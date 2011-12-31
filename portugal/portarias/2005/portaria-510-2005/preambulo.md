@@ -16,7 +16,7 @@ Manda o Governo, pelos Ministros de Estado e das Finanças e da Economia e da In
 
 3.º (Revogado.)
 
-4.º A taxa do ISP aplicável ao petróleo colorido e marcado, classificado pelo código NC 2710 19 25, é igual a (euro) 110,64 por 1000 l.
+4.º (Revogado.)
 
 5.º (Revogado.)
 
@@ -28,9 +28,9 @@ Manda o Governo, pelos Ministros de Estado e das Finanças e da Economia e da In
 
 9.º(Revogado.)
 
-10.º A taxa do ISP aplicável aos produtos petrolíferos e energéticos classificados pelos códigos NC 2710 19 83 a 2710 19 93 é igual a (euro) 4,78 por 1000 kg.
+10.º(Revogado.)
 
-11.º A taxa do ISP aplicável aos produtos petrolíferos e energéticos classificados pelos códigos NC 2710 19 81, 2710 19 99, 3811 21 00 e 3811 29 00 é igual a (euro) 21,28 por 1000 kg.
+11.º (Revogado.)
 
 12.º São revogadas as Portarias n.os 93/2004, de 23 de Janeiro, e 149-A/2004, de 12 de Fevereiro.
 
@@ -45,3 +45,5 @@ Em 31 de Maio de 2005.
 > Alterado pelo/a [Portaria n.º 16-C/2008 - Diário da República n.º 6/2008, 1º Suplemento, Série I de 2008-01-09](https://diariodarepublica.pt/dr/detalhe/portaria/16-c-2008-242876), em vigor a partir de 2008-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 99/2011 - Diário da República n.º 50/2011, Série I de 2011-03-11](https://diariodarepublica.pt/dr/detalhe/portaria/99-2011-278176), em vigor a partir de 2011-03-12
+
+> Alterado pelo/a Artigo 12.º do/a [Portaria n.º 320-D/2011 - Diário da República n.º 250/2011, 3º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/portaria/320-d-2011-243737), em vigor a partir de 2011-12-31, produz efeitos a partir de 2012-01-01
