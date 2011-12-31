@@ -4,4 +4,10 @@
 
 2 - A revisão da avaliação para os efeitos previstos no número anterior é ainda efectuada com fundamento em alterações relevantes.
 
-3 - Ao procedimento de revisão aplicam-se os artigos 73.º a 76.º
+3 - Ao procedimento de revisão aplicam-se os artigos 73.º a 76.º, sem prejuízo do disposto no n.º 4.
+
+4 - A revisão da avaliação de trabalhador integrado num centro de emprego protegido ou num contrato de emprego apoiado em entidade empregadora deve ser promovida em articulação com as equipas destas entidades.
+
+5 - A articulação prevista no número anterior pressupõe, nomeadamente, a partilha de processos, procedimentos e decisões.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 24/2011 - Diário da República n.º 115/2011, Série I de 2011-06-16](https://diariodarepublica.pt/dr/detalhe/lei/24-2011-669997), em vigor a partir de 2011-12-31

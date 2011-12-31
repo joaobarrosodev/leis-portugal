@@ -4,7 +4,7 @@
 
 a) Um médico, preferencialmente especialista de medicina do trabalho;
 
-b) Dois técnicos superiores da área do emprego e formação profissional.
+b) Dois técnicos superiores da área do emprego e formação profissional, um dos quais pertence obrigatoriamente à equipa técnica do centro de emprego protegido ou da entidade que promove o programa de emprego apoiado.
 
 2 - Em casos especiais e devidamente justificados pode acrescer a esta equipa outro técnico com competências complementares.
 
@@ -23,3 +23,5 @@ d) A análise dos processos de reabilitação médico, psicossocial, funcional e
 5 - O resultado da avaliação deve constar de relatório fundamentado, que se pronuncie também sobre a realização da fase complementar do procedimento de avaliação.
 
 6 - No caso de decisão negativa sobre a realização da fase complementar, compete à equipa técnica emitir parecer sobre o coeficiente de capacidade de trabalho a atribuir ao trabalhador, bem como sobre as condições a que deve obedecer a sua reabilitação profissional.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 24/2011 - Diário da República n.º 115/2011, Série I de 2011-06-16](https://diariodarepublica.pt/dr/detalhe/lei/24-2011-669997), em vigor a partir de 2011-12-31

@@ -4,7 +4,7 @@
 
 2 - As pessoas colectivas de direito privado sem fins lucrativos que pretendam apoios financeiros para a construção, instalação e equipamento do centro de emprego protegido, devem apresentar ao IEFP, I. P., um requerimento, acompanhado da documentação necessária para o efeito, designadamente estimativa dos custos e documentos legalmente exigidos para a realização da obra.
 
-3 - Os apoios à construção, equipamento e instalação do centro de emprego protegido podem ser concedidos até ao limite de 75 % das despesas de investimento elegíveis, nas modalidades cumuláveis de subsídio não reembolsável e empréstimo sem juros.
+3 - Os apoios à construção, equipamento e instalação do centro de emprego protegido podem ser concedidos até ao limite de 100 % das despesas de investimento elegíveis, nas modalidades cumuláveis de subsídio não reembolsável e empréstimo sem juros.
 
 4 - Os apoios previstos no número anterior não podem ultrapassar o valor de 30 vezes o IAS por posto de trabalho em regime de emprego protegido.
 
@@ -36,14 +36,18 @@ a) Estudos e projectos, desde que directamente ligados à realização do invest
 
 b) Fundo de maneio para início de actividade.
 
-9 - Em caso de cessação da actividade, cancelamento da autorização de funcionamento ou utilização dos apoios para outros fins:
+9 - São ainda elegíveis as despesas de manutenção e conservação de instalações e equipamentos, desde que devidamente fundamentadas e justificadas.
+
+10 - Em caso de cessação da actividade, cancelamento da autorização de funcionamento ou utilização dos apoios para outros fins:
 
 a) As prestações vincendas do empréstimo vencem-se, tornando-se de imediato exigíveis;
 
 b) Há lugar à restituição do subsídio não reembolsável, sem prejuízo do disposto nos números seguintes.
 
-10 - Se a cessação da actividade, o cancelamento da autorização de funcionamento ou a utilização dos apoios para outros fins situações forem justificadas, há lugar à restituição proporcional do subsídio não reembolsável, considerando o prazo estabelecido até ao final do reembolso do empréstimo e o período que ainda falta decorrer até esse momento.
+11 - Se a cessação da actividade, o cancelamento da autorização de funcionamento ou a utilização dos apoios para outros fins situações forem justificadas, há lugar à restituição proporcional do subsídio não reembolsável, considerando o prazo estabelecido até ao final do reembolso do empréstimo e o período que ainda falta decorrer até esse momento.
 
-11 - A restituição deve ser feita no prazo de 60 dias a contar da notificação do promotor.
+12 - A restituição deve ser feita no prazo de 60 dias a contar da notificação do promotor.
 
-12 - Pelos montantes a restituir, são devidos juros legais, a contar do final do prazo referido no número anterior.
+13 - Pelos montantes a restituir, são devidos juros legais, a contar do final do prazo referido no número anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 24/2011 - Diário da República n.º 115/2011, Série I de 2011-06-16](https://diariodarepublica.pt/dr/detalhe/lei/24-2011-669997), em vigor a partir de 2011-12-31

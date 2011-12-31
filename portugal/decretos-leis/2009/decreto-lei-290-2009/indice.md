@@ -241,3 +241,5 @@
 [Artigo 95.º — Norma revogatória](artigo-0095.md)
 
 [Artigo 96.º — Entrada em vigor](artigo-0096.md)
+
+[Assinatura](assinatura.md)
