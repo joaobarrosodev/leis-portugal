@@ -1,6 +1,6 @@
 ###### Artigo 12.º — Limites da garantia
 
-1 - O Fundo garante o reembolso da totalidade do valor global dos saldos em dinheiro de cada depositante, sempre que esse valor não ultrapasse o montante fixado por portaria do Ministro das Finanças, ouvido o Banco de Portugal.
+1 - O Fundo garante o reembolso, por instituição de crédito, do valor global dos saldos em dinheiro de cada titular de depósito, até ao limite de 100 000 euros.
 
 2 - Para os efeitos do número anterior, considerar-se-ão os saldos existentes à data em que se verifique a indisponibilidade dos depósitos.
 
@@ -10,12 +10,14 @@ a) Considerar-se-á o conjunto das contas de depósito de que o interessado seja
 
 b) Incluir-se-ão nos saldos dos depósitos os respectivos juros, contados até à data referida no n.º 2;
 
-c) Serão convertidos em moeda com curso legal em Portugal, ao câmbio da mesma data, os saldos de depósitos expressos em moeda estrangeira;
+c) Serão convertidos em euros, ao câmbio da mesma data, os saldos de depósitos expressos em moeda estrangeira;
 
 d) Na ausência de disposição em contrário, presumir-se-á que pertencem em partes iguais aos titulares os saldos das contas colectivas, conjuntas ou solidárias;
 
 e) Identificada, ou se for identificável antes de verificada, a indisponibilidade dos depósitos, a garantia cobre o titular do direito;
 
-f) Se o direito tiver vários titulares, a parte imputável a cada um deles, nos termos da regra constante da alínea d), será tomada em consideração no cálculo do limite previsto no n.º 1;
+f) Se o direito tiver vários titulares, a parte imputável a cada um deles, nos termos da regra constante da alínea d), será garantida até ao limite previsto no n.º 1;
 
 g) Os depósitos numa conta à qual tenham acesso várias pessoas na qualidade de membros de uma associação ou de uma comissão especial, desprovidos de personalidade jurídica, são agregados como se tivessem sido feitos por um único depositante e não contam para efeitos do cálculo do limite previsto no n.º 1 aplicável a cada uma dessas pessoas.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 119/2011 - Diário da República n.º 246/2011, Série I de 2011-12-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/119-2011-145061), em vigor a partir de 2011-12-31, produz efeitos a partir de 2012-01-01
