@@ -87,3 +87,5 @@
 [Artigo 29.º — Direito subsidiário](artigo-0029.md)
 
 [Artigo 30.º — Normas transitórias](artigo-0030.md)
+
+[Assinatura](assinatura.md)
