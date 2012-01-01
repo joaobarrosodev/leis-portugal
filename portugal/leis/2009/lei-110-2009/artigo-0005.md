@@ -44,7 +44,7 @@ u) O Decreto-Lei n.º 87/2004, de 17 de Abril, e o Decreto-Lei n.º 261/91, de 2
 
 v) O Decreto-Lei n.º 98/2005, de 16 de Junho;
 
-x) O Decreto Legislativo Regional n.º 12/93/M, de 23 de Julho, alterado pelo Decreto Legislativo Regional n.º 22/98/M, de 18 de Setembro;
+x) O artigo 11.º do Decreto Legislativo Regional n.º 12/93/M, de 23 de Julho, alterado pelo Decreto Legislativo Regional n.º 22/98/M, de 18 de Setembro;
 
 z) Os artigos 17.º, 20.º, 24.º, 127.º, 128.º e 129.º do Decreto n.º 45 266, de 23 de Setembro de 1963;
 
@@ -85,5 +85,7 @@ rr) O Despacho Normativo n.º 208/83, de 22 de Novembro.
 ss) O Decreto-Lei n.º 299/86, de 19 de Setembro.
 
 2 - Até à entrada em vigor da regulamentação mantêm-se transitoriamente em vigor as disposições procedimentais dos diplomas revogados no número anterior que não contrariem o disposto no Código.
+
+> Alterado pelo/a Artigo 81.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 
 > Alterado pelo/a Artigo 69.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, Suplemento n.º 1, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01

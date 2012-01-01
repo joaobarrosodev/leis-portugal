@@ -22,10 +22,12 @@ i) A taxa contributiva relativa aos notários abrangidos pelo regime dos trabalh
 
 j) A taxa contributiva relativa aos oficiais do notariado que optaram pela manutenção no regime de protecção social da função pública, nos termos previstos no Decreto-Lei n.º 26/2004, de 4 de Fevereiro, é de 7,8 %, sendo, respectivamente, de 6,8 % e de 1 % da responsabilidade das entidades empregadoras e dos trabalhadores;
 
-l) A taxa contributiva de 29 % relativa aos trabalhadores inscritos marítimos que exercem actividade profissional na pesca local e costeira, sendo, respectivamente, de 21 % e de 8 % da responsabilidade das entidades empregadoras e dos trabalhadores.
+l) (Revogada).
 
 2 - Aos trabalhadores agrícolas diferenciados e indiferenciados que até à entrada em vigor do presente Código se encontrem abrangidos pelo regime previsto no Decreto-Lei n.º 401/86, de 2 de Dezembro, e no Decreto Regulamentar n.º 75/86, de 30 de Dezembro, mantêm-se a aplicação do referido regime, com as taxas previstas no Decreto-Lei n.º 199/99, de 8 de Junho, em situação de grupo fechado.
 
 3 - Aos trabalhadores que até à entrada em vigor do presente Código se encontrem abrangidos pelo regime previsto no Decreto Legislativo Regional n.º 12/93/M, de 23 de Julho, alterado pelo Decreto Legislativo Regional n.º 22/98/M, de 18 de Setembro, e Portaria n.º 780/73, de 9 de Novembro, mantém-se a aplicação do referido regime em situação de grupo fechado.
+
+> Alterado pelo/a Artigo 81.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 
 > Alterado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 140-B/2010 - Diário da República n.º 252/2010, Suplemento n.º 2, Série I de 2010-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-b-2010-617130), em vigor a partir de 2010-12-31

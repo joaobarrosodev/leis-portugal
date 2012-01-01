@@ -2,20 +2,16 @@
 
 1 - A taxa contributiva a cargo dos trabalhadores independentes é fixada em 29,6 %.
 
-2 - (Revogado).
+2 - (Revogado.)
 
-3 - É fixada em 28,3 % a taxa contributiva a cargo dos seguintes trabalhadores independentes que sejam produtores ou comerciantes:
-
-a) Produtores agrícolas e respectivos cônjuges, cujos rendimentos provenham única e exclusivamente do exercício da actividade agrícola;
-
-b) Proprietários de embarcações, ainda que integrem o rol de tripulação, cujos rendimentos provenham única e exclusivamente do exercício da actividade da pesca local ou costeira;
-
-c) Apanhadores de espécies marinhas e pescadores apeados, cujos rendimentos provenham única e exclusivamente do exercício da apanha de espécies marítimas.
+3 - É fixada em 28,3 % a taxa contributiva a cargo dos produtores agrícolas e respectivos cônjuges cujos rendimentos provenham única e exclusivamente do exercício da actividade agrícola.
 
 4 - A taxa contributiva a cargo das entidades contratantes é de 5 %.
 
 5 - (Revogado).
 
 6 - (Revogado).
+
+> Alterado pelo/a Artigo 81.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 
 > Alterado pelo/a Artigo 69.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, Suplemento n.º 1, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01
