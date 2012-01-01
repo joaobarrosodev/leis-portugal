@@ -49,3 +49,9 @@
 [Artigo 23.º — Norma revogatória](artigo-0023.md)
 
 [Artigo 24.º — Entrada em vigor e produção de efeitos](artigo-0024.md)
+
+[Assinatura](assinatura.md)
+
+[TABELA I — Taxas específicas](tabela-i/anexo.md)
+
+[TABELA II — Taxas genéricas](tabela-ii/anexo.md)
