@@ -1,8 +1,6 @@
-###### Artigo 2.º — Taxa geral de IRC
+###### Artigo 2.º — Taxas
 
-1 - As taxas de imposto sobre o rendimento das pessoas colectivas, previstas no n.º 1 do artigo 80.º do Código do IRC, para vigorar na Região Autónoma da Madeira, são as constantes da tabela seguinte:
-
-(ver documento original)
+1 - A taxa do imposto sobre o rendimento das pessoas colectivas, prevista no n.º 1 do artigo 87.º do Código do IRC, para vigorar na Região Autónoma da Madeira, é de 25%.
 
 2 - As taxas referidas no número anterior são aplicáveis aos sujeitos passivos do IRC que:
 
@@ -16,9 +14,7 @@ c) Tenham sede ou direcção efectiva fora do território nacional e possuam est
 
 4 - Para efeitos da contagem do prazo referido no número anterior, no caso dos estaleiros de construção, de fiscalização ou de montagem, o prazo aplica-se a cada estaleiro, individualmente, a partir da data de início de actividade, incluindo os trabalhos preparatórios, não sendo relevantes as interrupções voluntárias ou a empreitada ter sido encomendada a diversas pessoas ou ainda, as subempreitadas.
 
-5 - O imposto devido nos termos das alíneas b) e c) do n.º 2 do presente artigo é determinado pela proporção entre o volume anual correspondente às instalações situadas na Região Autónoma da Madeira e o volume anual, total, de negócios do exercício.
-
-6 - Exceptuam-se do regime previsto no n.º 1 deste artigo as empresas que exerçam actividades financeiras, bem como do tipo 'serviço intragrupo' (centros de coordenação, de tesouraria ou de distribuição), as quais serão tributadas à taxa normal em vigor para a circunscrição fiscal do continente.
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 20/2011/M - Diário da República n.º 246/2011, Série I de 2011-12-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2011-145060), em vigor a partir de 2012-01-01
 
 > Alterado pelo/a Artigo 13.º do/a [Decreto Legislativo Regional n.º 34/2009/M - Diário da República n.º 252/2009, Série I de 2009-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/34-2009-482388), em vigor a partir de 2010-01-01
 
