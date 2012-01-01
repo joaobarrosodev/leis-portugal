@@ -39,3 +39,5 @@ c) Mapa comparativo entre o número de efectivos existentes no serviço reestrut
 13 - O pessoal a reafectar, seleccionado, quando necessário, pelas operações e métodos referidos nos números anteriores, é reafecto ao serviço integrador com efeitos à data que seja fixada no despacho conjunto dos dirigentes máximos dos serviços integrador e reestruturado que proceda à reafectação.
 
 14 - Após a reafectação, o procedimento referido no artigo seguinte pode ser aplicado ao restante pessoal do serviço reestruturado, bem como ao do serviço integrador.
+
+> Revogado pelo/a Artigo 38.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01

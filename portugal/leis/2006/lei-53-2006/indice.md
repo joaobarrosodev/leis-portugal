@@ -40,11 +40,15 @@
 
 [Artigo 15.º — Procedimento em caso de racionalização de efectivos](artigo-0015.md)
 
+[Artigo 15.º-A — Situações de mobilidade e comissão de serviço](artigo-0015-a.md)
+
 [Artigo 16.º — Métodos de selecção](artigo-0016.md)
 
 [Artigo 17.º — Aplicação do método de avaliação do desempenho](artigo-0017.md)
 
 [Artigo 18.º — Aplicação do método de avaliação profissional](artigo-0018.md)
+
+[Artigo 18.º-A — Procedimento prévio à colocação em situação de mobilidade especial](artigo-0018-a.md)
 
 [Artigo 19.º — Forma de colocação em situação de mobilidade especial](artigo-0019.md)
 
@@ -86,6 +90,12 @@
 
 [Artigo 33.º — Reinício de funções em serviço](artigo-0033.md)
 
+[Artigo 33.º-A — Prioridade ao recrutamento de pessoal em situação de mobilidade especial](artigo-0033-a.md)
+
+[Artigo 33.º-B — Remuneração](artigo-0033-b.md)
+
+[Artigo 33.º-C — Reinício de funções ao abrigo de instrumentos de mobilidade geral](artigo-0033-c.md)
+
 [Artigo 34.º — Selecção para reinício de funções em serviço](artigo-0034.md)
 
 [Artigo 35.º — Reinício de funções em outras pessoas colectivas de direito público](artigo-0035.md)
@@ -99,6 +109,8 @@
 [Artigo 38.º — Afectação](artigo-0038.md)
 
 [Artigo 39.º — Entidade gestora da mobilidade](artigo-0039.md)
+
+[Artigo 39.º-A — Medidas de promoção do reinício de funções](artigo-0039-a.md)
 
 [Artigo 40.º — Transmissão de informação](artigo-0040.md)
 
@@ -117,6 +129,8 @@
 [Artigo 46.º — Remunerações nas fases do processo](artigo-0046.md)
 
 [Artigo 47.º — Reafectação de pessoal actualmente colocado em situações especiais de mobilidade](artigo-0047.md)
+
+[Artigo 47.º-A — Pessoal de serviços extintos em situação de licença sem vencimento ou remuneração](artigo-0047-a.md)
 
 [Artigo 48.º — Revisão](artigo-0048.md)
 
