@@ -14,8 +14,12 @@
 
 7 - Os sujeitos passivos abrangidos pelo n.º 2 indicam na declaração periódica de rendimentos a massa salarial correspondente a cada município e efectuam o apuramento da derrama que seja devida.
 
-8 - A deliberação a que se refere o n.º 1 deve ser comunicada por via electrónica pela câmara municipal à Direcção-Geral dos Impostos até ao dia 31 de Dezembro do ano anterior ao da cobrança por parte dos serviços competentes do Estado.
+8 - Quando seja aplicável o regime especial de tributação dos grupos de sociedades, a derrama incide sobre o lucro tributável individual de cada uma das sociedades do grupo, sem prejuízo do disposto no artigo 115.º do Código do IRC.
 
-9 - Caso a comunicação a que se refere o número anterior seja recebida para além do prazo nele estabelecido, não há lugar à liquidação e cobrança da derrama.
+9 - A deliberação a que se refere o n.º 1 deve ser comunicada por via electrónica pela câmara municipal à Direcção-Geral dos Impostos até ao dia 31 de Dezembro do ano anterior ao da cobrança por parte dos serviços competentes do Estado.
 
-10 - O produto da derrama paga é transferido para os municípios até ao último dia útil do mês seguinte ao do respectivo apuramento pela Direcção-Geral dos Impostos.
+10 - Caso a comunicação a que se refere o número anterior seja recebida para além do prazo nele estabelecido, não há lugar à liquidação e cobrança da derrama.
+
+11 - O produto da derrama paga é transferido para os municípios até ao último dia útil do mês seguinte ao do respectivo apuramento pela Direcção-Geral dos Impostos.
+
+> Alterado pelo/a Artigo 57.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01

@@ -23,3 +23,7 @@ d) Reconversão de áreas urbanas de génese ilegal ou programas de reabilitaç�
 7 - O Governo publica trimestralmente na 2.ª série do Diário da República uma listagem da qual constam os instrumentos de cooperação técnica e financeira e de auxílio financeiro, celebrados por cada ministério, bem como os respectivos montantes e prazos.
 
 8 - O regime de cooperação técnica e financeira, bem como o regime de concessão de auxílios financeiros às autarquias locais, são regulados por diploma próprio.
+
+9 - O disposto no presente artigo aplica-se às empresas do sector empresarial do Estado.
+
+> Alterado pelo/a Artigo 57.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
