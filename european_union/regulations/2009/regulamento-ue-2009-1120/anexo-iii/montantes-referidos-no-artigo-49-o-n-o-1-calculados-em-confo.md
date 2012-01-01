@@ -3,7 +3,9 @@
 | *(milhões de EUR)* |  |
 | --- | --- |
 | Bélgica | 8,6 |
-| Dinamarca | 15,8 |
+| [▼M3](http://publications.europa.eu/resource/celex/32011R1126) |  |
+| Dinamarca | 23,25 |
+| [▼B](http://publications.europa.eu/resource/celex/32009R1120) |  |
 | Alemanha | 42,6 |
 | Irlanda | 23,9 |
 | Grécia | 74,3 |
@@ -15,7 +17,9 @@
 | Países Baixos | 31,7 |
 | Áustria | 11,9 |
 | Portugal | 21,7 |
-| Finlândia | 4,8 |
-| Eslovénia | 2,4 |
+| [▼M3](http://publications.europa.eu/resource/celex/32011R1126) |  |
+| Finlândia | 6,19 |
+| Eslovénia | 3,52 |
+| [▼B](http://publications.europa.eu/resource/celex/32009R1120) |  |
 | Suécia | 13,9 |
 | Reino Unido | 42,8 |
