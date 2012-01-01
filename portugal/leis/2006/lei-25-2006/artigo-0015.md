@@ -1,14 +1,16 @@
 ###### Artigo 15.º — Competência para o processo
 
-1 - As entidades referidas no artigo 11.º são competentes para a instauração e instrução dos processos de contra-ordenação a que se refere a presente lei, incluindo a análise da defesa, a elaboração da proposta de decisão, a notificação da decisão administrativa, bem como a preparação do título executivo.
+1 - O serviço de finanças da área do domicílio fiscal do agente de contra-ordenação é competente para a instauração e instrução dos processos de contra-ordenação a que se refere a presente lei, bem como para aplicação das respectivas coimas.
 
-2 - A decisão administrativa a proferir nos processos mencionados no número anterior compete ao Instituto de Infra-Estruturas Rodoviárias, I. P.
+2 - (Revogado.)
 
-3 - Sem prejuízo do disposto no presente diploma, nas contra-ordenações previstas na presente lei é aplicável o regime previsto no artigo 174.º do Código da Estrada.
+3 - (Revogado.)
 
-4 - O Instituto de Infra-Estruturas, I. P., pode aplicar a sanção acessória de apreensão dos documentos de identificação do veículo, com carácter provisório e até efectivo cumprimento da decisão, notificando o arguido para proceder à entrega dos documentos na autoridade policial da área de residência no prazo de 15 dias a contar da data em que aquela decisão se tornar definitiva.
+4 - (Revogado.)
 
-5 - Para efeitos do disposto no número anterior, o Instituto de Infra-Estruturas Rodoviárias, I. P., comunica às autoridades policiais e às conservatórias do registo automóvel a identificação actualizada das matrículas dos veículos em causa.
+5 - (Revogado.)
+
+> Alterado pelo/a Artigo 177.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 
 > Alterado pelo/a Artigo 175.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01
 
