@@ -2,6 +2,6 @@
 
 A presente directiva é aplicável aos contratos cujo valor estimado, sem Imposto sobre o Valor Acrescentado (IVA), seja igual ou superior aos seguintes limiares:
 
-a) [**►M1**](http://publications.europa.eu/resource/celex/309R1177) 387 000 EUR**◄**, para os contratos de fornecimento e de serviços;
+a) [**►M2**](http://publications.europa.eu/resource/celex/32011R1251) 400 000 EUR**◄**, para os contratos de fornecimento e de serviços;
 
-b) [**►M1**](http://publications.europa.eu/resource/celex/309R1177) 4 845 000 EUR**◄**, para os contratos de empreitada.
+b) [**►M2**](http://publications.europa.eu/resource/celex/32011R1251) 5 000 000 EUR**◄**, para os contratos de empreitada.

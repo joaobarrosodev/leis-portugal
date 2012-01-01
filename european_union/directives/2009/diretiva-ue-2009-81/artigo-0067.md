@@ -1,6 +1,6 @@
 ###### Artigo 67.º — Procedimento de Comité
 
-1. A Comissão é assistida pelo Comité Consultivo para os Contratos de Direito Público instituído pelo artigo 1.º da Decisão 71/306/CEE do Conselho ([^26^](http://publications.europa.eu/resource/cellar/735d792d-6768-4265-9aac-75923b30338a.0018.03/DOC_1#E0026)) («Comité»).
+1. A Comissão é assistida pelo Comité Consultivo para os Contratos de Direito Público instituído pelo artigo 1.º da Decisão 71/306/CEE do Conselho ([^26^](http://publications.europa.eu/resource/cellar/1d11485a-1243-45ee-ae09-6cc12bc71c2c.0018.03/DOC_1#E0026)) («Comité»).
 
 2. Sempre que se faça referência ao presente número, são aplicáveis os artigos 3.º e 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no seu artigo 8.º.
 

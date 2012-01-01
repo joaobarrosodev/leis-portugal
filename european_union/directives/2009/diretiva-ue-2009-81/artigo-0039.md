@@ -2,15 +2,15 @@
 
 1. Fica excluído de participar num procedimento de contratação pública o candidato ou proponente que tenha sido condenado por decisão final transitada em julgado de que a autoridade/entidade adjudicante tenha conhecimento, com fundamento num ou mais dos motivos a seguir enunciados:
 
-a) Participação em actividades de uma organização criminosa, tal como definida no n.º 1 do artigo 2.º da Acção Comum 98/733/JAI ([^20^](http://publications.europa.eu/resource/cellar/735d792d-6768-4265-9aac-75923b30338a.0018.03/DOC_1#E0020)) do Conselho;
+a) Participação em actividades de uma organização criminosa, tal como definida no n.º 1 do artigo 2.º da Acção Comum 98/733/JAI ([^20^](http://publications.europa.eu/resource/cellar/1d11485a-1243-45ee-ae09-6cc12bc71c2c.0018.03/DOC_1#E0020)) do Conselho;
 
-b) Corrupção, na acepção do artigo 3.º do Acto do Conselho de 26 de Maio de 1997 ([^21^](http://publications.europa.eu/resource/cellar/735d792d-6768-4265-9aac-75923b30338a.0018.03/DOC_1#E0021)) e do n.º 1 do artigo 2.º da Decisão — quadro 2003/568/JAI ([^22^](http://publications.europa.eu/resource/cellar/735d792d-6768-4265-9aac-75923b30338a.0018.03/DOC_1#E0022)) do Conselho;
+b) Corrupção, na acepção do artigo 3.º do Acto do Conselho de 26 de Maio de 1997 ([^21^](http://publications.europa.eu/resource/cellar/1d11485a-1243-45ee-ae09-6cc12bc71c2c.0018.03/DOC_1#E0021)) e do n.º 1 do artigo 2.º da Decisão — quadro 2003/568/JAI ([^22^](http://publications.europa.eu/resource/cellar/1d11485a-1243-45ee-ae09-6cc12bc71c2c.0018.03/DOC_1#E0022)) do Conselho;
 
-c) Fraude, na acepção do artigo 1.º da Convenção relativa à Protecção dos Interesses Financeiros das Comunidades Europeias ([^23^](http://publications.europa.eu/resource/cellar/735d792d-6768-4265-9aac-75923b30338a.0018.03/DOC_1#E0023));
+c) Fraude, na acepção do artigo 1.º da Convenção relativa à Protecção dos Interesses Financeiros das Comunidades Europeias ([^23^](http://publications.europa.eu/resource/cellar/1d11485a-1243-45ee-ae09-6cc12bc71c2c.0018.03/DOC_1#E0023));
 
-d) Infracções terroristas ou infracções relacionadas com actividades terroristas, tal como definidas, respectivamente, no artigo 1.º e no artigo 3.º da Decisão-Quadro 2002/475 do Conselho ([^24^](http://publications.europa.eu/resource/cellar/735d792d-6768-4265-9aac-75923b30338a.0018.03/DOC_1#E0024)), ou instigação, cumplicidade e tentativa, referidas no artigo 4.º da referida decisão-quadro;
+d) Infracções terroristas ou infracções relacionadas com actividades terroristas, tal como definidas, respectivamente, no artigo 1.º e no artigo 3.º da Decisão-Quadro 2002/475 do Conselho ([^24^](http://publications.europa.eu/resource/cellar/1d11485a-1243-45ee-ae09-6cc12bc71c2c.0018.03/DOC_1#E0024)), ou instigação, cumplicidade e tentativa, referidas no artigo 4.º da referida decisão-quadro;
 
-e) Branqueamento de capitais e financiamento do terrorismo, tal como definidos no artigo 1.º da Directiva 2005/60/CE do Parlamento Europeu e do Conselho ([^25^](http://publications.europa.eu/resource/cellar/735d792d-6768-4265-9aac-75923b30338a.0018.03/DOC_1#E0025)).
+e) Branqueamento de capitais e financiamento do terrorismo, tal como definidos no artigo 1.º da Directiva 2005/60/CE do Parlamento Europeu e do Conselho ([^25^](http://publications.europa.eu/resource/cellar/1d11485a-1243-45ee-ae09-6cc12bc71c2c.0018.03/DOC_1#E0025)).
 
 1. Em conformidade com a respectiva legislação nacional e na observância do direito comunitário, os Estados-Membros especificarão as condições de aplicação do presente número.
 
