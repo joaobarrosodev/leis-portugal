@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2009-01-01 | leis-portugal (ato por identificar) |
 | 2010-10-15 | REGULAMENTO (UE) N. o 920/2010 |
+| 2012-01-01 | leis-portugal (ato por identificar) |
