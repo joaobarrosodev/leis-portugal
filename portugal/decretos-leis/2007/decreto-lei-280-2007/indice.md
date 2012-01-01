@@ -154,7 +154,7 @@
 
 [Artigo 59.º — Competência](artigo-0059.md)
 
-[Artigo 60.º — Negociação](artigo-0060.md)
+[Artigo 60.º — Negociação e hasta pública](artigo-0060.md)
 
 [Artigo 61.º — Ajuste directo](artigo-0061.md)
 
