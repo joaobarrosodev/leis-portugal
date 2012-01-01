@@ -1,6 +1,6 @@
 ###### Artigo 66.º — Reduções e exclusões no que respeita aos ovinos ou caprinos objecto de pedidos de ajuda
 
-1. Sempre que, no que diz respeito a pedidos de ajuda ao abrigo do regime de ajuda «ovinos/caprinos», seja constatada uma diferença, em conformidade com o artigo 63.º, n.º 3, entre o número dos animais declarados e o número dos animais determinados, o artigo 65.º, n.^os^ 2, 3 e 4, é aplicável, *mutatis mutandis*, a partir do primeiro animal relativamente ao qual se tenham constatado irregularidades.
+1. Sempre que, no que diz respeito a pedidos de ajuda ao abrigo do regime de ajuda «ovinos/caprinos», seja constatada uma diferença, em conformidade com o artigo 63.º, n.º 3, entre o número dos animais declarados e o número dos animais determinados, o artigo 63.º, n.^os^ 3-A e 5, e o artigo 65.º, n.^os^ 2, 3 e 4, são aplicáveis, *mutatis mutandis*, a partir do primeiro animal relativamente ao qual se tenham constatado irregularidades.
 
 2. Se se constatar que um produtor de ovinos que comercializa leite de ovelha e produtos lácteos de ovelha não o declarou no pedido de prémio, o montante da ajuda a que tem direito é reduzido ao prémio pagável aos produtores de ovinos que comercializam leite de ovelha e produtos lácteos de ovelha, diminuído da diferença entre este prémio e o montante total do prémio por ovelha.
 

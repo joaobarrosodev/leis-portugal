@@ -6,8 +6,8 @@ A importância relativa de cada Estado-Membro em termos de superfície e emprego
 
 Para esse efeito, são utilizados os seguintes dados de base, provenientes dos dados publicados pelo Eurostat em Agosto de 2003:
 
-a) Relativamente às superfícies agrícolas, o inquérito de 2000 sobre a estrutura das explorações agrícolas, em conformidade com o Regulamento (CE) n.º 1166/2008 do Parlamento Europeu e do Conselho ([^24^](http://publications.europa.eu/resource/cellar/372f1310-39c0-4cc9-b4f3-72b1299cef35.0018.03/DOC_1#E0024));
+a) Relativamente às superfícies agrícolas, o inquérito de 2000 sobre a estrutura das explorações agrícolas, em conformidade com o Regulamento (CE) n.º 1166/2008 do Parlamento Europeu e do Conselho ([^24^](http://publications.europa.eu/resource/cellar/b5b2ab5d-cb83-487a-a144-18da869181ae.0018.03/DOC_1#E0024));
 
-b) Relativamente ao emprego agrícola, a série anual do inquérito às forças de trabalho de 2001 sobre o emprego na agricultura, caça e pesca, em conformidade com o Regulamento (CE) n.º 577/98 do Conselho ([^25^](http://publications.europa.eu/resource/cellar/372f1310-39c0-4cc9-b4f3-72b1299cef35.0018.03/DOC_1#E0025));
+b) Relativamente ao emprego agrícola, a série anual do inquérito às forças de trabalho de 2001 sobre o emprego na agricultura, caça e pesca, em conformidade com o Regulamento (CE) n.º 577/98 do Conselho ([^25^](http://publications.europa.eu/resource/cellar/b5b2ab5d-cb83-487a-a144-18da869181ae.0018.03/DOC_1#E0025));
 
 c) Relativamente ao PIB *per capita* expresso em paridades de poder de compra, a média de três anos (1999 a 2001) com base nos dados das contas nacionais.

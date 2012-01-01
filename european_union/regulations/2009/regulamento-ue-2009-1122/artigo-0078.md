@@ -10,7 +10,7 @@ b) O montante resultante da aplicação da alínea a) serve de base para o cálc
 
 c) O montante resultante da aplicação da alínea b) serve de base para o cálculo de quaisquer reduções a aplicar no caso de não declaração de parcelas agrícolas, em conformidade com o artigo 55.º;
 
-d) No que diz respeito aos regimes de apoio relativamente aos quais é fixado um limite máximo orçamental em conformidade com os artigos 51.º, n.º 2, 69.º, n.º 3, 123.º, n.º 1, e 128.º, n.º 1, do Regulamento (CE) n.º 73/2009 ou aplicado um limite máximo orçamental em conformidade com os artigos 126.º, n.º 2, 127.º, n.º 2, e 129.º, n.º 2, do mesmo regulamento, o Estado-Membro adiciona os montantes resultantes da aplicação das alíneas a), b) e c).
+d) No que diz respeito aos regimes de apoio relativamente aos quais é fixado um limite máximo orçamental em conformidade com os artigos 51.º, n.º 2, 69.º, n.º 3, 123.º, n.º 1, e 128.º, n.º 2, do Regulamento (CE) n.º 73/2009 ou aplicado um limite máximo orçamental em conformidade com os artigos 126.º, n.º 2, 127.º, n.º 2, e 129.º, n.º 2, do mesmo regulamento, o Estado-Membro deve adicionar os montantes resultantes da aplicação do presente número, alíneas a), b) e c).
 
 Para cada um desses regimes de apoio, é determinado um coeficiente dividindo o montante do limite máximo orçamental em questão pela soma dos montantes referida no primeiro parágrafo. Se o coeficiente obtido for superior a 1, é aplicado um coeficiente igual a 1.
 

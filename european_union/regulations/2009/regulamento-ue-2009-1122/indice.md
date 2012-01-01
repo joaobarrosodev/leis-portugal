@@ -80,9 +80,11 @@
 
 ## CAPÍTULO IV
 
-### Ajudas aos produtores de beterraba açucareira e de cana-de-açúcar, pagamento específico para o açúcar e pagamento específico para as frutas e produtos hortícolas
+### Ajudas aos produtores de beterraba açucareira e de cana-de-açúcar, pagamento específico para o açúcar, pagamento específico para as frutas e produtos hortícolas e pagamento específico para os frutos de bagas
 
-[Artigo 17.º — Requisitos relativos aos pedidos de ajuda aos produtores de beterraba açucareira e de cana-de-açúcar, ao pagamento específico para o açúcar e ao pagamento específico para as frutas e produtos hortícolas](artigo-0017.md)
+[Artigo 17.º](artigo-0017.md)
+
+[Requisitos relativos aos pedidos da ajuda aos produtores de beterraba açucareira e de cana-de-açúcar, ao pagamento específico para o açúcar, ao pagamento específico para as frutas e produtos hortícolas e ao pagamento específico para os frutos de bagas](requisitos-relativos-aos-pedidos-da-ajuda-aos-produtores-de.md)
 
 ## CAPÍTULO V
 
@@ -144,6 +146,8 @@
 
 [Artigo 31.º — Selecção da amostra de controlo](artigo-0031.md)
 
+[Artigo 31.º-A — Controlos in loco combinados](artigo-0031-a.md)
+
 [Artigo 32.º — Relatório de controlo](artigo-0032.md)
 
 ## Subsecção II
@@ -158,8 +162,6 @@
 
 [Artigo 36.º — Controlos in loco relativos aos direitos especiais](artigo-0036.md)
 
-[Artigo 37.º — Elementos dos controlos in loco relativos aos pedidos de ajuda às sementes](artigo-0037.md)
-
 [Artigo 38.º — Controlos in loco às organizações interprofissionais aprovadas](artigo-0038.md)
 
 [Artigo 39.º — Controlos in loco a fabricantes de açúcar](artigo-0039.md)
@@ -173,10 +175,6 @@
 [Artigo 41.º — Calendário dos controlos in loco](artigo-0041.md)
 
 [Artigo 42.º — Elementos dos controlos in loco](artigo-0042.md)
-
-[Artigo 43.º — Medidas de controlo no que respeita aos controlos in loco nos matadouros](artigo-0043.md)
-
-[Artigo 44.º — Medidas de controlo no que respeita ao prémio concedido após exportação](artigo-0044.md)
 
 [Artigo 45.º — Disposições especiais relativas aos relatórios de controlo](artigo-0045.md)
 
@@ -242,11 +240,7 @@
 
 [Artigo 58.º — Reduções e exclusões nos casos de sobredeclaração](artigo-0058.md)
 
-[Artigo 59.º — Reduções por irregularidades no que respeita às dimensões das superfícies declaradas para o pagamento das ajudas à batata para fécula e às sementes](artigo-0059.md)
-
 [Artigo 60.º — Sobredeclaração deliberada](artigo-0060.md)
-
-[Artigo 61.º — Reduções e exclusões relativas aos pedidos de ajuda às sementes](artigo-0061.md)
 
 [Artigo 62.º — Reduções e exclusões relativas ao pagamento específico para o algodão](artigo-0062.md)
 
@@ -263,8 +257,6 @@
 [Artigo 66.º — Reduções e exclusões no que respeita aos ovinos ou caprinos objecto de pedidos de ajuda](artigo-0066.md)
 
 [Artigo 67.º — Circunstâncias naturais](artigo-0067.md)
-
-[Artigo 68.º — Declarações e certificados incorrectos emitidos por matadouros](artigo-0068.md)
 
 ## Secção III
 
@@ -358,52 +350,52 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/372f1310-39c0-4cc9-b4f3-72b1299cef35.0018.03/DOC_1#src.E0001)) JO L 299 de 16.11.2007, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/b5b2ab5d-cb83-487a-a144-18da869181ae.0018.03/DOC_1#src.E0001)) JO L 299 de 16.11.2007, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/372f1310-39c0-4cc9-b4f3-72b1299cef35.0018.03/DOC_1#src.E0002)) JO L 141 de 30.4.2004, p. 18.
+> ([^2^](http://publications.europa.eu/resource/cellar/b5b2ab5d-cb83-487a-a144-18da869181ae.0018.03/DOC_1#src.E0002)) JO L 141 de 30.4.2004, p. 18.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/372f1310-39c0-4cc9-b4f3-72b1299cef35.0018.03/DOC_1#src.E0003)) JO L 148 de 6.6.2008, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/b5b2ab5d-cb83-487a-a144-18da869181ae.0018.03/DOC_1#src.E0003)) JO L 148 de 6.6.2008, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/372f1310-39c0-4cc9-b4f3-72b1299cef35.0018.03/DOC_1#src.E0004)) Ver página 1 do presente Jornal Oficial.
+> ([^4^](http://publications.europa.eu/resource/cellar/b5b2ab5d-cb83-487a-a144-18da869181ae.0018.03/DOC_1#src.E0004)) Ver página 1 do presente Jornal Oficial.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/372f1310-39c0-4cc9-b4f3-72b1299cef35.0018.03/DOC_1#src.E0005)) JO L 141 de 30.4.2004, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/b5b2ab5d-cb83-487a-a144-18da869181ae.0018.03/DOC_1#src.E0005)) JO L 141 de 30.4.2004, p. 1.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/372f1310-39c0-4cc9-b4f3-72b1299cef35.0018.03/DOC_1#src.E0006)) JO L 204 de 11.8.2000, p. 1.
+> ([^6^](http://publications.europa.eu/resource/cellar/b5b2ab5d-cb83-487a-a144-18da869181ae.0018.03/DOC_1#src.E0006)) JO L 204 de 11.8.2000, p. 1.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/372f1310-39c0-4cc9-b4f3-72b1299cef35.0018.03/DOC_1#src.E0007)) JO L 156 de 25.6.2003, p. 9.
+> ([^7^](http://publications.europa.eu/resource/cellar/b5b2ab5d-cb83-487a-a144-18da869181ae.0018.03/DOC_1#src.E0007)) JO L 156 de 25.6.2003, p. 9.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/372f1310-39c0-4cc9-b4f3-72b1299cef35.0018.03/DOC_1#src.E0008)) JO L 5 de 9.1.2004, p. 8.
+> ([^8^](http://publications.europa.eu/resource/cellar/b5b2ab5d-cb83-487a-a144-18da869181ae.0018.03/DOC_1#src.E0008)) JO L 5 de 9.1.2004, p. 8.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/372f1310-39c0-4cc9-b4f3-72b1299cef35.0018.03/DOC_1#src.E0009)) JO L 171 de 2.7.2005, p. 6.
+> ([^9^](http://publications.europa.eu/resource/cellar/b5b2ab5d-cb83-487a-a144-18da869181ae.0018.03/DOC_1#src.E0009)) JO L 171 de 2.7.2005, p. 6.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/372f1310-39c0-4cc9-b4f3-72b1299cef35.0018.03/DOC_1#src.E0010)) Ver página 1 do presente Jornal Oficial.
+> ([^10^](http://publications.europa.eu/resource/cellar/b5b2ab5d-cb83-487a-a144-18da869181ae.0018.03/DOC_1#src.E0010)) Ver página 1 do presente Jornal Oficial.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/372f1310-39c0-4cc9-b4f3-72b1299cef35.0018.03/DOC_1#src.E0011)) Ver página 27 do presente Jornal Oficial.
+> ([^11^](http://publications.europa.eu/resource/cellar/b5b2ab5d-cb83-487a-a144-18da869181ae.0018.03/DOC_1#src.E0011)) JO L 316 de 2.12.2009, p. 27.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/372f1310-39c0-4cc9-b4f3-72b1299cef35.0018.03/DOC_1#src.E0012)) JO L 108 de 25.4.2007, p. 1.
+> ([^12^](http://publications.europa.eu/resource/cellar/b5b2ab5d-cb83-487a-a144-18da869181ae.0018.03/DOC_1#src.E0012)) JO L 108 de 25.4.2007, p. 1.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/372f1310-39c0-4cc9-b4f3-72b1299cef35.0018.03/DOC_1#src.E0013)) JO L 160 de 26.6.1999, p. 1.
+> ([^13^](http://publications.europa.eu/resource/cellar/b5b2ab5d-cb83-487a-a144-18da869181ae.0018.03/DOC_1#src.E0013)) JO L 160 de 26.6.1999, p. 1.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/372f1310-39c0-4cc9-b4f3-72b1299cef35.0018.03/DOC_1#src.E0014)) JO L 215 de 30.7.1992, p. 85.
+> ([^14^](http://publications.europa.eu/resource/cellar/b5b2ab5d-cb83-487a-a144-18da869181ae.0018.03/DOC_1#src.E0014)) JO L 215 de 30.7.1992, p. 85.
 
-> ([^15^](http://publications.europa.eu/resource/cellar/372f1310-39c0-4cc9-b4f3-72b1299cef35.0018.03/DOC_1#src.E0015)) JO L 160 de 26.6.1999, p. 80.
+> ([^15^](http://publications.europa.eu/resource/cellar/b5b2ab5d-cb83-487a-a144-18da869181ae.0018.03/DOC_1#src.E0015)) JO L 160 de 26.6.1999, p. 80.
 
-> ([^16^](http://publications.europa.eu/resource/cellar/372f1310-39c0-4cc9-b4f3-72b1299cef35.0018.03/DOC_1#src.E0016)) JO L 277 de 21.10.2005, p. 1.
+> ([^16^](http://publications.europa.eu/resource/cellar/b5b2ab5d-cb83-487a-a144-18da869181ae.0018.03/DOC_1#src.E0016)) JO L 277 de 21.10.2005, p. 1.
 
-> ([^17^](http://publications.europa.eu/resource/cellar/372f1310-39c0-4cc9-b4f3-72b1299cef35.0018.03/DOC_1#src.E0017)) JO L 193 de 20.7.2002, p. 74.
+> ([^17^](http://publications.europa.eu/resource/cellar/b5b2ab5d-cb83-487a-a144-18da869181ae.0018.03/DOC_1#src.E0017)) JO L 193 de 20.7.2002, p. 74.
 
-> ([^18^](http://publications.europa.eu/resource/cellar/372f1310-39c0-4cc9-b4f3-72b1299cef35.0018.03/DOC_1#src.E0018)) JO L 124 de 8.6.1971, p. 1.
+> ([^18^](http://publications.europa.eu/resource/cellar/b5b2ab5d-cb83-487a-a144-18da869181ae.0018.03/DOC_1#src.E0018)) JO L 124 de 8.6.1971, p. 1.
 
-> ([^19^](http://publications.europa.eu/resource/cellar/372f1310-39c0-4cc9-b4f3-72b1299cef35.0018.03/DOC_1#src.E0019)) JO L 193 de 20.7.2002, p. 1.
+> ([^19^](http://publications.europa.eu/resource/cellar/b5b2ab5d-cb83-487a-a144-18da869181ae.0018.03/DOC_1#src.E0019)) JO L 193 de 20.7.2002, p. 1.
 
-> ([^20^](http://publications.europa.eu/resource/cellar/372f1310-39c0-4cc9-b4f3-72b1299cef35.0018.03/DOC_1#src.E0020)) JO L 171 de 23.6.2006, p. 90.
+> ([^20^](http://publications.europa.eu/resource/cellar/b5b2ab5d-cb83-487a-a144-18da869181ae.0018.03/DOC_1#src.E0020)) JO L 171 de 23.6.2006, p. 90.
 
-> ([^21^](http://publications.europa.eu/resource/cellar/372f1310-39c0-4cc9-b4f3-72b1299cef35.0018.03/DOC_1#src.E0021)) JO L 368 de 23.12.2006, p. 74.
+> ([^21^](http://publications.europa.eu/resource/cellar/b5b2ab5d-cb83-487a-a144-18da869181ae.0018.03/DOC_1#src.E0021)) JO L 368 de 23.12.2006, p. 74.
 
-> ([^22^](http://publications.europa.eu/resource/cellar/372f1310-39c0-4cc9-b4f3-72b1299cef35.0018.03/DOC_1#src.E0022)) JO L 95 de 5.4.2007, p. 1.
+> ([^22^](http://publications.europa.eu/resource/cellar/b5b2ab5d-cb83-487a-a144-18da869181ae.0018.03/DOC_1#src.E0022)) JO L 95 de 5.4.2007, p. 1.
 
-> ([^23^](http://publications.europa.eu/resource/cellar/372f1310-39c0-4cc9-b4f3-72b1299cef35.0018.03/DOC_1#src.E0023)) JO L 228 de 1.9.2009, p. 3.
+> ([^23^](http://publications.europa.eu/resource/cellar/b5b2ab5d-cb83-487a-a144-18da869181ae.0018.03/DOC_1#src.E0023)) JO L 228 de 1.9.2009, p. 3.
 
-> ([^24^](http://publications.europa.eu/resource/cellar/372f1310-39c0-4cc9-b4f3-72b1299cef35.0018.03/DOC_1#src.E0024)) JO L 321 de 1.12.2008, p. 14.
+> ([^24^](http://publications.europa.eu/resource/cellar/b5b2ab5d-cb83-487a-a144-18da869181ae.0018.03/DOC_1#src.E0024)) JO L 321 de 1.12.2008, p. 14.
 
-> ([^25^](http://publications.europa.eu/resource/cellar/372f1310-39c0-4cc9-b4f3-72b1299cef35.0018.03/DOC_1#src.E0025)) JO L 77 de 14.3.1998, p. 3.
+> ([^25^](http://publications.europa.eu/resource/cellar/b5b2ab5d-cb83-487a-a144-18da869181ae.0018.03/DOC_1#src.E0025)) JO L 77 de 14.3.1998, p. 3.

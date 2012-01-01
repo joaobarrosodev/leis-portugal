@@ -12,8 +12,6 @@ d) Dos direitos ao pagamento e da superfície determinada, a fim de verificar qu
 
 e) Através da base de dados informatizada referente aos bovinos, para verificar a elegibilidade para a ajuda e evitar que a mesma ajuda seja concedida mais que uma vez relativamente ao mesmo ano civil;
 
-f) Das parcelas agrícolas declaradas no pedido único e das parcelas que forem objecto de exame oficial e em relação às quais tenha sido verificada a observância dos requisitos previstos no artigo 87.º, n.º 1, do Regulamento (CE) n.º 73/2009;
-
 g) Das parcelas agrícolas declaradas no pedido único e das parcelas autorizadas pelo Estado-Membro para a produção de algodão, em conformidade com o artigo 89.º do Regulamento (CE) n.º 73/2009;
 
 h) Da declaração do agricultor no pedido único de ser membro de uma organização interprofissional aprovada, das informações previstas no artigo 13.º, n.º 5, alínea b), do presente regulamento e das informações transmitidas pela organização interprofissional aprovada em causa, para verificar a elegibilidade para o acréscimo da ajuda previsto no artigo 92.º, n.º 2, do Regulamento (CE) n.º 73/2009;
