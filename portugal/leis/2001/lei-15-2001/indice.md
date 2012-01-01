@@ -324,6 +324,10 @@
 
 [Artigo 119.º — Omissões e inexactidões nas declarações ou em outros documentos fiscalmente relevantes](anexo/artigo-0119.md)
 
+[Artigo 119.º-A — Omissões ou inexactidões nos pedidos de informação vinculativa](anexo/artigo-0119-a.md)
+
+[Artigo 119.º-C — Omissões ou inexactidões nos pedidos de informação vinculativa](regime-geral-das-infraccoes-tributarias/artigo-0119-c.md)
+
 [Artigo 120.º — Inexistência de contabilidade ou de livros fiscalmente relevantes](anexo/artigo-0120.md)
 
 [Artigo 121.º — Não organização da contabilidade de harmonia com as regras de normalização contabilística e atrasos na sua execução](anexo/artigo-0121.md)
