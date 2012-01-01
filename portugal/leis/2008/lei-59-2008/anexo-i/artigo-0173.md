@@ -18,4 +18,6 @@ d) 28 dias úteis a partir dos 59 anos de idade.
 
 5 - Para efeitos de férias, são úteis os dias da semana de segunda-feira a sexta-feira, com excepção dos feriados, não podendo as férias ter início em dia de descanso semanal do trabalhador.
 
-6 - O trabalhador pode renunciar parcialmente ao direito a férias, recebendo a remuneração e o subsídio respectivos, sem prejuízo de ser assegurado o gozo efectivo de 20 dias úteis de férias.
+6 - (Revogado.)
+
+> Alterado pelo/a Artigo 214.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01, produz efeitos a partir de 2012-01-01
