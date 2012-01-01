@@ -1,6 +1,6 @@
 ###### Artigo 4.º
 
-- 1 - A prestação da caução global para desalfandegamento é autorizada pelo director da respectiva alfândega, que aprovará igualmente o seu montante, mediante requerimento apresentado pelo despachante oficial.
+1 - A prestação da caução global para desalfandegamento é autorizada pelo director da alfândega que, por opção do despachante oficial, seja a mais adequada ao exercício da sua actividade de declarar perante a alfândega, mediante requerimento por ele apresentado.
 
 2 - No requerimento o despachante oficial indicará os montantes dos direitos e demais imposições pagos e garantidos nos seis meses anteriores à sua apresentação e proporá o montante da respectiva caução.
 
@@ -11,3 +11,5 @@ C, o montante da caução global para desalfandegamento;
 A, a média mensal dos direitos e demais imposições pagos nos seis meses anteriores à apresentação do requerimento;
 
 B, a média mensal dos direitos e demais imposições garantidos no mesmo período de tempo, com exclusão dos direitos e demais imposições que tenham sido, previamente e com carácter permanente, objecto de garantia autónoma, prestada no âmbito de regimes suspensivos.
+
+> Alterado pelo/a Artigo 169.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
