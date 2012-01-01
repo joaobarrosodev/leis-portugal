@@ -1,6 +1,6 @@
-### CAPÍTULO III — Taxas
+###### Artigo 10.º
 
-Art. 10.º As taxas da contribuição são as seguintes:
+As taxas da contribuição são as seguintes:
 
 a) Na área referida na alínea a) do n.º 1 do artigo 1.º - 30%;
 

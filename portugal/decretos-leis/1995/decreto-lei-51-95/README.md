@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1995-03-20 | Decreto-Lei n.º 51/95 |
+| 2012-01-01 | leis-portugal (ato por identificar) |
