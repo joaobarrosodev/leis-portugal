@@ -36,7 +36,7 @@ a) Por actores, chefes de orquestra, músicos e outros artistas, actuando quer i
 
 b) Por desportistas e artistas tauromáquicos, actuando quer individualmente quer integrados em grupos, em competições desportivas e espectáculos tauromáquicos;
 
-16) A transmissão do direito de autor e a autorização para a utilização da obra intelectual, definidas no Código de Direito de Autor, quando efectuadas pelos próprios autores, seus herdeiros ou legatários;
+16) A transmissão do direito de autor e a autorização para a utilização da obra intelectual, definidas no Código de Direito de Autor, quando efectuadas pelos próprios autores, seus herdeiros ou legatários, ou ainda por terceiros, por conta deles, salvo quando o autor for pessoa colectiva;
 
 17) A transmissão de exemplares de qualquer obra literária, científica, técnica ou artística editada sob forma bibliográfica pelo autor, quando efectuada por este, seus herdeiros ou legatários, ou ainda por terceiros, por conta deles, salvo quando o autor for pessoa colectiva;
 
@@ -109,5 +109,7 @@ c) Ensino de ballet e de música;
 36) Os serviços de alimentação e bebidas fornecidos pelas entidades patronais aos seus empregados;
 
 37) As actividades das empresas públicas de rádio e televisão que não tenham carácter comercial.
+
+> Alterado pelo/a Artigo 119.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 
 > Retificado pelo/a [Declaração de Rectificação n.º 44-A/2008 - Diário da República n.º 156/2008, 1º Suplemento, Série I de 2008-08-13](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/44-a-2008-495154), em vigor a partir de 2008-08-18

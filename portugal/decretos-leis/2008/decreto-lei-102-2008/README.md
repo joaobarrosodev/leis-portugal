@@ -27,3 +27,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2010-08-28 | Lei n.º 22/2010 |
 | 2011-01-01 | Lei n.º 55-A/2010 e mais 1 ato |
 | 2011-10-01 | Lei n.º 51-A/2011 |
+| 2012-01-01 | Lei n.º 64-B/2011 |

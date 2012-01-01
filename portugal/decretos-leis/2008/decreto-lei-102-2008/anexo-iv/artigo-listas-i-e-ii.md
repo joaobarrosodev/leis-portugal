@@ -280,6 +280,8 @@ e) Medição e controlo para evitar ou reduzir as diversas formas de poluição.
 
 3.1 - Prestações de serviços de alimentação e bebidas.
 
+> Alterado pelo/a Artigo 120.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
+
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 51-A/2011 - Diário da República n.º 189/2011, 1º Suplemento, Série I de 2011-09-30](https://diariodarepublica.pt/dr/detalhe/lei/51-a-2011-149200), em vigor a partir de 2011-10-01
 
 > Alterado pelo/a Artigo 103.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01

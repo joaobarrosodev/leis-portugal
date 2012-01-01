@@ -50,6 +50,18 @@ i) Indicar na declaração recapitulativa a que se refere a alínea c) do n.º 1
 
 16 - Ficam dispensados de apresentar a declaração, os anexos e os mapas recapitulativos a que se referem as alíneas d), e) e f) do n.º 1 os sujeitos passivos que não possuam nem sejam obrigados a possuir contabilidade organizada para efeitos de IRS.
 
+17 - No preenchimento da declaração recapitulativa a que se refere a alínea i) do n.º 1 deve atender-se ao seguinte:
+
+a) A obrigação declarativa só se verifica relativamente aos períodos em que sejam realizadas as prestações de serviços aí referidas;
+
+b) As prestações de serviços a declarar são as efectuadas no período a que diz respeito a declaração, em conformidade com as regras previstas no artigo 7.º;
+
+c) Podem não ser incluídas as prestações de serviços que sejam isentas do imposto no Estado membro em que as operações são tributáveis.
+
+18 - Os sujeitos passivos a que seja aplicável o regime de normalização contabilística para microentidades ficam dispensados da obrigação de entrega da declaração de informação contabilística e fiscal e anexos respeitantes à aplicação do Decreto-Lei n.º 347/85, de 23 de Agosto.
+
+> Alterado pelo/a Artigo 119.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 134/2010 - Diário da República n.º 249/2010, Série I de 2010-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/134-2010-306581), em vigor a partir de 2011-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 292/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/292-2009-491734), em vigor a partir de 2009-10-18
