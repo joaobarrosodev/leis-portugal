@@ -4,7 +4,7 @@
 
 2 - A segunda avaliação é realizada com observância do disposto nos artigos 38.º e seguintes, por uma comissão composta por um perito regional designado pelo director de finanças em função da sua posição na lista organizada por ordem alfabética para esse efeito, que preside à comissão, um vogal nomeado pela respectiva câmara municipal e o sujeito passivo ou seu representante.
 
-3 - Pelo pedido da segunda avaliação é devida uma taxa a fixar entre 5 e 20 unidades de conta, tendo em conta a complexidade da matéria, cujo montante é devolvido se o valor patrimonial se considerar distorcido.
+3 - Pelo pedido da segunda avaliação é devida pelo requerente uma taxa inicial, a fixar entre 7,5 e 30 unidades de conta, tendo em conta a complexidade da matéria.
 
 4 - Não obstante o disposto no n.º 2, desde que o valor patrimonial tributário, determinado nos termos dos artigos 38.º e seguintes, se apresente distorcido relativamente ao valor normal de mercado, a comissão efectua a avaliação em causa e fixa novo valor patrimonial tributário que releva apenas para efeitos de IRS, IRC e IMT, devidamente fundamentada, de acordo com as regras constantes do n.º 2 do artigo 46.º, quando se trate de edificações, ou por aplicação do método comparativo dos valores de mercado no caso dos terrenos para construção e dos terrenos previstos no n.º 3 do mesmo artigo.
 
@@ -30,9 +30,11 @@ c) Na falta de comparência do vogal nomeado pela câmara municipal, o chefe de 
 
 12 - É aplicável aos vogais designados pelas câmaras municipais, o disposto nos artigos 67.º e 69.º
 
-13 - No caso dos prédios em compropriedade, sempre que haja mais do que um pedido de segunda avaliação, devem os comproprietários nomear um só representante para integrar a comissão referida no n.º 2.
+13 - No caso dos prédios em compropriedade, sempre que haja mais do que um pedido de segunda avaliação, devem os comproprietários nomear um só representante para integrar a comissão referida no n.º 2, aplicando-se igualmente esta regra em caso de transmissões sucessivas no decurso de uma avaliação, quando exista mais do que um alienante ou adquirente a reclamar.
 
 14 - A remuneração do vogal é da responsabilidade da câmara municipal e do sujeito passivo no caso do seu representante.
+
+> Alterado pelo/a Artigo 141.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 
 > Alterado pelo/a Artigo 93.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01
 

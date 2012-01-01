@@ -11,3 +11,7 @@
 5 - No caso previsto no número anterior, se o sujeito passivo não comunicar que pretende integrar a comissão ou não indicar o seu representante no prazo aí fixado ou, indicando-o, o mesmo não compareça, a competência para a nomeação do representante, que recai num dos peritos regionais referidos no artigo 74.º, devolve-se ao chefe de finanças.
 
 6 - No caso referido no n.º 4, à não comparência do sujeito passivo ou do seu representante aplica-se a parte final do n.º 3.
+
+7 - Caso a segunda avaliação seja requerida pelos sujeitos passivos, e se, em resultado desta, o valor patrimonial tributário se mantenha ou aumente, as despesas com a avaliação são por estes reembolsadas à Direcção-Geral dos Impostos.
+
+> Alterado pelo/a Artigo 141.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01

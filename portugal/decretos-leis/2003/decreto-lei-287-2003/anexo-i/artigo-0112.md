@@ -4,15 +4,15 @@
 
 a) Prédios rústicos: 0,8%;
 
-b) Prédios urbanos: 0,4 % a 0,7 %;
+b) Prédios urbanos: 0,5 % a 0,8 %;
 
-c) Prédios urbanos avaliados, nos termos do CIMI: 0,2 % a 0,4 %.
+c) Prédios urbanos avaliados, nos termos do CIMI: 0,3 % a 0,5 %.
 
 2 - Tratando-se de prédios constituídos por parte rústica e urbana, aplica-se ao valor patrimonial tributário de cada parte a respectiva taxa.
 
-3 - As taxas previstas nas alíneas b) e c) do n.º 1 são elevadas, anualmente, ao dobro nos casos de prédios urbanos que se encontrem devolutos há mais de um ano e elevadas, anualmente, ao triplo nos casos de prédios em ruínas, considerando-se devolutos ou em ruínas, os prédios como tal definidos em diploma próprio.
+3 - As taxas previstas nas alíneas b) e c) do n.º 1 são elevadas, anualmente, ao triplo nos casos de prédios urbanos que se encontrem devolutos há mais de um ano e de prédios em ruínas, considerando-se devolutos ou em ruínas, os prédios como tal definidos em diploma próprio.
 
-4 - Para os prédios que sejam propriedade de entidades que tenham domicílio fiscal em país, território ou região sujeitos a regime fiscal claramente mais favorável, constantes de lista aprovada por portaria do Ministro das Finanças, a taxa do imposto é de 5 %.
+4 - Para os prédios que sejam propriedade de entidades que tenham domicílio fiscal em país, território ou região sujeito a regime fiscal claramente mais favorável, constantes de lista aprovada por portaria do Ministro das Finanças, a taxa do imposto é de 7,5 %.
 
 5 - Os municípios, mediante deliberação da assembleia municipal, fixam a taxa a aplicar em cada ano, dentro dos intervalos previstos nas alíneas b) e c) do n.º 1, podendo esta ser fixada por freguesia.
 
@@ -41,6 +41,8 @@ c) Não terem sido neles praticadas as operações silvícolas mínimas necessá
 14 - No caso de as deliberações compreenderem zonas delimitadas de freguesias ou prédios individualmente considerados, das comunicações referidas no número anterior deve constar a indicação dos artigos matriciais dos prédios abrangidos, bem como o número de identificação fiscal dos respectivos titulares.
 
 15 - Para efeitos da aplicação da taxa do IMI prevista no n.º 3, a identificação dos prédios ou fracções autónomas em ruínas compete às câmaras municipais e deve ser comunicada à Direcção-Geral dos Impostos, nos termos e prazos referidos no n.º 13.
+
+> Alterado pelo/a Artigo 141.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 
 > Alterado pelo/a Artigo 115.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01
 

@@ -10,7 +10,9 @@
 
 5 - Na avaliação de prédios urbanos é aplicável o disposto no artigo 35.º
 
-6 - Quando as telas finais e os projectos de loteamento referidos nos n.os 2 e 3 sejam entregues na câmara municipal em suporte digital e aí devidamente aprovadas, tal facto deve constar da declaração a que se refere o n.º 1, ficando o sujeito passivo dispensado de proceder à sua entrega no serviço de finanças.
+6 - Quando as telas finais e os projectos de loteamento referidos nos n.os 2 e 3 sejam entregues na câmara municipal e aí devidamente aprovadas, e caso esta entidade os envie ao serviço de finanças, fica o sujeito passivo dispensado de proceder à sua entrega.
+
+> Alterado pelo/a Artigo 141.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 
 > Alterado pelo/a Artigo 115.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01
 
