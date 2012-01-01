@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1998-04-30 | Declaração de Rectificação n.º 9-F/98 |
 | 2002-11-26 | Decreto-Lei n.º 262/2002 |
 | 2007-04-01 | Declaração de Rectificação n.º 45/2007 e mais 1 ato |
+| 2012-01-01 | Decreto-Lei n.º 117/2011 |

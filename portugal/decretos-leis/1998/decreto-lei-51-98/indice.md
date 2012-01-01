@@ -12,6 +12,8 @@
 
 ### Capítulo II — Órgãos, estrutura e competências
 
+> Revogado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 117/2011 - Diário da República n.º 239/2011, Série I de 2011-12-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-2011-145590), em vigor a partir de 2012-01-01
+
 > Revogado pelo/a Artigo 11.º do/a [Decreto Regulamentar n.º 24/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/24-2007-520465), em vigor a partir de 2007-04-01
 
 [Artigo 4.º — Director-geral](artigo-0004.md)
@@ -46,6 +48,8 @@
 
 ### Capítulo III — Funcionamento dos serviços
 
+> Revogado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 117/2011 - Diário da República n.º 239/2011, Série I de 2011-12-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-2011-145590), em vigor a partir de 2012-01-01
+
 > Revogado pelo/a Artigo 11.º do/a [Decreto Regulamentar n.º 24/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/24-2007-520465), em vigor a partir de 2007-04-01
 
 [Artigo 19.º — Equipas de projecto](artigo-0019.md)
@@ -55,6 +59,8 @@
 [Artigo 21.º — Relações com outras entidades](artigo-0021.md)
 
 ### Capítulo IV — Pessoal
+
+> Revogado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 117/2011 - Diário da República n.º 239/2011, Série I de 2011-12-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-2011-145590), em vigor a partir de 2012-01-01
 
 [Artigo 22.º — Quadro de pessoal](artigo-0022.md)
 
@@ -84,6 +90,8 @@
 
 ### Capítulo V — Património e dotações
 
+> Revogado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 117/2011 - Diário da República n.º 239/2011, Série I de 2011-12-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-2011-145590), em vigor a partir de 2012-01-01
+
 > Revogado pelo/a Artigo 11.º do/a [Decreto Regulamentar n.º 24/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/24-2007-520465), em vigor a partir de 2007-04-01
 
 [Artigo 35.º — Transferencia de património](artigo-0035.md)
@@ -91,6 +99,8 @@
 [Artigo 36.º — Efectivação das transferências](artigo-0036.md)
 
 ### Capítulo VI — Disposições finais
+
+> Revogado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 117/2011 - Diário da República n.º 239/2011, Série I de 2011-12-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-2011-145590), em vigor a partir de 2012-01-01
 
 > Revogado pelo/a Artigo 11.º do/a [Decreto Regulamentar n.º 24/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/24-2007-520465), em vigor a partir de 2007-04-01
 
