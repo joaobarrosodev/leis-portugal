@@ -6,14 +6,24 @@ a) Para as pessoas singulares, o local da residência habitual;
 
 b) Para as pessoas colectivas, o local da sede ou direcção efectiva ou, na falta destas, do seu estabelecimento estável em Portugal.
 
-2 - É obrigatória, nos termos da lei, a comunicação do domicílio do sujeito passivo à administração tributária.
+2 - O domicílio fiscal integra ainda a caixa postal electrónica, nos termos previstos no serviço público de caixa postal electrónica.
 
-3 - É ineficaz a mudança de domicílio enquanto não for comunicada à administração tributária.
+3 - É obrigatória, nos termos da lei, a comunicação do domicílio do sujeito passivo à administração tributária.
 
-4 - Os sujeitos passivos residentes no estrangeiro, bem como os que, embora residentes no território nacional, se ausentem deste por período superior a seis meses, bem como as pessoas colectivas e outras entidades legalmente equiparadas que cessem a actividade, devem, para efeitos tributários, designar um representante com residência em território nacional.
+4 - É ineficaz a mudança de domicílio enquanto não for comunicada à administração tributária.
 
-5 - Independentemente das sanções aplicáveis, depende da designação de representante nos termos do número anterior o exercício dos direitos dos sujeitos passivos nele referidos perante a administração tributária, incluindo os de reclamação, recurso ou impugnação.
+5 - Os sujeitos passivos residentes no estrangeiro, bem como os que, embora residentes no território nacional, se ausentem deste por período superior a seis meses, bem como as pessoas colectivas e outras entidades legalmente equiparadas que cessem a actividade, devem, para efeitos tributários, designar um representante com residência em território nacional.
 
-6 - A administração tributária poderá rectificar oficiosamente o domicílio fiscal dos sujeitos passivos se tal decorrer dos elementos ao seu dispor.
+6 - Independentemente das sanções aplicáveis, depende da designação de representante nos termos do número anterior o exercício dos direitos dos sujeitos passivos nele referidos perante a administração tributária, incluindo os de reclamação, recurso ou impugnação.
+
+7 - O disposto no número anterior não é aplicável, sendo a designação de representante meramente facultativa, em relação a não residentes de, ou a residentes que se ausentem para, Estados membros da União Europeia ou do Espaço Económico Europeu, neste último caso desde que esse Estado membro esteja vinculado a cooperação administrativa no domínio da fiscalidade equivalente à estabelecida no âmbito da União Europeia.
+
+8 - A administração tributária poderá rectificar oficiosamente o domicílio fiscal dos sujeitos passivos se tal decorrer dos elementos ao seu dispor.
+
+9 - Os sujeitos passivos do imposto sobre o rendimento das pessoas colectivas com sede ou direcção efectiva em território português e os estabelecimentos estáveis de sociedades e outras entidades não residentes, bem como os sujeitos passivos residentes enquadrados no regime normal do imposto sobre o valor acrescentado, são obrigados a possuir caixa postal electrónica, nos termos do n.º 2, e a comunicá-la à administração fiscal.
+
+10 - O Ministro das Finanças regula, por portaria, o regime de obrigatoriedade do domicílio fiscal electrónico dos sujeitos passivos não referidos no n.º 9.
+
+> Alterado pelo/a Artigo 149.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 
 > Alterado pelo/a Artigo 40.º do/a [Lei n.º 55-B/2004 - Diário da República n.º 304/2004, 2º Suplemento, Série I-A de 2004-12-30](https://diariodarepublica.pt/dr/detalhe/lei/55-b-2004-689420), em vigor a partir de 2005-01-01

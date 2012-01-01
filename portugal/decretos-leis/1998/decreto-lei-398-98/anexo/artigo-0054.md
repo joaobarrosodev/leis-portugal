@@ -20,10 +20,14 @@ h) A cobrança das obrigações tributárias, na parte que não tiver natureza j
 
 2 - As garantias dos contribuintes previstas no presente capítulo aplicam-se também à autoliquidação, retenção na fonte ou repercussão legal a terceiros da dívida tributária, na parte não incompatível com a natureza destas figuras.
 
-3 - O procedimento tributário segue a forma escrita, sem prejuízo da tramitação electrónica dos actos do procedimento tributário nos termos definidos por portaria do Ministro das Finanças.
+3 - O procedimento tributário segue a forma escrita, sem prejuízo da tramitação electrónica dos actos do procedimento tributário nos termos definidos por portaria do Ministro das Finanças, mediante a qual será regulada a obrigatoriedade de apresentação em suporte electrónico de qualquer documento, designadamente requerimentos, exposições e petições.
 
 4 - Os documentos emitidos e os actos praticados por meios electrónicos pela administração tributária têm o mesmo valor legal dos documentos autênticos emitidos e dos actos praticados em suporte papel, desde que garantida a sua autenticidade, integridade, confidencialidade e conservação de acordo com os requisitos legais e regulamentares exigíveis pelo Sistema de Certificação Electrónica do Estado - Infra-Estrutura de Chaves Públicas, nos termos a regulamentar por portaria do Ministro das Finanças.
 
-5 - Sem prejuízo do disposto na presente lei, o exercício do direito de inspecção tributária constará do diploma regulamentar próprio.
+5 - Os actos praticados por meios electrónicos pelo dirigente máximo do serviço são autenticados com assinatura electrónica avançada certificada nos termos previstos pelo Sistema de Certificação Electrónica do Estado - Infra-Estrutura de Chaves Públicas.
+
+6 - Sem prejuízo do disposto na presente lei, o exercício do direito de inspecção tributária constará do diploma regulamentar próprio.
+
+> Alterado pelo/a Artigo 149.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 
 > Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 238/2006 - Diário da República n.º 243/2006, Série I de 2006-12-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/238-2006-552372), em vigor a partir de 2007-01-01

@@ -28,11 +28,17 @@ j) O direito ao conhecimento pelos contribuintes da identidade dos funcionários
 
 l) A comunicação antecipada do início da inspecção da escrita, com a indicação do seu âmbito e extensão e dos direitos e deveres que assistem ao sujeito passivo.
 
+m) Informação ao contribuinte dos seus direitos e obrigações, designadamente nos casos de obrigações periódicas;
+
+n) A interpelação ao contribuinte para proceder à regularização da situação tributária e ao exercício do direito à redução da coima, quando a administração tributária detecte a prática de uma infracção de natureza não criminal.
+
 4 - A colaboração dos contribuintes com a administração tributária compreende o cumprimento das obrigações acessórias previstas na lei e a prestação dos esclarecimentos que esta lhes solicitar sobre a sua situação tributária, bem como sobre as relações económicas que mantenham com terceiros.
 
 5 - A publicação dos elementos referidos nos alíneas a), b), e), f) e i) do n.º 3 é promovida por meios electrónicos.
 
 6 - A administração tributária disponibiliza a versão electrónica dos códigos e demais legislação tributária actualizada.
+
+> Alterado pelo/a Artigo 149.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 
 > Alterado pelo/a Artigo 107.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01
 

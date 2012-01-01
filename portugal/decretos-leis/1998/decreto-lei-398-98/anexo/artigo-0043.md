@@ -13,3 +13,7 @@ b) Em caso de anulação do acto tributário por iniciativa da administração t
 c) Quando a revisão do acto tributário por iniciativa do contribuinte se efectuar mais de um ano após o pedido deste, salvo se o atraso não for imputável à administração tributária.
 
 4 - A taxa dos juros indemnizatórios é igual à taxa dos juros compensatórios.
+
+5 - No período que decorre entre a data do termo do prazo de execução espontânea de decisão judicial transitada em julgado e a data da emissão da nota de crédito, relativamente ao imposto que deveria ter sido restituído por decisão judicial transitada em julgado, são devidos juros de mora a uma taxa equivalente ao dobro da taxa dos juros de mora definida na lei geral para as dívidas ao Estado e outras entidades públicas.
+
+> Alterado pelo/a Artigo 149.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01

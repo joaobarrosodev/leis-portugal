@@ -7,3 +7,7 @@
 3 - O interessado será devidamente notificado da remessa prevista no número anterior.
 
 4 - Em caso de dúvida, é competente para o procedimento o órgão da administração tributária do domicílio fiscal do sujeito passivo ou interessado ou, no caso de inexistência de domicílio, do seu representante legal.
+
+5 - Para os sujeitos passivos não residentes sem estabelecimento estável em território nacional, que não tenham representante fiscal, considera-se competente o Serviço de Finanças de Lisboa 3.
+
+> Alterado pelo/a Artigo 149.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01

@@ -12,6 +12,14 @@
 
 6 - Para efeitos de contagem do prazo referido no n.º 1, as notificações sob registo consideram-se validamente efectuadas no 3.º dia posterior ao do registo ou no 1.º dia útil seguinte a esse, quando esse dia não seja útil.
 
+7 - O prazo referido no n.º 1 é de 12 anos sempre que o direito à liquidação respeite a factos tributários conexos com:
+
+a) País, território ou região sujeito a um regime fiscal claramente mais favorável, constante de lista aprovada por portaria do Ministro das Finanças, que devendo ser declarados à administração tributária o não sejam; ou
+
+b) Contas de depósito ou de títulos abertas em instituições financeiras não residentes em Estados membros da União Europeia cuja existência e identificação não seja mencionada pelos sujeitos passivos de IRS na correspondente declaração de rendimentos do ano em que ocorram os factos tributários.
+
+> Alterado pelo/a Artigo 149.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
+
 > Alterado pelo/a Artigo 89.º do/a [Lei n.º 53-A/2006 - Diário da República n.º 249/2006, 1º Suplemento, Série I de 2006-12-29](https://diariodarepublica.pt/dr/detalhe/lei/53-a-2006-197511), em vigor a partir de 2007-01-01
 
 > Alterado pelo/a Artigo 57.º do/a [Lei n.º 60-A/2005 - Diário da República n.º 250/2005, 1º Suplemento, Série I-A de 2005-12-30](https://diariodarepublica.pt/dr/detalhe/lei/60-a-2005-376234), em vigor a partir de 2006-01-01

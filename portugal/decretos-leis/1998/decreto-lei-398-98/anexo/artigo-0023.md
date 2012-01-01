@@ -12,4 +12,8 @@
 
 6 - O disposto no número anterior não prejudica a manutenção da obrigação do devedor principal ou do responsável solidário de pagarem os juros de mora e as custas, no caso de lhe virem a ser encontrados bens.
 
+7 - O dever de reversão previsto no n.º 3 deste artigo é extensível às situações em que seja solicitada a avocação de processos referida no n.º 2 do artigo 181.º do CPPT, só se procedendo ao envio dos mesmos a tribunal após despacho do órgão da execução fiscal, sem prejuízo da adopção das medidas cautelares aplicáveis.
+
+> Alterado pelo/a Artigo 149.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
+
 > Alterado pelo/a Artigo 123.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01
