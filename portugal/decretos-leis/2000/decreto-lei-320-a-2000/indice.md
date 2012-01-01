@@ -70,7 +70,7 @@
 
 [Artigo 20.º — Regime remuneratório](regulamento-de-incentivos-a-prestacao-de-servico-militar-nos/artigo-0020.md)
 
-[Artigo 21.º — Prestações após o termo da prestação de serviço militar](regulamento-de-incentivos-a-prestacao-de-servico-militar-nos/artigo-0021.md)
+[Artigo 21.º — Prestações após o termo da prestação do serviço militar](regulamento-de-incentivos-a-prestacao-de-servico-militar-nos/artigo-0021.md)
 
 [Artigo 22.º — Fardamento, alojamento, alimentação e transporte](regulamento-de-incentivos-a-prestacao-de-servico-militar-nos/artigo-0022.md)
 
