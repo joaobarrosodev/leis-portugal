@@ -1,12 +1,12 @@
 ###### Artigo 108.º — Descaminho
 
-1 - Os factos descritos nos artigos 92.º, 93.º e 95.º da presente lei que não constituam crime em razão do valor da prestação tributária ou da mercadoria objecto da infracção, ou, independentemente destes valores, sempre que forem praticados a título de negligência, são puníveis com coima de (euro) 150 a (euro) 150000.
+1 - Os factos descritos nos artigos 92.º, 93.º e 95.º da presente lei que não constituam crime em razão do valor da prestação tributária ou da mercadoria objecto da infracção, ou, independentemente destes valores, sempre que forem praticados a título de negligência, são puníveis com coima de (euro) 250 a (euro) 165 000.
 
 2 - Os meios de transporte utilizados na prática da contra-ordenação prevista no número anterior serão declarados perdidos a favor da Fazenda Nacional quando a mercadoria objecto da infracção consistir na parte de maior valor relativamente à restante mercadoria transportada e desde que esse valor exceda (euro) 3750, valendo, também nesses casos, as excepções consagradas nas alíneas a) e b) do n.º 1 do artigo 19.º
 
 3 - A mesma coima é aplicável:
 
-a) Quando for violada a disciplina legal dos regimes aduaneiros económicos ou suspensivos;
+a) Quando for violada a disciplina legal dos regimes aduaneiros;
 
 b) Quando tenha havido desvio do fim pressuposto no regime aduaneiro aplicado à mercadoria;
 
@@ -23,6 +23,8 @@ d) Quando, através de diversos formulários de despacho, se proceder à importa
 7 - Considera-se que esse dever não foi cumprido quando a informação constante do formulário não esteja correcta ou esteja incompleta, salvo quando os elementos incorrectos ou em falta possam ser supridos ou mandados suprir ao declarante, no acto de controlo, e as inexactidões ou omissões não sejam culposas.
 
 8 - A tentativa é punível.
+
+> Alterado pelo/a Artigo 155.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 
 > Alterado pelo/a Artigo 9.º do/a [Lei n.º 22-A/2007 - Diário da República n.º 124/2007, Suplemento n.º 1, Série I de 2007-06-29](https://diariodarepublica.pt/dr/detalhe/lei/22-a-2007-226204), em vigor a partir de 2007-07-01
 

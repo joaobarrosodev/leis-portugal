@@ -1,11 +1,13 @@
 ###### Artigo 119.º — Omissões e inexactidões nas declarações ou em outros documentos fiscalmente relevantes
 
-1 - As omissões ou inexactidões relativas à situação tributária que não constituam fraude fiscal nem contra-ordenação prevista no artigo anterior, praticadas nas declarações, bem como nos documentos comprovativos dos factos, valores ou situações delas constantes, incluindo as praticadas nos livros de contabilidade e escrituração, nos documentos de transporte ou outros que legalmente os possam substituir ou noutros documentos fiscalmente relevantes que devam ser mantidos, apresentados ou exibidos, são puníveis com coima de (euro) 250 a (euro) 15000.
+1 - As omissões ou inexactidões relativas à situação tributária que não constituam fraude fiscal nem contra-ordenação prevista no artigo anterior, praticadas nas declarações, bem como nos documentos comprovativos dos factos, valores ou situações delas constantes, incluindo as praticadas nos livros de contabilidade e escrituração, nos documentos de transporte ou outros que legalmente os possam substituir ou noutros documentos fiscalmente relevantes que devam ser mantidos, apresentados ou exibidos, são puníveis com coima de (euro) 375 a (euro) 22 500.
 
 2 - No caso de não haver imposto a liquidar, os limites das coimas previstas no número anterior são reduzidos a um quarto.
 
 3 - Para os efeitos do n.º 1 são consideradas declarações as referidas no n.º 1 do artigo 116.º e no n.º 2 do artigo 117.º
 
-4 - As inexactidões ou omissões praticadas nas declarações ou fichas para inscrição ou actualização de elementos do número fiscal de contribuinte das pessoas singulares são puníveis com coima entre (euro) 25 e (euro) 500.
+4 - As inexactidões ou omissões praticadas nas declarações ou fichas para inscrição ou actualização de elementos do número fiscal de contribuinte das pessoas singulares são puníveis com coima entre (euro) 35 e (euro) 750.
+
+> Alterado pelo/a Artigo 155.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 
 > Alterado pelo/a Artigo 86.º do/a [Lei n.º 67-A/2007 - Diário da República n.º 251/2007, Suplemento n.º 1, Série I de 2007-12-31](https://diariodarepublica.pt/dr/detalhe/lei/67-a-2007-529450), em vigor a partir de 2008-01-01
