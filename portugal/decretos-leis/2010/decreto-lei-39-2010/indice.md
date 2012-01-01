@@ -92,6 +92,8 @@
 
 ### Capítulo V — Incentivos
 
+> Revogado pelo/a Artigo 139.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
+
 [Artigo 38.º — Incentivos financeiros](artigo-0038.md)
 
 [Artigo 39.º — Condições do incentivo à destruição de automóvel ligeiro em fim de vida](artigo-0039.md)
@@ -135,5 +137,7 @@
 [Artigo 55.º — Alteração ao Decreto Regulamentar n.º 22-A/98, de 1 de Outubro](artigo-0055.md)
 
 [Artigo 56.º — Aplicação da lei no tempo e direito transitório sobre desmaterialização de actos e procedimentos](artigo-0056.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — (a que se refere o n.º 2 do artigo 55.º)](anexo-ii/anexo.md)
