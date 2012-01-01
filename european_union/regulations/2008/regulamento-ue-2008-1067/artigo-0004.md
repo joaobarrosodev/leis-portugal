@@ -6,7 +6,7 @@ Os pedidos de certificados de importação são apresentados às autoridades com
 
 2. Cada pedido de certificado indicará uma quantidade expressa em quilogramas, sem casas decimais, que não pode exceder:
 
-— para os subcontingentes I e II, a quantidade total aberta para o ano para o subcontingente em causa,
+— para os subcontingentes I, II e IV, a quantidade total aberta para o ano para o subcontingente em causa,
 
 — para o subcontingente III, a quantidade total aberta para o subperíodo em causa.
 

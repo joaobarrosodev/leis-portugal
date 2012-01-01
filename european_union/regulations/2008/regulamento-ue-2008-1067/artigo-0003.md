@@ -1,12 +1,14 @@
 ###### Artigo 3.º
 
-1. O contingente pautal de importação global é dividido em três subcontingentes:
+1. O contingente pautal de importação global é dividido em quatro subcontingentes:
 
 — subcontingente I (número de ordem 09.4123): 572 000 toneladas para os Estados Unidos,
 
 — subcontingente II (número de ordem 09.4124): 38 853 toneladas para o Canadá,
 
-— subcontingente III (número de ordem 09.4125): 2 378 387 toneladas para outros países terceiros.
+— subcontingente III (número de ordem 09.4125): 2 378 387 toneladas para os outros países terceiros,
+
+— subcontingente IV (número de ordem 09.4133): 122 790 toneladas para todos os países terceiros.
 
 2. Caso se verifique, durante o ano, uma subutilização importante dos subcontingentes I ou II, a Comissão pode, após acordo dos países terceiros interessados, adoptar disposições para a transferência das quantidades não utilizadas para os outros subcontingentes, nos termos do n.º 2 do artigo 195.º do Regulamento (CE) n.º 1234/2007.
 
