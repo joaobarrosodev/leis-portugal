@@ -1,12 +1,6 @@
 ### 12. Laboratórios de referência da UE no domínio dos resíduos de medicamentos veterinários e dos contaminantes em géneros alimentícios de origem animal
 
-a) No domínio dos resíduos enumerados no anexo I, grupo A, 1, 2, 3, 4, grupo B 2 d) e grupo B 3 d) da Directiva 96/23/CE:
-
-Rijksinstituut voor Volksgezondheid en Milieu (RIVM)
-
-Bilthoven
-
-Países Baixos
+a) No domínio dos resíduos enumerados no anexo I, grupo A, 1, 2, 3, 4, grupo B 2 d) e grupo B 3 d) da Diretiva 96/23/CE:
 
 b) No domínio dos resíduos enumerados no anexo I, grupo B 1 e B 3 e), da Directiva 96/23/CE e carbadox e olaquindox:
 
