@@ -14,8 +14,8 @@
 
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/cecd15a5-6177-466a-ab48-959d88f20302.0018.02/DOC_1#ntc1-L_2007340PT.01006601-E0001) [JO L 345 de 31.12.2003, p. 64](http://publications.europa.eu/resource/oj/JOL_2003_345_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/b8aa7c4a-643f-425d-8f10-de2bf60fc302.0019.03/DOC_1#src.E0001)) JO L 345 de 31.12.2003, p. 64.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/cecd15a5-6177-466a-ab48-959d88f20302.0018.02/DOC_1#ntc2-L_2007340PT.01006601-E0002) [JO L 390 de 31.12.2004, p. 38](http://publications.europa.eu/resource/oj/JOL_2004_390_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/b8aa7c4a-643f-425d-8f10-de2bf60fc302.0019.03/DOC_1#src.E0002)) JO L 390 de 31.12.2004, p. 38.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/cecd15a5-6177-466a-ab48-959d88f20302.0018.02/DOC_1#ntc3-L_2007340PT.01006601-E0003) [JO L 243 de 11.9.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_243_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/b8aa7c4a-643f-425d-8f10-de2bf60fc302.0019.03/DOC_1#src.E0003)) JO L 243 de 11.9.2002, p. 1.
