@@ -52,7 +52,7 @@ b) «Concursos limitados» são procedimentos em que qualquer operador económic
 
 c) «Diálogo concorrencial» é o procedimento em que qualquer operador económico pode solicitar participar e em que a entidade adjudicante conduz um diálogo com os candidatos admitidos nesse procedimento, tendo em vista desenvolver uma ou várias soluções aptas a responder às suas necessidades e com base na qual, ou nas quais, os candidatos seleccionados serão convidados a apresentar uma proposta.
 
-— não está objectivamente em condições de definir os meios técnicos, de acordo com o disposto nasalíneas b), c) ou d) do n° 3 do artigo 23.º, capazes de responder às suas necessidades ou aos seus objectivos, e/ou
+— não está objectivamente em condições de definir os meios técnicos, de acordo com o disposto nasalíneas b), c) ou d) do nº 3 do artigo 23.º, capazes de responder às suas necessidades ou aos seus objectivos, e/ou
 
 — não está objectivamente em condições de estabelecer a montagem jurídica e/ou financeira de um projecto;
 

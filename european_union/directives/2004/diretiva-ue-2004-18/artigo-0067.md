@@ -2,11 +2,11 @@
 
 1. Os concursos para trabalhos de concepção serão organizados em conformidade com o presente título:
 
-a) Pelas entidades adjudicantes referidas no anexo IV como autoridades governamentais centrais, sempre que o valor em questão seja igual ou superior a [**►M11**](http://publications.europa.eu/resource/celex/32009R1177) 125 000 EUR**◄**;
+a) Pelas entidades adjudicantes referidas no anexo IV como autoridades governamentais centrais, sempre que o valor em questão seja igual ou superior a [**►M12**](http://publications.europa.eu/resource/celex/32011R1251) 130 000 EUR**◄**;
 
-b) Por entidades adjudicantes não referidas no anexo IV, sempre que o valor em questão seja igual ou superior a [**►M11**](http://publications.europa.eu/resource/celex/32009R1177) 193 000 EUR**◄**;
+b) Por entidades adjudicantes não referidas no anexo IV, sempre que o valor em questão seja igual ou superior a [**►M12**](http://publications.europa.eu/resource/celex/32011R1251) 200 000 EUR**◄**;
 
-c) Por todas as entidades adjudicantes, a partir de um valor igual ou superior a [**►M11**](http://publications.europa.eu/resource/celex/32009R1177) 193 000 EUR**◄**, quando os concursos se referirem a serviços da categoria 8 do anexo II A, a serviços de telecomunicações da categoria 5 cujas posições no CPV sejam equivalentes aos números de referência CPC 7524, 7525 e 7526 e/ou a serviços constantes do anexo II B.
+c) Por todas as entidades adjudicantes, a partir de um valor igual ou superior a [**►M12**](http://publications.europa.eu/resource/celex/32011R1251) 200 000 EUR**◄**, quando os concursos se referirem a serviços da categoria 8 do anexo II A, a serviços de telecomunicações da categoria 5 cujas posições no CPV sejam equivalentes aos números de referência CPC 7524, 7525 e 7526 e/ou a serviços constantes do anexo II B.
 
 2. O presente título aplica-se:
 
