@@ -4,15 +4,25 @@
 
 2 - O pagamento em prestações pode ser autorizado desde que se verifique que o executado, pela sua situação económica, não pode solver a dívida de uma só vez, não devendo o número das prestações exceder 36.
 
-3 - O número de prestações referido no número anterior pode ser alargado até 60 se a dívida exequenda exceder 50 unidades de conta no momento da autorização.
+3 - O número de prestações referido no número anterior pode ser alargado até 60 se a dívida exequenda exceder 50 unidades de conta no momento da autorização ou, independentemente do valor da dívida exequenda, no caso de pessoas singulares que não se encontrem em processo de reversão.
 
-4 - O número de prestações mensais previstas no n.º 2 pode ser alargado até 120 desde que cumulativamente se verifiquem as seguintes condições:
+4 - O número de prestações previstas no n.º 2 pode ser alargado até 120 desde que, cumulativamente, se verifiquem as seguintes condições:
 
 a) A dívida exequenda exceda 500 unidades de conta no momento da autorização;
 
 b) O executado preste garantia idónea;
 
 c) Se demonstre notória dificuldade financeira e previsíveis consequências económicas.
+
+5 - Para pessoas singulares que não se encontrem em processo de reversão o número de prestações previstas no n.º 2 pode ser alargado até 120 desde que, cumulativamente, se verifiquem as seguintes condições:
+
+a) A dívida exequenda exceda 50 unidades de conta no momento da autorização;
+
+b) O executado preste garantia idónea ou requeira a sua isenção e a mesma seja concedida.
+
+6 - Para efeitos do disposto nos números anteriores, a fixação do número de prestações a autorizar não está condicionada a um limite mínimo de pagamento.
+
+> Alterado pelo/a Artigo 82.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 
 > Alterado pelo/a Artigo 52.º do/a [Lei n.º 3-B/2010 - Diário da República n.º 82/2010, 1º Suplemento, Série I de 2010-04-28](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), em vigor a partir de 2010-04-29
 
