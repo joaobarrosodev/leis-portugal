@@ -14,11 +14,15 @@ e) O reembolso por franquias postais, comunicações telefónicas, telegráficas
 
 f) O reembolso com a aquisição de suportes magnéticos necessários à gravação das provas.
 
-2 - O reembolso com despesas de papel, fotocópias e outro expediente, bem como os encargos referidos nas alíneas e) e f), é calculado à razão de metade de 1 UC nas primeiras 50 folhas ou fracção do processado e de um décimo de UC por cada conjunto subsequente de 25 folhas ou fracção do processado.
+2 - O reembolso com despesas de papel, fotocópias e outro expediente, bem como os encargos referidos nas alíneas e) e f), é calculado à razão de três quartos de UC nas primeiras 50 folhas ou fracção do processado e de um oitavo de UC por cada conjunto subsequente de 25 folhas ou fracção do processado.
 
-3 - O reembolso com despesas de divulgação da venda através da Internet é estabelecido em 1 UC.
+3 - O reembolso com despesas de divulgação da venda através da Internet é estabelecido em 2 UC.
 
 4 - No processo de execução fiscal, o reembolso a que se refere o n.º 2 não pode exceder o montante das despesas efectivamente realizadas.
+
+5 - As custas abrangem também os encargos relativos ao reembolso das despesas referidas nas alíneas a) a f) do n.º 1, levados a cabo no procedimento de verificação e graduação de créditos previsto no artigo 245.º do CPPT, os quais são devidos pelo credor ou credores reclamantes.
+
+> Alterado pelo/a Artigo 158.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 307/2002 - Diário da República n.º 290/2002, Série I-A de 2002-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/307-2002-405757), em vigor a partir de 2002-12-17
 

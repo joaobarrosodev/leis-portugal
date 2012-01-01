@@ -93,3 +93,9 @@
 [Artigo 23.º — Erro e reforma da conta nas repartições de finanças](anexo-2/artigo-0023.md)
 
 [Artigo 24.º — Aplicação supletiva](anexo-2/artigo-0024.md)
+
+[Anexo — Tabela a que se refere o artigo 1.º do diploma preambular](anexo-3/anexo.md)
+
+[Anexo — Tabela a que se refere o n.º 1 do artigo 9.º](anexo-4/anexo.md)
+
+[Anexo — tabela a que se refere o n.º 4 do artigo 9.º](anexo-2/anexo.md)
