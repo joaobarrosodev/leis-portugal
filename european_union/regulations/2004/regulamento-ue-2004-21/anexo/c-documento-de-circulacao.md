@@ -32,4 +32,4 @@ ii) a informação relativa à circulação é facultada à autoridade competent
 
 a) No seu transporte para um matadouro, directamente ou através de um outro procedimento de deslocação, com exclusão do transporte subsequente para qualquer outra exploração;
 
-b) Até 31 de Dezembro de 2011 para todas as restantes deslocações.
+b) Até 31 de dezembro de 2014 para todas as restantes deslocações.
