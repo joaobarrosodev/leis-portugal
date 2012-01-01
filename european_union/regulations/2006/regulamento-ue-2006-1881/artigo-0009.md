@@ -1,0 +1,9 @@
+###### Artigo 9.º — Monitorização e informação
+
+1. Os Estados-Membros monitorizam os teores de nitratos presentes nos produtos hortícolas que podem conter teores significativos, nomeadamente os produtos hortícolas de folha verde, e comunicam os resultados à AESA regularmente.
+
+2. Os Estados-Membros e as partes interessadas comunicam anualmente à Comissão os resultados das investigações efectuadas e os progressos conseguidos na aplicação de medidas preventivas destinadas a evitar contaminações por ocratoxina A, desoxinivalenol, zearalenona, fumonisinas B1 e B2 e toxinas T-2 e HT-2. A Comissão transmitirá os resultados aos restantes Estados-Membros. Os dados conexos relativos à ocorrência são comunicados à AESA.
+
+3. Os Estados-Membros notificam a Comissão dos resultados relativos a aflatoxinas obtidos em conformidade com o Regulamento (CE) n.º 1152/2009 da Comissão ([^44^](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0044)). Os Estados-Membros devem notificam a AESA dos resultados relativos ao furano, ao carbamato de etilo, às substâncias perfluoroalquiladas e à acrilamida obtidos em conformidade com as Recomendações 2007/196/CE ([^45^](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0045)), 2010/133/UE ([^46^](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0046)), 2010/161/UE ([^47^](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0047)) e 2010/307/UE ([^48^](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0048)) da Comissão.
+
+4. Os dados relativos à ocorrência de contaminantes recolhidos pelos Estados-Membros são igualmente notificados à AESA, se for caso disso.

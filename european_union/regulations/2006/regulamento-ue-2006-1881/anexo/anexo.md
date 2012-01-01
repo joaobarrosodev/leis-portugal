@@ -1,0 +1,264 @@
+## ANEXO
+
+Teores máximos de certos contaminantes presentes nos géneros alimentícios [(48)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0049)
+
+*Secção 1:* *Nitratos*
+
+| Géneros alimentícios [(^1^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0049) | Teores máximos (mg NO3/kg) |  |  |
+| --- | --- | --- | --- |
+| 1.1 | Espinafres frescos (*Spinacia oleracea*) [(^2^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0050) |  | 3 500 |
+| 1.2 | Espinafres conservados, ultracongelados ou congelados |  | 2 000 |
+| 1.3 | Alface fresca (*Lactuca sativa* L.) (alface cultivada em estufa e do campo), excluindo a alface referida no ponto 1.4 | Colhida de 1 de Outubro a 31 de Março: |  |
+| alface cultivada em estufa | 5 000 |  |  |
+| alface do campo | 4 000 |  |  |
+| Colhida de 1 de Abril a 30 de Setembro: |  |  |  |
+| alface cultivada em estufa | 4 000 |  |  |
+| alface do campo | 3 000 |  |  |
+| 1.4 | Alface do tipo «Iceberg» | Alface cultivada em estufa | 2 500 |
+| Alface do campo | 2 000 |  |  |
+| 1.5 | Rúcula (*Eruca sativa*, *Diplotaxis* sp, *Brassica tenuifolia*, *Sisymbrium tenuifolium*) | Colhida de 1 de Outubro a 31 de Março: | 7 000 |
+| Colhida de 1 de Abril a 30 de Setembro: | 6 000 |  |  |
+| 1.6 | Alimentos à base de cereais transformados e alimentos para bebés destinados a lactentes e crianças jovens [(^3^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0051) [(^4^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0052) |  | 200 |
+
+Secção 2: Micotoxinas
+
+| Géneros alimentícios [(^1^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0049) | Teores máximos (μg/kg) |  |  |  |
+| --- | --- | --- | --- | --- |
+| [▼M5](http://publications.europa.eu/resource/celex/32010R0165) |  |  |  |  |
+| 2.1 | **Aflatoxinas** | B1 | Somatório de B1, B2, G1 e G2 | M1 |
+| 2.1.1. | Amendoins e outras sementes oleaginosas [(^39^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0088)destinados a serem submetidos a um método de triagem ou a outro tratamento físico antes do seu consumo humano ou da sua utilização como ingrediente em géneros alimentícios, com excepção de: — amendoins e outras sementes oleaginosas destinados a serem triturados para a produção de óleo vegetal refinado | 8,0 [(^5^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0053) | 15,0 [(^5^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0053) | — |
+| [**►C1**](http://publications.europa.eu/resource/celex/32010R0165R%2802%29) 2.1.2.**◄** | [**►C1**](http://publications.europa.eu/resource/celex/32010R0165R%2802%29) Amêndoas, pistácios e caroços de alperce destinados a serem submetidos a um método de triagem ou a outro tratamento físico antes do seu consumo humano ou da sua utilização como ingrediente em géneros alimentícios**◄** | 12,0 [(^5^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0053) | 15,0 [(^5^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0053) | — |
+| 2.1.3. | Avelãs e castanhas do Brasil destinadas a serem submetidas a um método de triagem ou a outro tratamento físico antes do seu consumo humano ou da sua utilização como ingrediente em géneros alimentícios | 8,0 [(^5^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0053) | 15,0 [(^5^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0053) |  |
+| 2.1.4. | Frutos de casca rija, à excepção dos enumerados nos pontos 2.1.2 e 2.1.3, destinados a serem submetidos a um método de triagem ou a outro tratamento físico antes do seu consumo humano ou da sua utilização como ingrediente em géneros alimentícios | 5,0 [(^5^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0053) | 10,0 [(^5^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0053) | — |
+| 2.1.5. | Amendoins e outras sementes oleaginosas [(^39^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0088) e produtos derivados da sua transformação, destinados ao consumo humano directo ou à utilização como ingrediente em géneros alimentícios, com excepção de: — óleos vegetais brutos destinados à refinação, — óleos vegetais refinados | 2,0 [(^5^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0053) | 4,0 [(^5^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0053) | — |
+| [**►C1**](http://publications.europa.eu/resource/celex/32010R0165R%2802%29) 2.1.6.**◄** | [**►C1**](http://publications.europa.eu/resource/celex/32010R0165R%2802%29) Amêndoas, pistácios e caroços de alperce destinados ao consumo humano directo ou à utilização como ingrediente em géneros alimentícios**◄** [(^40^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0089) | 8,0 [(^5^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0053) | 10,0 [(^5^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0053) | — |
+| 2.1.7. | Avelãs e castanhas do Brasil destinadas ao consumo humano directo ou à utilização como ingrediente em géneros alimentícios [(^40^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0089) | 5,0 [(^5^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0053) | 10,0 [(^5^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0053) |  |
+| 2.1.8. | Frutos de casca rija, à excepção dos enumerados nos pontos 2.1.6 e 2.1.7, e produtos derivados da sua transformação, destinados ao consumo humano directo ou à utilização como ingrediente em géneros alimentícios | 2,0 [(^5^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0053) | 4,0 [(^5^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0053) | — |
+| 2.1.9. | Frutos secos destinados a serem submetidos a um método de triagem ou a outro tratamento físico antes do seu consumo humano ou da sua utilização como ingrediente em géneros alimentícios | 5,0 | 10,0 | — |
+| 2.1.10. | Frutos secos e produtos derivados da sua transformação destinados ao consumo humano directo ou à utilização como ingrediente em géneros alimentícios | 2,0 | 4,0 | — |
+| 2.1.11. | Todos os cereais e produtos derivados de cereais, incluindo produtos derivados da sua transformação, com excepção dos géneros alimentícios referidos nos pontos 2.1.12, 2.1.15 e 2.1.17 | 2,0 | 4,0 | — |
+| 2.1.12. | Milho e arroz destinados a serem submetidos a um método de triagem ou a outro tratamento físico antes do seu consumo humano ou da sua utilização como ingrediente em géneros alimentícios | 5,0 | 10,0 | — |
+| 2.1.13. | Leite cru [(^6^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0054), leite tratado termicamente e leite para o fabrico de produtos lácteos | — | — | 0,050 |
+| 2.1.14. | Especiarias das seguintes espécies: *Capsicum* spp. (o fruto seco, inteiro ou triturado, incluindo pimentos, pimento em pó, pimenta de caiena e pimentão-doce) *Piper* spp. (o fruto, incluindo a pimenta branca e a pimenta preta) *Myristica fragrans* (noz-moscada) *Zingiber officinale* (gengibre) *Curcuma longa* (curcuma) Misturas de especiarias que contenham uma ou mais das especiarias acima indicadas | 5,0 | 10,0 | — |
+| 2.1.15. | Alimentos transformados à base de cereais e alimentos para bebés destinados a lactentes e crianças jovens [(^3^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0051) [(^7^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0055) | 0,10 | — | — |
+| 2.1.16. | Fórmulas para lactentes e fórmulas de transição, incluindo leite para bebés e leite de transição [(^4^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0052) [(^8^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0056) | — | — | 0,025 |
+| 2.1.17. | Alimentos dietéticos destinados a fins medicinais específicos [(^9^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0057) [(^10^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0058), especificamente destinados a lactentes | 0,10 | — | 0,025 |
+| [▼B](http://publications.europa.eu/resource/celex/32006R1881) |  |  |  |  |
+| 2.2 | **Ocratoxina A** |  |  |  |
+| 2.2.1 | Cereais não transformados | 5,0 |  |  |
+| 2.2.2 | Todos os produtos derivados de cereais não transformados, incluindo produtos à base de cereais transformados e cereais destinados ao consumo humano directo, com excepção dos géneros alimentícios referidos nos pontos 2.2.9 e 2.2.10 | 3,0 |  |  |
+| 2.2.3 | Passas de uvas (uvas de Corinto, uvas e sultanas) | 10,0 |  |  |
+| 2.2.4 | Café torrado, moído ou em grão, com excepção do café solúvel | 5,0 |  |  |
+| 2.2.5 | Café solúvel (café instantâneo) | 10,0 |  |  |
+| 2.2.6 | Vinho (incluindo vinho espumante e excluindo vinho licoroso e vinho com teor alcoométrico não inferior a 15 % vol.) e vinho de frutos [(^11^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0059) | 2,0 [(^12^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0060) |  |  |
+| 2.2.7 | Vinho aromatizado, bebidas aromatizadas à base de vinho e cocktails aromatizados de produtos vitivinícolas [(^13^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0061) | 2,0 [(^12^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0060) |  |  |
+| 2.2.8 | Sumo de uva, concentrado de uva reconstituído, néctar de uva, mosto de uva e concentrado de mosto reconstituído, destinados ao consumo humano directo [(^14^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0062) | 2,0 [(^12^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0060) |  |  |
+| 2.2.9 | Alimentos à base de cereais e alimentos para bebés destinados a lactentes e crianças jovens [(^3^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0051) [(^7^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0055) | 0,50 |  |  |
+| 2.2.10 | Alimentos dietéticos destinados a fins medicinais específicos [(^9^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0057) [(^10^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0058) especificamente destinados a lactentes | 0,50 |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32010R0105) |  |  |  |  |
+| 2.2.11. | Especiarias *Capsicum* spp. (o fruto seco, inteiro ou triturado, incluindo pimentos, pimento em pó, pimenta de caiena e pimentão-doce) *Piper* spp. (o fruto, incluindo a pimenta branca e a pimenta preta) *Myristica fragrans* (noz-moscada) *Zingiber officinale* (gengibre) *Curcuma longa* (curcuma)Misturas de especiarias que contenham uma ou mais das especiarias acima indicadas | 30 μg/kg de 1.7.2010 a 30.6.2012 15 μg/kg a partir de 1.7.2012. |  |  |
+| 2.2.12. | Alcaçuz (*Glycyrrhiza glabra, Glycyrrhiza inflate* e outras espécies) |  |  |  |
+| 2.2.12.1. | Raiz de alcaçuz, ingrediente para infusão de ervas aromáticas | 20 μg/kg |  |  |
+| 2.2.12.2. | Extracto de alcaçuz [(^41^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0090), para utilização em alimentos, sobretudo em bebidas e produtos de confeitaria | 80 μg/kg |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32006R1881) |  |  |  |  |
+| 2.3 | **Patulina** |  |  |  |
+| 2.3.1 | Sumos de frutos, sumos de frutos concentrados reconstituídos e néctares de frutos [(^14^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0062) | 50 |  |  |
+| 2.3.2 | Bebidas espirituosas [(^15^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0063), sidra e outras bebidas fermentadas derivadas de maçãs ou que contenham sumo de maçã | 50 |  |  |
+| 2.3.3 | Produtos sólidos à base de maçã, incluindo compota e puré de maçã, destinados ao consumo directo, com excepção dos géneros alimentícios referidos nos pontos 2.3.4 e 2.3.5 | 25 |  |  |
+| 2.3.4 | Sumo de maçã e produtos sólidos à base de maçã, incluindo compota e puré de maçã, destinados a ser consumidos por lactentes e crianças jovens [(^16^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0064) e rotulados e vendidos enquanto tal [(^4^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0052) | 10,0 |  |  |
+| 2.3.5 | Alimentos para bebés, com excepção de alimentos à base de cereais transformados destinados a lactentes e crianças jovens [(^3^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0051) [(^4^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0052) | 10,0 |  |  |
+| [▼M1](http://publications.europa.eu/resource/celex/32007R1126) |  |  |  |  |
+| 2.4 | **Desoxinivalenol** [(^17^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0065) |  |  |  |
+| 2.4.1 | Cereais não transformados [(^18^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0066) [(^19^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0067) com excepção de trigo duro, aveia e milho | 1 250 |  |  |
+| 2.4.2 | Trigo duro e aveia não transformados [(^18^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0066) [(^19^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0067) | 1 750 |  |  |
+| 2.4.3 | Milho não transformado [(^18^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0066), com excepção do milho não transformado destinado à moagem por via húmida [(^36^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0085) | 1 750 [(^20^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0068) |  |  |
+| 2.4.4 | Cereais destinados ao consumo humano directo, farinha, sêmola e gérmen de cereais, enquanto produto final comercializado para consumo humano directo, com excepção dos géneros alimentícios referidos nos pontos 2.4.7, 2.4.8 e 2.4.9 | 750 |  |  |
+| 2.4.5 | Massas alimentícias (secas) [(^21^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0070) | 750 |  |  |
+| 2.4.6 | Pão (incluindo pequenos produtos de panificação), produtos de pastelaria, bolachas, refeições leves à base de cereais e cereais para pequeno-almoço | 500 |  |  |
+| 2.4.7 | Alimentos transformados à base de cereais e alimentos para bebés destinados a lactentes e crianças jovens [(^3^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0051) [(^7^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0055) | 200 |  |  |
+| 2.4.8 | Fracções de moagem do milho com partículas de dimensões > 500 mícron abrangidas pelos códigos NC 1103 13 ou 1103 20 40 e outros produtos da moagem do milho com partículas de dimensões > 500 mícron que não se destinem ao consumo humano directo abrangidos pelo código NC 1904 10 10 | 750 [(^20^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0068) |  |  |
+| 2.4.9 | Fracções de moagem do milho com partículas de dimensões ≤ 500 mícron abrangidas pelo código NC 1102 20 e outros produtos da moagem do milho com partículas de dimensões ≤ 500 mícron que não se destinem ao consumo humano directo abrangidos pelo código NC 1904 10 10 | 1 250 [(^20^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0068) |  |  |
+| 2.5 | **Zearalenona** [(^17^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0065) |  |  |  |
+| 2.5.1 | Cereais não transformados [(^18^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0066) [(^19^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0067) com excepção do milho | 100 |  |  |
+| 2.5.2 | Milho não transformado [(^18^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0066), com excepção do milho não transformado destinado à moagem por via húmida [(^36^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0085) | 350 [(^20^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0068) |  |  |
+| 2.5.3 | Cereais destinados ao consumo humano directo, farinha, sêmola e gérmen de cereais, enquanto produto final comercializado para consumo humano directo, com excepção dos géneros alimentícios referidos nos pontos 2.5.6, 2.5.7, 2.5.8, 2.5.9 e 2.5.10 | 75 |  |  |
+| 2.5.4 | Óleo de milho refinado | 400 [(^20^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0068) |  |  |
+| 2.5.5 | Pão (incluindo pequenos produtos de panificação), produtos de pastelaria, bolachas, refeições leves à base de cereais e cereais para pequeno-almoço, com excepção de refeições leves à base de milho e cereais para pequeno-almoço à base de milho | 50 |  |  |
+| 2.5.6 | Milho destinado ao consumo humano directo, refeições leves à base de milho e cereais para pequeno-almoço à base de milho | 100 [(^20^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0068) |  |  |
+| 2.5.7 | Alimentos transformados à base de cereais (com excepção de alimentos transformados à base de milho) e alimentos para bebés destinados a lactentes e crianças jovens [(^3^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0051) [(^7^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0055) | 20 |  |  |
+| 2.5.8 | Alimentos transformados à base de milho destinados a lactentes e crianças jovens [(^3^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0051) [(^7^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0055) | 20 [(^20^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0068) |  |  |
+| 2.5.9 | Fracções de moagem do milho com partículas de dimensões > 500 mícron abrangidas pelos códigos NC 1103 13 ou 1103 20 40 e outros produtos da moagem do milho com partículas de dimensões > 500 mícron que não se destinem ao consumo humano directo abrangidos pelo código NC 1904 10 10 | 200 [(^20^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0068) |  |  |
+| 2.5.10 | Fracções de moagem do milho com partículas de dimensões ≤ 500 mícron abrangidas pelo código NC 1102 20 e outros produtos da moagem do milho com partículas de dimensões ≤ 500 mícron que não se destinem ao consumo humano directo abrangidos pelo código NC 1904 10 10 | 300 [(^20^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0068) |  |  |
+| 2.6 | **Fumonisinas** | Somatório de B1 e B2 |  |  |
+| 2.6.1 | Milho não transformado [(^18^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0066), com excepção do milho não transformado destinado à moagem por via húmida [(^36^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0085) | 4 000 [(^22^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0071) |  |  |
+| 2.6.2 | Milho destinado ao consumo humano directo, alimentos à base de milho para consumo humano directo, com excepção dos géneros alimentícios referidos nos pontos 2.6.3 e 2.6.4 | 1 000 [(^22^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0071) |  |  |
+| 2.6.3 | Cereais para pequeno-almoço à base de milho e refeições leves à base de milho | 800 [(^22^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0071) |  |  |
+| 2.6.4 | Alimentos transformados à base de milho e alimentos para bebés destinados a lactentes e crianças jovens [(^3^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0051) [(^7^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0055) | 200 [(^22^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0071) |  |  |
+| 2.6.5 | Fracções de moagem do milho com partículas de dimensões > 500 mícron abrangidas pelos códigos NC 1103 13 ou 1103 20 40 e outros produtos da moagem do milho com partículas de dimensões > 500 mícron que não se destinem ao consumo humano directo abrangidos pelo código NC 1904 10 10 | 1 400 [(^22^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0071) |  |  |
+| 2.6.6 | Fracções de moagem do milho com partículas de dimensões ≤ 500 mícron abrangidas pelo código NC 1102 20 e outros produtos da moagem do milho com partículas de dimensões ≤ 500 mícron que não se destinem ao consumo humano directo abrangidos pelo código NC 1904 10 10 | 2 000 [(^22^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0071) |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32006R1881) |  |  |  |  |
+| 2.7 | **Toxinas T-2 e HT-2** [(^17^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0065) | Somatório das toxinas T-2 e HT-2 |  |  |
+| 2.7.1 | Cereais não transformados [(^18^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0066) e produtos à base de cereais |  |  |  |
+
+Secção 3: Metais
+
+| Géneros alimentícios [(^1^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0049) | Teores máximos (mg/kg de peso fresco) |  |
+| --- | --- | --- |
+| 3.1 | **Chumbo** |  |
+| 3.1.1 | Leite cru [(^6^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0054), leite tratado termicamente e leite para o fabrico de produtos lácteos | 0,020 |
+| 3.1.2 | Fórmulas para lactentes e fórmulas de transição [(^4^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0052) [**►M3**](http://publications.europa.eu/resource/celex/32008R0629) [(^8^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0056) **◄** | 0,020 |
+| 3.1.3 | Carne (com excepção de miudezas) de bovino, ovino, suíno e aves de capoeira [(^6^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0054) | 0,10 |
+| 3.1.4 | Miudezas de bovino, ovino, suíno e aves de capoeira [(^6^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0054) | 0,50 |
+| 3.1.5 | Parte comestível do peixe [(^23^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0072) [(^24^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0073) | 0,30 |
+| [▼M6](http://publications.europa.eu/resource/celex/32011R0420) |  |  |
+| 3.1.6 | Crustáceos [(^25^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0074): parte comestível dos apêndices e do abdómen [(^43^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0092). No caso dos caranguejos e crustáceos similares (*Brachyura* e *Anomura*), a parte comestível dos apêndices. | 0,50 |
+| [▼B](http://publications.europa.eu/resource/celex/32006R1881) |  |  |
+| 3.1.7 | Moluscos bivalves [(^25^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0074) | 1,5 |
+| 3.1.8 | Cefalópodes (sem vísceras) [(^25^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0074) | 1,0 |
+| [▼M6](http://publications.europa.eu/resource/celex/32011R0420) |  |  |
+| 3.1.9 | Leguminosas frescas [(^26^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0075), cereais e leguminosas secas. | 0,20 |
+| 3.1.10 | Produtos hortícolas, com excepção de brássicas, produtos hortícolas de folha, plantas aromáticas frescas, cogumelos e algas [(^26^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0075). No caso das batatas, o teor máximo aplica-se a batatas descascadas. | 0,10 |
+| 3.1.11 | Brássicas, produtos hortícolas de folha [(^42^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0091) e os seguintes cogumelos [(^26^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0075): *Agaricus bisporus* (cogumelo comum), *Pleurotus ostreatus* (pleuroto) e *Lentinula edodes* («shiitake»). | 0,30 |
+| [▼B](http://publications.europa.eu/resource/celex/32006R1881) |  |  |
+| 3.1.12 | Frutos, com excepção de bagas e frutos pequenos [(^26^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0075) | 0,10 |
+| 3.1.13 | Bagas e frutos pequenos [(^26^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0075) | 0,20 |
+| 3.1.14 | Óleos e gorduras, incluindo a matéria gorda do leite | 0,10 |
+| 3.1.15 | Sumos de frutos, sumos de frutos concentrados reconstituídos e néctares de frutos [(^14^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0062) | 0,050 |
+| 3.1.16 | Vinho (incluindo vinho espumante, com excepção do vinho licoroso), sidra, perada e vinho de frutos [(^11^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0059) | 0,20 [(^27^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0076) |
+| 3.1.17 | Vinho aromatizado, bebidas aromatizadas à base de vinho e cocktails aromatizados de produtos vitivinícolas [(^13^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0061) | 0,20 [(^27^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0076) |
+| [▼M3](http://publications.europa.eu/resource/celex/32008R0629) |  |  |
+| 3.1.18 | Suplementos alimentares [(^38^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0087) | 3,0 |
+| [▼M3](http://publications.europa.eu/resource/celex/32008R0629) |  |  |
+| 3.2 | **Cádmio** |  |
+| 3.2.1 | Carne (com excepção de miudezas) de bovino, ovino, suíno e aves de capoeira [(^6^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0054) | 0,050 |
+| 3.2.2 | Carne de cavalo, com excepção de miudezas [(^6^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0054) | 0,20 |
+| 3.2.3 | Fígado de bovinos, ovinos, suínos, aves de capoeira e equídeos [(^6^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0054) | 0,50 |
+| 3.2.4 | Rim de bovinos, ovinos, suínos, aves de capoeira e equídeos [(^6^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0054) | 1,0 |
+| 3.2.5 | Parte comestível do peixe [(^23^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0072) [(^24^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0073), com excepção das espécies referidas nos pontos 3.2.6, 3.2.7 e 3.2.8 | 0,050 |
+| 3.2.6 | Parte comestível dos seguintes peixes [(^23^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0072) [(^24^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0073): bonito (*Sarda sarda*) sargo-safia (*Diplodus vulgaris*) enguia (*Anguilla anguilla*) tainha-negrão (*Chelon labrosus*) chicharro ou carapau (*Trachurus species*) boquinho (*Luvarus imperialis*) sardas/cavalas (*Scomber species*) sardinha (*Sardina pilchardus*) sardinops (*Sardinops species*) atuns (*Thunnus species, Euthynnus species, Katsuwonus pelamis*) língua (*Dicologoglossa cuneata*) | 0,10 |
+| 3.2.7 | Parte comestível dos seguintes peixes [(^23^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0072) [(^24^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0073): judeu (*Auxis species*) | 0,20 |
+| 3.2.8 | Parte comestível dos seguintes peixes [(^23^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0072) [(^24^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0073): biqueirão (*Engraulis species*) espadarte (*Xiphias gladius*) | 0,30 |
+| [▼M6](http://publications.europa.eu/resource/celex/32011R0420) |  |  |
+| 3.2.9 | Crustáceos [(^25^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0074): parte comestível dos apêndices e do abdómen [(^43^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0092). No caso dos caranguejos e crustáceos similares (*Brachyura* e *Anomura*), a parte comestível dos apêndices. | 0,50 |
+| [▼M3](http://publications.europa.eu/resource/celex/32008R0629) |  |  |
+| 3.2.10 | Moluscos bivalves [(^25^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0074) | 1,0 |
+| 3.2.11 | Cefalópodes (sem vísceras) [(^25^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0074) | 1,0 |
+| 3.2.12 | Cereais, com excepção de sêmea, gérmen, trigo e arroz | 0,10 |
+| 3.2.13 | Sêmea, gérmen, trigo e arroz | 0,20 |
+| 3.2.14 | Grãos de soja | 0,20 |
+| [▼M6](http://publications.europa.eu/resource/celex/32011R0420) |  |  |
+| 3.2.15 | Produtos hortícolas e frutos, com excepção de produtos hortícolas de folha, plantas aromáticas frescas, couves de folha, cogumelos, produtos hortícolas de caule, raízes e tubérculos e algas [(^26^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0075). | 0,050 |
+| 3.2.16 | Produtos hortícolas de caule, raízes e tubérculos, com excepção de aipo-rábano [(^26^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0075). No caso das batatas, o teor máximo aplica-se a batatas descascadas. | 0,10 |
+| 3.2.17 | Produtos hortícolas de folha, plantas aromáticas frescas, couves de folha, aipo-rábano e os seguintes cogumelos [(^26^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0075): *Agaricus bisporus* (cogumelo comum), *Pleurotus ostreatus* (pleuroto) e *Lentinula edodes* («shiitake»). | 0,20 |
+| [▼M3](http://publications.europa.eu/resource/celex/32008R0629) |  |  |
+| 3.2.18 | Cogumelos, com excepção dos referidos no ponto 3.2.17 [(^26^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0075) | 1,0 |
+| [▼M3](http://publications.europa.eu/resource/celex/32008R0629) |  |  |
+| 3.2.19 | Suplementos alimentares [(^38^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0087), com excepção dos suplementos referidos no ponto 3.2.20 | 1,0 |
+| [▼M6](http://publications.europa.eu/resource/celex/32011R0420) |  |  |
+| 3.2.20 | Suplementos alimentares [(^38^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0087) que consistam exclusiva ou principalmente em algas secas, produtos derivados de algas ou moluscos bivalves secos. | 3,0 |
+| [▼B](http://publications.europa.eu/resource/celex/32006R1881) |  |  |
+| 3.3 | **Mercúrio** |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32011R0420) |  |  |
+| 3.3.1 | Produtos da pesca [(^25^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0074) e parte comestível do peixe [(^23^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0072) [(^24^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0073), com excepção das espécies referidas no ponto 3.3.2. Para os crustáceos, o teor máximo aplica-se à parte comestível dos apêndices e do abdómen [(^43^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0092). No caso dos caranguejos e crustáceos similares (*Brachyura* e *Anomura*), aplica-se à parte comestível dos apêndices. | 0,50 |
+| [▼M3](http://publications.europa.eu/resource/celex/32008R0629) |  |  |
+| 3.3.2 | Parte comestível dos seguintes peixes [(^23^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0072) [(^24^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0073): tamboril (*Lophius species*) peixe-lobo riscado (*Anarhichas lupus*) bonito (*Sarda sarda*) enguia (*Anguilla species*) ronquinhas, olho-de-vidro, olho-de-vidro laranja (*Hoplostethus species*) lagartixa-da-rocha (*Coryphaenoides rupestris*) alabote-do-atlântico (*Hippoglossus hippoglossus*) maruca-do-cabo (*Genypterus capensis*) espadins (*Makaira species*) areeiros (*Lepidorhombus species*) salmonetes (*Mullus species*) abadejos rosados (*Genypterus blacodes*) lúcio (*Esox lucius*) palmeta (*Orcynopsis unicolor*) fanecão (*Trisopterus minutus*) carocho (*Centroscymnus coelolepis*) raia (*Raja species*) peixe-vermelho (*Sebastes marinus*, *S. mentella* e *S. viviparus*) veleiro-do-atlântico (*Istiophorus platypterus*) peixe-espada (*Lepidopus caudatus*, *Aphanopus carbo*) bicas e gorazes (*Pagellus species*) tubarões (todas as espécies) escolares (*Lepidocybium flavobrunneum, Ruvettus pretiosus, Gempylus serpens*) esturjão (*Acipenser species*) espadarte (*Xiphias gladius*) atuns (*Thunnus species, Euthynnus species, Katsuwonus pelamis*) | 1,0 |
+| [▼M3](http://publications.europa.eu/resource/celex/32008R0629) |  |  |
+| 3.3.3 | Suplementos alimentares [(^38^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0087) | 0,10 |
+| [▼B](http://publications.europa.eu/resource/celex/32006R1881) |  |  |
+| 3.4 | **Estanho (na forma inorgânica)** |  |
+| 3.4.1 | Géneros alimentícios enlatados, com excepção de bebidas | 200 |
+| 3.4.2 | Bebidas em lata, incluindo sumos de frutos e de produtos hortícolas | 100 |
+| 3.4.3 | Alimentos para bebés e alimentos à base de cereais transformados em lata destinados a lactentes e crianças jovens, com excepção de produtos desidratados e em pó [(^3^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0051) [(^28^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0077) | 50 |
+| 3.4.4 | Fórmulas para lactentes em lata e fórmulas de transição em lata (incluindo leite para bebés e leite de transição), com excepção de produtos desidratados e em pó[**►M3**](http://publications.europa.eu/resource/celex/32008R0629) [(^8^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0056) **◄** [(^28^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0077) | 50 |
+| 3.4.5 | Alimentos dietéticos em lata destinados a fins medicinais específicos [(^9^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0057) [(^28^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0077) especificamente destinados a lactentes, com excepção de produtos desidratados e em pó | 50 |
+
+Secção 4: 3-monocloropropano-1,2-diol (3-MCPD)
+
+| Géneros alimentícios [(^1^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0049) | Teores máximos (μg/kg) |  |
+| --- | --- | --- |
+| 4.1 | Proteínas vegetais hidrolisadas [(^29^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0078) | 20 |
+| 4.2 | Molho de soja [(^29^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0078) | 20 |
+
+*Secção 5:* *Dioxinas e PCB* [(^30^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0079)
+
+| Géneros alimentícios | Teores máximos |  |  |  |
+| --- | --- | --- | --- | --- |
+| Somatório de dioxinas (PCDD/F-TEQ-OMS) [(^31^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0080) | Somatório de dioxinas e pcb sob a forma de dioxina (PCDD/F-PCB-TEQ-OMS) [(^31^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0080) | Somatório de PCB28, PCB52, PCB101, PCB138, PCB153 e PCB180 (ICES – 6) [(^31^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0080) |  |  |
+| 5.1 | Carne e produtos à base de carne (com excepção das miudezas comestíveis) dos seguintes animais [(^6^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0054): |  |  |  |
+| — bovinos e ovinos | 2,5 pg/g de gordura [(^32^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0081) | 4,0 pg/g de gordura [(^32^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0081) | 40 ng/g de gordura [(^32^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0081) |  |
+| — aves de capoeira | 1,75 pg/g de gordura [(^32^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0081) | 3,0 pg/g de gordura [(^32^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0081) | 40 ng/g de gordura [(^32^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0081) |  |
+| — suínos | 1,0 pg/g de gordura [(^32^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0081) | 1,25 pg/g de gordura [(^32^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0081) | 40 ng/g de gordura [(^32^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0081) |  |
+| 5.2 | Fígado de animais terrestres referidos no ponto 5.1 [(^6^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0054) e produtos derivados | 4,5 pg/g de gordura [(^32^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0081) | 10,0 pg/g de gordura [(^32^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0081) | 40 ng/g de gordura [(^32^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0081) |
+| 5.3 | Parte comestível do peixe e dos produtos da pesca e produtos derivados [(^24^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0073) [(^33^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0082), com excepção de: — enguia capturada no meio natural — peixe de água doce capturado no meio natural, com excepção das espécies diádromas capturadas em água doce — fígado de peixe e produtos derivados — óleos de origem marinha Para os crustáceos, o teor máximo aplica-se à parte comestível dos apêndices e do abdómen [(^43^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0092). No caso dos caranguejos e crustáceos similares (*Brachyura* e *Anomura*), aplica-se à parte comestível dos apêndices. | 3,5 pg/g de peso fresco | 6,5 pg/g de peso fresco | 75 ng/g de peso fresco |
+| 5.4 | Parte comestível de peixes de água doce, capturados no meio natural, com excepção de espécies diádromas capturadas em água doce, e respectivos produtos [(^24^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0073) | 3,5 pg/g de peso fresco | 6,5 pg/g de peso fresco | 125 ng/g de peso fresco |
+| 5.5 | Parte comestível da enguia (*Anguilla anguilla*), capturada no meio natural, e produtos derivados | 3,5 pg/g de peso fresco | 10,0 pg/g de peso fresco | 300 ng/g de peso fresco |
+| 5.6 | Fígado de peixe e produtos derivados, com excepção dos óleos de origem marinha referidos no ponto 5.7 | — | 20,0 pg/g de peso fresco [(^37^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0086) | 200 ng/g de peso fresco [(^37^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0086) |
+| 5.7 | Óleos de origem marinha (óleo de peixe, óleo de fígado de peixe e óleos de outros organismos marinhos destinados ao consumo humano) | 1,75 pg/g de gordura | 6,0 pg/g de gordura | 200 ng/g de gordura |
+| 5.8 | Leite cru(^6^) e produtos lácteos(^6^), incluindo a gordura butírica | 2,5 pg/g de gordura [(^32^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0081) | 5,5 pg/g de gordura [(^32^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0081) | 40 ng/g de gordura [(^32^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0081) |
+| 5.9 | Ovos de galinha e ovoprodutos [(^6^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0054) | 2,5 pg/g de gordura [(^32^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0081) | 5,0 pg/g de gordura [(^32^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0081) | 40 ng/g de gordura [(^32^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0081) |
+| 5.10 | Gordura dos seguintes animais: |  |  |  |
+| — bovinos e ovinos | 2,5 pg/g de gordura | 4,0 pg/g de gordura | 40 ng/g de gordura |  |
+| — aves de capoeira | 1,75 pg/g de gordura | 3,0 pg/g de gordura | 40 ng/g de gordura |  |
+| — suínos | 1,0 pg/g de gordura | 1,25 pg/g de gordura | 40 ng/g de gordura |  |
+| 5.11 | Mistura de gorduras animais | 1,5 pg/g de gordura | 2,50 pg/g de gordura | 40 ng/g de gordura |
+| 5.12 | Óleos e gorduras vegetais | 0,75 pg/g de gordura | 1,25 pg/g de gordura | 40 ng/g de gordura |
+| 5.13 | Alimentos destinados a lactentes e crianças de tenra idade [(^4^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0052) | 0,1 pg/g de peso fresco | 0,2 pg/g de peso fresco | 1,0 ng/g de peso fresco |
+
+Secção 6: Hidrocarbonetos aromáticos policíclicos
+
+| Géneros alimentícios | Teores máximos (μg/kg de peso fresco) |  |
+| --- | --- | --- |
+| 6.1 | **Benzo(a)pireno** [(^34^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0083) |  |
+| 6.1.1 | Óleos e gorduras (com excepção da manteiga de cacau) destinados ao consumo humano directo ou à utilização como ingredientes alimentares | 2,0 |
+| 6.1.2 | Carnes fumadas e produtos fumados à base de carne | 5,0 |
+| [▼M6](http://publications.europa.eu/resource/celex/32011R0420) |  |  |
+| 6.1.3 | Parte comestível de peixe fumado e produtos da pesca fumados [(^24^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0073) [(^35^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0084), com excepção de moluscos bivalves. Para os crustáceos fumados, o teor máximo aplica-se à parte comestível dos apêndices e do abdómen [(^43^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0092). No caso dos caranguejos e crustáceos similares (*Brachyura* e *Anomura*) fumados, aplica-se à parte comestível dos apêndices. | 5,0 |
+| [▼B](http://publications.europa.eu/resource/celex/32006R1881) |  |  |
+| 6.1.4 | Parte comestível de peixe [(^23^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0072) [(^24^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0073), com excepção de peixe fumado | 2,0 |
+| [▼M6](http://publications.europa.eu/resource/celex/32011R0420) |  |  |
+| 6.1.5 | Crustáceos, cefalópodes, com excepção dos fumados [(^25^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0074). Para os crustáceos, o teor máximo aplica-se à parte comestível dos apêndices e do abdómen [(^43^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0092). No caso dos caranguejos e crustáceos similares (*Brachyura* e *Anomura*), aplica-se à parte comestível dos apêndices. | 5,0 |
+| [▼B](http://publications.europa.eu/resource/celex/32006R1881) |  |  |
+| 6.1.6 | Moluscos bivalves [(^25^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0074) | 10,0 |
+| 6.1.7 | Alimentos transformados à base de cereais e alimentos para bebés destinados a lactentes e crianças jovens [(^3^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0051) [(^28^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0077) | 1,0 |
+| 6.1.8 | Fórmulas para lactentes e fórmulas de transição, incluindo leite para bebés e leite de transição[**►M3**](http://publications.europa.eu/resource/celex/32008R0629) [(^8^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0056) **◄** [(^28^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0077) | 1,0 |
+| 6.1.9 | Alimentos dietéticos destinados a fins medicinais específicos [(^9^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0057) [(^28^)](http://publications.europa.eu/resource/cellar/62888212-8061-467e-84c2-0650455e99aa.0018.03/DOC_1#E0077) especificamente destinados a lactentes | 1,0 |
+
+| Compostos afins | Valor do TEF |
+| --- | --- |
+| **Dibenzo-p-dioxinas policloradas (PCDD)** |  |
+| 2,3,7,8-TCDD | 1 |
+| 1,2,3,7,8-PeCDD | 1 |
+| 1,2,3,4,7,8-HxCDD | 0,1 |
+| 1,2,3,6,7,8-HxCDD | 0,1 |
+| 1,2,3,7,8,9-HxCDD | 0,1 |
+| 1,2,3,4,6,7,8-HpCDD | 0,01 |
+| OCDD | 0,0003 |
+| **Dibenzofuranos policlorados (PCDF)** |  |
+| 2,3,7,8-TCDF | 0,1 |
+| 1,2,3,7,8-PeCDF | 0,03 |
+| 2,3,4,7,8-PeCDF | 0,3 |
+| 1,2,3,4,7,8-HxCDF | 0,1 |
+| 1,2,3,6,7,8-HxCDF | 0,1 |
+| 1,2,3,7,8,9-HxCDF | 0,1 |
+| 2,3,4,6,7,8-HxCDF | 0,1 |
+| 1,2,3,4,6,7,8-HpCDF | 0,01 |
+| 1,2,3,4,7,8,9-HpCDF | 0,01 |
+| OCDF | 0,0003 |
+| **PCB sob a forma de dioxina: PCB não-orto + PCB mono-orto** |  |
+| *PCB não-orto* |  |
+| PCB 77 | 0,0001 |
+| PCB 81 | 0,0003 |
+| PCB 126 | 0,1 |
+| PCB 169 | 0,03 |
+| *PCB mono-orto* |  |
+| PCB 105 | 0,00003 |
+| PCB 114 | 0,00003 |
+| PCB 118 | 0,00003 |
+| PCB 123 | 0,00003 |
+| PCB 156 | 0,00003 |
+| PCB 157 | 0,00003 |
+| PCB 167 | 0,00003 |
+| PCB 189 | 0,00003 |
+| Abreviaturas utilizadas: «T» = tetra; «Pe» = penta; «Hx» = hexa; «Hp» = hepta; «O» = octo; «CDD» = clorodibenzodioxina; «CDF» = clorodibenzofurano; «CB» = clorobifenilo. |  |
+
+---
