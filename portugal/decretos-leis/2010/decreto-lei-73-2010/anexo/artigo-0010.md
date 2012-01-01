@@ -4,6 +4,10 @@
 
 2 - A DIC é processada por transmissão electrónica de dados, salvo no caso dos particulares, que continuam a poder apresentar a DIC em suporte de papel.
 
-3 - A DIC deve ser processada até ao final do dia útil seguinte àquele em que ocorra a introdução no consumo, excepto para os produtos tributados à taxa 0 ou isentos, em que esta deve ser processada com periodicidade mensal, até ao dia 5 do mês seguinte.
+3 - A DIC deve ser processada até ao final do dia útil seguinte àquele em que ocorra a introdução no consumo.
 
-4 - Para efeitos do presente Código, considera-se estância aduaneira competente a alfândega ou delegação aduaneira em cuja jurisdição se situa o domicílio fiscal do operador económico ou o entreposto fiscal, consoante o caso, ou outro local sujeito a controlo aduaneiro.
+4 - Em derrogação ao disposto no número anterior, a DIC pode ser processada com periodicidade mensal, até ao dia 5 do mês seguinte, para os produtos tributados à taxa zero ou isentos, ou até ao 5.º dia útil do 2.º mês seguinte, para a electricidade.
+
+5 - Para efeitos do presente Código, considera-se estância aduaneira competente a alfândega ou delegação aduaneira em cuja jurisdição se situa o domicílio fiscal do operador económico ou o entreposto fiscal, consoante o caso, ou outro local sujeito a controlo aduaneiro.
+
+> Alterado pelo/a Artigo 132.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01

@@ -16,6 +16,14 @@
 
 8 - Sem prejuízo do regime aplicável aos pequenos produtores de vinho, os expedidores de produtos tributados à taxa 0 devem prestar uma garantia global anual de (euro) 2500 a (euro) 15 000, consoante a frequência das expedições para outros Estados membros, podendo a estância aduaneira competente autorizar a redução do montante mínimo, tratando-se de remessas ocasionais.
 
-9 - Ficam dispensados da prestação da garantia de circulação os produtos petrolíferos e energéticos expedidos por via marítima ou por condutas fixas.
+9 - Ficam dispensados da prestação da garantia de circulação os produtos petrolíferos e energéticos expedidos por via marítima ou por condutas fixas, com destino:
 
-10 - A responsabilidade do garante cessa quando for emitido o respectivo relatório de recepção ou, tratando-se de uma exportação, o relatório de exportação ou a certificação de saída.
+a) Ao território nacional;
+
+b) A outro Estado membro, com o acordo desse Estado.
+
+10 - No caso da circulação ocorrida integralmente no território nacional, estão ainda dispensados da prestação de garantia os organismos e entidades referidos no n.º 2 do artigo anterior, bem como os produtos tributados à taxa zero.
+
+11 - A responsabilidade do garante cessa quando for emitido o respectivo relatório de recepção ou, tratando-se de uma exportação, o relatório de exportação ou a certificação de saída.
+
+> Alterado pelo/a Artigo 132.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01

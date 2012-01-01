@@ -17,3 +17,9 @@ b) Capacidade de armazenagem: 100 000 l por produto, no que se refere às gasoli
 c) Volume de vendas anual: (euro) 5 000 000.
 
 3 - Os titulares de entrepostos fiscais de transformação estão dispensados dos requisitos referidos no número anterior.
+
+4 - Consideram-se entrepostos fiscais de transformação os entrepostos fiscais de produção onde são efectuadas operações de produção que não envolvem a refinação de petróleo bruto.
+
+5 - Os titulares de entrepostos fiscais de armazenagem de produtos destinados a ser utilizados em fins isentos dentro do território nacional estão dispensados dos requisitos previstos no n.º 2.
+
+> Alterado pelo/a Artigo 132.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01

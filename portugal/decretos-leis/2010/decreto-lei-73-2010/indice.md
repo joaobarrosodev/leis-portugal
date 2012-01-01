@@ -206,7 +206,7 @@
 
 [Artigo 82.º — Produção](anexo/artigo-0082.md)
 
-[Artigo 83.º — Obrigações dos produtores de álcool e de produtos vitivinícolas](anexo/artigo-0083.md)
+[Artigo 83.º — Obrigações dos produtores de álcool e de bebidas alcoólicas](anexo/artigo-0083.md)
 
 [Artigo 84.º — Entrepostos de armazenagem](anexo/artigo-0084.md)
 
@@ -235,6 +235,8 @@
 [Artigo 95.º — Taxas na Região Autónoma da Madeira](anexo/artigo-0095.md)
 
 [Artigo 96.º — Produção de produtos petrolíferos e energéticos](anexo/artigo-0096.md)
+
+[Artigo 96.º-A — Comercialização da electricidade](anexo/artigo-0096-a.md)
 
 [Artigo 97.º — Controlo fiscal de biocombustíveis](anexo/artigo-0097.md)
 

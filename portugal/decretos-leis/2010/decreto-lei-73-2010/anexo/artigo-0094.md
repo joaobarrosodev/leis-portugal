@@ -10,4 +10,4 @@
 
 (ver documento original)
 
-> Nota: [Artigo 1.º, Lei n.º 10-A/2022 - Diário da República n.º 82/2022, 1º Suplemento, Série I de 2022-04-28](https://diariodarepublica.pt/dr/detalhe/lei/10-a-2022-182727789) Estão suspensos, até 31.12.2022, os limites mínimos das taxas unitárias do imposto sobre os produtos petrolíferos e energéticos (ISP) estabelecidos no presente artigo, aplicáveis à gasolina sem chumbo e ao gasóleo.
+> Alterado pelo/a Artigo 132.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01

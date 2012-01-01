@@ -5,3 +5,7 @@
 2 - Para os produtos petrolíferos e energéticos classificados pela posição NC 2711, com excepção do gás natural, e pelos códigos NC 2701, 2702, 2704, 2710 19 61 a 2710 19 69, 2710 19 81 a 2710 19 99, 2712, 2713, 2714, 3403, 3811 21 00 a 3811 90 00 e 3817, a unidade tributável é de 1000 kg.
 
 3 - A unidade tributável do gás natural é o gigajoule.
+
+4 - A unidade tributável da electricidade é o MWh.
+
+> Alterado pelo/a Artigo 132.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01

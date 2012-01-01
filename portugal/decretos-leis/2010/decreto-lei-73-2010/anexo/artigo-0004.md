@@ -1,6 +1,6 @@
 ###### Artigo 4.º — Incidência subjectiva
 
-1 - São sujeitos passivos de impostos especiais de consumo o depositário autorizado e o destinatário registado.
+1 - São sujeitos passivos de impostos especiais de consumo o depositário autorizado e o destinatário registado e, no caso de fornecimento de electricidade, os comercializadores, definidos em legislação própria, os comercializadores para a mobilidade eléctrica, os produtores que vendam electricidade directamente aos consumidores finais, os autoprodutores e os consumidores que comprem electricidade através de operações em mercados organizados.
 
 2 - São também sujeitos passivos, sem prejuízo de outros especialmente determinados no presente Código:
 
@@ -21,3 +21,5 @@ g) Qualquer pessoa envolvida na entrada irregular dos produtos no território na
 h) As pessoas singulares ou colectivas que introduzam no consumo, vendam ou utilizem produtos sujeitos a imposto, nas demais situações de irregularidade.
 
 3 - Quando vários devedores respondam pela mesma dívida de imposto, ficam obrigados ao pagamento dessa dívida a título solidário.
+
+> Alterado pelo/a Artigo 132.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
