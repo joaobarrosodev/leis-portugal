@@ -11,3 +11,5 @@ A alínea b) não é aplicável se o Estado-Membro tiver suprimido o limite quan
 2. Os pedidos de prémio por vaca em aleitamento devem ser apresentados no decurso de um período global de seis meses do mesmo ano civil, a determinar pelo Estado-Membro.
 
 O Estado-Membro pode prever vários períodos ou datas distintos de apresentação de pedidos durante esse período global e estabelecer o número de pedidos de prémio que os agricultores podem apresentar por ano civil.
+
+3. Caso um Estado-Membro recorra à possibilidade prevista no artigo 16.º, n.º 3, segundo parágrafo, do Regulamento (CE) n.º 1122/2009, os pedidos de prémio por vaca em aleitamento podem assumir a forma de uma declaração de participação que deve também preencher os requisitos estabelecidos no presente artigo, n.º 1, primeiro parágrafo, alíneas a) e b). O Estado-Membro pode também decidir que uma declaração de participação apresentada para um determinado ano seja válida para o ano ou anos seguintes, se as informações constantes da declaração de participação permanecerem correctas.
