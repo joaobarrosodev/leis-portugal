@@ -18,6 +18,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/8ecfedd2-6e28-4ba1-aa71-9eb43c321a05.0018.03/DOC_1#src.E0001)) JO L 309 de 24.11.2009, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/d6f7ff6e-883f-4192-bce9-dea60854d3a0.0018.03/DOC_2#src.E0001)) JO L 309 de 24.11.2009, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/8ecfedd2-6e28-4ba1-aa71-9eb43c321a05.0018.03/DOC_1#src.E0002)) JO L 230 de 19.8.1991, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/d6f7ff6e-883f-4192-bce9-dea60854d3a0.0018.03/DOC_2#src.E0002)) JO L 230 de 19.8.1991, p. 1.
