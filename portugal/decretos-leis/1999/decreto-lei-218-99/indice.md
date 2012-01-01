@@ -37,3 +37,5 @@
 [Artigo 13.º — Disposição transitória](artigo-0013.md)
 
 [Artigo 14.º — Norma revogatória](artigo-0014.md)
+
+[Assinatura](assinatura.md)
