@@ -12,9 +12,9 @@ Tendo em conta o Tratado que institui a Comunidade Europeia, nomeadamente o n.º
 
 Tendo em conta a proposta da Comissão,
 
-Deliberando nos termos do artigo 251.º do Tratado ([^1^](http://publications.europa.eu/resource/cellar/d58e6f2e-18d3-422c-8ed2-9f8d9a415fcb.0018.03/DOC_1#E0001)),
+Deliberando nos termos do artigo 251.º do Tratado ([^1^](http://publications.europa.eu/resource/cellar/57aa4cf1-5022-4459-80b5-45da651e7c00.0018.03/DOC_1#E0001)),
 
-(1) A Directiva 95/64/CE do Conselho, de 8 de Dezembro de 1995, relativa ao levantamento estatístico dos transportes marítimos de mercadorias e de passageiro ([^2^](http://publications.europa.eu/resource/cellar/d58e6f2e-18d3-422c-8ed2-9f8d9a415fcb.0018.03/DOC_1#E0002)), foi por diversas vezes alterada de modo substancial ([^3^](http://publications.europa.eu/resource/cellar/d58e6f2e-18d3-422c-8ed2-9f8d9a415fcb.0018.03/DOC_1#E0003)). Uma vez que são necessárias novas alterações, deverá proceder-se, por razões de clareza, à sua reformulação.
+(1) A Directiva 95/64/CE do Conselho, de 8 de Dezembro de 1995, relativa ao levantamento estatístico dos transportes marítimos de mercadorias e de passageiro ([^2^](http://publications.europa.eu/resource/cellar/57aa4cf1-5022-4459-80b5-45da651e7c00.0018.03/DOC_1#E0002)), foi por diversas vezes alterada de modo substancial ([^3^](http://publications.europa.eu/resource/cellar/57aa4cf1-5022-4459-80b5-45da651e7c00.0018.03/DOC_1#E0003)). Uma vez que são necessárias novas alterações, deverá proceder-se, por razões de clareza, à sua reformulação.
 
 (2) Para cumprir as funções que lhe são confiadas no âmbito da política comum dos transportes marítimos, a Comissão (Eurostat) deverá dispor de estatísticas comparáveis, fiáveis, sincronizadas e regulares sobre a dimensão e a evolução dos transportes marítimos de mercadorias e de passageiros de e para a Comunidade, entre os Estados-Membros e nos Estados-Membros.
 
@@ -26,7 +26,7 @@ Deliberando nos termos do artigo 251.º do Tratado ([^1^](http://publications.eu
 
 (6) De acordo com o princípio da subsidiariedade, a criação de normas estatísticas comuns que permitam a produção de informações harmonizadas é uma acção que só poderá ser eficazmente levada a cabo a nível comunitário. A recolha de dados será realizada por cada Estado-Membro, sob a autoridade dos organismos e instituições responsáveis pela elaboração das estatísticas oficiais.
 
-(7) As medidas necessárias à execução da presente directiva deverão ser aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^4^](http://publications.europa.eu/resource/cellar/d58e6f2e-18d3-422c-8ed2-9f8d9a415fcb.0018.03/DOC_1#E0004)).
+(7) As medidas necessárias à execução da presente directiva deverão ser aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^4^](http://publications.europa.eu/resource/cellar/57aa4cf1-5022-4459-80b5-45da651e7c00.0018.03/DOC_1#E0004)).
 
 (8) Em especial, deverá ser atribuída competência à Comissão para aprovar determinadas regras de execução da presente directiva. Atendendo a que têm alcance geral e se destinam a alterar elementos não essenciais da presente directiva, nomeadamente completando-a mediante o aditamento de novos elementos não essenciais, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo previsto no artigo 5.º-A da Decisão 1999/468/CE.
 

@@ -1,6 +1,6 @@
 ### NACIONALIDADE DE REGISTO DO NAVIO
 
-A nomenclatura a utilizar é a Geonomenclatura (nomenclatura de países e territórios para as estatísticas do comércio externo da Comunidade e do comércio entre os seus Estados-Membros) ([^7^](http://publications.europa.eu/resource/cellar/d58e6f2e-18d3-422c-8ed2-9f8d9a415fcb.0018.03/DOC_1#E0010)) em vigor no ano ao qual os dados se referirem.
+A nomenclatura a utilizar é a Geonomenclatura (nomenclatura de países e territórios para as estatísticas do comércio externo da Comunidade e do comércio entre os seus Estados-Membros) ([^10^](http://publications.europa.eu/resource/cellar/57aa4cf1-5022-4459-80b5-45da651e7c00.0018.03/DOC_1#E0010)) em vigor no ano ao qual os dados se referirem.
 
 O código é constituído por quatro caracteres: os dois caracteres alfabéticos do código ISO de base de cada país da nomenclatura acima referida, seguidos de dois zeros (código GR00 para a Grécia, por exemplo), excepto para os países com vários registos, que serão caracterizados por um quarto carácter diferente de zero, como indicado a seguir:
 
