@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 112/2011 - Diário da República n.º 229/2011, Série I de 2011-11-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2011-146065), em vigor a partir de 2012-01-01
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Definições](artigo-0002.md)
@@ -16,7 +18,11 @@
 
 ### Capítulo II — Formação dos preços
 
+> Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 112/2011 - Diário da República n.º 229/2011, Série I de 2011-11-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2011-146065), em vigor a partir de 2012-01-01
+
 #### Secção I — Regime geral
+
+> Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 112/2011 - Diário da República n.º 229/2011, Série I de 2011-11-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2011-146065), em vigor a partir de 2012-01-01
 
 [Artigo 5.º — Composição do preço dos medicamentos](artigo-0005.md)
 
@@ -28,21 +34,31 @@
 
 #### Secção II — Regime especial aplicável aos medicamentos genéricos
 
+> Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 112/2011 - Diário da República n.º 229/2011, Série I de 2011-11-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2011-146065), em vigor a partir de 2012-01-01
+
 [Artigo 9.º — Formação de preços dos medicamentos genéricos](artigo-0009.md)
 
 [Artigo 10.º — Revisão anual de preços](artigo-0010.md)
 
 #### Secção III — Importação paralela
 
+> Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 112/2011 - Diário da República n.º 229/2011, Série I de 2011-11-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2011-146065), em vigor a partir de 2012-01-01
+
 [Artigo 11.º — Formação dos preços dos medicamentos objecto de importação paralela](artigo-0011.md)
 
 #### Secção IV — Margens de comercialização
+
+> Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 112/2011 - Diário da República n.º 229/2011, Série I de 2011-11-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2011-146065), em vigor a partir de 2012-01-01
 
 [Artigo 12.º — Margens máximas de comercialização](artigo-0012.md)
 
 ### Capítulo III — Disposições finais e transitórias
 
+> Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 112/2011 - Diário da República n.º 229/2011, Série I de 2011-11-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2011-146065), em vigor a partir de 2012-01-01
+
 #### Secção I — Disposições finais
+
+> Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 112/2011 - Diário da República n.º 229/2011, Série I de 2011-11-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2011-146065), em vigor a partir de 2012-01-01
 
 [Artigo 13.º — Revisão excepcional de preço](artigo-0013.md)
 
@@ -55,6 +71,8 @@
 [Artigo 16.º — Norma sancionatória](artigo-0016.md)
 
 #### Secção II — Disposições transitórias
+
+> Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 112/2011 - Diário da República n.º 229/2011, Série I de 2011-11-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2011-146065), em vigor a partir de 2012-01-01
 
 [Artigo 17.º — Margens máximas de comercialização](artigo-0017.md)
 
