@@ -178,6 +178,8 @@
 
 [Artigo 64.º — (Prestação de serviços)](artigo-0064.md)
 
+[Artigo 64.º-A — Cobrança de dívidas](artigo-0064-a.md)
+
 [Artigo 65.º — (Cooperação)](artigo-0065.md)
 
 [Artigo 66.º — (Revogação de legislação)](artigo-0066.md)

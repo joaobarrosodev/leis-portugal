@@ -1,8 +1,10 @@
 ###### Artigo 47.º — Descontos nas pensões
 
-1 - As pensões de aposentação e de reforma dos beneficiários titulares, quando o seu montante for igual ou superior ao valor correspondente a uma vez e meia a retribuição mínima mensal garantida, ficam imediatamente sujeitas ao desconto de 1%, sendo objecto de actualização anual até ao montante máximo previsto no artigo anterior.
+1 - As pensões de aposentação e de reforma dos beneficiários titulares, quando o seu montante for superior ao valor correspondente à retribuição mínima mensal garantida, ficam imediatamente sujeitas ao desconto de 1,5 %.
 
-2 - Quando da aplicação da percentagem prevista no número anterior resultar pensão de valor inferior a uma vez e meia a retribuição mínima mensal garantida, esta fica isenta de desconto.
+2 - Quando da aplicação da percentagem prevista no número anterior resultar pensão de valor inferior à retribuição mínima mensal garantida, esta fica isenta de desconto.
+
+> Alterado pelo/a Artigo 195.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 53-D/2006 - Diário da República n.º 249/2006, 4º Suplemento, Série I de 2006-12-29](https://diariodarepublica.pt/dr/detalhe/lei/53-d-2006-197491), em vigor a partir de 2007-01-01
 
