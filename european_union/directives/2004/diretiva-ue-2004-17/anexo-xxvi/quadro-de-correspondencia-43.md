@@ -1,4 +1,4 @@
-### QUADRO DE CORRESPONDÊNCIA ([^43^](http://publications.europa.eu/resource/cellar/0a64600a-cda5-48f2-ba55-c3f62c2b8352.0018.03/DOC_1#E0052))
+### QUADRO DE CORRESPONDÊNCIA ([^43^](http://publications.europa.eu/resource/cellar/a36a7380-16b2-495c-a029-6c1174886f80.0018.03/DOC_1#E0052))
 
 | Presente Directiva | Directiva 93/38/CEE |  |
 | --- | --- | --- |
@@ -210,7 +210,7 @@
 | Artigo 58.º n.º 3 | Artigo 36.º n.º 3 e n.º 4 | Adaptado |
 | Artigo 58.º n.º 4 e n.º 5 | Artigo 36.º n.º 5 e n.º 6 |  |
 | Artigo 59.º n.^os^ 1, 2, 3, 5 e 6 | Artigo 37.º | Adaptado |
-| Artigo 59.º n° 4 |  | Novo |
+| Artigo 59.º nº 4 |  | Novo |
 | Artigo 60.º n.º 1 | Artigo 23.º n.º 3 |  |
 | Artigo 60.º n.º 2 | Artigo 23.º n.º 4 |  |
 | Artigo 61.º n.º 1 e n.º 2 | Artigo 23.º n.º 1 e n.º 2 | Alterado |

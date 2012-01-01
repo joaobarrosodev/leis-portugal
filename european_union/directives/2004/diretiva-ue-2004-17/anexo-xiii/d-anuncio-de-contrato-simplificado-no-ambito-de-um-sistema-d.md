@@ -1,4 +1,4 @@
-### D. ANÚNCIO DE CONTRATO SIMPLIFICADO NO ÂMBITO DE UM SISTEMA DE AQUISIÇÃO DINÂMICO ([^39^](http://publications.europa.eu/resource/cellar/0a64600a-cda5-48f2-ba55-c3f62c2b8352.0018.03/DOC_1#E0040))
+### D. ANÚNCIO DE CONTRATO SIMPLIFICADO NO ÂMBITO DE UM SISTEMA DE AQUISIÇÃO DINÂMICO ([^39^](http://publications.europa.eu/resource/cellar/a36a7380-16b2-495c-a029-6c1174886f80.0018.03/DOC_1#E0040))
 
 1. País da entidade adjudicante.
 
