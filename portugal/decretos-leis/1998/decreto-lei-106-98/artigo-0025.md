@@ -18,17 +18,23 @@ d) Funcionários que acompanhem os membros do Governo;
 
 3 - Por via aérea:
 
-1.ª classe (ou equivalente):
+Classe executiva (ou equivalente):
 
-a) Membros do Governo, chefes e adjuntos dos respectivos gabinetes;
+a) Viagens de duração superior a quatro horas:
 
-b) Chefes de missão diplomática nas viagens que tenham por ponto de partida ou de chegada o local do respectivo posto;
+i) Membros do Governo, chefes e adjuntos dos respectivos gabinetes;
 
-c) Directores-gerais ou equiparados;
+ii) Chefes de missão diplomática nas viagens que tenham por ponto de partida ou de chegada o local do respectivo posto;
 
-d) Funcionários que acompanhem os membros dos órgãos de soberania;
+iii) Titulares de cargos de direcção superior do 1.º grau ou equiparados;
 
-Classe turística ou económica - restante pessoal.
+iv) Trabalhadores que acompanhem os membros dos órgãos de soberania;
+
+Classe turística ou económica:
+
+a) Viagens de duração não superior a quatro horas;
+
+b) Pessoal não referido anteriormente, independentemente do número de horas de viagem.
 
 4 - Por via marítima, a determinação da classe é sempre efectuada por despacho ministerial, mediante proposta fundamentada do respectivo serviço.
 
@@ -39,3 +45,5 @@ Classe turística ou económica - restante pessoal.
 7 - Nas missões de serviço público, todos os funcionários ou agentes viajam de acordo com a classe correspondente à categoria mais elevada.
 
 8 - Compete ao Ministro das Finanças e ao membro do Governo responsável pela Administração Pública determinar, por despacho conjunto, a classe a atribuir ao pessoal não previsto neste artigo.
+
+> Alterado pelo/a Artigo 31.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
