@@ -4,13 +4,13 @@
 
 a) Informar o Comité Nacional, os Comités Regionais e os Serviços de Contabilidade das modalidades de aplicação que lhes dizem respeito e velar pela sua boa execução;
 
-b) Estabelecer, submeter à aprovação do Comité Nacional e transmitir em seguida à Comissão: i) o plano de selecção das explorações contabilísticas, estabelecido com base nos mais recentes dados estatísticos referentes à tipologia comunitária das explorações agrícolas; ii) o relatório de execução do plano de selecção das explorações contabilísticas;
+b) Estabelecer, submeter à aprovação do Comité Nacional e transmitir em seguida à Comissão:
 
 i) o plano de selecção das explorações contabilísticas, estabelecido com base nos mais recentes dados estatísticos referentes à tipologia comunitária das explorações agrícolas;
 
 ii) o relatório de execução do plano de selecção das explorações contabilísticas;
 
-c) Estabelecer: i) a lista das explorações contabilísticas; ii) a lista dos serviços de contabilidade dispostos a preencher a ficha de exploração, em conformidade com as cláusulas dos contratos previstos nos artigos 10.º e 15.º, e habilitados a fazê-lo;
+c) Estabelecer:
 
 i) a lista das explorações contabilísticas;
 

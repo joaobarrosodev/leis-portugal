@@ -60,14 +60,76 @@
 
 [Artigo 21.º](artigo-0021.md)
 
+## ANEXO I
+
+### Lista das circunscrições referidas na alínea d) do artigo 2.º
+
+[Bélgica](anexo-i/belgica.md)
+
+[Bulgária](anexo-i/bulgaria.md)
+
+[República Checa](anexo-i/republica-checa.md)
+
+[Dinamarca](anexo-i/dinamarca.md)
+
+[Alemanha (RF)](anexo-i/alemanha-rf.md)
+
+[Estónia](anexo-i/estonia.md)
+
+[Irlanda](anexo-i/irlanda.md)
+
+[Grécia](anexo-i/grecia.md)
+
+[Espanha](anexo-i/espanha.md)
+
+[França](anexo-i/franca.md)
+
+[Itália](anexo-i/italia.md)
+
+[Chipre](anexo-i/chipre.md)
+
+[Letónia](anexo-i/letonia.md)
+
+[Lituânia](anexo-i/lituania.md)
+
+[Luxemburgo](anexo-i/luxemburgo.md)
+
+[Hungria](anexo-i/hungria.md)
+
+[Malta](anexo-i/malta.md)
+
+[Países Baixos](anexo-i/paises-baixos.md)
+
+[Áustria](anexo-i/austria.md)
+
+[Polónia](anexo-i/polonia.md)
+
+[Portugal](anexo-i/portugal.md)
+
+[Romania](anexo-i/romania.md)
+
+[Eslovénia](anexo-i/eslovenia.md)
+
+[Eslováquia](anexo-i/eslovaquia.md)
+
+[Finlândia](anexo-i/finlandia.md)
+
+[Suécia](anexo-i/suecia.md)
+
+[Reino Unido](anexo-i/reino-unido.md)
+
+[ANEXO II](anexo-ii/anexo.md)
+
+[ANEXO III](anexo-iii/anexo.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/90a4c3e4-d577-4ef1-94b9-570f6cdb93d9.0018.02/DOC_1#ntc1-L_2009328PT.01002701-E0001) Parecer emitido em 20 de Outubro de 2009 (ainda não publicado no Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/bf210dc9-89c7-4bcd-9ba2-0a9f62f68fe8.0018.03/DOC_1#src.E0001)) Parecer emitido em 20 de Outubro de 2009 (ainda não publicado no Jornal Oficial).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/90a4c3e4-d577-4ef1-94b9-570f6cdb93d9.0018.02/DOC_1#ntc2-L_2009328PT.01002701-E0002) [JO 109 de 23.6.1965, p. 1859/65](http://publications.europa.eu/resource/oj/JOP_1965_109_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/bf210dc9-89c7-4bcd-9ba2-0a9f62f68fe8.0018.03/DOC_1#src.E0002)) JO 109 de 23.6.1965, p. 1859/65.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/90a4c3e4-d577-4ef1-94b9-570f6cdb93d9.0018.02/DOC_1#ntc3-L_2009328PT.01002701-E0003) Ver Anexo II.
+> ([^3^](http://publications.europa.eu/resource/cellar/bf210dc9-89c7-4bcd-9ba2-0a9f62f68fe8.0018.03/DOC_1#src.E0003)) Ver Anexo II.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/90a4c3e4-d577-4ef1-94b9-570f6cdb93d9.0018.02/DOC_1#ntc4-L_2009328PT.01002701-E0004) [JO L 335 de 13.12.2008, p. 3](http://publications.europa.eu/resource/oj/JOL_2008_335_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/bf210dc9-89c7-4bcd-9ba2-0a9f62f68fe8.0018.03/DOC_1#src.E0004)) JO L 335 de 13.12.2008, p. 3.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/90a4c3e4-d577-4ef1-94b9-570f6cdb93d9.0018.02/DOC_1#ntc5-L_2009328PT.01002701-E0005) [JO L 184 de 17.7.1999, p. 23](http://publications.europa.eu/resource/oj/JOL_1999_184_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/bf210dc9-89c7-4bcd-9ba2-0a9f62f68fe8.0018.03/DOC_1#src.E0005)) JO L 184 de 17.7.1999, p. 23.

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-12-15 | Regulamento (CE) n. o 1217/2009 do Conselho, de 30 de Novembro de 2009 |
+| 2012-01-01 | REGULAMENTO DE EXECUÇÃO (UE) N. o 737/2011 |
