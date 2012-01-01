@@ -24,6 +24,14 @@ c) Os princípios contabilísticos geralmente aceites do Japão;
 
 d) Os princípios contabilísticos geralmente aceites dos Estados Unidos da América.
 
-5-A. Os emitentes de países terceiros não estão subordinados ao requisito, previsto nos pontos 20.1 do anexo I, 13.1 do anexo IV, 8.2 do anexo VII, 20.1 do anexo X e 11.1 do anexo XI, de reformulação do historial financeiro contido num prospecto e relevante para os exercícios financeiros anteriores aos exercícios que comecem em 1 de Janeiro de 2012 ou após essa data; nem ao requisito estabelecido nos pontos 8.2-A do anexo VII, 11.1 do anexo IX e 20.1-A do anexo X, de apresentar uma descrição narrativa das diferenças entre as normas internacionais de relato financeiro adoptadas nos termos do Regulamento (CE) n.º 1606/2002 e os princípios contabilísticos de acordo com os quais são elaborados os referidos historiais relativamente aos exercícios financeiros anteriores ao exercício financeiro com início em 1 de Janeiro de 2012 ou após essa data, desde que os historiais financeiros sejam elaborados em conformidade com os princípios contabilísticos geralmente aceites da República Popular da China, do Canadá, da República da Coreia ou da República Indiana.
+A partir de 1 de janeiro de 2012, os emitentes de países terceiros podem apresentar o seu historial financeiro de acordo com as normas referidas no primeiro parágrafo e com as seguintes normas:
+
+a) Princípios de contabilidade geralmente aceites da República Popular da China;
+
+b) Princípios de contabilidade geralmente aceites do Canadá;
+
+c) Princípios de contabilidade geralmente aceites da República da Coreia.
+
+5-A. Os emitentes de países terceiros não estão subordinados ao requisito, estabelecido nos pontos 20.1 do anexo I, 13.1 do anexo IV, 8.2 do anexo VII, 20.1 do anexo X e 11.1 do anexo XI, de reformulação do historial financeiro contido num prospeto e pertinente aos exercícios financeiros anteriores aos exercícios que comecem em 1 de janeiro de 2015 ou após essa data; nem ao requisito, estabelecido nos pontos 8.2-A do anexo VII, 11.1 do anexo IX e 20.1-A do anexo X, de apresentação de uma descrição narrativa das diferenças entre as Normas Internacionais de Relato Financeiro adotadas nos termos do Regulamento (CE) n.º 1606/2002 e os princípios de contabilidade de acordo com os quais são elaborados os referidos historiais relativamente aos exercícios financeiros anteriores aos exercícios financeiros com início em 1 de janeiro de 2015 ou após essa data, desde que os historiais financeiros sejam elaborados em conformidade com os princípios de contabilidade geralmente aceites da República Indiana.
 
 6. As disposições do presente artigo são igualmente aplicáveis ao ponto 3 do anexo VI.
