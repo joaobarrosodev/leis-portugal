@@ -1,8 +1,10 @@
 ###### Artigo 48.º — Prédios de reduzido valor patrimonial de sujeitos passivos de baixos rendimentos
 
-1 - Ficam isentos de imposto municipal sobre imóveis os prédios rústicos e urbanos pertencentes a sujeitos passivos cujo rendimento bruto total do agregado familiar, englobado para efeitos de IRS, não seja superior ao dobro do valor do IAS, e cujo valor patrimonial tributário global não exceda 10 vezes o valor anual do IAS.
+1 - Ficam isentos de imposto municipal sobre imóveis os prédios rústicos e urbanos destinados a habitação própria e permanente do sujeito passivo ou do seu agregado familiar, e que sejam efectivamente afectos a tal fim, desde que o rendimento bruto total do agregado familiar, englobado para efeitos de IRS, não seja superior a 2,2 vezes o valor anual do IAS e o valor patrimonial tributário global da totalidade dos prédios rústicos e urbanos pertencentes ao sujeito passivo não exceda 10 vezes o valor anual do IAS.
 
-2 - As isenções a que se refere o número anterior são reconhecidas pelo chefe de finanças da área da situação dos prédios, mediante requerimento devidamente fundamentado, que deve ser apresentado pelos sujeitos passivos até 30 de Junho do ano em que tenha início a isenção solicitada.
+2 - As isenções a que se refere o número anterior são reconhecidas anualmente pelo chefe do serviço de finanças da área da situação dos prédios, mediante requerimento devidamente fundamentado, que deve ser apresentado pelo sujeito passivo no prazo de 60 dias contados da data da aquisição dos prédios e nunca depois de 31 de Dezembro do ano do início de isenção solicitada.
+
+> Alterado pelo/a Artigo 144.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 
 > Alterado pelo/a Artigo 119.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01
 

@@ -126,7 +126,9 @@
 
 [Artigo 31.º — Depósitos de instituições de crédito não residentes](anexo/artigo-0031.md)
 
-[Artigo 32.º — Sociedades gestoras de participações sociais (SGPS), sociedades de capital de risco (SCR) e investidores de capital de risco (ICR)](anexo/artigo-0032.md)
+[Artigo 32.º — Sociedades gestoras de participações sociais (SGPS)](anexo/artigo-0032.md)
+
+[Artigo 32.º-A — Sociedades de capital de risco (SCR) e investidores de capital de risco (ICR)](anexo/artigo-0032-a.md)
 
 ### Capítulo IV — Benefícios fiscais às zonas francas
 
@@ -224,6 +226,8 @@
 
 [Artigo 62.º — Dedução para efeitos da determinação do lucro tributável das empresas](anexo/artigo-0062.md)
 
+[Artigo 62.º-A — Mecenato científico](anexo/artigo-0062-a.md)
+
 [Artigo 63.º — Deduções à colecta do imposto sobre o rendimento das pessoas singulares](anexo/artigo-0063.md)
 
 [Artigo 64.º — Imposto sobre o valor acrescentado - Transmissões de bens e prestações de serviços a título gratuito](anexo/artigo-0064.md)
@@ -231,6 +235,12 @@
 [Artigo 65.º — Mecenato para a sociedade de informação](anexo/artigo-0065.md)
 
 [Artigo 66.º — Obrigações acessórias das entidades beneficiárias](anexo/artigo-0066.md)
+
+### Capítulo XI — Benefícios às cooperativas
+
+> Aditado pelo/a Artigo 145.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
+
+[Artigo 66.º-A — Cooperativas](anexo/artigo-0066-a.md)
 
 ## Parte III — Benefícios fiscais com carácter temporário
 

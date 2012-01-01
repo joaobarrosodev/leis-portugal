@@ -2,7 +2,9 @@
 
 1 - São dedutíveis à colecta de IRS, nos termos e condições previstos no artigo 78.º do respectivo Código, 20 % dos valores aplicados, por sujeito passivo não casado, ou por cada um dos cônjuges não separados judicialmente de pessoas e bens, em contas individuais geridas em regime público de capitalização, tendo como limite máximo (euro) 350 por sujeito passivo.
 
-2 - Às importâncias pagas no âmbito do regime público de capitalização é aplicável o regime previsto no Código do IRS para as rendas vitalícias.ade patronal.
+2 - Às importâncias pagas, sob a forma de renda vitalícia ou resgate do capital acumulado, no âmbito do regime público de capitalização é aplicável o regime previsto nos n.os 2 a 5 do artigo 21.º
+
+> Alterado pelo/a Artigo 144.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 108/2008 - Diário da República n.º 122/2008, Série I de 2008-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221), em vigor a partir de 2008-07-01
 

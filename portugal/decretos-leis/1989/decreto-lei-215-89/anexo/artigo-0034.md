@@ -12,6 +12,8 @@
 
 6 - Não obstante o disposto no n.º 4, caso a proporção a que se refere o número anterior seja superior a 80 %, pode o Ministro das Finanças, após requerimento dos interessados devidamente fundamentado, fixar por despacho a percentagem do lucro tributável da actividade global que resulte de actividades exercidas fora do âmbito institucional das referidas Zonas Francas.
 
+> Revogado pelo/a Artigo 146.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 108/2008 - Diário da República n.º 122/2008, Série I de 2008-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221), em vigor a partir de 2008-07-01
 
 > Alterado pelo/a Artigo 42.º do/a [Lei n.º 107-B/2003 - Diário da República n.º 301/2003, 2º Suplemento, Série I-A de 2003-12-31](https://diariodarepublica.pt/dr/detalhe/lei/107-b-2003-669556), em vigor a partir de 2004-01-01, produz efeitos a partir de 2004-01-01

@@ -1,6 +1,8 @@
 ###### Artigo 52.º — Comissões vitivinícolas regionais
 
-São isentos de IRC os rendimentos das comissões vitivinícolas regionais, reguladas nos termos do Decreto-Lei n.º 212/2004, de 23 de Agosto, e legislação complementar, com excepção dos juros de depósitos e outros rendimentos de capitais, que são tributados à taxa de 20 %.
+Ficam isentas de IRC, excepto quanto aos rendimentos de capitais tal como definidos para efeitos de IRS, as comissões vitivinícolas regionais, reguladas nos termos do Decreto-Lei n.º 212/2004, de 23 de Agosto, e legislação complementar.
+
+> Alterado pelo/a Artigo 144.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 108/2008 - Diário da República n.º 122/2008, Série I de 2008-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221), em vigor a partir de 2008-07-01
 

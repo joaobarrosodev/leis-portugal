@@ -6,15 +6,17 @@
 
 a) A entidades não residentes e sem estabelecimento estável em território português que sejam detidas, directa ou indirectamente, em mais de 25 %, por entidades residentes;
 
-b) A entidades não residentes e sem estabelecimento estável em território português que sejam domiciliadas em país, território ou região sujeitas a um regime fiscal claramente mais favorável, constante de lista aprovada por portaria do Ministro das Finanças ou com o qual não esteja em vigor uma convenção destinada a evitar a dupla tributação internacional ou um acordo sobre troca de informações em matéria fiscal;
+b) A entidades não residentes e sem estabelecimento estável em território português que sejam domiciliadas em país, território ou região sujeitas a um regime fiscal claramente mais favorável, constante de lista aprovada por portaria do Ministro das Finanças;
 
 c) Às mais-valias realizadas por entidades não residentes com a transmissão onerosa de partes sociais em sociedades residentes em território português cujo activo seja constituído, em mais de 50 %, por bens imóveis aí situados ou que, sendo sociedades gestoras ou detentoras de participações sociais, se encontrem em relação de domínio, tal como esta é definida no artigo 13.º do Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo Decreto-Lei n.º 298/92, de 31 de Dezembro, a título de dominantes, com sociedades dominadas, igualmente residentes em território português, cujo activo seja constituído, em mais de 50 %, por bens imóveis aí situados.
 
 3 - O disposto no n.º 1 não é ainda aplicável:
 
-a) A pessoas singulares não residentes e sem estabelecimento estável em território português que sejam domiciliadas em país, território ou região sujeitas a um regime fiscal claramente mais favorável, constante de lista aprovada por portaria do Ministro das Finanças ou com o qual não esteja em vigor uma convenção destinada a evitar a dupla tributação internacional ou um acordo sobre troca de informações em matéria fiscal;
+a) A pessoas singulares não residentes e sem estabelecimento estável em território português que sejam domiciliadas em país, território ou região sujeitas a um regime fiscal claramente mais favorável, constante de lista aprovada por portaria do Ministro das Finanças;
 
 b) Às mais-valias realizadas por pessoas singulares com a transmissão onerosa de partes sociais em sociedades residentes em território português cujo activo seja constituído, em mais de 50 %, por bens imóveis aí situados ou que, sendo sociedades gestoras ou detentoras de participações sociais, se encontrem em relação de domínio, tal como esta é definida no artigo 13.º do Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo Decreto-Lei n.º 298/92, de 31 de Dezembro, a título de dominantes, com sociedades dominadas, igualmente residentes em território português, cujo activo seja constituído, em mais de 50 %, por bens imóveis aí situados.
+
+> Alterado pelo/a Artigo 144.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 
 > Alterado pelo/a Artigo 119.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01
 
