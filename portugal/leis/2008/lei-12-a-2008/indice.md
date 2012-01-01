@@ -190,7 +190,7 @@
 
 [Artigo 70.º — Conceito de remuneração base](artigo-0070.md)
 
-[Artigo 71.º — Remuneração horária](artigo-0071.md)
+[Artigo 71.º — Cálculo do valor da remuneração horária e diária](artigo-0071.md)
 
 [Artigo 72.º — Opção de remuneração base](artigo-0072.md)
 
