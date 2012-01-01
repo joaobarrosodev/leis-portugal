@@ -12,10 +12,8 @@
 
 6 - Se a quantia não chegar para pagar um título de cobrança ou se, pago um por inteiro, sobrar qualquer importância, dar-se-á pagamento por conta ao documento mais antigo; se forem da mesma data, imputar-se-á no documento de menor valor e, em igualdade de circunstâncias, em qualquer deles.
 
-7 - No pagamento por conta de um documento de cobrança observar-se-á o seguinte:
-
-a) No verso da certidão de dívida correspondente averbar-se-á a importância paga, sendo a verba datada e assinada pelo funcionário competente, que passará a respectiva guia, onde mencionará a identificação do documento de cobrança, sua proveniência e ano a que respeita;
-
-b) O órgão da execução fiscal passará recibo.
+7 - (Revogado).
 
 8 - Os juros de mora são devidos relativamente à parte que for paga até ao mês, inclusive, em que se tiver concluído a venda dos bens ou, se a penhora for de dinheiro, até ao mês em que esta se efectuou.
+
+> Alterado pelo/a Artigo 152.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01

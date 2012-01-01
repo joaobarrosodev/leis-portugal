@@ -6,11 +6,13 @@
 
 3 - Inexistindo propostas nos termos do número anterior, a venda passa imediatamente para a modalidade de proposta em carta fechada, que decorre durante 15 a 20 dias, baixando o valor base referido no número anterior para 50 % do determinado nos termos do artigo 250.º
 
-4 - Não sendo apresentadas propostas nos termos fixados nos números anteriores, é aberto de novo leilão electrónico, que decorre durante 20 dias, adjudicando-se o bem à proposta de valor mais elevado.
+4 - Não sendo apresentadas propostas nos termos fixados nos números anteriores, é aberto de novo leilão electrónico, que decorre durante 15 dias, adjudicando-se o bem à proposta de valor mais elevado.
 
 5 - O dirigente máximo do serviço pode determinar a venda em outra modalidade prevista no Código de Processo Civil.
 
 6 - Os procedimentos e especificações da realização da venda por leilão electrónico são definidos por portaria do Ministro das Finanças.
+
+> Alterado pelo/a Artigo 152.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 
 > Alterado pelo/a Artigo 126.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01
 

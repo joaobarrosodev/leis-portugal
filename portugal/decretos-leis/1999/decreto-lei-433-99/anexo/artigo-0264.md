@@ -6,4 +6,6 @@
 
 3 - Na execução fiscal são admitidos sem excepção os meios de pagamento previstos na fase do pagamento voluntário das obrigações tributárias.
 
-> Nota: [Artigo 17.º, Lei n.º 7/2021 - Diário da República n.º 40/2021, Série I de 2021-02-26](https://diariodarepublica.pt/dr/detalhe/lei/7-2021-158368130) A Lei n.º 7/2021, de 26 de fevereiro, dispõe que o n.º 4 do artigo 264.º entra em vigor a 1 de julho de 2021.
+4 - Sem prejuízo do disposto no n.º 2, o pagamento de um valor mínimo de 20 % do valor da dívida instaurada suspende o procedimento de venda desse processo de execução fiscal, por um período de 15 dias.
+
+> Alterado pelo/a Artigo 152.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01

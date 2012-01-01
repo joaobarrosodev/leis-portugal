@@ -39,3 +39,5 @@ p) Outros processos judiciais.
 3 - Apenas em caso de impossibilidade de processamento dos índices por meios informáticos, poderão estes ser processados manualmente.
 
 4 - Os documentos integrando os processos administrativos ou judiciais correspondentes aos verbetes referidos no n.º 2 manter-se-ão arquivados por 8 anos, salvo aqueles em que tenha havido venda de bens, sub-rogação, oposição, embargos de terceiros e reclamação de créditos quando os pagamentos tenham sido efectuados de acordo com a graduação de créditos, que permanecerão arquivados por tempo indeterminado.
+
+> Revogado pelo/a Artigo 153.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01

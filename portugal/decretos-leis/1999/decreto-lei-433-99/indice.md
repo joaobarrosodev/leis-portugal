@@ -96,7 +96,7 @@
 
 [Artigo 26.º — Recibos](anexo/artigo-0026.md)
 
-[Artigo 27.º — Processos administrativos ou judiciais instaurados. Extracção de verbetes. Averbamentos. Verbetes e cartas precatórias](anexo/artigo-0027.md)
+[Artigo 27.º — Processos administrativos ou judiciais instaurados](anexo/artigo-0027.md)
 
 [Artigo 28.º — Arquivo](anexo/artigo-0028.md)
 
@@ -186,7 +186,7 @@
 
 [Artigo 62.º — Acto de liquidação consequente](anexo/artigo-0062.md)
 
-[Artigo 63.º — Aplicação das normas antiabuso](anexo/artigo-0063.md)
+[Artigo 63.º — Aplicação de disposição antiabuso](anexo/artigo-0063.md)
 
 [Artigo 64.º — Presunções](anexo/artigo-0064.md)
 
@@ -700,7 +700,7 @@
 
 [Artigo 256.º — Formalidades da venda](anexo/artigo-0256.md)
 
-[Artigo 257.º — Prazos de anulação da venda](anexo/artigo-0257.md)
+[Artigo 257.º — Anulação da venda](anexo/artigo-0257.md)
 
 [Artigo 258 — Remição](anexo/artigo-0258.md)
 

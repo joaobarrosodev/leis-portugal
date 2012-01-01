@@ -1,7 +1,5 @@
 ###### Artigo 244.º — Realização da venda
 
-1 - A venda realizar-se-á após o termo do prazo de reclamação de créditos.
+A venda realiza-se após o termo do prazo de reclamação de créditos.
 
-2 - Pode ser suspensa mediante decisão fundamentada do órgão da execução fiscal a realização da venda caso o valor dos créditos reclamados pelos credores referidos nos artigos 240.º e 242.º for manifestamente superior ao da dívida exequenda e acrescido, podendo a execução prosseguir em outros bens.
-
-3 - No caso previsto no número anterior, a venda só se realizará após o trânsito em julgado da decisão de verificação e graduação de créditos, caso desta resulte o valor dos créditos reclamados aí referidos ser inferior ao montante da dívida exequenda e acrescido.
+> Alterado pelo/a Artigo 152.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01

@@ -6,10 +6,12 @@
 
 3 - No caso de a petição ser apresentada em serviço periférico local, este procederá ao seu envio ao tribunal tributário competente no prazo de cinco dias após o pagamento da taxa de justiça inicial.
 
-4 - A impugnação tem efeito suspensivo quando, a requerimento do contribuinte, for prestada garantia adequada, no prazo de 10 dias após a notificação para o efeito pelo tribunal, com respeito pelos critérios e termos referidos nos n.os 1 a 5 e 9 do artigo 199.º
+4 - A impugnação tem efeito suspensivo quando, a requerimento do contribuinte, for prestada garantia adequada, no prazo de 10 dias após a notificação para o efeito pelo tribunal, com respeito pelos critérios e termos referidos nos n.os 1 a 6 e 10 do artigo 199.º
 
 5 - Caso haja garantia prestada nos termos da alínea f) do artigo 69.º, esta mantém-se, independentemente de requerimento ou despacho, sem prejuízo de poder haver lugar a notificação para o seu reforço.
 
 6 - A petição inicial pode ser remetida a qualquer das entidades referidas no n.º 1 pelo correio, sob registo, valendo, nesse caso, como data do acto processual a da efectivação do respectivo registo postal.
+
+> Alterado pelo/a Artigo 152.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 
 > Alterado pelo/a Artigo 7.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05

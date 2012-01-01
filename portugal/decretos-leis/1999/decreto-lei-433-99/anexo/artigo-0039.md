@@ -18,11 +18,13 @@
 
 9 - As notificações efectuadas por transmissão electrónica de dados consideram-se feitas no momento em que o destinatário aceda à caixa postal electrónica.
 
-10 - Em caso de ausência de acesso à caixa postal electrónica, deve ser efectuada nova transmissão electrónica de dados, no prazo de 15 dias seguintes ao respectivo conhecimento por parte do serviço que tenha procedido à emissão da notificação, aplicando-se com as necessárias adaptações a presunção prevista no n.º 6, caso, no prazo de 10 dias, se verifique de novo o não acesso à caixa postal electrónica.
+10 - Em caso de ausência de acesso à caixa postal electrónica, a notificação considera-se efectuada no 25.º dia posterior ao seu envio, salvo nos casos em que se comprove que o contribuinte comunicou a alteração daquela nos termos do artigo 43.º ou que este demonstre ter sido impossível essa comunicação.
 
 11 - O acto de notificação será nulo no caso de falta de indicação do autor do acto e, no caso de este o ter praticado no uso de delegação ou subdelegação de competências, da qualidade em que decidiu, do seu sentido e da sua data.
 
 12 - O presente artigo não prejudica a aplicação do disposto no n.º 6 do artigo 45.º da Lei Geral Tributária.
+
+> Alterado pelo/a Artigo 152.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 
 > Alterado pelo/a Artigo 120.º do/a [Lei n.º 3-B/2010 - Diário da República n.º 82/2010, 1º Suplemento, Série I de 2010-04-28](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), em vigor a partir de 2010-04-29
 
