@@ -2,9 +2,11 @@
 
 1 - São transferidas para os municípios as atribuições em matéria de organização e funcionamento dos transportes escolares do 3.º ciclo do ensino básico.
 
-2 - Em 2011, as transferências de recursos para pagamento das despesas a que se refere o presente artigo são actualizadas nos termos equivalentes à inflação prevista.
+2 - Em 2012, as transferências de recursos para pagamento das despesas a que se refere o presente artigo são actualizadas nos termos equivalentes à inflação prevista.
 
-3 - A partir de 2012, as transferências de recursos financeiros a que se refere o presente artigo são incluídas no FSM e actualizadas segundo as regras aplicáveis às transferências para as autarquias locais.
+3 - A partir de 2013, as transferências de recursos financeiros a que se refere o presente artigo são incluídas no FSM e actualizadas segundo as regras aplicáveis às transferências para as autarquias locais.
+
+> Alterado pelo/a Artigo 69.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 
 > Alterado pelo/a Artigo 55.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01
 
