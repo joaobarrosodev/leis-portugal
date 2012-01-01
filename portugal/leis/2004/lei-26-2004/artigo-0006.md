@@ -19,3 +19,5 @@ a) Os pedidos que não contenham as informações referidas no n.º 1, desde que
 b) Os pedidos cuja justificação se apresente manifestamente insuficiente.
 
 5 - A decisão de acreditação é comunicada, por escrito, à entidade mecenas e à entidade beneficiária, devendo a entidade acreditadora enviar, anualmente, às autoridades fiscais lista de todos os certificados Ciência 2010 atribuídos.
+
+> Revogado pelo/a Artigo 147.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01

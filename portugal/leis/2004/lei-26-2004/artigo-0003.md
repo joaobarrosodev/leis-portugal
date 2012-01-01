@@ -13,3 +13,5 @@ c) Laboratórios do Estado, laboratórios associados, unidades de investigação
 a) Órgãos de comunicação social, quando se trate de mecenato para a divulgação científica;
 
 b) Empresas nas quais se desenvolvam acções de demonstração a que refere a alínea e) do n.º 2 do artigo 2.º
+
+> Revogado pelo/a Artigo 147.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01

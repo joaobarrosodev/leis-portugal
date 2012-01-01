@@ -25,3 +25,5 @@ d) «Mecenato para a divulgação científica» o contributo de uma pessoa singu
 e) «Mecenato de inovação ou aplicação industrial» o contributo de uma pessoa singular ou colectiva, nos termos do artigo 1.º, destinado a apoiar a demonstração, em ambiente industrial, de resultados de investigação e desenvolvimento tecnológico, desde que tal demonstração assuma carácter inovador.
 
 3 - O mecenato científico pode ser singular ou colectivo, consoante seja praticado por uma ou mais pessoas singulares ou colectivas, tendo por objecto a mesma prestação.
+
+> Revogado pelo/a Artigo 147.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
