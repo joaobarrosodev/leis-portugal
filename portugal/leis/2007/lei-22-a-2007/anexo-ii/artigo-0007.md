@@ -14,7 +14,9 @@ e) Quanto aos veículos da categoria F, a potência motriz, tal como constante d
 
 f) Quanto aos veículos da categoria G, o peso máximo autorizado à descolagem, tal como constante do certificado de aero-navegabilidade.
 
-2 - Na determinação da base tributável do imposto incidente sobre os veículos das categorias C e D, considera-se equivalente a suspensão pneumática o tipo de suspensão definido no anexo III da Directiva n.º <a href="eurlex.asp?ano=1996&id=396L0053" title="Link para Directiva da Comunidade Europeia">96/53/CE</a> do Conselho, de 25 de Julho de 1996, que fixa as dimensões máximas autorizadas no tráfego nacional e internacional e os pesos máximos autorizados no tráfego internacional para certos veículos rodoviários em circulação na Comunidade.
+g) No caso de veículos da categoria B fabricados antes de 1970, referidos no n.º 2 do artigo 8.º do Código do ISV, aos quais seja aplicada a tabela D a que se refere o n.º 1 do artigo 11.º do mesmo diploma, considera-se para efeitos de determinação do nível de emissão de dióxido de carbono (CO(índice 2)) o escalão mínimo (até 120 g por quilómetro).
+
+2 - Na determinação da base tributável do imposto incidente sobre os veículos das categorias C e D, considera-se equivalente a suspensão pneumática o tipo de suspensão definido no anexo III da Directiva n.º <a href="eurlex.asp?ano=1996&id=396L0053" title="Link para Directiva da Comunidade Europeia!�96/53/CE</`� do Conselho, de 25 de Julho de 1996, que fixa as dimensões máximas autorizadas no tráfego nacional e internacional e os pesos máximos autorizados no tráfego internacional para certos veículos rodoviários em circulação na Comunidade.
 
 3 - Na determinação da base tributável do imposto incidente sobre os veículos das categorias C e D que sejam veículos articulados, constituídos por tractor e semi-reboque, ou conjuntos formados por veículo automóvel e reboque, cujo peso bruto, excluindo o rebocável, seja igual ou superior a 12 toneladas, valem as seguintes regras:
 
@@ -35,5 +37,7 @@ c) O tipo de suspensão corresponde ao dos eixos motores.
 1 HP = 0,7457 kW
 
 6 - Nas Regiões Autónomas dos Açores e da Madeira os valores das emissões de dióxido de carbono a considerar para efeitos de determinação do IUC, são os mesmos que foram utilizados para efeitos do cálculo do ISV.
+
+> Alterado pelo/a Artigo 140.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 
 > Alterado pelo/a Artigo 68.º do/a [Lei n.º 67-A/2007 - Diário da República n.º 251/2007, 1º Suplemento, Série I de 2007-12-31](https://diariodarepublica.pt/dr/detalhe/lei/67-a-2007-529450), em vigor a partir de 2008-01-01

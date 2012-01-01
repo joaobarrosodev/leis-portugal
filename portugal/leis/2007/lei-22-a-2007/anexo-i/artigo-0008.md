@@ -8,15 +8,11 @@ b) Automóveis ligeiros de passageiros que utilizem exclusivamente como combust�
 
 c) Automóveis ligeiros de passageiros que se apresentem equipados com motores híbridos, preparados para o consumo, no seu sistema de propulsão, quer de energia eléctrica ou solar quer de gasolina ou de gasóleo.
 
-2 - É aplicável uma taxa intermédia, correspondente a 55 % do imposto resultante da aplicação da tabela B a que se refere o n.º 2 do artigo anterior, aos seguintes veículos:
+2 - É aplicável uma taxa intermédia, correspondente a 95 % do imposto resultante da aplicação da tabela B a que se refere o n.º 2 do artigo anterior, aos veículos fabricados antes de 1970, aos quais, independentemente da sua proveniência ou origem, é aplicável a tabela D a que se refere o n.º 1 do artigo 11.º
 
-a) Automóveis ligeiros de mercadorias, de caixa fechada, com lotação máxima de três lugares, incluindo o do condutor, e altura interior da caixa de carga, inferior a 120 cm;
+3 - É aplicável uma taxa intermédia, correspondente a 50 % do imposto resultante da aplicação da tabela B a que se refere o n.º 2 do artigo anterior, aos automóveis ligeiros de mercadorias, de caixa aberta, ou sem caixa, com lotação superior a três lugares, incluindo o do condutor, que apresentem tracção às quatro rodas, permanente ou adaptável.
 
-b) Automóveis ligeiros de mercadorias, de caixa fechada, com lotação máxima de três lugares, incluindo o do condutor, e tracção às quatro rodas, permanente ou adaptável.
-
-c) Veículos fabricados antes de 1970, aos quais, independentemente da sua proveniência ou origem, é aplicável a tabela D a que se refere o n.º 1 do artigo 11.º
-
-3 - É aplicável uma taxa intermédia, correspondente a 30% do imposto resultante da aplicação da tabela B a que se refere o n.º 2 do artigo anterior, aos automóveis ligeiros de mercadorias, de caixa aberta, ou sem caixa, com lotação superior a três lugares, incluindo o do condutor, que apresentem tracção às quatro rodas, permanente ou adaptável.
+> Alterado pelo/a Artigo 137.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 
 > Alterado pelo/a Artigo 89.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01
 

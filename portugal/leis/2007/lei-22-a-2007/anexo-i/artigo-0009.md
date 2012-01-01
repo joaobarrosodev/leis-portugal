@@ -1,9 +1,13 @@
 ###### Artigo 9.º — Taxa reduzida - automóveis
 
-É aplicável uma taxa reduzida, correspondente a 10% do imposto resultante da aplicação da tabela B a que se refere o n.º 2 do artigo 7.º, aos seguintes veículos:
+1 - É aplicável uma taxa reduzida, correspondente a 15 % do imposto resultante da aplicação da tabela B a que se refere o n.º 2 do artigo 7.º, aos seguintes veículos:
 
 a) Automóveis ligeiros de utilização mista que, cumulativamente, apresentem peso bruto superior a 2300kg, comprimento mínimo da caixa de carga de 145 cm, altura interior mínima da caixa de carga de 130 cm medida a partir do respectivo estrado, que deve ser contínuo, antepara inamovível, paralela à última fiada de bancos, que separe completamente o espaço destinado ao condutor e passageiros do destinado às mercadorias, e que não apresentem tracção às quatro rodas, permanente ou adaptável;
 
 b) Automóveis ligeiros de mercadorias, de caixa aberta ou sem caixa, com lotação superior a três lugares, incluindo o do condutor e sem tracção às quatro rodas, permanente ou adaptável;
 
 c) Autocaravanas.
+
+2 - É aplicável uma taxa reduzida correspondente a 10 % do imposto resultante da aplicação da tabela B, aos automóveis ligeiros de mercadorias, de caixa aberta, fechada ou sem caixa, com lotação máxima de três lugares, incluindo o do condutor, com excepção dos abrangidos pelo n.º 2 do artigo 7.º
+
+> Alterado pelo/a Artigo 137.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01

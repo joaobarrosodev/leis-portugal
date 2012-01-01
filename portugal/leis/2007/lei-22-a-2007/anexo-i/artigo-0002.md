@@ -22,4 +22,6 @@ b) Ambulâncias, considerando-se como tais os automóveis destinados ao transpor
 
 c) Automóveis ligeiros de mercadorias, de caixa aberta ou sem caixa, com peso bruto de 3500 kg, sem tracção às quatro rodas;
 
-d) Automóveis ligeiros de mercadorias, de caixa aberta, fechada ou sem caixa, com lotação máxima de três lugares, incluindo o do condutor, com excepção dos abrangidos pelo artigo 8.º
+d) (Revogada.)
+
+> Alterado pelo/a Artigo 137.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
