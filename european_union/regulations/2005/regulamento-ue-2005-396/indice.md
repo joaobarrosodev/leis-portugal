@@ -2,9 +2,7 @@
 
 [preambulo](preambulo.md)
 
-## CAPÍTULO I
-
-### OBJECTO, ÂMBITO DE APLICAÇÃO E DEFINIÇÕES
+### CAPÍTULO I — OBJECTO, ÂMBITO DE APLICAÇÃO E DEFINIÇÕES
 
 [Artigo 1.º — Objecto](artigo-0001.md)
 
@@ -16,13 +14,9 @@
 
 [Artigo 5.º — Elaboração de uma lista das substâncias activas para as quais não são exigidos LMR](artigo-0005.md)
 
-## CAPÍTULO II
+### CAPÍTULO II — PROCEDIMENTO PARA OS PEDIDOS RELATIVOS AOS LMR
 
-### PROCEDIMENTO PARA OS PEDIDOS RELATIVOS AOS LMR
-
-## SECÇÃO 1
-
-### Apresentação de pedidos relativos aos LMR
+#### SECÇÃO 1 — Apresentação de pedidos relativos aos LMR
 
 [Artigo 6.º — Pedidos](artigo-0006.md)
 
@@ -32,9 +26,7 @@
 
 [Artigo 9.º — Apresentação à Comissão e à Autoridade dos pedidos avaliados](artigo-0009.md)
 
-## SECÇÃO 2
-
-### Exame dos pedidos relativos aos LMR pela Autoridade
+#### SECÇÃO 2 — Exame dos pedidos relativos aos LMR pela Autoridade
 
 [Artigo 10.º — Parecer da Autoridade sobre os pedidos relativos aos LMR](artigo-0010.md)
 
@@ -44,9 +36,7 @@
 
 [Artigo 13.º — Reapreciação administrativa](artigo-0013.md)
 
-## SECÇÃO 3
-
-### Fixações, alterações ou supressões de LMR
+#### SECÇÃO 3 — Fixações, alterações ou supressões de LMR
 
 [Artigo 14.º — Decisões sobre pedidos relativos aos LMR](artigo-0014.md)
 
@@ -56,9 +46,7 @@
 
 [Artigo 17.º — Alterações dos LMR na sequência da revogação de autorizações de produtos fitofarmacêuticos](artigo-0017.md)
 
-## CAPÍTULO III
-
-### LMR APLICÁVEIS A PRODUTOS DE ORIGEM VEGETAL E ANIMAL
+[CAPÍTULO III — LMR APLICÁVEIS A PRODUTOS DE ORIGEM VEGETAL E ANIMAL](capitulo-iii.md)
 
 [Artigo 18.º — Cumprimento dos LMR](artigo-0018.md)
 
@@ -66,9 +54,7 @@
 
 [Artigo 20.º — LMR aplicáveis aos produtos transformados e/ou compostos](artigo-0020.md)
 
-## CAPÍTULO IV
-
-### DISPOSIÇÕES ESPECÍFICAS RELATIVAS À INCLUSÃO DE LMR EXISTENTES NO PRESENTE REGULAMENTO
+### CAPÍTULO IV — DISPOSIÇÕES ESPECÍFICAS RELATIVAS À INCLUSÃO DE LMR EXISTENTES NO PRESENTE REGULAMENTO
 
 [Artigo 21.º — Primeira fixação de LMR](artigo-0021.md)
 
@@ -80,13 +66,9 @@
 
 [Artigo 25.º — Fixação de LMR temporários](artigo-0025.md)
 
-## CAPÍTULO V
+### CAPÍTULO V — CONTROLOS OFICIAIS, RELATÓRIOS E SANÇÕES
 
-### CONTROLOS OFICIAIS, RELATÓRIOS E SANÇÕES
-
-## SECÇÃO 1
-
-### Controlos oficiais de LMR
+#### SECÇÃO 1 — Controlos oficiais de LMR
 
 [Artigo 26.º — Controlos oficiais](artigo-0026.md)
 
@@ -94,21 +76,15 @@
 
 [Artigo 28.º — Métodos de análise](artigo-0028.md)
 
-## SECÇÃO 2
-
-### Programa comunitário de controlo
+#### SECÇÃO 2 — Programa comunitário de controlo
 
 [Artigo 29.º — Programa comunitário de controlo](artigo-0029.md)
 
-## SECÇÃO 3
-
-### Programas nacionais de controlo
+#### SECÇÃO 3 — Programas nacionais de controlo
 
 [Artigo 30.º — Programas nacionais de controlo de resíduos de pesticidas](artigo-0030.md)
 
-## SECÇÃO 4
-
-### Informações a apresentar pelos Estados-Membros e relatório anual
+#### SECÇÃO 4 — Informações a apresentar pelos Estados-Membros e relatório anual
 
 [Artigo 31.º — Informações a apresentar pelos Estados-Membros](artigo-0031.md)
 
@@ -116,29 +92,21 @@
 
 [Artigo 33.º — Apresentação ao Comité do relatório anual sobre os resíduos de pesticidas](artigo-0033.md)
 
-## SECÇÃO 5
-
-### Sanções
+#### SECÇÃO 5 — Sanções
 
 [Artigo 34.º — Sanções](artigo-0034.md)
 
-## CAPÍTULO VI
-
-### MEDIDAS DE EMERGÊNCIA
+### CAPÍTULO VI — MEDIDAS DE EMERGÊNCIA
 
 [Artigo 35.º — Medidas de emergência](artigo-0035.md)
 
-## CAPÍTULO VII
-
-### MEDIDAS DE APOIO RESPEITANTES A LMR HARMONIZADOS PARA OS PESTICIDAS
+### CAPÍTULO VII — MEDIDAS DE APOIO RESPEITANTES A LMR HARMONIZADOS PARA OS PESTICIDAS
 
 [Artigo 36.º — Medidas de apoio respeitantes a LMR harmonizados para os pesticidas](artigo-0036.md)
 
 [Artigo 37.º — Contribuição comunitária para as medidas de apoio à aplicação de LMR harmonizados para os pesticidas](artigo-0037.md)
 
-## CAPÍTULO VIII
-
-### COORDENAÇÃO DOS PEDIDOS RELATIVOS A LMR
+### CAPÍTULO VIII — COORDENAÇÃO DOS PEDIDOS RELATIVOS A LMR
 
 [Artigo 38.º — Designação das autoridades nacionais](artigo-0038.md)
 
@@ -150,9 +118,7 @@
 
 [Artigo 42.º — Estados-Membros e taxas](artigo-0042.md)
 
-## CAPÍTULO IX
-
-### APLICAÇÃO
+### CAPÍTULO IX — APLICAÇÃO
 
 [Artigo 43.º — Parecer científico da Autoridade](artigo-0043.md)
 
@@ -164,9 +130,7 @@
 
 [Artigo 47.º — Relatório de aplicação do presente regulamento](artigo-0047.md)
 
-## CAPÍTULO X
-
-### DISPOSIÇÕES FINAIS
+### CAPÍTULO X — DISPOSIÇÕES FINAIS
 
 [Artigo 48.º — Revogação e adaptação da legislação](artigo-0048.md)
 
@@ -174,28 +138,16 @@
 
 [Artigo 50.º — Entrada em vigor](artigo-0050.md)
 
-[ANEXO I](anexo-i/anexo.md)
+[ANEXO I — Produtos de origem vegetal ou animal, referidos no artigo 2.o, n.o 1](anexo-i/anexo.md)
 
-## ANEXO II
+[ANEXO II — LMR anteriormente definidos nos termos das Directivas 86/362/CEE, 86/363/CEE e 90/642/CEE, referidos no n.o 1 do artigo 21.o](anexo-ii/anexo.md)
 
-[LMR anteriormente definidos nos termos das Directivas 86/362/CEE, 86/363/CEE e 90/642/CEE, referidos no n.º 1 do artigo 21.º](anexo-ii/lmr-anteriormente-definidos-nos-termos-das-directivas-86-362.md)
+## ANEXO III — LMR temporários referidos no n.o 1 do artigo 16.o e no n.o 1 do artigo 22.o
 
-[Notas](anexo-ii/notas.md)
+[PARTE A — LMR temporários para substâncias sem LMR nos termos das Directivas 86/362/CEE, 86/363/CEE e 90/642/CEE](anexo-iii/parte-a.md)
 
-## ANEXO III
+[PARTE B — LMR temporários para produtos não definidos nos anexos I das Directivas 86/362/CEE, 86/363/CEE e 90/642/CEE](anexo-iii/parte-b.md)
 
-### LMR temporários referidos no n.º 1 do artigo 16.º e no n.º 1 do artigo 22.º
+[ANEXO IV](anexo-iv/anexo.md)
 
-### PARTE A
-
-[LMR temporários para substâncias sem LMR nos termos das Directivas 86/362/CEE, 86/363/CEE e 90/642/CEE](anexo-iii/lmr-temporarios-para-substancias-sem-lmr-nos-termos-das-dire.md)
-
-### PARTE B
-
-[LMR temporários para produtos não definidos nos anexos I das Directivas 86/362/CEE, 86/363/CEE e 90/642/CEE](anexo-iii/lmr-temporarios-para-produtos-nao-definidos-nos-anexos-i-das.md)
-
-## ANEXO IV
-
-[Lista de substâncias activas de produtos fitofarmacêuticos avaliadas no âmbito da Directiva 91/414/CEE, para as quais não são exigidos LMR, referidas no n.º 1 do artigo 5.º](anexo-iv/lista-de-substancias-activas-de-produtos-fitofarmaceuticos-a.md)
-
-[ANEXO VII](anexo-vii/anexo.md)
+[ANEXO VII — Combinações substância activa/produto referidas no n.o 3 do artigo 18.o](anexo-vii/anexo.md)
