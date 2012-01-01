@@ -14,7 +14,7 @@ d) Subsídios sociais no âmbito da parentalidade.
 
 a) (Eliminada);
 
-b) Comparticipação de medicamentos e pagamento de taxas moderadoras;
+b) b) Comparticipação de medicamentos;
 
 c) Pagamento das prestações de alimentos, no âmbito do Fundo de Garantia de Alimentos a Menores;
 
@@ -35,5 +35,7 @@ c) Decreto-Lei n.º 176/2003, de 2 de Agosto, alterado pelos Decretos-Leis n.os 
 d) Decreto-Lei n.º 283/2003, de 8 de Novembro, alterado pelo Decreto-Lei n.º 42/2006, de 23 de Fevereiro;
 
 e) Decreto-Lei n.º 91/2009, de 9 de Abril.
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 113/2011 - Diário da República n.º 229/2011, Série I de 2011-11-29](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/18-2011-669860), em vigor a partir de 2012-01-01, produz efeitos a partir de 2012-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 15/2011 - Diário da República n.º 85/2011, Série I de 2011-05-03](https://diariodarepublica.pt/dr/detalhe/lei/15-2011-287076), em vigor a partir de 2011-07-02, produz efeitos a partir de 2011-07-02
