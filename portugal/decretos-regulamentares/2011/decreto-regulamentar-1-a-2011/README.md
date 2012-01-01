@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2011-01-03 | Decreto Regulamentar n.º 1-A/2011 |
+| 2012-01-01 | Lei n.º 64-B/2011 |

@@ -223,3 +223,5 @@
 [Artigo 91.º — Aplicação no tempo](artigo-0091.md)
 
 [Artigo 92.º — Entrada em vigor](artigo-0092.md)
+
+[Assinatura](assinatura.md)
