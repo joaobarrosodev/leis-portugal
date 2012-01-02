@@ -2,7 +2,7 @@
 
 1 - Apenas as substâncias enumeradas no anexo I podem ser utilizadas como corantes nos géneros alimentícios e nas condições especificadas nos anexos III, IV e V ao presente diploma.
 
-2 - Os corantes podem ser utilizados nos mesmos géneros alimentícios quando se destinem a utilizações específicas nos termos do Decreto-Lei n.º 227/99, de 22 de Junho.
+2 - Os corantes podem ser utilizados nos mesmos géneros alimentícios quando se destinem a utilizações específicas nos termos do Decreto-Lei n.º 74/2010, de 21 de Junho.
 
 3 - É proibida a utilização de corantes nos géneros alimentícios que figuram no anexo II ao presente diploma, excepto nos casos especificamente previstos nos referidos anexos III, IV ou V.
 
@@ -13,3 +13,5 @@
 6 - As doses máximas utilizáveis indicadas nos anexos ao presente diploma referem-se aos produtos prontos para consumo, preparados de acordo com as respectivas instruções de utilização e reportam-se às quantidades de princípio corante contidas no preparado corante.
 
 7 - A expressão «quantum satis» referida nos anexos deste diploma significa que não se especifica a quantidade máxima; todavia, os corantes deverão ser utilizados segundo uma boa prática de fabrico, a um nível não superior ao necessário para se obter a finalidade pretendida e desde que não induzam o consumidor em erro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 120/2011 - Diário da República n.º 248/2011, Série I de 2011-12-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2011-145180), em vigor a partir de 2012-01-02

@@ -12,7 +12,7 @@
 
 5 - Leite fermentado não aromatizado.
 
-6 - Leites conservados não aromatizados mencionados no Decreto-Lei n.º 261/86, de 1 de Setembro.
+6 - Leites conservados não aromatizados mencionados no Decreto-Lei n.º 213/2003, de 18 de Setembro.
 
 7 - Leitelho não aromatizado.
 
@@ -20,7 +20,7 @@
 
 9 - Óleos e gorduras de origem animal ou vegetal.
 
-10 - Ovos e ovoprodutos, definidos no Decreto-Lei n.º 234/92, de 22 de Outubro.
+10 - Ovos e ovoprodutos, definidos na secção x do anexo iii do Regulamento do Parlamento Europeu e do Conselho n.º 853/2004, de 29 de Abril.
 
 11 - Farinha e outros produtos moídos, amidos e féculas.
 
@@ -34,15 +34,15 @@
 
 16 - Molhos à base de tomate.
 
-17 - Sumo e néctar de frutos, mencionados na Portaria n.º 189/91, de 6 de Março, e sumos de produtos hortícolas.
+17 - Sumo e néctar de frutos, mencionados no Decreto-Lei n.º 225/2003, de 24 de Setembro, e sumos de produtos hortícolas.
 
 18 - Frutos e produtos hortícolas (incluindo batatas) e cogumelos em lata, em boião ou desidratados, frutos e produtos hortícolas transformados, incluindo batatas e cogumelos.
 
-19 - Compota extra, geleia extra e puré de castanhas mencionados no Decreto-Lei n.º 81/92, de 7 de Maio, e na Portaria n.º 497/92, de 17 de Junho; créme de pruneaux.
+19 - Compota extra, geleia extra e puré de castanhas mencionados no Decreto-Lei n.º 230/2003, de 27 de Setembro.
 
 20 - Peixe, moluscos e crustáceos, carne, aves de capoeira e carne de caça, bem como as suas preparações, mas não incluindo refeições preparadas que contenham esses ingredientes.
 
-21 - Produtos à base de cacau e componentes de chocolate nos produtos à base de chocolate, mencionados no Decreto-Lei n.º 227/93, de 22 de Julho, e na Portaria n.º 671/93, de 17 de Julho.
+21 - Produtos à base de cacau e componentes de chocolate nos produtos à base de chocolate, mencionados no Decreto-Lei n.º 229/2003, de 27 de Setembro.
 
 22 - Café torrado, chá, chicória, extractos de chá e de chicória, preparações de chá, de plantas, de frutos ou de cereais para infusões, bem como as respectivas misturas, incluindo as instantâneas.
 
@@ -58,7 +58,7 @@
 
 28 - Vinagre de vinho.
 
-29 - Alimentos para bebés e crianças mencionados no Decreto-Lei n.º 227/91, de 19 de Junho, incluindo alimentos para bebés e crianças doentes.
+29 - Géneros alimentícios destinados a uma alimentação especial mencionados no Decreto-Lei n.º 74/2010, de 21 de Junho, incluindo alimentos para bebés e crianças doentes.
 
 30 - Mel.
 
@@ -67,3 +67,5 @@
 32 - Queijos curados e não curados não aromatizados.
 
 33 - Manteiga de leite de ovelha e cabra.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 120/2011 - Diário da República n.º 248/2011, Série I de 2011-12-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2011-145180), em vigor a partir de 2012-01-02

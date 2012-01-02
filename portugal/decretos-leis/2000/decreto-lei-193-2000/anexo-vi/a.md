@@ -1,9 +1,5 @@
 ## A — Especificações gerais para lacas de alumínio preparadas a partir de corantes
 
-Definição As lacas de alumínio são obtidas por reacção de corantes conformes aos critérios de pureza estabelecidos na monografia específica adequada com alumina, em meio aquoso. Utiliza-se em geral alumina não seca, recentemente preparada por reacção de sulfato ou cloreto de alumínio com carbonato ou bicarbonato de sódio ou cálcio ou com amónia. Após a formação da laca, o produto é filtrado, lavado com água e seco. O produto acabado pode conter alumina que não reagiu.
+(ver documento original)
 
-Matérias insolúveis em HCI. Teor não superior a 0,5%.
-
-Matérias extractáveis com éter. Teor não superior a 0,2% (a pH neutro).
-
-São aplicáveis os critérios de pureza específicos relativos aos corantes em causa.
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 120/2011 - Diário da República n.º 248/2011, Série I de 2011-12-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2011-145180), em vigor a partir de 2012-01-02

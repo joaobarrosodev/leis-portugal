@@ -16,9 +16,15 @@
 
 [Artigo 7.º — Venda directa](artigo-0007.md)
 
-[Artigo 8.º — Revogações](artigo-0008.md)
+[Artigo 8.º — Regime sancionatório](artigo-0008.md)
 
-[Artigo 9.º — Entrada em vigor](artigo-0009.md)
+[Artigo 9.º — Fiscalização, instrução e decisão](artigo-0009.md)
+
+[Artigo 10.º — Destino do produto das coimas](artigo-0010.md)
+
+[Artigo 11.º — Revogações](artigo-0011.md)
+
+[Artigo 12.º — Entrada em vigor](artigo-0012.md)
 
 [Assinatura](assinatura.md)
 
