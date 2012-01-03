@@ -1,3 +1,5 @@
 ###### Artigo 3.º — Estrutura geral
 
-O MNE prossegue as suas atribuições através de serviços integrados na administração directa do Estado, de organismos integrados na administração indirecta do Estado, de órgãos consultivos e de outras estruturas.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 121/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2011-145192), publicado em 2011-12-29.

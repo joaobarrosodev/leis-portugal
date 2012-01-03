@@ -1,3 +1,5 @@
 ###### Artigo 20.º — Comissão Nacional da UNESCO
 
-A Comissão Nacional da UNESCO tem por missão prossegurir os fins previstos no Acto Constitutivo da Organização das Nações Unidas para a Educação, Ciência e Cultura (UNESCO), tendo a natureza, composição e prosseguindo as atribuições previstas em diploma próprio.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 121/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2011-145192), publicado em 2011-12-29.

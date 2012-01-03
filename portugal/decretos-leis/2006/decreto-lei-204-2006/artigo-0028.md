@@ -1,3 +1,5 @@
 ###### Artigo 28.º — Referências legais
 
-As referências legais feitas aos serviços e organismos objecto de criação, fusão e reestruturação referidos no artigo anterior, consideram-se feitos aos serviços ou organismos que passam a integrar as respectivas atribuições.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 121/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2011-145192), publicado em 2011-12-29.

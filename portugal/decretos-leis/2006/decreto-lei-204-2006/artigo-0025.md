@@ -1,3 +1,5 @@
 ###### Artigo 25.º — Outras entidades
 
-No âmbito do MNE funciona ainda o Instituto Português de Santo António em Roma, nos termos do respectivo estatuto.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 121/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2011-145192), publicado em 2011-12-29.

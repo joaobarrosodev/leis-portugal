@@ -1,3 +1,5 @@
 ###### Artigo 1.º — Missão
 
-O Ministério dos Negócios Estrangeiros, abreviadamente designado por MNE, é o departamento governamental que tem por missão formular, coordenar e executar a política externa de Portugal.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 121/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2011-145192), publicado em 2011-12-29.

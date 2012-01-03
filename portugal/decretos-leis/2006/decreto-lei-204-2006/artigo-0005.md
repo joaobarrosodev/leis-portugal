@@ -1,9 +1,5 @@
 ###### Artigo 5.º — Administração indirecta do Estado
 
-Prosseguem atribuições do MNE, sob superintendência e tutela do respectivo ministro, os seguintes organismos:
+(Revogado.)
 
-a) O Fundo para as Relações Internacionais, I. P.;
-
-b) O Instituto Camões, I. P.;
-
-c) O Instituto Português de Apoio ao Desenvolvimento, I. P.
+> Revogado pelo/a [Decreto-Lei n.º 121/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2011-145192), publicado em 2011-12-29.

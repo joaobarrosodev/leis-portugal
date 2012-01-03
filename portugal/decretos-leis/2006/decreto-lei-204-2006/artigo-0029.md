@@ -1,9 +1,5 @@
 ###### Artigo 29.º — Produção de efeitos
 
-1 - As criações, fusões e reestruturações de serviços e organismos previstas no presente decreto-lei apenas produzem efeitos com a entrada em vigor dos respectivos diplomas orgânicos.
+(Revogado.)
 
-2 - Exceptua-se do disposto no número anterior, a nomeação dos titulares dos cargos de direcção superior e dos órgãos de direcção dos organismos previstos nos mapas anexos ao presente decreto-lei, a qual pode ter lugar após a sua entrada em vigor.
-
-3 - Nos casos de fusões, a nomeação prevista no número anterior depende da prévia cessação de funções, designadamente nos termos do número seguinte, de um número pelo menos igual de dirigentes, assegurando os dirigentes nomeados a direcção dos serviços e organismos objecto de fusão até à entrada em vigor dos novos diplomas orgânicos.
-
-4 - As comissões de serviço dos titulares de cargos de direcção superior de serviços cuja reestruturação ou fusão tenha sido determinada pelo presente decreto-lei podem cessar, independentemente do disposto no n.º 1, por despacho fundamentado, quando, por efeito da reestruturação ou fusão, exista necessidade de imprimir nova orientação à gestão dos serviços.
+> Revogado pelo/a [Decreto-Lei n.º 121/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2011-145192), publicado em 2011-12-29.
