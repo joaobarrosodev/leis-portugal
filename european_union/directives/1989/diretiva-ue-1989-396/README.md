@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1989-06-30 | Directiva 89/396/CEE do Conselho, de 14 de Junho de 1989 |
 | 1992-03-11 | leis-portugal (ato por identificar) |
+| 2012-01-05 | leis-portugal (ato por identificar) |
