@@ -10,10 +10,12 @@
 
 5 - Excepcionalmente, e mediante autorização do membro do Governo responsável pela área da cultura, o director artístico pode acumular transitória e pontualmente outros projectos artísticos fora do OPART, E. P. E.
 
-6 - O mandato dos directores artísticos tem a duração de três anos, podendo ser renovado.
+6 - O mandato dos directores artísticos tem, em regra, a duração de três anos, podendo ser renovado.
 
 7 - A remuneração do director artístico é fixada no despacho referido no n.º 3.
 
 8 - Não podem ser programadas anualmente mais de duas produções pelas quais sejam devidos direitos de autor ao director artístico, o mesmo limite se aplicando em relação aos membros do conselho de administração.
 
 9 - Os membros do conselho de administração não podem participar nas reuniões do conselho de administração em que se fixe o montante da remuneração relativa às produções previstas no número anterior que lhes digam respeito.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 39-A/2007 - Diário da República n.º 96/2007, 1º Suplemento, Série I de 2007-05-18](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/39-a-2007-596475), produz efeitos a partir de 2007-05-01

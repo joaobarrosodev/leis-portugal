@@ -38,6 +38,10 @@
 
 [Artigo 16.º — Entrada em vigor](artigo-0016.md)
 
+[Assinatura](assinatura.md)
+
+## Anexo — ESTATUTOS DO ORGANISMO DE PRODUÇÃO ARTÍSTICA, E. P. E.
+
 ### Capítulo I — Disposições gerais
 
 [Artigo 1.º — Natureza, denominação, duração e sede](anexo/artigo-0001.md)
