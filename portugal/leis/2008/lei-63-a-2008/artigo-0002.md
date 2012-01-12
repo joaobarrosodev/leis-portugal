@@ -1,16 +1,14 @@
-###### Artigo 2.º — Modalidades de reforço
+###### Artigo 2.º — Reforço do rácio core tier 1
 
-1 - O reforço da solidez financeira das instituições de crédito é efectuado através de operações de capitalização com recurso a investimento público e pode realizar-se mediante:
+1 - O reforço da solidez financeira das instituições de crédito é efetuado através de operações de capitalização com recurso a investimento público, tendo em vista o cumprimento do rácio core tier 1 estabelecido de acordo com a legislação e regulamentação aplicáveis.
 
-a) O reforço dos níveis de fundos próprios das instituições de crédito que reúnam adequadas condições de solidez e solvência aferidas de acordo com a legislação aplicável;
+2 - O recurso ao investimento público é realizado de acordo, nomeadamente, com princípios de necessidade e proporcionalidade, de remuneração e garantia dos capitais investidos e de minimização dos riscos de distorção da concorrência, não podendo o Estado exercer, qualquer que seja a sua participação no capital social da instituição de crédito, domínio ou controlo sobre a instituição, nos termos do artigo 486.º do Código das Sociedades Comerciais e do n.º 2 do artigo 13.º do Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo Decreto-Lei n.º 298/92, de 31 de dezembro, sem prejuízo do disposto no artigo 16.º-A da presente lei.
 
-b) A participação no plano de recuperação e saneamento de instituição de crédito que, nos termos do artigo 141.º do Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo Decreto-Lei n.º 298/92, de 31 de Dezembro, apresentem, ou mostrem risco de apresentar, um nível de fundos próprios, solvabilidade ou liquidez inferior ao mínimo legal.
-
-2 - O recurso ao investimento público é realizado de acordo, nomeadamente, com princípios de proporcionalidade, de remuneração e garantia dos capitais investidos e de minimização dos riscos de distorção da concorrência.
-
-3 - As modalidades previstas no n.º 1 têm natureza subsidiária e temporária, sendo aplicáveis a operações de capitalização de instituições de crédito a realizar até 31 de Dezembro de 2012.
+3 - O recurso ao investimento público tem natureza subsidiária e temporária, sendo aplicável a operações de capitalização de instituições de crédito a realizar até 30 de junho de 2014.
 
 4 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 4/2012 - Diário da República n.º 8/2012, Série I de 2012-01-11](https://diariodarepublica.pt/dr/detalhe/lei/4-2012-477151), em vigor a partir de 2012-01-12
 
 > Alterado pelo/a Artigo 207.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 

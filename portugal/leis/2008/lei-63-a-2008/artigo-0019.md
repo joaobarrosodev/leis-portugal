@@ -1,3 +1,5 @@
 ###### Artigo 19.º — Interesse público
 
-Havendo impugnação nos termos do Código de Processo nos Tribunais Administrativos de quaisquer normas emitidas em execução da presente lei ou de quaisquer actos praticados no seu âmbito, presume-se que a adopção de providências cautelares relativas a tais normas ou actos prejudica gravemente o interesse público, dispensando a resolução fundamentada prevista no n.º 1 do artigo 128.º do referido Código.
+Havendo impugnação nos termos do Código de Processo nos Tribunais Administrativos de quaisquer normas emitidas em execução da presente lei ou de quaisquer atos praticados no seu âmbito, presume-se que a adoção de providências cautelares relativas a tais normas ou atos prejudica gravemente o interesse público.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 4/2012 - Diário da República n.º 8/2012, Série I de 2012-01-11](https://diariodarepublica.pt/dr/detalhe/lei/4-2012-477151), em vigor a partir de 2012-01-12

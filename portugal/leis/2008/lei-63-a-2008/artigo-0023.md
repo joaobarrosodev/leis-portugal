@@ -2,8 +2,10 @@
 
 O membro do Governo responsável pela área das finanças define, por portaria, os procedimentos necessários à execução da presente lei, nomeadamente:
 
-a) A definição do nível de fundos próprios das instituições de crédito a atingir com a execução das operações de capitalização;
+a) Os termos e condições do investimento público;
 
-b) A fixação de um limite mínimo para o dividendo prioritário superior ao previsto no n.º 2 do artigo 341.º do Código das Sociedades Comerciais, em linha com o valor de referência adoptado a nível europeu;
+b) Os termos e eventuais elementos adicionais do plano de recapitalização previsto no artigo 12.º;
 
-c) Os termos e eventuais elementos adicionais do plano de reforço de fundos próprios previsto no n.º 2 do artigo 12.º
+c) (Revogada.)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 4/2012 - Diário da República n.º 8/2012, Série I de 2012-01-11](https://diariodarepublica.pt/dr/detalhe/lei/4-2012-477151), em vigor a partir de 2012-01-12

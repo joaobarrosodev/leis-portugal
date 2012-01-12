@@ -6,11 +6,13 @@
 
 [Artigo 1.º — Objecto](artigo-0001.md)
 
-[Artigo 2.º — Modalidades de reforço](artigo-0002.md)
+[Artigo 2.º — Reforço do rácio core tier 1](artigo-0002.md)
 
 [Artigo 3.º — Âmbito subjectivo](artigo-0003.md)
 
 [Artigo 4.º — Modos de capitalização](artigo-0004.md)
+
+[Artigo 4.º-A — Remuneração do investimento público](artigo-0004-a.md)
 
 [Artigo 5.º — Adiantamento por conta de entradas](artigo-0005.md)
 
@@ -22,13 +24,13 @@
 
 ### Capítulo II — Reforço de fundos próprios
 
-[Artigo 9.º — Acesso e deliberações da sociedade](artigo-0009.md)
+[Artigo 9.º — Acesso ao investimento público e deliberações da sociedade](artigo-0009.md)
 
 [Artigo 10.º — Forma e âmbito das deliberações da sociedade](artigo-0010.md)
 
 [Artigo 11.º — Impugnação das deliberações sociais](artigo-0011.md)
 
-[Artigo 12.º — Candidatura](artigo-0012.md)
+[Artigo 12.º — Plano de recapitalização com recurso a capitais públicos](artigo-0012.md)
 
 [Artigo 13.º — Decisão](artigo-0013.md)
 
@@ -36,11 +38,21 @@
 
 [Artigo 15.º — Responsabilidade](artigo-0015.md)
 
-### Capítulo III — Intervenção pública na recuperação e saneamento
+### Capítulo III — Iniciativa pública de recapitalização
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 4/2012 - Diário da República n.º 8/2012, Série I de 2012-01-11](https://diariodarepublica.pt/dr/detalhe/lei/4-2012-477151), em vigor a partir de 2012-01-12
 
 [Artigo 16.º — Âmbito da intervenção](artigo-0016.md)
 
-### Capítulo IV — Disposições finais
+### Capítulo IV — Incumprimento do plano de recapitalização com recurso a capitais públicos
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 4/2012 - Diário da República n.º 8/2012, Série I de 2012-01-11](https://diariodarepublica.pt/dr/detalhe/lei/4-2012-477151), em vigor a partir de 2012-01-12
+
+[Artigo 16.º-A — Reforço dos poderes do Estado na instituição de crédito](artigo-0016-a.md)
+
+### Capítulo v — Disposições finais
+
+> Aditado pelo/a Artigo 3.º do/a [Lei n.º 4/2012 - Diário da República n.º 8/2012, Série I de 2012-01-11](https://diariodarepublica.pt/dr/detalhe/lei/4-2012-477151), em vigor a partir de 2012-01-12
 
 [Artigo 17.º — Financiamento](artigo-0017.md)
 
