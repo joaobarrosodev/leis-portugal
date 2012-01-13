@@ -1,0 +1,39 @@
+###### Artigo 30.º — Remuneração complementar
+
+1 - O montante da remuneração complementar regional para o ano de 2012 é aumentado em 3,5 %.
+
+2 - As alíneas a) e b) do n.º 2 do artigo 11.º do [Decreto Legislativo Regional n.º 8/2002/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/8-2002-303252), de 10 de abril, alterado e republicado pelo [Decreto Legislativo Regional n.º 6/2010/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2010-609621), de 23 de fevereiro, passam a ter a seguinte redação:
+
+«Artigo 11.º
+
+[...]
+
+1 - ...
+
+2 - ...
+
+a) A totalidade para aqueles cuja remuneração seja igual ou inferior à retribuição mínima mensal garantida;
+
+b) 90 % para aqueles cuja remuneração seja superior à retribuição mínima mensal garantida e inferior a 619 (euro);
+
+c) ...
+
+d) ...
+
+e) ...
+
+f) ...
+
+g) ...
+
+h) ...
+
+i) ...
+
+j) ...
+
+k) ...
+
+3 - ...
+
+4 - ...»
