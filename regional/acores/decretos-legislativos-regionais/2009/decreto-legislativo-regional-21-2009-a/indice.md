@@ -222,6 +222,8 @@
 
 [Artigo 91.º — Revogação](artigo-0091.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se refere o n.º 3 do artigo 36.º)](anexo-i/anexo.md)
 
 [Anexo II — (a que se refere o n.º 3 do artigo 37.º)](anexo-ii/anexo.md)
