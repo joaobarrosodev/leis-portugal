@@ -4,15 +4,15 @@ a) Relativamente às sementes de base e às sementes certificadas:
 
 1. «Regras e normas [**►M27**](http://publications.europa.eu/resource/celex/31996L0072) CE**◄**»
 
-2. Serviço de certificação e Estado-membro ou sua sigla
+2. Serviço de certificação e Estado-membro ou sua sigla.
 
 3. Número de referência do lote
 
-3A.. Mês e ano do empacotamento expressos pela indicação: «empacotado e fechado …» (mês e ano)
+3A. Mês e ano do empacotamento expressos pela indicação: «empacotado e fechado …» (mês e ano)
 
 4. Espécie [**►M20**](http://publications.europa.eu/resource/celex/31988L0380) indicada pelo menos pela sua designação botânica, que pode ser dada em forma abreviada e sem referência aos nomes dos autores, em caracteres latinos**◄**
 
-5. Variedade indicada pelo menos em caracteres latinos.
+5. [**►M20**](http://publications.europa.eu/resource/celex/31988L0380) Variedade indicada pelo menos em caracteres latinos**◄**
 
 6. Categoria
 
@@ -36,11 +36,11 @@ a) Relativamente às sementes de base e às sementes certificadas:
 
 — o nome da variedade a que pertencem as sementes, acompanhado pelo termo «híbrido»;
 
-10. No caso em que pelo menos a germinação tenha sido reanalisada, as palavras «reanalisada … (mês e ano)» e o serviço responsável por esta reanálise poderão ser mencionados. Essas indicações podero ser dadas através de uma ninheta adesiva oficial aposta sobre o rótulo oficial. [**►M20**](http://publications.europa.eu/resource/celex/31988L0380) Nos termos do procedimento previsto no artigo 21º, os Estados-membros podem ser dispensados da obrigação de indicarem a designação botânica para certas espécies e, eventualmente, por períodos limitados, quando ficar comprovado que os inconvenientes resultantes da observância desta obrigação superam as vantagens esperadas para a comercialização das sementes.**◄**
+10. No caso em que pelo menos a germinação tenha sido reanalisada, as palavras «reanalisada … (mês e ano)» e o serviço responsável por esta reanálise poderão ser mencionados. Essas indicações podero ser dadas através de uma ninheta adesiva oficial aposta sobre o rótulo oficial.
 
 b) Relativamente às misturas de sementes:
 
-1. «Mistura» (espécies ou variedades)
+1. «Mistura» (espécies) [▼M20](http://publications.europa.eu/resource/celex/31988L0380) ou variedades [▼B](http://publications.europa.eu/resource/celex/31966L0402)
 
 2. Serviço que procedeu ao fecho e Estado-membro
 
@@ -56,4 +56,4 @@ b) Relativamente às misturas de sementes:
 
 7. No caso em que pelo menos a germinação de todos os componentes da mistura tenha sido reanalisada, as palavras «reanalisada … (mês e ano)» e o serviço responsável por esta reanálise poderão ser mencionados. Essas indicações poderão ser dadas através de uma vinheta adesiva oficial aposta sobre o rótulo oficial.
 
-8. A menção «comercialização autorizada exclusivamente em …»(Estado-membro em questão).
+8. A menção «comercialização autorizada exclusivamente em …» (Estado-membro em questão).

@@ -45,7 +45,7 @@ Sementes certificadas, segunda geração 98,0
 | — sementes certificadas da 1.ª e da 2.ª geração | 80 | 98 | 10 |  | 7 | 7 | 0 (c) | 3 |  |
 | *Zea mays* | 90 | 98 | 0 |  |  |  |  |  |  |
 
-| 3. | A presença de organismos nocivos que diminuam o valor de utilização das sementes deve ser tão reduzida quanto possível. Em especial, as sementes devem obedecer às seguintes normas relativamente ao *Claviceps purpurea* (número máximo de esclerotos ou fragmentos de esclerotos numa amostra com o peso definido na coluna 3 do anexo III): Categoria *Claviceps purpurea* Cereais, excluindo os híbridos de *Secale cereale*: — sementes de base 1 — sementes certificadas 3 Híbridos de *Secale cereale*: — sementes de base 1 — sementes certificadas 4 [(^1^)](http://publications.europa.eu/resource/cellar/be346c08-7b6f-4d1e-be94-5b08684b3b70.0018.03/DOC_1#E0004) (^1^)A presença de cinco esclerotos ou fragmentos de esclerotos numa amostra com o peso prescrito deve ser considerada em conformidade com as normas, sempre que uma segunda amostra de mesmo peso contenha, no máximo, quatro esclerotos ou fragmentos de esclerotos. |
+| 3. | A presença de organismos nocivos que diminuam o valor de utilização das sementes deve ser tão reduzida quanto possível. Em especial, as sementes devem obedecer às seguintes normas relativamente ao *Claviceps purpurea* (número máximo de esclerotos ou fragmentos de esclerotos numa amostra com o peso definido na coluna 3 do anexo III): Categoria *Claviceps purpurea* Cereais, excluindo os híbridos de *Secale cereale*: — sementes de base 1 — sementes certificadas 3 Híbridos de *Secale cereale*: — sementes de base 1 — sementes certificadas 4 [(^1^)](http://publications.europa.eu/resource/cellar/fb11d84d-aaa7-498e-bdf1-652fe22d305f.0018.03/DOC_1#E0004) (^1^)A presença de cinco esclerotos ou fragmentos de esclerotos numa amostra com o peso prescrito deve ser considerada em conformidade com as normas, sempre que uma segunda amostra de mesmo peso contenha, no máximo, quatro esclerotos ou fragmentos de esclerotos. |
 | --- | --- |
 | Categoria | *Claviceps purpurea* |
 | Cereais, excluindo os híbridos de *Secale cereale*: |  |
@@ -53,5 +53,5 @@ Sementes certificadas, segunda geração 98,0
 | — sementes certificadas | 3 |
 | Híbridos de *Secale cereale*: |  |
 | — sementes de base | 1 |
-| — sementes certificadas | 4 [(^1^)](http://publications.europa.eu/resource/cellar/be346c08-7b6f-4d1e-be94-5b08684b3b70.0018.03/DOC_1#E0004) |
+| — sementes certificadas | 4 [(^1^)](http://publications.europa.eu/resource/cellar/fb11d84d-aaa7-498e-bdf1-652fe22d305f.0018.03/DOC_1#E0004) |
 | (^1^)A presença de cinco esclerotos ou fragmentos de esclerotos numa amostra com o peso prescrito deve ser considerada em conformidade com as normas, sempre que uma segunda amostra de mesmo peso contenha, no máximo, quatro esclerotos ou fragmentos de esclerotos. |  |

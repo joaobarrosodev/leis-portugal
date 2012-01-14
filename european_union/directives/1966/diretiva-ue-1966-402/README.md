@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2005-01-25 | DIRECTIVA DO CONSELHO 69/60/CEE de 18 de Fevereiro de 1969 e mais 36 atos |
 | 2006-06-20 | DIRECTIVA 2006/55/CE |
 | 2009-07-04 | DIRECTIVA 2009/74/CE |
+| 2012-01-14 | DIRETIVA DE EXECUÇÃO 2012/1/UE |
