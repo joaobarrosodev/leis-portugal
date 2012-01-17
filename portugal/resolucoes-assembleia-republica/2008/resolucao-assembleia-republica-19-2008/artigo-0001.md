@@ -124,7 +124,9 @@ d) Os n.os 5 e 6 são substituídos pelo seguinte texto:
 
 Princípios democráticos
 
-12) O Título II e o artigo 8.º são substituídos pela nova denominação e novos artigos 8.º e 8.º-C com a seguinte redacção:
+12) O Título II e o artigo 8.º são substituídos pela nova denominação e novos artigos 8.º a 8.º-C com a seguinte redacção:
+
+> Alterado pelo/a [Aviso n.º 185/2008](https://diariodarepublica.pt/dr/detalhe/aviso/185-2008-453857), publicado em 2008-09-15.
 
 «TÍTULO II
 
@@ -132,7 +134,9 @@ Disposições relativas aos princípios democráticos
 
 Artigo 8.º
 
-Em todas as suas actividades, a União respeita o princípio da igualdade dos seus cidadãos, que beneficiam de igual atenção por parte das suas instituições, órgãos e organismos. É cidadão da União qualquer pessoa que tenha a nacionalidade de um Estado-Membro. A cidadania da União acresce à cidadania nacional, não a substituindo.
+Em todas as suas actividades, a União respeita o princípio da igualdade dos seus cidadãos, que beneficiam de igual atenção por parte das suas instituições, órgãos e organismos. É cidadão da União qualquer pessoa que tenha a nacionalidade de um Estado membro. A cidadania da União acresce à cidadania nacional e não a substitui.
+
+> Alterado pelo/a [Aviso n.º 22/2010](https://diariodarepublica.pt/dr/detalhe/aviso/22-2010-617097), publicado em 2010-02-08.
 
 Artigo 8.º-A
 
@@ -326,7 +330,9 @@ O Presidente, o Alto Representante da União para os Negócios Estrangeiros e a 
 
 1 - O Conselho Europeu, deliberando por maioria qualificada, com o acordo do Presidente da Comissão, nomeia o Alto Representante da União para os Negócios Estrangeiros e a Política de Segurança. O Conselho Europeu pode pôr termo ao seu mandato, de acordo com o mesmo procedimento.
 
-2 - O Alto Representante conduz a política externa e de segurança comum da União. Contribui, com as suas propostas, para a definição dessa política, executando-a na qualidade de mandatário do Conselho. Actua do mesmo modo no que se refere à política comum de segurança e defesa.
+2 - O Alto Representante conduz a política externa e de segurança comum da União. Contribui com as suas propostas para a elaboração dessa política, executando-a na qualidade de mandatário do Conselho. Actua do mesmo modo no que se refere à política comum de segurança e defesa.
+
+> Alterado pelo/a [Aviso n.º 22/2010](https://diariodarepublica.pt/dr/detalhe/aviso/22-2010-617097), publicado em 2010-02-08.
 
 3 - O Alto Representante preside ao Conselho dos Negócios Estrangeiros.
 
@@ -478,7 +484,9 @@ c) Reforçando a cooperação sistemática entre os Estados-Membros na conduçã
 
 29) O artigo 13.º é alterado do seguinte modo:
 
-a) No n.º 1, o trecho «... define os princípios e as orientações gerais...» é substituído por «... identifica os interesses estratégicos da União, estabelece os objectivos e define as orientações gerais...» e é aditado o seguinte período: «O Conselho Europeu adopta as decisões necessárias.»; é aditado o seguinte parágrafo:
+a) No n.º 1, o trecho «... definirá os princípios e as orientações gerais...» é substituído por «... identifica os interesses estratégicos da União, estabelece os objectivos e define as orientações gerais...» e é aditado o seguinte período: «O Conselho Europeu adopta as decisões necessárias.»; é aditado o seguinte parágrafo:
+
+> Alterado pelo/a [Aviso n.º 185/2008](https://diariodarepublica.pt/dr/detalhe/aviso/185-2008-453857), publicado em 2008-09-15.
 
 «Se um acontecimento internacional assim o exigir, o Presidente do Conselho Europeu convocará uma reunião extraordinária do Conselho Europeu, a fim de definir as linhas estratégicas da política da União relativamente a esse acontecimento.»;
 
@@ -596,9 +604,11 @@ a) O primeiro parágrafo passa a ter a seguinte redacção:
 
 b) No segundo parágrafo, no final do primeiro período, são inseridos os termos «e ao Alto Representante»; no segundo período, o termo «anualmente» é substituído por «duas vezes por ano» e, no final, são inseridos os termos «, incluindo a política comum de segurança e defesa.».
 
-41) O texto do artigo 22.º passa a ser o artigo 15.º-A, com as alterações a seguir indicadas no ponto 33).
+41) O texto do artigo 22.º passa a ser o artigo 15.º-A, com as alterações acima indicadas no n.º 33).
 
-42) O texto do artigo 23.º passa a ser o artigo 15.º-B, com as alterações a seguir indicadas no ponto 34).
+42) O texto do artigo 23.º passa a ser o artigo 15.º-B, com as alterações acima indicadas no n.º 34).
+
+> Alterado pelo/a [Aviso n.º 185/2008](https://diariodarepublica.pt/dr/detalhe/aviso/185-2008-453857), publicado em 2008-09-15.
 
 43) O artigo 24.º passa a ter a seguinte redacção:
 
@@ -744,7 +754,9 @@ A maioria qualificada é definida nos termos da alínea a) do n.º 3 do artigo 2
 
 6 - As decisões e as recomendações do Conselho no âmbito da cooperação estruturada permanente, que não sejam as previstas nos n.os 2 a 5, são adoptadas por unanimidade. Para efeitos do presente número, a unanimidade é constituída exclusivamente pelos votos dos representantes dos Estados-Membros participantes.»
 
-51) Os artigos 29.º a 39.º do Título VI, relativos à cooperação judiciária em matéria penal e à cooperação policial, são substituídos pelas disposições dos Capítulos 1, 4 e 5 do Título IV da Parte III do Tratado sobre o Funcionamento da União Europeia. Como se indica a seguir nos pontos 64), 67) e 68) do artigo 2.º do presente Tratado, o artigo 29.º é substituído pelo artigo 61.º do Tratado sobre o Funcionamento da União Europeia, o artigo 30.º é substituído pelos artigos 69.º-F e 69.º-G do referido Tratado, o artigo 31.º é substituído pelos artigos 69.º-A, 69.º-B e 69.º-D do referido Tratado, o artigo 32.º é substituído pelo artigo 69.º-H do referido Tratado, o artigo 33.º é substituído pelo artigo 61.º-E do referido Tratado e o artigo 36.º é substituído pelo artigo 61.º-D do referido Tratado. É suprimida a denominação do título e o seu número passa a ser o do título relativo às disposições finais.
+51) Os artigos 29.º a 39.º do Título VI, relativos à cooperação judiciária em matéria penal e à cooperação policial, são substituídos pelas disposições dos Capítulos 1, 4 e 5 do Título IV da Parte III do Tratado sobre o Funcionamento da União Europeia. Como se indica a seguir nos pontos 64), 67) e 68) do artigo 2.º do presente Tratado, o artigo 29.º é substituído pelo artigo 61.º do Tratado sobre o Funcionamento da União Europeia, o artigo 30.º é substituído pelos artigos 69.º-F e 69.º-G do referido Tratado, o artigo 31.º é substituído pelos artigos 69.º-A, 69.º-B e 69.º-D do referido Tratado, o artigo 32.º é substituído pelo artigo 69.º-H do referido Tratado, o artigo 33.º é substituído pelo artigo 61.º-E do referido Tratado e o artigo 36.º é substituído pelo artigo 61.º-D do referido Tratado. São revogados os artigos 34.º, 35.º, 37.º, 38.º e 39.º É suprimida a denominação do título e o seu número passa a ser o do título relativo às disposições finais.
+
+> Alterado pelo/a [Aviso n.º 22/2010](https://diariodarepublica.pt/dr/detalhe/aviso/22-2010-617097), publicado em 2010-02-08.
 
 52) Os artigos 40.º a 40.º-B do Título VI e os artigos 43.º a 45.º do Título VII, relativos às cooperações reforçadas, são substituídos pelo artigo 10.º, em conformidade com o ponto 22) supra, e é revogado o Título VII.
 
@@ -782,7 +794,9 @@ As alterações entram em vigor após a sua ratificação por todos os Estados-M
 
 Processos de revisão simplificados
 
-6 - O Governo de qualquer Estado-Membro, o Parlamento Europeu ou a Comissão podem submeter ao Conselho Europeu projectos de revisão de todas ou de parte das disposições da terceira parte do Tratado sobre o Funcionamento da União Europeia, relativas às políticas e acções internas da União.
+6 - O Governo de qualquer Estado-Membro, o Parlamento Europeu ou a Comissão podem submeter ao Conselho Europeu projectos de revisão de todas ou de parte das disposições da Parte III do Tratado sobre o Funcionamento da União Europeia, relativa às políticas e acções internas da União.
+
+> Alterado pelo/a [Aviso n.º 1/2012](https://diariodarepublica.pt/dr/detalhe/aviso/1-2012-544387), publicado em 2012-01-17.
 
 O Conselho Europeu pode adoptar uma decisão que altere todas ou parte das disposições da Parte III do Tratado sobre o Funcionamento da União Europeia. O Conselho Europeu delibera por unanimidade, após consulta ao Parlamento Europeu e à Comissão, bem como ao Banco Central Europeu em caso de alterações institucionais no domínio monetário. Essa decisão só entra em vigor após a sua aprovação pelos Estados-Membros, em conformidade com as respectivas normas constitucionais.
 

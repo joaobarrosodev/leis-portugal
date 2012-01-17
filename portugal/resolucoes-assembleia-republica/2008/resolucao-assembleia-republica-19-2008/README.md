@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2008-05-19 | Resolução da Assembleia da República n.º 19/2008 |
+| 2012-01-17 | Aviso n.º 185/2008 e mais 5 atos |

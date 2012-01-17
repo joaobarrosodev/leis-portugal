@@ -16,7 +16,9 @@ I) Tratado de Lisboa que altera o Tratado da União Europeia e o Tratado que ins
 
 II) Protocolos:
 
-A) Protocolos anexados ao Tratado da União Europeia, ao Tratado sobre o Funcionamento da União Europeia e, se for caso disso, ao Tratado que institui a Comunidade Europeia da Energia Atómica:
+A) Protocolos a anexar ao Tratado da União Europeia, ao Tratado sobre o Funcionamento da União Europeia e, se for caso disso, ao Tratado que institui a Comunidade Europeia da Energia Atómica:
+
+> Retificado pelo/a [Aviso n.º 102/2016](https://diariodarepublica.pt/dr/detalhe/aviso/102-2016-75367961), publicado em 2016-09-22.
 
 - Protocolo relativo ao papel dos Parlamentos nacionais na União Europeia;- Protocolo relativo à aplicação dos princípios da subsidiariedade e da proporcionalidade;
 
@@ -38,7 +40,7 @@ A) Protocolos anexados ao Tratado da União Europeia, ao Tratado sobre o Funcion
 
 - Protocolo relativo às disposições transitórias;
 
-B) Protocolos anexados ao Tratado de Lisboa:
+B) Protocolos a anexar ao Tratado de Lisboa:
 
 - Protocolo n.º 1 que altera os Protocolos anexados ao Tratado da União Europeia, ao Tratado que institui a Comunidade Europeia e/ou ao Tratado que institui a Comunidade Europeia da Energia Atómica;
 
@@ -300,7 +302,9 @@ Artigo 1.º
 
 1 - A Presidência do Conselho, com excepção da formação de Negócios Estrangeiros, é assegurada por grupos pré-determinados de três Estados-Membros durante um período de 18 meses. Estes grupos são formados com base num sistema de rotação igualitária dos Estados-Membros, tendo em conta a sua diversidade e os equilíbrios geográficos na União.
 
-2 - Cada membro do grupo preside sucessivamente, durante seis meses, a todas as formações do Conselho, com excepção da formação de Negócios Estrangeiros. Os outros membros do grupo apoiam a Presidência no exercício de todas as suas responsabilidades, com base num programa comum. Os membros da equipa podem acordar entre si outras formas de organização.
+2 - Cada membro do grupo preside sucessivamente, durante seis meses, a todas as formações do Conselho, com excepção da formação de Negócios Estrangeiros. Os outros membros do grupo apoiam a Presidência no exercício de todas as suas responsabilidades, com base num programa comum. Os membros do grupo podem acordar entre si outras formas de organização.
+
+> Alterado pelo/a [Aviso n.º 1/2012](https://diariodarepublica.pt/dr/detalhe/aviso/1-2012-544387), publicado em 2012-01-17.
 
 Artigo 2.º
 
@@ -330,7 +334,9 @@ A Conferência considera que, por força dos Tratados, o Parlamento Europeu e o 
 
 12 - Declaração ad artigo 9.º-E do Tratado da União Europeia
 
-1 - A Conferência declara que serão estabelecidos os contactos adequados com o Parlamento Europeu durante os trabalhos preparatórios que precederão a nomeação do Alto Representante da União para os Negócios Estrangeiros e a Política de Segurança, que deverá ocorrer na data de entrada em vigor do Tratado de Lisboa, de acordo com o artigo 9.º-E do Tratado da União Europeia e com o artigo 5.º do Protocolo relativo às disposições provisórias; o mandato do Alto Representante correrá desde aquela data até ao termo do mandato da Comissão em exercício nesse momento.
+1 - A Conferência declara que serão estabelecidos os contactos adequados com o Parlamento Europeu durante os trabalhos preparatórios que precederão a nomeação do Alto Representante da União para os Negócios Estrangeiros e a Política de Segurança, que deverá ocorrer na data de entrada em vigor do Tratado de Lisboa, de acordo com o artigo 9.º-E do Tratado da União Europeia e com o artigo 5.º do Protocolo relativo às disposições transitórias; o mandato do Alto Representante correrá desde aquela data até ao termo do mandato da Comissão em exercício nesse momento.
+
+> Alterado pelo/a [Aviso n.º 1/2012](https://diariodarepublica.pt/dr/detalhe/aviso/1-2012-544387), publicado em 2012-01-17.
 
 2 - Além disso, a Conferência recorda que o Alto Representante da União para os Negócios Estrangeiros e a Política de Segurança, cujo mandato se inicia em Novembro de 2009, ao mesmo tempo que o mandato da próxima Comissão, e tem a mesma duração deste, será nomeado nos termos dos artigos 9.º-D e 9.º-E do Tratado da União Europeia.
 
@@ -600,7 +606,9 @@ A Itália constata que, nos termos dos artigos 8.º-A (que passa a ser o artigo 
 
 A Itália constata igualmente que, nos termos do artigo 8.º (que passa a ser o artigo 9.º) do Tratado da União Europeia e do artigo 17.º (que passa a ser o artigo 20.º) do Tratado sobre o Funcionamento da União Europeia, é cidadão da União qualquer pessoa que tenha a nacionalidade de um Estado-Membro.
 
-Consequentemente, a Itália considera que, sem prejuízo da decisão relativa à legislatura de 2009-2014, as decisões adoptadas pelo Conselho Europeu, por iniciativa do Parlamento Europeu e com a aprovação deste último, que fixe a composição do Parlamento Europeu, deve respeitar os princípios a que se refere o primeiro parágrafo do n.º 2 do artigo 9.º-A (que passa a ser o artigo 14.º).
+Consequentemente, a Itália considera que, sem prejuízo da decisão relativa à legislatura de 2009-2014, as decisões adoptadas pelo Conselho Europeu, por iniciativa do Parlamento Europeu e com a aprovação deste último, que fixem a composição do Parlamento Europeu, devem respeitar os princípios a que se refere o primeiro parágrafo do n.º 2 do artigo 9.º-A (que passa a ser o artigo 14.º).
+
+> Alterado pelo/a [Aviso n.º 1/2012](https://diariodarepublica.pt/dr/detalhe/aviso/1-2012-544387), publicado em 2012-01-17.
 
 58 - Declaração da República da Letónia, da República da Hungria e da República de Malta sobre a ortografia da denominação da moeda única nos Tratados
 

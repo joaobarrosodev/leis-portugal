@@ -8,17 +8,23 @@ A - Alterações horizontais
 
 2) Em todo o Tratado:
 
-a) Os termos «a Comunidade» ou «a Comunidade Europeia» são substituídos por «a União», os termos «das Comunidades Europeias» ou «da CEE» são substituídos por «da União Europeia» e os adjectivos «comunitário», «comunitária», «comunitários» e «comunitárias» são substituídos por «da União», com exclusão da alínea c) do n.º 6 do artigo 299.º, que passa a ser a alínea c) do n.º 5 do artigo 311.º-A. No que diz respeito ao primeiro parágrafo do artigo 136.º, a alteração só se aplica à menção «A Comunidade»;
+a) Os termos «a Comunidade'/'as Comunidades» ou «a Comunidade Europeia'/'as Comunidades Europeias» são substituídos por «a União», os termos «das Comunidades Europeias» ou «da CEE» são substituídos por «da União Europeia» e os adjectivos «comunitário», «comunitária», «comunitários» e «comunitárias» são substituídos por «da União», com exclusão da alínea c) do n.º 6 do artigo 299.º, que passa a ser a alínea c) do n.º 5 do artigo 311.º-A. No que diz respeito ao primeiro parágrafo do artigo 136.º, a alteração só se aplica à menção «A Comunidade»;
+
+> Alterado pelo/a [Aviso n.º 185/2008](https://diariodarepublica.pt/dr/detalhe/aviso/185-2008-453857), publicado em 2008-09-15.
 
 b) Os termos «o presente Tratado'/'do presente Tratado», «do Tratado'/'ao presente Tratado'/'no presente Tratado» são substituídos, respectivamente, por «os Tratados», «dos Tratados» e «aos Tratados'/'nos Tratados», e, se for caso disso, o verbo e os adjectivos que se lhes seguem passam para o plural; a presente alínea não se aplica ao terceiro parágrafo do artigo 182.º e aos artigos 312.º e 313.º;
 
-c) Os termos «o Conselho, deliberando nos termos do artigo 251.º» e «pelo Conselho, deliberando nos termos do artigo 251.º» são substituídos, respectivamente, por «o Parlamento Europeu e o Conselho, deliberando de acordo com o processo legislativo ordinário» e «pelo Parlamento Europeu e o Conselho, deliberando de acordo com o processo legislativo ordinário» e os termos «nos termos do artigo 251.º e «o processo previsto no artigo 251.º» são substituídos por «de acordo com o processo legislativo ordinário», e, se for caso disso, o verbo que se lhes segue passa para o plural;
+c) Os termos 'o Conselho, deliberando nos termos do artigo 251.º'/'o Conselho, deliberando de acordo com o procedimento previsto no artigo 251.º' e 'pelo Conselho, deliberando nos termos do artigo 251.º' são substituídos, respectivamente, por 'o Parlamento Europeu e o Conselho, deliberando de acordo com o processo legislativo ordinário' e 'pelo Parlamento Europeu e o Conselho, deliberando de acordo com o processo legislativo ordinário' e os termos 'nos termos do artigo 251.º', 'de acordo com o procedimento previsto no artigo 251.º' e 'o processo previsto no artigo 251.º' são substituídos por 'de acordo com o processo legislativo ordinário', e, se for caso disso, o verbo que se lhes segue passa para o plural;
 
-d) São suprimidos os termos», deliberando por maioria qualificada» e «por maioria qualificada»;
+d) São suprimidos os termos 'deliberando por maioria qualificada', 'que delibera por maioria qualificada,' e 'por maioria qualificada';
+
+> Alterado pelo/a [Aviso n.º 185/2008](https://diariodarepublica.pt/dr/detalhe/aviso/185-2008-453857), publicado em 2008-09-15.
 
 e) Os termos «Conselho, reunido a nível de Chefes de Estado ou de Governo», são substituídos por «Conselho Europeu»;
 
-f) Os termos «instituições ou órgãos», «instituições e órgãos» e «instituições ou organismos» são substituídos por «instituições, órgãos ou organismos», com excepção do primeiro parágrafo do artigo 193.º;
+f) Os termos 'instituições ou órgãos', 'instituições e órgãos', 'instituições e organismos' e 'instituições ou organismos' são substituídos por 'instituições, órgãos ou organismos', com excepção do terceiro parágrafo do artigo 21.º e do primeiro parágrafo do artigo 193.º;
+
+> Alterado pelo/a [Aviso n.º 70/2010](https://diariodarepublica.pt/dr/detalhe/aviso/70-2010-614842), publicado em 2010-05-20.
 
 g) Os termos «mercado comum» são substituídos por «mercado interno»;
 
@@ -38,7 +44,9 @@ n) Os termos «Tribunal de Primeira Instância» são substituídos por «Tribun
 
 o) Os termos «câmara jurisdicional» e «câmaras jurisdicionais» são substituídos, respectivamente, por «tribunal especializado» e «tribunais especializados», sendo o trecho em que se inserem gramaticalmente adaptado em conformidade.
 
-3) Nos artigos a seguir enumerados, os termos «o Conselho, deliberando por unanimidade» e «pelo Conselho, deliberando por unanimidade» são substituídos, respectivamente, por «o Conselho, deliberando por unanimidade, de acordo com um processo legislativo especial,» e «pelo Conselho, por unanimidade, deliberando de acordo com um processo legislativo especial,» e são suprimidos os termos «sob proposta da Comissão»:
+3) Nos artigos a seguir enumerados, os termos «o Conselho, deliberando por unanimidade» e «pelo Conselho, deliberando por unanimidade» são substituídos, respectivamente, por «o Conselho, deliberando por unanimidade, de acordo com um processo legislativo especial,» e «pelo Conselho, deliberando por unanimidade, de acordo com um processo legislativo especial,» e são suprimidos os termos «sob proposta da Comissão»:
+
+> Alterado pelo/a [Aviso n.º 1/2012](https://diariodarepublica.pt/dr/detalhe/aviso/1-2012-544387), publicado em 2012-01-17.
 
 - Artigo 13.º, que passa a ser o artigo 16.º-E, n.º 1;
 
@@ -56,7 +64,9 @@ o) Os termos «câmara jurisdicional» e «câmaras jurisdicionais» são substi
 
 - Artigo 175.º, n.º 2, primeiro parágrafo.
 
-4) Nos artigos a seguir enumerados, após os termos «o Conselho,» ou «do Conselho», são inseridos os termos «, deliberando por maioria simples,»:
+4) Nos artigos a seguir enumerados, após os termos 'o Conselho,', 'do Conselho' ou 'pelo Conselho', são inseridos os termos 'deliberando por maioria simples':
+
+> Alterado pelo/a [Aviso n.º 185/2008](https://diariodarepublica.pt/dr/detalhe/aviso/185-2008-453857), publicado em 2008-09-15.
 
 - Artigo 130.º, primeiro parágrafo;
 
@@ -72,7 +82,9 @@ o) Os termos «câmara jurisdicional» e «câmaras jurisdicionais» são substi
 
 - Artigo 284.º
 
-5) Nos artigos a seguir enumerados, os termos «consulta ao Parlamento Europeu» são substituídos por «aprovação do Parlamento Europeu»:
+5) Nos artigos a seguir enumerados, os termos 'consulta ao Parlamento Europeu' ou 'consulta do Parlamento Europeu' são substituídos por 'aprovação do Parlamento Europeu':
+
+> Alterado pelo/a [Aviso n.º 185/2008](https://diariodarepublica.pt/dr/detalhe/aviso/185-2008-453857), publicado em 2008-09-15.
 
 - Artigo 13.º, que passa a ser o artigo 16.º-E, n.º 1;
 
@@ -148,9 +160,9 @@ Nos artigos a seguir enumerados, após «Tribunal», são suprimidos os termos �
 
 - Artigo 228.º, n.º 1, segunda menção;
 
-- Artigo 230.º, terceiro parágrafo;
+- Artigo 230.º, segundo e terceiro parágrafos;
 
-- Artigo 231.º, segundo parágrafo;
+> Alterado pelo/a [Aviso n.º 185/2008](https://diariodarepublica.pt/dr/detalhe/aviso/185-2008-453857), publicado em 2008-09-15.
 
 - Artigo 232.º, terceiro parágrafo;
 
@@ -164,7 +176,9 @@ Nos artigos a seguir enumerados, após «Tribunal», são suprimidos os termos �
 
 - Artigo 21.º, terceiro parágrafo, que passa a ser o quarto parágrafo - remissão para o artigo 9.º (primeira remissão) e para o artigo 53.º, n.º 1 (segunda remissão);
 
-- Artigo 97.º-B - remissão para o artigo 2.º;
+- Artigo 4.º que passa a ser o artigo 97.º-B - remissão para o artigo 2.º;
+
+> Alterado pelo/a [Aviso n.º 185/2008](https://diariodarepublica.pt/dr/detalhe/aviso/185-2008-453857), publicado em 2008-09-15.
 
 - Artigo 98.º - remissão para o artigo 2.º (primeira remissão);
 
@@ -426,7 +440,9 @@ b) O n.º 3 passa a ter a seguinte redacção:
 
 «O Parlamento Europeu e o Conselho, por meio de regulamentos adoptados de acordo com o processo legislativo ordinário, estabelecem as normas processuais e as condições para a apresentação de uma iniciativa de cidadania na acepção do artigo 8.º-B do Tratado da União Europeia, incluindo o número mínimo de Estados-Membros de que devem provir os cidadãos que a apresentam.»
 
-38) No segundo parágrafo do artigo 22.º, o trecho «... os direitos previstos na presente Parte, cuja adopção recomendará aos Estados-Membros, nos termos das respectivas normas constitucionais.» é substituído por «... os direitos enumerados no n.º 2 do artigo 17.º-B. Essas disposições entram em vigor após a sua aprovação pelos Estados-Membros, em conformidade com as respectivas normas constitucionais.»
+38) No segundo parágrafo do artigo 22.º, o trecho «... os direitos previstos na presente Parte, cuja adopção recomendará aos Estados-Membros, nos termos das respectivas normas constitucionais.» é substituído por «... os direitos enumerados no n.º 2 do artigo 17.º Essas disposições entram em vigor após a sua aprovação pelos Estados-Membros, em conformidade com as respectivas normas constitucionais.»
+
+> Alterado pelo/a [Aviso n.º 185/2008](https://diariodarepublica.pt/dr/detalhe/aviso/185-2008-453857), publicado em 2008-09-15.
 
 39) Na denominação da Parte III, após «as políticas», são inseridos os termos «e acções internas».
 
@@ -478,7 +494,11 @@ c) São inseridos os novos n.os 2 e 3 com a seguinte redacção, sendo os númer
 
 3 - O Conselho, sob proposta da Comissão, adopta as medidas relativas à fixação dos preços, dos direitos niveladores, dos auxílios e das limitações quantitativas, bem como à fixação e à repartição das possibilidades de pesca.»;
 
-d) No n.º 3, que passa a ser o n.º 4, o proémio passa a ter a seguinte redacção: «As organizações nacionais de mercado podem ser substituídas, nas condições previstas no n.º 2, pela organização comum prevista no n.º 1 do artigo 34.º:»;
+d) No n.º 3, que passa a ser o n.º 4, a remissão para o n.º 2 constitui uma remissão para o novo n.º 2 e o proémio passa a ter a seguinte redacção:
+
+'4 - As organizações nacionais de mercado podem ser substituídas, nas condições previstas no n.º 2, pela organização comum prevista no n.º 1 do artigo 34.º:';
+
+> Alterado pelo/a [Aviso n.º 22/2010](https://diariodarepublica.pt/dr/detalhe/aviso/22-2010-617097), publicado em 2010-02-08.
 
 e) (Não diz respeito à versão em língua portuguesa.)
 
@@ -1028,7 +1048,9 @@ b) No n.º 2, no primeiro período, os termos «em euros» são inseridos após 
 
 a) São suprimidos os n.os 1 e 2 e os n.os 3, 4, 5, e 6 passam a ser, respectivamente, os n.os 1, 2, 3 e 4;
 
-b) No n.º 4, que passa a ser o n.º 2, os termos «Estatutos do SEBC» são substituídos por «Estatutos do Sistema Europeu de Bancos Centrais e do Banco Central Europeu, adiante designados «Estatutos do SEBC e do BCE» ...»; no n.º 6, que passa a ser o n.º 4, os termos «quer deliberando sob recomendação do BCE,» são substituídos por «quer por recomendação do Banco Central Europeu,»;
+b) No n.º 4, que passa a ser o n.º 2, os termos «Estatutos do SEBC» são substituídos por «Estatutos do Sistema Europeu de Bancos Centrais e do Banco Central Europeu, adiante designados «Estatutos do SEBC e do BCE», ...»; no n.º 6, que passa a ser o n.º 4, os termos «quer deliberando sob recomendação do BCE,» são substituídos por «quer por recomendação do Banco Central Europeu»;
+
+> Alterado pelo/a [Aviso n.º 185/2008](https://diariodarepublica.pt/dr/detalhe/aviso/185-2008-453857), publicado em 2008-09-15.
 
 c) O n.º 5, que passa a ser o n.º 3, passa a ter a seguinte redacção:
 
@@ -1106,7 +1128,9 @@ Disposições transitórias relativas aos Estados-Membros que beneficiam de uma 
 
 2 - Não são aplicáveis aos Estados-Membros que beneficiam de uma derrogação as seguintes disposições dos Tratados:
 
-a) Adopção das partes das orientações gerais das políticas económicas que estão relacionadas, de modo geral, com a zona euro (n.º 2 do artigo 99.º);
+a) Adopção das partes das orientações gerais das políticas económicas que estão relacionadas, de modo geral, com a área do euro (n.º 2 do artigo 99.º);
+
+> Alterado pelo/a [Aviso n.º 70/2010](https://diariodarepublica.pt/dr/detalhe/aviso/70-2010-614842), publicado em 2010-05-20.
 
 b) Meios obrigatórios para obviar aos défices excessivos (n.os 9 e 11 do artigo 104.º);
 
@@ -1128,7 +1152,9 @@ j) Medidas para assegurar uma representação unificada nas instituições e con
 
 Por conseguinte, nos artigos referidos nas alíneas a) a j), por «Estados-Membros» entende-se os Estados-Membros cuja moeda seja o euro.
 
-3 - Os Estados-Membros objecto de derrogação e os respectivos bancos centrais nacionais ficam excluídos dos direitos e obrigações inerentes ao SEBC, conforme estipulado no Capítulo IX dos Estatutos do SEBC e do BCE.
+3 - Os Estados-Membros que beneficiam de uma derrogação e os respectivos bancos centrais nacionais ficam excluídos dos direitos e obrigações inerentes ao SEBC, conforme estipulado no Capítulo IX dos Estatutos do SEBC e do BCE.
+
+> Alterado pelo/a [Aviso n.º 1/2012](https://diariodarepublica.pt/dr/detalhe/aviso/1-2012-544387), publicado em 2012-01-17.
 
 4 - Os direitos de voto dos membros do Conselho que representam os Estados-Membros que beneficiam de uma derrogação ficam suspensos aquando da adopção, pelo Conselho, das medidas a que se referem os artigos enumerados no n.º 2, bem como nos seguintes casos:
 
@@ -1162,7 +1188,9 @@ i) No final do texto, o trecho «fixados no n.º 1 do artigo 121.º» é substit
 
 ii) São aditados os novos segundo e o terceiro parágrafos com a seguinte redacção:
 
-«O Conselho delibera mediante recomendação de uma maioria qualificada dos seus membros que representem os Estados-Membros cuja moeda seja o euro. Estes membros deliberam no prazo de seis meses após o Conselho ter recebido a proposta da Comissão.
+«O Conselho delibera após ter recebido uma recomendação emanada de uma maioria qualificada dos seus membros que representem os Estados-Membros cuja moeda seja o euro. Estes membros deliberam no prazo de seis meses após o Conselho ter recebido a proposta da Comissão.
+
+> Alterado pelo/a [Aviso n.º 1/2012](https://diariodarepublica.pt/dr/detalhe/aviso/1-2012-544387), publicado em 2012-01-17.
 
 A maioria qualificada dos referidos membros, a que se refere o segundo parágrafo, é definida nos termos da alínea a) do n.º 3 do artigo 205.º»;
 
@@ -1184,7 +1212,9 @@ i) No terceiro travessão, os termos «Sistema Monetário Europeu» são substit
 
 ii) O quinto travessão passa a ter a seguinte redacção:
 
-«- Exercer as antigas atribuições do Fundo Europeu de Cooperação Monetária, anteriormente assumidas pelo Instituto Monetário Europeu.»
+«- Exercer as antigas atribuições do Fundo Europeu de Cooperação Monetária, posteriormente assumidas pelo Instituto Monetário Europeu.»
+
+> Alterado pelo/a [Aviso n.º 70/2010](https://diariodarepublica.pt/dr/detalhe/aviso/70-2010-614842), publicado em 2010-05-20.
 
 104) É inserido o artigo 118.º-B com a redacção do n.º 1 do artigo 124.º; o artigo é alterado do seguinte modo:
 
@@ -1250,7 +1280,9 @@ a) No n.º 2, no proémio do primeiro parágrafo, os termos «o Conselho» são 
 
 Nos domínios referidos nas alíneas c), d), f) e g) do n.º 1, o Conselho delibera de acordo com um processo legislativo especial, por unanimidade, após consulta ao Parlamento Europeu e aos referidos Comités.»
 
-O segundo período do segundo parágrafo passa a ser o último parágrafo e são suprimidos os termos «do presente artigo»;
+O segundo período do segundo parágrafo passa a ser o último parágrafo, são suprimidos os termos 'do presente artigo' e a expressão 'o processo previsto no artigo 251.º' é substituída por 'o processo legislativo ordinário';
+
+> Alterado pelo/a [Aviso n.º 1/2012](https://diariodarepublica.pt/dr/detalhe/aviso/1-2012-544387), publicado em 2012-01-17.
 
 b) No n.º 3, no final do primeiro parágrafo, é aditado o seguinte trecho: «... ou, se for caso disso, a execução de uma decisão do Conselho adoptada nos termos do artigo 139.º»; no segundo parágrafo, o trecho «... determinada directiva deva ser transposta nos termos do artigo 249.º,» é substituído por «... determinada directiva ou decisão deva ser transposta ou executada,» e, no final, são aditados os termos «... ou decisão».
 
@@ -1274,7 +1306,9 @@ Fundo Social Europeu
 
 Educação, formação profissional, juventude e desporto
 
-123) O Capítulo 3 passa a ser o Título XI e, no final da denominação, os termos «e a juventude» são substituídos por «, a juventude e o desporto».
+123) O Capítulo 3 passa a ser o Título XI e, no final da denominação, os termos «e juventude» são substituídos por «, juventude e desporto».
+
+> Alterado pelo/a [Aviso n.º 185/2008](https://diariodarepublica.pt/dr/detalhe/aviso/185-2008-453857), publicado em 2008-09-15.
 
 124) O artigo 149.º é alterado do seguinte modo:
 
@@ -1288,7 +1322,9 @@ b) No final do quinto travessão do n.º 2, é aditado o seguinte trecho «... e
 
 c) No n.º 3, os termos «em matéria de educação» são substituídos por «em matéria de educação e desporto»;
 
-d) No n.º 4, é suprimido o trecho», o Conselho adopta», o primeiro travessão começa por «o Parlamento Europeu e o Conselho, deliberando ...» e o termo «adoptam» é inserido antes de «acções de incentivo»; o segundo travessão começa por «o Conselho adopta, sob proposta ...».
+d) No n.º 4, é suprimido o trecho», o Conselho adopta», o primeiro travessão começa por «o Parlamento Europeu e o Conselho, deliberando ...» e o termo «adoptam» é inserido antes de «acções de incentivo»; o segundo travessão começa por «o Conselho adopta ...».
+
+> Alterado pelo/a [Aviso n.º 185/2008](https://diariodarepublica.pt/dr/detalhe/aviso/185-2008-453857), publicado em 2008-09-15.
 
 125) No final do n.º 4 do artigo 150.º, é aditado o seguinte trecho: «, e o Conselho adopta, sob proposta da Comissão, recomendações.»
 
@@ -1300,7 +1336,9 @@ a) No proémio, é suprimido o trecho «, o Conselho adopta»;
 
 b) No primeiro travessão, o primeiro período começa por «o Parlamento Europeu e o Conselho, deliberando ...», o termo «adoptam» é inserido antes de «acções de incentivo» e é suprimido o segundo período;
 
-c) No segundo travessão, é suprimido o trecho «deliberando por unanimidade» e o travessão começa por «O Conselho adopta, sob proposta ...».
+c) No segundo travessão, é suprimido o trecho «deliberando por unanimidade» e o travessão começa por «O Conselho adopta, ...».
+
+> Alterado pelo/a [Aviso n.º 185/2008](https://diariodarepublica.pt/dr/detalhe/aviso/185-2008-453857), publicado em 2008-09-15.
 
 Saúde pública
 
@@ -1328,7 +1366,9 @@ iv) A actual alínea c) passa a ser o n.º 5 com a seguinte redacção:
 
 e) O segundo parágrafo do actual n.º 4 passa a ser o n.º 6 e o n.º 5 passa a ser o n.º 7 com a seguinte redacção:
 
-«7 - A acção da União respeita as responsabilidades dos Estados-Membros no que se refere à definição das respectivas políticas de saúde, bem como à organização e prestação de serviços de saúde e de cuidados médicos. As responsabilidades dos Estados-Membros incluem a gestão dos serviços de saúde e de cuidados médicos, bem como a repartição dos recursos que lhes são afectados. As medidas a que se refere a alínea a) do n.º 4 não afectam as disposições nacionais sobre doação de órgãos e de sangue, nem a sua utilização para fins médicos.»
+«7 - A acção da União respeita as responsabilidades dos Estados-Membros no que se refere à definição das respectivas políticas de saúde, bem como à organização e prestação de serviços de saúde e de cuidados médicos. As responsabilidades dos Estados-Membros incluem a gestão dos serviços de saúde e de cuidados médicos, bem como a repartição dos recursos que lhes são afectados. As medidas a que se refere a alínea a) do n.º 4 não prejudicam as disposições nacionais sobre doação de órgãos e de sangue ou utilização dos mesmos para fins médicos.»
+
+> Alterado pelo/a [Aviso n.º 70/2010](https://diariodarepublica.pt/dr/detalhe/aviso/70-2010-614842), publicado em 2010-05-20.
 
 Defesa dos consumidores
 
@@ -1366,7 +1406,9 @@ b) No segundo parágrafo, o trecho «, criado pelo Conselho segundo o mesmo proc
 
 c) É suprimido o terceiro parágrafo.
 
-134) No primeiro parágrafo do artigo 162.º, os termos «As decisões de aplicação relativas» e «serão tomadas» são substituídos, respectivamente, por «Os regulamentos de aplicação relativos» e por «são adoptados».
+134) No primeiro parágrafo do artigo 162.º, os termos «As decisões de aplicação relativas» e «serão tomadas pelo Conselho,» são substituídos, respectivamente, por «Os regulamentos de aplicação relativos» e por «são adoptados pelo Parlamento Europeu e pelo Conselho, deliberando».
+
+> Alterado pelo/a [Aviso n.º 185/2008](https://diariodarepublica.pt/dr/detalhe/aviso/185-2008-453857), publicado em 2008-09-15.
 
 Investigação e desenvolvimento tecnológico
 
@@ -1762,7 +1804,9 @@ b) Após consulta ao Parlamento Europeu, nos restantes casos. O Parlamento Europ
 
 8 - Ao longo de todo o processo, o Conselho delibera por maioria qualificada.
 
-Todavia, o Conselho delibera por unanimidade quando o acordo incida num domínio em que seja exigida a unanimidade para a adopção de um acto da União, bem como no caso dos acordos de associação e dos acordos com os Estados candidatos à adesão previstos no artigo 188.º-H. O Conselho delibera também por unanimidade relativamente ao acordo de adesão da União à Convenção Europeia para a Protecção dos Direitos do Homem e das Liberdades Fundamentais, A decisão de celebração desse acordo entra em vigor após a sua aprovação pelos Estados-Membros, em conformidade com as respectivas normas constitucionais.
+Todavia, o Conselho delibera por unanimidade quando o acordo incida num domínio em que seja exigida a unanimidade para a adopção de um acto da União, bem como no caso dos acordos de associação e dos acordos com os Estados candidatos à adesão previstos no artigo 188.º-H. O Conselho delibera também por unanimidade relativamente ao acordo de adesão da União à Convenção Europeia para a Protecção dos Direitos do Homem e das Liberdades Fundamentais. A decisão de celebração desse acordo entra em vigor após a sua aprovação pelos Estados-Membros, em conformidade com as respectivas normas constitucionais.
+
+> Alterado pelo/a [Aviso n.º 1/2012](https://diariodarepublica.pt/dr/detalhe/aviso/1-2012-544387), publicado em 2012-01-17.
 
 9 - O Conselho, sob proposta da Comissão ou do Alto Representante da União para os Negócios Estrangeiros e a Política de Segurança, adopta uma decisão sobre a suspensão da aplicação de um acordo e em que se definam as posições a tomar em nome da União numa instância criada por um acordo, quando essa instância for chamada a adoptar actos que produzam efeitos jurídicos, com excepção dos actos que completem ou alterem o quadro institucional do acordo.
 
@@ -1894,9 +1938,11 @@ c) O quarto parágrafo passa a ter a seguinte redacção:
 
 «O Conselho Europeu e o Conselho são ouvidos pelo Parlamento Europeu nas condições previstas no regulamento interno do Conselho Europeu e no do Conselho.»
 
-186) No primeiro parágrafo do artigo 198.º, é suprimido o termo «absoluta».
+186) No artigo 198.º, no primeiro parágrafo, é suprimido o termo 'absoluta' e, no segundo parágrafo, os termos 'regulamento interno' são substituídos por 'regimento'.
 
-187) No primeiro parágrafo do artigo 199.º, no primeiro parágrafo, os termos «regulamento interno» são substituídos por «regimento» e, no segundo parágrafo, os termos «... condições previstas no regulamento» são substituídos por «... condições previstas nos Tratados e nesse regimento.»
+187) No artigo 199.º, no primeiro parágrafo, os termos «regulamento interno» são substituídos por «regimento» e, no segundo parágrafo, os termos «... condições previstas no regulamento» são substituídos por «... condições previstas nos Tratados e nesse regimento.»
+
+> Alterado pelo/a [Aviso n.º 185/2008](https://diariodarepublica.pt/dr/detalhe/aviso/185-2008-453857), publicado em 2008-09-15.
 
 188) No artigo 201.º, o segundo parágrafo passa a ter a seguinte redacção:
 
@@ -1958,7 +2004,9 @@ b) É suprimido o n.º 4 e o n.º 3 passa a ser o n.º 4.
 
 «Artigo 207.º
 
-1 - Cabe a um comité, composto pelos representantes permanentes dos Governos dos Estados-Membros, a responsabilidade pela preparação dos trabalhos do Conselho e pela execução dos mandatos que este lhe confia. O Comité pode adoptar decisões de natureza processual nos casos previstos no regulamento interno do Conselho.
+1 - Cabe a um Comité, composto pelos representantes permanentes dos Governos dos Estados-Membros, a responsabilidade pela preparação dos trabalhos do Conselho e pela execução dos mandatos que este lhe confia. O Comité pode adoptar decisões de natureza processual nos casos previstos no regulamento interno do Conselho.
+
+> Alterado pelo/a [Aviso n.º 185/2008](https://diariodarepublica.pt/dr/detalhe/aviso/185-2008-453857), publicado em 2008-09-15.
 
 2 - O Conselho é assistido por um Secretariado-Geral, colocado na dependência de um Secretário-Geral nomeado pelo Conselho.
 
@@ -2024,11 +2072,15 @@ Tribunal de justiça
 
 205) É revogado o artigo 220.º
 
-206) No artigo 221.º, é suprimido o primeiro parágrafo.
+206) No artigo 221.º, é suprimido o primeiro parágrafo; no segundo parágrafo, que passa a ser o primeiro parágrafo, os termos 'seu Estatuto' são substituídos por 'Estatuto do Tribunal de Justiça da União Europeia'.
+
+> Alterado pelo/a [Aviso n.º 185/2008](https://diariodarepublica.pt/dr/detalhe/aviso/185-2008-453857), publicado em 2008-09-15.
 
 207) No final do primeiro parágrafo do artigo 223.º, é aditado o trecho «..., após consulta ao comité previsto no artigo 224.º-A.».
 
-208) No artigo 224.º, no primeiro parágrafo, é suprimido o primeiro período e, após «O número de juízes ...», são inseridos os termos «do Tribunal Geral»; no final do segundo período do segundo parágrafo, é aditado o trecho «..., após consulta ao comité previsto no artigo 224.º-A.»
+208) No artigo 224.º, no primeiro parágrafo, é suprimido o primeiro período e, após 'O número de juízes' são inseridos os termos 'do Tribunal Geral'; no terceiro período, que passa a ser o segundo período, o termo 'Tribunal' é substituído por 'Tribunal Geral'; no final do segundo período do segundo parágrafo, é aditado o trecho 'após consulta ao comité previsto no artigo 224.º-A.'
+
+> Alterado pelo/a [Aviso n.º 185/2008](https://diariodarepublica.pt/dr/detalhe/aviso/185-2008-453857), publicado em 2008-09-15.
 
 209) É inserido o novo artigo 224.º-A com a seguinte redacção:
 
@@ -2106,7 +2158,9 @@ O Tribunal de Justiça é competente para se pronunciar sobre a legalidade de um
 
 Esse pedido deve ser formulado no prazo de um mês a contar da data da referida constatação. O Tribunal pronuncia-se no prazo de um mês a contar da data do pedido.»
 
-221) No artigo 236.º, o trecho «... no Estatuto ou decorrentes do regime que a estes é aplicável» é substituído por «... no Estatuto dos Funcionários da União e no Regime aplicável aos Outros Agentes da União».
+221) No artigo 236.º, o trecho «... no Estatuto ou decorrentes do regime que a estes é aplicável» é substituído por «... pelo Estatuto dos Funcionários da União e o Regime aplicável aos Outros Agentes da União».
+
+> Alterado pelo/a [Aviso n.º 185/2008](https://diariodarepublica.pt/dr/detalhe/aviso/185-2008-453857), publicado em 2008-09-15.
 
 222) (Não diz respeito à versão em língua portuguesa.)
 
@@ -2126,7 +2180,9 @@ No exercício das suas atribuições relativamente às disposições dos Capítu
 
 «Artigo 241.º
 
-Mesmo depois de decorrido o prazo previsto no quinto parágrafo do artigo 230.º, qualquer parte pode, em caso de litígio que ponha em causa um acto de alcance geral adoptado por uma instituição, um órgão ou um organismo da União, recorrer aos meios previstos no segundo parágrafo do artigo 230.º, para arguir, no Tribunal de Justiça da União Europeia, a inaplicabilidade desse acto.»
+Mesmo depois de decorrido o prazo previsto no sexto parágrafo do artigo 230.º, qualquer parte pode, em caso de litígio que ponha em causa um acto de alcance geral adoptado por uma instituição, um órgão ou um organismo da União, recorrer aos meios previstos no segundo parágrafo do artigo 230.º, para arguir, no Tribunal de Justiça da União Europeia, a inaplicabilidade desse acto.»
+
+> Alterado pelo/a [Aviso n.º 185/2008](https://diariodarepublica.pt/dr/detalhe/aviso/185-2008-453857), publicado em 2008-09-15.
 
 225) No segundo período do artigo 242.º, após «Tribunal», são suprimidos os termos «de Justiça».
 
@@ -2144,7 +2200,9 @@ O Banco Central Europeu
 
 Artigo 245.º-A
 
-1 - O Banco Central Europeu e os bancos centrais nacionais constituem o Sistema Europeu de Bancos Centrais (adiante designado 'SEBC'). O Banco Central Europeu e os bancos centrais nacionais dos Estados-Membros cuja moeda seja o euro, que constituem o Eurossistema, conduzem a política monetária da União.
+1 - O Banco Central Europeu e os bancos centrais nacionais constituem o Sistema Europeu de Bancos Centrais (adiante designado 'SEBC'). O Banco Central Europeu e os bancos centrais nacionais dos Estados-Membros cuja moeda seja o euro, que constituem o Eurosistema, conduzem a política monetária da União.
+
+> Alterado pelo/a [Aviso n.º 70/2010](https://diariodarepublica.pt/dr/detalhe/aviso/70-2010-614842), publicado em 2010-05-20.
 
 2 - O SEBC é dirigido pelos órgãos de decisão do Banco Central Europeu. O objectivo primordial do SEBC é a manutenção da estabilidade dos preços. Sem prejuízo deste objectivo, o SEBC dá apoio às políticas económicas gerais na União para contribuir para a realização dos objectivos desta.
 
@@ -2164,7 +2222,9 @@ b) No n.º 2, é suprimida a numeração a) e b), passando a actual alínea a) a
 
 Tribunal de Contas
 
-230) No artigo 246.º, os termos «da União» são inseridos no final e é inserido o novo segundo parágrafo com a seguinte redacção:
+230) No artigo 246.º, os termos 'da União' são inseridos após os termos 'das contas' e é inserido o novo segundo parágrafo com a seguinte redacção:
+
+> Alterado pelo/a [Aviso n.º 1/2012](https://diariodarepublica.pt/dr/detalhe/aviso/1-2012-544387), publicado em 2012-01-17.
 
 «O Tribunal de Contas é composto por um nacional de cada Estado-Membro. Os seus membros exercem as suas funções com total independência, no interesse geral da União.»
 
@@ -2175,6 +2235,10 @@ a) São suprimidos o n.º 1 e o primeiro parágrafo do n.º 4. Os n.os 2 a 9 pas
 b) No n.º 2, que passa a ser o n.º 1, o termo «países» é substituído por «Estados»;
 
 c) No n.º 4, que passa a ser o n.º 3, após «No cumprimento dos seus deveres,», são inseridos os termos «os membros do Tribunal de Contas».
+
+d) No n.º 8, que passa a ser o n.º 7, é suprimido o trecho 'igualmente por maioria qualificada,'.
+
+> Aditado pelo/a [Aviso n.º 185/2008](https://diariodarepublica.pt/dr/detalhe/aviso/185-2008-453857), publicado em 2008-09-15.
 
 232) No artigo 248.º, o termo «organismo» é substituído por «órgão ou organismo», no singular ou no plural consoante o caso.
 
@@ -2614,7 +2678,9 @@ O Parlamento Europeu, o Conselho e a Comissão velam pela disponibilidade dos me
 
 Artigo 279.º-B
 
-Por iniciativa da Comissão, são convocados encontros regulares entre os Presidentes do Parlamento Europeu, do Conselho e da Comissão, no quadro dos procedimentos orçamentais referidos no presente capítulo. Os Presidentes tomam todas as medidas necessárias para promover a concertação e a aproximação das posições das instituições a que presidem, a fim de facilitar a aplicação das disposições do presente título.»
+Por iniciativa da Comissão, são convocados encontros regulares entre os Presidentes do Parlamento Europeu, do Conselho e da Comissão, no quadro dos procedimentos orçamentais referidos no presente título. Os Presidentes tomam todas as medidas necessárias para promover a concertação e a aproximação das posições das instituições a que presidem, a fim de facilitar a aplicação das disposições do presente título.»
+
+> Alterado pelo/a [Aviso n.º 185/2008](https://diariodarepublica.pt/dr/detalhe/aviso/185-2008-453857), publicado em 2008-09-15.
 
 Luta contra a fraude
 
@@ -2736,7 +2802,9 @@ d) No início do terceiro parágrafo, a remissão para o segundo parágrafo é s
 
 «Artigo 308.º
 
-1 - Se uma acção da União for considerada necessária, no quadro das políticas definidas pelos Tratados, para atingir um dos objectivos estabelecidos pelos Tratados, sem que estes tenham previsto os poderes de acção necessários para o efeito, o Conselho, deliberando por unanimidade, sob proposta da Comissão e após aprovação do Parlamento Europeu, adoptará as disposições adequadas. Quando as disposições em questão sejam adoptadas pelo Conselho de acordo com um processo legislativo especial, o Conselho delibera igualmente por unanimidade, sob proposta da Comissão e após consulta ao Parlamento Europeu.
+1 - Se uma acção da União for considerada necessária, no quadro das políticas definidas pelos Tratados, para atingir um dos objectivos estabelecidos pelos Tratados, sem que estes tenham previsto os poderes de acção necessários para o efeito, o Conselho, deliberando por unanimidade, sob proposta da Comissão e após aprovação do Parlamento Europeu, adoptará as disposições adequadas. Quando as disposições em questão sejam adoptadas pelo Conselho de acordo com um processo legislativo especial, o Conselho delibera igualmente por unanimidade, sob proposta da Comissão e após aprovação do Parlamento Europeu.
+
+> Alterado pelo/a [Aviso n.º 70/2010](https://diariodarepublica.pt/dr/detalhe/aviso/70-2010-614842), publicado em 2010-05-20.
 
 2 - No âmbito do processo de controlo do princípio da subsidiariedade referido no n.º 3 do artigo 3.º-B do Tratado da União Europeia, a Comissão alerta os Parlamentos nacionais para as propostas baseadas no presente artigo.
 
