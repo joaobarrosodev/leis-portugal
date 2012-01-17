@@ -6,7 +6,9 @@ PROTOCOLO RELATIVO AO EUROGRUPO
 
 As Altas Partes Contratantes:
 
-Desejosas de favorecer as condições de um crescimento económico mais forte na União Europeia e, nesta perspectiva, de desenvolver uma coordenação cada vez mais estreita das políticas económicas na zona euro;
+Desejosas de favorecer as condições de um crescimento económico mais forte na União Europeia e, nesta perspectiva, de desenvolver uma coordenação cada vez mais estreita das políticas económicas na área do euro;
+
+> Alterado pelo/a [Aviso n.º 70/2010](https://diariodarepublica.pt/dr/detalhe/aviso/70-2010-614842), publicado em 2010-05-20.
 
 Conscientes da necessidade de prever disposições específicas para um diálogo reforçado entre os Estados-Membros cuja moeda seja o euro, na expectativa de que o euro se torne a moeda de todos os Estados-Membros da União;
 
