@@ -88,6 +88,8 @@
 
 [Artigo 34.º — Entrada em vigor](artigo-0034.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I](anexo-i/anexo.md)
 
 [Anexo II — Teor energético dos combustíveis para transportes](anexo-ii/anexo.md)
