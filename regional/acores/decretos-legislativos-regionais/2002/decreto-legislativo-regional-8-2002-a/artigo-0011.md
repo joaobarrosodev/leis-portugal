@@ -4,9 +4,9 @@
 
 2 - O montante efectivo a abonar é determinado de acordo com as seguintes regras:
 
-a) A totalidade para aqueles cuja remuneração seja inferior ao índice 137;
+a) A totalidade para aqueles cuja remuneração seja igual ou inferior à retribuição mínima mensal garantida;
 
-b) 90% para aqueles cuja remuneração esteja compreendida entre os índices 137 e 180, inclusive;
+b) 90 % para aqueles cuja remuneração seja superior à retribuição mínima mensal garantida e inferior a 619 (euro);
 
 c) 85% para aqueles cuja remuneração esteja compreendida entre os índices 181 e 204, inclusive;
 
@@ -28,6 +28,4 @@ k) 25% para aqueles cuja remuneração esteja compreendida entre os índices 355
 
 3 - Sempre que da aplicação do disposto no número anterior resultar uma mudança da taxa de incidência do imposto sobre o rendimento das pessoas singulares (IRS), será garantido, mediante requerimento do interessado e sobre o montante apurado, o acréscimo de remuneração complementar regional correspondente a 25% do quantitativo referido no mesmo número.
 
-> Nota: [Artigo 61.º, Decreto Legislativo Regional n.º 2/2024/A - Diário da República n.º 120/2024, Série I de 2024-06-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2024-869798290) O montante da remuneração complementar regional a que se refere o n.º 1 do presente artigo, é atualizado, com efeitos a 1 de janeiro de 2024, em 5 %.
-
-> Nota: [Artigo 53.º, Decreto Legislativo Regional n.º 1/2023/A - Diário da República n.º 4/2023, Série I de 2023-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/1-2023-205758501) O montante da remuneração complementar regional a que se refere o n.º 1 do presente artigo, é atualizado, com efeitos a 1 de janeiro de 2023, em 5 %.
+> Alterado pelo/a Artigo 30.º do/a [Decreto Legislativo Regional n.º 3/2012/A - Diário da República n.º 10/2012, Série I de 2012-01-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2012-544588), em vigor a partir de 2012-01-18, produz efeitos a partir de 2012-01-01
