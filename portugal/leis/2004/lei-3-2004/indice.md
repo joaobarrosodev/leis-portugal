@@ -50,7 +50,7 @@
 
 [Artigo 18.º — Função](artigo-0018.md)
 
-[Artigo 19.º — Composição e nomeação](artigo-0019.md)
+[Artigo 19.º — Composição e designação](artigo-0019.md)
 
 [Artigo 20.º — Duração e cessação do mandato](artigo-0020.md)
 
@@ -67,8 +67,6 @@
 #### Secção II-A — Presidente
 
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 105/2007 - Diário da República n.º 66/2007, Série I de 2007-04-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2007-520191), em vigor a partir de 2007-04-04
-
-[Artigo](artigo.md)
 
 [Artigo 25.º-A — Estatuto e competências do presidente](artigo-0025-a.md)
 
@@ -90,7 +88,9 @@
 
 [Artigo 32.º — Funcionamento](artigo-0032.md)
 
-### Capítulo II — Serviços e pessoal
+### Capítulo II — Serviços
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 5/2012 - Diário da República n.º 12/2012, Série I de 2012-01-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2012-544395), em vigor a partir de 2012-01-18
 
 [Artigo 33.º — Serviços](artigo-0033.md)
 
@@ -130,7 +130,7 @@
 
 [Artigo 47.º — Institutos de gestão participada](artigo-0047.md)
 
-[Artigo 48.º — Institutos de regime especial](artigo-0048.md)
+[Artigo 48.º — Normas especiais](artigo-0048.md)
 
 ## Título V — Disposições finais e transitórias
 

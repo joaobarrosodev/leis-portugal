@@ -13,3 +13,5 @@ b) Um representante de cada um dos ministros, com participação limitada à an�
 4 - Cada um dos institutos públicos existentes apresentará à referida comissão um relatório sobre a sua justificação, bem como sobre as alterações a introduzir para o conformar com o regime previsto na presente lei.
 
 5 - No prazo que lhe for determinado a comissão apresentará ao Ministro das Finanças e aos demais membros do Governo referidos no n.º 3 um relatório e uma proposta relativa a cada um dos institutos públicos existentes.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 5/2012 - Diário da República n.º 12/2012, Série I de 2012-01-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2012-544395), em vigor a partir de 2012-01-18

@@ -2,8 +2,10 @@
 
 1 - No caso de o instituto dispor de um ou mais estabelecimentos deverá o seu órgão de direcção especificar, em aviso publicado na 2.ª série do Diário da República, qual o pessoal que se encontra afecto ao estabelecimento e qual o regime jurídico em que o mesmo presta funções.
 
-2 - Pode o órgão de direcção do instituto, mediante prévia autorização dos Ministros das Finanças e da tutela, que desafecte o estabelecimento da prestação de serviço público, transmitir, ou ceder temporariamente a terceiros, a exploração de estabelecimentos que integrem o seu património.
+2 - Pode o órgão de direcção do instituto, mediante prévia autorização dos membros do Governo responsáveis pelas áreas das finanças e da tutela, que desafecte o estabelecimento da prestação de serviço público, transmitir, ou ceder temporariamente a terceiros, a exploração de estabelecimentos que integrem o seu património.
 
 3 - A transmissão ou cessão de exploração será titulada por contrato escrito, em que ficarão consignados todos os direitos e obrigações assumidos quanto à exploração do estabelecimento, devendo a escolha do adquirente ou cessionário ficar sujeita às mesmas formalidades que regulam a realização de despesas públicas de valor equivalente ao da receita obtida.
 
 4 - No caso de transmissão ou cessão de exploração do estabelecimento serão transferidos para o adquirente, salvo acordo em contrário entre transmitente e adquirente, a posição jurídica de entidade patronal e os direitos e obrigações do instituto relativos ao pessoal afecto ao estabelecimento, em regime de direito público ou privado, sem alteração do respectivo conteúdo e natureza.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 5/2012 - Diário da República n.º 12/2012, Série I de 2012-01-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2012-544395), em vigor a partir de 2012-01-18

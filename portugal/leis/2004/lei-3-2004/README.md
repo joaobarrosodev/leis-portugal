@@ -21,3 +21,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2011-04-01 | Decreto-Lei n.º 40/2011 |
 | 2011-04-16 | Resolução da Assembleia da República n.º 86/2011 |
 | 2011-11-29 | Lei n.º 57/2011 |
+| 2012-01-18 | Decreto-Lei n.º 5/2012 |
