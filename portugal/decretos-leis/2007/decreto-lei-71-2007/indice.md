@@ -68,7 +68,7 @@
 
 ### Capítulo VI — Remunerações e pensões
 
-[Artigo 28.º — Remuneração fixa e variável](artigo-0028.md)
+[Artigo 28.º — Remuneração](artigo-0028.md)
 
 [Artigo 29.º — Remuneração dos administradores não executivos](artigo-0029.md)
 
