@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2011-05-17 | Aviso do Banco de Portugal n.º 3/2011 |
+| 2012-01-21 | Aviso do Banco de Portugal n.º 8/2011 e mais 1 ato |
