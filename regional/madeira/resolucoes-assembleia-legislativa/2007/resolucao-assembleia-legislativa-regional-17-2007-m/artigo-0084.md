@@ -16,7 +16,7 @@ f) Invocar o Regimento ou interpelar a Mesa;
 
 g) Fazer requerimentos;
 
-h) Apresentar reclamações, recursos, protestos e contraprotestos;
+h) Apresentar reclamações, recursos e protestos;
 
 i) Pedir ou dar explicações ou esclarecimentos;
 
@@ -27,3 +27,5 @@ l) Reagir contra ofensas à honra ou consideração ou dar explicações nos ter
 2 - A palavra será dada pela ordem das inscrições, salvo no caso de exercício do direito de defesa e no período de antes da ordem do dia, em que se observará o disposto no artigo 78.º
 
 3 - É autorizada, a todo o tempo, a troca entre quaisquer oradores inscritos.
+
+> Alterado pelo/a Artigo 1.º do/a [Resolução da Assembleia Legislativa da Região Autónoma da Madeira n.º 5/2012/M - Diário da República n.º 12/2012, Série I de 2012-01-17](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-legislativa-regiao-autonoma-madeira/5-2012-544397), em vigor a partir de 2012-01-22

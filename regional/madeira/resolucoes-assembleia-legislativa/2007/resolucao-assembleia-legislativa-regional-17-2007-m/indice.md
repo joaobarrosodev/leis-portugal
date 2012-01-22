@@ -200,7 +200,7 @@
 
 #### Secção I — Realização das reuniões
 
-[Artigo 69.º — Dias e horas das reuniões](artigo-0069.md)
+[Artigo 69.º — Dias e horas das reuniões e votações](artigo-0069.md)
 
 [Artigo 70.º — Lugar na sala das reuniões](artigo-0070.md)
 
@@ -240,9 +240,9 @@
 
 [Artigo 88.º — Uso da palavra para participar nos debates](artigo-0088.md)
 
-[Artigo 89.º — Invocação do Regimento](artigo-0089.md)
+[Artigo 89.º — Requerimentos](artigo-0089.md)
 
-[Artigo 90.º — Requerimentos](artigo-0090.md)
+[Artigo 90.º — Recursos e protestos](artigo-0090.md)
 
 [Artigo 91.º — Recursos, protestos e contraprotestos](artigo-0091.md)
 
