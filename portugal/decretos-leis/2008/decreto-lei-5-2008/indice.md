@@ -118,7 +118,11 @@
 
 [Artigo 48.º — Remoção de infra-estruturas](artigo-0048.md)
 
+[Artigo 48.º-A — Perda de controlo da entidade gestora por parte do Estado](artigo-0048-a.md)
+
 [Artigo 49.º — Direito supletivo](artigo-0049.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Zona piloto](anexo-i/anexo.md)
 
