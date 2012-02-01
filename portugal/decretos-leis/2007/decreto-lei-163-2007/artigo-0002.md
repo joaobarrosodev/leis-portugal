@@ -35,3 +35,5 @@ o) Assegurar serviços electrónicos de gestão e de apoio técnico, mediante co
 p) Exercer outras funções que lhe sejam atribuídas por lei.
 
 3 - No âmbito do procedimento legislativo, as atribuições referidas na alínea i) do número anterior são exercidas com autonomia em relação a todas as demais atribuições, ficando subordinadas aos princípios da neutralidade e do respeito pela separação de poderes, devendo os seus procedimentos adequar-se às determinações que, em conformidade com a lei, sejam definidas por conselho de acompanhamento interinstitucional, composto por um representante de cada um dos órgãos de soberania aderentes a convenção de certificação electrónica.
+
+> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 16/2012 - Diário da República n.º 19/2012, Série I de 2012-01-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/16-2012-544426), em vigor a partir de 2012-02-01
