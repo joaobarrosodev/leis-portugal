@@ -29,3 +29,5 @@ m) Coordenar a produção de informação jurídica pela PCMLEX, assegurando, no
 n) Exercer as funções de coordenação em matéria de melhor regulamentação que estejam atribuídas ao CEJUR.
 
 2 - Compete ao director-adjunto substituir o director nas suas faltas e impedimentos e exercer as competências que por este lhe sejam delegadas ou subdelegadas.
+
+> Revogado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 2/2012 - Diário da República n.º 11/2012, Série I de 2012-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2012-544472), em vigor a partir de 2012-02-01

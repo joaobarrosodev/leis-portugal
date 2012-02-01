@@ -40,4 +40,6 @@
 
 [Artigo 19.º — Entrada em vigor](artigo-0019.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (quadro a que se refere o artigo 12.º)](anexo/anexo.md)

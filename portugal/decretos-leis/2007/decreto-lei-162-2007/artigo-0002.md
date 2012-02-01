@@ -23,3 +23,5 @@ h) Promover a publicação dos diplomas do Governo, garantindo o registo, prepar
 i) Assegurar a interligação com outros serviços e organismos no âmbito das atribuições que prossegue, nomeadamente nos domínios da formação;
 
 j) Desenvolver relações de cooperação, no âmbito das atribuições que prossegue, nos domínios do aperfeiçoamento e da simplificação dos actos normativos, com outras entidades nos planos interno e internacional, nomeadamente no quadro da União Europeia, dos países de língua oficial portuguesa e da Organização para a Cooperação e Desenvolvimento Económico.
+
+> Revogado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 2/2012 - Diário da República n.º 11/2012, Série I de 2012-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2012-544472), em vigor a partir de 2012-02-01
