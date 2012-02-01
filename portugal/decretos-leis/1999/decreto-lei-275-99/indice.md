@@ -68,6 +68,8 @@
 
 [Artigo 30.º — Acesso às instalações](artigo-0030.md)
 
+[Artigo 30.º-A — Serviços de auto-assistência em escala ocasionais](artigo-0030-a.md)
+
 [Artigo 31.º — Reciprocidade](artigo-0031.md)
 
 ### Capítulo IV — Fiscalização e regime sancionatório
