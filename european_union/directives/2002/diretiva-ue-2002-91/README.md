@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2003-01-04 | Directiva 2002/91/CE do Parlamento Europeu e do Conselho, de 16 de Dezembro de 2002 |
 | 2008-12-11 | REGULAMENTO (CE) N. o 1137/2008 |
+| 2012-02-01 | leis-portugal (ato por identificar) |
