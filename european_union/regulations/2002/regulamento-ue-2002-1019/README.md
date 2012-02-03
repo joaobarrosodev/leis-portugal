@@ -21,3 +21,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-11-30 | REGULAMENTO (CE) N. o 1183/2008 |
 | 2009-07-01 | REGULAMENTO (CE) N. o 182/2009 |
 | 2010-07-11 | REGULAMENTO (UE) N. o 596/2010 |
+| 2012-02-03 | leis-portugal (ato por identificar) |
