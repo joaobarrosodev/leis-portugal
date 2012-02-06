@@ -42,10 +42,10 @@
 
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/532ab555-d6ea-4fb6-95c2-3bd9020100a1.0016.03/DOC_1#ntc1-L_2006129PT.01001001-E0001) [JO L 240 de 7.9.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_240_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1701/2003 ([JO L 243 de 27.9.2003, p. 5](http://publications.europa.eu/resource/oj/JOL_2003_243_R_TOC)).
+> ([^1^](http://publications.europa.eu/resource/cellar/6a8131cb-6b8b-4f07-b419-9ca7c5d6ea45.0019.03/DOC_1#src.E0001)) JO L 240 de 7.9.2002, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1701/2003 (JO L 243 de 27.9.2003, p. 5).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/532ab555-d6ea-4fb6-95c2-3bd9020100a1.0016.03/DOC_1#ntc2-L_2006129PT.01001001-E0002) [JO L 243 de 27.9.2003, p. 6](http://publications.europa.eu/resource/oj/JOL_2003_243_R_TOC). Regulamento alterado pelo Regulamento (CE) n.º 706/2006 ([JO L 122 de 9.5.2006, p. 16](http://publications.europa.eu/resource/oj/JOL_2006_122_R_TOC)).
+> ([^2^](http://publications.europa.eu/resource/cellar/6a8131cb-6b8b-4f07-b419-9ca7c5d6ea45.0019.03/DOC_1#src.E0002)) JO L 243 de 27.9.2003, p. 6. Regulamento alterado pelo Regulamento (CE) n.º 706/2006 (JO L 122 de 9.5.2006, p. 16).
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/532ab555-d6ea-4fb6-95c2-3bd9020100a1.0016.03/DOC_1#ntc3-L_2006129PT.01001001-E0003) [JO L 315 de 28.11.2003, p. 1](http://publications.europa.eu/resource/oj/JOL_2003_315_R_TOC). Regulamento alterado pelo Regulamento (CE) n.º 707/2006 ([JO L 122 de 9.5.2006, p. 17](http://publications.europa.eu/resource/oj/JOL_2006_122_R_TOC)).
+> ([^3^](http://publications.europa.eu/resource/cellar/6a8131cb-6b8b-4f07-b419-9ca7c5d6ea45.0019.03/DOC_1#src.E0003)) JO L 315 de 28.11.2003, p. 1. Regulamento alterado pelo Regulamento (CE) n.º 707/2006 (JO L 122 de 9.5.2006, p. 17).
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/532ab555-d6ea-4fb6-95c2-3bd9020100a1.0016.03/DOC_1#ntc4-L_2006129PT.01001001-E0004) [JO L 317 de 3.12.2001, p. 1](http://publications.europa.eu/resource/oj/JOL_2001_317_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/6a8131cb-6b8b-4f07-b419-9ca7c5d6ea45.0019.03/DOC_1#src.E0004)) JO L 317 de 3.12.2001, p. 1.
