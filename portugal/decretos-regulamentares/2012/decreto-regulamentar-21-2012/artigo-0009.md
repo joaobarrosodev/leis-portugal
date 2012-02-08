@@ -1,0 +1,3 @@
+###### Artigo 9.º — Norma revogatória
+
+É revogado o Decreto Regulamentar n.º 63/2007, de 29 de Maio.
