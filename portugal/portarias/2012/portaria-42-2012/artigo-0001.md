@@ -1,0 +1,3 @@
+###### Artigo 1.º — Objeto
+
+A presente portaria estabelece as condições de aplicação da medida de apoio à contratualização do seguro vitícola de colheitas, previsto no Regulamento (CE) n.º <a href="eurlex.asp?ano=2007&id=307R1234" title="Link para Regulamento da Comunidade Europeia">1234/2007</a> do Conselho, de 23 de outubro, com a redação introduzida pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R0491" title="Link para Regulamento da Comunidade Europeia">491/2009</a>, do Conselho, de 25 de maio, e no Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0555" title="Link para Regulamento da Comunidade Europeia">555/2008</a>, da Comissão, de 27 de junho.
