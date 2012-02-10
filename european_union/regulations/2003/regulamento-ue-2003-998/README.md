@@ -30,3 +30,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-10-19 | REGULAMENTO (CE) N. o 898/2009 |
 | 2010-06-18 | REGULAMENTO (UE) N. o 438/2010 |
 | 2011-12-05 | REGULAMENTO DELEGADO (UE) N. o 1153/2011 |
+| 2012-02-10 | REGULAMENTO (UE) N. o 52/2012 |

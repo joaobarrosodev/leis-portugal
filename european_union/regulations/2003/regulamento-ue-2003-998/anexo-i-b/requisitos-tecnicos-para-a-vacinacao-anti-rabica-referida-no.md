@@ -12,9 +12,9 @@ ii) vacina recombinante exprimindo a glicoproteína imunizante do vírus da raiv
 
 b) Caso seja administrada num Estado-Membro, deve ter sido objecto de uma autorização de introdução no mercado nos termos:
 
-i) da Directiva 2001/82/CE do Parlamento Europeu e do Conselho, de 6 de Novembro de 2001, que estabelece um código comunitário relativo aos medicamentos veterinários ([^13^](http://publications.europa.eu/resource/cellar/b2431fbd-ee0b-44a5-9de9-f7831a89050b.0018.03/DOC_1#E0013)), ou
+i) da Directiva 2001/82/CE do Parlamento Europeu e do Conselho, de 6 de Novembro de 2001, que estabelece um código comunitário relativo aos medicamentos veterinários ([^13^](http://publications.europa.eu/resource/cellar/ff756c85-7d5b-4b92-903f-8b777204433e.0018.03/DOC_1#E0013)), ou
 
-ii) do Regulamento (CE) n.º 726/2004 do Parlamento Europeu e do Conselho, de 31 de Março de 2004, que estabelece procedimentos comunitários de autorização e de fiscalização de medicamentos para uso humano e veterinário e que institui uma Agência Europeia de Medicamentos ([^14^](http://publications.europa.eu/resource/cellar/b2431fbd-ee0b-44a5-9de9-f7831a89050b.0018.03/DOC_1#E0014));
+ii) do Regulamento (CE) n.º 726/2004 do Parlamento Europeu e do Conselho, de 31 de Março de 2004, que estabelece procedimentos comunitários de autorização e de fiscalização de medicamentos para uso humano e veterinário e que institui uma Agência Europeia de Medicamentos ([^14^](http://publications.europa.eu/resource/cellar/ff756c85-7d5b-4b92-903f-8b777204433e.0018.03/DOC_1#E0014));
 
 c) Caso seja administrada num país terceiro, deve cumprir pelo menos os requisitos estabelecidos na parte C do capítulo 2.1.13 do Manual de Testes para Diagnóstico e de Vacinas para Animais Terrestres da Organização Mundial da Saúde Animal, Edição de 2008.
 

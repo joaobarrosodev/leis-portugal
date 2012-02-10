@@ -70,7 +70,7 @@ TT Trindade e Tobago
 
 TW Taiwan
 
-US Estados Unidos da América (incluindo GU — Guam)
+US Estados Unidos da América (incluindo AS – Samoa Americana, GU — Guam, MP – Ilhas Marianas do Norte, PR – Porto Rico e VI — Ilhas Virgens Americanas)
 
 VC São Vicente e Granadinas
 
