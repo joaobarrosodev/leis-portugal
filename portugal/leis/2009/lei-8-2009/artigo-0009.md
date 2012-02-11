@@ -4,8 +4,10 @@ Compete aos conselhos municipais de juventude acompanhar e emitir recomendaçõe
 
 a) Execução da política municipal de juventude;
 
-b) Evolução das políticas públicas com impacte na juventude do município, nomeadamente nas áreas do emprego e formação profissional, habitação, educação e ensino superior, cultura, desporto, saúde e acção social;
+b) Execução da política orçamental do município e respectivo sector empresarial relativa às políticas de juventude;
 
 c) Incidência da evolução da situação sócio-económica do município entre a população jovem do mesmo;
 
 d) Participação cívica da população jovem do município, nomeadamente no que respeita ao associativismo juvenil.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 6/2012 - Diário da República n.º 30/2012, Série I de 2012-02-10](https://diariodarepublica.pt/dr/detalhe/lei/6-2012-543065), em vigor a partir de 2012-02-11

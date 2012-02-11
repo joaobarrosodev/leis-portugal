@@ -6,12 +6,14 @@ a) Intervir nas reuniões do plenário;
 
 b) Participar nas votações de todas as matérias submetidas à apreciação do conselho municipal de juventude;
 
-c) Eleger o representante do município no conselho municipal de educação;
+c) Eleger um representante do conselho municipal de juventude no conselho municipal de educação;
 
-d) Eleger o representante do município no conselho regional de juventude;
+d) (Revogada.)
 
 e) Propor a adopção de recomendações pelo conselho municipal de juventude;
 
 f) Solicitar e obter acesso à informação e documentação necessárias ao exercício do seu mandato, junto dos órgãos e serviços das autarquias locais, bem como das respectivas entidades empresariais municipais.
 
 2 - Os restantes membros do conselho municipal de juventude apenas gozam dos direitos identificados nas alíneas a), e) e f) do número anterior.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 6/2012 - Diário da República n.º 30/2012, Série I de 2012-02-10](https://diariodarepublica.pt/dr/detalhe/lei/6-2012-543065), em vigor a partir de 2012-02-11

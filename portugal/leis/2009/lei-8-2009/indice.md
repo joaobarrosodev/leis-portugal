@@ -71,3 +71,5 @@
 [Artigo 27.º — Regime transitório](artigo-0027.md)
 
 [Artigo 28.º — Entrada em vigor](artigo-0028.md)
+
+[Assinatura](assinatura.md)
