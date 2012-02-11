@@ -40,10 +40,14 @@ m) Um representante dos serviços de emprego e formação profissional;
 
 n) Um representante dos serviços públicos da área da juventude e do desporto;
 
-o) Um representante das forças de segurança.
+o) Um representante das forças de segurança;
+
+p) Um representante do conselho municipal de juventude.
 
 3 - Os representantes a que se referem as alíneas c), d) e e) do número anterior são eleitos pelos docentes do respectivo grau de ensino.
 
 4 - De acordo com a especificidade das matérias a discutir no conselho municipal de educação, pode este deliberar que sejam convidadas a estar presentes nas suas reuniões personalidades de reconhecido mérito na área de saber em análise.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 6/2012 - Diário da República n.º 30/2012, Série I de 2012-02-10](https://diariodarepublica.pt/dr/detalhe/lei/6-2012-543065), em vigor a partir de 2012-02-11
 
 > Alterado pelo/a [Lei n.º 41/2003 - Diário da República n.º 193/2003, Série I-A de 2003-08-22](https://diariodarepublica.pt/dr/detalhe/lei/41-2003-656120), em vigor a partir de 2003-08-27
