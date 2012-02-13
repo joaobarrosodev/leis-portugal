@@ -1,0 +1,17 @@
+###### Artigo 44.º — Gestão financeira do Programa do Ensino Básico e Secundário e Administração Escolar
+
+1 - As dotações comuns destinadas a vencimentos do pessoal dos estabelecimentos de ensino não superior, inscritas no capítulo 06 do orçamento do Ministério da Educação e Ciência, são utilizadas por cada agrupamento de escolas ou por cada estabelecimento de ensino, de harmonia com as necessidades resultantes da satisfação de encargos com o pessoal que esteja em exercício, sendo as correspondentes informações de cabimento prestadas pela Direção-Geral do Planeamento e Gestão Financeira daquele Ministério.
+
+2 - Os agrupamentos de escolas e as escolas não agrupadas abrangidos pelo artigo 2.º do Decreto-Lei n.º 75/2008, de 22 de abril, alterado pelo Decreto-Lei n.º 224/2009, de 11 de setembro, continuam a beneficiar de autonomia administrativa para movimentar as verbas inscritas no capítulo 06 do orçamento do Ministério da Educação e Ciência.
+
+3 - O processamento de todos os abonos ao pessoal a exercer funções em regime de mobilidade interna, em que, por acordo, a remuneração seja suportada pelo serviço de origem, ou deslocado em estabelecimento público dos ensinos básico e secundário, é efetuado pelo serviço em que exerce funções, desde que o serviço de origem seja igualmente um estabelecimento público dos ensinos básico e secundário.
+
+4 - A Secretaria-Geral do Ministério da Educação e Ciência assegura a gestão centralizada do processamento das remunerações e abonos devidos aos trabalhadores dos gabinetes dos membros do Governo e da secretaria-geral, bem como dos restantes órgãos, serviços e estruturas do Ministério da Educação e Ciência, cujo apoio seja prestado diretamente pela secretaria-geral, e ainda aos trabalhadores colocados no Sistema de Mobilidade Especial.
+
+5 - Para efeitos do disposto no número anterior, as verbas necessárias, correspondentes a cada serviço, são concentradas no orçamento da Secretaria-Geral, que as utiliza para pagamento das referidas despesas, precedendo validação do serviço a que digam respeito.
+
+6 - A Secretaria-Geral celebra, com cada uma das entidades referidas no n.º 4, protocolos com vista à definição das regras e procedimentos necessários à atuação de cada uma das partes na prossecução desta atividade, bem como na aplicação dos Regimes de Vinculação, de Carreiras e de Remunerações e do Contrato de Trabalho em Funções Públicas.
+
+7 - Os agrupamentos e as escolas do ensino não superior podem ser autorizados pela Direção-Geral da Administração Escolar a celebrar contratos de trabalho em funções públicas a termo resolutivo, a tempo parcial, para colmatar as necessidades transitórias de trabalhadores para assegurarem os serviços de limpeza, nos termos da Lei n.º 12-A/2008, de 27 de fevereiro, alterada pelas Leis n.os 64-A/2008, de 31 de dezembro, 3-B/2010, de 28 de abril, 34/2010, de 2 de setembro, 55-A/2010, de 31 de dezembro, e 64-B/2011, de 30 de dezembro, até ao limite dos montantes inscritos para este efeito no capítulo 06 do orçamento do Ministério da Educação e Ciência.
+
+8 - A faculdade prevista no número anterior é igualmente aplicável pelas autarquias em relação ao pessoal a colocar nas escolas abrangidas pelos acordos de execução, previstos no artigo 12.º do Decreto-Lei n.º 144/2008, de 28 de julho, alterado pelas Leis n.os 3-B/2010, de 28 de abril, 55-A/2010, de 31 de dezembro, e 64-B/2011, de 30 de dezembro.
