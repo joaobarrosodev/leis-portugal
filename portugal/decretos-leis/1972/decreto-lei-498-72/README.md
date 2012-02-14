@@ -39,3 +39,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2010-12-29 | Decreto-Lei n.º 137/2010 |
 | 2011-03-02 | Decreto-Lei n.º 29-A/2011 |
 | 2012-01-01 | Lei n.º 64-B/2011 |
+| 2012-02-14 | Decreto-Lei n.º 32/2012 |
