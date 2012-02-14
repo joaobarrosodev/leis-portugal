@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1979-05-22 | Decreto-Lei n.º 141/79 |
+| 2012-02-14 | leis-portugal (ato por identificar) |
