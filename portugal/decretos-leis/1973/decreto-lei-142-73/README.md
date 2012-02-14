@@ -24,3 +24,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1997-04-08 | Decreto-Lei n.º 71/97 |
 | 2003-01-23 | Decreto-Lei n.º 8/2003 |
 | 2010-09-04 | Lei n.º 23/2010 |
+| 2012-02-14 | Decreto-Lei n.º 32/2012 |
