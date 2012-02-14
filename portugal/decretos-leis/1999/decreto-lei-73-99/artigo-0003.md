@@ -1,6 +1,6 @@
 ###### Artigo 3.º — Taxa
 
-1 - A taxa de juros de mora tem vigência anual com início em 1 de Janeiro de cada ano, sendo apurada e publicitada pelo Instituto de Gestão da Tesouraria e do Crédito Público (IGCP, I. P.), através de aviso a publicar no Diário da República, até ao dia 31 de Dezembro do ano anterior, não se contabilizando, no cálculo dos mesmos juros, os dias incluídos no mês de calendário em que se fizer o pagamento.
+1 - A taxa de juros de mora tem vigência anual com início em 1 de janeiro de cada ano, sendo apurada e publicitada pelo Instituto de Gestão da Tesouraria e do Crédito Público (IGCP, I. P.), através de aviso a publicar no Diário da República, até ao dia 31 de dezembro do ano anterior.
 
 2 - Para apuramento da taxa de juros de mora utiliza-se a média das médias mensais das taxas EURIBOR a 12 meses, verificadas nos últimos 12 meses, acrescida de um diferencial de cinco pontos percentuais.
 
@@ -21,6 +21,8 @@ c) Os créditos detidos por sócios ou membros de órgãos de administração do
 d) As medidas adoptadas fiquem sujeitas à cláusula «salvo regresso de melhor fortuna», segundo formulação que preveja mecanismos de efectivação dessa cláusula.
 
 7 - A faculdade prevista no n.º 5 é extensiva, com as devidas adaptações, às situações em que o devedor, pela sua natureza jurídica, não tenha acesso a procedimento conducente à celebração de contrato de consolidação financeira e reestruturação empresarial ou a processo especial de recuperação de empresas.
+
+> Alterado pelo/a Artigo 79.º do/a [Decreto-Lei n.º 32/2012 - Diário da República n.º 31/2012, Série I de 2012-02-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2012-543049), em vigor a partir de 2012-02-14
 
 > Alterado pelo/a Artigo 150.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01
 
