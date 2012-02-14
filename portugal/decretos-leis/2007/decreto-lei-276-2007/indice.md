@@ -40,6 +40,8 @@
 
 [Artigo 15.º — Conclusão do procedimento](artigo-0015.md)
 
+[Artigo 15.º-A — Acompanhamento no âmbito do Sistema de Controlo Interno da Administração Financeira do Estado](artigo-0015-a.md)
+
 ### Capítulo III — Garantias do exercício da actividade de inspecção
 
 [Artigo 16.º — Garantias do exercício da actividade de inspecção](artigo-0016.md)
@@ -69,3 +71,5 @@
 [Artigo 25.º — Norma revogatória](artigo-0025.md)
 
 [Artigo 26.º — Entrada em vigor](artigo-0026.md)
+
+[Assinatura](assinatura.md)
