@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-04-11 | Regulamento (CE) n. o 318/2008 |
 | 2009-06-10 | M1 e mais 13 atos |
 | 2010-08-15 | Regulamento (UE) n. o 709/2010 |
+| 2012-02-14 | Regulamento (UE) n. o 101/2012 |
