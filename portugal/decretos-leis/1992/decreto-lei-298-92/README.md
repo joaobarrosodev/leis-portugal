@@ -36,3 +36,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2010-12-31 | Decreto-Lei n.º 140-A/2010 |
 | 2011-06-29 | Lei n.º 46/2011 |
 | 2011-07-21 | Decreto-Lei n.º 88/2011 |
+| 2012-02-15 | Decreto-Lei n.º 31-A/2012 |

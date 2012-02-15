@@ -8,7 +8,7 @@ b) As instituições de crédito com sede em países que não sejam membros da C
 
 c) Até 31 de Dezembro de 1999, as instituições de crédito constantes do anexo III da Directiva n.º 94/19/CE, do Parlamento Europeu e do Conselho, de 30 de Maio de 1994, relativamente aos depósitos captados pelas suas sucursais em Portugal.
 
-2 - Em complemento da garantia prevista no sistema do país de origem, podem participar no Fundo as instituições de crédito com sede noutros Estados membros da Comunidade Europeia, relativamente aos depósitos captados pelas suas sucursais em Portugal, se o nível ou o âmbito daquela garantia forem inferiores aos proporcionados pelo Fundo.
+2 - (Revogado.)
 
 3 - As instituições de crédito referidas no número anterior ficarão sujeitas às normas legais e regulamentares relativas ao Fundo.
 
@@ -19,6 +19,8 @@ c) Até 31 de Dezembro de 1999, as instituições de crédito constantes do anex
 6 - O Fundo de Garantia de Depósitos coopera com outros organismos ou instituições que desempenhem funções análogas às suas no âmbito da garantia de depósitos, designadamente no que respeita à garantia de depósitos captados em Portugal por sucursais de instituições de crédito com sede noutros Estados membros ou captados noutros Estados membros por sucursais de instituições de crédito com sede em Portugal.
 
 7 - Rege-se por lei especial a garantia dos depósitos captados pelas caixas de crédito agrícola mútuo pertencentes ao Sistema Integrado do Crédito Agrícola Mútuo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 31-A/2012 - Diário da República n.º 30/2012, 1º Suplemento, Série I de 2012-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-a-2012-314946), em vigor a partir de 2012-02-15
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 162/2009 - Diário da República n.º 138/2009, Série I de 2009-07-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-2009-492383), em vigor a partir de 2009-07-21
 

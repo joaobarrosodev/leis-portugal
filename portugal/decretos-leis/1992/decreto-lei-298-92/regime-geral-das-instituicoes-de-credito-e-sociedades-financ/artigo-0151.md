@@ -1,5 +1,5 @@
 ###### Artigo 151.º — Filiais referidas no artigo 18.º
 
-1 - A adopção de providências extraordinárias de saneamento relativamente às filiais mencionadas no artigo 18.º deve ser precedida de consulta prévia das autoridades de supervisão do país de origem.
+Antes da decisão de aplicação de qualquer medida prevista no presente título às filiais previstas no artigo 18.º ou, não sendo possível, imediatamente depois, o Banco de Portugal deve informar as autoridades competentes do país estrangeiro acerca das medidas adoptadas.
 
-2 - Em caso de urgência, as autoridades de supervisão do país de origem devem ser imediatamente informadas das providências adoptadas e das fases essenciais do processo de recuperação.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 31-A/2012 - Diário da República n.º 30/2012, 1º Suplemento, Série I de 2012-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-a-2012-314946), em vigor a partir de 2012-02-15

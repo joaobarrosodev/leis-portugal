@@ -8,11 +8,13 @@ b) Vigiar pela observância das normas que disciplinam a actividade das institui
 
 c) Emitir recomendações e determinações específicas para que sejam sanadas as irregularidades detectadas;
 
-d) Tomar providências extraordinárias de saneamento;
+d) (Revogada.)
 
 e) Sancionar as infracções.
 
 2 - O Banco de Portugal pode exigir a realização de auditorias especiais por entidade independente, por si designada, a expensas da instituição auditada.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 31-A/2012 - Diário da República n.º 30/2012, 1º Suplemento, Série I de 2012-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-a-2012-314946), em vigor a partir de 2012-02-15
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 1/2008 - Diário da República n.º 2/2008, Série I de 2008-01-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2008-386799), em vigor a partir de 2008-01-04
 

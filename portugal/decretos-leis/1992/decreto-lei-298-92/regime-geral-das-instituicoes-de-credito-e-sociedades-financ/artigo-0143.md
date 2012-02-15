@@ -1,27 +1,25 @@
-###### Artigo 143.º — Designação de administradores provisórios
+###### Artigo 143.º — Comissão de fiscalização ou fiscal único
 
-1 - O Banco de Portugal poderá designar para a instituição de crédito um ou mais administradores provisórios nos seguintes casos:
+1 - A comissão de fiscalização designada pelo Banco de Portugal nos termos da alínea d) do n.º 1 do artigo 141.º é composta por um mínimo de três elementos, um dos quais deve ser revisor oficial de contas ou sociedade de revisores oficiais de contas, que preside, devendo os restantes ter curso superior adequado ao exercício das funções e conhecimentos em auditoria ou contabilidade.
 
-a) Quando a instituição esteja em risco de cessar pagamentos;
+2 - Nos casos em que a fiscalização da instituição de crédito compete a um fiscal único, o Banco de Portugal pode, em alternativa ao disposto no número anterior, nomear um fiscal único, que deve ser revisor oficial de contas ou sociedade de revisores oficiais de contas.
 
-b) Quando a instituição se encontre em situação de desequilíbrio financeiro que, pela sua dimensão ou duração, constitua ameaça grave para a solvabilidade;
+3 - A comissão de fiscalização ou o fiscal único são remunerados pela instituição e têm os poderes e deveres conferidos por lei e pelos respectivos estatutos ao órgão de fiscalização, o qual fica suspenso pelo período de actividade daqueles.
 
-c) Quando, por quaisquer razões, a administração não ofereça garantias de actividade prudente, colocando em sério risco os interesses dos credores;
+4 - A comissão de fiscalização ou o fiscal único deve manter o Banco de Portugal informado sobre a sua actividade, nomeadamente através da elaboração de relatórios com a periodicidade por este definida.
 
-d) Quando a organização contabilística ou os procedimentos de controlo interno apresentem insuficiências graves que não permitam avaliar devidamente a situação patrimonial da instituição.
+5 - Nos casos em que a instituição de crédito tenha adoptado um dos modelos de administração e fiscalização previstos no Código das Sociedades Comerciais, em que o revisor oficial de contas ou a sociedade de revisores oficiais de contas a quem compete emitir a certificação legal de contas não integra o respectivo órgão de fiscalização, pode o Banco de Portugal impor a sua substituição por um novo revisor oficial de contas ou sociedade de revisores oficiais de contas por si designados, cuja remuneração é fixada por este e constitui encargo da instituição de crédito.
 
-2 - Os administradores designados pelo Banco de Portugal terão os poderes e deveres conferidos pela lei e pelos estatutos aos membros do órgão de administração e, ainda, os seguintes:
+6 - A comissão de fiscalização ou o fiscal único exercem as suas funções pelo prazo que o Banco de Portugal determinar, no máximo de um ano, prorrogável até ao máximo de dois anos.
 
-a) Vetar as deliberações da assembleia geral e, sendo caso disso, dos órgãos referidos no n.º 3 do presente artigo;
+7 - A remuneração dos membros da comissão de fiscalização ou do fiscal único é fixada pelo Banco de Portugal.
 
-b) Convocar a assembleia geral;
+8 - O Banco de Portugal pode, a qualquer momento, substituir os membros da comissão de fiscalização, o fiscal único ou o revisor oficial de contas ou sociedade de revisores oficiais de contas nomeados nos termos do n.º 5, bem como pôr termo às suas funções, se considerar existir motivo atendível.
 
-c) Elaborar, com a maior brevidade, um relatório sobre a situação patrimonial da instituição e as suas causas e submetê-lo ao Banco de Portugal, acompanhado de parecer da comissão de fiscalização, se esta tiver sido nomeada.
+9 - A responsabilidade dos membros da comissão de fiscalização ou do fiscal único pelos actos que pratiquem no exercício das suas funções está sujeita à disciplina específica da actividade dos membros do órgão de fiscalização ou, no caso de se tratar de revisores oficiais de contas ou de sociedade de revisores oficiais de contas, à disciplina específica da respectiva actividade e estatuto profissional.
 
-3 - Com a designação dos administradores provisórios pode o Banco de Portugal suspender, no todo ou em parte, o órgão de administração, o conselho geral e de supervisão e quaisquer outros órgãos com funções análogas.
+10 - As entidades colectivas ou individuais suspensas ou substituídas nos termos do disposto nos números anteriores devem fornecer de imediato todas as informações e prestar a colaboração que lhes seja solicitada pelo Banco de Portugal ou pelos novos titulares designados para o órgão de fiscalização.
 
-4 - Os administradores provisórios exercerão as suas funções pelo prazo que o Banco de Portugal determinar, no máximo de um ano, prorrogável um vez por igual período.
-
-5 - A remuneração dos administradores provisórios será fixada pelo Banco de Portugal e constitui encargo da instituição em causa.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 31-A/2012 - Diário da República n.º 30/2012, 1º Suplemento, Série I de 2012-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-a-2012-314946), em vigor a partir de 2012-02-15
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 126/2008 - Diário da República n.º 139/2008, Série I de 2008-07-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2008-456783), em vigor a partir de 2008-07-22

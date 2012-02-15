@@ -26,7 +26,7 @@ l) Os actos dolosos de gestão ruinosa, em detrimento de depositantes, investido
 
 m) A prática, pelos detentores de participações qualificadas, de actos que impeçam ou dificultem, de forma grave, uma gestão sã e prudente da entidade em causa;
 
-n) A omissão da comunicação imediata ao Banco de Portugal da impossibilidade de cumprimento de obrigações em que se encontre, ou corra risco de se encontrar, uma instituição de crédito ou sociedade financeira, bem como a comunicação desta impossibilidade com omissão das informações requeridas pela lei;
+n) O incumprimento dos deveres de comunicação previstos no artigo 116.º-F, bem como do dever de informação previsto no n.º 6 do mesmo artigo;
 
 o) A desobediência ilegítima a determinações do Banco de Portugal ditadas especificamente, nos termos da lei, para o caso individual considerado, bem como a prática de actos sujeitos por lei a apreciação prévia do Banco de Portugal, quando este tenha manifestado a sua oposição;
 
@@ -36,10 +36,24 @@ q) A omissão de comunicação ao Banco de Portugal de factos previstos no n.º 
 
 r) A prestação ao Banco de Portugal de informações falsas, ou de informações incompletas susceptíveis de induzir a conclusões erróneas de efeito idêntico ou semelhante ao que teriam informações falsas sobre o mesmo objecto;
 
-s) O incumprimento das obrigações de contribuição para o Fundo de Garantia de Depósitos.
+s) O incumprimento das obrigações de contribuição para o Fundo de Garantia de Depósitos ou para o Fundo de Resolução;
 
 t) A violação das normas sobre concessão de crédito e sobre registo de operações constantes do artigo 118.º-A.
 
+u) O incumprimento das medidas determinadas pelo Banco de Portugal para efeitos da remoção dos constrangimentos à potencial aplicação de medidas de intervenção correctiva ou de resolução, nos termos do disposto no artigo 116.º-E;
+
+v) O incumprimento dos deveres previstos na alínea b) do n.º 10 do artigo 145.º-F e no n.º 10 do artigo 145.º-H;
+
+x) O incumprimento das medidas de intervenção correctiva previstas nas alíneas b), d) e f) a l) do n.º 1 do artigo 141.º;
+
+z) A prática ou omissão de actos susceptível de impedir ou dificultar a aplicação de medidas de intervenção correctiva ou de resolução;
+
+aa) A prática ou omissão de acto susceptível de impedir ou dificultar o exercício dos poderes e deveres que incumbem à comissão de fiscalização e ao fiscal único ou aos membros da administração provisória, nos termos previstos, respectivamente, nos artigos 143.º e 145.º;
+
+bb) O incumprimento dos deveres de informação e de colaboração a que estão obrigados os membros dos órgãos de administração e de fiscalização suspensos nos termos do disposto no n.º 14 do artigo 145.º ou no n.º 4 do artigo 145.º-D.
+
 > Nota: [Artigo 11.º, Lei n.º 28/2009 - Diário da República n.º 117/2009, Série I de 2009-06-19](https://diariodarepublica.pt/dr/detalhe/lei/28-2009-494791) As alterações produzidas pela Lei n.º 28/2009 ao presente artigo não se aplicam aos processos pendentes à data de 20 de junho de 2009. A esses continua a ser aplicada a legislação anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 31-A/2012 - Diário da República n.º 30/2012, 1º Suplemento, Série I de 2012-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-a-2012-314946), em vigor a partir de 2012-02-15
 
 > Alterado pelo/a Artigo 5.º do/a [Lei n.º 28/2009 - Diário da República n.º 117/2009, Série I de 2009-06-19](https://diariodarepublica.pt/dr/detalhe/lei/28-2009-494791), em vigor a partir de 2009-06-20

@@ -1,7 +1,5 @@
-###### Artigo 140.º — Dever de comunicação
+###### Artigo 140.º — Aplicação das medidas
 
-1 - Quando uma instituição de crédito se encontre impossibilitada de cumprir as suas obrigações, ou em risco de o ficar, o órgão de administração ou de fiscalização deve comunicar imediatamente o facto ao Banco de Portugal.
+Na adopção das medidas previstas no presente título, o Banco de Portugal não se encontra vinculado a observar qualquer relação de precedência, estando habilitado, de acordo com as exigências de cada situação e os princípios indicados no artigo anterior, a combinar medidas de natureza diferente, sem prejuízo, em qualquer caso, da verificação dos respectivos pressupostos de aplicação.
 
-2 - Os membros do órgão de administração e fiscalização estão individualmente obrigados à comunicação referida no número anterior, devendo fazê-la por si próprios se o órgão a que pertencem a omitir ou a diferir.
-
-3 - A comunicação deve ser acompanhada ou seguida, com a maior brevidade, de exposição das razões determinantes da situação criada e da relação dos principais credores, com indicação dos respectivos domicílios.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 31-A/2012 - Diário da República n.º 30/2012, 1º Suplemento, Série I de 2012-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-a-2012-314946), em vigor a partir de 2012-02-15

@@ -1,19 +1,11 @@
-###### Artigo 144.º — Designação de comissão de fiscalização
+###### Artigo 144.º — Regime de resolução ou liquidação
 
-1 - Quando se verifique alguma das situações previstas no artigo 141.º ou no n.º 1 do artigo 143.º, o Banco de Portugal poderá, juntamente ou não com a designação de administradores provisórios, nomear uma comissão de fiscalização.
+Verificando-se que as medidas de intervenção correctiva aplicadas não permitiram recuperar a instituição de crédito, ou considerando-se que as mesmas seriam insuficientes, pode, alternativamente, o Banco de Portugal:
 
-2 - A comissão de fiscalização será composta por:
+a) Nomear uma administração provisória, se estiverem reunidos os requisitos previstos no n.º 1 do artigo 145.º;
 
-a) Um revisor oficial de contas designado pelo Banco de Portugal, que presidirá;
+b) Aplicar uma medida de resolução, se tal for necessário para garantir o cumprimento das finalidades previstas no artigo 145.º-A e se estiverem reunidos os requisitos previstos no artigo 145.º-C;
 
-b) Um elemento designado pela assembleia geral;
+c) Revogar a autorização para o exercício da respectiva actividade, seguindo-se o regime de liquidação previsto na lei aplicável.
 
-c) Um revisor oficial de contas designado pela Ordem dos Revisores Oficiais de Contas.
-
-3 - A falta de designação do elemento referido na alínea b) do número anterior não obsta ao exercício das funções da comissão de fiscalização.
-
-4 - A comissão de fiscalização terá os poderes e deveres conferidos por lei ou pelos estatutos ao conselho fiscal ou ao revisor oficial de contas, consoante a estrutura da sociedade, os quais ficarão suspensos pelo período da sua actividade.
-
-5 - A comissão de fiscalização exercerá as suas funções pelo prazo que o Banco de Portugal determinar, no máximo de um ano, prorrogável uma vez por igual período.
-
-6 - A remuneração dos membros da comissão de fiscalização será fixada pelo Banco de Portugal e constitui encargo da instituição em causa.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 31-A/2012 - Diário da República n.º 30/2012, 1º Suplemento, Série I de 2012-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-a-2012-314946), em vigor a partir de 2012-02-15

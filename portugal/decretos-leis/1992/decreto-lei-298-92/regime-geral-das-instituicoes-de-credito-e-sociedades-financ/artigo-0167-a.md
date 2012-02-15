@@ -1,16 +1,18 @@
-###### Artigo 167.º-A — Regra de assistência
+###### Artigo 167.º-A — Intervenção no âmbito da execução de medidas de resolução
 
-1 - O Fundo poderá participar em operações que considere adequadas para eliminar situações de desequilíbrio financeiro em que se encontrem instituições de crédito participantes.
+1 - A intervenção do Fundo nos termos do disposto no n.º 2 do artigo 155.º deve ter como limite máximo o montante necessário para cobrir a diferença entre os depósitos garantidos, nos termos dos artigos 164.º e 166.º, que sejam alienados a outra instituição ou transferidos para um banco de transição e o valor dos activos alienados ou transferidos, não podendo exceder o valor dos depósitos que seriam susceptíveis de reembolso pelo Fundo no caso de se verificar uma situação de indisponibilidade de depósitos.
 
-2 - O Fundo deve confinar as suas operações de apoio financeiro a casos em que exista forte probabilidade de as situações de desequilíbrio virem a ser eliminadas em curto período de tempo, os objectivos estejam perfeitamente definidos e delimitados e seja assegurada a forma de cessação do apoio do Fundo.
+2 - A intervenção nos termos do disposto no número anterior confere ao Fundo um direito de crédito sobre a instituição participante que seja objecto da medida de resolução, no montante correspondente a essa intervenção e beneficiando dos privilégios creditórios previstos no n.º 3 do artigo 166.º-A.
 
-3 - A realização das operações de apoio financeiro a que se referem os números anteriores depende de decisão unânime dos membros da comissão directiva do Fundo, de parecer favorável da associação referida no n.º 1 do artigo 158.º e de o Banco de Portugal considerar essas operações adequadas à resolução das situações em causa.
+3 - (Revogado.)
 
-4 - ...
+4 - (Revogado.)
 
-5 - ...
+5 - (Revogado.)
 
-6 - Sem prejuízo do disposto na parte final dos n.os 2 e 3, o apoio financeiro ao Sistema de Indemnização aos Investidores, previsto na alínea b) do n.º 1 do artigo 155.º é solicitado, em termos devidamente fundamentados, pela comissão directiva do Sistema ao membro do Governo responsável pela área das finanças que, caso se pronuncie favoravelmente, após audição prévia do Banco de Portugal e da Comissão do Mercado de Valores Mobiliários, o encaminha para decisão da comissão directiva do Fundo de Garantia de Depósitos.
+6 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 31-A/2012 - Diário da República n.º 30/2012, 1º Suplemento, Série I de 2012-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-a-2012-314946), em vigor a partir de 2012-02-15
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 162/2009 - Diário da República n.º 138/2009, Série I de 2009-07-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-2009-492383), em vigor a partir de 2009-07-21
 

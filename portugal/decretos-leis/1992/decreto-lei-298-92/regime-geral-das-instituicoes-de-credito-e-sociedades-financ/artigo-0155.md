@@ -2,15 +2,17 @@
 
 1 - O Fundo tem por objecto garantir o reembolso de depósitos constituídos nas instituições de crédito que nele participem.
 
-2 - O Fundo pode igualmente colaborar, com carácter transitório, em acções destinadas a:
+2 - O Fundo pode, ainda, intervir no âmbito da execução de medidas de resolução, nos casos referidos no n.º 7 do artigo 145.º-F e no n.º 7 do artigo 145.º-H, de acordo com o regime previsto no artigo 167.º-A.
 
-a) Restabelecer as condições de solvabilidade e de liquidez das instituições de crédito que nele participem, no âmbito do programa de intervenção previsto no artigo 142.º;
+3 - O Fundo pode, igualmente, prestar assistência financeira ao Fundo de Garantia do Crédito Agrícola Mútuo quando os recursos financeiros deste se mostrem insuficientes para o cumprimento das suas obrigações relacionadas com o reembolso de depósitos.
 
-b) Prestar apoio financeiro ao Sistema de Indemnização aos Investidores, nas modalidades de empréstimo ou de prestação de garantia, nomeadamente nos casos em que na origem do seu accionamento se encontrem instituições de crédito participantes do Fundo.
+4 - Para efeitos do disposto no presente título, entende-se por depósito os saldos credores que, nas condições legais e contratuais aplicáveis, devam ser restituídos pela instituição de crédito e consistam em disponibilidades monetárias existentes numa conta ou que resultem de situações transitórias decorrentes de operações bancárias normais.
 
-3 - Para efeitos do disposto no presente título, entende-se por depósito os saldos credores que, nas condições legais e contratuais aplicáveis, devam ser restituídos pela instituição de crédito e consistam em disponibilidades monetárias existentes numa conta ou que resultem de situações transitórias decorrentes de operações bancárias normais.
+5 - São abrangidos pelo disposto no número anterior os fundos representados por certificados de depósito emitidos pela instituição de crédito, mas não os representados por outros títulos de dívida por ela emitidos nem os débitos emergentes de aceites próprios ou de promissórias em circulação.
 
-4 - São abrangidos pelo disposto no número anterior os fundos representados por certificados de depósito emitidos pela instituição de crédito, mas não os representados por outros títulos de dívida por ela emitidos nem os débitos emergentes de aceites próprios ou de promissórias em circulação.
+6 - Não são abrangidas pelo disposto no n.º 4 os saldos credores ou créditos que resultem de quaisquer operações de investimento, incluindo aquelas em que o reembolso do capital, acrescido de eventuais remunerações, apenas é garantido ao abrigo de um compromisso contratual específico, acordado com a instituição de crédito ou com uma terceira entidade.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 31-A/2012 - Diário da República n.º 30/2012, 1º Suplemento, Série I de 2012-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-a-2012-314946), em vigor a partir de 2012-02-15
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 162/2009 - Diário da República n.º 138/2009, Série I de 2009-07-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-2009-492383), em vigor a partir de 2009-07-21
 
