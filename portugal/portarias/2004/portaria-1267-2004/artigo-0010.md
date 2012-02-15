@@ -62,7 +62,7 @@ n) Ao 13.º, as que tenham prognosticado apenas dois dos cinco números extraíd
 
 4 - Os prémios a que têm direito as apostas múltiplas, nas condições do número anterior, constam da tabela do anexo II.
 
-5 - Quando não forem escrutinadas apostas com direito ao 1.º prémio, o montante a ele destinado acresce ao valor do 1.º prémio do concurso imediatamente seguinte, até ao montante de 185 milhões de euros, sem prejuízo do disposto no n.º 12.
+5 - Quando não forem escrutinadas apostas com direito ao 1.º prémio, o montante a ele destinado acresce ao valor do 1.º prémio do concurso imediatamente seguinte, até ao montante de 190 milhões de euros, sem prejuízo do disposto no número 13.
 
 6 - Quando não forem escrutinadas apostas com direito a qualquer outra categoria de prémios diferentes da primeira, o montante a ele destinado acresce ao montante de categoria imediatamente inferior do mesmo concurso.
 
@@ -70,13 +70,17 @@ n) Ao 13.º, as que tenham prognosticado apenas dois dos cinco números extraíd
 
 8 - A importância de cada prémio é repartida em quinhões iguais pelas apostas premiadas de cada uma das categorias de prémios referidas no n.º 2, arredondados para a quantia em cêntimos imediatamente inferior.
 
-9 - No concurso em que o valor do 1.º prémio atinja o montante de 185 milhões de euros, e nos subsequentes até este montante ser atribuído, o valor destinado ao 1.º prémio é de 185 milhões de euros, acrescendo o remanescente desse montante ao valor do 2.º prémio do respectivo concurso ou, caso este não seja atribuído, ao valor do prémio da categoria imediatamente inferior desse concurso em que haja, pelo menos, uma aposta premiada.
+9 - Sem prejuízo do disposto no número 12, no concurso em que o valor do 1.º prémio atinja o montante de 190 milhões de euros, e no subsequente, o valor destinado ao 1.º prémio não pode ser superior a este montante, acrescendo o remanescente da importância destinada ao 1.º prémio ao valor do 2.º prémio do respetivo concurso ou, caso este não seja atribuído, ao valor do prémio da categoria imediatamente inferior em que haja, pelo menos, uma aposta premiada.
 
-10 - Na situação prevista na parte final do número anterior, quando não forem escrutinadas apostas premiadas em qualquer categoria de prémios, o montante total acumulado acresce ao valor do 1.º prémio do concurso imediatamente seguinte, aplicando-se o disposto no n.º 9 até ser atribuído o valor do 1.º prémio.
+10 - Na situação prevista no número anterior, caso não sejam escrutinadas apostas com direito ao 1.º prémio no concurso imediatamente seguinte àquele em que o 1.º prémio atingiu o montante de 190 milhões de euros, o respetivo montante acresce ao valor do 2.º prémio ou, caso este não seja atribuído, ao valor do prémio da categoria imediatamente inferior em que haja, pelo menos, uma aposta premiada nesse concurso.
 
-11 - O montante indicado nos n.os 5 e 9 pode ser objecto de revisão, a publicitar pelo Departamento de Jogos, antes do início da aceitação de apostas para o concurso em que o novo montante se aplique.
+11 - Na situação prevista na parte final dos dois números anteriores, quando não forem escrutinadas apostas premiadas em qualquer categoria de prémios, o montante total acumulado acresce ao valor do 1.º prémio do concurso imediatamente seguinte, aplicando-se o disposto nos respetivos números 5, 9 e 10.
 
-12 - Sem prejuízo do disposto nos n.os 5, 9, 10 e 11, podem realizar-se concursos nos quais o montante do 1.º prémio, caso não haja vencedores nessa categoria, acresce ao montante do 2.º prémio ou, caso este não seja atribuído, ao montante do prémio da categoria imediatamente inferior em que haja, pelo menos, uma aposta premiada, a publicitar pelo Departamento de Jogos antes do início da aceitação de apostas para esses concursos.
+12 - O montante indicado nos números 5, 9 e 10 pode ser objeto de revisão, a publicitar pelo Departamento de Jogos, antes do início da aceitação das apostas para o concurso em que o novo montante se aplique.
+
+13 - Sem prejuízo do disposto nos números 5, 9, 10, 11 e 12, podem realizar-se concursos nos quais o montante do 1.º prémio, caso não haja vencedores nessa categoria, acresce ao montante do 2.º prémio ou, caso este não seja atribuído, ao montante do prémio da categoria imediatamente inferior em que haja, pelo menos, uma aposta premiada, a publicitar pelo Departamento de Jogos antes do início da aceitação de apostas para esses concursos.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 320-F/2011 - Diário da República n.º 250/2011, 3º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/portaria/320-f-2011-243739), em vigor a partir de 2012-02-15
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 127/2011 - Diário da República n.º 64/2011, Série I de 2011-03-31](https://diariodarepublica.pt/dr/detalhe/portaria/127-2011-277587), em vigor a partir de 2011-05-07
 
