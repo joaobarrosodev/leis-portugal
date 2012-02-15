@@ -6,4 +6,6 @@
 
 3 - Os liquidatários devem remeter ao Banco de Portugal os relatórios e contas anuais e finais.
 
-4 - Na pendência da liquidação, é aplicável o disposto no título VII do RGICSF, com as necessárias adaptações.
+4 - Na pendência da liquidação, é aplicável, com as necessárias adaptações, o disposto nos títulos vi e vii do RGICSF.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 31-A/2012 - Diário da República n.º 30/2012, 1º Suplemento, Série I de 2012-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-a-2012-314946), em vigor a partir de 2012-02-15

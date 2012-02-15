@@ -12,13 +12,37 @@
 
 ### Capítulo II — Liquidação de instituições de crédito e sociedades financeiras com sede em Portugal
 
+#### Secção Secção I — Disposições gerais
+
+> Aditado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 31-A/2012 - Diário da República n.º 30/2012, 1º Suplemento, Série I de 2012-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-a-2012-314946), em vigor a partir de 2012-02-15
+
 [Artigo 4.º — Liquidação](artigo-0004.md)
 
 [Artigo 5.º — Dissolução e entrada em liquidação](artigo-0005.md)
 
+#### Secção Secção II — Dissolução voluntária e liquidação extra-judicial
+
+> Aditado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 31-A/2012 - Diário da República n.º 30/2012, 1º Suplemento, Série I de 2012-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-a-2012-314946), em vigor a partir de 2012-02-15
+
 [Artigo 6.º — Dissolução voluntária](artigo-0006.md)
 
 [Artigo 7.º — Liquidação extrajudicial](artigo-0007.md)
+
+#### Secção Secção III — Procedimento pré-judicial de liquidação
+
+> Aditado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 31-A/2012 - Diário da República n.º 30/2012, 1º Suplemento, Série I de 2012-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-a-2012-314946), em vigor a partir de 2012-02-15
+
+[Artigo 7.º-A — Procedimento pré-judicial](artigo-0007-a.md)
+
+[Artigo 7.º-B — Efeitos do procedimento pré-judicial](artigo-0007-b.md)
+
+[Artigo 7.º-C — Administradores pré-judiciais](artigo-0007-c.md)
+
+[Artigo 7.º-D — Funções dos administradores pré-judiciais e reclamação dos seus actos](artigo-0007-d.md)
+
+#### Secção Secção IV — Liquidação judicial
+
+> Aditado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 31-A/2012 - Diário da República n.º 30/2012, 1º Suplemento, Série I de 2012-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-a-2012-314946), em vigor a partir de 2012-02-15
 
 [Artigo 8.º — Liquidação judicial](artigo-0008.md)
 
@@ -26,7 +50,7 @@
 
 [Artigo 10.º — Liquidatário ou comissão liquidatária](artigo-0010.md)
 
-[Artigo 11.º — Comunicação ao Fundo de Garantia de Depósitos e ao Sistema de Indemnização aos Investidores](artigo-0011.md)
+[Artigo 11.º — Comunicação ao Fundo de Garantia de Depósitos ou ao Fundo de Garantia do Crédito Agrícola Mútuo e ao Sistema de Indemnização aos Investidores](artigo-0011.md)
 
 [Artigo 12.º — Continuação da actividade](artigo-0012.md)
 
@@ -34,7 +58,11 @@
 
 [Artigo 14.º — Intervenção do Banco de Portugal](artigo-0014.md)
 
-[Artigo 15.º — Efeitos da impugnação contenciosa sobre a liquidação](artigo-0015.md)
+[Artigo 15.º — Efeitos sobre a liquidação da suspensão de eficácia do acto de revogação](artigo-0015.md)
+
+[Artigo 15.º-A — Execução de sentença e interesse público](artigo-0015-a.md)
+
+[Artigo 15.º-B — Insolvência da sociedade-mãe](artigo-0015-b.md)
 
 ### Capítulo III — Saneamento e liquidação de âmbito comunitário
 
@@ -111,3 +139,5 @@
 [Artigo 41.º — Norma revogatória](artigo-0041.md)
 
 [Artigo 42.º — Entrada em vigor e aplicação no tempo](artigo-0042.md)
+
+[Assinatura](assinatura.md)
