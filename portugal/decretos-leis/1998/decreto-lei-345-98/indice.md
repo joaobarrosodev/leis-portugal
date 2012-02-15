@@ -14,13 +14,13 @@
 
 [Artigo 6.º — Comissão directiva](artigo-0006.md)
 
-[Artigo 7.º — Recursos financeiros](artigo-0007.md)
+[Artigo 7.º — O Fundo dispõe dos seguintes recursos:](artigo-0007.md)
 
 [Artigo 8.º — Contribuições iniciais](artigo-0008.md)
 
 [Artigo 9.º — Contribuições periódicas](artigo-0009.md)
 
-[Artigo 10.º — Contribuições especiais](artigo-0010.md)
+[Artigo 10.º — Recursos financeiros complementares](artigo-0010.md)
 
 [Artigo 11.º — Aplicação de recursos](artigo-0011.md)
 
@@ -30,7 +30,11 @@
 
 [Artigo 14.º — Efectivação do reembolso](artigo-0014.md)
 
+[Artigo 14.º-A — Privilégios creditórios](artigo-0014-a.md)
+
 [Artigo 15.º — Regras de assistência](artigo-0015.md)
+
+[Artigo 15.º-A — Intervenção no âmbito da execução de medidas de resolução](artigo-0015-a.md)
 
 [Artigo 16.º — Prestação de informações](artigo-0016.md)
 
