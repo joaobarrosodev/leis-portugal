@@ -1,0 +1,3 @@
+### CRITÉRIOS PARA A CARACTERIZAÇÃO E A AVALIAÇÃO DOS COMPLEXOS DE ARMAZENAMENTO POTENCIAIS E DAS ZONAS CIRCUNDANTES A QUE SE REFERE O N.º 3 DO ARTIGO 4.º
+
+A caracterização e a avaliação dos complexos de armazenamento potenciais e das zonas circundantes a que se refere o n.º 3 do artigo 4.º serão efectuadas em três fases, de acordo com as melhores práticas disponíveis no momento da avaliação e os critérios que se seguem. A autoridade competente poderá permitir derrogações a um ou mais destes critérios, desde que o operador demonstre que as mesmas não prejudicam a capacidade da caracterização e da avaliação para as determinações a que se refere o artigo 4.º.

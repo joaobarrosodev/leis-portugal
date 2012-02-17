@@ -8,7 +8,7 @@
 
 a) Após o encerramento do local de armazenamento por força das alíneas a) ou b) do n.º 1 do artigo 17.º, até a responsabilidade pelo local de armazenamento ser transferida para a autoridade competente nos termos dos n.^os^ 1 a 5 do artigo 18.º;
 
-b) Após a retirada da licença de armazenamento por força do n.º 3 do artigo 11.º: i) até ser emitida uma nova licença de armazenamento, ii) se o local for encerrado por força da alínea c) do n.º 1 do artigo 17.º, até à transferência de responsabilidade prevista no n.º 8 do artigo 18.º, desde que tenham sido cumpridas as obrigações financeiras referidas no artigo 20.º.
+b) Após a retirada da licença de armazenamento por força do n.º 3 do artigo 11.º:
 
 i) até ser emitida uma nova licença de armazenamento,
 
