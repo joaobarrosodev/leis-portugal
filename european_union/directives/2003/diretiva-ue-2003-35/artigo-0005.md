@@ -1,0 +1,3 @@
+###### Artigo 5.º — Relatório de reexame
+
+Até 25 de Junho de 2009 a Comissão enviará ao Parlamento Europeu e ao Conselho um relatório relativo à aplicação e eficácia da presente directiva. Tendo em vista a maior integração dos requisitos de protecção ambiental, em conformidade com o artigo 6.º do Tratado, e tendo em conta a experiência adquirida com a aplicação da presente directiva nos Estados-Membros, o relatório deverá ser acompanhado de propostas de alteração da presente directiva, sempre que necessário. A Comissão deve ponderar em particular as possibilidades de alargamento do âmbito da presente directiva por forma a abranger outros planos e programas em matéria ambiental.
