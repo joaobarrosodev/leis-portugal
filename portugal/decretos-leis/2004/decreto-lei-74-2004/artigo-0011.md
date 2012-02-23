@@ -10,17 +10,19 @@ a) A avaliação sumativa interna, da responsabilidade dos professores e dos ór
 
 b) A avaliação sumativa externa, da responsabilidade dos competentes serviços centrais do Ministério da Educação, concretizada na realização de exames finais nacionais.
 
-4 - Sem prejuízo do disposto no n.º 6, a avaliação sumativa externa realiza-se no ano terminal da respectiva disciplina e aplica-se aos alunos dos cursos científico-humanísticos, nos termos seguintes:
+4 - A avaliação sumativa externa realiza-se no ano terminal da respetiva disciplina e aplica-se aos alunos dos cursos científico-humanísticos, excluindo os de ensino recorrente, nos termos seguintes:
 
 a) Na disciplina de Português da componente de formação geral;
 
 b) Na disciplina trienal da componente de formação específica;
 
-c) Nas duas disciplinas bienais da componente de formação específica, ou numa das disciplinas bienais da componente de formação específica e na disciplina de Filosofia da componente de formação geral, de acordo com a opção do aluno.
+c) Em duas disciplinas bienais da componente de formação específica, ou numa das disciplinas bienais da componente de formação específica e na disciplina de Filosofia da componente de formação geral, de acordo com a opção do aluno.
 
 5 - (Revogado.)
 
-6 - No caso dos cursos científico-humanísticos do ensino secundário recorrente regulados pelo presente diploma, a modalidade de avaliação a que se refere o n.º 4 aplica-se apenas aos alunos destes cursos que se apresentem à realização de exames finais nacionais na qualidade de candidatos autopropostos.
+6 - Os alunos dos cursos científico-humanísticos de ensino recorrente que pretendam prosseguir estudos no ensino superior ficam igualmente sujeitos à avaliação sumativa externa, nos termos do n.º 4.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 42/2012 - Diário da República n.º 38/2012, Série I de 2012-02-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-2012-542849), em vigor a partir de 2012-02-23
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 50/2011 - Diário da República n.º 70/2011, Série I de 2011-04-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-2011-276832), em vigor a partir de 2011-04-13
 
