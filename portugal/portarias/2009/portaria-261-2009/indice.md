@@ -10,7 +10,7 @@
 
 [Artigo 4.º — Taxas](artigo-0004.md)
 
-[Artigo 5.º — Validade do reconhecimento de empreendimentos de turismo de natureza](artigo-0005.md)
+[Artigo 5.º — Revogação do reconhecimento](artigo-0005.md)
 
 [Artigo 6.º — Disponibilização de informação sobre a formação dos colaboradores](artigo-0006.md)
 
@@ -25,6 +25,8 @@
 [Artigo 11.º — Disposição transitória](artigo-0011.md)
 
 [Artigo 12.º — Entrada em vigor](artigo-0012.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Critérios de boas práticas ambientais a que se refere o artigo 7.º](anexo-i/anexo.md)
 
