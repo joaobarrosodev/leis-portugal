@@ -15,7 +15,7 @@
 |  | *Rum da Madeira* | Portugal |
 | 2. *Whisky/Whiskey* |  |  |
 |  | *Scotch Whisky* | Reino Unido (Escócia) |
-|  | *Irish Whiskey/Uisce Beatha Eireannach/Irish Whisky* [(^1^)](http://publications.europa.eu/resource/cellar/1a863177-076d-44ce-a989-daac3c769148.0018.03/DOC_1#E0023) | Irlanda |
+|  | *Irish Whiskey/Uisce Beatha Eireannach/Irish Whisky* [(^1^)](http://publications.europa.eu/resource/cellar/72371ad8-5d52-489b-bb5f-ec8300b06242.0018.03/DOC_1#E0023) | Irlanda |
 |  | *Whisky español* | Espanha |
 |  | *Whisky breton/Whisky de Bretagne* | França |
 |  | *Whisky alsacien/Whisky d'Alsace* | França |
@@ -218,13 +218,17 @@
 |  | *Eau-de-vie de cidre du Maine* | França |
 |  | *Aguardiente de sidra de Asturias* | Espanha |
 |  | *Eau-de-vie de poiré du Maine* | França |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0164) |  |  |
+|  | *Somerset Cider Brandy* [(^2^)](http://publications.europa.eu/resource/cellar/72371ad8-5d52-489b-bb5f-ec8300b06242.0018.03/DOC_1#E0024) | Reino Unido |
+| [▼B](http://publications.europa.eu/resource/celex/32008R0110) |  |  |
 | 15. Vodka |  |  |
 |  | *Svensk Vodka/Swedish Vodka* | Suécia |
 |  | *Suomalainen Vodka/Finsk Vodka/Vodka of Finland* | Finlândia |
 |  | *Polska Wódka/Polish Vodka* | Polónia |
 |  | *Laugarício vodka* | Eslováquia |
 |  | *Originali lietuviška degtinė/Original Lithuanian vodka* | Lituânia |
-|  | Vodka à base de ervas da planície da Podláquia do Norte aromatizado com um extracto de «erva de bisonte»/*Wódka ziołowa z Niziny Północnopodlaskiej aromatyzowana ekstraktem z trawy żubrowej* | Polónia |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0164) ————— |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32008R0110) |  |  |
 |  | *Latvijas Dzidrais* | Letónia |
 |  | *Rīgas Degvīns* | Letónia |
 |  | *Estonian vodka* | Estónia |
@@ -280,13 +284,19 @@
 |  | *Rheinberger Kräuter* | Alemanha |
 |  | *Trejos devynerios* | Lituânia |
 |  | *Slovenska travarica* | Eslovénia |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0164) |  |  |
+| 31. Vodka Aromatizado |  |  |
+|  | Vodka à base de ervas da planície da Podláquia do Norte aromatizado com um extrato de «erva de bisonte»/*Wódka ziołowa z Niziny Północnopodlaskiej aromatyzowana ekstraktem z trawy żubrowej* | Polónia |
+| [▼B](http://publications.europa.eu/resource/celex/32008R0110) |  |  |
 | 32. Licor |  |  |
 |  | *Berliner Kümmel* | Alemanha |
 |  | *Hamburger Kümmel* | Alemanha |
 |  | *Münchener Kümmel* | Alemanha |
 |  | *Chiemseer Klosterlikör* | Alemanha |
 |  | *Bayerischer Kräuterlikör* | Alemanha |
-|  | *Irish Cream* | Irlanda |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0164) |  |  |
+|  | *Irish Cream* [(^3^)](http://publications.europa.eu/resource/cellar/72371ad8-5d52-489b-bb5f-ec8300b06242.0018.03/DOC_1#E0025) | Irlanda |
+| [▼B](http://publications.europa.eu/resource/celex/32008R0110) |  |  |
 |  | *Palo de Mallorca* | Espanha |
 |  | *Ginjinha portuguesa* | Portugal |
 |  | *Licor de Singeverga* | Portugal |
@@ -356,6 +366,6 @@
 |  | *Trauktinė* | Lituânia |
 |  | *Trauktinė Palanga* | Lituânia |
 |  | *Trauktinė Dainava* | Lituânia |
-| (^1^)A indicação geográfica *Irish Whiskey/Uisce Beatha Eireannach/Irish Whisky* abrange o *whisky/whiskey* produzido na Irlanda e na Irlanda do Norte. |  |  |
+| (^1^)A indicação geográfica *Irish Whiskey/Uisce Beatha Eireannach/Irish Whisky* abrange o *whisky/whiskey* produzido na Irlanda e na Irlanda do Norte. (^2^)A indicação geográfica «Somerset Cider Brandy» tem de ser acompanhada pela denominação de venda «cider spirit». (^3^)A indicação geográfica «Irish Cream» abrange o licor correspondente produzido na Irlanda e na Irlanda do Norte. |  |  |
 
 ---
