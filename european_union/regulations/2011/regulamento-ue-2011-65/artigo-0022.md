@@ -12,4 +12,4 @@ Sempre que sejam aplicáveis diversas reduções, seguem estas pela ordem a segu
 
 — Seguidamente, em conformidade com o artigo 21.º do presente regulamento,
 
-— Por último, em conformidade com o artigo 16.º, n.º 7, e o artigo 17.º, n.º 7, do presente regulamento.
+— Por último, em conformidade com o artigo 16.º, n.º 7, e o artigo 17.º, n.º 8, do presente regulamento.

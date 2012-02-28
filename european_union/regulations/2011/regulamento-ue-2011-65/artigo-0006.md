@@ -10,10 +10,6 @@ Contudo, o presente título não é aplicável às medidas referidas no artigo 3
 
 2. Para efeitos do presente título, entende-se por:
 
-a) «Medida “superfície”»: medida ou submedida para a qual o apoio é baseado na dimensão da superfície declarada;
-
-b) «Medida “animais”»: medida ou submedida para a qual o apoio é baseado no número de animais declarados;
-
 c) [**►C1**](http://publications.europa.eu/resource/celex/32011R0065R%2801%29) «Superfície determinada»: superfície dos terrenos ou das parcelas em relação aos quais é pedido apoio, determinada em conformidade com o artigo 11.º e o artigo 15.º, n.^os^ 3, 4 e 5, do presente regulamento;**◄**
 
 d) [**►C1**](http://publications.europa.eu/resource/celex/32011R0065R%2801%29) «Animais determinados»: o número de animais determinados em conformidade com o artigo 11.º e o artigo 15.º, n.º 6, do presente regulamento.**◄**

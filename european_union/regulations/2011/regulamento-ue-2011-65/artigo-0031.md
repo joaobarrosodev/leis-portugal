@@ -6,7 +6,7 @@ a) Os resultados dos controlos dos pedidos de pagamento apresentados ao abrigo d
 
 i) o número de pedidos de pagamento para cada medida e o montante total controlado em relação a esses pedidos, bem como a superfície total e o número total de animais abrangidos por controlos *in loco* nos termos dos artigos 11.º, 12.º e 20.º,
 
-ii) para o apoio «superfície», a superfície total, discriminada por regime de ajuda,
+ii) para as medidas «superfície», a superfície total, discriminada por regime de ajuda,
 
 iii) para as medidas «animais», o número total de animais, discriminado por regime de ajuda,
 
