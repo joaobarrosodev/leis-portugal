@@ -4,10 +4,6 @@
 
 — Bósnia e Herzegovina
 
-— Islândia
-
-— Montenegro
-
-— Sérvia, incluindo o Kosovo ([^23^](http://publications.europa.eu/resource/cellar/04fb78fd-3038-46a0-9418-00d5da00dfb1.0018.03/DOC_1#E0023))
+— Sérvia, incluindo o Kosovo ([^24^](http://publications.europa.eu/resource/cellar/71b3825c-8497-4fe2-a8f0-dabf89c0ae1d.0018.03/DOC_1#E0024))
 
 ---
