@@ -1,0 +1,9 @@
+Unidades flexíveis da Direção-Geral de Política Externa
+
+Nos termos do n.º 5 do artigo 21.º da [Lei n.º 4/2004](https://diariodarepublica.pt/dr/detalhe/lei/4-2004-603475), de 15 de janeiro, as unidades orgânicas flexíveis dos serviços são criadas, alteradas ou extintas por despacho do dirigente máximo, que definirá, entre outras, as respetivas atribuições e competências. Em cumprimento do n.º 1 do artigo 27.º do [Decreto-Lei n.º 121/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2011-145192), de 29 de dezembro, que aprovou a Lei Orgânica do Ministério dos Negócios Estrangeiros, foi publicado o [Decreto Regulamentar n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/11-2012-544170), de 19 de janeiro, que opera a reestruturação da Direção-Geral de Política Externa, no âmbito do processo global de reforma da Administração Pública.
+
+Através da Portaria n.º 31/2012, de 31 de janeiro, foi fixada a estrutura nuclear da Direção-Geral de Política Externa e definidas as competências das respetivas unidades orgânicas. Importa agora, na sequência do estabelecido no artigo 8.º da referida Portaria, criar as unidades orgânicas flexíveis da Direção-Geral de Política Externa, fixando as suas respetivas competências.
+
+Assim:
+
+Ao abrigo dos n.os 5 a 7 do artigo 21.º da [Lei n.º 4/2004](https://diariodarepublica.pt/dr/detalhe/lei/4-2004-603475), de 15 de janeiro, alterada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto e pelo [Decreto-Lei n.º 105/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2007-520191), de 3 de abril e de acordo com o limite fixado no artigo 8.º da Portaria n.º 31/2012, de 31 de janeiro, estabelece-se a estrutura orgânica flexível da Direção-Geral de Política Externa:
