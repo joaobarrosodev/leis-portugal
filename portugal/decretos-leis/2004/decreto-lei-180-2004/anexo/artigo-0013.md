@@ -8,4 +8,6 @@ a) O intercâmbio de dados far-se-á por via electrónica, devendo o sistema per
 
 b) O sistema deve permitir a comunicação dos dados vinte e quatro horas por dia;
 
-c) O IPTM deve transmitir à autoridade competente nacional de outro Estado membro que o solicite as informações relativas ao navio e à carga perigosa ou poluente a bordo.
+c) Sempre que as autoridades nacionais e locais competentes dos outros Estados-membros solicitem informações relativas ao navio e à carga perigosa ou poluente a bordo, por razões de segurança marítima, ou de protecção, ou ainda de protecção do ambiente marinho, a DGRM transmite de imediato as informações solicitadas através do SafeSeaNet.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 52/2012 - Diário da República n.º 48/2012, Série I de 2012-03-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2012-542417), em vigor a partir de 2012-03-08

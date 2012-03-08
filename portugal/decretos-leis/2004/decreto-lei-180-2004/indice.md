@@ -18,6 +18,10 @@
 
 [Artigo 6.º — Utilização de sistemas de identificação automática](anexo/artigo-0006.md)
 
+[Artigo 6.º-A — Utilização de sistemas de identificação automática (AIS) em embarcações de pesca](anexo/artigo-0006-a.md)
+
+[Artigo 6.º-B — Utilização de sistemas de identificação e seguimento de longo alcance de navios (LRIT)](anexo/artigo-0006-b.md)
+
 [Artigo 7.º — Utilização de sistemas de organização do tráfego](anexo/artigo-0007.md)
 
 [Artigo 8.º](anexo/artigo-0008.md)
@@ -28,7 +32,7 @@
 
 ## Título II — Notificação das mercadorias perigosas ou poluentes a bordo de navios (Hazmat)
 
-[Artigo 11.º — Obrigações do carregador na entrega de mercadorias em portos nacionais](anexo/artigo-0011.md)
+[Artigo 11.º — Obrigação de informação respeitante ao transporte de mercadorias perigosas](anexo/artigo-0011.md)
 
 [Artigo 12.º — Notificação de mercadorias perigosas ou poluentes transportadas a bordo](anexo/artigo-0012.md)
 
@@ -46,7 +50,13 @@
 
 [Artigo 18.º — Medidas em caso de incidente ou acidente marítimo](anexo/artigo-0018.md)
 
-[Artigo 19.º — Locais de refúgio](anexo/artigo-0019.md)
+[Artigo 19.º — Autoridade com competência para o acolhimento de navios em dificuldade](anexo/artigo-0019.md)
+
+[Artigo 19.º-A — Planos para o acolhimento de navios em dificuldade](anexo/artigo-0019-a.md)
+
+[Artigo 19.º-B — Decisão sobre o acolhimento de navios](anexo/artigo-0019-b.md)
+
+[Artigo 19.º-C — Garantia financeira e indemnização](anexo/artigo-0019-c.md)
 
 [Artigo 20.º — Informação das partes interessadas](anexo/artigo-0020.md)
 
@@ -54,13 +64,15 @@
 
 [Artigo 21.º — Lista dos organismos intervenientes](anexo/artigo-0021.md)
 
+[Artigo 21.º-A — SafeSeaNet](anexo/artigo-0021-a.md)
+
 [Artigo 22.º — Cooperação entre autoridades](anexo/artigo-0022.md)
 
 [Artigo 23.º — Confidencialidade das informações](anexo/artigo-0023.md)
 
 [Artigo 24.º — Controlo da aplicação do presente diploma](anexo/artigo-0024.md)
 
-[Artigo 25.º — Sanções](anexo/artigo-0025.md)
+[Artigo 25.º — Regime contra-ordenacional](anexo/artigo-0025.md)
 
 [Artigo 26.º — Destino do produto das coimas](anexo/artigo-0026.md)
 
@@ -80,6 +92,6 @@
 
 [Anexo II — Prescrições aplicáveis aos equipamentos de bordo](anexo-ii/anexo.md)
 
-[Anexo III — Mensagens electrónicas](anexo-iii/anexo.md)
+[Anexo III — Mensagens electrónicas e SafeSeaNet](anexo-iii/anexo.md)
 
 [Anexo IV](anexo-iv/anexo.md)
