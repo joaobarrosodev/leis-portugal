@@ -6,7 +6,7 @@
 
 [Artigo 2.º — Prescrição de medicamentos](artigo-0002.md)
 
-[Artigo 3.º — Dispensa de medicamento](artigo-0003.md)
+[Artigo 3.º — Dispensa de medicamentos](artigo-0003.md)
 
 [Artigo 4.º — Avaliação sistemática dos medicamentos sujeitos a comparticipação](artigo-0004.md)
 
