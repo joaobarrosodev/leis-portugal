@@ -9,3 +9,5 @@
 4 - Por acordo escrito das partes, poderá o prazo da decisão ser prorrogado até ao dobro da sua duração inicial.
 
 5 - Os árbitros que injustificadamente obstarem a que a decisão seja proferida dentro do prazo fixado respondem pelos danos causados.
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 63/2011 - Diário da República n.º 238/2011, Série I de 2011-12-14](https://diariodarepublica.pt/dr/detalhe/lei/63-2011-145578), em vigor a partir de 2012-03-13

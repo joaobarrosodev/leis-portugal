@@ -5,3 +5,5 @@
 2 - Não sendo possível a designação do presidente nos termos do número anterior, caberá a escolha ao presidente do tribunal da relação.
 
 3 - Compete ao presidente do tribunal arbitral preparar o processo, dirigir a instrução, conduzir os trabalhos das audiências e ordenar os debates, salvo convenção em contrário.
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 63/2011 - Diário da República n.º 238/2011, Série I de 2011-12-14](https://diariodarepublica.pt/dr/detalhe/lei/63-2011-145578), em vigor a partir de 2012-03-13

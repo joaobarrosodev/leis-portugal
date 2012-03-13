@@ -17,3 +17,5 @@ Artigo 814.º
 1 - São fundamentos de oposição à execução baseada em sentença arbitral não só os previstos no artigo anterior mas também aqueles em que pode basear-se a anulação judicial da mesma decisão.
 
 2 - O tribunal indeferirá oficiosamente o pedido de execução quando reconhecer que o litígio não podia ser cometido à decisão por árbitros, quer por estar submetido, por lei especial, exclusivamente a tribunal judicial ou a arbitragem necessária, quer por o direito litigioso não ser disponível pelo seu titular.
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 63/2011 - Diário da República n.º 238/2011, Série I de 2011-12-14](https://diariodarepublica.pt/dr/detalhe/lei/63-2011-145578), em vigor a partir de 2012-03-13

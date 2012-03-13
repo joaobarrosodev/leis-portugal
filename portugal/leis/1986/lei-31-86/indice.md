@@ -16,6 +16,8 @@
 
 ### Capítulo II — Dos árbitros e do tribunal arbitral
 
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 63/2011 - Diário da República n.º 238/2011, Série I de 2011-12-14](https://diariodarepublica.pt/dr/detalhe/lei/63-2011-145578), em vigor a partir de 2012-03-13
+
 [Artigo 6.º — (Composição do tribunal)](artigo-0006.md)
 
 [Artigo 7.º — (Designação dos árbitros)](artigo-0007.md)
@@ -36,6 +38,8 @@
 
 ### Capítulo III — Do funcionamento da arbitragem
 
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 63/2011 - Diário da República n.º 238/2011, Série I de 2011-12-14](https://diariodarepublica.pt/dr/detalhe/lei/63-2011-145578), em vigor a partir de 2012-03-13
+
 [Artigo 15.º — (Regras de processo)](artigo-0015.md)
 
 [Artigo 16.º — (Princípios fundamentais a observar no processo)](artigo-0016.md)
@@ -45,6 +49,8 @@
 [Artigo 18.º — (Provas)](artigo-0018.md)
 
 ### Capítulo IV — Da decisão arbitral
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 63/2011 - Diário da República n.º 238/2011, Série I de 2011-12-14](https://diariodarepublica.pt/dr/detalhe/lei/63-2011-145578), em vigor a partir de 2012-03-13
 
 [Artigo 19.º — (Prazo para a decisão)](artigo-0019.md)
 
@@ -64,6 +70,8 @@
 
 ### Capítulo V — Impugnação da decisão arbitral
 
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 63/2011 - Diário da República n.º 238/2011, Série I de 2011-12-14](https://diariodarepublica.pt/dr/detalhe/lei/63-2011-145578), em vigor a partir de 2012-03-13
+
 [Artigo 27.º — (Anulação da decisão)](artigo-0027.md)
 
 [Artigo 28.º — (Direito de requerer a anulação; prazo)](artigo-0028.md)
@@ -72,11 +80,15 @@
 
 ### Capítulo VI — Execução da decisão arbitral
 
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 63/2011 - Diário da República n.º 238/2011, Série I de 2011-12-14](https://diariodarepublica.pt/dr/detalhe/lei/63-2011-145578), em vigor a partir de 2012-03-13
+
 [Artigo 30.º — (Execução da decisão)](artigo-0030.md)
 
 [Artigo 31.º — (Oposição à execução)](artigo-0031.md)
 
 ### Capítulo VII — Da arbitragem internacional
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 63/2011 - Diário da República n.º 238/2011, Série I de 2011-12-14](https://diariodarepublica.pt/dr/detalhe/lei/63-2011-145578), em vigor a partir de 2012-03-13
 
 [Artigo 32.º — (Conceito de arbitragem internacional)](artigo-0032.md)
 
@@ -87,6 +99,8 @@
 [Artigo 35.º — (Composição amigável)](artigo-0035.md)
 
 ### Capítulo VIII — Disposições finais
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 63/2011 - Diário da República n.º 238/2011, Série I de 2011-12-14](https://diariodarepublica.pt/dr/detalhe/lei/63-2011-145578), em vigor a partir de 2012-03-13
 
 [Artigo 36.º — (Alterações ao Código de Processo Civil)](artigo-0036.md)
 

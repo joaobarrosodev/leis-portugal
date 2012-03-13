@@ -7,3 +7,5 @@
 3 - A incompetência do tribunal arbitral só pode ser arguida até à apresentação da defesa quanto ao fundo da causa, ou juntamente com esta.
 
 4 - A decisão pela qual o tribunal arbitral se declara competente só pode ser apreciada pelo tribunal judicial depois de proferida a decisão sobre o fundo da causa e pelos meios especificados nos artigos 27.º e 21.º
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 63/2011 - Diário da República n.º 238/2011, Série I de 2011-12-14](https://diariodarepublica.pt/dr/detalhe/lei/63-2011-145578), em vigor a partir de 2012-03-13

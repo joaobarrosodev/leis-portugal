@@ -15,3 +15,5 @@ e) Ter o tribunal conhecido de questões de que não podia tomar conhecimento, o
 2 - O fundamento de anulação previsto na alínea b) do número anterior não pode ser invocado pela parte que dele teve conhecimento no decurso da arbitragem e que, podendo fazê-lo, não o alegou oportunamente.
 
 3 - Se da sentença arbitral couber recurso e ele for interposto, a anulabilidade só poderá ser apreciada no âmbito desse recurso.
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 63/2011 - Diário da República n.º 238/2011, Série I de 2011-12-14](https://diariodarepublica.pt/dr/detalhe/lei/63-2011-145578), em vigor a partir de 2012-03-13

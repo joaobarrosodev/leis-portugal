@@ -21,3 +21,5 @@ g) A indicação dos árbitros que não puderem ou não quiserem assinar.
 3 - A decisão deve ser fundamentada.
 
 4 - Da decisão constará a fixação e repartição pelas partes dos encargos resultantes do processo.
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 63/2011 - Diário da República n.º 238/2011, Série I de 2011-12-14](https://diariodarepublica.pt/dr/detalhe/lei/63-2011-145578), em vigor a partir de 2012-03-13
