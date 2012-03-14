@@ -145,3 +145,5 @@ uuu) «Toiça» a parte da árvore que permanece agarrada ao solo após o abate;
 vvv) «Varas ou polas» os rebentos de toiça ou raiz explorados no regime de talhadia;
 
 xxx) «Zona de protecção», para efeitos das intervenções em arvoredo de interesse público, como a área correspondente à projecção vertical da copa dos exemplares classificados multiplicada pelo factor de 1,5, sempre que não seja definida outra para o efeito.
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14

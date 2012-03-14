@@ -17,3 +17,5 @@ c) Os espaços florestais, não incluídos no regime florestal total ou parcial,
 3 - Os terrenos referidos na alínea c) do número anterior mantêm a submissão ao regime florestal durante o período de tempo estabelecido no âmbito dos contratos entre o beneficiário e o Estado.
 
 4 - A submissão dos territórios previstos na alínea b) do n.º 2 não impede a sua submissão futura ao regime florestal parcial, caso se verifiquem condições de utilidade pública que o justifiquem.
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14

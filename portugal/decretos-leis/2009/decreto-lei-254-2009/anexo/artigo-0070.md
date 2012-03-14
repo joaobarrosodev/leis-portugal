@@ -9,3 +9,5 @@
 4 - As acções que passem pela utilização de recursos geológicos que se integrem no domínio privado ficam sujeitas a autorização da AFN depois de parecer prévio da Direcção-Geral de Energia e Geologia.
 
 5 - As acções respeitantes a recursos geológicos do domínio público seguem o regime constante da legislação específica, sem prejuízo da emissão do parecer da AFN, no âmbito das suas competências.
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14

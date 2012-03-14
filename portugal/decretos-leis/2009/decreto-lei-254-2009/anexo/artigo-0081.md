@@ -33,3 +33,5 @@ e) As decisões proferidas.
 6 - O fornecimento de informação por parte das diferentes entidades com competência no âmbito do presente Código e legislação especial é concretizado de forma desmaterializada, por meio de disponibilização de acesso aos respectivos sistemas de informação.
 
 7 - O ICNB, I. P., tem acesso ao SNIRF na partilha de informações que digam respeito às áreas classificadas.
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14

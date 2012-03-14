@@ -11,3 +11,5 @@ b) A declaração de impacte ambiental, quando esta seja exigível.
 3 - Nos casos de infra-estruturas públicas, nomeadamente rodoviárias, ferroviárias, portuárias, aeroportuárias, de abastecimento de água ou de saneamento sujeitas a avaliação de impacte ambiental, a declaração de impacte ambiental favorável ou condicionalmente favorável equivale ao reconhecimento da imprescindível utilidade pública da acção ou do relevante e sustentável interesse para a economia local dos empreendimentos.
 
 4 - As declarações de imprescindível utilidade pública têm a validade de cinco anos, renováveis por iguais períodos, a pedido dos interessados, se não se verificar a alteração dos pressupostos que lhes deram origem.
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14

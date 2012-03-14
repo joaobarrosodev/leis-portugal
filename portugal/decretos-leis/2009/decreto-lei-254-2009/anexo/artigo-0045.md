@@ -43,3 +43,5 @@ c) O estabelecimento de quaisquer novas actividades, designadamente agrícolas, 
 12 - Aos pequenos núcleos aplicam-se todos os condicionalismos respeitantes aos povoamentos.
 
 13 - Os procedimentos de autorização e comunicação prévia do corte ou arranque de sobreiros são determinados por portaria do membro do Governo responsável pela área das florestas.
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14

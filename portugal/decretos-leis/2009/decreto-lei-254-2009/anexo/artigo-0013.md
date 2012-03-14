@@ -17,3 +17,5 @@ d) Zonas de intervenção florestal, nos termos previstos em legislação própr
 4 - Os proprietários e produtores florestais ficam obrigados nas suas explorações florestais e agro-florestais à execução das operações silvícolas mínimas.
 
 5 - As operações silvícolas mínimas referidas no número anterior são determinadas por portaria do membro do Governo responsável pela área das florestas, tendo em conta o estabelecido nos PROF.
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14

@@ -9,3 +9,5 @@
 4 - A entidade promotora, por si ou por entidade terceira, fica obrigada a assegurar a gestão do projecto aprovado durante o tempo previsto no respectivo PGF, mesmo no caso de transmissão ou divisão da propriedade.
 
 5 - A AFN é responsável pela inscrição dos ónus previstos no presente artigo, nos respectivos registos matriciais.
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14

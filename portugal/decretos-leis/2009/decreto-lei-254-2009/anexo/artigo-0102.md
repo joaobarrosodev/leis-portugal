@@ -13,3 +13,5 @@
 6 - O auto de notícia levantado nos termos dos números anteriores faz fé em juízo sobre os factos presenciados pelo autuante, até prova em contrário.
 
 7 - O disposto no número anterior aplica-se aos elementos de prova obtidos através de aparelhos, instrumentos ou equipamentos utilizados nos termos legais.
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14

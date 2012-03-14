@@ -19,3 +19,5 @@ f) Da possibilidade de pagamento voluntário da coima pelo mínimo, do prazo e d
 3 - No mesmo prazo o arguido pode ainda requerer a suspensão da execução da sanção acessória.
 
 4 - O pagamento voluntário da coima não impede o arguido de apresentar a sua defesa, restrita à gravidade da infracção e à sanção acessória aplicável.
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14

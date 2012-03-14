@@ -39,3 +39,5 @@ c) Com qualquer idade, no caso de sobreiros afectados por incêndio, após verif
 6 - A poda de sobreiros e azinheiras carece de autorização da AFN, apenas sendo permitida quando visa melhorar as suas características produtivas.
 
 7 - Os procedimentos de autorização extraordinária de extracção de cortiça, bem como os de poda de sobreiro e azinheiras são determinados por portaria do membro do Governo responsável pela área das florestas.
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14

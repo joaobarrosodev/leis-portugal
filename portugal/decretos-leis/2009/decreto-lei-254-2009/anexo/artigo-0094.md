@@ -17,3 +17,5 @@ c) Ao cumprimento de deveres específicos previstos noutros diplomas legais.
 5 - Os encargos decorrentes da frequência de acções de formação são suportados pelo infractor.
 
 6 - A imposição do dever de frequência de acção de formação deve ter em conta a personalidade e as aptidões profissionais do infractor, não podendo prejudicar o exercício normal da sua actividade profissional, nem representar obrigações cujo cumprimento não lhe seja razoavelmente exigível.
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14

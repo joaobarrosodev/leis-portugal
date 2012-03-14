@@ -7,3 +7,5 @@ a) Terem sido percorridas por incêndio, sem prejuízo das restantes disposiçõ
 b) Terem sido realizados cortes ou arranques não autorizados;
 
 c) Ter ocorrido anormal mortalidade ou depreciação do arvoredo em consequência de acções ou intervenções por qualquer forma prejudiciais que determinaram a degradação das condições vegetativas ou sanitárias do povoamento.
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14

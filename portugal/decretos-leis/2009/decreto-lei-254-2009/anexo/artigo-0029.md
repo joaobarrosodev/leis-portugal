@@ -33,3 +33,5 @@ e) Matas de enquadramento a infra-estruturas especiais, designadamente de foment
 5 - Podem ser submetidos ao regime florestal total os espaços florestais incluídos no regime florestal parcial que reúnam as características previstas no n.º 2, mediante proposta conjunta do município em causa e da AFN, ou do ICNB, I. P., caso se encontrem inseridas em áreas protegidas, e ainda parecer favorável do Conselho Florestal Nacional.
 
 6 - Compete ao Estado promover o aumento sustentado da área submetida ao regime florestal total.
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14

@@ -11,3 +11,5 @@
 5 - A desafectação dos espaços florestais referidos na alínea c) do n.º 2 do artigo anterior opera-se com a cessação dos contratos entre os beneficiários e o Estado.
 
 6 - A AFN é responsável pelo registo matricial dos ónus decorrentes da submissão ao regime florestal.
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14

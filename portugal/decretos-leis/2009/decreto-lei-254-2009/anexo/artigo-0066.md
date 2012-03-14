@@ -13,3 +13,5 @@ b) Nas bermas de estradas ou caminhos onde se efectue a circulação automóvel;
 c) Em terrenos onde se exerçam actividades agrícolas em que sejam utilizados factores de produção baseados em químicos de síntese ou actividades pecuárias intensivas.
 
 4 - As espécies de plantas aromáticas, medicinais e condimentares para as quais se encontra permitida a colheita bem como as regras associadas a esta actividade são determinadas por regulamento conjunto da AFN e do ICNB, I. P., homologado pelos membros do Governo responsáveis pelas áreas das florestas e da conservação da natureza.
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14

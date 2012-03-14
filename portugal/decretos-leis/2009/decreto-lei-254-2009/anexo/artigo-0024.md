@@ -11,3 +11,5 @@
 5 - Nas áreas classificadas, a autorização referida nos n.os 1 e 3 carece de parecer do ICNB, I. P.
 
 6 - Os procedimentos de autorização para as acções de arborização e rearborização com recurso a espécies florestais de rápido crescimento exploradas em revoluções curtas, de acordo com o disposto nos PROF, são determinados por portaria do membro do Governo responsável pela área das florestas.
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14

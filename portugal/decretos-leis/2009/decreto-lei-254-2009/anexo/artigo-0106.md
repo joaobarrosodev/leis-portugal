@@ -23,3 +23,5 @@ c) Mediante carta simples expedida para o domicílio ou sede do notificando.
 8 - Quando a notificação seja efectuada por telefax ou via correio electrónico, presume-se que foi feita na data da emissão, servindo de prova, respectivamente, a cópia do aviso onde conste a menção de que a mensagem foi enviada com sucesso, bem como a data, hora e número de telefax do receptor ou o extracto da mensagem efectuada, o qual é junto aos autos.
 
 9 - As notificações efectuadas por simples carta registada presumem-se feitas no 3.º dia posterior ao do registo ou no 1.º dia útil seguinte a esse, quando esse dia não seja útil.
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14

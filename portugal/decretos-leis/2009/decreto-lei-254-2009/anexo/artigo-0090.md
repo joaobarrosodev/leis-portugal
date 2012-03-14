@@ -23,3 +23,5 @@ b) Se praticadas por pessoas colectivas, de (euro) 60 000 a (euro) 500 000.
 5 - A prática das contra-ordenações previstas no artigo 86.º, sob a forma de tentativa ou de modo negligente, é punível, sendo os limites referidos nos números anteriores reduzidos para metade.
 
 6 - Em caso de reincidência, os limites mínimo e máximo da coima são elevados em um terço do respectivo valor.
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14

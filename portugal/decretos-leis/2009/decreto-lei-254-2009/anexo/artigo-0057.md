@@ -9,3 +9,5 @@
 4 - Os proprietários e produtores florestais estão obrigados a comunicar às entidades competentes a incidência de focos anormais de pragas, doenças e invasoras lenhosas ou o surgimento de organismos classificados de quarentena de acordo com a legislação especial aplicável.
 
 5 - A protecção fitossanitária e a defesa contra agentes bióticos prejudiciais são objecto de legislação específica.
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14

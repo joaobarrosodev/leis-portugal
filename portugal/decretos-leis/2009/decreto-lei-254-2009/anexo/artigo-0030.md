@@ -27,3 +27,5 @@ e) Matas em espaços de protecção a instalações de segurança.
 4 - O regime florestal parcial compreende todos os terrenos baldios, quando preenchidas as condições previstas no n.º 2.
 
 5 - Podem ser incluídas no regime florestal parcial as propriedades florestais detidas por municípios, institutos públicos e empresas do sector empresarial do Estado cujas características o aconselhem, mediante proposta conjunta da respectiva gestora e da AFN e parecer favorável do Conselho Florestal Nacional.
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14

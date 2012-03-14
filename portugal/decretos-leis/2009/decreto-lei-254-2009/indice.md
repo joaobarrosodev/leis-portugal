@@ -18,15 +18,23 @@
 
 [Artigo 8.º — Entrada em vigor](artigo-0008.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — CÓDIGO FLORESTAL
 
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14
+
 ## Título I — Disposições gerais
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14
 
 [Artigo 1.º — Objecto](anexo/artigo-0001.md)
 
 [Artigo 2.º — Definições](anexo/artigo-0002.md)
 
 ## Título II — Política florestal
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14
 
 [Artigo 3.º — Política florestal nacional](anexo/artigo-0003.md)
 
@@ -40,6 +48,8 @@
 
 ## Título III — Planeamento florestal
 
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14
+
 [Artigo 8.º — Instrumentos de planeamento florestal](anexo/artigo-0008.md)
 
 [Artigo 9.º — Planeamento florestal](anexo/artigo-0009.md)
@@ -50,7 +60,11 @@
 
 ## Título IV — Gestão dos espaços florestais
 
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14
+
 ### Capítulo I — Gestão florestal
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14
 
 [Artigo 12.º — Enquadramento da gestão florestal](anexo/artigo-0012.md)
 
@@ -62,6 +76,8 @@
 
 ### Capítulo II — Operações em espaços florestais
 
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14
+
 [Artigo 16.º — Instrumentos de operação dos espaços florestais](anexo/artigo-0016.md)
 
 [Artigo 17.º — Autorização e comunicação de cortes](anexo/artigo-0017.md)
@@ -71,6 +87,8 @@
 [Artigo 19.º — Inventário florestal](anexo/artigo-0019.md)
 
 ### Capítulo III — Ordenamento dos espaços florestais percorridos por incêndios
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14
 
 [Artigo 20.º — Espaços florestais percorridos por incêndios](anexo/artigo-0020.md)
 
@@ -82,13 +100,19 @@
 
 ### Capítulo IV — Espécies florestais de rápido crescimento
 
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14
+
 [Artigo 24.º — Arborização e rearborização com espécies de rápido crescimento](anexo/artigo-0024.md)
 
 ### Capítulo V — Zonas de intervenção florestal
 
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14
+
 [Artigo 25.º — Noção de zonas de intervenção florestal](anexo/artigo-0025.md)
 
 ## Título V — Regime florestal
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14
 
 [Artigo 26.º — Conceito do regime florestal](anexo/artigo-0026.md)
 
@@ -118,7 +142,11 @@
 
 ## Título VI — Protecção do património silvícola
 
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14
+
 ### Capítulo I — Arvoredo de interesse público
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14
 
 [Artigo 40.º — Classificação do arvoredo de interesse público](anexo/artigo-0040.md)
 
@@ -128,7 +156,11 @@
 
 ### Capítulo II — Protecção de espécies indígenas
 
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14
+
 #### Secção I — Protecção do sobreiro e da azinheira
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14
 
 [Artigo 43.º — Salvaguarda dos povoamentos de sobreiro e azinheira](anexo/artigo-0043.md)
 
@@ -154,17 +186,25 @@
 
 #### Secção II — Protecção de outras espécies florestais indígenas
 
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14
+
 [Artigo 54.º — Objectivo da protecção de outras espécies florestais indígenas](anexo/artigo-0054.md)
 
 ### Capítulo III — Protecção do património cultural
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14
 
 [Artigo 55.º — Termos em que se efectua a protecção do património cultural nos espaços florestais](anexo/artigo-0055.md)
 
 ### Capítulo IV — Protecção de dunas e de perímetros de rega
 
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14
+
 [Artigo 56.º — Instalação de cortinas de abrigo](anexo/artigo-0056.md)
 
 ### Capítulo V — Defesa da floresta contra agentes bióticos e abióticos
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14
 
 [Artigo 57.º — Protecção contra agentes bióticos](anexo/artigo-0057.md)
 
@@ -172,7 +212,13 @@
 
 ## Título VII — Valorização dos recursos florestais
 
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14
+
+[Artigo 59.º — Instrumentos de valorização dos recursos florestais](anexo/artigo-0059.md)
+
 ### Capítulo I — Caça e pesca em águas interiores, silvopastorícia e agricultura
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14
 
 [Artigo 60.º — Caça e pesca em águas interiores](anexo/artigo-0060.md)
 
@@ -181,6 +227,8 @@
 [Artigo 62.º — Integração da agricultura nos espaços florestais](anexo/artigo-0062.md)
 
 ### Capítulo II — Outros recursos silvestres
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14
 
 [Artigo 63.º — Pinheiro-manso e colheita de pinha](anexo/artigo-0063.md)
 
@@ -196,11 +244,15 @@
 
 ### Capítulo III — Recreio e lazer nos espaços florestais
 
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14
+
 [Artigo 69.º — Equipamentos florestais de recreio](anexo/artigo-0069.md)
 
 [Artigo 70.º — Outras actividades em espaço florestal](anexo/artigo-0070.md)
 
 ## Título VIII — Instrumentos de fomento da política florestal
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14
 
 [Artigo 71.º — Instrumentos de fomento](anexo/artigo-0071.md)
 
@@ -218,15 +270,21 @@
 
 ## Título IX — Técnicos e entidades credenciadas
 
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14
+
 [Artigo 78.º — Técnicos](anexo/artigo-0078.md)
 
 [Artigo 79.º — Credenciação](anexo/artigo-0079.md)
 
 ## Título X — Órgãos de consulta
 
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14
+
 [Artigo 80.º — Órgãos consultivos](anexo/artigo-0080.md)
 
 ## Título XI — Sistema de informação florestal
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14
 
 [Artigo 81.º — Sistema Nacional de Informação dos Recursos Florestais](anexo/artigo-0081.md)
 
@@ -234,9 +292,15 @@
 
 ## Título XII — Contra-ordenações florestais e processo
 
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14
+
 ### Capítulo I — Da contra-ordenação
 
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14
+
 #### Secção I — Das contra-ordenações florestais
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14
 
 [Artigo 83.º — Âmbito](anexo/artigo-0083.md)
 
@@ -248,23 +312,33 @@
 
 #### Secção II — Da responsabilidade
 
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14
+
 [Artigo 87.º — Responsabilidade por actuação em nome de outrem](anexo/artigo-0087.md)
 
 [Artigo 88.º — Responsabilidade das pessoas colectivas e equiparadas](anexo/artigo-0088.md)
 
 #### Secção III — Direito de acesso
 
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14
+
 [Artigo 89.º — Direito de acesso de autoridades administrativas](anexo/artigo-0089.md)
 
 ### Capítulo II — Das coimas e das sanções acessórias
 
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14
+
 #### Secção I — Coimas
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14
 
 [Artigo 90.º — Montantes das coimas](anexo/artigo-0090.md)
 
 [Artigo 91.º — Concurso de infracções](anexo/artigo-0091.md)
 
 #### Secção II — Sanções acessórias
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14
 
 [Artigo 92.º — Enumeração das sanções acessórias](anexo/artigo-0092.md)
 
@@ -276,11 +350,17 @@
 
 #### Secção III — Da prescrição
 
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14
+
 [Artigo 96.º — Prescrição](anexo/artigo-0096.md)
 
 ### Capítulo III — Das entidades competentes, das medidas cautelares e do processo
 
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14
+
 #### Secção I — Das entidades competentes
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14
 
 [Artigo 97.º — Fiscalização](anexo/artigo-0097.md)
 
@@ -292,9 +372,13 @@
 
 #### Secção II — Das medidas cautelares
 
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14
+
 [Artigo 101.º — Medidas cautelares](anexo/artigo-0101.md)
 
 #### Secção III — Do processo
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14
 
 [Artigo 102.º — Auto de notícia](anexo/artigo-0102.md)
 
@@ -312,9 +396,13 @@
 
 #### Secção IV — Registo individual
 
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14
+
 [Artigo 109.º — Registo individual do arguido](anexo/artigo-0109.md)
 
 ## Título XIII — Disposições transitórias e finais
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14
 
 [Artigo 110.º — Taxas](anexo/artigo-0110.md)
 

@@ -17,3 +17,5 @@ e) A utilização e consumo de biomassa florestal para fins energéticos;
 f) A certificação da gestão florestal sustentável.
 
 3 - O Orçamento do Estado pode, no desenvolvimento dos números anteriores e nos termos da lei, concretizar anualmente os benefícios fiscais adequados ao sector florestal, para além do estabelecido na legislação florestal aplicável.
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14

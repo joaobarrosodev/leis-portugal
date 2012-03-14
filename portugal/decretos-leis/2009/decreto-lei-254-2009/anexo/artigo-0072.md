@@ -9,3 +9,5 @@
 4 - As políticas de fitossanidade, bem como as medidas de controlo e intervenção são da responsabilidade da entidade que assume as competências de autoridade fitossanitária nacional.
 
 5 - Compete à Rede Florestal - Experimentação e Formação Florestais, garantir o sistema de abastecimento de material florestal de reprodução de qualidade e adaptado às condições edafoclimáticas nacionais, salvaguardar a valorização do património genético, a recolha, conservação, ensaio, preparação, certificação e distribuição de sementes, bem como a formação avançada no âmbito da protecção contra agentes bióticos e abióticos.
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14

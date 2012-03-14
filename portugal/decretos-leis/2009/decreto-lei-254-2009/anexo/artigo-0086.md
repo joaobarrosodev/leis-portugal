@@ -99,3 +99,5 @@ h) A realização das acções, em infracção ao disposto no n.º 7 do artigo 4
 i) O desrespeito pelas condições e operações de rearborização determinadas pela AFN, em infracção ao disposto no n.º 8 do artigo 45.º;
 
 j) As alterações do uso do solo e de composição dos espaços florestais em áreas ocupadas por povoamento de sobreiro ou azinheira, em infracção ao disposto no artigo 47.º
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14

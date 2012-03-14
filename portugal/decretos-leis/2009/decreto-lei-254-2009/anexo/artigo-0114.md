@@ -9,3 +9,5 @@
 4 - Com excepção das autorizações previstas nos artigos 45.º e 52.º, a falta de emissão de autorização no prazo previsto no n.º 1 equivale ao deferimento tácito do pedido.
 
 5 - Os prazos previstos no presente artigo são improrrogáveis.
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14

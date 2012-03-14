@@ -31,3 +31,5 @@ a) Os magistrados judiciais e do Ministério Público para fins de investigaçã
 b) As entidades que, nos termos da lei processual penal, recebam delegação para a prática de actos de inquérito ou instrução;
 
 c) As entidades oficiais para a prossecução de fins públicos a seu cargo.
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 12/2012 - Diário da República n.º 52/2012, Série I de 2012-03-13](https://diariodarepublica.pt/dr/detalhe/lei/12-2012-553442), em vigor a partir de 2012-03-14
