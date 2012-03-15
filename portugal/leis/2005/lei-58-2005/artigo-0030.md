@@ -62,10 +62,14 @@ d) A injecção de gás natural ou de GPL para fins de armazenamento noutras fun
 
 e) A construção, obras de engenharia civil em geral e actividades semelhantes, à superfície ou subterrâneas, que entrem em contacto com águas subterrâneas, podendo, para estes fins, determinar-se que essas actividades devem ser consideradas como tendo sido autorizadas, na condição de se realizarem segundo regras gerais obrigatórias relativamente a essas actividades;
 
-f) Descargas de pequenas quantidades de substâncias com objectivos científicos, para caracterização, protecção ou reparação de massas de água, limitadas ao volume estritamente necessário para os fins em causa.
+f) Descargas de pequenas quantidades de substâncias com objectivos científicos, para caracterização, protecção ou reparação de massas de água, limitadas ao volume estritamente necessário para os fins em causa;
+
+g) A injeção de fluxos de dióxido de carbono para efeitos de armazenamento em formações geológicas que, por razões naturais, são permanentemente inadequadas para outros fins, desde que tal injeção seja efetuada nos termos previstos no regime jurídico relativo ao armazenamento geológico de dióxido de carbono, ou excluída do seu âmbito, por força do n.º 3 do artigo 2.º do respetivo diploma.
 
 5 - As medidas previstas no n.º 3 são acompanhadas pelas providências necessárias para se não aumentar a poluição das águas marinhas e delas não pode resultar directa ou indirectamente o aumento da poluição das águas superficiais, salvo se a omissão de tais medidas causar o aumento da poluição ambiental no seu todo.
 
 6 - Os planos de gestão de bacia hidrográfica integram outras medidas suplementares para conseguir uma maior protecção ou uma melhoria adicional das águas abrangidas pela presente lei sempre que tal seja necessário para o cumprimento de acordos internacionais relevantes.
 
 7 - São publicados os actos legislativos necessários para que possam ser adoptados nos planos de gestão da bacia hidrográfica os programas de medidas previstas neste preceito, devendo as medidas novas ou revistas incluídas na revisão dos planos estar plenamente operacionais no prazo máximo de três anos a partir da sua adopção.
+
+> Alterado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 60/2012 - Diário da República n.º 53/2012, Série I de 2012-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-2012-553447), em vigor a partir de 2012-03-15
