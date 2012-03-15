@@ -90,6 +90,8 @@
 
 [Artigo 38.º — Norma revogatória](artigo-0038.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Categorias de actividades referidas na alínea h) do artigo 2.º](anexo-i/anexo.md)
 
 [Anexo II — Lista indicativa das principais substâncias poluentes a considerar para a fixação dos valores limite de emissão, prevista no n.º 3 do artigo 6.º](anexo-ii/anexo.md)

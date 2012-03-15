@@ -108,7 +108,7 @@ e) Não metais, óxidos metálicos ou outros compostos inorgânicos, como carbon
 
 5.4 - Aterros de resíduos urbanos ou de outros resíduos não perigosos, com excepção dos aterros de resíduos inertes, que recebam mais 10 t por dia ou com uma capacidade total superior a 25 000 t.
 
-6 - Outras actividades:
+6 - Outras atividades:
 
 6.1 - Instalações industriais de fabrico de:
 
@@ -144,6 +144,8 @@ c) 750 porcas reprodutoras;
 
 6.7 - Instalações de tratamento de superfície de matérias, objectos ou produtos, que utilizem solventes orgânicos, nomeadamente para operações de apresto, impressão, revestimento, desengorduramento, impermeabilização, colagem, pintura, limpeza ou impregnação, com uma capacidade de consumo superior a 150 kg de solventes por hora ou a 200 t por ano;
 
-6.8 - Instalações para a produção de carbono (carvões minerais) ou electrografite por combustão ou grafitação.
+6.8 - Instalações para a produção de carbono (carvões minerais) ou electrografite por combustão ou grafitação;
 
-> Nota: [Anexo I, Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546) O presente decreto-lei encontra-se revogado pelo Decreto-Lei n.º 127/2013, de 30 de agosto, com exceção do presente anexo, nos termos do n.º 3 do artigo 117.º, deste.
+6.9 - Captura de fluxos de CO (índice 2) provenientes de instalações abrangidas pelo presente decreto-lei, para efeitos de armazenamento geológico nos termos do regime jurídico relativo ao armazenamento geológico de dióxido de carbono.
+
+> Alterado pelo/a Artigo 50.º do/a [Decreto-Lei n.º 60/2012 - Diário da República n.º 53/2012, Série I de 2012-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-2012-553447), em vigor a partir de 2012-03-15
