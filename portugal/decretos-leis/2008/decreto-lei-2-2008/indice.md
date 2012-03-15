@@ -48,7 +48,7 @@
 
 [Artigo 19.º — Competências do organismo de certificação](artigo-0019.md)
 
-[Artigo 20.º — Órgãos de gestão e acompanhamento do PRRN](artigo-0020.md)
+[Artigo 20.º — Órgão de gestão e gestor do PRRN](artigo-0020.md)
 
 [Artigo 21.º — Rede rural nacional](artigo-0021.md)
 
