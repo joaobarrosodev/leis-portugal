@@ -42,10 +42,12 @@ q) Exercer as demais competências que, nos termos da lei, lhe sejam atribuídas
 
 5 - A deliberação do conselho de administração referida no número anterior deve estabelecer o modo de funcionamento da comissão executiva.
 
-6 - O conselho de administração ou a comissão executiva, caso esta exista, pode também delegar em qualquer trabalhador da empresa os poderes previstos na alínea i) do n.º 2, sendo a prova desta delegação feita por simples credencial assinada por quem, nos termos deste estatuto, tem competência para obrigar a empresa e sendo estas assinaturas autenticadas com o respectivo selo branco.
+6 - O conselho de administração ou a comissão executiva, caso esta exista, pode também delegar em qualquer trabalhador da empresa os poderes previstos na alínea h) do n.º 2, sendo a prova desta delegação feita por simples credencial assinada por quem, nos termos deste estatuto, tem competência para obrigar a empresa e sendo estas assinaturas autenticadas com o respetivo selo branco.
 
 7 - Sem prejuízo de outras restrições decorrentes da lei, constituem competência reservada do conselho de administração, não podendo ser objecto de delegação, as matérias sujeitas a autorização ou aprovação tutelar.
 
 8 - A delegação prevista nos n.os 3 a 5 não exclui a competência do conselho de administração de deliberar sobre os mesmos assuntos.
 
 9 - Os outros administradores são responsáveis, nos termos da lei, pela vigilância geral da actuação do administrador ou da comissão executiva e pelos prejuízos causados por actos e omissões destes, quando, tendo conhecimento de tais actos ou omissões ou do propósito de os praticar, não provoquem a intervenção do conselho para tomar as medidas adequadas.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 59/2012 - Diário da República n.º 53/2012, Série I de 2012-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2012-553461), em vigor a partir de 2012-03-15

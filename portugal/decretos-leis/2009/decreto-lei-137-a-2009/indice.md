@@ -36,6 +36,8 @@
 
 [Artigo 17.º — Entrada em vigor](artigo-0017.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se refere o artigo 3.º)](anexo-i/anexo.md)
 
 ### Capítulo I — Denominação, sede e objecto

@@ -16,7 +16,7 @@ e) Deliberar a contratação da prestação de serviços de peritos que coadjuve
 
 f) Manter o conselho de administração informado sobre os resultados das verificações e dos exames a que proceda;
 
-g) Dar parecer sobre a subscrição de participações sociais em sociedades ou sobre alterações do capital social ou nas participadas da CP, E. P. E.;
+g) Dar parecer sobre a subscrição de participações sociais em sociedades ou sobre alterações do capital social nas participadas da CP, E. P. E.;
 
 h) Dar parecer sobre a aquisição, alienação ou oneração de bens imóveis, não previstos nos orçamentos aprovados;
 
@@ -39,3 +39,5 @@ d) Registar por escrito todas as verificações, fiscalizações, denúncias rec
 e) Participar ao presidente do conselho fiscal os factos de que tenham conhecimento e que sejam reveladores de dificuldades na prossecução do objecto social.
 
 4 - Compete, em especial, ao presidente do conselho fiscal participar ao presidente do conselho de administração, bem como à tutela, os factos de que tenham conhecimento e que considere reveladores de grave dificuldade na prossecução do objecto social.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 59/2012 - Diário da República n.º 53/2012, Série I de 2012-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2012-553461), em vigor a partir de 2012-03-15
