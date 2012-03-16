@@ -43,3 +43,5 @@ c) Tosse convulsa - o afastamento deve manter-se durante um período mínimo de 
 d) Infecções meningocócicas - meningite e sepsis - o afastamento deve manter-se até à apresentação de declaração médica comprovativa do início da quimioprofilaxia adequada.
 
 3 - A ocorrência de qualquer outra doença transmissível além das mencionadas nos números anteriores pode determinar o afastamento obrigatório dos atingidos ou dos «contactos», sendo a sua duração fixada pelo delegado de saúde de ilha, com base na legislação sanitária em vigor, em instruções emanadas pela direcção regional competente em matéria de saúde ou em recomendações da Organização Mundial de Saúde.
+
+> Revogado pelo/a Artigo 18.º do/a [Decreto Legislativo Regional n.º 8/2012/A - Diário da República n.º 55/2012, Série I de 2012-03-16](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/8-2012-553581), em vigor a partir de 2012-03-16
