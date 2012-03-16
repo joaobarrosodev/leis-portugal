@@ -15,3 +15,5 @@ O facto de o regime agora instituído não se aplicar aos funcionários resident
 Nestes termos:
 
 A Assembleia Legislativa Regional da Madeira, ao abrigo do disposto na alínea a) do n.º 1 do artigo 229.º da Constituição da República, decreta o seguinte:
+
+> Revogado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 1/2012/M - Diário da República n.º 54/2012, Série I de 2012-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/1-2012-553469), em vigor a partir de 2012-03-16, produz efeitos a partir de 2012-02-01

@@ -8,4 +8,4 @@
 
 4 - Os montantes do subsídio de insularidade serão afixados anualmente pelo Governo Regional.
 
-> Nota: [Artigo 74.º, Decreto Legislativo Regional n.º 2/2025/M - Diário da República n.º 125/2025, Série I de 2025-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2025-923290710) Para efeitos do disposto no n.º 4 do presente artigo, a partir de 3 de de julho de 2025 e com efeitos a 1 de janeiro de 2025, o subsídio de insularidade dos trabalhadores da administração pública da Região Autónoma da Madeira a exercer funções na ilha da Madeira é atualizado para o valor do Indexante dos Apoios Sociais definido para 2025, acrescido da taxa de referência do sobrecusto da insularidade fixada em 30 %.
+> Revogado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 1/2012/M - Diário da República n.º 54/2012, Série I de 2012-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/1-2012-553469), em vigor a partir de 2012-03-16, produz efeitos a partir de 2012-02-01
