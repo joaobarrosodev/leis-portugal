@@ -2748,9 +2748,13 @@ e) 0,0002 % noutros produtos não destinados a serem removidos e em produtos de 
 
 (*) Têm um asterisco na presente lista as denominações que estão em conformidade com o Computer Printout 1975 International Nonproprietary Names (INN) for Pharmaceutical Products Lists 1-33 of Proposed INN, publicado pela Organização Mundial de Saúde, Genebra, Agosto de 1975.
 
+1372 - 2-Aminofenol (o-Aminophenol; CI 76520) e seus sais (número CAS 95-55-6/67845-79-8/51-19-4; número CE 202-431-1/267-335-4)
+
 (1) Para o ingrediente específico, v. o número de ordem 364.
 
 (2) Para o ingrediente específico, v. o número de ordem 413.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 63/2012 - Diário da República n.º 54/2012, Série I de 2012-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2012-553470), em vigor a partir de 2012-03-16
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 113/2010 - Diário da República n.º 205/2010, Série I de 2010-10-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2010-308098), em vigor a partir de 2011-02-15
 
