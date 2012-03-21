@@ -8,12 +8,12 @@
 
 4 - Sem prejuízo do disposto no artigo seguinte, não é permitida a utilização em áreas de baldio de direitos ao pagamento que resultem de transferências de direitos ao pagamento cuja atribuição inicial seja originária de áreas não inseridas em baldio.
 
-5 - Os agricultores cujo número de hectares elegíveis da exploração sejam inferiores a 50 % do número de direitos ao pagamento atribuídos no primeiro ano de integração no RPU, depois de deduzidos os hectares correspondentes às parcelas de espaço agro-florestal não arborizado com aproveitamento forrageiro, podem ainda utilizar os seus direitos nessas parcelas desde que se verifiquem as seguintes condições:
-
-a) As parcelas tenham sido declaradas no período de referência como parcelas elegíveis de superfície forrageira, que deram origem à atribuição de direitos ao pagamento no primeiro ano de integração no RPU;
-
-b) As parcelas tenham sido declaradas como superfície forrageira temporária, pastagem permanente ou pastagem pobre nos pedidos de 2005 a 2007.
+5 - (Revogado.)
 
 6 - Sem prejuízo do disposto no n.º 3 do artigo 13.º do Regulamento (CE) n.º 1120/2009, o agricultor cuja exploração agrícola esteja localizada nas freguesias e concelhos definidos no anexo i ao presente diploma não pode transferir ou utilizar fora dessa região o número de direitos correspondentes ao número de hectares declarados para efeitos de pagamento único na mesma região.
+
+7 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 62/2012 - Diário da República n.º 57/2012, Série I de 2012-03-20](https://diariodarepublica.pt/dr/detalhe/portaria/62-2012-553641), em vigor a partir de 2012-03-21.
 
 > Alterado pelo/a [Portaria n.º 1229/2010 - Diário da República n.º 235/2010, Série I de 2010-12-06](https://diariodarepublica.pt/dr/detalhe/portaria/1229-2010-306658), em vigor a partir de 2010-12-07.

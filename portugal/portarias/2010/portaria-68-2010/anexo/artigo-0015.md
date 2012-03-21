@@ -1,7 +1,9 @@
 ###### Artigo 15.º — Pedido de transferência de direitos
 
-1 - Os agricultores que pretendam transferir direitos ao pagamento podem fazê-lo em qualquer altura do ano civil, mas devem comunicar a sua intenção ao IFAP, I. P., a partir de 1 de Dezembro e até seis semanas antes do final do período de apresentação do pedido único, através dos formulários disponíveis no sítio da Internet do IFAP, I. P., em www.ifap.pt.
+1 - A transferência definitiva ou temporária de direitos pode ser efetuada a qualquer altura do ano, sendo comunicada ao IFAP, I. P., pelo cedente e confirmada pelo cessionário, através da submissão de formulários eletrónicos próprios, ficando a respetiva produção de efeitos dependente da verificação dos requisitos legais aplicáveis.
 
-2 - Caso não seja apresentada qualquer objecção à transferência de direitos ao pagamento por parte do IFAP esta torna-se efectiva seis semanas após a sua comunicação.
+2 - A comunicação referida no número anterior efetua-se no período fixado nos termos do artigo 17.º do Regulamento Geral de Procedimentos de Acesso às Ajudas e aos Pagamentos a efetuar pelo IFAP, I. P., aprovado pela Portaria n.º 86/2011, de 25 de fevereiro.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 62/2012 - Diário da República n.º 57/2012, Série I de 2012-03-20](https://diariodarepublica.pt/dr/detalhe/portaria/62-2012-553641), em vigor a partir de 2012-03-21.
 
 > Alterado pelo/a [Portaria n.º 1229/2010 - Diário da República n.º 235/2010, Série I de 2010-12-06](https://diariodarepublica.pt/dr/detalhe/portaria/1229-2010-306658), em vigor a partir de 2010-12-07.

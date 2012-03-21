@@ -12,4 +12,8 @@ c) Sejam candidatos à atribuição de direitos no âmbito da reserva nacional;
 
 d) Tenham beneficiado do prémio ao arranque da vinha e que sejam candidatos ao regime de pagamento único.
 
+e) Sejam candidatos ao regime de pagamento único a título dos regimes de apoio direto a integrar no RPU em 2012.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 62/2012 - Diário da República n.º 57/2012, Série I de 2012-03-20](https://diariodarepublica.pt/dr/detalhe/portaria/62-2012-553641), em vigor a partir de 2012-03-21.
+
 > Alterado pelo/a [Portaria n.º 1229/2010 - Diário da República n.º 235/2010, Série I de 2010-12-06](https://diariodarepublica.pt/dr/detalhe/portaria/1229-2010-306658), em vigor a partir de 2010-12-07.

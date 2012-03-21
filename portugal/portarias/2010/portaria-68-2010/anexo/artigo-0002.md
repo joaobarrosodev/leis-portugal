@@ -12,4 +12,10 @@ d) «Herança antecipada de direitos ao pagamento» a transmissão total ou parc
 
 e) «Actividades não agrícolas em parcelas de uso predominantemente agrícola» as actividades, realizadas em parcelas declaradas como agrícolas no pedido único, de natureza educacional, cultural, desportiva ou recreativa, com duração limitada, que sejam realizadas fora do período vegetativo da cultura, ou que, no caso das parcelas de pastagem permanente ou de pousio, não ponham em causa pela sua intensidade a actividade agrícola desenvolvida.
 
+f) «Pedido de ativação de direitos ao pagamento» o pedido a submeter pelo agricultor para efeitos de acesso ao regime de pagamento único em resultado de herança, herança antecipada, fusão, cisão, alteração de estatuto legal ou de denominação;
+
+g) «Regimes de apoio direto a integrar no RPU em 2012» o prémio ao abate de bovinos adultos, o prémio ao abate de vitelos, a ajuda ao tomate para transformação, a ajuda às sementes, o prémio às forragens secas, o prémio às proteaginosas, o pagamento específico para o arroz e o pagamento por superfície para as frutas de casca rija.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 62/2012 - Diário da República n.º 57/2012, Série I de 2012-03-20](https://diariodarepublica.pt/dr/detalhe/portaria/62-2012-553641), em vigor a partir de 2012-03-21.
+
 > Alterado pelo/a [Portaria n.º 1229/2010 - Diário da República n.º 235/2010, Série I de 2010-12-06](https://diariodarepublica.pt/dr/detalhe/portaria/1229-2010-306658), em vigor a partir de 2010-12-07.

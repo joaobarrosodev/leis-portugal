@@ -2,15 +2,15 @@
 
 1 - Salvo casos de força maior ou circunstâncias excepcionais, as parcelas candidatas ao RPU devem cumprir as condições de elegibilidade ao longo de todo o ano civil, e estar à disposição do agricultor a 31 de Maio de cada ano.
 
-2 - São elegíveis no âmbito do RPU:
+2 - São elegíveis para efeitos do RPU, na área máxima elegível determinada no Sistema de Identificação Parcelário, as parcelas de:
 
-a) As parcelas de superfície agrícola;
+a) Superfície agrícola;
 
-b) As parcelas de culturas sob coberto com povoamentos dispersos de quercíneas, castanheiro, alfarrobeira, pinhal manso, outras folhosas ou povoamento florestal misto;
+b) Povoamento de sobreiros destinados à produção de cortiça;
 
-c) As parcelas de espaço agro-florestal não arborizado com aproveitamento forrageiro, desde que inseridas em baldios;
+c) Culturas sob coberto de quercíneas ou sob coberto de castanheiro ou pinheiro-manso não explorados para a produção de fruto;
 
-d) As parcelas de espaço agro-florestal não arborizado com aproveitamento forrageiro que se encontram nas condições definidas no n.º 5 do artigo 6.º;
+d) Espaço agroflorestal não arborizado com aproveitamento forrageiro, desde que inseridas em baldios;
 
 e) Ao longo do período do compromisso, as parcelas de superfícies florestadas ao abrigo das medidas relativas à florestação de terras agrícolas do Regulamento (CE) n.º 1257/1999 ou do Regulamento (CE) n.º 1698/2005, desde que essas superfícies pudessem permitir a utilização de direitos em 2008.
 
@@ -23,5 +23,7 @@ e) Ao longo do período do compromisso, as parcelas de superfícies florestadas 
 6 - (Revogado.)
 
 7 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 62/2012 - Diário da República n.º 57/2012, Série I de 2012-03-20](https://diariodarepublica.pt/dr/detalhe/portaria/62-2012-553641), em vigor a partir de 2012-03-21.
 
 > Alterado pelo/a [Portaria n.º 1229/2010 - Diário da República n.º 235/2010, Série I de 2010-12-06](https://diariodarepublica.pt/dr/detalhe/portaria/1229-2010-306658), em vigor a partir de 2010-12-07.

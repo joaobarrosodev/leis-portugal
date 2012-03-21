@@ -20,18 +20,24 @@ a) Do número de hectares elegíveis declarados no pedido único do ano de candi
 
 b) A diferença resultante da aplicação da alínea anterior é multiplicada por (euro) 250 até ao limite de (euro) 10 000 por agricultor.
 
-7 - O montante dos direitos ao pagamento a atribuir aos agricultores que se encontrem nas condições do n.º 5 do artigo 10.º é de (euro) 100, não podendo o montante de pagamento único detido após a aplicação da valorização ultrapassar (euro) 10 000.
+7 - (Revogado.)
 
-8 - Sempre que, em resultado da aplicação do disposto no número anterior, as candidaturas ultrapassem as disponibilidades financeiras, são ordenadas segundo o montante de pagamento único detido pelo agricultor antes da aplicação da valorização, dando-se prioridade aos agricultores com menor montante de pagamento único e, entre estes, àqueles cuja exploração detiver maior superfície elegível, não se considerando para o efeito os direitos objecto de transferências temporárias.
+8 - (Revogado.)
 
-9 - Caso se verifique que a soma dos montantes resultante da aplicação do disposto no n.º 7 é inferior às disponibilidades financeiras, o montante remanescente é atribuído de forma linear aos candidatos, de acordo com o montante de pagamento único de cada beneficiário, até ao limite de (euro) 10 000 não se considerando para o efeito os direitos objecto de transferências temporárias.
+9 - (Revogado.)
 
-10 - São satisfeitas pela reserva nacional prioritariamente as candidaturas relativas às seguintes situações:
+10 - São satisfeitas pela reserva nacional as candidaturas relativas às seguintes situações por ordem decrescente de prioridade:
 
 a) Transferência não onerosa de terras arrendadas, arrendamento e compra de terras arrendadas, casos de decisão judicial ou administrativa previstos, respectivamente, nos n.os 1, 2 e 3 do artigo 10.º;
 
-b) Primeira instalação de jovens agricultores prevista no n.º 4 do artigo 10.º;
+b) Primeira instalação de jovens agricultores prevista no n.º 2 do artigo 9.º;
 
-c) (Revogada.)
+c) Investimentos nos setores do arroz, frutas de casca rija e tomate para transformação previstos no artigo 19.º
+
+11 - Caso não exista disponibilidade na reserva nacional que permita satisfazer as necessidades das situações previstas na alínea c) do número anterior, o valor a atribuir é ajustado proporcionalmente.
+
+12 - Aos agricultores que se enquadrem em mais do que uma das situações previstas nos n.os 1 e 2 do artigo 10.º e 2 do artigo 9.º e no artigo 19.º é atribuído o montante mais elevado que resultar da aplicação em separado de cada um dos respetivos artigos.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 62/2012 - Diário da República n.º 57/2012, Série I de 2012-03-20](https://diariodarepublica.pt/dr/detalhe/portaria/62-2012-553641), em vigor a partir de 2012-03-21.
 
 > Alterado pelo/a [Portaria n.º 1229/2010 - Diário da República n.º 235/2010, Série I de 2010-12-06](https://diariodarepublica.pt/dr/detalhe/portaria/1229-2010-306658), em vigor a partir de 2010-12-07.

@@ -58,4 +58,16 @@
 
 [Artigo 15.º — Pedido de transferência de direitos](anexo/artigo-0015.md)
 
+### Capítulo VII — Condições específicas dos regimes de apoio direto a integrar no RPU em 2012
+
+[Artigo 16.º — Condição de acesso](anexo/artigo-0016.md)
+
+[Artigo 17.º — Cálculo do montante a integrar no regime de pagamento único](anexo/artigo-0017.md)
+
+[Artigo 18.º — Notificação](anexo/artigo-0018.md)
+
+[Artigo 19.º — Reserva nacional](anexo/artigo-0019.md)
+
 [Anexo I — Lista de concelhos e freguesias com risco de abandono agrícola para o ano de 2011](anexo-i/anexo.md)
+
+[Anexo II](anexo-ii/anexo.md)

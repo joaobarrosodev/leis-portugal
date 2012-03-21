@@ -8,4 +8,6 @@
 
 > Nota: [Artigo 3.º, Portaria n.º 155/2011 - Diário da República n.º 72/2011, Série I de 2011-04-12](https://diariodarepublica.pt/dr/detalhe/portaria/155-2011-276840) O aditamento do presente artigo é aplicável a partir da campanha de 2011.
 
+> Revogado pelo/a Artigo 7.º do/a [Portaria n.º 62/2012 - Diário da República n.º 57/2012, Série I de 2012-03-20](https://diariodarepublica.pt/dr/detalhe/portaria/62-2012-553641), em vigor a partir de 2012-03-21.
+
 > Aditado pelo/a Artigo 1.º do/a [Portaria n.º 155/2011 - Diário da República n.º 72/2011, Série I de 2011-04-12](https://diariodarepublica.pt/dr/detalhe/portaria/155-2011-276840), em vigor a partir de 2011-04-13.
