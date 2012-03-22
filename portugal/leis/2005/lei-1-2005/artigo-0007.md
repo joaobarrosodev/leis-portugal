@@ -2,7 +2,7 @@
 
 1 - A utilização de câmaras de vídeo rege-se pelo princípio da proporcionalidade.
 
-2 - Só é autorizada a utilização de câmaras de vídeo quando tal meio se mostre concretamente o mais adequado para a manutenção da segurança e ordem públicas e para a prevenção da prática de crimes, tendo em conta as circunstâncias concretas do local a vigiar.
+2 - É autorizada a utilização de câmaras de vídeo quando tal meio se mostre concretamente o mais adequado para a manutenção da segurança e ordem públicas e para a prevenção da prática de crimes, tendo em conta as circunstâncias concretas do local a vigiar.
 
 3 - Na ponderação, caso a caso, da finalidade concreta a que o sistema se destina são igualmente tidos em conta a possibilidade e o grau de afectação de direitos pessoais através da utilização de câmaras de vídeo.
 
@@ -16,4 +16,12 @@
 
 8 - As imagens e sons acidentalmente obtidos, em violação do disposto nos n.os 6 e 7, devem ser destruídos de imediato pelo responsável pelo sistema.
 
-9 - A verificação do disposto nos n.os 1, 2 e 5 compete ao membro do Governo que tutela a força ou o serviço de segurança requerente.
+9 - A verificação do disposto nos n.os 1, 2, 3 e 5 compete ao membro do Governo que tutela a força ou o serviço de segurança requerente.
+
+10 - Excecionalmente, quando estejam em causa circunstâncias urgentes devidamente fundamentadas e que constituam perigo para a defesa do Estado ou para a segurança e ordem pública, pode o dirigente máximo da força ou serviço de segurança respetivo determinar que se proceda à instalação de câmaras de vídeo, sem prejuízo de posterior processo de autorização a encetar no prazo de 72 horas.
+
+11 - Nos casos a que se refere o número anterior o membro do Governo que tutela a força ou serviço de segurança é imediatamente informado.
+
+12 - Nos casos em que a autorização referente ao preceituado no n.º 10 não seja concedida aplica-se, com as necessárias adaptações, o disposto no n.º 3 do artigo 6.º
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 9/2012 - Diário da República n.º 39/2012, Série I de 2012-02-23](https://diariodarepublica.pt/dr/detalhe/lei/9-2012-542867), em vigor a partir de 2012-03-22

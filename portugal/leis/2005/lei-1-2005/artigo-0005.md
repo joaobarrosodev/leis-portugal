@@ -18,7 +18,9 @@ g) Os critérios que regem a conservação dos dados registados;
 
 h) O período de conservação dos dados, com respeito pelos princípios da adequação e da proporcionalidade, face ao fim a que os mesmos se destinam.
 
-2 - A autorização de instalação pode também ser requerida pelo presidente da câmara, cabendo nesse caso a instrução dos elementos referidos nas alíneas b) a h) do número anterior à força de segurança com jurisdição na respectiva área de observação, aplicando-se, quanto ao procedimento de decisão, o disposto no artigo 3.º
+i) O comprovativo de aprovação, de capacidade ou de garantia de financiamento da instalação do equipamento utilizado e das respetivas despesas de manutenção.
+
+2 - A autorização de instalação pode também ser requerida pelo presidente da câmara, que pode promover previamente um processo de consulta pública, cabendo a instrução dos elementos referidos nas alíneas b) a h) do número anterior à força de segurança com jurisdição na respetiva área de observação, aplicando-se, quanto ao procedimento de decisão, o disposto no artigo 3.º
 
 3 - Da decisão de autorização constarão:
 
@@ -34,6 +36,10 @@ e) A duração da autorização.
 
 4 - A duração da autorização será a mais adequada aos fundamentos invocados no pedido.
 
-5 - A duração máxima da autorização será de um ano, sujeita a renovação, mediante comprovação da manutenção dos fundamentos invocados para a sua concessão.
+5 - A duração máxima da autorização é de dois anos, suscetível de renovação por iguais períodos, mediante comprovação da manutenção dos fundamentos invocados para a sua concessão ou da existência de novos fundamentos.
 
 6 - A autorização pode ser suspensa ou revogada, a todo o tempo, mediante decisão fundamentada.
+
+7 - Os requisitos técnicos mínimos do equipamento referido na alínea b) do n.º 1 são objeto de definição por portaria do membro do Governo responsável pela área da administração interna, ouvida a CNPD.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 9/2012 - Diário da República n.º 39/2012, Série I de 2012-02-23](https://diariodarepublica.pt/dr/detalhe/lei/9-2012-542867), em vigor a partir de 2012-03-22

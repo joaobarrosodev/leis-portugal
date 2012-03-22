@@ -42,4 +42,6 @@
 
 [Artigo 14.º — Utilização de sistemas municipais](artigo-0014.md)
 
+[Artigo 15.º — Sistemas de proteção florestal e deteção de incêndios florestais](artigo-0015.md)
+
 [Assinatura](assinatura.md)
