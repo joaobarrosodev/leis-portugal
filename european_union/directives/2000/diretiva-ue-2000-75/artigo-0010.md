@@ -2,6 +2,6 @@
 
 Os Estados-Membros providenciam para que:
 
-1. As medidas previstas no n.o 1 do artigo 9.o sejam aplicáveis na zona de vigilância.
+1. As medidas previstas no n.º 1 do artigo 9.º sejam aplicáveis na zona de vigilância.
 
-2. Seja proibida qualquer vacinação conta a febre catarral ovina na zona de vigilância.
+2. Seja proibida qualquer vacinação conta a febre catarral ovina com vacinas vivas atenuadas na zona de vigilância.

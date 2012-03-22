@@ -4,7 +4,7 @@
 
 a) A zona de protecção é constituída por uma parte do território comunitário com um raio de, pelo menos, 100 quilómetros à volta de toda a exploração infectada;
 
-b) A zona de vigilância é constituída por uma parte do território comunitário com uma extensão mínima de 50 quilómetros para além dos limites da zona de protecção e na qual não tenha sido feita qualquer vacinação sistemática no decurso dos últimos 12 meses;
+b) A zona de vigilância deve ser constituída por uma parte do território da União com uma extensão mínima de 50 quilómetros para além dos limites da zona de proteção e na qual não tenha sido feita qualquer vacinação contra a febre catarral ovina com vacinas vivas atenuadas no decurso dos últimos 12 meses;
 
 c) No caso de estas zonas se situarem no território de vários Estados-Membros, as autoridades competentes dos Estados-Membros em causa colaboram a fim de delimitarem as zonas referidas nas alíneas a) e b);
 
