@@ -1,0 +1,5 @@
+###### Artigo 34.º — Sigilo profissional
+
+1. A obrigação de sigilo profissional aplica-se a todas as pessoas singulares ou coletivas que trabalhem ou tenham trabalhado para a autoridade competente ou para qualquer autoridade ou pessoa singular ou coletiva na qual a autoridade competente tenha delegado funções, incluindo quaisquer auditores ou peritos contratados pela autoridade competente. As informações confidenciais abrangidas pelo sigilo profissional não podem ser divulgadas a qualquer outra pessoa singular ou coletiva ou autoridade, salvo se tal divulgação for necessária para o curso de processos judiciais.
+
+2. Todas as informações trocadas entre autoridades competentes nos termos do presente regulamento que digam respeito a condições comerciais ou operacionais ou a outros assuntos económicos ou pessoais são consideradas confidenciais e ficam sujeitas ao dever de sigilo profissional, salvo se a autoridade competente declarar no momento da comunicação que a informação pode ser divulgada ou se a divulgação for necessária para o curso de processos judiciais.
