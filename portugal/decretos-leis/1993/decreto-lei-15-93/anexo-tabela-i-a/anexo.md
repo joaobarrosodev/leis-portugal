@@ -226,6 +226,8 @@ Sufentanil - N-{4-metoximetil-1-[2-(2-(tienil)-etil]-4-piperidil}-propionanilida
 
 Tabecão - 3-metoxi-4,5-epoxi-6-acetoxi-17-metilmorfinano; acetidil-hidrocodeínona.
 
+tapentadol (3-[(1R,2R)-3-(dimetilamino)-1-etil-2-metilpro-pil]fenol)
+
 Tebaína - (3,6-dimetoxi-4,5-epoxi-17-metil-6,8-morfinadieno).
 
 Tilidina - (mais ou menos)-etil-trans-2-(dimetilamino)-1-fenil-3-ciclo-hexeno-1-carboxilato.
@@ -241,6 +243,8 @@ Os ésteres e os éteres das substâncias inscritas na presente tabela em todas 
 Os sais das substâncias inscritas na presente tabela, incluindo os sais dos ésteres e éteres e isómeros mencionados anteriormente sempre que as formas desses sais sejam possíveis.
 
 (nota *) O dextrometorfano (+)-3-metoxi-N-metilmorfinano e o dextrorfano (+)-3-hidroxi-N-metilmorfineno estão especificamente excluídos desta tabela.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 13/2012 - Diário da República n.º 61/2012, Série I de 2012-03-26](https://diariodarepublica.pt/dr/detalhe/lei/13-2012-553932), em vigor a partir de 2012-03-27
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 18/2009 - Diário da República n.º 90/2009, Série I de 2009-05-11](https://diariodarepublica.pt/dr/detalhe/lei/18-2009-608228), em vigor a partir de 2009-05-12
 

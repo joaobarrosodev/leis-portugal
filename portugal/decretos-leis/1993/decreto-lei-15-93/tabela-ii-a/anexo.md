@@ -30,6 +30,8 @@ Fenciclidina, PCP - 1-(1-fenilciclo-hexi) piperidina.
 
 Lisergida, LSD, LSD-25-(mais ou menos)-N-N-dietilisergamida; dietilamida do ácido dextro-lisérgico.
 
+4-metilmetcatinona (mefedrona)
+
 MDMA - 3,4-metilenadioxianfetamina.
 
 Mescalina - 3,4,5-trimetoxifenetilamina.
@@ -71,6 +73,8 @@ TMA - (mais ou menos)-3,4,5-trimetoxi-a-metilfeniletilamina.
 TMA-2 (2,4,5-trimetoxianfetamina)
 
 Os sais das substâncias indicadas nesta tabela, sempre que a existência de tais sais seja possível.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 13/2012 - Diário da República n.º 61/2012, Série I de 2012-03-26](https://diariodarepublica.pt/dr/detalhe/lei/13-2012-553932), em vigor a partir de 2012-03-27
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 18/2009 - Diário da República n.º 90/2009, Série I de 2009-05-11](https://diariodarepublica.pt/dr/detalhe/lei/18-2009-608228), em vigor a partir de 2009-05-12
 

@@ -29,3 +29,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-09-15 | Lei n.º 59/2007 e mais 1 ato |
 | 2009-05-12 | Lei n.º 18/2009 |
 | 2009-09-01 | Lei n.º 38/2009 |
+| 2012-03-27 | Lei n.º 13/2012 |
