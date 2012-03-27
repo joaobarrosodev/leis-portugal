@@ -140,7 +140,7 @@
 
 ##### Subsecção III — Comercializador de último recurso
 
-[Artigo 40.º — Exercício da actividade de comercialização de último recurso](artigo-0040.md)
+[Artigo 40.º — Exercício da atividade de comercialização de último recurso](artigo-0040.md)
 
 [Artigo 41.º — Separação jurídica da actividade de comercializador de último recurso](artigo-0041.md)
 
