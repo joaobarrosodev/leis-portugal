@@ -150,7 +150,7 @@
 
 ##### Subsecção III — Comercializador de último recurso
 
-[Artigo 46.º — Exercício da actividade de comercialização de último recurso](artigo-0046.md)
+[Artigo 46.º — Exercício da atividade de comercialização de último recurso](artigo-0046.md)
 
 [Artigo 47.º — Separação jurídica da actividade de comercializador de último recurso](artigo-0047.md)
 

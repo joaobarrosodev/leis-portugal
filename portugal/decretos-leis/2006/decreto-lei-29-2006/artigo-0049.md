@@ -10,10 +10,12 @@ b) O comercializador de último recurso pode adquirir electricidade para abastec
 
 c) Os contratos estabelecidos de acordo com a alínea anterior carecem de aprovação nos termos do Regulamento de Relações Comerciais.
 
-3 - À venda de electricidade aplicam-se as seguintes regras:
+3 - À venda de eletricidade aplicam-se as seguintes regras:
 
-a) O comercializador de último recurso é obrigado a fornecer electricidade aos clientes com fornecimentos ou entregas em baixa tensão com potência contratada até 41,4 kW que o requisitem, até ao limite de potência requisitada para efeitos de ligação, nos termos estabelecidos no Regulamento de Relações Comerciais e com a observância das demais exigências regulamentares;
+a) O comercializador de último recurso é obrigado a fornecer eletricidade aos clientes com fornecimentos ou entregas em BTN com potência contratada que o requisitem, até ao limite de potência requisitada para efeitos de ligação, nos termos estabelecidos no n.º 3 do artigo 46.º do Regulamento de Relações Comerciais e com observância das demais exigências regulamentares;
 
-b) O comercializador de último recurso deve aplicar tarifas reguladas de venda aos clientes finais referidos na alínea anterior, publicadas pela Entidade Reguladora dos Serviços Energéticos (ERSE), de acordo com o estabelecido no Regulamento Tarifário.
+b) O comercializador de último recurso deve aplicar tarifas reguladas de venda aos clientes finais referidos na alínea anterior e, a partir da extinção das tarifas reguladas, as tarifas transitórias e as tarifas aplicáveis aos clientes finais economicamente vulneráveis legalmente previstas, em ambos os casos conforme publicadas pela ERSE, de acordo com o estabelecido no Regulamento Tarifário.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 75/2012 - Diário da República n.º 61/2012, Série I de 2012-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2012-553927), em vigor a partir de 2012-03-27
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 104/2010 - Diário da República n.º 190/2010, Série I de 2010-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2010-342644), em vigor a partir de 2010-09-30
