@@ -14,6 +14,8 @@ e) Propor medidas que visem um constante aperfeiçoamento do sistema de inspecç
 
 f) Colaborar com os serviços da DRC na fiscalização da aplicação dos apoios financeiros concedidos no âmbito das actividades culturais.
 
-2 - O Núcleo de Inspecção possui um coordenador, designado pelo director regional da Cultura de entre os inspectores-adjuntos de actividades culturais, a quem compete, para além da coordenação geral do trabalho do Núcleo de Inspecção e dos delegados municipais, substituir o inspector regional das Actividades Culturais nas suas faltas ou impedimentos e exercer outras funções e competências que lhe forem delegadas, auferindo o vencimento correspondente ao índice do segundo escalão de vencimento superior ao que detém nas respectivas carreira e categoria.
+2 - O Núcleo de Inspeção possui um coordenador, designado pelo diretor regional da Cultura de entre os técnicos superiores da área jurídica afetos aos serviços da Direção Regional da Cultura, a quem compete, para além da coordenação geral do trabalho do Núcleo de Inspeção e dos delegados municipais, substituir o inspetor regional das Atividades Culturais nas suas faltas ou impedimentos e exercer outras funções e competências que lhe forem delegadas, auferindo o vencimento correspondente à posição remuneratória do segundo nível remuneratório superior ao que detém nas respetivas carreira e categoria.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 9/2012/A - Diário da República n.º 62/2012, Série I de 2012-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/9-2012-553955), em vigor a partir de 2012-03-28
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 6/2003/A - Diário da República n.º 37/2003, Série I-B de 2003-02-13](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2003-198345), em vigor a partir de 2003-07-01, produz efeitos a partir de 2000-07-01
