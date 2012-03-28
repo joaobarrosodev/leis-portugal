@@ -16,7 +16,7 @@ b) Uma advertência complementar escolhida da lista que consta do anexo I.
 
 Os Estados-Membros podem determinar o posicionamento das advertências nessas superfícies, a fim de satisfazer os requisitos de ordem linguística.
 
-[**►M1**](http://publications.europa.eu/resource/celex/32009R0596) 3. As regras relativas à utilização de fotografias a cor ou outras ilustrações que mostrem e expliquem as consequências do tabagismo na saúde serão aprovadas pela Comissão tendo em vista assegurar que as disposições relativas ao mercado interno não sejam desvirtuadas. Estas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 10.º.**◄**
+3. As regras relativas à utilização de fotografias a cor ou outras ilustrações que mostrem e expliquem as consequências do tabagismo na saúde serão aprovadas pela Comissão tendo em vista assegurar que as disposições relativas ao mercado interno não sejam desvirtuadas. Estas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 10.º.
 
 Quando exigida pelos Estados-Membros, a colocação de advertências complementares sob a forma de fotografias a cor ou outras ilustrações deve respeitar as regras acima expostas.
 

@@ -6,15 +6,15 @@ O PARLAMENTO EUROPEU E O CONSELHO DA UNIÃO EUROPEIA,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia, e, nomeadamente, os seus artigos 95.º e 133.º,
 
-Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/0c602cd6-525c-48a1-98b4-ed79ac9fa47c.0018.03/DOC_1#E0001)),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/1b997387-5326-48a7-ba46-0bcf60448f44.0019.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/0c602cd6-525c-48a1-98b4-ed79ac9fa47c.0018.03/DOC_1#E0002)),
+Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/1b997387-5326-48a7-ba46-0bcf60448f44.0019.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité das Regiões ([^3^](http://publications.europa.eu/resource/cellar/0c602cd6-525c-48a1-98b4-ed79ac9fa47c.0018.03/DOC_1#E0003)),
+Tendo em conta o parecer do Comité das Regiões ([^3^](http://publications.europa.eu/resource/cellar/1b997387-5326-48a7-ba46-0bcf60448f44.0019.03/DOC_1#E0003)),
 
-Deliberando nos termos do artigo 251.º do Tratado ([^4^](http://publications.europa.eu/resource/cellar/0c602cd6-525c-48a1-98b4-ed79ac9fa47c.0018.03/DOC_1#E0004)), à luz do projecto comum aprovado pelo Comité de Conciliação em 5 de Abril de 2001,
+Deliberando nos termos do artigo 251.º do Tratado ([^4^](http://publications.europa.eu/resource/cellar/1b997387-5326-48a7-ba46-0bcf60448f44.0019.03/DOC_1#E0004)), à luz do projecto comum aprovado pelo Comité de Conciliação em 5 de Abril de 2001,
 
-(1) A Directiva 89/622/CEE do Conselho, de 13 de Novembro de 1989, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados-Membros em matéria de rotulagem dos produtos do tabaco, assim como de proibição de colocação no mercado de determinados produtos do tabaco destinados a uso oral ([^5^](http://publications.europa.eu/resource/cellar/0c602cd6-525c-48a1-98b4-ed79ac9fa47c.0018.03/DOC_1#E0005)), foi substancialmente alterada pela Directiva 92/41/CEE do Conselho ([^6^](http://publications.europa.eu/resource/cellar/0c602cd6-525c-48a1-98b4-ed79ac9fa47c.0018.03/DOC_1#E0006)). Dado que é necessário introduzir novas alterações nesta directiva, bem como na Directiva 90/239/CEE do Conselho, de 17 de Maio de 1990, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados-Membros sobre o teor máximo de alcatrão nos cigarros ([^7^](http://publications.europa.eu/resource/cellar/0c602cd6-525c-48a1-98b4-ed79ac9fa47c.0018.03/DOC_1#E0007)), estas directivas devem ser reformuladas por razões de clareza.
+(1) A Directiva 89/622/CEE do Conselho, de 13 de Novembro de 1989, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados-Membros em matéria de rotulagem dos produtos do tabaco, assim como de proibição de colocação no mercado de determinados produtos do tabaco destinados a uso oral ([^5^](http://publications.europa.eu/resource/cellar/1b997387-5326-48a7-ba46-0bcf60448f44.0019.03/DOC_1#E0005)), foi substancialmente alterada pela Directiva 92/41/CEE do Conselho ([^6^](http://publications.europa.eu/resource/cellar/1b997387-5326-48a7-ba46-0bcf60448f44.0019.03/DOC_1#E0006)). Dado que é necessário introduzir novas alterações nesta directiva, bem como na Directiva 90/239/CEE do Conselho, de 17 de Maio de 1990, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados-Membros sobre o teor máximo de alcatrão nos cigarros ([^7^](http://publications.europa.eu/resource/cellar/1b997387-5326-48a7-ba46-0bcf60448f44.0019.03/DOC_1#E0007)), estas directivas devem ser reformuladas por razões de clareza.
 
 (2) Existem ainda divergências substanciais entre as disposições legislativas, regulamentares e administrativas dos Estados-Membros relativas ao fabrico, à apresentação e à venda de produtos do tabaco que entravam o funcionamento do mercado interno.
 
@@ -80,11 +80,11 @@ Deliberando nos termos do artigo 251.º do Tratado ([^4^](http://publications.eu
 
 (33) A dimensão do mercado interno dos produtos do tabaco e a tendência crescente dos fabricantes para concentrarem a produção destinada ao conjunto da Comunidade num pequeno número de unidades fabris nos Estados-Membros exigem que as medidas legislativas com o objectivo de realizar o bom funcionamento do mercado interno dos produtos do tabaco sejam tomadas a nível comunitário e não a nível nacional.
 
-(34) O funcionamento da organização comum do mercado de tabaco em rama será objecto de um relatório que a Comissão apresentará ao Parlamento Europeu e ao Conselho em 2002 ([^8^](http://publications.europa.eu/resource/cellar/0c602cd6-525c-48a1-98b4-ed79ac9fa47c.0018.03/DOC_1#E0008)). A Comissão indicou que esse relatório analisará igualmente a questão da integração das considerações de saúde pública, incluindo as normas estabelecidas na presente directiva, noutras políticas da Comunidade, conforme exigido no artigo 152.º do Tratado.
+(34) O funcionamento da organização comum do mercado de tabaco em rama será objecto de um relatório que a Comissão apresentará ao Parlamento Europeu e ao Conselho em 2002 ([^8^](http://publications.europa.eu/resource/cellar/1b997387-5326-48a7-ba46-0bcf60448f44.0019.03/DOC_1#E0008)). A Comissão indicou que esse relatório analisará igualmente a questão da integração das considerações de saúde pública, incluindo as normas estabelecidas na presente directiva, noutras políticas da Comunidade, conforme exigido no artigo 152.º do Tratado.
 
 (35) Para efeitos de aplicação da presente directiva, devem ser tomadas disposições para estabelecer prazos que, por um lado, tornem possível executar, com o máximo de eficácia, o processo de conversão já iniciado pela Directiva 90/239/CEE e, por outro, permitam adaptar progressivamente os consumidores e os fabricantes a produtos com teores inferiores de alcatrão, nicotina e monóxido de carbono.
 
-(36) As medidas necessárias à execução da presente directiva serão aprovadas nos termos da Decisão 1999/468/CEE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^9^](http://publications.europa.eu/resource/cellar/0c602cd6-525c-48a1-98b4-ed79ac9fa47c.0018.03/DOC_1#E0009)).
+(36) As medidas necessárias à execução da presente directiva serão aprovadas nos termos da Decisão 1999/468/CEE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^9^](http://publications.europa.eu/resource/cellar/1b997387-5326-48a7-ba46-0bcf60448f44.0019.03/DOC_1#E0009)).
 
 (37) A presente directiva não deve prejudicar as obrigações dos Estados-Membros relativas aos prazos de transposição e aplicação das directivas referidas no anexo II,
 
