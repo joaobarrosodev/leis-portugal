@@ -2,8 +2,6 @@
 
 [Diploma](preambulo.md)
 
-[Artigo 26.º — Regime](anexo-iii/artigo-0026.md)
-
 ### Capítulo I — Objecto
 
 [Artigo 1.º — Objecto](artigo-0001.md)
@@ -116,6 +114,8 @@
 
 [Artigo 14.º — Oportunidade do pagamento](anexo-iii/artigo-0014.md)
 
+[Artigo 14.º-A — Dispensa do pagamento da segunda prestação](anexo-iii/artigo-0014-a.md)
+
 [Artigo 15.º — Dispensa de pagamento prévio](anexo-iii/artigo-0015.md)
 
 ### Capítulo III — Encargos
@@ -128,7 +128,7 @@
 
 [Artigo 19.º — Adiantamento de encargos](anexo-iii/artigo-0019.md)
 
-[Artigo 20.º — Pagamento antecipado](anexo-iii/artigo-0020.md)
+[Artigo 20.º — Encargos](anexo-iii/artigo-0020.md)
 
 [Artigo 21.º — Pagamentos intercalares](anexo-iii/artigo-0021.md)
 
@@ -141,6 +141,8 @@
 ### Capítulo IV — Custas de parte
 
 [Artigo 25.º — Nota justificativa](anexo-iii/artigo-0025.md)
+
+[Artigo 26.º — Regime](anexo-iii/artigo-0026.md)
 
 ### Capítulo V — Multas
 
@@ -162,7 +164,7 @@
 
 [Artigo 32.º — Pagamento voluntário](anexo-iii/artigo-0032.md)
 
-[Artigo 33.º — Pagamento faseado](anexo-iii/artigo-0033.md)
+[Artigo 33.º — Pagamento das custas em prestações](anexo-iii/artigo-0033.md)
 
 [Artigo 34.º — Incumprimento e direito de retenção](anexo-iii/artigo-0034.md)
 
