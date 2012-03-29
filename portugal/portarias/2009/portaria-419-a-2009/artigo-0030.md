@@ -2,8 +2,6 @@
 
 1 - As custas de parte não se incluem na conta de custas.
 
-2 - Com a notificação da decisão que ponha termo ao processo ou com a notificação da obtenção do produto da penhora, a secretaria remete às partes, preferencialmente por via electrónica, uma nota descritiva com os seguintes elementos:
+2 -  (Revogado).
 
-a) Indicação das quantias efectivamente pagas a título de taxa de justiça;
-
-b) Indicação das quantias efectivamente pagas a título de encargos.
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 82/2012 - Diário da República n.º 64/2012, Série I de 2012-03-29](https://diariodarepublica.pt/dr/detalhe/portaria/82-2012-553904), em vigor a partir de 2012-03-29

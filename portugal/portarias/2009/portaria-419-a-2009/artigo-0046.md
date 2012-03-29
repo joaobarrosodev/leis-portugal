@@ -1,3 +1,5 @@
 ###### Artigo 46.º — Estruturas de resolução alternativa de litígios
 
-Até à publicação da portaria prevista no n.º 5 do artigo 477.º-D do Código do Processo Civil e do n.º 7 do artigo 4.º do RCP, as custas da parte vencedora são suportadas pela parte vencida e são garantidas as isenções e benefícios previstos na lei, independentemente do recurso a qualquer estrutura de resolução alternativa de litígios.
+Até à publicação da portaria prevista no n.º 5 do artigo 447.º-D do Código do Processo Civil, as custas da parte vencedora são suportadas pela parte vencida e são garantidas as isenções e benefícios previstos na lei, independentemente do recurso a qualquer estrutura de resolução alternativa de litígios.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 82/2012 - Diário da República n.º 64/2012, Série I de 2012-03-29](https://diariodarepublica.pt/dr/detalhe/portaria/82-2012-553904), em vigor a partir de 2012-03-29

@@ -12,4 +12,6 @@ c) 30 dias se residir no estrangeiro.
 
 3 - O prazo de pagamento das custas contadas na conta objecto de reclamação inicia-se com a notificação da nova conta ou da decisão definitiva que não atendeu à reclamação.
 
-4 - Interposto recurso da decisão referida no n.º 5 do artigo 31.º do RCP, o responsável é notificado para o pagamento quando o processo baixar ao tribunal que funcionou em 1.ª instância.
+4 - Interposto recurso da decisão referida no n.º 6 do artigo 31.º do RCP, o responsável é notificado para o pagamento quando o processo baixar ao tribunal que funcionou em 1.ª instância.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 82/2012 - Diário da República n.º 64/2012, Série I de 2012-03-29](https://diariodarepublica.pt/dr/detalhe/portaria/82-2012-553904), em vigor a partir de 2012-03-29

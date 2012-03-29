@@ -6,7 +6,7 @@
 
 [Artigo 1.º — Âmbito](artigo-0001.md)
 
-[Artigo 2.º — Elaboração contínua da conta](artigo-0002.md)
+[Artigo 2.º — Elaboração da conta](artigo-0002.md)
 
 [Artigo 3.º — Sistema informático](artigo-0003.md)
 
@@ -16,7 +16,9 @@
 
 [Artigo 6.º — Créditos e débitos da conta](artigo-0006.md)
 
-[Artigo 7.º — Conta definitiva](artigo-0007.md)
+[Artigo 7.º — Conta](artigo-0007.md)
+
+[Artigo 7.º-A — Dispensa da conta](artigo-0007-a.md)
 
 ### Capítulo II — Pagamentos
 
@@ -61,6 +63,8 @@
 [Artigo 22.º — Documento comprovativo](artigo-0022.md)
 
 [Artigo 23.º — Erros no pagamento com DUC](artigo-0023.md)
+
+[Artigo 23.º-A — Devolução de DUC](artigo-0023-a.md)
 
 #### Secção II — Pagamentos de encargos, multas e outras penalidades
 

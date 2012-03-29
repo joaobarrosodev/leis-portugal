@@ -7,3 +7,5 @@
 2 - Os custos processuais do processo penal e contra-ordenacional (Cpp) são calculados, em função do número de arguidos condenados (na) e considerando o número de instâncias (Int), de acordo com a seguinte fórmula:
 
 (ver documento original)
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 82/2012 - Diário da República n.º 64/2012, Série I de 2012-03-29](https://diariodarepublica.pt/dr/detalhe/portaria/82-2012-553904), em vigor a partir de 2012-03-29

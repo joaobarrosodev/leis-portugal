@@ -2,6 +2,8 @@
 
 1 - Compete ao IGFIJ a transferência das quantias referidas nos n.os 1 e 2 do artigo 39.º para as entidades a que se destinam.
 
-2 - Compete ao IGFIJ a transferência das quantias cobradas pelos tribunais a título de contra-ordenações e de actos avulsos, respeitados os termos do disposto no artigo 17.º do RCP.
+2 - Compete ao IGFIJ a transferência das quantias cobradas pelos tribunais a título de contraordenações e de atos avulsos, respeitados os termos do disposto no artigo 17.º do Decreto-Lei n.º 34/2008, de 26 de Fevereiro.
 
 3 - As transferências referidas nos números anteriores e outras impostas por lei, quando de natureza regular, têm periodicidade trimestral.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 82/2012 - Diário da República n.º 64/2012, Série I de 2012-03-29](https://diariodarepublica.pt/dr/detalhe/portaria/82-2012-553904), em vigor a partir de 2012-03-29

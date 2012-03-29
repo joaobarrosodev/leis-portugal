@@ -18,6 +18,8 @@ c) Aos actos avulsos.
 
 6 - As cominações previstas nas leis processuais e no RCP para os casos de omissão serão aplicáveis depois de expirado o prazo previsto na parte final do n.º 2, relevando, para o efeito, o valor da prestação em falta.
 
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 82/2012 - Diário da República n.º 64/2012, Série I de 2012-03-29](https://diariodarepublica.pt/dr/detalhe/portaria/82-2012-553904), em vigor a partir de 2012-03-29
+
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1/2012 - Diário da República n.º 1/2012, Série I de 2012-01-02](https://diariodarepublica.pt/dr/detalhe/portaria/1-2012-477129), em vigor a partir de 2012-01-03, produz efeitos a partir de 2012-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 179/2011 - Diário da República n.º 84/2011, Série I de 2011-05-02](https://diariodarepublica.pt/dr/detalhe/portaria/179-2011-286965), em vigor a partir de 2011-05-03

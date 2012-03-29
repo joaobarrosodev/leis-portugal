@@ -9,3 +9,5 @@
 4 - Pela aplicação das fórmulas constantes do anexo i, os custos processuais não podem ser inferiores a 1/10 UC nem superiores a 3 UC.
 
 5 - A contabilização do número de sujeitos processuais e de arguidos condenados, para efeitos das fórmulas constantes do anexo i, é realizada a final.
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 82/2012 - Diário da República n.º 64/2012, Série I de 2012-03-29](https://diariodarepublica.pt/dr/detalhe/portaria/82-2012-553904), em vigor a partir de 2012-03-29

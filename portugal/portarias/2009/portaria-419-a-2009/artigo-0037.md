@@ -11,3 +11,5 @@ a) Quando não haja mais encargos a pagar, ao valor que, nos termos dos n.os 1 a
 b) Nos restantes casos, ao valor que exceda o valor dos encargos cujo pagamento a parte ainda não efectuou, nos termos do disposto nos n.os 6 e seguintes do artigo 22.º do RCP.
 
 4 - A taxa de justiça paga pelo recorrente nos termos do n.º 2 do artigo 7.º do RCP, quando obtenha total ou parcial vencimento da sua pretensão, e o recorrido não tenha contra-alegado, é total ou parcialmente convertido para pagamento antecipado de encargos, na proporção do decaimento.
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 82/2012 - Diário da República n.º 64/2012, Série I de 2012-03-29](https://diariodarepublica.pt/dr/detalhe/portaria/82-2012-553904), em vigor a partir de 2012-03-29
