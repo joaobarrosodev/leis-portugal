@@ -75,3 +75,7 @@ b) Os valores devidos a título de encargos acrescidos de 50 % do valor devido p
 9 - Os reembolsos devidos nos termos deste artigo são feitos pelo Instituto de Gestão Financeira e das Infra-Estruturas da Justiça, I. P.
 
 10 - Por portaria do membro do Governo responsável pela área da justiça, podem ser previstos mecanismos alternativos de implementação de benefícios ou imposição de sanções relativos às custas processuais, no que respeita à utilização de meios electrónicos e no recurso a instrumentos alternativos de resolução de litígios.
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 7/2012 - Diário da República n.º 31/2012, Série I de 2012-02-13](https://diariodarepublica.pt/dr/detalhe/lei/7-2012-543045), em vigor a partir de 2012-03-29.
+
+> Alterado pelo/a Artigo 156.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01

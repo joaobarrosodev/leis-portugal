@@ -12,6 +12,10 @@
 
 6 - Nos processos cuja taxa seja variável, a taxa de justiça é liquidada no seu valor mínimo, devendo a parte pagar o excedente, se o houver, a final.
 
+7 - Nas causas de valor superior a (euro) 275 000, o remanescente da taxa de justiça é considerado na conta a final, salvo se a especificidade da situação o justificar e o juiz de forma fundamentada, atendendo designadamente à complexidade da causa e à conduta processual das partes, dispensar o pagamento.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 7/2012 - Diário da República n.º 31/2012, Série I de 2012-02-13](https://diariodarepublica.pt/dr/detalhe/lei/7-2012-543045), em vigor a partir de 2012-03-29.
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 52/2011 - Diário da República n.º 73/2011, Série I de 2011-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2011-276805), em vigor a partir de 2011-05-13.
 
 > Alterado pelo/a Artigo 156.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01

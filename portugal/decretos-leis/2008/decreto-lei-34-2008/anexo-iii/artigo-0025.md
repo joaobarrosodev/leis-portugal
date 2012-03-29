@@ -10,10 +10,12 @@ b) Indicação, em rubrica autónoma, das quantias efectivamente pagas pela part
 
 c) Indicação, em rubrica autónoma, das quantias efectivamente pagas pela parte a título de encargos ou despesas previamente suportadas pelo agente de execução;
 
-d) Indicação, em rubrica autónoma, das quantias pagas a título de honorários de mandatário ou de agente de execução, salvo quando as quantias em causa sejam superiores ao valor indicado na alínea c) do n.º 3 do artigo 26.º;
+d) Indicação, em rubrica autónoma, das quantias pagas a título de honorários de mandatário ou de agente de execução, salvo, quanto às referentes aos honorários de mandatário, quando as quantias em causa sejam superiores ao valor indicado na alínea c) do n.º 3 do artigo 26.º
 
 e) Indicação do valor a receber, nos termos do presente Regulamento.
 
 3 - Na acção executiva, a liquidação da responsabilidade do executado compreende as quantias indicadas na nota discriminativa, nos termos do número anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 7/2012 - Diário da República n.º 31/2012, Série I de 2012-02-13](https://diariodarepublica.pt/dr/detalhe/lei/7-2012-543045), em vigor a partir de 2012-03-29.
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 52/2011 - Diário da República n.º 73/2011, Série I de 2011-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2011-276805), em vigor a partir de 2011-05-13.

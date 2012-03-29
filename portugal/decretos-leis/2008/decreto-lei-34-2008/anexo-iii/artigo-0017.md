@@ -10,7 +10,7 @@ a) Remuneração em função do serviço ou deslocação;
 
 b) Remuneração em função do número de páginas ou fracção de um parecer ou relatório de peritagem ou em função do número de palavras traduzidas.
 
-4 - A taxa é fixada em função do valor indicado pelo prestador do serviço, desde que se contenha dentro dos limites impostos pela tabela iv.
+4 - A remuneração é fixada em função do valor indicado pelo prestador do serviço, desde que se contenha dentro dos limites impostos pela tabela iv, à qual acrescem as despesas de transporte que se justifiquem e quando requeridas até ao encerramento da audiência, nos termos fixados para as testemunhas e desde que não seja disponibilizado transporte pelas partes ou pelo tribunal.
 
 5 - Salvo disposição especial, a quantia devida às testemunhas em qualquer processo é fixada nos termos da tabela iv e o seu pagamento depende de requerimento apresentado pela testemunha.
 
@@ -43,5 +43,7 @@ b) Nas acções em que a consulta ou apreensão é efectuada pelo tribunal ou po
 14 - As remunerações previstas nos n.os 9 e 10 são da responsabilidade exclusiva do exequente e não integram nem os honorários do agente de execução, nem as custas da execução, nem podem ser reclamadas a título de custas de parte.
 
 15 - A forma de cobrança, de distribuição da receita de forma proporcional ao volume total de consultas e o modo e forma de pagamento anual da receita devida às instituições gestoras de bases de dados referidas no n.º 12, bem como os demais aspectos de gestão do sistema, são regulamentadas por portaria do membro do Governo responsável pela área da justiça.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 7/2012 - Diário da República n.º 31/2012, Série I de 2012-02-13](https://diariodarepublica.pt/dr/detalhe/lei/7-2012-543045), em vigor a partir de 2012-03-29.
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 52/2011 - Diário da República n.º 73/2011, Série I de 2011-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2011-276805), em vigor a partir de 2011-05-13.

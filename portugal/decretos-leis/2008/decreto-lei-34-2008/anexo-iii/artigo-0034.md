@@ -10,11 +10,11 @@ c) Provenha da consignação, venda ou remição relativa a bens penhorados que 
 
 d) Deva ser entregue ao responsável pelas custas.
 
-2 - Verificado o incumprimento ou transitada em julgado a decisão a que se refere o número anterior, e quando se trate de quantias depositadas à ordem do tribunal, tem este faculdade de se fazer pagar directamente pelas mesmas, de acordo com a seguinte ordem de prioridade, salvo disposição em contrário:
+2 - Verificado o incumprimento ou transitada em julgado a decisão a que se refere o número anterior, e quando se trate de quantias depositadas à ordem do tribunal, tem este a faculdade de se fazer pagar directamente pelas mesmas, de acordo com a seguinte ordem de prioridade, salvo disposição em contrário:
 
-a) Taxa de justiça, encargos, multas ou outras penalidades em falta;
+a) Taxa de justiça;
 
-b) Reembolsos ao Instituto de Gestão Financeira e das Infra-Estruturas da Justiça, I. P.;
+b) Outros créditos do Instituto de Gestão Financeira e das Infra-Estruturas da Justiça, I. P.;
 
 c) Créditos do Estado;
 
@@ -23,3 +23,5 @@ d) Reembolsos a outras entidades por força de colaboração ou intervenção no
 3 - Sobre a totalidade das quantias contadas, com excepção das multas e penalidades, incidem juros de mora à taxa legal mínima.
 
 4 - Sempre que as quantias disponíveis para o pagamento das custas se afigurem insuficientes, e realizados os pagamentos referidos nas alíneas a) a c) do n.º 2, o remanescente é rateado pelos restantes credores aí referidos e, sendo caso disso, pelos outros credores que sejam reconhecidos em sentença.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 7/2012 - Diário da República n.º 31/2012, Série I de 2012-02-13](https://diariodarepublica.pt/dr/detalhe/lei/7-2012-543045), em vigor a partir de 2012-03-29.

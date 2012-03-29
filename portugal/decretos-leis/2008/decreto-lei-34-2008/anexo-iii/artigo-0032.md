@@ -12,6 +12,8 @@
 
 6 - O responsável pelas custas que se encontre em cumprimento de pena ou medida privativa da liberdade pode requerer ao tribunal, no prazo do pagamento voluntário, que seja levantada a quantia necessária para o efeito, de conta que tenha constituída nos serviços prisionais, com exclusão do fundo de apoio à reinserção social.
 
-7 - Decorrido o prazo do pagamento das custas sem a sua realização ou sem que o responsável que se encontre na situação prevista no número anterior tenha requerido nos termos desse número, o juiz colhe junto dos serviços prisionais informação sobre as importâncias de que o recluso seja titular e que possam ser afectadas ao pagamento das custas e ordena a penhora respectiva, devendo as guias ser remetidas aos serviços prisionais que diligenciarão pelo pagamento.
+7 - Decorrido o prazo do pagamento das custas sem a sua realização ou sem que o responsável que se encontre na situação prevista no número anterior tenha requerido nos termos desse número, o juiz colhe junto dos serviços prisionais informação sobre as importâncias de que o recluso seja titular e que possam ser destinadas ao pagamento das custas e ordena a sua afectação, devendo as guias ser remetidas aos serviços prisionais que diligenciam o seu pagamento.
 
 8 - As formas de pagamento de custas judiciais são regulamentadas por portaria do membro do Governo responsável pela área da justiça.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 7/2012 - Diário da República n.º 31/2012, Série I de 2012-02-13](https://diariodarepublica.pt/dr/detalhe/lei/7-2012-543045), em vigor a partir de 2012-03-29.

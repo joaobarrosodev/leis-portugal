@@ -8,9 +8,9 @@ i) De todas as despesas por este pagas adiantadamente;
 
 ii) Dos custos com a concessão de apoio judiciário, incluindo o pagamento de honorários;
 
-iii) Dos custos com a digitalização de peças processuais ou documentos;
+iii) (Revogada.)
 
-iv) Dos custos com a aquisição de suportes magnéticos necessários à gravação das provas, franquias postais, comunicações telefónicas, telegráficas, por telecópia ou por meios telemáticos, nos termos a fixar por portaria do ministro responsável pela área da justiça;
+iv) (Revogada.)
 
 b) Os reembolsos por despesas adiantadas pela Direcção-Geral dos Impostos;
 
@@ -29,3 +29,5 @@ h) As retribuições devidas a quem interveio acidentalmente no processo;
 i) As despesas de transporte e ajudas de custo para diligências afectas ao processo em causa.
 
 2 - Os valores cobrados ao abrigo do número anterior revertem imediatamente a favor das entidades que a eles têm direito.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 7/2012 - Diário da República n.º 31/2012, Série I de 2012-02-13](https://diariodarepublica.pt/dr/detalhe/lei/7-2012-543045), em vigor a partir de 2012-03-29.
