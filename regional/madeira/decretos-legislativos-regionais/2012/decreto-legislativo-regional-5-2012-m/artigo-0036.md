@@ -1,0 +1,3 @@
+###### Artigo 36.º — Cessação da autonomia financeira
+
+Fica o Governo Regional autorizado a fazer cessar o regime de autonomia financeira e a aplicar o regime geral de autonomia administrativa aos serviços e fundos autónomos que não tenham cumprido a regra do equilíbrio orçamental prevista no n.º 1 do artigo 25.º da lei de enquadramento orçamental, aprovada pela [Lei n.º 91/2001](https://diariodarepublica.pt/dr/detalhe/lei/91-2001-516051), de 20 de agosto, alterada e republicada pela [Lei n.º 52/2011](https://diariodarepublica.pt/dr/detalhe/lei/52-2011-671249), de 13 de outubro, sem que para tal tenham sido dispensados nos termos do n.º 3 do mesmo artigo ou que não cumpram o disposto no presente diploma e no decreto regulamentar regional de execução orçamental.

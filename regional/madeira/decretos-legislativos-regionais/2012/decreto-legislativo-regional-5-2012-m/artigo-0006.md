@@ -1,0 +1,3 @@
+###### Artigo 6.º — Endividamento líquido
+
+Para fazer face às necessidades de financiamento, incluindo as decorrentes das iniciativas de apoio e reconstrução na RAM na sequência da intempérie de 20 de fevereiro de 2010, fica o Governo Regional autorizado a aumentar o endividamento líquido regional até ao montante resultante do artigo 10.º da [Lei Orgânica n.º 2/2010](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2010-335688), de 16 de junho, e do artigo 107.º da [Lei n.º 64-B/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), de 30 de dezembro, que aprova o Orçamento do Estado para 2012.
