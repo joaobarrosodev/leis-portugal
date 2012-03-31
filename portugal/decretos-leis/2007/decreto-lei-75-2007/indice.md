@@ -66,10 +66,16 @@
 
 [Artigo 26.º — Sucessão](artigo-0026.md)
 
+[Artigo 26.º-A — Critérios de seleção de pessoal](artigo-0026-a.md)
+
+[Artigo 26.º-B — Património](artigo-0026-b.md)
+
 [Artigo 27.º — Comissões de serviço](artigo-0027.md)
 
 [Artigo 28.º — Norma revogatória](artigo-0028.md)
 
 [Artigo 29.º — Entrada em vigor](artigo-0029.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — Quadro de cargos de direcção](anexo/anexo.md)

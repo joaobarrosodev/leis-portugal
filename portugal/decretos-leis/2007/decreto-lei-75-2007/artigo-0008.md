@@ -9,3 +9,5 @@ b) Ordenar a cessação de actividades, a imobilização de equipamentos ou o en
 c) Solicitar a colaboração das autoridades policiais para impor o cumprimento das normas e determinações que por razões de segurança devam ter execução imediata, no âmbito de actos de gestão pública;
 
 d) Aplicar as demais sanções previstas na lei.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 73/2012 - Diário da República n.º 61/2012, Série I de 2012-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2012-553925), em vigor a partir de 2012-03-31
