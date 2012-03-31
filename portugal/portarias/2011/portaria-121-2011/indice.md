@@ -16,4 +16,6 @@
 
 [Artigo 7.º — Pagamento](artigo-0007.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo](anexo/anexo.md)
