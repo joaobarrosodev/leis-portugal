@@ -4,6 +4,8 @@
 
 ### Capítulo I — Natureza, âmbito e competência
 
+> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 58/2012 - Diário da República n.º 53/2012, Série I de 2012-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2012-553450), em vigor a partir de 2012-04-01
+
 [Artigo 1.º — Natureza](artigo-0001.md)
 
 [Artigo 2.º — Sede e âmbito](artigo-0002.md)
@@ -13,6 +15,8 @@
 [Artigo 4.º — Princípios fundamentais](artigo-0004.md)
 
 ### Capítulo II — Órgãos e serviços
+
+> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 58/2012 - Diário da República n.º 53/2012, Série I de 2012-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2012-553450), em vigor a partir de 2012-04-01
 
 [Artigo 5.º — Estrutura](artigo-0005.md)
 
@@ -42,7 +46,11 @@
 
 ### Capítulo IV — Pessoal
 
+> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 58/2012 - Diário da República n.º 53/2012, Série I de 2012-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2012-553450), em vigor a partir de 2012-04-01
+
 #### Secção I — Quadro e carreiras
+
+> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 58/2012 - Diário da República n.º 53/2012, Série I de 2012-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2012-553450), em vigor a partir de 2012-04-01
 
 [Artigo 17.º — Quadro privativo](artigo-0017.md)
 
@@ -62,6 +70,8 @@
 
 #### Secção II — Direitos e deveres
 
+> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 58/2012 - Diário da República n.º 53/2012, Série I de 2012-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2012-553450), em vigor a partir de 2012-04-01
+
 [Artigo 24.º — Remunerações](artigo-0024.md)
 
 [Artigo 25.º — Identificação e livre trânsito](artigo-0025.md)
@@ -80,6 +90,8 @@
 
 ### Capítulo IV — Disposições transitórias
 
+> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 58/2012 - Diário da República n.º 53/2012, Série I de 2012-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2012-553450), em vigor a partir de 2012-04-01
+
 [Artigo 30.º — Preenchimento transitório de lugares](artigo-0030.md)
 
 [Artigo 31.º — Valor do suplemento](artigo-0031.md)
@@ -87,3 +99,5 @@
 [Assinatura](assinatura.md)
 
 ## Anexo
+
+> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 58/2012 - Diário da República n.º 53/2012, Série I de 2012-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2012-553450), em vigor a partir de 2012-04-01

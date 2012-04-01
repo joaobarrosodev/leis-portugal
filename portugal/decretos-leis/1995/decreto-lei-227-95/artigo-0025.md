@@ -11,3 +11,5 @@ c) Obtenção, mediante acordo dos responsáveis, do material e equipamento indi
 d) Requisição, para exame, consulta e junção aos autos, de processos e documentos ou das respectivas certidões, bem como de quaisquer outros elementos existentes nos livros, registos e arquivos dos serviços inspeccionados ou fiscalizados.
 
 2 - O acesso às instalações e a circulação pelos locais onde as forças e serviços de segurança exercem as suas actividades são feitos mediante apresentação pessoal ao mais alto responsável que, no momento da diligência, se encontre no local e comunicação, logo que possível, ao dirigente máximo do serviço visado.
+
+> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 58/2012 - Diário da República n.º 53/2012, Série I de 2012-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2012-553450), em vigor a partir de 2012-04-01

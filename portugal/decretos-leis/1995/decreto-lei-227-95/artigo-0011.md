@@ -27,3 +27,5 @@ b) Organizar e actualizar o cadastro do pessoal;
 c) Elaborar e executar o orçamento e a contabilidade, bem como o expediente a eles respeitante;
 
 d) Preparar a aquisição e assegurar a gestão dos bens afectos à IGAI, bem como manter actualizado o respectivo inventário.
+
+> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 58/2012 - Diário da República n.º 53/2012, Série I de 2012-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2012-553450), em vigor a partir de 2012-04-01
