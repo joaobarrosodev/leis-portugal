@@ -1,10 +1,14 @@
 ###### Artigo 1.º
 
-1 - São fixadas em 4 %, 9 % e 16 %, respectivamente, as taxas do imposto sobre o valor acrescentado a que se referem as alíneas a), b) e c) do n.º 1 do artigo 18.º do Código sobre o Valor Acrescentado, aprovado pelo Decreto-Lei n.º 394-B/84, de 26 de Dezembro, a aplicar às transmissões de bens e prestações de serviços que se considerem efectuadas nas Regiões Autónomas dos Açores e da Madeira e nas importações cujo desembaraço alfandegário tenha lugar nas mesmas Regiões.
+1 - São fixadas em 4 %, 9 % e 16 %, respetivamente, as taxas do imposto sobre o valor acrescentado a que se referem as alíneas a), b) e c) do n.º 1 do artigo 18.º do Código do Imposto sobre o Valor Acrescentado, aprovado pelo Decreto-Lei n.º 394-B/84, de 26 de dezembro, a aplicar às transmissões de bens e prestações de serviços que se considerem efetuadas na Região Autónoma dos Açores e nas importações cujo desembaraço alfandegário tenha lugar nesta região.
 
-2 - Para efeitos do disposto no número anterior, as operações tributáveis considerar-se-ão localizadas no continente ou nas Regiões Autónomas dos Açores e da Madeira, de acordo com os critérios estabelecidos pelo artigo 6.º do Código do Imposto sobre o Valor Acrescentado, com as devidas adaptações.
+2 - São fixadas em 5 %, 12 % e 22 %, respetivamente, as taxas do imposto sobre o valor acrescentado a que se referem as alíneas a), b) e c) do n.º 1 do artigo 18.º do Código do Imposto sobre o Valor Acrescentado, aprovado pelo Decreto-Lei n.º 394-B/84, de 26 de dezembro, a aplicar às transmissões de bens e prestações de serviços que se considerem efetuadas na Região Autónoma da Madeira e nas importações cujo desembaraço alfandegário tenha lugar nesta região.
 
-3 - Não obstante o disposto no n.º 2, as prestações de serviços de transporte entre o continente e as Regiões Autónomas dos Açores e da Madeira e vice-versa serão consideradas, para efeitos do presente diploma, como tributáveis no local do estabelecimento estável a partir do qual são efectuadas.
+3 - Para efeitos do disposto nos números anteriores, as operações tributáveis consideram-se localizadas no continente, na Região Autónoma dos Açores ou na Região Autónoma da Madeira, de acordo com os critérios estabelecidos pelo artigo 6.º do Código do Imposto sobre o Valor Acrescentado, com as devidas adaptações.
+
+4 - Não obstante o disposto no número anterior, as prestações de serviços de transporte entre o continente e as Regiões Autónomas dos Açores e da Madeira e vice-versa são consideradas, para efeitos do presente diploma, como tributáveis no local do estabelecimento estável a partir do qual são efetuadas.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 14-A/2012 - Diário da República n.º 65/2012, 2º Suplemento, Série I de 2012-03-30](https://diariodarepublica.pt/dr/detalhe/lei/14-a-2012-427611), em vigor a partir de 2012-04-01
 
 > Alterado pelo/a Artigo 106.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01
 
