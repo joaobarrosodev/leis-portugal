@@ -2,13 +2,13 @@
 
 Para efeitos do presente regulamento, aplicam-se as seguintes definições:
 
-a) «Taxas» são os montantes cobrados pela Agência e devidos pelos requerentes para a obtenção, manutenção ou alteração dos certificados mencionados no artigo 15.º do Regulamento (CE) n.º 1592/2002, os quais são emitidos, mantidos ou alterados pela Agência;
+a) «Taxas» são os montantes cobrados pela Agência e devidos pelos requerentes pelas operações de certificação;
 
-b) «Honorários» são os montantes cobrados pela Agência e devidos pelos requerentes que beneficiam de outros serviços prestados pela Agência para além das operações de certificação;
+b) «Honorários» são os montantes cobrados pela Agência e devidos pelos requerentes por serviços prestados pela Agência distintos das operações de certificação, nomeadamente o fornecimento de produtos;
 
-c) «Operações de certificação» são todas as actividades realizadas pela Agência, directa ou indirectamente, para fins de emissão, manutenção ou alteração dos certificados mencionados no artigo 15.º do Regulamento (CE) n.º 1592/2002;
+c) «Operações de certificação» são todas as atividades realizadas pela Agência, direta ou indiretamente, para fins de emissão, manutenção ou alteração dos certificados nos termos do Regulamento (CE) n.º 216/2008 e das suas regras de execução;
 
-d) «Requerente» é a pessoa singular ou colectiva que solicita um serviço prestado pela Agência, nomeadamente a emissão, manutenção ou alteração de um certificado;
+d) «Requerente» é qualquer pessoa singular ou coletiva que peça para beneficiar de uma operação de certificação ou de um serviço prestado pela Agência;
 
 e) «Despesas de deslocação» são os custos de transporte, de alojamento e refeições, despesas acessórias e ajudas de custo, pagas ao pessoal no âmbito de operações de certificação;
 

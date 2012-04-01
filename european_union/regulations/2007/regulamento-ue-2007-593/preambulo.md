@@ -8,11 +8,11 @@ A COMISSÃO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia,
 
-Tendo em conta o Regulamento (CE) n.º 1592/2002 do Parlamento Europeu e do Conselho, de 15 de Julho de 2002, relativo a regras comuns no domínio da aviação civil e que cria a Agência Europeia para a Segurança da Aviação ([^1^](http://publications.europa.eu/resource/cellar/2152fd00-8669-4046-bcae-3af34e1b5292.0018.03/DOC_1#E0001)) e, nomeadamente o n.º 1 do seu artigo 53.º,
+Tendo em conta o Regulamento (CE) n.º 1592/2002 do Parlamento Europeu e do Conselho, de 15 de Julho de 2002, relativo a regras comuns no domínio da aviação civil e que cria a Agência Europeia para a Segurança da Aviação ([^1^](http://publications.europa.eu/resource/cellar/54ea5e3d-cfe2-4c0c-949c-408c2f81d523.0018.03/DOC_1#E0001)) e, nomeadamente o n.º 1 do seu artigo 53.º,
 
 Após consulta do Conselho de Administração da Agência Europeia para a Segurança da Aviação,
 
-(1) O Regulamento (CE) n.º 488/2005 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/2152fd00-8669-4046-bcae-3af34e1b5292.0018.03/DOC_1#E0002)) estabeleceu os honorários e as taxas cobrados pela Agência Europeia para a Segurança da Aviação (a seguir denominada «a Agência»).
+(1) O Regulamento (CE) n.º 488/2005 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/54ea5e3d-cfe2-4c0c-949c-408c2f81d523.0018.03/DOC_1#E0002)) estabeleceu os honorários e as taxas cobrados pela Agência Europeia para a Segurança da Aviação (a seguir denominada «a Agência»).
 
 (2) As receitas da Agência consistem numa contribuição da Comunidade e de países terceiros europeus que tenham celebrado os acordos referidos no artigo 55.º do Regulamento (CE) n.º 1592/2002, nas taxas pagas pelos requerentes de certificados e homologações emitidos, mantidos ou alterados pela Agência e nos preços e taxas cobrados por publicações, tratamento de recursos, formação e qualquer outro serviço prestado pela Agência.
 

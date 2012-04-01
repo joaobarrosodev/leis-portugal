@@ -76,10 +76,14 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/2152fd00-8669-4046-bcae-3af34e1b5292.0018.03/DOC_1#src.E0001)) JO L 240 de 7.9.2002, p. 1. Regulamento com a redacção que lhe foi dada pelo Regulamento (CE) n.º 1701/2003 da Comissão (JO L 243 de 27.9.2003, p. 5).
+> ([^1^](http://publications.europa.eu/resource/cellar/54ea5e3d-cfe2-4c0c-949c-408c2f81d523.0018.03/DOC_1#src.E0001)) JO L 240 de 7.9.2002, p. 1. Regulamento com a redacção que lhe foi dada pelo Regulamento (CE) n.º 1701/2003 da Comissão (JO L 243 de 27.9.2003, p. 5).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/2152fd00-8669-4046-bcae-3af34e1b5292.0018.03/DOC_1#src.E0002)) JO L 81 de 30.3.2005, p. 7. Regulamento alterado pelo Regulamento (CE) n.º 779/2006 (JO L 137 de 25.5.2006, p. 3).
+> ([^2^](http://publications.europa.eu/resource/cellar/54ea5e3d-cfe2-4c0c-949c-408c2f81d523.0018.03/DOC_1#src.E0002)) JO L 81 de 30.3.2005, p. 7. Regulamento alterado pelo Regulamento (CE) n.º 779/2006 (JO L 137 de 25.5.2006, p. 3).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/2152fd00-8669-4046-bcae-3af34e1b5292.0018.03/DOC_1#src.E0003)) JO L 145 de 31.5.2001, p. 43.
+> ([^3^](http://publications.europa.eu/resource/cellar/54ea5e3d-cfe2-4c0c-949c-408c2f81d523.0018.03/DOC_1#src.E0003)) JO L 145 de 31.5.2001, p. 43.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/2152fd00-8669-4046-bcae-3af34e1b5292.0018.03/DOC_1#src.E0017)) Regulamento (CE) n.º 2042/2003 da Comissão de 20 de Novembro de 2003 relativo à aeronavegabilidade permanente das aeronaves e dos produtos, peças e equipamentos aeronáuticos, bem como à certificação das entidades e do pessoal envolvidos nestas tarefas (JO L 315 de 28.11.2003, p. 1), com a redacção que lhe foi dada pelo Regulamento (CE) n.º 376/2007 (JO L 94 de 4.4.2007, p. 18).
+> ([^4^](http://publications.europa.eu/resource/cellar/54ea5e3d-cfe2-4c0c-949c-408c2f81d523.0018.03/DOC_1#src.E0004)) JO L 79 de 19.3.2008, p. 1.
+
+> ([^5^](http://publications.europa.eu/resource/cellar/54ea5e3d-cfe2-4c0c-949c-408c2f81d523.0018.03/DOC_1#src.E0018)) Regulamento (CE) n.º 2042/2003 da Comissão de 20 de Novembro de 2003 relativo à aeronavegabilidade permanente das aeronaves e dos produtos, peças e equipamentos aeronáuticos, bem como à certificação das entidades e do pessoal envolvidos nestas tarefas (JO L 315 de 28.11.2003, p. 1), com a redacção que lhe foi dada pelo Regulamento (CE) n.º 376/2007 (JO L 94 de 4.4.2007, p. 18).
+
+> ([^6^](http://publications.europa.eu/resource/cellar/54ea5e3d-cfe2-4c0c-949c-408c2f81d523.0018.03/DOC_1#src.E0021)) Trata-se de uma lista de operações não exaustiva. O facto de uma operação não figurar nesta parte não significa necessariamente que a Agência Europeia para a Segurança da Aviação não a possa efetuar.

@@ -1,6 +1,6 @@
 ### Operações pelas quais é facturado um montante fixo
 
-Tabela 1: Certificados-tipo e certificados-tipo restritos (referidos na subparte B e subparte O do anexo ao Regulamento (CE) n.º 1702/2003 [(^1^)](http://publications.europa.eu/resource/cellar/2152fd00-8669-4046-bcae-3af34e1b5292.0018.03/DOC_1#E0007))
+Tabela 1: Certificados-tipo e certificados-tipo restritos (referidos na subparte B e subparte O do anexo ao Regulamento (CE) n.º 1702/2003 [(^1^)](http://publications.europa.eu/resource/cellar/54ea5e3d-cfe2-4c0c-949c-408c2f81d523.0018.03/DOC_1#E0008))
 
 | (EUR) |  |
 | --- | --- |
@@ -36,7 +36,7 @@ Tabela 2: Variantes de certificados-tipo ou certificados-tipo restritos
 
 | (EUR) |  |
 | --- | --- |
-|  | Montante fixo [(^1^)](http://publications.europa.eu/resource/cellar/2152fd00-8669-4046-bcae-3af34e1b5292.0018.03/DOC_1#E0008) |
+|  | Montante fixo [(^1^)](http://publications.europa.eu/resource/cellar/54ea5e3d-cfe2-4c0c-949c-408c2f81d523.0018.03/DOC_1#E0009) |
 | Aeronaves de asas fixas |  |
 | Mais de 150 000 kg | 1 000 000 |
 | Mais de 50 000 kg a 150 000 kg | 500 000 |
@@ -68,7 +68,7 @@ Tabela 3: Certificados-tipo suplementares (referidos na subparte E do anexo ao R
 
 | (EUR) |  |  |  |
 | --- | --- | --- | --- |
-|  | Montante fixo [(^1^)](http://publications.europa.eu/resource/cellar/2152fd00-8669-4046-bcae-3af34e1b5292.0018.03/DOC_1#E0009) |  |  |
+|  | Montante fixo [(^1^)](http://publications.europa.eu/resource/cellar/54ea5e3d-cfe2-4c0c-949c-408c2f81d523.0018.03/DOC_1#E0010) |  |  |
 | Complexo | Standard | Simples |  |
 | Aeronaves de asas fixas |  |  |  |
 | Mais de 150 000 kg | 25 000 | 6 000 | 3 000 |
@@ -97,7 +97,7 @@ Tabela 4: Grandes alterações e grandes reparações (referidas nas subpartes D
 
 | (EUR) |  |  |  |
 | --- | --- | --- | --- |
-|  | Montante fixo [(^1^)](http://publications.europa.eu/resource/cellar/2152fd00-8669-4046-bcae-3af34e1b5292.0018.03/DOC_1#E0010) [(^2^)](http://publications.europa.eu/resource/cellar/2152fd00-8669-4046-bcae-3af34e1b5292.0018.03/DOC_1#E0011) |  |  |
+|  | Montante fixo [(^1^)](http://publications.europa.eu/resource/cellar/54ea5e3d-cfe2-4c0c-949c-408c2f81d523.0018.03/DOC_1#E0011) [(^2^)](http://publications.europa.eu/resource/cellar/54ea5e3d-cfe2-4c0c-949c-408c2f81d523.0018.03/DOC_1#E0012) |  |  |
 | Complexo | Standard | Simples |  |
 | Aeronaves de asas fixas |  |  |  |
 | Mais de 150 000 kg | 20 000 | 6 000 | 3 000 |
@@ -126,7 +126,7 @@ Tabela 5: Pequenas alterações e pequenas reparações (referidas nas subpartes
 
 | (EUR) |  |
 | --- | --- |
-|  | Montante fixo [(^1^)](http://publications.europa.eu/resource/cellar/2152fd00-8669-4046-bcae-3af34e1b5292.0018.03/DOC_1#E0012) [(^2^)](http://publications.europa.eu/resource/cellar/2152fd00-8669-4046-bcae-3af34e1b5292.0018.03/DOC_1#E0013) |
+|  | Montante fixo [(^1^)](http://publications.europa.eu/resource/cellar/54ea5e3d-cfe2-4c0c-949c-408c2f81d523.0018.03/DOC_1#E0013) [(^2^)](http://publications.europa.eu/resource/cellar/54ea5e3d-cfe2-4c0c-949c-408c2f81d523.0018.03/DOC_1#E0014) |
 | Aeronaves de asas fixas |  |
 | Mais de 150 000 kg | 500 |
 | Mais de 50 000 kg a 150 000 kg | 500 |
@@ -151,7 +151,7 @@ Tabela 6: Taxa anual para titulares de certificados-tipo e certificados-tipo res
 
 | (EUR) |  |  |
 | --- | --- | --- |
-|  | Montante fixo [(^1^)](http://publications.europa.eu/resource/cellar/2152fd00-8669-4046-bcae-3af34e1b5292.0018.03/DOC_1#E0014) [(^2^)](http://publications.europa.eu/resource/cellar/2152fd00-8669-4046-bcae-3af34e1b5292.0018.03/DOC_1#E0015) [(^3^)](http://publications.europa.eu/resource/cellar/2152fd00-8669-4046-bcae-3af34e1b5292.0018.03/DOC_1#E0016) |  |
+|  | Montante fixo [(^1^)](http://publications.europa.eu/resource/cellar/54ea5e3d-cfe2-4c0c-949c-408c2f81d523.0018.03/DOC_1#E0015) [(^2^)](http://publications.europa.eu/resource/cellar/54ea5e3d-cfe2-4c0c-949c-408c2f81d523.0018.03/DOC_1#E0016) [(^3^)](http://publications.europa.eu/resource/cellar/54ea5e3d-cfe2-4c0c-949c-408c2f81d523.0018.03/DOC_1#E0017) |  |
 |  | Modelo UE | Modelo não UE |
 | Aeronaves de asas fixas |  |  |
 | Mais de 150 000 kg | 270 000 | 90 000 |
@@ -229,7 +229,7 @@ Tabela 8: Certificação da Entidade de Produção [referida na sub-parte G do A
 
 | (EUR) |  |  |
 | --- | --- | --- |
-|  | Taxa de certificação [(^1^)](http://publications.europa.eu/resource/cellar/2152fd00-8669-4046-bcae-3af34e1b5292.0018.03/DOC_1#E0018) | Taxa de vigilância [(^1^)](http://publications.europa.eu/resource/cellar/2152fd00-8669-4046-bcae-3af34e1b5292.0018.03/DOC_1#E0018) |
+|  | Taxa de certificação [(^1^)](http://publications.europa.eu/resource/cellar/54ea5e3d-cfe2-4c0c-949c-408c2f81d523.0018.03/DOC_1#E0019) | Taxa de vigilância [(^1^)](http://publications.europa.eu/resource/cellar/54ea5e3d-cfe2-4c0c-949c-408c2f81d523.0018.03/DOC_1#E0019) |
 | Pessoal afecto: menos de 5 | 3 000 | 2 300 |
 | Entre 5 e 9 | 5 000 | 4 000 |
 | Entre 10 e 49 | 11 000 | 8 000 |
@@ -240,7 +240,7 @@ Tabela 8: Certificação da Entidade de Produção [referida na sub-parte G do A
 
 | (EUR) |  |
 | --- | --- |
-| Classificação técnica | Montante fixo baseado na classificação técnica [(^1^)](http://publications.europa.eu/resource/cellar/2152fd00-8669-4046-bcae-3af34e1b5292.0018.03/DOC_1#E0019) |
+| Classificação técnica | Montante fixo baseado na classificação técnica [(^1^)](http://publications.europa.eu/resource/cellar/54ea5e3d-cfe2-4c0c-949c-408c2f81d523.0018.03/DOC_1#E0020) |
 | A 1 | 11 000 |
 | A 2 | 2 500 |
 | A 3 | 5 000 |

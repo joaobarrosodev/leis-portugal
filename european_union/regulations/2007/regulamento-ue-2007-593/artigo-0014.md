@@ -12,4 +12,6 @@ d) Para os requerentes a quem tenham sido cobradas as taxas de vigilância refer
 
 2. Não obstante o disposto no artigo 13.º, o Regulamento (CE) n.º 488/2005 continuará a ser aplicável relativamente a quaisquer honorários e taxas não abrangidos pelo âmbito de aplicação do presente regulamento em conformidade com o disposto no n.º 1.
 
+3. O anexo do presente regulamento deve ser revisto periodicamente para garantir que as informações pertinentes relativas aos pressupostos que estão na base das receitas e despesas previstas da Agência sejam devidamente repercutidas nos montantes das taxas ou honorários por ela cobrados. O presente regulamento e o seu anexo podem ser revistos em qualquer altura, se necessário, e obrigatoriamente cinco anos, o mais tardar, após a sua entrada em vigor.
+
 O presente regulamento é obrigatório em todos os seus elementos e directamente aplicável em todos os Estados-Membros.
