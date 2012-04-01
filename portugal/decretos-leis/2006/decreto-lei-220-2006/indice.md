@@ -82,6 +82,8 @@
 
 [Artigo 34.º — Montante único das prestações de desemprego](artigo-0034.md)
 
+[Artigo 34.º-A — Pagamento parcial do montante único das prestações de desemprego](artigo-0034-a.md)
+
 [Artigo 35.º — Actualização do valor do indexante dos apoios sociais](artigo-0035.md)
 
 ### Capítulo V — Duração das prestações
@@ -110,7 +112,7 @@
 
 [Artigo 44.º — Regime de faltas](artigo-0044.md)
 
-[Artigo 45.º — Situação de doença](artigo-0045.md)
+[Artigo 45.º — Situação de incapacidade temporária por doença](artigo-0045.md)
 
 [Artigo 46.º — Justificação de recusas e desistências de medidas activas de emprego](artigo-0046.md)
 

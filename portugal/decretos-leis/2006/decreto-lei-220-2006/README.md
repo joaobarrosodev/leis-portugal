@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-01-01 | Decreto-Lei n.º 64/2012 e mais 1 ato |
 | 2009-04-01 | Decreto-Lei n.º 68/2009 |
 | 2010-07-01 | Decreto-Lei n.º 72/2010 |
+| 2012-04-01 | Declaração de Retificação n.º 23/2012 e mais 1 ato |
