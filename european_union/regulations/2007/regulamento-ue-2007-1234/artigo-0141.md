@@ -8,10 +8,10 @@ a) As importações forem efectuadas a um preço inferior ao nível notificado p
 
 b) O volume das importações exceder em qualquer ano um determinado nível («volume de desencadeamento»).
 
-1. O volume de desencadeamento baseia-se nas oportunidades de acesso ao mercado, definidas, se aplicável, como a percentagem das importações do consumo interno correspondente durante os três anos anteriores.
+O volume de desencadeamento baseia-se nas oportunidades de acesso ao mercado, definidas, se aplicável, como a percentagem das importações do consumo interno correspondente durante os três anos anteriores.
 
 2. Não são impostos direitos de importação adicionais se for improvável que as importações perturbem o mercado comunitário ou se os efeitos forem desproporcionados em relação ao objectivo pretendido.
 
 3. Para efeitos da alínea a) do n.º 1, os preços de importação são determinados com base nos preços de importação CIF da remessa em causa.
 
-3. Os preços de importação CIF são confrontados com os preços representativos do produto em causa no mercado mundial ou no mercado comunitário de importação do produto.
+Os preços de importação CIF são confrontados com os preços representativos do produto em causa no mercado mundial ou no mercado comunitário de importação do produto.

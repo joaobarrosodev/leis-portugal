@@ -69,7 +69,7 @@
 | Artigo 61.º | Artigo 118.º-ZA |
 | Artigo 62.º | Artigo 118.º-ZB |
 | Artigo 63.º | Artigo 121.º, primeiro parágrafo, alínea m) |
-| [▼C3](http://publications.europa.eu/resource/celex/32009R0491R%2802%29) |  |
+| [▼C4](http://publications.europa.eu/resource/celex/32009R0491R%2802%29) |  |
 | Artigo 64.º, n.º 1, alínea a) | Artigo 122.º, segundo parágrafo |
 | Artigo 64.º, n.º 1, alíneas b) e c), subalíneas i) a iv) | Artigo 122.º, terceiro parágrafo |
 | Artigo 64.º, n.º 1, alínea c), subalíneas v) a viii) | Artigo 122.º, quarto parágrafo |
@@ -79,7 +79,7 @@
 | Artigo 65.º, n.º 1, alíneas a) a c) | Artigo 123.º, n.º 3 |
 | Artigo 65.º, n.º 1, alínea d) | Artigo 125.º-O, n.º 1, alínea b) |
 | Artigo 65.º, n.º 2 | Artigo 125.º-O, n.º 2, segundo parágrafo |
-| [▼C3](http://publications.europa.eu/resource/celex/32009R0491R%2802%29) |  |
+| [▼C4](http://publications.europa.eu/resource/celex/32009R0491R%2802%29) |  |
 | Artigo 66.º n.º 1 | Artigo 125.º-O, n.º 3, alínea b) |
 | [▼M10](http://publications.europa.eu/resource/celex/32009R0491) |  |
 | Artigo 66.º, n.º 2 | Artigo 125.º-O, n.º 3 |

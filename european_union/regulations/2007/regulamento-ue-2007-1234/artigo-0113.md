@@ -32,4 +32,4 @@ b) Podem, nomeadamente, incidir na qualidade, classificação em categorias, pes
 
 3. Salvo disposição em contrário adoptada pela Comissão em conformidade com os critérios referidos na alínea a) do n.º 2, os produtos para os quais tenham sido estabelecidas normas de comercialização só podem ser comercializados na Comunidade se respeitarem essas normas.
 
-3. Sem prejuízo de quaisquer disposições específicas que possam ser adoptadas pela Comissão ao abrigo do artigo 194.º, os Estados-Membros verificam a conformidade dos produtos com essas normas e aplicam as sanções adequadas.
+Sem prejuízo de quaisquer disposições específicas que possam ser adoptadas pela Comissão ao abrigo do artigo 194.º, os Estados-Membros verificam a conformidade dos produtos com essas normas e aplicam as sanções adequadas.

@@ -6,4 +6,4 @@ Disposições comuns relativas às organizações de produtores e às organizaç
 
 2. As organizações de produtores reconhecidas ou aprovadas nos termos dos Regulamentos (CE) n.º 865/2004, (CE) n.º 1952/2005 e (CE) n.º 1544/2006 devem ser consideradas organizações de produtores reconhecidas ao abrigo do artigo 122.º do presente regulamento.
 
-2. As organizações interprofissionais reconhecidas ou aprovadas nos termos dos Regulamentos (CEE) n.º 2077/92 e (CE) n.º 8652/2004 devem ser consideradas organizações interprofissionais reconhecidas ao abrigo do artigo 123.º do presente regulamento.
+As organizações interprofissionais reconhecidas ou aprovadas nos termos dos Regulamentos (CEE) n.º 2077/92 e (CE) n.º 8652/2004 devem ser consideradas organizações interprofissionais reconhecidas ao abrigo do artigo 123.º do presente regulamento.

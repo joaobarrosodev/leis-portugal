@@ -24,4 +24,4 @@ Nos casos previstos no segundo parágrafo, o Estado-Membro concede a ajuda para 
 
 2. As quantidades de fibras elegíveis para ajuda são limitadas em função das superfícies que tenham sido objecto de um dos contratos ou compromissos referidos no artigo 91.º.
 
-2. Os limites referidos no primeiro parágrafo são fixados pelos Estados-Membros de modo a respeitar as quantidades nacionais garantidas referidas no artigo 94.º.
+Os limites referidos no primeiro parágrafo são fixados pelos Estados-Membros de modo a respeitar as quantidades nacionais garantidas referidas no artigo 94.º.

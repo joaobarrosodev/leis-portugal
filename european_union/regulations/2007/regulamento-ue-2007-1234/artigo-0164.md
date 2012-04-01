@@ -6,13 +6,13 @@ Fixação das restituições à exportação
 
 2. As restituições são fixadas pela Comissão.
 
-2. As restituições podem ser fixadas:
+As restituições podem ser fixadas:
 
 a) Periodicamente;
 
 b) Por concurso, no caso dos produtos em relação aos quais tenha sido previsto tal processo antes da data de aplicação do presente regulamento nos termos do n.º 2 do artigo 204.º.
 
-2. Excepto em caso de fixação por concurso, a lista dos produtos em relação aos quais é concedida uma restituição e o montante das restituições à exportação são fixados, pelo menos, uma vez de três em três meses. No entanto, o montante das restituições pode ser mantido ao mesmo nível durante mais de três meses e, se necessário, ser alterado pela Comissão no intervalo entre duas fixações, sem a assistência do Comité a que se refere o n.º 1 do artigo 195.º, a pedido de um Estado-Membro ou por sua própria iniciativa.
+Excepto em caso de fixação por concurso, a lista dos produtos em relação aos quais é concedida uma restituição e o montante das restituições à exportação são fixados, pelo menos, uma vez de três em três meses. No entanto, o montante das restituições pode ser mantido ao mesmo nível durante mais de três meses e, se necessário, ser alterado pela Comissão no intervalo entre duas fixações, sem a assistência do Comité a que se refere o n.º 1 do artigo 195.º, a pedido de um Estado-Membro ou por sua própria iniciativa.
 
 3. As restituições para determinado produto são fixadas tendo em conta um ou mais dos seguintes elementos:
 
@@ -40,4 +40,4 @@ i) No que respeita aos sectores da carne de suíno, dos ovos e da carne de aves 
 
 4. Pode ser fixada pela Comissão uma correcção aplicável às restituições à exportação no que diz respeito aos sectores dos cereais e do arroz. No entanto, se necessário, a Comissão pode alterar as correcções, sem a assistência do Comité a que se refere o n.º 1 do artigo 195.º.
 
-4. O primeiro parágrafo pode ser igualmente aplicado aos produtos exportados sob a forma de mercadorias constantes do Anexo XX.
+O primeiro parágrafo pode ser igualmente aplicado aos produtos exportados sob a forma de mercadorias constantes do Anexo XX.

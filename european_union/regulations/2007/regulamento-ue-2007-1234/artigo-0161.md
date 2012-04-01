@@ -32,7 +32,7 @@ j) Carne de aves de capoeira;
 
 k) Álcool etílico agrícola.
 
-1. Na aplicação do primeiro parágrafo, a Comissão atende à necessidade de certificados de exportação para a gestão dos mercados em causa e, em especial, para vigiar as exportações dos produtos em questão.
+Na aplicação do primeiro parágrafo, a Comissão atende à necessidade de certificados de exportação para a gestão dos mercados em causa e, em especial, para vigiar as exportações dos produtos em questão.
 
 2. Os artigos 131.º a 133.º são aplicáveis *mutatis mutandis*.
 

@@ -18,7 +18,7 @@ a) As quantidades de beterraba abrangidas pela alínea a) do n.º 3 relativament
 
 b) O rendimento correspondente previsto.
 
-4. Os Estados-Membros podem solicitar informações adicionais.
+Os Estados-Membros podem solicitar informações adicionais.
 
 5. As empresas açucareiras que, antes da sementeira, não tenham celebrado contratos de entrega, ao preço mínimo para a beterraba de quota, em relação a uma quantidade de beterraba equivalente à quota de açúcar que detenham, ajustada, se for caso disso, pelo coeficiente de retirada preventiva fixado nos termos do primeiro parágrafo do n.º 2 do artigo 52.º, são obrigadas a pagar pelo menos o preço mínimo da beterraba de quota por toda a beterraba açucareira que transformem em açúcar.
 

@@ -8,6 +8,6 @@ Encargo à produção
 
 3. Os Estados-Membros cobram a totalidade do encargo à produção a pagar em conformidade com o n.º 1 às empresas estabelecidas no seu território, em função da quota de que estas sejam titulares durante a campanha de comercialização em causa.
 
-3. As empresas efectuam os pagamentos o mais tardar no último dia de Fevereiro da campanha de comercialização em causa.
+As empresas efectuam os pagamentos o mais tardar no último dia de Fevereiro da campanha de comercialização em causa.
 
 4. As empresas comunitárias produtoras de açúcar ou de xarope de inulina podem exigir aos produtores de beterraba açucareira ou de cana-de-açúcar, ou aos fornecedores de chicória, que suportem até 50% do encargo à produção aplicável.

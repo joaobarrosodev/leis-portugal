@@ -28,6 +28,6 @@ c) Não podem ser tornadas obrigatórias por mais de três campanhas de comercia
 
 d) Não podem prejudicar os demais operadores do Estado-Membro em causa ou da Comunidade;
 
-3. Todavia, a condição referida na alínea b) do primeiro parágrafo não se aplica se as regras em causa forem as enumeradas nos pontos 1, 3 e 5 do anexo XVI-A. Nesse caso, a extensão das regras não pode aplicar-se por mais de uma campanha de comercialização.
+Todavia, a condição referida na alínea b) do primeiro parágrafo não se aplica se as regras em causa forem as enumeradas nos pontos 1, 3 e 5 do anexo XVI-A. Nesse caso, a extensão das regras não pode aplicar-se por mais de uma campanha de comercialização.
 
 4. As regras referidas nas subalíneas ii), iv) e v) da alínea a) do n.º 3 não podem diferir das estabelecidas no anexo XVI-A. As regras referidas na subalínea ii) da alínea a) do n.º 3 não se aplicam a produtos produzidos fora da região ou regiões determinadas a que se refere o n.º 1.

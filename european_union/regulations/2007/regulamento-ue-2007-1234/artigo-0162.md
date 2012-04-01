@@ -24,7 +24,7 @@ viii) carne de aves de capoeira;
 
 b) Aos produtos indicados na alínea a) i), ii), iii), v) e vii) a exportar sob a forma de mercadorias constantes dos Anexos XX e XXI.
 
-1. No caso do leite e dos produtos lácteos exportados sob a forma de produtos constantes da Parte IV do Anexo XX, as restituições à exportação só podem ser concedidas para produtos indicados nas alíneas a) a e) e g) da Parte XVI do Anexo I.
+No caso do leite e dos produtos lácteos exportados sob a forma de produtos constantes da Parte IV do Anexo XX, as restituições à exportação só podem ser concedidas para produtos indicados nas alíneas a) a e) e g) da Parte XVI do Anexo I.
 
 2. As restituições à exportação concedidas a produtos exportados sob a forma de mercadorias transformadas constantes dos Anexos XX e XXI não podem ser superiores às aplicáveis aos mesmos produtos, quando exportados sem transformação.
 

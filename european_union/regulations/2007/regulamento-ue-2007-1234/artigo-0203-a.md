@@ -1,10 +1,10 @@
 ###### Artigo 203.º-A — Regras transitórias nos sectores das frutas e produtos hortícolas e dos produtos transformados à base de frutas e produtos hortícolas
 
-1. Os regimes de ajuda estabelecidos nos Regulamentos (CE) n.º 2201/96 e (CE) n.º 2202/96, de 28 de Outubro de 1996, que institui um regime de ajuda aos produtores de determinados citrinos ([^87^](http://publications.europa.eu/resource/cellar/8f4268d7-4fff-4957-8bb4-18f44c022dd5.0018.03/DOC_1#E0087)) e abolidos pelo Regulamento (CE) n.º 1182/2007 mantêm-se aplicáveis a cada um dos produtos a que dizem respeito na campanha de comercialização desse produto que termina em 2008.
+1. Os regimes de ajuda estabelecidos nos Regulamentos (CE) n.º 2201/96 e (CE) n.º 2202/96, de 28 de Outubro de 1996, que institui um regime de ajuda aos produtores de determinados citrinos ([^87^](http://publications.europa.eu/resource/cellar/9fec47d1-d9d5-444d-822d-a6f705c878f0.0018.03/DOC_1#E0087)) e abolidos pelo Regulamento (CE) n.º 1182/2007 mantêm-se aplicáveis a cada um dos produtos a que dizem respeito na campanha de comercialização desse produto que termina em 2008.
 
 2. As organizações de produtores e as associações de organizações de produtores já reconhecidas ao abrigo do Regulamento (CE) n.º 2200/96 antes da data de entrada em vigor do presente regulamento continuam a ser reconhecidas ao abrigo do presente regulamento. Se for caso disso, procedem a adaptações aos requisitos do presente regulamento até 31 de Dezembro de 2010.
 
-2. As organizações de produtores e as associações de organizações de produtores já reconhecidas ao abrigo do Regulamento (CE) n.º 1182/2007 continuam a ser reconhecidas ao abrigo do presente regulamento.
+As organizações de produtores e as associações de organizações de produtores já reconhecidas ao abrigo do Regulamento (CE) n.º 1182/2007 continuam a ser reconhecidas ao abrigo do presente regulamento.
 
 3. A pedido de uma organização de produtores, um programa operacional aprovado ao abrigo do Regulamento (CE) n.º 2200/96 antes da data de aplicação do Regulamento (CE) n.º 1182/2007 pode:
 
@@ -14,7 +14,7 @@ b) Ser modificado a fim de cumprir os requisitos do presente regulamento, ou
 
 c) Ser substituído por um novo programa operacional aprovado ao abrigo do presente regulamento.
 
-3. As alíneas e) e f) do n.º 3 do artigo 103.º-D são aplicáveis aos programas operacionais apresentados em 2007 mas ainda não aprovados na data de aplicação do presente regulamento, na condição de cumprirem os critérios estabelecidos nessas alíneas.
+As alíneas e) e f) do n.º 3 do artigo 103.º-D são aplicáveis aos programas operacionais apresentados em 2007 mas ainda não aprovados na data de aplicação do presente regulamento, na condição de cumprirem os critérios estabelecidos nessas alíneas.
 
 4. Os agrupamentos de produtores aos quais tenha sido concedido um pré-reconhecimento ao abrigo do Regulamento (CE) n.º 2200/96 continuam a beneficiar do mesmo ao abrigo do presente regulamento. Os planos de reconhecimento aprovados ao abrigo do Regulamento (CE) n.º 2200/96 continuam a beneficiar dessa aceitação ao abrigo do presente regulamento. Todavia, os planos serão modificados, se necessário, de modo a permitir que o agrupamento de produtores fique em condições de satisfazer os critérios fixados no artigo 125.º-B do presente regulamento para o reconhecimento como organização de produtores. No que respeita a tais agrupamentos de produtores nos Estados-Membros que aderiram à União Europeia em 1 de Maio de 2004 ou posteriormente, as taxas de ajuda estabelecidas na alínea a) do n.º 3 do artigo 103.º-A aplicam-se aos planos de reconhecimento a partir da data de aplicação do presente regulamento.
 

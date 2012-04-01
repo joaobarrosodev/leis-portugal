@@ -4,7 +4,7 @@
 
 2. O valor máximo da assistência financeira comunitária é de 4,1 % do valor da produção comercializada de cada organização de produtores.
 
-2. Todavia, essa percentagem pode ser aumentada para 4,6 % do valor da produção comercializada desde que o montante que ultrapasse 4,1 % do valor da produção comercializada seja utilizado exclusivamente para medidas de prevenção e gestão de crises.
+Todavia, essa percentagem pode ser aumentada para 4,6 % do valor da produção comercializada desde que o montante que ultrapasse 4,1 % do valor da produção comercializada seja utilizado exclusivamente para medidas de prevenção e gestão de crises.
 
 3. A pedido de uma organização de produtores, a percentagem referida no n.º 1 é de 60 % no caso de um programa operacional ou de uma parte de um programa operacional que satisfaça, pelo menos, uma das seguintes condições:
 
@@ -12,7 +12,7 @@ a) Ser apresentado por várias organizações de produtores da Comunidade que pa
 
 b) Ser apresentado por uma ou mais organizações de produtores que participam em acções de carácter interprofissional;
 
-c) Abranger apenas apoios específicos à produção de produtos biológicos abrangidos, até 31 de Dezembro de 2008, pelo Regulamento (CEE) n.º 2092/91 do Conselho, de 24 de Junho de 1991, relativo ao modo de produção biológico de produtos agrícolas e à sua indicação nos produtos agrícolas e nos géneros alimentícios ([^64^](http://publications.europa.eu/resource/cellar/8f4268d7-4fff-4957-8bb4-18f44c022dd5.0018.03/DOC_1#E0064)) e, a partir de 1 de Janeiro de 2009, pelo Regulamento (CE) n.º 834/2007 do Conselho, de 28 de Junho de 2007, relativo à produção biológica e à rotulagem dos produtos biológicos ([^65^](http://publications.europa.eu/resource/cellar/8f4268d7-4fff-4957-8bb4-18f44c022dd5.0018.03/DOC_1#E0065));
+c) Abranger apenas apoios específicos à produção de produtos biológicos abrangidos, até 31 de Dezembro de 2008, pelo Regulamento (CEE) n.º 2092/91 do Conselho, de 24 de Junho de 1991, relativo ao modo de produção biológico de produtos agrícolas e à sua indicação nos produtos agrícolas e nos géneros alimentícios ([^64^](http://publications.europa.eu/resource/cellar/9fec47d1-d9d5-444d-822d-a6f705c878f0.0018.03/DOC_1#E0064)) e, a partir de 1 de Janeiro de 2009, pelo Regulamento (CE) n.º 834/2007 do Conselho, de 28 de Junho de 2007, relativo à produção biológica e à rotulagem dos produtos biológicos ([^65^](http://publications.europa.eu/resource/cellar/9fec47d1-d9d5-444d-822d-a6f705c878f0.0018.03/DOC_1#E0065));
 
 d) Ser apresentado por uma organização de produtores de um dos Estados-Membros que aderiram à União Europeia em 1 de Maio de 2004 ou após essa data e dizer respeito a medidas cujo termo não seja posterior ao final de 2013;
 

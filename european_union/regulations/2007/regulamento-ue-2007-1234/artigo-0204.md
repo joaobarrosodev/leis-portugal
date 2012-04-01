@@ -6,7 +6,7 @@ Entrada em vigor
 
 2. O presente regulamento é aplicável a partir de 1 de Janeiro de 2008.
 
-2. É, contudo, aplicável:
+É, contudo, aplicável:
 
 a) No que se refere aos sectores dos cereais, das sementes, do lúpulo, do azeite e da azeitona de mesa, do linho e do cânhamo, do tabaco em rama, da carne de bovino, da carne de suíno, da carne de ovino e caprino, dos ovos e da carne de aves de capoeira, a partir de 1 de Julho de 2008;
 
@@ -24,12 +24,14 @@ g) No que se refere ao sistema de contenção da produção de leite estabelecid
 
 h) No que se refere às grelhas comunitárias de classificação de carcaças a que se refere o n.º 1 do artigo 39.º, a partir de 1 de Janeiro de 2009.
 
-2. Os artigos 27.º, 39.º e 172.º são aplicáveis a partir de 1 de Janeiro de 2008 e os artigos 149.º a 152.º a partir de 1 de Julho de 2008 para todos os produtos em causa.
+Os artigos 27.º, 39.º e 172.º são aplicáveis a partir de 1 de Janeiro de 2008 e os artigos 149.º a 152.º a partir de 1 de Julho de 2008 para todos os produtos em causa.
 
 3. No que se refere ao sector do açúcar, o Título I da Parte II são aplicáveis até ao fim da campanha de comercialização de açúcar de 2014/2015.
 
 4. As disposições relacionadas com o sistema de contenção da produção de leite estabelecido no Capítulo III do Título I da Parte II são aplicáveis, nos termos do artigo 66.º, até 31 de Março de 2015.
 
 5. No que se refere à fécula de batata, a Parte II, Título I, Capítulo III, Secção III-A é aplicável até ao fim da campanha de comercialização de fécula de batata de 2011/2012.
+
+6. O artigo 27.º é aplicável com efeitos desde 1 de janeiro de 2012 até à conclusão do plano anual para 2013.
 
 O presente regulamento é obrigatório em todos os seus elementos e directamente aplicável em todos os Estados-Membros.

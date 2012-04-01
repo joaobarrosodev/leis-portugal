@@ -10,7 +10,7 @@ b) Forem entregues ao utilizador o mais tardar em 30 de Novembro da campanha de 
 
 2. A Comissão elabora uma lista dos produtos em cujo fabrico são utilizados açúcar, isoglicose ou xarope de inulina industriais.
 
-2. A lista inclui, nomeadamente:
+A lista inclui, nomeadamente:
 
 a) Bioetanol, álcool, rum, leveduras vivas e quantidades de xaropes para barrar e de xaropes para transformar em «*Rinse appelstroop*»;
 

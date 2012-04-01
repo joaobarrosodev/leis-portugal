@@ -1,6 +1,6 @@
 ###### Artigo 118.º-S — Nomes de vinhos actualmente protegidos
 
-1. Os nomes de vinhos protegidos em conformidade com os artigos 51.º e 54.º do Regulamento (CE) n.º 1493/1999 e o artigo 28.º do Regulamento (CE) n.º 753/2002 da Comissão, de 29 de Abril de 2002, que fixa certas normas de execução do Regulamento (CE) n.º 1493/1999 do Conselho no que diz respeito à designação, denominação, apresentação e protecção de determinados produtos vitivinícolas ([^76^](http://publications.europa.eu/resource/cellar/8f4268d7-4fff-4957-8bb4-18f44c022dd5.0018.03/DOC_1#E0076)) ficam automaticamente protegidos ao abrigo do presente regulamento. A Comissão inscreve-os no registo previsto no artigo 118.º-N do presente regulamento.
+1. Os nomes de vinhos protegidos em conformidade com os artigos 51.º e 54.º do Regulamento (CE) n.º 1493/1999 e o artigo 28.º do Regulamento (CE) n.º 753/2002 da Comissão, de 29 de Abril de 2002, que fixa certas normas de execução do Regulamento (CE) n.º 1493/1999 do Conselho no que diz respeito à designação, denominação, apresentação e protecção de determinados produtos vitivinícolas ([^76^](http://publications.europa.eu/resource/cellar/9fec47d1-d9d5-444d-822d-a6f705c878f0.0018.03/DOC_1#E0076)) ficam automaticamente protegidos ao abrigo do presente regulamento. A Comissão inscreve-os no registo previsto no artigo 118.º-N do presente regulamento.
 
 2. No que respeita aos nomes de vinhos protegidos já existentes a que se refere o n.º 1, os Estados-Membros transmitem à Comissão:
 

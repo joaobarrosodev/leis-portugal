@@ -24,6 +24,6 @@ e) Os acordos, decisões e práticas concertadas que possam criar discriminaçõ
 
 5. Se, após o termo do prazo de dois meses referido na alínea b) do n.º 2, a Comissão verificar que as condições de aplicação do n.º 1 não estão preenchidas, aprova uma decisão que determine a aplicabilidade do n.º 1 do artigo 81.º do Tratado ao acordo, decisão ou prática concertada em causa.
 
-5. Essa decisão da Comissão não é aplicável antes do dia da sua notificação à organização interprofissional em causa, excepto se esta tiver transmitido informações incorrectas ou utilizado abusivamente a isenção prevista no n.º 1.
+Essa decisão da Comissão não é aplicável antes do dia da sua notificação à organização interprofissional em causa, excepto se esta tiver transmitido informações incorrectas ou utilizado abusivamente a isenção prevista no n.º 1.
 
 6. No caso dos acordos plurianuais, a notificação referente ao primeiro ano é válida para os anos seguintes do acordo. Todavia, nessa eventualidade, a Comissão pode, por iniciativa própria ou a pedido de outro Estado-Membro, emitir a qualquer momento uma declaração de incompatibilidade.

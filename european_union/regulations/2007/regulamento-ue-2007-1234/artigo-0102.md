@@ -8,6 +8,6 @@ Ajuda à distribuição de produtos lácteos aos alunos
 
 3. O montante da ajuda comunitária é fixado em 18,15 EUR/100 kg para todos os leites.
 
-3. No caso dos outros produtos lácteos elegíveis, o montante das ajudas é determinado tendo em conta as componentes lácteas dos produtos em causa.
+No caso dos outros produtos lácteos elegíveis, o montante das ajudas é determinado tendo em conta as componentes lácteas dos produtos em causa.
 
 4. A ajuda referida no n.º 1 é concedida em relação a uma quantidade máxima de 0,25 litros de equivalente-leite por aluno e por dia.

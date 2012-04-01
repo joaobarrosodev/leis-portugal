@@ -6,15 +6,15 @@ Disposições nacionais específicas
 
 2. Sob reserva de autorização da Comissão, a Finlândia pode conceder ajudas para determinadas quantidades de sementes, com excepção das sementes de rabo-de-gato (*Phleum pratense* L.), e determinadas quantidades de sementes de cereais produzidas apenas nesse Estado-Membro, até à colheita de 2010, inclusive.
 
-2. Até 31 de Dezembro de 2008, a Finlândia transmite à Comissão um relatório pormenorizado sobre os resultados das ajudas autorizadas.
+Até 31 de Dezembro de 2008, a Finlândia transmite à Comissão um relatório pormenorizado sobre os resultados das ajudas autorizadas.
 
 3. Os Estados-Membros que reduzam a sua quota de açúcar de mais de 50% da quota de açúcar fixada em 20 de Fevereiro de 2006 no Anexo III ao Regulamento (CE) n.º 318/2006 podem conceder uma ajuda estatal temporária durante o período pelo qual está a ser paga a ajuda transitória aos produtores de beterraba açucareira nos termos do Capítulo 10-F do Título IV do Regulamento (CE) n.º 1782/2003. A Comissão decide, com base no pedido do Estado-Membro em causa, do montante total da ajuda estatal disponível para esta medida.
 
-3. No caso da Itália, a ajuda temporária a que se refere o primeiro parágrafo não pode exceder um total de EUR 11 por campanha de comercialização e por tonelada de beterraba açucareira, a conceder aos produtores de beterraba açucareira e ao transporte de beterraba açucareira.
+No caso da Itália, a ajuda temporária a que se refere o primeiro parágrafo não pode exceder um total de EUR 11 por campanha de comercialização e por tonelada de beterraba açucareira, a conceder aos produtores de beterraba açucareira e ao transporte de beterraba açucareira.
 
-3. A Finlândia pode conceder aos produtores de beterraba açucareira uma ajuda no montante máximo de EUR 350 por hectare e por campanha de comercialização.
+A Finlândia pode conceder aos produtores de beterraba açucareira uma ajuda no montante máximo de EUR 350 por hectare e por campanha de comercialização.
 
-3. Os Estados-Membros em causa devem informar a Comissão, no prazo de 30 dias a contar do final de cada campanha de comercialização, do montante da ajuda estatal efectivamente concedida nessa campanha de comercialização.
+Os Estados-Membros em causa devem informar a Comissão, no prazo de 30 dias a contar do final de cada campanha de comercialização, do montante da ajuda estatal efectivamente concedida nessa campanha de comercialização.
 
 4. A excepção prevista no segundo parágrafo do artigo 180.º do presente regulamento aplica-se aos auxílios concedidos pela Alemanha, no quadro nacional actual do monopólio alemão do álcool (adiante designado por «monopólio»), relativamente aos produtos comercializados pelo monopólio, após transformação, como álcool etílico de origem agrícola abrangido pelo Anexo I do Tratado sobre o Funcionamento da União Europeia (TFUE). Esta excepção aplica-se até 31 de Dezembro de 2017, sem prejuízo do n.º 1 do artigo 108.º e da primeira parte do n.º 3 do artigo 108 do TFUE e está subordinada ao respeito das seguintes disposições:
 
