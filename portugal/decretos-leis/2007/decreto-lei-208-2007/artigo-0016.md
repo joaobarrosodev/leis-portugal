@@ -21,3 +21,5 @@
 10 - A dotação de pessoal indispensável ao funcionamento das comissões instaladoras de cada ARH, I. P., referida no n.º 1 do artigo 1.º consta de mapas a propor por estas ao Governo, para aprovação por despacho conjunto dos membros do Governo responsáveis pelas áreas das finanças e do ambiente, do ordenamento do território e do desenvolvimento regional.
 
 11 - As despesas das comissões instaladoras são suportadas pelo Ministério do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional até à aprovação do respectivo orçamento.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 56/2012 - Diário da República n.º 51/2012, Série I de 2012-03-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2012-553603), em vigor a partir de 2012-04-01

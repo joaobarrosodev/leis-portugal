@@ -5,3 +5,5 @@
 2 - O direito de opção é exercido mediante declaração escrita, individual e irrevogável, dirigida ao presidente da ARH, I. P., no prazo previsto no número anterior.
 
 3 - A celebração do contrato individual de trabalho implica a exoneração do lugar de origem e a cessação do vínculo à função pública, que se torna efectiva com a publicação na 2.ª série do Diário da República.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 56/2012 - Diário da República n.º 51/2012, Série I de 2012-03-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2012-553603), em vigor a partir de 2012-04-01

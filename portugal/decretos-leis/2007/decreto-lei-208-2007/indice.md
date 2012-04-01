@@ -39,3 +39,5 @@
 [Artigo 18.º — Delegação de competências entre Administrações de Região Hidrográfica, I. P.](artigo-0018.md)
 
 [Artigo 19.º — Entrada em vigor](artigo-0019.md)
+
+[Assinatura](assinatura.md)

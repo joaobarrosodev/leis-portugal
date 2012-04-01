@@ -33,3 +33,5 @@ n) As receitas provenientes da participação em sociedades comerciais;
 o) Quaisquer outras receitas que lhe sejam atribuídas por lei, por contrato ou a qualquer outro título.
 
 3 - As receitas referidas no número anterior são consignadas à realização de despesas das ARH, I. P., durante a execução do orçamento do ano a que respeitam, podendo os saldos não utilizados transitar para o ano seguinte, nos termos do decreto-lei de execução orçamental.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 56/2012 - Diário da República n.º 51/2012, Série I de 2012-03-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2012-553603), em vigor a partir de 2012-04-01

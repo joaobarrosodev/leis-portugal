@@ -21,3 +21,5 @@ g) Elaborar o registo das zonas protegidas e identificar as zonas de captação 
 h) Prosseguir as demais atribuições referidas na Lei da Água e respectiva legislação complementar.
 
 3 - As ARH, I. P., podem delegar, total ou parcialmente, as competências referidas no n.º 7 do artigo 9.º da Lei n.º 58/2005, de 29 de Dezembro, nos termos aí previstos.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 56/2012 - Diário da República n.º 51/2012, Série I de 2012-03-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2012-553603), em vigor a partir de 2012-04-01
