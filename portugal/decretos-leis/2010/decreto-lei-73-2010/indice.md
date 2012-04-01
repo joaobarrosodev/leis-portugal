@@ -256,7 +256,9 @@
 
 [Artigo 104.º — Restantes produtos de tabaco manufacturado](anexo/artigo-0104.md)
 
-[Artigo 105.º — Taxas nas Regiões Autónomas dos Açores e da Madeira](anexo/artigo-0105.md)
+[Artigo 105.º — Taxas na Região Autónoma dos Açores](anexo/artigo-0105.md)
+
+[Artigo 105.º-A — Taxas na Região Autónoma da Madeira](anexo/artigo-0105-a.md)
 
 [Artigo 106.º — Regras especiais de introdução no consumo](anexo/artigo-0106.md)
 

@@ -1,12 +1,14 @@
-###### Artigo 105.º — Taxas nas Regiões Autónomas dos Açores e da Madeira
+###### Artigo 105.º — Taxas na Região Autónoma dos Açores
 
-1 - Aos cigarros fabricados nas Regiões Autónomas dos Açores e da Madeira por pequenos produtores cuja produção anual não exceda, individualmente, 500 t e que sejam consumidos nessas regiões, são aplicáveis as seguintes taxas:
+1 - Aos cigarros fabricados nas Regiões Autónomas dos Açores e da Madeira por pequenos produtores cuja produção anual não exceda, individualmente, 500 t e que sejam consumidos na Região Autónoma dos Açores são aplicáveis as seguintes taxas:
 
 a) Elemento específico - (euro) 15,30;
 
 b) Elemento ad valorem - 36,5 %.
 
 2 - Os cigarros ficam sujeitos, no mínimo, a 50 % do montante do imposto que resulte da aplicação do disposto no n.º 5 do artigo 103.º
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 14-A/2012 - Diário da República n.º 65/2012, 2º Suplemento, Série I de 2012-03-30](https://diariodarepublica.pt/dr/detalhe/lei/14-a-2012-427611)
 
 > Alterado pelo/a Artigo 132.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 
