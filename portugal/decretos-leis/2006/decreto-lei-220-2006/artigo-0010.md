@@ -10,7 +10,7 @@ b) Empresa em situação económica difícil, aquela que assim seja declarada no
 
 c) Empresa em reestruturação, a pertencente a sector assim declarado por diploma próprio nos termos do disposto no Decreto-Lei n.º 251/86, de 25 de Agosto, e no n.º 1 do artigo 5.º do Decreto-Lei n.º 206/87, de 16 de Maio;
 
-d) Considera-se, ainda, empresa em reestruturação aquela que assim for declarada para os efeitos previstos no presente decreto-lei através de despacho favorável do membro do Governo responsável pela área do emprego, consultado o Ministério da Economia, após apresentação de projecto que demonstre inequivocamente que a dimensão da reestruturação da empresa, necessária à sua viabilidade económica e financeira, determina a necessidade de ultrapassar os limites quantitativos fixados no n.º 4 do presente artigo.
+d) Considera-se, ainda, empresa em reestruturação aquela que assim for declarada para os efeitos previstos no presente decreto-lei através de despacho favorável do membro do Governo responsável pela área do emprego, consultados os Ministérios da Economia e do Emprego e da Solidariedade e da Segurança Social, após apresentação do projeto que demonstre inequivocamente que a dimensão da reestruturação da empresa, necessária à sua viabilidade económica e financeira, determina a necessidade de ultrapassar os limites quantitativos fixados no n.º 4 do presente artigo.
 
 3 - A consulta ao Ministério da Economia prevista na alínea d) do número anterior pode ser efectuada, designadamente, através do Gabinete de Intervenção Integrada de Reestruturação Empresarial (AGIIRE), criado pelo Decreto Regulamentar n.º 5/2005, de 12 de Julho, salvaguardando-se em qualquer dos casos a audição dos parceiros sociais sobre a situação económica e do emprego no sector em causa.
 
@@ -23,3 +23,5 @@ b) Nas empresas que empreguem mais de 250 trabalhadores, são consideradas as ce
 5 - Os limites estabelecidos no número anterior são aferidos por referência aos três últimos anos, cuja contagem se inicia na data da cessação do contrato, inclusive, e pelo número de trabalhadores da empresa no mês anterior ao da data do início do triénio, com observância do critério mais favorável.
 
 6 - Para efeitos dos n.os 4 e 5 são consideradas as pessoas singulares e colectivas, independentemente da sua natureza e das finalidades que prossigam, que beneficiem da actividade profissional de terceiros prestada em regime de trabalho subordinado ou situações legalmente equiparadas para efeitos de segurança social.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 64/2012 - Diário da República n.º 54/2012, Série I de 2012-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2012-553468), em vigor a partir de 2012-04-01

@@ -6,4 +6,16 @@
 
 3- O requerimento, de modelo próprio, é apresentado no centro de emprego da área da residência do beneficiário ou online no sítio da Internet da segurança social.
 
+4 - Os beneficiários que, durante o prazo previsto no n.º 1, se encontrem em situação de incapacidade temporária para o trabalho por motivo de doença iniciada após a data do desemprego impeditiva da sua inscrição no centro de emprego, podem inscrever-se e requerer as respetivas prestações de desemprego através de um representante.
+
+5 - Nas situações previstas no número anterior, o representante deve fazer prova do impedimento do beneficiário através do certificado de incapacidade temporária (CIT) emitido por médico dos serviços competentes do Serviço Nacional de Saúde.
+
+6 - Quando a situação de doença se prolongue para além da data inicialmente prevista, os beneficiários devem remeter ao competente serviço de segurança social a respetiva certificação médica no prazo de 5 dias úteis.
+
+7 - Após o termo do período de incapacidade temporária para o trabalho, os beneficiários devem atualizar a respetiva inscrição no centro de emprego da área da sua residência no prazo de 5 dias úteis.
+
+8 - Ao incumprimento dos prazos referidos nos n.os 6 e 7 aplica-se o disposto no n.º 2, com as necessárias adaptações.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 64/2012 - Diário da República n.º 54/2012, Série I de 2012-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2012-553468), em vigor a partir de 2012-04-01
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 68/2009 - Diário da República n.º 56/2009, Série I de 2009-03-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2009-605538), em vigor a partir de 2009-04-01

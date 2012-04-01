@@ -28,4 +28,8 @@ j) Segunda verificação, pelo centro de emprego, do incumprimento do dever de a
 
 4 - Determinam, ainda, a anulação da inscrição no centro de emprego a desistência injustificada ou exclusão justificada de trabalho socialmente necessário e formação profissional e a recusa ou desistência injustificada ou a exclusão justificada de medidas activas de emprego previstas no PPE.
 
-5 - A reinscrição no centro de emprego por parte dos beneficiários cuja inscrição foi anulada por actuação injustificada, nos termos previstos nos números anteriores, só pode verificar-se decorridos 90 dias consecutivos contados da data da decisão de anulação.
+5 - A decisão de anulação de inscrição do beneficiário nos termos dos números anteriores é proferida no prazo de 30 dias consecutivos a contar da data do conhecimento do facto que determine a anulação.
+
+6 - A reinscrição no centro de emprego por parte dos beneficiários cuja inscrição foi anulada por actuação injustificada, nos termos previstos nos números anteriores, só pode verificar-se decorridos 90 dias consecutivos contados da data da decisão de anulação.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 64/2012 - Diário da República n.º 54/2012, Série I de 2012-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2012-553468), em vigor a partir de 2012-04-01
