@@ -4,7 +4,7 @@ De salientar que, nos casos em que os produtos químicos incluídos na presente 
 
 É também de salientar que, nos casos em que os produtos químicos enumerados nesta parte do anexo são passíveis de notificação PIC devido à natureza da medida regulamentar final comunitária, estão também incluídos na lista da parte 2 do presente anexo. Esses produtos químicos são identificados pelo símbolo « + » na lista que se segue.
 
-| Produto químico | N.º CAS | N.º Einecs | Código NC | Subcategoria [(^1^)](http://publications.europa.eu/resource/cellar/2b26e23c-9047-4f64-91d1-fc98ae0bb544.0018.03/DOC_1#E0026) | Limitação de utilização [(^2^)](http://publications.europa.eu/resource/cellar/2b26e23c-9047-4f64-91d1-fc98ae0bb544.0018.03/DOC_1#E0027) | Países para os quais não é necessária notificação |
+| Produto químico | N.º CAS | N.º Einecs | Código NC | Subcategoria [(^1^)](http://publications.europa.eu/resource/cellar/a49fdd1a-9169-40c8-95da-2e507421873e.0018.03/DOC_1#E0026) | Limitação de utilização [(^2^)](http://publications.europa.eu/resource/cellar/a49fdd1a-9169-40c8-95da-2e507421873e.0018.03/DOC_1#E0027) | Países para os quais não é necessária notificação |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1,1,1-Tricloroetano | 71-55-6 | 200-756-3 | 2903 19 10 | i(2) | b |  |
 | 1,2-Dibromoetano (dibrometo de etileno) # | 106-93-4 | 203-444-5 | 2903 31 00 | p(1)-p(2) | b-b | Consultar a circular PIC em www.pic.int/ |
@@ -12,7 +12,7 @@ De salientar que, nos casos em que os produtos químicos incluídos na presente 
 |  | i(2) | b |  |  |  |  |
 | cis-1,3-Dicloropropeno ((1Z)-1,3-dicloroprop-1-eno) | 10061-01-5 | 233-195-8 | 2903 29 00 | p(1)-p(2) | b-b |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32010R0015) |  |  |  |  |  |  |
-| 1,3-Dicloropropeno [(^4^)](http://publications.europa.eu/resource/cellar/2b26e23c-9047-4f64-91d1-fc98ae0bb544.0018.03/DOC_1#E0029) | 542-75-6 | 208-826-5 | 2903 29 00 | p(1) | b |  |
+| 1,3-Dicloropropeno [(^4^)](http://publications.europa.eu/resource/cellar/a49fdd1a-9169-40c8-95da-2e507421873e.0018.03/DOC_1#E0029) | 542-75-6 | 208-826-5 | 2903 29 00 | p(1) | b |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |  |  |  |  |
 | 2-Aminobutano | 13952-84-6 | 237-732-7 | 2921 19 80 | p(1)-p(2) | b-b |  |
 | 2-Naftilamina (naftalen-2-amina) e respectivos sais + | 91-59-8, 553-00-4, 612-52-2 e outros | 202-080-4, 209-030-0, 210-313-6 e outros | 2921 45 00 | i(1) | b |  |
@@ -52,7 +52,7 @@ De salientar que, nos casos em que os produtos químicos incluídos na presente 
 | Benfuracarbe | 82560-54-1 |  | 2932 99 00 | p(1) | b |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |  |  |  |  |
 | Bensultape | 17606-31-4 |  | 2930 90 85 | p(1)-p(2) | b-b |  |
-| Benzeno [(^3^)](http://publications.europa.eu/resource/cellar/2b26e23c-9047-4f64-91d1-fc98ae0bb544.0018.03/DOC_1#E0028) | 71-43-2 | 200-753-7 | 2902 20 00 | i(2) | sr |  |
+| Benzeno [(^3^)](http://publications.europa.eu/resource/cellar/a49fdd1a-9169-40c8-95da-2e507421873e.0018.03/DOC_1#E0028) | 71-43-2 | 200-753-7 | 2902 20 00 | i(2) | sr |  |
 | Benzidina e respectivos sais + Derivados da benzidina + | 92-87-5, 36341-27-2 e outros | 202-199-1, 252-984-8 e outros | 2921 59 90 | i(1)– i(2) i(2) | sr–b b |  |
 |  | — | — |  |  |  |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R0214) |  |  |  |  |  |  |
@@ -99,10 +99,17 @@ De salientar que, nos casos em que os produtos químicos incluídos na presente 
 |  | 8021-39-4 | 232-419-1 |  |  |  |  |
 |  | 122384-78-5 | 310-191-5 |  |  |  |  |
 | Crimidina | 535-89-7 | 208-622-6 | 2933 59 95 | p(1) | b |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0071) |  |  |  |  |  |  |
+| Cianamida + | 420-04-2 | 206-992-3 | 2853 00 90 | p(1) | b |  |
+| [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |  |  |  |  |
 | Cianazina | 21725-46-2 | 244-544-9 | 2933 69 80 | p(1)-p(2) | b-b |  |
 | Cialotrina | 68085-85-8 | 268-450-2 | 2926 90 95 | p(1) | b |  |
 | DBB (Di-μ-oxo-di-n-butilestanio-hidroxiborano/dioxastanaboretan-4-ol) | 75113-37-0 | 401-040-5 | 2931 00 95 | i(1) | b |  |
 | Diazinona | 333-41-5 | 206-373-8 | 2933 59 10 | p(1) | b |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0071) |  |  |  |  |  |  |
+| Diclobenil + | 1194-65-6 | 214-787-5 | 2926 90 95 | p(1) | b |  |
+| Diclorana + | 99-30-9 | 202-746-4 | 2921 42 00 | p(1) | b |  |
+| [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |  |  |  |  |
 | Diclorvos | 62-73-7 | 200-547-7 | 2919 90 90 | p(1) | b |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32010R0196) |  |  |  |  |  |  |
 | Dicofol | 115-32-2 | 204-082-0 | 2906 29 00 | p(1)-p(2) | b-b |  |
@@ -130,6 +137,9 @@ De salientar que, nos casos em que os produtos químicos incluídos na presente 
 | Etalfluralina + | 55283-68-6 | 259-564-3 | 2921 43 00 | p(1) | b |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |  |  |  |  |
 | Etião | 563-12-2 | 209-242-3 | 2930 90 85 | p(1)-p(2) | b-b |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0071) |  |  |  |  |  |  |
+| Etoxiquina + | 91-53-2 | 202-075-7 | 2933 49 90 | p(1) | b |  |
+| [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |  |  |  |  |
 | Óxido de etileno (oxirano) # | 75-21-8 | 200-849-9 | 2910 10 00 | p(1) | b | Consultar a circular PIC em www.pic.int/ |
 | [▼M1](http://publications.europa.eu/resource/celex/32010R0015) |  |  |  |  |  |  |
 | Fenarimol + | 60168-88-9 | 262-095-7 | 2933 59 95 | p(1) | b |  |
@@ -143,8 +153,8 @@ De salientar que, nos casos em que os produtos químicos incluídos na presente 
 | Ferbame | 14484-64-1 | 238-484-2 | 2930 20 00 | p(1)-p(2) | b-b |  |
 | Fluoroacetamida # | 640-19-7 | 211-363-1 | 2924 12 00 | p(1) | b | Consultar a circular PIC em www.pic.int/ |
 | Flurenol | 467-69-6 | 207-397-1 | 2918 19 85 | p(1)-p(2) | b-b |  |
-| [▼M2](http://publications.europa.eu/resource/celex/32010R0196) |  |  |  |  |  |  |
-| Flurprimidol | 56425-91-3 | n.a. | 2933 59 95 | p(1) | b |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0071) |  |  |  |  |  |  |
+| Flurprimidol + | 56425-91-3 | n.a. | 2933 59 95 | p(1) | b |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |  |  |  |  |
 | Furatiocarbe | 65907-30-4 | 265-974-3 | 2932 99 85 | p(1)-p(2) | b-b |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32011R0834) |  |  |  |  |  |  |
@@ -170,12 +180,14 @@ De salientar que, nos casos em que os produtos químicos incluídos na presente 
 | [▼M4](http://publications.europa.eu/resource/celex/32011R0214) |  |  |  |  |  |  |
 | Metame | 144-54-7 137-42-8 | 205-632-2 205-239-0 | 2930 20 00 | p(1) | b |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32010R0015) |  |  |  |  |  |  |
-| Metamidofos [(^5^)](http://publications.europa.eu/resource/cellar/2b26e23c-9047-4f64-91d1-fc98ae0bb544.0018.03/DOC_1#E0030) + | 10265-92-6 | 233-606-0 | 2930 50 00 | p(1) | b |  |
+| Metamidofos [(^5^)](http://publications.europa.eu/resource/cellar/a49fdd1a-9169-40c8-95da-2e507421873e.0018.03/DOC_1#E0030) + | 10265-92-6 | 233-606-0 | 2930 50 00 | p(1) | b |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |  |  |  |  |
 | Metamidofos (formulações líquidas solúveis da substância com teor do ingrediente activo superior a 600 g/l) # | 10265-92-6 | 233-606-0 | 2930 50 00 3808 50 00 | p(2) | b | Consultar a circular PIC em www.pic.int/ |
 | Metidatião | 950-37-8 | 213-449-4 | 2934 99 90 | p(1)-p(2) | b-b |  |
 | [▼M3](http://publications.europa.eu/resource/celex/32011R0186) |  |  |  |  |  |  |
 | Metomil | 16752-77-5 | 240-815-0 | 2930 90 99 | p(2) | b |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0071) |  |  |  |  |  |  |
+| Brometo de metilo + | 74-83-9 | 200-813-2 | 2903 39 11 | p(1)-p(2) | b-b |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |  |  |  |  |
 | Paratião-metilo + # | 298-00-0 | 206-050-1 | 2920 11 00 | p(1)-p(2) | b-b | Consultar a circular PIC em www.pic.int/ |
 | Metoxurão | 19937-59-8 | 243-433-2 | 2924 21 90 | p(1)-p(2) | b-b |  |
@@ -226,6 +238,8 @@ De salientar que, nos casos em que os produtos químicos incluídos na presente 
 | [▼M2](http://publications.europa.eu/resource/celex/32010R0196) |  |  |  |  |  |  |
 | Propacloro | 1918-16-7 | 217-638-2 | 2924 29 98 | p(1) | b |  |
 | Propanil | 709-98-8 | 211-914-6 | 2924 29 98 | p(1) | b |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0071) |  |  |  |  |  |  |
+| Propisocloro | 86763-47-5 | n.a. | 2924 29 98 | p(1) | b |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |  |  |  |  |
 | Profame | 122-42-9 | 204-542-0 | 2924 29 95 | p(1) | b |  |
 | Pirazofos + | 13457-18-6 | 236-656-1 | 2933 59 95 | p(1)-p(2) | b-b |  |
@@ -249,8 +263,7 @@ De salientar que, nos casos em que os produtos químicos incluídos na presente 
 | Tolilfluanida + | 731-27-1 | 211-986-9 | 2930 90 85 | p(1) | b |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |  |  |  |  |
 | Triazofos | 24017-47-8 | 245-986-5 | 2933 99 90 | p(1)-p(2) | b-b |  |
-| [▼M4](http://publications.europa.eu/resource/celex/32011R0214) |  |  |  |  |  |  |
-| Triazoxida | 72459-58-6 | 276-668-4 | 2933 29 90 | p(1) | b |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0071) ————— |  |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32010R0196) |  |  |  |  |  |  |
 | Todos os compostos de tributilestanho, incluindo: |  |  | 2931 00 95 | p(2) | b | Consultar a circular PIC em www.pic.int/ |
 | Óxido de tributilestanho | 56-35-9 | 200-268-0 | 2931 00 95 |  |  |  |
@@ -266,8 +279,7 @@ De salientar que, nos casos em que os produtos químicos incluídos na presente 
 | Triciclazole | 41814-78-2 | 255-559-5 | 2934 99 90 | p(1) | b |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |  |  |  |  |
 | Tridemorfe | 24602-86-6 | 246-347-3 | 2934 99 90 | p(1)-p(2) | b-b |  |
-| [▼M4](http://publications.europa.eu/resource/celex/32011R0214) |  |  |  |  |  |  |
-| Triflumurão | 64628-44-0 | 264-980-3 | 2924 29 98 | p(1) | b |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0071) ————— |  |  |  |  |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32010R0015) |  |  |  |  |  |  |
 | Trifluralina | 1582-09-8 | 216-428-8 | 2921 43 00 | p(1) | b |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32010R0196) |  |  |  |  |  |  |

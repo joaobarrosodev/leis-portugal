@@ -2,7 +2,7 @@
 
 Esta lista inclui os produtos químicos passíveis de notificação PIC. Não inclui, em geral, produtos químicos já sujeitos ao procedimento PIC, que constam da parte 3 do presente anexo.
 
-| Produto Químico | N.º CAS | N.º Einecs | Código NC | Categoria [(^1^)](http://publications.europa.eu/resource/cellar/2b26e23c-9047-4f64-91d1-fc98ae0bb544.0018.03/DOC_1#E0031) | Limitação de utilização [(^2^)](http://publications.europa.eu/resource/cellar/2b26e23c-9047-4f64-91d1-fc98ae0bb544.0018.03/DOC_1#E0032) |
+| Produto Químico | N.º CAS | N.º Einecs | Código NC | Categoria [(^1^)](http://publications.europa.eu/resource/cellar/a49fdd1a-9169-40c8-95da-2e507421873e.0018.03/DOC_1#E0031) | Limitação de utilização [(^2^)](http://publications.europa.eu/resource/cellar/a49fdd1a-9169-40c8-95da-2e507421873e.0018.03/DOC_1#E0032) |
 | --- | --- | --- | --- | --- | --- |
 | [▼M5](http://publications.europa.eu/resource/celex/32011R0834) |  |  |  |  |  |
 | 1,3-Dicloropropeno | 542-75-6 | 208-826-5 | 2903 29 00 | p | b |
@@ -41,6 +41,8 @@ Esta lista inclui os produtos químicos passíveis de notificação PIC. Não in
 | Carbofurão | 1563-66-2 | 216-353-0 | 2932 99 00 | p | b |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R0214) |  |  |  |  |  |
 | Carbossulfão | 55285-14-8 | 259-565-9 | 2932 99 00 | p | b |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0071) |  |  |  |  |  |
+| Cianamida | 420-04-2 | 206-992-3 | 2853 00 90 | p | sr |
 | [▼M3](http://publications.europa.eu/resource/celex/32011R0186) |  |  |  |  |  |
 | Clorato | 7775-09-9 | 231-887-4 | 2829 11 00 | p | b |
 | 10137-74-3 | 233-378-2 | 2829 19 00 |  |  |  |
@@ -52,6 +54,10 @@ Esta lista inclui os produtos químicos passíveis de notificação PIC. Não in
 | Clozolinato | 84332-86-5 | 282-714-4 | 2934 99 90 | p | b |
 | [▼M1](http://publications.europa.eu/resource/celex/32010R0015) |  |  |  |  |  |
 | Diazinão | 333-41-5 | 206-373-8 | 2933 59 10 | p | sr |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0071) |  |  |  |  |  |
+| Diclobenil | 1194-65-6 | 214-787-5 | 2926 90 95 | p | b |
+| Diclorana | 99-30-9 | 202-746-4 | 2921 42 00 | p | b |
+| [▼M1](http://publications.europa.eu/resource/celex/32010R0015) |  |  |  |  |  |
 | Diclorvos | 62-73-7 | 200-547-7 | 2919 90 00 | p | sr |
 | [▼M2](http://publications.europa.eu/resource/celex/32010R0196) |  |  |  |  |  |
 | Dicofol | 115-32-2 | 204-082-0 | 2906 29 00 | p | b |
@@ -65,6 +71,8 @@ Esta lista inclui os produtos químicos passíveis de notificação PIC. Não in
 | Endossulfão | 115-29-7 | 204-079-4 | 2920 90 85 | p | b |
 | [▼M5](http://publications.europa.eu/resource/celex/32011R0834) |  |  |  |  |  |
 | Etalfluralina | 55283-68-6 | 259-564-3 | 2921 43 00 | p | b |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0071) |  |  |  |  |  |
+| Etoxiquina | 91-53-2 | 202-075-7 | 2933 49 90 | p | b |
 | [▼M1](http://publications.europa.eu/resource/celex/32010R0015) |  |  |  |  |  |
 | Fenarimol | 60168-88-9 | 262-095-7 | 2933 59 95 | p | b |
 | Fenitrotião | 122-14-5 | 204-524-2 | 2920 19 00 | p | sr |
@@ -73,13 +81,17 @@ Esta lista inclui os produtos químicos passíveis de notificação PIC. Não in
 | Acetato de fentina | 900-95-8 | 212-984-0 | 2931 00 95 | p | b |
 | Hidróxido de fentina | 76-87-9 | 200-990-6 | 2931 00 95 | p | b |
 | [▼M3](http://publications.europa.eu/resource/celex/32011R0186) ————— |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0071) |  |  |  |  |  |
+| Flurprimidol | 56425-91-3 | n.a. | 2933 59 95 | p | b |
 | [▼M5](http://publications.europa.eu/resource/celex/32011R0834) |  |  |  |  |  |
 | Guazatina | 108173-90-6 115044-19-4 | 236-855-3 | 3808 99 90 | p | b |
 | [▼M1](http://publications.europa.eu/resource/celex/32010R0015) ————— |  |  |  |  |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32011R0834) |  |  |  |  |  |
 | Ácido indolilacético | 87-51-4 | 201-748-2 | 2933 99 80 | p | b |
 | [▼M1](http://publications.europa.eu/resource/celex/32010R0015) |  |  |  |  |  |
-| Metamidofos [(^3^)](http://publications.europa.eu/resource/cellar/2b26e23c-9047-4f64-91d1-fc98ae0bb544.0018.03/DOC_1#E0033) | 10265-92-6 | 233-606-0 | 2930 50 00 | p | b |
+| Metamidofos [(^3^)](http://publications.europa.eu/resource/cellar/a49fdd1a-9169-40c8-95da-2e507421873e.0018.03/DOC_1#E0033) | 10265-92-6 | 233-606-0 | 2930 50 00 | p | b |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0071) |  |  |  |  |  |
+| Brometo de metilo | 74-83-9 | 200-813-2 | 2903 39 11 | p | b |
 | [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |  |  |  |
 | Paratião-metilo # | 298-00-0 | 206-050-1 | 2920 11 00 | p | b |
 | Monometildibromo-difenilmetano; Denominação comercial: DBBT | 99688-47-8 | 401-210-1 | 2903 69 90 | i | b |
@@ -110,6 +122,8 @@ Esta lista inclui os produtos químicos passíveis de notificação PIC. Não in
 | Procimidona | 32809-16-8 | 251-233-1 | 2925 19 95 | p | b |
 | [▼M2](http://publications.europa.eu/resource/celex/32010R0196) |  |  |  |  |  |
 | Propacloro | 1918-16-7 | 217-638-2 | 2924 29 98 | p | b |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0071) |  |  |  |  |  |
+| Propisocloro | 86763-47-5 | n.a. | 2924 29 98 | p | b |
 | [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |  |  |  |
 | Pirazofos | 13457-18-6 | 236-656-1 | 2933 59 95 | p | B |
 | Quintozeno | 82-68-8 | 201-435-0 | 2904 90 85 | p | B |

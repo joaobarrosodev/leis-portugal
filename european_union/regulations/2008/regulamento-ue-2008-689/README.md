@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2010-05-01 | REGULAMENTO (UE) N. o 196/2010 |
 | 2011-05-01 | Regulamento (UE) n. o 186/2011 e mais 1 ato |
 | 2011-10-01 | REGULAMENTO (UE) N. o 834/2011 |
+| 2012-04-01 | REGULAMENTO (UE) N. o 71/2012 |
