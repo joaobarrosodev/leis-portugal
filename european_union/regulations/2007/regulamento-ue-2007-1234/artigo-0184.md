@@ -12,8 +12,10 @@ Relatórios sectoriais
 
 5. Ao Parlamento Europeu e ao Conselho, antes de 31 de Agosto de 2012, sobre a aplicação do regime de distribuição de fruta nas escolas previsto no artigo 103.º-GA, eventualmente acompanhado de propostas adequadas. O relatório analisará, nomeadamente, em que medida o regime promoveu o estabelecimento de regimes eficazes de distribuição de fruta nas escolas nos Estados-Membros e o seu impacto na melhoria dos hábitos alimentares das crianças;
 
-6. Ao Parlamento Europeu e ao Conselho, antes de 31 de Dezembro de 2010 e de 31 de Dezembro de 2012, sobre a evolução da situação do mercado e as consequentes condições para a supressão faseada e suave do regime de quotas leiteiras, acompanhado, se necessário, de propostas adequadas. Além disso, um relatório estudará as consequências para os produtores de queijos com uma denominação de origem protegida, em conformidade com o Regulamento (CE) n.º 510/2006;
+6. Até 31 de dezembro de 2010 e até 31 de dezembro de 2012, ao Parlamento Europeu e ao Conselho, sobre a evolução da situação do mercado e as consequentes condições para a supressão faseada e suave do regime de quotas leiteiras, acompanhado, se necessário, de propostas adequadas;
 
 7. Ao Parlamento Europeu e ao Conselho, até 31 de Dezembro de 2011, sobre a execução das medidas de promoção no sector vitivinícola a que se refere o artigo 103.º-P;
 
-8. Até ao final de 2012, sobre o sector vitivinícola, que tenha em conta, em especial, a experiência adquirida com a implementação da reforma.
+8. Até ao final de 2012, sobre o sector vitivinícola, que tenha em conta, em especial, a experiência adquirida com a implementação da reforma;
+
+9. Até 30 de junho de 2014 e até 31 de dezembro de 2018, ao Parlamento Europeu e ao Conselho, sobre a evolução da situação do mercado no setor do leite e dos produtos lácteos, em especial sobre o funcionamento do artigo 122.º, primeiro parágrafo, alínea a), subalínea iii-A), do artigo 123.º, n.º 4 e dos artigos 126.º-C, 126.º-D, 177.º-A, 185.º-E e 185.º-F, avaliando em especial o impacto sobre os produtores de leite e a produção de leite nas regiões desfavorecidas, no quadro do objetivo geral da manutenção da produção nessas regiões, e incluindo potenciais incentivos para que os agricultores adiram a acordos de produção conjunta, eventualmente acompanhado de propostas adequadas.

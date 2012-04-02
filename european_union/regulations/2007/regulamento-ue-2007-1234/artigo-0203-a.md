@@ -1,6 +1,6 @@
 ###### Artigo 203.º-A — Regras transitórias nos sectores das frutas e produtos hortícolas e dos produtos transformados à base de frutas e produtos hortícolas
 
-1. Os regimes de ajuda estabelecidos nos Regulamentos (CE) n.º 2201/96 e (CE) n.º 2202/96, de 28 de Outubro de 1996, que institui um regime de ajuda aos produtores de determinados citrinos ([^87^](http://publications.europa.eu/resource/cellar/9fec47d1-d9d5-444d-822d-a6f705c878f0.0018.03/DOC_1#E0087)) e abolidos pelo Regulamento (CE) n.º 1182/2007 mantêm-se aplicáveis a cada um dos produtos a que dizem respeito na campanha de comercialização desse produto que termina em 2008.
+1. Os regimes de ajuda estabelecidos nos Regulamentos (CE) n.º 2201/96 e (CE) n.º 2202/96, de 28 de Outubro de 1996, que institui um regime de ajuda aos produtores de determinados citrinos ([^88^](http://publications.europa.eu/resource/cellar/a9c7b833-d6af-433d-a053-115b1c839fff.0018.03/DOC_1#E0088)) e abolidos pelo Regulamento (CE) n.º 1182/2007 mantêm-se aplicáveis a cada um dos produtos a que dizem respeito na campanha de comercialização desse produto que termina em 2008.
 
 2. As organizações de produtores e as associações de organizações de produtores já reconhecidas ao abrigo do Regulamento (CE) n.º 2200/96 antes da data de entrada em vigor do presente regulamento continuam a ser reconhecidas ao abrigo do presente regulamento. Se for caso disso, procedem a adaptações aos requisitos do presente regulamento até 31 de Dezembro de 2010.
 

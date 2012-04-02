@@ -12,6 +12,8 @@ ii) azeite e azeitona de mesa,
 
 iii) frutas e produtos hortícolas, no caso dos agricultores que cultivem um ou mais dos produtos desse sector e/ou desses produtos destinados exclusivamente à transformação,
 
+iii-a) leite e produtos lácteos,
+
 iv) bichos-da-seda;
 
 b) Sejam constituídas por iniciativa dos produtores;

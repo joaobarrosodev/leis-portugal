@@ -59,3 +59,33 @@ xi) No caso do sector vitivinícola:
 — promoção do consumo moderado e responsável de vinho e informação sobre os danos associados a modelos de consumo perigosos,
 
 — realização de acções de promoção do vinho, nomeadamente em países terceiros.
+
+4. Os Estados-Membros podem também reconhecer organizações interprofissionais que:
+
+a) Tenham requerido formalmente o reconhecimento e congreguem representantes das atividades económicas ligadas à produção de leite cru e, pelo menos, a uma das seguintes fases da cadeia de abastecimento: transformação ou comércio, incluindo a distribuição, de produtos do setor do leite e dos produtos lácteos;
+
+b) Sejam constituídas por iniciativa de todos ou alguns dos representantes referidos na alínea a);
+
+c) Realizem, em uma ou mais regiões da União, tendo em conta os interesses dos membros dessas organizações interprofissionais e dos consumidores, uma ou várias atividades a seguir enunciadas:
+
+i) melhoria do conhecimento e da transparência da produção e do mercado, nomeadamente através da publicação de dados estatísticos sobre os preços, os volumes e a duração dos contratos previamente celebrados para a entrega de leite cru, assim como da disponibilização de análises da evolução potencial do mercado ao nível regional, nacional e internacional,
+
+ii) contribuição para uma melhor coordenação da forma como os produtos do setor do leite e dos produtos lácteos são colocados no mercado, nomeadamente através de pesquisas e de estudos de mercado,
+
+iii) promoção do consumo e prestação de informações sobre o leite e os produtos lácteos nos mercados internos e externos,
+
+iv) exploração de potenciais mercados de exportação,
+
+v) elaboração de contratos-tipo compatíveis com as regras da União para a venda de leite cru a compradores e/ou o fornecimento de produtos transformados a distribuidores e retalhistas, tendo em conta a necessidade de criar condições de concorrência equitativas e de evitar distorções de mercado,
+
+vi) informação e realização das pesquisas necessárias à orientação da produção para produtos mais adaptados às exigências do mercado e ao gosto e expectativas dos consumidores, nomeadamente no tocante à qualidade dos produtos e à proteção do ambiente,
+
+vii) manutenção e desenvolvimento do potencial de produção do setor do leite, designadamente através da promoção da inovação e do apoio a programas de investigação aplicada e desenvolvimento, a fim de valorizar todo o potencial do leite e dos produtos lácteos, especialmente a fim de criar produtos com valor acrescentado mais atraentes para o consumidor,
+
+viii) procura de métodos que permitam limitar a utilização de produtos veterinários, melhorar a gestão de outros fatores e reforçar a segurança dos alimentos e a saúde animal,
+
+ix) desenvolvimento de métodos e instrumentos que permitam melhorar a qualidade dos produtos em todos os estádios da produção e da comercialização,
+
+x) valorização do potencial da agricultura biológica e a sua proteção e promoção, bem como a produção de produtos com denominações de origem, rótulos de qualidade e indicações geográficas, e
+
+xi) promoção da produção integrada ou de outros métodos de produção respeitadores do ambiente.
