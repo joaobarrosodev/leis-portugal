@@ -65,3 +65,5 @@
 [Artigo 24.º — Revogação](artigo-0024.md)
 
 [Artigo 25.º — Vigência](artigo-0025.md)
+
+[Assinatura](assinatura.md)
