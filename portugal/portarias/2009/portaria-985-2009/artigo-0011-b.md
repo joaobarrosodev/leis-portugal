@@ -1,9 +1,15 @@
 ###### Artigo 11.º-B — Crédito ao investimento bonificado e garantido
 
-1 - Os projectos apresentados no âmbito do Programa Nacional de Microcrédito beneficiam da tipologia MICROINVEST, referida na alínea a) do n.º 3 do artigo 9.º, com as especificidades constantes dos números seguintes.
+1 - No âmbito do Programa Nacional de Microcrédito, os projetos apresentados pelos promotores identificados no artigo anterior beneficiam da tipologia MICROINVEST, referida na alínea a) do n.º 3 do artigo 9.º, com as especificidades constantes dos números seguintes.
 
-2 - É da responsabilidade da CASES validar os projectos previamente à respectiva apresentação na instituição bancária.
+2 - É da responsabilidade da CASES atestar a qualidade de destinatário e validar previamente os projetos, mediante a emissão de documento próprio, a apresentar pelos promotores, juntamente com o respetivo projeto, na instituição bancária.
 
-3 - Aos projectos referidos no presente artigo são aplicáveis os artigos 5.º, 6.º, 7.º, 8.º e 9.º e os n.os 1 e 2 do artigo 10.º
+3 - Os projetos apresentados pelos promotores identificados no n.º 1 do artigo 11.º-A devem respeitar também as regras estabelecidas nos artigos 5.º, 6.º, 7.º, 8.º e 9.º, nos n.os 1 e 2 do artigo 10.º e no capítulo iv.
+
+4 - Os projetos apresentados pelos promotores identificados no n.º 2 do artigo 11.º-A devem respeitar também, com as devidas adaptações, as regras estabelecidas nos artigos 6.º e 7.º, no n.º 2 do artigo 8.º, nos n.os 1 e 2, na alínea a) do n.º 3 e nos n.os 5, 6, 7 e 8 do artigo 9.º, nos n.os 1 e 2 do artigo 10.º e no capítulo iv, com exceção das alíneas b) e c) do n.º 1 do artigo 15.º
+
+5 - Não podem beneficiar do Programa Nacional de Microcrédito as entidades que já tenham beneficiado anteriormente de apoio no âmbito das tipologias MICROINVEST ou INVEST+.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 95/2012 - Diário da República n.º 68/2012, Série I de 2012-04-04](https://diariodarepublica.pt/dr/detalhe/portaria/95-2012-554385), em vigor a partir de 2012-04-05
 
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 58/2011 - Diário da República n.º 20/2011, Série I de 2011-01-28](https://diariodarepublica.pt/dr/detalhe/portaria/58-2011-280186), em vigor a partir de 2009-01-29
