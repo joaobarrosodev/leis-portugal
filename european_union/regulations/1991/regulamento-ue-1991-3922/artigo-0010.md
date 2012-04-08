@@ -1,4 +1,4 @@
-###### Artigo 10o
+###### Artigo 10.º
 
 Os Estados-membros notificarão a Comissão:
 

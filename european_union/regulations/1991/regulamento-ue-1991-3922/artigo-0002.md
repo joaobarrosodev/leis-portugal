@@ -1,4 +1,4 @@
-###### Artigo 2o
+###### Artigo 2.º
 
 Para efeitos do presente regulamento, entende-se por:
 
@@ -20,4 +20,6 @@ f) «Manutenção»: o conjunto das operações de inspecção, revisão, modifi
 
 g) «Variante nacional»: uma norma ou regulamento nacional imposto por um determinado país como complemento de uma disposição JAR ou em sua substituição;
 
-h) «Convénios»: os convénios acordados sob a égide da Comissão Europeia da Aviação Civil (CEAC) a fim de participar no desenvolvimento e na aplicação de normas comuns em todos os domínios relacionados com a segurança das aeronaves e com a segurança da respectiva exploração; estes convénios encontram-se repertoriados no anexo I.
+h) «Convénios»: os convénios acordados sob a égide da Comissão Europeia da Aviação Civil (CEAC) a fim de participar no desenvolvimento e na aplicação de normas comuns em todos os domínios relacionados com a segurança das aeronaves e com a segurança da respectiva exploração; estes convénios encontram-se repertoriados no anexo I;
+
+i) «Autoridade»: no Anexo III, a autoridade competente que concedeu o certificado de operador aéreo (COA).

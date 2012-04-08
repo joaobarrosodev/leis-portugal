@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1991-12-31 | Regulamento (CEE) nº 3922/91 do Conselho, de 16 de Dezembro de 1991 |
+| 2012-04-08 | M1 e mais 8 atos |
