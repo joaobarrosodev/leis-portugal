@@ -59,8 +59,12 @@
 | *Allium cepa* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso em medicamentos veterinários homeopáticos preparados segundo farmacopeias homeopáticas, em concentrações correspondentes à tintura-mãe e respectivas diluições | NENHUMA ENTRADA |
 | Aloé-de-barbados e aloé-do-cabo, seus extractos secos padronizados e respectivas preparações | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | (Alquil de coco)-dimetilbetaínas | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | A utilizar como excipiente | NENHUMA ENTRADA |
-| Altrenogest | Altrenogest | Suínos | 1 μg/kg 0,4 μg/kg | Pele e tecido adiposo Fígado | Exclusivamente para utilização zootécnica e em conformidade com as disposições da Directiva 96/22/CE | Agentes que actuam sobre o sistema reprodutor |
-| Equídeos | 1 μg/kg 0,9 μg/kg | Tecido adiposo Fígado |  |  |  |  |
+| [▼M9](http://publications.europa.eu/resource/celex/32012R0085) |  |  |  |  |  |  |
+| Altrenogest | Altrenogest | Suínos | 4 μg/kg | Pele e tecido adiposo | Exclusivamente para utilização zootécnica e em conformidade com as disposições da Diretiva 96/22/CE | Agentes que atuam sobre o sistema reprodutor |
+| 2 μg/kg | Fígado |  |  |  |  |  |
+| Equídeos | 4 μg/kg | Tecido adiposo |  |  |  |  |
+| 4 μg/kg | Fígado |  |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | 2-Aminoetanol | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Amitraze | Soma de amitraze e todos os seus metabolitos com a fracção 2,4-DMA, expressa sob a forma de amitraze | Bovinos | 200 μg/kg 200 μg/kg 200 μg/kg 10 μg/kg | Tecido adiposo Fígado Rim Leite | NENHUMA ENTRADA | Agentes antiparasitários/Agentes activos contra os ectoparasitas |
 | Ovinos | 400 μg/kg 100 μg/kg 200 μg/kg 10 μg/kg | Tecido adiposo Fígado Rim Leite |  |  |  |  |
@@ -231,6 +235,12 @@
 | Deltametrina | Deltametrina | Todos os ruminantes | 10 μg/kg 50 μg/kg 10 μg/kg 10 μg/kg 20 μg/kg | Músculo Tecido adiposo Fígado Rim Leite | NENHUMA ENTRADA | Agentes antiparasitários/Agentes activos contra os ectoparasitas |
 | Peixes de barbatana | 10 μg/kg | Músculo e pele em proporções normais |  |  |  |  |
 | Dembrexina | NÃO SE APLICA | Equídeos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
+| [▼M4](http://publications.europa.eu/resource/celex/32010R0890) |  |  |  |  |  |  |
+| Derquantel | Derquantel | Ovinos | 2 μg/kg | Músculo | Não utilizar em animais produtores de leite para consumo humano. | Agentes antiparasitários/Agentes activos contra os endoparasitas |
+| 40 μg/kg | Tecido adiposo |  |  |  |  |  |
+| 20 μg/kg | Fígado |  |  |  |  |  |
+| 5 μg/kg | Rim |  |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Detomidina | NÃO SE APLICA | Bovinos, equídeos | LMR não exigido | NÃO SE APLICA | Exclusivamente para utilizações terapêuticas | NENHUMA ENTRADA |
 | Dexametasona | Dexametasona | Bovinos, caprinos, suínos, equídeos | 0,75 μg/kg 2 μg/kg 0,75 μg/kg | Músculo Fígado Rim | NENHUMA ENTRADA | Corticóides/Glucocorticóides |
 | Bovinos, caprinos | 0,3 μg/kg | Leite |  |  |  |  |
@@ -243,6 +253,9 @@
 | Suínos | 5 μg/kg 1 μg/kg 5 μg/kg 10 μg/kg | Músculo Pele e tecido adiposo Fígado Rim |  |  |  |  |
 | Dicloreto de cobalto | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Dicloreto de ferro | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
+| [▼M11](http://publications.europa.eu/resource/celex/32012R0107) |  |  |  |  |  |  |
+| Dicloridrato de octenidina | NÃO SE APLICA | Todos os mamíferos produtores de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso cutâneo | Agentes anti-infecciosos / antibióticos |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Dicloridrato de piperazina | NÃO SE APLICA | Galinhas | LMR não exigido em nenhum tecido à excepção dos ovos | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Dicloroisocianurato de sódio | NÃO SE APLICA | Bovinos, ovinos, caprinos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso tópico | NENHUMA ENTRADA |
 | Dicloxacilina | Dicloxacilina | Todas as espécies destinadas à produção de alimentos | 300 μg/kg 300 μg/kg 300 μg/kg 300 μg/kg 30 μg/kg | Músculo Tecido adiposo Fígado Rim Leite | No tocante aos peixes de barbatana, o LMR para músculo refere-se a «músculo e pele em proporções naturais». Os LMR para o tecido adiposo, fígado e rim não se aplicam aos peixes de barbatana. No tocante aos suínos e aves de capoeira, o LMR para tecido adiposo refere-se a «pele e tecido adiposo em proporções naturais». Não utilizar em animais produtores de ovos para consumo humano. | Agentes anti-infecciosos/antibióticos |
@@ -313,8 +326,16 @@
 | Todos os ruminantes | 10 μg/kg | Leite |  |  |  |  |
 | Fenilalanina | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Fenol | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
-| Fenoximetilpenicilina | Fenoximetilpenicilina | Suínos | 25 μg/kg 25 μg/kg 25 μg/kg | Músculo Fígado Rim | NENHUMA ENTRADA | Agentes anti-infecciosos/antibióticos |
-| Aves de capoeira | 25 μg/kg 25 μg/kg 25 μg/kg 25 μg/kg | Músculo Pele e tecido adiposo Fígado Rim | Não utilizar em animais produtores de ovos para consumo humano |  |  |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32012R0084) |  |  |  |  |  |  |
+| Fenoximetilpenicilina | Fenoximetilpenicilina | Suínos | 25 μg/kg | Músculo | NENHUMA ENTRADA | Agentes anti-infeciosos/antibióticos |
+| 25 μg/kg | Fígado |  |  |  |  |  |
+| 25 μg/kg | Rim |  |  |  |  |  |
+| Aves de capoeira | 25 μg/kg | Músculo |  |  |  |  |
+| 25 μg/kg | Pele e tecido adiposo |  |  |  |  |  |
+| 25 μg/kg | Fígado |  |  |  |  |  |
+| 25 μg/kg | Rim |  |  |  |  |  |
+| 25 μg/kg | Ovos |  |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Fenvalerato | Fenvalerato (soma dos isómeros RR, SS, RS e SR) | Bovinos | 25 μg/kg 250 μg/kg 25 μg/kg 25 μg/kg 40 μg/kg | Músculo Tecido adiposo Fígado Rim Leite | NENHUMA ENTRADA | Agentes antiparasitários/Agentes activos contra os ectoparasitas |
 | Firocoxib | Firocoxib | Equídeos | 10 μg/kg 15 μg/kg 60 μg/kg 10 μg/kg | Músculo Tecido adiposo Fígado Rim | NENHUMA ENTRADA | Agentes anti-inflamatórios/Agentes anti-inflamatórios não esteróides |
 | Fitomenadiona | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
@@ -436,7 +457,7 @@
 | Inositol | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Iodo e compostos inorgânicos iodados incluindo: - iodeto de sódio e potássio - iodato de sódio e potássio - iodóforos, incluindo polivinilpirrolidona iodada | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Isobutano | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
-| [▼M6](http://publications.europa.eu/resource/celex/32011R0363) |  |  |  |  |  |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32011R0363) |  |  |  |  |  |  |
 | Isoeugenol | Isoeugenol | Peixes de barbatana | 6 000 μg/kg | Músculo e pele em proporções naturais | Não aplicável | Agentes activos a nível do sistema nervoso/Agentes activos a nível do sistema nervoso central |
 | [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Isoflurano | NÃO SE APLICA | Equídeos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso como anestésico | NENHUMA ENTRADA |
@@ -449,7 +470,17 @@
 | *Lachnanthes tinctoria* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso em medicamentos veterinários homeopáticos preparados segundo farmacopeias homeopáticas, em concentrações no medicamento não superiores a uma parte por mil | NENHUMA ENTRADA |
 | Lactato de etilo | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Lanolina | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
-| Lasalocida | Lasalocida A | Aves de capoeira | 20 μg/kg 100 μg/kg 100 μg/kg 50 μg/kg 150 μg/kg | Músculo Pele e tecido adiposo Fígado Rim Ovos | NENHUMA ENTRADA | Agentes anti-infecciosos/antibióticos |
+| [▼M10](http://publications.europa.eu/resource/celex/32012R0086) |  |  |  |  |  |  |
+| Lasalocida | Lasalocida A | Aves de capoeira | 20 μg/kg | Músculo | NENHUMA ENTRADA | Agentes anti-infecciosos / antibióticos |
+| 100 μg/kg | Pele e tecido adiposo |  |  |  |  |  |
+| 100 μg/kg | Fígado |  |  |  |  |  |
+| 50 μg/kg | Rim |  |  |  |  |  |
+| 150 μg/kg | Ovos |  |  |  |  |  |
+| Bovinos | 10 μg/kg | Músculo | Não utilizar em animais produtores de leite para consumo humano |  |  |  |
+| 20 μg/kg | Tecido adiposo |  |  |  |  |  |
+| 100 μg/kg | Fígad |  |  |  |  |  |
+| 20 μg/kg | Rim |  |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | *Lauri folii aetheroleum* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | *Lauri fructus* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Laurilsulfato de amónio | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
@@ -497,18 +528,23 @@
 | Bovinos | 50 μg/kg | Leite |  |  |  |  |
 | 2-Metil-2-fenoxi-propanoato de sódio | NÃO SE APLICA | Bovinos, suínos, caprinos, equídeos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | 1-Metil-2-pirrolidona | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
-| [▼M3](http://publications.europa.eu/resource/celex/32010R0761) |  |  |  |  |  |  |
-| Metilprednisolona | Metilprednisolona | Bovinos | 10 μg/kg 10 μg/kg 10 μg/kg 10 μg/kg | Músculo Tecido adiposo Fígado Rim |  | Corticóides/Glucocorticóides |
-| 2 μg/kg | Leite | O LMR provisório expira em 1 de Julho de 2011. |  |  |  |  |
+| [▼M12](http://publications.europa.eu/resource/celex/32012R0122) |  |  |  |  |  |  |
+| Metilprednisolona | Metilprednisolona | Bovinos | 10 μg/kg | Músculo |  | Corticóides/Glucocorticóides |
+| 10 μg/kg | Tecido adiposo |  |  |  |  |  |
+| 10 μg/kg | Fígado |  |  |  |  |  |
+| 10 μg/kg | Rim |  |  |  |  |  |
+| 2 μg/kg | Leite |  |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Metionato de cobre | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Metionina | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Migliol | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | *Millefolii herba* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Monensina | Monensina A | Bovinos | 2 μg/kg 10 μg/kg 30 μg/kg 2 μg/kg 2 μg/kg | Músculo Tecido adiposo Fígado Rim Leite | NENHUMA ENTRADA | Agentes anti-infecciosos/antibióticos |
-| [▼M5](http://publications.europa.eu/resource/celex/32011R0362) |  |  |  |  |  |  |
-| Monepantel | Monepantel-sulfona | Ovinos | 700 μg/kg 7 000 μg/kg 5 000 μg/kg 2 000 μg/kg | Músculo Tecido adiposo Fígado Rim | Não utilizar em animais produtores de leite para consumo humano | Agentes antiparasitários/Agentes activos contra os endoparasitas |
-| Caprinos | 700 μg/kg 7 000 μg/kg 5 000 μg/kg 2 000 μg/kg | Músculo Tecido adiposo Fígado Rim | Os LMR provisórios expiram em 1 de Janeiro de 2012. Não utilizar em animais produtores de leite para consumo humano. | Agentes antiparasitários/Agentes activos contra os endoparasitas |  |  |
+| [▼M13](http://publications.europa.eu/resource/celex/32012R0123) |  |  |  |  |  |  |
+| Monepantel | Monepantel-sulfona | Ovinos, caprinos | 700 μg/kg | Músculo | Não utilizar em animais produtores de leite para consumo humano | Agentes antiparasitários/Agentes ativos contra os endoparasitas |
+| 7 000 μg/kg | Tecido adiposo |  |  |  |  |  |
+| 5 000 μg/kg | Fígado |  |  |  |  |  |
+| 2 000 μg/kg | Rim |  |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Monoestearato de alumínio | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Monooleato e trioleato de polioxietileno sorbitano | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
@@ -615,7 +651,7 @@
 | Todas as espécies destinadas à produção de alimentos, à excepção de peixes de barbatana | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso tópico. |  |  |  |
 | Salicilato de hidroxietilo | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos, à excepção de peixes de barbatana | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso tópico | NENHUMA ENTRADA |
 | Salicilato de metilo | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos, à excepção de peixes | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso tópico | NENHUMA ENTRADA |
-| [▼M4](http://publications.europa.eu/resource/celex/32010R0914) |  |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32010R0914) |  |  |  |  |  |  |
 | Salicilato de sódio | NÃO SE APLICA | Bovinos, suínos | LMR não exigido | NÃO SE APLICA | Para uso oral. Não utilizar em animais produtores de leite para consumo humano. | NENHUMA ENTRADA |
 | Todas as espécies destinadas à produção de alimentos, à excepção de peixes de barbatana | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso tópico |  |  |  |
 | Ácido salicílico | Perus | 400 μg/kg 2 500 μg/kg 200 μg/kg 150 μg/kg | Músculo Pele e tecido adiposo Fígado Rim | Não utilizar em animais produtores de ovos para consumo humano. Limites máximos de resíduos provisórios; expiram em 1 de Janeiro de 2015. | Agentes anti-inflamatórios/Agentes anti-inflamatórios não esteróides |  |
