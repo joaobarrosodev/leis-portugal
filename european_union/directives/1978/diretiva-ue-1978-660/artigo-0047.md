@@ -1,6 +1,6 @@
 ###### Artigo 47º
 
-1. As contas anuais regularmente aprovadas e o relatório de gestão, assim como o relatório elaborado pela pessoa encarregada do controlo das contas, devem ser objecto de publicidade efectuada de acordo com as modalidades previstas pela legislação de cada Estado-membro em conformidade com o artigo 3 (SIC! artigo 3º) da Directiva 68/151/CEE.
+1. As contas anuais regularmente aprovadas e o relatório de gestão, assim como o relatório elaborado pela pessoa encarregada do controlo das contas, devem ser objecto de publicidade efectuada de acordo com as modalidades previstas pela legislação de cada Estado-membro em conformidade com o artigo 3 da Directiva 68/151/CEE.
 
 Todavia, a legislação de um Estado-membro pode permitir que o relatório de gestão não seja objecto da publicidade acima mencionada. Neste caso, o relatório de gestão é posto à disposição do público na sede da sociedade no Estado-membro respectivo. [**►M1**](http://publications.europa.eu/resource/celex/31983L0349) Uma cópia integral ou parcial deste relatório deve poder ser obtida por um simples pedido. O preço exigido por esta cópia não pode exceder o seu custo administrativo.**◄**
 
@@ -22,7 +22,7 @@ O artigo 12º é aplicável.
 
 Além disso, os Estados-membros podem permitir a estas sociedades não publicar a sua conta de ganhos e perdas, o seu relatório de gestão, assim como o relatório elaborado pela pessoa encarregada do controlo das contas.
 
-3. Os Estados-membros podem permitir que as sociedades mencionadas no artigo 27º publiquem; (SIC! publiquem:)
+3. Os Estados-membros podem permitir que as sociedades mencionadas no artigo 27º publiquem;
 
 a) Um balanço sintético tomando apenas as rubricas precedidas de letras e de algarismos romanos previstos nos artigos 9º e 10º, com menção separada no balanço ou no anexo:
 

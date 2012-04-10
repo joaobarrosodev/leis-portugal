@@ -8,7 +8,7 @@ Os Estados-membros podem permitir que as sociedades que, na data de encerramento
 
 — número de membros do pessoal empregue em média durante o exercício: 50,
 
-estabeleçam um balanço sintético tomando apenas as contas precedidas de letras e de algarismos romanos previstos nos artigos 9º e 10º commenção (SIC! com menção) separada das informações exigidas entre parêntesis nas rubricas D, II, do activo e C do passivo no artigo 9º e na rubrica D, II, no artigo 10º, mas de uma maneira global para cada rubrica referida.
+estabeleçam um balanço sintético tomando apenas as contas precedidas de letras e de algarismos romanos previstos nos artigos 9º e 10º commenção separada das informações exigidas entre parêntesis nas rubricas D, II, do activo e C do passivo no artigo 9º e na rubrica D, II, no artigo 10º, mas de uma maneira global para cada rubrica referida.
 
 Os Estados-membros podem autorizar que a alínea a) do nº 3 e o nº 4 do artigo 15º não se apliquem ao balanço sintético.
 

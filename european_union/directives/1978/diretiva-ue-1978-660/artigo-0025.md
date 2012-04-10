@@ -18,7 +18,7 @@
 
 9. Outros juros e proveitos assimilados, com menção separada dos provenientes de empresas ligadas.
 
-10. Correcções de valor sobre imobilizações financeiras e sobre vlaores (SIC! valores) mobiliários fazendo parte do activo circulante.
+10. Correcções de valor sobre imobilizações financeiras e sobre vlaores mobiliários fazendo parte do activo circulante.
 
 11. Juros e encargos assimilados, com menção separada dos respeitantes a empresas ligadas.
 
@@ -28,7 +28,7 @@
 
 14. Proveitos excepcionais.
 
-15. Encargos excepcionalis (SIC! excepcionais).
+15. Encargos excepcionalis.
 
 16. Resultado excepcional.
 

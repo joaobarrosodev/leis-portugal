@@ -6,17 +6,17 @@
 
 a) Seja pelo seu valor contabilístico avaliado de acordo com os artigos [**►M8**](http://publications.europa.eu/resource/celex/32001L0065) secção 7 ou 7A**◄**. A diferença entre este valor e o montante correspondente à fracção dos capitais próprios representada por esta participação deve ser mencionada separadamente no balanço ou no anexo. Esta diferença deve ser calculada na data em que o método tenha sido aplicado pela primeira vez.
 
-b) Seja pelo montante correspondente à fracção dos capitais próprios representada por esta participação. A diferença entre este montante e (SIC! e o) valor contabilístico avaliado de acordo com as regras de avaliação previstas nos artigos [**►M8**](http://publications.europa.eu/resource/celex/32001L0065) secção 7 ou 7A**◄** deve ser mencionada separadamente no balanço ou no anexo. Esta diferença deve ser calculada na data em que o método tiver sido aplicado pela primeira vez.
+b) Seja pelo montante correspondente à fracção dos capitais próprios representada por esta participação. A diferença entre este montante e valor contabilístico avaliado de acordo com as regras de avaliação previstas nos artigos [**►M8**](http://publications.europa.eu/resource/celex/32001L0065) secção 7 ou 7A**◄** deve ser mencionada separadamente no balanço ou no anexo. Esta diferença deve ser calculada na data em que o método tiver sido aplicado pela primeira vez.
 
 c) Os Estados-membros podem determinar a aplicação de uma ou outra das alíneas a) e b). O balanço ou o anexo deve indicar qual das alíneas a) ou b) foi utilizada.
 
-d) Atém (SIC! Além) disso, os Estados-membros podem, para a aplicação das alíneas a) e b), determinar ou permitir que o cálculo da diferença se efectue na data de aquisição da participação referida no nº 1 ou, no caso das aquisições terem sido realizadas em datas diferentes, na data em que as acções ou partes se tiverem tornado uma participação na acepção do nº 1.
+d) Atém disso, os Estados-membros podem, para a aplicação das alíneas a) e b), determinar ou permitir que o cálculo da diferença se efectue na data de aquisição da participação referida no nº 1 ou, no caso das aquisições terem sido realizadas em datas diferentes, na data em que as acções ou partes se tiverem tornado uma participação na acepção do nº 1.
 
 3. Sempre que elementos do activo ou do passivo da empresa na qual seja detida uma participação na acepção do nº 1 tenham sido avaliados segundo métodos diferentes dos utilizados pela sociedade ao elaborar as suas contas anuais, estes elementos podem, para o cálculo da diferença referida no nº 2, alínea a) ou alínea b), ser de novo avaliados de acordo com os métodos utilizados pela sociedade ao elaborar as suas contas anuais. Sempre que se não tiver procedido a esta nova avaliação, deve mencionar-se este facto em anexo. Os Estados-membros podem impor esta nova avaliação.
 
 4. O valor contabilístico na alínea a) do nº 2 ou o montante correspondente à fracção dos capitais próprios referido na alínea b) do nº 2 será acrescido ou deduzido do montante da variação, entretanto verificada no decorrer do exercício, da fracção dos capitais próprios representada por esta participação; tal valor é reduzido do montante dos dividendos correspondente à participação.
 
-5. Na medida em que uma diferença positiva mencionada na alínea a) ou alínea b) do nº 2 não seja relacionável com uma categoria de elementos do activo ou do passivo, ela deve ser tratada de acordo com as regras aplicaveis (SIC! aplicáveis) à rubrica «Fundos de comércio».
+5. Na medida em que uma diferença positiva mencionada na alínea a) ou alínea b) do nº 2 não seja relacionável com uma categoria de elementos do activo ou do passivo, ela deve ser tratada de acordo com as regras aplicaveis à rubrica «Fundos de comércio».
 
 a) A fracção do resultado atribuível às participações referidas no nº 1 deve ser inscrita na conta de ganhos e perdas numa rubrica própria a intitular convenientemente.
 

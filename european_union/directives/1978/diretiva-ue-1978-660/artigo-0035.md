@@ -4,7 +4,7 @@ a) Os elementos do activo imobilizado devem ser avaliados ao preço de aquisiç�
 
 b) O preço de aquisição ou o custo de produção dos elementos do activo imobilizado cuja utilização é limitada no tempo deve ser diminuído das correcções de valor calculadas de maneira a amortizar sistematicamente o valor destes elementos durante a sua duração de utilização.
 
-aa) As imobilizações financeiras podem ser objecto de correcções de valor a fim de dar a estes elementos a (SIC! o) valor inferior que lhes seja atribuído na data de encerramento do balanço.
+aa) As imobilizações financeiras podem ser objecto de correcções de valor a fim de dar a estes elementos a valor inferior que lhes seja atribuído na data de encerramento do balanço.
 
 bb) Quer a sua utilização seja ou não limitada no tempo, os elementos do activo imobilizado devem ser objecto de correcções de valor a fim de dar a estes elementos o valor inferior que lhes seja atribuído na data de encerramento do balanço, quando se prever que a depreciação será duradoura.
 

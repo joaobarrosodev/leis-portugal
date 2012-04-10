@@ -16,7 +16,7 @@ b) Artigo 24º: reagrupamento das rubricas A1, A2 e B1 a B4, inclusive, sob uma 
 
 c) Artigo 25º: reagrupamento das rubricas 1, 2, 3 e 6 numa única rubrica denominada «Resultado bruto».
 
-d) Artigo 26º: reagrupamento das rubricas A1, B1 e B2 numa única rubrica denomindada (SIC! denominada) «Proveitos brutos» ou «Encargos brutos», conforme o caso.
+d) Artigo 26º: reagrupamento das rubricas A1, B1 e B2 numa única rubrica denomindada «Proveitos brutos» ou «Encargos brutos», conforme o caso.
 
 O artigo 12º é aplicável.
 

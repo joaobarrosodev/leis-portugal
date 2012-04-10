@@ -6,6 +6,6 @@
 
 a) A denominação e a sede da empresa que elabora as contas consolidadas do maior conjunto de empresas de que a sociedade faça parte enquanto empresa filial;
 
-b) A denominação e a sede da empresa que elabora as contas consolidadas do conjunto mais pequeno de empresas incluidas (SIC! incluídas) no conjunto de empresas referidas na alínea a), de que a sociedade faça parte enquanto empresa filial;
+b) A denominação e a sede da empresa que elabora as contas consolidadas do conjunto mais pequeno de empresas incluidas no conjunto de empresas referidas na alínea a), de que a sociedade faça parte enquanto empresa filial;
 
 c) O local onde as contas consolidadas referidas nas alíneas a) e b) possam ser obtidas deve ser mencionado, a não ser que elas não estejam disponíveis.

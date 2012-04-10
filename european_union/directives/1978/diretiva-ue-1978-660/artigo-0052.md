@@ -2,7 +2,7 @@
 
 1. É criado junto da Comissão um comité de contacto tendo por missão:
 
-a) Facilitar, sem prejuízo dos artigos 169º e 170º de tratado (SIC! Tratado), uma aplicação harmónica da presente directiva por uma concertação regular incidindo especialmente sobre os problemas concretos da sua aplicação;
+a) Facilitar, sem prejuízo dos artigos 169º e 170º de tratado, uma aplicação harmónica da presente directiva por uma concertação regular incidindo especialmente sobre os problemas concretos da sua aplicação;
 
 b) Aconselhar, quando necessário, a Comissão sobre os complementos ou as alterações a fazer à presente directiva.
 

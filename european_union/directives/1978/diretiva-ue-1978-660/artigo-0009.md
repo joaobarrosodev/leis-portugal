@@ -126,7 +126,7 @@ C. **Dívidas**
 
 2. Dívida aos estabelecimentos de crédito.
 
-3. Adiantamentos recebidos sobre encomendas, na medida em que não sejam deduzidos das existências de maneira destinta (SIC! distinta).
+3. Adiantamentos recebidos sobre encomendas, na medida em que não sejam deduzidos das existências de maneira destinta.
 
 4. Dívidas por compras e prestações de serviços.
 
@@ -136,7 +136,7 @@ C. **Dívidas**
 
 7. Dívidas a empresas com as quais a sociedade tem um elo de participação.
 
-8. Outras dívidas, entre as quais dívidas fiscais e dívidas a título de seguança (SIC! segurança) social.
+8. Outras dívidas, entre as quais dívidas fiscais e dívidas a título de seguança social.
 
 9. Contas de regularização (a não ser que a legislação nacional preveja a inscrição das contas de regularização na rubrica D do passivo).
 

@@ -16,7 +16,7 @@ b) Encargos sociais, com menção separada dos que cobrem as pensões.
 
 a) Correcções de valor sobre despesas de estabelecimento e sobre imobilizações corpóreas e incorpóreas.
 
-b) Correcões (SIC! Correcções) de valor sobre elementos do activo circulante, na medida em que elas ultrapassem as correcções de valor normais no seio da empresa.
+b) Correcões de valor sobre elementos do activo circulante, na medida em que elas ultrapassem as correcções de valor normais no seio da empresa.
 
 5. Outros encargos de exploração.
 
@@ -24,7 +24,7 @@ b) Correcões (SIC! Correcções) de valor sobre elementos do activo circulante,
 
 7. Juros e encargos assimilados, com menção separada dos respeitantes a empresas ligadas.
 
-8. Impostos sobre os resultados provenientes des (SIC! das) actividades normais.
+8. Impostos sobre os resultados provenientes des actividades normais.
 
 9. Resultado proveniente das actividades normais, depois de impostos.
 

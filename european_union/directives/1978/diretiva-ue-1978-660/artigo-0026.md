@@ -12,7 +12,7 @@ A. **Encargos**
 
 5. Juros e encargos assimilados, com menção separada dos respeitantes a empresas ligadas.
 
-6. Impostos o (SIC! sobre o) resultado proveniente das actividades normais.
+6. Impostos o resultado proveniente das actividades normais.
 
 7. Resultado proveniente das actividades normais, depois de impostos.
 

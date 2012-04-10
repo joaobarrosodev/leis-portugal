@@ -4,4 +4,4 @@
 
 2. Os montantes em unidades de conta europeias que figuram no artigo 11º podem ser aumentados no limite máximo de 10 % para serem convertidos em moeda nacional.
 
-3. O total do balanço referido no artigo 11º compõe-se, no esquema previsto no artigo 9º, das rubricas A a E do activo c, (SIC! e,) no esquema previsto no artigo 10º, das rubricas A a E.
+3. O total do balanço referido no artigo 11º compõe-se, no esquema previsto no artigo 9º, das rubricas A a E do activo c, no esquema previsto no artigo 10º, das rubricas A a E.

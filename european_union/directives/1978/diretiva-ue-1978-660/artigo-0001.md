@@ -8,25 +8,25 @@ die Aktiengesellschaft, die Kommanditgesellschaft auf Aktien, die Gesellschaft m
 
 — na Bélgica:
 
-la société anonyme/de naamloze vennootschap, la société en commandite par actions/de commanditaire vennootschap op aandelen, la société de personnes à responsabilité limiteé (SIC! limitée)/de personenvennootschap met beperkte aansprakelijkheid;
+la société anonyme/de naamloze vennootschap, la société en commandite par actions/de commanditaire vennootschap op aandelen, la société de personnes à responsabilité limiteé/de personenvennootschap met beperkte aansprakelijkheid;
 
 — na Dinamarca:
 
 aktieselskaber, kommanditaktieselskaber, anpartssel-skaber;
 
-— na (SIC! em) França:
+— na França:
 
 la société anonyme, la société en commandite par actions, la société à responsabilité limitée;
 
 — na Irlanda:
 
-public companies limited by shares or by gurantee (SIC! guarantee), private companies limited by shares or by guarantee;
+public companies limited by shares or by gurantee, private companies limited by shares or by guarantee;
 
 — na Itália:
 
 la società per azioni, la società in accomandita per azioni, la società a responsabilità limitata;
 
-— na (SIC! no) Luxemburgo:
+— na Luxemburgo:
 
 la société anonyme, la société en commandite par actions, la société à responsabilité limitée;
 
@@ -42,23 +42,23 @@ public companies limited by shares or by guarantee, private companies limited by
 
 η ανώνυμη εταιρία, η εταιρία περιωρισμένης ευθύνης, η ετερόρρυθμη κατά μετοχές εταιρία;
 
-— *em relação a Espanha:* (SIC! em Espanha:)
+— em relação a Espanha:
 
 la sociedad anónima, la sociedad comanditaria por acciones, la sociedad de responsabilidad limitada;
 
-— *em relação a Portugal:* (SIC! em Portugal:)
+— em relação a Portugal:
 
 a sociedade anónima de responsabilidade limitada, a sociedade em comandita por acções, a sociedade por quotas de responsabilidade limitada;
 
-— *na Áustria:* (SIC! na Áustria:)
+— na Áustria:
 
 die Aktiengesellschaft, die Gesellschaft mit beschränkter Haftung;
 
-— *na Finlândia:* (SIC! na Finlândia:)
+— na Finlândia:
 
 osakeyhtiö, aktiebolag;
 
-— *na Suécia:* (SIC! na Suécia:)
+— na Suécia:
 
 aktiebolag;
 
@@ -114,113 +114,113 @@ societate pe acțiuni, societate cu răspundere limitată, societate în comandi
 
 As medidas de coordenação prescritas pela presente directiva aplicam-se igualmente às disposições legislativas, regulamentares e administrativas dos Estados-membros relativas às seguintes formas de sociedades:
 
-a) Na República Federal da Alemanha:
+a) na República Federal da Alemanha:
 
 die Offene Handelsgesellschaft, die Kommanditgesellschaft;
 
-b) Na Bélgica:
+b) na Bélgica:
 
 la société en nom collectif/de vennootschap onder firma, la société en commandite simple/de gewone commanditaire vennootschap;
 
-c) Na Dinamarca:
+c) na Dinamarca:
 
 interessantskaber, kommanditselskaber;
 
-d) Em França:
+d) em França:
 
 la société en nom collectif, la société en commandite simple;
 
-e) Na Grécia:
+e) na Grécia:
 
 η ομόρρυθμος εταιρεία, η ετερόρρυθμος εταιρεία;
 
-f) Em Espanha:
+f) em Espanha:
 
 sociedad colectiva, sociedad en comandita simple;
 
-g) Na Irlanda:
+g) na Irlanda:
 
 the partnership, the limited partnership, the unlimited company;
 
-h) Em Itália:
+h) em Itália:
 
 la società in nome collettivo, la società in accomandita semplice;
 
-i) No Luxemburgo:
+i) no Luxemburgo:
 
 la société en nom collectif, la société en commandite simple;
 
-j) Nos Países Baixos:
+j) nos Países Baixos:
 
 de vennootschap onder firma, de commanditaire vennootschap;
 
-k) Em Portugal:
+k) em Portugal:
 
 sociedade em nome colectivo, sociedade em comandita simples;
 
-l) No Reino Unido:
+l) no Reino Unido:
 
 the partnership, the limited partnership, the unlimited company;
 
-m) *na Áustria:* (SIC! na Áustria:)
+m) na Áustria:
 
 die offene Handelsgesellschaft, die Kommanditgesellschaft;
 
-n) *na Finlândia:* (SIC! na Finlândia:)
+n) na Finlândia:
 
 avoin yhtiö/öppet bolag, kommandiittiyhtiö/kommanditbolag;
 
-o) *na Suécia:* (SIC! na Suécia:)
+o) na Suécia:
 
 handelsbolag, kommanditbolag;
 
-p) Na República Checa:
+p) na República Checa:
 
 veřejná obchodní společnost, komanditní společnost, družstvo;
 
-q) Na Estónia:
+q) na Estónia:
 
 täisühing, usaldusühing;
 
-r) Em Chipre:
+r) em Chipre:
 
 Ομόρρυθμες και ετερόρρυθμες εταιρείες (συνεταιρισμοί);
 
-s) Na Letónia:
+s) na Letónia:
 
 pilnsabiedrība, komanditsabiedrība;
 
-t) Na Lituânia:
+t) na Lituânia:
 
 tikrosios ūkinės bendrijos, komanditinės ūkinės bendrijos;
 
-u) Na Hungria:
+u) na Hungria:
 
 közkereseti társaság, betéti társaság, közös vállalat, egyesülés;
 
-v) Em Malta:
+v) em Malta:
 
 Soċjeta f'isem kollettiv jew soċjeta in akkomandita, bil-kapital li mhux maqsum f'azzjonijiet meta s-soċji kollha li għandhom responsabbilita' llimitata huma soċjetajiet tat-tip deskritt f'sub paragrafu 1 —Partnership en nom collectif or partnership en commandite with capital that is not divided into shares, sempre que todos os sócios de responsabilidade ilimitada sejam sociedades sob uma das formas indicadas no primeiro parágrafo;
 
-w) Na Polónia:
+w) na Polónia:
 
 spółka jawna, spółka komandytowa;
 
-x) Na Eslovénia:
+x) na Eslovénia:
 
 družba z neomejeno odgovornostjo, komanditna družba;
 
-y) Na Eslováquia:
+y) na Eslováquia:
 
 verejná obchodná spoločnosť, komanditná spoločnosť;
 
-z) Na Bulgária:
+z) na Bulgária:
 
 събирателно дружество, командитно дружество;
 
-aa) Na Roménia:
+aa) na Roménia:
 
-asocietate în nume colectiv, societate în comandită simplă.
+asocietate în nume colectiv, societate în comandită simplă
 
 sempre que todos os sócios de responsabilidade ilimitada sejam sociedades sob uma das formas indicadas no primeiro parágrafo ou sociedades não sujeitas à legislação de um Estado-membro, mas cuja forma jurídica seja comparável às referidas na Directiva 68/151/CEE.
 

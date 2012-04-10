@@ -92,7 +92,7 @@ F. **Dívidas cuja duração residual não seja superior a um ano**
 
 3. Adiantamentos recebidos sobre encomendas, na medida em que não sejam deduzidos das existências de maneira distinta.
 
-4. Dívida (SIC! Dívidas) por compras e prestações de serviço.
+4. Dívida por compras e prestações de serviço.
 
 5. Dívidas representadas por letras e outros títulos a pagar.
 
@@ -100,11 +100,11 @@ F. **Dívidas cuja duração residual não seja superior a um ano**
 
 7. Dívidas a empresas com as quais a sociedade tem um elo de participação.
 
-8. Outras dívadas (SIC! dívidas), entre as quais dívidas fiscais e dívidas a título de segurança social.
+8. Outras dívadas, entre as quais dívidas fiscais e dívidas a título de segurança social.
 
 9. Contas de regularização (a não ser que a legislação nacional preveja a inscrição das contas de regularização na rubrica K).
 
-G. **Activo circulante** [incluindo as contas de regularização, se indicadas na rubrica E]**superior às dívidas cuja duração residual não é superior a um ano** [incluindo as contas de regularização, se indicadas na rubrica K]
+G. **Activo circulante** [incluindo as contas de regularização, se indicadas na rubrica E] **superior às dívidas cuja duração residual não é superior a um ano** [incluindo as contas de regularização, se indicadas na rubrica K]
 
 H. **Montante total dos elementos do activo após dedução das dívidas cuja duração residual não é superior a um ano**
 
@@ -122,7 +122,7 @@ I. **Dívidas cuja duração residual é superior a um ano**
 
 6. Dívidas a empresas coligadas.
 
-7. Dívidas a empresas com as quais a siciedade (SIC! sociedade) tem um elo de participação.
+7. Dívidas a empresas com as quais a siciedade tem um elo de participação.
 
 8. Outras dívidas, entre as quais dívidas fiscais e dívidas a título de seguraça social.
 

@@ -4,7 +4,7 @@
 
 2. Variação das existências de produtos acabados e em curso de fabrico.
 
-3. Trabalhos efectuados pela empresa para ela própria e levados so (SIC! ao) activo.
+3. Trabalhos efectuados pela empresa para ela própria e levados so activo.
 
 4. Outros proveitos de exploração.
 
