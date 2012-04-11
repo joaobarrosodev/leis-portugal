@@ -1,8 +1,8 @@
 ###### Artigo 16.º — Alvará
 
-1 - Deferido o pedido de licença de funcionamento, o respectivo alvará é emitido pelo IND no prazo de 15 dias a contar da data da apresentação do requerimento pelo interessado, desde que se mostrem pagas as taxas devidas, de montante a fixar por portaria do membro do Governo competente.
+1 - Deferido o pedido de licença de funcionamento, o respetivo alvará é emitido pelo IPDJ, I. P., no prazo de 15 dias a contar da data da apresentação do requerimento pelo interessado, desde que se mostrem pagas as taxas devidas, de montante a fixar por portaria do membro do Governo competente.
 
-2 - Na falta ou recusa injustificada da emissão do alvará no prazo previsto no número anterior, o interessado, desde que munido do alvará de licença de utilização, pode proceder ao início das actividades mediante comunicação, por carta registada, ao IND.
+2 - A falta de emissão do alvará previsto no número anterior confere ao interessado, desde que munido do alvará de autorização de utilização, o direito de presumir que o seu pedido de alvará se encontra deferido e, consequentemente, proceder ao início das atividades mediante comunicação ao IPDJ, I. P.
 
 3 - Do alvará da licença de funcionamento devem constar as seguintes indicações:
 
@@ -14,4 +14,6 @@ c) As actividades a que o recinto se destina;
 
 d) A lotação do recinto para cada uma das actividades referidas na alínea anterior;
 
-e) A data da sua emissão e o prazo de validade da licença.
+e) A data da sua emissão.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 86/2012 - Diário da República n.º 71/2012, Série I de 2012-04-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2012-552538), em vigor a partir de 2012-04-11

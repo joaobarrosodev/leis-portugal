@@ -1,7 +1,9 @@
-###### Artigo 9.º — Obras não sujeitas a licenciamento municipal
+###### Artigo 9.º — Obras não sujeitas a controlo prévio municipal
 
-1 - As obras no interior dos recintos com diversões aquáticas, quando não estejam sujeitas a licenciamento municipal, carecem de autorização do IND.
+1 - As obras nos recintos com diversões aquáticas, quando não estejam sujeitas a licenciamento municipal ou a comunicação prévia à câmara municipal, nos termos do RJUE, carecem de autorização do IPDJ, I. P.
 
-2 - Para os efeitos previstos no número anterior, o interessado deve dirigir ao IND um requerimento instruído com a documentação a que alude o n.º 6 do artigo 3.º do Decreto-Lei n.º 445/91, de 20 de Novembro, com as alterações introduzidas pelo Decreto-Lei n.º 250/94, de 15 de Outubro, podendo o IND, e apenas uma vez, no prazo de 20 dias, solicitar esclarecimentos complementares.
+2 - Para os efeitos previstos no número anterior, o interessado deve dirigir ao IPDJ, I. P., um requerimento instruído com as peças escritas ou desenhadas necessárias à caracterização da obra, assinadas por técnico legalmente habilitado, acompanhadas de termo de responsabilidade em como se observaram na sua elaboração as normas técnicas de construção, bem como as normas legais e regulamentares aplicáveis, podendo o IPDJ, I. P., solicitar esclarecimentos ou documentos complementares, a prestar, caso o requerente assim o entenda, no prazo de 20 dias.
 
-3 - A autorização a que se refere o n.º 1 deve ser emitida no prazo de 30 dias a contar da recepção do requerimento, sob pena de este se entender como indeferido.
+3 - A autorização deve ser emitida no prazo de 20 dias a contar da receção do requerimento, dos elementos complementares referidos no número anterior ou do termo do prazo nele referido, sob pena de se entender como tacitamente deferido.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 86/2012 - Diário da República n.º 71/2012, Série I de 2012-04-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2012-552538), em vigor a partir de 2012-04-11

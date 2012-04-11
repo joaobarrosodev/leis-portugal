@@ -1,7 +1,9 @@
 ###### Artigo 23.º — Contra-ordenações
 
-Sem prejuízo das contra-ordenações previstas no regulamento a aprovar, constituem contra-ordenações, puníveis com coimas de 50000$00 a 9000000$00, os seguintes comportamentos:
+Sem prejuízo das contraordenações previstas no regulamento a aprovar, constituem contraordenações, puníveis com coimas de (euro) 250 a (euro) 44 000, os seguintes comportamentos:
 
 a) O exercício de actividades próprias dos recintos com diversões aquáticas sem o necessário licenciamento;
 
 b) A oposição à realização de inspecções e vistorias pelas entidades competentes e a recusa de prestação a estas entidades dos elementos por elas solicitados.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 86/2012 - Diário da República n.º 71/2012, Série I de 2012-04-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2012-552538), em vigor a partir de 2012-04-11

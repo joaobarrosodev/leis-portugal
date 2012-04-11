@@ -26,11 +26,11 @@
 
 ##### Subsecção II — Licenciamento da construção
 
-[Artigo 7.º — Aprovação dos projectos](artigo-0007.md)
+[Artigo 7.º — Obras sujeitas a controlo prévio municipal](artigo-0007.md)
 
 [Artigo 8.º — Parecer do IND e SNB](artigo-0008.md)
 
-[Artigo 9.º — Obras não sujeitas a licenciamento municipal](artigo-0009.md)
+[Artigo 9.º — Obras não sujeitas a controlo prévio municipal](artigo-0009.md)
 
 [Artigo 10.º — Projectos de obras dispensadas de licenciamento municipal](artigo-0010.md)
 
@@ -44,15 +44,17 @@
 
 [Artigo 14.º — Licença de funcionamento](artigo-0014.md)
 
-[Artigo 15.º — Indeferimento](artigo-0015.md)
+[Artigo 15.º — Deferimento](artigo-0015.md)
 
 [Artigo 16.º — Alvará](artigo-0016.md)
 
 [Artigo 17.º — Intimação judicial](artigo-0017.md)
 
-[Artigo 18.º — Prazo de validade](artigo-0018.md)
+[Artigo 18.º — Validade da licença](artigo-0018.md)
 
 [Artigo 19.º — Caducidade da licença de funcionamento](artigo-0019.md)
+
+[Artigo 19.º-A — Tramitação desmaterializada](artigo-0019-a.md)
 
 ### Capítulo III — Fiscalização e sanções
 

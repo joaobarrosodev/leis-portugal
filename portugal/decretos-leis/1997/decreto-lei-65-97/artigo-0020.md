@@ -10,4 +10,6 @@
 
 5 - Às delegações regionais do Ministério da Economia compete fiscalizar a conformidade das instalações de distribuição e utilização de gás e energia eléctrica com as regras de segurança aplicáveis.
 
-6 - Ao SNB compete a fiscalização das instalações em matérias relacionadas com as actividades dos bombeiros.
+6 - Compete à ANPC a fiscalização das instalações em matérias relacionadas com a segurança contra incêndios em edifícios.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 86/2012 - Diário da República n.º 71/2012, Série I de 2012-04-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2012-552538), em vigor a partir de 2012-04-11

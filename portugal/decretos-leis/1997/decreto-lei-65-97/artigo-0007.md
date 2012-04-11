@@ -1,5 +1,5 @@
-###### Artigo 7.º — Aprovação dos projectos
+###### Artigo 7.º — Obras sujeitas a controlo prévio municipal
 
-1 - A apreciação, pela câmara municipal, dos projectos de arquitectura e das especialidades dos recintos com diversões aquáticas carece de parecer do Instituto Nacional do Desporto (IND), da delegação regional do Ministério da Economia, do delegado regional de saúde e do Serviço Nacional de Bombeiros (SNB), sem prejuízo de outros pareceres das entidades competentes da administração central.
+A instalação ou modificação de recintos de diversões aquáticas sujeitas a licenciamento municipal ou a comunicação prévia à câmara municipal seguem os termos do RJUE, com parecer do Instituto Português do Desporto e Juventude, I. P. (IPDJ, I. P.), da direção regional da economia, do delegado de saúde regional e da Autoridade Nacional de Proteção Civil (ANPC), sem prejuízo de outros pareceres das entidades competentes da administração central.
 
-2 - Quando o recinto se situe em áreas abrangidas por plano de pormenor ou alvará de loteamento, aplica-se, com as necessárias adaptações, o disposto no artigo 35.º do Decreto-Lei n.º 445/91, de 20 de Novembro.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 86/2012 - Diário da República n.º 71/2012, Série I de 2012-04-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2012-552538), em vigor a partir de 2012-04-11

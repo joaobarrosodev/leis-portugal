@@ -9,3 +9,5 @@
 4 - O IND deve pronunciar-se no prazo de 30 dias a contar da data da recepção do processo ou dos elementos pedidos nos termos do número anterior.
 
 5 - O IND deve dar conhecimento à câmara municipal dos projectos de alterações aos recintos com diversões aquáticas que aprove nos termos do presente artigo e do artigo anterior, mediante envio de cópia dos mesmos.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 86/2012 - Diário da República n.º 71/2012, Série I de 2012-04-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2012-552538), em vigor a partir de 2012-04-11
