@@ -1,29 +1,37 @@
-#### Nota técnica
+#### Nota técnica:
 
-*Para efeitos do ponto ML6 a., os veículos terrestres abrangem os reboques*.
+*Para efeitos do ponto M.L4.b.2., entende-se por ‘atividades’ o manuseamento, lançamento, colocação, controlo, desativação, rebentamento, ativação, alimentação de potência de saída operacional de utilização única, engodo, empastelamento, colocação, deteção, paralisação ou eliminação*.
 
-b. Veículos de tracção total aptos para uso extra viário e fabricados ou equipados com materiais que confiram protecção balística de nível III ou superior (norma NIJ 0108.01, de Setembro de 1985, ou norma nacional comparável).
+*Nota 1* *O ponto ML4.b inclui*:
 
-*N.B.* *Ver também o ponto ML13.a.*
+*a.* *Equipamento móvel de liquefação de gás com uma capacidade de produção diária igual ou superior a 1 000 kg de gás liquefeito*;
 
-*Nota 1:* *O ponto ML6.a. inclui:*
+*b.* *Cabos elétricos condutores flutuantes aptos para dragagem de minas magnéticas*.
 
-a. *Carros de combate e outros veículos militares armados e veículos militares equipados com suportes de armas ou equipamento de colocação de minas ou de lançamento de munições referidos no ponto ML4;*
+*Nota 2* *O ponto ML4.b não abrange os dispositivos portáteis concebidos apenas para a deteção de objetos metálicos e incapazes de distinguir as minas de outros objetos metálicos*.
 
-b. *Veículos blindados;*
+c. Sistemas de proteção contra mísseis antiaéreos (AMPS)
 
-c. *Veículos anfíbios e veículos aptos à travessia de águas profundas;*
+*Nota* *O ponto ML4.c não abrange os AMPS que incluam todos os seguintes elementos*:
 
-d. *Veículos de desempanagem e veículos de reboque ou transporte de sistemas de armas ou munições e equipamento conexo de movimentação de cargas*.
+*a.* *Qualquer um dos seguintes sensores de aviso de aproximação de mísseis*:
 
-*Nota 2:* *A modificação de um veículo terrestre para uso militar abrangido pelo ponto ML6.a. supõe uma alteração estrutural, eléctrica ou mecânica, que inclua um ou mais componentes especialmente concebidos para uso militar. Esses componentes compreendem:*
+*1.* *Sensores passivos com uma resposta de pico entre 100-400 nm; ou*
 
-a. *Pneumáticos especialmente concebidos para serem à prova de bala ou poderem rodar vazios;*
+*2.* *Sensores ativos pulsados Doppler para aviso de aproximação de mísseis*;
 
-b. *Protecção blindada das partes vitais (por exemplo, reservatórios de combustível ou cabinas);*
+*b.* *Sistemas de contramedidas*;
 
-c. *Reforços especiais ou suportes de armamento;*
+*c.* *Dispositivos de sinal (flares) com assinatura visível e assinatura infravermelha, para engodo de mísseis terra-ar; e*
 
-d. *Iluminação oculta*.
+*d.* *Instalados em “aeronaves civis” e com todas as seguintes características*:
 
-*Nota 3:* *O ponto ML6 não abrange os veículos civis, ligeiros ou pesados, concebidos ou modificados para o transporte de dinheiro ou valores, que disponham de protecção blindada*.
+*1.* *O AMPS apenas funciona numa determinada “aeronave civil” na qual tenha sido instalado e para a qual tenha sido emitido*:
+
+*a.* *Um certificado de homologação civil; ou*
+
+*b.* *Um documento equivalente reconhecido pela Organização da Aviação Civil Internacional (OACI)*;
+
+*2.* *O AMPS utiliza meios de proteção para prevenir o acesso não autorizado ao “software”; e*
+
+*3.* *O AMPS incorpora um mecanismo ativo que o impede de funcionar caso seja removido da “aeronave civil” na qual tenha sido instalado*.

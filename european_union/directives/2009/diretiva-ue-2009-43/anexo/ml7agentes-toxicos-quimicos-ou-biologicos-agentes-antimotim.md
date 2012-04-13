@@ -1,12 +1,12 @@
-#### ML7Agentes tóxicos químicos ou biológicos, «agentes antimotim», materiais radioactivos, equipamento conexo, componentes e materiais a seguir indicados:
+#### ML7Agentes tóxicos químicos ou biológicos, “agentes antimotim”, materiais radioativos, equipamento conexo, componentes e materiais a seguir indicados:
 
-a. Agentes biológicos e materiais radioactivos «adaptados para fins militares», de modo a causar baixas em homens ou animais, danificar equipamento, provocar a perda de colheitas ou degradar o ambiente;
+a. Agentes biológicos ou materiais radioativos “adaptados para fins militares”, de modo a causar baixas em homens ou animais, danificar equipamento, provocar a perda de colheitas ou degradar o ambiente;
 
 b. Agentes de guerra química (agentes Q), incluindo:
 
-1. Os agentes Q neurotóxicos:
+1. Os seguintes agentes Q neurotóxicos:
 
-a. Alquil (metil, etil, n-propil ou isopropil)-fosfonofluoridatos de O-alquilo (igual ou inferior a C10, incluindo cicloalquilo), tais como:
+a. Alquil (metil, etil, n-propil ou isopropil) — fosfonofluoridatos de O-alquilo (igual ou inferior a C10, incluindo cicloalquilo), tais como:
 
 Sarin (GB): metilfosfonofluoridato de O-isopropilo (CAS 107-44-8); e
 
@@ -16,7 +16,7 @@ b. N, N-dialquil (metil, etil, n-propil ou isopropil) fosforamidocianidatos de O
 
 c. Alquil (metil, etil, n-propil ou isopropil) fosfonotiolatos de O-alquilo (igual ou inferior a C10, incluindo cicloalquilo) e de S-2-dialquil (metil, etil, n-propil ou isopropil) aminoetilo e seus sais alquilados e protonados, tais como:
 
-2. Os agentes Q vesicantes:
+2. Os seguintes agentes Q vesicantes:
 
 a. Mostardas de enxofre, tais como:
 
@@ -28,11 +28,11 @@ a. Mostardas de enxofre, tais como:
 
 4. 1,2-bis (2-cloroetiltio) etano (CAS 3563-36-8);
 
-5. 1,3-bis (2-cloroetiltio) –n-propano (CAS 63905-10-2);
+5. 1,3-bis (2-cloroetiltio) -n-propano (CAS 63905-10-2);
 
-6. 1,4-bis (2-cloroetiltio) –n-butano (CAS 142868-93-7);
+6. 1,4-bis (2-cloroetiltio) -n-butano (CAS 142868-93-7);
 
-7. 1,5-bis (2-cloroetiltio) –n-pentano (CAS 142868-94-8);
+7. 1,5-bis (2-cloroetiltio) -n-pentano (CAS 142868-94-8);
 
 8. Éter de bis (2-cloroetiltiometilo) (CAS 63918-90-1);
 
@@ -40,7 +40,7 @@ a. Mostardas de enxofre, tais como:
 
 b. Lewisites, tais como:
 
-1. 2-clorovinildicloroarsina (CAS 541-25-3);
+1. 1. 2-clorovinildicloroarsina (CAS 541-25-3);
 
 2. Tris (2-clorovinil) arsina (CAS 40334-70-1);
 
@@ -56,15 +56,13 @@ c. Mostardas de azoto, tais como:
 
 3. Os seguintes agentes Q incapacitantes:
 
-a. Benzilato de 3-quinuclidinilo (BZ) (CAS 6581-06-2);
-
 4. Os seguintes agentes Q desfolhantes:
 
 a. 2-Cloro-4-fluorofenoxiacetato de butilo (LNF);
 
-b. Ácido 2,4,5-triclorofenoxiacético (CAS 93-76-5) misturado com ácido 2,4-diclorofenoxiacético(CAS 94-75-7) [agente laranja (CAS 39277-47-9)];
+b. Ácido 2,4,5-triclorofenoxiacético (CAS 93-76-5) misturado com ácido 2,4-diclorofenoxiacético (CAS 94-75-7) [“agente laranja” (CAS 39277-47-9)];
 
-c. Precursores binários e precursores chave de agentes Q a seguir indicados:
+c. Precursores binários e precursores-chave de agentes Q a seguir indicados:
 
 1. Difluoretos de alquil (metil, etil, n-propil ou isopropil) fosfonilo, tais como:
 
@@ -74,7 +72,7 @@ c. Precursores binários e precursores chave de agentes Q a seguir indicados:
 
 4. Clorosoman: metilfosfonocloridato de O-pinacolilo (CAS 7040-57-5);
 
-d. «Agentes antimotim», substâncias químicas constituintes activas e suas combinações, que incluem:
+d. “Agentes antimotim”, substâncias químicas constituintes activas e suas combinações, que incluem:
 
 1. α-Bromobenzeneacetonitrilo, (Cianeto de bromobenzilo) (CA) (CAS 5798-79-8);
 
@@ -82,84 +80,90 @@ d. «Agentes antimotim», substâncias químicas constituintes activas e suas co
 
 3. 2-cloro-1-feniletanona, Cloreto de fenilacilo (ω-cloroacetofenona) (CN) (CAS 532-27-4);
 
-4. Dibenzo-(b,f)-1,4-oxazefina (CR) (CAS 257-07-8);
+4. Dibenzo-(b,f) –1,4-oxazefina (CR) (CAS 257-07-8);
 
 5. 10-cloro-5,10-dihidrofenarsazina, (Cloreto de fenarsazina), (Adamsita), (DM) (CAS 578-94-9);
 
 6. N-Nonanoilmorfolina, (MPA) (CAS 5299-64-9);
 
-*Nota 1:* *O ponto ML7.d. não abrange os agentes «antimotim» embalados individualmente e utilizados para fins de autodefesa*.
+*Nota 1* *O ponto ML7.d. não abrange os agentes “antimotim” embalados individualmente e utilizados para fins de autodefesa*
 
-*Nota 2:* *ML7.d. não abrange substâncias químicas constituintes activas e suas combinações identificadas e embaladas para fins de produção de alimentos ou médicos*.
+*Nota 2* *ML7.d. não abrange substâncias químicas constituintes activas e suas combinações identificadas e embaladas para fins de produção de alimentos ou médicos*.
 
 e. Equipamento especialmente concebido ou modificado para uso militar, concebido ou modificado para a disseminação de qualquer dos seguintes componentes, e especialmente concebidos para o mesmo:
 
-1. Materiais ou agentes abrangidos pelos pontos ML7.a. ML7.b ou ML7d.; ou
+1. Materiais ou agentes abrangidos pelos pontos ML7.a. ML7.b ou ML7.d; ou
 
 2. Agentes Q fabricados com precursores abrangidos pelo ponto ML7.c.
 
-f. Equipamentos de protecção e de descontaminação especialmente concebidos ou modificados para uso militar e misturas químicas como se segue:
+f. Equipamentos de proteção e de descontaminação especialmente concebidos ou modificados para uso militar e misturas químicas como se segue:
 
 1. Equipamento concebido ou modificado para a defesa contra os materiais abrangidos pelo ponto ML7.a. ML7.b. ou ML7.d, e componentes especialmente concebidos para o mesmo;
 
-2. Equipamento concebido ou modificado para a descontaminação de objectos contaminados com materiais abrangidos pelo ponto ML7.a. ou ML7.b. e componentes especialmente concebidos para o mesmo;
+2. Equipamento concebido ou modificado para a descontaminação de objetos contaminados com materiais abrangidos pelo ponto ML7.a. ou ML7.b. e componentes especialmente concebidos para o mesmo;
 
-3. Misturas químicas especialmente desenvolvidas ou formuladas para a descontaminação de objectos contaminados com materiais abrangidos pelo ponto ML7.a. ou ML7.b.;
+3. Misturas químicas especialmente desenvolvidas ou formuladas para a descontaminação de objetos contaminados com materiais abrangidos pelo ponto ML7.a. ou ML7.b.;
 
-*Nota:* *O ponto ML7.f.1. inclui:*
+*Nota* *O ponto ML7.f.1. inclui*:
 
-a. *As unidades de ar condicionado especialmente concebidas ou modificadas para filtragem nuclear, biológica ou química;*
+*a.* *As unidades de ar condicionado especialmente concebidas ou modificadas para filtragem nuclear, biológica ou química*;
 
-b. *O vestuário de protecção*.
+*b.* *O vestuário de proteção*.
 
-*N.B.* *Para as máscaras antigás e para o equipamento de protecção e de descontaminação destinados a uso civil, ver também o ponto 1A004 da Lista de Produtos e Tecnologias de Dupla Utilização da União Europeia*.
+*N.B.* *Para as máscaras antigás e para o equipamento de proteção e de descontaminação destinados a uso civil, ver também o ponto 1A004 da Lista de Produtos e Tecnologias de Dupla Utilização da União Europeia*.
 
-g. Equipamento especialmente concebido ou modificado para uso militar, concebido ou modificado para a detecção ou identificação dos materiais abrangidos pelos pontos ML7.a., ML7.b. ou ML7.d. e componentes especialmente concebidos para o mesmo;
+g. Equipamento especialmente concebido ou modificado para uso militar, concebido ou modificado para a deteção ou identificação dos materiais abrangidos pelos pontos ML7.a., ML7.b. ou ML7.d. e componentes especialmente concebidos para o mesmo;
 
-*Nota:* *O ponto ML7.g não abrange os dosímetros para controlo da radiação em pessoas*.
+*Nota* *O ponto ML7.g não abrange os dosímetros para controlo da radiação em pessoas*.
 
 *N.B.* *Ver também o ponto 1A004 da Lista de Produtos e Tecnologias de Dupla Utilização da União Europeia*.
 
-h. «Biopolímeros» especialmente concebidos ou modificados para a detecção ou identificação de agentes Q abrangidos pelo ponto ML7.b. e culturas de células específicas usadas na sua produção;
+h. “Biopolímeros” especialmente concebidos ou modificados para a deteção ou identificação de agentes Q abrangidos pelo ponto ML7.b. e culturas de células específicas usadas na sua produção;
 
-i. «Biocatalisadores» para a descontaminação ou degradação de agentes Q, e sistemas biológicos para os mesmos, a seguir indicados:
+i. “Biocatalisadores” para a descontaminação ou degradação de agentes Q, e sistemas biológicos para os mesmos, a seguir indicados:
 
-1. «Biocatalisadores» especialmente concebidos para a descontaminação ou degradação de agentes Q abrangidos pelo ponto ML7.b., resultantes duma selecção laboratorial controlada ou da manipulação genética de sistemas biológicos;
+1. “Biocatalisadores” especialmente concebidos para a descontaminação ou degradação de agentes Q abrangidos pelo ponto ML7.b., resultantes duma seleção laboratorial controlada ou da manipulação genética de sistemas biológicos;
 
-2. Sistemas biológicos, como se segue: «vectores de expressão», vírus ou culturas de células que contenham a informação genética específica para a produção de «biocatalisadores» abrangidos pelo ponto ML7.i.1.
+2. Sistemas biológicos que contenham a informação genética específica para a produção de “biocatalisadores” abrangidos pelo ponto ML7.i.1., como se segue:
 
-*Nota 1:* *Os pontos ML7.b. e ML7.d. não abrangem as seguintes substâncias:*
+a. “Vetores de expressão”;
 
-a. *Cloreto de cianogénio (CAS 506-77-4). Ver o ponto 1C450.a.5. da Lista de Produtos e Tecnologias de Dupla Utilização da União Europeia;*
+b. Vírus;
 
-b. *Ácido cianídrico (CAS 74-90-8);*
+c. Culturas de células.
 
-c. *Cloro (CAS 7782-50-5);*
+*Nota 1* *Os pontos ML7.b. e ML7.d. não abrangem as seguintes substâncias*:
 
-d. *Cloreto de carbonilo (fosgénio) (CAS 75-44-5). Ver o ponto 1C450.a.4. da Lista de Produtos e Tecnologias de Dupla Utilização da União Europeia;*
+*a.* *Cloreto de cianogénio (CAS 506-77-4). Ver o ponto 1C450.a.5 da Lista de Produtos e Tecnologias de Dupla Utilização da União Europeia*;
 
-e. *Difosgénio (triclorometilcloroformato) (CAS 503-38-8);*
+*b.* *Ácido cianídrico (CAS 74-90-8)*;
 
-f. *Não se aplica desde 2004;*
+*c.* *Cloro (CAS 7782-50-5)*;
 
-g. *Brometo de xililo, orto: (CAS 89-92-9), meta: (CAS 620-13-3), para: (CAS 104-81-4);*
+*d.* *Cloreto de carbonilo (fosgénio) (CAS 75-44-5). Ver o ponto 1C450.a.4. da Lista de Produtos e Tecnologias de Dupla Utilização da União Europeia*;
 
-h. *Brometo de benzilo (CAS 100-39-0);*
+*e.* *Difosgénio (triclorometilcloroformato) (CAS 503-38-8)*;
 
-i. *Iodeto de benzilo (CAS 620-05-3);*
+*f.* *Não se aplica desde 2004*;
 
-j. *Bromoacetona (CAS 598-31-2);*
+*g.* *Brometo de xililo, orto: (CAS 89-92-9), meta: (CAS 620-13-3), para: (CAS 104-81-4)*;
 
-k. *Brometo de cianogénio (CAS 506-68-3);*
+*h.* *Brometo de benzilo (CAS 100-39-0)*;
 
-l. *Bromometiletilcetona (CAS 816-40-0);*
+*i.* *Iodeto de benzilo (CAS 620-05-3)*;
 
-m. *Cloroacteona (CAS 78-95-5);*
+*j.* *Bromoacetona (CAS 598-31-2)*;
 
-n. *Iodoacetato de etilo (CAS 623-48-3);*
+*k.* *Brometo de cianogénio (CAS 506-68-3)*;
 
-o. *Iodoacetona (CAS 3019-04-3);*
+*l.* *Bromometiletilcetona (CAS 816-40-0)*;
 
-p. *Cloropicrina (CAS 76-06-2). Ver o ponto 1C450.a.7. da Lista de Produtos e Tecnologias de Dupla Utilização da União Europeia*.
+*m.* *Cloroacteona (CAS 78-95-5)*;
 
-*Nota 2:* *As culturas de células e os sistemas biológicas referidos nos pontos ML7.h. e ML7.i.2. constituem matéria exclusiva desses pontos, que não abrangem as células, nem os sistemas biológicos destinados a utilização civil, por exemplo no âmbito agrícola, farmacêutico, médico, veterinário, ambiental, da gestão de resíduos ou da indústria alimentar*.
+*n.* *Iodoacetato de etilo (CAS 623-48-3)*;
+
+*o.* *Iodoacetona (CAS 3019-04-3)*;
+
+*p.* *Cloropicrina (CAS 76-06-2). Ver o ponto 1C450.a.7. da Lista de Produtos e Tecnologias de Dupla Utilização da União Europeia*;
+
+*Nota 2* *As culturas de células e os sistemas biológicas referidos nos pontos ML7.h. e ML7.i.2. constituem matéria exclusiva desses pontos, que não abrangem as células, nem os sistemas biológicos destinados a utilização civil, por exemplo no âmbito agrícola, farmacêutico, médico, veterinário, ambiental, da gestão de resíduos ou da indústria alimentar*.

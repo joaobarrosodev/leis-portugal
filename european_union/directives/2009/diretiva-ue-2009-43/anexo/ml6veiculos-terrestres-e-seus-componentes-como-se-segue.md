@@ -2,4 +2,4 @@
 
 *N.B.* *Para os indicadores de rumo e equipamentos de navegação, ver ponto ML11*.
 
-a. Veículos terrestres e respectivos componentes, especialmente concebidos ou modificados para uso militar;
+a. Veículos terrestres e respetivos componentes, especificamente concebidos ou modificados para uso militar;

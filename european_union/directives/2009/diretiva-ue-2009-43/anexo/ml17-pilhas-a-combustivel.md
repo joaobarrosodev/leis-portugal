@@ -1,3 +1,3 @@
-### ML17 «Pilhas a combustível»
+### ML17 “Pilhas a combustível”
 
-Dispositivos electroquímicos que transformam directamente a energia química em electricidade de corrente contínua consumindo combustível proveniente de uma fonte externa
+Dispositivos eletroquímicos que transformam diretamente a energia química em eletricidade de corrente contínua consumindo combustível proveniente de uma fonte externa.

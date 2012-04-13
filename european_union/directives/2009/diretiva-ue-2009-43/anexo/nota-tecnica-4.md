@@ -1,7 +1,21 @@
 #### Nota técnica
 
-*O termo «equipamento especializado para treino militar» inclui as versões militares de simuladores de ataque, simuladores de voo operacional, simuladores de alvos radar, geradores de alvos radar, equipamento de treino de tiro, simuladores de guerra anti-submarina, simuladores de voo (incluindo centrífugas para treino de pilotos/astronautas), simuladores de radar, simuladores de voo por instrumentos, simuladores de navegação, simuladores de lançamento de mísseis, equipamento para servir de alvo, veículos autónomos programáveis* («drones»), *simuladores de armamento, simuladores de «aeronaves» não pilotadas, unidades de treino móveis e equipamento de treino para operações militares terrestres.*
+*‘Propulsão independente do ar atmosférico’ (AIP) permite que um submarino submerso faça funcionar o seu sistema de propulsão sem acesso ao oxigénio atmosférico durante mais tempo do que, sem ele, permitiriam os acumuladores. Para efeitos do ponto ML9.b.4, a AIP não inclui a energia nuclear*.
 
-*Nota 1:* *O ponto ML14 inclui os sistemas de geração de imagem e os sistemas de ambiente interactivo para simuladores quando especialmente concebidos ou modificados para uso militar*.
+c. Dispositivos de deteção submarina especialmente concebidos para uso militar sem sistemas de comando e componentes especialmente concebidos para uso militar;
 
-*Nota 2:* *O ponto ML14 não abrange o equipamento especialmente concebido para treino na utilização de armas de caça ou de desporto*.
+d. Redes de proteção contra submarinos e contra torpedos especialmente concebidos para uso militar;
+
+e. Não se aplica desde 2003;
+
+f. Passagens de casco e ligações especialmente concebidas para uso militar que permitam a interação com equipamentos externos ao navio e seus componentes especialmente concebidos para uso militar;
+
+*Nota* *O ponto ML9.f inclui ligações para cabos simples, múltiplos, coaxiais ou guias de ondas; passagens de casco para navios que sejam estanques e que mantenham essa característica a profundidades superiores a 100 metros; e ligações de fibras seleção e passagens de casco seleção especialmente concebidas para a transmissão de raios “laser”, independentemente da profundidade. O ponto ML9.f não abrange as passagens de casco para veios propulsores ordinários e para veios de superfície de controlo hidrodinâmico*.
+
+g. Chumaceiras silenciosas com uma das seguintes características, seus componentes e equipamentos que contenham essas chumaceiras, especialmente concebidos para uso militar:
+
+1. Suspensão magnética ou pneumática
+
+2. Comandos ativos de assinatura; ou
+
+3. Comandos de supressão de vibrações.

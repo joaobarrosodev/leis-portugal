@@ -1,3 +1,3 @@
 #### Nota técnica
 
-*O estado «supercondutor» de um material é individualmente caracterizado por uma «temperatura crítica», um campo magnético crítico, função da temperatura, e uma densidade de corrente crítica que é, no entanto, função do campo magnético e da temperatura*.
+*“Ferramenta ativa” é um dispositivo destinado a aplicar à peça a trabalhar força motriz, a energia necessária ao processo ou meios de deteção*.
