@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2007-10-19 | Resolução do Conselho de Ministros n.º 169/2007 |
+| 2012-04-17 | Resolução do Conselho de Ministros n.º 41/2012 e mais 1 ato |
