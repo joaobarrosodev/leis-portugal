@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2002-05-30 | Directiva 2002/32/CE do Parlamento Europeu e do Conselho, de 7 de Maio de 2002 |
 | 2011-07-01 | M1 e mais 13 atos |
 | 2012-01-01 | leis-portugal (ato por identificar) |
+| 2012-04-18 | REGULAMENTO (UE) N. o 277/2012 |

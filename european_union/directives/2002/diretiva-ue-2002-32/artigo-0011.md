@@ -1,6 +1,6 @@
 ###### Artigo 11.º
 
-1. A Comissão é assistida pelo Comité Permanente dos Alimentos para Animais, criado pelo artigo 1.º da Decisão 70/372/CEE do Conselho ([^17^](http://publications.europa.eu/resource/cellar/60c9aa91-adc8-4b34-a44c-51cdae8ac8ba.0018.03/DOC_1#E0017)).
+1. A Comissão é assistida pelo Comité Permanente dos Alimentos para Animais, criado pelo artigo 1.º da Decisão 70/372/CEE do Conselho ([^17^](http://publications.europa.eu/resource/cellar/67377eb8-9076-466d-848c-a1e3f59d68fc.0018.03/DOC_1#E0017)).
 
 2. Sempre que se faça referência ao presente número, são aplicáveis os artigos 5.º e 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no seu artigo 8.º.
 

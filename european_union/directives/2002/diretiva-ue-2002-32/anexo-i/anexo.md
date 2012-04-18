@@ -6,15 +6,15 @@ SECÇÃO I: CONTAMINANTES INORGÂNICOS E COMPOSTOS AZOTADOS
 
 | Substância indesejável | Produtos destinados à alimentação animal | Limite máximo em mg/kg (ppm) de alimento para um teor de humidade de 12 % |
 | --- | --- | --- |
-| 1. Arsénio [(^1^)](http://publications.europa.eu/resource/cellar/60c9aa91-adc8-4b34-a44c-51cdae8ac8ba.0018.03/DOC_1#E0019) | Matérias-primas para alimentação animal | 2 |
+| 1. Arsénio [(^1^)](http://publications.europa.eu/resource/cellar/67377eb8-9076-466d-848c-a1e3f59d68fc.0018.03/DOC_1#E0019) | Matérias-primas para alimentação animal | 2 |
 | com excepção de: |  |  |
 | — farinha fabricada com erva, luzerna desidratada e trevo desidratado, bem como polpa de beterraba sacarina desidratada e polpa de beterraba sacarina desidratada e melaçada, | 4 |  |
-| — bagaço de palmista obtido por pressão, | 4 [(^2^)](http://publications.europa.eu/resource/cellar/60c9aa91-adc8-4b34-a44c-51cdae8ac8ba.0018.03/DOC_1#E0020) |  |
+| — bagaço de palmista obtido por pressão, | 4 [(^2^)](http://publications.europa.eu/resource/cellar/67377eb8-9076-466d-848c-a1e3f59d68fc.0018.03/DOC_1#E0020) |  |
 | — fosfatos e algas marinhas calcárias, | 10 |  |
 | — carbonato de cálcio, | 15 |  |
 | — óxido de magnésio e carbonato de magnésio, | 20 |  |
-| — peixes, outros animais aquáticos e produtos deles derivados, | 25 [(^2^)](http://publications.europa.eu/resource/cellar/60c9aa91-adc8-4b34-a44c-51cdae8ac8ba.0018.03/DOC_1#E0020) |  |
-| — farinha de algas marinhas e matérias-primas para alimentação animal derivadas de algas. | 40 [(^2^)](http://publications.europa.eu/resource/cellar/60c9aa91-adc8-4b34-a44c-51cdae8ac8ba.0018.03/DOC_1#E0020) |  |
+| — peixes, outros animais aquáticos e produtos deles derivados, | 25 [(^2^)](http://publications.europa.eu/resource/cellar/67377eb8-9076-466d-848c-a1e3f59d68fc.0018.03/DOC_1#E0020) |  |
+| — farinha de algas marinhas e matérias-primas para alimentação animal derivadas de algas. | 40 [(^2^)](http://publications.europa.eu/resource/cellar/67377eb8-9076-466d-848c-a1e3f59d68fc.0018.03/DOC_1#E0020) |  |
 | Partículas de ferro utilizadas como marcador. | 50 |  |
 | Aditivos para alimentação animal pertencentes ao grupo funcional dos compostos de oligoelementos | 30 |  |
 | com excepção de: |  |  |
@@ -25,7 +25,7 @@ SECÇÃO I: CONTAMINANTES INORGÂNICOS E COMPOSTOS AZOTADOS
 | — alimentos minerais para animais. | 12 |  |
 | Alimentos completos para animais | 2 |  |
 | com excepção de: |  |  |
-| — alimentos completos para peixes e para animais destinados à produção de peles com pêlo | 10 [(^2^)](http://publications.europa.eu/resource/cellar/60c9aa91-adc8-4b34-a44c-51cdae8ac8ba.0018.03/DOC_1#E0020) |  |
+| — alimentos completos para peixes e para animais destinados à produção de peles com pêlo | 10 [(^2^)](http://publications.europa.eu/resource/cellar/67377eb8-9076-466d-848c-a1e3f59d68fc.0018.03/DOC_1#E0020) |  |
 | 2. Cádmio | Matérias-primas para alimentação animal de origem vegetal. | 1 |
 | Matérias-primas para alimentação animal de origem animal. | 2 |  |
 | Matérias-primas para alimentação animal de origem mineral | 2 |  |
@@ -35,18 +35,18 @@ SECÇÃO I: CONTAMINANTES INORGÂNICOS E COMPOSTOS AZOTADOS
 | com excepção de: |  |  |
 | — óxido cúprico, óxido manganoso, óxido de zinco e sulfato manganoso mono-hidratado. | 30 |  |
 | Aditivos para alimentação animal pertencentes aos grupos funcionais dos agentes aglutinantes e dos antiaglomerantes. | 2 |  |
-| Pré-misturas [(^6^)](http://publications.europa.eu/resource/cellar/60c9aa91-adc8-4b34-a44c-51cdae8ac8ba.0018.03/DOC_1#E0024) | 15 |  |
+| Pré-misturas [(^6^)](http://publications.europa.eu/resource/cellar/67377eb8-9076-466d-848c-a1e3f59d68fc.0018.03/DOC_1#E0024) | 15 |  |
 | Alimentos complementares para animais | 0,5 |  |
 | com excepção de: |  |  |
 | — alimentos minerais para animais |  |  |
-| – – com teor de fósforo < 7 % [(^8^)](http://publications.europa.eu/resource/cellar/60c9aa91-adc8-4b34-a44c-51cdae8ac8ba.0018.03/DOC_1#E0026) | 5 |  |
-| – – com teor de fósforo ≥ 7 % [(^8^)](http://publications.europa.eu/resource/cellar/60c9aa91-adc8-4b34-a44c-51cdae8ac8ba.0018.03/DOC_1#E0026), | 0,75 por 1 % de fósforo [(^8^)](http://publications.europa.eu/resource/cellar/60c9aa91-adc8-4b34-a44c-51cdae8ac8ba.0018.03/DOC_1#E0026), com um máximo de 7,5 |  |
+| – – com teor de fósforo < 7 % [(^8^)](http://publications.europa.eu/resource/cellar/67377eb8-9076-466d-848c-a1e3f59d68fc.0018.03/DOC_1#E0026) | 5 |  |
+| – – com teor de fósforo ≥ 7 % [(^8^)](http://publications.europa.eu/resource/cellar/67377eb8-9076-466d-848c-a1e3f59d68fc.0018.03/DOC_1#E0026), | 0,75 por 1 % de fósforo [(^8^)](http://publications.europa.eu/resource/cellar/67377eb8-9076-466d-848c-a1e3f59d68fc.0018.03/DOC_1#E0026), com um máximo de 7,5 |  |
 | — alimentos complementares para animais de companhia. | 2 |  |
 | Alimentos completos para animais | 0,5 |  |
 | com excepção de: |  |  |
 | — alimentos completos para bovinos (excepto vitelos), ovinos (excepto cordeiros), caprinos (excepto cabritos) e peixes, | 1 |  |
 | — alimentos completos para animais de companhia | 2 |  |
-| 3. Flúor [(^7^)](http://publications.europa.eu/resource/cellar/60c9aa91-adc8-4b34-a44c-51cdae8ac8ba.0018.03/DOC_1#E0025) | Matérias-primas para alimentação animal | 150 |
+| 3. Flúor [(^7^)](http://publications.europa.eu/resource/cellar/67377eb8-9076-466d-848c-a1e3f59d68fc.0018.03/DOC_1#E0025) | Matérias-primas para alimentação animal | 150 |
 | com excepção de: |  |  |
 | — alimentos de origem animal para animais, com excepção de crustáceos marinhos, como o *krill* marinho, | 500 |  |
 | — crustáceos marinhos, como o *krill* marinho, | 3 000 |  |
@@ -56,8 +56,8 @@ SECÇÃO I: CONTAMINANTES INORGÂNICOS E COMPOSTOS AZOTADOS
 | — algas marinhas calcárias. | 1 000 |  |
 | Vermiculite (E 561). | 3 000 |  |
 | Alimentos complementares para animais: |  |  |
-| — com teor de fósforo ≤ 4 % [(^8^)](http://publications.europa.eu/resource/cellar/60c9aa91-adc8-4b34-a44c-51cdae8ac8ba.0018.03/DOC_1#E0026) | 500 |  |
-| — com teor de fósforo > 4 % [(^8^)](http://publications.europa.eu/resource/cellar/60c9aa91-adc8-4b34-a44c-51cdae8ac8ba.0018.03/DOC_1#E0026). | 125 por 1 % de fósforo [(^8^)](http://publications.europa.eu/resource/cellar/60c9aa91-adc8-4b34-a44c-51cdae8ac8ba.0018.03/DOC_1#E0026) |  |
+| — com teor de fósforo ≤ 4 % [(^8^)](http://publications.europa.eu/resource/cellar/67377eb8-9076-466d-848c-a1e3f59d68fc.0018.03/DOC_1#E0026) | 500 |  |
+| — com teor de fósforo > 4 % [(^8^)](http://publications.europa.eu/resource/cellar/67377eb8-9076-466d-848c-a1e3f59d68fc.0018.03/DOC_1#E0026). | 125 por 1 % de fósforo [(^8^)](http://publications.europa.eu/resource/cellar/67377eb8-9076-466d-848c-a1e3f59d68fc.0018.03/DOC_1#E0026) |  |
 | Alimentos completos para animais | 150 |  |
 | com excepção de: |  |  |
 | — alimentos completos para suínos, | 100 |  |
@@ -68,7 +68,7 @@ SECÇÃO I: CONTAMINANTES INORGÂNICOS E COMPOSTOS AZOTADOS
 | – – outros | 50 |  |
 | 4. Chumbo | Matérias-primas para alimentação animal | 10 |
 | com excepção de: |  |  |
-| — forragem [(^3^)](http://publications.europa.eu/resource/cellar/60c9aa91-adc8-4b34-a44c-51cdae8ac8ba.0018.03/DOC_1#E0021), | 30 |  |
+| — forragem [(^3^)](http://publications.europa.eu/resource/cellar/67377eb8-9076-466d-848c-a1e3f59d68fc.0018.03/DOC_1#E0021), | 30 |  |
 | — fosfatos e algas marinhas calcárias, | 15 |  |
 | — carbonato de cálcio, | 20 |  |
 | — leveduras. | 5 |  |
@@ -79,12 +79,12 @@ SECÇÃO I: CONTAMINANTES INORGÂNICOS E COMPOSTOS AZOTADOS
 | Aditivos para alimentação animal pertencentes aos grupos funcionais dos aglutinantes e dos antiaglomerantes | 30 |  |
 | com excepção de: |  |  |
 | — clinoptilolite de origem vulcânica. | 60 |  |
-| Pré-misturas [(^6^)](http://publications.europa.eu/resource/cellar/60c9aa91-adc8-4b34-a44c-51cdae8ac8ba.0018.03/DOC_1#E0024). | 200 |  |
+| Pré-misturas [(^6^)](http://publications.europa.eu/resource/cellar/67377eb8-9076-466d-848c-a1e3f59d68fc.0018.03/DOC_1#E0024). | 200 |  |
 | Alimentos complementares para animais | 10 |  |
 | com excepção de: |  |  |
 | — alimentos minerais para animais. | 15 |  |
 | Alimentos completos para animais | 5 |  |
-| 5. Mercúrio [(^4^)](http://publications.europa.eu/resource/cellar/60c9aa91-adc8-4b34-a44c-51cdae8ac8ba.0018.03/DOC_1#E0022) | Matérias-primas para alimentação animal | 0,1 |
+| 5. Mercúrio [(^4^)](http://publications.europa.eu/resource/cellar/67377eb8-9076-466d-848c-a1e3f59d68fc.0018.03/DOC_1#E0022) | Matérias-primas para alimentação animal | 0,1 |
 | com excepção de: |  |  |
 | — peixes, outros animais aquáticos e produtos deles derivados, | 0,5 |  |
 | — carbonato de cálcio. | 0,3 |  |
@@ -93,7 +93,7 @@ SECÇÃO I: CONTAMINANTES INORGÂNICOS E COMPOSTOS AZOTADOS
 | — alimentos minerais para animais, | 0,2 |  |
 | — alimentos compostos para peixes, | 0,2 |  |
 | — alimentos compostos para cães, gatos e animais destinados à produção de peles com pêlo | 0,3 |  |
-| 6. Nitrite [(^5^)](http://publications.europa.eu/resource/cellar/60c9aa91-adc8-4b34-a44c-51cdae8ac8ba.0018.03/DOC_1#E0023) | Matérias-primas para alimentação animal | 15 |
+| 6. Nitrite [(^5^)](http://publications.europa.eu/resource/cellar/67377eb8-9076-466d-848c-a1e3f59d68fc.0018.03/DOC_1#E0023) | Matérias-primas para alimentação animal | 15 |
 | com excepção de: |  |  |
 | — farinha de peixe, | 30 |  |
 | — silagem, | — |  |
@@ -101,7 +101,7 @@ SECÇÃO I: CONTAMINANTES INORGÂNICOS E COMPOSTOS AZOTADOS
 | Alimentos completos para animais | 15 |  |
 | com excepção de: |  |  |
 | — alimentos completos para cães e gatos com um teor de humidade superior a 20 % | — |  |
-| 7. Melamina [(^9^)](http://publications.europa.eu/resource/cellar/60c9aa91-adc8-4b34-a44c-51cdae8ac8ba.0018.03/DOC_1#E0027) | Alimentos para animais | 2,5 |
+| 7. Melamina [(^9^)](http://publications.europa.eu/resource/cellar/67377eb8-9076-466d-848c-a1e3f59d68fc.0018.03/DOC_1#E0027) | Alimentos para animais | 2,5 |
 | com excepção dos aditivos para alimentação animal: |  |  |
 | — ácido guanidinoacético (GAA), | — |  |
 | — ureia, | — |  |
@@ -148,7 +148,7 @@ SECÇÃO III: TOXINAS VEGETAIS INERENTES
 | 4. Viniltiooxazolidona (5-viniloxazolidina-2-tiona) | Alimentos completos para aves de capoeira | 1 000 |
 | com excepção de: |  |  |
 | — alimentos completos para galinhas poedeiras | 500 |  |
-| 5. Essência volátil de mostarda [(^1^)](http://publications.europa.eu/resource/cellar/60c9aa91-adc8-4b34-a44c-51cdae8ac8ba.0018.03/DOC_1#E0028) | Matérias-primas para alimentação animal | 100 |
+| 5. Essência volátil de mostarda [(^1^)](http://publications.europa.eu/resource/cellar/67377eb8-9076-466d-848c-a1e3f59d68fc.0018.03/DOC_1#E0028) | Matérias-primas para alimentação animal | 100 |
 | com excepção de: |  |  |
 | — bagaço de colza. | 4 000 |  |
 | Alimentos completos para animais | 150 |  |
@@ -161,11 +161,11 @@ SECÇÃO IV: COMPOSTOS ORGANOCLORADOS (EXCEPTO DIOXINAS E PCB)
 
 | Substância indesejável | Produtos destinados à alimentação animal | Limite máximo em mg/kg (ppm) de alimento para um teor de humidade de 12 % |
 | --- | --- | --- |
-| 1. Aldrina [(^1^)](http://publications.europa.eu/resource/cellar/60c9aa91-adc8-4b34-a44c-51cdae8ac8ba.0018.03/DOC_1#E0029) | Matérias-primas para alimentação animal e alimentos compostos para animais | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/60c9aa91-adc8-4b34-a44c-51cdae8ac8ba.0018.03/DOC_1#E0030) |
-| 2. Dieldrina [(^1^)](http://publications.europa.eu/resource/cellar/60c9aa91-adc8-4b34-a44c-51cdae8ac8ba.0018.03/DOC_1#E0029) | com excepção de: |  |
-| — gorduras e óleos, | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/60c9aa91-adc8-4b34-a44c-51cdae8ac8ba.0018.03/DOC_1#E0030) |  |
-| — alimentos compostos para peixes | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/60c9aa91-adc8-4b34-a44c-51cdae8ac8ba.0018.03/DOC_1#E0030) |  |
-| 3. Canfecloro (toxafeno) — soma de congéneres indicadores CHB 26, 50 e 62 [(^3^)](http://publications.europa.eu/resource/cellar/60c9aa91-adc8-4b34-a44c-51cdae8ac8ba.0018.03/DOC_1#E0031) | Peixes, outros animais aquáticos e produtos deles derivados | 0,02 |
+| 1. Aldrina [(^1^)](http://publications.europa.eu/resource/cellar/67377eb8-9076-466d-848c-a1e3f59d68fc.0018.03/DOC_1#E0029) | Matérias-primas para alimentação animal e alimentos compostos para animais | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/67377eb8-9076-466d-848c-a1e3f59d68fc.0018.03/DOC_1#E0030) |
+| 2. Dieldrina [(^1^)](http://publications.europa.eu/resource/cellar/67377eb8-9076-466d-848c-a1e3f59d68fc.0018.03/DOC_1#E0029) | com excepção de: |  |
+| — gorduras e óleos, | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/67377eb8-9076-466d-848c-a1e3f59d68fc.0018.03/DOC_1#E0030) |  |
+| — alimentos compostos para peixes | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/67377eb8-9076-466d-848c-a1e3f59d68fc.0018.03/DOC_1#E0030) |  |
+| 3. Canfecloro (toxafeno) — soma de congéneres indicadores CHB 26, 50 e 62 [(^3^)](http://publications.europa.eu/resource/cellar/67377eb8-9076-466d-848c-a1e3f59d68fc.0018.03/DOC_1#E0031) | Peixes, outros animais aquáticos e produtos deles derivados | 0,02 |
 | com excepção de: |  |  |
 | — óleo de peixe. | 0,2 |  |
 | Alimentos completos para peixes | 0,05 |  |
@@ -207,77 +207,89 @@ SECÇÃO IV: COMPOSTOS ORGANOCLORADOS (EXCEPTO DIOXINAS E PCB)
 
 SECÇÃO V: DIOXINAS E PCB
 
-| Substância indesejável | Produtos destinados à alimentação animal | Limite máximo em ng PCDD/F-TEQ-OMS/kg (ppt)( [(^1^)](http://publications.europa.eu/resource/cellar/60c9aa91-adc8-4b34-a44c-51cdae8ac8ba.0018.03/DOC_1#E0032), [(^2^)](http://publications.europa.eu/resource/cellar/60c9aa91-adc8-4b34-a44c-51cdae8ac8ba.0018.03/DOC_1#E0033)) de alimento para um teor de humidade de 12 % |
+| Substância indesejável | Produtos destinados à alimentação animal | Limite máximo em ng PCDD/F-TEQ-OMS/kg (ppt) [(^1^)](http://publications.europa.eu/resource/cellar/67377eb8-9076-466d-848c-a1e3f59d68fc.0018.03/DOC_1#E0032) de alimento para um teor de humidade de 12 % |
 | --- | --- | --- |
-| 1. Dioxinas [soma das dibenzo-para-dioxinas policloradas (PCDD) e dos dibenzofuranos policlorados (PCDF), expressa em equivalente tóxico OMS com base nos factores de equivalência tóxica da OMS (TEF-OMS) de 1997 [(^4^)](http://publications.europa.eu/resource/cellar/60c9aa91-adc8-4b34-a44c-51cdae8ac8ba.0018.03/DOC_1#E0035)] | Matérias-primas para alimentação animal de origem vegetal | 0,75 |
-| com excepção de: |  |  |
+| 1. Dioxinas [soma das dibenzo-*para*-dioxinas policloradas (PCDD) e dos dibenzofuranos policlorados (PCDF), expressa em equivalente tóxico OMS com base nos fatores de equivalência tóxica da OMS (TEF-OMS) de 2005 [(^2^)](http://publications.europa.eu/resource/cellar/67377eb8-9076-466d-848c-a1e3f59d68fc.0018.03/DOC_1#E0033)] | Matérias-primas para alimentação animal de origem vegetal, com exceção de: | 0,75 |
 | — óleos vegetais e seus subprodutos. | 0,75 |  |
+| Matérias-primas para alimentação animal de origem mineral. | 0,75 |  |
+| Matérias-primas de origem animal para alimentação animal: |  |  |
+| — gordura animal, incluindo a gordura do leite e do ovo | 1,50 |  |
+| — outros produtos provenientes de animais terrestres, incluindo o leite, os produtos lácteos, os ovos e os ovoprodutos | 0,75 |  |
+| — óleo de peixe | 5,0 |  |
+| — peixes, outros animais aquáticos e produtos deles derivados, à exceção de óleo de peixe e hidrolisados de proteínas de peixe que contenham mais de 20 % de gordura [(^3^)](http://publications.europa.eu/resource/cellar/67377eb8-9076-466d-848c-a1e3f59d68fc.0018.03/DOC_1#E0034) | 1,25 |  |
+| — hidrolisados de proteínas de peixe que contenham mais de 20 % de gordura | 1,75 |  |
+| Argilas cauliníticas de aditivos para alimentação animal, vermiculite, natrolite-fonolite, aluminatos de cálcio sintéticos e clinoptilolite de origem sedimentar pertencentes aos grupos funcionais dos aglutinantes e dos antiaglomerantes. | 0,75 |  |
+| Aditivos para alimentação animal pertencentes ao grupo funcional dos compostos de oligoelementos | 1,0 |  |
+| Pré-misturas. | 1,0 |  |
+| Alimentos compostos, com exceção de: | 0,75 |  |
+| — alimentos compostos para animais de companhia e peixes | 1,75 |  |
+| — alimentos compostos para animais destinados à produção de peles com pelo | — |  |
+| Substância indesejável | Produtos destinados à alimentação animal | Limite máximo em ng PCDD/F-PCB-TEQ-OMS/kg (ppt) [(^1^)](http://publications.europa.eu/resource/cellar/67377eb8-9076-466d-848c-a1e3f59d68fc.0018.03/DOC_1#E0032) de alimento para um teor de humidade de 12 % |
+| 2. Soma de dioxinas e de PCB sob a forma de dioxina [soma das dibenzo-para-dioxinas policloradas (PCDD) e dos dibenzofuranos policlorados (PCDF) e dos bifenilos policlorados (PCB), expressa em equivalente tóxico OMS com base nos fatores de equivalência tóxica da OMS (TEF-OMS) de 2005 [(^2^)](http://publications.europa.eu/resource/cellar/67377eb8-9076-466d-848c-a1e3f59d68fc.0018.03/DOC_1#E0033)] | Matérias-primas para alimentação animal de origem vegetal, com exceção de: | 1,25 |
+| — óleos vegetais e seus subprodutos. | 1,5 |  |
 | Matérias-primas para alimentação animal de origem mineral. | 1,0 |  |
 | Matérias-primas de origem animal para alimentação animal: |  |  |
-| — gordura animal, incluindo a gordura do leite e do ovo, | 2,0 |  |
-| — outros produtos provenientes de animais terrestres, incluindo o leite, os produtos lácteos, os ovos e os ovoprodutos, | 0,75 |  |
-| — óleo de peixe, | 6,0 |  |
-| — peixes, outros animais aquáticos e produtos deles derivados, à excepção de óleo de peixe e hidrolisados de proteínas de peixe que contenham mais de 20 % de gordura [(^3^)](http://publications.europa.eu/resource/cellar/60c9aa91-adc8-4b34-a44c-51cdae8ac8ba.0018.03/DOC_1#E0034), | 1,25 |  |
-| — hidrolisados de proteínas de peixe que contenham mais de 20 % de gordura. | 2,25 |  |
-| Argilas cauliníticas de aditivos para alimentação animal, sulfato de cálcio di-hidrato, vermiculite, natrolite-fonolite, aluminatos de cálcio sintéticos e clinoptilolite de origem sedimentar pertencentes aos grupos funcionais dos aglutinantes e dos antiaglomerantes. | 0,75 |  |
-| Aditivos para alimentação animal pertencentes ao grupo funcional dos compostos de oligoelementos. | 1,0 |  |
-| Pré-misturas. | 1,0 |  |
-| Alimentos compostos para animais | 0,75 |  |
-| com excepção de: |  |  |
-| — alimentos compostos para animais de companhia e peixes, | 2,25 |  |
-| — alimentos compostos para animais destinados à produção de peles com pêlo | — |  |
-| 2. Soma de dioxinas e de OCB sob a forma de dioxina [soma das dibenzo-para-dioxinas policloradas (PCDD) e dos dibenzofuranos policlorados (PCDF) e dos bifenilos policlorados (PCB), expressa em equivalente tóxico OMS com base nos factores de equivalência tóxica da OMS (TEF-OMS) de 1997 [(^4^)](http://publications.europa.eu/resource/cellar/60c9aa91-adc8-4b34-a44c-51cdae8ac8ba.0018.03/DOC_1#E0035)] | Matérias-primas para alimentação animal de origem vegetal | 1,25 |
-| com excepção de: |  |  |
-| — óleos vegetais e seus subprodutos. | 1,5 |  |
-| Matérias-primas para alimentação animal de origem mineral. | 1,5 |  |
-| Matérias-primas para alimentação animal de origem animal: |  |  |
-| — gordura animal, incluindo a gordura do leite e do ovo, | 3,0 |  |
-| — outros produtos provenientes de animais terrestres, incluindo o leite, os produtos lácteos, os ovos e os ovoprodutos, | 1,25 |  |
-| — óleo de peixe, | 24,0 |  |
-| — peixes, outros animais aquáticos e produtos deles derivados, à excepção de óleo de peixe e hidrolisados de proteínas de peixe que contenham mais de 20 % de gordura [(^3^)](http://publications.europa.eu/resource/cellar/60c9aa91-adc8-4b34-a44c-51cdae8ac8ba.0018.03/DOC_1#E0034), | 4,5 |  |
-| — hidrolisados de proteínas de peixe que contenham mais de 20 % de gordura. | 11,0 |  |
-| Argilas cauliníticas de aditivos para alimentação animal, sulfato de cálcio di-hidrato, vermiculite, natrolite-fonolite, aluminatos de cálcio sintéticos e clinoptilolite de origem sedimentar pertencentes aos grupos funcionais dos aglutinantes e dos antiaglomerantes. | 1,5 |  |
-| Aditivos para alimentação animal pertencentes ao grupo funcional dos compostos de oligoelementos. | 1,5 |  |
+| — gordura animal, incluindo a gordura do leite e do ovo | 2,0 |  |
+| — outros produtos provenientes de animais terrestres, incluindo o leite, os produtos lácteos, os ovos e os ovoprodutos | 1,25 |  |
+| — óleo de peixe | 20,0 |  |
+| — peixes, outros animais aquáticos e produtos deles derivados, à exceção de óleo de peixe e hidrolisados de proteínas de peixe que contenham mais de 20 % de gordura [(^3^)](http://publications.europa.eu/resource/cellar/67377eb8-9076-466d-848c-a1e3f59d68fc.0018.03/DOC_1#E0034) | 4,0 |  |
+| — hidrolisados de proteínas de peixe que contenham mais de 20 % de gordura | 9,0 |  |
+| Argilas cauliníticas de aditivos para alimentação animal, vermiculite, natrolite-fonolite, aluminatos de cálcio sintéticos e clinoptilolite de origem sedimentar pertencentes aos grupos funcionais dos aglutinantes e dos antiaglomerantes. | 1,5 |  |
+| Aditivos para alimentação animal pertencentes ao grupo funcional dos compostos de oligoelementos | 1,5 |  |
 | Pré-misturas. | 1,5 |  |
-| Alimentos compostos para animais | 1,5 |  |
-| com excepção de: |  |  |
-| — alimentos compostos para animais de companhia e peixes, | 7,0 |  |
-| — alimentos compostos para animais destinados à produção de peles com pêlo | — |  |
-| (^1^)Limites superiores de concentração; os limites superiores de concentração são calculados a partir do pressuposto de que todos os valores dos diferentes congéneres inferiores ao limite de quantificação são iguais a este limite. (^2^)O limite máximo distinto para dioxinas (PCDD/F) permanece aplicável durante um período temporário. Os produtos destinados à alimentação animal mencionados no ponto 1 têm de respeitar tanto os limites máximos para as dioxinas como os limites máximos para a soma de dioxinas e de PCB sob a forma de dioxina durante esse período temporário. (^3^)Os peixes frescos e outros animais aquáticos fornecidos directamente e utilizados sem transformação intermédia para a produção de alimentos para animais destinados à produção de peles com pêlo não estão sujeitos aos limites máximos, embora se apliquem os limites máximos de 4,0 ng PCDD/F-TEQ-OMS/kg de produto e 8,0 ng PCDD/F-PCB-TEQ-OMS/kg de produto ao peixe fresco e 25,0 ng PCDD/F-PCB-TEQ-OMS/kg de produto a fígado de peixe utilizados para a alimentação directa de animais de companhia, animais de jardim zoológico e de circo ou utilizados como matérias-primas para a produção de alimentos para animais de companhia. Os produtos ou proteínas animais transformadas produzidos a partir destes animais (animais destinados à produção de peles com pêlo, animais de companhia, animais de jardim zoológico e de circo) não podem entrar na cadeia alimentar e não podem ser utilizados na alimentação de animais de criação mantidos, engordados ou criados para a produção de alimentos. (^4^)TEF-OMS (Factores de equivalência de toxicidade da OMS) para avaliação dos riscos para o ser humano com base nas conclusões da reunião da Organização Mundial de Saúde realizada em Estocolmo, Suécia, de 15 a 18 de Junho de 1997 [Van den Berg et al. (1998)]. «*Toxic Equivalency Factors (TEFs) for PCBs, PCDDs, PCDFs for Humans and Wildlife*» [Factores de equivalência tóxica (TEF) para PCB, PCDD e PCDF para seres humanos e fauna selvagem], *Environmental Health Perspectives*, 106(12), 775]. Congénere Valor do TEF ***Dibenzo-p-dioxinas («PCDD») e* *dibenzofuranos («PCDF»)*** 2,3,7,8-TCDD 1 1,2,3,7,8-PeCDD 1 1,2,3,4,7,8-HxCDD 0,1 1,2,3,6,7,8-HxCDD 0,1 1,2,3,7,8,9-HxCDD 0,1 1,2,3,4,6,7,8-HpCDD 0,01 OCDD 0,0001 2,3,7,8-TCDF 0,1 1,2,3,7,8-PeCDF 0,05 2,3,4,7,8-PeCDF 0,5 1,2,3,4,7,8-HxCDF 0,1 1,2,3,6,7,8-HxCDF 0,1 1,2,3,7,8,9-HxCDF 0,1 2,3,4,6,7,8-HxCDF 0,1 1,2,3,4,6,7,8-HpCDF 0,01 1,2,3,4,7,8,9-HpCDF 0,01 OCDF 0,0001 ***PCB «sob a forma de dioxina»: PCB não-orto + PCB mono-orto*** ***PCB não-orto*** PCB 77 0,0001 PCB 81 0,0001 PCB 126 0,1 PCB 169 0,01 ***PCB mono-orto*** PCB 105 0,0001 PCB 114 0,0005 PCB 118 0,0001 PCB 123 0,0001 PCB 156 0,0005 PCB 157 0,0005 PCB 167 0,00001 PCB 189 0,0001 Abreviaturas utilizadas: «T» = tetra; «Pe» = penta; «Hx» = hexa; «Hp» = hepta; «O» = octo; «CDD» = dibenzo-p-dioxinas cloradas; «CDF» = clorodibenzofurano; «CB» = clorobifenilo. |  |  |
+| Alimentos compostos, com exceção de: | 1,5 |  |
+| — alimentos compostos para animais de companhia e peixes, | 5,5 |  |
+| — alimentos compostos para animais destinados à produção de peles com pelo | — |  |
+| Substância indesejável | Produtos destinados à alimentação animal | Limite máximo em μg/kg (ppb) de alimento para um teor de humidade de 12 % [(^1^)](http://publications.europa.eu/resource/cellar/67377eb8-9076-466d-848c-a1e3f59d68fc.0018.03/DOC_1#E0032) |
+| 3. PCB não semelhantes a dioxinas [soma de PCB 28, PCB 52, PCB 101, PCB 138, PCB 153 e PCB 180 (CIEM – 6) [(^1^)](http://publications.europa.eu/resource/cellar/67377eb8-9076-466d-848c-a1e3f59d68fc.0018.03/DOC_1#E0032) | Matérias-primas para alimentação animal de origem vegetal | 10 |
+| Matérias-primas para alimentação animal de origem mineral. | 10 |  |
+| Matérias-primas de origem animal para alimentação animal: |  |  |
+| — gordura animal, incluindo a gordura do leite e do ovo | 10 |  |
+| — outros produtos provenientes de animais terrestres, incluindo o leite, os produtos lácteos, os ovos e os ovoprodutos | 10 |  |
+| — óleo de peixe | 175 |  |
+| — peixes, outros animais aquáticos e produtos deles derivados, à exceção de óleo de peixe e hidrolisados de proteínas de peixe que contenham mais de 20 % de gordura [(^4^)](http://publications.europa.eu/resource/cellar/67377eb8-9076-466d-848c-a1e3f59d68fc.0018.03/DOC_1#E0035) | 30 |  |
+| — hidrolisados de proteínas de peixe que contenham mais de 20 % de gordura | 50 |  |
+| Argilas cauliníticas de aditivos para alimentação animal, vermiculite, natrolite-fonolite, aluminatos de cálcio sintéticos e clinoptilolite de origem sedimentar pertencentes aos grupos funcionais dos aglutinantes e dos antiaglomerantes. | 10 |  |
+| Aditivos para alimentação animal pertencentes ao grupo funcional dos compostos de oligoelementos | 10 |  |
+| Pré-misturas. | 10 |  |
+| Alimentos compostos, com exceção de: | 10 |  |
+| — alimentos compostos para animais de companhia e peixes | 40 |  |
+| — alimentos compostos para animais destinados à produção de peles com pelo | — |  |
+| (^1^)Limites superiores de concentração; os limites superiores de concentração são calculados a partir do pressuposto de que todos os valores dos diferentes congéneres inferiores ao limite de quantificação são iguais a este limite. (^2^)Quadro de TEF (fatores de equivalência tóxica) para as dioxinas, furanos e PCB sob a forma de dioxina: Congénere Valor do TEF **Dibenzo-para-dioxinas («PCDD») e dibenzo-para-furanos («PCDF»)** 2,3,7,8-TCDD 1 1,2,3,7,8-PeCDD 1 1,2,3,4,7,8-HxCDD 0,1 1,2,3,6,7,8-HxCDD 0,1 1,2,3,7,8,9-HxCDD 0,1 1,2,3,4,6,7,8-HpCDD 0,01 OCDD 0,0003 2,3,7,8-TCDF 0,1 1,2,3,7,8-PeCDF 0,03 2,3,4,7,8-PeCDF 0,3 1,2,3,4,7,8-HxCDF 0,1 1,2,3,6,7,8-HxCDF 0,1 1,2,3,7,8,9-HxCDF 0,1 2,3,4,6,7,8-HxCDF 0,1 1,2,3,4,6,7,8-HpCDF 0,01 1,2,3,4,7,8,9-HpCDF 0,01 OCDF 0,0003 **PCB «sob a forma de dioxina»: PCB não-orto + PCB mono-orto** **PCB não-orto** PCB 77 0,0001 PCB 81 0,0003 PCB 126 0,1 PCB 169 0,03 **PCB mono-orto** PCB 105 0,00003 PCB 114 0,00003 PCB 118 0,00003 PCB 123 0,00003 PCB 156 0,00003 PCB 157 0,00003 PCB 167 0,00003 PCB 189 0,00003 Abreviaturas utilizadas: «T» = tetra; «Pe» = penta; «Hx» = hexa; «Hp» = hepta; «O» = octo; «CDD» = dibenzo-p-dioxinas cloradas; «CDF» = clorodibenzofurano; «CB» = clorobifenilo. (^3^)Os peixes frescos e outros animais aquáticos fornecidos diretamente e utilizados sem transformação intermédia para a produção de alimentos para animais destinados à produção de peles com pelo não estão sujeitos aos limites máximos, embora se apliquem os limites máximos de 3,5 ng PCDD/F-TEQ-OMS/kg de produto e 6,5 ng PCDD/F-PCB-TEQ-OMS/kg de produto aos peixes frescos e 20,0 ng PCDD/F-PCB-TEQ-OMS/kg de produto a fígado de peixe utilizados para a alimentação direta de animais de companhia, animais de jardim zoológico e de circo ou utilizados como matérias-primas para a produção de alimentos para animais de companhia. Os produtos ou as proteínas animais transformadas produzidas a partir destes animais (animais destinados à produção de peles com pelo, animais de companhia, animais de jardim zoológico e de circo) não podem entrar na cadeia alimentar e não podem ser utilizados na alimentação de animais de criação mantidos, engordados ou criados para a produção de alimentos. (^4^)Os peixes frescos e outros animais aquáticos fornecidos diretamente e utilizados sem transformação intermédia para a produção de alimentos para animais destinados à produção de peles com pelo não estão sujeitos aos limites máximos, embora se apliquem os limites máximos de 75 μg/kg de produto ao peixe fresco e 200 μg/kg de produto ao fígado de peixe utilizados para a alimentação direta de animais de companhia, animais de jardim zoológico e animais de circo ou utilizados como matérias-primas para a produção de alimentos para animais de companhia. Os produtos ou as proteínas animais transformadas produzidas a partir destes animais (animais destinados à produção de peles com pelo, animais de companhia, animais de jardim zoológico e de circo), não podem entrar na cadeia alimentar e não podem ser utilizados na alimentação de animais de criação, mantidos, engordados ou criados para a produção de alimentos. |  |  |
 | Congénere | Valor do TEF |  |
-| ***Dibenzo-p-dioxinas («PCDD») e* *dibenzofuranos («PCDF»)*** |  |  |
+| **Dibenzo-para-dioxinas («PCDD») e dibenzo-para-furanos («PCDF»)** |  |  |
 | 2,3,7,8-TCDD | 1 |  |
 | 1,2,3,7,8-PeCDD | 1 |  |
 | 1,2,3,4,7,8-HxCDD | 0,1 |  |
 | 1,2,3,6,7,8-HxCDD | 0,1 |  |
 | 1,2,3,7,8,9-HxCDD | 0,1 |  |
 | 1,2,3,4,6,7,8-HpCDD | 0,01 |  |
-| OCDD | 0,0001 |  |
+| OCDD | 0,0003 |  |
 | 2,3,7,8-TCDF | 0,1 |  |
-| 1,2,3,7,8-PeCDF | 0,05 |  |
-| 2,3,4,7,8-PeCDF | 0,5 |  |
+| 1,2,3,7,8-PeCDF | 0,03 |  |
+| 2,3,4,7,8-PeCDF | 0,3 |  |
 | 1,2,3,4,7,8-HxCDF | 0,1 |  |
 | 1,2,3,6,7,8-HxCDF | 0,1 |  |
 | 1,2,3,7,8,9-HxCDF | 0,1 |  |
 | 2,3,4,6,7,8-HxCDF | 0,1 |  |
 | 1,2,3,4,6,7,8-HpCDF | 0,01 |  |
 | 1,2,3,4,7,8,9-HpCDF | 0,01 |  |
-| OCDF | 0,0001 |  |
-| ***PCB «sob a forma de dioxina»: PCB não-orto + PCB mono-orto*** |  |  |
-| ***PCB não-orto*** |  |  |
+| OCDF | 0,0003 |  |
+| **PCB «sob a forma de dioxina»: PCB não-orto + PCB mono-orto** |  |  |
+| **PCB não-orto** |  |  |
 | PCB 77 | 0,0001 |  |
-| PCB 81 | 0,0001 |  |
+| PCB 81 | 0,0003 |  |
 | PCB 126 | 0,1 |  |
-| PCB 169 | 0,01 |  |
-| ***PCB mono-orto*** |  |  |
-| PCB 105 | 0,0001 |  |
-| PCB 114 | 0,0005 |  |
-| PCB 118 | 0,0001 |  |
-| PCB 123 | 0,0001 |  |
-| PCB 156 | 0,0005 |  |
-| PCB 157 | 0,0005 |  |
-| PCB 167 | 0,00001 |  |
-| PCB 189 | 0,0001 |  |
+| PCB 169 | 0,03 |  |
+| **PCB mono-orto** |  |  |
+| PCB 105 | 0,00003 |  |
+| PCB 114 | 0,00003 |  |
+| PCB 118 | 0,00003 |  |
+| PCB 123 | 0,00003 |  |
+| PCB 156 | 0,00003 |  |
+| PCB 157 | 0,00003 |  |
+| PCB 167 | 0,00003 |  |
+| PCB 189 | 0,00003 |  |
 | Abreviaturas utilizadas: «T» = tetra; «Pe» = penta; «Hx» = hexa; «Hp» = hepta; «O» = octo; «CDD» = dibenzo-p-dioxinas cloradas; «CDF» = clorodibenzofurano; «CB» = clorobifenilo. |  |  |
 
 SECÇÃO VI: IMPUREZAS BOTÂNICAS PREJUDICIAIS
@@ -287,7 +299,7 @@ SECÇÃO VI: IMPUREZAS BOTÂNICAS PREJUDICIAIS
 | 1. Sementes de infestantes e frutos não moídos nem esmagados que contenham alcalóides, glucósidos ou outras substâncias tóxicas, isoladas ou combinadas, incluindo: | Matérias-primas para alimentação animal e alimentos compostos para animais | 3 000 |
 | — Datura sp. |  | 1 000 |
 | 2. *Crotalaria* spp. | Matérias-primas para alimentação animal e alimentos compostos para animais | 100 |
-| 3. Sementes e casca de *Ricinus communis* L., *Croton tiglium* L. e *Abrus precatorius* L., bem como os seus derivados transformados [(^1^)](http://publications.europa.eu/resource/cellar/60c9aa91-adc8-4b34-a44c-51cdae8ac8ba.0018.03/DOC_1#E0036), isolados ou combinados | Matérias-primas para alimentação animal e alimentos compostos para animais | 10 [(^2^)](http://publications.europa.eu/resource/cellar/60c9aa91-adc8-4b34-a44c-51cdae8ac8ba.0018.03/DOC_1#E0037) |
+| 3. Sementes e casca de *Ricinus communis* L., *Croton tiglium* L. e *Abrus precatorius* L., bem como os seus derivados transformados [(^1^)](http://publications.europa.eu/resource/cellar/67377eb8-9076-466d-848c-a1e3f59d68fc.0018.03/DOC_1#E0036), isolados ou combinados | Matérias-primas para alimentação animal e alimentos compostos para animais | 10 [(^2^)](http://publications.europa.eu/resource/cellar/67377eb8-9076-466d-848c-a1e3f59d68fc.0018.03/DOC_1#E0037) |
 | 4. Faia não descorticada — *Fagus silvatica* L. 5. Purgueira – *Jatropha curcas* L. 6. Mostarda da Índia — *Brassica juncea* (L.) Czern. e Coss. ssp. *integrifolia* (West.) Thell. 7. Mostarda da Sarepta — *Brassica juncea* (L.) Czern. e Coss. ssp. *juncea* 8. Mostarda da China — *Brassica juncea* (L.) Czern. e Coss. ssp. *juncea* var. *lutea* Batalin 9. Mostarda preta — *Brassica nigra* (L.) Koch 10. Mostarda da Abissínia (Etiópia) — *Brassica carinata* A. Braun | Matérias-primas para alimentação animal e alimentos compostos para animais | As sementes e os frutos das espécies indicadas, bem como os derivados da sua transformação, apenas podem estar presentes nos alimentos em proporções vestigiais não determináveis quantitativamente |
 | [▼M14](http://publications.europa.eu/resource/celex/32011R0574) |  |  |
 | 11. Sementes de *Ambrosia* spp. | Matérias-primas para alimentação animal | 50 |
@@ -298,70 +310,70 @@ SECÇÃO VI: IMPUREZAS BOTÂNICAS PREJUDICIAIS
 
 SECÇÃO VII: ADITIVOS PARA ALIMENTAÇÃO ANIMAL AUTORIZADOS EM ALIMENTOS NÃO VISADOS PARA ANIMAIS APÓS TRANSFERÊNCIA INEVITÁVEL
 
-| Coccidiostático | Produtos destinados à alimentação animal [(^1^)](http://publications.europa.eu/resource/cellar/60c9aa91-adc8-4b34-a44c-51cdae8ac8ba.0018.03/DOC_1#E0038) | Limite máximo em mg/kg (ppm) de alimento para um teor de humidade de 12 % |
+| Coccidiostático | Produtos destinados à alimentação animal [(^1^)](http://publications.europa.eu/resource/cellar/67377eb8-9076-466d-848c-a1e3f59d68fc.0018.03/DOC_1#E0038) | Limite máximo em mg/kg (ppm) de alimento para um teor de humidade de 12 % |
 | --- | --- | --- |
 | 1. Decoquinato | Matérias-primas para alimentação animal. | 0,4 |
 | Alimentos compostos para |  |  |
 | — aves poedeiras e frangas para postura (> 16 semanas), | 0,4 |  |
 | — frangos de engorda para o período antes do abate durante o qual é proibida a utilização de decoquinato (alimentos de retirada), | 0,4 |  |
 | — outras espécies animais. | 1,2 |  |
-| Pré-misturas para utilização em alimentos para animais nos quais a utilização de decoquinato não é autorizada | [(^2^)](http://publications.europa.eu/resource/cellar/60c9aa91-adc8-4b34-a44c-51cdae8ac8ba.0018.03/DOC_1#E0039) |  |
+| Pré-misturas para utilização em alimentos para animais nos quais a utilização de decoquinato não é autorizada | [(^2^)](http://publications.europa.eu/resource/cellar/67377eb8-9076-466d-848c-a1e3f59d68fc.0018.03/DOC_1#E0039) |  |
 | 2. Diclazuril | Matérias-primas para alimentação animal. | 0,01 |
 | Alimentos compostos para: |  |  |
 | — aves poedeiras, frangas para postura (> 16 semanas) e perus de engorda (> 12 semanas), | 0,01 |  |
 | — coelhos de engorda e reprodução para o período antes do abate durante o qual é proibida a utilização de diclazuril (alimentos de retirada), | 0,01 |  |
 | — outras espécies animais, com excepção de frangas para postura (< 16 semanas), frangos de engorda, pintadas e perus de engorda (< 12 semanas). | 0,03 |  |
-| Pré-misturas para utilização em alimentos para animais nos quais a utilização de diclazuril não é autorizada | [(^2^)](http://publications.europa.eu/resource/cellar/60c9aa91-adc8-4b34-a44c-51cdae8ac8ba.0018.03/DOC_1#E0039) |  |
+| Pré-misturas para utilização em alimentos para animais nos quais a utilização de diclazuril não é autorizada | [(^2^)](http://publications.europa.eu/resource/cellar/67377eb8-9076-466d-848c-a1e3f59d68fc.0018.03/DOC_1#E0039) |  |
 | 3. Bromidrato de halofuginona | Matérias-primas para alimentação animal. | 0,03 |
 | Alimentos compostos para: |  |  |
 | — aves poedeiras, frangas para postura e perus (> 12 semanas), | 0,03 |  |
 | — frangos de engorda e perus (< 12 semanas) para o período antes do abate durante o qual é proibida a utilização de bromidrato de halofuginona (alimentos de retirada), | 0,03 |  |
 | — outras espécies animais. | 0,09 |  |
-| Pré-misturas para utilização em alimentos para animais nos quais a utilização de bromidrato de halofuginona não é autorizada | [(^2^)](http://publications.europa.eu/resource/cellar/60c9aa91-adc8-4b34-a44c-51cdae8ac8ba.0018.03/DOC_1#E0039) |  |
+| Pré-misturas para utilização em alimentos para animais nos quais a utilização de bromidrato de halofuginona não é autorizada | [(^2^)](http://publications.europa.eu/resource/cellar/67377eb8-9076-466d-848c-a1e3f59d68fc.0018.03/DOC_1#E0039) |  |
 | 4. Lasalocida de sódio | Matérias-primas para alimentação animal. | 1,25 |
 | Alimentos compostos para: |  |  |
 | — cães, vitelos, coelhos, espécies equinas, gado leiteiro, aves poedeiras, perus (> 16 semanas) e frangas para postura (> 16 semanas), | 1,25 |  |
 | — frangos de engorda, frangas para postura (< 16 semanas) e perus (< 16 semanas) para o período antes do abate durante o qual é proibida a utilização de lasalocida de sódio (alimentos de retirada), | 1,25 |  |
 | — outras espécies animais. | 3,75 |  |
-| Pré-misturas para utilização em alimentos para animais nos quais a utilização de lasalocida de sódio não é autorizada | [(^2^)](http://publications.europa.eu/resource/cellar/60c9aa91-adc8-4b34-a44c-51cdae8ac8ba.0018.03/DOC_1#E0039) |  |
+| Pré-misturas para utilização em alimentos para animais nos quais a utilização de lasalocida de sódio não é autorizada | [(^2^)](http://publications.europa.eu/resource/cellar/67377eb8-9076-466d-848c-a1e3f59d68fc.0018.03/DOC_1#E0039) |  |
 | 5. Maduramicina alfa de amónio | Matérias-primas para alimentação animal. | 0,05 |
 | Alimentos compostos para: |  |  |
 | — espécies equinas, coelhos, perus (> 16 semanas), aves poedeiras e frangas para postura (> 16 semanas), | 0,05 |  |
 | — frangos de engorda e perus (< 16 semanas) para o período antes do abate durante o qual é proibida a utilização de maduramicina alfa de amónio (alimentos de retirada), | 0,05 |  |
 | — outras espécies animais. | 0,15 |  |
-| Pré-misturas para utilização em alimentos para animais nos quais a utilização de maduramicina alfa de amónio não é autorizada | [(^2^)](http://publications.europa.eu/resource/cellar/60c9aa91-adc8-4b34-a44c-51cdae8ac8ba.0018.03/DOC_1#E0039) |  |
+| Pré-misturas para utilização em alimentos para animais nos quais a utilização de maduramicina alfa de amónio não é autorizada | [(^2^)](http://publications.europa.eu/resource/cellar/67377eb8-9076-466d-848c-a1e3f59d68fc.0018.03/DOC_1#E0039) |  |
 | 6. Monensina de sódio | Matérias-primas para alimentação animal. | 1,25 |
 | Alimentos compostos para: |  |  |
 | — espécies equinas, cães, pequenos ruminantes (ovinos e caprinos), patos, bovinos, gado leiteiro, aves poedeiras, frangas para postura (> 16 semanas) e perus (> 16 semanas), | 1,25 |  |
 | — frangos de engorda, frangas para postura (< 16 semanas) e perus (< 16 semanas) para o período antes do abate durante o qual é proibida a utilização de monensina de sódio (alimentos de retirada), | 1,25 |  |
 | — outras espécies animais. | 3,75 |  |
-| Pré-misturas para utilização em alimentos para animais nos quais a utilização de monensina de sódio não é autorizada | [(^2^)](http://publications.europa.eu/resource/cellar/60c9aa91-adc8-4b34-a44c-51cdae8ac8ba.0018.03/DOC_1#E0039) |  |
+| Pré-misturas para utilização em alimentos para animais nos quais a utilização de monensina de sódio não é autorizada | [(^2^)](http://publications.europa.eu/resource/cellar/67377eb8-9076-466d-848c-a1e3f59d68fc.0018.03/DOC_1#E0039) |  |
 | 7. Narasina | Matérias-primas para alimentação animal. | 0,7 |
 | Alimentos compostos para: |  |  |
 | — perus, coelhos, espécies equinas, aves poedeiras e frangas para postura (> 16 semanas), | 0,7 |  |
 | — outras espécies animais. | 2,1 |  |
-| Pré-misturas para utilização em alimentos para animais nos quais a utilização de narasina não é autorizada | [(^2^)](http://publications.europa.eu/resource/cellar/60c9aa91-adc8-4b34-a44c-51cdae8ac8ba.0018.03/DOC_1#E0039) |  |
+| Pré-misturas para utilização em alimentos para animais nos quais a utilização de narasina não é autorizada | [(^2^)](http://publications.europa.eu/resource/cellar/67377eb8-9076-466d-848c-a1e3f59d68fc.0018.03/DOC_1#E0039) |  |
 | 8. Nicarbazina | Matérias-primas para alimentação animal. | 1,25 |
 | Alimentos compostos para: |  |  |
 | — espécies equinas, aves poedeiras e frangas para postura (> 16 semanas), | 1,25 |  |
 | — outras espécies animais. | 3,75 |  |
-| Pré-misturas para utilização em alimentos para animais nos quais a utilização de nicarbazina (separadamente ou em conjunto com narasina) não é autorizada | [(^2^)](http://publications.europa.eu/resource/cellar/60c9aa91-adc8-4b34-a44c-51cdae8ac8ba.0018.03/DOC_1#E0039) |  |
+| Pré-misturas para utilização em alimentos para animais nos quais a utilização de nicarbazina (separadamente ou em conjunto com narasina) não é autorizada | [(^2^)](http://publications.europa.eu/resource/cellar/67377eb8-9076-466d-848c-a1e3f59d68fc.0018.03/DOC_1#E0039) |  |
 | 9. Cloridrato de robenidina | Matérias-primas para alimentação animal. | 0,7 |
 | Alimentos compostos para: |  |  |
 | — aves poedeiras e frangas para postura (> 16 semanas), | 0,7 |  |
 | — frangos de engorda, coelhos de engorda e reprodução e perus para o período antes do abate durante o qual é proibida a utilização de cloridrato de robenidina (alimentação de retirada), | 0,7 |  |
 | — outras espécies animais. | 2,1 |  |
-| Pré-misturas para utilização em alimentos para animais nos quais a utilização de cloridrato de robenidina não é autorizada | [(^2^)](http://publications.europa.eu/resource/cellar/60c9aa91-adc8-4b34-a44c-51cdae8ac8ba.0018.03/DOC_1#E0039) |  |
+| Pré-misturas para utilização em alimentos para animais nos quais a utilização de cloridrato de robenidina não é autorizada | [(^2^)](http://publications.europa.eu/resource/cellar/67377eb8-9076-466d-848c-a1e3f59d68fc.0018.03/DOC_1#E0039) |  |
 | 10. Salinomicina de sódio | Matérias-primas para alimentação animal. | 0,7 |
 | Alimentos compostos para |  |  |
 | — espécies equinas, perus, aves poedeiras e frangas para postura (> 12 semanas), | 0,7 |  |
 | — frangos de engorda, frangas para postura (< 12 semanas) e coelhos de engorda para o período antes do abate durante o qual é proibida a utilização de salinomicina de sódio (alimentos de retirada), | 0,7 |  |
 | — outras espécies animais. | 2,1 |  |
-| Pré-misturas para utilização em alimentos para animais nos quais a utilização de salinomicina de sódio não é autorizada | [(^2^)](http://publications.europa.eu/resource/cellar/60c9aa91-adc8-4b34-a44c-51cdae8ac8ba.0018.03/DOC_1#E0039) |  |
+| Pré-misturas para utilização em alimentos para animais nos quais a utilização de salinomicina de sódio não é autorizada | [(^2^)](http://publications.europa.eu/resource/cellar/67377eb8-9076-466d-848c-a1e3f59d68fc.0018.03/DOC_1#E0039) |  |
 | 11. Semduramicina de sódio | Matérias-primas para alimentação animal. | 0,25 |
 | Alimentos compostos para: |  |  |
 | — aves poedeiras e frangas para postura (> 16 semanas), | 0,25 |  |
 | — frangos de engorda para o período antes do abate durante o qual é proibida a utilização de semduramicina de sódio (alimentos de retirada), | 0,25 |  |
 | — outras espécies animais. | 0,75 |  |
-| Pré-misturas para utilização em alimentos para animais nos quais a utilização de semduramicina de sódio não é autorizada | [(^2^)](http://publications.europa.eu/resource/cellar/60c9aa91-adc8-4b34-a44c-51cdae8ac8ba.0018.03/DOC_1#E0039) |  |
+| Pré-misturas para utilização em alimentos para animais nos quais a utilização de semduramicina de sódio não é autorizada | [(^2^)](http://publications.europa.eu/resource/cellar/67377eb8-9076-466d-848c-a1e3f59d68fc.0018.03/DOC_1#E0039) |  |
 | (^1^)Sem prejuízo dos limites autorizados no âmbito do Regulamento (CE) n.º 1831/2003 do Parlamento Europeu e do Conselho (JO L 268 de 18.10.2003, p. 29). (^2^)O limite máximo da substância na pré-mistura é a concentração que não resulta num nível de substância superior a 50 % dos limites máximos estabelecidos para os alimentos para animais quando forem seguidas as instruções de utilização da pré-mistura. |  |  |
