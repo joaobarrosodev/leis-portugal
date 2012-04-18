@@ -2,16 +2,18 @@
 
 | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- |
-| Ancona | IT AOI 4 | A |  | HC, NHC |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32012D0197) |  |  |  |  |  |
+| Ancona (*) | IT AOI 4 | A |  | HC (*), NHC (*) |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Ancona | IT AOI 1 | P | VIS | HC |  |
 | Garbage | NHC |  |  |  |  |
 | Bari | IT BRI 1 | P |  | HC, NHC-NT |  |
 | Bergamo | IT BGO 4 | A |  | HC, NHC |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32011D0394) |  |  |  |  |  |
 | Bologna-Borgo Panigale | IT BLQ 4 | A |  | HC(2), NHC(2) | O(14) |
-| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
-| Brescia Montichiari | IT MCH 4 | A |  | HC(2), NHC(2) |  |
-| Brindisi | IT BDS 1 | P |  | HC |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32012D0197) ————— |  |  |  |  |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32012D0197) |  |  |  |  |  |
+| Brindisi (*) | IT BDS 1 | P |  | HC (*) |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32009D0870) |  |  |  |  |  |
 | Civitavecchia | IT CVV 1 | P |  | HC(2), NHC(2) |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
@@ -19,26 +21,28 @@
 | Nino Ronco (terminal Messina) | NHC-NT(2) |  |  |  |  |
 | Porto di Voltri (Voltri) | HC(2), NHC-NT(2) |  |  |  |  |
 | Ponte Paleocapa | NHC-NT(6) |  |  |  |  |
-| Genova | IT GOA 4 | A |  | HC(2), NHC(2) | O |
+| [▼M8](http://publications.europa.eu/resource/celex/32012D0197) |  |  |  |  |  |
+| Genova (*) | IT GOA 4 | A |  | HC(2) (*), NHC(2) (*) | O (*) |
 | [▼M4](http://publications.europa.eu/resource/celex/32010D0617) |  |  |  |  |  |
 | Gioia Tauro | IT GIT 1 | P |  | HC, NHC-NT |  |
-| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
-| La Spezia | IT SPE 1 | P |  | HC, NHC | U, E |
+| [▼M8](http://publications.europa.eu/resource/celex/32012D0197) |  |  |  |  |  |
+| La Spezia | IT SPE 1 | P |  | HC, NHC | U (*), E (*) |
 | [▼M7](http://publications.europa.eu/resource/celex/32011D0707) |  |  |  |  |  |
 | Livorno-Pisa | IT LIV 1 | P | Porto Commerciale | HC, NHC-NT |  |
-| Sintermar(*) | HC(*), NHC(*) |  |  |  |  |
+| Sintermar (*) | HC (*), NHC (*) |  |  |  |  |
 | Lorenzini | HC, NHC-NT |  |  |  |  |
 | Terminal Darsena Toscana | HC, NHC |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Livorno-Pisa | IT PSA 4 | A |  | HC(2), NHC(2) |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32012D0197) |  |  |  |  |  |
+| Milano-Linate | IT LIN 4 | A |  | HC(2) (*), NHC-T(2) (*), NHC-NT |  |
 | [▼M3](http://publications.europa.eu/resource/celex/32010D0277) |  |  |  |  |  |
-| Milano-Linate | IT LIN 4 | A |  | HC(2), NHC(2) | O (*) |
 | Milano-Malpensa | IT MXP 4 | A | Magazzini aeroportuali ALHA | HC(2), NHC(2) |  |
 | SEA |  | U, E |  |  |  |
 | Cargo City MLE | HC, NHC (*) | O |  |  |  |
 | Napoli | IT NAP 1 | P | Molo Bausan | HC, NHC-NT |  |
-| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
-| Napoli | IT NAP 4 | A |  | HC, NHC-NT |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32012D0197) |  |  |  |  |  |
+| Napoli (*) | IT NAP 4 | A |  | HC (*), NHC-NT (*) |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32011D0394) ————— |  |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Palermo | IT PMO 1 | P |  | HC |  |
@@ -48,20 +52,23 @@
 | Setramar | NHC-NT(4) |  |  |  |  |
 | Docks Cereali(*) | NHC-NT(*) |  |  |  |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32011D0394) ————— |  |  |  |  |  |
-| [▼M4](http://publications.europa.eu/resource/celex/32010D0617) |  |  |  |  |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32012D0197) |  |  |  |  |  |
 | Roma-Fiumicino | IT FCO 4 | A | Nuova Alitalia | HC(2), NHC-NT(2) | O(14) |
-| Argol S.P.A. | HC, NHC |  |  |  |  |
+| FLE | HC, NHC |  |  |  |  |
 | Isola Veterinaria ADR |  | U, E, O |  |  |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32011D0394) ————— |  |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Salerno | IT SAL 1 | P |  | HC, NHC |  |
 | Taranto | IT TAR 1 | P |  | HC, NHC |  |
-| Torino-Caselle | IT CTI 4 | A |  | HC(2), NHC-NT(2) |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32012D0197) |  |  |  |  |  |
+| Torino-Caselle (*) | IT CTI 4 | A |  | HC(2) (*), NHC-NT(2) (*) |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Trapani | IT TPS 1 | P |  | HC |  |
 | Trieste | IT TRS 1 | P | Hangar 69 | HC, NHC |  |
 | Venezia | IT VCE 4 | A |  | HC(2), NHC-T(CH)(2), NHC-NT(2) |  |
 | Venezia | IT VCE 1 | P |  | HC-T, NHC-NT |  |
-| Verona | IT VRN 4 | A |  | HC(2), NHC(2) |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32012D0197) |  |  |  |  |  |
+| Verona (*) | IT VRN 4 | A |  | HC(2) (*), NHC(2) (*) |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32009D0870) |  |  |  |  |  |
 | Vado Ligure Savona | IT VDL 1 | P |  | HC(2),NHC-NT(2) |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |

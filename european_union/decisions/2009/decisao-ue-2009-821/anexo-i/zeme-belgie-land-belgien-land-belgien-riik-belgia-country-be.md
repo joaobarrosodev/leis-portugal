@@ -2,10 +2,9 @@
 
 | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- |
-| [▼M3](http://publications.europa.eu/resource/celex/32010D0277) |  |  |  |  |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32012D0197) |  |  |  |  |  |
 | Antwerpen Anvers | BE ANR 1 | P | GIP LO | HC(2), NHC |  |
-| Kaai 650 | HC(2) |  |  |  |  |
-| Afrulog | HC(2), NHC |  |  |  |  |
+|  | Afrulog | HC(2), NHC |  |  |  |
 | [▼M7](http://publications.europa.eu/resource/celex/32011D0707) |  |  |  |  |  |
 | Brussel-Zaventem Brussel-Zaventem | BE BRU 4 | A | Flight Care | HC-T(2) |  |
 | Flight Care 2 | NHC(2) | U, E, O |  |  |  |

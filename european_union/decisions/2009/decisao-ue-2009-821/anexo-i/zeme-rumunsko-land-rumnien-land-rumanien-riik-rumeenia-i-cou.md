@@ -5,8 +5,10 @@
 | Albița | RO ALT 3 | R | IC 1 | HC(2) |  |
 | IC 2 | NHC-T(CH), NHC-NT |  |  |  |  |
 | IC 3 |  | U, E, O |  |  |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32012D0197) |  |  |  |  |  |
 | Bucharest Henri Coandă | RO OTP 4 | A | IC 1 | HC-NT(2), HC-T(CH)(2), NHC-NT(2) |  |
-| IC 2 |  | E, O |  |  |  |
+| IC 2 (*) |  | E (*), O (*) |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Constanța North | RO CSN 1 | P |  | HC(2), NHC-NT(2) |  |
 | Constanța South – Agigea | RO CSA 1 | P |  | HC(2), NHC-T(CH)(2), NHC-NT(2) |  |
 | Halmeu | RO HAL 3 | R | IC 1 | HC(2), NHC(2) |  |

@@ -12,8 +12,9 @@
 | [▼M5](http://publications.europa.eu/resource/celex/32011D0093) ————— |  |  |  |  |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32011D0093) |  |  |  |  |  |
 | Neos Kafkassos | GR NKF 3 | R |  | HC, NHC-NT |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32012D0197) |  |  |  |  |  |
+| Peplos | GR PEP 3 | R |  | HC(2), NHC-NT | E (*) |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
-| Peplos | GR PEP 3 | R |  | HC(2), NHC-NT | E |
 | Pireas | GR PIR 1 | P |  | HC(2), NHC-NT |  |
 | Thessaloniki | GR SKG 4 | A |  | HC-T(CH)(2), NHC-NT | O |
 | Thessaloniki | GR SKG 1 | P |  | HC(2), NHC-NT |  |

@@ -33,10 +33,12 @@
 | Puerto Exterior | NHC-NT |  |  |  |  |
 | Las Palmas de Gran Canaria | ES LPA 1 | P | Productos | HC, NHC |  |
 | Animales |  | U, E, O |  |  |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32012D0197) |  |  |  |  |  |
 | Madrid | ES MAD 4 | A | Iberia | HC(2), NHC(2) | U, E, O |
-| Flightcare | HC(2), NHC-T(CH)(2), NHC-NT(2) | U, E, O |  |  |  |
+| Flightcare | HC(2), NHC-T(CH)(2), NHC-NT(2) | O |  |  |  |
 | PER4 | HC-T(CH)(2) |  |  |  |  |
 | WFS: World Wide Flight Services | HC(2), NHC-T(CH)(2), NHC-NT | O |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Málaga | ES AGP 4 | A |  | HC(2), NHC(2) | O |
 | Málaga | ES AGP 1 | P |  | HC, NHC | U, E, O |
 | [▼M4](http://publications.europa.eu/resource/celex/32010D0617) |  |  |  |  |  |
