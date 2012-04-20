@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2010-05-05 | REGULAMENTO (UE) N. o 360/2010 |
 | 2011-04-06 | Regulamento (UE) n. o 307/2011 |
 | 2011-08-09 | REGULAMENTO DE EXECUÇÃO (UE) N. o 785/2011 |
+| 2012-04-20 | REGULAMENTO DE EXECUÇÃO (UE) N. o 313/2012 e mais 1 ato |
