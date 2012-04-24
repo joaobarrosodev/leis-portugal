@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2003-08-19 | Decreto-Lei n.º 180/2003 |
 | 2005-03-02 | Decreto-Lei n.º 51/2005 |
 | 2005-12-11 | Decreto-Lei n.º 210/2005 |
+| 2012-04-24 | Decreto-Lei n.º 93/2012 |

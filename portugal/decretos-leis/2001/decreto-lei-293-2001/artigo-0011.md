@@ -18,6 +18,10 @@
 
 9 - O IMP, por solicitação da administração do Estado de pavilhão, efectuará as vistorias necessárias à certificação a que se refere este artigo aos navios de passageiros e às embarcações de passageiros de alta velocidade, desse Estado, que se pretendam operar ou se encontrem a operar em zonas marítimas sob soberania ou jurisdição nacional, se for caso disso, os respectivos certificados.
 
-10 - O processo de certificação e os modelos de certificados serão estabelecidos em portaria do Ministro do Equipamento Social.
+10 - São seguidos os procedimentos e as diretrizes pertinentes, relativos às vistorias para efeitos do certificado de segurança para navio de passageiros, especificados na Resolução A.997(25) da OMI, 'Survey guidelines under the harmonized system of survey and certification, 2007', alterada, ou procedimentos previstos para alcançar o mesmo objetivo.
 
-11 - As taxas a cobrar pelos serviços prestados pelo IMP serão estabelecidas nos termos do Regulamento de taxas desta entidade.
+11 - O processo de certificação e os modelos de certificados são estabelecidos em portaria do membro do Governo responsável pela área do mar.
+
+12 - As taxas a cobrar pelos serviços prestados pela DGRM são estabelecidas em diploma próprio.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 93/2012 - Diário da República n.º 78/2012, Série I de 2012-04-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2012-552809), em vigor a partir de 2012-04-24

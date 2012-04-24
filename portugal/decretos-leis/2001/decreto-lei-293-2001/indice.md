@@ -20,6 +20,10 @@
 
 [Artigo 9.º — Requisitos de segurança suplementares, equivalência e isenção](artigo-0009.md)
 
+[Artigo 9.º-A — Prescrições de estabilidade e retirada de serviço de navios ro-ro de passageiros](artigo-0009-a.md)
+
+[Artigo 9.º-B — Prescrições de segurança em benefício das pessoas com mobilidade reduzida](artigo-0009-b.md)
+
 [Artigo 10.º — Medidas de salvaguarda](artigo-0010.md)
 
 [Artigo 11.º — Certificação](artigo-0011.md)
@@ -38,7 +42,7 @@
 
 [Artigo 18.º — Inspecções a navios e a embarcações de pavilhão estrangeiro](artigo-0018.md)
 
-[Artigo 19.º — Fiscalização e competências sancionatórias](artigo-0019.md)
+[Artigo 19.º — Regime contraordenacional](artigo-0019.md)
 
 [Artigo 20.º — Regime contra-ordenacional](artigo-0020.md)
 
@@ -48,4 +52,4 @@
 
 [Assinatura](assinatura.md)
 
-## ANEXO
+[ANEXO — Prescrições de segurança para os navios de passageiros novos e existentes que efetuam viagens domésticas](anexo/anexo.md)
