@@ -11,3 +11,5 @@ Regime de preços
 2 - As regras para a formação de preços dos serviços postais que compõem o serviço universal ficam sujeitas a convénio a estabelecer entre a entidade reguladora e o operador.
 
 3 - ...»
+
+> Revogado pelo/a Artigo 61.º do/a [Lei n.º 17/2012 - Diário da República n.º 82/2012, Série I de 2012-04-26](https://diariodarepublica.pt/dr/detalhe/lei/17-2012-553038), em vigor a partir de 2012-04-27

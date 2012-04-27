@@ -15,3 +15,5 @@
 [Artigo 6.º — Revogação](artigo-0006.md)
 
 [Artigo 7.º — Contrato de concessão](artigo-0007.md)
+
+[Assinatura](assinatura.md)

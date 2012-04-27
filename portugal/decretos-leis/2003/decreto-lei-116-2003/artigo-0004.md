@@ -139,3 +139,5 @@ f) [Anterior alínea g).]
 2 - ...
 
 3 - ...»
+
+> Revogado pelo/a Artigo 61.º do/a [Lei n.º 17/2012 - Diário da República n.º 82/2012, Série I de 2012-04-26](https://diariodarepublica.pt/dr/detalhe/lei/17-2012-553038), em vigor a partir de 2012-04-27
