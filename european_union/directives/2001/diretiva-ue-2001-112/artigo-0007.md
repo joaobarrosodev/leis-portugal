@@ -1,9 +1,3 @@
 ###### Artigo 7.º
 
-As medidas necessárias à execução da presente directiva relativas às matérias adiante indicadas serão aprovadas pelo procedimento a que se refere o n.º 2 do artigo 8.º:
-
-— harmonização da presente directiva com as disposições comunitárias de carácter geral aplicáveis aos géneros alimentícios;
-
-— adaptações ao progresso técnico;
-
-— quando necessário, harmonização da presente directiva com as normas internacionais pertinentes, em função da evolução destas últimas.
+A fim de harmonizar os anexos da presente diretiva com a evolução das normas internacionais aplicáveis e ter em conta o progresso técnico, a Comissão fica habilitada a adotar atos delegados, nos termos do artigo 7.º-A, para alterar os anexos da presente diretiva, exceto o anexo I, parte I, e o anexo II.
