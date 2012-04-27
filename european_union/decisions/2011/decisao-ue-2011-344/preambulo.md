@@ -8,7 +8,7 @@ O CONSELHO DA UNIÃO EUROPEIA,
 
 Tendo em conta o Tratado sobre o Funcionamento da União Europeia,
 
-Tendo em conta o Regulamento (UE) n.º 407/2010 do Conselho, de 11 de Maio de 2010, que cria um mecanismo europeu de estabilização financeira ([^1^](http://publications.europa.eu/resource/cellar/c910f5fe-9a90-4489-b01d-f3647e8d1887.0018.03/DOC_1#E0001)), nomeadamente o artigo 3.º, n.º 2,
+Tendo em conta o Regulamento (UE) n.º 407/2010 do Conselho, de 11 de Maio de 2010, que cria um mecanismo europeu de estabilização financeira ([^1^](http://publications.europa.eu/resource/cellar/771c55ef-2d21-41df-bbe1-03b8b2290240.0018.03/DOC_1#E0001)), nomeadamente o artigo 3.º, n.º 2,
 
 Tendo em conta a proposta da Comissão Europeia,
 
