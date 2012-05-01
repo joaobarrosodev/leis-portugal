@@ -1,6 +1,6 @@
 ###### Artigo 5.º — Entrada em vigor
 
-O presente diploma entra em vigor no 20.º dia após a sua publicação.
+(Revogado.)
 
 Visto e aprovado em Conselho de Ministros de 4 de Setembro de 2003. - José Manuel Durão Barroso - Maria Manuela Dias Ferreira Leite - Armando José Cordeiro Sevinate Pinto.
 
