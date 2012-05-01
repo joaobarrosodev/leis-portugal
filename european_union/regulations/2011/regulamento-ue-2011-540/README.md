@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2011-06-14 | REGULAMENTO DE EXECUÇÃO (UE) N. o 541/2011 e mais 1 ato |
 | 2011-10-01 | REGULAMENTO DE EXECUÇÃO (UE) N. o 706/2011 e mais 2 atos |
 | 2012-01-01 | REGULAMENTO DE EXECUÇÃO (UE) N. o 702/2011 e mais 19 atos |
+| 2012-05-01 | REGULAMENTO DE EXECUÇÃO (UE) N. o 1100/2011 e mais 3 atos |
