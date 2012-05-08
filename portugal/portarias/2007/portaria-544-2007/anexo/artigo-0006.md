@@ -4,7 +4,7 @@
 
 a) Assegurar e garantir a eficiência do controlo do tráfego marítimo a nível nacional, sem prejuízo da operação dos sistemas sob a responsabilidade das Autoridades Portuárias;
 
-b) Promover as acções relativas à investigação técnica dos acidentes marítimos que ocorram nos navios ou por eles provocados, sem prejuízo das competências de outras entidades;
+b) (Revogada.)
 
 c) Vistoriar as embarcações e outros equipamentos flutuantes e proceder à sua certificação, bem como efectuar as inspecções necessárias visando verificar e assegurar o cumprimento das normas nacionais e internacionais aplicáveis e exercer os actos de fiscalização nelas previstos;
 
@@ -69,3 +69,5 @@ d) Departamento de Inspecção a Navios Estrangeiros;
 e) Departamento de Novas Construções;
 
 f) Departamento de Padrões Técnicos de Segurança.
+
+> Alterado pelo/a [Lei n.º 18/2012](https://diariodarepublica.pt/dr/detalhe/lei/18-2012-553057), publicado em 2012-05-07.
