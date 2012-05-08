@@ -1,3 +1,5 @@
 ###### Artigo 21.º — Inquéritos a acidentes
 
-A DGPNTM tem competência para efectuar relatórios relativos a acidentes de embarcações abrangidas pela Convenção e, se assim o entender, deles dar conhecimento à IMO.
+(Revogado.)
+
+> Revogado pelo/a Artigo 26.º do/a [Lei n.º 18/2012](https://diariodarepublica.pt/dr/detalhe/lei/18-2012-553057), publicado em 2012-05-07.
