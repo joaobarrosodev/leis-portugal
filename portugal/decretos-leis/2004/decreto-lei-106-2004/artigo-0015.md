@@ -1,9 +1,5 @@
 ###### Artigo 15.º — Acidentes marítimos
 
-1 - A investigação técnica de acidentes que envolvam navios abrangidos pelo presente diploma é da competência do IPTM.
+(Revogado.)
 
-2 - O IPTM dará a conhecer à OMI os relatórios dos acidentes, bem como os relatórios que possam contribuir para melhorar as regras da Convenção.
-
-3 - Os relatórios técnicos dos acidentes não podem ser utilizados para imputar responsabilidades, tanto às companhias dos navios acidentados, como às pessoas envolvidas.
-
-4 - A companhia ou o comandante deve informar o IPTM, de imediato, da ocorrência de qualquer acidente com os seus navios.
+> Revogado pelo/a Artigo 26.º do/a [Lei n.º 18/2012](https://diariodarepublica.pt/dr/detalhe/lei/18-2012-553057), publicado em 2012-05-07.
