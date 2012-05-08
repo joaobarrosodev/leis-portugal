@@ -1,0 +1,85 @@
+# Portaria n.º 135/2012
+
+[Diploma](preambulo.md)
+
+[Artigo 1.º — Objeto](artigo-0001.md)
+
+[Artigo 2.º — Norma revogatória](artigo-0002.md)
+
+[Artigo 3.º — Entrada em vigor](artigo-0003.md)
+
+## Anexo — ESTATUTOS DO INSTITUTO DA SEGURANÇA SOCIAL, I. P.
+
+### Capítulo I — Disposições gerais
+
+[Artigo 1.º — Estrutura](anexo/artigo-0001.md)
+
+[Artigo 2.º — Cargos dirigentes intermédios](anexo/artigo-0002.md)
+
+[Artigo 3.º — Estatuto remuneratório dos chefes de projeto](anexo/artigo-0003.md)
+
+[Artigo 4.º — Secretário do conselho diretivo](anexo/artigo-0004.md)
+
+### Capítulo II — Serviços centrais
+
+#### Secção I — Áreas operacionais
+
+[Artigo 5.º — Departamento de Prestações e Contribuições](anexo/artigo-0005.md)
+
+[Artigo 6.º — Departamento de Comunicação e Gestão do Cliente](anexo/artigo-0006.md)
+
+[Artigo 7.º — Departamento de Desenvolvimento Social e Programas](anexo/artigo-0007.md)
+
+[Artigo 8.º — Departamento de Fiscalização](anexo/artigo-0008.md)
+
+[Artigo 9.º — Departamento de Proteção contra os Riscos Profissionais](anexo/artigo-0009.md)
+
+#### Secção II — Áreas de administração geral
+
+[Artigo 10.º — Departamento de Recursos Humanos](anexo/artigo-0010.md)
+
+[Artigo 11.º — Departamento de Gestão e Controlo Financeiro](anexo/artigo-0011.md)
+
+[Artigo 12.º — Departamento de Administração, Património e Obras](anexo/artigo-0012.md)
+
+#### Secção III — Áreas de apoio especializado
+
+[Artigo 13.º — Gabinete de Planeamento e Estratégia](anexo/artigo-0013.md)
+
+[Artigo 14.º — Gabinete de Análise e Gestão da Informação](anexo/artigo-0014.md)
+
+[Artigo 15.º — Gabinete de Auditoria, Qualidade e Gestão de Risco](anexo/artigo-0015.md)
+
+[Artigo 16.º — Gabinete de Assuntos Jurídicos e Contencioso](anexo/artigo-0016.md)
+
+### Capítulo III — Serviços desconcentrados
+
+[Artigo 17.º — Centros distritais do ISS, I. P.](anexo/artigo-0017.md)
+
+[Artigo 18.º — Serviços locais](anexo/artigo-0018.md)
+
+[Artigo 19.º — Coordenador dos serviços locais](anexo/artigo-0019.md)
+
+### Capítulo IV — Centro Nacional de Pensões
+
+[Artigo 20.º — Competências](anexo/artigo-0020.md)
+
+### Capítulo V — Disposições comuns
+
+[Artigo 21.º — Sectores e equipas](anexo/artigo-0021.md)
+
+[Artigo 22.º — Chefes de sector e chefes de equipa](anexo/artigo-0022.md)
+
+[Artigo 23.º — Estabelecimentos integrados](anexo/artigo-0023.md)
+
+[Artigo 24.º — Cargos de diretor de estabelecimento](anexo/artigo-0024.md)
+
+[Artigo 25.º — Mapa de cargos de direção](anexo/artigo-0025.md)
+
+[Artigo 26.º — Norma transitória](anexo/artigo-0026.md)
+
+[Anexo I — (n.º 4 do artigo 23.º dos Estatutos)](anexo-i/anexo.md)
+
+[Anexo II — (n.º 5 do artigo 23.º dos Estatutos)](anexo-ii/anexo.md)
+
+[Anexo III — (artigo 25.º dos Estatutos)](anexo-iii/anexo.md)
