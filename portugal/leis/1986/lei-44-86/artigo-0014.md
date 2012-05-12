@@ -14,6 +14,8 @@ e) Determinação, no estado de sítio, dos poderes conferidos às autoridades m
 
 f) Determinação, no estado de emergência, do grau de reforço dos poderes das autoridades administrativas civis e do apoio às mesmas pelas Forças Armadas, sendo caso disso;
 
-g) Especificação dos crimes que ficam sujeitos à jurisdição dos tribunais militares, sem prejuízo do disposto no artigo 22.º
+g) (Revogada).
 
 2 - A fundamentação será feita por referência aos casos determinantes previstos no n.º 2 do artigo 19.º da Constituição, bem como às suas consequências já verificadas ou previsíveis no plano da alteração da normalidade.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei Orgânica n.º 1/2012 - Diário da República n.º 92/2012, Série I de 2012-05-11](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2012-552035), em vigor a partir de 2012-05-12

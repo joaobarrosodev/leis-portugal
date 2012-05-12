@@ -16,7 +16,7 @@
 
 [Artigo 6.º — (Acesso aos tribunais)](artigo-0006.md)
 
-[Artigo 7.º — (Crimes de responsabilidade)](artigo-0007.md)
+[Artigo 7.º — Crime de desobediência](artigo-0007.md)
 
 ### Capítulo II — Do estado de sítio e do estado de emergência
 
@@ -36,9 +36,9 @@
 
 [Artigo 14.º — (Conteúdo)](artigo-0014.md)
 
-[Artigo 15.º — (Forma da autorização ou confirmação)](artigo-0015.md)
+[Artigo 15.º — Forma da autorização, confirmação ou recusa](artigo-0015.md)
 
-[Artigo 16.º — (Conteúdo da lei de autorização ou confirmação)](artigo-0016.md)
+[Artigo 16.º — Conteúdo da resolução de autorização ou confirmação](artigo-0016.md)
 
 ### Capítulo IV — Da execução da declaração
 
@@ -54,7 +54,7 @@
 
 [Artigo 22.º — (Sujeição ao foro militar)](artigo-0022.md)
 
-[Artigo 23.º — (Subsistência do foro civil)](artigo-0023.md)
+[Artigo 23.º — Foro](artigo-0023.md)
 
 ### Capítulo V — Do processo da declaração
 

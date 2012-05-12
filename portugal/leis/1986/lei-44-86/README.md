@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1986-09-30 | Lei n.º 44/86 |
 | 2011-12-01 | Lei Orgânica n.º 1/2011 |
+| 2012-05-12 | Lei Orgânica n.º 1/2012 |
