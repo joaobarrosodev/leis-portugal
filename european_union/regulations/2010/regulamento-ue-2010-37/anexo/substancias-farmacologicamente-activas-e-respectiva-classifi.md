@@ -213,8 +213,17 @@
 | Clorofenamina |  | Todos os mamíferos destinados à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Clorotetraciclina | Soma do princípio activo e do seu 4-epímero | Todas as espécies destinadas à produção de alimentos | 100 μg/kg 300 μg/kg 600 μg/kg 100 μg/kg 200 μg/kg | Músculo Fígado Rim Leite Ovos | No tocante aos peixes de barbatana, o LMR para músculo refere-se a «músculo e pele em proporções naturais». Os LMR para fígado e rim não se aplicam aos peixes de barbatana. | Agentes anti-infecciosos/antibióticos |
 | Clorsulon | Clorsulon | Bovinos | 35 μg/kg 100 μg/kg 200 μg/kg | Músculo Fígado Rim | Não utilizar em animais produtores de leite para consumo humano | Agentes antiparasitários/Agentes activos contra os endoparasitas |
-| Closantel | Closantel | Bovinos | 1 000 μg/kg 3 000 μg/kg 1 000 μg/kg 3 000 μg/kg | Músculo Tecido adiposo Fígado Rim | Não utilizar em animais produtores de leite para consumo humano | Agentes antiparasitários/Agentes activos contra os endoparasitas |
-| Ovinos | 1 500 μg/kg 2 000 μg/kg 1 500 μg/kg 5 000 μg/kg | Músculo Tecido adiposo Fígado Rim |  |  |  |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32012R0221) |  |  |  |  |  |  |
+| Closantel | Closantel | Bovinos | 1 000 μg/kg | Músculo |  | Agentes antiparasitários/Agentes ativos contra os endoparasitas |
+| 3 000 μg/kg | Tecido adiposo |  |  |  |  |  |
+| 1 000 μg/kg | Fígado |  |  |  |  |  |
+| 3 000 μg/kg | Rim |  |  |  |  |  |
+| Ovinos | 1 500 μg/kg | Músculo |  |  |  |  |
+| 2 000 μg/kg | Tecido adiposo |  |  |  |  |  |
+| 1 500 μg/kg | Fígado |  |  |  |  |  |
+| 5 000 μg/kg | Rim |  |  |  |  |  |
+| Bovinos, ovinos | 45 μg/kg | Leite | O LMR provisório expira em 1 de janeiro de 2014 |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Cloxacilina | Cloxacilina | Todas as espécies destinadas à produção de alimentos | 300 μg/kg 300 μg/kg 300 μg/kg 300 μg/kg 30 μg/kg | Músculo Tecido adiposo Fígado Rim Leite | No tocante aos peixes de barbatana, o LMR para músculo refere-se a «músculo e pele em proporções naturais». Os LMR para o tecido adiposo, fígado e rim não se aplicam aos peixes de barbatana. Para suínos e aves de capoeira, o LMR para o tecido adiposo refere-se a «pele e tecido adiposo em proporções naturais». Não utilizar em animais produtores de ovos para consumo humano. | Agentes anti-infecciosos/antibióticos |
 | Colina | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Colistina | Colistina | Todas as espécies destinadas à produção de alimentos | 150 μg/kg 150 μg/kg 150 μg/kg 200 μg/kg 50 μg/kg 300 μg/kg | Músculo Tecido adiposo Fígado Rim Leite Ovos | No tocante aos peixes de barbatana, o LMR para músculo refere-se a «músculo e pele em proporções naturais». Os LMR para o tecido adiposo, fígado e rim não se aplicam aos peixes de barbatana. Para suínos e aves de capoeira, o LMR para o tecido adiposo refere-se a «pele e tecido adiposo em proporções naturais». | Agentes anti-infecciosos/antibióticos |
@@ -320,6 +329,9 @@
 | Extracto de absinto | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Extracto de cardamomo | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Extracto de piretro | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso tópico | NENHUMA ENTRADA |
+| [▼M15](http://publications.europa.eu/resource/celex/32012R0202) |  |  |  |  |  |  |
+| Fator estimulador de colónias de granulócitos bovinos peguilados | Não se aplica | Bovinos | LMR não exigido | Não se aplica | NENHUMA ENTRADA | Imunomodulador biológico |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Febantel | Soma de resíduos extractáveis que podem ser oxidados em oxfendazole-sulfona | Todos os ruminantes, suínos, equídeos | 50 μg/kg 50 μg/kg 500 μg/kg 50 μg/kg | Músculo Tecido adiposo Fígado Rim | No tocante aos suínos, o LMR para tecido adiposo refere-se a «pele e tecido adiposo em proporções naturais» | Agentes antiparasitários/Agentes activos contra os endoparasitas |
 | Todos os ruminantes | 10 μg/kg | Leite |  |  |  |  |
 | Fenbendazol | Soma de resíduos extractáveis que podem ser oxidados em oxfendazole-sulfona | Todos os ruminantes, suínos, equídeos | 50 μg/kg 50 μg/kg 500 μg/kg 50 μg/kg | Músculo Tecido adiposo Fígado Rim | No tocante aos suínos, o LMR para tecido adiposo refere-se a «pele e tecido adiposo em proporções naturais» | Agentes antiparasitários/Agentes activos contra os endoparasitas |
@@ -563,7 +575,13 @@
 | Nicotinato de metilo | NÃO SE APLICA | Bovinos, equídeos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso tópico | NENHUMA ENTRADA |
 | Nitrato de potássio | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Nitrito de sódio | NÃO SE APLICA | Bovinos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso tópico | NENHUMA ENTRADA |
-| Nitroxinilo | Nitroxinilo | Bovinos, ovinos | 400 μg/kg 200 μg/kg 20 μg/kg 400 μg/kg | Músculo Tecido adiposo Fígado Rim | Não utilizar em animais produtores de leite para consumo humano | Agentes antiparasitários/Agentes activos contra os endoparasitas |
+| [▼M14](http://publications.europa.eu/resource/celex/32012R0201) |  |  |  |  |  |  |
+| Nitroxinilo | Nitroxinilo | Bovinos, ovinos | 400 μg/kg | Músculo |  | Agentes antiparasitários/Agentes ativos contra os endoparasitas |
+| 200 μg/kg | Tecido adiposo |  |  |  |  |  |
+| 20 μg/kg | Fígado |  |  |  |  |  |
+| 400 μg/kg | Rim |  |  |  |  |  |
+| 20 μg/kg | Leite |  |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Nonivamida | NÃO SE APLICA | Equídeos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso tópico | NENHUMA ENTRADA |
 | Norgestomet | Norgestomet | Bovinos | 0,2 μg/kg 0,2 μg/kg 0,2 μg/kg 0,2 μg/kg 0,12 μg/kg | Músculo Tecido adiposo Fígado Rim Leite | Exclusivamente para fins terapêuticos e zootécnicos | Agentes que actuam sobre o sistema reprodutor |
 | Novobiocina | Novobiocina | Bovinos | 50 μg/kg | Leite | Exclusivamente para administração intramamária | Agentes anti-infecciosos/antibióticos |
@@ -744,7 +762,13 @@
 | Peixes de barbatana | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso em meio aquático. |  |  |  |
 | Tragacanto | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Treonina | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
-| Triclabendazol | Soma de resíduos extractáveis que podem ser oxidados em cetotriclabendazol | Todos os ruminantes | 225 μg/kg 100 μg/kg 250 μg/kg 150 μg/kg | Músculo Tecido adiposo Fígado Rim | Não usar em animais destinados à produção de leite para consumo humano | Agentes antiparasitários/Agentes activos contra os endoparasitas |
+| [▼M17](http://publications.europa.eu/resource/celex/32012R0222) |  |  |  |  |  |  |
+| Triclabendazol | Soma dos resíduos extratáveis que podem ser oxidados em cetotriclabendazol | Todos os ruminantes | 225 μg/kg | Músculo |  | Agentes antiparasitários/Agentes ativos contra os endoparasitas |
+| 100 μg/kg | Tecido adiposo |  |  |  |  |  |
+| 250 μg/kg | Fígado |  |  |  |  |  |
+| 150 μg/kg | Rim |  |  |  |  |  |
+| 10 μg/kg | Leite | O LMR provisório expira em 1 de janeiro de 2014 |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Triclormetiazida | NÃO SE APLICA | Todos os mamíferos destinados à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Triestearato de alumínio | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Trimetilfloroglucinol | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |

@@ -12,6 +12,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/0d5192c5-4876-403b-9d46-63b49e680bc5.0018.03/DOC_1#src.E0001)) JO L 152 de 16.6.2009, p. 11.
+> ([^1^](http://publications.europa.eu/resource/cellar/b1c5b3e3-6815-4688-988a-08d9945fe8f0.0018.03/DOC_1#src.E0001)) JO L 152 de 16.6.2009, p. 11.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/0d5192c5-4876-403b-9d46-63b49e680bc5.0018.03/DOC_1#src.E0002)) JO L 224 de 18.8.1990, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/b1c5b3e3-6815-4688-988a-08d9945fe8f0.0018.03/DOC_1#src.E0002)) JO L 224 de 18.8.1990, p. 1.
