@@ -39,3 +39,5 @@
 [Artigo 16.º — Plano de liquidação dos pagamentos em atraso](artigo-0016.md)
 
 [Artigo 17.º — Entrada em vigor](artigo-0017.md)
+
+[Assinatura](assinatura.md)
