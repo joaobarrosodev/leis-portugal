@@ -24,7 +24,7 @@ b) Contratos de aquisição de serviços cujo objecto seja a consultadoria técn
 
 a) Verificação do disposto no n.º 4 do artigo 35.º da Lei n.º 12-A/2008, de 27 de Fevereiro, alterada pelas Leis n.os 64-A/2008, de 31 de Dezembro, 3-B/2010, de 28 de Abril, 34/2010, de 2 de Setembro, e 55-A/2010, de 31 de Dezembro, e pela presente lei, e da inexistência de pessoal em situação de mobilidade especial apto para o desempenho das funções subjacentes à contratação em causa;
 
-b) Confirmação de declaração de cabimento orçamental emitida pela delegação da Direcção-Geral do Orçamento, ou pelo IGFSS, I. P., quando se trate de órgão, serviço ou entidade que integre o âmbito da segurança social aquando do respectivo pedido;
+b) Declaração de cabimento orçamental emitida pelo órgão, serviço ou entidade requerente;
 
 c) Verificação do cumprimento do disposto no n.º 1.
 
@@ -49,3 +49,5 @@ d) As renovações de contratos de aquisição de serviços, nos casos em que ta
 11 - A aplicação à Assembleia da República dos princípios consignados nos números anteriores processa-se por despacho do Presidente da Assembleia da República, precedido de parecer do Conselho de Administração.
 
 12 - Considerando a diversidade de realidades económicas que se vive no contexto internacional, bem como as leis locais e a especificidade das atribuições dos serviços externos do Ministério dos Negócios Estrangeiros, ficam estes serviços excepcionados da aplicação do disposto no n.º 1, devendo a redução dos contratos de aquisição de bens e serviços incidir sobre a globalidade da despesa, e no n.º 4.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 20/2012 - Diário da República n.º 93/2012, Série I de 2012-05-14](https://diariodarepublica.pt/dr/detalhe/lei/20-2012-552023), em vigor a partir de 2012-05-15
