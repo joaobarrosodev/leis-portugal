@@ -36,4 +36,6 @@
 
 [Artigo 12.º — Produção de efeitos](artigo-0012.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — [a que se refere a alínea b) do artigo 2.º]](anexo/anexo.md)
