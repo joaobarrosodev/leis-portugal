@@ -50,7 +50,9 @@ b) A outras entidades que, no território nacional, participem directamente na p
 
 a) O respectivo regulamento pode estabelecer um valor mínimo de licitação, bem como o valor mínimo admissível dos intervalos entre licitações, quando aplicáveis, devendo ter em conta os objectivos de regulação fixados no artigo 5.º da Lei n.º 5/2004, de 10 de Fevereiro;
 
-b) O valor da contrapartida efectivamente paga pelos interessados pela atribuição das frequências constitui receita do ICP-ANACOM, nos termos dos respectivos Estatutos.
+b) O valor da contrapartida efetivamente paga pelos interessados pela atribuição das frequências constitui receita do ICP-ANACOM, nos termos dos respetivos Estatutos, podendo o Governo mediante portaria dos membros responsáveis pelas áreas das comunicações eletrónicas e das finanças determinar a sua transferência para os cofres do Estado.
+
+> Alterado pelo/a Artigo 20.º do/a [Lei n.º 20/2012 - Diário da República n.º 93/2012, Série I de 2012-05-14](https://diariodarepublica.pt/dr/detalhe/lei/20-2012-552023), em vigor a partir de 2012-05-15
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 264/2009 - Diário da República n.º 188/2009, Série I de 2009-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/264-2009-490695), em vigor a partir de 2009-10-03
 
