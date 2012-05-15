@@ -740,7 +740,7 @@
 
 [Artigo 282.º — Instituições competentes](anexo/artigo-0282.md)
 
-[Artigo 283.º — Efeitos específicos no registo de remunerações](anexo/artigo-0283.md)
+[Artigo 283.º — Contribuições da responsabilidade das entidades contratantes](anexo/artigo-0283.md)
 
 [Artigo 284.º — Beneficiários de programas de estágios](anexo/artigo-0284.md)
 
