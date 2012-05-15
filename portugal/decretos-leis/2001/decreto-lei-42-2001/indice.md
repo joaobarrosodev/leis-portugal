@@ -14,6 +14,8 @@
 
 [Artigo 6.º — Legislação aplicável](artigo-0006.md)
 
+[Artigo 6.º-A — Caixa postal eletrónica](artigo-0006-a.md)
+
 [Artigo 7.º — Títulos executivos](artigo-0007.md)
 
 [Artigo 8.º — Personalidade e capacidade judiciárias](artigo-0008.md)
