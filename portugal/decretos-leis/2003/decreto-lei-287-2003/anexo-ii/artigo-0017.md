@@ -30,6 +30,10 @@ a) Se no mesmo acto se transmitir a totalidade do prédio, a cada valor aplica-s
 
 b) Se no acto não se transmitir a totalidade do prédio, ao valor tributável aplica-se a taxa correspondente ao valor global do prédio tendo em consideração a parte transmitida.
 
+7 - O disposto no n.º 4 não se aplica quando o adquirente seja pessoa singular.
+
+> Alterado pelo/a Artigo 10.º do/a [Lei n.º 20/2012 - Diário da República n.º 93/2012, Série I de 2012-05-14](https://diariodarepublica.pt/dr/detalhe/lei/20-2012-552023), em vigor a partir de 2012-05-15
+
 > Alterado pelo/a Artigo 143.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 
 > Alterado pelo/a Artigo 116.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01
