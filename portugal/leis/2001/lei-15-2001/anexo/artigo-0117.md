@@ -10,7 +10,9 @@
 
 5 - A falta de apresentação no prazo que a administração tributária fixar da documentação respeitante à política adoptada em matéria de preços de transferência é punível com coima de (euro) 500 a (euro) 10 000.
 
-6 - A falta de apresentação no prazo que a administração tributária fixar dos elementos referidos no n.º 8 do artigo 66.º do Código do IRC é punível com coima de (euro) 500 a (euro) 10 000.
+6 - A falta de apresentação no prazo que a administração tributária fixar dos elementos referidos no n.º 9 do artigo 66.º do Código do IRC é punível com coima de (euro) 500 a (euro) 10 000.
+
+> Alterado pelo/a Artigo 12.º do/a [Lei n.º 20/2012 - Diário da República n.º 93/2012, Série I de 2012-05-14](https://diariodarepublica.pt/dr/detalhe/lei/20-2012-552023), em vigor a partir de 2012-05-15
 
 > Alterado pelo/a Artigo 155.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 
