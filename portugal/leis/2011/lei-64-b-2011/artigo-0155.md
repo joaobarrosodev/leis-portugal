@@ -477,3 +477,5 @@ Artigo 129.º
 2 - A falta de realização através de conta bancária de movimentos nos casos legalmente previstos é punível com coima de (euro) 180 a (euro) 4500.
 
 3 - A realização de pagamento através de meios diferentes dos legalmente previstos é punível com coima de (euro) 180 a (euro) 4500.»
+
+> Retificado pelo/a [Declaração de Retificação n.º 11/2012 - Diário da República n.º 40/2012, Série I de 2012-02-24](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/11-2012-542587), em vigor a partir de 2012-01-01

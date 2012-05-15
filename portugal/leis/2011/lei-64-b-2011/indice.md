@@ -20,6 +20,10 @@
 
 [Artigo 7.º — Transferências orçamentais](artigo-0007.md)
 
+[Artigo 7.º-A — Mecanismo Europeu de Estabilidade](artigo-0007-a.md)
+
+[Artigo 7.º-B — Conselho de Finanças Públicas](artigo-0007-b.md)
+
 [Artigo 8.º — Afectação de verbas resultantes da extinção da Sociedade Arco Ribeirinho Sul](artigo-0008.md)
 
 [Artigo 9.º — Afectação de verbas resultantes do encerramento de contratos-programa realizados no âmbito do Programa Polis para as cidades](artigo-0009.md)
@@ -29,6 +33,8 @@
 [Artigo 11.º — Regime de obrigatoriedade de reutilização de consumíveis informáticos](artigo-0011.md)
 
 [Artigo 12.º — Alterações orçamentais no âmbito do QREN, PROMAR, PRODER, PRRN, PREMAC e QCA III](artigo-0012.md)
+
+[Artigo 12.º-A — Dotação provisional](artigo-0012-a.md)
 
 [Artigo 13.º — Transferências orçamentais e atribuição de subsídios às entidades públicas reclassificadas](artigo-0013.md)
 
@@ -49,6 +55,8 @@
 #### Secção I — Disposições remuneratórias
 
 [Artigo 20.º — Contenção da despesa](artigo-0020.md)
+
+[Artigo 20.º-A — Promoções](artigo-0020-a.md)
 
 [Artigo 21.º — Suspensão do pagamento de subsídios de férias e de Natal ou equivalentes](artigo-0021.md)
 
@@ -227,6 +235,10 @@
 ### Capítulo VIII — Iniciativa para o reforço da estabilidade financeira
 
 [Artigo 103.º — Concessão extraordinária de garantias pessoais do Estado](artigo-0103.md)
+
+[Artigo 103.º-A — Garantias a instituições financeiras](artigo-0103-a.md)
+
+[Artigo 103.º-B — Garantias prestadas no âmbito da nacionalização do Banco Português de Negócios, S. A.](artigo-0103-b.md)
 
 [Artigo 104.º — Financiamento](artigo-0104.md)
 
@@ -422,6 +434,10 @@
 
 [Artigo 172.º — Autorização legislativa relativa à emissão e transmissão electrónica de facturas e outros documentos com relevância fiscal](artigo-0172.md)
 
+[Artigo 172.º-A — Autorização legislativa no âmbito da assistência mútua na recuperação de créditos](artigo-0172-a.md)
+
+[Artigo 172.º-B — Autorização legislativa - Unidade dos Grandes Contribuintes](artigo-0172-b.md)
+
 #### Secção VI — Medidas excepcionais de apoio ao financiamento da economia
 
 [Artigo 173.º — Regime fiscal dos empréstimos externos](artigo-0173.md)
@@ -511,3 +527,7 @@
 [Artigo 214.º — Norma revogatória](artigo-0214.md)
 
 [Artigo 215.º — Entrada em vigor](artigo-0215.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo Mapa de alterações e transferências orçamentais](anexo-mapa-de-alteracoes-e-transferencias-orcamentais/anexo.md)
