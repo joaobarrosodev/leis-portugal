@@ -19,3 +19,7 @@ g) Instrução de processo de avaliação de incapacidade de pessoas com defici�
 h) Verificação de óbito e emissão do respectivo certificado;
 
 i) Emissão de declaração de evicção relativa a alunos, pessoal docente, administrativo e auxiliar, bem como dos que com eles coabitem ou tenham contactado, no que diz respeito aos estabelecimentos escolares.
+
+j) Renovação de atestado médico de incapacidade multiúso, nas situações de incapacidade permanente, não reversível mediante intervenção médica ou cirúrgica.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 106/2012 - Diário da República n.º 96/2012, Série I de 2012-05-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2012-551985), em vigor a partir de 2012-05-18
