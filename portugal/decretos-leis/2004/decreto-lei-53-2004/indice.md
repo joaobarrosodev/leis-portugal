@@ -34,6 +34,10 @@
 
 ## Título I — Disposições introdutórias
 
+### Capítulo I — Disposições gerais
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 16/2012 - Diário da República n.º 79/2012, Série I de 2012-04-20](https://diariodarepublica.pt/dr/detalhe/lei/16-2012-552804), em vigor a partir de 2012-05-20
+
 [Artigo 1.º — Finalidade do processo de insolvência](anexo/artigo-0001.md)
 
 [Artigo 2.º — Sujeitos passivos da declaração de insolvência](anexo/artigo-0002.md)
@@ -67,6 +71,28 @@
 [Artigo 16.º — Procedimentos especiais](anexo/artigo-0016.md)
 
 [Artigo 17.º — Aplicação subsidiária do Código de Processo Civil](anexo/artigo-0017.md)
+
+### Capítulo II — Processo especial de revitalização
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 16/2012 - Diário da República n.º 79/2012, Série I de 2012-04-20](https://diariodarepublica.pt/dr/detalhe/lei/16-2012-552804), em vigor a partir de 2012-05-20
+
+[Artigo 17.º-A — Finalidade e natureza do processo especial de revitalização](anexo/artigo-0017-a.md)
+
+[Artigo 17.º-B — Noção de situação económica difícil](anexo/artigo-0017-b.md)
+
+[Artigo 17.º-C — Requerimento e formalidades](anexo/artigo-0017-c.md)
+
+[Artigo 17.º-D — Tramitação subsequente](anexo/artigo-0017-d.md)
+
+[Artigo 17.º-E — Efeitos](anexo/artigo-0017-e.md)
+
+[Artigo 17.º-F — Conclusão das negociações com a aprovação de plano de recuperação conducente à revitalização do devedor](anexo/artigo-0017-f.md)
+
+[Artigo 17.º-G — Conclusão do processo negocial sem a aprovação de plano de recuperação](anexo/artigo-0017-g.md)
+
+[Artigo 17.º-H — Garantias](anexo/artigo-0017-h.md)
+
+[Artigo 17.º-I — Homologação de acordos extrajudiciais de recuperação de devedor](anexo/artigo-0017-i.md)
 
 ## Título II — Declaração da situação de insolvência
 
@@ -234,7 +260,7 @@
 
 [Artigo 83.º — Dever de apresentação e de colaboração](anexo/artigo-0083.md)
 
-[Artigo 84.º — Alimentos ao insolvente e aos trabalhadores](anexo/artigo-0084.md)
+[Artigo 84.º — Alimentos ao insolvente, aos trabalhadores e a outros credores de alimentos do insolvente](anexo/artigo-0084.md)
 
 ### Capítulo II — Efeitos processuais
 
@@ -376,7 +402,7 @@
 
 [Artigo 146.º — Verificação ulterior de créditos ou de outros direitos](anexo/artigo-0146.md)
 
-[Artigo 147.º — Falta de assinatura do protesto ou caducidade dos seus efeitos](anexo/artigo-0147.md)
+[Artigo 147.º — Caducidade dos efeitos do protesto](anexo/artigo-0147.md)
 
 [Artigo 148.º — Apensação das acções e forma aplicável](anexo/artigo-0148.md)
 

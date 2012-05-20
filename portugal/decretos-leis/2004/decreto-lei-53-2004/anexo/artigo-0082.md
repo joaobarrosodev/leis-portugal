@@ -1,8 +1,10 @@
 ###### Artigo 82.º — Efeitos sobre os administradores e outras pessoas
 
-1 - Os órgãos sociais do devedor mantêm-se em funcionamento após a declaração de insolvência, mas os seus titulares não serão remunerados, salvo no caso previsto no artigo 227.º, podendo renunciar aos cargos com efeitos imediatos.
+1 - Os órgãos sociais do devedor mantêm-se em funcionamento após a declaração de insolvência, não sendo os seus titulares remunerados, salvo no caso previsto no artigo 227.º
 
-2 - Durante a pendência do processo de insolvência, o administrador da insolvência tem exclusiva legitimidade para propor e fazer seguir:
+2 - Os titulares dos órgãos sociais podem renunciar aos cargos logo que procedam ao depósito de contas anuais com referência à data da decisão de liquidação em processo de insolvência.
+
+3 - Durante a pendência do processo de insolvência, o administrador da insolvência tem exclusiva legitimidade para propor e fazer seguir:
 
 a) As acções de responsabilidade que legalmente couberem, em favor do próprio devedor, contra os fundadores, administradores de direito e de facto, membros do órgão de fiscalização do devedor e sócios, associados ou membros, independentemente do acordo do devedor ou dos seus órgãos sociais, sócios, associados ou membros;
 
@@ -10,10 +12,12 @@ b) As acções destinadas à indemnização dos prejuízos causados à generalid
 
 c) As acções contra os responsáveis legais pelas dívidas do insolvente.
 
-3 - Compete unicamente ao administrador da insolvência a exigência aos sócios, associados ou membros do devedor, logo que a tenha por conveniente, das entradas de capital diferidas e das prestações acessórias em dívida, independentemente dos prazos de vencimento que hajam sido estipulados, intentando para o efeito as acções que se revelem necessárias.
+4 - Compete unicamente ao administrador da insolvência a exigência aos sócios, associados ou membros do devedor, logo que a tenha por conveniente, das entradas de capital diferidas e das prestações acessórias em dívida, independentemente dos prazos de vencimento que hajam sido estipulados, intentando para o efeito as acções que se revelem necessárias.
 
-4 - Toda a acção dirigida contra o administrador da insolvência com a finalidade prevista na alínea b) do n.º 2 apenas pode ser intentada por administrador que lhe suceda.
+5 - Toda a ação dirigida contra o administrador da insolvência com a finalidade prevista na alínea b) do n.º 3 apenas pode ser intentada por administrador que lhe suceda.
 
-5 - As acções referidas nos n.os 2 a 4 correm por apenso ao processo de insolvência.
+6 - As ações referidas nos n.os 3 a 5 correm por apenso ao processo de insolvência.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 16/2012 - Diário da República n.º 79/2012, Série I de 2012-04-20](https://diariodarepublica.pt/dr/detalhe/lei/16-2012-552804), em vigor a partir de 2012-05-20
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 200/2004 - Diário da República n.º 194/2004, Série I-A de 2004-08-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2004-480702), em vigor a partir de 2004-09-15

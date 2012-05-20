@@ -12,8 +12,10 @@
 
 6 - O disposto nos números anteriores não prejudica a possibilidade de notificação e citação por via electrónica, nos termos previstos em portaria do Ministro da Justiça.
 
-7 - Os demais credores e outros interessados são citados por edital, com prazo de dilação de cinco dias, afixado na sede, nos estabelecimentos da empresa e no próprio tribunal e por anúncio publicado no Diário da República.
+7 - Os demais credores e outros interessados são citados por edital, com prazo de dilação de cinco dias, afixado na sede ou na residência do devedor, nos seus estabelecimentos e no próprio tribunal e por anúncio publicado no portal Citius.
 
 8 - Os editais e anúncios referidos no número anterior devem indicar o número do processo, a dilação e a possibilidade de recurso ou dedução de embargos e conter os elementos e informações previstos nas alíneas a) a e) e i) a n) do artigo anterior, advertindo-se que o prazo para o recurso, os embargos e a reclamação dos créditos só começa a correr depois de finda a dilação e que esta se conta da publicação do anúncio referido no número anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 16/2012 - Diário da República n.º 79/2012, Série I de 2012-04-20](https://diariodarepublica.pt/dr/detalhe/lei/16-2012-552804), em vigor a partir de 2012-05-20
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 282/2007 - Diário da República n.º 151/2007, Série I de 2007-08-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/282-2007-637385), em vigor a partir de 2007-08-08

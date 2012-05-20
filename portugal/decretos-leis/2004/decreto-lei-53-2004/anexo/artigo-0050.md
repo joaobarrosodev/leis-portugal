@@ -1,6 +1,6 @@
 ###### Artigo 50.º — Créditos sob condição
 
-1 - Para efeitos deste Código consideram-se créditos sob condição suspensiva e resolutiva, respectivamente, aqueles cuja constituição ou subsistência se encontrem sujeitos à verificação ou à não verificação de um acontecimento futuro e incerto tanto por força da lei como de negócio jurídico.
+1 - Para efeitos deste Código consideram-se créditos sob condição suspensiva e resolutiva, respetivamente, aqueles cuja constituição ou subsistência se encontrem sujeitos à verificação ou à não verificação de um acontecimento futuro e incerto, por força da lei, de decisão judicial ou de negócio jurídico.
 
 2 - São havidos, designadamente, como créditos sob condição suspensiva:
 
@@ -9,3 +9,5 @@ a) Os resultantes da recusa de execução ou denúncia antecipada, por parte do 
 b) Os créditos que não possam ser exercidos contra o insolvente sem prévia excussão do património de outrem, enquanto não se verificar tal excussão;
 
 c) Os créditos sobre a insolvência pelos quais o insolvente não responda pessoalmente, enquanto a dívida não for exigível.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 16/2012 - Diário da República n.º 79/2012, Série I de 2012-04-20](https://diariodarepublica.pt/dr/detalhe/lei/16-2012-552804), em vigor a partir de 2012-05-20

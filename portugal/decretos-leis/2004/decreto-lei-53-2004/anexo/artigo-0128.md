@@ -12,6 +12,8 @@ d) A existência de eventuais garantias pessoais, com identificação dos garant
 
 e) A taxa de juros moratórios aplicável.
 
-2 - O requerimento é endereçado ao administrador da insolvência e apresentado no seu domicílio profissional ou para aí remetido por via postal registada, devendo o administrador, respectivamente, assinar no acto de entrega, ou enviar ao credor no prazo de três dias, comprovativo do recebimento.
+2 - O requerimento é endereçado ao administrador da insolvência e apresentado no seu domicílio profissional ou para aí remetido, por correio eletrónico ou por via postal registada, devendo o administrador, respetivamente, assinar no ato de entrega, ou enviar ao credor no prazo de três dias da receção, comprovativo do recebimento, sendo o envio efetuado pela forma utilizada na reclamação.
 
 3 - A verificação tem por objecto todos os créditos sobre a insolvência, qualquer que seja a sua natureza e fundamento, e mesmo o credor que tenha o seu crédito reconhecido por decisão definitiva não está dispensado de o reclamar no processo de insolvência, se nele quiser obter pagamento.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 16/2012 - Diário da República n.º 79/2012, Série I de 2012-04-20](https://diariodarepublica.pt/dr/detalhe/lei/16-2012-552804), em vigor a partir de 2012-05-20
