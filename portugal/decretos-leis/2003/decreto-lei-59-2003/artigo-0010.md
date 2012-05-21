@@ -10,7 +10,7 @@ b) Emitir parecer sobre os relatórios dos processos de licenciamento e das insp
 
 c) Emitir parecer sobre o destino a dar aos animais pertencentes a parques zoológicos que sejam parcial ou totalmente encerrados ao abrigo da legislação em vigor.
 
-3 - Os membros da CEAPZ, presidida pelo director-geral de Veterinária com a faculdade de subdelegação e voto de qualidade, são nomeados por despacho do Ministro da Agricultura, Desenvolvimento Rural e Pescas, por um prazo de três anos, renovável por igual período, devendo ser especialistas de reconhecido mérito e representantes das seguintes entidades e áreas de intervenção:
+3 - Os membros da CEAPZ, presidida pelo diretor-geral de Alimentação e Veterinária, com a faculdade de subdelegação e voto de qualidade, são nomeados por despacho do membro do Governo responsável pela área da agricultura, por um prazo de três anos, renovável por igual período, devendo ser especialistas de reconhecido mérito e representantes das seguintes entidades e áreas de intervenção:
 
 a) Dois representantes da DGV, um na área do bem-estar animal e outro da saúde animal;
 
@@ -41,3 +41,5 @@ l) Um representante da GNR.
 6 - A CEAPZ deverá aprovar o seu regulamento interno na primeira reunião.
 
 7 - A participação na CEAPZ não confere direito a percepção de qualquer remuneração.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 104/2012 - Diário da República n.º 95/2012, Série I de 2012-05-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2012-552047), em vigor a partir de 2012-05-21

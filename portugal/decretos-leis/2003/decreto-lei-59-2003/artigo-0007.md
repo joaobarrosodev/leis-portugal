@@ -1,35 +1,33 @@
 ###### Artigo 7.º — Registo nacional
 
-1 - A DGV procede ao registo dos parques zoológicos da seguinte forma:
+1 - A DGAV procede ao registo dos parques zoológicos da seguinte forma:
 
-a) Atribui um número nacional de identificação e registo, o qual constará obrigatoriamente da licença;
+a) Atribui um número nacional de identificação e registo, o qual consta obrigatoriamente da permissão administrativa de funcionamento;
 
 b) O número referido na alínea anterior constitui-se como marca de identificação e registo do parque zoológico;
 
 c) A marca referida na alínea anterior obedece às seguintes características:
 
-i) É alfanumérica e contém, no máximo, 11 caracteres;
+i) É alfanumérica e contém, no máximo, 11 carateres;
 
-ii) Os dois primeiros caracteres são as letras que identificam o território nacional, a saber PT, seguindo-se o 0 e o número que identifica a DRA ou Região Autónoma, a saber:
+ii) Os dois primeiros carateres são as letras que identificam o território nacional, a saber PT, seguindo-se o 0 e o número que identifica a unidade orgânica da DGAV ou a Região Autónoma, a saber:
 
-01 - Direcção Regional de Agricultura de Entre Douro e Minho;
+01 - Direção de serviços de Alimentação e Veterinária do Norte;
 
-02 - Direcção Regional de Agricultura de Trás-os-Montes;
+02 - Direção de serviços de Alimentação e Veterinária do Centro;
 
-03 - Direcção Regional de Agricultura da Beira Litoral;
+03 - Direção de serviços de Alimentação e Veterinária de Lisboa e Vale do Tejo;
 
-04 - Direcção Regional de Agricultura da Beira Interior;
+04 - Direção de serviços de Alimentação e Veterinária do Alentejo;
 
-05 - Direcção Regional de Agricultura do Ribatejo e Oeste;
+05 - Direção de serviços de Alimentação e Veterinária do Algarve;
 
-06 - Direcção Regional de Agricultura do Alentejo;
+06 - Região Autónoma da Madeira;
 
-07 - Direcção Regional de Agricultura do Algarve;
+07 - Região Autónoma dos Açores;
 
-08 - Região Autónoma da Madeira;
+acrescendo a matrícula do parque zoológico formada por três algarismos seguidos da letra 'Z' (Jardim Zoológico) ou 'ZAQ' (Oceanários, Parques Zoológicos Aquáticos), 'ZR' (Reservas), 'ZV' (Viveiros), 'ZS' (Zoossafáris) e 'ZO' (outros parques zoológicos).
 
-09 - Região Autónoma dos Açores;
+2 - A DGAV mantém a nível nacional um registo dos parques zoológicos, o qual deve ser comunicado ao ICNF, I. P.
 
-acrescendo a matrícula do parque zoológico formada por três algarismos seguidos da letra «Z» (Jardim Zoológico) ou «ZAQ» (Oceanários, Parques Zoológicos Aquáticos), «ZR» (Reservas), «ZV» (Viveiros), «ZS» (Zoossafáris) e «ZO» (outros parques zoológicos).
-
-2 - A DGV mantém a nível nacional um registo dos parques zoológicos, o qual deve ser comunicado ao ICN e às DRA.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 104/2012 - Diário da República n.º 95/2012, Série I de 2012-05-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2012-552047), em vigor a partir de 2012-05-21

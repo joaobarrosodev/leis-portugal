@@ -1,13 +1,5 @@
-###### Artigo 25.º — Cancelamento ou suspensão de licenças
+###### Artigo 25.º — Cooperação administrativa
 
-1 - O director-geral de Veterinária pode cancelar ou suspender a licença de funcionamento dos parques zoológicos, sob pareceres vinculativos do ICN e da DGF, determinando o destino dos animais ali existentes, nas seguintes situações:
+As autoridades competentes nos termos do presente diploma participam na cooperação administrativa no âmbito dos procedimentos relativos a prestadores provenientes de outro Estado membro, nos termos do capítulo vi do Decreto-Lei n.º 92/2010, de 26 de julho, e do n.º 2 do artigo 51.º da Lei n.º 9/2009, de 4 de março, nomeadamente através do Sistema de Informação do Mercado Interno.
 
-a) Sempre que deixem de estar reunidas as condições existentes aquando da concessão da licença de funcionamento;
-
-b) Quando não estejam garantidas as condições de bem-estar dos animais nele existentes e impostas pelo presente diploma;
-
-c) Quando não estejam asseguradas as condições de segurança e de tranquilidade para as pessoas ou para outros animais.
-
-2 - Compete às DRA e às câmaras municipais, sob a responsabilidade do médico veterinário municipal, executar as determinações da DGV para dar cumprimento às medidas referidas no número anterior, podendo requerer colaboração a todas as autoridades ou entidades para tal expressamente solicitadas, com especial referência aos ICN, DGF, GNR, PSP, PM, corporações de bombeiros e organizações não governamentais de protecção e ou conservação animal legalmente constituídas.
-
-3 - Sempre que um parque zoológico, ou parte deste, seja encerrado, a DGV, o ICN e as DRA devem assegurar que os animais que ali se encontrem sejam cuidados, transferidos ou eutanasiados em condições adequadas e de acordo com as disposições constantes do presente diploma.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 104/2012 - Diário da República n.º 95/2012, Série I de 2012-05-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2012-552047), em vigor a partir de 2012-05-21

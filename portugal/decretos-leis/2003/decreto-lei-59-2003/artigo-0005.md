@@ -1,39 +1,55 @@
-###### Artigo 5.º — Licenças
+###### Artigo 5.º — Permissão administrativa de funcionamento
 
-1 - Os parques zoológicos devem assegurar todas as condições previstas neste diploma e seu anexo, que dele faz parte integrante, sem as quais não podem ser licenciados.
+1 - O exercício de atividade dos parques zoológicos depende de autorização, ficando sujeito ao procedimento de permissão administrativa.
 
-2 - Os parques zoológicos carecem de licença de funcionamento que deve ser emitida antes da sua abertura ao público pelo director-geral de Veterinária, sob parecer vinculativo do ICN e da DGF, quando aplicável, da DRA e da câmara municipal da área de localização do mesmo.
+2 - Os parques zoológicos devem apresentar à DGAV um pedido de permissão administrativa de funcionamento, o qual deve conter os seguintes elementos:
 
-3 - Para efeito da atribuição da licença de funcionamento referida no n.º 2, o interessado deve apresentar um requerimento na DRA da área de localização do qual conste a identificação do director, o tipo de parque zoológico em causa, as espécies animais a alojar e número de espécimes com menção da sua origem, a indicação do médico veterinário responsável e do responsável técnico, bem como o número de pessoas responsáveis pelo maneio dos animais.
+a) O nome ou a denominação social do requerente;
 
-4 - Com o requerimento devem ser entregues os seguintes documentos, quando aplicável:
+b) A localização do parque zoológico e a sua designação comercial;
 
-a) Planta de localização e licença de construção emitidas pela câmara municipal da área de localização do parque zoológico;
+c) O número de identificação fiscal ou de pessoa coletiva do requerente;
 
-b) Planta geral do parque zoológico, nomeadamente a dos alojamentos e restantes instalações de apoio, incluindo as de diversão do público;
+d) O número de animais a deter, respetivas espécies, raças e sexos;
 
-c) Planta da rede eléctrica, da rede de águas e da rede de esgotos do parque zoológico;
+e) A identificação do médico veterinário responsável pelo parque zoológico.
 
-d) Memória descritiva, da qual devem constar obrigatoriamente a localização e o tipo de equipamentos destinados às instalações de diversão do público;
+3 - O pedido de permissão administrativa de funcionamento é acompanhado dos seguintes elementos:
 
-e) Parecer do médico veterinário municipal em folha timbrada da respectiva edilidade com selo branco sobre a sua assinatura;
+a) Declaração de responsabilidade, subscrita pelo titular do parque zoológico, da qual conste referência:
 
-f) Parecer do ICN relativo à legalidade das espécies e ao programa científico e pedagógico;
+i) À existência de autorização de utilização, concedida pela câmara municipal da área de localização do parque zoológico, ainda que mediante deferimento tácito;
 
-g) Cortes e alçados dos alojamentos;
+ii) Ao cumprimento da legislação vigente aplicável às várias espécies a alojar; e
 
-h) Declaração de aceitação do médico veterinário responsável e do responsável técnico;
+iii) À titularidade de alvará de detenção de espécies cinegéticas, quando exigível, emitido pelo ICNF, I. P.;
 
-i) Parecer da DGF, caso o parque zoológico possua espécies cinegéticas;
+b) Planta geral do parque zoológico, nomeadamente a dos alojamentos, da quarentena e das restantes instalações de apoio, incluindo as instalações de diversão do público;
 
-j) Registo criminal do director do parque zoológico.
+c) Planta da rede elétrica, da rede de águas e da rede de esgotos do parque zoológico;
 
-5 - Após análise dos documentos referidos no número anterior e efectuada a inspecção do parque zoológico, a DRA emite o seu parecer no prazo máximo de 30 dias e envia o processo à DGV, para decisão, que a deverá notificar, em igual prazo, ao ICN, à respectiva DRA e à câmara municipal, ao requerente e à DGF, sempre que aplicável.
+d) Memória descritiva, da qual constam as regras de maneio a implementar nas diferentes áreas do parque zoológico, bem como a localização e o tipo de equipamentos destinados às instalações de diversão do público;
 
-6 - A licença referida no n.º 2 é emitida no prazo máximo de 90 dias.
+e) Listagem das espécies previstas para o parque zoológico e o número de espécimes, com indicação das respetivas autorizações;
 
-7 - As licenças têm a validade de seis anos a contar da data de emissão.
+f) Programa sanitário e de bem-estar animal;
 
-8 - A licença deve ser colocada à entrada do parque zoológico, num local bem visível ao público.
+g) Programa nutricional;
 
-9 - Em requerimento dos interessados à DGV poderão ser dispensados os documentos referidos nas alíneas a) e b) do n.º 4, quando a impossibilidade da sua apresentação for devidamente justificada.
+h) Programa pedagógico e projeto de atividades científicas, de acordo com o disposto nos artigos 20.º e 23.º do anexo ao presente diploma, quando aplicável;
+
+i) Declaração de aceitação do médico veterinário responsável.
+
+4 - O pedido de permissão administrativa de funcionamento é efetuado preferencialmente por via eletrónica, através do balcão único eletrónico dos serviços a que se refere o artigo 6.º do Decreto-Lei n.º 92/2010, de 26 de julho.
+
+5 - Os parques zoológicos com coleções constituídas por menos de 150 espécimes, pertencentes a espécies não ameaçadas de extinção e não perigosas, estão dispensados da apresentação do projeto de atividades científicas a que se refere o artigo 23.º do anexo ao presente diploma.
+
+6 - (Revogado.)
+
+7 - (Revogado.)
+
+8 - (Revogado.)
+
+9 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 104/2012 - Diário da República n.º 95/2012, Série I de 2012-05-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2012-552047), em vigor a partir de 2012-05-21

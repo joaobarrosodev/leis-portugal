@@ -20,7 +20,7 @@ h) Enriquecimento ambiental o conjunto de técnicas de maneio e concepção dos 
 
 i) Director qualquer pessoa singular responsável pela gestão de um parque zoológico;
 
-j) Pessoa competente qualquer pessoa singular com formação ou experiência reconhecida pela Direcção-Geral de Veterinária (DGV) para assegurar os cuidados de maneio de uma ou mais espécies ou espécimes animais em cativeiro, bem como pela detenção para efeitos de alojamento, reprodução, manutenção ou exibição, com ou sem fins comerciais, de animais;
+j) (Revogada.)
 
 l) Perito qualquer pessoa singular com conhecimentos e adequada experiência, de pelo menos cinco anos, na gestão e maneio profissional de animais em cativeiro;
 
@@ -32,4 +32,6 @@ o) Centro de recolha qualquer alojamento destinado a albergar temporariamente an
 
 p) Marca de identificação e registo de parque zoológico o conjunto de dígitos que permite individualizar o parque zoológico no território nacional e na respectiva direcção regional de agricultura;
 
-q) Autoridade competente a DGV, enquanto autoridade veterinária nacional, o Instituto da Conservação da Natureza (ICN), enquanto autoridade CITES (Convenção sobre o Comércio Internacional das Espécies da Fauna e da Flora Ameaçada de Extinção) responsável pela conservação da fauna selvagem autóctone, a Direcção-Geral das Florestas (DGF), enquanto autoridade de gestão dos recursos cinegéticos, direcções regionais do ambiente e do ordenamento do território (DRAOT), enquanto autoridades fiscalizadoras do ambiente, as direcções regionais de agricultura (DRA), enquanto autoridades veterinárias regionais, os médicos veterinários municipais, enquanto autoridades veterinárias concelhias, a Guarda Nacional Republicana (GNR), a Polícia de Segurança Pública (PSP) e a Polícia Municipal (PM), enquanto autoridades policiais.
+q) Autoridade competente a Direção-Geral de Alimentação e Veterinária (DGAV), enquanto autoridade veterinária nacional e regional, o Instituto da Conservação da Natureza e das Florestas, I. P.(ICNF, I. P.), enquanto autoridade CITES (Convenção sobre o Comércio Internacional das Espécies da Fauna e da Flora Ameaçada de Extinção) responsável pela conservação da fauna selvagem autóctone e autoridade de gestão dos recursos cinegéticos, as comissões de coordenação e desenvolvimento regional (CCDR), enquanto autoridades fiscalizadoras do ambiente, os médicos veterinários municipais, enquanto autoridades veterinárias concelhias, a Guarda Nacional Republicana (GNR), a Polícia de Segurança Pública (PSP) e a Polícia Municipal (PM), enquanto autoridades policiais.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 104/2012 - Diário da República n.º 95/2012, Série I de 2012-05-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2012-552047), em vigor a partir de 2012-05-21

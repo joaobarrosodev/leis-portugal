@@ -14,7 +14,23 @@
 
 [Artigo 4.º — Princípios básicos para o bem-estar dos animais e conservação das espécies](artigo-0004.md)
 
-[Artigo 5.º — Licenças](artigo-0005.md)
+[Artigo 5.º — Permissão administrativa de funcionamento](artigo-0005.md)
+
+[Artigo 5.º-A — Instrução do processo de permissão administrativa](artigo-0005-a.md)
+
+[Artigo 5.º-B — Decisão](artigo-0005-b.md)
+
+[Artigo 5.º-C — Divulgação dos alojamentos](artigo-0005-c.md)
+
+[Artigo 5.º-D — Alteração de funcionamento dos parques zoológicos](artigo-0005-d.md)
+
+[Artigo 5.º-E — Suspensão de atividade e encerramento dos parques zoológicos](artigo-0005-e.md)
+
+[Artigo 5.º-F — Permissão de reabertura após suspensão da atividade](artigo-0005-f.md)
+
+[Artigo 5.º-G — Divulgação de alteração ou de revogação da permissão de funcionamento](artigo-0005-g.md)
+
+[Artigo 5.º-H — Reconhecimento mútuo](artigo-0005-h.md)
 
 [Artigo 6.º — Renovação de licença](artigo-0006.md)
 
@@ -34,7 +50,7 @@
 
 [Artigo 14.º — Exames médico-veterinários, laboratoriais e outros](artigo-0014.md)
 
-[Artigo 15.º — Competências da DGV e das DRA](artigo-0015.md)
+[Artigo 15.º — Competências da DGAV](artigo-0015.md)
 
 [Artigo 16.º — Aquisição, venda, troca, cedência ou doações de animais](artigo-0016.md)
 
@@ -60,9 +76,11 @@
 
 [Artigo 24.º — Afectação do produto das coimas](artigo-0024.md)
 
-### Capítulo IV — Disposições especiais
+### Capítulo IV — Cooperação administrativa
 
-[Artigo 25.º — Cancelamento ou suspensão de licenças](artigo-0025.md)
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 104/2012 - Diário da República n.º 95/2012, Série I de 2012-05-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2012-552047), em vigor a partir de 2012-05-21
+
+[Artigo 25.º — Cooperação administrativa](artigo-0025.md)
 
 ### Capítulo V — Taxas
 
@@ -75,6 +93,8 @@
 [Artigo 28.º — Regiões Autónomas](artigo-0028.md)
 
 [Artigo 29.º — Vigência](artigo-0029.md)
+
+## Anexo
 
 ### Capítulo I — Cuidados com os animais
 

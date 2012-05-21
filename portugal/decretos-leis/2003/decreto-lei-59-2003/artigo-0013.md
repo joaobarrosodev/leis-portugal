@@ -2,4 +2,6 @@
 
 1 - O director do parque zoológico, sob pareceres vinculativos do responsável técnico e do médico veterinário responsável, pode determinar a captura e ou o abate compulsivo de animais em parques zoológicos, por métodos que não causem dor ou sofrimento desnecessários ao animal, sempre que tal seja indispensável, em especial por razões de segurança, de saúde pública ou de saúde animal.
 
-2 - O director do parque zoológico, para a execução das medidas previstas neste artigo, pode solicitar colaboração a todas as autoridades ou entidades, em especial das câmaras municipais, DRA, DGF, ICN, GNR, PSP, PM e corporações de bombeiros.
+2 - O diretor do parque zoológico, para a execução das medidas previstas neste artigo, pode solicitar colaboração a todas as autoridades ou entidades, em especial das câmaras municipais, DGAV, ICNF, I. P., GNR, PSP, PM e corporações de bombeiros.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 104/2012 - Diário da República n.º 95/2012, Série I de 2012-05-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2012-552047), em vigor a partir de 2012-05-21

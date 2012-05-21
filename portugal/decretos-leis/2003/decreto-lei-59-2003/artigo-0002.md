@@ -6,8 +6,10 @@
 
 a) Os centros de recuperação, de recolha, as reservas e os viveiros de fauna cinegética relativamente às acções pedagógicas e científicas a que se refere o capítulo IV do anexo ao presente diploma, desde que não estejam abertos ao público;
 
-b) Os parques zoológicos com colecções constituídas por menos de 150 espécimes, pertencentes a espécies não ameaçadas de extinção e não perigosas, relativamente às actividades científicas, a que se refere o capítulo IV do anexo ao presente diploma;
+b) (Revogada.)
 
 c) Os alojamentos onde decorram, exclusivamente, actividades de caça.
 
 3 - Excluem-se do âmbito de aplicação deste diploma os animais abrangidos pelas disposições do Decreto-Lei n.º 276/2001, de 17 de Outubro, nomeadamente as exposições itinerantes, os circos e as lojas de animais.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 104/2012 - Diário da República n.º 95/2012, Série I de 2012-05-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2012-552047), em vigor a partir de 2012-05-21
