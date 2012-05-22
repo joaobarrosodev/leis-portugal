@@ -4,8 +4,10 @@
 
 2 - Sempre que ocorrer a situação referida no número anterior, o Governo deve informar a Assembleia da República e solicitar-lhe parecer, enviando, em tempo útil, informação que contenha um resumo do projecto ou proposta, uma análise das suas implicações e a posição que o Governo pretende adoptar, se já estiver definida.
 
-3 - O parecer é preparado pela Comissão de Assuntos Europeus, em articulação com as comissões especializadas em razão da matéria.
+3 - O parecer é preparado pela Comissão de Assuntos Europeus, em articulação com as comissões parlamentares competentes em razão da matéria.
 
-4 - Uma vez aprovado na Comissão, o parecer é submetido a plenário, para efeitos de discussão e votação, excepto em caso de fundamentada urgência, circunstância em que é suficiente a deliberação da Comissão.
+4 - O parecer é submetido a Plenário, para efeitos de discussão e votação, sob a forma de projeto de resolução.
 
-5 - Em qualquer fase subsequente do processo de decisão dos órgãos da União Europeia, a Assembleia pode, por iniciativa própria ou mediante iniciativa do Governo, elaborar e votar novos pareceres.
+5 - Em qualquer fase subsequente do processo de decisão dos órgãos da União Europeia, a Assembleia pode, por iniciativa própria ou mediante iniciativa do Governo, elaborar e votar novos pareceres ou atualizar aquele que tiver sido aprovado.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 21/2012 - Diário da República n.º 96/2012, Série I de 2012-05-17](https://diariodarepublica.pt/dr/detalhe/lei/21-2012-551986), em vigor a partir de 2012-05-22

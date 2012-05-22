@@ -2,28 +2,48 @@
 
 1 - O Governo deve manter informada, em tempo útil, a Assembleia da República sobre os assuntos e posições a debater nas instituições europeias, bem como sobre as propostas em discussão e as negociações em curso, enviando, logo que sejam apresentados ou submetidos ao Conselho, toda a documentação relevante, designadamente:
 
-a) Projectos de acordos ou tratados a concluir pelas Comunidades Europeias, pela União Europeia ou entre Estados membros no contexto da União Europeia, sem prejuízo das regras de reserva ou confidencialidade que vigorem para o processo negocial;
+a) Projetos de acordos ou tratados a concluir pela União Europeia ou entre Estados membros no contexto da União Europeia, sem prejuízo das regras de reserva ou confidencialidade que vigorem para o processo negocial;
 
-b) Propostas de actos vinculativos e não vinculativos a adoptar pelas instituições da União Europeia, com excepção dos actos de gestão corrente;
+b) Informação sobre os assuntos e posições a debater nas instituições europeias, bem como sobre as propostas em discussão e as negociações em curso;
 
-c) Projectos de actos de direito complementar, nomeadamente de decisões de representantes dos governos dos Estados membros reunidos em Conselho;
+c) Posição que assumiu ou que pretende assumir a propósito de um projeto de ato legislativo de que a Assembleia da República tenha tomado conhecimento nos termos do Protocolo Relativo ao Papel dos Parlamentos Nacionais na União Europeia anexo aos tratados que regem a União Europeia, quando solicitado por esta.
 
-d) A estratégia política anual e o programa legislativo e de trabalho da Comissão Europeia, assim como qualquer outro instrumento de programação legislativa;
+d) (Revogado.)
 
-e) Resoluções legislativas sobre posições comuns do Conselho;
+e) (Revogado.)
 
-f) Autorizações concedidas ao Conselho para deliberar por maioria qualificada, nos casos em que as deliberações sejam tomadas, em regra, por unanimidade;
+f) (Revogado.)
 
-g) Ordens do dia e resultados das sessões do Conselho, incluindo as actas das sessões em que este delibere sobre propostas legislativas;
+g) (Revogado.)
 
-h) Relatórios sobre a aplicação do princípio da subsidiariedade;
+h) (Revogado.)
 
-i) Documentos de consulta;
+i) (Revogado.)
 
-j) Documentos referentes às grandes linhas de orientação económica e social, bem como orientações sectoriais;
+j) (Revogado.)
 
-l) Relatório anual do Tribunal de Contas Europeu.
+l) (Revogado.)
 
-2 - Os deputados à Assembleia da República podem requerer a documentação comunitária disponível sobre o desenvolvimento das propostas referidas no número anterior.
+2 - Nos termos do Protocolo Relativo ao Papel dos Parlamentos Nacionais na União Europeia anexo aos tratados que regem a União Europeia, a Assembleia da República recebe, designadamente:
 
-3 - O Governo apresenta à Assembleia da República, no 1.º trimestre de cada ano, um relatório que permita o acompanhamento da participação de Portugal no processo de construção da União Europeia, devendo aquele relatório informar, nomeadamente, sobre as deliberações com maior impacte para Portugal tomadas no ano anterior pelas instituições europeias e as medidas postas em prática pelo Governo em resultado dessas deliberações.
+a) Propostas de atos legislativos e não legislativos a adotar pelas instituições da União Europeia;
+
+b) Análise anual de crescimento e programa de trabalho da Comissão Europeia, assim como qualquer outro instrumento de programação legislativa ou de estratégia política;
+
+c) Iniciativas tomadas pelo Conselho Europeu para autorizar o Conselho a deliberar por maioria qualificada, nos casos em que os tratados que regem a União Europeia determinem que a deliberação seja tomada por unanimidade;
+
+d) Iniciativas tomadas pelo Conselho Europeu para autorizar o Conselho a adotar atos legislativos de acordo com o processo legislativo ordinário, quando os tratados que regem a União Europeia determinem que o Conselho adote esses atos de acordo com o processo legislativo especial;
+
+e) Ordens do dia e resultados das sessões do Conselho, incluindo as atas das reuniões em que este delibere sobre projetos de atos legislativos;
+
+f) Relatórios sobre a aplicação do princípio da subsidiariedade;
+
+g) Documentos de consulta;
+
+h) Relatório anual do Tribunal de Contas Europeu.
+
+3 - Os Deputados à Assembleia da República podem requerer qualquer documentação nacional ou europeia disponível que releve para o exercício das competências previstas na presente lei.
+
+4 - O Governo apresenta à Assembleia da República, no 1.º trimestre de cada ano, um relatório sucinto que permita o acompanhamento da participação de Portugal no processo de construção da União Europeia, devendo aquele relatório informar, nomeadamente, sobre as deliberações com maior impacto para Portugal tomadas no ano anterior pelas instituições europeias e as medidas postas em prática pelo Governo em resultado dessas deliberações, com particular incidência na transposição de diretivas.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 21/2012 - Diário da República n.º 96/2012, Série I de 2012-05-17](https://diariodarepublica.pt/dr/detalhe/lei/21-2012-551986), em vigor a partir de 2012-05-22
