@@ -122,6 +122,8 @@
 
 [Artigo 36.º — Participação do Banco Europeu de Investimento e do Fundo Europeu de Investimento](artigo-0036.md)
 
+[Artigo 36.º-A — Mecanismo de partilha de riscos](artigo-0036-a.md)
+
 ## CAPÍTULO II
 
 ### Conteúdo da programação
@@ -470,52 +472,54 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/1fccc0bd-2dcd-4a10-9bbc-a8945e6bdb88.0018.03/DOC_1#src.E0001)) Parecer favorável emitido em 4 de Julho de 2006 (ainda não publicado no Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/cd4249a1-d810-42e5-abff-d092794962e9.0018.03/DOC_1#src.E0001)) Parecer favorável emitido em 4 de Julho de 2006 (ainda não publicado no Jornal Oficial).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/1fccc0bd-2dcd-4a10-9bbc-a8945e6bdb88.0018.03/DOC_1#src.E0002)) JO C 255 de 14.10.2005, p. 79.
+> ([^2^](http://publications.europa.eu/resource/cellar/cd4249a1-d810-42e5-abff-d092794962e9.0018.03/DOC_1#src.E0002)) JO C 255 de 14.10.2005, p. 79.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/1fccc0bd-2dcd-4a10-9bbc-a8945e6bdb88.0018.03/DOC_1#src.E0003)) JO C 231 de 20.9.2005, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/cd4249a1-d810-42e5-abff-d092794962e9.0018.03/DOC_1#src.E0003)) JO C 231 de 20.9.2005, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/1fccc0bd-2dcd-4a10-9bbc-a8945e6bdb88.0018.03/DOC_1#src.E0004)) JO C 121 de 20.5.2005, p. 14.
+> ([^4^](http://publications.europa.eu/resource/cellar/cd4249a1-d810-42e5-abff-d092794962e9.0018.03/DOC_1#src.E0004)) JO C 121 de 20.5.2005, p. 14.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/1fccc0bd-2dcd-4a10-9bbc-a8945e6bdb88.0018.03/DOC_1#src.E0005)) JO L 277 de 21.10.2005, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/cd4249a1-d810-42e5-abff-d092794962e9.0018.03/DOC_1#src.E0005)) JO L 277 de 21.10.2005, p. 1.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/1fccc0bd-2dcd-4a10-9bbc-a8945e6bdb88.0018.03/DOC_1#src.E0006)) JO L 161 de 26.6.1999, p. 1. Regulamento com a última redacção que lhe foI dada pelo Regulamento (CE) n.º 173/2005 (JO L 29 de 2.2.2005, p. 3).
+> ([^6^](http://publications.europa.eu/resource/cellar/cd4249a1-d810-42e5-abff-d092794962e9.0018.03/DOC_1#src.E0006)) JO L 161 de 26.6.1999, p. 1. Regulamento com a última redacção que lhe foI dada pelo Regulamento (CE) n.º 173/2005 (JO L 29 de 2.2.2005, p. 3).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/1fccc0bd-2dcd-4a10-9bbc-a8945e6bdb88.0018.03/DOC_1#src.E0007)) JO L 154 de 21.6.2003, p. 1. Regulamento com a ultima redacção que lhe foI dada pelo Regulamento (CE) n.º 1888/2005 (JO L 309 de 25.11.2005, p. 1).
+> ([^7^](http://publications.europa.eu/resource/cellar/cd4249a1-d810-42e5-abff-d092794962e9.0018.03/DOC_1#src.E0007)) JO L 154 de 21.6.2003, p. 1. Regulamento com a ultima redacção que lhe foI dada pelo Regulamento (CE) n.º 1888/2005 (JO L 309 de 25.11.2005, p. 1).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/1fccc0bd-2dcd-4a10-9bbc-a8945e6bdb88.0018.03/DOC_1#src.E0008)) Ver página 82 do presente Jornal Oficial.
+> ([^8^](http://publications.europa.eu/resource/cellar/cd4249a1-d810-42e5-abff-d092794962e9.0018.03/DOC_1#src.E0008)) Ver página 82 do presente Jornal Oficial.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/1fccc0bd-2dcd-4a10-9bbc-a8945e6bdb88.0018.03/DOC_1#src.E0009)) JO C 139 de 14.6.2006, p. 1.
+> ([^9^](http://publications.europa.eu/resource/cellar/cd4249a1-d810-42e5-abff-d092794962e9.0018.03/DOC_1#src.E0009)) JO C 139 de 14.6.2006, p. 1.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/1fccc0bd-2dcd-4a10-9bbc-a8945e6bdb88.0018.03/DOC_1#src.E0010)) Ver página 1 do presente Jornal Oficial.
+> ([^10^](http://publications.europa.eu/resource/cellar/cd4249a1-d810-42e5-abff-d092794962e9.0018.03/DOC_1#src.E0010)) Ver página 1 do presente Jornal Oficial.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/1fccc0bd-2dcd-4a10-9bbc-a8945e6bdb88.0018.03/DOC_1#src.E0011)) Ver página 12 do presente Jornal Oficial.
+> ([^11^](http://publications.europa.eu/resource/cellar/cd4249a1-d810-42e5-abff-d092794962e9.0018.03/DOC_1#src.E0011)) Ver página 12 do presente Jornal Oficial.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/1fccc0bd-2dcd-4a10-9bbc-a8945e6bdb88.0018.03/DOC_1#src.E0012)) Ver página 79 do presente Jornal Oficial.
+> ([^12^](http://publications.europa.eu/resource/cellar/cd4249a1-d810-42e5-abff-d092794962e9.0018.03/DOC_1#src.E0012)) Ver página 79 do presente Jornal Oficial.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/1fccc0bd-2dcd-4a10-9bbc-a8945e6bdb88.0018.03/DOC_1#src.E0013)) JO L 184 de 17.7.1999, p. 23.
+> ([^13^](http://publications.europa.eu/resource/cellar/cd4249a1-d810-42e5-abff-d092794962e9.0018.03/DOC_1#src.E0013)) JO L 184 de 17.7.1999, p. 23.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/1fccc0bd-2dcd-4a10-9bbc-a8945e6bdb88.0018.03/DOC_1#src.E0014)) JO L 134 de 30.4.2004, p. 114.
+> ([^14^](http://publications.europa.eu/resource/cellar/cd4249a1-d810-42e5-abff-d092794962e9.0018.03/DOC_1#src.E0014)) JO L 134 de 30.4.2004, p. 114.
 
-> ([^15^](http://publications.europa.eu/resource/cellar/1fccc0bd-2dcd-4a10-9bbc-a8945e6bdb88.0018.03/DOC_1#src.E0015)) JO L 205 de 6.8.2005, p. 21.
+> ([^15^](http://publications.europa.eu/resource/cellar/cd4249a1-d810-42e5-abff-d092794962e9.0018.03/DOC_1#src.E0015)) JO L 205 de 6.8.2005, p. 21.
 
-> ([^16^](http://publications.europa.eu/resource/cellar/1fccc0bd-2dcd-4a10-9bbc-a8945e6bdb88.0018.03/DOC_1#src.E0016)) JO L 248 de 16.9.2002, p. 1.
+> ([^16^](http://publications.europa.eu/resource/cellar/cd4249a1-d810-42e5-abff-d092794962e9.0018.03/DOC_1#src.E0016)) JO L 248 de 16.9.2002, p. 1.
 
-> ([^17^](http://publications.europa.eu/resource/cellar/1fccc0bd-2dcd-4a10-9bbc-a8945e6bdb88.0018.03/DOC_1#src.E0017)) Regulamento (CE) n.º 1828/2006 da Comissão, de 8 de Dezembro de 2006, que prevê as normas de execução do Regulamento (CE) n.º 1083/2006 que estabelece disposições gerais sobre o Fundo Europeu de Desenvolvimento Regional, o Fundo Social Europeu e o Fundo de Coesão e do Regulamento (CE) n.º 1080/2006 do Parlamento Europeu e do Conselho relativo ao Fundo Europeu de Desenvolvimento Regional (JO L 371 de 27.12.2006, p. 1).
+> ([^17^](http://publications.europa.eu/resource/cellar/cd4249a1-d810-42e5-abff-d092794962e9.0018.03/DOC_1#src.E0017)) JO L 291 de 21.10.2006, p. 11.
 
-> ([^18^](http://publications.europa.eu/resource/cellar/1fccc0bd-2dcd-4a10-9bbc-a8945e6bdb88.0018.03/DOC_1#src.E0018)) JO L 118 de 12.5.2010, p. 1.
+> ([^18^](http://publications.europa.eu/resource/cellar/cd4249a1-d810-42e5-abff-d092794962e9.0018.03/DOC_1#src.E0018)) Regulamento (CE) n.º 1828/2006 da Comissão, de 8 de Dezembro de 2006, que prevê as normas de execução do Regulamento (CE) n.º 1083/2006 que estabelece disposições gerais sobre o Fundo Europeu de Desenvolvimento Regional, o Fundo Social Europeu e o Fundo de Coesão e do Regulamento (CE) n.º 1080/2006 do Parlamento Europeu e do Conselho relativo ao Fundo Europeu de Desenvolvimento Regional (JO L 371 de 27.12.2006, p. 1).
 
-> ([^19^](http://publications.europa.eu/resource/cellar/1fccc0bd-2dcd-4a10-9bbc-a8945e6bdb88.0018.03/DOC_1#src.E0019)) JO L 53 de 23.2.2002, p. 1.
+> ([^19^](http://publications.europa.eu/resource/cellar/cd4249a1-d810-42e5-abff-d092794962e9.0018.03/DOC_1#src.E0019)) JO L 118 de 12.5.2010, p. 1.
 
-> ([^20^](http://publications.europa.eu/resource/cellar/1fccc0bd-2dcd-4a10-9bbc-a8945e6bdb88.0018.03/DOC_1#src.E0020)) JO L 53 de 23.2.2002, p. 1.
+> ([^20^](http://publications.europa.eu/resource/cellar/cd4249a1-d810-42e5-abff-d092794962e9.0018.03/DOC_1#src.E0020)) JO L 53 de 23.2.2002, p. 1.
 
-> ([^21^](http://publications.europa.eu/resource/cellar/1fccc0bd-2dcd-4a10-9bbc-a8945e6bdb88.0018.03/DOC_1#src.E0021)) Previsões Económicas Europeias, Outono de 2009 (ECONOMIA EUROPEIA. N.º 10. 2009. Serviço das Publicações Oficiais das Comunidades Europeias, Luxemburgo).
+> ([^21^](http://publications.europa.eu/resource/cellar/cd4249a1-d810-42e5-abff-d092794962e9.0018.03/DOC_1#src.E0021)) JO L 53 de 23.2.2002, p. 1.
 
-> ([^22^](http://publications.europa.eu/resource/cellar/1fccc0bd-2dcd-4a10-9bbc-a8945e6bdb88.0018.03/DOC_1#src.E0022)) JO L 83 de 27.3.1999, p. 1. Regulamento alterado pelo Acto de Adesão de 2003. Nota: o título do Regulamento (CE) n.º 659/1999 foI adaptado para tomar em conta a renumeração dos artigos do Tratado que instituI a Comunidade Europeia, nos termos do artigo 12.º do Tratado de Amesterdão; originalmente, o título referia o artigo 93.º do Tratado.
+> ([^22^](http://publications.europa.eu/resource/cellar/cd4249a1-d810-42e5-abff-d092794962e9.0018.03/DOC_1#src.E0022)) Previsões Económicas Europeias, Outono de 2009 (ECONOMIA EUROPEIA. N.º 10. 2009. Serviço das Publicações Oficiais das Comunidades Europeias, Luxemburgo).
 
-> ([^23^](http://publications.europa.eu/resource/cellar/1fccc0bd-2dcd-4a10-9bbc-a8945e6bdb88.0018.03/DOC_1#src.E0023)) Regulamento (CEE) n.º 2052/88 do Conselho, de 24 de Junho de 1988, relativo às missões dos fundos com finalidade estrutural, à sua eficácia e à coordenação das suas intervenções, entre si, com as intervenções do Banco Europeu de Investimento e com as dos outros instrumentos financeiros existentes (JO L 185 de 15.7.1988, p. 9). Regulamento revogado pelo Regulamento (CE) n.º 1260/1999.
+> ([^23^](http://publications.europa.eu/resource/cellar/cd4249a1-d810-42e5-abff-d092794962e9.0018.03/DOC_1#src.E0023)) JO L 83 de 27.3.1999, p. 1. Regulamento alterado pelo Acto de Adesão de 2003. Nota: o título do Regulamento (CE) n.º 659/1999 foI adaptado para tomar em conta a renumeração dos artigos do Tratado que instituI a Comunidade Europeia, nos termos do artigo 12.º do Tratado de Amesterdão; originalmente, o título referia o artigo 93.º do Tratado.
 
-> ([^24^](http://publications.europa.eu/resource/cellar/1fccc0bd-2dcd-4a10-9bbc-a8945e6bdb88.0018.03/DOC_1#src.E0024)) Regulamento (CEE) n.º 4253/88 do Conselho, de 19 de Dezembro de 1988, que estabelece as disposições de aplicação do Regulamento (CEE) n.º 2052/88 no que respeita à coordenação entre as intervenções dos diferentes fundos estruturais, por um lado, e entre estas e as do Banco Europeu de Investimento e dos outros instrumentos financeiros existentes, por outro (JO L 374 de 31.12.1988, p. 1). Regulamento revogado pelo Regulamento (CE) n.º 1260/1999.
+> ([^24^](http://publications.europa.eu/resource/cellar/cd4249a1-d810-42e5-abff-d092794962e9.0018.03/DOC_1#src.E0024)) Regulamento (CEE) n.º 2052/88 do Conselho, de 24 de Junho de 1988, relativo às missões dos fundos com finalidade estrutural, à sua eficácia e à coordenação das suas intervenções, entre si, com as intervenções do Banco Europeu de Investimento e com as dos outros instrumentos financeiros existentes (JO L 185 de 15.7.1988, p. 9). Regulamento revogado pelo Regulamento (CE) n.º 1260/1999.
 
-> ([^25^](http://publications.europa.eu/resource/cellar/1fccc0bd-2dcd-4a10-9bbc-a8945e6bdb88.0018.03/DOC_1#src.E0025)) Regulamento (CE) n.º 1164/94 do Conselho, de 16 de Maio de 1994, que instituI o Fundo de Coesão (JO L 130 de 25.5.1994, p. 1). Regulamento com a última redacção que lhe foI dada pelo Acto de Adesão de 2003.
+> ([^25^](http://publications.europa.eu/resource/cellar/cd4249a1-d810-42e5-abff-d092794962e9.0018.03/DOC_1#src.E0025)) Regulamento (CEE) n.º 4253/88 do Conselho, de 19 de Dezembro de 1988, que estabelece as disposições de aplicação do Regulamento (CEE) n.º 2052/88 no que respeita à coordenação entre as intervenções dos diferentes fundos estruturais, por um lado, e entre estas e as do Banco Europeu de Investimento e dos outros instrumentos financeiros existentes, por outro (JO L 374 de 31.12.1988, p. 1). Regulamento revogado pelo Regulamento (CE) n.º 1260/1999.
+
+> ([^26^](http://publications.europa.eu/resource/cellar/cd4249a1-d810-42e5-abff-d092794962e9.0018.03/DOC_1#src.E0026)) Regulamento (CE) n.º 1164/94 do Conselho, de 16 de Maio de 1994, que instituI o Fundo de Coesão (JO L 130 de 25.5.1994, p. 1). Regulamento com a última redacção que lhe foI dada pelo Acto de Adesão de 2003.

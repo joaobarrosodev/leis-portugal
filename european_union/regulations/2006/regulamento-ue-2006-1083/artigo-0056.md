@@ -16,7 +16,7 @@ c) No caso das contribuições em espécie, o co-financiamento pelos fundos não
 
 3. As despesas só são elegíveis para uma participação dos fundos se tiverem sido efectuadas para a realização de operações decididas pela autoridade de gestão do programa operacional em causa, ou sob a sua responsabilidade, em conformidade com os critérios fixados pelo comité de acompanhamento.
 
-Caso uma nova categoria de despesa constante do Quadro 1 da Parte A do anexo II do Regulamento (CE) n.º 1828/2006 da Comissão ([^17^](http://publications.europa.eu/resource/cellar/1fccc0bd-2dcd-4a10-9bbc-a8945e6bdb88.0018.03/DOC_1#E0017)) seja acrescentada no momento da revisão de um programa operacional ao abrigo do artigo 33.º do presente regulamento, todas as despesas abrangidas por essa categoria são elegíveis a partir da data da apresentação à Comissão do pedido de revisão do programa operacional.
+Caso uma nova categoria de despesa constante do Quadro 1 da Parte A do anexo II do Regulamento (CE) n.º 1828/2006 da Comissão ([^18^](http://publications.europa.eu/resource/cellar/cd4249a1-d810-42e5-abff-d092794962e9.0018.03/DOC_1#E0018)) seja acrescentada no momento da revisão de um programa operacional ao abrigo do artigo 33.º do presente regulamento, todas as despesas abrangidas por essa categoria são elegíveis a partir da data da apresentação à Comissão do pedido de revisão do programa operacional.
 
 4. As regras relativas à elegibilidade das despesas são fixadas a nível nacional, sem prejuízo das excepções previstas nos regulamentos específicos para cada fundo. As referidas regras abrangem a totalidade das despesas públicas declaradas a título do programa operacional.
 
