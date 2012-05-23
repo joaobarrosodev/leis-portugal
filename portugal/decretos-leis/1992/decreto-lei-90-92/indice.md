@@ -26,9 +26,9 @@
 
 [Artigo 12.º — Secretário-geral](artigo-0012.md)
 
-[Artigo 13.º — Serviços](artigo-0013.md)
+[Artigo 13.º — Serviços de apoio técnico e administrativo](artigo-0013.md)
 
-[Artigo 14.º — Pessoal](artigo-0014.md)
+[Artigo 14.º — Gabinete do presidente](artigo-0014.md)
 
 [Artigo 15.º — Prestação de funções no CES](artigo-0015.md)
 
