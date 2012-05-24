@@ -1,24 +1,16 @@
 ###### Artigo 15.º — Restrições à prática balnear
 
-1 - Não é permitida a prática balnear nas águas:
+1 - Não é permitida a prática balnear nas águas relativamente às quais o delegado de saúde regional interdite, no âmbito da competência própria e por razões de saúde pública, a sua utilização para aquele fim.
 
-a) Que não tenham sido identificadas como águas balneares de acordo com o artigo 4.º;
+2 - Compete à APA, I. P., o desaconselhamento temporário da prática balnear devido à ocorrência ou previsão de episódios de contaminação.
 
-b) Relativamente às quais o INAG, I. P., tenha desaconselhado permanentemente a prática balnear;
-
-c) Relativamente às quais o delegado de saúde regional interdite, no âmbito de competência própria, a prática balnear por razões de saúde pública;
-
-d) Relativamente às quais a ARH tenha desaconselhado temporariamente a prática balnear devido à ocorrência ou previsão de episódios de contaminação.
-
-2 - Compete à ARH o desaconselhamento temporário da prática balnear e ao delegado de saúde regional a interdição temporária da prática balnear.
-
-3 - O INAG, I. P., pode desaconselhar permanentemente a prática balnear quando a água balnear tenha obtido uma classificação anual de:
+3 - A APA, I. P., pode desaconselhar permanentemente a prática balnear quando a água balnear tenha obtido uma classificação anual de:
 
 a) «Má», nos termos dos n.os 5 e 6;
 
-b) «Aceitável», nos termos do n.º 7, excepto se, cumulativamente:
+b) «Aceitável», nos termos do n.º 7, exceto se, cumulativamente:
 
-i) Não se apresentarem situações de risco para a saúde dos utilizadores;
+i) Não se apresentarem situações de risco para os utilizadores;
 
 ii) Se para a água tenha sido identificado um uso balnear em instrumento de gestão territorial; e
 
@@ -26,12 +18,14 @@ iii) Se for aplicado um programa de medidas de melhoria da sua qualidade por par
 
 4 - O desaconselhamento permanentemente da prática balnear abrange uma época balnear completa.
 
-5 - A água balnear classificada como «má» durante cinco anos consecutivos é obrigatoriamente objecto de desaconselhamento permanente da prática balnear por parte do INAG, I. P.
+5 - A água balnear classificada como «má» durante cinco anos consecutivos é obrigatoriamente objeto de desaconselhamento permanente da prática balnear por parte da APA, I. P.
 
-6 - Pode ainda ser objecto de desaconselhamento permanente da prática balnear, antes do final do período de cinco anos referido no número anterior, a água balnear classificada como «má» cuja obtenção de uma qualidade «aceitável» seja considerada pelo INAG, I. P., ouvida a ARH, o delegado de saúde regional, as autarquias locais e as entidades responsáveis por descargas no meio hídrico e no solo, como inviável ou como implicando despesas desproporcionadas na implementação das medidas de gestão adequadas.
+6 - Pode ainda ser objeto de desaconselhamento permanente da prática balnear, antes do final do período de cinco anos referido no número anterior, a água balnear classificada como «má» cuja obtenção de uma qualidade «aceitável» seja considerada pela APA, I. P., ouvido o delegado de saúde regional, as autarquias locais e as entidades responsáveis por descargas no meio hídrico e no solo, como inviável ou como implicando despesas desproporcionadas na implementação das medidas de gestão adequadas.
 
-7 - A água balnear classificada como «aceitável» pode ser objecto de desaconselhamento permanente da prática balnear por parte do INAG, I. P., ouvida a ARH, o delegado de saúde regional, as autarquias locais e as entidades responsáveis por descargas no meio hídrico e no solo, tendo em conta os riscos e perigos potenciais revelados pelo seu perfil ou pela análise da sua qualidade e a probabilidade de ocorrência de episódios de poluição ou de situações anormais.
+7 - A água balnear classificada como «aceitável» pode ser objeto de desaconselhamento permanente da prática balnear por parte da APA, I. P., ouvido o delegado de saúde regional, as autarquias locais e as entidades responsáveis por descargas no meio hídrico e no solo, tendo em conta os riscos e perigos potenciais revelados pelo seu perfil ou pela análise da sua qualidade e a probabilidade de ocorrência de episódios de poluição ou de situações anormais.
 
-8 - O programa de medidas de melhoria da qualidade referido na subalínea iii) da alínea b) do n.º 3 deve ser submetido à apreciação prévia da ARH.
+8 - O programa de medidas de melhoria da qualidade referido na subalínea iii) da alínea b) do n.º 3 deve ser submetido à apreciação prévia da APA, I. P.
 
-9 - O INAG, I. P., a ARH, a Autoridade Marítima, o SEPNA, a administração portuária, o delegado de saúde regional e as autarquias locais trocam informação permanentemente actualizada sobre qualquer desaconselhamento ou interdição que ocorra na área sob sua jurisdição.
+9 - A APA, I. P., a Autoridade Marítima, o SEPNA, a administração portuária, o delegado de saúde regional e as autarquias locais trocam informação permanentemente atualizada sobre qualquer desaconselhamento ou interdição que ocorra na área sob sua jurisdição.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 113/2012 - Diário da República n.º 100/2012, Série I de 2012-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2012-177865), em vigor a partir de 2012-05-24

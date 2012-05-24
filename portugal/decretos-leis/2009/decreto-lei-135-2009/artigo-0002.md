@@ -2,14 +2,20 @@
 
 1 - O presente decreto-lei aplica-se às águas balneares.
 
-2 - São águas balneares as águas superficiais, quer sejam interiores, costeiras ou de transição, tal como definidas na Lei da Água, aprovada pela Lei n.º 58/2005, de 29 de Dezembro, em que se preveja que um grande número de pessoas se banhe e onde a prática balnear não tenha sido interdita ou desaconselhada de modo permanente.
+2 - São balneares as águas superficiais, quer sejam interiores, costeiras ou de transição, em que se preveja que um grande número de pessoas se banhe e onde a prática balnear não tenha sido interdita ou desaconselhada de modo permanente.
 
-3 - .O número de pessoas que se banha considera-se grande, para efeitos do disposto no número anterior, com base nomeadamente em tendências passadas ou na presença de quaisquer infra-estruturas ou instalações disponíveis, ou em outras medidas tomadas para promover os banhos.
+3 - Para efeitos do disposto no número anterior, o número de pessoas que se banha considera-se grande com base, nomeadamente, em tendências passadas ou na presença de quaisquer infraestruturas ou instalações disponíveis, ou outras medidas tomadas para promover os banhos.
 
-4 - O presente decreto-lei não é aplicável:
+4 - Para efeitos do disposto no n.º 2, considera-se permanente o período de, pelo menos, uma época balnear completa.
 
-a) Às águas utilizadas em piscinas, às águas minerais naturais de utilização termal e às águas minerais naturais e de nascente;
+5 - O presente decreto-lei não é aplicável:
+
+a) Às águas utilizadas em piscinas e em piscinas de águas termais;
 
 b) Às águas confinadas sujeitas a tratamento ou utilizadas para fins terapêuticos;
 
 c) Às águas confinadas criadas artificialmente e separadas das águas superficiais e das águas subterrâneas.
+
+6 - Os termos 'águas superficiais', 'águas subterrâneas', 'águas interiores', 'águas de transição', 'águas costeiras' e 'bacia hidrográfica' têm, no presente decreto-lei, a mesma aceção que na Lei da Água, aprovada pela Lei n.º 58/2005, de 29 de dezembro, alterada pelo Decreto-Lei n.º 245/2009, de 22 de setembro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 113/2012 - Diário da República n.º 100/2012, Série I de 2012-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2012-177865), produz efeitos a partir de 2012-05-24

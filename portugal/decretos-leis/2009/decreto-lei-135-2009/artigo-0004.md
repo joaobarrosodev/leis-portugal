@@ -2,12 +2,16 @@
 
 1 - As águas balneares são identificadas anualmente, nos termos do presente decreto-lei.
 
-2 - O procedimento de identificação anual das águas balneares inicia-se com a elaboração pelas ARH de uma proposta de identificação de águas balneares até 30 de Novembro do ano precedente ao da época balnear em causa, com a colaboração do INAG, I. P., das autarquias locais e das entidades responsáveis por descargas no meio hídrico e no solo.
+2 - Compete à APA, I. P., proceder à identificação anual das águas balneares, até 30 de novembro do ano precedente ao da época balnear em causa, com a colaboração das autarquias locais e das entidades responsáveis por descargas no meio hídrico e no solo.
 
-3 - As ARH comunicam as respectivas propostas de identificação de águas balneares à comissão técnica, a qual promove a realização de uma consulta pública, de 2 de Janeiro a 2 de Fevereiro, através do INAG, I. P, utilizando o sítio http://snirh.pt/, com hiperligações a partir dos sítios na Internet do INAG, I. P., das ARH, e das comissões de coordenação e desenvolvimento regional (CCDR).
+3 - O procedimento previsto no número anterior é antecedido, no caso das águas balneares das Regiões Autónomas, de proposta de identificação a apresentar pelas respetivas regiões hidrográficas.
 
-4 - Findo o prazo referido no número anterior, a comissão técnica elabora uma proposta final de identificação das águas balneares, tendo em consideração os contributos recebidos durante a fase de consulta pública, bem como as sugestões, comentários ou queixas recebidas noutras ocasiões.
+4 - A APA, I. P., comunica a respetiva proposta de identificação de águas balneares à comissão técnica, a qual promove a realização de uma consulta pública, de 2 de janeiro a 2 de fevereiro, utilizando o sítio na Internet que a APA, I. P., adotar para o efeito.
 
-5 - A identificação das águas balneares é aprovada por portaria do membro do Governo responsável pela área do ambiente até 1 de Março de cada ano, tendo por base a proposta final elaborada pela comissão técnica, e é publicada na 2.ª série do Diário da República e divulgada junto do público através do INAG, I. P., utilizando o sítio http://snirh.pt/, com hiperligações a partir dos sítios na Internet do INAG, I. P., das ARH, e das CCDR.
+5 - Findo o prazo referido no número anterior, a comissão técnica elabora uma proposta final de identificação das águas balneares, tendo em consideração os contributos recebidos durante a fase de consulta pública, bem como as sugestões, comentários ou queixas recebidas noutras ocasiões.
 
-6 - A emissão de títulos de utilização de recursos hídricos relativos à prática balnear só pode incidir sobre zonas relativas a águas balneares identificadas nos termos do presente artigo.
+6 - A identificação das águas balneares e a qualificação das praias de banhos a que se refere a alínea d) do artigo 2.º da Lei n.º 44/2004, de 19 de agosto, alterada pelos Decretos-Leis n.os 100/2005, de 23 de junho, 129/2006, de 7 de julho, 256/2007, de 13 de julho, e 135/2009, de 3 de junho, é aprovada por portaria dos membros do Governo responsáveis pelas áreas da defesa nacional e do ambiente, a publicar, até 1 de março de cada ano, na 2.ª série do Diário da República, tendo por base a proposta final elaborada pela comissão técnica, cabendo à APA, I. P., diligenciar pela sua divulgação junto do público através, nomeadamente, do sítio na Internet que esta adotar para o efeito.
+
+7 - A emissão de títulos de utilização de recursos hídricos relativos à prática balnear só pode incidir sobre zonas relativas a águas balneares identificadas nos termos do presente artigo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 113/2012 - Diário da República n.º 100/2012, Série I de 2012-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2012-177865), em vigor a partir de 2012-05-24

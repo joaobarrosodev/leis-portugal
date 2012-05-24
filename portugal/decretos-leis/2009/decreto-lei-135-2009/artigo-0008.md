@@ -1,6 +1,6 @@
 ###### Artigo 8.º — Classificação da qualidade das águas balneares
 
-1 - O INAG, I. P., classifica as águas balneares, em função da avaliação da qualidade das águas balneares realizada nos termos dos artigos 6.º e 7.º e em conformidade com os critérios definidos no anexo ii do presente decreto-lei e do qual faz parte integrante, como:
+1 - A APA, I. P., classifica as águas balneares em função da avaliação da respetiva qualidade, realizada nos termos dos artigos 6.º e 7.º e em conformidade com os critérios definidos no anexo iii ao presente decreto-lei e do qual faz parte integrante, como:
 
 a) «Má»;
 
@@ -10,14 +10,16 @@ c) «Boa»; ou
 
 d) «Excelente».
 
-2 - Todas as águas balneares devem ser classificadas como «aceitável» até ao final da época balnear de 2015, devendo ser tomadas as medidas que se considerem adequadas para aumentar o número de águas balneares classificadas como «excelente» ou «boa».
+2 - Todas as águas balneares devem ser classificadas, pelo menos, como 'aceitável' até ao final da época balnear de 2015, devendo ser tomadas as medidas que se considerem adequadas para aumentar o número de águas balneares classificadas como 'excelente' ou 'boa'.
 
 3 - Uma água balnear pode ser classificada temporariamente como «má» e continuar a ser conforme com o presente decreto-lei, desde que sejam tomadas medidas de gestão adequadas, com efeito a partir da época balnear que se segue à classificação, nomeadamente:
 
-a) Interdição da prática balnear ou o seu desaconselhamento permanente, para evitar a exposição dos banhistas à poluição e outras medidas de gestão que sejam consideradas adequadas pela ARH;
+a) Interdição ou desaconselhamento permanentes da prática balnear, para evitar a exposição dos banhistas à poluição, e outras medidas de gestão que sejam consideradas adequadas pela APA, I. P.;
 
-b) Identificação pela ARH das causas e das razões da impossibilidade de obtenção da classificação de qualidade «aceitável»;
+b) Identificação pela APA, I. P das causas e das razões da impossibilidade de obtenção da classificação de qualidade «aceitável»;
 
-c) Promoção pelas entidades responsáveis por descargas no meio hídrico e no solo, com a colaboração da ARH de medidas adequadas para prevenir, reduzir ou eliminar as causas da poluição, e
+c) Promoção pelas entidades responsáveis por descargas no meio hídrico e no solo, com a colaboração da APA, I. P de medidas adequadas para prevenir, reduzir ou eliminar as causas da poluição, e
 
 d) Prevenção do público, nos termos do artigo 17.º, por meio de um sinal de aviso claro e simples e sua informação das causas da poluição e das medidas tomadas com base no perfil das águas balneares.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 113/2012 - Diário da República n.º 100/2012, Série I de 2012-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2012-177865), em vigor a partir de 2012-05-24

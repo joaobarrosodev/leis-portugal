@@ -4,10 +4,12 @@
 
 2 - No âmbito dos programas de monitorização, procede-se a uma avaliação visual da presença de cianobactérias.
 
-3 - Compete ao delegado de saúde regional, sempre que forem detectadas visualmente cianobactérias nas águas balneares, proceder à avaliação do risco para a saúde pública.
+3 - Compete ao delegado de saúde regional, sempre que forem detetadas visualmente cianobactérias nas águas balneares, proceder à avaliação do risco para a saúde pública.
 
-4 - O delegado de saúde regional informa imediatamente o INAG, I. P., e a ARH sempre que a presença de cianobactérias for detectada e for identificado ou previsto um risco para a saúde.
+4 - O delegado de saúde regional informa imediatamente a APA, I. P., sempre que a presença de cianobactérias for detetada e for identificado ou previsto um risco para a saúde.
 
-5 - Compete à ARH tomar de imediato as medidas de gestão adequadas.
+5 - Compete à APA, I. P., tomar de imediato as medidas de gestão adequadas.
 
-6 - A disponibilização de informação ao público no local é da competência da ARH e do delegado de saúde regional, com a colaboração do SEPNA, da Autoridade Marítima e das autarquias locais.
+6 - A disponibilização de informação ao público no local é da competência da APA, I. P., e do delegado de saúde regional, com a colaboração do SEPNA, da Autoridade Marítima e das autarquias locais.
+
+> Republicado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 113/2012 - Diário da República n.º 100/2012, Série I de 2012-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2012-177865)
