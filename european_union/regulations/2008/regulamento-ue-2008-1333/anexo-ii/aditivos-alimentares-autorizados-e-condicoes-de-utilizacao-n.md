@@ -72,6 +72,8 @@
 | (52): Os teores máximos de utilização encontram-se expressos em imida livre |  |  |  |  |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| (74): Teor máximo para o alumínio proveniente de todas as lacas de alumínio: 15 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **01.5** | **Leite desidratado, tal como definido na Directiva 2001/114/CE** |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  | Excepto produtos não aromatizados |  |
@@ -185,6 +187,9 @@
 | E 160d | Licopeno | 30 |  |  |  |
 | E 180 | Litol-rubina BK | *quantum satis* |  |  |  |
 | E 160b | Anato, bixina, norbixina | 20 |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| (67): Teor máximo para o alumínio proveniente de lacas de alumínio de E 120 cochonilha, ácido carmínico, carminas e de E 180 litol-rubina BK: 10 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **01.7.4** | **Queijos de soro de leite** |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
 | E 200-203 | Ácido sórbico – sorbatos | 1 000 | (1), (2) | Unicamente queijos pré-embalados, em fatias; queijos em camadas e queijos com adição de géneros alimentícios |  |
@@ -223,6 +228,9 @@
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
 | (29): Esta substância pode encontrar-se naturalmente presente em alguns queijos como resultado dos processos de fermentação |  |  |  |  |  |
 | (33): Teor máximo individualmente ou para a combinação de E 100, E 102, E 104, E 110, E 120, E 122, E 124, E 160e e E 161b |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| (66): Teor máximo para o alumínio proveniente de lacas de alumínio de E 120 cochonilha, ácido carmínico, carminas: 1,5 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **01.7.6** | **Produtos à base de queijo, excepto produtos abrangidos pela categoria 16** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  | Unicamente produtos curados aromatizados |  |
@@ -386,6 +394,8 @@
 | (52): Os teores máximos de utilização encontram-se expressos em imida livre |  |  |  |  |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| (75): Teor máximo para o alumínio proveniente de todas as lacas de alumínio: 30 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **04** | **Frutas e produtos hortícolas** |  |  |  |  |
 | **04.1** | **Frutas e produtos hortícolas não transformados** |  |  |  |  |
@@ -759,6 +769,8 @@
 | (32): Teores máximos individualmente ou em combinação com E 400 - 404, E 406, E 407, E 410, E 412, E 415 e E 418 |  |  |  |  |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| (66): Teor máximo para o alumínio proveniente de lacas de alumínio de E 120 cochonilha, ácido carmínico, carminas: 1,5 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **04.2.5.3** | **Outras pastas de barrar semelhantes de frutas e produtos hortícolas** |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* |  |  | Excepto *crème de pruneaux* |  |
@@ -1006,6 +1018,8 @@
 | (38): Expresso em alumínio |  |  |  |  |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| (72): Teor máximo para o alumínio proveniente de todas as lacas de alumínio: 70 mg/kg. Em derrogação a esta regra, o teor máximo para os mini-rebuçados, unicamente, é de 40 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **05.3** | **Gomas de mascar** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
@@ -1069,6 +1083,8 @@
 | (47): O teor máximo é aplicável a todas as utilizações abrangidas pelo presente regulamento, incluindo o disposto no anexo III |  |  |  |  |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| (73): Teor máximo para o alumínio proveniente de todas as lacas de alumínio: 300 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **05.4** | **Produtos para decoração, revestimento e recheio, excepto os recheios à base de fruta abrangidos pela categoria 4.2.4** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
@@ -1170,6 +1186,8 @@
 | (25): A quantidade de cada um dos corantes E 110, E 122, E 124 e E 155 não pode exceder 50 mg/kg ou mg/l |  |  |  |  |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| (73): Teor máximo para o alumínio proveniente de todas as lacas de alumínio: 300 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **06** | **Cereais e produtos à base de cereais** |  |  |  |  |
 | **06.1** | **Grãos inteiros, partidos ou em flocos** |  |  |  |  |
@@ -1398,6 +1416,8 @@
 | (46): Expresso como a soma de carnosol e de ácido carnósico |  |  |  |  |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| (76): Teor máximo para o alumínio proveniente de lacas de alumínio de E 120 cochonilha, ácido carmínico, carminas: 5 mg/kg. Não podem ser usadas outras lacas de alumínio. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **08** | **Carne** |  |  |  |  |
 | **08.1** | **Carne não transformada** |  |  |  |  |
@@ -1467,6 +1487,9 @@
 | (13): Teor máximo expresso em relação à matéria gorda |  |  |  |  |  |
 | (41): Expresso em relação à matéria gorda |  |  |  |  |  |
 | (46): Expresso como a soma de carnosol e de ácido carnósico |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| (66): Teor máximo para o alumínio proveniente de lacas de alumínio de E 120 cochonilha, ácido carmínico, carminas: 1,5 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **08.2.2** | **Carne transformada tratada termicamente** |  |  |  |  |
 | Grupo I | Aditivos |  |  | Excepto *foie gras, foie gras entier, blocs de foie gras, libamáj, libamáj egészben, libamáj tömbben* |  |
 | E 100 | Curcumina | 20 |  | Unicamente enchidos, patês e terrinas de carne |  |
@@ -1504,6 +1527,9 @@
 | (46): Expresso como a soma de carnosol e de ácido carnósico |  |  |  |  |  |
 | (58): O valor Fo igual a 3 é equivalente a 3 minutos de tratamento térmico a 121 °C (redução da carga bacteriana de mil milhões de esporos em cada 1 000 latas para um esporo em 1 000 latas) |  |  |  |  |  |
 | (59): Alguns produtos à base de carne tratados termicamente podem conter nitratos que resultam da conversão natural dos nitritos em nitratos num ambiente de baixa acidez |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| (66): Teor máximo para o alumínio proveniente de lacas de alumínio de E 120 cochonilha, ácido carmínico, carminas: 1,5 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **08.2.3** | **Invólucros, revestimentos e elementos decorativos para carne** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | quantum satis |  | Excepto o revestimento externo comestível de *pasturmas* |  |
@@ -1521,6 +1547,9 @@
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| (78): Teor máximo para o alumínio proveniente de lacas de alumínio de E 120 cochonilha, ácido carmínico, carminas: 10 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **08.2.4** | **Produtos à base de carne curados tradicionalmente que beneficiam de disposições específicas no que se refere aos nitritos e nitratos** |  |  |  |  |
 | **08.2.4.1** | **Produtos tradicionais curados por imersão (produtos à base de carne curados por imersão numa solução de cura que contém nitritos e/ou nitratos, sal e outros componentes)** |  |  |  |  |
 | E 249-250 | Nitritos | 175 | (39) | **Unicamente *Wiltshire bacon* e produtos semelhantes**: a carne é injectada com uma solução de cura seguida de cura por imersão durante 3 a 10 dias. A solução de salmoura para a imersão inclui também fermentos microbiológicos. |  |
@@ -1729,9 +1758,15 @@
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | (9): Os aditivos E 315 e E 316 são autorizados estremes ou em combinação; teor máximo expresso em ácido eritórbico |  |  |  |  |  |
 | (54): Expresso em ácido bórico |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| (68): Teor máximo para o alumínio proveniente de lacas de alumínio de E 123 amarante: 10 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **10** | **Ovos e ovoprodutos** |  |  |  |  |
 | **10.1** | **Ovos não transformados** |  |  |  |  |
 | Os corantes alimentares enumerados no ponto 1 da parte B podem ser usados para efeitos de coloração decorativa das cascas de ovos ou para carimbar os ovos, tal como previsto no Regulamento (CE) n.º 589/2008 |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+|  | (77): Teor máximo para o alumínio proveniente de todas as lacas de alumínio: *«quantum satis».* Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **10.2** | **Ovos e ovoprodutos transformados** |  |  |  |  |
 | Os corantes alimentares enumerados no ponto 1 da parte B podem ser usados para efeitos de coloração decorativa das cascas de ovos |  |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
@@ -1750,6 +1785,9 @@
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
 | (38): Expresso em alumínio |  |  |  |  |  |
 | (46): Expresso como a soma de carnosol e de ácido carnósico |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| (77): Teor máximo para o alumínio proveniente de todas as lacas de alumínio: *«quantum satis».* Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **11** | **Açúcares, xaropes, mel e edulcorantes de mesa** |  |  |  |  |
 | **11.1** | **Açúcares e xaropes, tal como definidos na Directiva 2001/111/CE** |  |  |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 10 | (3) | Unicamente açúcares, excepto xarope de glicose |  |
@@ -1917,6 +1955,9 @@
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
 | (57): O teor máximo encontra-se expresso em ferrocianeto de potássio anidro |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| (38): Expresso em alumínio |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **12.1.2** | **Sucedâneos de sal** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 10 000 | (1) (4) |  |  |
@@ -1951,6 +1992,9 @@
 | (13): Teor máximo expresso em relação à matéria gorda |  |  |  |  |  |
 | (41): Expresso em relação à matéria gorda |  |  |  |  |  |
 | (46): Expresso como a soma de carnosol e de ácido carnósico |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| (70): Teor máximo para o alumínio proveniente de todas as lacas de alumínio: 120 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **12.3** | **Vinagres** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
 | E 150a-d | Caramelos | *quantum satis* |  |  |  |
@@ -2064,6 +2108,8 @@
 | (46): Expresso como a soma de carnosol e de ácido carnósico |  |  |  |  |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| (65): Teor máximo para o alumínio proveniente de lacas de alumínio de E 120 cochonilha, ácido carmínico, carminas: 10 mg/kg. Não podem ser usadas outras lacas de alumínio. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **12.7** | **Saladas e pastas de barrar salgadas** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
@@ -2537,6 +2583,8 @@
 | (45): Calculado como extracto anidro |  |  |  |  |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| (74): Teor máximo para o alumínio proveniente de todas as lacas de alumínio: 15 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **14.1.5** | **Café, chá, infusões de plantas e de frutos, chicória; extractos de chá, de infusões de plantas e de frutos e de chicória; preparações à base de chá, plantas, frutos e cereais para infusões, bem como misturas e misturas instantâneas destes produtos** |  |  |  |  |
 | **14.1.5.1** | **Café, extractos de café** |  |  |  |  |
@@ -2840,6 +2888,8 @@
 | (46): Expresso como a soma de carnosol e de ácido carnósico |  |  |  |  |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| (71): Teor máximo para o alumínio proveniente de todas as lacas de alumínio: 30 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **15.2** | **Frutos de casca rija transformados** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
@@ -2935,6 +2985,8 @@
 | (52): Os teores máximos de utilização encontram-se expressos em imida livre |  |  |  |  |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| (74): Teor máximo para o alumínio proveniente de todas as lacas de alumínio: 15 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **17** | **Suplementos alimentares, tal como definidos na Directiva 2002/46/CE, excepto suplementos alimentares destinados a lactentes e crianças jovens** |  |  |  |  |
 | **17.1** | **Suplementos alimentares que se apresentam em forma sólida, incluindo cápsulas, comprimidos e formas semelhantes, excepto as formas para mastigar** |  |  |  |  |
@@ -2990,6 +3042,8 @@
 | (46): Expresso como a soma de carnosol e de ácido carnósico |  |  |  |  |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| (69): Teor máximo para o alumínio proveniente de todas as lacas de alumínio: 150 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **17.2** | **Suplementos alimentares que se apresentam em forma líquida** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
@@ -3075,6 +3129,8 @@
 | (46): Expresso como a soma de carnosol e de ácido carnósico |  |  |  |  |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| (69): Teor máximo para o alumínio proveniente de todas as lacas de alumínio: 150 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **18** | **Géneros alimentícios transformados não abrangidos pelas categorias 1 a 17, excepto géneros alimentícios destinados a lactentes e crianças jovens** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
