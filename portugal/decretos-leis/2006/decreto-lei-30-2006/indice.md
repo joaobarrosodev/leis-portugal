@@ -56,7 +56,7 @@
 
 [Artigo 20.º-B — Programa de conformidade dos operadores de armazenamento e terminal de GNL](artigo-0020-b.md)
 
-[Artigo 21.º — Separação jurídica e patrimonial do operador da RNTGN](artigo-0021.md)
+[Artigo 21.º — Separação jurídica e patrimonial da atividade de transporte](artigo-0021.md)
 
 [Artigo 21.º-A — Certificação do operador da RNTGN](artigo-0021-a.md)
 

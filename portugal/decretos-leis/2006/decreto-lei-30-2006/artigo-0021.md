@@ -1,4 +1,4 @@
-###### Artigo 21.º — Separação jurídica e patrimonial do operador da RNTGN
+###### Artigo 21.º — Separação jurídica e patrimonial da atividade de transporte
 
 1 - O operador da RNTGN é independente, nos planos jurídico e patrimonial, das entidades que exerçam, directamente ou através de empresas coligadas, as actividades de produção ou comercialização de gás natural ou de electricidade.
 
@@ -20,9 +20,9 @@ f) Os interesses profissionais dos gestores referidos na alínea anterior devem 
 
 g) Cada operador da RNTIAT deve dispor de um código ético de conduta relativo à independência funcional da respectiva operação e proceder à sua publicitação;
 
-h) Nenhuma pessoa singular ou colectiva pode deter, directamente ou sob qualquer forma indirecta, mais de 10 % do capital social do operador da RNTGN;
+h) Nenhuma entidade, incluindo as que exerçam atividades no setor do gás natural, nacional ou estrangeiro, pode deter, diretamente ou sob qualquer forma indireta, mais de 25 % do capital social do operador da RNTGN ou de empresas que o controlem.
 
-i) A limitação imposta na alínea anterior é de 5% para as entidades que exerçam actividades no sector do gás natural, nacional ou estrangeiro.
+i) (Revogada).
 
 4 - Os condicionalismos referidos nas alíneas a) a d) do número anterior integram, em particular:
 
@@ -32,10 +32,12 @@ b) O poder de designar membros dos órgãos de administração ou de fiscalizaç
 
 c) A detenção da maioria do capital social.
 
-5 - O disposto nas alíneas h) e i) do n.º 3 e no número anterior não se aplica ao Estado ou a empresa por ele controlada.
+5 - O disposto na alínea h) do n.º 3 e no número anterior não se aplica ao Estado ou a empresas por ele controladas, nem prejudica a existência de relações de domínio no seio do grupo societário em que o operador da RNTGN se integra à data da entrada em vigor do presente diploma.
 
-6 - O disposto nas alíneas h) e i) do n.º 3 e no n.º 4 não se aplica igualmente à empresa operadora da RNTGN ou à empresa que a controle.
+6 - (Revogado).
 
 7 - Para efeitos do presente decreto-lei entende-se que uma empresa exerce controlo sobre outra quando uma delas é detentora de uma posição jurídica que lhe confira a possibilidade de exercer influência determinante sobre outra, em especial através de direitos de propriedade, de uso ou de fruição sobre a totalidade ou parte dos activos de uma empresa ou de direitos ou contratos que conferem influência determinante na composição, na votação ou nas decisões dos órgãos de uma empresa.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 112/2012 - Diário da República n.º 100/2012, Série I de 2012-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2012-177864), em vigor a partir de 2012-05-24
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 77/2011 - Diário da República n.º 117/2011, Série I de 2011-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2011-670022)
