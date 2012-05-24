@@ -64,7 +64,7 @@
 
 [Artigo 24.º — Operador da RNT](artigo-0024.md)
 
-[Artigo 25.º — Separação jurídica e patrimonial da actividade de transporte](artigo-0025.md)
+[Artigo 25.º — Separação jurídica e patrimonial da atividade de transporte](artigo-0025.md)
 
 [Artigo 25.º-A — Certificação do operador da RNT](artigo-0025-a.md)
 

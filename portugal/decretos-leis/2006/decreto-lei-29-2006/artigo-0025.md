@@ -1,4 +1,4 @@
-###### Artigo 25.º — Separação jurídica e patrimonial da actividade de transporte
+###### Artigo 25.º — Separação jurídica e patrimonial da atividade de transporte
 
 1 - O operador da RNT é independente, no plano jurídico e patrimonial, das entidades que exerçam, directamente ou através de empresas coligadas, actividades de produção ou comercialização de electricidade ou gás natural.
 
@@ -20,9 +20,9 @@ g) O operador da RNT deve dispor de um poder decisório efectivo e independente 
 
 h) O operador da RNT deve dispor de um código ético de conduta relativo à independência funcional da operação da rede e proceder à sua publicitação;
 
-i) Nenhuma pessoa singular ou colectiva pode deter, directamente ou sob qualquer forma indirecta, mais de 10% do capital social do operador da RNT, ou de empresa que o controle;
+i) Nenhuma entidade, incluindo as que exerçam atividades no setor elétrico, nacional ou estrangeiro, pode deter, diretamente ou sob qualquer forma indireta, mais de 25 % do capital social do operador da RNT ou de empresas que o controlem.
 
-j) A limitação imposta na alínea anterior é de 5% para as entidades que exerçam actividades no sector eléctrico, nacional ou estrangeiro.
+j) [Revogada.]
 
 3 - Os condicionalismos referidos nas alíneas a) a d) do número anterior integram, em particular:
 
@@ -32,8 +32,10 @@ b) O poder de designar membros dos órgãos de administração ou de fiscalizaç
 
 c) A detenção da maioria do capital social.
 
-4 - O disposto nas alíneas i) e j) do n.º 2 e no número anterior não se aplica ao Estado, a empresas por ele controladas, ao operador da RNT ou a empresa que o controle.
+4 - O disposto na alínea i) do n.º 2 e no número anterior não se aplica ao Estado ou a empresas por ele controladas, nem prejudica a existência de relações de domínio no seio do grupo societário em que o operador da RNT se integra à data da entrada em vigor do presente diploma.
 
 5 - Para efeitos do presente decreto-lei, entende-se que uma empresa exerce controlo sobre outra quando uma delas é detentora de uma posição jurídica que lhe confira a possibilidade de exercer influência determinante sobre outra, em especial através de direitos de propriedade, de uso ou de fruição sobre a totalidade ou parte dos activos de uma empresa ou de direitos ou contratos que conferem influência determinante na composição, na votação ou nas decisões dos órgãos de uma empresa.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 112/2012 - Diário da República n.º 100/2012, Série I de 2012-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2012-177864), em vigor a partir de 2012-05-24
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 78/2011 - Diário da República n.º 117/2011, Série I de 2011-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2011-670026), em vigor a partir de 2011-06-21
