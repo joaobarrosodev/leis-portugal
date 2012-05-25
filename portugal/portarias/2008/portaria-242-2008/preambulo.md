@@ -30,4 +30,4 @@ b) A apreciação dos procedimentos relativos à notificação de transferência
 
 8.º A presente portaria entra em vigor no dia seguinte ao da sua publicação, sendo apenas aplicável a processos apresentados na APA em data posterior à da entrada em vigor da mesma.
 
-> Nota: [Artigo 8.º, Portaria n.º 213/2021 - Diário da República n.º 203/2021, Série I de 2021-10-19](https://diariodarepublica.pt/dr/detalhe/portaria/213-2021-173054075) A revogação apenas é aplicável a procedimentos iniciados em data posterior à da sua entrada em vigor.
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 172/2012 - Diário da República n.º 101/2012, Série I de 2012-05-24](https://diariodarepublica.pt/dr/detalhe/portaria/172-2012-178079), em vigor a partir de 2012-05-25
