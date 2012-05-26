@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-06-16 | Decreto-Lei n.º 141/2009 |
+| 2012-05-26 | Decreto-Lei n.º 110/2012 |
