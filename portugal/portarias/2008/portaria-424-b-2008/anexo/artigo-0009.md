@@ -10,13 +10,17 @@ b) 30 % no caso dos projectos localizados nas regiões Norte, Centro, Alentejo e
 
 a) 15 % nos projectos que visem a exportação de, pelo menos, um terço da produção prevista;
 
-b) 5 % nos projectos que visem a produção de novas espécies piscícolas, em pelo menos 50 % da produção prevista no projecto;
+b) 5 % nos projetos que visem a produção de novas espécies, em pelo menos 50 % da produção prevista no projeto;
 
 c) 5 % nos projectos que visem a produção em mar aberto;
 
 d) 5 % nos projectos que visem a pré-engorda de juvenis para abastecimento dos estabelecimentos aquícolas;
 
-e) 5 % nos projectos que visem a instalação ou ampliação de estabelecimentos de produção de bivalves, gastrópodes, equinodermos, cefalópodes e crustáceos.
+e) 5 % nos projectos que visem a instalação ou ampliação de estabelecimentos de produção de bivalves, gastrópodes, equinodermos, cefalópodes e crustáceos;
+
+f) 5 % nos projetos que recorram a uma tecnologia inovadora ao nível do sistema produtivo;
+
+g) 15 % nos projetos que visem a instalação de estabelecimentos de reprodução.
 
 3 - As taxas de apoio público obtidas nos termos do número anterior não podem ultrapassar os seguintes limites:
 
@@ -24,6 +28,8 @@ a) 40 % para os projectos localizados na região de Lisboa;
 
 b) 60 % para os projectos localizados nas regiões Norte, Centro, Alentejo e Algarve.
 
-4 - Para efeitos do presente Regulamento consideram-se novas espécies aquelas cuja produção anual é inferior a 500 t, com base nos dados estatísticos nacionais relativos a 2006, e para as quais existam boas perspectivas de mercado.
+4 - Para efeitos do presente Regulamento, consideram-se novas espécies aquelas cuja produção anual é inferior a 500 t, com base nos dados estatísticos nacionais atualizados e publicados aquando da apresentação da candidatura, e para as quais existam boas perspetivas de mercado.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 178/2012 - Diário da República n.º 106/2012, Série I de 2012-05-31](https://diariodarepublica.pt/dr/detalhe/portaria/178-2012-177793), em vigor a partir de 2012-06-01
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1175/2010 - Diário da República n.º 222/2010, Série I de 2010-11-16](https://diariodarepublica.pt/dr/detalhe/portaria/1175-2010-308726), em vigor a partir de 2010-11-17

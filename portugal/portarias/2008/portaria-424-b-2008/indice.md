@@ -46,6 +46,8 @@
 
 [Artigo 18.º — Cobertura orçamental](anexo/artigo-0018.md)
 
-[Anexo I — (a que se refere o artigo 3.º)](anexo-i/anexo.md)
+[Anexo I — Critério para avaliação de situação financeira pré-projeto](anexo-i/anexo.md)
 
 [Anexo II — Metodologia para a pontuação final (PF)](anexo-ii/anexo.md)
+
+[Anexo III — Critério para avaliação de situação financeira pós-projeto](anexo-iii/anexo.md)

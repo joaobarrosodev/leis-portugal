@@ -24,7 +24,7 @@ TABELA II
 
 c) Para os projectos a que se apliquem mais do que uma das tipologias previstas na alínea anterior é atribuída a pontuação correspondente àquela que representar maior percentagem no investimento elegível ou, em caso de idêntica representação, a que tiver maior pontuação.
 
-3 - Apreciação estratégica (AE). - A apreciação estratégica é efectuada de acordo com as seguintes alíneas, podendo atingir um máximo de 100 pontos:
+3 - Apreciação estratégica (AE). - A apreciação estratégica é efetuada de acordo com as seguintes alíneas, podendo atingir um máximo de 100 pontos:
 
 a):
 
@@ -39,3 +39,5 @@ b) À pontuação prevista na alínea anterior acrescem as seguintes majoraçõe
 TABELA III
 
 (ver documento original)
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 178/2012 - Diário da República n.º 106/2012, Série I de 2012-05-31](https://diariodarepublica.pt/dr/detalhe/portaria/178-2012-177793), em vigor a partir de 2012-06-01
