@@ -27,3 +27,5 @@ c) Assegurar e manter, em colaboração com o Gabinete de Planeamento, Estratég
 d) Assegurar e realizar a divulgação das normas e procedimentos em vigor e a realização de acções de sensibilização e informação adequadas, no âmbito da área de intervenção da IGAC;
 
 e) Prosseguir quaisquer outras atribuições que lhe sejam cometidas por lei.
+
+> Revogado pelo/a Artigo 12.º do/a [Decreto Regulamentar n.º 43/2012 - Diário da República n.º 102/2012, Série I de 2012-05-25](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/43-2012-177831), em vigor a partir de 2012-06-01
