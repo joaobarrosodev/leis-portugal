@@ -4,12 +4,14 @@
 
 2 - São condições de emissão e renovação da licença referida no número anterior:
 
-a) A idade do veículo automóvel, determinada pela data da primeira matrícula, não exceda os 15 anos;
+a) A idade do veículo automóvel, determinada pela data da primeira matrícula, não exceda os dezoito anos;
 
-b) A idade média da frota de veículos automóveis da empresa, determinada pela data da primeira matrícula de cada veículo, não exceda os 10 anos.
+b) A idade média da frota de veículos automóveis da empresa, determinada pela data da primeira matrícula de cada veículo, não exceda os quinze anos.
 
 3 - Em caso de instalação de um filtro de partículas devidamente aprovado e verificado pelos centros de inspecção técnica de veículos, a idade do veículo, para efeitos do disposto no n.º 2, será reduzida em 5 anos.
 
 4 - Para manter o benefício a que se refere o número anterior, os filtros de partículas instalados nos veículos devem encontrar-se homologados e manter parâmetros de eficácia, sendo objecto de verificação pelos centros de inspecção técnica de veículos, quando das inspecções periódicas obrigatórias.
 
 5 - As licenças dos veículos são emitidas e renovadas pelo prazo de validade do alvará da actividade e caducam sempre que se verifique a caducidade deste último ou a transmissão da propriedade ou da posse do veículo.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 25/2012/A - Diário da República n.º 107/2012, Série I de 2012-06-01](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2012-177802), em vigor a partir de 2012-06-02
