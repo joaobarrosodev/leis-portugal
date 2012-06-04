@@ -41,3 +41,5 @@ c) Veículos cuja massa de referência exceda 1 760 kg que sejam especificamente
 16. «Biocombustíveis», combustíveis líquidos ou gasosos destinados aos transportes e produzidos a partir de biomassa.
 
 17. «Veículo a combustível alternativo», um veículo concebido para poder funcionar com, pelo menos, um tipo de combustível que, ou é gasoso à temperatura e pressão atmosféricas, ou é fundamentalmente derivado de óleos não minerais.
+
+18. «Motor de injeção direta», um motor que pode funcionar de um modo em que o combustível é injetado no ar de admissão após ter sido aspirado pelas válvulas de admissão.

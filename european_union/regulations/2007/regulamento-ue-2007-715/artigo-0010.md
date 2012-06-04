@@ -13,3 +13,5 @@
 6. O limite de emissões de 5,0 mg/km para a massa de partículas referido nos quadros 1 e 2 do anexo I é aplicável a partir das datas fixadas nos pontos 1, 2 e 3.
 
 O limite de emissões de 4,5 mg/km para a massa de partículas e o valor-limite para o número de partículas referidos os quadros 1 e 2 do anexo I são aplicáveis, a partir de 1 de Setembro de 2011, à homologação de novos modelos de veículos e, a partir de 1 de Janeiro de 2013, a todos os novos veículos vendidos, registados ou postos em circulação na Comunidade.
+
+7. Até três anos após as datas aplicáveis enunciadas nos n.^os^ 4 e 5, para as novas homologações e a matrícula, a venda ou a entrada em circulação de veículos novos, ao critério do fabricante, deve ser aplicado um limite de emissão do número de partículas de 6 × 10^12^ #/km aos veículos com motor de ignição direta comandada.
