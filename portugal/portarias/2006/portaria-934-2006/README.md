@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-03-13 | leis-portugal (ato por identificar) |
 | 2007-09-18 | Portaria n.º 1165/2007 |
 | 2011-05-02 | Lei n.º 12/2011 |
+| 2012-06-13 | Portaria n.º 184/2012 |
