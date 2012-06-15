@@ -32,6 +32,8 @@
 
 [Artigo 11.º — (Natureza do mandato)](artigo-0011.md)
 
+[Artigo 11.º-A — Limite de deputados](artigo-0011-a.md)
+
 ## Título II — Sistema eleitoral
 
 ### Capítulo I — Organização dos círculos eleitorais
