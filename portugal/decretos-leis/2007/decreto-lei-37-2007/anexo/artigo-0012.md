@@ -19,3 +19,5 @@ g) Exercer as competências que lhe sejam delegadas.
 2 - O presidente é substituído, nas suas ausências, faltas ou impedimentos, pelo vogal do conselho de administração por ele designado.
 
 3 - O presidente do conselho de administração pode delegar competências nos vogais, com poderes de subdelegação.
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 117-A/2012 - Diário da República n.º 114/2012, 1º Suplemento, Série I de 2012-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-a-2012-411608), em vigor a partir de 2012-06-15

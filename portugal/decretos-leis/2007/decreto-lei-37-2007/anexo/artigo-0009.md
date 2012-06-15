@@ -33,3 +33,5 @@ o) Aprovar os regulamentos necessários ao funcionamento do sistema nacional de 
 p) Exercer os demais poderes e praticar os actos previstos nos presentes estatutos e na lei.
 
 2 - A competência do conselho de administração para a prática de actos próprios da função administrativa define-se de acordo com as regras de direito público aplicáveis.
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 117-A/2012 - Diário da República n.º 114/2012, 1º Suplemento, Série I de 2012-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-a-2012-411608), em vigor a partir de 2012-06-15

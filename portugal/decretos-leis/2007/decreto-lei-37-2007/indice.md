@@ -48,6 +48,8 @@
 
 ### Capítulo I — Natureza, sede e capital estatutário
 
+> Revogado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 117-A/2012 - Diário da República n.º 114/2012, 1º Suplemento, Série I de 2012-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-a-2012-411608), em vigor a partir de 2012-06-15
+
 [Artigo 1.º — Natureza, denominação e duração](anexo/artigo-0001.md)
 
 [Artigo 2.º — Superintendência e tutela](anexo/artigo-0002.md)
@@ -58,13 +60,19 @@
 
 ### Capítulo II — Objecto e atribuições
 
+> Revogado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 117-A/2012 - Diário da República n.º 114/2012, 1º Suplemento, Série I de 2012-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-a-2012-411608), em vigor a partir de 2012-06-15
+
 [Artigo 5.º — Objecto](anexo/artigo-0005.md)
 
 [Artigo 6.º — Atribuições](anexo/artigo-0006.md)
 
 ### Capítulo III — Estrutura orgânica
 
+> Revogado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 117-A/2012 - Diário da República n.º 114/2012, 1º Suplemento, Série I de 2012-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-a-2012-411608), em vigor a partir de 2012-06-15
+
 #### Secção I — Órgãos
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 117-A/2012 - Diário da República n.º 114/2012, 1º Suplemento, Série I de 2012-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-a-2012-411608), em vigor a partir de 2012-06-15
 
 [Artigo 7.º — Órgãos](anexo/artigo-0007.md)
 
@@ -84,14 +92,20 @@
 
 #### Secção II — Organização dos serviços
 
+> Revogado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 117-A/2012 - Diário da República n.º 114/2012, 1º Suplemento, Série I de 2012-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-a-2012-411608), em vigor a partir de 2012-06-15
+
 [Artigo 15.º — Modelo organizacional](anexo/artigo-0015.md)
 
 ### Capítulo IV — Regime patrimonial e financeiro
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 117-A/2012 - Diário da República n.º 114/2012, 1º Suplemento, Série I de 2012-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-a-2012-411608), em vigor a partir de 2012-06-15
 
 [Artigo 16.º — Património](anexo/artigo-0016.md)
 
 [Artigo 17.º — Gestão financeira e patrimonial](anexo/artigo-0017.md)
 
 ### Capítulo V — Plano, orçamento e contas
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 117-A/2012 - Diário da República n.º 114/2012, 1º Suplemento, Série I de 2012-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-a-2012-411608), em vigor a partir de 2012-06-15
 
 [Artigo 18.º — Plano de actividades, orçamento anual e prestação de contas](anexo/artigo-0018.md)

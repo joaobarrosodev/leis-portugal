@@ -7,3 +7,5 @@
 3 - A centralização da contratação no âmbito do PVE não é aplicável aos veículos que já se encontrem afectos aos respectivos serviços ou entidades utilizadores à data da entrada em vigor do presente decreto-lei, salvo acordo em contrário entre a ANCP e os respectivos serviços ou entidades utilizadores.
 
 4 - Os contratos que incidam sobre veículos do PVE vigentes à data da entrada em vigor do presente decreto-lei mantêm-se até ao seu termo, não podendo ser renovados ou renegociados, salvo se a renegociação for mais vantajosa para os interesses do Estado.
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 117-A/2012 - Diário da República n.º 114/2012, 1º Suplemento, Série I de 2012-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-a-2012-411608), em vigor a partir de 2012-06-15

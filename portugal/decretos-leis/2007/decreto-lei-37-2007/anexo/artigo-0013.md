@@ -33,3 +33,5 @@ l) Pronunciar-se sobre os assuntos que lhe sejam submetidos pelo conselho de adm
 5 - O fiscal único deve cumprir o seu mandato com independência, isenção e imparcialidade e os seus membros, agentes ou representantes devem observar o dever de estrito sigilo sobre os factos de que tenham conhecimento no exercício das suas funções ou por causa delas.
 
 6 - A remuneração do fiscal único é fixada por despacho do membro do Governo responsável pela área das finanças.
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 117-A/2012 - Diário da República n.º 114/2012, 1º Suplemento, Série I de 2012-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-a-2012-411608), em vigor a partir de 2012-06-15

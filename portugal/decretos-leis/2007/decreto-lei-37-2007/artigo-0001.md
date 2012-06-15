@@ -9,3 +9,5 @@ a) Conceber, definir, implementar, gerir e avaliar o sistema nacional de compras
 b) Assegurar, de forma centralizada, a aquisição ou a locação, em qualquer das suas modalidades, a afectação, a manutenção, a assistência, a reparação, o abate e a alienação dos veículos que compõem o parque de veículos do Estado, abreviadamente designado por PVE.
 
 3 - São aprovados os estatutos da ANCP, publicados em anexo ao presente decreto-lei, que dele faz parte integrante.
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 117-A/2012 - Diário da República n.º 114/2012, 1º Suplemento, Série I de 2012-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-a-2012-411608), em vigor a partir de 2012-06-15

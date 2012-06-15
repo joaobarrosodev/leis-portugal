@@ -31,3 +31,5 @@ i) A aquisição e venda de bens imóveis, quando as verbas globais corresponden
 ii) A celebração de contratos-programa e contratos de gestão;
 
 iii) Os demais actos que, nos termos destes estatutos e da lei, necessitem de autorização tutelar, designadamente em matéria de financiamento.
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 117-A/2012 - Diário da República n.º 114/2012, 1º Suplemento, Série I de 2012-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-a-2012-411608), em vigor a partir de 2012-06-15

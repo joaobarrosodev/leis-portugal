@@ -27,3 +27,5 @@ f) Dar parecer sobre o plano anual e o relatório de actividades e sobre quaisqu
 7 - As reuniões são convocadas pelo presidente com a antecedência mínima de cinco dias úteis, devendo ser indicados na convocatória a data, a hora e o local em que se realizam, bem como a ordem de trabalhos.
 
 8 - O exercício das funções de membro da CIC não é remunerado, sem prejuízo do pagamento de ajudas de custo, suportadas pelo orçamento da empresa, quando a tal houver lugar.
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 117-A/2012 - Diário da República n.º 114/2012, 1º Suplemento, Série I de 2012-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-a-2012-411608), em vigor a partir de 2012-06-15
