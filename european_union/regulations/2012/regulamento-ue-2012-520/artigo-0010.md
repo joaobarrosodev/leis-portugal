@@ -1,0 +1,11 @@
+###### Artigo 10.º — Gestão de recursos humanos
+
+1. O titular da autorização de introdução no mercado deve dispor de pessoal competente, devidamente qualificado e formado, e em número suficiente para a realização das atividades de farmacovigilância.
+
+Para efeitos do disposto no primeiro parágrafo, o titular da autorização de introdução no mercado deve assegurar que a pessoa qualificada responsável pela farmacovigilância adquiriu conhecimentos teóricos e práticos adequados tendo em vista a realização das atividades de farmacovigilância. Se a pessoa qualificada não tiver concluído uma formação médica de base em conformidade com o artigo 24.º da Diretiva 2005/36/CE do Parlamento Europeu e do Conselho, de 7 de setembro de 2005, relativa ao reconhecimento das qualificações profissionais [([^8])](http://publications.europa.eu/resource/cellar/8d981f7f-28c0-4fdf-85ba-ab53af679e8e.0016.03/DOC_1#ntr8-L_2012159PT.01000501-E0008), o titular da autorização de introdução no mercado deve garantir que a pessoa qualificada responsável pela farmacovigilância dispõe do apoio de uma pessoa com formação médica. Esse apoio deve ser documentado adequadamente.
+
+2. Os deveres do pessoal de gestão e fiscalização, incluindo a pessoa qualificada responsável pela farmacovigilância, devem ser definidos nas respetivas descrições de funções. As suas relações hierárquicas devem ser especificadas num organograma. O titular da autorização de introdução no mercado deve garantir que a pessoa qualificada responsável pela farmacovigilância dispõe de autoridade suficiente para influenciar o desempenho do sistema de qualidade e a realização das atividades de farmacovigilância do titular da autorização de introdução no mercado.
+
+3. Todo o pessoal que participa na realização de atividades de farmacovigilância deve receber formação inicial e contínua relacionada com as suas funções e responsabilidades. O titular da autorização de introdução no mercado deve conservar planos de formação e registos da formação realizada destinados a documentar, manter e desenvolver as competências do pessoal, e disponibilizá-los para auditoria ou inspeção.
+
+4. O titular da autorização de introdução no mercado deve fornecer instruções adequadas sobre os processos a aplicar em caso de urgência, incluindo no que diz respeito à continuidade das atividades.
