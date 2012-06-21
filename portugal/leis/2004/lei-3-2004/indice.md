@@ -60,6 +60,8 @@
 
 [Artigo 23.º — Competência do presidente](artigo-0023.md)
 
+[Artigo 23.º-A — Competências dos membros com funções não executivas](artigo-0023-a.md)
+
 [Artigo 24.º — Responsabilidade dos membros](artigo-0024.md)
 
 [Artigo 25.º — Estatuto dos membros](artigo-0025.md)
