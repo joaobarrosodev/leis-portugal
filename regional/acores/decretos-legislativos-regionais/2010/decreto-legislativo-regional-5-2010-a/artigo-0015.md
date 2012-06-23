@@ -1,5 +1,7 @@
 ###### Artigo 15.º — Disposições transitórias
 
-1 - Os projectos aprovados ou que se encontrem sob avaliação, apresentados ao abrigo do Decreto Legislativo Regional n.º 26/2006/A, de 31 de Julho, regem-se até ao final pela legislação em vigor à data da sua submissão.
+1 - (Revogado.)
 
-2 - Mantém-se em vigor o Decreto Regulamentar Regional n.º 8/2007/A, de 13 de Março, em tudo o que não contrariar o disposto no presente diploma.
+2 - Mantém-se em vigor o Decreto Regulamentar Regional n.º 8/2007/A, de 13 de março, em tudo o que não contrariar o disposto no presente diploma.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 27/2012/A - Diário da República n.º 120/2012, Série I de 2012-06-22](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/27-2012-178506), em vigor a partir de 2012-06-23
