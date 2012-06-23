@@ -9,8 +9,8 @@
 | Hungria | 4 829 |
 | Letónia | 1 475 |
 | Lituânia | 2 574 |
-| [▼M1](http://publications.europa.eu/resource/celex/32010R0387) |  |
-| Polónia | 14 137 |
+| [▼M4](http://publications.europa.eu/resource/celex/32012R0537) |  |
+| Polónia | 14 000 |
 | [▼B](http://publications.europa.eu/resource/celex/32009R1121) |  |
 | Roménia | 8 716 |
 | [▼M1](http://publications.europa.eu/resource/celex/32010R0387) |  |

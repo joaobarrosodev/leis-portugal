@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2010-05-08 | REGULAMENTO (UE) N. o 387/2010 |
 | 2010-08-15 | M2 |
 | 2012-01-01 | REGULAMENTO DE EXECUÇÃO (UE) N. o 1368/2011 |
+| 2012-06-23 | REGULAMENTO DE EXECUÇÃO (UE) N. o 537/2012 |
