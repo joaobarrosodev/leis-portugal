@@ -198,7 +198,7 @@
 
 [Artigo 86.º — Origem da informação](artigo-0086.md)
 
-[Artigo 87.º — Sistema nacional de informação das águas](artigo-0087.md)
+[Artigo 87.º — Sistema nacional de informação de recursos hídricos](artigo-0087.md)
 
 [Artigo 88.º — Direito de acesso à informação](artigo-0088.md)
 

@@ -12,4 +12,6 @@
 
 6 - Sem prejuízo da responsabilidade criminal por desobediência, as entidades competentes em matéria de fiscalização podem fixar uma sanção pecuniária compulsória nos termos a definir no normativo referido no n.º 1.
 
-7 - Sem prejuízo do disposto no número anterior, se a alteração do estado das águas que resultou da infracção cometida se tiver estendido à área de jurisdição de uma entidade distinta daquela em cuja área se verificou a infracção, deve de imediato este facto ser levado ao conhecimento da entidade competente para a instauração do processo de contra-ordenação.
+7 - (Revogado.)
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 130/2012 - Diário da República n.º 120/2012, Série I de 2012-06-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2012-178512), em vigor a partir de 2012-06-23

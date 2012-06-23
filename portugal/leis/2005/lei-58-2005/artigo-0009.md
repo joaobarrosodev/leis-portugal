@@ -55,3 +55,5 @@ c) Nas associações de utilizadores e em concessionários de utilização de re
 8 - A ARH pode celebrar contratos-programa com qualquer das entidades indicadas no número anterior com vista a garantir a execução das medidas previstas nos artigos 30.º e 32.º que tais entidades hajam acordado executar por delegação da ARH.
 
 9 - A ARH dispõe de receitas próprias, que cobrem pelo menos dois terços das despesas totais, com exclusão das despesas co-financiadas pelo orçamento da União Europeia, e que são emergentes nomeadamente da taxa de recursos hídricos, da cobrança de coimas e da aplicação dos planos de gestão de bacia hidrográfica, dos planos específicos de gestão das águas e das medidas previstas no artigo 32.º
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 130/2012 - Diário da República n.º 120/2012, Série I de 2012-06-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2012-178512), em vigor a partir de 2012-06-23

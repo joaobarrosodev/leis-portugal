@@ -23,3 +23,5 @@ h) Dar parecer sobre o plano de investimentos públicos a realizar no âmbito da
 i) Dar parecer sobre outros programas e medidas que o director da ARH submeta à sua apreciação.
 
 3 - O Governo define no estatuto da ARH a composição, forma e critérios de indicação e número de representantes das instituições e entidades que integrem os CRH.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 130/2012 - Diário da República n.º 120/2012, Série I de 2012-06-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2012-178512), em vigor a partir de 2012-06-23
