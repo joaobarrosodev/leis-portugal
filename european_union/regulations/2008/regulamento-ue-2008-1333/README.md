@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2010-07-20 | REGULAMENTO (UE) N. o 238/2010 |
 | 2011-12-02 | REGULAMENTO (UE) N. o 1129/2011 e mais 2 atos |
 | 2012-05-24 | REGULAMENTO (UE) N. o 380/2012 |
+| 2012-06-25 | REGULAMENTO (UE) N. o 470/2012 e mais 2 atos |

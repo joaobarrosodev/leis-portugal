@@ -925,6 +925,9 @@
 | E 426 | Hemicelulose de soja | 10 000 |  | Unicamente produtos de confeitaria à base de gelificantes, excepto mini-embalagens de gelatina |  |
 | E 432-436 | Polissorbatos | 1 000 | (1) | Unicamente produtos de confeitaria à base de açúcar |  |
 | E 442 | Fosfatídeos de amónio | 10 000 |  | Unicamente produtos de confeitaria à base de cacau |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32012R0472) |  |  |  |  |  |
+| E 445 | Ésteres de glicerol de colofónia | 320 |  | Unicamente para impressão em produtos de confeitaria personalizados e/ou promocionais com cobertura dura Período de aplicação: A partir de 25 de junho de 2012 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 459 | Beta-ciclodextrina | *quantum satis* |  | Unicamente géneros alimentícios em pastilhas e drageias |  |
 | E 473 - 474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | 5 000 |  | Unicamente produtos de confeitaria à base de açúcar |  |
 | E 475 | Ésteres de poliglicerol de ácidos gordos | 2 000 |  | Unicamente produtos de confeitaria à base de açúcar |  |
@@ -2639,6 +2642,11 @@
 | E 959 | Neo-hesperidina DC | 10 |  | Unicamente cerveja com baixo valor energético |  |
 | E 961 | Neotame | 1 |  | Unicamente cerveja com baixo valor energético |  |
 | E 962 | Sal de aspartame-acessulfame | 25 | (11)b (49) (50) | Unicamente cerveja com baixo valor energético |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32012R0471) |  |  |  |  |  |
+| E 1105 | Lisozima | *quantum satis* |  | Unicamente em cervejas que não sejam pasteurizadas nem esterilizadas por filtração Período de aplicação: A partir de 25 de junho de 2012 |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0470) |  |  |  |  |  |
+| E 1200 | Polidextrose | *quantum satis* |  | Unicamente em cerveja com baixo valor energético e de baixo teor alcoólico Período de aplicação: A partir de 25 de junho de 2012 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | (3): Os teores máximos encontram-se expressos em SO2 e referem-se às quantidades totais, de todas as origens; um teor de SO2 não superior a 10 mg/kg ou 10 mg/l é considerado inexistente |  |  |  |  |  |
