@@ -1,0 +1,5 @@
+###### Artigo 94.º — Medidas transitórias relativas aos artigos tratados
+
+1. Em derrogação do disposto no artigo 58.º e sem prejuízo do artigo 89.º, os artigos tratados que estavam disponíveis no mercado em 1 de setembro de 2013 podem continuar a ser colocados no mercado, até à data da decisão relativa à aprovação, para o tipo de produto em causa, da(s) substância(s) ativa(s) contida(s) nos produtos biocidas com que os artigos tratados foram tratados ou que foram neles incorporados, se o pedido de aprovação da(s) substância(s) ativa(s) para o tipo de produto em causa for apresentado pelo menos até 1 de setembro de 2016.
+
+2. No caso de uma decisão de não-aprovação da substância ativa para o tipo de produto em causa, os artigos tratados que foram tratados com um ou vários produtos biocidas que contenham essa substância ativa, ou em que foram incorporados tais produtos, deixam de poder ser disponibilizados no mercado decorridos 180 dias a contar daquela decisão, ou a partir de 1 de setembro de 2016, conforme a data que ocorrer mais tarde, a não ser que tenha sido apresentado um pedido de aprovação nos termos do n.º 1.

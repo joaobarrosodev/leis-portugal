@@ -1,0 +1,7 @@
+###### Artigo 27.º — Disponibilização no mercado de produtos biocidas autorizadas pelo procedimento de autorização simplificado
+
+1. Os produtos biocidas autorizados nos termos do artigo 26.º podem ser disponibilizados no mercado em todos os Estados-Membros sem necessidade de reconhecimento mútuo. Todavia, o titular da autorização deve notificar cada Estado-Membro o mais tardar 30 dias antes de colocar o produto biocida no mercado do respetivo território, e deve redigir o rótulo do produto na língua ou línguas oficiais respetivas, salvo disposição em contrário do Estado-Membro em causa.
+
+2. Caso um Estado-Membro que não seja o da autoridade competente de avaliação considere que o produto biocida autorizado nos termos do artigo 26.º não foi notificado ou rotulado nos termos do n.º 1 do presente artigo ou não preenche os requisitos do artigo 25.º, pode submeter a questão ao grupo de coordenação instituído nos termos do artigo 35.º, n.º 1. São aplicáveis, com as necessárias adaptações, o artigo 35.º, n.º 3, e o artigo 36.º.
+
+Caso um Estado-Membro tenha razões válidas para considerar que o produto biocida autorizado nos termos do artigo 26.º não preenche os critérios fixados no artigo 25.º e uma decisão nos termos dos artigos 35.º e 36.º não tenha ainda sido tomada, esse Estado-Membro pode restringir ou proibir provisoriamente a disponibilização no mercado ou a utilização desse produto no seu território.

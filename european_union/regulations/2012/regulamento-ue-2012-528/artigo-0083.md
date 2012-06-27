@@ -1,0 +1,11 @@
+###### Artigo 83.º — Exercício da delegação
+
+1. O poder de adotar os atos delegados é conferido à Comissão nas condições estabelecidas no presente artigo.
+
+2. O poder de adotar os atos delegados a que se refere o artigo 3.º, n.º 4, o artigo 5.º, n.º 3, o artigo 6.º, n.º 4, o artigo 21.º, n.º 3, o artigo 23.º, n.º 5, o artigo 28.º, n.^os^ 1 e 3, o artigo 40.º, o artigo 56.º, n.º 4, o artigo 71.º, n.º 9, o artigo 85.º e o artigo 89.º, n.º 1, é conferido à Comissão por um prazo de cinco anos a partir de 17 de julho de 2012. A Comissão elabora um relatório relativo à delegação de poderes pelo menos nove meses antes do final do prazo de cinco anos. A delegação de poderes é tacitamente prorrogada por prazos de igual duração, salvo se o Parlamento Europeu ou o Conselho a tal se opuserem pelo menos três meses antes do final de cada prazo.
+
+3. A delegação de poder referida no artigo 3.º, n.º 4, no artigo 5.º, n.º 3, no artigo 6.º, n.º 4, no artigo 21.º, n.º 3, no artigo 23.º, n.º 5, no artigo 28.º, n.^os^ 1 e 3, no artigo 40.º, no artigo 56.º, n.º 4, no artigo 71.º, n.º 9, no artigo 85.º e no artigo 89.º, n.º 1, pode ser revogada em qualquer momento pelo Parlamento Europeu ou pelo Conselho. A decisão de revogação põe termo à delegação dos poderes nela especificados. A decisão de revogação produz efeitos a partir do dia seguinte ao da sua publicação no *Jornal Oficial da União Europeia* ou de uma data posterior nela especificada. A decisão de revogação não afeta os atos delegados já em vigor.
+
+4. Assim que adotar um ato delegado, a Comissão notifica-o simultaneamente ao Parlamento Europeu e ao Conselho.
+
+5. Os atos delegados adotados nos termos do artigo 3.º, n.º 4, do artigo 5.º, n.º 3, do artigo 6.º, n.º 4, do artigo 21.º, n.º 3, do artigo 23.º, n.º 5, do artigo 28.º, n.^os^ 1 e 3, do artigo 40.º, do artigo 56.º, n.º 4, do artigo 71.º, n.º 9, do artigo 85.º e do artigo 89.º, n.º 1, só entram em vigor se não tiverem sido formuladas objeções pelo Parlamento Europeu ou pelo Conselho no prazo de dois meses a contar da notificação desse ato ao Parlamento Europeu e ao Conselho, ou se, antes do termo desse prazo, o Parlamento Europeu e o Conselho tiverem informado a Comissão de que não têm objeções a formular. O referido prazo é prorrogado por dois meses por iniciativa do Parlamento Europeu ou do Conselho.

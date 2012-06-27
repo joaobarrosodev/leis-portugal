@@ -1,0 +1,3 @@
+###### Artigo 57.º — Isenção do registo nos termos do Regulamento (CE) n.º 1907/2006
+
+Para além das substâncias ativas referidas no artigo 15.º, n.º 2, do Regulamento (CE) n.º 1907/2006, as substâncias ativas fabricadas ou importadas para utilização em produtos biocidas autorizados para colocação no mercado nos termos dos artigos 27.º, 55.º ou 56.º são consideradas registadas, e o seu registo é considerado completo, para fins de fabrico ou importação para utilização em produtos biocidas, considerando-se, assim, que preenchem os requisitos do Título II, Capítulos 1 e 5, do Regulamento (CE) n.º 1907/2006.

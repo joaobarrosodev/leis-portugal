@@ -1,0 +1,11 @@
+###### Artigo 8.º — Avaliação dos pedidos
+
+1. No prazo de 365 dias a contar da validação de um pedido, a autoridade competente de avaliação avalia esse pedido, nos termos dos artigos 4.º e 5.º, bem como, se for caso disso, qualquer proposta de adaptação dos requisitos em matéria de dados apresentada nos termos do artigo 6.º, n.º 3, e envia um relatório de avaliação e as conclusões da sua avaliação à Agência.
+
+Antes de apresentar as suas conclusões à Agência, a autoridade competente de avaliação dá ao requerente a oportunidade de apresentar observações escritas sobre o relatório de avaliação e as conclusões da avaliação no prazo de 30 dias. A autoridade competente de avaliação toma em devida consideração essas observações ao finalizar a sua avaliação.
+
+2. Sempre que se afigurem necessárias informações adicionais para proceder à avaliação, a autoridade competente de avaliação solicita ao requerente a apresentação dessas informações, fixa um prazo para o efeito e informa do facto a Agência. Como indicado no artigo 6.º, n.º 2, segundo parágrafo, a autoridade competente de avaliação pode, se for caso disso, exigir que o requerente forneça dados suficientes para permitir determinar se a substância ativa preenche os critérios referidos no artigo 5.º, n.º 1, ou no artigo 10.º, n.º 1. O prazo de 365 dias, referido no n.º 1 do presente artigo, é suspenso a partir da data de envio do pedido e até à data de receção das informações. A suspensão não pode ser superior a 180 dias no total, salvo se a natureza dos dados solicitados ou circunstâncias excecionais o justificarem.
+
+3. Se considerar que há motivos de preocupação para a saúde humana, para a saúde animal ou para o ambiente como resultado dos efeitos cumulativos decorrentes da utilização de produtos biocidas que contêm as mesmas substâncias ativas ou substâncias ativas diferentes, a autoridade competente de avaliação documenta as suas preocupações nos termos dos requisitos aplicáveis constantes da Secção II.3 do Anexo XV do Regulamento (CE) n.º 1907/2006 e inclui esses elementos nas suas conclusões.
+
+4. No prazo de 270 dias a contar da receção das conclusões da avaliação, a Agência elabora e apresenta à Comissão um parecer sobre a aprovação da substância ativa, tendo em conta as conclusões da autoridade competente de avaliação.
