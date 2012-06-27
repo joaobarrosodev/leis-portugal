@@ -64,7 +64,59 @@
 
 [Artigo 26.º — Licenciamento e alvará](artigo-0026.md)
 
-[Artigo 27.º — Condições gerais de abertura e transferência](artigo-0027.md)
+[Artigo 27.º — Condições gerais e específicas de abertura e transferência](artigo-0027.md)
+
+[Artigo 27.º-A — Concurso](artigo-0027-a.md)
+
+[Artigo 27.º-B — Aviso de abertura](artigo-0027-b.md)
+
+[Artigo 27.º-C — Júri](artigo-0027-c.md)
+
+[Artigo 27.º-D — Funcionamento do júri](artigo-0027-d.md)
+
+[Artigo 27.º-E — Concorrentes](artigo-0027-e.md)
+
+[Artigo 27.º-F — Apresentação da candidatura](artigo-0027-f.md)
+
+[Artigo 27.º-G — Seleção dos concorrentes](artigo-0027-g.md)
+
+[Artigo 27.º-H — Graduação dos concorrentes](artigo-0027-h.md)
+
+[Artigo 27.º-I — Homologação](artigo-0027-i.md)
+
+[Artigo 27.º-J — Notificação](artigo-0027-j.md)
+
+[Artigo 27.º-K — Caução](artigo-0027-k.md)
+
+[Artigo 27.º-L — Documentos](artigo-0027-l.md)
+
+[Artigo 27.º-M — Não apresentação dos documentos](artigo-0027-m.md)
+
+[Artigo 27.º-N — Análise dos documentos](artigo-0027-n.md)
+
+[Artigo 27.º-O — Perda de caução](artigo-0027-o.md)
+
+[Artigo 27.º-P — Concorrente selecionado](artigo-0027-p.md)
+
+[Artigo 27.º-Q — Instalação](artigo-0027-q.md)
+
+[Artigo 27.º-R — Vistoria e alvará](artigo-0027-r.md)
+
+[Artigo 27.º-S — Transferência](artigo-0027-s.md)
+
+[Artigo 27.º-T — Pedido de transferência](artigo-0027-t.md)
+
+[Artigo 27.º-U — Decisão de aptidão](artigo-0027-u.md)
+
+[Artigo 27.º-V — Inaptidão do local](artigo-0027-v.md)
+
+[Artigo 27.º-W — Pedidos conflituantes](artigo-0027-w.md)
+
+[Artigo 27.º-X — Vistoria e averbamento](artigo-0027-x.md)
+
+[Artigo 27.º-Y — Encerramento](artigo-0027-y.md)
+
+[Artigo 27.º-Z — Impossibilidade de transferência e de instalação](artigo-0027-z.md)
 
 ### CAPÍTULO VI — Funcionamento da farmácia
 
@@ -76,17 +128,59 @@
 
 [Artigo 31.º — Horário de funcionamento](artigo-0031.md)
 
+[Artigo 31.º-A — Período de funcionamento](artigo-0031-a.md)
+
+[Artigo 31.º-B — Fixação dos períodos de funcionamento](artigo-0031-b.md)
+
+[Artigo 31.º-C — Comunicação](artigo-0031-c.md)
+
+[Artigo 31.º-D — Divulgação](artigo-0031-d.md)
+
+[Artigo 31.º-E — Turno de serviço permanente](artigo-0031-e.md)
+
+[Artigo 31.º-F — Turno de regime de reforço](artigo-0031-f.md)
+
+[Artigo 31.º-G — Turno de regime de disponibilidade](artigo-0031-g.md)
+
+[Artigo 31.º-H — Farmácias de turno](artigo-0031-h.md)
+
+[Artigo 31.º-I — Regime de dispensa](artigo-0031-i.md)
+
+[Artigo 31.º-J — Escalas de turnos](artigo-0031-j.md)
+
+[Artigo 31.º-K — Aprovação](artigo-0031-k.md)
+
+[Artigo 31.º-L — Execução](artigo-0031-l.md)
+
 [Artigo 32.º — Evicção obrigatória](artigo-0032.md)
 
 [Artigo 33.º — Identificação](artigo-0033.md)
 
 [Artigo 34.º — Venda ao público](artigo-0034.md)
 
+[Artigo 34.º-A — Dispensa e entrega de medicamentos ao domicílio](artigo-0034-a.md)
+
+[Artigo 34.º-B — Condições de entrega de medicamentos ao domicílio](artigo-0034-b.md)
+
+[Artigo 34.º-C — Sítio na Internet](artigo-0034-c.md)
+
+[Artigo 34.º-D — Comunicação prévia](artigo-0034-d.md)
+
+[Artigo 34.º-E — Registo](artigo-0034-e.md)
+
 [Artigo 35.º — Conservação e prazo de validade](artigo-0035.md)
 
 [Artigo 36.º — Medicamentos esgotados](artigo-0036.md)
 
 [Artigo 37.º — Serviços farmacêuticos](artigo-0037.md)
+
+[Artigo 37.º-A — Carteira de serviços](artigo-0037-a.md)
+
+[Artigo 37.º-B — Requisitos para a prestação de serviços](artigo-0037-b.md)
+
+[Artigo 37.º-C — Informação](artigo-0037-c.md)
+
+[Artigo 37.º-D — Registo](artigo-0037-d.md)
 
 [Artigo 38.º — Documentos](artigo-0038.md)
 
@@ -108,7 +202,7 @@
 
 [Artigo 45.º — Postos farmacêuticos móveis](artigo-0045.md)
 
-[Artigo 46.º — Transformação de postos farmacêuticos permanentes](artigo-0046.md)
+[Artigo 46.º — Transformação de postos farmacêuticos](artigo-0046.md)
 
 ### CAPÍTULO IX — Disposições complementares
 
@@ -128,13 +222,23 @@
 
 [Artigo 54.º — Destino das coimas](artigo-0054.md)
 
+[Artigo 54.º-A — Nulidade](artigo-0054-a.md)
+
+[Artigo 54.º-B — Notários](artigo-0054-b.md)
+
+[Artigo 54.º-C — Taxas](artigo-0054-c.md)
+
 ### CAPÍTULO X — Disposições transitórias e finais
 
 [Artigo 55.º — Acumulação de funções farmacêuticas](artigo-0055.md)
 
-[Artigo 56.º — Entidades do sector social da economia](artigo-0056.md)
+[Artigo 56.º — Formulários](artigo-0056.md)
 
 [Artigo 57.º — Sítio da Internet](artigo-0057.md)
+
+[Artigo 57.º-A — Comunicação eletrónica](artigo-0057-a.md)
+
+[Artigo 57.º-B — Normas transitórias](artigo-0057-b.md)
 
 [Artigo 58.º — Norma revogatória](artigo-0058.md)
 

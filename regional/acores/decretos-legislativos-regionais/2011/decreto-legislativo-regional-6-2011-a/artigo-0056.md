@@ -1,3 +1,5 @@
-###### Artigo 56.º — Entidades do sector social da economia
+###### Artigo 56.º — Formulários
 
-As entidades do sector social da economia que sejam proprietárias de farmácias devem proceder, no prazo de um ano a partir da entrada em vigor do presente diploma, às adaptações necessárias ao cumprimento dos requisitos previstos no artigo 15.º
+O departamento da administração regional autónoma competente em matéria de saúde pode disponibilizar no Portal do Governo Regional dos Açores e no Portal da Saúde os formulários necessários para a execução do presente diploma.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 29/2012/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/29-2012-178495), publicado em 2012-06-26.
