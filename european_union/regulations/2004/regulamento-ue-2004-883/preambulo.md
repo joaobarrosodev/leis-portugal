@@ -8,17 +8,17 @@ O PARLAMENTO EUROPEU E O CONSELHO DA UNIÃO EUROPEIA,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia, e, nomeadamente, os seus artigos 42.º e 308.º,
 
-Tendo em conta a proposta da Comissão, apresentada após consulta aos parceiros sociais e à Comissão Administrativa para a Segurança Social dos Trabalhadores Migrantes ([^1^](http://publications.europa.eu/resource/cellar/55b0cd39-2c4e-465b-9d0d-a460a0abfdf2.0018.03/DOC_1#E0001)),
+Tendo em conta a proposta da Comissão, apresentada após consulta aos parceiros sociais e à Comissão Administrativa para a Segurança Social dos Trabalhadores Migrantes ([^1^](http://publications.europa.eu/resource/cellar/70134a46-7fc1-43aa-bf7c-a303f9ca235e.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social Europeu ([^2^](http://publications.europa.eu/resource/cellar/55b0cd39-2c4e-465b-9d0d-a460a0abfdf2.0018.03/DOC_1#E0002)),
+Tendo em conta o parecer do Comité Económico e Social Europeu ([^2^](http://publications.europa.eu/resource/cellar/70134a46-7fc1-43aa-bf7c-a303f9ca235e.0018.03/DOC_1#E0002)),
 
-Deliberando nos termos do artigo 251.º do Tratado ([^3^](http://publications.europa.eu/resource/cellar/55b0cd39-2c4e-465b-9d0d-a460a0abfdf2.0018.03/DOC_1#E0003)),
+Deliberando nos termos do artigo 251.º do Tratado ([^3^](http://publications.europa.eu/resource/cellar/70134a46-7fc1-43aa-bf7c-a303f9ca235e.0018.03/DOC_1#E0003)),
 
 (1) As regras de coordenação dos sistemas nacionais de segurança social inscrevem-se no âmbito da livre circulação de pessoas e devem contribuir para a melhoria do seu nível de vida e das suas condições de emprego.
 
 (2) O Tratado não estabelece outros poderes além dos do artigo 308.º para a adopção de medidas adequadas em matéria de segurança social para pessoas que não sejam trabalhadores por conta de outrem.
 
-(3) O Regulamento (CEE) n.º 1408/71 do Conselho, de 14 de Junho de 1971, relativo à aplicação dos regimes de segurança social aos trabalhadores assalariados, aos trabalhadores não assalariados e aos membros das suas famílias que se deslocam no interior da Comunidade ([^4^](http://publications.europa.eu/resource/cellar/55b0cd39-2c4e-465b-9d0d-a460a0abfdf2.0018.03/DOC_1#E0004)), foi alterado e actualizado em numerosas ocasiões, a fim de ter em conta não só a evolução verificada a nível comunitário, nomeadamente os acórdãos do Tribunal de Justiça, mas também as alterações introduzidas nas legislações a nível nacional. Esses factores contribuíram para tornar complexas e extensas as regras comunitárias de coordenação. Por conseguinte, a substituição dessas regras por outras mais modernas e simplificadas é essencial para alcançar o objectivo da livre circulação de pessoas.
+(3) O Regulamento (CEE) n.º 1408/71 do Conselho, de 14 de Junho de 1971, relativo à aplicação dos regimes de segurança social aos trabalhadores assalariados, aos trabalhadores não assalariados e aos membros das suas famílias que se deslocam no interior da Comunidade ([^4^](http://publications.europa.eu/resource/cellar/70134a46-7fc1-43aa-bf7c-a303f9ca235e.0018.03/DOC_1#E0004)), foi alterado e actualizado em numerosas ocasiões, a fim de ter em conta não só a evolução verificada a nível comunitário, nomeadamente os acórdãos do Tribunal de Justiça, mas também as alterações introduzidas nas legislações a nível nacional. Esses factores contribuíram para tornar complexas e extensas as regras comunitárias de coordenação. Por conseguinte, a substituição dessas regras por outras mais modernas e simplificadas é essencial para alcançar o objectivo da livre circulação de pessoas.
 
 (4) É necessário respeitar as características próprias das legislações nacionais de segurança social e elaborar unicamente um sistema de coordenação.
 
@@ -53,6 +53,8 @@ Deliberando nos termos do artigo 251.º do Tratado ([^3^](http://publications.eu
 (18) É necessário derrogar essa regra geral em situações específicas que justifiquem outros critérios de aplicabilidade.
 
 (18-A) O princípio de uma única legislação aplicável é de grande importância e deverá ser reforçado. Isto não deve significar, porém, que a simples atribuição de uma prestação, nos termos do presente regulamento e incluindo o pagamento das contribuições de seguro ou da cobertura de seguro do beneficiário, torne a legislação do Estado-Membro cuja instituição tenha atribuído a referida prestação aplicável a essa pessoa.
+
+(18-B) No Anexo III do Regulamento (CEE) n.º 3922/91 do Conselho, de 16 de dezembro de 1991, relativo à harmonização de normas técnicas e dos procedimentos administrativos no setor da aviação civil ([^5^](http://publications.europa.eu/resource/cellar/70134a46-7fc1-43aa-bf7c-a303f9ca235e.0018.03/DOC_1#E0005)), o conceito de «base» para os membros das tripulações de voo e das tripulações de cabina é definido como o local designado pelo operador para um membro da tripulação no qual este inicia e termina normalmente um período de trabalho ou uma série de períodos de trabalho e no qual, em circunstâncias normais, o operador não é responsável pelo alojamento desse membro da tripulação. A fim de facilitar a aplicação do Título II do presente regulamento a membros de tripulações de voo e de tripulações de cabina, justifica-se que o conceito de «base» seja usado como critério para determinar a legislação aplicável aos membros das tripulações de voo e das tripulações de cabina. Contudo, a legislação aplicável aos membros das tripulações de voo e das tripulações de cabina deverá permanecer estável e o princípio de «base» não deverá dar origem a mudanças frequentes da legislação aplicável devido aos modelos de trabalho do setor ou à procura sazonal.
 
 (19) Nalguns casos, tanto a mãe como o pai podem beneficiar das prestações de maternidade e de paternidade equiparadas e uma vez que, para o pai, essas prestações são diferentes das prestações parentais e podem ser equiparadas às prestações de maternidade *stricto sensu*, na medida em que são concedidas durante os primeiros meses da vida de um recém-nascido, é conveniente regulamentar conjuntamente as prestações de maternidade e de paternidade equiparadas.
 

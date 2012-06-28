@@ -1,10 +1,18 @@
 ###### Artigo 13.º — Exercício de actividades em dois ou mais Estados-Membros
 
-1. A pessoa que exerça normalmente uma actividade por conta de outrem em dois ou mais Estados-Membros está sujeita à legislação:
+1. A pessoa que exerça normalmente uma atividade por conta de outrem em dois ou mais Estados-Membros está sujeita:
 
-a) Do Estado-Membro de residência, se exercer parte substancial da sua actividade nesse Estado-Membro ou se depender de várias empresas ou empregadores que tenham a sua sede ou domicílio em diferentes Estados-Membros;
+a) À legislação do Estado-Membro de residência, se exercer uma parte substancial da sua atividade nesse Estado-Membro; ou
 
-b) Do Estado-Membro em que a empresa ou o empregador tem a sua sede ou domicílio, se não exercer uma parte substancial das suas actividades no Estado-Membro de residência.
+b) Se não exercer uma parte substancial da sua atividade no Estado-Membro de residência:
+
+i) à legislação do Estado-Membro no qual a empresa ou o empregador tem a sede ou o centro de atividades, se depender de uma empresa ou empregador, ou
+
+ii) à legislação do Estado-Membro no qual as empresas ou o empregadores têm a sede ou o centro de atividades, se depender de duas ou mais empresas ou dois ou mais empregadores que tenham a sua sede ou o seu centro de atividades num único Estado-Membro, ou
+
+iii) à legislação do Estado-Membro no qual a empresa ou o empregador tem a sede ou o centro de atividades, excluindo o Estado-Membro de residência, se depender de duas ou mais empresas ou de dois ou mais empregadores que tenham a sua sede ou o seu centro de atividades em dois Estados-Membros, um dos quais seja o Estado-Membro de residência, ou
+
+iv) à legislação do Estado-Membro de residência se depender de duas ou mais empresas ou de dois ou mais empregadores e, pelo menos, duas dessas empresas ou empregadores tiverem a sua sede ou o seu centro de atividades em diferentes Estados-Membros, excluindo o Estado-Membro de residência.
 
 2. A pessoa que exerça normalmente uma actividade por conta própria em dois ou mais Estados-Membros está sujeita à legislação:
 

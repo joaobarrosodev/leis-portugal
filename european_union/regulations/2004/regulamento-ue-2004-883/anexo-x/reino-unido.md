@@ -4,6 +4,6 @@ a) Crédito de pensão de aposentação [Lei relativa ao crédito de pensão de 
 
 b) Subsídios para candidatos a emprego com base nos rendimentos [Lei relativa aos candidatos a emprego de 1995 e Lei relativa aos candidatos a emprego (Irlanda do Norte) de 1995];
 
-c) Auxílio ao rendimento [Lei relativa às contribuições e prestações de segurança social de 1992 e Lei relativa às contribuições e prestações de segurança social (Irlanda do Norte) de 1992];
+d) Componente de mobilidade do subsídio de subsistência para deficientes [Lei relativa às contribuições e prestações de segurança social de 1992 e Lei relativa às contribuições e prestações de segurança social (Irlanda do Norte) de 1992];
 
-d) Componente de mobilidade do subsídio de subsistência para deficientes [Lei relativa às contribuições e prestações de segurança social de 1992 e Lei relativa às contribuições e prestações de segurança social (Irlanda do Norte) de 1992].
+e) Subsídio de emprego e auxílio com base no rendimento [Welfare Reform Act 2007 e Welfare Reform Act (Irlanda do Norte) 2007)].

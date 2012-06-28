@@ -1,6 +1,6 @@
 ###### Artigo 78.º — Tratamento da informação
 
-1. Os Estados-Membros utilizam progressivamente as novas tecnologias para o intercâmbio, o acesso e o tratamento dos dados necessários para a aplicação do presente regulamento e do regulamento de aplicação. A Comissão das Comunidades Europeias apoia as actividades de interesse comum logo que os Estados-Membros tenham criado esses serviços de tratamento da informação.
+1. Os Estados-Membros utilizam progressivamente as novas tecnologias para o intercâmbio, o acesso e o tratamento dos dados necessários para a aplicação do presente regulamento e do regulamento de aplicação. A [**►M3**](http://publications.europa.eu/resource/celex/32012R0465) Comissão Europeia**◄** apoia as actividades de interesse comum logo que os Estados-Membros tenham criado esses serviços de tratamento da informação.
 
 2. Cada Estado-Membro é responsável pela gestão da sua parte dos serviços de tratamento da informação em conformidade com as disposições comunitárias em matéria de protecção das pessoas singulares no que respeita ao tratamento e à livre circulação de dados pessoais.
 

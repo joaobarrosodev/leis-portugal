@@ -12,6 +12,6 @@ d) Favorecer tanto quanto possível o recurso a novas tecnologias para facilitar
 
 e) Exercer qualquer outra função que decorra da sua competência nos termos do presente regulamento e do regulamento de aplicação ou de qualquer acordo ou instrumento celebrado no âmbito dos mesmos;
 
-f) Apresentar à Comissão das Comunidades Europeias propostas relevantes em matéria de coordenação dos regimes de segurança social, tendo em vista melhorar e modernizar o acervo comunitário através da elaboração de regulamentos posteriores ou mediante outros instrumentos previstos pelo Tratado;
+f) Apresentar à [**►M3**](http://publications.europa.eu/resource/celex/32012R0465) Comissão Europeia**◄** propostas relevantes em matéria de coordenação dos regimes de segurança social, tendo em vista melhorar e modernizar o acervo comunitário através da elaboração de regulamentos posteriores ou mediante outros instrumentos previstos pelo Tratado;
 
 g) Determinar os elementos a ter em consideração para a regularização das contas relativas aos encargos imputáveis às instituições dos Estados-Membros nos termos do presente regulamento e aprovar as contas anuais entre as referidas instituições com base num relatório da Comissão de Contas referida no artigo 74.º

@@ -8,7 +8,7 @@
 
 — tendo em conta apenas esses períodos, não tiver sido adquirido nenhum direito às prestações ao abrigo dessa legislação.
 
-1. Para efeitos do presente artigo, o termo «períodos» designa todos os períodos de seguro, emprego, actividade por conta própria ou residência que dêem direito à prestação em causa, ou que originem directamente o seu aumento.
+Para efeitos do presente artigo, o termo «períodos» designa todos os períodos de seguro, emprego, actividade por conta própria ou residência que dêem direito à prestação em causa, ou que originem directamente o seu aumento.
 
 2. Para efeitos do artigo 52.º, n.º 1, alínea b), subalínea i), a instituição competente de cada um dos Estados-Membros em causa tem em conta os períodos referidos no n.º 1.
 

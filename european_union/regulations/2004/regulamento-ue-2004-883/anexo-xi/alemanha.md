@@ -2,7 +2,7 @@
 
 1. Não obstante o disposto na alínea a) do artigo 5.º do presente regulamento e no ponto 1 do n.º 4 do artigo 5.º do Sozialgesetzbuch VI (Livro VI do Código Social), uma pessoa que receba uma pensão por velhice ao abrigo da legislação de outro Estado-Membro pode requerer a cobertura do seguro obrigatório ao abrigo do regime alemão de seguro de pensão.
 
-2. Não obstante o disposto na alínea a) do artigo 5.º do presente regulamento e nos n.^os^ 1 e 3 do artigo 7.º do Sozialgesetzbuch VI (Livro VI do Código Social), uma pessoa que esteja abrangida pelo seguro obrigatório noutro Estado-Membro ou que receba uma pensão por velhice ao abrigo da legislação de outro Estado-Membro pode subscrever o regime de seguro voluntário na Alemanha.
+2. Sem prejuízo do artigo 5.º, alínea a), do presente regulamento e do artigo 7.º do Sozialgesetzbuch VI (Livro VI do Código Social), uma pessoa que esteja abrangida pelo seguro obrigatório noutro Estado-Membro, ou que receba uma pensão por velhice ao abrigo da legislação de outro Estado-Membro, pode subscrever o regime de seguro voluntário na Alemanha.
 
 3. Para efeitos da atribuição de prestações pecuniárias ao abrigo do § 47(1) do Sozialgesetzbuch V, do §47(1) do Sozialgesetzbuch VII e do §200(2) do Reichsversicherungsordnung a pessoas seguradas residentes noutro Estado-Membro, os regimes de seguro alemães calculam o pagamento líquido, que é utilizado para avaliar as prestações, como se a pessoa segurada residisse em território alemão, a menos que a pessoa segurada requeira uma avaliação com base no pagamento líquido que efectivamente recebe.
 

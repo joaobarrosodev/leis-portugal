@@ -26,6 +26,7 @@
 | 2. Regime dos marítimos: |  |  |  |  |  |  |
 | – inaptidão para a navegação | Não concordância | Não concordância | Não concordância | Não concordância | Não concordância |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0988) ————— |  |  |  |  |  |  |
+| [▼C1](http://publications.europa.eu/resource/celex/32004R0883R%2801%29) |  |  |  |  |  |  |
 
 | Estados-Membros | Regimes aplicados pelas instituições dos Estados-Membros que tenham tomado a decisão de reconhecer o estado de invalidez | Regimes aplicados pelas instituições francesas vinculados pela decisão em caso de concordância |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -34,15 +35,16 @@
 | BÉLGICA | 1. Regime geral | Concordância | Não concordância | Não concordância | Concordância | Não concordância | Não concordância | Concordância | Não concordância | Não concordância | Não concordância | Não concordância | Não concordância |
 | 2. Regime mineiro |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | – invalidez geral parcial | Concordância | Não concordância | Não concordância | Concordância | Não concordância | Não concordância | Concordância | Não concordância | Não concordância | Não concordância | Não concordância | Não concordância |  |
-| – invalidez profissional | Não concordância | Não concordância | Não concordância | Não concordância | Não concordância | Não concordância | Não concordância | Não concordância | Concordância [(^2^)](http://publications.europa.eu/resource/cellar/55b0cd39-2c4e-465b-9d0d-a460a0abfdf2.0018.03/DOC_1#E0012) |  |  |  |  |
-| 3. Regime dos marítimos | Concordância [(^1^)](http://publications.europa.eu/resource/cellar/55b0cd39-2c4e-465b-9d0d-a460a0abfdf2.0018.03/DOC_1#E0011) | Não concordância | Não concordância | Concordância [(^1^)](http://publications.europa.eu/resource/cellar/55b0cd39-2c4e-465b-9d0d-a460a0abfdf2.0018.03/DOC_1#E0011) | Não concordância | Não concordância | Concordância [(^1^)](http://publications.europa.eu/resource/cellar/55b0cd39-2c4e-465b-9d0d-a460a0abfdf2.0018.03/DOC_1#E0011) | Não concordância | Não concordância | Não concordância | Não concordância | Não concordância |  |
+| – invalidez profissional | Não concordância | Não concordância | Não concordância | Não concordância | Não concordância | Não concordância | Não concordância | Não concordância | Concordância [(^2^)](http://publications.europa.eu/resource/cellar/70134a46-7fc1-43aa-bf7c-a303f9ca235e.0018.03/DOC_1#E0013) |  |  |  |  |
+| 3. Regime dos marítimos | Concordância [(^1^)](http://publications.europa.eu/resource/cellar/70134a46-7fc1-43aa-bf7c-a303f9ca235e.0018.03/DOC_1#E0012) | Não concordância | Não concordância | Concordância [(^1^)](http://publications.europa.eu/resource/cellar/70134a46-7fc1-43aa-bf7c-a303f9ca235e.0018.03/DOC_1#E0012) | Não concordância | Não concordância | Concordância [(^1^)](http://publications.europa.eu/resource/cellar/70134a46-7fc1-43aa-bf7c-a303f9ca235e.0018.03/DOC_1#E0012) | Não concordância | Não concordância | Não concordância | Não concordância | Não concordância |  |
 | ITÁLIA | 1. Regime geral |  |  |  |  |  |  |  |  |  |  |  |  |
 | – invalidez dos operários | Concordância | Não concordância | Não concordância | Concordância | Não concordância | Não concordância | Concordância | Não concordância | Não concordância | Não concordância | Não concordância | Não concordância |  |
 | – invalidez dos empregados | Concordância | Não concordância | Não concordância | Concordância | Não concordância | Não concordância | Concordância | Não concordância | Não concordância | Não concordância | Não concordância | Não concordância |  |
 | 2. Regime dos marítimos |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | – inaptidão para a navegação | Não concordância | Não concordância | Não concordância | Não concordância | Não concordância | Não concordância | Não concordância | Não concordância | Não concordância | Não concordância | Não concordância | Não concordância |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0988) ————— |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| (^1^) Desde que a invalidez reconhecida pelas instituições belgas seja geral. (^2^) Apenas se a instituição belga reconheceu a inaptidão para o trabalho no fundo e à superfície. |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| [▼C1](http://publications.europa.eu/resource/celex/32004R0883R%2801%29) |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| (^1^)Desde que a invalidez reconhecida pelas instituições belgas seja geral. (^2^)Apenas se a instituição belga reconheceu a inaptidão para o trabalho no fundo e à superfície. |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 | Estados-Membros | Regimes aplicados pelas instituições dos Estados-Membros que tenham tomado a decisão de reconhecer o estado de invalidez | Regimes aplicados pelas instituições italianas vinculados pela decisão em caso de concordância |  |  |
 | --- | --- | --- | --- | --- |
