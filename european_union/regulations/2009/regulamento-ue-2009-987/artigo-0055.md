@@ -1,6 +1,6 @@
 ###### Artigo 55.º — Condições e limites da manutenção do direito às prestações para o desempregado que se desloque para outro Estado-Membro
 
-1. Para poder beneficiar do disposto no artigo 64.º do regulamento de base, o desempregado que se desloque para outro Estado-Membro informa, antes da partida, a instituição competente e requer a essa instituição um documento que ateste que continua a ter direito às prestações nas condições estabelecidas na alínea b) do n.º 1 do artigo 64.º do regulamento de base.
+1. Para poder beneficiar do disposto nos artigos 64.º ou 65.º-A do regulamento de base, a pessoa desempregada que se desloque para outro Estado-Membro informa, antes da partida, a instituição competente e requer um documento que ateste que continua a ter direito às prestações nas condições estabelecidas no artigo 64.º, n.º 1, alínea b), do regulamento de base.
 
 Esta instituição informa-o das obrigações que lhe incumbem e faculta-lhe o referido documento, que menciona, nomeadamente:
 
@@ -25,3 +25,5 @@ A pedido da instituição competente, a instituição do Estado-Membro para onde
 5. A instituição do Estado-Membro para onde se deslocou o desempregado procede ou manda proceder ao controlo, como se se tratasse de um desempregado beneficiário de prestações ao abrigo da legislação por ela aplicada. Se necessário, informa imediatamente a instituição competente da ocorrência de quaisquer factos previstos na alínea d) do n.º 1.
 
 6. As autoridades ou as instituições competentes de dois ou mais Estados-Membros podem definir entre si procedimentos específicos e prazos para o acompanhamento da situação do desempregado, assim como outras medidas destinadas a favorecer a procura de emprego por parte dos desempregados que se deslocam para um destes Estados-Membros ao abrigo do artigo 64.º do regulamento de base.
+
+7. Os n.^os^ 2 a 6 aplicam-se, com as necessárias adaptações, à situação abrangida pelo artigo 65.º-A, n.º 3, do regulamento de base.

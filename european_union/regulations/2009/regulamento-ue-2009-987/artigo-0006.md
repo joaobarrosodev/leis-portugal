@@ -4,9 +4,9 @@
 
 a) A legislação do Estado-Membro em que a pessoa exerce efectivamente a sua actividade profissional por conta de outrem ou por conta própria, se esta actividade for exercida em apenas um Estado-Membro;
 
-b) A legislação do Estado-Membro de residência, quando aí exerça uma parte da ou das suas actividades ou quando não exerça uma actividade por conta de outrem ou por conta própria;
+b) A legislação do Estado-Membro de residência, se a pessoa em causa exercer uma atividade por conta de outrem ou por conta própria em dois ou mais Estados-Membros e exercer uma parte da sua atividade ou atividades no Estado-Membro de residência, ou se a pessoa em causa não exercer qualquer atividade por conta de outrem nem por conta própria;
 
-c) A legislação do Estado-Membro cuja aplicação foi pedida em primeiro lugar, quando a pessoa exerce uma actividade ou actividades em dois ou mais Estados-Membros.
+c) Em todos os outros casos, a legislação do Estado-Membro cuja aplicação foi requerida em primeiro lugar, se a pessoa exercer uma atividade ou atividades em dois ou mais Estados-Membros.
 
 2. Em caso de divergência entre as instituições ou as autoridades de dois ou mais Estados-Membros quanto à instituição indicada para conceder as prestações pecuniárias ou em espécie, o interessado, que poderia habilitar-se às prestações se não houvesse contestação, beneficia, a título provisório, das prestações previstas na legislação aplicada pela instituição do lugar de residência ou, se o interessado não residir no território de um dos Estados-Membros em causa, das prestações previstas na legislação aplicada pela instituição à qual o pedido foi apresentado em primeiro lugar.
 

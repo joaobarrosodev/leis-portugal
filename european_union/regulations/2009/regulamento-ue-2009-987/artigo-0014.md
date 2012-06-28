@@ -8,11 +8,13 @@
 
 4. Para efeitos da aplicação do n.º 2 do artigo 12.º do regulamento de base, o critério para determinar se a actividade que um trabalhador por conta própria vai efectuar noutro Estado-Membro é «semelhante» à actividade por conta própria normalmente exercida é o da natureza real da actividade e não o da qualificação de actividade por conta de outrem ou por conta própria eventualmente dada a esta actividade pelo outro Estado-Membro.
 
-5. Para efeitos da aplicação do n.º 1 do artigo 13.º do regulamento de base, por uma pessoa que «exerça normalmente uma actividade por conta de outrem em dois ou mais Estados-Membros» entende-se, em especial, uma pessoa que:
+5. Para efeitos da aplicação do artigo 13.º, n.º 1, do regulamento de base, entende-se por pessoa que «exerça normalmente uma atividade por conta de outrem em dois ou mais Estados-Membros» uma pessoa que, simultaneamente ou em alternância, exerce, para a mesma empresa ou empregador ou para várias empresas ou empregadores, uma ou mais atividades distintas em dois ou mais Estados-Membros.
 
-a) Mantendo embora uma actividade num Estado-Membro, exerce simultaneamente outra actividade em outro ou outros Estados-Membros, independentemente da duração e da natureza da segunda actividade;
+5-A. Para efeitos da aplicação do Título II do regulamento de base, «sede ou centro de atividades» refere-se à sede social ou ao centro de atividades operacionais onde as decisões essenciais da empresa são adotadas e onde são executadas as funções da sua administração central.
 
-b) Exerce permanentemente actividades em alternância, com excepção de actividades de âmbito marginal, em dois ou mais Estados-Membros, independentemente da frequência ou da regularidade da alternância.
+Para efeitos do artigo 13.º, n.º 1, do regulamento de base, um membro assalariado de uma tripulação de voo ou de cabina que efetue normalmente serviços aéreos de passageiros ou de carga em dois ou mais Estados-Membros fica sujeito à legislação do Estado-Membro em que está localizada a base, tal como definida no Anexo III do Regulamento (CEE) n.º 3922/91 do Conselho, de 16 de dezembro de 1991, relativo à harmonização de normas técnicas e dos procedimentos administrativos no setor da aviação civil ([^6^](http://publications.europa.eu/resource/cellar/bd1a1b75-8dee-4bd0-ad37-c543eeb11055.0018.03/DOC_1#E0006)).
+
+5-B. As atividades marginais não são tidas em conta para efeitos da determinação da legislação aplicável nos termos do artigo 13.º do regulamento de base. O artigo 16.º do regulamento de execução aplica-se a todos os casos abrangidos pelo presente artigo.
 
 6. Para efeitos da aplicação do n.º 2 do artigo 13.º do regulamento de base, por uma pessoa que «exerça normalmente uma actividade por conta própria em dois ou mais Estados-Membros» entende-se uma pessoa que simultânea ou alternadamente exerce uma ou mais actividades distintas por conta própria, independentemente da natureza dessas actividades, em dois ou mais Estados-Membros.
 
