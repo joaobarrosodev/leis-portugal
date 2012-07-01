@@ -186,6 +186,8 @@
 
 [Artigo 61.º — Procedimentos transitórios](artigo-0061.md)
 
+[Artigo 61.º-A — Norma remissiva](artigo-0061-a.md)
+
 [Artigo 62.º — Entrada em vigor](artigo-0062.md)
 
 [Assinatura](assinatura.md)

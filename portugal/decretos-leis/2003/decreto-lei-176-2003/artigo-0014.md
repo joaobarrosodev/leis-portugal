@@ -20,9 +20,11 @@
 
 6 - A majoração prevista no n.º 4 incide sobre o valor dos respectivos subsídios e das respectivas majorações e bonificações previstas na lei.
 
-7 - Sempre que haja modificação da composição do agregado familiar que determina a alteração dos rendimentos de referência, o escalão de rendimentos de que depende a modulação dos montantes do abono de família para crianças e jovens deve ser reavaliado.
+7 - Após apresentação da prova anual, sempre que haja modificação dos rendimentos ou da composição do agregado familiar que determine a alteração dos rendimentos de referência, o escalão de rendimentos de que depende a modulação dos montantes do abono de família para crianças e jovens pode ser reavaliado, em termos a definir em diploma próprio.
 
 8 - Os efeitos decorrentes da reavaliação, prevista no número anterior, produzem-se a partir do mês seguinte àquele em que ocorreram os factos determinantes da alteração do escalão.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 133/2012 - Diário da República n.º 123/2012, Série I de 2012-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2012-178491), em vigor a partir de 2012-07-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 116/2010 - Diário da República n.º 206/2010, Série I de 2010-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2010-308078), produz efeitos a partir de 2010-11-01
 
