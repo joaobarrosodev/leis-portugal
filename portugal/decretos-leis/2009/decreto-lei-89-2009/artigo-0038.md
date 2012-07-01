@@ -6,8 +6,10 @@
 
 3 - Para efeitos de delimitação dos períodos de atribuição dos subsídios, são tidas em consideração as licenças ou faltas já gozadas até à data de entrada em vigor do Código do Trabalho, revisto pela Lei n.º 7/2009, de 12 de Fevereiro.
 
-4 - A atribuição do subsídio parental inicial exclusivo do pai pelo período a que se refere o n.º 1 do artigo 14.º, apenas é aplicável nas situações em que o facto determinante do direito tenha ocorrido após a entrada em vigor do Código do Trabalho, revisto pela Lei n.º 7/2009, de 12 de Fevereiro.
+4 - A atribuição do subsídio parental inicial exclusivo do pai pelo período a que se refere a alínea a) do n.º 1 do artigo 14.º apenas é aplicável nas situações em que o facto determinante do direito tenha ocorrido após a entrada em vigor do Código do Trabalho, revisto pela Lei n.º 7/2009, de 12 de Fevereiro.
 
 5 - As diferenças entre os montantes das remunerações efectivamente pagas, após a entrada em vigor do Código do Trabalho, revisto pela Lei n.º 7/2009, de 12 de Fevereiro, e os valores apurados em relação a cada um dos subsídios nos termos dos números anteriores, são pagos pelas respectivas entidades empregadoras.
 
 6 - Nos casos em que não tenha sido entregue a nova declaração prevista no n.º 1, a entidade empregadora notifica o trabalhador, nos três dias úteis seguintes à data de entrada em vigor do presente decreto-lei, da possibilidade de exercer aquele direito no prazo de 15 dias.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 40/2009 - Diário da República n.º 109/2009, Série I de 2009-06-05](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/40-2009-494222), em vigor a partir de 2009-05-01
