@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1991-07-01 | Decreto-Lei n.º 141/91 |
 | 1999-08-01 | Decreto-Lei n.º 265/99 |
 | 2010-09-04 | Lei n.º 23/2010 |
+| 2012-07-01 | Decreto-Lei n.º 133/2012 |
