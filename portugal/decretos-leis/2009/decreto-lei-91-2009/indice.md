@@ -54,6 +54,8 @@
 
 [Artigo 21.º — Subsídio para assistência a neto](artigo-0021.md)
 
+[Artigo 21.º-A — Prestação compensatória dos subsídios de férias e de Natal](artigo-0021-a.md)
+
 ##### Subsecção III — Registo de remunerações por equivalência
 
 [Artigo 22.º — Registo de remunerações por equivalência à entrada de contribuições](artigo-0022.md)
@@ -91,6 +93,8 @@
 [Artigo 36.º — Montante do subsídio para assistência a filho com deficiência ou doença crónica](artigo-0036.md)
 
 [Artigo 37.º — Montante do subsídio para assistência a neto](artigo-0037.md)
+
+[Artigo 37.º-A — Montante da prestação compensatória](artigo-0037-a.md)
 
 [Artigo 38.º — Montante mínimo](artigo-0038.md)
 

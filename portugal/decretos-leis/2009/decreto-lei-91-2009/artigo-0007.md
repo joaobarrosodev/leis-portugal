@@ -20,10 +20,10 @@ h) Subsídio para assistência a filho com deficiência ou doença crónica;
 
 i) Subsídio para assistência a neto.
 
-2 - O direito aos subsídios previstos nas alíneas c) a h) do número anterior apenas é reconhecido, após o nascimento do filho, aos beneficiários que não estejam impedidos ou inibidos totalmente do exercício do poder paternal, com excepção do direito da mãe ao subsídio parental inicial de 14 semanas e do subsídio por riscos específicos durante a amamentação.
+2 - A proteção regulada no presente capítulo integra, também, a atribuição de prestações pecuniárias compensatórias de subsídios de férias, de Natal ou outros de natureza análoga.
 
-3 - A protecção conferida aos trabalhadores independentes não integra os subsídios previstos nas alíneas g) e i) do número anterior.
+3 - O direito aos subsídios previstos nas alíneas c) a h) do n.º 1 apenas é reconhecido, após o nascimento do filho, aos beneficiários que não estejam impedidos ou inibidos totalmente do exercício do poder paternal, com exceção do direito da mãe ao subsídio parental inicial de 14 semanas e do subsídio por riscos específicos durante a amamentação.
 
-> Nota: [Artigo 5.º, Lei n.º 65/2023 - Diário da República n.º 224/2023, Série I de 2023-11-20](https://diariodarepublica.pt/dr/detalhe/lei/65-2023-224461524) As alterações introduzidas ao presente artigo produzem efeitos com a entrada em vigor do Orçamento do Estado posterior a 20-11-2023.
+4 - A proteção conferida aos trabalhadores independentes não integra os subsídios previstos nas alíneas g) e i) do n.º 1 nem as prestações previstas no n.º 2.
 
-> Nota: [Artigo 6.º, Lei n.º 90/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/90-2019-124417103) Entra em vigor com o Orçamento do Estado posterior à sua publicação.
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 133/2012 - Diário da República n.º 123/2012, Série I de 2012-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2012-178491), em vigor a partir de 2012-07-01
