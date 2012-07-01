@@ -37,3 +37,5 @@ Qualquer anúncio respeitante a uma oferta pública de valores mobiliários ou a
 17. Brochura.
 
 18. Anúncio na internet, incluído sob a forma de faixas publicitárias.
+
+Se não for exigido um prospeto nos termos da Diretiva 2003/71/CE, qualquer anúncio publicitário deve incluir um aviso nesse sentido, a menos que o emitente, o oferente ou pessoa que solicita a admissão à negociação num mercado regulamentado decidam publicar um prospeto em conformidade com a Diretiva 2003/71/CE e com o presente regulamento.

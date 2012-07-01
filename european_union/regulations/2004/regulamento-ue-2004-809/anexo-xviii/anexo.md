@@ -5,10 +5,10 @@ Quadro de combinações
 |  | DOCUMENTO DE REGISTO |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | MODELOS | MÓDULO COMPLEMENTAR |  |  |  |  |  |
-| TIPOS DE VALORES MOBILIÁRIOS | Acções | Títulos de dívida e instrumentos derivados (< 50 000 euros) | Títulos de dívida e instrumentos derivados (> ou = 50 000 euros) | Valores mobiliários garantidos por activos | Títulos de dívida e instrumentos derivados de bancos | Informações *pro forma* |
+| TIPOS DE VALORES MOBILIÁRIOS | Acções | Títulos de dívida e instrumentos derivados (< [**►M5**](http://publications.europa.eu/resource/celex/32012R0486) 100 000**◄** euros) | Títulos de dívida e instrumentos derivados (> ou = [**►M5**](http://publications.europa.eu/resource/celex/32012R0486) 100 000**◄** euros) | Valores mobiliários garantidos por activos | Títulos de dívida e instrumentos derivados de bancos | Informações *pro forma* |
 | Acções (acções privilegiadas, acções reembolsáveis, acções com direitos preferenciais de subscrição, etc.) |  |  |  |  |  |  |
-| Obrigações (normais, de rendimento variável, estruturadas, etc.) com um valor nominal inferior a 50 000 euros |  | ou |  |  | ou |  |
-| Obrigações (normais, de rendimento variável, estruturadas, etc.) com um valor nominal igual ou superior a 50 000 euros |  |  | ou |  | ou |  |
+| Obrigações (normais, de rendimento variável, estruturadas, etc.) com um valor nominal inferior a [**►M5**](http://publications.europa.eu/resource/celex/32012R0486) 100 000**◄** euros |  | ou |  |  | ou |  |
+| Obrigações (normais, de rendimento variável, estruturadas, etc.) com um valor nominal igual ou superior a [**►M5**](http://publications.europa.eu/resource/celex/32012R0486) 100 000**◄** euros |  |  | ou |  | ou |  |
 | Títulos de dívida garantidos por terceiros |  | ou | ou |  | ou |  |
 | Instrumentos derivados garantidos por terceiros |  | ou | ou |  | ou |  |
 | Valores mobiliários garantidos por activos |  |  |  |  |  |  |
@@ -26,8 +26,8 @@ Quadro de combinações
 | MODELOS |  |  |  |
 | TIPOS DE VALORES MOBILIÁRIOS | Organismos de investimento colectivo de tipo fechado | Estados e respectivas autoridades regionais e locais | Organismos públicos internacionais/títulos de dívida garantidos por um estado da OCDE |
 | Acções (acções preferenciais, acções reembolsáveis, acções com direitos preferenciais de subscrição, etc.) |  |  |  |
-| Obrigações (normais, de rendimento variável, estruturadas, etc.) com um valor nominal inferior a 50 000 euros |  |  |  |
-| Obrigações (normais, de rendimento variável, estruturadas, etc.) com um valor nominal igual ou superior a 50 000 euros |  |  |  |
+| Obrigações (normais, de rendimento variável, estruturadas, etc.) com um valor nominal inferior a [**►M5**](http://publications.europa.eu/resource/celex/32012R0486) 100 000**◄** euros |  |  |  |
+| Obrigações (normais, de rendimento variável, estruturadas, etc.) com um valor nominal igual ou superior a [**►M5**](http://publications.europa.eu/resource/celex/32012R0486) 100 000**◄** euros |  |  |  |
 | Títulos de dívida garantidos por terceiros |  |  |  |
 | Instrumentos derivados garantidos por terceiros |  |  |  |
 | Valores mobiliários garantidos por activos |  |  |  |
@@ -43,10 +43,10 @@ Quadro de combinações
 |  | NOTA SOBRE OS VALORES MOBILIÁRIOS |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | MODELOS | MÓDULOS COMPLEMENTARES |  |  |  |  |  |  |
-| TIPOS DE VALORES MOBILIÁRIOS | Acções | Títulos de dívida (< 50 000 euros) | Títulos de dívida (> ou = 50 000 euros) | Instrumentos derivados | Garantias | Valores mobiliários garantidos por activos | Acções subja-centes |
+| TIPOS DE VALORES MOBILIÁRIOS | Acções | Títulos de dívida (< [**►M5**](http://publications.europa.eu/resource/celex/32012R0486) 100 000**◄** euros) | Títulos de dívida (> ou = [**►M5**](http://publications.europa.eu/resource/celex/32012R0486) 100 000**◄** euros) | Instrumentos derivados | Garantias | Valores mobiliários garantidos por activos | Acções subja-centes |
 | Acções (acções preferenciais, acções reembolsáveis, acções com direitos preferenciais de subscrição, etc.) |  |  |  |  |  |  |  |
-| Obrigações (normais, de rendimento variável, estruturadas, etc.) com um valor nominal inferior a 50 000 euros |  |  |  |  |  |  |  |
-| Obrigações (normais, de rendimento variável, estruturadas, etc.) com um valor nominal igual ou superior a 50 000 euros |  |  |  |  |  |  |  |
+| Obrigações (normais, de rendimento variável, estruturadas, etc.) com um valor nominal inferior a [**►M5**](http://publications.europa.eu/resource/celex/32012R0486) 100 000**◄** euros |  |  |  |  |  |  |  |
+| Obrigações (normais, de rendimento variável, estruturadas, etc.) com um valor nominal igual ou superior a [**►M5**](http://publications.europa.eu/resource/celex/32012R0486) 100 000**◄** euros |  |  |  |  |  |  |  |
 | Títulos de dívida garantidos por terceiros |  | ou | ou |  |  |  |  |
 | Instrumentos derivados garantidos por terceiros |  |  |  |  |  |  |  |
 | Valores mobiliários garantidos por activos |  | ou | ou |  |  |  |  |

@@ -32,4 +32,18 @@ b) Que se destina especificamente a promover a eventual subscrição ou aquisiç
 
 11. Por «Estimativa de lucro» entende-se uma previsão de lucros relativa a um exercício financeiro encerrado e para os quais os resultados ainda não foram publicados.
 
-12. Por «Informação objecto de regulamentação obrigatória» entende-se todas as informações que o emitente, ou qualquer pessoa que tenha solicitado a admissão dos valores mobiliários à negociação num mercado regulamentado sem autorização do emitente, deve fornecer nos termos da Directiva 2001/34/CE ou do artigo 4.º da Directiva 2003/6/CE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/3ad7a7bc-cc63-4dd2-bc26-700f4b27f844.0018.03/DOC_1#E0006)).
+12. Por «Informação objecto de regulamentação obrigatória» entende-se todas as informações que o emitente, ou qualquer pessoa que tenha solicitado a admissão dos valores mobiliários à negociação num mercado regulamentado sem autorização do emitente, deve fornecer nos termos da Directiva 2001/34/CE ou do artigo 4.º da Directiva 2003/6/CE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/3f327adc-776e-4c2d-b1ed-56cd3dcefd8f.0018.03/DOC_1#E0006)).
+
+13. Por «Emissão de direitos» entende-se qualquer emissão com direito de preferência legal que permita a subscrição de novas ações e seja exclusivamente destinada aos acionistas existentes. As emissões de direitos incluem também as emissões em que esses direitos de preferência legal são suspensos e substituídos por um instrumento ou uma disposição que conferem direitos quase idênticos aos acionistas existentes, quando apresentam as seguintes características:
+
+a) Os direitos são oferecidos aos acionistas a título gratuito;
+
+b) Os acionistas têm o direito a adquirir novas ações na proporção das suas participações existentes ou, caso existam outros valores mobiliários que dão direito a participar na emissão de ações, na proporção dos seus direitos às ações subjacentes;
+
+c) Os direitos de subscrição são negociáveis e transferíveis ou, se não for esse o caso, as ações associadas a esses direitos são vendidas no final do período da oferta em benefício dos acionistas que não os exerceram;
+
+d) O emitente está em condições, no que diz respeito aos direitos referidos na alínea b), de impor limites, restrições ou exclusões e de tomar todas as medidas que considere apropriadas para lidar com ações próprias, direitos parciais e requisitos impostos pela legislação ou por uma autoridade regulamentar de qualquer país ou território;
+
+e) O período mínimo durante o qual as ações podem ser adquiridas é semelhante ao período para o exercício de direitos legais de preferência ao abrigo do artigo 29.º, n.º 3, da Diretiva 77/91/CEE do Conselho ([^7^](http://publications.europa.eu/resource/cellar/3f327adc-776e-4c2d-b1ed-56cd3dcefd8f.0018.03/DOC_1#E0007));
+
+f) Os direitos caducam após o termo do prazo para o respetivo exercício.

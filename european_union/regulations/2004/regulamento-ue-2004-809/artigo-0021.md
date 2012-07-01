@@ -8,6 +8,22 @@ Todavia, relativamente aos valores mobiliários não abrangidos por tais combina
 
 1. Modelo respeitante ao documento de registo de acções;
 
-2. Modelo respeitante aos documentos de registo dos títulos de dívida e dos instrumentos derivados com um valor nominal unitário inferior a 50 000 euros;
+2. Modelo respeitante aos documentos de registo dos títulos de dívida e dos instrumentos derivados com um valor nominal unitário inferior a [**►M5**](http://publications.europa.eu/resource/celex/32012R0486) 100 000**◄** euros;
 
-3. Modelo respeitante ao documento de registo dos títulos de dívida e dos instrumentos derivados com um valor nominal igual ou superior a 50 000 euros.
+3. Modelo respeitante ao documento de registo dos títulos de dívida e dos instrumentos derivados com um valor nominal igual ou superior a [**►M5**](http://publications.europa.eu/resource/celex/32012R0486) 100 000**◄** euros.
+
+3. O emitente, o oferente e a pessoa que solicita a admissão à negociação num mercado regulamentado podem optar por elaborar um prospeto em conformidade com os modelos proporcionados definidos nos anexos XXIII a XXIX, em vez dos definidos nos anexos I, III, IV, IX, X e XI, como se descreve no segundo parágrafo e desde que se encontrem preenchidas as condições definidas nos artigos 26.º-A, 26.º-B e 26.º-C.
+
+Quando o emitente, o oferente e a pessoa que solicita a admissão à negociação num mercado regulamentado utilizarem essa opção:
+
+a) A referência ao anexo I no anexo XVIII deve ser lida como uma referência aos anexos XXIII ou XXV;
+
+b) A referência ao anexo III no anexo XVIII deve ser lida como uma referência ao anexo XXIV;
+
+c) A referência ao anexo IV no anexo XVIII deve ser lida como uma referência ao anexo XXVI;
+
+d) A referência ao anexo IX no anexo XVIII deve ser lida como uma referência ao anexo XXVII;
+
+e) A referência ao anexo X no anexo XVIII deve ser lida como uma referência ao anexo XXVIII;
+
+f) A referência ao anexo XI no anexo XVIII deve ser lida como uma referência ao anexo XXIX.

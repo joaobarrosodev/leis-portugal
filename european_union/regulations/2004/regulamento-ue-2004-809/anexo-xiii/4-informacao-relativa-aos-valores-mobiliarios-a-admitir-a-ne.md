@@ -14,7 +14,7 @@
 
 4.7 Descrever os direitos, incluindo eventuais restrições dos mesmos, inerentes aos valores mobiliários e o procedimento a observar para o exercício desses direitos.
 
-4.8. Indicar a taxa de juro nominal e disposições relacionadas com os juros devidos: — a data a partir da qual os juros são pagáveis e as datas de vencimento dos juros, — o prazo para a reclamação dos juros e do reembolso do capital. No caso de a taxa não ser fixa, descrição da base em que assenta a sua determinação e do método utilizado para estabelecer uma relação entre ambos: — descrição de eventuais perturbações do mercado ou da liquidação e que afectem a base subjacente, — fornecer as regras de ajustamento aplicáveis a ocorrências relacionadas com a base subjacente, — indicar a identidade do agente de cálculo.
+4.8. Indicar a taxa de juro nominal e disposições relacionadas com os juros devidos: — a data a partir da qual os juros são pagáveis e as datas de vencimento dos juros, — o prazo para a reclamação dos juros e do reembolso do capital. No caso de a taxa não ser fixa, incluir uma declaração que indique o tipo de base subjacente, uma descrição da base em que assenta a sua determinação e do método utilizado para estabelecer uma relação entre ambos. — uma descrição de eventuais perturbações do mercado ou da liquidação que afetem a base subjacente, — regras de ajustamento aplicáveis a ocorrências relacionadas com a base subjacente, — identidade do agente que procede ao cálculo.
 
 4.9. Fornecer a data de vencimento e disposições aplicáveis à amortização do empréstimo, incluindo os procedimentos de reembolso. Quando for contemplada a amortização antecipada, por iniciativa do emitente ou do titular, a mesma deve ser descrita, com indicação das condições de amortização.
 

@@ -4,7 +4,7 @@
 
 Os elementos de informação financeira podem incluir informações *pro forma* elaboradas nos termos do anexo II. Neste contexto, se o emitente tiver assumido um compromisso financeiro significativo, as informações *pro forma* devem ilustrar os efeitos previsíveis da operação que o emitente concordou em realizar, e as referências do anexo II à «operação» devem ser interpretadas em conformidade.
 
-2. Perante pedidos apresentados nos termos do n.º 1, a autoridade competente deve basear-se nos requisitos constantes do ponto 20.1 do anexo I, no que respeita ao conteúdo das informações financeiras e aos princípios de contabilidade e auditoria aplicáveis, sem prejuízo de adaptações que possam impor-se por força de algum dos seguintes factores:
+2. [**►M5**](http://publications.europa.eu/resource/celex/32012R0486) Perante pedidos apresentados nos termos do n.º 1, primeiro parágrafo, a autoridade competente deve basear-se nos requisitos constantes dos pontos 20.1 do anexo I, 15.1 do anexo XXIII, 20.1 do anexo XXV, 11.1 do anexo XXVII e 20.1 do anexo XXVIII, no que respeita ao conteúdo das informações financeiras e aos princípios de contabilidade e auditoria aplicáveis, sem prejuízo de adaptações que possam impor-se por força de algum dos seguintes fatores:**◄**
 
 a) Natureza dos valores mobiliários;
 
@@ -20,7 +20,7 @@ Se, num determinado caso, a obrigação estabelecida no n.º 1 do artigo 5.º da
 
 4. Para efeitos do n.º 1, um emitente deve ser considerado como tendo um historial financeiro complexo se se verificarem cumulativamente as seguintes condições:
 
-a) A sua empresa, no momento em que o prospecto é elaborado, não está integralmente representada com precisão nas informações financeiras históricas cujo fornecimento lhe é imposto pelo ponto 20.1 do anexo I;
+a) A sua empresa, no momento em que o prospeto é elaborado, não está integralmente representada com precisão nas informações financeiras históricas cujo fornecimento lhe é imposto pelos pontos 20.1 do anexo I, 15.1 do anexo XXIII, 20.1 do anexo XXV, 11.1 do anexo XXVII e 20.1 do anexo XXVIII;
 
 b) Qualquer falta de precisão afectará a capacidade de um investidor de efectuar a avaliação informada a que se refere o n.º 1 do artigo 5.º da Directiva 2003/71/CE; e
 
@@ -32,4 +32,4 @@ Neste contexto, o facto de um acordo concretizar a operação mediante condiçõ
 
 Em especial, um acordo deve ser considerado vinculativo se condicionar a concretização da operação ao resultado da oferta dos valores mobiliários que são objecto do prospecto ou, no caso de uma proposta de aquisição, se a oferta dos valores mobiliários que são objecto do prospecto tiver como objectivo financiar essa aquisição.
 
-6. Para efeitos do n.º 5 e do ponto 20.2 do anexo I, entende-se por mudança significativa dos valores brutos uma variação superior a 25 % na situação do emitente, em relação a um ou mais indicadores da dimensão da sua actividade.
+6. Para efeitos do n.º 5 do presente artigo e dos pontos 20.2 do anexo I, 15.2 do anexo XXIII e 20.2 do anexo XXV, entende-se por mudança significativa dos valores brutos uma variação superior a 25 % na situação do emitente, em relação a um ou mais indicadores da dimensão da sua atividade.

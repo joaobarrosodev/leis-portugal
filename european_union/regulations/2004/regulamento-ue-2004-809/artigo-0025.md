@@ -25,3 +25,5 @@
 5. No caso de o sumário de um prospecto ser objecto de uma adenda, de acordo com o n.º 1 do artigo 16.º da Directiva 2003/71/CE, o emitente, o oferente ou a pessoa que solicita a admissão à negociação num mercado regulamentado decidirá numa base casuística se integra a nova informação no sumário original, elaborando um novo sumário, ou se elabora uma adenda ao sumário.
 
 Se a nova informação for integrada no sumário original, o emitente, oferente ou a pessoa que solicita a admissão à negociação num mercado regulamentado deve garantir que os investidores possam identificar facilmente as alterações, em especial através de notas de rodapé.
+
+De qualquer modo, não é exigida a apresentação de novas condições definitivas e do sumário da emissão individual que lhes é anexado no que respeita às ofertas realizadas antes da elaboração de um novo sumário ou de uma adenda ao sumário existente.

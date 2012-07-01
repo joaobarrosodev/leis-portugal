@@ -20,11 +20,33 @@
 
 2. A informação que deveria de outra forma estar contida na nota sobre os valores mobiliários relevante, com a exclusão das condições definitivas, se estas condições não forem incluídas no prospecto de base.
 
-5. As condições definitivas anexas ao prospecto de base devem ser apresentadas sob a forma de um documento separado, que incluirá apenas as condições definitivas ou por inclusão das condições finais num prospecto de base.
+5. As condições definitivas são apresentadas sob a forma de um documento separado ou por inclusão no prospeto de base. As condições definitivas devem ser preparadas de uma forma que facilite as respetivas análise e compreensão.
 
-No caso de as condições definitivas serem incluídas num documento separado que contenha apenas essas condições, estas devem repetir outras informações incluídas no prospecto de base aprovado, de acordo com o modelo respeitante à nota sobre os valores mobiliários relevante que foi utilizada para a elaboração do prospecto de base. Neste caso as condições definitivas devem ser apresentadas de uma forma que permita a sua fácil identificação como tais.
+Os elementos da nota sobre os valores mobiliários relevante e do respetivo módulo já determinados no prospeto de base não podem ser reproduzidos nas condições definitivas.
 
-Deve ser inserida uma declaração clara e visível nas condições definitivas que indique que a informação completa sobre o emitente e sobre o oferente só está disponível através da combinação do prospecto de base com as condições definitivas e quando o prospecto de base estiver disponível.
+O emitente, o oferente ou a pessoa que solicita a admissão à negociação num mercado regulamentado podem incluir qualquer informação adicional definida no anexo XXI nas condições definidas.
+
+É inserida de forma clara e proeminente nas condições definitivas uma declaração que indique:
+
+a) Que as condições definitivas foram elaboradas para efeitos do artigo 5.º, n.º 4, da Diretiva 2003/71/CE e devem ser lidas em conjugação com o prospeto de base e com a(s) respetiva(s) adenda(s);
+
+b) Onde se encontram publicados em conformidade com o artigo 14.º da Diretiva 2003/71/CE o prospeto de base e a(s) respetiva(s) adenda(s);
+
+c) Que para obter toda a informação devem ser lidos em conjugação o prospeto de base e as condições definitivas;
+
+d) Que um sumário da emissão individual se encontra anexado às condições definitivas.
+
+As condições definitivas podem incluir a assinatura do representante legal do emitente, da pessoa responsável pelo prospeto em conformidade com a legislação nacional relevante, ou ambas.
+
+5-A. As condições definitivas e o sumário da emissão individual devem ser redigidos na mesma língua, respetivamente, da versão aprovada das condições definitivas do prospeto de base e do sumário do prospeto de base.
+
+Quando as condições definitivas são comunicadas à autoridade competente do Estado-Membro de acolhimento ou, se houver mais do que um Estado-Membro de acolhimento, às autoridades competentes do Estados-Membros de acolhimento, em conformidade com o artigo 5.º, n.º 4, da Diretiva 2003/71/CE, são aplicáveis tanto às condições definitivas como ao sumário que lhes é anexado as seguintes regras linguísticas:
+
+a) Quando o sumário do prospeto de base tiver de ser traduzido nos termos do artigo 19.º da Diretiva 2003/71/CE, o sumário da emissão individual anexado às condições definitivas fica sujeito aos mesmos requisitos em matéria de tradução que são aplicáveis ao sumário do prospeto de base;
+
+b) Quando o prospeto de base tiver de ser traduzido em conformidade com o artigo 19.º da Diretiva 2003/71/CE, as condições definitivas e o sumário da emissão individual que lhes é anexado ficam sujeitos aos mesmos requisitos em matéria de tradução que são aplicáveis ao prospeto de base.
+
+O emitente comunica essas traduções, juntamente com as condições definitivas, à autoridade competente do Estado-Membro de acolhimento ou, se houver mais do que um Estado-Membro de acolhimento, às autoridades competentes do Estados-Membros de acolhimento.
 
 6. No caso de um prospecto de base se referir a valores mobiliários diferentes, o emitente, oferente ou a pessoa que solicita a admissão à negociação num mercado regulamentado deve incluir um sumário único no prospecto de base para todos os valores mobiliários. Todavia, a informação sobre todos os valores mobiliários contida no sumário deve ser claramente discriminada.
 

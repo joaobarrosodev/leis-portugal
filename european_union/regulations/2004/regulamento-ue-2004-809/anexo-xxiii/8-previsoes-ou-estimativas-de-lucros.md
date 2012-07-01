@@ -1,0 +1,11 @@
+### 8. PREVISÕES OU ESTIMATIVAS DE LUCROS
+
+Se um emitente optar por incluir previsões ou estimativas de lucros o documento de registo deve incluir as informações referidas nos pontos 8.1 e 8.2.
+
+8.1. Incluir uma declaração de que constem os principais pressupostos em que o emitente baseou a sua previsão ou estimativa.
+
+8.2. Apresentar um relatório elaborado por contabilistas ou revisores de contas independentes em que se afirme que, na opinião desses contabilistas ou revisores, a previsão ou estimativa foi realizada de forma adequada a partir dos pressupostos declarados e que a base contabilística utilizada para a previsão ou estimativa de lucros é coerente com as políticas contabilísticas do emitente.
+
+8.3. A previsão ou estimativa de lucros deve ser elaborada numa base comparável à do historial financeiro.
+
+8.4. Caso tenha sido publicada uma previsão de lucros num prospeto que ainda se encontre em circulação, o emitente deve apresentar uma declaração em que indique se a previsão se mantém ou não correta no momento da emissão do documento de registo; em caso negativo, devem ser explicitados os motivos por que a previsão em causa deixou de ser válida.

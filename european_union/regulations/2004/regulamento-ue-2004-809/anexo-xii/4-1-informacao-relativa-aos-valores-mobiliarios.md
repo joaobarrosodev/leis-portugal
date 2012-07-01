@@ -2,7 +2,7 @@
 
 4.1.1. Descrever o tipo e a categoria dos valores mobiliários a oferecer e/ou a admitir à negociação, incluindo o número internacional de identificação de valores mobiliários (ISIN — International Security Identification Number) ou outro tipo de código de identificação de valores mobiliários.
 
-4.1.2. Apresentar uma explicação clara e exaustiva, a fim de auxiliar os investidores a compreenderem a forma como o valor do seu investimento é afectado pelo valor do(s) instrumento(s) de base, especialmente nas circunstâncias em que os riscos são mais evidentes, a menos que os valores mobiliários tenham um valor nominal unitário igual ou superior a 50 000 euros ou só possam ser adquiridos por um valor igual ou superior a 50 000 euros por título.
+4.1.2. Apresentar uma explicação clara e exaustiva, a fim de auxiliar os investidores a compreenderem a forma como o valor do seu investimento é afectado pelo valor do(s) instrumento(s) de base, especialmente nas circunstâncias em que os riscos são mais evidentes, a menos que os valores mobiliários tenham um valor nominal unitário igual ou superior a [**►M5**](http://publications.europa.eu/resource/celex/32012R0486) 100 000**◄** euros ou só possam ser adquiridos por um valor igual ou superior a [**►M5**](http://publications.europa.eu/resource/celex/32012R0486) 100 000**◄** euros por título.
 
 4.1.3. Indicar a legislação ao abrigo da qual os títulos foram criados.
 
