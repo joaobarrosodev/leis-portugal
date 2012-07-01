@@ -1,3 +1,7 @@
 ###### Artigo 37.º — Celebração de protocolos
 
-A elaboração do relatório social a que se refere o n.º 2 do artigo 17.º ou do programa de inserção previsto no artigo 17.º ou ainda os dois documentos poderá ser realizada por instituições particulares de solidariedade social ou outras entidades que prossigam os mesmos fins, mediante a celebração de protocolos específicos e nos termos a regulamentar.
+1 - A entidade gestora competente pode, através de protocolo específico, contratualizar com instituição particular de solidariedade social ou outras entidades que prossigam idêntico fim e autarquias locais a celebração e o acompanhamento dos contratos de inserção, bem como a realização de trabalho socialmente necessário ou atividade socialmente útil para a comunidade.
+
+2 - A definição de atividade socialmente útil para a comunidade bem como o respetivo regime jurídico constam de diploma próprio a aprovar pelo Governo.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 133/2012 - Diário da República n.º 123/2012, Série I de 2012-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2012-178491), em vigor a partir de 2012-07-01

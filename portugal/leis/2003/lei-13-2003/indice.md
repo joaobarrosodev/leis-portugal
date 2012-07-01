@@ -8,13 +8,15 @@
 
 [Artigo 2.º — Prestação](artigo-0002.md)
 
-[Artigo 3.º — Programa de inserção](artigo-0003.md)
+[Artigo 3.º — Contrato de inserção](artigo-0003.md)
 
 [Artigo 4.º — Titularidade](artigo-0004.md)
 
 [Artigo 5.º — Conceito de agregado familiar](artigo-0005.md)
 
 [Artigo 6.º — Requisitos e condições gerais de atribuição](artigo-0006.md)
+
+[Artigo 6.º-A — Dispensa das condições gerais de atribuição](artigo-0006-a.md)
 
 [Artigo 7.º — Condições específicas de atribuição](artigo-0007.md)
 
@@ -34,15 +36,37 @@
 
 [Artigo 14.º — Situações especiais](artigo-0014.md)
 
-[Artigo 15.º — Rendimentos a considerar no cálculo da prestação](artigo-0015.md)
+[Artigo 15.º — Rendimentos a considerar](artigo-0015.md)
 
-[Artigo 16.º — Direitos a considerar no cálculo da prestação](artigo-0016.md)
+[Artigo 15.º-A — Rendimentos de trabalho](artigo-0015-a.md)
 
-### Capítulo III — Atribuição da prestação e programa de inserção
+[Artigo 15.º-B — Rendimentos de trabalho dependente](artigo-0015-b.md)
+
+[Artigo 15.º-C — Rendimentos empresariais e profissionais](artigo-0015-c.md)
+
+[Artigo 15.º-D — Equiparação a rendimentos de trabalho](artigo-0015-d.md)
+
+[Artigo 15.º-E — Rendimentos de capitais](artigo-0015-e.md)
+
+[Artigo 15.º-F — Rendimentos prediais](artigo-0015-f.md)
+
+[Artigo 15.º-G — Pensões](artigo-0015-g.md)
+
+[Artigo 15.º-H — Prestações sociais](artigo-0015-h.md)
+
+[Artigo 15.º-I — Apoios à habitação](artigo-0015-i.md)
+
+[Artigo 15.º-J — Outros rendimentos](artigo-0015-j.md)
+
+[Artigo 16.º — Sub-rogação de direitos](artigo-0016.md)
+
+### Capítulo III — Atribuição da prestação e contrato de inserção
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 133/2012 - Diário da República n.º 123/2012, Série I de 2012-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2012-178491), em vigor a partir de 2012-07-01
 
 [Artigo 17.º — Instrução do processo e decisão](artigo-0017.md)
 
-[Artigo 18.º — Elaboração e conteúdo do programa de inserção](artigo-0018.md)
+[Artigo 18.º — Elaboração, conteúdo e revisão do contrato de inserção](artigo-0018.md)
 
 [Artigo 18.º-A — Medidas de activação](artigo-0018-a.md)
 
@@ -52,11 +76,19 @@
 
 ### Capítulo IV — Duração e cessação do direito
 
-[Artigo 21.º — Duração do direito](artigo-0021.md)
+[Artigo 21.º — Início e duração da prestação](artigo-0021.md)
+
+[Artigo 21.º-A — Revisão da prestação](artigo-0021-a.md)
+
+[Artigo 21.º-B — Efeitos da revisão da prestação](artigo-0021-b.md)
+
+[Artigo 21.º-C — Suspensão e retoma da prestação](artigo-0021-c.md)
 
 [Artigo 22.º — Cessação do direito](artigo-0022.md)
 
-[Artigo 23.º — Impenhorabilidade da prestação](artigo-0023.md)
+[Artigo 22.º-A — Manutenção do contrato de inserção](artigo-0022-a.md)
+
+[Artigo 23.º — Penhorabilidade da prestação](artigo-0023.md)
 
 [Artigo 24.º — Restituição das prestações](artigo-0024.md)
 
@@ -72,15 +104,19 @@
 
 [Artigo 28.º — Incumprimento da obrigação de comunicação](artigo-0028.md)
 
-[Artigo 29.º — Não celebração do programa de inserção](artigo-0029.md)
+[Artigo 29.º — Recusa de celebração do contrato de inserção](artigo-0029.md)
 
-[Artigo 30.º — Incumprimento do programa de inserção](artigo-0030.md)
+[Artigo 30.º — Incumprimento do contrato de inserção](artigo-0030.md)
 
 [Artigo 31.º — Falsas declarações](artigo-0031.md)
 
+[Artigo 31.º-A — Recusa da celebração do plano pessoal de emprego](artigo-0031-a.md)
+
 ### Capítulo VII — Órgãos e competências
 
-[Artigo 32.º — Competências da entidade distrital da segurança social](artigo-0032.md)
+[Artigo 32.º — Competência para atribuição da prestação](artigo-0032.md)
+
+[Artigo 32.º-A — Competências da entidade gestora](artigo-0032-a.md)
 
 [Artigo 33.º — Núcleos locais de inserção](artigo-0033.md)
 

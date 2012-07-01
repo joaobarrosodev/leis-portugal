@@ -1,22 +1,22 @@
-###### Artigo 18.º — Elaboração e conteúdo do programa de inserção
+###### Artigo 18.º — Elaboração, conteúdo e revisão do contrato de inserção
 
-1 - O programa de inserção previsto no artigo 3.º deve ser elaborado pelo núcleo local de inserção e pelo titular do direito ao rendimento social de inserção e, se for caso disso, pelos restantes membros do agregado familiar.
+1 - O contrato de inserção deve ser celebrado pelo técnico gestor do processo, pelo requerente e pelos membros do agregado familiar que o devam cumprir, no prazo máximo de 60 dias após a apresentação do requerimento da prestação, devidamente instruído.
 
-2 - O programa de inserção deve ser subscrito por acordo entre os núcleos locais de inserção, previstos na presente lei, e os titulares deste direito social.
+2 - (Revogado.)
 
-3 - O programa de inserção deve ser elaborado no prazo máximo de 60 dias após a atribuição da prestação do rendimento social de inserção.
+3 - (Revogado.)
 
-4 - A elaboração do programa de inserção tem subjacente o relatório social referido no n.º 3 do artigo anterior e dele devem constar os apoios a conceder assim como as obrigações assumidas pelo titular do direito ao rendimento social de inserção e, se for caso disso, pelos restantes membros do seu agregado familiar, assim como o acompanhamento que será realizado pelos serviços competentes, no sentido do cumprimento do programa de inserção.
+4 - Do contrato de inserção devem constar os apoios e medidas de inserção, os direitos e deveres do requerente e dos membros do seu agregado familiar que a ele devam ficar vinculados, bem como as medidas de acompanhamento do cumprimento do contrato de inserção a realizar pelos serviços competentes.
 
 5 - Os apoios mencionados no número anterior devem ser providenciados pelos ministérios competentes em cada sector de intervenção ou pelas entidades que para tal se disponibilizem.
 
-6 - As acções do programa de inserção compreendem, nomeadamente:
+6 - As medidas de inserção compreendem, nomeadamente:
 
 a) Aceitação de trabalho ou de formação profissional;
 
-b) Frequência de sistema educativo ou de aprendizagem, de acordo com o regime de assiduidade a definir por despacho conjunto dos Ministros da Educação e da Segurança Social e do Trabalho;
+b) Frequência de sistema educativo ou de aprendizagem, de acordo com o regime de assiduidade a definir por despacho conjunto dos membros do Governo responsáveis pelas áreas da educação, do emprego e da solidariedade e da segurança social;
 
-c) Participação em programas de ocupação ou outros de carácter temporário que favoreçam a inserção no mercado de trabalho ou satisfaçam necessidades sociais, comunitárias ou ambientais e que normalmente não seriam desenvolvidos no âmbito do trabalho organizado;
+c) Participação em programas de ocupação ou outros de caráter temporário, a tempo parcial ou completo, que favoreçam a inserção no mercado de trabalho ou prossigam objetivos socialmente necessários ou atividades socialmente úteis para a comunidade, em termos a regulamentar em diploma próprio;
 
 d) Cumprimento de acções de orientação vocacional e de formação profissional;
 
@@ -31,6 +31,12 @@ h) Utilização de equipamentos de apoio social;
 i) Apoio domiciliário;
 
 j) Incentivos à criação de actividades por conta própria ou à criação do próprio emprego.
+
+7 - Nos casos em que se verifique a necessidade de rever as ações previstas no contrato de inserção ou de prever novas ações, o técnico gestor do processo deve programá-las com os signatários do contrato de inserção.
+
+8 - As alterações a que se refere o número anterior são formalizadas sob a forma de adenda ao contrato de inserção, passando a fazer parte integrante deste.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 133/2012 - Diário da República n.º 123/2012, Série I de 2012-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2012-178491), em vigor a partir de 2012-07-01
 
 > Retificado pelo/a [Declaração de Rectificação n.º 76/2005 - Diário da República n.º 205/2005, Série I-A de 2005-10-25](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/76-2005-595122), produz efeitos a partir de 2005-10-28
 

@@ -1,22 +1,30 @@
 ###### Artigo 22.º — Cessação do direito
 
-O rendimento social de inserção cessa nos seguintes casos:
+O rendimento social de inserção cessa nas seguintes situações:
 
 a) Quando deixem de se verificar os requisitos e condições de atribuição;
 
-b) 90 dias após a sua atribuição nos casos em que não tenha sido celebrado o programa de inserção, por razões exclusivamente imputáveis ao interessado;
+b) Decorridos 90 dias após o início da suspensão da prestação sem que tenha sido suprida a causa de suspensão;
 
-c) Com o incumprimento reiterado e injustificado das obrigações assumidas no programa de inserção, nos termos previstos na presente lei;
+c) Incumprimento injustificado do contrato de inserção;
 
 d) (Revogada.)
 
-e) Por recusa de emprego conveniente, de trabalho socialmente necessário ou de formação profissional, nos termos do Decreto-Lei n.º 220/2006, de 3 de Novembro;
+e) Após o decurso do prazo previsto na alínea c) do n.º 1 do artigo anterior;
 
-f) No caso de falsas declarações;
+f) Por recusa de emprego conveniente, de trabalho socialmente necessário, de atividade socialmente útil ou de formação profissional, nos termos do Decreto-Lei n.º 220/2006, de 3 de novembro;
 
-g) Após o trânsito em julgado de decisão judicial condenatória do titular que determine a privação da sua liberdade;
+g) No caso de falsas declarações ou prática de ameaça ou coação sobre funcionário da entidade gestora competente ou de instituição com competência para a celebração e acompanhamento dos contratos de inserção, no âmbito do rendimento social de inserção;
 
-h) Por morte do titular.
+h) Falta de comparência injustificada a quaisquer convocatórias efetuadas pela entidade gestora competente;
+
+i) Cumprimento de pena de prisão em estabelecimento prisional;
+
+j) Institucionalização em equipamentos financiados pelo Estado;
+
+k) Por morte do titular.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 133/2012 - Diário da República n.º 123/2012, Série I de 2012-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2012-178491), em vigor a partir de 2012-07-01
 
 > Alterado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 70/2010 - Diário da República n.º 115/2010, Série I de 2010-06-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2010-335683), em vigor a partir de 2010-08-01
 
