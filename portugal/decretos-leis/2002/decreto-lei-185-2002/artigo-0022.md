@@ -5,3 +5,5 @@
 2 - Com vista à obtenção dos fundos necessários ao desenvolvimento das actividades objecto do contrato de gestão, a entidade gestora contrairá os empréstimos, prestará as garantias e celebrará com os bancos financiadores os demais actos e contratos que constituem os contratos de financiamento.
 
 3 - Não são oponíveis à entidade pública contratante quaisquer excepções ou meios de defesa que resultem das relações contratuais estabelecidas pela entidade gestora nos termos do número anterior.
+
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 111/2012 - Diário da República n.º 100/2012, Série I de 2012-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2012-177863), em vigor a partir de 2012-07-01

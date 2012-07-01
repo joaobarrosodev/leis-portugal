@@ -6,4 +6,6 @@
 
 3 - A retribuição relevante para o cálculo dos descontos para a Caixa Geral de Aposentações e da pensão do pessoal a que se refere o n.º 1 é a que corresponde à do seu lugar de origem.
 
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 111/2012 - Diário da República n.º 100/2012, Série I de 2012-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2012-177863), em vigor a partir de 2012-07-01
+
 > Alterado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 176/2009 - Diário da República n.º 149/2009, Série I de 2009-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/176-2009-493009), em vigor a partir de 2009-08-09

@@ -4,4 +4,6 @@
 
 2 - A entidade gestora pode cobrar as prestações de saúde realizadas directamente aos subsistemas de saúde ou outras entidades, públicas ou privadas, responsáveis, legal ou contratualmente, nos termos dos demais estabelecimentos do SNS.
 
-3 - A entidade gestora pode ser subsidiada por prosseguir, em particular, fins específicos de relevante interesse público, não incluídos no objecto do contrato.
+3 - (Revogado).
+
+> Alterado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 111/2012 - Diário da República n.º 100/2012, Série I de 2012-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2012-177863), em vigor a partir de 2012-07-01

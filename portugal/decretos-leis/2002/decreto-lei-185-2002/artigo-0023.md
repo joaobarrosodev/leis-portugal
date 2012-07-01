@@ -5,3 +5,5 @@
 2 - A condução e a realização dos processos expropriativos dos bens ou direitos necessários à execução do contrato de gestão competem à entidade que o Ministério da Saúde designar como entidade expropriante em nome do Estado.
 
 3 - O contrato de gestão deve determinar a responsabilidade pelos custos inerentes à condução dos processos expropriativos e, bem assim, o pagamento de indemnizações ou outras compensações devidas pelas expropriações ou da imposição de servidões ou outros ónus ou encargos delas derivados.
+
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 111/2012 - Diário da República n.º 100/2012, Série I de 2012-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2012-177863), em vigor a partir de 2012-07-01

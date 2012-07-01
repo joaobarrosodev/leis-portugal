@@ -7,3 +7,5 @@
 3 - Excepcionalmente, nos casos em que a execução do contrato de gestão pressuponha exigências especiais, nomeadamente quando seja indispensável a associação de entidades com especiais qualificações técnicas, a escolha do co-contratante é decidida por despacho do Ministro da Saúde.
 
 4 - O procedimento prévio à contratação pode ser declarado sem efeito ou não haver adjudicação a qualquer dos concorrentes após a sua abertura, com fundamento em razões de interesse público ou por as propostas serem inaceitáveis.
+
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 111/2012 - Diário da República n.º 100/2012, Série I de 2012-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2012-177863), em vigor a partir de 2012-07-01

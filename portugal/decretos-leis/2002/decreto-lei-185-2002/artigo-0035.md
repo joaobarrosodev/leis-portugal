@@ -6,4 +6,6 @@
 
 3 - O procedimento prévio rege-se pelo disposto para a contratação pública em matéria de aquisição de bens e serviços ou de empreitadas de obras públicas consoante a componente de maior expressão financeira, sem prejuízo da possibilidade de aplicação do disposto no n.º 2 do artigo 13.º
 
-4 - O programa de concurso e o caderno de encargos tipo dos contratos de prestação de serviços são aprovados por decreto regulamentar.
+4 - (Revogado).
+
+> Alterado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 111/2012 - Diário da República n.º 100/2012, Série I de 2012-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2012-177863), em vigor a partir de 2012-07-01
