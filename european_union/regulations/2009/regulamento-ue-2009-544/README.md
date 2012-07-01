@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-06-29 | Regulamento (CE) n. o 544/2009 do Parlamento Europeu e do Conselho, de 18 de Junho de 2009 |
+| 2012-07-01 | REGULAMENTO (UE) N. o 531/2012 |
