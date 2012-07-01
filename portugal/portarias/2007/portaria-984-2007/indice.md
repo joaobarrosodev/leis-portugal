@@ -2,7 +2,7 @@
 
 [Diploma](preambulo.md)
 
-[Artigo 1.º — Prova oficiosa da situação escolar no ensino básico, secundário ou equiparado](artigo-0001.md)
+[Artigo 1.º — Prova anual da situação escolar pelo recebedor da prestação](artigo-0001.md)
 
 [Artigo 2.º — Troca de informação](artigo-0002.md)
 
