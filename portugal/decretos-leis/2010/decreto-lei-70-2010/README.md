@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2010-06-16 | Decreto-Lei n.º 70/2010 |
 | 2011-07-02 | Lei n.º 15/2011 |
 | 2012-01-01 | Decreto Regulamentar Regional n.º 18/2011/A |
+| 2012-07-01 | Decreto-Lei n.º 133/2012 |
