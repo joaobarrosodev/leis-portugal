@@ -9,3 +9,5 @@ b) O estabelecimento da parceria deverá implicar uma significativa e efectiva t
 c) Deverá ser evitada a criação de riscos que não tenham adequada justificação na redução significativa de outros riscos já existentes;
 
 d) O risco de insustentabilidade financeira da parceria, por causa não imputável a incumprimento ou modificação unilateral do contrato pelo parceiro público, ou a situação de força maior, deve ser, tanto quanto possível, transferido para o parceiro privado.
+
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 111/2012 - Diário da República n.º 100/2012, Série I de 2012-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2012-177863), em vigor a partir de 2012-07-01

@@ -22,4 +22,6 @@ d) Combinação das modalidades anteriores ou qualquer outra forma que venha a s
 
 7 - Quando o parceiro privado pretenda exercer actividades não previstas expressamente no contrato de parceria, a autorização das entidades que aprovaram a celebração do contrato de parceria não pode em caso algum ser emitida quando as propostas apresentadas não contenham a respectiva projecção económico-financeira e uma partilha da correspondente receita.
 
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 111/2012 - Diário da República n.º 100/2012, Série I de 2012-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2012-177863), em vigor a partir de 2012-07-01
+
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 141/2006 - Diário da República n.º 144/2006, Série I de 2006-07-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2006-539230), em vigor a partir de 2006-08-01

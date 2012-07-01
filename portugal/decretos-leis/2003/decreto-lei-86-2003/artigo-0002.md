@@ -40,4 +40,6 @@ e) Todos os outros contratos de fornecimento de bens ou de prestação de servi�
 
 6 - As parcerias público-privadas promovidas por empresas públicas sob a forma societária devem observar, com as devidas adaptações, as exigências materiais e os princípios constantes do presente decreto-lei, designadamente os resultantes dos artigos 4.º, 5.º, 6.º, 7.º, 14.º-C e 14.º-F, sendo o respectivo acompanhamento e controlo pelos Ministros das Finanças e da tutela sectorial exercidos através da função accionista do Estado.
 
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 111/2012 - Diário da República n.º 100/2012, Série I de 2012-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2012-177863), em vigor a partir de 2012-07-01
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 141/2006 - Diário da República n.º 144/2006, Série I de 2006-07-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2006-539230), em vigor a partir de 2006-07-28

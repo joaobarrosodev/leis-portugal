@@ -22,4 +22,6 @@ g) Proceder ao arquivo e registos de elementos relacionados com as parcerias.
 
 4 - Os serviços e organismos do Estado e as entidades indicadas no n.º 2 do artigo 2.º devem prestar à entidade designada pelo Ministro das Finanças toda a colaboração que se revele necessária, designadamente fornecendo os elementos que lhes sejam solicitados relacionados com processos de parcerias
 
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 111/2012 - Diário da República n.º 100/2012, Série I de 2012-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2012-177863), em vigor a partir de 2012-07-01
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 141/2006 - Diário da República n.º 144/2006, Série I de 2006-07-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2006-539230), em vigor a partir de 2006-08-01

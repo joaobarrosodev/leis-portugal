@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 111/2012 - Diário da República n.º 100/2012, Série I de 2012-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2012-177863), em vigor a partir de 2012-07-01
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Definição de parceria público-privada e âmbito de aplicação](artigo-0002.md)
@@ -22,6 +24,8 @@
 
 ### Capítulo II — Avaliação das parcerias
 
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 111/2012 - Diário da República n.º 100/2012, Série I de 2012-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2012-177863), em vigor a partir de 2012-07-01
+
 [Artigo 8.º — Preparação e estudo de parcerias](artigo-0008.md)
 
 [Artigo 9.º — Comissão de avaliação das propostas](artigo-0009.md)
@@ -31,6 +35,8 @@
 [Artigo 11.º — Adjudicação e reserva de não atribuição](artigo-0011.md)
 
 ### Capítulo III — Fiscalização e acompanhamento das parcerias
+
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 111/2012 - Diário da República n.º 100/2012, Série I de 2012-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2012-177863), em vigor a partir de 2012-07-01
 
 [Artigo 12.º — Fiscalização das parcerias](artigo-0012.md)
 
@@ -51,6 +57,8 @@
 [Artigo 14.º-F — Consultores externos](artigo-0014-f.md)
 
 ### Capítulo IV — Disposições finais
+
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 111/2012 - Diário da República n.º 100/2012, Série I de 2012-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2012-177863), em vigor a partir de 2012-07-01
 
 [Artigo 15.º — Delegação e subdelegação](artigo-0015.md)
 

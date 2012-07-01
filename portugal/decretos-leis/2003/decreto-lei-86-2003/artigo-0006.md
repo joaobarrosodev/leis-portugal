@@ -26,4 +26,6 @@ g) A identificação expressa da entidade pública que tem a responsabilidade de
 
 6 - Nos casos em que sejam apresentadas propostas com variantes assentes em pressupostos diferentes daqueles que serviram de base à declaração de impacte ambiental, os riscos inerentes à variante correm exclusivamente por conta do parceiro privado.
 
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 111/2012 - Diário da República n.º 100/2012, Série I de 2012-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2012-177863), em vigor a partir de 2012-07-01
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 141/2006 - Diário da República n.º 144/2006, Série I de 2006-07-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2006-539230), em vigor a partir de 2006-08-01
