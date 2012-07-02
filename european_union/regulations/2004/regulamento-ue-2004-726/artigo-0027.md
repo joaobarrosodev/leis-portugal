@@ -1,3 +1,7 @@
 ###### Artigo 27.º
 
-A Agência colabora com a Organização Mundial de Saúde em matéria de farmacovigilância internacional e toma as medidas necessárias para comunicar prontamente a esta organização todas as informações apropriadas sobre as medidas tomadas na Comunidade que possam ser relevantes para a protecção da saúde pública nos países terceiros, enviando cópia das mesmas à Comissão e aos Estados-Membros.
+1. A Agência procede à selecção e ao rastreio da literatura médica a fim de detectar comunicações de suspeitas de reacções adversas a medicamentos que contenham determinadas substâncias activas. A Agência publica a lista das substâncias activas examinadas e da literatura médica rastreada.
+
+2. A Agência introduz na base de dados Eudravigilance as informações pertinentes extraídas da literatura médica seleccionada.
+
+3. Em consulta com a Comissão, com os Estados-Membros e com os interessados, a Agência elabora um guia pormenorizado sobre o processo de rastreio da literatura médica e sobre a introdução das informações pertinentes na base de dados Eudravigilance.

@@ -4,6 +4,8 @@
 
 a) O Comité dos Medicamentos para Uso Humano, responsável pela elaboração do parecer da Agência sobre qualquer questão relativa à avaliação dos medicamentos para uso humano;
 
+a-A) O Comité de Avaliação do Risco de Farmacovigilância, encarregado de fazer recomendações ao Comité dos Medicamentos para Uso Humano e ao Grupo de Coordenação sobre todas as questões relativas a actividades de farmacovigilância dos medicamentos para uso humano e sobre os sistemas de gestão de riscos, e de monitorizar a eficácia desses sistemas;
+
 b) O Comité dos Medicamentos para Uso Veterinário, responsável pela elaboração do parecer da Agência sobre qualquer questão relativa à avaliação dos medicamentos veterinários;
 
 c) O Comité dos Medicamentos Órfãos;
@@ -14,7 +16,7 @@ d-A) O Comité das Terapias Avançadas;
 
 e) O Comité Pediátrico;
 
-f) Um Secretariado destinado a fornecer apoio técnico, científico e administrativo aos comités e assegurar uma coordenação adequada entre eles;
+f) Um secretariado, que presta apoio técnico, científico e administrativo aos comités e garante a necessária coordenação entre eles, e que presta apoio técnico e administrativo ao Grupo de Coordenação e garante a coordenação adequada entre este e os comités;
 
 g) Um director executivo, que exerce as responsabilidades estabelecidas no artigo 64.º;
 

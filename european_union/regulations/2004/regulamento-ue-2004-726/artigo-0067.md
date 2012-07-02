@@ -4,11 +4,11 @@
 
 2. O orçamento da Agência deve respeitar o equilíbrio entre receitas e despesas.
 
-3. As receitas da Agência são constituídas pela contribuição da Comunidade e pelas taxas pagas pelas empresas pela obtenção e manutenção de autorizações comunitárias de introdução no mercado e por outros serviços prestados pela Agência.
+3. As receitas da Agência são constituídas pela contribuição da União e pelas taxas pagas pelas empresas pela obtenção e manutenção de autorizações de introdução no mercado da União e por outros serviços prestados pela Agência, ou pelo Grupo de Coordenação para efeitos da execução das tarefas que lhe incumbem por força dos artigos 107.º-C, 107.º-E, 107.º-G, 107.º-K e 107.º-Q da Directiva 2001/83/CE.
 
-Se necessário, o Parlamento Europeu e o Conselho ( a seguir denominados "autoridade orçamental") procedem ao reexame do nível das contribuições comunitárias, com base numa avaliação das necessidades e tendo em conta o montante das taxas.
+Se necessário, o Parlamento Europeu e o Conselho ( a seguir denominados «autoridade orçamental») procedem ao reexame do nível das contribuições comunitárias, com base numa avaliação das necessidades e tendo em conta o montante das taxas.
 
-4. As actividades ligadas à farmacovigilância, ao funcionamento das redes de comunicação e à fiscalização do mercado devem beneficiar de um financiamento público adequado, proporcional às tarefas atribuídas.
+4. As actividades ligadas à farmacovigilância, ao funcionamento das redes de comunicação e à fiscalização do mercado realizam-se sob o controlo permanente do conselho de administração, a fim de garantir a independência da Agência. Tal não obsta a que a Agência cobre taxas aos titulares de autorizações de introdução no mercado pela realização destas actividades pela Agência, desde que a sua independência seja rigorosamente salvaguardada.
 
 5. As despesas da Agência são compostas pelos custos de pessoal, administrativos, de infra-estruturas e de funcionamento, bem como pelas despesas decorrentes de contratos celebrados com terceiros.
 
@@ -16,7 +16,7 @@ Se necessário, o Parlamento Europeu e o Conselho ( a seguir denominados "autori
 
 7. A Comissão transmite o mapa previsional à autoridade orçamental, juntamente com o anteprojecto de orçamento geral da União Europeia.
 
-8. Com base no mapa previsional, a Comissão procede à inscrição, no anteprojecto de orçamento geral da União Europeia, das previsões que considere necessárias no que respeita ao quadro de pessoal e ao montante da subvenção a cargo do orçamento geral, que submeterá à apreciação da autoridade orçamental nos termos do disposto no artigo 272.o do Tratado.
+8. Com base no mapa previsional, a Comissão procede à inscrição, no anteprojecto de orçamento geral da União Europeia, das previsões que considere necessárias no que respeita ao quadro de pessoal e ao montante da subvenção a cargo do orçamento geral, que submeterá à apreciação da autoridade orçamental nos termos do disposto no artigo 272.º do Tratado.
 
 9. A autoridade orçamental autoriza as dotações a título da subvenção destinada à Agência.
 
