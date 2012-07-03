@@ -7,3 +7,5 @@ a) Os candidatos apresentem os pedidos de apoio ao primeiro concurso em que se e
 b) As respectivas operações não estejam concluídas antes da data da aprovação do pedido de apoio.
 
 2 - Às despesas efectuadas referidas no n.º 1 não é aplicável o disposto na alínea i) do n.º 1 do artigo 9.º, desde que esse pagamento tenha sido efectuado anteriormente à data do aviso abertura do concurso.
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 201/2012 - Diário da República n.º 126/2012, Série I de 2012-07-02](https://diariodarepublica.pt/dr/detalhe/portaria/201-2012-178528), em vigor a partir de 2012-07-03, produz efeitos a partir de 2012-02-01

@@ -12,7 +12,7 @@ d) Proceder à publicitação dos apoios que lhe forem atribuídos, nos termos d
 
 e) Cumprir as obrigações legais designadamente as fiscais e para com a segurança social;
 
-f) Manter um sistema de contabilidade nos termos da alínea d) do n.º 1 do artigo 6.º;
+f) Ter um sistema de contabilidade organizada ou simplificada de acordo com o legalmente exigido;
 
 g) Não locar, alienar ou por qualquer forma onerar os equipamentos co-financiados, durante o período de cinco anos a contar da data de celebração do contrato ou até ao termo da operação, se tal termo ultrapassar os cinco anos, sem prévia autorização da autoridade de gestão do PRRN;
 
@@ -27,3 +27,5 @@ a) Elaborar relatórios de execução relativos a cada pedido de pagamento;
 b) Apresentar à autoridade de gestão, no prazo de quatro meses após o termo da operação, um relatório de avaliação relativo aos resultados da operação.
 
 3 - O incumprimento das obrigações previstas nos números anteriores determina a suspensão de todos os pagamentos ao beneficiário no âmbito do PRRN, até à regularização da situação.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 201/2012 - Diário da República n.º 126/2012, Série I de 2012-07-02](https://diariodarepublica.pt/dr/detalhe/portaria/201-2012-178528), em vigor a partir de 2012-07-03

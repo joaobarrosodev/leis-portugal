@@ -6,4 +6,6 @@
 
 3 - Apenas são aceites os pedidos de pagamento relativos às despesas efectuadas por débito em conta, transferência bancária ou cheques, comprovados pelo respectivo extracto bancário ou mapa dos meios de pagamento, demonstrativos do pagamento, nos termos previstos nas cláusulas contratuais e nos números seguintes.
 
-4 - Quando previsto no contrato de financiamento podem ser apresentados pedidos de pagamento a título de adiantamento, até ao limite de 20 % do valor do investimento elegível.
+4 - Quando previsto no contrato de financiamento podem ser apresentados pedidos de pagamento a título de adiantamento.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 201/2012 - Diário da República n.º 126/2012, Série I de 2012-07-02](https://diariodarepublica.pt/dr/detalhe/portaria/201-2012-178528), em vigor a partir de 2012-07-03

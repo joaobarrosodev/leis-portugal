@@ -15,3 +15,7 @@ e) Custo (C), que valoriza a razoabilidade e a estrutura dos custos da operaçã
 2 - Os pedidos de apoio mencionados no número anterior são hierarquizados por ordem decrescente em função do respectivo valor da operação calculada nos termos do anexo ii ao presente Regulamento.
 
 3 - Os pedidos de apoio relativos às operações com classificação de 0 em qualquer um dos parâmetros não são seleccionados.
+
+4 - A alteração dos critérios de seleção referidos no n.º 1, aprovada em conformidade com o procedimento legalmente previsto, é divulgada no sítio do PRRN.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 201/2012 - Diário da República n.º 126/2012, Série I de 2012-07-02](https://diariodarepublica.pt/dr/detalhe/portaria/201-2012-178528), em vigor a partir de 2012-07-03
