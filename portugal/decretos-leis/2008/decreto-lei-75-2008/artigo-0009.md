@@ -20,4 +20,6 @@ c) «Relatório de auto-avaliação» o documento que procede à identificação
 
 3 - O contrato de autonomia constitui o instrumento de desenvolvimento e aprofundamento da autonomia dos agrupamentos de escolas e escolas não agrupadas.
 
-4 - O contrato de autonomia é celebrado na sequência de procedimentos de auto-avaliação e avaliação externa, observados os termos do capítulo vii do presente decreto-lei.
+4 - O contrato de autonomia é celebrado entre a administração educativa e os agrupamentos de escolas ou escolas não agrupadas, nos termos previstos no capítulo vii do presente decreto-lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 137/2012 - Diário da República n.º 126/2012, Série I de 2012-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), em vigor a partir de 2012-07-03, produz efeitos a partir de 2012-07-03

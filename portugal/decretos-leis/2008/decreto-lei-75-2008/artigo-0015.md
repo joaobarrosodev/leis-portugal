@@ -4,6 +4,8 @@
 
 2 - As listas devem conter a indicação dos candidatos a membros efectivos, em número igual ao dos respectivos representantes no conselho geral, bem como dos candidatos a membros suplentes.
 
-3 - As listas do pessoal docente devem assegurar, em termos a definir no regulamento interno, a representação adequada dos diferentes níveis e ciclos de ensino assim como da categoria dos professores titulares.
+3 - As listas do pessoal docente devem assegurar, sempre que possível, a representação dos diferentes níveis e ciclos de ensino, nos termos definidos no regulamento interno.
 
 4 - A conversão dos votos em mandatos faz-se de acordo com o método de representação proporcional da média mais alta de Hondt.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 137/2012 - Diário da República n.º 126/2012, Série I de 2012-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), em vigor a partir de 2012-07-03, produz efeitos a partir de 2012-07-03

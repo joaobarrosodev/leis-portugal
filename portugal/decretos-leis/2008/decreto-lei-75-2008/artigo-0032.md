@@ -1,19 +1,21 @@
 ###### Artigo 32.º — Composição
 
-1 - A composição do conselho pedagógico é estabelecida pelo agrupamento de escolas ou escola não agrupada nos termos do respectivo regulamento interno, não podendo ultrapassar o máximo de 15 membros e observando os seguintes princípios:
+1 - A composição do conselho pedagógico é estabelecida pelo agrupamento de escolas ou escola não agrupada nos termos do respetivo regulamento interno, não podendo ultrapassar o máximo de 17 membros e observando os seguintes princípios:
 
 a) Participação dos coordenadores dos departamentos curriculares;
 
 b) Participação das demais estruturas de coordenação e supervisão pedagógica e de orientação educativa, assegurando uma representação pluridisciplinar e das diferentes ofertas formativas;
 
-c) Representação dos pais e encarregados de educação e dos alunos, estes últimos apenas no caso do ensino secundário, nos termos do n.º 2 do artigo 34.º
+c) (Revogada).
 
 2 - Os agrupamentos de escolas e as escolas não agrupadas podem ainda definir, nos termos do respectivo regulamento interno, as formas de participação dos serviços técnico-pedagógicos.
 
 3 - O director é, por inerência, presidente do conselho pedagógico.
 
-4 - Os representantes dos pais e encarregados de educação são designados pelas respectivas associações e, quando estas não existam, nos termos a fixar pelo regulamento interno.
+4 - (Revogado).
 
-5 - Os representantes dos alunos, nos termos da alínea c) do n.º 1, são eleitos anualmente pela assembleia de delegados de turma de entre os seus membros.
+5 - (Revogado).
 
-6 - Os representantes do pessoal docente e não docente, dos pais e encarregados de educação e dos alunos no conselho geral não podem ser membros do conselho pedagógico.
+6 - Os representantes do pessoal docente no conselho geral não podem ser membros do conselho pedagógico.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 137/2012 - Diário da República n.º 126/2012, Série I de 2012-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), em vigor a partir de 2012-07-03, produz efeitos a partir de 2012-07-03

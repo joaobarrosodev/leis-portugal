@@ -6,8 +6,12 @@ a) Elaborar e aprovar o regulamento interno, definindo nomeadamente a composiç�
 
 b) Preparar, assim que aprovado o regulamento interno, as eleições para o conselho geral;
 
-c) Proceder à eleição do director, caso tenha já cessado o mandato dos anteriores órgãos de gestão e não esteja ainda eleito o conselho geral.
+c) Proceder à eleição do diretor, caso não esteja ainda eleito o conselho geral.
 
 2 - Para efeitos da elaboração do regulamento interno previsto na alínea a) do número anterior, o conselho geral transitório pode constituir uma comissão.
 
-3 - O regulamento interno previsto na alínea a) do n.º 1 é aprovado por maioria absoluta dos votos dos membros do conselho geral em efectividade de funções.
+3 - O regulamento interno previsto na alínea a) do n.º 1 é aprovado por maioria absoluta dos votos dos membros do conselho geral transitório em efetividade de funções.
+
+4 - Sem prejuízo do disposto no n.º 4 do artigo anterior, até à entrada em vigor do regulamento interno previsto na alínea a) do n.º 1, mantêm-se em vigor, relativamente a cada estabelecimento de educação pré-escolar, escola ou agrupamento integrados na nova unidade orgânica, os respetivos regulamentos internos, os quais são aplicados sempre que as situações a contemplar respeitem aos membros da comunidade escolar em causa.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 137/2012 - Diário da República n.º 126/2012, Série I de 2012-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), em vigor a partir de 2012-07-03, produz efeitos a partir de 2013-07-03

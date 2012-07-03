@@ -4,21 +4,23 @@
 
 a) Gestão flexível do currículo, com possibilidade de inclusão de componentes regionais e locais, respeitando os núcleos essenciais definidos a nível nacional;
 
-b) Gestão de um crédito global de horas de serviço docente, incluindo a componente lectiva, não lectiva, o exercício de cargos de administração, gestão e orientação educativa e ainda o desenvolvimento de projectos de acção e inovação;
+b) Oferta de cursos com planos curriculares próprios, no respeito pelos objetivos do sistema nacional de educação;
 
-c) Adopção de normas próprias sobre horários, tempos lectivos, constituição de turmas ou grupos de alunos e ocupação de espaços;
+c) Gestão de um crédito global de horas de serviço docente, incluindo a componente lectiva, não lectiva, o exercício de cargos de administração, gestão e orientação educativa e ainda o desenvolvimento de projectos de acção e inovação;
 
-d) Recrutamento e selecção do pessoal docente e não docente, nos termos da legislação aplicável;
+d) Adopção de normas próprias sobre horários, tempos lectivos, constituição de turmas ou grupos de alunos e ocupação de espaços;
 
-e) Extensão das áreas que integram os serviços técnicos e técnico-pedagógicos e suas formas de organização;
+e) Recrutamento e selecção do pessoal docente e não docente, nos termos da legislação aplicável;
 
-f) Gestão e execução do orçamento, através de uma afectação global de meios;
+f) Extensão das áreas que integram os serviços técnicos e técnico-pedagógicos e suas formas de organização;
 
-g) Possibilidade de autofinanciamento e gestão de receitas que lhe estão consignadas;
+g) Gestão e execução do orçamento, através de uma afectação global de meios;
 
-h) Aquisição de bens e serviços e execução de obras, dentro de limites a definir;
+h) Possibilidade de autofinanciamento e gestão de receitas que lhe estão consignadas;
 
-i) Associação com outras escolas ou agrupamentos de escolas e estabelecimento de parcerias com organizações e serviços locais.
+i) Aquisição de bens e serviços e execução de obras, dentro de limites a definir;
+
+j) Adoção de uma cultura de avaliação nos domínios da avaliação interna da escola, da avaliação dos desempenhos docentes e da avaliação da aprendizagem dos alunos, orientada para a melhoria da qualidade da prestação do serviço público de educação.
 
 2 - A extensão das competências a transferir depende do resultado da negociação referida no n.º 2 do artigo 56.º, tendo por base a proposta apresentada pelo agrupamento de escolas ou escola não agrupada e a avaliação realizada pela administração educativa sobre a capacidade do agrupamento de escolas ou escola não agrupada para o seu exercício.
 
@@ -28,4 +30,8 @@ a) O grau de cumprimento dos objectivos constantes do projecto educativo;
 
 b) O grau de cumprimento dos planos de actividades e dos objectivos do contrato.
 
+c) A evolução dos resultados escolares e do abandono escolar.
+
 4 - Na sequência de avaliação externa ou de acção inspectiva que comprovem o incumprimento do contrato de autonomia ou manifesto prejuízo para o serviço público, pode, por despacho fundamentado do membro do Governo responsável pela área da educação, determinar-se a suspensão, total ou parcial, desse contrato ou ainda a sua anulação, com a consequente reversão para a administração educativa de parte ou da totalidade das competências atribuídas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 137/2012 - Diário da República n.º 126/2012, Série I de 2012-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), em vigor a partir de 2012-07-03, produz efeitos a partir de 2012-07-03

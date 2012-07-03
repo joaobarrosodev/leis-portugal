@@ -22,11 +22,15 @@
 
 [Artigo 7.º — Agregação de agrupamentos](artigo-0007.md)
 
+[Artigo 7.º-A — Regime de exceção](artigo-0007-a.md)
+
 ### Capítulo II — Regime de autonomia
 
 [Artigo 8.º — Autonomia](artigo-0008.md)
 
 [Artigo 9.º — Instrumentos de autonomia](artigo-0009.md)
+
+[Artigo 9.º-A — Integração dos instrumentos de gestão](artigo-0009-a.md)
 
 ### Capítulo III — Regime de administração e gestão
 
@@ -60,7 +64,11 @@
 
 [Artigo 21.º — Recrutamento](artigo-0021.md)
 
-[Artigo 22.º — Procedimento concursal](artigo-0022.md)
+[Artigo 22.º — Abertura do procedimento concursal](artigo-0022.md)
+
+[Artigo 22.º-A — Candidatura](artigo-0022-a.md)
+
+[Artigo 22.º-B — Avaliação das candidaturas](artigo-0022-b.md)
 
 [Artigo 23.º — Eleição](artigo-0023.md)
 
@@ -156,9 +164,9 @@
 
 [Artigo 59.º — Procedimentos](artigo-0059.md)
 
-### Capítulo VIII — Disposições transitórias e finais
+### Capítulo VIII — Disposições finais
 
-#### Secção I — Disposições transitórias
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 137/2012 - Diário da República n.º 126/2012, Série I de 2012-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), em vigor a partir de 2012-07-03
 
 [Artigo 60.º — Conselho geral transitório](artigo-0060.md)
 
@@ -169,8 +177,6 @@
 [Artigo 63.º — Mandatos e cessação de funções](artigo-0063.md)
 
 [Artigo 64.º — Contratos de autonomia](artigo-0064.md)
-
-#### Secção II — Disposições finais
 
 [Artigo 65.º — Revisão dos regulamentos internos](artigo-0065.md)
 

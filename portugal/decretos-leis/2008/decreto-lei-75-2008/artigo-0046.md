@@ -2,7 +2,7 @@
 
 1 - Os agrupamentos de escolas e escolas não agrupadas dispõem de serviços administrativos, técnicos e técnico-pedagógicos que funcionam na dependência do director.
 
-2 - Os serviços administrativos são unidades orgânicas flexíveis com o nível de secção chefiadas por trabalhador detentor da categoria de coordenador técnico, da carreira de assistente técnico.
+2 - Os serviços administrativos são unidades orgânicas flexíveis com o nível de secção chefiadas por trabalhador detentor da categoria de coordenador técnico da carreira geral de assistente técnico, sem prejuízo da carreira subsistente de chefe de serviços de administração escolar, nos termos do Decreto-Lei n.º 121/2008, de 11 de julho, alterado pela Lei n.º 64-A/2008, de 31 de dezembro, e pelo Decreto-Lei n.º 72-A/2010, de 18 de junho.
 
 3 - Os serviços técnicos podem compreender as áreas de administração económica e financeira, gestão de edifícios, instalações e equipamentos e apoio jurídico.
 
@@ -15,5 +15,7 @@
 7 - Os serviços técnicos e técnico-pedagógicos podem ser objecto de partilha entre os agrupamentos de escolas e escolas não agrupadas, devendo o seu funcionamento ser enquadrado por protocolos que estabeleçam as regras necessárias à actuação de cada uma das partes.
 
 8 - Para a organização, acompanhamento e avaliação das actividades dos serviços técnico-pedagógicos, o agrupamento de escolas ou escola não agrupada pode fazer intervir outros parceiros ou especialistas em domínios que considere relevantes para o processo de desenvolvimento e de formação dos alunos, designadamente no âmbito da saúde, da segurança social, cultura, ciência e ensino superior.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 137/2012 - Diário da República n.º 126/2012, Série I de 2012-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), em vigor a partir de 2012-07-03, produz efeitos a partir de 2012-07-03
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 224/2009 - Diário da República n.º 177/2009, Série I de 2009-09-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/224-2009-489733)

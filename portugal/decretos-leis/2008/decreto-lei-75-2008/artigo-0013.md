@@ -22,20 +22,30 @@ i) Definir as linhas orientadoras do planeamento e execução, pelo director, da
 
 j) Aprovar o relatório de contas de gerência;
 
-l) Apreciar os resultados do processo de auto-avaliação;
+k) Apreciar os resultados do processo de auto-avaliação;
 
-m) Pronunciar-se sobre os critérios de organização dos horários;
+l) Pronunciar-se sobre os critérios de organização dos horários;
 
-n) Acompanhar a acção dos demais órgãos de administração e gestão;
+m) Acompanhar a acção dos demais órgãos de administração e gestão;
 
-o) Promover o relacionamento com a comunidade educativa;
+n) Promover o relacionamento com a comunidade educativa;
 
-p) Definir os critérios para a participação da escola em actividades pedagógicas, científicas, culturais e desportivas.
+o) Definir os critérios para a participação da escola em actividades pedagógicas, científicas, culturais e desportivas.
+
+p) Dirigir recomendações aos restantes órgãos, tendo em vista o desenvolvimento do projeto educativo e o cumprimento do plano anual de atividades;
+
+q) Participar, nos termos definidos em diploma próprio, no processo de avaliação do desempenho do diretor;
+
+r) Decidir os recursos que lhe são dirigidos;
+
+s) Aprovar o mapa de férias do diretor.
 
 2 - O presidente é eleito por maioria absoluta dos votos dos membros do conselho geral em efectividade de funções.
 
-3 - No desempenho das suas competências, o conselho geral tem a faculdade de requerer aos restantes órgãos as informações necessárias para realizar eficazmente o acompanhamento e a avaliação do funcionamento do agrupamento de escolas ou escola não agrupada e de lhes dirigir recomendações, com vista ao desenvolvimento do projecto educativo e ao cumprimento do plano anual de actividades.
+3 - Os restantes órgãos devem facultar ao conselho geral todas as informações necessárias para este realizar eficazmente o acompanhamento e a avaliação do funcionamento do agrupamento de escolas ou escola não agrupada.
 
 4 - O conselho geral pode constituir no seu seio uma comissão permanente, na qual pode delegar as competências de acompanhamento da actividade do agrupamento de escolas ou escola não agrupada entre as suas reuniões ordinárias.
 
 5 - A comissão permanente constitui-se como uma fracção do conselho geral, respeitada a proporcionalidade dos corpos que nele têm representação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 137/2012 - Diário da República n.º 126/2012, Série I de 2012-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), em vigor a partir de 2012-07-03, produz efeitos a partir de 2012-07-03

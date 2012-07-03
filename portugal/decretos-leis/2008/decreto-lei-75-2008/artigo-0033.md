@@ -8,7 +8,7 @@ b) Apresentar propostas para a elaboração do regulamento interno e dos planos 
 
 c) Emitir parecer sobre as propostas de celebração de contratos de autonomia;
 
-d) Apresentar propostas e emitir parecer sobre a elaboração do plano de formação e de actualização do pessoal docente e não docente;
+d) Elaborar e aprovar o plano de formação e de atualização do pessoal docente;
 
 e) Definir critérios gerais nos domínios da informação e da orientação escolar e vocacional, do acompanhamento pedagógico e da avaliação dos alunos;
 
@@ -22,8 +22,12 @@ i) Propor o desenvolvimento de experiências de inovação pedagógica e de form
 
 j) Promover e apoiar iniciativas de natureza formativa e cultural;
 
-l) Definir os critérios gerais a que deve obedecer a elaboração dos horários;
+k) Definir os critérios gerais a que deve obedecer a elaboração dos horários;
 
-m) Definir os requisitos para a contratação de pessoal docente e não docente, de acordo com o disposto na legislação aplicável;
+l) Definir os requisitos para a contratação de pessoal docente, de acordo com o disposto na legislação aplicável;
 
-n) Proceder ao acompanhamento e avaliação da execução das suas deliberações e recomendações.
+m) Propor mecanismos de avaliação dos desempenhos organizacionais e dos docentes, bem como da aprendizagem dos alunos, credíveis e orientados para a melhoria da qualidade do serviço de educação prestado e dos resultados das aprendizagens;
+
+n) Participar, nos termos regulamentados em diploma próprio, no processo de avaliação do desempenho do pessoal docente.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 137/2012 - Diário da República n.º 126/2012, Série I de 2012-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), em vigor a partir de 2012-07-03, produz efeitos a partir de 2012-07-03

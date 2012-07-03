@@ -4,4 +4,6 @@
 
 2 - O disposto no número anterior não é aplicável ao pessoal docente e não docente e aos profissionais de educação reabilitados nos termos do Estatuto Disciplinar dos Funcionários e Agentes da Administração Central, Regional e Local.
 
-3 - Os alunos a quem tenha sido aplicada sanção disciplinar igual ou superior à da exclusiva competência do director não podem ser eleitos ou designados para os órgãos e estruturas previstos no presente decreto-lei, nos dois anos seguintes ao termo do cumprimento da sanção.
+3 - Não podem ser eleitos ou designados para os órgãos e estruturas previstos no presente decreto-lei os alunos a quem seja ou tenha sido aplicada nos últimos dois anos escolares medida disciplinar sancionatória superior à de repreensão registada ou sejam ou tenham sido no mesmo período excluídos da frequência de qualquer disciplina ou retidos por excesso de faltas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 137/2012 - Diário da República n.º 126/2012, Série I de 2012-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), em vigor a partir de 2012-07-03, produz efeitos a partir de 2012-07-03

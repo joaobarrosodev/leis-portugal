@@ -30,15 +30,17 @@ d) Distribuir o serviço docente e não docente;
 
 e) Designar os coordenadores de escola ou estabelecimento de educação pré-escolar;
 
-f) Designar os coordenadores dos departamentos curriculares e os directores de turma;
+f) Propor os candidatos ao cargo de coordenador de departamento curricular nos termos definidos no n.º 5 do artigo 43.º e designar os diretores de turma;
 
 g) Planear e assegurar a execução das actividades no domínio da acção social escolar, em conformidade com as linhas orientadoras definidas pelo conselho geral;
 
 h) Gerir as instalações, espaços e equipamentos, bem como os outros recursos educativos;
 
-i) Estabelecer protocolos e celebrar acordos de cooperação ou de associação com outras escolas e instituições de formação, autarquias e colectividades, em conformidade com os critérios definidos pelo conselho geral nos termos da alínea p) do n.º 1 do artigo 13.º;
+i) Estabelecer protocolos e celebrar acordos de cooperação ou de associação com outras escolas e instituições de formação, autarquias e coletividades, em conformidade com os critérios definidos pelo conselho geral nos termos da alínea o) do n.º 1 do artigo 13.º;
 
 j) Proceder à selecção e recrutamento do pessoal docente, nos termos dos regimes legais aplicáveis;
+
+k) Assegurar as condições necessárias à realização da avaliação do desempenho do pessoal docente e não docente, nos termos da legislação aplicável;
 
 l) Dirigir superiormente os serviços administrativos, técnicos e técnico-pedagógicos.
 
@@ -46,16 +48,20 @@ l) Dirigir superiormente os serviços administrativos, técnicos e técnico-peda
 
 a) Representar a escola;
 
-c) Exercer o poder hierárquico em relação ao pessoal docente e não docente;
+b) Exercer o poder hierárquico em relação ao pessoal docente e não docente;
 
-d) Exercer o poder disciplinar em relação aos alunos;
+c) Exercer o poder disciplinar em relação aos alunos, nos termos da legislação aplicável;
 
-e) Intervir nos termos da lei no processo de avaliação de desempenho do pessoal docente;
+d) Intervir nos termos da lei no processo de avaliação de desempenho do pessoal docente;
 
-f) Proceder à avaliação de desempenho do pessoal não docente.
+e) Proceder à avaliação de desempenho do pessoal não docente.
+
+f) (Revogada).
 
 6 - O director exerce ainda as competências que lhe forem delegadas pela administração educativa e pela câmara municipal.
 
-7 - O director pode delegar e subdelegar no subdirector e nos adjuntos as competências referidas nos números anteriores.
+7 - O diretor pode delegar e subdelegar no subdiretor, nos adjuntos ou nos coordenadores de escola ou de estabelecimento de educação pré-escolar as competências referidas nos números anteriores, com exceção da prevista da alínea d) do n.º 5.
 
 8 - Nas suas faltas e impedimentos, o director é substituído pelo subdirector.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 137/2012 - Diário da República n.º 126/2012, Série I de 2012-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), em vigor a partir de 2012-07-03, produz efeitos a partir de 2012-07-03
