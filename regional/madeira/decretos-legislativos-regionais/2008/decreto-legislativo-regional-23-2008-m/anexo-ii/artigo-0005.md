@@ -13,3 +13,5 @@ c) A função financiadora.
 3 - A função reguladora é exercida pelo Governo Regional, através da secretaria regional responsável pela área da saúde, competindo-lhe, em especial, o planeamento estratégico, a orientação, a regulação técnico-normativa, a inspecção e a avaliação do Sistema.
 
 4 - A função financiadora é exercida pelas secretarias regionais responsáveis pelas áreas da saúde e das finanças e por todas as entidades às quais, por lei ou por contrato, incumba o pagamento de prestações de saúde.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 12/2012/M - Diário da República n.º 126/2012, Série I de 2012-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2012-178530), em vigor a partir de 2012-07-03

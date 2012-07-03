@@ -17,3 +17,5 @@ f) Princípio da inovação na gestão, no sentido de que os serviços de saúde
 g) Princípio da eficiência, segundo o qual os serviços e respectivos profissionais devem utilizar e gerir os recursos disponíveis, no sentido de deles retirar a maior rentabilidade, incrementando a produtividade e a qualidade dos resultados obtidos;
 
 h) Princípio da complementaridade, garantindo que o Sistema Regional de Saúde é estruturado com respeito pela complementaridade dos sectores privado e social com o sector público, no sentido do seu funcionamento articulado, de modo a garantir a continuidade das actividades de protecção da saúde.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 12/2012/M - Diário da República n.º 126/2012, Série I de 2012-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2012-178530), em vigor a partir de 2012-07-03

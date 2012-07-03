@@ -9,3 +9,5 @@
 4 - Sem prejuízo do disposto na lei e no número anterior, o mandato dos membros do conselho de administração cessa pela mudança de Governo.
 
 5 - A cessação a que se refere o número anterior não confere o direito a qualquer indemnização.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 12/2012/M - Diário da República n.º 126/2012, Série I de 2012-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2012-178530), em vigor a partir de 2012-07-03

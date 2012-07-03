@@ -2,8 +2,12 @@
 
 1 - O presente diploma será revisto ao fim de três anos em função da avaliação sistemática dos resultados qualitativos e quantitativos, da mesma dependendo a decisão de prorrogação, cessação ou consolidação da atribuição deste estatuto.
 
-2 - No caso de cessação da atribuição deste estatuto, é garantido a todos os profissionais em regime de contrato individual de trabalho sem termo a integração no quadro de pessoal do SAÚDERAM, E. P. E., ou das instituições que lhe sucedam, na mesma categoria, sendo-lhes aplicável:
+2 - No caso de cessação da atribuição deste estatuto, é garantido a todos os profissionais em regime de contrato individual de trabalho sem termo a integração no quadro de pessoal do SESARAM, E. P. E., ou das instituições que lhe sucedam, na mesma categoria, sendo-lhes aplicável:
 
 a) O regime jurídico dos funcionários da Administração Pública, caso se encontrem na situação a que se refere o n.º 1 do artigo 40.º in fine, salvo se optarem pelo disposto na alínea seguinte;
 
 b) A manutenção do regime jurídico do contrato individual de trabalho, nos demais casos.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 12/2012/M - Diário da República n.º 126/2012, Série I de 2012-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2012-178530), em vigor a partir de 2012-07-03
+
+> Retificado pelo/a [Declaração de Rectificação n.º 44/2008 - Diário da República n.º 153/2008, Série I de 2008-08-08](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/44-2008-455154), produz efeitos a partir de 2008-06-30

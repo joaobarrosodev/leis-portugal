@@ -5,3 +5,5 @@
 2 - A Região Autónoma da Madeira, para efeitos de organização do Serviço Regional de Saúde, constitui uma região de saúde, administrada pelo Instituto de Administração da Saúde e Assuntos Sociais IP-RAM, sob tutela do Secretário Regional dos Assuntos Sociais.
 
 3 - Os serviços integrados no Serviço Regional de Saúde podem revestir a natureza de entidade pública empresarial, nos termos da lei.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 12/2012/M - Diário da República n.º 126/2012, Série I de 2012-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2012-178530), em vigor a partir de 2012-07-03

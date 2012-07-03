@@ -1,8 +1,8 @@
 ###### Artigo 36.º — Mobilidade
 
-1 - Os funcionários e agentes da Administração Pública podem ser contratados para prestar serviço no SAÚDERAM, E. P. E., nos termos do disposto nos artigos 21.º e 22.º do Estatuto do Serviço Nacional de Saúde, sendo-lhes assegurada durante a licença sem vencimento:
+1 - Os funcionários e agentes da Administração Pública podem ser contratados para prestar serviço no SESARAM, E. P. E., nos termos do disposto nos artigos 21.º e 22.º do Estatuto do Serviço Nacional de Saúde, sendo-lhes assegurada durante a licença sem vencimento:
 
-a) A contagem, na categoria de origem, do tempo de serviço prestado no SAÚDERAM, E. P. E.;
+a) A contagem, na categoria de origem, do tempo de serviço prestado no SESARAM, E. P. E.;
 
 b) A opção pela manutenção do regime de protecção social da função pública, incidindo os descontos sobre o montante da remuneração efectivamente auferida.
 
@@ -13,3 +13,7 @@ a) Tratando-se de funcionário, a integração no quadro de origem ou, caso o se
 b) No caso de agente, a retoma do contrato administrativo de provimento que o vinculou ao serviço de origem ou, caso este do mesmo não careça, a colocação noutro estabelecimento mais carenciado.
 
 3 - O direito à integração do funcionário ou agente previsto no número anterior deve ser assegurado pela administração, no prazo máximo de três meses contados a partir da data da apresentação do pedido de cessação da licença sem vencimento.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 12/2012/M - Diário da República n.º 126/2012, Série I de 2012-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2012-178530), em vigor a partir de 2012-07-03
+
+> Retificado pelo/a [Declaração de Rectificação n.º 44/2008 - Diário da República n.º 153/2008, Série I de 2008-08-08](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/44-2008-455154), produz efeitos a partir de 2008-06-30

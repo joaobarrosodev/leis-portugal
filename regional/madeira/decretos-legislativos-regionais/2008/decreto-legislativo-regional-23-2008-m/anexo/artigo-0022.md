@@ -1,10 +1,10 @@
 ###### Artigo 22.º — Director clínico
 
-1 - O director clínico é designado por despacho do Secretário Regional dos Assuntos Sociais, sob proposta do presidente do conselho de administração do SAÚDERAM, E. P. E., em comissão de serviço, por um período de três anos, nos termos do artigo 35.º, n.º 2, de entre médicos que trabalhem nesta entidade pública empresarial, de reconhecido mérito, experiência profissional e perfil adequado.
+1 - O director clínico é designado por despacho do Secretário Regional dos Assuntos Sociais, sob proposta do presidente do conselho de administração do SESARAM, E. P. E., em comissão de serviço, por um período de três anos, nos termos do artigo 35.º, n.º 2, de entre médicos que trabalhem nesta entidade pública empresarial, de reconhecido mérito, experiência profissional e perfil adequado.
 
-2 - Compete ao director clínico a direcção da produção clínica do SAÚDERAM, E. P. E., que compreende a coordenação da assistência prestada aos doentes e a qualidade, correcção e prontidão dos cuidados de saúde prestados, designadamente:
+2 - Compete ao director clínico a direcção da produção clínica do SESARAM, E. P. E., que compreende a coordenação da assistência prestada aos doentes e a qualidade, correcção e prontidão dos cuidados de saúde prestados, designadamente:
 
-a) Coordenar a elaboração dos planos de acção apresentados pelos vários serviços e departamentos de acção médica a integrar no plano de acção global do SAÚDERAM, E. P. E.;
+a) Coordenar a elaboração dos planos de acção apresentados pelos vários serviços e departamentos de acção médica a integrar no plano de acção global do SESARAM, E. P. E.;
 
 b) Assegurar uma integração adequada da actividade clínica dos departamentos e serviços, designadamente através de uma utilização não compartimentada da capacidade instalada;
 
@@ -30,6 +30,10 @@ l) Acompanhar e avaliar sistematicamente outros aspectos relacionados com o exer
 
 4 - O director clínico responde perante o conselho de administração pela qualidade da assistência prestada, dentro das regras da boa prática e da melhor gestão de recursos.
 
-5 - O director clínico cessa funções com a cessação de funções do presidente do conselho de administração do SAÚDERAM, E. P. E.
+5 - O director clínico cessa funções com a cessação de funções do presidente do conselho de administração do SESARAM, E. P. E.
 
 6 - O director clínico será coadjuvado por adjuntos, em termos a definir em regulamento interno.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 12/2012/M - Diário da República n.º 126/2012, Série I de 2012-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2012-178530), em vigor a partir de 2012-07-03
+
+> Retificado pelo/a [Declaração de Rectificação n.º 44/2008 - Diário da República n.º 153/2008, Série I de 2008-08-08](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/44-2008-455154), produz efeitos a partir de 2008-06-30

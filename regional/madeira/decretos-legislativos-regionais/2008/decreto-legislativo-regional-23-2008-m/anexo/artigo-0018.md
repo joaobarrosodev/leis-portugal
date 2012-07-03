@@ -2,7 +2,7 @@
 
 1 - O conselho de administração pode ser dissolvido, nos termos da lei, nos seguintes casos:
 
-a) Grave violação, por acção ou omissão, da lei ou dos estatutos do SAÚDERAM, E. P. E.;
+a) Grave violação, por acção ou omissão, da lei ou dos estatutos do SESARAM, E. P. E.;
 
 b) Desvio substancial entre os orçamentos e a respectiva execução, quando não provocado por razões alheias ao exercício das funções pelos gestores;
 
@@ -15,3 +15,7 @@ c) Grave deterioração dos resultados da actividade, incluindo a qualidade dos 
 4 - Nos casos previstos no número anterior, os membros do conselho de administração têm direito a uma indemnização, nos termos do n.º 4 do artigo anterior.
 
 5 - Os membros do conselho de administração podem ainda renunciar ao cargo, nos termos da lei comercial.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 12/2012/M - Diário da República n.º 126/2012, Série I de 2012-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2012-178530), em vigor a partir de 2012-07-03
+
+> Retificado pelo/a [Declaração de Rectificação n.º 44/2008 - Diário da República n.º 153/2008, Série I de 2008-08-08](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/44-2008-455154), produz efeitos a partir de 2008-06-30

@@ -18,9 +18,19 @@
 
 [Artigo 8.º — Entrada em vigor](artigo-0008.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo I — Republicação do Decreto Legislativo Regional n.º 9/2003/M, de 27 de Maio
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 12/2012/M - Diário da República n.º 126/2012, Série I de 2012-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2012-178530), em vigor a partir de 2012-07-03
+
+## Anexo — Estatutos do Serviço de Saúde da Região Autónoma da Madeira, E. P. E.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 12/2012/M - Diário da República n.º 126/2012, Série I de 2012-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2012-178530), em vigor a partir de 2012-07-03
+
 ### Capítulo I
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 12/2012/M - Diário da República n.º 126/2012, Série I de 2012-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2012-178530), em vigor a partir de 2012-07-03
 
 [Artigo 1.º — Natureza e regime](anexo/artigo-0001.md)
 
@@ -33,6 +43,8 @@
 [Artigo 5.º — Superintendência e tutela](anexo/artigo-0005.md)
 
 ### Capítulo II — Princípios de organização
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 12/2012/M - Diário da República n.º 126/2012, Série I de 2012-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2012-178530), em vigor a partir de 2012-07-03
 
 [Artigo 6.º — Actividade](anexo/artigo-0006.md)
 
@@ -48,7 +60,9 @@
 
 ### Capítulo III — Órgãos e competências
 
-[Artigo 12.º — Órgãos do SAÚDERAM, E. P. E.](anexo/artigo-0012.md)
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 12/2012/M - Diário da República n.º 126/2012, Série I de 2012-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2012-178530), em vigor a partir de 2012-07-03
+
+[Artigo 12.º — Órgãos do SESARAM, E. P. E.](anexo/artigo-0012.md)
 
 [Artigo 13.º — Comissões de apoio técnico](anexo/artigo-0013.md)
 
@@ -80,6 +94,8 @@
 
 ### Capítulo IV — Gestão financeira e patrimonial
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 12/2012/M - Diário da República n.º 126/2012, Série I de 2012-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2012-178530), em vigor a partir de 2012-07-03
+
 [Artigo 27.º — Receitas](anexo/artigo-0027.md)
 
 [Artigo 28.º — Património](anexo/artigo-0028.md)
@@ -98,6 +114,8 @@
 
 ### Capítulo V — Do pessoal
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 12/2012/M - Diário da República n.º 126/2012, Série I de 2012-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2012-178530), em vigor a partir de 2012-07-03
+
 [Artigo 35.º — Regime](anexo/artigo-0035.md)
 
 [Artigo 36.º — Mobilidade](anexo/artigo-0036.md)
@@ -105,6 +123,8 @@
 [Artigo 37.º — Dotação de pessoal](anexo/artigo-0037.md)
 
 ### Capítulo VI — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 12/2012/M - Diário da República n.º 126/2012, Série I de 2012-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2012-178530), em vigor a partir de 2012-07-03
 
 [Artigo 38.º — Regime experimental](anexo/artigo-0038.md)
 
@@ -118,7 +138,11 @@
 
 [Artigo 43.º — Centros de responsabilidade](anexo/artigo-0043.md)
 
+[Anexo II — Republicação do Decreto Legislativo Regional n.º 4/2003/M, de 7 de Abril](anexo-ii/anexo.md)
+
 ### Capítulo I — Disposições gerais
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 12/2012/M - Diário da República n.º 126/2012, Série I de 2012-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2012-178530), em vigor a partir de 2012-07-03
 
 [Artigo 1.º — Objecto e âmbito](anexo-ii/artigo-0001.md)
 
@@ -129,6 +153,8 @@
 [Artigo 4.º — Princípios fundamentais do Sistema Regional de Saúde](anexo-ii/artigo-0004.md)
 
 ### Capítulo II — Sistema Regional de Saúde
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 12/2012/M - Diário da República n.º 126/2012, Série I de 2012-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2012-178530), em vigor a partir de 2012-07-03
 
 [Artigo 5.º — Funções do Sistema Regional de Saúde](anexo-ii/artigo-0005.md)
 
@@ -150,15 +176,21 @@
 
 ### Capítulo III — Utentes
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 12/2012/M - Diário da República n.º 126/2012, Série I de 2012-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2012-178530), em vigor a partir de 2012-07-03
+
 [Artigo 14.º — Estatuto dos utentes](anexo-ii/artigo-0014.md)
 
 ### Capítulo IV — Contratação com terceiros
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 12/2012/M - Diário da República n.º 126/2012, Série I de 2012-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2012-178530), em vigor a partir de 2012-07-03
 
 [Artigo 15.º — Gestão por outras entidades](anexo-ii/artigo-0015.md)
 
 [Artigo 16.º — Contratação de serviços](anexo-ii/artigo-0016.md)
 
 ### Capítulo V — Articulação do Sistema Regional de Saúde com outras entidades
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 12/2012/M - Diário da República n.º 126/2012, Série I de 2012-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2012-178530), em vigor a partir de 2012-07-03
 
 [Artigo 17.º — Articulação com a segurança social](anexo-ii/artigo-0017.md)
 
@@ -167,6 +199,8 @@
 [Artigo 19.º — Articulação com os órgãos nacionais e estrangeiros](anexo-ii/artigo-0019.md)
 
 ### Capítulo VI — Disposições finais
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 12/2012/M - Diário da República n.º 126/2012, Série I de 2012-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2012-178530), em vigor a partir de 2012-07-03
 
 [Artigo 20.º — Contratos e convenções](anexo-ii/artigo-0020.md)
 

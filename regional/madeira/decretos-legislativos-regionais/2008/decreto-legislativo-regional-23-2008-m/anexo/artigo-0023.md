@@ -1,10 +1,10 @@
 ###### Artigo 23.º — Enfermeiro-director
 
-1 - O enfermeiro-director é designado por despacho do Secretário Regional dos Assuntos Sociais, sob proposta do presidente do conselho de administração do SAÚDERAM, E. P. E., em comissão de serviço, por um período de três anos, nos termos do artigo 35.º, n.º 2, de entre enfermeiros que trabalhem nesta entidade pública empresarial, de reconhecido mérito, experiência profissional e perfil adequado.
+1 - O enfermeiro-director é designado por despacho do Secretário Regional dos Assuntos Sociais, sob proposta do presidente do conselho de administração do SESARAM, E. P. E., em comissão de serviço, por um período de três anos, nos termos do artigo 35.º, n.º 2, de entre enfermeiros que trabalhem nesta entidade pública empresarial, de reconhecido mérito, experiência profissional e perfil adequado.
 
-2 - Compete ao enfermeiro-director do SAÚDERAM, E. P. E., a coordenação técnica da actividade de enfermagem desta entidade, velando pela sua qualidade, designadamente:
+2 - Compete ao enfermeiro-director do SESARAM, E. P. E., a coordenação técnica da actividade de enfermagem desta entidade, velando pela sua qualidade, designadamente:
 
-a) Coordenar a elaboração dos planos de acção de enfermagem apresentados pelos vários serviços a integrar no plano de acção global do SAÚDERAM, E. P. E.;
+a) Coordenar a elaboração dos planos de acção de enfermagem apresentados pelos vários serviços a integrar no plano de acção global do SESARAM, E. P. E.;
 
 b) Colaborar com o director clínico na compatibilização dos planos de acção dos diferentes serviços de acção médica;
 
@@ -24,6 +24,10 @@ i) Acompanhar e avaliar sistematicamente outros aspectos relacionados com o exer
 
 3 - O enfermeiro-director responde perante o conselho de administração pela qualidade da assistência prestada, dentro das regras da boa prática e da melhor gestão de recursos.
 
-4 - O enfermeiro-director cessa funções com a cessação de funções do presidente do conselho de administração do SAÚDERAM, E. P. E.
+4 - O enfermeiro-director cessa funções com a cessação de funções do presidente do conselho de administração do SESARAM, E. P. E.
 
 5 - O enfermeiro-director será coadjuvado por adjuntos, em termos a definir em regulamento interno.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 12/2012/M - Diário da República n.º 126/2012, Série I de 2012-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2012-178530), em vigor a partir de 2012-07-03
+
+> Retificado pelo/a [Declaração de Rectificação n.º 44/2008 - Diário da República n.º 153/2008, Série I de 2008-08-08](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/44-2008-455154), produz efeitos a partir de 2008-06-30

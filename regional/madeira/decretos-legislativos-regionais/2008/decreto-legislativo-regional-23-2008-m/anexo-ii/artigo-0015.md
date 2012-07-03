@@ -7,3 +7,5 @@
 3 - Os serviços de saúde geridos nos termos do presente artigo integram-se no Serviço Regional de Saúde, estando as entidades gestoras obrigadas a assegurar o acesso às prestações de saúde, nos termos dos demais prestadores de cuidados nele integrados.
 
 4 - As condições a que deve obedecer a gestão em regime de contrato são definidas por decreto legislativo regional.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 12/2012/M - Diário da República n.º 126/2012, Série I de 2012-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2012-178530), em vigor a partir de 2012-07-03

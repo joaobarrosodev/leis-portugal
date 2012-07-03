@@ -5,3 +5,5 @@
 2 - Compete, em especial, às autoridades de saúde assegurar a vigilância e a defesa sanitária da fronteira aérea e marítima, em colaboração com as autoridades nacionais e internacionais.
 
 3 - No exercício das suas funções, as autoridades de saúde dependem hierarquicamente do membro do Governo Regional responsável pela área da saúde.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 12/2012/M - Diário da República n.º 126/2012, Série I de 2012-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2012-178530), em vigor a partir de 2012-07-03

@@ -6,11 +6,11 @@ Os artigos 1.º a 7.º, 9.º a 20.º, 22.º, 23.º, 25.º a 30.º e 32.º a 41.�
 
 Natureza e regime
 
-1 - O Serviço de Saúde da Região Autónoma da Madeira, E. P. E., abreviadamente designado por SAÚDERAM, E. P. E., é uma pessoa colectiva de direito público, de natureza empresarial, dotada de autonomia administrativa, financeira e patrimonial, nos termos do Decreto-Lei n.º 558/99, de 17 de Dezembro, alterado pelo Decreto-Lei n.º 300/2007, de 23 de Agosto.
+1 - O Serviço de Saúde da Região Autónoma da Madeira, E. P. E., abreviadamente designado por SESARAM, E. P. E., é uma pessoa colectiva de direito público, de natureza empresarial, dotada de autonomia administrativa, financeira e patrimonial, nos termos do Decreto-Lei n.º 558/99, de 17 de Dezembro, alterado pelo Decreto-Lei n.º 300/2007, de 23 de Agosto.
 
-2 - O SAÚDERAM, E. P. E., rege-se pelo regime jurídico aplicável às entidades públicas empresariais, com as especificidades constantes do presente diploma e dos seus regulamentos internos, bem como das normas em vigor para o Serviço Regional de Saúde que não contrariem as normas aqui previstas.
+2 - O SESARAM, E. P. E., rege-se pelo regime jurídico aplicável às entidades públicas empresariais, com as especificidades constantes do presente diploma e dos seus regulamentos internos, bem como das normas em vigor para o Serviço Regional de Saúde que não contrariem as normas aqui previstas.
 
-3 - O SAÚDERAM, E. P. E., é constituído por tempo indeterminado.
+3 - O SESARAM, E. P. E., é constituído por tempo indeterminado.
 
 Artigo 2.º
 
@@ -18,27 +18,27 @@ Denominação, sede e capital estatutário
 
 1 - A entidade empresarial criada pelo presente diploma adopta a denominação de Serviço de Saúde da Região Autónoma da Madeira, E. P. E., e tem sede na Avenida de Luís de Camões, 57, freguesia de São Pedro, concelho do Funchal, podendo a localização da sede ser alterada por deliberação do conselho de administração.
 
-2 - O capital estatutário do SAÚDERAM, E. P. E., é detido pela Região Autónoma da Madeira e é aumentado ou reduzido por resolução do Conselho do Governo Regional.
+2 - O capital estatutário do SESARAM, E. P. E., é detido pela Região Autónoma da Madeira e é aumentado ou reduzido por resolução do Conselho do Governo Regional.
 
-3 - O capital estatutário do SAÚDERAM, E. P. E., é de (euro) 145 000 000, estando realizados (euro) 119 250 000 pela Região Autónoma da Madeira, na data de entrada em vigor do presente diploma, e diferida a realização do restante capital no montante de (euro) 25 750 000, até 31 de Dezembro de 2008.
+3 - O capital estatutário do SESARAM, E. P. E., é de (euro) 145 000 000, estando realizados (euro) 119 250 000 pela Região Autónoma da Madeira, na data de entrada em vigor do presente diploma, e diferida a realização do restante capital no montante de (euro) 25 750 000, até 31 de Dezembro de 2008.
 
 Artigo 3.º
 
 Objecto e atribuições
 
-1 - O SAÚDERAM, E. P. E., tem por objecto principal a prestação de cuidados de saúde à população, designadamente aos beneficiários do Serviço Regional de Saúde e aos beneficiários dos subsistemas de saúde, ou de entidades externas que com este contratem a prestação de cuidados de saúde e a todos os cidadãos em geral.
+1 - O SESARAM, E. P. E., tem por objecto principal a prestação de cuidados de saúde à população, designadamente aos beneficiários do Serviço Regional de Saúde e aos beneficiários dos subsistemas de saúde, ou de entidades externas que com este contratem a prestação de cuidados de saúde e a todos os cidadãos em geral.
 
-2 - O SAÚDERAM, E. P. E., tem também por objecto desenvolver actividades de investigação e formação.
+2 - O SESARAM, E. P. E., tem também por objecto desenvolver actividades de investigação e formação.
 
-3 - O SAÚDERAM, E. P. E., garante ainda o apoio técnico e logístico ao desenvolvimento dos programas de saúde de âmbito regional promovidos pelo Instituto de Administração da Saúde e Assuntos Sociais IP-RAM, bem como a aquisição de bens e serviços e demais encargos de funcionamento dos serviços locais de saúde pública, nos termos da lei.
+3 - O SESARAM, E. P. E., garante ainda o apoio técnico e logístico ao desenvolvimento dos programas de saúde de âmbito regional promovidos pelo Instituto de Administração da Saúde e Assuntos Sociais IP-RAM, bem como a aquisição de bens e serviços e demais encargos de funcionamento dos serviços locais de saúde pública, nos termos da lei.
 
-4 - As atribuições do SAÚDERAM, E. P. E., constam dos seus regulamentos internos e são fixadas de acordo com a política de saúde a nível regional e com os planos estratégicos superiormente aprovados e serão desenvolvidas através de contratos-programa, em articulação com as atribuições do Instituto de Administração da Saúde e Assuntos Sociais IP-RAM.
+4 - As atribuições do SESARAM, E. P. E., constam dos seus regulamentos internos e são fixadas de acordo com a política de saúde a nível regional e com os planos estratégicos superiormente aprovados e serão desenvolvidas através de contratos-programa, em articulação com as atribuições do Instituto de Administração da Saúde e Assuntos Sociais IP-RAM.
 
 Artigo 4.º
 
 Estabelecimentos
 
-1 - São estabelecimentos do SAÚDERAM, E. P. E.:
+1 - São estabelecimentos do SESARAM, E. P. E.:
 
 a) O Hospital da Cruz de Carvalho;
 
@@ -50,7 +50,7 @@ d) O Centro de Santiago;
 
 e) Os centros de saúde locais e concelhios.
 
-2 - A estrutura dos centros de saúde locais e concelhios bem como a definição da respectiva área geográfica serão estabelecidas por portaria do Secretário Regional dos Assuntos Sociais, sob proposta do Instituto de Administração da Saúde e Assuntos Sociais IP-RAM, ouvido o conselho de administração do SAÚDERAM, E. P. E.
+2 - A estrutura dos centros de saúde locais e concelhios bem como a definição da respectiva área geográfica serão estabelecidas por portaria do Secretário Regional dos Assuntos Sociais, sob proposta do Instituto de Administração da Saúde e Assuntos Sociais IP-RAM, ouvido o conselho de administração do SESARAM, E. P. E.
 
 Artigo 5.º
 
@@ -58,23 +58,23 @@ Superintendência e tutela
 
 1 - Compete ao Secretário Regional dos Assuntos Sociais, no exercício de poderes de superintendência:
 
-a) Definir e aprovar os objectivos e estratégias do SAÚDERAM, E. P. E.;
+a) Definir e aprovar os objectivos e estratégias do SESARAM, E. P. E.;
 
-b) Orientar a actividade e emitir recomendações e directivas para prossecução das atribuições do SAÚDERAM, E. P. E., designadamente nos seus aspectos transversais e comuns;
+b) Orientar a actividade e emitir recomendações e directivas para prossecução das atribuições do SESARAM, E. P. E., designadamente nos seus aspectos transversais e comuns;
 
-c) Definir normas de organização e de actuação dos serviços e estabelecimentos do SAÚDERAM, E. P. E.;
+c) Definir normas de organização e de actuação dos serviços e estabelecimentos do SESARAM, E. P. E.;
 
-d) Homologar os regulamentos internos do SAÚDERAM, E. P. E.;
+d) Homologar os regulamentos internos do SESARAM, E. P. E.;
 
-e) Exigir todas as informações julgadas necessárias ao acompanhamento da actividade do SAÚDERAM, E. P. E.
+e) Exigir todas as informações julgadas necessárias ao acompanhamento da actividade do SESARAM, E. P. E.
 
 2 - O Secretário Regional dos Assuntos Sociais pode delegar os poderes referidos no número anterior no presidente do Instituto de Administração da Saúde e Assuntos Sociais IP-RAM.
 
-3 - Compete ao Secretário Regional dos Assuntos Sociais, no exercício de poderes de tutela, determinar a realização de auditorias e inspecções ao funcionamento do SAÚDERAM, E. P. E., através do Instituto de Administração da Saúde e Assuntos Sociais IP-RAM e da Inspecção Regional da Saúde e Assuntos Sociais.
+3 - Compete ao Secretário Regional dos Assuntos Sociais, no exercício de poderes de tutela, determinar a realização de auditorias e inspecções ao funcionamento do SESARAM, E. P. E., através do Instituto de Administração da Saúde e Assuntos Sociais IP-RAM e da Inspecção Regional da Saúde e Assuntos Sociais.
 
-4 - Compete ainda ao Secretário Regional dos Assuntos Sociais, no exercício de poderes de tutela sobre o SAÚDERAM, E. P. E., mediante parecer do Instituto de Administração da Saúde e Assuntos Sociais IP-RAM, praticar os actos, cuja competência lhe esteja reservada nos termos da lei, relativamente aos funcionários e agentes da Administração Pública, sem prejuízo do disposto no artigo 15.º do presente diploma.
+4 - Compete ainda ao Secretário Regional dos Assuntos Sociais, no exercício de poderes de tutela sobre o SESARAM, E. P. E., mediante parecer do Instituto de Administração da Saúde e Assuntos Sociais IP-RAM, praticar os actos, cuja competência lhe esteja reservada nos termos da lei, relativamente aos funcionários e agentes da Administração Pública, sem prejuízo do disposto no artigo 15.º do presente diploma.
 
-5 - Compete ao Secretário Regional dos Assuntos Sociais e ao Secretário Regional do Plano e Finanças o exercício dos seguintes poderes de tutela sobre o SAÚDERAM, E. P. E., mediante parecer do Instituto de Administração da Saúde e Assuntos Sociais IP-RAM:
+5 - Compete ao Secretário Regional dos Assuntos Sociais e ao Secretário Regional do Plano e Finanças o exercício dos seguintes poderes de tutela sobre o SESARAM, E. P. E., mediante parecer do Instituto de Administração da Saúde e Assuntos Sociais IP-RAM:
 
 a) Aprovar os planos de actividades e os orçamentos;
 
@@ -96,21 +96,21 @@ Artigo 6.º
 
 Actividade
 
-A actividade do SAÚDERAM, E. P. E., tem por finalidade proporcionar aos indivíduos, às famílias e aos grupos sociais um atendimento de qualidade, em tempo útil, com eficiência e humanidade, no quadro dos recursos disponíveis e das capacidades instaladas e será desenvolvida de modo integrado, com base em contratos programa a celebrar com a Secretaria Regional dos Assuntos Sociais, mediante parecer prévio do Instituto de Administração da Saúde e Assuntos Sociais IP-RAM, nos termos previstos no presente diploma.
+A actividade do SESARAM, E. P. E., tem por finalidade proporcionar aos indivíduos, às famílias e aos grupos sociais um atendimento de qualidade, em tempo útil, com eficiência e humanidade, no quadro dos recursos disponíveis e das capacidades instaladas e será desenvolvida de modo integrado, com base em contratos programa a celebrar com a Secretaria Regional dos Assuntos Sociais, mediante parecer prévio do Instituto de Administração da Saúde e Assuntos Sociais IP-RAM, nos termos previstos no presente diploma.
 
 Artigo 7.º
 
 Financiamento e controlo financeiro
 
-1 - O SAÚDERAM, E. P. E., é financiado pelo Orçamento da Região Autónoma da Madeira, nos termos da base xxxiii, conjugada com a base viii, da Lei de Bases da Saúde.
+1 - O SESARAM, E. P. E., é financiado pelo Orçamento da Região Autónoma da Madeira, nos termos da base xxxiii, conjugada com a base viii, da Lei de Bases da Saúde.
 
-2 - O pagamento dos actos e actividades do SAÚDERAM, E. P. E., é feito através de contratos-programa a celebrar com a Secretaria Regional dos Assuntos Sociais, nos quais se estabelecem os objectivos e metas qualitativas e quantitativas, sua calendarização, os meios e os instrumentos para os prosseguir, designadamente de investimento, os indicadores para avaliação do desempenho dos serviços e do nível de satisfação dos utentes e as demais obrigações assumida pelas partes, tendo como referencial os preços praticados no mercado para os diversos actos clínicos.
+2 - O pagamento dos actos e actividades do SESARAM, E. P. E., é feito através de contratos-programa a celebrar com a Secretaria Regional dos Assuntos Sociais, nos quais se estabelecem os objectivos e metas qualitativas e quantitativas, sua calendarização, os meios e os instrumentos para os prosseguir, designadamente de investimento, os indicadores para avaliação do desempenho dos serviços e do nível de satisfação dos utentes e as demais obrigações assumida pelas partes, tendo como referencial os preços praticados no mercado para os diversos actos clínicos.
 
 Artigo 9.º
 
 Organização
 
-1 - O SAÚDERAM, E. P. E., organiza-se de acordo com as normas e critérios genéricos definidos pela tutela, em função das suas atribuições e áreas de actuação, devendo os respectivos regulamentos internos prever a estrutura orgânica com base em serviços agregados em departamentos e englobando unidades funcionais.
+1 - O SESARAM, E. P. E., organiza-se de acordo com as normas e critérios genéricos definidos pela tutela, em função das suas atribuições e áreas de actuação, devendo os respectivos regulamentos internos prever a estrutura orgânica com base em serviços agregados em departamentos e englobando unidades funcionais.
 
 2 - A estrutura orgânica deve desenvolver a sua acção por centros de responsabilidade que permitam a realização, internamente contratualizada, dos respectivos programas de actividade com autonomia e responsabilidade, de modo a possibilitar formas de trabalho centradas prioritariamente no cidadão, de acordo com as boas práticas de gestão clínica.
 
@@ -118,21 +118,21 @@ Artigo 10.º
 
 Formação
 
-O SAÚDERAM, E. P. E., participa na formação de profissionais de saúde, de acordo com a respectiva capacidade formativa, nos termos da lei, podendo ser objecto de contratos-programa, no quadro das orientações definidas pelo Instituto de Administração da Saúde e Assuntos Sociais IP-RAM.
+O SESARAM, E. P. E., participa na formação de profissionais de saúde, de acordo com a respectiva capacidade formativa, nos termos da lei, podendo ser objecto de contratos-programa, no quadro das orientações definidas pelo Instituto de Administração da Saúde e Assuntos Sociais IP-RAM.
 
 Artigo 11.º
 
 Regulamentos internos
 
-1 - A organização e funcionamento do SAÚDERAM, E. P. E., constará de regulamentos internos, a aprovar pelo conselho de administração, homologados pelo Secretário Regional dos Assuntos Sociais, mediante parecer prévio do Instituto da Administração da Saúde e Assuntos Sociais IP-RAM.
+1 - A organização e funcionamento do SESARAM, E. P. E., constará de regulamentos internos, a aprovar pelo conselho de administração, homologados pelo Secretário Regional dos Assuntos Sociais, mediante parecer prévio do Instituto da Administração da Saúde e Assuntos Sociais IP-RAM.
 
-2 - Os regulamentos internos do SAÚDERAM, E. P. E., são objecto de publicação obrigatória no Jornal Oficial da Região Autónoma da Madeira.
+2 - Os regulamentos internos do SESARAM, E. P. E., são objecto de publicação obrigatória no Jornal Oficial da Região Autónoma da Madeira.
 
 Artigo 12.º
 
-Órgãos do SAÚDERAM, E. P. E.
+Órgãos do SESARAM, E. P. E.
 
-São órgãos do SAÚDERAM, E. P. E.:
+São órgãos do SESARAM, E. P. E.:
 
 a) O conselho de administração;
 
@@ -148,7 +148,7 @@ Comissões de apoio técnico
 
 1 - As comissões de apoio técnico são órgãos de carácter consultivo que têm por função colaborar com o conselho de administração, por sua iniciativa ou a pedido daquele, nas matérias da sua competência.
 
-2 - No SAÚDERAM, E. P. E., serão constituídas as seguintes comissões:
+2 - No SESARAM, E. P. E., serão constituídas as seguintes comissões:
 
 a) Ética;
 
@@ -158,7 +158,7 @@ c) Controlo da infecção hospitalar;
 
 d) Farmácia e terapêutica.
 
-3 - Podem ser criadas pelo conselho de administração outras comissões de apoio técnico que, nos termos da lei, da actividade do SAÚDERAM, E. P. E., e das leges artis, se justifiquem, devendo a sua estrutura, composição e funcionamento constar de regulamento interno.
+3 - Podem ser criadas pelo conselho de administração outras comissões de apoio técnico que, nos termos da lei, da actividade do SESARAM, E. P. E., e das leges artis, se justifiquem, devendo a sua estrutura, composição e funcionamento constar de regulamento interno.
 
 4 - Compete ao conselho de administração, sob proposta do director clínico, a designação do presidente e dos membros das comissões de apoio técnico.
 
@@ -180,19 +180,19 @@ Artigo 15.º
 
 Competências do conselho de administração
 
-1 - Sem prejuízo dos poderes de tutela e superintendência, compete ao conselho de administração garantir o cumprimento do objecto do SAÚDERAM, E. P. E., bem como o exercício de todos os poderes de gestão que não estejam reservados a outros órgãos, e em especial:
+1 - Sem prejuízo dos poderes de tutela e superintendência, compete ao conselho de administração garantir o cumprimento do objecto do SESARAM, E. P. E., bem como o exercício de todos os poderes de gestão que não estejam reservados a outros órgãos, e em especial:
 
 a) Propor os planos de acção anuais e plurianuais e respectivos orçamentos e assegurar a respectiva execução;
 
 b) Celebrar contratos-programa, externos e internos;
 
-c) Definir as linhas de orientação a que devem obedecer a organização e o funcionamento do SAÚDERAM, E. P. E., nas áreas clínicas e não clínicas, propondo a criação de novos serviços, a sua extinção ou modificação;
+c) Definir as linhas de orientação a que devem obedecer a organização e o funcionamento do SESARAM, E. P. E., nas áreas clínicas e não clínicas, propondo a criação de novos serviços, a sua extinção ou modificação;
 
 d) Decidir sobre a admissão e gestão do pessoal;
 
 e) Apresentar os documentos de prestação de contas, nos termos da lei;
 
-f) Autorizar a realização de trabalho extraordinário e de prevenção dos trabalhadores do SAÚDERAM, E. P. E., independentemente do seu estatuto, bem como autorizar o respectivo pagamento;
+f) Autorizar a realização de trabalho extraordinário e de prevenção dos trabalhadores do SESARAM, E. P. E., independentemente do seu estatuto, bem como autorizar o respectivo pagamento;
 
 g) Designar o pessoal para cargos de direcção e chefia;
 
@@ -202,7 +202,7 @@ i) Aprovar e submeter a homologação do Secretário Regional dos Assuntos Socia
 
 j) Decidir sobre a realização de ensaios clínicos e terapêuticos, ouvida a comissão de ética, sem prejuízo das disposições legais aplicáveis;
 
-l) Acompanhar e avaliar sistematicamente a actividade desenvolvida pelos serviços do SAÚDERAM, E. P. E., designadamente responsabilizando os diferentes sectores pela utilização dos meios postos à sua disposição e pelos resultados atingidos, nomeadamente em termos da qualidade dos serviços prestados;
+l) Acompanhar e avaliar sistematicamente a actividade desenvolvida pelos serviços do SESARAM, E. P. E., designadamente responsabilizando os diferentes sectores pela utilização dos meios postos à sua disposição e pelos resultados atingidos, nomeadamente em termos da qualidade dos serviços prestados;
 
 m) Tomar conhecimento e determinar as medidas adequadas sobre as queixas e reclamações apresentadas pelos utentes;
 
@@ -212,7 +212,7 @@ o) Exercer a competência em matéria disciplinar prevista na lei;
 
 p) Acompanhar a execução do orçamento, aplicando as medidas destinadas a corrigir os desvios em relação às previsões realizadas;
 
-q) Assegurar a regularidade da cobrança das dívidas e autorizar a realização e o pagamento das despesas do SAÚDERAM, E. P. E.;
+q) Assegurar a regularidade da cobrança das dívidas e autorizar a realização e o pagamento das despesas do SESARAM, E. P. E.;
 
 r) Promover a cobrança das receitas e taxas provenientes da sua actividade;
 
@@ -232,7 +232,7 @@ Funcionamento do conselho de administração
 
 3 - Das reuniões do conselho de administração devem ser lavradas actas, a aprovar na reunião seguinte.
 
-4 - O SAÚDERAM, E. P. E., obriga-se pela assinatura, com indicação da qualidade, de dois membros do conselho de administração ou de quem esteja legitimado para o efeito, nos termos do n.º 3 do artigo 15.º
+4 - O SESARAM, E. P. E., obriga-se pela assinatura, com indicação da qualidade, de dois membros do conselho de administração ou de quem esteja legitimado para o efeito, nos termos do n.º 3 do artigo 15.º
 
 Artigo 17.º
 
@@ -242,7 +242,7 @@ Demissão
 
 a) A avaliação do desempenho seja negativa, nos termos da lei;
 
-b) A violação grave, por acção ou omissão, da lei ou dos estatutos do SAÚDERAM, E. P. E.;
+b) A violação grave, por acção ou omissão, da lei ou dos estatutos do SESARAM, E. P. E.;
 
 c) A violação das regras sobre incompatibilidades e impedimentos;
 
@@ -260,7 +260,7 @@ Dissolução e renúncia
 
 1 - O conselho de administração pode ser dissolvido, nos termos da lei, nos seguintes casos:
 
-a) Grave violação, por acção ou omissão, da lei ou dos estatutos do SAÚDERAM, E. P. E.;
+a) Grave violação, por acção ou omissão, da lei ou dos estatutos do SESARAM, E. P. E.;
 
 b) Desvio substancial entre os orçamentos e a respectiva execução, quando não provocado por razões alheias ao exercício das funções pelos gestores;
 
@@ -280,7 +280,7 @@ Estatuto dos membros do conselho de administração
 
 1 - Aos membros do conselho de administração aplica-se o estatuto de gestor público, sem prejuízo do disposto no artigo 20.º do Estatuto do Serviço Nacional de Saúde.
 
-2 - A remuneração dos membros do conselho de administração do SAÚDERAM, E. P. E., é fixada por despacho conjunto dos Secretários do Plano e Finanças e dos Assuntos Sociais.
+2 - A remuneração dos membros do conselho de administração do SESARAM, E. P. E., é fixada por despacho conjunto dos Secretários do Plano e Finanças e dos Assuntos Sociais.
 
 Artigo 20.º
 
@@ -294,7 +294,7 @@ b) Garantir a correcta execução das deliberações do conselho de administraç
 
 c) Submeter a aprovação ou a autorização dos membros do Governo competentes todos os actos que delas careçam;
 
-d) Representar o SAÚDERAM, E. P. E., em juízo e fora dele e em convenção arbitral, podendo designar mandatários para o efeito constituídos;
+d) Representar o SESARAM, E. P. E., em juízo e fora dele e em convenção arbitral, podendo designar mandatários para o efeito constituídos;
 
 e) Exercer as competências que lhe sejam delegadas.
 
@@ -304,11 +304,11 @@ Artigo 22.º
 
 Director clínico
 
-1 - O director clínico é designado por despacho do Secretário Regional dos Assuntos Sociais, sob proposta do presidente do conselho de administração do SAÚDERAM, E. P. E., em comissão de serviço, por um período de três anos, nos termos do artigo 35.º, n.º 2, de entre médicos que trabalhem nesta entidade pública empresarial, de reconhecido mérito, experiência profissional e perfil adequado.
+1 - O director clínico é designado por despacho do Secretário Regional dos Assuntos Sociais, sob proposta do presidente do conselho de administração do SESARAM, E. P. E., em comissão de serviço, por um período de três anos, nos termos do artigo 35.º, n.º 2, de entre médicos que trabalhem nesta entidade pública empresarial, de reconhecido mérito, experiência profissional e perfil adequado.
 
-2 - Compete ao director clínico a direcção da produção clínica do SAÚDERAM, E. P. E., que compreende a coordenação da assistência prestada aos doentes e a qualidade, correcção e prontidão dos cuidados de saúde prestados, designadamente:
+2 - Compete ao director clínico a direcção da produção clínica do SESARAM, E. P. E., que compreende a coordenação da assistência prestada aos doentes e a qualidade, correcção e prontidão dos cuidados de saúde prestados, designadamente:
 
-a) Coordenar a elaboração dos planos de acção apresentados pelos vários serviços e departamentos de acção médica a integrar no plano de acção global do SAÚDERAM, E. P. E.;
+a) Coordenar a elaboração dos planos de acção apresentados pelos vários serviços e departamentos de acção médica a integrar no plano de acção global do SESARAM, E. P. E.;
 
 b) Assegurar uma integração adequada da actividade clínica dos departamentos e serviços, designadamente através de uma utilização não compartimentada da capacidade instalada;
 
@@ -334,7 +334,7 @@ l) Acompanhar e avaliar sistematicamente outros aspectos relacionados com o exer
 
 4 - O director clínico responde perante o conselho de administração pela qualidade da assistência prestada, dentro das regras da boa prática e da melhor gestão de recursos.
 
-5 - O director clínico cessa funções com a cessação de funções do presidente do conselho de administração do SAÚDERAM, E. P. E.
+5 - O director clínico cessa funções com a cessação de funções do presidente do conselho de administração do SESARAM, E. P. E.
 
 6 - O director clínico será coadjuvado por adjuntos, em termos a definir em regulamento interno.
 
@@ -342,11 +342,11 @@ Artigo 23.º
 
 Enfermeiro-director
 
-1 - O enfermeiro-director é designado por despacho do Secretário Regional dos Assuntos Sociais, sob proposta do presidente do conselho de administração do SAÚDERAM, E. P. E., em comissão de serviço, por um período de três anos, nos termos do artigo 35.º, n.º 2, de entre enfermeiros que trabalhem nesta entidade pública empresarial, de reconhecido mérito, experiência profissional e perfil adequado.
+1 - O enfermeiro-director é designado por despacho do Secretário Regional dos Assuntos Sociais, sob proposta do presidente do conselho de administração do SESARAM, E. P. E., em comissão de serviço, por um período de três anos, nos termos do artigo 35.º, n.º 2, de entre enfermeiros que trabalhem nesta entidade pública empresarial, de reconhecido mérito, experiência profissional e perfil adequado.
 
-2 - Compete ao enfermeiro-director do SAÚDERAM, E. P. E., a coordenação técnica da actividade de enfermagem desta entidade, velando pela sua qualidade, designadamente:
+2 - Compete ao enfermeiro-director do SESARAM, E. P. E., a coordenação técnica da actividade de enfermagem desta entidade, velando pela sua qualidade, designadamente:
 
-a) Coordenar a elaboração dos planos de acção de enfermagem apresentados pelos vários serviços a integrar no plano de acção global do SAÚDERAM, E. P. E.;
+a) Coordenar a elaboração dos planos de acção de enfermagem apresentados pelos vários serviços a integrar no plano de acção global do SESARAM, E. P. E.;
 
 b) Colaborar com o director clínico na compatibilização dos planos de acção dos diferentes serviços de acção médica;
 
@@ -366,7 +366,7 @@ i) Acompanhar e avaliar sistematicamente outros aspectos relacionados com o exer
 
 3 - O enfermeiro-director responde perante o conselho de administração pela qualidade da assistência prestada, dentro das regras da boa prática e da melhor gestão de recursos.
 
-4 - O enfermeiro-director cessa funções com a cessação de funções do presidente do conselho de administração do SAÚDERAM, E. P. E.
+4 - O enfermeiro-director cessa funções com a cessação de funções do presidente do conselho de administração do SESARAM, E. P. E.
 
 5 - O enfermeiro-director será coadjuvado por adjuntos, em termos a definir em regulamento interno.
 
@@ -374,7 +374,7 @@ Artigo 25.º
 
 Fiscal único
 
-1 - O fiscal único é o órgão responsável pelo controlo da legalidade, da regularidade e da boa gestão financeira e patrimonial do SAÚDERAM, E. P. E.
+1 - O fiscal único é o órgão responsável pelo controlo da legalidade, da regularidade e da boa gestão financeira e patrimonial do SESARAM, E. P. E.
 
 2 - O fiscal único é nomeado por despacho conjunto dos Secretários Regionais do Plano e Finanças e dos Assuntos Sociais, obrigatoriamente de entre revisores oficiais de contas ou sociedades de revisores oficias de contas, por um período de três anos, apenas renovável uma vez.
 
@@ -384,7 +384,7 @@ Fiscal único
 
 5 - A remuneração do fiscal único é fixada por despacho conjunto dos Secretários Regionais do Plano e Finanças e dos Assuntos Sociais.
 
-6 - Não pode ser designado fiscal único ou suplente quem for beneficiário de vantagens particulares do próprio SAÚDERAM, E. P. E., ou nele tenha exercido funções de administração nos últimos três anos, nem os revisores oficiais de contas em relação aos quais se verifiquem outras incompatibilidades previstas na lei.
+6 - Não pode ser designado fiscal único ou suplente quem for beneficiário de vantagens particulares do próprio SESARAM, E. P. E., ou nele tenha exercido funções de administração nos últimos três anos, nem os revisores oficiais de contas em relação aos quais se verifiquem outras incompatibilidades previstas na lei.
 
 Artigo 26.º
 
@@ -414,13 +414,13 @@ i) Elaborar relatórios da sua acção fiscalizadora, incluindo um relatório an
 
 j) Pronunciar-se sobre assuntos que lhe sejam submetidos pelo conselho de administração, pelo tribunal de contas e demais entidades, nos termos da lei;
 
-l) Verificar se os critérios valorimétricos adoptados pelo SAÚDERAM, E. P. E., conduzem a uma correcta avaliação do património e dos resultados.
+l) Verificar se os critérios valorimétricos adoptados pelo SESARAM, E. P. E., conduzem a uma correcta avaliação do património e dos resultados.
 
 Artigo 27.º
 
 Receitas
 
-São receitas do SAÚDERAM, E. P. E.:
+São receitas do SESARAM, E. P. E.:
 
 a) ...
 
@@ -440,15 +440,15 @@ Artigo 28.º
 
 Património
 
-1 - O património próprio do SAÚDERAM, E. P. E., é constituído pelos bens e direitos por si adquiridos a qualquer título.
+1 - O património próprio do SESARAM, E. P. E., é constituído pelos bens e direitos por si adquiridos a qualquer título.
 
-2 - O SAÚDERAM, E. P. E., pode dispor dos bens que integram o seu património, nos termos do presente diploma e da demais legislação aplicável.
+2 - O SESARAM, E. P. E., pode dispor dos bens que integram o seu património, nos termos do presente diploma e da demais legislação aplicável.
 
 Artigo 29.º
 
 Instrumentos de gestão previsional
 
-A gestão financeira e patrimonial do SAÚDERAM, E. P. E., rege-se, designadamente pelos seguintes instrumentos de gestão previsional:
+A gestão financeira e patrimonial do SESARAM, E. P. E., rege-se, designadamente pelos seguintes instrumentos de gestão previsional:
 
 a) Planos plurianuais e anuais de actividades, de investimento e financeiros, com um horizonte de três anos;
 
@@ -466,13 +466,13 @@ Artigo 30.º
 
 Controlo financeiro
 
-Sem prejuízo do disposto no Decreto-Lei n.º 558/99, de 17 de Dezembro, deve o SAÚDERAM, E. P. E., submeter aos Secretários Regionais do Plano e Finanças e dos Assuntos Sociais os planos de actividade e os orçamentos, até final do mês de Outubro de cada ano, bem como os documentos de prestação de contas, nos termos do presente diploma, e os indicadores de actividade económico-financeira, de recursos humanos e outros definidos por aqueles membros do Governo Regional, com a periodicidade que for estabelecida.
+Sem prejuízo do disposto no Decreto-Lei n.º 558/99, de 17 de Dezembro, deve o SESARAM, E. P. E., submeter aos Secretários Regionais do Plano e Finanças e dos Assuntos Sociais os planos de actividade e os orçamentos, até final do mês de Outubro de cada ano, bem como os documentos de prestação de contas, nos termos do presente diploma, e os indicadores de actividade económico-financeira, de recursos humanos e outros definidos por aqueles membros do Governo Regional, com a periodicidade que for estabelecida.
 
 Artigo 32.º
 
 Aquisição de bens e serviços
 
-1 - A aquisição de bens e serviços e a contratação de empreitadas pelo SAÚDERAM, E. P. E., rege-se pelas normas do direito privado, sem prejuízo da aplicação do regime do direito comunitário relativo à contratação pública.
+1 - A aquisição de bens e serviços e a contratação de empreitadas pelo SESARAM, E. P. E., rege-se pelas normas do direito privado, sem prejuízo da aplicação do regime do direito comunitário relativo à contratação pública.
 
 2 - O disposto no número anterior deve ser garantido em regulamento interno, bem como o cumprimento, em qualquer caso, dos princípios gerais da livre concorrência, transparência e boa gestão, designadamente a fundamentação das decisões tomadas.
 
@@ -480,13 +480,13 @@ Artigo 33.º
 
 Contabilidade
 
-O SAÚDERAM, E. P. E., segue o plano oficial de contabilidade em vigor para o sector da saúde, com as adaptações necessárias a estabelecer por despacho conjunto dos Secretários Regionais do Plano e Finanças e dos Assuntos Sociais.
+O SESARAM, E. P. E., segue o plano oficial de contabilidade em vigor para o sector da saúde, com as adaptações necessárias a estabelecer por despacho conjunto dos Secretários Regionais do Plano e Finanças e dos Assuntos Sociais.
 
 Artigo 34.º
 
 Documentos de prestação de contas
 
-Os instrumentos de prestação de contas do SAÚDERAM, E. P. E., a elaborar e submeter aos Secretários Regional do Plano e Finanças e dos Assuntos Sociais até ao final do mês de Março do ano seguinte, com referência a 31 de Dezembro de cada ano, são, designadamente, os seguintes:
+Os instrumentos de prestação de contas do SESARAM, E. P. E., a elaborar e submeter aos Secretários Regional do Plano e Finanças e dos Assuntos Sociais até ao final do mês de Março do ano seguinte, com referência a 31 de Dezembro de cada ano, são, designadamente, os seguintes:
 
 a) Relatório do conselho de administração e proposta de aplicação de resultados;
 
@@ -508,7 +508,7 @@ Artigo 35.º
 
 Regime
 
-1 - Os trabalhadores do SAÚDERAM, E. P. E., estão sujeitos ao regime do contrato de trabalho, de acordo com o Código do Trabalho, demais legislação laboral, normas imperativas sobre títulos profissionais, instrumentos de regulamentação colectiva de trabalho e regulamentos internos, sem prejuízo do disposto no artigo 40.º
+1 - Os trabalhadores do SESARAM, E. P. E., estão sujeitos ao regime do contrato de trabalho, de acordo com o Código do Trabalho, demais legislação laboral, normas imperativas sobre títulos profissionais, instrumentos de regulamentação colectiva de trabalho e regulamentos internos, sem prejuízo do disposto no artigo 40.º
 
 2 - O disposto no número anterior aplica-se aos cargos de direcção e chefia não integrados em carreiras e aos de director clínico e enfermeiro-director.
 
@@ -520,9 +520,9 @@ Artigo 36.º
 
 Mobilidade
 
-1 - Os funcionários e agentes da Administração Pública podem ser contratados para prestar serviço no SAÚDERAM, E. P. E., nos termos do disposto nos artigos 21.º e 22.º do Estatuto do Serviço Nacional de Saúde, sendo-lhes assegurada durante a licença sem vencimento:
+1 - Os funcionários e agentes da Administração Pública podem ser contratados para prestar serviço no SESARAM, E. P. E., nos termos do disposto nos artigos 21.º e 22.º do Estatuto do Serviço Nacional de Saúde, sendo-lhes assegurada durante a licença sem vencimento:
 
-a) A contagem, na categoria de origem, do tempo de serviço prestado no SAÚDERAM, E. P. E.;
+a) A contagem, na categoria de origem, do tempo de serviço prestado no SESARAM, E. P. E.;
 
 b) ...
 
@@ -538,7 +538,7 @@ Artigo 37.º
 
 Dotação de pessoal
 
-O SAÚDERAM, E. P. E., deve prever anualmente uma dotação global de pessoal, através do respectivo orçamento e contrato-programa, considerando os planos de actividade e o desenvolvimento das carreiras, englobando o quadro de pessoal referido no n.º 2 do artigo 40.º
+O SESARAM, E. P. E., deve prever anualmente uma dotação global de pessoal, através do respectivo orçamento e contrato-programa, considerando os planos de actividade e o desenvolvimento das carreiras, englobando o quadro de pessoal referido no n.º 2 do artigo 40.º
 
 Artigo 38.º
 
@@ -546,7 +546,7 @@ Regime experimental
 
 1 - ...
 
-2 - No caso de cessação da atribuição deste estatuto, é garantido a todos os profissionais em regime de contrato individual de trabalho sem termo a integração no quadro de pessoal do SAÚDERAM, E. P. E., ou das instituições que lhe sucedam, na mesma categoria, sendo-lhes aplicável:
+2 - No caso de cessação da atribuição deste estatuto, é garantido a todos os profissionais em regime de contrato individual de trabalho sem termo a integração no quadro de pessoal do SESARAM, E. P. E., ou das instituições que lhe sucedam, na mesma categoria, sendo-lhes aplicável:
 
 a) O regime jurídico dos funcionários da Administração Pública, caso se encontrem na situação a que se refere o n.º 1 do artigo 40.º in fine, salvo se optarem pelo disposto na alínea seguinte;
 
@@ -556,7 +556,7 @@ Artigo 39.º
 
 Regime transitório aplicável aos contratos individuais de trabalho
 
-1 - Até à efectiva conclusão dos procedimentos de contratação colectiva, aplicar-se-ão aos contratos de trabalho a celebrar pelo SAÚDERAM, E. P. E., nos termos do Código do Trabalho, os seguintes parâmetros:
+1 - Até à efectiva conclusão dos procedimentos de contratação colectiva, aplicar-se-ão aos contratos de trabalho a celebrar pelo SESARAM, E. P. E., nos termos do Código do Trabalho, os seguintes parâmetros:
 
 a) As categorias, carreiras e níveis remuneratórios do pessoal são análogas às previstas na lei para o pessoal em regime de direito público, exigindo-se para ingresso as mesmas habilitações e qualificações profissionais;
 
@@ -564,7 +564,7 @@ b) Os procedimentos de ingresso devem garantir os princípios da publicidade, ig
 
 c) Os cargos de direcção e chefia que não constituam categoria de acesso das respectivas carreiras são desempenhados em comissão de serviço, exigindo-se, para tanto, as mesmas habilitações e qualificações profissionais;
 
-d) Os cargos a que se refere a alínea anterior constarão da estrutura orgânica do SAÚDERAM, E. P. E., a definir em regulamento interno, no qual se estabelecerão os respectivos níveis remuneratórios, por equiparação expressa aos cargos dirigentes e de chefia da Administração Pública.
+d) Os cargos a que se refere a alínea anterior constarão da estrutura orgânica do SESARAM, E. P. E., a definir em regulamento interno, no qual se estabelecerão os respectivos níveis remuneratórios, por equiparação expressa aos cargos dirigentes e de chefia da Administração Pública.
 
 2 - Até à efectiva conclusão dos procedimentos de contratação colectiva, podem ser autorizados por despacho conjunto dos Secretários Regionais do Plano e Finanças e dos Assuntos Sociais, sob proposta do conselho de administração, procedimentos de acesso nas categorias e carreiras a que se refere o n.º 1, seguindo-se os parâmetros aí definidos.
 
@@ -572,7 +572,7 @@ Artigo 40.º
 
 Pessoal em regime de direito público
 
-1 - Ao pessoal em exercício de funções no SAÚDERAM, E. P. E., em regime de direito público, é garantida a manutenção integral do seu estatuto jurídico, sem prejuízo da opção, a todo o tempo, pelo regime do contrato individual de trabalho, sendo-lhe, neste caso, aplicável o disposto no artigo 36.º
+1 - Ao pessoal em exercício de funções no SESARAM, E. P. E., em regime de direito público, é garantida a manutenção integral do seu estatuto jurídico, sem prejuízo da opção, a todo o tempo, pelo regime do contrato individual de trabalho, sendo-lhe, neste caso, aplicável o disposto no artigo 36.º
 
 2 - Mantêm-se com carácter residual os quadros de pessoal aprovados pelas portarias conjuntas da Vice-Presidência do Governo Regional e das Secretarias Regionais do Plano e Finanças e dos Assuntos Sociais n.os 29-A/2004, de 27 de Fevereiro, 56/2005, de 2 de Junho, 123/2006, de 10 de Outubro, e 133/2007, de 18 de Dezembro, exclusivamente para efeitos de acesso dos funcionários e ainda do ingresso dos agentes que, à data de entrada em vigor do Decreto Legislativo Regional n.º 9/2003/M, de 27 de Maio, estivessem vinculados com contrato administrativo de provimento.
 
@@ -583,3 +583,7 @@ Comissão de serviço
 1 - Com a entrada em vigor do presente diploma cessam automaticamente os mandatos dos membros do conselho de administração do SRS, E. P. E., mantendo-se os mesmos em gestão corrente até à nomeação dos novos titulares.
 
 2 - O pessoal que, à data de entrada em vigor do presente diploma, exerça actividades de direcção, em gestão corrente, mantém-se nessa qualidade, até às designações a que se proceda, nos termos do presente diploma.»
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 12/2012/M - Diário da República n.º 126/2012, Série I de 2012-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2012-178530), em vigor a partir de 2012-07-03
+
+> Retificado pelo/a [Declaração de Rectificação n.º 44/2008 - Diário da República n.º 153/2008, Série I de 2008-08-08](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/44-2008-455154), produz efeitos a partir de 2008-06-30
