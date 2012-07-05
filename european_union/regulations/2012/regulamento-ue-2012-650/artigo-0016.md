@@ -1,0 +1,7 @@
+###### Artigo 16.º — Verificação da admissibilidade
+
+1. Se um requerido que tenha residência habitual num Estado que não seja o Estado-Membro onde foi intentada a ação não comparecer, o órgão jurisdicional competente deve suspender a instância enquanto não for demonstrado que o requerido foi devidamente citado e notificado do ato introdutório da instância, ou ato equivalente, com tempo suficiente para poder deduzir a sua defesa, ou que foram efetuadas todas as diligências nesse sentido.
+
+2. É aplicável o disposto no artigo 19.º do Regulamento (CE) n.º 1393/2007 do Parlamento Europeu e do Conselho, de 13 de novembro de 2007, relativo à citação e à notificação dos atos judiciais e extrajudiciais em matérias civil e comercial nos Estados-Membros (citação e à notificação dos atos) ([^1^](http://publications.europa.eu/resource/cellar/06e4940f-eb4f-4e63-8e29-c3b9c0bd45af.0019.03/DOC_2#E0001)), em vez do n.º 1 do presente artigo, se o ato introdutório da instância, ou ato equivalente, tiver sido transmitido de um Estado-Membro para outro ao abrigo do referido regulamento.
+
+3. Se o disposto no Regulamento (CE) n.º 1393/2007 não for aplicável, aplica-se o disposto no artigo 15.º da Convenção de Haia de 15 de novembro de 1965, relativa à citação e à notificação no estrangeiro dos atos judiciais e extrajudiciais em matéria civil ou comercial, se o ato introdutório da instância, ou ato equivalente, tiver sido transmitido para o estrangeiro em execução da referida convenção.

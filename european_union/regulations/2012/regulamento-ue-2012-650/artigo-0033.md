@@ -1,0 +1,3 @@
+###### Artigo 33.º — Herança vaga
+
+Na medida em que, nos termos da lei aplicável à sucessão por força do presente regulamento, não houver herdeiros nem legatários de quaisquer bens ao abrigo de uma disposição por morte, nem qualquer pessoa singular que possa ser considerada herdeiro por via legal, a aplicação da lei assim determinada não impede que um Estado-Membro ou uma entidade designada para o efeito por esse Estado-Membro possa apropriar-se, nos termos da sua própria lei, dos bens da herança situados no seu território, desde que os credores tenham o direito de obter a satisfação dos seus créditos a partir da totalidade dos bens da herança.

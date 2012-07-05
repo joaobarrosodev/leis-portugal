@@ -1,0 +1,17 @@
+###### Artigo 29.º — Regras especiais sobre a nomeação e os poderes dos administradores de heranças em determinadas situações
+
+1. Sempre que a nomeação de um administrador seja obrigatória ou obrigatória mediante pedido por força da lei do Estado-Membro cujos órgãos jurisdicionais sejam competentes para decidir da sucessão nos termos do presente regulamento e que a lei aplicável à sucessão seja uma lei estrangeira, os órgãos jurisdicionais desse Estado-Membro podem, quando chamados a pronunciar-se, nomear um ou mais administradores da herança nos termos do seu direito interno, nas condições estabelecidas no presente artigo.
+
+O ou os administradores nomeados nos termos do presente número devem ser as pessoas habilitadas a executar o testamento do falecido e/ou a administrar a herança nos termos da lei aplicável à sucessão. Sempre que a lei não preveja a administração da herança por uma pessoa que não seja beneficiária, os órgãos jurisdicionais do Estado-Membro em que o administrador deve ser nomeado podem nomear um terceiro como administrador nos termos da sua própria lei, se essa lei assim o exigir e se houver um grave conflito de interesses entre os beneficiários, ou entre os beneficiários e os credores ou outras pessoas que tenham garantido as dívidas do falecido, se existir um desacordo entre os beneficiários sobre a administração da herança ou se a administração de uma herança for complexa devido à natureza dos bens.
+
+Apenas o ou os administradores nomeados nos termos do presente número podem exercer os poderes a que se referem os n.^os^ 2 ou 3.
+
+2. Os administradores nomeados nos termos do n.º 1 exercem os poderes de administração da herança que lhes são conferidos nos termos da lei aplicável à sucessão. O órgão jurisdicional que procede à nomeação pode definir, na sua decisão, condições específicas para o exercício desses poderes nos termos da lei aplicável à sucessão.
+
+Sempre que a lei aplicável à sucessão não preveja poderes suficientes para preservar os bens da herança ou para proteger os direitos dos credores ou de outras pessoas que tenham garantido as dívidas do falecido, o órgão jurisdicional que procede à nomeação pode decidir autorizar o ou os administradores a exercer, a título residual, os poderes que a própria lei prevê para esse fim e pode definir, na sua decisão, condições específicas para o exercício desses poderes de acordo com essa lei.
+
+No entanto, no exercício dos poderes residuais, os administradores devem respeitar a lei aplicável à sucessão no que se refere à transferência de propriedade dos bens da sucessão, à responsabilidade pelas dívidas no âmbito da sucessão, aos direitos dos beneficiários, nomeadamente, se aplicável, o direito de aceitar ou repudiar a sucessão, e, se for o caso, os poderes do executor do testamento do falecido.
+
+3. Não obstante o disposto no n.º 2, o órgão jurisdicional que procede à nomeação dos administradores nos termos do n.º 1 pode, a título excecional, se a lei aplicável à sucessão for a lei de um Estado terceiro, decidir investir esses administradores dos poderes de administração previstos pela lei do Estado-Membro em que são nomeados.
+
+No entanto, no âmbito do exercício desses poderes, os administradores devem respeitar, em particular, a determinação dos beneficiários e dos respetivos direitos sucessórios, nomeadamente os direitos à legítima ou as pretensões que possam deduzir contra a herança ou os herdeiros nos termos da lei aplicável à sucessão.

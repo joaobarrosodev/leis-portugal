@@ -1,0 +1,3 @@
+###### Artigo 82.º — Reexame
+
+Até 18 de agosto de 2025, a Comissão apresenta ao Parlamento Europeu, ao Conselho e ao Comité Económico e Social Europeu um relatório relativo à aplicação do presente regulamento, incluindo uma avaliação de eventuais problemas práticos encontrados em relação à resolução de litígios por via extrajudicial em matéria sucessória efetuadas paralelamente em diferentes Estados-Membros ou em relação às resolução de litígios por via extrajudicial efetuadas num Estado-Membro paralelamente a uma transação judicial perante uma autoridade judicial de outro Estado-Membro. Se for caso disso, o relatório é acompanhado de propostas de alteração.

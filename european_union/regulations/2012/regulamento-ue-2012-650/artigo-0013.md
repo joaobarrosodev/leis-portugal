@@ -1,0 +1,3 @@
+###### Artigo 13.º — Aceitação ou repúdio da sucessão, de um legado ou da legítima
+
+Para além do órgão jurisdicional competente para decidir da sucessão, nos termos do disposto no presente regulamento, os órgãos jurisdicionais do Estado-Membro em cujo território se situa a residência habitual de qualquer pessoa que, nos termos da lei aplicável à sucessão, possa fazer perante um órgão jurisdicional uma declaração relativa à aceitação ou ao repúdio da sucessão, de um legado ou da legítima ou uma declaração destinada a limitar a responsabilidade da pessoa em causa no que respeita às dívidas da herança, são competentes para receber essas declarações sempre que, nos termos da lei desse Estado-Membro, tais declarações possam ser feitas perante um órgão jurisdicional.
