@@ -10,17 +10,15 @@ O PARLAMENTO EUROPEU E O CONSELHO DA UNIÃO EUROPEIA,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia, nomeadamente a alínea g) do n.º 2 do artigo 44.º,
 
-Tendo em conta o Programa Geral para a Supressão das Restrições à Liberdade de Estabelecimento [([^1])](http://publications.europa.eu/resource/cellar/79820c1e-19fe-4caa-b950-f4fbf0cdebb9.0018.02/DOC_1#ntr1-L_2009258PT.01001101-E0001), nomeadamente o título IV,
+Tendo em conta o Programa Geral para a Supressão das Restrições à Liberdade de Estabelecimento ([^1^](http://publications.europa.eu/resource/cellar/962da68e-d05f-4531-b960-66aafd3585d9.0018.03/DOC_1#E0001)), nomeadamente o título IV,
 
 Tendo em conta a proposta da Comissão,
 
-Tendo em conta o parecer do Comité Económico e Social Europeu [([^2])](http://publications.europa.eu/resource/cellar/79820c1e-19fe-4caa-b950-f4fbf0cdebb9.0018.02/DOC_1#ntr2-L_2009258PT.01001101-E0002),
+Tendo em conta o parecer do Comité Económico e Social Europeu ([^2^](http://publications.europa.eu/resource/cellar/962da68e-d05f-4531-b960-66aafd3585d9.0018.03/DOC_1#E0002)),
 
-Deliberando nos termos do artigo 251.º do Tratado [([^3])](http://publications.europa.eu/resource/cellar/79820c1e-19fe-4caa-b950-f4fbf0cdebb9.0018.02/DOC_1#ntr3-L_2009258PT.01001101-E0003),
+Deliberando nos termos do artigo 251.º do Tratado ([^3^](http://publications.europa.eu/resource/cellar/962da68e-d05f-4531-b960-66aafd3585d9.0018.03/DOC_1#E0003)),
 
-Considerando o seguinte:
-
-(1) A Primeira Directiva 68/151/CEE do Conselho, de 9 de Março de 1968, tendente a coordenar as garantias que, para protecção dos interesses dos sócios e de terceiros, são exigidas nos Estados-Membros às sociedades, na acepção do segundo parágrafo do artigo 58.º do Tratado, a fim de tornar equivalentes essas garantias em toda a Comunidade [([^4])](http://publications.europa.eu/resource/cellar/79820c1e-19fe-4caa-b950-f4fbf0cdebb9.0018.02/DOC_1#ntr4-L_2009258PT.01001101-E0004), foi por diversas vezes alterada de modo substancial [([^5])](http://publications.europa.eu/resource/cellar/79820c1e-19fe-4caa-b950-f4fbf0cdebb9.0018.02/DOC_1#ntr5-L_2009258PT.01001101-E0005). Por razões de clareza e racionalidade, deverá proceder-se à codificação da referida directiva.
+(1) A Primeira Directiva 68/151/CEE do Conselho, de 9 de Março de 1968, tendente a coordenar as garantias que, para protecção dos interesses dos sócios e de terceiros, são exigidas nos Estados-Membros às sociedades, na acepção do segundo parágrafo do artigo 58.º do Tratado, a fim de tornar equivalentes essas garantias em toda a Comunidade ([^4^](http://publications.europa.eu/resource/cellar/962da68e-d05f-4531-b960-66aafd3585d9.0018.03/DOC_1#E0004)), foi por diversas vezes alterada de modo substancial ([^5^](http://publications.europa.eu/resource/cellar/962da68e-d05f-4531-b960-66aafd3585d9.0018.03/DOC_1#E0005)). Por razões de clareza e racionalidade, deverá proceder-se à codificação da referida directiva.
 
 (2) A coordenação das disposições nacionais respeitantes à publicidade, à validade das obrigações contraídas por sociedades por acções e sociedades de responsabilidade limitada e à nulidade destas reveste particular importância, nomeadamente para assegurar a protecção dos interesses de terceiros.
 

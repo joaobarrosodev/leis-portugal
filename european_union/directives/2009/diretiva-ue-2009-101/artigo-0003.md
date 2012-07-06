@@ -2,6 +2,8 @@
 
 1. Em cada Estado-Membro é aberto um processo, seja junto de um registo central, seja junto de um registo comercial ou de um registo das sociedades, para cada uma das sociedades que aí estiverem inscritas.
 
+Os Estados-Membros devem assegurar que as sociedades disponham de um identificador único que lhes permita ser identificadas de modo inequívoco nas comunicações entre registos através do sistema de interconexão dos registos centrais, registos comerciais e registos das sociedades, estabelecido nos termos do artigo 4.º-A, n.º 2 (a seguir designado «sistema de interconexão dos registos»). Esse identificador único deve incluir, pelo menos, os elementos que permitam a identificação do Estado-Membro do registo, o registo nacional de origem e o número da sucursal nesse registo e, se for caso disso, características para evitar erros de identificação.
+
 2. Para os efeitos do presente artigo, a expressão «por via electrónica» significa que a informação é enviada desde a origem e recebida no seu destino através de instrumentos electrónicos de processamento (incluindo a compressão digital) e armazenamento de dados e que é inteiramente transmitida, encaminhada e recebida por cabo, rádio, meios ópticos ou outros meios electromagnéticos, na forma determinada pelos Estados-Membros.
 
 3. Todos os documentos e indicações que estão sujeitos a publicidade, por força do artigo 2.º, são arquivados no processo ou transcritos no registo. O objecto das transcrições no registo deve, em qualquer caso, constar do processo.
@@ -20,7 +22,7 @@ O custo da obtenção de uma cópia integral ou parcial dos documentos ou indica
 
 As cópias em suporte de papel fornecidas são autenticadas, salvo se o requerente dispensar tal autenticação. As cópias em formato electrónico não são autenticadas, salvo se o requerente expressamente solicitar tal autenticação.
 
-Os Estados-Membros tomam as medidas necessárias para assegurar que a autenticação das cópias em formato electrónico garanta tanto a autenticidade da sua origem como a integridade do respectivo conteúdo, pelo menos através de uma assinatura electrónica avançada na acepção do n.º 2 do artigo 2.º da Directiva 1999/93/CE [([^10])](http://publications.europa.eu/resource/cellar/79820c1e-19fe-4caa-b950-f4fbf0cdebb9.0018.02/DOC_1#ntr10-L_2009258PT.01001101-E0010).
+Os Estados-Membros tomam as medidas necessárias para assegurar que a autenticação das cópias em formato electrónico garanta tanto a autenticidade da sua origem como a integridade do respectivo conteúdo, pelo menos através de uma assinatura electrónica avançada na acepção do n.º 2 do artigo 2.º da Directiva 1999/93/CE ([^10^](http://publications.europa.eu/resource/cellar/962da68e-d05f-4531-b960-66aafd3585d9.0018.03/DOC_1#E0010)).
 
 5. Os documentos e as indicações referidos no n.º 3 são objecto de publicação integral ou por extracto, sob a forma de uma menção que assinale o arquivamento do documento no processo ou pela sua transcrição no registo, no jornal oficial nacional designado pelo Estado-Membro. O jornal oficial nacional designado para esse efeito pode ser arquivado sob forma electrónica.
 
