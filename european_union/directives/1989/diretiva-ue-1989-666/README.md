@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1989-12-30 | Décima primeira Directiva 89/666/CEE do Conselho, de 21 de Dezembro de 1989 |
+| 2012-07-06 | DIRETIVA 2012/17/UE |
