@@ -6,6 +6,8 @@
 
 3 - Os produtos devem, preferencialmente, obedecer aos regimes públicos de qualidade certificada de produção Integrada, de modo de produção biológico, de denominação de origem protegida, de indicação geográfica protegida ou de protecção integrada.
 
-4 - A aquisição dos produtos não submetidos aos regimes referidos no número anterior é limitada a 50 % dos montantes a aplicar em cada ano lectivo na respectiva aquisição.
+4 - A elegibilidade dos produtos não submetidos aos regimes referidos no número anterior é limitada a 66 % do valor da aquisição ou das distribuições aos alunos.
 
 > Nota: [Artigo 5.º, Portaria n.º 206/2012 - Diário da República n.º 129/2012, Série I de 2012-07-05](https://diariodarepublica.pt/dr/detalhe/portaria/206-2012-178547) A alteração introduzida ao presente artigo pela Portaria n.º 206/2012, aplica-se ao ano letivo 2011-2012.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 206/2012 - Diário da República n.º 129/2012, Série I de 2012-07-05](https://diariodarepublica.pt/dr/detalhe/portaria/206-2012-178547), em vigor a partir de 2012-07-06
