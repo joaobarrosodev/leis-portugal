@@ -6,7 +6,7 @@ Para efeitos da presente directiva, entende-se por:
 
 1. «Sociedade de responsabilidade limitada», a seguir designada «sociedade»:
 
-a) Uma das sociedades referidas no artigo 1.º da Directiva 68/151/CEE ([^11^](http://publications.europa.eu/resource/cellar/dc6d3a43-a99a-4851-a6d6-37a5862b39a2.0018.03/DOC_1#E0011)), ou
+a) Uma das sociedades referidas no artigo 1.º da Directiva 68/151/CEE ([^11^](http://publications.europa.eu/resource/cellar/f2b20f00-8ef1-41ba-aa40-41c7e39ee9fd.0018.03/DOC_1#E0011)), ou
 
 b) Uma sociedade cujo capital é representado por acções, com personalidade jurídica, que possua um património distinto que responda, por si só, pelas dívidas da sociedade e que esteja submetida, pela sua legislação nacional, a condições em matéria de garantias, tais como previstas pela Directiva 68/151/CEE, tendo em vista a protecção dos interesses tanto dos sócios como de terceiros;
 
