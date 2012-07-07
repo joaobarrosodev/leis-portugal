@@ -10,7 +10,7 @@
 
 [Artigo 3.º — Zonas interditas](artigo-0003.md)
 
-[Artigo 4.º — Extracção na faixa costeira](artigo-0004.md)
+[Artigo 4.º — Extração na faixa costeira](artigo-0004.md)
 
 [Artigo 5.º — Extracção no mar territorial](artigo-0005.md)
 
