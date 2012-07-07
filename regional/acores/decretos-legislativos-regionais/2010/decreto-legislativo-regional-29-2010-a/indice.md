@@ -447,3 +447,5 @@
 [Artigo 209.º — Norma revogatória](anexo/artigo-0209.md)
 
 [Artigo 210.º — Entrada em vigor](anexo/artigo-0210.md)
+
+[Assinatura](anexo/assinatura.md)
