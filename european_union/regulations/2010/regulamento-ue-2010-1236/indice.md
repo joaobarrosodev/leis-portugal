@@ -136,24 +136,30 @@
 
 [Artigo 53.º — Entrada em vigor](artigo-0053.md)
 
+[ANEXO](anexo/anexo.md)
+
+## Apêndice
+
+[Declarações sobre o artigo 51.º](anexo/declaracoes-sobre-o-artigo-51-o.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/bf4f5b76-6c47-4cc1-a482-0a3bb76f9d38.0016.02/DOC_1#ntc1-L_2010348PT.01001701-E0001) Parecer de 17 de Março de 2010 (ainda não publicado no Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/713fcc72-8a54-4733-95c5-6c4b2565488a.0018.03/DOC_1#src.E0001)) Parecer de 17 de Março de 2010 (ainda não publicado no Jornal Oficial).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/bf4f5b76-6c47-4cc1-a482-0a3bb76f9d38.0016.02/DOC_1#ntc2-L_2010348PT.01001701-E0002) Posição do Parlamento Europeu de 19 de Outubro de 2010 (ainda não publicada no Jornal Oficial) e Decisão do Conselho de 29 de Novembro de 2010.
+> ([^2^](http://publications.europa.eu/resource/cellar/713fcc72-8a54-4733-95c5-6c4b2565488a.0018.03/DOC_1#src.E0002)) Posição do Parlamento Europeu de 19 de Outubro de 2010 (ainda não publicada no Jornal Oficial) e Decisão do Conselho de 29 de Novembro de 2010.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/bf4f5b76-6c47-4cc1-a482-0a3bb76f9d38.0016.02/DOC_1#ntc3-L_2010348PT.01001701-E0003) [JO L 227 de 12.8.1981, p. 21](http://publications.europa.eu/resource/oj/JOL_1981_227_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/713fcc72-8a54-4733-95c5-6c4b2565488a.0018.03/DOC_1#src.E0003)) JO L 227 de 12.8.1981, p. 21.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/bf4f5b76-6c47-4cc1-a482-0a3bb76f9d38.0016.02/DOC_1#ntc4-L_2010348PT.01001701-E0004) [JO L 22 de 26.1.2009, p. 1](http://publications.europa.eu/resource/oj/JOL_2009_022_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/713fcc72-8a54-4733-95c5-6c4b2565488a.0018.03/DOC_1#src.E0004)) JO L 22 de 26.1.2009, p. 1.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/bf4f5b76-6c47-4cc1-a482-0a3bb76f9d38.0016.02/DOC_1#ntc5-L_2010348PT.01001701-E0005) [JO L 343 de 22.12.2009, p. 1](http://publications.europa.eu/resource/oj/JOL_2009_343_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/713fcc72-8a54-4733-95c5-6c4b2565488a.0018.03/DOC_1#src.E0005)) JO L 343 de 22.12.2009, p. 1.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/bf4f5b76-6c47-4cc1-a482-0a3bb76f9d38.0016.02/DOC_1#ntc6-L_2010348PT.01001701-E0006) [JO L 184 de 17.7.1999, p. 23](http://publications.europa.eu/resource/oj/JOL_1999_184_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/713fcc72-8a54-4733-95c5-6c4b2565488a.0018.03/DOC_1#src.E0006)) JO L 184 de 17.7.1999, p. 23.
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/bf4f5b76-6c47-4cc1-a482-0a3bb76f9d38.0016.02/DOC_1#ntc7-L_2010348PT.01001701-E0007) [JO L 337 de 30.12.1999, p. 1](http://publications.europa.eu/resource/oj/JOL_1999_337_R_TOC).
+> ([^7^](http://publications.europa.eu/resource/cellar/713fcc72-8a54-4733-95c5-6c4b2565488a.0018.03/DOC_1#src.E0007)) JO L 337 de 30.12.1999, p. 1.
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/bf4f5b76-6c47-4cc1-a482-0a3bb76f9d38.0016.02/DOC_1#ntc8-L_2010348PT.01001701-E0008) [JO L 56 de 2.3.2005, p. 8](http://publications.europa.eu/resource/oj/JOL_2005_056_R_TOC).
+> ([^8^](http://publications.europa.eu/resource/cellar/713fcc72-8a54-4733-95c5-6c4b2565488a.0018.03/DOC_1#src.E0008)) JO L 56 de 2.3.2005, p. 8.
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/bf4f5b76-6c47-4cc1-a482-0a3bb76f9d38.0016.02/DOC_1#ntc9-L_2010348PT.01001701-E0009) [JO L 261 de 20.10.1993, p. 1](http://publications.europa.eu/resource/oj/JOL_1993_261_R_TOC).
+> ([^9^](http://publications.europa.eu/resource/cellar/713fcc72-8a54-4733-95c5-6c4b2565488a.0018.03/DOC_1#src.E0009)) JO L 261 de 20.10.1993, p. 1.
 
-> [(^10^)](http://publications.europa.eu/resource/cellar/bf4f5b76-6c47-4cc1-a482-0a3bb76f9d38.0016.02/DOC_1#ntc10-L_2010348PT.01001701-E0010) [JO L 286 de 29.10.2008, p. 1](http://publications.europa.eu/resource/oj/JOL_2008_286_R_TOC).
+> ([^10^](http://publications.europa.eu/resource/cellar/713fcc72-8a54-4733-95c5-6c4b2565488a.0018.03/DOC_1#src.E0010)) JO L 286 de 29.10.2008, p. 1.
