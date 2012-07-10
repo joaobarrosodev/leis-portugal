@@ -26,7 +26,7 @@
 
 [Artigo 4.º — Órgãos](anexo/artigo-0004.md)
 
-[Artigo 5.º — Presidente e vice-presidentes](anexo/artigo-0005.md)
+[Artigo 5.º — O conselho diretivo](anexo/artigo-0005.md)
 
 [Artigo 6.º — Fiscal único](anexo/artigo-0006.md)
 

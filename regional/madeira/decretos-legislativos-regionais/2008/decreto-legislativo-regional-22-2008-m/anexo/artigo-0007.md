@@ -17,3 +17,5 @@ e) Um representante do Centro de Segurança Social da Madeira;
 f) Um representante do Serviço Regional de Protecção Civil e Bombeiros da Madeira.
 
 3 - O conselho consultivo pode ainda integrar especialistas ou personalidades de reconhecido mérito, convidadas pelo presidente do IASAÚDE, IP-RAM, em função das matérias que constituam a ordem de trabalhos das reuniões.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 14/2012/M - Diário da República n.º 131/2012, Série I de 2012-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2012-179569), em vigor a partir de 2012-07-10
