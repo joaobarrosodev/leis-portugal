@@ -11,3 +11,5 @@
 5 - No âmbito da sua autonomia, compete à escola, em articulação com os serviços centrais e regionais da administração da educação, desenvolver e divulgar instrumentos de informação para os alunos, pais e encarregados de educação e demais elementos da comunidade educativa.
 
 6 - As medidas de desenvolvimento do disposto no presente diploma em matéria de avaliação das aprendizagens dos alunos são aprovadas por despacho do Ministro da Educação.
+
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 139/2012 - Diário da República n.º 129/2012, Série I de 2012-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2012-178548), em vigor a partir de 2012-07-10

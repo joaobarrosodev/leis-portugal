@@ -2,7 +2,9 @@
 
 (ver quadro no documento original)
 
-O trabalho a desenvolver pelos alunos integra, obrigatoriamente, actividades experimentais e actividades de pesquisa adequadas à natureza das diferentes áreas, nomeadamente no ensino das ciências.
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 139/2012 - Diário da República n.º 129/2012, Série I de 2012-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2012-178548), em vigor a partir de 2012-07-10
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 94/2011 - Diário da República n.º 148/2011, Série I de 2011-08-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-2011-669549), produz efeitos a partir de 2011-09-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 18/2011 - Diário da República n.º 23/2011, Série I de 2011-02-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2011-280496), produz efeitos a partir de 2011-09-01
 

@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-01-05 | Decreto-Lei n.º 396/2007 |
 | 2008-01-12 | Decreto-Lei n.º 3/2008 |
 | 2011-03-28 | Resolução da Assembleia da República n.º 60/2011 |
+| 2012-07-10 | Decreto-Lei n.º 139/2012 |

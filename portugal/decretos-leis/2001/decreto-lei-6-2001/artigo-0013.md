@@ -10,12 +10,16 @@
 
 a) A avaliação sumativa interna, da responsabilidade dos professores e da escola, que se realiza no final de cada período lectivo utilizando a informação recolhida no âmbito da avaliação formativa;
 
-b) A avaliação sumativa externa, da responsabilidade dos serviços centrais do Ministério da Educação, que compreende a realização de exames nacionais no 9.º ano, nas disciplinas de Língua Portuguesa e Matemática.
+b) A avaliação sumativa externa, da responsabilidade dos serviços centrais do Ministério da Educação, que compreende a realização de provas finais de ciclo nos 6.º e 9.º anos, nas disciplinas de Língua Portuguesa e Matemática.
 
 5 - No 1.º ciclo do ensino básico, a avaliação sumativa interna exprime-se de forma descritiva, incidindo sobre as diferentes áreas curriculares.
 
 6 - Nos 2.º e 3.º ciclos do ensino básico, a avaliação sumativa interna exprime-se numa escala de 1 a 5 nas áreas curriculares disciplinares, assumindo formas de expressão qualitativa nas áreas curriculares não disciplinares.
 
-7 - No 3.º ciclo do ensino básico, a avaliação sumativa externa é feita nos termos previstos no n.º 4, alínea b).
+7 - Nos 2.º e 3.º ciclos do ensino básico, a avaliação sumativa externa é feita nos termos previstos na alínea b) do n.º 4.
+
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 139/2012 - Diário da República n.º 129/2012, Série I de 2012-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2012-178548), em vigor a partir de 2012-07-10
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 94/2011 - Diário da República n.º 148/2011, Série I de 2011-08-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-2011-669549), produz efeitos a partir de 2011-09-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 209/2002 - Diário da República n.º 240/2002, Série I-A de 2002-10-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2002-432450), em vigor a partir de 2002-10-18

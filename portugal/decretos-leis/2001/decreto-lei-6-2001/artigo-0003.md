@@ -19,3 +19,5 @@ g) Reconhecimento da autonomia da escola no sentido da definição de um project
 h) Valorização da diversidade de metodologias e estratégias de ensino e actividades de aprendizagem, em particular com recurso a tecnologias de informação e comunicação, visando favorecer o desenvolvimento de competências numa perspectiva de formação ao longo da vida;
 
 i) Diversidade de ofertas educativas, tomando em consideração as necessidades dos alunos, por forma a assegurar que todos possam desenvolver as competências essenciais e estruturantes definidas para cada um dos ciclos e concluir a escolaridade obrigatória.
+
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 139/2012 - Diário da República n.º 129/2012, Série I de 2012-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2012-178548), em vigor a partir de 2012-07-10
