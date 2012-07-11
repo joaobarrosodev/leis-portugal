@@ -1,0 +1,5 @@
+### (Texto redigido na, nas ou numa das línguas oficiais do Estado-Membro que emite o certificado)
+
+| Sigla distintiva do Estado-Membro que emite o certificado [(^1^)](http://publications.europa.eu/resource/cellar/782ccd0e-226e-4179-ae81-db050147a5cd.0018.03/DOC_1#E0018) | Denominação da autoridade ou organismo autorizado [(^2^)](http://publications.europa.eu/resource/cellar/782ccd0e-226e-4179-ae81-db050147a5cd.0018.03/DOC_1#E0019) |
+| --- | --- |
+| (^1^)Siglas distintivas dos Estados-Membros: (B) Bélgica, (BG) Bulgária, (CZ) República Checa, (DK) Dinamarca, (D) Alemanha, (EST) Estónia, (IRL) Irlanda, (GR) Grécia, (E) Espanha, (F) França, (I) Itália, (CY) Chipre, (LV) Letónia, (LT) Lituânia, (L) Luxemburgo, (H) Hungria, (M) Malta (NL) Países Baixos, (A) Áustria, (PL) Polónia, (P) Portugal, (RO) Roménia, (SLO) Eslovénia, (SK) Eslováquia, (FIN) Finlândia, (S) Suécia, (UK) Reino Unido. (^2^)Autoridade ou organismo previamente designado para o efeito por cada Estado-Membro da Comunidade Europeia para passar o presente certificado. |  |

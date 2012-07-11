@@ -1,0 +1,5 @@
+### I. LISTA DAS MATÉRIAS REFERIDAS NO ARTIGO 8.º
+
+Os conhecimentos a tomar em consideração para a comprovação da capacidade profissional pelos Estados-Membros devem incidir, pelo menos, nas matérias mencionadas na presente lista para o transporte rodoviário de mercadorias e para o transporte rodoviário de passageiros. Nestas matérias, os transportadores rodoviários candidatos devem possuir o nível de conhecimentos e aptidões práticas necessário para dirigir uma empresa de transportes.
+
+O nível mínimo de conhecimentos a seguir indicado não pode ser inferior ao nível 3 da estrutura dos níveis de formação prevista no anexo da Decisão 85/368/CEE do Conselho ([^13^](http://publications.europa.eu/resource/cellar/782ccd0e-226e-4179-ae81-db050147a5cd.0018.03/DOC_1#E0013)), a saber, o nível de conhecimentos adquirido durante a escolaridade obrigatória, completado quer por uma formação profissional e uma formação técnica complementar, quer por uma formação técnica escolar ou outra, de nível secundário.
