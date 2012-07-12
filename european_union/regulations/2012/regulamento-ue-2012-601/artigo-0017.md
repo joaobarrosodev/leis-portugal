@@ -1,0 +1,3 @@
+###### Artigo 17.º — Viabilidade técnica
+
+Sempre que um operador de instalação ou operador de aeronave alegue que a aplicação de uma dada metodologia de monitorização não é tecnicamente viável, a autoridade competente deve avaliar a viabilidade técnica tendo em conta a justificação submetida pelo operador de instalação ou operador de aeronave. Tal justificação deve ser baseada no facto de o operador de instalação ou operador de aeronave dispor dos recursos técnicos para satisfazer as necessidades de um sistema ou requisito proposto, que possam ser aplicados no prazo necessário para efeitos do presente regulamento. Esses recursos técnicos incluem a disponibilidade das necessárias técnicas e tecnologias.

@@ -1,0 +1,7 @@
+###### Artigo 33.º — Plano de amostragem
+
+1. Se os fatores de cálculo forem determinados por análises, o operador deve apresentar à autoridade competente para aprovação, relativamente a cada combustível ou material, um plano de amostragem sob a forma de um procedimento escrito que inclua informações sobre as metodologias de preparação das amostras, nomeadamente, informações sobre as responsabilidades, os locais, as frequências e as quantidades, e metodologias de armazenamento e transporte das amostras.
+
+O operador deve assegurar que os valores obtidos são representativos do lote ou do período de entrega relevantes e que não estão distorcidos. Os elementos relevantes do plano de amostragem devem ser acordados com o laboratório incumbido da análise do respetivo combustível ou material e devem incluir-se provas desse acordo no plano. O operador deve facultar o plano para efeitos de verificação nos termos do Regulamento (UE) n.º 600/2012.
+
+2. Com o acordo do laboratório incumbido da análise do respetivo combustível ou material e sob reserva da aprovação da autoridade competente, o operador deve adaptar os elementos do plano de amostragem se os resultados analíticos indicarem que a heterogeneidade do combustível ou do material difere significativamente das informações relativas à heterogeneidade em que se baseava o plano de amostragem inicial relativo a esse combustível ou material específico.
