@@ -17,3 +17,5 @@ Mapa I
 Mapa II
 
 (ver documento original)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 36/2008 - Diário da República n.º 43/2008, Série I de 2008-02-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2008-247426)

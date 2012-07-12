@@ -4,4 +4,6 @@
 
 2 - Ao pessoal das carreiras referidas no número anterior pertencentes ao quadro de pessoal da DGA à data da produção de efeitos deste diploma é assegurado o nível remuneratório auferido, sem prejuízo da sua evolução e do disposto no artigo 7.º, sendo-lhe atribuída a remuneração base que decorre da sua integração em adequado escalão do regime geral, por aplicação das regras previstas no artigo 6.º, e o abono fixado no n.º 4 do artigo 4.º deste diploma.
 
-3 - Ao tesoureiro da alfândega correspondem os índices 380, 400, 420, 440, 465 e 490, correspondentes aos escalões 1, 2, 3, 4, 5 e 6, respectivamente, fazendo-se a progressão segundo módulos de três anos.
+3 - (Revogado.)
+
+> Alterado pelo/a MAPAS do/a [Decreto-Lei n.º 121/2008 - Diário da República n.º 133/2008, Série I de 2008-07-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2008-456561)

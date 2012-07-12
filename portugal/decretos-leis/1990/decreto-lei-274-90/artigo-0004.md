@@ -24,13 +24,15 @@ a) As cobradas nos termos do artigo 14.º da tabela anexa à Reforma Aduaneira, 
 
 b) 15% das taxas cobradas nos termos dos artigos 6.º, 7.º, 8.º, 9.º, 10.º e 13.º da tabela anexa à Reforma Aduaneira;
 
-c) 50% do valor das multas ou coimas cobradas em processos de infracção fiscal, nos termos do artigo 61.º do Decreto-Lei n.º 376-A/89, de 25 de Outubro;
+c) Os montantes das coimas e custas cobradas em processos de contraordenação aduaneira, instaurados e instruídos nos serviços da Autoridade Tributária e Aduaneira, exceto na parte em que sejam afetos a outros autuantes ou entidades nos termos da lei;
 
 d) 4% dos montantes retidos nos termos do n.º 3 do artigo 2.º da Decisão do Conselho n.º 2000/597/CE, EURATOM, de 29 de Setembro, a título de despesas de cobrança de direitos aduaneiros e niveladores agrícolas comunitários.
 
 9 - Sempre que, em qualquer ano, as receitas previstas nas alíneas b) e d) do número anterior sejam inferiores a 35% dos custos do suplemento, serão transferidas verbas para o fundo de estabilização até repor aquela percentagem, podendo, designadamente, para o efeito ser elevadas as percentagens previstas nas alíneas b) e d).
 
 10 - A percentagem prevista na alínea b) do n.º 8 pode ser elevada na medida em que se revelar indispensável para cobrir os custos dos subsídios de deslocação a incorporar no Orçamento do Estado a partir de 1991.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 142/2012 - Diário da República n.º 133/2012, Série I de 2012-07-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-2012-179786), em vigor a partir de 2012-07-12, produz efeitos a partir de 2012-01-01
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 68/2007 - Diário da República n.º 60/2007, Série I de 2007-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2007-520470), em vigor a partir de 2007-04-02
 
