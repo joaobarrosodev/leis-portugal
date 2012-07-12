@@ -116,6 +116,8 @@
 
 [Artigo 44.º — Entrada em vigor](artigo-0044.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que refere o artigo 2.º)](anexo-i/anexo.md)
 
 [Secção C — , divisão 10, subclasses](anexo-i/seccao-c.md)
