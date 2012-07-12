@@ -34,6 +34,10 @@ o) As receitas que por lei, contrato ou outro título lhe sejam atribuídas.
 
 3 - As percentagens a que se refere o n.º 2 são definidas por despacho do membro do Governo responsável pela área das finanças.
 
-4 - As receitas a que se refere o n.º 2 são aplicadas na aquisição de bens de investimento, aquisição de serviços e na afectação a que se refere o artigo 51.º do Decreto-Lei n.º 557/99, de 17 de Dezembro, na redacção dada pelo artigo 1.º do Decreto-Lei n.º 212/2008, de 7 de Novembro.
+4 - As receitas a que se refere o n.º 2 são aplicadas na aquisição de bens de investimento, na aquisição de serviços, na afetação a que se refere o artigo 51.º do Decreto-Lei n.º 557/99, de 17 de dezembro, alterado pelo Decreto-Lei n.º 212/2008, de 7 de novembro, na afetação a que se refere o artigo 4.º do Decreto-Lei n.º 274/90, de 7 de setembro, e, ainda, em outras despesas de funcionamento.
 
-5 - O saldo das receitas próprias da AT transita para o ano seguinte.
+5 - As receitas provenientes de coimas cobradas em processos de contraordenação fiscal ou aduaneira podem ser atribuídas a entidades que legalmente tenham competência instrutória neste tipo de processos, nos termos de despacho do membro do Governo responsável pela área das finanças ou de protocolo celebrado entre a AT e essas entidades.
+
+6 - O saldo das receitas próprias da AT não utilizadas durante a execução do orçamento do ano a que respeitam pode transitar para o ano seguinte nos termos da legislação em vigor.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 142/2012 - Diário da República n.º 133/2012, Série I de 2012-07-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-2012-179786), em vigor a partir de 2012-07-12, produz efeitos a partir de 2012-01-01
