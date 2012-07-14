@@ -1,10 +1,12 @@
-###### Artigo 168.º — (Forma e publicidade)
+###### Artigo 168.º — Forma e comunicação
 
 1 - O acto de constituição da associação, os estatutos e as suas alterações devem constar de escritura pública, sem prejuízo do disposto em lei especial.
 
 2 - O notário, a expensas da associação, promove de imediato a publicação da constituição e dos estatutos, bem como as alterações destes, nos termos legalmente previstos para os actos das sociedades comerciais.
 
-3. O acto de constituição, os estatutos e as suas alterações não produzem efeitos em relação a terceiros, enquanto não forem publicados nos termos do número anterior.
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 24/2012 - Diário da República n.º 131/2012, Série I de 2012-07-09](https://diariodarepublica.pt/dr/detalhe/lei/24-2012-179571), em vigor a partir de 2012-07-14
 
 > Alterado pelo/a Artigo 17.º do/a [Lei n.º 40/2007 - Diário da República n.º 163/2007, Série I de 2007-08-24](https://diariodarepublica.pt/dr/detalhe/lei/40-2007-640908), em vigor a partir de 2007-10-31
 

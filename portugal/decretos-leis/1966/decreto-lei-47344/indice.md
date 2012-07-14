@@ -446,13 +446,13 @@
 
 [Artigo 165.º — (Responsabilidade civil das pessoas colectivas)](anexo/artigo-0165.md)
 
-[Artigo 166.º — (Destino dos bens no caso de extinção)](anexo/artigo-0166.md)
+[Artigo 166.º — Publicidade](anexo/artigo-0166.md)
 
 #### Secção II — Associações
 
 [Artigo 167.º — (Acto de constituição e estatutos)](anexo/artigo-0167.md)
 
-[Artigo 168.º — (Forma e publicidade)](anexo/artigo-0168.md)
+[Artigo 168.º — Forma e comunicação](anexo/artigo-0168.md)
 
 [Artigo 169.º — (Modificações do acto de constituição ou dos estatutos)](anexo/artigo-0169.md)
 
@@ -499,6 +499,8 @@
 [Artigo 189.º — (Modificação dos estatutos)](anexo/artigo-0189.md)
 
 [Artigo 190.º — (Transformação)](anexo/artigo-0190.md)
+
+[Artigo 190.º-A — Fusão](anexo/artigo-0190-a.md)
 
 [Artigo 191.º — (Encargo prejudicial aos fins da fundação)](anexo/artigo-0191.md)
 
