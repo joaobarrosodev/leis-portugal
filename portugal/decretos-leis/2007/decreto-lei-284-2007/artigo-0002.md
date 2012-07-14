@@ -1,5 +1,5 @@
 ###### Artigo 2.º — Competência para o reconhecimento de fundações
 
-1 - Compete ao Ministro da Presidência, com faculdade de delegação, o reconhecimento das fundações, nos termos e para os efeitos previstos no n.º 2 do artigo 158.º e no artigo 188.º do Código Civil.
+(Revogado.)
 
-2 - O disposto no número anterior não prejudica a competência de outros membros do Governo para o reconhecimento de categorias específicas de fundações, nos termos da lei.
+> Revogado pelo/a Artigo 7.º do/a [Lei n.º 24/2012](https://diariodarepublica.pt/dr/detalhe/lei/24-2012-179571), publicado em 2012-07-09.
