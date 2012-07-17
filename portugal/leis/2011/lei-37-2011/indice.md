@@ -118,4 +118,6 @@
 
 [Artigo 43.º — Norma revogatória](artigo-0043.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I](anexo-i/anexo.md)
