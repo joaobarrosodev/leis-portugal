@@ -26,11 +26,11 @@ c) O valor unitário a que se referem as alíneas anteriores será aplicado, con
 
 d) A aplicação do valor referencial por aluno por ano na determinação do valor do subsídio por turma, por curso, será objecto de reapreciação ao fim de cada período de três anos, tendo em conta os custos de formação incorridos, apurados pela análise da média dos custos de funcionamento directamente associados à oferta formativa em causa, constantes das últimas demonstrações financeiras aprovadas e demais documentos contabilísticos correspondentes, relativos às escolas profissionais privadas onde é ministrado o referido curso, assim como as alterações sócio-económicas entretanto ocorridas com impacte significativo ao nível da oferta formativa correspondente.
 
-6 - O acesso efectivo pelas entidades candidatas ao valor do subsídio por turma por curso está dependente dos limites legais definidos nos termos das alíneas seguintes, em matéria de constituição de turmas:
+6 - O acesso efetivo pelas entidades candidatas ao valor do subsídio por turma por curso, está dependente dos limites legalmente estabelecidos em matéria de constituição de turmas.
 
-a) No caso dos cursos profissionais, o respeito pelos limites e condições estabelecidos no capítulo vi do despacho n.º 14 758/2004, de 23 de Julho;
+a) (Revogada.)
 
-b) No caso dos cursos de educação e formação de jovens, o respeito pelos limites e condições estabelecidos no despacho n.º 12 568/2010, publicado no Diário da República, 2.ª série, n.º 150, de 4 de Agosto de 2010, que altera o despacho conjunto n.º 453/2004, publicado no Diário da República, 2.ª série, n.º 175, de 27 de Julho de 2004, rectificado pela declaração de rectificação n.º 1673/2004, de 7 de Setembro.
+b) (Revogada.)
 
 7 - As entidades proprietárias das escolas profissionais privadas não poderão ser beneficiárias de outro tipo de apoios ao mesmo fim destinados relativamente aos alunos que integram as turmas objecto do financiamento.
 
@@ -44,6 +44,10 @@ c) Componente de formação técnica/tecnológica: 45 %.
 
 9 - As tabelas referentes aos apoios financeiros a conceder por curso e por turma para as ofertas formativas em causa serão objecto de aprovação pelo Ministro da Educação, sendo devidamente divulgadas através das páginas electrónicas do ME e das direcções regionais de educação territorialmente competentes.
 
+> Nota: [Artigo 3.º, Portaria n.º 216-A/2012 - Diário da República n.º 138/2012, 1º Suplemento, Série I de 2012-07-18](https://diariodarepublica.pt/dr/detalhe/portaria/216-a-2012-656132) As alterações introduzidas às alíneas a) e b) do n.º 6 do presente artigo aplicam-se aos ciclos de formação a iniciar nos anos letivos de 2012/2013 e seguintes.
+
 > Nota: [Artigo 3.º, Portaria n.º 1009-A/2010 - Diário da República n.º 192/2010, 2º Suplemento, Série I de 2010-10-01](https://diariodarepublica.pt/dr/detalhe/portaria/1009-a-2010-480968) Para os efeitos das alíneas d) do n.º 4 e d) do n.º 5 do artigo 12.º, a primeira reapreciação do valor referencial por aluno por ano ocorrerá no ano de 2013, para o ciclo de formação de 2013-2016. As tabelas, com os novos valores do subsídio por turma e por curso, aprovadas nos termos do n.º 9 do artigo 12.º pelo Ministro da Educação, são aplicadas a partir dos ciclos de formação que iniciarem no ano lectivo mencionado no número anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 216-A/2012 - Diário da República n.º 138/2012, 1º Suplemento, Série I de 2012-07-18](https://diariodarepublica.pt/dr/detalhe/portaria/216-a-2012-656132), em vigor a partir de 2012-07-19
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1009-A/2010 - Diário da República n.º 192/2010, 2º Suplemento, Série I de 2010-10-01](https://diariodarepublica.pt/dr/detalhe/portaria/1009-a-2010-480968), em vigor a partir de 2010-10-02

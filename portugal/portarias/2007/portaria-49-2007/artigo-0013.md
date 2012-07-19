@@ -6,19 +6,23 @@
 
 3 - A redução referida nos números anteriores será efectuada sempre que se verifiquem as seguintes situações:
 
-a) No caso dos cursos profissionais, sempre que o número de alunos nas turmas apoiadas seja inferior a 18;
+a) No caso dos cursos profissionais, sempre que o número de alunos nas turmas apoiadas seja inferior a 22;
 
-b) No caso dos cursos profissionais de música, sempre que o número de alunos nas turmas apoiadas seja inferior a 15;
+b) No caso dos cursos profissionais de música, sempre que o número de alunos nas turmas apoiadas seja inferior a 14;
 
 c) No caso dos cursos de educação e formação de jovens, sempre que o número de alunos nas turmas apoiadas seja inferior a 15.
 
-4 - A redução ao valor anual do subsídio por turma por curso prevista no número anterior corresponderá nos cursos profissionais ao quantitativo de 4,35 % por cada aluno abaixo dos limites referidos e nos cursos de educação formação de jovens de 5 % por cada aluno abaixo dos limites referidos.
+4 - A redução ao valor anual do subsídio por turma por curso prevista no número anterior corresponderá, nos cursos profissionais, ao quantitativo de 3,33 % por cada aluno abaixo dos limites referidos e, nos cursos de educação e formação de jovens, de 5 % por cada aluno abaixo dos limites referidos.
 
 5 - Para efeitos de aplicação dos números anteriores e sem embargo do disposto nos números seguintes, são considerados alunos matriculados aqueles que constarem das listas nominais a enviar anualmente à respectiva direcção regional de educação pelas escolas profissionais privadas até à data de 6 de Outubro.
 
 6 - Os alunos que, fazendo parte do universo de uma turma financiada nos termos do presente diploma, vierem a renovar a matrícula em módulos de disciplinas não concluídas, ou na formação em contexto de trabalho, integradas no plano de estudos da oferta formativa, no ano escolar subsequente ao ano de conclusão do ciclo de formação, poderão, mediante decisão tomada pela escola profissional privada, dentro do espaço de autonomia que lhe é reconhecido, frequentar uma turma subsidiada de outro ciclo de formação ao abrigo deste diploma, não sendo os mesmos, no entanto, considerados para efeitos de financiamento da turma, nem integrando as listas nominais a que respeita o número anterior.
 
 7 - O disposto no número anterior não é aplicado sempre que a renovação de matrícula se dever a facto comprovadamente não imputável ao aluno, designadamente por motivo de doença prolongada, impeditiva da conclusão do respectivo curso no período fixado para o termo do ciclo de formação, caso em que o aluno deverá ser integrado, com todos os efeitos daí decorrentes, em turma subsidiada de outro ciclo de formação, passando a constar da lista nominal correspondente a que se refere o n.º 5.
+
+> Nota: [Artigo 3.º, Portaria n.º 216-A/2012 - Diário da República n.º 138/2012, 1º Suplemento, Série I de 2012-07-18](https://diariodarepublica.pt/dr/detalhe/portaria/216-a-2012-656132) As alterações introduzidas às alíneas a), b) e c) do n.º 3 e ao n.º 4 do presente artigo aplicam-se aos ciclos de formação a iniciar nos anos letivos de 2012/2013 e seguintes.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 216-A/2012 - Diário da República n.º 138/2012, 1º Suplemento, Série I de 2012-07-18](https://diariodarepublica.pt/dr/detalhe/portaria/216-a-2012-656132), em vigor a partir de 2012-07-19
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1009-A/2010 - Diário da República n.º 192/2010, 2º Suplemento, Série I de 2010-10-01](https://diariodarepublica.pt/dr/detalhe/portaria/1009-a-2010-480968), em vigor a partir de 2010-10-02
 
