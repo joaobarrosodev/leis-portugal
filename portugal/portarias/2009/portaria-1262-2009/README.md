@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-10-15 | Portaria n.º 1262/2009 |
+| 2012-07-19 | Portaria n.º 216-B/2012 |
