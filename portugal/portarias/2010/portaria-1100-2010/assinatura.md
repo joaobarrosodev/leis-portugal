@@ -1,0 +1,1 @@
+A Ministra da Educação, Maria Isabel Girão de Melo Veiga Vilar, em 15 de Outubro de 2010. - O Secretário de Estado do Emprego e da Formação Profissional, Valter Victorino Lemos, em 13 de Outubro de 2010.
