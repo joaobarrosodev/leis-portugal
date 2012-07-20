@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-05-20 | REGULAMENTO (CE) N. o 457/2007 |
 | 2009-04-20 | REGULAMENTO (CE) n. o 219/2009 |
 | 2009-12-21 | REGULAMENTO (CE) N. o 1163/2009 |
+| 2012-07-20 | leis-portugal (ato por identificar) |
