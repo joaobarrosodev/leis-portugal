@@ -1,111 +1,111 @@
 ## ANEXO
 
-Para os efeitos da alínea a) do n.º 1 do artigo 2.º da presente directiva, entende-se por «autoridade local»:
+Para os efeitos do artigo 2.º, n.º 1, alínea a), da presente diretiva, entende-se por «autarquia local»:
 
-Bélgica:
+— *na Áustria:*
 
-commune/gemeente/Gemeinde,
+— Gemeinden, Bezirke in der Stadt Wien,
 
-Bulgária:
+— *na Bélgica:*
 
-община/кметство/Общината е основната административно-териториална единица, в която се осъществява местното самоуправление,
+— commune/gemeente/Gemeinde,
 
-República Checa:
+— *na Bulgária:*
 
-*obec, městský obvod nebo městská část územně členěného statutárního města, městská část hlavního města Prahy,*
+— община/кметство/Общината е основната административно-териториална единица, в която се осъществява местното самоуправление,
 
-Dinamarca:
+— *em Chipre:*
 
-*amtskommune, Koøbenhavns kommune, Frederiksberg kommune, primærkommune,*
+— δήμος, κοινότητα,
 
-Alemanha:
+— *na República Checa:*
 
-kreisfreie Stadt bzw. Stadtkreis; Kreis; Gemeinde, Bezirk in der Freien und Hansestadt Hamburg und im Land Berlin; Stadtgemeinde Bremen in der Freien Hansestadt Bremen, Stadt-, Gemeinde-, oder Ortsbezirke bzw. Ortschaften,
+— obec, městský obvod nebo městská část územně členěného statutárního města, městská část hlavního města Prahy,
 
-Estónia:
+— *na Dinamarca:*
 
-*vald, linn,*
+— kommune, region,
 
-Grécia:
+— *na Estónia:*
 
-*κοινότης, δήμος,*
+— vald, linn,
 
-Espanha:
+— *na Finlândia:*
 
-*municipio, entidad de ámbito territorial inferior al municipal,*
+— kunta, kommun, kommun på Åland,
 
-França:
+— *em França:*
 
-*commune, arrondissement dans les villes déterminées par la législation interne, section de commune,*
+— commune, arrondissement dans les villes déterminées par la législation interne, section de commune,
 
-Irlanda:
+— *na Alemanha:*
 
-*country, county borough, borough, urban district, town,*
+— kreisfreie Stadt bzw. Stadtkreis; Kreis; Gemeinde, Bezirk in der Freien und Hansestadt Hamburg und im Land Berlin; Stadtgemeinde Bremen in der Freien Hansestadt Bremen, Stadt-, Gemeinde-, oder Ortsbezirke bzw. Ortschaften,
 
-Itália:
+— *na Grécia:*
 
-*comune, circoscrizione,*
+— δήμος,
 
-Chipre:
+— *na Hungria:*
 
-*δήμος, κοινότητα,*
+— települési önkormányzat; község, nagyközség, város, megyei jogú város, főváros, főváros kerületei; területi önkormányzat; megye,
 
-Letónia:
+— *na Irlanda:*
 
-*pagasts, novads, pilsēta,*
+— City Council, County Council, Borough Council, Town Council,
 
-Lituânia:
+— *em Itália:*
 
-*Savivaldybės taryba,*
+— comune, circoscrizione,
 
-Luxemburgo:
+— *na Letónia:*
 
-*commune*,
+— novads, republikas pilsēta
 
-Hungria:
+— *na Lituânia:*
 
-*települési önkormányzat; község, nagyközség, város, megyei jogú város, főváros, főváros kerületei; területi önkormányzat; megye*,
+— Savivaldybė
 
-Malta:
+— *no Luxemburgo:*
 
-*Kunsill Lokali*,
+— commune,
 
-Países Baixos:
+— *em Malta:*
 
-*gemeente, deelgemeente*,
+— Kunsill Lokali,
 
-Áustria:
+— *nos Países Baixos:*
 
-*Gemeinden, Bezirke in der Stadt Wien*,
+— gemeente, deelgemeente,
 
-Polónia:
+— *na Polónia:*
 
-*gmina*,
+— gmina,
 
-Portugal:
+— *em Portugal:*
 
-município, freguesia,
+— município, freguesia,
 
-Roménia:
+— *na Roménia:*
 
-comuna, orașul, municipiul, sectorul (numai în municipiul București) și județul,
+— comuna, orașul, municipiul, sectorul (numai în municipiul București) și județul,
 
-Eslovénia:
+— *na Eslováquia:*
 
-*občina*,
+— samospráva obce: obec, mesto, hlavné mesto Slovenskej republiky Bratislava, mesto Košice, mestská časť hlavného mesta Slovenskej republiky Bratislavy, mestská časť mesta Košice; samospráva vyššieho územného celku: samosprávny kraj,
 
-Eslováquia:
+— *na Eslovénia:*
 
-*samospráva obce: obec, mesto, hlavné mesto Slovenskej republiky Bratislava, mesto Košice, mestská časť hlavného mesta Slovenskej republiky Bratislavy, mestská časť mesta Košice, samospráva vyššieho územného celku: samosprávny kraj*,
+— občina,
 
-Finlândia:
+— *em Espanha:*
 
-*kunta, kommun, kommun på Åland*,
+— municipio, entidad de ámbito territorial inferior al municipal,
 
-Suécia:
+— *na Suécia:*
 
-*kommuner, landsting*,
+— kommuner, landsting,
 
-Reno Unido:
+— *no Reino Unido:*
 
-*counties in England; counties, county boroughs and communities in Wales: regions and Islands in Scotland; districts in England, Scotland and Northern Ireland; London boroughs; parishes in England; the City of London in relation to ward elections for common councilmen*.
+— counties in England; counties, county boroughs and communities in Wales; regions and Islands in Scotland; districts in England, Scotland and Northern Ireland; London boroughs; parishes in England; the City of London in relation to ward elections for common councilmen.

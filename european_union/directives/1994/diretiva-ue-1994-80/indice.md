@@ -76,8 +76,8 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/145f4dba-4b7e-43bc-81a5-54e1d143fc72.0018.03/DOC_1#src.E0001)) JO nº C 323 de 21. 11. 1994.
+> ([^1^](http://publications.europa.eu/resource/cellar/9250bcad-3283-4171-81cd-06adeb001883.0018.03/DOC_1#src.E0001)) JO nº C 323 de 21. 11. 1994.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/145f4dba-4b7e-43bc-81a5-54e1d143fc72.0018.03/DOC_1#src.E0002)) Parecer emitido em 14 de Setembro de 1994 (ainda não publicado no Jornal Oficial).
+> ([^2^](http://publications.europa.eu/resource/cellar/9250bcad-3283-4171-81cd-06adeb001883.0018.03/DOC_1#src.E0002)) Parecer emitido em 14 de Setembro de 1994 (ainda não publicado no Jornal Oficial).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/145f4dba-4b7e-43bc-81a5-54e1d143fc72.0018.03/DOC_1#src.E0003)) Parecer emitido em 28 de Setembro de 1994 (ainda não publicado no Jornal Oficial).
+> ([^3^](http://publications.europa.eu/resource/cellar/9250bcad-3283-4171-81cd-06adeb001883.0018.03/DOC_1#src.E0003)) Parecer emitido em 28 de Setembro de 1994 (ainda não publicado no Jornal Oficial).
