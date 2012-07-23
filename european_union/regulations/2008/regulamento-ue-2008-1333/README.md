@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2011-12-02 | REGULAMENTO (UE) N. o 1129/2011 e mais 2 atos |
 | 2012-05-24 | REGULAMENTO (UE) N. o 380/2012 |
 | 2012-06-25 | REGULAMENTO (UE) N. o 470/2012 e mais 2 atos |
+| 2012-07-23 | REGULAMENTO (UE) N. o 570/2012 e mais 1 ato |

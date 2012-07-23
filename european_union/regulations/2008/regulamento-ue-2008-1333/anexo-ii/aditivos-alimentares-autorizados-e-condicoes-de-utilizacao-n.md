@@ -626,6 +626,9 @@
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 800 | (1) (4) | Unicamente preparações à base de fruta |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 4 000 | (1) (4) | Unicamente agentes de revestimento para produtos hortícolas |  |
 | E 405 | Alginato de propilenoglicol | 5 000 |  |  |  |
+| [▼M10](http://publications.europa.eu/resource/celex/32012R0583) |  |  |  |  |  |
+| E 432-436 | Polissorbatos | 500 | (1) | Apenas leite de coco Período de aplicação: Desde 23 de julho de 2012 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 481-482 | Estearoíl-2-lactilatos | 2 000 | (1) | Unicamente *mostarda di frutta* |  |
 | E 950 | Acessulfame K | 350 |  | Unicamente produtos com baixo valor energético |  |
 | E 951 | Aspartame | 1 000 |  | Unicamente produtos com baixo valor energético |  |
@@ -2660,6 +2663,9 @@
 | **14.2.2** | **Vinho e outros produtos definidos no Regulamento (CE) n.º 1234/2007, bem como os seus sucedâneos sem álcool** |  |  |  |  |
 | A utilização de aditivos é autorizada ao abrigo do Regulamento (CE) n.º 1234/2007 do Conselho, da Decisão 2006/232/CE do Conselho, do Regulamento (CE) n.º 606/2009 da Comissão e das respectivas medidas de execução |  |  |  |  |  |
 | E 200-203 | Ácido sórbico – sorbatos | 200 | (1) (2) | Unicamente produtos sem álcool |  |
+| [▼M9](http://publications.europa.eu/resource/celex/32012R0570) |  |  |  |  |  |
+| E 210-213 | Ácido benzoico – benzoatos | 200 | (1) (2) | Unicamente produtos sem álcool Período de aplicação: A partir de 19 de julho de 2012 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 200 | (3) | Unicamente produtos sem álcool |  |
 | E 242 | Dicarbonato dimetílico | 250 | (24) | Unicamente produtos sem álcool |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
