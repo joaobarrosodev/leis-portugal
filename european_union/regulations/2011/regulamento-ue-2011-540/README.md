@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-01-01 | REGULAMENTO DE EXECUÇÃO (UE) N. o 702/2011 e mais 19 atos |
 | 2012-05-01 | REGULAMENTO DE EXECUÇÃO (UE) N. o 1100/2011 e mais 3 atos |
 | 2012-07-01 | REGULAMENTO DE EXECUÇÃO (UE) N. o 359/2012 |
+| 2012-07-23 | REGULAMENTO DE EXECUÇÃO (UE) N. o 582/2012 |
