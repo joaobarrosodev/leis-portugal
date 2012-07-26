@@ -40,4 +40,8 @@
 
 [Artigo 19.º — Carta da Reserva Agrícola Regional](artigo-0019.md)
 
+[Artigo 19.º-A — Identificação dos solos](artigo-0019-a.md)
+
 [Artigo 20.º — Entrada em vigor](artigo-0020.md)
+
+[Assinatura](assinatura.md)

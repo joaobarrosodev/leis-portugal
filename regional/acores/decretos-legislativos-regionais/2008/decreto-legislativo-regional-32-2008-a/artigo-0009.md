@@ -1,5 +1,7 @@
 ###### Artigo 9.º — Natureza dos despachos
 
-1 - Os despachos decorrentes das situações previstas nas alíneas a), b) e c) do n.º 1 do artigo 5.º constituem meras confirmações das excepções.
+1 - Os despachos decorrentes das situações previstas nas alíneas a) a d) do n.º 1 do artigo 5.º constituem meras confirmações das exceções.
 
-2 - Os despachos decorrentes das situações previstas nas alíneas d) a g) do n.º 1 do artigo 5.º constituem autorizações de desafectação da RAR.
+2 - Os despachos decorrentes das situações previstas nas alíneas e) a g) do n.º 1 do artigo 5.º constituem autorizações de desafetação da RAR.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 33/2012/A - Diário da República n.º 136/2012, Série I de 2012-07-16](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/33-2012-179516), em vigor a partir de 2012-07-26
