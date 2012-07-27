@@ -1,0 +1,3 @@
+###### Artigo 6.º — Consulta antes da destruição de moedas correntes
+
+Antes da destruição de moedas correntes que não sejam moedas de euro impróprias para circulação na aceção do artigo 2.º, alínea b), do Regulamento (UE) n.º 1210/2010 do Parlamento Europeu e do Conselho, de 15 de dezembro de 2010, relativo à autenticação das moedas em euros e ao tratamento das moedas em euros impróprias para circulação ([^7^](http://publications.europa.eu/resource/cellar/cb7af4c6-c107-4fce-9b40-4714d24d842f.0001.02/DOC_1#E0007)), os Estados-Membros consultam-se mutuamente por intermédio do subcomité competente do Comité Económico e Financeiro e informam os diretores das Casas da Moeda dos Estados-Membros cuja moeda é o euro.
