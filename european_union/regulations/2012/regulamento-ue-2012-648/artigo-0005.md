@@ -1,0 +1,55 @@
+###### Artigo 5.º — Procedimento relativo à obrigação de compensação
+
+1. Se uma autoridade competente autorizar uma CCP a compensar uma classe de derivados OTC nos termos dos artigos 14.º ou 15.º, informa imediatamente a ESMA dessa autorização.
+
+A fim de garantir uma aplicação coerente do presente artigo, a ESMA redige projetos de normas técnicas de regulamentação destinadas a especificar as informações a incluir nas notificações a que se refere o primeiro parágrafo.
+
+A ESMA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 30 de setembro de 2012.
+
+É delegado na Comissão o poder de adotar as normas técnicas de regulamentação a que se refere o segundo parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.
+
+2. No prazo de seis meses a contar da receção da notificação nos termos do n.º 1 ou da conclusão de um processo de reconhecimento previsto no artigo 25.º, a ESMA deve, após consulta púbica e ao ESRB e, se for caso disso, às autoridades competentes de países terceiros, redigir e submeter à aprovação da Comissão projetos de normas técnicas de regulamentação destinadas a especificar:
+
+a) A classe de derivados OTC que deverá ser sujeita à obrigação de compensação prevista no artigo 4.º;
+
+b) A data ou as datas a partir das quais a obrigação de compensação produz efeitos, incluindo uma eventual aplicação faseada, e as categorias de contrapartes a que a obrigação se aplica; e
+
+c) A maturidade residual mínima dos contratos de derivados OTC a que se refere o artigo 4.º, n.º 1, alínea b), subalínea ii).
+
+É delegado na Comissão o poder de adotar as normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.
+
+3. Por sua própria iniciativa, e após consulta pública e ao ESRB e, se for caso disso, às autoridades competentes de países terceiros, a ESMA identifica, segundo os critérios estabelecidos no n.º 4, alíneas a), b) e c), e comunica à Comissão as classes de derivados que deverão ser sujeitas à obrigação de compensação prevista no artigo 4.º, mas em relação às quais nenhuma CCP tenha ainda obtido autorização.
+
+Na sequência daquela comunicação, a ESMA publica um convite à apresentação de propostas para a compensação das referidas classes de derivados.
+
+4. Com o objetivo último de reduzir o risco sistémico, os projetos de normas técnicas de regulamentação a que se refere o n.º 2, alínea a), devem ter em conta os seguintes critérios:
+
+a) O grau de normalização dos termos contratuais e dos processos operacionais da classe de derivados OTC em causa;
+
+b) O volume e a liquidez da classe de derivados OTC em causa;
+
+c) A disponibilidade de informações justas, fiáveis e geralmente aceites em matéria de preços na classe de derivados OTC em causa.
+
+Ao preparar aqueles projetos de normas técnicas de regulamentação, a ESMA pode ter em conta a interconexão entre as contrapartes que utilizam as classes relevantes de derivados OTC, o impacto previsto nos níveis de risco de crédito de contraparte entre as contrapartes e o impacto sobre a concorrência em toda a União.
+
+A fim de assegurar uma aplicação coerente do presente artigo, a ESMA pode redigir projetos de normas técnicas de regulamentação destinadas a especificar os critérios a que se refere o primeiro parágrafo, alíneas a), b) e c).
+
+A ESMA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 30 de setembro de 2012.
+
+É delegado na Comissão o poder de adotar as normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.
+
+5. Os projetos de normas técnicas de regulamentação a que se refere o n.º 2, alínea b), devem ter em conta os seguintes critérios:
+
+a) O volume esperado da classe de derivados OTC em causa;
+
+b) A eventual existência de mais do que uma CCP que já compense as mesmas classes de derivados OTC;
+
+c) A capacidade das CCPs em questão para tratar o volume esperado e para gerir o risco decorrente da compensação da classe de derivados OTC em causa;
+
+d) O tipo e o número de contrapartes ativas e que se espera venham a estar ativas no mercado para a classe de derivados OTC em causa;
+
+e) O tempo necessário a uma contraparte sujeita à obrigação de compensação para instituir mecanismos que permitam compensar os seus contratos de derivados OTC através de uma CCP;
+
+f) A gestão dos riscos e a capacidade jurídica e operacional das várias contrapartes que estão ativas no mercado para a classe de derivados OTC em causa e que serão abrangidas pela obrigação de compensação prevista no artigo 4.º, n.º 1.
+
+6. Se uma classe de contratos de derivados OTC deixar de ter uma CCP autorizada ou reconhecida para proceder à respetiva compensação ao abrigo do presente regulamento, deixa de estar sujeita à obrigação de compensação prevista no artigo 4.º, aplicando-se o n.º 3 do presente artigo.

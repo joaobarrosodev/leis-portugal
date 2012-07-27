@@ -1,0 +1,15 @@
+###### Artigo 38.º — Transparência
+
+1. As CCPs e os seus membros compensadores devem divulgar publicamente os preços e as comissões aplicáveis aos serviços prestados. Devem divulgar os preços e as comissões aplicáveis a cada serviço prestado separadamente, incluindo os descontos e abatimentos e as respetivas condições de concessão. As CCPs devem permitir aos seus membros compensadores e, se for o caso, aos clientes destes um acesso separado a determinados serviços prestados.
+
+As CCPs devem contabilizar separadamente os custos e as receitas dos serviços prestados e comunicar essas informações à autoridade competente.
+
+2. As CCPs devem informar os seus membros compensadores e clientes dos riscos associados aos serviços prestados.
+
+3. As CCPs devem revelar aos seus membros compensadores e à sua autoridade competente a informação sobre preços usada para calcular as suas exposições no final de cada dia em relação aos seus membros compensadores.
+
+As CCPs devem divulgar publicamente os volumes de transações compensados em cada classe de instrumentos compensados pela CCP numa base agregada.
+
+4. As CCPs devem divulgar publicamente os requisitos operacionais e técnicos relacionados com os protocolos de comunicação relativos ao conteúdo e aos formatos de mensagem utilizados para interagir com terceiros, incluindo os requisitos operacionais e técnicos referidos no artigo 7.º.
+
+5. As CCPs devem divulgar publicamente todas as infrações aos critérios a que se refere o artigo 37.º, n.º 1, e aos requisitos estabelecidos no n.º 1 do presente artigo cometidas por membros compensadores, salvo se a autoridade competente, após consulta da ESMA, considerar que essa divulgação constitui uma ameaça à estabilidade financeira ou à confiança dos mercados e afetaria gravemente os mercados financeiros ou causaria danos desproporcionados aos interessados.

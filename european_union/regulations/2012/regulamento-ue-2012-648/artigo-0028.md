@@ -1,0 +1,11 @@
+###### Artigo 28.º — Comité de risco
+
+1. As CCPs criam comités de risco constituídos por representantes dos seus membros compensadores, por membros independentes do Conselho de Administração e por representantes dos seus clientes. O comité de risco pode convidar empregados da CCP, bem como peritos independentes, a participar nas suas reuniões, sem direito de voto. As autoridades competentes podem pedir para assistir às reuniões do comité de risco, sem direito de voto, e para serem devidamente informadas sobre as atividades e as decisões do comité de risco. Os pareceres do comité de risco devem ser independentes de qualquer influência direta da direção da CCP. Nenhum dos grupos de representantes pode dispor de maioria no comité de risco.
+
+2. As CCPs devem definir claramente o mandato, os mecanismos de governação para garantia da sua independência, os procedimentos operacionais, os critérios de admissão e os métodos de eleição dos membros dos comités de risco. Os mecanismos de governação são divulgados publicamente e devem prever pelo menos, que o comité de risco seja presidido por um dos membros independentes do Conselho de Administração, responda diretamente perante este e reúna a intervalos regulares.
+
+3. O comité de risco informa o Conselho de Administração de quaisquer acordos que possam ter impacto na gestão de riscos da CCP, nomeadamente, alterações significativas dos seus modelos de risco, procedimentos em caso de incumprimento, critérios para a admissão de membros compensadores, possibilidade de compensação de novas categorias de instrumentos ou subcontratação de funções. O parecer do comité de risco não é necessário para as operações diárias da CCP. Devem ser envidados esforços razoáveis para consultar o comité de risco sobre quaisquer acontecimentos que tenham impacto na gestão de riscos da CCP em situações de emergência.
+
+4. Sem prejuízo do direito das autoridades competentes de serem devidamente informadas, os membros do comité de risco estão sujeitos a sigilo. Se o presidente do comité de risco considerar que um membro tem um potencial ou real conflito de interesses em relação a uma dada questão, esse membro não pode ser autorizado a votar sobre essa questão.
+
+5. As CCPs informam sem demora a autoridade competente de qualquer decisão em que o Conselho de Administração decida não seguir o parecer do comité de risco.
