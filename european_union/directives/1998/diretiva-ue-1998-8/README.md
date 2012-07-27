@@ -34,3 +34,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2011-10-11 | DIRECTIVA 2011/78/UE e mais 3 atos |
 | 2012-03-01 | DIRETIVA 2012/2/UE e mais 1 ato |
 | 2012-05-31 | DIRETIVA 2012/14/UE e mais 2 atos |
+| 2012-07-27 | leis-portugal (ato por identificar) |

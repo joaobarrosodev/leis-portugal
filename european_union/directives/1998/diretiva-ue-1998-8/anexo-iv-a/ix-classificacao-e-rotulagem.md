@@ -1,3 +1,0 @@
-### IX. CLASSIFICAÇÃO E ROTULAGEM
-
-O processo será acompanhado de uma proposta motivada com vista à inclusão do microrganismo que constitui a substância activa num dos grupos de risco especificados no artigo 2.º da Directiva 2000/54/CE do Parlamento Europeu e do Conselho, de 18 de Setembro de 2000, relativa à protecção dos trabalhadores contra riscos ligados à exposição a agentes biológicos durante o trabalho ([^53^](http://publications.europa.eu/resource/cellar/91b1ee13-8069-4ca1-84a5-65d8c3cfb775.0018.03/DOC_1#E0056)), juntamente com indicações sobre a necessidade de que os produtos sejam marcados com o sinal indicativo de perigo biológico especificado no anexo II dessa directiva.
