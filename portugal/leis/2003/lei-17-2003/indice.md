@@ -37,3 +37,5 @@
 [Artigo 14.º — Direito subsidiário](artigo-0014.md)
 
 [Artigo 15.º — Entrada em vigor](artigo-0015.md)
+
+[Assinatura](assinatura.md)
