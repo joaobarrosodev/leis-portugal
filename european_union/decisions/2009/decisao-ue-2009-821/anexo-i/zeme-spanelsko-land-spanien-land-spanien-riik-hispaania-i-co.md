@@ -10,8 +10,8 @@
 | Alicante | ES ALC 1 | P |  | HC, NHC-NT |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32011D0394) |  |  |  |  |  |
 | Almería | ES LEI 4 | A |  | HC(2), NHC(2) | O |
-| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
-| Almería | ES LEI 1 | P |  | HC, NHC-NT |  |
+| [▼M9](http://publications.europa.eu/resource/celex/32012D0450) |  |  |  |  |  |
+| Almería | ES LEI 1 | P |  | HC, NHC | O |
 | [▼M3](http://publications.europa.eu/resource/celex/32010D0277) |  |  |  |  |  |
 | Asturias (*) | ES AST 4 | A |  | HC(2) (*) |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32011D0093) |  |  |  |  |  |
@@ -74,8 +74,8 @@
 | Puerto Vieira | HC-T(FR)(3) |  |  |  |  |
 | Fandicosta | HC-T(FR)(2)(3) |  |  |  |  |
 | Frig. Morrazo | HC-T(FR)(3) |  |  |  |  |
-| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
-| Vilagarcía–Ribeira–Caramiñal | ES RIB 1 | P | Vilagarcía | HC(2), NHC(2)(11) |  |
+| [▼M9](http://publications.europa.eu/resource/celex/32012D0450) |  |  |  |  |  |
+| Villagarcía-Ribeira-Caramiñal | ES RIB 1 | P | Villagarcía | HC, NHC |  |
 | Ribeira | HC |  |  |  |  |
 | Caramiñal | HC |  |  |  |  |
 | [▼M3](http://publications.europa.eu/resource/celex/32010D0277) |  |  |  |  |  |

@@ -4,9 +4,13 @@
 | --- | --- | --- | --- | --- | --- |
 | Daugavpils | LV DGP 2 | F |  | HC(2), NHC-NT(2) |  |
 | Grebņeva(13) | LV GRE 3 | R |  | HC, NHC-T(CH), NHC-NT |  |
-| Patarnieki | LV PAT 3 | R | IC 1 | HC, NHC-T(CH), NHC-NT |  |
-| IC 2 |  | U, E, O |  |  |  |
+| [▼M9](http://publications.europa.eu/resource/celex/32012D0450) |  |  |  |  |  |
+| Patarnieki (*) | LV PAT 3 | R | IC 1 (*) | HC (*), NHC-T(CH) (*), NHC-NT (*) |  |
+| IC 2 (*) |  | U (*), E (*), O (*) |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Rēzekne(13) | LV REZ 2 | F |  | HC(2), NHC-NT(2) |  |
+| [▼M9](http://publications.europa.eu/resource/celex/32012D0450) |  |  |  |  |  |
+| Riga (*Airport*) | LV RIX 4 | A |  | HC-T(FR)(2) |  |
 | [▼M7](http://publications.europa.eu/resource/celex/32011D0707) |  |  |  |  |  |
 | Riga *(Riga port)* | LV RIX 1a | P |  | HC(2), NHC(2) |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |

@@ -2,4 +2,6 @@
 
 | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- |
-| Praha-Ruzyně | CZ PRG 4 | A |  | HC(2), NHC-T(CH)(2), NHC-NT(2) | E, O |
+| [▼M9](http://publications.europa.eu/resource/celex/32012D0450) |  |  |  |  |  |
+| Praha-Ruzyně | CZ PRG 4 | A |  | HC(2), NHC-T(CH)(2), NHC-NT(2) | O |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |

@@ -7,6 +7,9 @@
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Belfast | GB BEL 1 | P |  | HC-T(FR)(1)(2), NHC-T(FR)(2) |  |
 | Bristol | GB BRS 1 | P |  | HC-T(FR)(1), HC-NT(1), NHC-NT |  |
+| [▼M9](http://publications.europa.eu/resource/celex/32012D0450) |  |  |  |  |  |
+| Edinburgh | GB EDI 4 | A | Extrordinair |  | O |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Falmouth | GB FAL 1 | P |  | HC-T(1), HC-NT(1) |  |
 | Felixstowe | GB FXT 1 | P | TCEF | HC-T(1), NHC-T(FR), NHC-NT |  |
 | ATEF | HC-NT(1) |  |  |  |  |
@@ -19,7 +22,9 @@
 | Heathrow | GB LHR 4 | A | Centre 1 | HC-T(1)(2), HC-NT(1)(2), NHC(2) |  |
 | Centre 2 | HC-T(1)(2), HC-NT(1)(2) |  |  |  |  |
 | Animal Reception Centre |  | U, E, O |  |  |  |
-| Hull | GB HUL 1 | P |  | HC-T(1), HC-NT(1), NHC-NT |  |
+| [▼M9](http://publications.europa.eu/resource/celex/32012D0450) |  |  |  |  |  |
+| Hull | GB HUL 1 | P |  | HC-T(1)(3), HC-NT(1)(3) |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Invergordon | GB IVG 1 | P |  | NHC-NT(4) |  |
 | Liverpool | GB LIV 1 | P |  | HC(1)(2), NHC(2) |  |
 | Manchester | GB MNC 4 | A | IC 1 |  | O(14) |

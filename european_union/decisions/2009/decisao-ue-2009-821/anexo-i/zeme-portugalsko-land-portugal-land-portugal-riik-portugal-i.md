@@ -2,7 +2,8 @@
 
 | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- |
-| Aveiro | PT AVE 1 | P |  | HC-T(3) |  |
+| [▼M9](http://publications.europa.eu/resource/celex/32012D0450) ————— |  |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Faro | PT FAO 4 | A |  | HC-NT(2), HC-T(CH)(2) | O |
 | Funchal (Madeira) | PT FNC 4 | A |  | HC(2) |  |
 | Caniçal (Madeira) | PT CNL 1 | P |  | HC-T(2) |  |

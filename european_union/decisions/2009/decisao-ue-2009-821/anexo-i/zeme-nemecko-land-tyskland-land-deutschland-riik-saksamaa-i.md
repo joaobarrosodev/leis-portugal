@@ -3,12 +3,15 @@
 | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- |
 | Berlin–Tegel | DE TXL 4 | A |  | HC(2), NHC | O |
-| Brake | DE BKE 1 | P |  | NHC-NT(4) |  |
+| [▼M9](http://publications.europa.eu/resource/celex/32012D0450) ————— |  |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Bremen | DE BRE 1 | P |  | HC, NHC |  |
 | Bremerhaven | DE BRV 1 | P |  | HC, NHC |  |
 | Cuxhaven | DE CUX 1 | P | IC 1 | HC-T(FR)(3) |  |
 | IC 2 | HC-T(FR)(3) |  |  |  |  |
-| Düsseldorf | DE DUS 4 | A |  | HC(2), NHT-T(CH)(2) NHC-NT(2) | O |
+| [▼M9](http://publications.europa.eu/resource/celex/32012D0450) |  |  |  |  |  |
+| Düsseldorf | DE DUS 4 | A |  | HC(2), NHC-T(CH)(2), NHC-NT(2) |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Frankfurt/Main | DE FRA 4 | A |  | HC, NHC | U, E, O |
 | Hahn Airport | DE HNH 4 | A |  | HC(2), NHC(2) | O |
 | Hamburg Flughafen | DE HAM 4 | A |  | HC, NHC | O |
@@ -19,6 +22,8 @@
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Hannover–Langenhagen | DE HAJ 4 | A |  | HC(2), NHC(2) | O |
 | [▼M2](http://publications.europa.eu/resource/celex/32009D0870) ————— |  |  |  |  |  |
+| [▼M9](http://publications.europa.eu/resource/celex/32012D0450) |  |  |  |  |  |
+| Jade-Weser-Port Wilhelmshaven | DE WVN 1 | P |  | HC, NHC-T(FR), NHC-NT |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Köln | DE CGN 4 | A |  | HC(2), NHC(2) | O |
 | Leipzig-Halle Flughafen | DE LEJ 4 | A |  | HC(2), NHC(2) | U, E, O |
