@@ -94,7 +94,9 @@
 | Atropina | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Avilamicina | Ácido dicloroisoevernínico | Suínos, aves de capoeira, coelhos | 50 μg/kg 100 μg/kg 300 μg/kg 200 μg/kg | Músculo Tecido adiposo Fígado Rim | No tocante aos suínos e às aves de capoeira, este LMR refere-se a «pele e tecido adiposo em proporções naturais». Não utilizar em animais produtores de ovos para consumo humano. | Agentes anti-infecciosos/antibióticos |
 | Azagli-nafarelina | NÃO SE APLICA | Salmonídeos | LMR não exigido | NÃO SE APLICA | Não utilizar em peixes produtores de ovos para consumo humano | NENHUMA ENTRADA |
-| Azametifos | NÃO SE APLICA | Salmonídeos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
+| [▼M18](http://publications.europa.eu/resource/celex/32012R0436) |  |  |  |  |  |  |
+| Azametifos | NÃO APLICÁVEL | Peixes de barbatana | LMR não exigido | NÃO APLICÁVEL | NENHUMA ENTRADA | Agentes antiparasitários/Agentes ativos contra os ectoparasitas |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Azaperona | Soma de azaperona e azaperol | Suínos | 100 μg/kg 100 μg/kg 100 μg/kg 100 μg/kg | Músculo Pele e tecido adiposo Fígado Rim | NENHUMA ENTRADA | Agentes activos a nível do sistema nervoso/Agentes activos a nível do sistema nervoso central |
 | Bacitracina | Soma de bacitracina A, bacitracina B e bacitracina C | Bovinos | 100 μg/kg | Leite | NENHUMA ENTRADA | Agentes anti-infecciosos/antibióticos |
 | Coelhos | 150 μg/kg 150 μg/kg 150 μg/kg 150 μg/kg | Músculo Tecido adiposo Fígado Rim |  |  |  |  |
@@ -212,7 +214,11 @@
 | Clorocresol | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Clorofenamina |  | Todos os mamíferos destinados à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Clorotetraciclina | Soma do princípio activo e do seu 4-epímero | Todas as espécies destinadas à produção de alimentos | 100 μg/kg 300 μg/kg 600 μg/kg 100 μg/kg 200 μg/kg | Músculo Fígado Rim Leite Ovos | No tocante aos peixes de barbatana, o LMR para músculo refere-se a «músculo e pele em proporções naturais». Os LMR para fígado e rim não se aplicam aos peixes de barbatana. | Agentes anti-infecciosos/antibióticos |
-| Clorsulon | Clorsulon | Bovinos | 35 μg/kg 100 μg/kg 200 μg/kg | Músculo Fígado Rim | Não utilizar em animais produtores de leite para consumo humano | Agentes antiparasitários/Agentes activos contra os endoparasitas |
+| [▼M19](http://publications.europa.eu/resource/celex/32012R0466) |  |  |  |  |  |  |
+| Clorsulon | Clorsulon | Bovinos | 35 μg/kg | Músculo |  | Agentes antiparasitários/Agentes ativos contra os endoparasitas |
+| 100 μg/kg | Fígado |  |  |  |  |  |
+| 200 μg/kg | Rim |  |  |  |  |  |
+| 16 μg/kg | Leite | O LMR provisório expira em 1 de janeiro de 2014 |  |  |  |  |
 | [▼M16](http://publications.europa.eu/resource/celex/32012R0221) |  |  |  |  |  |  |
 | Closantel | Closantel | Bovinos | 1 000 μg/kg | Músculo |  | Agentes antiparasitários/Agentes ativos contra os endoparasitas |
 | 3 000 μg/kg | Tecido adiposo |  |  |  |  |  |
