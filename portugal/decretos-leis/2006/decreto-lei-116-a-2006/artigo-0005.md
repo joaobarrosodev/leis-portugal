@@ -4,7 +4,7 @@
 
 2 - Compete à Entidade de Certificação Electrónica do Estado admitir a integração das entidades certificadoras que obedeçam aos requisitos estabelecidos no presente decreto-lei, bem como prestar os serviços de certificação às entidades certificadoras, no nível hierárquico imediatamente inferior ao seu na cadeia de certificação, em conformidade com as normas aplicáveis às entidades certificadoras estabelecidas em Portugal na emissão de certificados digitais qualificados.
 
-3 - Para os efeitos previstos no número anterior, compete à Entidade de Certificação Electrónica do Estado obter o certificado de credenciação referido no n.º 2 do artigo 8.º
+3 - Para os efeitos previstos no número anterior, a Entidade de Certificação Eletrónica do Estado é credenciada pela autoridade referida no artigo 8.º
 
 4 - A Entidade de Certificação Electrónica do Estado disponibiliza exclusivamente os seguintes serviços de certificação digital:
 
@@ -37,5 +37,7 @@ g) Comunicar imediatamente qualquer incidente, nomeadamente anomalias ou falhas 
 6 - A Entidade de Certificação Electrónica do Estado emite exclusivamente certificados para as entidades certificadoras que lhe estejam subordinadas, não podendo emitir certificados destinados ao público.
 
 7 - Podem filiar-se na Entidade de Certificação Electrónica do Estado as entidades certificadoras do Estado, bem como as entidades certificadoras públicas ou privadas a que alude o n.º 3 do artigo 1.º que obedeçam aos requisitos previstos no n.º 1 do artigo 7.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 161/2012 - Diário da República n.º 147/2012, Série I de 2012-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/161-2012-179293), em vigor a partir de 2012-08-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 88/2009 - Diário da República n.º 70/2009, Série I de 2009-04-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2009-603950), em vigor a partir de 2009-09-14

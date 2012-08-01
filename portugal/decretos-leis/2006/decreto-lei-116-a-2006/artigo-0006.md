@@ -1,6 +1,6 @@
 ###### Artigo 6.º — Direcção e pessoal
 
-1 - A Entidade de Certificação Electrónica do Estado é dirigida, por inerência, pelo director do Centro de Gestão da Rede Informática do Governo (CEGER).
+1 - A Entidade de Certificação Eletrónica do Estado é dirigida, por inerência, pelo diretor do CEGER.
 
 2 - Desempenham funções na Entidade de Certificação Electrónica do Estado, sem prejuízo do exercício de funções no lugar de origem, os técnicos do CEGER com as seguintes categorias:
 
@@ -19,3 +19,5 @@ f) Um auditor de sistemas, autorizado a monitorizar os arquivos de actividade do
 3 - Nos termos da legislação em vigor, as funções de administrador de sistemas, de administrador de segurança e de auditor de sistemas devem ser desempenhadas por pessoas diferentes.
 
 4 - Para os efeitos do disposto no n.º 2, o quadro de pessoal do CEGER pode ser alterado por portaria conjunta dos membros do Governo responsáveis pelas áreas das finanças e da Administração Pública e pelo CEGER.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 161/2012 - Diário da República n.º 147/2012, Série I de 2012-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/161-2012-179293), em vigor a partir de 2012-08-01
