@@ -1,3 +1,5 @@
 ###### Artigo 5.º — Tipo de organização interna
 
-A organização interna da SGMJ obedece ao modelo de estrutura hierarquizada.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 162/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-2012-179296), publicado em 2012-07-31.

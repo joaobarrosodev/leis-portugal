@@ -1,3 +1,5 @@
 ###### Artigo 7.º — Despesas
 
-Constituem despesas da SGMJ as que resultem de encargos decorrentes da prossecução das atribuições que lhe estão cometidas.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 162/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-2012-179296), publicado em 2012-07-31.

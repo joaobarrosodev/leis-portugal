@@ -1,3 +1,5 @@
 ###### Artigo 1.º — Natureza
 
-A Secretaria-Geral do Ministério da Justiça (MJ), abreviadamente designada por SGMJ, é um serviço central da administração directa do Estado, dotado de autonomia administrativa.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 162/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-2012-179296), publicado em 2012-07-31.
