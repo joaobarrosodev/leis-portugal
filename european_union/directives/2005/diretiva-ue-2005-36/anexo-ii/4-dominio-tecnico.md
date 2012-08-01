@@ -138,4 +138,28 @@ A duração em horas e o âmbito geral das formações específicas no contexto 
 
 — regulador ferroviário («dyżurny ruchu»)
 
-que corresponde a oito anos de ensino básico e quatro anos de ensino profissional num estabelecimento de nível secundário, com uma especialização em transporte ferroviário, e um ciclo de formação de 45 dias de preparação para o exercício da profissão de regulador e aprovação no exame de qualificação, ou a oito anos de ensino básico e cinco anos de ensino profissional num estabelecimento de nível secundário, com uma especialização em transporte ferroviário, e um ciclo de formação de 63 dias de preparação para o exercício da profissão de regulador ferroviário e aprovação no exame de qualificação.
+que corresponde a:
+
+i) oito anos de ensino básico e quatro anos de ensino profissional num estabelecimento de nível secundário, com uma especialização em transporte ferroviário, e um ciclo de formação de 45 dias de preparação para o exercício da profissão de regulador e aprovação no exame de qualificação, ou
+
+ii) oito anos de ensino básico e cinco anos de ensino profissional num estabelecimento de nível secundário, com uma especialização em transporte ferroviário, e um ciclo de formação de 63 dias de preparação para o exercício da profissão de regulador ferroviário e aprovação no exame de qualificação, ou
+
+iii) oito anos de ensino básico e cinco anos de ensino profissional num estabelecimento de nível secundário, com uma especialização em transporte ferroviário, e um ciclo de formação de 29 dias de preparação para o exercício da profissão de regulador ferroviário, um período de estágio de cinco dias sob supervisão e aprovação no exame de qualificação, ou
+
+iv) seis anos de ensino básico, três anos de ensino secundário inferior, três anos de ensino profissional num estabelecimento de nível secundário, com especialização em transporte ferroviário, e um ciclo de formação de 29 dias de preparação para o exercício da profissão de regulador ferroviário, um período de estágio de cinco dias sob supervisão e aprovação no exame de qualificação.
+
+— gestor do comboio («kierownik pociągu»)
+
+que corresponde a:
+
+i) oito anos de ensino básico e cinco anos de ensino profissional num estabelecimento de nível secundário, com uma especialização em transporte ferroviário, e um ciclo de formação de 22 dias de preparação para o exercício da profissão de gestor do comboio, um período de estágio de três dias sob supervisão e aprovação no exame de qualificação, ou
+
+ii) seis anos de ensino básico, três anos de ensino secundário inferior, três anos de ensino profissional num estabelecimento de nível secundário, com especialização em transporte ferroviário, e um ciclo de formação de 22 dias de preparação para o exercício da profissão de gestor do comboio, um período de estágio de três dias sob supervisão e aprovação no exame de qualificação.
+
+— maquinista de navegação interior («mechanik statkowy żeglugi śródlądowej»)
+
+que corresponde a:
+
+i) oito anos de ensino básico e cinco anos de ensino profissional num estabelecimento de nível secundário, com especialização em máquinas de embarcações de navegação interior, e experiência de trabalho de 24 meses – incluindo, pelo menos, 18 meses em embarcações de navegação interior – em operação de sistemas de propulsão mecânica e auxiliares, e seis meses que podem incluir experiência em reparação de motores de combustão em estaleiros navais ou oficinas de manutenção e aprovação no exame de qualificação, ou
+
+ii) seis anos de ensino básico, três anos de ensino secundário inferior, quatro anos de ensino profissional num estabelecimento de nível secundário, com especialização em máquinas de embarcações de navegação interior, e experiência de trabalho de 24 meses – incluindo, pelo menos, 18 meses em embarcações de navegação interior – em operação de sistemas de propulsão mecânica e auxiliares, e seis meses que podem incluir experiência em reparação de motores de combustão em estaleiros navais ou oficinas de manutenção e aprovação no exame de qualificação.

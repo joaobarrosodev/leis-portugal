@@ -19,7 +19,7 @@
 | Classe | 25 | Indústria da madeira e da cortiça (com excepção da indústria do mobiliário de madeira) |
 | 251 | Corte e preparação industrial da madeira |  |
 | 252 | Fabrico de produtos semi-acabados de madeira |  |
-| 253 | Madeira para construções, marcenaria, «parquets» (fabrico em série) |  |
+| 253 | Madeira para construções, marcenaria, «parquets» c(fabrico em série) |  |
 | 254 | Fabrico de embalagens de madeira |  |
 | 255 | Fabrico de outras obras de madeira (com excepção do mobiliário) |  |
 | 259 | Fabrico de artigos de palha, cortiça, verga e rotim de escova |  |

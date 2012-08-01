@@ -15,7 +15,7 @@
 | France | Diplôme d'Etat de docteur vétérinaire |  |  | 21 de Dezembro de 1980 |
 | Ireland | — Diploma of Bachelor in/of Veterinary Medicine (MVB) — Diploma of Membership of the Royal College of Veterinary Surgeons (MRCVS) |  |  | 21 de Dezembro de 1980 |
 | Italia | Diploma di laurea in medicina veterinaria | Università | Diploma di abilitazione all'esercizio della medicina veterinaria | 1 de Janeiro de 1985 |
-| Κύπρος | Πιστοποιητικό Εγγραφής Kτηνιάτρου | Κτηνιατρικό Συμβούλιο |  | 1 de Maio de 2004 |
+| Κύπρος | Πιστοποιητικό Εγγραφής Κτηνιάτρου | Κτηνιατρικό Συμβούλιο |  | 1 de Maio de 2004 |
 | Latvija | Veterinārārsta diploms | Latvijas Lauksaimniecības Universitāte |  | 1 de Maio de 2004 |
 | Lietuva | Aukštojo mokslo diplomas (veterinarijos gydytojo (DVM)) | Lietuvos Veterinarijos Akademija |  | 1 de Maio de 2004 |
 | Luxembourg | Diplôme d'Etat de docteur en médecine vétérinaire | Jury d'examen d'Etat |  | 21 de Dezembro de 1980 |
