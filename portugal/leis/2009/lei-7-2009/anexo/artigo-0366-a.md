@@ -22,4 +22,6 @@ d) Em caso de fracção de ano, o montante da compensação é calculado proporc
 
 7 - Constitui contra-ordenação grave a violação do disposto nos n.os 1 a 4.
 
+> Revogado pelo/a Artigo 9.º do/a [Lei n.º 23/2012 - Diário da República n.º 121/2012, Série I de 2012-06-25](https://diariodarepublica.pt/dr/detalhe/lei/23-2012-178501), em vigor a partir de 2012-08-01
+
 > Aditado pelo/a Artigo 2.º do/a [Lei n.º 53/2011 - Diário da República n.º 198/2011, Série I de 2011-10-14](https://diariodarepublica.pt/dr/detalhe/lei/53-2011-668541), em vigor a partir de 2011-11-01

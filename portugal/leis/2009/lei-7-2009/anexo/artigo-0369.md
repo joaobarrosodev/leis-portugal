@@ -6,4 +6,8 @@ a) A necessidade de extinguir o posto de trabalho, indicando os motivos justific
 
 b) A necessidade de despedir o trabalhador afecto ao posto de trabalho a extinguir e a sua categoria profissional.
 
+c) Os critérios para seleção dos trabalhadores a despedir.
+
 2 - Constitui contra-ordenação grave o despedimento efectuado com violação do disposto no número anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23/2012 - Diário da República n.º 121/2012, Série I de 2012-06-25](https://diariodarepublica.pt/dr/detalhe/lei/23-2012-178501), em vigor a partir de 2012-08-01

@@ -10,6 +10,8 @@ c) Teletrabalho e outros casos de exercício regular de actividade fora do estab
 
 2 - O instrumento de regulamentação colectiva de trabalho pode prever outras situações de admissibilidade de isenção de horário de trabalho.
 
-3 - O acordo referido no n.º 1 deve ser enviado ao serviço com competência inspectiva do ministério responsável pela área laboral.
+3 - (Revogado).
 
-4 - Constitui contra-ordenação leve a violação do disposto no número anterior.
+4 - (Revogado).
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23/2012 - Diário da República n.º 121/2012, Série I de 2012-06-25](https://diariodarepublica.pt/dr/detalhe/lei/23-2012-178501), em vigor a partir de 2012-08-01

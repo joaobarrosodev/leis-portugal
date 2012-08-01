@@ -14,7 +14,7 @@ d) O número de trabalhadores a despedir e as categorias profissionais abrangida
 
 e) O período de tempo no decurso do qual se pretende efectuar o despedimento;
 
-f) O método de cálculo de compensação a conceder genericamente aos trabalhadores a despedir, se for caso disso, sem prejuízo da compensação estabelecida no artigo 366.º ou, tratando-se de novos contratos de trabalho, no artigo 366.º-A, ou em instrumento de regulamentação colectiva de trabalho.
+f) O método de cálculo de compensação a conceder genericamente aos trabalhadores a despedir, se for caso disso, sem prejuízo da compensação estabelecida no artigo 366.º ou em instrumento de regulamentação coletiva de trabalho.
 
 3 - Na falta das entidades referidas no n.º 1, o empregador comunica a intenção de proceder ao despedimento, por escrito, a cada um dos trabalhadores que possam ser abrangidos, os quais podem designar, de entre eles, no prazo de cinco dias úteis a contar da recepção da comunicação, uma comissão representativa com o máximo de três ou cinco membros consoante o despedimento abranja até cinco ou mais trabalhadores.
 
@@ -23,5 +23,7 @@ f) O método de cálculo de compensação a conceder genericamente aos trabalhad
 5 - O empregador, na data em que procede à comunicação prevista no n.º 1 ou no número anterior, envia cópia da mesma ao serviço do ministério responsável pela área laboral com competência para o acompanhamento e fomento da contratação colectiva.
 
 6 - Constitui contra-ordenação grave o despedimento efectuado com violação do disposto nos n.os 1 a 4 e constitui contra-ordenação leve o efectuado com violação do disposto no n.º 5.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23/2012 - Diário da República n.º 121/2012, Série I de 2012-06-25](https://diariodarepublica.pt/dr/detalhe/lei/23-2012-178501), em vigor a partir de 2012-08-01
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 53/2011 - Diário da República n.º 198/2011, Série I de 2011-10-14](https://diariodarepublica.pt/dr/detalhe/lei/53-2011-668541), em vigor a partir de 2011-11-01

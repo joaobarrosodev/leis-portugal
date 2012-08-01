@@ -1,4 +1,4 @@
-###### Artigo 208.º — Banco de horas
+###### Artigo 208.º — Banco de horas por regulamentação coletiva
 
 1 - Por instrumento de regulamentação colectiva de trabalho, pode ser instituído um regime de banco de horas, em que a organização do tempo de trabalho obedeça ao disposto nos números seguintes.
 
@@ -8,10 +8,18 @@
 
 4 - O instrumento de regulamentação colectiva de trabalho deve regular:
 
-a) A compensação do trabalho prestado em acréscimo, que pode ser feita mediante redução equivalente do tempo de trabalho, pagamento em dinheiro ou ambas as modalidades;
+a) A compensação do trabalho prestado em acréscimo, que pode ser feita mediante, pelo menos, uma das seguintes modalidades:
+
+i) Redução equivalente do tempo de trabalho;
+
+ii) Aumento do período de férias;
+
+iii) Pagamento em dinheiro;
 
 b) A antecedência com que o empregador deve comunicar ao trabalhador a necessidade de prestação de trabalho;
 
 c) O período em que a redução do tempo de trabalho para compensar trabalho prestado em acréscimo deve ter lugar, por iniciativa do trabalhador ou, na sua falta, do empregador, bem como a antecedência com que qualquer deles deve informar o outro da utilização dessa redução.
 
 5 - Constitui contra-ordenação grave a prática de horário de trabalho em violação do disposto neste artigo.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23/2012 - Diário da República n.º 121/2012, Série I de 2012-06-25](https://diariodarepublica.pt/dr/detalhe/lei/23-2012-178501), em vigor a partir de 2012-08-01.

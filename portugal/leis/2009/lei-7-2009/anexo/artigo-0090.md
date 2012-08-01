@@ -22,6 +22,8 @@ d) Seis horas semanais para período igual ou superior a trinta e oito horas.
 
 7 - Ao trabalhador-estudante que preste trabalho em regime de adaptabilidade, banco de horas ou horário concentrado é assegurado um dia por mês de dispensa, sem perda de direitos, contando como prestação efectiva de trabalho.
 
-8 - O trabalhador-estudante que preste trabalho suplementar tem direito a descanso compensatório de igual número de horas.
+8 - O trabalhador estudante que preste trabalho suplementar tem direito a descanso compensatório com duração de metade do número de horas prestadas.
 
 9 - Constitui contra-ordenação grave a violação do disposto nos n.os 1 a 4 e 6 a 8.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23/2012 - Diário da República n.º 121/2012, Série I de 2012-06-25](https://diariodarepublica.pt/dr/detalhe/lei/23-2012-178501), em vigor a partir de 2012-08-01

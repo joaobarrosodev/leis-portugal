@@ -16,6 +16,8 @@ f) Valores expressos de retribuição base para todas as profissões e categoria
 
 g) Estimativa dos números de empregadores e de trabalhadores abrangidos pela convenção.
 
+h) Instrumento de regulamentação coletiva de trabalho negocial e respetiva data de publicação, para efeitos do n.º 5 do artigo 482.º
+
 2 - A convenção colectiva deve regular:
 
 a) As relações entre as entidades celebrantes, em particular quanto à verificação do cumprimento da convenção e a meios de resolução de conflitos colectivos decorrentes da sua aplicação ou revisão;
@@ -37,3 +39,5 @@ h) Os efeitos decorrentes da convenção em caso de caducidade, relativamente ao
 3 - A convenção colectiva deve prever a constituição e regular o funcionamento de comissão paritária com competência para interpretar e integrar as suas cláusulas.
 
 4 - A convenção colectiva pode prever que o trabalhador, para efeito da escolha prevista no artigo 497.º, pague um montante nela estabelecido às associações sindicais envolvidas, a título de comparticipação nos encargos da negociação.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23/2012 - Diário da República n.º 121/2012, Série I de 2012-06-25](https://diariodarepublica.pt/dr/detalhe/lei/23-2012-178501), em vigor a partir de 2012-08-01

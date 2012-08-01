@@ -4,8 +4,12 @@
 
 2 - A falta injustificada a um ou meio período normal de trabalho diário, imediatamente anterior ou posterior a dia ou meio dia de descanso ou a feriado, constitui infracção grave.
 
-3 - No caso de apresentação de trabalhador com atraso injustificado:
+3 - Na situação referida no número anterior, o período de ausência a considerar para efeitos da perda de retribuição prevista no n.º 1 abrange os dias ou meios-dias de descanso ou feriados imediatamente anteriores ou posteriores ao dia de falta.
+
+4 - No caso de apresentação de trabalhador com atraso injustificado:
 
 a) Sendo superior a sessenta minutos e para início do trabalho diário, o empregador pode não aceitar a prestação de trabalho durante todo o período normal de trabalho;
 
 b) Sendo superior a trinta minutos, o empregador pode não aceitar a prestação de trabalho durante essa parte do período normal de trabalho.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23/2012 - Diário da República n.º 121/2012, Série I de 2012-06-25](https://diariodarepublica.pt/dr/detalhe/lei/23-2012-178501), em vigor a partir de 2012-08-01

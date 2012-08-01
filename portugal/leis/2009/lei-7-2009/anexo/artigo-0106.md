@@ -28,10 +28,12 @@ j) O número da apólice de seguro de acidentes de trabalho e a identificação 
 
 l) O instrumento de regulamentação colectiva de trabalho aplicável, se houver.
 
-m) A identificação do fundo de compensação do trabalho a que o empregador está vinculado.
+m) A identificação do fundo de compensação do trabalho ou mecanismo equivalente, nos termos de legislação específica.
 
 4 - A informação sobre os elementos referidos nas alíneas f) a i) do número anterior pode ser substituída pela referência às disposições pertinentes da lei, do instrumento de regulamentação colectiva de trabalho aplicável ou do regulamento interno de empresa.
 
 5 - Constitui contra-ordenação grave a violação do disposto em qualquer alínea do n.º 3.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23/2012 - Diário da República n.º 121/2012, Série I de 2012-06-25](https://diariodarepublica.pt/dr/detalhe/lei/23-2012-178501), em vigor a partir de 2012-08-01
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 53/2011 - Diário da República n.º 198/2011, Série I de 2011-10-14](https://diariodarepublica.pt/dr/detalhe/lei/53-2011-668541), em vigor a partir de 2011-11-01

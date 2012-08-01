@@ -8,10 +8,12 @@ a) Não constituição de seguro de acidentes de trabalho de trabalhador tempor�
 
 b) Atraso por período superior a 30 dias no pagamento da retribuição devida a trabalhadores temporários.
 
-c) Não adesão a fundo de compensação do trabalho ou não cumprimento da respectiva obrigação de contribuição, nos casos legalmente exigíveis.
+c) Não adesão a fundo de compensação do trabalho ou a mecanismo equivalente ou não cumprimento da respetiva obrigação de contribuição, nos casos legalmente exigíveis.
 
 3 - A empresa de trabalho temporário, juntamente com a coima aplicável à contra-ordenação por celebração de contrato de utilização de trabalho temporário não sendo titular de licença, é ainda punível com ordem de encerramento do estabelecimento onde a actividade é exercida, até à regularização da situação.
 
 4 - A sanção acessória referida nos números anteriores é averbada no registo nacional das empresas de trabalho temporário, previsto em legislação específica.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23/2012 - Diário da República n.º 121/2012, Série I de 2012-06-25](https://diariodarepublica.pt/dr/detalhe/lei/23-2012-178501), em vigor a partir de 2012-08-01
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 53/2011 - Diário da República n.º 198/2011, Série I de 2011-10-14](https://diariodarepublica.pt/dr/detalhe/lei/53-2011-668541), em vigor a partir de 2011-11-01

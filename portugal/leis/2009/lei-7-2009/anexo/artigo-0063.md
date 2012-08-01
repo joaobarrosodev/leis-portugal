@@ -6,7 +6,7 @@
 
 3 - Para efeitos do número anterior, o empregador deve remeter cópia do processo à entidade competente na área da igualdade de oportunidade entre homens e mulheres:
 
-a) Depois das diligências probatórias referidas no n.º 2 do artigo 356.º, no despedimento por facto imputável ao trabalhador;
+a) Depois das diligências probatórias referidas no n.º 1 do artigo 356.º, no despedimento por facto imputável ao trabalhador;
 
 b) Depois da fase de informações e negociação prevista no artigo 361.º, no despedimento colectivo;
 
@@ -25,3 +25,5 @@ d) Depois das consultas referidas no artigo 377.º, no despedimento por inadapta
 8 - Se o despedimento for declarado ilícito, o empregador não se pode opor à reintegração do trabalhador nos termos do n.º 1 do artigo 392.º e o trabalhador tem direito, em alternativa à reintegração, a indemnização calculada nos termos do n.º 3 do referido artigo.
 
 9 - Constitui contra-ordenação grave a violação do disposto nos n.os 1 ou 6.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23/2012 - Diário da República n.º 121/2012, Série I de 2012-06-25](https://diariodarepublica.pt/dr/detalhe/lei/23-2012-178501), em vigor a partir de 2012-08-01

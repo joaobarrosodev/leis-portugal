@@ -18,4 +18,8 @@ e) O trabalho prestado nas condições previstas na alínea b) do n.º 1 do arti
 
 f) O trabalho prestado para compensação de períodos de ausência ao trabalho, efectuada por iniciativa do trabalhador, desde que uma e outra tenham o acordo do empregador.
 
+g) O trabalho prestado para compensar encerramento para férias previsto na alínea b) do n.º 2 do artigo 242.º, por decisão do empregador.
+
 4 - Na situação referida na alínea f) do n.º 3, o trabalho prestado para compensação não pode exceder os limites diários do n.º 1 do artigo 228.º
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23/2012 - Diário da República n.º 121/2012, Série I de 2012-06-25](https://diariodarepublica.pt/dr/detalhe/lei/23-2012-178501), em vigor a partir de 2012-08-01

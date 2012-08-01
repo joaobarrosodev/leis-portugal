@@ -9,3 +9,7 @@ a) Um ou mais períodos normais de trabalho, diários ou semanais, podendo dizer
 b) Diminuição do número de horas correspondente ao período normal de trabalho, diário ou semanal.
 
 3 - O regime de redução ou suspensão aplica-se aos casos em que essa medida seja determinada no âmbito de declaração de empresa em situação económica difícil ou, com as necessárias adaptações, em processo de recuperação de empresa.
+
+4 - A empresa que recorra ao regime de redução ou suspensão deve ter a sua situação contributiva regularizada perante a administração fiscal e a segurança social, nos termos da legislação aplicável, salvo quando se encontre numa das situações previstas no número anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23/2012 - Diário da República n.º 121/2012, Série I de 2012-06-25](https://diariodarepublica.pt/dr/detalhe/lei/23-2012-178501), em vigor a partir de 2012-08-01
