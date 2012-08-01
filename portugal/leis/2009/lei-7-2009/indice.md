@@ -264,6 +264,8 @@
 
 [Artigo 96.º — Procedimento para exercício de direitos de trabalhador-estudante](anexo/artigo-0096.md)
 
+[Artigo 96.º-A — Legislação complementar](anexo/artigo-0096-a.md)
+
 ##### Subsecção IX — O empregador e a empresa
 
 [Artigo 97.º — Poder de direcção](anexo/artigo-0097.md)
@@ -552,7 +554,11 @@
 
 [Artigo 207.º — Período de referência](anexo/artigo-0207.md)
 
-[Artigo 208.º — Banco de horas](anexo/artigo-0208.md)
+[Artigo 208.º — Banco de horas por regulamentação coletiva](anexo/artigo-0208.md)
+
+[Artigo 208.º-A — Banco de horas individual](anexo/artigo-0208-a.md)
+
+[Artigo 208.º-B — Banco de horas grupal](anexo/artigo-0208-b.md)
 
 [Artigo 209.º — Horário concentrado](anexo/artigo-0209.md)
 
@@ -570,7 +576,7 @@
 
 [Artigo 215.º — Mapa de horário de trabalho](anexo/artigo-0215.md)
 
-[Artigo 216.º — Afixação e envio de mapa de horário de trabalho](anexo/artigo-0216.md)
+[Artigo 216.º — Afixação do mapa de horário de trabalho](anexo/artigo-0216.md)
 
 [Artigo 217.º — Alteração de horário de trabalho](anexo/artigo-0217.md)
 
@@ -779,6 +785,8 @@
 ##### Divisão I — Situação de crise empresarial
 
 [Artigo 298.º — Redução ou suspensão em situação de crise empresarial](anexo/artigo-0298.md)
+
+[Artigo 298.º-A — Impedimento de redução ou suspensão](anexo/artigo-0298-a.md)
 
 [Artigo 299.º — Comunicações em caso de redução ou suspensão](anexo/artigo-0299.md)
 
