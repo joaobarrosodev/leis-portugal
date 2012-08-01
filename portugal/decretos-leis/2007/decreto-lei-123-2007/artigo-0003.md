@@ -1,3 +1,5 @@
 ###### Artigo 3.º — Cargos de direcção superior
 
-A DGPJ é dirigida por um director-geral, coadjuvado por três directores, cargos de direcção superior de 2.º grau.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 163/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/163-2012-179290), publicado em 2012-07-31.

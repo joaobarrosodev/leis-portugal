@@ -1,3 +1,5 @@
 ###### Artigo 1.º — Natureza
 
-A Direcção-Geral da Política de Justiça, abreviadamente designada por DGPJ, é um serviço central da administração directa do Estado, no âmbito do Ministério da Justiça, dotado de autonomia administrativa, que funciona na dependência do respectivo Ministro.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 163/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/163-2012-179290), publicado em 2012-07-31.

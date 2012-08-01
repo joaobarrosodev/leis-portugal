@@ -1,3 +1,5 @@
 ###### Artigo 10.º — Sucessão
 
-A DGPJ sucede nas atribuições do GRIEC e do GPLP.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 163/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/163-2012-179290), publicado em 2012-07-31.

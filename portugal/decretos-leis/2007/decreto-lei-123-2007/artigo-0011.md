@@ -1,7 +1,5 @@
 ###### Artigo 11.º — Critérios de selecção do pessoal
 
-São fixados os seguintes critérios gerais e abstractos de selecção do pessoal necessário à prossecução das atribuições fixadas no artigo 2.º:
+(Revogado.)
 
-a) O exercício de funções no Gabinete de Política Legislativa e Planeamento;
-
-b) O exercício de funções no Gabinete para as Relações Internacionais, Europeias e de Cooperação.
+> Revogado pelo/a [Decreto-Lei n.º 163/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/163-2012-179290), publicado em 2012-07-31.

@@ -1,3 +1,5 @@
 ###### Artigo 7.º — Despesas
 
-Constituem despesas da DGPJ as que resultem de encargos decorrentes da prossecução das atribuições que lhe estão cometidas.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 163/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/163-2012-179290), publicado em 2012-07-31.
