@@ -14,6 +14,8 @@
 
 [Artigo 6.º — Entrada em vigor](artigo-0006.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — ESTATUTO DA ORDEM DOS PSICÓLOGOS PORTUGUESES
 
 ### Capítulo I — Natureza, âmbito e missão
@@ -28,13 +30,13 @@
 
 [Artigo 5.º — Insígnia](anexo/artigo-0005.md)
 
-[Artigo 6.º — Territorialidade e competência](anexo/artigo-0006.md)
-
-[Artigo 7.º — Órgãos nacionais](anexo/artigo-0007.md)
-
 ### Capítulo II — Organização da Ordem
 
 #### Secção I — Disposições gerais
+
+[Artigo 6.º — Territorialidade e competência](anexo/artigo-0006.md)
+
+[Artigo 7.º — Órgãos nacionais](anexo/artigo-0007.md)
 
 [Artigo 8.º — Órgãos regionais](anexo/artigo-0008.md)
 
@@ -42,9 +44,9 @@
 
 [Artigo 10.º — Exercício de cargos](anexo/artigo-0010.md)
 
-[Artigo 11.º — Mesa eleitoral](anexo/artigo-0011.md)
-
 #### Secção II — Eleições
+
+[Artigo 11.º — Mesa eleitoral](anexo/artigo-0011.md)
 
 [Artigo 12.º — Candidaturas](anexo/artigo-0012.md)
 
@@ -74,9 +76,9 @@
 
 [Artigo 25.º — Demissão, renúncia e suspensão](anexo/artigo-0025.md)
 
-[Artigo 26.º — Assembleia de representantes](anexo/artigo-0026.md)
-
 #### Secção III — Órgãos nacionais
+
+[Artigo 26.º — Assembleia de representantes](anexo/artigo-0026.md)
 
 [Artigo 27.º — Competências da assembleia de representantes](anexo/artigo-0027.md)
 
@@ -112,37 +114,39 @@
 
 [Artigo 43.º — Competência](anexo/artigo-0043.md)
 
+#### Secção IV — Delegações regionais
+
 [Artigo 44.º — Órgãos regionais](anexo/artigo-0044.md)
 
 [Artigo 45.º — Competência](anexo/artigo-0045.md)
+
+#### Secção V — Colégios de especialidade profissionais
 
 [Artigo 46.º — Especialidades](anexo/artigo-0046.md)
 
 [Artigo 47.º — Comissão instaladora](anexo/artigo-0047.md)
 
-#### Secção IV — Delegações regionais
-
 [Artigo 48.º — Conselho de especialidade](anexo/artigo-0048.md)
 
 [Artigo 49.º — Competência](anexo/artigo-0049.md)
 
-[Artigo 50.º — Obrigatoriedade](anexo/artigo-0050.md)
-
 ### Capítulo III — Membros
+
+#### Secção I — Inscrição
+
+[Artigo 50.º — Obrigatoriedade](anexo/artigo-0050.md)
 
 [Artigo 51.º — Inscrição](anexo/artigo-0051.md)
 
 [Artigo 52.º — Estágios profissionais](anexo/artigo-0052.md)
-
-### Capítulo IV — Regime financeiro
-
-#### Secção I — Inscrição
 
 [Artigo 53.º — Cédula profissional](anexo/artigo-0053.md)
 
 [Artigo 54.º — Suspensão e cancelamento](anexo/artigo-0054.md)
 
 [Artigo 55.º — Não pagamento de quotas](anexo/artigo-0055.md)
+
+#### Secção II — Categorias
 
 [Artigo 56.º — Categorias de membros](anexo/artigo-0056.md)
 
@@ -154,9 +158,9 @@
 
 [Artigo 60.º — Membros beneméritos](anexo/artigo-0060.md)
 
-[Artigo 61.º — Direitos dos membros efectivos](anexo/artigo-0061.md)
+#### Secção III — Direitos e deveres dos membros
 
-#### Secção II — Categorias
+[Artigo 61.º — Direitos dos membros efectivos](anexo/artigo-0061.md)
 
 [Artigo 62.º — Deveres dos membros efectivos](anexo/artigo-0062.md)
 
@@ -164,11 +168,13 @@
 
 [Artigo 64.º — Direitos dos membros honorários](anexo/artigo-0064.md)
 
-#### Secção III — Direitos e deveres dos membros
+### Capítulo IV — Regime financeiro
 
 [Artigo 65.º — Receitas](anexo/artigo-0065.md)
 
 [Artigo 66.º — Despesas](anexo/artigo-0066.md)
+
+### Capítulo V — Regime disciplinar
 
 [Artigo 67.º — Princípio da responsabilidade](anexo/artigo-0067.md)
 
@@ -186,15 +192,15 @@
 
 [Artigo 74.º — Recursos](anexo/artigo-0074.md)
 
+### Capítulo VI — Deontologia profissional
+
 [Artigo 75.º — Princípios gerais](anexo/artigo-0075.md)
 
-[Artigo 76.º — Deveres gerais](anexo/artigo-0076.md)
+[Artigo 76 — Deveres gerais](anexo/artigo-0076.md)
 
 [Artigo 77.º — Código deontológico](anexo/artigo-0077.md)
 
-[Artigo 78.º — Incompatibilidades](anexo/artigo-0078.md)
-
-### Capítulo V — Regime disciplinar
+[Artigo 78 — Incompatibilidades](anexo/artigo-0078.md)
 
 [Artigo 79.º — Segredo profissional](anexo/artigo-0079.md)
 
@@ -202,14 +208,10 @@
 
 [Artigo 81.º — Deveres recíprocos entre psicólogos](anexo/artigo-0081.md)
 
-### Capítulo VI — Deontologia profissional
+### Capítulo VII — Disposições finais e transitórias
 
 [Artigo 82.º — Comissão instaladora](anexo/artigo-0082.md)
 
 [Artigo 83.º — Competência da comissão instaladora](anexo/artigo-0083.md)
 
 [Artigo 84.º — Dispensa de estágio profissional](anexo/artigo-0084.md)
-
-### Capítulo VII — Disposições finais e transitórias
-
-### Capítulo VIII — Balcão único e transparência da informação
