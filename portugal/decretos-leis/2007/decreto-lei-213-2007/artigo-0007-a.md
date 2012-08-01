@@ -44,4 +44,6 @@ q) Apoiar tecnicamente as unidades orgânicas locais na execução das medidas d
 
 6 - Aos delegados é aplicável o disposto no artigo 25.º da lei quadro dos institutos públicos, aprovada pela Lei n.º 3/2004, de 15 de Janeiro.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 143/2012 - Diário da República n.º 133/2012, Série I de 2012-07-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2012-179782), em vigor a partir de 2012-08-01
+
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 157/2009 - Diário da República n.º 132/2009, Série I de 2009-07-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2009-492396), em vigor a partir de 2009-07-11, produz efeitos a partir de 2007-06-01

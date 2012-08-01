@@ -15,3 +15,5 @@ a) Apreciar e emitir parecer sobre o plano anual de actividades da delegação r
 b) Apreciar e emitir parecer sobre orçamentos, relatórios e contas regionais;
 
 c) Acompanhar a actividade da delegação regional, emitindo parecer sobre a estrutura dos seus serviços e podendo formular propostas, sugestões ou recomendações, bem como pedidos de esclarecimento ao delegado regional.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 143/2012 - Diário da República n.º 133/2012, Série I de 2012-07-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2012-179782), em vigor a partir de 2012-08-01

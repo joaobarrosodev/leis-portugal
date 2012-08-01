@@ -35,3 +35,5 @@ d) Pronunciar-se sobre a definição da estrutura dos serviços, os projectos da
 e) Acompanhar a actividade do mercado social de emprego;
 
 f) Acompanhar a actividade do IEFP, I. P., podendo formular as propostas, sugestões ou recomendações que entenda convenientes, e pedir esclarecimentos ao conselho directivo e à comissão de fiscalização.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 143/2012 - Diário da República n.º 133/2012, Série I de 2012-07-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2012-179782), em vigor a partir de 2012-08-01
