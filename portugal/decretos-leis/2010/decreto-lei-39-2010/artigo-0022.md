@@ -6,4 +6,6 @@
 
 3 - É autorizada a contratação de terceiros para a prestação de serviços compreendidos no âmbito das atribuições da sociedade gestora de operações, devendo, para o efeito, ser contratadas entidades com aptidões técnicas e recursos humanos e operacionais apropriados.
 
-4 - A sociedade gestora de operações da rede de mobilidade eléctrica deve, com periodicidade anual, apresentar, por via electrónica, através do Portal da Empresa, à ERSE relatórios sobre a execução das actividades por si desenvolvidas.
+4 - A sociedade gestora de operações da rede de mobilidade elétrica deve, com periodicidade anual, apresentar, através do balcão único eletrónico dos serviços, à ERSE relatórios sobre a execução das atividades por si desenvolvidas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 170/2012 - Diário da República n.º 148/2012, Série I de 2012-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-2012-179069), em vigor a partir de 2012-08-02

@@ -124,7 +124,7 @@
 
 [Artigo 49.º — Princípio da simplificação administrativa](artigo-0049.md)
 
-[Artigo 50.º — Desmaterialização de actos e procedimentos](artigo-0050.md)
+[Artigo 50.º — Balcão único eletrónico dos serviços](artigo-0050.md)
 
 [Artigo 51.º — Constituição da sociedade gestora de operações da rede de mobilidade eléctrica](artigo-0051.md)
 

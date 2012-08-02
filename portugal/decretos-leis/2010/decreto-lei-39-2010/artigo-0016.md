@@ -18,7 +18,7 @@ g) Solicitar ao operador da rede de distribuição relevante que efectue a liga�
 
 h) Garantir, em conformidade com as normas aplicáveis e com as boas práticas industriais, a actualização, renovação e adaptação periódica dos componentes e sistemas de informação dos pontos de carregamento, em termos que assegurem a constante interoperabilidade entre as redes de distribuição de electricidade, os pontos de carregamento e as marcas e sistemas de carregamento de baterias de veículos eléctricos;
 
-i) Submeter à aprovação da DGEG, de cinco em cinco anos, por via electrónica, através do Portal da Empresa, os compromissos de expansão da rede de mobilidade eléctrica a realizar durante a vigência da respectiva licença;
+i) Submeter à aprovação da DGEG, anualmente, através do balcão único eletrónico dos serviços, os compromissos de expansão da rede de mobilidade elétrica a realizar, durante a vigência da respetiva licença, atribuída para o período transitório previsto no n.º 6 do artigo 5.º;
 
 j) Respeitar os compromissos de expansão da rede de mobilidade eléctrica previstos na alínea anterior e no n.º 2 do artigo anterior;
 
@@ -26,8 +26,10 @@ l) Permitir que qualquer comercializador de electricidade forneça energia eléc
 
 m) Facultar o acesso das entidades competentes, incluindo a sociedade gestora de operações e as associações inspectoras de instalações eléctricas previstas no Decreto-Lei n.º 272/92, de 3 de Dezembro, aos pontos de carregamento para efeito de verificação das condições técnicas e de segurança de funcionamento dos componentes de medição, comunicação e demais elementos que integrem as aludidas infra-estruturas;
 
-n) Remeter à DGEG, por via electrónica, através do Portal da Empresa, os comprovativos dos certificados de inspecção periódica relativos aos respectivos pontos de carregamento, nos termos previstos no artigo 19.º;
+n) Remeter à DGEG, através do balcão único eletrónico dos serviços, os comprovativos dos certificados de inspeção periódica relativos aos respetivos pontos de carregamento, nos termos previstos no artigo 19.º;
 
 o) Constituir e manter em vigor as apólices de seguro previstas no artigo 33.º;
 
 p) Respeitar as disposições legais e regulamentares aplicáveis ao exercício da sua actividade.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 170/2012 - Diário da República n.º 148/2012, Série I de 2012-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-2012-179069), em vigor a partir de 2012-08-02
