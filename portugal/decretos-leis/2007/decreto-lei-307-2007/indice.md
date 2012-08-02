@@ -40,9 +40,11 @@
 
 [Artigo 17.º — Propriedade, exploração ou gestão indirectas](artigo-0017.md)
 
-[Artigo 18.º — Venda, trespasse, arrendamento e cessão de exploração](artigo-0018.md)
+[Artigo 18.º — Trespasse, cessão de exploração, sucessão mortis causa e outras situações transitórias](artigo-0018.md)
 
 [Artigo 19.º — Sociedades e participações sociais](artigo-0019.md)
+
+[Artigo 19.º-A — Registo](artigo-0019-a.md)
 
 ### Capítulo III — Direcção técnica
 
@@ -80,9 +82,9 @@
 
 [Artigo 33.º — Venda ao público](artigo-0033.md)
 
-[Artigo 34.º — Conservação e prazo de validade](artigo-0034.md)
+[Artigo 34.º — Aquisição e conservação](artigo-0034.md)
 
-[Artigo 35.º — Medicamentos esgotados](artigo-0035.md)
+[Artigo 35.º — Abastecimento de medicamentos](artigo-0035.md)
 
 [Artigo 36.º — Serviços farmacêuticos](artigo-0036.md)
 
@@ -112,9 +114,11 @@
 
 [Artigo 46.º — Agentes](artigo-0046.md)
 
-[Artigo 47.º — Contra-ordenações graves](artigo-0047.md)
+[Artigo 47.º — Contraordenações leves](artigo-0047.md)
 
-[Artigo 48.º — Contra-ordenações muito graves](artigo-0048.md)
+[Artigo 47.º-A — Contraordenações graves](artigo-0047-a.md)
+
+[Artigo 48.º — Contraordenações muito graves](artigo-0048.md)
 
 [Artigo 49.º — Sanções acessórias](artigo-0049.md)
 
@@ -138,9 +142,13 @@
 
 [Artigo 57.º — Regulamentação](artigo-0057.md)
 
+[Artigo 57.º-A — Regime excecional de funcionamento](artigo-0057-a.md)
+
 [Artigo 58.º — Entidades do sector social da economia](artigo-0058.md)
 
 [Artigo 59.º — Sítio na Internet](artigo-0059.md)
+
+[Artigo 59.º-A — Farmácias do sector social da economia](artigo-0059-a.md)
 
 [Artigo 60.º — Revogação](artigo-0060.md)
 

@@ -1,11 +1,13 @@
 ###### Artigo 44.º — Postos farmacêuticos móveis
 
-1 - Cada farmácia pode deter dois postos farmacêuticos móveis.
+1 - Cada farmácia pode deter quatro postos farmacêuticos móveis.
 
-2 - A abertura de postos farmacêuticos móveis depende de autorização do INFARMED.
+2 - A abertura de postos farmacêuticos móveis depende de autorização do INFARMED, precedida de concurso.
 
-3 - Os postos farmacêuticos móveis são objecto de averbamento no alvará da farmácia a que respeitam.
+3 - Os postos farmacêuticos móveis são objeto de averbamento no alvará da farmácia a que respeitam e dela fazem parte integrante para todos os efeitos, designadamente sancionatórios, do presente decreto-lei.
 
 4 - O INFARMED define, em relação a cada posto farmacêutico móvel, a respectiva área geográfica de actuação.
 
-5 - Os requisitos de funcionamento dos postos farmacêuticos móveis são definidos pelo INFARMED, através de regulamento a publicar no Diário da República.
+5 - O regime do concurso e os requisitos de funcionamento dos postos farmacêuticos móveis são definidos por regulamento do INFARMED, publicado no Diário da República.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 171/2012 - Diário da República n.º 148/2012, Série I de 2012-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/171-2012-179072), em vigor a partir de 2012-08-02

@@ -1,6 +1,6 @@
 ###### Artigo 21.º — Deveres do director técnico
 
-1 - Compete, em especial, ao director técnico:
+1 - Compete, em especial, ao diretor técnico:
 
 a) Assumir a responsabilidade pelos actos farmacêuticos praticados na farmácia;
 
@@ -10,7 +10,7 @@ c) Promover o uso racional do medicamento;
 
 d) Assegurar que os medicamentos sujeitos a receita médica só são dispensados aos utentes que a não apresentem em casos de força maior, devidamente justificados;
 
-e) Manter os medicamentos e demais produtos fornecidos em bom estado de conservação;
+e) Garantir que os medicamentos e demais produtos são fornecidos em bom estado de conservação;
 
 f) Garantir que a farmácia se encontra em condições de adequada higiene e segurança;
 
@@ -23,3 +23,5 @@ i) Verificar o cumprimento das regras deontológicas da actividade farmacêutica
 j) Assegurar o cumprimento dos princípios e deveres previstos neste diploma e na demais legislação reguladora da actividade farmacêutica.
 
 2 - O director técnico pode ser coadjuvado por farmacêuticos e por pessoal devidamente habilitado, sob a sua direcção e responsabilidade.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 171/2012 - Diário da República n.º 148/2012, Série I de 2012-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/171-2012-179072), em vigor a partir de 2012-08-02

@@ -2,4 +2,8 @@
 
 1 - Sem prejuízo do disposto no artigo anterior, a farmácia que seja voluntariamente encerrada depois de funcionar pelo período mínimo de um ano pode reabrir, sem mais formalidades, no prazo de um ano, a contar da data do encerramento, desde que tal facto seja comunicado ao INFARMED, com a antecedência de 30 dias.
 
-2 - Cessa o direito a reabrir a farmácia 60 dias após a notificação da proprietária para o fazer, com a cominação de este direito caducar pela abertura de novo concurso público e da consequente cessação do seu alvará.
+2 - Cessa o direito a reabrir a farmácia 60 dias após a notificação da proprietária para o fazer, com a cominação de este direito caducar pela abertura de novo concurso público e da consequente cassação do seu alvará, sem prejuízo de responsabilidade contraordenacional.
+
+3 - Cessa igualmente o direito de reabrir a farmácia e é cassado o alvará, se o encerramento voluntário não tiver sido previamente comunicado, nos termos do artigo 39.º ou se tiver durado por mais de um ano.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 171/2012 - Diário da República n.º 148/2012, Série I de 2012-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/171-2012-179072), em vigor a partir de 2012-08-02
