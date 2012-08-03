@@ -15,3 +15,5 @@ d) Listas de abono de família enviadas pelos centros regionais de segurança so
 a) Quanto à primeira matrícula no ensino básico, aos centros de área educativa das direcções regionais de educação;
 
 b) Quanto às renovações de matrícula, aos órgãos de gestão das respectivas escolas.
+
+> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 176/2012 - Diário da República n.º 149/2012, Série I de 2012-08-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/176-2012-179057), em vigor a partir de 2012-08-03

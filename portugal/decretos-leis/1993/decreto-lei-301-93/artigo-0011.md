@@ -7,3 +7,5 @@
 3 - Quando se mostre conveniente, é ainda enviada comunicação aos serviços com competência para o acompanhamento de crianças e jovens em risco e de assistência e segurança social.
 
 4 - Depois de efectuada a diligência referida no n.º 1, e subsistindo a falta de matrícula, o encarregado de educação é notificado, por escrito, no sentido de proceder à matrícula no prazo de oito dias.
+
+> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 176/2012 - Diário da República n.º 149/2012, Série I de 2012-08-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/176-2012-179057), em vigor a partir de 2012-08-03
