@@ -16,7 +16,7 @@ d) Tintas para remates e painéis interiores ou exteriores de madeira, metal ou 
 
 e) Vernizes e lasures para remates interiores ou exteriores: produtos de revestimento que formam uma película transparente ou semiopaca, para aplicação em remates de madeira, metal ou plástico com fins decorativos e protectores. Nesta subcategoria estão incluídas as lasures opacas: produtos de revestimento que formam uma película opaca, para decoração e protecção da madeira contra a intempérie, conforme definido na norma EN 927-1, na categoria semiestável;
 
-f) Lasures com poder de enchimento mínimo: lasures que, de acordo com a norma EN 927-1:1996, formam uma película de espessura média inferior a 5 (mi)m quando ensaiadas pelo método 5 A da norma ISO 2808:1997;
+f) Lasures com poder de enchimento mínimo: lasures que, de acordo com a norma EN 927-1:1996, formam uma película de espessura média inferior a 5 mm quando ensaiadas pelo método 5 A da norma ISO 2808:1997;
 
 g) Primários: produtos de revestimento com propriedades selantes e ou isolantes para utilização em madeira ou paredes e tectos;
 
@@ -57,5 +57,3 @@ i) Base: um produto de revestimento pigmentado destinado a conferir a cor ou o e
 ii) Verniz de acabamento: um produto de revestimento transparente destinado a conferir o brilho final e as propriedades de resistência do esquema de pintura;
 
 e) Acabamentos especiais: produtos de revestimento para aplicação como acabamentos com propriedades especiais, como efeito metalizado ou nacarado à primeira demão, capa de alto desempenho de cor homogénea ou transparente (por exemplo, vernizes de acabamento anti-riscos fluorados), base reflectora, acabamento texturado (por exemplo, martelado), revestimento antiderrapante, selante para a parte inferior das carroçarias, revestimento antigravilha, acabamento interior; e aerossóis.
-
-> Retificado pelo/a [Declaração de Rectificação n.º 75/2006 - Diário da República n.º 212/2006, Série I de 2006-11-03](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/75-2006-546203), produz efeitos a partir de 2006-09-11
