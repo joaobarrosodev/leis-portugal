@@ -59,3 +59,5 @@ g) Assegurar a salvaguarda, conservação e restauro dos bens culturais móveis 
 h) Emitir parecer sobre planos, projectos, trabalhos e intervenções de conservação e restauro de bens culturais promovidos por entidades públicas ou privadas;
 
 i) Colaborar na realização de projectos e acções de sensibilização pública no domínio da preservação e conservação do património cultural móvel e integrado.
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 227/2012 - Diário da República n.º 150/2012, Série I de 2012-08-03](https://diariodarepublica.pt/dr/detalhe/portaria/227-2012-179038), em vigor a partir de 2012-08-04
