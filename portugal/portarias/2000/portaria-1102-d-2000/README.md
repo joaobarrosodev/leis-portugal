@@ -21,3 +21,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-05-03 | Portaria n.º 447/2009 |
 | 2009-07-26 | Portaria n.º 774/2009 |
 | 2010-10-15 | Portaria n.º 1054/2010 |
+| 2012-08-04 | Portaria n.º 230/2012 |
