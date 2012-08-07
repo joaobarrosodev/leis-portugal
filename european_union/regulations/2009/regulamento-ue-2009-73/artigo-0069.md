@@ -1,8 +1,6 @@
 ###### Artigo 69.º — Disposições financeiras relativas ao apoio específico
 
-1. Até 1 de Agosto de 2009, 1 de Agosto de 2010 ou 1 de Agosto de 2011, os Estados-Membros podem decidir utilizar, a partir do ano seguinte a essa decisão, até 10 % dos seus limites máximos nacionais referidos no artigo 40.º ou, no caso de Malta, um montante de 2 000 000 EUR, para o apoio específico previsto no n.º 1 do artigo 68.º.
-
-O prazo de 1 de Agosto de 2009 referido no parágrafo anterior é substituído por 1 de Janeiro de 2010 para os novos Estados-Membros que decidam conceder, a partir de 2010, o apoio previsto na alínea b) do n.º 1 do artigo 68.º do presente regulamento a favor dos agricultores do sector do leite e dos produtos lácteos, desde que, em derrogação ao artigo 69.º, n.º 6, do presente regulamento, esse apoio seja financiado utilizando apenas os montantes da reserva nacional.
+1. Até 1 de agosto de 2009, 1 de agosto de 2010, 1 de agosto de 2011, ou até 1 de setembro de 2012, os Estados-Membros podem decidir utilizar, a partir do ano seguinte a essa decisão, até 10 % dos seus limites máximos nacionais referidos no artigo 40.º ou, no caso de Malta, um montante de 2 000 000 EUR, para o apoio específico previsto no artigo 68.º, n.º 1.
 
 2. Os Estados-Membros podem aplicar a retenção de 10 % numa base sectorial, retendo até 10 % da componente dos seus limites máximos nacionais referidos no artigo 41.º do Regulamento (CE) n.º 1782/2003 correspondente a qualquer sector mencionado no Anexo VI desse regulamento. Os fundos retidos só podem ser utilizados para a aplicação do apoio referido no n.º 1 do artigo 68.º do presente regulamento nos sectores abrangidos pela retenção.
 
