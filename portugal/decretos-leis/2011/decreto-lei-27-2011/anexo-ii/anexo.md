@@ -1,47 +1,53 @@
-## Anexo II — (a que se refere o capítulo IV)
+## Anexo II — (a que se refere o capítulo iv)
 
 Subsistemas
 
-1 - Lista de subsistemas. - Para efeitos do disposto no presente decreto-lei, o sistema que constitui o sistema ferroviário subdivide-se nos seguintes subsistemas, que correspondem:
+1 - Lista de subsistemas. - O sistema ferroviário pode subdividir-se nos seguintes subsistemas:
 
-a) Quer a domínios de carácter estrutural:
+a) De natureza estrutural:
 
-i) Infra-estrutura;
+i) Infraestrutura;
 
 ii) Energia;
 
-iii) Controlo-comando e sinalização;
+iii) Controlo-comando de via;
 
-iv) Material circulante;
+iv) Controlo-comando e sinalização de bordo;
 
-b) Quer a domínios de carácter funcional:
+v) Material circulante;
+
+b) De natureza funcional:
 
 i) Exploração e gestão do tráfego;
 
 ii) Manutenção;
 
-iii) Instrumentos telemáticos ao serviço dos passageiros e do transporte de mercadorias.
+iii) Aplicações telemáticas para serviços de passageiros e de mercadorias.
 
-2 - Descrição dos subsistemas. - Para cada um dos subsistemas ou parte de subsistema, a lista dos elementos e aspectos ligados à interoperabilidade é proposta pela Agência Ferroviária Europeia aquando da elaboração do projecto de ETI relevante.
+2 - Descrição dos subsistemas. - Para cada subsistema ou parte de um subsistema, a lista dos componentes e dos aspetos ligados à interoperabilidade é proposta pela Agência aquando da elaboração do projeto de ETI pertinente.
 
-Sem prejuízo da determinação desses aspectos ou dos componentes de interoperabilidade, nem da ordem em que os subsistemas estarão sujeitos às ETI, os subsistemas compreendem, designadamente:
+Sem prejuízo da determinação desses aspetos e dos componentes, bem como da ordem em que serão objeto de ETI, os subsistemas compreendem:
 
-2.1 - Infra-estrutura. - A via, os aparelhos de via, as estruturas de engenharia (pontes, túneis, etc.), as infra-estruturas associadas existentes nas estações (cais, zonas de acesso, incluindo as necessidades das pessoas com mobilidade reduzida, etc.) e os equipamentos de segurança e de protecção.
+2.1 - Infraestrutura. - A via, os aparelhos de mudança de via, as obras de arte (pontes, túneis, etc.), as infraestruturas conexas das estações (plataformas, zonas de acesso, incluindo os meios destinados às pessoas com mobilidade reduzida, etc.) e os equipamentos de segurança e de proteção.
 
-2.2 - Energia. - O sistema de electrificação, incluindo o equipamento aéreo e a parte embarcada do equipamento de medida do consumo de electricidade.
+2.2 - Energia. - O sistema de eletrificação, incluindo as catenárias e o equipamento de via do sistema de medição do consumo de eletricidade.
 
-2.3 - Controlo-comando e sinalização. - Todos os equipamentos necessários para garantir a segurança e para o comando e controlo da circulação dos comboios autorizados a circular na rede.
+2.3 - Controlo-comando e sinalização da via. - Todos os equipamentos de via necessários para garantir a segurança e para o comando e controlo da circulação dos comboios autorizados a circular na rede.
 
-2.4 - Exploração e gestão do tráfego. - Os procedimentos e equipamentos associados que permitem assegurar uma exploração coerente dos diferentes subsistemas estruturais, quer em situações de funcionamento normal quer em situações de funcionamento degradado, incluindo, nomeadamente, a formação e condução dos comboios, a planificação e a gestão do tráfego.
+2.4 - Controlo-comando e sinalização a bordo. - Todos os equipamentos de bordo necessários para garantir a segurança e para o comando e controlo da circulação dos comboios autorizados a circular na rede.
 
-O conjunto das qualificações profissionais exigíveis para a realização de serviços transfronteiriços.
+2.5 - Exploração e gestão do tráfego. - Os procedimentos e os equipamentos conexos que permitem a exploração coerente dos diferentes subsistemas estruturais, quer em funcionamento normal quer em funcionamento degradado, incluindo, nomeadamente, a formação e a condução dos comboios e a planificação e gestão do tráfego.
 
-2.5 - Instrumentos telemáticos. - Este subsistema contém duas partes:
+As qualificações profissionais exigíveis para a prestação de serviços transfronteiriços.
 
-a) Os instrumentos ao serviço dos passageiros, que incluem os sistemas de informação dos passageiros antes e durante a viagem, sistemas de reserva e de pagamento, gestão das bagagens, gestão das correspondências entre comboios e com outros modos de transporte;
+2.6 - Aplicações telemáticas. - Este subsistema compreende dois elementos:
 
-b) Os instrumentos ao serviço do transporte de mercadorias, que incluem os sistemas de informação (acompanhamento em tempo real das mercadorias e dos comboios), sistemas de triagem e de afectação, sistemas de reserva, pagamento e facturação, gestão das correspondências com outros modos de transporte, produção de documentos electrónicos de acompanhamento.
+a) As aplicações para os serviços de passageiros, designadamente os sistemas de informação dos passageiros antes e durante a viagem, os sistemas de reserva e de pagamento, a gestão das bagagens e a gestão das correspondências ferroviárias e com outros modos de transporte;
 
-2.6 - Material circulante. - A estrutura, sistema de comando e controlo de todos os equipamentos do comboio, dispositivos de captação da energia, equipamentos de tracção e de transformação da energia, de travagem, acoplamento, órgãos de rolamento (bogies, rodados, etc.) e a suspensão, as portas, as interfaces homem/máquina (maquinista, pessoal de bordo, passageiros, incluindo as necessidades das pessoas com mobilidade reduzida), dispositivos de segurança passivos ou activos e dispositivos necessários à saúde dos passageiros e do pessoal de bordo.
+b) As aplicações para os serviços de mercadorias, designadamente os sistemas de informação (acompanhamento em tempo real das mercadorias e dos comboios), os sistemas de triagem e de afetação, os sistemas de reserva, pagamento e faturação, a gestão das correspondências com outros modos de transporte e a produção de documentos eletrónicos de acompanhamento.
 
-2.7 - Manutenção. - Os procedimentos, equipamentos associados, instalações logísticas de manutenção, reservas que permitem garantir as operações de manutenção correctiva e preventiva de carácter obrigatório previstas para assegurar a interoperabilidade do sistema ferroviário e os desempenhos necessários.
+2.7 - Material circulante. - A estrutura, o sistema de comando e controlo de todos os equipamentos do comboio, os dispositivos de captação de corrente elétrica, os órgãos de tração, o equipamento de transformação da energia, o equipamento de bordo de medição do consumo de eletricidade, o sistema de frenagem, os órgãos de acoplamento, os órgãos de rolamento (bogies, rodados, etc.) e suspensão, as portas, as interfaces homem/máquina (maquinista, pessoal de bordo e passageiros, pessoas com mobilidade reduzida), os dispositivos de segurança passivos e ativos, os dispositivos necessários à proteção da saúde dos passageiros e do pessoal de bordo.
+
+2.8 - Manutenção. - Os procedimentos e os equipamentos conexos, as instalações logísticas de manutenção e as reservas para as manutenções corretiva e preventiva necessárias para assegurar a interoperabilidade do sistema ferroviário e os desempenhos exigidos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 182/2012 - Diário da República n.º 151/2012, Série I de 2012-08-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/182-2012-178994), em vigor a partir de 2012-08-07

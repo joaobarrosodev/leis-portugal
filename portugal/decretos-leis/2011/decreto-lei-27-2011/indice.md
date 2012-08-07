@@ -106,15 +106,17 @@
 
 [Artigo 43.º — Norma revogatória](artigo-0043.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se refere o capítulo I)](anexo-i/anexo.md)
 
-[Anexo II — (a que se refere o capítulo IV)](anexo-ii/anexo.md)
+[Anexo II — (a que se refere o capítulo iv)](anexo-ii/anexo.md)
 
 [Anexo III — (a que se refere o artigo 4.º)](anexo-iii/anexo.md)
 
 [Anexo IV — (a que se refere o artigo 11.º)](anexo-iv/anexo.md)
 
-[Anexo V — (a que se refere o artigo 14.º)](anexo-v/anexo.md)
+[Anexo V — (a que se refere o artigo 11.º)](anexo-v/anexo.md)
 
 [Anexo VI — (a que se refere o artigo 16.º)](anexo-vi/anexo.md)
 
