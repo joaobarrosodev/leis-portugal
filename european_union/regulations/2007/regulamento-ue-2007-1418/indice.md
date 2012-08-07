@@ -14,6 +14,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/6ddfd9ca-53a8-4a3f-bee1-a61633933122.0018.03/DOC_1#src.E0001)) JO L 190 de 12.7.2006, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/7fcd996b-ae71-41ec-b1fe-452e65da6118.0018.03/DOC_1#src.E0001)) JO L 190 de 12.7.2006, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/6ddfd9ca-53a8-4a3f-bee1-a61633933122.0018.03/DOC_1#src.E0002)) JO L 179 de 7.7.2007, p. 6.
+> ([^2^](http://publications.europa.eu/resource/cellar/7fcd996b-ae71-41ec-b1fe-452e65da6118.0018.03/DOC_1#src.E0002)) JO L 179 de 7.7.2007, p. 6.
