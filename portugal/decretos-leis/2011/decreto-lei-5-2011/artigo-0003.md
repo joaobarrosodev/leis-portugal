@@ -6,8 +6,10 @@
 
 a) Estejam em funcionamento no momento de entrada em vigor do presente decreto-lei;
 
-b) Entrem em exploração até 31 de Dezembro de 2013; ou
+b) Entrem em exploração até 31 de dezembro de 2016; ou
 
-c) Entrem em exploração até 31 de Dezembro de 2014, quando o estabelecimento da central dependa de prévia avaliação de impacte ambiental ou avaliação de incidências ambientais, nos termos da legislação aplicável.
+c) Entrem em exploração até 31 de dezembro de 2017, quando o estabelecimento da central dependa de prévia avaliação de impacte ambiental ou avaliação de incidências ambientais, nos termos da legislação aplicável.
 
 3 - Às centrais dedicadas de biomassa referidas na alínea a) do número anterior o coeficiente previsto no n.º 1 aplica-se a partir de 1 de Janeiro de 2013.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 179/2012 - Diário da República n.º 150/2012, Série I de 2012-08-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/179-2012-179030), em vigor a partir de 2012-08-08
