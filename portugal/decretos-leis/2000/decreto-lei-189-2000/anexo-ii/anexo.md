@@ -8,6 +8,8 @@ Lista A
 
 2 - Reagentes e produtos reagentes, incluindo os respectivos materiais de controlo e de calibração, para detecção, confirmação e quantificação, em amostras humanas, de marcadores da infecção por HIV (HIV 1 e 2), HTLV I e II, e hepatite B, C e D.
 
+3 - Testes à variante da doença de Creuzfeldt-Jakob (vDCJ) para rastreio sanguíneo, diagnóstico e confirmação.
+
 Lista B
 
 1 - Reagentes e produtos reagentes, incluindo os respectivos materiais de controlo e de calibração, para determinação dos grupos sanguíneos anti-Duffy e anti-Kidd.
@@ -27,3 +29,5 @@ Lista B
 8 - Reagentes e produtos reagentes, incluindo os respectivos materiais de controlo e de calibração, bem como o suporte lógico, especificamente destinados à avaliação do risco da trissomia 21.
 
 9 - O seguinte dispositivo para autodiagnóstico, incluindo os respectivos materiais de controlo e de calibração: dispositivo para medição da glucose no sangue.
+
+> Alterado pelo/a Anexo I do/a [Decreto-Lei n.º 185/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-2012-175286), em vigor a partir de 2012-08-10
