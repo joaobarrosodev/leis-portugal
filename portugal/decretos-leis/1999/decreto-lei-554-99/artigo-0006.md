@@ -10,4 +10,6 @@
 
 5 - Sempre que um veículo aprovado em inspecção periódica deva ficar sujeito a periodicidade diferente da anterior, em consequência da alteração das suas características técnicas, fica sem efeito a ficha de inspecção anteriormente emitida, devendo o veículo ser submetido à inspecção periódica de acordo com a nova periodicidade prevista no anexo i ao presente diploma.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 144/2012 - Diário da República n.º 133/2012, Série I de 2012-07-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2012-179784), em vigor a partir de 2012-08-10
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 136/2008 - Diário da República n.º 139/2008, Série I de 2008-07-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2008-456781), em vigor a partir de 2008-08-20

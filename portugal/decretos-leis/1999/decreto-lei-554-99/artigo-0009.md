@@ -18,6 +18,8 @@ Tipo 3 - deficiência muito grave que implica a paralisação do veículo ou per
 
 4 - Na classificação das deficiências observadas, os inspectores devem actuar de acordo com os procedimentos ou instruções técnicas aprovados nos termos da alínea d) do n.º 4 do artigo 5.º
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 144/2012 - Diário da República n.º 133/2012, Série I de 2012-07-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2012-179784), em vigor a partir de 2012-08-10
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 109/2004 - Diário da República n.º 111/2004, Série I-A de 2004-05-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-2004-264287), em vigor a partir de 2004-05-17
 
 > Retificado pelo/a [Declaração de Rectificação n.º 5-C/2000 - Diário da República n.º 50/2000, 2º Suplemento, Série I-A de 2000-02-29](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/5-c-2000-462383), produz efeitos a partir de 1999-12-17

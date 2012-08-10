@@ -130,6 +130,8 @@ Se não for possível estabelecer a correspondência com o quadro II do anexo n.
 
 > Nota: [Declaração de Rectificação n.º 5-C/2000 - Diário da República n.º 50/2000, 2º Suplemento, Série I-A de 2000-02-29](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/5-c-2000-462383) No n.º 1.4.2, «Eficiência», onde se lê «uma alteração de travagem» deve ler-se «uma relação de travagem».
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 144/2012 - Diário da República n.º 133/2012, Série I de 2012-07-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2012-179784), em vigor a partir de 2012-08-10
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 46/2010 - Diário da República n.º 174/2010, Série I de 2010-09-07](https://diariodarepublica.pt/dr/detalhe/lei/46-2010-344242), em vigor a partir de 2010-09-08
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 112/2009 - Diário da República n.º 95/2009, Série I de 2009-05-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2009-608684), em vigor a partir de 2009-05-19

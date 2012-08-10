@@ -46,4 +46,6 @@ Motores diesel sobrealimentados = 3,0 m(elevado a -1);
 
 > Nota: [Declaração de Rectificação n.º 5-C/2000 - Diário da República n.º 50/2000, 2º Suplemento, Série I-A de 2000-02-29](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/5-c-2000-462383) Na alínea d), n.º 5, onde se lê «no n.º 3) da alínea b), acima.» deve ler-se «no n.º 4) da alínea b), acima.».
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 144/2012 - Diário da República n.º 133/2012, Série I de 2012-07-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2012-179784), em vigor a partir de 2012-08-10
+
 > Retificado pelo/a [Declaração de Rectificação n.º 5-C/2000 - Diário da República n.º 50/2000, 2º Suplemento, Série I-A de 2000-02-29](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/5-c-2000-462383), produz efeitos a partir de 2000-11-01
