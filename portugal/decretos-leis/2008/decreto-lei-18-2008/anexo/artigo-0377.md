@@ -4,8 +4,12 @@
 
 2 - A execução de trabalhos de suprimento de erros e omissões pode dar lugar à prorrogação do prazo de execução da obra, nos termos do disposto no artigo 374.º, quando se trate de:
 
-a) Erros e omissões detectados pelos concorrentes na fase de formação do contrato mas que não tenham sido aceites pelo dono da obra;
+a) Erros e omissões detetados pelos interessados na fase de formação do contrato, mas que não tenham sido aceites pelo dono da obra;
 
-b) Erros e omissões que, ainda que actuando com a diligência objectivamente exigível em face das circunstâncias concretas, não pudessem ter sido detectados na fase de formação do contrato, de acordo com o disposto nos n.os 1 e 2 do artigo 61.º;
+b) Erros e omissões que, ainda que atuando com a diligência objetivamente exigível em face das circunstâncias concretas, não pudessem ter sido detetados na fase de formação do contrato, de acordo com o disposto no n.º 2 do artigo 61.º;
 
 c) Erros e omissões que tenham sido oportunamente detectados na fase de execução do contrato, de acordo com o previsto no n.º 4 do artigo seguinte.
+
+d) Erros e omissões referidos na alínea b) do n.º 1 do artigo 61.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 149/2012 - Diário da República n.º 134/2012, Série I de 2012-07-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/149-2012-179776), em vigor a partir de 2012-08-11

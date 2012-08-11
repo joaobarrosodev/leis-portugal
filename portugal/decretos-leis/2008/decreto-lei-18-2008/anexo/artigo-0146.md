@@ -22,7 +22,7 @@ h) Que sejam apresentadas como variantes quando seja proposta a exclusão da res
 
 i) Que violem o disposto no n.º 7 do artigo 59.º;
 
-j) Que, identificando erros ou omissões das peças do procedimento, não cumpram o disposto no n.º 7 do artigo 61.º;
+j) (Revogada.)
 
 l) Que não observem as formalidades do modo de apresentação das propostas fixadas nos termos do disposto no artigo 62.º;
 
@@ -37,3 +37,5 @@ o) Cuja análise revele alguma das situações previstas no n.º 2 do artigo 70.
 4 - Do relatório preliminar deve ainda constar referência aos esclarecimentos prestados pelos concorrentes nos termos do disposto no artigo 72.º
 
 5 - Quando, nos termos do disposto na secção seguinte, seja adoptada uma fase de negociação aberta a todos os concorrentes cujas propostas não sejam excluídas, o júri não deve aplicar o critério de adjudicação nem propor a ordenação das propostas no relatório preliminar para efeitos do disposto no n.º 1.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 149/2012 - Diário da República n.º 134/2012, Série I de 2012-07-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/149-2012-179776), em vigor a partir de 2012-08-11

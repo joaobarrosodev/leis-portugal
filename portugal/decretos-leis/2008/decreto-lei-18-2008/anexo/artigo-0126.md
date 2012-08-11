@@ -7,3 +7,5 @@
 3 - No caso de se tratar de ajuste directo para a formação de um contrato de empreitada de obras públicas, o adjudicatário deve apresentar o documento de habilitação previsto na segunda parte do n.º 2 ou na alínea a) do n.º 5 do artigo 81.º, consoante o caso.
 
 4 - Juntamente com a decisão de adjudicação, o órgão competente para a decisão de contratar deve fixar um prazo razoável para o adjudicatário apresentar qualquer dos documentos de habilitação referidos nos números anteriores, sendo aplicável, com as necessárias adaptações, o disposto no artigo 86.º
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 149/2012 - Diário da República n.º 134/2012, Série I de 2012-07-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/149-2012-179776), em vigor a partir de 2012-08-11

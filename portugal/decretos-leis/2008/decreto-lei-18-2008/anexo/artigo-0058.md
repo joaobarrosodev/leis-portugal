@@ -6,6 +6,8 @@
 
 3 - Os documentos referidos no n.º 3 do artigo anterior podem ser redigidos em língua estrangeira, salvo se o programa do procedimento dispuser diferentemente.
 
-4 - Na celebração de contratos de empreitada de obras públicas, de locação ou aquisição de bens móveis e de aquisição de serviços pelas entidades mencionadas no n.º 3 do artigo 5.º, pode o programa do procedimento concursal permitir que os documentos que constituem a proposta e os documentos de habilitação a entregar sejam redigidos em língua estrangeira, indicando quais os idiomas admitidos.
+4 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 149/2012 - Diário da República n.º 134/2012, Série I de 2012-07-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/149-2012-179776), em vigor a partir de 2012-08-11
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 278/2009 - Diário da República n.º 192/2009, Série I de 2009-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/278-2009-491176), em vigor a partir de 2009-10-07

@@ -12,7 +12,7 @@ d) Não tenham a sua situação regularizada relativamente a contribuições par
 
 e) Não tenham a sua situação regularizada relativamente a impostos devidos em Portugal ou, se for o caso, no Estado de que sejam nacionais ou no qual se situe o seu estabelecimento principal;
 
-f) Tenham sido objecto de aplicação da sanção acessória prevista na alínea e) do n.º 1 do artigo 21.º do Decreto-Lei n.º 433/82, de 27 de Outubro, na alínea b) do n.º 1 do artigo 45.º da Lei n.º 18/2003, de 11 de Junho, e no n.º 1 do artigo 460.º do presente Código, durante o período de inabilidade fixado na decisão condenatória;
+f) Tenham sido objeto de aplicação da sanção acessória prevista na alínea e) do n.º 1 do artigo 21.º do Decreto-Lei n.º 433/82, de 27 de outubro, na alínea b) do n.º 1 do artigo 71.º da Lei n.º 19/2012, de 8 de maio, e no n.º 1 do artigo 460.º do presente Código, durante o período de inabilidade fixado na decisão condenatória;
 
 g) Tenham sido objecto de aplicação da sanção acessória prevista na alínea b) do n.º 2 do artigo 562.º do Código de Trabalho;
 
@@ -28,6 +28,8 @@ iii) Fraude, na acepção do artigo 1.º da Convenção relativa à Protecção 
 
 iv) Branqueamento de capitais, na acepção do artigo 1.º da Directiva n.º <a href="eurlex.asp?ano=1991&id=391L0308" title="Link para Directiva da Comunidade Europeia">91/308/CEE</a>, do Conselho, de 10 de Junho, relativa à prevenção da utilização do sistema financeiro para efeitos de branqueamento de capitais;
 
-j) Tenham, a qualquer título, prestado, directa ou indirectamente, assessoria ou apoio técnico na preparação e elaboração das peças do procedimento.
+j) Tenham, a qualquer título, prestado, direta ou indiretamente, assessoria ou apoio técnico na preparação e elaboração das peças do procedimento que lhes confira vantagem que falseie as condições normais de concorrência.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 149/2012 - Diário da República n.º 134/2012, Série I de 2012-07-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/149-2012-179776), em vigor a partir de 2012-08-11
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 278/2009 - Diário da República n.º 192/2009, Série I de 2009-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/278-2009-491176), em vigor a partir de 2009-10-07

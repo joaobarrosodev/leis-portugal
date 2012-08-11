@@ -160,7 +160,7 @@
 
 [Artigo 42.º — Caderno de encargos](anexo/artigo-0042.md)
 
-[Artigo 43.º — Elementos da solução da obra](anexo/artigo-0043.md)
+[Artigo 43.º — Caderno de encargos do procedimento de formação de contratos de empreitada](anexo/artigo-0043.md)
 
 [Artigo 44.º — Cadernos de encargos relativos a contratos de concessão](anexo/artigo-0044.md)
 
@@ -1214,7 +1214,7 @@
 
 [Anexo III — Modelo de ficha (a que se refere o n.º 1 do artigo 127.º)](anexo-iii/anexo.md)
 
-[Anexo IV — Expressão matemática que traduz o requisito mínimo de capacidade financeira [a que se refere a alínea i) do n.º 1 e o n.º 4 do artigo 164.º e o n.º 2 do artigo 165.º]](anexo-iv/anexo.md)
+[Anexo IV — Expressão matemática que traduz o requisito mínimo de capacidade financeira [a que se refere a alínea i) do n.º 1, o n.º 4 do artigo 164.ºe o n.º 2 do artigo 165.º]](anexo-iv/anexo.md)
 
 [Anexo V — Modelo de declaração (a que se refere o n.º 1 do artigo 168.º)](anexo-v/anexo.md)
 

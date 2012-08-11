@@ -6,13 +6,29 @@ a) Não se encontra em estado de insolvência, em fase de liquidação, dissolu�
 
 b) Não foi objecto de aplicação de sanção administrativa por falta grave em matéria profissional (3) [ou os titulares dos seus órgãos sociais de administração, direcção ou gerência não foram objecto de aplicação de sanção administrativa por falta grave em matéria profissional (4)] (5);
 
-c) Não foi objecto de aplicação da sanção acessória prevista na alínea e) do n.º 1 do artigo 21.º do Decreto-Lei n.º 433/82, de 27 de Outubro, no artigo 45.º da Lei n.º 18/2003, de 11 de Junho, e no n.º 1 do artigo 460.º do Código dos Contratos Públicos (6);
+c) Tenham sido objeto de aplicação da sanção acessória
+
+prevista na alínea e) do n.º 1 do artigo 21.º do
+
+Decreto -Lei n.º 433/82, de 27 de outubro, na alínea b)
+
+do n.º 1 do artigo 71.º da Lei n.º 19/2012, de 8 de maio,
+
+e no n.º 1 do artigo 460.º do presente Código, durante o
+
+período de inabilidade fixado na decisão condenatória (6);
 
 d) Não foi objecto de aplicação da sanção acessória prevista na alínea b) do n.º 1 do artigo 627.º do Código do Trabalho (7);
 
 e) Não foi objecto de aplicação, há menos de dois anos, de sanção administrativa ou judicial pela utilização ao seu serviço de mão-de-obra legalmente sujeita ao pagamento de impostos e contribuições para a segurança social, não declarada nos termos das normas que imponham essa obrigação, em Portugal (ou no Estado de que é nacional ou no qual se situe o seu estabelecimento principal) (8);
 
-f) Não prestou, a qualquer título, directa ou indirectamente, assessoria ou apoio técnico na preparação e elaboração das peças do procedimento.
+f) Não prestou, a qualquer título, direta ou indiretamente,
+
+assessoria ou apoio técnico na preparação e
+
+elaboração das peças do procedimento que lhe confira
+
+vantagem que falseie as condições normais de concorrência.
 
 2 - O declarante junta em anexo [ou indica ... como endereço do sítio da Internet onde podem ser consultados (9)] os documentos comprovativos de que a sua representada (10) não se encontra nas situações previstas nas alíneas b), d), e) e i) do artigo 55.º do Código dos Contratos Públicos.
 
@@ -41,3 +57,5 @@ f) Não prestou, a qualquer título, directa ou indirectamente, assessoria ou ap
 (10) No caso de o concorrente ser uma pessoa singular, suprimir a expressão «a sua representada».
 
 (11) Nos termos do disposto nos n.os 4 e 5 do artigo 57.º
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 149/2012 - Diário da República n.º 134/2012, Série I de 2012-07-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/149-2012-179776), em vigor a partir de 2012-08-11
