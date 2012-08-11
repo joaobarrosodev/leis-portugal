@@ -50,8 +50,6 @@ Nos termos do artigo 99.º da [Lei n.º 5/2004](https://diariodarepublica.pt/dr/
 
 10 - Autorizar a repartição dos encargos com os contratos decorrentes do procedimento previsto nos n.os 3 e 5 da presente resolução, da seguinte forma:
 
-Ano económico de 2014 - (euro) 7 482 976,28;
-
 Ano económico de 2015 - (euro) 14 965 952,56;
 
 Ano económico de 2016 - (euro) 14 965 952,56;
@@ -60,21 +58,29 @@ Ano económico de 2017 - (euro) 14 965 952,56;
 
 Ano económico de 2018 - (euro) 14 965 952,56;
 
-Ano económico de 2019 - (euro) 7 482 976,28.
+Ano económico de 2019 - (euro) 14 465 952,56;
+
+Ano económico de 2020 - (euro) 500 000,00.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 66/2012](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/66-2012-178997), publicado em 2012-08-06.
 
 11 - Autorizar a repartição dos encargos com os contratos decorrentes do procedimento previsto nos n.os 4 e 6 da presente resolução, da seguinte forma:
 
-Ano económico de 2014 - (euro) 616 650;
+Ano económico de 2015 - (euro) 2 466 600,00;
 
-Ano económico de 2015 - (euro) 2 466 600;
+Ano económico de 2016 - (euro) 2 466 600,00;
 
-Ano económico de 2016 - (euro) 2 466 600;
+Ano económico de 2017 - (euro) 2 466 600,00;
 
-Ano económico de 2017 - (euro) 2 466 600;
+Ano económico de 2018 - (euro) 2 466 600,00;
 
-Ano económico de 2018 - (euro) 2 466 600;
+Ano económico de 2019 - (euro) 2 000000,00;
 
-Ano económico de 2019 - (euro) 1 849 950.
+Ano económico de 2020 - (euro) 416 600,00;
+
+Ano económico de 2021 - (euro) 50 000,00.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 66/2012](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/66-2012-178997), publicado em 2012-08-06.
 
 12 - Determinar que o montante fixado para cada ano pode ser acrescido do saldo apurado no ano que antecede.
 
