@@ -1785,6 +1785,11 @@
 | E 426 | Hemicelulose de soja | 10 000 |  | Unicamente ovoprodutos desidratados concentrados, congelados e ultracongelados |  |
 | E 475 | Ésteres de poliglicerol de ácidos gordos | 1 000 |  |  |  |
 | E 520-523 | Sulfatos de alumínio | 30 | (1) (38) | Unicamente clara de ovo |  |
+| [▼M11](http://publications.europa.eu/resource/celex/32012R0675) |  |  |  |  |  |
+| E 553b | Talco | 5 400 |  | Unicamente na superfície de ovos cozidos, coloridos e não descascados Período de aplicação: A partir de 13 de agosto de 2012 |  |
+| E 903 | Cera de carnaúba | 3 600 |  | Unicamente na superfície de ovos cozidos, coloridos e não descascados Período de aplicação: A partir de 13 de agosto de 2012 |  |
+| E 904 | Goma laca | *quantum satis* |  | Unicamente na superfície de ovos cozidos não descascados Período de aplicação: A partir de 13 de agosto de 2012 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 1505 | Citrato trietílico | *quantum satis* |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
