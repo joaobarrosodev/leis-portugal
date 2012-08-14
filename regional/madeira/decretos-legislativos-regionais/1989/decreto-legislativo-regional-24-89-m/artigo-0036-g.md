@@ -10,4 +10,6 @@ a) Ecónomo parlamentar especialista, de entre ecónomos parlamentares principai
 
 b) Ecónomo parlamentar principal, de entre ecónomos parlamentares com, pelo menos, três anos na categoria e classificação de serviço não inferior a Bom.
 
+> Revogado pelo/a Artigo 26.º do/a [Decreto Legislativo Regional n.º 16/2012/M - Diário da República n.º 156/2012, Série I de 2012-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/16-2012-175275), em vigor a partir de 2012-08-14
+
 > Aditado pelo/a Artigo 22.º do/a [Decreto Legislativo Regional n.º 14/2005/M - Diário da República n.º 150/2005, Série I-A de 2005-08-05](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2005-241858), em vigor a partir de 2005-08-06

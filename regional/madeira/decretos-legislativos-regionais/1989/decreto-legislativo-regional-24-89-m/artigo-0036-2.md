@@ -28,6 +28,8 @@ b) Adjunto parlamentar principal e adjunto parlamentar de 1.ª classe, de entre,
 
 4 - São ainda requisitos especiais de ingresso na carreira de adjunto parlamentar o domínio do sistema operativo de utilizador e bons conhecimentos em programas de processamento de textos e outros, designadamente folhas de cálculo e base de dados, dependendo da área de especialidade e a detenção de bons conhecimentos da língua inglesa.
 
+> Revogado pelo/a Artigo 26.º do/a [Decreto Legislativo Regional n.º 16/2012/M - Diário da República n.º 156/2012, Série I de 2012-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/16-2012-175275), em vigor a partir de 2012-08-14
+
 > Alterado pelo/a Artigo 17.º do/a [Decreto Legislativo Regional n.º 14/2005/M - Diário da República n.º 150/2005, Série I-A de 2005-08-05](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2005-241858), em vigor a partir de 2005-08-06
 
 > Aditado pelo/a Artigo 8.º do/a [Decreto Legislativo Regional n.º 10-A/2000/M - Diário da República n.º 98/2000, 2º Suplemento, Série I-A de 2000-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-a-2000-241999)

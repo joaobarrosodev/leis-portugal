@@ -22,4 +22,6 @@ g) Proceder ao levantamento das necessidades de formação do pessoal afecto ao 
 
 4 - O apoio administrativo a este Gabinete é assegurado pelo Departamento de Expediente e Pessoal da Assembleia Legislativa Regional.
 
+> Revogado pelo/a Artigo 26.º do/a [Decreto Legislativo Regional n.º 16/2012/M - Diário da República n.º 156/2012, Série I de 2012-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/16-2012-175275), em vigor a partir de 2012-08-14
+
 > Aditado pelo/a Artigo 6.º do/a [Decreto Legislativo Regional n.º 10-A/2000/M - Diário da República n.º 98/2000, 2º Suplemento, Série I-A de 2000-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-a-2000-241999)

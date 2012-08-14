@@ -6,7 +6,7 @@ a) Elaborar as propostas de orçamento e do relatório e conta de acordo com as 
 
 b) Dar execução ao orçamento;
 
-c) Processar as remunerações e outros abonos;
+c) Assegurar o pagamento de todos os subsídios, subvenções, remunerações e quaisquer abonos processados pelo Departamento de Expediente e Pessoal;
 
 d) Assegurar o aprovisionamento e aquisição de bens e serviços;
 
@@ -15,6 +15,8 @@ e) Conferir, controlar e processar as despesas;
 f) Elaborar o inventário geral dos bens, mantendo-o actualizado;
 
 g) Velar pelo cumprimento de serviços relativos à conservação do património.
+
+> Alterado pelo/a Artigo 13.º do/a [Decreto Legislativo Regional n.º 16/2012/M - Diário da República n.º 156/2012, Série I de 2012-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/16-2012-175275), em vigor a partir de 2012-08-14
 
 > Alterado pelo/a [Decreto Legislativo Regional n.º 14/2005/M - Diário da República n.º 150/2005, Série I-A de 2005-08-05](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2005-241858)
 

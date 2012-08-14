@@ -84,7 +84,9 @@
 
 [Artigo 21.º — Competência específicas](artigo-0027.md)
 
-##### Subsecção II — Gabinete Técnico de Assessoria e Estudos
+##### Subsecção II — Gabinete da Presidência
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 16/2012/M - Diário da República n.º 156/2012, Série I de 2012-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/16-2012-175275), em vigor a partir de 2012-08-14
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 10-A/2000/M - Diário da República n.º 98/2000, 2º Suplemento, Série I-A de 2000-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-a-2000-241999)
 
@@ -122,33 +124,43 @@
 
 [Artigo 26.º — Competências](artigo-0032.md)
 
-##### Subsecção IV — Arquivo Histórico-Parlamentar
+##### Subsecção IV — Núcleo de Atividade Parlamentar
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto Legislativo Regional n.º 16/2012/M - Diário da República n.º 156/2012, Série I de 2012-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/16-2012-175275), em vigor a partir de 2012-08-14
 
 > Aditado pelo/a Artigo 7.º do/a [Decreto Legislativo Regional n.º 14/2005/M - Diário da República n.º 150/2005, Série I-A de 2005-08-05](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2005-241858), em vigor a partir de 2005-08-06
 
-[Artigo 26.º-A — Atribuições](artigo-0033.md)
+[Artigo 26.º-A — Âmbito funcional](artigo-0033.md)
 
-[Artigo 26.º-B — Competências](artigo-0034.md)
+##### Subsecção V — Departamento de Assessoria Técnica
 
-##### Subsecção V — Gabinete de Apoio Audiovisual
+> Alterado pelo/a Artigo 8.º do/a [Decreto Legislativo Regional n.º 16/2012/M - Diário da República n.º 156/2012, Série I de 2012-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/16-2012-175275), em vigor a partir de 2012-08-14
 
 > Alterado pelo/a [Decreto Legislativo Regional n.º 14/2005/M - Diário da República n.º 150/2005, Série I-A de 2005-08-05](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2005-241858)
 
-[Artigo 26.º-C — Atribuições](artigo-0035.md)
+[Artigo 26.º-B — Âmbito funcional](artigo-0034.md)
 
-[Artigo 26.º-D — Competência](artigo-0026-d.md)
+##### Subsecção VI — Departamento de Relações Externas e para a Comunicação Social
 
-##### Subsecção VI — Departamento Financeiro
+> Alterado pelo/a Artigo 10.º do/a [Decreto Legislativo Regional n.º 16/2012/M - Diário da República n.º 156/2012, Série I de 2012-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/16-2012-175275), em vigor a partir de 2012-08-14
 
 > Alterado pelo/a Artigo 13.º do/a [Decreto Legislativo Regional n.º 14/2005/M - Diário da República n.º 150/2005, Série I-A de 2005-08-05](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2005-241858), em vigor a partir de 2005-08-06
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto Legislativo Regional n.º 10-A/2000/M - Diário da República n.º 98/2000, 2º Suplemento, Série I-A de 2000-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-a-2000-241999)
 
+[Artigo 26.º-C — Âmbito funcional](artigo-0035.md)
+
+[Artigo 26.º-D — Competência](artigo-0026-d.md)
+
+##### Subsecção VII — Departamento Financeiro
+
+> Aditado pelo/a Artigo 12.º do/a [Decreto Legislativo Regional n.º 16/2012/M - Diário da República n.º 156/2012, Série I de 2012-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/16-2012-175275), em vigor a partir de 2012-08-14
+
 [Artigo 27.º — Atribuições](artigo-0036.md)
 
-[Artigo 29.º — Depósito legal](artigo-0038.md)
-
 [Artigo 28.º — Competência](artigo-0037.md)
+
+[Artigo 29.º — Depósito legal](artigo-0038.md)
 
 ### Capítulo VI — Pessoal dos serviços da Assembleia Legislativa Regional
 
@@ -158,17 +170,21 @@
 
 [Artigo 31.º — Quadro de pessoal](artigo-0040.md)
 
-[Artigo 32.º — Carreiras](artigo-0041.md)
+[Artigo 32.º — Carreiras e constituição de relação jurídica de emprego parlamentar](artigo-0041.md)
+
+[Artigo 32.º-A — Carreiras especiais](artigo-0042.md)
 
 [Artigo 33.º — Recrutamento, selecção e provimento de lugares](artigo-0043.md)
 
-[Artigo 34.º — Regime dos estágios](artigo-0044.md)
+[Artigo 34.º — Estágio probatório](artigo-0044.md)
 
-[Artigo 35.º — Carreira técnica superior parlamentar](artigo-0046.md)
+[Artigo 34.º-A — Orientação e avaliação de estágio](artigo-0045.md)
 
-[Artigo 36.º — Carreira de especialista de informática parlamentar](artigo-0047.md)
+[Artigo 35.º — Carreira de consultor parlamentar](artigo-0046.md)
 
-[Artigo 36.º-A — Carreira técnica parlamentar](artigo-0048.md)
+[Artigo 36.º — Técnico de apoio parlamentar](artigo-0047.md)
+
+[Artigo 36.º-A — Carreira de assistente operacional parlamentar](artigo-0048.md)
 
 [Artigo 36.º-B — Carreira de técnico de informática parlamentar](artigo-0036-b.md)
 
@@ -196,9 +212,9 @@
 
 [Artigo 37.º-A — Bolsas de estudo](artigo-0050.md)
 
-[Artigo 38.º — Dever de sigilo](artigo-0051.md)
+[Artigo 38.º — Deveres e direitos](artigo-0051.md)
 
-[Artigo 39.º — Acumulação e incompatibilidades](artigo-0052.md)
+[Artigo 39.º — Garantias de imparcialidade e isenção](artigo-0052.md)
 
 #### Secção II — Pessoal dirigente
 
@@ -208,9 +224,11 @@
 
 [Artigo 42.º — Remunerações](artigo-0055.md)
 
-#### Secção III — Requisição, destacamento, prestação de serviços e pessoal além do quadro
+#### Secção III — Mobilidade, cedência de interesse público, prestação de serviços e pessoal além do mapa
 
-[Artigo 43.º — Requisição de pessoal](artigo-0056.md)
+> Alterado pelo/a Artigo 19.º do/a [Decreto Legislativo Regional n.º 16/2012/M - Diário da República n.º 156/2012, Série I de 2012-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/16-2012-175275), em vigor a partir de 2012-08-14
+
+[Artigo 43.º — Mobilidade e cedência de interesse público](artigo-0056.md)
 
 [Artigo 44.º — Prestação de serviços](artigo-0057.md)
 
@@ -258,9 +276,13 @@
 
 ### Capítulo IX — Disposições finais e transitórias
 
-[Artigo 58.º — Transição de pessoal do quadro](artigo-0074.md)
+[Artigo 58.º — Carreiras subsistentes](artigo-0074.md)
 
-[Artigo 59.º — Integração de pessoal](artigo-0075.md)
+[Artigo 59.º — Transição de carreiras](artigo-0075.md)
+
+[Artigo 60.º — Reposicionamento remuneratório](artigo-0076.md)
+
+[Artigo 61.º — Integração de pessoal](artigo-0077.md)
 
 [Assinatura](assinatura.md)
 
