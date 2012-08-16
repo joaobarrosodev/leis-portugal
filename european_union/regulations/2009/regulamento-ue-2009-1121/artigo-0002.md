@@ -1,5 +1,5 @@
 ###### Artigo 2.º — Definições
 
-Para efeitos do disposto no presente regulamento, aplicam-se as definições estabelecidas no artigo 2.º do Regulamento (CE) n.º 73/2009, no artigo 2.º do Regulamento (CE) n.º 1120/2009 da Comissão ([^10^](http://publications.europa.eu/resource/cellar/13f80eb2-2034-4608-861c-6f8ee816798d.0018.03/DOC_1#E0010)) e no artigo 2.º do Regulamento (CE) n.º 1122/2009 da Comissão ([^11^](http://publications.europa.eu/resource/cellar/13f80eb2-2034-4608-861c-6f8ee816798d.0018.03/DOC_1#E0011)).
+Para efeitos do disposto no presente regulamento, aplicam-se as definições estabelecidas no artigo 2.º do Regulamento (CE) n.º 73/2009, no artigo 2.º do Regulamento (CE) n.º 1120/2009 da Comissão ([^10^](http://publications.europa.eu/resource/cellar/8226b3c4-e2d8-44cf-b8b5-35f6233c942b.0018.03/DOC_1#E0010)) e no artigo 2.º do Regulamento (CE) n.º 1122/2009 da Comissão ([^11^](http://publications.europa.eu/resource/cellar/8226b3c4-e2d8-44cf-b8b5-35f6233c942b.0018.03/DOC_1#E0011)).
 
 Designadamente, aplica-se ao regime de pagamento único por superfície, *mutatis mutandis*, a definição de «talhadia de rotação curta» constante do artigo 2.º, alínea n), do Regulamento (CE) n.º 1120/2009.
