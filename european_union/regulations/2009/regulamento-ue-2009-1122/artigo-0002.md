@@ -6,7 +6,7 @@ São igualmente aplicáveis as seguintes definições:
 
 1. «Parcela agrícola»: uma superfície contínua de terras, declarada por um único agricultor, com um único grupo de culturas; contudo, se, no âmbito do presente regulamento, for exigida uma declaração separada da utilização de uma superfície num grupo de culturas, essa utilização específica limita, se for caso disso, a parcela agrícola; os Estados-Membros podem estabelecer critérios suplementares para delimitação de uma parcela agrícola;
 
-2. «Pastagens permanentes»: uma pastagem permanente conforme definida no artigo 2.º, alínea c), do Regulamento (CE) n.º 1120/2009 ([^10^](http://publications.europa.eu/resource/cellar/b5b2ab5d-cb83-487a-a144-18da869181ae.0018.03/DOC_1#E0010));
+2. «Pastagens permanentes»: uma pastagem permanente conforme definida no artigo 2.º, alínea c), do Regulamento (CE) n.º 1120/2009 ([^10^](http://publications.europa.eu/resource/cellar/f11e2021-db9f-49bb-8f89-883025694872.0018.03/DOC_1#E0010));
 
 3. «Sistema de identificação e registo de bovinos»: o sistema de identificação e registo de bovinos a que se refere o Regulamento (CE) n.º 1760/2000;
 
@@ -44,7 +44,7 @@ São igualmente aplicáveis as seguintes definições:
 
 20. «Animal potencialmente elegível»: um animal que, *a priori*, poderia satisfazer os critérios de elegibilidade para beneficiar da ajuda no ano do pedido em questão;
 
-21. «Período de retenção»: o período durante o qual um animal objecto de um pedido de ajuda tem de ser mantido na exploração por força do artigo 35.º, n.º 3, e do artigo 61.º do Regulamento (CE) n.º 1121/2009 da Comissão ([^11^](http://publications.europa.eu/resource/cellar/b5b2ab5d-cb83-487a-a144-18da869181ae.0018.03/DOC_1#E0011));
+21. «Período de retenção»: o período durante o qual um animal objecto de um pedido de ajuda tem de ser mantido na exploração por força do artigo 35.º, n.º 3, e do artigo 61.º do Regulamento (CE) n.º 1121/2009 da Comissão ([^11^](http://publications.europa.eu/resource/cellar/f11e2021-db9f-49bb-8f89-883025694872.0018.03/DOC_1#E0011));
 
 22. «Detentor de animais»: qualquer pessoa singular ou colectiva responsável por animais, a título permanente ou temporário, nomeadamente durante o transporte ou num mercado;
 
@@ -60,7 +60,7 @@ São igualmente aplicáveis as seguintes definições:
 
 28. «Material geográfico»: os mapas e outra documentação utilizados na comunicação do conteúdo do SIG entre os requerentes de ajuda e os Estados-Membros;
 
-29. «Sistema geodésico de referência nacional»: um sistema definido na Directiva 2007/2/CE do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/b5b2ab5d-cb83-487a-a144-18da869181ae.0018.03/DOC_1#E0012)) que permite a medição normalizada e a identificação única das parcelas agrícolas do Estado-Membro em questão;
+29. «Sistema geodésico de referência nacional»: um sistema definido na Directiva 2007/2/CE do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/f11e2021-db9f-49bb-8f89-883025694872.0018.03/DOC_1#E0012)) que permite a medição normalizada e a identificação única das parcelas agrícolas do Estado-Membro em questão;
 
 30. «Organismo pagador»: os serviços e organismos referidos no artigo 8.º, n.º 1, do Regulamento (CE) n.º 1290/2005;
 
