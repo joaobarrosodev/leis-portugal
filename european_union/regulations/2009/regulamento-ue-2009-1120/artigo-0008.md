@@ -1,6 +1,6 @@
 ###### Artigo 8.º — Declaração e utilização de direitos ao pagamento
 
-1. Os direitos ao pagamento só podem ser declarados para pagamento, uma vez por ano, pelo agricultor que os detém na última data para apresentação do pedido único em conformidade com o artigo 11.º do Regulamento (CE) n.º 1122/2009 da Comissão ([^16^](http://publications.europa.eu/resource/cellar/45b679d0-d9b9-400a-904b-8df1724e00e4.0018.03/DOC_1#E0016)).
+1. Os direitos ao pagamento só podem ser declarados para pagamento, uma vez por ano, pelo agricultor que os detém na última data para apresentação do pedido único em conformidade com o artigo 11.º do Regulamento (CE) n.º 1122/2009 da Comissão ([^16^](http://publications.europa.eu/resource/cellar/41aad698-bf2c-4e0d-87d9-ebaaaf3e7084.0018.03/DOC_1#E0016)).
 
 Contudo, sempre que um agricultor recorra à possibilidade de alterar o pedido único em conformidade com o artigo 14.º desse regulamento, pode igualmente declarar direitos ao pagamento que detenha na data da sua comunicação das alterações à autoridade competente, desde que os direitos ao pagamento em causa não sejam declarados por outro agricultor a título do mesmo ano.
 

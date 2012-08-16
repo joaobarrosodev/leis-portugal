@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2010-01-01 | Regulamento (UE) n. o 730/2010 |
 | 2011-04-10 | Regulamento (UE) n. o 331/2011 |
 | 2012-01-01 | REGULAMENTO DE EXECUÇÃO (UE) N. o 1126/2011 |
+| 2012-08-16 | REGULAMENTO DE EXECUÇÃO (UE) N. o 666/2012 |
