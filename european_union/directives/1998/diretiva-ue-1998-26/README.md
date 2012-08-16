@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1998-06-11 | Directiva 98/26/CE do Parlamento Europeu e do Conselho de 19 de Maio 1998 relativa ao carácter definitivo da liquidação |
 | 2009-06-30 | DIRECTIVA 2009/44/CE |
 | 2011-01-04 | Directiva 2010/78/UE |
+| 2012-08-16 | REGULAMENTO (UE) N. o 648/2012 |

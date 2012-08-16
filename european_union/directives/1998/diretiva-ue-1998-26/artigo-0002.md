@@ -12,9 +12,9 @@ a) «Sistema» um acordo formal:
 
 b) «Instituição»:
 
-— uma instituição de crédito, na acepção do n.º 1 do artigo 4.º da Directiva 2006/48/CE do Parlamento Europeu e do Conselho, de 14 de Junho de 2006, relativa ao acesso à actividade das instituições de crédito e ao seu exercício (reformulação) ([^5^](http://publications.europa.eu/resource/cellar/b34a0eb8-daa3-4865-9d3f-b0f252adb9ad.0018.03/DOC_1#E0005)), incluindo as instituições enumeradas no artigo 2.º da mesma directiva,
+— uma instituição de crédito, na acepção do n.º 1 do artigo 4.º da Directiva 2006/48/CE do Parlamento Europeu e do Conselho, de 14 de Junho de 2006, relativa ao acesso à actividade das instituições de crédito e ao seu exercício (reformulação) ([^5^](http://publications.europa.eu/resource/cellar/f79fbc1c-c835-4fec-bd12-d8dbb4b06a4b.0018.03/DOC_1#E0005)), incluindo as instituições enumeradas no artigo 2.º da mesma directiva,
 
-— uma empresa de investimento, na acepção do ponto 1) do n.º 1 do artigo 4.º da Directiva 2004/39/CEdo Parlamento Europeu e do Conselho, de 21 de Abril de 2004, relativa aos mercados de instrumentos financeiros ([^6^](http://publications.europa.eu/resource/cellar/b34a0eb8-daa3-4865-9d3f-b0f252adb9ad.0018.03/DOC_1#E0006)), excluindo as instituições enumeradas no n.º 1 do artigo 2.º da mesma directiva,
+— uma empresa de investimento, na acepção do ponto 1) do n.º 1 do artigo 4.º da Directiva 2004/39/CEdo Parlamento Europeu e do Conselho, de 21 de Abril de 2004, relativa aos mercados de instrumentos financeiros ([^6^](http://publications.europa.eu/resource/cellar/f79fbc1c-c835-4fec-bd12-d8dbb4b06a4b.0018.03/DOC_1#E0006)), excluindo as instituições enumeradas no n.º 1 do artigo 2.º da mesma directiva,
 
 — um organismo público ou uma empresa que beneficie de garantia estatal, ou
 
@@ -44,7 +44,7 @@ k) «Compensação»*(netting)*: a conversão dos créditos e obrigações decor
 
 l) «Conta de liquidação»: uma conta num banco central, num agente de liquidação ou numa contraparte central utilizada para depósito de fundos ou valores mobiliários ou para a liquidação de transacções entre participantes num sistema;
 
-m) «Garantia»: qualquer activo susceptível de execução, incluindo, sem restrições, as garantias financeiras a que se refere a alínea a) do n.º 4 do artigo 1.º da Directiva 2002/47/CE do Parlamento Europeu e do Conselho, de 6 de Junho de 2002, relativa aos acordos de garantia financeira ([^7^](http://publications.europa.eu/resource/cellar/b34a0eb8-daa3-4865-9d3f-b0f252adb9ad.0018.03/DOC_1#E0007)), dado em penhor (incluindo dinheiro dado em penhor), no âmbito de um contrato de reporte ou similar ou de qualquer outro modo, com o objectivo de garantir direitos e obrigações que possam eventualmente decorrer do funcionamento de um sistema, ou prestado aos bancos centrais dos Estados-Membros ou ao Banco Central Europeu;
+m) «Garantia»: qualquer activo susceptível de execução, incluindo, sem restrições, as garantias financeiras a que se refere a alínea a) do n.º 4 do artigo 1.º da Directiva 2002/47/CE do Parlamento Europeu e do Conselho, de 6 de Junho de 2002, relativa aos acordos de garantia financeira ([^7^](http://publications.europa.eu/resource/cellar/f79fbc1c-c835-4fec-bd12-d8dbb4b06a4b.0018.03/DOC_1#E0007)), dado em penhor (incluindo dinheiro dado em penhor), no âmbito de um contrato de reporte ou similar ou de qualquer outro modo, com o objectivo de garantir direitos e obrigações que possam eventualmente decorrer do funcionamento de um sistema, ou prestado aos bancos centrais dos Estados-Membros ou ao Banco Central Europeu;
 
 n) «Dia útil»: inclui as liquidações diurnas e nocturnas e engloba todos os acontecimentos ocorridos durante o ciclo de um sistema;
 
