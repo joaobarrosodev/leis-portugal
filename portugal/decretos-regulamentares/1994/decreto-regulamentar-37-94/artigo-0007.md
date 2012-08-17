@@ -1,11 +1,5 @@
 ###### Artigo 7.º — Serviços Complementares de Diagnóstico e Terapêutica
 
-1 - Os Serviços Complementares de Diagnóstico e Terapêutica, aos quais compete efectuar exames laboratoriais, radiológicos e outros auxiliares de diagnóstico e a aplicação terapêutica no âmbito da medicina física e de reabilitação, compreendem:
+(Revogado.)
 
-a) O Serviço de Patologia Clínica;
-
-b) O Serviço de Radiodiagnóstico;
-
-c) O Serviço de Fisiatria.
-
-2 - Os Serviços Complementares de Diagnóstico e Terapêutica são chefiados por oficiais, nomeados após aprovação em concurso de provas públicas.
+> Revogado pelo/a [Decreto-Lei n.º 187/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-2012-175321), publicado em 2012-08-16.

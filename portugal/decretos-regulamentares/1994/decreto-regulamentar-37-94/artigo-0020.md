@@ -1,6 +1,8 @@
 ###### Artigo 20.º — Norma revogatória
 
-É revogada a [Portaria n.º 336/75](https://diariodarepublica.pt/dr/detalhe/portaria/336-1975-335914), de 3 de Junho.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 187/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-2012-175321), publicado em 2012-08-16.
 
 Presidência do Conselho de Ministros, 4 de Abril de 1994.
 

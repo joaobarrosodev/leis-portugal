@@ -1,11 +1,5 @@
 ###### Artigo 4.º — Conselho Administrativo
 
-1 - O Conselho Administrativo é o órgão deliberativo em matéria de gestão financeira e patrimonial.
+(Revogado.)
 
-2 - O Conselho Administrativo do HM tem a seguinte composição:
-
-a) O director, que preside;
-
-b) O subdirector e o chefe do Departamento Administrativo e Financeiro;
-
-c) O chefe do Serviço de Gestão Financeira do Departamento Administrativo e Financeiro, que secretaria.
+> Revogado pelo/a [Decreto-Lei n.º 187/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-2012-175321), publicado em 2012-08-16.

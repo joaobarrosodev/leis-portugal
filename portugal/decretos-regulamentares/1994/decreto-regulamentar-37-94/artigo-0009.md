@@ -1,5 +1,5 @@
 ###### Artigo 9.º — Internato Médico e Ensino Pós-Graduado
 
-1 - Ao Internato Médico e Ensino Pós-Graduado incumbe promover e acompanhar a especialização dos oficiais médicos navais, bem como promover e acompanhar a especialização dos oficiais médicos e a promoção de actividades técnico-científicas.
+(Revogado.)
 
-2 - O Internato Médico e Ensino Pós-Graduado é chefiado por um oficial em regime de acumulação com outras funções clínicas no HM.
+> Revogado pelo/a [Decreto-Lei n.º 187/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-2012-175321), publicado em 2012-08-16.

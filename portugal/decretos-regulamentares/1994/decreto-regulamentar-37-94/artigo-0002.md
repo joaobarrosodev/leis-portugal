@@ -1,15 +1,5 @@
 ###### Artigo 2.º — Estrutura
 
-O HM compreende:
+(Revogado.)
 
-a) O director;
-
-b) O Conselho de Administrativo;
-
-c) O Departamento Médico;
-
-d) O Departamento Farmacêutico;
-
-e) O Departamento Administrativo e Financeiro;
-
-f) O Departamento de Apoio.
+> Revogado pelo/a [Decreto-Lei n.º 187/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-2012-175321), publicado em 2012-08-16.

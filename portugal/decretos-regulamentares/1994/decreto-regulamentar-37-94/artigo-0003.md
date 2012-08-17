@@ -1,5 +1,5 @@
 ###### Artigo 3.º — Director
 
-1 - Ao director do HM, directamente subordinado ao director do Serviço de Saúde, compete planear, organizar, dirigir e controlar as actividades do HM.
+(Revogado.)
 
-2 - O director é coadjuvado e substituído, nas suas ausências e impedimentos, pelo subdirector, ao qual compete, em especial, assegurar a coordenação entre os departamentos.
+> Revogado pelo/a [Decreto-Lei n.º 187/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-2012-175321), publicado em 2012-08-16.
