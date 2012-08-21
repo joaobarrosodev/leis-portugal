@@ -1,0 +1,3 @@
+###### Artigo 7.º — Licença de voo
+
+As condições estabelecidas pelos Estados-Membros antes de 28 de março de 2007 para as licenças de voo ou outros certificados de aeronavegabilidade emitidos para aeronaves que não eram detentoras de um certificado de aeronavegabilidade, ou de um certificado de aeronavegabilidade restrito, emitido ao abrigo do presente regulamento, consideram-se estabelecidas em conformidade com o presente regulamento, a menos que a Agência tenha determinado antes de 28 de março de 2008 que tais condições não garantem um nível de segurança equivalente ao exigido pelo Regulamento (CE) n.º 216/2008 ou pelo presente regulamento.
