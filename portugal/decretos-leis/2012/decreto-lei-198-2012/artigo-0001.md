@@ -1,0 +1,3 @@
+###### Artigo 1.º — Objeto
+
+O presente diploma procede à criação de medidas de controlo da emissão de faturas e outros documentos com relevância fiscal e respetivos aspetos procedimentais, bem como a criação de um incentivo de natureza fiscal à exigência daqueles documentos por adquirentes que sejam pessoas singulares, alterando-se o Estatuto dos Benefícios Fiscais, aprovado pelo Decreto-Lei n.º 215/89, de 1 de julho, e efetuando-se um conjunto de alterações ao regime de bens em circulação objeto de transações entre sujeitos passivos de IVA, aprovado em anexo ao Decreto-Lei n.º 147/2003, de 11 de julho, alterado pelo Decreto-Lei n.º 238/2006, de 20 de dezembro, e pela Lei n.º 3-B/2010, de 28 de abril.
