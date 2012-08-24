@@ -4,7 +4,7 @@
 
 a) Entidades públicas, incluindo os organismos do sector público do Estado responsáveis pela gestão da dívida pública ou que intervenham nesse domínio e os autorizados a deter contas de clientes;
 
-b) Banco de Portugal, outros bancos centrais, Banco Central Europeu, Fundo Monetário Internacional, Banco de Pagamentos Internacionais, bancos multilaterais de desenvolvimento nos termos referidos no Aviso do Banco de Portugal n.º 1/93 e Banco Europeu de Investimento;
+b) Banco de Portugal, outros bancos centrais, Banco Central Europeu, Fundo Monetário Internacional, Banco de Pagamentos Internacionais, bancos multilaterais de desenvolvimento nos termos referidos no Aviso do Banco de Portugal n.º 5/2007 e Banco Europeu de Investimento;
 
 c) Instituições sujeitas a supervisão prudencial, incluindo:
 
@@ -27,3 +27,5 @@ e) Uma pessoa que não seja pessoa singular, que actue na qualidade de fiduciár
 f) Pessoas colectivas, desde que a outra parte no contrato pertença a uma das categorias referidas nas alíneas a) a d).
 
 2 - A capacidade para a celebração de contratos de garantia financeira é a que resulta das normas especialmente aplicáveis às entidades referidas no n.º 1.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 85/2011 - Diário da República n.º 123/2011, Série I de 2011-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2011-670530)

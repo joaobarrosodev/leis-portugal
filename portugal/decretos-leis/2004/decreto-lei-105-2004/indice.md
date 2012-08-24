@@ -20,13 +20,15 @@
 
 [Artigo 8.º — Formalidades](artigo-0008.md)
 
+[Artigo 8.º-A — Renúncia de direitos](artigo-0008-a.md)
+
 ## Título II — Penhor financeiro
 
 [Artigo 9.º — Direito de disposição](artigo-0009.md)
 
 [Artigo 10.º — Efeitos do exercício do direito de disposição](artigo-0010.md)
 
-[Artigo 11.º — Pacto comissório](artigo-0011.md)
+[Artigo 11.º — Execução dos acordos de penhor financeiro](artigo-0011.md)
 
 [Artigo 12.º — Vencimento antecipado e compensação](artigo-0012.md)
 
@@ -59,3 +61,5 @@
 [Artigo 23.º — Aplicação no tempo](artigo-0023.md)
 
 [Artigo 24.º — Entrada em vigor](artigo-0024.md)
+
+[Assinatura](assinatura.md)
