@@ -1,0 +1,19 @@
+###### Artigo 16.º — Relatório social
+
+1 - A celebração do contrato de inserção é precedida da realização de um relatório social, elaborado pelo técnico gestor do processo em resultado do diagnóstico social efetuado, o qual deve conter elementos relevantes para a caracterização da situação sócio-económica do requerente e do seu agregado familiar, nomeadamente:
+
+a) Identificação do requerente e das pessoas que com este vivam em economia comum;
+
+b) Relações de parentesco entre o requerente e as pessoas que com ele vivam em economia comum;
+
+c) Rendimentos e situação patrimonial, financeira e económica do requerente e dos restantes membros do agregado familiar;
+
+d) Identificação de situações determinantes da dispensa de disponibilidade ativa para a inserção profissional;
+
+e) Identificação dos principais problemas e das situações jurídico-legais, que condicionam a autonomia social e económica do requerente e dos membros do agregado familiar;
+
+f) Identificação das capacidades e potencialidades, reveladas pelo requerente e pelos membros do seu agregado familiar que devem celebrar o contrato de inserção;
+
+g) Identificação das ações que o requerente e os membros do seu agregado familiar devem prosseguir com vista à plena integração social e profissional, nomeadamente no âmbito do plano pessoal de emprego, elaborado pelos serviços públicos de emprego, com vista à sua integração no contrato de inserção.
+
+2 - O relatório social tem natureza confidencial, sem prejuízo de deverem ser extraídos os elementos necessários à confirmação ou não das declarações constantes do requerimento para a atribuição da prestação e à fundamentação do contrato de inserção.
