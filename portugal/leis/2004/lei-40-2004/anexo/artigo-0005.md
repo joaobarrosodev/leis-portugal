@@ -1,6 +1,6 @@
 ###### Artigo 5.º — Exercício de funções
 
-1 - O bolseiro exerce funções em cumprimento estrito do plano de actividades acordado, sendo sujeito à supervisão de um orientador ou coordenador, bem como ao acompanhamento e fiscalização regulado no capítulo III do presente Estatuto.
+1 - O bolseiro exerce funções em cumprimento estrito do plano de actividades acordado, sendo sujeito à supervisão de um orientador científico, bem como ao acompanhamento e fiscalização regulado no capítulo III do presente Estatuto.
 
 2 - O desempenho de funções a título de bolseiro é efectuado em regime de dedicação exclusiva, não sendo permitido o exercício de qualquer outra função ou actividade remunerada, pública ou privada, incluindo o exercício de profissão liberal, salvo o disposto nos números seguintes.
 
@@ -20,4 +20,8 @@ f) Participação em júris de concursos, exames ou avaliações estranhos à in
 
 g) Participação em júris e comissões de avaliação e emissão de pareceres solicitados por organismos nacionais ou estrangeiros.
 
-4 - Considera-se, ainda, compatível com o regime de dedicação exclusiva a realização de actividades externas à entidade acolhedora, ainda que remuneradas, desde que directamente relacionadas com o plano de actividades subjacente à bolsa e desempenhadas sem carácter de permanência, bem como o exercício de funções docentes.
+h) Prestação de serviço docente pelos bolseiros de pós-doutoramento, exclusivamente no âmbito de programa de estudos avançados conducentes ao grau de doutor, quando, com autorização prévia da instituição de acolhimento, se realize sem prejuízo da exequibilidade do programa de trabalhos subjacente à bolsa e não exceda, em média anual, um total de quatro horas semanais.
+
+4 - Considera-se, ainda, compatível com o regime de dedicação exclusiva a realização de atividades externas à entidade de acolhimento, ainda que remuneradas, desde que diretamente relacionadas com o plano de atividades subjacente à bolsa e desempenhadas sem caráter de permanência.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 202/2012 - Diário da República n.º 165/2012, Série I de 2012-08-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2012-174557), em vigor a partir de 2012-08-28

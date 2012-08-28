@@ -4,7 +4,7 @@ Todos os bolseiros devem:
 
 a) Cumprir pontualmente o plano de actividades estabelecido, não podendo este ser alterado unilateralmente;
 
-b) Cumprir as regras de funcionamento interno da entidade acolhedora e as directrizes do orientador ou coordenador;
+b) Cumprir as regras de funcionamento interno da entidade de acolhimento e as directrizes do orientador científico;
 
 c) Apresentar atempadamente os relatórios a que esteja obrigado, nos termos do regulamento e do contrato;
 
@@ -15,3 +15,5 @@ e) Colaborar com as entidades competentes para o acompanhamento do bolseiro, fac
 f) Elaborar um relatório final de apreciação do programa de bolsa, o qual deve conter uma listagem das publicações e trabalhos elaborados no âmbito do contrato, bem como cópia do respectivo trabalho final, no caso de bolsa concedida para obtenção de grau ou diploma académico;
 
 g) Cumprir os demais deveres decorrentes da lei, do regulamento e ou do contrato.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 202/2012 - Diário da República n.º 165/2012, Série I de 2012-08-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2012-174557), em vigor a partir de 2012-08-28

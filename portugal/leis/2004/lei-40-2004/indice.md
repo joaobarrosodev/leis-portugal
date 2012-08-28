@@ -10,6 +10,8 @@
 
 [Artigo 4.º — Entrada em vigor](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — Estatuto do Bolseiro de Investigação
 
 ### Capítulo I — Disposições gerais
@@ -23,6 +25,8 @@
 [Artigo 4.º — Natureza do vínculo](anexo/artigo-0004.md)
 
 [Artigo 5.º — Exercício de funções](anexo/artigo-0005.md)
+
+[Artigo 5.º-A — Deveres do orientador científico](anexo/artigo-0005-a.md)
 
 [Artigo 6.º — Regulamentos](anexo/artigo-0006.md)
 
@@ -42,13 +46,15 @@
 
 ### Capítulo III — Acompanhamento e fiscalização
 
-[Artigo 13.º — Entidade acolhedora](anexo/artigo-0013.md)
+[Artigo 13.º — Entidade de acolhimento](anexo/artigo-0013.md)
 
 [Artigo 14.º — Entidade financiadora](anexo/artigo-0014.md)
 
 [Artigo 15.º — Núcleo do bolseiro](anexo/artigo-0015.md)
 
 [Artigo 16.º — Painel consultivo](anexo/artigo-0016.md)
+
+[Artigo 16.º-A — Provedor do bolseiro](anexo/artigo-0016-a.md)
 
 [Artigo 17.º — Cessação do contrato](anexo/artigo-0017.md)
 
