@@ -1,0 +1,13 @@
+###### Artigo 69.º — Início do período de suspensão
+
+1 - O período de suspensão tem início na data da notificação da decisão disciplinar da primeira instância.
+
+2 - Qualquer período de suspensão preventiva é deduzido no período total de suspensão a cumprir.
+
+3 - Tendo por base o principio da equidade, no caso de existência de atrasos no processo de instrução ou noutros procedimentos do controlo de dopagem não imputáveis ao praticante desportivo ou outra pessoa alvo do processo, a instância que aplicar a sanção pode declarar como data de início do período de suspensão uma data anterior, que pode recuar até à data de recolha das amostras ou à data em que ocorreu a última violação da norma antidopagem.
+
+4 - Caso o praticante desportivo ou outra pessoa, quando confrontado com a prova da violação de uma norma, admitir tal infração, pode iniciar o período sancionatório na data da recolha da amostra ou da violação da norma, desde que metade do período sancionatório daí resultante seja cumprido a partir da data da imposição da pena.
+
+5 - Ao praticante desportivo é concedido um crédito equivalente ao período de suspensão provisória relativamente à sanção efetivamente deliberada, caso este respeite e reconheça tal inibição.
+
+6 - O praticante desportivo não pode beneficiar de qualquer redução do seu período de suspensão pelo facto de, em data anterior à sua suspensão provisória, ter decidido não competir ou ter sido suspenso pela sua equipa.
