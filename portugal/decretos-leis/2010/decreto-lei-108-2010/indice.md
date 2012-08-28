@@ -40,9 +40,13 @@
 
 [Artigo 16.º — Consulta e informação do público](artigo-0016.md)
 
-[Artigo 17.º — Obrigações de informação internacionais](artigo-0017.md)
+[Artigo 17.º — Dever de informação internacional](artigo-0017.md)
+
+[Artigo 17.º-A — Disposição transitória](artigo-0017-a.md)
 
 [Artigo 18.º — Entrada em vigor](artigo-0018.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Listas indicativas das características, pressões e impactos a que se referem o n.º 1 do artigo 8.º, o n.º 2 do artigo 9.º, a alínea a) do n.º 1 do artigo 10.º e o n.º 1 do artigo 11.º](anexo-i/anexo.md)
 

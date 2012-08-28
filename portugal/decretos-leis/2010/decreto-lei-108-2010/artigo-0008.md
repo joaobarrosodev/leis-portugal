@@ -8,4 +8,6 @@ b) Uma análise das principais pressões e impactos, designadamente a actividade
 
 c) Uma análise económica e social da utilização dessas águas e do custo da degradação do meio marinho.
 
-2 - A análise das características essenciais e do estado ambiental actual dessas águas, bem como dos principais impactos e pressões deve ter em conta os elementos relativos às águas costeiras, às águas de transição e às águas territoriais abrangidas pela Lei da Água, aprovada pela Lei n.º 58/2005, de 29 de Dezembro, alterada pelo Decreto-Lei n.º 245/2009, de 22 de Setembro, e as avaliações efectuadas em conjunto, no contexto da Convenção OSPAR.
+2 - A análise das características essenciais e do estado ambiental atual dessas águas, bem como dos principais impactes e pressões, deve ter em conta os elementos relativos às águas costeiras, às águas de transição e às águas territoriais abrangidas pela Lei da Água, aprovada pela Lei n.º 58/2005, de 29 de dezembro, e alterada pelos Decretos-Leis n.os 245/2009, de 22 de setembro, e 60/2012, de 14 de março, e as avaliações efetuadas em conjunto, no contexto da Convenção OSPAR.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 201/2012 - Diário da República n.º 165/2012, Série I de 2012-08-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2012-174560), em vigor a partir de 2012-08-28

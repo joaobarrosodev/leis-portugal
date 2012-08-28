@@ -14,6 +14,8 @@ c) Assegurar uma exploração equilibrada, racional e sustentável dos recursos 
 
 4 - As medidas necessárias à prossecução dos objectivos do presente decreto-lei são desenvolvidas de forma coerente e coordenada adoptando-se, sempre que possível, uma abordagem comum em cooperação com os Estados membros ou países terceiros que partilhem com o Estado português as regiões e sub-regiões marinhas.
 
-5 - Com vista a assegurar a abordagem referida no número anterior são utilizadas, sempre que possível e adequado, as estruturas e os mecanismos de cooperação institucional existentes, designadamente os estabelecidos pela Convenção OSPAR e pela Lei da Água, aprovada pela Lei n.º 58/2005, de 29 de Dezembro, alterada pelo Decreto-Lei n.º 245/2009, de 22 de Setembro.
+5 - Com vista a assegurar a abordagem referida no número anterior, são utilizados, sempre que possível e adequado, as estruturas e os mecanismos de cooperação institucional existentes, designadamente os estabelecidos pela Convenção OSPAR e pela Lei da Água, aprovada pela Lei n.º 58/2005, de 29 de dezembro, e alterada pelos Decretos-Leis n.os 245/2009, de 22 de setembro, e 60/2012, de 14 de março.
 
-6 - As autoridades referidas nos n.os 1 e 2 do artigo 4.º devem consultar o Turismo de Portugal, I. P., o Instituto Portuário e dos Transportes Marítimos, I. P., e as administrações portuárias com jurisdição na respectiva subdivisão aquando da elaboração das estratégias marítimas.
+6 - Aquando da elaboração das estratégias marinhas, as autoridades referidas nos n.os 1 e 2 do artigo 4.º devem consultar o Turismo de Portugal, I. P., o Instituto da Mobilidade e dos Transportes, I. P., e as administrações portuárias com jurisdição na respetiva subdivisão.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 201/2012 - Diário da República n.º 165/2012, Série I de 2012-08-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2012-174560), em vigor a partir de 2012-08-28

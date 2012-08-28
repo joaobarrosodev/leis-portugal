@@ -10,7 +10,7 @@ b) Os tipos de medidas constantes do anexo v ao presente decreto-lei, do qual fa
 
 3 - A introdução de qualquer nova medida que preveja restrições ao desenvolvimento da actividade humana deve respeitar o princípio da proporcionalidade, e as entidades referidas no artigo 4.º asseguram que as medidas adoptadas são economicamente eficazes e tecnicamente viáveis, realizando avaliações de impacto e incluindo análises de custo-benefício.
 
-4 - As medidas definidas no n.º 1 são integradas num programa de medidas tendo em conta a legislação aplicável, designadamente a Lei da Água, aprovada pela Lei n.º 58/2005, de 29 de Dezembro, alterada pelo Decreto-Lei n.º 245/2009, de 22 de Setembro, o Decreto-Lei n.º 152/97, de 19 de Junho, alterado pelo Decreto-Lei n.º 348/98, de 9 de Novembro, pelo Decreto-Lei n.º 261/99, de 7 de Julho, pelo Decreto-Lei n.º 172/2001, de 26 de Maio, pelo Decreto-Lei n.º 149/2004, de 22 de Junho, e pelo Decreto-Lei n.º 198/2008, de 8 de Outubro, o Decreto-Lei n.º 135/2009, de 3 de Março, os acordos internacionais, bem como a legislação em vigor relativa a normas de qualidade ambiental no domínio da política da água.
+4 - As medidas definidas no n.º 1 são integradas num programa de medidas tendo em conta a legislação aplicável, designadamente a Lei da Água, aprovada pela Lei n.º 58/2005, de 29 de dezembro, e alterada pelos Decretos-Leis n.os 245/2009, de 22 de setembro, e 60/2012, de 14 de março, o Decreto-Lei n.º 152/97, de 19 de junho, alterado pelos Decretos-Leis n.os 348/98, de 9 de novembro, 261/99, de 7 de julho, 172/2001, de 26 de maio, 149/2004, de 22 de junho, e 198/2008, de 8 de outubro, o Decreto-Lei n.º 135/2009, de 3 de junho, alterado e republicado pelo Decreto-Lei n.º 113/2012, de 23 de maio, os acordos internacionais, bem como a legislação em vigor relativa a normas de qualidade ambiental no domínio da política da água.
 
 5 - Na elaboração dos programas de medidas previstos no número anterior, as entidades referidas no artigo 4.º têm em conta:
 
@@ -27,3 +27,5 @@ b) Áreas protegidas, classificadas ao abrigo do regime jurídico da conservaç�
 7 - As medidas referidas no número anterior devem contribuir para a constituição de redes coerentes e representativas das áreas marinhas classificadas cobrindo de forma adequada a diversidade dos ecossistemas que as constituem.
 
 8 - As entidades referidas no artigo 4.º asseguram a execução dos programas de medidas estabelecidos ao abrigo do presente artigo no prazo de um ano a contar da data da sua elaboração e indicam as modalidades de execução das mesmas e o modo como estas contribuem para o cumprimento das metas ambientais estabelecidas ao abrigo do artigo 10.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 201/2012 - Diário da República n.º 165/2012, Série I de 2012-08-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2012-174560), em vigor a partir de 2012-08-28

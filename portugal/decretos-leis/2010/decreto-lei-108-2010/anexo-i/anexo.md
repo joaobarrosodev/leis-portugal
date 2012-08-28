@@ -99,3 +99,5 @@ i) Introdução de micróbios patogénicos;
 ii) Introdução de espécies não indígenas, transferências de espécies e repovoamentos;
 
 iii) Capturas não intencionais de espécies não-alvo (devida, nomeadamente, à pesca comercial e lúdica) associada à extracção selectiva de espécies.
+
+> Alterado pelo/a Anexo do/a [Decreto-Lei n.º 201/2012 - Diário da República n.º 165/2012, Série I de 2012-08-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2012-174560), em vigor a partir de 2012-08-28
