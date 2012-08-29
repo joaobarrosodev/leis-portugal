@@ -56,6 +56,6 @@
 
 [Artigo 27.º — Norma interpretativa](artigo-0027.md)
 
-[Artigo 28.º — Vigência](artigo-0028.md)
+[Artigo 28.º — Entrada em vigor e produção de efeitos](artigo-0028.md)
 
 [Assinatura](assinatura.md)
