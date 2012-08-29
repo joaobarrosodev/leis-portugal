@@ -32,4 +32,6 @@ h) O transporte turístico efectuado no âmbito de uma viagem turística, nos te
 
 i) A prestação de serviços ligados ao acolhimento turístico, nomeadamente a organização de visitas a museus, monumentos históricos e outros locais de relevante interesse turístico.
 
-3 - Encontra-se excluída do disposto no n.º 1 a comercialização de serviços que não constituam viagens organizadas, feita através de meios telemáticos ou da Internet, por empreendimentos turísticos, empresas transportadoras, estabelecimentos, iniciativas ou projectos declarados de interesse para o turismo e entidades que prossigam atribuições públicas de promoção de Portugal ou das suas regiões enquanto destino turístico.
+3 - Encontra-se excluída do disposto no n.º 1 a comercialização de serviços que não constituam viagens organizadas, feita através de meios telemáticos ou da Internet, por empreendimentos turísticos e empresas transportadoras.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 199/2012 - Diário da República n.º 164/2012, Série I de 2012-08-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/199-2012-174544), em vigor a partir de 2012-08-29

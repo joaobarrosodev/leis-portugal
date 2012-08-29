@@ -28,7 +28,7 @@
 
 #### Secção II — Regimes especiais
 
-[Artigo 10.º — Empresas estabelecidas na União Europeia](artigo-0010.md)
+[Artigo 10.º — Livre prestação de serviços](artigo-0010.md)
 
 [Artigo 11.º — Instituições de economia social](artigo-0011.md)
 
@@ -123,3 +123,7 @@
 [Artigo 48.º — Norma revogatória](artigo-0048.md)
 
 [Artigo 49.º — Entrada em vigor](artigo-0049.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo — (a que se refere o artigo 3.º)](anexo/anexo.md)

@@ -9,3 +9,5 @@
 4 - As cauções que se mantenham válidas são accionadas nos termos previstos no artigo 33.º, com as necessárias adaptações, podendo ser accionadas as cauções prestadas pela agência com quem o cliente contratou directamente ou pela agência que organizou a viagem, sem prejuízo do direito de regresso nos termos legais.
 
 5 - Nos casos previstos na parte final do número anterior, pode ser accionado o FGVT quando a caução não cubra o montante total da dívida, e a agência solidariamente responsável tenha já prestado a sua contribuição inicial para o FGVT.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 199/2012 - Diário da República n.º 164/2012, Série I de 2012-08-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/199-2012-174544), em vigor a partir de 2012-08-29

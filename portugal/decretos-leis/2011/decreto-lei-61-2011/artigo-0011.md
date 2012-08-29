@@ -1,6 +1,6 @@
 ###### Artigo 11.º — Instituições de economia social
 
-1 - As associações, misericórdias, instituições privadas de solidariedade social, institutos públicos, cooperativas e outras entidades sem fins lucrativos podem organizar viagens estando isentas de inscrição no RNAVT, desde que se verifiquem os seguintes requisitos cumulativos:
+1 - As associações, misericórdias, instituições privadas de solidariedade social, cooperativas e outras entidades sem fins lucrativos podem organizar viagens estando isentas de inscrição no RNAVT, desde que se verifiquem os seguintes requisitos cumulativos:
 
 a) A organização de viagens não tenha fim lucrativo;
 
@@ -13,3 +13,5 @@ d) Não sejam utilizados meios publicitários para a sua promoção dirigidos ao
 2 - Para efeitos do disposto na alínea c) do número anterior, entende-se que as viagens se realizam de forma ocasional e esporádica quando não ultrapassem o número de cinco por ano.
 
 3 - As entidades referidas no n.º 1 devem contratar um seguro de responsabilidade civil que cubra os riscos decorrentes das viagens a realizar.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 199/2012 - Diário da República n.º 164/2012, Série I de 2012-08-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/199-2012-174544), em vigor a partir de 2012-08-29
