@@ -1,6 +1,6 @@
 ###### Artigo 14.º — Deveres gerais
 
-1 - O pessoal docente está obrigado ao cumprimento dos deveres estabelecidos para os funcionários e agentes da Administração Pública em geral.
+1 - O pessoal docente está obrigado ao cumprimento dos deveres estabelecidos, em geral, para os trabalhadores que exercem funções públicas.
 
 2 - O pessoal docente, no exercício das funções que lhe estão atribuídas nos termos do presente Estatuto, está ainda obrigado ao cumprimento dos seguintes deveres profissionais:
 
@@ -24,10 +24,12 @@ i) Aceitar os cargos de natureza pedagógico-administrativa para que tenha sido 
 
 j) Aceitar o exercício das funções de acompanhamento e apoio à realização do período probatório;
 
-l) Aceitar a designação como júri no procedimento de transição para o 6.º escalão da carreira docente;
+l) (Revogada).
 
 m) Intervir no processo de avaliação nos termos do presente Estatuto;
 
 n) Promover a liberdade, a democracia e os direitos humanos através da educação;
 
 o) Pugnar pela dignidade profissional e pelo estrito cumprimento do conteúdo funcional da profissão.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 20/2012/M - Diário da República n.º 167/2012, Série I de 2012-08-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2012-174791), em vigor a partir de 2012-08-30

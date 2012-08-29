@@ -16,6 +16,8 @@ e) O direito de eleger e ser eleito para órgãos colegiais ou singulares dos es
 
 3 - O direito de participação pode ainda ser exercido, através das organizações profissionais e sindicais do pessoal docente, em órgãos que, no âmbito regional, prevejam a representação do pessoal docente.
 
-4 - As direcções das associações sindicais da Região Autónoma da Madeira ou com delegações na mesma, com estatutos publicados respectivamente no Jornal Oficial da RAM, 3.ª série, e no Boletim de Trabalho e Emprego, solicitam a dispensa de serviço docente dos seus membros à Secretaria Regional de Educação e Cultura, sem prejuízo da legislação nacional que lhes é aplicável.
+4 - As direções das associações sindicais representativas dos docentes da RAM solicitam a dispensa de serviço docente dos seus membros à Secretaria Regional da Educação e Recursos Humanos, sem prejuízo da legislação nacional que lhes é aplicável.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 20/2012/M - Diário da República n.º 167/2012, Série I de 2012-08-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2012-174791), em vigor a partir de 2012-08-30
 
 > Retificado pelo/a [Declaração de Rectificação n.º 21/2008 - Diário da República n.º 81/2008, Série I de 2008-04-24](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/21-2008-249550), em vigor a partir de 2008-02-26

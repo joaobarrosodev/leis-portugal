@@ -45,3 +45,5 @@ g) Planificação das aulas e instrumentos de avaliação utilizados com os alun
 4 - Para efeitos do disposto na alínea c) do número anterior, deve o órgão de administração e gestão calendarizar a observação, pelos avaliadores referidos no n.º 1, de, pelo menos, três aulas leccionadas pelo docente por ano escolar.
 
 5 - Para efeitos do disposto na alínea d) do n.º 2, são consideradas as acções de formação contínua que incidam sobre conteúdos de natureza científico-didáctica com estreita ligação à matéria curricular que lecciona, bem como as relacionadas com as necessidades da escola definidas no respectivo projecto educativo ou plano de escola.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto Legislativo Regional n.º 20/2012/M - Diário da República n.º 167/2012, Série I de 2012-08-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2012-174791), em vigor a partir de 2012-08-30

@@ -30,4 +30,6 @@ d) A impossibilidade de nova candidatura, a qualquer título, à docência, no m
 
 9 - A atribuição ao docente provido em lugar do quadro de duas classificações consecutivas ou de três interpoladas de Insuficiente determina a não distribuição de serviço lectivo no ano imediatamente subsequente e a sujeição do mesmo ao regime de reclassificação ou de reconversão profissional nos termos da lei.
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto Legislativo Regional n.º 20/2012/M - Diário da República n.º 167/2012, Série I de 2012-08-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2012-174791), em vigor a partir de 2012-08-30
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 17/2010/M - Diário da República n.º 160/2010, Série I de 2010-08-18](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/17-2010-343611), em vigor a partir de 2010-08-19

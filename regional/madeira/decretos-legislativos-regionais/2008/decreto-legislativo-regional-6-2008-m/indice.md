@@ -104,7 +104,7 @@
 
 [Artigo 28.º — Estrutura](anexo-i/artigo-0028.md)
 
-[Artigo 29.º — Quadros de escola e de instituição de educação especial](anexo-i/artigo-0029.md)
+[Artigo 29.º — Quadros de escola](anexo-i/artigo-0029.md)
 
 [Artigo 30.º — Quadros de zona pedagógica](anexo-i/artigo-0030.md)
 
@@ -112,15 +112,15 @@
 
 ### Capítulo VI — Vinculação
 
-[Artigo 32.º — Vinculação](anexo-i/artigo-0032.md)
+[Artigo 32.º — Modalidades](anexo-i/artigo-0032.md)
 
-[Artigo 33.º — Nomeação provisória](anexo-i/artigo-0033.md)
+[Artigo 33.º — Contrato por tempo indeterminado](anexo-i/artigo-0033.md)
 
 [Artigo 34.º — Período probatório](anexo-i/artigo-0034.md)
 
-[Artigo 35.º — Nomeação definitiva](anexo-i/artigo-0035.md)
+[Artigo 35.º — Ingresso na carreira](anexo-i/artigo-0035.md)
 
-[Artigo 36.º — Contrato administrativo de provimento](anexo-i/artigo-0036.md)
+[Artigo 36.º — Contrato a termo resolutivo](anexo-i/artigo-0036.md)
 
 ### Capítulo VII — Carreira docente
 
@@ -201,6 +201,8 @@
 [Artigo 67.º — Autorização da mobilidade](anexo-i/artigo-0067.md)
 
 [Artigo 68.º — Transição entre níveis de ensino e grupos de recrutamento](anexo-i/artigo-0068.md)
+
+### Subcapítulo II — Exercício de funções docentes por outros funcionários
 
 [Artigo 69.º — Exercício a tempo inteiro de funções docentes](anexo-i/artigo-0069.md)
 

@@ -1,6 +1,6 @@
 ###### Artigo 96.º — Licença sem vencimento de longa duração
 
-1 - O docente provido definitivamente num lugar dos quadros com, pelo menos, cinco anos de serviço docente efectivo pode requerer licença sem vencimento de longa duração.
+1 - O docente com contrato por tempo indeterminado com, pelo menos, cinco anos de serviço docente efetivo pode requerer licença sem vencimento de longa duração.
 
 2 - O início e o termo da licença sem vencimento de longa duração são preferencialmente coincidentes com as datas de início e de termo do ano escolar.
 
@@ -11,3 +11,5 @@
 5 - O disposto nos números anteriores não prejudica a possibilidade de o docente se apresentar a concurso para colocação num lugar dos quadros, quando não existir vaga no quadro de origem.
 
 6 - No caso de o docente não obter colocação por concurso em lugar do quadro, mantém-se na situação de licença sem vencimento de longa duração, com os direitos previstos nos números anteriores.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 20/2012/M - Diário da República n.º 167/2012, Série I de 2012-08-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2012-174791), em vigor a partir de 2012-08-30

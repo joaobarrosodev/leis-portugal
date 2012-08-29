@@ -4,6 +4,10 @@
 
 a) A prevenção e redução dos riscos profissionais, individuais e colectivos, através da adopção de programas específicos dirigidos à melhoria do ambiente de trabalho e promoção das condições de higiene, saúde e segurança dos postos de trabalho;
 
-b) A prevenção e tratamento das doenças que venham a ser definidas por portaria conjunta dos Secretários Regionais dos Assuntos Sociais e de Educação e Cultura, como resultando necessária e directamente do exercício continuado da função docente.
+b) A prevenção e tratamento das doenças que venham a ser definidas por portaria conjunta dos Secretários Regionais dos Assuntos Sociais e da Educação e Recursos Humanos, como resultando necessária e diretamente do exercício continuado da função docente;
+
+c) Apoio e incentivo ao docente no tratamento, recuperação e reintegração socioprofissional num processo de responsabilização, resultante de situações de alcoolismo ou toxicodependências nos termos do n.º 6 do artigo 25.º do Estatuto.
 
 2 - O direito à segurança na actividade profissional compreende ainda a penalização da prática de ofensa corporal ou outra violência sobre o docente no exercício das suas funções ou por causa destas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 20/2012/M - Diário da República n.º 167/2012, Série I de 2012-08-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2012-174791), em vigor a partir de 2012-08-30
