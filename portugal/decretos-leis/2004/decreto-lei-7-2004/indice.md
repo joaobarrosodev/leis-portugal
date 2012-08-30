@@ -18,7 +18,7 @@
 
 [Artigo 6.º — Exclusões](artigo-0006.md)
 
-[Artigo 7.º — Providências restritivas](artigo-0007.md)
+[Artigo 7.º — Medidas restritivas](artigo-0007.md)
 
 [Artigo 8.º — Actuação em caso de urgência](artigo-0008.md)
 

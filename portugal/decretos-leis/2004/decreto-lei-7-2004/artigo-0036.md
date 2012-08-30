@@ -4,7 +4,7 @@
 
 2 - Cabe às entidades de supervisão, além das atribuições gerais já assinaladas e das que lhes forem especificamente atribuídas:
 
-a) Adoptar as providências restritivas previstas nos artigos 7.º e 8.º;
+a) Adotar as medidas restritivas previstas nos artigos 7.º e 8.º;
 
 b) Elaborar regulamentos e dar instruções sobre práticas a ser seguidas para cumprimento do disposto no presente diploma;
 
@@ -25,3 +25,5 @@ b) Publicitar outras informações, nomeadamente decisões judiciais neste domí
 c) Promover as comunicações à Comissão Europeia e ao Estado membro de origem previstas no artigo 9.º;
 
 d) Em geral, desempenhar a função de entidade permanente de contacto com os outros Estados membros e com a Comissão Europeia, sem prejuízo das competências que forem atribuídas a entidades sectoriais de supervisão.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 46/2012 - Diário da República n.º 167/2012, Série I de 2012-08-29](https://diariodarepublica.pt/dr/detalhe/lei/46-2012-174793), em vigor a partir de 2012-08-30

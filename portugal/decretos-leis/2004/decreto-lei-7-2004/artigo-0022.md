@@ -20,4 +20,6 @@
 
 11 - É proibido o envio de comunicações publicitárias por via electrónica às pessoas constantes das listas prescritas nos n.os 7 e 8.
 
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 46/2012 - Diário da República n.º 167/2012, Série I de 2012-08-29](https://diariodarepublica.pt/dr/detalhe/lei/46-2012-174793), em vigor a partir de 2012-08-30
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 62/2009 - Diário da República n.º 48/2009, Série I de 2009-03-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2009-604821), em vigor a partir de 2009-05-09

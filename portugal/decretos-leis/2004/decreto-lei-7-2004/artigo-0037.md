@@ -2,9 +2,9 @@
 
 1 - Constitui contra-ordenação sancionável com coima de (euro) 2500 a (euro) 50000 a prática dos seguintes actos pelos prestadores de serviços:
 
-a) A não disponibilização ou a prestação de informação aos destinatários regulada nos artigos 10.º, 13.º, 21.º, 22.º, n.º 6, e 28.º, n.º 1, do presente diploma;
+a) A não disponibilização ou a prestação de informação aos destinatários regulada nos artigos 10.º, 13.º e 21.º e no n.º 1 do artigo 28.º;
 
-b) O envio de comunicações não solicitadas, com inobservância dos requisitos legais previstos no artigo 22.º;
+b) (Revogada);
 
 c) A não disponibilização aos destinatários, quando devido, de dispositivos de identificação e correcção de erros de introdução, tal como previsto no artigo 27.º;
 
@@ -33,3 +33,5 @@ f) A prática com reincidência das infracções previstas no n.º 1.
 4 - A negligência é sancionável nos limites da coima aplicável às infracções previstas no n.º 1.
 
 5 - A prática da infracção por pessoa colectiva agrava em um terço os limites máximo e mínimo da coima.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 46/2012 - Diário da República n.º 167/2012, Série I de 2012-08-29](https://diariodarepublica.pt/dr/detalhe/lei/46-2012-174793)
