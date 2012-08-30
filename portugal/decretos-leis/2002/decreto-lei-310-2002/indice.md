@@ -6,7 +6,7 @@
 
 [Artigo 1.º — Âmbito](artigo-0001.md)
 
-[Artigo 2.º — Licenciamento do exercício das actividades](artigo-0002.md)
+[Artigo 2.º — Acesso e exercício das atividades](artigo-0002.md)
 
 [Artigo 3.º — Delegação e subdelegação de competências](artigo-0003.md)
 
@@ -78,13 +78,15 @@
 
 [Artigo 18.º — Licença](artigo-0018.md)
 
-### Capítulo VI — Licenciamento do exercício da actividade de exploração de máquinas de diversão
+### Capítulo VI — Regime de exercício da atividade de exploração de máquinas de diversão
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 204/2012 - Diário da República n.º 167/2012, Série I de 2012-08-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-2012-174799), em vigor a partir de 2012-08-30
 
 [Artigo 19.º — Âmbito](artigo-0019.md)
 
 [Artigo 20.º — Registo](artigo-0020.md)
 
-[Artigo 21.º — Instrução do pedido de registo](artigo-0021.md)
+[Artigo 21.º — Comunicação do registo](artigo-0021.md)
 
 [Artigo 22.º — Temas dos jogos](artigo-0022.md)
 
@@ -114,7 +116,9 @@
 
 [Artigo 34.º — Diversões carnavalescas proibidas](artigo-0034.md)
 
-### Capítulo VIII — Regime do exercício da actividade de exploração de máquinas de diversão
+### Capítulo VIII — Regime de exercício da atividade de agências de venda de bilhetes para espetáculos públicos
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 204/2012 - Diário da República n.º 167/2012, Série I de 2012-08-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-2012-174799), em vigor a partir de 2012-08-30
 
 > Alterado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 48/2011 - Diário da República n.º 65/2011, Série I de 2011-04-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2011-277581), em vigor a partir de 2011-05-02
 
@@ -167,6 +171,8 @@
 ### Capítulo XIV — Disposições finais e transitórias
 
 [Artigo 53.º — Regulamentos municipais e taxas](artigo-0053.md)
+
+[Artigo 53.º-A — Tramitação desmaterializada](artigo-0053-a.md)
 
 [Artigo 54.º — Norma revogatória](artigo-0054.md)
 

@@ -15,3 +15,5 @@ d) Licença de recinto, emitida pela Direcção-Geral dos Espectáculos, quando 
 3 - A câmara municipal pode recusar a concessão ou a renovação da licença de exploração, sempre que tal medida se justifique.
 
 4 - A transferência de máquinas de diversão para local diferente do constante da licença de exploração deve ser precedida de comunicação ao presidente da câmara respectivo.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 204/2012 - Diário da República n.º 167/2012, Série I de 2012-08-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-2012-174799), em vigor a partir de 2012-08-30
