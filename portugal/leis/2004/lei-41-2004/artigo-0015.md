@@ -1,9 +1,13 @@
 ###### Artigo 15.º — Processamento e aplicação de coimas
 
-1 - Compete à Comissão Nacional de Protecção de Dados a instauração, instrução e arquivamento de processos de contra-ordenação e a aplicação de coimas por violação do disposto no n.º 3 do artigo 4.º, nos artigos 5.º e 6.º, nos n.os 1 a 5 do artigo 7.º, nos n.os 2 e 4 do artigo 8.º, nos n.os 1 e 2 do artigo 10.º e no artigo 13.º
+1 - Compete à CNPD a instauração, instrução e arquivamento de processos de contraordenação, bem como a aplicação de admoestações, coimas e sanções acessórias, por violação do disposto no n.º 9 do artigo 3.º, no artigo 3.º-A, no n.º 3 do artigo 4.º, nos artigos 5.º, 6.º e 7.º, nos n.os 1, 2 e 4 do artigo 8.º, no artigo 10.º, no artigo 13.º, nos n.os 1 a 4 do artigo 13.º-A, nos n.os 1 e 3 do artigo 13.º-B e na alínea l) do n.º 1 do artigo 14.º
 
-2 - A instauração e arquivamento de processos de contra-ordenação e a respectiva aplicação de coimas relativos aos restantes ilícitos previstos no artigo anterior são da competência do conselho de administração do ICP-ANACOM, cabendo a instrução dos mesmos aos respectivos serviços.
+2 - Compete ao ICP-ANACOM a instauração, instrução e arquivamento de processos de contraordenação, bem como a aplicação de admoestações, coimas e sanções acessórias, por violação do disposto nos n.os 1, 2, 3 e 10 do artigo 3.º, nos n.os 1 e 2 do artigo 4.º, no artigo 9.º, no artigo 11.º, no artigo 13.º-E e na alínea m) do n.º 1 do artigo 14.º
 
-3 - As competências previstas no número anterior podem ser delegadas.
+3 - A instauração de processos de contraordenação e a respetiva aplicação de coimas relativos aos ilícitos previstos no número anterior são da competência do conselho de administração do ICP-ANACOM, cabendo a instrução aos respetivos serviços.
 
-4 - O montante das coimas reverte para o Estado em 60% e para a Comissão Nacional de Protecção de Dados ou para o ICP-ANACOM, conforme os casos, em 40%.
+4 - As competências previstas no número anterior podem ser delegadas.
+
+5 - O montante das coimas reverte para o Estado em 60 % e para a CNPD ou para o ICP-ANACOM, consoante os casos, em 40 %.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 46/2012 - Diário da República n.º 167/2012, Série I de 2012-08-29](https://diariodarepublica.pt/dr/detalhe/lei/46-2012-174793), em vigor a partir de 2012-08-30

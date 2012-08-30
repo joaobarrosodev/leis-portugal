@@ -1,13 +1,11 @@
 ###### Artigo 5.º — Armazenamento e acesso à informação
 
-1 - A utilização das redes de comunicações electrónicas para o armazenamento de informações ou para obter acesso à informação armazenada no equipamento terminal de um assinante ou de qualquer utilizador é apenas permitida quando estejam reunidas as seguintes condições:
+1 - O armazenamento de informações e a possibilidade de acesso à informação armazenada no equipamento terminal de um assinante ou utilizador apenas são permitidos se estes tiverem dado o seu consentimento prévio, com base em informações claras e completas nos termos da Lei de Proteção de Dados Pessoais, nomeadamente quanto aos objetivos do processamento.
 
-a) Serem fornecidas ao assinante ou utilizador em causa informações claras e completas, nomeadamente sobre os objectivos do processamento, em conformidade com o disposto na Lei da Protecção de Dados Pessoais;
+2 - O disposto no presente artigo e no artigo anterior não impede o armazenamento técnico ou o acesso:
 
-b) Ser dado ao assinante ou ao utilizador o direito de recusar esse processamento.
+a) Que tenha como única finalidade transmitir uma comunicação através de uma rede de comunicações eletrónicas;
 
-2 - O disposto no número anterior e no n.º 1 do artigo 4.º não impede o armazenamento automático, intermédio e transitório ou o acesso estritamente necessários para:
+b) Estritamente necessário ao fornecedor para fornecer um serviço da sociedade de informação solicitado expressamente pelo assinante ou utilizador.
 
-a) Efectuar ou facilitar a transmissão de uma comunicação através de uma rede de comunicações electrónicas;
-
-b) Fornecer um serviço no âmbito da sociedade da informação que tenha sido explicitamente solicitado pelo assinante ou por qualquer utilizador.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 46/2012 - Diário da República n.º 167/2012, Série I de 2012-08-29](https://diariodarepublica.pt/dr/detalhe/lei/46-2012-174793), em vigor a partir de 2012-08-30
