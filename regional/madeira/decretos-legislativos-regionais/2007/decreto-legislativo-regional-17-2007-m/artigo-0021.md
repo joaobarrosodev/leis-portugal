@@ -8,7 +8,7 @@
 
 4 - A estrutura nuclear dos serviços bem como a definição das atribuições e competências das respectivas unidades orgânicas são aprovadas por portaria conjunta do membro do Governo Regional competente e dos membros do Governo Regional que tutelam a área das finanças e da Administração Pública.
 
-5 - As unidades orgânicas flexíveis são criadas, alteradas ou extintas por despacho do membro do Governo Regional competente, sob proposta do dirigente máximo do serviço, que definirá as respectivas atribuições e competências, bem como a afectação ou reafectação do pessoal do respectivo quadro, no âmbito do limite máximo previamente fixado no decreto regulamentar regional de criação do serviço.
+5 - As unidades orgânicas flexíveis são criadas, alteradas ou extintas por despacho do membro do Governo Regional competente, sob proposta do dirigente máximo do serviço, que definirá as respetivas atribuições e competências, observando o limite máximo previamente fixado por portaria dos membros do Governo Regional responsáveis pelo serviço e pelas áreas das finanças e da administração pública.
 
 6 - A criação, alteração ou extinção de unidades orgânicas no âmbito da estrutura flexível visa assegurar a permanente adequação do serviço às necessidades de funcionamento e de optimização dos recursos, tendo em conta uma programação e controlo criteriosos dos custos e resultados.
 
@@ -17,3 +17,7 @@
 8 - Quando estejam em causa funções de carácter predominantemente administrativo, no âmbito das direcções de serviços ou das divisões, podem ser criadas, alteradas ou extintas secções ou áreas de coordenação, mediante despacho do dirigente máximo do serviço.
 
 9 - A organização por especialidade não deve prejudicar a mobilidade funcional dos dirigentes e do restante pessoal.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 24/2012/M - Diário da República n.º 168/2012, Série I de 2012-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/24-2012-174815), em vigor a partir de 2012-08-31
+
+> Retificado pelo/a [Declaração de Rectificação n.º 1/2008 - Diário da República n.º 3/2008, Série I de 2008-01-04](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/1-2008-386779), em vigor a partir de 2007-12-01

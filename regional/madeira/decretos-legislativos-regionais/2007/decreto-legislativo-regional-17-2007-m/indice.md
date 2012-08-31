@@ -66,6 +66,8 @@
 
 [Artigo 23.º — Cargos dirigentes](artigo-0023.md)
 
+[Artigo 23.º-A — Regulamentos internos](artigo-0023-a.md)
+
 ### Capítulo VI — Da criação, reestruturação, fusão e extinção de serviços
 
 [Artigo 24.º — Natureza e conteúdo dos diplomas](artigo-0024.md)
@@ -90,6 +92,10 @@
 
 [Artigo 32.º — Designação](artigo-0032.md)
 
+[Artigo 32.º-A — Recrutamento e designação dos membros do conselho diretivo](artigo-0032-a.md)
+
+[Artigo 32.º-B — Regime especial](artigo-0032-b.md)
+
 [Artigo 33.º — Publicações](artigo-0033.md)
 
 ### Capítulo IX — Disposições finais e transitórias
@@ -103,3 +109,5 @@
 [Artigo 37.º — Revogação](artigo-0037.md)
 
 [Artigo 38.º — Entrada em vigor](artigo-0038.md)
+
+[Assinatura](assinatura.md)

@@ -14,4 +14,6 @@ e) A dotação de lugares de direcção superior e de direcção intermédia do 
 
 f) O estatuto remuneratório dos chefes de equipa multidisciplinar, se aplicável.
 
-2 - A aprovação e alteração dos quadros de pessoal são feitas por portaria conjunta do membro do Governo Regional da tutela e dos membros do Governo Regional responsáveis pelas áreas das finanças e da Administração Pública.
+2 - (Revogado).
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 24/2012/M - Diário da República n.º 168/2012, Série I de 2012-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/24-2012-174815), em vigor a partir de 2012-08-31
