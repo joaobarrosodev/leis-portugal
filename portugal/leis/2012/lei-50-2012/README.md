@@ -1,0 +1,16 @@
+# Lei n.º 50/2012
+
+Aprova o regime jurídico da atividade empresarial local e das participações locais e revoga as Leis n.os 53-F/2006,
+
+- Identificador: `pt:dre:174825:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2012-67570784)
+- Registo no leis-portugal: `data/portugal/leis/2012/lei-50-2012.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2012-08-31 | Lei n.º 50/2012 |
