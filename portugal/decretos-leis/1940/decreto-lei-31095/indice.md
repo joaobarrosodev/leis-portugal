@@ -468,7 +468,11 @@
 
 ### Capítulo IX — Dos serviços municipalizados
 
+> Revogado pelo/a Artigo 71.º do/a [Lei n.º 50/2012 - Diário da República n.º 169/2012, Série I de 2012-08-31](https://diariodarepublica.pt/dr/detalhe/lei/50-2012-174825), em vigor a partir de 2012-09-01
+
 #### Secção I — Instituïção, objecto e fim
+
+> Revogado pelo/a Artigo 71.º do/a [Lei n.º 50/2012 - Diário da República n.º 169/2012, Série I de 2012-08-31](https://diariodarepublica.pt/dr/detalhe/lei/50-2012-174825), em vigor a partir de 2012-09-01
 
 [Artigo 164.º](anexo-codigo-administrativo/artigo-0164.md)
 
@@ -480,11 +484,13 @@
 
 #### Secção II — Administração
 
+> Revogado pelo/a Artigo 71.º do/a [Lei n.º 50/2012 - Diário da República n.º 169/2012, Série I de 2012-08-31](https://diariodarepublica.pt/dr/detalhe/lei/50-2012-174825), em vigor a partir de 2012-09-01
+
 [Artigo 168.º](anexo-codigo-administrativo/artigo-0168.md)
 
 [Artigo 169.º](anexo-codigo-administrativo/artigo-0169.md)
 
-[Artigo 170.º — Compete aos conselhos de administração:](anexo-codigo-administrativo/artigo-0170.md)
+[Artigo 170.º](anexo-codigo-administrativo/artigo-0170.md)
 
 [Artigo 171.º](anexo-codigo-administrativo/artigo-0171.md)
 
