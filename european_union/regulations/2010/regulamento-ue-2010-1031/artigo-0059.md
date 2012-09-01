@@ -64,6 +64,6 @@ b) Que seja estabelecido um mecanismo para o tratamento de reclamações e a ret
 
 c) Que as autoridades nacionais competentes podem retirar a autorização concedida ao abrigo do n.º 5 caso uma pessoa referida no n.º 1 tenha infringido séria e sistematicamente as disposições dos n.^os^ 2 e 3.
 
-7. Os clientes dos licitantes referidos no n.º 1 do presente artigo podem dirigir reclamações que possam ter em relação ao cumprimento das regras de conduta previstas no n.º 2 às autoridades competentes referidas no n.º 3, em conformidade com as regras processuais estabelecidas para o tratamento de tais reclamações no Estado-Membro em que as pessoas referidas no n.º 1 são supervisionadas.
+7. Os clientes dos licitantes referidos no n.º 1 podem dirigir reclamações que possam ter em relação ao cumprimento das regras de conduta previstas nos n.^os^ 2 e 3 às autoridades competentes referidas no n.º 4, em conformidade com as regras processuais estabelecidas para o tratamento de tais reclamações no Estado-Membro em que as pessoas referidas no n.º 1 são supervisionadas.
 
 8. As pessoas referidas no n.º 1 que sejam admitidas a leilões de uma plataforma de leilões nos termos dos artigos 18.º a 20.º devem ser autorizadas, sem necessidade de cumprimento de outros requisitos jurídicos ou administrativos dos Estados-Membros, a prestar serviços de licitação aos clientes referidos no artigo 19.º, n.º 3, alínea a).

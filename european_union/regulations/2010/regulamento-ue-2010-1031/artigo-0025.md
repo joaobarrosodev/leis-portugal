@@ -44,6 +44,6 @@ Nesses relatórios, o supervisor de leilões deve indicar claramente se o proces
 
 O relatório deve indicar claramente a natureza da infracção ou do incumprimento. Deve também formular recomendações precisas para resolver a situação, propondo um calendário de execução. Se adequado, a Comissão pode recomendar a suspensão da plataforma de leilões em causa. O supervisor de leilões deve proceder a uma revisão permanente do seu relatório elaborado em cumprimento do presente número e apresentar actualizações trimestrais aos Estados-Membros, à Comissão e à plataforma de leilões em causa.
 
-6. Os pareceres emitidos ao abrigo do artigo 7.º, n.º 7, ou do artigo 8.º, n.º 3, do presente regulamento pelo supervisor de leilões fazem parte integrante das suas funções ao abrigo do presente artigo.
+6. O supervisor de leilões emite pareceres ao abrigo do artigo 7.º, n.º 7, e do artigo 8.º, n.º 3, e conforme estabelecido no anexo III. Os pareceres devem ser emitidos dentro de um prazo razoável.
 
 7. Os relatórios e pareceres previstos no presente artigo devem ser elaborados num formato compreensível, normalizado e facilmente acessível a determinar conforme especificado no contrato de designação do supervisor de leilões.

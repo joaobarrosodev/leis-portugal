@@ -6,6 +6,8 @@
 
 3. Em circunstâncias excepcionais, após consulta ao supervisor de leilões e obtenção do seu parecer sobre a matéria, as plataformas de leilões podem alterar o horário dos períodos de licitação, mediante notificação a todos os possíveis interessados. A plataforma de leilões em questão deve ter na máxima consideração o parecer do supervisor de leilões.
 
+Caso o supervisor de leilões não tenha sido designado com uma antecedência mínima de um mês relativamente ao início do leilão em causa, a plataforma de leilões pode proceder à alteração prevista do calendário.
+
 4. O mais tardar a partir do sexto leilão, a plataforma de leilões designada nos termos do artigo 26.º, n.º 1 ou 2, realiza leilões de licenças de emissão abrangidas pelo capítulo III da Directiva 2003/87/CE pelo menos uma vez por semana e leilões de licenças de emissão abrangidas pelo capítulo II da Directiva 2003/87/CE pelo menos de dois em dois meses, com a ressalva de que, em 2012, as referidas plataformas realizam leilões de licenças de emissão abrangidas pelo capítulo III da referida Directiva pelo menos uma vez por mês.
 
 Nenhuma outra plataforma de leilões pode realizar leilões num dos dias, de um máximo de dois dias por semana, durante os quais uma plataforma de leilões designada ao abrigo do artigo 26.º, n.^os^ 1 ou 2, efectue leilões. Caso a plataforma de leilões designada ao abrigo do artigo 26.º, n.^os^ 1 ou 2, realize leilões em mais de dois dias por semana, esta deve determinar e publicar em que dois dias não podem ser realizados outros leilões. Deve fazê-lo o mais tardar quando procede à determinação e publicação referidas no artigo 11.º, n.º 1.
