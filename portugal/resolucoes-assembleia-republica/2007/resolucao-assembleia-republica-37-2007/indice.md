@@ -36,4 +36,6 @@
 
 [Artigo 13.º — Disposições finais](artigo-0013.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Linhas orientadoras de reestruturação do Canal Parlamento e do portal da Assembleia da República](anexo/anexo.md)
