@@ -19,3 +19,5 @@ f) Acompanhar as operações de dívida pública directa e executar a tramitaç�
 g) Prestar ao Estado e a outras entidades públicas serviços de consultadoria e assistência técnicas, bem como gerir dívidas de entidades do sector público administrativo, mediante a celebração de contratos de gestão, desde que tais prestações de serviços não se revelem incompatíveis com o seu objecto.
 
 3 - O IGCP, I. P., é dirigido por um conselho directivo, constituído por um presidente e dois vogais.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 200/2012 - Diário da República n.º 165/2012, Série I de 2012-08-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2012-174556), em vigor a partir de 2012-09-01

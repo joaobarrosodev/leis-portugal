@@ -84,6 +84,8 @@
 
 [Artigo 33.º — Norma revogatória](artigo-0033.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Cargos de direcção superior da administração directa](anexo-i/anexo.md)
 
 [Anexo II — Dirigentes de organismos da administração indirecta](anexo-ii/anexo.md)
