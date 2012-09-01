@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-09-02 | Portaria n.º 982-B/2009 |
+| 2012-09-01 | Declaração de Retificação n.º 52/2012 e mais 1 ato |
