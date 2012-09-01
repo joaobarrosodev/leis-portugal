@@ -6,7 +6,9 @@ Ao abrigo e nos termos do n.º 3 do artigo 17.º, dos n.os 1 e 7 do artigo 18.º
 
 Manda o Governo, pelo Ministro da Educação, o seguinte:
 
-1.º São reconhecidas a Escola Superior de Design e a Escola Superior de Marketing e Publicidade, integradas no Instituto de Artes Visuais, Design e Marketing, a funcionar nas instalações próprias, em Lisboa, do IADE - Instituto de Artes Visuais, Design e Marketing, S. A., entidade titular das Escolas acima mencionadas.
+1.º - (Revogado.)
+
+> Alterado pelo/a [Decreto-Lei n.º 206/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/206-2012-174821), publicado em 2012-08-31.
 
 2.º É autorizado o início do funcionamento, a partir do ano lectivo de 1990-1991, da Escola Superior de Design, onde será ministrado o curso superior de Design, com as seguintes opções de especialização:
 
