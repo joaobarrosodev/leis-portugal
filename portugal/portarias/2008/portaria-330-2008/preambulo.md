@@ -42,9 +42,11 @@ Plano de estudos
 
 Número máximo de alunos
 
-1 - O número máximo de novos alunos a admitir anualmente não pode exceder 25.
+1 - O número máximo de novos alunos a admitir anualmente não pode exceder 30.
 
-2 - A frequência global do curso não pode exceder 38 alunos.
+2 - A frequência global do curso não pode exceder 45 alunos.
+
+> Alterado pelo/a [Portaria n.º 263/2012](https://diariodarepublica.pt/dr/detalhe/portaria/263-2012-174790), publicado em 2012-08-29.
 
 6.º
 
