@@ -202,7 +202,7 @@
 
 [Artigo 68.º — Admissão de menor ao trabalho](anexo/artigo-0068.md)
 
-[Artigo 69.º — Admissão de menor sem escolaridade obrigatória ou sem qualificação profissional](anexo/artigo-0069.md)
+[Artigo 69.º — Admissão de menor sem escolaridade obrigatória, frequência do nível secundário de educação ou sem qualificação profissional](anexo/artigo-0069.md)
 
 [Artigo 70.º — Capacidade do menor para celebrar contrato de trabalho e receber a retribuição](anexo/artigo-0070.md)
 
