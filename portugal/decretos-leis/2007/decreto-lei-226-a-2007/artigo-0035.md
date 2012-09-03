@@ -7,3 +7,9 @@
 3 - Sem prejuízo do disposto no número anterior, a prorrogação dos prazos das concessões dos centros hidroelectroprodutores é calculada de acordo com o critério fixado no anexo II ao presente decreto-lei, do qual faz parte integrante, não podendo em caso algum o prazo total exceder 75 anos.
 
 4 - No caso de prorrogação do contrato de concessão, não é autorizada a realização de qualquer outro investimento no prazo de prorrogação, excepto quando necessário para garantir a segurança e operacionalidade do aproveitamento.
+
+5 - As associações sem fins lucrativos a que se refere a alínea b) do n.º 1 do artigo 20.º são ressarcidas dos investimentos que tenham realizado, nos termos definidos no n.º 3 do artigo 32.º, com as necessárias adaptações, se o termo da concessão ocorrer por motivos a si não imputáveis.
+
+6 - Os efeitos previstos no n.º 1 do presente artigo não são aplicáveis nos casos da outorga de protocolo a que se refere a alínea b) do n.º 1 do artigo 20.º
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 44/2012 - Diário da República n.º 167/2012, Série I de 2012-08-29](https://diariodarepublica.pt/dr/detalhe/lei/44-2012-174798), em vigor a partir de 2012-09-03

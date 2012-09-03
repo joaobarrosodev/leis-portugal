@@ -16,4 +16,8 @@
 
 8 - O título de utilização de captação de águas subterrâneas é emitido no prazo de 15 dias a contar da aprovação do relatório referido no n.º 3 do artigo 41.º do presente decreto-lei.
 
+9 - Nos casos previstos na alínea b) do n.º 1 do artigo 20.º, o titular da licença será dispensado da prestação da caução.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 44/2012 - Diário da República n.º 167/2012, Série I de 2012-08-29](https://diariodarepublica.pt/dr/detalhe/lei/44-2012-174798), em vigor a partir de 2012-09-03
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 82/2010 - Diário da República n.º 127/2010, Série I de 2010-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2010-335184), em vigor a partir de 2010-07-03
