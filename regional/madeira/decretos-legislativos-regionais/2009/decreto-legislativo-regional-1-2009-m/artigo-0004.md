@@ -10,4 +10,6 @@
 
 5 - Mantêm-se em vigor os regimes específicos de mobilidade e as regras definidoras da situação jurídico-funcional dos trabalhadores da administração pública regional que, por força da reestruturação dos serviços a que pertenciam ou da transformação daqueles serviços em empresas públicas, foram colocados a exercer funções em pessoas colectivas excluídas do âmbito de aplicação da Lei n.º 12-A/2008, de 27 de Fevereiro.
 
-> Alterado pelo/a Artigo 1.º do/a Decreto Legislativo Regional n.º 9/2010/M - Diário da República n.º 108/2010, Série I de 2010-06-04, em vigor a partir de 2010-06-05, produz efeitos a partir de 2010-06-05
+> Revogado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 26/2012/M - Diário da República n.º 170/2012, Série I de 2012-09-03](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/26-2012-174831), em vigor a partir de 2012-09-04
+
+> Revogado pelo/a Artigo 43.º do/a [Decreto Legislativo Regional n.º 11/2018/M - Diário da República n.º 149/2018, Série I de 2018-08-03](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/9-2010-332756), em vigor a partir de 2018-09-01

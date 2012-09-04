@@ -1,8 +1,8 @@
 ###### Artigo 5.º-A — Sistema centralizado de gestão
 
-1 - Sem prejuízo, designadamente, do disposto no título ii e no capítulo iv do título iv da Lei n.º 12-A/2008, de 27 de Fevereiro, os departamentos do Governo Regional podem ainda optar por um sistema centralizado de gestão de recursos humanos, doravante designado por sistema centralizado de gestão, de acordo com o definido nos números seguintes.
+1 - Sem prejuízo, designadamente, do disposto no título ii e no capítulo iv do título iv da Lei n.º 12-A/2008, de 27 de fevereiro, os departamentos do Governo Regional aplicam um sistema centralizado de gestão de recursos humanos, doravante designado por sistema centralizado de gestão, nas situações e termos previstos pelas respetivas orgânicas, observando o definido nos números seguintes.
 
-2 - O sistema centralizado de gestão consiste na concentração de trabalhadores com relação jurídica de emprego público constituída por tempo indeterminado, no respectivo departamento governamental, através de lista nominativa, e sua posterior afectação aos órgãos e serviços da administração directa que o integra, de acordo com as necessidades verificadas.
+2 - O sistema centralizado de gestão consiste na concentração de trabalhadores com relação jurídica de emprego público constituída por tempo indeterminado, no respetivo departamento governamental, através de lista nominativa, e sua posterior afetação aos órgãos e serviços da administração regional direta e indireta que o integram, com exceção das entidades públicas empresariais, de acordo com as necessidades verificadas.
 
 3 - A lista nominativa a que se refere o número anterior é publicada na 2.ª série do Jornal Oficial da Região Autónoma da Madeira.
 
@@ -35,5 +35,9 @@ e) Os postos de trabalho relativos a necessidades de recrutamento.
 12 - A lista nominativa a que se refere o n.º 2 e o número anterior será actualizada sempre que se verifique um recrutamento para constituição de relação de jurídica de emprego público por tempo indeterminado, cujo posto de trabalho esteja abrangido pelo sistema de gestão centralizado, depois de decorrido o respectivo período experimental.
 
 13 - No caso da opção pelo sistema centralizado de gestão, constará dos diplomas que consagram as orgânicas dos respectivos departamentos do Governo Regional a regulamentação da afectação definindo, designadamente, as carreiras e categorias abrangidas naquele sistema, bem como a indicação da adopção do sistema de gestão misto, nos termos definidos na alínea b) do n.º 7.
+
+14 - Aos trabalhadores mantidos no sistema centralizado do respetivo departamento e ou no quadro interdepartamental regional governamental durante mais de 15 dias, consecutivos ou interpolados, sem afetação aos órgãos e serviços da administração regional autónoma da Madeira, aplica-se a Lei n.º 53/2006, de 7 de dezembro, alterada pelas Leis n.os 11/2008, de 20 de fevereiro, 64-A/2008, de 31 de dezembro, e 64-B/2011, de 30 de dezembro.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 26/2012/M - Diário da República n.º 170/2012, Série I de 2012-09-03](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/26-2012-174831), em vigor a partir de 2012-09-04
 
 > Aditado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 9/2010/M - Diário da República n.º 108/2010, Série I de 2010-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/9-2010-332756), em vigor a partir de 2010-06-05, produz efeitos a partir de 2010-06-05

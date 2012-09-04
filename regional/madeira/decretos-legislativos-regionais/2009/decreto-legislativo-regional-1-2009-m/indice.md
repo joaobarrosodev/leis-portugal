@@ -22,6 +22,6 @@
 
 [Artigo 7.º — Norma de prevalência](artigo-0007.md)
 
-[Artigo 8.º — Entrada em vigor e produção de efeitos](artigo-0008.md)
+[Artigo 8.º — Entrada em vigor](artigo-0008.md)
 
 [Assinatura](assinatura.md)

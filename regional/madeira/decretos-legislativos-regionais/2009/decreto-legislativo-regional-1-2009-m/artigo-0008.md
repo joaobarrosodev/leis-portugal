@@ -1,7 +1,9 @@
-###### Artigo 8.º — Entrada em vigor e produção de efeitos
+###### Artigo 8.º — Entrada em vigor
 
 1 - O presente diploma entra em vigor no dia seguinte ao da sua publicação.
 
-2 - O n.º 1 do artigo 4.º produz efeitos à data da entrada em vigor do diploma que aprova o Regime do Contrato de Trabalho em Funções Públicas (RCTFP).
+2- (Revogado.)
 
-3 - O disposto no número anterior aplica-se, com as necessárias adaptações, às situações previstas no n.º 2 do artigo 4.º
+3- (Revogado.)
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 26/2012/M - Diário da República n.º 170/2012, Série I de 2012-09-03](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/26-2012-174831), em vigor a partir de 2012-09-04
