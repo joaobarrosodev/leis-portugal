@@ -14,9 +14,9 @@ f) Palácio Nacional da Ajuda.
 
 g) Palácio Nacional de Mafra.
 
-h) Palácio Nacional de Queluz.
+h) Revogada.
 
-i) Palácio Nacional de Sintra.
+i) Revogada.
 
 j) Museu do Chiado/Museu Nacional de Arte Contemporânea/Casa-Museu Dr. Anastácio Gonçalves.
 
@@ -43,3 +43,5 @@ t) Museu Nacional de Soares dos Reis.
 u) Museu Nacional do Teatro.
 
 v) Museu Nacional do Traje.
+
+> Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 205/2012 - Diário da República n.º 169/2012, Série I de 2012-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2012-174824)

@@ -18,9 +18,9 @@ h) Palácio Nacional da Ajuda.
 
 i) Palácio Nacional de Mafra.
 
-j) Palácio Nacional de Queluz.
+j) Revogada.
 
-k) Palácio Nacional de Sintra.
+k) Revogada.
 
 l) Antigo Convento de S. Francisco, em Lisboa, também designado por edifício do Museu do Chiado ou edifício do Museu Nacional de Arte Contemporânea.
 
@@ -81,3 +81,5 @@ mm) Igreja da Atalaia, em Vila Nova da Barquinha.
 nn) Convento de Jesus, em Setúbal.
 
 oo) Igreja Matriz de Setúbal.
+
+> Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 205/2012 - Diário da República n.º 169/2012, Série I de 2012-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2012-174824), em vigor a partir de 2012-09-05
