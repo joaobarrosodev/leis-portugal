@@ -1,6 +1,8 @@
 ###### Artigo 9.º
 
-Fica desde já convocada a assembleia geral da Parques do Monte da Lua, para se reunir, na sede social, pelas 15 horas do 8.º dia útil após a publicação do presente diploma, para a eleição dos titulares dos cargos sociais.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 205/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2012-174824), publicado em 2012-08-31.
 
 Visto e aprovado em Conselho de Ministros de 1 de Junho de 2000. - António Manuel de Oliveira Guterres - Fernando Manuel dos Santos Gomes - Joaquim Augusto Nunes Pina Moura - Luís Manuel Capoulas Santos - José Sócrates Carvalho Pinto de Sousa - José Estêvão Cangarato Sasportes.
 
