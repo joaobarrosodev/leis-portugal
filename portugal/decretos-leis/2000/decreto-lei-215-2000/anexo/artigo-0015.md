@@ -1,9 +1,9 @@
 ###### Artigo 15.º — Composição do conselho de administração
 
-1 - O conselho de administração é composto por um presidente e dois a seis vogais.
+1 - O conselho de administração é composto por um presidente e dois vogais executivos, eleitos em assembleia geral da sociedade.
 
-2 - Nas deliberações do conselho, o presidente tem voto de qualidade.
+2 - O presidente do conselho de administração é escolhido pela assembleia geral por maioria qualificada de dois terços do capital accionista.
 
-3 - O presidente do conselho de administração é escolhido pela assembleia geral de entre os vogais eleitos.
+3 - O mandato dos membros do conselho de administração é de três anos, podendo ser renovado até ao limite máximo de três vezes.
 
-4 - O mandato dos membros do conselho de administração tem a duração de quatro anos e é renovável.
+> Alterado pelo/a [Decreto-Lei n.º 292/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/292-2007-640651), publicado em 2007-08-21.
