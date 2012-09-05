@@ -4,18 +4,22 @@
 
 2 - Participam no capital social da Parques do Monte da Lua:
 
-a) Instituto da Conservação da Natureza, com 55%;
+a) O Estado, com 35 %;
 
-b) Estado, através do Ministério da Agricultura, Desenvolvimento Rural e Pescas, com 15%;
+b) O Instituto da Conservação da Natureza e das Florestas, I. P., com 35 %;
 
-c) Instituto Português do Património Arquitectónico, com 15%;
+c) O Turismo de Portugal, I. P., com 15 %;
 
-d) Município de Sintra, com 15%;
+d) O Município de Sintra, com 15 %.
 
 3 - As acções representativas do capital social da Sociedade apenas poderão ser alienadas a favor de entes públicos, tal como definidos na alínea e) do n.º 2 do artigo 1.º da [Lei n.º 71/88](https://diariodarepublica.pt/dr/detalhe/lei/71-1988-374423), de 24 de Maio.
 
-4 - As acções representativas do capital serão detidas pela Direcção-Geral do Tesouro, sem prejuízo de a sua gestão poder ser cometida, por despacho do Ministro das Finanças, obtida a anuência dos accionistas referidos no n.º 2, a uma pessoa colectiva de direito público ou a sociedades anónimas de capitais exclusivamente públicos.
+4 - Os direitos do Estado como acionista são exercidos através da Direção-Geral do Tesouro e Finanças, sob a direção do membro do Governo responsável pela área das finanças, que pode delegar, mediante prévia coordenação, por despacho com o membro do Governo responsável pela área da cultura.
 
-5 - Os direitos do Estado e dos institutos públicos como accionistas serão exercidos através de representantes designados por despacho dos ministros da tutela respectiva.
+5 - Os direitos do Instituto da Conservação da Natureza e Florestas, I. P., e do Turismo de Portugal, I. P., como acionistas são exercidos pelos órgãos de gestão respetivos, com respeito pelas orientações decorrentes da superintendência e pela tutela que sobre eles sejam exercidas.
 
 6 - Os direitos do município de Sintra como accionista serão exercidos por representante designado pela respectiva Câmara Municipal
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 292/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/292-2007-640651), publicado em 2007-08-21.
+
+> Alterado pelo/a [Decreto-Lei n.º 205/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2012-174824), publicado em 2012-08-31.

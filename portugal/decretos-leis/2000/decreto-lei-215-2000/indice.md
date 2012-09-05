@@ -18,6 +18,10 @@
 
 [Artigo 8.º](artigo-0008.md)
 
+[Artigo 8.º-A](artigo-0008-a.md)
+
+[Artigo 8.º-B](artigo-0008-b.md)
+
 [Artigo 9.º](artigo-0009.md)
 
 ## ANEXO — Estatutos da Sociedade Parques de Sintra - Monte da Lua, S. A.
@@ -64,4 +68,4 @@
 
 [Artigo 21.º — Dissolução e liquidação](anexo/artigo-0021.md)
 
-[ANEXO II](anexo-ii/anexo.md)
+[ANEXO II — Áreas afetas à sociedade](anexo-ii/anexo.md)
