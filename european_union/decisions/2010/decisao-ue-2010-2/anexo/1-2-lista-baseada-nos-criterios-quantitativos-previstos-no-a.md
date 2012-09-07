@@ -13,6 +13,9 @@
 | 2320 | Fabricação de produtos petrolíferos refinados |
 | 2611 | Fabricação de vidro plano |
 | 2613 | Fabricação de vidro de embalagem e cristalaria (vidro oco) |
+| [▼M2](http://publications.europa.eu/resource/celex/32012D0498) |  |
+| 2614 | Fabricação de fibras de vidro |
+| [▼B](http://publications.europa.eu/resource/celex/32010D0002) |  |
 | 2630 | Fabricação de azulejos, ladrilhos, mosaicos e placas de cerâmica |
 | 2721 | Fabricação de tubos de ferro fundido |
 | 2743 | Obtenção e primeira transformação de chumbo, zinco e estanho |

@@ -17,6 +17,10 @@
 | 24111170 | Oxigénio |
 | 243021 | Pigmentos preparados, opacificantes e cores, composições vitrificáveis, engobos, esmaltes metálicos líquidos e preparações semelhantes; fritas de vidro e outros vidros |
 | 24621030 | Gelatinas e seus derivados; ictiocola (excepto colas de caseína e colas de ossos) |
-| 261411 | Mechas, mesmo ligeiramente torcidas (*rovings*) e fios, cortados, de fibra de vidro |
+| [▼M2](http://publications.europa.eu/resource/celex/32012D0498) ————— |  |
+| [▼B](http://publications.europa.eu/resource/celex/32010D0002) |  |
 | 26821400 | Grafite artificial; grafite coloidal ou semicoloidal e preparações à base de grafite |
+| [▼M2](http://publications.europa.eu/resource/celex/32012D0498) |  |
+| 26821610 | Lã de escórias de altos-fornos, de outras escórias, lã de rocha e lãs minerais semelhantes, mesmo misturadas entre si, em blocos ou massas, em folhas ou em rolos |
+| [▼B](http://publications.europa.eu/resource/celex/32010D0002) |  |
 | 26821620 | Vermiculite e argilas, expandidas, espuma de escórias e produtos minerais semelhantes, expandidos, mesmo misturados entre si |
