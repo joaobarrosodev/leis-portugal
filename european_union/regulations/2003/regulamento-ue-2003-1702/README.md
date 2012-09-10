@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2003-09-27 | Regulamento (CE) n.° 1702/2003 da Comissão, de 24 de Setembro de 2003 |
+| 2012-09-10 | leis-portugal (ato por identificar) |
