@@ -1,0 +1,5 @@
+### XI. CLASSIFICAÇÃO, EMBALAGEM E ROTULAGEM DO PRODUTO BIOCIDA
+
+Nos termos do artigo 20.º, devem ser apresentadas propostas que incluam a fundamentação da classificação e da rotulagem do produto biocida, em conformidade com as disposições da Directiva 67/548/CEE e da Directiva 1999/45/CE. A classificação inclui a descrição da(s) categoria(s) de risco e das respectivas menções descritivas, em relação a todas as propriedades perigosas. Com base na classificação, deve ser apresentada uma proposta de rotulagem que inclua o(s) símbolo(s) de perigo e as indicações de perigo e menções de risco e de segurança. A classificação e rotulagem serão as indicadas para as substâncias químicas contidas no produto biocida. Se necessário, devem ser apresentadas à autoridade competente de um Estado-Membro amostras das embalagens propostas.
+
+O processo será acompanhado de uma proposta fundamentada de colocação num dos grupos de risco especificados no artigo 2.º da Directiva 2000/54/CE, juntamente com indicações sobre a necessidade de que os produtos sejam marcados com o sinal indicativo de perigo biológico especificado no anexo II dessa directiva.
