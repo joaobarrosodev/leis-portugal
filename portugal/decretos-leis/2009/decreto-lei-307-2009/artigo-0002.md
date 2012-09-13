@@ -4,7 +4,7 @@ Para efeitos de aplicação do presente decreto-lei, entende-se por:
 
 a) «Acessibilidade» o conjunto das condições de acesso e circulação em edifícios, bem como em espaços públicos, permitindo a movimentação livre, autónoma e independente a qualquer pessoa, em especial às pessoas com mobilidade condicionada;
 
-b) «Área de reabilitação urbana» a área territorialmente delimitada que, em virtude da insuficiência, degradação ou obsolescência dos edifícios, das infra-estruturas, dos equipamentos de utilização colectiva e dos espaços urbanos e verdes de utilização colectiva, designadamente no que se refere às suas condições de uso, solidez, segurança, estética ou salubridade, justifique uma intervenção integrada, podendo ser delimitada em instrumento próprio ou corresponder à área de intervenção de um plano de pormenor de reabilitação urbana;
+b) 'Área de reabilitação urbana' a área territorialmente delimitada que, em virtude da insuficiência, degradação ou obsolescência dos edifícios, das infraestruturas, dos equipamentos de utilização coletiva e dos espaços urbanos e verdes de utilização coletiva, designadamente no que se refere às suas condições de uso, solidez, segurança, estética ou salubridade, justifique uma intervenção integrada, através de uma operação de reabilitação urbana aprovada em instrumento próprio ou em plano de pormenor de reabilitação urbana;
 
 c) «Edifício» a construção permanente, dotada de acesso independente, coberta, limitada por paredes exteriores ou paredes meeiras que vão das fundações à cobertura, destinada a utilização humana ou a outros fins;
 
@@ -22,4 +22,6 @@ i) «Reabilitação de edifícios» a forma de intervenção destinada a conferi
 
 j) «Reabilitação urbana» a forma de intervenção integrada sobre o tecido urbano existente, em que o património urbanístico e imobiliário é mantido, no todo ou em parte substancial, e modernizado através da realização de obras de remodelação ou beneficiação dos sistemas de infra-estruturas urbanas, dos equipamentos e dos espaços urbanos ou verdes de utilização colectiva e de obras de construção, reconstrução, ampliação, alteração, conservação ou demolição dos edifícios;
 
-l) «Unidade de intervenção» a área geograficamente delimitada a sujeitar a uma intervenção específica de reabilitação urbana, no âmbito de uma área de reabilitação urbana delimitada em instrumento próprio, com identificação de todos os prédios abrangidos, podendo corresponder à totalidade ou a parte de uma área de reabilitação urbana ou, em casos de particular interesse público, a um edifício.
+k) 'Unidade de intervenção' a área geograficamente delimitada a sujeitar a uma intervenção específica de reabilitação urbana, no âmbito de uma operação de reabilitação urbana sistemática aprovada através de instrumento próprio, com identificação de todos os prédios abrangidos, podendo corresponder à totalidade ou a parte da área abrangida por aquela operação ou, em casos de particular interesse público, a um edifício.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 32/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/32-2012-175306), em vigor a partir de 2012-09-13

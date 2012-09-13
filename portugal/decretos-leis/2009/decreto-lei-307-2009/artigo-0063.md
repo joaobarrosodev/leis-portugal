@@ -1,15 +1,17 @@
 ###### Artigo 63.º — Determinação do montante pecuniário a entregar ao proprietário em caso de venda forçada
 
-1 - Nos casos em que o proprietário esteja de acordo com o valor proposto pela entidade gestora ou tenha apresentado contraproposta de valor inferior ao da arrematação, a entidade gestora entrega-lhe o produto da hasta pública, terminado o respectivo procedimento.
+1 - Nos casos em que o proprietário esteja de acordo com o valor proposto pela entidade gestora ou não tenha apresentado contraproposta nos termos previstos no n.º 5 do artigo anterior, a entidade gestora entrega-lhe o produto da hasta pública, terminado o respetivo procedimento.
 
-2 - Caso o proprietário tenha apresentado contraproposta nos termos previstos no n.º 5 do artigo anterior com um valor superior ao resultante da venda em hasta pública, a entidade gestora promove uma tentativa de acordo sobre o montante pecuniário a entregar, nos termos previstos no Código das Expropriações para a expropriação amigável, com as necessárias adaptações, sem prejuízo de lhe ser imediatamente entregue o produto da hasta pública.
+2 - Caso o proprietário tenha apresentado contraproposta, nos termos previstos no n.º 5 do artigo anterior, com um valor superior à proposta de valor base apresentada pela entidade gestora, esta promove uma tentativa de acordo sobre o valor base da venda em hasta pública, nos termos previstos no Código das Expropriações para a expropriação amigável, com as necessárias adaptações.
 
 3 - Na falta de acordo, nos termos do número anterior, é aplicável, com as necessárias adaptações, o disposto no Código das Expropriações para a expropriação litigiosa, designadamente sobre a arbitragem, a designação de árbitros, a arguição de irregularidades e o recurso da decisão arbitral.
 
-4 - Os prazos reportados no Código das Expropriações à declaração de utilidade pública consideram-se reportados à decisão de iniciar o procedimento de hasta pública, previsto no n.º 7 do artigo anterior.
+4 - Os prazos reportados no Código das Expropriações à declaração de utilidade pública consideram-se reportados à resolução de promoção da venda forçada, prevista no n.º 4 do artigo anterior.
 
 5 - O proprietário beneficia, relativamente ao valor do bem sujeito a venda forçada, de todas as garantias conferidas ao expropriado, pelo Código das Expropriações, relativamente à justa indemnização, designadamente quanto às formas de pagamento, pagamento dos respectivos juros e atribuição desse valor aos interessados, com as necessárias adaptações.
 
-6 - Nos casos em que o valor do bem fixado nos termos do n.º 2 ou do n.º 3 é superior ao valor da arrematação, a entidade gestora é responsável pelo pagamento da diferença, devendo prestar as garantias previstas no Código das Expropriações, com as necessárias adaptações.
+6 - Fixado o valor base da venda, nos termos dos números anteriores, a entidade gestora pode iniciar o procedimento de venda em hasta pública e, findo este, entrega o produto da venda ao proprietário.
 
 7 - O início das obras de reabilitação do bem não pode ocorrer antes da realização da vistoria ad perpetuam rei memoriam, nos termos previstos no Código das Expropriações, com as necessárias adaptações.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 32/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/32-2012-175306), em vigor a partir de 2012-09-13
