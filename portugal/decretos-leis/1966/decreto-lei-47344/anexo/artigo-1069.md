@@ -1,6 +1,8 @@
 ###### Artigo 1069.º — Forma
 
-O contrato de arrendamento urbano deve ser celebrado por escrito desde que tenha duração superior a seis meses.
+O contrato de arrendamento urbano deve ser celebrado por escrito.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 31/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305), em vigor a partir de 2012-11-12
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 6/2006 - Diário da República n.º 41/2006, Série I-A de 2006-02-27](https://diariodarepublica.pt/dr/detalhe/lei/6-2006-693853), em vigor a partir de 2006-06-27
 
