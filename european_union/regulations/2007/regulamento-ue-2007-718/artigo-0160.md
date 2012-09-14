@@ -4,4 +4,4 @@
 
 2. Todas as trocas de informações relativas às transacções financeiras entre a Comissão e as autoridades e os organismos referidos no artigo 21.º devem ser efectuadas por via electrónica, de acordo com o previsto na convenção de financiamento.
 
-3. Para além das disposições do artigo 42.º, os pagamentos relativos ao pré-financiamento elevam-se a 30 % da contribuição da União Europeia durante os três anos mais recentes do programa em causa e devem ser efectuados assim que estejam reunidas as condições previstas no artigo 42.º, n.º 1. Se necessário, e tendo em conta a disponibilidade das autorizações orçamentais, o pagamento do pré-financiamento pode ser efectuado em duas parcelas.
+3. Para além das disposições do artigo 42.º, o pagamento de pré-financiamentos pode elevar-se a 30 % da contribuição da União Europeia durante os últimos três anos do programa em causa. Se necessário, e tendo em conta a disponibilidade das autorizações orçamentais, o pagamento do pré-financiamento pode ser efetuado em duas parcelas.

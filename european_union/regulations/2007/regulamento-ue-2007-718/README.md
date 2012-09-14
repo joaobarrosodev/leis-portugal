@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-06-29 | Regulamento (CE) n. o 718/2007 da Comissão, de 12 de Junho de 2007 |
 | 2010-01-30 | Regulamento (UE) n. o 80/2010 |
 | 2011-12-14 | Regulamento de Execução (UE) n. o 1292/2011 |
+| 2012-09-14 | Regulamento de Execução (UE) n. o 813/2012 |
