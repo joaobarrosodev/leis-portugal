@@ -18,4 +18,6 @@ c) Produto obtido após a operação.
 
 6 - O IFAP, I. P., pode determinar, designadamente para efeitos de controlo das operações, a obrigação da indicação de dados complementares nas declarações e a apresentação de declarações prévias, suas condições de estabelecimento e prazos de entrega.
 
-7 - O atraso na apresentação das declarações referidas nos n.os 5 e 6, em relação aos prazos fixados pelo IFAP, I. P., implica uma diminuição de 50 %, por dia de atraso, do valor da ajuda correspondente às operações em causa.
+7 - O atraso na apresentação das declarações referidas nos n.os 5 e 6, em relação aos prazos fixados pelo IFAP, I. P., implica uma diminuição do valor da ajuda correspondente às operações em causa, de 50 % por dia de atraso no caso das declarações prévias e de 1 % no caso das declarações relativas à operação.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 280/2012](https://diariodarepublica.pt/dr/detalhe/portaria/280-2012-175982), publicado em 2012-09-14.
