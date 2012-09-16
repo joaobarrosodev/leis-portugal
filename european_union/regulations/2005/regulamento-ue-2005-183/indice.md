@@ -110,6 +110,8 @@
 
 ### OBRIGAÇÕES APLICÁVEIS ÀS EMPRESAS DO SECTOR DE ALIMENTOS PARA ANIMAIS QUE NÃO INTERVENHAM NA PRODUÇÃO PRIMÁRIA DE ALIMENTOS PARA ANIMAIS A QUE SE REFERE O N.º 1 DO ARTIGO 5.º
 
+[DEFINIÇÕES](anexo-ii/definicoes.md)
+
 [INSTALAÇÕES E EQUIPAMENTO](anexo-ii/instalacoes-e-equipamento.md)
 
 [PESSOAL](anexo-ii/pessoal.md)
@@ -117,6 +119,8 @@
 [PRODUÇÃO](anexo-ii/producao.md)
 
 [CONTROLO DE QUALIDADE](anexo-ii/controlo-de-qualidade.md)
+
+[VIGILÂNCIA DAS DIOXINAS](anexo-ii/vigilancia-das-dioxinas.md)
 
 [ARMAZENAMENTO E TRANSPORTE](anexo-ii/armazenamento-e-transporte.md)
 
@@ -160,22 +164,28 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/5568a975-3d51-4094-af18-a2dcaad7a83e.0018.03/DOC_1#src.E0001)) JO C 32 de 5.2.2004, p. 97.
+> ([^1^](http://publications.europa.eu/resource/cellar/a453ce9d-0ec2-45b6-8f13-3422fa5ddf28.0018.03/DOC_1#src.E0001)) JO C 32 de 5.2.2004, p. 97.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/5568a975-3d51-4094-af18-a2dcaad7a83e.0018.03/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 31 de Março de 2004 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 21 de Dezembro de 2004.
+> ([^2^](http://publications.europa.eu/resource/cellar/a453ce9d-0ec2-45b6-8f13-3422fa5ddf28.0018.03/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 31 de Março de 2004 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 21 de Dezembro de 2004.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/5568a975-3d51-4094-af18-a2dcaad7a83e.0018.03/DOC_1#src.E0003)) JO L 31 de 1.2.2002, p. 1. Regulamento alterado pelo Regulamento (CE) n.º 1642/2003 (JO L 245 de 29.9.2003, p. 4).
+> ([^3^](http://publications.europa.eu/resource/cellar/a453ce9d-0ec2-45b6-8f13-3422fa5ddf28.0018.03/DOC_1#src.E0003)) JO L 31 de 1.2.2002, p. 1. Regulamento alterado pelo Regulamento (CE) n.º 1642/2003 (JO L 245 de 29.9.2003, p. 4).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/5568a975-3d51-4094-af18-a2dcaad7a83e.0018.03/DOC_1#src.E0004)) JO L 332 de 30.12.1995, p. 15. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 806/2003 (JO L 122 de 16.5.2003, p. 1).
+> ([^4^](http://publications.europa.eu/resource/cellar/a453ce9d-0ec2-45b6-8f13-3422fa5ddf28.0018.03/DOC_1#src.E0004)) JO L 332 de 30.12.1995, p. 15. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 806/2003 (JO L 122 de 16.5.2003, p. 1).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/5568a975-3d51-4094-af18-a2dcaad7a83e.0018.03/DOC_1#src.E0005)) JO L 213 de 21.7.1982, p. 8. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003 do Parlamento Europeu e do Conselho (JO L 284 de 31.10.2003, p. 1).
+> ([^5^](http://publications.europa.eu/resource/cellar/a453ce9d-0ec2-45b6-8f13-3422fa5ddf28.0018.03/DOC_1#src.E0005)) JO L 213 de 21.7.1982, p. 8. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003 do Parlamento Europeu e do Conselho (JO L 284 de 31.10.2003, p. 1).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/5568a975-3d51-4094-af18-a2dcaad7a83e.0018.03/DOC_1#src.E0006)) JO L 208 de 24.7.1998, p. 43.
+> ([^6^](http://publications.europa.eu/resource/cellar/a453ce9d-0ec2-45b6-8f13-3422fa5ddf28.0018.03/DOC_1#src.E0006)) JO L 208 de 24.7.1998, p. 43.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/5568a975-3d51-4094-af18-a2dcaad7a83e.0018.03/DOC_1#src.E0007)) JO L 165 de 30.4.2004, p. 1 (Rectificação: JO L 191 de 28.5.2004, p. 1).
+> ([^7^](http://publications.europa.eu/resource/cellar/a453ce9d-0ec2-45b6-8f13-3422fa5ddf28.0018.03/DOC_1#src.E0007)) JO L 165 de 30.4.2004, p. 1 (Rectificação: JO L 191 de 28.5.2004, p. 1).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/5568a975-3d51-4094-af18-a2dcaad7a83e.0018.03/DOC_1#src.E0008)) JO L 184 de 17.7.1999, p. 23.
+> ([^8^](http://publications.europa.eu/resource/cellar/a453ce9d-0ec2-45b6-8f13-3422fa5ddf28.0018.03/DOC_1#src.E0008)) JO L 184 de 17.7.1999, p. 23.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/5568a975-3d51-4094-af18-a2dcaad7a83e.0018.03/DOC_1#src.E0009)) JO L 139 de 30.4.2004, p. 1 (Rectificação: JO L 226 de 25.6.2004, p. 3).
+> ([^9^](http://publications.europa.eu/resource/cellar/a453ce9d-0ec2-45b6-8f13-3422fa5ddf28.0018.03/DOC_1#src.E0009)) JO L 139 de 30.4.2004, p. 1 (Rectificação: JO L 226 de 25.6.2004, p. 3).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/5568a975-3d51-4094-af18-a2dcaad7a83e.0018.03/DOC_1#src.E0010)) JO L 268 de 18.10.2003, p. 29.
+> ([^10^](http://publications.europa.eu/resource/cellar/a453ce9d-0ec2-45b6-8f13-3422fa5ddf28.0018.03/DOC_1#src.E0010)) JO L 268 de 18.10.2003, p. 29.
+
+> ([^11^](http://publications.europa.eu/resource/cellar/a453ce9d-0ec2-45b6-8f13-3422fa5ddf28.0018.03/DOC_1#src.E0011)) JO L 140 de 30.5.2002, p. 10.
+
+> ([^12^](http://publications.europa.eu/resource/cellar/a453ce9d-0ec2-45b6-8f13-3422fa5ddf28.0018.03/DOC_1#src.E0012)) JO L 54 de 26.2.2009, p. 1.
+
+> ([^13^](http://publications.europa.eu/resource/cellar/a453ce9d-0ec2-45b6-8f13-3422fa5ddf28.0018.03/DOC_1#src.E0013)) JO L 300 de 14.11.2009, p. 1.

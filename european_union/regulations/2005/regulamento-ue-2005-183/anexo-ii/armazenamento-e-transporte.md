@@ -11,3 +11,13 @@
 5. Deverão ser minimizadas e mantidas sob controlo todas as deteriorações, a fim de reduzir a invasão das pragas.
 
 6. As temperaturas devem ser mantidas o mais baixo possível, sempre que adequado, para evitar a condensação e a deterioração.
+
+7. Os contentores destinados ao armazenamento ou transporte de gorduras misturadas, óleos de origem vegetal ou seus produtos derivados destinados à utilização em alimentos para animais não devem ser utilizados para o transporte ou o armazenamento de outros produtos, exceto se estes produtos cumprirem os requisitos:
+
+— do presente regulamento ou do artigo 4.º, n.º 2, do Regulamento (CE) n.º 852/2004 e
+
+— do anexo I da Diretiva 2002/32/CE.
+
+— do presente regulamento ou do artigo 4.º, n.º 2, do Regulamento (CE) n.º 852/2004 e
+
+— do anexo I da Diretiva 2002/32/CE.

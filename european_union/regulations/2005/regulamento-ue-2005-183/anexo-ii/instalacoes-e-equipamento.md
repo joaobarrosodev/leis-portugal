@@ -25,3 +25,13 @@ b) Todos os misturadores utilizados no fabrico de alimentos para animais deverã
 8. As janelas e outras aberturas devem, sempre que necessário, ser resistentes às pragas. As portas devem ser bem reguladas e, quando fechadas, devem ser resistentes às pragas.
 
 9. Sempre que necessário, os tectos e os equipamentos neles montados devem ser concebidos, construídos e acabados de molde a evitar a acumulação de sujidade e reduzir a condensação, o desenvolvimento de bolores indesejáveis e o desprendimento de partículas susceptíveis de afectar a segurança e a qualidade dos alimentos para animais.
+
+10. Os estabelecimentos que exercem uma ou mais das seguintes atividades destinadas a colocar no mercado produtos para utilização em alimentos para animais devem ser sujeitos a aprovação, em conformidade com o artigo 10.º, n.º 3:
+
+a) Transformação de óleo vegetal bruto, à exceção do abrangido pelo âmbito de aplicação do Regulamento (CE) n.º 852/2004;
+
+b) Fabrico oleoquímico de ácidos gordos;
+
+c) Fabrico de biodiesel;
+
+d) Mistura de gorduras.
