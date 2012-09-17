@@ -14,7 +14,17 @@ e) Fluxos físicos reais;
 
 f) Interrupção planeada e efectiva da capacidade interruptível;
 
-g) Interrupções planeadas e não planeadas de serviços firmes, assim como informações sobre o restabelecimento dos serviços firmes (entre outros, a manutenção da rede e a duração provável de qualquer interrupção para manutenção). As interrupções planeadas devem ser publicadas com pelo menos 42 dias de antecedência.
+g) Interrupções planeadas e não planeadas de serviços firmes, assim como informações sobre o restabelecimento dos serviços firmes (entre outros, a manutenção da rede e a duração provável de qualquer interrupção para manutenção). As interrupções planeadas devem ser publicadas com pelo menos 42 dias de antecedência;
+
+h) Ocorrência de pedidos não satisfeitos e legalmente válidos de produtos de capacidade firme com uma duração igual ou superior a um mês, incluindo o número e o volume dos pedidos não satisfeitos e
+
+i) No caso de leilões, se e quando os produtos de capacidade firme com uma duração igual ou superior a um mês foram transacionados a preços mais elevados do que o preço de reserva;
+
+j) Se e quando não foi oferecido qualquer produto de capacidade firme com uma duração igual ou superior a um mês no processo de atribuição regular;
+
+k) Capacidade total disponibilizada mediante a aplicação dos procedimentos de gestão de congestionamentos estabelecidos nos pontos 2.2.2, 2.2.3, 2.2.4 e 2.2.5, por procedimento de gestão de congestionamentos aplicado;
+
+l) As alíneas h) e k) são aplicáveis a partir de 1 de outubro de 2013.
 
 2. Em todos os pontos relevantes, as informações referidas no ponto 3.3.1, alíneas a), b) e d), devem ser publicadas com uma antecedência de, pelo menos, 18 meses.
 
