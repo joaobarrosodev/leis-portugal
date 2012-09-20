@@ -1,0 +1,19 @@
+###### Artigo 14.º — Normas genéricas de construção, segurança e privacidade
+
+1 - A construção deve contemplar a eliminação de barreiras arquitetónicas, nos termos da lei.
+
+2 - A sinalética deve ser concebida de forma a ser compreendida pelos utentes.
+
+3 - Os acabamentos utilizados nas clínicas ou consultórios médicos devem permitir a manutenção de um grau de higienização compatível com a atividade desenvolvida nos locais a que se destinam.
+
+4 - As clínicas ou consultórios médicos devem garantir a localização de instalações técnicas, de armazenagem de fluidos inflamáveis ou perigosos e de gases medicinais, caso existam, nas condições de segurança legalmente impostas.
+
+5 - Os corredores e demais circulações horizontais deverão ter como pé direito útil mínimo, 2,40 m. Entende-se por pé direito útil a altura livre do pavimento ao teto ou teto falso.
+
+6 - Sempre que a clínica ou consultório médico não disponha de acesso de nível ao exterior e ou tenha um desenvolvimento em altura superior a 3 pisos, deve dispor de ascensor ou outro aparelho elevatório adequado. Se a clínica ou consultório médico prestar cuidados a doentes acamados deve dispor adicionalmente de, pelo menos, um ascensor com capacidade para o transporte de macas com dimensões interiores não inferiores a 2,20 m, 1,20 m e 2 m, respetivamente de comprimento, de largura e de altura.
+
+7 - As clínicas ou consultórios médicos devem garantir as condições que permitam o respeito pela privacidade e dignidade dos utentes.
+
+8 - Os equipamentos de suporte vital e de emergência devem estar acessíveis e funcionais e devem ser objeto de ensaios regulares documentados.
+
+9 - A zona de armazenamento de medicamentos deve estar identificada e possuir monitorização das condições de temperatura e humidade.
