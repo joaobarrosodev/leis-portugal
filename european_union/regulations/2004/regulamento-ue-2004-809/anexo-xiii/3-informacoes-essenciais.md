@@ -1,4 +1,4 @@
-### 3. INFORMAÇÕES DE BASE
+### 3. INFORMAÇÕES ESSENCIAIS
 
 Interesses de pessoas singulares e colectivas envolvidas na emissão
 

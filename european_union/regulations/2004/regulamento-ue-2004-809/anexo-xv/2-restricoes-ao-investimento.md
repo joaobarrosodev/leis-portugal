@@ -18,4 +18,4 @@
 
 2.9. O ponto 2.2 não é aplicável aos investimentos em valores mobiliários emitidos ou garantidos por um governo, organismo público ou entidade instrumental de um Estado-Membro e autoridades regionais ou locais deste, ou por um Estado pertencente à OCDE.
 
-2.10. A alínea a) do ponto 2.2 não é aplicável a um organismo de investimento colectivo cujo objectivo consista em acompanhar, sem alterações significativas, a evolução de um índice reconhecido, publicado e com uma composição alargada. Deve ser apresentada uma descrição da composição do índice.
+2.10. A alínea a) do ponto 2.2 não é aplicável a um organismo de investimento coletivo cujo objetivo consista em acompanhar, sem alterações significativas, a evolução de um índice reconhecido, publicado e com uma composição alargada. Deve ser incluída uma declaração indicando os pormenores do local onde podem ser obtidas informações a este respeito.

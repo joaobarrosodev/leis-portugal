@@ -54,6 +54,8 @@
 
 [Artigo 20.º — Modelo relativo ao documento de registo respeitante aos organismos públicos internacionais e aos emitentes de títulos de dívida garantidos por um Estado membro da OCDE](artigo-0020.md)
 
+[Artigo 20.º-A — Módulo de informação complementar para as autorizações concedidas em conformidade com o artigo 3.º, n.º 2, da Diretiva 2003/71/CE](artigo-0020-a.md)
+
 [Artigo 21.º — Combinação de modelos e de módulos informativos](artigo-0021.md)
 
 [Artigo 22.º — Informação mínima a incluir num prospecto de base e respectivas condições definitivas](artigo-0022.md)
@@ -212,7 +214,7 @@
 
 [2. FACTORES DE RISCO](anexo-iii/2-factores-de-risco.md)
 
-### 3. INFORMAÇÕES DE BASE
+### 3. INFORMAÇÕES ESSENCIAIS
 
 [3.1. Declaração relativa ao fundo de maneio](anexo-iii/3-1-declaracao-relativa-ao-fundo-de-maneio.md)
 
@@ -318,7 +320,7 @@
 
 [2. FACTORES DE RISCO](anexo-v/2-factores-de-risco.md)
 
-### 3. INFORMAÇÕES DE BASE
+### 3. INFORMAÇÕES ESSENCIAIS
 
 [3.1. Interesses de pessoas singulares e colectivas envolvidas na emissão/oferta](anexo-v/3-1-interesses-de-pessoas-singulares-e-colectivas-envolvidas.md)
 
@@ -546,7 +548,7 @@
 
 [30. ADMISSÃO À NEGOCIAÇÃO DE CERTIFICADOS DE DEPÓSITO DE ACÇÕES E CONDIÇÕES DE NEGOCIAÇÃO](anexo-x/30-admissao-a-negociacao-de-certificados-de-deposito-de-acco.md)
 
-### 31. INFORMAÇÕES SOBRE A EMISSÃO DOS CERTIFICADOS DE DEPÓSITO DE ACÇÕES
+### 31. INFORMAÇÕES ESSENCIAIS SOBRE A EMISSÃO DOS CERTIFICADOS DE DEPÓSITO DE AÇÕES
 
 [31.1. Motivos da oferta e afectação das receitas](anexo-x/31-1-motivos-da-oferta-e-afectacao-das-receitas.md)
 
@@ -614,7 +616,7 @@
 
 [2. FACTORES DE RISCO](anexo-xii/2-factores-de-risco.md)
 
-### 3. INFORMAÇÕES DE BASE
+### 3. INFORMAÇÕES ESSENCIAIS
 
 [3.1. Interesses de pessoas singulares e colectivas envolvidas na emissão/oferta](anexo-xii/3-1-interesses-de-pessoas-singulares-e-colectivas-envolvidas.md)
 
@@ -648,7 +650,7 @@
 
 [2. FACTORES DE RISCO](anexo-xiii/2-factores-de-risco.md)
 
-[3. INFORMAÇÕES DE BASE](anexo-xiii/3-informacoes-de-base.md)
+[3. INFORMAÇÕES ESSENCIAIS](anexo-xiii/3-informacoes-essenciais.md)
 
 [4. INFORMAÇÃO RELATIVA AOS VALORES MOBILIÁRIOS A ADMITIR À NEGOCIAÇÃO](anexo-xiii/4-informacao-relativa-aos-valores-mobiliarios-a-admitir-a-ne.md)
 
@@ -818,7 +820,7 @@
 
 [2. FATORES DE RISCO](anexo-xxiv/2-fatores-de-risco.md)
 
-### 3. INFORMAÇÕES DE BASE
+### 3. INFORMAÇÕES ESSENCIAIS
 
 [3.1. Declaração relativa ao fundo de maneio](anexo-xxiv/3-1-declaracao-relativa-ao-fundo-de-maneio.md)
 
@@ -940,7 +942,7 @@
 
 ## ANEXO XXVI
 
-### Modelo proporcionado de requisitos mínimos de divulgação para o documento de registo de títulos de dívida e de instrumentos derivados para as PME e empresas com reduzida capitalização bolsista (< 100 000 EUR) ([^9^](http://publications.europa.eu/resource/cellar/3f327adc-776e-4c2d-b1ed-56cd3dcefd8f.0018.03/DOC_1#E0010))
+### Modelo proporcionado de requisitos mínimos de divulgação para o documento de registo de títulos de dívida e de instrumentos derivados para as PME e empresas com reduzida capitalização bolsista (< 100 000 EUR) ([^9^](http://publications.europa.eu/resource/cellar/95280a09-c57a-4865-a80f-3ddd357d11a7.0018.03/DOC_1#E0010))
 
 ### 1. RESPONSÁVEIS
 
@@ -988,7 +990,7 @@
 
 ## ANEXO XXVII
 
-### Modelo proporcionado de requisitos mínimos de divulgação para o documento de registo de títulos de dívida e de instrumentos derivados para as PME e empresas com reduzida capitalização bolsista (≥ 100 000 EUR) ([^10^](http://publications.europa.eu/resource/cellar/3f327adc-776e-4c2d-b1ed-56cd3dcefd8f.0018.03/DOC_1#E0011))
+### Modelo proporcionado de requisitos mínimos de divulgação para o documento de registo de títulos de dívida e de instrumentos derivados para as PME e empresas com reduzida capitalização bolsista (≥ 100 000 EUR) ([^10^](http://publications.europa.eu/resource/cellar/95280a09-c57a-4865-a80f-3ddd357d11a7.0018.03/DOC_1#E0011))
 
 ### 1. RESPONSÁVEIS
 
@@ -1030,7 +1032,7 @@
 
 ## ANEXO XXVIII
 
-### Modelo proporcionado de requisitos mínimos de divulgação para os certificados de depósito emitidos sobre ações para as PME e empresas com reduzida capitalização bolsista ([^11^](http://publications.europa.eu/resource/cellar/3f327adc-776e-4c2d-b1ed-56cd3dcefd8f.0018.03/DOC_1#E0012))
+### Modelo proporcionado de requisitos mínimos de divulgação para os certificados de depósito emitidos sobre ações para as PME e empresas com reduzida capitalização bolsista ([^11^](http://publications.europa.eu/resource/cellar/95280a09-c57a-4865-a80f-3ddd357d11a7.0018.03/DOC_1#E0012))
 
 [1. RESPONSÁVEIS](anexo-xxviii/1-responsaveis.md)
 
@@ -1122,7 +1124,7 @@
 
 ### 30. ADMISSÃO À NEGOCIAÇÃO DE CERTIFICADOS DE DEPÓSITO DE AÇÕES E CONDIÇÕES DE NEGOCIAÇÃO
 
-### 31. INFORMAÇÕES SOBRE A EMISSÃO DOS CERTIFICADOS DE DEPÓSITO DE AÇÕES
+### 31. INFORMAÇÕES ESSENCIAIS SOBRE A EMISSÃO DOS CERTIFICADOS DE DEPÓSITO DE AÇÕES
 
 ### 32. DESPESAS DE EMISSÃO/OFERTA DE CERTIFICADOS DE DEPÓSITO DE AÇÕES
 
@@ -1130,7 +1132,7 @@
 
 ### Modelo proporcionado de requisitos mínimos de divulgação para as emissões por instituições de crédito referidas no artigo 1.º, n.º 2, alínea j), da Diretiva 2003/71/CE
 
-### Requisitos mínimos de divulgação para as emissões por instituições de crédito referidas no artigo 1.º, n.º 2, alínea j), da Diretiva 2003/71/CE ([^12^](http://publications.europa.eu/resource/cellar/3f327adc-776e-4c2d-b1ed-56cd3dcefd8f.0018.03/DOC_1#E0013))
+### Requisitos mínimos de divulgação para as emissões por instituições de crédito referidas no artigo 1.º, n.º 2, alínea j), da Diretiva 2003/71/CE ([^12^](http://publications.europa.eu/resource/cellar/95280a09-c57a-4865-a80f-3ddd357d11a7.0018.03/DOC_1#E0013))
 
 ### 1. RESPONSÁVEIS
 
@@ -1158,30 +1160,42 @@
 
 ### 13. INFORMAÇÕES DE TERCEIROS, DECLARAÇÕES DE PERITOS E DECLARAÇÕES DE EVENTUAIS INTERESSES
 
-[14. DOCUMENTAÇÃO ACESSÍVEL AO PÚBLICO](anexo-xxix/14-documentacao-acessivel-ao-publico.md)
+### 14. DOCUMENTAÇÃO ACESSÍVEL AO PÚBLICO
+
+## ANEXO XXX
+
+### Informação adicional relativa à autorização, conforme referida no artigo 20.º-A
+
+### (Módulo complementar)
+
+[1 INFORMAÇÃO A FORNECER NO QUE RESPEITA À AUTORIZAÇÃO DO EMITENTE OU DA PESSOA RESPONSÁVEL PELA ELABORAÇÃO DO PROSPETO](anexo-xxx/1-informacao-a-fornecer-no-que-respeita-a-autorizacao-do-emi.md)
+
+[2A INFORMAÇÃO ADICIONAL A FORNECER QUANDO A AUTORIZAÇÃO FOR DADA A UM OU MAIS INTERMEDIÁRIOS FINANCEIROS ESPECIFICADOS](anexo-xxx/2a-informacao-adicional-a-fornecer-quando-a-autorizacao-for.md)
+
+[2B INFORMAÇÃO ADICIONAL A FORNECER QUANDO FOR DADA AUTORIZAÇÃO A TODOS OS INTERMEDIÁRIOS FINANCEIROS](anexo-xxx/2b-informacao-adicional-a-fornecer-quando-for-dada-autorizac.md)
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/3f327adc-776e-4c2d-b1ed-56cd3dcefd8f.0018.03/DOC_1#src.E0001)) JO L 345 de 31.12.2003, p. 64.
+> ([^1^](http://publications.europa.eu/resource/cellar/95280a09-c57a-4865-a80f-3ddd357d11a7.0018.03/DOC_1#src.E0001)) JO L 345 de 31.12.2003, p. 64.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/3f327adc-776e-4c2d-b1ed-56cd3dcefd8f.0018.03/DOC_1#src.E0002)) O Carmevm foi criado pela Decisão 2001/527/CE da Comissão (JO L 191 de 13.7.2001, p. 43).
+> ([^2^](http://publications.europa.eu/resource/cellar/95280a09-c57a-4865-a80f-3ddd357d11a7.0018.03/DOC_1#src.E0002)) O Carmevm foi criado pela Decisão 2001/527/CE da Comissão (JO L 191 de 13.7.2001, p. 43).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/3f327adc-776e-4c2d-b1ed-56cd3dcefd8f.0018.03/DOC_1#src.E0003)) JO L 184 de 6.7.2001, p. 1. Directiva com a última redacçaõ que lhe foi dada pela Directiva 2003/71/CE.
+> ([^3^](http://publications.europa.eu/resource/cellar/95280a09-c57a-4865-a80f-3ddd357d11a7.0018.03/DOC_1#src.E0003)) JO L 184 de 6.7.2001, p. 1. Directiva com a última redacçaõ que lhe foi dada pela Directiva 2003/71/CE.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/3f327adc-776e-4c2d-b1ed-56cd3dcefd8f.0018.03/DOC_1#src.E0004)) JO L 126 de 26.5.2000, p. 1. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
+> ([^4^](http://publications.europa.eu/resource/cellar/95280a09-c57a-4865-a80f-3ddd357d11a7.0018.03/DOC_1#src.E0004)) JO L 126 de 26.5.2000, p. 1. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/3f327adc-776e-4c2d-b1ed-56cd3dcefd8f.0018.03/DOC_1#src.E0005)) JO L 243 de 11.9.2002, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/95280a09-c57a-4865-a80f-3ddd357d11a7.0018.03/DOC_1#src.E0005)) JO L 243 de 11.9.2002, p. 1.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/3f327adc-776e-4c2d-b1ed-56cd3dcefd8f.0018.03/DOC_1#src.E0006)) JO L 96 de 12.4.2003, p. 16.
+> ([^6^](http://publications.europa.eu/resource/cellar/95280a09-c57a-4865-a80f-3ddd357d11a7.0018.03/DOC_1#src.E0006)) JO L 96 de 12.4.2003, p. 16.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/3f327adc-776e-4c2d-b1ed-56cd3dcefd8f.0018.03/DOC_1#src.E0007)) JO L 26 de 31.1.1977, p. 1.
+> ([^7^](http://publications.europa.eu/resource/cellar/95280a09-c57a-4865-a80f-3ddd357d11a7.0018.03/DOC_1#src.E0007)) JO L 26 de 31.1.1977, p. 1.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/3f327adc-776e-4c2d-b1ed-56cd3dcefd8f.0018.03/DOC_1#src.E0008)) JO L 145 de 30.4.2004, p. 1.
+> ([^8^](http://publications.europa.eu/resource/cellar/95280a09-c57a-4865-a80f-3ddd357d11a7.0018.03/DOC_1#src.E0008)) JO L 145 de 30.4.2004, p. 1.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/3f327adc-776e-4c2d-b1ed-56cd3dcefd8f.0018.03/DOC_1#src.E0010)) Sub-rubricas constantes do anexo IV do Regulamento (CE) n.º 809/2004, com exceção da alteração no ponto 13 (Informações Financeiras).
+> ([^9^](http://publications.europa.eu/resource/cellar/95280a09-c57a-4865-a80f-3ddd357d11a7.0018.03/DOC_1#src.E0010)) Sub-rubricas constantes do anexo IV do Regulamento (CE) n.º 809/2004, com exceção da alteração no ponto 13 (Informações Financeiras).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/3f327adc-776e-4c2d-b1ed-56cd3dcefd8f.0018.03/DOC_1#src.E0011)) Sub-rubricas constantes do anexo IX do Regulamento (CE) n.º 809/2004, com exceção da alteração no ponto 11 (Informações Financeiras).
+> ([^10^](http://publications.europa.eu/resource/cellar/95280a09-c57a-4865-a80f-3ddd357d11a7.0018.03/DOC_1#src.E0011)) Sub-rubricas constantes do anexo IX do Regulamento (CE) n.º 809/2004, com exceção da alteração no ponto 11 (Informações Financeiras).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/3f327adc-776e-4c2d-b1ed-56cd3dcefd8f.0018.03/DOC_1#src.E0012)) Para os pontos 26 a 32, sub-rubricas constantes do anexo X do Regulamento (CE) n.º 809/2004.
+> ([^11^](http://publications.europa.eu/resource/cellar/95280a09-c57a-4865-a80f-3ddd357d11a7.0018.03/DOC_1#src.E0012)) Para os pontos 26 a 32, sub-rubricas constantes do anexo X do Regulamento (CE) n.º 809/2004.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/3f327adc-776e-4c2d-b1ed-56cd3dcefd8f.0018.03/DOC_1#src.E0013)) Sub-rubricas constantes do anexo XI do Regulamento (CE) n.º 809/2004, com exceção da alteração no ponto 11.1 (Historial financeiro).
+> ([^12^](http://publications.europa.eu/resource/cellar/95280a09-c57a-4865-a80f-3ddd357d11a7.0018.03/DOC_1#src.E0013)) Sub-rubricas constantes do anexo XI do Regulamento (CE) n.º 809/2004, com exceção da alteração no ponto 11.1 (Historial financeiro).

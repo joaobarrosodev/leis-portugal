@@ -7,7 +7,9 @@
 | 1.2. | Fornecer uma declaração emitida pelos responsáveis pelo prospeto, nos termos da qual, após terem efetuado todas as diligências razoáveis para se certificarem de que tal é o caso e tanto quanto seja do seu conhecimento, as informações constantes do prospeto são conformes com os factos e não contêm omissões suscetíveis de afetar o seu alcance. Se for caso disso, uma declaração emitida pelos responsáveis por partes do prospeto, nos termos da qual, tanto quanto seja do seu conhecimento, as informações constantes das partes do prospeto por que são responsáveis são conformes com os factos e não contêm omissões suscetíveis de afetar o seu alcance. | CAT. A |
 | 2. | FATORES DE RISCO |  |
 | 2.1. | Devem ser divulgadas de forma proeminente, numa secção intitulada «Fatores de risco», as informações relativas aos fatores de risco significativos para os valores mobiliários oferecidos e/ou admitidos à negociação, a fim de permitir a avaliação dos riscos de mercado associados a estes valores mobiliários. | CAT. A |
-| 3. | INFORMAÇÕES DE BASE |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0862) |  |  |
+| 3. | INFORMAÇÕES ESSENCIAIS |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0486) |  |  |
 | 3.1. | **Interesses de pessoas singulares e coletivas envolvidas na emissão/oferta** |  |
 | Descrever os interesses, incluindo interesses em conflito, significativos para a emissão/oferta, com indicação das pessoas envolvidas e da natureza dos interesses em causa. | CAT. C |  |
 | 3.2. | **Motivos da oferta e afetação das receitas** |  |
@@ -86,7 +88,9 @@
 | 1.2. | Fornecer uma declaração emitida pelos responsáveis pelo prospeto, nos termos da qual, após terem efetuado todas as diligências razoáveis para se certificarem de que tal é o caso e tanto quanto seja do seu conhecimento, as informações constantes do prospeto são conformes com os factos e não contêm omissões suscetíveis de afetar o seu alcance. Se for caso disso, incluir uma declaração emitida pelos responsáveis por partes do prospeto, nos termos da qual, após terem efetuado todas as diligências razoáveis para se certificarem de que tal é o caso e tanto quanto seja do seu conhecimento, as informações constantes das partes do prospeto por que são responsáveis são conformes com os factos e não contêm omissões suscetíveis de afetar o seu alcance. | CAT. A |
 | 2. | FATORES DE RISCO |  |
 | 2.1. | Devem ser divulgadas de forma proeminente, numa secção intitulada «Fatores de risco», as informações relativas aos fatores de risco significativos para os valores mobiliários propostos e/ou admitidos à negociação, a fim de permitir a avaliação dos riscos de mercado associados a estes valores mobiliários. Esta informação deverá incluir uma advertência dirigida aos investidores, chamando a atenção para o facto de poderem perder parte ou a totalidade do seu investimento e/ou, caso a responsabilidade dos investidores não se limite ao valor do seu investimento, deverá incluir uma declaração correspondente, juntamente com uma descrição das circunstâncias em que ocorre esta responsabilidade adicional e o seu efeito financeiro previsível. | CAT. A |
-| 3. | INFORMAÇÕES DE BASE |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0862) |  |  |
+| 3. | INFORMAÇÕES ESSENCIAIS |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0486) |  |  |
 | 3.1. | **Interesses de pessoas singulares e coletivas envolvidas na emissão/oferta** |  |
 | Descrever os interesses, incluindo interesses em conflito, significativos para a emissão/oferta, com indicação das pessoas envolvidas e da natureza dos interesses em causa. | CAT. C |  |
 | 3.2. | **Motivos da oferta e afetação das receitas quando diferentes da obtenção de lucros e/ou da cobertura de determinados riscos.** |  |
@@ -108,7 +112,7 @@
 | 4.1.11. | i) Indicar a data de vencimento dos instrumentos derivados. | CAT. C |
 | ii) Indicar a data de exercício ou a data final de referência. | CAT. C |  |
 | 4.1.12. | Fornecer uma descrição do procedimento de liquidação dos instrumentos derivados. | CAT. B |
-| 4.1.13. | i) Descrever a forma como será paga qualquer remuneração dos instrumentos derivados [(^1^)](http://publications.europa.eu/resource/cellar/3f327adc-776e-4c2d-b1ed-56cd3dcefd8f.0018.03/DOC_1#E0009) | CAT. B |
+| 4.1.13. | i) Descrever a forma como será paga qualquer remuneração dos instrumentos derivados [(^1^)](http://publications.europa.eu/resource/cellar/95280a09-c57a-4865-a80f-3ddd357d11a7.0018.03/DOC_1#E0009) | CAT. B |
 | ii) Data de pagamento ou de entrega. | CAT. C |  |
 | iii) Forma de cálculo. | CAT. B |  |
 | 4.1.14. | Relativamente ao país de registo do emitente e ao(s) país(es) em que a oferta é lançada ou em que é pretendida a admissão à negociação: — fornecer informações quanto aos impostos sobre o rendimento dos títulos retidos na fonte, — indicação sobre a eventual assunção pelo emitente da responsabilidade de retenção fiscal na fonte. | CAT. A |
@@ -119,10 +123,13 @@
 | i) Se a base subjacente for um valor mobiliário |  |  |
 | — indicar o nome do emitente do valor mobiliário, | CAT. C |  |
 | — indicar o ISIN (*International Security Identification Number*) ou outro tipo de código de identificação de valores mobiliários. | CAT. C |  |
-| ii) Se a base subjacente for um índice |  |  |
-| — indicar o nome do índice, | CAT. C |  |
-| — descrição do índice, caso seja composto pelo emitente, | CAT. A |  |
-| — se o índice não for composto pelo emitente, indicar onde podem ser obtidas informações a este respeito. | CAT. C |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0862) |  |  |
+| ii) no caso de a base subjacente ser um índice: |  |  |
+| — indicar o nome do índice; | Categoria C |  |
+| — apresentar uma descrição do índice, no caso de ser composto pelo emitente ou por qualquer entidade jurídica pertencente ao mesmo grupo; | Categoria A |  |
+| — apresentar uma descrição do índice fornecido por uma entidade jurídica ou por uma pessoa singular que atue em associação com o emitente ou em seu nome, a menos que o prospeto inclua as seguintes declarações: — o conjunto completo de regras de composição do índice e a informação relativa ao seu desempenho encontram-se livremente acessíveis no sítio *web* do emitente ou do prestador responsável pelo índice; — e — as regras de composição do índice (incluindo a metodologia para a seleção e reequilibragem dos componentes do índice, a descrição dos eventos de perturbação do mercado e as regras de ajustamento) baseiam-se em critérios previamente determinados e objetivos. | Categoria A |  |
+| — Se o índice não for composto pelo emitente, indicar onde podem ser obtidas informações a este respeito. | Categoria C |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0486) |  |  |
 | iii) Se a base subjacente for uma taxa de juro |  |  |
 | — apresentar uma descrição da taxa de juro. | CAT. C |  |
 | iv) Outros |  |  |
@@ -171,7 +178,9 @@
 | 1.2. | Fornecer uma declaração emitida pelos responsáveis pelo prospeto, nos termos da qual, após terem efetuado todas as diligências razoáveis para se certificarem de que tal é o caso e tanto quanto seja do seu conhecimento, as informações constantes do prospeto são conformes com os factos e não contêm omissões suscetíveis de afetar o seu alcance. Se for caso disso, uma declaração emitida pelos responsáveis por partes do prospeto, nos termos da qual, tanto quanto seja do seu conhecimento, as informações constantes das partes do prospeto por que são responsáveis são conformes com os factos e não contêm omissões suscetíveis de afetar o seu alcance. | CAT. A |
 | 2. | FATORES DE RISCO |  |
 | Devem ser divulgadas de forma proeminente, numa secção intitulada «Fatores de risco», as informações relativas aos fatores de risco significativos para os valores mobiliários admitidos à negociação, a fim de permitir a avaliação dos riscos de mercado associados a estes valores mobiliários. | CAT. A |  |
-| 3. | INFORMAÇÕES DE BASE |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0862) |  |  |
+| 3. | INFORMAÇÕES ESSENCIAIS |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0486) |  |  |
 | Interesses de pessoas singulares e coletivas envolvidas na emissão. |  |  |
 | Descrever os interesses, incluindo interesses em conflito, significativos para a emissão, com indicação das pessoas envolvidas e da natureza dos interesses em causa. | CAT. C |  |
 | 4. | INFORMAÇÃO RELATIVA AOS VALORES MOBILIÁRIOS A ADMITIR À NEGOCIAÇÃO |  |
@@ -294,4 +303,19 @@
 | O garante deve fornecer informações sobre si próprio, como se fosse o emitente do mesmo tipo de valor mobiliário que é objeto da garantia. | CAT. A |  |
 | 4. | DOCUMENTAÇÃO ACESSÍVEL AO PÚBLICO |  |
 | Indicar os locais em que os contratos e demais documentação relativa à garantia se encontram acessíveis ao público. | CAT. A |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0862) |  |  |
+|  | ANEXO XXX | Instruções |
+| 1. | INFORMAÇÃO A FORNECER NO QUE RESPEITA À AUTORIZAÇÃO DO EMITENTE OU DA PESSOA RESPONSÁVEL PELA ELABORAÇÃO DO PROSPETO |  |
+| 1.1. | Autorização expressa do emitente ou da pessoa responsável pela elaboração do prospeto para o uso do mesmo e declaração de que aceita a responsabilidade pelo conteúdo do prospeto também em relação com a subsequente revenda ou colocação final dos valores mobiliários através de qualquer intermediário financeiro que tenha sido autorizado a usar o prospeto. | Categoria A |
+| 1.2. | Indicação do período abrangido pela autorização de uso do prospeto. | Categoria A |
+| 1.3. | Indicação do período de oferta durante o qual pode ter lugar a subsequente revenda ou colocação final dos valores mobiliários através de intermediários financeiros. | Categoria C |
+| 1.4. | Indicação dos Estados-Membros nos quais os intermediários financeiros podem usar o prospeto para a subsequente revenda ou colocação final dos valores mobiliários. | Categoria A |
+| 1.5. | Quaisquer outras condições claras e objetivas associadas à autorização e que sejam relevantes para o uso do prospeto. | Categoria C |
+| 1.6. | Aviso em negrito informando os investidores de que, no caso de uma proposta efetuada através de um intermediário financeiro, esse intermediário financeiro fornecerá informação aos investidores sobre os termos e condições da oferta, no momento da mesma. | Categoria A |
+| 2A. | INFORMAÇÃO ADICIONAL A FORNECER QUANDO A AUTORIZAÇÃO FOR DADA A UM OU MAIS INTERMEDIÁRIOS FINANCEIROS ESPECIFICADOS |  |
+| 2A.1. | Lista e identidade (nome e endereço) do(s) intermediário(s) financeiro(s) autorizado(s) a usar o prospeto. | Categoria C |
+| 2A.2. | Indicação da forma como qualquer nova informação relativa a intermediários financeiros não conhecidos no momento da aprovação do prospeto, do prospeto de base ou do depósito das condições definitivas, consoante o caso, será publicada, bem como do local onde poderá ser encontrada. | Categoria A |
+| 2B. | INFORMAÇÃO ADICIONAL A FORNECER QUANDO FOR DADA AUTORIZAÇÃO A TODOS OS INTERMEDIÁRIOS FINANCEIROS |  |
+| 2B.1. | Aviso em negrito informando os investidores de que qualquer intermediário financeiro que use o prospeto deve declarar no seu sítio *web* que usa o prospeto em conformidade com a autorização e com as respetivas condições. | Categoria A |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0486) |  |  |
 | (^1^)Se um dos componentes da fórmula for 0 ou 1 e se esse componente não for utilizado para uma emissão específica, deve existir a possibilidade de expressar a fórmula nas condições definitivas sem o componente que não é aplicável. |  |  |

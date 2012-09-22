@@ -1,3 +1,0 @@
-### 14. DOCUMENTAÇÃO ACESSÍVEL AO PÚBLICO
-
----

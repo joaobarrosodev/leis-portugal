@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-01-01 | REGULAMENTO (CE) N. o 1289/2008 |
 | 2012-01-01 | REGULAMENTO DELEGADO (UE) N. o 311/2012 |
 | 2012-07-01 | REGULAMENTO DELEGADO (UE) N. o 486/2012 |
+| 2012-09-22 | REGULAMENTO DELEGADO (UE) N. o 862/2012 |

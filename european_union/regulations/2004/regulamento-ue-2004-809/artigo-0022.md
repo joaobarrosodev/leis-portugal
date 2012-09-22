@@ -2,7 +2,7 @@
 
 1. Os prospetos de base devem ser elaborados utilizando um dos modelos e módulos previstos no presente regulamento ou uma das suas combinações previstas para os vários tipos de valores mobiliários no anexo XVIII.
 
-O prospeto de base deve conter os elementos de informação requeridos nos anexos I a XVII, no anexo XX e nos anexos XXIII a XXIX, consoante o tipo de emitente e os valores mobiliários em causa, previstos nos modelos e módulos estabelecidos no presente regulamento. Uma autoridade competente não pode exigir que o prospeto de base contenha elementos de informação não incluídos nos anexos I a XVII, no anexo XX ou nos anexos XXIII a XXIX.
+O prospeto de base deve conter os elementos de informação requeridos nos anexos I a XVII, no anexo XX ou nos anexos XXIII a XXX, consoante o tipo de emitente e os valores mobiliários em causa. Uma autoridade competente não pode exigir que o prospeto de base contenha elementos de informação não incluídos nos anexos I a XVII, no anexo XX ou nos anexos XXIII a XXX.
 
 A fim de assegurar a conformidade com a obrigação prevista no artigo 5.º, n.º 1, da Diretiva 2003/71/CE, a autoridade competente do Estado-Membro de origem, ao aprovar o prospeto de base de acordo com o artigo 13.º da referida diretiva, pode, caso a caso, exigir que a informação fornecida pelo emitente, pelo oferente ou pela pessoa que solicita a admissão à negociação num mercado regulamentado seja completada relativamente a cada um dos elementos de informação.
 
