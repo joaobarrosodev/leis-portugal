@@ -1,6 +1,8 @@
 de 22 de Abril
 
-Considerando a necessidade de se definirem, para aplicação aos portos do continente, regras sobre a emissão dos certificados de isenção de pilotagem, conforme o previsto na alínea a) do n.º 1 do artigo 21.º do [Decreto-Lei n.º 48/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2002-251980), de 2 de Março, manda o Governo, pelo Ministro do Equipamento Social, o seguinte:
+Considerando a necessidade de se definirem, para aplicação aos portos do continente, regras sobre a emissão dos certificados de isenção de pilotagem, conforme o previsto na alínea a) do n.º 1 do artigo 22.º do [Decreto-Lei n.º 48/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2002-251980), de 2 de Março, manda o Governo, pelo Ministro do Equipamento Social, o seguinte:
+
+> Retificado pelo/a [Declaração de Rectificação n.º 23-H/2002](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/23-h-2002-575109), publicado em 2002-06-29.
 
 1.º
 
@@ -20,7 +22,9 @@ O requerente de certificado de isenção do serviço de pilotagem deve apresenta
 
 3) A arqueação bruta das embarcações;
 
-4) Que possui conhecimento da língua portuguesa.
+4) Que possui conhecimento da língua portuguesa ou da língua inglesa.
+
+> Alterado pelo/a [Portaria n.º 288/2012](https://diariodarepublica.pt/dr/detalhe/portaria/288-2012-176050), publicado em 2012-09-21.
 
 3.º
 
@@ -52,9 +56,11 @@ c) A arqueação bruta das embarcações.
 
 Informação
 
-1 - As autoridades portuárias devem manter informado o Instituto Marítimo-Portuário (IMP) sobre os certificados de isenção do serviço de pilotagem emitidos, suspensos e cancelados.
+1 - As autoridades portuárias devem manter informado o Instituto Portuário e dos Transportes Marítimos, I. P. (IPTM, I. P.), sobre os certificados de isenção do serviço de pilotagem emitidos, suspensos e cancelados.
 
-2 - O IMP manterá um cadastro actualizado de todos os certificados de isenção do serviço de pilotagem, do qual dará, semestralmente, conhecimento a todas as autoridades portuárias.
+2 - O IPTM, I. P., deve manter um cadastro actualizado de todos os certificados de isenção do serviço de pilotagem emitidos.
+
+> Alterado pelo/a [Portaria n.º 150/2009](https://diariodarepublica.pt/dr/detalhe/portaria/150-2009-601495), publicado em 2009-02-09.
 
 7.º
 
