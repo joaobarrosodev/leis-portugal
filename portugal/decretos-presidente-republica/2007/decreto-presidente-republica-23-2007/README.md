@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2007-02-01 | Decreto do Presidente da República n.º 23/2007 |
+| 2012-09-25 | Decreto do Presidente da República n.º 151/2012 |

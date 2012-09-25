@@ -1,8 +1,8 @@
 ###### Artigo 2.º
 
-Ao texto da Convenção é formulada a seguinte reserva:
+(Revogado.)
 
-A isenção estabelecida na alínea b) da secção 19 não se aplica aos nacionais portugueses e aos residentes em território português que não adquiriram essa qualidade para o efeito do exercício da actividade.
+> Revogado pelo/a Artigo 2.º do/a [Decreto do Presidente da República n.º 151/2012](https://diariodarepublica.pt/dr/detalhe/decreto-presidente-republica/151-2012-175524), publicado em 2012-09-25.
 
 Assinado em 18 de Janeiro de 2007.
 
