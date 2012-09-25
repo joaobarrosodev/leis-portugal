@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2007-02-01 | Resolução da Assembleia da República n.º 3/2007 |
+| 2012-09-25 | Resolução da Assembleia da República n.º 124/2012 |
