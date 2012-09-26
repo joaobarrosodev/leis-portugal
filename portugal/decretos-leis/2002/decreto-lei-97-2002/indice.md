@@ -30,51 +30,73 @@
 
 [Artigo 4.º — Princípio da especialidade](anexo/artigo-0004.md)
 
-[Artigo 5.º — Coadjuvação de outras autoridades](anexo/artigo-0005.md)
+[Artigo 5.º — Promoção e defesa da concorrência](anexo/artigo-0005.md)
 
 [Artigo 6.º — Obrigações dos operadores](anexo/artigo-0006.md)
 
-[Artigo 7.º — Cooperação com outras entidades](anexo/artigo-0007.md)
+[Artigo 7.º — Divulgação da informação](anexo/artigo-0007.md)
 
-### Capítulo II — Competências
+[Artigo 7.º-A — Relatórios sobre o funcionamento dos mercados](anexo/artigo-0007-a.md)
 
-#### Secção I — Competências relativamente ao sector eléctrico
+### Capítulo II — Competências da ERSE
 
-[Artigo 8.º — Competências em relação ao SEP](anexo/artigo-0008.md)
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 212/2012 - Diário da República n.º 186/2012, Série I de 2012-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/212-2012-175526), em vigor a partir de 2012-09-26
 
-[Artigo 9.º — Competências em relação ao Sistema Eléctrico não Vinculado](anexo/artigo-0009.md)
+#### Secção I — Competências genéricas da ERSE
 
-[Artigo 10.º — Competências comuns aos dois subsistemas do sector eléctrico](anexo/artigo-0010.md)
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 212/2012 - Diário da República n.º 186/2012, Série I de 2012-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/212-2012-175526), em vigor a partir de 2012-09-26
 
-[Artigo 11.º — Processamento de contra-ordenações e aplicação de coimas e sanções acessórias](anexo/artigo-0011.md)
+[Artigo 8.º — Competências](anexo/artigo-0008.md)
 
-#### Secção II — Competências relativamente ao sector do gás natural
+#### Secção II — Competências regulamentares
 
-[Artigo 12.º — Competências genéricas](anexo/artigo-0012.md)
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 212/2012 - Diário da República n.º 186/2012, Série I de 2012-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/212-2012-175526), em vigor a partir de 2012-09-26
 
-[Artigo 13.º — Competências quanto às concessões e licenças de serviço público](anexo/artigo-0013.md)
+[Artigo 9.º — Regulamentos da ERSE](anexo/artigo-0009.md)
 
-[Artigo 14.º — Competências quanto a preços e tarifas](anexo/artigo-0014.md)
+[Artigo 10.º — Procedimento regulamentar](anexo/artigo-0010.md)
 
-[Artigo 15.º — Competências sobre o relacionamento comercial dos operadores](anexo/artigo-0015.md)
+#### Secção III — Competências de regulação e supervisão
 
-[Artigo 16.º — Competência em matéria de qualidade do serviço](anexo/artigo-0016.md)
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 212/2012 - Diário da República n.º 186/2012, Série I de 2012-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/212-2012-175526), em vigor a partir de 2012-09-26
 
-[Artigo 17.º — Acesso às redes, às interligações e às instalações de armazenamento](anexo/artigo-0017.md)
+[Artigo 11.º — Poderes de regulação e de supervisão](anexo/artigo-0011.md)
 
-[Artigo 18.º — Competência sancionatória](anexo/artigo-0018.md)
+[Artigo 12.º — Fixação de tarifas e preços das atividades reguladas](anexo/artigo-0012.md)
 
-#### Secção III — Competências comuns
+[Artigo 13.º — Atividade de fiscalização](anexo/artigo-0013.md)
 
-[Artigo 19.º — Competência consultiva](anexo/artigo-0019.md)
+[Artigo 14.º — Inquéritos e auditorias](anexo/artigo-0014.md)
 
-[Artigo 20.º — Queixas dos consumidores](anexo/artigo-0020.md)
+#### Secção IV — Competências consultivas
 
-[Artigo 21.º — Cumprimento das obrigações legais ou contratuais](anexo/artigo-0021.md)
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 212/2012 - Diário da República n.º 186/2012, Série I de 2012-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/212-2012-175526), em vigor a partir de 2012-09-26
 
-[Artigo 22.º — Inquéritos](anexo/artigo-0022.md)
+[Artigo 15.º — Pareceres no âmbito de cooperação administrativa e jurisdicional](anexo/artigo-0015.md)
 
-[Artigo 23.º — Procedimento regulamentar](anexo/artigo-0023.md)
+[Artigo 16.º — Consultas e pareceres da ERSE](anexo/artigo-0016.md)
+
+[Artigo 17.º — Natureza dos pareceres da ERSE](anexo/artigo-0017.md)
+
+[Artigo 18.º — Prazos de emissão dos pareceres da ERSE](anexo/artigo-0018.md)
+
+#### Secção V — Competências sancionatórias
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 212/2012 - Diário da República n.º 186/2012, Série I de 2012-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/212-2012-175526), em vigor a partir de 2012-09-26
+
+[Artigo 19.º — Poderes sancionatórios](anexo/artigo-0019.md)
+
+#### Secção VI — Resolução de conflitos
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 212/2012 - Diário da República n.º 186/2012, Série I de 2012-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/212-2012-175526), em vigor a partir de 2012-09-26
+
+[Artigo 20.º — Resolução de conflitos](anexo/artigo-0020.md)
+
+[Artigo 21.º — Inspeção dos registos de queixas](anexo/artigo-0021.md)
+
+[Artigo 22.º — Arbitragem](anexo/artigo-0022.md)
+
+[Artigo 23.º — Fomento e condições de processamento de arbitragem](anexo/artigo-0023.md)
 
 [Artigo 24.º — Arbitragem](anexo/artigo-0024.md)
 
@@ -84,17 +106,23 @@
 
 #### Secção I — Enumeração dos órgãos
 
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 212/2012 - Diário da República n.º 186/2012, Série I de 2012-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/212-2012-175526), em vigor a partir de 2012-09-26
+
 [Artigo 26.º — Órgãos da ERSE](anexo/artigo-0026.md)
 
 #### Secção II — Conselho de administração
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 212/2012 - Diário da República n.º 186/2012, Série I de 2012-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/212-2012-175526), em vigor a partir de 2012-09-26
 
 [Artigo 27.º — Função](anexo/artigo-0027.md)
 
 [Artigo 28.º — Composição, designação e estatuto](anexo/artigo-0028.md)
 
-[Artigo 29.º — Impedimentos e incompatibilidades](anexo/artigo-0029.md)
+[Artigo 29.º — Incompatibilidades e impedimentos](anexo/artigo-0029.md)
 
 [Artigo 30.º — Independência dos membros](anexo/artigo-0030.md)
+
+[Artigo 30.º-A — Vinculação](anexo/artigo-0030-a.md)
 
 [Artigo 31.º — Competência](anexo/artigo-0031.md)
 
@@ -102,9 +130,11 @@
 
 [Artigo 33.º — Competência do presidente](anexo/artigo-0033.md)
 
-[Artigo 34.º — Representação da ERSE](anexo/artigo-0034.md)
+[Artigo 34.º — Responsabilidade dos membros](anexo/artigo-0034.md)
 
-#### Secção II — Fiscal único
+#### Secção III — Fiscal único
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 212/2012 - Diário da República n.º 186/2012, Série I de 2012-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/212-2012-175526), em vigor a partir de 2012-09-26
 
 [Artigo 35.º — Função](anexo/artigo-0035.md)
 
@@ -112,11 +142,13 @@
 
 [Artigo 37.º — Mandato e estatuto](anexo/artigo-0037.md)
 
-[Artigo 38.º — Competência](anexo/artigo-0038.md)
+[Artigo 38.º — Competências](anexo/artigo-0038.md)
 
 [Artigo 39.º — Cooperação dos órgãos e serviços da ERSE](anexo/artigo-0039.md)
 
-#### Secção III — Conselho consultivo
+#### Secção IV — Conselho consultivo
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 212/2012 - Diário da República n.º 186/2012, Série I de 2012-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/212-2012-175526), em vigor a partir de 2012-09-26
 
 [Artigo 40.º — Função](anexo/artigo-0040.md)
 
@@ -128,11 +160,13 @@
 
 [Artigo 44.º — Funcionamento](anexo/artigo-0044.md)
 
-#### Secção IV — Conselho tarifário
+#### Secção V — Conselho tarifário
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 212/2012 - Diário da República n.º 186/2012, Série I de 2012-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/212-2012-175526), em vigor a partir de 2012-09-26
 
 [Artigo 45.º — Função](anexo/artigo-0045.md)
 
-[Artigo 46.º — Composição](anexo/artigo-0046.md)
+[Artigo 46.º — Composição e designação](anexo/artigo-0046.md)
 
 [Artigo 47.º — Organização](anexo/artigo-0047.md)
 

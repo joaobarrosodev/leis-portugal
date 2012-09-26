@@ -23,3 +23,5 @@ b) Considerável excesso das despesas realizadas sobre as orçamentadas sem just
 6 - Em caso de cessação individual de mandato, o novo membro é sempre nomeado pelo período de cinco anos.
 
 7 - Em caso de cessação colectiva, por efeito de dissolução do conselho de administração, os novos membros são nomeados para os seguintes mandatos: o presidente, por cinco anos, e os vogais, por dois e três anos, respectivamente.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 212/2012 - Diário da República n.º 186/2012, Série I de 2012-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/212-2012-175526)

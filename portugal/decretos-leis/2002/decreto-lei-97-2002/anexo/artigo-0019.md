@@ -1,5 +1,7 @@
-###### Artigo 19.º — Competência consultiva
+###### Artigo 19.º — Poderes sancionatórios
 
-1 - A ERSE pronunciar-se-á sobre todos os assuntos da sua esfera de atribuições que lhe sejam submetidos pela Assembleia da República ou pelo Governo e pode, por sua iniciativa, sugerir ou propor medidas de natureza política ou legislativa nas matérias atinentes às suas atribuições.
+1 - Estão sujeitos ao poder sancionatório da ERSE todas as entidades intervenientes no Sistema Elétrico Nacional (SEN) e no Sistema Nacional de Gás Natural (SNGN), cujas atividades estejam sujeitas à regulação da ERSE, nos termos da legislação que estabelece as bases dos sectores, da legislação complementar, destes Estatutos e dos regulamentos identificados no n.º 2 do artigo 9.º ou dos regulamentos cuja aprovação, aplicação ou supervisão sejam da competência da ERSE.
 
-2 - A ERSE responderá no prazo máximo de 60 dias às consultas que lhe sejam feitas pelas concessionárias ou entidades licenciadas sobre assuntos da sua competência.
+2 - O regime sancionatório do sector energético é objeto de diploma próprio.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 212/2012 - Diário da República n.º 186/2012, Série I de 2012-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/212-2012-175526), em vigor a partir de 2012-09-26

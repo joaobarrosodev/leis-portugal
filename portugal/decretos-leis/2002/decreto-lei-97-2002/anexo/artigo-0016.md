@@ -1,29 +1,5 @@
-###### Artigo 16.º — Competência em matéria de qualidade do serviço
+###### Artigo 16.º — Consultas e pareceres da ERSE
 
-1 - Para garantir a qualidade do serviço compete especialmente à ERSE proceder à aprovação do regulamento da qualidade do serviço, assim como às suas revisões, no quadro da legislação aplicável e dos contratos de concessão, e velar pela sua execução.
+Incumbe à ERSE pronunciar-se, a pedido da Assembleia da República e do Governo, sobre iniciativas legislativas ou outras respeitantes às suas atribuições no âmbito dos sectores da eletricidade e do gás natural.
 
-2 - O regulamento da qualidade do serviço estabelecerá regras nomeadamente sobre:
-
-a) Características técnicas do gás natural a fornecer aos consumidores;
-
-b) Condições adequadas a uma exploração eficiente e qualificada das redes e das instalações de gás natural;
-
-c) Atendimento dos clientes;
-
-d) Interrupções do serviço;
-
-e) Padrões mínimos de qualidade;
-
-f) Informações a prestar aos clientes;
-
-g) Compensações e penalizações por incumprimento dos padrões de qualidade estabelecidos no regulamento;
-
-h) Auditorias e os relatórios de qualidade;
-
-i) Os contratos tipo de fornecimento das entidades concessionárias das redes de distribuição;
-
-j) Os modelos de facturas a fornecer aos clientes domésticos pelas concessionárias das redes de distribuição, tendo em conta a sua conformidade jurídico-fiscal.
-
-3 - Compete também à ERSE aprovar os regulamentos de exploração e fornecimento elaborados pelas entidades concessionárias ou licenciadas de serviço público, nomeadamente quanto a padrões de qualidade e segurança.
-
-4 - Por forma a ajuizar continuadamente a adequação dos padrões de segurança e qualidade em vigor, a ERSE deve receber das entidades concessionárias e licenciadas um relatório anual sobre a exploração do sistema de transporte e distribuição.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 212/2012 - Diário da República n.º 186/2012, Série I de 2012-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/212-2012-175526), em vigor a partir de 2012-09-26
