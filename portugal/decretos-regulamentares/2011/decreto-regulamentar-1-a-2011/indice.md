@@ -130,6 +130,8 @@
 
 [Artigo 54.º — Enquadramento](artigo-0054.md)
 
+[Artigo 54.º-A — Atualização de dados](artigo-0054-a.md)
+
 [Artigo 55.º — Opção das cooperativas pelo regime dos trabalhadores independentes](artigo-0055.md)
 
 [Artigo 56.º — Comunicação do início de actividade dos cônjuges dos trabalhadores independentes](artigo-0056.md)
@@ -145,6 +147,10 @@
 [Artigo 61.º — Cessação voluntária da isenção da obrigação de contribuir](artigo-0061.md)
 
 [Artigo 62.º — Elementos necessários para a determinação do rendimento relevante](artigo-0062.md)
+
+[Artigo 62.º-A — Reavaliação da base de incidência](artigo-0062-a.md)
+
+[Artigo 62.º-B — Verificação das condições determinantes da reavaliação](artigo-0062-b.md)
 
 [Artigo 63.º — Comunicação anual da fixação da base de incidência contributiva e da taxa](artigo-0063.md)
 

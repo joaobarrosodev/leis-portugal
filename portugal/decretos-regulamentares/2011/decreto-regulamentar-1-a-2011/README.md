@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2011-01-03 | Decreto Regulamentar n.º 1-A/2011 |
 | 2012-01-01 | Lei n.º 64-B/2011 |
+| 2012-09-26 | Decreto Regulamentar n.º 50/2012 |
