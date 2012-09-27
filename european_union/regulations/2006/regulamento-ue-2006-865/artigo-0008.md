@@ -1,6 +1,8 @@
-###### Artigo 8.º — Emissão e utilização dos documentos
+###### Artigo 8.º
 
-1. Os documentos serão emitidos e utilizados em conformidade com as normas e nas condições previstas no presente regulamento e no Regulamento (CE) n.º 338/97, nomeadamente nos n.^os^ 1 a 4 do artigo 11.º deste último.
+Emissão e utilização dos documentos
+
+1. Os documentos serão emitidos e utilizados em conformidade com as normas e nas condições previstas no presente regulamento e no Regulamento (CE) n.º 338/97, nomeadamente no artigo 11.º, n.^os^ 1 a 4, deste último. As licenças e certificados podem ser emitidos em formato papel ou em formato eletrónico.
 
 De forma a garantir o cumprimento destes regulamentos e das disposições legislativas nacionais adoptada sem aplicação dos mesmos, a autoridade administrativa emissora pode impor cláusulas, condições e requisitos, que serão incluídos nos documentos em causa.
 

@@ -1,0 +1,5 @@
+###### Artigo 5.º-A — Teor específico das licenças, certificados e pedidos relativos a espécimes de flora
+
+No caso de espécimes da flora que deixam de reunir condições para beneficiar de uma isenção do disposto na Convenção ou no Regulamento (CE) n.º 338/97, em conformidade com a «Interpretação dos anexos A, B, C e D» constante do anexo do referido regulamento, nos termos da qual foram legalmente exportados e importados, o país a indicar na casa 15 dos formulários dos anexos I e III constantes do Regulamento de Execução (UE) n.º 792/2012, na casa 4 dos formulários do anexo II constantes do Regulamento de Execução (UE) n.º 792/2012 e na casa 10 dos formulários do anexo V constantes do Regulamento de Execução (UE) n.º 792/2012, pode ser o país em que os espécimes deixaram de reunir condições para beneficiar da isenção.
+
+Nestas circunstâncias, a casa da licença ou do certificado reservada à menção «condições especiais» incluirá a declaração «Legalmente importado ao abrigo da isenção das disposições da CITES» e indicará a isenção a que se refere.

@@ -1,4 +1,6 @@
-###### Artigo 30.º — Emissão
+###### Artigo 30.º
+
+Emissão
 
 11. Os Estados-Membros podem emitir certificados de exposição itinerante para espécimes adquiridos legalmente, que fazem parte de uma exposição itinerante e que cumpram um dos seguintes requisitos:
 
@@ -10,4 +12,4 @@ b) Terem sido adquiridos ou introduzidos na Comunidade antes de lhes serem aplic
 
 13. Será anexa ao certificado de exposição itinerante uma folha complementar para efeitos do artigo 35.º
 
-14. No caso dos espécimes diferentes dos animais vivos, a autoridade administrativa anexará ao certificado de exposição itinerante uma folha de inventário de que constarão, relativamente a cada espécime, todas as informações requeridas pelas casas 8 a 18 do modelo de formulário constante do anexo III.
+4. No caso dos espécimes que não sejam animais vivos, a autoridade administrativa anexará ao certificado de exposição itinerante uma folha de inventário onde constarão, relativamente a cada espécime, todas as informações requeridas pelas casas 8 a 18 do modelo de formulário constante do anexo III do Regulamento de Execução (UE) n.º 792/2012.

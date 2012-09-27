@@ -1,4 +1,6 @@
-###### Artigo 57.º — Introdução e reintrodução na Comunidade de objectos de uso pessoal ou doméstico
+###### Artigo 57.º
+
+Introdução e reintrodução na Comunidade de objectos de uso pessoal ou doméstico
 
 1. A derrogação ao artigo 4.º do Regulamento (CE) n.º 338/97 relativa a objectos de uso pessoal ou doméstico estabelecida no n.º 3 do artigo 7.º do mesmo regulamento não se aplica a espécimes utilizados para obtenção de benefícios comerciais, vendidos, expostos para fins comerciais, detidos para serem vendidos, colocados à venda ou transportados para serem vendidos.
 
@@ -24,12 +26,16 @@ b) A cópia do documento de (re)exportação referida no n.º 3;
 
 c) Prova de que os espécimes foram adquiridos na Comunidade.
 
-5. Em derrogação ao disposto nos n.^os^ 3 e 4, a introdução ou reintrodução na Comunidade dos seguintes artigos enumerados no anexo B do Regulamento (CE) n.º 338/97 não exige a apresentação de qualquer documento de (re)exportação ou licença de importação:
+5. Em derrogação ao disposto nos n.^os^ 3 e 4, a introdução ou reintrodução na Comunidade dos seguintes espécimes de espécies enumeradas no anexo B do Regulamento (CE) n.º 338/97 não exige a apresentação de qualquer documento de (re)exportação ou licença de importação:
 
-a) Caviar da espécie esturjão (*Acipenseriformes* spp.), até um máximo de 250 g por pessoa;
+a) Caviar de espécies de esturjão (*Acipenseriformes* spp.), até um máximo de 125 g por pessoa, em embalagens marcadas individualmente, em conformidade com o n.º 6 do artigo 66.º;
 
 b) Bastões (*rainsticks*) de *Cactaceae* spp., até três por pessoa;
 
-c) Espécimes mortos trabalhados de *Crocodylia* spp. (com exclusão da carne e dos troféus de caça), até quatro por pessoa;
+c) Espécimes mortos trabalhados de *Crocodylia* spp. (com exclusão de carne e troféus de caça), até quatro por pessoa;
 
-d) Conchas de *Strombus gigas*, até três por pessoa.
+d) Conchas de *Strombus gigas*, até três por pessoa;
+
+e) *Hippocampus* spp., até quatro espécimes mortos por pessoa;
+
+f) Conchas de *Tridacnidae* spp., até três espécimes por pessoa que não excedam 3 kg no total, entendendo-se por espécime uma concha inteira ou duas metades complementares.

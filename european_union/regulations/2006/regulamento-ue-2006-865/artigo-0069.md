@@ -1,4 +1,6 @@
-###### Artigo 69.º — Relatórios sobre as importações, exportações e reexportações
+###### Artigo 69.º
+
+Relatórios sobre as importações, exportações e reexportações
 
 1. Os Estados-Membros recolherão dados sobre as importações para a Comunidade e as exportações e reexportações da Comunidade efectuadas com base nas licenças e certificados emitidos pelas suas autoridades administrativas, independentemente do local de introdução ou (re)exportação.
 
@@ -28,4 +30,8 @@ c) Criadores aprovados em conformidade com o artigo 63.º do presente regulament
 
 d) Estabelecimentos de (re)embalagem de caviar licenciados em conformidade com o n.º 7 do artigo 66.º do presente regulamento;
 
-e) A utilização de certificados fitossanitários em conformidade com o artigo 17.º do presente regulamento.
+e) A utilização de certificados fitossanitários em conformidade com o artigo 17.º do presente regulamento;
+
+f) Casos de emissão de licenças de exportação e certificados de reexportação com efeitos retroactivos, em conformidade com o artigo 15.º do regulamento.
+
+6. As informações referidas no n.º 5 serão apresentadas, em modelo informatizado e de acordo com o «modelo de relatório bienal» publicado pelo Secretariado da Convenção, com a redacção que lhe foi dada pela Comissão, antes de 15 de Junho, de dois em dois anos, e corresponderão ao período de dois anos que termina em 31 de Dezembro do ano anterior.

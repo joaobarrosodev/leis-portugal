@@ -1,0 +1,9 @@
+###### Artigo 44.º-F — Documentos a entregar pelo titular à estância aduaneira
+
+1. No caso dos certificados de colecção de amostras emitidos em conformidade com o n.º 1 do artigo 44.º-C, o titular, ou o seu representante autorizado, apresentará, para efeitos de verificação, a uma estância aduaneira designada em conformidade com o n.º 1 do artigo 12.º do Regulamento (CE) n.º 338/97, o original (formulário n.º 1) e uma cópia do certificado e, se for caso disso, a cópia para o titular (formulário n.º 2) e a cópia a devolver à autoridade administrativa emissora (formulário n.º 3), bem como o original do livrete ATA válido.
+
+Após tratamento do livrete ATA em conformidade com a regulamentação aduaneira prevista no Regulamento (CE) n.º 2454/93 e, se necessário, indicação do número desse livrete ATA de acompanhamento no original e na cópia do certificado de colecção de amostras, a estância aduaneira devolverá os originais dos documentos ao titular ou ao seu representante autorizado e validará a cópia desse certificado, que enviará à autoridade administrativa competente, em conformidade com o artigo 45.º
+
+Porém, à data de primeira exportação da Comunidade, a estância aduaneira, após preenchimento da casa 27, devolverá ao titular ou ao seu representante autorizado o original do certificado de colecção de amostras (formulário n.º 1) e a cópia destinada ao titular (formulário n.º 2) e enviará a cópia para devolução à autoridade administrativa emissora (formulário n.º 3), em conformidade com o artigo 45.º
+
+2. No caso dos certificados de colecção de amostras emitidos em conformidade com o n.º 2 do artigo 44.º-C, é aplicável o n.º 1 do presente artigo, devendo, o titular, ou o seu representante autorizado, apresentar igualmente, para efeitos de verificação, o original do certificado emitido pelo país terceiro.

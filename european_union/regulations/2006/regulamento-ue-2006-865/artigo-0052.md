@@ -1,6 +1,8 @@
-###### Artigo 52.º — Utilização de etiquetas
+###### Artigo 52.º
 
-1. As etiquetas a que se refere o n.º 6 do artigo 2.º serão apenas utilizadas para a transferência, entre instituições científicas e investigadores devidamente registados, de espécimes de herbário, espécimes de museu conservados, dessecados ou encastrados ou material vegetal vivo para estudos científicos, por doação, intercâmbio ou empréstimo para fins não comerciais.
+Utilização de etiquetas
+
+1. As etiquetas a que se refere o artigo 2.º, n.º 6, do Regulamento de Execução (UE) n.º 792/2012 serão apenas utilizadas para a transferência, entre instituições científicas e investigadores devidamente registados, de espécimes de herbário, espécimes de museu conservados, dessecados ou encastrados ou material vegetal vivo para estudos científicos, por empréstimo para fins não comerciais, doação ou intercâmbio.
 
 2. Às instituições científicas e investigadores referidos no n.º 1 será atribuído, pela autoridade administrativa do Estado-Membro onde se encontram, um número de registo.
 

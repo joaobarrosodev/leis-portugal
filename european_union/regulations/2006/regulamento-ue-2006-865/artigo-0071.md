@@ -1,4 +1,6 @@
-###### Artigo 71.º — Rejeição de pedidos de licença de importação
+###### Artigo 71.º
+
+Rejeição de pedidos de licença de importação na sequência da imposição de restrições
 
 1. Imediatamente após a imposição de uma restrição nos termos do n.º 6 do artigo 4.º do Regulamento (CE) n.º 338/97 e até à sua suspensão, os Estados-Membros rejeitarão quaisquer pedidos de licença de importação de espécimes exportados do país ou países de origem a que se aplica a restrição.
 

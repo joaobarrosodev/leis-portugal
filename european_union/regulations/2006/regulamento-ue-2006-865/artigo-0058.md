@@ -1,4 +1,6 @@
-###### Artigo 58.º — Exportação e reexportação da Comunidade de objectos de uso pessoal ou doméstico
+###### Artigo 58.º
+
+Exportação e reexportação da Comunidade de objectos de uso pessoal ou doméstico
 
 1. A derrogação ao artigo 5.º do Regulamento (CE) n.º 338/97 relativa a objectos de uso pessoal ou doméstico estabelecida no n.º 3 do artigo 7.º do mesmo regulamento não se aplica a espécimes utilizados para obtenção de benefícios comerciais, vendidos, expostos para fins comerciais, detidos para serem vendidos, colocados à venda ou transportados para serem vendidos.
 
@@ -18,4 +20,6 @@ b) A cópia do documento de (re)exportação referida no n.º 3 do artigo 57.º 
 
 c) Prova de que os espécimes foram adquiridos na Comunidade.
 
-4. Em derrogação ao disposto nos n.^os^ 2 e 3, a exportação ou reexportação dos artigos enumerados nas alíneas a) a d) do n.º 5 do artigo 57.º não exige a apresentação de qualquer documento de (re)exportação.
+3-A. A reexportação, por uma pessoa que não tem residência habitual na União, de bens de uso pessoal ou doméstico adquiridos fora do Estado da sua residência habitual, incluindo troféus de caça pessoais, que sejam espécimes de espécies incluídas no anexo A do Regulamento (CE) n.º 338/97, requer a apresentação de um certificado de reexportação aos serviços aduaneiros.
+
+4. Em derrogação ao disposto nos n.^os^ 2 e 3, a exportação ou reexportação dos artigos enumerados no n.º 5, alíneas a) a f), do artigo 57.º não exige a apresentação de qualquer documento de (re)exportação.

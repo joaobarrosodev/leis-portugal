@@ -1,4 +1,6 @@
-###### Artigo 19.º — Procedimentos simplificados para a exportação ou a reexportação de espécimes mortos
+###### Artigo 19.º
+
+Procedimentos simplificados para a exportação ou a reexportação de espécimes mortos
 
 1. Em caso de exportação ou reexportação de espécimes mortos das espécies constantes dos anexos B e C do Regulamento (CE) n.º 338/97, incluindo quaisquer respectivas partes ou derivados, os Estados-Membros podem prever procedimentos simplificados com base em licenças de exportação ou certificados de reexportação previamente emitidos, devendo nesse caso ser respeitadas as seguintes condições:
 
@@ -8,7 +10,7 @@ b) Cada Estado-Membro deve criar e manter um registo das pessoas e entidades que
 
 c) Os Estados-Membros devem fornecer às pessoas e entidades registadas licenças de exportação e certificados de reexportação parcialmente preenchidos;
 
-d) Os Estados-Membros devem autorizar as pessoas ou entidades registadas a introduzir informações específicas nas casas 3, 5, 8 e 9 ou 10 da licença ou do certificado, sob condição de: i) assinarem a licença ou o certificado preenchido na casa 23, ii) enviarem imediatamente uma cópia da licença ou do certificado à autoridade administrativa emissora, iii) introduzirem, num registo que será conservado para apresentação à autoridade administrativa competente a seu pedido, as informações sobre os espécimes vendidos (nomeadamente o nome da espécie, o tipo de espécime, a proveniência do espécime), as datas de venda e os nomes e endereços das pessoas a que foram vendidos.
+d) Os Estados-Membros devem autorizar as pessoas ou entidades registadas a introduzir informações específicas nas casas 3, 5, 8 e 9 ou 10 da licença ou do certificado, sob condição de:
 
 i) assinarem a licença ou o certificado preenchido na casa 23,
 
