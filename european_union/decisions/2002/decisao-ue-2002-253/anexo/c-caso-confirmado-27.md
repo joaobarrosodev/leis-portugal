@@ -1,3 +1,3 @@
 ### C. Caso confirmado
 
-Pessoa que preenche os critérios laboratoriais.
+Qualquer pessoa que preencha os critérios clínicos e laboratoriais.

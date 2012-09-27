@@ -1,3 +1,3 @@
 ### B. Caso provável
 
-Pessoa que preenche os critérios clínicos e apresenta uma relação epidemiológica.
+Qualquer pessoa que preencha os critérios clínicos E apresente uma relação epidemiológica E também preencha os critérios laboratoriais do caso provável.

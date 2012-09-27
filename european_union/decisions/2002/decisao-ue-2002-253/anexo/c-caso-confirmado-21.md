@@ -1,7 +1,3 @@
 ### C. Caso confirmado
 
-Pessoa que preenche os critérios laboratoriais
-
-OU
-
-mãe cujo feto, nado-morto ou recém-nascido tenha listeriose confirmada laboratorialmente.
+Qualquer pessoa que preencha os critérios clínicos e laboratoriais.

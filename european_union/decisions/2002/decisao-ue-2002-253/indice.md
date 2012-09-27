@@ -12,7 +12,7 @@
 
 ## ANEXO
 
-### EXPLICAÇÃO DAS RUBRICAS UTILIZADAS PARA A DEFINIÇÃO E CLASSIFICAÇÃO DOS CASOS
+### 1. EXPLICAÇÃO DAS RUBRICAS UTILIZADAS NA DEFINIÇÃO E CLASSIFICAÇÃO DOS CASOS
 
 [Critérios clínicos](anexo/criterios-clinicos.md)
 
@@ -34,976 +34,524 @@
 
 [Caso confirmado laboratorialmente não acompanhado de critérios clínicos](anexo/caso-confirmado-laboratorialmente-nao-acompanhado-de-criteri.md)
 
-### SÍNDROME DA IMUNODEFICIÊNCIA ADQUIRIDA (SIDA) E INFECÇÃO PELO VÍRUS DE IMUNODEFICIÊNCIA HUMANA (VIH)
+### 2. DEFINIÇÕES DE CASOS DE DOENÇAS TRANSMISSÍVEIS
 
-[Critérios clínicos (SIDA)](anexo/criterios-clinicos-sida.md)
+[2.1. SÍNDROME DA IMUNODEFICIÊNCIA ADQUIRIDA (SIDA) e INFEÇÃO PELO VÍRUS DE IMUNODEFICIÊNCIA HUMANA (VIH)](anexo/2-1-sindrome-da-imunodeficiencia-adquirida-sida-e-infecao-pe.md)
 
-[Critérios laboratoriais (VIH)](anexo/criterios-laboratoriais-vih.md)
+### A. Caso possível NA
 
-[Critérios epidemiológicos](anexo/criterios-epidemiologicos.md)
-
-#### Classificação do caso
-
-[A. Caso possível](anexo/a-caso-possivel.md)
-
-[B. Caso provável](anexo/b-caso-provavel.md)
+### B. Caso provável NA
 
 [C. Caso confirmado](anexo/c-caso-confirmado.md)
 
-### CARBÚNCULO (ANTRAZ)
+[2.2. CARBÚNCULO (ANTRAZ) (Bacillus anthracis)](anexo/2-2-carbunculo-antraz-bacillus-anthracis.md)
 
-### (Bacillus anthracis)
+### A. Caso possível NA
 
-[Critérios clínicos](anexo/criterios-clinicos-2.md)
-
-[Critérios laboratoriais](anexo/criterios-laboratoriais-2.md)
-
-[Critérios epidemiológicos](anexo/criterios-epidemiologicos-2.md)
-
-#### Classificação do caso
-
-[A. Caso possível](anexo/a-caso-possivel-2.md)
-
-[B. Caso provável](anexo/b-caso-provavel-2.md)
+[B. Caso provável](anexo/b-caso-provavel.md)
 
 [C. Caso confirmado](anexo/c-caso-confirmado-2.md)
 
-### GRIPE AVIÁRIA HUMANA A/H5 OU A/H5N1
+[2.3. GRIPE AVIÁRIA HUMANA A/H5 OU A/H5N1](anexo/2-3-gripe-aviaria-humana-a-h5-ou-a-h5n1.md)
 
-[Critérios clínicos](anexo/criterios-clinicos-3.md)
+[A. Caso possível](anexo/a-caso-possivel.md)
 
-[Critérios laboratoriais](anexo/criterios-laboratoriais-3.md)
-
-[Critérios epidemiológicos](anexo/criterios-epidemiologicos-3.md)
-
-#### Classificação do caso
-
-[A. Caso possível](anexo/a-caso-possivel-3.md)
-
-[B. Caso provável](anexo/b-caso-provavel-3.md)
+[B. Caso provável](anexo/b-caso-provavel-2.md)
 
 [C. Caso confirmado a nível nacional](anexo/c-caso-confirmado-a-nivel-nacional.md)
 
 [D. Caso confirmado pela OMS](anexo/d-caso-confirmado-pela-oms.md)
 
-### BOTULISMO
+[2.4. BOTULISMO (Clostridium botulinum)](anexo/2-4-botulismo-clostridium-botulinum.md)
 
-### (Clostridium botulinum)
+### A. Caso possível NA
 
-[Critérios clínicos](anexo/criterios-clinicos-4.md)
-
-[Critérios laboratoriais](anexo/criterios-laboratoriais-4.md)
-
-[Critérios epidemiológicos](anexo/criterios-epidemiologicos-4.md)
-
-#### Classificação do caso
-
-[A. Caso possível](anexo/a-caso-possivel-4.md)
-
-[B. Caso provável](anexo/b-caso-provavel-4.md)
+[B. Caso provável](anexo/b-caso-provavel-3.md)
 
 [C. Caso confirmado](anexo/c-caso-confirmado-3.md)
 
-### BRUCELOSE
+[2.5. BRUCELOSE (Brucella spp.)](anexo/2-5-brucelose-brucella-spp.md)
 
-### (Brucella spp.)
+### A. Caso possível NA
 
-[Critérios clínicos](anexo/criterios-clinicos-5.md)
-
-[Critérios laboratoriais](anexo/criterios-laboratoriais-5.md)
-
-[Critérios epidemiológicos](anexo/criterios-epidemiologicos-5.md)
-
-#### Classificação do caso
-
-[A. Caso possível](anexo/a-caso-possivel-5.md)
-
-[B. Caso provável](anexo/b-caso-provavel-5.md)
+[B. Caso provável](anexo/b-caso-provavel-4.md)
 
 [C. Caso confirmado](anexo/c-caso-confirmado-4.md)
 
-### CAMPILOBACTERIOSE
+[2.6. CAMPILOBACTERIOSE (Campylobacter spp.)](anexo/2-6-campilobacteriose-campylobacter-spp.md)
 
-### (Campylobacter spp.)
+### A. Caso possível NA
 
-[Critérios clínicos](anexo/criterios-clinicos-6.md)
-
-[Critérios laboratoriais](anexo/criterios-laboratoriais-6.md)
-
-[Critérios epidemiológicos](anexo/criterios-epidemiologicos-6.md)
-
-#### Classificação do caso
-
-[A. Caso possível](anexo/a-caso-possivel-6.md)
-
-[B. Caso provável](anexo/b-caso-provavel-6.md)
+[B. Caso provável](anexo/b-caso-provavel-5.md)
 
 [C. Caso confirmado](anexo/c-caso-confirmado-5.md)
 
-### CLAMIDIOSE
+[2.7. CLAMIDIOSE (Chlamydia trachomatis), incluindo LINFOGRANULOMA VENÉREO (LGV)](anexo/2-7-clamidiose-chlamydia-trachomatis-incluindo-linfogranulom.md)
 
-### (Chlamydia trachomatis)
+### A. Caso possível NA
 
-### INCLUINDO LINFOGRANULOMA VENÉREO (LGV)
-
-[Critérios clínicos](anexo/criterios-clinicos-7.md)
-
-[Critérios laboratoriais](anexo/criterios-laboratoriais-7.md)
-
-[Critérios epidemiológicos](anexo/criterios-epidemiologicos-7.md)
-
-#### Classificação do caso
-
-[A. Caso possível](anexo/a-caso-possivel-7.md)
-
-[B. Caso provável](anexo/b-caso-provavel-7.md)
+[B. Caso provável](anexo/b-caso-provavel-6.md)
 
 [C. Caso confirmado](anexo/c-caso-confirmado-6.md)
 
-### CÓLERA
+[2.8. CÓLERA (Vibrio cholerae)](anexo/2-8-colera-vibrio-cholerae.md)
 
-### (Vibrio cholerae)
+### A. Caso possível NA
 
-[Critérios clínicos](anexo/criterios-clinicos-8.md)
-
-[Critérios laboratoriais](anexo/criterios-laboratoriais-8.md)
-
-[Critérios epidemiológicos](anexo/criterios-epidemiologicos-8.md)
-
-#### Classificação do caso
-
-[A. Caso possível](anexo/a-caso-possivel-8.md)
-
-[B. Caso provável](anexo/b-caso-provavel-8.md)
+[B. Caso provável](anexo/b-caso-provavel-7.md)
 
 [C. Caso confirmado](anexo/c-caso-confirmado-7.md)
 
-### VARIANTE DA DOENÇA DE CREUTZFELDT-JAKOB (vDCJ)
+[2.9. VARIANTE DA DOENÇA DE CREUTZFELDT-JAKOB (vDCJ)](anexo/2-9-variante-da-doenca-de-creutzfeldt-jakob-vdcj.md)
 
-[Condições prévias](anexo/condicoes-previas.md)
+[A. Caso possível](anexo/a-caso-possivel-2.md)
 
-[Critérios clínicos](anexo/criterios-clinicos-9.md)
-
-[Critérios de diagnóstico](anexo/criterios-de-diagnostico.md)
-
-[Critérios epidemiológicos](anexo/criterios-epidemiologicos-9.md)
-
-#### Classificação do caso
-
-[A. Caso possível](anexo/a-caso-possivel-9.md)
-
-[B. Caso provável](anexo/b-caso-provavel-9.md)
+[B. Caso provável](anexo/b-caso-provavel-8.md)
 
 [C. Caso confirmado](anexo/c-caso-confirmado-8.md)
 
-### CRIPTOSPORIDIOSE
+[2.10. CRIPTOSPORIDIOSE (Cryptosporidium spp.)](anexo/2-10-criptosporidiose-cryptosporidium-spp.md)
 
-### (Cryptosporidium spp.)
+### A. Caso possível NA
 
-[Critérios clínicos](anexo/criterios-clinicos-10.md)
-
-[Critérios laboratoriais](anexo/criterios-laboratoriais-9.md)
-
-[Critérios epidemiológicos](anexo/criterios-epidemiologicos-10.md)
-
-#### Classificação do caso
-
-[A. Caso possível](anexo/a-caso-possivel-10.md)
-
-[B. Caso provável](anexo/b-caso-provavel-10.md)
+[B. Caso provável](anexo/b-caso-provavel-9.md)
 
 [C. Caso confirmado](anexo/c-caso-confirmado-9.md)
 
-### DIFTERIA
+[2.11. DIFTERIA (Corynebacterium diphtheriae, Corynebacterium ulcerans e Corynebacterium pseudotuberculosis)](anexo/2-11-difteria-corynebacterium-diphtheriae-corynebacterium-ul.md)
 
-### (Corynebacterium diphtheriae e Corynebacterium ulcerans)
+[A. Caso possível](anexo/a-caso-possivel-3.md)
 
-[Critérios clínicos](anexo/criterios-clinicos-11.md)
-
-[Critérios laboratoriais](anexo/criterios-laboratoriais-10.md)
-
-[Critérios epidemiológicos](anexo/criterios-epidemiologicos-11.md)
-
-#### Classificação do caso
-
-[A. Caso possível](anexo/a-caso-possivel-11.md)
-
-[B. Caso provável](anexo/b-caso-provavel-11.md)
+[B. Caso provável](anexo/b-caso-provavel-10.md)
 
 [C. Caso confirmado](anexo/c-caso-confirmado-10.md)
 
-### EQUINOCOCOSE
+[2.12. EQUINOCOCOSE (Echinococcus spp.)](anexo/2-12-equinococose-echinococcus-spp.md)
 
-### (Echinococcus spp.)
+### A. Caso possível NA
 
-[Critérios clínicos](anexo/criterios-clinicos-12.md)
-
-[Critérios de diagnóstico](anexo/criterios-de-diagnostico-2.md)
-
-[Critérios epidemiológicos](anexo/criterios-epidemiologicos-12.md)
-
-#### Classificação do caso
-
-[A. Caso possível](anexo/a-caso-possivel-12.md)
-
-[B. Caso provável](anexo/b-caso-provavel-12.md)
+### B. Caso provável NA
 
 [C. Caso confirmado](anexo/c-caso-confirmado-11.md)
 
-### INFECÇÃO POR ESCHERICHIA COLI PRODUTORA DE TOXINA SHIGA OU VERO (STEC/VTEC)
+[2.13. GIARDÍASE (Giardia lamblia)](anexo/2-13-giardiase-giardia-lamblia.md)
 
-[Critérios clínicos](anexo/criterios-clinicos-13.md)
+### A. Caso possível NA
 
-[Critérios laboratoriais](anexo/criterios-laboratoriais-11.md)
-
-[Critérios epidemiológicos](anexo/criterios-epidemiologicos-13.md)
-
-#### Classificação do caso
-
-[A. Caso possível de SHU associado à toxina Shiga](anexo/a-caso-possivel-de-shu-associado-a-toxina-shiga.md)
-
-[B. Caso provável de STEC/VTEC](anexo/b-caso-provavel-de-stec-vtec.md)
-
-[C. Caso confirmado de STEC/VTEC](anexo/c-caso-confirmado-de-stec-vtec.md)
-
-### GIARDÍASE
-
-### (Giardia lamblia)
-
-[Critérios clínicos](anexo/criterios-clinicos-14.md)
-
-[Critérios laboratoriais](anexo/criterios-laboratoriais-12.md)
-
-[Critérios epidemiológicos](anexo/criterios-epidemiologicos-14.md)
-
-#### Classificação do caso
-
-[A. Caso possível](anexo/a-caso-possivel-13.md)
-
-[B. Caso provável](anexo/b-caso-provavel-13.md)
+[B. Caso provável](anexo/b-caso-provavel-11.md)
 
 [C. Caso confirmado](anexo/c-caso-confirmado-12.md)
 
-### GONORREIA
+[2.14. GONORREIA (Neisseria gonorrhoeae)](anexo/2-14-gonorreia-neisseria-gonorrhoeae.md)
 
-### (Neisseria gonorrhoeae)
+### A. Caso possível NA
 
-[Critérios clínicos](anexo/criterios-clinicos-15.md)
-
-[Critérios laboratoriais](anexo/criterios-laboratoriais-13.md)
-
-[Critérios epidemiológicos](anexo/criterios-epidemiologicos-15.md)
-
-#### Classificação do caso
-
-[A. Caso possível](anexo/a-caso-possivel-14.md)
-
-[B. Caso provável](anexo/b-caso-provavel-14.md)
+[B. Caso provável](anexo/b-caso-provavel-12.md)
 
 [C. Caso confirmado](anexo/c-caso-confirmado-13.md)
 
-### MENINGITE POR HAEMOPHILUS, DOENÇA INVASIVA
+[2.15. MENINGITE POR HAEMOPHILUS, DOENÇA INVASIVA (Haemophilus influenzae)](anexo/2-15-meningite-por-haemophilus-doenca-invasiva-haemophilus-i.md)
 
-### (Haemophilus influenzae)
+### A. Caso possível NA
 
-[Critérios clínicos](anexo/criterios-clinicos-16.md)
-
-[Critérios laboratoriais](anexo/criterios-laboratoriais-14.md)
-
-[Relação epidemiológica](anexo/relacao-epidemiologica.md)
-
-#### Classificação do caso
-
-[A. Caso possível](anexo/a-caso-possivel-15.md)
-
-[B. Caso provável](anexo/b-caso-provavel-15.md)
+### B. Caso provável NA
 
 [C. Caso confirmado](anexo/c-caso-confirmado-14.md)
 
-### HEPATITE A
+[2.16. HEPATITE A (Vírus da hepatite A)](anexo/2-16-hepatite-a-virus-da-hepatite-a.md)
 
-### (Vírus da hepatite A)
+### A. Caso possível NA
 
-[Critérios clínicos](anexo/criterios-clinicos-17.md)
-
-[Critérios laboratoriais](anexo/criterios-laboratoriais-15.md)
-
-[Critérios epidemiológicos](anexo/criterios-epidemiologicos-16.md)
-
-#### Classificação do caso
-
-[A. Caso possível](anexo/a-caso-possivel-16.md)
-
-[B. Caso provável](anexo/b-caso-provavel-16.md)
+[B. Caso provável](anexo/b-caso-provavel-13.md)
 
 [C. Caso confirmado](anexo/c-caso-confirmado-15.md)
 
-### HEPATITE B, AGUDA
+[2.17. HEPATITE B (Vírus da hepatite B)](anexo/2-17-hepatite-b-virus-da-hepatite-b.md)
 
-### (Vírus da hepatite B)
+### A. Caso possível NA
 
-[Critérios clínicos](anexo/criterios-clinicos-18.md)
-
-[Critérios laboratoriais](anexo/criterios-laboratoriais-16.md)
-
-[Critérios epidemiológicos](anexo/criterios-epidemiologicos-17.md)
-
-#### Classificação do caso
-
-[A. Caso possível](anexo/a-caso-possivel-17.md)
-
-[B. Caso provável](anexo/b-caso-provavel-17.md)
+### B. Caso provável NA
 
 [C. Caso confirmado](anexo/c-caso-confirmado-16.md)
 
-### HEPATITE C
+[2.18. HEPATITE C (Vírus da hepatite C)](anexo/2-18-hepatite-c-virus-da-hepatite-c.md)
 
-### (Vírus da hepatite C)
+### A. Caso possível NA
 
-[Critérios clínicos](anexo/criterios-clinicos-19.md)
-
-[Critérios laboratoriais](anexo/criterios-laboratoriais-17.md)
-
-[Critérios epidemiológicos](anexo/criterios-epidemiologicos-18.md)
-
-#### Classificação do caso
-
-[A. Caso possível](anexo/a-caso-possivel-18.md)
-
-[B. Caso provável](anexo/b-caso-provavel-18.md)
+### B. Caso provável NA
 
 [C. Caso confirmado](anexo/c-caso-confirmado-17.md)
 
-### GRIPE
+[2.19. GRIPE (Vírus da gripe)](anexo/2-19-gripe-virus-da-gripe.md)
 
-### (Vírus da gripe)
+[A. Caso possível](anexo/a-caso-possivel-4.md)
 
-[Critérios clínicos](anexo/criterios-clinicos-20.md)
-
-[Critérios laboratoriais](anexo/criterios-laboratoriais-18.md)
-
-[Critérios epidemiológicos](anexo/criterios-epidemiologicos-19.md)
-
-#### Classificação do caso
-
-[A. Caso possível](anexo/a-caso-possivel-19.md)
-
-[B. Caso provável](anexo/b-caso-provavel-19.md)
+[B. Caso provável](anexo/b-caso-provavel-14.md)
 
 [C. Caso confirmado](anexo/c-caso-confirmado-18.md)
 
-### DOENÇA DO LEGIONÁRIO
+[2.20. GRIPE A (H1N1)](anexo/2-20-gripe-a-h1n1.md)
 
-### (Legionella spp.)
+[A. Caso sujeito a investigação](anexo/a-caso-sujeito-a-investigacao.md)
 
-[Critérios clínicos](anexo/criterios-clinicos-21.md)
-
-[Critérios laboratoriais](anexo/criterios-laboratoriais-19.md)
-
-[Critérios epidemiológicos](anexo/criterios-epidemiologicos-20.md)
-
-#### Classificação do caso
-
-[A. Caso possível](anexo/a-caso-possivel-20.md)
-
-[B. Caso provável](anexo/b-caso-provavel-20.md)
+[B. Caso provável](anexo/b-caso-provavel-15.md)
 
 [C. Caso confirmado](anexo/c-caso-confirmado-19.md)
 
-### LEPTOSPIROSE
+[2.21. DOENÇA DO LEGIONÁRIO (Legionella spp.)](anexo/2-21-doenca-do-legionario-legionella-spp.md)
 
-### (Leptospira interrogans)
+### A. Caso possível NA
 
-[Critérios clínicos](anexo/criterios-clinicos-22.md)
-
-[Critérios laboratoriais](anexo/criterios-laboratoriais-20.md)
-
-[Critérios epidemiológicos](anexo/criterios-epidemiologicos-21.md)
-
-#### Classificação do caso
-
-[A. Caso possível](anexo/a-caso-possivel-21.md)
-
-[B. Caso provável](anexo/b-caso-provavel-21.md)
+[B. Caso provável](anexo/b-caso-provavel-16.md)
 
 [C. Caso confirmado](anexo/c-caso-confirmado-20.md)
 
-### LISTERIOSE
+[2.22. LEPTOSPIROSE (Leptospira spp.)](anexo/2-22-leptospirose-leptospira-spp.md)
 
-### (Listeria monocytogenes)
+### A. Caso possível NA
 
-[Critérios clínicos](anexo/criterios-clinicos-23.md)
-
-[Critérios laboratoriais](anexo/criterios-laboratoriais-21.md)
-
-[Critérios epidemiológicos](anexo/criterios-epidemiologicos-22.md)
-
-[Informações complementares](anexo/informacoes-complementares.md)
-
-#### Classificação do caso
-
-[A. Caso possível](anexo/a-caso-possivel-22.md)
-
-[B. Caso provável](anexo/b-caso-provavel-22.md)
+[B. Caso provável](anexo/b-caso-provavel-17.md)
 
 [C. Caso confirmado](anexo/c-caso-confirmado-21.md)
 
-### PALUDISMO
+[2.23. LISTERIOSE (Listeria monocytogenes)](anexo/2-23-listeriose-listeria-monocytogenes.md)
 
-### (Plasmodium spp.)
+### A. Caso possível NA
 
-[Critérios clínicos](anexo/criterios-clinicos-24.md)
-
-[Critérios laboratoriais](anexo/criterios-laboratoriais-22.md)
-
-[Critérios epidemiológicos](anexo/criterios-epidemiologicos-23.md)
-
-#### Classificação do caso
-
-[A. Caso possível](anexo/a-caso-possivel-23.md)
-
-[B. Caso provável](anexo/b-caso-provavel-23.md)
+[B. Caso provável](anexo/b-caso-provavel-18.md)
 
 [C. Caso confirmado](anexo/c-caso-confirmado-22.md)
 
-### SARAMPO
+[2.24. PALUDISMO (Plasmodium spp.)](anexo/2-24-paludismo-plasmodium-spp.md)
 
-### (Vírus do sarampo)
+### A. Caso possível NA
 
-[Critérios clínicos](anexo/criterios-clinicos-25.md)
-
-[Critérios laboratoriais](anexo/criterios-laboratoriais-23.md)
-
-[Critérios epidemiológicos](anexo/criterios-epidemiologicos-24.md)
-
-#### Classificação do caso
-
-[A. Caso possível](anexo/a-caso-possivel-24.md)
-
-[B. Caso provável](anexo/b-caso-provavel-24.md)
+### B. Caso provável NA
 
 [C. Caso confirmado](anexo/c-caso-confirmado-23.md)
 
-### DOENÇA MENINGOCÓCICA, INVASIVA
+[2.25. SARAMPO (Vírus do sarampo)](anexo/2-25-sarampo-virus-do-sarampo.md)
 
-### (Neisseria meningitidis)
+[A. Caso possível](anexo/a-caso-possivel-5.md)
 
-[Critérios clínicos](anexo/criterios-clinicos-26.md)
-
-[Critérios laboratoriais](anexo/criterios-laboratoriais-24.md)
-
-[Critérios epidemiológicos](anexo/criterios-epidemiologicos-25.md)
-
-#### Classificação do caso
-
-[A. Caso possível](anexo/a-caso-possivel-25.md)
-
-[B. Caso provável](anexo/b-caso-provavel-25.md)
+[B. Caso provável](anexo/b-caso-provavel-19.md)
 
 [C. Caso confirmado](anexo/c-caso-confirmado-24.md)
 
-### PAPEIRA
+[2.26. DOENÇA MENINGOCÓCICA, INVASIVA (Neisseria meningitidis)](anexo/2-26-doenca-meningococica-invasiva-neisseria-meningitidis.md)
 
-### (Vírus da papeira)
+[A. Caso possível](anexo/a-caso-possivel-6.md)
 
-[Critérios clínicos](anexo/criterios-clinicos-27.md)
-
-[Critérios laboratoriais](anexo/criterios-laboratoriais-25.md)
-
-[Critérios epidemiológicos](anexo/criterios-epidemiologicos-26.md)
-
-#### Classificação do caso
-
-[A. Caso possível](anexo/a-caso-possivel-26.md)
-
-[B. Caso provável](anexo/b-caso-provavel-26.md)
+[B. Caso provável](anexo/b-caso-provavel-20.md)
 
 [C. Caso confirmado](anexo/c-caso-confirmado-25.md)
 
-### TOSSE CONVULSA
+[2.27. PAPEIRA (Vírus da papeira)](anexo/2-27-papeira-virus-da-papeira.md)
 
-### (Bordetella pertussis)
+[A. Caso possível](anexo/a-caso-possivel-7.md)
 
-[Critérios clínicos](anexo/criterios-clinicos-28.md)
-
-[Critérios laboratoriais](anexo/criterios-laboratoriais-26.md)
-
-[Critérios epidemiológicos](anexo/criterios-epidemiologicos-27.md)
-
-#### Classificação do caso
-
-[A. Caso possível](anexo/a-caso-possivel-27.md)
-
-[B. Caso provável](anexo/b-caso-provavel-27.md)
+[B. Caso provável](anexo/b-caso-provavel-21.md)
 
 [C. Caso confirmado](anexo/c-caso-confirmado-26.md)
 
-### PESTE
+[2.28. TOSSE CONVULSA (Bordetella pertussis)](anexo/2-28-tosse-convulsa-bordetella-pertussis.md)
 
-### (Yersinia pestis)
+[A. Caso possível](anexo/a-caso-possivel-8.md)
 
-[Critérios clínicos](anexo/criterios-clinicos-29.md)
-
-[Critérios laboratoriais](anexo/criterios-laboratoriais-27.md)
-
-[Critérios epidemiológicos](anexo/criterios-epidemiologicos-28.md)
-
-#### Classificação do caso
-
-[A. Caso possível](anexo/a-caso-possivel-28.md)
-
-[B. Caso provável](anexo/b-caso-provavel-28.md)
+[B. Caso provável](anexo/b-caso-provavel-22.md)
 
 [C. Caso confirmado](anexo/c-caso-confirmado-27.md)
 
-### DOENÇA(S) PNEUMOCÓCITA(S) INVASIVA(S)
+[2.29. PESTE (Yersinia pestis)](anexo/2-29-peste-yersinia-pestis.md)
 
-### (Streptococcus pneumoniae)
+### A. Caso possível NA
 
-[Critérios clínicos](anexo/criterios-clinicos-30.md)
-
-[Critérios laboratoriais](anexo/criterios-laboratoriais-28.md)
-
-[Critérios epidemiológicos](anexo/criterios-epidemiologicos-29.md)
-
-#### Classificação do caso
-
-[A. Caso possível](anexo/a-caso-possivel-29.md)
-
-[B. Caso provável](anexo/b-caso-provavel-29.md)
+[B. Caso provável](anexo/b-caso-provavel-23.md)
 
 [C. Caso confirmado](anexo/c-caso-confirmado-28.md)
 
-### POLIOMIELITE
+[2.30. DOENÇA(S) PNEUMOCÓCITA(S) INVASIVA(S) (Streptococcus pneumoniae)](anexo/2-30-doenca-s-pneumococita-s-invasiva-s-streptococcus-pneumo.md)
 
-### (Vírus da poliomielite)
+### A. Caso possível NA
 
-[Critérios clínicos](anexo/criterios-clinicos-31.md)
-
-[Critérios laboratoriais](anexo/criterios-laboratoriais-29.md)
-
-[Critérios epidemiológicos](anexo/criterios-epidemiologicos-30.md)
-
-#### Classificação do caso
-
-[A. Caso possível](anexo/a-caso-possivel-30.md)
-
-[B. Caso provável](anexo/b-caso-provavel-30.md)
+### B. Caso provável NA
 
 [C. Caso confirmado](anexo/c-caso-confirmado-29.md)
 
-### FEBRE Q
+[2.31. POLIOMIELITE (Vírus da poliomielite)](anexo/2-31-poliomielite-virus-da-poliomielite.md)
 
-### (Coxiella burnetii)
+[A. Caso possível](anexo/a-caso-possivel-9.md)
 
-[Critérios clínicos](anexo/criterios-clinicos-32.md)
-
-[Critérios laboratoriais](anexo/criterios-laboratoriais-30.md)
-
-[Critérios epidemiológicos](anexo/criterios-epidemiologicos-31.md)
-
-#### Classificação do caso
-
-[A. Caso possível](anexo/a-caso-possivel-31.md)
-
-[B. Caso provável](anexo/b-caso-provavel-31.md)
+[B. Caso provável](anexo/b-caso-provavel-24.md)
 
 [C. Caso confirmado](anexo/c-caso-confirmado-30.md)
 
-### RAIVA
+[2.32. FEBRE Q (Coxiella burnetii)](anexo/2-32-febre-q-coxiella-burnetii.md)
 
-### (Lyssavirus)
+### A. Caso possível NA
 
-[Critérios clínicos](anexo/criterios-clinicos-33.md)
-
-[Critérios laboratoriais](anexo/criterios-laboratoriais-31.md)
-
-[Critérios epidemiológicos](anexo/criterios-epidemiologicos-32.md)
-
-#### Classificação do caso
-
-[A. Caso possível](anexo/a-caso-possivel-32.md)
-
-[B. Caso provável](anexo/b-caso-provavel-32.md)
+[B. Caso provável](anexo/b-caso-provavel-25.md)
 
 [C. Caso confirmado](anexo/c-caso-confirmado-31.md)
 
-### RUBÉOLA
+[2.33. RAIVA (Lyssavirus)](anexo/2-33-raiva-lyssavirus.md)
 
-### (Rubellavirus)
+[A. Caso possível](anexo/a-caso-possivel-10.md)
 
-[Critérios clínicos](anexo/criterios-clinicos-34.md)
-
-[Critérios laboratoriais](anexo/criterios-laboratoriais-32.md)
-
-[Critérios epidemiológicos](anexo/criterios-epidemiologicos-33.md)
-
-#### Classificação do caso
-
-[A. Caso possível](anexo/a-caso-possivel-33.md)
-
-[B. Caso provável](anexo/b-caso-provavel-33.md)
+[B. Caso provável](anexo/b-caso-provavel-26.md)
 
 [C. Caso confirmado](anexo/c-caso-confirmado-32.md)
 
-### RUBÉOLA, CONGÉNITA
+[2.34. RUBÉOLA (Vírus da rubéola)](anexo/2-34-rubeola-virus-da-rubeola.md)
 
-### (incluindo a síndrome da rubéola congénita)
+[A. Caso possível](anexo/a-caso-possivel-11.md)
 
-[Critérios clínicos](anexo/criterios-clinicos-35.md)
-
-[Critérios laboratoriais](anexo/criterios-laboratoriais-33.md)
-
-[Critérios epidemiológicos](anexo/criterios-epidemiologicos-34.md)
-
-#### Classificação dos casos de rubéola congénita
-
-[A. Caso possível](anexo/a-caso-possivel-34.md)
-
-[B. Caso provável](anexo/b-caso-provavel-34.md)
+[B. Caso provável](anexo/b-caso-provavel-27.md)
 
 [C. Caso confirmado](anexo/c-caso-confirmado-33.md)
 
-### SALMONELOSE
+[2.35. RUBÉOLA, CONGÉNITA (incluindo a síndrome da rubéola congénita)](anexo/2-35-rubeola-congenita-incluindo-a-sindrome-da-rubeola-conge.md)
 
-### (Salmonela spp. com excepção de S. Typhi e S. Paratyphi)
+### A. Caso possível NA
 
-[Critérios clínicos](anexo/criterios-clinicos-36.md)
-
-[Critérios laboratoriais](anexo/criterios-laboratoriais-34.md)
-
-[Critérios epidemiológicos](anexo/criterios-epidemiologicos-35.md)
-
-#### Classificação do caso
-
-[A. Caso possível](anexo/a-caso-possivel-35.md)
-
-[B. Caso provável](anexo/b-caso-provavel-35.md)
+[B. Caso provável](anexo/b-caso-provavel-28.md)
 
 [C. Caso confirmado](anexo/c-caso-confirmado-34.md)
 
-### SÍNDROME RESPIRATÓRIA AGUDA GRAVE — SARS
+[2.36. SALMONELOSE (Salmonela spp. com exceção de Salmonella typhi e Salmonella paratyphi)](anexo/2-36-salmonelose-salmonela-spp-com-excecao-de-salmonella-typ.md)
 
-### (SARS-Coronavirus, SARS-CoV)
+### A. Caso possível NA
 
-[Critérios clínicos](anexo/criterios-clinicos-37.md)
+[B. Caso provável](anexo/b-caso-provavel-29.md)
 
-[Critérios laboratoriais](anexo/criterios-laboratoriais-35.md)
+[C. Caso confirmado](anexo/c-caso-confirmado-35.md)
 
-[Critérios epidemiológicos](anexo/criterios-epidemiologicos-36.md)
+[2.37. SÍNDROME RESPIRATÓRIA AGUDA GRAVE – SARS) (SARS-Coronavirus, SARS-CoV)](anexo/2-37-sindrome-respiratoria-aguda-grave-sars-sars-coronavirus.md)
 
-[Classificação do caso durante o período interepidémico](anexo/classificacao-do-caso-durante-o-periodo-interepidemico.md)
+[A. Caso possível](anexo/a-caso-possivel-12.md)
 
-[A. Caso possível](anexo/a-caso-possivel-36.md)
-
-[B. Caso provável](anexo/b-caso-provavel-36.md)
+[B. Caso provável](anexo/b-caso-provavel-30.md)
 
 [C. Caso confirmado a nível nacional](anexo/c-caso-confirmado-a-nivel-nacional-2.md)
 
 [D. Caso confirmado](anexo/d-caso-confirmado.md)
 
-[Classificação dos casos durante um surto](anexo/classificacao-dos-casos-durante-um-surto.md)
+[A. Caso possível](anexo/a-caso-possivel-13.md)
 
-[A. Caso possível](anexo/a-caso-possivel-37.md)
-
-[B. Caso provável](anexo/b-caso-provavel-37.md)
+[B. Caso provável](anexo/b-caso-provavel-31.md)
 
 [C. Caso confirmado a nível nacional](anexo/c-caso-confirmado-a-nivel-nacional-3.md)
 
 [D. Caso confirmado](anexo/d-caso-confirmado-2.md)
 
-### SHIGELOSE
+[2.38. INFEÇÃO POR ESCHERICHIA COLI PRODUTORA DE TOXINA SHIGA OU VERO (STEC/VTEC)](anexo/2-38-infecao-por-escherichia-coli-produtora-de-toxina-shiga.md)
 
-### (Shigella spp.)
+[A. Caso possível de SHU associada à toxina Shiga](anexo/a-caso-possivel-de-shu-associada-a-toxina-shiga.md)
 
-[Critérios clínicos](anexo/criterios-clinicos-38.md)
+[B. Caso provável de STEC/VTEC](anexo/b-caso-provavel-de-stec-vtec.md)
 
-[Critérios laboratoriais](anexo/criterios-laboratoriais-36.md)
+[C. Caso confirmado de STEC/VTEC](anexo/c-caso-confirmado-de-stec-vtec.md)
 
-[Critérios epidemiológicos](anexo/criterios-epidemiologicos-37.md)
+[2.39. SHIGELOSE (Shigella spp.)](anexo/2-39-shigelose-shigella-spp.md)
 
-#### Classificação do caso
+### A. Caso possível NA
 
-[A. Caso possível](anexo/a-caso-possivel-38.md)
-
-[B. Caso provável](anexo/b-caso-provavel-38.md)
-
-[C. Caso confirmado](anexo/c-caso-confirmado-35.md)
-
-### VARÍOLA
-
-### (Vírus da varíola)
-
-[Critérios clínicos](anexo/criterios-clinicos-39.md)
-
-[Critérios laboratoriais](anexo/criterios-laboratoriais-37.md)
-
-[Critérios epidemiológicos](anexo/criterios-epidemiologicos-38.md)
-
-#### Classificação do caso
-
-[A. Caso possível](anexo/a-caso-possivel-39.md)
-
-[B. Caso provável](anexo/b-caso-provavel-39.md)
+[B. Caso provável](anexo/b-caso-provavel-32.md)
 
 [C. Caso confirmado](anexo/c-caso-confirmado-36.md)
 
-### SÍFILIS
+[2.40. VARÍOLA (Vírus da varíola)](anexo/2-40-variola-virus-da-variola.md)
 
-### (Treponema pallidum)
+[A. Caso possível](anexo/a-caso-possivel-14.md)
 
-[Critérios clínicos](anexo/criterios-clinicos-40.md)
-
-[Critérios laboratoriais](anexo/criterios-laboratoriais-38.md)
-
-[Critérios epidemiológicos](anexo/criterios-epidemiologicos-39.md)
-
-#### Classificação do caso
-
-[A. Caso possível](anexo/a-caso-possivel-40.md)
-
-[B. Caso provável](anexo/b-caso-provavel-40.md)
+[B. Caso provável](anexo/b-caso-provavel-33.md)
 
 [C. Caso confirmado](anexo/c-caso-confirmado-37.md)
 
-### SÍFILIS, CONGÉNITA E NEONATAL
+[2.41. SÍFILIS (Treponema pallidum)](anexo/2-41-sifilis-treponema-pallidum.md)
 
-### (Treponema pallidum)
+### A. Caso possível NA
 
-[Critérios clínicos](anexo/criterios-clinicos-41.md)
-
-[Critérios laboratoriais](anexo/criterios-laboratoriais-39.md)
-
-[Critérios epidemiológicos](anexo/criterios-epidemiologicos-40.md)
-
-#### Classificação do caso
-
-[A. Caso possível](anexo/a-caso-possivel-41.md)
-
-[B. Caso provável](anexo/b-caso-provavel-41.md)
+[B. Caso provável](anexo/b-caso-provavel-34.md)
 
 [C. Caso confirmado](anexo/c-caso-confirmado-38.md)
 
-### TÉTANO
+[2.42. SÍFILIS, CONGÉNITA e NEONATAL (Treponema pallidum)](anexo/2-42-sifilis-congenita-e-neonatal-treponema-pallidum.md)
 
-### (Clostridium tetani)
+### A. Caso possível NA
 
-[Critérios clínicos](anexo/criterios-clinicos-42.md)
-
-[Critérios laboratoriais](anexo/criterios-laboratoriais-40.md)
-
-[Critérios epidemiológicos](anexo/criterios-epidemiologicos-41.md)
-
-#### Classificação do caso
-
-[A. Caso possível](anexo/a-caso-possivel-42.md)
-
-[B. Caso provável](anexo/b-caso-provavel-42.md)
+[B. Caso provável](anexo/b-caso-provavel-35.md)
 
 [C. Caso confirmado](anexo/c-caso-confirmado-39.md)
 
-### TOXOPLASMOSE CONGÉNITA
+[2.43. TÉTANO (Clostridium tetani)](anexo/2-43-tetano-clostridium-tetani.md)
 
-### (Toxoplasma gondii)
+### A. Caso possível NA
 
-[Critérios clínicos](anexo/criterios-clinicos-43.md)
-
-[Critérios laboratoriais](anexo/criterios-laboratoriais-41.md)
-
-[Critérios epidemiológicos](anexo/criterios-epidemiologicos-42.md)
-
-#### Classificação do caso
-
-[A. Caso possível](anexo/a-caso-possivel-43.md)
-
-[B. Caso provável](anexo/b-caso-provavel-43.md)
+[B. Caso provável](anexo/b-caso-provavel-36.md)
 
 [C. Caso confirmado](anexo/c-caso-confirmado-40.md)
 
-### TRIQUINOSE
+[2.44. ENCEFALITE TRANSMITIDA POR CARRAÇAS (Vírus da ETC)](anexo/2-44-encefalite-transmitida-por-carracas-virus-da-etc.md)
 
-### (Trichinella spp.)
+### A. Caso possível NA
 
-[Critérios clínicos](anexo/criterios-clinicos-44.md)
-
-[Critérios laboratoriais](anexo/criterios-laboratoriais-42.md)
-
-[Critérios epidemiológicos](anexo/criterios-epidemiologicos-43.md)
-
-#### Classificação do caso
-
-[A. Caso possível](anexo/a-caso-possivel-44.md)
-
-[B. Caso provável](anexo/b-caso-provavel-44.md)
+[B. Caso provável](anexo/b-caso-provavel-37.md)
 
 [C. Caso confirmado](anexo/c-caso-confirmado-41.md)
 
-### TUBERCULOSE
+[2.45. TOXOPLASMOSE CONGÉNITA (Toxoplasma gondii)](anexo/2-45-toxoplasmose-congenita-toxoplasma-gondii.md)
 
-### (complexo de Mycobacterium tuberculosis)
+### A. Caso possível NA
 
-[Critérios clínicos](anexo/criterios-clinicos-45.md)
-
-[Critérios laboratoriais](anexo/criterios-laboratoriais-43.md)
-
-[Critérios epidemiológicos](anexo/criterios-epidemiologicos-44.md)
-
-#### Classificação do caso
-
-[A. Caso possível](anexo/a-caso-possivel-45.md)
-
-[B. Caso provável](anexo/b-caso-provavel-45.md)
+### B. Caso provável NA
 
 [C. Caso confirmado](anexo/c-caso-confirmado-42.md)
 
-### TULARÉMIA
+[2.46. TRIQUINOSE (Trichinella spp.)](anexo/2-46-triquinose-trichinella-spp.md)
 
-### (Francisella tularensis)
+### A. Caso possível NA
 
-[Critérios clínicos](anexo/criterios-clinicos-46.md)
-
-[Critérios laboratoriais](anexo/criterios-laboratoriais-44.md)
-
-[Critérios epidemiológicos](anexo/criterios-epidemiologicos-45.md)
-
-#### Classificação do caso
-
-[A. Caso possível](anexo/a-caso-possivel-46.md)
-
-[B. Caso provável](anexo/b-caso-provavel-46.md)
+[B. Caso provável](anexo/b-caso-provavel-38.md)
 
 [C. Caso confirmado](anexo/c-caso-confirmado-43.md)
 
-### FEBRE TIFÓIDE/PARATIFÓIDE
+[2.47. TUBERCULOSE (complexo de Mycobacterium tuberculosis)](anexo/2-47-tuberculose-complexo-de-mycobacterium-tuberculosis.md)
 
-### (Salmonella Typhi/Paratyphi)
+[A. Caso possível](anexo/a-caso-possivel-15.md)
 
-[Critérios clínicos](anexo/criterios-clinicos-47.md)
-
-[Critérios laboratoriais](anexo/criterios-laboratoriais-45.md)
-
-[Critérios epidemiológicos](anexo/criterios-epidemiologicos-46.md)
-
-#### Classificação do caso
-
-[A. Caso possível](anexo/a-caso-possivel-47.md)
-
-[B. Caso provável](anexo/b-caso-provavel-47.md)
+[B. Caso provável](anexo/b-caso-provavel-39.md)
 
 [C. Caso confirmado](anexo/c-caso-confirmado-44.md)
 
-### FEBRES HEMORRÁGICAS VIRAIS
+[2.48. A TULAREMIA (Francisella tularensis)](anexo/2-48-a-tularemia-francisella-tularensis.md)
 
-[Critérios clínicos](anexo/criterios-clinicos-48.md)
+### A. Caso possível NA
 
-[Critérios laboratoriais](anexo/criterios-laboratoriais-46.md)
-
-[Critérios epidemiológicos](anexo/criterios-epidemiologicos-47.md)
-
-#### Classificação do caso
-
-[A. Caso possível](anexo/a-caso-possivel-48.md)
-
-[B. Caso provável](anexo/b-caso-provavel-48.md)
+[B. Caso provável](anexo/b-caso-provavel-40.md)
 
 [C. Caso confirmado](anexo/c-caso-confirmado-45.md)
 
-### FEBRE DO NILO OCIDENTAL
+[2.49. FEBRE TIFÓIDE/PARATIFÓIDE (Salmonella Typhi/Paratyphi)](anexo/2-49-febre-tifoide-paratifoide-salmonella-typhi-paratyphi.md)
 
-### (Vírus do Nilo Ocidental, VNO)
+### A. Caso possível NA
 
-[Critérios clínicos](anexo/criterios-clinicos-49.md)
-
-[Critérios laboratoriais](anexo/criterios-laboratoriais-47.md)
-
-[Critérios epidemiológicos](anexo/criterios-epidemiologicos-48.md)
-
-#### Classificação do caso
-
-[A. Caso possível](anexo/a-caso-possivel-49.md)
-
-[B. Caso provável](anexo/b-caso-provavel-49.md)
+[B. Caso provável](anexo/b-caso-provavel-41.md)
 
 [C. Caso confirmado](anexo/c-caso-confirmado-46.md)
 
-### FEBRE AMARELA
+[2.50. FEBRES HEMORRÁGICAS VIRAIS](anexo/2-50-febres-hemorragicas-virais.md)
 
-### (Vírus da febre amarela)
+### A. Caso possível NA
 
-[Critérios clínicos](anexo/criterios-clinicos-50.md)
-
-[Critérios laboratoriais](anexo/criterios-laboratoriais-48.md)
-
-[Critérios epidemiológicos](anexo/criterios-epidemiologicos-49.md)
-
-#### Classificação do caso
-
-[A. Caso possível](anexo/a-caso-possivel-50.md)
-
-[B. Caso provável](anexo/b-caso-provavel-50.md)
+[B. Caso provável](anexo/b-caso-provavel-42.md)
 
 [C. Caso confirmado](anexo/c-caso-confirmado-47.md)
 
-### IERSINIOSE
+[2.51. FEBRE DO NILO OCIDENTAL (vírus do Nilo Ocidental, VNO)](anexo/2-51-febre-do-nilo-ocidental-virus-do-nilo-ocidental-vno.md)
 
-### (Yersinia enterocolitica, Yersinia pseudotuberculosis)
+### A. Caso possível NA
 
-[Critérios clínicos](anexo/criterios-clinicos-51.md)
-
-[Critérios laboratoriais](anexo/criterios-laboratoriais-49.md)
-
-[Critérios epidemiológicos](anexo/criterios-epidemiologicos-50.md)
-
-#### Classificação do caso
-
-[A. Caso possível](anexo/a-caso-possivel-51.md)
-
-[B. Caso provável](anexo/b-caso-provavel-51.md)
+[B. Caso provável](anexo/b-caso-provavel-43.md)
 
 [C. Caso confirmado](anexo/c-caso-confirmado-48.md)
 
-### GRIPE A(H1N1)
+[2.52. FEBRE AMARELA (Vírus da febre amarela)](anexo/2-52-febre-amarela-virus-da-febre-amarela.md)
 
-[Critérios clínicos](anexo/criterios-clinicos-52.md)
+### A. Caso possível NA
 
-[Critérios laboratoriais](anexo/criterios-laboratoriais-50.md)
-
-[Critérios epidemiológicos](anexo/criterios-epidemiologicos-51.md)
-
-#### Classificação de casos
-
-[A. Caso sujeito a investigação](anexo/a-caso-sujeito-a-investigacao.md)
-
-[B. Caso provável](anexo/b-caso-provavel-52.md)
+[B. Caso provável](anexo/b-caso-provavel-44.md)
 
 [C. Caso confirmado](anexo/c-caso-confirmado-49.md)
 
+[2.53. IERSINIOSE (Yersinia enterocolitica, Yersinia pseudotuberculosis)](anexo/2-53-iersiniose-yersinia-enterocolitica-yersinia-pseudotuber.md)
+
+### A. Caso possível NA
+
+[B. Caso provável](anexo/b-caso-provavel-45.md)
+
+[C. Caso confirmado](anexo/c-caso-confirmado-50.md)
+
+### 3. DEFINIÇÕES DE CASOS DE PROBLEMAS DE SAÚDE ESPECIAIS
+
+[3.1. DEFINIÇÃO GERAL DE UM CASO DE INFEÇÃO NOSOCOMIAL [OU «INFEÇÃO ASSOCIADA AOS CUIDADOS DE SAÚDE (IACS)»]](anexo/3-1-definicao-geral-de-um-caso-de-infecao-nosocomial-ou-infe.md)
+
+[3.1.1. BJ: INFEÇÃO ÓSSEA E ARTICULAR](anexo/3-1-1-bj-infecao-ossea-e-articular.md)
+
+[3.1.2. BSI: INFEÇÃO DA CORRENTE SANGUÍNEA](anexo/3-1-2-bsi-infecao-da-corrente-sanguinea.md)
+
+[3.1.3. CNS: INFEÇÃO DO SISTEMA NERVOSO CENTRAL](anexo/3-1-3-cns-infecao-do-sistema-nervoso-central.md)
+
+[3.1.4. CRI: INFEÇÃO ASSOCIADA AOS CATETERES (^16^)](anexo/3-1-4-cri-infecao-associada-aos-cateteres-16.md)
+
+[3.1.5. CVS: INFEÇÃO DO SISTEMA CARDIOVASCULAR](anexo/3-1-5-cvs-infecao-do-sistema-cardiovascular.md)
+
+[3.1.6. EENT: INFEÇÕES OCULARES, OTORRINOLARONGOLÓGICAS OU BUCAIS](anexo/3-1-6-eent-infecoes-oculares-otorrinolarongologicas-ou-bucai.md)
+
+[3.1.7. GI: INFEÇÃO DO APARELHO GASTROINTESTINAL](anexo/3-1-7-gi-infecao-do-aparelho-gastrointestinal.md)
+
+[3.1.8. LRI: INFEÇÕES DAS VIAS RESPIRATÓRIAS INFERIORES, COM EXCEÇÃO DA PNEUMONIA](anexo/3-1-8-lri-infecoes-das-vias-respiratorias-inferiores-com-exc.md)
+
+[3.1.9. NEO: DEFINIÇÕES ESPECÍFICAS DE CASOS NEONATAIS](anexo/3-1-9-neo-definicoes-especificas-de-casos-neonatais.md)
+
+[3.1.10. PN: PNEUMONIA](anexo/3-1-10-pn-pneumonia.md)
+
+[a) Diagnóstico bacteriológico efetuado por:](anexo/a-diagnostico-bacteriologico-efetuado-por.md)
+
+[b) Métodos microbiológicos alternativos (PN 3)](anexo/b-metodos-microbiologicos-alternativos-pn-3.md)
+
+[c) Outros métodos](anexo/c-outros-metodos.md)
+
+[3.1.11. REPR: INFEÇÃO DO APARELHO GENITAL](anexo/3-1-11-repr-infecao-do-aparelho-genital.md)
+
+[3.1.12. SSI: INFEÇÃO DO LOCAL CIRÚRGICO](anexo/3-1-12-ssi-infecao-do-local-cirurgico.md)
+
+[3.1.13. SST: INFEÇÃO DA PELE OU DOS TECIDOS MOLES](anexo/3-1-13-sst-infecao-da-pele-ou-dos-tecidos-moles.md)
+
+[3.1.14. SYS: INFEÇÃO SISTÉMICA](anexo/3-1-14-sys-infecao-sistemica.md)
+
+[3.1.15. UTI: INFEÇÃO DO APARELHO URINÁRIO](anexo/3-1-15-uti-infecao-do-aparelho-urinario.md)
+
+[3.2. DEFINIÇÃO GENÉRICA DE CASO DE RESISTÊNCIA ANTIMICROBIANA](anexo/3-2-definicao-generica-de-caso-de-resistencia-antimicrobiana.md)
+
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/6cc5130a-d82c-482f-b3d1-0fe56328db55.0018.03/DOC_1#src.E0001)) JO L 268 de 3.10.1998, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/4b223a87-4817-42f9-924a-660e7cc5c8d5.0018.03/DOC_1#src.E0001)) JO L 268 de 3.10.1998, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/6cc5130a-d82c-482f-b3d1-0fe56328db55.0018.03/DOC_1#src.E0002)) JO L 28 de 3.2.2000, p. 50.
+> ([^2^](http://publications.europa.eu/resource/cellar/4b223a87-4817-42f9-924a-660e7cc5c8d5.0018.03/DOC_1#src.E0002)) JO L 28 de 3.2.2000, p. 50.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/6cc5130a-d82c-482f-b3d1-0fe56328db55.0018.03/DOC_1#src.E0003)) European Centre for the Epidemiological Monitoring of AIDS. 1993 revision of the European AIDS surveillance case definition. *AIDS Surveillance in Europe*, Quarterly Report 1993; n.º 37, p. 23-28.
+> ([^3^](http://publications.europa.eu/resource/cellar/4b223a87-4817-42f9-924a-660e7cc5c8d5.0018.03/DOC_1#src.E0003)) Ver Organização Mundial da Saúde Animal — OIE — e Sistema de Notificação de Doenças Animais (SNDA) da Comissão Europeia (SANCO), disponível em: http://www.oie.int/eng/en_index.htm e http://ec.europa.eu/food/animal/diseases/adns/index_en.htm#).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/6cc5130a-d82c-482f-b3d1-0fe56328db55.0018.03/DOC_1#src.E0004)) European Centre for the Epidemiological Monitoring of AIDS. European case definition for AIDS surveillance in children — revision 1995. *HIV/AIDS Surveillance in Europe*, Quarterly Report 1995; n.º 48, p. 46-53.
+> ([^4^](http://publications.europa.eu/resource/cellar/4b223a87-4817-42f9-924a-660e7cc5c8d5.0018.03/DOC_1#src.E0004)) Não são abrangidas aves aparentemente saudáveis, que tenham sido abatidas nomeadamente na caça.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/6cc5130a-d82c-482f-b3d1-0fe56328db55.0018.03/DOC_1#src.E0005)) Ver Gabinete Internacional das Epizootias — OIE — e Sistema de Notificação de Doenças Animais (SNDA) da Comissão Europeia (SANCO), disponível em: http://www.oie.int/eng/en_index.htm e http://ec.europa.eu/food/animal/diseases/adns/index_en.htm#
+> ([^5^](http://publications.europa.eu/resource/cellar/4b223a87-4817-42f9-924a-660e7cc5c8d5.0018.03/DOC_1#src.E0005)) Depressão, ansiedade, apatia, isolamento, ideias delirantes.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/6cc5130a-d82c-482f-b3d1-0fe56328db55.0018.03/DOC_1#src.E0006)) Não são abrangidas aves aparentemente que tenham sido abatidas nomeadamente na caça.
+> ([^6^](http://publications.europa.eu/resource/cellar/4b223a87-4817-42f9-924a-660e7cc5c8d5.0018.03/DOC_1#src.E0006)) Inclui dor evidente e/ou disestesias.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/6cc5130a-d82c-482f-b3d1-0fe56328db55.0018.03/DOC_1#src.E0007)) Depressão, ansiedade, apatia, isolamento, ideias delirantes.
+> ([^7^](http://publications.europa.eu/resource/cellar/4b223a87-4817-42f9-924a-660e7cc5c8d5.0018.03/DOC_1#src.E0007)) A aparência típica do EEG na DCJ esporádica consiste em complexos periódicos generalizados com uma frequência aproximada de um por segundo. Estes podem ser observados ocasionalmente nas fases terminais da vDCJ.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/6cc5130a-d82c-482f-b3d1-0fe56328db55.0018.03/DOC_1#src.E0008)) Inclui dor evidente e/ou disestesias.
+> ([^8^](http://publications.europa.eu/resource/cellar/4b223a87-4817-42f9-924a-660e7cc5c8d5.0018.03/DOC_1#src.E0008)) Ver nota de rodapé 5.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/6cc5130a-d82c-482f-b3d1-0fe56328db55.0018.03/DOC_1#src.E0009)) O traçado característico do EEG na DCJ esporádica consiste em complexos periódicos generalizados com uma frequência aproximada de um por segundo. Estes podem ser observados ocasionalmente nas fases terminais da vDCJ.
+> ([^9^](http://publications.europa.eu/resource/cellar/4b223a87-4817-42f9-924a-660e7cc5c8d5.0018.03/DOC_1#src.E0009)) A biopsia das amígdalas não é um exame recomendado por rotina nem em casos em que o EEG tem a aparência típica da DCJ esporádica, mas pode ser útil em casos suspeitos nos quais as características clínicas são compatíveis com a vDCJ e a IRM não revela um sinal pulvinar elevado.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/6cc5130a-d82c-482f-b3d1-0fe56328db55.0018.03/DOC_1#src.E0010)) A aparência típica do EEG na DCJ esporádica consiste em complexos periódicos generalizados com uma frequência aproximada de um por segundo. Estes podem ser observados ocasionalmente nas fases terminais da vDCJ.
+> ([^10^](http://publications.europa.eu/resource/cellar/4b223a87-4817-42f9-924a-660e7cc5c8d5.0018.03/DOC_1#src.E0010)) Ver nota de rodapé 5.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/6cc5130a-d82c-482f-b3d1-0fe56328db55.0018.03/DOC_1#src.E0011)) A biópsia de amígdala não é um exame de rotina nem é recomendada em casos em que o EEG tem a aparência típica da DCJ esporádica, mas pode ser útil em casos suspeitos nos quais as características clínicas são compatíveis com a vDCJ e a IRM não revela um sinal pulvinar elevado.
+> ([^11^](http://publications.europa.eu/resource/cellar/4b223a87-4817-42f9-924a-660e7cc5c8d5.0018.03/DOC_1#src.E0011)) Ver nota de rodapé 5.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/6cc5130a-d82c-482f-b3d1-0fe56328db55.0018.03/DOC_1#src.E0012)) Caso haja suspeitas de rubéola durante a gravidez, é necessário confirmar os resultados positivos IgM da *rubella* (por exemplo, um teste específico de avidez IgG que demonstre um baixo nível da mesma). Em certas situações, como no caso de surtos de rubéola confirmada, a detecção de *Rubellavirus* IgM pode ser considerada confirmativa se não se tratar de grávidas.
+> ([^12^](http://publications.europa.eu/resource/cellar/4b223a87-4817-42f9-924a-660e7cc5c8d5.0018.03/DOC_1#src.E0012)) Caso haja suspeitas de rubéola durante a gravidez, é necessário confirmar os resultados positivos IgM da rubéola (por exemplo, um teste específico de avidez IgG que demonstre um baixo nível da mesma). Em certas situações, como no caso de surtos de rubéola confirmados, a deteção de IgM do vírus da rubéola pode ser considerada confirmativa se não se tratar de grávidas.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/6cc5130a-d82c-482f-b3d1-0fe56328db55.0018.03/DOC_1#src.E0013)) Considera-se contacto estreito uma pessoa que tenha cuidado de um doente com SARS, tenha convivido com ele ou tenha tido contacto directo com as respectivas secreções respiratórias, fluidos corporais e/ou excreções (por exemplo, fezes).
+> ([^13^](http://publications.europa.eu/resource/cellar/4b223a87-4817-42f9-924a-660e7cc5c8d5.0018.03/DOC_1#src.E0013)) Considera-se contacto estreito uma pessoa que tenha cuidado de um doente com SARS, tenha convivido com ele ou tenha tido contacto direto com as respetivas secreções respiratórias, fluidos corporais e/ou excreções (por exemplo, fezes).
 
-> ([^14^](http://publications.europa.eu/resource/cellar/6cc5130a-d82c-482f-b3d1-0fe56328db55.0018.03/DOC_1#src.E0014)) Neste contexto, o termo «profissional da saúde» inclui todo o pessoal hospitalar. A definição de serviço de saúde no qual se verificam as ocorrências depende da situação local. A dimensão do serviço pode variar entre a totalidade do centro de saúde, se for pequeno, a uma unidade ou secção de um grande hospital terciário.
+> ([^14^](http://publications.europa.eu/resource/cellar/4b223a87-4817-42f9-924a-660e7cc5c8d5.0018.03/DOC_1#src.E0014)) Neste contexto, o termo «profissional da saúde» inclui todo o pessoal hospitalar. A definição de serviço de saúde no qual se verificam as ocorrências depende da situação local. A dimensão do serviço pode variar entre a totalidade do centro de saúde, se for pequeno, a uma unidade ou secção de um grande hospital terciário.
+
+> ([^15^](http://publications.europa.eu/resource/cellar/4b223a87-4817-42f9-924a-660e7cc5c8d5.0018.03/DOC_1#src.E0015)) Os resultados serológicos devem ser interpretados tendo em conta a situação vacinal e a exposição anterior a outras infeções provocadas por flavivírus. Nestas situações, os casos confirmados devem ser validados pelo ensaio serológico de neutralização ou por outros ensaios equivalentes.
+
+> ([^16^](http://publications.europa.eu/resource/cellar/4b223a87-4817-42f9-924a-660e7cc5c8d5.0018.03/DOC_1#src.E0016)) CVC = cateter vascular central, PVC = cateter vascular periférico
+
+> a colonização do cateter vascular central não deve ser notificada. A CRI3 (-CVC ou –PVC) é também uma bacteriemia cuja fonte é um cateter vascular central ou um cateter vascular periférico respetivamente; Todavia, ao notificar-se uma CRI3, não se deve notificar a BSI no estudo da prevalência do ponto de infeção; uma BSI associada aos cateteres, confirmada por análises microbiológicas, deve ser notificada com o código CRI3.
+
+> ([^17^](http://publications.europa.eu/resource/cellar/4b223a87-4817-42f9-924a-660e7cc5c8d5.0018.03/DOC_1#src.E0017)) VRT = Vias respiratórias inferiores
+
+> ([^18^](http://publications.europa.eu/resource/cellar/4b223a87-4817-42f9-924a-660e7cc5c8d5.0018.03/DOC_1#src.E0018)) UFC = Unidades formadoras de colónias
+
+> ([^19^](http://publications.europa.eu/resource/cellar/4b223a87-4817-42f9-924a-660e7cc5c8d5.0018.03/DOC_1#src.E0019)) http://www.eucast.org/clinical_breakpoints/

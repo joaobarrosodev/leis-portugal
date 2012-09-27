@@ -1,3 +1,3 @@
 ### D. Caso confirmado pela OMS
 
-Pessoa cuja infecção pelo vírus da gripe aviária H5 tenha sido confirmada por um centro de colaboração da OMS.
+Qualquer pessoa cuja infeção pelo vírus da gripe aviária H5 tenha sido confirmada laboratorialmente por um centro de colaboração da OMS.

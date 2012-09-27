@@ -1,3 +1,3 @@
 ### B. Caso provável
 
-NA
+Qualquer pessoa que preencha os critérios clínicos e apresente uma relação epidemiológica.

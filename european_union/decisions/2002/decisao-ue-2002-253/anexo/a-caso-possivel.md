@@ -1,3 +1,3 @@
 ### A. Caso possível
 
-NA
+Qualquer pessoa que preencha os critérios clínicos e epidemiológicos.

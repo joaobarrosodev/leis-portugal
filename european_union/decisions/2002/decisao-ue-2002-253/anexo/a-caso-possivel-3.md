@@ -1,3 +1,3 @@
 ### A. Caso possível
 
-Pessoa que preenche os critérios clínicos e epidemiológicos.
+Qualquer pessoa que preencha os critérios clínicos relativos à difteria respiratória clássica.

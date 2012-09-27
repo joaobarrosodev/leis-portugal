@@ -1,3 +1,0 @@
-### A. Caso possível
-
-NA

@@ -1,9 +1,9 @@
 ### C. Caso confirmado
 
-— Infecção pelo VIH
+— Infeção pelo VIH
 
-— Pessoa que preenche os critérios laboratoriais da infecção pelo VIH.
+— Qualquer pessoa que preencha os critérios laboratoriais da infeção pelo VIH.
 
 — SIDA
 
-— Pessoa que preenche os critérios clínicos relativos à SIDA, bem como os critérios laboratoriais relativos à infecção pelo VIH.
+— Qualquer pessoa que preencha os critérios clínicos relativos à SIDA, bem como os critérios laboratoriais relativos à infeção pelo VIH.

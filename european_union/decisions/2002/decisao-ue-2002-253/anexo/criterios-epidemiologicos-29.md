@@ -1,3 +1,0 @@
-#### Critérios epidemiológicos
-
-NA

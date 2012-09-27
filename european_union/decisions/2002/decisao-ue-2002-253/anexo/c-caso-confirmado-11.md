@@ -1,3 +1,3 @@
 ### C. Caso confirmado
 
-Pessoa que preenche os critérios de diagnóstico.
+Qualquer pessoa que preencha os critérios de diagnóstico.

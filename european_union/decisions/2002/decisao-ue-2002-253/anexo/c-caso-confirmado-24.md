@@ -1,3 +1,3 @@
 ### C. Caso confirmado
 
-Pessoa que preenche os critérios laboratoriais.
+Qualquer pessoa cuja vacinação não seja recente e preencha os critérios clínicos e laboratoriais.

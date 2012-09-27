@@ -1,3 +1,3 @@
 ### C. Caso confirmado
 
-Pessoa que preenche os critérios clínicos e laboratoriais.
+Qualquer lactente que preencha os critérios laboratoriais de confirmação do caso.

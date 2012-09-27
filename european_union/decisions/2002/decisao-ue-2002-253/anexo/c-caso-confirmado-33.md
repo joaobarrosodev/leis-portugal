@@ -1,13 +1,5 @@
 ### C. Caso confirmado
 
-Nado-morto que preencha os critérios laboratoriais
+Qualquer pessoa não recentemente vacinada que preencha os critérios laboratoriais de confirmação do caso.
 
-OU
-
-qualquer criança que preencha os critérios laboratoriais e pelo menos um dos dois critérios seguintes:
-
-— uma relação epidemiológica,
-
-— pelo menos um dos critérios clínicos de categoria «A» da SRC.
-
-Por conseguinte, uma criança que apenas preencha os critérios laboratoriais sem antecedentes maternos de rubéola durante a gravidez e sem critérios clínicos da categoria A será notificada como um caso de rubéola.
+Em caso de vacinação recente, uma pessoa em quem tenha sido detetada a estirpe selvagem do vírus da rubéola.
