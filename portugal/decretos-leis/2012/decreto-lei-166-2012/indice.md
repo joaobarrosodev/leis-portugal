@@ -30,7 +30,7 @@
 
 [Artigo 14.º — Dirigentes dos serviços centrais e das delegações](artigo-0014.md)
 
-[Artigo 15.º — Coordenadores de unidades funcionais dos serviços de Genética e Biologia Forenses, de Química e Toxicologia Forenses e de Tecnologias Forenses e Criminalista](artigo-0015.md)
+[Artigo 15.º — Coordenadores de unidades funcionais dos serviços de Genética e Biologia Forenses, de Química e Toxicologia Forenses e de Tecnologias Forenses e Criminalística](artigo-0015.md)
 
 [Artigo 16.º — Coordenadores de unidades funcionais dos Serviços de Clínica e Patologia Forenses das Delegações](artigo-0016.md)
 

@@ -1,6 +1,6 @@
-###### Artigo 15.º — Coordenadores de unidades funcionais dos serviços de Genética e Biologia Forenses, de Química e Toxicologia Forenses e de Tecnologias Forenses e Criminalista
+###### Artigo 15.º — Coordenadores de unidades funcionais dos serviços de Genética e Biologia Forenses, de Química e Toxicologia Forenses e de Tecnologias Forenses e Criminalística
 
-1 - Quando por razões de funcionalidade os serviços de Genética e Biologia Forenses, de Química e Toxicologia Forenses e de Tecnologias Forenses e Criminalista necessitarem de dispor de extensões funcionais fora da delegação onde estão instalados, pode ser designado um coordenador em cada uma destas, com a função de coadjuvar os diretores dos referidos serviços.
+1 - Quando por razões de funcionalidade os serviços de Genética e Biologia Forenses, de Química e Toxicologia Forenses e de Tecnologias Forenses e Criminalística necessitarem de dispor de extensões funcionais fora da delegação onde estão instalados, pode ser designado um coordenador em cada uma destas, com a função de coadjuvar os diretores dos referidos serviços.
 
 2 - Os coordenadores das extensões funcionais referidas no número anterior são designados pelo membro do Governo responsável pela área da justiça, sob proposta do conselho diretivo do INMLCF, I. P., e informação do diretor da respetiva delegação, por um período de três anos, renovável por iguais períodos.
 
@@ -15,3 +15,5 @@ b) A pedido do coordenador, desde que formulado com a antecedência mínima de 6
 c) A todo o tempo, por despacho fundamentado do membro do Governo responsável pela área da justiça sob proposta do conselho diretivo do INMLCF, I. P.
 
 5 - Pelo exercício das funções de coordenação é atribuído ao coordenador um subsídio mensal de função em 12 meses, correspondente a 10 % da remuneração devida ao 1.º escalão da categoria de chefe de serviço de medicina legal em dedicação exclusiva.
+
+> Alterado pelo/a [Declaração de Retificação n.º 54/2012](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/54-2012-175544), publicado em 2012-09-28.

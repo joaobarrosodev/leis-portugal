@@ -20,10 +20,12 @@ e) Em casos devidamente fundamentados, especialista superior de 1.ª classe com,
 
 5 - Os diretores dos Serviços de Clínica e Patologia Forenses estão sujeitos aos mesmos deveres e gozam dos mesmos direitos correspondentes aos cargos de direção de serviços no âmbito da carreira especial médica do Ministério da Saúde.
 
-6 - Para o exercício do cargo de diretor do Serviço de Tecnologias Forenses e Criminalista pode ser designado indivíduo detentor de qualificação académica superior, e com formação e perfil adequados, com, pelo menos, seis anos de experiência profissional.
+6 - Para o exercício do cargo de diretor do Serviço de Tecnologias Forenses e Criminalística pode ser designado indivíduo detentor de qualificação académica superior, e com formação e perfil adequados, com, pelo menos, seis anos de experiência profissional.
 
 7 - Os diretores dos serviços técnicos podem optar pela remuneração correspondente ao seu lugar e regime de origem, tendo direito, neste caso, a um acréscimo salarial mensal de montante igual a 25 % do seu vencimento base.
 
 8 - Os dirigentes dos serviços técnicos podem realizar a atividade pericial para que estejam habilitados e, sendo detentores do grau de especialista em medicina legal, integrar a escala para a realização de perícias médico-legais urgentes.
 
 9 - Os diretores dos serviços técnicos são substituídos nas suas ausências e impedimentos pelo elemento do serviço que para tanto seja por aqueles designado.
+
+> Alterado pelo/a [Declaração de Retificação n.º 54/2012](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/54-2012-175544), publicado em 2012-09-28.
