@@ -6,4 +6,6 @@
 
 3 - Cada candidato pode frequentar apenas uma edição do Programa.
 
-4 - Não podem apresentar candidatura os interessados que se encontrem a frequentar ou tenham frequentado programas de estágios profissionais financiados pelo Estado.
+4 - Não podem apresentar candidatura os interessados que se encontrem a frequentar ou tenham frequentado programas de estágios profissionais financiados, total ou parcialmente, pelo Estado, nomeadamente estágios integrados em edições do Programa de Estágios Profissionais na Administração Pública Central (PEPAC), Programa de Estágios Profissionais na Administração Local (PEPAL) e os promovidos pelo IEFP, I. P.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 214/2012 - Diário da República n.º 189/2012, Série I de 2012-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-2012-175536), em vigor a partir de 2012-09-29

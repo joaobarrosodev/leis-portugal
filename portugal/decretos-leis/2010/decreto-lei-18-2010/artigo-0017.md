@@ -1,6 +1,6 @@
 ###### Artigo 17.º — Gestão e coordenação do Programa
 
-1 - Enquanto responsável pela gestão do Programa, compete à DGAEP, designadamente:
+1 - Enquanto responsável pela gestão do Programa, compete ao INA, designadamente:
 
 a) Propor ao membro do Governo competente a realização das edições do Programa;
 
@@ -8,7 +8,7 @@ b) Preparar os elementos necessários à fixação do número de estagiários e 
 
 c) Definir os parâmetros da avaliação curricular a aplicar a todas as candidaturas;
 
-d) Estabelecer o modelo de contrato de formação em contexto de trabalho;
+d) Estabelecer o modelo de contrato de estágio;
 
 e) Estabelecer as regras e os critérios de avaliação final dos estágios, bem como o respectivo modelo da ficha de avaliação;
 
@@ -16,4 +16,6 @@ f) Efectuar, em articulação com as entidades promotoras, o acompanhamento da e
 
 g) Elaborar um relatório final de execução de cada edição do Programa, com base em informação recolhida junto de cada entidade promotora.
 
-2 - Para efeitos das competências previstas na alínea c) do número anterior, a DGAEP pode solicitar a colaboração do IEFP.
+2 - Para efeitos das competências previstas na alínea c) do número anterior, o INA pode solicitar a colaboração do IEFP, I. P.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 214/2012 - Diário da República n.º 189/2012, Série I de 2012-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-2012-175536), em vigor a partir de 2012-09-29

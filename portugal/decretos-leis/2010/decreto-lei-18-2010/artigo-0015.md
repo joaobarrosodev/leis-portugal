@@ -11,3 +11,7 @@ b) Inserir o estagiário no ambiente de trabalho;
 c) Efectuar o acompanhamento técnico e pedagógico do estagiário, supervisionando o seu progresso face aos objectivos e plano definidos;
 
 d) Efectuar o controlo da pontualidade e da assiduidade dos estagiários, dando conhecimento do resultado desse controlo à entidade responsável pelo processamento e pagamento dos valores pecuniários devidos aos estagiários.
+
+3 - Para efeitos do disposto na alínea d) do número anterior é aplicável ao estagiário, com as devidas adaptações, o regime de faltas e de descanso diário e semanal dos trabalhadores vinculados por contrato de trabalho em funções públicas.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 214/2012 - Diário da República n.º 189/2012, Série I de 2012-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-2012-175536), em vigor a partir de 2012-09-29
