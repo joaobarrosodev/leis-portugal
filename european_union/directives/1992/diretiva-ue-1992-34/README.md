@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2005-01-26 | M1 e mais 9 atos |
 | 2007-11-30 | DECISÃO DA COMISSÃO de 28 de Novembro de 2007 |
 | 2010-12-17 | DECISÃO DA COMISSÃO de 16 de Dezembro de 2010 |
+| 2012-09-30 | leis-portugal (ato por identificar) |
