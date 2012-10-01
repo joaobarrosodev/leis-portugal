@@ -6,13 +6,13 @@
 
 a) A organização de processo de casamento;
 
-b) O processo de dispensa de impedimentos matrimoniais;
+b) (Revogada.)
 
 c) A declaração de dispensa de prazo internupcial;
 
 d) A declaração de consentimento para casamento de menores;
 
-e) O processo de suprimento de autorização para casamento de menores;
+e) (Revogada.)
 
 f) Os certificados previstos nos artigos 146.º e 163.º do Código do Registo Civil;
 
@@ -20,4 +20,10 @@ g) O assento de casamento ou assento de transcrição de casamento lavrado no es
 
 3 - O emolumento previsto no n.º 1 é devido ao posto consular organizador do processo de casamento, ainda que um ou mais dos restantes atos previstos no número anterior sejam promovidos ou efetuados noutro posto consular ou conservatória.
 
-4 - Pelo processo de suprimento da certidão de registo para efeitos de casamento, por cada - (euro) 60.
+4 - Pelo processo de suprimento da certidão de registo para efeitos de casamento, por cada - (euro) 100.
+
+5 - Pelo processo de dispensa de impedimentos matrimoniais - (euro) 60.
+
+6 - Pelo processo de suprimento de autorização para casamento de menores - (euro) 60.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 296/2012 - Diário da República n.º 189/2012, Série I de 2012-09-28](https://diariodarepublica.pt/dr/detalhe/portaria/296-2012-175541), em vigor a partir de 2012-10-01
