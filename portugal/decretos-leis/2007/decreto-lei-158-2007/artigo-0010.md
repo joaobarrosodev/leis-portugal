@@ -11,3 +11,5 @@ b) Cessar o vínculo à função pública, ficando abrangidos pelas normas aplic
 3 - A opção referida no número anterior é comunicada ao conselho administração no prazo de 30 dias.
 
 4 - Os funcionários que, à data da entrada em vigor do presente decreto-lei, se encontrem destacados, requisitados ou em comissão de serviço mantêm-se a prestar serviço nessas situações até ao termo do respectivo destacamento, requisição ou comissão de serviço, caso tal seja confirmado pelo conselho de administração do TNDM II, E. P. E.
+
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 208/2012 - Diário da República n.º 174/2012, Série I de 2012-09-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-2012-174867), em vigor a partir de 2012-10-01

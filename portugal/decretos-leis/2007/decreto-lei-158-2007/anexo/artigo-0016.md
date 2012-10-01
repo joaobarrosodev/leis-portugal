@@ -17,3 +17,5 @@ f) Definir e propor ao conselho de administração os critérios e métodos de s
 g) Supervisionar as estratégias de promoção e de comunicação.
 
 2 - O projecto artístico referido na alínea b) do número anterior deve delinear a programação teatral anual e plurianual, abarcando quer as actividades de produção teatral quer as iniciativas e actividades complementares àquelas, nos termos e limites da dotação orçamental atribuída pelo conselho de administração para esse efeito.
+
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 208/2012 - Diário da República n.º 174/2012, Série I de 2012-09-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-2012-174867), em vigor a partir de 2012-10-01

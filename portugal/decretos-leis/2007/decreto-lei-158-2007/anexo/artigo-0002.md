@@ -37,3 +37,5 @@ p) A programação de actividades que dêem especial atenção aos textos aborda
 q) A preservação e divulgação sistemáticas do património cultural ligado à história e à actualidade do Teatro Nacional D. Maria II e ao seu edifício, utilizando para o efeito os mais diversos suportes - impressos, audiovisuais e digitais.
 
 3 - O cumprimento, nos termos em que venham a ser definidos, das obrigações previstas no presente artigo e no contrato-programa a celebrar com o TNDM II, E. P. E., confere-lhe, observados os requisitos legais aplicáveis, o direito a uma indemnização compensatória, de montante a definir anualmente por despacho conjunto dos membros do Governo responsáveis pelas áreas das finanças e da cultura.
+
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 208/2012 - Diário da República n.º 174/2012, Série I de 2012-09-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-2012-174867), em vigor a partir de 2012-10-01

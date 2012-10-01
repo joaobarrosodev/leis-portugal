@@ -13,3 +13,5 @@ c) Outros elementos que o conselho de administração julgue adequados à compre
 3 - O fiscal único envia trimestralmente aos membros do Governo responsáveis pelas áreas das finanças e da cultura um relatório sucinto sobre a actividade desenvolvida e a situação económica e financeira da empresa.
 
 4 - Os membros do conselho de administração são responsáveis nos termos previstos para os membros do conselho de administração das sociedades comerciais.
+
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 208/2012 - Diário da República n.º 174/2012, Série I de 2012-09-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-2012-174867), em vigor a partir de 2012-10-01

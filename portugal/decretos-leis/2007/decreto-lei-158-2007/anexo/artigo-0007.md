@@ -33,3 +33,5 @@ o) Aceitar doações, heranças ou legados;
 p) Tomar as providências necessárias à conservação do património afecto ao desenvolvimento da sua actividade e autorizar as despesas inerentes, previstas no plano de investimentos.
 
 2 - O conselho de administração pode, exclusivamente sob proposta do presidente do conselho de administração, delegar as suas competências nos seus membros ou demais pessoal de direcção e chefia, definindo em acta os limites e condições do seu exercício.
+
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 208/2012 - Diário da República n.º 174/2012, Série I de 2012-09-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-2012-174867), em vigor a partir de 2012-10-01
