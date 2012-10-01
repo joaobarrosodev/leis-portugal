@@ -6,4 +6,6 @@
 
 3 - A celebração do contrato individual de trabalho implica a exoneração do lugar de origem e a cessação do vínculo à função pública, que se torna efectiva com a publicação na 2.ª série do Diário da República.
 
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 208/2012 - Diário da República n.º 174/2012, Série I de 2012-09-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-2012-174867), em vigor a partir de 2012-10-01
+
 > Retificado pelo/a [Declaração de Rectificação n.º 47-F/2007 - Diário da República n.º 102/2007, 1º Suplemento, Série I de 2007-05-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/47-f-2007-149596), produz efeitos a partir de 2007-04-01

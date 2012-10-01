@@ -21,3 +21,5 @@ g) Promover a exposição e o acesso público à sua colecção para fins de div
 h) Promover a investigação, a formação, a edição e a publicação de obras relacionadas com a história, estética e técnica cinematográficas;
 
 i) Incentivar a difusão e promoção não comercial do cinema e do audiovisual, nomeadamente através do apoio às actividades dos cineclubes e aos festivais de cinema e vídeo.
+
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 208/2012 - Diário da República n.º 174/2012, Série I de 2012-09-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-2012-174867), em vigor a partir de 2012-10-01
