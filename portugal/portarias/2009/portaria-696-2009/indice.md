@@ -8,8 +8,14 @@
 
 [Artigo 3.º — Acesso à certidão permanente de registo de procurações](artigo-0003.md)
 
-[Artigo 4.º — Gratuitidade](artigo-0004.md)
+[Artigo 4.º — Código de acesso](artigo-0004.md)
+
+[Artigo 4.º-A — Prazo de validade](artigo-0004-a.md)
+
+[Artigo 4.º-B — Encargos](artigo-0004-b.md)
 
 [Artigo 5.º — Produção de efeitos](artigo-0005.md)
 
 [Artigo 6.º — Entrada em vigor](artigo-0006.md)
+
+[Assinatura](assinatura.md)
