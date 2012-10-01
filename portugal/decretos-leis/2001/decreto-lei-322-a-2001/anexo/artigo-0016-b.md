@@ -2,7 +2,7 @@
 
 1 - São gratuitos os seguintes actos:
 
-a) Cancelamento de ónus ou encargos por efeito de decisão judicial ou administrativa;
+a) Cancelamento dos ónus ou encargos que caducam nos termos do n.º 2 do artigo 824.º do Código Civil, na sequência de transmissão em processo de execução ou de insolvência;
 
 b) Cancelamento oficioso do registo de propriedade, em virtude de cancelamento da matrícula;
 
@@ -19,6 +19,8 @@ a) Rectificação de actos de registo ou documentos resultante de inexactidão p
 b) Conferência de fotocópias, nos termos do Decreto-Lei n.º 30/2000, de 13 de Março;
 
 c) Certidões, fotocópias e comunicações que decorram do cumprimento de obrigações legais e que não devam entrar em regra de custas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 209/2012 - Diário da República n.º 182/2012, Série I de 2012-09-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2012-176071), em vigor a partir de 2012-10-01
 
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 99/2010 - Diário da República n.º 171/2010, Série I de 2010-09-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2010-344272), em vigor a partir de 2010-10-01
 

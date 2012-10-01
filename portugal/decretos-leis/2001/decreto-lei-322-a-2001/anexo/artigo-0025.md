@@ -126,6 +126,8 @@
 
 14.1 - Os valores resultantes dos arredondamentos efetuados nos termos do número anterior são suportados pelo Instituto dos Registos e do Notariado, I. P., nos arredondamentos por defeito e revertem para a mesma entidade nos arredondamentos por excesso.
 
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 209/2012 - Diário da República n.º 182/2012, Série I de 2012-09-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2012-176071), em vigor a partir de 2012-10-01
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 99/2010 - Diário da República n.º 171/2010, Série I de 2010-09-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2010-344272), em vigor a partir de 2010-10-01
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 20/2008 - Diário da República n.º 22/2008, Série I de 2008-01-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2008-248220), em vigor a partir de 2008-02-01
