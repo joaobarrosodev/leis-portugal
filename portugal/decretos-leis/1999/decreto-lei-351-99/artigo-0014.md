@@ -113,3 +113,5 @@ Inspectores
 1 - O Serviço de Auditoria e Inspecção é integrado por inspectores, nomeados em regime de comissão de serviço, por três anos, renovável, de entre administradores prisionais com pelo menos seis anos de experiência profissional e técnicos superiores de categoria igual ou superior à 1.ª classe, com pelo menos seis anos de serviço na carreira.
 
 2 - As delegações do Serviço de Auditoria e Inspecção são dirigidas por um inspector-coordenador.»
+
+> Revogado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 215/2012 - Diário da República n.º 189/2012, Série I de 2012-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-2012-175545), em vigor a partir de 2012-10-01.

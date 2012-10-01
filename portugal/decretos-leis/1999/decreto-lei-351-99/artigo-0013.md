@@ -19,3 +19,5 @@ b) Os funcionários em exercício efectivo de funções de adjunto de director d
 7 - O tempo de serviço prestado na carreira de origem conta para efeitos de antiguidade na nova carreira.
 
 8 - A transição dos funcionários referidos na alínea a) do n.º 1 é feita sem prejuízo da salvaguarda do direito à carreira consagrado no artigo 32.º da Lei n.º 49/99, de 22 de Junho.
+
+> Revogado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 215/2012 - Diário da República n.º 189/2012, Série I de 2012-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-2012-175545), em vigor a partir de 2012-10-01.
