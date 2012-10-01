@@ -10,6 +10,10 @@
 
 [Artigo 4.º — Comprovativo do registo de procurações](artigo-0004.md)
 
+[Artigo 4.º-A — Prazo de validade e encargos](artigo-0004-a.md)
+
+[Artigo 4.º-B — Pagamento](artigo-0004-b.md)
+
 [Artigo 5.º — Dados](artigo-0005.md)
 
 [Artigo 6.º — Forma de recolha](artigo-0006.md)
@@ -31,3 +35,5 @@
 [Artigo 14.º — Incumprimento da obrigação de registo](artigo-0014.md)
 
 [Artigo 15.º — Entrada em vigor](artigo-0015.md)
+
+[Assinatura](assinatura.md)
