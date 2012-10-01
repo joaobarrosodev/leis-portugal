@@ -326,6 +326,8 @@
 
 [Artigo 137.º](artigo-0137.md)
 
+[Artigo 137.º-A](artigo-0137-a.md)
+
 ### Capítulo IV — Reclamações hierárquicas
 
 [Artigo 138.º](artigo-0138.md)
