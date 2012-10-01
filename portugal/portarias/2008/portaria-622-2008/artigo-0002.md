@@ -12,7 +12,9 @@ a) Respeitante a um só prédio - (euro) 30;
 
 b) Por cada prédio a mais - (euro) 16;
 
-3 - Pela requisição e emissão de certidão ou fotocópia de documentos - (euro) 30.
+3 - Pela requisição e emissão de certidão ou fotocópia de documentos, até 10 páginas - (euro) 30.
+
+3.1 - Por cada página a mais - (euro) 1 até ao limite de (euro) 150.
 
 4 - Por cada certificado predial relativo a direito real de habitação periódica - (euro) 12.
 
@@ -32,8 +34,10 @@ b) Por cada prédio a mais - (euro) 5.
 
 9 - As taxas previstas neste artigo constituem receita do Instituto dos Registos e do Notariado, I. P.
 
-10 - Para fazer face ao encargo com a gestão dos sistemas informáticos necessários à sua disponibilização, constitui receita do Instituto das Tecnologias de Informação na Justiça, I. P. (ITIJ, I. P.), o montante de (euro) 5, a deduzir aos valores previstos nos n.os 1 a 6 deste artigo.
+10 - (Revogado.)
 
 11 - (Revogado.)
+
+> Alterado pelo/a Artigo 4.º do/a [Portaria n.º 286/2012 - Diário da República n.º 183/2012, Série I de 2012-09-20](https://diariodarepublica.pt/dr/detalhe/portaria/286-2012-176062), em vigor a partir de 2012-10-01
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 426/2010 - Diário da República n.º 124/2010, Série I de 2010-06-29](https://diariodarepublica.pt/dr/detalhe/portaria/426-2010-334928), em vigor a partir de 2010-07-01
