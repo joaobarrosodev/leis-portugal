@@ -3,3 +3,5 @@
 1 - O TNSJ, E. P. E., rege-se pelo presente decreto-lei, pelos seus Estatutos, pelos regulamentos internos e, subsidiariamente, pelo regime jurídico do sector empresarial do Estado.
 
 2 - São aprovados os Estatutos do TNSJ, E. P. E., constantes do anexo ao presente decreto-lei e do qual dele fazem parte integrante.
+
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 208/2012 - Diário da República n.º 174/2012, Série I de 2012-09-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-2012-174867), em vigor a partir de 2012-10-01

@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 208/2012 - Diário da República n.º 174/2012, Série I de 2012-09-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-2012-174867), em vigor a partir de 2012-10-01
+
 [Artigo 1.º — Natureza](artigo-0001.md)
 
 [Artigo 2.º — Regime jurídico aplicável](artigo-0002.md)
@@ -22,6 +24,8 @@
 
 ### Capítulo II — Disposições finais e transitórias
 
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 208/2012 - Diário da República n.º 174/2012, Série I de 2012-09-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-2012-174867), em vigor a partir de 2012-10-01
+
 [Artigo 9.º — Transição de pessoal](artigo-0009.md)
 
 [Artigo 10.º — Sucessão](artigo-0010.md)
@@ -38,7 +42,15 @@
 
 [Artigo 16.º — Entrada em vigor](artigo-0016.md)
 
+[Assinatura](assinatura.md)
+
+## Anexo — ESTATUTOS DO TEATRO NACIONAL DE SÃO JOÃO, E. P. E.
+
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 208/2012 - Diário da República n.º 174/2012, Série I de 2012-09-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-2012-174867), em vigor a partir de 2012-10-01
+
 ### Capítulo I — Disposições gerais
+
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 208/2012 - Diário da República n.º 174/2012, Série I de 2012-09-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-2012-174867), em vigor a partir de 2012-10-01
 
 [Artigo 1.º — Natureza, denominação, duração e sede](anexo/artigo-0001.md)
 
@@ -50,7 +62,13 @@
 
 ### Capítulo II — Órgãos sociais e estrutura orgânica
 
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 208/2012 - Diário da República n.º 174/2012, Série I de 2012-09-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-2012-174867), em vigor a partir de 2012-10-01
+
+[Artigo 5.º — Órgãos sociais e estrutura orgânica](anexo/artigo-0005.md)
+
 #### Secção I — Conselho de administração
+
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 208/2012 - Diário da República n.º 174/2012, Série I de 2012-09-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-2012-174867), em vigor a partir de 2012-10-01
 
 [Artigo 6.º — Conselho de administração](anexo/artigo-0006.md)
 
@@ -68,17 +86,23 @@
 
 #### Secção II — Fiscal único
 
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 208/2012 - Diário da República n.º 174/2012, Série I de 2012-09-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-2012-174867), em vigor a partir de 2012-10-01
+
 [Artigo 13.º — Fiscal único](anexo/artigo-0013.md)
 
 [Artigo 14.º — Competências](anexo/artigo-0014.md)
 
 #### Secção III — Director artístico
 
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 208/2012 - Diário da República n.º 174/2012, Série I de 2012-09-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-2012-174867), em vigor a partir de 2012-10-01
+
 [Artigo 15.º — Director artístico](anexo/artigo-0015.md)
 
 [Artigo 16.º — Competência do director artístico](anexo/artigo-0016.md)
 
 ### Capítulo III — Avaliação, controlo e prestação de contas
+
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 208/2012 - Diário da República n.º 174/2012, Série I de 2012-09-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-2012-174867), em vigor a partir de 2012-10-01
 
 [Artigo 17.º — Instrumentos de gestão previsional](anexo/artigo-0017.md)
 

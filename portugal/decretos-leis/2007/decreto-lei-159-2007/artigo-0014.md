@@ -5,3 +5,5 @@
 2 - A título excepcional, o primeiro contrato-programa é celebrado no prazo de 120 dias a contar da entrada em vigor do presente decreto-lei, terá a duração de dois anos e vigora para os anos de 2008 e 2009.
 
 3 - Com a entrada em vigor do presente decreto-lei e a nomeação dos órgãos sociais do TNSJ, E. P. E., opera, nos termos do n.º 1 do artigo 7.º da Lei n.º 53-A/2006, de 29 de Dezembro, a transformação dos saldos orçamentais do Teatro Nacional de São João em transferências correntes e de capital, que suportam as despesas de funcionamento até 31 de Dezembro de 2007.
+
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 208/2012 - Diário da República n.º 174/2012, Série I de 2012-09-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-2012-174867), em vigor a partir de 2012-10-01

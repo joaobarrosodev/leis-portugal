@@ -11,3 +11,5 @@
 5 - O presidente do conselho de administração tem voto de qualidade.
 
 6 - Devem ser lavradas actas de todas as reuniões, em livro próprio, assinadas por todos os membros do conselho presentes.
+
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 208/2012 - Diário da República n.º 174/2012, Série I de 2012-09-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-2012-174867), em vigor a partir de 2012-10-01
