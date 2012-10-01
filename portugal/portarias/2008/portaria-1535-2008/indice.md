@@ -30,6 +30,12 @@
 
 [Artigo 12.º — Comprovativo de depósito](artigo-0012.md)
 
+[Artigo 12.º-A — Prazo de validade e encargos](artigo-0012-a.md)
+
+[Artigo 12.º-B — Pagamento](artigo-0012-b.md)
+
+[Artigo 12.º-C — Renovação do código de acesso](artigo-0012-c.md)
+
 [Artigo 13.º — Autenticação electrónica dos depositantes](artigo-0013.md)
 
 [Artigo 14.º — Validação cronológica](artigo-0014.md)
