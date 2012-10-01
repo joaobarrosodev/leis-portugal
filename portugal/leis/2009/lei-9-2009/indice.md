@@ -8,7 +8,9 @@
 
 [Artigo 2.º — Definições](artigo-0002.md)
 
-### Capítulo II — Prestação de serviços
+### Capítulo II — Livre prestação de serviços
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 41/2012 - Diário da República n.º 166/2012, Série I de 2012-08-28](https://diariodarepublica.pt/dr/detalhe/lei/41-2012-174571), em vigor a partir de 2012-10-01
 
 [Artigo 3.º — Princípio da livre prestação de serviços](artigo-0003.md)
 
@@ -22,7 +24,9 @@
 
 ### Capítulo III — Direito de estabelecimento
 
-#### Secção I — Regime geral de reconhecimento dos títulos de formação
+#### Secção I — Regime geral de reconhecimento de títulos de formação e de experiência profissional
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 41/2012 - Diário da República n.º 166/2012, Série I de 2012-08-28](https://diariodarepublica.pt/dr/detalhe/lei/41-2012-174571), em vigor a partir de 2012-10-01
 
 [Artigo 8.º — Âmbito de aplicação](artigo-0008.md)
 
@@ -34,7 +38,9 @@
 
 [Artigo 12.º — Plataforma comum](artigo-0012.md)
 
-#### Secção II — Reconhecimento da experiência profissional
+#### Secção II — Reconhecimento automático da experiência profissional
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 41/2012 - Diário da República n.º 166/2012, Série I de 2012-08-28](https://diariodarepublica.pt/dr/detalhe/lei/41-2012-174571), em vigor a partir de 2012-10-01
 
 [Artigo 13.º — Exigências em matéria de experiência profissional](artigo-0013.md)
 
@@ -44,7 +50,9 @@
 
 [Artigo 16.º — Actividades constantes da lista iii do anexo i](artigo-0016.md)
 
-#### Secção III — Reconhecimento com base na coordenação das condições mínimas de formação
+#### Secção III — Reconhecimento automático com base na coordenação das condições mínimas de formação
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 41/2012 - Diário da República n.º 166/2012, Série I de 2012-08-28](https://diariodarepublica.pt/dr/detalhe/lei/41-2012-174571), em vigor a partir de 2012-10-01
 
 ##### Subsecção I — Disposições gerais
 
@@ -138,7 +146,7 @@
 
 [Artigo 51.º — Autoridades competentes](artigo-0051.md)
 
-[Artigo 52.º — Entidade coordenadora](artigo-0052.md)
+[Artigo 52.º — Entidade coordenadora e ponto de contacto](artigo-0052.md)
 
 [Artigo 53.º — Protecção de dados pessoais](artigo-0053.md)
 
@@ -148,8 +156,10 @@
 
 [Artigo 55.º — Norma revogatória](artigo-0055.md)
 
-[Anexo I — Reconhecimento da experiência profissional](anexo-i/anexo.md)
+[Assinatura](assinatura.md)
 
-[Anexo II — Reconhecimento com base na coordenação das condições mínimas de formação](anexo-ii/anexo.md)
+[Anexo I — Reconhecimento automático da experiência profissional](anexo-i/anexo.md)
+
+[Anexo II — Reconhecimento automático com base na coordenação das condições mínimas de formação](anexo-ii/anexo.md)
 
 [Anexo III](anexo-iii/anexo.md)

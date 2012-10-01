@@ -16,6 +16,10 @@ c) Se, nos termos da legislação nacional, a profissão regulamentada abranger 
 
 5 - A autoridade competente decide justificadamente os casos em que, para uma determinada profissão, deve ser realizado estágio de adaptação ou prova de aptidão, tendo nomeadamente em conta o grau de conhecimento do direito nacional necessário para o exercício regular da profissão.
 
-6 - O disposto no número anterior aplica-se aos casos em que o título de formação tiver sido obtido fora do âmbito da União Europeia, nos termos da parte final da alínea l) do artigo 2.º
+6 - O disposto no número anterior aplica-se também aos casos em que o título de formação tenha sido obtido fora do âmbito da União Europeia, nos termos da parte final da alínea l) do artigo 2.º
 
-7 - No caso de o requerente ter qualificações para exercer apenas parte das actividades abrangidas pela profissão, a autoridade competente inscreve na documentação que emite as actividades que aquele pode exercer em território nacional.
+7 - Sempre que uma ou várias atividades profissionais típicas em Portugal de determinada profissão a que o requerente pretenda obter acesso não tenham correspondência na mesma profissão no Estado membro de origem, nomeadamente pela existência de especializações profissionais não comparáveis, e não for possível reconhecer as qualificações do requerente para o exercício de todas as atividades abrangidas pela profissão em território nacional com recurso a medidas de compensação nos termos da alínea c) do n.º 1, a autoridade competente reconhece ainda assim, nos termos da presente lei, as qualificações detidas pelo requerente, na medida em que sejam comparáveis a profissões regulamentadas em Portugal, e inscreve, na documentação que emite, as atividades que aquele pode exercer em território nacional.
+
+8 - Não são permitidas quaisquer discriminações no acesso à especialização profissional entre os profissionais cujas qualificações de base foram obtidas em território nacional e aqueles que as viram reconhecidas nos termos da presente lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 41/2012 - Diário da República n.º 166/2012, Série I de 2012-08-28](https://diariodarepublica.pt/dr/detalhe/lei/41-2012-174571), em vigor a partir de 2012-10-01

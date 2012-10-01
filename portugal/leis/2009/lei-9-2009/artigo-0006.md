@@ -4,7 +4,7 @@
 
 2 - Quando as qualificações profissionais do prestador de serviços tenham divergência substancial relativamente à formação exigida no território nacional, de modo que possa resultar prejuízo para a saúde ou a segurança, o prestador de serviços pode demonstrar que adquiriu os conhecimentos e competências exigíveis, nomeadamente através de uma prova de aptidão.
 
-3 - Nos 30 dias seguintes à recepção da declaração prévia e da documentação a ela anexa, a autoridade competente informa o requerente, consoante os casos:
+3 - Nos 30 dias seguintes à receção da declaração prévia e da documentação a ela anexa, apresentadas nos termos dos n.os 1, 3, 5 e 6 do artigo anterior, a autoridade competente informa o requerente, consoante os casos:
 
 a) Da verificação da conformidade;
 
@@ -16,4 +16,8 @@ c) Do facto de as circunstâncias da verificação implicarem a prorrogação do
 
 5 - O início da prestação deve ter lugar nos 30 dias seguintes à decisão a que se refere a alínea a) do n.º 3 ou ao termo do prazo de 60 dias previsto no número anterior.
 
-6 - Caso a autoridade competente não se pronuncie nos prazos indicados nos n.os 3 e 4, considera-se deferida a pretensão do requerente.
+6 - Caso a autoridade competente não se pronuncie nos prazos indicados nos n.os 3 e 4, considera-se deferida a pretensão do requerente, valendo o comprovativo de receção da declaração prévia e da documentação a ela anexa, acompanhado do comprovativo de pagamento da taxa eventualmente devida, como título profissional para todos os efeitos legais, caso este exista para a profissão em causa.
+
+7 - A decisão de reconhecimento por prévia verificação das qualificações, seja expressa ou tácita, é válida para todo o território nacional, independentemente de ser proferida por autoridade nacional, regional ou local.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 41/2012 - Diário da República n.º 166/2012, Série I de 2012-08-28](https://diariodarepublica.pt/dr/detalhe/lei/41-2012-174571), em vigor a partir de 2012-10-01

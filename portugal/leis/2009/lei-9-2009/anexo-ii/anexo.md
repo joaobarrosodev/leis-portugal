@@ -1,4 +1,4 @@
-## Anexo II — Reconhecimento com base na coordenação das condições mínimas de formação
+## Anexo II — Reconhecimento automático com base na coordenação das condições mínimas de formação
 
 1 - Médico
 
@@ -369,3 +369,5 @@ A repartição entre o ensino teórico e prático deve, para cada disciplina con
 7.1 - Títulos de formação de arquitecto reconhecidos de acordo com o artigo 43.º
 
 (ver documento original)
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 41/2012 - Diário da República n.º 166/2012, Série I de 2012-08-28](https://diariodarepublica.pt/dr/detalhe/lei/41-2012-174571), em vigor a partir de 2012-10-01

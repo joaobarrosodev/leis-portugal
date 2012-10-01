@@ -1,10 +1,10 @@
-## Anexo I — Reconhecimento da experiência profissional
+## Anexo I — Reconhecimento automático da experiência profissional
 
 Lista I
 
 (a que se refere o artigo 14.º)
 
-1 - Directiva n.º <a href="eurlex.asp?ano=1964&id=364L0427" title="Link para Directiva da Comunidade Europeia">64/427/CEE</a>
+1 - Directiva n.º <a href="eurlex.asp?ano=1964&id=364L0427" title="Link para Directiva da Comunidade Europeia">64/427/CEE</`�
 
 Nomenclatura das indústrias estabelecidas nas Comunidades Europeias (NICE) [correspondente às classes 23-40 da classificação internacional tipo das actividades de todos os ramos de actividade económica (CITA)].
 
@@ -206,7 +206,7 @@ Classe 40 - Construção de edifícios e engenharia civil:
 
 404 - Acabamentos.
 
-2 - Directiva n.º <a href="eurlex.asp?ano=1968&id=368L0366" title="Link para Directiva da Comunidade Europeia">68/366/CEE</a>
+2 - Directiva n.º <a href="eurlex.asp?ano=1968&id=368L0366" title="Link para Directiva da Comunidade Europeia!�68/366/CEE</a>
 
 Nomenclatura NICE
 
@@ -308,7 +308,7 @@ a) Compra e venda de mercadorias:
 
 b) As actividades abrangidas por medidas transitórias já adoptadas, mas que explicitamente excluem, ou não referem, o exercício ambulante dessas actividades.
 
-3 - Directiva n.º <a href="eurlex.asp?ano=1982&id=382L0470" title="Link para Directiva da Comunidade Europeia">82/470/CEE</a>
+3 - Directiva n.º <a href="eurlex.asp?ano=1982&id=382L0470" title="Link para Directiva da Comunidade Europeia!�82/470/CEE</a>
 
 Grupos 718 e 720 da nomenclatura CITI
 
@@ -334,7 +334,7 @@ Lista III
 
 (a que se refere o artigo 16.º)
 
-1 - Directiva n.º <a href="eurlex.asp?ano=1964&id=364L0222" title="Link para Directiva da Comunidade Europeia">64/222/CEE</a>
+1 - Directiva n.º <a href="eurlex.asp?ano=1964&id=364L0222" title="Link para Directiva da Comunidade Europeia!�64/222/CEE</a>
 
 - Actividades não assalariadas no domínio do comércio por grosso, com excepção do comércio de medicamentos e de produtos farmacêuticos, dos produtos tóxicos e agentes patogénicos, bem como do carvão (ex-grupo 611).
 
@@ -350,7 +350,7 @@ Lista III
 
 - Actividades de prestações de serviços efectuadas a título profissional por um intermediário assalariado de uma ou de várias empresas comerciais, industriais ou artesanais.
 
-2 - Directiva n.º <a href="eurlex.asp?ano=1968&id=368L0364" title="Link para Directiva da Comunidade Europeia">68/364/CEE</a>
+2 - Directiva n.º <a href="eurlex.asp?ano=1968&id=368L0364" title="Link para Directiva da Comunidade Europeia!�68/364/CEE</a>
 
 Ex-grupo 612 - Comércio a retalho (nomenclatura CITA), com exclusão das seguintes actividades:
 
@@ -376,7 +376,7 @@ Ex-grupo 612 - Comércio a retalho (nomenclatura CITA), com exclusão das seguin
 
 859 - Aluguer de vestuário.
 
-3 - Directiva n.º <a href="eurlex.asp?ano=1968&id=368L0368" title="Link para Directiva da Comunidade Europeia">68/368/CEE</a>
+3 - Directiva n.º <a href="eurlex.asp?ano=1968&id=368L0368" title="Link para Directiva da Comunidade Europeia">68/368/CEE</`�
 
 Ex-classe 85 (nomenclatura CITA):
 
@@ -384,7 +384,7 @@ Ex-classe 85 (nomenclatura CITA):
 
 853 - Hotéis e estabelecimentos similares, parques de campismo.
 
-4 - Directiva n.º <a href="eurlex.asp?ano=1975&id=375L0368" title="Link para Directiva da Comunidade Europeia">75/368/CEE</a>
+4 - Directiva n.º <a href="eurlex.asp?ano=1975&id=375L0368" title="Link para Directiva da Comunidade Europeia">75/368/CEE</`�
 
 Nomenclatura CITA:
 
@@ -432,7 +432,7 @@ Ex-859 - Serviços pessoais não classificados noutras rubricas, com excepção 
 
 - Guias-acompanhantes e guias-intérpretes.
 
-5 - Directiva n.º <a href="eurlex.asp?ano=1975&id=375L0369" title="Link para Directiva da Comunidade Europeia">75/369/CEE</a>
+5 - Directiva n.º <a href="eurlex.asp?ano=1975&id=375L0369" title="Link para Directiva da Comunidade Europeia!�75/369/CEE</a>
 
 Exercício ambulante das seguintes actividades:
 
@@ -444,11 +444,11 @@ a) Compra e venda de mercadorias:
 
 b) Actividades abrangidas por medidas transitórias já adoptadas mas que explicitamente excluem ou não referem o exercício ambulante dessas actividades.
 
-6 - Directiva n.º <a href="eurlex.asp?ano=1970&id=370L0523" title="Link para Directiva da Comunidade Europeia">70/523/CEE</a>
+6 - Directiva n.º <a href="eurlex.asp?ano=1970&id=370L0523" title="Link para Directiva da Comunidade Europeia">70/523/CEE</`�
 
 Actividades não assalariadas do comércio por grosso de carvão e das actividades dos intermediários no comércio de carvão (Ex-grupo 6112, CITA).
 
-7 - Directiva n.º <a href="eurlex.asp?ano=1982&id=382L0470" title="Link para Directiva da Comunidade Europeia">82/470/CEE</a>
+7 - Directiva n.º <a href="eurlex.asp?ano=1982&id=382L0470" title="Link para Directiva da Comunidade Europeia">82/470/CEE</`�
 
 Estas actividades consistem em:
 
@@ -467,3 +467,5 @@ Estas actividades consistem em:
 - Efectuar o controlo ou a peritagem técnica de veículos automóveis;
 
 - Medir, pesar, arquear as mercadorias.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 41/2012 - Diário da República n.º 166/2012, Série I de 2012-08-28](https://diariodarepublica.pt/dr/detalhe/lei/41-2012-174571), em vigor a partir de 2012-10-01

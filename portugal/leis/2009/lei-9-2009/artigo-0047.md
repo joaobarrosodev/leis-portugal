@@ -26,8 +26,10 @@ g) No caso do reconhecimento com base na coordenação das condições mínimas 
 
 6 - Quando o título corresponda a formação recebida total ou parcialmente em Estado membro diferente daquele em que foi emitido, a autoridade competente pode, em caso de dúvida, verificar junto do organismo competente do Estado membro em que o título foi emitido se este permite exercer, no território deste último, a mesma profissão que o requerente pretende exercer no território nacional.
 
-7 - A autoridade nacional emite os comprovativos dos requisitos previstos nas alíneas d) e e) do n.º 1 no prazo de 60 dias.
+7 - (Revogado.)
 
-8 - Quando, no território nacional, a comprovação da experiência profissional não puder ser feita por autoridade competente, é feita por notário, mediante documentos idóneos, nomeadamente os relativos à situação profissional do requerente perante a segurança social e a administração fiscal.
+8 - (Revogado.)
 
 9 - Em caso de dúvida justificada, a autoridade competente pede à autoridade competente do Estado membro em causa a confirmação da autenticidade de certificado ou título de formação emitido nesse Estado e, eventualmente, a confirmação de que o requerente satisfaz, no que respeita a qualquer das profissões contempladas na secção iii do presente capítulo, as condições mínimas de formação estabelecidas, respectivamente, nos artigos 21.º, 22.º, 25.º, 28.º, 31.º, 32.º, 35.º, 37.º, 41.º e 43.º
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 41/2012 - Diário da República n.º 166/2012, Série I de 2012-08-28](https://diariodarepublica.pt/dr/detalhe/lei/41-2012-174571), em vigor a partir de 2012-10-01
