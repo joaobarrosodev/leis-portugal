@@ -14,7 +14,7 @@ a) Comunicação do código de acesso do cartão electrónico da empresa e do n�
 
 b) Caso tenha havido aquisição de marca registada e independentemente da qualificação do correspondente acto de registo comercial, emissão e envio do documento comprovativo dessa aquisição, em modelo aprovado pelo Instituto Nacional da Propriedade Industrial, I. P. (INPI, I. P.);
 
-c) Disponibilização gratuita de código de acesso à certidão permanente da sociedade pelo período de um ano;
+c) Disponibilização gratuita de código de acesso à certidão permanente da sociedade, pelo período de três meses;
 
 d) Promoção das publicações legais, as quais se devem efectuar automaticamente e por via electrónica;
 
@@ -24,15 +24,17 @@ f) Caso tenha havido aquisição de marca registada, comunicação ao INPI, I. P
 
 g) Promoção das restantes diligências que venham a ser fixadas por via regulamentar ou protocolar;
 
-h) Envio da pasta da sociedade à conservatória do registo comercial da área da respectiva sede.
+h) (Revogada).
 
 4 - Nos casos referidos na alínea b) do número anterior, é dispensado o documento escrito e assinado pelas partes, previsto no n.º 6 do artigo 31.º do Código da Propriedade Industrial, e não há lugar à emissão do título de concessão previsto no artigo 27.º do mesmo diploma.
 
 5 - Para os efeitos previstos na alínea e) do n.º 3, os serviços da administração tributária devem notificar, por via electrónica, os serviços de segurança social dos elementos relativos ao início de actividade.
 
-6 - O envio referido na alínea h) do n.º 3 só ocorre quando não existam condições que garantam o acesso à informação sobre a sociedade por via electrónica.
+6 - (Revogado).
 
 7 - A realização dos actos previstos nos n.os 2 e 3 é da competência do conservador e dos oficiais de registo.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 209/2012 - Diário da República n.º 182/2012, Série I de 2012-09-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2012-176071), em vigor a partir de 2012-10-01
 
 > Alterado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 247-B/2008 - Diário da República n.º 251/2008, 1º Suplemento, Série I de 2008-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-b-2008-487360), em vigor a partir de 2008-12-31
 
