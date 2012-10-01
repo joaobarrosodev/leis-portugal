@@ -178,9 +178,9 @@
 
 [Artigo 64.º — Inscrições provisórias por natureza](anexo/artigo-0064.md)
 
-[Artigo 65.º — Prazos especiais de vigência](anexo/artigo-0065.md)
-
 [Artigo 66.º — Unidade de inscrição](anexo/artigo-0066.md)
+
+[Artigo 65.º — Prazos especiais de vigência](anexo/artigo-0065.md)
 
 [Artigo 67.º — Factos constituídos com outros sujeitos a registo](anexo/artigo-0067.md)
 

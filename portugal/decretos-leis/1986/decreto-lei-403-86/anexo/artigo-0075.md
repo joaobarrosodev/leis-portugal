@@ -2,7 +2,7 @@
 
 1 - O registo prova-se por meio de certidão.
 
-2 - A validade das certidões de registo é de um ano, podendo ser prorrogada por períodos sucessivos de igual duração, através de confirmação pela conservatória.
+2 - A validade das certidões de registo é de seis meses.
 
 3 - As certidões podem ser disponibilizadas em suporte electrónico, em termos a definir por portaria do Ministro da Justiça.
 
@@ -10,9 +10,11 @@
 
 5 - Faz igualmente prova para todos os efeitos legais e perante qualquer autoridade pública ou entidade privada a disponibilização da informação constante da certidão em sítio da Internet, em temos a definir por portaria do Ministro da Justiça.
 
-6 - Por cada processo de registo é entregue ou enviada ao requerente uma certidão gratuita de todos os registos em vigor respeitantes à entidade em causa, salvo se o requerente optar pela disponibilização gratuita, pelo período de um ano, do serviço referido no número anterior.
+6 - Por cada processo de registo é disponibilizado gratuitamente, pelo período de três meses, o serviço referido no número anterior.
 
-7 - Sem prejuízo do disposto na parte final do número anterior, por cada processo de registo é disponibilizado, gratuitamente e pelo período de três meses, o serviço referido no n.º 5.
+7 - (Revogado.)
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 209/2012 - Diário da República n.º 182/2012, Série I de 2012-09-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2012-176071), em vigor a partir de 2012-10-01
 
 > Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 8/2007 - Diário da República n.º 12/2007, Série I de 2007-01-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2007-522813), em vigor a partir de 2007-01-18
 
