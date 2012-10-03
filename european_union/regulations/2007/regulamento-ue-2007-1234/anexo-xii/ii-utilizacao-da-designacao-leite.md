@@ -38,7 +38,7 @@ xiii) smetana,
 
 xiv) fil;
 
-b) As designações ou denominações, na acepção do artigo 5.º da Directiva 2000/13/CE do Parlamento Europeu e do Conselho, de 20 de Março de 2000, relativa à aproximação das legislações dos Estados-Membros respeitantes à rotulagem, apresentação e publicidade dos géneros alimentícios ([^94^](http://publications.europa.eu/resource/cellar/a9c7b833-d6af-433d-a053-115b1c839fff.0018.03/DOC_1#E0101)), efectivamente utilizadas para os produtos lácteos.
+b) As designações ou denominações, na acepção do artigo 5.º da Directiva 2000/13/CE do Parlamento Europeu e do Conselho, de 20 de Março de 2000, relativa à aproximação das legislações dos Estados-Membros respeitantes à rotulagem, apresentação e publicidade dos géneros alimentícios ([^96^](http://publications.europa.eu/resource/cellar/9f3a7fe6-076d-4b52-a4c3-de37bd6eeeeb.0018.03/DOC_1#E0103)), efectivamente utilizadas para os produtos lácteos.
 
 3. A designação «leite» e as designações utilizadas para os produtos lácteos também podem ser utilizadas, juntamente com outro ou outros termos, para designar produtos compostos em que nenhum componente substitua ou pretenda substituir qualquer componente do leite e dos quais o leite ou qualquer produto lácteo seja componente essencial, pela sua quantidade ou para a caracterização do produto.
 

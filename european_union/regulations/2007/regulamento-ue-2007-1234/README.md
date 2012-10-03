@@ -24,3 +24,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2011-01-01 | Regulamento (UE) n. o 1234/2010 |
 | 2012-04-01 | REGULAMENTO (UE) N. o 121/2012 |
 | 2012-04-02 | REGULAMENTO (UE) N. o 261/2012 |
+| 2012-10-03 | leis-portugal (ato por identificar) |
