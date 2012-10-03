@@ -1,8 +1,6 @@
-## Anexo VII
+## Anexo VII — Valor anual do prémio por perda de rendimento
 
-a que se refere o n.º 6 do artigo 10.º)
-
-Valor anual do prémio por perda de rendimento
+(a que se refere o n.º 6 do artigo 10.º)
 
 (ver tabela no documento original)
 

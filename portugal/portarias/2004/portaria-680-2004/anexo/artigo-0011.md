@@ -8,6 +8,4 @@
 
 4 - No caso dos incêndios ocorridos no ano de 2003 que tenham afectado as arborizações realizadas, o prazo previsto no número anterior é de três anos.
 
-> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 1367/2009 - Diário da República n.º 208/2009, Série I de 2009-10-27](https://diariodarepublica.pt/dr/detalhe/portaria/1367-2009-483123), em vigor a partir de 2009-10-28.
-
 > Alterado pelo/a [Portaria n.º 159/2005 - Diário da República n.º 28/2005, Série I-B de 2005-02-09](https://diariodarepublica.pt/dr/detalhe/portaria/159-2005-618148), em vigor a partir de 2005-02-14.

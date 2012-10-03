@@ -1,6 +1,4 @@
-## Anexo III
-
-Áreas máximas contínuas
+## Anexo III — Áreas máximas contínuas
 
 (a que se refere o n.º 4 do artigo 8.º)
 

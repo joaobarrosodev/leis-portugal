@@ -2,7 +2,7 @@
 
 Para efeitos do presente Regulamento, entende-se por:
 
-a) «Agricultor» a pessoa singular que dedique, no mínimo, 25% do seu tempo total de trabalho à actividade agrícola e dela obtenha, pelo menos, 25% do seu rendimento, entendendo-se não reunir estes requisitos toda a pessoa que exerça uma actividade que ocupe mais de 75% do horário profissional de trabalho, que, em condições normais, caberia ao trabalhador a tempo inteiro dessa profissão, e a pessoa colectiva que, nos termos do respectivo estatuto, tem exclusivamente por objecto a actividade agrícola e cujos administradores ou gerentes, obrigatoriamente pessoas singulares e sócios da pessoa colectiva, detentores de, pelo menos, 10% do capital social, reúnem as condições anteriormente estabelecidas para as pessoas singulares;
+a) 'Agricultor' a pessoa singular que dedique, no mínimo, 25 % do seu tempo total de trabalho à atividade agrícola e dela obtenha, pelo menos, 25 % do seu rendimento, e a pessoa coletiva que, nos termos do respetivo estatuto, exerce atividade agrícola, devendo um dos administradores ou gerentes ser uma pessoa singular e sócio da pessoa coletiva, detentor de, pelo menos, 10 % do capital social, e reunir as condições anteriormente estabelecidas para as pessoas singulares;
 
 b) «Área agrupada» o conjunto de superfícies agrícolas pertencentes a, pelo menos, dois titulares, desde que se encontrem reunidas as seguintes condições:
 
@@ -29,3 +29,5 @@ i) «Livro de obra» o livro subscrito pelo beneficiário, pelo técnico respons
 j) «Povoamentos mistos» os povoamentos florestais constituídos utilizando mais de uma espécie e instalados pé a pé, linha a linha, faixa a faixa ou por manchas e em que nenhuma das espécies em presença atinge 75% do povoamento;
 
 l) «Superfície agrícola» toda a área que nos últimos 10 anos tenha sido objecto de uma utilização agrícola regular, incluindo pousios até 6 anos e pastagens naturais com um encabeçamento mínimo de 0,15 cabeças normais (CN) em que, existindo árvores florestais, a projecção horizontal das suas copas seja inferior a 15% da área total e, quando tiverem altura entre 2 m e 5 m no caso das folhosas ou 1,5 m e 5 m no caso das resinosas, a sua densidade seja inferior às constantes do anexo I, atestada pelas direcções regionais de agricultura.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 301/2012 - Diário da República n.º 191/2012, Série I de 2012-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/301-2012-175811), em vigor a partir de 2012-10-03.

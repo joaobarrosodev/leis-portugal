@@ -60,7 +60,7 @@
 
 [Anexo II — Espécies elegíveis](anexo-ii/anexo.md)
 
-[Anexo III](anexo-iii/anexo.md)
+[Anexo III — Áreas máximas contínuas](anexo-iii/anexo.md)
 
 [Anexo IV — Densidades das redes viária e divisional](anexo-iv/anexo.md)
 
@@ -68,7 +68,7 @@
 
 [Anexo VI — Valor anual do prémio à manutenção](anexo-vi/anexo.md)
 
-[Anexo VII](anexo-vii/anexo.md)
+[Anexo VII — Valor anual do prémio por perda de rendimento](anexo-vii/anexo.md)
 
 [Anexo VIII — Período de atribuição do prémio por perda de rendimento e densidades mínimas](anexo-viii/anexo.md)
 

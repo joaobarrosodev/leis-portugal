@@ -14,7 +14,7 @@
 
 7 - No caso do prémio complementar à manutenção previsto nos n.os 5 e 6 do artigo 10.º, o pagamento é realizado numa única prestação, sendo, no caso previsto no n.º 5 do artigo 10.º, pago no ano em que ocorrer a comunicação.
 
-8 - As restantes anuidades do prémio por perda de rendimento após a conclusão da instalação ficam condicionadas à emissão do auto de acompanhamento e avaliação, a elaborar pelo menos de cinco em cinco anos, e às seguintes condições:
+8 - (Revogado.)
 
 a) No período de atribuição do prémio à manutenção, sujeitas ao cumprimento das densidades mínimas constantes do anexo VIII;
 
@@ -24,6 +24,6 @@ b) Nos períodos posteriores, sujeitas ao cumprimento do plano de gestão.
 
 10 - Nos casos em que a cobertura orçamental anual não assegure a totalidade dos pagamentos no ano a que respeitam, serão os mesmos diferidos para a execução orçamental do ano seguinte.
 
-> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 1367/2009 - Diário da República n.º 208/2009, Série I de 2009-10-27](https://diariodarepublica.pt/dr/detalhe/portaria/1367-2009-483123), em vigor a partir de 2009-10-28.
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 301/2012 - Diário da República n.º 191/2012, Série I de 2012-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/301-2012-175811), em vigor a partir de 2012-10-03.
 
 > Alterado pelo/a [Portaria n.º 159/2005 - Diário da República n.º 28/2005, Série I-B de 2005-02-09](https://diariodarepublica.pt/dr/detalhe/portaria/159-2005-618148), em vigor a partir de 2005-02-14.
