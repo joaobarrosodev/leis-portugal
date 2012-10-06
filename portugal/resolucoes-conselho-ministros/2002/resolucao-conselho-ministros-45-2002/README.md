@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2002-03-13 | Resolução do Conselho de Ministros n.º 45/2002 |
+| 2012-10-06 | Resolução do Conselho de Ministros n.º 80/2012 |

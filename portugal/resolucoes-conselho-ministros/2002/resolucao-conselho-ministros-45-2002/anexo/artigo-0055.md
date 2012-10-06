@@ -6,7 +6,7 @@
 
 a) Uma unidade hoteleira de pequena dimensão com a capacidade máxima de 20 quartos e com uma altura máxima de três pisos;
 
-b) Um parque de campismo de 2 ou 3 estrelas com uma lotação máxima de 100 campistas ou de tipo rural com uma lotação máxima de 90 campistas;
+b) Um empreendimento turístico, com a capacidade máxima de 100 camas e a categoria mínima de três estrelas, não sendo admissível a instalação de apartamentos turísticos ou de edifícios autónomos de caráter unifamiliar;
 
 c) Uma praia fluvial do tipo rural com uma capacidade máxima de 120 pessoas;
 
@@ -19,3 +19,5 @@ f) Um percurso de interesse paisagístico, permitindo percorrer a margem de albu
 g) Uma estrutura de atracagem para um máximo de 20 embarcações, situada num ponto de fácil acesso e afastada da zona balnear;
 
 h) Integração paisagística entre os diversos usos.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 80/2012](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/80-2012-175802), publicado em 2012-10-01.
