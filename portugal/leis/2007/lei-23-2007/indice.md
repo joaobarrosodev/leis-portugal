@@ -68,7 +68,7 @@
 
 [Artigo 26.º — Salvo-conduto](artigo-0026.md)
 
-[Artigo 27.º — Documento de viagem para expulsão de cidadãos nacionais de Estados terceiros](artigo-0027.md)
+[Artigo 27.º — Documento de viagem para afastamento ou expulsão de cidadãos nacionais de Estados terceiros](artigo-0027.md)
 
 ##### Subsecção II — Documentos de viagem emitidos por autoridades estrangeiras
 
@@ -118,6 +118,24 @@
 
 #### Secção I — Vistos concedidos no estrangeiro
 
+[Artigo 45.º — Tipos de vistos concedidos no estrangeiro](artigo-0045.md)
+
+[Artigo 46.º — Validade territorial dos vistos](artigo-0046.md)
+
+[Artigo 47.º — Visto individual](artigo-0047.md)
+
+[Artigo 48.º — Competência para a concessão de vistos](artigo-0048.md)
+
+[Artigo 49.º — Visto de escala aeroportuária](artigo-0049.md)
+
+[Artigo 50.º — Visto de trânsito](artigo-0050.md)
+
+[Artigo 51.º — Visto de curta duração](artigo-0051.md)
+
+[Artigo 52.º — Condições gerais de concessão de vistos de residência, de estada temporária e de curta duração](artigo-0052.md)
+
+[Artigo 53.º — Formalidades prévias à concessão de vistos](artigo-0053.md)
+
 ##### Subsecção I — Visto de estada temporária
 
 [Artigo 54.º — Visto de estada temporária](artigo-0054.md)
@@ -138,6 +156,8 @@
 
 [Artigo 61.º — Visto de residência para actividade de investigação ou altamente qualificada](artigo-0061.md)
 
+[Artigo 61.º-A — Visto de residência para atividade altamente qualificada exercida por trabalhador subordinado](artigo-0061-a.md)
+
 [Artigo 62.º — Visto de residência para estudo, intercâmbio de estudantes, estágio profissional ou voluntariado](artigo-0062.md)
 
 [Artigo 63.º — Visto de residência no âmbito da mobilidade dos estudantes do ensino superior](artigo-0063.md)
@@ -150,7 +170,7 @@
 
 [Artigo 66.º — Tipos de vistos](artigo-0066.md)
 
-[Artigo 67.º — Vistos de trânsito e de curta duração](artigo-0067.md)
+[Artigo 67.º — Visto de curta duração](artigo-0067.md)
 
 [Artigo 68.º — Visto especial](artigo-0068.md)
 
@@ -172,6 +192,8 @@
 
 #### Secção I — Disposições gerais
 
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08
+
 [Artigo 74.º — Tipos de autorização de residência](artigo-0074.md)
 
 [Artigo 75.º — Autorização de residência temporária](artigo-0075.md)
@@ -184,7 +206,7 @@
 
 [Artigo 79.º — Renovação de autorização de residência em casos especiais](artigo-0079.md)
 
-[Artigo 80.º — Concessão de autorização de residência permanente](artigo-0080.md)
+[Artigo 80.º — Concessão e renovação de autorização de residência permanente](artigo-0080.md)
 
 [Artigo 81.º — Pedido de autorização de residência](artigo-0081-a.md)
 
@@ -200,13 +222,29 @@
 
 [Artigo 87.º — Estrangeiros dispensados de autorização de residência](artigo-0087.md)
 
-#### Secção II — Autorização de residência para exercício de actividade profissional
+#### Secção II — Autorização de residência
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08
+
+##### Subsecção I — Autorização de residência para exercício de atividade profissional
+
+> Aditado pelo/a Artigo 6.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08
 
 [Artigo 88.º — Autorização de residência para exercício de actividade profissional subordinada](artigo-0088.md)
 
 [Artigo 89.º — Autorização de residência para exercício de actividade profissional independente](artigo-0089.md)
 
 [Artigo 90.º — Autorização de residência para actividade de investigação ou altamente qualificada](artigo-0090.md)
+
+##### Subsecção II — Autorização de residência para atividade de investimento
+
+> Aditado pelo/a Artigo 6.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08
+
+[Artigo 90.º-A — Autorização de residência para atividade de investimento](artigo-0090-a.md)
+
+##### Subsecção III — Autorização de residência para estudo, estágio profissional não remunerado ou voluntariado
+
+> Aditado pelo/a Artigo 6.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08
 
 [Artigo 91.º — Autorização de residência emitida a estudantes do ensino superior](artigo-0091.md)
 
@@ -221,6 +259,10 @@
 [Artigo 96.º — Garantias processuais e transparência](artigo-0096.md)
 
 [Artigo 97.º — Exercício de actividade profissional subordinada](artigo-0097.md)
+
+##### Subsecção IV — Autorização de residência para reagrupamento familiar
+
+> Aditado pelo/a Artigo 6.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08
 
 [Artigo 98.º — Direito ao reagrupamento familiar](artigo-0098.md)
 
@@ -244,6 +286,10 @@
 
 [Artigo 108.º — Cancelamento da autorização de residência](artigo-0108.md)
 
+##### Subsecção V — Autorização de residência a vítimas de tráfico de pessoas ou de ação de auxílio à imigração ilegal
+
+> Aditado pelo/a Artigo 6.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08
+
 [Artigo 109.º — Autorização de residência](artigo-0109.md)
 
 [Artigo 110.º — Informação às vítimas](artigo-0110.md)
@@ -258,6 +304,10 @@
 
 [Artigo 115.º — Cancelamento da autorização de residência](artigo-0115.md)
 
+##### Subsecção VI — Autorização de residência a titulares do estatuto de residente de longa duração em outro Estado membro da União Europeia
+
+> Aditado pelo/a Artigo 6.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08
+
 [Artigo 116.º — Direito de residência do titular do estatuto de residente de longa duração em outro Estado membro da União Europeia](artigo-0116.md)
 
 [Artigo 117.º — Pedido de autorização de residência](artigo-0117.md)
@@ -269,6 +319,36 @@
 [Artigo 120.º — Cancelamento e não renovação de autorização de residência](artigo-0120.md)
 
 [Artigo 121.º — Garantias processuais](artigo-0121.md)
+
+##### Subsecção VII — Autorização de residência 'cartão azul UE'
+
+> Aditado pelo/a Artigo 6.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08
+
+[Artigo 121.º-A — Beneficiários do 'cartão azul UE'](artigo-0121-a.md)
+
+[Artigo 121.º-B — Condições para a concessão de 'cartão azul UE'](artigo-0121-b.md)
+
+[Artigo 121.º-C — Competência](artigo-0121-c.md)
+
+[Artigo 121.º-D — Procedimento](artigo-0121-d.md)
+
+[Artigo 121.º-E — Validade, renovação e emissão de 'cartão azul UE'](artigo-0121-e.md)
+
+[Artigo 121.º-F — Cancelamento ou indeferimento de renovação do 'cartão azul UE'](artigo-0121-f.md)
+
+[Artigo 121.º-G — Acesso ao mercado de trabalho](artigo-0121-g.md)
+
+[Artigo 121.º-H — Igualdade de tratamento](artigo-0121-h.md)
+
+[Artigo 121.º-I — Estatuto de residente de longa duração para titulares de 'cartão azul UE'](artigo-0121-i.md)
+
+[Artigo 121.º-J — Autorização de residência de longa duração](artigo-0121-j.md)
+
+[Artigo 121.º-K — Autorização de residência para titulares de 'cartão azul UE' noutro Estado membro](artigo-0121-k.md)
+
+##### Subsecção VIII — Autorização de residência em situações especiais
+
+> Aditado pelo/a Artigo 6.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08
 
 [Artigo 122.º — Autorização de residência com dispensa de visto de residência](artigo-0122.md)
 
@@ -288,7 +368,7 @@
 
 [Artigo 129.º — Procedimento de aquisição do estatuto de residente de longa duração](artigo-0129.md)
 
-[Artigo 130.º — Título CE de residência de longa duração](artigo-0130.md)
+[Artigo 130.º — Título UE de residência de longa duração](artigo-0130.md)
 
 [Artigo 131.º — Perda do estatuto](artigo-0131.md)
 
@@ -300,19 +380,19 @@
 
 #### Secção I — Disposições gerais
 
-[Artigo 134.º — Fundamentos da expulsão](artigo-0134.md)
+[Artigo 134.º — Fundamentos da decisão de afastamento coercivo ou de expulsão](artigo-0134.md)
 
-[Artigo 135.º — Limites à expulsão](artigo-0135.md)
+[Artigo 135.º — Limites à decisão de afastamento coercivo ou de expulsão](artigo-0135.md)
 
 [Artigo 136.º — Protecção do residente de longa duração em Portugal](artigo-0136.md)
 
-[Artigo 137.º — Expulsão de residentes de longa duração num Estado membro da União Europeia](artigo-0137.md)
+[Artigo 137.º — Afastamento coercivo de residentes de longa duração num Estado membro da União Europeia](artigo-0137.md)
 
 [Artigo 138.º — Abandono voluntário do território nacional](artigo-0138.md)
 
 [Artigo 139.º — Apoio ao regresso voluntário](artigo-0139.md)
 
-[Artigo 140.º — Entidade competente para a expulsão](artigo-0140.md)
+[Artigo 140.º — Entidades competentes](artigo-0140.md)
 
 [Artigo 141.º — Competência processual](artigo-0141.md)
 
@@ -322,17 +402,21 @@
 
 [Artigo 144.º — Prazo de interdição de entrada](artigo-0144.md)
 
-#### Secção II — Expulsão determinada por autoridade administrativa
+#### Secção II — Afastamento coercivo determinado por autoridade administrativa
 
-[Artigo 145.º — Expulsão administrativa](artigo-0145.md)
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08
 
-[Artigo 146.º — Detenção de cidadão estrangeiro em situação ilegal](artigo-0146.md)
+[Artigo 145.º — Afastamento coercivo](artigo-0145.md)
+
+[Artigo 146.º — Trâmites da decisão de afastamento coercivo](artigo-0146.md)
+
+[Artigo 146.º-A — Condições de detenção](artigo-0146-a.md)
 
 [Artigo 147.º — Condução à fronteira](artigo-0147.md)
 
 [Artigo 148.º — Processo](artigo-0148.md)
 
-[Artigo 149.º — Decisão de expulsão](artigo-0149.md)
+[Artigo 149.º — Decisão de afastamento coercivo](artigo-0149.md)
 
 [Artigo 150.º — Impugnação judicial](artigo-0150.md)
 
@@ -358,15 +442,17 @@
 
 [Artigo 158.º — Recurso](artigo-0158.md)
 
-#### Secção IV — Execução da decisão de expulsão
+#### Secção IV — Execução das decisões de afastamento coercivo e de expulsão judicial
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08
 
 [Artigo 159.º — Competência para a execução da decisão](artigo-0159.md)
 
 [Artigo 160.º — Cumprimento da decisão](artigo-0160.md)
 
-[Artigo 161.º — Desobediência à decisão de expulsão](artigo-0161.md)
+[Artigo 161.º — Desobediência à decisão](artigo-0161.md)
 
-[Artigo 162.º — Comunicação da expulsão](artigo-0162.md)
+[Artigo 162.º — Comunicação da decisão](artigo-0162.md)
 
 #### Secção V — Readmissão
 
@@ -410,6 +496,8 @@
 
 [Artigo 180.º — Escolta](artigo-0180.md)
 
+[Artigo 180.º-A — Implementação de decisões de afastamento](artigo-0180-a.md)
+
 ### Capítulo IX — Disposições penais
 
 [Artigo 181.º — Entrada, permanência e trânsito ilegais](artigo-0181.md)
@@ -422,7 +510,9 @@
 
 [Artigo 185.º — Angariação de mão-de-obra ilegal](artigo-0185.md)
 
-[Artigo 186.º — Casamento de conveniência](artigo-0186.md)
+[Artigo 185.º-A — Utilização da atividade de cidadão estrangeiro em situação ilegal](artigo-0185-a.md)
+
+[Artigo 186.º — Casamento ou união de conveniência](artigo-0186.md)
 
 [Artigo 187.º — Violação da medida de interdição de entrada](artigo-0187.md)
 
@@ -442,13 +532,19 @@
 
 [Artigo 194.º — Transporte de pessoa com entrada não autorizada no País](artigo-0194.md)
 
-[Artigo 195.º — Falta de visto de escala](artigo-0195.md)
+[Artigo 195.º — Falta de visto de escala aeroportuário](artigo-0195.md)
 
 [Artigo 196.º — Incumprimento da obrigação de comunicação de dados](artigo-0196.md)
 
 [Artigo 197.º — Falta de declaração de entrada](artigo-0197.md)
 
 [Artigo 198.º — Exercício de actividade profissional não autorizado](artigo-0198.md)
+
+[Artigo 198.º-A — Utilização da atividade de cidadão estrangeiro em situação ilegal](artigo-0198-a.md)
+
+[Artigo 198.º-B — Apoio ao cidadão nacional de país terceiro cuja atividade foi utilizada ilegalmente](artigo-0198-b.md)
+
+[Artigo 198.º-C — Inspeções](artigo-0198-c.md)
 
 [Artigo 199.º — Falta de apresentação de documento de viagem](artigo-0199.md)
 
@@ -497,3 +593,5 @@
 [Artigo 219.º — Regiões Autónomas](artigo-0219.md)
 
 [Artigo 220.º — Entrada em vigor](artigo-0220.md)
+
+[Assinatura](assinatura.md)
