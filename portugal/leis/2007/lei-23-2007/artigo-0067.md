@@ -1,6 +1,6 @@
-###### Artigo 67.º — Vistos de trânsito e de curta duração
+###### Artigo 67.º — Visto de curta duração
 
-1 - Nos postos de fronteira sujeitos a controlo podem ser concedidos, a título excepcional, vistos de trânsito ou de curta duração ao cidadão estrangeiro que, por razões imprevistas, não tenha podido solicitar um visto à autoridade competente, desde que o interessado:
+1 - Nos postos de fronteira sujeitos a controlo pode ser concedido, a título excecional, visto de curta duração ao cidadão estrangeiro que, por razões imprevistas, não tenha podido solicitar um visto à autoridade competente, desde que o interessado:
 
 a) Seja titular de documento de viagem válido que permita a passagem da fronteira;
 
@@ -12,6 +12,8 @@ d) Não constitua uma ameaça para a ordem pública, para a segurança nacional 
 
 e) Tenha garantida a viagem para o país de origem ou para o país de destino, bem como a respectiva admissão.
 
-2 - Os vistos de trânsito e de curta duração emitidos ao abrigo do número anterior só podem ser concedidos para uma entrada e a sua validade não deve ultrapassar 5 ou 15 dias, respectivamente.
+2 - O visto de curta duração emitido ao abrigo do número anterior só pode ser concedido para uma entrada e a sua validade não deve ultrapassar 15 dias.
 
 3 - Os vistos a que se refere o presente artigo podem ser válidos para um ou mais Estados Partes na Convenção de Aplicação.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

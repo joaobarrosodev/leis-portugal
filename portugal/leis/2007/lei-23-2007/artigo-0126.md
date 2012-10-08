@@ -2,7 +2,7 @@
 
 1 - O estatuto de residente de longa duração é concedido ao nacional de Estado terceiro que:
 
-a) Tenha residência legal e ininterrupta em território nacional durante os cinco anos imediatamente anteriores à apresentação do requerimento;
+a) Tenha residência legal e ininterrupta em território nacional durante os cinco anos imediatamente anteriores à apresentação do requerimento ou, caso se trate beneficiário de proteção internacional, desde a data da apresentação do pedido do qual resultou a concessão da proteção internacional;
 
 b) Disponha de recursos estáveis e regulares que sejam suficientes para a sua própria subsistência e para a dos seus familiares, sem recorrer ao subsistema de solidariedade;
 
@@ -23,3 +23,5 @@ e) Demonstre fluência no Português básico.
 6 - Para efeitos da aplicação da alínea b) do n.º 1, os recursos são avaliados por referência à sua natureza e regularidade, tendo em consideração o nível do salário mínimo e das pensões antes do pedido de aquisição do estatuto de residente de longa duração.
 
 7 - Os períodos de permanência ininterrupta em território nacional ao abrigo de um visto de trabalho ou de uma autorização de permanência, emitidos nos termos da legislação anterior, relevam para o cálculo do prazo previsto na alínea a) do n.º 1.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

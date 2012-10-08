@@ -1,6 +1,6 @@
 ###### Artigo 8.º — Acesso à zona internacional dos portos e aeroportos
 
-1 - O acesso à zona internacional dos portos e aeroportos, em escala ou transferência de ligações internacionais, por parte de cidadãos estrangeiros sujeitos à obrigação de visto de escala nos termos da presente lei, fica condicionado à titularidade do mesmo.
+1 - O acesso à zona internacional dos aeroportos, em escala ou em transferência de ligações internacionais, por parte de cidadãos estrangeiros sujeitos à obrigação de visto de escala, nos termos da presente lei, fica condicionada à titularidade do mesmo.
 
 2 - A zona internacional do porto é de acesso restrito e condicionado à autorização do SEF.
 
@@ -11,3 +11,7 @@
 5 - Nos postos da fronteira marítima podem ser concedidas licenças para vir a terra a tripulantes de embarcações e a passageiros de navios, durante o período em que os mesmos permaneçam no porto.
 
 6 - A licença permite ao beneficiário a circulação na área contígua ao porto e é concedida pelo SEF mediante requerimento dos agentes de navegação acompanhado de termo de responsabilidade.
+
+7 - Podem ser concedidos vistos de curta duração nos postos de fronteira marítima, nos termos previstos na presente lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

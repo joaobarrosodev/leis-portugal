@@ -29,3 +29,7 @@ j) Ausência de indicação no Sistema Integrado de Informações do SEF para ef
 4 - Pode ser exigida aos requerentes de autorização de residência a sujeição a exame médico, a fim de que seja atestado que não sofrem de nenhuma das doenças mencionadas no número anterior, bem como às medidas médicas adequadas.
 
 5 - Os exames médicos e as medidas a que se refere o número anterior não devem ter carácter sistemático.
+
+6 - Sempre que o requerente seja objeto de interdição de entrada emitida por um Estado parte ou Estado associado na Convenção de Aplicação do Acordo de Schengen, este deve ser previamente consultado devendo os seus interesses ser tidos em consideração, em conformidade com o artigo 25.º daquela Convenção.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

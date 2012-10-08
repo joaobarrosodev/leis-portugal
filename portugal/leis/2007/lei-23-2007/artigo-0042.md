@@ -4,7 +4,7 @@
 
 2 - As informações referidas no número anterior incluem:
 
-a) O número e o tipo do documento de viagem utilizado;
+a) O número, o tipo, a data de emissão e a validade do documento de viagem utilizado;
 
 b) A nacionalidade;
 
@@ -25,3 +25,5 @@ i) O ponto inicial de embarque.
 3 - A transmissão dos dados referidos no presente artigo não dispensa as transportadoras das obrigações e responsabilidades previstas no artigo anterior.
 
 4 - Os armadores ou os agentes de navegação que os representam, bem como os comandantes das embarcações de pesca que naveguem em águas internacionais, apresentam ao SEF a lista dos tripulantes e passageiros, sem rasuras, emendas ou alterações dos elementos nela registados, e comunicam a presença de clandestinos a bordo, quarenta e oito horas antes da chegada e até duas horas antes da saída da embarcação de um porto nacional.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

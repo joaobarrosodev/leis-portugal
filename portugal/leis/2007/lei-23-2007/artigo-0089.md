@@ -15,3 +15,5 @@ e) Quando exigível, apresentem declaração da ordem profissional respectiva de
 2 - Excepcionalmente, mediante proposta do director-geral do SEF ou por iniciativa do Ministro da Administração Interna, pode ser dispensado o requisito previsto na alínea a) do n.º 1 do artigo 77.º, desde que se verifique a entrada e a permanência legais em território nacional.
 
 3 - O titular de uma autorização de residência para exercício de uma actividade profissional independente pode exercer uma actividade profissional subordinada, sendo aplicável, com as necessárias adaptações, o disposto no artigo anterior, mediante substituição do título de residência.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291)

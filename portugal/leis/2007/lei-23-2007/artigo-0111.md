@@ -7,3 +7,5 @@
 3 - Durante o prazo de reflexão, o interessado tem direito ao tratamento previsto no artigo 112.º, não podendo contra ele ser executada qualquer medida de afastamento.
 
 4 - O prazo de reflexão não confere ao interessado direito de residência ao abrigo do disposto na presente secção.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

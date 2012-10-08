@@ -1,5 +1,7 @@
 ###### Artigo 207.º — Competência para aplicação das coimas
 
-1 - A aplicação das coimas e das sanções acessórias previstas no presente capítulo é da competência do director-geral do SEF, que a pode delegar, sem prejuízo das competências específicas atribuídas a outras entidades relativamente ao disposto no n.º 7 do artigo 198.º
+1 - A aplicação das coimas e das sanções acessórias previstas no presente capítulo é da competência do diretor nacional do SEF, que a pode delegar, sem prejuízo das competências específicas atribuídas a outras entidades relativamente ao disposto no n.º 9 do artigo 198.º-A.
 
-2 - O SEF organiza um registo individual para os efeitos do presente artigo.
+2 - Para os efeitos previstos no número anterior, o SEF organiza um registo individual, sem prejuízo das normas legais aplicáveis em matéria de proteção de dados pessoais.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

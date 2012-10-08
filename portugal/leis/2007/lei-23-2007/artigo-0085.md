@@ -2,7 +2,7 @@
 
 1 - A autorização de residência é cancelada sempre que:
 
-a) O seu titular tenha sido objecto de uma decisão de expulsão do território nacional; ou
+a) O seu titular tenha sido objeto de uma decisão de afastamento coercivo ou de uma decisão de expulsão judicial do território nacional; ou
 
 b) A autorização de residência tenha sido concedida com base em declarações falsas ou enganosas, documentos falsos ou falsificados, ou através da utilização de meios fraudulentos; ou
 
@@ -25,3 +25,5 @@ b) Sendo titular de uma autorização de residência permanente, 24 meses seguid
 6 - É competente para o cancelamento o Ministro da Administração Interna, com a faculdade de delegação no director-geral do SEF.
 
 7 - A decisão de cancelamento é susceptível de impugnação judicial, com efeito meramente devolutivo, perante os tribunais administrativos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

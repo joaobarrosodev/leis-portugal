@@ -4,8 +4,10 @@
 
 2 - O Estado pode suportar igualmente as despesas necessárias ao abandono voluntário do País:
 
-a) Dos membros do agregado familiar do expulsando quando dele dependam e desde que este não possa suportar os referidos encargos;
+a) Dos membros do agregado familiar do cidadão estrangeiro objeto da decisão de afastamento coercivo ou de expulsão judicial quando dele dependam e desde que estes não possam suportar os respetivos encargos;
 
 b) Dos cidadãos estrangeiros em situação de carência de meios de subsistência, desde que não seja possível obter o necessário apoio das representações diplomáticas dos seus países.
 
 3 - Para satisfação dos encargos resultantes da aplicação desta lei é inscrita no orçamento do SEF a necessária dotação.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

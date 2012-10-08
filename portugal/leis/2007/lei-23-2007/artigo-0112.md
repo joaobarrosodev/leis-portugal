@@ -6,4 +6,6 @@
 
 3 - É igualmente garantida a segurança e protecção da pessoa referida no n.º 1.
 
-4 - Sempre que necessário, é prestada à pessoa referida no n.º 1 assistência de tradução e interpretação, bem como assistência jurídica, nos termos da lei.
+4 - Sempre que necessário, é prestada à pessoa referida no n.º 1 assistência de tradução e interpretação, bem como proteção jurídica nos termos da Lei n.º 34/2004, de 29 de julho, não sendo aplicável o disposto no n.º 2 do seu artigo 7.º
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

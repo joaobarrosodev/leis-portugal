@@ -12,34 +12,40 @@ d) Maiores, nascidos em território nacional, que daqui não se tenham ausentado
 
 e) Menores, obrigatoriamente sujeitos a tutela nos termos do Código Civil;
 
-f) Que tenham deixado de beneficiar do direito de asilo em Portugal em virtude de terem cessado as razões com base nas quais obtiveram a referida protecção;
+f) Que tenham deixado de beneficiar do direito de asilo em Portugal em virtude de terem cessado as razões com base nas quais obtiveram a referida proteção;
 
 g) Que sofram de uma doença que requeira assistência médica prolongada que obste ao retorno ao país, a fim de evitar risco para a saúde do próprio;
 
-h) Que tenham cumprido serviço militar efectivo nas Forças Armadas Portuguesas;
+h) Que tenham cumprido serviço militar efetivo nas Forças Armadas Portuguesas;
 
 i) Que, tendo perdido a nacionalidade portuguesa, hajam permanecido no território nacional nos últimos 15 anos;
 
 j) Que não se tenham ausentado do território nacional e cujo direito de residência tenha caducado;
 
-l) Que tenham filhos menores residentes em Portugal ou com nacionalidade portuguesa sobre os quais exerçam efectivamente o poder paternal e a quem assegurem o sustento e a educação;
+k) Que tenham filhos menores residentes em Portugal ou com nacionalidade portuguesa sobre os quais exerçam efetivamente as responsabilidades parentais e a quem assegurem o sustento e a educação;
 
-m) Que sejam agentes diplomáticos e consulares ou respectivos cônjuges, ascendentes e descendentes a cargo e tenham estado acreditados em Portugal durante um período não inferior a três anos;
+l) Que sejam agentes diplomáticos e consulares ou respetivos cônjuges, ascendentes e descendentes a cargo e tenham estado acreditados em Portugal durante um período não inferior a três anos;
 
-n) Que sejam ou tenham sido vítimas de infracção penal ou contra-ordenacional grave ou muito grave referente à relação de trabalho e que se traduza em condições de desprotecção social, de exploração salarial e de horário, de que existam indícios comprovados pela Inspecção-Geral do Trabalho, desde que tenham denunciado a infracção às entidades competentes e com elas colaborem;
+m) Que sejam, ou tenham sido, vítimas de infração penal ou contraordenacional grave ou muito grave referente à relação de trabalho, nos termos do n.º 2 do presente artigo, de que existam indícios comprovados pelo serviço com competência inspetiva do ministério responsável pela área do emprego, desde que tenham denunciado a infração às entidades competentes e com elas colaborem;
 
-o) Que tenham beneficiado de autorização de residência concedida ao abrigo do artigo 109.º;
+n) Que tenham beneficiado de autorização de residência concedida ao abrigo do artigo 109.º;
 
-p) Que, tendo beneficiado de autorização de residência para estudo, concedida ao abrigo dos artigos 91.º ou 92.º, e concluído os seus estudos, pretendam exercer em território nacional uma actividade profissional, subordinada ou independente, salvo quando aquela tenha sido emitida no âmbito de acordos de cooperação e não existam motivos ponderosos de interesse nacional que o justifiquem;
+o) Que, tendo beneficiado de autorização de residência para estudo, concedida ao abrigo dos artigos 91.º ou 92.º, e concluído os seus estudos, pretendam exercer em território nacional uma atividade profissional, subordinada ou independente, salvo quando aquela tenha sido emitida no âmbito de acordos de cooperação e não existam motivos ponderosos de interesse nacional que o justifiquem;
 
-q) Que, tendo beneficiado de visto de estada temporária para actividade de investigação ou altamente qualificada, pretendam exercer em território nacional uma actividade de investigação, uma actividade docente num estabelecimento de ensino superior ou altamente qualificada, subordinada ou independente.
+p) Que, tendo beneficiado de visto de estada temporária para atividade de investigação ou altamente qualificada, pretendam exercer em território nacional uma atividade de investigação, uma atividade docente num estabelecimento de ensino superior ou altamente qualificada, subordinada ou independente:
 
-2 - Nos casos previstos nas alíneas o), p) e q) do número anterior é aplicável, com a devida adaptação, o disposto nos artigos 88.º, 89.º ou 90.º, consoante os casos.
+q) Que façam prova da atividade de investimento, nos termos a que se refere a alínea d) do artigo 3.º
 
-3 - É igualmente concedida autorização de residência com dispensa de visto aos ascendentes em 1.º grau dos cidadãos estrangeiros abrangidos pela alínea b) do n.º 1, que sobre eles exerçam efectivamente o poder paternal, podendo os pedidos ser efectuados em simultâneo.
+2 - Para efeitos do disposto na alínea m) do número anterior, apenas são consideradas as infrações que se traduzam em condições de desproteção social, de exploração salarial ou de horário, em condições de trabalho particularmente abusivas ou no caso de utilização da atividade de menores em situação ilegal.
 
-4 - Sempre que o menor, sem razão atendível, deixe de frequentar a educação pré-escolar ou o ensino básico é cancelada ou não renovada a autorização de residência temporária concedida ao abrigo da alínea b) do n.º 1 e do n.º 3.
+3 - Nas situações previstas nas alíneas n), o) e p) do n.º 1 é aplicável, com a devida adaptação, o disposto nos artigos 88.º, 89.º ou 90.º, consoante os casos.
 
-5 - Sempre que o menor, sem razão atendível, deixe de frequentar o ensino secundário ou profissional pode ser cancelada ou não renovada a autorização de residência temporária concedida ao abrigo da alínea b) do n.º 1 e do n.º 3.
+4 - É igualmente concedida autorização de residência com dispensa de visto aos ascendentes em 1.º grau dos cidadãos estrangeiros abrangidos pela alínea b) do n.º 1, que sobre eles exerçam efetivamente as responsabilidades parentais, podendo os pedidos ser efetuados em simultâneo.
 
-6 - Os titulares de autorização de residência concedida com dispensa de visto ao abrigo dos números anteriores gozam dos direitos previstos no artigo 83.º
+5 - Sempre que o menor, sem razão atendível, deixe de frequentar a educação pré-escolar ou o ensino básico é cancelada ou não renovada a autorização de residência temporária concedida ao abrigo da alínea b) do n.º 1 e do n.º 4.
+
+6 - Sempre que o menor, sem razão atendível, deixe de frequentar o ensino secundário ou profissional pode ser cancelada ou não renovada a autorização de residência temporária concedida ao abrigo da alínea b) do n.º 1 e do n.º 4.
+
+7 - Os titulares de autorização de residência concedida com dispensa de visto ao abrigo dos números anteriores gozam dos direitos previstos no artigo 83.º
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

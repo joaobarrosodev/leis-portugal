@@ -6,7 +6,7 @@
 
 3 - No contingente global previsto no número anterior são considerados contingentes para cada uma das Regiões Autónomas, de acordo com as respectivas necessidades e especificidades regionais.
 
-4 - O Instituto do Emprego e da Formação Profissional bem como os respectivos departamentos de cada Região Autónoma mantêm um sistema de informação permanentemente actualizado e acessível ao público através da Internet das ofertas de emprego abrangidas pelo n.º 1 e divulgam-nas, por iniciativa própria ou a pedido das entidades empregadoras ou das associações com assento no Conselho Consultivo, junto das embaixadas e postos consulares de carreira portugueses.
+4 - O Instituto do Emprego e da Formação Profissional, I. P., bem como os respetivos departamentos de cada região autónoma, mantêm um sistema de informação permanentemente atualizado e acessível ao público, através da Internet, das ofertas de emprego abrangidas pelo n.º 1, divulgando-as por iniciativa própria ou a pedido das entidades empregadoras ou das associações de imigrantes reconhecidas como representativas das comunidades imigrantes pelo ACIDI, I. P., nos termos da lei.
 
 5 - Até ao limite do contingente fixado nos termos do n.º 2 e para as ofertas de emprego não preenchidas pelos trabalhadores referidos no n.º 1 pode ser emitido visto de residência para exercício de actividade profissional subordinada aos nacionais de Estados terceiros que preencham as condições estabelecidas no artigo 52.º e que:
 
@@ -22,4 +22,4 @@ b) Possuam habilitações, competências ou qualificações reconhecidas e adequ
 
 9 - Para efeitos do número anterior, a concessão de vistos ao abrigo da presente disposição é comunicada no prazo máximo de cinco dias ao Instituto do Emprego e da Formação Profissional.
 
-> Nota: [Artigo 154.º, Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662) suspende, em 2022, a fixação do contingente global para efeitos de concessão de visto de autorização de residência para exercício de atividade profissional subordinada previsto no presente artigo, aplicando-se as condições previstas no seu n.º 5 à emissão desses vistos.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

@@ -2,7 +2,7 @@
 
 1 - São indicados para efeitos de não admissão no Sistema Integrado de Informações do SEF os cidadãos estrangeiros:
 
-a) Que tenham sido expulsos do País;
+a) Que tenham sido objeto de uma decisão de afastamento coercivo ou de expulsão judicial do país;
 
 b) Que tenham sido reenviados para outro país ao abrigo de um acordo de readmissão;
 
@@ -23,3 +23,5 @@ e) Que tenham sido conduzidos à fronteira, nos termos do artigo 147.º
 6 - A indicação de um cidadão estrangeiro no Sistema de Informação Schengen depende de decisão proferida pelas entidades competentes de um Estado Parte na Convenção de Aplicação.
 
 7 - É da competência do director-geral do SEF a indicação de um cidadão estrangeiro no Sistema de Informação Schengen ou no Sistema Integrado de Informações do SEF para efeitos de não admissão.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

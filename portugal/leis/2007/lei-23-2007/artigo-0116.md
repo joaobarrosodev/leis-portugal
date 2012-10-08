@@ -31,3 +31,5 @@ b) Alojamento.
 7 - À concessão de autorização de residência aos nacionais de Estados terceiros abrangidos pela alínea b) do n.º 1 é aplicável o disposto no n.º 1 do artigo 89.º
 
 8 - A concessão de autorização de residência aos nacionais de Estados terceiros abrangidos pela alínea c) do n.º 1 depende da apresentação pela pessoa interessada de uma matrícula num estabelecimento de ensino superior, oficialmente reconhecido, ou de admissão em estabelecimento ou empresa que ministre formação profissional, oficialmente reconhecida.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

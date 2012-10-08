@@ -7,3 +7,5 @@
 3 - Os menores vítimas de tráfico de pessoas ou de acção de auxílio à imigração ilegal têm acesso ao sistema educativo nas mesmas condições que os cidadãos nacionais.
 
 4 - São feitas todas as diligências para estabelecer a identidade e nacionalidade do menor não acompanhado, tal como definido no n.º 5 do artigo 99.º, bem como para localizar o mais rapidamente possível a sua família e para garantir a sua representação legal, incluindo, se necessário, no âmbito do processo penal, nos termos da lei.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

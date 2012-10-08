@@ -14,4 +14,6 @@ d) Os vistos e autorizações de residência concedidos a cidadãos estrangeiros
 
 e) Os vistos especiais.
 
-3 - Beneficiam de isenção ou redução de taxas os nacionais de países com os quais Portugal tem convenções internacionais nesse sentido ou cuja lei interna assegure idêntico tratamento aos cidadãos portugueses.
+3 - Beneficiam de isenção ou redução de taxas os nacionais de países terceiros quando nesses países seja assegurado idêntico tratamento aos cidadãos portugueses.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

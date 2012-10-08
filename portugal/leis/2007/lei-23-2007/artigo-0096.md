@@ -7,3 +7,5 @@
 3 - A decisão de indeferimento de autorização de residência é notificada ao requerente, com indicação dos seus fundamentos, dela devendo constar o direito de impugnação judicial e o respectivo prazo.
 
 4 - A decisão de indeferimento ou de cancelamento de autorização de residência nos termos da presente secção é susceptível de impugnação judicial, com efeito devolutivo, perante os tribunais administrativos.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

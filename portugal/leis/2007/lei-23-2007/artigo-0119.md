@@ -9,3 +9,5 @@
 4 - Pode igualmente ser indeferido o pedido de autorização de residência dos residentes de longa duração ou do seu familiar quando a pessoa em causa representar uma ameaça para a saúde pública, nos termos definidos no n.º 3 do artigo 77.º
 
 5 - Às situações do número anterior é aplicável o disposto nos n.os 4 e 5 do artigo 77.º
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

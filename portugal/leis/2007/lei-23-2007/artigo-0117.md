@@ -15,3 +15,5 @@
 7 - A falta de decisão no prazo de seis meses equivale a deferimento do pedido de autorização de residência.
 
 8 - A concessão de autorização de residência ao residente de longa duração bem como aos membros da sua família é comunicada pelo SEF às autoridades competentes do Estado membro que concedeu o estatuto de residente de longa duração.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

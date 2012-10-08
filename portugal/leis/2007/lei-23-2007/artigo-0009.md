@@ -22,4 +22,6 @@ f) Sejam nacionais de Estados com os quais Portugal tenha convenções internaci
 
 5 - Podem igualmente entrar no País, ou sair dele, com passaporte caducado, os nacionais de Estados com os quais Portugal tenha convenções internacionais nesse sentido.
 
-6 - Podem ainda sair do território português os cidadãos estrangeiros habilitados com salvo-conduto ou com documento de viagem para expulsão de cidadão nacional de Estado terceiro.
+6 - Podem ainda sair do território português os cidadãos estrangeiros habilitados com salvo-conduto ou com documento de viagem para afastamento coercivo ou expulsão judicial de cidadão nacional de Estado terceiro.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

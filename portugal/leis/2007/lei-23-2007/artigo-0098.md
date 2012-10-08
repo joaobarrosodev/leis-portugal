@@ -5,3 +5,5 @@
 2 - Nas circunstâncias referidas no número anterior é igualmente reconhecido o direito ao reagrupamento familiar com os membros da família que tenham entrado legalmente em território nacional e que dependam ou coabitem com o titular de uma autorização de residência válida.
 
 3 - O refugiado, reconhecido nos termos da lei que regula o asilo, tem direito ao reagrupamento familiar com os membros da sua família que se encontrem no território nacional ou fora dele, sem prejuízo das disposições legais que reconheçam o estatuto de refugiado aos familiares.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

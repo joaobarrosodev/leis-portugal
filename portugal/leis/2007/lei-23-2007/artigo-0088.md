@@ -13,3 +13,7 @@ c) Esteja inscrito e tenha a sua situação regularizada perante a segurança so
 3 - A concessão de autorização de residência nos termos dos números anteriores é comunicada pelo SEF, por via electrónica, ao Instituto do Emprego e da Formação Profissional e nas Regiões Autónomas aos correspondentes serviços regionais, para efeitos de execução do contingente definido nos termos do artigo 59.º
 
 4 - A concessão de autorização de residência nos termos dos números anteriores é comunicada pelo SEF, por via electrónica, à Inspecção-Geral do Trabalho ou, nas Regiões Autónomas, à respectiva secretaria regional, de modo que estas entidades possam fiscalizar o cumprimento de todas as obrigações legais da entidade patronal para com o titular da autorização de residência, bem como à administração fiscal e aos serviços competentes da segurança social.
+
+5 - O titular de uma autorização de residência para exercício de uma atividade profissional subordinada pode exercer uma atividade profissional independente, mediante substituição do título de residência, sendo aplicável, com as necessárias adaptações, o disposto no artigo seguinte.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

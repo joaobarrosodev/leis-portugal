@@ -7,3 +7,5 @@
 3 - Corresponde a deferimento tácito do pedido a ausência de decisão no prazo de seis meses.
 
 4 - Em caso de deferimento tácito, o SEF certifica-o, a pedido do interessado, comunicando-o, no prazo de quarenta e oito horas, à Direcção-Geral dos Assuntos Consulares e Comunidades Portuguesas, para efeitos de emissão do visto de residência nos termos do artigo 64.º
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

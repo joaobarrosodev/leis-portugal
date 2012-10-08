@@ -6,6 +6,12 @@
 
 3 - Sem prejuízo do disposto no número anterior, a pena acessória de expulsão só pode ser aplicada ao cidadão estrangeiro com residência permanente quando a sua conduta constitua uma ameaça suficientemente grave para a ordem pública ou segurança nacional.
 
-4 - Sendo decretada a pena acessória de expulsão, o juiz de execução de penas ordena a sua execução logo que estejam cumpridos dois terços da pena de prisão.
+4 - Sendo decretada a pena acessória de expulsão, o juiz de execução de penas ordena a sua execução logo que cumpridos:
 
-5 - O juiz de execução das penas pode decidir a antecipação da execução da pena acessória de expulsão, em substituição da concessão de liberdade condicional, logo que julgue preenchidos os pressupostos desta e desde que esteja cumprida metade da pena de prisão.
+a) Metade da pena, nos casos de condenação em pena igual ou inferior a cinco anos de prisão;
+
+b) Dois terços da pena, nos casos de condenação em pena superior a cinco anos de prisão.
+
+5 - O juiz de execução de penas pode, sob proposta fundamentada do diretor do estabelecimento prisional, e sem oposição do condenado, decidir a antecipação da execução da pena acessória de expulsão logo que cumprido um terço da pena, nos casos de condenação em pena igual ou inferior a cinco anos de prisão e desde que esteja assegurado o cumprimento do remanescente da pena no país de destino.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

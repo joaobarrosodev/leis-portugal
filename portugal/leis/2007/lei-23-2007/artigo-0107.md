@@ -6,6 +6,8 @@
 
 3 - Decorridos dois anos sobre a emissão da primeira autorização de residência a que se referem os números anteriores e na medida em que subsistam os laços familiares ou, independentemente do referido prazo, sempre que o titular do direito ao reagrupamento familiar tenha filhos menores residentes em Portugal, os membros da família têm direito a uma autorização autónoma.
 
-4 - Em casos excepcionais, nomeadamente de separação judicial de pessoas e bens, divórcio, viuvez, morte de ascendente ou descendente, condenação por crime de violência doméstica e quando seja atingida a maioridade, pode ser concedida uma autorização de residência autónoma antes de decorrido o prazo referido no número anterior.
+4 - Em casos excecionais, nomeadamente de separação judicial de pessoas e bens, divórcio, viuvez, morte de ascendente ou descendente, acusação pelo Ministério Público pela prática do crime de violência doméstica e quando seja atingida a maioridade, pode ser concedida uma autorização de residência autónoma antes de decorrido o prazo referido no número anterior.
 
 5 - A primeira autorização de residência concedida ao cônjuge ao abrigo do reagrupamento familiar é autónoma sempre que este esteja casado há mais de cinco anos com o residente.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

@@ -9,3 +9,5 @@
 4 - Em casos excepcionais, se a duração do programa em causa for superior a um ano, a validade da autorização de residência pode corresponder ao período em causa.
 
 5 - A autorização de residência concedida ao abrigo do presente artigo não é renovável.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

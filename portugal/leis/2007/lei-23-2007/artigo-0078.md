@@ -10,7 +10,7 @@ b) Disponham de alojamento;
 
 c) Tenham cumprido as suas obrigações fiscais e perante a segurança social;
 
-d) Não tenham sido condenados em pena ou penas, que, isolada ou cumulativamente, ultrapassem 1 ano de prisão.
+d) Não tenham sido condenados em pena ou penas que, isolada ou cumulativamente, ultrapassem um ano de prisão, ainda que, no caso de condenação por crime doloso previsto na presente lei ou com ele conexo ou por crime de terrorismo, por criminalidade violenta ou por criminalidade especialmente violenta ou altamente organizada, a respetiva execução tenha sido suspensa.
 
 3 - A autorização de residência pode não ser renovada por razões de ordem pública ou de segurança pública.
 
@@ -20,6 +20,8 @@ d) Não tenham sido condenados em pena ou penas, que, isolada ou cumulativamente
 
 6 - No caso de indeferimento do pedido deve ser enviada cópia da decisão, com os respectivos fundamentos, ao ACIDI, I. P., e ao Conselho Consultivo.
 
-7 - O recibo comprovativo do pedido de renovação de autorização de residência vale como título de residência durante um prazo de 60 dias, renovável.
+7 - O recibo do pedido de renovação de autorização de residência produz os mesmos efeitos do título de residência durante um prazo de 60 dias, renovável.
 
 8 - O SEF pode celebrar protocolos com as autarquias locais, bem como com os órgãos e serviços das Regiões Autónomas, com vista a facilitar e simplificar os procedimentos de recepção e encaminhamento de pedidos de renovação de autorização de residência e respectivos títulos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

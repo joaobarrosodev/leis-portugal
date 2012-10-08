@@ -19,3 +19,5 @@ c) Prova de que dispõe de meios de subsistência e está abrangido pelo serviç
 6 - Caso a família não esteja já constituída no Estado membro que lhe concedeu pela primeira vez o estatuto de residente de longa duração, é aplicável o disposto na secção IV do capítulo VI.
 
 7 - Aos membros da família abrangidos pelos números anteriores é concedida uma autorização de residência de validade idêntica à da concedida ao residente de longa duração, sendo aplicável o disposto no n.º 8 do artigo anterior.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

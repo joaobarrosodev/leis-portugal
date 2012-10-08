@@ -2,10 +2,12 @@
 
 1 - Quem favorecer ou facilitar, por qualquer forma, a entrada ou o trânsito ilegais de cidadão estrangeiro em território nacional é punido com pena de prisão até 3 anos.
 
-2 - Quem favorecer ou facilitar, por qualquer forma, a entrada, a permanência ou o trânsito ilegais de cidadão estrangeiro em território nacional, com intenção lucrativa, é punido com pena de prisão de 1 a 4 anos.
+2 - Quem favorecer ou facilitar, por qualquer forma, a entrada, a permanência ou o trânsito ilegais de cidadão estrangeiro em território nacional, com intenção lucrativa, é punido com pena de prisão de um a cinco anos.
 
 3 - Se os factos forem praticados mediante transporte ou manutenção do cidadão estrangeiro em condições desumanas ou degradantes ou pondo em perigo a sua vida ou causando-lhe ofensa grave à integridade física ou a morte, o agente é punido com pena de prisão de 2 a 8 anos.
 
 4 - A tentativa é punível.
 
 5 - As penas aplicáveis às entidades referidas no n.º 1 do artigo 182.º são as de multa, cujos limites mínimo e máximo são elevados ao dobro, ou de interdição do exercício da actividade de um a cinco anos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

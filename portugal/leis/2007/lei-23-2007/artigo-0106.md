@@ -14,10 +14,12 @@ c) Quando a presença do membro da família em território nacional constitua um
 
 4 - O indeferimento do pedido apresentado por refugiado não pode ter por fundamento único a falta de documentos comprovativos da relação familiar.
 
-5 - Do indeferimento do pedido é enviada cópia, com os respectivos fundamentos, ao ACIDI, I. P., e ao Conselho Consultivo.
+5 - Do indeferimento do pedido é enviada cópia, com os respetivos fundamentos, ao ACIDI, I. P., e ao Conselho Consultivo, sem prejuízo das normas aplicáveis em matéria de proteção de dados pessoais.
 
 6 - A decisão de indeferimento é notificada ao requerente com indicação dos seus fundamentos, dela devendo constar o direito de impugnação judicial e o respectivo prazo.
 
 7 - A decisão de indeferimento do pedido de reagrupamento familiar é susceptível de impugnação judicial, com efeito devolutivo, perante os tribunais administrativos.
 
 8 - Quando os membros da família já se encontrem em território nacional e a decisão de indeferimento se fundamente exclusivamente no incumprimento das condições estabelecidas na alínea a) do n.º 1 a impugnação judicial tem efeito suspensivo.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

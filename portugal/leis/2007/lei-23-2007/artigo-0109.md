@@ -15,3 +15,5 @@ c) O interessado tenha rompido as relações que tinha com os presumíveis autor
 4 - Pode igualmente ser concedida após o termo do prazo de reflexão previsto no artigo 111.º autorização de residência ao cidadão estrangeiro identificado como vítima de tráfico de pessoas, nos termos de legislação especial, com dispensa das condições estabelecidas nas alíneas a) e b) do n.º 2.
 
 5 - A autorização de residência concedida nos termos dos números anteriores é válida por um período de um ano e renovável por iguais períodos, se as condições enumeradas no n.º 2 continuarem a estar preenchidas ou se se mantiver a necessidade de protecção da pessoa identificada como vítima de tráfico de pessoas, nos termos de legislação especial.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

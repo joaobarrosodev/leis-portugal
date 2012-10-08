@@ -13,3 +13,5 @@ c) Esteja abrangido pelo Serviço Nacional de Saúde ou disponha de seguro de sa
 3 - Excepcionalmente, pode ser concedida uma autorização de residência para efeitos de estudo em estabelecimento de ensino superior com dispensa do requisito previsto na alínea a) do n.º 1 do artigo 77.º, sempre que o nacional de Estado terceiro tenha entrado e permaneça legalmente em Portugal e preencha as condições estabelecidas no n.º 1.
 
 4 - Se a duração do programa de estudos for inferior a um ano, a autorização de residência tem a duração necessária para cobrir o período de estudos.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

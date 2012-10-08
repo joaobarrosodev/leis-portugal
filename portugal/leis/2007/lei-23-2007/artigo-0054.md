@@ -12,10 +12,12 @@ d) Exercício em território nacional de uma actividade de investigação cient�
 
 e) Exercício em território nacional de uma actividade desportiva amadora, certificada pela respectiva federação, desde que o clube ou associação desportiva se responsabilize pelo alojamento e cuidados de saúde;
 
-f) Permanecer em território nacional por períodos superiores a três meses, em casos excepcionais, devidamente fundamentados, designadamente o cumprimento dos compromissos internacionais no âmbito da Organização Mundial de Comércio, em sede de liberdade de prestação de serviços;
+f) Permanecer em território nacional por períodos superiores a três meses, em casos excecionais, devidamente fundamentados, designadamente para frequência de programa de estudo em estabelecimento de ensino, intercâmbio de estudantes, estágio profissional não remunerado ou voluntariado, de duração igual ou inferior a um ano, ou para efeitos de cumprimento dos compromissos internacionais no âmbito da Organização Mundial de Comércio e dos decorrentes de convenções e acordos internacionais de que Portugal seja Parte, em sede de liberdade de prestação de serviços;
 
 g) Acompanhamento de familiar sujeito a tratamento médico nos termos da alínea a).
 
-2 - O visto de estada temporária é válido por três meses e para múltiplas entradas em território nacional, sem prejuízo do disposto no n.º 4 do artigo 56.º
+2 - O visto de estada temporária é válido por quatro meses e para múltiplas entradas em território nacional, sem prejuízo do disposto no n.º 4 do artigo 56.º
 
 3 - O prazo máximo para a decisão sobre o pedido de visto de estada temporária é de 30 dias contados a partir da instrução do pedido.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08
