@@ -1,4 +1,4 @@
-## Anexo — Tabela de taxas e demais encargos a cobrar pelos procedimentos administrativos previstos na Lei n.º 23/2007, de 4 de Julho
+## Anexo — Tabela de taxas e demais encargos a cobrar pelos procedimentos administrativos previstos na Lei n.º 23/2007, de 4 de julho, conforme alterada pela Lei n.º 29/2012, de 9 de agosto.
 
 I - Vistos concedidos em postos de fronteira
 
@@ -60,9 +60,11 @@ p) Pela prorrogação de permanência concedida nos termos do n.º 3 do artigo 7
 
 q) Pela prorrogação de permanência, concedida nos termos do n.º 3 do artigo 71.º da Lei n.º 23/2007, de 4 de Julho - (euro) 80.
 
-2 - Pela recepção e análise do pedido de prorrogação de permanência solicitado ao abrigo das alíneas d) e e) do número anterior, com validade para outros Estados Partes na Convenção de Aplicação - valor da taxa prevista na alínea a), acrescido do quantitativo de (euro) 15.
+2 - Pela receção e análise do pedido de prorrogação de visto Schengen, com validade para outros Estados Partes na Convenção de Aplicação, por razões pessoais atendíveis - (euro) 30.
 
-3 - Pela recepção e análise do pedido de prorrogação de permanência que se fundamente em alteração de motivos ou no qual se requeira prorrogação para além dos limites previstos, ao abrigo, respectivamente, do n.º 3 do artigo 71.º e do n.º 2 do artigo 72.º da Lei n.º 23/2007, de 4 de Julho - valor da taxa prevista na alínea a), acrescido do quantitativo de (euro) 15.
+3 - Pela receção e análise do pedido de prorrogação de visto Schengen, com validade para outros Estados Partes na Convenção de Aplicação, por motivos de força maior ou por razões humanitárias - isento.
+
+4 - Pela recepção e análise do pedido de prorrogação de permanência que se fundamente em alteração de motivos ou no qual se requeira prorrogação para além dos limites previstos, ao abrigo, respectivamente, do n.º 3 do artigo 71.º e do n.º 2 do artigo 72.º da Lei n.º 23/2007, de 4 de Julho - valor da taxa prevista na alínea a), acrescido do quantitativo de (euro) 15.
 
 IV - Títulos de residência
 
@@ -78,7 +80,7 @@ d) Por cada título de residência permanente nos termos do n.º 1 do artigo 76.
 
 e) Pela renovação do título de residência permanente nos termos do n.º 2 do artigo 76.º da Lei n.º 23/2007, de 4 de Julho - (euro) 35;
 
-f) Por cada título de residência temporário concedido com dispensa de visto consular, sem prejuízo do disposto no n.º 2 - (euro) 175;
+f) Por cada título de residência temporário concedido com dispensa de visto consular, sem prejuízo do disposto no n.º 5 - (euro) 175;
 
 g) Pela autorização para exercício de actividade profissional por parte dos titulares de autorização de residência para estudo concedida nos termos do n.º 2 do artigo 97.º da Lei n.º 23/2007, de 4 de Julho - (euro) 70;
 
@@ -86,27 +88,79 @@ h) Pela emissão de segunda via do título de residência - 50 % do valor da res
 
 i) Pela emissão de terceira via e sucessivas do título de residência - 100 % do valor da respectiva taxa de emissão.
 
-2 - As taxas previstas nas alíneas d) e f) do número anterior são reduzidas em 50 % quando os títulos de residência respeitem a menores nos termos das alíneas a), b) ou e) do n.º 1 do artigo 122.º e do artigo 124.º da Lei n.º 23/2007, de 4 de Julho.
+2 - Por títulos de residência cartão azul UE:
+
+a) Pela receção e análise do pedido de concessão ou renovação de autorização de residência cartão azul UE - (euro) 100;
+
+b) Por cada título de residência temporário cartão azul UE ou pela sua renovação, nos termos do artigo 121.º-E da Lei n.º 23/2007, de 4 de julho - (euro) 95;
+
+c) Por cada título de residência temporário cartão azul UE concedido com dispensa de visto consular, sem prejuízo do disposto no n.º 5 - (euro) 210;
+
+d) Pela emissão de segunda via do título de residência temporário cartão azul UE - 50 % do valor da respetiva taxa de emissão;
+
+e) Pela emissão de terceira via e sucessivas do título de residência temporário cartão azul UE - 100 % do valor da respetiva taxa de emissão;
+
+f) Pela substituição do título de residência, por alteração dos elementos previstos no artigo 86.º da Lei n.º 23/2007, de 4 de julho - 25 % do valor da respetiva taxa de emissão.
+
+3 - Por títulos de residência para atividade de investimento:
+
+a) Pela receção e análise do pedido de concessão ou renovação de autorização de residência para a atividade de investimento, nos termos do artigo 90.º-A da Lei n.º 23/2007, de 4 de julho - (euro) 500;
+
+b) Pela emissão de autorização de residência para a atividade de investimento, nos termos do artigo 90.º-A da Lei n.º 23/2007, de 4 de julho - (euro) 5000;
+
+c) Pela renovação da autorização de residência para a atividade de investimento, nos termos do artigo 90.º-A da Lei n.º 23/2007, de 4 de julho - (euro) 2500;
+
+d) Pela autorização de residência para familiares reagrupados com os titulares de autorização de residência para a atividade de investimento, nos termos do artigo 90.º-A da Lei n.º 23/2007, de 4 de julho - (euro) 5000;
+
+e) Pela renovação da autorização de residência para familiares reagrupados com titulares de autorização de residência para a atividade de investimento, nos termos do artigo 90.º-A da Lei n.º 23/2007, de 4 de julho - (euro) 2500;
+
+f) Pela emissão de segunda via do título de residência para a atividade de investimento - 50 % do valor da taxa prevista na alínea a);
+
+g) Pela emissão de terceira via e sucessivas do título de residência para a atividade de investimento - 100 % do valor da taxa prevista na alínea a);
+
+h) Pela substituição do título de residência para a atividade de investimento, por alteração dos elementos previstos no artigo 86.º da Lei n.º 23/2007, de 4 de julho - 25 % do valor da taxa prevista na alínea a).
+
+4 - A receita originada pelas taxas previstas nas alíneas b) a e) do número anterior é repartida em partes iguais entre o Serviço de Estrangeiros e Fronteiras (SEF) e o Fundo para as Relações Internacionais, I. P. (FRI)
+
+5 - As taxas previstas nas alíneas d) e f) do n.º 1 são reduzidas em 50 % quando os títulos de residência respeitem a menores nos termos da alínea a), b) ou e) do n.º 1 do artigo 122.º e do artigo 124.º da Lei n.º 23/2007, de 4 de julho.
 
 V - Autorização de residência a vítima de tráfico de pessoas ou de acção de auxílio à imigração ilegal
 
 Isento.
 
-VI - Residente de longa duração em outro Estado membro da União Europeia
+VI - Residente de longa duração noutro Estado membro da União Europeia ou titular de cartão azul UE noutro Estado membro da União Europeia
 
-a) Pela recepção e análise do pedido de concessão de autorização de residência a titulares do estatuto de residente de longa duração em outro Estado membro da União Europeia - (euro) 100.
+a) Pela receção e análise do pedido de concessão de autorização de residência a titulares do estatuto de residente de longa duração ou de cartão azul UE em outro Estado membro da União Europeia - (euro) 100.
 
-b) Pela emissão de autorização de residência a titulares do estatuto de residente de longa duração em outro Estado membro da União Europeia, concedida nos termos do n.º 1 do artigo 116.º e do n.º 1 do artigo 118.º da Lei n.º 23/2007, de 4 de Julho - (euro) 210.
+b) Pela emissão de autorização de residência a titulares do estatuto de residente de longa duração ou de cartão azul UE em outro Estado membro da União Europeia, concedida nos termos do n.º 1 do artigo 116.º e do n.º 1 do artigo 118.º, ou do n.º 1 do artigo 121.º-K da Lei n.º 23/2007, de 4 de julho - (euro) 210.
 
-c) Pela renovação do título de residência a titulares do estatuto de residente de longa duração em outro Estado membro da União Europeia - (euro) 120.
+c) Pela renovação do título de residência a titulares do estatuto de residente de longa duração ou de cartão azul UE em outro Estado membro da União Europeia - (euro) 120.
+
+d) Pela emissão de segunda via do cartão azul UE noutro Estado membro da União Europeia - 50 % do valor da respetiva taxa de emissão.
+
+e) Pela emissão de terceira via e sucessivas do cartão azul UE noutro Estado membro da União Europeia - 100 % do valor da respetiva taxa de emissão.
+
+f) Pela substituição do cartão azul UE noutro Estado membro da União Europeia, por alteração dos elementos previstos no artigo 86.º da Lei n.º 23/2007, de 4 de julho - 25 % do valor da respetiva taxa de emissão.
 
 VII - Estatuto de residente de longa duração em território nacional
 
+1 - Por titulares do estatuto de residente de longa duração:
+
 a) Pela recepção e análise do pedido de concessão de autorização de residência a titulares do estatuto de residente de longa duração em território nacional - (euro) 100.
 
-b) Pela emissão de título CE de residência aos titulares do estatuto de residente legal em território nacional, concedida nos termos do n.º 1 do artigo 130.º da Lei n.º 23/2007, de 4 de Julho - (euro) 210.
+b) Pela receção e análise do pedido de concessão ou de renovação de autorização de residência a titulares do estatuto de residente de longa duração em território nacional de beneficiários de proteção internacional - isento;
 
-c) Pela renovação do título de residência a titulares do estatuto de residente de longa duração em território nacional - (euro) 120.
+c) Pela emissão de título UE de residência a titulares do estatuto de residente legal de longa duração em território nacional, concedida nos termos do n.º 1 do artigo 121.º-I e do n.º 1 do artigo 130.º da Lei n.º 23/2007, de 4 de julho - (euro) 210;
+
+d) Pela emissão de título UE de residência a titulares do estatuto de residente legal de longa duração em território nacional concedida a beneficiários de proteção internacional - isento;
+
+e) Pela renovação do título de residência UE a titulares do estatuto de residente de longa duração em território nacional - (euro) 120;
+
+f) Pela renovação do título de residência UE a titulares do estatuto de residente de longa duração em território nacional de beneficiários de proteção internacional - isento.
+
+2 - Pela emissão de segunda via do título UE de residência a titulares do estatuto de residente legal de longa duração em território nacional, concedida nos termos do n.º 1 do artigo 121.º-I da Lei n.º 23/2007, de 4 de julho - 50 % do valor da respetiva taxa de emissão.
+
+3 - Pela emissão de terceira via e sucessivas do título UE de residência a titulares do estatuto de residente legal de longa duração em território nacional, concedida nos termos do n.º 1 do artigo 121.º-I da Lei n.º 23/2007, de 4 de julho - 100 % do valor da respetiva taxa de emissão.
 
 VIII - Passaportes para estrangeiros
 
@@ -136,9 +190,7 @@ XII - Lista de viagem para estudantes
 
 Isento.
 
-XIII - Documento de viagem para expulsão de nacionais de Estados terceiros
-
-Isento.
+XIII - Documento de viagem para afastamento coercivo ou expulsão de nacionais de Estados terceiros
 
 XIV - Boletim de alojamento
 
@@ -168,4 +220,10 @@ XVIII - Serviço externo
 
 Por cada deslocação, desde que resulte de imperativo legal, se realize a pedido do interessado ou por necessidade deste - (euro) 65.
 
-> Nota: [Artigo 4.º, Portaria n.º 464/2023 - Diário da República n.º 166/2023, Série II de 2023-08-28](https://diariodarepublica.pt/dr/detalhe/portaria/464-2023-220341139) Revogados, a partir de 29 de outubro de 2023, os pontos II, XV e XVI do presente anexo.
+XIX - Remessa pelo correio do título residência
+
+Por cada remessa - (euro) 6.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 305-A/2012 - Diário da República n.º 193/2012, 1º Suplemento, Série I de 2012-10-04](https://diariodarepublica.pt/dr/detalhe/portaria/305-a-2012-197346), em vigor a partir de 2012-10-08
+
+> Retificado pelo/a [Declaração de Rectificação n.º 6/2011 - Diário da República n.º 42/2011, Série I de 2011-03-01](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/6-2011-278893), produz efeitos a partir de 2011-01-30
