@@ -1,7 +1,9 @@
 ###### Artigo 65.º — Deveres
 
-1 - Os intervenientes no SEN devem prestar às entidades administrativas competentes e aos consumidores a informação prevista nos termos da regulamentação aplicável, designadamente no Regulamento do Acesso às Redes e às Interligações, no Regulamento de Operação das Redes, no Regulamento da Qualidade de Serviço, nos regulamentos das redes de transporte, nos regulamentos das redes de distribuição, no Regulamento de Relações Comerciais e no Regulamento Tarifário, bem como nos respectivos contratos de concessão e títulos de licença.
+1 - Não se aplicam às Regiões Autónomas as disposições relativas ao mercado organizado, bem como as disposições relativas à separação jurídica das atividades de produção, transporte, distribuição e comercialização de eletricidade, nos termos da derrogação prevista no artigo 44.º da Diretiva n.º 2009/72/CE, do Parlamento Europeu e do Conselho, de 13 de julho.
 
-2 - Sem prejuízo do estabelecido no número anterior, a DGGE e a ERSE, no âmbito das suas atribuições, em articulação com o Instituto Nacional de Estatística e nos termos previstos na Lei n.º 6/89, de 15 de Abril, podem solicitar aos intervenientes do SEN as informações necessárias ao exacto conhecimento do mercado.
+2 - Sem prejuízo do estabelecido no número anterior, a ERSE e a DGEG, no âmbito das atribuições desta de articulação com o Instituto Nacional de Estatística e nos termos previstos na Lei n.º 22/2008, de 13 de maio, podem solicitar aos intervenientes do SEN as informações necessárias à caracterização do SEN e ao exato conhecimento do mercado.
 
 3 - Os operadores e comercializadores do SEN devem comunicar às entidades administrativas competentes o início, a alteração ou a cessação da sua actividade, no prazo e nos termos dos respectivos contratos de concessão ou licenças.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 215-A/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-a-2012-588860), em vigor a partir de 2012-10-09

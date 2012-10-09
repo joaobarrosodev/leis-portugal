@@ -1,5 +1,7 @@
 ###### Artigo 23.º — Gestão técnica global do SEN
 
-1 - A gestão técnica global do SEN consiste na coordenação sistémica das instalações que o constituem, tendo em vista a segurança e a continuidade do abastecimento de electricidade.
+1 - A gestão técnica global do SEN é exercida com independência, de forma não transparente e discriminatória, e consiste na coordenação sistémica das instalações que constituem o SEN, de forma a assegurar o seu funcionamento integrado e harmonizado e a segurança e continuidade do abastecimento de eletricidade, nos termos previstos em legislação complementar.
 
-2 - A gestão técnica global do SEN é da responsabilidade da entidade concessionária da RNT.
+2 - A gestão técnica global do SEN é da responsabilidade do operador da RNT.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 215-A/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-a-2012-588860), em vigor a partir de 2012-10-09

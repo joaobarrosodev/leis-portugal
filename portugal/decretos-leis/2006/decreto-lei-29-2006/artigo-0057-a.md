@@ -14,10 +14,12 @@ e) Garantia de que os operadores das redes do SEN recebem incentivos adequados p
 
 f) Garantia de que os clientes beneficiam do funcionamento eficiente do mercado, através da promoção de uma concorrência efectiva e da garantia de protecção dos consumidores;
 
-g) Contribuição para alcançar padrões elevados de serviço universal do abastecimento de electricidade, para a protecção dos clientes vulneráveis ou em zonas afastadas e para a mudança de comercializador;
+g) Contribuição para alcançar padrões elevados de serviço universal do abastecimento de eletricidade, para a proteção dos clientes finais economicamente vulneráveis ou em zonas afastadas e para a mudança de comercializador;
 
 h) Contribuição para a emergência de mercados retalhistas transparentes e eficientes, designadamente através da adopção de regulamentação respeitante a disposições contratuais, compromissos com clientes, intercâmbio de dados, posse de dados, responsabilidade na medição de energia e liquidação das transacções;
 
 i) Garantia de acesso dos clientes e comercializadores às redes, bem como o direito dos grandes clientes de celebrar contratos simultaneamente com diversos comercializadores.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 215-A/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-a-2012-588860), em vigor a partir de 2012-10-09
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 78/2011 - Diário da República n.º 117/2011, Série I de 2011-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2011-670026), em vigor a partir de 2011-06-21

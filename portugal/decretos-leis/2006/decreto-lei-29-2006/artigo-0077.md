@@ -18,6 +18,12 @@ f) O Regulamento da Rede de Distribuição, que define a constituição e a cara
 
 g) O Regulamento de Operação das Redes, que estabelece as condições necessárias à gestão dos fluxos de electricidade na RNT, assegurando a sua interoperacionalidade com as redes a que esteja ligada, bem como as condições para a verificação técnica da exploração e a adaptação em tempo real da produção ao consumo.
 
+h) O Regulamento da Forma de Execução das obrigações do operador da RNT no apoio ao Concedente em matéria de política energética, com vista a assegurar o seu cumprimento das referidas obrigações de forma independente;
+
+i) O Regulamento de Funcionamento da Comissão de Auditoria ao cumprimento do regulamento referido na alínea anterior.
+
 3 - (Revogado).
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 215-A/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-a-2012-588860), em vigor a partir de 2012-10-09
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 78/2011 - Diário da República n.º 117/2011, Série I de 2011-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2011-670026), em vigor a partir de 2011-06-21

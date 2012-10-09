@@ -10,7 +10,7 @@ c) Contratar livremente a venda de electricidade com os seus clientes.
 
 2 - Constituem deveres do comercializador, nomeadamente, os seguintes:
 
-a) Apresentar propostas de fornecimento de energia eléctrica a todos os clientes que o solicitem nos termos previstos no Regulamento de Relações Comerciais, com respeito pelos princípios estabelecidos na legislação da concorrência;
+a) Apresentar propostas de fornecimento de eletricidade para as quais disponha de oferta a todos os clientes que o solicitem, dentro da área geográfica da sua atuação, nos termos previstos no Regulamento das Relações Comerciais, com respeito pelos princípios estabelecidos na legislação da concorrência;
 
 b) Entregar electricidade às redes para o fornecimento aos seus clientes de acordo com a planificação prevista e cumprindo a regulamentação aplicável;
 
@@ -26,8 +26,10 @@ g) Não discriminar entre clientes e praticar, nas suas operações, transparên
 
 h) Manter o registo de todas as operações comerciais, cumprindo os requisitos legais de manutenção de bases de dados, durante um prazo mínimo de cinco anos, com sujeição a auditoria, nos termos estabelecidos no Regulamento de Relações Comerciais;
 
-i) Prestar informações à DGEG e à ERSE sobre consumos e tarifas das diversas categorias de clientes, com salvaguarda do respectivo sigilo;
+i) Prestar informações à DGEG e à ERSE sobre consumos, número de clientes, preços e condições de venda para os diversos segmentos ou bandas de consumo, nas diversas categorias de clientes, com salvaguarda das regras de confidencialidade;
 
 j) Manter a capacidade técnica, legal e financeira necessárias para o exercício da função.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 215-A/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-a-2012-588860), em vigor a partir de 2012-10-09
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 78/2011 - Diário da República n.º 117/2011, Série I de 2011-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2011-670026), em vigor a partir de 2011-06-21

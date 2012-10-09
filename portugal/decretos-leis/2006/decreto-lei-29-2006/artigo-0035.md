@@ -22,6 +22,10 @@ h) Fornecer ao operador de qualquer outra rede com a qual esteja ligada, aos com
 
 i) Preservar a confidencialidade das informações comercialmente sensíveis obtidas no exercício da sua actividade.
 
-3 - Salvo nos casos previstos no presente decreto-lei, o operador de rede de distribuição não pode adquirir electricidade para comercialização.
+3 - O operador da rede de distribuição pode assumir, nos termos a prever na regulamentação da ERSE, obrigações de compensação das respetivas redes de distribuição.
+
+4 - Salvo nos casos previstos no presente decreto-lei, o operador de rede de distribuição não pode adquirir electricidade para comercialização.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 215-A/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-a-2012-588860), em vigor a partir de 2012-10-09
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 78/2011 - Diário da República n.º 117/2011, Série I de 2011-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2011-670026), em vigor a partir de 2011-06-21

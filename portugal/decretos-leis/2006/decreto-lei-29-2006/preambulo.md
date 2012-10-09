@@ -24,7 +24,7 @@ No âmbito da protecção dos consumidores, define-se um serviço universal, car
 
 Nos termos referidos no decreto-lei, as actividades de transporte, distribuição, comercialização de electricidade de último recurso e de operação logística de mudança de comercializador estão sujeitas a regulação. Sem prejuízo das competências de outras entidades administrativas, a regulação sectorial é da competência da Entidade Reguladora dos Serviços Energéticos, cabendo-lhe, na esfera das suas atribuições, elaborar, periodicamente, um relatório sobre o funcionamento do sector, a entregar ao Governo, para posterior envio à Assembleia da República e à Comissão Europeia.
 
-A segurança do abastecimento é garantida pelo Estado, através da adopção de medidas adequadas ao equilíbrio entre a oferta e a procura, designadamente as respeitantes à gestão técnica global do sistema, à diversificação das fontes de abastecimento e ao planeamento, construção e manutenção das instalações necessárias. Compete à Direcção-Geral de Geologia e Energia a monitorização da segurança do abastecimento, com a colaboração da entidade concessionária da rede nacional de transporte. A Direcção-Geral de Geologia e Energia elaborará, periodicamente, um relatório de monitorização que será entregue ao Governo, à Assembleia da República e à Comissão Europeia.
+A segurança do abastecimento é garantida pelo Estado, através da adopção de medidas adequadas ao equilíbrio entre a oferta e a procura, designadamente as respeitantes à gestão técnica global do sistema, à diversificação das fontes de abastecimento e ao planeamento, construção e manutenção das instalações necessárias. Compete à Direção-Geral de Energia e Geologia a monitorização da segurança do abastecimento, com a colaboração da entidade concessionária da rede nacional de transporte. A Direção-Geral de Energia e Geologia elaborará, periodicamente, um relatório de monitorização que será entregue ao Governo, à Assembleia da República e à Comissão Europeia.
 
 No quadro da convergência do sistema eléctrico nacional, o decreto-lei é aplicável às Regiões Autónomas, através de diplomas regionais a adoptar pelos seus órgãos competentes, no respeito dos princípios dos seus estatutos.
 
@@ -43,3 +43,5 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 > Alterado pelo/a [Decreto-Lei n.º 75/2012 - Diário da República n.º 61/2012, Série I de 2012-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2012-553927), em vigor a partir de 2012-03-27
 
 > Alterado pelo/a [Decreto-Lei n.º 112/2012 - Diário da República n.º 100/2012, Série I de 2012-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2012-177864), em vigor a partir de 2012-05-24
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 215-A/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-a-2012-588860), em vigor a partir de 2012-10-09
