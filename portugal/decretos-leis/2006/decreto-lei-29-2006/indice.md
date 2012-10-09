@@ -62,27 +62,63 @@
 
 [Artigo 23.º — Gestão técnica global do SEN](artigo-0023.md)
 
+[Artigo 23.º-A — Funções do operador da RNT no âmbito da política energética](artigo-0023-a.md)
+
 [Artigo 24.º — Operador da RNT](artigo-0024.md)
 
 [Artigo 25.º — Separação jurídica e patrimonial da atividade de transporte](artigo-0025.md)
 
-[Artigo 25.º-A — Certificação do operador da RNT](artigo-0025-a.md)
+[Artigo 25.º-A — Aprovação, designação e certificação do operador da RNT](artigo-0025-a.md)
 
 [Artigo 25.º-B — Reapreciação das condições de certificação do operador da RNT](artigo-0025-b.md)
 
+[Artigo 25.º-C — Certificação relativamente a países terceiros à União Europeia](artigo-0025-c.md)
+
+[Artigo 25.º-D — Recusa de certificação relativamente a países terceiros](artigo-0025-d.md)
+
+[Artigo 25.º-E — Reapreciação da certificação relativamente a países terceiros](artigo-0025-e.md)
+
+[Artigo 25.º-F — Modelos alternativos de separação](artigo-0025-f.md)
+
 [Artigo 26.º — Qualidade de serviço](artigo-0026.md)
 
-##### Subsecção II — Ligação e acesso às redes de transporte
+##### Subsecção II — «Operador de transporte independente»
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 215-A/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-a-2012-588860), em vigor a partir de 2012-10-09
+
+[Artigo 26.º-A — Ativos, equipamento, pessoal e identidade](artigo-0026-a.md)
+
+[Artigo 26.º-B — Deveres do OTI](artigo-0026-b.md)
+
+[Artigo 26.º-C — Independência do OTI](artigo-0026-c.md)
+
+[Artigo 26.º-D — Independência do pessoal e da gestão do OTI](artigo-0026-d.md)
+
+[Artigo 26.º-E — Órgão de supervisão](artigo-0026-e.md)
+
+[Artigo 26.º-F — Programa de conformidade](artigo-0026-f.md)
+
+[Artigo 26.º-G — Responsável pela conformidade](artigo-0026-g.md)
+
+[Artigo 26.º-H — Funções do responsável pela conformidade](artigo-0026-h.md)
+
+[Artigo 26.º-I — Poderes do responsável pela conformidade](artigo-0026-i.md)
+
+[Artigo 26.º-J — Poderes para tomar decisões de investimento](artigo-0026-j.md)
+
+[Artigo 26.º-K — Ligação à RNT](artigo-0026-k.md)
+
+##### Subsecção III — Ligação e acesso às redes de transporte
 
 [Artigo 27.º — Ligação às redes](artigo-0027.md)
 
 [Artigo 28.º — Acesso à rede nacional de transporte](artigo-0028.md)
 
-##### Subsecção III — Relacionamento comercial
+##### Subsecção IV — Relacionamento comercial
 
 [Artigo 29.º — Relacionamento da concessionária da RNT](artigo-0029.md)
 
-##### Subsecção IV — Planeamento
+##### Subsecção V — Planeamento
 
 [Artigo 30.º — Planeamento da RNT](artigo-0030.md)
 
@@ -158,6 +194,12 @@
 
 [Artigo 49.º — Relacionamento comercial do comercializador de último recurso](artigo-0049.md)
 
+##### Subsecção IV — «Facilitador de mercado»
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 215-A/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-a-2012-588860), em vigor a partir de 2012-10-09
+
+[Artigo 49.º-A — Exercício da atividade de facilitador de mercado](artigo-0049-a.md)
+
 #### Secção V — Gestão de mercados organizados
 
 [Artigo 50.º — Regime de exercício](artigo-0050.md)
@@ -184,9 +226,11 @@
 
 [Artigo 57.º-A — Objectivos gerais da regulação da ERSE](artigo-0057-a.md)
 
-[Artigo 58.º — Atribuições e competências da regulação no âmbito do SEN](artigo-0058.md)
+[Artigo 58.º — Competências da regulação no âmbito do SEN](artigo-0058.md)
 
 [Artigo 59.º — Direito de acesso à informação](artigo-0059.md)
+
+[Artigo 59.º-A — Separação contabilística](artigo-0059-a.md)
 
 [Artigo 60.º — Dever de informação](artigo-0060.md)
 
