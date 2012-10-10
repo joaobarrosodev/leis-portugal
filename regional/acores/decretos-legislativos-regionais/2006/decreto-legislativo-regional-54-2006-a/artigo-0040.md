@@ -2,4 +2,6 @@
 
 1 - O orçamento é elaborado pela Secção de Contabilidade, Património e Tesouraria, sob orientação do Conselho Administrativo.
 
-2 - O orçamento, sob proposta da Mesa, é aprovado pelo Plenário, no mês de Setembro, excepto no último ano da legislatura, em que é aprovado até 31 de Dezembro.
+2 - O orçamento, sob proposta da Mesa, é aprovado pelo plenário, no mês de setembro, exceto no último ano da legislatura, em que é aprovado até 15 dias antes da apresentação, à Assembleia Legislativa da Região Autónoma dos Açores, da proposta de decreto legislativo regional de Orçamento da Região Autónoma dos Açores.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 43/2012/A - Diário da República n.º 195/2012, Série I de 2012-10-09](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/43-2012-175791), em vigor a partir de 2012-10-10
