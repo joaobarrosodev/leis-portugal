@@ -1,0 +1,3 @@
+###### Artigo 9.º — Requisitos de segurança
+
+1. Após a data de entrada em vigor do presente regulamento e sem prejuízo do disposto no artigo 7.º, os Estados-Membros devem garantir que, de modo a manter ou reforçar os níveis de segurança existentes, no contexto de um processo de gestão da segurança que abarque todos os aspetos da implementação do presente regulamento, seja realizada uma avaliação da segurança do plano de implementação, incluindo a identificação de perigos e a avaliação e atenuação de riscos, antes da introdução de alterações concretas aos procedimentos anteriormente aplicados. Essa atenuação pode incluir a aplicação do artigo 3.º.
