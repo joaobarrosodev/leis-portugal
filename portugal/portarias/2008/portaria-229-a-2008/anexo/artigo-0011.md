@@ -4,4 +4,6 @@
 
 2 - Para efeitos do disposto no n.º 3 do artigo 10.º do Decreto-Lei n.º 37-A/2008, de 5 de Março, com a apresentação do pedido é assinado termo de aceitação das condições de atribuição do apoio, que se converte em definitivo, após a comunicação referida no n.º 4 do artigo 12.º
 
-3 - As normas relativas à formalização, tramitação, procedimentos e calendarização dos pedidos são adoptadas através de despacho normativo, tendo em conta o Sistema Integrado de Gestão e Controlo (SIGC), previsto no Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0796" title="Link para Regulamento da Comunidade Europeia">796/2004</a>, da Comissão, de 21 de Abril.
+3 - As normas relativas à formalização, tramitação, procedimentos e calendarização dos pedidos são adotadas de acordo com o Regulamento Geral de Procedimentos de Acesso às Ajudas e aos Pagamentos a Efetuar pelo Instituto de Financiamento da Agricultura e Pesca, I. P. (IFAP, I. P.), aprovado em anexo à Portaria n.º 86/2011, de 25 de fevereiro, em conformidade com o Sistema Integrado de Gestão e Controlo (SIGC) previsto no Regulamento (UE) n.º 1122/2009, da Comissão, de 30 de novembro.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 320/2012 - Diário da República n.º 198/2012, Série I de 2012-10-12](https://diariodarepublica.pt/dr/detalhe/portaria/320-2012-176364), em vigor a partir de 2012-10-13
