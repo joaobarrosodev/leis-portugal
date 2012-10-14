@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2011-01-01 | leis-portugal (ato por identificar) |
 | 2012-02-28 | REGULAMENTO DE EXECUÇÃO (UE) N. o 147/2012 |
+| 2012-10-14 | REGULAMENTO DE EXECUÇÃO (UE) N. o 937/2012 |
