@@ -20,4 +20,4 @@ e) Resultados dos controlos relativos à condicionalidade, em conformidade com o
 
 5. Em caso de aplicação de uma redução linear dos pagamentos directos, em conformidade com o artigo 8.º, n.º 1, do Regulamento (CE) n.º 73/2009 e com o artigo 79.º do presente regulamento, os Estados-Membros informam sem demora a Comissão sobre a percentagem de redução aplicada.
 
-6. As comunicações a que se referem o artigo 40.º, e o presente artigo, n.^os^ 2 e 5, são efetuadas em conformidade com o Regulamento (CE) n.º 792/2009 da Comissão ([^23^](http://publications.europa.eu/resource/cellar/f11e2021-db9f-49bb-8f89-883025694872.0018.03/DOC_1#E0023)).
+6. As comunicações a que se referem o artigo 40.º, e o presente artigo, n.^os^ 2 e 5, são efetuadas em conformidade com o Regulamento (CE) n.º 792/2009 da Comissão ([^23^](http://publications.europa.eu/resource/cellar/cf82718c-06c7-4614-b8ad-6e2ee204713b.0018.03/DOC_1#E0023)).

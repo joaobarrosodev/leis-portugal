@@ -2,7 +2,7 @@
 
 1. Em caso de pagamento indevido, incumbe ao agricultor reembolsar o montante em questão acrescido de juros calculados de acordo com o n.º 2.
 
-2. Os juros são calculados relativamente ao período decorrido entre a notificação ao agricultor da obrigação de reembolso e o reembolso ou dedução.
+2. Os juros são calculados em função do período decorrido entre o prazo de pagamento para o agricultor indicado na ordem de recuperação, que não deve ser fixado em mais de 60 dias, e a data do reembolso ou dedução.
 
 A taxa de juro aplicável é calculada em conformidade com o direito nacional, mas não deve ser inferior à taxa de juro aplicável à recuperação de montantes no âmbito das disposições nacionais.
 

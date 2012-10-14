@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2011-03-01 | REGULAMENTO (UE) N. o 173/2011 |
 | 2012-01-01 | REGULAMENTO DE EXECUÇÃO (UE) N. o 1368/2011 |
 | 2012-08-16 | REGULAMENTO DE EXECUÇÃO (UE) N. o 666/2012 |
+| 2012-10-14 | REGULAMENTO DE EXECUÇÃO (UE) N. o 937/2012 |
