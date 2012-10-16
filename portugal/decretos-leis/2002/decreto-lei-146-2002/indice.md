@@ -16,7 +16,7 @@
 
 [Artigo 7.º — Inquérito epidemiológico](artigo-0007.md)
 
-[Artigo 8.º — Zona de protecção](artigo-0008.md)
+[Artigo 8.º — Zonas de proteção e de vigilância](artigo-0008.md)
 
 [Artigo 9.º — Medidas na zona de protecção](artigo-0009.md)
 
@@ -34,7 +34,7 @@
 
 [Artigo 16.º — Sanções acessórias](artigo-0016.md)
 
-[Artigo 17.º — Instrução e decisão dos processos de contra-ordenação](artigo-0017.md)
+[Artigo 17.º — Fiscalização, instrução e decisão](artigo-0017.md)
 
 [Artigo 18.º — Afectação do produto das coimas](artigo-0018.md)
 
