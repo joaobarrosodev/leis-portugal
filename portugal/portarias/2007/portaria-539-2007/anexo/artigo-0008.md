@@ -1,13 +1,5 @@
 ###### Artigo 8.º — Áreas operacionais
 
-As áreas operacionais organizam-se nas seguintes Direcções:
+(Revogado.)
 
-a) Qualificação da Oferta;
-
-b) Investimento;
-
-c) Promoção;
-
-d) Formação;
-
-e) Desenvolvimento de Produtos e Destinos.
+> Revogado pelo/a [Portaria n.º 321/2012](https://diariodarepublica.pt/dr/detalhe/portaria/321-2012-176351), publicado em 2012-10-15.

@@ -1,5 +1,5 @@
 ###### Artigo 20.º — Delegados e representantes no estrangeiro
 
-1 - O Turismo de Portugal, I. P., dispõe de delegados e representantes no estrangeiro contratados, preferencialmente, de entre o pessoal do quadro ou se necessário recrutado em Portugal ou no estrangeiro.
+(Revogado.)
 
-2 - As condições de exercício da função, designadamente o nível remuneratório, constam do respectivo contrato e do Regulamento de Pessoal do Turismo de Portugal, I. P.
+> Revogado pelo/a [Portaria n.º 321/2012](https://diariodarepublica.pt/dr/detalhe/portaria/321-2012-176351), publicado em 2012-10-15.

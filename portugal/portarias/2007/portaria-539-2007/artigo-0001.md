@@ -1,3 +1,5 @@
 ###### Artigo 1.º — Objecto
 
-São aprovados, em anexo à presente portaria e da qual fazem parte integrante, os Estatutos do Instituto do Turismo de Portugal, I. P., que adopta a designação de Turismo de Portugal, I. P.
+(Revogado.)
+
+> Revogado pelo/a [Portaria n.º 321/2012](https://diariodarepublica.pt/dr/detalhe/portaria/321-2012-176351), publicado em 2012-10-15.

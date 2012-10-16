@@ -2,6 +2,8 @@
 
 1 - O Serviço de Inspecção de Jogos é dirigido por um Director, equiparado, para efeitos remuneratórios, a inspector-geral, coadjuvado por três Directores, designados por Directores-Adjuntos, que dirigem as direcções referidas no n.º 2 do artigo anterior.
 
-2 - O Director do Serviço de Inspecção de Jogos é substituído, nas suas ausências ou impedimentos, pelo Director-Adjunto que designar.
+2 - (Revogado.)
 
-3 - Os cargos directivos do Serviço de Inspecção de Jogos são exercidos em regime de comissão de serviço, prevista no Código do Trabalho.
+3 - (Revogado.)
+
+> Alterado pelo/a [Portaria n.º 321/2012](https://diariodarepublica.pt/dr/detalhe/portaria/321-2012-176351), publicado em 2012-10-15.

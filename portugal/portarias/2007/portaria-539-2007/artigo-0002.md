@@ -1,7 +1,5 @@
 ###### Artigo 2.º — Entrada em vigor
 
-A presente portaria entra em vigor no 1.º dia do mês seguinte ao da sua publicação.
+(Revogado.)
 
-Em 24 de Abril de 2007.
-
-O Ministro de Estado e das Finanças, Fernando Teixeira dos Santos. - O Ministro da Economia e da Inovação, Manuel António Gomes de Almeida de Pinho.
+> Revogado pelo/a [Portaria n.º 321/2012](https://diariodarepublica.pt/dr/detalhe/portaria/321-2012-176351), publicado em 2012-10-15.

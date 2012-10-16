@@ -1,9 +1,5 @@
 ###### Artigo 13.º — Desenvolvimento de Produtos e Destinos
 
-1 - À Direcção do Desenvolvimento de Produtos e Destinos compete assegurar a execução da estratégia definida nesta área, criando condições para o desenvolvimento estruturado de produtos e destinos turísticos, através do conhecimento aprofundado da sua realidade e da definição de acções determinantes da sua qualificação, em ligação com agentes públicos e privados relevantes e em conjugação com as restantes áreas do organismo.
+(Revogado.)
 
-2 - A Direcção do Desenvolvimento de Produtos e Destinos compreende os seguintes Departamentos:
-
-a) Dinamização;
-
-b) Informação.
+> Revogado pelo/a [Portaria n.º 321/2012](https://diariodarepublica.pt/dr/detalhe/portaria/321-2012-176351), publicado em 2012-10-15.
