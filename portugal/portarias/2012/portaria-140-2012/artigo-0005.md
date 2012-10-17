@@ -35,3 +35,11 @@ v) Instalações com turbina a vapor: 5;
 vi) Instalações de ciclo combinado: 2,5;
 
 vii) Instalações de cogeração renovável: 5.
+
+3 - O prémio de eficiência apurado nos termos da fórmula prevista no n.º 1 tem como limite máximo os valores a seguir indicados para cada tipo de instalação:
+
+(ver documento original)
+
+4 - A não instalação ou o não funcionamento e calibração dos contadores e equipamentos de medição previstos no guia técnico referido no artigo 17.º-B impossibilita o cálculo correto do prémio de eficiência e, consequentemente, a sua atribuição e pagamento.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 325-A/2012 - Diário da República n.º 200/2012, 1º Suplemento, Série I de 2012-10-16](https://diariodarepublica.pt/dr/detalhe/portaria/325-a-2012-316477), em vigor a partir de 2012-10-17

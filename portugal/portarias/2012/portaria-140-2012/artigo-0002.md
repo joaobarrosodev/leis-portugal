@@ -1,6 +1,6 @@
 ###### Artigo 2.º — Tarifa de referência
 
-A tarifa de referência (Tref) a que se refere a alínea b) do n.º 3 do artigo 4.º do Decreto-Lei n.º 23/2010, de 25 de março, calculada de acordo com as fórmulas constantes do anexo a esta portaria, corresponde aos valores indicados nas alíneas seguintes, em função da potência elétrica instalada da cogeração (P) e do combustível utilizado, integrando os benefícios ambientais, as perdas evitadas nas redes e a utilização reduzida da rede de transporte, e aplicando o regime de atualização e de modulação tarifária, definidos nos artigos 3.º e 4.º:
+A tarifa de referência (Tref) a que se refere a alínea b) do n.º 3 do artigo 4.º do Decreto-Lei n.º 23/2010, de 25 de março, alterado pela Lei n.º 19/2010, de 23 de agosto, calculada de acordo com as fórmulas constantes do anexo a esta portaria, corresponde aos valores indicados nas alíneas seguintes, em função da potência elétrica instalada da cogeração (P) e do combustível utilizado, integrando os benefícios ambientais, as perdas evitadas nas redes e a utilização reduzida da rede de transporte:
 
 a) Para instalações que utilizem como combustível gás natural, gases de petróleo liquefeitos (GPL) ou combustíveis líquidos, com exceção do fuelóleo, o valor da Tref é o seguinte:
 
@@ -23,3 +23,5 @@ c) Para instalações de cogeração renovável, o valor da Tref é o seguinte:
 i) P (igual ou menor que) 2MW: (euro) 81,17/MWh;
 
 ii) 2MW (menor que) P (igual ou menor que) 100 MW: (euro) 65,92/MWh.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 325-A/2012 - Diário da República n.º 200/2012, 1º Suplemento, Série I de 2012-10-16](https://diariodarepublica.pt/dr/detalhe/portaria/325-a-2012-316477), em vigor a partir de 2012-10-17

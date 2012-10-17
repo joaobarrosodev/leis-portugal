@@ -42,8 +42,14 @@
 
 [Artigo 17.º — Inscrição do cogerador na EEGO](artigo-0017.md)
 
+[Artigo 17.º-A — Dedução de custos](artigo-0017-a.md)
+
+[Artigo 17.º-B — Contadores e equipamentos de medição](artigo-0017-b.md)
+
 [Artigo 18.º — Avaliação](artigo-0018.md)
 
 [Artigo 19.º — Entrada em vigor](artigo-0019.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — (a que se referem os artigos 2.º e 3.º)](anexo/anexo.md)
