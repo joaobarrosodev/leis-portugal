@@ -1,13 +1,9 @@
-###### Base IV — Abertura da conta, recusa legítima e resolução
+###### Base IV — Comissões, despesas ou outros encargos
 
-1 - A instituição de crédito outorgante fará inserir nos impressos de abertura de conta, ou em documento a eles anexo, uma declaração, emitida pelo candidato à conta bancária e por este assinada, donde conste que não é titular de outra conta bancária, bem como autoriza a instituição de crédito a confirmar, através do respectivo número de identificação fiscal, junto das entidades gestoras dos sistemas de funcionamento dos cartões de crédito e débito, a inexistência de qualquer cartão daquela natureza a favor do declarante.
+1 - Sem prejuízo do disposto no n.º 2 e na base x, a instituição de crédito outorgante não pode cobrar comissões, despesas ou outros encargos pela prestação dos serviços referidos na alínea b) da base ii ao abrigo do presente protocolo e do regime jurídico dos serviços mínimos bancários que, anualmente, e no seu conjunto, representem valor superior ao equivalente a 1 % da remuneração mínima mensal garantida.
 
-2 - A recusa da declaração ou da assinatura referidas no número anterior impede o acesso aos serviços mínimos bancários.
+2 - O titular da conta suporta os custos normalmente praticados pela instituição de crédito outorgante pela emissão do cartão de débito caso venha a solicitar a substituição deste cartão antes de decorridos 18 meses sobre a data da respetiva emissão, salvo se a sua validade for inferior a este prazo ou a causa de substituição for imputável à instituição de crédito.
 
-3 - A instituição de crédito outorgante, previamente à declaração e autorização referidas no n.º 1, informa o candidato à titularidade da conta do carácter facultativo das mesmas e as consequências enunciadas no número anterior.
-
-4 - A instituição de crédito outorgante recusa a abertura da conta à ordem nos termos deste protocolo, sempre que a pessoa singular candidata à sua titularidade possua, à data do respectivo pedido de abertura, uma ou mais contas de depósito bancário, à ordem ou não, em instituição de crédito.
-
-5 - A instituição de crédito outorgante pode resolver o contrato de depósito celebrado ao abrigo deste protocolo caso o seu titular possua, durante a vigência daquele contrato, uma outra conta bancária em instituição de crédito, podendo ainda exigir do seu titular, se a ele houver lugar, o pagamento dos custos, taxas, encargos ou despesas, nas condições normalmente praticadas pela instituição de crédito para os serviços entretanto disponibilizados, desde que a instituição de crédito tenha advertido, previamente, o titular da conta desta possibilidade.
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 225/2012 - Diário da República n.º 201/2012, Série I de 2012-10-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/225-2012-192418), em vigor a partir de 2012-10-18
 
 > Revogado pelo/a Artigo 4.º do/a [Lei n.º 19/2011 - Diário da República n.º 98/2011, Série I de 2011-05-20](https://diariodarepublica.pt/dr/detalhe/lei/19-2011-287779), em vigor a partir de 2011-05-21

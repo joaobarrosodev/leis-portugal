@@ -1,7 +1,9 @@
-###### Artigo 3.º — Custos, taxas, encargos ou despesas
+###### Artigo 3.º — Comissões, despesas ou outros encargos
 
-1 - Sem prejuízo do disposto no n.º 2 do presente artigo e no n.º 7 do artigo 4.º, pelos serviços referidos no artigo 2.º, quando prestados ao abrigo do presente diploma, não podem ser cobrados, pelas instituições de crédito, custos, taxas, encargos ou despesas que, anualmente, e no seu conjunto, representem valor superior ao equivalente a 1 % da remuneração mínima mensal garantida.
+1 - Sem prejuízo do disposto no número seguinte e no artigo 5.º, pelos serviços referidos na alínea a) do n.º 2 do artigo 1.º, quando prestados ao abrigo do presente diploma, não podem ser cobrados, pelas instituições de crédito, comissões, despesas ou outros encargos que, anualmente, e no seu conjunto, representem valor superior ao equivalente a 1 % da remuneração mínima mensal garantida.
 
-2 - O titular da conta suporta os custos normalmente praticados pela respectiva instituição de crédito pela emissão do cartão de débito caso venha a solicitar a substituição deste cartão antes de decorridos 18 meses sobre a data da respectiva emissão, salvo se a sua validade for inferior a este prazo.
+2 - O titular da conta suporta os custos, normalmente praticados pela respetiva instituição de crédito, pela emissão do cartão de débito caso venha a solicitar a substituição deste cartão antes de decorridos 18 meses sobre a data da respetiva emissão, salvo se a sua validade for inferior a este prazo ou a causa de substituição for imputável à instituição de crédito.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 225/2012 - Diário da República n.º 201/2012, Série I de 2012-10-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/225-2012-192418), em vigor a partir de 2012-10-18
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 19/2011 - Diário da República n.º 98/2011, Série I de 2011-05-20](https://diariodarepublica.pt/dr/detalhe/lei/19-2011-287779), em vigor a partir de 2011-05-21

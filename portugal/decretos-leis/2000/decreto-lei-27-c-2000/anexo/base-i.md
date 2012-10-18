@@ -1,9 +1,7 @@
-###### Base I — Âmbito
+###### Base I — Objeto
 
-1 - A instituição de crédito outorgante disponibiliza, às pessoas singulares que o solicitem, mediante celebração de contrato de depósito, o acesso à titularidade e utilização de conta bancária de depósito à ordem, bem como a possibilidade da sua movimentação a débito e a crédito.
+Através do presente protocolo, a instituição de crédito outorgante adere ao sistema de serviços mínimos bancários instituído pelo Decreto-Lei n.º 27-C/2000, de 10 de março, alterado pela Lei n.º 19/2011, de 20 de maio, e pelo Decreto-Lei n.º 225/2012, de 17 de outubro, comprometendo-se a prestar serviços mínimos bancários às pessoas singulares que o solicitem, nos termos e condições previstas no regime jurídico dos serviços mínimos bancários e do presente protocolo.
 
-2 - No âmbito do contrato de depósito referido no número anterior, a instituição de crédito outorgante fornece ainda ao respectivo titular um cartão de débito que lhe permita movimentar a referida conta mediante transferência ou recuperação electrónica dos fundos nela depositados, bem como instrumentos, manuais ou mecanográficos de depósito, levantamento e transferência interbancária desses fundos e extractos semestrais discriminativos dos movimentos da conta nesse período, salvo se a conta for servida de caderneta que permita o registo actualizado desses movimentos.
-
-3 - A instituição de crédito outorgante utiliza, para efeitos de abertura da conta, impresso que classifica, no topo do documento, em lugar reservado à identificação do tipo de conta, com a expressão «Serviços mínimos bancários», e dele dá cópia ao titular da conta.
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 225/2012 - Diário da República n.º 201/2012, Série I de 2012-10-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/225-2012-192418), em vigor a partir de 2012-10-18
 
 > Revogado pelo/a Artigo 4.º do/a [Lei n.º 19/2011 - Diário da República n.º 98/2011, Série I de 2011-05-20](https://diariodarepublica.pt/dr/detalhe/lei/19-2011-287779), em vigor a partir de 2011-05-21

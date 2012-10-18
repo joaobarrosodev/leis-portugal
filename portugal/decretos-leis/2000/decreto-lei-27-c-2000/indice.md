@@ -6,11 +6,19 @@
 
 [Artigo 2.º — Objecto](artigo-0002.md)
 
-[Artigo 3.º — Custos, taxas, encargos ou despesas](artigo-0003.md)
+[Artigo 3.º — Comissões, despesas ou outros encargos](artigo-0003.md)
 
-[Artigo 4.º — Abertura da conta, recusa legítima e resolução](artigo-0004.md)
+[Artigo 4.º — Abertura da conta de serviços mínimos bancários e recusa legítima](artigo-0004.md)
 
-[Artigo 5.º — Cancelamento da conta](artigo-0005.md)
+[Artigo 4.º-A — Conversão de conta de depósito à ordem em conta de serviços mínimos bancários](artigo-0004-a.md)
+
+[Artigo 4.º-B — Titularidade](artigo-0004-b.md)
+
+[Artigo 4.º-C — Prestação de serviços mínimos bancários](artigo-0004-c.md)
+
+[Artigo 4.º-D — Deveres complementares](artigo-0004-d.md)
+
+[Artigo 5.º — Casos especiais de resolução](artigo-0005.md)
 
 [Artigo 6.º — Protecção de dados](artigo-0006.md)
 
@@ -22,6 +30,8 @@
 
 [Artigo 7.º-C — Supervisão do sistema](artigo-0007-c.md)
 
+[Artigo 7.º-D — Regime sancionatório](artigo-0007-d.md)
+
 [Artigo 8.º — Entrada em vigor](artigo-0008.md)
 
 [Assinatura](assinatura.md)
@@ -30,16 +40,32 @@
 
 > Revogado pelo/a Artigo 4.º do/a [Lei n.º 19/2011 - Diário da República n.º 98/2011, Série I de 2011-05-20](https://diariodarepublica.pt/dr/detalhe/lei/19-2011-287779), em vigor a partir de 2011-05-21
 
-[Base I — Âmbito](anexo/base-i.md)
+[Base I — Objeto](anexo/base-i.md)
 
 [Base II — Definições](anexo/base-ii.md)
 
-[Base III — Custos, taxas, encargos ou despesas](anexo/base-iii.md)
+[Base III — Acesso aos serviços mínimos bancários](anexo/base-iii.md)
 
-[Base IV — Abertura da conta, recusa legítima e resolução](anexo/base-iv.md)
+[Base IV — Comissões, despesas ou outros encargos](anexo/base-iv.md)
 
-[Base V — Cancelamento da conta](anexo/base-v.md)
+[Base V — Abertura da conta de serviços mínimos bancários e recusa legítima](anexo/base-v.md)
 
-[Base VI — Protecção de dados](anexo/base-vi.md)
+[Base VI — Conversão de conta de depósito à ordem em conta de serviços mínimos bancários](anexo/base-vi.md)
 
-[Base VII — Entrada em vigor](anexo/base-vii.md)
+[Base VII — Titularidade](anexo/base-vii.md)
+
+[Base VIII — Prestação de serviços mínimos bancários](anexo/base-viii.md)
+
+[Base IX — Deveres complementares](anexo/base-ix.md)
+
+[Base X — Casos especiais de resolução](anexo/base-x.md)
+
+[Base XI — Divulgação dos serviços mínimos bancários](anexo/base-xi.md)
+
+[Base XII — Proteção de dados](anexo/base-xii.md)
+
+[Base XIII — Regime sancionatório](anexo/base-xiii.md)
+
+[Base XIV — Cessação de prestação de serviços mínimos bancários](anexo/base-xiv.md)
+
+[Base XV — Entrada em vigor](anexo/base-xv.md)
