@@ -14,7 +14,7 @@ e) Elaborar os formulários e as normas de procedimento;
 
 f) Promover e acompanhar a execução anual do PCEDA, procedendo à avaliação das ações desenvolvidas;
 
-g) Nomear um coordenador regional por cada uma das áreas geográficas das direções de serviços veterinários regionais (DSVR), ao qual cabe elaborar os relatórios técnicos de acompanhamento e garantir o cumprimento da legislação em vigor;
+g) Nomear um coordenador regional por cada uma das áreas geográficas das direções de serviços de alimentação e veterinária regionais (DSAVR), ao qual cabe elaborar os relatórios técnicos de acompanhamento e garantir o cumprimento da legislação em vigor;
 
 h) Promover ações de informação, sensibilização e formação em serviço, de acordo com as necessidades inventariadas nas diversas fases do Plano;
 
@@ -22,4 +22,6 @@ i) Autorizar os laboratórios de diagnóstico;
 
 j) Auditar internamente o Plano;
 
-k) Reportar à Comissão, nos termos do Plano Nacional de Controlo Plurianual Integrado, os resultados do controlo que resultam da implementação das medidas de erradicação da doença.
+k) (Revogada.)
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 222/2012 - Diário da República n.º 199/2012, Série I de 2012-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2012-176353), em vigor a partir de 2012-10-20

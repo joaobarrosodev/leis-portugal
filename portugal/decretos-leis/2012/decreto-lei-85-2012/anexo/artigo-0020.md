@@ -1,17 +1,31 @@
-###### Artigo 20.º — Resultados do rastreio
+###### Artigo 20.º — Resultados dos rastreios
 
-1 - Os efetivos com resultado negativo no rastreio adquirem o estatuto sanitário indemne (A4).
+1 - A realização do primeiro rastreio aos suínos reprodutores, determina que:
 
-2 - Os efetivos com resultado positivo no rastreio adquirem ou mantêm a classificação sanitária de efetivos infetados (A2).
+a) Se a totalidade dos animais sujeitos ao rastreio apresentar resultados negativos, o efetivo seja sujeito a um segundo rastreio aos suínos de reprodução;
 
-3 - No caso dos efetivos apresentarem resultados duvidosos no rastreio, deve ser repetida a serologia, no prazo de 30 dias, após a data de receção pelo produtor dos resultados serológicos.
+b) Se na exploração um suíno apresentar resultado serológico positivo, o estatuto de efetivo em saneamento (A3) seja retirado, passando o efetivo a ser considerado como positivo (A2);
 
-4 - Se a serologia referida no número anterior:
+c) Se os suínos apresentarem resultados duvidosos, a serologia seja repetida, no prazo de 30 dias, após a data da notificação pela DGAV dos resultados serológicos.
+
+2 - Se a serologia referida na alínea c) do número anterior:
+
+a) For negativa, o efetivo é sujeito ao segundo rastreio;
+
+c) Se mantiver duvidosa, deve ser novamente repetida até obtenção de um resultado decisório para efetuar o segundo rastreio.
+
+3 - A realização do segundo rastreio aos suínos reprodutores e o primeiro rastreio ao efetivo de engorda, determina que:
+
+a) Se a totalidade dos animais sujeitos ao rastreio apresentar resultados negativos, a exploração adquira o estatuto indemne (A4);
+
+4 - Se a serologia referida na alínea c) do número anterior:
 
 a) For negativa, o efetivo adquire o estatuto indemne (A4);
 
-b) For positiva o efetivo adquire o estatuto infetado (A2);
-
 c) Se mantiver duvidosa, deve ser novamente repetida até obtenção de um resultado decisório para a aquisição do estatuto indemne (A4).
 
-5 - Caso os suínos com resultados serológicos duvidosos já não se encontrem na exploração, deve ser repetida a serologia ao mesmo número de animais, pertencentes à mesma classe etária, estado fisiológico e de saúde animal.
+5 - Caso os suínos com resultados serológicos duvidosos, referidos nos n.os 2 e 4, já não se encontrem na exploração, deve ser repetida a serologia ao mesmo número de animais, pertencentes à mesma classe etária, estado fisiológico e de saúde animal.
+
+6 - Por despacho do diretor-geral de Alimentação e Veterinária e, por um período de tempo a definir, podem ser determinados os procedimentos a adotar no caso de se detetar a presença nos suínos reprodutores de um número de suínos serologicamente positivos não superior a 1 %.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 222/2012 - Diário da República n.º 199/2012, Série I de 2012-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2012-176353), em vigor a partir de 2012-10-20

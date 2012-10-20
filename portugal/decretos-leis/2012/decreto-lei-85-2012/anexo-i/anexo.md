@@ -57,3 +57,5 @@ e) Ter cumprido as medidas de profilaxia médica e sanitária, de acordo com o d
 f) Não ter sido detetado nenhuma exploração infetada, num raio de 5 km à sua volta, ou na área da freguesia, através da implementação do programa de vigilância e controlo a todas as explorações.
 
 10 - O previsto na alínea f) do número anterior não é aplicável se, nestas últimas explorações, as medidas de monitorização e erradicação tiverem sido regularmente aplicadas sob controlo da DGAV, em conformidade com o disposto no Plano, e se estas medidas tiverem de facto evitado a propagação da doença para a exploração em causa.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 222/2012 - Diário da República n.º 199/2012, Série I de 2012-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2012-176353), em vigor a partir de 2012-10-20

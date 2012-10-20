@@ -10,6 +10,8 @@
 
 [Artigo 4.º — Protocolos](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — PLANO DE CONTROLO E ERRADICAÇÃO DA DOENÇA DE AUJESZKY](anexo/anexo.md)
 
 ### Capítulo I — Disposições gerais
@@ -46,33 +48,45 @@
 
 [Artigo 14.º — Avaliação epidemiológica](anexo/artigo-0014.md)
 
-### Capítulo IV — Rastreios
+### Capítulo IV — Rastreio serológico
 
-[Artigo 15.º — Aquisição de estatuto sanitário em saneamento](anexo/artigo-0015.md)
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 222/2012 - Diário da República n.º 199/2012, Série I de 2012-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2012-176353), em vigor a partir de 2012-10-20
 
-[Artigo 16.º — Resultados do rastreio](anexo/artigo-0016.md)
+[Artigo 15.º — Execução](anexo/artigo-0015.md)
 
-### Capítulo V — Rastreio serológico
+[Artigo 16.º — Amostra](anexo/artigo-0016.md)
+
+[Artigo 16.º-A — Soros com resultado prejudicado](anexo/artigo-0016-a.md)
+
+### Capítulo V — Rastreios
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 222/2012 - Diário da República n.º 199/2012, Série I de 2012-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2012-176353), em vigor a partir de 2012-10-20
 
 #### Secção I — Rastreio de avaliação
 
-[Artigo 17.º — Aquisição de estatuto indemne](anexo/artigo-0017.md)
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 222/2012 - Diário da República n.º 199/2012, Série I de 2012-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2012-176353), em vigor a partir de 2012-10-20
+
+[Artigo 17.º — Aquisição de estatuto sanitário em saneamento](anexo/artigo-0017.md)
 
 [Artigo 18.º — Resultados do rastreio](anexo/artigo-0018.md)
 
 #### Secção II — Rastreio de aceitação
 
-[Artigo 19.º — Aquisição direta de estatuto sanitário indemne](anexo/artigo-0019.md)
+[Artigo 19.º — Aquisição de estatuto indemne](anexo/artigo-0019.md)
 
-[Artigo 20.º — Resultados do rastreio](anexo/artigo-0020.md)
+[Artigo 20.º — Resultados dos rastreios](anexo/artigo-0020.md)
 
-#### Secção III — Rastreio de confirmação
+#### Secção III — Rastreio suplementar
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 222/2012 - Diário da República n.º 199/2012, Série I de 2012-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2012-176353), em vigor a partir de 2012-10-20
 
 [Artigo 21.º — Aquisição de estatuto oficialmente indemne](anexo/artigo-0021.md)
 
 [Artigo 22.º — Resultados do rastreio](anexo/artigo-0022.md)
 
-#### Secção IV — Rastreio suplementar
+#### Secção IV — Rastreio de seguimento
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 222/2012 - Diário da República n.º 199/2012, Série I de 2012-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2012-176353), em vigor a partir de 2012-10-20
 
 [Artigo 23.º — Manutenção de estatuto sanitário indemne](anexo/artigo-0023.md)
 
@@ -82,7 +96,9 @@
 
 [Artigo 26.º — Resultados do rastreio de efetivo oficialmente indemne](anexo/artigo-0026.md)
 
-#### Secção V — Rastreio de seguimento
+#### Secção V — Rastreio adicional
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 222/2012 - Diário da República n.º 199/2012, Série I de 2012-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2012-176353), em vigor a partir de 2012-10-20
 
 [Artigo 27.º — Reações serológicas positivas em efetivos indemnes](anexo/artigo-0027.md)
 
@@ -96,17 +112,19 @@
 
 [Artigo 32.º — Outros resultados de efetivos oficialmente indemnes](anexo/artigo-0032.md)
 
-#### Secção VI — Rastreio adicional
+#### Secção VI — Rastreios específicos
 
-[Artigo 33.º — Execução do rastreio serológico](anexo/artigo-0033.md)
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 222/2012 - Diário da República n.º 199/2012, Série I de 2012-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2012-176353), em vigor a partir de 2012-10-20
 
-[Artigo 34.º — Amostra](anexo/artigo-0034.md)
+[Artigo 33.º — Rastreio serológico nos efetivos positivos (A2)](anexo/artigo-0033.md)
+
+[Artigo 34.º — Rastreio serológico nos suínos de substituição nascidos e criados na própria exploração](anexo/artigo-0034.md)
 
 [Artigo 35.º — Rastreio serológico nos centros de colheita de sémen](anexo/artigo-0035.md)
 
-[Artigo 36.º — Amostragem serológica em matadouros](anexo/artigo-0036.md)
+[Artigo 36.º — Rastreios serológicos em matadouros](anexo/artigo-0036.md)
 
-[Artigo 37.º — Exceções da obrigatoriedade do rastreio serológico](anexo/artigo-0037.md)
+[Artigo 37.º — Exceções à obrigatoriedade do rastreio serológico](anexo/artigo-0037.md)
 
 [Artigo 38.º — Abate voluntário](anexo/artigo-0038.md)
 
@@ -118,15 +136,17 @@
 
 [Artigo 41.º — Exceções à obrigatoriedade da vacinação](anexo/artigo-0041.md)
 
+[Artigo 41.º-A — Medidas administrativas](anexo/artigo-0041-a.md)
+
 [Artigo 42.º — Região e zona epidemiológica](anexo/artigo-0042.md)
 
 ### Capítulo VII — Movimentação de efetivos de suínos
 
 [Artigo 43.º — Regras gerais](anexo/artigo-0043.md)
 
-[Artigo 44.º — Movimentação de estatuto sanitário desconhecido](anexo/artigo-0044.md)
+[Artigo 44.º — Movimentação de suínos de efetivos de estatuto sanitário desconhecido](anexo/artigo-0044.md)
 
-[Artigo 45.º — Movimentação de suínos de efetivos infetados](anexo/artigo-0045.md)
+[Artigo 45.º — Movimentação de suínos de efetivos positivos](anexo/artigo-0045.md)
 
 [Artigo 46.º — Movimentação de suínos de substituição](anexo/artigo-0046.md)
 
@@ -142,7 +162,7 @@
 
 [Artigo 50.º — Sequestro sanitário](anexo/artigo-0050.md)
 
-[Artigo 51.º — Medidas de profilaxia e polícia sanitária](anexo/artigo-0051.md)
+[Artigo 51.º — Medidas de polícia sanitária](anexo/artigo-0051.md)
 
 ### Capítulo X — Fiscalização e contraordenações
 

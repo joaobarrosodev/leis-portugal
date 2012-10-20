@@ -8,10 +8,12 @@ i) Portugal Continental - Unidade Territorial Estatísticas de Nível III (NUT I
 
 ii) Outras partes do território nacional - Ilhas.
 
-b) Zona epidemiológica é a área geográfica contínua e definida administrativamente, na qual as medidas de combate à doença de Aujeszky são aplicadas de forma idêntica.
+b) Zona epidemiológica é a área geográfica contínua e definida administrativamente, correspondente a uma freguesia ou a um concelho, na qual as medidas de combate à doença de Aujeszky são aplicadas de forma idêntica.
 
-2 - A zona epidemiológica referida na alínea anterior classifica-se como:
+2 - A zona epidemiológica referida na alínea b) do número anterior classifica-se como:
 
-a) «Zona provisoriamente oficialmente indemne» zona epidemiológica que satisfaz as condições definidas no n.º 1 do anexo i do presente Plano e que dele faz parte integrante;
+a) «Zona indemne» zona epidemiológica em que todas as explorações adquiriram a classificação sanitária indemne;
 
-b) «Zona oficialmente indemne» zona epidemiológica que satisfaz as condições definidas no n.º 2 do anexo i do presente Plano e que dele faz parte integrante.
+b) «Zona oficialmente indemne» zona epidemiológica em que todos os efetivos adquiriram a classificação sanitária oficialmente indemne.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 222/2012 - Diário da República n.º 199/2012, Série I de 2012-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2012-176353), em vigor a partir de 2012-10-20

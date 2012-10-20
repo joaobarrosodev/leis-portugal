@@ -1,11 +1,5 @@
-###### Artigo 33.º — Execução do rastreio serológico
+###### Artigo 33.º — Rastreio serológico nos efetivos positivos (A2)
 
-1 - O rastreio serológico deve ser efetuado numa única intervenção.
+As explorações onde tenham sido detetados suínos positivos podem ser sujeitas a medidas específicas, as quais são fixadas por despacho do diretor-geral de Alimentação e Veterinária.
 
-2 - Os suínos submetidos a rastreio são identificados individualmente e de forma indelével.
-
-3 - Sempre que as explorações tenham ao seu dispor um responsável sanitário, a execução dos rastreios serológicos nos efetivos é realizada por aquele ou sob a sua responsabilidade direta.
-
-4 - Fora do caso previsto no número anterior, a execução do rastreio serológico é realizada pelo médico veterinário contratado.
-
-5 - A DGAV pode, em caso de dúvida, determinar a realização de rastreios suplementares para determinação do exato estatuto do efetivo em causa.
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 222/2012 - Diário da República n.º 199/2012, Série I de 2012-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2012-176353), em vigor a partir de 2012-10-20

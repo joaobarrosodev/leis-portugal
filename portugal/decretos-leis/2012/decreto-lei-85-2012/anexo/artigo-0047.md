@@ -8,4 +8,6 @@
 
 4 - Em caso de aquisição de suínos provenientes de várias origens, deve ser atribuída ao efetivo, a classificação sanitária do efetivo com a classificação mais baixa.
 
-5 - Por despacho do diretor-geral de Alimentação e Veterinária pode ser determinada a data a partir da qual as explorações de recria e ou acabamento deixam de poder receber suínos provenientes de efetivos classificados de infetados (A2) ou em saneamento (A3).
+5 - Por despacho do diretor-geral de Alimentação e Veterinária, pode ser determinada a data a partir da qual as explorações de recria e ou acabamento deixam de poder receber suínos provenientes de efetivos classificados de positivos (A2) ou em saneamento (A3).
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 222/2012 - Diário da República n.º 199/2012, Série I de 2012-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2012-176353), em vigor a partir de 2012-10-20

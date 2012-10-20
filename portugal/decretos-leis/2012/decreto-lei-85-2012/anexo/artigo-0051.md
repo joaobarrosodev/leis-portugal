@@ -1,25 +1,27 @@
-###### Artigo 51.º — Medidas de profilaxia e polícia sanitária
+###### Artigo 51.º — Medidas de polícia sanitária
 
 1 - Sempre que numa exploração ou em determinado matadouro seja detetado um animal com suspeita de doença de Aujeszky, a DGAV determina:
 
-a) A colocação da exploração em sequestro sanitário suspendendo temporariamente o estatuto sanitário, se os efetivos forem provenientes de uma exploração indemne (A4) ou oficialmente indemne (A5), até ao cumprimento das medidas previstas no presente Plano ou a suspensão da movimentação dos suínos, nos efetivos com outras classificações sanitárias, exceto nas condições previstas no n.º 2 do artigo 45.º;
+a) A colocação da exploração em sequestro sanitário;
 
-b) A proibição da movimentação de qualquer suíno, de ou para o efetivo atingido, exceto se tiver como destino o matadouro e nas situações previstas nos artigos 43.º a 47.º;
+b) A realização de um rastreio adicional, no prazo de cinco dias úteis após a suspeita, se o efetivo de origem do suíno suspeito tiver a classificação de indemne (A4) ou de oficialmente indemne (A5), adquirindo o efetivo de imediato o estatuto de indemne suspenso (A4S) ou de oficialmente indemne suspeito (A5S), respetivamente;
 
-c) A colheita de material nos animais com suspeita clínica, para isolamento ou identificação do vírus no prazo máximo de dois dias a contar da data de receção da notificação do sequestro;
+c) A realização de um rastreio serológico de acordo com o disposto no artigo 33.º, no prazo de cinco dias úteis após a suspeita, nos efetivos com outras classificações sanitárias, adquirindo os efetivos de imediato o estatuto positivo (A2);
 
-d) A realização de um controlo serológico, nos termos do n.º 3 do artigo 19.º, à totalidade do efetivo reprodutor e por amostragem ao restante efetivo de animais com idade superior a 4 meses de idade, no prazo de trinta dias após a suspeita;
+d) A proibição da movimentação de qualquer suíno de ou para o efetivo atingido, exceto se tiver como destino o matadouro;
 
-e) A realização de um inquérito epidemiológico, que para efeitos do presente Plano, entende-se como o conjunto uniformizado de informação sanitária, elaborado pela DGAV, que se destina à sondagem epidemiológica de uma ocorrência sanitária, sendo efetuado em todas as situações que a DGAV o determine;
+e) A realização de um inquérito epidemiológico, o qual, para efeitos do presente Plano, se entende como o conjunto uniformizado de informação sanitária, elaborado pela DGAV, que se destina à avaliação epidemiológica de uma ocorrência sanitária, sendo efetuado em todas as situações em que a DGAV o determine;
 
 f) A limpeza e desinfeção das instalações e anexos, das áreas e locais de carga, dos veículos de transporte, das matérias ou substâncias provenientes dos animais ou que com eles estiveram em contacto, bem como dos recipientes, utensílios e outros objetos utilizados pelos animais.
 
-2 - No caso previsto na alínea d) do número anterior, o número mínimo de suínos de engorda sujeitos a rastreio na exploração deve ser estatisticamente baseado para um intervalo de confiança de 95 %, para detetar uma seroprevalência de 5 %, podendo o rastreio efetuado aos reprodutores ser fracionado desde que autorizado pela DGAV.
+2 - A DGAV pode ainda determinar a colheita de material nos animais com suspeita clínica, para isolamento ou identificação do vírus.
 
-3 - Se não se confirmar o isolamento ou identificação do vírus ou não se confirmar laboratorialmente qualquer resultado serológico positivo é levantado o sequestro e cessa a suspensão do estatuto sanitário.
+3 - O sequestro da exploração só é levantado quando os efetivos classificados como indemnes suspensos (A4S) ou como oficialmente indemnes suspensos (A5S) adquirirem o estatuto de efetivo indemne (A4) ou de oficialmente indemne (A5), uma vez cumpridos os requisitos previstos nos artigos 27.º a 32.º
 
-4 - Se for confirmada a doença através do isolamento ou identificação do vírus ou a confirmação laboratorial de algum resultado serológico positivo, a exploração adquire o estatuto infetado (A2), devendo a partir dessa data cumprir todas as medidas de profilaxia médica e sanitária aplicáveis.
+4 - Nos efetivos positivos (A2), o sequestro só é levantado quando estes adquirirem o estatuto em saneamento (A3), uma vez cumpridos os requisitos previstos no artigo 33.º
 
-5 - As explorações classificadas como infetadas A2) devem ser colocadas em sequestro, só podendo ser movimentados suínos com destino ao abate, exceto nas situações definidas no presente Plano.
+5 - Se for confirmada a doença através do isolamento ou identificação do vírus, a exploração mantém ou adquire o estatuto positivo (A2), devendo a partir dessa data cumprir todas as medidas de profilaxia médica e sanitária aplicáveis.
 
-6 - Caso se confirme o isolamento ou identificação do vírus, a DSVR pode determinar a realização de rastreios suplementares às explorações situadas na zona epidemiológica onde se localiza a exploração.
+6 - (Revogado.)
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 222/2012 - Diário da República n.º 199/2012, Série I de 2012-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2012-176353), em vigor a partir de 2012-10-20

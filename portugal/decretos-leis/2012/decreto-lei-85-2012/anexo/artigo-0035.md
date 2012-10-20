@@ -1,9 +1,7 @@
 ###### Artigo 35.º — Rastreio serológico nos centros de colheita de sémen
 
-1 - Os efetivos reprodutores dos centros de colheita de sémen têm que ser obrigatoriamente indemnes (A4) e obter a classificação de oficialmente indemnes (A5) ao fim de 12 meses contados a partir da data de entrada em vigor do presente Plano.
+1 - Os efetivos reprodutores dos centros de colheita de sémen têm que ser obrigatoriamente indemnes (A4) ou oficialmente indemnes (A5).
 
-2 - Os reprodutores dos centros de colheita de sémen devem ser testados com intervalos de três meses, para manutenção do estatuto A5.
+2 - Os reprodutores dos centros de colheita de sémen devem ser testados com intervalos de, pelo menos, 4 meses, para manutenção dos estatutos de efetivo indemne (A4) ou de efetivo oficialmente indemne (A5), executando-se, consoante os casos, o rastreio de seguimento.
 
-3 - Se nos rastreios de seguimento e suplementar dos efetivos dos centros de colheita de sémen se verificarem resultados serológicos positivos ou duvidosos, a venda ou cedência de sémen a outras explorações é imediatamente suspensa por determinação da DGAV, não havendo lugar a qualquer compensação do respetivo produtor.
-
-4 - Em caso de incumprimento dos prazos estabelecidos para os rastreios serológicos, a venda ou cedência de sémen é suspensa por determinação da DGAV.
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 222/2012 - Diário da República n.º 199/2012, Série I de 2012-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2012-176353), em vigor a partir de 2012-10-20

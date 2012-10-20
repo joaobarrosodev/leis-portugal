@@ -8,12 +8,14 @@ b) Efetuar a avaliação epidemiológica, sendo responsável pela supervisão ou
 
 c) Assegurar a execução das ações referidas nas alíneas anteriores dentro dos prazos legalmente estabelecidos;
 
-d) Comunicar à respetiva DSVR a execução das ações de profilaxia médica, no prazo de cinco dias úteis, a contar da data da realização da ação, determinando o seu incumprimento a aplicação pela DGAV de medidas de restrição no efetivo, com implicação na suspensão de todo o trânsito da exploração em causa, exceto para abate, a qual se mantém até à apresentação do comprovativo daquela comunicação;
+d) Comunicar à respetiva DSAVR a execução das ações de profilaxia médica, no prazo de cinco dias úteis, a contar da data da realização da ação, determinando o seu incumprimento a aplicação pela DGAV da suspensão de todo o trânsito da exploração em causa, exceto para abate, a qual se mantém até à apresentação do comprovativo daquela comunicação;
 
-e) Comunicar à respetiva DSVR a execução das ações de avaliação epidemiológica, no prazo de cinco dias úteis, a contar da data da realização da ação, determinando o seu incumprimento a aplicação pela DGAV da suspensão de todo o trânsito da exploração em causa, exceto para abate, a qual se mantém até à apresentação do comprovativo daquela comunicação;
+e) Comunicar à respetiva DSAVR a execução das ações de avaliação epidemiológica, no prazo de cinco dias úteis, a contar da data da realização da ação, determinando o seu incumprimento a aplicação pela DGAV da suspensão de todo o trânsito da exploração em causa, exceto para abate, a qual se mantém até à apresentação do comprovativo daquela comunicação;
 
-f) Comunicar à respetiva DSVR toda a suspeita clínica da doença de Aujeszky;
+f) Comunicar à respetiva DSAVR toda a suspeita clínica da doença de Aujeszky;
 
 g) Aconselhar tecnicamente os produtores e comerciantes sobre as medidas de biossegurança e higiossanitárias adequadas;
 
-h) Cumprir os protocolos celebrados com a DGAV para execução das ações acima referidas.
+h) Celebrar protocolos com a DGAV para a execução das ações mencionadas nas alíneas anteriores.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 222/2012 - Diário da República n.º 199/2012, Série I de 2012-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2012-176353), em vigor a partir de 2012-10-20

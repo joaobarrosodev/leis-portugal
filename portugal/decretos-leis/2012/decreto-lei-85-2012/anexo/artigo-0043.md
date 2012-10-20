@@ -1,7 +1,11 @@
 ###### Artigo 43.º — Regras gerais
 
-1 - Sem prejuízo do disposto no Decreto-Lei n.º 142/2006, de 27 de julho, alterado pelos Decretos-Lei n.º 214/2008, de 10 de novembro, e 316/2009, de 29 de outubro, a movimentação dos suínos para exploração em vida está sujeita a prévia autorização da DGAV.
+1 - Sem prejuízo do disposto no Decreto-Lei n.º 142/2006, de 27 de julho, alterado pelos Decretos-Leis n.os 214/2008, de 10 de novembro, 316/2009, de 29 de outubro, e 85/2012, de 5 de abril, a movimentação dos suínos para exploração em vida está sujeita a prévia autorização da DGAV.
 
 2 - Um efetivo só pode receber suínos de outro efetivo com estatuto sanitário igual ou superior.
 
 3 - Em caso de incumprimento do disposto no número anterior, o efetivo adquire o estatuto sanitário do efetivo de origem.
+
+4 - O diretor-geral de Alimentação e Veterinária pode, por despacho, restringir a movimentação dos animais, em função da evolução epidemiológica da doença.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 222/2012 - Diário da República n.º 199/2012, Série I de 2012-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2012-176353), em vigor a partir de 2012-10-20

@@ -1,7 +1,11 @@
 ###### Artigo 30.º — Reações serológicas positivas em efetivos oficialmente indemnes
 
-1 - Para adquirirem o estatuto oficialmente indemne (A5), os efetivos com classificação indemne suspensa (A5S) devem ser sujeitos a um rastreio serológico à totalidade do efetivo reprodutor, e por amostragem aleatória ao restante efetivo com idade superior a 4 meses, no prazo máximo de 30 dias após a data de receção pelo produtor da notificação do resultado laboratorial.
+1 - Para adquirirem o estatuto oficialmente indemne (A5), os efetivos com classificação indemne suspensa (A5S) devem:
 
-2 - Em caso de incumprimento do prazo estabelecido no número anterior, o efetivo perde a classificação sanitária oficialmente indemne suspensa (A5S), e adquire o estatuto de infetado (A2).
+b) Ser sujeitos a um rastreio serológico à totalidade do efetivo reprodutor, nas explorações com animais de reprodução, e ao efetivo de engorda, nas explorações sem animais de reprodução, no prazo máximo de 90 dias, após a data da notificação pela DGAV do resultado laboratorial.
 
-3 - O número mínimo de suínos de engorda objeto de rastreio na exploração é estatisticamente baseado para um intervalo de confiança de 95 %, para detetar uma seroprevalência de 5 %, de acordo com a tabela de amostragem disponível no Portal da Empresa, no Portal do Cidadão e no sítio da Internet da DGAV.
+2 - Caso não sejam cumpridos os prazos estabelecidos nas alíneas a) e b) do número anterior, ou se o abate dos suínos com resultados serológicos positivos e duvidosos não for confirmado pela DGAV antes da data do rastreio, o efetivo perde a classificação sanitária indemne suspensa (A5S) e adquire o estatuto positivo (A2).
+
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 222/2012 - Diário da República n.º 199/2012, Série I de 2012-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2012-176353), em vigor a partir de 2012-10-20
