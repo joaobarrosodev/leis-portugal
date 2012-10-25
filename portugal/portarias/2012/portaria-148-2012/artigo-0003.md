@@ -2,20 +2,16 @@
 
 À Direção de Serviços de Sistemas e Tecnologias da Informação, abreviadamente designada por DSSTI compete:
 
-a) Conceber e propor políticas e estratégias para as tecnologias de informação e comunicação (TIC) do MEC, tendo em vista o incremento e melhoria da qualidade dos serviços prestados, o aumento da eficiência e a racionalização de custos;
+a) Contribuir para a definição das políticas e estratégias em matéria de sistemas de informação de suporte às áreas do planeamento, da gestão financeira e do planeamento da rede escolar;
 
-b) Elaborar, implementar e monitorizar a execução do plano estratégico para as TIC do MEC;
+b) Assegurar a integração dos organismos do MEC e das escolas no sistema de administração financeira do Estado;
 
-c) Conceber e colaborar na implementação de programas de utilização de tecnologia em contexto escolar, em articulação com os restantes serviços do MEC com atribuições nesta matéria;
+c) Assegurar a gestão e operação da infraestrutura tecnológica de suporte ao RAFE - SIC dos serviços do MEC e dos estabelecimentos de ensino não superior;
 
-d) Adotar uma estratégia de governação de TIC que concretize o plano estratégico e defina normas relativas à seleção, aquisição e utilização de infraestruturas tecnológicas e sistemas de informação pelos serviços do MEC e pelas escolas;
+d) Implementar métodos de gestão de qualidade, auditoria e segurança, em consonância com o modelo de governação de TIC adotado no MEC;
 
-e) Assegurar a conceção, gestão e operação das infraestruturas e sistemas de informação, em articulação com os serviços e organismos do MEC e as escolas do ensino pré-escolar, básico e secundário, numa lógica de serviços partilhados;
+e) Assegurar o desenvolvimento e a gestão de sistemas de informação necessários a uma gestão eficaz da rede escolar do ensino não superior;
 
-f) Promover a consolidação e a racionalização de métodos, recursos, processos e infraestruturas tecnológicas nos serviços e organismos do MEC e nas escolas, assegurando, designadamente e nos termos fixados no plano estratégico, a seleção, aquisição, instalação e funcionamento dos equipamentos informáticos, bem como a gestão do seu ciclo de vida;
+f) Assegurar a gestão e operação das infraestruturas tecnológicas da DGPGF.
 
-g) Assegurar a representação do MEC na sua articulação com entidades com atribuições interministeriais ou internacionais na área das TIC;
-
-h) Assegurar a gestão dos contratos com os prestadores externos, a articulação entre estes e o cumprimento dos níveis de serviço contratados;
-
-i) Definir e implementar métodos de gestão de qualidade, auditoria e segurança, em consonância com o modelo de governação de IT adotado.
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 337/2012 - Diário da República n.º 206/2012, Série I de 2012-10-24](https://diariodarepublica.pt/dr/detalhe/portaria/337-2012-192472), em vigor a partir de 2012-10-25
