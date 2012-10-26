@@ -1,3 +1,0 @@
-### CAPÍTULO III — LMR APLICÁVEIS A PRODUTOS DE ORIGEM VEGETAL E ANIMAL
-
-[▼M4](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32008R0299:PT:NOT)

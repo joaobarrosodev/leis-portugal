@@ -23,3 +23,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2010-07-29 | REGULAMENTO (CE) N. o 1097/2009 e mais 2 atos |
 | 2011-01-01 | REGULAMENTO (UE) N. o 304/2010 e mais 3 atos |
 | 2012-01-01 | leis-portugal (ato por identificar) |
+| 2012-10-26 | REGULAMENTO (UE) N. o 310/2011 e mais 16 atos |

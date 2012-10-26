@@ -1,16 +1,12 @@
 ###### Artigo 14.º — Decisões sobre pedidos relativos aos LMR
 
-[▼M4](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32008R0299:PT:NOT)
-
 1. Após recepção do parecer da Autoridade e tendo em conta esse parecer, a Comissão elabora sem demora e, no máximo, no prazo de três meses um dos seguintes actos:
 
-a) Um regulamento relativo à fixação, alteração ou supressão de um LMR. Esse regulamento, que tem por objecto alterar elementos não essenciais do presente regulamento, é aprovado pelo procedimento de regulamentação com controlo a que se refere o n.o 4 do artigo 45.o Por imperativos de urgência, a Comissão pode recorrer ao procedimento de urgência a que se refere o n.o 5 do artigo 45.o para garantir um elevado grau de protecção dos consumidores;
+a) Um regulamento relativo à fixação, alteração ou supressão de um LMR. Esse regulamento, que tem por objecto alterar elementos não essenciais do presente regulamento, é aprovado pelo procedimento de regulamentação com controlo a que se refere o n.º 4 do artigo 45.º Por imperativos de urgência, a Comissão pode recorrer ao procedimento de urgência a que se refere o n.º 5 do artigo 45.º para garantir um elevado grau de protecção dos consumidores;
 
-b) Uma decisão de rejeição do pedido, aprovada pelo procedimento de regulamentação a que se refere o n.o 2 do artigo 45.o.
+b) Uma decisão de rejeição do pedido, aprovada pelo procedimento de regulamentação a que se refere o n.º 2 do artigo 45.º.
 
-[▼B](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32005R0396:PT:NOT)
-
-2. No que diz respeito ao acto a que se refere o n.o 1, serão tomados em conta:
+2. No que diz respeito ao acto a que se refere o n.º 1, serão tomados em conta:
 
 a) Os conhecimentos científicos e técnicos disponíveis;
 
