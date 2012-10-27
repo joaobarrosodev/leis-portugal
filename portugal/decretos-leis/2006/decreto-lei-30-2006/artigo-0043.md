@@ -1,12 +1,14 @@
-###### Artigo 43.º — Relacionamento comercial do comercializador de último recurso
+###### Artigo 43.º — Relacionamento comercial do comercializador de último recurso grossista e dos comercializadores de último recurso retalhistas
 
-1 - Sem prejuízo do disposto no artigo 39.º, o comercializador de último recurso procede à aquisição de gás natural para abastecer os seus clientes em mercados organizados, ou através de contratos bilaterais, mediante a realização de concursos ou através de outros procedimentos definidos na lei.
+1 - Com vista a garantir o abastecimento necessário à satisfação dos contratos com clientes finais, o comercializador de último recurso grossista deve adquirir as quantidades de gás natural que lhe sejam solicitadas pelos comercializadores de último recurso retalhistas, nos termos previstos em legislação complementar, assegurando que o respetivo preço seja o mais baixo de entre os praticados na data da aquisição.
 
-2 - Os contratos estabelecidos de acordo com o disposto no número anterior são aprovados nos termos do Regulamento de Relações Comerciais.
+2 - O comercializador de último recurso grossista deve prestar à ERSE as informações necessárias à aferição do disposto no n.º 1, nos termos a estabelecer no Regulamento Tarifário.
 
-3 - O comercializador de último recurso procede à venda de gás natural, sendo obrigado a fornecer gás natural aos clientes, nos termos do Regulamento de Relações Comerciais, com a observância das demais exigências regulamentares.
+3 - (Revogado.)
 
-4 - O comercializador de último recurso deve aplicar tarifas reguladas de venda aos clientes finais e, a partir da extinção destas, as tarifas transitórias e as tarifas aplicáveis aos clientes finais economicamente vulneráveis legalmente previstas, em todos os casos conforme publicadas pela ERSE, de acordo com o estabelecido no Regulamento Tarifário.
+4 - Os comercializadores de último recurso retalhistas aplicam a clientes finais com consumos anuais iguais ou inferiores a 10 000 m3, a título transitório, as tarifas transitórias de venda previstas no artigo 4.º do Decreto-Lei n.º 74/2012, de 26 de março, e, de forma contínua, aos clientes economicamente vulneráveis, a tarifa social de fornecimento de gás natural prevista no artigo 3.º do Decreto-Lei n.º 101/2011, de 30 de setembro, conforme publicadas pela ERSE, de acordo com o estabelecido no Regulamento Tarifário.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 230/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-2012-192436), em vigor a partir de 2012-10-27
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 74/2012 - Diário da República n.º 61/2012, Série I de 2012-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2012-553917), em vigor a partir de 2012-03-27
 

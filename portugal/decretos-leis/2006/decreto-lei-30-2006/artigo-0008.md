@@ -1,5 +1,9 @@
 ###### Artigo 8.º — Medidas de salvaguarda
 
-1 - Em caso de crise energética como tal definida em legislação específica, nomeadamente de crise súbita no mercado ou de ameaça à segurança de pessoas e bens, enquadrada na definição do regime jurídico aplicável às crises energéticas, o Governo pode adoptar medidas excepcionais de salvaguarda, comunicando essas medidas de imediato à Comissão Europeia, sempre que sejam susceptíveis de provocar distorções de concorrência e afectem negativamente o funcionamento do mercado.
+1 - Em caso de crise repentina no mercado da energia e de ameaça à segurança, física ou outra, das pessoas, dos equipamentos ou instalações ou à integridade da rede, o Governo pode adotar temporariamente as medidas de salvaguarda necessárias, em conformidade com os termos previstos na lei aplicável às crises energéticas e às infraestruturas críticas e no Regulamento (UE) n.º 994/2010, do Parlamento Europeu e do Conselho, de 20 de outubro.
 
-2 - As medidas de salvaguarda, tomadas nos termos do número anterior, devem ser limitadas no tempo, restringidas ao necessário para solucionar a crise ou ameaça que as justificou, minorando as perturbações no funcionamento do mercado de gás natural.
+2 - As medidas de salvaguarda devem provocar o mínimo de perturbações no funcionamento do mercado interno e não podem exceder o estritamente indispensável para sanar as dificuldades que se tenham manifestado.
+
+3 - O Governo comunica de imediato as medidas de salvaguarda adotadas aos outros Estados membros e à Comissão Europeia.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 230/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-2012-192436), em vigor a partir de 2012-10-27

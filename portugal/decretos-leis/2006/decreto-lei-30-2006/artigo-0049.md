@@ -1,15 +1,5 @@
-###### Artigo 49.º — Deveres
+###### Artigo 49.º — Deveres dos consumidores
 
-Constituem deveres dos consumidores:
+Os deveres dos consumidores de gás natural são estabelecidos em legislação complementar.
 
-a) Prestar as garantias a que estejam obrigados por lei;
-
-b) Proceder aos pagamentos a que estiverem obrigados;
-
-c) Contribuir para a melhoria da protecção do ambiente;
-
-d) Contribuir para a melhoria da eficiência energética e da utilização racional de energia;
-
-e) Manter em condições de segurança as suas infra-estruturas e equipamentos, nos termos das disposições legais aplicáveis, e evitar que as mesmas introduzam perturbações fora dos limites estabelecidos regulamentarmente nas redes a que se encontram ligados;
-
-f) Facultar todas as informações estritamente necessárias ao fornecimento de gás natural.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 230/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-2012-192436), em vigor a partir de 2012-10-27

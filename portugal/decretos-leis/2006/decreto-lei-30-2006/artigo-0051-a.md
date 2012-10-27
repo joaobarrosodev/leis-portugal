@@ -14,10 +14,12 @@ e) Garantia que os operadores das redes do SNGN recebem incentivos adequados par
 
 f) Garantia de que os clientes beneficiam do funcionamento eficiente do mercado, através da promoção de uma concorrência efectiva e da garantia de protecção dos consumidores;
 
-g) Contribuição para alcançar padrões elevados de serviço universal do abastecimento de gás natural, para a protecção dos clientes vulneráveis ou em zonas afastadas e para a mudança de comercializador;
+g) Contribuição para alcançar padrões elevados de serviço público de abastecimento de gás natural, para a proteção dos clientes finais economicamente vulneráveis ou em zonas afastadas e para a mudança de comercializador;
 
 h) Contribuição para a emergência de mercados retalhistas transparentes e eficientes, designadamente através da adopção de regulamentação respeitante a disposições contratuais, compromissos com clientes, intercâmbio de dados, posse de dados, responsabilidade de medição de energia e liquidação das transacções;
 
 i) Garantia do acesso dos clientes e comercializadores às redes, bem como o direito dos grandes clientes de celebrar contratos simultaneamente com diversos comercializadores.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 230/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-2012-192436), em vigor a partir de 2012-10-27
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 77/2011 - Diário da República n.º 117/2011, Série I de 2011-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2011-670022)

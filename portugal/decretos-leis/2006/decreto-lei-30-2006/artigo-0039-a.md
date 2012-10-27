@@ -1,32 +1,10 @@
 ###### Artigo 39.º-A — Relações com os clientes
 
-1 - O contrato de fornecimento de gás natural está sujeito à forma escrita.
+1 - O contrato de fornecimento de gás natural está sujeito à forma escrita, devendo especificar os elementos e conter as garantias estabelecidas em legislação complementar.
 
-2 - Sem prejuízo de outros requisitos previstos na lei, o contrato de fornecimento de gás natural deve especificar os seguintes elementos e conter as seguintes garantias:
+2 - (Revogado).
 
-a) A identificação completa e o endereço do comercializador, bem como o código de identificação da instalação de consumo;
-
-b) Os serviços fornecidos e os níveis de qualidade desses serviços, suas características e data do início de fornecimento de gás natural, bem como a especificação dos meios de pagamento ao dispor dos clientes, bem como as condições normais de acesso e utilização dos serviços do comercializador;
-
-c) O tipo de serviços de manutenção, caso sejam oferecidos;
-
-d) Integrar as informações sobre os direitos dos consumidores, incluindo o tratamento de reclamações, as quais devem ser comunicadas de forma clara, nomeadamente através das respectivas páginas na Internet;
-
-e) A duração do contrato, as condições de renovação e termo, bem como as condições de rescisão, devendo especificar se a rescisão importa ou não o pagamento de encargos;
-
-f) A compensação e as disposições de reembolso aplicáveis se os níveis de qualidade dos serviços contratados não forem atingidos, designadamente sobre facturação;
-
-g) A especificação dos meios de pagamento ao dispor dos clientes;
-
-h) O método a utilizar para a resolução de litígios, que deve ser acessível, simples e eficaz;
-
-i) Facultar, a todo o momento, o acesso do cliente aos seus dados de consumo, de forma gratuita;
-
-j) Conceder acesso aos dados do cliente a outro comercializador mediante acordo do cliente, nos termos a estabelecer na lei;
-
-l) Informar os clientes sobre o seu consumo, os preços e as tarifas aplicáveis, com frequência suficiente que lhes permita regular o seu próprio consumo, sem custos adicionais.
-
-3 - As informações sobre as condições contratuais referidas no número anterior devem ser sempre prestadas antes da celebração do contrato.
+3 - As informações sobre as condições contratuais devem ser sempre prestadas antes da celebração do contrato.
 
 4 - As condições gerais devem ser equitativas e transparentes e ser redigidas em linguagem clara e compreensível, assegurando aos clientes escolha quanto aos métodos de pagamento, em conformidade com a legislação vigente que regula o regime aplicável às práticas comerciais desleais das empresas nas relações com os consumidores.
 
@@ -34,8 +12,10 @@ l) Informar os clientes sobre o seu consumo, os preços e as tarifas aplicáveis
 
 6 - Os clientes não podem ser obrigados a efectuar qualquer pagamento por mudarem de comercializador.
 
-7 - Os clientes devem ser notificados, nos termos previsto no Regulamento de Relações Comerciais, de qualquer intenção de alterar as condições contratuais e informados do seu direito de rescisão quando da notificação.
+7 - Os clientes devem ser notificados, nos termos previsto no Regulamento de Relações Comerciais, de qualquer intenção de alterar as condições contratuais e informados do seu direito de denúncia quando da notificação.
 
-8 - Os comercializadores devem notificar directamente os seus clientes de qualquer aumento dos encargos resultante de alteração de condições contratuais, previamente à entrada em vigor do aumento, podendo os clientes rescindir os contratos se não aceitarem as novas condições que lhes sejam notificadas pelos respectivos comercializadores.
+8 - Os comercializadores devem notificar os seus clientes de qualquer aumento dos encargos resultante de alteração de condições contratuais, previamente à entrada em vigor do aumento, podendo os clientes denunciar de imediato os contratos se não aceitarem as novas condições que lhes sejam notificadas pelos respetivos comercializadores.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 230/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-2012-192436), em vigor a partir de 2012-10-27
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 77/2011 - Diário da República n.º 117/2011, Série I de 2011-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2011-670022)

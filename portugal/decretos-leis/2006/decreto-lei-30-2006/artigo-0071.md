@@ -4,16 +4,22 @@
 
 2 - Para efeitos da aplicação do presente decreto-lei, são previstos os seguintes regulamentos:
 
-a) O Regulamento do Acesso às Redes, às Infra-Estruturas e às Interligações;
+a) Regulamento do Acesso às Redes, às Infraestruturas e às Interligações;
 
-b) O Regulamento Tarifário;
+b) Regulamento de Operação das Infraestruturas;
 
-c) O Regulamento de Relações Comerciais;
+c) Regulamento da RNTGN;
 
-d) O Regulamento da Qualidade de Serviço;
+d) Regulamento Tarifário;
 
-e) O Regulamento da Rede de Transporte;
+e) Regulamento de Qualidade de Serviço;
 
-f) O Regulamento da Rede de Distribuição;
+f) Regulamento de Relações Comerciais;
 
-g) O Regulamento de Operação das Infra-Estruturas.
+g) Regulamento da RNDGN;
+
+h) Regulamento da Forma de Execução das Obrigações do Operador da RNTGN no Apoio ao Concedente em Matéria de Política Energética, com vista a assegurar o cumprimento das referidas obrigações de forma independente;
+
+i) O regulamento de funcionamento da comissão de auditoria ao cumprimento do Regulamento referido na alínea anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 230/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-2012-192436), em vigor a partir de 2012-10-27

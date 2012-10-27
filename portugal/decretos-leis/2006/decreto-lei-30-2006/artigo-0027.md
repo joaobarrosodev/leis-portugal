@@ -8,6 +8,8 @@
 
 4 - As licenças de distribuição de serviço público, bem como os procedimentos para a sua atribuição, são estabelecidas em legislação complementar.
 
-5 - O disposto nos números anteriores não prejudica o exercício da actividade de distribuição de gás natural para utilização privativa, nos termos a definir em legislação complementar.
+5 - O disposto nos números anteriores não prejudica o exercício da atividade de distribuição de gás natural para utilização privativa ou em redes de distribuição fechada, nos termos a definir em legislação complementar.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 230/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-2012-192436), em vigor a partir de 2012-10-27
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 77/2011 - Diário da República n.º 117/2011, Série I de 2011-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2011-670022)

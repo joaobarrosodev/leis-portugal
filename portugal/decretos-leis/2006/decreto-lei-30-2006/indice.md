@@ -50,7 +50,7 @@
 
 [Artigo 19.º — Operador de armazenamento subterrâneo](artigo-0019.md)
 
-[Artigo 20.º — Operador da rede de transporte](artigo-0020.md)
+[Artigo 20.º — Operador da RNTGN](artigo-0020.md)
 
 [Artigo 20.º-A — Separação jurídica do operador de terminal de GNL e do operador de armazenamento subterrâneo](artigo-0020-a.md)
 
@@ -58,25 +58,69 @@
 
 [Artigo 21.º — Separação jurídica e patrimonial da atividade de transporte](artigo-0021.md)
 
-[Artigo 21.º-A — Certificação do operador da RNTGN](artigo-0021-a.md)
+[Artigo 21.º-A — Aprovação, designação e certificação do operador da RNTGN](artigo-0021-a.md)
 
 [Artigo 21.º-B — Reapreciação das condições de certificação do operador da RNTGN](artigo-0021-b.md)
 
+[Artigo 21.º-C — Certificação relativamente a países terceiros à União Europeia](artigo-0021-c.md)
+
+[Artigo 21.º-D — Recusa de certificação relativamente a países terceiros](artigo-0021-d.md)
+
+[Artigo 21.º-E — Reapreciação da certificação relativamente a países terceiros](artigo-0021-e.md)
+
+[Artigo 21.º-F — Modelos alternativos de separação](artigo-0021-f.md)
+
+[Artigo 21.º-G — Funções do operador da RNTGN no âmbito da política energética](artigo-0021-g.md)
+
 [Artigo 22.º — Qualidade de serviço](artigo-0022.md)
 
-##### Subsecção II — Ligação e acesso às infra-estruturas da RNTIAT
+##### Subsecção II — Operador de transporte independente
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 230/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-2012-192436)
+
+[Artigo 22.º-A — Ativos, equipamento, pessoal e identidade](artigo-0022-a.md)
+
+[Artigo 22.º-B — Deveres do OTI](artigo-0022-b.md)
+
+[Artigo 22.º-C — Independência do OTI](artigo-0022-c.md)
+
+[Artigo 22.º-D — Independência do pessoal e da gestão do OTI](artigo-0022-d.md)
+
+[Artigo 22.º-E — Órgão de supervisão](artigo-0022-e.md)
+
+[Artigo 22.º-F — Programa de conformidade](artigo-0022-f.md)
+
+[Artigo 22.º-G — Responsável pela conformidade](artigo-0022-g.md)
+
+[Artigo 22.º-H — Funções do responsável pela conformidade](artigo-0022-h.md)
+
+[Artigo 22.º-I — Poderes do responsável pela conformidade](artigo-0022-i.md)
+
+[Artigo 22.º-J — Poderes para tomar decisões de investimento](artigo-0022-j.md)
+
+[Artigo 22.º-K — Ligação à RNTGN](artigo-0022-k.md)
+
+##### Subsecção III — Ligação e acesso às infraestruturas da RNTIAT
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 230/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-2012-192436)
 
 [Artigo 23.º — Ligação à RNTGN](artigo-0023.md)
 
 [Artigo 24.º — Acesso regulado às infra-estruturas da RNTIAT](artigo-0024.md)
 
-[Artigo 24.º-A — Infra-estruturas de armazenamento subterrâneo em regime de acesso negociado](artigo-0024-a.md)
+[Artigo 24.º-A — Infraestruturas de armazenamento subterrâneo em regime de acesso negociado](artigo-0024-a.md)
 
-##### Subsecção III — Relacionamento comercial
+[Artigo 24.º-B — Separação jurídica das atividades de armazenamento subterrâneo em regime de acesso regulado e negociado](artigo-0024-b.md)
 
-[Artigo 25.º — Relacionamento das concessionárias da RNTIAT](artigo-0025.md)
+##### Subsecção IV — Relacionamento comercial
 
-##### Subsecção IV — Planeamento
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 230/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-2012-192436), em vigor a partir de 2012-10-27
+
+[Artigo 25.º — Relacionamento dos operadores da RNTIAT](artigo-0025.md)
+
+##### Subsecção V — Planeamento
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 230/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-2012-192436), em vigor a partir de 2010-10-27
 
 [Artigo 26.º — Planeamento da RNTIAT](artigo-0026.md)
 
@@ -110,7 +154,7 @@
 
 ##### Subsecção IV — Planeamento das redes de distribuição
 
-[Artigo 36.º — Planeamento das redes de distribuição](artigo-0036.md)
+[Artigo 36.º — Planeamento da RNDGN](artigo-0036.md)
 
 ##### Subsecção V — Redes de distribuição fechadas
 
@@ -128,7 +172,7 @@
 
 [Artigo 38.º — Separação jurídica da actividade](artigo-0038.md)
 
-[Artigo 38.º-A — Direitos e deveres do comercializador](artigo-0038-a.md)
+[Artigo 38.º-A — Direitos e deveres dos comercializadores em regime de mercado](artigo-0038-a.md)
 
 ##### Subsecção II — Relacionamento comercial
 
@@ -146,7 +190,7 @@
 
 [Artigo 42.º — Obrigação de fornecimento de gás natural](artigo-0042.md)
 
-[Artigo 43.º — Relacionamento comercial do comercializador de último recurso](artigo-0043.md)
+[Artigo 43.º — Relacionamento comercial do comercializador de último recurso grossista e dos comercializadores de último recurso retalhistas](artigo-0043.md)
 
 #### Secção V — Gestão de mercados organizados
 
@@ -158,11 +202,11 @@
 
 ### Capítulo III — Consumidores
 
-[Artigo 47.º — Direitos](artigo-0047.md)
+[Artigo 47.º — Direitos dos consumidores](artigo-0047.md)
 
 [Artigo 48.º — Direitos de informação](artigo-0048.md)
 
-[Artigo 49.º — Deveres](artigo-0049.md)
+[Artigo 49.º — Deveres dos consumidores](artigo-0049.md)
 
 ### Capítulo IV — Regulação
 
@@ -174,9 +218,11 @@
 
 [Artigo 51.º-A — Objectivos gerais da regulação da ERSE](artigo-0051-a.md)
 
-[Artigo 52.º — Atribuições e competências da regulação no âmbito do SNGN](artigo-0052.md)
+[Artigo 52.º — Competências de regulação da ERSE no âmbito do SNGN](artigo-0052.md)
 
 [Artigo 53.º — Direito de acesso à informação](artigo-0053.md)
+
+[Artigo 53.º-A — Separação contabilística](artigo-0053-a.md)
 
 [Artigo 54.º — Dever de informação](artigo-0054.md)
 
