@@ -24,31 +24,35 @@
 
 12 - Sem prejuízo do disposto nos números anteriores, os condutores dos veículos com matrícula estrangeira que circulem em território nacional e transitem em infra-estruturas rodoviárias que apenas disponham de um sistema de cobrança electrónica de portagens e cujo período de permanência em território nacional não justifique a entrega do DT aos mesmos podem optar por realizar o pagamento das taxas de portagem consentindo que, à semelhança do sistema de pós-pagamento, nos termos do disposto nos n.os 7 e 8 do artigo 17.º, as concessionárias e subconcessionárias procedam à cobrança de portagens com base no registo de imagem da matrícula do veículo em causa, relativamente a cada uma das passagens pelos pórticos de portagem.
 
-13 - Para efeitos do disposto no número anterior, pode optar-se por uma das seguintes modalidades:
+13 - Para efeitos do disposto no número anterior, os condutores dos veículos de matrícula estrangeira podem optar por uma das seguintes modalidades de pagamento:
 
-a) Pré-carregamento válido por cinco dias úteis nas infra-estruturas rodoviárias que apenas disponham de um sistema de cobrança electrónica de portagens;
+a) Pré-carregamento de um montante predefinido, válido por um ano a contar da data da ativação, para utilização exclusiva nas infraestruturas rodoviárias que apenas disponham de um sistema de cobrança eletrónica de portagens;
 
 b) Pré-carregamento válido para trajectos predefinidos nas infra-estruturas rodoviárias que apenas disponham de um sistema de cobrança electrónica de portagens, a realizar em datas predefinidas.
 
 c) Título pré-pago de utilização livre nas infra-estruturas rodoviárias que apenas disponham de um sistema de cobrança electrónica de portagens, com pré-pagamento único de uma quantia fixa de (euro) 20, independentemente do número de viagens realizadas, e com a validade de três dias, pelo qual podem optar os condutores dos veículos ligeiros.
 
-14 - A adesão à opção prevista no n.º 12 pode ser efectuada através de sítio próprio na Internet ou nas áreas de serviço das infra-estruturas rodoviárias referidas no número anterior ou, ainda, em outros locais que as ECP considerem adequados.
+d) Adesão a pagamento automático, válida por um prazo de 30 dias, através da utilização de um cartão de crédito válido, no qual é autorizado o débito dos montantes devidos pela utilização exclusiva de infraestruturas rodoviárias que apenas disponham de um sistema de cobrança eletrónica de portagens.
+
+14 - A adesão às opções previstas no n.º 13 encontra-se sujeita ao pagamento de uma taxa que repercuta adequadamente os custos incorridos com a prestação deste serviço, devendo ser efetuada através de canais próprios disponibilizados pela EP - Estradas de Portugal, S. A., ou, com exceção da opção prevista na alínea d) do n.º 13, nas áreas de serviço das infraestruturas rodoviárias referidas no número anterior, em outros locais que as ECP considerem adequados, e através de sítio próprio na Internet.14 - A adesão à opção prevista no n.º 12 pode ser efectuada através de sítio próprio na Internet ou nas áreas de serviço das infra-estruturas rodoviárias referidas no número anterior ou, ainda, em outros locais que as ECP considerem adequados.
 
 15 - Apenas é permitida, no máximo, a aquisição anual de seis títulos pré-pagos previstos na alínea c) do n.º 13.
 
 16 - Os condutores dos veículos de matrícula estrangeira que optem pela adesão à opção prevista no n.º 12, através de sítio próprio na Internet, devem utilizar o sistema de pagamento automático previsto na alínea a) do n.º 1 do artigo 16.º, utilizando para o efeito um cartão de crédito válido, no qual é debitado:
 
-a) O pré-carregamento, nos termos do n.º 7, no caso de adesão à modalidade prevista na alínea a) do n.º 13;
+a) O valor pré-carregado, no caso de adesão à modalidade prevista na alínea a) do n.º 13;
 
 b) O preço do trajecto predefinido, no caso de adesão à modalidade prevista na alínea b) do n.º 13;
 
 c) O preço do título pré-pago, no caso de adesão à modalidade prevista na alínea c) do n.º 13.
 
-17 - Na situação prevista no número anterior, no caso de adesão à modalidade prevista na alínea a) do n.º 13, os condutores dos veículos de matrícula estrangeira podem solicitar, junto das ECP, o reembolso do saldo não utilizado do pré-carregamento, sendo considerados todos os carregamentos feitos com um cartão de crédito válido, realizado nos termos do n.º 7, no momento em que findem a adesão à opção prevista na alínea a) do n.º 13.
+17 - Na situação prevista no número anterior, exclusivamente no caso da adesão através de sítio próprio na Internet à modalidade prevista na alínea a) do n.º 13, os condutores dos veículos de matrícula estrangeira podem solicitar, junto das ECP, nos termos e condições por estas definidas no momento da adesão, o reembolso do saldo não utilizado do pré-carregamento, sendo considerados todos os carregamentos feitos com um cartão de crédito válido.
 
 18 - A utilização da opção prevista no n.º 12 implica que, à semelhança do sistema de pós-pagamento, ao valor da taxa de portagem sejam acrescidos os respectivos custos administrativos, nos termos do artigo 21.º
 
 19 - Os custos administrativos devidos no caso da opção pela modalidade prevista na alínea c) do n.º 13 já se encontram incluídos no valor previsto naquela disposição legal.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 343/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/portaria/343-2012-192439), em vigor a partir de 2012-10-27
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 135-A/2011 - Diário da República n.º 66/2011, 1º Suplemento, Série I de 2011-04-04](https://diariodarepublica.pt/dr/detalhe/portaria/135-a-2011-319371), em vigor a partir de 2011-04-05
 

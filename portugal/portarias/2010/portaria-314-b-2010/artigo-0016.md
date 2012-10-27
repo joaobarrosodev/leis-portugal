@@ -1,6 +1,6 @@
 ###### Artigo 16.º — Sistemas de pagamento
 
-1 - A cobrança electrónica de portagens e de outros serviços de adesão voluntária, através do DE, é efectuada, obrigatoriamente, com recurso aos seguintes sistemas de pagamento:
+1 - Sem prejuízo do disposto no artigo 18.º, a cobrança eletrónica de portagens e de outros serviços de adesão voluntária deve ser efetuada com recurso aos seguintes sistemas de pagamento:
 
 a) Sistema de pagamento automático, ao abrigo de um contrato com uma ECP, autorizando o débito em conta dos montantes devidos, caso o proprietário do veículo opte por um DEM ou por um DECP, ou, ainda, no caso dos veículos de matrícula estrangeira, por um DT;
 
@@ -15,5 +15,7 @@ c) Sistema de pré-pagamento anónimo, através do qual o proprietário do veíc
 4 - A SIEV, S. A., ao abrigo das normas legais referidas no artigo 3.º, emite as normas e os regulamentos necessários à implementação e à operacionalização dos sistemas de pagamento.
 
 5 - Os proprietários dos veículos que adiram ao sistema de pagamento previsto na alínea c) do n.º 1 e que pretendam circular em infra-estruturas rodoviárias que disponham de via de pagamento manual têm de utilizar esta via.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 343/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/portaria/343-2012-192439), em vigor a partir de 2012-10-27
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 1033-C/2010 - Diário da República n.º 194/2010, 1º Suplemento, Série I de 2010-10-06](https://diariodarepublica.pt/dr/detalhe/portaria/1033-c-2010-405304), em vigor a partir de 2010-10-07

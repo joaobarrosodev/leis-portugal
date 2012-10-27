@@ -16,8 +16,10 @@ d) As condições de acreditação e de certificação de entidades e de tecnolo
 
 4 - A presente portaria estabelece, também, o regime aplicável aos veículos de matrícula estrangeira, tendo em vista o pagamento de portagens durante o período de permanência em território nacional, em vias que apenas disponham de um sistema de cobrança electrónica, bem como o respectivo meio de pagamento associado, nos termos dos n.os 1 e 2 do artigo 7.º do Decreto-Lei n.º 112/2009, de 18 de Maio.
 
-5 - A presente portaria fixa o valor dos custos administrativos devidos no caso de o pagamento da taxa de portagem ser realizado em momento posterior ao do evento que lhe der causa, nos termos do disposto no n.º 5 do artigo 4.º-A do Decreto-Lei n.º 112/2009, de 18 de Maio, alterado pela Lei n.º 46/2010, de 7 de Setembro, conjugado com o n.º 4 do artigo 5.º da Lei n.º 25/2006, de 30 de Junho, alterada pela Lei n.º 67-A/2007, de 31 de Dezembro, pelo Decreto-Lei n.º 113/2009, de 18 de Maio, e pela Lei n.º 46/2010, de 7 de Setembro.
+5 - A presente portaria fixa o valor dos custos administrativos devidos no caso de o pagamento de taxas de portagem ser realizado através da adesão a determinadas modalidades de pagamento pelos condutores dos veículos de matrícula estrangeira ou através do sistema de pós-pagamento e em caso de contraordenação.
 
 6 - A presente portaria determina, ainda, o valor das tarifas a cobrar pela SIEV - Sistema de Identificação Electrónica de Veículos, S. A. (SIEV, S. A.), nos termos do n.º 3 do artigo 8.º do Decreto-Lei n.º 111/2009, de 18 de Maio.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 343/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/portaria/343-2012-192439), em vigor a partir de 2012-10-27
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 1033-C/2010 - Diário da República n.º 194/2010, 1º Suplemento, Série I de 2010-10-06](https://diariodarepublica.pt/dr/detalhe/portaria/1033-c-2010-405304), em vigor a partir de 2010-10-07
