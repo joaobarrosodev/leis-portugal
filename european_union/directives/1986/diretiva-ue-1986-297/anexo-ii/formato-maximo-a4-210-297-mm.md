@@ -2,13 +2,13 @@
 
 Comunicação relativa a
 
-— homologação ([^8^](http://publications.europa.eu/resource/cellar/9616580d-ca67-4cdc-b21b-adcd72e9d1bb.0018.03/DOC_1#E0011))
+— homologação ([^8^](http://publications.europa.eu/resource/cellar/cd2afe98-2163-45cb-93e6-962746785141.0018.03/DOC_1#E0011))
 
-— extensão da homologação [(8)](http://publications.europa.eu/resource/cellar/9616580d-ca67-4cdc-b21b-adcd72e9d1bb.0018.03/DOC_1#E0011)
+— extensão da homologação [(8)](http://publications.europa.eu/resource/cellar/cd2afe98-2163-45cb-93e6-962746785141.0018.03/DOC_1#E0011)
 
-— recusa da homologação [(8)](http://publications.europa.eu/resource/cellar/9616580d-ca67-4cdc-b21b-adcd72e9d1bb.0018.03/DOC_1#E0011)
+— recusa da homologação [(8)](http://publications.europa.eu/resource/cellar/cd2afe98-2163-45cb-93e6-962746785141.0018.03/DOC_1#E0011)
 
-— revogação da homologação [(8)](http://publications.europa.eu/resource/cellar/9616580d-ca67-4cdc-b21b-adcd72e9d1bb.0018.03/DOC_1#E0011)
+— revogação da homologação [(8)](http://publications.europa.eu/resource/cellar/cd2afe98-2163-45cb-93e6-962746785141.0018.03/DOC_1#E0011)
 
 de um modelo de tractor nos termos da Directiva 86/297/CEE,
 
@@ -20,11 +20,11 @@ Razão da extensão: …
 
 0.2. Modelo do tractor:
 
-0.3. Meios de identificação do modelo, se indicado no tractor ([^9^](http://publications.europa.eu/resource/cellar/9616580d-ca67-4cdc-b21b-adcd72e9d1bb.0018.03/DOC_1#E0012)):
+0.3. Meios de identificação do modelo, se indicado no tractor ([^9^](http://publications.europa.eu/resource/cellar/cd2afe98-2163-45cb-93e6-962746785141.0018.03/DOC_1#E0012)):
 
 0.3.1. Localização dessa marcação:
 
-0.4. Categoria do veículo ([^10^](http://publications.europa.eu/resource/cellar/9616580d-ca67-4cdc-b21b-adcd72e9d1bb.0018.03/DOC_1#E0013)):
+0.4. Categoria do veículo ([^10^](http://publications.europa.eu/resource/cellar/cd2afe98-2163-45cb-93e6-962746785141.0018.03/DOC_1#E0013)):
 
 0.5. Nome e endereço do fabricante:
 

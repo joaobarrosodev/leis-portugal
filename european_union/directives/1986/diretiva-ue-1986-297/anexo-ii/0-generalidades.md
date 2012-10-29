@@ -8,7 +8,7 @@
 
 0.3.1. Chapa do fabricante (localização e modo de fixação)
 
-0.4. Categoria do veículo ([^7^](http://publications.europa.eu/resource/cellar/9616580d-ca67-4cdc-b21b-adcd72e9d1bb.0018.03/DOC_1#E0010)):
+0.4. Categoria do veículo ([^7^](http://publications.europa.eu/resource/cellar/cd2afe98-2163-45cb-93e6-962746785141.0018.03/DOC_1#E0010)):
 
 0.5. Nome e endereço do fabricante:
 
