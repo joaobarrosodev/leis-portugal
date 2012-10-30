@@ -140,8 +140,6 @@
 
 [Artigo 46.º — Documento de cobrança](anexo-i/artigo-0046.md)
 
-[Artigo 46.º — Documento de cobrança](anexo-i/artigo-0046-2.md)
-
 [Artigo 47.º — Privilégio creditório](anexo-i/artigo-0047.md)
 
 [Artigo 48.º — Prescrição](anexo-i/artigo-0048.md)

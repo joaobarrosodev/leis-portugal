@@ -8,6 +8,10 @@
 
 4 - Havendo lugar a liquidação do imposto pelos sujeitos passivos referidos no n.º 3 do artigo 2.º, excepto tratando-se de situações em que há lugar à sujeição simultânea das verbas 1.1 e 1.2 da tabela geral, o imposto é pago nos prazos, termos e condições definidos no artigo 36.º do CIMT.
 
+5 - Havendo lugar a liquidação do imposto a que se refere verba n.º 28 da Tabela Geral, o imposto é pago nos prazos, termos e condições definidos no artigo 120.º do CIMI.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 55-A/2012 - Diário da República n.º 209/2012, 1º Suplemento, Série I de 2012-10-29](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2012-146237), em vigor a partir de 2012-10-30
+
 > Alterado pelo/a Artigo 97.º do/a [Lei n.º 3-B/2010 - Diário da República n.º 82/2010, 1º Suplemento, Série I de 2010-04-28](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), em vigor a partir de 2010-04-29
 
 > Alterado pelo/a Artigo 82.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01

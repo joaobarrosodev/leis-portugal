@@ -32,6 +32,10 @@ f) Os direitos de propriedade industrial, direitos de autor e direitos conexos r
 
 5 - Nas transmissões gratuitas, consideram-se domiciliadas em território nacional as pessoas referidas no artigo 16.º do Código do IRS.
 
+6 - Nas situações previstas na verba n.º 28 da Tabela Geral, o imposto é devido sempre que os prédios estejam situados em território português.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 55-A/2012 - Diário da República n.º 209/2012, 1º Suplemento, Série I de 2012-10-29](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2012-146237), em vigor a partir de 2012-10-30
+
 > Alterado pelo/a Artigo 14.º do/a [Lei n.º 39-A/2005 - Diário da República n.º 145/2005, 1º Suplemento, Série I-A de 2005-07-29](https://diariodarepublica.pt/dr/detalhe/lei/39-a-2005-483459), em vigor a partir de 2005-08-03
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 287/2003 - Diário da República n.º 262/2003, Série I-A de 2003-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-2003-447325), em vigor a partir de 2004-01-01

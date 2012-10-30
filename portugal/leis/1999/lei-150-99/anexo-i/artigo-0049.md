@@ -4,6 +4,10 @@
 
 2 - Aplica-se às liquidações do imposto previsto nas verbas 1.1 e 1.2 da tabela geral, com as necessárias adaptações, o disposto nos artigos 41.º a 47.º do CIMT.
 
+3 - Aplica-se às liquidações do imposto previsto na verba n.º 28 da Tabela Geral, com as necessárias adaptações, o disposto no artigo 115.º do CIMI.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 55-A/2012 - Diário da República n.º 209/2012, 1º Suplemento, Série I de 2012-10-29](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2012-146237), em vigor a partir de 2012-10-30
+
 > Alterado pelo/a Artigo 82.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01
 
 > Aditado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 287/2003 - Diário da República n.º 262/2003, Série I-A de 2003-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-2003-447325), em vigor a partir de 2004-01-01

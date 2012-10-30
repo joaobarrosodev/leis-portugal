@@ -8,4 +8,8 @@
 
 4 - O documento de cobrança de cada prestação ou da totalidade do imposto é enviado ao interessado até ao fim do mês anterior ao do pagamento.
 
+5 - Havendo lugar a liquidação do imposto a que se refere verba n.º 28 da Tabela Geral, o documento de cobrança é emitido nos prazos, termos e condições definidos no artigo 119.º do CIMI, com as devidas adaptações.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 55-A/2012 - Diário da República n.º 209/2012, 1º Suplemento, Série I de 2012-10-29](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2012-146237), em vigor a partir de 2012-10-30
+
 > Aditado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 287/2003 - Diário da República n.º 262/2003, Série I-A de 2003-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-2003-447325), em vigor a partir de 2004-01-01

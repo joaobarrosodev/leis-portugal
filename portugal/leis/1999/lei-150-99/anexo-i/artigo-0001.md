@@ -1,6 +1,6 @@
 ###### Artigo 1.º — Incidência objectiva
 
-1 - O imposto do selo incide sobre todos os actos, contratos, documentos, títulos, papéis e outros factos previstos na Tabela Geral, incluindo as transmissões gratuitas de bens.
+1 - O imposto do selo incide sobre todos os atos, contratos, documentos, títulos, papéis e outros factos ou situações jurídicas previstos na Tabela Geral, incluindo as transmissões gratuitas de bens.
 
 2 - Não são sujeitas a imposto as operações sujeitas a imposto sobre o valor acrescentado e dele não isentas.
 
@@ -41,6 +41,8 @@ f) Bens de uso pessoal ou doméstico.
 7 - Os valores e dinheiro depositados em contas conjuntas, guardados em cofres de aluguer ou confiados a qualquer pessoa ou entidade, consideram-se pertencentes em partes iguais aos respectivos titulares, salvo prova em contrário, tanto da Fazenda Nacional como dos interessados.
 
 8 - O disposto no n.º 2 não se aplica às situações previstas na verba n.º 11.2 da Tabela Geral.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 55-A/2012 - Diário da República n.º 209/2012, 1º Suplemento, Série I de 2012-10-29](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2012-146237), em vigor a partir de 2012-10-30
 
 > Alterado pelo/a Artigo 97.º do/a [Lei n.º 3-B/2010 - Diário da República n.º 82/2010, 1º Suplemento, Série I de 2010-04-28](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), em vigor a partir de 2010-04-29
 

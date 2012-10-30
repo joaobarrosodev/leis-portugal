@@ -40,6 +40,10 @@ b) Nas demais transmissões gratuitas, incluindo as aquisições por usucapião,
 
 3 - Não obstante o disposto no n.º 1, nos actos ou contratos da verba 1.1 da tabela geral, são sujeitos passivos do imposto as pessoas singulares ou colectivas para quem se transmitam os bens.
 
+4 - Nas situações previstas na verba n.º 28 da Tabela Geral, são sujeitos passivos do imposto os referidos no artigo 8.º do CIMI.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 55-A/2012 - Diário da República n.º 209/2012, 1º Suplemento, Série I de 2012-10-29](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2012-146237), em vigor a partir de 2012-10-30
+
 > Alterado pelo/a Artigo 97.º do/a [Lei n.º 3-B/2010 - Diário da República n.º 82/2010, 1º Suplemento, Série I de 2010-04-28](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), em vigor a partir de 2010-04-29
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 175/2009 - Diário da República n.º 149/2009, Série I de 2009-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/175-2009-493013), em vigor a partir de 2009-09-01

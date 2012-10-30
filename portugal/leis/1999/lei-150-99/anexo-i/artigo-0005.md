@@ -38,7 +38,11 @@ r) Nas aquisições por usucapião, na data em que transitar em julgado a acçã
 
 s)  (Revogada.)
 
-Nos prémios do bingo, das rifas e do jogo do loto, bem como em quaisquer prémios de sorteios ou de concursos, no momento da atribuição.
+t)Nos prémios do bingo, das rifas e do jogo do loto, bem como em quaisquer prémios de sorteios ou de concursos, no momento da atribuição.
+
+u) Nas situações previstas na verba n.º 28 da Tabela Geral, no momento e de acordo com as regras previstas no CIMI, com as devidas adaptações.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 55-A/2012 - Diário da República n.º 209/2012, 1º Suplemento, Série I de 2012-10-29](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2012-146237), em vigor a partir de 2012-10-30
 
 > Alterado pelo/a Artigo 109.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01
 
