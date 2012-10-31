@@ -38,7 +38,7 @@
 
 #### Secção II — Funcionamento
 
-[Artigo 14.º — Categoria dos coordenadores](artigo-0014.md)
+[Artigo 14.º — Coordenadores](artigo-0014.md)
 
 [Artigo 15.º — Regime de exercício de funções](artigo-0015.md)
 
@@ -46,17 +46,35 @@
 
 [Artigo 17.º — Contagem de tempo de serviço](artigo-0017.md)
 
-[Artigo 18.º — Regime remuneratório](artigo-0018.md)
+[Artigo 18.º — Remuneração e outras atribuições patrimoniais](artigo-0018.md)
+
+[Artigo 18.º-A — Deveres de apresentação e informação](artigo-0018-a.md)
+
+[Artigo 18.º-B — Avaliação de desempenho](artigo-0018-b.md)
 
 ### Capítulo III — Pessoal docente
 
 [Artigo 19.º — Âmbito de aplicação](artigo-0019.md)
 
-#### Secção I — Regime de prestação de serviço
+#### Secção I — Direitos e deveres
 
-#### Secção II — Recrutamento e selecção
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 165-C/2009 - Diário da República n.º 144/2009, 1º Suplemento, Série I de 2009-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-c-2009-479646), em vigor a partir de 2006-08-12
 
-[Artigo 20.º — Regime contratual](artigo-0020.md)
+[Artigo 19.º-A — Regras gerais](artigo-0019-a.md)
+
+[Artigo 19.º-B — Formação](artigo-0019-b.md)
+
+[Artigo 19.º-C — Passaporte especial](artigo-0019-c.md)
+
+[Artigo 19.º-D — Dever de apresentação e informação](artigo-0019-d.md)
+
+[Artigo 19.º-E — Relatórios de actividade](artigo-0019-e.md)
+
+#### Secção II — Modalidade de vinculação e prestação de trabalho
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 165-C/2009 - Diário da República n.º 144/2009, 1º Suplemento, Série I de 2009-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-c-2009-479646), em vigor a partir de 2006-08-12
+
+[Artigo 20.º — Comissão de serviço](artigo-0020.md)
 
 [Artigo 21.º — Contrato](artigo-0021.md)
 
@@ -64,33 +82,53 @@
 
 [Artigo 23.º — Avaliação de desempenho](artigo-0023.md)
 
-[Artigo 24.º — Horário de trabalho](artigo-0024.md)
+[Artigo 24.º — Duração e horário de trabalho](artigo-0024.md)
 
 [Artigo 25.º — Componente lectiva](artigo-0025.md)
 
+[Artigo 25.º-A — Organização da componente lectiva](artigo-0025-a.md)
+
 [Artigo 26.º — Componente não lectiva](artigo-0026.md)
 
-[Artigo 27.º — Férias e feriados](artigo-0027.md)
+[Artigo 27.º — Férias, feriados, faltas e licenças](artigo-0027.md)
+
+[Artigo 27.º-A — Período de férias](artigo-0027-a.md)
+
+[Artigo 27.º-B — Faltas](artigo-0027-b.md)
 
 [Artigo 28.º — Acumulações](artigo-0028.md)
 
 [Artigo 29.º — Regime disciplinar](artigo-0029.md)
 
-[Artigo 30.º — Cessação da prestação de serviço docente no estrangeiro](artigo-0030.md)
+[Artigo 30.º — Cessação da comissão de serviço](artigo-0030.md)
 
-#### Secção III — Remunerações e prestações
+#### Secção III — Recrutamento, selecção e provimento
 
-[Artigo 31.º — Recrutamento](artigo-0031.md)
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 165-C/2009 - Diário da República n.º 144/2009, 1º Suplemento, Série I de 2009-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-c-2009-479646), em vigor a partir de 2006-08-12
 
-[Artigo 32.º — Recrutamento local](artigo-0032.md)
+[Artigo 31.º — Recrutamento e selecção](artigo-0031.md)
+
+[Artigo 31.º-A — Provimento no cargo](artigo-0031-a.md)
+
+[Artigo 32.º — Contratação temporária](artigo-0032.md)
 
 [Artigo 33.º — Não supletividade dos concursos](artigo-0033.md)
 
+#### Secção IV — Remunerações e outras prestações
+
+> Aditado pelo/a [Decreto-Lei n.º 165-C/2009 - Diário da República n.º 144/2009, 1º Suplemento, Série I de 2009-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-c-2009-479646), em vigor a partir de 2006-08-12
+
 [Artigo 34.º — Remunerações](artigo-0034.md)
+
+[Artigo 34.º-A — Despesas de viagens e de transportes](artigo-0034-a.md)
 
 [Artigo 35.º — Reembolso de despesas](artigo-0035.md)
 
+[Artigo 35.º-A — Reembolso de abonos indevidos](artigo-0035-a.md)
+
 [Artigo 36.º — Protecção social](artigo-0036.md)
+
+[Artigo 36.º-A — Protecção no desemprego](artigo-0036-a.md)
 
 ### Capítulo IV — Disposições finais e transitórias
 
@@ -104,7 +142,7 @@
 
 [Artigo 41.º — Professores dos quadros](artigo-0041.md)
 
-[Artigo 42.º — Regime supletivo](artigo-0042.md)
+[Artigo 42.º — Direito subsidiário](artigo-0042.md)
 
 [Artigo 43.º — Reapreciação](artigo-0043.md)
 

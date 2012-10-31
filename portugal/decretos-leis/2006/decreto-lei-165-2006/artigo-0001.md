@@ -4,4 +4,6 @@
 
 2 - Para efeitos do disposto no presente decreto-lei, entende-se por ensino português no estrangeiro a divulgação e o estudo da língua e da cultura portuguesas nos termos do artigo 25.º da Lei de Bases do Sistema Educativo.
 
-3 - O presente decreto-lei aplica-se exclusivamente ao ensino não superior.
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 165-C/2009 - Diário da República n.º 144/2009, 1º Suplemento, Série I de 2009-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-c-2009-479646), em vigor a partir de 2006-08-12

@@ -1,13 +1,15 @@
 ###### Artigo 15.º — Regime de exercício de funções
 
-1 - As funções de coordenador, quando desempenhadas por funcionários ou agentes da Administração Pública, são exercidas em regime de comissão de serviço nos termos do artigo 7.º do Decreto-Lei n.º 427/89, de 7 de Dezembro.
+1 - As funções de coordenador e de adjunto da coordenação são exercidas em comissão de serviço, pelo período de três anos, renovável uma única vez por igual período.
 
-2 - As funções a que se refere o número anterior, quando desempenhadas por indivíduos sem vínculo à Administração Pública, são prestadas em regime de contrato administrativo de provimento.
+2 - A título excepcional e devidamente fundamentado, a comissão de serviço referida no número anterior pode ser renovada por mais dois anos.
 
-3 - As funções de adjunto de coordenação, quando desempenhadas por pessoal com vínculo à Administração Pública, são exercidas em regime de comissão de serviço.
+3 - A renovação da comissão de serviço depende da análise circunstanciada do desempenho do titular do cargo, devendo para o efeito ser por este apresentado relatório detalhado com as actividades realizadas e os resultados obtidos, até 90 dias antes do termo da comissão de serviço.
 
-4 - As funções a que se refere o número anterior, quando desempenhadas por indivíduos sem vínculo à Administração Pública, são prestadas em regime de contrato local.
+4 - A decisão de renovação da comissão de serviço é comunicada aos interessados até 60 dias antes do seu termo.
 
-5 - O contrato local a que se refere o número anterior é promovido pelo chefe da missão diplomática ou posto consular, sob proposta da respectiva estrutura de coordenação, devidamente autorizada pelo dirigente máximo do serviço da administração central do Estado responsável pela organização do ensino português no estrangeiro, sendo o contrato celebrado pelo prazo de um ano, renovável por igual período e por um máximo de três vezes.
+5 - A comissão de serviço pode ser dada por finda a todo o tempo, mediante despacho fundamentado da entidade ou órgão competente pela designação, com aviso prévio de 60 dias.
 
-6 - A assinatura do contrato corresponde, para todos os efeitos legais, ao início de exercício de funções, dispensando-se as demais formalidades legais.
+6 - Aos coordenadores e adjuntos da coordenação aplica-se o Estatuto Disciplinar dos Trabalhadores Que Exercem Funções Públicas, aprovado pela Lei n.º 58/2008, de 9 de Setembro.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 165-C/2009 - Diário da República n.º 144/2009, 1º Suplemento, Série I de 2009-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-c-2009-479646), em vigor a partir de 2006-08-12
