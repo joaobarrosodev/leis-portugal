@@ -1,0 +1,3 @@
+###### Artigo 27.º
+
+Caso os factos estabelecidos definitivamente demonstrem que não estão reunidas as condições enunciadas no artigo 22.º, n.º 1, a Comissão adota, pelo procedimento de exame a que se refere o artigo 39.º, n.º 3, um ato de execução que encerra o inquérito e o processo. O referido ato de execução é publicado no *Jornal Oficial da União Europeia*. O inquérito considera-se encerrado caso nenhum ato de execução seja publicado no prazo referido no artigo 24.º, n.º 4, e as eventuais medidas urgentes de prevenção caducam automaticamente. São restituídos todos os direitos da Pauta Aduaneira Comum cobrados em resultado dessas medidas provisórias.

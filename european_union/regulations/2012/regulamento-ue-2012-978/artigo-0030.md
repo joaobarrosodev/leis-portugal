@@ -1,0 +1,3 @@
+###### Artigo 30.º
+
+Sem prejuízo da secção I do presente capítulo, caso as importações dos produtos incluídos no Anexo I do TFUE provoquem ou ameacem provocar perturbações graves nos mercados da União, em especial numa ou mais regiões ultraperiféricas, ou nos mecanismos reguladores destes mercados, a Comissão, por sua própria iniciativa ou a pedido de um Estado-Membro, após consulta do comité para a organização comum de mercado relevante relativa à agricultura ou pescas, adota, pelo procedimento de exame a que se refere o artigo 39.º, n.º 3, um ato de execução com vista a suspender os regimes preferenciais em relação aos produtos em causa.
