@@ -8,4 +8,6 @@
 
 4 - O relatório técnico previsto neste artigo só pode ser disponibilizado às autoridades administrativas competentes para a realização do inquérito previsto no número anterior ou às autoridades judiciais, quando solicitado pelas mesmas, bem como aos lesados.
 
-5 - O disposto neste artigo não isenta o titular de licença de produção do cumprimento do disposto no Decreto-Lei n.º 164/2001, de 23 de Maio, e demais legislação aplicável.
+5 - O disposto no presente artigo não isenta o titular de licença de produção do cumprimento do disposto no Decreto-Lei n.º 254/2007, de 12 de julho, e demais legislação aplicável.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-07

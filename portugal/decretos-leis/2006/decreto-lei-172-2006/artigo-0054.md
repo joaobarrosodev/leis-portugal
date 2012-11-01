@@ -1,3 +1,5 @@
 ###### Artigo 54.º — Extinção e transmissão de licença de comercialização de último recurso
 
-Sem prejuízo da caducidade prevista no n.º 2 do artigo 73.º do Decreto-Lei n.º 29/2006, de 15 de Fevereiro, à extinção e transmissão da licença de comercialização de último recurso aplicam-se, com as devidas adaptações, as disposições referidas no artigo 49.º
+Sem prejuízo da caducidade prevista no n.º 2 do artigo 73.º do Decreto-Lei n.º 29/2006, de 15 de fevereiro, à extinção e transmissão da licença de comercialização de último recurso aplicam-se, com as devidas adaptações, as disposições referidas no artigo 49.º, com exceção do disposto no n.º 5 do mesmo artigo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-07

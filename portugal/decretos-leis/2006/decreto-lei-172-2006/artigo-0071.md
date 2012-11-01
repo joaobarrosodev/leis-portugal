@@ -29,3 +29,5 @@
 14 - Para os efeitos do disposto no presente artigo, entendem-se por períodos de PIP os períodos para a apresentação dos pedidos de informação prévia a que se refere o n.º 2 do artigo 10.º do Decreto-lei n.º 312/2001, de 10 de Dezembro.
 
 15 - A DGGE dá conhecimento ao operador da RNT das informações favoráveis prestadas aos requerentes e da aceitação destes.
+
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-07

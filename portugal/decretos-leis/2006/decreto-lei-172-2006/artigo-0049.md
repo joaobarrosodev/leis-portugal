@@ -1,19 +1,23 @@
-###### Artigo 49.º — Extinção e transmissão da licença de comercialização
+###### Artigo 49.º — Extinção e transmissão do registo de comercialização
 
-1 - A licença de comercialização de electricidade não está sujeita a prazo de duração, sem prejuízo da sua extinção nos termos do presente decreto-lei.
+1 - O registo da atividade de comercialização de eletricidade não está sujeito a prazo de duração, sem prejuízo da sua extinção nos termos do presente decreto-lei.
 
-2 - A licença de comercialização de electricidade extingue-se por caducidade ou por revogação.
+2 - O registo da atividade de comercialização de eletricidade extingue-se por caducidade ou por revogação.
 
-3 - A extinção da licença por caducidade ocorre em caso de dissolução, cessação da actividade ou aprovação da liquidação da sociedade em processo de insolvência e recuperação de empresas.
+3 - A extinção do registo por caducidade ocorre em caso de morte, dissolução, cessação da atividade ou aprovação da liquidação da sociedade em processo de insolvência e recuperação de empresas.
 
-4 - A licença pode ser revogada pela entidade licenciadora quando o seu titular faltar ao cumprimento dos deveres relativos ao exercício da actividade, nomeadamente:
+4 - Para além das situações previstas na lei, o registo pode ser revogado pela DGEG, na sequência de audiência prévia do requerente nos termos do CPA, quando se verifique a falsidade dos dados e declarações prestados no respetivo pedido ou o seu titular faltar ao cumprimento dos deveres relativos ao exercício da atividade, nomeadamente quando:
 
 a) Não cumprir as determinações impostas pelas autoridades administrativas;
 
-b) Violar reiteradamente o cumprimento das disposições legais e regulamentares aplicáveis ao exercício da actividade licenciada;
+b) Violar reiteradamente o cumprimento das disposições legais e regulamentares aplicáveis ao exercício da atividade;
 
-c) Não cumprir, reiteradamente, com o envio da informação estabelecida na legislação e na regulamentação aplicáveis.
+c) Não cumprir, reiteradamente, com o envio da informação estabelecida na legislação e na regulamentação aplicáveis;
 
-5 - Aplica-se à extinção da licença de comercialização, com as necessárias adaptações, o disposto nos n.os 6 do artigo 23.º, 3 do artigo 24.º e 2 e 3 do artigo 25.º
+d) Não iniciar o exercício da atividade no prazo de um ano após o seu registo, ou, tendo iniciado o seu exercício, o interromper por igual período, sendo esta inatividade confirmada pelo operador da RNT.
 
-6 - Aplica-se à transmissão da licença de comercialização, com as necessárias adaptações, o disposto no artigo 22.º, com excepção dos seus n.os 6 e 7.
+5 - O registo pode ainda ser revogado pela DGEG na sequência de declaração de renúncia apresentada pelo respetivo titular, através do balcão único referido no artigo 6.º do Decreto-Lei n.º 92/2010, de 26 de julho, e com a antecedência mínima de quatro meses relativamente à data pretendida para a produção dos respetivos efeitos, devendo a DGEG, nessa data, proceder à revogação do registo.
+
+6 - O registo da atividade de comercialização é pessoal e intransmissível, com exceção das situações de reestruturação societária.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-07

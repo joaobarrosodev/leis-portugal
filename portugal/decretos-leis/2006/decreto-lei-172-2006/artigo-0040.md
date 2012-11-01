@@ -1,15 +1,25 @@
 ###### Artigo 40.º — Planeamento da RND
 
-1 - Para os efeitos do disposto na alínea e) do n.º 1 do artigo 24.º e no artigo 30.º do Decreto-Lei n.º 29/2006, de 15 de Fevereiro, o planeamento da RND integra os seguintes instrumentos:
+1 - Para os efeitos do disposto na alínea e) do n.º 2 do artigo 35.º e no artigo 41.º do Decreto-Lei n.º 29/2006, de 15 de fevereiro, o planeamento da RND integra os seguintes instrumentos:
 
 a) A caracterização da RND;
 
 b) O plano de desenvolvimento e investimento da rede de distribuição (PDIRD).
 
-2 - No processo de elaboração do PDIRD, o operador da RND deve observar as orientações de política energética contidas nos relatórios de monitorização, os padrões de segurança para planeamento da RND e as demais exigências técnicas e regulamentares, considerar as solicitações de reforço de capacidade de entrega formulados pelos concessionários das redes BT e as licenças de produção atribuídas e ponderar outros pedidos de ligação à rede de centros electroprodutores, promovendo a consulta pública aos agentes de mercado e outras entidades interessadas, tendo em vista a sua participação no processo.
+2 - A caracterização da RND deve conter a informação técnica que permita conhecer a situação da rede, designadamente a capacidade instalada nas subestações.
 
-3 - O PDIRD é enviado para apreciação da DGGE, que o submete a parecer da ERSE.
+3 - O operador da RND deve elaborar o PDIRD, nos anos pares.
 
-4 - A caracterização da RND deve conter a informação técnica que permita conhecer a situação da rede, designadamente a capacidade instalada nas subestações.
+4 - No processo de elaboração do PDIRD, o operador da RND deve ter em consideração, para além dos elementos referidos no artigo 41.º do Decreto-Lei n.º 29/2006, de 15 de fevereiro, os seguintes elementos:
 
-5 - A entidade concessionária da RND deve incluir no PDIRD a identificação dos principais desenvolvimentos futuros da expansão da rede.
+a) A caracterização da RND, ao abrigo do disposto no n.º 2;
+
+b) O RMSA mais recente;
+
+c) Os padrões de segurança para planeamento da RND e as demais exigências técnicas e regulamentares;
+
+d) As solicitações de reforço de capacidade de entrega formuladas pelos concessionários das redes BT e as licenças de produção atribuídas, bem como outros pedidos de ligação à rede de centros eletroprodutores.
+
+5 - O PDIRD deve ser compatível com o PDIRT e incluir a identificação dos principais desenvolvimentos futuros da expansão da rede.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-07

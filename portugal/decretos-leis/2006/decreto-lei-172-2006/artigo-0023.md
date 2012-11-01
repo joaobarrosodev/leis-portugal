@@ -10,4 +10,6 @@
 
 5 - A extinção da licença não exonera o titular do cumprimento de todas as obrigações decorrentes do exercício da actividade a que se encontre vinculado até à data em que a mesma produza efeitos nem prejudica o cumprimento das respeitantes ao encerramento e à remoção das instalações, designadamente em matéria de segurança, protecção e monitorização ambiental.
 
-6 - Sem prejuízo do cumprimento do dever de notificação nos termos gerais, a extinção da licença de produção é divulgada no sítio na Internet da entidade licenciadora e comunicada ao operador da rede e, no caso de centrais hidroeléctricas, à entidade emitente do título de utilização do domínio hídrico.
+6 - Sem prejuízo do cumprimento do dever de notificação nos termos gerais, a extinção da licença de produção é divulgada no sítio na Internet da entidade licenciadora e comunicada ao operador da rede.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-07

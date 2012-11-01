@@ -1,6 +1,6 @@
 ###### Artigo 38.º — Regime de exercício da RND
 
-1 - A concessão para a exploração da RND, que integra a rede de AT e MT, é atribuída mediante contrato de concessão, no qual outorga, em representação do Estado, o ministro responsável pela área da energia, na sequência de realização de concurso público.
+1 - A concessão para a exploração da RND, que integra a rede de AT e MT, é atribuída mediante contrato de concessão, no qual outorga, em representação do Estado, o membro do Governo responsável pela área da energia, na sequência de realização de concurso público.
 
 2 - A concessão é exercida em regime de serviço público, sendo as suas actividades e as instalações que a integram consideradas, para todos os efeitos, de utilidade pública.
 
@@ -10,4 +10,8 @@
 
 5 - A concessão é exercida de acordo com os princípios do Decreto-Lei n.º 29/2006, de 15 de Fevereiro, do presente decreto-lei, da regulamentação aplicável e das bases da concessão.
 
-6 - As bases da concessão da RND constam do anexo III do presente decreto-lei, que dele faz parte integrante.
+6 - As bases da concessão da RND constam do anexo iv do presente decreto-lei, que dele faz parte integrante.
+
+7 - Os custos incorridos pela entidade concessionária em atividades de apoio à supervisão, acompanhamento e fiscalização das suas obrigações apenas podem ser repercutidos na tarifa de uso global do sistema, nos termos da legislação e regulamentos em vigor, mediante autorização prévia da DGEG e desde que tenham sido incorridos de forma justificada e eficiente.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-07

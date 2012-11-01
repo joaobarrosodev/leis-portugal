@@ -24,6 +24,8 @@
 
 [Artigo 7.º — Quota de capacidade de produção de electricidade no âmbito do mercado ibérico](artigo-0007.md)
 
+[Artigo 7.º-A — Competência](artigo-0007-a.md)
+
 #### Secção III — Procedimento de atribuição de licença de produção
 
 [Artigo 8.º — Instrução do pedido de atribuição de licença de produção](artigo-0008.md)
@@ -53,6 +55,10 @@
 [Artigo 19.º — Direitos do titular da licença de produção](artigo-0019.md)
 
 [Artigo 20.º — Deveres do titular da licença de produção](artigo-0020.md)
+
+[Artigo 20.º-A — Autorização para exploração em regime experimental](artigo-0020-a.md)
+
+[Artigo 20.º-B — Licença de exploração](artigo-0021-b.md)
 
 [Artigo 21.º — Vistorias](artigo-0021.md)
 
@@ -84,13 +90,85 @@
 
 [Artigo 32.º-A — Relatório](artigo-0032-a.md)
 
-[Artigo 33.º — Concursos públicos em situações especiais](artigo-0033.md)
+[Artigo 33.º — Procedimentos concursais em situações especiais](artigo-0033.md)
 
 [Artigo 33.º-A — Garantia de potência](artigo-0033-a.md)
 
 [Artigo 33.º-B — Medidas de emergência](artigo-0033-b.md)
 
-### Capítulo III — Exploração da RNT
+[Artigo 33.º-C — Verificação da disponibilidade](artigo-0033-c.md)
+
+### Capítulo III — Produção de eletricidade em regime especial
+
+> Aditado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-01
+
+#### Secção I — Disposições gerais
+
+> Aditado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-07
+
+[Artigo 33.º-D — Condições de exercício](artigo-0033-d.md)
+
+[Artigo 33.º-E — Controlo prévio](artigo-0033-e.md)
+
+[Artigo 33.º-F — Critérios gerais de atribuição da licença de produção ou de admissão de comunicação prévia](artigo-0033-f.md)
+
+[Artigo 33.º-G — Regimes remuneratórios](artigo-0033-g.md)
+
+#### Secção II — Procedimentos de controlo prévio
+
+> Aditado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-07
+
+[Artigo 33.º-H — Competência](artigo-0033-h.md)
+
+[Artigo 33.º-I — Procedimentos e regime jurídico](artigo-0033-i.md)
+
+[Artigo 33.º-J — Instrução do pedido de atribuição de licença de produção](artigo-0033-j.md)
+
+[Artigo 33.º-K — Critérios de seleção de pedidos de atribuição de licenças de produção](artigo-0033-k.md)
+
+[Artigo 33.º-L — Verificação da conformidade da instrução do pedido e decisão de atribuição de licença de produção](artigo-0033-l.md)
+
+[Artigo 33.º-M — Conteúdo da licença de produção](artigo-0033-m.md)
+
+#### Secção III — Regime da licença
+
+> Aditado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-07
+
+[Artigo 33.º-N — Regime aplicável](artigo-0033-n.md)
+
+[Artigo 33.º-O — Duração da licença de produção](artigo-0033-o.md)
+
+[Artigo 33.º-P — Prazos de execução das instalações e caducidade](artigo-0033-p.md)
+
+[Artigo 33.º-Q — Licença e certificado de exploração](artigo-0033-q.md)
+
+#### Secção IV — Procedimento de avaliação de incidências ambientais
+
+> Aditado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-07
+
+[Artigo 33.º-R — Avaliação de incidências ambientais](artigo-0033-r.md)
+
+[Artigo 33.º-S — Procedimento de avaliação de incidências ambientais](artigo-0033-s.md)
+
+[Artigo 33.º-T — Decisão do procedimento de avaliação de incidências ambientais](artigo-0033-t.md)
+
+[Artigo 33.º-U — Consequência da avaliação de incidências ambientais](artigo-0033-u.md)
+
+#### Secção V — Acesso às redes
+
+> Aditado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-07
+
+[Artigo 33.º-V — Taxas](artigo-0033-v.md)
+
+[Artigo 33.º-W — Acesso e funcionamento das redes](artigo-0033-w.md)
+
+[Artigo 33.º-X — Encargos de ligação às redes](artigo-0033-x.md)
+
+[Artigo 33.º-Y — Exploração e inspeções](artigo-0033-y.md)
+
+[Artigo 33.º-Z — Equipamentos e regras técnicas de medição](artigo-0033-z.md)
+
+### Capítulo IV — Exploração da RNT
 
 #### Secção I — Regime de exercício
 
@@ -98,9 +176,15 @@
 
 [Artigo 35.º — Concurso](artigo-0035.md)
 
-#### Secção II — Planeamento da RNT
+[Artigo 35.º-A — Gestão técnica global do SEN](artigo-0035-a.md)
+
+#### Secção II — Atividade de comercialização sujeita a registo
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-07
 
 [Artigo 36.º — Planeamento da RNT](artigo-0036.md)
+
+[Artigo 36.º-A — Procedimento de elaboração do PDIRT](artigo-0036-a.md)
 
 [Artigo 37.º — Informação a disponibilizar nos PDIRT e na caracterização da RNT](artigo-0037.md)
 
@@ -112,6 +196,8 @@
 
 [Artigo 40.º — Planeamento da RND](artigo-0040.md)
 
+[Artigo 40.º-A — Procedimento de elaboração do PDIRD](artigo-0040-a.md)
+
 [Artigo 41.º — Informação a disponibilizar no PDIRD e na caracterização da RND](artigo-0041.md)
 
 [Artigo 42.º — Regime das concessões de distribuição de electricidade em BT](artigo-0042.md)
@@ -120,7 +206,7 @@
 
 [Artigo 44.º — Pagamento aos municípios](artigo-0044.md)
 
-### Capítulo IV — Comercialização de electricidade
+### Capítulo V — Comercialização de electricidade
 
 #### Secção I — Disposição geral
 
@@ -128,17 +214,29 @@
 
 #### Secção II — Procedimentos para a atribuição da licença de comercialização
 
-[Artigo 46.º — Conteúdo da licença de comercialização](artigo-0046.md)
+[Artigo 46.º — Conteúdo do registo de comercialização](artigo-0046.md)
 
-[Artigo 47.º — Atribuição da licença de comercialização](artigo-0047.md)
+[Artigo 47.º — Procedimento para o registo de comercialização](artigo-0047.md)
+
+[Artigo 47.º-A — Listagem de comercializadores de eletricidade registados](artigo-0047-a.md)
 
 [Artigo 48.º — Direitos e deveres dos comercializadores de electricidade](artigo-0048.md)
 
-[Artigo 49.º — Extinção e transmissão da licença de comercialização](artigo-0049.md)
+[Artigo 49.º — Extinção e transmissão do registo de comercialização](artigo-0049.md)
 
 [Artigo 50.º — Informação sobre preços de comercialização de electricidade](artigo-0050.md)
 
+[Artigo 50.º-A — Informação para fins estatísticos](artigo-0050-a.md)
+
+[Artigo 50.º-B — Informação centralizada aos consumidores](artigo-0050-b.md)
+
+[Artigo 50.º-C — Reclamações e pedidos de clientes](artigo-0050-c.md)
+
+[Artigo 50.º-D — Resolução extrajudicial de conflitos](artigo-0050-d.md)
+
 [Artigo 51.º — Reconhecimento de comercializadores](artigo-0051.md)
+
+[Artigo 51.º-A — Comercializador de último recurso](artigo-0051-a.md)
 
 #### Secção III — Comercializador de último recurso
 
@@ -150,17 +248,29 @@
 
 [Artigo 55.º — Aquisição de electricidade pelo comercializador de último recurso](artigo-0055.md)
 
-#### Secção IV — Mercado organizado
+#### Secção IV — Facilitador de mercado
+
+> Aditado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-07
+
+[Artigo 55.º-A — Facilitador de mercado](artigo-0055-a.md)
+
+[Artigo 55.º-B — Atribuição de licença de facilitador de mercado](artigo-0055-b.md)
+
+[Artigo 55.º-C — Direitos e deveres do facilitador de mercado](artigo-0055-c.md)
+
+[Artigo 55.º-D — Extinção e transmissão de licença de facilitador de mercado](artigo-0055-d.md)
+
+#### Secção V — Mercado organizado
 
 [Artigo 56.º — Regime](artigo-0056.md)
 
 [Artigo 57.º — Operadores de mercado](artigo-0057.md)
 
-#### Secção V — Operador logístico de mudança de comercializador
+#### Secção VI — Operador logístico de mudança de comercializador
 
 [Artigo 58.º — Definição](artigo-0058.md)
 
-### Capítulo V — Regulamentação
+### Capítulo VI — Regulamentação
 
 [Artigo 59.º — Regulamentos](artigo-0059.md)
 
@@ -178,11 +288,17 @@
 
 [Artigo 66.º — Regulamento Tarifário](artigo-0066.md)
 
+[Artigo 66.º-A — Regulamento da Segurança de Abastecimento e Planeamento](artigo-0066-a.md)
+
+[Artigo 66.º-B — Regulamento do Procedimento Administrativo de Comunicação Prévia](artigo-0066-b.md)
+
 [Artigo 67.º — Competência para a aprovação e a aplicação dos regulamentos](artigo-0067.md)
 
-### Capítulo VI — Disposições finais e transitórias
+### Capítulo VII — Disposições finais e transitórias
 
 [Artigo 68.º — Taxas administrativas](artigo-0068.md)
+
+[Artigo 68.º-A — Gestão da procura e eficiência no consumo](artigo-0068-a.md)
 
 [Artigo 69.º — Rendas aos municípios](artigo-0069.md)
 
@@ -204,6 +320,14 @@
 
 [Artigo 78.º — Apresentação do PDIRT e do PDIRD](artigo-0078.md)
 
+[Artigo 78.º-A — Reconhecimento mútuo](artigo-0078-a.md)
+
+[Artigo 78.º-B — Validade de permissões administrativas](artigo-0078-b.md)
+
+[Artigo 78.º-C — Desmaterialização de procedimentos](artigo-0078-c.md)
+
+[Artigo 78.º-D — Cooperação administrativa](artigo-0078-d.md)
+
 [Artigo 79.º — Norma revogatória](artigo-0079.md)
 
 [Artigo 80.º — Entrada em vigor](artigo-0080.md)
@@ -212,7 +336,11 @@
 
 [Anexo I — (a que se refere a alínea c) do n.º 3 do artigo 8.º) Elementos do projecto de centro electroprodutor em regime ordinário e outros elementos instrutórios do pedido](anexo-i/anexo.md)
 
-## Anexo II — (a que se refere o n.º 6 do artigo 34.º) Bases da concessão da Rede Nacional de Transporte de Electricidade
+[Anexo II — Elementos do projeto de centro eletroprodutor a partir de fontes de energia renováveis](anexo-ii/anexo.md)
+
+## Anexo III — (a que se refere o n.º 6 do artigo 34.º) Bases da concessão da Rede Nacional de Transporte de Electricidade
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861)
 
 ### Capítulo I — Disposições e princípios gerais
 
@@ -244,6 +372,12 @@
 
 [Base XIII — Propriedade ou posse dos bens](anexo-iii/base-xiii.md)
 
+[Base XIII-A — Objeto social, sede e ações da sociedade](anexo-iii/base-xiii-a.md)
+
+[Base XIII-B — Deliberações e acordos entre acionistas](anexo-iii/base-xiii-b.md)
+
+[Base XIII-C — Financiamento](anexo-iii/base-xiii-c.md)
+
 ### Capítulo III — Obrigações, responsabilidades e fiscalização da concessionária
 
 [Base XIV — Obrigações da concessionária](anexo-iii/base-xiv.md)
@@ -264,7 +398,7 @@
 
 [Base XXII — Informações](anexo-iii/base-xxii.md)
 
-[Base XXIII — Fiscalização](anexo-iii/base-xxiii.md)
+[Base XXIII — Supervisão, acompanhamento e fiscalização](anexo-iii/base-xxiii.md)
 
 [Base XXIV — Auditoria](anexo-iii/base-xxiv.md)
 
@@ -296,7 +430,7 @@
 
 [Base XXXV — Extinção da concessão](anexo-iii/base-xxxv.md)
 
-[Base XXXVI — Rescisão do contrato por incumprimento](anexo-iii/base-xxxvi.md)
+[Base XXXVI — Resolução do contrato por incumprimento](anexo-iii/base-xxxvi.md)
 
 [Base XXXVII — Resgate da concessão](anexo-iii/base-xxxvii.md)
 
@@ -304,7 +438,7 @@
 
 [Base XXXIX — Procedimento para termo da concessão](anexo-iii/base-xxxix.md)
 
-[Base XL — Transmissão e oneração da concessão](anexo-iii/base-xl.md)
+[Base XL — Transmissão e oneração da concessão e dos respetivos bens](anexo-iii/base-xl.md)
 
 ### Capítulo VII — Composição de litígios
 
@@ -314,7 +448,9 @@
 
 [Base XLIII — Disposição transitória](anexo-iii/base-xliii.md)
 
-## Anexo III — (a que se refere o n.º 6 do artigo 38.º) Bases da concessão da Rede Nacional de Distribuição de Electricidade em Média e Alta Tensão
+## Anexo IV — (a que se refere o n.º 6 do artigo 38.º) Bases da concessão da Rede Nacional de Distribuição de Electricidade em Média e Alta Tensão
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861)
 
 ### Capítulo I — Disposições e princípios gerais
 
@@ -394,7 +530,7 @@
 
 [Base XXXIII — Extinção da concessão](anexo-iv/base-xxxiii.md)
 
-[Base XXXIV — Rescisão do contrato por incumprimento](anexo-iv/base-xxxiv.md)
+[Base XXXIV — Resolução do contrato por incumprimento](anexo-iv/base-xxxiv.md)
 
 [Base XXXV — Resgate da concessão](anexo-iv/base-xxxv.md)
 
@@ -410,7 +546,9 @@
 
 [Base XL — Litígios entre a concessionária e os utilizadores da rede de distribuição](anexo-iv/base-xl.md)
 
-## Anexo IV — (a que se refere o n.º 5 do artigo 42.º) Bases das concessões da rede de distribuição de electricidade em baixa tensão
+## Anexo V — (a que se refere o n.º 5 do artigo 42.º) Bases das concessões da rede de distribuição de electricidade em baixa tensão
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861)
 
 ### Capítulo I — Disposições e princípios gerais
 
@@ -494,7 +632,7 @@
 
 [Base XXXV — Extinção da concessão](anexo-v/base-xxxv.md)
 
-[Base XXXVI — Rescisão do contrato por incumprimento](anexo-v/base-xxxvi.md)
+[Base XXXVI — Resolução do contrato por incumprimento](anexo-v/base-xxxvi.md)
 
 [Base XXXVII — Resgate da concessão](anexo-v/base-xxxvii.md)
 
@@ -510,4 +648,6 @@
 
 [Base XLII — Litígios entre a concessionária e os utilizadores da rede de distribuição](anexo-v/base-xlii.md)
 
-[Anexo V — [a que se refere a alínea b) do n.º 2 do artigo 48.º] Medidas de protecção dos consumidores](anexo-vii/anexo.md)
+[Anexo VI — Declaração de habilitação e não impedimento ao exercício da atividade de comercialização de eletricidade](anexo-vi/anexo.md)
+
+[Anexo VII — [a que se refere a alínea b) do n.º 2 do artigo 48.º] Medidas de protecção dos consumidores](anexo-vii/anexo.md)

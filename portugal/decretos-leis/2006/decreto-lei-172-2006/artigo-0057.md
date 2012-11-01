@@ -1,9 +1,21 @@
 ###### Artigo 57.º — Operadores de mercado
 
-1 - Os operadores de mercado são as entidades responsáveis pela gestão do mercado organizado e pela concretização de actividades conexas, nomeadamente a determinação de índices e a divulgação da informação.
+1 - Os operadores de mercado são as entidades responsáveis pela gestão do mercado organizado e pela concretização de atividades conexas, nos termos do número seguinte e da legislação financeira aplicável aos mercados em que se realizam operações a prazo.
 
-2 - Compete aos operadores de mercado fixar os critérios para a determinação dos índices de preços referentes a cada um dos diferentes tipos de contratos.
+2 - São deveres dos operadores de mercado, nomeadamente:
 
-3 - Os operadores de mercado são responsáveis pela divulgação de informação de forma transparente e não discriminatória.
+a) Gerir mercados organizados de contratação de eletricidade;
 
-4 - Cabe ainda aos operadores de mercado a comunicação ao operador da RNT de toda a informação relevante para a verificação das restrições técnicas do sistema e para a gestão da capacidade de interligação.
+b) Assegurar que os mercados referidos na alínea anterior sejam dotados de adequados serviços de liquidação;
+
+c) Fixar os critérios para a determinação dos índices de preços referentes a cada um dos diferentes tipos de contratos;
+
+d) Divulgar informação relativa ao funcionamento dos mercados de forma transparente e não discriminatória, devendo, nomeadamente, publicar informação, agregada por agente, relativa a preços e quantidades transacionadas;
+
+e) Comunicar ao operador da RNT toda a informação relevante para a gestão técnica global do SEN e para a gestão comercial da capacidade de interligação, nos termos do Regulamento de Operação das Redes.
+
+3 - (Revogado.)
+
+4 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-07

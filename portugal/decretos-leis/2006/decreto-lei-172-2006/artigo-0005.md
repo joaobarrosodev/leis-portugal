@@ -5,3 +5,5 @@
 2 - A atribuição de licença de produção de electricidade integra a licença de estabelecimento prevista no RLIE no que respeita às instalações por aquela abrangidas.
 
 3 - A licença de exploração das instalações referidas nos números anteriores é emitida após verificação em vistoria da sua conformidade com os termos da respectiva licença de produção e com as normas legais e os regulamentos em vigor.
+
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-07

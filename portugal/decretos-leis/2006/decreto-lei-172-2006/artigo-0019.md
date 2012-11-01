@@ -8,4 +8,6 @@ b) Vender energia eléctrica em mercados organizados ou através de contratos bi
 
 c) Estabelecer e explorar linhas directas para a comercialização de electricidade a clientes finais.
 
-2 - O exercício do direito de estabelecimento de linhas directas referido na alínea c) do número anterior fica condicionado à impossibilidade de abastecimento de clientes através do acesso às redes do SEN, salvo se for técnica e economicamente mais vantajoso para o SEN, de acordo com a avaliação feita pela entidade licenciadora da instalação eléctrica.
+2 - O exercício do direito de estabelecimento de linhas diretas referido na alínea c) do número anterior fica condicionado à impossibilidade de abastecimento de clientes através do acesso às redes do SEN, salvo se for técnica e economicamente mais vantajoso para o SEN, de acordo com a avaliação feita pela DGEG.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-07

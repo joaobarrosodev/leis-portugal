@@ -1,6 +1,6 @@
 ###### Artigo 32.º-A — Relatório
 
-1 - O relatório de monitorização de segurança referido no artigo anterior, deve abranger a adequação global do sistema eléctrico para resposta à procura de energia eléctrica actual e projectada, contemplando:
+1 - O relatório de monitorização de segurança referido no artigo anterior deve abranger a adequação global do sistema elétrico para resposta à procura de energia elétrica atual e projetada, contemplando:
 
 a) A segurança do funcionamento das redes;
 
@@ -10,7 +10,7 @@ c) As perspectivas de segurança do fornecimento de electricidade, para um perí
 
 d) As intenções de investimento em capacidade de interligação transfronteiriça, pelo menos para os próximos cinco anos.
 
-2 - O relatório referido no número anterior é elaborado em estreita colaboração com o operador da rede de transporte, devendo este, quando adequado, consultar o operador da rede de transporte vizinhos.
+2 - O relatório referido no número anterior é elaborado em estreita colaboração com o operador da rede de transporte, devendo este, quando adequado, consultar os operadores da rede de transporte vizinhos.
 
 3 - A secção do relatório relativa às intenções de investimento em interligações referidas na alínea d) do n.º 1 deve ter em conta:
 
@@ -23,5 +23,7 @@ c) Os padrões previstos para produção, fornecimento, trocas transfronteiriça
 d) Os objectivos nacionais, regionais e europeus de desenvolvimento sustentável, incluindo os projectos prioritários constantes do anexo i da Decisão n.º 1364/2006/CE, do Parlamento Europeu e do Conselho, de 6 de Setembro, que estabelece orientações para as redes transeuropeias de energia.
 
 4 - Os agentes do sector eléctrico têm o dever de prestar à DGEG e ao operador da rede de transporte a informação relevante do relatório referido no n.º 1, devendo estas entidades assegurar a preservação da confidencialidade dos dados utilizados.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-07
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 23/2009 - Diário da República n.º 13/2009, Série I de 2009-01-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2009-602570), em vigor a partir de 2009-01-21

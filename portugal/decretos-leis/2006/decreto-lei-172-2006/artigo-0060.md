@@ -2,8 +2,10 @@
 
 1 - O Regulamento da Rede de Transporte especifica a constituição e a caracterização da rede de transporte e estabelece as condições da sua exploração, nomeadamente no que respeita ao controlo e operação, incluindo relacionamento com as entidades a ela ligadas, à realização de manobras e à execução de trabalhos e respectiva manutenção.
 
-2 - O Regulamento da Rede de Transporte estabelece, ainda, as condições técnicas gerais e particulares aplicáveis à ligação das instalações a ela ligadas, bem como aos sistemas de apoio, medição, protecção e ensaios da rede de transporte e dessas mesmas instalações.
+2 - O Regulamento da Rede de Transporte estabelece, ainda, as condições técnicas gerais e particulares aplicáveis à ligação das instalações ligadas à rede de transporte, bem como aos sistemas de apoio, medição, proteção e ensaios da referida rede e dessas mesmas instalações e, bem assim, as condições e limitações à injeção de potência reativa decorrentes da necessidade de assegurar a fiabilidade e segurança da rede.
 
 3 - Para os efeitos da efectiva ligação à rede de transporte, o Regulamento da Rede de Transporte deve prever o meio e a forma contratual adequados para a formalização das condições técnicas e de segurança de ligação à rede, assim como, no caso dos produtores em regime especial, das demais condições necessárias.
 
 4 - Os utilizadores da RNT ficam obrigados ao cumprimento das disposições constantes do Regulamento da Rede de Transporte.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-07

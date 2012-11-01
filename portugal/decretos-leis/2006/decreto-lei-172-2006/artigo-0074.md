@@ -5,3 +5,5 @@
 2 - Findo o prazo referido no número anterior, os direitos de voto e de natureza patrimonial da participação são imediatamente suspensos na proporção que supere 5% até que a mesma participação seja reduzida para uma percentagem não superior a 5%.
 
 3 - Os direitos patrimoniais referidos no número anterior que caibam à participação afectada são depositados em conta especial aberta junto de instituição de crédito habilitada a receber depósitos em Portugal, sendo proibida a sua movimentação a débito enquanto durar a suspensão.
+
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-07

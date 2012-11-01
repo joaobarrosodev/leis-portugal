@@ -1,0 +1,7 @@
+###### Artigo 33.º-H — Competência
+
+1 - O disposto no artigo 7.º-A aplica-se à competência para a concessão, alteração e revogação da licença de produção dos centros eletroprodutores em regime especial, sem prejuízo do disposto no número seguinte.
+
+2 - Cabe à DGEG a aceitação da comunicação prévia e a emissão da licença de exploração ou do certificado de exploração dos centros eletroprodutores previstos no presente capítulo.
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-07

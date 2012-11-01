@@ -4,7 +4,7 @@
 
 2 - O resgate da concessão processa-se mediante carta registada com aviso de recepção, com, pelo menos, um ano de antecedência em relação à data da efectivação do resgate.
 
-3 - Decorrido o período de aviso de resgate, o Estado assume todos os bens e meios que estejam afectos à concessão à data desse aviso e ainda aqueles que tenham sido adquiridos pela concessionária durante o período de aviso, desde que tenham sido autorizados pelo ministro responsável pela área da energia.
+3 - Decorrido o período de aviso de resgate, o Estado assume todos os bens e meios que estejam afectos à concessão à data desse aviso e ainda aqueles que tenham sido adquiridos pela concessionária durante o período de aviso, desde que tenham sido autorizados pelo membro do Governo responsável pela área da energia.
 
 4 - A assunção de obrigações por parte do Estado é feita sem prejuízo do seu direito de regresso sobre a concessionária pelas obrigações por esta contraídas que tenham exorbitado da gestão normal da concessão.
 
@@ -15,3 +15,5 @@
 7 - Na determinação da indemnização apenas devem ser considerados os bens que tenham sido aprovados pela ERSE para os efeitos de fixação das tarifas de electricidade.
 
 8 - Para os efeitos do cálculo da indemnização prevista na presente base, o valor dos bens que se encontrem anormalmente depreciados ou deteriorados devido a deficiências da concessionária na sua manutenção ou reparação é determinado de acordo com o seu estado de funcionamento efectivo.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-07
