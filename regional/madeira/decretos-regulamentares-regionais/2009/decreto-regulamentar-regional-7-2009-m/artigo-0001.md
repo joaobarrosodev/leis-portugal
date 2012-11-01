@@ -1,3 +1,5 @@
 ###### Artigo 1.º
 
-É aprovada a estrutura orgânica da Direcção Regional do Comércio, Indústria e Energia, publicada em anexo ao presente diploma, do qual faz parte integrante.
+(Revogado.)
+
+> Revogado pelo/a [Decreto Regulamentar Regional n.º 29/2012/M](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/29-2012-191565), publicado em 2012-10-31.

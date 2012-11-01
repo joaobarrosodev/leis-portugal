@@ -1,6 +1,8 @@
 ###### Artigo 3.º
 
-O presente diploma entra em vigor no dia seguinte ao da sua publicação.
+(Revogado.)
+
+> Revogado pelo/a [Decreto Regulamentar Regional n.º 29/2012/M](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/29-2012-191565), publicado em 2012-10-31.
 
 Aprovado em Conselho do Governo Regional em 9 de Julho de 2009.
 
