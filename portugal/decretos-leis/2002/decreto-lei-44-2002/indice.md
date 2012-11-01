@@ -8,7 +8,7 @@
 
 [Artigo 1.º — Objecto](artigo-0001.md)
 
-[Artigo 2.º — Atribuições da autoridade marítima nacional](artigo-0002.md)
+[Artigo 2.º — Atribuições e competências](artigo-0002.md)
 
 #### Secção II — Estrutura da autoridade marítima nacional
 
@@ -75,3 +75,5 @@
 [Artigo 23.º — Disposição revogatória](artigo-0023.md)
 
 [Artigo 24.º — Entrada em vigor](artigo-0024.md)
+
+[Assinatura](assinatura.md)
