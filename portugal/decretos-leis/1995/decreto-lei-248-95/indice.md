@@ -36,7 +36,7 @@
 
 [Artigo 4.º — Comando da Polícia Marítima](anexo/artigo-0004.md)
 
-[Artigo 5.º — Comandante-geral](anexo/artigo-0005.md)
+[Artigo 5.º — Comandante-geral da Polícia Marítima](anexo/artigo-0005.md)
 
 [Artigo 6.º — 2.º comandante-geral](anexo/artigo-0006.md)
 
