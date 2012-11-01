@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1964-04-04 | Directiva 64/225/CEE do Conselho, de 25 de Fevereiro de 1964 |
 | 1973-01-01 | leis-portugal (ato por identificar) |
+| 2012-11-01 | leis-portugal (ato por identificar) |
