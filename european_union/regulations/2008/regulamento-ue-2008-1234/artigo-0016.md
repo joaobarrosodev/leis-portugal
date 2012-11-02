@@ -6,7 +6,7 @@ Se o pedido preencher os requisitos previstos no primeiro parágrafo, a Agência
 
 2. A Agência emite um parecer relativo ao pedido válido referido no n.º 1 no prazo de 60 dias após a sua recepção.
 
-A Agência pode reduzir o período previsto no primeiro parágrafo, tendo em conta a urgência do caso, ou alargá-lo a 90 dias, caso se trate de alterações enumeradas na parte 1 do anexo V.
+A Agência pode reduzir o prazo referido no primeiro parágrafo, tendo em conta a urgência do caso, ou alargá-lo a 90 dias, caso se trate de alterações enumeradas no anexo V, parte 1, ou de um agrupamento de alterações em conformidade com o artigo 7.º, n.º 2, alínea c).
 
 O período previsto no primeiro parágrafo do presente número é de 90 dias para as alterações enumeradas na parte 2 do anexo V.
 
@@ -15,3 +15,5 @@ O período previsto no primeiro parágrafo do presente número é de 90 dias par
 4. Ao parecer relativo ao pedido válido aplicam-se os n.^os^ 1 e 2 do artigo 9.º e os n.^os^ 1 e 2 do artigo 34.º do Regulamento (CE) n.º 726/2004.
 
 No prazo de 15 dias após a adopção do parecer final relativo ao pedido válido, tomam-se as medidas previstas no artigo 17.º
+
+5. O presente artigo não se aplica quando for apresentado um pedido de alteração de tipo II num agrupamento que inclua uma extensão. Nesse caso, aplica-se o procedimento referido no artigo 19.º.

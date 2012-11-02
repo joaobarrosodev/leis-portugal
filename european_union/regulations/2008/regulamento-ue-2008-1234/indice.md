@@ -70,7 +70,9 @@
 
 [Artigo 23.º — Modificação da decisão que concede a autorização de introdução no mercado](artigo-0023.md)
 
-[Artigo 24.º — Aplicação das alterações](artigo-0024.md)
+[Artigo 23.º-A](artigo-0023-a.md)
+
+[Artigo 24.º — Execução das alterações](artigo-0024.md)
 
 ## CAPÍTULO V
 
@@ -84,24 +86,46 @@
 
 [Artigo 28.º — Entrada em vigor](artigo-0028.md)
 
+## ANEXO I
+
+[Extensões das autorizações de introdução no mercado](anexo-i/extensoes-das-autorizacoes-de-introducao-no-mercado.md)
+
+## ANEXO II
+
+[Classificação das alterações](anexo-ii/classificacao-das-alteracoes.md)
+
+## ANEXO III
+
+[Casos que justificam o agrupamento de alterações previsto no artigo 7.º, n.º 2, alínea b)](anexo-iii/casos-que-justificam-o-agrupamento-de-alteracoes-previsto-no.md)
+
+## ANEXO IV
+
+[Elementos a apresentar](anexo-iv/elementos-a-apresentar.md)
+
+## ANEXO V
+
+[PARTE 1:](anexo-v/parte-1.md)
+
+[PARTE 2:](anexo-v/parte-2.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/6b6ad3b2-5608-499e-882d-0010dd1921e1.0018.02/DOC_1#ntc1-L_2008334PT.01000701-E0001) [JO L 311 de 28.11.2001, p. 1](http://publications.europa.eu/resource/oj/JOL_2001_311_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/795b76ea-b9e5-4e52-abfd-57c8d5994add.0018.03/DOC_1#src.E0001)) JO L 311 de 28.11.2001, p. 1.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/6b6ad3b2-5608-499e-882d-0010dd1921e1.0018.02/DOC_1#ntc2-L_2008334PT.01000701-E0002) [JO L 311 de 28.11.2001, p. 67](http://publications.europa.eu/resource/oj/JOL_2001_311_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/795b76ea-b9e5-4e52-abfd-57c8d5994add.0018.03/DOC_1#src.E0002)) JO L 311 de 28.11.2001, p. 67.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/6b6ad3b2-5608-499e-882d-0010dd1921e1.0018.02/DOC_1#ntc3-L_2008334PT.01000701-E0003) [JO L 136 de 30.4.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_136_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/795b76ea-b9e5-4e52-abfd-57c8d5994add.0018.03/DOC_1#src.E0003)) JO L 136 de 30.4.2004, p. 1.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/6b6ad3b2-5608-499e-882d-0010dd1921e1.0018.02/DOC_1#ntc4-L_2008334PT.01000701-E0004) [JO L 159 de 27.6.2003, p. 1](http://publications.europa.eu/resource/oj/JOL_2003_159_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/795b76ea-b9e5-4e52-abfd-57c8d5994add.0018.03/DOC_1#src.E0004)) JO L 159 de 27.6.2003, p. 1.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/6b6ad3b2-5608-499e-882d-0010dd1921e1.0018.02/DOC_1#ntc5-L_2008334PT.01000701-E0005) [JO L 159 de 27.6.2003, p. 24](http://publications.europa.eu/resource/oj/JOL_2003_159_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/795b76ea-b9e5-4e52-abfd-57c8d5994add.0018.03/DOC_1#src.E0005)) JO L 159 de 27.6.2003, p. 24.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/6b6ad3b2-5608-499e-882d-0010dd1921e1.0018.02/DOC_1#ntc6-L_2008334PT.01000701-E0006) [JO L 15 de 17.1.1987, p. 38](http://publications.europa.eu/resource/oj/JOL_1987_015_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/795b76ea-b9e5-4e52-abfd-57c8d5994add.0018.03/DOC_1#src.E0006)) JO L 15 de 17.1.1987, p. 38.
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/6b6ad3b2-5608-499e-882d-0010dd1921e1.0018.02/DOC_1#ntc7-L_2008334PT.01000701-E0007) [JO L 378 de 27.12.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_378_R_TOC).
+> ([^7^](http://publications.europa.eu/resource/cellar/795b76ea-b9e5-4e52-abfd-57c8d5994add.0018.03/DOC_1#src.E0007)) JO L 268 de 3.10.1998, p. 1.
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/6b6ad3b2-5608-499e-882d-0010dd1921e1.0018.02/DOC_1#ntc8-L_2008334PT.01000701-E0008) [JO L 324 de 10.12.2007, p. 121](http://publications.europa.eu/resource/oj/JOL_2007_324_R_TOC).
+> ([^8^](http://publications.europa.eu/resource/cellar/795b76ea-b9e5-4e52-abfd-57c8d5994add.0018.03/DOC_1#src.E0008)) JO L 182 de 2.7.1992, p. 1.
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/6b6ad3b2-5608-499e-882d-0010dd1921e1.0018.02/DOC_1#ntc9-L_2008334PT.01000701-E0009) [JO L 268 de 3.10.1998, p. 1](http://publications.europa.eu/resource/oj/JOL_1998_268_R_TOC).
+> ([^9^](http://publications.europa.eu/resource/cellar/795b76ea-b9e5-4e52-abfd-57c8d5994add.0018.03/DOC_1#src.E0009)) No que respeita à administração parentérica, importa distinguir entre as vias intra-arterial, endovenosa, intramuscular, subcutânea e outras. No que respeita à administração a aves de capoeira, as vias respiratória, oral e ocular (nebulização) utilizadas na vacinação são consideradas vias de administração equivalentes.
 
-> [(^10^)](http://publications.europa.eu/resource/cellar/6b6ad3b2-5608-499e-882d-0010dd1921e1.0018.02/DOC_1#ntc10-L_2008334PT.01000701-E0010) [JO L 182 de 2.7.1992, p. 1](http://publications.europa.eu/resource/oj/JOL_1992_182_R_TOC).
+> ([^10^](http://publications.europa.eu/resource/cellar/795b76ea-b9e5-4e52-abfd-57c8d5994add.0018.03/DOC_1#src.E0010)) JO L 35 de 15.2.1995, p. 1.

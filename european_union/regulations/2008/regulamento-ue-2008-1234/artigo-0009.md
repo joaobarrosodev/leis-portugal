@@ -15,3 +15,7 @@ No prazo de 30 dias após a recepção do parecer desfavorável, o titular pode 
 Se o titular não alterar a notificação em conformidade com o disposto no segundo parágrafo, esta considera-se indeferida por todas as autoridades competentes, tomando-se as medidas previstas no artigo 11.º
 
 4. Nos casos em que tenha sido enviada uma notificação alterada, a autoridade competente do Estado-Membro de referência procede à sua avaliação no prazo de 30 dias após a recepção, tomando-se as medidas previstas no artigo 11.º
+
+5. O presente artigo não se aplica quando for apresentado um pedido de alteração de tipo IB num agrupamento que inclua uma alteração de tipo II e não contenha uma extensão. Nesse caso, aplica-se o procedimento de aprovação prévia referido no artigo 10.º.
+
+O presente artigo não se aplica quando for apresentado um pedido de alteração de tipo IB num agrupamento que inclua uma extensão. Nesse caso, aplica-se o procedimento referido no artigo 19.º.

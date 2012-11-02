@@ -12,6 +12,10 @@ Nos casos em que o parecer da Agência relativo à notificação é favorável, 
 
 No prazo de 30 dias após a recepção do parecer desfavorável, o titular pode enviar à Agência uma notificação alterada, por forma a atender devidamente aos fundamentos invocados nesse parecer.
 
-Se o titular não alterar a notificação em conformidade com o disposto no segundo parágrafo, esta considera-se indeferida, tomando-se as medidas previstas no artigo 17.º
+Se o titular não modificar a notificação em conformidade com o disposto no segundo parágrafo, esta deve considerar-se indeferida.
 
 4. Nos casos em que tenha sido enviada uma notificação alterada, a Agência procede à sua avaliação no prazo de 30 dias após a recepção, tomando-se as medidas previstas no artigo 17.º
+
+5. O presente artigo não se aplica quando for apresentado um pedido de alteração de tipo IB num agrupamento que inclua uma alteração de tipo II e não contenha uma extensão. Nesse caso, aplica-se o procedimento de aprovação prévia referido no artigo 16.º.
+
+O presente artigo não se aplica quando for apresentado um pedido de alteração de tipo IB num agrupamento que inclua uma extensão. Nesse caso, aplica-se o procedimento referido no artigo 19.º.

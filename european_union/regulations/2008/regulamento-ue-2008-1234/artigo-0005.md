@@ -1,7 +1,19 @@
 ###### Artigo 5.º — Recomendação relativa a alterações não previstas
 
-1. Antes da apresentação ou da análise de um pedido de alteração cuja classificação esteja omissa no presente regulamento, um titular ou uma autoridade competente de um Estado-Membro pode solicitar ao grupo de coordenação previsto no artigo 31.º da Directiva 2001/82/CE ou no artigo 27.º da Directiva 2001/83/CE (a seguir designado «o grupo de coordenação») ou, no caso das autorizações de introdução no mercado por procedimento centralizado, à Agência que formulem uma recomendação relativa à classificação da alteração.
+1. Antes da apresentação de um pedido de alteração cuja classificação esteja omissa no presente regulamento, um titular pode solicitar uma recomendação sobre a classificação da alteração do seguinte modo:
 
-A recomendação referida no n.º 1 do presente artigo respeita as orientações previstas na alínea a) do n.º 1 do artigo 4.º e é formulada no prazo de 45 dias após a recepção do pedido e transmitida ao titular, à Agência e às autoridades competentes de todos os Estados-Membros.
+a) À Agência, quando a alteração se referir a uma autorização de introdução no mercado concedida ao abrigo do Regulamento (CE) n.º 726/2004;
+
+b) À autoridade competente do Estado-Membro em causa, quando a alteração se referir a uma autorização de introdução do mercado exclusivamente nacional;
+
+c) À autoridade competente do Estado-Membro de referência, nos restantes casos.
+
+A recomendação referida no primeiro parágrafo deve respeitar as orientações previstas no artigo 4.º, n.º 1. Deve ser formulada no prazo de 45 dias após a receção do pedido e transmitida ao titular, à Agência e ao grupo de coordenação referido no artigo 31.º da Diretiva 2001/82/CE ou no artigo 27.º da Diretiva 2001/83/CE.
+
+O prazo de 45 dias referido no segundo parágrafo pode ser prorrogado por 25 dias quando a autoridade competente o considerar necessário para consultar o grupo de coordenação.
+
+1.-A Antes da análise de um pedido de alteração cuja classificação esteja omissa no presente regulamento, uma autoridade competente de um Estado-Membro pode solicitar ao grupo de coordenação uma recomendação sobre a classificação da alteração.
+
+A recomendação referida no primeiro parágrafo deve respeitar as orientações previstas no artigo 4.º, n.º 1. Deve ser formulada no prazo de 45 dias após a receção do pedido e transmitida ao titular, à Agência e às autoridades competentes de todos os Estados-Membros.
 
 2. A Agência e os dois grupos de coordenação previstos no n.º 1 cooperam a fim de assegurarem a coerência das recomendações formuladas nos termos desse número e publicam essas recomendações após suprimir todas as informações comerciais de carácter confidencial.

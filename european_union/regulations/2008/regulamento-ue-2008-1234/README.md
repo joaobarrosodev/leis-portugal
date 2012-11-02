@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2008-12-12 | Regulamento (CE) n. o 1234/2008 da Comissão, de 24 de Novembro de 2008 |
+| 2012-11-02 | REGULAMENTO (UE) N. o 712/2012 |
