@@ -12,6 +12,10 @@ c) Os subsídios, subvenções e comparticipações de entidades públicas e pri
 
 d) O produto das coimas nas percentagens legalmente atribuídas e custas dos processos de contra-ordenação por si instaurados e instruídos ou concluídos, nos termos da legislação aplicável;
 
-e) Quaisquer receitas que por lei, contrato ou outro título lhe sejam atribuídas.
+e) Até 3 % das receitas de exploração de cada porto integrado em administração portuária, a fixar por despacho dos membros do Governo responsáveis pelas áreas das finanças e do mar;
+
+f) Quaisquer receitas que por lei, contrato ou outro título lhe sejam atribuídas.
 
 3 - As quantias cobradas pela DGRM são fixadas e periodicamente actualizadas por despacho dos membros do Governo responsáveis pelas áreas das finanças, do mar e das pescas, tendo em atenção os meios humanos e materiais mobilizados em cada caso, podendo ainda ser tidos em conta os custos indirectos de funcionamento.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 237/2012 - Diário da República n.º 211/2012, Série I de 2012-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/237-2012-191570), em vigor a partir de 2012-11-05
