@@ -17,3 +17,5 @@
 8 - A não emissão de parecer no prazo de 20 dias úteis contados da data de promoção das consultas previstas nos números anteriores equivale à emissão de parecer favorável.
 
 9 - As consultas previstas nos números anteriores são dispensadas se os respectivos pareceres, com uma antiguidade não superior a um ano, estiverem já incluídos no processo entregue pelo promotor.
+
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-07

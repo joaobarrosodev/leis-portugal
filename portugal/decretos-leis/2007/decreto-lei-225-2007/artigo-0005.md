@@ -7,3 +7,5 @@
 3 - No caso de projectos a instalar em Sítios da Rede Natura 2000, os estudos de incidências ambientais devem obrigatoriamente abranger as vertentes definidas nas alíneas a) a e) do n.º 6 do artigo 10.º do Decreto-Lei n.º 140/99, de 24 de Abril, na redacção dada pelo Decreto-Lei n.º 49/2005, de 24 de Fevereiro.
 
 4 - Consoante a fonte de energia renovável a partir da qual é produzida a electricidade, podem ser definidos, por despacho conjunto dos membros do Governo responsáveis pelas áreas do ambiente e da energia, os descritores específicos a serem tratados nos estudos de incidências ambientais.
+
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-07

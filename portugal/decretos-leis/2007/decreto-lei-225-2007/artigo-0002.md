@@ -136,4 +136,6 @@ i) Para as instalações relativas às energias renováveis não referidas nas a
 
 29 - ...
 
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-07
+
 > Retificado pelo/a [Declaração de Rectificação n.º 71/2007 - Diário da República n.º 141/2007, Série I de 2007-07-24](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/71-2007-636750), produz efeitos a partir de 2007-06-01
