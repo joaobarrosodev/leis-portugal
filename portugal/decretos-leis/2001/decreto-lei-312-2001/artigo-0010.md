@@ -26,4 +26,6 @@
 
 13 - A decisão prevista no número anterior pode ainda ser acompanhada do estabelecimento de requisitos para a atribuição de pontos de recepção e critérios de selecção.
 
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-07
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 118-A/2010 - Diário da República n.º 207/2010, 1º Suplemento, Série I de 2010-10-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-a-2010-646164), em vigor a partir de 2010-10-30

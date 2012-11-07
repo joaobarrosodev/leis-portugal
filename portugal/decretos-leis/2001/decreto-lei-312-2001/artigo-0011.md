@@ -13,3 +13,5 @@ b) Formular junto da DGE o pedido de atribuição do ponto de recepção de ener
 4 - No caso de os pedidos de ponto de recepção abrangerem um conjunto de projectos que o promotor pretenda tratar de forma integrada, deverá o pedido explicitar e fundamentar essa pretensão, podendo a DGE promover, directamente ou através do operador da rede à qual se prevê a ligação, a análise com o promotor da viabilidade dessa pretensão e acordar os respectivos termos de execução.
 
 5 - A DGE, no caso de insuficiência de instrução do pedido ou de dúvidas sobre os elementos que o acompanham, pode solicitar ao promotor informações complementares.
+
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-07

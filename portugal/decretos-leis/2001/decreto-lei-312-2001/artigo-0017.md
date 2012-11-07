@@ -15,3 +15,5 @@
 7 - Sem prejuízo do número anterior, no caso da ocorrência de caducidade estabelecida nos números anteriores, por motivo imputável ao promotor, a DGE determina o accionamento da caução, revertendo o montante desta a favor do operador da rede do SEP.
 
 8 - Os promotores de produção no SENV com capacidade de recepção atribuída inferior ou igual a 50 MVA ficam sujeitos ao mesmo regime definido neste artigo para a produção em regime especial.
+
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-07

@@ -57,3 +57,5 @@ m) Ponto de recepção - ponto preexistente na rede do SEP, previsto ou a criar 
 n) Produtor - entidade singular ou colectiva titular de instalações de produção de energia eléctrica no âmbito do SEI;
 
 o) Recepção de energia eléctrica - entrada física de energia eléctrica nas redes do SEP.
+
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-07

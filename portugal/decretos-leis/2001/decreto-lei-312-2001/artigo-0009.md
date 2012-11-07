@@ -9,3 +9,5 @@
 4 - Os documentos a que se refere o presente artigo devem, igualmente, ser enviados à DGE dentro dos prazos estabelecidos no RARI.
 
 5 - Sem prejuízo do disposto no n.º 1, os documentos de caracterização das redes do SEP devem ser disponibilizados pela DGE a todos os interessados, designadamente através da Internet.
+
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-07

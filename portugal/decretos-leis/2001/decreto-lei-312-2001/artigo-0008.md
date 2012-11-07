@@ -9,3 +9,5 @@
 4 - O plano de investimentos nas redes de distribuição em MT e AT deve apresentar o conjunto de propostas previstas no RARI, incluindo as relacionadas com a gestão previsional da capacidade de recepção da rede, atendendo às previsões referidas no n.º 2.
 
 5 - A entidade concessionária da RNT e o distribuidor vinculado em MT e AT devem garantir a coerência entre os seus planos de investimento, designadamente no que se refere à capacidade de recepção de energia eléctrica resultante de projectos do SENV considerados substitutos da expansão da produção do SEP e dos enquadrados na produção do SEI em regime especial.
+
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-07

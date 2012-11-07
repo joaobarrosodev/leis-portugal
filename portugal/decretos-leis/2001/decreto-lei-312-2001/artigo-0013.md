@@ -19,3 +19,5 @@ f) A harmonização dos locais de produção dos centros electroprodutores e dos
 g) O grau de relevância dos efeitos induzidos no desenvolvimento local, designadamente através de aproveitamentos integrados, e o interesse sócio-económico do projecto.
 
 3 - A selecção dos pedidos processa-se tendo em consideração a ponderação conjunta dos critérios estabelecidos no número anterior, os quais, pela hierarquia por que estão apresentados, servirão de desempate em caso de coincidência de datas pretendidas de igualdade na valia global de cada projecto ou de usufruto da ligação à rede.
+
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-07

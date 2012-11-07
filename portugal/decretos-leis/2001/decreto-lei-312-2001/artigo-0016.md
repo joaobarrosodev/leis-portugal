@@ -15,3 +15,5 @@ d) Sejam herdeiros do titular do ponto de recepção.
 3 - O disposto no presente artigo não impede a transmissão do ponto de recepção integrado no conjunto das instalações construídas após o respectivo licenciamento administrativo, nos termos da legislação aplicável.
 
 4 - Sem prejuízo do estabelecido no número anterior, os pontos de recepção regressam à gestão da DGE sempre que ocorra a dissolução das entidades referidas nas alíneas a) e b) do n.º 2 que sejam detentoras do respectivo direito por qualquer dos casos previstos no Código das Sociedades Comerciais.
+
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-07

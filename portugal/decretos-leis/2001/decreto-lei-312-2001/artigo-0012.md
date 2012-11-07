@@ -23,3 +23,5 @@ c) Incumprimento de condições legalmente estabelecidas.
 8 - No caso de comparticipação nos custos do reforço da rede, referidos no número anterior, a prestação da caução prevista no n.º 6 não é obrigatória.
 
 9 - Na falta do acordo previsto no n.º 7, compete à DGE, a pedido do promotor e ouvida a ERSE, arbitrar os valores da comparticipação.
+
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-07

@@ -35,3 +35,5 @@ g) No caso de vários produtores se pretenderem ligar ao mesmo ponto de ligaçã
 3 - Sem prejuízo dos princípios estabelecidos no presente artigo, o operador de rede pode contratualizar com os produtores do SEI um regime de limitação da potência eléctrica a receber nos termos do artigo 15.º, designadamente enquanto não se concretizarem os investimentos previstos nos planos de investimento das redes do SEP.
 
 4 - Os centros electroprodutores do SENV com capacidade de recepção atribuída superior a 50 MVA não são abrangidos pelo disposto na alínea b) do n.º 2 deste artigo, devendo acordar com o operador da rede a que se pretende ligar os custos do reforço da rede, a suportar por cada um desses novos centros electroprodutores.
+
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-07

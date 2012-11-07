@@ -32,4 +32,6 @@ e) A redução do valor a pagar pelo SEP pela electricidade produzida.
 
 9 - Os compromissos assumidos pelo adjudicatário, incluindo prazos de execução, bem como as respectivas garantias, deverão ser contratualizados e o seu incumprimento poderá determinar a perda dos direitos decorrentes da adjudicação.
 
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-07
+
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 33-A/2005 - Diário da República n.º 33/2005, 1º Suplemento, Série I-A de 2005-02-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-a-2005-517381), em vigor a partir de 2005-02-17
