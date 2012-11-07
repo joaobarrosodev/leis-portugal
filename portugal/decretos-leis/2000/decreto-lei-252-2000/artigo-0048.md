@@ -1,9 +1,11 @@
 ###### Artigo 48.º — Departamentos regionais
 
-1 - As direcções regionais compreendem os seguintes departamentos:
+1 - As direções regionais compreendem os seguintes departamentos:
 
-a) Departamento Regional de Investigação e Fiscalização a quem compete assegurar as acções da mesma natureza no âmbito das atribuições do SEF, sem prejuízo do disposto no n.º 2 do artigo 24.º;
+a) Departamento Regional de Investigação e Fiscalização, a quem compete assegurar as ações da mesma natureza no âmbito das atribuições do SEF;
 
 b) Departamento Regional de Emissão de Documentos, a quem incumbe desenvolver procedimentos relativos à emissão de pareceres sobre vistos, prorrogações de permanência, autorizações e títulos de residência, emissão de documentos, registo, atendimento e informação ao público.
 
-2 - Nas direcções regionais referidas nas alíneas b) a e) do n.º 2 do artigo 46.º poderá ser criado, por decreto regulamentar, um departamento regional de fronteiras, quando tal se justifique.
+2 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 240/2012 - Diário da República n.º 214/2012, Série I de 2012-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/240-2012-191526), em vigor a partir de 2012-12-01

@@ -13,3 +13,5 @@ d) Actualizar as listas de estrangeiros indicados para efeitos de não admissão
 e) Emitir parecer relativamente à inscrição ou retirada de pessoas na lista comum ou na lista nacional de pessoas não admissíveis;
 
 f) Centralizar a informação relativa à expulsão, readmissão e retorno voluntário de cidadãos estrangeiros, bem como elaborar normas técnicas com vista à uniformização de procedimentos nesta matéria.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 240/2012 - Diário da República n.º 214/2012, Série I de 2012-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/240-2012-191526), em vigor a partir de 2012-12-01

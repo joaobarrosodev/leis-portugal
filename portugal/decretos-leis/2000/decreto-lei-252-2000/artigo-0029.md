@@ -9,3 +9,5 @@ b) A realização de peritagens de documentos e elaboração dos respectivos rel
 c) O tratamento dos elementos de identificação de estrangeiros e apátridas, nomeadamente onomástico, dactiloscópico e fotográfico, bem como a realização de peritagens e respectivos relatórios;
 
 d) Prestar consultadoria técnica na concepção de documentos.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 240/2012 - Diário da República n.º 214/2012, Série I de 2012-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/240-2012-191526), em vigor a partir de 2012-12-01

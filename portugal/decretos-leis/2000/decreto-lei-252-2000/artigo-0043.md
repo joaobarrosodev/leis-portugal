@@ -15,3 +15,5 @@ e) Transmitir ao serviço de relações públicas para difusão as notícias con
 f) Receber e instruir os pedidos de concessão de autorização de residência a título excepcional por razões humanitárias ou de interesse nacional;
 
 g) Centralizar a informação relativa aos pedidos de autorização de residência a título excepcional, bem como emanar normas técnicas com vista à uniformização de procedimentos.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 240/2012 - Diário da República n.º 214/2012, Série I de 2012-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/240-2012-191526), em vigor a partir de 2012-12-01

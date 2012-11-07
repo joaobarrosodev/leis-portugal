@@ -2,7 +2,7 @@
 
 [Diploma](preambulo.md)
 
-### Capítulo I — Natureza, atribuições e princípios de actuação
+### Capítulo I — Natureza, atribuições e princípios de atuação
 
 #### Secção I — Natureza e atribuições
 
@@ -10,7 +10,7 @@
 
 [Artigo 2.º — Atribuições](artigo-0002.md)
 
-#### Secção II — Princípios de actuação
+#### Secção II — Princípios de atuação
 
 [Artigo 3.º — Autoridades de polícia criminal](artigo-0003.md)
 
@@ -32,25 +32,35 @@
 
 #### Secção I — Organização geral
 
-[Artigo 11.º — Estrutura](artigo-0011.md)
+[Artigo 11.º — Tipo de organização interna](artigo-0011.md)
 
-#### Secção II — Directoria-geral
+#### Secção II — Diretoria Nacional
 
-[Artigo 12.º — Composição](artigo-0012.md)
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 240/2012 - Diário da República n.º 214/2012, Série I de 2012-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/240-2012-191526), em vigor a partir de 2012-12-01
 
-[Artigo 13.º — Director-geral](artigo-0013.md)
+[Artigo 12.º — Órgãos e serviços](artigo-0012.md)
 
-[Artigo 14.º — Directores-gerais adjuntos](artigo-0014.md)
+[Artigo 13.º — Diretor nacional](artigo-0013.md)
+
+[Artigo 14.º — Diretores nacionais-adjuntos](artigo-0014.md)
 
 [Artigo 15.º — Gabinete Jurídico](artigo-0015.md)
 
-[Artigo 16.º — Gabinete de Inspecção](artigo-0016.md)
+[Artigo 16.º — Gabinete de Inspeção](artigo-0016.md)
 
 [Artigo 17.º — Gabinete de Asilo e Refugiados](artigo-0017.md)
 
-[Artigo 18.º — Gabinete de Relações Internacionais e Cooperação](artigo-0018.md)
+[Artigo 18.º — Gabinete de Relações Internacionais, Cooperação e Relações Públicas](artigo-0018.md)
 
-[Artigo 19.º — Gabinete de Documentação, Comunicação e Relações Públicas](artigo-0019.md)
+[Artigo 19.º — Gabinete de Estudos, Planeamento e Formação](artigo-0019.md)
+
+[Artigo 19.º-A — Gabinete Técnico de Fronteiras](artigo-0019-a.md)
+
+[Artigo 19.º-B — Gabinete de Apoio às Direções Regionais](artigo-0019-b.md)
+
+[Artigo 19.º-C — Gabinete de Recursos Humanos](artigo-0019-c.md)
+
+[Artigo 19.º-D — Gabinete de Sistemas de Informação](artigo-0019-d.md)
 
 #### Secção III — Conselho administrativo
 
@@ -60,17 +70,23 @@
 
 #### Secção IV — Serviços Centrais
 
-##### Subsecção I — Direcção Central de Investigação, Pesquisa e Análise da Informação
+##### Subsecção I — Direção Central de Investigação
 
-[Artigo 23.º — Competência e estrutura](artigo-0023.md)
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 240/2012 - Diário da República n.º 214/2012, Série I de 2012-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/240-2012-191526), em vigor a partir de 2012-12-01
+
+[Artigo 22.º — Serviços Centrais](artigo-0022.md)
+
+[Artigo 23.º — Direção Central de Investigação](artigo-0023.md)
 
 [Artigo 24.º — Departamento de Investigação](artigo-0024.md)
 
 [Artigo 25.º — Departamento de Pesquisa e Análise](artigo-0025.md)
 
-##### Subsecção II — Direcção Central de Imigração, Controlo e Peritagem Documental
+##### Subsecção II — Direção Central de Imigração e Documentação
 
-[Artigo 26.º — Competência e estrutura](artigo-0026.md)
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 240/2012 - Diário da República n.º 214/2012, Série I de 2012-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/240-2012-191526), em vigor a partir de 2012-12-01
+
+[Artigo 26.º — Direção Central de Imigração e Documentação](artigo-0026.md)
 
 [Artigo 27.º — Departamento de Imigração, Registo e Difusão](artigo-0027.md)
 
@@ -80,15 +96,17 @@
 
 ##### Subsecção III — Direcção Central de Fronteiras
 
+> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 240/2012 - Diário da República n.º 214/2012, Série I de 2012-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/240-2012-191526), em vigor a partir de 2012-12-01
+
 [Artigo 30.º — Competência e estrutura](artigo-0030.md)
 
 [Artigo 31.º — Competência do Director Central de Fronteiras](artigo-0031.md)
 
 [Artigo 32.º — Departamento Técnico de Fronteiras](artigo-0032.md)
 
-##### Subsecção IV — Direcção Central de Gestão e Administração
+##### Subsecção IV — Direção Central de Gestão e Administração
 
-[Artigo 33.º — Competência e estrutura](artigo-0033.md)
+[Artigo 33.º — Direção Central de Gestão e Administração](artigo-0033.md)
 
 [Artigo 34.º — Departamento de Gestão e Administração de Recursos Humanos](artigo-0034.md)
 
@@ -97,6 +115,8 @@
 [Artigo 36.º — Departamento de Instalações e Segurança](artigo-0036.md)
 
 ##### Subsecção V — Direcção Central de Informática
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 240/2012 - Diário da República n.º 214/2012, Série I de 2012-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/240-2012-191526), em vigor a partir de 2012-12-01
 
 [Artigo 37.º — Competência e estrutura](artigo-0037.md)
 
@@ -108,31 +128,43 @@
 
 ##### Subsecção VI — Departamento de Planeamento e Formação
 
+> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 240/2012 - Diário da República n.º 214/2012, Série I de 2012-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/240-2012-191526), em vigor a partir de 2012-12-01
+
 [Artigo 41.º — Competência](artigo-0041.md)
 
 ##### Subsecção VII — Departamento de Nacionalidade
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 240/2012 - Diário da República n.º 214/2012, Série I de 2012-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/240-2012-191526), em vigor a partir de 2012-12-01
 
 [Artigo 42.º — Competência](artigo-0042.md)
 
 ##### Subsecção VIII — Departamento de Operações
 
+> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 240/2012 - Diário da República n.º 214/2012, Série I de 2012-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/240-2012-191526), em vigor a partir de 2012-12-01
+
 [Artigo 43.º — Competência](artigo-0043.md)
 
 [Secção V — Serviços descentralizados](seccao-v.md)
 
-##### Subsecção I — Direcções regionais
+[Artigo 44.º — Serviços descentralizados](artigo-0044.md)
+
+##### Subsecção I — Direções regionais
 
 [Artigo 45.º — Natureza e âmbito territorial](artigo-0045.md)
 
-[Artigo 46.º — Orgânica das direcções regionais](artigo-0046.md)
+[Artigo 46.º — Orgânica das direções regionais](artigo-0046.md)
 
-[Artigo 47.º — Competência do director regional](artigo-0047.md)
+[Artigo 47.º — Competência do diretor regional](artigo-0047.md)
 
 [Artigo 48.º — Departamentos regionais](artigo-0048.md)
 
 [Artigo 49.º — Núcleos regionais](artigo-0049.md)
 
+[Artigo 49.º-A — Direção de Fronteiras de Lisboa](artigo-0049-a.md)
+
 ##### Subsecção II — Delegações regionais
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 240/2012 - Diário da República n.º 214/2012, Série I de 2012-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/240-2012-191526), em vigor a partir de 2012-12-01
 
 [Artigo 50.º — Tipo de delegações regionais](artigo-0050.md)
 
@@ -145,6 +177,8 @@
 [Artigo 53.º — Responsável de posto de fronteira](artigo-0053.md)
 
 ##### Subsecção IV — Postos mistos de fronteira
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 240/2012 - Diário da República n.º 214/2012, Série I de 2012-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/240-2012-191526), em vigor a partir de 2012-12-01
 
 [Artigo 54.º — Regime](artigo-0054.md)
 
@@ -162,7 +196,7 @@
 
 [Artigo 58.º — Contratação de pessoal](artigo-0058.md)
 
-[Artigo 59.º — Identificação dos funcionários](artigo-0059.md)
+[Artigo 59.º — Identificação dos trabalhadores](artigo-0059.md)
 
 [Artigo 60.º — Uso de fardamento](artigo-0060.md)
 
@@ -178,11 +212,19 @@
 
 ##### Subsecção I — Pessoal dirigente
 
-[Artigo 65.º — Quadro de pessoal dirigente](artigo-0065.md)
+[Artigo 65.º — Mapa de cargos de direção e de chefia](artigo-0065.md)
 
-[Artigo 66.º — Director de direcção central, director regional e coordenador do Gabinete de Inspecção](artigo-0066.md)
+[Artigo 65.º-A — Diretor nacional](artigo-0065-a.md)
+
+[Artigo 65.º-B — Diretor nacional-adjunto](artigo-0065-b.md)
+
+[Artigo 66.º — Diretor central, diretor regional, diretor de Fronteiras de Lisboa e coordenador do Gabinete de Inspeção](artigo-0066.md)
 
 [Artigo 67.º — Chefe de departamento, coordenador de gabinete, subdirector de direcção central e subdirector regional](artigo-0067.md)
+
+[Artigo 67.º-A — Subdiretor central, subdiretor regional e subdiretor de Fronteiras de Lisboa](artigo-0067-a.md)
+
+[Artigo 67.º-B — Dirigentes](artigo-0067-b.md)
 
 ##### Subsecção II — Pessoal de chefia
 
@@ -192,7 +234,7 @@
 
 ### Capítulo IV — Disposições finais e transitórias
 
-[Artigo 70.º — Objectos que revertem a favor do SEF](artigo-0070.md)
+[Artigo 70.º — Objetos que revertem a favor do SEF](artigo-0070.md)
 
 [Artigo 71.º — Isenção de portagem](artigo-0071.md)
 
@@ -208,6 +250,10 @@
 
 [Assinatura](assinatura.md)
 
-[Anexo I — Postos de fronteira](anexo-i/anexo.md)
+[Anexo I — Delegações regionais](anexo-i/anexo.md)
 
-[Anexo II — Postos mistos de fronteira](anexo-ii/anexo.md)
+[Anexo II — Postos de fronteira](anexo-ii/anexo.md)
+
+[Anexo III — Mapa de pessoal dirigente](anexo-iii/anexo.md)
+
+[Anexo IV — Mapa de chefias](anexo-iv/anexo.md)

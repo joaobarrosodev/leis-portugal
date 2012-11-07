@@ -1,11 +1,13 @@
-###### Artigo 65.º — Quadro de pessoal dirigente
+###### Artigo 65.º — Mapa de cargos de direção e de chefia
 
-1 - O SEF dispõe do quadro de pessoal dirigente constante do mapa anexo ao presente diploma, que dele faz parte integrante.
+1 - Os lugares de direção superior e de direção intermédia constam do mapa constante do anexo iii do presente diploma, do qual faz parte integrante.
 
-2 - Os cargos de director-geral e de director-geral-adjunto, este equiparado a subdirector-geral, são providos nos termos estabelecidos no estatuto do pessoal dirigente da função pública.
+2 - Os lugares de chefia constam do mapa constante do anexo iv do presente diploma, do qual faz parte integrante.
 
-3 - As direcções centrais e as direcções regionais são dirigidas, respectivamente, por directores de direcção central e directores regionais, equiparados a directores de serviço.
+3 - (Revogado.)
 
-4 - Os gabinetes e os departamentos são dirigidos, respectivamente, por coordenadores de gabinete e chefes de departamento, equiparados a chefe de divisão.
+4 - (Revogado.)
 
-5 - O cargo de coordenador do Gabinete de Inspecção é equiparado a director de serviços e os de subdirector de direcção central e de subdirector regional são equiparados a chefe de divisão.
+5 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 240/2012 - Diário da República n.º 214/2012, Série I de 2012-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/240-2012-191526), em vigor a partir de 2012-12-01

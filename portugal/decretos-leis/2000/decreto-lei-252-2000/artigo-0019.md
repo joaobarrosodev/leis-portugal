@@ -1,27 +1,35 @@
-###### Artigo 19.º — Gabinete de Documentação, Comunicação e Relações Públicas
+###### Artigo 19.º — Gabinete de Estudos, Planeamento e Formação
 
-1 - Ao Gabinete de Documentação, Comunicação e Relações Públicas compete:
+1 - Ao Gabinete de Estudos, Planeamento e Formação compete:
 
-a) Assegurar o tratamento bibliográfico, arquivístico e documental, por forma a manter actualizadas as bases de dados de interesse para as actividades do SEF;
+a) Elaborar o plano e o relatório anuais de atividades do SEF;
 
-b) Colaborar na definição da política documental e de sistemas de informação do SEF;
+b) Elaborar os programas gerais e setoriais do SEF, acompanhar a sua execução e proceder à respetiva avaliação;
 
-c) Promover a edição e difusão de estudos e publicações produzidos no âmbito das matérias relacionadas com a actividade do SEF;
+c) Prestar apoio aos diversos serviços do SEF no desenvolvimento das ações de planeamento e controlo;
 
-d) Proceder ao tratamento da correspondência do SEF;
+d) Participar na conceção, programação e coordenação, em articulação com a DGAI, na execução de projetos cofinanciados pela União Europeia nos quais o SEF seja interveniente;
 
-e) Assegurar a reprodução, tradução e retroversão de documentação;
+e) Elaborar e difundir as ordens de serviço;
 
-f) Produzir e difundir informação com interesse para os utentes do SEF e para os cidadãos em geral e seleccionar e divulgar a informação veiculada pelos órgãos de comunicação social relativamente à actividade do organismo;
+f) Recolher, tratar e difundir os dados estatísticos relativos à atividade do SEF;
 
-g) Servir de elo de ligação entre o SEF e os órgãos de comunicação social e desenvolver actividades dirigidas à promoção da imagem do organismo;
+g) Apoiar a Direção Nacional na conceção, acompanhamento e implementação de medidas, prioridades e objetivos do SEF;
 
-h) Assegurar o serviço de relações públicas, em geral, e o esclarecimento de questões suscitadas pelas actividades do SEF, em particular;
+h) Proceder à elaboração de documentos estratégicos para o SEF acompanhando e avaliando a sua execução;
 
-i) Organizar os programas das actividades sociais, culturais e desportivas no domínio das relações de cooperação com entidades congéneres, nacionais e estrangeiras, bem como coordenar as de carácter cultural, social e recreativo dirigidas aos funcionários do SEF.
+i) Identificar as necessidades de formação elaborando o plano anual de formação e procedendo à sua avaliação;
 
-2 - Para a prossecução das suas competências, o Gabinete compreende:
+j) Conceber, programar, realizar e avaliar as ações de formação promovidas pelo SEF;
 
-a) Núcleo de Documentação, com as responsabilidades enunciadas nas alíneas a) a d) do n.º 1;
+k) Assegurar o tratamento bibliográfico, arquivístico e documental por forma a manter atualizadas as bases de dados de interesse para as atividades do SEF;
 
-b) Núcleo de Comunicação e Relações Públicas, com as competências previstas nas alíneas e) a h) do mesmo número.
+l) Colaborar na definição da política documental e de sistemas de informação do SEF;
+
+m) Promover a edição e difusão de estudos e publicações produzidos no âmbito das matérias relacionadas com a atividade do SEF;
+
+n) Assegurar a reprodução, tradução e retroversão de documentação.
+
+2 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 240/2012 - Diário da República n.º 214/2012, Série I de 2012-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/240-2012-191526), em vigor a partir de 2012-12-01

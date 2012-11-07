@@ -1,5 +1,5 @@
-###### Artigo 14.º — Directores-gerais adjuntos
+###### Artigo 14.º — Diretores nacionais-adjuntos
 
-1 - O director-geral é coadjuvado, no exercício das suas funções, pelos directores-gerais-adjuntos, os quais exercerão as competências que lhes forem delegadas e subdelegadas.
+1 - O diretor-nacional é coadjuvado, no exercício das suas funções, pelos diretores nacionais-adjuntos, os quais exercerão as competências que lhes forem delegadas e subdelegadas.
 
-2 - O director-geral designará o director-geral-adjunto, que o substituirá nas suas faltas e impedimentos.
+2 - O  diretor-nacional designará o diretor nacional-adjunto, que o substituirá nas suas faltas e impedimentos.

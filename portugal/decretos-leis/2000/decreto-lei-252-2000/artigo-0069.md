@@ -1,19 +1,21 @@
 ###### Artigo 69.º — Recrutamento para os cargos de chefia
 
-1 - O recrutamento para os cargos a que alude o artigo precedente faz-se:
+1 - O recrutamento para os cargos a que alude o artigo anterior faz-se:
 
-a) Os chefes de delegação de tipo 1, de entre inspectores, com pelo menos três anos de serviço na carreira e, excepcionalmente, em circunstâncias devidamente fundamentadas, de entre inspectores-adjuntos principais;
+a) Os chefes de delegação e chefes de departamentos regionais, de entre, no mínimo, inspetores e, excecionalmente, em circunstâncias devidamente fundamentadas, de entre inspetores-adjuntos principais com, pelo menos, seis anos na categoria;
 
-b) Os chefes de departamento regional, de entre inspectores com pelo menos três anos de serviço na carreira;
+b) Os responsáveis de postos de fronteira, de entre inspetores ou inspetores-adjuntos principais e, em circunstâncias excecionais, devidamente fundamentadas, de inspetores-adjuntos do nível 1;
 
-c) O chefe de departamento regional de investigação e fiscalização e de posto de fronteira de tipo 2, apenas de entre inspectores com pelo menos três anos de serviço na carreira;
+c) Os chefes de núcleo, de entre, no mínimo, inspetores-adjuntos principais ou técnicos superiores, ou, em casos excecionais e devidamente fundamentados, de entre inspetores-adjuntos do nível 1 ou de entre assistentes técnicos, em qualquer dos casos com um mínimo de três anos de comprovada experiência profissional nas respetivas áreas funcionais;
 
-d) Os responsáveis de postos de fronteira de tipo 3, de entre inspectores, sem prejuízo do disposto no n.º 3 do artigo 53.º;
+d) (Revogada.)
 
-e) Os adjuntos do responsável dos postos de fronteira de tipo 1, de entre inspectores;
+e) (Revogada.)
 
-f) Os responsáveis de posto misto de fronteira, de entre inspectores ou inspectores-adjuntos principais e, em circunstâncias excepcionais e devidamente fundamentadas, de entre inspectores-adjuntos de nível 1;
+f) (Revogada.)
 
-g) Os chefes de núcleo e os chefes de delegação de tipo 2, de entre, no mínimo, inspectores-adjuntos principais ou em casos excepcionais, devidamente fundamentados, de entre inspectores-adjuntos de nível 1, em qualquer dos casos com comprovada experiência profissional.
+g) (Revogada.)
 
-2 - Durante o período de um ano, contado da data de entrada em vigor do presente diploma, os chefes de departamento regional, chefes de núcleo e os chefes de delegação de tipo 2 poderão ser recrutados respectivamente de entre técnicos superiores, chefes de secção e assistentes administrativos especialistas possuidores de comprovada experiência profissional nas respectivas áreas funcionais, com um mínimo de três anos.
+2 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 240/2012 - Diário da República n.º 214/2012, Série I de 2012-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/240-2012-191526), em vigor a partir de 2012-12-01

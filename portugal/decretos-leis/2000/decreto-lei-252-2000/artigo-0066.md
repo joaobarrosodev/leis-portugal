@@ -1,9 +1,19 @@
-###### Artigo 66.º — Director de direcção central, director regional e coordenador do Gabinete de Inspecção
+###### Artigo 66.º — Diretor central, diretor regional, diretor de Fronteiras de Lisboa e coordenador do Gabinete de Inspeção
 
-1 - O recrutamento para os cargos de director de direcção central é feito, por concurso, de entre licenciados titulares das categorias de inspectores superiores ou inspectores de nível 1 ou funcionários, que, nos termos do estatuto do pessoal dirigente da função pública, sejam recrutáveis para o cargo de director de serviços.
+1 - As direções centrais e as direções regionais são dirigidas, respetivamente, por diretores centrais e diretores regionais, cargos de direção intermédia do 1.º grau.
 
-2 - O recrutamento para o cargo de coordenador do Gabinete de Inspecção é feito, por concurso, de entre licenciados em Direito titulares das categorias de inspectores superiores, ou funcionários que, nos termos do estatuto do pessoal dirigente da função pública, sejam recrutáveis para o cargo de director de serviços.
+2 - A Direção de Fronteiras de Lisboa é dirigida por um diretor, cargo de direção intermédia do 1.º grau.
 
-3 - O recrutamento para o cargo de director da Direcção Central de Informática é feito, por concurso, de entre os funcionários recrutáveis para o cargo de director de serviços, nos termos do estatuto do pessoal dirigente da função pública.
+3 - O Gabinete de Inspeção é dirigido por um coordenador, cargo de direção intermédia do 1.º grau.
 
-4 - O recrutamento para o cargo de director de direcção central de serviços operacionais com atribuições exclusivamente nas áreas de investigação e controlo de fronteira, e para o de director regional será feito, por concurso, apenas de entre inspectores superiores, inspectores coordenadores ou inspectores licenciados de nível 1.
+4 - O recrutamento para os cargos de diretor central, de diretor regional e de diretor de Fronteiras de Lisboa é feito de entre licenciados titulares da categoria de inspetor superior ou de inspetor do nível 1.
+
+5 - O recrutamento para o cargo de diretor central de Gestão e Administração é feito de entre os trabalhadores recrutáveis para o cargo de direção intermédia do 1.º grau, nos termos do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Central, Regional e Local do Estado.
+
+6 - O recrutamento para o cargo de coordenador do Gabinete de Inspeção é feito de entre licenciados em Direito, titulares da categoria de inspetores superiores, ou de trabalhadores que, nos termos do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Central, Regional e Local do Estado, sejam recrutáveis para o cargo de direção intermédia do 1.º grau.
+
+7 - Os cargos a que se referem os números anteriores são providos por despacho do membro do Governo responsável pela área da administração interna, sob proposta do diretor nacional, em comissão de serviço por um período de três anos, renovável por iguais períodos.
+
+8 - Ao provimento do cargo é aplicável o disposto nos n.os 3 a 5 do artigo 65.º-A, com as devidas adaptações.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 240/2012 - Diário da República n.º 214/2012, Série I de 2012-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/240-2012-191526), em vigor a partir de 2012-12-01

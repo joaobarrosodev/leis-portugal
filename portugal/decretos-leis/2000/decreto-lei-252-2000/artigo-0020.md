@@ -4,19 +4,19 @@
 
 2 - Compõem o conselho administrativo:
 
-a) O director-geral;
+a) O diretor nacional;
 
-b) O director-geral-adjunto que, por despacho do director-geral, tiver a seu cargo a área de gestão e administração dos recursos financeiros e patrimoniais do SEF;
+b) O diretor nacional-adjunto que, por despacho do diretor nacional, tiver a seu cargo a área de gestão e administração dos recursos financeiros e patrimoniais do SEF;
 
-c) O director da Direcção Central de Gestão e Administração.
+c) O diretor da Direção Central de Gestão e Administração.
 
-3 - Sem prejuízo do disposto na alínea b) do número anterior, o director-geral, quando o entender conveniente, poderá chamar a participar nas reuniões do conselho administrativo qualquer dos outros directores-gerais-adjuntos.
+3 - Sem prejuízo do disposto na alínea b) do número anterior, o diretor nacional, quando o entender conveniente, pode chamar a participar nas reuniões do conselho administrativo o outro diretor nacional-adjunto.
 
-4 - O chefe do departamento de gestão financeira e patrimonial participará como secretário nas reuniões do conselho administrativo.
+4 - O subdiretor central de Gestão e Administração participa como secretário nas reuniões do conselho administrativo.
 
 5 - Compete em especial ao conselho administrativo:
 
-a) Apreciar os projectos de orçamento de despesas e receitas e as contas de gerência a remeter ao Tribunal de Contas;
+a) Apreciar os projetos de orçamento de despesas e receitas e as contas de gerência a remeter ao Tribunal de Contas;
 
 b) Verificar e controlar a realização de despesas;
 
@@ -27,3 +27,5 @@ d) Proceder à verificação regular dos fundos em cofre e em depósito;
 e) Dar parecer sobre os contratos a celebrar pelo SEF;
 
 f) Fiscalizar a escrituração contabilística e a cobrança de receitas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 240/2012 - Diário da República n.º 214/2012, Série I de 2012-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/240-2012-191526), em vigor a partir de 2012-12-01

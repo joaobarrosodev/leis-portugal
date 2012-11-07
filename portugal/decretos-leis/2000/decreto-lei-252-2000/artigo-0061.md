@@ -1,8 +1,8 @@
 ###### Artigo 61.º — Uso de meios coercivos e arma de fogo
 
-1 - As autoridades de polícia criminal e os agentes de autoridade a que se refere o artigo 3.º defendem e respeitam, em todas as circunstâncias, a vida e a integridade física e moral, a dignidade das pessoas e utilizam a persuasão como método de actuação, só fazendo uso da força em casos de absoluta necessidade.
+1 - As autoridades de polícia criminal e os agentes de autoridade a que se refere o artigo 3.º defendem e respeitam, em todas as circunstâncias, a vida e a integridade física e moral, a dignidade das pessoas e utilizam a persuasão como método de atuação, só fazendo uso da força em casos de absoluta necessidade.
 
-2 - Os funcionários referidos no número anterior têm direito, independentemente de licença, ao uso e porte de arma de fogo de modelo e calibre definido por despacho conjunto dos Ministros da Administração Interna e da Defesa Nacional.
+2 - Os trabalhadores referidos no número anterior têm direito, independentemente de licença, ao uso e porte de arma de fogo de modelo e calibre definido por despacho dos membros do Governo responsáveis pelas áreas da administração interna e da defesa nacional.
 
 3 - O pessoal referido no n.º 1 só pode utilizar a força nos casos expressamente previstos na lei fazendo uso dos meios de coerção nos seguintes casos:
 

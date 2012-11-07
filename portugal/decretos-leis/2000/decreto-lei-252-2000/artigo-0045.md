@@ -1,17 +1,19 @@
 ###### Artigo 45.º — Natureza e âmbito territorial
 
-1 - As direcções regionais prosseguem, nas respectivas áreas de jurisdição, as atribuições do SEF, designadamente de natureza executiva e de investigação e fiscalização.2 - O SEF dispõe das seguintes direcções regionais:
+1 - As direções regionais prosseguem, nas respetivas áreas de jurisdição, as atribuições do SEF, designadamente de natureza executiva e de investigação e fiscalização.
 
-a) Direcção Regional de Lisboa, Vale do Tejo e Alentejo, com sede em Lisboa;
+2 - O SEF dispõe das seguintes direções regionais:
 
-b) Direcção Regional do Norte, com sede no Porto;
+a) Direção Regional de Lisboa, Vale do Tejo e Alentejo, com sede em Lisboa;
 
-c) Direcção Regional do Centro, com sede em Coimbra;
+b) Direção Regional do Norte, com sede no Porto;
 
-d) Direcção Regional do Algarve, com sede em Faro;
+c) Direção Regional do Centro, com sede em Coimbra;
 
-e) Direcção Regional da Madeira, com sede no Funchal;
+d) Direção Regional do Algarve, com sede em Faro;
 
-f) Direcção Regional dos Açores, com sede em Ponta Delgada.
+e) Direção Regional da Madeira, com sede no Funchal;
 
-3 - A área territorial e de jurisdição das direcções regionais é definida por portaria do Ministro da Administração Interna.
+f) Direção Regional dos Açores, com sede em Ponta Delgada.
+
+3 - A área territorial e de jurisdição das direções regionais é definida por portaria do membro do Governo responsável pela área da administração interna.
