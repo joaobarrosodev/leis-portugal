@@ -12,15 +12,15 @@
 
 [Artigo 5.º — Calendário dos espectáculos](artigo-0005.md)
 
-[Artigo 7.º — Número de efectivos](artigo-0007.md)
-
 [Artigo 6.º — Qualificação dos espectáculos](artigo-0006.md)
+
+[Artigo 7.º — Número de efectivos](artigo-0007.md)
 
 [Artigo 8.º — Regime de requisição e pagamento das forças de segurança](artigo-0008.md)
 
-[Artigo 10.º — Norma transitória](artigo-0010.md)
-
 [Artigo 9.º — Conselho técnico](artigo-0009.md)
+
+[Artigo 10.º — Norma transitória](artigo-0010.md)
 
 [Artigo 11.º — Norma revogatória](artigo-0011.md)
 
