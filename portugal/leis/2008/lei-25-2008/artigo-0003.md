@@ -22,13 +22,17 @@ i) Sociedades de consultoria para investimento;
 
 j) Sociedades que prossigam actividades que tenham por objecto contratos relativos ao investimento em bens corpóreos;
 
-l) Instituições de pagamento.
+k) Instituições de pagamento;
+
+l) Instituições de moeda eletrónica.
 
 2 - São igualmente abrangidas as sucursais situadas em território português das entidades referidas no número anterior com sede no estrangeiro, bem como as sucursais financeiras exteriores.
 
 3 - A presente lei aplica-se ainda às entidades que prestem serviços postais e ao Instituto de Gestão da Tesouraria e do Crédito Público, I. P., na medida em que prestem serviços financeiros ao público.
 
 4 - Para os efeitos da presente lei, as entidades referidas nos números anteriores são designadas «entidades financeiras».
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-11-08
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 317/2009 - Diário da República n.º 211/2009, Série I de 2009-10-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-2009-483411), em vigor a partir de 2009-11-01
 
