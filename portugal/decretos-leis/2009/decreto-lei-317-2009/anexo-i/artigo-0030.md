@@ -11,3 +11,5 @@
 5 - A utilização múltipla dos elementos elegíveis para os fundos próprios também não é permitida em relação às instituições de pagamento que exerçam outras actividades distintas da prestação dos serviços de pagamento indicados no artigo 4.º
 
 6 - Quando uma instituição de pagamento exerça outras actividades distintas da prestação dos serviços de pagamento indicados no artigo 4.º, as quais estejam também sujeitas a requisitos de fundos próprios, a instituição de pagamento deve respeitar adicionalmente tais requisitos.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534)

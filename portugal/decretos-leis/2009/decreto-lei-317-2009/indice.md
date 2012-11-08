@@ -24,6 +24,8 @@
 
 [Artigo 11.º — Entrada em vigor](artigo-0011.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Regime jurídico que regula o acesso à actividade das instituições de pagamento e a prestação de serviços de pagamento](anexo-i/anexo.md)
 
 ## Título I — Disposições gerais e introdutórias
@@ -40,17 +42,27 @@
 
 [Artigo 6.º — Autoridade competente](anexo-i/artigo-0006.md)
 
-## Título II — Prestadores de serviços de pagamento
+## Título II — Prestadores de serviços de pagamento e emitentes de moeda eletrónica
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-11-08
 
 ### Capítulo I — Acesso e condições gerais da actividade
 
 [Artigo 7.º — Prestadores de serviços de pagamento Princípio da exclusividade](anexo-i/artigo-0007.md)
 
+[Artigo 7.º-A — Emitentes de moeda eletrónica](anexo-i/artigo-0007-a.md)
+
 [Artigo 8.º — Instituições de pagamento](anexo-i/artigo-0008.md)
+
+[Artigo 8.º-A — Instituições de moeda eletrónica](anexo-i/artigo-0008-a.md)
 
 [Artigo 9.º — Concessão de crédito](anexo-i/artigo-0009.md)
 
-### Capítulo II — Autorização e registo de instituições de pagamento
+[Artigo 9.º-A — Deveres de abstenção, registo e comunicação de operações com entidades sediadas em jurisdição offshore](anexo-i/artigo-0009-a.md)
+
+### Capítulo II — Autorização e registo das instituições de pagamento e de moeda eletrónica
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-11-08
 
 [Artigo 10.º — Autorização e requisitos gerais](anexo-i/artigo-0010.md)
 
@@ -62,13 +74,15 @@
 
 [Artigo 14.º — Decisão](anexo-i/artigo-0014.md)
 
-[Artigo 15.º — Alterações estatutárias](anexo-i/artigo-0015.md)
+[Artigo 15.º — Alterações estatutárias e aos elementos do pedido](anexo-i/artigo-0015.md)
 
 [Artigo 16.º — Caducidade e revogação da autorização](anexo-i/artigo-0016.md)
 
 [Artigo 17.º — Fusão, cisão e dissolução voluntária](anexo-i/artigo-0017.md)
 
 [Artigo 18.º — Agentes](anexo-i/artigo-0018.md)
+
+[Artigo 18.º-A — Distribuição e reembolso de moeda eletrónica por representantes de instituições de moeda eletrónica](anexo-i/artigo-0018-a.md)
 
 [Artigo 19.º — Prestação de serviços por terceiros](anexo-i/artigo-0019.md)
 
@@ -78,21 +92,33 @@
 
 [Artigo 22.º — Meios contenciosos](anexo-i/artigo-0022.md)
 
-### Capítulo III — Direito de estabelecimento e liberdade de prestação de serviços
+### Capítulo III — Direito de estabelecimento e liberdade de prestações de serviços das instituições de pagamento e das instituições de moeda eletrónica
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-11-08
 
 [Artigo 23.º — Requisitos gerais](anexo-i/artigo-0023.md)
+
+[Artigo 23.º-A — Distribuição e reembolso de moeda eletrónica noutro Estado membro](anexo-i/artigo-0023-a.md)
 
 [Artigo 24.º — Registo](anexo-i/artigo-0024.md)
 
 [Artigo 25.º — Recusa ou cancelamento de registo](anexo-i/artigo-0025.md)
 
-[Artigo 26.º — Actividade em Portugal de instituições de pagamento com sede noutros Estados membros](anexo-i/artigo-0026.md)
+[Artigo 26.º — Atividade em Portugal de instituições com sede noutros Estados membros](anexo-i/artigo-0026.md)
 
 [Artigo 27.º — Filiais e sucursais em países terceiros](anexo-i/artigo-0027.md)
 
-### Capítulo IV — Supervisão das instituições de pagamento
+[Artigo 27.º-A — Sucursais de países terceiros](anexo-i/artigo-0027-a.md)
+
+### Capítulo IV — Supervisão das instituições de pagamento e das instituições de moeda eletrónica
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-11-08
 
 #### Secção I — Normas prudenciais
+
+##### Subsecção I — Instituições de pagamento
+
+> Aditado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-11-08
 
 [Artigo 28.º — Princípio geral](anexo-i/artigo-0028.md)
 
@@ -106,11 +132,33 @@
 
 [Artigo 33.º — Contabilidade e revisão legal das contas](anexo-i/artigo-0033.md)
 
+##### Subsecção II — Instituições de moeda eletrónica
+
+> Aditado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-11-08
+
+[Artigo 33.º-A — Princípio geral](anexo-i/artigo-0033-a.md)
+
+[Artigo 33.º-B — Capital mínimo](anexo-i/artigo-0033-b.md)
+
+[Artigo 33.º-C — Fundos próprios](anexo-i/artigo-0033-c.md)
+
+[Artigo 33.º-D — Requisitos de fundos próprios](anexo-i/artigo-0033-d.md)
+
+[Artigo 33.º-E — Requisitos de proteção dos fundos](anexo-i/artigo-0033-e.md)
+
+[Artigo 33.º-F — Contabilidade e revisão legal de contas](anexo-i/artigo-0033-f.md)
+
+[Artigo 33.º-H — Apreciação do projeto de aquisição ou de aumento de participação qualificada](anexo-i/artigo-0033-h.md)
+
+[Artigo 33.º-G — Comunicação das participações qualificadas, seu aumento e diminuição](anexo-i/artigo-0033-g.md)
+
+[Artigo 33.º-I — Comunicação pelas instituições de moeda eletrónica](anexo-i/artigo-0033-i.md)
+
 #### Secção II — Supervisão do Banco de Portugal
 
 [Artigo 34.º — Procedimentos de supervisão](anexo-i/artigo-0034.md)
 
-[Artigo 35.º — Instituições de pagamento autorizadas noutros Estados membros](anexo-i/artigo-0035.md)
+[Artigo 35.º — Instituições autorizadas noutros Estados membros](anexo-i/artigo-0035.md)
 
 [Artigo 36.º — Arquivo](anexo-i/artigo-0036.md)
 
@@ -138,7 +186,7 @@
 
 [Artigo 44.º — Ónus da prova no que se refere aos requisitos de informação](anexo-i/artigo-0044.md)
 
-[Artigo 45.º — Derrogação dos requisitos de informação para instrumentos de pagamento de baixo valor e moeda electrónica](anexo-i/artigo-0045.md)
+[Artigo 45.º — Derrogação dos requisitos de informação para instrumentos de pagamento e moeda eletrónica de baixo valor](anexo-i/artigo-0045.md)
 
 #### Secção II — Operações de pagamento de carácter isolado
 
@@ -186,7 +234,7 @@
 
 [Artigo 63.º — Encargos aplicáveis](anexo-i/artigo-0063.md)
 
-[Artigo 64.º — Derrogação para instrumentos de pagamento de baixo valor e moeda electrónica](anexo-i/artigo-0064.md)
+[Artigo 64.º — Derrogação para instrumentos de pagamento e moeda eletrónica de baixo valor](anexo-i/artigo-0064.md)
 
 #### Secção II — Autorização de operações de pagamento
 
@@ -254,13 +302,29 @@
 
 [Artigo 91.º — Protecção de dados](anexo-i/artigo-0091.md)
 
-## Título IV — Resolução extrajudicial de litígios e procedimento de reclamação
+## Título IV — Emissão e carácter reembolsável da moeda eletrónica
+
+> Aditado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-11-08
+
+[Artigo 91.º-A — Emissão](anexo-i/artigo-0091-a.md)
+
+[Artigo 91.º-B — Carácter reembolsável](anexo-i/artigo-0091-b.md)
+
+[Artigo 91.º-C — Proibição de juros](anexo-i/artigo-0091-c.md)
+
+[Artigo 91.º-D — Alteração das condições e denúncia do contrato entre o emitente e o portador de moeda eletrónica](anexo-i/artigo-0091-d.md)
+
+## Título V — Resolução extrajudicial de litígios e procedimento de reclamação
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-11-08
 
 [Artigo 92.º — Disponibilização de meios de resolução extrajudicial de litígios](anexo-i/artigo-0092.md)
 
 [Artigo 93.º — Reclamação para o Banco de Portugal](anexo-i/artigo-0093.md)
 
-## Título V — Regime contra-ordenacional
+## Título VI — Regime contra-ordenacional
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-11-08
 
 [Artigo 94.º — Infracções](anexo-i/artigo-0094.md)
 
@@ -274,7 +338,9 @@
 
 [Artigo 99.º — Regime aplicável](anexo-i/artigo-0099.md)
 
-## Título VI — Disposições complementares, transitórias e finais
+## Título VII — Disposições complementares, transitórias e finais
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-11-08
 
 [Artigo 100.º — Débitos directos](anexo-i/artigo-0100.md)
 
@@ -284,4 +350,4 @@
 
 [Artigo 103.º — Encargos](anexo-i/artigo-0103.md)
 
-[Anexo II — (a que se refere o n.º 2 do artigo 1.º)](anexo-ii/anexo.md)
+[Anexo II — Cálculo dos fundos próprios](anexo-ii/anexo.md)

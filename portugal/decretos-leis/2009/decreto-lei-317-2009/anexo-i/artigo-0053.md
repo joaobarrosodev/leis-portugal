@@ -28,7 +28,7 @@ i) Todos os encargos a pagar pelo utilizador do serviço de pagamento ao respect
 
 ii) Se for caso disso, as taxas de juro e de câmbio a aplicar ou, caso devam ser utilizadas taxas de juro ou de câmbio de referência, o método de cálculo do juro efectivo, bem como a data relevante e o índice ou a base para determinação dessa taxa de juro ou de câmbio de referência; e
 
-iii) Se tal for acordado, a aplicação imediata de alterações da taxa de juro ou de câmbio de referência e os requisitos de informação relativos às alterações nos termos do n.º 4 do artigo 55.º;
+iii) Se tal for acordado, a aplicação imediata de alterações da taxa de juro ou de câmbio de referência e os requisitos de informação relativos às alterações nos termos dos n.os 4, 5 e 6 do artigo 55.º;
 
 d) Quanto à comunicação:
 
@@ -67,3 +67,5 @@ g) Quanto à reparação:
 i) Qualquer cláusula contratual relativa à legislação aplicável ao contrato quadro e ao tribunal competente; e
 
 ii) Os procedimentos de reclamação e de reparação extrajudicial à disposição do utilizador do serviço de pagamento, nos termos dos artigos 92.º e 93.º
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-12-08

@@ -11,3 +11,5 @@ c) (euro) 125 000, para as instituições que prestem qualquer dos serviços de 
 2 - O capital mínimo a que se refere o número anterior é constituído pelos elementos definidos nas alíneas a) e b) do artigo 57.º da Directiva n.º 2006/48/CE, do Parlamento Europeu e do Conselho, de 14 de Junho.
 
 3 - As instituições de pagamento devem constituir reservas especiais destinadas a reforçar a situação líquida ou a cobrir prejuízos que a conta de lucros e perdas não possa suportar.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534)

@@ -1,6 +1,6 @@
 ###### Artigo 86.º — Não execução ou execução deficiente de ordens de pagamento emitidas pelo ordenante
 
-1 - Caso uma ordem de pagamento seja emitida pelo ordenante, a responsabilidade pela execução correcta da operação de pagamento perante o ordenante cabe ao respectivo prestador de serviços de pagamento, sem prejuízo do artigo 69.º, dos n.os 2 e 3 do artigo 85.º e do artigo 90.º
+1 - Caso uma ordem de pagamento seja emitida pelo ordenante, a responsabilidade pela execução correta da operação de pagamento perante o ordenante cabe ao respetivo prestador de serviços de pagamento, sem prejuízo do artigo 69.º, dos n.os 2, 3 e 4 do artigo 85.º e do artigo 90.º.
 
 2 - Se o prestador de serviços de pagamento do ordenante puder provar ao ordenante e, se for caso disso, ao prestador de serviços de pagamento do beneficiário que este último recebeu o montante da operação de pagamento nos termos do n.º 1 do artigo 80.º, a responsabilidade pela execução correcta da operação de pagamento perante o beneficiário caberá ao prestador de serviços de pagamento do beneficiário.
 
@@ -11,3 +11,5 @@
 5 - No caso de uma operação de pagamento não executada ou incorrectamente executada em que a ordem de pagamento seja emitida pelo ordenante, o respectivo prestador de serviços de pagamento deve, independentemente da responsabilidade incorrida por força dos n.os 1 e 2, e se tal lhe for solicitado, envidar imediatamente esforços para rastrear a operação de pagamento e notificar o ordenante dos resultados obtidos.
 
 6 - Para além da responsabilidade prevista nos números anteriores, os prestadores de serviços de pagamento são responsáveis perante os utilizadores dos respectivos serviços de pagamento por quaisquer encargos cuja responsabilidade lhes caiba e por quaisquer juros a que estejam sujeitos os utilizadores do serviço de pagamento em consequência da não execução ou da execução incorrecta da operação de pagamento.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-12-08

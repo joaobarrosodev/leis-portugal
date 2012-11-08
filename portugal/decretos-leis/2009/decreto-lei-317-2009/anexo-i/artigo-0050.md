@@ -1,6 +1,6 @@
 ###### Artigo 50.º — Informações a prestar ao beneficiário após a execução da operação de pagamento
 
-Imediatamente após a execução da operação de pagamento, o prestador de serviços de pagamento do beneficiário deve prestar a este, ou pôr à sua disposição, nos termos do n.º 1 do artigo 47.º, as seguintes informações:
+Imediatamente após a execução da operação de pagamento, o prestador de serviços de pagamento do beneficiário deve prestar a este, ou pôr à sua disposição, nos termos do artigo 42.º e do n.º 2 do artigo 47.º, as seguintes informações:
 
 a) A referência que permita ao beneficiário identificar a operação de pagamento e, se for caso disso, o ordenante e eventuais informações transmitidas no âmbito da operação de pagamento;
 
@@ -11,3 +11,5 @@ c) O montante de eventuais encargos da operação de pagamento que o beneficiár
 d) Se for caso disso, a taxa de câmbio aplicada à operação de pagamento pelo prestador de serviços de pagamento do beneficiário, bem como o montante da operação de pagamento antes dessa conversão monetária; e
 
 e) A data-valor do crédito.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-12-08

@@ -1,5 +1,7 @@
 ###### Artigo 20.º — Sujeição a registo
 
-1 - As instituições de pagamentos não podem iniciar a sua actividade enquanto não se encontrarem inscritas em registo especial no Banco de Portugal.
+1 - As instituições de pagamentos e as instituições de moeda eletrónica não podem iniciar a sua atividade enquanto não se encontrarem inscritas em registo especial no Banco de Portugal.
 
-2 - O registo abrange todas as instituições habilitadas a prestar serviços de pagamentos, bem como os respectivos agentes e sucursais.
+2 - O registo abrange todas as instituições habilitadas a prestar serviços de pagamentos e a emitir moeda eletrónica, bem como os respetivos agentes e sucursais.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-12-08

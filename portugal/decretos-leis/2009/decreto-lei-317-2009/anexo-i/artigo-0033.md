@@ -9,3 +9,5 @@
 4 - Aos revisores oficiais de contas ou sociedades de revisores oficiais de contas ao serviço de uma instituição de pagamento e aos auditores externos que, por exigência legal, prestem a uma instituição de pagamento serviços de auditoria, é aplicável o disposto no artigo 121.º do RGICSF.
 
 5 - O Banco de Portugal pode exigir a realização de auditorias especiais por entidade independente, por si designada, a expensas da instituição de pagamento auditada.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534)

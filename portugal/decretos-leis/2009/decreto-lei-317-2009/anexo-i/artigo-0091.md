@@ -1,5 +1,7 @@
 ###### Artigo 91.º — Protecção de dados
 
-1 - O tratamento de dados pessoais pelos sistemas de pagamento e pelos prestadores de serviços de pagamento é permitido apenas na medida necessária à salvaguarda da prevenção, da investigação e da detecção de fraudes em matéria de pagamentos, nos termos a definir em portaria do membro do Governo responsável pela área das finanças.
+1 - Sem prejuízo de outras causas legítimas de tratamento consagradas na lei, é permitido o tratamento de dados pessoais pelos sistemas de pagamentos e pelos prestadores de serviços de pagamentos na medida em que se mostrar necessário à salvaguarda da prevenção, da investigação e da deteção de fraudes em matéria de pagamentos.
 
-2 - O tratamento de dados pessoais a que se refere o número anterior deve ser realizado nos termos da Lei n.º 67/98, de 26 de Outubro.
+2 - O tratamento de dados pessoais a que se refere o número anterior deve ser notificado à Comissão Nacional de Proteção de Dados e realizado nos termos da Lei n.º 67/98, de 26 de outubro.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-12-08

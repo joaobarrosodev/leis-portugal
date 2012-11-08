@@ -1,10 +1,10 @@
 ###### Artigo 87.º — Não execução ou execução deficiente de ordens de pagamento emitidas pelo beneficiário ou através deste
 
-1 - Caso uma ordem de pagamento seja emitida pelo beneficiário ou através deste, cabe ao respectivo prestador de serviços de pagamento, sem prejuízo do disposto no artigo 69.º, nos n.os 2 e 3 do artigo 85.º e no artigo 90.º, a responsabilidade perante o beneficiário pela transmissão correcta da ordem de pagamento ao prestador de serviços de pagamento do ordenante, nos termos do n.º 5 do artigo 80.º
+1 - Caso uma ordem de pagamento seja emitida pelo beneficiário ou através deste, cabe ao respetivo prestador de serviços de pagamento, sem prejuízo do disposto no artigo 69.º, nos n.os 2, 3 e 4 do artigo 85.º e no artigo 90.º, a responsabilidade perante o beneficiário pela transmissão correta da ordem de pagamento ao prestador de serviços de pagamento do ordenante, nos termos do n.º 5 do artigo 80.º
 
 2 - Nos casos do número anterior, o prestador de serviços de pagamento do beneficiário deve retransmitir imediatamente a ordem de pagamento em questão ao prestador de serviços de pagamento do ordenante.
 
-3 - Não obstante o disposto no número anterior, cabe ao prestador de serviços de pagamento do beneficiário, sem prejuízo do disposto no artigo 69.º, nos n.os 2 e 3 do artigo 85.º e no artigo 90.º, a responsabilidade perante o beneficiário pelo tratamento da operação de pagamento nos termos das suas obrigações decorrentes do artigo 84.º
+3 - Não obstante o disposto no número anterior, cabe ao prestador de serviços de pagamento do beneficiário, sem prejuízo do disposto no artigo 69.º, nos n.os 2, 3 e 4 do artigo 85.º e no artigo 90.º, a responsabilidade perante o beneficiário pelo tratamento da operação de pagamento nos termos das suas obrigações decorrentes do artigo 84.º
 
 4 - Caso o prestador de serviços de pagamento do beneficiário seja responsável nos termos do número anterior, deve garantir que o montante da operação de pagamento fique à disposição do beneficiário imediatamente após ter sido creditado na conta do prestador de serviços de pagamento do beneficiário.
 
@@ -15,3 +15,5 @@
 7 - No caso de uma operação de pagamento não executada ou incorrectamente executada em que a ordem de pagamento seja emitida pelo beneficiário ou através deste, o respectivo prestador de serviços de pagamento deve, independentemente da responsabilidade incorrida por força do presente artigo e se tal lhe for solicitado, envidar imediatamente esforços para rastrear a operação de pagamento e notificar o beneficiário dos resultados obtidos.
 
 8 - Para além da responsabilidade prevista nos números anteriores, os prestadores de serviços de pagamento são responsáveis perante os utilizadores dos respectivos serviços de pagamento por quaisquer encargos cuja responsabilidade lhes caiba e por quaisquer juros a que estejam sujeitos os utilizadores do serviço de pagamento em consequência da não execução ou da execução incorrecta da operação de pagamento.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-12-08

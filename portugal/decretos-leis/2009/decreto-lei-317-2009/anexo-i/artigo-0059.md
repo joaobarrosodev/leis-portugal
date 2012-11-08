@@ -1,6 +1,6 @@
 ###### Artigo 59.º — Informações a prestar ao beneficiário sobre operações de pagamento individuais
 
-1 - Após a execução de uma operação de pagamento individual, o prestador de serviços de pagamento do beneficiário presta a este, sem atraso injustificado e nos termos previstos no artigo 52.º, as seguintes informações:
+1 - Após a execução de uma operação de pagamento individual, o prestador de serviços de pagamento do beneficiário presta a este, sem atraso injustificado e nos termos previstos no artigo 42.º e no n.º 2 do artigo 52.º, as seguintes informações:
 
 a) Uma referência que permita ao beneficiário identificar a operação de pagamento e, se for caso disso, o ordenante, e eventuais informações transmitidas no âmbito da operação de pagamento;
 
@@ -15,3 +15,5 @@ e) A data-valor do crédito.
 2 - O contrato quadro pode incluir uma cláusula estipulando que as informações referidas no n.º 1 devem ser prestadas ou disponibilizadas periodicamente pelo menos uma vez por mês e segundo uma forma acordada que permita ao beneficiário armazenar e reproduzir informações inalteradas.
 
 3 - O contrato quadro deve incluir uma cláusula estipulando que, por solicitação expressa do utilizador de serviços de pagamento, o prestador de serviços de pagamento deve prestar gratuitamente as informações referidas no n.º 1, em suporte de papel, uma vez por mês.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-12-08

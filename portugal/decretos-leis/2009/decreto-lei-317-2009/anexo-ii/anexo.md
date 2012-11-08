@@ -1,6 +1,8 @@
-## Anexo II — (a que se refere o n.º 2 do artigo 1.º)
+## Anexo II — Cálculo dos fundos próprios
 
-O cálculo dos requisitos de fundos próprios a que se refere o artigo 31.º do regime jurídico constante do anexo i realiza-se em conformidade com um dos métodos descritos no presente anexo.
+(a que se refere 31.º)
+
+O cálculo dos requisitos de fundos próprios a que se referem os artigos 31.º e 33.º-D do regime jurídico dos serviços de pagamento e da moeda eletrónica (RJSPME) realiza-se em conformidade com um dos métodos descritos no presente anexo.
 
 I - Método das despesas gerais fixas:
 
@@ -28,11 +30,11 @@ v) 0,25 % da parte do volume de pagamentos acima de (euro) 250 milhões.
 
 O factor de escala k é de:
 
-a) 0,5 caso a instituição de pagamento apenas preste o serviço de pagamento indicado na alínea f) do artigo 4.º do regime jurídico constante do anexo i;
+a) 0,5 caso a instituição de pagamento apenas preste o serviço de pagamento indicado na alínea f) do artigo 4.º do RJSPME;
 
-b) 0,8 caso a instituição de pagamento preste o serviço de pagamento indicado na alínea g) do artigo 4.º do regime jurídico constante do anexo i;
+b) 0,8 caso a instituição de pagamento preste o serviço de pagamento indicado na alínea g) do artigo 4.º do RJSPME;
 
-c) 1,0 caso a instituição de pagamento preste qualquer dos serviços de pagamento enumerados nas alíneas a) a e) do artigo 4.º do regime jurídico constante do anexo i.
+c) 1,0 caso a instituição de pagamento preste qualquer dos serviços de pagamento enumerados nas alíneas a) a e) do artigo 4.ºdo RJSPME.
 
 2 - O «volume de pagamentos» corresponde a um duodécimo do montante total das operações de pagamento executadas pela instituição de pagamento no ano anterior. Enquanto a instituição de pagamento não tiver completado um ano de actividade (na data do cálculo), e a partir do dia em que esta tenha início, o volume de pagamentos deve ter por base o valor do volume de pagamentos previsto para o primeiro ano no seu plano de actividades previsional. O Banco de Portugal pode exigir um ajustamento desse plano, nomeadamente nos casos em que se tenha verificado uma divergência significativa face às previsões.
 
@@ -52,11 +54,11 @@ v) 1,5 % da parte do indicador relevante acima de (euro) 50 milhões.
 
 O factor de escala k é de:
 
-a) 0,5 caso a instituição de pagamento apenas preste o serviço de pagamento indicado na alínea f) do artigo 4.º do regime jurídico constante do anexo i;
+a) 0,5 caso a instituição de pagamento apenas preste o serviço de pagamento indicado na alínea f) do artigo 4.º do RJSPME;
 
-b) 0,8 caso a instituição de pagamento preste o serviço de pagamento indicado na alínea g) do artigo 4.º do regime jurídico constante do anexo i;
+b) 0,8 caso a instituição de pagamento preste o serviço de pagamento indicado na alínea g) do artigo 4.º do RJSPME;
 
-c) 1,0 caso a instituição de pagamento preste qualquer dos serviços de pagamento enumerados nas alíneas a) a e) do artigo 4.º do regime jurídico constante do anexo i.
+c) 1,0 caso a instituição de pagamento preste qualquer dos serviços de pagamento enumerados nas alíneas a) a e) do artigo 4.º do RJSPME.
 
 2 - O «indicador relevante» consiste na soma dos seguintes elementos:
 
@@ -70,10 +72,12 @@ Outros proveitos de exploração.
 
 Os elementos definidos têm por base as categorias contabilísticas respeitantes à conta de ganhos e perdas das instituições de pagamento. Cada um dos elementos deve ser incluído na soma com o respectivo sinal positivo ou negativo.
 
-As receitas extraordinárias ou irregulares não devem ser consideradas no cálculo do indicador relevante. As comissões pagas por serviços prestados por terceiros (outsourcing) podem contribuir para reduzir o indicador relevante se forem incorridas por uma instituição sujeita à supervisão do Banco de Portugal por força do disposto no regime jurídico constante do anexo i.
+As receitas extraordinárias ou irregulares não devem ser consideradas no cálculo do indicador relevante. As comissões pagas por serviços prestados por terceiros (outsourcing) podem contribuir para reduzir o indicador relevante se forem incorridas por uma instituição sujeita à supervisão do Banco de Portugal por força do disposto no RJSPME.
 
 O indicador relevante é calculado com base nas observações anuais reportadas ao final do exercício financeiro imediatamente anterior.
 
 Quando não se encontrarem disponíveis dados auditados, podem ser utilizadas estimativas.
 
 3 - Sem prejuízo do disposto no n.º 1, para as instituições de pagamento sujeitas ao método do indicador relevante os seus fundos próprios não podem ser inferiores a 80 % da média do indicador relevante para os três últimos exercícios financeiros.
+
+> Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-11-08

@@ -12,4 +12,6 @@
 
 6 - Nos casos das operações de pagamento indicadas nos n.os 2 e 3, para além do acordo referido no n.º 5, é também necessário o acordo do beneficiário.
 
-7 - Mediante cláusula expressa do contrato quadro, o prestador do serviço de pagamento pode cobrar encargos pela revogação.
+7 - Nas situações previstas no n.º 5 e no número anterior, e mediante cláusula expressa do contrato quadro, o prestador do serviço de pagamento pode cobrar encargos pela revogação.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-12-08

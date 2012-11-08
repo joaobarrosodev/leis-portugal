@@ -4,7 +4,7 @@
 
 2 - As instituições de pagamento podem ainda exercer as seguintes actividades:
 
-a) Serviços operacionais e auxiliares estreitamente conexos com serviços de pagamento, designadamente prestação de garantias de execução de operações de pagamento, serviços cambiais e serviços de guarda, armazenamento e tratamento de dados;
+a) Prestação de serviços operacionais e auxiliares estreitamente conexos com serviços de pagamento, designadamente prestação de garantias de execução de operações de pagamento, serviços cambiais e serviços de guarda, armazenamento e tratamento de dados;
 
 b) Exploração de sistemas de pagamentos, sem prejuízo do disposto no artigo 39.º;
 
@@ -16,9 +16,9 @@ d) Actividades incluídas no objecto legal das agências de câmbios, em conform
 
 4 - As contas de pagamento detidas junto de instituições de pagamento só podem ser utilizadas para a prestação de serviços de pagamento.
 
-5 - São aplicáveis às instituições de pagamento, com as necessárias adaptações, as regras sobre publicidade previstas no artigo 77.º-C do RGICSF, bem como os poderes conferidos ao Banco de Portugal pelo artigo 77.º-D do mesmo regime geral.
+5 - (Revogado.)
 
-6 - É aplicável às instituições de pagamento com sede em Portugal o regime de saneamento de instituições de crédito estabelecido no RGICSF, com as necessárias adaptações.
+6 - É aplicável às instituições de pagamento com sede em Portugal o regime de intervenção corretiva e de administração provisória de instituições de crédito estabelecido nos artigos 139.º a 145.º do RGICSF, com as necessárias adaptações.
 
 7 - A dissolução e a liquidação das instituições de pagamento com sede em Portugal, incluindo as sucursais estabelecidas noutros Estados membros, que tenham por objecto exclusivo a prestação de serviços de pagamento, ou ainda as actividades referidas nas alíneas a), b) e d) do n.º 2, ficam sujeitas, com as devidas adaptações, ao regime previsto no capítulo ii do Decreto-Lei n.º 199/2006, de 25 de Outubro, relativo à liquidação de instituições de crédito e sociedades financeiras.
 
@@ -29,3 +29,5 @@ d) Actividades incluídas no objecto legal das agências de câmbios, em conform
 10 - Sem prejuízo dos deveres de comunicação ao Banco de Portugal impostos pela lei às instituições de pagamento, o tribunal em que seja requerida a declaração de insolvência informa, de imediato, o Banco de Portugal desse facto para efeitos da eventual revogação da autorização para o exercício da actividade como instituição de pagamento.
 
 11 - Se a autorização não for revogada pelo Banco de Portugal, a declaração de insolvência implica a caducidade dos efeitos da autorização, cabendo ao Banco de Portugal exercer, no processo de insolvência, as competências que lhe são conferidas pelos artigos 12.º e 14.º do Decreto-Lei n.º 199/2006, de 25 de Outubro.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-12-08
