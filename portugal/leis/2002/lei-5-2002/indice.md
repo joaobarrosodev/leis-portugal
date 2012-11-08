@@ -10,7 +10,7 @@
 
 [Artigo 2.º — Quebra de segredo](artigo-0002.md)
 
-[Artigo 3.º — Procedimento relativo a instituições de crédito, sociedades financeiras e instituições de pagamento](artigo-0003.md)
+[Artigo 3.º — Procedimento relativo a instituições de crédito, sociedades financeiras, instituições de pagamento e instituições de moeda eletrónica](artigo-0003.md)
 
 [Artigo 4.º — Controlo de contas bancárias e de contas de pagamento](artigo-0004.md)
 
