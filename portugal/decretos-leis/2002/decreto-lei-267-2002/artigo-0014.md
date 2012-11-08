@@ -12,6 +12,14 @@
 
 6 - O disposto nos n.os 4 e 5 só se aplica às instalações identificadas nos anexos i e ii do presente decreto-lei.
 
+7 - O silêncio da entidade licenciadora vale como deferimento tácito após o decurso do prazo previsto no n.º 1 do presente artigo ou, caso a vistoria final não seja convocada ou caso a guia para pagamento da respetiva taxa não seja emitida nos prazos referidos no n.º 12 do artigo 12.º, após 10 dias a contar do termo do prazo aplicável.
+
+8 - O deferimento tácito formado nos termos do número anterior apenas produz efeitos com o cumprimento pelo requerente das obrigações constantes dos n.os 3 e 4.
+
+9 - A formação de deferimento tácito nos termos previstos no n.º 7 não impede a realização da vistoria final pela entidade licenciadora, nas situações em que essa vistoria não tenha sido previamente realizada, com vista à verificação da conformidade da instalação com o projeto aprovado.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 217/2012 - Diário da República n.º 195/2012, Série I de 2012-10-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/217-2012-175787), em vigor a partir de 2012-11-08
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 195/2008 - Diário da República n.º 193/2008, Série I de 2008-10-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-2008-452935), em vigor a partir de 2008-11-05
 
 > Alterado pelo/a [Decreto-Lei n.º 31/2008 - Diário da República n.º 39/2008, Série I de 2008-02-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-2008-247714), em vigor a partir de 2008-03-01

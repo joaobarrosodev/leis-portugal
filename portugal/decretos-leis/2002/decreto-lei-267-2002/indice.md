@@ -38,6 +38,8 @@
 
 [Artigo 16.º — Alteração e cessação da exploração](artigo-0016.md)
 
+[Artigo 16.º-A — Tramitação desmaterializada](artigo-0016-a.md)
+
 ### Capítulo III — Segurança técnica das instalações
 
 [Artigo 17.º-A — Armazenagem e abastecimento de gasóleo de aquecimento em áreas afectas a postos de abastecimento de combustíveis](artigo-0017-a.md)

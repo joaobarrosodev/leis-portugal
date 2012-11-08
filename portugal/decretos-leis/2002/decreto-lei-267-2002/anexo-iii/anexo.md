@@ -30,7 +30,7 @@ Classe B1 - sem prejuízo da aplicação dos regulamentos de segurança em vigor
 
 a) Parques de garrafas e postos de garrafas de gases de petróleo liquefeitos (GPL) com capacidade inferior a 0,520 m3;
 
-b) Postos de reservatórios de GPL com capacidade inferior a 1,500 m3;
+b) Instalações de armazenamento de GPL, gasolinas e outros produtos com ponto de inflamação inferior a 38ºC, com capacidade inferior a 1,500 m3;
 
 c) Instalações de armazenamento de combustíveis líquidos e outros produtos de petróleo com capacidade inferior a 5 m3, com excepção da gasolina e outros produtos com ponto de inflamação inferior a 38ºC.
 
@@ -43,5 +43,7 @@ b) Instalações de armazenamento de outros combustíveis líquidos com capacida
 c) Instalações de outros produtos de petróleo com capacidade igual ou superior a 5 m3 e inferior a 50 m3;
 
 d) Postos de abastecimento de combustíveis para consumo próprio e cooperativo com capacidade inferior a 10 m3.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 217/2012 - Diário da República n.º 195/2012, Série I de 2012-10-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/217-2012-175787), em vigor a partir de 2012-11-08
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 389/2007 - Diário da República n.º 231/2007, Série I de 2007-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/389-2007-628828), em vigor a partir de 2008-01-14
