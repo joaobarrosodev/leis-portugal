@@ -8,6 +8,10 @@
 
 4 - [Revogado]
 
+5 - As agências de câmbios podem ainda exercer a atividade de agente de instituição de pagamento ou de instituição de moeda eletrónica com sede em Portugal ou noutro Estado membro da União Europeia, nas condições estabelecidas no Regime Jurídico dos Pagamentos e da Moeda Eletrónica, aprovado em anexo ao Decreto-Lei n.º 317/2009, de 30 de outubro, alterado pelo Decreto-Lei n.º 242/2012, de 7 de novembro.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-11-08
+
 > Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 317/2009 - Diário da República n.º 211/2009, Série I de 2009-10-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-2009-483411), em vigor a partir de 2009-11-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 53/2001 - Diário da República n.º 39/2001, Série I-A de 2001-02-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2001-321286), em vigor a partir de 2001-02-16
