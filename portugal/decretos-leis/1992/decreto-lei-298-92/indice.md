@@ -26,7 +26,7 @@
 
 [Artigo 3.º — Espécies de instituições de crédito](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0003.md)
 
-[Artigo 4.º — Actividade das instituições de crédito](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0004.md)
+[Artigo 4.º — Atividade das instituições de crédito](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0004.md)
 
 [Artigo 5.º — Sociedades financeiras](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0005.md)
 
@@ -382,7 +382,7 @@
 
 [Artigo 117.º — Sociedades gestoras de participações sociais](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0117.md)
 
-[Artigo 117.º-A — Instituições de pagamento](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0117-a.md)
+[Artigo 117.º-A — Instituições de pagamento e instituições de moeda eletrónica](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0117-a.md)
 
 [Artigo 117.º-B — Sociedades relevantes para sistemas de pagamentos](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0117-b.md)
 

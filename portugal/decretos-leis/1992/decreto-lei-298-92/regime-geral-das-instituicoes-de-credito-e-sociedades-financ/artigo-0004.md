@@ -1,20 +1,20 @@
-###### Artigo 4.º — Actividade das instituições de crédito
+###### Artigo 4.º — Atividade das instituições de crédito
 
-1 - Os bancos podem efectuar as operações seguintes:
+1 - Os bancos podem efetuar as operações seguintes:
 
-a) Recepção de depósitos ou outros fundos reembolsáveis;
+a) Receção de depósitos ou outros fundos reembolsáveis;
 
 b) Operações de crédito, incluindo concessão de garantias e outros compromissos, locação financeira e factoring;
 
-c) Serviços de pagamento, tal como definidos no artigo 4.º do regime jurídico que regula o acesso à actividade das instituições de pagamento e a prestação de serviços de pagamento;
+c) Serviços de pagamento, tal como definidos no artigo 4.º do regime jurídico dos serviços de pagamento e da moeda eletrónica;
 
 d) Emissão e gestão de outros meios de pagamento, não abrangidos pela alínea anterior, tais como cheques em suporte de papel, cheques de viagem em suporte de papel e cartas de crédito;
 
-e) Transacções, por conta própria ou da clientela, sobre instrumentos do mercado monetário e cambial, instrumentos financeiros a prazo, opções e operações sobre divisas, taxas de juro, mercadorias e valores mobiliários;
+e) Transações, por conta própria ou da clientela, sobre instrumentos do mercado monetário e cambial, instrumentos financeiros a prazo, opções e operações sobre divisas, taxas de juro, mercadorias e valores mobiliários;
 
 f) Participações em emissões e colocações de valores mobiliários e prestação de serviços correlativos;
 
-g) Actuação nos mercados interbancários;
+g) Atuação nos mercados interbancários;
 
 h) Consultoria, guarda, administração e gestão de carteiras de valores mobiliários;
 
@@ -22,25 +22,29 @@ i) Gestão e consultoria em gestão de outros patrimónios;
 
 j) Consultoria das empresas em matéria de estrutura do capital, de estratégia empresarial e de questões conexas, bem como consultoria e serviços no domínio da fusão e compra de empresas;
 
-l) Operações sobre pedras e metais preciosos;
+k) Operações sobre pedras e metais preciosos;
 
-m) Tomada de participações no capital de sociedades;
+l) Tomada de participações no capital de sociedades;
 
-n) Mediação de seguros;
+m) Mediação de seguros;
 
-o) Prestação de informações comerciais;
+n) Prestação de informações comerciais;
 
-p) Aluguer de cofres e guarda de valores;
+o) Aluguer de cofres e guarda de valores;
 
-q) Locação de bens móveis, nos termos permitidos às sociedades de locação financeira;
+p) Locação de bens móveis, nos termos permitidos às sociedades de locação financeira;
 
-r) Prestação dos serviços e exercício das actividades de investimento a que se refere o artigo 199.º-A, não abrangidos pelas alíneas anteriores;
+q) Prestação dos serviços e exercício das atividades de investimento a que se refere o artigo 199.º-A, não abrangidos pelas alíneas anteriores;
+
+r) Emissão de moeda eletrónica;
 
 s) Outras operações análogas e que a lei lhes não proíba.
 
-2 - As restantes instituições de crédito só podem efectuar as operações permitidas pelas normas legais e regulamentares que regem a sua actividade.
+2 - As restantes instituições de crédito só podem efetuar as operações permitidas pelas normas legais e regulamentares que regem a sua atividade.
 
 > Nota: [Artigo 6.º, Decreto-Lei n.º 232/96 - Diário da República n.º 281/1996, Série I-A de 1996-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-1996-186546) A aquisição da qualidade de membro de um mercado regulamentado continua a ser regulada por lei especial.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-11-08
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 317/2009 - Diário da República n.º 211/2009, Série I de 2009-10-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-2009-483411), em vigor a partir de 2009-11-01
 

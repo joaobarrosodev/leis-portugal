@@ -18,7 +18,7 @@ a) A instituição depositária, por razões directamente relacionadas com a sua
 
 b) O Banco de Portugal tornar pública a decisão pela qual revogue a autorização da instituição depositária, caso tal publicação ocorra antes da verificação na alínea anterior; ou
 
-c) Relativamente aos depósitos constituídos em sucursais de instituições de crédito com sede noutros Estados membros da Comunidade Europeia, for recebida uma declaração da autoridade de supervisão do país de origem comprovando que se encontram indisponíveis os depósitos captados por essa instituição.
+c) (Revogada.)
 
 6 - Para efeitos do disposto na alínea a) do número anterior, considera-se que o Banco de Portugal toma conhecimento de que a instituição depositária não se encontra a efectuar o reembolso dos depósitos nas condições legais e contratuais aplicáveis quando existe informação pública de cessação de pagamentos pela instituição.
 
@@ -31,6 +31,8 @@ c) Relativamente aos depósitos constituídos em sucursais de instituições de 
 10 - Sem prejuízo de a utilização dos recursos financeiros enumerados no n.º 1 do artigo 162.º estar condicionada à verificação de uma situação de insuficiência dos recursos definidos no artigo 159.º, o Fundo poderá, antecipadamente, proceder aos estudos e planear e preparar os mecanismos de modo que o financiamento nas condições definidas no artigo 162.º permita o cumprimento dos prazos estabelecidos no n.º 1 do artigo 167.º
 
 11 - O Fundo ficará subrogado nos direitos dos depositantes na medida dos reembolsos que tiver efectuado.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-11-08
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 31-A/2012 - Diário da República n.º 30/2012, 1º Suplemento, Série I de 2012-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-a-2012-314946), em vigor a partir de 2012-02-15
 

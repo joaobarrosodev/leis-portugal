@@ -1,8 +1,8 @@
 ###### Artigo 8.º — Princípio da exclusividade
 
-1 - Só as instituições de crédito, com excepção das instituições de moeda electrónica, podem exercer a actividade de recepção, do público, de depósitos ou outros fundos reembolsáveis, para utilização por conta própria.
+1 - Só as instituições de crédito podem exercer a atividade de receção, do público, de depósitos ou outros fundos reembolsáveis, para utilização por conta própria.
 
-2 - Só as instituições de crédito e as sociedades financeiras podem exercer, a título profissional, as actividades referidas nas alíneas b) a i) e r) do n.º 1 do artigo 4.º, com excepção da consultoria referida na alínea i).
+2 - Só as instituições de crédito e as sociedades financeiras podem exercer, a título profissional, as atividades referidas nas alíneas b) a i), r) e s) do n.º 1 do artigo 4.º, com exceção da consultoria referida na alínea i).
 
 3 - O disposto no n.º 1 não obsta a que as seguintes entidades recebam do público fundos reembolsáveis, nos termos das disposições legais, regulamentares ou estatutárias aplicáveis:
 
@@ -22,9 +22,13 @@ b) Da recepção e transmissão de ordens e da consultoria para investimento em 
 
 c) Da gestão de sistemas de negociação multilateral, por sociedades gestoras de sistema de negociação multilateral, bem como por sociedades gestoras de mercado regulamentado;
 
-d) Da prestação de serviços de pagamento, por instituições de pagamento, de acordo com as normas legais e regulamentares que regem a respectiva actividade;
+d) Da prestação de serviços de pagamento, por instituições de pagamento e instituições de moeda eletrónica, de acordo com as normas legais e regulamentares que regem a respetiva atividade;
 
-e) Da prestação de serviços incluídos no objecto legal das agências de câmbio, por instituições de pagamento, de acordo com as normas legais e regulamentares que regem a respectiva actividade.
+e) Da prestação de serviços incluídos no objecto legal das agências de câmbio, por instituições de pagamento, de acordo com as normas legais e regulamentares que regem a respectiva actividade;
+
+f) Da emissão de moeda eletrónica, por instituições de moeda eletrónica, de acordo com as normas legais e regulamentares que regem a respetiva atividade.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-11-08
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 317/2009 - Diário da República n.º 211/2009, Série I de 2009-10-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-2009-483411), em vigor a partir de 2009-11-01
 

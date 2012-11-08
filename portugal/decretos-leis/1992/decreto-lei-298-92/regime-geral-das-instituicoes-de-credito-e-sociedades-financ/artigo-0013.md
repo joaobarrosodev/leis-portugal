@@ -2,9 +2,9 @@
 
 Para efeitos do presente diploma, entende-se por:
 
-1.º 'Filial' a pessoa colectiva relativamente à qual outra pessoa colectiva, designada por empresa mãe, se encontre numa relação de controlo ou de domínio, considerando-se que a filial de uma filial é igualmente filial da empresa mãe de que ambas dependem;
+1.º «Filial» a pessoa colectiva relativamente à qual outra pessoa colectiva, designada por empresa mãe, se encontre numa relação de controlo ou de domínio, considerando-se que a filial de uma filial é igualmente filial da empresa mãe de que ambas dependem;
 
-2.º 'Relação de controlo ou de domínio' a relação que se dá entre uma pessoa singular ou colectiva e uma sociedade quando:
+2.º «Relação de controlo ou de domínio» a relação que se dá entre uma pessoa singular ou colectiva e uma sociedade quando:
 
 a) Se verifique alguma das seguintes situações:
 
@@ -28,35 +28,37 @@ II) Dos direitos indicados no número anterior deduzem-se os direitos relativos 
 
 c) Para efeitos da aplicação dos números I) e IV) da alínea a), deverão ser deduzidos, à totalidade dos direitos de voto correspondentes ao capital da sociedade dependente, os direitos de voto relativos à participação detida por esta sociedade, por uma sua filial ou por uma pessoa em nome próprio mas por conta de qualquer destas sociedades;
 
-3.º Sociedades em relação de grupo: sociedades coligadas entre si nos termos em que o Código das Sociedades Comerciais caracteriza este tipo de relação, independentemente de as respectivas sedes se situarem em Portugal ou no estrangeiro;
+3.º «Sociedades em relação de grupo» sociedades coligadas entre si nos termos em que o Código das Sociedades Comerciais caracteriza este tipo de relação, independentemente de as respectivas sedes se situarem em Portugal ou no estrangeiro;
 
-4.º Instituição financeira: empresa que, não sendo uma instituição de crédito, e encontrando-se sediada fora do território nacional mas noutro Estado membro da União Europeia, tenha como actividade principal tomar participações ou exercer uma ou mais das actividades referidas nos n.os 2 a 12 da lista anexa à Directiva n.º 2006/48/CE, do Parlamento Europeu e do Conselho, de 14 de Junho, ou, tendo a sede em país terceiro, exerça, a título principal, uma ou mais das actividades equivalentes às referidas no artigo 5.º;
+4.º 'Instituição financeira' a empresa que, não sendo uma instituição de crédito, e encontrando-se sediada fora do território nacional mas noutro Estado membro da União Europeia, tenha como atividade principal tomar participações ou exercer uma ou mais das atividades referidas nos n.os 2 a 12 e no n.º 15 da lista anexa à Diretiva n.º 2006/48/CE, do Parlamento Europeu e do Conselho, de 14 de junho, ou, tendo a sede em país terceiro, exerça, a título principal, uma ou mais das atividades equivalentes às referidas no artigo 5.º
 
-5.º Sucursal: estabelecimento de uma empresa desprovido de personalidade jurídica e que efectue directamente, no todo ou em parte, operações inerentes à actividade da empresa;
+5.º «Sucursal» estabelecimento de uma empresa desprovido de personalidade jurídica e que efectue directamente, no todo ou em parte, operações inerentes à actividade da empresa;
 
-6.º Agência: sucursal, no país, de instituição de crédito ou sociedade financeira com sede em Portugal ou sucursal suplementar de instituição de crédito ou instituição financeira com sede no estrangeiro;
+6.º «Agência» sucursal, no país, de instituição de crédito ou sociedade financeira com sede em Portugal ou sucursal suplementar de instituição de crédito ou instituição financeira com sede no estrangeiro;
 
-7.º Participação qualificada: a participação directa ou indirecta que represente percentagem não inferior a 10 % do capital ou dos direitos de voto da instituição participada ou que, por qualquer motivo, possibilite exercer influência significativa na gestão da instituição participada. Para efeitos da presente definição, ao cômputo dos direitos de voto é aplicável o disposto nos artigos 13.º-A e 13.º-B.
+7.º «Participação qualificada» a participação directa ou indirecta que represente percentagem não inferior a 10 % do capital ou dos direitos de voto da instituição participada ou que, por qualquer motivo, possibilite exercer influência significativa na gestão da instituição participada. Para efeitos da presente definição, ao cômputo dos direitos de voto é aplicável o disposto nos artigos 13.º-A e 13.º-B;
 
-8.º País ou Estado de origem: país ou Estado no qual a instituição de crédito, a sociedade financeira ou a instituição financeira tenham sido autorizadas;
+8.º «País ou Estado de origem» o país ou Estado no qual a instituição de crédito, a sociedade financeira ou a instituição financeira tenham sido autorizadas;
 
-9.º País ou Estado de acolhimento: país ou Estado no qual a instituição de crédito, a sociedade financeira ou a instituição financeira tenham sucursal ou prestem serviços;
+9.º «País ou Estado de acolhimento» o país ou Estado no qual a instituição de crédito, a sociedade financeira ou a instituição financeira tenham sucursal ou prestem serviços;
 
-10.º Autorização: acto emanado das autoridades competentes e que confere o direito de exercer a actividade de instituição de crédito, de sociedade financeira ou de instituição financeira;
+10.º «Autorização» o acto emanado das autoridades competentes e que confere o direito de exercer a actividade de instituição de crédito, de sociedade financeira ou de instituição financeira;
 
-11.º Sociedade de serviços auxiliares: sociedade cujo objecto principal tenha natureza acessória relativamente à actividade principal de uma ou mais instituições de crédito, nomeadamente a detenção ou gestão de imóveis ou a gestão de serviços informáticos;
+11.º «Sociedade de serviços auxiliares» a sociedade cujo objecto principal tenha natureza acessória relativamente à actividade principal de uma ou mais instituições de crédito, nomeadamente a detenção ou gestão de imóveis ou a gestão de serviços informáticos.
 
-12.º Relação de proximidade: relação entre duas ou mais pessoas, singulares ou colectivas:
+12.º «Relação de proximidade» a relação entre duas ou mais pessoas, singulares ou colectivas:
 
 a) Ligadas entre si através:
 
-a1) De uma participação, entendida como a detenção, directa ou indirecta, de percentagem não inferior a 20% do capital ou dos direitos de voto de uma empresa; ou
+a1) De uma participação, entendida como a detenção, directa ou indirecta, de percentagem não inferior a 20 % do capital ou dos direitos de voto de uma empresa; ou
 
 a2) De uma relação de domínio; ou
 
 b) Ligadas a uma terceira pessoa através de uma relação de domínio.
 
-13.º Autoridade responsável pela supervisão numa base consolidada: a autoridade responsável pelo exercício de supervisão numa base consolidada de instituições de crédito mãe com sede na União Europeia e de instituições de crédito controladas por companhias financeiras mãe com sede na União Europeia.
+13.º «Autoridade responsável pela supervisão numa base consolidada» a autoridade responsável pelo exercício de supervisão numa base consolidada de instituições de crédito mãe com sede na União Europeia e de instituições de crédito controladas por companhias financeiras mãe com sede na União Europeia.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-11-08
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 140-A/2010 - Diário da República n.º 252/2010, 2º Suplemento, Série I de 2010-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-a-2010-617129), em vigor a partir de 2010-12-31, produz efeitos a partir de 2010-12-31
 

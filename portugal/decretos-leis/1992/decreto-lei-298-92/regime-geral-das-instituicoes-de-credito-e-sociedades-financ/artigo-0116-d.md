@@ -24,7 +24,7 @@ b) Descrição da estrutura operacional da instituição de crédito e do grupo 
 
 c) Identificação de todas as actividades desenvolvidas pela instituição de crédito e pelo grupo em que esta se insere, bem como das entidades que as exercem, incluindo a identificação das funções económicas essenciais com potencial impacto sistémico desenvolvidas e das respectivas infra-estruturas de apoio;
 
-d) Identificação dos mecanismos implementados para assegurar o cumprimento do disposto no n.º 7 do artigo 167.º;
+d) Identificação dos mecanismos implementados para assegurar o cumprimento do disposto no n.º 8 do artigo 167.º;
 
 e) Outros elementos informativos que o Banco de Portugal determine por aviso.
 
@@ -65,5 +65,7 @@ b) A diminuta relevância da instituição de crédito no âmbito dos sistemas d
 c) A reduzida dimensão e importância da instituição de crédito, em termos de número de clientes, no contexto nacional ou regional do sistema bancário ou financeiro nacional.
 
 15 - Se a instituição obrigada à apresentação de planos de recuperação e de resolução exercer uma actividade de intermediação financeira, o Banco de Portugal comunica à Comissão do Mercado de Valores Mobiliários os respectivos planos de recuperação e de resolução.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-11-08
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 31-A/2012 - Diário da República n.º 30/2012, 1º Suplemento, Série I de 2012-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-a-2012-314946), em vigor a partir de 2012-02-15
