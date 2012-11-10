@@ -16,13 +16,13 @@ a) As matérias referidas no n.º 1, tanto em relação a cada leilão como de f
 
 b) Qualquer incumprimento do contrato de designação de uma plataforma de leilões;
 
-c) Qualquer indício de comportamento anticoncorrencial ou de abuso de mercado;
+c) Qualquer indício de comportamento anticoncorrencial, de abuso de mercado, de branqueamento de capitais, de financiamento do terrorismo ou de atividade criminosa;
 
 d) O impacto dos leilões na posição de mercado das plataformas de leilões no mercado secundário, caso existam;
 
 e) A relação entre os processos de leilões abrangidos pelo relatório consolidado e entre estes e o funcionamento do mercado secundário, nos termos do artigo 10.º, n.º 5, da Directiva 2003/87/CE;
 
-f) As informações relativas ao número, natureza e situação de quaisquer reclamações apresentadas ao abrigo do artigo 59.º, n.º 4, bem como quaisquer outras reclamações apresentadas às autoridades nacionais competentes responsáveis pela supervisão das instituições de crédito e das empresas de investimento;
+f) As informações relativas ao número, natureza e situação de quaisquer reclamações apresentadas ao abrigo do artigo 59.º, n.º 4, ou do artigo 64.º, n.º 1, bem como quaisquer outras reclamações contra plataformas de leilões, apresentadas às autoridades nacionais competentes responsáveis pela supervisão das plataformas de leilões em causa ou aos tribunais e autoridades administrativas competentes previstos nas medidas nacionais que transpõem o artigo 52.º, n.º 2, da Diretiva 2004/39/CE;
 
 g) Informações sobre o seguimento dado aos relatórios do supervisor de leilões elaborados nos termos dos n.^os^ 3, 4 e 5;
 
