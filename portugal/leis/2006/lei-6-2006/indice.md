@@ -40,9 +40,57 @@
 
 #### Secção III — Despejo
 
+##### Subsecção I — Ações judiciais
+
+> Aditado pelo/a Artigo 6.º do/a [Lei n.º 31/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305), em vigor a partir de 2012-11-12
+
 [Artigo 14.º — Acção de despejo](artigo-0014.md)
 
-[Artigo 15.º — Título executivo](artigo-0015.md)
+[Artigo 14.º-A — Título para pagamento de rendas, encargos ou despesas](artigo-0014-a.md)
+
+##### Subsecção II — Procedimento especial de despejo
+
+> Aditado pelo/a Artigo 6.º do/a [Lei n.º 31/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305), em vigor a partir de 2012-11-12
+
+[Artigo 15.º — Procedimento especial de despejo](artigo-0015.md)
+
+[Artigo 15.º-A — Balcão Nacional do Arrendamento](artigo-0015-a.md)
+
+[Artigo 15.º-B — Apresentação, forma e conteúdo do requerimento de despejo](artigo-0015-b.md)
+
+[Artigo 15.º-C — Recusa do requerimento](artigo-0015-c.md)
+
+[Artigo 15.º-D — Finalidade, conteúdo e efeito da notificação](artigo-0015-d.md)
+
+[Artigo 15.º-E — Constituição de título para desocupação do locado](artigo-0015-e.md)
+
+[Artigo 15.º-F — Oposição](artigo-0015-f.md)
+
+[Artigo 15.º-G — Extinção do procedimento](artigo-0015-g.md)
+
+[Artigo 15.º-H — Distribuição e termos posteriores](artigo-0015-h.md)
+
+[Artigo 15.º-I — Audiência de julgamento e sentença](artigo-0015-i.md)
+
+[Artigo 15.º-J — Desocupação do locado e pagamento das rendas em atraso](artigo-0015-j.md)
+
+[Artigo 15.º-K — Destino dos bens](artigo-0015-k.md)
+
+[Artigo 15.º-L — Autorização judicial para entrada imediata no domicílio](artigo-0015-l.md)
+
+[Artigo 15.º-M — Suspensão da desocupação do locado](artigo-0015-m.md)
+
+[Artigo 15.º-N — Diferimento da desocupação de imóvel arrendado para habitação](artigo-0015-n.md)
+
+[Artigo 15.º-O — Termos do diferimento da desocupação](artigo-0015-o.md)
+
+[Artigo 15.º-P — Impugnação do título para desocupação do locado](artigo-0015-p.md)
+
+[Artigo 15.º-Q — Recurso da decisão judicial para desocupação do locado](artigo-0015-q.md)
+
+[Artigo 15.º-R — Uso indevido ou abusivo do procedimento](artigo-0015-r.md)
+
+[Artigo 15.º-S — Disposições finais](artigo-0015-s.md)
 
 #### Secção IV — Justo impedimento
 
@@ -86,25 +134,25 @@
 
 [Artigo 29.º — Benfeitorias](artigo-0029.md)
 
-#### Secção II — Actualização de rendas
+#### Secção II — Arrendamento para habitação
 
-##### Subsecção I — Arrendamento para habitação
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 31/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305), em vigor a partir de 2012-11-12
 
-[Artigo 30.º — Rendas passíveis de actualização](artigo-0030.md)
+[Artigo 30.º — Iniciativa do senhorio](artigo-0030.md)
 
-[Artigo 31.º — Valor máximo da renda actualizada](artigo-0031.md)
+[Artigo 31.º — Resposta do arrendatário](artigo-0031.md)
 
-[Artigo 32.º — Valor do locado](artigo-0032.md)
+[Artigo 32.º — Comprovação da alegação](artigo-0032.md)
 
-[Artigo 33.º — Coeficiente de conservação](artigo-0033.md)
+[Artigo 33.º — Oposição pelo arrendatário e denúncia pelo senhorio](artigo-0033.md)
 
-[Artigo 34.º — Iniciativa do senhorio](artigo-0034.md)
+[Artigo 34.º — Denúncia pelo arrendatário](artigo-0034.md)
 
-[Artigo 35.º — Pressupostos da iniciativa do senhorio](artigo-0035.md)
+[Artigo 35.º — Arrendatário com RABC inferior a cinco RMNA](artigo-0035.md)
 
-[Artigo 36.º — Colaboração do arrendatário](artigo-0036.md)
+[Artigo 36.º — Arrendatário com idade igual ou superior a 65 anos ou com deficiência com grau de incapacidade superior a 60 %](artigo-0036.md)
 
-[Artigo 37.º — Resposta do arrendatário](artigo-0037.md)
+[Artigo 37.º — Valor da renda](artigo-0037.md)
 
 [Artigo 38.º — Actualização faseada do valor da renda](artigo-0038.md)
 
@@ -130,23 +178,27 @@
 
 [Artigo 49.º — Comissão arbitral municipal](artigo-0049.md)
 
-##### Subsecção II — Arrendamento para fim não habitacional
+#### Secção III — Arrendamento para fim não habitacional
 
-[Artigo 50.º — Regime aplicável](artigo-0050.md)
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 31/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305), em vigor a partir de 2012-11-12
 
-[Artigo 51.º — Rendas passíveis de actualização](artigo-0051.md)
+[Artigo 50.º — Iniciativa do senhorio](artigo-0050.md)
 
-[Artigo 52.º — Pressupostos da iniciativa do senhorio](artigo-0052.md)
+[Artigo 51.º — Resposta do arrendatário](artigo-0051.md)
 
-[Artigo 53.º — Actualização faseada do valor da renda](artigo-0053.md)
+[Artigo 52.º — Oposição pelo arrendatário e denúncia pelo senhorio](artigo-0052.md)
 
-[Artigo 54.º — Comunicação do senhorio](artigo-0054.md)
+[Artigo 53.º — Denúncia pelo arrendatário](artigo-0053.md)
+
+[Artigo 54.º — Microentidade e associação privada sem fins lucrativos](artigo-0054.md)
 
 [Artigo 55.º — Resposta do arrendatário](artigo-0055.md)
 
 [Artigo 56.º — Actualização imediata da renda](artigo-0056.md)
 
-#### Secção III — Transmissão
+#### Secção IV — Transmissão
+
+> Aditado pelo/a [Lei n.º 31/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305)
 
 [Artigo 57.º — Transmissão por morte no arrendamento para habitação](artigo-0057.md)
 
@@ -374,7 +426,7 @@
 
 ##### Subdivisão I — Contrato com prazo certo
 
-[Artigo 1095.º — Estipulação de prazo certo](anexo/artigo-1095.md)
+[Artigo 1095 — Estipulação de prazo certo](anexo/artigo-1095.md)
 
 [Artigo 1096.º — Renovação automática](anexo/artigo-1096.md)
 

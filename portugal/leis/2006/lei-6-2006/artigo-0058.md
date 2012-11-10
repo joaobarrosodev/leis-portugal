@@ -1,5 +1,7 @@
 ###### Artigo 58.º — Transmissão por morte no arrendamento para fins não habitacionais
 
-1 - O arrendamento para fins não habitacionais termina com a morte do arrendatário, salvo existindo sucessor que, há mais de três anos, explore, em comum com o arrendatário primitivo, estabelecimento a funcionar no local.
+1 - O arrendamento para fins não habitacionais termina com a morte do primitivo arrendatário, salvo existindo sucessor que, há mais de três anos, explore, em comum com o arrendatário primitivo, estabelecimento a funcionar no local.
 
 2 - O sucessor com direito à transmissão comunica ao senhorio, nos três meses posteriores ao decesso, a vontade de continuar a exploração.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 31/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305), em vigor a partir de 2012-11-12

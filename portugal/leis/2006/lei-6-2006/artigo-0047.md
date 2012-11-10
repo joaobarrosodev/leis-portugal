@@ -11,3 +11,5 @@
 5 - A transição entre regimes faz-se aplicando à nova renda o valor que, no escalonamento de actualização correspondente ao regime para que se transita, for imediatamente superior à renda em vigor, seguindo-se, nos anos posteriores, as actualizações desse regime, de acordo com o escalonamento respectivo.
 
 6 - Quando da regra constante do número anterior resulte que a passagem para regime de actualização mais célere dá origem a aumento igual ou inferior ao que seria devido sem essa passagem, aplica-se à actualização o escalão seguinte.
+
+> Revogado pelo/a Artigo 13.º do/a [Lei n.º 31/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305), em vigor a partir de 2012-11-10

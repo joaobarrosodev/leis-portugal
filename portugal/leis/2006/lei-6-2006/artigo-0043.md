@@ -11,3 +11,5 @@
 5 - Nos 30 dias seguintes à comunicação de um novo valor, o arrendatário pode denunciar o contrato, devendo desocupar o locado no prazo de seis meses.
 
 6 - Existindo a denúncia prevista no número anterior, não há actualização da renda.
+
+> Revogado pelo/a Artigo 13.º do/a [Lei n.º 31/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305), em vigor a partir de 2012-11-10

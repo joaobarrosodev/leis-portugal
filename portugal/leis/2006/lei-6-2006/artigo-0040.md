@@ -13,3 +13,5 @@ d) 4.º ano: aplica-se a renda comunicada pelo senhorio;
 e) 5.º ano: a renda devida é a comunicada pelo senhorio, actualizada de acordo com os coeficientes de actualização que entretanto tenham vigorado.
 
 2 - O limite máximo de actualização da renda é de (euro) 50 mensais no 1.º ano e de (euro) 75 mensais nos 2.º a 4.º anos, excepto quando tal valor for inferior ao valor que resultaria da actualização anual prevista no n.º 1 do artigo 24.º, caso em que é este o aplicável.
+
+> Revogado pelo/a Artigo 13.º do/a [Lei n.º 31/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305), em vigor a partir de 2012-11-10

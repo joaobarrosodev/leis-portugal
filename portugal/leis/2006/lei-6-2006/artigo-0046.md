@@ -11,3 +11,5 @@ b) Com idade igual ou superior a 65 anos e cujo agregado familiar receba um RABC
 3 - O arrendatário comunica a decisão sobre a concessão de subsídio ao senhorio no prazo de 15 dias após dela ter conhecimento, sob pena de indemnização pelos danos causados pela omissão.
 
 4 - A renda a que se refere o artigo anterior não é susceptível de subsídio.
+
+> Revogado pelo/a Artigo 13.º do/a [Lei n.º 31/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305), em vigor a partir de 2012-11-10

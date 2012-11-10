@@ -15,3 +15,5 @@ e) Desempenhar quaisquer outras competências atribuídas por lei.
 2 - As CAM são compostas por representantes da câmara municipal, do serviço de finanças competente, dos senhorios e dos inquilinos.
 
 3 - O funcionamento e as competências das CAM são regulados em diploma próprio.
+
+> Revogado pelo/a Artigo 13.º do/a [Lei n.º 31/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305), em vigor a partir de 2012-11-10

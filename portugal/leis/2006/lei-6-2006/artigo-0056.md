@@ -7,3 +7,5 @@ a) O arrendatário conserve o local encerrado ou sem actividade regular há mais
 b) Ocorra trespasse ou locação do estabelecimento após a entrada em vigor da presente lei;
 
 c) Sendo o arrendatário uma sociedade, ocorra transmissão inter vivos de posição ou posições sociais que determine a alteração da titularidade em mais de 50% face à situação existente aquando da entrada em vigor da presente lei.
+
+> Revogado pelo/a Artigo 13.º do/a [Lei n.º 31/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305), em vigor a partir de 2012-11-10

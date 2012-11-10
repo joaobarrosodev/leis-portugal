@@ -8,4 +8,8 @@ a) Em caso de força maior ou de doença;
 
 b) Se a ausência, não perdurando há mais de dois anos, for devida ao cumprimento de deveres militares ou profissionais do próprio, do cônjuge ou de quem viva com o arrendatário em união de facto;
 
-c) Se a utilização for mantida por quem, tendo direito a usar o locado, o fizesse há mais de um ano.
+c) Se a utilização for mantida por quem, tendo direito a usar o locado, o fizesse há mais de um ano;
+
+d) Se a ausência se dever à prestação de apoios continuados a pessoas com deficiência com grau de incapacidade superior a 60 %, incluindo a familiares.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 31/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305), em vigor a partir de 2012-11-12

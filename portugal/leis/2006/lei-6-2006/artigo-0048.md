@@ -17,3 +17,5 @@ c) Comprar o locado pelo valor da avaliação feita nos termos do CIMI, com obri
 5 - Caso as obras sejam realizadas pelo arrendatário, pode este efectuar compensação com o valor da renda.
 
 6 - As obras coercivas ou realizadas pelo arrendatário, bem como a possibilidade de este adquirir o locado, são reguladas em diploma próprio.
+
+> Revogado pelo/a Artigo 13.º do/a [Lei n.º 31/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305), em vigor a partir de 2012-11-10

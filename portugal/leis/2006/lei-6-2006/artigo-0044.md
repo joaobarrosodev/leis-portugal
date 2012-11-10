@@ -9,3 +9,5 @@
 4 - O RABC refere-se ao ano civil anterior ao da comunicação.
 
 5 - O arrendatário que invoque a circunstância prevista na alínea b) do n.º 3 do artigo 37.º faz acompanhar a sua resposta, conforme o caso, de documento comprovativo de ter completado 65 anos à data da comunicação pelo senhorio, ou de documento comprovativo da deficiência alegada, sob pena de se lhe passar a aplicar o faseamento ao longo de cinco anos.
+
+> Revogado pelo/a Artigo 13.º do/a [Lei n.º 31/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305), em vigor a partir de 2012-11-10

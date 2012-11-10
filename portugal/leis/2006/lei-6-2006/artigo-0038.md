@@ -23,3 +23,5 @@ d) A indicação de que a invocação de alguma das circunstâncias previstas no
 e) A indicação das consequências da não invocação de qualquer das circunstâncias previstas no n.º 3 do artigo anterior.
 
 5 - A comunicação do senhorio contém ainda, sendo caso disso, a invocação de que o agregado familiar do arrendatário dispõe de RABC superior a 15 RMNA, com o comprovativo previsto no n.º 3 do artigo 44.º, sendo então referido nos termos da alínea a) do número anterior apenas o valor da renda devido após a actualização a dois anos.
+
+> Revogado pelo/a Artigo 13.º do/a [Lei n.º 31/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305), em vigor a partir de 2012-11-10
