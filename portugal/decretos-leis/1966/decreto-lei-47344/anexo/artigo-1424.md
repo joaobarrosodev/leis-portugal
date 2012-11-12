@@ -8,4 +8,8 @@
 
 4. Nas despesas dos ascensores só participam os condóminos cujas fracções por eles possam ser servidas.
 
+5 - Nas despesas relativas às rampas de acesso e às plataformas elevatórias, quando colocadas nos termos do n.º 3 do artigo seguinte, só participam os condóminos que tiverem procedido à referida colocação.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 32/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/32-2012-175306), em vigor a partir de 2012-09-13
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 267/94 - Diário da República n.º 247/1994, Série I-A de 1994-10-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/267-1994-624626), em vigor a partir de 1995-01-01
