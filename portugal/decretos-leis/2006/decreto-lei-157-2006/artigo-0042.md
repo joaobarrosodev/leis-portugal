@@ -11,3 +11,5 @@
 5 - Pretendendo o arrendatário adquirir fracção além daquela que arrenda, os demais condóminos podem declarar pretender a aquisição, para si, dessa fracção, caso em que se abre licitação entre os interessados, revertendo o excesso para o alienante.
 
 6 - O condómino interessado na aquisição prevista no número anterior que não seja parte no processo pode intervir na acção para esse efeito.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 30/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/30-2012-175304), em vigor a partir de 2012-11-12

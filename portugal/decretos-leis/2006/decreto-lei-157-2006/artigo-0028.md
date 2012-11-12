@@ -15,3 +15,5 @@
 7 - O arrendatário pode denunciar o contrato enquanto não reocupar o locado.
 
 8 - O valor a levantar pelo senhorio, nos termos do n.º 2 do artigo 18.º, não pode ser superior ao valor da renda vigente aquando do início das obras, acrescida das actualizações ordinárias anuais.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 30/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/30-2012-175304), em vigor a partir de 2012-11-12

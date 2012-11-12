@@ -22,4 +22,6 @@ c) Da data de início e duração previsível das obras.
 
 8 - O senhorio comunica ao arrendatário a conclusão das obras, devendo o arrendatário reocupar o locado no prazo de três meses, salvo justo impedimento, sob pena de caducidade do contrato de arrendamento.
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 30/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/30-2012-175304), em vigor a partir de 2012-11-12
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 306/2009 - Diário da República n.º 206/2009, Série I de 2009-10-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/306-2009-483154), em vigor a partir de 2009-11-22

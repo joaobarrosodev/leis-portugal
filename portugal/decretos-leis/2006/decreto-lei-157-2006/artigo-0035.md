@@ -9,3 +9,5 @@ b) O arrendatário tenha solicitado ao município competente a realização de o
 2 - O arrendatário pode ainda adquirir o locado no caso de o senhorio ou o município terem suspendido a execução de obras anteriormente iniciadas nos termos das alíneas do número anterior e não as terem retomado no prazo de 90 dias a contar da suspensão, desde que o arrendatário tenha posteriormente intimado ao seu reinício em prazo não superior a 30 dias.
 
 3 - Cessa o disposto nos números anteriores quando o senhorio não der início à obra por motivo imputável à Administração Pública, nomeadamente por demora no licenciamento da obra ou na decisão sobre a atribuição de apoio à reabilitação do prédio.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 30/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/30-2012-175304), em vigor a partir de 2012-11-12

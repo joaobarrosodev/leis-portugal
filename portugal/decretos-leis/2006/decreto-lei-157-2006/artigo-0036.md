@@ -7,3 +7,5 @@
 3 - A sentença tem por efeito a transmissão da propriedade para o arrendatário e só é proferida mostrando-se integralmente pago o preço e satisfeitas as obrigações fiscais inerentes à transmissão.
 
 4 - A sentença declara o cumprimento ou a isenção das obrigações fiscais e refere a obrigação de reabilitação e manutenção que recaem sobre o adquirente.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 30/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/30-2012-175304), em vigor a partir de 2012-11-12

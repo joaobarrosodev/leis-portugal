@@ -6,4 +6,8 @@
 
 3 - Havendo pluralidade de arrendatários em prédio não sujeito a propriedade horizontal, a realização de obras, relativamente às partes comuns, depende do assentimento de, pelo menos, metade deles, ficando os restantes vinculados a tal decisão e aos correspondentes encargos.
 
-4 - O arrendatário só pode realizar as obras necessárias para se atingir o nível médio de conservação, nos termos do Decreto-Lei n.º 156/2006, de 8 de Agosto.
+4 - O arrendatário só pode realizar as obras necessárias para se atingir o nível médio de conservação, nos termos definidos em diploma próprio.
+
+5 - Encontrando-se o edifício constituído em propriedade horizontal, o arrendatário pode substituir-se ao senhorio na execução de obras nas partes comuns, determinadas pela assembleia de condóminos ou impostas nos termos previstos no artigo 89.º do regime jurídico da urbanização e da edificação, aprovado pelo Decreto-Lei n.º 555/99, de 16 de dezembro, e no artigo 55.º do regime jurídico da reabilitação urbana, aprovado pelo Decreto-Lei n.º 307/2009, de 23 de outubro.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 30/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/30-2012-175304), em vigor a partir de 2012-11-12

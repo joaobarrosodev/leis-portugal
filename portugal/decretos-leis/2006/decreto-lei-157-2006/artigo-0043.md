@@ -7,3 +7,5 @@
 a) Solicitar ao tribunal a constituição judicial da propriedade horizontal, operando a aquisição da propriedade apenas em relação à fracção autónoma que vier a corresponder ao locado;
 
 b) Solicitar ao tribunal a constituição judicial da propriedade horizontal, operando a aquisição da propriedade em relação à fracção autónoma que vier a corresponder ao locado e ainda em relação às fracções necessárias à realização da obra, nos termos do n.º 2 do artigo anterior.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 30/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/30-2012-175304), em vigor a partir de 2012-11-12

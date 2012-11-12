@@ -4,7 +4,7 @@
 
 #### Secção I — Disposições comuns
 
-[Artigo 1.º — Objecto](artigo-0001.md)
+[Artigo 1.º — Âmbito](artigo-0001.md)
 
 [Artigo 2.º — Regra geral](artigo-0002.md)
 
@@ -30,11 +30,13 @@
 
 [Artigo 11.º — Edificação em prédio rústico](artigo-0011.md)
 
-##### Subsecção II — Iniciativa do município
+##### Subsecção II — Iniciativa do município ou da entidade gestora da operação de reabilitação urbana
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 30/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/30-2012-175304), em vigor a partir de 2012-11-12
 
 [Artigo 12.º — Âmbito](artigo-0012.md)
 
-[Artigo 13.º — Poderes do município](artigo-0013.md)
+[Artigo 13.º — Poderes do município e da entidade gestora da operação de reabilitação urbana](artigo-0013.md)
 
 [Artigo 14.º — Orçamento](artigo-0014.md)
 
@@ -48,7 +50,7 @@
 
 [Artigo 19.º — Depósito das rendas](artigo-0019.md)
 
-[Artigo 20.º — Arrendamento pelo município](artigo-0020.md)
+[Artigo 20.º — Arrendamento pela entidade promotora das obras coercivas](artigo-0020.md)
 
 [Artigo 21.º — Arrolamento de bens](artigo-0021.md)
 
@@ -64,9 +66,9 @@
 
 [Artigo 24.º — Denúncia para demolição](artigo-0024.md)
 
-[Artigo 25.º — Denúncia no arrendamento para habitação](artigo-0025.md)
+[Artigo 25.º — Denúncia de contrato com arrendatário com idade igual ou superior a 65 anos, ou com deficiência com grau de incapacidade superior a 60 %](artigo-0025.md)
 
-[Artigo 26.º — Denúncia no arrendamento para fim não habitacional](artigo-0026.md)
+[Artigo 26.º — Suspensão do contrato para remodelação ou restauro](artigo-0026.md)
 
 [Artigo 27.º — Actualização da renda](artigo-0027.md)
 
@@ -88,7 +90,7 @@
 
 [Artigo 32.º — Procedimento](artigo-0032.md)
 
-[Artigo 33.º — Compensação e valor das obras](artigo-0033.md)
+[Artigo 33.º — Compensação](artigo-0033.md)
 
 [Artigo 34.º — Compensação e valor da renda](artigo-0034.md)
 
@@ -114,11 +116,17 @@
 
 [Artigo 44.º — Aquisição de outras fracções](artigo-0044.md)
 
-[Artigo 45.º — Actualização da renda](artigo-0045.md)
+[Artigo 45.º — Responsabilidade contraordenacional](artigo-0045.md)
 
-[Artigo 46.º — Direito de preferência](artigo-0046.md)
+[Artigo 46.º — Responsabilidade criminal](artigo-0046.md)
 
-#### Secção IV — Disposições finais e transitórias
+#### Secção IV — Disposições sancionatórias
+
+> Aditado pelo/a Artigo 3.º do/a [Lei n.º 30/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/30-2012-175304), em vigor a partir de 2012-11-12
+
+#### Secção V — Disposições finais e transitórias
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 30/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/30-2012-175304), em vigor a partir de 2012-11-12
 
 [Artigo 47.º — Comunicações](artigo-0047.md)
 

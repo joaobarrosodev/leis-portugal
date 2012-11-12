@@ -13,3 +13,5 @@
 6 - O adquirente pode efectuar obras de reconstrução ou de alteração, tal como definidas nas alíneas c) e e) do artigo 2.º do Decreto-Lei n.º 555/99, de 16 de Dezembro, desde que mantenha condições de ocupação análogas às anteriores para todos os ocupantes do prédio.
 
 7 - Não se aplica a restrição prevista na parte final do número anterior quando haja acordo dos ocupantes.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 30/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/30-2012-175304), em vigor a partir de 2012-11-12
