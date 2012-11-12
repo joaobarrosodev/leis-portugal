@@ -12,6 +12,8 @@ c) Se a utilização for mantida por quem, tendo direito a usar o locado, o fize
 
 d) Se a ausência se dever à prestação de apoios continuados a pessoas com deficiência com grau de incapacidade superior a 60 %, incluindo a familiares.
 
+> Rectificado pelo/a [Declaração de Retificação n.º 59-A/2012 - Diário da República n.º 198/2012, 1º Suplemento, Série I de 2012-10-12](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/59-a-2012-406279), em vigor a partir de 2012-11-12
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 31/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305), em vigor a partir de 2012-11-12
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 6/2006 - Diário da República n.º 41/2006, Série I-A de 2006-02-27](https://diariodarepublica.pt/dr/detalhe/lei/6-2006-693853), em vigor a partir de 2006-06-27

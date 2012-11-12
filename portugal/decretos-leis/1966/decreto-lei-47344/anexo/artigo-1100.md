@@ -6,11 +6,13 @@ a) 120 dias do termo pretendido do contrato, se, à data da comunicação, este 
 
 b) 60 dias do termo pretendido do contrato, se, à data da comunicação, este tiver até um ano de duração efetiva.
 
-2 - Quando o senhorio impedir a renovação automática do contrato, nos termos do artigo anterior, o arrendatário pode denunciá-lo a todo o tempo, mediante comunicação ao senhorio com uma antecedência não inferior a 30 dias do termo pretendido do contrato.
+2 - Quando o senhorio denunciar o contrato nos termos da alínea c) do artigo seguinte, o arrendatário pode denunciá-lo, independentemente de qualquer justificação, mediante comunicação ao senhorio com antecedência não inferior a 30 dias do termo pretendido do contrato.
 
 3 - A denúncia do contrato, nos termos dos números anteriores, produz efeitos no final de um mês do calendário gregoriano, a contar da comunicação.
 
 4 - À denúncia pelo arrendatário é aplicável, com as necessárias adaptações, o disposto no n.º 6 do artigo 1098.º
+
+> Rectificado pelo/a [Declaração de Retificação n.º 59-A/2012 - Diário da República n.º 198/2012, 1º Suplemento, Série I de 2012-10-12](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/59-a-2012-406279), em vigor a partir de 2012-11-12
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 31/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305), em vigor a partir de 2012-11-12
 
