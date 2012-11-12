@@ -242,6 +242,12 @@
 
 [Artigo 66.º-A — Cooperativas](anexo/artigo-0066-a.md)
 
+### Capítulo XII — Benefícios pela existência de fatura
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 198/2012 - Diário da República n.º 164/2012, Série I de 2012-08-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2012-174543), em vigor a partir de 2013-01-01
+
+[Artigo 66.º-B — Dedução em sede de IRS de IVA suportado em fatura](anexo/artigo-0066-b.md)
+
 ## Parte III — Benefícios fiscais com carácter temporário
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 198/2001 - Diário da República n.º 152/2001, Série I-A de 2001-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2001-347542), em vigor a partir de 2001-07-08

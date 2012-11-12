@@ -74,3 +74,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2011-01-01 | Lei n.º 42/2016 e mais 1 ato |
 | 2012-01-01 | Lei n.º 64-B/2011 |
 | 2012-05-15 | Lei n.º 20/2012 |
+| 2012-11-12 | Lei n.º 31/2012 |
