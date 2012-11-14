@@ -1,0 +1,5 @@
+###### Artigo 4.º — Alargamento do IMI
+
+1. A Comissão pode realizar projetos-piloto para avaliar se o IMI será uma ferramenta eficaz para executar disposições em matéria de cooperação administrativa de atos da União que não constam da lista do anexo. A Comissão adota um ato de execução para determinar que disposições dos atos da União devem ser objeto de um projeto-piloto e para fixar as modalidades de cada projeto, em particular a funcionalidade técnica essencial e as disposições processuais necessárias para executar as disposições relevantes em matéria de cooperação administrativa. O referido ato de execução é adotado pelo procedimento de exame a que se refere o artigo 24.º, n.º 3.
+
+2. A Comissão apresenta ao Parlamento Europeu e ao Conselho uma avaliação dos resultados do projeto-piloto, incluindo as questões relacionadas com a proteção de dados e as funcionalidades efetivas de tradução. Essa avaliação pode ser acompanhada, se adequado, por uma proposta legislativa de alteração do anexo para alargar a utilização do IMI às disposições relevantes dos atos da União.
