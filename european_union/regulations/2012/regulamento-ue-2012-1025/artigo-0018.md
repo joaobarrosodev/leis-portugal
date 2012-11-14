@@ -1,0 +1,3 @@
+###### Artigo 18.º — Gestão
+
+As dotações fixadas pela autoridade orçamental para o financiamento de atividades de normalização podem igualmente abranger as despesas administrativas decorrentes das ações de preparação, acompanhamento, controlo, auditoria e avaliação diretamente necessárias à aplicação dos artigos 15.º, 16.º e 17.º, nomeadamente estudos, reuniões, ações de informação e publicação, despesas ligadas às redes informáticas de intercâmbio de informações, bem como todas as outras despesas de assistência administrativa e técnica em que a Comissão possa incorrer no contexto de atividades de normalização.
