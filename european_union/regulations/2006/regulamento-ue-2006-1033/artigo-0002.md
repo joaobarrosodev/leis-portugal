@@ -18,11 +18,11 @@
 
 7) «Autorização do controlo de tráfego aéreo» (a seguir designada por «autorização ATC»): autorização concedida a uma aeronave para prosseguir a sua operação nas condições especificadas por um órgão de controlo de tráfego aéreo;
 
-8) «Regras de voo por instrumentos»: regras de voo de acordo com a definição constante do anexo 2 [([^4])](http://publications.europa.eu/resource/cellar/8b98cf42-de7c-4587-bb88-a3df1f40099f.0016.03/DOC_1#ntr4-L_2006186PT.01004601-E0004) à Convenção de Chicago sobre a Aviação Civil Internacional de 1944;
+8) «Regras de voo por instrumentos»: regras de voo de acordo com a definição constante do anexo 2 ([^4^](http://publications.europa.eu/resource/cellar/a4da8c7a-402a-4c7a-a9a0-8a0ca6d95763.0017.03/DOC_1#E0004)) à Convenção de Chicago sobre a Aviação Civil Internacional de 1944;
 
 9) «Órgão de controlo de tráfego aéreo» (a seguir designado «órgão ATC»): consoante o caso, centro de controlo regional, órgão de controlo de aproximação ou torre de controlo de aeródromo;
 
-10) «Elementos essenciais do plano de voo»: os seguintes elementos do plano de voo: a) identificação da aeronave; b) aeródromo de partida; c) data estimada de saída dos calços; d) hora estimada de saída dos calços; e) aeródromo de destino; f) rota excluindo procedimentos na área terminal; g) velocidade(s) de cruzeiro e nível(eis) de voo pretendido(s); h) tipo de aeronave e categoria de turbulência de esteira; i) regras de voo e tipo de voo; j) equipamento da aeronave e suas capacidades.
+10) «Elementos essenciais do plano de voo»: os seguintes elementos do plano de voo:
 
 a) identificação da aeronave;
 

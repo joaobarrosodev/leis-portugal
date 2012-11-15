@@ -14,12 +14,16 @@
 
 [Artigo 6.º — Entrada em vigor e aplicação](artigo-0006.md)
 
+## ANEXO
+
+[Disposições da ICAO mencionadas no n.º 1 do artigo 3.º](anexo/disposicoes-da-icao-mencionadas-no-n-o-1-do-artigo-3-o.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/8b98cf42-de7c-4587-bb88-a3df1f40099f.0016.03/DOC_1#ntc1-L_2006186PT.01004601-E0001) [JO L 96 de 31.3.2004, p. 26](http://publications.europa.eu/resource/oj/JOL_2004_096_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/a4da8c7a-402a-4c7a-a9a0-8a0ca6d95763.0017.03/DOC_1#src.E0001)) JO L 96 de 31.3.2004, p. 26.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/8b98cf42-de7c-4587-bb88-a3df1f40099f.0016.03/DOC_1#ntc2-L_2006186PT.01004601-E0002) [JO L 96 de 31.3.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_096_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/a4da8c7a-402a-4c7a-a9a0-8a0ca6d95763.0017.03/DOC_1#src.E0002)) JO L 96 de 31.3.2004, p. 1.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/8b98cf42-de7c-4587-bb88-a3df1f40099f.0016.03/DOC_1#ntc3-L_2006186PT.01004601-E0003) [JO L 96 de 31.3.2004, p. 20](http://publications.europa.eu/resource/oj/JOL_2004_096_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/a4da8c7a-402a-4c7a-a9a0-8a0ca6d95763.0017.03/DOC_1#src.E0003)) JO L 96 de 31.3.2004, p. 20.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/8b98cf42-de7c-4587-bb88-a3df1f40099f.0016.03/DOC_1#ntc4-L_2006186PT.01004601-E0004) Décima edição — Julho de 2005, www.icao.int
+> ([^4^](http://publications.europa.eu/resource/cellar/a4da8c7a-402a-4c7a-a9a0-8a0ca6d95763.0017.03/DOC_1#src.E0004)) Décima edição — Julho de 2005, www.icao.int
