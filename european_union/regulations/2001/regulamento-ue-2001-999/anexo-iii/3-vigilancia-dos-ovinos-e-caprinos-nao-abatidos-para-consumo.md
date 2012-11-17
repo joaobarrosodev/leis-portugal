@@ -6,18 +6,18 @@ Os Estados-Membros submeterão a testes, de acordo com as regras de amostragem e
 
 — não tenham sido abatidos para consumo humano.
 
-| População de ovelhas e borregas cobertas nos Estados-Membros | Dimensão mínima da amostra de ovinos mortos [(^1^)](http://publications.europa.eu/resource/cellar/5a392280-6b2e-48c1-a3de-0ab6901a8a24.0018.03/DOC_1#E0027) |
+| População de ovelhas e borregas cobertas nos Estados-Membros | Dimensão mínima da amostra de ovinos mortos [(^1^)](http://publications.europa.eu/resource/cellar/dcceef26-345e-484a-993a-66ca213bfe76.0018.03/DOC_1#E0027) |
 | --- | --- |
 | > 750 000 | 10 000 |
 | 100 000-750 000 | 1 500 |
 | 40 000-100 000 | 100 % até 500 |
 | < 40 000 | 100 % até 100 |
-| (^1^) As dimensões mínimas das amostras são definidas em função da dimensão das populações de ovinos em cada Estado-Membro e destinam-se a estabelecer objectivos atingíveis. |  |
+| (^1^)As dimensões mínimas das amostras são definidas em função da dimensão das populações de ovinos em cada Estado-Membro e destinam-se a estabelecer objectivos atingíveis. |  |
 
-| População de cabras que já pariram e cabras cobertas nos Estados-Membros | Dimensão mínima da amostra de caprinos mortos [(^1^)](http://publications.europa.eu/resource/cellar/5a392280-6b2e-48c1-a3de-0ab6901a8a24.0018.03/DOC_1#E0028) |
+| População de cabras que já pariram e cabras cobertas nos Estados-Membros | Dimensão mínima da amostra de caprinos mortos [(^1^)](http://publications.europa.eu/resource/cellar/dcceef26-345e-484a-993a-66ca213bfe76.0018.03/DOC_1#E0028) |
 | --- | --- |
 | > 750 000 | 10 000 |
 | 250 000-750 000 | 1 500 |
 | 40 000-250 000 | 100 % até 500 |
 | < 40 000 | 100 % até 100 |
-| (^1^) As dimensões mínimas das amostras são definidas em função da dimensão das populações de caprinos em cada Estado-Membro e destinam-se a estabelecer objectivos atingíveis. |  |
+| (^1^)As dimensões mínimas das amostras são definidas em função da dimensão das populações de caprinos em cada Estado-Membro e destinam-se a estabelecer objectivos atingíveis. |  |

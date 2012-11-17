@@ -36,3 +36,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-04-20 | REGULAMENTO (CE) N. o 220/2009 |
 | 2011-01-01 | REGULAMENTO (UE) N. o 956/2010 |
 | 2011-03-18 | Regulamento (UE) n. o 189/2011 |
+| 2012-11-17 | REGULAMENTO (UE) N. o 1064/2012 |
