@@ -1,11 +1,13 @@
 ###### Artigo 103.º-O — Regime de pagamento único e apoio aos viticultores
 
-1. Os Estados-Membros podem apoiar os viticultores atribuindo-lhes direitos a pagamentos, na acepção do capítulo 3 do título III do Regulamento (CE) n.º 1782/2003, de acordo com o ponto O do anexo VII desse regulamento.
+1. Os Estados-Membros podem decidir, até 1 de dezembro de 2012, conceder apoio aos viticultores para a campanha de 2014, atribuindo-lhes direitos a pagamento na aceção do título III, capítulo 1, do Regulamento (CE) n.º 73/2009.
 
-2. Os Estados-Membros que tencionem recorrer à possibilidade a que se refere o n.º 1 prevêem esse apoio nos respectivos programas de apoio, nomeadamente no que respeita às subsequentes transferências de fundos para o regime de pagamento único, através de alterações a esses programas em conformidade com o n.º 3 do artigo 103.º-K.
+Se o montante do apoio referido no primeiro parágrafo exceder o montante do apoio concedido em 2013, o Estado-Membro em questão deve utilizar a diferença para atribuir aos viticultores direitos a pagamento na aceção do título III, capítulo 1, do Regulamento (CE) n.º 73/2009, nos termos do anexo IX, ponto C, do mesmo regulamento.
 
-3. Quando efectivo, o apoio a que se refere o n.º 1:
+2. Os Estados-Membros que tencionem conceder o apoio referido no n.º 1 devem prevê-lo nos respetivos programas de apoio, nos termos do artigo 103.º-K, n.º 3.
 
-a) Permanece no regime de pagamento único e deixa de estar disponível, ou de ser disponibilizado, ao abrigo do n.º 3 do artigo 103.º-K, para as medidas enumeradas nos artigos 103.º-P a 103.º-Y nos anos subsequentes de aplicação dos programas de apoio;
+3. O apoio para a campanha de 2014 a que se refere o n.º 1:
 
-b) Implica a redução proporcional do montante dos fundos disponível para as medidas dos programas de apoio enumeradas nos artigos 103.º-P a 103.º-Y.
+a) Permanece integrado no regime de pagamento único e deixa de estar disponível ao abrigo do artigo 103.º-K, n.º 3, para as medidas enumeradas nos artigos 103.º-P a 103.º-Y;
+
+b) Implica a redução proporcional do montante de fundos disponível para as medidas dos programas de apoio enumeradas nos artigos 103.º-P a 103.º-Y.
