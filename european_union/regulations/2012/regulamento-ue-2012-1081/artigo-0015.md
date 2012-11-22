@@ -1,0 +1,5 @@
+###### Artigo 15.º
+
+1. A estância aduaneira competente para aceitar a declaração de exportação assegurar-se-á de que a autorização é apresentada conjuntamente com uma lista dos bens a exportar que se encontram igualmente descritos na declaração de exportação. A lista será elaborada em papel timbrado da instituição, devendo cada página ser assinada por uma pessoa vinculada à instituição e cujo nome figura na autorização. Cada página será igualmente revestida do cunho do carimbo da instituição que figura na autorização. Deve ser feita uma referência à autorização na casa n.º 44 da declaração de exportação.
+
+2. A autorização deve ser apensa ao exemplar n.º 3 do documento administrativo único e acompanhar a remessa até à estância aduaneira de saída do território aduaneiro da União. Quando o exemplar n.º 3 do documento administrativo único for colocado à disposição do exportador ou do seu representante, a autorização deve igualmente ser colocada à disposição destes últimos para poder ser posteriormente utilizada.
