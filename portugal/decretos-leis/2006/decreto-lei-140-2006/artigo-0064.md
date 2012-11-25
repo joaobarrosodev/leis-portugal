@@ -11,3 +11,5 @@ c) Os clientes cujo consumo anual é igual ou superior a 10000 m3 normais, a par
 d) Todos os demais clientes, a partir de 1 de Janeiro de 2010.
 
 2 - Os clientes que não queiram usufruir do estatuto de cliente elegível podem optar por continuar a adquirir gás natural aos comercializadores de último recurso nos termos previstos neste decreto-lei.
+
+> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 231/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2012-192437), em vigor a partir de 2012-11-25

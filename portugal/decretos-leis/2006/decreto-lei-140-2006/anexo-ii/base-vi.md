@@ -4,8 +4,12 @@
 
 2 - O disposto no número anterior não impede a concessionária de celebrar contratos a longo prazo, no respeito pelas regras da concorrência.
 
-3 - A concessionária pode recusar, fundamentadamente, o acesso às respectivas infra-estruturas com base na falta de capacidade ou se esse acesso a impedir de cumprir as suas obrigações de serviço público.
+3 - A concessionária deve facultar aos utilizadores do armazenamento as informações de que estes necessitem para o acesso ao armazenamento.
 
 4 - Os utilizadores devem prestar à concessionária todas as informações que esta considere necessárias à correcta exploração das respectivas infra-estruturas e instalações.
 
-5 - A concessionária deve manter um registo das queixas ou reclamações que lhe tenham sido apresentadas pelos utilizadores.
+5 - A concessionária deve assegurar o tratamento de dados de utilização do armazenamento no respeito pelas disposições legais de proteção de dados pessoais e preservar a confidencialidade das informações comercialmente sensíveis obtidas no seu relacionamento com os utilizadores.
+
+6 - A concessionária deve manter um registo das queixas ou reclamações que lhe tenham sido apresentadas pelos utilizadores.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 231/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2012-192437), em vigor a partir de 2012-11-25

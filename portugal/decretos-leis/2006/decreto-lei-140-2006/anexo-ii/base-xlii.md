@@ -8,7 +8,7 @@ a) Desvio do objecto e dos fins da concessão;
 
 b) Suspensão ou interrupção injustificadas das actividades objecto da concessão;
 
-c) Oposição reiterada ao exercício da fiscalização, repetida desobediência às determinações do concedente, ou sistemática inobservância das leis e dos regulamentos aplicáveis à exploração, quando se mostrem ineficazes as sanções aplicadas;
+c) Oposição reiterada ao exercício da supervisão, acompanhamento e fiscalização da concessão, repetida desobediência às determinações, ordens, diretivas ou instruções do concedente nos termos do contrato de concessão, nomeadamente no que respeita ao fornecimento de informações e documentos solicitados pelo concedente, ou sistemática inobservância das leis e regulamentos aplicáveis à exploração da concessão, quando se mostrem ineficazes as sanções aplicadas;
 
 d) Recusa em proceder aos investimentos necessários à adequada conservação e reparação das infra-estruturas;
 
@@ -33,3 +33,5 @@ i) Recusa da reconstituição atempada da caução.
 7 - A comunicação da decisão de rescisão referida no n.º 5 produz efeitos imediatos, independentemente de qualquer outra formalidade.
 
 8 - A rescisão do contrato de concessão pelo concedente implica a transmissão gratuita de todos os bens e meios afectos à concessão para o concedente sem qualquer indemnização e, bem assim, a perda da caução prestada em garantia do pontual e integral cumprimento do contrato, sem prejuízo do direito de o concedente ser indemnizado pelos prejuízos sofridos nos termos gerais de direito.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 231/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2012-192437), em vigor a partir de 2012-11-25

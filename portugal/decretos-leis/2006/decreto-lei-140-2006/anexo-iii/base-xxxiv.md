@@ -6,9 +6,11 @@ a) Modificação unilateral, imposta pelo concedente, das condições de explora
 
 b) Alterações legislativas que tenham um impacte directo sobre as receitas ou custos respeitantes às actividades integradas na concessão.
 
-2 - Os parâmetros, termos e critérios da reposição do equilíbrio económico e financeiro da concessão são fixados no contrato de concessão.
+2 - Nos casos previstos no número anterior, a concessionária apenas tem direito à reposição do equilíbrio económico e financeiro da concessão na medida em que o impacte sobre os proveitos ou custos não seja suscetível de consideração no âmbito da atividade reguladora.
 
-3 - Sempre que haja lugar à reposição do equilíbrio económico e financeiro da concessão, tal reposição pode ter lugar através de uma das seguintes modalidades:
+3 - Os parâmetros, termos e critérios da reposição do equilíbrio económico e financeiro da concessão são fixados no contrato de concessão.
+
+4 - Sempre que haja lugar à reposição do equilíbrio económico e financeiro da concessão, tal reposição pode ter lugar através de uma das seguintes modalidades:
 
 a) Prorrogação do prazo da concessão;
 
@@ -17,3 +19,5 @@ b) Revisão do cronograma ou redução das obrigações de investimento previame
 c) Atribuição de compensação directa pelo concedente;
 
 d) Combinação das modalidades anteriores ou qualquer outra forma que seja acordada.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 231/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2012-192437), em vigor a partir de 2012-11-25

@@ -9,3 +9,7 @@ a) O recebimento, a injecção, o armazenamento subterrâneo, a extracção, o t
 b) A construção, manutenção, operação e exploração de todas as infra-estruturas e, bem assim, das instalações que são necessárias para a sua operação.
 
 3 - A área e a localização geográfica das concessões de armazenamento subterrâneo são definidas nos respectivos contratos de concessão.
+
+4 - As concessões de armazenamento subterrâneo de gás natural são exercidas em regime de acesso regulado ou em regime de acesso negociado de terceiros, conforme previsto no Decreto-Lei n.º 30/2006, de 15 de fevereiro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 231/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2012-192437), em vigor a partir de 2012-11-25

@@ -8,13 +8,13 @@ a) Estiver iminente, ou ocorrer, a cessação ou interrupção, total ou parcial
 
 b) Deficiências graves na organização, no funcionamento ou no regular desenvolvimento da actividade objecto da concessão, bem como situações de insegurança de pessoas e bens;
 
-c) Deficiências graves no estado geral das infra-estruturas, instalações e dos equipamentos que comprometam a continuidade ou a qualidade da actividade objecto da concessão.
+c) Deficiências graves no estado geral das infraestruturas, instalações ou equipamentos que comprometam a continuidade ou a qualidade da atividade objeto da presente concessão ou a segurança do abastecimento do SNGN.
 
 3 - A concessionária está obrigada a proceder à entrega da concessão no prazo que lhe for fixado pelo concedente quando lhe for comunicada a decisão de sequestro da concessão.
 
 4 - Verificando-se qualquer facto que possa dar lugar ao sequestro da concessão, observar se-á, com as devidas adaptações, o processo de sanação do incumprimento previsto nos n.os 4 a 5 da base XLII.
 
-5 - Verificado o sequestro, a concessionária suporta todos os encargos que resultarem, para o concedente, do exercício da concessão, bem como as despesas extraordinárias necessárias ao restabelecimento da normalidade.
+5 - Logo que cessem as razões do sequestro, seja restabelecido o normal funcionamento da concessão e o concedente o julgue oportuno, a concessionária é notificada para retomar a concessão no prazo que lhe seja fixado.
 
 6 - Logo que cessem as razões do sequestro e seja restabelecido o normal funcionamento da concessão, a concessionária é notificada para retomar a concessão, no prazo que lhe for fixado.
 
@@ -23,3 +23,5 @@ c) Deficiências graves no estado geral das infra-estruturas, instalações e do
 8 - Se a concessionária não retomar a concessão no prazo que lhe for fixado, pode o concedente, através do ministro responsável pela área da energia, determinar a imediata rescisão do contrato de concessão.
 
 9 - No caso de a concessionária ter retomado o exercício da concessão e continuarem a verificar-se graves deficiências no mesmo, pode o concedente, através do ministro responsável pela área da energia, ordenar novo sequestro ou determinar a imediata rescisão do contrato de concessão.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 231/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2012-192437), em vigor a partir de 2012-11-25

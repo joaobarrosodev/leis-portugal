@@ -17,3 +17,5 @@
 8 - Os novos contratos de concessão a que se refere o presente artigo, bem como os contratos que operam a modificação do actual contrato de concessão da TRANSGÁS, são celebrados, em simultâneo, no prazo máximo de 30 dias após a entrada em vigor do presente decreto-lei, devendo neles outorgar o ministro responsável pela área da energia, em representação do Estado.
 
 9 - As minutas dos contratos referidos no número anterior devem ser apresentadas e negociadas com as várias entidades concessionárias e licenciadas no prazo de 30 dias após a entrada em vigor do presente decreto-lei.
+
+> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 231/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2012-192437), em vigor a partir de 2012-11-25

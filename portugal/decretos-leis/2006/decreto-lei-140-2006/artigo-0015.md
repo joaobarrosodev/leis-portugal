@@ -1,25 +1,27 @@
-###### Artigo 15.º — Obrigações da concessionária da RNTGN
+###### Artigo 15.º — Obrigações do operador da RNTGN
 
-Sem prejuízo das outras obrigações referidas no presente decreto-lei, são obrigações da concessionária da RNTGN, nomeadamente:
+São obrigações do operador da RNTGN, nomeadamente:
 
 a) Assegurar a exploração e a manutenção da RNTGN, em condições de segurança, fiabilidade e qualidade de serviço;
 
-b) Gerir os fluxos de gás natural da RNTGN, assegurando a sua interoperacionalidade com as redes e demais infra-estruturas a que esteja ligada, no respeito pela regulamentação aplicável;
+b) (Revogada.)
 
-c) Disponibilizar serviços de sistema aos utilizadores da RNTGN, nomeadamente através de mecanismos eficientes de compensação de desvios, assegurando a respectiva liquidação, no respeito pelos regulamentos aplicáveis;
+c) (Revogada.)
 
-d) Assegurar a oferta de capacidade a longo prazo da RNTGN, contribuindo para a segurança do abastecimento, nos termos do PDIR;
+d) Assegurar a oferta de capacidade a longo prazo da RNTGN, contribuindo para a segurança do abastecimento, nos termos do PDIRGN;
 
-e) Fazer o planeamento da RNTIAT e garantir a expansão e gestão técnica da RNTGN, para permitir o acesso de terceiros, de forma não discriminatória e transparente, e gerir de modo eficiente as infra-estruturas e meios técnicos disponíveis;
+e) (Revogada.)
 
 f) Assegurar a não discriminação entre os utilizadores ou as categorias de utilizadores da rede;
 
 g) Facultar aos utilizadores da RNTGN as informações de que necessitem para o acesso à rede;
 
-h) Fornecer ao operador de qualquer outra rede com a qual esteja ligada e aos intervenientes do SNGN as informações necessárias para permitir um desenvolvimento coordenado das diversas redes e um funcionamento seguro e eficiente do SNGN;
+h) (Revogada.)
 
-i) Assegurar o tratamento de dados de utilização da rede no respeito pelas disposições legais de protecção de dados pessoais e preservar a confidencialidade das informações comercialmente sensíveis obtidas no exercício das suas actividades;
+i) (Revogada.)
 
-j) Prestar informação relativa à constituição e manutenção de reservas de segurança;
+j) (Revogada.)
 
-l) Assegurar a gestão técnica global do SNGN nos termos definidos no artigo 13.º
+l) (Revogada.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 231/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2012-192437), em vigor a partir de 2012-11-25

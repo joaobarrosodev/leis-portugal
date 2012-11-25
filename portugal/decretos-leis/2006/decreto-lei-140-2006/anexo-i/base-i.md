@@ -16,10 +16,16 @@ b) A gestão da interligação da RNTGN com a rede internacional de transporte d
 
 c) A gestão técnica global do SNGN;
 
-d) O planeamento da RNTIAT e da utilização das respectivas infra-estruturas;
+d) O planeamento da RNTIAT e da utilização das respetivas infraestruturas, através da elaboração do plano decenal indicativo do desenvolvimento e investimento da RNTIAT (PDIRGN);
 
 e) O controlo da constituição e da manutenção das reservas de segurança de gás natural.
 
-4 - A concessionária pode exercer outras actividades para além das que se integram no objecto da concessão, no respeito pela legislação aplicável ao sector do gás natural, com fundamento no proveito daí resultante para a concessão ou com vista a optimizar a utilização dos bens afectos à mesma, desde que essas actividades sejam acessórias ou complementares e não prejudiquem a regularidade e a continuidade da prestação do serviço público e sejam previamente autorizadas pelo concedente.
+f) A elaboração, para os médio e longo prazos, de estudos de planeamento integrado de recursos, de estudos prospetivos sobre o equilíbrio oferta-procura e de relatórios de monitorização da segurança do abastecimento nos médio e longo prazos (RMSA);
+
+g) O desenvolvimento dos estudos necessários ao cumprimento de outras obrigações decorrentes da legislação aplicável, designadamente, os relacionados com a elaboração e atualização da análise de risco de aprovisionamento de gás natural ao SNGN, bem como os necessários para a elaboração e execução de planos preventivos de ação e de emergência, quer ao nível nacional, quer ao nível regional, para fazer face a crises do aprovisionamento.
+
+4 - A concessionária deve elaborar e apresentar ao concedente, nos termos previstos no contrato de concessão e de forma articulada com o PDIRGN, o plano de investimentos na RNTGN.
 
 5 - A concessionária é desde já autorizada, nos termos do número anterior, a explorar, directa ou indirectamente, ou a ceder a exploração da capacidade excedentária da rede de telecomunicações instalada para a operação da RNTGN.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 231/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2012-192437), em vigor a partir de 2012-11-25

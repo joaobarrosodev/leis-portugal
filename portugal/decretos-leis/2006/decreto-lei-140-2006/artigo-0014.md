@@ -2,7 +2,7 @@
 
 1 - A actividade de transporte de gás natural é exercida através da exploração da RNTGN.
 
-2 - O operador da RNTGN é a entidade concessionária da rede de transporte de gás natural.
+2 - O operador da RNTGN é a entidade concessionária da rede de transporte de gás natural, sem prejuízo do disposto nos artigos 21.º-A a 21.º-F do Decreto-Lei n.º 30/2006, de 15 de fevereiro.
 
 3 - Sem prejuízo do disposto nas respectivas bases da concessão, o exercício da actividade de transporte de gás natural compreende:
 
@@ -12,4 +12,6 @@ b) A construção, manutenção, operação e exploração de todas as infra-est
 
 4 - A concessão da RNTGN tem como âmbito geográfico todo o território continental e é exercida em regime de exclusivo, sem prejuízo do direito de acesso de terceiros às várias infra-estruturas que a integram, nos termos da legislação e da regulamentação aplicáveis.
 
-5 - Excepcionalmente, mediante autorização do ministro responsável pela área da energia, a concessionária da RNTGN pode substituir a ligação à rede de distribuição por UAG, quando tal se justifique por motivos de racionalidade económica.
+5 - Excecionalmente, mediante autorização do membro do Governo responsável pela área da energia, o operador da RNTGN pode substituir a ligação às redes de distribuição por UAG, quando tal se justifique por motivos de racionalidade económica devendo, nesse caso, a solução adotada ser implementada pelos operadores das redes de distribuição.ão por UAG, quando tal se justifique por motivos de racionalidade económica.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 231/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2012-192437), em vigor a partir de 2012-11-25

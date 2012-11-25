@@ -1,29 +1,9 @@
-###### Artigo 33.º — Conteúdo da licença
+###### Artigo 33.º — Conteúdo do registo de comercialização
 
-As licenças de comercialização de gás natural devem mencionar expressamente os direitos e deveres dos comercializadores de gás natural, nomeadamente:
+O registo para o exercício da atividade de comercialização de gás natural deve conter, nomeadamente, os seguintes elementos:
 
-a) Transaccionarem gás natural através de contratos bilaterais com outros agentes do mercado de gás natural ou através dos mercados organizados, se cumprirem os requisitos que lhes permitam aceder a estes mercados;
+a) A identificação do titular;
 
-b) Terem acesso à RNTIAT e à RNDGN, e às interligações, nos termos legalmente estabelecidos, para entrega de gás natural aos respectivos clientes;
+b) A data e número de ordem do registo.
 
-c) Contratarem livremente a venda de gás natural com os seus clientes;
-
-d) Entregarem gás natural à RNTIAT e à RNDGN para o fornecimento aos seus clientes de acordo com a planificação prevista e cumprindo os regulamentos técnicos e procedimentos financeiros aprovados pelo gestor técnico global do SNGN e, se for o caso, pelo competente operador de mercado, de acordo com a regulamentação aplicável;
-
-e) Colaborarem na promoção das políticas de eficiência energética e de gestão da procura nos termos legalmente estabelecidos;
-
-f) Prestarem a informação devida aos clientes, nomeadamente sobre as opções tarifárias mais apropriadas ao seu perfil de consumo;
-
-g) Emitirem facturação discriminada de acordo com as normas aplicáveis;
-
-h) Proporcionarem aos seus clientes meios de pagamento diversificados;
-
-i) Não discriminarem entre clientes e praticarem nas suas operações transparência comercial;
-
-j) Manterem o registo de todas as operações comerciais, cumprindo os requisitos legais de manutenção de bases de dados;
-
-l) Prestarem informações à DGGE e à ERSE sobre consumos e tarifas das diversas categorias de clientes, com salvaguarda do respectivo sigilo;
-
-m) Manterem a capacidade técnica, legal e financeira necessárias para o exercício da função;
-
-n) Constituírem e manterem actualizadas a garantia ou garantias exigidas.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 231/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2012-192437), em vigor a partir de 2012-11-25

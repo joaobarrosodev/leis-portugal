@@ -6,7 +6,7 @@ a) O conjunto de gasodutos de alta pressão para transporte de gás natural em t
 
 b) As instalações afectas à compressão, ao transporte e à redução de pressão para entrega às redes de distribuição ou a clientes finais, incluindo todo o equipamento de controlo, regulação e medida indispensável à operação e funcionamento do sistema de transporte de gás natural e os postos de redução de pressão de 1.ª classe, nos quais se concretiza a ligação com as redes de distribuição ou com clientes finais;
 
-c) As UAG quando excepcionalmente substituam ligações à rede de distribuição, nos termos do n.º 5 do artigo 14.º do presente decreto-lei;
+c) (Revogada).
 
 d) As instalações e os equipamentos de telecomunicações, telemedida e telecomando afectos à gestão de todas as instalações de recepção, transporte e entrega de gás natural;
 
@@ -25,3 +25,5 @@ c) Os direitos privativos de propriedade intelectual e industrial de que a conce
 d) Quaisquer fundos ou reservas consignados à garantia do cumprimento das obrigações da concessionária, por força de obrigação emergente da lei ou do contrato de concessão e enquanto durar essa vinculação;
 
 e) As relações e posições jurídicas directamente relacionadas com a concessão, nomeadamente laborais, de empreitada, de locação e de prestação de serviços.
+
+> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 231/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2012-192437), em vigor a partir de 2012-11-25

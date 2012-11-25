@@ -6,4 +6,8 @@ a) Título de propriedade ou outro que legitime a posse do terreno em que preten
 
 b) Autorização da autarquia competente e, sendo caso disso, autorização de outras entidades administrativas com jurisdição na área de acesso ao terreno de implantação do posto de enchimento.
 
+c) Seguro de responsabilidade civil, nos termos previstos no artigo 6.º
+
 2 - O prazo inicial de duração das licenças referidas neste artigo é de 10 anos, podendo ser prorrogado por sucessivos períodos de 5 anos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 231/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2012-192437), em vigor a partir de 2012-11-25

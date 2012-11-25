@@ -8,6 +8,8 @@ a) A distribuição de gás natural, ou dos seus gases de substituição, a pól
 
 b) A recepção, o armazenamento e a regaseificação em unidades autónomas afectas à respectiva rede.
 
-3 - Os pólos de consumo podem ser considerados mercados isolados nos termos da Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0055" title="Link para Directiva da Comunidade Europeia">2003/55/CE</a>, do Parlamento Europeu e do Conselho, de 26 de Junho, depois de terem sido formalizados os requisitos nela previstos.
+3 - Os polos de consumo podem ser considerados mercados isolados nos termos da Diretiva n.º 2009/73/CE, do Parlamento Europeu e do Conselho, de 13 de junho, depois de terem sido formalizados os requisitos nela previstos.
 
 4 - A licença define o âmbito geográfico do pólo de consumo, bem como a calendarização da construção e expansão das instalações e sua exploração.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 231/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2012-192437), em vigor a partir de 2012-11-25

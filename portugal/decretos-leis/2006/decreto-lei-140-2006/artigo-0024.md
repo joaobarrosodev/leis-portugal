@@ -2,4 +2,6 @@
 
 1 - As licenças de distribuição local devem ser atribuídas a sociedades que demonstrem possuir capacidade técnica, financeira e de gestão adequada à natureza do serviço, e tendo em conta a área a desenvolver.
 
-2 - O modelo da licença, os requisitos para a sua atribuição e transmissão e o regime de exploração da respectiva rede de distribuição são definidos por portaria do ministro responsável pela área da energia.
+2 - O modelo da licença, os procedimentos e requisitos para a sua atribuição e transmissão, bem como o regime de exploração da respetiva rede de distribuição são definidos por portaria do membro do Governo responsável pela área da energia.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 231/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2012-192437), em vigor a partir de 2012-11-25

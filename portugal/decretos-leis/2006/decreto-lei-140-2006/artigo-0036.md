@@ -1,33 +1,43 @@
 ###### Artigo 36.º — Relações com os clientes
 
-1 - Sem prejuízo do disposto nos artigos anteriores, os contratos dos comercializadores com os clientes devem especificar os seguintes elementos e oferecer as seguintes garantias:
+1 - Os contratos dos comercializadores com os clientes regem-se por princípios de transparência, informação e equidade, devendo especificar os seguintes elementos:
 
 a) A identidade e o endereço do comercializador;
 
-b) Os serviços fornecidos, suas características e data do início de fornecimento de gás natural;
+b) Os serviços fornecidos, suas características e níveis de qualidade e data do início de fornecimento de gás natural, bem como a especificação dos meios de pagamento ao dispor dos clientes e as condições normais de acesso e utilização dos serviços do comercializador;
 
 c) O tipo de serviços de manutenção, caso sejam oferecidos;
 
-d) Os meios através dos quais podem ser obtidas informações actualizadas sobre as tarifas e as taxas de manutenção aplicáveis;
+d) A duração do contrato, as condições de renovação e termo, bem como as condições de denúncia, devendo especificar se a denúncia importa ou não o pagamento de encargos por parte dos clientes;
 
-e) A duração do contrato, as condições de renovação e termo dos serviços e do contrato e a existência de um eventual direito de rescisão;
+e) A compensação e as disposições de reembolso aplicáveis caso os níveis de qualidade dos serviços contratados não sejam atingidos, designadamente em caso de faturação inexata ou em atraso;
 
-f) A compensação e as disposições de reembolso aplicáveis se os níveis de qualidade dos serviços contratados não forem atingidos;
+f) Os meios de pagamento ao dispor dos clientes;
 
-g) O método a utilizar para a resolução de litígios, que deve ser acessível, simples e eficaz.
+g) Os meios de resolução de litígios, que devem ser acessíveis, simples e eficazes;
 
-2 - As condições contratuais devem ser equitativas e previamente conhecidas, devendo, em qualquer caso, ser prestadas antes da celebração ou confirmação do contrato.
+h) Informações sobre os direitos dos consumidores.
 
-3 - Os clientes devem ser notificados de modo adequado de qualquer intenção de alterar as condições contratuais e informados do seu direito de rescisão quando da notificação.
+2 - As condições estabelecidas nos contratos dos comercializadores com os clientes devem ser equitativas, explicitadas com transparência antes da celebração do contrato e redigidas em linguagem clara e compreensível, em termos que assegurem aos clientes o efetivo exercício dos seus direitos e os protejam contra métodos de venda abusivos ou enganadores.
 
-4 - Os comercializadores devem notificar directamente os seus clientes de qualquer aumento dos encargos resultante de alteração de condições contratuais, em momento oportuno, que não pode ser posterior a um período normal de facturação após a entrada em vigor do aumento, ficando os clientes livres de rescindir os contratos se não aceitarem as novas condições que lhes sejam notificadas pelos respectivos comercializadores.
+3 - Previamente à celebração dos respetivos contratos, os comercializadores devem assegurar aos clientes a possibilidade de escolha quanto aos métodos de pagamento, de acordo com os seguintes termos:
 
-5 - Os clientes devem receber, relativamente ao seu contrato, informações transparentes sobre os preços e tarifas aplicáveis e as condições normais de acesso e utilização dos serviços do comercializador.
+a) A escolha de um determinado método de pagamento não deve implicar uma discriminação injustificada entre clientes;
 
-6 - As condições gerais devem ser equitativas e transparentes e ser redigidas em linguagem clara e compreensível, assegurando aos clientes escolha quanto aos métodos de pagamento e protegê-los contra métodos de venda abusivos ou enganadores.
+b) Os sistemas de pré-pagamento devem ser equitativos e refletir adequadamente o consumo provável;
 
-7 - Qualquer diferença nos termos e condições de pagamento dos contratos com os clientes deve reflectir os custos dos diferentes sistemas de pagamento para o comercializador.
+c) Qualquer diferença nos termos e condições contratuais deve refletir os custos dos diferentes sistemas de pagamento para o comercializador.
 
-8 - Os clientes não devem ser obrigados a efectuar qualquer pagamento por mudarem de comercializador, sem prejuízo do respeito pelos compromissos contratualmente assumidos.
+4 - Os comercializadores devem notificar, de modo adequado, os clientes de qualquer intenção de alterar as condições contratuais, informando-os, na data dessa notificação, do seu direito à denúncia do contrato caso não aceitem as novas condições.
 
-9 - Os clientes devem dispor de procedimentos transparentes, simples e acessíveis para o tratamento das suas queixas, devendo estes permitir que os litígios sejam resolvidos de modo justo e rápido, prevendo, quando justificado, um sistema de reembolso e de indemnização por eventuais prejuízos.
+5 - Os comercializadores devem notificar os seus clientes de qualquer aumento dos encargos resultante de alteração de condições contratuais, previamente à entrada em vigor do aumento, podendo os clientes denunciar de imediato os contratos se não aceitarem as novas condições que lhes sejam notificadas.
+
+6 - Se um cliente, respeitando as condições contratuais, pretender mudar de comercializador, essa mudança deve ser efetuada no prazo de três semanas, não podendo o cliente ser obrigado a efetuar qualquer pagamento ou a suportar qualquer custo por tal mudança.
+
+7 - Na sequência da mudança de comercializador, os clientes devem receber um acerto de contas final, no prazo máximo de seis semanas após essa mudança ter tido lugar.
+
+8 - (Revogado.)
+
+9 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 231/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2012-192437), em vigor a partir de 2012-11-25

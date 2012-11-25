@@ -1,23 +1,25 @@
 ###### Artigo 49.º — Obrigação de constituição e manutenção de reservas de segurança
 
-1 - As entidades que introduzam gás natural no mercado interno nacional para consumo não interruptível estão sujeitas à obrigação de constituição e de manutenção de reservas de segurança.
+1 - Os comercializadores em regime de mercado e os comercializadores de último recurso retalhistas estão sujeitos à obrigação de assegurar a constituição e manutenção de reservas de segurança para garantia de abastecimento dos seus clientes, nos termos do Regulamento (UE) n.º 994/2010, do Parlamento Europeu e do Conselho, de 20 de outubro.
 
-2 - As reservas de segurança devem estar permanentemente disponíveis para utilização, devendo os seus titulares ser sempre identificáveis e os respectivos volumes contabilizáveis e controláveis pelas autoridades competentes.
+2 - Os encargos com a constituição e manutenção de reservas de segurança são suportados pelas entidades referidas no número anterior.
 
-3 - As reservas de segurança são constituídas prioritariamente em instalações de armazenamento de gás localizadas no território nacional, excepto em caso de acordo bilateral que preveja a possibilidade de estabelecimento de reservas de segurança noutros países.
+3 - As reservas de segurança devem estar permanentemente disponíveis para utilização, devendo os seus titulares ser sempre identificáveis e os respetivos volumes contabilizáveis e controláveis pela DGEG e pelo operador da RNTGN, que os comunica à ERSE, para efeitos de eventual exercício de poder sancionatório, nos termos da lei.
 
-4 - No caso de impossibilidade de constituição de reservas de segurança em território nacional, mediante autorização do ministro responsável pela área da energia, podem ser utilizadas instalações de armazenamento de gás localizadas no território de outros Estados membros com adequado grau de interconexão, mediante a celebração prévia de acordos bilaterais que garantam a sua introdução no mercado nacional.
+4 - As reservas de segurança são constituídas prioritariamente em instalações de armazenamento de gás natural localizadas no território nacional, em zonas próximas dos principais centros de consumo.
 
-5 - Sem prejuízo das competências da concessionária da RNTGN, compete à DGGE fiscalizar o cumprimento das obrigações de constituição e manutenção de reservas de segurança.
+5 - A constituição de reservas de segurança fora de território nacional pode ser autorizada pelo membro do Governo responsável pela área da energia, ouvido o operador da RNTGN, em caso de existência de acordo bilateral que preveja a possibilidade de estabelecimento de reservas de segurança noutros países em termos que garantam a sua introdução no mercado nacional sem restrições e em tempo útil.
 
-6 - Os encargos com a constituição e manutenção de reservas de segurança devem ser suportados pelas entidades referidas no n.º 1, nos termos da legislação e da regulamentação aplicáveis.
+6 - O membro do Governo responsável pela área da energia define, mediante portaria, os limites para a aplicação do disposto no número anterior.
 
-7 - Os comercializadores só podem deixar de constituir reservas de segurança relativamente a novos centros produtores de electricidade em regime ordinário desde que estes obtenham autorização da DGGE para celebrar contratos de fornecimento de gás natural que permitam a interrupção nas situações referidas no n.º 2 do artigo 52.º
+7 - Sem prejuízo das competências do operador da RNTGN no âmbito da gestão técnica global do SNGN e do poder sancionatório da ERSE, nos termos da lei, compete à DGEG fiscalizar o cumprimento das obrigações de constituição e manutenção de reservas de segurança.
 
-8 - Quando solicitada para os efeitos do número anterior, a DGGE deve obter o parecer prévio das entidades responsáveis pela gestão técnica global do SEN e do SNGN e decidir a pretensão no prazo de 30 dias.
+8 - Para efeitos da fiscalização do cumprimento das obrigações de constituição e manutenção de reservas de segurança prevista no número anterior, as entidades referidas no n.º 1 devem enviar à DGEG e ao operador da RNTGN, até ao dia 15 de cada mês, as informações referentes aos consumos efetivos da sua carteira de clientes no mês anterior, discriminando as quantidades referentes aos consumos dos seus clientes protegidos e aos consumos não interruptíveis dos centros eletroprodutores em regime ordinário, fazendo prova dos respetivos contratos de interruptibilidade.
 
-9 - No caso de resposta favorável ou de falta de resposta da DGGE no prazo referido no número anterior, os centros produtores podem informar o respectivo comercializador de gás natural de que pode deixar de constituir reservas de segurança.
+9 - (Revogado.)
 
-10 - As quantidades de reservas de segurança a constituir e a manter nos termos dos números anteriores não podem prejudicar a existência de capacidades livres e reservas operacionais necessárias à operação de cada uma das infra-estruturas e à gestão técnica global do SNGN, nos termos que venham a ser regulamentados.
+10 - (Revogado.)
 
-11 - As entidades sujeitas à obrigação de constituição de reservas de segurança devem enviar à DGGE e à concessionária da RNTGN, até ao dia 15 de cada mês, as informações referentes aos consumos efectivos da sua carteira de clientes no mês anterior, discriminando as quantidades interruptíveis e não interruptíveis e fazendo prova dos respectivos contratos de interruptibilidade.
+11 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 231/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2012-192437), em vigor a partir de 2012-11-25

@@ -20,6 +20,8 @@
 
 [Artigo 7.º — Regime de atribuição das concessões](artigo-0007.md)
 
+[Artigo 7.º-A — Procedimento na sequência de pedido do interessado](artigo-0007-a.md)
+
 [Artigo 8.º — Direitos e obrigações das concessionárias](artigo-0008.md)
 
 [Artigo 9.º — Prazo das concessões](artigo-0009.md)
@@ -32,31 +34,39 @@
 
 [Artigo 12.º — Planeamento da RNTIAT](artigo-0012.md)
 
+[Artigo 12.º-A — Procedimento de elaboração do PDIRGN](artigo-0012-a.md)
+
+[Artigo 12.º-B — Planeamento da RNDGN](artigo-0012-b.md)
+
+[Artigo 12.º-C — Procedimento de elaboração dos PDIRD](artigo-0012-c.md)
+
 [Artigo 13.º — Gestão técnica global do SNGN](artigo-0013.md)
 
 ### Capítulo IV — Actividade de transporte de gás natural
 
 [Artigo 14.º — Âmbito](artigo-0014.md)
 
-[Artigo 15.º — Obrigações da concessionária da RNTGN](artigo-0015.md)
+[Artigo 15.º — Obrigações do operador da RNTGN](artigo-0015.md)
 
 ### Capítulo V — Actividade de armazenamento subterrâneo de gás natural
 
 [Artigo 16.º — Âmbito](artigo-0016.md)
 
-[Artigo 17.º — Obrigações das concessionárias de armazenamento subterrâneo](artigo-0017.md)
+[Artigo 17.º — Obrigações dos operadores de armazenamento subterrâneo](artigo-0017.md)
+
+[Artigo 17.º-A — Relacionamento entre operadores de armazenamento subterrâneo de gás natural](artigo-0017-a.md)
 
 ### Capítulo VI — Actividade de recepção, armazenamento e regaseificação de GNL em terminais de GNL
 
 [Artigo 18.º — Âmbito](artigo-0018.md)
 
-[Artigo 19.º — Obrigações das concessionárias de terminais de GNL](artigo-0019.md)
+[Artigo 19.º — Obrigações dos operadores de terminal de GNL](artigo-0019.md)
 
 ### Capítulo VII — Actividade de distribuição de gás natural em regime de serviço público
 
 [Artigo 20.º — Âmbito](artigo-0020.md)
 
-[Artigo 21.º — Direitos e obrigações](artigo-0021.md)
+[Artigo 21.º — Obrigações das concessionárias e titulares de licenças de distribuição](artigo-0021.md)
 
 [Artigo 22.º — Licenças em regime de serviço público](artigo-0022.md)
 
@@ -74,6 +84,8 @@
 
 [Artigo 29.º — Transferência dos bens afectos às licenças de distribuição local](artigo-0029.md)
 
+[Artigo 29.º-A — Redes de distribuição fechadas](artigo-0029-a.md)
+
 ### Capítulo VIII — Licenças para utilização privativa de gás natural e para a exploração de postos de enchimento
 
 [Artigo 30.º — Licenças para utilização privativa de gás natural](artigo-0030.md)
@@ -84,51 +96,83 @@
 
 [Artigo 32.º — Regime de exercício](artigo-0032.md)
 
-[Artigo 33.º — Conteúdo da licença](artigo-0033.md)
+[Artigo 33.º — Conteúdo do registo de comercialização](artigo-0033.md)
 
-[Artigo 34.º — Atribuição de licença de comercialização](artigo-0034.md)
+[Artigo 34.º — Procedimento de registo](artigo-0034.md)
+
+[Artigo 34.º-A — Listagem de comercializadores de gás natural registados](artigo-0034-a.md)
 
 [Artigo 35.º — Direitos e deveres dos comercializadores de gás natural](artigo-0035.md)
 
 [Artigo 36.º — Relações com os clientes](artigo-0036.md)
 
-[Artigo 37.º — Prazo, extinção e transmissão da licença de comercialização](artigo-0037.md)
+[Artigo 36.º-A — Reclamações e pedidos de clientes](artigo-0036-a.md)
+
+[Artigo 36.º-B — Resolução extrajudicial de conflitos](artigo-0036-b.md)
+
+[Artigo 36.º-C — Sistemas inteligentes](artigo-0036-c.md)
+
+[Artigo 37.º — Prazo, extinção e transmissão do título de registo de comercializador de gás natural](artigo-0037.md)
 
 [Artigo 38.º — Informação sobre preços de comercialização de gás natural](artigo-0038.md)
 
+[Artigo 38.º-A — Informação centralizada aos consumidores](artigo-0038-a.md)
+
+[Artigo 38.º-B — Deveres dos consumidores](artigo-0038-b.md)
+
 [Artigo 39.º — Reconhecimento de comercializadores](artigo-0039.md)
 
-[Artigo 40.º — Comercializador de último recurso](artigo-0040.md)
+[Artigo 39.º-A — Atividade do comercializador do SNGN](artigo-0039-a.md)
 
-[Artigo 41.º — Direitos e deveres do comercializador de último recurso](artigo-0041.md)
+[Artigo 39.º-B — Leilões de gás natural](artigo-0039-b.md)
+
+[Artigo 40.º — Comercializadores de último recurso](artigo-0040.md)
+
+[Artigo 41.º — Direitos e deveres dos comercializadores de último recurso retalhistas](artigo-0041.md)
 
 [Artigo 42.º — Aquisição de gás natural pelos comercializadores de último recurso](artigo-0042.md)
 
-[Artigo 43.º — Extinção e transmissão da licença de comercialização de último recurso](artigo-0043.md)
+[Artigo 43.º — Prazo das licenças de comercialização de último recurso](artigo-0043.md)
 
-[Artigo 44.º — Operador logístico da mudança de comercializador](artigo-0044.md)
+[Artigo 43.º-A — Transmissão, modificação e extinção das licenças de comercialização de último recurso](artigo-0043-a.md)
+
+[Artigo 44.º — Operador logístico de mudança de comercializador](artigo-0044.md)
 
 ### Capítulo X — Mercado organizado
 
 [Artigo 45.º — Mercado organizado](artigo-0045.md)
 
-[Artigo 46.º — Gestor de mercado](artigo-0046.md)
+[Artigo 46.º — Operadores de mercado](artigo-0046.md)
+
+[Artigo 46.º-A — Integração da gestão de mercados organizados](artigo-0046-a.md)
 
 ### Capítulo XI — Segurança do abastecimento
 
 [Artigo 47.º — Garantia da segurança do abastecimento de gás natural](artigo-0047.md)
 
-[Artigo 48.º — Medidas de emergência](artigo-0048.md)
+[Artigo 47.º-A — Avaliação de riscos](artigo-0047-a.md)
+
+[Artigo 47.º-B — Plano preventivo de ação](artigo-0047-b.md)
+
+[Artigo 47.º-C — Relatório de monitorização da segurança de abastecimento](artigo-0047-c.md)
+
+[Artigo 48.º — Medidas de salvaguarda e de emergência](artigo-0048.md)
+
+[Artigo 48.º-A — Colaboração do gestor técnico global do sistema](artigo-0048-a.md)
 
 [Artigo 49.º — Obrigação de constituição e manutenção de reservas de segurança](artigo-0049.md)
 
 [Artigo 50.º — Quantidades das reservas de segurança](artigo-0050.md)
 
+[Artigo 50.º-A — Clientes protegidos e obrigações adicionais](artigo-0050-a.md)
+
+[Artigo 50.º-B — Consumos interruptíveis dos centros eletroprodutores em regime ordinário](artigo-0050-b.md)
+
 [Artigo 51.º — Contagem das reservas de segurança](artigo-0051.md)
 
 [Artigo 52.º — Utilização das reservas de segurança](artigo-0052.md)
 
-[Artigo 53.º — Obrigações da concessionária da RNTGN](artigo-0053.md)
+[Artigo 53.º — Obrigações dos operadores da RNTIAT em matéria de segurança do abastecimento](artigo-0053.md)
 
 ### Capítulo XII — Regulamentação
 
@@ -150,11 +194,17 @@
 
 [Artigo 62.º — Regulamento de terminal de recepção, armazenamento e regaseificação de GNL](artigo-0062.md)
 
+[Artigo 62.º-A — Regulamento da RNDGN](artigo-0062-a.md)
+
+[Artigo 62.º-B — Regulamento da Segurança de Abastecimento e Planeamento](artigo-0062-b.md)
+
 [Artigo 63.º — Competência para aprovação dos regulamentos](artigo-0063.md)
 
 ### Capítulo XIII — Disposições transitórias
 
 > Nota: [Artigo 12.º, Decreto-Lei n.º 231/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2012-192437) A revogação do presente capítulo, em particular do artigo 66.º, relativo à modificação do contrato de concessão do serviço público de importação, transporte e fornecimento de gás natural da TRANSGÁS - Sociedade Portuguesa de Gás Natural, S. A., concretizada através da Resolução do Conselho de Ministros n.º 109/2006, de 23 de agosto, que aprovou a minuta do contrato que regula a referida modificação, não prejudica os direitos e garantias, bem como os deveres e obrigações cometidos às entidades nele referidas. A presente revogação não prejudica igualmente a vigência das bases das concessões, tal como alteradas pelo presente diploma, que constituem os anexos i, ii, iii e iv do Decreto-Lei n.º 140/2006, de 26 de julho, que dele fazem parte integrante.
+
+> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 231/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2012-192437), em vigor a partir de 2012-11-25
 
 [Artigo 64.º — Abertura do mercado de gás natural](artigo-0064.md)
 
@@ -176,11 +226,21 @@
 
 [Artigo 72.º — Derrogação relacionada com novas infra-estruturas](artigo-0072.md)
 
+[Artigo 72.º-A — Derrogações relacionadas com falta de capacidade e necessidade de cumprimento de obrigações de serviço público](artigo-0072-a.md)
+
 [Artigo 73.º — Derrogação relacionada com compromissos assumidos no âmbito de contratos de take or pay](artigo-0073.md)
 
 [Artigo 74.º — Relatório de monitorização da segurança de abastecimento](artigo-0074.md)
 
-[Artigo 75.º — Apresentação do PDIR](artigo-0075.md)
+[Artigo 75.º — Apresentação do PDIRGN e PDIRD](artigo-0075.md)
+
+[Artigo 75.º-A — Reconhecimento mútuo](artigo-0075-a.md)
+
+[Artigo 75.º-B — Validade de permissões administrativas](artigo-0075-b.md)
+
+[Artigo 75.º-C — Desmaterialização de procedimentos](artigo-0075-c.md)
+
+[Artigo 75.º-D — Cooperação administrativa](artigo-0075-d.md)
 
 [Artigo 76.º — Norma revogatória](artigo-0076.md)
 
@@ -256,6 +316,8 @@
 
 [Base XXVII — Gestão técnica global do SNGN](anexo-i/base-xxvii.md)
 
+[Base XXVII-A — Informações no âmbito da gestão técnica global do SNGN](anexo-i/base-xxvii-a.md)
+
 [Base XXVIII — Planeamento da RNTIAT](anexo-i/base-xxviii.md)
 
 [Base XXIX — Colaboração na monitorização da segurança do abastecimento](anexo-i/base-xxix.md)
@@ -266,7 +328,7 @@
 
 [Base XXXI — Caução](anexo-i/base-xxxi.md)
 
-[Base XXXII — Fiscalização e regulação](anexo-i/base-xxxii.md)
+[Base XXXII — Supervisão, acompanhamento e fiscalização](anexo-i/base-xxxii.md)
 
 ### Capítulo VIII — Modificações objectivas e subjectivas da concessão
 
@@ -284,7 +346,7 @@
 
 [Base XXXVII — Responsabilidade da concessionária por incumprimento](anexo-i/base-xxxvii.md)
 
-[Base XXXVIII — Multas contratuais](anexo-i/base-xxxviii.md)
+[Base XXXVIII — Sanções contratuais](anexo-i/base-xxxviii.md)
 
 [Base XXXIX — Sequestro](anexo-i/base-xxxix.md)
 
@@ -380,7 +442,7 @@
 
 [Base XXIV — Caução](anexo-ii/base-xxiv-2.md)
 
-[Base XXX — Fiscalização e regulação](anexo-ii/base-xxx.md)
+[Base XXX — Supervisão, acompanhamento, fiscalização e regulação](anexo-ii/base-xxx.md)
 
 ### Capítulo VII — Modificações objectivas e subjectivas da concessão
 
@@ -398,7 +460,7 @@
 
 [Base XXXV — Responsabilidade da concessionária por incumprimento](anexo-ii/base-xxxv.md)
 
-[Base XXXVI — Multas contratuais](anexo-ii/base-xxxvi.md)
+[Base XXXVI — Sanções contratuais](anexo-ii/base-xxxvi.md)
 
 [Base XXXVII — Sequestro](anexo-ii/base-xxxvii.md)
 
@@ -494,7 +556,7 @@
 
 [Base XXIX — Caução](anexo-iii/base-xxix.md)
 
-[Base XXX — Fiscalização e regulação](anexo-iii/base-xxx.md)
+[Base XXX — Supervisão, acompanhamento, fiscalização e regulação](anexo-iii/base-xxx.md)
 
 ### Capítulo VII — Modificações objectivas e subjectivas da concessão
 
@@ -512,7 +574,7 @@
 
 [Base XXXV — Responsabilidade da concessionária por incumprimento](anexo-iii/base-xxxv.md)
 
-[Base XXXVI — Multas contratuais](anexo-iii/base-xxxvi.md)
+[Base XXXVI — Sanções contratuais](anexo-iii/base-xxxvi.md)
 
 [Base XXXVII — Sequestro](anexo-iii/base-xxxvii.md)
 
@@ -649,3 +711,5 @@
 [Base XLIV — Exercício dos poderes do concedente](anexo-iv/base-xliv.md)
 
 [Base XLV — Resolução de diferendos](anexo-iv/base-xlv.md)
+
+[Anexo V — Declaração de habilitação e não impedimento ao exercício da atividade de comercialização de gás natural](anexo-v/anexo.md)

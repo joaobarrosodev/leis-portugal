@@ -4,4 +4,6 @@
 
 2 - Os acordos parassociais celebrados entre os accionistas da concessionária, bem como as respectivas alterações, devem ser objecto de aprovação prévia pelo concedente, dada através do ministro responsável pela área da energia.
 
-3 - As autorizações e aprovações previstas na presente base não podem ser infundadamente recusadas e consideram-se tacitamente concedidas se não forem recusadas, por escrito, no prazo de 30 dias a contar a partir da data da respectiva solicitação.
+3 - As autorizações e aprovações previstas na presente base não podem ser infundadamente recusadas e consideram-se tacitamente concedidas se não forem recusadas, por escrito, no prazo de 60 dias a contar da data da respetiva solicitação.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 231/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2012-192437), em vigor a partir de 2012-11-25

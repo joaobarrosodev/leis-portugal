@@ -27,3 +27,5 @@
 13 - A licença para o exercício da actividade de comercialização referida no número anterior é concedida pela DGGE, independentemente de qualquer formalidade, na data referida no número anterior.
 
 14 - Os estatutos da TRANSGÁS devem ser alterados antes da outorga dos contratos a que se refere o n.º 8 do artigo 68.º, devendo as alterações ser previamente aprovadas pelo ministro responsável pela área da energia.
+
+> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 231/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2012-192437), em vigor a partir de 2012-11-25

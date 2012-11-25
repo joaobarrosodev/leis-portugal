@@ -9,3 +9,5 @@
 4 - A decisão de derrogação deve ser comunicada à Comissão Europeia acompanhada de todas as informações relevantes para que esta possa tomar posição sobre a mesma.
 
 5 - Em alternativa à decisão de derrogação, o ministro responsável pela área da energia pode decidir no sentido de facultar aos agentes do mercado a possibilidade de adquirirem gás natural dos contratos de take or pay, nas quantidades necessárias ao cumprimento dos referidos contratos, mediante leilão cujos termos são estabelecidos por portaria do ministro responsável pela área da energia.
+
+> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 231/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2012-192437), em vigor a partir de 2012-11-25
