@@ -11,3 +11,7 @@
 5 - As faltas ao serviço dos bombeiros voluntários que ocorram nos termos dos n.os 1, 2 e 4 consideram-se justificadas.
 
 6 - A Autoridade Nacional de Protecção Civil, quando proceda à requisição de bombeiros voluntários, compensa estes dos salários e outras remunerações perdidos.
+
+7 - A organização dos processos referidos nos n.os 4 e 6 é definida por regulamento aprovado pela Autoridade Nacional de Proteção Civil.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 249/2012 - Diário da República n.º 225/2012, Série I de 2012-11-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-2012-191076), em vigor a partir de 2012-11-26

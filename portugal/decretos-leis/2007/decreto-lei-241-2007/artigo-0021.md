@@ -1,3 +1,7 @@
 ###### Artigo 21.º — Vigilância médica de saúde
 
-Sem prejuízo do apetrechamento das estruturas de bombeiros no que respeita à realização das inspecções médico-sanitárias, indispensáveis ao exercício da função de bombeiro, quer em fase de admissão quer no decurso das várias fases de progressão na carreira, devem ser realizadas as inspecções médico-sanitárias periódicas previstas na alínea g) do n.º 1 do artigo 5.º do presente decreto-lei.
+1- Sem prejuízo do apetrechamento das estruturas de bombeiros no que respeita à realização das inspecções médico-sanitárias, indispensáveis ao exercício da função de bombeiro, quer em fase de admissão quer no decurso das várias fases de progressão na carreira, devem ser realizadas as inspecções médico-sanitárias periódicas previstas na alínea g) do n.º 1 do artigo 5.º do presente decreto-lei.
+
+2 - As inspeções médico-sanitárias referidas no número anterior são asseguradas pela Autoridade Nacional de Proteção Civil, e suportadas pelo Fundo de Proteção Social do Bombeiro, mediante protocolo a celebrar com a Liga dos Bombeiros Portugueses.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 249/2012 - Diário da República n.º 225/2012, Série I de 2012-11-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-2012-191076), em vigor a partir de 2012-11-26
