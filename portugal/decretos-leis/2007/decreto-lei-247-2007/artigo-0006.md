@@ -4,7 +4,7 @@
 
 a) Definição das áreas de actuação;
 
-b) Coordenação e inspecção técnica e operacional;
+b) Coordenação, inspeção técnica e comando operacional integrado, no âmbito e de acordo com o sistema integrado de operações de proteção e socorro (SIOPS);
 
 c) Homologação da adequação técnico-operacional de veículos e definição das características técnicas de veículos e equipamentos;
 
@@ -16,4 +16,6 @@ a) Aprovação dos regulamentos internos;
 
 b) Homologação dos quadros de pessoal.
 
-3 - As câmaras municipais dão conhecimento à ANPC dos regulamentos internos e dos quadros de pessoal dos corpos de bombeiros profissionais e mistos.
+3 - As câmaras municipais dão conhecimento à ANPC dos regulamentos internos e dos quadros de pessoal dos respetivos corpos de bombeiros.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 248/2012 - Diário da República n.º 225/2012, Série I de 2012-11-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-2012-190872), em vigor a partir de 2012-11-26

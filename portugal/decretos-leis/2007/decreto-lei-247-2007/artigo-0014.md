@@ -10,14 +10,30 @@ c) Os que, por razões de saúde, revelem incapacidade ou dificuldade no exercí
 
 d) Os elementos do quadro activo que não tenham cumprido, durante o ano anterior, o serviço operacional previsto no artigo 17.º do presente decreto-lei.
 
-2 - Os elementos do quadro de reserva podem solicitar o seu regresso ao quadro activo, desde que exista vaga no respectivo quadro e para tal reúnam condições.
+2 - Os elementos do quadro de reserva podem solicitar o seu regresso ao quadro ativo, desde que exista vaga no respetivo quadro e para tal reúnam condições físicas e técnicas, nomeadamente quanto à instrução e formação consideradas necessárias para o desempenho do exercício da função.
 
-3 - Os elementos do quadro de reserva devem ser dotados de fardamento e equipamento operacional adequado e incluídos em apólice especial de seguros de acidentes pessoais.
+3 - No caso previsto na alínea d) do n.º 1, os elementos só podem solicitar o seu regresso ao quadro ativo decorridos 90 dias a contar da data da sua transição para o quadro de reserva e verificados os pressupostos referidos no número anterior.
 
-4 - Aos elementos do quadro de reserva podem ser atribuídas, pelo comandante, as seguintes funções:
+4 - Compete ao comandante do corpo de bombeiros verificar se os elementos do quadro de reserva que requeiram o regresso ao quadro ativo reúnem ou não as condições necessárias referidas no n.º 2.
+
+5 - O regresso ao quadro ativo não pode ser autorizado mais que cinco vezes a cada bombeiro, no decurso da sua carreira.
+
+6 - Nas situações previstas nas alíneas b) e d) do n.º 1, o limite de tempo de permanência no quadro de reserva é de 10 anos, findo o qual o bombeiro é excluído dos quadros, sem prejuízo de poder requerer a sua passagem para o quadro de honra.
+
+7 - Na situação prevista no número anterior, o bombeiro perde o vínculo ao corpo de bombeiros, salvo se transitar para o quadro de honra.
+
+8 - Os elementos do quadro de reserva devem ser dotados de fardamento e equipamento adequado e incluídos em apólice especial de seguros de acidentes pessoais, desde que lhes sejam atribuídas as funções ou missões referidas no número seguinte.
+
+9 - O comandante do corpo de bombeiros pode acordar com os elementos que integram o quadro de reserva a execução das seguintes funções ou missões:
 
 a) Integrar a representação do corpo de bombeiros em cerimónias, festividades e outros actos similares;
 
 b) Colaborar, partilhando a experiência e os conhecimentos adquiridos, em acções de formação, no seio do corpo de bombeiros;
 
-c) Colaborar nas diversas actividades desenvolvidas pelo corpo de bombeiros, compatíveis com as respectivas capacidades físicas e intelectuais.
+c) Colaborar nas diversas atividades desenvolvidas pelo corpo de bombeiros, compatíveis com as respetivas capacidades físicas e aptidões técnicas.
+
+10 - Aos elementos que integram o quadro de reserva está vedado o exercício de qualquer atividade operacional.
+
+11 - O tempo decorrido na situação de reserva não é considerado para efeitos de contagem de tempo de serviço.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 248/2012 - Diário da República n.º 225/2012, Série I de 2012-11-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-2012-190872), em vigor a partir de 2013-02-01

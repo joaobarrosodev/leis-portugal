@@ -50,7 +50,11 @@
 
 [Artigo 18.º — Forças conjuntas](artigo-0018.md)
 
+[Artigo 18.º-A — Agrupamentos](artigo-0018-a.md)
+
 [Artigo 19.º — Forças especiais](artigo-0019.md)
+
+[Artigo 19.º-A — Dispositivo operacional dos corpos de bombeiros](artigo-0019-a.md)
 
 ### Capítulo III — Instrução e formação
 
@@ -81,3 +85,5 @@
 [Artigo 30.º — Norma revogatória](artigo-0030.md)
 
 [Artigo 31.º — Entrada em vigor](artigo-0031.md)
+
+[Assinatura](assinatura.md)

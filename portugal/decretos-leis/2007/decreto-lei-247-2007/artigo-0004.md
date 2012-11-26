@@ -14,7 +14,9 @@ c) Outras pessoas colectivas privadas que pretendam criar corpos privativos de b
 
 4 - A criação e a extinção de corpos de bombeiros voluntários, mistos e profissionais dependem de homologação da ANPC.
 
-5 - A criação e extinção de corpos de bombeiros voluntários ou mistos, da iniciativa de associações humanitárias de bombeiros, são precedidas de parecer das seguintes entidades:
+5 - A extinção de um corpo de bombeiros pela ANPC tem em conta os fatores previstos no n.º 3 e pode ter lugar quando esse corpo de bombeiros, de forma continuada e prolongada no tempo, tenha deixado de assegurar o pleno cumprimento das suas missões, careça dos recursos materiais e dos recursos humanos aptos, qualificados e habilitados, necessários ao cumprimento dessas missões ou desenvolva a sua atividade de forma que viole gravemente as normas que lhe são aplicáveis.
+
+6 - A criação e extinção de corpos de bombeiros voluntários ou mistos, da iniciativa de associações humanitárias de bombeiros, são precedidas de parecer das seguintes entidades:
 
 a) Câmara municipal da área de actuação do corpo de bombeiros;
 
@@ -22,6 +24,14 @@ b) Juntas de freguesia da área a proteger;
 
 c) Liga dos Bombeiros Portugueses.
 
-6 - O parecer do órgão referido na alínea a) do número anterior relativo à criação dos corpos de bombeiros, quando negativo, é vinculativo.
+d) Associação Nacional de Bombeiros Profissionais.
 
-7 - As condições de criação de corpos privativos de bombeiros são definidas por diploma próprio.
+7 - O parecer do órgão referido na alínea a) do número anterior relativo à criação dos corpos de bombeiros, quando negativo, é vinculativo.
+
+8 - As condições de criação de corpos privativos de bombeiros são definidas por diploma próprio.
+
+9 - A ANPC pode suspender total ou parcialmente a atividade de um corpo de bombeiros detido por uma associação humanitária de bombeiros, em caso de manifesta carência de recursos materiais ou de recursos humanos qualificados necessários para o cumprimento das suas missões, bem como em caso de grave e reiterado incumprimento dessas missões ou das normas aplicáveis à atividade dos corpos de bombeiros.
+
+10 - Os bombeiros pertencentes a um corpo de bombeiros detido por uma associação humanitária de bombeiros, que seja extinto, podem ser afetos a outros corpos de bombeiros, nos termos a definir por despacho do presidente da ANPC.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 248/2012 - Diário da República n.º 225/2012, Série I de 2012-11-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-2012-190872), em vigor a partir de 2012-11-26
