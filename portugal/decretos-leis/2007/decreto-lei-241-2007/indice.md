@@ -92,7 +92,11 @@
 
 [Artigo 34.º — Carreira de oficial bombeiro](artigo-0034.md)
 
-[Artigo 35.º — Carreira de bombeiro](artigo-0035.md)
+[Artigo 35.º — Carreira de bombeiro voluntário](artigo-0035.md)
+
+[Artigo 35.º-A — Carreira de bombeiro especialista](artigo-0035-a.md)
+
+[Artigo 35.º-B — Readmissões](artigo-0035-b.md)
 
 [Artigo 36.º — Avaliação](artigo-0036.md)
 
@@ -125,6 +129,8 @@
 [Artigo 47.º — Casa de repouso do bombeiro](artigo-0047.md)
 
 [Artigo 48.º — Bombeiros das antigas colónias portuguesas](artigo-0048.md)
+
+[Artigo 48.º-A — Regime transitório de carreiras](artigo-0048-a.md)
 
 [Artigo 49.º — Regulamentação](artigo-0049.md)
 
