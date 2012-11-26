@@ -4,4 +4,6 @@
 
 2 - Os profissionais referidos no número anterior exercem as respectivas actividades com autonomia técnica.
 
-3 - Constitui contra-ordenação grave, imputável ao empregador, a contratação de técnico que não reúna os requisitos identificados no n.º 1.
+3 - (Revogado).
+
+> Alterado pelo/a Artigo 26.º do/a [Lei n.º 42/2012 - Diário da República n.º 166/2012, Série I de 2012-08-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2012-174778), em vigor a partir de 2012-11-26

@@ -116,9 +116,15 @@
 
 [Artigo 47.º — Orientações práticas](artigo-0047.md)
 
+#### Secção II — Actividades proibidas ou condicionadas em geral
+
 [Artigo 48.º — Actividades proibidas ou condicionadas](artigo-0048.md)
 
 [Artigo 49.º — Utilização de agentes proibidos](artigo-0049.md)
+
+[Secção III — Actividades proibidas ou condicionadas a trabalhadoras grávidas, puérperas ou lactantes](seccao-iii.md)
+
+##### Subsecção I — Actividades proibidas a trabalhadora grávida e lactante
 
 [Artigo 51.º — Agentes físicos](artigo-0051.md)
 
@@ -132,6 +138,8 @@
 
 [Artigo 56.º — Exercício de actividades proibidas](artigo-0056.md)
 
+##### Subsecção II — Actividades condicionadas
+
 [Artigo 57.º — Agentes físicos](artigo-0057.md)
 
 [Artigo 58.º — Agentes biológicos](artigo-0058.md)
@@ -139,6 +147,10 @@
 [Artigo 59.º — Agentes químicos](artigo-0059.md)
 
 [Artigo 60.º — Processos industriais e condições de trabalho](artigo-0060.md)
+
+#### Secção IV — Actividades proibidas ou condicionadas a menor
+
+##### Subsecção I — Actividades, agentes, processos e condições de trabalho proibidos a menor
 
 [Artigo 61.º — Actividades](artigo-0061.md)
 
@@ -154,6 +166,8 @@
 
 [Artigo 67.º — Exercício de actividades proibidas](artigo-0067.md)
 
+##### Subsecção II — Trabalho condicionado a menor com idade igual ou superior a 16 anos
+
 [Artigo 68.º — Actividades, processos e condições de trabalho condicionados](artigo-0068.md)
 
 [Artigo 69.º — Agentes físicos](artigo-0069.md)
@@ -163,6 +177,8 @@
 [Artigo 71.º — Agentes químicos](artigo-0071.md)
 
 [Artigo 72.º — Condições de trabalho](artigo-0072.md)
+
+### Capítulo VI — Serviços da segurança e da saúde no trabalho
 
 #### Secção I — Organização dos serviços da segurança e da saúde no trabalho
 
@@ -260,6 +276,8 @@
 
 [Artigo 110.º — Ficha de aptidão](artigo-0110.md)
 
+### Capítulo VII — Disposições complementares, finais e transitórias
+
 [Artigo 111.º — Comunicações](artigo-0111.md)
 
 [Artigo 112.º — Informação sobre a actividade anual do serviço de segurança e de saúde no trabalho](artigo-0112.md)
@@ -281,3 +299,5 @@
 [Artigo 120.º — Norma revogatória](artigo-0120.md)
 
 [Artigo 121.º — Entrada em vigor](artigo-0121.md)
+
+[Assinatura](assinatura.md)
