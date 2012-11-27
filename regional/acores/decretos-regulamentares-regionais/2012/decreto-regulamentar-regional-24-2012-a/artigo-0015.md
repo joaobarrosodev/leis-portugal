@@ -1,0 +1,11 @@
+###### Artigo 15.º — Alterações orgânicas
+
+1 - A estrutura orgânica constante do [Decreto Regulamentar Regional n.º 25/2008/A](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/25-2008-444253), de 31 de dezembro, com as alterações introduzidas pelo [Decreto Regulamentar Regional n.º 17/2010/A](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/17-2010-342079), de 21 de setembro, é substituída pela estabelecida no presente diploma.
+
+2 - Todos os serviços e organismos cujo enquadramento departamental é alterado mantêm a mesma natureza jurídica, modificando-se apenas, conforme os casos, o superior hierárquico ou o órgão que exerce os poderes de superintendência e tutela, sem prejuízo do que nesta matéria as respetivas leis orgânicas vierem a dispor.
+
+3 - A superintendência e a tutela da administração pública regional indireta, das empresas do sector público regional, das sociedades participadas ou a elas equiparadas serão exercidas pelo membro do Governo Regional que tenha a seu cargo o sector em que se integram, sem prejuízo do disposto no [Decreto Legislativo Regional n.º 7/2008/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2008-246794), de 24 de março, na redação dos Decretos Legislativos Regionais n.os [17/2009/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/17-2009-491435) e [7/2011/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2011-278763), respetivamente, de 14 de outubro e de 22 de março, que estabelece o regime do sector público empresarial da Região Autónoma dos Açores.
+
+4 - As referências feitas em diplomas legais aos departamentos do Governo Regional alterados ou extintos consideram-se, para todos os efeitos, reportados aos departamentos do Governo Regional que, de acordo com o presente diploma, detenham a tutela do sector.
+
+5 - Nos termos da alínea a) do n.º 1 do artigo 89.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, os departamentos do Governo Regional procederão às reestruturações orgânicas decorrentes do presente diploma, devendo, no prazo de 90 dias a contar da data de entrada em vigor do presente diploma, submeter ao Conselho do Governo Regional as propostas de decreto regulamentar regional que consagrem as alterações que se revelem necessárias.
