@@ -9,3 +9,5 @@
 4 - Os candidatos eliminados só podem apresentar-se a novo exame decorridos seis meses sobre a data da última prova prestada.
 
 5 - Do acto do júri que reprove um candidato cabe recurso necessário a interpor pelo interessado, no prazo de 10 dias úteis, para o director-geral de Viação.
+
+> Revogado pelo/a Artigo 49.º do/a [Lei n.º 45/2012 - Diário da República n.º 167/2012, Série I de 2012-08-29](https://diariodarepublica.pt/dr/detalhe/lei/45-2012-174802), em vigor a partir de 2012-11-27

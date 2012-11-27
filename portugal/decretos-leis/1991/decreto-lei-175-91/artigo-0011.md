@@ -34,6 +34,8 @@ b) Quando, por motivo não justificado, o respectivo titular não efectuar exame
 
 9 - Para efeitos de revalidação da credencial de examinador, a entidade formadora deve emitir documento de controlo da frequência do curso, o qual deve instruir o requerimento de revalidação a apresentar no serviço competente da Direcção-Geral de Viação.
 
+> Revogado pelo/a Artigo 49.º do/a [Lei n.º 45/2012 - Diário da República n.º 167/2012, Série I de 2012-08-29](https://diariodarepublica.pt/dr/detalhe/lei/45-2012-174802), em vigor a partir de 2012-11-27
+
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 21/99 - Diário da República n.º 93/1999, Série I-A de 1999-04-21](https://diariodarepublica.pt/dr/detalhe/lei/21-1999-534592), em vigor a partir de 1999-04-26
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 209/98 - Diário da República n.º 161/1998, Série I-A de 1998-07-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-1998-423602), em vigor a partir de 1998-07-20
