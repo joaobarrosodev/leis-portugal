@@ -1,0 +1,3 @@
+###### Artigo 57.º — Âmbito objetivo da assistência
+
+No presente capítulo são estabelecidas as condições de aplicação do regime jurídico contido no Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1107" title="Link para Regulamento da Comunidade Europeia">1107/2006</a>, do Parlamento Europeu e do Conselho, de 5 de julho, relativo aos direitos das pessoas com deficiência e das pessoas com mobilidade reduzida no transporte aéreo, nomeadamente quanto à designação do organismo responsável pelo seu cumprimento e fiscalização, bem como o regime sancionatório aplicável às situações de incumprimento.
