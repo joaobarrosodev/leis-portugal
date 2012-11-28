@@ -9,3 +9,5 @@
 4 - Para cumprimento do disposto nos números anteriores, é aplicável a legislação em vigor em matéria de reorganização dos serviços públicos e de regime comum de mobilidade dos funcionários e agentes da Administração Pública.
 
 5 - É definido como critério geral e abstracto de selecção de pessoal necessário à prossecução das atribuições constantes do presente diploma e daquelas nas quais sucedem as ARS, I. P., nos termos do número anterior, o exercício de funções nas sub-regiões extintas pelo presente decreto-lei.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 253/2012 - Diário da República n.º 229/2012, Série I de 2012-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/253-2012-191138), em vigor a partir de 2012-11-28

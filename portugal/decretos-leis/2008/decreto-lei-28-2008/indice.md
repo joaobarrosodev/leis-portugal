@@ -62,7 +62,9 @@
 
 [Artigo 24.º — Competência](artigo-0024.md)
 
-##### Subsecção III — Conselho clínico
+##### Subsecção III — Conselho clínico e de saúde
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 253/2012 - Diário da República n.º 229/2012, Série I de 2012-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/253-2012-191138), em vigor a partir de 2012-11-28
 
 [Artigo 25.º — Composição e designação](artigo-0025.md)
 

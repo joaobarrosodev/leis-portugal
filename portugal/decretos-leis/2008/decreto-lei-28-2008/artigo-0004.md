@@ -1,10 +1,10 @@
 ###### Artigo 4.º — Jurisdição
 
-1 - É fixado em 74 o número máximo de ACES, sendo a delimitação da sua área geográfica fixada por portaria conjunta dos membros do Governo responsáveis pelas áreas das finanças, da Administração Pública, da administração local e da saúde, ouvidos os municípios da área abrangida, sob proposta fundamentada do conselho directivo da respectiva ARS, I. P.
+1 - É fixado em 74 o número máximo de ACES, sendo a delimitação da sua área geográfica fixada por portaria dos membros do Governo responsáveis pelas áreas das finanças, da Administração Pública, da administração local e da saúde, ouvidos os municípios da área abrangida, sob proposta fundamentada do conselho directivo da respectiva ARS, I. P.
 
 2 - A delimitação geográfica dos ACES deve corresponder a NUTS III, a um agrupamento de concelhos ou a um concelho, devendo ter em conta a necessidade da combinação mais eficiente dos recursos disponíveis e os seguintes factores geodemográficos:
 
-a) O número de pessoas residentes na área do ACES, que não deve, em regra, ser inferior a 50 000 nem superior a 200 000;
+a) O número de pessoas residentes na área do ACES;
 
 b) A estrutura de povoamento;
 
@@ -25,5 +25,7 @@ c) A identificação, por grupo profissional, dos recursos humanos a afectar a c
 d) A denominação do ACES;
 
 e) A identificação das instalações onde o ACES tem sede.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 253/2012 - Diário da República n.º 229/2012, Série I de 2012-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/253-2012-191138), em vigor a partir de 2012-11-28
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 102/2009 - Diário da República n.º 90/2009, Série I de 2009-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2009-608237), em vigor a partir de 2009-05-16

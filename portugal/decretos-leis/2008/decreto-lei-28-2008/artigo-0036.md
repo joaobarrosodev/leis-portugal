@@ -1,6 +1,6 @@
 ###### Artigo 36.º — Unidade de apoio à gestão
 
-1 - A unidade de apoio à gestão, organizada numa lógica de concentração dos serviços não assistenciais do ACES, presta apoio administrativo e geral ao director executivo, ao conselho clínico e às unidades funcionais, cabendo-lhe designadamente:
+1 - A unidade de apoio à gestão, organizada numa lógica de concentração dos serviços não assistenciais do ACES, presta apoio administrativo e geral ao diretor executivo, ao conselho clínico e de saúde e às unidades funcionais, cabendo-lhe, designadamente:
 
 a) Prestar assessoria técnica em todos os domínios da gestão do ACES;
 
@@ -23,3 +23,5 @@ h) Coordenar os serviços de segurança, apoio e vigilância ao ACES e suas unid
 3 - A unidade de apoio à gestão tem um responsável, designado pelo director executivo do ACES, de entre licenciados com experiência e formação preferencial nas áreas de economia, gestão ou administração e experiência na área da saúde.
 
 4 - Para o exercício das tarefas enunciadas na alínea g) do n.º 1 é designado um técnico superior com formação e experiência adequadas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 253/2012 - Diário da República n.º 229/2012, Série I de 2012-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/253-2012-191138), em vigor a partir de 2012-11-28

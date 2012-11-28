@@ -1,21 +1,27 @@
 ###### Artigo 26.º — Competência
 
-Compete ao conselho clínico:
+1 - O conselho clínico e de saúde promove a governação clínica e de saúde no ACES, de forma concertada, articulada e participada por todas as unidades funcionais.
 
-a) Avaliar a efectividades dos cuidados de saúde prestados;
+2 - Para efeitos do disposto no número anterior, compete, em especial, ao conselho clínico e de saúde:
 
-b) Dar directivas e instruções para o cumprimento das normas técnicas emitidas pelas entidades competentes, nomeadamente no que se refere à observância dos programas nacionais;
+a) Assegurar que todos os profissionais e unidades funcionais do ACES se orientam para a obtenção de ganhos em saúde, garantindo a adequação, a segurança, a efetividade e a eficiência dos cuidados de saúde prestados, bem como a satisfação dos utentes e dos profissionais;
 
-c) Fixar procedimentos que garantam a melhoria contínua da qualidade dos cuidados de saúde;
+b) Promover a cooperação e complementaridade entre as várias unidades funcionais;
 
-d) Aprovar orientações clínicas relativas à prescrição de medicamentos e meios complementares de diagnóstico e terapêutica, bem como os protocolos clínicos adequados às patologias mais frequentes;
+c) Acompanhar e apoiar as equipas das diferentes unidades funcionais;
 
-e) Propor ao director executivo a realização de auditorias externas ao cumprimento das orientações e protocolos clínicos;
+d) [Anterior alínea e) do corpo do artigo.]
 
-f) Apoiar o director executivo em assuntos de natureza técnico-profissional e de gestão clínica;
+e) Assegurar a interligação técnica do ACES com outros serviços e níveis de cuidados de saúde;
 
-g) Verificar o grau de satisfação dos profissionais do ACES;
+f) [Anterior alínea f) do corpo do artigo.]
 
-h) Organizar e controlar as actividades de desenvolvimento profissional contínuo e de investigação;
+g) Orientar as equipas das unidades funcionais na observância das normas técnicas emitidas pelas entidades competentes e promover a melhoria contínua dos processos e procedimentos assistenciais e de saúde;
 
-i) Decidir sobre conflitos de natureza técnica.
+h) Contribuir para o desenvolvimento de uma cultura organizacional de formação, qualidade, humanização, espírito crítico e rigor científico.
+
+3 - Nos 90 dias seguintes à designação ou renovação de mandato, o conselho clínico e de saúde elabora o plano de atividades para o triénio, tendo em conta o disposto no número anterior, submetendo-o à apreciação e aprovação do diretor executivo.
+
+4 - O plano de atividades do conselho clínico e de saúde é revisto e atualizado anualmente.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 253/2012 - Diário da República n.º 229/2012, Série I de 2012-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/253-2012-191138), em vigor a partir de 2012-11-28

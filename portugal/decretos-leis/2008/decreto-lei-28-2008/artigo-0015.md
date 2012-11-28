@@ -1,6 +1,6 @@
 ###### Artigo 15.º — Designação dos coordenadores
 
-1 - Os coordenadores são designados por decisão fundamentada do director executivo do ACES, depois de ouvido o conselho clínico, de entre profissionais com conhecimentos e experiência adequados ao exercício da função, nos seguintes termos:
+1 - Os coordenadores são designados por decisão fundamentada do diretor executivo do ACES, depois de ouvido o conselho clínico e de saúde, de entre profissionais com conhecimentos e experiência adequados ao exercício da função, nos seguintes termos:
 
 a) O coordenador da UCSP é designado de entre médicos especialistas de medicina geral e familiar habilitados com o grau de consultor com pelo menos cinco anos de experiência efectiva na especialidade;
 
@@ -17,6 +17,8 @@ a) A competência demonstrada no exercício de funções de coordenação e gest
 b) A competência técnica;
 
 c) A formação em gestão, preferencialmente na área da saúde.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 253/2012 - Diário da República n.º 229/2012, Série I de 2012-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/253-2012-191138), em vigor a partir de 2012-11-28
 
 > Alterado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 248/2009 - Diário da República n.º 184/2009, Série I de 2009-09-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-2009-490413), em vigor a partir de 2009-09-23
 
