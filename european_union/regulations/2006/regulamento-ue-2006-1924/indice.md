@@ -110,6 +110,8 @@
 
 [SEM SÓDIO ou SEM SAL](anexo/sem-sodio-ou-sem-sal.md)
 
+[SEM ADIÇÃO DE SÓDIO/SAL](anexo/sem-adicao-de-sodio-sal.md)
+
 [FONTE DE FIBRA](anexo/fonte-de-fibra.md)
 
 [ALTO TEOR EM FIBRA](anexo/alto-teor-em-fibra.md)
@@ -144,34 +146,34 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/b684f521-ac6f-4519-b443-c2bea8191a27.0018.03/DOC_1#src.E0001)) JO C 110 de 30.4.2004, p. 18.
+> ([^1^](http://publications.europa.eu/resource/cellar/9196261b-ae18-4734-97f0-b88238b2cdd2.0018.03/DOC_1#src.E0001)) JO C 110 de 30.4.2004, p. 18.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/b684f521-ac6f-4519-b443-c2bea8191a27.0018.03/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 26 de Maio de 2005 (JO C 117 E de 18.5.2006, p. 187), posição comum do Conselho de 8 de Dezembro de 2005 (JO C 80 E de 4.4.2006, p. 43) e posição do Parlamento Europeu de 16 de Maio de 2006 (ainda não publicada no Jornal Oficial). Decisão do Conselho de 12 de Outubro de 2006.
+> ([^2^](http://publications.europa.eu/resource/cellar/9196261b-ae18-4734-97f0-b88238b2cdd2.0018.03/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 26 de Maio de 2005 (JO C 117 E de 18.5.2006, p. 187), posição comum do Conselho de 8 de Dezembro de 2005 (JO C 80 E de 4.4.2006, p. 43) e posição do Parlamento Europeu de 16 de Maio de 2006 (ainda não publicada no Jornal Oficial). Decisão do Conselho de 12 de Outubro de 2006.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/b684f521-ac6f-4519-b443-c2bea8191a27.0018.03/DOC_1#src.E0003)) JO L 109 de 6.5.2000, p. 29. Directiva com a última redacção que lhe foi dada pela Directiva 2003/89/CE (JO L 308 de 25.11.2003, p. 15).
+> ([^3^](http://publications.europa.eu/resource/cellar/9196261b-ae18-4734-97f0-b88238b2cdd2.0018.03/DOC_1#src.E0003)) JO L 109 de 6.5.2000, p. 29. Directiva com a última redacção que lhe foi dada pela Directiva 2003/89/CE (JO L 308 de 25.11.2003, p. 15).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/b684f521-ac6f-4519-b443-c2bea8191a27.0018.03/DOC_1#src.E0004)) JO L 204 de 21.7.1998, p. 37. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
+> ([^4^](http://publications.europa.eu/resource/cellar/9196261b-ae18-4734-97f0-b88238b2cdd2.0018.03/DOC_1#src.E0004)) JO L 204 de 21.7.1998, p. 37. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/b684f521-ac6f-4519-b443-c2bea8191a27.0018.03/DOC_1#src.E0005)) JO L 316 de 9.12.1994, p. 2.
+> ([^5^](http://publications.europa.eu/resource/cellar/9196261b-ae18-4734-97f0-b88238b2cdd2.0018.03/DOC_1#src.E0005)) JO L 316 de 9.12.1994, p. 2.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/b684f521-ac6f-4519-b443-c2bea8191a27.0018.03/DOC_1#src.E0006)) JO L 183 de 12.7.2002, p. 51. Directiva com a redacção que lhe foi dada pela Directiva 2006/37/CE da Comissão (JO L 94 de 1.4.2006, p. 32).
+> ([^6^](http://publications.europa.eu/resource/cellar/9196261b-ae18-4734-97f0-b88238b2cdd2.0018.03/DOC_1#src.E0006)) JO L 183 de 12.7.2002, p. 51. Directiva com a redacção que lhe foi dada pela Directiva 2006/37/CE da Comissão (JO L 94 de 1.4.2006, p. 32).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/b684f521-ac6f-4519-b443-c2bea8191a27.0018.03/DOC_1#src.E0007)) JO L 250 de 19.9.1984, p. 17. Directiva com a última redacção que lhe foi dada pela Directiva 2005/29/CE do Parlamento Europeu e do Conselho (JO L 149 de 11.6.2005, p. 22).
+> ([^7^](http://publications.europa.eu/resource/cellar/9196261b-ae18-4734-97f0-b88238b2cdd2.0018.03/DOC_1#src.E0007)) JO L 250 de 19.9.1984, p. 17. Directiva com a última redacção que lhe foi dada pela Directiva 2005/29/CE do Parlamento Europeu e do Conselho (JO L 149 de 11.6.2005, p. 22).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/b684f521-ac6f-4519-b443-c2bea8191a27.0018.03/DOC_1#src.E0008)) JO L 276 de 6.10.1990, p. 40. Directiva com a última redacção que lhe foi dada pela Directiva 2003/120/CE da Comissão (JO L 333 de 20.12.2003, p. 51).
+> ([^8^](http://publications.europa.eu/resource/cellar/9196261b-ae18-4734-97f0-b88238b2cdd2.0018.03/DOC_1#src.E0008)) JO L 276 de 6.10.1990, p. 40. Directiva com a última redacção que lhe foi dada pela Directiva 2003/120/CE da Comissão (JO L 333 de 20.12.2003, p. 51).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/b684f521-ac6f-4519-b443-c2bea8191a27.0018.03/DOC_1#src.E0009)) JO L 186 de 30.6.1989, p. 27. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003 do Parlamento Europeu e do Conselho (JO L 284 de 31.10.2003, p. 1).
+> ([^9^](http://publications.europa.eu/resource/cellar/9196261b-ae18-4734-97f0-b88238b2cdd2.0018.03/DOC_1#src.E0009)) JO L 186 de 30.6.1989, p. 27. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003 do Parlamento Europeu e do Conselho (JO L 284 de 31.10.2003, p. 1).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/b684f521-ac6f-4519-b443-c2bea8191a27.0018.03/DOC_1#src.E0010)) JO L 55 de 6.3.1996, p. 22.
+> ([^10^](http://publications.europa.eu/resource/cellar/9196261b-ae18-4734-97f0-b88238b2cdd2.0018.03/DOC_1#src.E0010)) JO L 55 de 6.3.1996, p. 22.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/b684f521-ac6f-4519-b443-c2bea8191a27.0018.03/DOC_1#src.E0011)) JO L 184 de 17.7.1999, p. 23 (rectificação no JO L 269 de 19.10.1999, p. 45).
+> ([^11^](http://publications.europa.eu/resource/cellar/9196261b-ae18-4734-97f0-b88238b2cdd2.0018.03/DOC_1#src.E0011)) JO L 184 de 17.7.1999, p. 23 (rectificação no JO L 269 de 19.10.1999, p. 45).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/b684f521-ac6f-4519-b443-c2bea8191a27.0018.03/DOC_1#src.E0012)) JO L 229 de 30.8.1980, p. 1. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003.
+> ([^12^](http://publications.europa.eu/resource/cellar/9196261b-ae18-4734-97f0-b88238b2cdd2.0018.03/DOC_1#src.E0012)) JO L 229 de 30.8.1980, p. 1. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/b684f521-ac6f-4519-b443-c2bea8191a27.0018.03/DOC_1#src.E0013)) JO L 330 de 5.12.1998, p. 32. Directiva com a redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003.
+> ([^13^](http://publications.europa.eu/resource/cellar/9196261b-ae18-4734-97f0-b88238b2cdd2.0018.03/DOC_1#src.E0013)) JO L 330 de 5.12.1998, p. 32. Directiva com a redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/b684f521-ac6f-4519-b443-c2bea8191a27.0018.03/DOC_1#src.E0014)) JO L 31 de 1.2.2002, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 575/2006 da Comissão (JO L 100 de 8.4.2006, p. 3).
+> ([^14^](http://publications.europa.eu/resource/cellar/9196261b-ae18-4734-97f0-b88238b2cdd2.0018.03/DOC_1#src.E0014)) JO L 31 de 1.2.2002, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 575/2006 da Comissão (JO L 100 de 8.4.2006, p. 3).
 
-> ([^15^](http://publications.europa.eu/resource/cellar/b684f521-ac6f-4519-b443-c2bea8191a27.0018.03/DOC_1#src.E0015)) Nome do nutriente que excede o perfil nutricional.
+> ([^15^](http://publications.europa.eu/resource/cellar/9196261b-ae18-4734-97f0-b88238b2cdd2.0018.03/DOC_1#src.E0015)) Nome do nutriente que excede o perfil nutricional.
 
-> ([^16^](http://publications.europa.eu/resource/cellar/b684f521-ac6f-4519-b443-c2bea8191a27.0018.03/DOC_1#src.E0016)) JO L 404 de 30.12.2006, p. 26.
+> ([^16^](http://publications.europa.eu/resource/cellar/9196261b-ae18-4734-97f0-b88238b2cdd2.0018.03/DOC_1#src.E0016)) JO L 404 de 30.12.2006, p. 26.
