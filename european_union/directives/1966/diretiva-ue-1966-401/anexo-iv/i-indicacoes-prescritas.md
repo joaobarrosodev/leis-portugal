@@ -24,7 +24,7 @@ a) Para as sementes de base e as sementes certificadas:
 
 10. Para as sementes certificadas da segunda reprodução e das reproduções seguintes a partir de sementes de base: número de gerações a partir das sementes de base.
 
-11. Para las sementes de variedades de gramineas que não tenham sido submetidas a um exame do valor cultural e de utilização em conformidade com o nº 2, alínea a), do artigo 4º da Directiva 70/457/CEE do Conselho de 1970, relativa ao catálogo comum das variedades das espécies de plantas agrícolas ([^4^](http://publications.europa.eu/resource/cellar/29bb844a-dc81-440e-948e-d0fdafc58710.0018.03/DOC_1#E0004)): «hão (SIC! são) destinadas a ser utilizadas como plantas forrageiras».
+11. Para las sementes de variedades de gramineas que não tenham sido submetidas a um exame do valor cultural e de utilização em conformidade com o nº 2, alínea a), do artigo 4º da Directiva 70/457/CEE do Conselho de 1970, relativa ao catálogo comum das variedades das espécies de plantas agrícolas ([^4^](http://publications.europa.eu/resource/cellar/a5b36c11-b47c-458f-8dc0-2ebe0cfc90d6.0018.03/DOC_1#E0005)): «são destinadas a ser utilizadas como plantas forrageiras».
 
 12. Nos casos em que pelo menos a germinação tenha sido reanalisada, as palavras «reanalisada … (mês e ano)» e o serviço responsável por esta reanálise poderão ser mencionados. Essas indicações poderão ser dadas através duma vinheta adesiva oficial aposta sobre o rótulo oficial.
 
@@ -38,9 +38,9 @@ b) Para as sementes comerciais:
 
 4. Nº de referência do lote.
 
-4 A. Mês e ano de empacotamento expressos pela indicação: «empacotamento …» (mês e ano)
+4A. Mês e ano de empacotamento expressos pela indicação: «empacotamento …» (mês e ano)
 
-5. Espécie ([^5^](http://publications.europa.eu/resource/cellar/29bb844a-dc81-440e-948e-d0fdafc58710.0018.03/DOC_1#E0005))[**►M22**](http://publications.europa.eu/resource/celex/31988L0380) indicada pelo menos pela sua designação botânica, que pode ser dada em forma abreviada e sem indicação dos nomes dos autores, em carateres latinos**◄**
+5. Espécie ([^5^](http://publications.europa.eu/resource/cellar/a5b36c11-b47c-458f-8dc0-2ebe0cfc90d6.0018.03/DOC_1#E0006))[**►M22**](http://publications.europa.eu/resource/celex/31988L0380) indicada pelo menos pela sua designação botânica, que pode ser dada em forma abreviada e sem indicação dos nomes dos autores, em carateres latinos**◄**
 
 6. Região de produção.
 
@@ -60,7 +60,7 @@ c) Para as misturas de sementes:
 
 3A. Mês e ano do empacotamento expressos pela indicação: «empacotado e fechado …» (mês e ano).
 
-4. Proporção em peso dos diferentes componentes indicados consoante as espécies e, se for caso disso, as variedades e em [**►M22**](http://publications.europa.eu/resource/celex/31988L0380) ambos os casos pelo menos em caracteres latinos**◄**: a menção da denominação da mistura será suficiente se a proporção em peso for indicada por escrito para conhecimento do comprador e se for oficialmente depositada.
+4. Proporção em peso dos diferentes componentes indicados consoante as espécies e, se for caso disso, as variedades [**►M22**](http://publications.europa.eu/resource/celex/31988L0380) e em ambos os casos pelo menos em caracteres latinos**◄**: a menção da denominação da mistura será suficiente se a proporção em peso for indicada por escrito para conhecimento do comprador e se for oficialmente depositada.
 
 5. Peso líquido ou bruto declarado ou número declarado de sementes puras.
 

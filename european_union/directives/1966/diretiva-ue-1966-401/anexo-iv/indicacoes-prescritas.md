@@ -4,7 +4,7 @@ a) Para as sementes certificadas:
 
 1. «Pequena embalagem [**►M27**](http://publications.europa.eu/resource/celex/31996L0072) CE**◄** B»
 
-2. Nome e enereço (SIC! endereço) do fornecedor responsável pela maracação ou a sua maraca de identificação.
+2. Nome e endereço do fornecedor responsável pela maracação ou a sua maraca de identificação.
 
 3. Nº de ordem atribuído oficialmente.
 
@@ -22,13 +22,13 @@ a) Para as sementes certificadas:
 
 10. No caso de indicação do peso e da utilização de pesticidas granulados, de substâncias de revestimento ou de outros aditivos sólidos, a indicação da natureza do aditivo, bem como a relação aproximada entre o peso de semetes puras e o peso total.
 
-11. Para as sementes de variedades de gramíneas que não tenham sido submetidas a um exame do valor cultural e de utilização, em conformidade com o nº 2, alínea a) do artigo 4º da Directiva 70/457/CEE do Conselho, de 29 de Setembro de 1970, relativa ao catálogo comum das variedades das espécies de plantas agrícolas: “hão (SIC! são) destinadas a ser utilizadas como plantas forrageiras:
+11. Para as sementes de variedades de gramíneas que não tenham sido submetidas a um exame do valor cultural e de utilização, em conformidade com o nº 2, alínea a) do artigo 4º da Directiva 70/457/CEE do Conselho, de 29 de Setembro de 1970, relativa ao catálogo comum das variedades das espécies de plantas agrícolas: «são destinadas a ser utilizadas como plantas forrageiras»;
 
 b) Para as sementes comerciais:
 
 1. «Pequena embalagem [**►M27**](http://publications.europa.eu/resource/celex/31996L0072) CE**◄** B».
 
-2. Nome e enereço (SIC! endereço) do fornecedor responsável pela marcação ou a sua marca de identificação.
+2. Nome e endereço do fornecedor responsável pela marcação ou a sua marca de identificação.
 
 3. Nº de ordem atribuído oficialmente.
 
@@ -36,7 +36,7 @@ b) Para as sementes comerciais:
 
 5. Nº de referência, caso o número de ordem oficial não permita identificar o lote controlado.
 
-6. Espécie ([^6^](http://publications.europa.eu/resource/cellar/29bb844a-dc81-440e-948e-d0fdafc58710.0018.03/DOC_1#E0006))[**►M22**](http://publications.europa.eu/resource/celex/31988L0380) indicada pelo menos em caracteres latinos**◄**
+6. Espécie ([^6^](http://publications.europa.eu/resource/cellar/a5b36c11-b47c-458f-8dc0-2ebe0cfc90d6.0018.03/DOC_1#E0007))[**►M22**](http://publications.europa.eu/resource/celex/31988L0380) indicada pelo menos em caracteres latinos**◄**
 
 7. «Sementes comerciais»
 
@@ -66,4 +66,4 @@ c) Para as misturas de sementes:
 
 10. No caso de indicação do peso e da utilização do peso e da utilização de pesticidas granulados, de substâncias de revestimento ou de outros aditivos sólidos, a indicação da natureza do aditivo bem como a relação aproximada entre o peso de semenates puras e o peso total.
 
-11. Proporção em peso dos diferentes componentes indicados consoante as espécies e, se for caso disso, consoante as variedades em [**►M22**](http://publications.europa.eu/resource/celex/31988L0380) ambos os casos pelo- menos em caracteres latinos**◄**; apenas uma parte destas menções desde que os Estados-membros as tenham tornado obrigatórias para as pequenas embalagens produzidas no seu território, bem como a menção da denominação da mistura, serão suficiente se a proporção em peso puder ser comunicada ao comprador a pedido deste e se for depositada oficialmente.
+11. Proporção em peso dos diferentes componentes indicados consoante as espécies e, se for caso disso, consoante as variedades [**►M22**](http://publications.europa.eu/resource/celex/31988L0380) em ambos os casos pelo- menos em caracteres latinos**◄**; apenas uma parte destas menções desde que os Estados-membros as tenham tornado obrigatórias para as pequenas embalagens produzidas no seu território, bem como a menção da denominação da mistura, serão suficiente se a proporção em peso puder ser comunicada ao comprador a pedido deste e se for depositada oficialmente.
