@@ -6,6 +6,8 @@
 
 [Artigo 1.º — Organização](artigo-0001.md)
 
+[Anexo I — (a que se refere o n.º 5 do artigo 8.º)](anexo-i/anexo.md)
+
 [Artigo 2.º — Colaboração com outras entidades](anexo-i/artigo-0002.md)
 
 [Artigo 3.º — Formação e investigação](anexo-i/artigo-0003.md)
@@ -13,6 +15,8 @@
 ### Capítulo II — Exames de avaliação médico-desportiva
 
 [Artigo 4.º — Obrigatoriedade dos exames de avaliação médico-desportiva](anexo-i/artigo-0004.md)
+
+[Anexo II — (a que se refere o n.º 6 do artigo 8.º)](anexo-ii/anexo.md)
 
 [Artigo 5.º — Exames de avaliação médico-desportiva relativos a praticantes desportivos](anexo-ii/artigo-0005.md)
 
@@ -33,3 +37,5 @@
 [Artigo 12.º — Regime transitório e entrada em vigor](anexo-ii/artigo-0012.md)
 
 [Artigo 13.º — Revogação](anexo-ii/artigo-0013.md)
+
+[Assinatura](anexo-ii/assinatura.md)
