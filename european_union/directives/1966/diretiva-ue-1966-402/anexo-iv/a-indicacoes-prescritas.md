@@ -40,7 +40,7 @@ a) Relativamente às sementes de base e às sementes certificadas:
 
 b) Relativamente às misturas de sementes:
 
-1. «Mistura» (espécies) [▼M20](http://publications.europa.eu/resource/celex/31988L0380) ou variedades [▼B](http://publications.europa.eu/resource/celex/31966L0402)
+1. «Mistura» (espécies) [**►M20**](http://publications.europa.eu/resource/celex/31988L0380) ou variedades**◄**
 
 2. Serviço que procedeu ao fecho e Estado-membro
 
