@@ -13,3 +13,5 @@ c) O parecer previsto no n.º 3 do artigo 11.º é emitido em simultâneo com o 
 d) A delimitação da REN, elaborada em simultâneo com o plano especial, é efectuada para a área de intervenção do plano e determina a revogação e consequente actualização da carta municipal da REN.
 
 3 - À delimitação da REN aplica-se o disposto nos n.os 5 a 15 do artigo 11.º e no artigo 12.º, sendo a sua publicação, nos termos do artigo 12.º, assegurada pela entidade responsável pela elaboração do plano.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 239/2012 - Diário da República n.º 212/2012, Série I de 2012-11-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-2012-191514), em vigor a partir de 2012-12-01

@@ -4,10 +4,12 @@
 
 2 - Sempre que se verifique a situação mencionada no número anterior:
 
-a) A conferência de serviços prevista do n.º 1 do artigo 11.º é realizada no âmbito da comissão de acompanhamento ou pela conferência de serviços, nos termos previstos nos artigos 75.º-A e 75.º-C do Decreto-Lei n.º 380/99, de 22 de Setembro, na redacção que lhe foi dada pelo Decreto-Lei n.º 316/2007, de 19 de Setembro;
+a) A conferência de serviços prevista do n.º 1 do artigo 11.º é realizada no âmbito da comissão de acompanhamento ou pela conferência de serviços, nos termos previstos nos artigos 75.º-A e 75.º-C do Decreto-Lei n.º 380/99, de 22 de Setembro, na redação que lhe foi dada pelo Decreto-Lei n.º 316/2007, de 19 de Setembro;
 
-b) O parecer previsto no n.º 3 do artigo 11.º é emitido em simultâneo com o parecer da comissão de acompanhamento do plano ou com a acta da conferência de serviços, previsto nos artigos 75.º-A e 75.º-C do Decreto-Lei n.º 380/99, de 22 de Setembro, na redacção que lhe foi dada pelo Decreto-Lei n.º 316/2007, de 19 de Setembro;
+b) O parecer previsto no n.º 3 do artigo 11.º é emitido em simultâneo com o parecer da comissão de acompanhamento do plano ou com a ata da conferência de serviços, previsto nos artigos 75.º-A e 75.º-C do Decreto-Lei n.º 380/99, de 22 de Setembro, na redação que lhe foi dada pelo Decreto-Lei n.º 316/2007, de 19 de Setembro;
 
-c) A delimitação da REN elaborada em simultâneo com o plano municipal de ordenamento do território determina a revogação e consequente actualização da carta municipal da REN.
+c) A delimitação da REN elaborada em simultâneo com o plano municipal de ordenamento do território determina a revogação e consequente atualização da carta municipal da REN.
 
-3 - À delimitação da REN aplicam-se o disposto nos n.os 5 a 15 do artigo 11.º e no artigo 12.º
+3 - O disposto nos n.os 5 a 13 do artigo 11.º e no artigo 12.º aplica-se às situações de delimitação da REN que ocorram em simultâneo com a elaboração, alteração ou revisão de plano municipal de ordenamento do território.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 239/2012 - Diário da República n.º 212/2012, Série I de 2012-11-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-2012-191514), em vigor a partir de 2012-12-01

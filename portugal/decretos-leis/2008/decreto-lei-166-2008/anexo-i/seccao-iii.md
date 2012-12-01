@@ -2,11 +2,11 @@
 
 a) Zonas adjacentes
 
-1 - As zonas adjacentes são áreas contíguas à margem que como tal seja classificada por um acto regulamentar, por se encontrar ameaçada pelo mar ou pelas cheias.
+1 - As zonas adjacentes são as áreas contíguas à margem que como tal estejam classificadas por um ato regulamentar.
 
-2 - A delimitação das zonas adjacentes é feita desde o limite da margem até uma linha convencional, definida caso a caso no diploma de classificação, que corresponde à linha alcançada pela maior cheia, com período de retorno de 100 anos, ou à maior cheia conhecida, no caso de não ser possível identificar a anterior.
+2 - (Revogado.)
 
-3 - Em zonas adjacentes podem ser realizados os usos e acções que não coloquem em causa, cumulativamente, as seguintes funções:
+3 - Em zonas adjacentes podem ser realizados os usos e ações que não coloquem em causa, cumulativamente, as seguintes funções:
 
 i) Prevenção e redução do risco, garantindo a segurança de pessoas e bens;
 
@@ -16,17 +16,17 @@ iii) Regulação do ciclo hidrológico pela ocorrência dos movimentos de transb
 
 iv) Estabilidade topográfica e geomorfológica dos terrenos em causa;
 
-v) Manutenção dos processos de dinâmica costeira;
+v) (Revogada.)
 
-vi) Manutenção do equilíbrio do sistema litoral.
+vi) (Revogada.)
 
-b) Zonas ameaçadas pelo mar não classificadas como zonas adjacentes nos termos da Lei da Titularidade dos Recursos Hídricos
+b) Zonas ameaçadas pelo mar
 
-1 - As zonas ameaçadas pelo mar são áreas contíguas à margem das águas do mar que, em função das suas características fisiográficas e morfológicas, evidenciam elevada susceptibilidade à ocorrência de inundações por galgamento oceânico.
+1 - As zonas ameaçadas pelo mar são áreas contíguas à margem das águas do mar que, em função das suas características fisiográficas e morfológicas, evidenciam elevada suscetibilidade à ocorrência de inundações por galgamento oceânico.
 
-2 - A delimitação das zonas ameaçadas pelo mar deve incluir as áreas susceptíveis de serem inundadas por galgamento oceânico e contemplar todos os locais com indícios e ou registos de galgamentos durante episódios de temporal.
+2 - A delimitação das zonas ameaçadas pelo mar deve incluir as áreas suscetíveis de serem inundadas por galgamento oceânico e contemplar todos os locais com indícios e ou registos de galgamentos durante episódios de temporal.
 
-3 - Em zonas ameaçadas pelo mar podem ser realizados os usos e acções que não coloquem em causa, cumulativamente, as seguintes funções:
+3 - Em zonas ameaçadas pelo mar podem ser realizados os usos e ações que não coloquem em causa, cumulativamente, as seguintes funções:
 
 i) Manutenção dos processos de dinâmica costeira;
 
@@ -34,13 +34,13 @@ ii) Prevenção e redução do risco, garantindo a segurança de pessoas e bens;
 
 iii) Manutenção do equilíbrio do sistema litoral.
 
-c) Zonas ameaçadas pelas cheias não classificadas como zonas adjacentes nos termos da Lei da Titularidade dos Recursos Hídricos
+c) Zonas ameaçadas pelas cheias
 
-1 - As zonas ameaçadas pelas cheias compreendem a área contígua à margem de um curso de água que se estende até à linha alcançada pela cheia com período de retorno de 100 anos ou pela maior cheia conhecida, no caso de não existirem dados que permitam identificar a cheia centenária.
+1 - Consideram-se «zonas ameaçadas pelas cheias» ou «zonas inundáveis» as áreas suscetíveis de inundação por transbordo de água do leito dos cursos de água devido à ocorrência de caudais elevados.
 
-2 - A delimitação das zonas ameaçadas pelas cheias deve incluir as áreas susceptíveis de inundação causadas por transbordo da água do leito de rios e cursos de água devido à ocorrência de caudais elevados, efectuada através de modelação hidrológica e hidráulica que permita o cálculo das áreas inundáveis com período de retorno de pelo menos 100 anos, da observação de marcas ou registos de eventos históricos e de dados cartográficos e de critérios geomorfológicos, pedológicos e topográficos.
+2 - A delimitação das zonas ameaçadas pelas cheias é efetuada através de modelação hidrológica e hidráulica que permita o cálculo das áreas inundáveis com período de retorno de 100 anos da observação de marcas ou registos de eventos históricos e de dados cartográficos e de critérios geomorfológicos, pedológicos e topográficos.
 
-3 - Em zonas ameaçadas pelas cheias podem ser realizados os usos e acções que não coloquem em causa, cumulativamente, as seguintes funções:
+3 - Em zonas ameaçadas pelas cheias podem ser realizados os usos e ações que não coloquem em causa, cumulativamente, as seguintes funções:
 
 i) Prevenção e redução do risco, garantindo a segurança de pessoas e bens;
 
@@ -52,13 +52,15 @@ iv) Estabilidade topográfica e geomorfológica dos terrenos em causa;
 
 v) Manutenção da fertilidade e capacidade produtiva dos solos inundáveis.
 
+4 - Na delimitação das zonas ameaçadas pelas cheias podem ser considerados períodos de retorno mais baixos.
+
 d) Áreas de elevado risco de erosão hídrica do solo
 
-1 - As áreas de elevado risco de erosão hídrica do solo são as áreas que, devido às suas características de solo e de declive, estão sujeitas à perda excessiva de solo por acção do escoamento superficial.
+1 - As áreas de elevado risco de erosão hídrica do solo são as áreas que, devido às suas características de solo e de declive, estão sujeitas à perda excessiva de solo por ação do escoamento superficial.
 
-2 - A delimitação das áreas de elevado risco de erosão hídrica do solo deve considerar de forma integrada o declive e a erodibilidade média dos solos resultante da sua textura, estrutura e composição.
+2 - A delimitação das áreas de elevado risco de erosão hídrica do solo deve considerar, de forma ponderada para a bacia hidrográfica, a erosividade da precipitação, a erodibilidade média dos solos, a topografia, o uso do solo e a ocupação humana.
 
-3 - Em áreas de elevado risco de erosão hídrica do solo podem ser realizados os usos e as acções que não coloquem em causa, cumulativamente, as seguintes funções:
+3 - Em áreas de elevado risco de erosão hídrica do solo podem ser realizados os usos e as ações que não coloquem em causa, cumulativamente, as seguintes funções:
 
 i) Conservação do recurso solo;
 
@@ -74,10 +76,12 @@ e) Áreas de instabilidade de vertentes
 
 2 - Na delimitação de áreas de instabilidade de vertentes devem considerar-se as suas características geológicas, geomorfológicas e climáticas.
 
-3 - Em áreas de instabilidade de vertentes podem ser realizados os usos e acções que não coloquem em causa, cumulativamente, as seguintes funções:
+3 - Em áreas de instabilidade de vertentes podem ser realizados os usos e ações que não coloquem em causa, cumulativamente, as seguintes funções:
 
 i) Estabilidade dos sistemas biofísicos;
 
 ii) Salvaguarda face a fenómenos de instabilidade e de risco de ocorrência de movimentos de massa em vertentes e de perda de solo;
 
-iii) Prevenção da segurança de pessoas e bens.
+iii) Prevenção e redução do risco, garantindo a segurança de pessoas e bens.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 239/2012 - Diário da República n.º 212/2012, Série I de 2012-11-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-2012-191514), em vigor a partir de 2012-12-01

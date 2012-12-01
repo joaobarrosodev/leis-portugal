@@ -4,7 +4,7 @@
 
 2 - Compete à Comissão Nacional da REN:
 
-a) Elaborar e actualizar as orientações estratégicas de âmbito nacional;
+a) Elaborar e atualizar as orientações estratégicas de âmbito nacional;
 
 b) Acompanhar a elaboração das orientações estratégicas de âmbito regional;
 
@@ -20,8 +20,8 @@ g) Monitorizar a aplicação das orientações estratégicas a nível municipal;
 
 h) Gerir a informação disponível sobre a REN, disponibilizando-a, designadamente, no seu sítio da Internet;
 
-i) Promover acções de sensibilização das populações quanto ao interesse e aos objectivos da REN.
+i) Promover ações de sensibilização das populações quanto ao interesse e aos objetivos da REN.
 
-3 - A Comissão Nacional da REN elabora, de dois anos em dois anos, um relatório de avaliação da REN.
+3 - A Comissão Nacional da REN elabora, de dois em dois anos, um relatório de avaliação da REN.
 
-4 - As competências referidas nas alíneas g), h) e i) do n.º 2 podem ser objecto de delegação no secretariado técnico da REN.
+4 - As competências referidas nas alíneas g), h) e i) do n.º 2 podem ser objeto de delegação no secretariado técnico da REN.

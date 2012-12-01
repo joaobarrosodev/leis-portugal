@@ -1,25 +1,27 @@
-###### Artigo 37.º — Contra-ordenações
+###### Artigo 37.º — Contraordenações
 
-1 - Constitui contra-ordenação ambiental leve:
+1 - Constitui contraordenação ambiental leve:
 
-a) A realização de usos ou acções sem que tenha sido apresentada a respectiva comunicação prévia, quando a mesma seja exigível nos termos dos artigos 20.º e 22.º;
+a) A realização de usos ou ações sem que tenha sido apresentada a respetiva comunicação prévia, quando a mesma seja exigível nos termos dos artigos 20.º e 22.º;
 
-b) A realização de usos ou acções em desrespeito da autorização emitida nos termos do artigo 23.º, nomeadamente dos termos e condições que determinaram a sua emissão ou que foram nela estabelecidos.
+b) (Revogada.)
 
-2 - Constitui contra-ordenação ambiental grave a realização de usos ou acções sem a emissão da respectiva autorização, quando a mesma seja exigível nos termos dos artigos 20.º e 23.º
+2 - (Revogado.)
 
-3 - Constitui contra-ordenação ambiental muito grave:
+3 - Constitui contraordenação ambiental muito grave:
 
-a) A realização de usos ou acções interditos nos termos do artigo 20.º;
+a) A realização de usos ou ações interditos nos termos do artigo 20.º;
 
 b) O incumprimento ou cumprimento deficiente dos condicionamentos e medidas de minimização estabelecidos, nos termos do n.º 2 do artigo 21.º
 
-4 - A tentativa é punível nas contra-ordenações mencionadas nos n.os 2 e 3, sendo os limites mínimos e máximos da respectiva coima reduzidos a metade.
+4 - A tentativa é punível nas contraordenações mencionadas nos n.os 2 e 3, sendo os limites mínimos e máximos da respetiva coima reduzidos a metade.
 
 5 - A negligência é sempre punível.
 
-6 - Pela prática das contra-ordenações previstas nos n.os 2 e 3 podem ser aplicadas ao infractor as sanções acessórias previstas no n.º 1 do artigo 30.º da Lei n.º 50/2006, de 29 de Agosto.
+6 - Pela prática das contraordenações previstas nos n.os 2 e 3 podem ser aplicadas ao infrator as sanções acessórias previstas no n.º 1 do artigo 30.º da Lei n.º 50/2006, de 29 de Agosto.
 
-7 - Pode ser objecto de publicidade, nos termos do disposto no artigo 38.º da Lei n.º 50/2006, de 29 de Agosto, a condenação pela prática das infracções previstas nos n.os 2 e 3, quando a medida concreta da coima aplicada ultrapasse metade do montante máximo da coima abstractamente aplicável.
+7 - Pode ser objeto de publicidade, nos termos do disposto no artigo 38.º da Lei n.º 50/2006, de 29 de Agosto, a condenação pela prática das infrações previstas nos n.os 2 e 3, quando a medida concreta da coima aplicada ultrapasse metade do montante máximo da coima abstratamente aplicável.
 
 8 - A autoridade administrativa pode ainda, sempre que necessário, determinar a apreensão provisória de bens e documentos, nos termos previstos no artigo 42.º da Lei n.º 50/2006, de 29 de Agosto.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 239/2012 - Diário da República n.º 212/2012, Série I de 2012-11-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-2012-191514), em vigor a partir de 2012-12-01

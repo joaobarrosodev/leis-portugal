@@ -1,6 +1,6 @@
 ###### Artigo 20.º — Regime
 
-1 - Nas áreas incluídas na REN são interditos ou usos e as acções de iniciativa pública ou privada que se traduzam em:
+1 - Nas áreas incluídas na REN são interditos os usos e as ações de iniciativa pública ou privada que se traduzam em:
 
 a) Operações de loteamento;
 
@@ -10,13 +10,13 @@ c) Vias de comunicação;
 
 d) Escavações e aterros;
 
-e) Destruição do revestimento vegetal, não incluindo as acções necessárias ao normal e regular desenvolvimento das operações culturais de aproveitamento agrícola do solo e das operações correntes de condução e exploração dos espaços florestais.
+e) Destruição do revestimento vegetal, não incluindo as ações necessárias ao normal e regular desenvolvimento das operações culturais de aproveitamento agrícola do solo e das operações correntes de condução e exploração dos espaços florestais.
 
-2 - Exceptuam-se do disposto no número anterior os usos e as acções que sejam compatíveis com os objectivos de protecção ecológica e ambiental e de prevenção e redução de riscos naturais de áreas integradas em REN.
+2 - Excetuam-se do disposto no número anterior os usos e as ações que sejam compatíveis com os objetivos de proteção ecológica e ambiental e de prevenção e redução de riscos naturais de áreas integradas em REN.
 
-3 - Consideram-se compatíveis com os objectivos mencionados no número anterior os usos e acções que, cumulativamente:
+3 - Consideram-se compatíveis com os objetivos mencionados no número anterior os usos e ações que, cumulativamente:
 
-a) Não coloquem em causa as funções das respectivas áreas, nos termos do anexo i; e
+a) Não coloquem em causa as funções das respetivas áreas, nos termos do anexo i; e
 
 b) Constem do anexo ii do presente decreto-lei, que dele faz parte integrante, nos termos dos artigos seguintes, como:
 
@@ -24,6 +24,8 @@ i) Isentos de qualquer tipo de procedimento; ou
 
 ii) Sujeitos à realização de uma mera comunicação prévia; ou
 
-iii) Sujeitos à obtenção de autorização.
+iii) (Revogada.)
 
-4 - Compete aos membros do Governo responsáveis pelas áreas do ambiente, do ordenamento do território, da agricultura, do desenvolvimento rural, das pescas, da economia, das obras públicas e transportes aprovar, por portaria, as condições a observar para a viabilização dos usos e acções referidos nos n.os 2 e 3.
+4 - Compete aos membros do Governo responsáveis pelas áreas do ambiente, do ordenamento do território, da agricultura, do desenvolvimento rural, das pescas, da economia, das obras públicas e dos transportes aprovar, por portaria, as condições a observar para a viabilização dos usos e ações referidos nos n.os 2 e 3.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 239/2012 - Diário da República n.º 212/2012, Série I de 2012-11-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-2012-191514), em vigor a partir de 2012-12-01

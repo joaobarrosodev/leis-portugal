@@ -6,4 +6,4 @@
 
 3 - A Comissão Nacional da REN elabora o seu regimento interno e submete-o a homologação do membro do Governo responsável pelas áreas do ambiente e do ordenamento do território.
 
-4 - A Direcção-Geral do Ordenamento do Território e Desenvolvimento Urbano presta o apoio logístico, administrativo e, quando necessário, técnico ao funcionamento da Comissão Nacional da REN.
+4 - A Direção-Geral do Território presta o apoio logístico, administrativo e, quando necessário, técnico ao funcionamento da Comissão Nacional da REN.

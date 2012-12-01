@@ -23,3 +23,5 @@ b) Junto da câmara municipal, pelo interessado que demonstre a titularidade de 
 9 - O ónus de inalienabilidade está sujeito a registo e cessa ocorrendo a morte ou invalidez permanente e absoluta do proprietário ou quando decorrido o prazo de 15 anos referido no número anterior.
 
 10 - No caso de a autorização ser solicitada nos termos do artigo 13.º-A do Decreto-Lei n.º 555/99, de 16 de Dezembro, na redacção dada pela Lei n.º 60/2007, de 4 de Setembro, aplica-se o prazo previsto nesse diploma.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 239/2012 - Diário da República n.º 212/2012, Série I de 2012-11-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-2012-191514), em vigor a partir de 2012-12-01

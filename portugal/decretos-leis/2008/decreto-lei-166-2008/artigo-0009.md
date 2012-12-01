@@ -2,9 +2,9 @@
 
 1 - A delimitação a nível municipal das áreas integradas na REN é obrigatória.
 
-2 - Na elaboração da proposta de delimitação da REN deve ser ponderada a necessidade de exclusão de áreas com edificações legalmente licenciadas ou autorizadas, bem como das destinadas à satisfação das carências existentes em termos de habitação, actividades económicas, equipamentos e infra-estruturas.
+2 - Na elaboração da proposta de delimitação da REN deve ser ponderada a necessidade de exclusão de áreas com edificações legalmente licenciadas ou autorizadas, bem como das destinadas à satisfação das carências existentes em termos de habitação, atividades económicas, equipamentos e infraestruturas.
 
-3 - As cartas de delimitação da REN a nível municipal são elaboradas à escala de 1:25 000 ou superior, acompanhadas da respectiva memória descritiva, e delas devem constar:
+3 - As cartas de delimitação da REN a nível municipal são elaboradas à escala de 1:25 000 ou superior, acompanhadas da respetiva memória descritiva, e delas devem constar:
 
 a) A delimitação das áreas incluídas na REN, indicando as suas diferentes tipologias de acordo com o artigo 4.º;
 
