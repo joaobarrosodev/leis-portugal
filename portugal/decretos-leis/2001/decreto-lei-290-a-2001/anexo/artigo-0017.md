@@ -5,3 +5,5 @@ Sem prejuízo do disposto nos artigos 66.º e 67.º do Decreto-Lei n.º 252/2000
 a) Director de direcção central e coordenador do gabinete de inspecção, de entre especialistas superiores posicionados, no mínimo, no nível 3;
 
 b) Chefe de departamento, coordenador de gabinete e subdirector regional, de entre especialistas superiores posicionados, no mínimo, no nível 4.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 240/2012 - Diário da República n.º 214/2012, Série I de 2012-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/240-2012-191526), em vigor a partir de 2012-12-01
