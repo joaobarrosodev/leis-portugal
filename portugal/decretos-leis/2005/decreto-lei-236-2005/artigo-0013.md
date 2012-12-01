@@ -4,4 +4,6 @@
 
 2 - Os motores a colocar no mercado, instalados ou não em máquinas móveis não rodoviárias, devem cumprir o disposto no número anterior de acordo com o estabelecido nos artigos 14.º a 18.º
 
-3 - Os motores de ignição por compressão destinados a uma utilização diferente da propulsão de locomotivas ferroviárias, automotoras ferroviárias e embarcações de navegação interior podem ser colocados no mercado ao abrigo de um regime flexível de acordo com o procedimento descrito no anexo XII ao presente decreto-lei desde que satisfaçam os requisitos exigíveis previstos no artigo 7.º
+3 - Os motores de ignição por compressão destinados a uma utilização diferente da propulsão de automotoras ferroviárias e embarcações de navegação interior podem ser colocados no mercado ao abrigo do regime flexível de acordo com o procedimento descrito no anexo xii do presente decreto-lei desde que satisfaçam os requisitos exigíveis previstos no artigo 7.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 258/2012 - Diário da República n.º 232/2012, Série I de 2012-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/258-2012-190627), em vigor a partir de 2012-12-01

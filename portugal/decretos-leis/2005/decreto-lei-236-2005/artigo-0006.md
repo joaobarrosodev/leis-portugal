@@ -30,10 +30,12 @@ c) Enviar à DGE, no prazo de 45 dias após o fim de cada ano civil e em cada da
 
 7 - O fabricante de motores que tenha beneficiado da autorização de colocação no mercado de motores ao abrigo do regime flexível nos termos do n.º 5 do artigo 5.º deve apor em cada um desses motores uma etiqueta com o seguinte texto: «motor a colocar no mercado ao abrigo do regime flexível», de acordo com o n.º 2.2 do anexo XII ao presente decreto-lei.
 
-8 - O fabricante de motores que forneça um motor de substituição nos termos do n.º 4 do artigo 19.º deve apor nesse motor ou inserir no manual do utilizador a seguinte menção: «motor de substituição».
+8 - O fabricante de motores que forneça um motor de substituição nos termos dos n.os 4 a 6 do artigo 19.º deve apor nesse motor uma etiqueta com a menção 'motor de substituição' e o número de referência único da derrogação associada.
 
 9 - Para beneficiar da colocação no mercado de motores ao abrigo do regime flexível deve o fabricante de equipamentos de origem:
 
 a) Solicitar à autoridade de homologação a autorização para a utilização desse regime, indicando as razões que motivam o pedido;
 
 b) Cumprir as disposições previstas no n.º 1 do anexo XII ao presente decreto-lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 258/2012 - Diário da República n.º 232/2012, Série I de 2012-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/258-2012-190627), em vigor a partir de 2012-12-01
