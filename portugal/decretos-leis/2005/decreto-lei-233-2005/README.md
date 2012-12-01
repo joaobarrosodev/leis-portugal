@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-08-09 | Decreto-Lei n.º 176/2009 |
 | 2010-01-01 | Decreto-Lei n.º 303/2009 |
 | 2011-01-01 | Decreto-Lei n.º 136/2010 |
+| 2012-12-01 | Decreto-Lei n.º 244/2012 |

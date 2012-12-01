@@ -18,11 +18,13 @@
 
 [Artigo 6.º — Superintendência](artigo-0006.md)
 
+[Artigo 6.º-A — Tutela setorial e financeira](artigo-0006-a.md)
+
 [Artigo 7.º — Capacidade](artigo-0007.md)
 
-[Artigo 8.º — Órgãos sociais](artigo-0008.md)
+[Artigo 8.º — Órgãos](artigo-0008.md)
 
-[Artigo 9.º — Organização](artigo-0009.md)
+[Artigo 9.º — Organização interna](artigo-0009.md)
 
 ### Capítulo III — Regime financeiro
 
@@ -31,6 +33,8 @@
 [Artigo 11.º — Controlo financeiro](artigo-0011.md)
 
 [Artigo 12.º — Financiamento](artigo-0012.md)
+
+[Artigo 12.º-A — Modelo de acompanhamento](artigo-0012-a.md)
 
 [Artigo 13.º — Aquisição de bens e serviços](artigo-0013.md)
 
@@ -72,9 +76,11 @@
 
 [Artigo 4.º — Capital estatutário](anexo-ii/artigo-0004.md)
 
-[Capítulo II — Órgãos sociais](anexo-ii/capitulo-ii.md)
+[Capítulo II — Órgãos](anexo-ii/capitulo-ii.md)
 
 #### Secção I — Conselho de administração
+
+[Artigo 5.º — Órgãos](anexo-ii/artigo-0005.md)
 
 [Artigo 6.º — Composição e mandato](anexo-ii/artigo-0006.md)
 
@@ -100,9 +106,11 @@
 
 [Artigo 16.º — Competências](anexo-ii/artigo-0016.md)
 
-#### Secção III — Auditor interno
+#### Secção III — Serviço de auditoria interna
 
-[Artigo 17.º — Auditor interno](anexo-ii/artigo-0017.md)
+[Artigo 17.º — Serviço de auditoria interna](anexo-ii/artigo-0017.md)
+
+[Artigo 17.º-A — Sistema de controlo interno e de comunicação de irregularidades](anexo-ii/artigo-0017-a.md)
 
 #### Secção IV — Conselho consultivo
 

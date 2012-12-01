@@ -21,3 +21,5 @@ h) Autorizar a participação dos hospitais E. P. E. em sociedades anónimas que
 i) Autorizar, sem prejuízo do disposto na alínea anterior, para a prossecução dos pertinentes objectivos estratégicos, a participação dos hospitais E. P. E. no capital social de outras sociedades, nos termos do artigo 37.º do Decreto-Lei n.º 558/99, de 17 de Dezembro;
 
 j) Autorizar os demais actos que, nos termos da legislação aplicável, necessitem de aprovação tutelar.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 244/2012 - Diário da República n.º 217/2012, Série I de 2012-11-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/244-2012-191998), em vigor a partir de 2012-12-01
