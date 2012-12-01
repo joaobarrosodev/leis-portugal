@@ -16,7 +16,11 @@ f) (Revogada.)
 
 g) (Revogada.)
 
+h) Quando a entidade se encontrar em incumprimento quanto à obrigação do registo da prestação de contas, sem prejuízo das exceções previstas no n.º 3 do artigo 17.º, e não proceder ao referido registo durante o prazo fixado para o suprimento de deficiências.
+
 2 - Além dos casos previstos no número anterior, o registo só pode ser recusado se, por falta de elementos ou pela natureza do acto, não puder ser feito como provisório por dúvidas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 250/2012 - Diário da República n.º 227/2012, Série I de 2012-11-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/250-2012-191168), em vigor a partir de 2012-12-01
 
 > Alterado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 247-B/2008 - Diário da República n.º 251/2008, 1º Suplemento, Série I de 2008-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-b-2008-487360), em vigor a partir de 2008-12-31
 

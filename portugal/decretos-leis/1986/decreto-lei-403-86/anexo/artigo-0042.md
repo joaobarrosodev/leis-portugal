@@ -28,7 +28,11 @@ d) Parecer do órgão de fiscalização, quando exista.
 
 6 - Relativamente às representações permanentes em Portugal de sociedades com sede no estrangeiro, a acta de aprovação é substituída por declaração da entidade representada, de onde conste que os documentos referidos no n.º 1 lhe foram apresentados.
 
-7 - O acesso por meios electrónicos, nos termos legalmente previstos, à informação constante dos documentos referidos nos n.os 1 e 2, substitui, para todos os efeitos legais, os correspondentes documentos em suporte de papel.
+7 - O preenchimento dos modelos oficiais com a informação constante dos documentos referidos nos números anteriores permite a utilização dessa informação para fins de investigação científica ou de estatística, ainda que o registo não possa ser efetuado por falta de pagamento da taxa devida.
+
+8 - O acesso por meios electrónicos, nos termos legalmente previstos, à informação constante dos documentos referidos nos n.os 1 e 2, substitui, para todos os efeitos legais, os correspondentes documentos em suporte de papel.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 250/2012 - Diário da República n.º 227/2012, Série I de 2012-11-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/250-2012-191168), em vigor a partir de 2012-12-01
 
 > Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 318/2007 - Diário da República n.º 186/2007, Série I de 2007-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/318-2007-642051), em vigor a partir de 2007-09-27
 

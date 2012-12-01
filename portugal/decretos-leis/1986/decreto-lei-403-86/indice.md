@@ -54,7 +54,7 @@
 
 [Artigo 16.º — Remessa das relações mensais dos actos notariais e decisões judiciais](anexo/artigo-0016.md)
 
-[Artigo 17.º — Incumprimento da obrigação de registar](anexo/artigo-0017.md)
+[Artigo 17.º — Incumprimento da obrigação de registar dentro do prazo](anexo/artigo-0017.md)
 
 [Artigo 18.º — Caducidade](anexo/artigo-0018.md)
 
@@ -178,9 +178,9 @@
 
 [Artigo 64.º — Inscrições provisórias por natureza](anexo/artigo-0064.md)
 
-[Artigo 66.º — Unidade de inscrição](anexo/artigo-0066.md)
-
 [Artigo 65.º — Prazos especiais de vigência](anexo/artigo-0065.md)
+
+[Artigo 66.º — Unidade de inscrição](anexo/artigo-0066.md)
 
 [Artigo 67.º — Factos constituídos com outros sujeitos a registo](anexo/artigo-0067.md)
 

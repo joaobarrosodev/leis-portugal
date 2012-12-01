@@ -28,6 +28,10 @@ d) Quando o facto não estiver sujeito a registo.
 
 7 - A verificação das causas de rejeição previstas no n.º 2 pode efectuar-se até à realização do registo.
 
+8 - Sem prejuízo do disposto no n.º 8 do artigo 114.º, a verificação da causa de rejeição prevista na alínea b) do n.º 1 após a apresentação do pedido no diário dá lugar à recusa.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 250/2012 - Diário da República n.º 227/2012, Série I de 2012-11-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/250-2012-191168), em vigor a partir de 2012-12-01
+
 > Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 116/2008 - Diário da República n.º 128/2008, Série I de 2008-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2008-456492), em vigor a partir de 2008-07-21
 
 > Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 8/2007 - Diário da República n.º 12/2007, Série I de 2007-01-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2007-522813), em vigor a partir de 2007-01-18
