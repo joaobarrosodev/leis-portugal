@@ -4,7 +4,7 @@
 
 2. Os interessados podem apresentar pedidos para a inclusão de uma enzima alimentar na lista comunitária.
 
-O prazo para a apresentação desses pedidos é de vinte e quatro meses a contar da data de aplicação das medidas de execução a estabelecer nos termos do n.º 1 do artigo 9.º do Regulamento (CE) n.º 1331/2008.
+O prazo para a apresentação desses pedidos é de quarenta e dois meses a contar da data de aplicação das medidas de execução estabelecidas nos termos do n.º 1 do artigo 9.º do Regulamento (CE) n.º 1331/2008 que estabelece um procedimento comum de autorização aplicável a aditivos alimentares, enzimas alimentares e aromas alimentares.
 
 3. A Comissão deve criar um registo de todas as enzimas alimentares cuja inclusão na lista comunitária deve ser analisada, relativamente às quais tenha sido recebido um pedido, que respeite os critérios de validade a estabelecer nos termos do n.º 1 do artigo 9.º do Regulamento (CE) n.º 1331/2008, apresentado nos termos do n.º 2 do presente artigo (a seguir designado «Registo»). O Registo deve ser posto à disposição do público.
 

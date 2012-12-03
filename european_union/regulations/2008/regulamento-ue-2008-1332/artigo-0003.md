@@ -4,7 +4,7 @@
 
 2. São igualmente aplicáveis as seguintes definições:
 
-a) «Enzima alimentar», um produto obtido de vegetais, animais, microrganismos ou respectivos produtos, incluindo produtos obtidos por um processo de fermentação que utiliza microrganismos: i) Que contenha uma ou várias enzimas capazes de catalisar uma reacção bioquímica específica; e ii) Que seja adicionado a um género alimentício com o intuito de desempenhar uma função tecnológica em qualquer fase do fabrico, transformação, preparação, tratamento, embalagem, transporte ou armazenagem de géneros alimentícios.
+a) «Enzima alimentar», um produto obtido de vegetais, animais, microrganismos ou respectivos produtos, incluindo produtos obtidos por um processo de fermentação que utiliza microrganismos:
 
 i) Que contenha uma ou várias enzimas capazes de catalisar uma reacção bioquímica específica; e
 
