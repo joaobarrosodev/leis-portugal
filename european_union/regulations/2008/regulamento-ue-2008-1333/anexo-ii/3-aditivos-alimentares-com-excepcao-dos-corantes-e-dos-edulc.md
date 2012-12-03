@@ -6,10 +6,10 @@
 | E 200 | Ácido sórbico |
 | E 202 | Sorbato de potássio |
 | E 203 | Sorbato de cálcio |
-| E 210 | Ácido benzóico [(^1^)](http://publications.europa.eu/resource/cellar/cb172343-cac9-4276-a2ee-f5e24346afd5.0018.03/DOC_1#E0046) |
-| E 211 | Benzoato de sódio [(^1^)](http://publications.europa.eu/resource/cellar/cb172343-cac9-4276-a2ee-f5e24346afd5.0018.03/DOC_1#E0046) |
-| E 212 | Benzoato de potássio [(^1^)](http://publications.europa.eu/resource/cellar/cb172343-cac9-4276-a2ee-f5e24346afd5.0018.03/DOC_1#E0046) |
-| E 213 | Benzoato de cálcio [(^1^)](http://publications.europa.eu/resource/cellar/cb172343-cac9-4276-a2ee-f5e24346afd5.0018.03/DOC_1#E0046) |
+| E 210 | Ácido benzóico [(^1^)](http://publications.europa.eu/resource/cellar/906fcca5-a090-4d87-9f94-8ba77fd0c71b.0018.03/DOC_1#E0046) |
+| E 211 | Benzoato de sódio [(^1^)](http://publications.europa.eu/resource/cellar/906fcca5-a090-4d87-9f94-8ba77fd0c71b.0018.03/DOC_1#E0046) |
+| E 212 | Benzoato de potássio [(^1^)](http://publications.europa.eu/resource/cellar/906fcca5-a090-4d87-9f94-8ba77fd0c71b.0018.03/DOC_1#E0046) |
+| E 213 | Benzoato de cálcio [(^1^)](http://publications.europa.eu/resource/cellar/906fcca5-a090-4d87-9f94-8ba77fd0c71b.0018.03/DOC_1#E0046) |
 | E 214 | *p*-Hidroxibenzoato de etilo |
 | E 215 | *p*-Hidroxibenzoato de etilo sódico |
 | E 218 | *p*-Hidroxibenzoato de metilo |
@@ -192,9 +192,9 @@
 | E 554 | Silicato de alumínio e sódio |
 | E 555 | Silicato de alumínio e potássio |
 | [▼M5](http://publications.europa.eu/resource/celex/32012R0380) |  |
-| E 556 | Silicato de alumínio e cálcio [(^2^)](http://publications.europa.eu/resource/cellar/cb172343-cac9-4276-a2ee-f5e24346afd5.0018.03/DOC_1#E0047) |
-| E 558 | Bentonite [(^3^)](http://publications.europa.eu/resource/cellar/cb172343-cac9-4276-a2ee-f5e24346afd5.0018.03/DOC_1#E0048) |
-| E 559 | Silicato de alumínio (caulino) [(^3^)](http://publications.europa.eu/resource/cellar/cb172343-cac9-4276-a2ee-f5e24346afd5.0018.03/DOC_1#E0048) |
+| E 556 | Silicato de alumínio e cálcio [(^2^)](http://publications.europa.eu/resource/cellar/906fcca5-a090-4d87-9f94-8ba77fd0c71b.0018.03/DOC_1#E0047) |
+| E 558 | Bentonite [(^3^)](http://publications.europa.eu/resource/cellar/906fcca5-a090-4d87-9f94-8ba77fd0c71b.0018.03/DOC_1#E0048) |
+| E 559 | Silicato de alumínio (caulino) [(^3^)](http://publications.europa.eu/resource/cellar/906fcca5-a090-4d87-9f94-8ba77fd0c71b.0018.03/DOC_1#E0048) |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |
 | E 570 | Ácidos gordos |
 | E 574 | Ácido glucónico |

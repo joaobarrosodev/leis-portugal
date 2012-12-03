@@ -17,6 +17,9 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |
 | E 961 | Neotame |
 | E 962 | Sal de aspartame-acessulfame |
+| [▼M12](http://publications.europa.eu/resource/celex/32012R1049) |  |
+| E 964 | Xarope de poliglicitol |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |
 | E 965 | Maltitóis |
 | E 966 | Lactitol |
 | E 967 | Xilitol |

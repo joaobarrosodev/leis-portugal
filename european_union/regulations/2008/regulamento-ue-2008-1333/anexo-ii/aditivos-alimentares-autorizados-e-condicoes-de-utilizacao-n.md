@@ -383,6 +383,9 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 26 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
 | E 962 | Sal de aspartame-acessulfame | 800 | (11)b (49) (50) | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
+| [▼M12](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
+| E 964 | Xarope de poliglicitol | 200 000 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar Período de aplicação: a partir de 29 de novembro de 2012 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
@@ -694,6 +697,9 @@
 | E 961 | Neotame | 32 |  | Unicamente doces, geleias e citrinadas com baixo valor energético |  |
 | E 961 | Neotame | 2 |  | Unicamente doces, geleias e citrinadas com baixo valor energético, como intensificador de sabor |  |
 | E 962 | Sal de aspartame-acessulfame | 1 000 | (11)b (49) (50) | Unicamente doces, geleias e citrinadas com baixo valor energético |  |
+| [▼M12](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
+| E 964 | Xarope de poliglicitol | 500 000 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar Período de aplicação: a partir de 29 de novembro de 2012 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | (11): Os teores encontram-se expressos em a) equivalentes de acessulfame K ou em b) equivalentes de aspartame |  |  |  |  |  |
@@ -761,6 +767,9 @@
 | E 961 | Neotame | 32 |  | Unicamente doces, geleias e citrinadas com baixo valor energético |  |
 | E 961 | Neotame | 2 |  | Unicamente doces, geleias e citrinadas com baixo valor energético, como intensificador de sabor |  |
 | E 962 | Sal de aspartame-acessulfame | 1 000 | (11)b (49) (50) | Unicamente doces, geleias e citrinadas com baixo valor energético |  |
+| [▼M12](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
+| E 964 | Xarope de poliglicitol | 500 000 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar Período de aplicação: a partir de 29 de novembro de 2012 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | (11): Os teores encontram-se expressos em a) equivalentes de acessulfame K ou em b) equivalentes de aspartame |  |  |  |  |  |
@@ -824,6 +833,9 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 32 |  | Unicamente pastas de barrar à base de fruta seca, com baixo valor energético ou sem adição de açúcar |  |
 | E 962 | Sal de aspartame-acessulfame | 1 000 | (11)b (49) (50) | Unicamente pastas de barrar à base de fruta seca, com baixo valor energético ou sem adição de açúcar |  |
+| [▼M12](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
+| E 964 | Xarope de poliglicitol | 500 000 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar Período de aplicação: a partir de 29 de novembro de 2012 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | (3): Os teores máximos encontram-se expressos em SO2 e referem-se às quantidades totais, de todas as origens; um teor de SO2 não superior a 10 mg/kg ou 10 mg/l é considerado inexistente |  |  |  |  |  |
@@ -895,6 +907,9 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 65 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
 | E 962 | Sal de aspartame-acessulfame | 500 | (11)a (49) (50) | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
+| [▼M12](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
+| E 964 | Xarope de poliglicitol | 200 000 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar Período de aplicação: a partir de 29 de novembro de 2012 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (*) E 170, E 500 - 504, E 524 - 528 e E 530: 7 % em relação ao resíduo seco isento de matéria gorda, expressos em carbonatos de potássio |  |  |  |  |  |
 | (11): Os teores encontram-se expressos em a) equivalentes de acessulfame K ou em b) equivalentes de aspartame |  |  |  |  |  |
 | (49): Os teores máximos de utilização são derivados dos teores máximos de utilização dos constituintes, aspartame (E 951) e acessulfame K (E 950) |  |  |  |  |  |
@@ -959,6 +974,11 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 65 |  | Unicamente produtos à base de cacau ou fruta seca, com baixo valor energético ou sem adição de açúcar |  |
 | E 962 | Sal de aspartame-acessulfame | 500 | (11)a | Unicamente produtos à base de cacau ou fruta seca, com baixo valor energético ou sem adição de açúcar |  |
+| [▼M12](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
+| E 964 | Xarope de poliglicitol | 200 000 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar à base de cacau Período de aplicação: a partir de 29 de novembro de 2012 |  |
+| E 964 | Xarope de poliglicitol | 800 000 |  | Unicamente rebuçados de mascar sem adição de açúcar Período de aplicação: a partir de 29 de novembro de 2012 |  |
+| E 964 | Xarope de poliglicitol | 990 000 |  | Unicamente rebuçados de chupar sem adição de açúcar Período de aplicação: a partir de 29 de novembro de 2012 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 950 | Acessulfame K | 500 |  | Unicamente produtos de confeitaria em forma de pastilhas de baixo valor energético |  |
 | E 955 | Sucralose | 200 |  | Unicamente produtos de confeitaria em forma de pastilhas de baixo valor energético |  |
 | E 961 | Neotame | 15 |  | Unicamente produtos de confeitaria em forma de pastilhas de baixo valor energético |  |
@@ -981,6 +1001,9 @@
 | E 961 | Neotame | 65 |  | Unicamente produtos de confeitaria à base de amido, com baixo valor energético ou sem adição de açúcar |  |
 | E 961 | Neotame | 2 |  | Unicamente produtos de confeitaria à base de amido, com baixo valor energético ou sem adição de açúcar, como intensificador de sabor |  |
 | E 962 | Sal de aspartame-acessulfame | 1 000 | (11)a (49) (50) | Unicamente produtos de confeitaria à base de amido, com baixo valor energético ou sem adição de açúcar |  |
+| [▼M12](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
+| E 964 | Xarope de poliglicitol | 600 000 |  | Unicamente produtos de confeitaria à base de amido, com baixo valor energético ou sem adição de açúcar Período de aplicação: a partir de 29 de novembro de 2012 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 950 | Acessulfame K | 500 |  | Unicamente produtos de confeitaria sem adição de açúcar |  |
 | E 951 | Aspartame | 1 000 |  | Unicamente produtos de confeitaria sem adição de açúcar |  |
 | E 954 | Sacarina e seus sais de Na, K e Ca | 500 | (52) | Unicamente produtos de confeitaria sem adição de açúcar |  |
@@ -1075,6 +1098,9 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 250 |  | Unicamente produtos sem adição de açúcar |  |
 | E 962 | Sal de aspartame-acessulfame | 2 000 | (11)a (49) (50) | Unicamente produtos sem adição de açúcar |  |
+| [▼M12](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
+| E 964 | Xarope de poliglicitol | 200 000 |  | Unicamente produtos sem adição de açúcar Período de aplicação: a partir de 29 de novembro de 2012 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 1518 | Triacetato de glicerilo (triacetina) | *quantum satis* |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
@@ -1237,6 +1263,9 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 32 |  | Unicamente cereais para pequeno-almoço com teor de fibras superior a 15 %, contendo pelo menos 20 % de farelo, de baixo valor energético ou sem adição de açúcar |  |
 | E 962 | Sal de aspartame-acessulfame | 1 000 | (11)b (49) (50) | Unicamente cereais para pequeno-almoço com teor de fibras superior a 15 %, contendo pelo menos 20 % de farelo, de baixo valor energético ou sem adição de açúcar |  |
+| [▼M12](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
+| E 964 | Xarope de poliglicitol | 200 000 |  | Unicamente cereais ou produtos à base de cereais para pequeno-almoço, com baixo valor energético ou sem adição de açúcar Período de aplicação: a partir de 29 de novembro de 2012 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
 | (11): Os teores encontram-se expressos em a) equivalentes de acessulfame K ou em b) equivalentes de aspartame |  |  |  |  |  |
@@ -1407,6 +1436,9 @@
 | E 959 | Neo-hesperidina DC | 150 |  | Unicamente produtos de padaria fina destinados a uma alimentação especial |  |
 | E 961 | Neotame | 55 |  | Unicamente produtos de padaria fina destinados a uma alimentação especial |  |
 | E 962 | Sal de aspartame-acessulfame | 1 000 | (11)a (49) (50) | Unicamente produtos de padaria fina destinados a uma alimentação especial |  |
+| [▼M12](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
+| E 964 | Xarope de poliglicitol | 300 000 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar Período de aplicação: a partir de 29 de novembro de 2012 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
@@ -2993,6 +3025,9 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 32 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
 | E 962 | Sal de aspartame-acessulfame | 350 | (11)a (49) (50) | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
+| [▼M12](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
+| E 964 | Xarope de poliglicitol | 300 000 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar Período de aplicação: A partir de 29 de novembro de 2012 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
@@ -3028,6 +3063,9 @@
 | E 475 | Ésteres de poliglicerol de ácidos gordos | *quantum satis* |  |  |  |
 | E 491-495 | Ésteres de sorbitano | *quantum satis* | (1) |  |  |
 | E 551-559 | Dióxido de silício – silicatos | 10 000 |  |  |  |
+| [▼M13](http://publications.europa.eu/resource/celex/32012R1057) |  |  |  |  |  |
+| E 900 | Dimetilpolissiloxano | 10 |  | Unicamente suplementos alimentares sob a forma de comprimidos efervescentes Período de aplicação: A partir de 3 de dezembro de 2012 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 901 | Cera de abelhas (branca e amarela) | *quantum satis* |  |  |  |
 | E 902 | Cera de candelilha | *quantum satis* |  |  |  |
 | E 903 | Cera de carnaúba | 200 |  |  |  |
@@ -3063,6 +3101,8 @@
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 | (69): Teor máximo para o alumínio proveniente de todas as lacas de alumínio: 150 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
+| [▼M13](http://publications.europa.eu/resource/celex/32012R1057) |  |  |  |  |  |
+| (79): O teor máximo aplica-se ao suplemento alimentar dissolvido pronto para consumo quando diluído com 200 ml de água. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **17.2** | **Suplementos alimentares que se apresentam em forma líquida** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
