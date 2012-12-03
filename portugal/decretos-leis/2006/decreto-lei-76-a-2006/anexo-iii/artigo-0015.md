@@ -14,7 +14,7 @@ a) A dissolução tenha sido realizada em procedimento administrativo de dissolu
 
 b) Se verifique terem decorrido os prazos previstos no artigo 150.º do Código das Sociedades Comerciais para a duração da liquidação sem que tenha sido requerido o respectivo registo de encerramento;
 
-c) Durante dois anos consecutivos, o titular do estabelecimento individual de responsabilidade limitada não tenha procedido ao depósito dos documentos de prestação de contas e a administração tributária tenha comunicado ao serviço de registo competente a omissão de entrega da declaração fiscal de rendimentos pelo mesmo período;
+c) Durante dois anos consecutivos, o titular do estabelecimento individual de responsabilidade limitada não tenha procedido ao registo da prestação de contas;
 
 d) A administração tributária tenha comunicado ao serviço de registo competente a ausência de actividade efectiva do estabelecimento individual de responsabilidade limitada, verificada nos termos previstos na legislação tributária;
 
@@ -33,5 +33,7 @@ i) O tribunal que decidiu o encerramento de um processo de insolvência por insu
 7 - O procedimento corre os seus termos em serviço de registo competente para o registo da liquidação.
 
 8 - No caso previsto na alínea a) do n.º 5, é competente para o procedimento o serviço de registo competente que procedeu ao registo da dissolução.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 250/2012 - Diário da República n.º 227/2012, Série I de 2012-11-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/250-2012-191168), em vigor a partir de 2012-12-03.
 
 > Alterado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 318/2007 - Diário da República n.º 186/2007, Série I de 2007-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/318-2007-642051), em vigor a partir de 2007-09-27.

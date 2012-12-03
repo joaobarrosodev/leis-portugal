@@ -2,7 +2,7 @@
 
 O procedimento administrativo de dissolução é instaurado oficiosamente pelo conservador, mediante auto que especifique as circunstâncias que determinaram a instauração do procedimento e que identifique a entidade e a causa de dissolução, quando resulte da lei e ainda quando:
 
-a) Durante dois anos consecutivos, a sociedade não tenha procedido ao depósito dos documentos de prestação de contas e a administração tributária tenha comunicado ao serviço de registo competente a omissão de entrega da declaração fiscal de rendimentos pelo mesmo período;
+a) Durante dois anos consecutivos, a sociedade não tenha procedido ao registo da prestação de contas;
 
 b) A administração tributária tenha comunicado ao serviço de registo competente a ausência de actividade efectiva da sociedade, verificada nos termos previstos na legislação tributária;
 
@@ -18,6 +18,10 @@ g) Ocorra a comunicação da ausência de actividade efectiva da cooperativa ver
 
 h) Ocorra a comunicação da declaração oficiosa de cessação de actividade da cooperativa nos termos previstos na legislação tributária, efectuada pela administração tributária junto do serviço de registo competente;
 
-i) As cooperativas não tenham procedido ao registo do capital social actualizado nos termos previstos nos n.os 3 e 4 do artigo 91.º do Código Cooperativo.
+i) As cooperativas não tenham procedido ao registo do capital social actualizado nos termos previstos nos n.os 3 e 4 do artigo 91.º do Código Cooperativo;
+
+j) A entidade competente para a concessão da licença para operar no âmbito institucional da Zona Franca da Madeira comunique à conservatória do registo comercial privativa a caducidade ou revogação da respetiva licença.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 250/2012 - Diário da República n.º 227/2012, Série I de 2012-11-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/250-2012-191168), em vigor a partir de 2012-12-03.
 
 > Alterado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 318/2007 - Diário da República n.º 186/2007, Série I de 2007-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/318-2007-642051), em vigor a partir de 2007-09-27.
