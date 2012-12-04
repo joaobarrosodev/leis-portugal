@@ -34,11 +34,11 @@ Para efeitos da presente directiva, entende-se por:
 
 16. «Valorização energética», a utilização de resíduos de combustível como meio de geração de energia através da incineração directa, com ou sem outros resíduos, mas com recuperação de calor;
 
-17. «Valorização», qualquer uma das operações aplicáveis previstas no anexo II B da Directiva 2006/12/CE do Parlamento Europeu e do Conselho, de 5 de Abril de 2006, relativa aos resíduos [([^20])](http://publications.europa.eu/resource/cellar/a7108d5e-5401-41c1-9a8a-d029b9df9e49.0018.02/DOC_1#ntr20-L_2009285PT.01001001-E0020);
+17. «Valorização», qualquer uma das operações aplicáveis previstas no anexo II B da Directiva 2006/12/CE do Parlamento Europeu e do Conselho, de 5 de Abril de 2006, relativa aos resíduos ([^21^](http://publications.europa.eu/resource/cellar/4ba6e830-9aa5-4369-a646-ec38b14fb9ee.0019.03/DOC_1#E0021));
 
 18. «Resíduo», qualquer substância ou objecto abrangido pelas categorias previstas no anexo I da Directiva 2006/12/CE, rejeitado pelo proprietário, ou que este tenciona ou é obrigado a rejeitar;
 
-19. «Resíduos perigosos», todos os resíduos abrangidos pelo n.º 4 do artigo 1.º da Directiva 91/689/CEE do Conselho, de 12 de Dezembro de 1991, relativa aos resíduos perigosos [([^21])](http://publications.europa.eu/resource/cellar/a7108d5e-5401-41c1-9a8a-d029b9df9e49.0018.02/DOC_1#ntr21-L_2009285PT.01001001-E0021);
+19. «Resíduos perigosos», todos os resíduos abrangidos pelo n.º 4 do artigo 1.º da Directiva 91/689/CEE do Conselho, de 12 de Dezembro de 1991, relativa aos resíduos perigosos ([^22^](http://publications.europa.eu/resource/cellar/4ba6e830-9aa5-4369-a646-ec38b14fb9ee.0019.03/DOC_1#E0022));
 
 20. «Perfil ecológico», uma descrição, nos termos da medida de execução aplicável ao produto, dos meios utilizados e rejeitados (por exemplo materiais, emissões e resíduos) associados a um produto ao longo do seu ciclo de vida, que são significativos do ponto de vista do respectivo impacto ambiental e são expressos em grandezas físicas mensuráveis;
 
@@ -54,4 +54,4 @@ Para efeitos da presente directiva, entende-se por:
 
 26. «Requisito específico de concepção ecológica», um requisito de concepção ecológica quantificável e mensurável relativo a um aspecto ambiental específico de um produto, tal como o consumo de energia durante a utilização, calculado para uma determinada unidade em termos de resultados de desempenho;
 
-27. «Norma harmonizada», uma especificação técnica adoptada por um organismo de normalização reconhecido, mandatado pela Comissão nos termos do disposto na Directiva 98/34/CE do Parlamento Europeu e do Conselho, de 22 de Junho de 1998, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas [([^22])](http://publications.europa.eu/resource/cellar/a7108d5e-5401-41c1-9a8a-d029b9df9e49.0018.02/DOC_1#ntr22-L_2009285PT.01001001-E0022), para estabelecer um requisito europeu, cujo cumprimento não é obrigatório.
+27. «Norma harmonizada», uma especificação técnica adoptada por um organismo de normalização reconhecido, mandatado pela Comissão nos termos do disposto na Directiva 98/34/CE do Parlamento Europeu e do Conselho, de 22 de Junho de 1998, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas ([^23^](http://publications.europa.eu/resource/cellar/4ba6e830-9aa5-4369-a646-ec38b14fb9ee.0019.03/DOC_1#E0023)), para estabelecer um requisito europeu, cujo cumprimento não é obrigatório.

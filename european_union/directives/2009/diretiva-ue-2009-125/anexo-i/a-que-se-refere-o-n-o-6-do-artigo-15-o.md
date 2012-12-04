@@ -1,0 +1,5 @@
+### (a que se refere o n.º 6 do artigo 15.º)
+
+Os requisitos genéricos de concepção ecológica têm por objectivo melhorar o desempenho ambiental do produto focando os seus aspectos ambientais significativos sem impor valores-limite. O método a que se refere o presente anexo será aplicado sempre que a definição de valores-limite para o grupo de produtos em causa não se revelar adequada. Durante a elaboração do projecto de medida a apresentar ao Comité referido no n.º 1 do artigo 19.º, a Comissão identificará os aspectos ambientais significativos, os quais serão especificados na medida de execução.
+
+Ao elaborar medidas de execução que estabelecem requisitos genéricos de concepção ecológica nos termos do artigo 15.º, a Comissão identificará, na medida em que se aplique ao produto abrangido pela medida de execução, os parâmetros de concepção ecológica relevantes entre os parâmetros enumerados na parte 1, os requisitos referentes à prestação de informação entre os enumerados na parte 2 e os requisitos relativos ao fabricante enumerados na parte 3.
