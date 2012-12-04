@@ -12,7 +12,7 @@ d) Identifica, em coordenação com unidades ATFM locais, rotas alternativas par
 
 e) Oferece um reencaminhamento para os voos que permitam optimizar o efeito da alínea d);
 
-f) Presta informação oportuna sobre ATFM aos operadores e às unidades ATS, a qual inclui: i) medidas ATFM previstas, ii) impacto das medidas ATFM na hora de descolagem e no perfil de voo de cada voo;
+f) Presta informação oportuna sobre ATFM aos operadores e às unidades ATS, a qual inclui:
 
 i) medidas ATFM previstas,
 

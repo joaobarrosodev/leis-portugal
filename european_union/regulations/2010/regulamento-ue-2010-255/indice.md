@@ -34,12 +34,16 @@
 
 [Artigo 16.º — Entrada em vigor e aplicação](artigo-0016.md)
 
+## ANEXO
+
+[Lista das regras ICAO para efeitos da gestão do fluxo de tráfego aéreo](anexo/lista-das-regras-icao-para-efeitos-da-gestao-do-fluxo-de-tra.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/7ad51529-b9de-46eb-8ca5-ef7d359ee1c6.0018.02/DOC_1#ntc1-L_2010080PT.01001001-E0001) [JO L 96 de 31.3.2004, p. 20](http://publications.europa.eu/resource/oj/JOL_2004_096_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/90e39c44-82ef-4fa0-86d3-5a12eee413a6.0018.03/DOC_1#src.E0001)) JO L 96 de 31.3.2004, p. 20.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/7ad51529-b9de-46eb-8ca5-ef7d359ee1c6.0018.02/DOC_1#ntc2-L_2010080PT.01001001-E0002) [JO L 96 de 31.3.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_096_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/90e39c44-82ef-4fa0-86d3-5a12eee413a6.0018.03/DOC_1#src.E0002)) JO L 96 de 31.3.2004, p. 1.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/7ad51529-b9de-46eb-8ca5-ef7d359ee1c6.0018.02/DOC_1#ntc3-L_2010080PT.01001001-E0003) [JO L 342 de 24.12.2005, p. 20](http://publications.europa.eu/resource/oj/JOL_2005_342_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/90e39c44-82ef-4fa0-86d3-5a12eee413a6.0018.03/DOC_1#src.E0003)) JO L 342 de 24.12.2005, p. 20.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/7ad51529-b9de-46eb-8ca5-ef7d359ee1c6.0018.02/DOC_1#ntc4-L_2010080PT.01001001-E0004) [JO L 14 de 22.1.1993, p. 1](http://publications.europa.eu/resource/oj/JOL_1993_014_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/90e39c44-82ef-4fa0-86d3-5a12eee413a6.0018.03/DOC_1#src.E0004)) JO L 14 de 22.1.1993, p. 1.

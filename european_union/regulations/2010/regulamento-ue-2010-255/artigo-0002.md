@@ -1,6 +1,6 @@
 ###### Artigo 2.º — Definições
 
-Para efeitos do disposto no presente regulamento, são aplicáveis as definições constantes do artigo 2.º do Regulamento (CE) n.º 549/2004 e do artigo 2.º do Regulamento (CEE) n.º 95/93 [([^4])](http://publications.europa.eu/resource/cellar/7ad51529-b9de-46eb-8ca5-ef7d359ee1c6.0018.02/DOC_1#ntr4-L_2010080PT.01001001-E0004).
+Para efeitos do disposto no presente regulamento, são aplicáveis as definições constantes do artigo 2.º do Regulamento (CE) n.º 549/2004 e do artigo 2.º do Regulamento (CEE) n.º 95/93 ([^4^](http://publications.europa.eu/resource/cellar/90e39c44-82ef-4fa0-86d3-5a12eee413a6.0018.03/DOC_1#E0004)).
 
 De igual modo, entende-se por:
 
@@ -8,7 +8,7 @@ De igual modo, entende-se por:
 
 2. «Operador», uma pessoa, organização ou empresa que participa ou se propõe participar numa operação de uma aeronave.
 
-3. «Regras de voo por instrumentos (IFR)», as regras de voo por instrumentos definidas no anexo 2 da Convenção de Chicago de 1944 sobre a aviação civil internacional (a seguir, «Convenção de Chicago»).
+3. «IFR», sigla usada para designar as regras de voo por instrumentos.
 
 4. «Gabinete de informação dos serviços de tráfego aéreo (ATS)», uma unidade ATS criada para receber relatórios sobre os ATS e planos de voo apresentados antes da primeira entrega de uma autorização do controlo do tráfego aéreo.
 

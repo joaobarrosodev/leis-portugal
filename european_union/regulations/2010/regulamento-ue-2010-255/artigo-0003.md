@@ -4,7 +4,7 @@
 
 2. A ATFM rege-se pelos seguintes princípios:
 
-a) O objectivo das medidas ATFM consiste em: i) prevenir uma procura excessiva de tráfego aéreo em relação à capacidade declarada de controlo de tráfego aéreo (ATC) dos sectores e aeroportos, ii) utilizar em toda a medida do possível a capacidade da REGTA para optimizar a eficiência desta e minimizar os efeitos adversos para os operadores, iii) optimizar a capacidade da REGTA disponibilizada através do desenvolvimento e da aplicação de medidas de reforço da capacidade pelas unidades ATS, iv) apoiar a gestão das situações críticas;
+a) O objectivo das medidas ATFM consiste em:
 
 i) prevenir uma procura excessiva de tráfego aéreo em relação à capacidade declarada de controlo de tráfego aéreo (ATC) dos sectores e aeroportos,
 
