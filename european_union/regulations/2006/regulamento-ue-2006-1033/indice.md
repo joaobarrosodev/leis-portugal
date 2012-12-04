@@ -16,14 +16,12 @@
 
 ## ANEXO
 
-[Disposições da ICAO mencionadas no n.º 1 do artigo 3.º](anexo/disposicoes-da-icao-mencionadas-no-n-o-1-do-artigo-3-o.md)
+[Disposições da ICAO mencionadas no artigo 3.º, n.º 1](anexo/disposicoes-da-icao-mencionadas-no-artigo-3-o-n-o-1.md)
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/a4da8c7a-402a-4c7a-a9a0-8a0ca6d95763.0017.03/DOC_1#src.E0001)) JO L 96 de 31.3.2004, p. 26.
+> ([^1^](http://publications.europa.eu/resource/cellar/fa2f4bec-9d45-46c1-8b0e-6440d7c46b0c.0017.03/DOC_1#src.E0001)) JO L 96 de 31.3.2004, p. 26.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/a4da8c7a-402a-4c7a-a9a0-8a0ca6d95763.0017.03/DOC_1#src.E0002)) JO L 96 de 31.3.2004, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/fa2f4bec-9d45-46c1-8b0e-6440d7c46b0c.0017.03/DOC_1#src.E0002)) JO L 96 de 31.3.2004, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/a4da8c7a-402a-4c7a-a9a0-8a0ca6d95763.0017.03/DOC_1#src.E0003)) JO L 96 de 31.3.2004, p. 20.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/a4da8c7a-402a-4c7a-a9a0-8a0ca6d95763.0017.03/DOC_1#src.E0004)) Décima edição — Julho de 2005, www.icao.int
+> ([^3^](http://publications.europa.eu/resource/cellar/fa2f4bec-9d45-46c1-8b0e-6440d7c46b0c.0017.03/DOC_1#src.E0003)) JO L 96 de 31.3.2004, p. 20.

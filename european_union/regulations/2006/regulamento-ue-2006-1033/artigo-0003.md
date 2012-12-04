@@ -1,6 +1,6 @@
 ###### Artigo 3.º — Requisitos de interoperabilidade e de desempenho
 
-1. As disposições da OACI especificadas no anexo são aplicáveis à apresentação, aceitação e distribuição de planos de voo relativos a todos os voos abrangidos pelo presente regulamento e a todas as alterações de elementos essenciais dos planos de voo, na fase anterior ao voo, em conformidade com o presente regulamento.
+1. As disposições estabelecidas no anexo são aplicáveis à apresentação, aceitação e distribuição dos planos de voo relativos a todos os voos abrangidos pelo presente regulamento e a todas as alterações de elementos essenciais de planos de voo, na fase anterior ao voo, em conformidade com o presente regulamento.
 
 2. Os Estados-Membros devem adoptar as medidas necessárias para assegurar que, ao receber um plano de voo ou uma alteração deste, o IFPS:
 
