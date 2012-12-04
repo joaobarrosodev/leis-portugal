@@ -8,15 +8,15 @@ a) Coordenar a avaliação científica da qualidade, da segurança e da eficáci
 
 b) Apresentar mediante pedido e disponibilizar ao público os relatórios de avaliação e os resumos das características dos medicamentos, bem como as rotulagens e os folhetos informativos dos referidos medicamentos;
 
-c) Coordenar a monitorização dos medicamentos para uso humano autorizados na União e aconselhar sobre as medidas necessárias para assegurar uma utilização segura e eficaz desses medicamentos para uso humano, em especial através da coordenação da avaliação, da execução das obrigações e dos sistemas de farmacovigilância e do controlo dessa execução;
+c) Coordenar a monitorização dos medicamentos autorizados na União e aconselhar sobre as medidas necessárias para assegurar uma utilização segura e eficaz desses medicamentos, em especial através da coordenação da avaliação, da execução das obrigações e dos sistemas de farmacovigilância e do controlo dessa execução;
 
-d) Assegurar a recolha e a divulgação de informações sobre suspeitas de reacções adversas aos medicamentos para uso humano autorizados na União através de uma base de dados que possa ser consultada em permanência por todos os Estados-Membros;
+d) Assegurar a recolha e a divulgação de informações relativas às suspeitas de reações adversas aos medicamentos autorizados na União através de uma base de dados que possa ser consultada em permanência por todos os Estados-Membros;
 
 e) Assistir os Estados-Membros na rápida comunicação de informações sobre farmacovigilância aos profissionais de saúde e coordenar as comunicações de segurança das autoridades nacionais competentes;
 
 f) Assegurar a divulgação adequada ao público de informações sobre questões de farmacovigilância, em especial através da criação e gestão, na *web*, de um portal europeu sobre medicamentos;
 
-g) Dar parecer sobre os limites máximos de resíduos de medicamentos veterinários e de produtos biocidas utilizados na criação de animais que podem ser aceites em alimentos de origem animal, em conformidade com o Regulamento (CE) n.º 470/2009 do Parlamento Europeu e do Conselho, de 6 de Maio de 2009, que prevê procedimentos comunitários para o estabelecimento de limites máximos de resíduos de substâncias farmacologicamente activas nos alimentos de origem animal ([^19^](http://publications.europa.eu/resource/cellar/fb17672d-faa1-452d-bda0-7a1b39a9cbc8.0018.03/DOC_1#E0019));
+g) Dar parecer sobre os limites máximos de resíduos de medicamentos veterinários e de produtos biocidas utilizados na criação de animais que podem ser aceites em alimentos de origem animal, em conformidade com o Regulamento (CE) n.º 470/2009 do Parlamento Europeu e do Conselho, de 6 de Maio de 2009, que prevê procedimentos comunitários para o estabelecimento de limites máximos de resíduos de substâncias farmacologicamente activas nos alimentos de origem animal ([^19^](http://publications.europa.eu/resource/cellar/c9ac2a10-249f-4329-9d85-1207ffd2c943.0018.03/DOC_1#E0019));
 
 h) Prestar aconselhamento científico sobre a utilização de antibióticos em animais criados para produção de alimentos, a fim de minimizar a ocorrência de resistência bacteriana na Comunidade; este aconselhamento será actualizado quando for necessário;
 
@@ -42,7 +42,7 @@ r) Coordenar a fiscalização da qualidade dos medicamentos introduzidos no merc
 
 s) Transmitir anualmente à autoridade orçamental todas as informações pertinentes sobre o resultado dos procedimentos de avaliação;
 
-t) Tomar as decisões referidas no n.º 1 do artigo 7.º do Regulamento (CE) n.º 1901/2006 do Parlamento Europeu e do Conselho, de 12 de Dezembro de 2006, relativo a medicamentos para uso pediátrico ([^20^](http://publications.europa.eu/resource/cellar/fb17672d-faa1-452d-bda0-7a1b39a9cbc8.0018.03/DOC_1#E0020)).
+t) Tomar as decisões referidas no n.º 1 do artigo 7.º do Regulamento (CE) n.º 1901/2006 do Parlamento Europeu e do Conselho, de 12 de Dezembro de 2006, relativo a medicamentos para uso pediátrico ([^20^](http://publications.europa.eu/resource/cellar/c9ac2a10-249f-4329-9d85-1207ffd2c943.0018.03/DOC_1#E0020)).
 
 2. A base de dados prevista na alínea l) do n.º 1 contém, nomeadamente, o resumo das características do medicamento, o folheto informativo destinado ao doente ou ao utilizador e as informações contidas na rotulagem. Deve ser desenvolvida por etapas, tendo prioritariamente em vista os medicamentos autorizados ao abrigo do presente regulamento, bem como os medicamentos autorizados ao abrigo do Capítulo 4 do Título III da Directiva 2001/83/CE e do Capítulo 4 do Título III da Directiva 2001/82/CE. Esta base de dados deve ser alargada, em seguida, a qualquer medicamento introduzido no mercado comunitário.
 
@@ -50,7 +50,7 @@ Para efeitos da base de dados, a Agência estabelece e gere uma lista de todos o
 
 a) Até 2 de Julho de 2011, a Agência publica um formulário para o envio electrónico de informações sobre os medicamentos para uso humano;
 
-b) Até 2 de Julho de 2012, os titulares de autorizações de introdução no mercado enviam à Agência, por via electrónica, informações sobre todos os medicamentos para uso humano autorizados ou registados na União, utilizando o formulário referido na alínea a);
+b) Até 2 de julho de 2012, os titulares de autorizações de introdução no mercado enviam à Agência, por via eletrónica, informações sobre todos os medicamentos para uso humano autorizados na União, utilizando o formulário referido na alínea a);
 
 c) A partir da data fixada na alínea b), os titulares das autorizações de introdução no mercado informam a Agência de todas as autorizações de introdução no mercado novas ou alteradas concedidas na União, utilizando o referido na alínea a).
 
