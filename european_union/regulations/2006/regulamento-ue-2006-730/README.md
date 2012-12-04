@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2008-12-05 | Regulamento (CE) n. o 730/2006 da Comissão, de 11 de Maio de 2006 |
+| 2012-12-04 | REGULAMENTO DE EXECUÇÃO (UE) N. o 923/2012 |
