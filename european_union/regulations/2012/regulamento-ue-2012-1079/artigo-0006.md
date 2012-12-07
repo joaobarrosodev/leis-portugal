@@ -4,7 +4,7 @@
 
 2. Se, em circunstâncias excecionais, não for possível cumprir o disposto no n.º 1, os Estados-Membros devem comunicar à Comissão as razões para tal.
 
-3. Os Estados-Membros enumerados no anexo I devem realizar, até 31 de dezembro de 2014, um conjunto de novas conversões para o espaçamento de canais de 8,33 kHz equivalente a pelo menos 25 % do número total de atribuições de frequências com o espaçamento de canais de 25 kHz inscritas no registo centralizado e atribuídas a um determinado centro de controlo regional (a seguir designado por «ACC») num Estado-Membro. Estas conversões não estão limitadas às atribuições de frequências a um ACC e não devem incluir as atribuições de frequências para as comunicações de controlo operacional.
+3. Os Estados-Membros enumerados no anexo I devem realizar, até 31 de dezembro de 2014, um conjunto de novas conversões para o espaçamento de canais de 8,33 kHz equivalente a pelo menos 25 % do número total de atribuições de frequências de 25 kHz inscritas no registo centralizado e atribuídas aos centros de controlo regional (a seguir designados por «ACC») de um Estado-Membro. Estas conversões não devem limitar-se às atribuições de frequências a um ACC nem devem incluir as atribuições de frequências para as comunicações do controlo operacional.
 
 4. O número total de atribuições de frequências a um ACC com espaçamento de 25 kHz, referidas no n.º 3, não deve ter em conta:
 

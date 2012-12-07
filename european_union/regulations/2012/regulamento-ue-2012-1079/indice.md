@@ -34,24 +34,58 @@
 
 [Artigo 16.º — Entrada em vigor](artigo-0016.md)
 
+## ANEXO I
+
+[Estados-Membros a que se referem os artigos 5.º e 6.º](anexo-i/estados-membros-a-que-se-referem-os-artigos-5-o-e-6-o.md)
+
+## ANEXO II
+
+[Disposições da OACI a que se referem os artigos 4.º e 8.º](anexo-ii/disposicoes-da-oaci-a-que-se-referem-os-artigos-4-o-e-8-o.md)
+
+## ANEXO III
+
+[Requisitos a que se refere o artigo 10.º, a ter em conta na avaliação da segurança](anexo-iii/requisitos-a-que-se-refere-o-artigo-10-o-a-ter-em-conta-na-a.md)
+
+## ANEXO IV
+
+### PARTE A
+
+[Requisitos para a avaliação da conformidade ou adequação para utilização dos componentes a que se refere o artigo 11.º](anexo-iv/requisitos-para-a-avaliacao-da-conformidade-ou-adequacao-par.md)
+
+### PARTE B
+
+[Módulo de controlo interno da produção](anexo-iv/modulo-de-controlo-interno-da-producao.md)
+
+### PARTE C
+
+[Requisitos para a verificação dos sistemas a que se refere o artigo 12.º, n.º 1](anexo-iv/requisitos-para-a-verificacao-dos-sistemas-a-que-se-refere-o.md)
+
+### PARTE D
+
+[Requisitos para a verificação dos sistemas a que se refere o artigo 12.º, n.º 2](anexo-iv/requisitos-para-a-verificacao-dos-sistemas-a-que-se-refere-o-2.md)
+
+## ANEXO V
+
+[Condições a que se refere o artigo 12.º](anexo-v/condicoes-a-que-se-refere-o-artigo-12-o.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/79a98a8f-33b4-11e2-84d0-01aa75ed71a1.0018.04/DOC_1#ntc1-L_2012320PT.01001401-E0001) [JO L 96 de 31.3.2004, p. 26](http://publications.europa.eu/resource/oj/JOL_2004_096_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/0666b895-f971-496e-bd18-7627232e24a2.0018.03/DOC_1#src.E0001)) JO L 96 de 31.3.2004, p. 26.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/79a98a8f-33b4-11e2-84d0-01aa75ed71a1.0018.04/DOC_1#ntc2-L_2012320PT.01001401-E0002) [JO L 96 de 31.3.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_096_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/0666b895-f971-496e-bd18-7627232e24a2.0018.03/DOC_1#src.E0002)) JO L 96 de 31.3.2004, p. 1.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/79a98a8f-33b4-11e2-84d0-01aa75ed71a1.0018.04/DOC_1#ntc3-L_2012320PT.01001401-E0003) [JO L 283 de 27.10.2007, p. 25](http://publications.europa.eu/resource/oj/JOL_2007_283_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/0666b895-f971-496e-bd18-7627232e24a2.0018.03/DOC_1#src.E0003)) JO L 283 de 27.10.2007, p. 25.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/79a98a8f-33b4-11e2-84d0-01aa75ed71a1.0018.04/DOC_1#ntc4-L_2012320PT.01001401-E0004) [JO L 185 de 15.7.2011, p. 1](http://publications.europa.eu/resource/oj/JOL_2011_185_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/0666b895-f971-496e-bd18-7627232e24a2.0018.03/DOC_1#src.E0004)) JO L 185 de 15.7.2011, p. 1.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/79a98a8f-33b4-11e2-84d0-01aa75ed71a1.0018.04/DOC_1#ntc5-L_2012320PT.01001401-E0005) [JO L 218 de 13.8.2008, p. 82](http://publications.europa.eu/resource/oj/JOL_2008_218_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/0666b895-f971-496e-bd18-7627232e24a2.0018.03/DOC_1#src.E0005)) JO L 218 de 13.8.2008, p. 82.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/79a98a8f-33b4-11e2-84d0-01aa75ed71a1.0018.04/DOC_1#ntc6-L_2012320PT.01001401-E0006) [JO L 96 de 31.3.2004, p. 10](http://publications.europa.eu/resource/oj/JOL_2004_096_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/0666b895-f971-496e-bd18-7627232e24a2.0018.03/DOC_1#src.E0006)) JO L 96 de 31.3.2004, p. 10.
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/79a98a8f-33b4-11e2-84d0-01aa75ed71a1.0018.04/DOC_1#ntc7-L_2012320PT.01001401-E0007) [JO L 14 de 22.1.1993, p. 1](http://publications.europa.eu/resource/oj/JOL_1993_014_R_TOC).
+> ([^7^](http://publications.europa.eu/resource/cellar/0666b895-f971-496e-bd18-7627232e24a2.0018.03/DOC_1#src.E0007)) JO L 14 de 22.1.1993, p. 1.
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/79a98a8f-33b4-11e2-84d0-01aa75ed71a1.0018.04/DOC_1#ntc8-L_2012320PT.01001401-E0008) [JO L 186 de 7.7.2006, p. 27](http://publications.europa.eu/resource/oj/JOL_2006_186_R_TOC).
+> ([^8^](http://publications.europa.eu/resource/cellar/0666b895-f971-496e-bd18-7627232e24a2.0018.03/DOC_1#src.E0008)) JO L 186 de 7.7.2006, p. 27.
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/79a98a8f-33b4-11e2-84d0-01aa75ed71a1.0018.04/DOC_1#ntc9-L_2012320PT.01001401-E0009) [JO L 79 de 19.3.2008, p. 1](http://publications.europa.eu/resource/oj/JOL_2008_079_R_TOC).
+> ([^9^](http://publications.europa.eu/resource/cellar/0666b895-f971-496e-bd18-7627232e24a2.0018.03/DOC_1#src.E0009)) JO L 79 de 19.3.2008, p. 1.
 
-> [(^10^)](http://publications.europa.eu/resource/cellar/79a98a8f-33b4-11e2-84d0-01aa75ed71a1.0018.04/DOC_1#ntc10-L_2012320PT.01001401-E0010) [JO L 128 de 16.5.2006, p. 3](http://publications.europa.eu/resource/oj/JOL_2006_128_R_TOC).
+> ([^10^](http://publications.europa.eu/resource/cellar/0666b895-f971-496e-bd18-7627232e24a2.0018.03/DOC_1#src.E0010)) JO L 128 de 16.5.2006, p. 3.

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2012-11-17 | Regulamento de Execução (UE) n. ° 1079/2012 da Comissão, de 16 de novembro de 2012 |
+| 2012-12-07 | REGULAMENTO DE EXECUÇÃO (UE) N. o 657/2013 |

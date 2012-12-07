@@ -4,11 +4,11 @@
 
 2. O presente regulamento aplica-se aos sistemas de processamento de dados de voo utilizados pelos órgãos de controlo do tráfego aéreo que prestam serviços ao tráfego aéreo geral, aos seus componentes e procedimentos conexos.
 
-3. O presente regulamento aplica-se a todos os voos operados como tráfego aéreo geral no espaço aéreo da região EUR da Organização da Aviação Civil Internacional (OACI) em que os Estados-Membros são responsáveis pela prestação de serviços de tráfego aéreo em conformidade com o Regulamento (CE) n.º 550/2004 do Parlamento Europeu e do Conselho [([^6])](http://publications.europa.eu/resource/cellar/79a98a8f-33b4-11e2-84d0-01aa75ed71a1.0018.04/DOC_1#ntr6-L_2012320PT.01001401-E0006).
+3. O presente regulamento aplica-se a todos os voos operados como tráfego aéreo geral no espaço aéreo da região EUR da Organização da Aviação Civil Internacional (OACI) em que os Estados-Membros são responsáveis pela prestação de serviços de tráfego aéreo em conformidade com o Regulamento (CE) n.º 550/2004 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/0666b895-f971-496e-bd18-7627232e24a2.0018.03/DOC_1#E0006)).
 
 4. Os requisitos relativos à conversão não são aplicáveis às atribuições de frequências:
 
-a) Mantidas no espaçamento de canais de 25 kHz nas seguintes frequências: i) a frequência de emergência (121,5 MHz), ii) a frequência auxiliar para operações de busca e salvamento (123,1 MHz), iii) as frequências de transmissão digital VHF (VDL) (136,725 MHz, 136,775 MHz, 136,825 MHz, 136,875 MHz, 136,925 MHz e 136,975 MHz), iv) as frequências do sistema de encaminhamento e transmissão de comunicações das aeronaves (ACARS) (131,525 MHz, 131,725 MHz e 131,825 MHz);
+a) Mantidas no espaçamento de canais de 25 kHz nas seguintes frequências:
 
 i) a frequência de emergência (121,5 MHz),
 
