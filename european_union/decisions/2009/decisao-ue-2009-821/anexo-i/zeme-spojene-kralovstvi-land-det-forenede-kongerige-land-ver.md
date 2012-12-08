@@ -9,8 +9,9 @@
 | Bristol | GB BRS 1 | P |  | HC-T(FR)(1), HC-NT(1), NHC-NT |  |
 | [▼M9](http://publications.europa.eu/resource/celex/32012D0450) |  |  |  |  |  |
 | Edinburgh | GB EDI 4 | A | Extrordinair |  | O |
+| [▼M10](http://publications.europa.eu/resource/celex/32012D0762) |  |  |  |  |  |
+| Falmouth | GB FAL 1 | P |  | HC-T(1)(3), HC-NT(1)(3) |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
-| Falmouth | GB FAL 1 | P |  | HC-T(1), HC-NT(1) |  |
 | Felixstowe | GB FXT 1 | P | TCEF | HC-T(1), NHC-T(FR), NHC-NT |  |
 | ATEF | HC-NT(1) |  |  |  |  |
 | Gatwick | GB LGW 4 | A | IC 1 |  | O |

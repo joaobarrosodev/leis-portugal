@@ -34,4 +34,5 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32009D0870) ————— |  |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Schönefeld | DE SXF 4 | A |  | HC(2), NHC(2) | U, E, O |
-| Stuttgart | DE STR 4 | A |  | HC(2), NHC(2) | O |
+| [▼M10](http://publications.europa.eu/resource/celex/32012D0762) ————— |  |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |

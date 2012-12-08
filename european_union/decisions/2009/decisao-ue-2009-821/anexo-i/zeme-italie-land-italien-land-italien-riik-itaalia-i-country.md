@@ -2,8 +2,7 @@
 
 | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- |
-| [▼M8](http://publications.europa.eu/resource/celex/32012D0197) |  |  |  |  |  |
-| Ancona (*) | IT AOI 4 | A |  | HC (*), NHC (*) |  |
+| [▼M10](http://publications.europa.eu/resource/celex/32012D0762) ————— |  |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Ancona | IT AOI 1 | P | VIS | HC |  |
 | Garbage | NHC |  |  |  |  |
@@ -53,9 +52,9 @@
 | Setramar | NHC-NT(4) |  |  |  |  |
 | Docks Cereali(*) | NHC-NT(*) |  |  |  |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32011D0394) ————— |  |  |  |  |  |
-| [▼M8](http://publications.europa.eu/resource/celex/32012D0197) |  |  |  |  |  |
+| [▼M10](http://publications.europa.eu/resource/celex/32012D0762) |  |  |  |  |  |
 | Roma-Fiumicino | IT FCO 4 | A | Nuova Alitalia | HC(2), NHC-NT(2) | O(14) |
-| FLE | HC, NHC |  |  |  |  |
+| FLE | HC(2), NHC(2) |  |  |  |  |
 | Isola Veterinaria ADR |  | U, E, O |  |  |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32011D0394) ————— |  |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |

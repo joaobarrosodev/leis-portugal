@@ -15,23 +15,26 @@
 | Deauville | FR DOL 4 | A |  |  | E |
 | Dunkerque | FR DKK 1 | P | Caraibes | HC-T(1), HC-NT |  |
 | Maison Blanche | NHC-NT |  |  |  |  |
+| [▼M10](http://publications.europa.eu/resource/celex/32012D0762) |  |  |  |  |  |
 | Le Havre | FR LEH 1 | P | Route des Marais | HC-T(1), HC-NT, NHC |  |
 | Dugrand | HC-T(FR)(1)(2) |  |  |  |  |
-| EFBS | HC-T(FR)(1)(2) |  |  |  |  |
+| EFBS | HC-T(1)(2) |  |  |  |  |
 | Fécamp | HC-NT(6), NHC-NT(6) |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Lorient | FR LRT 1 | P | CCIM | NHC-NT(4) |  |
 | [▼M3](http://publications.europa.eu/resource/celex/32010D0277) |  |  |  |  |  |
 | Lyon-Saint Exupéry | FR LIO 4 | A |  | HC-T(1), HC-NT, NHC |  |
+| [▼M10](http://publications.europa.eu/resource/celex/32012D0762) |  |  |  |  |  |
+| Marseille Port | FR MRS 1 | P | Hangar 14 |  | E |
+| Hangar 23 | HC-T(1)(2), HC-NT(2) |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
-| Marseille Port (15) | FR MRS 1 | P | Hangar 14 |  | E |
-| STEF | HC-T(1)(2), HC-NT(2) |  |  |  |  |
 | Marseille – Fos-sur-Mer | FR FOS 1 | P |  | HC-T(1), HC-NT, NHC |  |
 | [▼M3](http://publications.europa.eu/resource/celex/32010D0277) |  |  |  |  |  |
 | Marseille Aéroport | FR MRS 4 | A |  | HC-T(1), HC-NT |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Nantes – Saint-Nazaire | FR NTE 1 | P |  | HC-T(1), HC-NT, NHC-NT |  |
-| [▼M3](http://publications.europa.eu/resource/celex/32010D0277) |  |  |  |  |  |
-| Nice | FR NCE 4 | A |  | HC-T(CH) (1) (2) | O (14) |
+| [▼M10](http://publications.europa.eu/resource/celex/32012D0762) |  |  |  |  |  |
+| Nice | FR NCE 4 | A |  | HC-T(CH)(1)(2), NHC-NT(2) | O(14) |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Orly | FR ORY 4 | A | SFS | HC-T(1)(2), HC-NT(2), NHC |  |
 | Réunion Port Réunion | FR LPT 1 | P |  | HC(1), NHC |  |

@@ -2,8 +2,10 @@
 
 | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- |
-| A Coruña–Laxe | ES LCG 1 | P | A Coruña | HC, NHC |  |
-| Laxe | HC |  |  |  |  |
+| [▼M10](http://publications.europa.eu/resource/celex/32012D0762) |  |  |  |  |  |
+| À Coruña-Laxe | ES LCG 1 | P | À Coruña | HC, NHC |  |
+| Laxe (*) | HC (*) |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Algeciras | ES ALG 1 | P | Productos | HC, NHC |  |
 | Animales |  | U, E, O |  |  |  |
 | Alicante | ES ALC 4 | A |  | HC(2), NHC(2) | O |
@@ -25,12 +27,16 @@
 | Cádiz | ES CAD 1 | P |  | HC, NHC |  |
 | Cartagena | ES CAR 1 | P |  | HC, NHC |  |
 | Castellón | ES CAS 1 | P |  | HC, NHC |  |
-| Ciudad Real | ES CQM 4 | A |  | HC(2), NHC(2) |  |
+| [▼M10](http://publications.europa.eu/resource/celex/32012D0762) |  |  |  |  |  |
+| Ciudad Real (*) | ES CQM 4 | A |  | HC(2) (*), NHC(2) (*) |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Gerona | ES GRO 4 | A |  | HC(2), NHC(2) |  |
 | Gijón | ES GIJ 1 | P |  | HC, NHC |  |
 | Gran Canaria | ES LPA 4 | A |  | HC(2), NHC-NT(2) | O |
-| Huelva | ES HUV 1 | P | Puerto Interior | HC-T(FR), HC-T(CH) |  |
-| Puerto Exterior | NHC-NT |  |  |  |  |
+| [▼M10](http://publications.europa.eu/resource/celex/32012D0762) |  |  |  |  |  |
+| Huelva | ES HUV 1 | P | Puerto Interior | HC-T(FR)(2), HC-T(CH)(2) |  |
+| Puerto Exterior (*) | NHC-NT (*) |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Las Palmas de Gran Canaria | ES LPA 1 | P | Productos | HC, NHC |  |
 | Animales |  | U, E, O |  |  |  |
 | [▼M8](http://publications.europa.eu/resource/celex/32012D0197) |  |  |  |  |  |
@@ -41,9 +47,9 @@
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Málaga | ES AGP 4 | A |  | HC(2), NHC(2) | O |
 | Málaga | ES AGP 1 | P |  | HC, NHC | U, E, O |
-| [▼M4](http://publications.europa.eu/resource/celex/32010D0617) |  |  |  |  |  |
+| [▼M10](http://publications.europa.eu/resource/celex/32012D0762) |  |  |  |  |  |
 | Marín | ES MAR 1 | P |  | HC, NHC-T(FR), NHC-NT |  |
-| Protea Productos del Mar | HC-T(FR)(3) |  |  |  |  |
+| Protea Productos del Mar (*) | HC-T(FR)(3) (*) |  |  |  |  |
 | [▼M3](http://publications.europa.eu/resource/celex/32010D0277) |  |  |  |  |  |
 | Palma de Mallorca | ES PMI 4 | A |  | HC(2), NHC(2) | O |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
@@ -53,8 +59,10 @@
 | Santander | ES SDR 1 | P |  | HC, NHC |  |
 | Santiago de Compostela | ES SCQ 4 | A |  | HC(2), NHC(2) |  |
 | San Sebastián (*) | ES EAS 4 | A |  | HC(2) (*), NHC(2) (*) |  |
-| Sevilla | ES SVQ 4 | A |  | HC(2), NHC(2) | O |
-| Sevilla | ES SVQ 1 | P |  | HC, NHC |  |
+| [▼M10](http://publications.europa.eu/resource/celex/32012D0762) |  |  |  |  |  |
+| Sevilla (*) | ES SVQ 4 | A |  | HC(2) (*), NHC(2) (*) | O (*) |
+| Sevilla | ES SVQ 1 | P |  | HC(2), NHC(2) |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Tarragona | ES TAR 1 | P |  | HC, NHC |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32010D0617) |  |  |  |  |  |
 | Tenerife Norte(*) | ES TFN 4 | A |  | HC(2)(*) |  |
@@ -66,18 +74,17 @@
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Valencia | ES VLC 1 | P |  | HC, NHC |  |
 | Vigo | ES VGO 4 | A |  | HC(2), NHC(2) |  |
-| [▼M6](http://publications.europa.eu/resource/celex/32011D0394) |  |  |  |  |  |
+| [▼M10](http://publications.europa.eu/resource/celex/32012D0762) |  |  |  |  |  |
 | Vigo | ES VGO 1 | P | T.C. Guixar | HC, NHC-T(FR), NHC-NT |  |
 | Frioya | HC-T(FR)(2)(3) |  |  |  |  |
 | Frigalsa | HC-T(FR)(2)(3) |  |  |  |  |
 | Pescanova | HC-T(FR)(2)(3) |  |  |  |  |
-| Puerto Vieira | HC-T(FR)(3) |  |  |  |  |
+| Puerto Vieira | HC-T(FR)(2)(3) |  |  |  |  |
 | Fandicosta | HC-T(FR)(2)(3) |  |  |  |  |
 | Frig. Morrazo | HC-T(FR)(3) |  |  |  |  |
-| [▼M9](http://publications.europa.eu/resource/celex/32012D0450) |  |  |  |  |  |
-| Villagarcía-Ribeira-Caramiñal | ES RIB 1 | P | Villagarcía | HC, NHC |  |
-| Ribeira | HC |  |  |  |  |
-| Caramiñal | HC |  |  |  |  |
+| Vilagarcía-Ribeira-Caramiñal | ES RIB 1 | P | Vilagarcía | HC, NHC |  |
+| Ribeira | HC-T(FR)(3) |  |  |  |  |
+| Caramiñal | HC-T(FR)(3) |  |  |  |  |
 | [▼M3](http://publications.europa.eu/resource/celex/32010D0277) |  |  |  |  |  |
 | Vitoria | ES VIT 4 | A | Productos | HC(2), NHC-NT(2), NHC-T(CH)(2) |  |
 | Animales |  | U, E, O |  |  |  |

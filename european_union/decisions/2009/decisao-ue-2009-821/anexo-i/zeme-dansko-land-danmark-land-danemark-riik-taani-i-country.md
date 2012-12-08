@@ -16,9 +16,8 @@
 | Billund | DK BLL 4 | A |  |  | U, E, O |
 | [▼M5](http://publications.europa.eu/resource/celex/32011D0093) |  |  |  |  |  |
 | Kalundborg | DK KAL 1 | P |  | NHC-NT(6) |  |
-| [▼M2](http://publications.europa.eu/resource/celex/32009D0870) |  |  |  |  |  |
-| København | DK CPH 4 | A | [**►M3**](http://publications.europa.eu/resource/celex/32010D0277) Centre 1, SAS 1 (North)**◄** | HC(1)(2), NHC (*) |  |
-| Centre 2, SAS 2 (East) | HC (*), NHC(2) |  |  |  |  |
+| [▼M10](http://publications.europa.eu/resource/celex/32012D0762) |  |  |  |  |  |
+| København | DK CPH 4 | A | Centre 1 | NHC(2) |  |
 | Centre 3 |  | U, E, O |  |  |  |
 | Centre 4 | HC(2) |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
