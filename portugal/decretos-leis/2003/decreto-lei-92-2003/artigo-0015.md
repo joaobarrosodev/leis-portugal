@@ -1,3 +1,5 @@
 ###### Artigo 15.º — Normas supletivas
 
-Nas situações não previstas no presente diploma aplicam-se subsidiariamente e com as devidas adaptações as normas constantes dos Decretos-Leis n.os 550/99, de 15 de Dezembro, e 554/99, de 16 de Dezembro.
+Nas situações não previstas no presente decreto-lei, aplicam-se subsidiariamente e com as devidas adaptações as normas constantes da Lei n.º 11/2011, de 26 de abril, e do Decreto-Lei n.º 144/2012, de 11 de julho.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 243/2012 - Diário da República n.º 217/2012, Série I de 2012-11-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/243-2012-191997), em vigor a partir de 2012-12-09

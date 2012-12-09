@@ -36,6 +36,6 @@
 
 [Assinatura](assinatura.md)
 
-[Anexo I — Modelo de relatório de inspecção na estrada, incluindo uma lista dos pontos a controlar](anexo-i/anexo.md)
+[Anexo I — (a que se referem os artigos 4.º, 7.º e 14.º)](anexo-i/anexo.md)
 
-[Anexo II — Regras dos ensaios e ou controlos relativos aos dispositivos de travagem e às emissões de escape](anexo-ii/anexo.md)
+[Anexo II — (a que se refere o artigo 5.º)](anexo-ii/anexo.md)
