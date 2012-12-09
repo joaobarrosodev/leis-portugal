@@ -20,6 +20,10 @@
 
 [Artigo 7.º — Condições de empréstimo](artigo-0007.md)
 
+[Artigo 7.º-A — Designação do cumprimento do crédito à habitação](artigo-0007-a.md)
+
+[Artigo 7.º-B — Resolução do contrato em caso de incumprimento](artigo-0007-b.md)
+
 ### Capítulo III — Regime de crédito bonificado
 
 [Artigo 8.º — Acesso e permanência no regime bonificado](artigo-0008.md)
@@ -62,6 +66,10 @@
 
 [Artigo 23.º — Garantia do empréstimo](artigo-0023.md)
 
+[Artigo 23.º-A — Regime especial de garantias do empréstimo](artigo-0023-a.md)
+
+[Artigo 23.º-B — Retoma do crédito à habitação](artigo-0023-b.md)
+
 [Artigo 24.º — Fixação e publicação das condições](artigo-0024.md)
 
 [Artigo 25.º — Sistema poupança-habitação](artigo-0025.md)
@@ -74,6 +82,8 @@
 
 [Artigo 28.º — Mudança do regime de crédito e de instituição de crédito mutuante](artigo-0028.md)
 
+[Artigo 28.º-A — Proibição de aumento de encargos com o crédito](artigo-0028-a.md)
+
 [Artigo 29.º — Amortização antecipada](artigo-0029.md)
 
 [Artigo 29.º-A — Falsas declarações](artigo-0029-a.md)
@@ -81,6 +91,8 @@
 [Artigo 29.º-B — Inscrição no registo predial](artigo-0029-b.md)
 
 [Artigo 30.º — Cumprimento](artigo-0030.md)
+
+[Artigo 30.º-A — Avaliação dos fogos](artigo-0030-a.md)
 
 [Artigo 31.º — Isenções emolumentares](artigo-0031.md)
 

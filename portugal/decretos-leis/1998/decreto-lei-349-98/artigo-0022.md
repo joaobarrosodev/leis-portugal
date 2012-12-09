@@ -8,4 +8,8 @@
 
 4 - A aprovação dos empréstimos obedecerá ainda às indispensáveis regras de segurança da operação de crédito.
 
+5 - A aprovação dos empréstimos e fixação das respetivas condições deve atender ao perfil de risco da operação de crédito.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/2012 - Diário da República n.º 217/2012, Série I de 2012-11-09](https://diariodarepublica.pt/dr/detalhe/lei/59-2012-191993), em vigor a partir de 2012-12-09
+
 > Rectificado pelo/a [Declaração de Rectificação n.º 22-L/98 - Diário da República n.º 301/1998, Suplemento n.º 7, Série I-A de 1998-12-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/22-l-1998-570516), em vigor a partir de 1998-11-12
