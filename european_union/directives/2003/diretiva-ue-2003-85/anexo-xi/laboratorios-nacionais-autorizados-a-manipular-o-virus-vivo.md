@@ -24,4 +24,5 @@
 | [▼M4](http://publications.europa.eu/resource/celex/32008D0339) |  |  |  |
 | PL | Polónia | Zakład Pryszczycy Państwowego Instytutu Weterynaryjnego – Państwowego Instytutu Badawczego, Zduńska Wola | Polónia |
 | RO | Roménia | Institutul de Diagnostic și Sănătate Animală, București | Roménia |
-| UK | Reino Unido | Institute for Animal Health, Pirbright | Reino Unido Estónia Finlândia Irlanda Letónia Malta Eslovénia Suécia |
+| [▼M9](http://publications.europa.eu/resource/celex/32012D0766) |  |  |  |
+| RU | Reino Unido | The Pirbright Institute | Reino Unido Estónia Finlândia Irlanda Letónia Malta Eslovénia Suécia |

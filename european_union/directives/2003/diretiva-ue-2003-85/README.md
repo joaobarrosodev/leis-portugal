@@ -23,3 +23,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2010-08-10 | DECISÃO DA COMISSÃO de 9 de Agosto de 2010 |
 | 2011-01-08 | Decisão da Comissão de 7 de Janeiro de 2011 |
 | 2011-06-28 | DECISÃO DE EXECUÇÃO DA COMISSÃO de 27 de Junho de 2011 |
+| 2012-12-11 | DECISÃO DE EXECUÇÃO DA COMISSÃO de 7 de dezembro de 2012 |

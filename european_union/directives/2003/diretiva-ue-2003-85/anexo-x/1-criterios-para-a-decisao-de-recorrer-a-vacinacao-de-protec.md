@@ -1,4 +1,4 @@
-### 1. Critérios para a decisão de recorrer à vacinação de protecção ([^44^](http://publications.europa.eu/resource/cellar/6a37b7b1-821d-40dc-b252-8c36ad6d32eb.0018.03/DOC_1#E0044))
+### 1. Critérios para a decisão de recorrer à vacinação de protecção ([^44^](http://publications.europa.eu/resource/cellar/96692954-bbea-4074-bcfb-ba7c371d4e6e.0018.03/DOC_1#E0044))
 
 | Critérios | Decisão |  |
 | --- | --- | --- |
