@@ -2,10 +2,12 @@
 
 Compete ao fiscal único:
 
-a) Acompanhar e controlar com regularidade o cumprimento das leis e regulamentos aplicáveis, a execução orçamental, a situação económica, financeira e patrimonial do IDR e analisar a sua contabilidade;
+a) Acompanhar e controlar com regularidade o cumprimento das leis e regulamentos aplicáveis, a execução orçamental, a situação económica, financeira e patrimonial do IDR, IP-RAM e analisar a sua contabilidade;
 
 b) Emitir parecer sobre o relatório de gestão do exercício e contas de gerência, incluindo documentos de certificação legal de contas;
 
-c) Emitir parecer sobre qualquer assunto que lhe seja submetido pelo presidente do IDR;
+c) Emitir parecer sobre qualquer assunto que lhe seja submetido pelo presidente do conselho diretivo do IDR, IP-RAM;
 
-d) Exercer as demais competências previstas no artigo 28.º da Lei n.º 3/2004, de 15 de Janeiro, alterado pelo Decreto-Lei n.º 105/2007, de 3 de Abril.
+d) Exercer as demais competências previstas na Lei nº 3/2004, de 15 de janeiro, na sua atual redação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 38/2012/M - Diário da República n.º 241/2012, Série I de 2012-12-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/38-2012-189963), em vigor a partir de 2012-12-14

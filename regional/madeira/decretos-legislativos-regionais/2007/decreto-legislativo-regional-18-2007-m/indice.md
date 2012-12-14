@@ -20,15 +20,19 @@
 
 #### Secção I — De direcção
 
-[Artigo 8.º — Nomeação](artigo-0008.md)
+[Artigo 8.º — Composição, designação e competências](artigo-0008.md)
+
+[Artigo 6.º — Órgãos](artigo-0006.md)
+
+[Artigo 7.º — Estatutos](artigo-0007.md)
 
 [Artigo 9.º — Competências do presidente](artigo-0009.md)
 
-[Artigo 10.º — Competências dos vice-presidentes](artigo-0010.md)
+[Artigo 10.º — Competências dos vogais](artigo-0010.md)
 
 #### Secção II — De fiscalização
 
-[Artigo 11.º — Nomeação, remuneração e mandato](artigo-0011.md)
+[Artigo 11.º — Função, designação, remuneração e mandato](artigo-0011.md)
 
 [Artigo 12.º — Competências](artigo-0012.md)
 
@@ -48,6 +52,8 @@
 
 [Artigo 18.º — Regime jurídico](artigo-0018.md)
 
+[Artigo 18.º-A — Recrutamento para cargos de direção intermédia](artigo-0018-a.md)
+
 ### Capítulo VI — Disposições finais e transitórias
 
 [Artigo 19.º — Sucessão](artigo-0019.md)
@@ -59,3 +65,5 @@
 [Artigo 22.º — Norma revogatória](artigo-0022.md)
 
 [Artigo 23.º — Entrada em vigor](artigo-0023.md)
+
+[Assinatura](assinatura.md)
