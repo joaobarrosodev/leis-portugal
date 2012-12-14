@@ -1,0 +1,3 @@
+###### Artigo 61.º — Medidas de aplicação
+
+A pedido de um Estado-Membro, de uma entidade reguladora ou por iniciativa própria, a Comissão analisa as medidas específicas adotadas pelas autoridades nacionais relacionadas com a aplicação da presente diretiva no que se refere às condições de acesso à infraestrutura e aos serviços ferroviários, à concessão de licenças às empresas ferroviárias, à tarifação da utilização da infraestrutura e à repartição da capacidade no prazo de 12 meses a contar da adoção dessas medidas. No prazo de quatro meses a contar da receção desse pedido, a Comissão decide, pelo procedimento a que se refere o artigo 62.º, n.º 2, se a medida em causa pode continuar a ser aplicada.

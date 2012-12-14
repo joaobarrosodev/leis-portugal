@@ -1,0 +1,9 @@
+###### Artigo 10.º — Condições de acesso à infraestrutura ferroviária
+
+1. As empresas ferroviárias beneficiam do direito de acesso, em condições equitativas, não discriminatórias e transparentes, às infraestruturas ferroviárias de todos os Estados-Membros para fins de exploração de todo o tipo de serviços de transporte ferroviário de mercadorias. Esse direito inclui o acesso às infraestruturas de ligação aos portos marítimos e fluviais e a outras instalações de serviço a que se refere o Anexo II, ponto 2, e às infraestruturas que sirvam ou possam servir mais de um cliente final.
+
+2. As empresas ferroviárias beneficiam do direito de acesso às infraestruturas ferroviárias de todos os Estados-Membros para a exploração de serviços internacionais de transporte de passageiros. Durante um serviço internacional de transporte de passageiros, as empresas ferroviárias podem embarcar e desembarcar passageiros em qualquer estação situada ao longo do trajeto internacional, nomeadamente em estações situadas no mesmo Estado-Membro. Esse direito inclui o acesso às infraestruturas de ligação das instalações de serviço a que se refere o Anexo II, ponto 2.
+
+3. A pedido das autoridades competentes relevantes ou das empresas ferroviárias interessadas, a entidade ou entidades reguladoras competentes a que se refere o artigo 55.º determinam se o objetivo principal do serviço é o transporte de passageiros entre estações situadas em Estados-Membros diferentes.
+
+4. Com base na experiência das entidades reguladoras, das autoridades competentes e das empresas ferroviárias, e nas atividades da rede a que se refere o artigo 57.º, n.º 1, a Comissão deve adotar, até de 16 de dezembro de 2016, medidas que especifiquem o procedimento e os critérios a seguir para efeitos da aplicação do n.º 3 do presente artigo. Esses atos de execução são adotados pelo procedimento de exame a que se refere o artigo 62.º, n.º 3.

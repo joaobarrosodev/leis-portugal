@@ -1,0 +1,5 @@
+###### Artigo 37.º — Cooperação em matéria de regimes de tarifação em várias redes
+
+1. Os Estados-Membros devem assegurar que os gestores de infraestrutura cooperem para permitir a aplicação eficaz dos regimes de tarifação e se associem para coordenar a tarifação ou para aplicar taxas sobre a exploração de serviços ferroviários que circulem em mais do que uma rede de infraestruturas do sistema ferroviário da União. Os gestores de infraestrutura devem, nomeadamente, procurar garantir a otimização da competitividade dos serviços ferroviários internacionais e assegurar a utilização eficiente das redes ferroviárias. Para esse efeito, devem estabelecer procedimentos adequados que cumpram as regras previstas na presente diretiva.
+
+2. Para efeitos do n.º 1 do presente artigo, os Estados-Membros devem assegurar a cooperação entre os gestores de infraestrutura de modo a permitir uma aplicação eficaz das sobretaxas referidas no artigo 32.º e dos regimes de melhoria do desempenho referidos no artigo 35.º para o tráfego que circule em mais do que uma rede do sistema ferroviário da União.

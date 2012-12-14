@@ -1,0 +1,3 @@
+###### Artigo 22.º — Requisitos de cobertura da responsabilidade civil
+
+Sem prejuízo das regras da União relativas aos auxílios estatais, e nos termos dos artigos 93.º, 107.º e 108.º do TFUE, as empresas ferroviárias devem subscrever um seguro ou dispor de garantias de cobertura adequadas em condições de mercado, em conformidade com a legislação nacional e internacional, da sua responsabilidade civil em caso de acidentes, nomeadamente no que se refere a passageiros, bagagem, carga, correio e terceiros. Não obstante esta obrigação, as especificidades e o perfil de risco dos diferentes tipos de serviços, nomeadamente operações ferroviárias para fins culturais ou de património, podem ser tidos em conta.
