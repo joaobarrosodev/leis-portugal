@@ -1,0 +1,3 @@
+###### Artigo 10.º — Local de realização do estágio
+
+O estágio deve realizar-se nos estabelecimentos localizados no Norte, Centro ou Alentejo de Nível II da nomenclatura de unidades territoriais definida pelo [Decreto-Lei n.º 46/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-1989-611345), de 15 de fevereiro, com a redação dada pelos Decretos-Leis n.os [163/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/163-1999-321718), de 13 de maio, [137/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-1999-534642), de 11 de agosto, e [244/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/244-2002-424733), de 5 de novembro, e pela [Lei n.º 21/2010](https://diariodarepublica.pt/dr/detalhe/lei/21-2010-343580), de 23 de agosto.
