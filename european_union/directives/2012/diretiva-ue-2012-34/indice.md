@@ -208,4 +208,58 @@
 
 [Artigo 67.º — Destinatários](artigo-0067.md)
 
-[Notas](notas.md)
+## ANEXO I
+
+[LISTA DOS ELEMENTOS DA INFRAESTRUTURA FERROVIÁRIA](anexo-i/lista-dos-elementos-da-infraestrutura-ferroviaria.md)
+
+## ANEXO II
+
+### SERVIÇOS A PRESTAR ÀS EMPRESAS FERROVIÁRIAS
+
+[(referidos no artigo 13.º)](anexo-ii/referidos-no-artigo-13-o.md)
+
+## ANEXO III
+
+### CAPACIDADE FINANCEIRA
+
+[(referida no artigo 20.º)](anexo-iii/referida-no-artigo-20-o.md)
+
+## ANEXO IV
+
+### CONTEÚDO DAS ESPECIFICAÇÕES DA REDE
+
+[(referido no artigo 27.º)](anexo-iv/referido-no-artigo-27-o.md)
+
+## ANEXO V
+
+### PRINCÍPIOS E PARÂMETROS BÁSICOS DOS CONTRATOS ENTRE AS AUTORIDADES COMPETENTES E OS GESTORES DE INFRAESTRUTURA
+
+[(referidos no artigo 30.º)](anexo-v/referidos-no-artigo-30-o.md)
+
+## ANEXO VI
+
+### REQUISITOS RELATIVOS AOS CUSTOS E TAXAS ASSOCIADOS À INFRAESTRUTURA FERROVIÁRIA
+
+[(referidos no artigo 32.º, n.º 1, e no artigo 35.º)](anexo-vi/referidos-no-artigo-32-o-n-o-1-e-no-artigo-35-o.md)
+
+## ANEXO VII
+
+### CALENDÁRIO DO PROCESSO DE REPARTIÇÃO
+
+[(referido no artigo 43.º)](anexo-vii/referido-no-artigo-43-o.md)
+
+## ANEXO VIII
+
+### INFORMAÇÕES CONTABILÍSTICAS A APRESENTAR, MEDIANTE PEDIDO, À ENTIDADE REGULADORA
+
+[(referidas no artigo 56.º, n.º 12)](anexo-viii/referidas-no-artigo-56-o-n-o-12.md)
+
+## ANEXO IX
+
+[PARTE A](anexo-ix/parte-a.md)
+
+[PARTE B](anexo-ix/parte-b.md)
+
+[ANEXO X](anexo-x/anexo.md)
+
+[Notas](anexo-x/notas.md)
