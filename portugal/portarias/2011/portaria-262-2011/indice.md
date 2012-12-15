@@ -52,4 +52,6 @@
 
 [Artigo 25.º — Entrada em vigor](artigo-0025.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Regras técnicas gerais relativas às áreas funcionais e respectivo equipamento](anexo/anexo.md)

@@ -18,9 +18,9 @@ g) Autorização, devidamente assinada pelos pais ou por quem exerça as respons
 
 h) Identificação e contacto do médico assistente;
 
-i) Declaração médica comprovativa do estado de saúde da criança e outras informações tais como dieta, medicação, alergias;
+i) Declaração médica em caso de patologia que determine a necessidade de cuidados especiais;
 
-j) Comprovação da situação das vacinas e grupo sanguíneo;
+j) Comprovação da situação das vacinas;
 
 l) Informação sobre a situação sociofamiliar;
 
@@ -31,3 +31,5 @@ n) Registo da data e motivo da cessação ou rescisão do contrato de prestaçã
 2 - O processo individual é de acesso restrito e deve ser permanentemente actualizado, assegurando a creche o seu arquivo em conformidade com a legislação vigente.
 
 3 - O processo individual da criança pode, quando solicitado, ser consultado pelos pais ou por quem exerça as responsabilidades parentais.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 411/2012 - Diário da República n.º 242/2012, Série I de 2012-12-14](https://diariodarepublica.pt/dr/detalhe/portaria/411-2012-189958), em vigor a partir de 2012-12-15
