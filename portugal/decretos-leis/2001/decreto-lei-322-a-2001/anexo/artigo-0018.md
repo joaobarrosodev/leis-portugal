@@ -26,9 +26,19 @@
 
 3.1 - Processo e registo de casamento - (euro) 120;
 
-3.2 - Processo e registo de casamento não urgente celebrado, a pedido das partes, fora da conservatória ou nesta, mas fora do horário de funcionamento dos serviços ou em sábado, domingo ou dia feriado com o transporte assegurado pelos interessados ou com acordo estabelecido com os interessados relativamente às despesas de transporte - (euro) 190;
+3.2 - Processo e registo de casamento não urgente
 
-3.3 - Os emolumentos previstos nos n.os 3.1 e 3.2 são devidos à conservatória organizadora do processo de casamento, ainda que um ou mais dos restantes atos previstos no número anterior sejam promovidos ou efetuados noutras conservatórias.
+celebrado, a pedido das partes, fora da conservatória
+
+ou nesta, mas fora do horário de funcionamento dos
+
+serviços ou em sábado, domingo ou dia feriado com o transporte assegurado pelos interessados ou com acordo
+
+estabelecido com os interessados relativamente às despesas
+
+de transporte — € 200;
+
+3.3 - (Revogado.)
 
 3.4 - Os emolumentos previstos nos números anteriores incluem, consoante os casos:
 
@@ -54,7 +64,7 @@ h) O assento de casamento ou o assento de transcrição de casamento lavrado no 
 
 3.4.3 - Processo de suprimento de autorização para casamento de menores - (euro) 60;
 
-3.5 - Os emolumentos previstos nos n.os 3.1 a 3.3 são devidos à conservatória organizadora do processo de casamento ainda que um ou mais dos restantes actos previstos no número anterior sejam promovidos ou efectuados noutras conservatórias.
+3.5 - Os emolumentos previstos nos n.os 3.1 e 3.2 são devidos à conservatória organizadora do processo de casamento, ainda que um ou mais dos restantes atos previstos no número anterior sejam promovidos ou efetuados noutras conservatórias.
 
 4 - Convenções antenupciais, a sua alteração ou revogação, se for convencionado um dos regimes tipo previstos no Código Civil - (euro) 100.
 
@@ -82,11 +92,11 @@ c) (Revogada.)
 
 § 1.º O emolumento previsto neste número inclui:
 
-a) (Revogada.)
+a) (Revogado.)
 
-b) (Revogada.)
+b) (Revogado.)
 
-c) (Revogada.)
+c) (Revogado.)
 
 d) A autorização de uso de apelidos do ex-cônjuge.
 
@@ -122,9 +132,9 @@ b) Por cada bem, além do primeiro, adjudicado a cada partilhante, (euro) 30 por
 
 § 1.º (Revogado.)
 
-a) (Revogada.)
+a) (Revogado.)
 
-b) (Revogada.)
+b) (Revogado.)
 
 § 2.º (Revogado.)
 
@@ -184,7 +194,7 @@ b) Por cada bem, além do primeiro, adjudicado a cada partilhante (euro) 30 por 
 
 7.1.4 - (Revogado.)
 
-7.2 - Certificado de nacionalidade - (euro) 50;
+7.2 - Certificado de nacionalidade - (euro) 35;
 
 7.3 - Fotocópia não certificada, por cada página ou fracção - (euro) 1.
 
@@ -245,6 +255,8 @@ c) (Revogado.)
 13.4 - Os emolumentos previstos nos n.os 13.1.1, 13.1.2, 13.2 e 13.3 constituem receita do IRN, I. P., e do IGFEJ, I. P., na proporção de 85 % e 15 %, respetivamente;
 
 13.5 - Os emolumentos previstos nos n.os 13.1.3 e 13.3.2 constituem receita do IRN, I. P.
+
+> Retificado pelo/a [Declaração de Retificação n.º 65/2012 - Diário da República n.º 222/2012, Série I de 2012-11-16](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/65-2012-191097), em vigor a partir de 2002-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 209/2012 - Diário da República n.º 182/2012, Série I de 2012-09-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2012-176071), em vigor a partir de 2012-10-01
 

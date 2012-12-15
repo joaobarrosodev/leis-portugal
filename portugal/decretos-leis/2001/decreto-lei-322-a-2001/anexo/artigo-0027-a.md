@@ -66,9 +66,9 @@ imputáveis aos serviços - (euro) 50.
 
 título de emolumentos pessoais, quando estes sejam devidos.
 
-11 - Constitui receita do IRN, I. P., metade dos emolumentos previstos neste artigo, assim como os
+11 - Constitui receita do IRN, I. P., metade dos emolumentos previstos neste artigo, assim como os emolumentos cobrados por força dos n.os 4, 5, 6, 8 e 9.
 
-emolumentos cobrados por força dos n.os 4, 5, 6, 8 e 9.
+> Rectificado pelo/a [Declaração de Retificação n.º 65/2012 - Diário da República n.º 222/2012, Série I de 2012-11-16](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/65-2012-191097), em vigor a partir de 2002-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 209/2012 - Diário da República n.º 182/2012, Série I de 2012-09-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2012-176071), em vigor a partir de 2012-10-01
 

@@ -136,6 +136,8 @@ Pela decisão do procedimento, incluindo o registo - (euro) 300.
 
 26 - As taxas previstas no n.º 13 constituem receita do IRN, I. P.
 
+> Rectificado pelo/a [Declaração de Retificação n.º 65/2012 - Diário da República n.º 222/2012, Série I de 2012-11-16](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/65-2012-191097), em vigor a partir de 2002-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 209/2012 - Diário da República n.º 182/2012, Série I de 2012-09-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2012-176071), em vigor a partir de 2012-10-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 99/2010 - Diário da República n.º 171/2010, Série I de 2010-09-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2010-344272), em vigor a partir de 2010-10-01
