@@ -44,10 +44,12 @@
 
 ### Capítulo IV — Disposições finais e transitórias
 
-[Artigo 18.º — Formulários e notificações](artigo-0018.md)
+[Artigo 18.º — Desmaterialização de atos e procedimentos](artigo-0018.md)
 
 [Artigo 19.º — Regiões Autónomas](artigo-0019.md)
 
 [Artigo 20.º — Norma revogatória](artigo-0020.md)
 
 [Artigo 21.º — Entrada em vigor](artigo-0021.md)
+
+[Assinatura](assinatura.md)
