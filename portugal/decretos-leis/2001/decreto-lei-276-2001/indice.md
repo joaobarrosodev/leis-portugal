@@ -8,11 +8,29 @@
 
 [Artigo 2.º — Definições](artigo-0002.md)
 
-[Artigo 3.º — Licença de funcionamento](artigo-0003.md)
+[Artigo 3.º — Procedimento para o exercício da atividade de exploração de alojamentos](artigo-0003.md)
 
-[Artigo 3.º-A — Suspensão ou cancelamento da licença de funcionamento](artigo-0003-a.md)
+[Artigo 3.º-A — Mera comunicação prévia](artigo-0003-a.md)
 
-[Artigo 4.º — Assessoria técnica e assistência médico-veterinária](artigo-0004.md)
+[Artigo 3.º-B — Permissão administrativa](artigo-0003-b.md)
+
+[Capítulo 3.º-C — Instrução do processo de permissão administrativa](capitulo-3-o-c.md)
+
+[Artigo 3.º-D — Decisão](artigo-0003-d.md)
+
+[Artigo 3.º-E — Divulgação dos alojamentos](artigo-0003-e.md)
+
+[Artigo 3.º-F — Alteração de funcionamento dos alojamentos](artigo-0003-f.md)
+
+[Artigo 3.º-G — Suspensão de atividade e encerramento dos alojamentos](artigo-0003-g.md)
+
+[Artigo 3.º-H — Permissão de reabertura após suspensão da atividade](artigo-0003-h.md)
+
+[Artigo 3.º-I — Divulgação da suspensão de atividade, do encerramento e da reabertura de alojamento](artigo-0003-i.md)
+
+[Artigo 3.º-J — Reconhecimento mútuo](artigo-0003-j.md)
+
+[Artigo 4.º — Médico veterinário responsável pelo alojamento](artigo-0004.md)
 
 [Artigo 5.º — Manutenção de registos de alojamentos](artigo-0005.md)
 
@@ -86,7 +104,7 @@
 
 [Artigo 37.º — Fêmeas prenhes e ninhadas](artigo-0037.md)
 
-[Artigo 38.º — Pessoal auxiliar](artigo-0038.md)
+[Artigo 38.º — Pessoal auxiliar e assistência médico-veterinária](artigo-0038.md)
 
 ### Capítulo IV — Normas para os alojamentos de hospedagem sem fins lucrativos e centros de recolha
 
@@ -158,7 +176,9 @@
 
 [Artigo 65.º — Recusa ou suspensão de licenças](artigo-0065.md)
 
-### Capítulo X — Fiscalização, inspecção e contra-ordenações
+### Capítulo X — Fiscalização, plano de controlo e contraordenações
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 260/2012 - Diário da República n.º 240/2012, Série I de 2012-12-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-2012-190815), em vigor a partir de 2012-12-17
 
 #### Secção I — Disposições gerais
 
@@ -166,7 +186,9 @@
 
 [Artigo 66.º-A — Identificação do agente](artigo-0066-a.md)
 
-[Artigo 67.º — Inspecções](artigo-0067.md)
+[Artigo 67.º — Plano de controlo](artigo-0067.md)
+
+[Artigo 67.º-A — Acesso ao alojamento](artigo-0067-a.md)
 
 #### Secção II — Das contra-ordenações
 
@@ -178,9 +200,13 @@
 
 [Artigo 71.º — Afectação do produto das coimas](artigo-0071.md)
 
-[Artigo 72.º — Competências das Regiões Autónomas dos Açores e da Madeira](artigo-0072.md)
+### Capítulo XI — Disposições complementares e finais
 
-### Capítulo XI — Disposições finais
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 260/2012 - Diário da República n.º 240/2012, Série I de 2012-12-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-2012-190815), em vigor a partir de 2012-12-17
+
+[Artigo 71.º-A — Cooperação administrativa](artigo-0071-a.md)
+
+[Artigo 72.º — Regiões Autónomas](artigo-0072.md)
 
 [Artigo 73.º — Taxas](artigo-0073.md)
 

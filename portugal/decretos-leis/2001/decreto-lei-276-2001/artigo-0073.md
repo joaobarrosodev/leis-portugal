@@ -1,10 +1,12 @@
 ###### Artigo 73.º — Taxas
 
-1 - Pelos custos inerentes à emissão da licença de funcionamento dos alojamentos e sua renovação nos termos do artigo 3.º, com excepção dos que sejam propriedade de associações zoófilas legalmente constituídas e sem fins lucrativos e de centros de recolha oficiais, é devida uma taxa a pagar pelos requerentes.
+1 - Pelos atos e serviços relativos a procedimentos previstos no presente diploma são devidas taxas, a fixar por portaria conjunta dos membros do Governo responsáveis pelas áreas das finanças e da agricultura.
 
-2 - A taxa devida pela aprovação dos alojamentos constitui receita da DGV.
+2 - As taxas a que se refere o número anterior constituem receitas próprias da DGAV.
 
-3 - Por despacho conjunto dos Ministros de Estado e das Finanças, do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional e da Agricultura, do Desenvolvimento Rural e das Pescas, serão fixados os custos específicos a serem tomados em conta no cálculo das taxas, o montante das taxas a cobrar, bem como os aspectos administrativos do pagamento das mesmas.
+3 - (Revogado).
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 260/2012 - Diário da República n.º 240/2012, Série I de 2012-12-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-2012-190815), em vigor a partir de 2012-12-17
 
 > Alterado pelo/a Artigo 21.º do/a [Decreto-Lei n.º 265/2007 - Diário da República n.º 141/2007, Série I de 2007-07-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-2007-636746), em vigor a partir de 2007-07-25
 
