@@ -4,21 +4,21 @@ Para efeitos da presente directiva, entende-se por:
 
 1. Fuelóleo pesado,
 
-— qualquer combustível líquido derivado do petróleo, com exclusão dos combustíveis navais, abrangido pelos códigos NC 2710 19 51 a 2710 19 69, ou
+— um combustível líquido derivado do petróleo, com exclusão dos combustíveis navais, abrangido pelos códigos NC 2710 19 51 a 2710 19 68, 2710 20 31, 2710 20 35, 2710 20 39, ou
 
-— ou qualquer combustível líquido derivado do petróleo (à excepção do gasóleo, tal como definido nos n.^os^ 2 e 3 que, dado o seu intervalo de destilação, fique abrangido na categoria de óleo pesado destinado a ser utilizado como combustível e do qual menos de 65 % em volume (incluindo perdas) destile a 250.ºC pelo método ASTM D86. Se as condições de destilação não puderem ser determinadas pelo método ASTM D86, o produto petrolífero será igualmente classificado como fuelóleo pesado.
+— um combustível líquido derivado do petróleo, com exceção do gasóleo, tal como definido nos pontos 2 e 3, que, dado o seu intervalo de destilação, fique abrangido na categoria de óleo pesado destinado a ser utilizado como combustível e do qual menos de 65 % em volume (incluindo perdas) destile a 250 °C pelo método ASTM D86. Se as condições de destilação não puderem ser determinadas pelo método ASTM D86, o produto petrolífero é igualmente classificado como fuelóleo pesado;
 
 2. Gasóleo,
 
-— qualquer combustível líquido derivado do petróleo, com exclusão dos combustíveis navais, abrangido pelos códigos NC 2710 19 25, 2710 19 29, 2710 19 45 ou 2710 19 49, ou
+— um combustível líquido derivado do petróleo, com exclusão dos combustíveis navais, abrangido pelos códigos NC 2710 19 25, 2710 19 29, 2710 19 47, 2710 19 48, 2710 20 17 ou 2710 20 19, ou
 
-— qualquer combustível líquido derivado do petróleo, com exclusão dos combustíveis navais, do qual menos de 65% em volume (incluindo perdas) destile a 250ºC e pelo menos 85% em volume (incluindo perdas) destile a 350ºC pelo método ASTM D86.
+— um combustível líquido derivado do petróleo, com exclusão dos combustíveis navais, do qual menos de 65 % em volume (incluindo perdas) destile a 250 °C e pelo menos 85 % em volume (incluindo perdas) destile a 350 °C pelo método ASTM D86.
 
-3. Combustível naval, qualquer combustível líquido derivado do petróleo destinado a utilização ou utilizado a bordo de um navio, incluindo os combustíveis definidos na norma ISO 8217. Inclui qualquer combustível liquido derivado do petróleo utilizado a bordo de embarcações de navegação interior ou de recreio, definidas na Directiva 97/68/CE do Parlamento Europeu e do Conselho, de 16 de Dezembro de 1997, relativa à aproximação das legislações dos Estados-Membros respeitantes a medidas contra a emissão de poluentes gasosos e de partículas pelos motores de combustão interna a instalar em máquinas móveis não rodoviárias ([^10^](http://publications.europa.eu/resource/cellar/d463b84d-2fc6-48e0-909a-2480372c2396.0018.03/DOC_1#E0010)), e na Directiva 94/25/CE do Parlamento Europeu e do Conselho, de 16 de Junho de 1994, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados-Membros respeitantes às embarcações de recreio ([^11^](http://publications.europa.eu/resource/cellar/d463b84d-2fc6-48e0-909a-2480372c2396.0018.03/DOC_1#E0011)), quando no mar.
+3. Combustível naval, qualquer combustível líquido derivado do petróleo destinado a utilização ou utilizado a bordo de um navio, incluindo os combustíveis definidos na norma ISO 8217. Inclui qualquer combustível liquido derivado do petróleo utilizado a bordo de embarcações de navegação interior ou de recreio, definidas na Directiva 97/68/CE do Parlamento Europeu e do Conselho, de 16 de Dezembro de 1997, relativa à aproximação das legislações dos Estados-Membros respeitantes a medidas contra a emissão de poluentes gasosos e de partículas pelos motores de combustão interna a instalar em máquinas móveis não rodoviárias ([^10^](http://publications.europa.eu/resource/cellar/384d9bc0-dfb8-4e7a-b2a1-494e35421a00.0018.03/DOC_1#E0010)), e na Directiva 94/25/CE do Parlamento Europeu e do Conselho, de 16 de Junho de 1994, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados-Membros respeitantes às embarcações de recreio ([^11^](http://publications.europa.eu/resource/cellar/384d9bc0-dfb8-4e7a-b2a1-494e35421a00.0018.03/DOC_1#E0011)), quando no mar.
 
-3*A*. Óleo diesel naval, qualquer combustível naval cuja viscosidade ou densidade se situem nos intervalos definidos para as categorias DMB e DMC na tabela I da ISO 8217.
+3*A*. Óleo diesel naval, qualquer combustível naval correspondente à definição da categoria DMB no quadro I da norma ISO 8217, com exceção da referência ao teor de enxofre.
 
-3*B*. Gasóleo naval, qualquer combustível naval cuja viscosidade ou densidade se situem nos intervalos definidos para as categorias DMX e DMA na tabela I da ISO 8217.
+3*B*. Gasóleo naval, qualquer combustível naval correspondente à definição das categorias DMX, DMA e DMZ no quadro I da norma ISO 8217, com exceção da referência ao teor de enxofre.
 
 3*C*. MARPOL, a Convenção Internacional para a prevenção da poluição por navios, de 1973, alterada pelo protocolo de 1978.
 
@@ -46,7 +46,7 @@ ii) com uma regularidade ou frequência claramente equiparáveis a um horário.
 
 3*L*. Regiões ultraperiféricas, os departamentos franceses ultramarinos, os Açores, a Madeira e as ilhas Canárias, enumerados no artigo 299.º do Tratado.
 
-3*M*. Tecnologia de redução de emissões, um sistema de depuração de gases de exaustão, ou qualquer outro método tecnológico verificável e aplicável.
+3*M*. Método de redução de emissões, qualquer acessório, equipamento, dispositivo ou aparelho destinado a ser instalado num navio, ou outros processos, combustíveis alternativos ou métodos de observância da regulamentação, utilizados como alternativa ao combustível naval com baixo teor de enxofre que cumpra os requisitos da presente diretiva, que sejam verificáveis, quantificáveis e fiscalizáveis.
 
 4. Método ASTM, os métodos definidos pela American Society for Testing and Materiais na edição de 1976 das definições e especificações normalizadas dos produtos petrolíferos e lubrificantes.
 

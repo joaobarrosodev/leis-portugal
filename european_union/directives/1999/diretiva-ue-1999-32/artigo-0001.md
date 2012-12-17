@@ -24,4 +24,4 @@ f) Aos combustíveis cuja utilização num navio seja necessária para o fim esp
 
 g) Aos combustíveis cuja utilização num navio seja necessária em virtude de danos causados a este ou ao seu equipamento, desde que após a ocorrência dos mesmos tenham sido tomadas todas as medidas razoáveis para prevenir ou minimizar emissões em excesso e para remediar sem demora esses danos. A presente disposição não se aplica se o armador ou o comandante tiverem agido com intenção de causar danos ou de forma irresponsável;
 
-h) Aos combustíveis utilizados a bordo de navios que empreguem tecnologias aprovadas de redução de emissões, em conformidade com o artigo 4.ºC.
+h) Sem prejuízo do artigo 3.º-A, aos combustíveis utilizados a bordo de navios que utilizem métodos de redução de emissões nos termos dos artigos 4.º-C e 4.º-E.

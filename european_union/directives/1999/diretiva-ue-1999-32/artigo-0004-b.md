@@ -1,17 +1,13 @@
-###### Artigo 4.ºB
+###### Artigo 4.º-B — Teor máximo de enxofre dos combustíveis navais utilizados pelos navios atracados em portos da União
 
-Teor máximo de enxofre dos combustíveis navais utilizados pelos navios atracados em portos comunitários
+1. Os Estados-Membros tomam as medidas necessárias para assegurar que os navios atracados em portos da União não utilizam combustíveis navais cujo teor de enxofre seja superior a 0,10 %, em massa, dando à tripulação tempo suficiente para terminar as eventuais operações de substituição do combustível, o mais depressa possível depois da atracagem e o mais tarde possível antes da partida.
 
-1. Os Estados-Membros tomarão todas as medidas necessárias para garantir que, a partir de 1 de Janeiro de 2010, os seguintes navios não utilizem combustíveis navais cujo teor de enxofre seja superior a 0,1% em massa:
+Os Estados-Membros exigem que o tempo passado em operações de substituição de combustível fique registado no diário de bordo dos navios.
 
-b) Navios atracados em portos comunitários, dando à tripulação tempo suficiente para terminar uma eventual operação de substituição do combustível o mais depressa possível depois da atracagem e o mais tarde possível antes da partida.
+2. O n.º 1 não se aplica:
 
-2. O n.º 1 não é aplicável:
+a) Caso, de acordo com horários publicados, se preveja que os navios estejam atracados por menos de duas horas;
 
-a) Sempre que, em conformidade com horários publicados, se preveja que os navios estejam atracados por menos de duas horas;
+b) Aos navios que desliguem todas as máquinas e sejam alimentados a partir das redes de eletricidade terrestres quando se encontram atracados em portos.
 
-c) Até 1 de Janeiro de 2012, aos navios enumerados no anexo que efectuem serviços exclusivamente no território da República Helénica;
-
-d) Aos navios que desliguem todas as máquinas e sejam alimentados a partir das redes de electricidade em terra quando se encontram atracados em portos.
-
-3. Com efeitos a partir de 1 de Janeiro de 2010, os Estados-Membros assegurarão que não seja colocado no mercado nos respectivos territórios gasóleo naval cujo teor de enxofre seja superior a 0,1% em massa.
+3. Os Estados-Membros asseguram que não seja colocado no mercado, nos respetivos territórios, gasóleo naval cujo teor de enxofre seja superior a 0,10 %, em massa.

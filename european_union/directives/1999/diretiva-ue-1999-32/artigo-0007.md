@@ -2,38 +2,14 @@
 
 Relatórios e revisão
 
-1. Os Estados-Membros apresentarão à Comissão, até 30 de Junho de cada ano, um relatório sucinto sobre o teor de enxofre dos combustíveis líquidos abrangidos pela presente directiva utilizados no respectivo território durante o ano civil anterior, baseado nos resultados das amostragens, análises e vistorias efectuadas em conformidade com o artigo 6.º O relatório incluirá o registo do número total de amostras analisadas por tipo de combustível e indicará a quantidade correspondente de combustível utilizada e o teor de enxofre médio calculado. Os Estados-Membros devem igualmente comunicar o número de vistorias efectuadas a bordo dos navios e registar o teor de enxofre médio dos combustíveis navais não abrangidos pela presente directiva em 11 de Agosto de 2005 e utilizados no respectivo território.
+1. Os Estados-Membros apresentam à Comissão, até 30 de junho de cada ano, com base nos resultados das colheitas de amostras, análises e vistorias efetuadas nos termos do artigo 6.º, um relatório referente ao ano anterior, relativo à observância das normas de teor de enxofre estabelecidas na presente diretiva.
 
-2. Com base, nomeadamente:
+Com base nos relatórios recebidos de acordo com o primeiro parágrafo do presente número e nas notificações relativas à não disponibilidade de combustível naval conforme com a presente diretiva, apresentados pelos Estados-Membros nos termos do artigo 4.º-A, n.º 5-B, quinto parágrafo, a Comissão, no prazo de 12 meses a contar da data referida no primeiro parágrafo do presente número, elabora e publica um relatório sobre a aplicação da presente diretiva. A Comissão avalia a necessidade de um novo reforço das disposições relevantes da presente diretiva e apresenta propostas legislativas apropriadas para o efeito.
 
-a) Nos relatórios anuais apresentados nos termos do n.º 1;
+1a. A Comissão pode adotar atos de execução no que respeita às informações a inserir no relatório e ao modelo deste. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 9.º, n.º 2.
 
-b) Nas tendências observadas a nível da qualidade do ar, da acidificação, dos custos dos combustíveis e da transferência modal;
+2. Até 31 de dezembro de 2013, a Comissão apresenta um relatório ao Parlamento Europeu e ao Conselho, que deve ser acompanhado, se for caso disso, de propostas legislativas. No seu relatório, a Comissão considera o potencial de redução da poluição atmosférica, tendo nomeadamente em conta: os relatórios anuais apresentados nos termos dos n.^os^ 1 e 1-A, a qualidade do ar observada e a acidificação, os custos de combustível, o potencial impacto económico e a transferência modal observada, bem como o progresso na redução das emissões provenientes dos navios.
 
-c) Nos progressos da redução de emissões de óxidos de enxofre pelos navios através dos mecanismos da OMI, na sequência de iniciativas comunitárias a este respeito;
+3. A Comissão, em cooperação com os Estados-Membros e com as partes interessadas, desenvolve, até 31 de dezembro de 2012, medidas apropriadas, incluindo as identificadas no documento de trabalho da Comissão de 16 de setembro de 2011 intitulado «Redução das emissões poluentes do transporte marítimo e a caixa de ferramentas para o transporte aquático sustentável», que promovam a observância das normas ambientais previstas na presente diretiva e que minimizem os eventuais impactos ambientais.
 
-d) Numa nova avaliação custo-eficácia que inclua os benefícios ambientais directos e indirectos das medidas contidas no n.º 4 do artigo 4.ºA, e de outras eventuais medidas de redução das emissões; e
-
-e) Na aplicação do artigo 4.ºC,
-
-a Comissão apresentará um relatório ao Parlamento Europeu e ao Conselho, até 2008.
-
-A Comissão poderá fazer acompanhar este relatório de propostas de alteração da presente directiva, nomeadamente no que respeita:
-
-— a uma segunda fase dos valores-limite de enxofre estabelecidos para cada categoria de combustível, e
-
-— tendo em conta os trabalhos da OMI, às zonas marítimas em que devem ser utilizados combustíveis navais com baixo teor de enxofre.
-
-A Comissão tomará em particular consideração propostas que visem:
-
-a) A designação de zonas adicionais de controlo das emissões de SOx;
-
-b) A redução, se possível para 0,5%, dos limites do teor de enxofre nos combustíveis navais utilizados nas zonas de controlo das emissões de SOx;
-
-c) A adopção de medidas alternativas ou complementares.
-
-3. Até 31 de Dezembro de 2005, a Comissão apresentará ao Parlamento Europeu e ao Conselho um relatório sobre a possibilidade de utilização de instrumentos económicos, incluindo mecanismos tais como taxas diferenciadas e taxas ao quilómetro, licenças de emissão negociáveis e compensação de emissões.
-
-A Comissão pode equacionar a possibilidade de apresentar propostas relativas a instrumentos económicos enquanto medidas alternativas ou complementares no contexto da revisão de 2008, desde que os benefícios para o ambiente e a saúde possam ser claramente demonstrados.
-
-4. A Comissão aprova as alterações necessárias para efeitos de adaptação técnica dos pontos 1, 2, 3, 3A, 3B e 4 do artigo 2.º ou ao n.º 2 do artigo 6.º ao progresso técnico e científico. Essas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2 do artigo 9.º. Essas adaptações não podem ter como resultado a modificação directa do âmbito de aplicação da presente directiva ou dos limites do teor de enxofre dos combustíveis especificados na presente directiva.
+4. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 9.º-A no que diz respeito à adaptação dos artigos 2.º, pontos 1, 2, 3, 3-A, 3-B e 4, do artigo 6.º, n.º 1a, alínea b), e do artigo 6.º, n.º 2, ao progresso científico e técnico. Essas adaptações não podem ter como resultado modificações diretas do âmbito de aplicação da presente diretiva ou dos limites do teor de enxofre dos combustíveis especificados na presente diretiva.

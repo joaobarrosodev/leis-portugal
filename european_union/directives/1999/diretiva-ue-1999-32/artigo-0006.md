@@ -1,25 +1,25 @@
-###### Artigo 6.º — Amostragens e análises
+###### Artigo 6.º — Amostragem e análise
 
-1. Os Estados-Membros tomarão todas as medidas necessárias para verificar por amostragem se o teor de enxofre dos combustíveis utilizados satisfaz o disposto nos artigos 3.º e 4.º A amostragem começará num prazo de seis meses a contar da data de entrada em vigor do limite pertinente para o teor de enxofre máximo do combustível em causa. Essa amostragem deverá ser realizada com a frequência necessária e de modo a que as amostras sejam representativas do combustível analisado.
+1. Os Estados-Membros tomam as medidas necessárias para verificar, por amostragem, se o teor de enxofre dos combustíveis utilizados satisfaz o disposto nos artigos 3.º, 3.º-A, 4.º, 4.º-A e 4.º-B. A colheita de amostras inicia-se na data de entrada em vigor do limite máximo correspondente estabelecido para o teor de enxofre do combustível. Essa colheita deve ser realizada periodicamente com a frequência e as quantidades necessárias de modo a que as amostras colhidas sejam representativas do combustível examinado e, no caso do combustível naval, do combustível que os navios estejam a utilizar nas zonas marítimas e portos em causa. As amostras devem ser analisadas sem demora injustificada.
 
-1*A*. Os Estados-Membros tomarão todas as medidas necessárias para assegurar que o teor de enxofre dos combustíveis navais satisfaça as disposições aplicáveis dos artigos 4.ºA e 4.ºB.
+1a. Devem ser utilizados os seguintes processos de colheita de amostras, análise e vistoria de combustível naval:
 
-Utilizar-se-á, da forma apropriada, cada um dos processos seguintes de amostragem, análise e vistoria:
+a) Vistoria dos diários de bordo e das guias de entrega de combustível dos navios;
 
-— amostragem do combustível naval para queima a bordo, aquando do seu fornecimento aos navios, de acordo com as directrizes da OMI, e análise do seu teor de enxofre,
+b) Colheita de amostras do combustível naval para queima a bordo, aquando do fornecimento do combustível aos navios, de acordo com as orientações para a colheita de amostras de fuelóleo a fim de determinar o cumprimento do Anexo VI revisto da Convenção MARPOL, aprovada em 17 de julho de 2009 nos termos da Resolução 182(59) do Comité para a Proteção do Meio Marinho da OMI, e análise do teor de enxofre das amostras colhidas; ou
 
-— amostragem e análise do teor de enxofre do combustível naval para queima a bordo contido nos reservatórios, quando possível, e nas amostras de bancas seladas a bordo dos navios, para determinação do seu teor de enxofre,
+c) Colheita de amostras e análise do teor de enxofre do combustível naval para queima a bordo, contido nos reservatórios, caso seja técnica e economicamente exequível, e nas amostras de combustível seladas a bordo dos navios.
 
-— vistoria do diário de bordo e das guias de entrega de combustível.
+1b. A comissão deve estar habilitada a adotar atos de execução no que respeita:
 
-A amostragem inicia-se na data de entrada em vigor do limite para o teor de enxofre máximo do combustível em causa. A amostragem deve ser realizada com a frequência necessária, em quantidade suficiente e de modo a que as amostras sejam representativas do combustível analisado e do combustível utilizado pelos navios nas zonas marítimas e nos portos pertinentes.
+a) À frequência da colheita de amostras;
 
-Os Estados-Membros tomarão também medidas razoáveis, da forma apropriada, para controlar o teor de enxofre dos combustíveis navais a que não se apliquem os artigos 4.ºA e 4.ºB.
+b) Aos métodos de colheita de amostras;
 
-2. O método de referência adoptado para a determinação do teor de enxofre é o definido pelo:
+c) À definição de amostra representativa do combustível examinado.
 
-a) Método ISO 8754 (1992) e PrEN ISO 14596 para o fuelóleo pesado e os combustíveis navais;
+Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 9.º, n.º 2.
 
-b) Método EN 24260 (1987) ISO 8754 (1992) e PrEN ISO 14596, para o gasóleo.
+2. O método de referência adotado para determinação do teor de enxofre é o método ISO 8754 (2003) ou PrEN ISO 14596 (2007).
 
-Nas arbitragens será aplicado o método PrEN ISO 14596. A interpretação estatística dos resultados da verificação do teor de enxofre dos gasóleos utilizados será feita de acordo com a norma ISO 4259 (1992).
+A fim de determinar se o combustível naval entregue aos navios e neles utilizado cumpre os limites de teor de enxofre exigidos pelos artigos 3.º-A, 4.º, 4.º-A e 4.º-B, deve utilizar-se o método de verificação de combustíveis previsto no Apêndice VI do Anexo VI da Convenção MARPOL.
