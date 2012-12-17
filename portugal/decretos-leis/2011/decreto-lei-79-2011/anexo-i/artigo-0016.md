@@ -1,6 +1,6 @@
 ###### Artigo 16.º — Comerciantes
 
-1 - Os comerciantes de animais devem estar registados, aprovados e possuir um número de autorização atribuído pela DGV.
+1 - Os comerciantes de animais devem estar registados e possuir um número de autorização, atribuído pela Direção-Geral de Alimentação e Veterinária, nos termos do disposto no artigo 11.º do Decreto-Lei n.º 142/2006, de 27 de julho, alterado pelos Decretos-Leis n.os 214/2008, de 10 de novembro, 316/2009, de 29 de outubro, e 85/2012, de 5 de abril.
 
 2 - Os comerciantes só podem negociar animais identificados, com os documentos sanitários específicos das espécies em causa e provenientes de efectivos indemnes de tuberculose, brucelose e leucose, ou animais de abate que satisfaçam as condições fixadas no presente regulamento.
 
@@ -15,3 +15,5 @@ a) O nome do proprietário, a origem, a data de compra, as categorias, o número
 b) O número de registo do transportador ou o número de licença do camião que entrega e transporta os animais;
 
 c) O nome e o endereço do comprador e o destino dos animais, cópias dos itinerários ou o número de série dos certificados sanitários.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 260/2012 - Diário da República n.º 240/2012, Série I de 2012-12-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-2012-190815), em vigor a partir de 2012-12-17

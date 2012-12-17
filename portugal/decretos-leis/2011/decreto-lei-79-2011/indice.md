@@ -32,6 +32,8 @@
 
 [Artigo 10.º — Norma revogatória](artigo-0010.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo I — [a que se refere a alínea a) do n.º 2 do artigo 1.º] Fiscalização sanitária em matéria de comércio intracomunitário de animais das espécies bovina e suína
 
 ### Capítulo I — Disposições gerais
@@ -110,6 +112,10 @@
 
 [Capítulo II — Testes para pesquisa](anexo-c-ii/capitulo-ii.md)
 
+[Secção A — Testes de imunodifusão sobre placas de ágar para pesquisa de leucose bovina enzoótica](anexo-c-ii/seccao-a.md)
+
+[Secção B — Método de padronização do antigénio](anexo-c-ii/seccao-b.md)
+
 [Secção C — Teste de imunoabsorção enzimática (Elisa) para a pesquisa de leucose bovina enzoótica](anexo-c-ii/seccao-c.md)
 
 ## Anexo II — [a que se refere a alínea b) do n.º 2 do artigo 1.º] Animais reprodutores da espécie suína
@@ -152,6 +158,10 @@
 
 ### Capítulo I — Controlo individual de suínos reprodutores
 
+[Secção A — Controlo individual numa estação](anexo-c/seccao-a.md)
+
+[Secção B — Controlo individual na exploração](anexo-c/seccao-b.md)
+
 [Secção C — Controlo da descendência ou colaterais](anexo-c/seccao-c.md)
 
 [Secção D — Controlo de contemporâneos para os reprodutores das linhagens híbridas](anexo-c/seccao-d.md)
@@ -187,6 +197,10 @@
 [Anexo C — Métodos de controlo das capacidades e de apreciação do valor genético dos ovinos e caprinos reprodutores de raça pura](anexo-c-2/anexo.md)
 
 ### Capítulo I — Controlo individual
+
+[Secção A — Controlo individual numa estação](anexo-c-2/seccao-a.md)
+
+[Secção B — Controlo individual na exploração](anexo-c-2/seccao-b.md)
 
 [Secção C](anexo-c-2/seccao-c.md)
 
@@ -315,6 +329,10 @@
 [Anexo B](anexo-b-5/anexo.md)
 
 [Capítulo I — Diagnóstico](anexo-b-5/capitulo-i.md)
+
+[Secção A — Ensaio ELISA competitiva para a detecção de anticorpos contra o vírus da peste equina (AHSV) (ensaio recomendado)](anexo-b-5/seccao-a.md)
+
+[Secção B — Ensaio ELISA indirecto para a detecção de anticorpos contra o vírus da peste equina (AHSV) (método recomendado)](anexo-b-5/seccao-b.md)
 
 [Secção C — Ensaio ELISA de bloqueio para a detecção de anticorpos contra o vírus da peste equina (AHSV) (ensaio recomendado)](anexo-b-5/seccao-c.md)
 
@@ -508,7 +526,15 @@
 
 ### Capítulo II — Instalações e funcionamento
 
+[Secção A — Estabelecimentos de selecção, de multiplicação e de criação](anexo-b-7/seccao-a.md)
+
+[Secção B — Centros de incubação](anexo-b-7/seccao-b.md)
+
 [Capítulo III — Programa de controlo sanitário das doenças](anexo-b-7/capitulo-iii.md)
+
+[Secção A — Infecções por Salmonella pullorum-gallinarum e Salmonella Arizonae](anexo-b-7/seccao-a-2.md)
+
+[Secção B — Infecções de Mycoplasma Gallisepticum e Mycoplasma Meleagridis](anexo-b-7/seccao-b-2.md)
 
 [Capítulo IV — Critérios de suspensão ou de retirada da aprovação de um estabelecimento](anexo-b-7/capitulo-iv.md)
 
@@ -718,7 +744,15 @@
 
 ### Capítulo I — Condições dos centros de colheita de sémen
 
+[Secção A — Condições de aprovação](anexo-d-2/seccao-a.md)
+
+[Secção B — Condições de fiscalização](anexo-d-2/seccao-b.md)
+
 [Capítulo II — Condições aplicáveis nos centros e estações de colheita](anexo-d-2/capitulo-ii.md)
+
+[Secção A — Garanhões](anexo-d-2/seccao-a-2.md)
+
+[Secção B — Ovinos e caprinos](anexo-d-2/seccao-b-2.md)
 
 [Secção C — Resultados positivos](anexo-d-2/seccao-c.md)
 
@@ -802,9 +836,21 @@
 
 [Capítulo IV — Testes rápidos de detecção do vírus e dos anticorpos da doença de Newcastle](anexo-c-7/capitulo-iv.md)
 
+[Secção A — Detecção do vírus da doença de Newcastle](anexo-c-7/seccao-a.md)
+
+[Secção B — Detecção de anticorpos em aves não vacinadas](anexo-c-7/seccao-b.md)
+
 ### Capítulo V — Teste de hemaglutinação (HA)
 
+[Secção A — Reagentes](anexo-c-7/seccao-a-2.md)
+
+[Secção B — Método](anexo-c-7/seccao-b-2.md)
+
 ### Capítulo VI — Teste de inibição da hemaglutinação
+
+[Secção A — Reagentes](anexo-c-7/seccao-a-3.md)
+
+[Secção B — Método](anexo-c-7/seccao-b-3.md)
 
 [Capítulo VII — Teste do índice de patogenicidade intracerebral (IPIC)](anexo-c-7/capitulo-vii.md)
 
