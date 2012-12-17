@@ -1,0 +1,3 @@
+### CRITÉRIOS DE SELECÇÃO DE DADORES DE TECIDOS E/OU CÉLULAS (EXCEPTO DADORES DE CÉLULAS REPRODUTIVAS) REFERIDOS NA ALÍNEA a) DO ARTIGO 3.º
+
+Os critérios de selecção de dadores baseiam-se numa análise dos riscos relacionados com a aplicação dos tecidos/células específicos. Devem ser identificados indicadores destes riscos por exame físico, uma análise dos antecedentes médicos e comportamentais, análises biológicas, exame *post mortem* (no caso de dadores mortos) e outras indagações adequadas. A menos que se justifique com base numa avaliação de riscos documentada, aprovada pela pessoa responsável, definida no artigo 17.º da Directiva 2004/23/CE, não devem ser aceites dádivas de dadores aos quais se apliquem os critérios seguintes:

@@ -1,0 +1,3 @@
+### 2.1. Dador vivo para fins autólogos
+
+2.1.1. Se as células ou tecidos removidos se destinarem a ser armazenados ou colocados em cultura, deve aplicar-se o mesmo conjunto mínimo de análises biológicas que se aplica aos dadores vivos para fins alogénicos. O facto de os resultados das análises serem positivos não é impeditivo de que os tecidos ou células ou qualquer outro produto deles derivado sejam armazenados, processados e reimplantados, desde que existam instalações de armazenamento isoladas e adequadas que garantam a inexistência de risco de contaminação cruzada para outros transplantes e/ou de contaminação com agentes adventícios e/ou trocas de produtos.

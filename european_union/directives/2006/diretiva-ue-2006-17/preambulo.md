@@ -8,9 +8,7 @@ A COMISSÃO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia, nomeadamente o n.º 4, alínea a), do artigo 152.º,
 
-Tendo em conta a Directiva 2004/23/CE do Parlamento Europeu e do Conselho, de 31 de Março de 2004, relativa ao estabelecimento de normas de qualidade e segurança em relação à dádiva, colheita, análise, processamento, preservação, armazenamento e distribuição de tecidos e células de origem humana [([^1])](http://publications.europa.eu/resource/cellar/6078f8c9-bd97-4fd0-86c8-5fe7621822ab.0016.03/DOC_1#ntr1-L_2006038PT.01004001-E0001), nomeadamente as alíneas b), d), e), f) e i) do artigo 28.º,
-
-Considerando o seguinte:
+Tendo em conta a Directiva 2004/23/CE do Parlamento Europeu e do Conselho, de 31 de Março de 2004, relativa ao estabelecimento de normas de qualidade e segurança em relação à dádiva, colheita, análise, processamento, preservação, armazenamento e distribuição de tecidos e células de origem humana ([^1^](http://publications.europa.eu/resource/cellar/922e1619-116f-4ea9-9e22-4cf23d187952.0017.03/DOC_1#E0001)), nomeadamente as alíneas b), d), e), f) e i) do artigo 28.º,
 
 (1) A Directiva 2004/23/CE estabelece normas de qualidade e segurança em relação à dádiva, colheita e análise de todos os tecidos e células de origem humana destinados a aplicações em seres humanos e de produtos manufacturados derivados de tecidos e células de origem humana destinados a aplicações em seres humanos, por forma a assegurar um elevado nível de protecção da saúde.
 
