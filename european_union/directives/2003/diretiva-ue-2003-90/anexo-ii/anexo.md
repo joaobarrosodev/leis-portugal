@@ -1,4 +1,4 @@
-### Lista de espécies, referidas no artigo 1.º, n.º 2, alínea b), que devem obedecer aos princípios diretores da UPOV
+## ANEXO II
 
 | Nome científico | Denominação comum | Princípios diretores UPOV |
 | --- | --- | --- |
@@ -10,7 +10,7 @@
 | *Bromus catharticus* Vahl | Bromo cevadilha | TG/180/3 de 4.4.2001 |
 | *Bromus sitchensis* Trin. | Bromo do Alasca | TG/180/3 de 4.4.2001 |
 | *Dactylis glomerata* L. | Panasco | TG/31/8 de 17.4.2002 |
-| *Festuca arundinacea* Schreber | Festuca alta | TG/39/8 de 17.4.2002 |
+| *Festuca arundinacea* Schreb. | Festuca alta | TG/39/8 de 17.4.2002 |
 | *Festuca pratensis* Huds. | Festuca dos prados | TG/39/8 de 17.4.2002 |
 | *xFestulolium Asch. et Graebn.* | Híbridos resultantes do cruzamento de uma espécie do género *Festuca* com uma espécie do género *Lolium* | TG/243/1 de 9.4.2008 |
 | *Phleum nodosum* L. | Fléolo-pequeno | TG/34/6 de 7.11.1984 |
@@ -29,11 +29,11 @@
 | *Raphanus sativus* L. var. *oleiformis* Pers. | Rabanete oleaginoso | TG/178/3 de 4.4.2001 |
 | *Arachis hypogea* L. | Amendoim | TG/93/3 de 13.11.1985 |
 | *Brassica rapa* L. var. *silvestris* (Lam.) Briggs | Nabita | TG/185/3 de 17.4.2002 |
-| *Carthamus tinctorius* L. | Sementes de cártamo | TG/134/3 de 12.10.1990 |
+| *Cannabis sativa* L. | Cânhamo | TG/276/1 de 28.3.2012 |
+| *Carthamus tinctorius* L. | Cártamo | TG/134/3 de 12.10.1990 |
 | *Gossypium* spp. | Algodão | TG/88/6 de 4.4.2001 |
 | *Papaver somniferum* L. | Papoila-dormideira | TG/166/3 de 24.3.1999 |
 | *Sinapis alba* L. | Mostarda branca | TG/179/3 de 4.4.2001 |
-| *Glycine max* (L.) Merrill | Sementes de soja | TG/80/6 de 1.4.1998 |
+| *Glycine max* (L.) Merr. | Soja | TG/80/6 de 1.4.1998 |
 | *Sorghum bicolor* (L.) Moench | Sorgo | TG/122/3 de 6.10.1989 |
-
-O texto destes princípios diretores encontra-se no sítio *web* da UPOV (www.upov.int).
+| O texto destes princípios diretores encontra-se no sítio *web* da UPOV (www.upov.int). |  |  |

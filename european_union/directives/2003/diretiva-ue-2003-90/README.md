@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2010-07-23 | DIRECTIVA 2010/46/UE |
 | 2011-07-22 | DIRECTIVA DE EXECUÇÃO 2011/68/UE |
 | 2012-03-23 | DIRETIVA DE EXECUÇÃO 2012/8/UE |
+| 2012-12-17 | DIRETIVA DE EXECUÇÃO 2012/44/UE |
