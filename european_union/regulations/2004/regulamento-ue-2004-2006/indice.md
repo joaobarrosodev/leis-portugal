@@ -74,22 +74,24 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/51adc216-3ec8-4055-9232-78d0e5a05796.0018.03/DOC_1#src.E0001)) JO C 108 de 30.4.2004, p. 86.
+> ([^1^](http://publications.europa.eu/resource/cellar/3bf4c288-7f5f-4679-a31f-d533cde57be5.0018.03/DOC_1#src.E0001)) JO C 108 de 30.4.2004, p. 86.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/51adc216-3ec8-4055-9232-78d0e5a05796.0018.03/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 20 de Abril de 2004 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 7 de Outubro de 2004.
+> ([^2^](http://publications.europa.eu/resource/cellar/3bf4c288-7f5f-4679-a31f-d533cde57be5.0018.03/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 20 de Abril de 2004 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 7 de Outubro de 2004.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/51adc216-3ec8-4055-9232-78d0e5a05796.0018.03/DOC_1#src.E0003)) JO C 224 de 1.8.1996, p. 3.
+> ([^3^](http://publications.europa.eu/resource/cellar/3bf4c288-7f5f-4679-a31f-d533cde57be5.0018.03/DOC_1#src.E0003)) JO C 224 de 1.8.1996, p. 3.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/51adc216-3ec8-4055-9232-78d0e5a05796.0018.03/DOC_1#src.E0004)) JO L 281 de 23.11.1995, p. 31. Directiva alterada pelo Regulamento (CE) n.º 1882/2003 (JO L 284 de 31.10.2003, p. 1).
+> ([^4^](http://publications.europa.eu/resource/cellar/3bf4c288-7f5f-4679-a31f-d533cde57be5.0018.03/DOC_1#src.E0004)) JO L 281 de 23.11.1995, p. 31. Directiva alterada pelo Regulamento (CE) n.º 1882/2003 (JO L 284 de 31.10.2003, p. 1).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/51adc216-3ec8-4055-9232-78d0e5a05796.0018.03/DOC_1#src.E0005)) JO L 8 de 12.1.2001, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/3bf4c288-7f5f-4679-a31f-d533cde57be5.0018.03/DOC_1#src.E0005)) JO L 8 de 12.1.2001, p. 1.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/51adc216-3ec8-4055-9232-78d0e5a05796.0018.03/DOC_1#src.E0006)) JO L 5 de 9.1.2004, p. 1. Decisão alterada dada pela Decisão n.º 786/2004/CE (JO L 138 de 30.4.2004, p. 7).
+> ([^6^](http://publications.europa.eu/resource/cellar/3bf4c288-7f5f-4679-a31f-d533cde57be5.0018.03/DOC_1#src.E0006)) JO L 5 de 9.1.2004, p. 1. Decisão alterada dada pela Decisão n.º 786/2004/CE (JO L 138 de 30.4.2004, p. 7).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/51adc216-3ec8-4055-9232-78d0e5a05796.0018.03/DOC_1#src.E0007)) JO L 184 de 17.7.1999, p. 23.
+> ([^7^](http://publications.europa.eu/resource/cellar/3bf4c288-7f5f-4679-a31f-d533cde57be5.0018.03/DOC_1#src.E0007)) JO L 184 de 17.7.1999, p. 23.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/51adc216-3ec8-4055-9232-78d0e5a05796.0018.03/DOC_1#src.E0008)) JO C 364 de 18.12.2000, p. 1.
+> ([^8^](http://publications.europa.eu/resource/cellar/3bf4c288-7f5f-4679-a31f-d533cde57be5.0018.03/DOC_1#src.E0008)) JO C 364 de 18.12.2000, p. 1.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/51adc216-3ec8-4055-9232-78d0e5a05796.0018.03/DOC_1#src.E0009)) JO L 166 de 11.6.1998, p. 51. Directiva com a última redacção que lhe foi dada pela Directiva 2002/65/CE (JO L 271 de 9.10.2002, p. 16).
+> ([^9^](http://publications.europa.eu/resource/cellar/3bf4c288-7f5f-4679-a31f-d533cde57be5.0018.03/DOC_1#src.E0009)) JO L 166 de 11.6.1998, p. 51. Directiva com a última redacção que lhe foi dada pela Directiva 2002/65/CE (JO L 271 de 9.10.2002, p. 16).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/51adc216-3ec8-4055-9232-78d0e5a05796.0018.03/DOC_1#src.E0010)) [**►M4**](http://publications.europa.eu/resource/celex/32011R0954) As directivas citadas nos pontos 6, 8 e 13 contêm disposições específicas.**◄**
+> ([^10^](http://publications.europa.eu/resource/cellar/3bf4c288-7f5f-4679-a31f-d533cde57be5.0018.03/DOC_1#src.E0010)) [**►M5**](http://publications.europa.eu/resource/celex/32011R0954) As directivas citadas nos pontos 6, 8 e 13 contêm disposições específicas.**◄**
+
+> ([^11^](http://publications.europa.eu/resource/cellar/3bf4c288-7f5f-4679-a31f-d533cde57be5.0018.03/DOC_1#src.E0011)) JO L 334, 17.12.2010, p. 1.

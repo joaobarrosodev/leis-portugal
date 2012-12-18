@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-12-19 | DIRECTIVA 2007/65/CE |
 | 2009-12-19 | DIRECTIVA 2009/136/CE |
 | 2011-10-07 | REGULAMENTO (UE) N. o 954/2011 |
+| 2012-12-18 | REGULAMENTO (UE) N. o 1177/2010 |
