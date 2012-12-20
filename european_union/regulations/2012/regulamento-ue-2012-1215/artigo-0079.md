@@ -1,0 +1,3 @@
+###### Artigo 79.º
+
+Até 11 de janeiro de 2022, a Comissão apresenta ao Parlamento Europeu, ao Conselho e ao Comité Económico e Social Europeu um relatório sobre a aplicação do presente regulamento. Esse relatório deve incluir uma avaliação da eventual necessidade de um novo alargamento das regras sobre competência judiciária a requeridos que não estejam domiciliados num Estado-Membro, tendo em conta o funcionamento do presente regulamento e a possível evolução da situação a nível internacional. O relatório deve ser acompanhado, se for caso disso, de uma proposta de alteração do presente regulamento.
