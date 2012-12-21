@@ -116,6 +116,8 @@
 
 [Artigo 46.º — Produção de efeitos](artigo-0046.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Curso Secundário de Dança](anexo-i/anexo.md)
 
 [Anexo II — Curso Secundário de Música](anexo-ii/anexo.md)

@@ -1,6 +1,6 @@
 ###### Artigo 31.º — Avaliação sumativa externa
 
-1 - Os alunos dos cursos de ensino artístico especializado nas áreas da dança e da música que pretendam prosseguir estudos no ensino superior ficam sujeitos a avaliação sumativa externa, nos termos da alínea b) do n.º 2 do artigo 29.º do Decreto-Lei n.º 139/2012, de 5 de julho.
+1 - Os alunos dos cursos de ensino artístico especializado nas áreas da dança e da música que pretendam prosseguir estudos no ensino superior ficam sujeitos a avaliação sumativa externa, nos termos da alínea c) do n.º 2 e n.º 5 do artigo 29.º do Decreto-Lei n.º 139/2012, de 5 de julho.
 
 2 - A avaliação sumativa externa é da responsabilidade dos serviços ou entidades do Ministério da Educação e Ciência designados para o efeito e compreende a realização de exames finais nacionais, regendo-se pelas normas aplicáveis aos cursos de ensino artístico especializado nas áreas da dança e da música, com as devidas adaptações, nas seguintes disciplinas:
 
@@ -13,3 +13,5 @@ b) Na disciplina bienal de Filosofia da componente de formação geral.
 4 - Os alunos dos cursos de ensino artístico especializado nos domínios das áreas da dança e da música, que se candidatem a provas de exame final nacional, fazem a sua candidatura na qualidade de autopropostos.
 
 5 - As condições de admissão às provas mencionadas no número anterior bem como os procedimentos específicos e os preceitos a observar no desenvolvimento das mesmas são os estabelecidos na legislação em vigor para os alunos do nível secundário de educação.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 419-B/2012 - Diário da República n.º 246/2012, 1º Suplemento, Série I de 2012-12-20](https://diariodarepublica.pt/dr/detalhe/portaria/419-b-2012-292693), em vigor a partir de 2012-12-21

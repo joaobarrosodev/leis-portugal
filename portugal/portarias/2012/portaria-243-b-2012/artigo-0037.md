@@ -4,7 +4,7 @@
 
 2 - A progressão nas disciplinas das componentes de formação científica e técnica-artística faz-se independentemente da progressão nas disciplinas da componente de formação geral.
 
-3 - A obtenção de classificação inferior a 10, em qualquer das disciplinas das componentes de formação científica e técnica-artística, impede a progressão na respetiva disciplina, sem prejuízo da progressão nas restantes disciplinas.
+3 - A obtenção de classificação inferior a 10, em qualquer das disciplinas das componentes de formação científica e técnica-artística, impede a progressão ou a aprovação na respetiva disciplina, sem prejuízo da progressão ou a aprovação nas restantes disciplinas.
 
 4 - Para os efeitos do disposto no n.º 1 a classificação de frequência no ano terminal das disciplinas da componente de formação geral não pode ser inferior a 8 valores.
 
@@ -25,3 +25,5 @@
 12 - Os alunos excluídos por faltas na disciplina de Educação Moral e Religiosa realizam, no final do 10.º, 11.º ou 12.º ano de escolaridade, consoante o ano em que se verificou a exclusão, uma prova especial de avaliação elaborada ao nível de escola, de acordo com a natureza da disciplina.
 
 13 - A aprovação na disciplina, na situação considerada no número anterior, verifica-se quando o aluno obtém naquela prova uma classificação igual ou superior a 10 valores.
+
+> Retificado pelo/a [Declaração de Retificação n.º 58/2012 - Diário da República n.º 198/2012, Série I de 2012-10-12](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/58-2012-176365), produz efeitos a partir de 2012-08-18

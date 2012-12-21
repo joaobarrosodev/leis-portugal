@@ -16,6 +16,8 @@ a) Através da formalização em reuniões do conselho de turma no final dos 1.�
 
 b) Através da PAA;
 
-c) Através de provas de equivalência à equivalência.
+c) Através de provas de equivalência à frequência.
 
 5 - A avaliação sumativa em cada disciplina, na PAA e na FCT, é expressa na escala de 0 a 20 valores.
+
+> Retificado pelo/a [Declaração de Retificação n.º 58/2012 - Diário da República n.º 198/2012, Série I de 2012-10-12](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/58-2012-176365), produz efeitos a partir de 2012-08-18

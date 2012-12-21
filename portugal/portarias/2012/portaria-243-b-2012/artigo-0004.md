@@ -2,7 +2,7 @@
 
 1 - Ao abrigo da sua autonomia as escolas organizam os tempos letivos na unidade que considerem mais conveniente, desde que respeitem as cargas horárias semanais, constantes dos anexos i a iv, sem prejuízo do disposto no número seguinte.
 
-2 - Os planos de estudos incluem na componente de formação científica, duas disciplinas trienais, na componente de formação técnica-artística, duas disciplinas trienais e uma disciplina bienal de opção, podendo ainda ser criada uma disciplina de oferta complementar de acordo com o previsto no artigo 5.º
+2 - Os planos de estudos incluem, consoante o curso, na componente de formação científica, duas ou três disciplinas trienais, na componente de formação técnica-artística, uma a três disciplinas trienais e uma disciplina bienal de opção, podendo ainda ser criada uma disciplina de Oferta Complementar de acordo com o previsto no artigo 5.º
 
 3 - A organização dos planos de estudos em minutos obedece às seguintes regras de gestão de tempos letivos:
 
@@ -23,3 +23,5 @@ b) A classificação obtida nestas disciplinas não é considerada para efeitos 
 6 - Após a conclusão de qualquer curso o aluno pode frequentar outro curso ou outras disciplinas do mesmo ou de outros cursos, de acordo com a oferta educativa e formativa da escola.
 
 7 - A classificação obtida nas disciplinas referidas no número anterior pode contar, por opção do aluno, para efeitos de cálculo da média final de curso, desde que a frequência seja iniciada no ano seguinte ao da conclusão do curso e as disciplinas integrem o plano de estudos do curso concluído.
+
+> Retificado pelo/a [Declaração de Retificação n.º 58/2012 - Diário da República n.º 198/2012, Série I de 2012-10-12](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/58-2012-176365), produz efeitos a partir de 2012-08-18
