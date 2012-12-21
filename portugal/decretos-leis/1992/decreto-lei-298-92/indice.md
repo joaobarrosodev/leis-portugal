@@ -532,7 +532,7 @@
 
 [Artigo 151.º — Filiais referidas no artigo 18.º](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0151.md)
 
-[Artigo 152.º — Regime de liquidação](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0152.md)
+[Artigo 152.º — Empresas-mãe de instituições de crédito e empresas de investimento sujeitas a supervisão em base consolidada](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0152.md)
 
 [Artigo 153.º — Sucursais de instituições não comunitárias](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0153.md)
 
