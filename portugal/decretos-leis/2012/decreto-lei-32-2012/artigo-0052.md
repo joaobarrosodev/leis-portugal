@@ -14,7 +14,7 @@ c) Rendimentos obtidos na gestão do Fundo de Estabilização Financeira da Segu
 
 4 - Nos termos da alínea f) do artigo 50-A.º da Lei de Enquadramento Orçamental, são autorizadas, por despacho dos membros do Governo responsáveis pelas áreas das finanças e da segurança social, as alterações orçamentais traduzidas em aumento do montante total da despesa decorrente do aumento da despesa com as prestações sociais que constituam direitos dos beneficiários do sistema de segurança social.
 
-5 - Os acréscimos de encargos relacionados com o aumento do volume de fundos sob gestão do IGFSS, I. P., inscritos no orçamento da segurança social para 2012, e que superem, por esse facto, o valor dos encargos de administração previsto no presente orçamento, são autorizados por despacho do membro do Governo responsável pela área da segurança social.
+5 - Os acréscimos de encargos relacionados com o aumento do volume de fundos sob gestão do IGFCSS, I. P., inscritos no orçamento da segurança social para 2012, e que superem, por esse facto, o valor dos encargos de administração previsto no presente orçamento, são autorizados por despacho do membro do Governo responsável pela área da segurança social.
 
 6 - Se, na execução do orçamento da segurança social para 2012, as verbas a transferir do Fundo Social Europeu para apoio de projetos de formação profissional excederem a dotação inscrita em orçamento, as alterações orçamentais decorrentes do correspondente acréscimo de despesas são autorizadas por despacho dos membros do Governo responsáveis pelas áreas das finanças, do emprego e da segurança social.
 
@@ -23,3 +23,5 @@ c) Rendimentos obtidos na gestão do Fundo de Estabilização Financeira da Segu
 8 - O acréscimo de despesas de capital decorrentes do aumento do volume de regularizações de dívidas de contribuições a instituições da segurança social, satisfeitas mediante dação em pagamento de bens móveis ou imóveis, e que superem, por esse facto, o valor inscrito no orçamento da segurança social para 2012, é autorizado por despacho do membro do Governo responsável pela área da segurança social.
 
 9 - As alterações orçamentais referidas nas alíneas c) e d) do n.º 2 do artigo 51.º da Lei de Enquadramento Orçamental, aprovada pela Lei n.º 91/2001, de 20 de agosto, alterada e republicada pela Lei n.º 52/2011, de 13 de outubro, são autorizadas pelo membro do Governo responsável pela área da segurança social.
+
+> Retificado pelo/a [Declaração de Retificação n.º 14/2012](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/14-2012-553576), publicado em 2012-03-16.
