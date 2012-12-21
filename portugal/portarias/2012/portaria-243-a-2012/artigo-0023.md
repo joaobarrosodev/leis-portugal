@@ -14,7 +14,7 @@
 
 7 - Para efeitos do número anterior, a classificação anual de frequência a atribuir a cada disciplina é a seguinte:
 
-CAF = (CF + PEA)/12
+CAF = (CF + PEA)/2
 
 em que:
 
@@ -37,3 +37,5 @@ b) Não lhes ser atribuída classificação anual de frequência nessa disciplin
 a) Considera-se o aluno aprovado ou em condições de progredir na disciplina, conforme se trate ou não do ano terminal da mesma, sem atribuição de classificação nesse ano curricular;
 
 b) Para efeitos de atribuição de classificação final de disciplina, considera-se a classificação obtida ou a média aritmética simples, arredondada às unidades, das classificações obtidas no ano ou anos em que foi atribuída classificação, exceto se a classificação final for inferior a 10 valores, caso em que o aluno deve realizar prova de equivalência à frequência.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 419-A/2012 - Diário da República n.º 246/2012, 1º Suplemento, Série I de 2012-12-20](https://diariodarepublica.pt/dr/detalhe/portaria/419-a-2012-292692), em vigor a partir de 2012-12-21

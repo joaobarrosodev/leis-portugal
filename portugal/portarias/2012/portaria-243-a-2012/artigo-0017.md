@@ -16,4 +16,6 @@ f) Um representante de associações sindicais de sectores de atividade afins ao
 
 g) Uma personalidade de reconhecido mérito na área artística do curso ou dos sectores de atividade afins ao curso.
 
-2 - O júri de avaliação necessita, para deliberar, da presença de, pelo menos, quatro elementos, estando entre eles, obrigatoriamente, o elemento a que se refere a alínea o), um dos elementos a que se referem as alíneas b) e c) e dois dos elementos a que se referem as alíneas e) a g) do número anterior, tendo o presidente voto de qualidade em caso de empate nas votações.
+2 - O júri de avaliação necessita, para deliberar, da presença de, pelo menos, quatro elementos, estando entre eles, obrigatoriamente, o elemento a que se refere a alínea a), um dos elementos a que se referem as alíneas b) e c) e dois elementos a que se referem as alíneas e) e g) do número anterior, tendo o presidente voto de qualidade em caso de empate nas votações.
+
+> Retificado pelo/a [Declaração de Retificação n.º 59/2012 - Diário da República n.º 198/2012, Série I de 2012-10-12](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/59-2012-176360), em vigor a partir de 2012-08-18

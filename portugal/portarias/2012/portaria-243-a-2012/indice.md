@@ -86,6 +86,8 @@
 
 [Artigo 34.º — Produção de efeitos](artigo-0034.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Curso de Design de Comunicação](anexo-i/anexo.md)
 
 [Anexo II — Curso de Design de Produto](anexo-ii/anexo.md)
