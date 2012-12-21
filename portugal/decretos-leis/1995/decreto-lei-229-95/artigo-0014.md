@@ -1,17 +1,19 @@
-###### Artigo 14.º
+###### Artigo 14.º — Pedido de reembolso
 
 1 - Os reembolsos do IVA são solicitados:
 
-a) Nos casos previstos nos n.os 5 e 6 do artigo 22.º do Código do Imposto sobre o Valor Acrescentado, através da declaração prevista na alínea c) do n.º 1 do artigo 28.º ou, tratando-se de sujeitos passivos abrangidos pelo regime especial dos pequenos retalhistas, na declaração referida na alínea b) do n.º 1 do artigo 67.º, ambas do mesmo Código;
+a) Nos casos previstos nos n.os 5 e 6 do artigo 22.º do Código do IVA, através da declaração prevista na alínea c) do n.º 1 do artigo 29.º ou, tratando-se de sujeitos passivos abrangidos pelo regime especial dos pequenos retalhistas, na declaração referida na alínea b) do n.º 1 do artigo 67.º, ambas do mesmo Código;
 
-b) Nos demais casos previstos na lei, em impresso de modelo aprovado.
+b) Nos demais casos previstos na lei, em formulário de modelo aprovado.
 
-2 - Apresentado o pedido de reembolso, fica o sujeito passivo impedido de proceder à dedução prevista no n.º 4 do artigo 22.º do Código do Imposto sobre o Valor Acrescentado pela respectiva importância, até à comunicação da decisão que recair sobre o pedido.
+2 - Apresentado o pedido de reembolso, fica o sujeito passivo impedido de proceder à dedução prevista no n.º 4 do artigo 22.º do Código do IVA pela respetiva importância, até à comunicação da decisão que recair sobre o pedido.
 
-3 - Os pedidos de reembolso, depois de informados sempre que se mostre conveniente, serão apreciados segundo níveis de competência a estabelecer por despacho do director-geral das Contribuições e Impostos.
+3 - Para efeitos de concessão do reembolso, são considerados apenas os pedidos que constem de declaração periódica enviada dentro do respetivo prazo legal, ainda que se trate de declaração de substituição, sem prejuízo dos respetivos acertos em conta corrente resultantes de valores apurados em declarações apresentadas para além do referido prazo.
 
-4 - Sem prejuízo da manutenção do respectivo crédito, só serão considerados os pedidos de reembolso que constem de declaração apresentada dentro do respectivo prazo legal, e, no caso da apresentação de declarações rectificativas relativas ao mesmo período de imposto, só será tomado em conta o primeiro pedido de reembolso apresentado.
+4 - Sempre que o sujeito passivo seja devedor de IVA é suspensa a concessão de reembolsos que não estejam garantidos nos termos do artigo 22.º do Código do IVA, até que o imposto seja pago ou garantido nos termos do artigo 169.º do Código de Procedimento e de Processo Tributário, aprovado pelo Decreto-Lei n.º 433/99, de 26 de outubro, sem prejuízo de poder ser efetuada a compensação com créditos tributários, nos termos do artigo 90.º deste Código.
 
-5 - Sem prejuízo do disposto no artigo 83.º-B do Código do Imposto sobre o Valor Acrescentado e sempre que o sujeito passivo seja devedor de IVA, será suspensa a concessão dos reembolsos que não estejam garantidos nos termos do n.º 7 do artigo 22.º do Código do Imposto sobre o Valor Acrescentado, até que o imposto seja pago ou garantido nos termos do artigo 169.º do Código de Procedimento e de Processo Tributário.
+5 - No caso de cessação de atividade, de alteração para um dos regimes especiais ou quando o sujeito passivo passe a praticar exclusivamente operações isentas que não conferem direito à dedução, os pedidos de reembolso apenas são considerados se solicitados em declaração apresentada dentro do prazo fixado no n.º 2 do artigo 98.º do Código do IVA.
+
+> Alterado pelo/a Artigo 10.º do/a [Lei n.º 64/2012 - Diário da República n.º 246/2012, Série I de 2012-12-20](https://diariodarepublica.pt/dr/detalhe/lei/64-2012-190201), em vigor a partir de 2012-12-21
 
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 160/2003 - Diário da República n.º 165/2003, Série I-A de 2003-07-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2005-240382), em vigor a partir de 2003-07-24

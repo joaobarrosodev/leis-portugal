@@ -1,7 +1,9 @@
-###### Artigo 7.º
+###### Artigo 7.º — Erros na liquidação
 
-Havendo erro na liquidação resultante dos factos previstos no n.º 6 do artigo 71.º do Código do Imposto sobre o Valor Acrescentado e não procedendo o sujeito passivo à respectiva regularização pela forma e nos prazos estabelecidos, deve a DSCIVA:
+Havendo erro na liquidação resultante dos factos previstos no n.º 6 do artigo 78.º do Código do IVA e não efetuando o sujeito passivo a respetiva regularização pela forma e no prazo estabelecido no Código do IVA, a Autoridade Tributária e Aduaneira procede à retificação das declarações dos sujeitos passivos e emite a liquidação adicional que se mostrar devida, nos termos do artigo 87.º do mesmo Código, sem prejuízo de proceder a compensações com eventuais créditos que se encontrem disponíveis em conta corrente.
 
-a) Enviar à repartição de finanças respectiva os elementos necessários ao cumprimento do disposto no n.º 1 do artigo 82.º, quando houver imposto entregue a menos;
+a) (Revogada.)
 
-b) Considerar como não efectuadas regularizações posteriores, sendo a diferença entre a importância constante do meio de pagamento enviado e a do imposto apurado na DSCIVA tratada nos termos dos artigos 5.º e 6.º, consoante o seu valor seja, respectivamente, negativo ou positivo.
+b) (Revogada).
+
+> Alterado pelo/a Artigo 10.º do/a [Lei n.º 64/2012 - Diário da República n.º 246/2012, Série I de 2012-12-20](https://diariodarepublica.pt/dr/detalhe/lei/64-2012-190201), em vigor a partir de 2012-12-21

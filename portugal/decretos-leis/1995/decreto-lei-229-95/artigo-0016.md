@@ -8,6 +8,8 @@
 
 4 - São aplicáveis as normas da Lei Geral Tributária e do Código de Procedimento e de Processo Tributário relativas ao procedimento de reclamação graciosa, designadamente no que se refere à matéria de competência e às regras de tramitação dos procedimentos, em tudo o que não estiver previsto nos números anteriores.
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 64/2012 - Diário da República n.º 246/2012, Série I de 2012-12-20](https://diariodarepublica.pt/dr/detalhe/lei/64-2012-190201), em vigor a partir de 2012-12-21
+
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 160/2003 - Diário da República n.º 165/2003, Série I-A de 2003-07-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/160-2003-670764), em vigor a partir de 2003-07-24
 
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 472/99 - Diário da República n.º 260/1999, Série I-A de 1999-11-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/472-1999-682986), em vigor a partir de 1999-11-13

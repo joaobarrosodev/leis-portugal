@@ -1,3 +1,5 @@
-###### Artigo 9.º
+###### Artigo 9.º — Pagamento inconsistente
 
-Sempre que na DSCIVA seja recebido algum meio de pagamento emitido à ordem da Direcção-Geral do Tesouro que não seja acompanhado da correspondente declaração periódica, sendo, no entanto, possível identificar o sujeito passivo que o enviou, deverá a respectiva importância ser considerada no pagamento do imposto que vier a mostrar-se devido.
+Sempre que for efetuado um pagamento que não corresponda a qualquer valor autoliquidado, deverá a respetiva importância ser creditada em conta corrente, para efeitos da sua compensação em imposto que venha posteriormente a mostrar-se devido.
+
+> Alterado pelo/a Artigo 10.º do/a [Lei n.º 64/2012 - Diário da República n.º 246/2012, Série I de 2012-12-20](https://diariodarepublica.pt/dr/detalhe/lei/64-2012-190201), em vigor a partir de 2012-12-21

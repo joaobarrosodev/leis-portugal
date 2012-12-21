@@ -5,3 +5,5 @@
 2 - Completado o preenchimento da declaração pelo seu sujeito passivo, deverá a mesma ser devolvida juntamente com o correspondente meio de pagamento, se for caso disso, utilizando-se o envelope referido no número anterior.
 
 3 - O não recebimento pelo sujeito passivo dos documentos referidos no n.º 1, bem como a sua inutilização, não o desobrigam do cumprimento das disposições citadas no mesmo número.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 64/2012 - Diário da República n.º 246/2012, Série I de 2012-12-20](https://diariodarepublica.pt/dr/detalhe/lei/64-2012-190201), em vigor a partir de 2012-12-21

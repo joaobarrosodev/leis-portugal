@@ -1,7 +1,15 @@
-###### Artigo 6.º
+###### Artigo 6.º — Compensação
 
-1 - Quando o valor do meio de pagamento for superior ao do imposto apurado pela DSCIVA com base nos valores indicados na declaração periódica correspondente, será a diferença daí resultante comunicada ao sujeito passivo para efeitos da sua compensação nos períodos de imposto seguintes, aplicando-se para a sua utilização a limitação temporal estabelecida no n.º 6 do artigo 71.º do Código do Imposto sobre o Valor Acrescentado, sem prejuízo do disposto no n.º 7 do mesmo artigo.
+1 - Quando o valor do pagamento efetuado for superior ao do imposto apurado com base nos valores indicados na declaração periódica correspondente, a diferença daí resultante é creditada em conta corrente, para efeitos da sua compensação com o imposto que vier a mostrar-se devido.
 
-2 - A comunicação referida no número anterior só terá lugar quando a diferença apurada seja igual ou superior ao quantitativo indicado no n.º 4 do artigo 88.º do Código do Imposto sobre o Valor Acrescentado, sendo a sua utilização condicionada ao recebimento efectivo da comunicação remetida pela DSCIVA.
+2 - Ultrapassado o prazo previsto no n.º 2 do artigo 88.º do Código do IVA e após o pagamento da liquidação oficiosa apurada nos termos do n.º 1 do mesmo artigo, à data da apresentação da respetiva declaração periódica será o valor de imposto considerado nos termos seguintes:
+
+a) Se superior ao valor da referida liquidação oficiosa, será este tido em conta, mostrando-se apenas devida a diferença;
+
+b) Se inferior ao valor da referida liquidação oficiosa, será a diferença creditada em conta corrente para efeitos de compensação em imposto que venha a mostrar-se devido;
+
+c) Se houver imposto a favor do sujeito passivo, apurado na declaração periódica, será este creditado na conta corrente para efeitos do disposto no n.º 4 do artigo 22.º do Código do IVA, ficando o valor da liquidação oficiosa disponível para compensação em imposto que venha a mostrar-se devido.
+
+> Alterado pelo/a Artigo 10.º do/a [Lei n.º 64/2012 - Diário da República n.º 246/2012, Série I de 2012-12-20](https://diariodarepublica.pt/dr/detalhe/lei/64-2012-190201), em vigor a partir de 2012-12-21
 
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 472/99 - Diário da República n.º 260/1999, Série I-A de 1999-11-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/472-1999-682986), em vigor a partir de 1999-11-13
