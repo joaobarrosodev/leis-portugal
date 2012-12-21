@@ -2,10 +2,12 @@
 
 1 - A decisão de fixação das prestações a pagar pelo Fundo é precedida da realização das diligências de prova que o tribunal considere indispensáveis e de inquérito sobre as necessidades do menor, oficiosamente ou a requerimento do Ministério Público.
 
-2 - Para os efeitos do disposto no número anterior, o tribunal pode solicitar a colaboração dos centros regionais de segurança social e informações de outros serviços e de entidades públicas ou privadas que conheçam as necessidades e a situação sócio-económica do alimentado e da sua família.
+2 - Para os efeitos do disposto no número anterior, o tribunal pode solicitar a colaboração e informações de outros serviços e de entidades públicas ou privadas que conheçam as necessidades e a situação socioeconómica do alimentado e do seu agregado familiar.
 
-3 - A decisão a que se refere o n.º 1 é notificada ao Ministério Público, ao representante legal do menor ou à pessoa a cuja guarda se encontre e respectivos advogados e ao Instituto de Gestão Financeira da Segurança Social.
+3 - A decisão a que se refere o n.º 1 é notificada ao Ministério Público, ao representante legal do menor ou à pessoa a cuja guarda este se encontre, e ao IGFSS, I. P.
 
-4 - O Instituto de Gestão Financeira da Segurança Social deve de imediato, após a notificação, comunicar a decisão do tribunal competente ao centro regional de segurança social da área de residência do alimentado.
+4 - O IGFSS, I. P., inicia o pagamento das prestações, por conta do Fundo, no mês seguinte ao da notificação da decisão do tribunal, não havendo lugar ao pagamento de prestações vencidas.
 
-5 - O centro regional de segurança social inicia o pagamento das prestações, por conta do Fundo, no mês seguinte ao da notificação da decisão do tribunal.
+5 - A prestação de alimentos é devida a partir do 1.º dia do mês seguinte ao da decisão do tribunal.
+
+> Alterado pelo/a Artigo 17.º do/a [Lei n.º 64/2012 - Diário da República n.º 246/2012, Série I de 2012-12-20](https://diariodarepublica.pt/dr/detalhe/lei/64-2012-190201), em vigor a partir de 2012-12-21, produz efeitos a partir de 2012-12-21

@@ -1,9 +1,9 @@
-###### Artigo 10.º — Responsabilidade civil
+###### Artigo 10.º — Restituição das prestações
 
-1 - Se o representante legal ou a pessoa a cuja guarda o menor se encontre receberem indevidamente prestações do Fundo, designadamente porque o devedor iniciou o cumprimento da obrigação de prestações de alimentos, deverão aqueles proceder de imediato à sua restituição.
+1 - As prestações pagas indevidamente são objeto de restituição por parte de quem as tenha recebido, no prazo de 30 dias após a notificação para o efeito, efetuada pelo IGFSS, I. P.
 
-2 - Se o pagamento indevido de prestações pelo Fundo ficar a dever-se ao incumprimento doloso do dever de informação, o representante legal ou a pessoa a cuja guarda o menor se encontre fica obrigado à restituição das importâncias indevidamente recebidas e ao pagamento dos correspondentes juros de mora.
+2 - Findo o prazo previsto no número anterior sem que as prestações indevidamente pagas tenham sido restituídas, o IGFSS, I. P., emite certidão de dívida para efeitos de cobrança coerciva em processo executivo de dívidas à segurança social.»
 
-3 - À restituição das importâncias indevidamente recebidas e ao pagamento de juros de mora aplica-se, com as devidas adaptações, o disposto no artigo 6.º deste diploma.
+2 - São revogados os n.os 4, 5 e 6 do artigo 5.º do Decreto-Lei n.º 164/99, de 13 de maio.
 
-4 - As importâncias provenientes das restituições e do pagamento de juros de mora constituem receitas próprias do Fundo.
+> Alterado pelo/a Artigo 17.º do/a [Lei n.º 64/2012 - Diário da República n.º 246/2012, Série I de 2012-12-20](https://diariodarepublica.pt/dr/detalhe/lei/64-2012-190201), em vigor a partir de 2012-12-21, produz efeitos a partir de 2012-12-21

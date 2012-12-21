@@ -22,14 +22,16 @@
 
 [Artigo 7.º — Manutenção da obrigação principal](artigo-0007.md)
 
-[Artigo 8.º](artigo-0008.md)
+[Artigo 8.º — Receitas e despesas do Fundo](artigo-0008.md)
 
 ### Capítulo IV — Da manutenção e da cessação das prestações
 
 [Artigo 9.º — Articulação entre as entidades competentes](artigo-0009.md)
 
-[Artigo 10.º — Responsabilidade civil](artigo-0010.md)
+[Artigo 10.º — Restituição das prestações](artigo-0010.md)
 
 ### Capítulo V — Disposição final
 
 [Artigo 11.º — Entrada em vigor](artigo-0011.md)
+
+[Assinatura](assinatura.md)
