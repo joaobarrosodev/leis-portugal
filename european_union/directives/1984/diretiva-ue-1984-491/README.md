@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1984-10-17 | Directiva 84/491/CEE do Conselho, de 9 de Outubro de 1984 |
 | 2009-01-13 | leis-portugal (ato por identificar) |
+| 2012-12-22 | leis-portugal (ato por identificar) |
