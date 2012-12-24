@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2010-09-23 | DIRECTIVA 2010/61/UE |
 | 2011-01-18 | DECISÃO DA COMISSÃO, de 14 de Janeiro de 2011, |
 | 2012-04-11 | DECISÃO DE EXECUÇÃO DA COMISSÃO de 4 de abril de 2012 |
+| 2012-12-24 | DIRETIVA 2012/45/UE |
