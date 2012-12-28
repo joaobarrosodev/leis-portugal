@@ -408,11 +408,15 @@
 | E 220-228 | Dióxido de enxofre – sulfitos | 100 | (3) | Unicamente milho doce embalado em vácuo |  |
 | E 445 | Ésteres de glicerol de colofónia | 50 |  | Unicamente no tratamento da superfície de citrinos |  |
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | *quantum satis* | (1) | Unicamente no tratamento da superfície de frutos frescos |  |
-| E 901 | Cera de abelhas (branca e amarela) | *quantum satis* |  | Unicamente no tratamento da superfície de citrinos, melões, maçãs, peras, pêssegos e ananases e como agente de revestimento em frutos de casca rija |  |
+| [▼M14](http://publications.europa.eu/resource/celex/32012R1147) |  |  |  |  |  |
+| E 901 | Cera de abelhas (branca e amarela) | *quantum satis* |  | Unicamente no tratamento da superfície de frutos: citrinos, melões, maçãs, peras, pêssegos, ananases, bananas, mangas, abacates e romãs e como agente de revestimento em frutos de casca rija Período de aplicação no que respeita às bananas, mangas, abacates e romãs: A partir de 25 de dezembro de 2012 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 902 | Cera de candelilha | *quantum satis* |  | Unicamente no tratamento da superfície de citrinos, melões, maçãs, peras, pêssegos e ananases e como agente de revestimento em frutos de casca rija |  |
-| E 903 | Cera de carnaúba | 200 |  | Unicamente no tratamento da superfície de citrinos, melões, maçãs, peras, pêssegos e ananases e como agente de revestimento em frutos de casca rija |  |
-| E 904 | Goma laca | *quantum satis* |  | Unicamente no tratamento da superfície de citrinos, melões, maçãs, peras, pêssegos e ananases e como agente de revestimento em frutos de casca rija |  |
-| E 905 | Cera microcristalina | *quantum satis* |  | Unicamente no tratamento da superfície de melões, papaias, mangas e abacates |  |
+| [▼M14](http://publications.europa.eu/resource/celex/32012R1147) |  |  |  |  |  |
+| E 903 | Cera de carnaúba | 200 |  | Unicamente no tratamento da superfície de frutos: citrinos, melões, maçãs, peras, pêssegos, ananases, romãs, mangas, abacates e papaias e como agente de revestimento em frutos de casca rija Período de aplicação no que respeita às romãs, mangas, abacates e papaias: A partir de 25 de dezembro de 2012 |  |
+| E 904 | Goma laca | *quantum satis* |  | Unicamente no tratamento da superfície de frutos: citrinos, melões, maçãs, peras, pêssegos, ananases, romãs, mangas, abacates e papaias e como agente de revestimento em frutos de casca rija Período de aplicação no que respeita às romãs, mangas, abacates e papaias: A partir de 25 de dezembro de 2012 |  |
+| E 905 | Cera microcristalina | *quantum satis* |  | Unicamente no tratamento da superfície de frutos: melões, papaias, mangas, abacates e ananases Período de aplicação no que respeita a ananases: A partir de 25 de dezembro de 2012 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 912 | Ésteres do ácido montânico | *quantum satis* |  | Unicamente no tratamento da superfície de citrinos, melões, papaias, mangas, abacates e ananases |  |
 | E 914 | Cera de polietileno oxidada | *quantum satis* |  | Unicamente no tratamento da superfície de citrinos, melões, papaias, mangas, abacates e ananases |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
@@ -1304,8 +1308,15 @@
 | **06.4.5** | **Recheios para massas alimentícias (raviole e produtos semelhantes)** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
 | E 200-203 | Ácido sórbico – sorbatos | 1 000 | (1) (2) |  |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32012R1149) |  |  |  |  |  |
+| E 392 | Extratos de rosmaninho | 250 | (41) (46) | Unicamente em recheios para massas alimentícias secas recheadas Período de aplicação: A partir de 25 de dezembro de 2012 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32012R1149) |  |  |  |  |  |
+| (41): Expresso em relação à matéria gorda |  |  |  |  |  |
+| (46): Expresso como a soma de carnosol e de ácido carnósico |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **06.5** | **Massas de tipo chinês (*noodles*)** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
@@ -2864,8 +2875,15 @@
 | E 160d | Licopeno | 30 |  |  |  |
 | E 200-203 | Ácido sórbico – sorbatos | 200 | (1) (2) | Unicamente bebidas alcoólicas com menos de 15 % de álcool |  |
 | E 210-213 | Ácido benzóico – benzoatos | 200 | (1) (2) | Unicamente bebidas alcoólicas com menos de 15 % de álcool |  |
-| E 242 | Dicarbonato dimetílico | 250 | (24) | Unicamente bebidas à base de vinho |  |
+| [▼M15](http://publications.europa.eu/resource/celex/32012R1148) |  |  |  |  |  |
+| E 220-228 | Dióxido de enxofre – sulfitos | 20 | (3) | Apenas em bebidas à base de mosto de uvas fermentado Período de aplicação: A partir de 25 de dezembro de 2012 |  |
+| [▼M17](http://publications.europa.eu/resource/celex/32012R1166) |  |  |  |  |  |
+| E 242 | Dicarbonato de dimetilo | 250 | (24) | Período de aplicação: A partir de 28 de dezembro de 2012 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 1 000 | (1) (4) |  |  |
+| [▼M15](http://publications.europa.eu/resource/celex/32012R1148) |  |  |  |  |  |
+| E 405 | Alginato de propilenoglicol | 100 |  | Apenas em bebidas à base de mosto de uvas fermentado Período de aplicação: A partir de 25 de dezembro de 2012 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 444 | Acetoisobutirato de sacarose | 300 |  | Unicamente bebidas alcoólicas turvas e aromatizadas, com menos de 15 % de álcool |  |
 | E 445 | Ésteres de glicerol de colofónia | 100 |  | Unicamente bebidas alcoólicas turvas e aromatizadas, com menos de 15 % de álcool |  |
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | 5 000 | (1) |  |  |
@@ -2883,6 +2901,9 @@
 | E 962 | Sal de aspartame-acessulfame | 350 | (11)a (49) (50) |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
+| [▼M15](http://publications.europa.eu/resource/celex/32012R1148) |  |  |  |  |  |
+| (3): Os teores máximos encontram-se expressos em SO2 e referem-se às quantidades totais, de todas as origens; um teor de SO2 não superior a 10 mg/kg ou 10 mg/l é considerado inexistente. |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
 | (11): Os teores encontram-se expressos em a) equivalentes de acessulfame K ou em b) equivalentes de aspartame |  |  |  |  |  |
 | (49): Os teores máximos de utilização são derivados dos teores máximos de utilização dos constituintes, aspartame (E 951) e acessulfame K (E 950) |  |  |  |  |  |
