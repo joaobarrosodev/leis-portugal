@@ -7,3 +7,5 @@
 3 - As empresas que, à data de entrada em vigor do presente decreto legislativo regional, sejam titulares de alvará para actividades de transporte ou para a actividade transitária podem solicitar na Direcção Regional de Transportes Terrestres o licenciamento de veículos ligeiros para transporte de mercadorias exclusivamente no território da Região Autónoma da Madeira, não carecendo do alvará a que se refere o artigo 4.º
 
 4 - Até à entrada em vigor da portaria referida no n.º 2 do artigo 15.º, mantêm-se em vigor as normas de identificação dos veículos afectos ao transporte rodoviário de mercadorias por conta de outrem fixadas pelo Decreto Legislativo Regional n.º 12/91/M, de 29 de Maio, e pela Portaria n.º 108/91, de 17 de Junho.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 40/2012/M - Diário da República n.º 250/2012, Série I de 2012-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/40-2012-190273), em vigor a partir de 2012-12-28

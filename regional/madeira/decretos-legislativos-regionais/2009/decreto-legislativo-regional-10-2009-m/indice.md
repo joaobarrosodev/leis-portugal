@@ -6,7 +6,7 @@
 
 [Artigo 1.º — Âmbito](artigo-0001.md)
 
-[Artigo 2.º — Regime especial](artigo-0002.md)
+[Artigo 2.º — Outros regimes](artigo-0002.md)
 
 [Artigo 3.º — Definições](artigo-0003.md)
 
@@ -38,7 +38,7 @@
 
 [Artigo 15.º — Identificação de veículos](artigo-0015.md)
 
-[Artigo 16.º — Transportes de carácter excepcional](artigo-0016.md)
+[Artigo 16.º — Outros transportes](artigo-0016.md)
 
 [Artigo 17.º — Transportes especiais](artigo-0017.md)
 
@@ -83,3 +83,5 @@
 [Artigo 35.º — Disposições transitórias](artigo-0035.md)
 
 [Artigo 36.º — Entrada em vigor](artigo-0036.md)
+
+[Assinatura](assinatura.md)
