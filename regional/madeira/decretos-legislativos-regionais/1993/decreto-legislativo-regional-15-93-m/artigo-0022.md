@@ -24,12 +24,14 @@ j) Pela implantação de tabuletas ou objectos de publicidade, por cada metro qu
 
 l) Pelo estabelecimento ou ampliação de postos de combustível por cada bomba abastecedora de combustível.
 
-2 - O valor das taxas a aplicar será fixado anualmente por portaria conjunta do Secretário Regional do Plano e Finanças e Secretário Regional do Equipamento Social.
+2 - O valor das taxas a aplicar será fixado anualmente por portaria conjunta do Vice-Presidente do Governo Regional e do Secretário Regional do Plano e Finanças.
 
 3 - São isentas de qualquer taxa:
 
 a) As obras de igrejas, escolas, hospitais e estabelecimentos de beneficência ou de interesse público;
 
 b) Canalizações de águas e esgotos respeitantes a serviços públicos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 41/2012/M - Diário da República n.º 251/2012, Série I de 2012-12-28](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/41-2012-190386), em vigor a partir de 2012-12-29.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 25/2010/M - Diário da República n.º 252/2010, Série I de 2010-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2010-306634), em vigor a partir de 2010-12-31.

@@ -8,4 +8,6 @@ a) O estabelecimento de postos de abastecimento de combustíveis ou as obras nel
 
 b) A implantação de tabuletas ou objectos de publicidade, comercial ou não, desde que visíveis das estradas regionais.
 
-3 - As resoluções mencionadas no presente artigo podem ser recusadas quando, por razões estéticas ou de volumetria, haja prejuízo para a paisagem ou para a segurança do trânsito.
+3 - As construções mencionadas no presente artigo podem ser recusadas quando, por razões estéticas ou de volumetria, haja prejuízo para a paisagem ou para a segurança do trânsito.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 41/2012/M - Diário da República n.º 251/2012, Série I de 2012-12-28](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/41-2012-190386), em vigor a partir de 2012-12-29.

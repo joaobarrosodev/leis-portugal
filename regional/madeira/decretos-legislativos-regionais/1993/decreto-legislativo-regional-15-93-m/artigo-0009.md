@@ -48,7 +48,7 @@ c) As construções que comprovadamente se destinem a solucionar problemas socia
 
 d) As construções à margem de estradas regionais, que condicionalismos especiais decorrentes de limitações geológicas e orográficas obriguem à respectiva implantação fora dos limites estabelecidos no n.º 1, desde que sustentados em estudo geológico específico elaborado por técnico habilitado da especialidade.
 
-5 - As excepções contempladas no número anterior serão confirmadas, face a parecer da RAMEDM - Estradas da Madeira, S. A., pelo Secretário Regional do Equipamento Social, interpretando-se como favorável a falta de decisão no prazo de 20 dias.
+5 - (Revogado.)
 
 6 - A zona de visibilidade referida no n.º 1 do presente artigo é a zona de visibilidade no interior das concordâncias das ligações ou cruzamentos de estradas regionais entre si ou com vias municipais ou particulares e é limitada por uma linha que se obtém da seguinte maneira:
 
@@ -60,7 +60,9 @@ c) Pela projecção assim determinada traça-se uma recta igualmente inclinada s
 
 d) Quando se trate de concordâncias estabelecidas com raio superior aos indicados no n.º 2 do artigo 7.º deste diploma, é da curva traçada com esse raio que se partirá para obter a linha limite da zona de visibilidade.
 
-7 - As edificações, objectos e materiais que na infracção do disposto nas alíneas e), f), j) e l) do n.º 1 persistam à data da entrada em vigor do presente diploma deverão ser demolidos, removidos ou repostos no prazo fixado por despacho do Secretário Regional do Equipamento Social e Ambiente.
+7 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 41/2012/M - Diário da República n.º 251/2012, Série I de 2012-12-28](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/41-2012-190386), em vigor a partir de 2012-12-29.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 25/2010/M - Diário da República n.º 252/2010, Série I de 2010-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2010-306634), em vigor a partir de 2010-12-31.
 
