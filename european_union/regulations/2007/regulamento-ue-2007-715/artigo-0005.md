@@ -28,6 +28,8 @@ g) Extensão das homologações e requisitos aplicáveis aos pequenos fabricante
 
 h) Equipamento de ensaio;
 
-i) Combustíveis de referência, como a gasolina, o gasóleo, combustíveis gasosos e biocombustíveis, designadamente o bioetanol, o biodiesel e o biogás.
+i) Combustíveis de referência, como a gasolina, o gasóleo, combustíveis gasosos e biocombustíveis, designadamente o bioetanol, o biodiesel e o biogás;
+
+j) Medição da potência do motor.
 
 3. Se for caso disso, os requisitos acima enumerados aplicam-se aos veículos independentemente do tipo de combustível utilizado.

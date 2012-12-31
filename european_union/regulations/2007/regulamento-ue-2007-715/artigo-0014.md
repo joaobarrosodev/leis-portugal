@@ -13,5 +13,3 @@ b) Adopção de um procedimento de medição das partículas revisto e de um val
 4. A Comissão deve rever os poluentes sujeitos aos procedimentos e aos testes referidos no n.º 3 do artigo 5.º Se a Comissão concluir que se afigura adequado regulamentar as emissões de poluentes adicionais, deve apresentar uma proposta ao Parlamento Europeu e ao Conselho para alterar em conformidade o presente regulamento.
 
 5. A Comissão procede à revisão dos limites de emissão constantes do quadro 4 do anexo I para as emissões de monóxido de carbono e de hidrocarbonetos pelo tubo de escape após arranque a frio e, se for caso disso, apresenta ao Parlamento Europeu e ao Conselho uma proposta de redução dos referidos limites de emissão.
-
-6. Os anexos relevantes da Directiva 2005/55/CE são alterados pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 15.º, a fim de incluírem os requisitos de homologação de todos os veículos abrangidos pelo âmbito de aplicação dessa directiva.
