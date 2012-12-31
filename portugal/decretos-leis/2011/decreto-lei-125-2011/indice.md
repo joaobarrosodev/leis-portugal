@@ -44,6 +44,8 @@
 
 [Artigo 17.º — Gabinete de Avaliação Educacional](artigo-0017.md)
 
+[Artigo 17.º-A — Direção-Geral dos Estabelecimentos Escolares](artigo-0017-a.md)
+
 #### Secção II — Organismos da administração indirecta do Estado
 
 [Artigo 18.º — Fundação para a Ciência e a Tecnologia, I. P.](artigo-0018.md)
@@ -76,6 +78,8 @@
 
 [Artigo 29.º — Direcções Regionais de Educação](artigo-0029.md)
 
+[Artigo 29.º-A — Fundação para a Computação Científica Nacional](artigo-0029-a.md)
+
 [Artigo 30.º — Mapas de pessoal dirigente](artigo-0030.md)
 
 [Artigo 31.º — Extinção, criação, fusão e reestruturação](artigo-0031.md)
@@ -91,6 +95,8 @@
 [Artigo 36.º — Transição de regimes](artigo-0036.md)
 
 [Artigo 37.º — Norma revogatória](artigo-0037.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — (a que se refere o artigo 30.º)](anexo-i/anexo.md)
 

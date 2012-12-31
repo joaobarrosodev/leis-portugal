@@ -20,6 +20,8 @@ g) Editar e co-editar, em suporte papel e digital, estudos científicos, fontes 
 
 h) Celebrar acordos, protocolos e contratos com pessoas singulares ou colectivas, de natureza pública ou privada, nacionais e estrangeiras, para a realização conjunta de acções e de actividades que se enquadrem na missão do CCCM, I. P.
 
-3 - O CCCM, I. P., é dotado apenas de autonomia administrava.
+3 - O CCCM, I. P., é dotado apenas de autonomia administrativa.
 
 4 - O CCCM, I. P., é dirigido por um presidente.
+
+> Retificado pelo/a [Declaração de Retificação n.º 3/2012 - Diário da República n.º 19/2012, Série I de 2012-01-26](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/3-2012-544424), em vigor a partir de 2012-01-03
