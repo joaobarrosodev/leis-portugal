@@ -1,0 +1,13 @@
+###### Artigo 8.º — Contribuições dos Estados-Membros para programas de investigação
+
+1. As contribuições dos Estados-Membros para o financiamento de certos programas complementares de investigação, previstas no artigo 5.º do Regulamento (CE, Euratom) n.º 1150/2000 do Conselho [([^8])](http://publications.europa.eu/resource/cellar/66e40078-7684-4405-a2df-ba82a581f0ad.0012.03/DOC_1#ntr8-L_2012362PT.01000101-E0008), são pagas:
+
+a) Até um máximo de sete duodécimos do montante inscrito no orçamento, impreterivelmente até 31 de janeiro do exercício em curso;
+
+b) Até ao máximo dos cinco duodécimos restantes, impreterivelmente até 15 de julho do exercício em curso.
+
+2. Se o orçamento não for adotado definitivamente antes do início do exercício, as contribuições previstas no n.º 1 têm lugar com base no montante inscrito no orçamento do exercício precedente.
+
+3. Qualquer contribuição ou pagamento suplementar devido pelos Estados-Membros a título do orçamento deve ser inscrito na conta ou contas da Comissão, no prazo de trinta dias de calendário subsequentes à mobilização de fundos.
+
+4. Os pagamentos efetuados são inscritos na conta prevista no Regulamento (CE, Euratom) n.º 1150/2000, encontrando-se sujeitos às condições enunciadas por esse mesmo regulamento.
