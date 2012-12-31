@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1985-12-31 | Directiva 85/572/CEE do Conselho, de 19 de Dezembro de 1985 |
 | 2007-04-20 | leis-portugal (ato por identificar) |
+| 2012-12-31 | REGULAMENTO (UE) N. o 10/2011 |
