@@ -13,3 +13,7 @@
 [Artigo 5.º — Norma revogatória](artigo-0005.md)
 
 [Artigo 6.º — Entrada em vigor](artigo-0006.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo — Idade de acesso ao regime de pré-aposentação da PSP nos termos vigentes até 31 de Dezembro de 2005, com cessação da prestação regular de serviço](anexo/anexo.md)
