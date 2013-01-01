@@ -1,6 +1,6 @@
 ###### Artigo 71.º — Incentivos à reabilitação urbana
 
-1 - Ficam isentos de IRC os rendimentos de qualquer natureza obtidos por fundos de investimento imobiliário que operem de acordo com a legislação nacional, desde que se constituam entre 1 de Janeiro de 2008 e 31 de Dezembro de 2012 e pelo menos 75 % dos seus activos sejam bens imóveis sujeitos a acções de reabilitação realizadas nas áreas de reabilitação urbana.
+1 - Ficam isentos do IRC os rendimentos de qualquer natureza obtidos por fundos de investimento imobiliário que operem de acordo com a legislação nacional desde que constituídos entre 1 de janeiro de 2008 e 31 de dezembro de 2013 e pelo menos 75 % dos seus ativos sejam bens imóveis sujeitos a ações de reabilitação realizadas nas áreas de reabilitação urbana.
 
 2 - Os rendimentos respeitantes a unidades de participação nos fundos de investimento referidos no número anterior, pagos ou colocados à disposição dos respectivos titulares, quer seja por distribuição ou mediante operação de resgate, são sujeitos a retenção na fonte de IRS ou de IRC, à taxa de 10 %, excepto quando os titulares dos rendimentos sejam entidades isentas quanto aos rendimentos de capitais ou entidades não residentes sem estabelecimento estável em território português ao qual os rendimentos sejam imputáveis, excluindo:
 
@@ -34,7 +34,7 @@ b) Imóveis arrendados passíveis de actualização faseada das rendas nos termo
 
 11 - A prova da qualidade de não residente em território português é feita nos termos previstos nos artigos 15.º, 16.º e 18.º do Decreto-Lei n.º 193/2005, de 7 de Novembro.
 
-12 - Os titulares de rendimentos respeitantes a unidades de participação nos fundos de investimento referidos no n.º 1, quando englobem os rendimentos que lhes sejam distribuídos, têm direito a deduzir 50 % dos rendimentos relativos a dividendos, nos termos e condições previstos no artigo 40.º-A do Código do IRS e no n.º 8 do artigo 46.º do Código do IRC.
+12 - Os titulares de rendimentos respeitantes a unidades de participação nos fundos de investimento referidos no n.º 1, quando englobem os rendimentos que lhes sejam distribuídos, têm direito a deduzir 50 % dos rendimentos relativos a dividendos, nos termos e condições previstos no artigo 40.º-A do Código do IRS.
 
 13 - As obrigações previstas no artigo 119.º e no n.º 1 do artigo 125.º do Código do IRS devem ser cumpridas pelas entidades gestoras ou registadoras.
 
@@ -71,5 +71,7 @@ c) 'Estado de conservação' o estado do edifício ou da habitação determinado
 24 - A delimitação das áreas de reabilitação urbana para efeitos do presente artigo é da competência da assembleia municipal, sob proposta da câmara municipal, obtido parecer do IHRU, I. P., no prazo de 30 dias, improrrogáveis.
 
 25 - Caso a delimitação opere sobre uma área classificada como área crítica de recuperação ou reconversão urbanística (ACRRU), não há lugar à emissão do parecer referido no número anterior.
+
+> Alterado pelo/a Artigo 218.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 
 > Aditado pelo/a Artigo 99.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01

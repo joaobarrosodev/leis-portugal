@@ -1,12 +1,14 @@
 ###### Artigo 58.º — Propriedade intelectual
 
-1 - Os rendimentos provenientes da propriedade literária, artística e científica, considerando-se também como tal os rendimentos provenientes da alienação de obras de arte de exemplar único e os rendimentos provenientes das obras de divulgação pedagógica e científica, quando auferidos por autores residentes em território português, desde que sejam os titulares originários, são considerados no englobamento, para efeitos de IRS, apenas por 50 % do seu valor, líquido de outros benefícios.
+1 - Os rendimentos provenientes da propriedade literária, artística e científica, considerando-se também como tal os rendimentos provenientes da alienação de obras de arte de exemplar único e os rendimentos provenientes das obras de divulgação pedagógica e científica, quando auferidos por titulares de direitos de autor ou conexos residentes em território português, desde que sejam os titulares originários, são considerados no englobamento, para efeitos do IRS, apenas por 50 % do seu valor, líquido de outros benefícios.
 
 2 - Excluem-se do disposto no número anterior os rendimentos provenientes de obras escritas sem carácter literário, artístico ou científico, obras de arquitectura e obras publicitárias.
 
-3 - A importância a excluir do englobamento nos termos do n.º 1 não pode exceder (euro) 20 000.
+3 - A importância a excluir do englobamento nos termos do n.º 1 não pode exceder (euro) 10 000.
 
 4 - (Revogado.)
+
+> Alterado pelo/a Artigo 218.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 
 > Alterado pelo/a Artigo 144.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 
