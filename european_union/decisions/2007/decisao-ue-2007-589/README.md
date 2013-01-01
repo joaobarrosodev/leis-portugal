@@ -12,3 +12,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2007-08-31 | eu:celex:32007D0589:por |
+| 2013-01-01 | leis-portugal (ato por identificar) |
