@@ -4,4 +4,10 @@
 
 2 - No caso de remessa pelo correio, sob registo, de requerimentos, petições ou outros documentos dirigidos à administração tributária, considera-se que a mesma foi efectuada na data do respectivo registo, salvo o especialmente estabelecido nas leis tributárias.
 
+3 - No caso de remessa de petições ou outros documentos dirigidos à administração tributária por telefax ou por via eletrónica, considera-se que a mesma foi efetuada na data de emissão, servindo de prova, respetivamente, a cópia do aviso de onde conste a menção de que a mensagem foi enviada com sucesso, bem como a data, hora e número de telefax do recetor ou o extrato da mensagem efetuado pelo funcionário, o qual será incluído no processo.
+
+4 - A presunção referida no número anterior poderá ser ilidida por informação do operador sobre o conteúdo e a data da emissão.
+
+> Alterado pelo/a Artigo 222.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
+
 > Alterado pelo/a Artigo 44.º do/a [Lei n.º 32-B/2002 - Diário da República n.º 301/2002, 2º Suplemento, Série I-A de 2002-12-30](https://diariodarepublica.pt/dr/detalhe/lei/32-b-2002-306907), em vigor a partir de 2013-01-01

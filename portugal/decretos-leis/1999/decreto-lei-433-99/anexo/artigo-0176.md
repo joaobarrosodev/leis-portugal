@@ -17,3 +17,7 @@ b) Por amnistia da contra-ordenação;
 c) Pela prescrição das coimas e sanções acessórias;
 
 d) Pela anulação da decisão condenatória em processo de revisão.
+
+3 - O disposto na alínea a) do n.º 1 não prejudica o controlo jurisdicional da atividade do órgão de execução fiscal, nos termos legais, caso se mantenha a utilidade da apreciação da lide.
+
+> Alterado pelo/a Artigo 222.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01

@@ -24,7 +24,9 @@ f) Designação e endereço do órgão a quem devem ser entregues ou enviadas as
 
 g) Data e hora limites para recepção das propostas;
 
-h) Data, hora e local de abertura das propostas.
+h) Data, hora e local de abertura das propostas;
+
+i) Qualquer condição prevista em lei especial para a aquisição, detenção ou comercialização dos bens.
 
 6 - Os bens devem estar patentes no local indicado, pelo menos até ao dia e hora limites para recepção das propostas, sendo o depositário obrigado a mostrá-los a quem pretenda examiná-los, durante as horas fixadas nos meios de publicitação da venda.
 
@@ -33,6 +35,8 @@ h) Data, hora e local de abertura das propostas.
 8 - A publicitação através da Internet faz-se nos termos definidos em portaria do Ministro das Finanças.
 
 9 - (Revogado).
+
+> Alterado pelo/a Artigo 222.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 
 > Alterado pelo/a Artigo 152.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 

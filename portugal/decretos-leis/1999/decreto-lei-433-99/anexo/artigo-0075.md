@@ -4,6 +4,10 @@
 
 2 - O director de serviços da área operativa dos serviços centrais de inspecção tributária é competente para a decisão sobre a reclamação de actos praticados em consequência de procedimentos inspectivos realizados pelos respectivos serviços.
 
-3 - A competência referida nos números anteriores pode ser delegada pelo dirigente máximo do serviço, director de serviços ou dirigente do órgão periférico regional em funcionários qualificados ou nos dirigentes dos órgãos periféricos locais, cabendo neste último caso ao imediato inferior hierárquico destes a proposta de decisão.
+3 - O dirigente do órgão periférico regional da área do órgão de execução fiscal é competente para a decisão sobre a reclamação apresentada no âmbito da responsabilidade subsidiária efetivada em sede de execução fiscal.
+
+4 - A competência referida nos números anteriores pode ser delegada pelo dirigente máximo do serviço, director de serviços ou dirigente do órgão periférico regional em funcionários qualificados ou nos dirigentes dos órgãos periféricos locais, cabendo neste último caso ao imediato inferior hierárquico destes a proposta de decisão.
+
+> Alterado pelo/a Artigo 222.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 
 > Alterado pelo/a Artigo 126.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01

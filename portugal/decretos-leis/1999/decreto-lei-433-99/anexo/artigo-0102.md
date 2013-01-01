@@ -1,6 +1,6 @@
 ###### Artigo 102.º — Impugnação judicial. Prazo de apresentação
 
-1 - A impugnação será apresentada no prazo de 90 dias contados a partir dos factos seguintes:
+1 - A impugnação será apresentada no prazo de três meses contados a partir dos factos seguintes:
 
 a) Termo do prazo para pagamento voluntário das prestações tributárias legalmente notificadas ao contribuinte;
 
@@ -19,3 +19,5 @@ f) Conhecimento dos actos lesivos dos interesses legalmente protegidos não abra
 3 - Se o fundamento for a nulidade, a impugnação pode ser deduzida a todo o tempo.
 
 4 - O disposto neste artigo não prejudica outros prazos especiais fixados neste Código ou noutras leis tributárias.
+
+> Alterado pelo/a Artigo 222.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01

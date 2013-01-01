@@ -22,13 +22,13 @@
 
 11 - O disposto no presente artigo não se aplica às dívidas de recursos próprios comunitários.
 
-12 - Considera-se que têm a situação tributária regularizada os contribuintes que obtenham a
+12 - Considera-se que têm a situação tributária regularizada os contribuintes que obtenham a suspensão do processo de execução fiscal nos termos do presente artigo, sem prejuízo do disposto quanto à dispensa de garantia.
 
-suspensão do processo de execução fiscal nos termos do presente artigo, sem prejuízo do disposto
-
-quanto à dispensa de garantia.
+13 - O valor da garantia é o que consta da citação, nos casos em que seja apresentada nos 30 dias posteriores à citação.
 
 > Nota: [Artigo 154.º, Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769) A alteração efetuada a este artigo pela Lei 64-B/2011, de 30 de dezembro, tem aplicação imediata em todos os processos de execução fiscal que se encontrem pendentes a partir da sua entrada em vigor (01-01-2012).
+
+> Alterado pelo/a Artigo 222.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 
 > Alterado pelo/a Artigo 152.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 

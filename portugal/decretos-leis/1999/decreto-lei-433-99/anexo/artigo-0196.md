@@ -8,7 +8,7 @@
 
 a) Esteja em aplicação plano de recuperação económica legalmente previsto de que decorra a imprescindibilidade da medida, podendo neste caso, se tal for tido como adequado pela entidade competente para autorizar o plano, haver lugar a dispensa da obrigação de substituição dos administradores ou gerentes; ou
 
-b) Se demonstre a dificuldade financeira excepcional e previsíveis consequências económicas gravosas, não podendo o número das prestações mensais exceder 12 e o valor de qualquer delas ser inferior a uma unidade de conta no momento da autorização.
+b) Se demonstre a dificuldade financeira excecional e previsíveis consequências económicas gravosas, não podendo o número das prestações mensais exceder 24 e o valor de qualquer delas ser inferior a 1 unidade de conta no momento da autorização.
 
 4 - O pagamento em prestações pode ser autorizado desde que se verifique que o executado, pela sua situação económica, não pode solver a dívida de uma só vez, não devendo o número das prestações em caso algum exceder 36 e o valor de qualquer delas ser inferior a 1 unidade de conta no momento
 
@@ -33,6 +33,8 @@ previstos no n.º 1 do artigo 199.º
 11 - O novo devedor ficará sub-rogado nos direitos referidos no nº 1 do artigo 92º após a regularização da dívida, nos termos e condições previstos no presente artigo.
 
 12 - O disposto neste artigo não poderá aplicar-se a nenhum caso de pagamento por sub-rogação
+
+> Alterado pelo/a Artigo 222.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 
 > Alterado pelo/a Artigo 152.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 

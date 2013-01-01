@@ -26,7 +26,7 @@ l) A produção antecipada de prova;
 
 m) A intimação para um comportamento;
 
-n) O recurso, no próprio processo, dos actos praticados na execução fiscal;
+n) O recurso dos atos praticados na execução fiscal, no próprio processo ou, nos casos de subida imediata, por apenso;
 
 o) A oposição, os embargos de terceiros e outros incidentes, bem como a reclamação da decisão da verificação e graduação de créditos;
 
@@ -37,5 +37,7 @@ q) Outros meios processuais previstos na lei.
 2 - O recurso contencioso dos actos administrativos em matéria tributária, que não comportem a apreciação da legalidade do acto de liquidação, da autoria da administração tributária, compreendendo o governo central, os governos regionais e os seus membros, mesmo quando praticados por delegação, é regulado pelas normas sobre processo nos tribunais administrativos.
 
 3 - São também regulados pelas normas sobre processo nos tribunais administrativos os conflitos de competências entre tribunais tributários e tribunais administrativos e entre órgãos da administração tributária do governo central, dos governos regionais e das autarquias locais.
+
+> Alterado pelo/a Artigo 222.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 
 > Alterado pelo/a Artigo 126.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01
