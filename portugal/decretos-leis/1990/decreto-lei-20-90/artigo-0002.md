@@ -14,9 +14,13 @@ e) Reparações de veículos utilizados única e exclusivamente na prossecução
 
 2 - As instituições particulares de solidariedade social, bem como a Santa Casa da Misericórdia de Lisboa, só poderão utilizar o benefício previsto nas alíneas c) e d) do n.º 1 relativamente à aquisição de um veículo, de cada categoria, podendo novamente utilizá-lo decorridos quatro anos sobre a data da respectiva aquisição, excepto em caso de furto ou acidente grave devidamente comprovados, podendo, nestas situações, o Ministro das Finanças, a requerimento dos interessados, autorizar a restituição referente à aquisição de nova viatura num prazo inferior.
 
+> Nota: [Artigo 251.º, Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448) 1. As alíneas a) e b) do n.º 1 do presente artigo são repristinadas, durante o ano de 2013. 2. As alíneas c), d) e e) bem como o n.º 2 do presente artigo mantêm-se revogados.
+
 > Nota: [Artigo 179.º, Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769) 1. As alíneas a) e b) do n.º 1 do presente artigo são repristinadas, durante o ano de 2012. 2. As alíneas c), d) e e) bem como o n.º 2 do presente artigo mantêm-se revogados.
 
 > Nota: [Artigo 130.º, Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942) O direito à restituição de um montante equivalente ao IVA suportado pelas instituições particulares de solidariedade social e pela Santa Casa da Misericórdia de Lisboa relativo às operações previstas nas alíneas a) e b) do n.º 1 do presente artigo, mantém-se em vigor no que respeita às operações que se encontrem em curso em 31 de Dezembro de 2010, bem como às que no âmbito de programas, medidas, projectos e acções objecto de co-financiamento público com suporte no Quadro de Referência Estratégico Nacional, no Programa de Investimentos e Despesas de Desenvolvimento da Administração Central ou nas receitas provenientes dos jogos sociais, estejam naquela data a decorrer, já contratualizadas ou com decisão de aprovação da candidatura.
+
+> Reposto em Vigor pelo/a Artigo 251.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 
 > Reposto em Vigor pelo/a Artigo 179.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 
