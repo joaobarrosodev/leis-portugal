@@ -14,6 +14,6 @@ b) Reduzido, nos mesmos termos, em conformidade com o andamento dos trabalhos a 
 
 5 - O conjunto das reduções efectuadas ao abrigo do disposto na alínea b) do número anterior não pode ultrapassar 90% do montante inicial da caução, sendo o remanescente libertado com a recepção definitiva das obras de urbanização.
 
-6 - O reforço ou a redução da caução, nos termos do n.º 4, não dá lugar à emissão de novo alvará ou à apresentação e admissão de nova comunicação.
+6 - O reforço ou a redução da caução, nos termos do n.º 4, não dá lugar à emissão de novo alvará ou a nova comunicação.
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 60/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/60-2007-640138), em vigor a partir de 2008-03-02.

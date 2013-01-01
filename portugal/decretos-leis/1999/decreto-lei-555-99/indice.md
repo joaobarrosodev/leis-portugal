@@ -30,7 +30,7 @@
 
 [Artigo 8.º — Procedimento](artigo-0008.md)
 
-[Artigo 8.º-A — Sistema informático](artigo-0008-a.md)
+[Artigo 8.º-A — Tramitação do procedimento através de sistema eletrónico](artigo-0008-a.md)
 
 [Artigo 9.º — Requerimento e instrução](artigo-0009.md)
 
@@ -42,9 +42,9 @@
 
 [Artigo 12.º-A — Suspensão do procedimento](artigo-0012-a.md)
 
-[Artigo 13.º — Consulta a entidades externas](artigo-0013.md)
+[Artigo 13.º — Disposições gerais sobre a consulta a entidades externas](artigo-0013.md)
 
-[Artigo 13.º-A — Parecer, aprovação ou autorização de localização](artigo-0013-a.md)
+[Artigo 13.º-A — Parecer, aprovação ou autorização em razão da localização](artigo-0013-a.md)
 
 [Artigo 13.º-B — Consultas prévias](artigo-0013-b.md)
 
@@ -100,7 +100,7 @@
 
 [Artigo 34.º — Âmbito](artigo-0034.md)
 
-[Artigo 35.º — Comunicação à câmara municipal](artigo-0035.md)
+[Artigo 35.º — Regime da comunicação prévia](artigo-0035.md)
 
 [Artigo 36.º — Rejeição da comunicação prévia](artigo-0036.md)
 
@@ -112,7 +112,7 @@
 
 [Artigo 38.º — Empreendimentos turísticos](artigo-0038.md)
 
-[Artigo 39.º — Autorização prévia de localização](artigo-0039.md)
+[Artigo 39.º — Dispensa de autorização prévia de localização](artigo-0039.md)
 
 [Artigo 40.º — Licença ou autorização de funcionamento](artigo-0040.md)
 
@@ -136,7 +136,7 @@
 
 [Artigo 47.º — Contrato de concessão](artigo-0047.md)
 
-[Artigo 48.º — Execução de instrumentos de planeamento territorial e outros instrumentos urbanísticos](artigo-0048.md)
+[Artigo 48.º — Execução de instrumentos de gestão territorial e outros instrumentos urbanísticos](artigo-0048.md)
 
 [Artigo 48.º-A — Alterações à operação de loteamento objecto de comunicação prévia](artigo-0048-a.md)
 
@@ -182,7 +182,7 @@
 
 [Artigo 66.º — Propriedade horizontal](artigo-0066.md)
 
-#### Secção IV — Validade e eficácia dos actos de licenciamento, admissão da comunicação prévia ou autorização de utilização
+#### Secção IV — Validade e eficácia dos atos de licenciamento e autorização de utilização e efeitos da comunicação prévia
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 60/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/60-2007-640138), em vigor a partir de 2008-03-02.
 
@@ -196,7 +196,7 @@
 
 [Artigo 70.º — Responsabilidade civil da Administração](artigo-0070.md)
 
-##### Subsecção II — Caducidade e revogação da licença, admissão da comunicação prévia e autorização de utilização
+##### Subsecção II — Caducidade e revogação da licença e autorização de utilização e cessação de efeitos da comunicação prévia
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 60/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/60-2007-640138), em vigor a partir de 2008-03-02.
 
@@ -210,7 +210,7 @@
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 60/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/60-2007-640138), em vigor a partir de 2008-03-02.
 
-[Artigo 74.º — Título da licença, da admissão de comunicação prévia e da autorização de utilização](artigo-0074.md)
+[Artigo 74.º — Título da licença, da comunicação prévia e da autorização de utilização](artigo-0074.md)
 
 [Artigo 75.º — Competência](artigo-0075.md)
 
@@ -284,13 +284,19 @@
 
 [Artigo 100.º — Responsabilidade criminal](artigo-0100.md)
 
+[Artigo 100.º-A — Responsabilidade civil dos intervenientes nas operações urbanísticas](artigo-0100-a.md)
+
 [Artigo 101.º — Responsabilidade dos funcionários e agentes da Administração Pública](artigo-0101.md)
 
 [Artigo 101.º-A — Legitimidade para a denúncia](artigo-0101-a.md)
 
 ##### Subsecção III — Medidas de tutela da legalidade urbanística
 
-[Artigo 102.º — Embargo](artigo-0102.md)
+[Artigo 102.º — Reposição da legalidade urbanística](artigo-0102.md)
+
+[Artigo 102.º-A — Legalização](artigo-0102-a.md)
+
+[Artigo 102.º-B — Embargo](artigo-0102-b.md)
 
 [Artigo 103.º — Efeitos do embargo](artigo-0103.md)
 

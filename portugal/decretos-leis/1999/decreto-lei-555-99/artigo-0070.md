@@ -1,11 +1,21 @@
 ###### Artigo 70.º — Responsabilidade civil da Administração
 
-1 - O município responde civilmente pelos prejuízos causados em caso de revogação, anulação ou declaração de licenças, comunicações prévias ou autorização de utilização ou autorizações de utilização sempre que a causa da revogação, anulação ou declaração de nulidade resulte de uma conduta ilícita dos titulares dos seus órgãos ou dos seus funcionários e agentes.
+1 - O município responde civilmente nos termos gerais por ações e omissões cometidas em violação do estabelecido no presente decreto-lei.
 
-2 - Os titulares dos órgãos do município e os seus funcionários e agentes respondem solidariamente com aquele quando tenham dolosamente dado causa à ilegalidade que fundamenta a revogação, anulação ou declaração de nulidade.
+2 - O disposto no número anterior inclui a responsabilidade por prejuízos resultantes de operações urbanísticas executadas com base em atos de controlo prévio ilegais, nomeadamente em caso de revogação, anulação ou declaração de nulidade de licenças ou autorizações de utilização, sempre que a causa de revogação, anulação ou declaração de nulidade resulte de uma conduta ilícita dos titulares dos seus órgãos ou dos seus funcionários e agentes.
 
-3 - Quando a ilegalidade que fundamenta a revogação, anulação ou declaração de nulidade resulte de parecer vinculativo, autorização ou aprovação legalmente exigível, a entidade que o emitiu responde solidariamente com o município, que tem sobre aquela direito de regresso.
+3 - Para efeitos do disposto no número anterior são solidariamente responsáveis:
 
-4 - O disposto no presente artigo em matéria de responsabilidade solidária não prejudica o direito de regresso que ao caso couber, nos termos gerais de direito.
+a) O titular do órgão administrativo singular que haja praticado os atos ao abrigo dos quais foram executadas ou desenvolvidas as operações urbanísticas referidas sem que tivesse sido promovida a consulta de entidades externas ou em desrespeito do parecer, autorização ou aprovação emitidos, quando vinculativos;
+
+b) Os membros dos órgãos colegiais que tenham votado a favor dos atos referidos na alínea anterior;
+
+c) Os trabalhadores que tenham prestado informação favorável à prática do ato de controlo prévio ilegal, em caso de dolo ou culpa grave;
+
+d) Os membros da câmara municipal quando não promovam as medidas necessárias à reposição da legalidade, nos termos do disposto no n.º 8 do artigo 35.º, em caso de dolo ou culpa grave.
+
+4 - Quando a ilegalidade que fundamenta a revogação, anulação ou declaração de nulidade de ato administrativo resulte de parecer vinculativo, autorização ou aprovação legalmente exigível, a entidade que o emitiu responde solidariamente com o município, que tem sobre aquela direito de regresso nos termos gerais de direito.
+
+5 - Impende sobre os titulares dos órgãos municipais o dever de desencadear procedimentos disciplinares aos trabalhadores sempre que se verifique alguma das situações referidas no artigo 101.º
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 60/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/60-2007-640138), em vigor a partir de 2008-03-02.
