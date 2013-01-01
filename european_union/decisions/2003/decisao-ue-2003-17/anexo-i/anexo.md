@@ -1,30 +1,19 @@
 ## ANEXO I
 
-| País | Autoridade | Espécies referidas nas seguintes directivas |
+| País [(^1^)](http://publications.europa.eu/resource/cellar/8e6e0ceb-408a-4f62-8c3b-031a12f5b396.0018.03/DOC_1#E0008) | Autoridade | Espécies referidas nas seguintes diretivas |
 | --- | --- | --- |
 | 1 | 2 | 3 |
-| Argentina | Secretaría de Agricultura, Ganadería, Pesca y Alimentación, Buenos Aires | 66/401/CEE 66/402/CEE 2002/57/CE |
-| Austrália | AFFA Grains Section, Camberra | 66/401/CEE 66/402/CEE 2002/57/CE |
-| [▼M4](http://publications.europa.eu/resource/celex/32006R1791) ————— |  |  |
-| [▼B](http://publications.europa.eu/resource/celex/32003D0017) |  |  |
-| Canadá | Canadian Food Inspection Agency, Otava | 66/401/CEE 66/402/CEE 2002/57/CE |
-| Chile | Servicio Agricola y Ganadero, Santiago | 2002/54/CE 66/401/CEE 66/402/CEE 2002/57/CE |
-| [▼M2](http://publications.europa.eu/resource/celex/32004R0885) ————— |  |  |
-| [▼B](http://publications.europa.eu/resource/celex/32003D0017) |  |  |
-| Croácia | State Institute for Seed and Seedlings, Osijek | 2002/54/CE 66/401/CEE 66/402/CEE 2002/57/CE |
-| [▼M2](http://publications.europa.eu/resource/celex/32004R0885) ————— |  |  |
-| [▼B](http://publications.europa.eu/resource/celex/32003D0017) |  |  |
-| Israel | Ministry of Agriculture, Bet-Dagan | 66/401/CEE 66/402/CEE 2002/57/CE |
-| [▼M2](http://publications.europa.eu/resource/celex/32004R0885) ————— |  |  |
-| [▼B](http://publications.europa.eu/resource/celex/32003D0017) |  |  |
-| Marrocos | Service de Controle des Semences et Plants, Rabat | 66/401/CEE 66/402/CEE 2002/57/CE |
-| Nova Zelândia | Ministry of Agriculture and Fisheries, Wellington | 2002/54/CE 66/401/CEE 66/402/CEE 2002/57/CE |
-| [▼M2](http://publications.europa.eu/resource/celex/32004R0885) ————— |  |  |
-| [▼M4](http://publications.europa.eu/resource/celex/32006R1791) ————— |  |  |
-| [▼M2](http://publications.europa.eu/resource/celex/32004R0885) ————— |  |  |
-| [▼B](http://publications.europa.eu/resource/celex/32003D0017) |  |  |
-| Turquia | Ministry of Agriculture and Rural Affairs, Ancara | 2002/54/CE 66/401/CEE 66/402/CEE 2002/57/CE |
-| Estados Unidos da América | USDA, Beltsville, Maryland | 2002/54/CE 66/401/CEE 66/402/CEE 2002/57/CE |
-| Uruguai | Ministerio de Ganadería Agricultura y Pesca, Montevideo | 66/401/CEE 66/402/CEE 2002/57/CE |
-| Jugoslávia | Federal Ministry of Economic and Internal Trade, Belgrado | 2002/54/CE 66/401/CEE 66/402/CEE 2002/57/CE |
-| África do Sul | National Department of Agriculture, Pretória | 66/401/CEE 66/402/CEE — apenas para *Zea mays* e *Sorghum spp*. 2002/57/CE |
+| AR | Instituto Nacional de Semillas (INASE)Av. Paseo Colón 922, 3 Piso1063 BUENOS AIRES | 66/401/CEE 66/402/CEE 2002/57/CE |
+| AU | Australian Seeds Authority LTD.P.O. BOX 187LINDFIELD, NSW 2070 | 66/401/CEE 66/402/CEE 2002/57/CE |
+| CA | Canadian Food Inspection Agency, Seed Section, Plant Health & Biosecurity Directorate59 Camelot Drive, Room 250, OTTAWA, ON K1A 0Y9 | 66/401/CEE 66/402/CEE 2002/57/CE |
+| CL | Ministerio de AgriculturaServicio Agricola y Ganadero, División de SemillasCasilla 1167, Paseo Bulnes 140 – SANTIAGO DE CHILE | 2002/54/CE 66/401/CEE 66/402/CEE 2002/57/CE |
+| HR | State Institute for Seed and Seedlings,Vinkovacka Cesta 6331000 OSIJEK | 2002/54/CE 66/401/CEE 66/402/CEE 2002/57/CE |
+| IL | Ministry of Agriculture & Rural DevelopmentPlant Protection and Inspection ServicesP.O. BOX 78, BEIT-DAGAN 50250 | 66/401/CEE 66/402/CEE 2002/57/CE |
+| MA | D.P.V.C.T.R.F.Service de Contrôle des Semences et Plants,B.P. 1308 RABAT | 66/401/CEE 66/402/CEE 2002/57/CE |
+| NZ | Ministry for Primary Industries,25 «THE TERRACE»P.O. BOX 25266140 WELLINGTON | 2002/54/CE 66/401/CEE 66/402/CEE 2002/57/CE |
+| RS | Ministry of Agriculture, Forestry and Water Management Plant Protection DirectorateOmladinskih brigada 1, 11070 NOVI BEOGRADO Ministério da Agricultura autorizou as instituições a seguir indicadas a emitir certificados OCDENational Laboratory for Seed TestingMaksima Gorkog 30 – 21000 NOVI SADMaize Research Institute «ZEMUN POLJE»Slobodana Bajica 111080 ZEMUN, BEOGRAD | 2002/54/CE 66/401/CEE 66/402/CEE 2002/57/CE |
+| TR | Ministry of Agriculture and Rural Affairs,Variety Registration and Seed Certification CentreGayret mah. Fatih Sultan Mehmet Bulvari No:62P.O.BOX: 30,06172 Yenimahalle/ANKARA | 2002/54/CE 66/401/CEE 66/402/CEE 2002/57/CE |
+| US | USDA – Agricultural Marketing ServiceSeed Regulatory & Testing Branch801 Summit Crossing, Suite C, GASTONIA NC 28054 | 2002/54/CE 66/401/CEE 66/402/CEE 2002/57/CE |
+| UY | Instituto Nacional de Semillas (INASE)Cno. Bertolotti s/n y Ruta 8 km 2991001 PANDO – CANELONES | 66/401/CEE 66/402/CEE 2002/57/CE |
+| ZA | National Department of Agriculture,C/O S.A.N.S.O.R.Lynnwood Ridge, P.O. BOX 72981, 0040 PRETORIA | 66/401/CEE 66/402/CEE – apenas para *Zea mays* e *Sorghum* spp. 2002/57/CE |
+| (^1^)AR – Argentina, AU – Austrália, CA – Canadá, CL – Chile, HR – Croácia, IL – Israel, MA – Marrocos, NZ – Nova Zelândia, RS – Sérvia, TR – Turquia, US – Estados Unidos, UY – Uruguai, ZA – África do Sul. |  |  |
