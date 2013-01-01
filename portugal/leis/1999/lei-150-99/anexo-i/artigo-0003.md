@@ -42,11 +42,13 @@ r) (Revogada.)
 
 s) Em quaisquer outros actos, contratos e operações, o requerente, o requisitante, o primeiro signatário, o beneficiário e o destinatário dos mesmos, bem como o prestador ou fornecedor de bens e serviços.
 
-t) Nos prémios do bingo, das rifas e do jogo do loto, bem como em quaisquer prémios de sorteios ou de concursos, o beneficiário.
+t) Nos prémios do bingo, das rifas, do jogo do loto e dos jogos sociais do Estado, bem como em quaisquer prémios de sorteios ou de concursos, o beneficiário;
 
 u) Nas situações previstas na verba n.º 28 da Tabela Geral, o sujeito passivo referido no n.º 4 do artigo anterior.
 
 4 - (Revogado.)
+
+> Alterado pelo/a Artigo 205.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 55-A/2012 - Diário da República n.º 209/2012, 1º Suplemento, Série I de 2012-10-29](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2012-146237), em vigor a partir de 2012-10-30
 

@@ -6,7 +6,9 @@
 
 3 - Quando mais de uma taxa estiver prevista, aplica-se a maior.
 
-4 - O disposto nos n.os 2 e 3 não se aplica aos factos previstos nas verbas n.os 1.1, 1.2, 11.2 e 28 da Tabela Geral.
+4 - O disposto nos n.os 2 e 3 não se aplica aos factos previstos nas verbas n.os 1.1, 1.2, 11.2, 11.3 e 11.4 da Tabela Geral.
+
+> Alterado pelo/a Artigo 205.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 55-A/2012 - Diário da República n.º 209/2012, 1º Suplemento, Série I de 2012-10-29](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2012-146237), em vigor a partir de 2012-10-30
 

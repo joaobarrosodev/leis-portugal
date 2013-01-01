@@ -56,6 +56,8 @@
 
 11.2.3 - Cartões modelo C ... 400$00
 
+11.4 - Jogos sociais do Estado: Euromilhões, Lotaria Nacional, Lotaria Instantânea, Totobola, Totogolo, Totoloto e Joker - sobre a parcela do prémio que exceder (euro) 5000 - 20 %
+
 12 - Licenças:
 
 12.1 - Para instalação de máquinas electrónicas de diversão - por cada máquina ... 15000$00
@@ -201,6 +203,8 @@
 24 - Títulos de dívida pública emitidos por governos estrangeiros, com exclusão dos títulos de dívida pública emitidos por Estados membros da União Europeia, quando existentes ou postos à venda no território nacional - sobre o valor nominal ... 0,9%
 
 25 - Vales de correio e telegráficos, com excepção dos chamados «de serviço» - por cada um ... 10$00
+
+> Alterado pelo/a Artigo 206.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 
 > Alterado pelo/a Artigo 5.º do/a [Lei n.º 12-A/2010 - Diário da República n.º 125/2010, 1º Suplemento, Série I de 2010-06-30](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2010-292110), em vigor a partir de 2010-07-01
 

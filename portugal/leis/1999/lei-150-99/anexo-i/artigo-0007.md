@@ -30,7 +30,7 @@ n) O crédito concedido por meio de conta poupança-ordenado, na parte em que n�
 
 o) Os actos, contratos e operações em que as instituições comunitárias ou o Banco Europeu de Investimentos sejam intervenientes ou destinatários;
 
-p) O jogo do bingo e os jogos organizados por instituições de solidariedade social, pessoas colectivas legalmente equiparadas ou pessoas colectivas de utilidade pública que desempenhem única e, exclusiva ou predominantemente, fins de caridade, de assistência ou de beneficência, quando a receita se destine aos seus fins estatutários ou, nos termos da lei, reverta obrigatoriamente a favor de outras entidades, com excepção dos jogos sociais do Estado;
+p) O jogo do bingo e os jogos organizados por instituições de solidariedade social, pessoas coletivas legalmente equiparadas ou pessoas coletivas de utilidade pública que desempenhem, única e exclusiva ou predominantemente, fins de caridade, de assistência ou de beneficência, quando a receita se destine aos seus fins estatutários ou, nos termos da lei, reverta obrigatoriamente a favor de outras entidades;
 
 q) (Revogada.);
 
@@ -44,11 +44,13 @@ t) As aquisições onerosas ou a título gratuito de imóveis por entidades púb
 
 3 - O disposto na alínea i) do n.º 1 não se aplica quando o sócio seja entidade domiciliada em território sujeito a regime fiscal privilegiado, a definir por portaria do Ministério das Finanças.
 
-4 - O disposto na alínea p) do n.º 1 não se aplica quando se trate de imposto devido nos termos da verba n.º 11.2 da Tabela Geral.
+4 - O disposto na alínea p) do n.º 1 não se aplica quando se trate de imposto devido nos termos das verbas n.os 11.2, 11.3 e 11.4 da Tabela Geral.
 
 5 - Mantêm-se em vigor as isenções nas transmissões gratuitas, constantes de acordos entre o Estado e quaisquer pessoas, de direito público ou privado.
 
 6 - São ainda aplicáveis às situações previstas na verba n.º 28 da Tabela Geral as isenções previstas no artigo 44.º do Estatuto dos Benefícios Fiscais.
+
+> Alterado pelo/a Artigo 205.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 55-A/2012 - Diário da República n.º 209/2012, 1º Suplemento, Série I de 2012-10-29](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2012-146237), em vigor a partir de 2012-10-30
 
