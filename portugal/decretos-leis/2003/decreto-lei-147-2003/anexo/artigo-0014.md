@@ -10,10 +10,14 @@
 
 5 - Sempre que o transportador dos bens em circulação em situação irregular não identifique o seu remetente, ser-lhe-á imputada a respectiva infracção.
 
-6 - Presume-se não emitido o documento de transporte que não seja imediatamente exibido pelo transportador.
+6 - Consideram-se não emitidos os documentos de transporte sempre que não tenham sido observadas as normas de emissão ou de comunicação constantes dos artigos 5.º e 8.º
 
 7 - Somente são aplicáveis as sanções referidas no presente artigo quando as infracções forem verificadas durante a circulação dos bens.
 
 8 - É sempre competente para a aplicação de coimas por infracções ao presente diploma o chefe do serviço de finanças da área onde foram detectadas.
+
+9 - Sempre que aplicável, considera-se falta de exibição do documento de transporte a não apresentação imediata do código previsto no n.º 7 do artigo 5.º
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 198/2012 - Diário da República n.º 164/2012, Série I de 2012-08-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2012-174543), em vigor a partir de 2013-01-01
 
 > Alterado pelo/a Artigo 126.º do/a [Lei n.º 3-B/2010 - Diário da República n.º 82/2010, 1º Suplemento, Série I de 2010-04-28](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), em vigor a partir de 2010-04-29

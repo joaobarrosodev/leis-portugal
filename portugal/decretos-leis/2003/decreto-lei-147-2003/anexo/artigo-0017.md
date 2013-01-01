@@ -1,6 +1,6 @@
 ###### Artigo 17.º — Regularização das apreensões
 
-1 - Nos 15 dias seguintes à apreensão ou à notificação referida no n.º 7 do artigo anterior, podem os infractores regularizar a situação encontrada em falta, mediante a exibição do original e do duplicado do documento de transporte ou dos documentos referidos no n.º 2 do artigo 7.º, ou dos documentos comprovativos da regularização das situações previstas nos n.os 2 e 4 do artigo 6.º e do pagamento das coimas aplicáveis, com redução a metade, no serviço de finanças a que se refere o n.º 4 do mesmo artigo.
+1 - Nos 15 dias seguintes à apreensão ou à notificação referida no n.º 7 do artigo anterior, podem os infratores regularizar a situação encontrada em falta, mediante exibição ou emissão dos documentos em falta nos termos do presente diploma, bem como dos documentos referidos no n.º 2 do artigo 7.º, ou dos documentos comprovativos da regularização das situações previstas nos n.os 2 e 4 do artigo 6.º e do pagamento das coimas aplicáveis, com redução a metade, no serviço de finanças a que se refere o n.º 4 do mesmo artigo.
 
 2 - As despesas originadas pela apreensão são da responsabilidade do infractor, sendo cobradas conjuntamente com a coima.
 
@@ -21,3 +21,5 @@
 10 - As decisões a que se referem os n.os 5 e 7 serão sempre comunicadas ao apreensor.
 
 11 - Da decisão de apreensão cabe recurso para o tribunal tributário de 1.ª instância.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 198/2012 - Diário da República n.º 164/2012, Série I de 2012-08-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2012-174543), em vigor a partir de 2013-01-01
