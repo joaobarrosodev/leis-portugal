@@ -8,7 +8,7 @@
 
 — recorram a cláusulas de salvaguarda previstas em actos comunitários vinculativos,
 
-— apliquem o disposto no nº 1 do artigo 8º da Directiva 92/59/CEE ([^12^](http://publications.europa.eu/resource/cellar/225f4a1b-17fb-4771-adf1-a21ef34016c7.0018.03/DOC_1#E0012)),
+— apliquem o disposto no nº 1 do artigo 8º da Directiva 92/59/CEE ([^12^](http://publications.europa.eu/resource/cellar/159a91c4-1493-4555-b3e3-04a563eb3d94.0018.03/DOC_1#E0012)),
 
 — se limitem a dar execução a um acórdão do Tribunal de Justiça das Comunidades Europeias,
 
