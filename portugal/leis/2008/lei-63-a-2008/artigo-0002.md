@@ -4,9 +4,9 @@
 
 2 - O recurso ao investimento público é realizado de acordo, nomeadamente, com princípios de necessidade e proporcionalidade, de remuneração e garantia dos capitais investidos e de minimização dos riscos de distorção da concorrência, não podendo o Estado exercer, qualquer que seja a sua participação no capital social da instituição de crédito, domínio ou controlo sobre a instituição, nos termos do artigo 486.º do Código das Sociedades Comerciais e do n.º 2 do artigo 13.º do Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo Decreto-Lei n.º 298/92, de 31 de dezembro, sem prejuízo do disposto no artigo 16.º-A da presente lei.
 
-3 - O recurso ao investimento público tem natureza subsidiária e temporária, sendo aplicável a operações de capitalização de instituições de crédito a realizar até 30 de junho de 2014.
+3 - As modalidades previstas no n.º 1 têm natureza subsidiária e temporária, sendo aplicáveis a operações de capitalização de instituições de crédito a realizar até 31 de dezembro de 2013.
 
-4 - (Revogado.)
+> Alterado pelo/a Artigo 181.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 4/2012 - Diário da República n.º 8/2012, Série I de 2012-01-11](https://diariodarepublica.pt/dr/detalhe/lei/4-2012-477151), em vigor a partir de 2012-01-12
 
