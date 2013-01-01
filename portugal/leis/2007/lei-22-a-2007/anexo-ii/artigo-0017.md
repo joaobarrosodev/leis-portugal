@@ -6,4 +6,8 @@
 
 3 - Na reactivação de matrícula cancelada o imposto deve ser liquidado no prazo de 30 dias a contar da data da reactivação.
 
+4 - Nas situações previstas no n.º 4 do artigo 6.º, o imposto deve ser liquidado no prazo de 30 dias a contar da alteração.
+
+> Alterado pelo/a Artigo 214.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
+
 > Alterado pelo/a Artigo 114.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01

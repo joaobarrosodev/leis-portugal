@@ -4,7 +4,7 @@
 
 2 - Constitui ainda facto gerador do imposto:
 
-a) A atribuição de matrícula definitiva nova após o cancelamento voluntário da matrícula nacional feito com reembolso de imposto ou qualquer outra vantagem fiscal;
+a) A atribuição de matrícula definitiva após o cancelamento voluntário da matrícula nacional feito com reembolso de imposto ou qualquer outra vantagem fiscal;
 
 b) A transformação de veículo que implique a sua reclassificação fiscal numa categoria a que corresponda uma taxa de imposto mais elevada ou a sua inclusão na incidência do imposto, a mudança de chassis ou a alteração do motor de que resulte um aumento de cilindrada ou das emissões de dióxido de carbono ou partículas;
 
@@ -19,3 +19,5 @@ a) «Admissão», a entrada de um veículo originário ou em livre prática nout
 b) «Importação», a entrada de um veículo originário de país terceiro em território nacional.
 
 4 - Sem prejuízo das obrigações declarativas previstas nos artigos 18.º e 19.º, quando, à entrada em território nacional, os veículos tributáveis forem colocados em regime de suspensão de imposto, considera-se gerado o imposto no momento em que se produza a sua saída desse regime.
+
+> Alterado pelo/a Artigo 212.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01

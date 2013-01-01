@@ -4,7 +4,7 @@
 
 2 - Os veículos referidos no número anterior que se encontrem equipados com motores preparados para o consumo exclusivo, no seu sistema de propulsão, de gás de petróleo liquefeito, gás natural ou de energia eléctrica, ou com motores híbridos, preparados para o consumo, no seu sistema de propulsão, quer de energia eléctrica ou solar quer de gasolina ou gasóleo, ficam integralmente isentos de imposto.
 
-3 - A isenção prevista no número anterior é aplicável também aos veículos adaptados ao acesso e transporte de deficientes nos termos definidos regulamentarmente, por portaria conjunta dos membros do Governo responsáveis pelas áreas das Finanças e da Reabilitação, independentemente do respectivo sistema de combustão.
+3 - A isenção prevista no número anterior é aplicável também aos veículos adaptados ao acesso e transporte de pessoas com deficiência, independentemente dos níveis de emissão de CO(índice 2), devendo os mesmos apresentar as características que se encontram definidas regulamentarmente pela entidade competente em matéria de circulação e segurança rodoviária, para os veículos destinados ao transporte em táxi de pessoas com mobilidade reduzida.
 
 4 - O reconhecimento das isenções previstas no presente artigo depende de pedido dirigido à Direcção-Geral das Alfândegas e dos Impostos Especiais sobre o Consumo, anterior ou concomitante à apresentação da DAV, instruído com cópia do alvará para o exercício da actividade, licença de táxi e prova da qualidade da forma societária do sujeito passivo.
 
@@ -19,6 +19,8 @@ c) Os veículos objecto de redução do imposto não podem ser alugados ou cedid
 d) Os alugueres devem ser titulados por contrato, devendo os veículos circular acompanhados de documento emitido pela locadora, que identifique o locatário, a residência e o período de tempo de aluguer do veículo.
 
 6 - O estatuto de entidade beneficiária exige a inscrição prévia na Direcção-Geral das Alfândegas e dos Impostos Especiais sobre o Consumo, instruído com cópia do alvará para o exercício da actividade e prova da qualidade da forma societária do sujeito passivo, sendo as reduções do imposto para os veículos requeridas através de formulário próprio, anterior ou concomitante à apresentação da declaração aduaneira de veículos (DAV).
+
+> Alterado pelo/a Artigo 212.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 
 > Alterado pelo/a Artigo 137.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 

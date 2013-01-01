@@ -20,8 +20,10 @@ a) Veículos não motorizados, bem como os veí-culos exclusivamente eléctricos
 
 b) Ambulâncias, considerando-se como tais os automóveis destinados ao transporte de pessoas doentes ou feridas dotados de equipamentos especiais para tal fim;
 
-c) Automóveis ligeiros de mercadorias, de caixa aberta ou sem caixa, com peso bruto de 3500 kg, sem tracção às quatro rodas;
+c) Automóveis ligeiros de mercadorias, de caixa aberta, sem caixa ou de caixa fechada que não apresentem cabina integrada na carroçaria, com peso bruto de 3500 kg, sem tração às quatro rodas;
 
 d) (Revogada.)
+
+> Alterado pelo/a Artigo 212.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 
 > Alterado pelo/a Artigo 137.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
