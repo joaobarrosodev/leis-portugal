@@ -124,7 +124,7 @@
 
 [Artigo 35.º — Apresentação das declarações](anexo-iv/artigo-0035.md)
 
-[Artigo 36.º — Prazo de emissão, formalidades das facturas e documentos equivalentes](anexo-iv/artigo-0036.md)
+[Artigo 36.º — Prazo de emissão e formalidades das faturas](anexo-iv/artigo-0036.md)
 
 [Artigo 37.º — Repercussão do imposto](anexo-iv/artigo-0037.md)
 
@@ -132,7 +132,7 @@
 
 [Artigo 39.º — Facturas emitidas por retalhistas e prestadores de serviços](anexo-iv/artigo-0039.md)
 
-[Artigo 40.º — Dispensa da obrigação de facturação e obrigatoriedade de emissão de talões de vendas](anexo-iv/artigo-0040.md)
+[Artigo 40.º — Faturas simplificadas](anexo-iv/artigo-0040.md)
 
 [Artigo 41.º — Prazo de entrega das declarações periódicas](anexo-iv/artigo-0041.md)
 
@@ -144,7 +144,7 @@
 
 [Artigo 45.º — Registo das operações em caso de emissão de facturas](anexo-iv/artigo-0045.md)
 
-[Artigo 46.º — Registo das operações em caso de não emissão de facturas](anexo-iv/artigo-0046.md)
+[Artigo 46.º — Registo das operações em caso de emissão de faturas simplificadas](anexo-iv/artigo-0046.md)
 
 [Artigo 47.º — Registo das transmissões de bens efectuadas por retalhistas](anexo-iv/artigo-0047.md)
 
@@ -219,6 +219,14 @@
 [Artigo 77.º — Serviço de finanças competente](anexo-iv/artigo-0077.md)
 
 [Artigo 78.º — Regularizações](anexo-iv/artigo-0078.md)
+
+[Artigo 78.º-A — Créditos de cobrança duvidosa ou incobráveis - Dedução a favor do sujeito passivo](anexo-iv/artigo-0078-a.md)
+
+[Artigo 78.º-B — Procedimento de dedução](anexo-iv/artigo-0078-b.md)
+
+[Artigo 78.º-C — Retificação a favor do Estado de dedução anteriormente efetuada](anexo-iv/artigo-0078-c.md)
+
+[Artigo 78.º-D — Documentação de suporte](anexo-iv/artigo-0078-d.md)
 
 [Artigo 79.º — Responsabilidade solidária do adquirente](anexo-iv/artigo-0079.md)
 
