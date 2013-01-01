@@ -162,7 +162,9 @@
 
 [Artigo 60.º — Modalidades de mobilidade interna](artigo-0060.md)
 
-[Artigo 61.º — Acordos](artigo-0061.md)
+[Artigo 61.º — Regras de aplicação da mobilidade](artigo-0061.md)
+
+[Artigo 61.º-A — Mobilidade interna temporária em órgão ou serviço com unidades orgânicas desconcentradas](artigo-0061-a.md)
 
 [Artigo 62.º — Remuneração](artigo-0062.md)
 
