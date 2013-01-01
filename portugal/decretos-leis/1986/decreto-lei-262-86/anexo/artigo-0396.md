@@ -8,6 +8,10 @@
 
 4 - A responsabilidade deve ser caucionada nos 30 dias seguintes à designação ou eleição e a caução deve manter-se até ao fim do ano civil seguinte àquele em que o administrador cesse as suas funções por qualquer causa, sob pena de cessação imediata de funções.
 
+5 - É dispensada a prestação de caução aos administradores não executivos e não remunerados.
+
+> Alterado pelo/a Artigo 180.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 343/98 - Diário da República n.º 257/1998, Série I-A de 1998-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/343-1998-223195), em vigor a partir de 1998-11-11
