@@ -10,6 +10,8 @@ b) 80% para os beneficiários isolados.
 
 3 - Para efeitos do disposto no número anterior, a remuneração de referência diária é definida por R/180, em que R é igual à soma das remunerações registadas nos primeiros seis meses civis que precedem o 2.º mês anterior ao da data do desemprego, observando-se o disposto no n.º 3 do artigo 28.º
 
-4 - O montante mensal do subsídio social de desemprego subsequente não pode ser superior ao valor do subsídio de desemprego que o antecedeu.
+4 - O montante mensal do subsídio social de desemprego subsequente não pode ser superior ao valor do subsídio de desemprego que o beneficiário se encontrava a receber.
+
+> Alterado pelo/a Artigo 184.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 72/2010 - Diário da República n.º 117/2010, Série I de 2010-06-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2010-335467), em vigor a partir de 2010-07-01

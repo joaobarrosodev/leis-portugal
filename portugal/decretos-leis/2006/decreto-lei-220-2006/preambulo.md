@@ -46,6 +46,8 @@ Assim:
 
 No desenvolvimento do regime jurídico estabelecido na Lei n.º 32/2002, de 20 de Dezembro, e nos termos da alínea c) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
+> Alterado pelo/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
+
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 72/2010 - Diário da República n.º 117/2010, Série I de 2010-06-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2010-335467), em vigor a partir de 2010-07-01
 
 > Alterado pelo/a Artigo 6.º do/a [Lei n.º 5/2010 - Diário da República n.º 87/2010, Série I de 2010-05-05](https://diariodarepublica.pt/dr/detalhe/lei/5-2010-613928), em vigor a partir de 2010-04-29
