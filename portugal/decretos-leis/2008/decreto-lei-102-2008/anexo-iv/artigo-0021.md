@@ -10,7 +10,7 @@ i) Veículos pesados de passageiros;
 
 ii) Veículos licenciados para transportes públicos, exceptuando-se os rent-a-car;
 
-iii) Máquinas consumidoras de gasóleo, GPL, gás natural ou biocombustíveis, que não sejam veículos matriculados;
+iii) Máquinas consumidoras de gasóleo, GPL, gás natural ou biocombustíveis, bem como as máquinas que possuam matrícula atribuída pelas autoridades competentes, desde que, em qualquer dos casos, não sejam veículos matriculados;
 
 iv) Tractores com emprego exclusivo ou predominante na realização de operações culturais inerentes à actividade agrícola;
 
@@ -35,3 +35,5 @@ d) Despesas mencionadas nas alíneas c) e d), com excepção de tabacos, ambas d
 e) Despesas mencionadas na alínea c) e despesas de alojamento, alimentação e bebidas previstas na alínea d), ambas do número anterior, relativas à participação em congressos, feiras, exposições, seminários, conferências e similares, quando resultem de contratos celebrados directamente com as entidades organizadoras dos eventos e comprovadamente contribuam para a realização de operações tributáveis, cujo imposto é dedutível na proporção de 25 %.
 
 3 - Não conferem também direito à dedução do imposto as aquisições de bens referidos na alínea f) do n.º 2 do artigo 16.º, quando o valor da sua transmissão posterior, de acordo com legislação especial, for a diferença entre o preço de venda e o preço de compra.
+
+> Alterado pelo/a Artigo 195.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
