@@ -22,6 +22,8 @@
 
 [Artigo 6.º-A — Contribuições](estatuto-da-aposentacao/artigo-0006-a.md)
 
+[Artigo 6.º-B — Base de incidência contributiva](estatuto-da-aposentacao/artigo-0006-b.md)
+
 [Artigo 7.º — Relação contributiva](estatuto-da-aposentacao/artigo-0007.md)
 
 [Artigo 8.º — Entrega de valores](estatuto-da-aposentacao/artigo-0008.md)
