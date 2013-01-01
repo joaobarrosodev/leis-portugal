@@ -4,16 +4,18 @@
 
 2 - Sendo remuneradas e havendo manifesto interesse público na acumulação, o exercício de funções apenas pode ser acumulado com o de outras funções públicas nos seguintes casos:
 
-a) Inerências;
+a) (Revogada.)
 
-b) Actividades de representação de órgãos ou serviços ou de ministérios;
+b) (Revogada.)
 
 c) Participação em comissões ou grupos de trabalho;
 
 d) Participação em conselhos consultivos e em comissões de fiscalização ou outros órgãos colegiais, neste caso para fiscalização ou controlo de dinheiros públicos;
 
-e) Actividades de carácter ocasional e temporário que possam ser consideradas complemento da função;
+e) (Revogada.)
 
-f) Actividades docentes ou de investigação de duração não superior à fixada em despacho dos membros do Governo responsáveis pelas finanças, Administração Pública e educação ou ensino superior e que, sem prejuízo do cumprimento da duração semanal do trabalho, não se sobreponha em mais de um terço ao horário inerente à função principal;
+f) Atividades docentes ou de investigação de duração não superior à fixada em despacho dos membros do Governo responsáveis pelas áreas das finanças, da Administração Pública e da educação e que, sem prejuízo do cumprimento da duração semanal do trabalho, não se sobreponha em mais de um quarto ao horário inerente à função principal;
 
 g) Realização de conferências, palestras, acções de formação de curta duração e outras actividades de idêntica natureza.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 66/2012 - Diário da República n.º 252/2012, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-2012-189513), em vigor a partir de 2013-01-01

@@ -6,7 +6,7 @@ a) Conclusão sem sucesso do período experimental, nos termos dos n.os 8, 9 e 1
 
 b) Exoneração a pedido do trabalhador;
 
-c) Mútuo acordo entre a entidade empregadora pública e o trabalhador, mediante justa compensação;
+c) Mútuo acordo entre a entidade empregadora pública e o trabalhador, mediante compensação, nos termos previstos na lei;
 
 d) Aplicação de pena disciplinar expulsiva;
 
@@ -16,12 +16,10 @@ f) Desligação do serviço para efeitos de aposentação.
 
 2 - A exoneração referida na alínea b) do número anterior produz efeitos no 30.º dia a contar da data da apresentação do respectivo pedido, excepto quando a entidade empregadora pública e o trabalhador acordarem diferentemente.
 
-3 - A causa de cessação referida na alínea c) do n.º 1 é regulamentada por portaria dos membros do Governo responsáveis pelas finanças e pela Administração Pública com observância das seguintes regras:
-
-a) A compensação a atribuir ao trabalhador toma como referência a sua remuneração base mensal, sendo o respectivo montante aferido em função do número de anos completos, e com a respectiva proporção no caso de fracção de ano, de exercício de funções públicas;
-
-b) Tal causa gera a incapacidade do trabalhador para constituir uma relação de vinculação, a título de emprego público ou outro, com os órgãos e serviços aos quais a presente lei é aplicável e com entidades públicas empresariais, durante o número de meses igual ao dobro do número resultante da divisão do montante da compensação atribuída pelo da sua remuneração base mensal, calculado com aproximação por excesso.
+3 - À causa de cessação referida na alínea c) do n.º 1 são aplicáveis as disposições do RCTFP relativas à cessação por acordo.
 
 4 - À cessação da nomeação transitória são aplicáveis, com as necessárias adaptações, as disposições adequadas do RCTFP relativas ao contrato a termo resolutivo, bem como a da alínea d) do n.º 1.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 66/2012 - Diário da República n.º 252/2012, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-2012-189513), em vigor a partir de 2013-01-01
 
 > Alterado pelo/a Artigo 37.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01
