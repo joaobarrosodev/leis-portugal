@@ -11,3 +11,7 @@ a) Não podem beneficiar da utilização da previsão da receita efetiva própri
 b) Apenas podem beneficiar da aplicação da exceção constante do n.º 1 do artigo 4.º mediante prévia autorização do membro do Governo responsável pela área das finanças.
 
 4 - O impedimento previsto no número anterior cessa no momento em que as entidades nele referidas retomem o valor dos pagamentos em atraso anterior à violação do disposto no artigo 7.º
+
+5 - O impedimento referido no presente artigo não é aplicável à assunção de compromissos suportados por receitas consignadas no que se refere à despesa que visa suportar.
+
+> Alterado pelo/a Artigo 175.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
