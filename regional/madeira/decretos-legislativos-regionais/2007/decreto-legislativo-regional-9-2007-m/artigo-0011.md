@@ -27,3 +27,5 @@ l) Promover o acompanhamento e a avaliação do funcionamento das respostas e da
 m) Excluir da REDE as entidades públicas ou privadas que não cumpram os requisitos previstos no presente diploma, na demais legislação aplicável ou nos acordos e convenções celebrados com as mesmas;
 
 n) Promover programas e actividades de formação permanente dos diversos profissionais a envolver na prestação dos cuidados continuados integrados.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 30/2012/M - Diário da República n.º 216/2012, Série I de 2012-11-08](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/30-2012-191860), em vigor a partir de 2013-01-01

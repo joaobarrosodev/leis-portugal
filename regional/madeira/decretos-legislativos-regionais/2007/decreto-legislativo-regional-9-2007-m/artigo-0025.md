@@ -11,3 +11,5 @@
 5 - Os funcionários que se encontrem requisitados e destacados na entidade gestora estão sujeitos ao poder de direcção desta entidade e ao poder disciplinar da entidade de origem.
 
 6 - A REDE poderá beneficiar da colaboração de voluntários formados como prestadores de cuidados informais.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 30/2012/M - Diário da República n.º 216/2012, Série I de 2012-11-08](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/30-2012-191860), em vigor a partir de 2013-01-01

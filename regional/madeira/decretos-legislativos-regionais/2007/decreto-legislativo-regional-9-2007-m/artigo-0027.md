@@ -7,3 +7,5 @@ a) Os subsistemas de saúde ou entidades que se responsabilizem pelo pagamento d
 b) Os utentes e respectivos familiares, de acordo com parâmetros que têm em conta os respectivos rendimentos;
 
 c) As entidades que estejam a tal obrigadas por força de lei ou de contrato.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 30/2012/M - Diário da República n.º 216/2012, Série I de 2012-11-08](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/30-2012-191860), em vigor a partir de 2013-01-01

@@ -5,3 +5,5 @@
 2 - O plano individual de intervenção deverá integrar o diagnóstico das situações do utente, a natureza e periodicidade das intervenções multidisciplinares a desenvolver, de acordo com os objectivos estabelecidos com o utente ou cuidador, especificando as necessidades de intervenção e encaminhando para a unidade de cuidados continuados integrados daquela.
 
 3 - A prestação dos cuidados é garantida por equipas prestadoras estruturadas em unidades locais, que funcionam na dependência das equipas de coordenação local, a quem compete assegurar a conjugação e coordenação das diversas respostas existentes para a prestação de cuidados continuados integrados ao nível local.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 30/2012/M - Diário da República n.º 216/2012, Série I de 2012-11-08](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/30-2012-191860), em vigor a partir de 2013-01-01

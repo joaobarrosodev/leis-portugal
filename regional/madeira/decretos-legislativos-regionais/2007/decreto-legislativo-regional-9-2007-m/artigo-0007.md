@@ -3,3 +3,5 @@
 1 - Integram a REDE a Região Autónoma da Madeira, através da secretaria regional que tutela os sectores da saúde e da segurança social, o Serviço Regional de Saúde, E. P. E., e o Centro de Segurança Social da Madeira.
 
 2 - Poderão ainda integrar a REDE as instituições particulares de solidariedade social, misericórdias, pessoas colectivas de utilidade pública e entidades privadas que contratem a prestação de serviços de cuidados continuados de saúde e de apoio social com a entidade gestora, nos termos do artigo 21.º, e as autarquias locais.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 30/2012/M - Diário da República n.º 216/2012, Série I de 2012-11-08](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/30-2012-191860), em vigor a partir de 2013-01-01
