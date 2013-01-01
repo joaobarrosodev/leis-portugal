@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2003-09-09 | Declaração de Rectificação n.º 10-C/2003 |
 | 2007-01-01 | Decreto-Lei n.º 238/2006 |
 | 2010-04-29 | Lei n.º 3-B/2010 |
+| 2013-01-01 | Lei n.º 66-B/2012 e mais 1 ato |
