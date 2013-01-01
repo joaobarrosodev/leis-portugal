@@ -284,6 +284,8 @@
 
 [Artigo 101.º-A — Licença especial para desempenho de funções em associação sindical](artigo-0101-a.md)
 
+[Artigo 101.º-B — Regresso da situação de licença sem vencimento após reorganização do serviço de origem](artigo-0101-b.md)
+
 [Artigo 102.º — Situações de licença ilimitada existentes à data da entrada em vigor deste diploma](artigo-0102.md)
 
 [Artigo 103.º — Situações de exercício de funções em organismos internacionais existentes à data da entrada em vigor deste diploma](artigo-0103.md)
@@ -291,6 +293,8 @@
 [Artigo 104.º — Entidades e órgãos competentes na administração local](artigo-0104.md)
 
 [Artigo 105.º — Junta de recurso](artigo-0105.md)
+
+[Artigo 105.º-A — Verificação de incapacidade](artigo-0105-a.md)
 
 [Artigo 106.º](artigo-0106.md)
 
