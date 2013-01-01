@@ -2,13 +2,13 @@
 
 Para efeitos do presente Código consideram-se entidades sem fins lucrativos, nomeadamente, as seguintes:
 
-a) Administração directa e indirecta do Estado;
+a) (Revogada).
 
-b) Instituições personalizadas do Estado;
+b) (Revogada).
 
-c) Instituições de utilidade pública do Estado;
+c) (Revogada).
 
-d) Instituições de segurança social e de previdência social;
+d) (Revogada).
 
 e) Instituições particulares de solidariedade social;
 
@@ -29,3 +29,5 @@ m) Caixas de crédito agrícola mútuo;
 n) Entidades empregadoras do pessoal do serviço doméstico;
 
 o) Condomínios de prédios urbanos.
+
+> Alterado pelo/a Artigo 116.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01

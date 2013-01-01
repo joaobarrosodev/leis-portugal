@@ -198,7 +198,7 @@
 
 [Artigo 68.º — Remunerações especialmente abrangidas](anexo/artigo-0068.md)
 
-[Artigo 69.º — Taxa contributiva](anexo/artigo-0069.md)
+[Artigo 69.º — Taxas contributivas](anexo/artigo-0069.md)
 
 [Artigo 70.º — Cessação de actividade dos membros dos órgãos estatutários](anexo/artigo-0070.md)
 
@@ -253,6 +253,16 @@
 [Artigo 90.º — Âmbito material](anexo/artigo-0090.md)
 
 [Artigo 91.º — Taxa contributiva](anexo/artigo-0091.md)
+
+#### Secção I-A — Trabalhadores que exercem funções públicas
+
+> Aditado pelo/a Artigo 116.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
+
+[Artigo 91.º-A — Âmbito pessoal](anexo/artigo-0091-a.md)
+
+[Artigo 91.º-B — Âmbito material](anexo/artigo-0091-b.md)
+
+[Artigo 91.º-C — Taxa contributiva](anexo/artigo-0091-c.md)
 
 #### Secção II — Trabalhadores em regime de trabalho intermitente
 
@@ -317,6 +327,8 @@
 [Artigo 112.º — Taxa contributiva](anexo/artigo-0112.md)
 
 ##### Subsecção II — Trabalhadores que exercem funções públicas
+
+> Revogado pelo/a Artigo 116.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 
 [Artigo 113.º — Âmbito pessoal](anexo/artigo-0113.md)
 
