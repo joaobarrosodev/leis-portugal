@@ -11,3 +11,5 @@
 5 - O estabelecimento de ensino com horário pós-laboral deve assegurar que os exames e as provas de avaliação, bem como serviços mínimos de apoio ao trabalhador-estudante decorram, na medida do possível, no mesmo horário.
 
 6 - O trabalhador-estudante tem direito a aulas de compensação ou de apoio pedagógico que sejam consideradas imprescindíveis pelos órgãos do estabelecimento de ensino.
+
+> Revogado pelo/a Artigo 16.º do/a [Lei n.º 66/2012 - Diário da República n.º 252/2012, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-2012-189513), em vigor a partir de 2013-01-01, produz efeitos a partir de 2013-01-01

@@ -11,3 +11,5 @@ b) Igual ou superior a trinta horas e inferior a trinta e quatro horas - dispens
 c) Igual ou superior a trinta e quatro horas - dispensa até cinco horas semanais.
 
 3 - A entidade empregadora pública pode, nos 15 dias seguintes à utilização da dispensa de trabalho, exigir a prova da frequência de aulas, sempre que o estabelecimento de ensino proceder ao controlo da frequência.
+
+> Revogado pelo/a Artigo 16.º do/a [Lei n.º 66/2012 - Diário da República n.º 252/2012, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-2012-189513), em vigor a partir de 2013-01-01, produz efeitos a partir de 2013-01-01

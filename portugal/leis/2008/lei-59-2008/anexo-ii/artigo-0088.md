@@ -13,3 +13,5 @@ b) Perante o estabelecimento de ensino, a sua qualidade de trabalhador.
 4 - É considerado com aproveitamento escolar o trabalhador que não satisfaça o disposto no número anterior por causa de ter gozado a licença por maternidade ou licença parental não inferior a um mês ou devido a acidente de trabalho ou doença profissional.
 
 5 - O trabalhador-estudante tem o dever de escolher, de entre as possibilidades existentes no respectivo estabelecimento de ensino, o horário escolar compatível com as suas obrigações profissionais, sob pena de não poder beneficiar dos inerentes direitos.
+
+> Revogado pelo/a Artigo 16.º do/a [Lei n.º 66/2012 - Diário da República n.º 252/2012, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-2012-189513), em vigor a partir de 2013-01-01, produz efeitos a partir de 2013-01-01

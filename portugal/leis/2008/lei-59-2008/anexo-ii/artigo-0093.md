@@ -7,3 +7,5 @@
 3 - Os direitos dos trabalhadores-estudantes cessam imediatamente no ano lectivo em causa em caso de falsas declarações relativamente aos factos de que depende a concessão do estatuto ou a factos constitutivos de direitos, bem como quando tenham sido utilizados para fins diversos.
 
 4 - No ano lectivo subsequente àquele em que cessaram os direitos previstos no Regime e neste capítulo, pode ao trabalhador-estudante ser novamente concedido o exercício dos mesmos, não podendo esta situação ocorrer mais do que duas vezes.
+
+> Revogado pelo/a Artigo 16.º do/a [Lei n.º 66/2012 - Diário da República n.º 252/2012, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-2012-189513), em vigor a partir de 2013-01-01, produz efeitos a partir de 2013-01-01

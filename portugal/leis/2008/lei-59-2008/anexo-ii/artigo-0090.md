@@ -5,3 +5,5 @@
 2 - No caso de o trabalhador realizar trabalho em regime de adaptabilidade tem direito a um dia por mês de dispensa de trabalho, sem perda de quaisquer direitos, contando como prestação efectiva de serviço.
 
 3 - No caso de o trabalhador-estudante realizar trabalho extraordinário, o descanso compensatório previsto no artigo 163.º do Regime é, pelo menos, igual ao número de horas de trabalho extraordinário prestado.
+
+> Revogado pelo/a Artigo 16.º do/a [Lei n.º 66/2012 - Diário da República n.º 252/2012, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-2012-189513), em vigor a partir de 2013-01-01, produz efeitos a partir de 2013-01-01

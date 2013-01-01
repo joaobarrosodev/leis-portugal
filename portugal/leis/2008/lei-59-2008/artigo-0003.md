@@ -4,4 +4,6 @@
 
 2 - A emissão de regulamentos de extensão a trabalhadores representados por associações sindicais de âmbito regional e a entidades empregadoras públicas regionais é da competência da respectiva região autónoma.
 
-3 - As regiões autónomas podem estabelecer, de acordo com as suas tradições, outros feriados, para além dos fixados na presente lei, desde que correspondam a usos e práticas já consagrados.
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 16.º do/a [Lei n.º 66/2012 - Diário da República n.º 252/2012, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-2012-189513), em vigor a partir de 2013-01-01, produz efeitos a partir de 2013-01-01

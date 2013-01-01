@@ -1,7 +1,9 @@
-###### Artigo 175.º — Cumulação de férias
+###### Artigo 175.º — Ano do gozo de férias
 
-1 - As férias devem ser gozadas no decurso do ano civil em que se vencem, não sendo permitido acumular no mesmo ano férias de dois ou mais anos.
+1 - As férias são gozadas no ano civil em que se vencem, sem prejuízo do disposto nos números seguintes.
 
-2 - As férias podem, porém, ser gozadas no 1.º trimestre do ano civil seguinte, em acumulação ou não com as férias vencidas no início deste, por acordo entre entidade empregadora pública e trabalhador ou sempre que este pretenda gozar as férias com familiares residentes no estrangeiro.
+2 - As férias podem ser gozadas até 30 de abril do ano civil seguinte, em cumulação ou não com férias vencidas no início deste, por acordo entre entidade empregadora pública e trabalhador ou sempre que este as pretenda gozar com familiar residente no estrangeiro.
 
-3 - Entidade empregadora pública e trabalhador podem ainda acordar na acumulação, no mesmo ano, de metade do período de férias vencido no ano anterior com o vencido no início desse ano.
+3 - Pode ainda ser cumulado o gozo de metade do período de férias vencido no ano anterior com o vencido no ano em causa, mediante acordo entre entidade empregadora pública e trabalhador.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 66/2012 - Diário da República n.º 252/2012, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-2012-189513), em vigor a partir de 2013-01-01, produz efeitos a partir de 2013-01-01

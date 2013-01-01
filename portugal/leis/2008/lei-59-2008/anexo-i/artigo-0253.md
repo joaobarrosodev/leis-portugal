@@ -6,4 +6,6 @@
 
 3 - A falta da comunicação a que se refere o n.º 1 implica para a entidade empregadora pública o pagamento da remuneração correspondente ao período de aviso prévio em falta.
 
-4 - A cessação do contrato confere ao trabalhador o direito a uma compensação calculada nos termos dos n.os 3 e 4 do artigo anterior.
+4 - A caducidade do contrato confere ao trabalhador o direito a uma compensação calculada nos termos do artigo anterior.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 66/2012 - Diário da República n.º 252/2012, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-2012-189513), em vigor a partir de 2013-01-01, produz efeitos a partir de 2013-01-01

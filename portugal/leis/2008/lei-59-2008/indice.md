@@ -18,6 +18,10 @@
 
 [Artigo 8.º — Disposições aplicáveis aos trabalhadores que exercem funções públicas na modalidade de nomeação](artigo-0008.md)
 
+[Artigo 8.º-A — Feriados](artigo-0008-a.md)
+
+[Artigo 8.º-B — Trabalhador-estudante](artigo-0008-b.md)
+
 [Artigo 9.º — Alteração ao Decreto-Lei n.º 503/99, de 20 de Novembro](artigo-0009.md)
 
 [Artigo 10.º — Alteração ao Estatuto dos Tribunais Administrativos e Fiscais](artigo-0010.md)
@@ -380,6 +384,18 @@
 
 [Artigo 127.º — Adaptabilidade](anexo-i/artigo-0127.md)
 
+[Artigo 127.º-A — Adaptabilidade individual](anexo-i/artigo-0127-a.md)
+
+[Artigo 127.º-B — Adaptabilidade grupal](anexo-i/artigo-0127-b.md)
+
+[Artigo 127.º-C — Banco de horas](anexo-i/artigo-0127-c.md)
+
+[Artigo 127.º-D — Banco de horas individual](anexo-i/artigo-0127-d.md)
+
+[Artigo 127.º-E — Banco de horas grupal](anexo-i/artigo-0127-e.md)
+
+[Artigo 127.º-F — Adaptabilidade e banco de horas individual](anexo-i/artigo-0127-f.md)
+
 [Artigo 128.º — Período de referência](anexo-i/artigo-0128.md)
 
 [Artigo 129.º — Excepções aos limites máximos dos períodos normais de trabalho](anexo-i/artigo-0129.md)
@@ -490,7 +506,7 @@
 
 [Artigo 174.º — Direito a férias nos contratos de duração inferior a seis meses](anexo-i/artigo-0174.md)
 
-[Artigo 175.º — Cumulação de férias](anexo-i/artigo-0175.md)
+[Artigo 175.º — Ano do gozo de férias](anexo-i/artigo-0175.md)
 
 [Artigo 176.º — Marcação do período de férias](anexo-i/artigo-0176.md)
 
@@ -696,7 +712,9 @@
 
 [Artigo 255.º — Cessação por acordo](anexo-i/artigo-0255.md)
 
-[Artigo 256.º — Acordo de cessação](anexo-i/artigo-0256.md)
+[Artigo 255.º-A — Cessação por acordo de trabalhadores na situação de mobilidade especial](anexo-i/artigo-0255-a.md)
+
+[Artigo 256.º — Compensação a atribuir](anexo-i/artigo-0256.md)
 
 [Artigo 257.º — Forma](anexo-i/artigo-0257.md)
 
@@ -1880,7 +1898,7 @@
 
 [Artigo 291.º — Audição das partes](anexo-ii/artigo-0291.md)
 
-[Artigo 292.º — Redução da arbitragem](anexo-ii/artigo-0292.md)
+[Artigo 292.º — Redução ou extinção da arbitragem](anexo-ii/artigo-0292.md)
 
 [Artigo 293.º — Peritos](anexo-ii/artigo-0293.md)
 

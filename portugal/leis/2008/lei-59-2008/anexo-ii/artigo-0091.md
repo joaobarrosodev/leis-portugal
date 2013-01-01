@@ -13,3 +13,5 @@ c) Os dias de ausência referidos nas alíneas anteriores não podem exceder um 
 3 - Consideram-se ainda justificadas as faltas dadas pelo trabalhador-estudante na estrita medida das necessidades impostas pelas deslocações para prestar provas de avaliação, não sendo remuneradas, independentemente do número de disciplinas, mais de 10 faltas.
 
 4 - Para efeitos de aplicação deste artigo, consideram-se provas de avaliação os exames e outras provas escritas ou orais, bem como a apresentação de trabalhos, quando estes os substituem ou os complementam, desde que determinem directa ou indirectamente o aproveitamento escolar.
+
+> Revogado pelo/a Artigo 16.º do/a [Lei n.º 66/2012 - Diário da República n.º 252/2012, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-2012-189513), em vigor a partir de 2013-01-01, produz efeitos a partir de 2013-01-01

@@ -10,12 +10,20 @@ c) Artigos 21.º do Regime e 15.º a 39.º do Regulamento, sobre protecção do 
 
 d) Artigos 24.º a 43.º do Regime e 40.º a 86.º do Regulamento, sobre protecção da maternidade e da paternidade;
 
-e) Artigos 52.º a 58.º do Regime e 87.º a 96.º do Regulamento, sobre estatuto do trabalhador-estudante;
+e) (Revogada.)
 
-f) Artigos 221.º a 229.º do Regime e 132.º a 204.º do Regulamento, sobre segurança, higiene e saúde no trabalho;
+f) Artigos 171.º a 183.º e 208.º do Regime e 115.º a 126.º do Regulamento, sobre férias, remuneração do período de férias e fiscalização de doença durante as férias;
 
-g) Artigos 298.º a 307.º do Regime e 205.º a 239.º do Regulamento, sobre constituição de comissões de trabalhadores;
+g) Artigos 184.º a 193.º do Regime e 131.º do Regulamento, sobre faltas;
 
-h) Artigos 308.º a 339.º do Regime e 240.º a 253.º do Regulamento, sobre liberdade sindical;
+h) Artigos 221.º a 229.º do Regime e 132.º a 204.º do Regulamento, sobre segurança, higiene e saúde no trabalho;
 
-i) Artigos 392.º a 407.º do Regime, sobre direito à greve.
+i) Artigos 292.º a 297.º do Regime, sobre a proteção especial dos representantes dos trabalhadores;
+
+j) Artigos 298.º a 307.º do Regime e 205.º a 239.º do Regulamento, sobre constituição de comissões de trabalhadores;
+
+k) Artigos 308.º a 339.º do Regime e 240.º a 253.º do Regulamento, sobre liberdade sindical;
+
+l) Artigos 392.º a 407.º do Regime, sobre direito à greve.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 66/2012 - Diário da República n.º 252/2012, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-2012-189513), em vigor a partir de 2013-01-01, produz efeitos a partir de 2013-01-01

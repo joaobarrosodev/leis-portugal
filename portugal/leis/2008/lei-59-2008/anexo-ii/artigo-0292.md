@@ -1,3 +1,7 @@
-###### Artigo 292.º — Redução da arbitragem
+###### Artigo 292.º — Redução ou extinção da arbitragem
 
-No caso de acordo parcial, incidindo este sobre a definição dos serviços mínimos, a arbitragem prossegue em relação aos meios necessários para os assegurar.
+1-No caso de acordo parcial, incidindo este sobre a definição dos serviços mínimos, a arbitragem prossegue em relação aos meios necessários para os assegurar.
+
+2 - No caso de as partes chegarem a acordo sobre todo o objeto da arbitragem, esta considera-se extinta.
+
+> Alterado pelo/a Artigo 8.º do/a [Lei n.º 66/2012 - Diário da República n.º 252/2012, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-2012-189513), em vigor a partir de 2013-01-01, produz efeitos a partir de 2013-01-01

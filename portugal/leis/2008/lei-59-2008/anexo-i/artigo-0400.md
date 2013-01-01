@@ -6,8 +6,12 @@
 
 3 - Na falta de um acordo até ao termo do 3.º dia posterior ao aviso prévio de greve, a definição dos serviços e dos meios referidos no número anterior compete a um colégio arbitral composto por três árbitros constantes das listas de árbitros previstas no artigo 375.º, nos termos previstos no anexo ii, «Regulamento».
 
-4 - A decisão do colégio arbitral produz efeitos imediatamente após a sua notificação aos representantes referidos no n.º 2 e deve ser afixada nas instalações do órgão ou serviço, nos locais habitualmente destinados à informação dos trabalhadores.
+4 - As entidades empregadoras públicas devem comunicar à Direção-Geral da Administração e do Emprego Público, nas 24 horas subsequentes à receção do pré-aviso de greve, a necessidade de negociação do acordo previsto no n.º 2.
 
-5 - Os representantes dos trabalhadores a que se refere o artigo 394.º devem designar os trabalhadores que ficam adstritos à prestação dos serviços referidos no artigo anterior, até vinte e quatro horas antes do início do período de greve, e, se não o fizerem, deve a entidade empregadora pública proceder a essa designação.
+5 - A decisão do colégio arbitral produz efeitos imediatamente após a sua notificação aos representantes referidos no n.º 2 e deve ser afixada nas instalações do órgão ou serviço, nos locais habitualmente destinados à informação dos trabalhadores.
 
-6 - A definição dos serviços mínimos deve respeitar os princípios da necessidade, da adequação e da proporcionalidade.
+6 - Os representantes dos trabalhadores a que se refere o artigo 394.º devem designar os trabalhadores que ficam adstritos à prestação dos serviços referidos no artigo anterior, até vinte e quatro horas antes do início do período de greve, e, se não o fizerem, deve a entidade empregadora pública proceder a essa designação.
+
+7 - A definição dos serviços mínimos deve respeitar os princípios da necessidade, da adequação e da proporcionalidade.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 66/2012 - Diário da República n.º 252/2012, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-2012-189513), em vigor a partir de 2013-01-01, produz efeitos a partir de 2013-01-01

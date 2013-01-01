@@ -10,6 +10,12 @@
 
 5 - Salvo se houver prejuízo grave para a entidade empregadora pública, devem gozar férias em idêntico período os cônjuges que trabalhem no mesmo órgão ou serviço, bem como as pessoas que vivam em união de facto ou economia comum nos termos previstos em legislação especial.
 
-6 - O gozo do período de férias pode ser interpolado, por acordo entre a entidade empregadora pública e o trabalhador e desde que, num dos períodos, sejam gozados, no mínimo, 11 dias úteis consecutivos.
+6 - Sem prejuízo do disposto no número seguinte, a preferência prevista no número anterior é extensiva aos trabalhadores cujo cônjuge, bem como a pessoa que viva em união de facto ou economia comum nos termos previstos em legislação especial, seja também trabalhador em funções públicas e tenha, por força da lei ou pela natureza do serviço, de gozar férias num determinado período do ano.
 
-7 - O mapa de férias, com indicação do início e termo dos períodos de férias de cada trabalhador, deve ser elaborado até 15 de Abril de cada ano e afixado nos locais de trabalho entre esta data e 31 de Outubro.
+7 - O gozo do período de férias pode ser interpolado, por acordo entre a entidade empregadora pública e o trabalhador e desde que, num dos períodos, sejam gozados, no mínimo, 11 dias úteis consecutivos.
+
+8 - Os dias de férias podem ser gozados em meios dias, no máximo de quatro meios dias, seguidos ou interpolados, por exclusiva iniciativa do trabalhador.
+
+9 - O mapa de férias, com indicação do início e termo dos períodos de férias de cada trabalhador, deve ser elaborado até 15 de Abril de cada ano e afixado nos locais de trabalho entre esta data e 31 de Outubro.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 66/2012 - Diário da República n.º 252/2012, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-2012-189513), em vigor a partir de 2013-01-01, produz efeitos a partir de 2013-01-01
