@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-07-29 | Regulamento (CE) n. o 684/2009 da Comissão, de 24 de Julho de 2009 |
+| 2013-01-01 | REGULAMENTO DE EXECUÇÃO (UE) N. o 1221/2012 |
