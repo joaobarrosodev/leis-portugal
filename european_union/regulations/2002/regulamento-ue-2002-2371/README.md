@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2003-01-01 | leis-portugal (ato por identificar) |
 | 2007-07-27 | REGULAMENTO (CE) N. o 865/2007 |
 | 2010-01-01 | REGULAMENTO (CE) N. o 1224/2009 |
+| 2013-01-01 | REGULAMENTO (UE) N. o 1152/2012 |
