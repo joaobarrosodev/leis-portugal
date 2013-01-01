@@ -46,11 +46,11 @@ b) Os descontos, abatimentos e bónus concedidos;
 
 c) As quantias pagas em nome e por conta do adquirente dos bens ou do destinatário dos serviços, registadas pelo sujeito passivo em contas de terceiros apropriadas;
 
-d) As quantias respeitantes a embalagens, desde que as mesmas não tenham sido efectivamente transaccionadas e da factura ou documento equivalente constem os elementos referidos na parte final da alínea b) do n.º 5 do artigo 36.º
+d) As quantias respeitantes a embalagens, desde que as mesmas não tenham sido efetivamente transacionadas e da fatura constem os elementos referidos na parte final da alínea b) do n.º 5 do artigo 36.º
 
 7 - Em legislação especial é regulamentado o apuramento do imposto quando o valor tributável for determinado de harmonia com o disposto na alínea f) do n.º 2.
 
-8 - Sempre que os elementos necessários à determinação do valor tributável sejam expressos em moeda diferente da moeda nacional, as taxas de câmbio a utilizar são as constantes das tabelas indicativas divulgadas pelo Sistema Europeu dos Bancos Centrais (SEBC) ou as de venda praticadas por qualquer banco estabelecido no território nacional.
+8 - Quando os elementos necessários à determinação do valor tributável sejam expressos em moeda diferente da moeda nacional, a taxa de câmbio a utilizar é a última divulgada pelo Banco Central Europeu ou a de venda praticada por qualquer banco estabelecido no território nacional.
 
 9 - Para os efeitos previstos no número anterior, os sujeitos passivos podem ainda optar entre considerar a taxa do dia em que se verificou a exigibilidade do imposto ou a do 1.º dia útil do respectivo mês.
 
@@ -65,5 +65,7 @@ c) A contraprestação seja superior ao valor normal e o transmitente dos bens o
 11 - A derrogação prevista no número anterior não será aplicada sempre que seja feita prova de que a diferença entre a contraprestação e o valor normal não se deve à existência de uma relação especial entre o sujeito passivo e o adquirente dos bens ou serviços.
 
 12 - Para efeitos do n.º 10, consideram-se ainda relações especiais as relações estabelecidas entre um empregador e um empregado, a família deste ou qualquer pessoa com ele estreitamente relacionada.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 197/2012 - Diário da República n.º 164/2012, Série I de 2012-08-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2012-174548), em vigor a partir de 2013-01-01
 
 > Alterado pelo/a Artigo 119.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01

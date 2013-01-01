@@ -12,7 +12,7 @@ a) ...
 
 b) 'Comunidade e território da Comunidade' o conjunto dos territórios nacionais dos Estados membros, tal como são definidos no artigo 299.º do Tratado que institui a Comunidade Europeia, com excepção dos territórios mencionados nas alíneas c) e d);
 
-c) 'País terceiro' um país não pertencente à Comunidade, incluindo os seguintes territórios de Estados membros da Comunidade: ilha de Helgoland e território de Busingen, da República Federal da Alemanha, Ceuta e Melilha, do Reino de Espanha, Livigno, Campione d'Italia e águas nacionais do lago de Lugano, da República Italiana;
+c) As pessoas singulares ou coletivas que mencionem indevidamente IVA em fatura;
 
 d) 'Território terceiro' os seguintes territórios de Estados membros da Comunidade, os quais, salvo disposição especial, são tratados como países terceiros: ilhas Canárias, do Reino de Espanha, departamentos ultramarinos da República Francesa, Monte Atos, da República Helénica, ilhas Anglo-Normandas do Reino Unido da Grã-Bretanha e Irlanda do Norte, e ilhas Aland, da República da Finlândia;
 
@@ -1271,3 +1271,5 @@ Quando a lei mande efectuar a entrega de declarações ou outros documentos em m
 Artigo 125.º
 
 As declarações que, segundo a lei, devam ser apresentadas num serviço de finanças ou noutro local legalmente autorizado, bem como os documentos de qualquer outra natureza exigidos pela Direcção-Geral dos Impostos, com excepção dos que devem ser enviados por via electrónica, podem ser remetidos pelo correio, sob registo postal, acompanhados de um sobrescrito, devidamente endereçado e franquiado, para a devolução imediata, também sob registo, dos duplicados ou dos documentos, quando for caso disso.»
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 197/2012 - Diário da República n.º 164/2012, Série I de 2012-08-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2012-174548), em vigor a partir de 2013-01-01
