@@ -1,6 +1,6 @@
 ###### Artigo 5.º
 
-1 - A numeração e a impressão das facturas e documentos equivalentes referidos no artigo 35.º do Código do IVA estão submetidas às regras previstas no artigo 5.º, no n.º 7 do artigo 6.º, nos n.os 1 e 2 do artigo 8.º e nos artigos 9.º a 12.º do Decreto-Lei n.º 147/2003, de 11 de Julho.
+1 - As faturas referidas na alínea b) do n.º 1 do artigo 29.º do Código do IVA devem ser processadas através de sistemas informáticos ou ser pré-impressas em tipografias autorizadas, de acordo com as regras previstas no n.º 1 do artigo 8.º e nos artigos 9.º a 11.º do regime de bens em circulação objeto de transações entre sujeitos passivos do IVA, aprovado em anexo ao Decreto-Lei n.º 147/2003, de 11 de julho, alterado pelo Decreto-Lei n.º 238/2006, de 20 de dezembro, pela Lei n.º 3-B/2010, de 28 de abril, e pelo Decreto-Lei n.º 198/2012.
 
 2 - Os sujeitos passivos do IVA que processem facturas ou outros documentos fiscalmente relevantes através de sistemas informáticos devem assegurar a respectiva integridade operacional, a integridade da informação arquivada electronicamente e a disponibilidade da documentação técnica relevante.
 
@@ -49,6 +49,8 @@ d) Os mecanismos, físicos ou lógicos, utilizados na preservação da integrida
 e) O modelo de dados e dicionário permitindo identificar o conteúdo das estruturas de dados e respectivo ciclo de vida.
 
 6 - Nos casos em que, ao longo do período legalmente previsto de conservação da informação, tenham sido usados diferentes sistemas ou diferentes versões do mesmo sistema, a documentação prevista no número anterior deverá estar disponível, para cada sistema ou versão, nas mesmas condições de acessibilidade e legibilidade.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 197/2012 - Diário da República n.º 164/2012, Série I de 2012-08-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2012-174548), em vigor a partir de 2013-01-01
 
 > Alterado pelo/a Artigo 45.º do/a [Lei n.º 60-A/2005 - Diário da República n.º 250/2005, 1º Suplemento, Série I-A de 2005-12-30](https://diariodarepublica.pt/dr/detalhe/lei/60-a-2005-376234), em vigor a partir de 2006-01-01
 
