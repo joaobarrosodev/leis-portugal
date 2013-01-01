@@ -6,7 +6,7 @@
 
 [Artigo 2.º — Taxas gerais de imposto](artigo-0002.md)
 
-[Artigo 2.º-A — Taxa adicional](artigo-0002-a.md)
+[Artigo 2.º-A — Taxa adicional de solidariedade](artigo-0002-a.md)
 
 [Artigo 3.º — Retenções na fonte](artigo-0003.md)
 

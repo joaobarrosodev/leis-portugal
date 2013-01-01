@@ -24,3 +24,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2010-08-06 | Decreto Legislativo Regional n.º 14/2010/M |
 | 2011-01-11 | Decreto Legislativo Regional n.º 2/2011/M |
 | 2012-01-01 | Decreto Legislativo Regional n.º 20/2011/M |
+| 2013-01-01 | Decreto Legislativo Regional n.º 42/2012/M |
