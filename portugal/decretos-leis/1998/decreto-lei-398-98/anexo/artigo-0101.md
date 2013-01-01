@@ -8,7 +8,7 @@ b) A acção para reconhecimento de direito ou interesse legítimo em matéria t
 
 c) O recurso, no próprio processo, de actos de aplicação de coimas e sanções acessórias;
 
-d) O recurso, no próprio processo, de actos praticados na execução fiscal;
+d) O recurso dos atos praticados na execução fiscal, no próprio processo ou, nos casos de subida imediata, por apenso;
 
 e) Os procedimentos cautelares de arrolamento e de arresto;
 
@@ -21,3 +21,5 @@ h) A intimação para um comportamento, em caso de omissões da administração 
 i) A impugnação das providências cautelares adoptadas pela administração tributária;
 
 j) Os recursos contenciosos de actos denegadores de isenções ou benefícios fiscais ou de outros actos relativos a questões tributárias que não impliquem a apreciação do acto de liquidação.
+
+> Alterado pelo/a Artigo 220.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01

@@ -24,9 +24,11 @@ b) No caso de a liquidação se efectuar oficiosamente, com base em valores obje
 
 5 - Em qualquer das circunstâncias referidas no n.º 1, para efeitos do exercício do direito de audição, deve a administração tributária comunicar ao sujeito passivo o projecto da decisão e sua fundamentação.
 
-6 - O prazo do exercício oralmente ou por escrito do direito de audição, não pode ser inferior a 8 nem superior a 15 dias.
+6 - O prazo do exercício oralmente ou por escrito do direito de audição é de 15 dias, podendo a administração tributária alargar este prazo até o máximo de 25 dias em função da complexidade da matéria.
 
 7 - Os elementos novos suscitados na audição dos contribuintes são tidos obrigatoriamente em conta na fundamentação da decisão.
+
+> Alterado pelo/a Artigo 220.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 
 > Alterado pelo/a Artigo 89.º do/a [Lei n.º 53-A/2006 - Diário da República n.º 249/2006, 1º Suplemento, Série I de 2006-12-29](https://diariodarepublica.pt/dr/detalhe/lei/53-a-2006-197511), em vigor a partir de 2007-01-01
 

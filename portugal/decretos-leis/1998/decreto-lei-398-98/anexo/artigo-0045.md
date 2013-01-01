@@ -16,7 +16,9 @@
 
 a) País, território ou região sujeito a um regime fiscal claramente mais favorável, constante de lista aprovada por portaria do Ministro das Finanças, que devendo ser declarados à administração tributária o não sejam; ou
 
-b) Contas de depósito ou de títulos abertas em instituições financeiras não residentes em Estados membros da União Europeia cuja existência e identificação não seja mencionada pelos sujeitos passivos de IRS na correspondente declaração de rendimentos do ano em que ocorram os factos tributários.
+b) Contas de depósito ou de títulos abertas em instituições financeiras não residentes em Estados membros da União Europeia, ou em sucursais localizadas fora da União Europeia de instituições financeiras residentes, cuja existência e identificação não seja mencionada pelos sujeitos passivos do IRS na correspondente declaração de rendimentos do ano em que ocorram os factos tributários.
+
+> Alterado pelo/a Artigo 220.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 
 > Alterado pelo/a Artigo 149.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 
