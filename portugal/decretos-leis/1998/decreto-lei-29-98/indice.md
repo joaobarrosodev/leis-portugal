@@ -78,6 +78,8 @@
 
 [Artigo 18.º — Omissão do pagamento pontual da taxa de justiça inicial](anexo-2/artigo-0018.md)
 
+[Artigo 18.º-A — Devolução de taxa de justiça](anexo-2/artigo-0018-a.md)
+
 [Artigo 19.º — Taxa de justiça paga a final](anexo-2/artigo-0019.md)
 
 ### Capítulo III — Encargos
