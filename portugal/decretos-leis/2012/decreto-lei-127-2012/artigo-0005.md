@@ -23,3 +23,7 @@ g) Outros montantes autorizados nos termos do artigo 4.º da LCPA.
 a) Os saldos transitados do ano anterior cuja utilização tenha sido autorizada nos termos da legislação em vigor;
 
 b) Os recebimentos em atraso existentes entre as entidades referidas no artigo 2.º da LCPA, desde que integrados em plano de liquidação de pagamentos em atraso da entidade devedora no respetivo mês de pagamento.
+
+4 - Para os fundos disponíveis previstos nas alíneas a), b) e d) do n.º 1 não releva o ano económico.
+
+> Alterado pelo/a Artigo 172.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
