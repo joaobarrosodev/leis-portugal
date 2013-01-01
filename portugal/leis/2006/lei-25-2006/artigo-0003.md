@@ -2,7 +2,11 @@
 
 1 - Sem prejuízo das atribuições cometidas às autoridades policiais, a fiscalização do cumprimento das normas referentes à cobrança de portagens em infra-estruturas rodoviárias, designadamente em auto-estradas e pontes, é efectuada, na respectiva área de actuação, por agentes representantes das empresas concessionárias ou subconcessionárias, com funções de fiscalização, designadamente por portageiros.
 
-2 - Os agentes de fiscalização referidos no número anterior são devidamente ajuramentados e credenciados pelas entidades competentes da área onde desempenham as respectivas funções, devendo estas manter um registo permanente e actualizado de tais agentes de fiscalização.
+2 - Os agentes de fiscalização referidos no número anterior são devidamente ajuramentados e credenciados pelo Instituto da Mobilidade e dos Transportes, I. P. (IMT, I. P.), devendo estas manter um registo permanente e atualizado de tais agentes de fiscalização.
+
+3 - Os procedimentos para a ajuramentação de agentes de fiscalização são definidos por deliberação do conselho diretivo do IMT, I. P.
+
+> Alterado pelo/a Artigo 259.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 
 > Alterado pelo/a Artigo 177.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 

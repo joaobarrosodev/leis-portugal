@@ -8,15 +8,17 @@ a) Nome completo;
 
 b) Residência completa;
 
-c) Número de identificação fiscal.
+c) Número de identificação fiscal, salvo se se tratar de cidadão estrangeiro que o não tenha, caso em que deverá ser indicado o número da carta de condução.
 
 3 - Na falta de cumprimento do disposto nos números anteriores, é responsável pelo pagamento das coimas a aplicar, das taxas de portagem e dos custos administrativos em dívida, consoante os casos, o proprietário, o adquirente com reserva de propriedade, o usufrutuário, o locatário em regime de locação financeira ou o detentor do veículo.
 
 4 - Quando, nos termos do n.º 1, seja identificado o agente da contra-ordenação, é este notificado para, no prazo de 15 dias, proceder ao pagamento da taxa de portagem e dos custos administrativos associados.
 
-5 - Caso o agente da contra-ordenação não proceda ao pagamento referido no número anterior, é lavrado auto de notícia, aplicando-se o disposto no artigo 9.º do presente diploma.
+5 - Caso o agente da contraordenação não proceda ao pagamento referido no número anterior, é lavrado auto de notícia, aplicando-se o disposto no artigo 9.º do presente diploma e extraída, pelas entidades referidas no n.º 1 do artigo 11.º, a certidão de dívida composta pelas taxas de portagem e custos administrativos associados, que são remetidos à entidade competente.
 
 6 - O direito de ilidir a presunção de responsabilidade prevista no n.º 3, considera-se definitivamente precludido caso não seja exercido no prazo referido no n.º 1.
+
+> Alterado pelo/a Artigo 259.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 
 > Alterado pelo/a Artigo 177.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 

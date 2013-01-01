@@ -14,7 +14,11 @@ d) 15 % para as entidades a que se refere o artigo 11.º
 
 3 - (Revogado.)
 
-4 - A Direcção-Geral dos Impostos (DGCI) entrega mensalmente os quantitativos das taxas de portagem, das coimas e das custas administrativas às entidades a que pertencem.
+4 - A Autoridade Tributária e Aduaneira entrega mensalmente os quantitativos das taxas de portagem, das coimas e das custas administrativas às entidades a que pertencem, de acordo com o n.º 1.
+
+5 - Se por efeito de arguição de alguma nulidade processual, por preterição ou erro na execução de alguma das formalidades essenciais previstas na presente lei, se vier a decretar a anulação do processado, tanto no âmbito dos processos de contraordenação, como nos processos de execução, a entidade que tiver dado azo à referida nulidade suportará os encargos efetuados com a tramitação dos respetivos processos, procedendo para o efeito a Autoridade Tributária e Aduaneira ao correspondente acerto nas entregas mensais dos quantitativos cobrados.
+
+> Alterado pelo/a Artigo 259.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 
 > Alterado pelo/a Artigo 177.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 
