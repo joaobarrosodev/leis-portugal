@@ -10,4 +10,8 @@
 
 [Artigo 4.º — Procedimentos de liberação da caução](artigo-0004.md)
 
+[Artigo 4.º-A — Subempreitadas](artigo-0004-a.md)
+
 [Artigo 5.º — Regiões Autónomas](artigo-0005.md)
+
+[Assinatura](assinatura.md)
