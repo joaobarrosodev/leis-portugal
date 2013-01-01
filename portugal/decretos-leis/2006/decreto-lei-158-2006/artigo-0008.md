@@ -10,6 +10,8 @@ c) O arrendatário forneça na habitação arrendada serviços de hospedagem ou 
 
 2 - Não há lugar à atribuição de subsídio de renda sempre que:
 
-a) A renda seja actualizada nos termos do artigo 45.º do NRAU;
+a) A renda seja atualizada nos termos do artigo 45.º da Lei n.º 6/2006, de 27 de fevereiro, na sua redação originária;
 
 b) O montante do subsídio de renda mensal seja inferior a 5% da RMMG.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 266-C/2012 - Diário da República n.º 252/2012, 2º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/266-c-2012-632429), em vigor a partir de 2013-01-01

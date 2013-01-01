@@ -14,6 +14,14 @@ c) Número de pessoas do agregado familiar portadoras de deficiência com grau c
 
 4 - Se no agregado familiar existir pessoa portadora de deficiência com grau comprovado de incapacidade igual ou superior a 60%, é deduzido ao RAB corrigido nos termos do n.º 2 o valor correspondente a 0,5 da RMNA, cumulável com a correcção prevista no número anterior, por cada indivíduo nestas condições.
 
-5 - A declaração de que o RABC do agregado familiar do arrendatário é ou não superior a 3, 5 ou 15 RMNA é emitida pelo serviço de finanças competente, a pedido do senhorio ou arrendatário, no âmbito da actualização de rendas prevista nos artigos 37.º e seguintes do NRAU, nos termos de modelo a aprovar através de portaria conjunta dos membros do Governo responsáveis pelas áreas das autarquias locais, das finanças e da habitação.
+5 - Sem prejuízo do disposto no n.º 7, a declaração da qual conste o valor do RABC do agregado familiar do arrendatário é emitida pelo serviço de finanças competente, a pedido do arrendatário, para os efeitos previstos nos artigos 30.º a 37.º da Lei n.º 6/2006, de 27 de fevereiro, na redação que lhe foi conferida pela Lei n.º 31/2012, de 14 de agosto.
 
-6 - A declaração a que se refere o número anterior não pode, em caso algum, revelar dados relativos à situação tributária protegidos pelo dever de confidencialidade estabelecido na lei geral tributária, designadamente através da discriminação dos rendimentos pelos respectivos titulares.
+6 - A emissão da declaração prevista no número anterior depende da apresentação, pelo requerente, de autorização dos membros do agregado familiar e das pessoas a que se refere a alínea a) do n.º 1.
+
+7 - Tratando-se de contrato de arrendamento a que se refere o n.º 2 do artigo 1.º, o serviço de finanças competente emite, a pedido do senhorio ou do arrendatário, declaração de que o RABC do agregado familiar do arrendatário é ou não superior a 3, 5 ou 15 RMNA, para os efeitos previstos nos artigos 30.º a 49.º da Lei n.º 6/2006, de 27 de fevereiro, na sua redação originária.
+
+8 - Sem prejuízo do disposto nos n.os 5 e 7, as declarações aí previstas não podem, em caso algum, revelar dados relativos à situação tributária protegidos pelo dever de confidencialidade estabelecido na Lei Geral Tributária, designadamente através da discriminação dos rendimentos pelos respectivos titulares.
+
+9 - Os modelos dos pedidos e das declarações previstos nos n.ºs 5 e 7 são aprovados por portaria dos membros do Governo responsáveis pelas áreas das finanças, das autarquias locais e da habitação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 266-C/2012 - Diário da República n.º 252/2012, 2º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/266-c-2012-632429), em vigor a partir de 2013-01-01

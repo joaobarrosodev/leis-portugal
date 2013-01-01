@@ -1,6 +1,6 @@
 ###### Artigo 2.º — Agregado familiar do arrendatário
 
-1 - Para efeitos do presente decreto-lei, considera-se agregado familiar, em cada ano, o conjunto de pessoas constituído pelo arrendatário e pelas seguintes pessoas que com ele vivam em comunhão de habitação:
+1 - Para efeitos do presente decreto-lei, considera-se agregado familiar, em cada ano, o conjunto de pessoas constituído pelo arrendatário e os dependentes a seu cargo, bem como pelas seguintes pessoas que com ele vivam em comunhão de habitação:
 
 a) Cônjuge não separado judicialmente de pessoas e bens e os seus dependentes;
 
@@ -21,3 +21,5 @@ c) Os filhos, adoptados, enteados e os sujeitos a tutela, maiores, inaptos para 
 d) Os ascendentes cujo rendimento mensal seja inferior à retribuição mínima mensal garantida.
 
 3 - No caso de o arrendatário não residir no locado, temporária ou permanentemente, por motivos de doença ou internamento em estabelecimentos de apoio social ou equiparados, considera-se agregado familiar do arrendatário o conjunto de pessoas referidas nos números anteriores que habitem no local arrendado.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 67/2006 - Diário da República n.º 191/2006, Série I de 2006-10-03](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/67-2006-541791), produz efeitos a partir de 2006-09-07
