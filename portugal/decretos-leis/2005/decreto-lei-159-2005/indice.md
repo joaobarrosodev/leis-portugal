@@ -11,3 +11,7 @@
 [Artigo 4.º — Norma revogatória](artigo-0004.md)
 
 [Artigo 5.º — Entrada em vigor](artigo-0005.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo — Tabela anexa a que se refere o n.º 2 do artigo 3.º](anexo/anexo.md)
