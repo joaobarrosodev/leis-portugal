@@ -6,4 +6,8 @@
 
 3 - Os intermediários que actuem em nome e por conta de outrem nas transmissões de ouro para investimento podem renunciar à isenção optando pela aplicação do imposto às suas prestações de serviços, desde que se reportem a transmissões em que tenha havido renúncia à isenção de imposto, nos termos dos números anteriores.
 
-4 - A renúncia à isenção deve ser exercida caso a caso e a respectiva factura ou documento equivalente deve conter expressamente a menção «Regime especial do ouro - IVA devido pelo adquirente».
+4 - A renúncia à isenção deve ser exercida caso a caso e a respetiva fatura, quando o adquirente seja um sujeito passivo dos mencionados na alínea a) do n.º 1 do artigo 2.º do Código do IVA, deve conter a menção 'IVA - autoliquidação'.
+
+> Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 197/2012 - Diário da República n.º 164/2012, Série I de 2012-08-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2012-174548), em vigor a partir de 2013-01-01
+
+> Alterado pelo/a Artigo 44.º do/a [Lei n.º 3-B/2000 - Diário da República n.º 80/2000, 2º Suplemento, Série I-A de 2000-04-04](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2000-679669), produz efeitos a partir de 2000-01-01
