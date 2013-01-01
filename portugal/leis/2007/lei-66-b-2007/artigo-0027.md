@@ -7,3 +7,5 @@ a) O aumento para 35  % e 10  % das percentagens máximas previstas no n.º 5 do
 b) A atribuição pelo membro do Governo competente do reforço de dotações orçamentais visando a mudança de posições remuneratórias dos trabalhadores ou a atribuição de prémios;
 
 c) A possibilidade de consagração de reforços orçamentais visando o suporte e dinamização de novos projectos de melhoria do serviço.
+
+> Revogado pelo/a Artigo 49.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01

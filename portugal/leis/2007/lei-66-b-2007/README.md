@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-12-28 | Lei n.º 66-B/2007 |
 | 2009-01-01 | Lei n.º 64-A/2008 |
 | 2011-01-01 | Lei n.º 55-A/2010 |
+| 2013-01-01 | Lei n.º 66-B/2012 |

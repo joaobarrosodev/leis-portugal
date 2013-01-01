@@ -1,3 +1,5 @@
 ###### Artigo 71.º — Homologação das avaliações
 
-A homologação das avaliações de desempenho é da competência do dirigente máximo do serviço, deve ser, em regra, efectuada até 30 de Março e dela deve ser dado conhecimento ao avaliado no prazo de cinco dias úteis.
+A homologação das avaliações de desempenho deve ser, em regra, efetuada até 30 de abril, dela devendo ser dado conhecimento ao avaliado no prazo de cinco dias úteis.
+
+> Alterado pelo/a Artigo 49.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01

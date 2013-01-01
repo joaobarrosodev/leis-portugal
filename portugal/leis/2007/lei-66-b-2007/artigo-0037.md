@@ -8,14 +8,12 @@ b) Desempenho adequado, correspondendo a uma avaliação final de desempenho pos
 
 c) Desempenho inadequado, correspondendo a uma avaliação final de 1 a 1,999.
 
-2 - A atribuição da menção qualitativa de Desempenho relevante é, por iniciativa do avaliado ou do avaliador, objecto de apreciação pelo Conselho Coordenador da Avaliação para efeitos de eventual reconhecimento de mérito, significando Desempenho excelente.
+2 - (Revogado).
 
-3 - A iniciativa e o reconhecimento referidos no número anterior devem fundamentar-se, em regra, nos seguintes pressupostos:
+3 - (Revogado).
 
-a) O dirigente atingiu e ultrapassou todos os objectivos;
+4 - (Revogado).
 
-b) O dirigente demonstrou em permanência capacidades de liderança, de gestão e compromisso com o serviço público que podem constituir exemplo para os trabalhadores.
+5 - (Revogado).
 
-4 - O reconhecimento de mérito previsto nos n.os 2 e 3 e a menção qualitativa e respectiva quantificação de avaliação que fundamenta a atribuição de prémio de desempenho são objecto de publicitação no serviço pelos meios considerados mais adequados.
-
-5 - A diferenciação de desempenhos é garantida pela fixação da percentagem máxima de 25  % para as menções de Desempenho relevante e, de entre estas, 5 % do total de dirigentes intermédios do serviço para o reconhecimento do Desempenho excelente, podendo haver pelo menos um dirigente com tal reconhecimento no caso de a aplicação da referida percentagem resultar em número inferior à unidade.
+> Alterado pelo/a Artigo 49.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01

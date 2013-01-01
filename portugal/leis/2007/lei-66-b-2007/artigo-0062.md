@@ -14,4 +14,6 @@ d) A definição de orientações que permitam assegurar o cumprimento das perce
 
 3 - Na fase de planeamento estabelecem-se as articulações necessárias na aplicação dos vários subsistemas que constituem o SIADAP, nomeadamente visando o alinhamento dos objectivos do serviço, dos dirigentes e demais trabalhadores.
 
-4 - A fase de planeamento deve decorrer no último trimestre de cada ano civil.
+4 - A fase de planeamento deve decorrer no último trimestre do ano anterior ao início do ciclo avaliativo.
+
+> Alterado pelo/a Artigo 49.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01

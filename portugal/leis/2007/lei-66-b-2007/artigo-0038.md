@@ -6,10 +6,8 @@
 
 3 - Sempre que o número de unidades homogéneas dependentes do mesmo dirigente superior o justifique, este pode delegar a avaliação dos respectivos dirigentes intermédios em avaliadores para o efeito designados de categoria ou posição funcional superior aos avaliados.
 
-4 - Por despacho do dirigente máximo do serviço podem ainda concorrer como elementos informadores da avaliação referida nos números anteriores:
+4 - (Revogado).
 
-a) A avaliação efectuada pelos restantes dirigentes intermédios do mesmo grau e, sendo do 2.º grau, os que exercem funções na mesma unidade orgânica;
+5 - (Revogado).
 
-b) A avaliação efectuada pelos dirigentes e trabalhadores subordinados directamente ao dirigente.
-
-5 - A avaliação prevista nos números anteriores obedece ao disposto nos n.os 5 e 6 do artigo 31.º
+> Alterado pelo/a Artigo 49.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01

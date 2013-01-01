@@ -8,7 +8,7 @@ b) «Dirigentes máximos do serviço» os titulares de cargos de direcção supe
 
 c) «Dirigentes superiores» os dirigentes máximos dos serviços, os titulares de cargo de direcção superior do 2.º grau ou legalmente equiparados e os vice-presidentes ou vogais de órgão de direcção colegial;
 
-d) «Dirigentes intermédios» os titulares de cargos de direcção intermédia dos 1.º e 2.º graus ou legalmente equiparados, o pessoal integrado em carreira, enquanto se encontre em exercício de funções de direcção ou equiparadas inerentes ao conteúdo funcional da carreira, os chefes de equipas multidisciplinares cujo exercício se prolongue por prazo superior a seis meses no ano em avaliação e outros cargos e chefias de unidades orgânicas;
+d) 'Dirigentes intermédios' os titulares de cargos de direção intermédia ou legalmente equiparados;
 
 e) «Objectivos» o parâmetro de avaliação que traduz a previsão dos resultados que se pretendem alcançar no tempo, em regra quantificáveis;
 
@@ -25,3 +25,5 @@ j) «Unidades orgânicas» os elementos estruturais da organização interna de 
 l) «Utilizadores externos» os cidadãos, as empresas e a sociedade civil;
 
 m) «Utilizadores internos» os órgãos e serviços da administração directa e indirecta do Estado e das administrações regional e autárquica, com excepção das entidades públicas empresariais.
+
+> Alterado pelo/a Artigo 49.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01

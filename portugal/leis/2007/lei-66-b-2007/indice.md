@@ -86,7 +86,7 @@
 
 [Artigo 30.º — Parâmetros de avaliação](artigo-0030.md)
 
-[Artigo 31.º — Avaliação intercalar](artigo-0031.md)
+[Artigo 31.º — Monitorização intercalar](artigo-0031.md)
 
 [Artigo 32.º — Expressão da avaliação](artigo-0032.md)
 
@@ -98,7 +98,9 @@
 
 [Artigo 35.º — Parâmetros de avaliação](artigo-0035.md)
 
-[Artigo 36.º — Avaliação intercalar](artigo-0036.md)
+[Artigo 36.º — Avaliação](artigo-0036.md)
+
+[Artigo 36.º-A — Monitorização intercalar](artigo-0036-a.md)
 
 [Artigo 37.º — Expressão da avaliação final](artigo-0037.md)
 
@@ -194,7 +196,7 @@
 
 ## Título V — Sistema de informação de suporte à gestão de desempenho e acções de controlo
 
-[Artigo 76.º — Gestão e acompanhamento do SIADAP 2 e do SIADAP 3](artigo-0076.md)
+[Artigo 76.º — Gestão e acompanhamento do SIADAP 3](artigo-0076.md)
 
 [Artigo 77.º — Publicitação de resultados](artigo-0077.md)
 
