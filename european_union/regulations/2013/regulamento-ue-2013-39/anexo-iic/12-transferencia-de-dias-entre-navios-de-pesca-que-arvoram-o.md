@@ -1,0 +1,3 @@
+### 12. Transferência de dias entre navios de pesca que arvoram o pavilhão de diferentes estados-membros
+
+Os Estados-Membros podem autorizar a transferência de dias de presença na zona, relativamente ao mesmo período de gestão e no interior da zona, entre navios de pesca que arvoram o seu pavilhão, desde que se apliquem, com as devidas adaptações, os pontos 4.2, 4.4, 5, 6 e 10. Sempre que decidam autorizar uma transferência desta natureza, os Estados-Membros devem comunicar previamente à Comissão os dados relativos à transferência, incluindo o número de dias a transferir, o esforço de pesca e, se for caso disso, as quotas correspondentes.
