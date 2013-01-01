@@ -4,4 +4,6 @@
 
 2 - O valor da compensação referida no número anterior não pode exceder o valor correspondente ao do referido aumento do valor locativo dos prédios.
 
-3 - O arrendatário não tem direito a qualquer indemnização ou compensação nos casos em que venha a ocupar imóvel disponibilizado pelo Estado que reúna condições funcionalmente idênticas às do imóvel desocupado.
+3 - O arrendatário não tem direito a qualquer indemnização ou compensação nos casos em que venha a ocupar imóvel disponibilizado pelo Estado ou pelo instituto público que reúna condições funcionalmente idênticas às do imóvel desocupado.
+
+> Alterado pelo/a Artigo 169.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
