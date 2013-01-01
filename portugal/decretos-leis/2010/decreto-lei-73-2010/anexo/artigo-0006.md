@@ -6,7 +6,7 @@ a) A ser utilizados no âmbito das relações diplomáticas ou consulares;
 
 b) A organismos internacionais reconhecidos como tal pelo Estado Português, bem como aos membros desses organismos, dentro dos limites e nas condições fixadas pelas convenções internacionais que criam esses organismos ou pelos acordos de sede;
 
-c) Às forças de qualquer Estado Parte no Tratado do Atlântico Norte para uso dessas forças ou dos civis que as acompanhem ou para o abastecimento das suas messes ou cantinas, com exclusão das Forças Armadas nacionais;
+c) Às forças de outros Estados que sejam Partes no Tratado do Atlântico Norte para uso dessas forças ou dos civis que as acompanhem ou para o abastecimento das suas messes ou cantinas, excluindo os membros dessa força que tenham nacionalidade portuguesa;
 
 d) A ser consumidos no âmbito de um acordo concluído com países terceiros ou com organismos internacionais, desde que esse acordo seja admitido ou autorizado em matéria de isenção do imposto sobre o valor acrescentado;
 
@@ -37,3 +37,5 @@ b) 1 l de bebidas espirituosas, 1 l de produtos intermédios ou 2 l de cerveja, 
 6 - A violação das condições fixadas nos n.os 3 e 4 determina a liquidação do imposto à entidade requisitante, sem prejuízo das sanções previstas na lei.
 
 7 - As pequenas remessas sem valor comercial e as mercadorias contidas na bagagem pessoal dos viajantes, procedentes de um Estado que não seja membro da União Europeia, estão isentas na importação nos termos previstos em legislação especial.
+
+> Alterado pelo/a Artigo 207.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01

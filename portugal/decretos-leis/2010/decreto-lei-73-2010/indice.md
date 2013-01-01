@@ -238,6 +238,8 @@
 
 [Artigo 96.º-A — Comercialização da electricidade](anexo/artigo-0096-a.md)
 
+[Artigo 96.º-B — Comercialização do gás natural](anexo/artigo-0096-b.md)
+
 [Artigo 97.º — Controlo fiscal de biocombustíveis](anexo/artigo-0097.md)
 
 [Artigo 98.º — Constituição de entrepostos fiscais](anexo/artigo-0098.md)

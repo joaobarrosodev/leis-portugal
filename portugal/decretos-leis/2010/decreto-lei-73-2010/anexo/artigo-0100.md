@@ -18,6 +18,10 @@ g) Os produtos abrangidos pelos códigos 2905 11 00, que não sejam de origem si
 
 h) Os produtos abrangidos pelos códigos NC 3824 90 91 e 3824 90 97, quando destinados a ser utilizados como carburante ou combustível.
 
+i) Os produtos abrangidos pelos códigos NC 3811 11 10, 3811 11 90, 3811 19 00 e 3811 90 00.
+
 2 - Ficam dispensados do documento administrativo electrónico previsto no artigo 36.º os produtos petrolíferos e energéticos que circulem em regime de suspensão do imposto por condutas fixas em território nacional.
+
+> Alterado pelo/a Artigo 207.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 
 > Alterado pelo/a Artigo 132.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01

@@ -4,17 +4,19 @@
 
 2 - As taxas do imposto sobre a cerveja são as seguintes:
 
-a) Superior a 0,5 % vol. e inferior ou igual a 1,2 % vol. de álcool adquirido, (euro) 7,36/hl;
+a) Superior a 0,5 % vol. e inferior ou igual a 1,2 % vol. de álcool adquirido, (euro) 7,46/hl;
 
-b) Superior a 1,2 % vol. de álcool adquirido e inferior ou igual a 7º plato, (euro) 9,22/hl;
+b) Superior a 1,2 % vol. de álcool adquirido e inferior ou igual a 7º plato, (euro) 9,34/hl;
 
-c) Superior a 1,2 % vol. de álcool adquirido e superior a 7º plato e inferior ou igual a 11º plato, (euro) 14,72/hl;
+c) Superior a 1,2 % vol. de álcool adquirido e superior a 7º plato e inferior ou igual a 11º plato, (euro) 14,91/hl;
 
-d) Superior a 1,2 % vol. de álcool adquirido e superior a 11º plato e inferior ou igual a 13º plato, (euro) 18,43/hl;
+d) Superior a 1,2 % vol. de álcool adquirido e superior a 11º plato e inferior ou igual a 13º plato, (euro) 18,67/hl;
 
-e) Superior a 1,2 % vol. de álcool adquirido e superior a 13º plato e inferior ou igual a 15º plato, (euro) 22,10/hl;
+e) Superior a 1,2 % vol. de álcool adquirido e superior a 13º plato e inferior ou igual a 15º plato, (euro) 22,39/hl;
 
-f) Superior a 1,2 % vol. de álcool adquirido e superior a 15º plato, (euro) 25,85/hl.
+f) Superior a 1,2 % vol. de álcool adquirido e superior a 15º plato, (euro) 26,19/hl.
+
+> Alterado pelo/a Artigo 207.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 
 > Alterado pelo/a Artigo 132.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 

@@ -14,7 +14,7 @@ d) A electricidade abrangida pelo código NC 2716.
 
 a) Os produtos abrangidos pelos códigos NC 1507 a 1518, quando destinados a serem utilizados como carburante ou combustível;
 
-b) Os produtos abrangidos pelos códigos NC 2701, 2702 e 2704 a 2715, com excepção do gás natural utilizado como combustível;
+b) Os produtos abrangidos pelos códigos 2701, 2702 e 2704 a 2715;
 
 c) Os produtos abrangidos pelos códigos NC 2901 e 2902;
 
@@ -35,5 +35,7 @@ h) Os produtos abrangidos pelos códigos NC 3824 90 91, 3824 90 97 e 2909 19 10,
 5 - Para efeitos do imposto sobre produtos petrolíferos e energéticos considera-se nível de tributação o montante total do ISP e de outras imposições cobradas, com exclusão do IVA, calculadas, directa ou indirectamente, com base na quantidade de produtos petrolíferos e energéticos à data da sua introdução no consumo.
 
 6 - Não estão sujeitos ao imposto os produtos petrolíferos e energéticos consumidos nas instalações de um estabelecimento de produção dos referidos produtos, excepto os usados para fins alheios a essa produção.
+
+> Alterado pelo/a Artigo 207.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 
 > Alterado pelo/a Artigo 132.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
