@@ -168,6 +168,8 @@
 
 [Artigo 55.º — Equiparação do período de contrato para efeitos de estágio](anexo/artigo-0055.md)
 
+[Artigo 55.º-A — Patrocínio Judiciário](anexo/artigo-0055-a.md)
+
 [Artigo 56.º — Requisição e destacamento dos quadros de pessoal da DGCI](anexo/artigo-0056.md)
 
 [Artigo 57.º — Regime financeiro transitório](anexo/artigo-0057.md)
