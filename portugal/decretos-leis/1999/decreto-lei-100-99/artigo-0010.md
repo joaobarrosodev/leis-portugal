@@ -19,3 +19,5 @@ a) Ao pagamento das despesas de transporte efectuadas;
 b) A uma indemnização igual ao montante das ajudas de custo por inteiro, relativas aos dias de férias não gozados, nos termos da tabela em vigor para as deslocações no continente, salvo se outra mais elevada for de atribuir ao funcionário ou agente, no caso de este o demonstrar inequivocamente.
 
 8 - O disposto na alínea b) do número anterior aplica-se independentemente do local em que o funcionário ou agente gozar férias.
+
+> Revogado pelo/a Artigo 16.º do/a [Lei n.º 66/2012 - Diário da República n.º 252/2012, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-2012-189513), em vigor a partir de 2013-01-01.

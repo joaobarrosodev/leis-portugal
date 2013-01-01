@@ -8,4 +8,6 @@
 
 4 - O funcionário ou agente que, no ano de regresso ao serviço, após a comissão de serviço ou requisição, apresentar documento comprovativo de que não gozou, nesse ano, a totalidade ou parte das férias tem direito, respectivamente, aos dias de férias que lhe cabem nos termos do artigo 2.º, n.º 1, ou aos dias restantes, não podendo verificar-se em qualquer caso duplicação de férias ou dos correspondentes abonos.
 
+> Revogado pelo/a Artigo 16.º do/a [Lei n.º 66/2012 - Diário da República n.º 252/2012, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-2012-189513), em vigor a partir de 2013-01-01.
+
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 117/99 - Diário da República n.º 186/1999, Série I-A de 1999-08-11](https://diariodarepublica.pt/dr/detalhe/lei/117-1999-423055), em vigor a partir de 1999-08-16.

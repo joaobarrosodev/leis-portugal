@@ -7,3 +7,5 @@
 3 - O disposto do n.º 1 anterior é aplicável a todas as férias a que o funcionário ou agente tenha direito e que não tenha podido gozar até à data da cessação de funções.
 
 4 - O período de férias a que se referem os números anteriores, ainda que não gozado, conta para efeitos de antiguidade, salvo disposição legal em contrário.
+
+> Revogado pelo/a Artigo 16.º do/a [Lei n.º 66/2012 - Diário da República n.º 252/2012, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-2012-189513), em vigor a partir de 2013-01-01.

@@ -2,17 +2,17 @@
 
 1 - Consideram-se justificadas, desde que observado o respectivo condicionalismo legal, as seguintes faltas:
 
-a) Por casamento;
+a) [Revogada];
 
-b) Por maternidade ou paternidade;
+b) [Revogada];
 
-c) Por nascimento;
+c) [Revogada];
 
-d) Para consultas pré-natais e amamentação;
+d) [Revogada];
 
-e) Por adopção;
+e) [Revogada];
 
-f) Por falecimento de familiar;
+f) [Revogada];
 
 g) Por doença;
 
@@ -22,30 +22,32 @@ i) Por acidente em serviço ou doença profissional;
 
 j) Para reabilitação profissional;
 
-l) Para tratamento ambulatório, realização de consultas médicas e exames complementares de diagnóstico;
+l) [Revogada];
 
-m) Para assistência a familiares;
+m) [Revogada];
 
-n) Por isolamento profiláctico;
+n) [Revogada];
 
-o) Como trabalhador-estudante;
+o) [Revogada];
 
-p) Como bolseiro ou equiparado;
+p) [Revogada];
 
-q) Para doação de sangue e socorrismo;
+q) [Revogada];
 
-r) Para cumprimento de obrigações;
+r) [Revogada];
 
-s) Para prestação de provas de concurso;
+s) [Revogada];
 
-t) Por conta do período de férias;
+t) [Revogada];
 
-u) Com perda de vencimento;
+u) [Revogada];
 
-v) Por deslocação para a periferia;
+v) [Revogada];
 
-x) Por motivos não imputáveis ao funcionário ou agente;
+x) [Revogada];
 
-z) Por motivo de participação nos órgãos e estruturas de administração e gestão dos estabelecimentos de ensino nos termos previstos na lei.
+z) [Revogada];
 
 2 - Nos casos em que a junção de meios de prova ou processos de justificação específicos não estejam legalmente previstos, o dirigente pode exigir, quando entender insuficiente a mera declaração, solicitação ou comunicação do interessado, a apresentação dos meios adequados à prova da ocorrência dos motivos justificativos das faltas.
+
+> Alterado pelo/a Artigo 16.º do/a [Lei n.º 66/2012 - Diário da República n.º 252/2012, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-2012-189513), em vigor a partir de 2013-01-01.

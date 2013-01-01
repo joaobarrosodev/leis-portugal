@@ -7,3 +7,5 @@
 3 - O cumprimento de pena de prisão por funcionário ou agente implica a perda total do vencimento e a não contagem do tempo para qualquer efeito.
 
 4 - Nos casos em que, na sequência da prisão preventiva, o funcionário ou agente venha a ser condenado definitivamente, aplica-se, ao período de prisão preventiva que não exceda a pena de prisão que lhe for aplicada, o disposto no número anterior.
+
+> Revogado pelo/a Artigo 16.º do/a [Lei n.º 66/2012 - Diário da República n.º 252/2012, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-2012-189513), em vigor a partir de 2013-01-01.
