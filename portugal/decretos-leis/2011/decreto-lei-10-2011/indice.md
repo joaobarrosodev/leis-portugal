@@ -14,6 +14,8 @@
 
 [Artigo 3.º — Cumulação de pedidos, coligação de autores e impugnação judicial](artigo-0003.md)
 
+[Artigo 3.º-A — Prazos](artigo-0003-a.md)
+
 #### Secção II — Tribunais arbitrais
 
 [Artigo 4.º — Vinculação e funcionamento](artigo-0004.md)
@@ -53,6 +55,8 @@
 [Artigo 16.º — Princípios processuais](artigo-0016.md)
 
 [Artigo 17.º — Tramitação](artigo-0017.md)
+
+[Artigo 17.º-A — Férias judiciais](artigo-0017-a.md)
 
 [Artigo 18.º — Primeira reunião do tribunal arbitral](artigo-0018.md)
 
