@@ -12,9 +12,11 @@ c) Aquisição de material didáctico e pedagógico.
 
 3 - São transferidas para os municípios as dotações inscritas no orçamento do Ministério do Trabalho e da Solidariedade Social para pagamento das despesas a que se refere a alínea b) do n.º 1.
 
-4 - Em 2012, as transferências de recursos para pagamento das despesas a que se refere o presente artigo são actualizadas nos termos equivalentes à inflação prevista.
+4 - Em 2013, as transferências de recursos para pagamento das despesas a que se refere o presente artigo são atualizadas nos termos equivalentes à inflação prevista.
 
-5 - A partir de 2013, as transferências de recursos financeiros a que se refere o presente artigo são incluídas no FSM e actualizadas segundo as regras aplicáveis às transferências para as autarquias locais.
+5 - A partir de 2014, as transferências de recursos financeiros a que se refere o presente artigo são incluídas no FSM e atualizadas segundo as regras aplicáveis às transferências para as autarquias locais.
+
+> Alterado pelo/a Artigo 101.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 
 > Alterado pelo/a Artigo 69.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 
