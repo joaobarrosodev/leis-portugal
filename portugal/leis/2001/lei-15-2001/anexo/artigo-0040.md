@@ -2,6 +2,8 @@
 
 1 - Adquirida a notícia de um crime tributário procede-se a inquérito, sob a direcção do Ministério Público, com as finalidades e nos termos do disposto no Código de Processo Penal.
 
-2 - Aos órgãos da administração tributária e aos da administração da segurança social cabem, durante o inquérito, os poderes e as funções que o Código de Processo Penal atribui aos órgãos de polícia criminal, presumindo-se-lhes delegada a prática de actos que o Ministério Público pode atribuir àqueles órgãos.
+2 - Aos órgãos da administração tributária e aos da segurança social cabem, durante o inquérito, os poderes e funções que o Código de Processo Penal atribui aos órgãos e às autoridades de polícia criminal, presumindo-se-lhes delegada a prática de atos que o Ministério Público pode atribuir àquelas entidades, independentemente do valor da vantagem patrimonial ilegítima.
 
 3 - A instauração de inquérito pelos órgãos da administração tributária e da administração da segurança social ao abrigo da competência delegada deve ser de imediato comunicada ao Ministério Público.
+
+> Alterado pelo/a Artigo 224.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01

@@ -10,7 +10,11 @@ c) Relativamente aos crimes contra a segurança social, nos presidentes das pess
 
 2 - Os actos de inquérito para cuja prática a competência é delegada nos termos do número anterior podem ser praticados pelos titulares dos órgãos e pelos funcionários e agentes dos respectivos serviços a quem tais funções sejam especialmente cometidas.
 
-3 - Se o mesmo facto constituir crime tributário e crime comum ou quando a investigação do crime tributário assuma especial complexidade, o Ministério Público pode determinar a constituição de equipas também integradas por elementos a designar por outros órgãos de polícia criminal para procederem aos actos de inquérito.
+3 - Os titulares dos cargos referidos no n.º 1 exercem no inquérito as competências de autoridade de polícia criminal.
+
+4 - Se o mesmo facto constituir crime tributário e crime comum ou quando a investigação do crime tributário assuma especial complexidade, o Ministério Público pode determinar a constituição de equipas também integradas por elementos a designar por outros órgãos de polícia criminal para procederem aos actos de inquérito.
+
+> Alterado pelo/a Artigo 224.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 
 > Alterado pelo/a Artigo 95.º do/a [Lei n.º 53-A/2006 - Diário da República n.º 249/2006, Suplemento n.º 1, Série I de 2006-12-29](https://diariodarepublica.pt/dr/detalhe/lei/53-a-2006-197511), em vigor a partir de 2007-01-01
 

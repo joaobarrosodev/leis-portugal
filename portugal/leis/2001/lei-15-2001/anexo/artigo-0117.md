@@ -1,4 +1,4 @@
-###### Artigo 117.º — Falta ou atraso na apresentação ou exibição de documentos ou de declarações
+###### Artigo 117.º — Falta ou atraso na apresentação ou exibição de documentos ou de declarações e de comunicações
 
 1 - A falta ou atraso na apresentação ou a não exibição, imediata ou no prazo que a lei ou a administração tributária fixarem, de declarações ou documentos comprovativos dos factos, valores ou situações constantes das declarações, documentos de transporte ou outros que legalmente os possam substituir, comunicações, guias, registos, ainda que magnéticos, ou outros documentos e a não prestação de informações ou esclarecimentos que autonomamente devam ser legal ou administrativamente exigidos são puníveis com coima de (euro) 150 a (euro) 3750.
 
@@ -8,9 +8,13 @@
 
 4 - A falta de apresentação ou apresentação fora do prazo legal das declarações ou fichas para inscrição ou actualização de elementos do número fiscal de contribuinte das pessoas singulares é punível com coima de (euro) 75 a (euro) 375.
 
-5 - A falta de apresentação no prazo que a administração tributária fixar da documentação respeitante à política adoptada em matéria de preços de transferência é punível com coima de (euro) 500 a (euro) 10 000.
+5 - A falta de comunicação, ou a comunicação fora do prazo legal, da adesão à caixa postal eletrónica é punível com coima de (euro) 50 a (euro) 250.
 
-6 - A falta de apresentação no prazo que a administração tributária fixar dos elementos referidos no n.º 9 do artigo 66.º do Código do IRC é punível com coima de (euro) 500 a (euro) 10 000.
+6 - A falta de apresentação no prazo que a administração tributária fixar da documentação respeitante à política adoptada em matéria de preços de transferência é punível com coima de (euro) 500 a (euro) 10 000.
+
+7 - A falta de apresentação no prazo que a administração tributária fixar dos elementos referidos no n.º 9 do artigo 66.º do Código do IRC é punível com coima de (euro) 500 a (euro) 10 000.
+
+> Alterado pelo/a Artigo 224.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 
 > Alterado pelo/a Artigo 12.º do/a [Lei n.º 20/2012 - Diário da República n.º 93/2012, Série I de 2012-05-14](https://diariodarepublica.pt/dr/detalhe/lei/20-2012-552023), em vigor a partir de 2012-05-15
 

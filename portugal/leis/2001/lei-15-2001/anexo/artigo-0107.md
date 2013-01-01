@@ -2,4 +2,6 @@
 
 1 - As entidades empregadoras que, tendo deduzido do valor das remunerações devidas a trabalhadores e membros dos órgãos sociais o montante das contribuições por estes legalmente devidas, não o entreguem, total ou parcialmente, às instituições de segurança social, são punidas com as penas previstas nos n.os 1 e 5 do artigo 105.º
 
-2 - É aplicável o disposto nos n.os 4, 6 e 7 do artigo 105.º
+2 - É aplicável o disposto nos n.os 4 e 7 do artigo 105.º
+
+> Alterado pelo/a Artigo 224.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01

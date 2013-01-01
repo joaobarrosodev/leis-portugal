@@ -31,3 +31,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2011-01-01 | Lei n.º 55-A/2010 |
 | 2012-01-01 | Declaração de Retificação n.º 11/2012 e mais 1 ato |
 | 2012-05-15 | Lei n.º 20/2012 |
+| 2013-01-01 | Lei n.º 66-B/2012 |

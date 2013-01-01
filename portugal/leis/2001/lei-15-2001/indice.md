@@ -318,7 +318,7 @@
 
 [Artigo 116.º — Falta ou atraso de declarações](anexo/artigo-0116.md)
 
-[Artigo 117.º — Falta ou atraso na apresentação ou exibição de documentos ou de declarações](anexo/artigo-0117.md)
+[Artigo 117.º — Falta ou atraso na apresentação ou exibição de documentos ou de declarações e de comunicações](anexo/artigo-0117.md)
 
 [Artigo 118.º — Falsificação, viciação e alteração de documentos fiscalmente relevantes](anexo/artigo-0118.md)
 
