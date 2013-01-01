@@ -14,6 +14,12 @@ e) O prazo;
 
 f) A existência de regulamento da propriedade horizontal;
 
-g) Quaisquer outras cláusulas permitidas por lei e pretendidas pelas partes, directamente ou por remissão para regulamento anexo.
+g) O domicílio convencionado;
 
-2 - Devem ser anexados ao contrato e assinados pelas partes os regulamentos a que se referem as alíneas f) e g) do número anterior e um documento onde se descreva o estado de conservação do local e suas dependências, bem como do prédio, aplicando-se, na sua falta ou em caso de omissão ou dúvida, o disposto no n.º 2 do artigo 1043.º do Código Civil.
+h) Quaisquer outras cláusulas permitidas por lei e pretendidas pelas partes, directamente ou por remissão para regulamento anexo.
+
+2 - Devem ser anexados ao contrato e assinados pelas partes os regulamentos a que se referem as alíneas f) e h) do número anterior e um documento onde se descreva o estado de conservação do local e suas dependências, bem como do prédio, aplicando-se, na sua falta ou em caso de omissão ou dúvida, o disposto no n.º 2 do artigo 1043.º do Código Civil.
+
+3 - Para o efeito do disposto na alínea g) do n.º 1, o domicílio convencionado do arrendatário, ainda que não coincida com o endereço do imóvel arrendado, constitui o local para o qual lhe devem ser remetidas as comunicações e notificações relativas ao contrato de arrendamento.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 266-C/2012 - Diário da República n.º 252/2012, 2º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/266-c-2012-632429), em vigor a partir de 2013-01-01
