@@ -82,6 +82,10 @@
 
 [Artigo 22.º — Licença sem vencimento](anexo/artigo-0022.md)
 
+[Artigo 22.º-A — Regime de mobilidade de profissionais de saúde](anexo/artigo-0022-a.md)
+
+[Artigo 22.º-B — Organização do tempo de trabalho no âmbito do Serviço Nacional de Saúde](anexo/artigo-0022-b.md)
+
 ### Capítulo IV — Recursos financeiros
 
 [Artigo 23.º — Responsabilidade pelos encargos](anexo/artigo-0023.md)
