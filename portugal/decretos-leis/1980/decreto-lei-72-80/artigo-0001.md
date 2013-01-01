@@ -1,5 +1,7 @@
 ###### Artigo 1.º
 
-- 1 - Aos membros do Governo que, ao serem nomeados, não tenham residência permanente na cidade de Lisboa ou numa área circundante de 100 km poderá ser concedida habitação por conta do Estado ou atribuído um subsídio de alojamento, a partir da data da sua tomada de posse.
+1 - Aos membros do Governo que não tenham residência permanente na cidade de Lisboa ou numa área circundante de 150 km pode ser concedida habitação por conta do Estado ou atribuído um subsídio de alojamento, a partir da data da sua tomada de posse.
 
-2 - O subsídio referido no número anterior, que não poderá exceder o quantitativo correspondente a 75% do valor das ajudas de custo estabelecidas para a categoria A do funcionalismo público, será fixado por despacho do Primeiro-Ministro, sob proposta do Ministro das Finanças e do Plano.
+2 - O subsídio referido no número anterior, que não pode exceder o quantitativo correspondente a 50 % do valor das ajudas de custo estabelecidas para as remunerações base superiores ao nível remuneratório 18, é fixado por despacho do Primeiro-Ministro, sob proposta do membro do Governo em causa, obtido o parecer favorável do membro do Governo responsável pela área das finanças.
+
+> Alterado pelo/a Artigo 43.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
