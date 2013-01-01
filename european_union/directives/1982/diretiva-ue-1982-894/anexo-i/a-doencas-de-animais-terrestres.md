@@ -1,45 +1,71 @@
 ### A. Doenças de animais terrestres
 
-Peste equina
+Lista A.1:
 
-Peste suína africana
+— Peste equina
 
-Gripe aviária
+— Peste suína africana
 
-Febre catarral
+— Carbúnculo
 
-Encefalopatia espongiforme bovina
+— Gripe aviária (GAAP em aves de capoeira, aves em cativeiro e aves selvagens e GABP em aves de capoeira e aves em cativeiro)
 
-Peste suína clássica
+— Febre catarral ovina
 
-Pleuropneumonia contagiosa dos bovinos
+— Encefalopatia espongiforme bovina
 
-Tripanossomias
+— Peste suína clássica
 
-Encefalomielite equina (sob todas as formas, incluindo encefalomielite equina venezuelana)
+— Pleuropneumonia contagiosa dos bovinos
 
-Anemia infecciosa dos equídeos
+— Tripanosomose dos equídeos
 
-Febre aftosa
+— Encefalomielite equina dos seguintes tipos:
 
-Mormo
+— Encefalomielite equina do Leste
 
-Dermatite nodular contagiosa
+— Encefalite japonesa
 
-Doença de Newcastle
+— Encefalomielite venezuelana dos equídeos
 
-Peste dos pequenos ruminantes
+— Febre do Nilo Ocidental
 
-Doença do vale do Rift
+— Encefalomielite equina do Oeste
 
-Peste bovina
+— Anemia infecciosa dos equídeos
 
-Varíola ovina e caprina
+— Febre aftosa
 
-Pequeno besouro das colmeias (*Aethina tumida*)
+— Mormo
 
-Doença vesiculosa do suíno
+— Dermatite nodular contagiosa
 
-Acarídeos *Tropilaelaps*
+— Doença de Newcastle
 
-Estomatite vesiculosa
+— Peste dos pequenos ruminantes
+
+— Infeção pelo vírus da raiva
+
+— Doença do vale do Rift
+
+— Peste bovina
+
+— Varíola ovina e caprina
+
+— Infestação pelo pequeno besouro das colmeias (*Aethina tumida*)
+
+— Doença vesiculosa dos suínos
+
+— Infestação por *Tropilaelaps* das abelhas produtoras de mel
+
+— Estomatite vesiculosa
+
+Lista A.2:
+
+— Brucelose bovina
+
+— Tuberculose bovina
+
+— Leucose bovina enzoótica
+
+— Brucelose ovina e caprina (exceto *Brucella ovis*).

@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1982-12-31 | Directiva 82/894/CEE do Conselho, de 21 de Dezembro de 1982 |
 | 2008-08-01 | M1 e mais 10 atos |
+| 2013-01-01 | DECISÃO DE EXECUÇÃO DA COMISSÃO de 27 de novembro de 2012 |
