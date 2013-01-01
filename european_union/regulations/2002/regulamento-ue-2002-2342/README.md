@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-05-01 | REGULAMENTO (CE, EURATOM) N. o 478/2007 |
 | 2008-01-01 | leis-portugal (ato por identificar) |
 | 2009-01-01 | leis-portugal (ato por identificar) |
+| 2013-01-01 | leis-portugal (ato por identificar) |
