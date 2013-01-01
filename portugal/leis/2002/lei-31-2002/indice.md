@@ -22,6 +22,8 @@
 
 [Artigo 8.º — Avaliação externa](artigo-0008.md)
 
+[Artigo 8.º-A — Peritos externos](artigo-0008-a.md)
+
 [Artigo 9.º — Parâmetros de avaliação](artigo-0009.md)
 
 [Artigo 10.º — Interpretação dos resultados da avaliação](artigo-0010.md)
@@ -45,3 +47,7 @@
 ### Capítulo V — Disposição transitória e final
 
 [Artigo 17.º — Constituição da comissão especializada permanente para a avaliação do sistema educativo](artigo-0017.md)
+
+[Artigo 18.º — Regulamentação](artigo-0018.md)
+
+[Assinatura](assinatura.md)
