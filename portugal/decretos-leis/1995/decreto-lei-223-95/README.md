@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1995-09-08 | Decreto-Lei n.º 223/95 |
 | 2012-01-01 | Lei n.º 64-B/2011 |
+| 2013-01-01 | Lei n.º 66-B/2012 |
