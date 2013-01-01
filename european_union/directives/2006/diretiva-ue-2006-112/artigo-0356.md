@@ -4,6 +4,6 @@
 
 Os negociantes devem armazenar as informações referidas no primeiro parágrafo durante um período de, pelo menos, cinco anos.
 
-2. Os Estados-Membros podem aceitar obrigações equivalentes, ao abrigo de medidas adoptadas em aplicação de outra legislação comunitária, tal como a Directiva 2005/60/CE do Parlamento Europeu e do Conselho, de 26 de Outubro de 2005, relativa à prevenção da utilização do sistema financeiro para efeitos de branqueamento de capitais e de financiamento do terrorismo ([^18^](http://publications.europa.eu/resource/cellar/8c6f4146-00e4-4304-888e-4cef8f0d2c2f.0018.03/DOC_1#E0018)), para cumprimento dos requisitos do n.º 1.
+2. Os Estados-Membros podem aceitar obrigações equivalentes, ao abrigo de medidas adoptadas em aplicação de outra legislação comunitária, tal como a Directiva 2005/60/CE do Parlamento Europeu e do Conselho, de 26 de Outubro de 2005, relativa à prevenção da utilização do sistema financeiro para efeitos de branqueamento de capitais e de financiamento do terrorismo ([^18^](http://publications.europa.eu/resource/cellar/2b779fcc-5602-4a84-956d-88d21f1fe995.0018.03/DOC_1#E0018)), para cumprimento dos requisitos do n.º 1.
 
 3. Os Estados-Membros podem estabelecer obrigações mais rigorosas, nomeadamente no que respeita à manutenção de registos especiais ou exigências especiais em matéria de contabilidade.
