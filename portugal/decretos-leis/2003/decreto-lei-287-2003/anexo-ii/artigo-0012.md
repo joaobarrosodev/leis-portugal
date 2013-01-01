@@ -40,7 +40,7 @@ b) Na constituição do direito de superfície, bem como na transmissão deste d
 
 12.ª Nos actos previstos nas alíneas e) e f) do n.º 5 do artigo 2.º, o valor dos imóveis é o valor patrimonial tributário ou aquele por que os mesmos entrarem para o activo das sociedades, consoante o que for maior;
 
-13.ª Na fusão ou na cisão das sociedades referidas na alínea g) do n.º 5 do artigo 2.º, o imposto incide sobre o valor patrimonial tributário de todos os imóveis das sociedades fusionadas ou cindidas que se transfiram para o activo das sociedades que resultarem da fusão ou cisão, ou sobre o valor por que esses bens entrarem para o activo das sociedades, se for superior;
+13.ª Na fusão ou na cisão das sociedades ou dos fundos de investimento referidos na alínea g) do n.º 5 do artigo 2.º, o imposto incide sobre o valor patrimonial tributário de todos os imóveis das sociedades ou dos fundos de investimento objeto de fusão ou cisão que se transfiram para o ativo das sociedades ou dos fundos de investimento que resultarem da fusão ou cisão, ou sobre o valor por que esses bens entrarem para o ativo das sociedades ou dos fundos de investimento, se for superior;
 
 14.ª O valor dos bens imóveis ou do direito de superfície constituído sobre os imóveis locados, adquiridos pelo locatário, através de contrato de compra e venda, no termo da vigência do contrato de locação financeira e nas condições nele estabelecidas, será o valor residual determinado ou determinável, nos termos do respectivo contrato;
 
@@ -79,5 +79,7 @@ f) A importância de rendas que o adquirente tiver pago adiantadamente, enquanto
 g) A importância das rendas acordadas, no caso da alínea b) do n.º 2 do artigo 2.º;
 
 h) Em geral, quaisquer encargos a que o comprador ficar legal ou contratualmente obrigado.
+
+> Alterado pelo/a Artigo 217.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 
 > Alterado pelo/a Artigo 72.º do/a [Lei n.º 67-A/2007 - Diário da República n.º 251/2007, 1º Suplemento, Série I de 2007-12-31](https://diariodarepublica.pt/dr/detalhe/lei/67-a-2007-529450), em vigor a partir de 2008-01-01

@@ -36,14 +36,16 @@ c) O excesso da quota-parte que ao adquirente pertencer, nos bens imóveis, em a
 
 d) A venda ou cessão do direito a determinadas águas, ainda que sob a forma de autorização para as explorar ou para minar em terreno alheio;
 
-e) As entradas dos sócios com bens imóveis para a realização do capital das sociedades comerciais ou civis sob a forma comercial ou das sociedades civis a que tenha sido legalmente reconhecida personalidade jurídica e, bem assim, a adjudicação dos bens imóveis aos sócios, na liquidação dessas sociedades;
+e) As entradas dos sócios com bens imóveis para a realização do capital das sociedades comerciais ou civis sob a forma comercial ou das sociedades civis a que tenha sido legalmente reconhecida personalidade jurídica e, bem assim, a adjudicação dos bens imóveis aos sócios na liquidação dessas sociedades e a adjudicação de bens imóveis como reembolso em espécie de unidades de participação decorrente da liquidação de fundos de investimento imobiliário fechados de subscrição particular;
 
 f) As entradas dos sócios com bens imóveis para a realização do capital das restantes sociedades civis, na parte em que os outros sócios adquirirem comunhão, ou qualquer outro direito, nesses imóveis, bem como, nos mesmos termos, as cessões de partes sociais ou de quotas ou a admissão de novos sócios;
 
-g) As transmissões de bens imóveis por fusão ou cisão das sociedades referidas na antecedente alínea e), ou por fusão de tais sociedades entre si ou com sociedade civil;
+g) As transmissões de bens imóveis por fusão ou cisão das sociedades referidas na alínea e), ou por fusão de tais sociedades entre si ou com sociedade civil, bem como por fusão de fundos de investimento imobiliário fechados de subscrição particular;
 
 h) As transmissões de benfeitorias e as aquisições de bens imóveis por acessão.
 
 6 - O disposto na alínea c) do número anterior não é aplicável sempre que o excesso da quota-parte resultar de acto de partilha por efeito de dissolução do casamento que não tenha sido celebrado sob o regime de separação de bens.
+
+> Alterado pelo/a Artigo 217.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 
 > Alterado pelo/a Artigo 97.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01

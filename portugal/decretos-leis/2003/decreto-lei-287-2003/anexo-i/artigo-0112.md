@@ -34,7 +34,7 @@ c) Não terem sido neles praticadas as operações silvícolas mínimas necessá
 
 11 - Constitui competência dos municípios proceder ao levantamento dos prédios rústicos com áreas florestais em situação de abandono e à identificação dos respectivos proprietários, até 30 de Março de cada ano, para posterior comunicação à Direcção-Geral dos Impostos.
 
-12 - Os municípios, mediante deliberação da assembleia municipal, podem fixar uma redução até 50% da taxa que vigorar no ano a que respeita o imposto a aplicar aos prédios classificados como de interesse público, de valor municipal ou património cultural, nos termos da legislação em vigor, desde que estes prédios não se encontrem abrangidos pela alínea n) do n.º 1 do artigo 40.º do Estatuto dos Benefícios Fiscais.
+12 - Os municípios, mediante deliberação da assembleia municipal, podem fixar uma redução até 50 % da taxa que vigorar no ano a que respeita o imposto a aplicar aos prédios classificados como de interesse público, de valor municipal ou património cultural, nos termos da respetiva legislação em vigor, desde que estes prédios não se encontrem abrangidos pela alínea n) do n.º 1 do artigo 44.º do Estatuto dos Benefícios Fiscais.
 
 13 - As deliberações da assembleia municipal referidas no presente artigo devem ser comunicadas à Direcção-Geral dos Impostos, por transmissão electrónica de dados, para vigorarem no ano seguinte, aplicando-se as taxas mínimas referidas no n.º 1, caso as comunicações não sejam recebidas até 30 de Novembro.
 
@@ -43,6 +43,8 @@ c) Não terem sido neles praticadas as operações silvícolas mínimas necessá
 15 - Para efeitos da aplicação da taxa do IMI prevista no n.º 3, a identificação dos prédios ou fracções autónomas em ruínas compete às câmaras municipais e deve ser comunicada à Direcção-Geral dos Impostos, nos termos e prazos referidos no n.º 13.
 
 16 - O disposto no n.º 4 não se aplica aos prédios que sejam propriedade de pessoas singulares.
+
+> Alterado pelo/a Artigo 215.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 
 > Alterado pelo/a Artigo 9.º do/a [Lei n.º 20/2012 - Diário da República n.º 93/2012, Série I de 2012-05-14](https://diariodarepublica.pt/dr/detalhe/lei/20-2012-552023), em vigor a partir de 2012-05-15
 

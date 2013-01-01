@@ -1,6 +1,12 @@
 ###### Artigo 120.º — Prazo de pagamento
 
-1 - O imposto deve ser pago em duas prestações, nos meses de Abril e Setembro, desde que o seu montante seja superior a (euro) 250, devendo o pagamento, no caso de esse montante ser igual ou inferior àquele limite, ser efectuado de uma só vez, durante o mês de Abril.
+1 - O imposto deve ser pago:
+
+a) Em uma prestação, no mês de abril, quando o seu montante seja igual ou inferior a (euro) 250;
+
+b) Em duas prestações, nos meses de abril e novembro, quando o seu montante seja superior a (euro) 250 e igual ou inferior a (euro) 500;
+
+c) Em três prestações, nos meses de abril, julho e novembro, quando o seu montante seja superior a (euro) 500.
 
 2 - Sempre que a liquidação deva ter lugar fora do prazo referido no n.º 2 do artigo 113.º o sujeito passivo é notificado para proceder ao pagamento, o qual deve ter lugar até ao fim do mês seguinte ao da notificação.
 
@@ -9,3 +15,5 @@
 4 - No caso previsto nos n.os 1 e 3, o não pagamento de uma prestação ou de uma anuidade, no prazo estabelecido, implica o imediato vencimento das restantes.
 
 5 - Se o atraso na liquidação for imputável ao sujeito passivo é este notificado para proceder ao pagamento do imposto respeitante a todos os anos em atraso.
+
+> Alterado pelo/a Artigo 215.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
