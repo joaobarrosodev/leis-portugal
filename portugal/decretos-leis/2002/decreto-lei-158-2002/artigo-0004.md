@@ -12,7 +12,9 @@ d) Doença grave do participante ou de qualquer dos membros do seu agregado fami
 
 e) A partir dos 60 anos de idade do participante;
 
-f) Frequência ou ingresso do participante ou de qualquer dos membros do seu agregado familiar em curso do ensino profissional ou do ensino superior, quando geradores de despesas no ano respectivo.
+f) Frequência ou ingresso do participante ou de qualquer dos membros do seu agregado familiar em curso do ensino profissional ou do ensino superior, quando geradores de despesas no ano respectivo;
+
+g) Utilização para pagamento de prestações de crédito à aquisição de habitação própria e permanente.
 
 2 - O reembolso efectuado ao abrigo das alíneas a), e) e f) do número anterior só se pode verificar quanto a entregas relativamente às quais já tenham decorrido pelo menos cinco anos após as respectivas datas de aplicação pelo participante.
 
@@ -35,3 +37,5 @@ b) Quando o autor da sucessão tenha sido o cônjuge do participante e, por for�
 9 - Ao reembolso do valor do PPR aplicam-se todas as disposições dos números anteriores, com excepção da alínea f) do n.º 1.
 
 10 - Ao reembolso do valor do PPE aplicam-se todas as disposições dos números anteriores, com excepção das alíneas a) e e) do n.º 1, do n.º 6 e do n.º 9.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 57/2012 - Diário da República n.º 217/2012, Série I de 2012-11-09](https://diariodarepublica.pt/dr/detalhe/lei/57-2012-191991), em vigor a partir de 2013-01-01, produz efeitos a partir de 2013-01-01
