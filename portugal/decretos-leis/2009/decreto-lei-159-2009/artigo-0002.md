@@ -38,7 +38,7 @@ b) Tal se encontre expressamente previsto neste Código.
 
 11 - Os pagamentos com base em acções, efectuados aos trabalhadores e membros dos órgãos estatutários, em razão da prestação de trabalho ou de exercício de cargo ou função, concorrem para a formação do lucro tributável do período de tributação em que os respectivos direitos ou opções sejam exercidos, pelas quantias liquidadas ou, se aplicável, pela diferença entre o valor dos instrumentos de capital próprio atribuídos e o respectivo preço de exercício pago.
 
-12 - Excepto quando estejam abrangidos pelo disposto no artigo 43.º, os gastos relativos a benefícios de cessação de emprego, benefícios de reforma e outros benefícios pós-emprego ou a longo prazo dos empregados que não sejam considerados rendimentos de trabalho dependente, nos termos da primeira parte do n.º 3) da alínea b) do n.º 3 do artigo 2.º do Código do IRS, são imputáveis ao período de tributação em que as importâncias sejam pagas ou colocadas à disposição dos respectivos beneficiários.
+12 - Excepto quando estejam abrangidos pelo disposto no artigo 40.º, os gastos relativos a benefícios de cessação de emprego, benefícios de reforma e outros benefícios pós emprego ou a longo prazo dos empregados que não sejam considerados rendimentos de trabalho dependente, nos termos da primeira parte do n.º 3) da alínea b) do n.º 3 do artigo 2.º do Código do IRS, são imputáveis ao período de tributação em que as importâncias sejam pagas ou colocadas à disposição dos respectivos beneficiários.
 
 Artigo 19.º
 
@@ -160,7 +160,7 @@ c) (Revogada.)
 
 6 - ...
 
-7 - Não são, igualmente, aceites como gastos do período de tributação os suportados com a transmissão onerosa de partes de capital, qualquer que seja o título por que se opere, a entidades com as quais existam relações especiais, nos termos do n.º 4 do artigo 63.º, ou a entidades residentes em território português sujeitas a um regime especial de tributação, bem como as menos-valias resultantes de mudanças no modelo de valorização relevantes para efeitos fiscais, nos termos do n.º 9 do artigo 18.º, que decorram, designadamente, de reclassificação contabilística ou de alterações nos pressupostos referidos na alínea a) do n.º 9 deste artigo.
+7 - Não são, igualmente, aceites como gastos do período de tributação os suportados com a transmissão onerosa de partes de capital, qualquer que seja o título por que se opere, a entidades com as quais existam relações especiais, nos termos do n.º 4 do artigo 58.º, ou a entidades residentes em território português sujeitas a um regime especial de tributação, bem como as menos-valias resultantes de mudanças no modelo de valorização relevantes para efeitos fiscais, nos termos do n.º 9 do artigo 18.º, que decorram, designadamente, de reclassificação contabilística ou de alterações nos pressupostos referidos na alínea a) do n.º 9 deste artigo.
 
 Artigo 24.º
 
@@ -298,11 +298,11 @@ b) As relativas a recibos por cobrar reconhecidas pelas empresas de seguros;
 
 c) As que consistam em desvalorizações excepcionais verificadas em activos fixos tangíveis, activos intangíveis, activos biológicos não consumíveis e propriedades de investimento.
 
-2 - Podem também ser deduzidas para efeitos fiscais as perdas por imparidade e outras correcções de valor contabilizadas no mesmo período de tributação ou em períodos de tributação anteriores, quando constituídas obrigatoriamente, por força de normas emanadas pelo Banco de Portugal, de carácter genérico e abstracto, pelas entidades sujeitas à sua supervisão e pelas sucursais em Portugal de instituições de crédito e outras instituições financeiras com sede em outro Estado membro da União Europeia, destinadas à cobertura de risco específico de crédito, de risco-país e para menos-valias de títulos e de outras aplicações.
+2 - Podem também ser deduzidas para efeitos fiscais as perdas por imparidade e outras correcções de valor contabilizadas no mesmo período de tributação ou em períodos de tributação anteriores, quando constituídas obrigatoriamente, por força de normas emanadas pelo Banco de Portugal, de carácter genérico e abstracto, pelas entidades sujeitas à sua supervisão e pelas sucursais em Portugal de instituições de crédito e outras instituições financeiras com sede em outro Estado membro da União Europeia, destinadas à cobertura de risco específico de crédito e de risco-país e para menos-valias de títulos e de outras aplicações.
 
 3 - As perdas por imparidade e outras correcções de valor referidas nos números anteriores que não devam subsistir, por deixarem de se verificar as condições objectivas que as determinaram, consideram-se componentes positivas do lucro tributável do respectivo período de tributação.
 
-4 - As perdas por imparidade de activos depreciáveis ou amortizáveis que não sejam aceites fiscalmente como desvalorizações excepcionais são consideradas como gastos, em partes iguais, durante o período de vida útil restante desse activo ou, sem prejuízo do disposto nos artigos 35.º-B e 43.º, até ao período de tributação anterior àquele em que se verificar a transmissão, abate físico, abandono, desmantelamento ou inutilização do mesmo.
+4 - As perdas por imparidade de activos depreciáveis ou amortizáveis que não sejam aceites fiscalmente como desvalorizações excepcionais são consideradas como gastos, em partes iguais, durante o período de vida útil restante desse activo ou, sem prejuízo do disposto nos artigos 35.º-B e 43.º, até ao período de tributação anterior àquele em que se verificar o abate físico, o desmantelamento, o abandono, a inutilização ou a transmissão do mesmo.
 
 Artigo 35.º-A
 
@@ -607,3 +607,5 @@ Artigo 113.º
 5 - ...
 
 6 - ...»
+
+> Retificado pelo/a [Declaração de Rectificação n.º 67-A/2009 - Diário da República n.º 177/2009, 1º Suplemento, Série I de 2009-09-11](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/67-a-2009-239468), produz efeitos a partir de 2009-07-18

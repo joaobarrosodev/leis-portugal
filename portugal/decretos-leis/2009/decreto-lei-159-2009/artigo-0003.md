@@ -22,17 +22,17 @@ Desvalorizações excepcionais
 
 1 - Podem ser aceites como perdas por imparidade as desvalorizações excepcionais referidas na alínea c) do n.º 1 do artigo 34.º provenientes de causas anormais devidamente comprovadas, designadamente desastres, fenómenos naturais, inovações técnicas excepcionalmente rápidas ou alterações significativas, com efeito adverso, no contexto legal.
 
-2 - Para efeitos do disposto no número anterior, o sujeito passivo deve obter a aceitação da Direcção-Geral dos Impostos, mediante exposição devidamente fundamentada, a apresentar até ao fim do 1.º mês do período de tributação seguinte ao da ocorrência dos factos que determinaram as desvalorizações excepcionais, acompanhada de documentação comprovativa dos mesmos, designadamente da decisão do competente órgão de gestão que confirme aqueles factos, de justificação do respectivo montante, bem como da indicação do destino a dar aos bens, quando o abate físico, o desmantelamento, o abandono ou a inutilização destes não ocorram no mesmo período de tributação.
+2 - Para efeitos do disposto no número anterior, o sujeito passivo deve obter a aceitação da Direcção-Geral dos Impostos, mediante exposição devidamente fundamentada, a apresentar até ao fim do 1.º mês do período de tributação seguinte ao da ocorrência dos factos que determinaram as desvalorizações excepcionais, acompanhada de documentação comprovativa dos mesmos, designadamente da decisão do competente órgão de gestão que confirme aqueles factos, de justificação do respectivo montante, bem como da indicação do destino a dar aos activos, quando o abate físico, o desmantelamento, o abandono ou a inutilização destes não ocorram no mesmo período de tributação.
 
-3 - Quando os factos que determinaram as desvalorizações excepcionais dos bens e o abate físico, o desmantelamento, o abandono ou a inutilização ocorram no mesmo período de tributação, o valor líquido fiscal dos bens, corrigido de eventuais valores recuperáveis, pode ser aceite como gasto do período desde que:
+3 - Quando os factos que determinaram as desvalorizações excepcionais dos activos e o abate físico, o desmantelamento, o abandono ou a inutilização ocorram no mesmo período de tributação, o valor líquido fiscal dos activos, corrigido de eventuais valores recuperáveis, pode ser aceite como gasto do período desde que:
 
 a) Seja comprovado o abate físico, desmantelamento, abandono ou inutilização dos bens, através do respectivo auto, assinado por duas testemunhas, e identificados e comprovados os factos que originaram as desvalorizações excepcionais;
 
-b) O auto seja acompanhado de relação discriminativa dos elementos em causa, contendo, relativamente a cada bem, a descrição, o ano e o custo de aquisição, bem como o valor líquido contabilístico e o valor líquido fiscal;
+b) O auto seja acompanhado de relação discriminativa dos elementos em causa, contendo, relativamente a cada activo, a descrição, o ano e o custo de aquisição, bem como o valor líquido contabilístico e o valor líquido fiscal;
 
 c) Sejam comunicados ao serviço de finanças da área do local onde aqueles bens se encontrem, com a antecedência mínima de 15 dias, o local, a data e a hora do abate físico, desmantelamento, abandono ou inutilização e o total do valor líquido fiscal dos mesmos.
 
-4 - O disposto nas alíneas a) a c) do número anterior deve igualmente observar-se nas situações previstas no n.º 2, no período de tributação em que venha a efectuar-se o abate físico, o desmantelamento, o abandono ou a inutilização dos bens.
+4 - O disposto nas alíneas a) a c) do número anterior deve igualmente observar-se nas situações previstas no n.º 2, no período de tributação em que venha a efectuar-se o abate físico, o desmantelamento, o abandono ou a inutilização dos activos.
 
 5 - A aceitação referida no n.º 2 é da competência do director de finanças da área da sede, direcção efectiva ou estabelecimento estável do sujeito passivo ou do director dos Serviços de Inspecção Tributária, tratando-se de empresas incluídas no âmbito das suas atribuições.
 
@@ -62,7 +62,7 @@ Instrumentos financeiros derivados
 
 3 - Relativamente às operações cujo objectivo exclusivo seja o de cobertura de fluxos de caixa ou de cobertura do investimento líquido numa unidade operacional estrangeira, são diferidos os rendimentos ou gastos gerados pelo instrumento de cobertura, na parte considerada eficaz, até ao momento em que os gastos ou rendimentos do elemento coberto concorram para a formação do lucro tributável.
 
-4 - Sem prejuízo do disposto no n.º 6 e desde que se verifique uma relação económica incontestável entre o elemento coberto e o instrumento de cobertura, por forma que da operação de cobertura se deva esperar, pela elevada eficácia da cobertura do risco em causa, a neutralização dos eventuais rendimentos ou gastos no elemento coberto com uma posição simétrica dos gastos ou rendimentos no instrumento de cobertura, são consideradas operações de cobertura as que justificadamente contribuam para a eliminação ou redução de um risco real de:
+4 - Sem prejuízo do disposto no n.º 6 e desde que se verifique uma relação económica incontestável entre o elemento coberto e o instrumento de cobertura, por forma a que da operação de cobertura se deva esperar, pela elevada eficácia da cobertura do risco em causa, a neutralização dos eventuais rendimentos ou gastos no elemento coberto com uma posição simétrica dos gastos ou rendimentos no instrumento de cobertura, são consideradas operações de cobertura as que justificadamente contribuam para a eliminação ou redução de um risco real de:
 
 a) Um activo, passivo, compromisso firme, transacção prevista com uma elevada probabilidade ou investimento líquido numa unidade operacional estrangeira; ou
 
@@ -90,6 +90,8 @@ Artigo 45.º-B
 
 Empresas de seguros
 
-1 - Concorrem para a formação do lucro tributável os rendimentos ou gastos resultantes da aplicação do justo valor aos activos que estejam a representar provisões técnicas do seguro de vida com participação nos resultados ou afectos a contratos em que o risco de investimento é suportado pelo investidor.
+1 - Concorrem para a formação do lucro tributável os rendimentos ou gastos resultantes da aplicação do justo valor aos activos que estejam a representar provisões técnicas do seguro de vida com participação nos resultados ou afectos a contratos em que o risco de seguro é suportado pelo tomador de seguro.
 
 2 - As transferências dos activos referidos no número anterior de, ou para, outras carteiras de investimento são assimiladas a transmissões onerosas efectuadas ao preço de mercado da data da operação.»
+
+> Retificado pelo/a [Declaração de Rectificação n.º 67-A/2009 - Diário da República n.º 177/2009, 1º Suplemento, Série I de 2009-09-11](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/67-a-2009-239468), produz efeitos a partir de 2009-07-18
