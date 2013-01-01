@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-07-19 | REGULAMENTO (CE) N. o 811/2007 |
 | 2007-08-11 | REGULAMENTO (CE) N. o 939/2007 |
 | 2010-08-16 | REGULAMENTO (UE) N. o 726/2010 |
+| 2013-01-01 | REGULAMENTO DE EXECUÇÃO (UE) N. o 1212/2012 |

@@ -4,4 +4,4 @@ Na condição de permanecerem conformes ao artigo 2.º do Regulamento (CE) n.º 
 
 O Estado-Membro em causa comunica à Comissão todos os projectos de adaptação das acções durante um exercício anual por força do primeiro parágrafo sempre que uma acção não tiver sido inicialmente prevista e comunicada no programa trienal. Se a Comissão não levantar objecções, a adaptação projectada é aplicável no primeiro dia do segundo mês seguinte ao da comunicação em causa.
 
-O mais tardar dois meses após o fim de cada exercício anual, os Estados-Membros comunicam à Comissão um mapa da execução das despesas por tipo de acção.
+Até 15 de dezembro de cada exercício anual, os Estados-Membros comunicam à Comissão um mapa da execução das despesas, discriminadas pelas rubricas referidas no artigo 1.º, alínea b).

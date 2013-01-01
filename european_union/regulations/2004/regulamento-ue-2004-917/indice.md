@@ -14,6 +14,8 @@
 
 [Artigo 6.º](artigo-0006.md)
 
+[Artigo 6.º-A](artigo-0006-a.md)
+
 [Artigo 8.º](artigo-0008.md)
 
 [Artigo 9.º](artigo-0009.md)
@@ -44,18 +46,22 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/9b9d721b-9a32-4ade-933f-9dc1e2745eda.0018.03/DOC_1#src.E0001)) JO L 125 de 28.4.2004, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/326249e1-1e8a-4e7a-a8bb-2303c41efe78.0018.03/DOC_1#src.E0001)) JO L 125 de 28.4.2004, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/9b9d721b-9a32-4ade-933f-9dc1e2745eda.0018.03/DOC_1#src.E0002)) JO L 173 de 1.7.1997, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/326249e1-1e8a-4e7a-a8bb-2303c41efe78.0018.03/DOC_1#src.E0002)) JO L 173 de 1.7.1997, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/9b9d721b-9a32-4ade-933f-9dc1e2745eda.0018.03/DOC_1#src.E0003)) JO L 319 de 21.11.1997, p. 4. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1387/2003 (JO L 196 de 2.8.2003, p. 22).
+> ([^3^](http://publications.europa.eu/resource/cellar/326249e1-1e8a-4e7a-a8bb-2303c41efe78.0018.03/DOC_1#src.E0003)) JO L 319 de 21.11.1997, p. 4. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1387/2003 (JO L 196 de 2.8.2003, p. 22).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/9b9d721b-9a32-4ade-933f-9dc1e2745eda.0018.03/DOC_1#src.E0004)) JO L 161 de 26.6.1999, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/326249e1-1e8a-4e7a-a8bb-2303c41efe78.0018.03/DOC_1#src.E0004)) JO L 299 de 16.11.2007, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/9b9d721b-9a32-4ade-933f-9dc1e2745eda.0018.03/DOC_1#src.E0005)) JO L 160 de 26.6.1999, p. 80.
+> ([^5^](http://publications.europa.eu/resource/cellar/326249e1-1e8a-4e7a-a8bb-2303c41efe78.0018.03/DOC_1#src.E0005)) JO L 161 de 26.6.1999, p. 1.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/9b9d721b-9a32-4ade-933f-9dc1e2745eda.0018.03/DOC_1#src.E0006)) JO L 365 de 21.12.2006, p. 52.
+> ([^6^](http://publications.europa.eu/resource/cellar/326249e1-1e8a-4e7a-a8bb-2303c41efe78.0018.03/DOC_1#src.E0006)) JO L 160 de 26.6.1999, p. 80.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/9b9d721b-9a32-4ade-933f-9dc1e2745eda.0018.03/DOC_1#src.E0007)) JO L 208 de 24.7.1992, p. 9.
+> ([^7^](http://publications.europa.eu/resource/cellar/326249e1-1e8a-4e7a-a8bb-2303c41efe78.0018.03/DOC_1#src.E0007)) JO L 228 de 1.9.2009, p. 3.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/9b9d721b-9a32-4ade-933f-9dc1e2745eda.0018.03/DOC_1#src.E0008)) JO L 208 de 24.7.1992, p. 1.
+> ([^8^](http://publications.europa.eu/resource/cellar/326249e1-1e8a-4e7a-a8bb-2303c41efe78.0018.03/DOC_1#src.E0008)) JO L 365 de 21.12.2006, p. 52.
+
+> ([^9^](http://publications.europa.eu/resource/cellar/326249e1-1e8a-4e7a-a8bb-2303c41efe78.0018.03/DOC_1#src.E0009)) JO L 208 de 24.7.1992, p. 9.
+
+> ([^10^](http://publications.europa.eu/resource/cellar/326249e1-1e8a-4e7a-a8bb-2303c41efe78.0018.03/DOC_1#src.E0010)) JO L 208 de 24.7.1992, p. 1.
