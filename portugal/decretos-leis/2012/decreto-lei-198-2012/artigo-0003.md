@@ -10,7 +10,7 @@ c) Por inserção direta no Portal das Finanças;
 
 d) Por outra via eletrónica, nos termos a definir por portaria do Ministro das Finanças.
 
-2 - A comunicação referida no número anterior deve ser efetuada até ao dia 8 do mês seguinte ao da emissão da fatura, não sendo possível alterar a via de comunicação no decurso do ano civil.
+2 - A comunicação referida no número anterior deve ser efetuada até ao dia 25 do mês seguinte ao da emissão da fatura, não sendo possível alterar a via de comunicação no decurso do ano civil.
 
 3 - Os sujeitos passivos que sejam obrigados a produzir o ficheiro SAF-T (PT), criado pela Portaria n.º 321-A/2007, de 26 de março, alterada pela Portaria n.º 1192/2009, de 8 de outubro, devem optar por uma das modalidades constantes das alíneas a) e b) do n.º 1.
 
@@ -51,3 +51,5 @@ d) Secção S, Classe 9602 - Atividades de salões de cabeleireiro e institutos 
 7 - As pessoas singulares devem indicar no Portal das Finanças, a partir da data referida no n.º 5, quais as faturas em que constem como adquirentes que titulam prestações de serviços enquadradas nos setores de atividade mencionados naquele número, sempre que o sujeito passivo emitente esteja também enquadrado, para efeitos fiscais, noutros setores de atividade, sob pena de aquelas faturas não serem elegíveis para o incentivo fiscal.
 
 8 - As pessoas singulares que sejam sujeitos passivos de IVA devem também indicar no Portal das Finanças, a partir da data referida no n.º 5, quais as faturas que titulam aquisições efetuadas fora do âmbito da sua atividade empresarial ou profissional, sob pena de todas as faturas em que constam como adquirentes não serem elegíveis para o incentivo fiscal.
+
+> Alterado pelo/a Artigo 202.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01

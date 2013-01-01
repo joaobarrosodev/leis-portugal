@@ -24,6 +24,8 @@
 
 [Artigo 11.º — Entrada em vigor](artigo-0011.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Republicação do regime de bens em circulação objeto de transações entre sujeitos passivos de IVA, aprovado em anexo ao Decreto-Lei n.º 147/2003, de 11 de julho](anexo/anexo.md)
 
 #### Secção I — Infrações
