@@ -12,9 +12,9 @@
 
 [Artigo 5.º — Impedimentos](artigo-0005.md)
 
-[Artigo 6.º — Documentos da proposta](artigo-0006.md)
+[Artigo 6.º — Documentos da proposta e da candidatura](artigo-0006.md)
 
-[Artigo 7.º — Documentos de habilitação ou de candidatura](artigo-0007.md)
+[Artigo 7.º — Documentos de habilitação](artigo-0007.md)
 
 [Artigo 8.º — Escolha das entidades convidadas](artigo-0008.md)
 
