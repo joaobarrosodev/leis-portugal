@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1999-09-16 | Decreto-Lei n.º 362/99 |
+| 2013-01-01 | Lei n.º 66-B/2012 e mais 1 ato |
