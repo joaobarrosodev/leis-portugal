@@ -12,6 +12,8 @@
 
 [Artigo 5.º — Aplicação no tempo](artigo-0005.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Limites de emissão](anexo-i/anexo.md)
 
 [Anexo II — Princípios fundamentais de imputação de custos e de cálculo das portagens](anexo-ii/anexo.md)
