@@ -1,6 +1,6 @@
 ###### Artigo 4.º
 
-1. Sem prejuízo do disposto na Directiva 79/112/CEE ([^12^](http://publications.europa.eu/resource/cellar/8153d51f-6aaa-4eb7-8be9-9530270372db.0018.03/DOC_1#E0012)), os produtos referidos nas alíneas a), b) e c) do artigo 1.º só podem ser propostos para venda a retalho ao consumidor final, independentemente do método de comercialização, se uma marcação ou rotulagem adequada indicar:
+1. Sem prejuízo do disposto na Directiva 79/112/CEE ([^12^](http://publications.europa.eu/resource/cellar/1333b021-900e-4b6f-97e5-b9c88b2a2a1d.0018.03/DOC_1#E0012)), os produtos referidos nas alíneas a), b) e c) do artigo 1.º só podem ser propostos para venda a retalho ao consumidor final, independentemente do método de comercialização, se uma marcação ou rotulagem adequada indicar:
 
 a) A denominação comercial da espécie;
 

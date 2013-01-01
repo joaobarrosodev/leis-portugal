@@ -6,9 +6,9 @@
 
 — e
 
-— o preço de importação referido no n.o 3, alínea d), do artigo 29.o
+— o preço de importação referido no n.º 3, alínea d), do artigo 29.º
 
-1. se situam a um nível inferior a um limiar de desencadeamento igual a 87 % do preço no produtor comunitário do produto em questão.
+se situam a um nível inferior a um limiar de desencadeamento igual a 87 % do preço no produtor comunitário do produto em questão.
 
 Antes do início de cada campanha de pesca, os Estados-Membros elaborarão ou actualizarão e notificarão a Comissão da lista das indústrias previstas no presente número, de que notificarão a Comissão.
 
@@ -18,16 +18,16 @@ Antes do início de cada campanha de pesca, os Estados-Membros elaborarão ou ac
 
 — nem a um montante forfetário igual a 12 % desse limiar.
 
-3. A quantidade máxima total de cada um dos produtos susceptíveis de beneficiar da indemnização não pode exceder a média das quantidades vendidas e entregues, nas condições previstas no n.o 1, no decurso do mesmo trimestre das três campanhas de pesca anteriores ao trimestre em relação ao qual é paga a indemnização.
+3. A quantidade máxima total de cada um dos produtos susceptíveis de beneficiar da indemnização não pode exceder a média das quantidades vendidas e entregues, nas condições previstas no n.º 1, no decurso do mesmo trimestre das três campanhas de pesca anteriores ao trimestre em relação ao qual é paga a indemnização.
 
 4. O montante da indemnização concedida a cada organização de produtores será igual:
 
-— ao limite máximo definido no n.o 2, para as quantidades do produto em causa escoadas nos termos do n.o 1 que não sejam superiores à média das quantidades vendidas e entregues, nas mesmas condições, pelos seus membros no decurso do mesmo trimestre das três campanhas de pesca anteriores ao trimestre em relação ao qual é paga a indemnização,
+— ao limite máximo definido no n.º 2, para as quantidades do produto em causa escoadas nos termos do n.º 1 que não sejam superiores à média das quantidades vendidas e entregues, nas mesmas condições, pelos seus membros no decurso do mesmo trimestre das três campanhas de pesca anteriores ao trimestre em relação ao qual é paga a indemnização,
 
-— a 50 % do limite máximo definido no n.o 2, para as quantidades do produto em causa superiores às definidas no primeiro travessão e iguais ao excedente das quantidades resultantes da repartição pelas organizações de produtores das quantidades elegíveis a título do n.o 3.
+— a 50 % do limite máximo definido no n.º 2, para as quantidades do produto em causa superiores às definidas no primeiro travessão e iguais ao excedente das quantidades resultantes da repartição pelas organizações de produtores das quantidades elegíveis a título do n.º 3.
 
 A repartição será feita entre as organizações de produtores em causa proporcionalmente à média das respectivas produções no decurso do mesmo trimestre das três campanhas de pesca anteriores ao trimestre em relação ao qual é paga a indemnização.
 
-5. As organizações de produtores repartirão a indemnização concedida pelos seus membros, proporcionalmente às quantidades produzidas por estes, vendidas e entregues nas condições previstas no n.o 1.
+5. As organizações de produtores repartirão a indemnização concedida pelos seus membros, proporcionalmente às quantidades produzidas por estes, vendidas e entregues nas condições previstas no n.º 1.
 
-6. As regras de execução do presente artigo, nomeadamente o montante e as condições de atribuição da indemnização, serão aprovadas de acordo com o procedimento previsto no n.o 2 do artigo 38.o
+6. As regras de execução do presente artigo, nomeadamente o montante e as condições de atribuição da indemnização, serão aprovadas de acordo com o procedimento previsto no n.º 2 do artigo 38.º

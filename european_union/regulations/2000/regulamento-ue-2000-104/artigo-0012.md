@@ -1,6 +1,6 @@
 ###### Artigo 12.º
 
-1. Os Estados-Membros podem conceder um reconhecimento específico às organizações de produtores previstas no n.º 1 do artigo 5.º que comercializem os produtos abrangidos pelas normas comuns de comercialização previstas no Regulamento (CE) n.º 2406/96 ([^13^](http://publications.europa.eu/resource/cellar/8153d51f-6aaa-4eb7-8be9-9530270372db.0018.03/DOC_1#E0013)) ou produtos da aquicultura, que tenham apresentado um plano de melhoramento da qualidade dos produtos que tenha sido aprovado pelas autoridades nacionais competentes.
+1. Os Estados-Membros podem conceder um reconhecimento específico às organizações de produtores previstas no n.º 1 do artigo 5.º que comercializem os produtos abrangidos pelas normas comuns de comercialização previstas no Regulamento (CE) n.º 2406/96 ([^13^](http://publications.europa.eu/resource/cellar/1333b021-900e-4b6f-97e5-b9c88b2a2a1d.0018.03/DOC_1#E0013)) ou produtos da aquicultura, que tenham apresentado um plano de melhoramento da qualidade dos produtos que tenha sido aprovado pelas autoridades nacionais competentes.
 
 2. O objectivo principal do plano a que se refere o n.º 1 será o de incluir todas as fases da produção e da comercialização. O plano deve prever, em especial:
 
