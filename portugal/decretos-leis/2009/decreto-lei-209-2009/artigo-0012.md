@@ -1,11 +1,19 @@
-###### Artigo 12.º — Mobilidade interna - Acordos
+###### Artigo 12.º — Regras de aplicação da mobilidade interna
 
-1 - A mobilidade interna depende do acordo do trabalhador.
+1 - Sem prejuízo do disposto no artigo 61.º da Lei n.º 12-A/2008, de 27 de fevereiro, retificada pela Declaração de Retificação n.º 22-A/2008, de 24 de abril, e alterada pelas Leis n.os 64-A/2008, de 31 de dezembro, 3-B/2010, de 28 de abril, 34/2010, de 2 de setembro, 55-A/2010, de 31 de dezembro, e 64-B/2011, de 30 de dezembro, é dispensado o acordo do trabalhador para efeitos de mobilidade interna, em qualquer das suas modalidades, quando se opere:
 
-2 - Sem prejuízo do disposto nos números seguintes, é dispensado o acordo do trabalhador para efeitos de mobilidade interna, em qualquer das suas modalidades, quando se opere para unidade orgânica da mesma entidade autárquica.
+a) Para unidade orgânica da área metropolitana ou comunidade intermunicipal em que se integra a entidade autárquica de origem;
 
-3 - Quando a mobilidade interna se opere para categoria inferior da mesma carreira, ou para carreira de grau de complexidade funcional inferior ao da carreira em que o trabalhador se encontra integrado, ou ao da categoria de que é titular, o acordo do trabalhador nunca pode ser dispensado.
+b) Para unidade orgânica de entidade autárquica integrante da área metropolitana ou comunidade intermunicipal da entidade autárquica de origem;
 
-4 - Quando a mobilidade interna se opere para órgão ou serviço, designadamente temporário, que não possa constituir relações jurídicas de emprego público por tempo indeterminado, e se preveja que possa ter duração superior a um ano, o acordo do trabalhador que não se encontre colocado em situação de mobilidade especial nunca pode ser dispensado.
+c) Para unidade orgânica de entidade autárquica integrante da área metropolitana ou comunidade intermunicipal de origem.
+
+2 - O limite previsto no n.º 2 e o disposto nos n.os 3, 4 e 11, todos do artigo 61.º da Lei n.º 12-A/2008, de 27 de fevereiro, retificada pela Declaração de Retificação n.º 22-A/2008, de 24 de abril, e alterada pelas Leis n.os 64-A/2008, de 31 de dezembro, 3-B/2010, de 28 de abril, 34/2010, de 2 de setembro, 55-A/2010, de 31 de dezembro, e 64-B/2011, de 30 de dezembro, aplica-se no âmbito da mobilidade referida no número anterior.
+
+3 - (Revogado.)
+
+4 - (Revogado.)
 
 5 - A mobilidade interna de pessoal não docente da administração autárquica depende de audição prévia do respectivo director do agrupamento de escolas.
+
+> Alterado pelo/a Artigo 9.º do/a [Lei n.º 66/2012 - Diário da República n.º 252/2012, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-2012-189513), em vigor a partir de 2013-01-01

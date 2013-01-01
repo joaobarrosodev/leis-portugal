@@ -1,21 +1,13 @@
-###### Artigo 16.º — Procedimento em caso de racionalização de efectivos
+###### Artigo 16.º — Mobilidade especial
 
-1 - Com a entrada em vigor da deliberação que determina a racionalização de efectivos, o órgão responsável pela gestão do pessoal elabora:
+1 - O exercício das competências previstas para a entidade gestora da mobilidade compete a uma entidade gestora da mobilidade especial autárquica (EGMA), a constituir no âmbito de cada área metropolitana e comunidade intermunicipal.
 
-a) Lista de actividades e procedimentos que devem ser assegurados para a prossecução e o exercício das atribuições e competências, assim como para a realização de objectivos, em conformidade com as disponibilidades orçamentais existentes;
+2 - A constituição e o funcionamento da EGMA são determinados, nos termos dos estatutos da respetiva área metropolitana ou comunidade intermunicipal, por regulamento específico, o qual é submetido a parecer prévio do membro do Governo responsável pela área da Administração Pública.
 
-b) Lista dos postos de trabalho necessários para assegurar as actividades e os procedimentos referidos na alínea anterior, por subunidade orgânica, quando se justifique, identificando a carreira e as áreas funcional, habilitacional e geográfica, quando necessárias, com a respectiva fundamentação e em conformidade com as disponibilidades orçamentais existentes;
+3 - As competências atribuídas às secretarias-gerais são exercidas pela autarquia de origem do pessoal colocado em situação de mobilidade especial, ou pela EGMA no respetivo âmbito, de acordo com a opção tomada nos termos do número anterior.
 
-c) Mapa comparativo entre o número de efectivos existentes no serviço e o número de postos de trabalho referido na alínea anterior.
+4 - O âmbito de aplicação dos procedimentos previstos nos artigos 29.º, 33.º a 40.º e 47.º-A da Lei n.º 53/2006, de 7 de dezembro, alterada pelas Leis n.os 11/2008, de 20 de fevereiro, 64-A/2008, de 31 de dezembro, e 64-B/2011, de 30 de dezembro, é o da respetiva área metropolitana ou comunidade intermunicipal.
 
-2 - As listas e o mapa referidos no número anterior são apresentados ao órgão deliberativo para aprovação.
+5 - Após a constituição da entidade gestora, o procedimento concursal próprio previsto no artigo 33.º da Lei n.º 53/2006, de 7 de dezembro, alterada pelas Leis n.os 11/2008, de 20 de fevereiro, 64-A/2008, de 31 de dezembro, e 64-B/2011, de 30 de dezembro, opera, em primeiro lugar, para o pessoal colocado em mobilidade especial no âmbito da respetiva comunidade intermunicipal ou área metropolitana.
 
-3 - Quando o número de postos de trabalho seja inferior ao número de efectivos existentes no serviço, há lugar à colocação de pessoal em situação de mobilidade especial ou, nos termos da lei, sendo o caso, à aplicação das disposições adequadas de cessação da relação jurídica de emprego público.
-
-4 - Para efeitos do número anterior, inclui-se nos efectivos existentes no serviço, o pessoal que aí exerça funções em regime de comissão de serviço, cedência de interesse público e de mobilidade interna.
-
-5 - Para efeitos do n.º 3, não se inclui nos efectivos existentes no serviço:
-
-a) O pessoal que exerce funções noutro órgão, serviço ou entidade num dos regimes referidos no número anterior;
-
-b) O pessoal que se encontre em qualquer situação de licença, o qual se mantém nessa situação, aplicando-se-lhe o respectivo regime.
+> Alterado pelo/a Artigo 9.º do/a [Lei n.º 66/2012 - Diário da República n.º 252/2012, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-2012-189513), em vigor a partir de 2013-01-01

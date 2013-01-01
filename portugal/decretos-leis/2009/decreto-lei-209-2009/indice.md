@@ -28,17 +28,19 @@
 
 [Artigo 11.º — Cedência de interesse público](artigo-0011.md)
 
-[Artigo 12.º — Mobilidade interna - Acordos](artigo-0012.md)
+[Artigo 12.º — Regras de aplicação da mobilidade interna](artigo-0012.md)
 
 [Artigo 13.º — Prémios de desempenho](artigo-0013.md)
 
-### Capítulo III — Racionalização de efectivos
+### Capítulo III — Reorganização de serviços e mobilidade especial
+
+> Alterado pelo/a Artigo 10.º do/a [Lei n.º 66/2012 - Diário da República n.º 252/2012, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-2012-189513), em vigor a partir de 2013-01-01
 
 [Artigo 14.º — Âmbito](artigo-0014.md)
 
-[Artigo 15.º — Processo de racionalização de efectivos](artigo-0015.md)
+[Artigo 15.º — Competência](artigo-0015.md)
 
-[Artigo 16.º — Procedimento em caso de racionalização de efectivos](artigo-0016.md)
+[Artigo 16.º — Mobilidade especial](artigo-0016.md)
 
 [Artigo 17.º — Transição para as carreiras gerais](artigo-0017.md)
 
