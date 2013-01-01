@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-09-01 | leis-portugal (ato por identificar) |
+| 2013-01-01 | Lei n.º 66-B/2012 |

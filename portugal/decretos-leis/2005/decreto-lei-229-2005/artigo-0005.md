@@ -44,4 +44,6 @@ c) Com dispensa da componente lectiva.
 
 10 - Até 31 de Dezembro de 2014, a idade legal de aposentação voluntária do pessoal do Corpo da Guarda Prisional continua a ser de 60 anos.
 
+> Revogado pelo/a Artigo 81.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
+
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 77/2009 - Diário da República n.º 156/2009, Série I de 2009-08-13](https://diariodarepublica.pt/dr/detalhe/lei/77-2009-493501), em vigor a partir de 2009-09-01
