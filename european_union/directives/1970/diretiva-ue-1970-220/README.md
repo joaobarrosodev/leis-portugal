@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1970-04-06 | Directiva 70/220/CEE do Conselho, de 20 de Março de 1970 |
+| 2013-01-02 | leis-portugal (ato por identificar) |
