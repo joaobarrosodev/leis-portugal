@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2012-12-13 | Regulamento (UE) n. o 1190/2012 da Comissão, de 12 de dezembro de 2012 |
+| 2013-01-02 | leis-portugal (ato por identificar) |
