@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1980-12-31 | Directiva 80/1268/CEE do Conselho, de 16 de Dezembro de 1980 |
+| 2013-01-02 | leis-portugal (ato por identificar) |
