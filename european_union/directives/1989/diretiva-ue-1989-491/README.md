@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1989-08-15 | Directiva 89/491/CEE da Comissão, de 17 de Julho de 1989 |
+| 2013-01-02 | REGULAMENTO (CE) N. o 715/2007 |
