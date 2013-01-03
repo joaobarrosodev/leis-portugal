@@ -1,3 +1,5 @@
-###### Artigo 7.º — Estatuto
+###### Artigo 7.º — Estatutos
 
-O modo de funcionamento do IEM, IP-RAM, bem como as competências dos seus órgãos e serviços e a respectiva estrutura interna, constarão de estatuto a aprovar por portaria conjunta do secretário regional da tutela e dos secretários regionais que tenham a seu cargo as áreas das finanças e administração pública.
+A organização interna do IEM, IP-RAM é a prevista nos respetivos estatutos.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 3/2013/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2013-588853), publicado em 2013-01-02.

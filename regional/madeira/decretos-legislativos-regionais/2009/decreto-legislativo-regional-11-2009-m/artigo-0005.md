@@ -26,10 +26,16 @@ l) Credenciar as cooperativas, para os efeitos previstos na legislação coopera
 
 m) Colaborar com entidades do sector cooperativo, ou com ele relacionadas, na realização de acções de formação e informação, bem como promover e apoiar a realização de estudos sobre o sector cooperativo;
 
-n) Exercer as competências em matéria de licenciamento e actividade das empresas de trabalho temporário que lhe sejam atribuídas por decreto legislativo regional;
+n) Exercer as competências em matéria de licenciamento e atividades das empresas de trabalho temporário que lhe sejam atribuídas;
 
-o) Promover actividades de carácter cultural, recreativo e desportivo, visando o aproveitamento dos tempos livres dos trabalhadores, quer através da utilização das instalações especialmente destinadas a esse efeito, nomeadamente a Zona de Lazer do Montado do Pereiro e o Parque Desportivo dos Trabalhadores, quer através da concessão de apoios a organismos vocacionados para o desenvolvimento de actividades nesta área;
+o) (Revogada.)
 
-p) Assegurar o funcionamento das instalações referidas na alínea anterior, nomeadamente em termos de manutenção e gestão dos recursos humanos, definindo também as respectivas regras e condições de utilização pelos utentes;
+p) (Revogada.)
 
 q) Exercer todos os demais poderes e competências que lhe sejam conferidos por lei ou delegados pelo Secretário Regional da tutela.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 3/2013/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2013-588853), publicado em 2013-01-02.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 3/2013/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2013-588853), publicado em 2013-01-02.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 3/2013/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2013-588853), publicado em 2013-01-02.

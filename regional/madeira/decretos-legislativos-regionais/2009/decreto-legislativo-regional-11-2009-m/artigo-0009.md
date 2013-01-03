@@ -1,39 +1,57 @@
-###### Artigo 9.º — Competência do presidente
+###### Artigo 9.º — Competência e funcionamento do conselho diretivo
 
-1 - Compete ao presidente do IEM, IP-RAM, ou a quem o substituir:
+1 - Compete ao conselho diretivo, no âmbito da orientação e gestão do IEM, IP-RAM, o seguinte:
 
-a) Representar o Instituto;
+a) Dirigir a respetiva atividade;
 
-b) Dirigir, coordenar e assegurar a gestão dos serviços, bem como programar as respectivas acções e zelar pelo seu bom funcionamento, com vista à prossecução das suas atribuições;
+b) Elaborar os planos anuais e plurianuais de atividades e assegurar a respetiva execução;
 
-c) Elaborar o orçamento anual do IEM, IP-RAM, submetê-lo à aprovação da tutela e assegurar a respectiva execução;
+c) Acompanhar e avaliar sistematicamente a atividade desenvolvida, designadamente responsabilizando os diferentes serviço pela utilização dos meios postos à sua disposição e pelos resultados atingidos;
 
-d) Assegurar a elaboração da conta de gerência do IEM, IP-RAM e submetê-la à apreciação e aprovação das entidades competentes;
+d) Elaborar o relatório de atividades;
 
-e) Assegurar as condições necessárias ao exercício do controlo financeiro e orçamental pelas entidades legalmente competentes;
+e) Elaborar o balanço social nos termos da lei aplicável;
 
-f) Elaborar os planos de actividade, anuais e plurianuais, bem como os relatórios de actividades e o balanço social;
+f) Exercer os poderes de direção, gestão e disciplina do pessoal;
 
-g) Acompanhar e avaliar sistematicamente a actividade desenvolvida, designadamente responsabilizando os diferentes serviços pela utilização dos meios postos à disposição e pelos resultados atingidos;
+g) Praticar atos respeitantes ao pessoal previstos na lei e nos estatutos;
 
-h) Exercer os poderes de direcção, gestão e disciplina do pessoal;
+h) Aprovar os projetos dos regulamentos previstos nos estatutos e os que sejam necessários ao desempenho das atribuições do Instituto;
 
-i) Elaborar e aprovar os regulamentos internos necessários à organização e funcionamento dos serviços do IEM, IP-RAM;
+i) Praticar os demais atos de gestão decorrentes da aplicação dos estatutos e necessários ao bom funcionamento dos serviços;
 
-j) Autorizar despesas com o pessoal, com obras e aquisição de bens e serviços, nos termos da lei;
+j) Nomear os representantes do Instituto em organismos exteriores;
 
-l) Arrecadar e gerir as receitas e autorizar a realização das despesas necessárias ao funcionamento do IEM, IP-RAM;
+k) Exercer os poderes que lhe tenham sido delegados;
 
-m) Gerir o património do IEM, IP-RAM, tomando todas as medidas necessárias para o efeito, podendo aceitar donativos, heranças e legados;
+l) Elaborar pareceres, estudos e informações que lhe sejam solicitados pelo membro do Governo da tutela;
 
-n) Constituir mandatários para a prática de actos específicos, nomeadamente advogados, sempre que a lei o imponha;
+m) Constituir mandatários do Instituto em juízo e fora dele, incluindo o poder de substabelecer;
 
-o) Credenciar as cooperativas;
+n) Designar um secretário a quem caberá certificar atos e deliberações.
 
-p) Promover medidas de modernização administrativa;
+2 - Compete ao conselho diretivo, no domínio da gestão financeira e patrimonial:
 
-q) Exercer todos os demais poderes que lhe sejam conferidos por lei, bem como pelos Estatutos, e que não sejam atribuídos a outro órgão.
+a) Elaborar o orçamento anual e assegurar a respetiva execução;
 
-2 - O presidente pode delegar competências, com ou sem poderes de subdelegação, em qualquer dos vice-presidentes, ou em pessoal com funções de direcção no IEM, IP-RAM.
+b) Arrecadar e gerir as receitas e autorizar as despesas;
 
-3 - O presidente é substituído nas suas faltas e impedimentos pelo vice-presidente que, para o efeito, for por ele designado.
+c) Elaborar a conta de gerência;
+
+d) Gerir o património;
+
+e) Aceitar doações, heranças ou legados;
+
+f) Assegurar as condições necessárias ao exercício do controlo financeiro e orçamental pelas entidades legalmente competentes;
+
+g) Exercer os demais poderes previstos nos estatutos e que não estejam atribuídos a outro órgão.
+
+3 - O conselho diretivo pode delegar competências em qualquer dos seus membros.
+
+4 - O conselho diretivo reúne uma vez por semana e extraordinariamente sempre que o presidente o convoque, por sua iniciativa ou a solicitação da maioria dos seus membros.
+
+5 - Nas votações não há abstenções, mas podem ser proferidas declarações de voto.
+
+6 - A ata das reuniões deve ser aprovada e assinada por todos os membros presentes, mas os membros discordantes do teor da ata poderão nela exarar as respetivas declarações de voto.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 3/2013/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2013-588853), publicado em 2013-01-02.

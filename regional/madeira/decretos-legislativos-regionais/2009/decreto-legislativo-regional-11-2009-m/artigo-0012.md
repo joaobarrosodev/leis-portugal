@@ -10,6 +10,8 @@ c) Dar parecer sobre o relatório de gestão de exercício e contas de gerência
 
 d) Elaborar relatórios da sua acção fiscalizadora, incluindo um relatório anual global;
 
-e) Emitir parecer sobre qualquer assunto que lhe seja submetido pelo presidente;
+e) Emitir parecer sobre qualquer assunto que lhe seja submetido pelo presidente do conselho diretivo;
 
-f) Exercer as demais competências previstas na [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de Janeiro, alterada pelo [Decreto-Lei n.º 105/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2007-520191), de 3 de Abril.
+f) Exercer as demais competências previstas no Regime Jurídico dos Institutos Públicos.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 3/2013/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2013-588853), publicado em 2013-01-02.

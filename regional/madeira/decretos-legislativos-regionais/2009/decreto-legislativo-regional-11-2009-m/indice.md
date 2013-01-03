@@ -20,15 +20,15 @@
 
 [Artigo 6.º — Órgãos](artigo-0006.md)
 
-[Artigo 7.º — Estatuto](artigo-0007.md)
+[Artigo 7.º — Estatutos](artigo-0007.md)
 
-#### SECÇÃO I — Direcção
+#### SECÇÃO I — Conselho diretivo
 
-[Artigo 8.º — Nomeação](artigo-0008.md)
+[Artigo 8.º — Composição e designação](artigo-0008.md)
 
-[Artigo 9.º — Competência do presidente](artigo-0009.md)
+[Artigo 9.º — Competência e funcionamento do conselho diretivo](artigo-0009.md)
 
-[Artigo 10.º — Competência dos vice-presidentes](artigo-0010.md)
+[Artigo 10.º — Competência do presidente do conselho diretivo](artigo-0010.md)
 
 #### SECÇÃO II — Órgão de fiscalização
 

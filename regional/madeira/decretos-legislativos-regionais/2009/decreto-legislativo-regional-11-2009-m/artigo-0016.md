@@ -18,6 +18,8 @@ g) O produto da venda de bens e da prestação de serviços;
 
 h) Os rendimentos de bens próprios e os provenientes da sua actividade;
 
-i) As receitas provenientes da utilização das instalações de lazer e desporto que estão sob a sua tutela;
+i) (Revogada.)
 
 j) Quaisquer outras receitas não compreendidas nas alíneas anteriores que, por lei, acto ou contrato, lhe sejam atribuídas.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 3/2013/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2013-588853), publicado em 2013-01-02.
