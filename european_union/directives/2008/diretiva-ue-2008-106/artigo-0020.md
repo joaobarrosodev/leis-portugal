@@ -14,8 +14,6 @@ A Comissão deve remeter imediatamente o caso para o comité previsto no n.º 1 
 
 5. Sempre que existam indicações de que um determinado instituto de formação de marítimos não observa as prescrições da Convenção NFCSQ, a Comissão deve notificar o país em causa de que o reconhecimento dos certificados deste país será retirado no prazo de dois meses, a menos que sejam adoptadas medidas para assegurar o respeito de todas as prescrições da Convenção NFCSQ.
 
-6. A decisão de retirada do reconhecimento é tomada pelo procedimento de regulamentação a que se refere o n.º 2 do artigo 28.º, no prazo de dois meses a contar da data da comunicação do Estado-Membro.
-
-Os Estados-Membros em causa devem tomar as medidas necessárias à execução da decisão.
+6. A decisão de retirada do reconhecimento é tomada pela Comissão. Esses atos de execução são adotados pelo procedimento de exame a que se refere o artigo 28.º, n.º 2. Os Estados-Membros em causa devem tomar as medidas necessárias à execução da decisão.
 
 7. As autenticações de reconhecimento de certificados emitidos nos termos do n.º 6 do artigo 5.º antes da data de adopção da decisão de retirada do reconhecimento de um país terceiro mantêm-se válidas. Os marítimos titulares dessas autenticações não podem, todavia, requerer uma autenticação que lhes reconheça uma qualificação mais elevada, a não ser que esta revalorização se baseie exclusivamente numa experiência adicional de serviço no mar.

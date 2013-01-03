@@ -1,6 +1,6 @@
 ###### Artigo 8.º — Prevenção da fraude e de outras práticas ilegais
 
-1. Os Estados-Membros devem adoptar e aplicar as medidas adequadas para prevenir actos fraudulentos ou outras práticas ilegais no que se refere ao processo de certificação ou aos certificados emitidos e autenticados pelas respectivas autoridades competentes, e prever sanções que sejam efectivas, proporcionadas e dissuasivas.
+1. Os Estados-Membros devem tomar e fazer cumprir medidas adequadas para prevenir atos fraudulentos ou outras práticas ilegais que envolvam os certificados e as autenticações emitidos, e prever sanções efetivas, proporcionadas e dissuasivas.
 
 2. Os Estados-Membros devem designar as autoridades nacionais competentes para detectar e lutar contra a fraude e outras práticas ilegais e trocar informações em matéria de certificação dos marítimos com as autoridades competentes de outros Estados-Membros e países terceiros.
 

@@ -36,9 +36,9 @@ Para efeitos da presente directiva, entende-se por:
 
 17. «Navio de transporte de gás liquefeito», um navio construído ou adaptado e utilizado para o transporte a granel de qualquer dos gases liquefeitos ou outros produtos enumerados no capítulo 19 do Código Internacional para a Construção e Equipamento de Navios que Transportam Gases Liquefeitos a Granel, na versão actualizada.
 
-18. «Regulamento de Radiocomunicações», os regulamentos de radiocomunicações revistos, aprovados pela Conferência Administrativa Mundial das Radiocomunicações para os Serviços Móveis, na versão actualizada.
+18. «Regulamentos de radiocomunicações», os regulamentos de radiocomunicações anexos, ou considerados anexos, à Convenção Internacional de Telecomunicações, na sua versão alterada.
 
-19. «Navio de passageiros», um navio de mar que transporte mais de 12 passageiros.
+19. «Navio de passageiros», um navio na aceção da Convenção Internacional para a Salvaguarda da Vida Humana no Mar, de 1974 (SOLAS 74), na sua versão alterada.
 
 20. «Navio de pesca», uma embarcação utilizada na captura de peixe ou outros recursos vivos do mar.
 
@@ -48,18 +48,38 @@ Para efeitos da presente directiva, entende-se por:
 
 23. «Navio ro-ro de passageiros», um navio de passageiros com espaços para carga rolada ou espaços de categoria especial, conforme definido na Convenção SOLAS 74, na versão actualizada.
 
-24. «Código NFCSQ», o Código sobre Normas de Formação, de Certificação e de Serviço de Quartos para os Marítimos, aprovado pela Resolução n.º 2 de 1995 da Conferência das Partes na NFCSQ, na versão actualizada.
+24. «Código STCW», o Código sobre Normas de Formação, de Certificação e de Serviço de Quartos para os Marítimos (STCW), adotado pela Resolução n.º 2 da Conferência de 1995, na sua versão atualizada.
 
 25. «Função», um conjunto de tarefas, obrigações e responsabilidades, tal como especificadas no Código NFCSQ, necessárias para a operação do navio, para a segurança da vida humana no mar e para a protecção do meio marinho.
 
 26. «Companhia», o proprietário do navio ou outra organização ou pessoa, como o armador ou o afretador em casco nu, que tenha assumido perante o proprietário a responsabilidade pela exploração do navio e que, ao fazê-lo, aceita todas as obrigações e responsabilidades que a presente directiva impõe à companhia.
 
-27. «Certificado adequado», um certificado emitido e autenticado nos termos da presente directiva que habilita o seu legítimo titular a ocupar o posto especificado e a exercer as funções correspondentes, ao nível de responsabilidade especificado, num navio do tipo e arqueação e com a potência e os meios de propulsão considerados, durante a viagem particular em causa.
-
-28. «Período de embarque», o serviço prestado a bordo de um navio, relevante para a obtenção de um certificado ou outra qualificação.
+28. «Serviço de mar», o serviço prestado a bordo de um navio, relevante para a emissão ou revalidação de um certificado de competência, de um certificado de qualificação ou de outras qualificações.
 
 29. «Aprovado», aprovado por um Estado-Membro nos termos da presente directiva.
 
 30. «País terceiro», um país que não é um Estado-Membro.
 
 31. «Mês», um mês civil ou um período de 30 dias formado por períodos de menos de um mês.
+
+32. «Operador de rádio no GMDSS», uma pessoa qualificada nos termos do capítulo IV do Anexo I.
+
+33. «Código ISPS», o Código Internacional de Proteção dos Navios e das Instalações Portuárias adotado em 12 de dezembro de 2002 pela Resolução n.º 2 da Conferência dos Governos Contratantes na SOLAS 74, na sua versão atualizada.
+
+34. «Oficial de proteção do navio», a pessoa a bordo de um navio que responde perante o comandante, designada pela companhia como responsável pela proteção do navio, nomeadamente pela aplicação e manutenção do plano de proteção do navio e pela ligação com o oficial de proteção da companhia e com os oficiais de proteção das instalações portuárias.
+
+35. «Funções de proteção», todas as funções ligadas à proteção a bordo de navios, tal como definidas pelo capítulo XI/2 da SOLAS 74, na sua versão alterada, e pelo Código ISPS.
+
+36. «Certificado de competência», um certificado emitido e autenticado a comandantes, oficiais e operadores de rádio no GMDSS nos termos do disposto nos capítulos II, III, IV ou VII do Anexo I, que habilita o seu legítimo titular a ocupar o posto especificado e a exercer as funções correspondentes ao nível de responsabilidade especificado.
+
+37. «Certificado de qualificação», um certificado, que não seja um certificado de competência emitido a um marítimo, que atesta o cumprimento dos requisitos aplicáveis da presente diretiva relativos à formação, às competências ou ao serviço de mar.
+
+38. «Prova documental», documentação, com exceção de certificados de competência e de certificados de qualificação, utilizada para comprovar o cumprimento dos requisitos aplicáveis da presente diretiva.
+
+39. «Oficial eletrotécnico», um oficial qualificado nos termos do disposto no capítulo III do Anexo I.
+
+40. «Marítimo qualificado do convés», um marítimo da mestrança e marinhagem qualificado nos termos do disposto no capítulo II do Anexo I.
+
+41. «Marítimo qualificado da máquina», um marítimo da mestrança e marinhagem qualificado nos termos do disposto no capítulo III do Anexo I.
+
+42. «Marítimo eletrotécnico», um marítimo da mestrança e marinhagem qualificado nos termos do capítulo III do Anexo I.

@@ -1,23 +1,21 @@
-###### Artigo 11.º — Normas médicas — Emissão e registo de certificados
+###### Artigo 11.º — Normas médicas
 
-1. Os Estados-Membros estabelecem normas de aptidão física para os marítimos, particularmente no que diz respeito à acuidade visual e auditiva.
+1. Os Estados-Membros devem estabelecer normas de aptidão médica para os marítimos e procedimentos para a emissão de certificados médicos nos termos do presente artigo e da secção A-I/9 do Código STCW, tendo em conta, nos casos adequados, a secção B-I/9 do Código STCW.
 
-2. Os Estados-Membros garantem que só sejam emitidos certificados para os candidatos que preencham os requisitos do presente artigo.
+2. Os Estados-Membros devem garantir que as pessoas responsáveis pela avaliação da aptidão médica dos marítimos sejam profissionais médicos por si reconhecidos para efeitos dos exames médicos dos marítimos, nos termos da secção A-I/9 do Código STCW.
 
-3. Os candidatos à obtenção de certificados devem fornecer prova satisfatória:
+3. Os marítimos titulares de um certificado de competência ou de um certificado de qualificação emitido ao abrigo do disposto na Convenção STCW que estejam a prestar serviço no mar devem ser também titulares de um certificado médico válido emitido nos termos do presente artigo e da secção A-I/9 do Código STCW.
 
-a) Da sua identidade;
+4. Os candidatos à obtenção de um certificado médico devem:
 
-b) De que a sua idade não é inferior à especificada nas regras do anexo I pertinentes para a obtenção do certificado pedido;
+a) Ter pelo menos 16 anos de idade;
 
-c) De que satisfazem as normas de aptidão física, particularmente no que se refere à acuidade visual e auditiva, estabelecidas pelo Estado-Membro e de que são detentores de um atestado válido que comprove essa aptidão, passado por um médico devidamente qualificado e reconhecido pela autoridade competente do Estado-Membro;
+b) Fornecer prova satisfatória da sua identidade; e
 
-d) De que completaram o período de embarque e qualquer outra formação obrigatória exigidos pelas regras do anexo I para a obtenção do certificado pedido; e
+c) Satisfazer as normas aplicáveis de aptidão médica estabelecidas pelo Estado-Membro em causa.
 
-e) De que satisfazem as normas de competência prescritas pelas regras do anexo I para os postos, funções e níveis a especificar na autenticação do certificado.
+5. Os atestados médicos mantêm-se válidos por um prazo máximo de dois anos, a não ser que o interessado tenha menos de 18 anos, sendo, nesse caso, o prazo máximo de validade de um ano.
 
-4. Os Estados-Membros comprometem-se a:
+6. Se o prazo de validade do certificado médico caducar durante uma viagem, aplica-se a regra I/9 do Anexo da Convenção STCW.
 
-a) Conservar um registo ou registos de todos os certificados e autenticações para comandantes e oficiais e, nos casos adequados, para marítimos da mestrança e marinhagem emitidos, caducados ou revalidados, suspensos, anulados e declarados perdidos ou destruídos, bem como das dispensas concedidas;
-
-b) Disponibilizar as informações sobre a situação desses certificados, autenticações e dispensas aos outros Estados-Membros ou outras Partes na Convenção NFCSQ e às companhias que solicitem a verificação da autenticidade e validade de certificados que lhes sejam apresentados por marítimos para efeitos do seu reconhecimento ou da obtenção de emprego a bordo de um navio.
+7. Em casos de urgência, os Estados-Membros podem autorizar o marítimo a trabalhar sem certificado médico válido. Nesses casos, aplica-se a regra I/9 do Anexo da Convenção STCW.

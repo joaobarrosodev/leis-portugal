@@ -1,10 +1,10 @@
 ###### Artigo 9.º — Sanções e medidas disciplinares
 
-1. Os Estados-Membros estabelecem mecanismos e procedimentos para a investigação imparcial dos casos notificados de incompetência, acção ou omissão susceptíveis de pôr directamente em perigo a segurança de vidas humanas ou de bens no mar ou o meio marinho, imputados a titulares de certificados ou autenticações por si emitidos e relacionados com o desempenho de funções associadas a esses certificados, bem como para a retirada, suspensão ou anulação, por esse motivo, dos referidos certificados e para prevenir a fraude.
+1. Os Estados-Membros devem estabelecer mecanismos e procedimentos para a investigação imparcial dos casos notificados de incompetência, ação, omissão ou ato que ponha em causa a proteção, suscetíveis de pôr diretamente em perigo a segurança de vidas humanas ou de bens no mar ou o meio marinho, imputados a titulares de certificados de competência e de certificados de qualificação ou de autenticações por si emitidos, relacionados com o desempenho de funções associadas a esses certificados de competência e certificados de qualificação, bem como para a retirada, suspensão e anulação, por esse motivo e para prevenir a fraude, dos referidos certificados de competência e certificados de qualificação.
 
-2. Os Estados-Membros determinam, no que respeita aos navios autorizados a arvorar os respectivos pavilhões e aos marítimos por si certificados, as sanções ou medidas disciplinares a aplicar em caso de inobservância das disposições da legislação nacional de aplicação da presente directiva.
+2. Os Estados-Membros devem tomar e fazer cumprir medidas adequadas para prevenir atos fraudulentos ou outras práticas ilegais que envolvam os certificados de competência, os certificados de qualificação e as autenticações por si emitidos.
 
-3. As referidas sanções ou medidas disciplinares devem ser determinadas e aplicadas em especial nos casos em que:
+3. [**►M1**](http://publications.europa.eu/resource/celex/32012L0035) As sanções ou medidas disciplinares devem ser determinadas e aplicadas nos casos em que:**◄**
 
 a) Uma companhia ou um comandante tenham recrutado uma pessoa não titular de um certificado exigido pela presente directiva;
 

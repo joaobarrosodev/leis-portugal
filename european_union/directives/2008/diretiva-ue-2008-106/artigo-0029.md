@@ -1,7 +1,3 @@
-###### Artigo 29.º — Disposições transitórias
+###### Artigo 29.º — Sanções
 
-Um Estado-Membro que, nos termos do artigo 12.º, emita de novo ou prorrogue certificados por si inicialmente emitidos ao abrigo das disposições aplicáveis antes de 1 de Fevereiro de 1997, pode, se o considerar oportuno, substituir os limites de arqueação que figuram nos certificados originais do modo seguinte:
-
-a) Os termos «200 toneladas de arqueação bruta» podem ser substituídos pelos termos «arqueação bruta 500»;
-
-b) Os termos «1 600 toneladas de arqueação bruta» podem ser substituídos pelos termos «arqueação bruta 3 000».
+Os Estados-Membros estabelecem o regime de sanções a aplicar às infrações às disposições nacionais adotadas nos termos dos artigos 3.º, 5.º, 7.º, 9.º a 15.º, 17.º, 18.º, 19.º, 22.º, 23.º e 24.º e do Anexo I, e tomam todas as medidas necessárias para garantir a sua aplicação. As sanções previstas devem ser efetivas, proporcionadas e dissuasivas.
