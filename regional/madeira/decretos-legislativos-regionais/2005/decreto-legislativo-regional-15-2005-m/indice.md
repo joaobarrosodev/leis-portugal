@@ -51,3 +51,13 @@
 [Artigo 16.º — Norma revogatória](artigo-0016.md)
 
 [Artigo 17.º — Entrada em vigor](artigo-0017.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo I — REDE REGIONAL PRINCIPAL](anexo-i/anexo.md)
+
+[Anexo II — REDE REGIONAL COMPLEMENTAR](anexo-ii/anexo.md)
+
+[Anexo III — CLASSIFICAÇÃO FUNCIONAL](anexo-iii/anexo.md)
+
+[Anexo IV — CLASSIFICAÇÃO FUNCIONAL](anexo-iv/anexo.md)
