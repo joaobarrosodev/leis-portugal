@@ -6,7 +6,7 @@ a) O nome e o endereço do agrupamento requerente e das autoridades ou, quando e
 
 b) O caderno de especificações previsto no artigo 7.º;
 
-c) Um documento único que inclua: i) os elementos principais do caderno de especificações do produto: a denominação, a descrição do produto, incluindo, se necessário, as regras específicas aplicáveis ao seu acondicionamento e rotulagem, e a descrição sucinta da delimitação da área geográfica, ii) a descrição da relação do produto com o meio geográfico ou com a origem geográfica referidos no artigo 5.º, n.º 1 ou n.º 2, conforme o caso, incluindo, se for caso disso, os elementos específicos da descrição do produto ou do método de produção que justificam essa relação.
+c) Um documento único que inclua:
 
 i) os elementos principais do caderno de especificações do produto: a denominação, a descrição do produto, incluindo, se necessário, as regras específicas aplicáveis ao seu acondicionamento e rotulagem, e a descrição sucinta da delimitação da área geográfica,
 

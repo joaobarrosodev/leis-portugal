@@ -1,6 +1,6 @@
 ###### Artigo 26.º — Procedimento simplificado
 
-1. A pedido de um agrupamento, um Estado-Membro pode apresentar à Comissão, até 4 de dezembro de 2015, denominações de especialidades tradicionais garantidas que se encontrem registadas nos termos do artigo 13.º, n.º 1, do Regulamento (CE) n.º 509/2006 e que satisfaçam o disposto no presente regulamento.
+1. [**►C1**](http://publications.europa.eu/resource/celex/32012R1151R%2802%29) A pedido de um agrupamento, um Estado-Membro pode apresentar à Comissão, até 4 de janeiro de 2016,**◄** denominações de especialidades tradicionais garantidas que se encontrem registadas nos termos do artigo 13.º, n.º 1, do Regulamento (CE) n.º 509/2006 e que satisfaçam o disposto no presente regulamento.
 
 Antes de apresentar uma denominação, o Estado-Membro lança o procedimento de oposição definido no artigo 49.º, n.^os^ 3 e 4.
 

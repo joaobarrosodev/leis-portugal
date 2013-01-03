@@ -12,7 +12,7 @@ d) As provas de que o produto é originário da área geográfica delimitada ref
 
 e) A descrição do método de obtenção do produto e, se for caso disso, dos métodos locais, autênticos e constantes, bem como informações relativas ao acondicionamento, se o agrupamento requerente considerar e justificar, apresentando motivos suficientes especificamente relacionados com o produto, que o acondicionamento deve ser realizado na área geográfica delimitada a fim de salvaguardar a qualidade, garantir a origem ou assegurar o controlo, tendo em conta o direito da União, em especial no domínio da livre circulação de mercadorias e da livre prestação de serviços;
 
-f) Os elementos que estabelecem: i) a relação entre a qualidade ou as características do produto e o meio geográfico a que se refere o artigo 5.º, n.º 1, ou ii) se for o caso, a relação entre determinada qualidade, a reputação ou outra característica do produto e a origem geográfica a que se refere o artigo 5.º, n.º 2;
+f) Os elementos que estabelecem:
 
 i) a relação entre a qualidade ou as características do produto e o meio geográfico a que se refere o artigo 5.º, n.º 1, ou
 
