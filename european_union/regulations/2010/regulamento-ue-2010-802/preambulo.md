@@ -8,9 +8,7 @@ A COMISSÃO EUROPEIA,
 
 Tendo em conta o Tratado sobre o Funcionamento da União Europeia,
 
-Tendo em conta a Directiva 2009/16/CE do Parlamento Europeu e do Conselho, de 23 de Abril de 2009, relativa à inspecção de navios pelo Estado do porto [([^1])](http://publications.europa.eu/resource/cellar/b1784c93-e92d-43b2-8766-b2d21b2838fc.0008.02/DOC_1#ntr1-L_2010241PT.01000401-E0001), nomeadamente o artigo 10.º, n.º 3, e o artigo 27.º,
-
-Considerando o seguinte:
+Tendo em conta a Directiva 2009/16/CE do Parlamento Europeu e do Conselho, de 23 de Abril de 2009, relativa à inspecção de navios pelo Estado do porto ([^1^](http://publications.europa.eu/resource/cellar/6e975811-0fe5-4645-86fc-465ffcb4464e.0019.03/DOC_1#E0001)), nomeadamente o artigo 10.º, n.º 3, e o artigo 27.º,
 
 (1) O desempenho da companhia é um dos parâmetros genéricos que determinam o perfil de risco de um navio.
 
@@ -20,7 +18,7 @@ Considerando o seguinte:
 
 (4) No que respeita à metodologia de avaliação do desempenho das companhias, é necessário tomar como base a experiência adquirida através da aplicação do Memorando de Paris.
 
-(5) A Comissão deve recorrer à Agência Europeia da Segurança Marítima, estabelecida pelo Regulamento (CE) n.º 1406/2002 do Parlamento Europeu e do Conselho [([^2])](http://publications.europa.eu/resource/cellar/b1784c93-e92d-43b2-8766-b2d21b2838fc.0008.02/DOC_1#ntr2-L_2010241PT.01000401-E0002), para a publicação num sítio *web* público da lista de companhias com desempenho baixo ou muito baixo.
+(5) A Comissão deve recorrer à Agência Europeia da Segurança Marítima, estabelecida pelo Regulamento (CE) n.º 1406/2002 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/6e975811-0fe5-4645-86fc-465ffcb4464e.0019.03/DOC_1#E0002)), para a publicação num sítio *web* público da lista de companhias com desempenho baixo ou muito baixo.
 
 (6) As medidas previstas no presente regulamento estão em conformidade com o parecer do Comité para a Segurança Marítima e a Prevenção da Poluição por Navios,
 

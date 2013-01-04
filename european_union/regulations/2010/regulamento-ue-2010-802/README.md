@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2010-09-14 | Regulamento (UE) n. ° 802/2010 da Comissão, de 13 de Setembro de 2010 |
+| 2013-01-04 | REGULAMENTO DE EXECUÇÃO (UE) N. o 1205/2012 |
