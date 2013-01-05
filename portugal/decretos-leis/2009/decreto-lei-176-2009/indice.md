@@ -22,6 +22,16 @@
 
 [Artigo 7.º — Áreas de exercício profissional](artigo-0007.md)
 
+[Artigo 7.º-A — Área hospitalar](artigo-0007-a.md)
+
+[Artigo 7.º-B — Área de medicina geral e familiar](artigo-0007-b.md)
+
+[Artigo 7.º-C — Área de saúde pública](artigo-0007-c.md)
+
+[Artigo 7.º-D — Área de medicina legal](artigo-0007-d.md)
+
+[Artigo 7.º-E — Área de medicina do trabalho](artigo-0007-e.md)
+
 [Artigo 8.º — Categorias](artigo-0008.md)
 
 [Artigo 9.º — Perfil profissional](artigo-0009.md)
@@ -38,9 +48,13 @@
 
 [Artigo 15.º — Recrutamento](artigo-0015.md)
 
+[Artigo 15.º-A — Tempo de trabalho](artigo-0015-a.md)
+
 [Artigo 16.º — Posições remuneratórias e remunerações](artigo-0016.md)
 
 [Artigo 17.º — Reconhecimento de graus e categorias](artigo-0017.md)
+
+[Artigo 17.º-A — Direção e chefia](artigo-0017-a.md)
 
 [Artigo 18.º — Alteração ao Decreto-Lei n.º 185/2002, de 20 de Agosto](artigo-0018.md)
 
@@ -49,3 +63,5 @@
 [Artigo 20.º — Alteração ao Decreto-Lei n.º 50-B/2007, de 28 de Fevereiro](artigo-0020.md)
 
 [Artigo 21.º — Alteração ao Decreto-Lei n.º 183/2008, de 4 de Setembro](artigo-0021.md)
+
+[Assinatura](assinatura.md)
