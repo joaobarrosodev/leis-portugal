@@ -22,6 +22,16 @@
 
 [Artigo 7.º — Áreas de exercício profissional](artigo-0007.md)
 
+[Artigo 7.º-A — Área hospitalar](artigo-0007-a.md)
+
+[Artigo 7.º-B — Área de medicina geral e familiar](artigo-0007-b.md)
+
+[Artigo 7.º-C — Área de saúde pública](artigo-0007-c.md)
+
+[Artigo 7.º-D — Área de medicina legal](artigo-0007-d.md)
+
+[Artigo 7.º-E — Área de medicina do trabalho](artigo-0007-e.md)
+
 [Artigo 8.º — Categorias](artigo-0008.md)
 
 [Artigo 9.º — Perfil profissional](artigo-0009.md)
@@ -46,7 +56,7 @@
 
 [Artigo 19.º — Reconhecimento de graus e categorias](artigo-0019.md)
 
-[Artigo 20.º — Duração do tempo de trabalho](artigo-0020.md)
+[Artigo 20.º — Tempo de trabalho](artigo-0020.md)
 
 [Artigo 21.º — Saúde pública](artigo-0021.md)
 
@@ -83,5 +93,7 @@
 [Artigo 35.º — Disposição final](artigo-0035.md)
 
 [Artigo 36.º — Norma revogatória](artigo-0036.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I](anexo-i/anexo.md)
