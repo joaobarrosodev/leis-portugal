@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-10-30 | Regulamento (CE) n. o 987/2009 do Parlamento Europeu e do Conselho, de 16 de Setembro de 2009 |
 | 2011-01-11 | REGULAMENTO (UE) N. o 1244/2010 |
 | 2012-06-28 | REGULAMENTO (UE) N. o 465/2012 |
+| 2013-01-08 | REGULAMENTO (UE) N. o 1224/2012 |
