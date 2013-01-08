@@ -1,3 +1,3 @@
 #### SUÉCIA
 
-Pensão com base nos rendimentos e pensão ao abrigo de regime de capitalização (Lei 1998:674).
+Pensões ligadas ao rendimento e pensões por capitalização [capítulos 62 e 64 do Código da Segurança Social (2010:110)].
