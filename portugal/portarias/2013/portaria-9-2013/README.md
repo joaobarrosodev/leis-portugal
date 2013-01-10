@@ -1,0 +1,16 @@
+# Portaria n.º 9/2013
+
+Regulamenta vários aspetos do Procedimento Especial de Despejo
+
+- Identificador: `pt:dre:588807:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2013-55042775)
+- Registo no leis-portugal: `data/portugal/portarias/2013/portaria-9-2013.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2013-01-10 | Portaria n.º 9/2013 |
