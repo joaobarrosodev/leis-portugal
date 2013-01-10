@@ -1,0 +1,3 @@
+###### Artigo 31.º — Seguro de responsabilidade profissional
+
+Sem prejuízo do disposto no artigo 38.º, os estatutos das associações públicas profissionais podem fazer depender o exercício da profissão da subscrição de um seguro obrigatório de responsabilidade civil profissional ou da prestação de garantia ou instrumento equivalente, os quais devem ser adequados à natureza e à dimensão do risco, e apenas na medida em que o serviço profissional apresente risco direto e específico para a saúde ou segurança do destinatário do serviço ou terceiro ou para a segurança financeira do destinatário do serviço.
