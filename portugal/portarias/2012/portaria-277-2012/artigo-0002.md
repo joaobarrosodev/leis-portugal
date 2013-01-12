@@ -6,7 +6,7 @@
 
 a) De segunda-feira a sexta-feira, das 10 às 13 horas e das 15 às 19 horas;
 
-b) Ao sábado, das 10 às 13 horas.
+b) [Revogada].
 
 3 - O período de funcionamento semanal das farmácias de oficina em turno de regime de disponibilidade tem o limite mínimo de 40 horas, distribuído pelos períodos diurnos de todos os dias da semana, exceto o domingo.
 
@@ -14,4 +14,6 @@ b) Ao sábado, das 10 às 13 horas.
 
 a) De segunda-feira a sexta-feira, das 10 às 12 horas e 30 minutos e das 15 às 18 horas e 30 minutos;
 
-b) Ao sábado, das 10 às 12 horas e 30 minutos.
+b) [Revogada].
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 14/2013 - Diário da República n.º 8/2013, Série I de 2013-01-11](https://diariodarepublica.pt/dr/detalhe/portaria/14-2013-588815), em vigor a partir de 2013-01-12
