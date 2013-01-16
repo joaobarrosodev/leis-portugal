@@ -2,7 +2,7 @@
 
 [preambulo](preambulo.md)
 
-[Artigo 1.º — Objecto e âmbito de aplicação](artigo-0001.md)
+[Artigo 1.º — Objeto e âmbito de aplicação](artigo-0001.md)
 
 [Artigo 2.º — Definições](artigo-0002.md)
 
