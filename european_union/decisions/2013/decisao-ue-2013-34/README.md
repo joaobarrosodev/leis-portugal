@@ -1,0 +1,16 @@
+# Decisão 2013/34/PESC do Conselho, de 17 de janeiro de 2013
+
+Decisão 2013/34/PESC do Conselho, de 17 de janeiro de 2013 , relativa a uma missão militar da União Europeia que
+
+- Identificador: `eu:celex:32013D0034:por`
+- Texto consolidado: [EUR-Lex](https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A02013D0034-20221017)
+- Registo no leis-portugal: `data/european_union/decisions/2013/decisao-ue-2013-34.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Jornal Oficial da União Europeia.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2013-01-18 | Decisão 2013/34/PESC do Conselho, de 17 de janeiro de 2013 |
