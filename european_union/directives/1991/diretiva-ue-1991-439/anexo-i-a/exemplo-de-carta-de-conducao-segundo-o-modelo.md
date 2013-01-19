@@ -1,5 +1,0 @@
-### EXEMPLO DE CARTA DE CONDUÇAO SEGUNDO O MODELO
-
-Página 1
-
-Página 2
