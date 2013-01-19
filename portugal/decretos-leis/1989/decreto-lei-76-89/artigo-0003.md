@@ -17,3 +17,5 @@ d) Os seus administradores ou gerentes devem ter comprovada idoneidade comercial
 a) Proibição legal de exercício do comércio;
 
 b) Inibição do exercício do comércio por ter sido declarada a falência ou insolvência, enquanto não for levantada a inibição e decretada a reabilitação do falido.
+
+> Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 264/2012 - Diário da República n.º 246/2012, Série I de 2012-12-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/264-2012-190190), em vigor a partir de 2013-01-19
