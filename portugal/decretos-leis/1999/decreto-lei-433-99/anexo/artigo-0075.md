@@ -2,11 +2,13 @@
 
 1 - Salvo quando a lei estabeleça em sentido diferente, a entidade competente para a decisão da reclamação graciosa é, sem prejuízo do disposto nos n.os 4 e 6 do artigo 73.º, o dirigente do órgão periférico regional da área do domicílio ou sede do contribuinte, da situação dos bens ou da liquidação ou, não havendo órgão periférico regional, o dirigente máximo do serviço.
 
-2 - O director de serviços da área operativa dos serviços centrais de inspecção tributária é competente para a decisão sobre a reclamação de actos praticados em consequência de procedimentos inspectivos realizados pelos respectivos serviços.
+2 - (Revogado).
 
 3 - O dirigente do órgão periférico regional da área do órgão de execução fiscal é competente para a decisão sobre a reclamação apresentada no âmbito da responsabilidade subsidiária efetivada em sede de execução fiscal.
 
 4 - A competência referida nos números anteriores pode ser delegada pelo dirigente máximo do serviço, director de serviços ou dirigente do órgão periférico regional em funcionários qualificados ou nos dirigentes dos órgãos periféricos locais, cabendo neste último caso ao imediato inferior hierárquico destes a proposta de decisão.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 6/2013 - Diário da República n.º 12/2013, Série I de 2013-01-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-2013-256471), em vigor a partir de 2013-01-01, produz efeitos a partir de 2012-01-01
 
 > Alterado pelo/a Artigo 222.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 
