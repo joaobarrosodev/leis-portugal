@@ -14,6 +14,10 @@ b) Cumprir com a legislação aplicável, nomeadamente em matéria de publicidad
 
 c) Utilizar equipamentos devidamente aprovados pela entidade competente;
 
-d) Facultar ao ICP a verificação dos equipamentos, bem como disponibilizar informação destinada a fins estatísticos, facultando o acesso às respectivas instalações e documentação.
+d) Facultar ao ICP-ANACOM a verificação dos equipamentos, permitindo o acesso às respetivas instalações, bem como à documentação que lhe for solicitada;
+
+e) Disponibilizar informação destinada a fins estatísticos nos termos, prazo e periodicidade exigidos pelo ICP-ANACOM.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 8/2013 - Diário da República n.º 13/2013, Série I de 2013-01-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2013-257037), em vigor a partir de 2013-01-23
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 63/2009 - Diário da República n.º 48/2009, Série I de 2009-03-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2009-604820), em vigor a partir de 2009-04-09

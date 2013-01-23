@@ -6,6 +6,8 @@
 
 3 - Os prestadores de serviços de audiotexto, devem cumprir com o disposto no n.º 2 do artigo 9.º no prazo máximo de 45 dias contado a partir da data da entrada em vigor do presente diploma.
 
-4 - Relativamente aos contratos que tenham sido celebrados antes da entrada em vigor do presente diploma, os prestadores de serviços de suporte, para efeitos do cumprimento do disposto nos n.os 1 e 2 do artigo 10.º, deverão, no prazo máximo de 90 dias a contar desta data, barrar gratuitamente o acesso aos serviços de audiotexto, com excepção dos serviços de televoto, mais devendo remeter aos respectivos clientes os instrumentos necessários para que possam solicitar, querendo, o acesso genérico selectivo a estes serviços.
+4 - (Revogado).
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 8/2013 - Diário da República n.º 13/2013, Série I de 2013-01-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2013-257037), em vigor a partir de 2013-01-23
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 95/2001 - Diário da República n.º 192/2001, Série I-A de 2001-08-20](https://diariodarepublica.pt/dr/detalhe/lei/95-2001-516041), em vigor a partir de 2001-08-25

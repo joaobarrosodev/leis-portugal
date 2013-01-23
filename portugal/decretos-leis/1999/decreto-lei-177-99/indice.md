@@ -10,7 +10,7 @@
 
 [Artigo 4.º — Registo](artigo-0004.md)
 
-[Artigo 5.º — Início da prestação](artigo-0005.md)
+[Artigo 5.º — Início da prestação e informação ao consumidor](artigo-0005.md)
 
 [Artigo 6.º — Direitos e obrigações dos prestadores](artigo-0006.md)
 
@@ -33,6 +33,10 @@
 [Artigo 14.º — Contra-ordenação e coimas](artigo-0014.md)
 
 [Artigo 15.º — Processamento e aplicação de coimas](artigo-0015.md)
+
+[Artigo 15.º-A — Balcão único](artigo-0015-a.md)
+
+[Artigo 15.º-B — Cooperação administrativa](artigo-0015-b.md)
 
 [Artigo 16.º — Direito transitório](artigo-0016.md)
 

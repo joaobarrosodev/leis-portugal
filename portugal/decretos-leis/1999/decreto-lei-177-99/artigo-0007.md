@@ -18,4 +18,8 @@ f) As regras aplicáveis em caso de não pagamento pelos seus clientes das impor
 
 3 - A prestação do serviço de suporte não pode ser suspensa em consequência da falta de pagamento dos serviços regulados no presente decreto-lei.
 
+4 - O disposto no presente artigo é apenas aplicável a contratos regidos pela lei portuguesa.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 8/2013 - Diário da República n.º 13/2013, Série I de 2013-01-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2013-257037), em vigor a partir de 2013-01-23
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 63/2009 - Diário da República n.º 48/2009, Série I de 2009-03-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2009-604820), em vigor a partir de 2009-04-09
