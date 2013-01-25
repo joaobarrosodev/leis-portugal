@@ -40,16 +40,18 @@
 
 [ANEXO II](anexo-ii/anexo.md)
 
-[ANEXO II-A](anexo-ii-a/anexo.md)
-
 ## ANEXO III
 
 [Requisitos mínimos do cartaz alusivo ao regime europeu de distribuição de fruta nas escolas](anexo-iii/requisitos-minimos-do-cartaz-alusivo-ao-regime-europeu-de-di.md)
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/9b929dd4-97bf-4a4b-a65b-2c939d6e7419.0018.03/DOC_1#src.E0001)) JO L 299 de 16.11.2007, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/168247ea-e652-4346-aa5b-4639e887198d.0018.03/DOC_1#src.E0001)) JO L 299 de 16.11.2007, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/9b929dd4-97bf-4a4b-a65b-2c939d6e7419.0018.03/DOC_1#src.E0002)) JO L 5 de 9.1.2009, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/168247ea-e652-4346-aa5b-4639e887198d.0018.03/DOC_1#src.E0002)) JO L 5 de 9.1.2009, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/9b929dd4-97bf-4a4b-a65b-2c939d6e7419.0018.03/DOC_1#src.E0003)) JO L 141 de 30.4.2004, p. 18.
+> ([^3^](http://publications.europa.eu/resource/cellar/168247ea-e652-4346-aa5b-4639e887198d.0018.03/DOC_1#src.E0003)) JO L 228 de 1.9.2009, p. 3.
+
+> ([^4^](http://publications.europa.eu/resource/cellar/168247ea-e652-4346-aa5b-4639e887198d.0018.03/DOC_1#src.E0004)) JO L 171 de 23.6.2006, p. 1.
+
+> ([^5^](http://publications.europa.eu/resource/cellar/168247ea-e652-4346-aa5b-4639e887198d.0018.03/DOC_1#src.E0005)) JO L 141 de 30.4.2004, p. 18.

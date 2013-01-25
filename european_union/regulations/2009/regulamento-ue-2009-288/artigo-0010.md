@@ -8,7 +8,7 @@ a) Quantidades distribuídas;
 
 b) Nome e endereço ou número de identificação do estabelecimento de ensino ou da autoridade educativa a que dizem respeito os elementos referidos na alínea a);
 
-c) Número de crianças do estabelecimento de ensino correspondente, pertencentes ao grupo-alvo definido na estratégia do Estado-Membro;
+c) Número de crianças que frequentam regularmente os estabelecimentos de ensino correspondentes com direito a receber os produtos abrangidos pelo regime de distribuição de fruta nas escolas do Estado-Membro durante o período objeto do pedido de ajuda;
 
 d) Documentos comprovativos a definir pelos Estados-Membros.
 
