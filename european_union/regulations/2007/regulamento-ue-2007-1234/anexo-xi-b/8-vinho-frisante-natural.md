@@ -2,7 +2,7 @@
 
 Por «vinho frisante natural» entende-se o produto que:
 
-a) É obtido a partir de vinho, desde que esse vinho tenha um título alcoométrico total não inferior a 9 % vol.;
+a) É obtido a partir de vinho, de vinho novo ainda em fermentação, de mosto de uvas ou de mosto de uvas parcialmente fermentado, desde que esses produtos tenham um título alcoométrico total não inferior a 9 % vol.;
 
 b) Tem um título alcoométrico adquirido não inferior a 7 % vol.;
 

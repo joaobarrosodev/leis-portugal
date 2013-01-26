@@ -2,7 +2,7 @@
 
 Por «vinho frisante gaseificado» entende-se o produto que:
 
-a) É obtido a partir de vinho;
+a) É obtido a partir de vinho, de vinho novo ainda em fermentação, de mosto de uvas ou de mosto de uvas parcialmente fermentado;
 
 b) Tem um título alcoométrico adquirido igual ou superior a 7 % vol. e um título alcoométrico total igual ou superior a 9 % vol.;
 

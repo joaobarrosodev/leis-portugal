@@ -26,3 +26,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-04-02 | REGULAMENTO (UE) N. o 261/2012 |
 | 2012-10-03 | leis-portugal (ato por identificar) |
 | 2012-11-21 | REGULAMENTO (UE) N. o 1028/2012 |
+| 2013-01-26 | REGULAMENTO DE EXECUÇÃO (UE) N. o 52/2013 |

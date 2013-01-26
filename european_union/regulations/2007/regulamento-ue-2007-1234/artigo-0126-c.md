@@ -36,8 +36,8 @@ As decisões referidas no presente número não são aplicáveis antes da data d
 
 7. Para efeitos do presente artigo, entende-se por:
 
-a) «Autoridade nacional da concorrência», a autoridade referida no artigo 5.º do Regulamento (CE) n.º 1/2003 do Conselho, de 16 de dezembro de 2002, relativo à execução das regras de concorrência estabelecidas nos artigos 101.º e 102.º do Tratado ([^80^](http://publications.europa.eu/resource/cellar/59fd8303-3b5e-440b-940f-3538a54597d5.0018.03/DOC_1#E0080));
+a) «Autoridade nacional da concorrência», a autoridade referida no artigo 5.º do Regulamento (CE) n.º 1/2003 do Conselho, de 16 de dezembro de 2002, relativo à execução das regras de concorrência estabelecidas nos artigos 101.º e 102.º do Tratado ([^80^](http://publications.europa.eu/resource/cellar/2f2cf944-697c-4ccc-b6f3-68576ffa54d8.0018.03/DOC_1#E0080));
 
-b) «PME», uma micro, pequena ou média empresa, na aceção da Recomendação 2003/361/CE da Comissão, de 6 de maio de 2003, relativa à definição de micro, pequenas e médias empresas ([^81^](http://publications.europa.eu/resource/cellar/59fd8303-3b5e-440b-940f-3538a54597d5.0018.03/DOC_1#E0081)).
+b) «PME», uma micro, pequena ou média empresa, na aceção da Recomendação 2003/361/CE da Comissão, de 6 de maio de 2003, relativa à definição de micro, pequenas e médias empresas ([^81^](http://publications.europa.eu/resource/cellar/2f2cf944-697c-4ccc-b6f3-68576ffa54d8.0018.03/DOC_1#E0081)).
 
 8. Os Estados-Membros onde decorrerem as negociações nos termos do presente artigo notificam a Comissão da aplicação do n.º 2, alínea f), e do n.º 6.
