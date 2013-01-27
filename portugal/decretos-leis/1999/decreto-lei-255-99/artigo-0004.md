@@ -19,3 +19,5 @@ g) Condenação, com trânsito em julgado, por crime de corrupção e tráfico d
 h) Condenação, com trânsito em julgado, por infracção à legislação de segurança, higiene e saúde no trabalho, da qual resulte morte ou incapacidade física, total e permanente de trabalhador ou de terceiro.
 
 2 - Deixam de preencher o requisito da idoneidade as sociedades comerciais cujos administradores, gerentes ou directores técnicos venham a encontrar-se em qualquer das situações indicadas no número anterior.
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 5/2013 - Diário da República n.º 15/2013, Série I de 2013-01-22](https://diariodarepublica.pt/dr/detalhe/lei/5-2013-257175), em vigor a partir de 2013-01-27

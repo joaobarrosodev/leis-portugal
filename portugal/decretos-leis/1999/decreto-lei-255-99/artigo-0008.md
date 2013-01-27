@@ -6,7 +6,7 @@ a) Identificação da sociedade requerente;
 
 b) Identificação dos administradores, directores ou gerentes da sociedade;
 
-c) Identificação do director técnico;
+c) [Revogada];
 
 d) Capital social e sua realização.
 
@@ -18,4 +18,6 @@ b) Certidão de matrícula da sociedade na conservatória do registo comercial;
 
 c) Certidão da apólice do seguro de responsabilidade civil.
 
-3 - Os pedidos deverão também conter, relativamente aos administradores, directores ou gerentes, certificados de registo criminal.
+3 - (Revogado).
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 5/2013 - Diário da República n.º 15/2013, Série I de 2013-01-22](https://diariodarepublica.pt/dr/detalhe/lei/5-2013-257175), em vigor a partir de 2013-01-27

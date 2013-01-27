@@ -1,5 +1,7 @@
 ###### Artigo 11.º — Taxas
 
-1 - São devidas taxas pela emissão de alvarás e de certificados e pela inscrição em exame ou avaliação curricular, nas situações previstas no presente diploma.
+1 - São devidas taxas pela emissão de alvarás nas situações previstas no presente diploma.
 
-2 - Os montantes das taxas serão fixados e actualizados por portaria dos Ministros das Finanças e do Equipamento, do Planeamento e da Administração do Território.
+2 - Os montantes das taxas são fixados e atualizados pelos membros do Governo responsáveis pelas áreas das finanças e dos transportes.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 5/2013 - Diário da República n.º 15/2013, Série I de 2013-01-22](https://diariodarepublica.pt/dr/detalhe/lei/5-2013-257175), em vigor a partir de 2013-01-27

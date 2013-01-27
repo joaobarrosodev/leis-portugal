@@ -10,7 +10,7 @@
 
 [Artigo 2.º — Licenciamento da actividade](artigo-0002.md)
 
-[Artigo 3.º — Requisitos de acesso à actividade](artigo-0003.md)
+[Artigo 3.º — Requisito de acesso à atividade](artigo-0003.md)
 
 [Artigo 4.º — Idoneidade](artigo-0004.md)
 
@@ -63,3 +63,5 @@
 [Artigo 25.º — Regime transitório](artigo-0025.md)
 
 [Artigo 26.º — Revogação](artigo-0026.md)
+
+[Assinatura](assinatura.md)
