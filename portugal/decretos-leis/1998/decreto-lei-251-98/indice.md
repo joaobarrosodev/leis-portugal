@@ -12,7 +12,7 @@
 
 [Artigo 3.º — Licenciamento da actividade](artigo-0003.md)
 
-[Artigo 4.º — Requisitos de acesso](artigo-0004.md)
+[Artigo 4.º — Requisito de acesso](artigo-0004.md)
 
 [Artigo 5.º — Idoneidade](artigo-0005.md)
 
@@ -20,7 +20,7 @@
 
 [Artigo 7.º — Capacidade financeira](artigo-0007.md)
 
-[Artigo 8.º — Falta superveniente de requisitos](artigo-0008.md)
+[Artigo 8.º — Falta superveniente do requisito de acesso](artigo-0008.md)
 
 [Artigo 9.º — Dever de informação](artigo-0009.md)
 

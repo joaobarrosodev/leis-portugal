@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1999-09-19 | Lei n.º 156/99 |
 | 2001-11-29 | Lei n.º 106/2001 |
 | 2003-03-16 | Decreto-Lei n.º 41/2003 |
+| 2013-01-27 | Lei n.º 5/2013 |

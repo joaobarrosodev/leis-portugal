@@ -6,6 +6,8 @@
 
 3- (Revogado).
 
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 5/2013 - Diário da República n.º 15/2013, Série I de 2013-01-22](https://diariodarepublica.pt/dr/detalhe/lei/5-2013-257175), em vigor a partir de 2013-01-27
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 41/2003 - Diário da República n.º 59/2003, Série I-A de 2003-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2003-221347), em vigor a partir de 2003-03-16
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 106/2001 - Diário da República n.º 202/2001, Série I-A de 2001-08-31](https://diariodarepublica.pt/dr/detalhe/lei/106-2001-632067), em vigor a partir de 2001-11-29
