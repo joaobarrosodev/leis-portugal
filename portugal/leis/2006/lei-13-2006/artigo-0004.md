@@ -1,6 +1,6 @@
 ###### Artigo 4.º — Requisitos de acesso à actividade
 
-1 - São requisitos de acesso ao exercício a título principal da actividade de transporte de crianças a idoneidade e a capacidade técnica e profissional.
+1 - É requisito de acesso à atividade de transporte de crianças a idoneidade.
 
 2 - O requisito de idoneidade é preenchido pelos gerentes ou administradores, no caso de pessoas colectivas, ou pelo próprio, no caso de empresários em nome individual.
 
@@ -10,8 +10,10 @@ a) Em pena de prisão efectiva, pela prática de qualquer crime que atente contr
 
 b) Pela prática de crime contra a liberdade e a autodeterminação sexual.
 
-4 - A condenação pela prática de um dos crimes previstos no número anterior não afecta a idoneidade de todos aqueles que tenham sido reabilitados, nem impede a DGTT de considerar, de forma justificada, que estão reunidas as condições de idoneidade, tendo em conta, nomeadamente, o tempo decorrido desde a prática dos factos.
+4 - A condenação pela prática de um dos crimes previstos no número anterior não afeta a idoneidade de todos aqueles que tenham sido reabilitados, nem impede o IMT, I. P., de considerar, de forma justificada, que estão reunidas as condições de idoneidade, tendo em conta, nomeadamente, o tempo decorrido desde a prática dos factos.
 
-5 - Os requisitos de capacidade técnica e das condições de idoneidade são preenchidos nos termos a definir por portaria do membro do Governo com tutela sobre os transportes.
+5 - (Revogado.)
 
-6 - A capacidade profissional consiste na existência de recursos humanos adequados ao exercício da actividade.
+6 - (Revogado.)
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 5/2013 - Diário da República n.º 15/2013, Série I de 2013-01-22](https://diariodarepublica.pt/dr/detalhe/lei/5-2013-257175), em vigor a partir de 2013-01-27

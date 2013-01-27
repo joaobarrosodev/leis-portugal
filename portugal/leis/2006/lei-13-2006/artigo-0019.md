@@ -8,7 +8,7 @@
 
 a) O exercício, a título profissional, da actividade sem alvará, nos termos do artigo 3.º;
 
-b) A falta dos requisitos de acesso à actividade previstos no artigo 4.º;
+b) A falta do requisito de acesso à atividade previsto no artigo 4.º;
 
 c) A utilização de automóveis não licenciados ou cuja licença tenha caducado ou se encontre suspensa, nos termos do artigo 5.º;
 
@@ -43,3 +43,5 @@ q) O transporte de volumes em violação do artigo 17.º
 5 - São contra-ordenações graves as previstas nas alíneas f), g), i), j), l), m), p) e q) do n.º 3 do presente artigo.
 
 6 - São contra-ordenações leves as previstas nas alíneas d), n) e o) do n.º 3 do presente artigo.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 5/2013 - Diário da República n.º 15/2013, Série I de 2013-01-22](https://diariodarepublica.pt/dr/detalhe/lei/5-2013-257175), em vigor a partir de 2013-01-27
