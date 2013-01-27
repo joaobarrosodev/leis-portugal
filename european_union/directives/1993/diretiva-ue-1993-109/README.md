@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1993-12-30 | Directiva 93/109/CE do Conselho, de 6 de Dezembro de 1993 |
+| 2013-01-27 | DIRETIVA 2013/1/UE DO CONSELHO de 20 de dezembro de 2012 |

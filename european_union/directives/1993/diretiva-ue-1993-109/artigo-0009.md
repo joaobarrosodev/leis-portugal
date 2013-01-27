@@ -1,4 +1,4 @@
-### CAPÍTULO II EXERCÍCIO DO DIREITO DE VOTO E ELEGIBILIDADE — Artigo 9º
+###### Artigo 9.º
 
 1. Os Estados-membros adoptarão as medidas necessárias para permitir ao eleitor comunitário que tenha manifestado essa vontade ser inscrito nos cadernos eleitorais num prazo útil antes das eleições.
 
@@ -12,7 +12,7 @@ c) Que apenas exercerá o direito de voto no Estado-membro de residência.
 
 3. Além disso, o Estado-membro de residência pode exigir que o eleitor comunitário:
 
-a) Especifique na declaração referida no nº 2 que não se encontra privado do direito de voto no Estado-membro de origem;
+a) Especifique na declaração referida no n.º 2 que não se encontra privado do direito de voto no Estado-membro de origem;
 
 b) Apresente um documento de identidade válido;
 
