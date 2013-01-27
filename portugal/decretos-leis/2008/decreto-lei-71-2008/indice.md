@@ -20,7 +20,7 @@
 
 [Artigo 9.º — Controlo de execução e progresso do ARCE](artigo-0009.md)
 
-[Artigo 10.º — Reconhecimento de técnicos ou entidades](artigo-0010.md)
+[Artigo 10.º — Acesso a atividades de auditoria energética e de elaboração e controlo da execução de planos de racionalização](artigo-0010.md)
 
 [Artigo 11.º — Isenção de ISP](artigo-0011.md)
 
@@ -43,3 +43,5 @@
 [Artigo 20.º — Norma revogatória](artigo-0020.md)
 
 [Artigo 21.º — Disposições finais e transitórias](artigo-0021.md)
+
+[Assinatura](assinatura.md)

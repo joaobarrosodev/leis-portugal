@@ -4,4 +4,6 @@
 
 2 - O relatório relativo ao último período de vigência do ARCE deve incluir o balanço final da execução da totalidade do mesmo, considerando-se como relatório final.
 
-3 - O relatório final de execução de cada ARCE é elaborado por técnico ou entidade credenciados, escolhido pela ADENE e por conta desta, que não tenha intervido na elaboração das auditorias energéticas, no PREn ou nos relatórios intercalares.
+3 - Os relatórios previstos nos números anteriores são elaborados por técnico habilitado escolhido pelo operador da instalação de CIE ou colocado ao serviço de entidade por ele contratada, sendo esse técnico solidariamente responsável pelo seu conteúdo.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 7/2013 - Diário da República n.º 15/2013, Série I de 2013-01-22](https://diariodarepublica.pt/dr/detalhe/lei/7-2013-257073), em vigor a partir de 2013-01-27
