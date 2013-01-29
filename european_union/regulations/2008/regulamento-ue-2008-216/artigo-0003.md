@@ -10,7 +10,7 @@ c) «Produto»: uma aeronave, um motor ou uma hélice;
 
 d) «Peças e equipamentos»: qualquer instrumento, dispositivo, mecanismo, peça, componente, aparelho, programa informático ou acessório, incluindo o equipamento de comunicações, que seja ou possa ser utilizado para a operação ou o controlo de uma aeronave em voo; inclui as peças da fuselagem, do motor ou da hélice, e o equipamento utilizado para manobrar a aeronave em terra;
 
-d-A) «Componentes ATM/ANS»: qualquer componente na acepção do n.º 19 do artigo 2.º do Regulamento (CE) n.º 549/2004 do Parlamento Europeu e do Conselho, de 10 de Março de 2004, que estabelece o quadro para a realização do céu único europeu («regulamento-quadro») ([^10^](http://publications.europa.eu/resource/cellar/c66d6076-411f-4962-9918-1be5b7e67c38.0018.03/DOC_1#E0010));
+d-A) «Componentes ATM/ANS»: qualquer componente na acepção do n.º 19 do artigo 2.º do Regulamento (CE) n.º 549/2004 do Parlamento Europeu e do Conselho, de 10 de Março de 2004, que estabelece o quadro para a realização do céu único europeu («regulamento-quadro») ([^10^](http://publications.europa.eu/resource/cellar/a4db7f44-c8f7-4cd9-996b-68c130649359.0018.03/DOC_2#E0010));
 
 e) «Certificação»: qualquer forma de reconhecimento de que um produto, peça ou equipamento, organização ou pessoa cumpre os requisitos aplicáveis, incluindo as disposições do presente regulamento, assim como a emissão do respectivo certificado;
 
