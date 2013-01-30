@@ -27,3 +27,5 @@ k) Promover e assegurar a realização periódica de exercícios e simulacros, n
 l) Manter uma permanente articulação e cooperação com as estruturas conexas em matéria de segurança escolar nas escolas, designadamente com o Programa Escola Segura;
 
 m) Acompanhar experiências e modelos de intervenção em execução noutros países.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 32/2013 - Diário da República n.º 20/2013, Série I de 2013-01-29](https://diariodarepublica.pt/dr/detalhe/portaria/32-2013-258167), em vigor a partir de 2013-01-30
