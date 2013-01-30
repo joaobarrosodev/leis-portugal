@@ -6,7 +6,7 @@ Parte A
 
 Avisos de carácter geral
 
-As limitações aplicáveis aos utilizadores a que se faz referência no n.º 1 do artigo 14.º devem incluir, pelo menos, as idades mínima e máxima dos utilizadores e, se for caso disso, as capacidades dos utilizadores dos brinquedos, os pesos mínimo e máximo dos utilizadores e a necessidade de os mesmos apenas poderem ser utilizados sob a vigilância de adultos.
+As limitações aplicáveis aos utilizadores a que se faz referência no n.º 1 do artigo 14.º devem incluir, pelo menos, as idades mínima ou máxima dos utilizadores e, se for caso disso, as capacidades dos utilizadores dos brinquedos, os pesos mínimo ou máximo dos utilizadores e a necessidade de os mesmos apenas poderem ser utilizados sob a vigilância de adultos.
 
 Parte B
 
@@ -65,3 +65,5 @@ Os brinquedos que se destinam a ser suspensos por cima de um berço, de uma cama
 (*) Idade a estabelecer pelo fabricante.
 
 > Nota: [Artigo 2.º, Decreto-Lei n.º 11/2013 - Diário da República n.º 18/2013, Série I de 2013-01-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2013-256987) O anexos III ao Decreto-Lei n.º 43/2011, de 24 de março, passa a ter a redação constante do anexo ao decreto-lei n.º 11/2013, de 25 de janeiro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 11/2013 - Diário da República n.º 18/2013, Série I de 2013-01-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2013-256987), em vigor a partir de 2013-01-30, produz efeitos a partir de 2013-07-20

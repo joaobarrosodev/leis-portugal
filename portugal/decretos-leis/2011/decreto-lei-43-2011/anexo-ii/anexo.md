@@ -278,8 +278,6 @@ APÊNDICE C
 
 Valores limite específicos para os produtos químicos utilizados em brinquedos que se destinam a serem usados por crianças com menos de 36 meses ou noutros brinquedos destinados a serem colocados na boca, definidos nos termos do n.º 2 do artigo 46.º da Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0048" title="Link para Directiva da Comunidade Europeia">2009/48/CE</a>, do Parlamento Europeu e do Conselho, de 18 de Junho.
 
-> Nota: [Artigo 3.º, Decreto-Lei n.º 104/2015 - Diário da República n.º 114/2015, Série I de 2015-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2015-67485180) O anexo II ao Decreto-Lei n.º 43/2011, de 24 de março, alterado pelo Decreto-Lei n.º 11/2013, de 25 de janeiro, passa a ter a redação constante do anexo ao decreto-lei n.º 104/2015.
-
-> Nota: [Artigo 4.º, Decreto-Lei n.º 104/2015 - Diário da República n.º 114/2015, Série I de 2015-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2015-67485180) As alterações introduzidas pelo decreto-lei n.º 114/2015, de 15 de junho ao anexo II ao Decreto-Lei n.º 43/2011, de 24 de março, alterado pelo Decreto-Lei n.º 11/2013, de 25 de janeiro, produzem efeitos: a) Relativamente ao apêndice A, a partir de 1 de julho de 2015; b) Relativamente ao apêndice C, a partir de 21 de dezembro de 2015.
-
 > Nota: [Artigo 2.º, Decreto-Lei n.º 11/2013 - Diário da República n.º 18/2013, Série I de 2013-01-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2013-256987) O anexos II ao Decreto-Lei n.º 43/2011, de 24 de março, passa a ter a redação constante do anexo ao decreto-lei n.º 11/2013, de 25 de janeiro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 11/2013 - Diário da República n.º 18/2013, Série I de 2013-01-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2013-256987), em vigor a partir de 2013-01-30, produz efeitos a partir de 2013-07-20
