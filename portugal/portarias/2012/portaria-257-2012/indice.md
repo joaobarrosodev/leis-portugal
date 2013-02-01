@@ -6,6 +6,8 @@
 
 #### Secção I — Atribuição da prestação
 
+[Artigo 1.º — Objeto](artigo-0001-2.md)
+
 [Artigo 2.º — Requerimento](artigo-0002.md)
 
 [Artigo 3.º — Documentação obrigatória](artigo-0003.md)
@@ -75,3 +77,5 @@
 [Artigo 31.º — Valor do rendimento social de inserção](artigo-0031.md)
 
 [Artigo 32.º — Entrada em vigor](artigo-0032.md)
+
+[Assinatura](assinatura.md)
