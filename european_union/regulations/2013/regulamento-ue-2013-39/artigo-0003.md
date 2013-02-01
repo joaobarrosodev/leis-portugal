@@ -12,7 +12,7 @@ d) "Quota": a parte do TAC atribuída à União ou a um Estado-Membro;
 
 e) "Águas internacionais": as águas que não se encontram sob a soberania ou jurisdição de um Estado;
 
-f) "Malhagem": a malhagem das redes de pesca determinada nos termos do Regulamento (CE) n.º 517/2008 ([^13^](http://publications.europa.eu/resource/cellar/8c4fe54d-7dea-4844-a482-94db59c64b64.0018.03/DOC_1#E0013));
+f) "Malhagem": a malhagem das redes de pesca determinada nos termos do Regulamento (CE) n.º 517/2008 ([^1^](http://publications.europa.eu/resource/cellar/36734535-d48e-4d82-a495-91b1a76126bb.0018.02/DOC_2#E0001));
 
 g) "Ficheiro da frota de pesca da UE": o ficheiro elaborado pela Comissão nos termos do artigo 15.º, n.º 3, do Regulamento (CE) n.º 2371/2002;
 

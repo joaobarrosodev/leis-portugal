@@ -198,42 +198,18 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/8c4fe54d-7dea-4844-a482-94db59c64b64.0018.03/DOC_1#src.E0001)) JO L 358 de 31.12.2002, p. 59.
+> ([^1^](http://publications.europa.eu/resource/cellar/36734535-d48e-4d82-a495-91b1a76126bb.0018.02/DOC_2#src.E0001)) Regulamento (CE) n.º 517/2008 da Comissão, de 10 de junho de 2008, que estabelece regras de execução do Regulamento (CE) n.º 850/98 do Conselho no que respeita à determinação da malhagem e à avaliação da espessura do fio das redes de pesca (JO L 151 de 11.6.2008, p. 5).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/8c4fe54d-7dea-4844-a482-94db59c64b64.0018.03/DOC_1#src.E0002)) JO L 345 de 28.12.2005, p. 5.
+> ([^2^](http://publications.europa.eu/resource/cellar/36734535-d48e-4d82-a495-91b1a76126bb.0018.02/DOC_2#src.E0002)) Regulamento (CE) n.º 218/2009 do Parlamento Europeu e do Conselho, de 11 de março de 2009, relativo à apresentação de estatísticas sobre as capturas nominais efetuadas pelos Estados-Membros que pescam no Nordeste do Atlântico (JO L 87 de 31.3.2009, p. 70).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/8c4fe54d-7dea-4844-a482-94db59c64b64.0018.03/DOC_1#src.E0003)) JO L 122 de 11.5.2007, p. 7.
+> ([^3^](http://publications.europa.eu/resource/cellar/36734535-d48e-4d82-a495-91b1a76126bb.0018.02/DOC_2#src.E0003)) Regulamento (CE) n.º 216/2009 do Parlamento Europeu e do Conselho, de 11 de março de 2009, relativo à apresentação de estatísticas de capturas nominais efetuadas pelos Estados-Membros que pescam em certas zonas, com exclusão das do Atlântico Norte (JO L 87 de 31.3.2009, p. 1).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/8c4fe54d-7dea-4844-a482-94db59c64b64.0018.03/DOC_1#src.E0004)) JO L 344 de 20.12.2008, p. 6.
+> ([^4^](http://publications.europa.eu/resource/cellar/36734535-d48e-4d82-a495-91b1a76126bb.0018.02/DOC_2#src.E0004)) Regulamento (CE) n.º 1006/2008 do Conselho, de 29 de setembro de 2008, relativo às autorizações para as atividades de pesca exercidas pelos navios de pesca comunitários fora das águas comunitárias e ao acesso de navios de países terceiros às águas comunitárias (JO L 286 de 29.10.2008, p. 33).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/8c4fe54d-7dea-4844-a482-94db59c64b64.0018.03/DOC_1#src.E0005)) JO L 348 de 24.12.2008, p. 20.
+> ([^5^](http://publications.europa.eu/resource/cellar/36734535-d48e-4d82-a495-91b1a76126bb.0018.02/DOC_2#src.E0070)) Regulamento (CE) n.º 1954/2003 do Conselho, de 4 de novembro de 2003, relativo à gestão do esforço de pesca no que respeita a determinadas zonas e recursos de pesca comunitários (JO L 289 de 7.11.2003, p. 1).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/8c4fe54d-7dea-4844-a482-94db59c64b64.0018.03/DOC_1#src.E0006)) Regulamento (CE) n.º 811/2004, do Conselho de 21 de abril de 2004, que estabelece medidas para a recuperação das unidades populacionais de pescada do Norte (JO L 150 de 30.4.2004, p. 1).
+> ([^6^](http://publications.europa.eu/resource/cellar/36734535-d48e-4d82-a495-91b1a76126bb.0018.02/DOC_2#src.E0071)) Regulamento (CE) n.º 1198/2006 do Conselho, de 27 de julho de 2006, relativo ao Fundo Europeu das Pescas (JO L 223 de 15.8.2006, p. 1).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/8c4fe54d-7dea-4844-a482-94db59c64b64.0018.03/DOC_1#src.E0007)) Regulamento (CE) n.º 388/2006 do Conselho, de 23 de fevereiro de 2006, que estabelece um plano plurianual para a exploração sustentável da unidade populacional de linguado no Golfo da Biscaia (JO L 65 de 7.3.2006, p. 1).
+> ([^7^](http://publications.europa.eu/resource/cellar/36734535-d48e-4d82-a495-91b1a76126bb.0018.02/DOC_2#src.E0072)) Regulamento (CE) n.º 744/2008 do Conselho, de 24 de julho de 2008, que institui uma ação específica temporária destinada a promover a reestruturação das frotas de pesca da Comunidade Europeia afetadas pela crise económica (JO L 202 de 31.7.2008, p. 1).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/8c4fe54d-7dea-4844-a482-94db59c64b64.0018.03/DOC_1#src.E0008)) JO L 115 de 9.5.1996, p. 3.
-
-> ([^9^](http://publications.europa.eu/resource/cellar/8c4fe54d-7dea-4844-a482-94db59c64b64.0018.03/DOC_1#src.E0009)) JO L 281 de 23.11.1995, p. 31.
-
-> ([^10^](http://publications.europa.eu/resource/cellar/8c4fe54d-7dea-4844-a482-94db59c64b64.0018.03/DOC_1#src.E0010)) JO L 214 de 19.8.2009, p. 16.
-
-> ([^11^](http://publications.europa.eu/resource/cellar/8c4fe54d-7dea-4844-a482-94db59c64b64.0018.03/DOC_1#src.E0011)) JO L 343 de 22.12.2009, p. 1.
-
-> ([^12^](http://publications.europa.eu/resource/cellar/8c4fe54d-7dea-4844-a482-94db59c64b64.0018.03/DOC_1#src.E0012)) JO L 55 de 28.2.2011, p. 13.
-
-> ([^13^](http://publications.europa.eu/resource/cellar/8c4fe54d-7dea-4844-a482-94db59c64b64.0018.03/DOC_1#src.E0013)) Regulamento (CE) n.º 517/2008 da Comissão, de 10 de junho de 2008, que estabelece regras de execução do Regulamento (CE) n.º 850/98 do Conselho no que respeita à determinação da malhagem e à avaliação da espessura do fio das redes de pesca (JO L 151 de 11.6.2008, p. 5).
-
-> ([^14^](http://publications.europa.eu/resource/cellar/8c4fe54d-7dea-4844-a482-94db59c64b64.0018.03/DOC_1#src.E0014)) Regulamento (CE) n.º 218/2009 do Parlamento Europeu e do Conselho, de 11 de março de 2009, relativo à apresentação de estatísticas sobre as capturas nominais efetuadas pelos Estados-Membros que pescam no Nordeste do Atlântico (JO L 87 de 31.3.2009, p. 70).
-
-> ([^15^](http://publications.europa.eu/resource/cellar/8c4fe54d-7dea-4844-a482-94db59c64b64.0018.03/DOC_1#src.E0015)) Regulamento (CE) n.º 216/2009 do Parlamento Europeu e do Conselho, de 11 de março de 2009, relativo à apresentação de estatísticas de capturas nominais efetuadas pelos Estados-Membros que pescam em certas zonas, com exclusão das do Atlântico Norte (JO L 87 de 31.3.2009, p. 1).
-
-> ([^16^](http://publications.europa.eu/resource/cellar/8c4fe54d-7dea-4844-a482-94db59c64b64.0018.03/DOC_1#src.E0016)) Regulamento (CE) n.º 1006/2008 do Conselho, de 29 de setembro de 2008, relativo às autorizações para as atividades de pesca exercidas pelos navios de pesca comunitários fora das águas comunitárias e ao acesso de navios de países terceiros às águas comunitárias (JO L 286 de 29.10.2008, p. 33).
-
-> ([^17^](http://publications.europa.eu/resource/cellar/8c4fe54d-7dea-4844-a482-94db59c64b64.0018.03/DOC_1#src.E0082)) Regulamento (CE) n.º 1954/2003 do Conselho, de 4 de novembro de 2003, relativo à gestão do esforço de pesca no que respeita a determinadas zonas e recursos de pesca comunitários (JO L 289 de 7.11.2003, p. 1).
-
-> ([^18^](http://publications.europa.eu/resource/cellar/8c4fe54d-7dea-4844-a482-94db59c64b64.0018.03/DOC_1#src.E0083)) Regulamento (CE) n.º 1198/2006 do Conselho, de 27 de julho de 2006, relativo ao Fundo Europeu das Pescas (JO L 223 de 15.8.2006, p. 1).
-
-> ([^19^](http://publications.europa.eu/resource/cellar/8c4fe54d-7dea-4844-a482-94db59c64b64.0018.03/DOC_1#src.E0084)) Regulamento (CE) n.º 744/2008 do Conselho, de 24 de julho de 2008, que institui uma ação específica temporária destinada a promover a reestruturação das frotas de pesca da Comunidade Europeia afetadas pela crise económica (JO L 202 de 31.7.2008, p. 1).
-
-> ([^20^](http://publications.europa.eu/resource/cellar/8c4fe54d-7dea-4844-a482-94db59c64b64.0018.03/DOC_1#src.E0085)) Regulamento (CE) n.º 199/2008 do Conselho, de 25 de fevereiro de 2008, relativo ao estabelecimento de um quadro comunitário para a recolha, gestão e utilização de dados no setor das pescas e para o apoio ao aconselhamento científico relacionado com a política comum das pescas (JO L 60 de 5.3.2008, p. 1).
+> ([^8^](http://publications.europa.eu/resource/cellar/36734535-d48e-4d82-a495-91b1a76126bb.0018.02/DOC_2#src.E0073)) Regulamento (CE) n.º 199/2008 do Conselho, de 25 de fevereiro de 2008, relativo ao estabelecimento de um quadro comunitário para a recolha, gestão e utilização de dados no setor das pescas e para o apoio ao aconselhamento científico relacionado com a política comum das pescas (JO L 60 de 5.3.2008, p. 1).

@@ -6,7 +6,7 @@ A pedido da Comissão, os Estados-Membros devem enviar-lhe uma folha de cálculo
 | --- | --- | --- | --- |
 | (1) | (2) | (3) | (4) |
 
-| Designação do campo | Número máximo de carateres/dígitos | Alinhamento [(^1^)](http://publications.europa.eu/resource/cellar/8c4fe54d-7dea-4844-a482-94db59c64b64.0018.03/DOC_1#E0086) E(squerda)/D(ireita) | Definição e observações |
+| Designação do campo | Número máximo de carateres/dígitos | Alinhamento [(^1^)](http://publications.europa.eu/resource/cellar/36734535-d48e-4d82-a495-91b1a76126bb.0018.02/DOC_2#E0074) E(squerda)/D(ireita) | Definição e observações |
 | --- | --- | --- | --- |
 | (1) Estado-Membro | 3 |  | Estado-Membro (código ISO alfa-3) em que o navio está registado |
 | (2) Arte | 2 |  | Um dos seguintes tipos de artes: TR = redes de arraso, redes de cerco dinamarquesas e artes similares ≥ 32 mm GN = redes de emalhar ≥ 60 mm LL = palangres de fundo |
@@ -19,11 +19,11 @@ A pedido da Comissão, os Estados-Membros devem enviar-lhe uma folha de cálculo
 | N.º 1 | N.º 2 | N.º 3 | … | N.º 1 | N.º 2 | N.º 3 | … | N.º 1 | N.º 2 | N.º 3 | … | N.º 1 | N.º 2 | N.º 3 | … |  |  |  |  |  |
 | (1) | (2) | (3) | (4) | (5) | (5) | (5) | (5) | (6) | (6) | (6) | (6) | (7) | (7) | (7) | (7) | (8) | (8) | (8) | (8) | (9) |
 
-| Designação do campo | Número máximo de carateres/dígitos | Alinhamento [(^1^)](http://publications.europa.eu/resource/cellar/8c4fe54d-7dea-4844-a482-94db59c64b64.0018.03/DOC_1#E0087) E(squerda)/D(ireita) | Definição e observações |
+| Designação do campo | Número máximo de carateres/dígitos | Alinhamento [(^1^)](http://publications.europa.eu/resource/cellar/36734535-d48e-4d82-a495-91b1a76126bb.0018.02/DOC_2#E0075) E(squerda)/D(ireita) | Definição e observações |
 | --- | --- | --- | --- |
 | (1) Estado-Membro | 3 |  | Estado-Membro (código ISO alfa-3) em que o navio está registado |
 | (2) FFP | 12 |  | Número do ficheiro da frota de pesca da UE (CFR) Número único de identificação de um navio de pesca Estado-Membro (código ISO alfa-3) seguido de uma sequência de identificação (9 carateres). Se uma sequência tiver menos de 9 carateres, inserir zeros suplementares à esquerda |
-| (3) Marcação externa | 14 | E | Em conformidade com o Regulamento (CEE) n.º 1381/87 [(^2^)](http://publications.europa.eu/resource/cellar/8c4fe54d-7dea-4844-a482-94db59c64b64.0018.03/DOC_1#E0088) |
+| (3) Marcação externa | 14 | E | Em conformidade com o Regulamento (CEE) n.º 1381/87 [(^2^)](http://publications.europa.eu/resource/cellar/36734535-d48e-4d82-a495-91b1a76126bb.0018.02/DOC_2#E0076) |
 | (4) Duração do período de gestão | 2 | E | Duração do período de gestão expressa em meses |
 | (5) Arte(s) comunicada(s) | 2 | E | Um dos seguintes tipos de artes: TR = redes de arraso, redes de cerco dinamarquesas e artes similares ≥ 32 mm GN = redes de emalhar ≥ 60 mm LL = palangres de fundo |
 | (6) Condição especial aplicável à(s) arte(s) comunicada(s) | 2 | E | Indicar, se for caso disso, qual das condições especiais a) ou b) referidas no ponto 6.1 do Anexo II B é aplicável |

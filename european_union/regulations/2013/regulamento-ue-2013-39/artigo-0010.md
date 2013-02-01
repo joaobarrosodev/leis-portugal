@@ -4,7 +4,7 @@
 
 a) As trocas efetuadas nos termos do artigo 20.º, n.º 5, do Regulamento (CE) n.º 2371/2002;
 
-b) As reatribuições efetuadas nos termos do artigo 37.º do Regulamento (CE) n.º 1224/2009 ou do artigo 10.º, n.º 4, do Regulamento (CE) n.º 1006/2008 ([^16^](http://publications.europa.eu/resource/cellar/8c4fe54d-7dea-4844-a482-94db59c64b64.0018.03/DOC_1#E0016));
+b) As reatribuições efetuadas nos termos do artigo 37.º do Regulamento (CE) n.º 1224/2009 ou do artigo 10.º, n.º 4, do Regulamento (CE) n.º 1006/2008 ([^4^](http://publications.europa.eu/resource/cellar/36734535-d48e-4d82-a495-91b1a76126bb.0018.02/DOC_2#E0004));
 
 c) Os desembarques suplementares autorizados ao abrigo do artigo 3.º do Regulamento (CE) n.º 847/96;
 
