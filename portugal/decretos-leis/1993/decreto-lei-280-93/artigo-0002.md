@@ -2,9 +2,9 @@
 
 Para efeitos deste diploma, entende-se por:
 
-a) «Efectivo dos portos», o conjunto dos trabalhadores detentores de carteira profissional adequada que desenvolvem a sua actividade profissional, ao abrigo de contrato de trabalho sem termo, na movimentação de cargas;
+a) «Efetivo dos portos», o conjunto de trabalhadores que, possuindo aptidões e qualificação profissional adequadas ao exercício da profissão, desenvolvem a sua atividade profissional na movimentação de cargas, ao abrigo de um contrato de trabalho;
 
-b) «Actividade de movimentação de cargas», a actividade de estiva, desestiva, conferência, carga, descarga, transbordo, movimentação e arrumação de mercadorias em cais, terminais, armazéns e parques, bem como de formação e decomposição de unidades de carga e ainda de recepção, armazenagem e expedição de mercadorias;
+b) «Atividade de movimentação de cargas», a atividade de estiva, desestiva, conferência, carga, descarga, transbordo, movimentação e arrumação de mercadorias em cais, parques e terminais;
 
 c) «Empresa de trabalho portuário», a pessoa colectiva cuja actividade consiste exclusivamente na cedência de trabalhadores qualificados para o exercício das diferentes tarefas portuárias de movimentação de cargas;
 
@@ -17,3 +17,5 @@ f) «Áreas portuárias de serviço privativo», as áreas situadas na zona port
 g) «Serviço público de movimentação de cargas», aquele que é prestado a terceiros por empresa devidamente licenciada para o efeito, com fins comerciais, na zona portuária;
 
 h) «Autoridade portuária», as administrações portuárias e as juntas autónomas dos portos, a quem está cometida a administração e a responsabilidade pelo funcionamento dos portos nacionais.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 3/2013 - Diário da República n.º 9/2013, Série I de 2013-01-14](https://diariodarepublica.pt/dr/detalhe/lei/3-2013-588819), em vigor a partir de 2013-02-01

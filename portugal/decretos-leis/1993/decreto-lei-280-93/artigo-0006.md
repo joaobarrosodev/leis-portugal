@@ -1,5 +1,13 @@
-###### Artigo 6.º — Emissão de carteira profissional
+###### Artigo 6.º — Formação e qualificação profissional
 
-1 - A carteira profissional requerida para a prestação de trabalho portuário é emitida pelo Instituto do Trabalho Portuário (ITP).
+1 - O trabalhador que desenvolve a sua atividade profissional na movimentação de cargas deve receber periodicamente da respetiva entidade empregadora a formação profissional necessária ao desempenho correto e em segurança das suas funções, a ministrar por entidades certificadas.
 
-2 - A portaria a que se referem os artigos 2.º e 3.º do Decreto-Lei n.º 358/84, de 13 de Novembro, é, relativamente à carteira profissional exigida para a prestação de trabalho portuário, emitida pelos Ministros do Emprego e da Segurança Social e do Mar.
+2 - Para efeitos de cumprimento do disposto no número anterior, a entidade empregadora deve assegurar ao trabalhador:
+
+a) Formação inicial no momento do ingresso no mercado do trabalho portuário;
+
+b) Formação profissional periódica visando a atualização de conhecimentos, sem prejuízo do direito individual à formação contínua prevista no artigo 131.º do Código do Trabalho, aprovado pela Lei n.º 7/2009, de 12 de fevereiro.
+
+3 - Constitui contraordenação grave a violação do disposto nos números anteriores.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 3/2013 - Diário da República n.º 9/2013, Série I de 2013-01-14](https://diariodarepublica.pt/dr/detalhe/lei/3-2013-588819), em vigor a partir de 2013-02-01

@@ -8,7 +8,7 @@
 
 [Artigo 2.º — Definições](artigo-0002.md)
 
-[Artigo 3.º — Regime das relações laborais](artigo-0003.md)
+[Artigo 3.º — Regime das relações de trabalho](artigo-0003.md)
 
 [Artigo 4.º — Organização do trabalho portuário](artigo-0004.md)
 
@@ -16,9 +16,11 @@
 
 [Artigo 5.º — Carteira profissional](artigo-0005.md)
 
-[Artigo 6.º — Emissão de carteira profissional](artigo-0006.md)
+[Artigo 6.º — Formação e qualificação profissional](artigo-0006.md)
 
-[Artigo 7.º — Contratação de trabalhadores por empresas de estiva e outras](artigo-0007.md)
+[Artigo 6.º-A — Proteção da saúde e segurança no trabalho](artigo-0006-a.md)
+
+[Artigo 7.º — Regime especial do trabalho portuário](artigo-0007.md)
 
 ### Capítulo III — Empresas de trabalho portuário
 
@@ -40,15 +42,17 @@
 
 [Artigo 15.º — Antiguidade dos trabalhadores oriundos do contingente comum](artigo-0015.md)
 
-### Capítulo V — Ilícito de mera ordenação social
+### Capítulo V — Regime das contraordenações
 
-[Artigo 16.º — Fiscalização](artigo-0016.md)
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 3/2013 - Diário da República n.º 9/2013, Série I de 2013-01-14](https://diariodarepublica.pt/dr/detalhe/lei/3-2013-588819), em vigor a partir de 2013-02-01
 
-[Artigo 17.º — Entidades não licenciadas](artigo-0017.md)
+[Artigo 16.º — Regime das contraordenações](artigo-0016.md)
 
-[Artigo 18.º — Utilização de trabalhador não habilitado](artigo-0018.md)
+[Artigo 17.º — Exercício de atividade de empresa de trabalho portuário por entidade não licenciada](artigo-0017.md)
 
-[Artigo 19.º — Culpabilidade](artigo-0019.md)
+[Artigo 18.º — Sanções acessórias](artigo-0018.md)
+
+[Artigo 19.º — Destino das coimas](artigo-0019.md)
 
 [Artigo 20.º — Sanção acessória](artigo-0020.md)
 
@@ -63,3 +67,5 @@
 [Artigo 24.º — Revogação expressa](artigo-0024.md)
 
 [Artigo 25.º — Entrada em vigor](artigo-0025.md)
+
+[Assinatura](assinatura.md)
