@@ -28,6 +28,8 @@
 
 [Artigo 10.º — Cessação por acordo](artigo-0010.md)
 
+[Artigo 10.º-A — Cessação por acordo para reforço da qualificação e capacidade técnica das empresas](artigo-0010-a.md)
+
 #### Secção II — Capacidade e disponibilidade para o trabalho
 
 [Artigo 11.º — Capacidade e disponibilidade para o trabalho](artigo-0011.md)

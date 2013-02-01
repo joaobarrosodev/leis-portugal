@@ -34,8 +34,10 @@ j) Aplicar advertência escrita e decidir da anulação da inscrição no centro
 
 7 - As notificações efetuadas por transmissão eletrónica de dados consideram-se feitas no momento em que o destinatário aceda à caixa postal eletrónica.
 
-8 - Em caso de ausência de acesso à caixa postal eletrónica, deve ser efetuada nova transmissão eletrónica de dados, no prazo de 15 dias seguintes ao respetivo conhecimento por parte do centro de emprego que tenha procedido à emissão da notificação, considerando-se esta efetuada no 25.º dia posterior ao do seu envio, salvo nos casos em que se comprove que o beneficiário comunicou a alteração daquela ao Centro de Emprego ou que demonstre ter sido impossível essa comunicação.
+8 - Em caso de ausência de acesso à caixa postal eletrónica, deve ser efetuada nova transmissão eletrónica de dados, no prazo de 3 dias seguintes ao respetivo conhecimento por parte do centro de emprego que tenha procedido à emissão da notificação, considerando-se esta efetuada no 3.º dia posterior à data do segundo envio, salvo nos casos em que se comprove que o beneficiário comunicou a alteração daquela ao centro de emprego ou que demonstre ter sido impossível essa comunicação.
 
 9 - Para o exercício da sua função de verificação e controlo das situações de desemprego, os centros de emprego podem estabelecer formas concertadas de cooperação com outras entidades.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 13/2013 - Diário da República n.º 18/2013, Série I de 2013-01-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2013-256986), em vigor a partir de 2013-02-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 64/2012 - Diário da República n.º 54/2012, Série I de 2012-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2012-553468), em vigor a partir de 2012-04-01

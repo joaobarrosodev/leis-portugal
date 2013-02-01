@@ -26,6 +26,8 @@ f) Registos do curriculum vitae em sítios da Internet.
 
 7 - Sempre que a Administração Pública promove concursos, como forma de recrutamento e selecção de pessoal para os quadros, é obrigada a contactar, por via electrónica ou postal simples, todos os desempregados que detenham as habilitações literárias requeridas para o concurso, inscritos no centro de emprego da área geográfica do posto de trabalho, bem como nos imediatamente limítrofes.
 
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 13/2013 - Diário da República n.º 18/2013, Série I de 2013-01-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2013-256986), em vigor a partir de 2013-02-01
+
 > Rectificado pelo/a [Declaração de Retificação n.º 23/2012 - Diário da República n.º 92/2012, Série I de 2012-05-11](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/23-2012-552031), em vigor a partir de 2012-04-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 64/2012 - Diário da República n.º 54/2012, Série I de 2012-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2012-553468), em vigor a partir de 2012-04-01
