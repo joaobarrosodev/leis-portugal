@@ -8,8 +8,10 @@ b) Se existirem vários corpos de bombeiros voluntários no mesmo município, as
 
 2 - No caso previsto na alínea b) do número anterior, quando exista acordo entre os corpos de bombeiros e parecer favorável da câmara municipal e do comandante operacional distrital, pode a ANPC fixar áreas de atuação não coincidentes com os limites da freguesia ou, mesmo na falta de acordo, quando seja considerado necessário para assegurar a rapidez e prontidão do socorro.
 
-3 - Havendo no mesmo município um corpo de bombeiros profissional ou misto detido por município e um ou mais corpos de bombeiros voluntários ou misto detidos por associações humanitárias, a responsabilidade de atuação prioritária cabe ao corpo de bombeiros profissional ou, quando este não exista, ao corpo de bombeiros misto detido por município, sem prejuízo de eventual primeira intervenção de algum dos outros em benefício da rapidez e prontidão do socorro.
+3 - Havendo no mesmo município um corpo de bombeiros profissional ou misto detido por município e um ou mais corpos de bombeiros voluntários ou mistos detidos por associações humanitárias, a responsabilidade de atuação prioritária cabe ao corpo de bombeiros profissional ou, quando este não exista, ao corpo de bombeiros misto detido por município, sem prejuízo de eventual primeira intervenção de algum dos outros em benefício da rapidez e prontidão do socorro
 
 4 - Fora dos casos previstos no número anterior, havendo no mesmo município vários corpos de bombeiros voluntários ou mistos detidos pelas associações humanitárias, a responsabilidade de atuação prioritária cabe ao corpo de bombeiros da respetiva área de atuação, ainda que exista intervenção conjunta de outros corpos de bombeiros, sem prejuízo de eventual primeira intervenção de algum dos outros em benefício da rapidez e prontidão do socorro.
+
+> Rectificado pelo/a [Declaração de Retificação n.º 4/2013 - Diário da República n.º 13/2013, Série I de 2013-01-18](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/4-2013-257041), em vigor a partir de 2013-02-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 248/2012 - Diário da República n.º 225/2012, Série I de 2012-11-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-2012-190872), em vigor a partir de 2012-11-26
