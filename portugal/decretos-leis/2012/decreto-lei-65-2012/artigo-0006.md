@@ -6,10 +6,12 @@ a) Cessação involuntária do vínculo contratual celebrado com a entidade cont
 
 b) Cumprimento do prazo de garantia;
 
-c) Cumprimento da obrigação contributiva das entidades contratantes do trabalhador independente, nessa qualidade, em pelo menos dois anos civis, sendo um deles o ano imediatamente anterior ao da cessação do contrato de prestação de serviços;
+c) O trabalhador independente ter sido considerado economicamente dependente de entidades contratantes em pelo menos dois anos civis, sendo um deles o ano imediatamente anterior ao da cessação do contrato de prestação de serviços;
 
 d) O trabalhador independente ser considerado economicamente dependente à data da cessação do contrato de prestação de serviços;
 
 e) Inscrição no centro de emprego da área de residência, para efeitos de emprego.
 
 2 - Não é reconhecido o direito à proteção aos beneficiários que à data da cessação involuntária do contrato de prestação de serviços tenham idade legal de acesso à pensão de velhice, desde que se encontre cumprido o respetivo prazo de garantia.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 13/2013 - Diário da República n.º 18/2013, Série I de 2013-01-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2013-256986), em vigor a partir de 2013-02-04, produz efeitos a partir de 2012-07-01
