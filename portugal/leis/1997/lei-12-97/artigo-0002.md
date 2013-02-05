@@ -1,8 +1,8 @@
 ###### Artigo 2.º — Comunicações obrigatórias
 
-1 - Com vista ao exercício da actividade de transporte de doentes, as associações ou corporações de bombeiros, bem como as delegações da Cruz Vermelha, devem enviar ao Instituto Nacional de Emergência Médica:
+1 - Com vista ao exercício da atividade de transporte de doentes, as entidades referidas no artigo anterior devem enviar ao Instituto Nacional de Emergência Médica:
 
-a) A cópia do respectivo despacho de homologação pelo Serviço Nacional de Bombeiros e pela Direcção Nacional da Cruz Vermelha Portuguesa;
+a) A cópia do respetivo despacho de homologação pelo Serviço Nacional de Bombeiros e pela Direção Nacional da Cruz Vermelha Portuguesa, quando aplicável;
 
 b) A indicação da área territorial onde exercem habitualmente a actividade;
 
@@ -16,4 +16,6 @@ f) A indicação do responsável pela frota afecta ao transporte de doentes e re
 
 g) O documento comprovativo da frequência com aproveitamento de cursos reconhecidos pelo Instituto Nacional de Emergência Médica, conforme o tipo de ambulância.
 
-2 - Sempre que não se verifique o cumprimento do disposto em qualquer alínea do número anterior, o Instituto Nacional de Emergência Médica comunicará esse facto, no prazo de 30 dias, às associações ou corpos de bombeiros e ao Serviço Nacional de Bombeiros, ou às delegações da Cruz Vermelha e à Direcção Nacional da Cruz Vermelha, para que as referidas instituições procedam em conformidade.
+2 - Sempre que não se verifique o cumprimento do disposto em qualquer alínea do número anterior, o Instituto Nacional de Emergência Médica comunicará esse facto, no prazo de 30 dias, às associações ou corpos de bombeiros e à Autoridade Nacional de Proteção Civil, às delegações da Cruz Vermelha e à Direção Nacional da Cruz Vermelha, às instituições particulares de solidariedade social ou autarquias locais respetivas, para que as referidas instituições procedam em conformidade.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 14/2013 - Diário da República n.º 22/2013, Série I de 2013-01-31](https://diariodarepublica.pt/dr/detalhe/lei/14-2013-258283), em vigor a partir de 2013-02-05

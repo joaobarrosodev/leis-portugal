@@ -9,3 +9,5 @@
 [Artigo 3.º — Audição do Serviço Nacional de Bombeiros e da Cruz Vermelha Portuguesa](artigo-0003.md)
 
 [Artigo 4.º — Norma transitória](artigo-0004.md)
+
+[Assinatura](assinatura.md)
