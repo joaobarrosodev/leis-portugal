@@ -38,7 +38,7 @@ b) Outras áreas ou animais que o OC considere como tecnicamente não aptos à p
 
 a) Terem uma ocupação agrícola cuja produção se destine directa ou indirectamente ao consumo humano;
 
-b) Terem, no caso das culturas permanentes, as seguintes densidades mínimas por parcela:
+b) (Revogada.)
 
 i) Pomóideas, citrinos e prunóideas, excepto cerejeira - 200 árvores por hectare;
 
@@ -55,6 +55,8 @@ vi) Vinha - 2000 cepas por hectare, excepto nos casos de áreas ocupadas com vin
 6 - Sem prejuízo do disposto nas alíneas b) e d) do n.º 2, os animais de outrem que pastoreiem parcelas da unidade de produção com áreas forrageiras em sob coberto devem ser de espécie distinta dos animais do próprio existentes na unidade de produção, podendo não estar submetidos ao normativo de PRODI ou MPB desde que não coloquem em causa o cumprimento dos normativos específicos a que está sujeita a unidade de produção.
 
 > Nota: [Artigo 39.º, Portaria n.º 814/2010 - Diário da República n.º 167/2010, Série I de 2010-08-27](https://diariodarepublica.pt/dr/detalhe/portaria/814-2010-343948) O disposto na subalínea i) da alínea d) do n.º 1 do presente artigo é aplicável a partir da campanha de 2011 para novos compromissos.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 47/2013 - Diário da República n.º 24/2013, Série I de 2013-02-04](https://diariodarepublica.pt/dr/detalhe/portaria/47-2013-258082), em vigor a partir de 2013-02-05
 
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 814/2010 - Diário da República n.º 167/2010, Série I de 2010-08-27](https://diariodarepublica.pt/dr/detalhe/portaria/814-2010-343948), em vigor a partir de 2010-08-28
 
