@@ -26,8 +26,10 @@ a) Áreas com formações de folhosas autóctones em que a espécie arbórea bio
 
 b) Áreas adjacentes às formações de folhosas autóctones elegíveis e que apresentem regeneração natural do bioindicador.
 
-4 - Para efeitos da alínea a) do n.º 1, as parcelas identificadas no âmbito do SIP interceptadas pelo limite da área geográfica de aplicação são integralmente elegíveis se tiverem uma área inferior ou igual a 3 ha.
+4 - (Revogado.)
 
 5 - O PGP deve ser mantido actualizado, sendo as respectivas alterações aprovadas pela ELA e apresentadas com o pedido de pagamento subsequente.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 49/2013 - Diário da República n.º 24/2013, Série I de 2013-02-04](https://diariodarepublica.pt/dr/detalhe/portaria/49-2013-258077), em vigor a partir de 2013-02-05
 
 > Aditado pelo/a Artigo 2.º do/a [Portaria n.º 1234/2010 - Diário da República n.º 238/2010, Série I de 2010-12-10](https://diariodarepublica.pt/dr/detalhe/portaria/1234-2010-306889), em vigor a partir de 2010-12-11

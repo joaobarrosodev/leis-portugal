@@ -52,7 +52,7 @@ i) (euro) 80 - até 25 ha;
 
 ii) (euro) 40 - superior a 25 ha e até 50 ha.
 
-2 - As áreas elegíveis para efeito dos apoios referidos na alínea e) do número anterior são as áreas com ocupação arvense e pastagem, no limite de 30 % da área candidata.
+2 - As áreas elegíveis para efeito dos apoios referidos na alínea e) do número anterior, são as áreas com ocupação herbácea e área de refúgio, no limite de 35% da área candidata.
 
 3 - Os montantes a conceder ao apoio designado «Manutenção e desenvolvimento do habitat do Lince-ibérico» são comuláveis com os seguintes:
 
@@ -73,5 +73,7 @@ b) Apoio designado «Renovação de povoamentos de Quercus spp. e Castanea sativ
 5 - Sem prejuízo do disposto nos n.os 3 e 4, os apoios são concedidos à totalidade da área elegível, sujeita aos limites máximos previstos no n.º 1.
 
 6 - O cálculo do valor total de cada apoio faz-se pela aplicação sucessiva dos respectivos escalões, previstos no n.º 1, à área elegível.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 49/2013 - Diário da República n.º 24/2013, Série I de 2013-02-04](https://diariodarepublica.pt/dr/detalhe/portaria/49-2013-258077), em vigor a partir de 2013-02-05
 
 > Aditado pelo/a Artigo 2.º do/a [Portaria n.º 1234/2010 - Diário da República n.º 238/2010, Série I de 2010-12-10](https://diariodarepublica.pt/dr/detalhe/portaria/1234-2010-306889), em vigor a partir de 2010-12-11

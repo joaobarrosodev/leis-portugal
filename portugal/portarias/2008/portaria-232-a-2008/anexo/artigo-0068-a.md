@@ -2,7 +2,7 @@
 
 1 - Podem beneficiar do apoio previsto nesta subsecção, designado «Gestão do pastoreio em formações arbustivas mediterrâneas», os candidatos que reúnam cumulativamente as seguintes condições:
 
-a) Possuam uma superfície forrageira ou florestal, com área mínima de 0,50 ha, em parcelas agrícolas ou agro-florestais na área geográfica de aplicação definida no artigo 62.º deste Regulamento e que apresente as seguintes formações:
+a) Possuam uma superfície forrageira, com área mínima de 0,5 hectare, em parcelas agrícolas ou agro-florestais na área geográfica de aplicação definida no artigo 62.º deste regulamento e que apresente as seguintes formações:
 
 i) Áreas com formações arbustivas mediterrânicas ou habitats constituídos por charcos temporários mediterrânicos, matos termomediterrânicos pré-desérticos e medronhais;
 
@@ -45,5 +45,7 @@ b) «SF» a superfície forrageira expressa em hectares.
 3 - Para efeitos da alínea a) do n.º 1, é elegível a totalidade da superfície forrageira, desde que pelo menos 80 % se encontre na área geográfica de aplicação.
 
 4 - O PGP deve ser mantido actualizado, sendo as respectivas alterações aprovadas pela ELA e apresentadas com o pedido de pagamento subsequente.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 49/2013 - Diário da República n.º 24/2013, Série I de 2013-02-04](https://diariodarepublica.pt/dr/detalhe/portaria/49-2013-258077), em vigor a partir de 2013-02-05
 
 > Aditado pelo/a Artigo 2.º do/a [Portaria n.º 1234/2010 - Diário da República n.º 238/2010, Série I de 2010-12-10](https://diariodarepublica.pt/dr/detalhe/portaria/1234-2010-306889), em vigor a partir de 2010-12-11

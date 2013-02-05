@@ -18,7 +18,7 @@ g) Não efectuar queimadas;
 
 h) Proteger os abrigos dos núcleos populacionais de morcegos, identificados cartograficamente pelo ICNB e de acordo com as indicações deste organismo;
 
-i) Registar no caderno de registos e manter as árvores longevas, cavernosas e de porte singular, com vista a beneficiar vários grupos da fauna, nomeadamente carnívoras, morcegos, aves e invertebrados, desde que não constituam focos de problemas sanitários.
+i) (Revogada.)
 
 2 - Para além do disposto no número anterior e para toda a área objecto do apoio designado «Ajuda à conservação da estrutura ecológica de base», os beneficiários devem ainda comprometer-se a:
 
@@ -43,5 +43,7 @@ i) Nas áreas de pastagem, não efectuar qualquer mobilização com reviramento 
 j) Executar as mobilizações de solo segundo as curvas de nível em parcelas com IQFP superior a 1, excepto se autorizado a executá-las de outra forma pela ELA.
 
 3 - O disposto nos números anteriores do presente artigo produz efeitos a partir de 1 de Outubro do ano do pedido de apoio.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 49/2013 - Diário da República n.º 24/2013, Série I de 2013-02-04](https://diariodarepublica.pt/dr/detalhe/portaria/49-2013-258077), em vigor a partir de 2013-02-05
 
 > Aditado pelo/a Artigo 2.º do/a [Portaria n.º 1234/2010 - Diário da República n.º 238/2010, Série I de 2010-12-10](https://diariodarepublica.pt/dr/detalhe/portaria/1234-2010-306889), em vigor a partir de 2010-12-11

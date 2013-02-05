@@ -14,7 +14,7 @@ e) Não efectuar queimadas;
 
 f) Manter as árvores, os muros de pedra posta e outros elementos patrimoniais importantes para a paisagem e ainda as sebes arbustivas ou arbóreas, de espécies autóctones, entre as parcelas e nas extremas, não tratando com herbicidas;
 
-g) Proteger os abrigos dos núcleos populacionais de morcegos, de acordo com as indicações da ELA, identificados cartograficamente pelo ICNB e de acordo com as indicações deste organismo;
+g) Proteger os abrigos dos núcleos populacionais de morcegos, identificados cartograficamente pelo ICNB e de acordo com as indicações do mesmo;
 
 h) Registar a localização de exemplares de sobreiro e azinheira em mau estado fitossanitário, transmitindo essa informação quando solicitado.
 
@@ -121,5 +121,7 @@ j) Garantir a renovação, através de regeneração natural ou plantação, dos
 l) Manter um encabeçamento máximo inferior ou igual 0,5 CN por hectare de superfície forrageira.
 
 6 - O disposto nos números anteriores do presente artigo produz efeitos a partir de 1 de Outubro do ano do pedido de apoio.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 49/2013 - Diário da República n.º 24/2013, Série I de 2013-02-04](https://diariodarepublica.pt/dr/detalhe/portaria/49-2013-258077), em vigor a partir de 2013-02-05
 
 > Aditado pelo/a Artigo 2.º do/a [Portaria n.º 1234/2010 - Diário da República n.º 238/2010, Série I de 2010-12-10](https://diariodarepublica.pt/dr/detalhe/portaria/1234-2010-306889), em vigor a partir de 2010-12-11

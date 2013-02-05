@@ -48,7 +48,7 @@ h) Eliminar as espécies invasoras lenhosas e alóctones, promovendo a sua errad
 
 a) Preservar os exemplares adultos das espécies alvos e proteger a respectiva regeneração natural, através da instalação de cercas ou protectores individuais;
 
-b) Promover o aumento das espécies arbóreas e alvo, através de adensamento sempre que necessário e de acordo com as indicações da ELA;
+b) Promover o aumento das espécies arbóreas e arbustivas alvo através de adensamento, sempre que necessário, e de acordo com as indicações da ELA;
 
 c) Não efectuar cortes da espécie alvo, excepto quando os exemplares estiverem afectados sanitariamente ou tendo em vista a condução de manchas de regeneração natural, a validar pela ELA;
 
@@ -114,11 +114,13 @@ d) Não efectuar os cortes da espécie alvo, excepto quando os exemplares estive
 
 e) (Revogada.)
 
-f) Controlar, em áreas sujeitas a pastoreio, o acesso de animais a zonas de regeneração natural através da colocação de cercas temporárias e protecções individuais e interditá-lo em áreas com exemplares e formações reliquiais.
+f) Controlar, em áreas sujeitas a pastoreio, o acesso de animais a zonas de regeneração natural através da colocação de cercas temporárias e protecções individuais e interditá-lo em áreas com exemplares e formações reliquiais;
 
 g) (Revogada.)
 
 8 - O disposto nos números anteriores do presente artigo produz efeitos a partir de 1 de Outubro do ano do pedido de apoio.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 49/2013 - Diário da República n.º 24/2013, Série I de 2013-02-04](https://diariodarepublica.pt/dr/detalhe/portaria/49-2013-258077), em vigor a partir de 2013-02-05
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1234/2010 - Diário da República n.º 238/2010, Série I de 2010-12-10](https://diariodarepublica.pt/dr/detalhe/portaria/1234-2010-306889), em vigor a partir de 2010-12-11
 
