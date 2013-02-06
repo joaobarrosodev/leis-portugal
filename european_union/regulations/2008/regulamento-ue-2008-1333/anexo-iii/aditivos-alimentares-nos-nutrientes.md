@@ -6,7 +6,9 @@
 | --- | --- | --- | --- | --- |
 | E 170 | Carbonato de cálcio | *quantum satis* | Todos os nutrientes | Sim |
 | E 260 | Ácido acético | *quantum satis* | Todos os nutrientes |  |
-| E 261 | Acetato de potássio | *quantum satis* | Todos os nutrientes |  |
+| [▼M18](http://publications.europa.eu/resource/celex/32013R0025) |  |  |  |  |
+| E 261 | Acetatos de potássio | *quantum satis* | Todos os nutrientes |  |
+| [▼M3](http://publications.europa.eu/resource/celex/32011R1130) |  |  |  |  |
 | E 262 | Acetatos de sódio | *quantum satis* | Todos os nutrientes |  |
 | E 263 | Acetato de cálcio | *quantum satis* | Todos os nutrientes |  |
 | E 270 | Ácido láctico | *quantum satis* | Todos os nutrientes |  |
@@ -135,8 +137,8 @@
 | E 1450 | Octenilsuccinato de amido sódico | *quantum satis* | Todos os nutrientes | Sim |
 | E 1451 | Amido oxidado acetilado | *quantum satis* | Todos os nutrientes | Sim |
 | E 1452 | Octenilsuccinato de amido alumínico | 35 000 mg/kg no género alimentício final | Em suplementos alimentares, tal como definidos na Directiva 2002/46/CE, em virtude da sua utilização em preparações de vitaminas, unicamente para fins de encapsulação | Sim |
-| E 1518 | Triacetato de glicerilo (triacetina) | (ver nota de rodapé) [(^1^)](http://publications.europa.eu/resource/cellar/0b34afb5-5452-4ca9-9c5a-d5d3ac0639f0.0018.03/DOC_1#E0066) | Todos os nutrientes | Sim, unicamente como agente de transporte |
-| E 1520 [(^1^)](http://publications.europa.eu/resource/cellar/0b34afb5-5452-4ca9-9c5a-d5d3ac0639f0.0018.03/DOC_1#E0066) | Propano-1,2-diol (propilenoglicol) | 1 000 mg/kg no género alimentício final (por transferência) | Todos os nutrientes | Sim, unicamente como agente de transporte |
+| E 1518 | Triacetato de glicerilo (triacetina) | (ver nota de rodapé) [(^1^)](http://publications.europa.eu/resource/cellar/5ef31bac-94f7-4426-ad9c-b9f80e3ce1eb.0018.03/DOC_1#E0068) | Todos os nutrientes | Sim, unicamente como agente de transporte |
+| E 1520 [(^1^)](http://publications.europa.eu/resource/cellar/5ef31bac-94f7-4426-ad9c-b9f80e3ce1eb.0018.03/DOC_1#E0068) | Propano-1,2-diol (propilenoglicol) | 1 000 mg/kg no género alimentício final (por transferência) | Todos os nutrientes | Sim, unicamente como agente de transporte |
 | (^1^)Teor máximo de E 1518 e E 1520 a partir de todas as fontes em géneros alimentícios 3 000 mg/kg (estremes ou em combinação com E 1505 e E 1517). No caso das bebidas, com excepção dos licores emulsionados, o teor máximo de E 1520 é de 1 000 mg/l a partir de todas as fontes. |  |  |  |  |
 
 — Aditivos alimentares adicionados aos nutrientes para uso em alimentos destinados a lactentes e crianças jovens, constantes do anexo II, parte E, ponto 13.1

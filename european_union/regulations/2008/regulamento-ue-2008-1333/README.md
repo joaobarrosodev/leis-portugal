@@ -22,3 +22,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-08-13 | REGULAMENTO (UE) N. o 675/2012 |
 | 2012-12-03 | REGULAMENTO (UE) N. o 1049/2012 e mais 1 ato |
 | 2012-12-28 | REGULAMENTO (UE) N. o 1147/2012 e mais 3 atos |
+| 2013-02-06 | REGULAMENTO (UE) N. o 25/2013 |

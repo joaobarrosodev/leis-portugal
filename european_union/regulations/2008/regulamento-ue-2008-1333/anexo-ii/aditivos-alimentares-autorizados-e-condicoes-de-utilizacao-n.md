@@ -555,7 +555,9 @@
 | E 220-228 | Dióxido de enxofre – sulfitos | 250 | (3) | Unicamente rodelas de limão em frasco |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 100 | (3) | Unicamente cerejas de polpa branca em frasco; milho doce embalado em vácuo |  |
 | E 260 | Ácido acético | *quantum satis* |  |  |  |
-| E 261 | Acetato de potássio | *quantum satis* |  |  |  |
+| [▼M18](http://publications.europa.eu/resource/celex/32013R0025) |  |  |  |  |  |
+| E 261 | Acetatos de potássio | *quantum satis* |  | Período de aplicação: A partir de 6 de fevereiro de 2013 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 262 | Acetatos de sódio | *quantum satis* |  |  |  |
 | E 263 | Acetato de cálcio | *quantum satis* |  |  |  |
 | E 270 | Ácido láctico | *quantum satis* |  |  |  |
@@ -1366,7 +1368,9 @@
 | (6): O ácido propiónico e os seus sais podem estar presentes em determinados produtos fermentados como resultado dos processos de fermentação em condições de boas práticas de fabrico |  |  |  |  |  |
 | **07.1.1** | **Pão preparado exclusivamente com os seguintes ingredientes: farinha de trigo, água, fermento ou massa levedada, sal** |  |  |  |  |
 | E 260 | Ácido acético | *quantum satis* |  |  |  |
-| E 261 | Acetato de potássio | *quantum satis* |  |  |  |
+| [▼M18](http://publications.europa.eu/resource/celex/32013R0025) |  |  |  |  |  |
+| E 261 | Acetatos de potássio | *quantum satis* |  | Período de aplicação: A partir de 6 de fevereiro de 2013 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 262 | Acetatos de sódio | *quantum satis* |  |  |  |
 | E 263 | Acetato de cálcio | *quantum satis* |  |  |  |
 | E 270 | Ácido láctico | *quantum satis* |  |  |  |
@@ -1385,7 +1389,9 @@
 | E 472f | Ésteres mistos acéticos e tartáricos de mono e diglicéridos de ácidos gordos | *quantum satis* |  |  |  |
 | **07.1.2** | ***Pain courant français; friss búzakenyér, fehér és félbarna kenyerek*** |  |  |  |  |
 | E 260 | Ácido acético | *quantum satis* |  |  |  |
-| E 261 | Acetato de potássio | *quantum satis* |  | Unicamente *friss búzakenyér, fehér és félbarna kenyerek* |  |
+| [▼M18](http://publications.europa.eu/resource/celex/32013R0025) |  |  |  |  |  |
+| E 261 | Acetatos de potássio | *quantum satis* |  | Unicamente *Friss búzakenyér, fehér és félbarna kenyerek* Período de aplicação: A partir de 6 de fevereiro de 2013 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 262 | Acetatos de sódio | *quantum satis* |  | Unicamente *friss búzakenyér, fehér és félbarna kenyerek* |  |
 | E 263 | Acetato de cálcio | *quantum satis* |  | Unicamente *friss búzakenyér, fehér és félbarna kenyerek* |  |
 | E 270 | Ácido láctico | *quantum satis* |  | Unicamente *friss búzakenyér, fehér és félbarna kenyerek* |  |
@@ -1480,7 +1486,9 @@
 | E 150a-d | Caramelos | *quantum satis* |  | Unicamente *breakfast sausages* com um teor mínimo de 6 % de cereais e *burger meat* com um teor mínimo de 4 % de cereais e/ou outros produtos vegetais misturados com a carne; nestes produtos, a carne é picada de tal forma que o tecido muscular e a gordura ficam completamente dispersos e a fibra forma uma emulsão com a gordura, conferindo aos produtos o seu aspecto típico |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 450 | (1) (3) | Unicamente *breakfast sausages; burger meat* com um teor mínimo de 4 % de cereais e/ou outros produtos vegetais misturados com a carne |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 450 | (1) (3) | Unicamente salsicha fresca, *longaniza fresca, butifarra fresca* |  |
-| E 261 | Acetato de potássio | *quantum satis* |  | Unicamente preparados pré-embalados de carne fresca picada |  |
+| [▼M18](http://publications.europa.eu/resource/celex/32013R0025) |  |  |  |  |  |
+| E 261 | Acetatos de potássio | *quantum satis* |  | Unicamente preparados pré-embalados de carne fresca picada Período de aplicação: A partir de 6 de fevereiro de 2013 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 262 | Acetatos de sódio | *quantum satis* |  | Unicamente preparados pré-embalados de carne fresca picada |  |
 | E 300 | Ácido ascórbico | *quantum satis* |  | Unicamente *gehakt* e preparados pré-embalados de carne fresca picada |  |
 | E 301 | Ascorbato de sódio | *quantum satis* |  | Unicamente *gehakt* e preparados pré-embalados de carne fresca picada |  |
@@ -2263,7 +2271,9 @@
 | **13.1.3** | **Alimentos à base de cereais e alimentos para bebés destinados a lactentes e crianças jovens, tal como definidos na Directiva 2006/125/CE** |  |  |  |  |
 | E 170 | Carbonato de cálcio | *quantum satis* |  | Unicamente alimentos à base de cereais e alimentos para bebés, unicamente para ajuste do pH |  |
 | E 260 | Ácido acético | *quantum satis* |  | Unicamente alimentos à base de cereais e alimentos para bebés, unicamente para ajuste do pH |  |
-| E 261 | Acetato de potássio | *quantum satis* |  | Unicamente alimentos à base de cereais e alimentos para bebés, unicamente para ajuste do pH |  |
+| [▼M18](http://publications.europa.eu/resource/celex/32013R0025) |  |  |  |  |  |
+| E 261 | Acetatos de potássio | *quantum satis* |  | Unicamente alimentos à base de cereais e alimentos para bebés, unicamente para ajuste do pH Período de aplicação: A partir de 6 de fevereiro de 2013 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 262 | Acetatos de sódio | *quantum satis* |  | Unicamente alimentos à base de cereais e alimentos para bebés, unicamente para ajuste do pH |  |
 | E 263 | Acetato de cálcio | *quantum satis* |  | Unicamente alimentos à base de cereais e alimentos para bebés, unicamente para ajuste do pH |  |
 | E 270 | Ácido láctico | *quantum satis* |  | Unicamente alimentos à base de cereais e alimentos para bebés, unicamente para ajuste do pH, unicamente a forma L(+) |  |

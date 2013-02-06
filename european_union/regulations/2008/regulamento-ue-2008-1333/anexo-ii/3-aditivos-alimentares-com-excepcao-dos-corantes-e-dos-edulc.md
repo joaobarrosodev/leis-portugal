@@ -6,10 +6,10 @@
 | E 200 | Ácido sórbico |
 | E 202 | Sorbato de potássio |
 | E 203 | Sorbato de cálcio |
-| E 210 | Ácido benzóico [(^1^)](http://publications.europa.eu/resource/cellar/0b34afb5-5452-4ca9-9c5a-d5d3ac0639f0.0018.03/DOC_1#E0046) |
-| E 211 | Benzoato de sódio [(^1^)](http://publications.europa.eu/resource/cellar/0b34afb5-5452-4ca9-9c5a-d5d3ac0639f0.0018.03/DOC_1#E0046) |
-| E 212 | Benzoato de potássio [(^1^)](http://publications.europa.eu/resource/cellar/0b34afb5-5452-4ca9-9c5a-d5d3ac0639f0.0018.03/DOC_1#E0046) |
-| E 213 | Benzoato de cálcio [(^1^)](http://publications.europa.eu/resource/cellar/0b34afb5-5452-4ca9-9c5a-d5d3ac0639f0.0018.03/DOC_1#E0046) |
+| E 210 | Ácido benzóico [(^1^)](http://publications.europa.eu/resource/cellar/5ef31bac-94f7-4426-ad9c-b9f80e3ce1eb.0018.03/DOC_1#E0046) |
+| E 211 | Benzoato de sódio [(^1^)](http://publications.europa.eu/resource/cellar/5ef31bac-94f7-4426-ad9c-b9f80e3ce1eb.0018.03/DOC_1#E0046) |
+| E 212 | Benzoato de potássio [(^1^)](http://publications.europa.eu/resource/cellar/5ef31bac-94f7-4426-ad9c-b9f80e3ce1eb.0018.03/DOC_1#E0046) |
+| E 213 | Benzoato de cálcio [(^1^)](http://publications.europa.eu/resource/cellar/5ef31bac-94f7-4426-ad9c-b9f80e3ce1eb.0018.03/DOC_1#E0046) |
 | E 214 | *p*-Hidroxibenzoato de etilo |
 | E 215 | *p*-Hidroxibenzoato de etilo sódico |
 | E 218 | *p*-Hidroxibenzoato de metilo |
@@ -31,7 +31,9 @@
 | E 251 | Nitrato de sódio |
 | E 252 | Nitrato de potássio |
 | E 260 | Ácido acético |
-| E 261 | Acetato de potássio |
+| [▼M18](http://publications.europa.eu/resource/celex/32013R0025) |  |
+| E 261 | Acetatos de potássio [(^4^)](http://publications.europa.eu/resource/cellar/5ef31bac-94f7-4426-ad9c-b9f80e3ce1eb.0018.03/DOC_1#E0049) |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |
 | E 262 | Acetatos de sódio |
 | E 263 | Acetato de cálcio |
 | E 270 | Ácido láctico |
@@ -192,9 +194,9 @@
 | E 554 | Silicato de alumínio e sódio |
 | E 555 | Silicato de alumínio e potássio |
 | [▼M5](http://publications.europa.eu/resource/celex/32012R0380) |  |
-| E 556 | Silicato de alumínio e cálcio [(^2^)](http://publications.europa.eu/resource/cellar/0b34afb5-5452-4ca9-9c5a-d5d3ac0639f0.0018.03/DOC_1#E0047) |
-| E 558 | Bentonite [(^3^)](http://publications.europa.eu/resource/cellar/0b34afb5-5452-4ca9-9c5a-d5d3ac0639f0.0018.03/DOC_1#E0048) |
-| E 559 | Silicato de alumínio (caulino) [(^3^)](http://publications.europa.eu/resource/cellar/0b34afb5-5452-4ca9-9c5a-d5d3ac0639f0.0018.03/DOC_1#E0048) |
+| E 556 | Silicato de alumínio e cálcio [(^2^)](http://publications.europa.eu/resource/cellar/5ef31bac-94f7-4426-ad9c-b9f80e3ce1eb.0018.03/DOC_1#E0047) |
+| E 558 | Bentonite [(^3^)](http://publications.europa.eu/resource/cellar/5ef31bac-94f7-4426-ad9c-b9f80e3ce1eb.0018.03/DOC_1#E0048) |
+| E 559 | Silicato de alumínio (caulino) [(^3^)](http://publications.europa.eu/resource/cellar/5ef31bac-94f7-4426-ad9c-b9f80e3ce1eb.0018.03/DOC_1#E0048) |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |
 | E 570 | Ácidos gordos |
 | E 574 | Ácido glucónico |
@@ -270,4 +272,4 @@
 | E 1519 | Álcool benzílico |
 | E 1520 | Propano-1,2-diol (propilenoglicol) |
 | E 1521 | Polietilenoglicol |
-| (^1^)O ácido benzóico pode estar presente em determinados produtos fermentados como resultado dos processos de fermentação em condições de boas práticas de fabrico. (^2^)autorizado até 31 de janeiro de 2014. (^3^)autorizado até 31 de maio de 2013. |  |
+| (^1^)O ácido benzóico pode estar presente em determinados produtos fermentados como resultado dos processos de fermentação em condições de boas práticas de fabrico. (^2^)autorizado até 31 de janeiro de 2014. (^3^)autorizado até 31 de maio de 2013. (^4^)Período de aplicação: A partir de 6 de fevereiro de 2013. |  |
