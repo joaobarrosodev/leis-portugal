@@ -71,3 +71,7 @@ p) «Concentração de riscos» qualquer exposição a riscos, designadamente a 
 q) «Subsector financeiro de menor dimensão» o subsector de um conglomerado financeiro com a média mais baixa, calculada de acordo com as regras da subalínea i) da alínea b) do n.º 2 do artigo 3.º, sendo que para este cálculo o subsector bancário e o subsector dos serviços de investimento são considerados conjuntamente;
 
 r) «Subsector financeiro de maior dimensão» o subsector de um conglomerado financeiro com a média mais elevada, calculada nos termos da alínea anterior.
+
+s) «Autoridades Europeias de Supervisão», a Autoridade Bancária Europeia, criada pelo Regulamento (UE) n.º 1093/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, a Autoridade Europeia dos Seguros e Pensões Complementares de Reforma, criada pelo Regulamento (UE) n.º 1094/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, e a Autoridade Europeia dos Valores Mobiliários e dos Mercados, criada pelo Regulamento (UE) n.º 1095/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 18/2013 - Diário da República n.º 26/2013, Série I de 2013-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2013-258114), em vigor a partir de 2013-02-07

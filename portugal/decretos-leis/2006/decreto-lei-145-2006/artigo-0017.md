@@ -23,3 +23,7 @@ vi) Quando o conglomerado financeiro seja um grupo sem uma empresa-mãe, ou em q
 3 - Em casos especiais, as autoridades de supervisão relevantes podem, de comum acordo, não aplicar os critérios do número anterior se a sua aplicação for inadequada, tendo em conta a estrutura do conglomerado financeiro e a importância relativa das suas actividades em diferentes países, e nomear uma autoridade de supervisão diferente como coordenador.
 
 4 - Nos casos referidos no número anterior, antes de tomarem uma decisão, as autoridades de supervisão relevantes dão ao conglomerado financeiro a oportunidade de se pronunciar sobre essa nomeação.
+
+5 - A identidade do coordenador é publicada no sítio na Internet do Comité Conjunto das Autoridades Europeias de Supervisão.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 18/2013 - Diário da República n.º 26/2013, Série I de 2013-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2013-258114), em vigor a partir de 2013-02-07

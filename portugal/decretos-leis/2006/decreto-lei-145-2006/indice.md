@@ -100,6 +100,8 @@
 
 [Artigo 38.º — Entrada em vigor](artigo-0038.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Adequação de fundos próprios](anexo/anexo.md)
 
 [Capítulo I — Princípios técnicos](anexo/capitulo-i.md)

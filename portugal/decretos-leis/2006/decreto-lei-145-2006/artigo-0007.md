@@ -14,4 +14,6 @@ b) As autoridades de supervisão que autorizaram as entidades regulamentadas do 
 
 c) As autoridades de supervisão dos Estados membros onde a companhia financeira mista tem a sua sede;
 
-d) A Comissão Europeia.
+d) O Comité Conjunto das Autoridades Europeias de Supervisão.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 18/2013 - Diário da República n.º 26/2013, Série I de 2013-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2013-258114), em vigor a partir de 2013-02-07

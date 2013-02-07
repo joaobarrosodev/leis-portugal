@@ -4,4 +4,8 @@
 
 2 - A verificação é efectuada a pedido da empresa-mãe, de qualquer das entidades sujeitas a supervisão complementar autorizadas na União Europeia ou por iniciativa própria.
 
-3 - A referida autoridade de supervisão consulta as demais autoridades de supervisão relevantes e o Comité dos Conglomerados Financeiros, cujas orientações aplicáveis tem em consideração.
+3 - A referida autoridade de supervisão consulta as demais autoridades de supervisão relevantes e o Comité Conjunto das Autoridades Europeias de Supervisão, cujas orientações aplicáveis tem em consideração na verificação da equivalência.
+
+4 - Caso uma das autoridades de supervisão relevantes discorde da decisão adotada ao abrigo do n.º 1, pode recorrer ao mecanismo de resolução de diferendos entre autoridades competentes, previsto nos Regulamentos (UE) n.os 1093/2010, 1094/2010 e 1095/2010, todos do Parlamento Europeu e do Conselho, de 24 de novembro de 2010.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 18/2013 - Diário da República n.º 26/2013, Série I de 2013-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2013-258114), em vigor a partir de 2013-02-07
