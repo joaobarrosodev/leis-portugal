@@ -12,4 +12,8 @@
 
 6 - A decisão referida no número anterior deve ser comunicada ao requerente e às demais autoridades competentes.
 
-7 - As decisões a que se referem os n.os 3 e 5 devem ser reconhecidas como vinculativas e aplicadas pelas autoridades competentes dos Estados membros em causa.
+7 - Se, antes do final do prazo previsto no n.º 3 ou da tomada de uma decisão conjunta, qualquer das autoridades competentes envolvidas tiver comunicado o assunto à Autoridade Bancária Europeia, nos termos do disposto no artigo 19.º do Regulamento (UE) n.º 1093/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, o Banco de Portugal deve aguardar pela decisão da Autoridade Bancária Europeia e tomar a sua decisão de acordo com ela.
+
+8 - As decisões a que se referem os n.os 3 e 5 devem ser reconhecidas como vinculativas e aplicadas pelas autoridades competentes dos Estados membros em causa.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 18/2013 - Diário da República n.º 26/2013, Série I de 2013-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2013-258114), em vigor a partir de 2013-02-07
