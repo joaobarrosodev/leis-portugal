@@ -16,13 +16,19 @@ f) Bancos centrais do Sistema Europeu de Bancos Centrais e outros organismos com
 
 g) Outras autoridades com competências para a supervisão dos sistemas de pagamentos.
 
-2 - O Banco de Portugal pode trocar informações, no âmbito de acordos de cooperação que haja celebrado, com autoridades de supervisão de Estados que não sejam membros da Comunidade Europeia, em regime de reciprocidade, quanto às informações necessárias à supervisão, em base individual ou consolidada, das instituições de crédito com sede em Portugal e das instituições de natureza equivalente com sede naqueles Estados.
+2 - O Banco de Portugal pode igualmente trocar informações com:
 
-3 - O Banco de Portugal pode ainda trocar informações com autoridades, organismos e pessoas que exerçam funções equivalentes às das autoridades mencionadas no proémio do n.º 1 e nas alíneas a) a c), f) e g) do mesmo número em países não membros da Comunidade Europeia, devendo observar-se o disposto no número anterior.
+a) A Autoridade Bancária Europeia, quanto às informações previstas nas diretivas europeias relevantes e no Regulamento (UE) n.º 1093/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010;
 
-4 - Ficam sujeitas a dever de segredo todas as autoridades, organismos e pessoas que participem nas trocas de informações referidas nos números anteriores.
+b) O Comité Europeu do Risco Sistémico, caso tais informações sejam relevantes para o exercício das suas atribuições legais, nos termos do disposto no Regulamento (UE) n.º 1092/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010.
 
-5 - As informações recebidas pelo Banco de Portugal nos termos do presente artigo só podem ser utilizadas:
+3 - O Banco de Portugal pode trocar informações, no âmbito de acordos de cooperação que haja celebrado, com autoridades de supervisão de Estados que não sejam membros da Comunidade Europeia, em regime de reciprocidade, quanto às informações necessárias à supervisão, em base individual ou consolidada, das instituições de crédito com sede em Portugal e das instituições de natureza equivalente com sede naqueles Estados.
+
+4 - O Banco de Portugal pode ainda trocar informações com autoridades, organismos e pessoas que exerçam funções equivalentes às das autoridades mencionadas no proémio do n.º 1 e nas alíneas a) a c), f) e g) do mesmo número em países não membros da Comunidade Europeia, devendo observar-se o disposto no número anterior.
+
+5 - Ficam sujeitas a dever de segredo todas as autoridades, organismos e pessoas que participem nas trocas de informações referidas nos números anteriores.
+
+6 - As informações recebidas pelo Banco de Portugal nos termos do presente artigo só podem ser utilizadas:
 
 a) Para exame das condições de acesso à actividade das instituições de crédito e das sociedades financeiras;
 
@@ -34,7 +40,9 @@ d) No âmbito de recursos interpostos de decisões do Ministro das Finanças ou 
 
 e) Para efeitos da política monetária e do funcionamento ou supervisão dos sistemas de pagamento.
 
-6 - O Banco de Portugal só pode comunicar informações que tenha recebido de entidades de outro Estado membro da Comunidade Europeia ou de países não membros com o consentimento expresso dessas entidades.
+7 - O Banco de Portugal só pode comunicar informações que tenha recebido de entidades de outro Estado membro da Comunidade Europeia ou de países não membros com o consentimento expresso dessas entidades.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 18/2013 - Diário da República n.º 26/2013, Série I de 2013-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2013-258114), em vigor a partir de 2013-02-07
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 140-A/2010 - Diário da República n.º 252/2010, 2º Suplemento, Série I de 2010-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-a-2010-617129), em vigor a partir de 2010-12-31, produz efeitos a partir de 2010-12-31
 

@@ -1,4 +1,4 @@
-###### Artigo 199.º-D — Actividade, na Comunidade Europeia, de empresas de investimento com sede em Portugal
+###### Artigo 199.º-D — Atividade na União Europeia de empresas de investimento com sede em Portugal
 
 1 - O estabelecimento de sucursais e a prestação de serviços em outros Estados membros da União Europeia por empresas de investimento com sede em Portugal rege-se, com as necessárias adaptações, pelo disposto no artigo 36.º, no n.º 1 do artigo 37.º, nos n.os 1 a 3 do artigo 38.º e nos artigos 39.º, 40.º-A e 43.º, com as modificações seguintes:
 
@@ -25,6 +25,10 @@ h) Na sequência da comunicação a que se refere o n.º 2 do artigo 43.º, a id
 4 - Para efeitos dos números anteriores, entende-se como autoridade de supervisão do Estado membro de acolhimento aquela que, no Estado membro da Comunidade Europeia em causa, tiver sido designada como ponto de contacto nos termos do artigo 56.º da Directiva n.º 2004/39/CE, do Parlamento Europeu e do Conselho, de 21 de Abril.
 
 5 - Se, relativamente a empresas de investimento com sede em Portugal, o Banco de Portugal ou a Comissão do Mercado de Valores Mobiliários forem notificados de que estas infringem disposições legais ou regulamentares cuja verificação não cabe à autoridade de supervisão do Estado membro de acolhimento, o Banco de Portugal ou a Comissão do Mercado de Valores Mobiliários tomam as medidas necessárias e adequadas para pôr fim à irregularidade.
+
+6 - As medidas adotadas ao abrigo do número anterior são comunicadas pela Comissão do Mercado de Valores Mobiliários à autoridade de supervisão do Estado membro de acolhimento e à Autoridade Europeia dos Valores Mobiliários e dos Mercados.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 18/2013 - Diário da República n.º 26/2013, Série I de 2013-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2013-258114), em vigor a partir de 2013-02-07
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 140-A/2010 - Diário da República n.º 252/2010, 2º Suplemento, Série I de 2010-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-a-2010-617129), em vigor a partir de 2010-12-31, produz efeitos a partir de 2010-12-31
 

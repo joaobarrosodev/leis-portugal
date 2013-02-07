@@ -10,11 +10,13 @@
 
 5 - Para efeitos do disposto no número anterior, o Banco de Portugal deve:
 
-a) Participar nas actividades do Comité das Autoridades Europeias de Supervisão Bancária;
+a) Participar nas atividades da Autoridade Bancária Europeia;
 
-b) Seguir as orientações, recomendações, normas e outras medidas acordadas pelo Comité das Autoridades Europeias de Supervisão Bancária e, caso não o faça, indicar os fundamentos da sua decisão.
+b) Seguir as orientações e recomendações da Autoridade Bancária Europeia ou, quando não o faça, indicar os fundamentos da sua decisão.
 
-6 - O mandato conferido ao Banco de Portugal nos termos da lei portuguesa não prejudica o desempenho das suas funções enquanto membro do Comité das Autoridades Europeias de Supervisão Bancária ou nos termos da Directiva n.º 2006/48/CE, do Parlamento Europeu e do Conselho, de 14 de Junho.
+6 - O mandato conferido ao Banco de Portugal nos termos da lei portuguesa não prejudica o desempenho das suas funções no âmbito da Autoridade Bancária Europeia ou nos termos da Diretiva n.º 2006/48/CE, do Parlamento Europeu e do Conselho, de 14 de junho de 2006.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 18/2013 - Diário da República n.º 26/2013, Série I de 2013-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2013-258114), em vigor a partir de 2013-02-07
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 31-A/2012 - Diário da República n.º 30/2012, 1º Suplemento, Série I de 2012-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-a-2012-314946), em vigor a partir de 2012-02-15
 

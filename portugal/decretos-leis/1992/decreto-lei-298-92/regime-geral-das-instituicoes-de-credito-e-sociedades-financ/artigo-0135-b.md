@@ -2,9 +2,9 @@
 
 1 - O Banco de Portugal, na qualidade de autoridade responsável pelo exercício da supervisão em base consolidada, deve estabelecer colégios de autoridades de supervisão para facilitar o exercício das funções referidas nos artigos 135.º-A e 137.º-A e, sob reserva dos requisitos previstos no artigo 82.º, deve, se for caso disso, assegurar a coordenação e a cooperação adequadas com as autoridades competentes relevantes de países terceiros.
 
-2 - Os colégios de autoridades de supervisão devem servir como quadro de actuação para que o Banco de Portugal e as outras autoridades competentes possam desempenhar as seguintes funções, em estreita cooperação:
+2 - Os colégios de autoridades de supervisão devem servir como quadro de atuação para que o Banco de Portugal, as outras autoridades competentes e a Autoridade Bancária Europeia possam desempenhar as seguintes funções, em estreita cooperação:
 
-a) Intercâmbio de informação;
+a) Intercâmbio de informação entre si e com a Autoridade Bancária Europeia, nos termos do artigo 21.º do Regulamento (UE) n.º 1093/ 2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010;
 
 b) Acordo sobre a distribuição voluntária de funções e a delegação voluntária de responsabilidades, se for caso disso;
 
@@ -30,6 +30,8 @@ c) Os bancos centrais dos Estados membros onde estejam estabelecidas as filiais 
 
 d) As autoridades competentes de países terceiros onde estejam estabelecidas as filiais e sucursais previstas nas alíneas anteriores e sob reserva dos requisitos previstos no artigo 82.º
 
+e) A Autoridade Bancária Europeia.
+
 6 - O Banco de Portugal, na qualidade de autoridade responsável pelo exercício da supervisão em base consolidada:
 
 a) Preside às reuniões dos colégios de supervisores e decide que autoridades competentes devem participar em reuniões ou actividades do colégio;
@@ -38,6 +40,8 @@ b) Deve manter todos os membros do colégio de supervisores plenamente informado
 
 7 - Nas suas decisões, o Banco de Portugal deve ter em conta a relevância da actividade de supervisão a planear ou coordenar, em especial o impacte potencial na estabilidade do sistema financeiro dos Estados membros interessados a que se refere o n.º 3 do artigo 93.º e as obrigações a que se refere o artigo 40.º-A.
 
-8 - O Banco de Portugal deve, sob reserva do dever de segredo imposto pelo artigo 80.º, informar o Comité das Autoridades Europeias de Supervisão Bancária das actividades dos colégios de autoridades de supervisão, incluindo em situações de emergência, e comunicar àquele Comité toda a informação que seja de particular relevância para fins de convergência da supervisão.
+8 - O Banco de Portugal deve, sem prejuízo do dever de segredo imposto pelo artigo 80.º, informar a Autoridade Bancária Europeia das atividades dos colégios de autoridades de supervisão, inclusive em situações de emergência, e comunicar àquela Autoridade todas as informações de particular relevância para a convergência da supervisão.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 18/2013 - Diário da República n.º 26/2013, Série I de 2013-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2013-258114), em vigor a partir de 2013-02-07
 
 > Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 140-A/2010 - Diário da República n.º 252/2010, 2º Suplemento, Série I de 2010-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-a-2010-617129), em vigor a partir de 2010-12-31, produz efeitos a partir de 2010-12-31

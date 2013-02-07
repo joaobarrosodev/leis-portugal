@@ -12,12 +12,14 @@ b) A pedido de qualquer das entidades sujeitas a supervisão autorizadas na Uni�
 
 c) Por iniciativa própria.
 
-4 - O Banco de Portugal deve consultar as demais autoridades de supervisão das referidas filiais e o Comité Bancário Europeu.
+4 - O Banco de Portugal deve consultar as demais autoridades de supervisão das referidas filiais e a Autoridade Bancária Europeia.
 
 5 - Na ausência de uma supervisão equivalente, aplicam-se, por analogia, as disposições da presente secção.
 
 6 - Em alternativa ao disposto no número anterior, o Banco de Portugal, quando for a autoridade responsável e após consulta às autoridades referidas no n.º 3, pode adoptar outros métodos adequados que permitam atingir os objectivos da supervisão numa base consolidada, nomeadamente exigindo a constituição de uma companhia financeira sediada na União Europeia e aplicando-lhe as disposições sobre a supervisão numa base consolidada.
 
-7 - No caso referido no número anterior, o Banco de Portugal notifica às autoridades de supervisão referidas no n.º 3 e à Comissão Europeia os métodos adoptados.
+7 - No caso previsto no número anterior, o Banco de Portugal notifica as autoridades de supervisão referidas no n.º 3, a Comissão Europeia e a Autoridade Bancária Europeia dos métodos adotados.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 18/2013 - Diário da República n.º 26/2013, Série I de 2013-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2013-258114), em vigor a partir de 2013-02-07
 
 > Aditado pelo/a Artigo 35.º do/a [Decreto-Lei n.º 145/2006 - Diário da República n.º 146/2006, Série I de 2006-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2006-539387), em vigor a partir de 2006-08-15

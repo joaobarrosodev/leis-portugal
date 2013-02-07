@@ -398,6 +398,8 @@
 
 [Artigo 122.º — Instituições de crédito autorizadas em outros países comunitários](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0122.md)
 
+[Artigo 122.º-A — Cooperação com autoridades de supervisão de outros Estados Membros da União Europeia](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0122-a.md)
+
 [Artigo 123.º — Deveres das instituições autorizadas em outros países comunitários](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0123.md)
 
 [Artigo 124.º — Inspecção pelas autoridades do país de origem](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0124.md)
@@ -712,11 +714,13 @@
 
 [Artigo 199.º-C — Autorização de empresas de investimento com sede em Portugal](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0199-c.md)
 
-### Capítulo III — Actividade, na Comunidade Europeia, de empresas de investimento com sede em Portugal
+### Capítulo III — Atividade na União Europeia de empresas de investimento com sede em Portugal
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 18/2013 - Diário da República n.º 26/2013, Série I de 2013-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2013-258114), em vigor a partir de 2013-02-07
 
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 232/96 - Diário da República n.º 281/1996, Série I-A de 1996-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-1996-186546), em vigor a partir de 1997-02-03
 
-[Artigo 199.º-D — Actividade, na Comunidade Europeia, de empresas de investimento com sede em Portugal](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0199-d.md)
+[Artigo 199.º-D — Atividade na União Europeia de empresas de investimento com sede em Portugal](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0199-d.md)
 
 ### Capítulo IV — Actividade, em Portugal, de empresas de investimento com sede em outros Estados membros da Comunidade Europeia
 

@@ -12,6 +12,10 @@
 
 6 - As disposições a que se refere o n.º 3 são as relativas ao registo das operações e à conservação de documentos, aos deveres gerais de informação, à execução de ordens nas melhores condições, ao tratamento de ordens de clientes, à informação sobre ofertas de preços firmes e operações realizadas fora de mercado regulamentado ou de sistema de negociação multilateral e à informação à Comissão do Mercado de Valores Mobiliários sobre operações.
 
+7 - As comunicações e medidas adotadas pelo Banco de Portugal ou pela Comissão do Mercado de Valores Mobiliários ao abrigo do presente artigo são comunicadas pela Comissão do Mercado de Valores Mobiliários à Autoridade Europeia dos Valores Mobiliários e dos Mercados.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 18/2013 - Diário da República n.º 26/2013, Série I de 2013-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2013-258114), em vigor a partir de 2013-02-07
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, 2º Suplemento, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2002 - Diário da República n.º 223/2002, Série I-A de 2002-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2002-646111), em vigor a partir de 2002-10-01
