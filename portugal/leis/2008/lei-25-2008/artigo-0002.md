@@ -70,6 +70,10 @@ a) Constituição de sociedades, outras pessoas colectivas ou centros de interes
 
 b) Desempenho de funções de administrador, secretário ou sócio de uma sociedade ou de outra pessoa colectiva ou de posição similar num centro de interesses colectivos sem personalidade jurídica;
 
-10) «Unidade de Informação Financeira», a unidade central nacional com competência para receber, analisar e difundir a informação suspeita de branqueamento ou de financiamento do terrorismo, instituída pelo Decreto-Lei n.º 304/2002, de 13 de Dezembro.
+10) «Unidade de Informação Financeira», a unidade central nacional com competência para receber, analisar e difundir a informação suspeita de branqueamento ou de financiamento do terrorismo, instituída pelo Decreto-Lei n.º 304/2002, de 13 de Dezembro;
+
+11) «Autoridades Europeias de Supervisão», a Autoridade Bancária Europeia, criada pelo Regulamento (UE) n.º 1093/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, a Autoridade Europeia dos Seguros e Pensões Complementares de Reforma, criada pelo Regulamento (UE) n.º 1094/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, e a Autoridade Europeia dos Valores Mobiliários e dos Mercados, criada pelo Regulamento (UE) n.º 1095/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010.
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 18/2013 - Diário da República n.º 26/2013, Série I de 2013-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2013-258114), em vigor a partir de 2013-02-07
 
 > Retificado pelo/a [Declaração de Rectificação n.º 41/2008 - Diário da República n.º 149/2008, Série I de 2008-08-04](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/41-2008-454533), produz efeitos a partir de 2008-06-10

@@ -98,6 +98,8 @@
 
 [Artigo 40.º — Dever de comunicação das autoridades](artigo-0040.md)
 
+[Artigo 40.º-A — Cooperação com as Autoridades Europeias de Supervisão](artigo-0040-a.md)
+
 ### Capítulo IV — Informação e estatística
 
 [Artigo 41.º — Acesso à informação](artigo-0041.md)
@@ -158,7 +160,7 @@
 
 [Artigo 63.º — Delegação de poderes do Procurador-Geral da República](artigo-0063.md)
 
-[Artigo 64.º — Informações à Comissão Europeia e aos Estados membros](artigo-0064.md)
+[Artigo 64.º — Informações às Autoridades Europeias de Supervisão, à Comissão Europeia e aos Estados Membros](artigo-0064.md)
 
 [Artigo 65.º — Norma revogatória](artigo-0065.md)
 
