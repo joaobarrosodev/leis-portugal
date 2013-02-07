@@ -17,3 +17,7 @@ e) Exercer as demais funções e atribuições previstas no presente decreto-lei
 3 - No exercício das suas funções de supervisão, o Instituto de Seguros de Portugal emite instruções e recomendações para que sejam sanadas as irregularidades detectadas.
 
 4 - Sempre que as entidades gestoras de fundos de pensões não cumpram, em prejuízo dos interesses dos participantes e beneficiários, as instruções e recomendações referidas no número anterior, o Instituto de Seguros de Portugal pode, consoante a gravidade da situação, restringir ou proibir-lhes o exercício da actividade de gestão de fundos de pensões.
+
+5 - O Instituto de Seguros de Portugal comunica à Autoridade Europeia dos Seguros e Pensões Complementares de Reforma qualquer decisão de restrição ou proibição aplicada a entidades gestoras de planos de pensões profissionais.
+
+> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 18/2013 - Diário da República n.º 26/2013, Série I de 2013-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2013-258114), em vigor a partir de 2013-02-07

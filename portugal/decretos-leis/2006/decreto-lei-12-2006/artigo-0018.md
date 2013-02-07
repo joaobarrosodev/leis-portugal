@@ -7,3 +7,7 @@
 a) Os termos da obrigação de envio, pelas entidades gestoras de fundos de pensões, dos documentos que suportam os elementos a registar;
 
 b) As formas de publicidade dos dados registados.
+
+3 - O Instituto de Seguros de Portugal comunica à Autoridade Europeia dos Seguros e Pensões Complementares de Reforma o registo dos fundos de pensões profissionais e respectivas entidades gestoras constituídas em Portugal, incluindo, em caso de atividade transfronteiriça, os Estados Membros em que operam.
+
+> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 18/2013 - Diário da República n.º 26/2013, Série I de 2013-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2013-258114), em vigor a partir de 2013-02-07
