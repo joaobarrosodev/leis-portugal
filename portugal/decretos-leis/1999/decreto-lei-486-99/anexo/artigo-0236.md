@@ -12,7 +12,7 @@ a) Valores mobiliários referidos nas alíneas a), b), c), d), f), g), h), i), j
 
 b) Acções oferecidas, atribuídas ou a atribuir gratuitamente a accionistas existentes e dividendos pagos sob a forma de acções da mesma categoria das acções em relação às quais são pagos os dividendos, desde que as referidas acções sejam da mesma categoria que as acções já admitidas à negociação no mesmo mercado regulamentado e esteja disponível um documento com informações sobre o número e a natureza das acções, bem como sobre as razões e características da oferta;
 
-c) Valores mobiliários oferecidos, atribuídos ou a atribuir a membros dos órgãos de administração ou a trabalhadores, actuais ou antigos, pelo empregador ou por uma sociedade dominada por este, desde que os referidos valores mobiliários sejam da mesma categoria que os valores mobiliários já admitidos à negociação no mesmo mercado regulamentado e esteja disponível um documento com informações sobre o número e a natureza dos valores mobiliários, bem como sobre as razões e características da oferta;
+c) Valores mobiliários oferecidos, atribuídos ou a atribuir a membros dos órgãos de administração ou a trabalhadores, atuais ou pretéritos, pelo empregador, por uma sociedade em relação de domínio ou de grupo com este ou por uma sociedade sujeita a domínio comum, desde que os referidos valores mobiliários sejam da mesma categoria que os valores mobiliários já admitidos à negociação no mesmo mercado regulamentado e esteja disponível um documento com informações sobre o número e a natureza dos valores mobiliários, bem como sobre as razões e características da oferta;
 
 d) Acções que representem, ao longo de um período de 12 meses, menos de 10% do número de acções da mesma categoria já admitidas à negociação no mesmo mercado regulamentado;
 
@@ -35,6 +35,8 @@ vi) O sumário referido na subalínea anterior seja disponibilizado ao público;
 vii) O conteúdo do sumário cumpra o disposto no artigo 135.º-A e que, bem assim, refira onde pode ser obtido o prospecto mais recente e onde está disponível a informação financeira publicada pelo emitente de acordo com as suas obrigações de divulgação.
 
 3 - Nos casos das alíneas a), b), i) e j) do artigo 111.º, o requerente de pedido de admissão tem o direito de elaborar um prospecto, ficando este sujeito às regras do presente Código e dos diplomas que o complementem.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 18/2013 - Diário da República n.º 26/2013, Série I de 2013-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2013-258114), em vigor a partir de 2013-02-07, produz efeitos a partir de 2013-02-07
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 

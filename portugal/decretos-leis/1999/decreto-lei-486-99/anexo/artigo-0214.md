@@ -8,11 +8,13 @@ b) Ordenar à entidade gestora de mercado regulamentado ou de sistema de negocia
 
 c) Estender a suspensão ou a exclusão a todos os mercados regulamentados e sistemas de negociação multilateral onde instrumentos financeiros da mesma categoria são negociados.
 
-2 - Imediatamente após ordem de suspensão ou exclusão da negociação em mercado regulamentado, ao abrigo do número anterior, a CMVM torna pública a respectiva decisão e informa as autoridades competentes dos outros Estados membros da União Europeia.
+2 - Imediatamente após uma ordem de suspensão ou exclusão da negociação em mercado regulamentado, ao abrigo do número anterior, a CMVM torna pública a respetiva decisão e informa a Autoridade Europeia dos Valores Mobiliários e dos Mercados e as autoridades competentes dos outros Estados membros da União Europeia.
 
 3 - (Revogado).
 
 4 - (Revogado).
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 18/2013 - Diário da República n.º 26/2013, Série I de 2013-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2013-258114), em vigor a partir de 2013-02-07, produz efeitos a partir de 2013-02-07
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 

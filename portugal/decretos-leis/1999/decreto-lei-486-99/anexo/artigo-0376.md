@@ -16,7 +16,11 @@ d) Formação de quadros e troca de experiências no âmbito das respectivas atr
 
 4 - A cooperação a que se refere o presente artigo deve ser desenvolvida nos termos da lei, do direito comunitário e das convenções internacionais que vinculam o Estado Português.
 
-5 - O disposto no presente artigo é aplicável, com as necessárias adaptações, às relações decorrentes da participação da CMVM em organizações internacionais.
+5 - A CMVM comunica à Autoridade Europeia dos Valores Mobiliários e dos Mercados a celebração de acordos de cooperação para a troca de informações com instituições congéneres ou equiparadas de Estados que não sejam membros da União Europeia.
+
+6 - O disposto no presente artigo é aplicável, com as necessárias adaptações, às relações decorrentes da participação da CMVM em organizações internacionais.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 18/2013 - Diário da República n.º 26/2013, Série I de 2013-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2013-258114), em vigor a partir de 2013-02-07, produz efeitos a partir de 2013-02-07
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 

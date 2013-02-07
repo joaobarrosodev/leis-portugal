@@ -14,8 +14,12 @@ ii) Em caso de falência da respectiva instituição de crédito, os referidos m
 
 3 - O prospecto de base deve ser complementado, se necessário, com informação actualizada sobre o emitente e sobre os valores mobiliários que são objecto de oferta pública, através de adenda.
 
-4 - Quando as condições finais da oferta não estiverem incluídas no prospecto de base ou numa adenda, devem as mesmas ser divulgadas aos investidores e comunicadas à CMVM logo que tal seja viável e, se possível, antes do início da oferta.
+4 - Quando as condições finais da oferta não estiverem incluídas no prospeto de base ou numa adenda, devem as mesmas ser, logo que viável e, se possível, antes do início da oferta, divulgadas aos investidores e comunicadas à CMVM e, quando for o caso, às autoridades competentes dos Estados Membros de acolhimento.
 
-5 - O conteúdo do prospecto de base e das respectivas condições finais e a divulgação destas obedecem ao disposto no Regulamento (CE) n.º 809/2004, da Comissão, de 29 de Abril.
+5 - As condições finais contêm apenas informações relativas à nota sobre os valores mobiliários e não podem ser usadas como adenda ao prospeto de base.
+
+6 - O conteúdo do prospecto de base e das respectivas condições finais e a divulgação destas obedecem ao disposto no Regulamento (CE) n.º 809/2004, da Comissão, de 29 de Abril.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 18/2013 - Diário da República n.º 26/2013, Série I de 2013-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2013-258114), em vigor a partir de 2013-02-07, produz efeitos a partir de 2013-02-07
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 52/2006 - Diário da República n.º 53/2006, Série I-A de 2006-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337), em vigor a partir de 2006-03-16

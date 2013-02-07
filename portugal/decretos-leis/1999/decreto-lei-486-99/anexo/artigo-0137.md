@@ -8,4 +8,12 @@
 
 4 - [Revogado].
 
+5 - Para efeitos do Regulamento referido no n.º 1:
+
+a) O modelo proporcionado para as emissões de direitos aplica-se às ofertas de ações de sociedades cujas ações da mesma categoria estejam admitidas à negociação em mercado regulamentado ou num sistema de negociação multilateral que cumpra os requisitos ali fixados, desde que o emitente não tenha limitado ou suprimido um direito de preferência dos acionistas previsto na lei;
+
+b) Considera-se sociedade com capitalização reduzida aquela cujas ações admitidas à negociação em mercado regulamentado apresentem capitalização média inferior a (euro) 100 000 000 com base no preço de fecho do ano nos três anos civis precedentes.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 18/2013 - Diário da República n.º 26/2013, Série I de 2013-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2013-258114), em vigor a partir de 2013-02-07, produz efeitos a partir de 2013-02-07
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 52/2006 - Diário da República n.º 53/2006, Série I-A de 2006-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337), em vigor a partir de 2006-03-16

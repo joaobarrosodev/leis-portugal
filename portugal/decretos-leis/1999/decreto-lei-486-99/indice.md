@@ -144,6 +144,8 @@
 
 [Artigo 29.º — Efeitos](anexo/artigo-0029.md)
 
+[Artigo 29.º-A — Prazos](anexo/artigo-0029-a.md)
+
 ### Capítulo V — Investidores
 
 [Artigo 30.º — Investidores qualificados](anexo/artigo-0030.md)
@@ -350,6 +352,8 @@
 
 #### Secção I — Princípios gerais
 
+[Artigo 110.º-B — Ofertas públicas de distribuição em cascata](anexo/artigo-0110-b.md)
+
 [Artigo 108.º — Direito aplicável](anexo/artigo-0108.md)
 
 [Artigo 109.º — Oferta pública](anexo/artigo-0109.md)
@@ -456,7 +460,7 @@
 
 [Artigo 145.º-A — Autoridade competente em ofertas públicas de aquisição](anexo/artigo-0145-a.md)
 
-[Artigo 146.º — Âmbito comunitário do prospecto](anexo/artigo-0146.md)
+[Artigo 146.º — Prospeto de âmbito europeu](anexo/artigo-0146.md)
 
 [Artigo 147.º — Emitentes não comunitários](anexo/artigo-0147.md)
 
@@ -778,7 +782,7 @@
 
 [Artigo 253.º — Informação sobre ofertas](anexo/artigo-0253.md)
 
-[Artigo 254.º — Classes de acções](anexo/artigo-0254.md)
+[Artigo 254.º — Classes de ações](anexo/artigo-0254.md)
 
 [Artigo 255.º — Actualização e retirada das ofertas](anexo/artigo-0255.md)
 
@@ -1275,6 +1279,8 @@
 [Artigo 377.º — Cooperação e assistência no quadro da União Europeia](anexo/artigo-0377.md)
 
 [Artigo 377.º-A — Medidas cautelares na cooperação internacional](anexo/artigo-0377-a.md)
+
+[Artigo 377.º-B — Cooperação no âmbito do Sistema Europeu de Supervisores Financeiros](anexo/artigo-0377-b.md)
 
 ## Título VIII — Crimes e ilícitos de mera ordenação social
 

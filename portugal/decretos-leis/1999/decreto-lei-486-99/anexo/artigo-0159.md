@@ -8,4 +8,8 @@ b) A aceitação da aquisição ou subscrição de valores mobiliários possa se
 
 2 - Logo que sejam apurados, o preço definitivo da oferta e o número dos valores mobiliários devem ser comunicados à CMVM e divulgados nos termos do artigo 140.º
 
+3 - Sempre que os valores mobiliários objeto de oferta pública sejam garantidos por um Estado Membro, o oferente pode omitir a informação relativa a esse garante no caso de optar por elaborar um prospeto.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 18/2013 - Diário da República n.º 26/2013, Série I de 2013-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2013-258114), em vigor a partir de 2013-02-07, produz efeitos a partir de 2013-02-07
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 52/2006 - Diário da República n.º 53/2006, Série I-A de 2006-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337), em vigor a partir de 2006-03-16
