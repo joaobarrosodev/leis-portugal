@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2010-10-08 | REGULAMENTO (UE) N. o 837/2010 |
 | 2011-07-23 | REGULAMENTO (UE) N. o 661/2011 |
 | 2012-08-07 | REGULAMENTO (UE) N. o 674/2012 |
+| 2013-02-07 | REGULAMENTO (UE) N. o 57/2013 |
