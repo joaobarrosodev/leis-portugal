@@ -1,0 +1,3 @@
+###### Artigo 10.º — Proteção de dados
+
+Os Estados-Membros asseguram que o tratamento de dados pessoais efetuado ao abrigo do presente regulamento respeite o disposto na Diretiva 95/46/CE. Asseguram, em especial, que o tratamento de dados pessoais necessário para a concessão de licenças nos termos do artigo 4.º, n.^os^ 2 e 6, e do artigo 7.º do presente regulamento ou para o registo de transações nos termos dos artigos 4.º, n.º 3, e dos artigos 8.º e 17.º do presente regulamento, bem como a participação de transações suspeitas nos termos do artigo 9.º do presente regulamento, respeitem o disposto na Diretiva 95/46/CE.
