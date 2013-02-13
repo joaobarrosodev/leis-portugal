@@ -1,10 +1,14 @@
-###### 15.º
+###### Artigo 15.º
 
-1 - No caso de não regularização de qualquer factura, na data do seu vencimento, ao montante em dívida passam a acrescer juros de mora à taxa de 11,58 % ao ano.
+1 - Caso qualquer fatura não tenha sido regularizada na data do seu vencimento, o montante em dívida começará a vencer juros de mora à taxa de 10,89% ao ano.
 
 2 - A taxa de juros de mora a que se refere o número anterior é uma taxa simples, calculada dia a dia sobre o montante em dívida.
 
 3 - Os juros são calculados e facturados em euros.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 61/2013 - Diário da República n.º 30/2013, Série I de 2013-02-12](https://diariodarepublica.pt/dr/detalhe/portaria/61-2013-258723), em vigor a partir de 2013-02-13, produz efeitos a partir de 2013-01-01
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 15/2011 - Diário da República n.º 4/2011, Série I de 2011-01-06](https://diariodarepublica.pt/dr/detalhe/portaria/15-2011-485609), produz efeitos a partir de 2011-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 223/2010 - Diário da República n.º 76/2010, Série I de 2010-04-20](https://diariodarepublica.pt/dr/detalhe/portaria/223-2010-613245), em vigor a partir de 2010-04-21, produz efeitos a partir de 2010-01-01
 

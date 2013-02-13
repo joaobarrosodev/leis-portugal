@@ -30,7 +30,7 @@
 
 [Artigo 14.º](artigo-0014.md)
 
-[15.º](artigo-0015.md)
+[Artigo 15.º](artigo-0015.md)
 
 [16.º](16.md)
 

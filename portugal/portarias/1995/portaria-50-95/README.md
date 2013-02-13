@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1995-01-20 | Portaria n.º 50/95 |
 | 2010-04-21 | leis-portugal (ato por identificar) |
+| 2013-02-13 | Portaria n.º 61/2013 |
