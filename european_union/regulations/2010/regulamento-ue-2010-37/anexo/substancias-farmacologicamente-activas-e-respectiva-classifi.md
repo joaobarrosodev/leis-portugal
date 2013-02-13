@@ -340,8 +340,9 @@
 | [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Febantel | Soma de resíduos extractáveis que podem ser oxidados em oxfendazole-sulfona | Todos os ruminantes, suínos, equídeos | 50 μg/kg 50 μg/kg 500 μg/kg 50 μg/kg | Músculo Tecido adiposo Fígado Rim | No tocante aos suínos, o LMR para tecido adiposo refere-se a «pele e tecido adiposo em proporções naturais» | Agentes antiparasitários/Agentes activos contra os endoparasitas |
 | Todos os ruminantes | 10 μg/kg | Leite |  |  |  |  |
-| Fenbendazol | Soma de resíduos extractáveis que podem ser oxidados em oxfendazole-sulfona | Todos os ruminantes, suínos, equídeos | 50 μg/kg 50 μg/kg 500 μg/kg 50 μg/kg | Músculo Tecido adiposo Fígado Rim | No tocante aos suínos, o LMR para tecido adiposo refere-se a «pele e tecido adiposo em proporções naturais» | Agentes antiparasitários/Agentes activos contra os endoparasitas |
-| Todos os ruminantes | 10 μg/kg | Leite |  |  |  |  |
+| [▼M20](http://publications.europa.eu/resource/celex/32012R1161) |  |  |  |  |  |  |
+| Fenbendazol | Soma de resíduos extratáveis que podem ser oxidados em oxfendazole-sulfona | Todas as espécies destinadas à produção de alimentos, à exceção de peixes de barbatana | 50 μg/kg 50 μg/kg 500 μg/kg 50 μg/kg 10 μg/kg 1 300 μg/kg | Músculo Tecido adiposo Fígado Rim Leite Ovos | Para suínos e aves de capoeira, o LMR para o tecido adiposo refere-se a «pele e tecido adiposo em proporções naturais» | Agentes antiparasitários/Agentes ativos contra os endoparasitas |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Fenilalanina | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Fenol | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | [▼M8](http://publications.europa.eu/resource/celex/32012R0084) |  |  |  |  |  |  |
@@ -384,9 +385,9 @@
 | Fosfato de alumínio | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Fosfato de cálcio | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Fosfato de magnésio | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
-| Foxima | Foxima | Ovinos | 50 μg/kg 400 μg/kg 50 μg/kg | Músculo Tecido adiposo Rim | Não utilizar em animais produtores de leite para consumo humano | Agentes antiparasitários/Agentes activos contra os ectoparasitas |
-| Suínos | 20 μg/kg 700 μg/kg 20 μg/kg 20 μg/kg | Músculo Pele e tecido adiposo Fígado Rim |  |  |  |  |
-| Galinhas | 25 μg/kg 550 μg/kg 50 μg/kg 30 μg/kg 60 μg/kg | Músculo Pele e tecido adiposo Fígado Rim Ovos |  |  |  |  |
+| [▼M21](http://publications.europa.eu/resource/celex/32012R1186) |  |  |  |  |  |  |
+| Foxima | Foxima | Todas as espécies destinadas à produção de alimentos, à exceção de peixes de barbatana | 25 μg/kg 550 μg/kg 50 μg/kg 30 μg/kg 60 μg/kg | Músculo Tecido adiposo Fígado Rim Ovos | Para suínos e aves de capoeira, o LMR para o tecido adiposo refere-se a «pele e tecido adiposo em proporções naturais». Não utilizar em animais produtores de leite para consumo humano. | Agentes antiparasitários/Agentes ativos contra os ectoparasitas |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | *Frangulae cortex*, extractos padronizados e respectivas preparações | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Ftalato de dietilo | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Ftalato de dimetilo | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
@@ -675,10 +676,10 @@
 | Todas as espécies destinadas à produção de alimentos, à excepção de peixes de barbatana | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso tópico. |  |  |  |
 | Salicilato de hidroxietilo | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos, à excepção de peixes de barbatana | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso tópico | NENHUMA ENTRADA |
 | Salicilato de metilo | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos, à excepção de peixes | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso tópico | NENHUMA ENTRADA |
-| [▼M5](http://publications.europa.eu/resource/celex/32010R0914) |  |  |  |  |  |  |
-| Salicilato de sódio | NÃO SE APLICA | Bovinos, suínos | LMR não exigido | NÃO SE APLICA | Para uso oral. Não utilizar em animais produtores de leite para consumo humano. | NENHUMA ENTRADA |
-| Todas as espécies destinadas à produção de alimentos, à excepção de peixes de barbatana | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso tópico |  |  |  |
-| Ácido salicílico | Perus | 400 μg/kg 2 500 μg/kg 200 μg/kg 150 μg/kg | Músculo Pele e tecido adiposo Fígado Rim | Não utilizar em animais produtores de ovos para consumo humano. Limites máximos de resíduos provisórios; expiram em 1 de Janeiro de 2015. | Agentes anti-inflamatórios/Agentes anti-inflamatórios não esteróides |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32012R1191) |  |  |  |  |  |  |
+| Salicilato de sódio | NÃO APLICÁVEL | Bovinos, suínos | LMR não exigido | NÃO APLICÁVEL | Para uso oral. Não utilizar em animais produtores de leite para consumo humano | NENHUMA ENTRADA |
+| Todas as espécies destinadas à produção de alimentos, à exceção de peixes de barbatana | LMR não exigido | NÃO APLICÁVEL | Exclusivamente para uso tópico |  |  |  |
+| Ácido salicílico | Perus | 400 μg/kg 2 500 μg/kg 200 μg/kg 150 μg/kg | Músculo Pele e tecido adiposo em proporções normais Fígado Rim | Não utilizar em animais produtores de ovos para consumo humano | Agentes anti-inflamatórios/ Agentes anti-inflamatórios não esteroides |  |
 | [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | *Salviae folium* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | *Sambuci flos* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |

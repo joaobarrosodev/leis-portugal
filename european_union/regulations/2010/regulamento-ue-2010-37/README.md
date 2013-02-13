@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-04-09 | REGULAMENTO (UE) N. o 890/2010 e mais 6 atos |
 | 2012-05-14 | REGULAMENTO DE EXECUÇÃO (UE) N. o 201/2012 e mais 3 atos |
 | 2012-08-01 | REGULAMENTO DE EXECUÇÃO (UE) N. o 436/2012 e mais 1 ato |
+| 2013-02-13 | REGULAMENTO DE EXECUÇÃO (UE) N. o 1161/2012 e mais 2 atos |
