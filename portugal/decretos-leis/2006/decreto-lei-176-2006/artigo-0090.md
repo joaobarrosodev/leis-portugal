@@ -6,4 +6,6 @@
 
 3 - Para efeitos de exportação, é apresentada uma cópia do certificado de autorização de importação paralela emitida pelo INFARMED, com a indicação do seu prazo de validade e do respectivo número de autorização.
 
-4 - No que toca aos medicamentos abrangidos por uma autorização de importação paralela, os agentes alfandegários verificam se o número da autorização de importação consta do acondicionamento primário ou secundário, sem prejuízo para a possibilidade da autorização ser exibida no momento do cumprimento das formalidades aduaneiras.
+4 - No que toca aos medicamentos abrangidos por uma autorização de importação paralela, os funcionários aduaneiros verificam se o número de autorização de importação consta do acondicionamento primário ou secundário, sem prejuízo para a possibilidade da autorização ser exibida no momento do cumprimento das formalidades aduaneiras.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 182/2009 - Diário da República n.º 152/2009, Série I de 2009-08-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/182-2009-493999)

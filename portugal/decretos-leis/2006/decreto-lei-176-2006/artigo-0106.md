@@ -42,7 +42,7 @@ iv) A indicação de eventuais efeitos de privação, em caso de suspensão do t
 
 v) Uma recomendação específica para consultar o médico ou o farmacêutico, para qualquer esclarecimento relativo à utilização do medicamento.
 
-g) Descrição das reacções adversas que podem surgir com a normal utilização do medicamento, bem como das medidas a adoptar, incluindo a indicação de que deve ser comunicada ao médico ou farmacêutico qualquer reacção adversa não descrita no folheto informativo;
+g) Descrição das reações adversas que podem surgir com a utilização normal do medicamento, bem como, se necessário, das medidas a adotar;
 
 h) Chamada de atenção para o prazo de validade inscrito no acondicionamento secundário ou no acondicionamento primário, incluindo:
 
@@ -75,3 +75,9 @@ c) Indicar os excipientes cujo conhecimento seja importante para uma utilizaçã
 5 - O folheto informativo pode incluir sinais ou imagens destinados a explicar certas informações mencionadas no n.º 3, bem como outras informações compatíveis com o resumo das características do medicamento e úteis para o doente, sendo excluído todo e qualquer elemento de carácter publicitário.
 
 6 - O presidente do órgão máximo do INFARMED, ouvida a comissão técnica especializada competente, pode decidir da omissão no folheto informativo de algumas indicações terapêuticas cuja difusão seja susceptível de trazer graves inconvenientes ao doente.
+
+7 - No caso dos medicamentos incluídos na lista referida no artigo 23.º do Regulamento (CE) n.º 726/2004, do Parlamento Europeu e do Conselho, de 31 de março de 2004, é incluída a menção complementar: «Medicamento sujeito a monitorização adicional», a qual deve ser precedida pelo símbolo de cor preta referido no mesmo artigo e seguida por uma frase explicativa adequada e normalizada.
+
+8 - Todos os medicamentos são acompanhados por um texto normalizado no qual se solicita expressamente aos utentes que notifiquem todas as suspeitas de reações adversas ao seu médico, farmacêutico ou outro profissional de saúde, ou diretamente ao sistema nacional de notificação espontânea a que se refere o n.º 1 do artigo 172.º, pelos meios previstos no n.º 3 do mesmo preceito.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2013 - Diário da República n.º 32/2013, Série I de 2013-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2013-258706), em vigor a partir de 2013-02-15

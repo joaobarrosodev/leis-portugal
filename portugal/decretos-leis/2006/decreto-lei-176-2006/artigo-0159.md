@@ -15,3 +15,11 @@ c) Cópia das comunicações científicas ou profissionais efectuadas;
 d) Mapa das despesas e eventuais receitas e respectivos documentos justificativos.
 
 4 - A documentação referida nos números anteriores é conservada durante um prazo mínimo de cinco anos, contados da data da conclusão da acção ou evento, e colocada à disposição das entidades com competência fiscalizadora.
+
+5 - Qualquer entidade abrangida pelo presente decreto-lei que, diretamente ou por interposta pessoa, conceda ou entregue qualquer subsídio, patrocínio, subvenção ou qualquer outro valor, bem ou direito avaliável em dinheiro, a associação ou qualquer outro tipo de entidade, independentemente da sua natureza ou forma, representativa de determinado grupo de doentes, ou ainda a empresa, associação ou sociedade médica de cariz científico ou de estudos clínicos, fica obrigada a comunicar esse facto, no prazo de 30 dias, ao INFARMED, I.P., em local apropriado da página eletrónica desta Autoridade Nacional.
+
+6 - Toda e qualquer associação, ou qualquer outro tipo de entidade, independentemente da sua natureza ou forma, representativa de determinado grupo de doentes, associação ou sociedade médica de cariz científico ou de estudos clínicos, ou ainda toda e qualquer entidade, pessoa coletiva ou singular, que receba subsídio, patrocínio, subvenção ou qualquer outro valor, bem ou direito avaliável em dinheiro, nos termos do número anterior, fica obrigada a comunicar esse facto, no prazo de 30 dias, ao INFARMED, I.P., em local apropriado da página eletrónica desta Autoridade Nacional, bem como a referenciar o facto em todo o documento destinado a divulgação pública que emita no âmbito da sua atividade.
+
+7 - O INFARMED, I.P., disponibiliza na sua página eletrónica a informação prevista nos números anteriores.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2013 - Diário da República n.º 32/2013, Série I de 2013-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2013-258706), em vigor a partir de 2013-02-15

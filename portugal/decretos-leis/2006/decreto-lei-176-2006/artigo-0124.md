@@ -2,8 +2,20 @@
 
 1 - Os medicamentos imunológicos que consistam em vacinas, toxinas, soros e alergénios estão sujeitos às disposições do presente decreto-lei, com as especificações decorrentes da presente secção.
 
-2 - À preparação de vacinas e alergénios destinados a um doente específico por estabelecimentos ou serviços autorizados aplica-se o regime legal dos medicamentos manipulados, com as devidas adaptações.
+2 - Está sujeita a autorização simplificada do órgão máximo do INFARMED, I.P., a comercialização e utilização em território nacional de medicamentos alergénios que reúnam cumulativamente as seguintes condições:
 
-3 - Os processos de fabrico de medicamentos imunológicos são validados de modo a assegurar continuamente a conformidade dos lotes.
+a) Não tenham autorização de introdução no mercado;
 
-4 - Os fabricantes de medicamentos imunológicos colocam à disposição do INFARMED os relatórios de controlo referidos na alínea i) do n.º 1 do artigo 59.º, devidamente assinados pelo director técnico.
+b) Sejam fabricados de acordo com o disposto no n.º 1 do artigo 2.º;
+
+c) Sejam destinados a um doente específico.
+
+3 - A autorização, fabrico, distribuição e dispensa de medicamentos alergénios que reúnam as condições referidas no número anterior estão sujeitos a disciplina jurídica especial, definida por regulamento do INFARMED, I.P.
+
+4 - Os medicamentos alergénios que reúnam as condições referidas no n.º 2 estão sujeitos, com as devidas adaptações, ao presente decreto-lei e ao disposto na legislação relativa às boas práticas de fabrico, sem prejuízo do disposto na regulamentação adotada ao abrigo do número anterior.
+
+5 - Os processos de fabrico de medicamentos imunológicos são validados de modo a assegurar continuamente a conformidade dos lotes.
+
+6 - Os fabricantes de medicamentos imunológicos colocam à disposição do INFARMED os relatórios de controlo referidos na alínea i) do n.º 1 do artigo 59.º, devidamente assinados pelo director técnico.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2013 - Diário da República n.º 32/2013, Série I de 2013-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2013-258706), em vigor a partir de 2013-02-15

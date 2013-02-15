@@ -1,23 +1,25 @@
-###### Artigo 172.º — Obrigações do responsável pela farmacovigilância
+###### Artigo 172.º — Notificações espontâneas
 
-1 - O responsável pela farmacovigilância referido no n.º 1 do artigo 170.º fica obrigado a:
+1 - O INFARMED, I.P., regista todas as suspeitas de reações adversas ocorridas em território nacional que lhes tenham sido notificadas por doentes ou profissionais de saúde, sem prejuízo do disposto no número seguinte.
 
-a) Criar e gerir um sistema de farmacovigilância que garanta que a informação relativa a todas as suspeitas de reacções adversas comunicadas a qualquer pessoa que se encontre ao seu serviço, incluindo os delegados de informação médica da empresa, seja recolhida, avaliada e coligida de modo a estar disponível em, pelo menos, um lugar determinado;
+2 - Se adequado, o INFARMED, I.P., pode solicitar a colaboração dos doentes e dos profissionais de saúde no acompanhamento de todas as notificações recebidas, nos termos das alíneas c) e e) do n.º 2 do artigo 167.º
 
-b) Preparar e submeter ao INFARMED e demais autoridades competentes os relatórios previstos no presente decreto-lei;
+3 - As notificações previstas nos números anteriores são efetuadas eletronicamente através do portal previsto no artigo 170.º-A ou por qualquer outro meio, nomeadamente por via postal ou por correio eletrónico.
 
-c) Assegurar resposta pronta e integral a qualquer pedido de prestação de informações, formulado pelo INFARMED ou outra autoridade competente, relativo a informações que estas considerem necessárias para a avaliação benefício-risco de um medicamento;
+4 - As notificações previstas nos números anteriores, quando relativas a medicamentos biológicos, devem incluir o nome do medicamento e o número do respetivo lote.
 
-d) Implementar ou acompanhar a implementação das medidas de segurança adoptadas ao abrigo do presente decreto-lei;
+5 - Tratando-se de notificação de suspeita de reação adversa apresentada pelo titular de autorização de introdução no mercado e ocorrida em território nacional, o INFARMED, I.P., pode solicitar a colaboração do mesmo titular no acompanhamento dessa notificação.
 
-e) Assegurar que a informação divulgada aos profissionais de saúde ou a qualquer outra pessoa não contém qualquer elemento publicitário ou, por qualquer forma, estranho à farmacovigilância.
+6 - O INFARMED, I.P., colabora com a Agência e com os titulares de autorização de introdução no mercado na deteção de duplicações das notificações de suspeitas de reações adversas.
 
-2 - Para efeitos do disposto na alínea c) do número anterior, consideram-se necessários, designadamente:
+7 - O INFARMED, I.P., remete, por meios eletrónicos, à base de dados Eudravigilance, as notificações de suspeitas de reações adversas referidas no n.º 1:
 
-a) As informações relativas ao volume de vendas ou de prescrição do medicamento em questão;
+a) No prazo de 15 dias, a contar da sua receção, quando se trate de suspeitas graves;
 
-b) Os dados relativos aos estudos de segurança pós-autorização;
+b) No prazo de 90 dias, a contar da sua receção, quando se trate de suspeitas não graves.
 
-c) As informações completas relativas à revisão da literatura técnica e científica nacional e internacional.
+8 - Os titulares de autorização de introdução no mercado podem aceder às notificações referidas no número anterior através da base de dados Eudravigilance.
 
-3 - O titular da autorização de introdução no mercado responde solidariamente com o responsável pela farmacovigilância, pelo cumprimento das obrigações emergentes para este do presente decreto-lei.
+9 - A Direção-Geral da Saúde e outras autoridades, órgãos ou entidades, bem como as unidades e estabelecimentos, públicos ou privados, prestadores de cuidados de saúde, e os profissionais de saúde devem notificar, em formulário próprio, o INFARMED, I.P., de todas as suspeitas de reações adversas resultantes de erros associados à utilização de um medicamento de que tenham conhecimento, observando o disposto no n.º 3 do artigo 170.º.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2013 - Diário da República n.º 32/2013, Série I de 2013-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2013-258706), em vigor a partir de 2013-02-15

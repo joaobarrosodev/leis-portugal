@@ -25,3 +25,7 @@ c) Do disposto na lei relativamente à comercialização, dispensa ou utilizaç�
 d) Do regime previsto na legislação comunitária aplicável aos medicamentos cuja autorização de introdução no mercado compete a órgãos da Comunidade Europeia.
 
 4 - Aos produtos intermédios e aos medicamentos exclusivamente destinados a exportação é aplicável o disposto nos artigos 55.º a 76.º
+
+5 - O disposto no capítulo X é aplicável aos medicamentos experimentais.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2013 - Diário da República n.º 32/2013, Série I de 2013-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2013-258706), em vigor a partir de 2013-02-15

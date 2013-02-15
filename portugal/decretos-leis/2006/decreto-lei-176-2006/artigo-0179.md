@@ -4,22 +4,34 @@
 
 a) Qualquer das circunstâncias previstas nas alíneas b) a g) do n.º 1 do artigo 25.º;
 
-b) Que não foram efectuados os controlos sobre o produto acabado ou sobre os componentes e produtos intermédios de fabrico;
+b) Que o medicamento é nocivo;
 
-c) O desrespeito pela obrigação prevista na alínea b) do n.º 1 do artigo 29.º;
+c) Que a relação benefício-risco é desfavorável;
 
-d) O incumprimento do dever de requerer alterações, nos casos e termos previstos no presente decreto-lei ou na legislação comunitária aplicável;
+d) Que não foram efectuados os controlos sobre o produto acabado ou sobre os componentes e produtos intermédios de fabrico;
 
-e) A existência de alterações em desconformidade com o disposto nas normas constantes dos artigos 31.º a 39.º;
+e) O desrespeito pela obrigação prevista na alínea b) do n.º 1 do artigo 29.º;
 
-f) O incumprimento do disposto nos artigos 62.º a 72.º, bem como nas demais disposições relativas às boas práticas de fabrico de medicamentos ou de medicamentos experimentais.
+f) O incumprimento do dever de requerer alterações, nos casos e termos previstos no presente decreto-lei ou na legislação comunitária aplicável;
 
-2 - As autorizações ou os registos podem ainda ser revogados pelo INFARMED a pedido dos respectivos titulares.
+g) A existência de alterações em desconformidade com o disposto nas normas constantes dos artigos 31.º a 39.º;
 
-3 - A decisão de suspensão é notificada ao titular da autorização, acompanhada dos respectivos fundamentos e da indicação de um prazo para o suprimento das deficiências que lhe deram origem.
+h) O incumprimento do disposto nos artigos 62.º a 72.º, bem como nas demais disposições relativas às boas práticas de fabrico de medicamentos ou de medicamentos experimentais.
 
-4 - O incumprimento do disposto na parte final do número anterior, no termo do prazo fixado na decisão, determina a revogação da respectiva autorização.
+2 - A autorização, ou registo, de introdução no mercado de um medicamento não pode ser alterada, suspensa ou revogada com fundamento na eventual existência de direitos de propriedade industrial.
 
-5 - A revogação, acompanhada da respectiva fundamentação, é notificada ao titular da autorização e divulgada junto do público, pelos meios mais adequados.
+3 - As autorizações ou os registos podem ainda ser revogados pelo INFARMED a pedido dos respectivos titulares.
 
-6 - A suspensão ou revogação de uma autorização relativa a um medicamento implicam sempre a retirada do medicamento do mercado, no prazo fixado na respectiva decisão ou em regulamento do INFARMED.
+4 - A decisão de suspensão é notificada ao titular da autorização, acompanhada dos respectivos fundamentos e da indicação de um prazo para o suprimento das deficiências que lhe deram origem.
+
+5 - O incumprimento do disposto na parte final do número anterior, no termo do prazo fixado na decisão, determina a revogação da respectiva autorização.
+
+6 - A revogação, acompanhada da respectiva fundamentação, é notificada ao titular da autorização e divulgada junto do público, pelos meios mais adequados.
+
+7 - A suspensão ou revogação de uma autorização relativa a um medicamento implicam sempre a retirada do medicamento do mercado, no prazo fixado na respectiva decisão ou em regulamento do INFARMED.
+
+8 - No caso de um medicamento cujo fornecimento tenha sido proibido ou que tenha sido retirado do mercado em conformidade com o disposto no n.º 1, o INFARMED, I.P., pode, em circunstâncias excecionais e durante um período de transição, autorizar o fornecimento do medicamento a doentes que já estejam a ser tratados com o medicamento.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2013 - Diário da República n.º 32/2013, Série I de 2013-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2013-258706), em vigor a partir de 2013-02-15
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 62/2011 - Diário da República n.º 236/2011, Série I de 2011-12-12](https://diariodarepublica.pt/dr/detalhe/lei/62-2011-145588)

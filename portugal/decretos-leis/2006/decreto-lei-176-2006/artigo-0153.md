@@ -4,7 +4,7 @@
 
 2 - A publicidade dos medicamentos junto do público é inequivocamente identificada enquanto tal, indicando expressamente que se trata de um medicamento e incluindo as informações previstas no número seguinte.
 
-3 - A publicidade junto do público contém, pelo menos, as seguintes informações:
+3 - A publicidade junto do público contém, pelo menos, e de forma legível, na própria peça publicitária, as seguintes informações:
 
 a) Nome do medicamento, bem como a denominação comum, caso o medicamento contenha apenas uma substância activa, ou a marca;
 
@@ -34,8 +34,14 @@ i) Possa induzir, por uma descrição ou representação detalhada da anamnese, 
 
 j) Se refira de forma abusiva, assustadora ou enganosa a demonstrações ou garantias de cura;
 
-l) Utilize de forma abusiva, assustadora ou enganosas representações visuais das alterações do corpo humano causadas por doenças ou lesões, ou da acção de um medicamento no corpo humano ou em partes do corpo humano.
+l) Utilize de forma abusiva, assustadora ou enganosa representações visuais das alterações do corpo humano causadas por doenças ou lesões, ou da acção de um medicamento no corpo humano ou em partes do corpo humano.
 
 5 - É proibida qualquer forma de publicidade comparativa.
 
 6 - É proibida a distribuição directa de medicamentos para fins promocionais.
+
+7 - O titular de uma autorização, ou registo, de introdução no mercado, a empresa responsável pela informação ou pela promoção de um medicamento ou o distribuidor por grosso não podem dar, ou prometer, direta ou indiretamente, ao público em geral, prémios, ofertas, bónus ou benefícios pecuniários ou em espécie.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2013 - Diário da República n.º 32/2013, Série I de 2013-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2013-258706), em vigor a partir de 2013-02-15
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 73/2006 - Diário da República n.º 207/2006, Série I de 2006-10-26](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/73-2006-545794)

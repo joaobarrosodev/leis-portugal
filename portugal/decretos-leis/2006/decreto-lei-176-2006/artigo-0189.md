@@ -8,6 +8,8 @@
 
 4 - Sempre que qualquer membro de comissões técnicas especializadas ou de qualquer outro organismo consultivo ou técnico do INFARMED considerar que existe conflito de interesses, em relação a uma matéria sobre a qual se deva pronunciar, deve declará-lo em acta e abster-se de qualquer participação nos trabalhos com elas relacionados.
 
-5 - Para efeitos do disposto nos números anteriores, considera-se existir um conflito de interesses sempre que se verifique qualquer causa qualificada como tal pelo Decreto-Lei n.º 413/93, de 23 de Dezembro, que reforça as garantias de isenção da Adminsitração Pública.
+5 - Para efeitos do disposto nos números anteriores, considera-se existir um conflito de interesses sempre que se verifique qualquer causa qualificada como tal pela Lei n.º 12-A/2008, de 27 de fevereiro.
 
 6 - As declarações relativas a conflitos de interesse são publicadas na página electrónica do INFARMED.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2013 - Diário da República n.º 32/2013, Série I de 2013-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2013-258706), em vigor a partir de 2013-02-15

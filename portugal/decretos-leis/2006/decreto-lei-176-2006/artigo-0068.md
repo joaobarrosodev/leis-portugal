@@ -8,4 +8,6 @@
 
 4 - O titular da autorização de introdução no mercado ou, caso não seja a mesma pessoa, o promotor do ensaio clínico, garante que os registos são conservados nas condições exigidas para a autorização de introdução no mercado, de acordo com o previsto na lei, se forem necessários para uma autorização de introdução no mercado posterior.
 
-5 - Os documentos previstos no presente artigo são colocados à disposição dos trabalhadores, funcionários ou agentes do INFARMED e de outras autoridades competentes, durante os prazos previstos nos n.os 2 e 3 do presente artigo.
+5 - Os documentos previstos no presente artigo são colocados à disposição dos trabalhadores, funcionários ou agentes do INFARMED, I.P., e de outras autoridades competentes, durante os prazos previstos nos n.os 2 e 3.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2013 - Diário da República n.º 32/2013, Série I de 2013-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2013-258706), em vigor a partir de 2013-02-15

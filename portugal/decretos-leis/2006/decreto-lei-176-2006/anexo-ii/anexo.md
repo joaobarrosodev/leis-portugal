@@ -10,7 +10,9 @@ c) Os profissionais de saúde a que se refere o n.º 5;
 
 d) Os serviços de saúde;
 
-e) Os titulares de autorização de introdução no mercado de medicamentos.
+e) Os titulares de autorização de introdução no mercado de medicamentos;
+
+f) Os doentes.
 
 2 - No âmbito das suas actividades de coordenação do Sistema, compete ao INFARMED, designadamente:
 
@@ -34,7 +36,7 @@ i) Promover a formação na área da farmacovigilância;
 
 j) Colaborar com outras entidades públicas ou privadas, designadamente universidades, em actividades relevantes para esta área.
 
-3 - No âmbito das suas competências, o serviço responsável pela farmacovigilância do INFARMED deve assegurar, em especial, a interacção adequada com os profissionais de saúde e com os titulares de autorizações de introdução no mercado de medicamentos, no que toca à divulgação do perfil de segurança dos medicamentos e às acções a desenvolver por força de novos dados de segurança relativos aos medicamentos respectivos.
+3 - No âmbito das suas competências, o serviço responsável pela farmacovigilância do INFARMED, I.P., assegura, em especial, a interação adequada com os profissionais de saúde, os doentes, e com os titulares de autorizações de introdução no mercado de medicamentos, no que toca à divulgação do perfil de segurança dos medicamentos e às ações a desenvolver por força de novos dados de segurança relativos aos medicamentos respetivos.
 
 4 - As unidades de farmacovigilância são entidades especialmente vocacionadas para a área da farmacologia e da farmacoepidemiologia, designadamente estabelecimentos universitários e hospitalares e unidades prestadoras de cuidados de saúde primários, ou entidades a eles associadas.
 
@@ -66,7 +68,7 @@ d) O programa de actividades a desenvolver por cada unidade de farmacovigilânci
 
 e) Os mecanismos de garantia da confidencialidade dos dados recolhidos;
 
-f) O procedimento e o prazo da comunicação a que se refere a alínea f) do n.º 3 do n.º 4.2.;
+f) O procedimento e o prazo da comunicação a que se refere a alínea f) do n.º 4.2.;
 
 g) Os procedimentos de monitorização, validação e avaliação dos dados.
 
@@ -96,14 +98,14 @@ b) Promover, junto dos profissionais de saúde da estrutura a que pertençam, o 
 
 6 - Os profissionais de saúde, pertencentes ou não ao SNS, devem comunicar, tão rápido quanto possível, às unidades de farmacovigilância ou ao serviço responsável de farmacovigilância do INFARMED, quando aquelas não existam, as reacções adversas e as suspeitas de reacções adversas graves ou inesperadas de que tenham conhecimento resultantes da utilização de medicamentos.
 
-7 - O titular de uma autorização de introdução no mercado de um medicamento deve dispor, em relação ao território nacional, de um responsável pela farmacovigilância que, de forma contínua e permanente, assegure o cumprimento das obrigações e assuma as responsabilidades previstas na lei.
-
-7.1 - A identidade do responsável pela farmacovigilância em Portugal deve ser transmitida ao INFARMED.
-
-7.2 - Juntamente com a identidade, o titular da autorização de introdução no mercado deve transmitir ao INFARMED os seguintes elementos, relativamente ao responsável pela farmacovigilânica: curriculum vitae assinado pelo próprio, morada, telefone de contacto permanente, durante as vinte e quatro horas de cada dia, número de telefax e endereço de correio electrónico.
+7 - [Revogado].
 
 8 - O INFARMED, em cooperação com outros Estados membros e com a Comissão Europeia, colabora com a Agência na criação de uma rede de processamento de dados para facilitar o intercâmbio de dados de farmacovigilância relativos aos medicamentos introduzidos no mercado comunitário, permitindo a partilha simultânea da informação obtida pelas autoridades da Comunidade Europeia.
 
-8.1 - Através do recurso à rede prevista no n.º 8, o INFARMED deve assegurar que as notificações de suspeitas de reacções adversas graves sejam prontamente comunicadas à Agência e ao titular da autorização de introdução no mercado, num prazo não superior a quinze dias após a data de notificação.
+8.1 - [Revogado].
 
 8.2 - Os requisitos técnicos para a transmissão electrónica de dados de farmacovigilância, nomeadamente no que se refere à recolha, verificação e apresentação das notificações de reacções adversas, obedecerão aos formatos internacionalmente aprovados, no âmbito da Conferência Internacional de Harmonização, e à terminologia médica internacionalmente aprovada (MedDRA).
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 20/2013 - Diário da República n.º 32/2013, Série I de 2013-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2013-258706), em vigor a partir de 2013-02-15
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 73/2006 - Diário da República n.º 207/2006, Série I de 2006-10-26](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/73-2006-545794)

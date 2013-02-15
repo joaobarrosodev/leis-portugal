@@ -2,9 +2,9 @@
 
 Alguns medicamentos apresentam características específicas tais, que todos os requisitos do dossiê do pedido de autorização de introdução no mercado, conforme o disposto na parte I do presente anexo, devem ser adaptados. Para ter em conta estas situações especiais, os requerentes devem adaptar em conformidade a apresentação do dossiê.
 
-1 - Uso clínico bem estabelecido (artigo 21.º).
+1 - Uso clínico bem estabelecido (artigo 20.º).
 
-Para medicamentos cuja substância ou substâncias activas tenham um «uso clínico bem estabelecido», como referido no artigo 21.º, e apresentem uma eficácia reconhecida e um nível de segurança aceitável, devem aplicar-se as seguintes regras específicas.
+Para medicamentos cuja substância ou substâncias activas tenham um «uso clínico bem estabelecido», como referido no artigo 20.º, e apresentem uma eficácia reconhecida e um nível de segurança aceitável, devem aplicar-se as seguintes regras específicas.
 
 O requerente deve apresentar os módulos 1, 2 e 3 de acordo com a parte I do presente anexo.
 
@@ -36,9 +36,9 @@ e) A experiência pós-comercialização com outros medicamentos que contenham o
 
 2 - Medicamentos essencialmente similares.
 
-a) Os pedidos apresentados ao abrigo do artigo 20.º a 23.º com base em documentação completa relativa à autorização de um medicamento de referência devem conter os dados descritos nos módulos 1, 2 e 3 da parte I do presente anexo, desde que o requerente tenha obtido o consentimento do titular da autorização original de introdução no mercado para se referir ao conteúdo dos módulos 4 e 5.
+a) Os pedidos apresentados ao abrigo do artigo 22.º com base em documentação completa relativa à autorização de um medicamento de referência devem conter os dados descritos nos módulos 1, 2 e 3 da parte I do presente anexo, desde que o requerente tenha obtido o consentimento do titular da autorização original de introdução no mercado para se referir ao conteúdo dos módulos 4 e 5.
 
-b) Os pedidos apresentados ao abrigo do artigo 20.º e fundamentados no decurso do prazo de protecção de dados de que beneficia o titular do medicamento de referência devem conter os dados descritos nos módulos 1, 2 e 3 da Parte I do presente anexo e os dados que demonstrem biodisponibilidade e bioequivalência com o medicamento original desde que este não seja um medicamento biológico (ver ponto 4 da parte II «Medicamentos biológicos similares»).
+b) Os pedidos apresentados ao abrigo do artigo 19.º e fundamentados no decurso do prazo de protecção de dados de que beneficia o titular do medicamento de referência devem conter os dados descritos nos módulos 1, 2 e 3 da Parte I do presente anexo e os dados que demonstrem biodisponibilidade e bioequivalência com o medicamento original desde que este não seja um medicamento biológico (ver ponto 4 da parte II «Medicamentos biológicos similares»).
 
 No que respeita a estes medicamentos, os resumos ou as sínteses não clínicos e clínicos focarão em particular os seguintes elementos:
 
@@ -62,7 +62,7 @@ Se o medicamento se destinar a uma outra utilização, for apresentado com uma f
 
 4 - Medicamentos biológicos similares.
 
-As disposições do artigo 20.º podem não ser suficientes no caso dos medicamentos biológicos. Se as informações requeridas no caso dos medicamentos essencialmente similares (genéricos) não permitirem a demonstração da natureza similar dos dois medicamentos biológicos, devem ser fornecidos dados suplementares, nomeadamente o perfil toxicológico e clínico.
+As disposições do artigo 19.º podem não ser suficientes no caso dos medicamentos biológicos. Se as informações requeridas no caso dos medicamentos essencialmente similares (genéricos) não permitirem a demonstração da natureza similar dos dois medicamentos biológicos, devem ser fornecidos dados suplementares, nomeadamente o perfil toxicológico e clínico.
 
 Caso um medicamento biológico, tal como definido no ponto 3.2 da parte I do presente anexo, que diga respeito a um medicamento original ao qual foi concedido uma autorização de introdução no mercado na Comunidade, seja objecto de um pedido de autorização de introdução no mercado por um requerente independente depois de terminado o período de protecção de dados, deve ser aplicada a abordagem que se segue:
 
@@ -74,13 +74,13 @@ Os princípios gerais a aplicar são abordados nas normas orientadoras publicada
 
 5 - Associação fixa de medicamentos.
 
-Os pedidos fundamentados no artigo 22.º dizem respeito a novos medicamentos composto por, pelo menos, duas substâncias activas que não tenham sido anteriormente autorizados como associação fixa.
+Os pedidos fundamentados no artigo 21.º dizem respeito a novos medicamentos composto por, pelo menos, duas substâncias activas que não tenham sido anteriormente autorizados como associação fixa.
 
 Para estes pedidos, deve ser fornecido um dossiê completo (módulos 1 a 5) para a associação fixa. Se aplicável, devem ser fornecidas as informações relativas aos locais de fabrico e à avaliação da segurança dos agentes adventícios.
 
 6 - Documentação para pedidos em circunstâncias excepcionais.
 
-Quando, de acordo com o disposto no n.º 2 do artigo 25.º, o requerente possa demonstrar ser incapaz de fornecer dados completos sobre a eficácia e segurança em condições normais de utilização, em virtude de:
+Quando, de acordo com o disposto no n.º 3 do artigo 25.º, o requerente possa demonstrar ser incapaz de fornecer dados completos sobre a eficácia e segurança em condições normais de utilização, em virtude de:
 
 - O medicamento em questão estar indicado em situações tão raras que se não pode esperar que o requerente forneça dados completos, ou
 
@@ -94,10 +94,14 @@ Essas condições podem incluir o seguinte:
 
 - O medicamento em questão deve ser de receita obrigatória e só pode ser administrado em certos casos sob controlo médico estrito, possivelmente num hospital ou, no que respeita a um medicamento radiofarmacêutico, por uma pessoa autorizada;
 
-- O folheto informativo e quaisquer outras informações médicas chamarão a atenção do clínico para o facto de as informações existentes sobre o medicamento em questão serem ainda inadequadas em certos aspectos específicos.
+- O folheto informativo e quaisquer outras informações existentes sobre o medicamento em questão serem ainda inadequadas em certos aspectos específicos.
 
 7 - Pedidos mistos de autorização de introdução no mercado.
 
 Os pedidos mistos de autorização de introdução no mercado são os dossiês de pedidos de autorização de introdução no mercado em que os módulos 4 e ou 5 consistem de uma associação de relatórios de estudos limitados não clínicos e/ou clínicos realizados pelo requerente e de referências bibliográficas.
 
 Todos os outros módulos devem estar em conformidade com a estrutura descrita na parte I do presente anexo. A autoridade competente aceitará caso a caso o formato proposto que o requerente apresentar.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 62/2011 - Diário da República n.º 236/2011, Série I de 2011-12-12](https://diariodarepublica.pt/dr/detalhe/lei/62-2011-145588)
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 73/2006 - Diário da República n.º 207/2006, Série I de 2006-10-26](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/73-2006-545794)

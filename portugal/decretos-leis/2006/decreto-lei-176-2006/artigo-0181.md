@@ -1,57 +1,63 @@
 ###### Artigo 181.º — Infracções e coimas
 
-1 - Sem prejuízo da responsabilidade criminal, disciplinar, civil e das sanções ou medidas administrativas a cuja aplicação houver lugar, as infracções às normas previstas no presente decreto-lei cuja observância seja assegurada pelo INFARMED constituem contra-ordenações puníveis nos termos do disposto na presente secção.
+1 - Sem prejuízo da responsabilidade criminal, disciplinar, civil e das sanções ou medidas administrativas a cuja aplicação houver lugar, as infrações às normas previstas no presente decreto-lei cuja observância seja assegurada pelo INFARMED, I.P., constituem contraordenações puníveis nos termos do disposto na presente secção.
 
-2 - Constitui contra-ordenação, punível com coima de (euro) 2000 a (euro) 3740,98 ou até (euro) 44891,81, consoante o agente seja pessoa singular ou pessoa colectiva:
+2 - Constitui contraordenação, punível com coima de (euro) 2 000 a (euro) 3 740,98 ou até (euro) 44 891,81, consoante o agente seja pessoa singular ou pessoa coletiva:
 
 a) O fabrico, introdução no mercado, comercialização, distribuição, importação, exportação, importação paralela, dispensa, fornecimento ou venda ao público, ou administração de medicamentos ou medicamentos experimentais sem as autorizações exigidas;
 
-b) O fabrico, introdução no mercado, comercialização, distribuição, importação, exportação, importação paralela, dispensa, fornecimento ou venda ao público, ou administração de medicamentos ou medicamentos experimentais autorizados, em desconformidade com os termos das respectivas autorizações;
+b) O fabrico, introdução no mercado, comercialização, distribuição, importação, exportação, importação paralela, dispensa, fornecimento ou venda ao público, ou administração de medicamentos ou medicamentos experimentais autorizados, em desconformidade com os termos das respetivas autorizações;
 
 c) O fabrico, introdução no mercado, comercialização, distribuição, importação, exportação, importação paralela, dispensa, fornecimento ou venda ao público, ou administração de medicamentos ou medicamentos experimentais cuja autorização haja sido revogada ou suspensa ou cuja retirada do mercado haja sido ordenada pela autoridade competente ou comunicada pelo fabricante ou pelo promotor;
 
-d) O incumprimento do disposto no n.º 1 do artigo 59.º, à excepção da alínea g), nos artigos 60.º e 62.º, nos n.os 1 a 5 do artigo 63.º, nos n.os 2 a 4 do artigo 64.º e nos artigos 65.º a 72.º do presente decreto-lei relativos ao fabrico de matérias-primas e de medicamentos e de medicamentos experimentais;
+d) O incumprimento do disposto no n.º 1 do artigo 59.º, à exceção da alínea g), nos artigos 60.º e 62.º, nos n.os 1 a 5 do artigo 63.º, nos n.os 2 a 4 do artigo 64.º e nos artigos 65.º a 72.º do presente decreto-lei relativos ao fabrico de matérias-primas e de medicamentos e de medicamentos experimentais;
 
-e) O fabrico ou distribuição por grosso de medicamentos ou medicamentos experimentais sem dispor de direcção técnica;
+e) O fabrico ou distribuição por grosso de medicamentos ou medicamentos experimentais sem dispor de direção técnica;
 
 f) O fabrico de medicamentos e medicamentos experimentais sem dispor de pessoa responsável pelo sistema de controlo da qualidade farmacêutica;
 
 g) O incumprimento do disposto nos artigos 31.º, 32.º, 37.º e no n.º 1 do artigo 39.º do presente decreto-lei;
 
-h) O fabrico ou comercialização de medicamentos homeopáticos ou de medicamentos tradicionais à base de plantas sujeitos a registo sem precedência ou em desconformidade com o registo efectuado;
+h) O fabrico ou comercialização de medicamentos homeopáticos ou de medicamentos tradicionais à base de plantas sujeitos a registo sem precedência ou em desconformidade com o registo efetuado;
 
-i) A violação do disposto nos artigos 6.º, 9.º, nas alíneas a) a m) do n.º 1 e no n.º 2 do artigo 29.º, nos n.os 1 a 4 do artigo 78.º, nos artigos 85.ºe 94.º, nos n.os 1 e 3 a 5 do artigo 100.º e no artigo 170.º;
+i) A violação do disposto nos artigos 6.º, 9.º, nas alíneas a) a n) do n.º 1 e nos n.os 2, 4 e 5 do artigo 29.º, nos n.os 1 a 4 do artigo 78.º, no artigo 85.º, no n.º 5 do artigo 93.º, no artigo 94.º, nos n.os 1 e 3 a 5 do artigo 100.º e nos artigos 169.º a 171.º, bem como a utilização mais de uma vez da mesma autorização, em violação do n.º 4 do artigo 79.º ou a aquisição de medicamentos a entidades não autorizadas pelo INFARMED, I.P., em violação do n.º 5 do mesmo artigo;
 
-j) A violação do disposto no presente decreto-lei sobre rotulagem e folheto informativo;
+j) A violação do disposto no presente decreto-lei sobre rotulagem e folheto informativo, bem como o não cumprimento do n.º 8 do artigo 106.º;
 
-l) O incumprimento do disposto no n.º 3 do artigo 150.º, nos n.os 1, 2, 4 e 5 do artigo 152.º, nos n.os 4, 5 e 6 do artigo 153.º, nos n.os 1, 2 e 4 do artigo 158.º, nos artigos 159.º a 161.º e nos artigos 172.º e 173.º do presente decreto-lei;
+k) O incumprimento do disposto no n.º 3 do artigo 150.º, nos n.os 1, 2, 4 e 5 do artigo 152.º, nos n.os 3, 4, 5 e 6 do artigo 153.º, nos n.os 1 e 2 do artigo 154.º, nos artigos 155.º e 156.º, nos n.os 2 e 3 do artigo 157.º, nos n.os 1, 2, 4 e 5 do artigo 158.º, nos artigos 159.º a 161.º, nos n.os 1, 3 e 4 do artigo 162.º e no n.º 4 do artigo 164.º, ou dos deveres de colaboração ou notificação por parte dos hospitais e dos profissionais de saúde, previstos no artigo 172.º, bem como o incumprimento do disposto no artigo 173.º, dos deveres que recaem sobre o titular da autorização de introdução no mercado, ou registo, nos termos dos n.os 1 e 2 do artigo 170.º-B, do n.º 2 do artigo 173.º-E, do n.º 2 do artigo 175.º-G ou do n.º 2 do artigo 175.º-H, ou a realização de estudos de segurança pós-autorização em violação do disposto nos artigos 175.º-C, 175.º-E, 175.ºF ou 175.ºG, do presente decreto-lei;
 
-m) O incumprimento do disposto no presente decreto-lei relativamente ao exercício dos poderes de inspecção do INFARMED;
+l) O incumprimento do disposto no presente decreto-lei relativamente ao exercício dos poderes de inspeção do INFARMED, I.P.;
 
-n) A violação do disposto no presente decreto-lei em matéria de recolha, tratamento, conteúdo, divulgação e conservação de informação publicitária, sem prejuízo do disposto na alínea h) do n.º 3;
+m) A violação do disposto no presente decreto-lei em matéria de recolha, tratamento, conteúdo, divulgação e conservação de informação publicitária, sem prejuízo do disposto na alínea h) do n.º 3;
 
-o) A transmissão ao público ou aos profissionais de saúde de informações em matéria de farmacovigilância de forma não objectiva ou enganosa.
+n) A transmissão ao público ou aos profissionais de saúde de informações em matéria de farmacovigilância de forma não objetiva ou enganosa;
 
-3 - Constitui contra-ordenação punível com coima de (euro) 1000 a (euro) 3740,98 ou até (euro) 35000, consoante o agente seja pessoa singular ou colectiva:
+o) A armazenagem, detenção ou posse de medicamentos em instalações não possuidoras de licenciamento adequado emitido pelo INFARMED, I.P.
 
-a) A violação, pelo director técnico ou, caso seja diferente, pela pessoa responsável pelo sistema de controlo da qualidade farmacêutica ou ainda pelo responsável pela farmacovigilância, dos deveres resultantes do presente decreto-lei;
+3 - Constitui contraordenação punível com coima de (euro) 1 000 a (euro) 3 740,98 ou até (euro) 35 000, consoante o agente seja pessoa singular ou coletiva:
 
-b) A violação do dever de assegurar, de forma efectiva, a direcção técnica, nos casos em que a mesma é exigida pelo presente decreto-lei;
+a) A violação, pelo diretor técnico ou, caso seja diferente, pela pessoa responsável pelo sistema de controlo da qualidade farmacêutica ou ainda pelo responsável pela farmacovigilância, dos deveres resultantes do presente decreto-lei;
 
-c) A violação do disposto no presente decreto-lei sobre investigação e informação de reclamações, bem como de recolha de medicamentos ou de medicamentos experimentais e de respectivos resíduos e acondicionamentos;
+b) A violação do dever de assegurar, de forma efetiva, a direção técnica, nos casos em que a mesma é exigida pelo presente decreto-lei;
 
-d) A omissão do registo das transacções de medicamentos realizadas ou o registo em desconformidade com o disposto no presente decreto-lei;
+c) A violação do disposto no presente decreto-lei sobre investigação e informação de reclamações, bem como de recolha de medicamentos ou de medicamentos experimentais e de respetivos resíduos e acondicionamentos;
+
+d) A omissão do registo das transações de medicamentos realizadas ou o registo em desconformidade com o disposto no presente decreto-lei;
 
 e) A distribuição por grosso de medicamentos a entidades que não estejam legalmente habilitadas a adquiri-los;
 
 f) A dispensa ou venda ao público ou a administração de medicamentos por estabelecimentos de distribuição por grosso ou por outras pessoas a tal não autorizadas;
 
-g) A transmissão ao público de informações em questões de farmacovigilância sem prévia notificação das mesmas ao INFARMED;
+g) A transmissão ao público de informações em questões de farmacovigilância sem prévia notificação das mesmas ao INFARMED, I.P.;
 
-h) O acesso não autorizado pelos delegados de informação médica aos estabelecimentos e serviços do Serviço Nacional de Saúde;
+h) O acesso não autorizado pelos delegados de informação médica aos estabelecimentos e serviços do SNS;
 
 i) O fornecimento de amostras gratuitas de medicamentos fora dos casos permitidos pelo presente decreto-lei.
 
-5 - A negligência e a tentativa são puníveis, sendo os montantes mínimos e máximos da coima reduzidos a metade dos valores fixados nos números anteriores.
+4 - A negligência e a tentativa são puníveis, sendo os montantes mínimos e máximos da coima reduzidos a metade dos valores fixados nos números anteriores.
 
-6 - O disposto no presente artigo é aplicado sem prejuízo do disposto no n.º 3 do artigo 84.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0726" title="Link para Regulamento da Comunidade Europeia">726/2004</a>, do Parlamento Europeu e do Conselho, de 31 de Março de 2004, que estabelece procedimentos comunitários de autorização e de fiscalização de medicamentos para uso humano e veterinário e que institui uma Agência Europeia de Medicamentos.
+5 - O disposto no presente artigo é aplicável sem prejuízo do disposto no n.º 3 do artigo 84.º do Regulamento (CE) n.º 726/2004, do Parlamento Europeu e do Conselho, de 31 de março de 2004.
+
+6 - [Revogado].
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2013 - Diário da República n.º 32/2013, Série I de 2013-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2013-258706), em vigor a partir de 2013-02-15

@@ -20,14 +20,24 @@ h) Responsabiliza-se pelo respeito das normas que regem a rotulagem, o folheto i
 
 i) Fornece ao INFARMED quaisquer novas informações que possam implicar a modificação dos elementos, informações ou documentos referidos no n.º 2 do artigo 15.º, no n.º 1 do artigo 18.º, nos artigos 19.º a 22.º, no anexo I, ou do relatório de avaliação apresentado pela Agência, nomeadamente quaisquer proibições ou restrições impostas pela autoridade competente de qualquer Estado;
 
-j) Transmite ao INFARMED, sempre que este o solicite, dados de farmacovigilância ou outros que comprovem que a relação benefício-risco se mantém favorável;
+j) Transmite cabal e prontamente ao INFARMED, I.P., os dados de farmacovigilância, ou outros, que comprovem que a relação benefício-risco se mantém favorável, sempre que aquela Autoridade Nacional lhos solicite;
 
-l) Cumpre as obrigações em matéria de farmacovigilância e assegura que as mesmas são cumpridas pelo responsável pela farmacovigilância;
+k) Cumpre as obrigações em matéria de farmacovigilância e assegura que as mesmas são cumpridas pelo responsável pela farmacovigilância;
 
-m) Responsabiliza-se pela recolha de medicamentos e participa na sua execução, nos termos previstos no presente diploma;
+l) Responsabiliza-se pela recolha de medicamentos e participa na sua execução, nos termos previstos no presente diploma;
 
-n) Responde civil, contra-ordenacional e criminalmente pela exactidão dos documentos e dados apresentados e pela violação das normas aplicáveis.
+m) Assegura que as informações do medicamento se mantêm atualizadas em relação aos conhecimentos científicos mais recentes e incluem as conclusões da avaliação e as recomendações publicadas no portal europeu de medicamentos, a que se refere o artigo 26.º do Regulamento (CE) n.º 726/2004, do Parlamento Europeu e do Conselho, de 31 de março de 2004;
+
+n) Apresenta ao INFARMED, I.P., mediante pedido e no prazo máximo de sete dias, uma cópia do dossiê principal do sistema de farmacovigilância;
+
+o) Responde civil, contra-ordenacional e criminalmente pela exactidão dos documentos e dados apresentados e pela violação das normas aplicáveis.
 
 2 - Para cumprimento do disposto na alínea b) do número anterior, o titular requer ao INFARMED autorização para as alterações necessárias para que o medicamento possa ser fabricado e controlado segundo métodos científicos e técnicos geralmente aceites.
 
 3 - No caso previsto na alínea e) do n.º 1, o INFARMED transmite a informação à Agência.
+
+4 - Para efeitos da alínea f) do n.º 1, e mediante pedido do INFARMED, I.P., o titular da autorização de introdução no mercado fica obrigado a apresentar, no prazo que lhe for fixado para o efeito, uma versão consolidada e atualizada do processo quanto à qualidade, segurança e eficácia do medicamento, incluindo todas as alterações que hajam sido introduzidas desde a concessão inicial da autorização.
+
+5 - As informações previstas na alínea i) do n.º 1 incluem os resultados positivos e negativos dos ensaios clínicos ou de outros estudos relativos a todas as indicações e populações, independentemente da sua inclusão na autorização de introdução no mercado, bem como dados de utilização do medicamento, quando essa utilização estiver fora dos termos da autorização de introdução no mercado.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2013 - Diário da República n.º 32/2013, Série I de 2013-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2013-258706), em vigor a partir de 2013-02-15

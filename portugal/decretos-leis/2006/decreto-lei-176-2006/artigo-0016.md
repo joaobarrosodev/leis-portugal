@@ -6,7 +6,7 @@
 
 3 - Decorrido o prazo do n.º 1 sem que o INFARMED devolva o requerimento ao requerente ou sem que o notifique para fornecer os elementos e os esclarecimentos que sejam considerados necessários, o pedido é considerado válido.
 
-4 - As informações transmitidas com o requerimento são permanentemente actualizadas pelo requerente, no que se refere aos dados de segurança do medicamento e no que se refere aos elementos referidos nas alíneas n), o) e p) do n.º 2 do artigo anterior.
+4 - As informações transmitidas com o requerimento são permanentemente atualizadas pelo requerente, no que se refere aos dados de segurança do medicamento e no que se refere aos elementos referidos nas alíneas n), o) e p) do n.º 2 do artigo 15.º.
 
 5 - Do processo de autorização tem de constar um relatório de avaliação actualizado com as observações produzidas na apreciação do pedido, em especial as respeitantes aos resultados dos ensaios farmacêuticos, pré-clínicos e clínicos do medicamento.
 
@@ -17,3 +17,5 @@
 8 - A decisão referida no número anterior é notificada ao requerente da autorização de introdução no mercado e à autoridade competente do Estado membro em causa.
 
 9 - As regras técnicas relativas à instrução do procedimento de autorização de introdução no mercado de medicamentos, bem como as normas técnicas a que ficam sujeitos os ensaios pré-clínicos ou clínicos, constam do anexo I.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2013 - Diário da República n.º 32/2013, Série I de 2013-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2013-258706), em vigor a partir de 2013-02-15

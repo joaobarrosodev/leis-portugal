@@ -1,6 +1,6 @@
 ###### Artigo 203.º — Norma transitória
 
-1 - O disposto na parte final da alínea e) e nas alíneas j) e l) do n.º 2 do artigo 15.º é aplicável aos pedidos de autorização de introdução no mercado apresentados a partir do dia 1 de Novembro de 2005 que não hajam sido objecto de decisão final, devendo os requerentes, em prazo a fixar pelo INFARMED, introduzir as modificações ao pedido que se revelem pertinentes, sem prejuízo da obrigação de avaliação do impacto em cada caso e, se necessário, da apresentação de propostas adequadas tendentes respectiva limitação.
+1 - O disposto na parte final da alínea e) e nas alíneas j) e l) do n.º 2 do artigo 15.º é aplicável aos pedidos de autorização de introdução no mercado apresentados a partir do dia 1 de Novembro de 2005 que não hajam sido objecto de decisão final, devendo os requerentes, em prazo a fixar pelo INFARMED, introduzir as modificações ao pedido que se revelem pertinentes, sem prejuízo da obrigação de avaliação do impacto em cada caso e, se necessário, da apresentação de propostas adequadas tendentes à respectiva limitação.
 
 2 - No que toca aos procedimentos de autorização de introdução no mercado iniciados até 31 de Outubro de 2005, o disposto na parte final do n.º 7 do artigo 16.º ou nas secções II ou III do capítulo II não é aplicável, podendo o INFARMED prosseguir o procedimento ou decidir suspendê-lo, até ao envio do relatório de avaliação pelo Estado membro onde idêntico pedido haja já sido apresentado, devendo, neste caso, a decisão do INFARMED ser notificada ao requerente e à autoridade competente do referido Estado membro.
 
@@ -27,3 +27,5 @@ c) A obrigação de os titulares de autorizações ou registos concedidos antes 
 10 - Sem prejuízo do disposto no número anterior, aos medicamentos tradicionais à base de plantas já comercializados em 30 de Abril de 2004 é aplicável, até 30 de Abril de 2011, o regime vigente naquela data.
 
 11 - Os gases medicinais comercializados à data da entrada em vigor do presente decreto-lei devem adaptar-se integralmente ao que neste se dispõe no prazo de dezoito meses.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 73/2006 - Diário da República n.º 207/2006, Série I de 2006-10-26](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/73-2006-545794)

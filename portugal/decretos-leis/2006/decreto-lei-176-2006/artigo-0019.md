@@ -30,4 +30,6 @@ c) O medicamento apresenta, relativamente ao medicamento de referência, altera�
 
 7 - Para além do disposto nos n.os 1 a 3, o titular de uma autorização de introdução no mercado tem direito a um ano de protecção de dados, não cumulativo, quando tiver apresentado um pedido para uma nova indicação terapêutica de uma substância activa bem conhecida e realizado ensaios pré-clínicos ou clínicos significativos relativos à nova indicação.
 
-8 - Sem prejuízo do disposto no artigo 102.º do Código da Propriedade Industrial, aprovado pelo Decreto-Lei n.º 36/2003, de 5 de Março, a realização dos estudos e ensaios necessários à aplicação dos n.os1 a 6, e as exigências práticas daí decorrentes, não são contrárias aos direitos relativos a patentes ou a certificados complementares de protecção de medicamentos.
+8 - A realização dos estudos e ensaios necessários à aplicação dos n.os 1 a 6 e as exigências práticas daí decorrentes, incluindo a correspondente concessão de autorização prevista no artigo 14.º, não são contrárias aos direitos relativos a patentes ou a certificados complementares de protecção de medicamentos.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 62/2011 - Diário da República n.º 236/2011, Série I de 2011-12-12](https://diariodarepublica.pt/dr/detalhe/lei/62-2011-145588)

@@ -2,7 +2,7 @@
 
 1 - Os medicamentos sujeitos a receita médica só podem ser anunciados ou publicitados em publicações técnicas ou suportes de informação destinados e acessíveis exclusivamente por médicos e outros profissionais de saúde.
 
-2 - A publicidade de medicamentos junto dos profissionais de saúde inclui:
+2 - A publicidade de medicamentos junto dos profissionais de saúde inclui, de forma legível, na própria peça publicitária:
 
 a) O nome do medicamento;
 
@@ -16,6 +16,10 @@ d) O regime de comparticipação.
 
 4 - O INFARMED pode identificar e regulamentar as situações em que, tendo em conta o tipo de suporte publicitário utilizado ou os destinatários da publicidade, se justifica:
 
-a) A apresentação de uma versão reduzida do resumo das características do medicamento ou das informações essenciais compatíveis com o resumo das características do medicamento;
+a) [Revogada];
 
 b) A dispensa da inclusão na documentação publicitária de algum ou alguns dos elementos considerados obrigatórios, ao abrigo do presente artigo.
+
+5 - É proibida toda e qualquer publicidade a medicamentos nas aplicações informáticas de prescrição médica eletrónica, bem como noutras aplicações ou programas informáticos que com aquelas apresentem conexão.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2013 - Diário da República n.º 32/2013, Série I de 2013-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2013-258706), em vigor a partir de 2013-02-15

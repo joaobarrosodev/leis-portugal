@@ -20,8 +20,12 @@ c) Planta e memória descritiva das instalações onde deverá ser exercida a ac
 
 d) Cópia do alvará de licença de utilização do estabelecimento emitida pelo órgão competente da Administração;
 
-e) Cópia dos contratos celebrados com a pessoa que assumirá a direcção técnica e, quando for caso disso, com o distribuidor por grosso que assegurará a armazenagem dos medicamentos;
+e) Prova do cumprimento das exigências legais em matéria de prevenção do risco de incêndio;
 
-f) Comprovativo do pagamento da taxa devida.
+f) Cópia dos contratos celebrados com a pessoa que assume a direção técnica e, quando for caso disso, com o distribuidor por grosso que assegura a armazenagem dos medicamentos;
+
+g) Comprovativo do pagamento da taxa devida.
 
 3 - Após a apresentação do requerimento, o INFARMED verifica, no prazo de 10 dias úteis, a regularidade da apresentação do mesmo, solicitando ao interessado, quando for caso disso, que forneça os elementos e os esclarecimentos adicionais considerados necessários, sob pena de aquele ser rejeitado.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2013 - Diário da República n.º 32/2013, Série I de 2013-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2013-258706), em vigor a partir de 2013-02-15

@@ -25,3 +25,5 @@ c) Ser apresentado com alterações ao seu estado original;
 d) Não ter sido colocado no mercado do Estado membro de importação pelo titular da autorização ou com o seu consentimento;
 
 e) Ser proveniente de um Estado membro abrangido por disposições derrogatórias ou complementares resultantes do Acto de adesão à União e Comunidades Europeias de Chipre, da Eslováquia, da Eslovénia, da Estónia, da Hungria, da Letónia, da Lituânia, de Malta, da Polónia e da República Checa, assinado em Atenas a 16 de Abril de 2003, ratificado pelo Decreto do Presidente da República n.º 4-A/2004, de 15 de Janeiro, e em vigor desde 1 de Maio de 2004.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 182/2009 - Diário da República n.º 152/2009, Série I de 2009-08-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/182-2009-493999)

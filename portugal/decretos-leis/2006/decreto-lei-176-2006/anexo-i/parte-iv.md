@@ -1,261 +1,287 @@
 ## Parte IV — Medicamentos de terapia avançada
 
-Os medicamentos de terapia avançada baseiam-se em processos de fabrico que geram, como substâncias activas ou partes de substâncias activas, biomoléculas produzidas por transferência genética e/ou células biologicamente modificadas.
+1 - Introdução. - Os pedidos de autorização de introdução no mercado relativos a medicamentos de terapia avançada, tal como definidos na alínea a) do n.º 1 do artigo 2.º do Regulamento (CE) n.º 1394/2007, devem respeitar os requisitos de apresentação (módulos 1, 2, 3, 4 e 5) descritos na parte i do presente anexo.
 
-Para estes medicamentos, a apresentação do dossiê do pedido de autorização de introdução no mercado respeitará os requisitos em termos de formato descritos na parte I do presente anexo.
+São aplicáveis os requisitos técnicos dos módulos 3, 4 e 5 relativos aos medicamentos biológicos descritos na parte i do presente anexo. Os requisitos específicos relativos a medicamentos de terapia avançada descritos nos n.os 3, 4 e 5 da presente parte explicam de que modo os requisitos constantes da parte i se aplicam aos medicamentos de terapia avançada. Estabeleceram-se ainda requisitos suplementares nos casos em que tal se afigurou adequado, tendo em conta as características específicas dos medicamentos de terapia avançada.
 
-Aplicam-se os módulos 1 a 5. No caso dos organismos geneticamente modificados e da sua libertação deliberada no ambiente, deve atender-se especialmente à sua persistência no receptor e à possível replicação e/ou modificação dos organismos geneticamente modificados quando libertados no ambiente.
+Atendendo à natureza específica dos medicamentos de terapia avançada, pode recorrer-se a uma abordagem em função dos riscos para determinar o volume de dados sobre a qualidade, de dados não clínicos e dados clínicos a incluir no pedido de autorização de introdução no mercado, em conformidade com as normas científicas em matéria de qualidade, segurança e eficácia dos medicamentos previstas no ponto (4) da «Introdução e princípios gerais».
 
-As informações relativas aos riscos ambientais devem ser apresentadas no anexo do módulo 1.
+A análise do risco pode abranger todo o desenvolvimento. Entre os factores de risco que podem ser tomados em consideração incluem-se os seguintes: a origem das células (autóloga, alogénica ou xenogénica), a capacidade de proliferação e ou diferenciação e de iniciar uma resposta imunológica, o nível de manipulação celular, a combinação de células com moléculas bioactivas ou materiais estruturais, a natureza dos medicamentos de terapia génica, o nível de capacidade de replicação dos vírus ou microrganismos utilizados in vivo, o nível de integração das sequências de ácidos nucleicos ou de genes no genoma, a funcionalidade a longo prazo, o risco de oncogenicidade e o modo de administração ou utilização.
 
-1 - Medicamentos de terapia génica (de origem humana e xenogénica).
+Os dados não clínicos e clínicos pertinentes disponíveis ou a experiência com outros medicamentos de terapia avançada conexos poderão também ser tidos em conta na análise do risco.
 
-Para efeitos do presente anexo, um medicamento de terapia génica significa um medicamente obtido através de uma série de processos de fabrico destinados a transferir, in vivo ou ex vivo, um gene profilático, de diagnóstico ou terapêutico (ou seja, uma sequência de ácido nucleico), para células humanas/animais, com a subsequente expressão in vivo. A transferência do gene envolve um sistema de expressão contido num sistema de transferência, o chamado vector, que pode ser de origem viral ou não viral. O vector pode ser também incluído numa célula humana ou animal.
+Quaisquer desvios aos requisitos do presente anexo devem ser cientificamente fundamentados no módulo 2 do dossier de pedido de autorização. Caso se realize a análise do risco acima referida, esta deverá ser incluída e descrita no módulo 2. Neste caso, a metodologia adoptada, a natureza dos riscos identificados e as implicações que a abordagem em função dos riscos terá para o programa de desenvolvimento e avaliação serão discutidos, devendo indicar-se quaisquer desvios aos requisitos do presente anexo decorrentes da análise do risco.
 
-1.1 - Diversidade dos medicamentos de terapia génica.
+2 - Definições. - Para efeitos do presente anexo, para além das definições constantes do Regulamento (CE) n.º 1394/2007, são aplicáveis as definições estabelecidas nos n.os 2.1 e 2.2.
 
-a) Medicamentos de terapia génica baseados em células alogénicas ou xenogénicas.
+2.1 - Medicamento de terapia génica. - Entende-se por medicamento de terapia génica um medicamento biológico com as seguintes características:
 
-O vector é preparado antecipadamente e armazenado antes de ser transferido para as células hospedeiras.
+a) Contém uma substância activa que inclui ou consiste num ácido nucleico recombinante usado ou administrado no ser humano tendo em vista a regulação, a reparação, a substituição, a adição ou a supressão de uma sequência génica;
 
-As células foram obtidas previamente e podem ser tratadas como um banco de células (recolha a partir de um banco ou banco estabelecido a partir da obtenção de células primárias) com uma viabilidade limitada.
+b) Os seus efeitos terapêuticos, profilácticos ou de diagnóstico estão directamente relacionados com a sequência do ácido nucleico recombinante que contêm, ou com o produto da expressão génica desta sequência.
 
-As células geneticamente modificadas pelo vector representam uma substância activa.
+Nos medicamentos de terapia génica não se incluem as vacinas contra doenças infecciosas.
 
-Podem ser efectuadas etapas adicionais para obter o produto acabado. Essencialmente, um medicamento deste tipo é destinado a ser administrado a um número de doentes restrito.
+2.2 - Medicamentos de terapia celular somática. -Entende-se por medicamento de terapia celular somática um medicamento biológico com as seguintes características:
 
-b) Medicamentos de terapia génica utilizando células humanas autólogas.
+a) Contém ou consiste em células ou tecidos que foram sujeitos a manipulação substancial que alterou características biológicas, funções fisiológicas ou propriedades estruturais relevantes para a utilização clínica a que se destina, ou células ou tecidos que não se destinam a ser utilizados para a mesma função ou funções essenciais no beneficiário e no dador;
 
-A substância activa é um lote de um vector preparado antecipadamente e armazenado antes de ser transferido para as células autólogas.
+b) É apresentado como tendo propriedades que permitem o tratamento, a prevenção ou o diagnóstico de uma doença no ser humano, ou é usado ou administrado tendo em vista esse fim, através da acção farmacológica, imunológica ou metabólica das suas células ou dos seus tecidos.
 
-Podem ser efectuadas etapas adicionais para obter o produto acabado.
+Para efeitos da alínea a), não são consideradas como manipulações substanciais as manipulações constantes do anexo i do Regulamento (CE) n.º 1394/2007.
 
-Estes produtos são preparados a partir de células de um doente individual. As células são então geneticamente modificadas utilizando um vector preparado antecipadamente, contendo o gene apropriado que foi preparado de antemão e que constitui a substância activa. A preparação é injectada de novo no doente e é destinada, por definição, a um único doente. Todo o processo de fabrico, desde a recolha das células do doente até à re-injecção no doente, deve ser considerado como uma única intervenção.
+3 - Requisitos específicos no que respeita ao módulo 3:
 
-c) Administração de vectores previamente preparados com material genético inserido (profilático, de diagnóstico ou terapêutico).
+3.1 - Requisitos específicos aplicáveis a todos os medicamentos de terapia avançada. - Deve apresentar-se uma descrição do sistema de rastreabilidade que o titular da autorização de introdução no mercado deve criar e manter para assegurar a rastreabilidade do medicamento em causa e das respectivas substâncias de base e matérias-primas, incluindo todas as substâncias que entram em contacto com as células ou tecidos que possa conter, ao longo do seu percurso desde a origem, passando pelo fabrico, embalagem, armazenagem e transporte, até à entrega ao hospital, à instituição ou ao consultório particular onde o medicamento é utilizado.
 
-A substância activa é um lote de um vector previamente preparado.
+O sistema de rastreabilidade deve caracterizar-se pela complementaridade e pela compatibilidade com os requisitos estabelecidos na Directiva n.º 2004/23/CE, do Parlamento Europeu e do Conselho, de 31 de Março, no que respeita às células e aos tecidos de origem humana com excepção de células sanguíneas, e na Directiva n.º 2002/98/CE, no que respeita às células sanguíneas humanas.
 
-Podem ser efectuadas etapas adicionais para obter o produto acabado. Este tipo de medicamento destina-se a ser administrado a vários doentes.
+3.2 - Requisitos específicos aplicáveis aos medicamentos de terapia génica:
 
-A transferência do material genético pode ser efectuada por injecção directa do vector previamente preparado nos receptores.
+3.2.1 - Introdução: produto acabado, substância activa e substâncias de base:
 
-1.2 - Requisitos específicos no que respeita ao módulo 3.
+3.2.1.1 - Medicamento de terapia génica que contém uma sequência ou sequências do ácido nucleico recombinante ou organismo(s) ou vírus geneticamente modificado(s). - O produto acabado consiste numa ou mais sequências do ácido nucleico ou microrganismo(s) ou vírus geneticamente modificado(s) formulados no seu acondicionamento primário final para a utilização médica prevista. O produto acabado pode ser combinado com um dispositivo médico ou dispositivo médico implantável activo.
 
-Os medicamentos de terapia génica incluem:
+A substância activa consiste numa sequência ou sequências do ácido nucleico recombinante ou microrganismo(s) ou vírus geneticamente modificado(s).
 
-- Ácido nucleico livre;
+3.2.1.2 - Medicamento de terapia génica que contém células geneticamente modificadas. - O produto acabado consiste em células geneticamente modificadas formuladas no seu acondicionamento primário final para a utilização médica prevista. O produto acabado pode ser combinado com um dispositivo médico ou dispositivo médico implantável activo.
 
-- Ácido nucleico complexado e vectores não virais;
+A substância activa consiste em células geneticamente modificadas por um dos produtos descritos no n.º 3.2.1.1 anterior.
 
-- Vectores virais;
+3.2.1.3 - No que diz respeito aos produtos que consistem em vírus ou vectores virais, as substâncias de base são os componentes a partir dos quais se obtém o vector viral, ou seja, o lote semente do vector viral ou os plasmídeos utilizados para transfectar as células de empacotamento e o banco de células primário das células de empacotamento.
 
-- Células geneticamente modificadas.
+3.2.1.4 - No que diz respeito aos medicamentos que consistem em plasmídeos, vectores não virais e microrganismos geneticamente modificados que não sejam vírus ou vectores virais, as substâncias de base são os componentes utilizados para obter a célula produtora, ou seja, o plasmídeo, a bactéria hospedeira e o banco de células semente de células microbianas recombinantes.
 
-Quando aos outros medicamentos, é possível identificar os três elementos principais do processo de fabrico, ou seja:
+3.2.1.5 - No que diz respeito a células geneticamente modificadas, as substâncias de base são os componentes utilizados para obter as células geneticamente modificadas, ou seja, as substâncias de base necessárias para produzir o vector, o vector e as células de origem humana ou animal. Os princípios de boas práticas de fabrico são aplicáveis desde o sistema de banco utilizado para produzir o vector.
 
-- Matérias primas: substâncias a partir das quais a substância activa é fabricada, como por exemplo, o gene em causa, os plasmídeos de expressão, os bancos de células e os lotes de vírus ou o vector não viral;
+3.2.2 - Requisitos específicos. - Para além dos requisitos previstos nos n.os 3.2.1 e 3.2.2 da parte i do presente anexo, são aplicáveis os seguintes requisitos:
 
-- Substância activa: vector recombinante, vírus, plasmídeos livres («naked») ou complexos, células produtoras de vírus, células geneticamente modificadas in vitro;
+a) Deve ser fornecida informação sobre todas as substâncias de base utilizadas no fabrico da substância activa, incluindo os produtos necessários para a modificação genética das células de origem humana ou animal e, se for caso disso, a cultura e a conservação posteriores das células geneticamente modificadas, tendo em conta a eventual inexistência de fases de purificação;
 
-- Produto acabado: substância activa formulada no seu acondicionamento primário primário final para a utilização médica prevista. Dependendo do tipo de medicamento de terapia génica, o modo de administração e as condições de utilização podem exigir um tratamento ex vivo das células do doente (ver 1.1.b).
+b) No que diz respeito aos medicamentos que contêm um microrganismo ou um vírus, devem ser fornecidos dados sobre a modificação genética, análise da sequência, atenuação da virulência, tropismo para certos tipos de tecidos ou de células, dependência do ciclo celular do microrganismo ou vírus, patogenicidade e características da estirpe parental;
 
-Deve ser dada especial atenção aos seguintes aspectos:
+c) As impurezas relacionadas com o processo e com o produto devem ser descritas nas partes correspondentes do dossier, em especial a presença de contaminantes virais capazes de replicação se o vector for concebido para ser incapaz de replicação;
 
-a) Devem ser prestadas informações sobre as características relevantes do medicamento de terapia génica, incluindo a sua expressão na população celular alvo. Devem ser também prestadas informações sobre a origem, construção, caracterização e verificação da sequência genética de codificação, incluindo a sua integridade e estabilidade. Além da informação sobre o gene terapêutico, deve ser ainda fornecida a informação sobre a sequência completa de outros genes, os elementos reguladores e a estrutura do vector.
+d) No que diz respeito aos plasmídeos, a quantificação das diferentes formas de plasmídeos realiza-se ao longo do prazo de validade do medicamento;
 
-b) Devem ser prestadas informações relativas à caracterização do vector utilizado para transferir e transportar o gene, o que deve incluir a sua caracterização físico-química e/ou biológica/imunológica.
+e) No que diz respeito às células geneticamente modificadas, devem ser testadas as características das células antes e depois da modificação genética, bem como antes e depois de quaisquer processos posteriores de congelação/armazenagem.
 
-No caso de medicamentos que utilizam microorganismos, como bactérias ou vírus, para facilitar a transferência génica (transferência génica biológica), devem ser fornecidos dados sobre a patogénese da estirpe parental e sobre o seu tropismo para certos tipos de tecidos ou de células, bem como a dependência da interacção em termos do ciclo celular.
+Para além dos requisitos específicos aplicáveis aos medicamentos de terapia génica, aplicam-se ainda às células geneticamente modificadas os requisitos de qualidade relativos aos medicamentos de terapia celular somática e aos produtos de engenharia de tecidos (v. o n.º 3.3).
 
-No caso de medicamentos que utilizam meios não biológicos para facilitar a transferência génica, devem ser indicadas as propriedades físico-químicas dos componentes, individualmente e em combinação.
+3.3 - Requisitos específicos aplicáveis a medicamentos de terapia celular somática e aos produtos de engenharia de tecidos:
 
-c) Os princípios em matéria de estabelecimento de bancos de células ou de lotes de inóculos (lotes de semente) primários e da respectiva caracterização são aplicáveis aos medicamentos produzidos por transferência genética conforme adequado.
+3.3.1 - Introdução: produto acabado, substância activa e substâncias de base. - O produto acabado consiste na substância activa formulada no seu acondicionamento primário final para a utilização médica prevista e na sua combinação final no caso dos medicamentos combinados de terapia avançada.
 
-d) Deve ser indicada a origem das células hospedeiras do vector recombinante.
+A substância activa é composta dos tecidos e ou células de engenharia.
 
-No caso de células de origem humana, devem ser indicadas características, tais como a idade, o sexo, os resultados de ensaios microbiológicos e virais, os critérios de exclusão e o país de proveniência.
+São consideradas substâncias de base outras substâncias (por exemplo, suportes, matrizes, dispositivos, biomateriais, biomoléculas e ou outros componentes) que sejam combinadas com células manipuladas e façam parte integrante destas últimas, mesmo se não tiverem origem biológica.
 
-No caso de células de origem animal, devem ser fornecidas informações pormenorizadas relativas aos seguintes aspectos:
+São considerados matérias-primas os materiais utilizados no fabrico da substância activa (por exemplo, meios de cultura e factores de crescimento) que não se destinam a fazer parte integrante da mesma.
 
-- Origem dos animais;
+3.3.2 - Requisitos específicos. - Para além dos requisitos previstos nos n.os 3.2.1 e 3.2.2 da parte i do presente anexo, são aplicáveis os seguintes requisitos:
 
-- Sistema de criação de animais e cuidados;
+3.3.2.1 - Substâncias de base:
 
-- Animais transgénicos (métodos de criação, caracterização das células transgénicas, natureza do gene inserido);
+a) Deve fornecer-se informação resumida sobre a dádiva, a colheita e a análise dos tecidos e células de origem humana utilizados como substâncias de base realizadas em conformidade com a Directiva n.º 2004/23/CE. A utilização de tecidos ou células doentes (por exemplo, tecido cancerígeno) enquanto substâncias de base deve ser fundamentada;
 
-- Medidas para prevenir e controlar infecções nos animais de origem/dadores - Ensaios de detecção de agentes infecciosos;
+b) Caso se proceda à junção de populações de células alogénicas, devem descrever-se as estratégias de junção e as medidas tomadas para garantir a rastreabilidade;
 
-- Instalações;
+c) A possível variabilidade introduzida pelos tecidos ou células de origem humana ou animal deve ser abordada no contexto de validação do processo de fabrico, caracterização da substância activa e do produto acabado, desenvolvimento de ensaios, definição de especificações e estabilidade;
 
-- Controlo das matérias-primas.
+d) No que diz respeito aos medicamentos baseados em células xenogénicas, deve fornecer-se informação sobre a origem dos animais (por exemplo, proveniência geográfica, criação, idade), os critérios específicos de aceitabilidade, as medidas para prevenir e controlar infecções nos animais de origem/dadores, os testes de detecção de agentes infecciosos nos animais, incluindo microrganismos e vírus transmitidos verticalmente, e dados que demonstrem a conformidade das instalações para animais;
 
-Deve ser feita uma descrição da metodologia de recolha de células, incluindo a localização, o tipo de tecido, o processo operativo, o transporte, o armazenamento e a rastreabilidade. Além disso, os controlos efectuados durante o processo de recolha devem ser documentados.
+e) No que diz respeito aos medicamentos baseados em células provenientes de animais geneticamente modificados, devem descrever-se as características específicas das células atinentes à modificação genética. Deve incluir-se uma descrição pormenorizada do método de criação e da caracterização do animal transgénico;
 
-e) A avaliação da segurança viral, bem como a rastreabilidade dos produtos, desde o dador até ao produto acabado, constituem uma parte essencial da documentação a fornecer. Por exemplo, deve ser excluída a presença de vírus replicativos em lotes de vectores virais não replicativos.
+f) No que diz respeito à modificação genética das células, são aplicáveis os requisitos técnicos constantes do n.º 3.2;
 
-2 - Medicamentos de terapia celular somática (de origem humana e xenogénica).
+g) Deve descrever-se e fundamentar-se o regime de análise de quaisquer outras substâncias (suportes, matrizes, dispositivos, biomateriais, biomoléculas ou outros componentes) que sejam combinadas com células de engenharia e delas façam parte integrante;
 
-Para efeitos do presente anexo, a terapia celular somática significa a administração a seres humanos de células somáticas vivas autólogas (do próprio doente), alogénicas (de outro ser humano) ou xenogénicas (de um animal), cujas características biológicas foram substancialmente alteradas em resultado da sua manipulação para obter um efeito terapêutico, de diagnóstico ou preventivo, através de meios metabólicos, farmacológicos e imunológicos. Esta manipulação inclui a propagação ou activação de populações de células autólogas ex vivo (por exemplo, imunoterapia adoptiva) e a utilização de células alogénicas e xenogénicas associadas a dispositivos médicos utilizados ex vivo ou in vivo (por exemplo, microcápsulas, estruturas matriciais intrínsecas, moldes, biodegradáveis ou não).
+h) No que diz respeito aos suportes, matrizes e dispositivos abrangidos pela definição de dispositivo médico ou de dispositivo médico implantável activo, deve apresentar-se a informação exigida no n.º 3.4 para efeitos da avaliação do medicamento combinado de terapia avançada.
 
-Requisitos específicos para os medicamentos de terapia celular no que respeita ao módulo 3.
+3.3.2.2 - Processo de fabrico:
 
-Os medicamentos de terapia celular somática incluem:
+a) O processo de fabrico deve ser validado para garantir a homogeneidade dos lotes e do processo, a integridade funcional das células desde o fabrico e o transporte até ao momento de aplicação ou administração, e um estado de diferenciação adequado;
 
-- Células manipuladas com vista a modificar as suas propriedades imunológicas, metabólicas ou outras propriedades funcionais em aspectos qualitativos e quantitativos;
+b) Caso a cultura das células se efectue directamente no interior de ou sobre uma matriz, suporte ou dispositivo, deve fornecer-se informação sobre a validação do processo de cultura celular no que respeita ao crescimento celular, à função e à integridade da combinação.
 
-- Células separadas, seleccionadas e manipuladas e subsequentemente sujeitas a um processo de fabrico para se obter o produto acabado;
+3.3.2.3 - Caracterização e estratégia de controlo:
 
-- Células manipuladas e combinadas com componentes não celulares (por exemplo, matrizes biológicas ou inertes ou dispositivos médicos) e que exercem a acção principal prevista no produto acabado;
+a) Deve apresentar-se informação pertinente relativa à caracterização da população celular ou da mistura de células em termos de identidade, pureza (por exemplo, agentes adventícios microbianos e contaminantes celulares), viabilidade, potência, cariologia, tumorigenicidade e adequação ao uso médico previsto. A estabilidade genética das células deve ser demonstrada;
 
-- Derivados de células autólogas expressas in vitro em condições específicas de cultura;
+b) Deve apresentar-se informação qualitativa e, sempre que possível, quantitativa sobre as impurezas relacionadas com o processo e com o produto, bem como sobre qualquer outro material que possa introduzir produtos de degradação durante o fabrico. O grau de determinação das impurezas deve ser fundamentado;
 
-- Células geneticamente modificadas ou manipuladas de outra forma para exprimir propriedades funcionais homólogas ou não homólogas anteriormente não expressas.
+c) Caso determinados testes de libertação não possam ser executados na substância activa ou no produto acabado, mas apenas em produtos intermédios fundamentais e ou como ensaios no decurso do processo, tal deve ser devidamente fundamentado;
 
-Todo o processo de fabrico, desde a recolha das células do doente (situação autóloga) até à re-injecção no doente, deve ser considerado como uma única intervenção.
+d) Sempre que moléculas biologicamente activas (por exemplo, factores de crescimento, citocinas) constituírem um componente do medicamento baseado em células, deve caracterizar-se o seu impacto e a interacção com outros componentes da substância activa;
 
-Tal como os outros medicamentos, serão identificados os três elementos do processo de fabrico:
+e) Sempre que uma estrutura tridimensional faz parte da função prevista, o estado de diferenciação, a organização estrutural e funcional das células e, se for caso disso, a matriz extracelular produzida devem constar da caracterização destes medicamentos baseados em células. Se necessário, a caracterização físico-química será complementada por investigações não clínicas.
 
-- Matérias-primas: substâncias a partir dos quais se fabrica a substância activa, ou seja, órgãos, tecidos, fluidos corporais ou células;
+3.3.2.4 - Excipientes. - No que diz respeito ao(s) excipiente(s) utilizado(s) nos medicamentos baseados em células ou tecidos (por exemplo, os componentes do meio celular usado no transporte), são aplicáveis os requisitos relativos a excipientes novos estabelecidos na parte i do presente anexo, salvo se existirem dados sobre as interacções entre as células ou os tecidos e os excipientes.
 
-- Substâncias activas: células manipuladas, lisados celulares, células em proliferação e células utilizadas juntamente com matrizes e dispositivos médicos inertes;
+3.3.2.5 - Estudos sobre o desenvolvimento. - A descrição do programa de desenvolvimento deve incidir na escolha de materiais e processos. Deve analisar-se, em especial, a integridade da população celular na formulação final.
 
-- Produto acabado: substância activa formulada no seu acondicionamento primário primário final para a utilização médica prevista.
+3.3.2.6 - Materiais de referência. - Deve documentar-se e caracterizar-se o padrão de referência que seja relevante e específico para a substância activa e ou produto acabado.
 
-a) Informações gerais sobre a ou as substâncias activas.
+3.4 - Requisitos específicos aplicáveis aos medicamentos de terapia avançada que contenham dispositivos:
 
-As substâncias activas dos medicamentos de terapia celular consistem em células que, devido a um tratamento in vitro, mostram propriedades profiláticas, de diagnóstico ou terapêuticas diferentes das suas propriedades fisiológicas e biológicas originais.
+3.4.1 - Medicamento de terapia avançada que contém dispositivos, em conformidade com o artigo 7.º do Regulamento (CE) n.º 1394/2007. - Deve apresentar-se uma descrição das características físicas e do desempenho do produto e uma descrição dos métodos de concepção do produto.
 
-Esta secção descreverá o tipo de células e de culturas em causa. Serão documentados os tecidos, órgãos e fluidos biológicos de que derivam as células, bem como a natureza autóloga, alogénica ou xenogénica da dádiva e a sua origem geográfica. A recolha, a amostragem e o armazenamento de células antes de se efectuarem outros tratamentos serão pormenorizados. No caso de células alogénicas, deve ser prestada uma atenção especial à primeira fase do processo, que incide sobre a selecção dos dadores. Deve indicar-se o tipo de manipulação efectuado e a função fisiológica das células que são usadas como substância activa.
+Deve descrever-se a interacção e a compatibilidade entre genes, células e ou tecidos e os componentes estruturais.
 
-b) Informações relacionadas as substâncias de base da ou das substâncias activas.
+3.4.2 - Medicamentos combinados de terapia avançada, na acepção da alínea d) do n.º 1 do artigo 2.º do Regulamento (CE) n.º 1394/2007. - São aplicáveis, no que diz respeito à estrutura celular ou tecidular dos medicamentos combinados de terapia avançada, os requisitos específicos relativos aos medicamentos de terapia celular somática e aos produtos de engenharia de tecidos estabelecidos no n.º 3.3 e, no que respeita às células geneticamente modificadas, os requisitos específicos relativos aos medicamentos de terapia génica estabelecidos no n.º 3.2.
 
-1 - Células somáticas humanas.
+O dispositivo médico ou o dispositivo médico implantável activo pode fazer parte integrante da substância activa. O dispositivo médico ou o dispositivo médico implantável activo é considerado parte integrante do medicamento final nos casos em que são combinados com as células no momento do fabrico, da aplicação ou da administração dos produtos finais.
 
-Os medicamentos de terapia celular somática de origem humana são feitos a partir de um número definido (agregado) de células viáveis, que derivam de um processo de fabrico que começa quer ao nível dos órgãos ou tecidos retirados de um ser humano, quer a nível de um sistema de banco de células bem definido, onde o agregado de células provém de linhagem celular contínua. No caso de tecidos e células de origem humana, a sua dávida, colheita e análise deve respeitar o disposto na lei e, na sua falta, na Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0023" title="Link para Directiva da Comunidade Europeia">2004/23/CE</a> do Parlamento Europeu e do Conselho, de 31 de Março de 2004, relativa ao estabelecimento de normas de qualidade e segurança em relação à dádiva, colheita, análise, processamento, preservação, armazenamento e distribuição de tecidos e células de origem humana.
+Deve apresentar-se informação relativa ao dispositivo médico ou dispositivo médico implantável activo (que é parte integrante da substância activa ou do produto acabado) que seja pertinente para a avaliação do medicamento combinado de terapia avançada. Esta informação deve incluir:
 
-Para efeitos deste capítulo, entende-se por substância activa o agregado original de células humanas e por produto acabado o agregado original de células humanas formuladas para a utilização médica prevista.
+a) Informação sobre a escolha do dispositivo médico ou do dispositivo médico implantável activo e a função a que se destina, bem como uma demonstração da compatibilidade do dispositivo com outros componentes do medicamento;
 
-As substâncias de base e cada fase do processo de fabrico, incluindo os aspectos da segurança viral, devem ser integralmente documentados.
+b) Demonstração da conformidade do dispositivo médico com os requisitos essenciais estabelecidos no anexo i da Directiva n.º 93/42/CEE, do Conselho, ou da conformidade do dispositivo médico implantável activo com os requisitos essenciais estabelecidos no anexo n.º 1 da Directiva n.º 90/385/CEE, do Conselho;
 
-(1) Órgãos, tecidos, fluidos corporais e células de origem humana Neste caso, devem ser indicadas as características tais como a idade, o sexo, o estado microbiológico, os critérios de exclusão e o país de proveniência.
+c) Se for caso disso, a demonstração da conformidade do dispositivo médico ou do dispositivo médico implantável com os requisitos em matéria de EEB/EET estabelecidos na Directiva n.º 2003/32/CE, da Comissão;
 
-Deve ser feita uma descrição da recolha de amostras, incluindo o local, o tipo, o processo operativo, os métodos de agrupamento, o transporte, o armazenamento e a rastreabilidade. Além disso, os controlos efectuados sobre as amostras devem ser documentados.
+d) Se for caso disso, os resultados de qualquer avaliação do dispositivo médico ou do dispositivo médico implantável activo por um organismo notificado em conformidade com a Directiva n.º 93/42/CEE ou a Directiva n.º 90/385/CEE.
 
-(2) Sistemas de bancos de células.
+A pedido da autoridade competente que avalia o pedido, o organismo notificado que realizou a avaliação prevista na alínea d) deste número deve disponibilizar quaisquer informações relativas aos resultados da avaliação nos termos da Directiva n.º 93/42/CEE ou Directiva n.º 90/385/CEE, nomeadamente informações e documentos constantes do pedido de avaliação de conformidade em causa, que sejam necessários para efeitos da avaliação do medicamento combinado de terapia avançada no seu conjunto.
 
-Os requisitos pertinentes indicados na Parte I aplicar-se-ão à preparação e ao controlo da qualidade dos sistemas de bancos de células. Isto pode incidir especialmente sobre as células alogénicas ou xenogénicas.
+4 - Requisitos específicos no que respeita ao módulo 4:
 
-(3) Substâncias auxiliares ou dispositivos médicos auxiliares.
+4.1 - Requisitos específicos aplicáveis a todos os medicamentos de terapia avançada. - Os requisitos constantes da parte i, módulo 4, do presente anexo relativos aos ensaios farmacológicos e toxicológicos dos medicamentos nem sempre são adequados devido às propriedades estruturais e biológicas únicas e diversificadas dos medicamentos de terapia avançada. Os requisitos técnicos constantes dos n.os 4.1, 4.2 e 4.3 explicam de que modo os requisitos constantes da parte i do presente anexo se aplicam aos medicamentos de terapia avançada. Estabeleceram-se requisitos suplementares nos casos em que tal se afigurou adequado, tendo em conta as características específicas dos medicamentos de terapia avançada.
 
-Serão fornecidas informações sobre a utilização de quaisquer matérias-primas (por exemplo, citocinas, factores de crescimento, meios de cultura) ou de possíveis substâncias e dispositivos médicos auxiliares (por exemplo, dispositivos de separação de células, polímeros biocompatíveis, matrizes, fibras, esférolas) em termos de bio compatibilidade e de funcionalidade, bem como do risco de agentes infecciosos.
+Os princípios subjacentes ao desenvolvimento não clínico e aos critérios utilizados para escolher espécies e modelos relevantes (in vitro e in vivo) devem ser analisados e fundamentados no resumo não clínico. O modelo ou os modelos animais escolhidos podem incluir animais imunocomprometidos, com gene inactivo, humanizados ou transgénicos. Será tida em conta a utilização de modelos homólogos (por exemplo, células de rato analisadas em ratos) ou modelos de simulação de doenças, sobretudo em estudos de imunogenicidade e imunotoxicidade.
 
-2 - Células somáticas animais (xenogénicas).
+Para além dos requisitos da parte i, devem apresentar-se dados sobre a segurança, a adequação e a biocompatibilidade de todos os componentes estruturais (como as matrizes, os suportes e os dispositivos) e quaisquer substâncias suplementares (produtos celulares, biomoléculas, biomateriais e substâncias químicas) que estejam presentes no produto acabado. Serão tidas em conta as propriedades físicas, mecânicas, químicas e biológicas.
 
-Devem ser fornecidas informações pormenorizadas relativas aos seguintes aspectos:
+4.2 - Requisitos específicos aplicáveis aos medicamentos de terapia génica. - A fim de determinar o grau e o tipo dos estudos não clínicos necessários para fixar o nível adequado dos dados de segurança não clínicos, ter-se-á em conta a concepção e o tipo do medicamento de terapia génica.
 
-- Origem dos animais;
+4.2.1 - Farmacologia:
 
-- Sistema de criação de animais e cuidados;
+a) Devem apresentar-se estudos in vitro e in vivo das acções relacionadas com a utilização terapêutica prevista (ou seja, estudos farmacodinâmicos de comprovação do conceito), que utilizem modelos e espécies animais relevantes a fim de demonstrar que a sequência do ácido nucleico atinge o alvo visado (órgão ou células alvo) e cumpre a função a que se destina (nível de expressão e actividade funcional). A duração da função da sequência do ácido nucleico e o regime de administração proposto nos estudos clínicos devem ser indicados;
 
-- Animais geneticamente modificados [métodos de criação, caracterização das células transgénicas, natureza do gene inserido ou silenciado («knock out»)];
+b) Selectividade do alvo: se o medicamento de terapia génica visa uma funcionalidade selectiva ou restrita ao alvo, devem apresentar-se estudos que confirmem a especificidade e a duração da funcionalidade e da actividade nas células e nos tecidos alvo.
 
-- Medidas para prevenir e controlar infecções nos animais de origem/dadores;
+4.2.2 - Farmacocinética:
 
-- Ensaios de detecção de agentes infecciosos, incluindo microorganismos transmitidos verticalmente (também retrovírus endógenos);
+a) Os estudos de biodistribuição devem incluir investigações sobre persistência, eliminação e mobilização. Os estudos de biodistribuição devem ainda abordar o risco de transmissão por linha germinal;
 
-- Instalações;
+b) Devem juntar-se à avaliação de risco ambiental estudos sobre excreção e o risco de transmissão a terceiros, salvo se devidamente justificado em contrário no pedido em função do tipo de produto em questão.
 
-- Sistemas de bancos de células;
+4.2.3 - Toxicologia:
 
-- Controlo das substâncias de base e das matérias-primas.
+a) Deve avaliar-se a toxicidade do produto acabado de terapia génica. Em função do tipo de produto, tomar-se-ão igualmente em consideração os ensaios de cada substância activa e cada excipiente e avaliar-se-á o efeito in vivo dos produtos relacionados com a expressão da sequência do ácido nucleico que não se destinam à função fisiológica;
 
-a) Informações sobre o processo de fabrico da ou das substâncias activas e do produto acabado.
+b) Os estudos de toxicidade por dose única podem ser combinados com estudos farmacológicos e farmacocinéticos de segurança, a fim de, por exemplo, analisar a persistência;
 
-Deve documentar-se as diferentes fases do processo de fabrico, como a dissociação do órgão ou do tecido, a selecção da população celular em causa, a cultura de células in vitro, a transformação das células por agentes físico-químicos ou por transferência de genes.
+c) Os estudos de toxicidade por dose repetida realizar-se-ão quando se pretende administrar doses múltiplas no ser humano. O modo e as condições de administração devem reflectir a dose clínica planeada. Nos casos em que a dose única possa prolongar a funcionalidade da sequência do ácido nucleico no ser humano, serão tidos em conta os estudos de toxicidade repetida. A duração dos estudos poderá ultrapassar a dos estudos de toxicidade normalizados, em função da persistência do medicamento de terapia génica e dos riscos potenciais previstos. A duração deve ser devidamente fundamentada;
 
-b) Caracterização da ou das substâncias activas.
+d) A genotoxicidade deve ser objecto de estudo. Não obstante, só serão realizados estudos de genotoxicidade normalizados se estes se revelarem necessários para a análise de uma impureza específica ou de um componente do sistema de administração;
 
-Serão fornecidas todas as informações relevantes sobre a caracterização da população celular em causa em termos de identidade (espécies de origem, citogenética por bandas, análise morfológica), pureza (agentes adventícios microbianos e contaminantes celulares), potência (actividade biológica definida) e adequação (testes de cariologia e de tumorigenicidade) para a utilização médica prevista.
+e) A carcinogenicidade deve ser objecto de estudo. Não serão exigidos estudos normalizados de carcinogenicidade ao longo do período de vida em roedores. Não obstante, em função do tipo de produto, o potencial tumorigénico será avaliado em modelos in vivo/in vitro pertinentes;
 
-c) Desenvolvimento farmacêutico do produto acabado.
+f) Toxicidade para a função reprodutora e o desenvolvimento: devem incluir-se estudos sobre os efeitos na fertilidade e na função reprodutora em geral. Devem apresentar-se estudos sobre a toxicidade perinatal e embrionária/fetal e sobre a transmissão por linha germinal, salvo se devidamente justificado em contrário no pedido em função do tipo de produto em questão;
 
-Além do método específico de administração utilizado (perfusão intravenosa, injecção local, cirurgia de transplante), deve também prestar-se informações sobre a utilização de possíveis dispositivos médicos auxiliares (polímeros biocompatíveis, matrizes, fibras, esférolas) em termos de biocompatibilidade e durabilidade.
+g) Estudos de toxicidade suplementares:
 
-d) Rastreabilidade.
+Estudos de integração: devem apresentar-se estudos de integração para todos os medicamentos de terapia génica, salvo se a sua inexistência tiver fundamento científico, ou seja, em virtude de as sequências do ácido nucleico não penetrarem no núcleo da célula.
 
-Deve ser fornecido um organigrama pormenorizado que garanta a rastreabilidade dos produtos, desde o dador até ao produto acabado.
+No que diz respeito aos medicamentos de terapia génica sem capacidade de integração, devem realizar-se estudos de integração se os dados de biodistribuição indicarem um risco de transmissão por linha germinal;
 
-3 - Requisitos específicos para os medicamentos de terapia génica e terapia celular somática (de origem humana e xenogénica) no que respeita aos módulos 4 e 5.
+Imunogenicidade e imunotoxicidade: devem estudar-se os efeitos imunogénicos e imunotóxicos potenciais.
 
-3.1 - Módulo 4.
+4.3 - Requisitos específicos aplicáveis a medicamentos de terapia celular somática e aos produtos de engenharia de tecidos:
 
-No que respeita aos medicamentos de terapia génica e celular somática, reconhece-se que os requisitos convencionais, tais como indicados no módulo 4 para os ensaios não clínicos dos medicamentos, nem sempre são adequados devido às propriedades estruturais e biológicas únicas e diversificadas dos medicamentos em causa, incluindo o alto grau de especificidade das espécies, a especificidade dos indivíduos, as barreiras imunológicas e as diferenças nas reacções pleiotrópicas.
+4.3.1 - Farmacologia:
 
-Os princípios subjacentes ao desenvolvimento não clínico e aos critérios utilizados para escolher espécies e modelos relevantes serão devidamente indicados no módulo 2.
+a) Os estudos farmacológicos primários devem ser adequados para demonstrar a prova de conceito. Deve estudar-se a interacção dos medicamentos baseados em células com os tecidos circundantes;
 
-Pode ser necessário identificar ou desenvolver novos modelos animais que contribuam para a extrapolação de conclusões específicas sobre parâmetros funcionais e toxicidade para a actividade in vivo dos produtos nos seres humanos. Deve ser fornecida uma justificação científica para o uso desses modelos animais de doenças para apoiar a segurança e a comprovação do conceito em termos de eficácia.
+b) Deve determinar-se a quantidade de produto necessária para obter o efeito pretendido/a dose eficaz e, em função do tipo de produto, a frequência de administração;
 
-3.2 - Módulo 5.
+c) Devem ser tidos em conta estudos farmacológicos secundários, a fim de avaliar efeitos fisiológicos potenciais que não estejam relacionados com o efeito terapêutico pretendido do medicamento de terapia celular somática, do produto de engenharia de tecidos ou das substâncias suplementares, uma vez que, para além das proteínas em causa, poderão ser segregadas moléculas biologicamente activas ou as proteínas em causa poderão atingir alvos indesejados.
 
-A eficácia dos medicamentos de terapia avançada deve ser demonstrada conforme descrito no módulo 5.
+4.3.2 - Farmacocinética:
 
-No entanto, no caso de certos medicamentos e de certas indicações terapêuticas, pode não ser possível realizar ensaios clínicos convencionais. Qualquer desvio das normas orientadoras existentes deve ser justificado no módulo 2.
+a) Não serão exigidos estudos farmacocinéticos convencionais para analisar a absorção, a distribuição, o metabolismo e a excreção. Não obstante, serão analisados determinados parâmetros, nomeadamente viabilidade, longevidade, distribuição, crescimento, diferenciação e migração, salvo se devidamente justificado em contrário no pedido em função do tipo de produto em questão;
 
-O desenvolvimento clínico dos medicamentos de terapia avançada comporta certas características especiais associadas à natureza complexa e lábil das substâncias activas. Requer considerações adicionais ligadas a questões de viabilidade, proliferação, migração e diferenciação das células (terapia celular somática) devido às circunstâncias clínicas especiais em que os medicamentos são utilizados ou devido ao modo de acção especial por expressão génica (terapia génica somática).
+b) No que diz respeito aos medicamentos de terapia celular somática e produtos de engenharia de tecidos que produzem biomoléculas sistemicamente activas, devem analisar-se a distribuição, a duração e a quantidade da expressão destas moléculas.
 
-Os riscos específicos associados a esses medicamentos provocados pela possível contaminação por agentes infecciosos devem ser abordados no pedido de autorização de introdução no mercado de medicamentos de terapia avançada. Deve ser colocado ênfase especial, quer nas primeiras fases de desenvolvimento, incluindo a escolha dos dadores no caso dos medicamentos de terapia celular, quer na intervenção terapêutica no seu conjunto, incluindo o manuseamento e a administração adequados do produto.
+4.3.3 - Toxicologia:
 
-Além disso, o módulo 5 do pedido deve conter, se aplicável, dados sobre as medidas para vigiar e controlar as funções e o desenvolvimento de células vivas no receptor, para impedir a transmissão de agentes infecciosos para o receptor e minimizar qualquer risco potencial para a saúde pública.
+a) A toxicidade do produto acabado deve ser avaliada. Serão tidos em conta os ensaios de cada substância activa, excipiente e substância suplementar e das eventuais impurezas relacionadas com o processo;
 
-3.2.1 - Estudos de farmacologia humana e de eficácia.
+b) A duração das observações poderá ultrapassar a dos estudos de toxicidade normalizados e serão tidos em conta o tempo previsto de vida útil do medicamento, bem como o seu perfil farmacodinâmico e farmacocinético. A duração deve ser devidamente fundamentada;
 
-Os estudos de farmacologia humana devem incluir informações sobre o modo de acção previsto, a eficácia prevista com base em parâmetros justificados, a biodistribuição, a dose adequada, a programação e os métodos de administração ou modalidade de uso desejável para os estudos de eficácia.
+c) Não serão exigidos estudos convencionais de carcinogenicidade e genotoxicidade, excepto no que diz respeito ao potencial tumorigénico do produto;
 
-Os estudos de farmacocinética convencionais podem não ser relevantes para certos medicamentos de terapia avançada. Por vezes, os estudos realizados com voluntários saudáveis não são viáveis e o estabelecimento da dose e da cinética pode ser difícil de determinar nos ensaios clínicos. É necessário, no entanto, estudar a distribuição e o comportamento in vivo do medicamento, incluindo a proliferação e a função das células a longo prazo, bem como a extensão e distribuição do medicamento génico e a duração da expressão génica desejada. Devem ser usados ensaios adequados e, se necessário, estes devem ser desenvolvidos para permitir o rastreio no corpo humano do medicamento celular ou da célula que expressa o gene desejado e para controlar a função das células que foram administradas ou transfectadas.
+d) Devem estudar-se os efeitos imunogénicos e imunotóxicos potenciais;
 
-A avaliação da eficácia e segurança de um medicamento de terapia avançada deve incluir uma descrição e uma avaliação cuidadosas do procedimento terapêutico no seu conjunto, incluindo modos de administração especiais (tais como a transfecção de células ex vivo, a manipulação de células in vitro ou a utilização de técnicas intervencionais) e a análise dos possíveis regimes associados (incluindo tratamentos imunossupressores, antivirais e citotóxicos).
+e) No que diz respeito aos medicamentos celulares que contêm células de origem animal, devem abordar-se os aspectos específicos conexos em matéria de segurança, tais como a transmissão ao ser humano de patogéneos xenogénicos.
 
-Todo o procedimento deve ser testado em ensaios clínicos e descrito na informação sobre o medicamento.
+5 - Requisitos específicos no que respeita ao módulo 5:
 
-3.2.2 - Segurança.
+5.1 - Requisitos específicos aplicáveis a todos os medicamentos de terapia avançada:
 
-Serão consideradas as questões de segurança que resultam da imunidade ao medicamento ou às proteínas expressas, da imunorejeição, da imunossupressão e da desagregação dos dispositivos de imuno-isolamento.
+5.1.1 - Os requisitos específicos constantes deste número da parte iv constituem requisitos complementares aos estabelecidos no módulo 5, na parte i do presente anexo.
 
-Certos medicamentos de terapia avançada génica e celular somática (por exemplo, medicamentos de terapia celular xenogénica e certos medicamentos baseados na transferência genética) podem conter partículas e/ou agentes infecciosos replicativos. O doente pode ter de ser vigiado em caso de desenvolvimento de possíveis infecções e/ou de sequelas patológicas durante as fases anterior e/ou posterior à autorização; esta vigilância pode ter de ser alargada aos contactos directos do doente, incluindo os profissionais de cuidados de saúde.
+5.1.2 - Se a aplicação clínica dos medicamentos de terapia avançada exigir uma terapia específica concomitante e implicar intervenções cirúrgicas, deve analisar-se e descrever-se o procedimento terapêutico no seu conjunto. Apresentar-se-á também informação sobre a normalização e a optimização desses procedimentos ao longo do desenvolvimento clínico.
 
-O risco de contaminação por agentes potencialmente transmissíveis não pode ser totalmente eliminado na utilização de certos medicamentos de terapia celular somática e de certos medicamentos produzidos por transferência genética. O risco pode ser minimizado, no entanto, por medidas adequadas conforme descrito no módulo 3.
+Caso os dispositivos médicos utilizados durante as intervenções cirúrgicas para efeitos da aplicação, implantação ou administração do medicamento de terapia avançada possam ter repercussões na eficácia ou na segurança desse medicamento, deve apresentar-se informação sobre esses dispositivos.
 
-As medidas incluídas no processo de produção devem ser complementadas por métodos de ensaio assistidos, processos de controlo da qualidade e por métodos de vigilância apropriados que devem ser descritos no módulo 5.
+Devem definir-se a competência especializada necessária para executar a aplicação, a implantação, a administração ou as actividades de acompanhamento. Se for necessário, deve apresentar-se o plano de formação dos profissionais de saúde no domínio dos procedimentos de utilização, aplicação, implantação ou administração destes medicamentos.
 
-O uso de certos medicamentos de terapia avançada celular somática pode ter de se limitar, temporária ou permanentemente, a estabelecimentos que tenham uma experiência e instalações devidamente documentadas para permitir um acompanhamento adequado da segurança dos doentes.
+5.1.3 - Uma vez que, em virtude da natureza dos medicamentos de terapia avançada, o seu processo de fabrico pode sofrer alterações durante o desenvolvimento clínico, poderão exigir-se estudos suplementares de comparabilidade.
 
-Pode ser necessária uma abordagem semelhante para certos medicamentos de terapia génica a que está associado um risco potencial de agentes infecciosos capazes de replicação.
+5.1.4 - Durante o desenvolvimento clínico, devem abordar-se os riscos decorrentes de potenciais agentes infecciosos ou da utilização de material de origem animal, bem como as medidas adoptadas para minorar esses riscos.
 
-Se relevante, devem ser igualmente considerados e abordados no pedido os aspectos de vigilância a longo prazo relativamente ao desenvolvimento de complicações tardias.
+5.1.5 - A selecção das doses e o calendário de utilização serão definidos com base em estudos para a determinação das doses.
 
-Se aplicável, o requerente deve apresentar um plano detalhado de gestão dos riscos que abranja os dados clínicos e laboratoriais do doente, os dados epidemiológicos emergentes e, se pertinente, os dados provenientes de amostras em arquivo de tecidos do dador e do receptor. Este sistema é necessário para garantir a rastreabilidade do medicamento e uma resposta rápida a acontecimentos adversos com padrões suspeitos.
+5.1.6 - A eficácia das indicações propostas deve basear-se em resultados relevantes de estudos clínicos, por meio de parâmetros clínicos pertinentes para o uso previsto. Em determinadas condições clínicas, poderá exigir-se um comprovativo da eficácia a longo prazo. Deve também apresentar-se a estratégia utilizada para avaliar a eficácia a longo prazo.
 
-4 - Declaração específica sobre medicamentos de xenotransplantação.
+5.1.7 - O plano de gestão de risco deve incluir uma estratégia para o acompanhamento a longo prazo da segurança e da eficácia.
 
-Para efeitos do presente anexo, por xenotransplantação entende-se qualquer procedimento que envolva o transplante, o implante ou a perfusão num receptor humano de tecidos ou órgãos vivos retirados de animais, ou de fluidos, células, tecidos ou órgãos do corpo humano que entraram em contacto ex vivo com células, tecidos ou órgãos animais vivos.
+5.1.8 - No que diz respeito aos medicamentos combinados de terapia avançada, os estudos de segurança e eficácia devem ser concebidos para serem realizados no medicamento combinado no seu conjunto.
 
-Deve ser dado ênfase especial às matérias-primas.
+5.2 - Requisitos específicos aplicáveis aos medicamentos de terapia génica:
 
-A este respeito, devem ser fornecidas, de acordo com directrizes específicas, informações pormenorizadas relativas aos seguintes aspectos:
+5.2.1 - Estudos farmacocinéticos no ser humano. - Os estudos farmacocinéticos no ser humano devem abranger os seguintes aspectos:
 
-- Origem dos animais;
+a) Estudos sobre extrusão (shedding) que abordem a excreção dos medicamentos de terapia génica;
 
-- Sistema de criação de animais e cuidados;
+b) Estudos sobre a biodistribuição;
 
-- Animais geneticamente modificados (métodos de criação, caracterização das células transgénicas, natureza do gene inserido ou anulado («knock out»);
+c) Estudos farmacocinéticos do medicamento e dos grupos de expressão génica (por exemplo, proteínas expressas ou assinaturas genómicas).
 
-- Medidas para prevenir e controlar infecções nos animais de origem/dadores;
+5.2.2 - Estudos farmacodinâmicos no ser humano. -Os estudos farmacodinâmicos no ser humano devem abordar a expressão e a função da sequência do ácido nucleico após administração do medicamento de terapia génica.
 
-- Testes de detecção de agentes infecciosos;
+5.2.3 - Estudos de segurança. - Os estudos de segurança devem abranger os seguintes aspectos:
 
-- Instalações;
+a) Aparecimento de um vector capaz de replicação;
 
-- Controlo das matérias-primas;
+b) Aparecimento de novas estirpes;
 
-- Rastreabilidade.
+c) Rearranjo das sequências genómicas existentes;
+
+d) Proliferação neoplásica devido a mutagenicidade por inserção.
+
+5.3 - Requisitos específicos aplicáveis aos medicamentos de terapia celular somática:
+
+5.3.1 - Medicamentos de terapia celular somática em que o modo de acção se baseie na produção de uma ou mais biomoléculas activas definidas. - No que diz respeito aos medicamentos de terapia celular somática cujo modo de acção se baseie na produção de uma ou mais biomoléculas activas definidas, deve abordar-se, se possível, o perfil farmacocinético (em especial, a distribuição, a duração e a quantidade da expressão) dessas moléculas.
+
+5.3.2 - Biodistribuição, persistência e enxerto a longo prazo dos componentes do medicamento de terapia celular somática. - Durante o desenvolvimento clínico, devem abordar-se a biodistribuição, a persistência e o enxerto a longo prazo dos componentes do medicamento de terapia celular somática.
+
+5.3.3 - Estudos de segurança. - Os estudos de segurança devem abranger os seguintes aspectos:
+
+a) Distribuição e enxerto na sequência da administração;
+
+b) Enxerto ectópico;
+
+c) Transformação oncogénica e estabilidade da estirpe celular/tecidular.
+
+5.4 - Requisitos específicos aplicáveis aos produtos de engenharia de tecidos:
+
+5.4.1 - Estudos farmacocinéticos. - Quando os estudos farmacocinéticos convencionais não forem relevantes para os produtos de engenharia de tecidos deverão abordar-se durante o desenvolvimento clínico a biodistribuição, a persistência e a degradação dos componentes do produto de engenharia de tecidos.
+
+5.4.2 - Estudos farmacodinâmicos. - Os estudos farmacodinâmicos devem ser concebidos e adaptados tendo em conta as especificidades dos produtos de engenharia de tecidos. Devem apresentar-se elementos que demonstrem a «prova de conceito» e a cinética do produto de forma a obter a regeneração, a reparação ou a reposição pretendidas. Devem ser tidos em conta marcadores farmacodinâmicos adequados, relacionados com a estrutura e a função ou funções pretendidas.
+
+5.4.3 - Estudos de segurança. - É aplicável o n.º 5.3.3.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 64/2010 - Diário da República n.º 111/2010, Série I de 2010-06-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2010-335450)

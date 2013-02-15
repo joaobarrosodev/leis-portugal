@@ -8,7 +8,7 @@ a) Sujeitos a receita médica;
 
 b) Contendo substâncias definidas como estupefacientes ou psicotrópicos, ao abrigo de convenções internacionais que vinculem o Estado português;
 
-c) Comparticipados pelo Serviço Nacional de Saúde.
+c) Comparticipados pelo SNS.
 
 3 - O disposto no número anterior não prejudica:
 
@@ -19,3 +19,5 @@ b) A realização de campanhas de promoção de medicamentos genéricos efectuad
 4 - É proibida a distribuição directa de medicamentos ao público pela indústria.
 
 5 - É proibida a menção ao nome de um medicamento, no patrocínio de todas as iniciativas dirigidas ao público, salvo se a menção for realizada nos termos previstos no presente decreto-lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2013 - Diário da República n.º 32/2013, Série I de 2013-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2013-258706), em vigor a partir de 2013-02-15

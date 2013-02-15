@@ -22,7 +22,7 @@ Introdução e princípios gerais.
 
 (10) Os ensaios realizados com animais devem decorrer em conformidade com o disposto na legislação nacional e comunitária aplicável e respeitante à protecção dos animais utilizados para fins experimentais e outros fins científicos.
 
-(11) De forma a controlar a avaliação benefício/risco, devem ser enviadas às autoridades competentes quaisquer novas informações que não constem do pedido original e todos os relatórios de farmacovigilância. Assim que a autorização de introdução no mercado tiver sido concedida, qualquer alteração dos dados do dossiê deve ser apresentada às autoridades competentes de acordo com os requisitos dos Regulamentos (CE) n.º <a href="eurlex.asp?ano=2003&id=303R1084" title="Link para Regulamento da Comunidade Europeia">1084/2003</a> ou (CE) n.º <a href="eurlex.asp?ano=2003&id=303R1085" title="Link para Regulamento da Comunidade Europeia">1085/2003</a> da Comissão ou, se relevante, em conformidade com as disposições nacionais, bem como com os requisitos do volume 9 da publicação da Comissão Europeia Regras que regem os medicamentos na Comunidade Europeia.
+(11) De forma a controlar a avaliação benefício/risco, devem ser enviadas às autoridades competentes quaisquer novas informações que não constem do pedido original e todos os relatórios de farmacovigilância. Assim que a autorização de introdução no mercado tiver sido concedida, qualquer alteração dos dados do dossiê deve ser apresentada às autoridades competentes de acordo com os requisitos dos Regulamentos (CE) n.º <a href="eurlex.asp?ano=2003&id=303R1084" title="Link para Regulamento da Comunidade Europeia!�1084/2003</a> ou (CE) n.º <a href="eurlex.asp?ano=2003&id=303R1085" title="Link para Regulamento da Comunidade Europeia!�1085/2003</a> da Comissão ou, se relevante, em conformidade com as disposições nacionais, bem como com os requisitos do volume 9 da publicação da Comissão Europeia Regras que regem os medicamentos na Comunidade Europeia.
 
 O presente anexo divide-se em quatro partes distintas:
 
@@ -33,3 +33,5 @@ O presente anexo divide-se em quatro partes distintas:
 - A parte III trata os «requisitos para pedidos particulares» relativos a medicamentos biológicos (arquivo mestre do plasma; arquivo mestre do antigéneo da vacina), medicamentos radiofarmacêuticos, medicamentos homeopáticos, medicamentos à base de plantas e medicamentos órfãos;
 
 - A parte IV trata os «medicamentos de terapia avançada» e diz respeito a requisitos específicos para medicamentos de terapia génica (utilizando o sistema autólogo ou alogénico humano, ou o sistema xenogénico), medicamentos de terapia celular, quer de origem humana, quer de origem animal, e medicamentos de xenotransplantação.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 73/2006 - Diário da República n.º 207/2006, Série I de 2006-10-26](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/73-2006-545794)

@@ -46,6 +46,8 @@
 
 [Artigo 15.º — Requerimento](artigo-0015.md)
 
+[Artigo 15.º-A — Publicitação do requerimento](artigo-0015-a.md)
+
 [Artigo 16.º — Instrução do processo](artigo-0016.md)
 
 [Artigo 17.º — Controlo laboratorial](artigo-0017.md)
@@ -62,11 +64,15 @@
 
 [Artigo 23.º — Prazos](artigo-0023.md)
 
+[Artigo 23.º-A — Objecto do procedimento](artigo-0023-a.md)
+
 [Artigo 24.º — Autorização com condições](artigo-0024.md)
 
 [Artigo 25.º — Indeferimento](artigo-0025.md)
 
 [Artigo 26.º — Notificação](artigo-0026.md)
+
+[Artigo 26.º-A — Injunção pós autorização](artigo-0026-a.md)
 
 [Artigo 27.º — Validade da autorização](artigo-0027.md)
 
@@ -202,7 +208,7 @@
 
 [Artigo 83.º — Requerimento e autorização](artigo-0083.md)
 
-[Artigo 84.º — Indeferimento](artigo-0084.md)
+[Artigo 84.º — Procedimento](artigo-0084.md)
 
 [Artigo 85.º — Obrigações do importador paralelo](artigo-0085.md)
 
@@ -250,7 +256,7 @@
 
 ### Capítulo V — Rotulagem e folheto informativo
 
-[Artigo 104.º — Princípio geral](artigo-0104.md)
+[Artigo 104.º — Princípios gerais](artigo-0104.md)
 
 [Artigo 105.º — Rotulagem](artigo-0105.md)
 
@@ -287,6 +293,8 @@
 [Artigo 119.º — Alteração da classificação](artigo-0119.md)
 
 [Artigo 120.º — Prescrição de medicamentos](artigo-0120.md)
+
+[Artigo 120.º-A — Dispensa de medicamentos](artigo-0120-a.md)
 
 ### Capítulo VIII — Disposições especiais para certas categorias de medicamentos
 
@@ -364,6 +372,12 @@
 
 [Artigo 149.º — Regime](artigo-0149.md)
 
+#### Secção IX — Medicamentos de terapia avançada
+
+> Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 20/2013 - Diário da República n.º 32/2013, Série I de 2013-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2013-258706), em vigor a partir de 2013-02-15
+
+[Artigo 149.º-A — Medicamentos de terapia avançada](artigo-0149-a.md)
+
 ### Capítulo IX — Publicidade
 
 [Artigo 150.º — Definição](artigo-0150.md)
@@ -402,23 +416,53 @@
 
 [Artigo 166.º — Sistema Nacional de Farmacovigilância](artigo-0166.md)
 
-[Artigo 167.º — Objectivos](artigo-0167.md)
+[Artigo 167.º — Supervisão e funcionamento do Sistema](artigo-0167.md)
 
-[Artigo 168.º — Estrutura do sistema](artigo-0168.md)
+[Artigo 168.º — Estrutura do Sistema](artigo-0168.md)
 
 [Artigo 169.º — Profissionais de saúde](artigo-0169.md)
 
-[Artigo 170.º — Obrigações do titular de autorização de introdução no mercado](artigo-0170.md)
+[Artigo 170.º — Obrigações gerais do titular de autorização de introdução no mercado](artigo-0170.md)
 
-[Artigo 171.º — Notificações](artigo-0171.md)
+[Artigo 170.º-A — Portal nacional de medicamentos](artigo-0170-a.md)
 
-[Artigo 172.º — Obrigações do responsável pela farmacovigilância](artigo-0172.md)
+[Artigo 170.º-B — Divulgação de informações sobre farmacovigilância](artigo-0170-b.md)
+
+[Artigo 171.º — Obrigações específicas](artigo-0171.md)
+
+[Artigo 172.º — Notificações espontâneas](artigo-0172.md)
 
 [Artigo 173.º — Relatórios periódicos de segurança](artigo-0173.md)
 
-[Artigo 174.º — Rede Europeia](artigo-0174.md)
+[Artigo 173.º-A — Periodicidade e datas de apresentação](artigo-0173-a.md)
 
-[Artigo 175.º — Medidas restritivas](artigo-0175.md)
+[Artigo 173.º-B — Avaliação](artigo-0173-b.md)
+
+[Artigo 173.º-C — Avaliação única](artigo-0173-c.md)
+
+[Artigo 173.º-D — Medidas a adotar](artigo-0173-d.md)
+
+[Artigo 173.º-E — Supervisão e avaliação](artigo-0173-e.md)
+
+[Artigo 174.º — Instauração do procedimento](artigo-0174.md)
+
+[Artigo 175.º — Medidas provisórias ou temporárias](artigo-0175.md)
+
+[Artigo 175.º-A — Procedimento](artigo-0175-a.md)
+
+[Artigo 175.º-B — Medidas](artigo-0175-b.md)
+
+[Artigo 175.º-C — Regras gerais](artigo-0175-c.md)
+
+[Artigo 175.º-D — Estudos como condição](artigo-0175-d.md)
+
+[Artigo 175.º-E — Requisitos da realização do estudo](artigo-0175-e.md)
+
+[Artigo 175.º-F — Alterações](artigo-0175-f.md)
+
+[Artigo 175.º-G — Relatório final](artigo-0175-g.md)
+
+[Artigo 175.º-H — Repercussões na autorização](artigo-0175-h.md)
 
 ### Capítulo XI — Inspecção, infracções e sanções
 
@@ -439,6 +483,8 @@
 #### Secção III — Responsabilidade contra-ordenacional
 
 [Artigo 181.º — Infracções e coimas](artigo-0181.md)
+
+[Artigo 181.º-A — Sanções acessórias](artigo-0181-a.md)
 
 [Artigo 182.º — Regras especiais sobre publicidade](artigo-0182.md)
 
@@ -468,7 +514,7 @@
 
 [Artigo 193.º — Taxas](artigo-0193.md)
 
-[Artigo 194.º — Isenção de formalidades e custas](artigo-0194.md)
+[Artigo 194.º — Isenção de Formalidades](artigo-0194.md)
 
 [Artigo 195.º — Notificações](artigo-0195.md)
 
@@ -495,6 +541,8 @@
 [Artigo 204.º — Norma revogatória](artigo-0204.md)
 
 [Artigo 205.º — Entrada em vigor](artigo-0205.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Normas e protocolos analíticos, farmacotoxicológicos e clínicos em matéria de ensaios de medicamentos](anexo-i/anexo.md)
 

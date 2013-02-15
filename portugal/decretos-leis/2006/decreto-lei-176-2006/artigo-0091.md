@@ -2,9 +2,9 @@
 
 1 - A autorização de importação paralela pode ser suspensa ou revogada pelo INFARMED numa das seguintes situações:
 
-a) Esteja preenchida qualquer das circunstâncias previstas no n.º 4 do artigo 82.º;
+a) (Revogada.)
 
-b) Ocorra qualquer das razões de indeferimento previstas no n.º 1 do artigo 84.º;
+b) Ocorra qualquer das razões de indeferimento previstas no n.º 12 do artigo 84.º;
 
 c) O importador paralelo não respeite qualquer das obrigações a que se encontre sujeito, ao abrigo do disposto no presente decreto-lei.
 
@@ -15,3 +15,5 @@ c) O importador paralelo não respeite qualquer das obrigações a que se encont
 4 - A eficácia das decisões proferidas ao abrigo do presente artigo que se baseiem em razões de saúde pública ou de farmacovigilância não depende de publicidade.
 
 5 - A aplicação do disposto na alínea c) do n.º 1 depende de regulamentação adoptada por portaria do Ministro da Saúde, designadamente quanto à dispensa ao público.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 182/2009 - Diário da República n.º 152/2009, Série I de 2009-08-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/182-2009-493999)

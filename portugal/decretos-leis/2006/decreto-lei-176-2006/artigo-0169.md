@@ -3,3 +3,9 @@
 1 - Os profissionais de saúde, pertencentes ou não ao SNS, comunicam, tão rápido quanto possível, às entidades referidas no anexo II ou ao serviço do INFARMED responsável pela farmacovigilância, quando aquelas não existam, as reacções adversas e suspeitas de reacções adversas graves ou inesperadas de que tenham conhecimento resultantes da utilização de medicamentos.
 
 2 - Podem ainda ser notificadas outras informações que sejam consideradas relevantes para a utilização do medicamento.
+
+3 - No caso de notificações relativas a medicamentos biológicos, as mesmas devem incluir o nome do medicamento e o número do respetivo lote.
+
+4 - As notificações são efetuadas pelos meios previstos no n.º 3 do artigo 172.º.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2013 - Diário da República n.º 32/2013, Série I de 2013-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2013-258706), em vigor a partir de 2013-02-15

@@ -6,10 +6,14 @@
 
 3 - O INFARMED publicita igualmente, designadamente na sua página electrónica, as decisões de retirada de um pedido de autorização de introdução no mercado de um medicamento.
 
-4 - Sem prejuízo da regulamentação adoptada pelo INFARMED, este Instituto:
+4 - Sem prejuízo da regulamentação adotada pelo INFARMED, I.P., esta Autoridade Nacional:
 
-a) Coloca à disposição do público, designadamente na sua página electrónica, o relatório de avaliação referido na alínea seguinte, a autorização de introdução no mercado e a informação aprovada para cada medicamento;
+a) Coloca à disposição do público, designadamente na sua página eletrónica, o relatório de avaliação referido na alínea seguinte, a autorização de introdução no mercado, o folheto informativo, o resumo das características do medicamento e todas as condições e injunções estabelecidas nos termos dos n.os 2 e 5 do artigo 24.º e dos n.os 1 a 5 do artigo 26.º-A, bem como os prazos de cumprimento dessas condições;
 
-b) Elabora um relatório de avaliação e tece observações relativamente aos resultados dos ensaios farmacêuticos, pré-clínicos e clínicos do medicamento, devendo o relatório ser actualizado sempre que surjam novas informações que sejam consideradas importantes para a avaliação da qualidade, segurança e eficácia do medicamento, e apresentar uma fundamentação autónoma relativamente a cada uma das indicações requeridas para o medicamento.
+b) Elabora um relatório de avaliação e tece observações relativamente aos resultados dos ensaios farmacêuticos, pré-clínicos e clínicos do medicamento, bem como aos respetivos sistemas de gestão do risco e de farmacovigilância, devendo o relatório ser atualizado sempre que surjam novas informações que sejam consideradas importantes para a avaliação da qualidade, segurança e eficácia do medicamento, e apresentar uma fundamentação autónoma relativamente a cada uma das indicações requeridas para o medicamento.
 
-5 - A divulgação junto do público do relatório de avaliação, acompanhado da respectiva fundamentação, é feita com supressão de qualquer informação comercial de natureza confidencial.
+5 - A divulgação junto do público do relatório de avaliação, acompanhado da respetiva fundamentação, é feita de forma separada para cada indicação requerida e com supressão de qualquer informação comercial de natureza confidencial.
+
+6 - O relatório referido no número anterior inclui um resumo escrito de forma compreensível para o público, o qual deve conter, nomeadamente, uma secção relativa às condições de utilização do medicamento.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2013 - Diário da República n.º 32/2013, Série I de 2013-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2013-258706), em vigor a partir de 2013-02-15

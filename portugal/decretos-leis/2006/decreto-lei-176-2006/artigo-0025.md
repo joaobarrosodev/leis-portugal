@@ -16,6 +16,10 @@ f) A relação benefício-risco é considerada desfavorável, nas condições de
 
 g) O medicamento é susceptível, por qualquer outra razão relevante, de apresentar risco para a saúde pública.
 
-2 - Para determinar se um medicamento preenche as condições previstas nas alíneas c) a f) do número anterior, o INFARMED tem em conta os dados relevantes, ainda que protegidos.
+2 - O pedido de autorização de introdução no mercado não pode ser indeferido com fundamento na eventual existência de direitos de propriedade industrial, sem prejuízo do disposto no n.º 4 do artigo 18.º
 
-3 - Para efeitos do disposto no presente artigo, apenas o requerente é responsável pela exactidão dos documentos e dos dados que apresente.
+3 - Para determinar se um medicamento preenche as condições previstas nas alíneas c) a f) do n.º 1, o INFARMED tem em conta os dados relevantes, ainda que protegidos.
+
+4 - Para efeitos do disposto no presente artigo, apenas o requerente é responsável pela exactidão dos documentos e dos dados que apresente.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 62/2011 - Diário da República n.º 236/2011, Série I de 2011-12-12](https://diariodarepublica.pt/dr/detalhe/lei/62-2011-145588)

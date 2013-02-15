@@ -14,4 +14,8 @@ e) Vender determinado medicamento a entidades públicas ou privadas a quem o INF
 
 2 - O INFARMED publica, na sua página electrónica, as autorizações concedidas nos termos do número anterior, bem como, anualmente, a lista das entidades autorizadas.
 
-3 - A autorização referida na alínea e) do n.º 1 é concedida para uma única operação de aquisição directa de medicamentos e obedece aos requisitos e condições fixados pelo INFARMED na respectiva autorização.
+3 - A autorização referida na alínea e) do n.º 1 é concedida para uma única operação de aquisição direta de medicamentos e obedece aos requisitos e condições fixados pelo INFARMED, I.P., na respetiva autorização ou em regulamento.
+
+4 - Salvo o disposto na alínea c) do n.º 1 do artigo 92.º, as farmácias e as entidades autorizadas à aquisição direta de medicamentos apenas podem adquiri-los a entidades autorizadas pelo INFARMED, I.P.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2013 - Diário da República n.º 32/2013, Série I de 2013-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2013-258706), em vigor a partir de 2013-02-15

@@ -1,9 +1,11 @@
-###### Artigo 175.º — Medidas restritivas
+###### Artigo 175.º — Medidas provisórias ou temporárias
 
-1 - A suspensão, revogação ou alteração de uma autorização concedida ao abrigo do presente decreto-lei por razões de farmacovigilância obedece ao previsto na subsecção II da secção I do capítulo II, com as alterações previstas nos números seguintes ou no anexo II.
+1 - Sem prejuízo do disposto no n.º 1 do artigo anterior, no artigo seguinte e no artigo 175.º-B, quando se mostrar necessária uma ação urgente para proteger a saúde pública, o INFARMED, I.P., pode suspender a autorização de introdução no mercado do medicamento em questão e a utilização do medicamento em território nacional até ser tomada uma decisão definitiva, devendo notificar a Comissão Europeia, a Agência e as autoridades nacionais competentes dos demais Estados membros, o mais tardar no dia útil seguinte, dos fundamentos dessa medida.
 
-2 - As medidas referidas no número anterior são previamente comunicadas à Agência, aos restantes Estados membros e ao titular da autorização.
+2 - Em qualquer fase do procedimento estabelecido no artigo seguinte e no artigo 175.º-B, o INFARMED, I.P., pode tomar, de imediato e a pedido da Comissão Europeia, medidas temporárias.
 
-3 - O disposto no número anterior não prejudica a possibilidade de o INFARMED, nos termos da lei, adoptar uma decisão urgente e imediata de suspensão de uma autorização ou quaisquer outras medidas de segurança, a título provisório ou definitivo, que se revelem necessárias e proporcionadas à defesa da saúde pública ou da saúde ou segurança dos doentes ou de terceiros, por sua iniciativa ou a solicitação da Comissão Europeia.
+3 - Paralelamente à comunicação das informações referidas no n.º 1 do artigo anterior, o INFARMED, I.P., deve colocar à disposição da Agência todas as informações científicas pertinentes que possua, bem como todas as avaliações que tenha efetuado.
 
-4 - A decisão referida no número anterior é imediatamente notificada, o mais tardar no primeiro dia útil seguinte à sua adopção, à Agência, à Comissão Europeia e aos restantes Estados membros, bem como ao titular da autorização.
+4 - [Revogado].
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2013 - Diário da República n.º 32/2013, Série I de 2013-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2013-258706), em vigor a partir de 2013-02-15

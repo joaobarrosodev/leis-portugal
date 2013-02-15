@@ -1,6 +1,6 @@
 ###### Artigo 92.º — Autorização de utilização especial
 
-1 - O INFARMED pode autorizar a utilização em Portugal de medicamentos não possuidores de qualquer das restantes autorizações previstas no presente decreto-lei, quando se verifique uma das seguintes condições:
+1 - O INFARMED, I.P., pode autorizar a utilização em Portugal de medicamento não possuidor de qualquer das restantes autorizações previstas no presente decreto-lei, ou no Decreto-Lei n.º 195/2006, de 3 de outubro, alterado pelo Decreto-Lei n.º 48-A/2010, de 13 de maio, ou que, possuindo uma dessas autorizações, não esteja efetivamente comercializado, quando se verifique uma das seguintes condições:
 
 a) Mediante justificação clínica, sejam considerados imprescindíveis à prevenção, diagnóstico ou tratamento de determinadas patologias;
 
@@ -9,3 +9,5 @@ b) Sejam necessários para dar resposta à propagação, actual ou potencial, de
 c) Em casos excepcionais, sejam adquiridos por serviço farmacêutico ou farmácia de oficina e dispensados a um doente específico.
 
 2 - O INFARMED aprova, por regulamento, os requisitos, condições e prazos de que depende o pedido de autorização previsto no número anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2013 - Diário da República n.º 32/2013, Série I de 2013-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2013-258706), em vigor a partir de 2013-02-15

@@ -1,27 +1,29 @@
 ###### Artigo 81.º — Requisitos gerais
 
-1 - A importação paralela de medicamentos está sujeita às seguintes condições e requisitos:
+1 - É autorizada a importação paralela de medicamentos, desde que se verifiquem, cumulativamente, os seguintes requisitos:
 
-a) O medicamento é objecto, no Estado membro de proveniência, de uma autorização de introdução no mercado válida;
+a) O medicamento tenha, no Estado membro de proveniência, uma autorização de introdução no mercado válida;
 
-b) A importação paralela é notificada ao titular da autorização de introdução no mercado nacional do medicamento considerado, nos termos do disposto no artigo seguinte;
+b) O medicamento seja comercializado no respeito pelas condições estabelecidas no presente decreto-lei e demais legislação aplicável;
 
-c) A importação paralela é autorizada nos termos previstos no presente decreto-lei;
+c) Em relação ao medicamento considerado, o medicamento tenha a mesma composição quantitativa e qualitativa em substâncias activas, a mesma forma farmacêutica e as mesmas indicações terapêuticas, podendo ser utilizados excipientes diferentes ou em quantidades diferentes, desde que sem incidência terapêutica;
 
-d) O medicamento é comercializado no respeito pelas condições estabelecidas no presente decreto-lei e demais legislação aplicável.
+d) A autorização não represente um risco para a saúde pública.
 
-2 - Só podem ser objecto de importação paralela os medicamentos que:
+2 - Presumem-se verificados os requisitos constantes das alíneas c) e d) do número anterior:
 
-a) Em relação ao medicamento considerado, tenham a mesma composição quantitativa e qualitativa em substâncias activas, a mesma forma farmacêutica e as mesmas indicações terapêuticas;
+a) No caso do medicamento a importar ter origem comum, entendendo-se esta como o fabrico do medicamento noutro Estado membro por uma empresa ligada contratualmente à empresa titular da autorização de introdução no mercado em Portugal ou a uma empresa do mesmo grupo de sociedades;
 
-b) Tenham uma origem comum;
+b) No caso da empresa titular da autorização de introdução no mercado em Portugal fabricar ou comercializar em Portugal o medicamento em virtude de um acordo estabelecido com uma empresa contratualmente ligada à empresa titular da autorização de introdução no mercado no Estado membro de proveniência;
 
-c) Na falta de origem comum, a autorização não represente um risco para a saúde pública;
+c) (Revogada.)
 
-d) Utilizem excipientes diferentes ou em quantidades diferentes sem incidência terapêutica.
+d) (Revogada.)
 
-3 - Consideram-se como tendo origem comum os medicamentos fabricados noutro Estado membro por uma empresa ligada contratualmente à empresa titular da autorização de introdução no mercado em Portugal ou a uma empresa do mesmo grupo de sociedades.
+3 - (Revogado.)
 
-4 - O disposto no alínea b) do n.º 2 e no número anterior aplica-se igualmente no caso da empresa titular da autorização de introdução no mercado em Portugal fabricar ou comercializar em Portugal o medicamento em virtude de um acordo estabelecido com uma empresa contratualmente ligada à empresa titular da autorização de introdução no mercado no Estado membro de proveniência.
+4 - (Revogado.)
 
-5 - Incumbe ao requerente, em caso de dúvida, demonstrar que a autorização de importação paralela de medicamento, que não tenha uma origem comum ou que apresente excipientes diferentes ou os mesmos excipientes em quantidades diferentes em relação ao medicamento considerado, não representa um risco para a saúde pública e, no caso dos excipientes, não tem qualquer incidência sobre a eficácia terapêutica ou segurança do medicamento.
+5 - (Revogado.)
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 182/2009 - Diário da República n.º 152/2009, Série I de 2009-08-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/182-2009-493999)

@@ -1,19 +1,21 @@
 ###### Artigo 173.º — Relatórios periódicos de segurança
 
-1 - O titular da autorização de introdução no mercado fica obrigado a apresentar ao INFARMED relatórios periódicos de segurança, os quais devem conter as reacções adversas ocorridas e ainda uma avaliação científica da relação benefício-risco do medicamento.
+1 - Sem prejuízo do disposto no n.º 3, o titular da autorização de introdução no mercado apresenta à Agência, por meios eletrónicos, relatórios periódicos de segurança, os quais devem incluir:
 
-2 - Salvo o disposto no número seguinte, os relatórios periódicos de segurança, devidamente actualizados, são notificados:
+a) Um resumo de dados relevantes para a avaliação da relação benefício-risco do medicamento, incluindo os resultados de todos os estudos e o seu impacto potencial na autorização de introdução no mercado;
 
-a) Imediatamente, após solicitação;
+b) Uma avaliação científica da relação benefício-risco do medicamento;
 
-b) Semestralmente, desde a concessão da autorização de introdução no mercado até ao termo do período de dois anos após a primeira colocação no mercado;
+c) Todos os dados relativos ao volume de vendas do medicamento e todos os dados que possua relativos ao volume das receitas médicas, incluindo uma estimativa da população exposta ao medicamento.
 
-c) Anualmente, nos dois anos seguintes ao termo do prazo fixado na alínea anterior;
+2 - A avaliação referida na alínea b) do número anterior baseia-se em todos os dados disponíveis, incluindo os dados de ensaios clínicos para indicações e populações não autorizadas.
 
-d) Trienalmente, a partir do termo do prazo referido na alínea anterior;
+3 - No caso dos medicamentos referidos no n.º 1 do artigo 19.º, no artigo 20.º, no n.º 1 do artigo 137.º ou no n.º 1 do artigo 141.º, os titulares de autorização de introdução no mercado, ou registo, apenas devem apresentar relatórios periódicos de segurança em qualquer das seguintes situações:
 
-e) Aquando da renovação da autorização de introdução no mercado.
+a) Se essa for uma condição da autorização de introdução no mercado, nos termos do n.º 2 ou do n.º 5 do artigo 24.º;
 
-3 - O INFARMED pode determinar, na decisão de autorização de introdução no mercado ou em decisão posterior, por sua iniciativa ou, no que toca a prazos, a pedido do titular da autorização, regras específicas relativas à notificação dos relatórios periódicos de segurança.
+b) Se o INFARMED, I.P., o solicitar, com fundamento em questões quanto aos dados relativos à farmacovigilância ou relativas à falta de apresentação dos relatórios periódicos de segurança sobre uma substância ativa depois da concessão da autorização de introdução no mercado.
 
-4 - Aos pedidos apresentados ao abrigo do número anterior aplica-se o disposto nos artigos 31.º e seguintes.
+4 - [Revogado].
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2013 - Diário da República n.º 32/2013, Série I de 2013-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2013-258706), em vigor a partir de 2013-02-15

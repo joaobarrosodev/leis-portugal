@@ -14,6 +14,14 @@ d) A Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0094" title="Link para D
 
 e) A Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0024" title="Link para Directiva da Comunidade Europeia">2004/24/CE</a>, do Parlamento Europeu e do Conselho, de 31 de Março de 2004, que altera, em relação aos medicamentos tradicionais à base de plantas, a Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0083" title="Link para Directiva da Comunidade Europeia">2001/83/CE</a>;
 
-f) A Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0027" title="Link para Directiva da Comunidade Europeia">2004/27/CE</a>, do Parlamento Europeu e do Conselho, de 31 de Março de 2004, que alterou a Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0083" title="Link para Directiva da Comunidade Europeia">2001/83/CE</a>.
+f) A Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0027" title="Link para Directiva da Comunidade Europeia">2004/27/CE</a>, do Parlamento Europeu e do Conselho, de 31 de Março de 2004, que alterou a Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0083" title="Link para Directiva da Comunidade Europeia">2001/83/CE</a>;
+
+g) A Diretiva n.º 2008/29/CE, do Parlamento Europeu e do Conselho, de 11 de março de 2008, que altera a Diretiva n.º 2001/83/CE, que estabelece um código comunitário relativo aos medicamentos para uso humano, no que diz respeito às competências de execução atribuídas à Comissão;
+
+h) A Diretiva n.º 2009/120/CE, da Comissão, de 14 de setembro de 2009, que altera a Diretiva n.º 2001/83/CE, do Parlamento Europeu e do Conselho, que estabelece um código comunitário relativo aos medicamentos para uso humano no que diz respeito aos medicamentos de terapia avançada;
+
+i) A Diretiva n.º 2010/84/UE, do Parlamento Europeu e do Conselho, de 15 de dezembro de 2010, que altera, no que diz respeito à farmacovigilância, a Diretiva n.º 2001/83/CE, que estabelece um código comunitário relativo aos medicamentos para uso humano.
 
 3 - Os anexos ao presente decreto-lei fazem dele parte integrante.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2013 - Diário da República n.º 32/2013, Série I de 2013-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2013-258706), em vigor a partir de 2013-02-15

@@ -1,9 +1,21 @@
-###### Artigo 174.º — Rede Europeia
+###### Artigo 174.º — Instauração do procedimento
 
-1 - O INFARMED, em cooperação com outros Estados membros e com a Comissão Europeia, colabora com a Agência na criação de uma rede informática destinada a facilitar o intercâmbio de dados de farmacovigilância relativos aos medicamentos introduzidos no mercado comunitário, permitindo a partilha simultânea da informação obtida pelas autoridades competentes.
+1 - O INFARMED, I.P., inicia o procedimento previsto na presente secção, informando as autoridades nacionais competentes dos demais Estados membros, a Agência e a Comissão Europeia, se, na sequência de uma avaliação dos dados resultantes de atividades de farmacovigilância, considerar necessária a adoção de medidas urgentes, e caso:
 
-2 - Através do recurso à rede prevista no n.º 1, o INFARMED assegura que as notificações de suspeitas de reacções adversas graves são prontamente comunicadas aos outros Estados membros, à Agência e ao titular da autorização de introdução no mercado, num prazo não superior a quinze dias após a data da respectiva notificação.
+a) Tencione suspender ou revogar uma autorização de introdução no mercado;
 
-3 - Os requisitos técnicos para a transmissão electrónica de dados de farmacovigilância, nomeadamente no que se refere à recolha, verificação e apresentação das comunicações de reacções adversas, obedecerão aos formatos internacionalmente aprovados, no âmbito da Conferência Internacional de Harmonização, e à terminologia médica internacionalmente aprovada.
+b) Tencione proibir o fornecimento de um medicamento;
 
-4 - O INFARMED dispõe do direito de consulta permanente da base de dados europeia, a qual deve estar igualmente à disposição do público.
+c) Tencione indeferir a renovação de uma autorização de introdução no mercado;
+
+d) Tenha sido informado pelo titular da autorização de introdução no mercado de que, com base em questões de segurança, este interrompeu a introdução de um medicamento no mercado ou tomou medidas para retirar a autorização de introdução no mercado, ou tenciona fazê-lo;
+
+e) Considere ser necessário introduzir uma nova contraindicação, reduzir a dose recomendada ou restringir as indicações.
+
+2 - Se a Agência verificar que o medicamento não está autorizado em qualquer outro Estado membro, a questão de segurança é resolvida pelo INFARMED, I.P.
+
+3 - O INFARMED, I.P., informa o titular da autorização de introdução no mercado de que foi dado início ao procedimento.
+
+4 - As informações referidas no presente artigo podem aplicar-se a medicamentos individualmente considerados, a uma classe de medicamentos ou a um grupo farmacoterapêutico.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2013 - Diário da República n.º 32/2013, Série I de 2013-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2013-258706), em vigor a partir de 2013-02-15

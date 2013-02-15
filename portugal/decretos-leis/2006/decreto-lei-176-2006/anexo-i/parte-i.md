@@ -14,7 +14,7 @@ Deve indicar-se o nome e endereço do requerente, bem como dos fabricantes, e da
 
 O requerente deve identificar o tipo de pedido e indicar, se aplicável, quais as amostras que são também fornecidas.
 
-Em anexo às informações administrativas, devem ser entregues cópias da autorização de fabrico, tal como disposto no presente diploma, juntamente com a lista de países em que a autorização foi concedida, cópias de todos os resumos das características do medicamento, em conformidade com o disposto no artigo 19.º, e na forma em que foram aprovados, e a lista dos países em que foi apresentado o pedido.
+Em anexo às informações administrativas, devem ser entregues cópias da autorização de fabrico, tal como disposto no presente diploma, juntamente com a lista de países em que a autorização foi concedida, cópias de todos os resumos das características do medicamento, em conformidade com o disposto no artigo 15.º, e na forma em que foram aprovados, e a lista dos países em que foi apresentado o pedido.
 
 Tal como destacado no formulário, os requerentes fornecerão, inter alia, informações pormenorizadas sobre o medicamento objecto do pedido, o fundamento jurídico do pedido, o titular da autorização de introdução no mercado e o ou os fabricantes propostos, informações sobre o estatuto de medicamento órfão, os pareceres científicos e o programa de desenvolvimento pediátrico.
 
@@ -56,7 +56,7 @@ Os requisitos específicos para os diferentes tipos de pedidos são tratados na 
 
 1.6 - Avaliação do risco ambiental.
 
-Quando aplicável, os pedidos de autorização de introdução no mercado devem incluir uma apreciação global da avaliação do risco com a indicação dos riscos possíveis para o ambiente causados pela utilização e/ou eliminação do medicamento e propor disposições de rotulagem adequadas. Deve ser abordado o risco ambiental associado à libertação de medicamentos contendo ou que consistam em OGM (organismos geneticamente modificados), na acepção do artigo 2.º do Decreto-Lei n.º 72/2003, de 10 de Abril que transpõe para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0018" title="Link para Directiva da Comunidade Europeia">2001/18/CE</a> do Parlamento Europeu e do Conselho de 12 de Março de 2001 relativa à libertação deliberada no ambiente de organismos geneticamente modificados e que revoga a Directiva n.º <a href="eurlex.asp?ano=1990&id=390L0220" title="Link para Directiva da Comunidade Europeia">90/220/CEE</a> do Conselho.
+Quando aplicável, os pedidos de autorização de introdução no mercado devem incluir uma apreciação global da avaliação do risco com a indicação dos riscos possíveis para o ambiente causados pela utilização e/ou eliminação do medicamento e propor disposições de rotulagem adequadas. Deve ser abordado o risco ambiental associado à libertação de medicamentos contendo ou que consistam em OGM (organismos geneticamente modificados), na acepção do artigo 2.º do Decreto-Lei n.º 72/2003, de 10 de Abril que transpõe para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0018" title="Link para Directiva da Comunidade Europeia!��2001/18/CE</a> do Parlamento Europeu e do Conselho de 12 de Março de 2001 relativa à libertação deliberada no ambiente de organismos geneticamente modificados e que revoga a Directiva n.º <a href="eurlex.asp?ano=1990&id=390L0220" title="Link para Directiva da Comunidade Europeia">90/220/CEE</a> do Conselho.
 
 A informação relativa ao risco ambiental deve ser apresentada como apêndice ao módulo 1.
 
@@ -104,9 +104,9 @@ Devem ser salientados os parâmetros críticos fundamentais e questões relacion
 
 É necessária uma apreciação integrada e crítica da avaliação não clínica do medicamento em animais/in vitro. Incluir-se-á a argumentação e a justificação da estratégia de ensaio e de qualquer desvio às normas orientadoras correspondentes.
 
-Exceptua-se o caso dos medicamentos biológicos, em que uma avaliação das impurezas e dos produtos de degradação deve ser incluída juntamente com os seus potenciais efeitos farmacológicos e tóxicos. Devem ser discutidas as implicações de quaisquer diferenças verificadas na quiralidade, na forma química e no perfil de impureza entre o composto utilizado nos estudos não clínicos e o medicamento a introduzir no mercado.
+Excetua-se o caso dos medicamentos biológicos, em que uma avaliação das impurezas e dos produtos de degradação deve ser incluída juntamente com os seus potenciais efeitos farmacológicos e tóxicos. Devem ser discutidas as implicações de quaisquer diferenças verificadas na quiralidade, na forma química e no perfil de impureza entre o composto utilizado nos estudos não clínicos e o medicamento a introduzir no mercado.
 
-No caso dos medicamento biológicos, deve ser avaliada a comparação entre o material utilizado nos estudos não clínicos e clínicos e o medicamento a introduzir no mercado.
+No caso dos medicamentos biológicos, deve ser avaliada a comparação entre o material utilizado nos estudos não clínicos e clínicos e o medicamento a introduzir no mercado.
 
 Qualquer excipiente novo deve ser sujeito a uma avaliação de segurança específica.
 
@@ -296,7 +296,7 @@ Estabilidade:
 
 - Protocolo de estabilidade pós-aprovação e compromisso de estabilidade;
 
-- Dados à de estabilidade;
+- Dados de estabilidade;
 
 - Apêndices;
 
@@ -360,7 +360,7 @@ A demonstração da conformidade com a referida Norma Orientadora pode ser reali
 
 (12) Quando aplicável e se necessário, é aposta a marcação CE requerida pela legislação comunitária em matéria de dispositivos médicos.
 
-Deve ser dada especial atenção os seguintes elementos.
+Deve ser dada especial atenção aos seguintes
 
 3.2.1 - Substância(s) activa(s).
 
@@ -450,27 +450,27 @@ c) Devem ser apresentados o protocolo de estabilidade pós-aprovação e o compr
 
 Deve ser apresentada uma descrição do produto acabado e da sua composição. As informações devem incluir a descrição da forma farmacêutica e da composição com todos os componentes do produto acabado, a sua quantidade por unidade e a função do ou dos componentes:
 
-- Da substância(s) activa(s);
+- Da substância(s) ativa(s);
 
-- Dos excipientes, qualquer que seja a sua natureza ou a quantidade utilizada, incluindo corantes, conservantes, adjuvantes, estabilizantes, espessantes, emulsionantes, correctivos do paladar, aromatizantes, etc, destinados a serem ingeridos ou administrados por outra via ao doente, que fazem parte do revestimento externo dos medicamentos (cápsulas duras, cápsulas moles, cápsulas rectais, comprimidos revestidos, comprimidos revestidos por película, etc.).
+- Dos excipientes, qualquer que seja a sua natureza ou a quantidade utilizada, incluindo corantes, conservantes, adjuvantes, estabilizantes, espessantes, emulsionantes, corretivos do paladar, aromatizantes, etc., destinados a serem ingeridos ou administrados por outra via ao doente, que fazem parte do revestimento externo dos medicamentos (cápsulas duras, cápsulas moles, cápsulas retais, comprimidos revestidos, comprimidos revestidos por película, etc.).
 
-Estas informações devem ser completadas por quaisquer outros dados relevantes relativos ao acondicionamento primário e, caso aplicável, ao respectivo modo de fecho, bem como, por elementos sobre os dispositivos por intermédio dos quais o medicamento irá ser utilizado ou administrado e que devem ser fornecidos junto com o medicamento.
+- Estas informações devem ser completadas por quaisquer outros dados relevantes relativos ao acondicionamento primário e, caso aplicável, ao respetivo modo de fecho, bem como, por elementos sobre os dispositivos por intermédio dos quais o medicamento a ser utilizado ou administrado e que devem ser fornecidos junto com o medicamento.
 
-Entende-se por «terminologia habitual», a utilizar na descrição dos componentes de medicamentos, sem pre-juízo da aplicação de outras disposições da alínea h) do n.º 2 do artigo 16.º:
+- Entende-se por «terminologia habitual», a utilizar na descrição dos componentes de medicamentos, sem prejuízo da aplicação de outras disposições da alínea a) do n.º 2 do artigo 15.º:
 
-- No que respeita às substâncias constantes da Farmacopeia Europeia ou, caso dela não constem, da Farmacopeia Portuguesa, a denominação principal constante do título da respectiva monografia, com indicação da farmacopeia em questão;
+- No que respeita às substâncias constantes da Farmacopeia Europeia ou, caso dela não constem, da Farmacopeia Portuguesa, a denominação principal constante do título da respetiva monografia, com indicação da farmacopeia em questão;
 
-- No que respeita a outras substâncias, a denominação comum ou, caso não exista, a denominação científica exacta; as substâncias que não disponham de denominação comum nem de denominação científica exacta devem ser descritas através de uma menção da origem e do modo como foram preparadas, complementada, se necessário, por outros elementos relevantes;
+- No que respeita a outras substâncias, a denominação comum ou, caso não exista, a denominação científica exata; as substâncias que não disponham de denominação comum nem de denominação científica exata devem ser descritas através de uma menção da origem e do modo como foram preparadas, complementada, se necessário, por outros elementos relevantes;
 
-- No que respeita às matérias corantes, a designação através do código «E» que lhes foi atribuído pela Directiva n.º <a href="eurlex.asp?ano=1978&id=378L0025" title="Link para Directiva da Comunidade Europeia">78/25/CEE</a> do Conselho, de 12 de Dezembro de 1977, relativa à aproximação das legislações dos Estados membros respeitantes às matérias que podem ser adicionadas aos medicamentos tendo em vista a sua coloração ou na Directiva <a href="eurlex.asp?ano=1994&id=394L0036" title="Link para Directiva da Comunidade Europeia">94/36/CE</a> do Parlamento Europeu e do Conselho, de 30 de Junho de 1994, relativa aos corantes para utilização nos géneros alimentícios, transpostos para a ordem jurídica interna pelo Decreto-Lei n.º 193/2000, de 18 de Agosto, com a última redacção resultante do Decreto-Lei n.º 166/2002, de 18 de Julho.
+- No que respeita às matérias corantes, a designação através do código «E» que lhes foi atribuído pela Diretiva n.º 2009/35/CE, do Parlamento Europeu e do Conselho de 23 de abril de 2009, relativa à aproximação das legislações dos Estados membros respeitantes às matérias que podem ser adicionadas aos medicamentos tendo em vista a sua coloração ou na Diretiva 94/36/CE, do Parlamento Europeu e do Conselho, de 30 de junho de 1994, relativa aos corantes para utilização nos géneros alimentícios, transpostos para a ordem jurídica interna pelo Decreto-Lei n.º 193/2000, de 18 de agosto, com a última redação resultante do Decreto-Lei n.º 166/2002, de 18 de julho.
 
-Por forma a especificar a «composição quantitativa» da ou das substâncias activas do produto acabado, importa, dependendo da forma farmacêutica em questão, especificar a massa ou o número de unidades de actividade biológica por unidade de dose ou por unidade de massa ou volume, de cada substância activa.
+- Por forma a especificar a «composição quantitativa» da ou das substâncias ativas do produto acabado, importa, dependendo da forma farmacêutica em questão, especificar a massa ou o número de unidades de atividade biológica por unidade de dose ou por unidade de massa ou volume, de cada substância ativa.
 
-As substâncias activas presentes sob a forma de compostos ou derivados devem ser designadas quantitativamente pela sua massa total e, se necessário ou relevante, da massa da fracção activa ou das fracções da molécula.
+- As substâncias ativas presentes sob a forma de compostos ou derivados devem ser designadas quantitativamente pela sua massa total e, se necessário ou relevante, da massa da fração ativa ou das frações da molécula.
 
-No caso dos medicamentos que contenham uma substância activa que é objecto de um pedido de autorização de introdução no mercado em qualquer Estado membro pela primeira vez, a declaração quantitativa de uma substância activa que seja um sal ou um hidrato deve ser sistematicamente expressa em termos da massa da fracção activa ou das fracções da molécula. A composição quantitativa de todos os medicamentos autorizados subsequentemente nos Estados membros deve ser declarada da mesma forma para a mesma substância activa.
+- No caso dos medicamentos que contenham uma substância ativa que é objeto de um pedido de autorização de introdução no mercado em qualquer Estado membro pela primeira vez, a declaração quantitativa de uma substância ativa que seja um sal ou um hidrato deve ser sistematicamente expressa em termos da massa da fração ativa ou das frações da molécula. A composição quantitativa de todos os medicamentos autorizados subsequentemente nos Estados membros deve ser declarada da mesma forma para a mesma substância ativa.
 
-Devem ser especificadas as unidades de actividade biológica no que respeita às substâncias que não possam ser definidas em termos moleculares. Caso a Organização Mundial de Saúde tenha definido uma dada unidade internacional de actividade biológica, deve utilizar-se a referida unidade. Caso não esteja definida uma unidade internacional, a unidade de actividade biológica deve ser expressa para que veicule informação desprovida de ambiguidades sobre a actividade da substância, utilizando, se aplicável, as unidades da Farmacopeia Europeia.
+- Devem ser especificadas as unidades de atividade biológica no que respeita às substâncias que não possam ser definidas em termos moleculares. Caso a Organização Mundial de Saúde tenha definido uma dada unidade internacional de atividade biológica, deve utilizar-se a referida unidade. Caso não esteja definida uma unidade internacional, a unidade de atividade biológica deve ser expressa para que veicule informação desprovida de ambiguidades sobre a atividade da substância, utilizando, se aplicável, as unidades da Farmacopeia Europeia.
 
 3.2.2.2 - Desenvolvimento farmacêutico.
 
@@ -498,7 +498,7 @@ i) De forma a fornecer informações de apoio adequadas para a etiquetagem, a co
 
 3.2.2.3 - Processo de fabrico do produto acabado.
 
-a) A descrição do método de fabrico que acompanha o pedido de autorização, por força da alínea g) do n.º 2 do artigo 16.º, deve ser redigida de forma a que constitua uma sinopse adequada da natureza das operações utilizadas.
+a) A descrição do método de fabrico que acompanha o pedido de autorização, por força da alínea g) do n.º 2 do artigo 15.º, deve ser redigida de forma a que constitua uma sinopse adequada da natureza das operações utilizadas.
 
 Para este efeito deve incluir, no mínimo:
 
@@ -526,7 +526,7 @@ c) Devem ser apresentados a descrição, a documentação e os resultados dos es
 
 a) Todas as substâncias necessárias para fabricar o ou os excipientes devem ser indicadas, identificando em que fase do processo cada substância é utilizada. Devem ser fornecidas informações sobre a qualidade e o controlo dessas substâncias, bem como, informações que demonstram que as substâncias satisfazem os padrões adequados para o uso a que se destinam.
 
-Os corantes, em todos os casos, devem satisfazer os requisitos das Directivas n.º <a href="eurlex.asp?ano=1978&id=378L0025" title="Link para Directiva da Comunidade Europeia">78/25/CEE</a> e/ou <a href="eurlex.asp?ano=1994&id=394L0036" title="Link para Directiva da Comunidade Europeia">94/36/CE</a>, respeitando os critérios de pureza estabelecidos no Decreto-Lei n.º 193/2000, de 18 de Agosto, na redacção resultante do Decreto-Lei n.º 166/2002, de 18 de Julho.
+Os corantes, em todos os casos, devem satisfazer os requisitos das Directivas n.º <a href="eurlex.asp?ano=1978&id=378L0025" title="Link para Directiva da Comunidade Europeia!�78/25/CEE</`�� e/ou <a href="eurlex.asp?ano=1994&id=394L0036" title="Link para Directiva da Comunidade Europeia">94/36/CE</a>, respeitando os critérios de pureza estabelecidos no Decreto-Lei n.º 193/2000, de 18 de Agosto, na redacção resultante do Decreto-Lei n.º 166/2002, de 18 de Julho.
 
 b) Para cada excipiente, as especificações e as suas justificações devem ser detalhadas. Os procedimentos analíticos devem ser descritos e devidamente validados.
 
@@ -828,7 +828,7 @@ O esboço geral do módulo 5 é o seguinte:
 
 Deve ser dada especial atenção aos seguintes elementos:
 
-a) Os elementos de ordem clínica a apresentar por força da alínea i) do n.º 2 do artigo 16.º e do artigo 20.º devem permitir a elaboração de um parecer cientificamente válido e suficientemente fundamentado sobre se o medicamento satisfaz os critérios que regem a concessão da autorização de introdução no mercado. Por conseguinte, o facto de serem divulgados os resultados de todos os ensaios clínicos, favoráveis ou desfavoráveis, constitui um requisito essencial.
+a) Os elementos de ordem clínica a apresentar por força da alínea i) do n.º 2 do artigo 15.º e artigo 19.º devem permitir a elaboração de um parecer cientificamente válido e suficientemente fundamentado sobre se o medicamento satisfaz os critérios que regem a concessão da autorização de introdução no mercado. Por conseguinte, o facto de serem divulgados os resultados de todos os ensaios clínicos, favoráveis ou desfavoráveis, constitui um requisito essencial.
 
 b) Os ensaios clínicos devem ser sempre precedidos de ensaios farmacológicos e toxicológicos adequados efectuados no animal em conformidade com os requisitos do módulo 4 do presente anexo. O investigador deve tomar conhecimento das conclusões dos estudos farmacológicos e toxicológicos, devendo portanto o requerente colocar à sua disposição pelo menos a brochura do investigador, que inclui toda a informação relevante conhecida antes do início do ensaio clínico e abrange os dados químicos, farmacêuticos e biológicos e os dados toxicológicos, farmacocinéticos e farmacodinâmicos no animal, bem como os resultados de ensaios clínicos prévios, sendo os dados adequados para que se justifique a natureza, ordem de grandeza e duração do ensaio proposto; devem ser apresentados, mediante pedido, os relatórios farmacológicos e toxicológicos integrais. No que respeita às substâncias de origem humana ou animal, deve recorrer-se a todos os meios disponíveis para assegura, antes do início do ensaio, a não transmissão de agentes infecciosos antes do início do ensaio.
 
@@ -846,7 +846,7 @@ No entanto, os documentos podem ser conservados durante mais tempo se os requisi
 
 O promotor ou outro proprietário dos dados deve conservar toda a restante documentação relativa ao ensaio durante o período em que o medicamento é autorizado. Estes dados devem abranger: o protocolo do ensaio, incluindo a fundamentação, os objectivos e a concepção estatística e a metodologia do ensaio, as condições ao abrigo das quais este se processa e é gerido, bem como informações sobre o medicamento experimental, o medicamento de referência e/ou o placebo utilizados; os processos operativos normalizados; todos os pareceres escritos relativos ao protocolo e aos processos; a brochura do investigador; os formulários de notificação de casos relativos a cada um dos participantes no ensaio; o relatório final; o ou os certificados de auditoria, se disponíveis. O promotor ou proprietário subsequente deve conservar o relatório final durante cinco anos após a autorização do medicamento ter sido cancelada.
 
-Além dos ensaios realizados no território da Comunidade Europeia, o titular da autorização de introdução no mercado toma as medidas adicionais necessárias para arquivar a documentação em conformidade com o disposto na Lei n.º 46/2004, de 19 de Agosto, e na Directiva n.º <a href="eurlex.asp?ano=2005&id=305L0028" title="Link para Directiva da Comunidade Europeia">2005/28/CE</a> e aplica as orientações pormenorizadas.
+Além dos ensaios realizados no território da Comunidade Europeia, o titular da autorização de introdução no mercado toma as medidas adicionais necessárias para arquivar a documentação em conformidade com o disposto na Lei n.º 46/2004, de 19 de Agosto, e na Directiva n.º <a href="eurlex.asp?ano=2005&id=305L0028" title="Link para Directiva da Comunidade Europeia">2005/28/CE</`� e aplica as orientações pormenorizadas.
 
 Deve ser documentada qualquer mudança de propriedade dos dados.
 
@@ -914,7 +914,7 @@ j) Caso o medicamento se destine a ser administrado a longo prazo, devem ser dad
 
 Devem ser fornecidos relatórios de estudos de biodisponibilidade, relatórios de estudos comparativos de biodisponiblidade e de bioequivalência, relatórios sobre estudos de correlação in vitro e in vivo, bem como, os métodos biológicos e analíticos.
 
-A avaliação da biodisponibilidade deve também efectuar-se caso seja necessária para demonstrar a bioequivalência dos medicamentos, como referido no artigo 20.º
+A avaliação da biodisponibilidade deve também efectuar-se caso seja necessária para demonstrar a bioequivalência dos medicamentos, como referido no artigo 19.º
 
 5.2.2 - Relatórios de estudos relevantes para a farmacocinética utilizando substâncias biológicas de origem humana.
 
@@ -983,3 +983,7 @@ Caso o medicamento esteja já autorizado em países terceiros, devem ser apresen
 5.2.7 - Formulários de notificação de casos e registos individuais dos doentes.
 
 Quando submetidos de acordo com a norma orientadora correspondente publicada pela Agência, os formulários de notificação de casos e os registos com os dados individuais dos doentes devem ser apresentados pela mesma ordem que os relatórios de estudos clínicos e indexados por estudo.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 20/2013 - Diário da República n.º 32/2013, Série I de 2013-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2013-258706), em vigor a partir de 2013-02-15
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 73/2006 - Diário da República n.º 207/2006, Série I de 2006-10-26](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/73-2006-545794)

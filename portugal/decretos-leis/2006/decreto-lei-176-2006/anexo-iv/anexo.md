@@ -1,6 +1,6 @@
 ## Anexo IV — Extensão
 
-As alterações que a seguir se enumeram devem considerar-se como um pedido de «extensão», tal como previsto na alínea uu) do n.º 1 artigo 2.º e no n.º 1 do artigo 33.º do presente diploma.
+As alterações que a seguir se enumeram devem considerar-se como um pedido de «extensão», tal como previsto na alínea t) do n.º 1 do artigo 3.º e no n.º 1 do artigo 32.º do presente diploma.
 
 O pedido de extensão de autorização de introdução no mercado de um medicamento de uso humano deve manter o mesmo nome do medicamento existente, salvaguardando-se a possibilidade de apresentar um pedido novo, distinto e completo de autorização de introdução no mercado relativa a um medicamento que já tenha sido autorizado com um nome e um resumo das características do medicamento diferentes.
 
@@ -29,3 +29,5 @@ iii) Alteração ou introdução de uma nova dosagem;
 iv) Alteração ou introdução de uma nova forma farmacêutica;
 
 v) Alteração ou introdução de uma nova via de administração (no que respeita à administração parentérica, importa distinguir entre as vias intra-arterial, intravenosa, intramuscular, subcutânea e outras).
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 73/2006 - Diário da República n.º 207/2006, Série I de 2006-10-26](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/73-2006-545794)

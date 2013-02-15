@@ -62,9 +62,9 @@ c) Avaliação e certificação.
 
 - O PMF deve ser actualizado e sujeito a nova certificação anualmente.
 
-- Quaisquer alterações introduzidas posteriormente aos termos do PMF devem seguir o procedimento de avaliação previsto no Regulamento (CE) n.º <a href="eurlex.asp?ano=2003&id=303R1085" title="Link para Regulamento da Comunidade Europeia">1085/2003</a> da Comissão, de 3 de Junho, relativo à análise da alteração dos termos das autorizações de introdução no mercado de medicamentos abrangidas pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0726" title="Link para Regulamento da Comunidade Europeia">726/2004</a>.
+- Quaisquer alterações introduzidas posteriormente aos termos do PMF devem seguir o procedimento de avaliação previsto no Regulamento (CE) n.º <a href="eurlex.asp?ano=2003&id=303R1085" title="Link para Regulamento da Comunidade Europeia!������������1085/2003</a> da Comissão, de 3 de Junho, relativo à análise da alteração dos termos das autorizações de introdução no mercado de medicamentos abrangidas pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0726" title="Link para Regulamento da Comunidade Europeia">726/2004</a>.
 
-As condições para a avaliação dessas alterações estão dispostas no Regulamento (CE) n.º <a href="eurlex.asp?ano=2003&id=303R1085" title="Link para Regulamento da Comunidade Europeia">1085/2003</a>.
+As condições para a avaliação dessas alterações estão dispostas no Regulamento (CE) n.º <a href="eurlex.asp?ano=2003&id=303R1085" title="Link para Regulamento da Comunidade Europeia">1085/2003</`���.
 
 - Numa segunda fase, no seguimento das disposições dos primeiro, segundo, terceiro e quarto travessões, a autoridade competente que concederá ou concedeu a autorização de introdução no mercado deve ter em conta a certificação, a nova certificação ou a alteração do PMF relativas ao ou aos medicamentos em causa.
 
@@ -114,7 +114,7 @@ c) Avaliação e certificação.
 
 - O disposto no primeiro travessão também se aplica a cada vacina que consista numa nova combinação de antigéneos, independentemente de um ou mais desses antigéneos fazerem ou não parte de vacinas já autorizadas na Comunidade.
 
-- Quaisquer alterações do conteúdo de um VAMF para uma vacina autorizada na Comunidade serão objecto de uma avaliação científica e técnica efectuada pela Agência de acordo com o procedimento previsto no Regulamento (CE) n.º <a href="eurlex.asp?ano=2003&id=303R1085" title="Link para Regulamento da Comunidade Europeia">1085/2003</a> da Comissão.
+- Quaisquer alterações do conteúdo de um VAMF para uma vacina autorizada na Comunidade serão objecto de uma avaliação científica e técnica efectuada pela Agência de acordo com o procedimento previsto no Regulamento (CE) n.º <a href="eurlex.asp?ano=2003&id=303R1085" title="Link para Regulamento da Comunidade Europeia!������1085/2003</`�� da Comissão.
 
 No caso de uma avaliação positiva, a Agência emitirá um certificado de conformidade com a legislação comunitária para o VAMF. O certificado emitido é aplicável em toda a Comunidade.
 
@@ -126,7 +126,7 @@ No caso de uma avaliação positiva, a Agência emitirá um certificado de confo
 
 2.1. Medicamentos radiofarmacêuticos.
 
-Para efeitos do presente capítulo, os pedidos fundamentados no n.º 1 do artigo 129.º requerem um dossiê completo no qual os seguintes pormenores serão incluídos:
+Para efeitos do presente capítulo, os pedidos fundamentados no n.º 1 do artigo 128.º requerem um dossiê completo no qual os seguintes pormenores serão incluídos:
 
 Módulo 3.
 
@@ -184,7 +184,7 @@ No entanto, devem ser apresentadas informações demonstrando a utilidade clíni
 
 3 - Medicamentos homeopáticos.
 
-Esta secção estabelece disposições específicas quanto à aplicação dos módulos 3 e 4 aos medicamentos homeopáticos, conforme definidos na alínea x) do n.º 1 do artigo 2.º
+Esta secção estabelece disposições específicas quanto à aplicação dos módulos 3 e 4 aos medicamentos homeopáticos, conforme definidos na alínea oo) do n.º 1 do artigo 3.º.
 
 Módulo 3.
 
@@ -200,7 +200,7 @@ b) Controlo das matérias-primas.
 
 Os elementos e documentos relativos às matérias-primas que acompanham o pedido, ou seja, todos os materiais utilizados, incluindo matérias-primas e intermediários até à diluição final a incorporar no medicamento acabado, devem ser suplementados por dados adicionais sobre o stock homeopático.
 
-Os requisitos gerais de qualidade aplicam-se a todas as matérias-primas e matérias-primas, bem como às fases intermediárias do processo de fabrico até à diluição final a incorporar no medicamento acabado. Se possível, realizar-se-á um doseamento se estiverem presentes componentes tóxicos e se a qualidade não puder ser controlada na diluição final a incorporar devido ao elevado grau de diluição. Cada fase do processo de fabrico, desde as matérias-primas até à diluição final a incorporar no produto acabado, deve ser descrita integralmente.
+Os requisitos gerais de qualidade aplicam-se a todas as matérias-primas e materiais de base, bem como às fases intermediárias do processo de fabrico até à diluição final a incorporar no medicamento acabado. Se possível, realizar-se-á um doseamento se estiverem presentes componentes tóxicos e se a qualidade não puder ser controlada na diluição final a incorporar devido ao elevado grau de diluição. Cada fase do processo de fabrico, desde as matérias-primas até à diluição final a incorporar no produto acabado, deve ser descrita integralmente.
 
 Caso estejam envolvidas diluições, as fases de diluição devem decorrer de acordo com os métodos de fabrico homeopáticos estabelecidos na monografia correspondente da Farmacopeia Europeia ou, quando dela não constem, na Farmacopeia Portuguesa ou, na ausência desta, na farmacopeia oficial de um Estado membro.
 
@@ -214,7 +214,7 @@ A estabilidade do medicamento acabado deve ser demonstrada. Os dados de estabili
 
 Módulo 4.
 
-As disposições do módulo 4 aplicam-se ao registo de medicamentos homeopáticos referidos no n.º 1 do artigo 138.º, com as seguintes especificações.
+As disposições do módulo 4 aplicam-se ao registo de medicamentos homeopáticos referidos no n.º 1 do artigo 137.º, com as seguintes especificações.
 
 Qualquer informação inexistente deve ser justificada, ou seja, deve ser apresentada uma justificação do motivo por que se pode defender a demonstração de um nível de segurança aceitável, pese embora a ausência de alguns estudos.
 
@@ -270,6 +270,8 @@ No que respeita ao desenvolvimento da formulação, deve ser fornecido um resumo
 
 5 - Medicamentos órfãos.
 
-- No caso de um medicamento órfão determinado em conformidade com o Regulamento (CE) n.º <a href="eurlex.asp?ano=2000&id=300R0141" title="Link para Regulamento da Comunidade Europeia">141/2000</a>, podem ser aplicadas as disposições gerais do ponto 6 da parte II (circunstâncias excepcionais). O requerente deve justificar nos resumos não clínicos e clínicos as razões por que não é possível apresentar informações completas e fornecer uma justificação do equilíbrio benefício-risco do medicamento órfão em causa.
+- No caso de um medicamento órfão determinado em conformidade com o Regulamento (CE) n.º <a href="eurlex.asp?ano=2000&id=300R0141" title="Link para Regulamento da Comunidade Europeia!���141/2000</`��, podem ser aplicadas as disposições gerais do ponto 6 da parte II (circunstâncias excepcionais). O requerente deve justificar nos resumos não clínicos e clínicos as razões por que não é possível apresentar informações completas e fornecer uma justificação do equilíbrio benefício-risco do medicamento órfão em causa.
 
-- Quando um requerente de uma autorização de introdução no mercado para um medicamento órfão invocar as disposições do artigo 21.º e do ponto 1 da parte II do presente anexo (finalidade terapêutica já explorada), a utilização sistemática e documentada da substância em causa pode dizer respeito - como forma de derrogação - à utilização dessa substância de acordo com as disposições da legislação referida na alínea d) do n.º 3 do artigo 3.º
+- Quando um requerente de uma autorização de introdução no mercado para um medicamento órfão invocar as disposições do artigo 20.º e do ponto 1 da parte II do presente anexo (finalidade terapêutica já explorada), a utilização sistemática e documentada da substância em causa pode dizer respeito - como forma de derrogação - à utilização dessa substância de acordo com as disposições da legislação referida na alínea d) do n.º 3 do artigo 2.º
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 73/2006 - Diário da República n.º 207/2006, Série I de 2006-10-26](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/73-2006-545794)

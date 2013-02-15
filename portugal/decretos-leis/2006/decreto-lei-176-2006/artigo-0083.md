@@ -1,8 +1,8 @@
 ###### Artigo 83.º — Requerimento e autorização
 
-1 - A importação paralela é objecto de autorização, a conceder pelo INFARMED no prazo de 45 dias, contados da apresentação de requerimento válido.
+1 - A importação paralela é objecto de autorização, a conceder pelo INFARMED no prazo de 45 dias, contados da apresentação de requerimento.
 
-2 - O requerimento é dirigido ao presidente do órgão máximo do INFARMED, instruído com os seguintes elementos:
+2 - O requerimento para a autorização para importação paralela é dirigido ao presidente do conselho directivo do INFARMED, instruído com os seguintes elementos:
 
 a) Nome ou firma e domicílio ou sede do requerente e, quando aplicável, do seu representante legal;
 
@@ -16,40 +16,42 @@ e) Composição quantitativa e qualitativa em substâncias activas, dosagem, for
 
 f) Nome e número de registo de autorização de introdução no mercado do medicamento considerado;
 
-g) Nome ou firma e domicílio ou sede do titular de autorização de introdução no mercado em Portugal do medicamento considerado;
+g) (Revogada).
 
 h) Nome ou firma e domicílio ou sede do fabricante que efectua a operação de re-embalagem do medicamento objecto de importação paralela e do distribuidor por grosso, se for diferente;
 
-i) Termo de responsabilidade pelo qual o importador paralelo se obriga a cumprir as demais condições resultantes da legislação portuguesa aplicável, nomeadamente em matéria de distribuição por grosso e farmacovigilância;
+i) Termo de responsabilidade pelo qual o importador paralelo se obriga a cumprir as demais condições resultantes da legislação portuguesa aplicável, nomeadamente em matéria de distribuição por grosso e farmacovigilância, bem como documento contendo os elementos relativos ao responsável pela farmacovigilância em Portugal, previstos no anexo ii;
 
 j) Preço a praticar;
 
-l) Outros elementos considerados necessários pelo INFARMED, através de regulamento.
+l) (Revogada.)
 
 3 - O requerimento é acompanhado dos seguintes elementos:
 
-a) Tradução oficial do certificado de autorização de introdução no mercado do medicamento objecto de importação paralela;
+a) (Revogada).
 
-b) Rotulagem e folheto informativo do medicamento autorizado em Portugal;
+b) (Revogada).
 
-c) Declaração do requerente atestando que o estado original do medicamento objecto de importação paralela não será, em qualquer momento, alterado;
+c) (Revogada).
 
 d) Declaração do requerente sobre se a importação paralela implica, por força das disposições legais em vigor em Portugal, a alteração da apresentação do medicamento, face àquela existente no Estado membro de proveniência;
 
-e) Certificado de boas práticas de fabrico emitido pela autoridade competente do Estado membro onde se procede à operação de re-embalagem do medicamento objecto de importação paralela, se for diferente do fabricante do medicamento no Estado membro de proveniência;
+e) Certificado de boas práticas de fabrico, onde conste autorizada a operação de embalagem secundária para a forma farmacêutica objecto de importação paralela, emitido pela autoridade competente do Estado membro onde se procede à operação de reembalagem do medicamento objecto de importação paralela, se este for diferente do fabricante do medicamento no Estado membro de proveniência;
 
-f) Comprovativo das notificações referidas no artigo anterior;
+f) (Revogada).
 
-g) Documento contendo os elementos relativos ao responsável pela farmacovigilância em Portugal, previstos no anexo II;
+g) (Revogada).
 
 h) Comprovativo do pagamento da taxa devida;
 
-i) Quaisquer outros elementos que devam acompanhar os requerimentos para a concessão de uma autorização de introdução no mercado ao abrigo do disposto no presente decreto-lei, sempre que tal seja considerado conveniente, através de regulamento do INFARMED.
+i) Declaração do requerente atestando que a autorização de importação paralela de medicamento, que não tenha uma origem comum ou que apresente excipientes diferentes ou os mesmos excipientes em quantidades diferentes em relação ao medicamento considerado, não representa um risco para a saúde pública e, no caso dos excipientes, não tem qualquer incidência sobre a eficácia terapêutica ou segurança do medicamento.
 
 4 - O certificado referido na alínea e) do número anterior apenas é apresentado caso os fabricantes não estejam autorizados em Portugal.
 
-5 - O prazo previsto no n.º 1 interrompe-se sempre que ao requerente seja exigida a correcção de deficiências do requerimento previsto no n.º 2 ou dos elementos transmitidos ao abrigo do n.º 3, reiniciando-se com a recepção dos elementos em falta.
+5 - (Revogado).
 
-6 - Para efeitos do disposto no presente artigo, apenas o requerente é responsável pela exactidão dos documentos e dos dados que apresente.
+6 - (Revogado).
 
-7 - A decisão de autorização é notificada ao requerente, produzindo efeitos após publicação na página electrónica do INFARMED.
+7 - (Revogado).
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 182/2009 - Diário da República n.º 152/2009, Série I de 2009-08-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/182-2009-493999)

@@ -1,29 +1,37 @@
-###### Artigo 170.º — Obrigações do titular de autorização de introdução no mercado
+###### Artigo 170.º — Obrigações gerais do titular de autorização de introdução no mercado
 
-1 - O titular da autorização de introdução no mercado de um medicamento fica obrigado a dispor, em relação ao território nacional, de uma pessoa com qualificações apropriadas em matéria de farmacovigilância e que, de forma permanente e contínua, assuma as responsabilidades previstas no artigo seguinte.
+1 - Para o cumprimento das suas obrigações de farmacovigilância, os titulares de autorizações de introdução no mercado, ou registo, devem adotar e manter em funcionamento um sistema de farmacovigilância equivalente ao sistema previsto nos artigos 166.º a 168.º.
 
-2 - O titular da autorização de introdução no mercado fica ainda obrigado a:
+2 - Com base no sistema de farmacovigilância referido no número anterior, os titulares de autorizações de introdução no mercado, ou registo, procedem à avaliação científica de todas as informações, ponderam opções de minimização e prevenção dos riscos e tomam as medidas regulamentares necessárias.
 
-a) Manter registos pormenorizados de todas as suspeitas de reacções adversas ocorridas em Portugal, em qualquer outro Estado membro ou em Estados terceiros;
+3 - Os titulares de autorizações de introdução no mercado, ou registo, devem auditar periodicamente os seus sistemas de farmacovigilância e, nesse âmbito:
 
-b) Registar e notificar imediatamente ao INFARMED todas as suspeitas de reacções adversas graves ocorridas em Portugal e que lhe sejam comunicadas por profissionais de saúde ou de que deva ter conhecimento, por qualquer outra via;
+a) Registar, no dossiê principal do sistema de farmacovigilância, as conclusões principais dessa auditoria;
 
-c) Assegurar a notificação à Agência e ao INFARMED de todas as suspeitas de reacções adversas graves inesperadas, bem como todas as suspeitas de transmissão de um agente infeccioso através de um medicamento, que ocorram num Estado terceiro e lhe sejam transmitidas por um profissional de saúde ou cheguem ao seu conhecimento por qualquer outra via;
+b) Assegurar, com base nas conclusões referidas na alínea anterior, a elaboração e a aplicação das medidas corretivas adequadas;
 
-d) Fornecer ao INFARMED toda a informação complementar relativa à evolução dos casos notificados;
+c) Retirar as menções registadas, após a execução de todas as medidas corretivas.
 
-e) Transmitir às autoridades competentes quaisquer outros dados relevantes para a avaliação benefício-risco, nomeadamente dados adequados sobre estudos de segurança pós-autorização.
+4 - No âmbito do sistema de farmacovigilância, o titular da autorização de introdução no mercado, ou registo, deve:
 
-3 - Sem prejuízo do disposto nos números anteriores, o titular da autorização de introdução no mercado assegura ainda a notificação ao INFARMED de todas as suspeitas de reacções adversas graves ocorridas no território de um Estado membro, quando o Instituto actue na qualidade de Estado membro de referência, no que toca aos medicamentos:
+a) Dispor, de modo permanente e contínuo, de uma pessoa responsável pela farmacovigilância possuidora das qualificações adequadas;
 
-a) De alta tecnologia, nomeadamente os resultantes de biotecnologia;
+b) Gerir e disponibilizar, a pedido do INFARMED, I.P., o dossiê principal do sistema de farmacovigilância;
 
-b) Que tenham sido objecto do procedimento de reconhecimento mútuo ou descentralizado;
+c) Aplicar um sistema de gestão do risco para cada medicamento;
 
-c) Que sejam remetidos à apreciação do CHMP por a concessão da autorização de introdução no mercado ou a manutenção da respectiva vigência, nos precisos termos em que foi concedida, poder constituir um risco para a saúde pública.
+d) Monitorizar os resultados das medidas de minimização dos riscos previstas no plano de gestão dos riscos ou estabelecidas como condições para a autorização de introdução no mercado, ou registo, nos termos dos termos dos n.os 2 e 5 do artigo 24.º ou dos n.os 1 a 5 do artigo 26.º-A;
 
-4 - Nos casos previstos no número anterior, o INFARMED é responsável pela análise e acompanhamento das referidas reacções adversas.
+e) Atualizar o sistema de gestão do risco e monitorizar os dados de farmacovigilância para determinar se existem novos riscos ou se os riscos se alteraram, ou se existem alterações na relação benefício-risco dos medicamentos.
 
-5 - O titular de uma autorização de introdução no mercado notifica previamente ao INFARMED toda e qualquer informação que pretenda transmitir ao público em geral, directamente ou através do responsável pela farmacovigilância, sobre questões de farmacovigilância.
+5 - A pessoa qualificada referida na alínea a) do número anterior deve residir e exercer a sua atividade na União Europeia, e é responsável pela criação e gestão do sistema de farmacovigilância.
 
-6 - As informações transmitidas ao abrigo do número anterior são apresentadas de forma objectiva e não enganosa.
+6 - O titular da autorização de introdução no mercado deve nomear junto do INFARMED, I.P., uma pessoa de contacto sobre questões de farmacovigilância a nível nacional, residente em Portugal, que reporta à pessoa qualificada referida no número anterior.
+
+7 - O titular da autorização de introdução no mercado deve comunicar e manter permanentemente atualizados:
+
+a) O nome, residência habitual, domicílio profissional, números de telefone e telefax e endereço de correio eletrónico da pessoa qualificada prevista no n.º 5, junto do INFARMED, I.P., e da Agência;
+
+b) O nome, residência habitual, domicílio profissional, números de telefone e telefax e endereço de correio eletrónico da pessoa de contacto para questões de farmacovigilância prevista no n.º 6, junto do INFARMED, I.P.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2013 - Diário da República n.º 32/2013, Série I de 2013-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2013-258706), em vigor a partir de 2013-02-15

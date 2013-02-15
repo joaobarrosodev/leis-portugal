@@ -61,3 +61,9 @@ i) Data da revisão do texto.
 3 - O resumo das características do medicamento é actualizado, em conformidade com a lei, devendo o titular da autorização de introdução no mercado apresentar os pedidos de alteração adequados, por sua iniciativa ou após solicitação do INFARMED.
 
 4 - Nos casos abrangidos pelo artigo seguinte, é permitida a aprovação de um resumo das características do medicamento idêntico ao do medicamento de referência, sem prejuízo de não ser permitida a divulgação, por qualquer forma, das partes do resumo das características do medicamento que se refiram às indicações ou à dosagem que ainda se encontrem protegidas por direitos de propriedade industrial na altura da comercialização do medicamento genérico.
+
+5 - O resumo das características de medicamentos incluídos na lista a que se refere o artigo 23.º do Regulamento (CE) n.º 726/2004, do Parlamento Europeu e do Conselho, de 31 de março de 2004, deve incluir a menção «Medicamento sujeito a monitorização adicional», precedida do símbolo de cor preta referido no mesmo artigo e de uma frase explicativa normalizada a definir pelo INFARMED, I.P.
+
+6 - Cada medicamento é acompanhado de um texto normalizado em que se solicite expressamente aos profissionais de saúde que notifiquem todas as suspeitas de reações adversas, em conformidade com o sistema nacional de notificação espontânea a que se refere o n.º 1 do artigo 172.º, através dos meios previstos no n.º 3 do mesmo artigo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2013 - Diário da República n.º 32/2013, Série I de 2013-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2013-258706), em vigor a partir de 2013-02-15

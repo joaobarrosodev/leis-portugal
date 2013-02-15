@@ -2,7 +2,7 @@
 
 1 - O exercício da actividade de distribuição por grosso de medicamentos apenas é autorizado no caso de o interessado dispor de:
 
-a) Direcção técnica que assegure a qualidade das actividades desenvolvidas, nos termos estabelecidos por regulamento do INFARMED;
+a) Direção técnica que assegure, de modo efetivo e permanente, a qualidade das atividades desenvolvidas no local para o qual é concedida a autorização, nos termos estabelecidos por regulamento do INFARMED, I.P.;
 
 b) Instalações e equipamentos adequados e com capacidade para assegurar uma boa conservação e distribuição dos medicamentos.
 
@@ -11,3 +11,9 @@ b) Instalações e equipamentos adequados e com capacidade para assegurar uma bo
 3 - A vistoria destina-se a verificar a conformidade das instalações com as condições de exercício exigidas na presente secção e nas demais normas aplicáveis.
 
 4 - No caso de as instalações não se encontrarem nas condições exigidas, é concedido ao interessado um prazo não inferior a 30 dias para corrigir as deficiências verificadas.
+
+5 - Quando esteja em causa um pedido de autorização de distribuição por grosso para um local situado no mesmo prédio ou condomínio onde já existam outras instalações incluídas numa autorização de distribuição por grosso, o diretor técnico para efeitos da autorização já concedida pode acumular estas funções com as de diretor técnico para efeitos da nova autorização, desde que tal acumulação conste de contrato escrito entre o requerente, o titular da autorização já concedida e o diretor técnico.
+
+6 - O mesmo diretor técnico não pode acumular funções, nos termos do número anterior, relativas a mais de cinco locais.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2013 - Diário da República n.º 32/2013, Série I de 2013-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2013-258706), em vigor a partir de 2013-02-15

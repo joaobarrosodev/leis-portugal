@@ -10,7 +10,7 @@ c) Nome proposto para o medicamento;
 
 d) Número de volumes que constituem o processo.
 
-2 - O requerimento é acompanhado dos seguintes elementos e documentos, em língua portuguesa:
+2 - O requerimento é acompanhado dos seguintes elementos e documentos, em língua portuguesa ou inglesa, ou ambas:
 
 a) Forma farmacêutica e composição quantitativa e qualitativa de todos os componentes do medicamento, designadamente substâncias activas e excipientes, acompanhada, no caso de existir, da denominação comum, ou, na sua falta, da menção da denominação química;
 
@@ -32,19 +32,21 @@ i) Resultado dos ensaios farmacêuticos, pré-clínicos e clínicos;
 
 j) Descrição pormenorizada do sistema de farmacovigilância, acompanhada de prova da existência de um responsável pela farmacovigilância e da posse dos meios necessários para notificar qualquer suspeita de reacção adversa e, quando for caso disso, do sistema de gestão de riscos que o requerente vai aplicar;
 
-l) Relatório de avaliação dos riscos ambientais colocados pelo medicamento, acompanhado, sempre que necessário, das medidas propostas para a limitação dos riscos;
+k) Resumo do sistema de farmacovigilância, demonstrativo do facto de o requerente dispor dos meios necessários ao cumprimento das tarefas e responsabilidades previstas no capítulo X e de pessoa qualificada responsável pela farmacovigilância, bem como que mencione os Estados membros onde a mesma pessoa reside e exerce a sua atividade, os respetivos contactos e o local onde se encontra o dossiê principal do sistema de farmacovigilância;
+
+l) Plano de gestão do risco que descreva o sistema de gestão do risco a aplicar pelo requerente e inclua um resumo do mesmo plano;
 
 m) Declaração comprovativa de que os ensaios clínicos realizados fora da Comunidade Europeia respeitaram os requisitos éticos exigidos pela legislação relativa aos ensaios clínicos;
 
-n) Cópia das autorizações de introdução no mercado do medicamento noutros Estados membros, bem como das decisões de recusa da autorização, incluindo a respectiva fundamentação;
+n) Cópia das autorizações de introdução no mercado do medicamento noutros Estados membros, bem como das decisões de recusa da autorização, incluindo a respetiva fundamentação, e um resumo dos dados relativos à segurança, incluindo, se for o caso, os constantes dos relatórios periódicos de segurança e as notificações de suspeitas de reações adversas;
 
-o) Cópia das autorizações de introdução no mercado do medicamento em países terceiros, bem como das decisões de recusa da autorização, incluindo a respectiva fundamentação;
+o) Cópia das autorizações de introdução no mercado do medicamento em países terceiros, bem como das decisões de recusa da autorização, incluindo a respetiva fundamentação, e um resumo dos dados relativos à segurança, incluindo, se for o caso, os constantes dos relatórios periódicos de segurança e as notificações de suspeitas de reações adversas;
 
-p) Indicação dos Estados membros em que tenha sido apresentado pedido de autorização de introdução no mercado para o medicamento em questão, incluindo cópias dos resumos de características dos medicamentos e dos folhetos informativos aí propostos ou autorizados;
+p) Indicação dos Estados membros em que tenha sido apresentado pedido de autorização de introdução no mercado para o medicamento em questão, incluindo cópias dos resumos das características dos medicamentos e dos folhetos informativos aí propostos ou autorizados;
 
-q) Quando aplicável, cópia de qualquer designação do medicamento como medicamento órfão, nos termos previstos no Regulamento (CE) n.º <a href="eurlex.asp?ano=2000&id=300R0141" title="Link para Regulamento da Comunidade Europeia">141/2000</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro de 1999, acompanhado de uma cópia do parecer da Agência;
+q) Quando aplicável, cópia de qualquer designação do medicamento como medicamento órfão, nos termos previstos no Regulamento (CE) n.º <a href="eurlex.asp?ano=2000&id=300R0141" title="Link para Regulamento da Comunidade Europeia!��141/2000</`�, do Parlamento Europeu e do Conselho, de 16 de Dezembro de 1999, acompanhado de uma cópia do parecer da Agência;
 
-r) Indicação dos elementos em relação aos quais deve ser garantida a confidencialidade, após a eventual concessão da autorização, acompanhada da respectiva fundamentação, em cada caso;
+r) [Revogada];
 
 s) Versão não confidencial dos documentos abrangidos pelo disposto na alínea anterior;
 
@@ -56,8 +58,16 @@ u) Outros elementos e informações exigidos no anexo I.
 
 4 - Mediante justificação, o requerente pode solicitar o diferimento da apresentação dos resultados das avaliações referidas na alínea e) ou de resultados de ensaios previstos na alínea i), ambos do n.º 2, sendo a data da apresentação definida, sempre que aplicável, pelo INFARMED.
 
-5 - Os documentos e informações relativos ao disposto nas alínea h) e i) do n.º 2 são acompanhados de resumos pormenorizados, elaborados em conformidade com o disposto no Anexo I, e assinados por peritos que possuam as habilitações técnicas e profissionais necessárias, as quais devem constar de um breve currículo, que acompanha os resumos.
+5 - Os documentos e informações relativos ao disposto nas alíneas h) e i) do n.º 2 são acompanhados de resumos pormenorizados, elaborados em conformidade com o disposto no Anexo I, e assinados por peritos que possuam as habilitações técnicas e profissionais necessárias, as quais devem constar de um breve currículo, que acompanha os resumos.
 
 6 - Os documentos previstos na segunda parte das alíneas n) e o) do n.º 2 são apresentados em versão oficial, acompanhados de tradução oficial para a língua portuguesa, salvo quando esta seja expressamente dispensada pelo INFARMED.
 
 7 - A designação de um representante local não exime o requerente das responsabilidades que para este resultam do presente decreto-lei.
+
+8 - O sistema de gestão do risco a que se refere a alínea l) do n.º 2 é proporcional aos riscos, identificados e potenciais, do medicamento e à necessidade de obtenção de dados de segurança pós-autorização, devendo incluir todas as condições e injunções estabelecidas ao abrigo dos artigos 24.º e 26.º-A.
+
+9 - As informações a que se refere o n.º 5 são mantidas permanentemente atualizadas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2013 - Diário da República n.º 32/2013, Série I de 2013-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2013-258706), em vigor a partir de 2013-02-15
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 73/2006 - Diário da República n.º 207/2006, Série I de 2006-10-26](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/73-2006-545794)

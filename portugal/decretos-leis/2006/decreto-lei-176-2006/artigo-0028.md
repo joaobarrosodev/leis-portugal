@@ -2,11 +2,11 @@
 
 1 - Compete ao INFARMED decidir sobre a renovação da autorização, com base numa reavaliação da relação benefício-risco.
 
-2 - O pedido de renovação deve ser apresentado pelo respectivo titular até ao centésimo octogésimo dia anterior ao termo da validade da autorização.
+2 - O pedido de renovação é apresentado, pelo menos, nove meses antes do termo da validade da autorização.
 
 3 - O pedido de renovação:
 
-a) É acompanhado de uma versão consolidada e actualizada do processo quanto à qualidade, segurança e eficácia do medicamento, incluindo todas as alterações que hajam sido introduzidas desde a concessão inicial da autorização;
+a) É acompanhado de uma versão consolidada e atualizada do processo quanto à qualidade, segurança e eficácia do medicamento, incluindo a avaliação dos dados constantes das notificações de suspeitas de reações adversas e dos relatórios periódicos de segurança apresentados em conformidade com o capítulo X, bem como informações sobre todas as alterações introduzidas desde a concessão da autorização de introdução no mercado;
 
 b) Descreve a situação respeitante aos dados de farmacovigilância do medicamento;
 
@@ -14,6 +14,10 @@ c) Quando for caso disso, é acompanhado de documentação complementar actualiz
 
 4 - Conjuntamente com o pedido de renovação, o requerente fornece o projecto de resumo das características do medicamento, rotulagem e folheto informativo, devidamente actualizados.
 
-5 - A não apresentação do pedido de renovação no prazo fixado, ou o seu indeferimento, implicam a caducidade da autorização, no termo dos prazos referidos no artigo anterior ou no prazo determinado na decisão.
+5 - Sem prejuízo da faculdade prevista na parte final do n.º 1 do artigo 16.º, o requerimento que não respeite o disposto nos n.os 2 e 3 é considerado inválido e devolvido ao requerente acompanhado dos fundamentos da invalidação.
 
-6 - A decisão de renovação é notificada ao requerente, acompanhada do resumo das características do medicamento, da rotulagem e do folheto informativo aprovados, nos termos de regulamentação adoptada pelo INFARMED.
+6 - A não apresentação do pedido de renovação no prazo fixado, a invalidação desse pedido ou o seu indeferimento, implicam a caducidade da autorização, no termo dos prazos referidos no artigo anterior ou no prazo determinado na decisão.
+
+7 - A decisão sobre o pedido de renovação é notificada ao requerente e, quando desfavorável, inclui os respetivos fundamentos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2013 - Diário da República n.º 32/2013, Série I de 2013-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2013-258706), em vigor a partir de 2013-02-15

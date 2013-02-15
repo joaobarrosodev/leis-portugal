@@ -6,7 +6,7 @@ a) Proceder a inspecções nas instalações, estabelecimentos ou locais de fabr
 
 b) Proceder a inspecções não anunciadas junto dos fabricantes de substâncias activas utilizadas como matérias-primas no fabrico dos medicamentos ou das instalações de titular de autorização de introdução no mercado, sempre que existam motivos para suspeitar do incumprimento dos princípios e boas práticas de fabrico;
 
-c) Inspeccionar as instalações dos titulares de autorizações concedidas ao abrigo do presente decreto-lei ou de qualquer empresa ou pessoa encarregada pelo titular de autorização, da realização das actividades previstas na lei no domínio da farmacovigilância;
+c) Verificar as instalações, os registos, a documentação e os sistemas de farmacovigilância do titular da autorização de introdução no mercado ou de qualquer empresa encarregada pelo titular da autorização de introdução no mercado de realizar as atividades descritas no capítulo X;
 
 d) Inspeccionar os estabelecimentos, instalações e equipamentos de titulares de autorizações de distribuição por grosso por si concedidas ou estabelecidos em Portugal, a pedido das autoridades competentes de outro Estado membro ou da Comissão Europeia;
 
@@ -22,7 +22,9 @@ i) Verificar os registos, relatórios e demais documentação que deva ser elabo
 
 j) Verificar a independência e o funcionamento das actividades de farmacovigilância, das redes de comunicação e do mercado;
 
-l) Elaborar auto de notícia sempre que verifique a existência de factos susceptíveis de constituir uma violação das disposições constantes do presente decreto-lei.
+k) Elaborar auto de notícia sempre que verifique a existência de factos susceptíveis de constituir uma violação das disposições constantes do presente decreto-lei;
+
+l) [Revogada].
 
 2 - As inspecções efectuam-se igualmente no estabelecimento designado ao abrigo do disposto no n.º 3 do artigo 62.º
 
@@ -33,3 +35,9 @@ l) Elaborar auto de notícia sempre que verifique a existência de factos suscep
 5 - Nas inspecções aos fabricantes, que devem ser realizadas de forma reiterada ou sistemática, o INFARMED tem em conta os procedimentos comunitários relativos às inspecções e à troca de informações publicados pela Comissão Europeia.
 
 6 - As amostras podem ser colhidas em qualquer fase da produção ou comercialização, designadamente no transporte, armazenamento, aquisição e exposição para dispensa.
+
+7 - O INFARMED, I.P., exerce os poderes inspetivos referidos nos números anteriores em cooperação com a Agência, devendo nesse âmbito partilhar informação sobre inspeções planeadas e sobre inspeções realizadas e colaborar na coordenação das inspeções nos países terceiros.
+
+8 - Se necessário, as inspeções previstas no n.º 1 são realizadas sem aviso prévio.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2013 - Diário da República n.º 32/2013, Série I de 2013-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2013-258706), em vigor a partir de 2013-02-15

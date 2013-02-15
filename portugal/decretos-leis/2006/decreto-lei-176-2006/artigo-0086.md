@@ -4,13 +4,13 @@
 
 2 - A rotulagem inclui ainda:
 
-a) O nome do medicamento, que é o mesmo do medicamento considerado;
+a) O nome do medicamento;
 
 b) A indicação IP";
 
 c) O nome ou firma e domicílio ou sede do importador paralelo;
 
-d) O número de registo do medicamento no Estado membro de proveniência;
+d) (Revogada).
 
 e) O número de registo atribuído pelo INFARMED.
 
@@ -19,3 +19,5 @@ e) O número de registo atribuído pelo INFARMED.
 a) As precauções particulares de conservação do medicamento objecto da autorização de importação paralela, se forem diferentes das do medicamento considerado;
 
 b) A data da última revisão do folheto informativo do medicamento objecto da importação paralela, em vez da data referida na alínea j) do n.º 3 do artigo 106.º
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 182/2009 - Diário da República n.º 152/2009, Série I de 2009-08-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/182-2009-493999)

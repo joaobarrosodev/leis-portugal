@@ -1,11 +1,13 @@
 ###### Artigo 158.º — Prémios, ofertas e outros benefícios
 
-1 - É proibido ao titular de uma autorização de introdução no mercado, à empresa responsável pela informação ou pela promoção de um medicamento ou ao distribuidor por grosso dar ou prometer, directa ou indirectamente, aos profissionais de saúde, prémios, ofertas, bónus ou benefícios pecuniários ou em espécie, excepto quando se trate de objectos de valor insignificante e relevantes para a prática da medicina ou da farmácia.
+1 - É proibido ao titular de uma autorização de introdução no mercado, à empresa responsável pela informação ou pela promoção de um medicamento ou ao distribuidor por grosso dar ou prometer, direta ou indiretamente, aos profissionais de saúde, ou aos doentes destes, prémios, ofertas, bónus ou benefícios pecuniários ou em espécie, exceto quando se trate de objetos de valor insignificante e relevantes para a prática da medicina ou da farmácia.
 
 2 - Sem prejuízo do disposto no número anterior, é proibido aos profissionais de saúde, por si ou por interposta pessoa, pedir ou aceitar, directa ou indirectamente, prémios, ofertas, bónus ou outros benefícios pecuniários ou em espécie, por parte do titular da autorização de introdução no mercado, da empresa responsável pela informação ou promoção de um medicamento ou do distribuidor por grosso, ainda que os mesmos sejam percebidos no estrangeiro ou ao abrigo de legislação estrangeira e independentemente da existência ou não de qualquer contrapartida relativa ao fornecimento, prescrição, dispensa ou venda de medicamentos por parte das mesmas pessoas.
 
 3 - O Ministro da Saúde pode definir, por despacho, o sentido e âmbito da excepção prevista na parte final do n.º 1.
 
-4 - Não constitui violação do disposto nos n.os 1 e 2 do presente artigo o pagamento de honorários a profissionais de saúde pela sua participação activa, nomeadamente através da apresentação de comunicações científicas em eventos desta natureza ou em acções de formação e de promoção de medicamentos, desde que, em qualquer caso, o aludido pagamento não fique dependente ou seja contrapartida da prescrição ou dispensa de medicamentos.
+4 - [Não constitui violação do disposto nos n.os 1 e 2 o pagamento de honorários a profissionais de saúde pela sua participação ativa, nomeadamente através da apresentação de comunicações científicas em eventos desta natureza ou em ações de formação e de promoção de medicamentos, desde que, em qualquer caso, o aludido pagamento não fique dependente ou seja contrapartida da prescrição ou dispensa de medicamentos.
 
 5 - Sem prejuízo das atribuições e competências das entidades públicas, é proibido efectuar, por qualquer meio e a qualquer título, a recolha, o tratamento e a disponibilização de informações referentes à prescrição de medicamentos por parte de pessoas habilitada a prescrevê-los ou a dispensá-los.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2013 - Diário da República n.º 32/2013, Série I de 2013-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2013-258706), em vigor a partir de 2013-02-15

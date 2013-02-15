@@ -20,7 +20,11 @@ h) Definição do modo de implementação pelos requerentes e titulares das norm
 
 i) Garantia do respeito pelo disposto na lei relativamente à publicidade de medicamentos;
 
-j) Adequada regulamentação de normas constantes do presente decreto-lei ou em legislação complementar.
+j) Definição dos prazos e demais condições de retirada de medicamentos do mercado;
+
+k) Definição dos atos que devem ser praticados eletronicamente pelos requerentes, pelos titulares de uma das autorizações previstas no presente decreto-lei, bem como por outras pessoas, singulares ou coletivas, sujeitas às respetivas disposições, e dos formatos que tais atos devem adotar
+
+l) Adequada regulamentação de normas constantes do presente decreto-lei ou em legislação complementar.
 
 2 - O conteúdo dos pedidos de autorização de introdução no mercado de medicamentos, das respectivas alterações e renovações, bem como das autorizações de fabrico, dos relatórios relativos às inspecções, dos relatórios periódicos de segurança e certificados de boas práticas de fabrico, devem ainda conformar-se com as directrizes e instruções em vigor, designadamente em matéria de qualidade, segurança e eficácia dos medicamentos, incluindo farmacovigilância, aprovadas nos termos do n.º 1, ou, na sua falta, pelos órgãos competentes da Comunidade Europeia.
 
@@ -32,10 +36,12 @@ j) Adequada regulamentação de normas constantes do presente decreto-lei ou em 
 
 6 - Mantém-se em vigor, até à sua substituição, o disposto no Despacho n.º 9114/2002 (2.ª série), de 15 de Março.
 
-7 - Até à implantação do ou dos sistemas previstos no n.º 1 do artigo 178.º e sem prejuízo do disposto no artigo 179.º e no n.º 1 do artigo 180.º, é subsidiariamente aplicável à recolha de medicamentos o disposto no Despacho n.º 1/88 do Secretário de Estado da Administração da Saúde, de 12 de Maio de 1988, na redacção resultante do Despacho n.º 13/93, de 23 de Maio de 1993, sendo o prazo para escoamento, nos restantes casos, correspondente ao prazo de validade do medicamento.
+7 - Até à entrada em vigor do regulamento previsto na alínea j) do n.º 1, é transitoriamente aplicável à recolha de medicamentos o disposto no Despacho n.º 1/88 do Secretário de Estado da Administração da Saúde, de 12 de maio de 1988, publicado no Diário da República, II série, n.º 128, de 3 de junho, na redação resultante do Despacho n.º 13/93, de 23 de maio de 1993, publicado no Diário da República, II série, n.º 162, de 13 de julho, sendo o prazo para escoamento, nos restantes casos, correspondente ao prazo fixado na decisão que determine a recolha ou, na falta de fixação, o prazo de validade do medicamento.
 
 8 - Os medicamentos homeopáticos autorizados ou registados ao abrigo da legislação em vigor em 31 de Dezembro de 1993 não estão sujeitos à obrigação de registo ou autorização prevista no presente decreto-lei.
 
 9 - O órgão máximo do INFARMED adopta, no prazo de dois anos, a regulamentação necessária à adaptação ao presente decreto-lei dos produtos farmacêuticos homeopáticos cujo registo haja sido promovido ao abrigo do Decreto-Lei n.º 94/95, de 9 de Maio.
 
 10 - Mantém-se em vigor, até disposição em contrário, o disposto no n.º 4 do artigo 5.º do Decreto-Lei n.º 101/94, de 19 de Abril, na redacção resultante do Decreto-Lei n.º 283/2000, de 10 de Novembro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2013 - Diário da República n.º 32/2013, Série I de 2013-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2013-258706), em vigor a partir de 2013-02-15

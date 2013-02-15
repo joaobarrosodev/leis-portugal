@@ -2,7 +2,7 @@
 
 1 - O titular de autorização de exercício da actividade de distribuição por grosso de medicamentos deve respeitar as seguintes disposições:
 
-a) Cumprir as boas práticas de distribuição;
+a) Cumprir as boas práticas de distribuição, nomeadamente no que respeita às condições de conservação, armazenagem, transporte e recolha de medicamentos;
 
 b) Aprovisionar-se de medicamentos apenas junto de pessoas que possuam autorização de distribuição ou que desta estejam dispensados;
 
@@ -20,7 +20,7 @@ ii) Uma autorização de importação paralela, ao abrigo do disposto no present
 
 iii) Uma autorização concedida ao abrigo do disposto nos artigos 92.º ou 93.º;
 
-g) Distribuir exclusivamente os medicamentos a farmácias, a outros distribuidores por grosso de medicamentos, a entidades autorizadas a adquirir directamente medicamentos ou a locais de venda registados junto do INFARMED, nos termos do disposto no Decreto-Lei n.º 134/2005, de 16 de Agosto, que estabelece o regime da venda de medicamentos não sujeitos a receita médica fora das farmácias.
+g) Distribuir exclusivamente os medicamentos a farmácias, a outros distribuidores por grosso de medicamentos, a entidades autorizadas a adquirir directamente medicamentos ou a locais de venda registados junto do INFARMED, nos termos do disposto no Decreto-Lei n.º 134/2005, de 16 de Agosto, que estabelece o regime da venda de medicamentos não sujeitos a receita médica fora das farmácias;
 
 h) Não distribuir os medicamentos cuja retirada do mercado tenha sido ordenada pelas autoridades competentes ou decidida pelos titulares de autorização que permita a sua comercialização ou pelos respectivos representantes;
 
@@ -41,3 +41,7 @@ c) Quantidade recebida ou fornecida;
 d) Nome ou firma e domicílio ou sede do fornecedor e do destinatário.
 
 5 - Para os efeitos previstos na alínea h) do n.º 1, os estabelecimentos de distribuição por grosso de medicamentos dispõem de um plano de emergência que permita a imediata e efectiva retirada do mercado de um medicamento, ordenada pelo INFARMED ou em cooperação com o fabricante ou o titular da autorização de introdução no mercado do medicamento em questão.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2013 - Diário da República n.º 32/2013, Série I de 2013-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2013-258706), em vigor a partir de 2013-02-15
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 73/2006 - Diário da República n.º 207/2006, Série I de 2006-10-26](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/73-2006-545794)

@@ -1,21 +1,21 @@
-###### Artigo 167.º — Objectivos
+###### Artigo 167.º — Supervisão e funcionamento do Sistema
 
-1 - Ao Sistema incumbe, nomeadamente:
+1 - O INFARMED, I.P., deve auditar periodicamente o Sistema e comunicar os resultados dessas auditorias à Comissão Europeia com uma periodicidade bianual.
 
-a) Recolher, avaliar e divulgar toda a informação útil sobre as suspeitas de reacções adversas dos medicamentos;
+2 - No âmbito do Sistema, o INFARMED, I.P.:
 
-b) Recolher e avaliar a informação transmitida em aplicação do disposto no n.º 3 do artigo 28.º;
+a) Adota todas as medidas adequadas para incentivar a notificação de suspeitas de reações adversas por parte dos doentes e dos profissionais de saúde, isoladamente ou, na medida do necessário, com a participação das organizações representativas dos consumidores, dos doentes e dos profissionais de saúde;
 
-c) Identificar, o mais precocemente possível, as reacções adversas que ocorram em consequência da utilização dos medicamentos;
+b) Coloca à disposição dos doentes meios, nomeadamente eletrónicos, que facilitem a notificação das suspeitas referidas na alínea anterior;
 
-d) Examinar e analisar, mediante o processamento da informação e dos dados recolhidos, a possível existência de uma relação de causalidade entre a utilização de medicamentos e a ocorrência de reacções adversas;
+c) Adota medidas adequadas à obtenção de dados precisos e verificáveis para a avaliação científica das notificações de suspeitas de reações adversas;
 
-e) Estabelecer os métodos mais adequados de obtenção de dados sobre as reacções adversas;
+d) Publica, em tempo útil, na sua página eletrónica e, se necessário, nos meios de comunicação social, as informações relevantes para a utilização de determinado medicamento, relacionadas com questões de farmacovigilância;
 
-f) Avaliar sistematicamente o perfil de segurança dos medicamentos comercializados, nomeadamente através da análise da relação entre o risco e o benefício dos fármacos e de outros aspectos relevantes, tendo em vista a necessidade de adopção de medidas de segurança;
+e) Assegura, através de métodos de recolha de informações e, se necessário, através do acompanhamento das notificações de suspeitas de reações adversas, que as notificações destas suspeitas relativas a medicamentos biológicos receitados, distribuídos ou vendidos em Portugal, identificam esses medicamentos através do nome e do número de lote.
 
-g) Participar na elaboração das normas técnico-científicas de utilização de medicamentos e desencadear acções para reduzir os seus riscos;
+3 - O INFARMED, I.P., pode delegar na autoridade nacional competente de outro Estado membro as suas competências em matéria de farmacovigilância previstas neste capítulo, mediante o acordo escrito da mesma autoridade e desde que esta não represente simultaneamente nenhum outro Estado membro.
 
-h) Coligir e analisar dados sobre o consumo de medicamentos, tendo em vista a identificação de situações de utilização inadequada ou abusiva, com possível impacto na avaliação dos respectivos riscos e benefícios.
+4 - O INFARMED, I.P., deve comunicar a delegação prevista no número anterior à Comissão Europeia, à Agência e às autoridades nacionais competentes dos demais Estados membros, e proceder à respetiva publicação na sua página eletrónica.
 
-2 - O Sistema tem ainda por função recolher, avaliar e divulgar a informação sobre as suspeitas de reacções adversas que lhe são dadas a conhecer, nos termos previstos no regime jurídico dos ensaios clínicos realizados com medicamentos em seres humanos, bem como as relativas aos medicamentos objecto de autorização de utilização especial ou excepcional.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2013 - Diário da República n.º 32/2013, Série I de 2013-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2013-258706), em vigor a partir de 2013-02-15
