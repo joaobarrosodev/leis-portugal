@@ -1,9 +1,9 @@
 ###### Artigo 94.º — Relatório anual
 
-Os novos Estados-Membros apresentam um relatório com informações sobre as medidas de aplicação dos pagamentos directos nacionais complementares antes do dia 30 de Junho do ano seguinte ao da aplicação das mesmas. O relatório deve referir, no mínimo:
+Os novos Estados-Membros apresentam um relatório com informações sobre as medidas de aplicação dos pagamentos diretos nacionais complementares e da ajuda nacional transitória antes do dia 30 de Junho do ano seguinte ao da aplicação das mesmas. O relatório deve referir, no mínimo:
 
-a) Eventuais alterações de situação que afectem os pagamentos directos nacionais complementares;
+a) Eventuais alterações de situação que afetem esses pagamentos;
 
-b) Em relação a cada pagamento directo nacional complementar, o número de beneficiários, o montante total da ajuda nacional complementar concedida e o número de hectares ou de animais, ou de outras unidades, dos pagamentos efectuados;
+b) Em relação a cada um desses pagamentos, o número de beneficiários e o montante total da ajuda nacional concedida, bem como o número correspondente de hectares, de animais ou de outras unidades de pagamento e, quando pertinente, a taxa de pagamento;
 
 c) Informações sobre as medidas de controlo aplicadas em conformidade com o artigo 93.º.
