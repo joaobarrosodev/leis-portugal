@@ -1,3 +1,3 @@
-### ML8 “Aditivos”
+### ML8 «Aditivos»
 
-Substâncias utilizadas em explosivos para melhorar as Paraquedas propriedades.
+Substâncias utilizadas em explosivos para melhorar as respetivas propriedades.

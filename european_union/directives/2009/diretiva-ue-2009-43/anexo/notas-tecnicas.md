@@ -1,10 +1,10 @@
 #### Notas técnicas
 
-*1.* *Para efeitos do ponto ML8, entende-se por “mistura” uma composição de duas ou mais substâncias em que pelo menos uma está incluída nos subpontos do ponto ML8*.
+*1.* *Para efeitos do ponto ML8, entende-se por «mistura» uma composição de duas ou mais substâncias em que pelo menos uma está incluída nos subpontos do ponto ML8*.
 
-*2.* *Qualquer substância enumerada nos subpontos do ponto ML8 está abrangida pela presente lista, mesmo quando utilizada numa aplicação diferente da indicada. (por exemplo, o TAGN é predominantemente utilizado como explosivo, mas pode também ser utilizado como combustível ou como oxidante.)*
+*2.* *Qualquer substância enumerada nos subpontos do ponto ML8 está abrangida pela presente lista, mesmo quando utilizada numa aplicação diferente da indicada (por exemplo, o TAGN é predominantemente utilizado como explosivo, mas pode também ser utilizado como combustível ou como oxidante)*
 
-a. “Explosivos” a seguir indicados e suas misturas:
+a. «Explosivos» a seguir indicados e suas misturas:
 
 1. ADNBF (amino dinitrobenzofuroxano ou 7-Amino-4,6-dinitrobenzofurazano-1-óxido) (CAS 97096-78-1);
 
@@ -12,11 +12,11 @@ a. “Explosivos” a seguir indicados e suas misturas:
 
 3. CL-14 (diamino dinitrobenzofuroxano ou 5,7-diamino-4,6-dinitrobenzofurazano-1-óxido (CAS 117907-74-1);
 
-4. CL-20 (HNIW ou hexanitrohexaazaisowurtzitano) (CAS 135285-90-4); clatratos de CL-20 (ver também os pontos ML8.g.3. e ML8 g.4. para os seus “precursores”);
+4. CL-20 (HNIW ou hexanitrohexaazaisowurtzitano) (CAS 135285-90-4); clatratos de CL-20 (ver também os pontos ML8.g.3. e ML8 g.4. para os seus «precursores»);
 
 5. Perclorato de 2-(5-cianotetrazolato) penta-amina cobalto (III) (CAS 70247-32-4);
 
-6. DADE (1,1-diamino-2,2-dinitroetileno, FOX7) (CAS145250-81-3);
+6. DADE (1,1-diamino-2,2-dinitroetileno, FOX7) (CAS 145250-81-3);
 
 7. DATB (diaminotrinitrobenzeno) (CAS 1630-08-6);
 
@@ -34,9 +34,9 @@ a. DAAOF (diaminoazoxifurazano);
 
 b. DAAzF (diaminoazofurazano) (CAS 78644-90-3);
 
-13. HMX e seus derivados (ver também o ponto ML8.g.5. para os seus “precursores”), como se segue:
+13. HMX e seus derivados (ver também o ponto ML8.g.5. para os seus «precursores»), como se segue:
 
-a. HMX (ciclotetrametilenotetranitramina, octa-hidro-1,3,5,7-tetranitro-1,3,5,7-tetrazina, 1,3,5,7-tetranitro-1,3,5,7-tetraza-ciclooctano, octogénio ou octogene) (CAS 2691-41-0);
+a. HMX (ciclotetrametilenotetranitramina, octa-hidro-1,3,5,7-tetranitro-1,3,5,7-tetrazina, 1,3,5,7 tetranitro-1,3,5,7-tetraza-ciclooctano, octogénio ou octogene) (CAS 2691-41-0);
 
 b. Análogos difluoroaminados de HMX;
 
@@ -58,13 +58,13 @@ d. NTDNIA (N-(2-nitrotriazol)-2,4-dinitroimidazol);
 
 e. PTIA (1-picril-2,4,5-trinitroimidazol);
 
-17. NTNMH (1-(2-nitrotriazol)-2-dinitrometileno hidrazina);
+17. NTNMH (1-(2-nitrotriazol) –2-dinitrometileno hidrazina);
 
 18. NTO (ONTA ou 3-nitro-1,2,4-triazol-5-ona) (CAS 932-64-9);
 
 19. Polinitrocubanos com mais de quatro grupos nitro;
 
-20. PYX (2,6-bis(picrilamino) –3,5-dinitropiridina) (CAS 38082-89-2);
+20. PYX (2,6-bis(picrilamino)-3,5-dinitropiridina) (CAS 38082-89-2);
 
 21. RDX e seus derivados, como se segue:
 
@@ -74,9 +74,9 @@ b. Ceto-RDX (K-6 ou 2,4,6-trinitro-2,4,6-triaza-ciclo-hexanona) (CAS 115029-35-1
 
 22. TAGN (nitrato de triaminoguanidina) (CAS 4000-16-2);
 
-23. TATB (triaminotrinitrobenzeno) (CAS 3058-38-6) (ver também o ponto ML8.g.7. para os seus “precursores”);
+23. TATB (triaminotrinitrobenzeno) (CAS 3058-38-6) (ver também o ponto ML8.g.7. para os seus «precursores»);
 
-24. TEDDZ [3,3,7,7-tetrabis(difluoroamino) octa-hidro-1,5-dinitro-1,5-diazocina];
+24. TEDDZ (3,3,7,7-tetrabis(difluoroamino) octa-hidro-1,5-dinitro-1,5-diazocina);
 
 25. Tetrazóis, como se segue:
 
@@ -86,9 +86,9 @@ b. NTNT (1-N-(2-nitrotriazol)-4-nitrotetrazol);
 
 26. Tetrilo (trinitrofenilmetilnitramina) (CAS 479-45-8);
 
-27. TNAD (1,4,5,8-tetranitro-1,4,5,8-tetraazadecalina) (CAS 135877-16-6); (ver também o ponto ML8.g.6. para os seus “precursores”);
+27. TNAD (1,4,5,8-tetranitro-1,4,5,8-tetraazadecalina) (CAS 135877-16-6); (ver também o ponto ML8.g.6. para os seus «precursores»);
 
-28. TNAZ (1,3,3-trinitroazetidina) (CAS 97645-24-4); (ver também o ponto ML8.g.2. para os seus “precursores”);
+28. TNAZ (1,3,3-trinitroazetidina) (CAS 97645-24-4); (ver também o ponto ML8.g.2. para os seus «precursores»);
 
 29. TNGU (SORGUYL ou tetranitroglicolurilo) (CAS 55510-03-7);
 
@@ -102,7 +102,7 @@ b. NNHT (2-nitroimino-5-nitro-hexahidro-1,3,5-triazina) (CAS 130400-13-4);
 
 32. Triazóis, como se segue:
 
-a. 5-azida-2-nitrotriazol;
+a. 5-azido-2-nitrotriazol;
 
 b. ADHTDN (4-amino-3,5-dihidrazino-1,2,4-triazol dinitramida) (CAS 1614-08-0);
 
@@ -134,23 +134,23 @@ a. Produzam pressões de detonação iguais ou superiores a 25 GPa (250 kbar) e
 
 b. Permaneçam estáveis a temperaturas iguais ou superiores a 523 K (250 °C) por períodos iguais ou superiores a 5 minutos;
 
-b. “Propergóis” como se segue:
+b. «Propergóis» como se segue:
 
-1. Qualquer “propergol” sólido da classe 1.1 UN com um impulso específico teórico (em condições padrão) superior a 250 segundos para as composições não metalizadas, ou a 270 segundos para as composições aluminizadas;
+1. Qualquer «propergol» sólido da classe 1.1 UN com um impulso específico teórico (em condições padrão) superior a 250 segundos para as composições não metalizadas, ou a 270 segundos para as composições aluminizadas;
 
-2. Qualquer “propergol” sólido da classe 1.3 UN com um impulso específico teórico (em condições padrão) superior a 230 segundos para as composições não halogenadas, a 250 segundos para as composições não metalizadas e a 266 segundos para as composições metalizadas;
+2. Qualquer «propergol» sólido da classe 1,3 UN com um impulso específico teórico (em condições padrão) superior a 230 segundos para as composições não halogenadas, a 250 segundos para as composições não metalizadas e a 266 segundos para as composições metalizadas;
 
-3. “Propergóis” com uma constante de força superior a 1,200 kJ/kg;
+3. «Propergóis» com uma constante de força superior a 1 200 kJ/kg;
 
-4. “Propergóis” que possam manter uma velocidade de combustão linear estável superior a 38 mm/s em condições padrão (medida sob a forma de um fio único inibido) de pressão — 6,89 MPa (68,9 bar) — e temperatura — 294 K (21 °C);
+4. «Propergóis» que possam manter uma velocidade de combustão linear estável superior a 38 mm/s em condições padrão (medida sob a forma de um fio único inibido) de pressão – 6,89 MPa (68,9 bar) – e temperatura – 294 K (21 °C);
 
-5. Propergóis vazados de base dupla modificados com elastómeros (EMCBD) com extensibilidade sob tensão máxima superior a 5 % a 233 K (-40 °C);
+5. «Propergóis» vazados de base dupla modificados com elastómeros (EMCBD) com extensibilidade sob tensão máxima superior a 5 % a 233 K (-40 °C);
 
-6. Qualquer “propergol” que contenha substâncias referidas no ponto ML8.a.
+6. Qualquer «propergol» que contenha substâncias referidas no ponto ML8.a.
 
-7. “Propergóis” que não estejam especificados noutra pauta da Lista Molitar Comum da UE, destinados especialmente a uso militar;
+7. «Propergóis» que não estejam especificados noutra pauta da Lista Militar Comum da UE, destinados especialmente a uso militar;
 
-c. “Produtos pirotécnicos”, combustíveis e substâncias com eles relacionadas a seguir indicados, e suas misturas:
+c. «Produtos pirotécnicos», combustíveis e substâncias com eles relacionadas a seguir indicados, e suas misturas:
 
 1. Combustíveis para aeronaves especialmente formulados para fins militares;
 
@@ -158,7 +158,7 @@ c. “Produtos pirotécnicos”, combustíveis e substâncias com eles relaciona
 
 3. Carboranos; decaborano (CAS 17702-41-9); pentaboranos (CAS 19624-22-7 e 18433-84-6) e seus derivados;
 
-4. Hidrazina e seus derivados, como se segue (ver também os pontos ML8.d.8. e ML8.d.9. para os derivados oxidantes da hidrazina);
+4. Hidrazina e seus derivados, como se segue (ver também os pontos ML8.d.8. e ML8.d.9. para os derivados oxidantes da hidrazina):
 
 a. Hidrazina (CAS 302-01-2) em concentrações iguais ou superiores a 70 %;
 
@@ -182,23 +182,23 @@ b. Misturas que contenham um dos seguintes componentes:
 
 2. Combustíveis de boro (CAS 7440-42-8) ou carboneto de boro (CAS 12069-32-8) com um grau de pureza igual ou superior a 85 % e de granulometria inferior a 60 μm;
 
-6. Materiais militares que contenham gelificantes para combustíveis hidrocarbonados especialmente formulados para emprego em lança-chamas ou em munições incendiárias, tais como estearatos ou palmatos metálicos [por exemplo, Octol (CAS 637-12-7)] e gelificantes M1, M2 e M3;
+6. Materiais militares que contenham gelificantes para combustíveis hidrocarbonados especialmente formulados para emprego em lança-chamas ou em munições incendiárias, tais como estearatos ou palmatos metálicos (por exemplo, Octol (CAS 637-12-7)) e gelificantes M1, M2 e M3;
 
-7. Percloratos, cloratos e cromatos compostos com pós metálicos ou outros componentes combustíveis, altamente energéticos;
+7. Percloratos, cloratos e cromatos compostos com pós metálicos ou outros componentes combustíveis altamente energéticos;
 
-8. Pó esférico de alumínio (CAS 7429-90-5), de granulometria igual ou inferior a 60 μ; m, fabricado com materiais que contenham 99 % de alumínio ou mais;
+8. Pó esférico de alumínio (CAS 7429-90-5), de granulometria igual ou inferior a 60 μm, fabricado com materiais que contenham 99 % de alumínio ou mais;
 
 9. Subhidreto de titânio (TiHn) de estequiometria equivalente a n = 0,65-1,68.
 
 *Nota 1* *Os combustíveis para aeronaves abrangidos pelo ponto ML8.c.1. são os produtos acabados e não os seus constituintes*.
 
-*Nota 2* *O ponto ML.c.4.a. não abrange as misturas de hidrazina especialmente formuladas para fins de controlo da corrosão*.
+*Nota 2* *O ponto ML8.c.4.a. não abrange as misturas de hidrazina especialmente formuladas para fins de controlo da corrosão*.
 
 *Nota 3* *O ponto ML8.c.5. abrange os explosivos e combustíveis, quer os metais ou ligas se encontrem ou não encapsulados em alumínio, magnésio, zircónio ou berílio*.
 
 *Nota 4* *O ponto ML8.c.5.b.2. não abrange o boro e o carboneto de boro enriquecidos com boro 10 (teor total de boro 10 igual ou superior a 20 %)*.
 
-*Nota 5* *O ponto ML8.c.5.b. só se aplica aos combustíveis metálicos sob a forma de partículas quando misturados com outras substâncias para formar uma mistura concebida para fins militares, tal como lamas de propulsores líquidos, propulsores sólidos ou misturas pirotécnicas*.
+*Nota 5:* *O ponto ML8.c.5.b. só se aplica aos combustíveis metálicos sob a forma de partículas quando misturados com outras substâncias para formar uma mistura concebida para fins militares, tal como lamas de propulsores líquidos, propulsores sólidos ou misturas pirotécnicas*.
 
 d. Oxidantes a seguir indicados e suas misturas:
 
@@ -206,17 +206,17 @@ d. Oxidantes a seguir indicados e suas misturas:
 
 2. AP (perclorato de amónio) (CAS 7790-98-9);
 
-3 Compostos de flúor e um ou mais dos seguintes elementos:
+3. Compostos de flúor e um ou mais dos seguintes elementos:
 
-a. Outros halogénios;
+a. Outros halogéneos;
 
 b. Oxigénio; ou
 
 c. Azoto;
 
-*Nota 1* *O ponto ML8.d.3 não abrange o trifluoreto de cloro(CAS 7790-91-2)*.
+*Nota 1* *O ponto ML8.d.3 não abrange o trifluoreto de cloro (CAS 7790-91-2)*.
 
-*Nota 2* *ML8.d.3 não abrange o trifluoreto de azoto(CAS 7783-54-2) no estado gasoso*.
+*Nota 2* *O ponto ML8.d.3 não abrange o trifluoreto de azoto (CAS 7783-54-2) no estado gasoso*.
 
 4. DNAD (1,3-dinitro-1,3-diazetidina) (CAS 78246-06-7);
 
@@ -232,25 +232,25 @@ c. Azoto;
 
 10. Oxidantes líquidos, constituídos por ou que contenham ácido nítrico fumante inibido (IRFNA) (CAS 8007-58-7);
 
-*Nota* *O ponto ML8.d.10 não abrange o ácido nítrico fumante não inibido*.
+*Nota:* *o ponto ML8.d.10 não abrange o ácido nítrico fumante não inibido*.
 
-e. Agentes ligantes, plasticizantes, monómeros e polímeros, como se segue:
+e. Agentes ligantes, plastizantes, monómeros e polímeros, como se segue:
 
-1. AMMO (azidametilmetiloxetano e seus polímeros) (CAS 90683-29-7) (ver também o ponto ML8.g.1. para os seus “precursores”);
+1. AMMO (azidometilmetiloxetano e seus polímeros) (CAS 90683-29-7) (ver também o ponto ML8.g.1. para os seus «precursores»);
 
-2. BAMO (bis-azidametiloxetano e seus polímeros) (CAS 17607-20-4) (ver também o ponto ML8.g.1. para os seus “precursores”);
+2. BAMO (bis-azidometiloxetano e seus polímeros) (CAS 17607-20-4) (ver também o ponto ML8.g.1. para os seus «precursores»);
 
 3. BDNPA (bis (2,2-dinitropropil) acetal) (CAS 5108-69-0);
 
 4. BDNPF (bis (2,2-dinitropropil) formal) (CAS 5917-61-3);
 
-5. BTTN (trinitrato de butanotriol) (CAS 6659-60-5) (ver também o ponto ML8.g.8. para os seus “precursores”);
+5. BTTN (trinitrato de butanotriol) (CAS 6659-60-5) (ver também o ponto ML8.g.8. para os seus «precursores»);
 
-6. Monómeros energéticos, plastificantes ou polímeros, especialmente concebidos para uso militar; contendo qualquer um dos seguintes grupos:
+6. Monómeros energéticos, plastizantes ou polímeros, especialmente concebidos para uso militar; contendo qualquer um dos seguintes grupos:
 
 a. Grupos nitro;
 
-b. Grupos azido;
+b. Grupos azida;
 
 c. Grupos nitrato;
 
@@ -258,7 +258,7 @@ d. Grupos nitraza; ou
 
 e. Grupos difluoroamino;
 
-7. FAMAO (3-difluoroaminometil-3-azidametil oxetano) e seus polímeros;
+7. FAMAO (3-difluoroaminometil-3-azidometil oxetano) e seus polímeros;
 
 8. FEFO (bis-(2-fluor-2,2-dinitroetil) formal) (CAS 17003-79-1);
 
@@ -270,7 +270,7 @@ e. Grupos difluoroamino;
 
 12. PHBT (polibutadieno com um grupo hidroxi terminal) tendo uma funcionalidade hidroxi igual ou superior a 2,2 e inferior ou igual a 2,4, um valor hidroxi inferior a 0,77 meq/g, e uma viscosidade a 30 °C inferior a 47 poise (CAS 69102-90-5);
 
-13. Poli(epiclorohidrina) com a função álcool com peso molecular inferior a 10 000), como se segue:
+13. Poli(epiclorohidrina) com a função álcool de peso molecular inferior a 10 000, como se segue:
 
 a. Poli(epiclorohidrina diol);
 
@@ -280,19 +280,19 @@ b. Poli(epiclorohidrina triol);
 
 15. PGN (poly-GLYN, poliglicidilnitrato ou poli(nitratometil oxirano) (CAS 27814-48-8);
 
-16. Poly-NIMMO (poli nitratometilmetiloxetano) ou poly-NMMO (poli [3-nitratometil, 3-metil oxetano])
+16. PGN (poly-GLYN, poliglicidilnitrato ou poli(nitratometil oxirano) (CAS 27814-48-8);
 
 17. Polinitro-ortocarbonatos;
 
-18. TVOPA (1,2,3-tris[1,2-bis(difluoroamino)etoxi] propano ou tris vinoxi-propano) (CAS 53159-39-0).
+18. TVOPA (1,2,3-tris[1,2-bis(difluoroamino)etoxi] propano ou aduto de tris vinoxi-propano) (CAS 53159-39-0).
 
-f. “Aditivos”, como se segue:
+f. «Aditivos», como se segue:
 
 1. Salicilato básico de cobre (CAS 62320-94-9);
 
 2. BHEGA (bis-(2-hidroxietil) glicolamida) (CAS 17409-41-5);
 
-3. BNO (nitrilóxido de butadieno) (CAS 9003-18-3);
+3. BNO (nitrilóxido de butadieno);
 
 4. Derivados do ferroceno, como se segue:
 
@@ -300,11 +300,11 @@ a. Butaceno (CAS 125856-62-4);
 
 b. Catoceno (2,2-bis-etilferrocenil propano) (CAS 37206-42-1);
 
-c. Ácidos ferroceno-carboxílicos, incluindo:
+c. Ácidos ferrocenocarboxílicos incluindo:
 
-ácido ferroceno carboxílico (CAS 1271-42-7),
+Ácido ferrocenocarboxílico CAS 1271-42-7),
 
-ácido 1,1'- ferrocenodicarboxílico (CAS 1293-87-4);
+ácido 1,1′– ferrocenodicarboxílico (CAS 1293-87-4);
 
 d. n-butil-ferroceno (CAS 31904-29-7);
 
@@ -318,33 +318,33 @@ e. Outros derivados poliméricos do ferroceno obtidos por adição;
 
 8. Maleato de chumbo (CAS 19136-34-6);
 
-9. Salicilato de chumbo (CAS 15748-73-9); 10.
+9. Salicilato de chumbo (CAS 15748-73-9);
 
 10. Estanato de chumbo (CAS 12036-31-6);
 
 11. MAPO (óxido de fosfina tris-1-(2-metil) aziridinil) (CAS 57-39-6); BOBBA 8 (óxido de fosfina bis (2-metil aziridinil) 2-(2-hidroxipropanoxi) propilamino); e outros derivados do MAPO;
 
-12. Metil BAPO (óxido de fosfina bis[2-metil aziridinil] metilamino) (CAS 85068-72-0);
+12. Metil BAPO (óxido de fosfina bis(2-metil aziridinil) metilamino) (CAS 85068-72-0);
 
 13. N-metil-p-nitroanilina (CAS 100-15-2);
 
 14. 3-nitraza-1,5-pentano diisocianato (CAS 7406-61-9);
 
-15. Agentes de ligação organo-metálicos, como se segue:
+15. Agentes de ligação organo metálicos, como se segue:
 
-a. Neopentil [dialil] oxi, tri [dioctil] fosfato titanato (CAS 103850-22-2); também designado por titânio IV, 2,2[bis 2-propenolato-metil, butanolato, tris (dioctil) fosfato] (CAS 110438– 25-0); ou LICA 12 (CAS 103850-22-2);
+a. Neopentil [dialil] oxi, tri [dioctil] fosfato titanato (CAS 103850-22-2); também designado por titânio IV, 2,2[bis 2-propenolato-metil, butanolato, tris (dioctil) fosfato] (CAS 110438-25-0); ou LICA 12 (CAS 103850-22-2);
 
-b. Titânio IV, ([2-propenolato-1] metil, n-propanolatometil) butanolato-1, tris(dioctil)pirofosfato ou KR3538;
+b. Titânio IV, [(2-propenolato-1) metil, n-propanolatometil] butanolato-1, tris[dioctil]pirofosfato ou KR3538;
 
-c. Titânio IV, ([2-propenolato-1] metil, n-propanolatometil) butanolato-1, tris(dioctil)fosfato;
+c. Titânio IV, [(2-propenolato-1) metil, n-propanolatometil] butanolato-1, tris(dioctil)fosfato;
 
 16. Policianodifluoroaminoetilenóxido;
 
-17. Amidas de aziridina polivalentes com estruturas de reforço isoftálicas, trimésicas (BITA ou butileno imina trimesamida isocianúrico) ou trimetiladípicas e substituições de 2-metil ou 2-etil no anel de aziridina;
+17. Amidas de aziridina polivalentes com estruturas de reforço isoftálicas, trimésicas (BITA ou butileno imina trimesamida) isocianúricas ou trimetiladípicas e substituições de 2-metil ou 2-etil no anel de aziridina;
 
 18. Propilenoimina (2-metilaziridina) (CAS 75-55-8);
 
-19. Óxido férrico superfino (Fe2O3) com uma superfície específica superior a 250 m^2^/g e uma dimensão particular média igual ou inferior a 3,0 nm;
+19. Óxido férrico superfino (Fe2O3) (CAS 1317-60-8) com uma superfície específica superior a 250 m^2^/g e uma dimensão particular média igual ou inferior a 3.0 nm;
 
 20. TEPAN (tetraetileno pentaamina acrilonitrilo) (CAS 68412-45-3); cianoetil poliaminas e seus sais;
 
@@ -352,37 +352,37 @@ c. Titânio IV, ([2-propenolato-1] metil, n-propanolatometil) butanolato-1, tris
 
 22. TPB (trifenil bismuto) (CAS 603-33-8);
 
-g. “Precursores” como se segue:
+g. «Precursores» como se segue:
 
-*N.B.* *O ponto ML.8. refere-se aos “materiais energéticos” abrangidos fabricados a partir das substâncias indicadas*.
+*N.B.* *O ponto ML8.g. refere-se aos «materiais energéticos» abrangidos fabricados a partir das substâncias indicadas*.
 
-1. BCMO (bis-clorometiloxetano) (CAS 142173-26-0); (ver também os pontos ML8.e.1 e ML8.e.2);
+1. BCMO (bis-clorometiloxetano) (CAS 142173-26-0); (ver também os pontos ML8.e.1 e ML8.e.2.);
 
-2. Sal de t-butil-dinitroazetidina (CAS 125735-38-8) (ver também o ponto ML8.a.28);
+2. Sal de t-butil-dinitroazetidina (CAS 125735-38-8) (ver também o ponto ML8.a.28.);
 
-3. HBIW (hexabenzilhexaazaisowurtzitano) (CAS 124782-15-6); (ver também o ponto ML8.a.4);
+3. HBIW (hexabenzilhexaazaisowurtzitano) (CAS 124782-15-6) (ver também o ponto ML8.a.4.);
 
-4. TAIW (tetraacetildibenzilhexaazaisowurtzitano) (ver também o ponto ML8.a.4); (CAS 182763-60-6);
+4. TAIW (tetraacetildibenzilhexaazaisowurtzitano) (ver também o ponto ML8.a.4.); (CAS 182763-60-6);
 
-5. TAT (1,3,5,7 tetraacetil-1,3,5,7, –tetraaza ciclo-octano (CAS 41378-98-7); (ver também o ponto ML8.a.13);
+5. TAT (1,3,5,7 tetraacetil-1,3,5,7, –tetraaza ciclo-octano (CAS 41378-98-7); (ver também o ponto ML8.a.13.);
 
-6. 1,4,5,8 tetraazedecalina (CAS 5409-42-7) (ver também o ponto ML8.a.27);
+6. 1,4,5,8 tetraazedecalina (CAS 5409-42-7) (ver também o ponto ML8.a.27.);
 
-7. 1,3,5-triclorobenzeno (CAS 108-70-3) (ver também o ponto ML8.a.23);
+7. 1,3,5-triclorobenzeno (CAS 108-70-3) (ver também o ponto ML8.a.23.);
 
-8. 1,2,4-trihidroxibutano (1,2,4-butanotriol) (CAS 3068-00-6) (ver também o ponto ML8.e.5).
+8. 1,2,4-trihidroxibutano (1,2,4-butanotriol) (CAS 3068-00-6) (ver também o ponto ML8.e.5.).
 
-*Nota 5* *Não se aplica desde 2009*;
+*Nota 5* *Não se aplica desde 2009*
 
-*Nota 6* *O ponto ML8 não abrange as seguintes substâncias, a não ser quando compostas ou misturadas com “materiais energéticos” mencionados no ponto ML8.a. ou pós metálicos referidos no ponto ML8.c.*:
+*Nota 6* *O ponto ML8 não abrange as seguintes substâncias, a não ser quando compostas ou misturadas com «materiais energéticos» mencionados no ponto ML8.a. ou pós metálicos referidos no ponto ML8.c.:*
 
-*a.* *Perclorato de amónio (CAS 131-74-8)*;
+*a.* *Pierato de amónio (CAS 131-74-8)*;
 
 *b.* *Pólvora negra*;
 
 *c.* *Hexanitrodifenilamina(CAS 131-73-7)*;
 
-*d.* *Difluoroamina (CAS 10405-27-3)*;
+*d* *Difluoroamina (CAS 10405-27-3)*;
 
 *e.* *Nitroamido (CAS9056-38-6)*;
 
@@ -396,11 +396,11 @@ g. “Precursores” como se segue:
 
 *j.* *Trinitroxileno*;
 
-*k.* *N-pirrolidinona; 1-metil-2-pirrolidinona(CAS 872-50-4)*;
+*k.* *N-pirrolidinona; 1-metil-2-pirrolidinona (CAS 872-50-4)*;
 
-*l.* *Dioctilmaleato(CAS 142-16-5)*;
+*l.* *Dioctilmaleato (CAS 142-16-5)*;
 
-*m.* *Etilhexilacrilato(CAS 103-11-7)*;
+*m.* *Etilhexilacrilato (CAS 103-11-7)*;
 
 *n.* *Trietil-alumínio (TEA)(CAS 97-93-8), trimetil-alumínio (TMA)(CAS 75-24-1) e outros metais pirofóricos alquilos e arilos de lítio, sódio, magnésio, zinco ou boro*;
 
@@ -414,24 +414,34 @@ g. “Precursores” como se segue:
 
 *s.* *Tetranitrato de pentaeritritol (PETN) (CAS 78-11-5)*;
 
-*t.* *Azida de chumbo(CAS 13424-46-9, estifnato de chumbo normal(CAS 15245-44-0) e básico (CAS 12403-82-6) e explosivos primários ou composições iniciadoras que contenham azidas ou complexos de azida*;
+*t.* *Azida de chumbo (CAS 13424-46-9), estifnato de chumbo normal (CAS 15245-44-0) e estifnato de chumbo básico (CAS 12403-82-6), e explosivos primários ou composições iniciadoras que contenham azidas ou complexos de azida*;
 
 *u.* *Dinitrato de trietilenoglicol (TEGDN) (CAS 111-22-8)*;
 
-*v.* *2,4,6-trinitroresorcinol (ácido estífnico) (CAS 82-71-3)*;
+*v.* *2,4,6-trinitroresorcinol (ácido estífnico)(CAS 82-71-3)*;
 
-*w.* *Dietildifenilureia (CAS 85-98-3); dimetildifenilureia (CAS 611-92-7); Metiletildifenil ureia [Centralites]*;
+*w.* *Dietildifenilureia (CAS 85-98-3); dimetildifenilureia (CAS 611-92-7); metiletildifenil ureia [Centralites]*;
 
-*x.* *N,N-difenilureia (difenilureia assimétrica) (CAS 603-54-3)*;
+*x.* *N,N-difenilureia ( difenilureia assimétrica)(CAS 603-54-3)*;
 
-*y.* *Metil-N,N-difenilureia (metil difenilureia assimétrica) (CAS 13114-72-2)*;
+*y.* *Metil-N,N-difenilureia (metil difenilureia assimétrica);(CAS 13114-72-2)*;
 
-*z.* *Etil-N,N-difenilureia (etil difenilureia assimétrica) (CAS 64544-71-4)*;
+*z.* *Etil-N,N-difenilureia (etil difenilureia assimétrica);(CAS 64544-71-4)*;
 
-*aa.* *2-Nitrodifenilamina (2-NDPA) (CAS 119-75-5)*;
+*aa.* *2-nitrodifenilamina (2-NDPA) (CAS 119-75-5)*;
 
-*bb.* *4-Nitrodifenilamina (4-NDPA) (CAS 836-30-6)*;
+*bb.* *4-nitrodifenilamina (4-NDPA) (CAS 836-30-6)*;
 
 *cc.* *2,2-dinitropropanol (CAS 918-52-5)*;
 
-*dd.* *Nitroguanidina (CAS 556-88-7) (ver o ponto 1C011.d da Lista de Produtos e Tecnologias de Dupla Utilização da UE)*.
+*dd.* *Nitroguanidina (CAS 556-88-7) (ver o ponto 1C011.d. da Lista de Produtos e Tecnologias de Dupla Utilização da UE;*
+
+*Nota 7* *O ponto ML8. não se aplica ao perclorato de amónio (ML8.d.2.) e ao NTO (ML8.a.18.), especialmente configurações e formulados para dispositivos de produção de gás para uso civil e que preencham todos os seguintes critérios:*
+
+*a.* *Compostos ou misturados, com agentes ligantes ou plastizantes termoendurecidos não ativos;*
+
+*b.* *Que tenham um máximo de 80% de perclorato de amónio (ML8.d.2.) na sua massa de material ativo;*
+
+*c.* *Que tenham no máximo 4 g de NTO (ML8.a.18.);( e*
+
+*d.* *Que tenham uma massa individual inferior a 250 g.*

@@ -1,4 +1,4 @@
-### ML7 e 22 “Biopolímeros”
+### ML7, 22 «Biopolímeros»
 
 As seguintes macromoléculas biológicas:
 

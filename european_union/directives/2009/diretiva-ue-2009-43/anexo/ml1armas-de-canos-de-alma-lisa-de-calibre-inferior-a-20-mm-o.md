@@ -6,23 +6,23 @@ a. Espingardas, carabinas, revólveres, pistolas, pistolas-metralhadoras e metra
 
 *a.* *Mosquetes, espingardas e carabinas de fabrico anterior a 1938*;
 
-*b.* *Reproduções de mosquetes, espingardas e carabinas cujos originais tenham sido fabricados antes de 1890*;
+*b.* *Réplicas de mosquetes, espingardas e carabinas cujos originais tenham sido fabricados antes de 1890*;
 
-*c.* *Revólveres, pistolas e metralhadoras de fabrico anterior a 1890 e respetivas reproduções*;
+*c.* *Revólveres, pistolas e metralhadoras de fabrico anterior a 1890 e respetivas réplicas*;
 
 b. Armas de canos de alma lisa, como se segue:
 
-1. Armas de alma lisa especialmente concebidas para uso militar;
+1. Armas de canos de alma lisa especialmente concebidas para uso militar;
 
 2. Outras armas de canos de alma lisa, como se segue:
 
 a. De tipo totalmente automático;
 
-b. De tipo semiautomático ou de tipo “pump”;
+b. De tipo semi-automático ou de tipo "pump";
 
 c. Armas que utilizem munições sem caixa de cartucho;
 
-d. Silenciadores, suportes especiais para armas de tiro, carregadores, miras e tapa-chamas destinados às armas referidas nos pontos ML1.a., ML1.b. ou ML1.c.
+d. Silenciadores, suportes especiais para armas de tiro, carregadores, miras e tapa chamas destinados às armas referidas nos pontos ML1.a., ML1.b. ou ML1.c.
 
 *Nota 1* *O ponto ML1 não abrange as armas de cano de alma lisa destinadas à caça ou a fins desportivos. Estas armas não podem ser especialmente concebidas para uso militar nem de tipo totalmente automático*.
 

@@ -4,9 +4,9 @@
 
 *N.B.2:* *Para os sistemas de proteção contra mísseis antiaéreos (AMPS), ver ponto ML4c*.
 
-a. Bombas, torpedos, granadas, potes fumígenos, foguetes, minas, mísseis, cargas de profundidade, cargas, dispositivos e conjuntos de demolição, dispositivos “pirotécnicos”, cartuchos e simuladores (ou seja, equipamento que simule as características de qualquer destes artigos) especialmente concebidos para uso militar;
+a. Bombas, torpedos, granadas, potes fumígenos, foguetes, minas, mísseis, cargas de profundidade, cargas, dispositivos e conjuntos de demolição, dispositivos «pirotécnicos», cartuchos e simuladores (ou seja, equipamento que simule as características de qualquer destes artigos) especialmente concebidos para uso militar;
 
-*Nota* *O ponto ML4.a. inclui*:
+*Nota* *O ponto ML4.a. inclui:*
 
 *a.* *Granadas fumígenas, bombas incendiárias e artifícios explosivos*;
 
@@ -14,10 +14,10 @@ a. Bombas, torpedos, granadas, potes fumígenos, foguetes, minas, mísseis, carg
 
 b. Equipamentos com todas as seguintes características:
 
-1. Especialmente concebidos para uso militar; e
+1. Concebidos especificamente para uso militar; e
 
-2. Concebidos especificamente para ‘atividades’ relacionadas com qualquer um dos seguintes artigos:
+2. Concebidos especificamente para «atividades» relacionadas com qualquer um dos seguintes artigos:
 
 a. Artigos referidos no ponto ML4.a; ou
 
-b. Engenhos explosivos improvisados (IED).
+b. Engenhos explosivos improvisados (IED)

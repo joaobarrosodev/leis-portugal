@@ -1,18 +1,18 @@
-### ML17 “Robô”
+### ML17 «Robô»
 
-Mecanismo de manipulação que pode ser do tipo de trajetória contínua ou do tipo ponto a ponto, que pode utilizar sensores e que apresenta as seguintes características:
+Mecanismo de manipulação que pode ser do tipo da trajetória contínua ou do tipo ponto a ponto, que pode utilizar sensores e que apresenta as seguintes características:
 
 a. Ser multifuncional;
 
 b. Ser capaz de posicionar ou orientar materiais, peças, ferramentas ou dispositivos especiais através de movimentos variáveis no espaço tridimensional;
 
-c. Possuir três ou mais servomecanismos de circuito aberto ou fechado, com possibilidade de inclusão de motores passo a passo; *e*
+c. Possuir três ou mais servomecanismos de circuito aberto ou fechado, com possibilidade de inclusão de motores passo a passo; e
 
-d. Ser dotado de “programação acessível ao utilizador” pelo método de aprendizagem ou por um computador eletrónico que pode ser uma unidade de programação lógica, isto é, sem intervenção mecânica.
+d. Ser dotado de «programação acessível ao utilizador» pelo método da aprendizagem ou por um computador eletrónico que pode ser uma unidade de programação lógica, isto é, sem intervenção mecânica.
 
-*Nota* *A definição anterior não inclui*:
+*Nota* *A definição anterior não inclui:*
 
-*1.* *Mecanismos de manipulação de controlo manual ou por teleoperador apenas*;
+*1.* *Mecanismos de manipulação controláveis apenas manualmente ou por teleoperador*;
 
 *2.* *Mecanismos de manipulação de sequência fixa que constituem dispositivos móveis automatizados cujos movimentos são programados e definidos por meios mecânicos. O programa é limitado mecanicamente por batentes fixos, como pernos ou cames. A sequência dos movimentos e a seleção das trajetórias ou dos ângulos não são variáveis nem modificáveis por meios mecânicos, eletrónicos ou elétricos*;
 
