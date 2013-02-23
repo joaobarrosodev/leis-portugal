@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1991-04-09 | Lei n.º 9/91 |
+| 2013-02-23 | Lei n.º 17/2013 |

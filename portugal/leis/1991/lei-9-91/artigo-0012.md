@@ -2,4 +2,6 @@
 
 1 - O provedor de Justiça é obrigado a guardar sigilo relativamente aos factos de que tome conhecimento no exercício das suas funções, se tal sigilo se impuser em virtude da natureza dos mesmos factos.
 
-2 - O mero dever de sigilo, que não decorra do reconhecimento e protecção da Constituição ou da lei, de quaisquer cidadãos ou entidades cede perante o dever de cooperação com o provedor de Justiça no âmbito da competência deste.
+2 - (Revogado).
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 17/2013 - Diário da República n.º 34/2013, Série I de 2013-02-18](https://diariodarepublica.pt/dr/detalhe/lei/17-2013-258689), em vigor a partir de 2013-02-23

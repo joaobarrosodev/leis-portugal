@@ -1,13 +1,17 @@
 ###### Artigo 29.º — Dever de cooperação
 
-1 - Os órgãos e agentes das entidades públicas, civis e militares, têm o dever de prestar todos os esclarecimentos e informações que lhes sejam solicitados pelo provedor de Justiça.
+1 - Os órgãos e agentes das entidades referidas no n.º 1 do artigo 2.º têm o dever de prestar todos os esclarecimentos e informações que lhes sejam solicitados pelo Provedor de Justiça.
 
-2 - As entidades públicas, civis e militares, prestam ao provedor de Justiça toda a colaboração que por este lhes for solicitada, designadamente informações, efectuando inspecções através dos serviços competentes e facultando documentos e processos para exame, remetendo-os ao provedor, se tal lhes for pedido.
+2 - As entidades referidas no número anterior prestam ao Provedor de Justiça toda a colaboração que por este lhes for solicitada, designadamente informações, efetuando inspeções através dos serviços competentes e facultando documentos e processos para exame, remetendo-os ao Provedor, se tal lhes for pedido.
 
-3 - O disposto no número anterior não prejudica as restrições legais respeitantes ao segredo de justiça nem a invocação de interesse superior do Estado, nos casos devidamente justificados pelos órgãos competentes, em questões respeitantes à segurança, à defesa ou às relações internacionais.
+3 - O disposto nos números anteriores não prejudica as restrições legais respeitantes ao segredo de justiça nem a invocação de interesse superior do Estado, nos casos devidamente justificados pelos órgãos competentes, em questões respeitantes à segurança, à defesa ou às relações internacionais.
 
-4 - O provedor de Justiça pode fixar por escrito prazo não inferior a 15 dias para satisfação de pedido que formule com nota de urgência.
+4 - O Provedor de Justiça pode fixar por escrito prazo não inferior a 10 dias para satisfação de pedido que formule com nota de urgência.
 
-5 - O provedor de Justiça pode determinar a presença na Provedoria de Justiça, ou noutro qualquer local que indicar e que as circunstâncias justifiquem, de qualquer funcionário ou agente de entidade pública, mediante requisição à entidade hierarquicamente competente, ou de qualquer titular de órgão sujeito ao seu controlo, nos termos do artigo 2.º, a fim de lhe ser prestada a cooperação devida.
+5 - O Provedor de Justiça pode determinar a presença na Provedoria de Justiça, ou noutro qualquer local que indicar e que as circunstâncias justifiquem, de qualquer trabalhador ou representante das entidades referidas no n.º 1, mediante requisição à entidade hierarquicamente competente, ou de qualquer titular de órgão sujeito ao seu controlo, a fim de lhe ser prestada a cooperação devida.
 
-6 - O incumprimento não justificado do dever de cooperação previsto nos n.os 1, 2, 4 e 5 do presente artigo, por parte de funcionário ou agente da administração pública central, regional e local, das Forças Armadas, de instituto público, de empresa pública ou de capitais maioritariamente públicos ou concessionária de serviços públicos ou de exploração de bens de domínio público, constitui crime de desobediência, sem prejuízo do procedimento disciplinar que no caso couber.
+6 - O incumprimento não justificado do dever de cooperação previsto nos n.os 1, 2, 4 e 5 do presente artigo, por parte de trabalhador ou representante das entidades referidas no n.º 1, constitui crime de desobediência, sem prejuízo do procedimento disciplinar que no caso couber.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 17/2013 - Diário da República n.º 34/2013, Série I de 2013-02-18](https://diariodarepublica.pt/dr/detalhe/lei/17-2013-258689), em vigor a partir de 2013-02-23
+
+> Alterado pelo/a Artigo único do/a [Lei n.º 30/96 - Diário da República n.º 188/1996, Série I-A de 1996-08-14](https://diariodarepublica.pt/dr/detalhe/lei/30-1996-405763)

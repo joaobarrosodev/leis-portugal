@@ -1,11 +1,13 @@
 ###### Artigo 21.º — Poderes
 
-1 - No exercício das suas funções, o provedor de Justiça tem poderes para:
+1 - No exercício das suas funções, o Provedor de Justiça tem poderes para:
 
-a) Efectuar, com ou sem aviso, visitas de inspecção a todo e qualquer sector da actividade da administração central, regional e local, designadamente serviços públicos e estabelecimentos prisionais civis e militares, ou a quaisquer entidades sujeitas ao seu controlo, ouvindo os respectivos órgãos e agentes e pedindo as informações, bem como a exibição de documentos, que reputar convenientes;
+a) Efetuar, com ou sem aviso, visitas de inspeção a todo e qualquer setor da atividade da administração central, regional e local, designadamente serviços públicos e estabelecimentos prisionais civis e militares, empresas e serviços de interesse geral, qualquer que seja a sua natureza jurídica, ou a quaisquer entidades sujeitas ao seu controlo, ouvindo os respetivos órgãos e agentes e pedindo as informações, bem como a exibição de documentos, que reputar convenientes;
 
 b) Proceder a todas as investigações e inquéritos que considere necessários ou convenientes, podendo adoptar, em matéria de recolha e produção de provas, todos os procedimentos razoáveis, desde que não colidam com os direitos e interesses legítimos dos cidadãos;
 
 c) Procurar, em colaboração com os órgãos e serviços competentes, as soluções mais adequadas à tutela dos interesses legítimos dos cidadãos e ao aperfeiçoamento da acção administrativa.
 
 2 - A actuação e intervenção do provedor de Justiça não é limitada pela utilização de meios graciosos e contenciosos previstos na Constituição e nas leis nem pela pendência desses meios, sem prejuízo do disposto no artigo seguinte.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 17/2013 - Diário da República n.º 34/2013, Série I de 2013-02-18](https://diariodarepublica.pt/dr/detalhe/lei/17-2013-258689), em vigor a partir de 2013-02-23

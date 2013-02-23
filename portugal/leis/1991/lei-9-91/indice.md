@@ -107,3 +107,5 @@
 [Artigo 46.º — Alterações à Lei orgânica](artigo-0046.md)
 
 [Artigo 47.º — Norma revogatória](artigo-0047.md)
+
+[Assinatura](assinatura.md)

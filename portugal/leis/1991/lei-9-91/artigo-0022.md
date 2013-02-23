@@ -2,6 +2,8 @@
 
 1 - O provedor de Justiça não tem competência para anular, revogar ou modificar os actos dos poderes públicos e a sua intervenção não suspende o decurso de quaisquer prazos, designadamente os de recurso hierárquico e contencioso.
 
-2 - Ficam excluídos dos poderes de inspecção e fiscalização do provedor de Justiça os órgãos de soberania, as Assembleias Legislativas Regionais e os Governos próprios das Regiões Autónomas, com excepção da sua actividade administrativa e dos actos praticados na superintendência da Administração.
+2 - Ficam excluídos dos poderes de inspeção e fiscalização do Provedor de Justiça os órgãos de soberania e os órgãos de governo próprio das regiões autónomas, com exceção da sua atividade administrativa e dos atos praticados na superintendência da Administração Pública.
 
 3 - As queixas relativas à actividade judicial que, pela sua natureza, não estejam fora do âmbito da actividade do provedor de Justiça serão tratadas através do Conselho Superior da Magistratura, do Conselho Superior do Ministério Público ou do Conselho Superior dos Tribunais Administrativos e Fiscais, conforme os casos.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 17/2013 - Diário da República n.º 34/2013, Série I de 2013-02-18](https://diariodarepublica.pt/dr/detalhe/lei/17-2013-258689), em vigor a partir de 2013-02-23
