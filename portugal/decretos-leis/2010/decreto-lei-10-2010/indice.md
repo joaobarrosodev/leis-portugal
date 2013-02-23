@@ -116,7 +116,7 @@
 
 ### Capítulo VIII — Disposições transitórias e finais
 
-[Artigo 47.º — Remissão de informação à Comissão Europeia](artigo-0047.md)
+[Artigo 47.º — Comunicação de informação](artigo-0047.md)
 
 [Artigo 48.º — Inventário das instalações de resíduos encerradas](artigo-0048.md)
 
@@ -133,6 +133,8 @@
 [Artigo 54.º — Norma revogatória](artigo-0054.md)
 
 [Artigo 55.º — Entrada em vigor](artigo-0055.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — [a que se refere a alínea x) do artigo 3.º]](anexo-i/anexo.md)
 

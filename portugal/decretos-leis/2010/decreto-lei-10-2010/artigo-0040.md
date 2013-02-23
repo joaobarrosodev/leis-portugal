@@ -12,6 +12,8 @@ b) Evitar a poluição do solo, das águas superficiais e das águas subterrâne
 
 c) Garantir a monitorização dos resíduos de extracção e dos vazios de escavação, nos termos dos n.os 3 a 5 do artigo 13.º, com as necessárias adaptações.
 
-4 - A utilização de resíduos inertes que não sejam resíduos de extracção para encher vazios de escavação só pode ter lugar no âmbito de plano ambiental e de recuperação paisagística aprovado nos termos do Decreto-Lei n.º 270/2001, de 6 de Outubro, e depende da verificação das condições técnicas previstas no regime jurídico da deposição de resíduos em aterro.
+4 - A utilização de resíduos inertes que não sejam resíduos de extração para encher vazios de escavação só pode ter lugar no âmbito de plano ambiental e de recuperação paisagística aprovado nos termos do Decreto-Lei n.º 270/2001, de 6 de outubro, alterado pelos Decretos-Leis n.os 112/2003, de 4 de junho, 317/2003, de 20 de dezembro, e 340/2007, de 10 de dezembro, ou do plano de lavra da exploração de depósitos minerais, e depende da verificação das condições técnicas previstas no regime jurídico da deposição de resíduos em aterro.
 
 5 - A utilização de resíduos não inertes que não sejam resíduos de extracção para encher vazios de escavação depende da verificação do disposto no regime jurídico da deposição de resíduos em aterro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 31/2013 - Diário da República n.º 38/2013, Série I de 2013-02-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-2013-258479), em vigor a partir de 2013-02-23

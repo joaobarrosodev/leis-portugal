@@ -28,8 +28,10 @@ e) Garantir que sejam asseguradas as condições de segurança contra incêndio 
 
 4 - A eliminação de resíduos de extracção, sólidos, líquidos ou lamas, em qualquer massa de água receptora que não tenha sido construída exclusivamente para efeitos de eliminação de resíduos de extracção, depende do cumprimento do disposto na Lei n.º 58/2005, de 29 de Dezembro, e do regime de utilização dos recursos hídricos, aprovado pelo Decreto-Lei n.º 226-A/2007, de 31 de Maio.
 
-5 - A colocação de resíduos nos vazios de escavação, resultantes de extracção à superfície ou subterrânea que venham a ser inundados depois do encerramento, depende da adopção das medidas necessárias para evitar ou minimizar a deterioração do estado da água e a poluição do solo, nos termos do disposto nos n.os 2 e 3, com as devidas adaptações.
+5 - A colocação de resíduos nos vazios de escavação, resultantes de extração à superfície ou subterrânea que venham a ser inundados depois do encerramento, depende da adoção das medidas necessárias para evitar ou minimizar a deterioração do estado da água e a poluição do solo, nos termos do disposto nos n.os 2 e 3, com as devidas adaptações, devendo o operador fornecer à entidade licenciadora as informações necessárias para assegurar o cumprimento do disposto na Lei n.º 58/2005, de 29 de dezembro, alterada pelos Decretos-Leis n.os 245/2009, de 22 de setembro, 60/2012, de 14 de março, e 130/2012, de 22 de junho.
 
 6 - A utilização de uma bacia a que esteja associada a presença de cianetos depende da demonstração de que a concentração de cianetos dissociáveis por ácidos fracos na bacia é reduzida ao mínimo possível, com recurso às melhores técnicas disponíveis, e de que a concentração de cianetos dissociáveis por ácidos fracos, no ponto de descarga dos rejeitados da unidade de processamento na bacia, em caso algum excede 10 ppm.
 
 7 - Para efeitos do disposto no número anterior, o operador deve demonstrar, sempre que a entidade licenciadora o solicite, por meio de uma avaliação de riscos, que, tendo em conta as condições específicas do local, não é necessário reduzir mais os limites de concentração.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 31/2013 - Diário da República n.º 38/2013, Série I de 2013-02-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-2013-258479), em vigor a partir de 2013-02-23

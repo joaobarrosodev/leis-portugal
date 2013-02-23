@@ -74,19 +74,19 @@ Dimensão e geometria do depósito;
 
 Desgaste natural e alteração supergénica do ponto de vista químico e mineralógico.
 
-3 - Os resíduos e respectivo tratamento previsto:
+3 - Os resíduos e respetivo tratamento previsto:
 
-Descrição da natureza de todos os resíduos que ocorrem em cada operação de prospecção, extracção e tratamento, incluindo terreno de cobertura, material estéril e rejeitados, facultando informações sobre os seguintes elementos:
+Descrição da natureza de todos os resíduos que ocorrem em cada operação de prospecção, extração e tratamento, incluindo terreno de cobertura, material estéril e rejeitados, facultando informações sobre os seguintes elementos:
 
-Origem dos resíduos no sítio de extracção e do processo que gera esses resíduos, como a prospecção, a extracção e o tratamento;
+Origem dos resíduos no sítio de extração e do processo que gera esses resíduos, como a prospecção, a extração e o tratamento;
 
 Quantidade dos resíduos;
 
 Descrição do sistema de transporte dos resíduos;
 
-Descrição das substâncias químicas a utilizar durante o tratamento;
+Descrição das substâncias químicas a utilizar durante o tratamento do recurso mineral e respetiva estabilidade;
 
-Classificação dos resíduos de acordo com a Portaria n.º 209/2004, de 3 de Março, incluindo propriedades perigosas;
+Classificação dos resíduos de acordo com a Portaria n.º 209/2004, de 3 de março, incluindo propriedades perigosas;
 
 Tipo de instalação de resíduos em causa, forma final de exposição dos resíduos e método de depósito dos resíduos na instalação.
 
@@ -105,3 +105,5 @@ Previsão da composição química dos lixiviados ao longo do tempo para cada ti
 Avaliação da lixiviação de metais, oxianiões e sais ao longo do tempo por ensaio de lixiviação dependente do pH e ou de ensaio de percolação e ou de libertação dependente do tempo e ou de outro ensaio adequado;
 
 Em resíduos contendo sulfuretos serão efectuados ensaios estáticos ou cinéticos a fim de determinar o potencial de geração de água ácida e o potencial de lixiviação dos metais ao longo do tempo.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 31/2013 - Diário da República n.º 38/2013, Série I de 2013-02-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-2013-258479), em vigor a partir de 2013-02-23

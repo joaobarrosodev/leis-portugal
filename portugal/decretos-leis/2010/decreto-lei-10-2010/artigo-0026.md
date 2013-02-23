@@ -6,7 +6,7 @@
 
 a) Identificação do pedido, do operador e da localização da instalação;
 
-b) Indicação dos elementos constantes no pedido de licença;
+b) Indicação dos elementos constantes no pedido de licença, bem como da natureza das decisões possíveis;
 
 c) Locais e data a partir da qual a informação relevante é disponibilizada, bem como os meios de disponibilização;
 
@@ -18,14 +18,16 @@ f) Se aplicável, o parecer da Agência Portuguesa do Ambiente que ateste a comp
 
 g) Se aplicável, o relatório de segurança aprovado ou a informação relativa à pendência do pedido de aprovação do relatório de segurança se o operador tiver optado pelo decurso dos procedimentos em simultâneo;
 
-l) Se aplicável, a sujeição do pedido a um procedimento de avaliação de impacto ambiental transfronteiriço ou a consulta entre Estados membros da União Europeia;
+h) Se aplicável, a sujeição do pedido a um procedimento de avaliação de impacto ambiental transfronteiriço ou a consulta entre Estados membros da União Europeia;
 
-m) Se aplicável, indicação de que a licença de exploração da instalação depende da emissão da licença ambiental.
+i) Se aplicável, a indicação de que a licença de exploração da instalação depende da emissão da licença ambiental.
 
-2 - Os elementos referidos no número anterior, bem como o período e condições de consulta pública, devem ser publicitados por meios electrónicos e ainda afixados na sede do município da área de localização da instalação de resíduos.
+3 - Os elementos referidos no número anterior, bem como o período e condições de consulta pública, devem ser publicitados por meios electrónicos e ainda afixados na sede do município da área de localização da instalação de resíduos.
 
-3 - O período de consulta é de 15 dias, durante os quais o público interessado pode apresentar junto da entidade licenciadora observações e sugestões.
+4 - O período de consulta é de 15 dias, durante os quais o público interessado pode apresentar junto da entidade licenciadora observações e sugestões.
 
-4 - Quando estejam em causa instalações de resíduos sujeitas ao procedimento de avaliação de impacto ambiental em que o operador tenha optado pelo decurso dos procedimentos em simultâneo ou no caso das instalações de resíduos sujeitas ao procedimento de licença ambiental em que as consultas públicas decorram em simultâneo, aplicam-se os prazos mais dilatados previstos na legislação aplicável.
+5 - Quando estejam em causa instalações de resíduos sujeitas ao procedimento de avaliação de impacto ambiental em que o operador tenha optado pelo decurso dos procedimentos em simultâneo ou no caso das instalações de resíduos sujeitas ao procedimento de licença ambiental em que as consultas públicas decorram em simultâneo, aplicam-se os prazos mais dilatados previstos na legislação aplicável.
 
-5 - Os resultados da participação do público devem ser tidos em consideração pela entidade licenciadora na decisão do pedido de licenciamento.
+6 - Os resultados da participação do público devem ser tidos em consideração pela entidade licenciadora na decisão do pedido de licenciamento.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 31/2013 - Diário da República n.º 38/2013, Série I de 2013-02-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-2013-258479), em vigor a partir de 2013-02-23

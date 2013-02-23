@@ -7,3 +7,7 @@
 3 - A decisão de aprovação do plano de lavra ou do plano de pedreira substitui a decisão de aprovação do projecto da instalação de resíduos, sem prejuízo da observância do disposto no capítulo iv do presente decreto-lei.
 
 4 - Quando o plano de lavra ou o plano de pedreira não preveja a construção, exploração ou encerramento da instalação de resíduos, esta é objecto de licenciamento nos termos do capítulo iv do presente decreto-lei.
+
+5 - A decisão de aprovação do plano de lavra só pode ser proferida após o deferimento pela Agência Portuguesa de Ambiente, I.P., do pedido de licença ambiental, se aplicável, nos termos da legislação em vigor.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 31/2013 - Diário da República n.º 38/2013, Série I de 2013-02-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-2013-258479), em vigor a partir de 2013-02-23

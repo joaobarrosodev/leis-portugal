@@ -32,7 +32,7 @@ d) Indicação de pessoa competente;
 
 e) Plano de gestão de resíduos previsto no artigo 10.º;
 
-f) Documento ou comprovativo da existência da política de prevenção de acidentes graves nos termos do n.º 2 do artigo 15.º, se aplicável;
+f) Documento ou comprovativo da existência da política de prevenção de acidentes graves e da implementação de um sistema de gestão de segurança destinado a aplicá-la, nos termos do n.º 2 do artigo 15.º, se aplicável;
 
 g) Documento ou comprovativo da existência do plano de emergência interno nos termos do artigo 16.º, se aplicável;
 
@@ -58,6 +58,10 @@ b) A declaração de compatibilidade de localização, emitido pela Agência Por
 
 c) A decisão de aprovação do relatório de segurança é substituída pelo relatório de segurança acompanhado do pedido de aprovação do mesmo, previsto no artigo 10.º do Decreto-Lei n.º 254/2007, de 12 de Julho, que aprova o regime jurídico de prevenção de acidentes graves que envolvam substâncias perigosas, sempre que o operador opte por dar início ao procedimento de licenciamento da instalação de resíduos em simultâneo com o procedimento a que se refere o presente número.
 
+d) O Parecer relativo à conformidade do projeto de execução com a DIA é substituído pelo Relatório da Conformidade Ambiental do Projeto de Execução com a DIA (RECAPE), quando o procedimento de AIA tiver decorrido em fase de estudo prévio, nos termos do regime jurídico de avaliação de impacte ambiental aprovado pelo Decreto-Lei n.º 69/2000, de 3 de maio, alterado pelos Decretos-Leis n.os 74/2001, de 6 de fevereiro, e 69/2003, de 10 de abril, pela Lei n.º 12/2004, de 20 de março, e pelos Decretos-Leis n.os 197/2005, de 8 de novembro, e 60/2012, de 14 de março, sempre que o operador opte por dar início ao procedimento de licenciamento da instalação de resíduos em simultâneo com o procedimento de verificação da conformidade do projeto de execução com a DIA.
+
 3 - Facultativamente, o pedido de licenciamento da instalação de resíduos pode ser instruído com relatório de avaliação do projecto da instalação de resíduos, a emitir por entidade acreditada para o efeito no âmbito do Sistema Português de Qualidade.
 
 4 - O pedido de licença é acompanhado de declaração que ateste a autenticidade das informações prestadas, elaborada e assinada pelo operador, ou por seu legal representante quando se trate de pessoa colectiva.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 31/2013 - Diário da República n.º 38/2013, Série I de 2013-02-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-2013-258479), em vigor a partir de 2013-02-23
