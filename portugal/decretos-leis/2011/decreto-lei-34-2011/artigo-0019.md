@@ -1,6 +1,6 @@
 ###### Artigo 19.º — Contagem e disponibilização de dados
 
-1 - O sistema de contagem de electricidade e os equipamentos que asseguram a protecção da interligação devem ser colocados em local de acesso livre ao comercializador e ao operador da rede de distribuição, bem como às entidades competentes para efeitos do presente decreto-lei, salvo situações especiais autorizadas pela DGEG.
+1 - O sistema de contagem de eletricidade e os equipamentos que asseguram a proteção da interligação devem ser colocados em local de acesso livre ao comercializador de último recurso e ao operador da rede de distribuição, bem como às entidades competentes para efeitos do presente decreto-lei, salvo situações especiais autorizadas pela DGEG.
 
 2 - A contagem da electricidade produzida é feita por telecontagem, mediante contador bidireccional, ou contador que assegure a contagem líquida dos dois sentidos, autónomo do contador da instalação de consumo.
 
@@ -12,4 +12,8 @@
 
 6 - O fornecimento de energia reactiva pelo produtor de electricidade a partir de unidade de miniprodução obedece às regras previstas no Regulamento da Rede de Distribuição.
 
-7 - Os comercializadores de electricidade e os operadores de rede de distribuição devem disponibilizar à ERSE as informações necessárias para aferir sobre a correcta intervenção dos diferentes intervenientes.
+7 - O comercializador de último recurso e os operadores de rede de distribuição devem disponibilizar à Entidade Reguladora dos Serviços Energéticos as informações necessárias à correta faturação dos diferentes intervenientes, nos termos do Regulamento das Relações Comerciais.
+
+8 - As matérias da medição, leitura e disponibilização de dados, nomeadamente nos casos de exercício da opção prevista no n.º 5 do artigo 10.º, assim como as demais matérias reguladas neste artigo, podem ser objeto de regulamentação por portaria do membro do Governo responsável pela área da energia, na medida em que tal seja necessário à correta aplicação do presente decreto-lei.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 25/2013 - Diário da República n.º 35/2013, Série I de 2013-02-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/25-2013-258540), em vigor a partir de 2013-02-24
