@@ -4,7 +4,7 @@ Para efeitos do presente decreto-lei, são utilizadas as seguintes siglas e defi
 
 a) «Comercializador» a entidade titular da licença de comercialização de electricidade;
 
-b) «Comercializador de último recurso» a entidade titular de licença de comercialização de electricidade sujeita a obrigações de serviço universal;
+b) «Comercializador de último recurso» o comercializador de último recurso referido no n.º 1 do artigo 73.º do Decreto-Lei n.º 29/2006, de 15 de fevereiro, ou, na área das concessões de distribuição de eletricidade em Baixa Tensão, o comercializador de último recurso exclusivamente em Baixa Tensão referido no n.º 4 do artigo 73.º do Decreto-Lei n.º 29/2006 de 15, de fevereiro, salvo menção específica em contrário;
 
 c) «DGEG» a Direcção-Geral de Energia e Geologia;
 
@@ -25,5 +25,7 @@ j) «RESP» a Rede Eléctrica de Serviço Público;
 l) «SRM» o Sistema de Registo de Microprodução, que constitui uma plataforma electrónica de interacção entre a Administração Pública e os produtores, acessível através do Portal Renováveis na Hora;
 
 m) (Revogada.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 25/2013 - Diário da República n.º 35/2013, Série I de 2013-02-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/25-2013-258540), em vigor a partir de 2013-02-24
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 118-A/2010 - Diário da República n.º 207/2010, 1º Suplemento, Série I de 2010-10-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-a-2010-646164), em vigor a partir de 2010-12-09

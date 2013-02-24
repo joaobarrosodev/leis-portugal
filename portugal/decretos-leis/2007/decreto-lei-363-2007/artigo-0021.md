@@ -1,7 +1,11 @@
 ###### Artigo 21.º — Reconhecimento de investimentos e custos
 
-1 - O comercializador, que celebre um contrato de compra e venda de electricidade nos termos do artigo 19.º, pode vender a electricidade adquirida ao comercializador de último recurso nas mesmas condições, nos termos a definir no Regulamento de Relações Comerciais.
+1 - [Revogado].
 
-2 - O reconhecimento dos custos de aquisição de energia pelo comercializador de último recurso de acordo com os regimes previstos no artigo 9.º é realizado de acordo com o estabelecido no artigo 55.º do Decreto-Lei n.º 172/2006, de 23 de Agosto, na redacção que lhe foi dada pelo Decreto-Lei n.º 264/2007, de 24 de Julho.
+2 - O reconhecimento dos custos de aquisição de energia pelo comercializador de último recurso referido no n.º 1 do artigo 73.º do Decreto-Lei n.º 29/2006, de 15 de fevereiro, no âmbito dos regimes remuneratórios previstos no artigo 9.º, é realizado de acordo com o estabelecido no artigo 55.º do Decreto-Lei n.º 172/2006, de 23 de agosto.
 
-3 - O reconhecimento para efeitos tarifários dos investimentos e custos incorridos pelo comercializador de último recurso com a implementação ou alteração dos sistemas informáticos de facturação e outros, necessários para a execução do presente decreto-lei é realizado nos termos previstos no artigo 62.º do Decreto-Lei n.º 29/2006, de 15 de Fevereiro.
+3 - O reconhecimento para efeitos tarifários dos investimentos e custos incorridos pelo comercializador de último recurso referido no número anterior com a implementação ou alteração dos sistemas informáticos de faturação e outros, necessários para a execução do presente decreto-lei, é realizado nos termos previstos no artigo 62.º do Decreto-Lei n.º 29/2006, de 15 de fevereiro.
+
+4 - O relacionamento comercial entre os comercializadores de último recurso referidos na alínea b) do artigo 2.º, no âmbito da aplicação do presente decreto-lei, deve observar o disposto no Regulamento de Relações Comerciais.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 25/2013 - Diário da República n.º 35/2013, Série I de 2013-02-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/25-2013-258540), em vigor a partir de 2013-02-24

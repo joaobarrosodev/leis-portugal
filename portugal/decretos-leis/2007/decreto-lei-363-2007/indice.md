@@ -48,9 +48,9 @@
 
 [Artigo 17.º — Contagem e disponibilização de dados](artigo-0017.md)
 
-[Artigo 18.º — Controlo de certificação de equipamentos](artigo-0018.md)
-
 [Artigo 19.º — Contrato de compra e venda de electricidade e ligação à rede](artigo-0019.md)
+
+[Artigo 18.º — Controlo de certificação de equipamentos](artigo-0018.md)
 
 [Artigo 20.º — Averbamento de alterações ao registo](artigo-0020.md)
 
