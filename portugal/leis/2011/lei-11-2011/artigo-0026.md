@@ -34,8 +34,10 @@ a) O incumprimento dos deveres a que se refere o artigo 19.º, puníveis com coi
 
 b) A não anotação ou a classificação incorrecta, na ficha de inspecção, de deficiências do tipo 2 ou 3, conforme previsto nas normas regulamentares sobre classificação de deficiências de veículos, punível com coima de (euro) 600 a (euro) 2000.
 
-6 - Constitui contra-ordenação imputável ao apresentante do veículo a inspecção, punível com coima de (euro) 250 a (euro) 500, a recusa de repetição de inspecção a que se refere o n.º 3 do artigo 24.º
+6 - Constitui contraordenação imputável ao proprietário do veículo, punível com coima de (euro) 250 a (euro) 500, a recusa de repetição de inspeção a que se refere o n.º 3 do artigo 24.º.
 
 7 - A aplicação das contra-ordenações previstas no presente artigo não prejudica a responsabilidade civil e criminal a que houver lugar.
 
 8 - A tentativa e a negligência são sempre puníveis, sendo os limites máximos e mínimos das coimas reduzidos a metade.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 26/2013 - Diário da República n.º 35/2013, Série I de 2013-02-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2013-258531), em vigor a partir de 2013-02-24

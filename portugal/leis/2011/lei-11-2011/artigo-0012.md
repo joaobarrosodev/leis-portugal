@@ -8,7 +8,7 @@ b) O acordo entre as partes;
 
 c) A resolução.
 
-2 - Sem prejuízo de outras causas previstas na lei, o IMTT, I. P., pode resolver o contrato, nos seguintes casos:
+2 - Sem prejuízo de outras causas previstas na lei, o IMT, I. P., pode resolver o contrato, nos seguintes casos:
 
 a) Quando haja lugar a incumprimento, nos termos do artigo 333.º do Código dos Contratos Públicos;
 
@@ -35,3 +35,5 @@ l) Por motivo de interesse público, devidamente fundamentado, caso em que a ent
 3 - A resolução do contrato nos termos do número anterior é precedida da audição da entidade gestora e, quando aplicável, pela concessão de um prazo, de 30 dias, para que cesse o incumprimento e sejam restabelecidas as condições para o exercício da actividade.
 
 4 - Sem prejuízo de outras causas previstas na lei, a entidade gestora pode resolver o contrato nos casos e nos termos previstos no artigo 332.º do Código dos Contratos Públicos.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 26/2013 - Diário da República n.º 35/2013, Série I de 2013-02-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2013-258531), em vigor a partir de 2013-02-24

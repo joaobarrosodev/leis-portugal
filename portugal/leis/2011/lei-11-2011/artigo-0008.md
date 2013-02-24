@@ -10,7 +10,7 @@ c) Manter as infra-estruturas, equipamentos e sistemas de informação em bom es
 
 d) Cumprir todas as disposições legais, contratuais, regulamentares e técnicas relativas ao exercício da actividade e à inspecção de veículos;
 
-e) Facultar ao IMTT, I. P., e às entidades fiscalizadoras e de investigação a entrada nas suas instalações e o acesso aos seus sistemas informáticos, sem quaisquer restrições no tocante às actividades de inspecção de veículos, bem como fornecer-lhes as informações e os apoios que por aquelas entidades lhe sejam solicitados;
+e) Facultar ao IMT, I. P., e às entidades fiscalizadoras e de investigação a entrada nas suas instalações e o acesso aos seus sistemas informáticos, sem quaisquer restrições no tocante às actividades de inspecção de veículos, bem como fornecer-lhes as informações e os apoios que por aquelas entidades lhe sejam solicitados;
 
 f) Manter o quadro de pessoal e assegurar a sua formação contínua e o aperfeiçoamento técnico;
 
@@ -29,3 +29,5 @@ d) Assegurar a manutenção, a calibração, o controlo metrológico e o normal 
 e) Assegurar que não sejam realizadas inspecções em número superior aos limites legais estabelecidos por inspector.
 
 3 - Para os efeitos do disposto no presente artigo, entende-se por «acreditação» a actividade efectuada pelo organismo nacional de acreditação na acepção dada pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0765" title="Link para Regulamento da Comunidade Europeia">765/2008</a>, do Parlamento Europeu e do Conselho, de 9 de Julho.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 26/2013 - Diário da República n.º 35/2013, Série I de 2013-02-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2013-258531), em vigor a partir de 2013-02-24

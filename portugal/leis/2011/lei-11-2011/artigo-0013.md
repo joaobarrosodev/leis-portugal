@@ -8,4 +8,6 @@ b) Categoria B - centros de inspecção onde se realizam todos os tipos de inspe
 
 2 - Nos centros de inspecção podem ser realizadas inspecções facultativas, por iniciativa dos proprietários, para verificação das características ou das condições de segurança de veículos.
 
-3 - Nos centros de inspecção não podem ser realizadas outras actividades, salvo as previstas no contrato ou expressamente autorizadas pelo IMTT, I. P.
+3 - Nos centros de inspecção não podem ser realizadas outras actividades, salvo as previstas no contrato ou expressamente autorizadas pelo IMT, I. P.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 26/2013 - Diário da República n.º 35/2013, Série I de 2013-02-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2013-258531), em vigor a partir de 2013-02-24
