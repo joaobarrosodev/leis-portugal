@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-01-01 | leis-portugal (ato por identificar) |
 | 2012-04-18 | REGULAMENTO (UE) N. o 277/2012 |
 | 2012-09-06 | REGULAMENTO (UE) N. o 744/2012 |
+| 2013-02-26 | REGULAMENTO (UE) N. o 107/2013 |
