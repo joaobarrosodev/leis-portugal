@@ -12,8 +12,10 @@
 
 [Artigo 5.º — Funcionalidades obrigatórias](artigo-0005.md)
 
-[Artigo 6.º — Articulação com as plataformas electrónicas utilizadas pelas entidades adjudicantes](artigo-0006.md)
+[Artigo 6.º — Interligação e interoperabilidade](artigo-0006.md)
 
 [Artigo 7.º — Acesso à informação](artigo-0007.md)
 
 [Artigo 8.º — Entrada em vigor](artigo-0008.md)
+
+[Assinatura](assinatura.md)
