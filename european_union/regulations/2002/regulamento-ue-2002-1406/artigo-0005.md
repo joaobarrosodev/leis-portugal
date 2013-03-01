@@ -4,6 +4,6 @@
 
 2. Em cada Estado-Membro, a Agência goza da capacidade jurídica mais vasta concedida às pessoas colectivas no direito nacional. Pode nomeadamente adquirir ou alienar bens móveis e imóveis e estar em juízo.
 
-3. A pedido da Comissão, o Conselho de Administração pode decidir, após acordo dos Estados-Membros em causa, criar os centros regionais necessários para a execução das tarefas ligadas à vigilância da navegação e do tráfego marítimo, especialmente a fim de assegurar condições óptimas de tráfego nas zonas sensíveis, conforme previsto na Directiva 2002/59/CE.
+3. A pedido da Comissão, o Conselho de Administração pode decidir criar, com o acordo e em cooperação com os Estados-Membros interessados, e tendo devidamente em conta a incidência orçamental, incluindo a contribuição que os Estados-Membros em causa possam dar, os centros regionais necessários para executar da maneira mais eficiente e eficaz possível algumas das funções da Agência. Ao tomar tal decisão, o Conselho de Administração define o âmbito preciso das atividades do centro regional, evitando ao mesmo tempo custos financeiros desnecessários e reforçando a cooperação com as redes regionais e nacionais existentes.
 
 4. A Agência é representada pelo seu director executivo.
