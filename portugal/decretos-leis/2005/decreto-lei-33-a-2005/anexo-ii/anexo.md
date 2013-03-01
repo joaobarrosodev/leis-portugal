@@ -2,7 +2,7 @@
 
 1 - As instalações licenciadas ao abrigo dos Decretos-Leis n.os 189/88, de 27 de Maio, e 312/2001, de 10 de Dezembro, adiante designadas por centrais renováveis, serão remuneradas pelo fornecimento da electricidade entregue à rede através da fórmula seguinte:
 
-VRD(índice m) = KMHO(índice m) x [PF (VRD)(índice m) + PV (VRD)(índice m) + PA (VRD)(índice m) x Z] x [IPC(índice m - 1)/IPC(índice ref)] x [1/(1 - LEV)]
+VRD(índice m) = [KMHO(índice m) x [PF (VRD)(índice m) + PV (VRD)(índice m)] + PA (VRD)(índice m) x Z] x [IPC(índice m - 1)/IPC(índice ref)] x [1/(1 - LEV)]
 
 2 - Na fórmula do número anterior:
 
