@@ -1,3 +1,5 @@
 ###### Artigo 1.º — Siglas e definições
 
-Excepto quando outro significado lhes seja expressamente atribuído, as siglas e definições utilizadas no presente diploma são as constantes do artigo 3.º do Decreto-Lei n.º 312/2001, de 10 de Dezembro.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 215-B/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), publicado em 2012-10-08, com efeitos a partir de 2012-11-07.
