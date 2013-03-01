@@ -1,4 +1,4 @@
-### Lista das directivas e regulamentos referidos na alínea a) do artigo 3.º ([^10^](http://publications.europa.eu/resource/cellar/3bf4c288-7f5f-4679-a31f-d533cde57be5.0018.03/DOC_1#E0010))
+### Lista das directivas e regulamentos referidos na alínea a) do artigo 3.º ([^10^](http://publications.europa.eu/resource/cellar/d697e477-b8e0-4429-a8ae-a97d41a50a86.0018.03/DOC_1#E0010))
 
 1. Directiva 2006/114/CE do Parlamento Europeu e do Conselho, de 12 de Dezembro de 2006, relativa à publicidade enganosa e comparativa (JO L 376 de 27.12.2006, p. 21): artigos 1.º, 2.º, alínea c), 4.º, 5.º, 6.º, 7.º, 8.º.
 
@@ -32,6 +32,8 @@
 
 17. Directiva 2002/58/CE do Parlamento Europeu e do Conselho, de 12 de Julho de 2002, relativa ao tratamento de dados pessoais e à protecção da privacidade no sector das comunicações electrónicas (Directiva «Privacidade e Comunicações Electrónicas»): artigo 13.º (JO L 201 de 31.7.2002, p. 37).
 
-18. Regulamento (UE) n.º 1177/2010 do Parlamento Europeu e do Conselho, de 24 de Novembro de 2010, respeitante aos direitos dos passageiros do transporte marítimo e por vias navegáveis interiores ([^11^](http://publications.europa.eu/resource/cellar/3bf4c288-7f5f-4679-a31f-d533cde57be5.0018.03/DOC_1#E0011)).
+18. Regulamento (UE) n.º 1177/2010 do Parlamento Europeu e do Conselho, de 24 de Novembro de 2010, respeitante aos direitos dos passageiros do transporte marítimo e por vias navegáveis interiores ([^11^](http://publications.europa.eu/resource/cellar/d697e477-b8e0-4429-a8ae-a97d41a50a86.0018.03/DOC_1#E0011)).
+
+19. Regulamento (UE) n.º 181/2011 do Parlamento Europeu e do Conselho, de 16 de Fevereiro de 2011, respeitante aos direitos dos passageiros no transporte de autocarro ([^12^](http://publications.europa.eu/resource/cellar/d697e477-b8e0-4429-a8ae-a97d41a50a86.0018.03/DOC_1#E0012)).
 
 ---
