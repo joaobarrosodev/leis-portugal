@@ -1,0 +1,3 @@
+###### Artigo 15.º — Situações em que os deveres dos fabricantes se aplicam aos importadores e aos distribuidores
+
+Para efeitos do presente regulamento, um importador ou distribuidor deve ser considerado um fabricante e está sujeito às mesmas obrigações que este nos termos dos artigos 8.º a 10.º, sempre que disponibilize no mercado, matricule, ou seja responsável pela entrada em circulação de um veículo, sistema, componente ou uma unidade técnica sob o seu nome comercial ou marca, ou sempre que modifique um veículo, sistema, componente ou unidade técnica, de tal modo que a conformidade com os requisitos aplicáveis possa ser afetada.
