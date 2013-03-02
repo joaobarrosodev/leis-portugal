@@ -1,0 +1,5 @@
+###### Artigo 68.º — Alterações às designações
+
+1. Sempre que a entidade homologadora com poderes de designação determinar ou for informada de que um serviço técnico por ela designado deixou de cumprir os requisitos previstos no presente regulamento, ou de que não cumpre os seus deveres, a referida entidade deve restringir, suspender ou retirar a designação, consoante o caso, em função da gravidade do incumprimento em causa. O Estado-Membro que notificou este serviço técnico deve informar imediatamente a Comissão em conformidade. A Comissão deve alterar a informação publicada a que se refere o artigo 67.º, n.º 6, em conformidade.
+
+2. Em caso de restrição, suspensão ou revogação da designação, ou quando o serviço técnico tenha cessado a atividade, a entidade homologadora com poderes de designação deve tomar as medidas necessárias para que os processos desse serviço técnico sejam tratados por outro serviço técnico, ou mantidos à disposição da entidade homologadora com poderes de designação e das autoridades de fiscalização do mercado competentes, se estas o solicitarem.

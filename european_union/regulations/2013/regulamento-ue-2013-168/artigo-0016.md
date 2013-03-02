@@ -1,0 +1,3 @@
+###### Artigo 16.º — Casos em que as obrigações dos fabricantes se aplicam aos importadores e distribuidores
+
+Para efeitos do presente regulamento, um importador ou distribuidor deve ser considerado um fabricante e é abrangido pelo disposto nos artigos 9.º a 11.º sempre que o importador ou distribuidor disponibilize no mercado, matricule, ou seja responsável pela entrada em circulação de um veículo, sistema, componente ou uma unidade técnica sob o seu nome comercial ou marca, ou se modificar um veículo, sistema, componente ou uma unidade técnica de tal modo que a conformidade com os requisitos aplicáveis possa ser afetada.

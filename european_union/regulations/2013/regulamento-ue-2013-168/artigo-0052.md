@@ -1,0 +1,13 @@
+###### Artigo 52.º — Recolha de veículos, sistemas, componentes ou unidades técnicas
+
+1. Um fabricante que obteve uma homologação UE para um veículo completo e que, por força do disposto no Regulamento (CE) n.º 765/2008, seja obrigado a retirar do mercado os veículos já colocados no mercado, matriculados ou por cuja entrada em circulação é responsável, pelo facto de um sistema, componente ou unidade técnica instalado no veículo em causa apresentar um risco sério para a segurança, a saúde pública ou a proteção do ambiente, independentemente de terem ou não sido homologados em conformidade com o presente regulamento, deve informar de imediato a entidade homologadora que concedeu a homologação do veículo.
+
+2. Um fabricante que tenha obtido uma homologação UE para sistemas, componentes ou unidades técnicas e que, por força do disposto no Regulamento (CE) n.º 765/2008, seja obrigado a retirar do mercado esses sistemas, componentes ou essas unidades técnicas já colocados no mercado, matriculados ou por cuja entrada em circulação é responsável, pelo facto de apresentarem um risco sério para a segurança, a segurança no trabalho, a saúde pública ou a proteção do ambiente, independentemente de terem ou não sido homologados em conformidade com o presente regulamento, deve informar de imediato a entidade homologadora que concedeu a homologação do veículo.
+
+3. O fabricante deve propor à entidade homologadora um conjunto de medidas apropriadas para neutralizar os riscos graves referidos nos n.^os^ 1 e 2. A entidade homologadora deve comunicar de imediato as medidas propostas às entidades homologadoras dos restantes Estados-Membros.
+
+As entidades homologadoras asseguram que as soluções são efetivamente aplicadas nos respetivos Estados-Membros.
+
+4. Se as soluções forem consideradas insuficientes ou se não tiverem sido aplicadas num prazo suficientemente breve pela entidade homologadora em causa, essa entidade homologadora deve informar de imediato a entidade homologadora que concedeu a homologação UE.
+
+A entidade homologadora que concedeu a homologação UE do veículo deve seguidamente informar o fabricante. Se o fabricante não propuser e não aplicar medidas corretivas eficazes, a entidade homologadora que concedeu a homologação UE deve tomar todas as medidas de proteção necessárias, nomeadamente a revogação da homologação UE. Em caso de revogação da homologação UE, a entidade homologadora deve, no prazo de um mês a partir da referida revogação, notificar desse facto o fabricante, as entidades homologadoras dos restantes Estados-Membros e a Comissão, por carta registada ou meio eletrónico equivalente.

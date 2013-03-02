@@ -1,0 +1,15 @@
+###### Artigo 12.º — Obrigações dos importadores
+
+1. Os importadores só devem colocar no mercado veículos, sistemas, componentes ou unidades técnicas conformes que obtiveram a homologação UE ou que preencham os requisitos para a homologação nacional, ou peças ou equipamento inteiramente sujeitos às exigências do Regulamento (CE) n.º 765/2008;
+
+2. Antes da colocação no mercado de um veículo, sistema, componente ou unidade técnica homologados, os importadores devem assegurar-se de que existe um dossiê de homologação conforme ao artigo 29.º, n.º 10, e que o veículo, sistema, componente ou unidade técnica apresenta a marcação de homologação exigida e é conforme ao disposto no artigo 9.º, n.º 8. No caso de um veículo, o importador deve verificar se o veículo em causa vem acompanhado do necessário certificado de conformidade.
+
+3. Caso os importadores considerem ou tenham motivos para crer que o veículo, sistema, componente, unidade técnica, peça ou equipamento não está conforme aos requisitos do presente regulamento e, especialmente, que não corresponde ao modelo/tipo homologado, não devem colocar no mercado, permitir a entrada em circulação ou matricular o veículo, sistema, componente ou a unidade técnica em causa até que seja garantida a sua conformidade. Além disso, devem informar o fabricante e as autoridades de fiscalização do mercado, sempre que considerem ou tenham motivos para crer que o veículo, sistema, componente, unidade técnica, peça ou equipamento em questão pode representar um risco grave. No caso dos veículos, sistemas, componentes e unidades técnicas que já tenham sido homologados, os importadores devem igualmente comunicar o facto à entidade homologadora que concedeu a homologação.
+
+4. Os importadores devem indicar o seu nome, nome comercial registado ou marca registada e o endereço de contacto no veículo, sistema, componente, unidade técnica, peça ou equipamento, ou, se tal não for possível, na respetiva embalagem ou num documento que acompanhe o sistema, componente, unidade técnica, peça ou equipamento.
+
+5. Os importadores devem assegurar que o veículo, sistema, componente ou unidade técnica seja acompanhado(a) das instruções e informações na língua ou nas línguas oficiais dos Estados-Membros em questão, conforme requerido pelo artigo 55.º.
+
+6. Enquanto um veículo, sistema, componente ou unidade técnica estiver sob a sua responsabilidade, os importadores devem assegurar que as condições de armazenamento ou de transporte não prejudiquem a sua conformidade com os requisitos previstos no presente regulamento.
+
+7. Sempre que considerado apropriado, em função do risco que o veículo, sistema, componente, unidade técnica, peça ou equipamento apresente, os importadores devem, a fim de proteger a saúde e segurança dos consumidores, investigar e, se necessário, conservar um registo de reclamações e de recolhas de veículos, sistemas, componentes, unidades técnicas, peças ou equipamento, mantendo os distribuidores informados dessas ações de controlo.

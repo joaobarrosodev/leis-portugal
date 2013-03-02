@@ -1,0 +1,11 @@
+###### Artigo 48.º — Veículos, sistemas, componentes ou unidades técnicas conformes que apresentam um risco grave
+
+1. Sempre que um Estado-Membro, após a avaliação prevista no artigo 46.º, n.º 1, verificar que, embora conforme aos requisitos aplicáveis ou incluindo a marcação adequada, os veículos, sistemas, componentes ou unidades técnicas apresentam um risco grave para a segurança ou podem prejudicar gravemente o ambiente ou a saúde pública, deve exigir ao operador económico em causa que tome todas as medidas adequadas para garantir que os veículos, sistemas, componentes ou unidades técnicas em questão, quando forem colocados no mercado, matriculados ou após a sua entrada em circulação, já não apresentem esse risco, ou para os retirar ou recolher do mercado num prazo razoável e proporcional à natureza do risco. O Estado-Membro pode recusar-se a matricular esses veículos até que o respetivo fabricante tenha tomado todas as medidas adequadas.
+
+2. Para um veículo, sistema, componente ou uma unidade técnica referidos no n.º 1, o operador económico deve assegurar que são adotadas as medidas corretivas adequadas relativamente a veículos, sistemas, componentes ou unidades técnicas colocados no mercado, matriculados ou que entraram em circulação na União.
+
+3. O Estado-Membro a que se refere o n.º 1 deve, no prazo de um mês, informar a Comissão e os outros Estados-Membros de todos os pormenores disponíveis, em especial os dados necessários à identificação do veículo, sistema, componente ou da unidade técnica não conforme, da origem e do circuito comercial do veículo, sistema, componente ou da unidade técnica, da natureza do risco conexo, bem como da natureza e duração das medidas nacionais adotadas.
+
+4. A Comissão deve iniciar, imediatamente, consultas com os Estados-Membros e o(s) operador(es) económico(s) em causa e, em particular, com a entidade homologadora que concedeu a homologação, a fim de proceder à avaliação da medida nacional. Com base nos resultados dessa avaliação, a Comissão decide se as medidas nacionais referidas no n.º 1 são ou não consideradas justificadas e, se necessário, propõe medidas adequadas.
+
+5. Os Estados-Membros são os destinatários dessa decisão, a qual é imediatamente comunicada pela Comissão, quer aos Estados-Membros, quer ao(s) operador(es) económico(s) em causa.
