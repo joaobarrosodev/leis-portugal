@@ -66,7 +66,7 @@
 
 ### CAPÍTULO V — Regime sancionatório
 
-[Artigo 24.º — Contra-ordenações](artigo-0024.md)
+[Artigo 24.º — Contraordenações](artigo-0024.md)
 
 [Artigo 25.º — Sanções acessórias](artigo-0025.md)
 
