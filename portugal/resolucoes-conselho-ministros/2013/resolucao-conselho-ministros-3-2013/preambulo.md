@@ -18,13 +18,17 @@ Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Minis
 
 1 - Criar a Equipa para os Assuntos da Reorganização Administrativa Territorial Autárquica, doravante a abreviadamente designada EARATA, constituída pelos seguintes membros do governo:
 
-a) Secretário de Estado da Administração Interna;
+a) Secretário de Estado da Administração Interna, que coordena;
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 12/2013](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/12-2013-258745), publicado em 2013-03-06.
 
 b) Secretário de Estado da Administração Patrimonial e Equipamentos do Ministério da Justiça;
 
 c) Secretário de Estado Adjunto do Ministro Adjunto e dos Assuntos Parlamentares;
 
-d) Secretário de Estado da Administração Local e Reforma Administrativa, que coordena;
+d) Secretária de Estado da Administração Local e Reforma Administrativa;
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 12/2013](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/12-2013-258745), publicado em 2013-03-06.
 
 e) Secretário de Estado do Ambiente e do Ordenamento do Território.
 

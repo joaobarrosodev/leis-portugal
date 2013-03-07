@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2013-01-16 | Resolução do Conselho de Ministros n.º 3/2013 |
+| 2013-03-07 | Resolução do Conselho de Ministros n.º 12/2013 |
