@@ -10,4 +10,8 @@
 
 5 - O eventual excedente proveniente de acções de angariação de fundos, relativamente às despesas realizadas, reverte para o Estado.
 
+6 - Apenas 25 % da subvenção pode ser canalizada para despesas com a conceção, produção e afixação de estruturas, cartazes e telas que se destinam à utilização na via pública.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 1/2013 - Diário da República n.º 2/2013, Série I de 2013-01-03](https://diariodarepublica.pt/dr/detalhe/lei/1-2013-588821), em vigor a partir de 2013-03-08
+
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 55/2010 - Diário da República n.º 248/2010, Série I de 2010-12-24](https://diariodarepublica.pt/dr/detalhe/lei/55-2010-306575), em vigor a partir de 2011-01-01
