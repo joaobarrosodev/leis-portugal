@@ -44,7 +44,13 @@ Cumulação de pensão e remuneração
 
 2 - O disposto nos artigos 78.º e 79.º do Decreto-Lei n.º 498/72, de 9 de Dezembro, alterado pelo Decreto-Lei n.º 179/2005, de 2 de Novembro, tem natureza imperativa, prevalecendo sobre quaisquer outras normas, gerais ou excepcionais, em contrário, sem prejuízo do disposto no número seguinte.
 
-3 - Fica ressalvado do disposto no número anterior o regime constante do artigo 8.º do Decreto-Lei n.º 117/2009, de 18 de Maio, no que respeita às equipas de vigilância às escolas, o regime constante do Decreto-Lei n.º 145/2007, de 27 de Abril, no que se refere aos pilotos, controladores de tráfego aéreo, técnicos de manutenção aeronáutica e outro pessoal aeronáutico especializado, aposentado, reformado ou reservista, contratado ou nomeado, bem como o regime constante do Decreto-Lei n.º 89/2010, de 21 de Julho, durante o período da sua vigência, que permite aos sujeitos por ele abrangidos cumular a pensão com uma terça parte da remuneração base que competir às funções exercidas ou, quando lhes seja mais favorável, cumular a remuneração base que competir a tais funções com uma terça parte da pensão que lhes seja devida.
+3 - Ficam ressalvados do disposto no número anterior os regimes constantes dos:
+
+a) Artigo 8.º do Decreto-Lei n.º 117/2009, de 18 de maio, alterado pelo Decreto-Lei n.º 14/2012, de 20 de janeiro, no que respeita às equipas de vigilância às escolas;
+
+b) Decreto-Lei n.º 145/2007, de 27 de abril, e n.º 80/2012, de 27 de março, no que se refere aos pilotos, controladores de tráfego aéreo, técnicos de manutenção aeronáutica, investigadores de acidentes na aviação civil e outro pessoal aeronáutico especializado, aposentado, reformado ou reservista, contratado ou nomeado;
+
+c) Decreto-Lei n.º 89/2010, de 21 de julho, durante o período da sua vigência, que permite aos sujeitos por ele abrangidos cumular a pensão com uma terça parte da remuneração base que competir às funções exercidas ou, quando lhes seja mais favorável, cumular a remuneração base que competir a tais funções com uma terça parte da pensão que lhes seja devida.
 
 4 - O disposto no número anterior é extensível aos pilotos, controladores de tráfego aéreo, técnicos de manutenção aeronáutica e outro pessoal aeronáutico especializado, aposentado, reformado ou reservista, contratado ou nomeado, que preste formação profissional promovida pelo Instituto de Emprego e Formação Profissional, I. P.
 
@@ -53,6 +59,8 @@ Cumulação de pensão e remuneração
 6 - É ainda ressalvado do disposto no n.º 2 o regime constante da Lei n.º 59/2008, de 11 de setembro, relativamente aos árbitros a que se refere o n.º 3 do artigo 375.º (anexo i da Lei), sendo-lhes permitido cumular a pensão com a remuneração que competir às funções de árbitro presidente, com um limite de uma terça parte da pensão auferida.
 
 > Nota: [Artigo único, Decreto-Lei n.º 68/2011 - Diário da República n.º 113/2011, Série I de 2011-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2011-670050) As limitações ao exercício de funções públicas e à cumulação de pensão e remuneração impostas pelo presente artigo não se aplicam aos deficientes militares abrangidos pelos regimes especiais constantes dos Decretos-Leis n.os 43/76, de 20 de Janeiro, 314/90, de 13 de Outubro, e 240/98, de 7 de Agosto.
+
+> Alterado pelo/a Artigo 69.º do/a [Decreto-Lei n.º 36/2013 - Diário da República n.º 49/2013, Série I de 2013-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2013-258755), em vigor a partir de 2013-03-12, produz efeitos a partir de 2013-01-01
 
 > Alterado pelo/a Artigo 75.º do/a [Decreto-Lei n.º 32/2012 - Diário da República n.º 31/2012, Série I de 2012-02-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2012-543049), em vigor a partir de 2012-02-14, produz efeitos a partir de 2012-01-01
 

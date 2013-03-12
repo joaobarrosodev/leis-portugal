@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2011-12-01 | Lei n.º 60-A/2011 |
 | 2012-02-14 | Decreto-Lei n.º 32/2012 |
 | 2013-01-01 | Lei n.º 66-B/2012 |
+| 2013-03-12 | Decreto-Lei n.º 36/2013 |
