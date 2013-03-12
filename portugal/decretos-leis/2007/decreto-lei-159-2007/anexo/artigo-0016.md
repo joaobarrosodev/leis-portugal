@@ -18,4 +18,6 @@ g) Supervisionar as estratégias de promoção e de comunicação.
 
 2 - O projecto artístico referido na alínea b) do número anterior deve delinear a programação teatral anual e plurianual, abarcando quer as actividades de produção teatral quer as iniciativas e actividades complementares àquelas, nos termos e limites da dotação orçamental atribuída pelo conselho de administração para esse efeito.
 
+> Reposto em Vigor pelo/a Artigo 78.º do/a [Decreto-Lei n.º 36/2013 - Diário da República n.º 49/2013, Série I de 2013-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2013-258755), em vigor a partir de 2013-03-12, produz efeitos a partir de 2013-01-01
+
 > Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 208/2012 - Diário da República n.º 174/2012, Série I de 2012-09-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-2012-174867), em vigor a partir de 2012-10-01
