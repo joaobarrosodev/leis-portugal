@@ -84,6 +84,8 @@
 
 [Artigo 29.º — Regime](artigo-0029.md)
 
+[Artigo 29.º-A — Carreira contributiva](artigo-0029-a.md)
+
 [Artigo 30.º — Justificação da doença](artigo-0030.md)
 
 [Artigo 31.º — Meios de prova](artigo-0031.md)
