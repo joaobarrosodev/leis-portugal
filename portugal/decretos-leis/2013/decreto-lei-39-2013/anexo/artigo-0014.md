@@ -1,0 +1,15 @@
+###### Artigo 14.º — Obrigações dos produtores
+
+1 - Constitui obrigação de todos os produtores de eletricidade ou de energia para aquecimento e arrefecimento a partir de fontes de energia renováveis, que tenham solicitado a emissão de garantias de origem, contribuir para a fiabilidade do sistema de emissão das mesmas.
+
+2 - Para efeitos do número anterior, os produtores devem, nomeadamente:
+
+a) Facultar à EEGO todas as informações, acesso aos seus equipamentos e registos de medição e contagem e documentos necessários ao cumprimento das funções definidas no artigo 12.º;
+
+b) Autorizar o livre acesso, às instalações de produção, de técnicos da EEGO ou de outras entidades credenciadas que lhe prestem os serviços previstos no presente decreto-lei;
+
+c) Permitir e cooperar na realização de ações de auditoria e monitorização das instalações de produção e dos equipamentos de produção, bem como da fração renovável em teor energético e do combustível utilizado, no caso da produção a partir de biomassa, assim como aos equipamentos de contagem de energia, em conformidade com o manual de procedimentos da EEGO.
+
+3 - Para os efeitos do disposto no n.º 1, os produtores de eletricidade proveniente de fontes renováveis devem adquirir e instalar o equipamento de telecontagem com as características estabelecidas de acordo com o Regulamento de Relações Comerciais.
+
+4 - Mediante autorização da DGEG e sob proposta da EEGO, podem ser isentos da obrigação referida no número anterior os centros produtores que não injetam energia nas redes do SEN que o requeiram e, ainda, os produtores em baixa tensão cuja atividade seja regulada pelos regimes jurídicos da atividade de produção de eletricidade através de unidades de microprodução e de miniprodução.
