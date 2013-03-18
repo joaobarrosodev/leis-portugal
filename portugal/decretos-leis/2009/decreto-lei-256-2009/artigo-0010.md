@@ -8,4 +8,12 @@ b) No Regulamento (CE) n.º 889/2008, da Comissão, de 5 de Setembro, que estabe
 
 c) Nas regras nacionais de execução complementares que venham a ser estabelecidas ao abrigo da regulamentação comunitária referida nas alíneas anteriores.
 
-2 - Em modo de produção biológico apenas podem ser utilizados produtos fitofarmacêuticos homologados ao abrigo do Decreto-Lei n.º 94/98, de 15 de Abril.
+2 - Em modo de produção biológico apenas podem ser utilizados:
+
+a) Produtos fitofarmacêuticos autorizados ao abrigo do Regulamento (CE) n.º 1107/2009, do Parlamento Europeu e do Conselho, de 21 de outubro de 2009, ou do Decreto-Lei n.º 94/98, de 15 de abril, relativo à colocação nos mercados dos produtos fitofarmacêuticos;
+
+b) Medicamentos veterinários e produtos de uso veterinário autorizados, respetivamente, ao abrigo do Decreto-Lei n.º 148/2008, de 29 de julho, alterado pelo Decreto-Lei n.º 314/2009, de 28 de outubro, e do Decreto-Lei n.º 237/2009, de 15 de setembro;
+
+c) Produtos biocidas de uso veterinário autorizados ao abrigo do Decreto-Lei n.º 121/2002, de 3 de maio.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37/2013 - Diário da República n.º 51/2013, Série I de 2013-03-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2013-259760), em vigor a partir de 2013-03-18

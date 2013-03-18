@@ -6,4 +6,6 @@
 
 3 - As normas técnicas para a protecção integrada, produção integrada e modo de produção biológico são as que constam das publicações e dos documentos complementares específicos.
 
-4 - As publicações referidas nos números anteriores são editadas em formato digital, e a sua publicitação é efectuada pela DGADR, nomeadamente através do seu sítio da Internet.
+4 - As publicações referidas nos números anteriores são editadas em formato digital e a sua publicitação é efetuada pela DGADR, no que respeita à produção integrada e ao modo de produção biológico, e pela DGAV, no que respeita à proteção integrada, nomeadamente através dos seus sítios na Internet.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37/2013 - Diário da República n.º 51/2013, Série I de 2013-03-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2013-259760), em vigor a partir de 2013-03-18

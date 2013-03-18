@@ -1,5 +1,13 @@
-###### Artigo 14.º — Cancelamento e manutenção do reconhecimento
+###### Artigo 14.º — Deveres
 
-1 - O reconhecimento do técnico pode, a todo o tempo, ser cancelado a pedido do próprio ou em consequência da verificação do não cumprimento do disposto no presente decreto-lei.
+1 - O exercício da atividade de apoio técnico em proteção integrada, em produção integrada ou em modo de produção biológico, nos termos do artigo 12.º ou do artigo 13.º, está sujeito ao cumprimento do disposto nos artigos 4.º a 11.º e, ainda, dos seguintes deveres:
 
-2 - Por razões técnicas fundamentadas que justifiquem a necessidade de actualização do conhecimento, podem ser promovidas acções de formação complementares, reconhecidas pela DGADR, as quais devem ser frequentadas pelos técnicos que se encontram reconhecidos, para efeitos de manutenção do reconhecimento.
+a) Zelar pela correta aplicação da legislação relativa à proteção integrada, à produção integrada e ao modo de produção biológico nas explorações agrícolas e agro-florestais;
+
+b) Divulgar orientações técnicas corretas, nomeadamente as emanadas dos serviços oficiais;
+
+c) Orientar e dar apoio técnico aos agricultores nas diferentes vertentes associadas à proteção integrada, à produção integrada e ao modo de produção biológico, tendo em vista uma correta aplicação dos princípios deste método de proteção e modos de produção.
+
+2 - Quem violar o disposto nos artigos 4.º a 11.º e no número anterior responde civilmente pelos danos resultantes da violação, nos termos gerais.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37/2013 - Diário da República n.º 51/2013, Série I de 2013-03-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2013-259760), em vigor a partir de 2013-03-18
