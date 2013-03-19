@@ -13,3 +13,5 @@ c) Quando aplicável, declaração emitida pela respectiva ordem profissional so
 a) Motivos de força maior;
 
 b) Razões pessoais ou profissionais atendíveis.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 2/2013 - Diário da República n.º 54/2013, Série I de 2013-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2013-259899), em vigor a partir de 2013-03-19

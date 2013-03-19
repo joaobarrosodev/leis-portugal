@@ -1,5 +1,7 @@
-###### Artigo 16.º — Visto de escala e de trânsito
+###### Artigo 16.º — Visto de escala
 
-1 - O pedido de visto de escala ou de trânsito deve ser acompanhado de cópia do título de transporte para o país de destino final, bem como de prova de que o passageiro se encontra habilitado com o correspondente visto de entrada nesse país, sempre que exigível.
+1 - O pedido de visto de escala deve ser acompanhado de cópia do título de transporte para o país de destino final, bem como de prova de que o passageiro se encontra habilitado com o correspondente visto de entrada nesse país, sempre que exigível.
 
-2 - Sem prejuízo do disposto no artigo 5.º, o requerente de visto de trânsito deve fazer prova de que dispõe de meios de subsistência suficientes, quer para o período de estada, quer para a viagem para o país onde tem garantida a sua admissão, nos termos a fixar por portaria dos membros do Governo responsáveis pelas áreas da administração interna e do trabalho e da solidariedade social.
+2 - [Revogado].
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 2/2013 - Diário da República n.º 54/2013, Série I de 2013-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2013-259899), em vigor a partir de 2013-03-19

@@ -15,3 +15,5 @@ b) Duas fotografias iguais tipo passe, a cores e fundo liso, actualizadas e com 
 3 - Os pedidos referidos nos números anteriores são, ainda, instruídos com informação necessária para verificação da inscrição na administração fiscal e na segurança social, quando exigida por lei, obtida nos termos do n.º 9 do artigo 212.º da Lei n.º 23/2007, de 4 de Julho.
 
 4 - No caso de deferimento dos pedidos é emitido título de residência substitutivo, com a mesma natureza e validade que o inicial, no qual será feita menção de autorização de trabalho.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 2/2013 - Diário da República n.º 54/2013, Série I de 2013-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2013-259899), em vigor a partir de 2013-03-19

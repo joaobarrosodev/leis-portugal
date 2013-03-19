@@ -14,7 +14,7 @@ e) Seguro de viagem válido, que permita cobrir as despesas necessárias por raz
 
 f) Comprovativo da existência de meios de subsistência, tal como definidos por portaria conjunta dos membros do Governo responsáveis pelas áreas da administração interna e do trabalho e da solidariedade social, atenta a natureza do tipo de visto solicitado;
 
-g) Cópia do título de transporte de regresso, salvo quando seja solicitado visto de residência para efeitos de reagrupamento familiar ou para actividade de investigação, actividade docente em estabelecimento de ensino superior ou altamente qualificada.
+g) Cópia do título de transporte de regresso, salvo quando seja solicitado visto de residência.
 
 2 - O documento previsto na alínea f) do número anterior pode ser dispensado aos titulares de passaporte diplomático e de serviço especial ou oficial.
 
@@ -25,3 +25,5 @@ g) Cópia do título de transporte de regresso, salvo quando seja solicitado vis
 5 - Podem ser isentos de apresentação de seguro de viagem os requerentes que comprovem a impossibilidade da sua obtenção.
 
 6 - Os cidadãos menores de 16 anos estão isentos de junção ao processo de informação sobre registo criminal.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 2/2013 - Diário da República n.º 54/2013, Série I de 2013-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2013-259899), em vigor a partir de 2013-03-19

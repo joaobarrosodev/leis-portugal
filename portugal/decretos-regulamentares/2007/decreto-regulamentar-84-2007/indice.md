@@ -2,6 +2,8 @@
 
 [Diploma](preambulo.md)
 
+### Capítulo I — Entrada e saída de território nacional
+
 [Artigo 1.º — Controlo fronteiriço](artigo-0001.md)
 
 [Artigo 2.º — Desembaraço de saída de navios e embarcações](artigo-0002.md)
@@ -20,6 +22,8 @@
 
 [Artigo 9.º — Transmissão de dados](artigo-0009.md)
 
+### Capítulo II — Vistos
+
 #### Secção I — Vistos concedidos no estrangeiro
 
 [Artigo 10.º — Pedido de visto](artigo-0010.md)
@@ -34,7 +38,7 @@
 
 [Artigo 15.º — Indeferimento liminar do pedido](artigo-0015.md)
 
-[Artigo 16.º — Visto de escala e de trânsito](artigo-0016.md)
+[Artigo 16.º — Visto de escala](artigo-0016.md)
 
 [Artigo 17.º — Visto de curta duração](artigo-0017.md)
 
@@ -68,6 +72,8 @@
 
 [Artigo 32.º — Visto de residência para actividade de investigação, actividade docente em estabelecimento de ensino superior ou altamente qualificada](artigo-0032.md)
 
+[Artigo 32.º-A — Visto de residência para atividade altamente qualificada subordinada](artigo-0032-a.md)
+
 [Artigo 33.º — Visto de residência para estudo, intercâmbio de estudantes, estágio profissional ou voluntariado](artigo-0033.md)
 
 [Artigo 34.º — Visto de residência no âmbito da mobilidade de estudantes do ensino superior](artigo-0034.md)
@@ -82,13 +88,13 @@
 
 [Artigo 38.º — Relação de vistos concedidos](artigo-0038.md)
 
-[Artigo 39.º — Sistema de informação de vistos](artigo-0039.md)
+[Artigo 39.º — Sistema nacional de vistos](artigo-0039.md)
 
 [Artigo 40.º — Dispensa de visto de residência](artigo-0040.md)
 
 #### Secção III — Vistos concedidos em postos de fronteira
 
-[Artigo 41.º — Vistos de trânsito e de curta duração](artigo-0041.md)
+[Artigo 41.º — Vistos de curta duração](artigo-0041.md)
 
 [Artigo 42.º — Visto especial](artigo-0042.md)
 
@@ -110,7 +116,9 @@
 
 [Artigo 50.º — Prorrogação de visto de residência](artigo-0050.md)
 
-### Capítulo IV — Autorização de residência
+### Capítulo IV — Autorização de residência e cartão azul UE.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto Regulamentar n.º 2/2013 - Diário da República n.º 54/2013, Série I de 2013-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2013-259899), em vigor a partir de 2013-03-19
 
 #### Secção I — Disposições gerais
 
@@ -120,7 +128,7 @@
 
 #### Secção II — Autorização de residência temporária
 
-[Artigo 53.º — Pedido de concessão de autorização de residência temporária](artigo-0053.md)
+[Artigo 53.º — Pedido de concessão de autorização de residência temporária ou de cartão azul UE](artigo-0053.md)
 
 [Artigo 54.º — Pedido de concessão de autorização de residência para exercício de actividade profissional subordinada](artigo-0054.md)
 
@@ -134,13 +142,13 @@
 
 [Artigo 59.º — Concessão de autorização de residência a vítimas de tráfico de pessoas ou cidadãos objecto de acção de auxílio à imigração ilegal que colaborem com as autoridades na investigação](artigo-0059.md)
 
-[Artigo 60.º — Pedido de concessão de autorização de residência por titulares do estatuto de residente de longa duração concedido por um Estado membro da União Europeia](artigo-0060.md)
+[Artigo 60.º — Pedido de concessão de autorização de residência ou de cartão azul UE por titulares de estatuto de residente de longa duração ou de cartão azul UE concedidos por um Estado membro da União Europeia.](artigo-0060.md)
 
 [Artigo 61.º — Pedido de concessão de autorização de residência com dispensa de visto de residência](artigo-0061.md)
 
 [Artigo 62.º — Concessão de autorização de residência ao abrigo do regime excepcional](artigo-0062.md)
 
-[Artigo 63.º — Pedido de renovação de autorização de residência temporária](artigo-0063.md)
+[Artigo 63.º — Pedido de renovação de autorização de residência temporária ou de cartão azul UE](artigo-0063.md)
 
 #### Secção III — Autorização de residência permanente
 
@@ -168,6 +176,8 @@
 
 [Artigo 73.º — Segunda via do título de residência](artigo-0073.md)
 
+### Capítulo V — Estatuto de residente de longa duração
+
 [Artigo 74.º — Pedido de concessão do estatuto de residente de longa duração](artigo-0074.md)
 
 [Artigo 75.º — Pedido de renovação do título de residente de longa duração](artigo-0075.md)
@@ -178,13 +188,19 @@
 
 [Artigo 78.º — Comunicação](artigo-0078.md)
 
+### Capítulo VI — Afastamento
+
+#### Secção I — Disposições gerais
+
 [Artigo 79.º — Identificação de cidadãos estrangeiros](artigo-0079.md)
 
 [Artigo 80.º — Admissão após benefício de apoio ao regresso voluntário](artigo-0080.md)
 
-[Artigo 81.º — Expulsão de residente de longa duração num Estado membro da União Europeia](artigo-0081.md)
+[Artigo 81.º — Decisão de afastamento de residente de longa duração ou de titular de cartão azul UE num Estado membro da União Europeia](artigo-0081.md)
 
 [Artigo 82.º — Cumprimento da decisão](artigo-0082.md)
+
+#### Secção II — Reconhecimento mútuo de decisões de expulsão
 
 [Artigo 83.º — Processo de reconhecimento de decisões de expulsão](artigo-0083.md)
 
@@ -198,12 +214,20 @@
 
 [Artigo 88.º — Despesas elegíveis](artigo-0088.md)
 
+#### Secção III — Apoio ao afastamento por via aérea durante o trânsito aeroportuário
+
 [Artigo 89.º — Encargos com apoio ao trânsito](artigo-0089.md)
 
+### Capítulo VII — Taxas e encargos
+
 [Artigo 90.º — Taxas e encargos](artigo-0090.md)
+
+### Capítulo VIII — Disposições transitórias e finais
 
 [Artigo 91.º — Disposição transitória](artigo-0091.md)
 
 [Artigo 92.º — Monitorização e fiscalização](artigo-0092.md)
 
 [Artigo 93.º — Norma revogatória](artigo-0093.md)
+
+[Assinatura](assinatura.md)

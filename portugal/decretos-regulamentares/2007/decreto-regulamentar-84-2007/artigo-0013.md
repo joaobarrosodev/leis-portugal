@@ -24,10 +24,12 @@ j) Verificar se o requerente se deslocou a Portugal em ocasiões anteriores e se
 
 l) Emitir o respectivo parecer devidamente fundamentado;
 
-m) Registar o pedido no sistema de informação de vistos, previsto no artigo 39.º
+m) Registar o pedido no sistema nacional de vistos, previsto no artigo 39.º.
 
-2 - A autoridade diplomática ou consular pode fazer depender a aceitação do termo de responsabilidade previsto na alínea g) do número anterior de prova de capacidade financeira do seu subscritor.
+2 - A autoridade diplomática ou consular faz depender a aceitação do termo de responsabilidade previsto na alínea g) do número anterior de prova de capacidade financeira do seu subscritor.
 
 3 - A autoridade consular competente pode, em qualquer fase do processo, exigir a presença do requerente na missão diplomática ou posto consular de carreira, tendo em vista a recolha de elementos cujo conhecimento seja conveniente para a instrução e decisão do pedido.
 
 4 - Excepcionalmente, nomeadamente por razões urgentes de carácter humanitário ou de interesse nacional, podem ser apostos vistos em documentos de viagem cujo período de validade seja inferior a três meses, desde que a validade do documento seja superior à do visto e a garantia de regresso não fique comprometida.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 2/2013 - Diário da República n.º 54/2013, Série I de 2013-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2013-259899), em vigor a partir de 2013-03-19

@@ -1,6 +1,6 @@
 ###### Artigo 62.º — Concessão de autorização de residência ao abrigo do regime excepcional
 
-O procedimento oficioso de concessão de autorização de residência, desencadeado ao abrigo do artigo 123.º da Lei n.º 23/2007, de 4 de Julho, rege-se, com as devidas adaptações, pelo disposto nos artigos 54.º e seguintes do Código do Procedimento Administrativo e deve ser instruído com os seguintes meios probatórios:
+1 - O procedimento oficioso de concessão de autorização de residência, desencadeado ao abrigo do artigo 123.º da Lei n.º 23/2007, de 4 de Julho, rege-se, com as devidas adaptações, pelo disposto nos artigos 54.º e seguintes do Código do Procedimento Administrativo e deve ser instruído com os seguintes meios probatórios:
 
 a) Passaporte ou outro documento de viagem válido ou, ainda, nos casos de comprovada impossibilidade de obtenção de passaporte, comprovativo da identidade do cidadão estrangeiro;
 
@@ -11,3 +11,7 @@ c) Requerimento para consulta do registo criminal português pelo SEF, quando ex
 d) Comprovativo da situação de excepcionalidade que ateste o carácter humanitário ou de interesse nacional do pedido; ou
 
 e) Comprovativo do exercício da actividade relevante no domínio científico, cultural, desportivo, económico ou social.
+
+2 - Para efeitos da alínea b) do n.º 1 do artigo 123.º da Lei n.º 23/2007, de 4 de julho, republicada em anexo à Lei n.º 29/2012, de 9 de agosto, o SEF pode solicitar, quando se justifique, a demonstração de um período superior a um ano de inserção no mercado laboral.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 2/2013 - Diário da República n.º 54/2013, Série I de 2013-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2013-259899), em vigor a partir de 2013-03-19
