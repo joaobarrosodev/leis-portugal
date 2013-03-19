@@ -16,6 +16,8 @@
 
 [Artigo 7.º — Tipo de organização interna](artigo-0007.md)
 
+[Artigo 7.º-A — Regime administrativo e financeiro](artigo-0007-a.md)
+
 [Artigo 8.º — Receitas](artigo-0008.md)
 
 [Artigo 9.º — Despesas](artigo-0009.md)
@@ -27,5 +29,7 @@
 [Artigo 12.º — Efeitos revogatórios](artigo-0012.md)
 
 [Artigo 13.º — Entrada em vigor](artigo-0013.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — Mapa de pessoal dirigente](anexo/anexo.md)
