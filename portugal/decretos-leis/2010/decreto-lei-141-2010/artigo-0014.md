@@ -10,6 +10,8 @@ b) Autorizar o livre acesso, às instalações de produção, de técnicos da EE
 
 c) Permitir e cooperar na realização de acções de auditoria e monitorização das instalações de produção e dos equipamentos de produção, bem como da fracção renovável em teor energético e do combustível utilizado, no caso da produção a partir de biomassa, assim como aos equipamentos de contagem de energia, em conformidade com o manual de procedimentos da EEGO.
 
-3 - Para efeitos do disposto no n.º 1, os produtores de electricidade proveniente de fontes renováveis devem adquirir e instalar o equipamento de telecontagem, de acordo com as características técnicas estabelecidas no «Guia de telecontagem» previsto no artigo 103.º do Regulamento de Relações Comerciais da Entidade Reguladora dos Serviços Energéticos.
+3 - Para os efeitos do disposto no n.º 1, os produtores de eletricidade proveniente de fontes renováveis devem adquirir e instalar o equipamento de telecontagem com as características estabelecidas de acordo com o Regulamento de Relações Comerciais.
 
-4 - Mediante autorização da DGEG e sob proposta da EEGO, podem ficar isentos da obrigação referida no número anterior os centros produtores não ligados às redes do SEN que o requeiram e ainda os produtores em baixa tensão cuja actividade seja regulada pelos Decretos-Leis n.os 68/2002, de 25 de Março, e 363/2007, de 2 de Novembro.
+4 - Mediante autorização da DGEG e sob proposta da EEGO, podem ser isentos da obrigação referida no número anterior os centros produtores que não injetam energia nas redes do SEN que o requeiram e, ainda, os produtores em baixa tensão cuja atividade seja regulada pelos regimes jurídicos da atividade de produção de eletricidade através de unidades de microprodução e de miniprodução.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 39/2013 - Diário da República n.º 54/2013, Série I de 2013-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2013-259898), em vigor a partir de 2013-03-19

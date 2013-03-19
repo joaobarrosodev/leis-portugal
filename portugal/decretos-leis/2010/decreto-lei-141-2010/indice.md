@@ -6,6 +6,8 @@
 
 [Artigo 1.º — Objecto](artigo-0001.md)
 
+[Artigo 1.º-A — Definições](artigo-0001-a.md)
+
 ### Capítulo II — Metas e cálculo da energia proveniente de fontes renováveis
 
 [Artigo 2.º — Metas nacionais](artigo-0002.md)
@@ -22,9 +24,45 @@
 
 [Artigo 8.º — Consumo final de energia nos transportes](artigo-0008.md)
 
-### Capítulo III — Garantias de origem
+### Capítulo III — Transferências estatísticas e projetos conjuntos
 
-[Artigo 9.º — Garantia de origem](artigo-0009.md)
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 39/2013 - Diário da República n.º 54/2013, Série I de 2013-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2013-259898), em vigor a partir de 2013-03-19
+
+[Artigo 8.º-A — Transferências estatísticas entre Estados-Membros](artigo-0008-a.md)
+
+[Artigo 8.º-B — Projetos conjuntos entre Portugal e outro Estado-Membro](artigo-0008-b.md)
+
+[Artigo 8.º-C — Pedido de apreciação prévia de projetos conjuntos realizados em território nacional](artigo-0008-c.md)
+
+[Artigo 8.º-D — Notificação de projetos conjuntos à Comissão Europeia](artigo-0008-d.md)
+
+[Artigo 8.º-E — Projetos conjuntos realizados no território de outros Estados-Membros](artigo-0008-e.md)
+
+[Artigo 8.º-F — Projetos conjuntos entre Portugal, outros Estados-Membros e países terceiros](artigo-0008-f.md)
+
+[Artigo 8.º-G — Notificação de projetos conjuntos realizados em países terceiros](artigo-0008-g.md)
+
+### Capítulo IV — Promoção da utilização de energia proveniente de fontes renováveis
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 39/2013 - Diário da República n.º 54/2013, Série I de 2013-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2013-259898), em vigor a partir de 2013-03-19
+
+[Artigo 8.º-H — Procedimentos administrativos](artigo-0008-h.md)
+
+[Artigo 8.º-I — Equipamentos e sistemas de energias renováveis](artigo-0008-i.md)
+
+[Artigo 8.º-J — Utilização de equipamentos e sistemas de energias renováveis na urbanização e edificação](artigo-0008-j.md)
+
+[Artigo 8.º-K — Divulgação de medidas de apoio e programas de informação](artigo-0008-k.md)
+
+[Artigo 8.º-L — Instaladores e respetivas entidades formadoras](artigo-0008-l.md)
+
+### Capítulo V — Garantias de origem
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 39/2013 - Diário da República n.º 54/2013, Série I de 2013-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2013-259898)
+
+[Artigo 9.º — Garantia de origem da produção de eletricidade a partir de fontes renováveis](artigo-0009.md)
+
+[Artigo 9.º-A — Garantia de origem da produção de energia de aquecimento e arrefecimento a partir de fontes renováveis](artigo-0009-a.md)
 
 [Artigo 10.º — Forma e emissão das garantias de origem](artigo-0010.md)
 
@@ -36,9 +74,13 @@
 
 [Artigo 14.º — Obrigações dos produtores](artigo-0014.md)
 
-### Capítulo IV — Disposição final
+### Capítulo VI — Disposição final
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 39/2013 - Diário da República n.º 54/2013, Série I de 2013-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2013-259898)
 
 [Artigo 15.º — Entrada em funcionamento da EEGO](artigo-0015.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — (a que se refere o n.º 3 do artigo 6.º)](anexo-i/anexo.md)
 

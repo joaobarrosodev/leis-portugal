@@ -2,6 +2,8 @@
 
 1 - No cálculo da quota de energia proveniente de fontes renováveis no consumo final bruto de energia só são considerados os biocombustíveis e biolíquidos que cumpram os critérios de sustentabilidade estabelecidos no Decreto-Lei n.º 117/2010, de 25 de Outubro.
 
-2 - Para os efeitos do presente decreto-lei, entende-se por biocombustíveis os combustíveis líquidos ou gasosos para os transportes, produzidos a partir de biomassa; por biolíquidos entende-se os combustíveis líquidos para fins energéticos, com excepção dos destinados aos transportes, incluindo electricidade, aquecimento e arrefecimento, ambos produzidos a partir de biomassa.
+2 - (Revogado).
 
-3 - Para os efeitos do presente decreto-lei, entende-se por biomassa a fracção biodegradável de produtos, resíduos e detritos de origem biológica provenientes da agricultura, incluindo substâncias de origem vegetal e animal, da exploração florestal e de indústrias afins, incluindo da pesca e da aquicultura, bem como a fracção biodegradável dos resíduos industriais e urbanos.
+3 - (Revogado).
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 39/2013 - Diário da República n.º 54/2013, Série I de 2013-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2013-259898), em vigor a partir de 2013-03-19
