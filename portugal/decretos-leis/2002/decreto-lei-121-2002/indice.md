@@ -98,7 +98,7 @@
 
 [Assinatura](assinatura.md)
 
-[Anexo I — Lista de substâncias activas e seus requisitos decididos a nível comunitário para inclusão em produtos biocidas](anexo-i/anexo.md)
+[Anexo I — Lista de substâncias ativas e seus requisitos decididos a nível europeu para inclusão em produtos biocidas](anexo-i/anexo.md)
 
 [Anexo I-A](anexo-i-a/anexo.md)
 
