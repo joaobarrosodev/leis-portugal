@@ -1,6 +1,6 @@
 ###### Artigo 17.º — Pareceres, aprovações ou autorizações
 
-1 - No prazo de 10 dias contados a partir da data do pedido de autorização, a entidade coordenadora procede à verificação sumária do pedido, incluindo os respectivos elementos instrutórios, e disponibiliza às entidades públicas que, nos termos da lei, devam pronunciar-se sobre o pedido de autorização os elementos do processo pertinentes tendo em conta as respectivas atribuições e competências.
+1 - No prazo de 5 ou 10 dias, consoante haja ou não lugar a consultas, contado a partir da data do pedido de autorização, a entidade coordenadora procede à verificação sumária do pedido, incluindo os respetivos elementos instrutórios, e disponibiliza às entidades públicas que, nos termos da lei, devam pronunciar-se sobre o pedido de autorização os elementos do processo pertinentes tendo em conta as respetivas atribuições e competências.
 
 2 - Se o pedido de autorização estiver instruído com relatório de avaliação da conformidade com a legislação aplicável nas áreas técnicas de segurança e saúde no trabalho e segurança alimentar, elaborado por entidade acreditada para o efeito, estes elementos são disponibilizados à DRTrab e ao IASAS, IP-RAM ou à autoridade responsável pela gestão do sistema de segurança alimentar, no prazo previsto no número anterior, não havendo lugar à emissão dos respectivos pareceres.
 
@@ -11,3 +11,5 @@
 5 - Exercida a faculdade prevista no número anterior, a entidade coordenadora analisa o pedido formulado pela entidade consultada, podendo, quando o considere pertinente, determinar ao requerente a junção ao processo dos elementos solicitados, nos termos regulados no artigo seguinte, ou indeferir, fundamentadamente, aquele pedido.
 
 6 - O prazo para pronúncia suspende-se na data em que é recebida pela entidade coordenadora a solicitação mencionada no n.º 4, retomando o seu curso com a recepção pela entidade consultada dos elementos adicionais solicitados ou da notificação do respectivo indeferimento.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 8/2013/M - Diário da República n.º 34/2013, Série I de 2013-02-18](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/8-2013-258693), em vigor a partir de 2013-03-20

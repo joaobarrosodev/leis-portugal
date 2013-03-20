@@ -9,3 +9,5 @@
 4 - Nos casos de proposta de decisão desfavorável, a entidade coordenadora profere decisão fundamentada a indeferir o pedido de regularização, na qual fixa um prazo, compreendido entre os 18 e os 36 meses, para a desactivação do estabelecimento e determina as condições técnicas que a exploração deve cumprir até à efectiva desactivação do estabelecimento.
 
 5 - A entidade coordenadora deve também indeferir o pedido de regularização se não tiver recebido, até ao fim do prazo fixado ao requerente nos termos do n.º 3, o pedido de autorização ou a declaração prévia devidamente instruídos, sendo aplicável, com as adaptações necessárias, o disposto no número anterior sobre o prazo de desactivação do estabelecimento e as condições técnicas de exploração.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 8/2013/M - Diário da República n.º 34/2013, Série I de 2013-02-18](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/8-2013-258693), em vigor a partir de 2013-03-20

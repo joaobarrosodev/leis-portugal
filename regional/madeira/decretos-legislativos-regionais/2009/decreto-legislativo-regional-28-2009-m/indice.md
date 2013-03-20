@@ -176,10 +176,26 @@
 
 ### Capítulo XI — Disposições finais
 
+[Artigo 66.º — Data da notificação e da comunicação](artigo-0066.md)
+
+[Artigo 67.º — Prazo geral](artigo-0067.md)
+
+[Artigo 68.º — Contagem dos prazos](artigo-0068.md)
+
+[Artigo 69.º — Norma revogatória](artigo-0069.md)
+
+[Artigo 70.º — Entrada em vigor](artigo-0070.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo I — Actividade industrial](anexo-i/anexo.md)
+
 [Anexo II — Factores de conversão e coeficientes de equivalência](anexo-ii/anexo.md)
 
 [Anexo III — Indicação das entidades coordenadoras, nos termos da alínea h) do artigo 2.º e do disposto no artigo 9.º do REAI](anexo-iii/anexo.md)
 
 ## Anexo IV — Requisitos formais e elementos instrutórios do pedido de autorização, da declaração prévia e do registo do pedido de regularização
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 8/2013/M - Diário da República n.º 34/2013, Série I de 2013-02-18](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/8-2013-258693), em vigor a partir de 2013-03-20
 
 [Anexo V — Taxa única](anexo-v/anexo.md)

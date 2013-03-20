@@ -11,3 +11,5 @@ c) De cada uma das demais entidades públicas que devam ser chamadas a pronuncia
 2 - No prazo indicado no número anterior, é remetido às entidades que compõem o grupo de trabalho, a documentação prevista na secção 5 do anexo IV do presente diploma, informando a data e a hora para a realização da vistoria de reexame global ao estabelecimento industrial.
 
 3 - No caso dos estabelecimentos industriais dos tipos 2 e 3 com actividade temporária, a apreciação é feita pela entidade coordenadora em conjunto com a câmara municipal territorialmente competente.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 8/2013/M - Diário da República n.º 34/2013, Série I de 2013-02-18](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/8-2013-258693), em vigor a partir de 2013-03-20

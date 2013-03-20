@@ -30,7 +30,7 @@ n) Vistorias para verificação do cumprimento das medidas impostas aquando da d
 
 o) Vistorias de controlo das condições impostas aos estabelecimentos que obtiveram a exclusão do regime de prevenção e controlo integrados da poluição;
 
-p) Apreciação dos pedidos de regularização de estabelecimento industrial.
+p) [Revogada];
 
 2 - O montante das taxas previstas no número anterior para os actos relativos aos estabelecimentos industriais é fixado nos termos do anexo V do presente diploma, do qual faz parte integrante, o qual inclui as regras para o seu cálculo e actualização, com base na aplicação de factores multiplicativos sobre uma taxa base.
 
@@ -39,3 +39,5 @@ p) Apreciação dos pedidos de regularização de estabelecimento industrial.
 4 - As despesas a realizar com colheitas de amostras, ensaios laboratoriais ou quaisquer outras avaliações necessárias para apreciação das condições do exercício da actividade de um estabelecimento constituem encargo das entidades que as tenham promovido, salvo quando decorram de obrigações legais ou da verificação de inobservância das prescrições técnicas obrigatórias, caso em que os encargos são suportados pelo requerente.
 
 5 - As despesas relacionadas com o corte e restabelecimento do fornecimento de energia eléctrica constituem encargo do requerente.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 8/2013/M - Diário da República n.º 34/2013, Série I de 2013-02-18](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/8-2013-258693), em vigor a partir de 2013-03-20

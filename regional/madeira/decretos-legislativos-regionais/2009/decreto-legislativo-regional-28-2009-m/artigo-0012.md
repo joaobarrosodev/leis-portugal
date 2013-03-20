@@ -1,8 +1,8 @@
 ###### Artigo 12.º — Pronúncia de entidades públicas
 
-1 - Para além da entidade coordenadora, nos procedimentos previstos no presente diploma podem pronunciar-se, nos termos das respectivas atribuições e competências legalmente previstas, as seguintes entidades públicas:
+1 - Para além da entidade coordenadora, nos procedimentos previstos no presente diploma podem pronunciar-se, nos termos das respetivas atribuições e competências legalmente previstas, as seguintes entidades públicas:
 
-a) Direcção Regional do Ambiente (DRAmb);
+a) Direção Regional do Ordenamento do Território e Ambiente (DROTA);
 
 b) Serviço Regional de Protecção Civil (SRPC);
 
@@ -19,3 +19,5 @@ e) Outras entidades previstas em legislação específica.
 4 - Na falta de parecer expresso da entidade consultada, disponibilizado à entidade coordenadora no prazo previsto no presente diploma, considera-se que a entidade se pronunciou em sentido favorável à pretensão do requerente.
 
 5 - Os pareceres, autorizações ou aprovações legalmente exigidos podem ser previamente solicitados junto das entidades competentes e entregues com o pedido de autorização ou de declaração prévia, não havendo lugar a nova pronúncia, desde que não haja decorrido mais de um ano após a emissão daqueles pareceres, autorizações ou aprovações ou, tendo-se esgotado este prazo, não se tenham alterado os respectivos pressupostos de facto ou de direito.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 8/2013/M - Diário da República n.º 34/2013, Série I de 2013-02-18](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/8-2013-258693), em vigor a partir de 2013-03-20

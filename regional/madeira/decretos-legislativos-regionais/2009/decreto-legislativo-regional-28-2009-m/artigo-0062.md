@@ -9,3 +9,5 @@
 4 - A data do pedido de regularização é a data aposta no recibo comprovativo do respectivo recebimento que a entidade coordenadora emite após o pagamento da taxa devida nos termos do artigo 55.º
 
 5 - O recibo previsto no número anterior constitui título legítimo para a exploração do estabelecimento até à data em que seja comunicada ao requerente a decisão da entidade coordenadora sobre o pedido de regularização.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 8/2013/M - Diário da República n.º 34/2013, Série I de 2013-02-18](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/8-2013-258693), em vigor a partir de 2013-03-20

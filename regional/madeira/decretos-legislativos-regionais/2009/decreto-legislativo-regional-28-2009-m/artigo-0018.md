@@ -1,6 +1,6 @@
 ###### Artigo 18.º — Saneamento e apreciação liminar
 
-1 - Se a verificação do pedido de autorização e respectivos elementos instrutórios revelar a sua não conformidade com os condicionamentos legais e regulamentares aplicáveis, a entidade coordenadora profere, no prazo de 10 dias contados a partir da data do pedido de autorização:
+1 - Se a verificação do pedido de autorização e respetivos elementos instrutórios revelar a sua não conformidade com os condicionamentos legais e regulamentares aplicáveis, a entidade coordenadora profere, no prazo de 20 dias contados a partir da data do pedido de autorização:
 
 a) Despacho de convite ao aperfeiçoamento, no qual especifica em concreto os esclarecimentos, alterações ou aditamentos necessários à boa instrução do processo;
 
@@ -17,3 +17,5 @@ a) Disponibiliza-os às entidades consultadas se verificar o integral suprimento
 b) Profere despacho de indeferimento liminar se subsistir a não conformidade com os condicionamentos legais e regulamentares.
 
 5 - Não ocorrendo indeferimento liminar ou convite ao aperfeiçoamento, considera-se que o pedido de autorização foi correctamente instruído.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 8/2013/M - Diário da República n.º 34/2013, Série I de 2013-02-18](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/8-2013-258693), em vigor a partir de 2013-03-20

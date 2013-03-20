@@ -8,8 +8,10 @@
 
 4 - Ocorrendo o deferimento tácito, é remetida ao requerente certidão donde conste a data de apresentação do pedido e a menção expressa àquele deferimento, não havendo lugar ao pagamento de qualquer taxa pela emissão e remessa da certidão.
 
-5 - O operador pode iniciar a exploração logo que tenha em seu poder a notificação do registo ou a certidão prevista no número anterior, documentos que constituem título bastante para o exercício da actividade.
+5 - O operador pode iniciar a exploração logo que tenha em seu poder a notificação do registo ou a certidão prevista no número anterior, bem como o título de autorização de utilização emitido pela câmara municipal territorialmente competente, ou de certidão comprovativa do respetivo deferimento, documentos que constituem título bastante para o exercício da atividade.
 
 6 - A exploração de actividade agro-alimentar que utilize matéria-prima de origem animal não transformada só pode ser iniciada após vistoria da autoridade responsável pela gestão do sistema de segurança alimentar, no prazo máximo de 20 dias, findo o qual o requerente poderá recorrer a vistoria por entidade acreditada, nos termos do presente diploma, e iniciar a exploração após a entrega dos documentos previstos no n.º 3 do artigo 24.º
 
 7 - O requerente deve comunicar à entidade coordenadora a data do início da exploração, com uma antecedência não inferior a cinco dias.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 8/2013/M - Diário da República n.º 34/2013, Série I de 2013-02-18](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/8-2013-258693), em vigor a partir de 2013-03-20
