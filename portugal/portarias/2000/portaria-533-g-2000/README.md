@@ -13,3 +13,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2000-08-01 | pt:dre:636252:por |
 | 2006-04-11 | Portaria n.º 336/2006 |
+| 2013-03-20 | Portaria n.º 110/2013 |
