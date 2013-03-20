@@ -1,0 +1,11 @@
+###### Artigo 27.º — Pecuária
+
+1. Até que o efetivo de jovens bovinos machos locais atinja um nível suficiente para assegurar a manutenção e o desenvolvimento da produção de carne local nos departamentos ultramarinos franceses e na Madeira, está aberta a possibilidade de importar bovinos originários de países terceiros e destinados ao consumo nos departamentos ultramarinos franceses e na Madeira, para fins de engorda no local, sem aplicação dos direitos de importação da pauta aduaneira comum. A Comissão adota atos de execução relativos às medidas necessárias para a aplicação do presente parágrafo, e mais especialmente as regras de isenção de direitos para a importação de bovinos machos jovens para os departamentos ultramarinos franceses e para a Madeira. Esses atos de execução são adotados pelo procedimento de exame referido no artigo 34.º, n.º 2.
+
+O artigo 13.º e o artigo 14.º, n.º 1, são aplicáveis aos animais que beneficiem da isenção prevista no primeiro parágrafo.
+
+2. O número de animais que beneficiam da isenção prevista no n.º 1 é determinado nos programas POSEI, quando a necessidade de importar se justificar, de modo a ter em conta o desenvolvimento da produção local. Os animais destinam-se prioritariamente aos produtores que tenham, no mínimo, 50 % de animais de engorda de origem local.
+
+A Comissão fica habilitada a adotar atos delegados, nos termos do artigo 33.º, para estabelecer as condições a que a isenção dos direitos de importação fica sujeita. Essas condições têm em conta as especificidades locais do setor bovino e da cadeia bovina.
+
+3. Em caso de aplicação do artigo 52.º e do artigo 53.º, n.º 1, do Regulamento (CE) n.º 73/2009, Portugal pode reduzir o limite máximo nacional dos direitos aos pagamentos para a carne de ovino e de caprino e ao prémio por vaca em aleitamento. Nesse caso, a Comissão adota atos de execução relativos ao montante correspondente a transferir dos limites máximos estabelecidos em aplicação do artigo 52.º e do artigo 53.º, n.º 1, do Regulamento (CE) n.º 73/2009 para a dotação financeira prevista no artigo 30.º, n.º 2, segundo travessão, do presente regulamento. Esses atos de execução são adotados pelo procedimento de exame referido no artigo 34.º, n.º 2.
