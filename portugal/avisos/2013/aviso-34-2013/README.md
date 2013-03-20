@@ -1,0 +1,16 @@
+# Aviso n.º 34/2013
+
+Torna público que a Confederação Helvética formulou uma reserva à Convenção do Conselho da Europa Relativa à Luta
+
+- Identificador: `pt:dre:259883:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/aviso/2013-907215668)
+- Registo no leis-portugal: `data/portugal/avisos/2013/aviso-34-2013.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2013-03-20 | Aviso n.º 34/2013 |
