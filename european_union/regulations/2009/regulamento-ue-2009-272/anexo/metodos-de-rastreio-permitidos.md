@@ -16,35 +16,21 @@ e) detector de vestígios de explosivos (DVE);
 
 f) scâneres de segurança que não utilizem radiações ionizantes.
 
-2. Para o rastreio da bagagem de cabina, dos artigos transportados por outras pessoas que não os passageiros, do correio e dos materiais da própria transportadora aérea, excepto quando se destinem ao porão da aeronave, das provisões de bordo e das provisões do aeroporto:
+2. Para o rastreio da bagagem de cabina, dos artigos transportados por outras pessoas que não os passageiros, do correio e dos materiais da própria transportadora aérea, exceto quando se destinem ao porão da aeronave, das provisões de bordo e das provisões do aeroporto:
 
 a) revista manual;
 
-b) inspecção visual;
+b) inspeção visual;
 
 c) equipamento de raios-X;
 
-d) sistemas de detecção de explosivos (SDE);
+d) sistemas de deteção de explosivos (SDE);
 
-e) cães detectores de explosivos; e
+e) cães detetores de explosivos;
 
-f) detector de vestígios de explosivos (DVE).
+f) detetor de vestígios de explosivos (DVE); e
 
-a) prova ou teste cutâneo;
-
-b) inspecção visual;
-
-c) equipamento de raios-X;
-
-d) sistemas de detecção de explosivos (SDE);
-
-e) cães detectores de explosivos;
-
-f) detector de vestígios de explosivos (DVE);
-
-g) fitas de teste de reacções químicas; e
-
-h) *scanners* de líquidos engarrafados.
+g) sistemas de deteção de explosivos líquidos (SDEL).
 
 3. Para o rastreio da bagagem de porão, da carga e do correio, assim como do correio e dos materiais da própria transportadora aérea que serão transportados no porão da aeronave:
 
