@@ -18,4 +18,6 @@ c) Frota licenciada para operar com a arte de ganchorra na zona Sul;
 
 d) Frota licenciada para o arrasto de crustáceos ao abrigo de acordos de pesca comunitários ou licenciada para operar em águas internacionais do Atlântico Sul, Índico ou Pacífico sendo que, nesta última situação, tenha perdido os pesqueiros tradicionais e não possua alternativas viáveis de reorientação da actividade.
 
-4 - A constituição dos PAF fica condicionada à apresentação de candidaturas que permitam o cumprimento das condições constantes do n.º 1, sendo a respectiva aprovação confirmada e comunicada pela DGPA aos interessados até 15 de Maio de 2009.
+4 - A constituição dos PAF fica condicionada à apresentação de candidaturas, ou pré-candidaturas no caso dos projectos a que se refere a subalínea ii) da alínea b) do n.º 1 do artigo 2.º, que permitam o cumprimento das condições constantes do n.º 1, sendo a respectiva aprovação confirmada e comunicada pela DGPA aos interessados até 15 de Maio de 2009.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 192/2009](https://diariodarepublica.pt/dr/detalhe/portaria/192-2009-602053), publicado em 2009-02-20.
