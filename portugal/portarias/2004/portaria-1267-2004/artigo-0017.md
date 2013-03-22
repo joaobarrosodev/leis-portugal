@@ -4,4 +4,8 @@
 
 2 - Quando haja alteração dos resultados provisórios, o número definitivo das apostas premiadas bem como o valor dos respectivos quinhões são tornados públicos através do cartaz referido no número anterior, após o julgamento das reclamações nos termos do artigo 19.º
 
+3 - As apostas premiadas são divulgadas pelo seu valor ilíquido.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 113/2013 - Diário da República n.º 57/2013, Série I de 2013-03-21](https://diariodarepublica.pt/dr/detalhe/portaria/113-2013-259419), em vigor a partir de 2013-03-22
+
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 127/2011 - Diário da República n.º 64/2011, Série I de 2011-03-31](https://diariodarepublica.pt/dr/detalhe/portaria/127-2011-277587), em vigor a partir de 2011-05-07

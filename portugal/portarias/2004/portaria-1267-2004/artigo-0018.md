@@ -1,44 +1,44 @@
 ###### Artigo 18.º — Pagamento dos prémios
 
-1 - Os prémios são pagos pelos mediadores dos jogos sociais do Estado ou pelas entidades bancárias expressamente autorizadas pelo Departamento de Jogos, nas condições que este determine.
+1 - Os prémios de valor inferior a (euro) 5.000 são pagos junto de qualquer mediador dos jogos sociais do Estado ou do Departamento de Jogos da Santa Casa da Misericórdia de Lisboa.
 
-2 - O pagamento dos prémios no caso de apostas registadas nos terminais de jogo, através do sistema de registo e validação informático, é efectuado obedecendo aos seguintes trâmites:
+2 - Os prémios de valor igual ou superior a (euro) 5.000 são pagos junto do Departamento de Jogos da Santa Casa da Misericórdia de Lisboa.
 
-a) O mediador dos jogos sociais do Estado procede à leitura, através do terminal, do recibo emitido informaticamente, o qual compara os códigos de registo e segurança com os constantes do sistema central, apresenta mensagem indicando o valor do prémio e, após confirmação do mediador, emite recibo do pagamento do prémio pelo mediador, ou dá informação de que o prémio é pago num estabelecimento bancário autorizado;
+3 - O pagamento dos prémios é efetuado obedecendo aos seguintes trâmites:
 
-b) Quando valor do prémio é igual ou inferior a (euro) 150, é pago em qualquer mediador dos jogos sociais do Estado, independentemente daquele onde foi registada a aposta;
+a) Por solicitação do jogador, o mediador dos jogos sociais do Estado procede à leitura, através do terminal, do recibo emitido informaticamente, o qual compara os códigos de registo e segurança com os constantes do sistema central, sendo apresentado no visor uma mensagem indicando o valor do prémio ou com a indicação para o jogador se deslocar ao Departamento de Jogos da Santa Casa da Misericórdia de Lisboa;
 
-c) Caso o mediador dos jogos sociais do Estado não tenha disponibilidade de caixa para fazer o pagamento de prémio no valor mencionado na alínea anterior, o jogador pode dirigir-se a qualquer outro estabelecimento onde se exerce a actividade de mediação, dirigir-se directamente ao Departamento de Jogos ou aguardar que exista disponibilidade por parte do mediador primeiramente solicitado;
+b) No caso de o recibo apresentar um prémio igual ou inferior a (euro) 150, após confirmação por parte do jogador premiado de que pretende receber o seu prémio, é impresso pelo terminal na frente do recibo a palavra "PAGO", o valor do prémio, data e hora, e o mediador ou o Departamento de Jogos procedem ao respetivo pagamento;
 
-d) A efectivação do pagamento fica sempre registada no sistema central e dá origem à emissão de um recibo comprovativo, que fica na posse do mediador dos jogos sociais do Estado;
+c) No caso de o recibo apresentar um prémio de valor superior a (euro) 150 e inferior a (euro) 5.000, o pagamento pode ser feito através de ordem de pagamento, emitida pelo Departamento de Jogos, que é remetida para o mediador, ou tem de ser por este solicitada, ou através de depósito na conta do portador do título premiado, nos termos definidos pelo Departamento de Jogos;
 
-e) Quando o valor do prémio é superior a (euro) 150 é pago num estabelecimento bancário, através de cheque ou ordem de pagamento emitida pelo Departamento de Jogos, a qual é enviada ao mediador através do qual a aposta foi efectuada;
+d) Os prémios de valor superior a (euro) 150 e inferior a (euro) 5.000 também podem ser pagos pelos mediadores dos jogos sociais do Estado, que posteriormente recebem as importâncias desembolsadas no estabelecimento bancário através do qual se processam as demais transações entre aqueles e o Departamento de Jogos;
 
-f) Os prémios superiores a (euro) 150 podem ser pagos por crédito na conta bancária do jogador, mediante solicitação deste, nos termos definidos pelo Departamento de Jogos;
+e) Os prémios de valor igual ou superior a (euro) 5.000 apenas podem ser pagos junto do Departamento de Jogos e mediante identificação pessoal do portador do título premiado, nos termos da legislação que regula as medidas de natureza preventiva e repressiva de combate ao branqueamento de vantagens de proveniência ilícita e de financiamento do terrorismo;
 
-g) Quando o recibo emitido pelo terminal de jogo não é lido num terminal, pode o jogador enviar o mesmo para o Departamento de Jogos, que comprova a sua autenticidade e, caso se verifique que o recibo incorpora o direito a prémio, emite outro documento que permita o respectivo pagamento.
+f) A efetivação do pagamento fica sempre registada no sistema central e dá origem à emissão de um recibo comprovativo, que fica na posse do mediador dos jogos sociais do Estado;
 
-3 - O pagamento dos prémios de apostas registadas no sistema de registo e validação informático inicia-se no dia imediatamente seguinte ao da realização do sorteio, para os prémios de montante igual ou inferior a (euro) 150.
+g) Quando o recibo emitido pelo terminal de jogo não é lido num terminal, pode o jogador enviar o mesmo para o Departamento de Jogos, que comprova a sua autenticidade e, caso se verifique que o recibo incorpora o direito a prémio, emite outro documento que permita o respetivo pagamento.
 
-4 - Mediante divulgação prévia por parte do Departamento de Jogos, podem ser criados recibos que permitam apostar em mais que uma semana, sendo o pagamento das respectivas apostas premiadas efectuado nos termos dos números anteriores. Para tal, o jogador entrega ao mediador o recibo premiado e o terminal emite um recibo de troca para as semanas remanescentes, do qual constam todos os elementos do recibo entregue.
+4 - O pagamento dos prémios de apostas registadas no sistema de registo e validação informático inicia-se no dia imediatamente seguinte ao da realização do sorteio, para os prémios de montante inferior a (euro) 5.000.
 
-5 - Sem prejuízo do disposto no número anterior, o jogador pode receber o pagamento de todos os prémios que constam de um recibo de apostas superior a uma semana, se o apresentar a pagamento após o decurso das mesmas.
+5 - Os prémios iguais ou superiores a (euro) 5.000 são pagos após o prazo das reclamações a que se refere o artigo seguinte.
 
-6 - Os prémios de valor superior a (euro) 150 e inferior a (euro) 5000 também podem ser pagos pelos mediadores dos jogos sociais do Estado, que posteriormente recebem as importâncias desembolsadas no estabelecimento bancário através do qual se processam as demais transacções entre aqueles e o Departamento de Jogos.
+6 - O direito a prémios caduca decorridos 90 dias sobre a data do respetivo concurso.
 
-7 - Os prémios iguais ou superiores a (euro) 5000 são pagos após o julgamento das reclamações.
+7 - O pagamento das apostas registadas através de outros canais da plataforma de acesso multicanal do Departamento de Jogos, nomeadamente o sítio da Internet www.jogossantacasa.pt , são pagos da seguinte forma e de acordo com as condições de utilização do cartão do jogador:
 
-8 - O direito a prémios caduca decorridos 90 dias sobre a data do respectivo concurso.
+a) Os prémios de valor igual ou inferior a (euro) 150 são transferidos automaticamente para o cartão do jogador;
 
-9 - A confirmação do direito a um prémio no sistema central, mediante apresentação e leitura de um recibo premiado em qualquer mediador de jogos que disponha de terminal do sistema de registo e validação informático, impede a verificação da caducidade, independentemente do momento em que o valor do prémio, por ordem de pagamento, cheque ou transferência bancária, entre na posse do jogador.
+b) Os prémios de valor superior a (euro) 150 e inferior a (euro) 5.000 são pagos por depósito na conta bancária do jogador por este indicada ou através da rede Multibanco;
 
-10 - As normas constantes dos números anteriores são aplicadas, com as devidas adaptações, às apostas registadas através de outros canais da plataforma de acesso multicanal do Departamento de Jogos, nomeadamente o sítio da Internet www.jogossantacasa.pt, de acordo com as respectivas regras de utilização.
+c) Nos prémios de valor igual ou superior a (euro) 5.000 os prémios são pagos após o preenchimento de um formulário eletrónico e a identificação pessoal do titular do cartão de jogador junto do Departamento de Jogos da Santa Casa da Misericórdia de Lisboa.
 
-11 - Os prémios atribuídos a incapazes só podem ser pagos aos seus legais representantes.
+8 - Os prémios atribuídos a incapazes só podem ser pagos aos seus legais representantes.
 
-12 - Sempre que o prémio seja de valor igual ou superior ao previsto na Lei n.º 25/2008, de 5 de Junho, é obrigatória a identificação do apresentante do título pelo Departamento de Jogos, através de documento de identificação que comprove a sua identidade, nos termos e para os efeitos da referida lei.
+9 - O jogador é exclusivamente responsável pela correta e atempada realização dos atos necessários ao recebimento do prémio, responsabilizando-se o Departamento de Jogos pelo pagamento dos prémios antes do decurso do prazo de caducidade, sem prejuízo do disposto nos artigos 19.º e 20.º.
 
-13 - Os prémios resultantes de apostas registadas através do sistema de registo e validação informático do Departamento de Jogos só por este podem ser pagos.
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 113/2013 - Diário da República n.º 57/2013, Série I de 2013-03-21](https://diariodarepublica.pt/dr/detalhe/portaria/113-2013-259419), em vigor a partir de 2013-03-22
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 127/2011 - Diário da República n.º 64/2011, Série I de 2011-03-31](https://diariodarepublica.pt/dr/detalhe/portaria/127-2011-277587), em vigor a partir de 2011-05-07
 

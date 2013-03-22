@@ -24,9 +24,9 @@ h) Dia e hora em que se efectuou o registo e validação no sistema central.
 
 4 - O jogador efectua o pagamento da importância correspondente às apostas registadas e validadas antes de o mediador dos jogos sociais do Estado lhe entregar o recibo, não podendo o mediador entregar o recibo ao jogador antes de receber o pagamento correspondente.
 
-5 - Quando, por qualquer motivo, o jogador não pague imediatamente as apostas efectuadas, as mesmas são anuladas, devendo tal facto constar de um novo recibo emitido pelo terminal, que, juntamente com o recibo anulado, é enviado ao Departamento de Jogos pelo mediador dos jogos sociais do Estado, não podendo em caso algum ser entregue ao jogador.
+5 - Quando, por qualquer motivo, o jogador não pague imediatamente as apostas efectuadas, as mesmas são anuladas pelo mediador, através da reintrodução do recibo no terminal que imprimirá na frente a palavra "ANULADO" ou "CANCELADO", o valor da aposta, data e hora, o qual será enviado ao Departamento de Jogos pelo mediador dos jogos sociais do Estado, não podendo em caso algum ser entregue ao jogador.
 
-6 - As apostas podem ser anuladas no terminal onde foram registadas nos vinte minutos posteriores ao registo ou até à hora de encerramento da aceitação de apostas para o concurso a que respeitam, conforme a que ocorrer primeiro, sendo sempre emitido recibo de cancelamento.
+6 - As apostas podem ser anuladas no terminal onde foram registadas nos vinte minutos posteriores ao registo ou até à hora de encerramento da aceitação de apostas para o concurso a que respeitam, conforme a que ocorrer primeiro.
 
 7 - O sistema central anula igualmente as apostas registadas e validadas através do sistema de registo e validação informático quando se verificar que as mesmas foram efectuadas com violação do disposto no artigo 3.º, n.º 3, tendo o jogador direito à devolução do preço das apostas pagas.
 
@@ -38,7 +38,7 @@ h) Dia e hora em que se efectuou o registo e validação no sistema central.
 
 a) As apostas tenham sido registadas validamente e não tenham sido anuladas nos suportes informáticos do sistema central, de acordo com os requisitos e procedimentos estabelecidos no presente Regulamento;
 
-b) A cópia de segurança dos ditos suportes tenha sido enviadoa pelo órgão de fiscalização denominado por LOI (lottery operator independent), a que se refere o artigo seguinte, e a mesma tenha sido recepcionada e se encontre à guarda do auditor independente previsto no artigo 6.º, n.º 2, do Decreto-Lei n.º 210/2004, de 20 de Agosto, antes da hora do começo do sorteio, encontrando-se a mesma arquivada sob custódia do referido LOI.
+b) A cópia de segurança dos ditos suportes tenha sido enviada pelo órgão de fiscalização denominado por LOI (lottery operator independent), a que se refere o artigo 14.º do presente regulamento, e a mesma tenha sido recepcionada e se encontre à guarda do auditor independente previsto no artigo 6.º, n.º 2, do Decreto-Lei n.º 210/2004, de 20 de agosto, antes da hora do começo do sorteio, encontrando-se a mesma arquivada sob custódia do referido LOI.
 
 11 - Para todos os efeitos, entende-se como cópia de segurança dos registos existentes no sistema central os suportes informáticos obtidos a partir daquele, materializados em disco óptico, cassete, banda magnética ou outro em que se encontrem gravadas as apostas correspondentes a cada concurso.
 
@@ -47,6 +47,8 @@ b) A cópia de segurança dos ditos suportes tenha sido enviadoa pelo órgão de
 13 - Os únicos títulos válidos para solicitação do pagamento dos prémios são exclusivamente os referidos nos números anteriores.
 
 14 - Se as apostas não puderem, por qualquer motivo, participar no concurso, cabe ao Departamento de Jogos decidir se os apostadores têm direito à devolução dos montantes que tiverem pago ou ao montante dos prémios a que teriam direito se as apostas tivessem validamente participado no concurso, ouvido o júri de reclamações.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 113/2013 - Diário da República n.º 57/2013, Série I de 2013-03-21](https://diariodarepublica.pt/dr/detalhe/portaria/113-2013-259419), em vigor a partir de 2013-03-22
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 127/2011 - Diário da República n.º 64/2011, Série I de 2011-03-31](https://diariodarepublica.pt/dr/detalhe/portaria/127-2011-277587), em vigor a partir de 2011-05-07
 
