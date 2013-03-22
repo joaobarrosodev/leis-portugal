@@ -1,0 +1,3 @@
+###### Artigo 56.º — Interpretação
+
+Na ausência de interpretação específica da ESMA ou do Comité Conjunto das Autoridades Europeias de Supervisão, as disposições da presente secção devem ser interpretadas em coerência com as disposições correspondentes da Diretiva 2006/48/CE e com as Orientações relativas ao artigo 122.º-A da Diretiva sobre os Requisitos de Fundos Próprios, de 31 de dezembro de 2010 [([^9])](http://publications.europa.eu/resource/cellar/63d9dce8-92c9-11e2-b5c3-01aa75ed71a1.0018.04/DOC_6#ntr9-L_2013083PT.01000101-E0009), emitidas pelo Comité das Autoridades Europeias de Supervisão Bancária, com as suas alterações subsequentes.
