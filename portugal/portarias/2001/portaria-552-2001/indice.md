@@ -10,11 +10,13 @@
 
 [Artigo 4.º — Do local de aquisição](artigo-0004.md)
 
+[Artigo 4.º-A — Cartão de Jogador](artigo-0004-a.md)
+
 [Artigo 5.º — Do preço](artigo-0005.md)
 
 [Artigo 6.º — Dos prémios](artigo-0006.md)
 
-[Artigo 7.º — Do local de pagamento dos prémios](artigo-0007.md)
+[Artigo 7.º — Do pagamento de prémios](artigo-0007.md)
 
 [Artigo 8.º — Dos requisitos para o pagamento de prémios](artigo-0008.md)
 
