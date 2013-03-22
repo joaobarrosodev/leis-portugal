@@ -4,7 +4,7 @@
 
 2 - São beneficiários dos apoios os armadores e pescadores das embarcações de pesca, cuja actividade cesse temporariamente, desde que, cumulativamente:
 
-a) A cessação das actividades de pesca tenha tido início após 1 de Julho de 2008 e antes de 31 de Dezembro de 2008, sendo cumprida até 31 de Dezembro de 2009;
+a) A cessação das actividades de pesca tenha tido início a partir de 1 de Julho de 2008 e antes de 31 de Dezembro de 2008, sendo cumprida até 31 de Dezembro de 2009;
 
 b) Os armadores beneficiários sejam objecto, até 31 de Janeiro de 2009, de medidas de reestruturação, nos termos previstos no n.º 7;
 
@@ -44,7 +44,7 @@ b) Compensação aos pescadores, correspondente ao valor resultante da aplicaç�
 
 6 - O pagamento dos apoios é efectuado pelo IFAP em duas prestações:
 
-a) A primeira, correspondente a 75 % do montante do apoio apurado nos termos da alínea a) do número anterior, a que acresce o valor da compensação prevista na alínea b), igualmente do número anterior, a ser paga no prazo de 30 dias após a celebração do respectivo contrato;
+a) A primeira, correspondente a 75 % do montante do apoio apurado nos termos da alínea a) do número anterior, a que acresce o valor da compensação prevista na alínea b), igualmente do número anterior, a ser paga, no prazo de 30 dias após a celebração do contrato, desde que cumprido 50 % do total de dias da cessação temporária, independentemente de esta ser ou não faseada;
 
 b) A segunda, correspondente aos restantes 25 % do montante do apoio apurado nos termos da alínea a) do número anterior, após a apresentação pelo armador de documento bancário comprovativo do pagamento das compensações salariais aos tripulantes respectivos.
 
@@ -53,3 +53,5 @@ b) A segunda, correspondente aos restantes 25 % do montante do apoio apurado nos
 8 - Para efeitos do disposto no número anterior serão divulgados, através do sítio da DGPA, com o endereço electrónico www.dgpa.min-agricultura.pt, até 15 de Janeiro de 2009, os planos de ajustamento do esforço de pesca.
 
 9 - A cessação temporária das actividades de pesca é cumulável com os apoios a investimentos a bordo, restringidos à substituição de motor propulsor no âmbito de um PAF, não sendo porém cumulável com um apoio à cessação definitiva das actividades de pesca no mesmo âmbito.
+
+> Alterado pelo/a [Portaria n.º 239/2010](https://diariodarepublica.pt/dr/detalhe/portaria/239-2010-614280), publicado em 2010-04-29.
