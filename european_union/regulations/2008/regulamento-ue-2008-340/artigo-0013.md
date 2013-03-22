@@ -6,6 +6,8 @@
 
 3. A qualquer momento pode a Agência solicitar os comprovativos das condições a que se aplicam a redução de taxas ou emolumentos ou a dispensa de taxa.
 
+Se os comprovativos a apresentar à Agência não estiverem redigidos numa das línguas oficiais da União, devem ser acompanhados de uma tradução autenticada em qualquer dessas línguas oficiais.
+
 4. Se uma pessoa singular ou colectiva invocar o direito a beneficiar de redução ou dispensa de taxa sem o poder comprovar, a Agência cobrará não só a taxa ou o emolumento completos mas também um emolumento administrativo.
 
 Se uma pessoa singular ou colectiva tiver pago taxas ou emolumentos reduzidos por ter invocado o direito a beneficiar dessa redução sem o poder comprovar, a Agência cobrará a diferença em relação à taxa ou ao emolumento completos, bem como um emolumento administrativo.

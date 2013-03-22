@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2008-04-17 | Regulamento (CE) n.° 340/2008 da Comissão, de 16 de Abril de 2008 |
+| 2013-03-22 | REGULAMENTO DE EXECUÇÃO (UE) N. o 254/2013 |

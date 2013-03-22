@@ -30,6 +30,10 @@ k) Pedido de que se possa ter acesso a informação previamente considerada conf
 
 A Agência cobra uma taxa por outras actualizações, tal como estabelecido nos quadros 3 e 4 do anexo III.
 
+Por alteração no acesso concedido às informações constantes do registo, a Agência cobra uma taxa por cada ponto objeto de atualização, tal como estabelecido nos quadros 3 e 4 do anexo III.
+
+No caso de uma atualização referente a resumos de estudos ou a resumos circunstanciados de estudos, a Agência cobra uma taxa por cada resumo de estudo ou cada resumo circunstanciado de estudo objeto de atualização.
+
 3. No caso da actualização de uma apresentação conjunta, a Agência cobra uma taxa reduzida a cada registante que apresenta a actualização, tal como estabelecido no anexo III do presente regulamento.
 
 Contudo, sempre que parte das informações relevantes referidas nas subalíneas iv), vi), vii) e ix), nas alíneas c) e d) do n.º 2 do artigo 17.º ou nas alíneas c) e d) do n.º 2 do artigo 18.º do Regulamento (CE) n.º 1907/2006 seja apresentada em separado, a Agência cobra uma taxa por apresentação individual, tal como estabelecido no anexo III.
@@ -44,6 +48,6 @@ Contudo, em caso de actualizações que envolvem uma mudança na identificação
 
 No caso de actualizações da gama de tonelagem apresentadas em conformidade com a alínea c) do n.º 1 do artigo 22.º do Regulamento (CE) n.º 1907/2006, a actualização é rejeitada se o pagamento não for realizado antes de esgotado o segundo prazo.
 
-No caso de outras actualizações, se o pagamento não for realizado antes de esgotado o segundo prazo a actualização é rejeitada depois de a Agência ter avisado formalmente o registante.
+No caso de outras atualizações, se o pagamento não for realizado antes de esgotado o segundo prazo, a Agência rejeita a atualização. Se o requerente o solicitar, a Agência prorroga o segundo prazo de pagamento, desde que o pedido de prorrogação seja apresentado antes de esgotado o segundo prazo. Se o pagamento não for realizado antes de esgotado o prazo prorrogado, a Agência rejeita a atualização.
 
-7. Se a actualização for rejeitada por o registante não ter apresentado a informação em falta ou por não ter pago a taxa antes de esgotados os prazos, as taxas pagas por essa actualização não são reembolsadas nem creditadas ao registante.
+7. Se a atualização for rejeitada por o registante não ter apresentado a informação em falta ou não ter pago a taxa antes de esgotados os prazos, as taxas pagas por essa atualização antes da sua rejeição não são reembolsadas nem creditadas ao registante.

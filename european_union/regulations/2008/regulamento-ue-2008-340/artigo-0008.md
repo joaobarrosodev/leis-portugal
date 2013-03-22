@@ -6,7 +6,7 @@
 
 A Agência cobra uma taxa adicional, tal como estabelecido o anexo VI do presente regulamento, por cada utilização adicional, por cada substância adicional que satisfaça a definição de um grupo de substâncias conforme à definição da Secção 1 (5) do anexo XI do Regulamento (CE) n.º 1907/2006 e que esteja abrangida pelo pedido, e por cada requerente adicional que participe no pedido.
 
-Para efeitos do presente n.º 2, cada cenário de exposição é considerado como uma utilização diferente.
+A Agência emite uma fatura que abranja a taxa de base e quaisquer taxas adicionais aplicáveis, incluindo em caso de pedido de autorização conjunto.
 
 3. Se o pedido for apresentado por uma média empresa ou por duas ou mais PME apenas, das quais a maior empresa é uma média empresa, a Agência cobra uma taxa de base reduzida e taxas adicionais reduzidas, tal como estabelecido no quadro 2 do anexo VI.
 

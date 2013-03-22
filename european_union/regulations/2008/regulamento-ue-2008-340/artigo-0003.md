@@ -20,4 +20,4 @@ Contudo, as facturas relacionadas com um registo de uma substância pré-regista
 
 6. Se o pagamento não for efectuado antes de esgotado o prazo previsto no n.º 5, a Agência fixa um segundo prazo de pagamento. Se o pagamento não for efectuado antes de esgotado o segundo prazo, o registo é rejeitado.
 
-7. Se o registo for rejeitado por o registante não ter apresentado a informação em falta ou não ter pago a taxa antes de esgotados os prazos, as taxas pagas por esse registo não são reembolsadas nem creditadas ao registante.
+7. Se o registo for rejeitado por o registante não ter apresentado a informação em falta ou não ter pago a taxa antes de esgotados os prazos, as taxas pagas por esse registo antes da sua rejeição não são reembolsadas nem creditadas ao registante.

@@ -6,7 +6,7 @@
 
 No caso de um pedido referente a resumos de estudos ou a resumos circunstanciados de estudos, a Agência cobra uma taxa por cada resumo de estudo ou cada resumo circunstanciado de estudo objecto de pedido.
 
-3. No caso de um pedido relativo a uma apresentação conjunta, a Agência cobra uma taxa reduzida a cada registante, tal como estabelecido no anexo IV.
+3. No caso de um pedido relativo a uma apresentação conjunta, a Agência cobra uma taxa reduzida, tal como estabelecido no anexo IV. No caso de um pedido efetuado pelo registante principal, a Agência cobra uma taxa reduzida apenas ao registante principal, tal como estabelecido no anexo IV.
 
 4. Se o pedido for apresentado por uma PME, a Agência cobra uma taxa reduzida, tal como estabelecido no quadro 2 do anexo IV.
 

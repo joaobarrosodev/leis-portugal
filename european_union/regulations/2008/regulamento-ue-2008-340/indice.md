@@ -68,12 +68,44 @@
 
 [Artigo 23.º — Entrada em vigor](artigo-0023.md)
 
+## ANEXO I
+
+[Taxas por registos apresentados nos termos dos artigos 6.º, 7.º ou 11.º do Regulamento (CE) n.º 1907/2006](anexo-i/taxas-por-registos-apresentados-nos-termos-dos-artigos-6-o-7.md)
+
+## ANEXO II
+
+[Taxas por registos apresentados nos termos do artigo 17.º, n.º 2, do artigo 18.º, n.^os^ 2 e 3, ou do artigo 19.º do Regulamento (CE) n.º 1907/2006](anexo-ii/taxas-por-registos-apresentados-nos-termos-do-artigo-17-o-n.md)
+
+## ANEXO III
+
+[Taxas por atualização de registos nos termos do artigo 22.º do Regulamento (CE) n.º 1907/2006](anexo-iii/taxas-por-atualizacao-de-registos-nos-termos-do-artigo-22-o.md)
+
+## ANEXO IV
+
+[Taxas por pedidos nos termos do artigo 10.º, alínea a), subalínea xi), do Regulamento (CE) n.º 1907/2006](anexo-iv/taxas-por-pedidos-nos-termos-do-artigo-10-o-alinea-a-subalin.md)
+
+## ANEXO V
+
+[Taxas e emolumentos por notificações PPORD nos termos do artigo 9.º do Regulamento (CE) n.º 1907/2006](anexo-v/taxas-e-emolumentos-por-notificacoes-ppord-nos-termos-do-art.md)
+
+## ANEXO VI
+
+[Taxas por pedido de uma autorização nos termos do artigo 62.º do Regulamento (CE) n.º 1907/2006](anexo-vi/taxas-por-pedido-de-uma-autorizacao-nos-termos-do-artigo-62.md)
+
+## ANEXO VII
+
+[Emolumentos por revisão de uma autorização nos termos do artigo 61.º do Regulamento (CE) n.º 1907/2006](anexo-vii/emolumentos-por-revisao-de-uma-autorizacao-nos-termos-do-art.md)
+
+## ANEXO VIII
+
+[Taxas por interposição de recurso nos termos do artigo 92.º do Regulamento (CE) n.º 1907/2006](anexo-viii/taxas-por-interposicao-de-recurso-nos-termos-do-artigo-92-o.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/3a25c473-05d2-4720-a457-3c764a3b24b3.0018.02/DOC_1#ntc1-L_2008107PT.01000601-E0001) [JO L 396 de 30.12.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_396_R_TOC). Rectificação no [JO L 136 de 29.5.2007, p. 3](http://publications.europa.eu/resource/oj/JOL_2007_136_R_TOC). Regulamento alterado pelo Regulamento (CE) n.º 1354/2007 do Conselho ([JO L 304 de 22.11.2007, p. 1](http://publications.europa.eu/resource/oj/JOL_2007_304_R_TOC)).
+> ([^1^](http://publications.europa.eu/resource/cellar/7c8f9391-fd77-43d3-ab29-aeb2a77154ea.0018.03/DOC_1#src.E0001)) JO L 396 de 30.12.2006, p. 1. Rectificação no JO L 136 de 29.5.2007, p. 3. Regulamento alterado pelo Regulamento (CE) n.º 1354/2007 do Conselho (JO L 304 de 22.11.2007, p. 1).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/3a25c473-05d2-4720-a457-3c764a3b24b3.0018.02/DOC_1#ntc2-L_2008107PT.01000601-E0002) [JO L 124 de 20.5.2003, p. 36](http://publications.europa.eu/resource/oj/JOL_2003_124_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/7c8f9391-fd77-43d3-ab29-aeb2a77154ea.0018.03/DOC_1#src.E0002)) JO L 124 de 20.5.2003, p. 36.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/3a25c473-05d2-4720-a457-3c764a3b24b3.0018.02/DOC_1#ntc3-L_2008107PT.01000601-E0003) [JO L 248 de 16.9.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_248_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE, Euratom) n.º 1525/2007 ([JO L 343 de 27.12.2007, p. 9](http://publications.europa.eu/resource/oj/JOL_2007_343_R_TOC)).
+> ([^3^](http://publications.europa.eu/resource/cellar/7c8f9391-fd77-43d3-ab29-aeb2a77154ea.0018.03/DOC_1#src.E0003)) JO L 248 de 16.9.2002, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE, Euratom) n.º 1525/2007 (JO L 343 de 27.12.2007, p. 9).
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/3a25c473-05d2-4720-a457-3c764a3b24b3.0018.02/DOC_1#ntc4-L_2008107PT.01000601-E0004) [JO L 257 de 27.10.1995, p. 1](http://publications.europa.eu/resource/oj/JOL_1995_257_R_TOC). Regulamento alterado pelo Regulamento (CE) n.º 1882/2003 do Parlamento Europeu e do Conselho ([JO L 284 de 31.10.2003, p. 1](http://publications.europa.eu/resource/oj/JOL_2003_284_R_TOC)).
+> ([^4^](http://publications.europa.eu/resource/cellar/7c8f9391-fd77-43d3-ab29-aeb2a77154ea.0018.03/DOC_1#src.E0004)) JO L 257 de 27.10.1995, p. 1. Regulamento alterado pelo Regulamento (CE) n.º 1882/2003 do Parlamento Europeu e do Conselho (JO L 284 de 31.10.2003, p. 1).

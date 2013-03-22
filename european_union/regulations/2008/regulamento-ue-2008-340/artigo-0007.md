@@ -16,4 +16,4 @@ Os emolumentos cobrados ao abrigo do n.º 2 são pagos no prazo de 30 dias de ca
 
 Se o pagamento não for efectuado antes de esgotado o segundo prazo, a notificação ou o pedido de prorrogação são rejeitados.
 
-5. Se uma notificação ou um pedido de prorrogação foram rejeitados por o registante não ter apresentado a informação em falta ou por não ter pago a taxa ou os emolumentos antes de esgotados os prazos, as taxas ou os emolumentos pagos por essa notificação ou esse pedido de prorrogação não são reembolsados nem creditados à pessoa que apresentou a notificação ou o pedido.
+5. Se uma notificação ou um pedido de prorrogação forem rejeitados por o fabricante, o importador ou o produtor dos artigos não ter apresentado a informação em falta ou por não ter pago a taxa ou os emolumentos antes de esgotados os prazos, as taxas ou os emolumentos pagos por essa notificação ou esse pedido de prorrogação antes das respetivas rejeições não são reembolsados nem creditados à pessoa que apresentou a notificação ou o pedido.

@@ -6,7 +6,7 @@
 
 A Agência cobra emolumentos adicionais, tal como estabelecido no anexo VII do presente regulamento, por cada utilização adicional, por cada substância adicional que satisfaça a definição de um grupo de substâncias conforme à definição da Secção 1 (5) do anexo XI do Regulamento (CE) n.º 1907/2006 e que esteja abrangida pelo relatório de revisão, e por cada entidade adicional abrangida pelo referido relatório.
 
-Para efeitos do presente n.º 2, cada cenário de exposição é considerado como uma utilização diferente.
+A Agência emite uma fatura que abranja os emolumentos de base e quaisquer emolumentos adicionais aplicáveis, incluindo em caso de relatório de revisão conjunto.
 
 3. Se o pedido for apresentado por uma média empresa ou por duas ou mais PME apenas, das quais a maior é uma média empresa, a Agência cobra emolumentos de base reduzidos e emolumentos adicionais reduzidos, tal como estabelecido no quadro 2 do anexo VII.
 
