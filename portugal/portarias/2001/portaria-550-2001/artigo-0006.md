@@ -1,9 +1,7 @@
 ###### Artigo 6.º — Registo e validação de apostas
 
-1 - Existem dois sistemas de registo e validação de apostas:
+1 - O sistema de registo e validação de apostas é informático.
 
-a) Informático;
+2 - O sistema referido no número anterior apenas pode operar nos mediadores dos jogos sociais do Estado, através dos terminais de jogo ou da plataforma de acesso multicanal, sem prejuízo da possibilidade de disponibilização direta pelo Departamento de Jogos.
 
-b) Mecânico.
-
-2 - Os sistemas referidos no número anterior apenas podem operar nos estabelecimentos autorizados pelo Departamento de Jogos para efectuar a aceitação de apostas, conforme disponham de terminal de jogo ou de máquina registadora.
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 114/2013 - Diário da República n.º 57/2013, Série I de 2013-03-21](https://diariodarepublica.pt/dr/detalhe/portaria/114-2013-259420), em vigor a partir de 2013-03-22

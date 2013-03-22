@@ -6,18 +6,12 @@
 
 3 - O sistema informático central fornecerá ao júri dos concursos e aos serviços de escrutínio informação detalhada da receita obtida e do número de prémios por categoria de cada concurso, relativamente às apostas validadas através do sistema de registo e validação informático.
 
-4 - O controlo dos prémios relativos a apostas validadas através do sistema de registo e validação informático será efectuado pelo júri dos concursos, por comparação com a cópia de segurança prevista no artigo 8.º, n.º 14, alínea b), prevalecendo esta em caso de dúvida.
+4 - O controlo dos prémios relativos a apostas validadas através do sistema de registo e validação informático será efetuado pelo júri dos concursos, por comparação com a cópia de segurança prevista no artigo 8.º, n.º 18, alínea b), prevalecendo esta em caso de dúvida.
 
-5 - Todas as apostas que participaram nos concursos através do sistema de registo e validação mecânico serão igualmente escrutinadas, gerando-se uma lista provisória de apostas premiadas, classificadas por categorias.
+5 - O controlo das apostas premiadas será feito:
 
-6 - A lista provisória de apostas premiadas referida no número anterior é obtida por comparação das apostas apuradas como premiadas com as correspondentes imagens do microfilme.
+a) Por amostragem, quando os respetivos valores forem inferiores a (euro) 5.000;
 
-7 - O controlo das apostas premiadas será feito:
+b) Diretamente pelo júri dos concursos, quando iguais ou superiores a (euro) 5.000.
 
-a) Por amostragem, quando os respectivos valores forem inferiores a (euro) 1000;
-
-b) Na totalidade, quando iguais ou superiores a (euro) 1000;
-
-c) Directamente pelo júri dos concursos, quando iguais ou superiores a (euro) 2500.
-
-8 - Concluído o controlo de prémios das apostas registadas através do sistema de registo e validação mecânico, o júri dos concursos transferirá a informação detalhada sobre as quantidades de prémios por categorias aos serviços de escrutínio para que o sistema de registo e validação informático integre os resultados de ambos os sistemas de registo e validação de apostas e procedam à identificação do valor que corresponder a cada aposta premiada.
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 114/2013 - Diário da República n.º 57/2013, Série I de 2013-03-21](https://diariodarepublica.pt/dr/detalhe/portaria/114-2013-259420), em vigor a partir de 2013-03-22

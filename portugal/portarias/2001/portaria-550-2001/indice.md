@@ -14,11 +14,11 @@
 
 [Artigo 6.º — Registo e validação de apostas](artigo-0006.md)
 
-[Artigo 7.º — Mediadores dos jogos](artigo-0007.md)
+[Artigo 7.º — Mediadores dos jogos sociais do Estado](artigo-0007.md)
 
 [Artigo 8.º — Sistema de registo e validação informático](artigo-0008.md)
 
-[Artigo 9.º — Sistema de registo e validação mecânico](artigo-0009.md)
+[Artigo 9.º — Cartão de Jogador](artigo-0009.md)
 
 [Artigo 10.º — Microfilmagem](artigo-0010.md)
 
