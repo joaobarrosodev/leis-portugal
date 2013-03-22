@@ -22,6 +22,8 @@
 
 [Artigo 10.º — Cessação definitiva das actividades de pesca no âmbito de PAF](artigo-0010.md)
 
+[Artigo 10.º-A — Forma e prazos da cessação definitiva das actividades de pesca](artigo-0010-a.md)
+
 [Artigo 11.º — Investimentos a bordo e selectividade no âmbito de PAF](artigo-0011.md)
 
 [Artigo 12.º — Compensações sócio-económicas](artigo-0012.md)
@@ -29,6 +31,8 @@
 [Artigo 13.º — Actividade das embarcações](artigo-0013.md)
 
 [Artigo 14.º — Transição de projectos](artigo-0014.md)
+
+[Artigo 14.º-A — Disposições transitórias](artigo-0014-a.md)
 
 [Artigo 15.º — Disposição final](artigo-0015.md)
 
