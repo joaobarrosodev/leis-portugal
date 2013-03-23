@@ -189,3 +189,5 @@
 [Artigo 83.º — Regulamentação](artigo-0083.md)
 
 [Artigo 84.º — Entrada em vigor](artigo-0084.md)
+
+[Assinatura](assinatura.md)

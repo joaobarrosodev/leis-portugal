@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-09-16 | Lei n.º 112/2009 |
+| 2013-03-23 | Declaração de Retificação n.º 15/2013 e mais 1 ato |
