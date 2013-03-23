@@ -402,7 +402,7 @@
 
 [Artigo 153.º — (Desempenho da função de perito)](codigo-de-processo-penal/artigo-0153.md)
 
-[Artigo 154.º — (Despacho que ordena a perícia)](codigo-de-processo-penal/artigo-0154.md)
+[Artigo 154.º — Despacho que ordena a perícia](codigo-de-processo-penal/artigo-0154.md)
 
 [Artigo 155.º — (Consultores técnicos)](codigo-de-processo-penal/artigo-0155.md)
 
@@ -890,9 +890,9 @@
 
 [Artigo 355.º — (Proibição de valoração de provas)](codigo-de-processo-penal/artigo-0355.md)
 
-[Artigo 356.º — (Leitura permitida de autos e declarações)](codigo-de-processo-penal/artigo-0356.md)
+[Artigo 356.º — Reprodução ou leitura permitidas de autos e declarações](codigo-de-processo-penal/artigo-0356.md)
 
-[Artigo 357.º — (Leitura permitida de declarações do arguido)](codigo-de-processo-penal/artigo-0357.md)
+[Artigo 357.º — Reprodução ou leitura permitidas de declarações do arguido](codigo-de-processo-penal/artigo-0357.md)
 
 [Artigo 358.º — (Alteração não substancial dos factos descritos na acusação ou na pronúncia)](codigo-de-processo-penal/artigo-0358.md)
 
