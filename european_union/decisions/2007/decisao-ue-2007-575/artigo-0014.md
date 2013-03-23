@@ -1,4 +1,6 @@
-###### Artigo 14.º — Repartição anual dos recursos para as acções elegíveis nos Estados-Membros
+###### Artigo 14.º
+
+Repartição anual dos recursos para as acções elegíveis nos Estados-Membros
 
 1. Cada Estado-Membro recebe, a partir da dotação anual do Fundo, o montante fixo de EUR 300 000.
 
@@ -16,7 +18,7 @@ b) Numa percentagem de 50 %, proporcionalmente ao número de nacionais de paíse
 
 a) Os nacionais de países terceiros a quem tenha sido recusada a entrada quando se encontravam numa zona de trânsito de um Estado-Membro;
 
-b) Os nacionais de países terceiros que um Estado-Membro deva fazer regressar a outro Estado-Membro, designadamente por força do Regulamento (CE) n.º 343/2003 do Conselho, de 18 de Fevereiro de 2003, que estabelece os critérios e mecanismos de determinação do Estado-Membro responsável pela análise de um pedido de asilo apresentado num dos Estados-Membros por um nacional de um país terceiro [([^18])](http://publications.europa.eu/resource/cellar/a8fa18a2-5eab-43b8-be01-6b92c78ecdfa.0018.02/DOC_1#ntr18-L_2007144PT.01004501-E0018).
+b) Os nacionais de países terceiros que um Estado-Membro deva fazer regressar a outro Estado-Membro, designadamente por força do Regulamento (CE) n.º 343/2003 do Conselho, de 18 de Fevereiro de 2003, que estabelece os critérios e mecanismos de determinação do Estado-Membro responsável pela análise de um pedido de asilo apresentado num dos Estados-Membros por um nacional de um país terceiro ([^18^](http://publications.europa.eu/resource/cellar/ded61aba-ec82-4aa5-8bfa-4665f07cb11f.0018.03/DOC_1#E0018)).
 
 4. Os valores de referência são as últimas estatísticas elaboradas pela Comissão (Eurostat), com base nos dados recolhidos pelos Estados-Membros de acordo com a legislação comunitária.
 

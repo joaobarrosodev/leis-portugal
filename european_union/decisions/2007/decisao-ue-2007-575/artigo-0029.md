@@ -1,8 +1,10 @@
-###### Artigo 29.º — Autoridade de certificação
+###### Artigo 29.º
+
+Autoridade de certificação
 
 1. Cabe à autoridade de certificação:
 
-a) Certificar que: i) A declaração de despesas é exacta, resulta de sistemas de contabilidade fiáveis e se baseia em documentos comprovativos verificáveis; ii) As despesas declaradas são conformes com as regras comunitárias e nacionais aplicáveis e foram efectuadas a título de acções seleccionadas de acordo com os critérios aplicáveis ao programa e no respeito das regras comunitárias e nacionais aplicáveis;
+a) Certificar que:
 
 i) A declaração de despesas é exacta, resulta de sistemas de contabilidade fiáveis e se baseia em documentos comprovativos verificáveis;
 
