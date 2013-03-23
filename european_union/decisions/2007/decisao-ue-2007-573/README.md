@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-06-06 | Decisão n. o 573/2007/CE do Parlamento Europeu e do Conselho, de 23 de Maio de 2007 |
 | 2010-06-17 | DECISÃO N. o 458/2010/UE |
 | 2012-03-31 | DECISÃO N. o 281/2012/UE |
+| 2013-03-23 | DECISÃO N. o 258/2013/UE |
