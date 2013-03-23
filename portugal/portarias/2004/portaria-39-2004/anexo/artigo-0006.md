@@ -6,10 +6,12 @@
 
 3 - Os prognósticos fazem-se pela marcação de uma cruz «X», cujo ponto de intersecção deverá estar dentro dos rectângulos, sem prejuízo do disposto no número seguinte.
 
-4 - Os prognósticos podem ser digitados directamente no terminal pelo mediador dos jogos da Santa Casa da Misericórdia de Lisboa, pelo apostador em periférico directamente ligado ao terminal, ou através da utilização de outros meios e suportes de registo de apostas, nomeadamente a Internet, telefone móvel ou fixo, televisão ou outro, nos termos de diploma legal próprio.
+4 - Os prognósticos podem ser digitados diretamente no terminal pelo mediador dos jogos sociais do Estado, pelo apostador em periférico diretamente ligado ao terminal, ou através da utilização de outros meios e suportes de registo de apostas, nomeadamente a Internet, telefone móvel ou fixo, televisão ou outro, nos termos de diploma legal próprio..
 
 5 - Os prognósticos para cada concurso recaem sobre o resultado final dos 13 jogos base, sendo o prognóstico do jogo Super 14, um único, e servirá para todas as apostas do bilhete.
 
-6 - Os resultados a prognosticar podem ser os verificados na primeira parte de todos ou alguns dos jogos do concurso, devendo tal modalidade constar claramente nos bilhetes e ser divulgada publicamente pela direcção do Departamento de Jogos.
+6 - Os resultados a prognosticar podem ser os verificados na primeira parte de todos ou alguns dos jogos do concurso, devendo tal modalidade constar claramente nos bilhetes e ser divulgada publicamente pelo Departamento de Jogos.
 
 7 - Além dos 13 jogos base, devidamente ordenados na grelha, e do jogo Super 14, o Departamento de Jogos indicará e publicitará três jogos de reserva, que em caso de necessidade substituirão os jogos referidos, pela ordem em que estão indicados, sendo o primeiro jogo de reserva utilizado para substituir o jogo que tiver na grelha do bilhete a numeração mais baixa e assim sucessivamente.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 116/2013 - Diário da República n.º 58/2013, Série I de 2013-03-22](https://diariodarepublica.pt/dr/detalhe/portaria/116-2013-259403), em vigor a partir de 2013-03-23

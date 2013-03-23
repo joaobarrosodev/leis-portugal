@@ -14,7 +14,7 @@
 
 7 - Este sorteio habilitará os órgãos de comunicação social participantes a um prémio.
 
-8 - As normas e os prémios a que se habilitam os órgãos de comunicação social participantes são definidos em regulamento autónomo aprovado pela direcção do Departamento de Jogos.
+8 - As normas e os prémios a que se habilitam os órgãos de comunicação social participantes são definidos em regulamento autónomo aprovado pelo Departamento de Jogos.
 
 9 - Quando nenhum órgão de comunicação social envie os prognósticos referidos no n.º 6, a proporção será encontrada com base nos resultados verificados entre as equipas em causa nos últimos três anos.
 
@@ -29,5 +29,7 @@ a) Quando o resultado do sorteio do jogo base determinar o símbolo '1', será e
 b) Quando o resultado do sorteio do jogo base determinar o símbolo 'X', será extraída uma de três bolas marcadas com os resultados 0-0, 1-1 e M-M;
 
 c) Quando o resultado do sorteio do jogo base determinar o símbolo '2', será extraída uma de quatro bolas marcadas com os resultados 0-1, 0-M, 1-M e M-M.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 116/2013 - Diário da República n.º 58/2013, Série I de 2013-03-22](https://diariodarepublica.pt/dr/detalhe/portaria/116-2013-259403), em vigor a partir de 2013-03-23
 
 > Alterado pelo/a [Portaria n.º 237/2004 - Diário da República n.º 53/2004, Série I-B de 2004-03-03](https://diariodarepublica.pt/dr/detalhe/portaria/237-2004-551662), em vigor a partir de 2004-03-04

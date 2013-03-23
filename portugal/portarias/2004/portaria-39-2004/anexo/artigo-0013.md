@@ -2,7 +2,7 @@
 
 1 - As apostas efectuadas mediante a utilização de bilhetes só poderão ser validadas se forem utilizados bilhetes emitidos para o efeito pelo Departamento de Jogos.
 
-2 - Os bilhetes referidos no número anterior estão à disposição dos concorrentes nos estabelecimentos autorizados.
+2 - Os bilhetes referidos no número anterior estão à disposição dos jogadores nos mediadores dos jogos sociais do Estado.
 
 3 - Dos bilhetes consta um extracto das regras essenciais de participação no jogo e pagamento dos prémios.
 
@@ -22,6 +22,8 @@ c) Extraordinários - destinados aos concursos extraordinários, com ou sem a in
 
 8 - Nos bilhetes figuram dois rectângulos para participação no concurso semanal do JOKER, um com a palavra «SIM» e outro com a palavra «NÃO».
 
-9 - Em situações especiais, a decidir pela direcção do Departamento de Jogos, os bilhetes dos concursos extraordinárias poderão não incluir a possibilidade de participação no JOKER.
+9 - Em situações especiais, a decidir pelo Departamento de Jogos, os bilhetes dos concursos extraordinárias poderão não incluir a possibilidade de participação no JOKER.
 
 10 - Sem prejuízo do disposto no número anterior, cada bilhete tem pré-impresso o número do JOKER, que consiste num número de impressão de sete algarismos.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 116/2013 - Diário da República n.º 58/2013, Série I de 2013-03-22](https://diariodarepublica.pt/dr/detalhe/portaria/116-2013-259403), em vigor a partir de 2013-03-23

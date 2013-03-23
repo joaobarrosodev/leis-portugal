@@ -24,9 +24,11 @@
 
 [Artigo 10.º — Registo e validação de apostas](anexo/artigo-0010.md)
 
-[Artigo 11.º — Mediadores dos jogos](anexo/artigo-0011.md)
+[Artigo 11.º — Mediadores dos jogos sociais do Estado](anexo/artigo-0011.md)
 
 [Artigo 12.º — Sistema de registo e validação de apostas](anexo/artigo-0012.md)
+
+[Artigo 12.º-A — Cartão de Jogador](anexo/artigo-0012-a.md)
 
 [Artigo 13.º — Bilhetes](anexo/artigo-0013.md)
 
