@@ -11,3 +11,7 @@
 5 - As vítimas e as pessoas referidas no n.º 2 prestam o seu consentimento aos serviços encarregados da execução dos meios técnicos de controlo à distância por simples declaração escrita, que o enviam posteriormente ao juiz.
 
 6 - Os consentimentos previstos neste artigo são revogáveis a todo o tempo.
+
+7 - Não se aplica o disposto nos números anteriores sempre que o juiz, de forma fundamentada, determine que a utilização de meios técnicos de controlo à distância é imprescindível para a proteção dos direitos da vítima.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 19/2013 - Diário da República n.º 37/2013, Série I de 2013-02-21](https://diariodarepublica.pt/dr/detalhe/lei/19-2013-258498), em vigor a partir de 2013-03-23
