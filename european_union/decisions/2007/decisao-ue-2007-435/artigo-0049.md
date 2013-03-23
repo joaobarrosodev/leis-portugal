@@ -1,4 +1,6 @@
-###### Artigo 49.º — Relatório final sobre a execução do programa anual
+###### Artigo 49.º
+
+Relatório final sobre a execução do programa anual
 
 1. A fim de poder dar uma imagem clara da execução do programa, o relatório final sobre a execução do programa anual deve incluir os seguintes elementos:
 
@@ -6,7 +8,7 @@ a) A execução financeira e operacional do programa anual;
 
 b) Os progressos realizados no que respeita à execução do programa plurianual e das suas prioridades em relação aos seus objectivos específicos verificáveis incluindo, sempre que possível, uma quantificação dos indicadores;
 
-c) As medidas tomadas pela autoridade responsável tendo em vista assegurar a qualidade e a eficácia da execução, em especial: i) as medidas de acompanhamento e de avaliação, incluindo disposições em matéria de recolha de dados, ii) uma síntese dos problemas mais importantes registados durante a execução do programa operacional e das eventuais medidas adoptadas, iii) a utilização da assistência técnica;
+c) As medidas tomadas pela autoridade responsável tendo em vista assegurar a qualidade e a eficácia da execução, em especial:
 
 i) as medidas de acompanhamento e de avaliação, incluindo disposições em matéria de recolha de dados,
 

@@ -1,4 +1,6 @@
-###### Artigo 12.º. — Repartição anual dos recursos para as acções elegíveis nos Estados-Membros
+###### Artigo 12.º.
+
+Repartição anual dos recursos para as acções elegíveis nos Estados-Membros
 
 1. Cada Estado-Membro recebe, a partir da dotação anual do Fundo, o montante fixo de 500 000 EUR.
 
@@ -14,9 +16,9 @@ b) Numa percentagem de 60 %, proporcionalmente ao número de nacionais de paíse
 
 a) Os trabalhadores sazonais, tal como definidos na legislação nacional;
 
-b) Os nacionais de países terceiros admitidos para efeitos de estudos, de intercâmbio de estudantes, de formação não remunerada ou de voluntariado, em conformidade com a Directiva 2004/114/CE do Conselho [([^12])](http://publications.europa.eu/resource/cellar/569026ce-8f9b-4610-9665-3386a0cdee7f.0018.02/DOC_1#ntr12-L_2007168PT.01001801-E0012);
+b) Os nacionais de países terceiros admitidos para efeitos de estudos, de intercâmbio de estudantes, de formação não remunerada ou de voluntariado, em conformidade com a Directiva 2004/114/CE do Conselho ([^12^](http://publications.europa.eu/resource/cellar/210be297-8994-4eaa-be70-1900cdd87230.0018.03/DOC_1#E0012));
 
-c) Os nacionais de países terceiros admitidos para efeitos de investigação científica, em conformidade com a Directiva 2005/71/CE do Conselho [([^13])](http://publications.europa.eu/resource/cellar/569026ce-8f9b-4610-9665-3386a0cdee7f.0018.02/DOC_1#ntr13-L_2007168PT.01001801-E0013);
+c) Os nacionais de países terceiros admitidos para efeitos de investigação científica, em conformidade com a Directiva 2005/71/CE do Conselho ([^13^](http://publications.europa.eu/resource/cellar/210be297-8994-4eaa-be70-1900cdd87230.0018.03/DOC_1#E0013));
 
 d) Os nacionais de países terceiros que tenham beneficiado da renovação de uma autorização emitida por um Estado-Membro ou de uma alteração de estatuto, incluindo os nacionais de países terceiros que tenham obtido o estatuto de residentes de longa duração, em conformidade com a Directiva 2003/109/CE.
 
