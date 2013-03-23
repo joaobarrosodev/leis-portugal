@@ -478,7 +478,9 @@
 
 [Artigo 172.º-A — Processo de homologação](anexo/artigo-0172-a.md)
 
-### Capítulo V — Liberdade condicional
+### Capítulo V — Liberdade condicional e execução da pena acessória de expulsão
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 21/2013 - Diário da República n.º 37/2013, Série I de 2013-02-21](https://diariodarepublica.pt/dr/detalhe/lei/21-2013-258494), em vigor a partir de 2013-03-23, produz efeitos a partir de 2013-03-23
 
 #### Secção I — Concessão
 
@@ -517,6 +519,16 @@
 #### Secção III — Período de adaptação à liberdade condicional
 
 [Artigo 188.º — Adaptação à liberdade condicional](anexo/artigo-0188.md)
+
+#### Secção IV — Execução da pena acessória de expulsão
+
+> Aditado pelo/a Artigo 3.º do/a [Lei n.º 21/2013 - Diário da República n.º 37/2013, Série I de 2013-02-21](https://diariodarepublica.pt/dr/detalhe/lei/21-2013-258494), em vigor a partir de 2013-03-23, produz efeitos a partir de 2013-03-23
+
+[Artigo 188.º-A — Execução da pena de expulsão](anexo/artigo-0188-a.md)
+
+[Artigo 188.º-B — Audição do recluso e decisão](anexo/artigo-0188-b.md)
+
+[Artigo 188.º-C — Notificação da decisão e recurso](anexo/artigo-0188-c.md)
 
 ### Capítulo VI — Licença de saída jurisdicional
 
