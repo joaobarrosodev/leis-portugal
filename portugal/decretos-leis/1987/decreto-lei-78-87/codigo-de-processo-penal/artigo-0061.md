@@ -26,11 +26,13 @@ i) Recorrer, nos termos da lei, das decisões que lhe forem desfavoráveis.
 
 a) Comparecer perante o juiz, o Ministério Público ou os órgãos de polícia criminal sempre que a lei o exigir e para tal tiver sido devidamente convocado;
 
-b) Responder com verdade às perguntas feitas por entidade competente sobre a sua identidade e, quando a lei o impuser, sobre os seus antecedentes criminais;
+b) Responder com verdade às perguntas feitas por entidade competente sobre a sua identidade;
 
 c) Prestar termo de identidade e residência logo que assuma a qualidade de arguido;
 
 d) Sujeitar-se a diligências de prova e a medidas de coacção e garantia patrimonial especificadas na lei e ordenadas e efectuadas por entidade competente.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 20/2013 - Diário da República n.º 37/2013, Série I de 2013-02-21](https://diariodarepublica.pt/dr/detalhe/lei/20-2013-258493), em vigor a partir de 2013-03-23
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2007 - Diário da República n.º 166/2007, Série I de 2007-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2007-641082), em vigor a partir de 2007-09-15
 

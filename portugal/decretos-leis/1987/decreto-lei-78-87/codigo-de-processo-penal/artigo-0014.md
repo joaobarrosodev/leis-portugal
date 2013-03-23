@@ -4,9 +4,11 @@
 
 2 - Compete, ainda, ao tribunal colectivo julgar os processos que, não devendo ser julgados pelo tribunal singular, respeitarem a crimes:
 
-a) Dolosos ou agravados pelo resultado, quando for elemento do tipo a morte de uma pessoa; ou
+a) Dolosos ou agravados pelo resultado, quando for elemento do tipo a morte de uma pessoa e não devam ser julgados em processo sumário; ou
 
-b) Cuja pena máxima, abstractamente aplicável, seja superior a cinco anos de prisão, mesmo quando, no caso de concurso de infracções, seja inferior o limite máximo correspondente a cada crime.
+b) Cuja pena máxima, abstratamente aplicável, seja superior a 5 anos de prisão mesmo quando, no caso de concurso de infrações, seja inferior o limite máximo correspondente a cada crime e não devam ser julgados em processo sumário.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 20/2013 - Diário da República n.º 37/2013, Série I de 2013-02-21](https://diariodarepublica.pt/dr/detalhe/lei/20-2013-258493), em vigor a partir de 2013-03-23
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2007 - Diário da República n.º 166/2007, Série I de 2007-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2007-641082), em vigor a partir de 2007-09-15
 

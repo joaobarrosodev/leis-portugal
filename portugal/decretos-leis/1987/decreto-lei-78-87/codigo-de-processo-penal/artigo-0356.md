@@ -1,4 +1,4 @@
-###### Artigo 356.º — (Leitura permitida de autos e declarações)
+###### Artigo 356.º — Reprodução ou leitura permitidas de autos e declarações
 
 1 - Só é permitida a leitura em audiência de autos:
 
@@ -14,13 +14,13 @@ b) Se o Ministério Público, o arguido e o assistente estiverem de acordo no su
 
 c) Tratando-se de declarações obtidas mediante rogatórias ou precatórias legalmente permitidas.
 
-3 - É também permitida a leitura de declarações anteriormente prestadas perante o juiz:
+3 - É também permitida a reprodução ou leitura de declarações anteriormente prestadas perante autoridade judiciária:
 
 a) Na parte necessária ao avivamento da memória de quem declarar na audiência que já não recorda certos factos; ou
 
 b) Quando houver, entre elas e as feitas em audiência, contradições ou discrepâncias.
 
-4 - É ainda permitida a leitura de declarações prestadas perante o juiz ou o Ministério Público, se os declarantes não tiverem podido comparecer por falecimento, anomalia psíquica superveniente ou impossibilidade duradoira.
+4 - É permitida a reprodução ou leitura de declarações prestadas perante a autoridade judiciária se os declarantes não tiverem podido comparecer por falecimento, anomalia psíquica superveniente ou impossibilidade duradoira, designadamente se, esgotadas as diligências para apurar o seu paradeiro, não tiver sido possível a sua notificação para comparecimento.
 
 5 - Verificando-se o pressuposto do n.º 2, alínea b), a leitura pode ter lugar mesmo que se trate de declarações prestadas perante o Ministério Público ou perante órgãos de polícia criminal.
 
@@ -31,5 +31,7 @@ b) Quando houver, entre elas e as feitas em audiência, contradições ou discre
 8 - A visualização ou a audição de gravações de actos processuais só é permitida quando o for a leitura do respectivo auto nos termos dos números anteriores.
 
 9 - A permissão de uma leitura, visualização ou audição e a sua justificação legal ficam a constar da acta, sob pena de nulidade.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 20/2013 - Diário da República n.º 37/2013, Série I de 2013-02-21](https://diariodarepublica.pt/dr/detalhe/lei/20-2013-258493), em vigor a partir de 2013-03-23
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2007 - Diário da República n.º 166/2007, Série I de 2007-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2007-641082), em vigor a partir de 2007-09-15

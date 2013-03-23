@@ -16,6 +16,8 @@ e) Os actos relativos à concessão da liberdade condicional, quando se encontra
 
 f) Os actos de mero expediente, bem como as decisões das autoridades judiciárias, sempre que necessário.
 
+g) Os atos considerados urgentes em legislação especial.
+
 3 - O interrogatório do arguido não pode ser efectuado entre as 0 e as 7 horas, salvo em acto seguido à detenção:
 
 a) Nos casos da alínea a) do n.º 5 do artigo 174.º; ou
@@ -25,6 +27,8 @@ b) Quando o próprio arguido o solicite.
 4 - O interrogatório do arguido tem a duração máxima de quatro horas, podendo ser retomado, em cada dia, por uma só vez e idêntico prazo máximo, após um intervalo mínimo de sessenta minutos.
 
 5 - São nulas, não podendo ser utilizadas como prova, as declarações prestadas para além dos limites previstos nos n.os 3 e 4.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 20/2013 - Diário da República n.º 37/2013, Série I de 2013-02-21](https://diariodarepublica.pt/dr/detalhe/lei/20-2013-258493), em vigor a partir de 2013-03-23
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 26/2010 - Diário da República n.º 168/2010, Série I de 2010-08-30](https://diariodarepublica.pt/dr/detalhe/lei/26-2010-343929), em vigor a partir de 2010-10-29
 

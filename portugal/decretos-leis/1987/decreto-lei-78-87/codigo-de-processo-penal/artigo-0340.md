@@ -8,8 +8,12 @@
 
 4 - Os requerimentos de prova são ainda indeferidos se for notório que:
 
-a) As provas requeridas são irrelevantes ou supérfluas;
+a) As provas requeridas já podiam ter sido juntas ou arroladas com a acusação ou a contestação, exceto se o tribunal entender que são indispensáveis à descoberta da verdade e boa decisão da causa;
 
-b) O meio de prova é inadequado, de obtenção impossível ou muito duvidosa; ou
+b) As provas requeridas são irrelevantes ou supérfluas;
 
-c) O requerimento tem finalidade meramente dilatória.
+c) O meio de prova é inadequado, de obtenção impossível ou muito duvidosa; ou
+
+d) O requerimento tem finalidade meramente dilatória.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 20/2013 - Diário da República n.º 37/2013, Série I de 2013-02-21](https://diariodarepublica.pt/dr/detalhe/lei/20-2013-258493), em vigor a partir de 2013-03-23

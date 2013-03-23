@@ -14,7 +14,11 @@ c) De que as posteriores notificações serão feitas por via postal simples par
 
 d) De que o incumprimento do disposto nas alíneas anteriores legitima a sua representação por defensor em todos os actos processuais nos quais tenha o direito ou o dever de estar presente e bem assim a realização da audiência na sua ausência, nos termos do artigo 333.º
 
+e) De que, em caso de condenação, o termo de identidade e residência só se extinguirá com a extinção da pena.
+
 4 - A aplicação da medida referida neste artigo é sempre cumulável com qualquer outra das previstas no presente livro.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 20/2013 - Diário da República n.º 37/2013, Série I de 2013-02-21](https://diariodarepublica.pt/dr/detalhe/lei/20-2013-258493), em vigor a partir de 2013-03-23
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 320-C/2000 - Diário da República n.º 288/2000, 2º Suplemento, Série I-A de 2000-12-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-c-2000-393231), em vigor a partir de 2001-01-01
 

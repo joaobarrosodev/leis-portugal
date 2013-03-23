@@ -4,7 +4,7 @@
 
 2 - Se, na vista a que se refere o artigo anterior, o Ministério Público não se limitar a apor o seu visto, o arguido e os demais sujeitos processuais afectados pela interposição do recurso são notificados para, querendo, responder no prazo de 10 dias.
 
-3 - Se a motivação do recurso não contiver conclusões ou destas não for possível deduzir total ou parcialmente as indicações previstas nos n.os 2 a 5 do artigo 412.º, o relator convida o recorrente a apresentar, completar ou esclarecer as conclusões formuladas, no prazo de 10 dias, sob pena de o recurso ser rejeitado ou não ser conhecido na parte afectada.
+3 - Se das conclusões do recurso não for possível deduzir total ou parcialmente as indicações previstas nos n.os 2 a 5 do artigo 412.º, o relator convida o recorrente a completar ou esclarecer as conclusões formuladas, no prazo de 10 dias, sob pena de o recurso ser rejeitado ou não ser conhecido na parte afetada. Se a motivação do recurso não contiver as conclusões e não tiver sido formulado o convite a que se refere o n.º 2 do artigo 411.º, o relator convida o recorrente a apresentá-las em 10 dias, sob pena de o recurso ser rejeitado.
 
 4 - O aperfeiçoamento previsto no número anterior não permite modificar o âmbito do recurso que tiver sido fixado na motivação.
 
@@ -31,6 +31,8 @@ b) Se há provas a renovar e pessoas que devam ser convocadas.
 9 - Quando o recurso deva ser julgado em conferência, o relator elabora um projecto de acórdão no prazo de 15 dias a contar da data em que o processo lhe for concluso nos termos dos n.os 1, 2 ou 5.
 
 10 - A reclamação prevista no n.º 8 é apreciada conjuntamente com o recurso, quando este deva ser julgado em conferência.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 20/2013 - Diário da República n.º 37/2013, Série I de 2013-02-21](https://diariodarepublica.pt/dr/detalhe/lei/20-2013-258493), em vigor a partir de 2013-03-23
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2007 - Diário da República n.º 166/2007, Série I de 2007-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2007-641082), em vigor a partir de 2007-09-15
 
