@@ -8,6 +8,14 @@
 
 [Artigo 3.º — Entrada em vigor](artigo-0003.md)
 
+## Regulamento da Lotaria Nacional
+
+[Artigo 1.º — Objecto](regulamento-da-lotaria-nacional/artigo-0001.md)
+
+[Artigo 2.º — Lotaria Nacional](regulamento-da-lotaria-nacional/artigo-0002.md)
+
+[Artigo 3.º — Emissões de bilhetes](regulamento-da-lotaria-nacional/artigo-0003.md)
+
 [Artigo 4.º — Bilhetes e fracções desmaterializados](regulamento-da-lotaria-nacional/artigo-0004.md)
 
 [Artigo 5.º — Características especiais dos bilhetes](regulamento-da-lotaria-nacional/artigo-0005.md)

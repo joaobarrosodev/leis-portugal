@@ -20,7 +20,7 @@ d) Número de fracções que constituem cada bilhete, se as houver;
 
 e) Preço de venda ao público;
 
-f) Quantidade, valor unitário e valor global dos prémios a atribuir.
+f) Quantidade, valor unitário e valor global dos prémios a atribuir, anunciados pelo seu valor ilíquido.
 
 4 - O Departamento de Jogos determina e disponibiliza ao público, até 40 dias antes da respectiva extracção, os números dos bilhetes físicos e desmaterializados da emissão.
 
@@ -35,3 +35,5 @@ f) Quantidade, valor unitário e valor global dos prémios a atribuir.
 9 - As extracções dos números premiados da Lotaria Nacional realizam-se na sala de extracções da Lotaria Nacional, ou noutro local indicado, no dia e hora constantes dos planos de emissão e de prémios, e regem-se pelas normas deste Regulamento e pelas normas de cada sorteio aprovadas conjuntamente com os planos referidos, sem prejuízo do disposto no número seguinte.
 
 10 - O Departamento de Jogos pode determinar que as extracções da Lotaria Nacional se realizem fora da sala de extracções ou em local diferente do inicialmente indicado, por aviso afixado nos locais e meios de estilo, e mediante divulgação através dos mediadores dos jogos sociais do Estado, dos órgãos de comunicação social, pela Internet e por quaisquer outros meios julgados adequados.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 115/2013 - Diário da República n.º 58/2013, Série I de 2013-03-22](https://diariodarepublica.pt/dr/detalhe/portaria/115-2013-259402), em vigor a partir de 2013-03-23
