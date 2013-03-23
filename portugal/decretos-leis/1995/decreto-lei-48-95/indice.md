@@ -940,11 +940,15 @@
 
 ### Capítulo II — Dos crimes contra a autoridade pública
 
-#### Secção I — Da resistência e desobediência à autoridade pública
+#### Secção I — Da resistência, desobediência e falsas declarações à autoridade pública
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 19/2013 - Diário da República n.º 37/2013, Série I de 2013-02-21](https://diariodarepublica.pt/dr/detalhe/lei/19-2013-258498), em vigor a partir de 2013-03-23
 
 [Artigo 347.º — Resistência e coacção sobre funcionário](codigo-penal/artigo-0347.md)
 
 [Artigo 348.º — Desobediência](codigo-penal/artigo-0348.md)
+
+[Artigo 348.º-A — Falsas declarações](codigo-penal/artigo-0348-a.md)
 
 #### Secção II — Da tirada e evasão de presos e do não cumprimento de obrigações impostas por sentença criminal
 

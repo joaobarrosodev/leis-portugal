@@ -14,7 +14,7 @@ d) Empregar tortura ou acto de crueldade para aumentar o sofrimento da vítima;
 
 e) Ser determinado por avidez, pelo prazer de matar ou de causar sofrimento, para excitação ou para satisfação do instinto sexual ou por qualquer motivo torpe ou fútil;
 
-f) Ser determinado por ódio racial, religioso, político ou gerado pela cor, origem étnica ou nacional, pelo sexo ou pela orientação sexual da vítima;
+f) Ser determinado por ódio racial, religioso, político ou gerado pela cor, origem étnica ou nacional, pelo sexo, pela orientação sexual ou pela identidade de género da vítima;
 
 g) Ter em vista preparar, facilitar, executar ou encobrir um outro crime, facilitar a fuga ou assegurar a impunidade do agente de um crime;
 
@@ -27,6 +27,8 @@ j) Agir com frieza de ânimo, com reflexão sobre os meios empregados ou ter per
 l) Praticar o facto contra membro de órgão de soberania, do Conselho de Estado, Representante da República, magistrado, membro de órgão do governo próprio das Regiões Autónomas, Provedor de Justiça, governador civil, membro de órgão das autarquias locais ou de serviço ou organismo que exerça autoridade pública, comandante de força pública, jurado, testemunha, advogado, todos os que exerçam funções no âmbito de procedimentos de resolução extrajudicial de conflitos, agente das forças ou serviços de segurança, funcionário público, civil ou militar, agente de força pública ou cidadão encarregado de serviço público, docente, examinador ou membro de comunidade escolar, ou ministro de culto religioso, juiz ou árbitro desportivo sob a jurisdição das federações desportivas, no exercício das suas funções ou por causa delas;
 
 m) Ser funcionário e praticar o facto com grave abuso de autoridade.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 19/2013 - Diário da República n.º 37/2013, Série I de 2013-02-21](https://diariodarepublica.pt/dr/detalhe/lei/19-2013-258498), em vigor a partir de 2013-03-23
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/59-2007-640142), em vigor a partir de 2007-09-15
 

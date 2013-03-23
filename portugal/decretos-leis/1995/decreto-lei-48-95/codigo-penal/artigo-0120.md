@@ -10,10 +10,20 @@ c) Vigorar a declaração de contumácia; ou
 
 d) A sentença não puder ser notificada ao arguido julgado na ausência;
 
-e) O delinquente cumprir no estrangeiro pena ou medida de segurança privativas da liberdade.
+e) A sentença condenatória, após notificação ao arguido, não transitar em julgado;
+
+f) O delinquente cumprir no estrangeiro pena ou medida de segurança privativas da liberdade.
 
 2 - No caso previsto na alínea b) do número anterior a suspensão não pode ultrapassar 3 anos.
 
-3 - A prescrição volta a correr a partir do dia em que cessar a causa da suspensão.
+3 - No caso previsto na alínea c) do n.º 1 a suspensão não pode ultrapassar o prazo normal de prescrição.
+
+4 - No caso previsto na alínea e) do n.º 1 a suspensão não pode ultrapassar 5 anos, elevando-se para 10 anos no caso de ter sido declarada a excecional complexidade do processo.
+
+5 - Os prazos a que alude o número anterior são elevados para o dobro se tiver havido recurso para o Tribunal Constitucional.
+
+6 - A prescrição volta a correr a partir do dia em que cessar a causa da suspensão.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 19/2013 - Diário da República n.º 37/2013, Série I de 2013-02-21](https://diariodarepublica.pt/dr/detalhe/lei/19-2013-258498), em vigor a partir de 2013-03-23
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 65/98 - Diário da República n.º 202/1998, Série I-A de 1998-09-02](https://diariodarepublica.pt/dr/detalhe/lei/65-1998-566854), em vigor a partir de 1998-09-07

@@ -22,6 +22,8 @@ i) Deixando a vítima em difícil situação económica;
 
 é punido com pena de prisão até 5 anos ou com pena de multa até 600 dias.
 
+j) Impedindo ou perturbando, por qualquer forma, a exploração de serviços de comunicações ou de fornecimento ao público de água, luz, energia, calor, óleo, gasolina ou gás;
+
 2 - Quem furtar coisa móvel alheia:
 
 a) De valor consideravelmente elevado;
@@ -43,5 +45,7 @@ g) Como membro de bando destinado à prática reiterada de crimes contra o patri
 3 - Se na mesma conduta concorrerem mais do que um dos requisitos referidos nos números anteriores, só é considerado para efeito de determinação da pena aplicável o que tiver efeito agravante mais forte, sendo o outro ou outros valorados na medida da pena.
 
 4 - Não há lugar à qualificação se a coisa furtada for de diminuto valor.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 19/2013 - Diário da República n.º 37/2013, Série I de 2013-02-21](https://diariodarepublica.pt/dr/detalhe/lei/19-2013-258498), em vigor a partir de 2013-03-23
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/59-2007-640142), em vigor a partir de 2007-09-15
