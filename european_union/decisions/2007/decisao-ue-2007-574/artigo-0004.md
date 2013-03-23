@@ -1,4 +1,6 @@
-###### Artigo 4.º — Objectivos específicos
+###### Artigo 4.º
+
+Objectivos específicos
 
 1. No que diz respeito ao objectivo estabelecido na alínea a) do n.º 1 do artigo 3.º, o Fundo financia os seguintes objectivos específicos:
 
@@ -52,7 +54,7 @@ g) Aperfeiçoar a segurança nas instalações dos pontos de passagem de frontei
 
 a) Reforçar as capacidades operacionais da rede de agentes de ligação da imigração e promover uma cooperação mais eficaz através de redes entre os serviços dos Estados-Membros;
 
-b) Introduzir medidas destinadas a assistir os Estados-Membros e as transportadoras no cumprimento das obrigações que lhes são impostas por força da Directiva 2004/82/CE do Conselho, de 29 de Abril de 2004, relativa à obrigação de comunicação de dados dos passageiros pelas transportadoras [([^20])](http://publications.europa.eu/resource/cellar/7950cdd3-4faa-4650-af9c-d3bff7dfac7a.0018.02/DOC_1#ntr20-L_2007144PT.01002201-E0020) e do artigo 26.º da Convenção de 19 de Junho de 1990, de aplicação do Acordo de Schengen, de 14 de Junho de 1985, entre os Governos dos Estados da União Económica Benelux, da República Federal da Alemanha e da República Francesa relativo à supressão gradual dos controlos nas fronteiras comuns [([^21])](http://publications.europa.eu/resource/cellar/7950cdd3-4faa-4650-af9c-d3bff7dfac7a.0018.02/DOC_1#ntr21-L_2007144PT.01002201-E0021) (a seguir designada «a Convenção de Schengen»), a fim de evitar chegadas ilegais às fronteiras externas;
+b) Introduzir medidas destinadas a assistir os Estados-Membros e as transportadoras no cumprimento das obrigações que lhes são impostas por força da Directiva 2004/82/CE do Conselho, de 29 de Abril de 2004, relativa à obrigação de comunicação de dados dos passageiros pelas transportadoras ([^20^](http://publications.europa.eu/resource/cellar/149ee936-8a5c-42cc-b9f5-0d4840ca5142.0018.03/DOC_1#E0020)) e do artigo 26.º da Convenção de 19 de Junho de 1990, de aplicação do Acordo de Schengen, de 14 de Junho de 1985, entre os Governos dos Estados da União Económica Benelux, da República Federal da Alemanha e da República Francesa relativo à supressão gradual dos controlos nas fronteiras comuns ([^21^](http://publications.europa.eu/resource/cellar/149ee936-8a5c-42cc-b9f5-0d4840ca5142.0018.03/DOC_1#E0021)) (a seguir designada «a Convenção de Schengen»), a fim de evitar chegadas ilegais às fronteiras externas;
 
 c) Desenvolver uma cooperação mais eficaz com as transportadoras presentes nos aeroportos dos países de partida, que inclua uma formação uniforme do pessoal dessas transportadoras em matéria de documentos de viagem;
 

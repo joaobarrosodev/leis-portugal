@@ -1,4 +1,6 @@
-###### Artigo 15.º — Análise de risco realizada pela Agência para efeitos da repartição anual dos recursos
+###### Artigo 15.º
+
+Análise de risco realizada pela Agência para efeitos da repartição anual dos recursos
 
 1. Para a determinação da ponderação a que se refere o n.º 8 do artigo 14.º, a Agência apresenta à Comissão, até 1 de Abril de cada ano, um relatório específico relativo ao ano anterior que descreva as dificuldades para exercer a vigilância das fronteiras e a situação nas fronteiras externas dos Estados-Membros, dando especial atenção à proximidade concreta dos Estados-Membros de zonas de imigração ilegal de alto risco no ano anterior e tendo também em consideração o número de pessoas que tenham entrado nesses Estados-Membros de forma irregular, bem como a dimensão destes últimos.
 
@@ -18,7 +20,7 @@ Sempre que os valores de referência não tenham sido fornecidos como estatísti
 
 3. Por fim, o relatório deve identificar, nos termos dos n.^os^ 1 e 2, os níveis actuais de ameaça nas fronteiras externas de cada Estado-Membro e determinar os seguintes factores de ponderação específicos para cada secção da fronteira externa desse Estado-Membro específico:
 
-a) Fronteira terrestre externa: i) Factor 1 para uma ameaça normal, ii) Factor 1,5 para uma ameaça média, iii) Factor 3 para uma ameaça elevada;
+a) Fronteira terrestre externa:
 
 i) Factor 1 para uma ameaça normal,
 
@@ -26,7 +28,7 @@ ii) Factor 1,5 para uma ameaça média,
 
 iii) Factor 3 para uma ameaça elevada;
 
-b) Fronteira marítima externa: i) Factor 0 para uma ameaça mínima, ii) Factor 1 para uma ameaça normal, iii) Factor 3 para uma ameaça média, iv) Factor 8 para uma ameaça elevada.
+b) Fronteira marítima externa:
 
 i) Factor 0 para uma ameaça mínima,
 
