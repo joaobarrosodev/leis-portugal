@@ -3,3 +3,7 @@
 1 - O número provisório das apostas premiadas em cada concurso e o valor dos respectivos quinhões são divulgados através do sítio da Internet www.jogossantacasa.pt, pelos órgãos de comunicação social de âmbito nacional, e constam de um cartaz informativo do Departamento de Jogos afixado nos estabelecimentos onde se exerce a actividade de mediação dos jogos sociais do Estado.
 
 2 - Quando haja alteração dos resultados provisórios, o número definitivo das apostas premiadas bem como o valor dos respectivos quinhões são tornados públicos através do cartaz referido no número anterior, após o julgamento das reclamações nos termos do artigo 19.º
+
+3 - As apostas premiadas são divulgadas pelo seu valor ilíquido.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 115/2013 - Diário da República n.º 58/2013, Série I de 2013-03-22](https://diariodarepublica.pt/dr/detalhe/portaria/115-2013-259402), em vigor a partir de 2013-03-23

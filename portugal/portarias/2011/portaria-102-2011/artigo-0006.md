@@ -6,8 +6,10 @@
 
 3 - É sempre obrigatória a marcação de uma única cruz no conjunto de 13 números do bilhete, denominado «Número da Sorte», para que os prognósticos nas apostas simples e nas apostas múltiplas estejam completos.
 
-4 - Sem prejuízo do número anterior, as apostas simples são inscritas nos conjuntos de 49 números existentes no bilhete, nos termos do n.º 4 do artigo seguinte.
+4 - Sem prejuízo do número anterior, as apostas simples são inscritas nos conjuntos de 49 números existentes no bilhete, nos termos do artigo seguinte.
 
 5 - Sem prejuízo do n.º 3, as apostas múltiplas são inscritas, obrigatoriamente, no primeiro conjunto de 49 números.
 
 6 - As apostas registadas e não anuladas nos termos do presente diploma são obrigatoriamente pagas pelo mediador nos termos do regulamento respectivo.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 115/2013 - Diário da República n.º 58/2013, Série I de 2013-03-22](https://diariodarepublica.pt/dr/detalhe/portaria/115-2013-259402), em vigor a partir de 2013-03-23
