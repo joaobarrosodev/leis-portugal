@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2008-02-13 | Regulamento (CE) n.° 106/2008 do Parlamento Europeu e do Conselho, de 15 de Janeiro de 2008 |
+| 2013-03-26 | REGULAMENTO (UE) N. o 174/2013 |

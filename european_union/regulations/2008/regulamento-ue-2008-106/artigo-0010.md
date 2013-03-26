@@ -2,7 +2,7 @@
 
 De acordo com o objectivo enunciado no artigo 1.º, a Comissão estabelece um programa de trabalho. O programa de trabalho inclui uma estratégia para o desenvolvimento do Programa *Energy Star* que estabelece, para os três anos seguintes:
 
-a) Os objectivos de melhoria da eficiência energética, tendo em conta a necessidade de garantir um elevado nível de protecção do ambiente e dos consumidores e o grau de penetração no mercado que o Programa *Energy Star* deverá procurar atingir a nível da Comunidade;
+a) Os objetivos de melhoria da eficiência energética, tendo em conta a necessidade de garantir um elevado nível de proteção do ambiente e dos consumidores e o grau de penetração no mercado que o Programa Energy Star deverá procurar atingir a nível da União;
 
 b) Uma lista não exaustiva dos grupos de produtos de equipamento de escritório que deverão ser considerados como prioridades para efeitos de inclusão no Programa *Energy Star*;
 

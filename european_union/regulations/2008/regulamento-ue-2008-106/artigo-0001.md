@@ -1,3 +1,3 @@
-###### Artigo 1.º — Objectivo
+###### Artigo 1.º — Objetivo
 
-O presente regulamento estabelece as normas relativas ao Programa Comunitário de Rotulagem em Matéria de Eficiência Energética para Equipamento de Escritório (a seguir denominado «Programa *Energy Star*») definido no Acordo.
+O presente regulamento estabelece as normas relativas ao Programa da União de Rotulagem em matéria de Eficiência Energética para Equipamento de Escritório (a seguir denominado «Programa Energy Star») definido no Acordo entre o Governo dos Estados Unidos e a União Europeia sobre a coordenação dos programas de rotulagem em matéria de eficiência energética do equipamento de escritório, assinado em 10 de dezembro de 2012 em Bruxelas e 18 de janeiro de 2013 em Washington ([^10^](http://publications.europa.eu/resource/cellar/cf04ff55-89b5-4788-a11a-bf1fa73337de.0018.03/DOC_1#E0010)) (a seguir designado «Acordo»).
