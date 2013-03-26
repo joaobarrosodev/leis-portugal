@@ -4,4 +4,6 @@
 
 2 - O SRPC, IP-RAM prossegue atribuições da Secretaria Regional dos Assuntos Sociais, sob superintendência e tutela do respectivo Secretário Regional.
 
-3 - O SRPC, IP-RAM rege-se pelo disposto no presente diploma e pelas normas aplicáveis do regime jurídico dos institutos públicos, aprovado pela Lei n.º 3/2004 de 15 de Janeiro, alterada pela Lei n.º 51/2005, de 30 de Agosto, e pelos Decretos-Leis n.os 200/2006, de 25 de Outubro, e 105/2007, de 3 de Abril, e pela Lei n.º 64-A/2008, de 31 de Dezembro.
+3 - O SRPC, IP-RAM rege-se pelo disposto no presente diploma e pelas normas aplicáveis do regime jurídico dos institutos públicos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 12/2013/M - Diário da República n.º 59/2013, Série I de 2013-03-25](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2013-259386), em vigor a partir de 2013-03-26

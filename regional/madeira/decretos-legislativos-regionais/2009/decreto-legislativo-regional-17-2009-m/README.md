@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2009-06-30 | Decreto Legislativo Regional n.º 17/2009/M |
 | 2010-05-27 | Decreto Legislativo Regional n.º 8/2010/M |
+| 2013-03-26 | Decreto Legislativo Regional n.º 12/2013/M |
