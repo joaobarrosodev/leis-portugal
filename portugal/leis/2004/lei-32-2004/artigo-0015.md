@@ -1,17 +1,5 @@
 ###### Artigo 15.º — Competências da comissão
 
-A comissão tem as seguintes competências:
+(Revogado.)
 
-a) Ordenar à Direcção-Geral da Administração da Justiça que inscreva os candidatos admitidos nas listas oficiais;
-
-b) Ordenar à Direcção-Geral da Administração da Justiça que suspenda ou cancele a inscrição nas listas oficiais de qualquer administrador da insolvência;
-
-c) Verificar o respeito pelos requisitos de inscrição nas listas oficiais;
-
-d) Providenciar pela elaboração e avaliação dos exames de admissão;
-
-e) Controlar e fiscalizar o exercício da actividade de administrador da insolvência;
-
-f) Instaurar processos de averiguações e aplicar sanções aos administradores da insolvência;
-
-g) Recolher dados estatísticos relacionados com o exercício das suas competências.
+> Revogado pelo/a [Lei n.º 22/2013](https://diariodarepublica.pt/dr/detalhe/lei/22-2013-259235), publicado em 2013-02-26.

@@ -1,3 +1,5 @@
 ###### Artigo 24.º — Remuneração do administrador judicial provisório
 
-A fixação da remuneração do administrador judicial provisório, nos termos do n.º 2 do artigo 32.º do Código da Insolvência e da Recuperação de Empresas, deve respeitar os critérios enunciados no n.º 2 do artigo 22.º, bem como ter em conta a extensão das tarefas que lhe são confiadas.
+(Revogado.)
+
+> Revogado pelo/a [Lei n.º 22/2013](https://diariodarepublica.pt/dr/detalhe/lei/22-2013-259235), publicado em 2013-02-26.

@@ -1,3 +1,5 @@
 ###### Artigo 25.º — Remuneração do fiduciário
 
-A remuneração do fiduciário corresponde a 10% das quantias objecto de cessão, com o limite máximo de (euro) 5000 por ano.
+(Revogado.)
+
+> Revogado pelo/a [Lei n.º 22/2013](https://diariodarepublica.pt/dr/detalhe/lei/22-2013-259235), publicado em 2013-02-26.

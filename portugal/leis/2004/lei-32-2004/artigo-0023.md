@@ -1,3 +1,5 @@
 ###### Artigo 23.º — Remuneração pela elaboração do plano de insolvência
 
-Caso os credores deliberem, na assembleia referida no n.º 1 do artigo anterior, instruir o administrador da insolvência no sentido de elaborar um plano de insolvência, devem, na mesma deliberação, fixar a remuneração devida pela elaboração de tal plano.
+(Revogado.)
+
+> Revogado pelo/a [Lei n.º 22/2013](https://diariodarepublica.pt/dr/detalhe/lei/22-2013-259235), publicado em 2013-02-26.

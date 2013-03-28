@@ -1,7 +1,5 @@
 ###### Artigo 13.º — Funcionamento da comissão
 
-1 - Ao funcionamento da comissão aplica-se o disposto no Código do Procedimento Administrativo, com as necessárias adaptações.
+(Revogado.)
 
-2 - Sob proposta do respectivo presidente, a comissão pode solicitar ainda o apoio de técnicos de reconhecido mérito para a coadjuvarem no exercício das suas competências.
-
-3 - As deliberações da comissão são susceptíveis de recurso contencioso nos termos gerais.
+> Revogado pelo/a [Lei n.º 22/2013](https://diariodarepublica.pt/dr/detalhe/lei/22-2013-259235), publicado em 2013-02-26.
