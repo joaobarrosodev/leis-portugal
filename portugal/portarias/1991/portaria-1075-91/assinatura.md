@@ -57,3 +57,5 @@ ANEXO IV
 (a que se refere o n.º 1.º)
 
 Distintivo do d
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 124-A/2013 - Diário da República n.º 61/2013, 1º Suplemento, Série I de 2013-03-27](https://diariodarepublica.pt/dr/detalhe/portaria/124-a-2013-479273), em vigor a partir de 2013-03-28

@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1991-10-23 | Portaria n.º 1075/91 |
 | 1997-06-07 | Portaria n.º 365/97 |
+| 2013-03-28 | Portaria n.º 124-A/2013 |
