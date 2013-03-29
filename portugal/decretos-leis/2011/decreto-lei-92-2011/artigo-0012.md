@@ -7,3 +7,5 @@
 3 - O reconhecimento, validação e certificação de competências profissionais desenvolve-se com base nos referenciais de competências profissionais integrados no CNQ a que se refere o artigo 6.º do Decreto-Lei n.º 396/2007, de 31 de Dezembro, regulado pela Portaria n.º 781/2009, de 23 de Julho.
 
 > Nota: [Artigo 35.º, Portaria n.º 135-A/2013 - Diário da República n.º 62/2013, 1º Suplemento, Série I de 2013-03-28](https://diariodarepublica.pt/dr/detalhe/portaria/135-a-2013-276436) As competências dos Centros Novas Oportunidades previstas neste artigo, passam a ser assumidas, para todos os efeitos, pelos CQEP criados ao abrigo da presente portaria.
+
+> Alterado pelo/a Artigo 36.º do/a [Portaria n.º 135-A/2013 - Diário da República n.º 62/2013, 1º Suplemento, Série I de 2013-03-28](https://diariodarepublica.pt/dr/detalhe/portaria/135-a-2013-276436), em vigor a partir de 2013-03-29

@@ -6,6 +6,10 @@
 
 #### Secção I — Simplificação e eliminação de barreiras no acesso a profissões
 
+[Artigo 1.º — Objecto e âmbito](artigo-0001.md)
+
+[Artigo 2.º — SRAP](artigo-0002.md)
+
 [Artigo 3.º — Acesso a profissões e actividades profissionais](artigo-0003.md)
 
 [Artigo 4.º — Requisitos específicos e adicionais necessários ao acesso das profissões](artigo-0004.md)
@@ -53,5 +57,7 @@
 [Artigo 21.º — Norma revogatória](artigo-0021.md)
 
 [Artigo 22.º — Aplicação da lei no tempo](artigo-0022.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — [a que se refere a alínea a) do n.º 1 do artigo 2.º]](anexo/anexo.md)
