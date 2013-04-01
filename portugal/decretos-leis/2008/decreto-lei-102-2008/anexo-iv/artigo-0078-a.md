@@ -4,7 +4,7 @@
 
 2 - Para efeitos do disposto no número anterior, consideram-se créditos de cobrança duvidosa aqueles que apresentem um risco de incobrabilidade devidamente justificado, o que se verifica nos seguintes casos:
 
-a) O crédito esteja em mora há mais de 24 meses desde a data do respetivo vencimento, existam provas objetivas de imparidade e de terem sido efetuadas diligências para o seu recebimento e o ativo não tenha sido reconhecido contabilisticamente;
+a) O crédito esteja em mora há mais de 24 meses desde a data do respetivo vencimento, existam provas objetivas de imparidade e de terem sido efetuadas diligências para o seu recebimento e o ativo tenha sido desreconhecido contabilisticamente;
 
 b) O crédito esteja em mora há mais de seis meses desde a data do respetivo vencimento, o valor do mesmo não seja superior a (euro) 750, IVA incluído, e o devedor seja particular ou sujeito passivo que realize exclusivamente operações isentas que não confiram direito à dedução.
 
@@ -33,5 +33,7 @@ c) Os créditos em que, no momento da realização da operação, o adquirente o
 d) Os créditos sobre o Estado, regiões autónomas e autarquias locais ou aqueles em que estas entidades tenham prestado aval.
 
 7 - Os sujeitos passivos perdem o direito à dedução do imposto respeitante a créditos considerados de cobrança duvidosa ou incobráveis sempre que ocorra a transmissão da titularidade dos créditos subjacentes.
+
+> Retificado pelo/a [Declaração de Retificação n.º 11/2013 - Diário da República n.º 42/2013, Série I de 2013-02-28](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/11-2013-259248), em vigor a partir de 2013-01-01
 
 > Aditado pelo/a Artigo 196.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01

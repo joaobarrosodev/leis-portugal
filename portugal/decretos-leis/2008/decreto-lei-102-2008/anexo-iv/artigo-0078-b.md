@@ -8,14 +8,16 @@
 
 4 - No caso de créditos não abrangidos pelo número anterior que sejam inferiores a (euro) 150 000, IVA incluído, por fatura, decorrido o prazo previsto no n.º 2, o pedido de autorização prévia é considerado deferido, reservando-se a Autoridade Tributária e Aduaneira a faculdade de controlar posteriormente a legalidade da pretensão do sujeito passivo.
 
-5 - A apresentação de um pedido de autorização prévia pelo sujeito passivo para a dedução do imposto associado a créditos de cobrança duvidosa nos termos da alínea a) do n.º 2 do artigo anterior determina a notificação do adquirente pela Autoridade Tributária e Aduaneira, por via eletrónica, para que efetue a correspondente retificação, a favor do Estado, da dedução inicialmente efetuada, nos termos previstos no n.º 2 do artigo seguinte.
+5 - A apresentação de um pedido de autorização prévia pelo sujeito passivo para a dedução do imposto associado a créditos de cobrança duvidosa nos termos da alínea a) do n.º 2 do artigo anterior determina a notificação do adquirente pela Autoridade Tributária e Aduaneira, por via eletrónica, para que efetue a correspondente retificação, a favor do Estado, da dedução inicialmente efetuada, nos termos previstos no n.º 1 do artigo seguinte.
 
-6 - Até ao final do prazo para a entrega da declaração periódica mencionada no n.º 2 do artigo seguinte, o adquirente pode identificar, por via eletrónica, no Portal das Finanças, as faturas que já se encontram pagas ou em relação às quais não se encontra em mora, devendo fazer prova documental dos factos que alega.
+6 - Até ao final do prazo para a entrega da declaração periódica mencionada no n.º 1 do artigo seguinte, o adquirente pode identificar, por via eletrónica, no Portal das Finanças, as faturas que já se encontram pagas ou em relação às quais não se encontra em mora, devendo fazer prova documental dos factos que alega.
 
 7 - Sempre que o adquirente faça prova dos factos previstos no número anterior, a Autoridade Tributária e Aduaneira notifica o sujeito passivo, por via eletrónica, do indeferimento do pedido de autorização prévia.
 
 8 - A dedução do imposto a favor do sujeito passivo deve ser efetuada na respetiva declaração periódica, até ao final do período seguinte àquele em que se verificar o deferimento do pedido de autorização prévia pela Autoridade Tributária e Aduaneira.
 
 9 - Os procedimentos para apresentação do pedido de autorização prévia e os modelos a utilizar são aprovados por portaria do membro do Governo responsável pela área das finanças.
+
+> Retificado pelo/a [Declaração de Retificação n.º 11/2013 - Diário da República n.º 42/2013, Série I de 2013-02-28](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/11-2013-259248), em vigor a partir de 2013-01-01
 
 > Aditado pelo/a Artigo 196.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
