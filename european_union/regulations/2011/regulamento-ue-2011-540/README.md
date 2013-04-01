@@ -22,3 +22,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-07-23 | REGULAMENTO DE EXECUÇÃO (UE) N. o 582/2012 |
 | 2012-11-01 | REGULAMENTO DE EXECUÇÃO (UE) N. o 369/2012 e mais 4 atos |
 | 2013-02-01 | REGULAMENTO DE EXECUÇÃO (UE) N. o 589/2012 e mais 3 atos |
+| 2013-04-01 | REGULAMENTO DE EXECUÇÃO (UE) N. o 1037/2012 e mais 2 atos |
