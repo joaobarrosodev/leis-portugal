@@ -4,7 +4,7 @@ De salientar que, nos casos em que os produtos químicos incluídos na presente 
 
 É também de salientar que, nos casos em que os produtos químicos enumerados nesta parte do anexo são passíveis de notificação PIC devido à natureza da medida regulamentar final comunitária, estão também incluídos na lista da parte 2 do presente anexo. Esses produtos químicos são identificados pelo símbolo « + » na lista que se segue.
 
-| Produto químico | N.º CAS | N.º Einecs | Código NC | Subcategoria [(^1^)](http://publications.europa.eu/resource/cellar/a49fdd1a-9169-40c8-95da-2e507421873e.0018.03/DOC_1#E0026) | Limitação de utilização [(^2^)](http://publications.europa.eu/resource/cellar/a49fdd1a-9169-40c8-95da-2e507421873e.0018.03/DOC_1#E0027) | Países para os quais não é necessária notificação |
+| Produto químico | N.º CAS | N.º Einecs | Código NC | Subcategoria [(^1^)](http://publications.europa.eu/resource/cellar/7b57eb37-6b3d-4842-a138-4df857bdae2e.0018.03/DOC_1#E0026) | Limitação de utilização [(^2^)](http://publications.europa.eu/resource/cellar/7b57eb37-6b3d-4842-a138-4df857bdae2e.0018.03/DOC_1#E0027) | Países para os quais não é necessária notificação |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1,1,1-Tricloroetano | 71-55-6 | 200-756-3 | 2903 19 10 | i(2) | b |  |
 | 1,2-Dibromoetano (dibrometo de etileno) # | 106-93-4 | 203-444-5 | 2903 31 00 | p(1)-p(2) | b-b | Consultar a circular PIC em www.pic.int/ |
@@ -12,7 +12,7 @@ De salientar que, nos casos em que os produtos químicos incluídos na presente 
 |  | i(2) | b |  |  |  |  |
 | cis-1,3-Dicloropropeno ((1Z)-1,3-dicloroprop-1-eno) | 10061-01-5 | 233-195-8 | 2903 29 00 | p(1)-p(2) | b-b |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32010R0015) |  |  |  |  |  |  |
-| 1,3-Dicloropropeno [(^4^)](http://publications.europa.eu/resource/cellar/a49fdd1a-9169-40c8-95da-2e507421873e.0018.03/DOC_1#E0029) | 542-75-6 | 208-826-5 | 2903 29 00 | p(1) | b |  |
+| 1,3-Dicloropropeno [(^4^)](http://publications.europa.eu/resource/cellar/7b57eb37-6b3d-4842-a138-4df857bdae2e.0018.03/DOC_1#E0029) | 542-75-6 | 208-826-5 | 2903 29 00 | p(1) | b |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |  |  |  |  |
 | 2-Aminobutano | 13952-84-6 | 237-732-7 | 2921 19 80 | p(1)-p(2) | b-b |  |
 | 2-Naftilamina (naftalen-2-amina) e respectivos sais + | 91-59-8, 553-00-4, 612-52-2 e outros | 202-080-4, 209-030-0, 210-313-6 e outros | 2921 45 00 | i(1) | b |  |
@@ -26,9 +26,14 @@ De salientar que, nos casos em que os produtos químicos incluídos na presente 
 | 4-Nitrobifenilo + | 92-93-3 | 202-204-7 | 2904 20 00 | i(1) | b |  |
 |  | i(2) | b |  |  |  |  |
 | Acefato + | 30560-19-1 | 250-241-2 | 2930 90 85 | p(1)-p(2) | b-b |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0073) |  |  |  |  |  |  |
+| Acetocloro + | 34256-82-1 | 251-899-3 | 2924 29 98 | p(1) | b |  |
+| [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |  |  |  |  |
 | Acifluorfena | 50594-66-6 | 256-634-5 | 2916 39 00 | p(1)-p(2) | b-b |  |
-| Alacloro + | 15972-60-8 | 240-110-8 | 2924 29 95 | p(1) | b |  |
-| Aldicarbe + | 116-06-3 | 204-123-2 | 2930 90 85 | p(1)-p(2) | sr-b |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0073) |  |  |  |  |  |  |
+| Alacloro # | 15972-60-8 | 240-110-8 | 2924 29 98 | p(1) | b |  |
+| Aldicarbe # | 116-06-3 | 204-123-2 | 2930 90 99 | p(1)-p(2) | b-b |  |
+| [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |  |  |  |  |
 | Ametrina | 834-12-8 | 212-634-7 | 2933 69 80 | p(1)-p(2) | b-b |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32010R0196) |  |  |  |  |  |  |
 | Amitraze + | 33089-61-1 | 251-375-4 | 2925 29 00 | p(1)-p(2) | b-b |  |
@@ -43,6 +48,9 @@ De salientar que, nos casos em que os produtos químicos incluídos na presente 
 | Actinolite # | 77536-66-4 |  | 2524 90 00 | i | b |  |
 | Tremolite # | 77536-68-6 |  | 2524 90 00 | i | b |  |
 | Crisotilo + | 12001-29-5 ou 132207-32-0 |  | 2524 90 00 | i | b |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0073) |  |  |  |  |  |  |
+| Assulame + | 3337-71-1 | 222-077-1 | 2935 00 90 | p(1) | b |  |
+| 2302-17-2 | 218-953-8 |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32010R0196) |  |  |  |  |  |  |
 | Atrazina + | 1912-24-9 | 217-617-8 | 2933 69 10 | p(1) | b |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |  |  |  |  |
@@ -52,11 +60,10 @@ De salientar que, nos casos em que os produtos químicos incluídos na presente 
 | Benfuracarbe | 82560-54-1 |  | 2932 99 00 | p(1) | b |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |  |  |  |  |
 | Bensultape | 17606-31-4 |  | 2930 90 85 | p(1)-p(2) | b-b |  |
-| Benzeno [(^3^)](http://publications.europa.eu/resource/cellar/a49fdd1a-9169-40c8-95da-2e507421873e.0018.03/DOC_1#E0028) | 71-43-2 | 200-753-7 | 2902 20 00 | i(2) | sr |  |
+| Benzeno [(^3^)](http://publications.europa.eu/resource/cellar/7b57eb37-6b3d-4842-a138-4df857bdae2e.0018.03/DOC_1#E0028) | 71-43-2 | 200-753-7 | 2902 20 00 | i(2) | sr |  |
 | Benzidina e respectivos sais + Derivados da benzidina + | 92-87-5, 36341-27-2 e outros | 202-199-1, 252-984-8 e outros | 2921 59 90 | i(1)– i(2) i(2) | sr–b b |  |
 |  | — | — |  |  |  |  |
-| [▼M4](http://publications.europa.eu/resource/celex/32011R0214) |  |  |  |  |  |  |
-| Bifentrina | 82657-04-3 |  | 2916 20 00 | p(1) | b |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0073) ————— |  |  |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |  |  |  |  |
 | Binapacril # | 485-31-4 | 207-612-9 | 2916 19 50 | p(1)–p(2) i(2) | b-b b | Consultar a circular PIC em www.pic.int/ |
 | [▼M2](http://publications.europa.eu/resource/celex/32010R0196) |  |  |  |  |  |  |
@@ -83,6 +90,8 @@ De salientar que, nos casos em que os produtos químicos incluídos na presente 
 | Clormefos | 24934-91-6 | 246-538-1 | 2930 90 85 | p(1)-p(2) | b-b |  |
 | Clorbenzilato # | 510-15-6 | 208-110-2 | 2918 18 00 | p(1)-p(2) | b-b | Consultar a circular PIC em www.pic.int/ |
 | Clorofórmio | 67-66-3 | 200-663-8 | 2903 13 00 | i(2) | b |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0073) |  |  |  |  |  |  |
+| Cloropicrina + | 76-06-2 | 200-930-9 | 2904 90 40 | p(1) | b |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R0214) |  |  |  |  |  |  |
 | Clortal-dimetilo + | 1861-32-1 | 217-464-7 | 2917 39 95 | p(1) | b |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |  |  |  |  |
@@ -109,8 +118,8 @@ De salientar que, nos casos em que os produtos químicos incluídos na presente 
 | [▼M6](http://publications.europa.eu/resource/celex/32012R0071) |  |  |  |  |  |  |
 | Diclobenil + | 1194-65-6 | 214-787-5 | 2926 90 95 | p(1) | b |  |
 | Diclorana + | 99-30-9 | 202-746-4 | 2921 42 00 | p(1) | b |  |
-| [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |  |  |  |  |
-| Diclorvos | 62-73-7 | 200-547-7 | 2919 90 90 | p(1) | b |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0073) |  |  |  |  |  |  |
+| Diclorvos + | 62-73-7 | 200-547-7 | 2919 90 00 | p(1)-p(2) | b-b |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32010R0196) |  |  |  |  |  |  |
 | Dicofol | 115-32-2 | 204-082-0 | 2906 29 00 | p(1)-p(2) | b-b |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |  |  |  |  |
@@ -132,7 +141,8 @@ De salientar que, nos casos em que os produtos químicos incluídos na presente 
 | Benomil, numa concentração igual ou superior a 7 %, | 17804-35-2 | 241-775-7 | 2933 99 90 | p(1) | b |  |
 | Carbofurão, numa concentração igual ou superior a 10 %, e | 1563-66-2 | 216-353-0 | 2932 99 85 | p(2) | b |  |
 | Tirame, numa concentração igual ou superior a 15 %. # | 137-26-8 | 205-286-2 | 2930 30 00 |  |  |  |
-| Endossulfão + | 115-29-7 | 204-079-4 | 2920 90 85 | p(1) | b |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0073) |  |  |  |  |  |  |
+| Endossulfão # | 115-29-7 | 204-079-4 | 2920 90 85 | p(1)-p(2) | b-b |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32011R0834) |  |  |  |  |  |  |
 | Etalfluralina + | 55283-68-6 | 259-564-3 | 2921 43 00 | p(1) | b |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |  |  |  |  |
@@ -151,6 +161,9 @@ De salientar que, nos casos em que os produtos químicos incluídos na presente 
 | Hidróxido de fentina + | 76-87-9 | 200-990-6 | 2931 00 95 | p(1)-p(2) | b-b |  |
 | Fenvalerato | 51630-58-1 | 257-326-3 | 2926 90 95 | p(1) | b |  |
 | Ferbame | 14484-64-1 | 238-484-2 | 2930 20 00 | p(1)-p(2) | b-b |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0073) |  |  |  |  |  |  |
+| Flufenoxurão + | 101463-69-8 | 417-680-3 | 2924 29 98 | p(1)-p(2) | b-sr |  |
+| [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |  |  |  |  |
 | Fluoroacetamida # | 640-19-7 | 211-363-1 | 2924 12 00 | p(1) | b | Consultar a circular PIC em www.pic.int/ |
 | Flurenol | 467-69-6 | 207-397-1 | 2918 19 85 | p(1)-p(2) | b-b |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32012R0071) |  |  |  |  |  |  |
@@ -177,10 +190,9 @@ De salientar que, nos casos em que os produtos químicos incluídos na presente 
 | b) Sais de colina, potássio e sódio da hidrazida maleica, com teor de hidrazina livre, expresso em equivalente de ácido, superior a 1 mg/kg | 61167-10-0, 51542-52-0, 28330-26-9 | 257-261-0, 248-972-7 | 2933 99 90 |  |  |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R0214) |  |  |  |  |  |  |
 | Compostos de mercúrio, incluindo compostos inorgânicos de mercúrio, compostos de alquilmercú-rio e compostos de alquiloxial-quil e arilmercúrio, com excepção dos compostos de mercúrio constantes do anexo V # | 62-38-4, 26545-49-3 e outros | 200-532-5, 247-783-7 e outros | 2852 00 00 | p(1)-p(2) | b-b | Consultar a circular PIC em www.pic.int/ |
-| [▼M4](http://publications.europa.eu/resource/celex/32011R0214) |  |  |  |  |  |  |
-| Metame | 144-54-7 137-42-8 | 205-632-2 205-239-0 | 2930 20 00 | p(1) | b |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0073) ————— |  |  |  |  |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32010R0015) |  |  |  |  |  |  |
-| Metamidofos [(^5^)](http://publications.europa.eu/resource/cellar/a49fdd1a-9169-40c8-95da-2e507421873e.0018.03/DOC_1#E0030) + | 10265-92-6 | 233-606-0 | 2930 50 00 | p(1) | b |  |
+| Metamidofos [(^5^)](http://publications.europa.eu/resource/cellar/7b57eb37-6b3d-4842-a138-4df857bdae2e.0018.03/DOC_1#E0030) + | 10265-92-6 | 233-606-0 | 2930 50 00 | p(1) | b |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |  |  |  |  |
 | Metamidofos (formulações líquidas solúveis da substância com teor do ingrediente activo superior a 600 g/l) # | 10265-92-6 | 233-606-0 | 2930 50 00 3808 50 00 | p(2) | b | Consultar a circular PIC em www.pic.int/ |
 | Metidatião | 950-37-8 | 213-449-4 | 2934 99 90 | p(1)-p(2) | b-b |  |
@@ -197,6 +209,8 @@ De salientar que, nos casos em que os produtos químicos incluídos na presente 
 | Monometildicloro-difenilmetano; Denominação comercial: Ugilec 121 ou Ugilec 21 + | — | 400-140-6 | 2903 69 90 | i(1)-i(2) | b-b |  |
 | Monometiltetracloro-difenilmetano; Denominação comercial: Ugilec 141 + | 76253-60-6 | 278-404-3 | 2903 69 90 | i(1)-i(2) | b-b |  |
 | Monurão | 150-68-5 | 205-766-1 | 2924 21 90 | p(1) | b |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0073) |  |  |  |  |  |  |
+| Nalede + | 300-76-5 | 206-098-3 | 2919 90 00 | p(1)-p(2) | b-b |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32010R0196) |  |  |  |  |  |  |
 | Nicotina | 54-11-5 | 200-193-3 | 2939 99 00 | p(1) | b |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |  |  |  |  |
@@ -238,6 +252,8 @@ De salientar que, nos casos em que os produtos químicos incluídos na presente 
 | [▼M2](http://publications.europa.eu/resource/celex/32010R0196) |  |  |  |  |  |  |
 | Propacloro | 1918-16-7 | 217-638-2 | 2924 29 98 | p(1) | b |  |
 | Propanil | 709-98-8 | 211-914-6 | 2924 29 98 | p(1) | b |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0073) |  |  |  |  |  |  |
+| Propargite + | 2312-35-8 | 219-006-1 | 2920 90 85 | p(1) | b |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32012R0071) |  |  |  |  |  |  |
 | Propisocloro | 86763-47-5 | n.a. | 2924 29 98 | p(1) | b |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |  |  |  |  |

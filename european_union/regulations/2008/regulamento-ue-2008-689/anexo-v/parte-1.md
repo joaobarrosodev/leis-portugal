@@ -8,6 +8,9 @@ Poluentes orgânicos persistentes referidos nos anexos A e B da Convenção de E
 | Clordano | N.º CE 200-349-0, N.º CAS 57-74-9, código NC 2903 52 00 |  |
 | Dieldrina | N.º CE 200-484-5, N.º CAS 60-57-1, código NC 2910 40 00 |  |
 | DDT (1,1,1-tricloro-2,2-*bis*(p-clorofenil) etano | N.º CE 200-024-3, N.º CAS 50-29-3, código NC 2903 62 00 |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0073) |  |  |
+| Endossulfão | N.º CE 204-079-4, N.º CAS 115-29-7, código NC 2920 90 85 |  |
+| [▼B](http://publications.europa.eu/resource/celex/32008R0689) |  |  |
 | Endrina | N.º CE 200-775-7, N.º CAS 72-20-8, código NC 2910 90 00 |  |
 | Heptacloro | N.º CE 200-962-3, N.º CAS 76-44-8, código NC 2903 52 00 |  |
 |  | Hexaclorobenzeno | N.º CE 200-273-9, N.º CAS 118-74-1, código NC 2903 62 00 |
