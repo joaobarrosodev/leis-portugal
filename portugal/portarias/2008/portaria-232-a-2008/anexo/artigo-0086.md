@@ -1,6 +1,6 @@
 ###### Artigo 86.º — Alteração do pedido
 
-1 - Os beneficiários podem proceder, aquando da apresentação do pedido de pagamento anual a que se refere o n.º 1 do artigo anterior, à alteração do pedido de apoio, com efeitos a partir de 1 de Outubro seguinte, sem que haja lugar à devolução dos apoios já recebidos ou a alteração do período de compromisso, no caso de aumento da área objecto de apoio.
+1 - Os beneficiários podem proceder, aquando da apresentação do pedido de pagamento anual a que se refere o n.º 1 do artigo anterior, à alteração do pedido de apoio, sem que haja lugar à devolução dos apoios já recebidos ou à alteração do período de compromisso, no caso de aumento da área objeto de apoio.
 
 2 - Os aumentos de área referidos no número anterior não podem ultrapassar o dobro da área candidata até ao limite de 20 ha.
 
@@ -21,6 +21,8 @@ d) Epizootia que afecte parte do efectivo ou razões sanitárias de ordem fitot�
 6 - O disposto no número 4 não é aplicável nos casos de cedência da exploração referidos no n.º 1 do artigo 44.º do Regulamento (CE) n.º 1974/2006 que determina o reembolso da totalidade da ajuda recebida.
 
 7 - O disposto no número anterior não é aplicável nos casos em que a redução da área seja igual ou inferior a 10%, ou quando o compromisso seja retomado pelo cessionário, bem como nos casos referidos na alínea b) do n.º 2 do artigo 44.º do Regulamento (CE) n.º 1974/2006.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 137/2013 - Diário da República n.º 63/2013, Série I de 2013-04-01](https://diariodarepublica.pt/dr/detalhe/portaria/137-2013-260105), em vigor a partir de 2013-04-02
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 49/2013 - Diário da República n.º 24/2013, Série I de 2013-02-04](https://diariodarepublica.pt/dr/detalhe/portaria/49-2013-258077)
 
