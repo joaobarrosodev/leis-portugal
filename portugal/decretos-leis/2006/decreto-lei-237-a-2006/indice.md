@@ -10,11 +10,15 @@
 
 [Artigo 4.º — Entrada em vigor](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — REGULAMENTO DA NACIONALIDADE PORTUGUESA
 
 ## Título I — Da nacionalidade portuguesa
 
 ### Capítulo I — Atribuição, aquisição e perda da nacionalidade
+
+[Artigo 1.º — Atribuição, aquisição e perda da nacionalidade](anexo/artigo-0001.md)
 
 #### Secção I — Atribuição da nacionalidade
 
