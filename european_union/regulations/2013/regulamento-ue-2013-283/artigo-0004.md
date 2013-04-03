@@ -1,0 +1,5 @@
+###### Artigo 4.º — Medidas de transição no que se refere aos procedimentos relativos aos produtos fitofarmacêuticos
+
+1. O Regulamento (UE) n.º 544/2011 deve continuar a aplicar-se no que se refere aos procedimentos relativos à autorização de um produto fitofarmacêutico, tal como referido no artigo 28.º do Regulamento (CE) n.º 1107/2009, desde que o pedido tenha sido apresentado até 31 de dezembro de 2015 e que o produto fitofarmacêutico contenha pelo menos uma substância ativa cujos processos ou processos complementares tenham sido apresentados em conformidade com o disposto no artigo 3.º
+
+2. Em derrogação ao n.º 1, a partir de 1 de janeiro de 2014, os requerentes podem optar por aplicar os requisitos em matéria de dados constantes do anexo do presente regulamento. Esta opção deve ser indicada por escrito no momento da apresentação do pedido e é irrevogável.
