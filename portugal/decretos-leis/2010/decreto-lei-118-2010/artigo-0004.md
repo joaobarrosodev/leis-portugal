@@ -8,4 +8,8 @@ a) Conter a menção expressa do prazo de vencimento aplicável e da sua sujeiç
 
 b) Incluir apenas os produtos abrangidos pelo presente decreto-lei;
 
-c) Ser emitida separadamente, consoante se trate de produtos alimentares destinados exclusivamente ao consumo humano perecíveis ou não perecíveis.
+c) [Revogada].
+
+3 - A alegação de existência de erro material afeta apenas a parcela em que se verifica, considerando-se cumprido o dever de interpelação para pagamento dos restantes bens e serviços constantes da fatura.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 2/2013 - Diário da República n.º 6/2013, Série I de 2013-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2013-588794), em vigor a partir de 2013-04-09

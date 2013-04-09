@@ -14,6 +14,8 @@
 
 [Artigo 6.º — Contra-ordenação](artigo-0006.md)
 
+[Artigo 6.º-A — Autorregulação](artigo-0006-a.md)
+
 [Artigo 7.º — Fiscalização, instrução e decisão](artigo-0007.md)
 
 [Artigo 8.º — Produto das coimas](artigo-0008.md)
@@ -21,3 +23,5 @@
 [Artigo 9.º — Disposição transitória](artigo-0009.md)
 
 [Artigo 10.º — Entrada em vigor](artigo-0010.md)
+
+[Assinatura](assinatura.md)
