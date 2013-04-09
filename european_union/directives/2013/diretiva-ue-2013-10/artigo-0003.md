@@ -2,7 +2,7 @@
 
 1. Os Estados-Membros devem adotar e publicar, o mais tardar em 19 de março de 2014, as disposições legislativas, regulamentares e administrativas necessárias para dar cumprimento à presente diretiva. Os Estados-Membros devem comunicar imediatamente à Comissão o texto dessas disposições.
 
-Devem aplicar essas disposições a partir de 19 de junho de 2013 no que respeita às embalagens aerossóis que contêm uma substância.
+Devem aplicar essas disposições a partir de 19 de junho de 2014 no que respeita às embalagens aerossóis que contêm uma substância.
 
 Devem aplicar essas disposições a partir de 1 de junho de 2015, no que diz respeito às embalagens aerossóis que contêm misturas.
 
