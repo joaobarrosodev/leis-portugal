@@ -24,6 +24,8 @@
 
 [Artigo 11.º — Articulação com o Instituto Portuário e dos Transportes Marítimos, I. P.](artigo-0011.md)
 
+[Artigo 12.º — Acumulação de funções](artigo-0012.md)
+
 [ANEXO — (a que se refere o n.º 1 do artigo 8.º)](anexo/anexo.md)
 
 [Artigo 1.º — Forma e denominação](anexo/artigo-0001.md)
