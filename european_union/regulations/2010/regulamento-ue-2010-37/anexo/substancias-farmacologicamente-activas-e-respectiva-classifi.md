@@ -262,8 +262,13 @@
 | Dexpantenol | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Diazinão | Diazinão | Bovinos, ovinos, caprinos, suínos | 20 μg/kg 700 μg/kg 20 μg/kg 20 μg/kg | Músculo Tecido adiposo Fígado Rim | No tocante aos suínos, o LMR para tecido adiposo refere-se a «pele e tecido adiposo em proporções naturais» | Agentes antiparasitários/Agentes activos contra os ectoparasitas |
 | Bovinos, ovinos, caprinos | 20 μg/kg | Leite |  |  |  |  |
-| Diciclanil | Soma de diciclanil e de 2,4,6-triaminopirimidina-5-carbonitrilo | Ovinos | 200 μg/kg 150 μg/kg 400 μg/kg 400 μg/kg | Músculo Tecido adiposo Fígado Rim | Não utilizar em animais produtores de leite para consumo humano | Agentes antiparasitários/Agentes activos contra os ectoparasitas |
-| Diclazuril | NÃO SE APLICA | Todos os ruminantes, suínos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso oral | NENHUMA ENTRADA |
+| [▼M24](http://publications.europa.eu/resource/celex/32013R0115) |  |  |  |  |  |  |
+| Diclazuril | NÃO APLICÁVEL | Todos os ruminantes, suínos | LMR não exigido | NÃO APLICÁVEL | Apenas para utilização oral. | NENHUMA ENTRADA |
+| Aves de capoeira | 500 μg/kg | Músculo | Não utilizar em animais produtores de ovos para consumo humano | Agentes antiparasitários/Agentes ativos contra os protozoários |  |  |
+| 500 μg/kg | Pele e tecido adiposo em proporções normais |  |  |  |  |  |
+| 1 500 μg/kg | Fígado |  |  |  |  |  |
+| 1 000 μg/kg | Rim |  |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Diclofenac | Diclofenac | Bovinos | 5 μg/kg 1 μg/kg 5 μg/kg 10 μg/kg 0,1 μg/kg | Músculo Tecido adiposo Fígado Rim Leite | No tocante aos suínos, o LMR para tecido adiposo refere-se a «pele e tecido adiposo em proporções naturais». | Agentes anti-inflamatórios/Agentes anti-inflamatórios não esteróides |
 | Suínos | 5 μg/kg 1 μg/kg 5 μg/kg 10 μg/kg | Músculo Pele e tecido adiposo Fígado Rim |  |  |  |  |
 | Dicloreto de cobalto | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
@@ -308,8 +313,18 @@
 | Todas as espécies destinadas à produção de alimentos | 100 μg/kg 100 μg/kg 200 μg/kg 200 μg/kg | Músculo Tecido adiposo Fígado Rim |  |  |  |  |
 | Enxofre | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Epinefrina | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
-| Eprinomectina | Eprinomectina B1a | Bovinos | 50 μg/kg 250 μg/kg 1 500 μg/kg 300 μg/kg 20 μg/kg | Músculo Tecido adiposo Fígado Rim Leite | NENHUMA ENTRADA | Agentes antiparasitários/Agentes activos contra endo- e ectoparasitas |
-| Eritromicina | Eritromicina A | Todas as espécies destinadas à produção de alimentos | 200 μg/kg 200 μg/kg 200 μg/kg 200 μg/kg 40 μg/kg 150 μg/kg | Músculo Tecido adiposo Fígado Rim Leite Ovos | No tocante aos peixes de barbatana, o LMR para músculo refere-se a «músculo e pele em proporções naturais». Os LMR para o tecido adiposo, fígado e rim não se aplicam aos peixes de barbatana. Para suínos e aves de capoeira, o LMR para o tecido adiposo refere-se a «pele e tecido adiposo em proporções naturais». | Agentes anti-infecciosos/antibióticos |
+| [▼M25](http://publications.europa.eu/resource/celex/32013R0116) |  |  |  |  |  |  |
+| Eprinomectina | Eprinomectina B1a | Bovinos | 50 μg/kg | Músculo | NENHUMA ENTRADA | Agentes antiparasitários/agentes ativos contra endo- e ectoparasitas |
+| 250 μg/kg | Tecido adiposo |  |  |  |  |  |
+| 1 500 μg/kg | Fígado |  |  |  |  |  |
+| 300 μg/kg | Rim |  |  |  |  |  |
+| 20 μg/kg | Leite |  |  |  |  |  |
+| Ovinos, caprinos | 50 μg/kg | Músculo | Os LMR estabelecidos para estas espécies animais são LMR provisórios. Expiram em 1 de julho de 2014. |  |  |  |
+| 250 μg/kg | Tecido adiposo |  |  |  |  |  |
+| 1 500 μg/kg | Fígado |  |  |  |  |  |
+| 300 μg/kg | Rim |  |  |  |  |  |
+| 20 μg/kg | Leite |  |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Espectinomicina | Espectinomicina | Ovinos | 300 μg/kg 500 μg/kg 2 000 μg/kg 5 000 μg/kg 200 μg/kg | Músculo Tecido adiposo Fígado Rim Leite | No tocante aos peixes de barbatana, o LMR para músculo refere-se a «músculo e pele em proporções naturais». Os LMR para o tecido adiposo, fígado e rim não se aplicam aos peixes de barbatana. No tocante aos suínos, o LMR para tecido adiposo refere-se a «pele e tecido adiposo em proporções naturais». Não utilizar em animais produtores de ovos para consumo humano. | Agentes anti-infecciosos/antibióticos |
 | Todas as outras espécies destinadas à produção de alimentos | 300 μg/kg 500 μg/kg 1 000 μg/kg 5 000 μg/kg 200 μg/kg | Músculo Tecido adiposo Fígado Rim Leite |  |  |  |  |
 | Espiramicina | Soma da espiramicina e da neoespiramicina | Bovinos | 200 μg/kg 300 μg/kg 300 μg/kg 300 μg/kg 200 μg/kg | Músculo Tecido adiposo Fígado Rim Leite | NENHUMA ENTRADA | Agentes anti-infecciosos/antibióticos |
@@ -558,7 +573,12 @@
 | Metionina | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Migliol | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | *Millefolii herba* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
-| Monensina | Monensina A | Bovinos | 2 μg/kg 10 μg/kg 30 μg/kg 2 μg/kg 2 μg/kg | Músculo Tecido adiposo Fígado Rim Leite | NENHUMA ENTRADA | Agentes anti-infecciosos/antibióticos |
+| [▼M23](http://publications.europa.eu/resource/celex/32013R0059) |  |  |  |  |  |  |
+| Monensina | Monensina A | Bovinos | 2 μg/kg | Músculo | NENHUMA ENTRADA | Agentes anti-infecciosos/antibióticos |
+| 10 μg/kg | Tecido adiposo |  |  |  |  |  |
+| 50 μg/kg | Fígado |  |  |  |  |  |
+| 10 μg/kg | Rim |  |  |  |  |  |
+| 2 μg/kg | Leite |  |  |  |  |  |
 | [▼M13](http://publications.europa.eu/resource/celex/32012R0123) |  |  |  |  |  |  |
 | Monepantel | Monepantel-sulfona | Ovinos, caprinos | 700 μg/kg | Músculo | Não utilizar em animais produtores de leite para consumo humano | Agentes antiparasitários/Agentes ativos contra os endoparasitas |
 | 7 000 μg/kg | Tecido adiposo |  |  |  |  |  |
