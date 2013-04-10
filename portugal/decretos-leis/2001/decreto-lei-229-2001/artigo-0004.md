@@ -6,4 +6,6 @@
 
 3 - Os direitos do município de Almada como accionista são exercidos por representante designado pela respectiva Câmara Municipal.
 
-4 - A COSTAPOLIS conferirá mandato à Parque Expo 98, S. A., para a direcção e coordenação geral da intervenção.
+4 - (Revogado.)
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 48/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2013-259962), publicado em 2013-04-05.
