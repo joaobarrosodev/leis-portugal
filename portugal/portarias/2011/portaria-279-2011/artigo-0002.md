@@ -2,20 +2,28 @@
 
 1 - No cálculo da anuidade, a cinco anos, a aplicar no âmbito do diferimento intertemporal nos proveitos permitidos referido no artigo anterior, a Entidade Reguladora dos Serviços Energéticos (ERSE) utiliza a taxa de remuneração que resulta da fórmula seguinte:
 
-R(índice DSPRE) = R(índice F) + R(índice DP) x (teta)
+(ver documento original)
 
-em que:
+2 - Para efeitos da fórmula prevista no número anterior, (ver documento original) resulta da aplicação da seguinte fórmula:
 
-R(índice DSPRE) - taxa de juro a aplicar à parcela dos sobrecustos com a produção em regime especial a recuperar no prazo de cinco anos a partir do dia 1 de Janeiro do ano a que dizem respeito os proveitos permitidos, nos termos do Regulamento Tarifário da ERSE;
+(ver documento original)
 
-R(índice F) - taxa de juro sem risco, correspondendo às yield das obrigações do tesouro alemãs a cinco anos, subtraída do prémio de risco reflectido nos credit default swaps dessas obrigações, determinada com base na média dos seis meses anteriores à data de início da aplicação das tarifas associadas ao diferimento dos sobrecustos com a produção em regime especial;
+3 - Para efeitos da fórmula prevista no número anterior, «R*» resulta da aplicação da seguinte fórmula:
 
-R(índice DP) - prémio de risco da dívida do comercializador de último recurso no mercado financeiro reflectido, designadamente nos credit default swaps relativos aos financiamentos a cinco anos do grupo empresarial que integra o comercializador de último recurso, determinada com base na média dos seis meses anteriores à data de início da aplicação das tarifas associadas ao diferimento dos sobrecustos com a produção em regime especial;
+(ver documento original)
 
-(teta) - factor, entre zero e a unidade, a aplicar ao prémio de risco da dívida associado ao grupo empresarial que integra o comercializador de último recurso, tendo em conta a necessidade de promover a sustentabilidade económica e social da repercussão tarifária dos custos de financiamento do sector.
+4 - Para efeitos da fórmula prevista no número anterior, «R(índice i)» resulta da aplicação da seguinte fórmula:
 
-2 - O parâmetro (teta) referido no número anterior é estabelecido por despacho do membro do Governo responsável pela área da energia até ao dia 30 de Setembro do ano anterior àquele a que dizem respeito os proveitos permitidos, sem prejuízo do disposto no artigo 3.º
+(ver documento original)
 
-3 - Os parâmetros taxa de juro sem risco (R(índice F)) e prémio de risco da dívida (R(índice DP)) são publicados pela ERSE até 31 de Janeiro do ano a que dizem respeito os proveitos permitidos.
+5 - Para efeitos da fórmula prevista no número anterior, caso não seja transacionada em mercado secundário qualquer série de obrigações com maturidade igual a i, emitidas em euros pelo grupo empresarial que integra o comercializador de último recurso, «Rm(índice i)» deverá ser determinado pela seguinte fórmula:
 
-4 - A taxa de juro é definida anualmente e vigora ao longo de cada período quinquenal.
+(ver documento original)
+
+6 - Os parâmetros «(teta)», «k», «t», «R0(índice i)» e «a(índice i)» referidos no presente artigo são estabelecidos por despacho do membro do Governo responsável pela área da energia até ao dia 30 de novembro do ano anterior àquele a que dizem respeito os proveitos permitidos, sem prejuízo da disposição transitória aplicável.
+
+7 - Os parâmetros taxa de juro sem risco («RF»), prémio de risco da dívida («RDP») e valor médio da taxa de juro em mercado secundário («Rmi») referidos no presente artigo são publicados pela ERSE até 31 de janeiro do ano a que dizem respeito os proveitos permitidos.
+
+8 - A taxa de juro é definida anualmente e vigora ao longo de cada período quinquenal.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 146/2013 - Diário da República n.º 71/2013, Série I de 2013-04-11](https://diariodarepublica.pt/dr/detalhe/portaria/146-2013-260457), em vigor a partir de 2013-04-12, produz efeitos a partir de 2013-01-01
