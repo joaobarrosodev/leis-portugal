@@ -14,7 +14,7 @@
 
 [Artigo 4.º — Autoridade competente](artigo-0004.md)
 
-[Artigo 5.º — Emissão de licenças](artigo-0005.md)
+[Artigo 5.º — Atribuição de licenças](artigo-0005.md)
 
 [Artigo 6.º — Conteúdo das licenças](artigo-0006.md)
 
@@ -67,3 +67,5 @@
 [Artigo 27.º — Norma revogatória](artigo-0027.md)
 
 [Artigo 28.º — Entrada em vigor](artigo-0028.md)
+
+[Assinatura](assinatura.md)

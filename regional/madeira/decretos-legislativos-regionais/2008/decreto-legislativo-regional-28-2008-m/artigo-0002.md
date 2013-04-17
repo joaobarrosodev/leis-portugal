@@ -2,7 +2,7 @@
 
 1 - Na ilha da Madeira a dragagem de materiais inertes, quando efectuada a uma distância de até 200 m para o interior a contar da linha da costa e até os 200 m no sentido do mar a contar da mesma linha, tem de destinar-se a alimentação artificial do litoral, para efeitos da sua protecção.
 
-2 - Na ilha da Madeira a extracção de materiais inertes pode ser realizada fora das zonas definidas no número anterior desde que sustentada em estudos da plataforma marítima que quantifiquem e caracterizem os sedimentos e respectiva dinâmica sedimentar.
+2 - Na ilha da Madeira é autorizada a extração de materiais inertes para fins comerciais fora das zonas definidas no número anterior, desde que sustentada em estudos da plataforma marítima que quantifiquem e caracterizem os sedimentos e respetiva dinâmica sedimentar e nos demais termos e condições previstos no presente diploma.
 
 3 - Na ilha do Porto Santo a dragagem de materiais inertes na praia e leito do mar apenas será destinada à alimentação artificial da praia.
 
@@ -15,3 +15,5 @@
 7 - Excepcionam-se do n.º 3 do presente artigo as áreas sob jurisdição portuária.
 
 8 - Para efeitos do presente diploma, entende-se por «linha da costa» e por «alimentação artificial de praias», respectivamente, a linha de máxima preia-mar de águas vivas equinociais ou, não sendo possível determinar esta a crista da arriba, e a colocação por meios artificiais de materiais arenosos em locais imersos ou emersos com vista à obtenção de um determinado perfil de praias ou de fundo favorável à dissipação de energia das ondas e a uso balnear, simulando situações naturais.
+
+> Alterado pelo/a Artigo Único do/a [Decreto Legislativo Regional n.º 14/2013/M - Diário da República n.º 72/2013, Série I de 2013-04-12](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2013-260445), em vigor a partir de 2013-04-17

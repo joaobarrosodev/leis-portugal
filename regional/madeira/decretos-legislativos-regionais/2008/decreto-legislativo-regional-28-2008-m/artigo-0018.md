@@ -1,6 +1,6 @@
 ###### Artigo 18.º — Revogação
 
-1 - Sem prejuízo do disposto no n.º 2 do artigo 7.º, as licenças poderão, em qualquer altura, ser revogadas pela Secretaria Regional do Equipamento Social sempre que se verifique alguma das seguintes situações:
+1 - Sem prejuízo do disposto no nº 2 do artigo 7º, as licenças poderão, em qualquer altura, ser revogadas pela entidade licenciadora sempre que se verifique alguma das seguintes situações:
 
 a) O não início da utilização no prazo de seis meses a contar da data de emissão do título ou a não utilização durante um ano;
 
@@ -25,3 +25,5 @@ g) A violação do disposto no artigo 15.º
 5 - Determinada a revogação, fica o respectivo titular impedido de exercer a actividade prevista no título, devendo proceder à entrega do mesmo, no prazo de 10 dias, junto da entidade licenciadora.
 
 6 - Para além das consequências previstas na alínea c) do n.º 3 do artigo 22.º, com a prossecução do exercício da actividade, após determinada a revogação, presume-se haver grave dano para o interesse público, encontrando-se vedadas as operações de carga e descarga em qualquer infra-estrutura portuária da Região Autónoma da Madeira.
+
+> Alterado pelo/a Artigo Único do/a [Decreto Legislativo Regional n.º 14/2013/M - Diário da República n.º 72/2013, Série I de 2013-04-12](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2013-260445), em vigor a partir de 2013-04-17
