@@ -42,4 +42,6 @@ l) Implementação de medidas necessárias à segurança de barragens, açudes e
 
 m) Acções de dinamização da adesão ao regadio;
 
-n) Revisões de preços decorrentes da legislação aplicável, até ao limite de 5 % do montante sujeito.
+n) Revisões de preços decorrentes da legislação aplicável.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 152/2013 - Diário da República n.º 75/2013, Série I de 2013-04-17](https://diariodarepublica.pt/dr/detalhe/portaria/152-2013-260416), em vigor a partir de 2013-04-18
