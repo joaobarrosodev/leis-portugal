@@ -14,6 +14,8 @@ e) Disporem de contabilidade organizada, de acordo com o respetivo enquadramento
 
 f) Terem um projeto de investimento nos SI QREN, no caso das empresas beneficiárias.
 
-2. As empresas beneficiárias com 10 trabalhadores ou menos só podem beneficiar até um máximo de dois estágios em simultâneo ao abrigo dos Passaportes Emprego 3i.
+2 - As empresas beneficiárias, com 10 trabalhadores ou menos, só podem beneficiar até um máximo de cinco estágios em simultâneo ao abrigo dos Passaportes Emprego 3i.
 
 3. A observância dos requisitos previstos no presente regulamento é exigida no momento da apresentação da candidatura, bem como durante o período de duração do apoio financeiro.
+
+> Alterado pelo/a [Portaria n.º 156/2013](https://diariodarepublica.pt/dr/detalhe/portaria/156-2013-260404), publicado em 2013-04-18.

@@ -10,8 +10,10 @@
 
 5. Não são abrangidos pelo presente regulamento:
 
-a) Os estágios que tenham como objetivo o cumprimento de requisitos adicionais e específicos para acesso a títulos profissionais;
+a) (Revogada.)
 
 b) Os estágios curriculares de quaisquer cursos;
 
 c) Os estágios cujo plano requeira perfil de formação e competências nas áreas da medicina e da enfermagem.
+
+> Alterado pelo/a [Portaria n.º 156/2013](https://diariodarepublica.pt/dr/detalhe/portaria/156-2013-260404), publicado em 2013-04-18.

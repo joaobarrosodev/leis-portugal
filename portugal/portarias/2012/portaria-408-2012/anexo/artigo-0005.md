@@ -1,8 +1,8 @@
 ###### Artigo 5.º — Destinatários
 
-1. São destinatários das Medidas Passaporte Emprego Industrialização e Passaporte Emprego Internacionalização os jovens entre os 18 e os 30 anos, com ou sem ensino secundário completo, licenciatura e ou mestrado, inscritos nos centros de emprego há pelo menos quatro meses.
+1 - São destinatários das Medidas Passaporte Emprego Industrialização e Passaporte Emprego Internacionalização os jovens entre os 18 e os 30 anos, com ou sem ensino secundário completo, licenciatura e ou mestrado, inscritos nos centros de emprego.
 
-2. São destinatários da Medida Passaporte Emprego Inovação os jovens entre os 23 e os 34 anos, com mestrado ou doutoramento, inscritos nos centros de emprego há pelo menos quatro meses.
+2 - São destinatários da Medida Passaporte Emprego Inovação os jovens entre os 23 e os 34 anos, com mestrado ou doutoramento, inscritos nos centros de emprego.
 
 3. Os destinatários que tenham frequentado um estágio profissional financiado por fundos públicos só podem frequentar um estágio ao abrigo do presente regulamento no caso de, após a saída do anterior estágio, se encontrarem numa das seguintes situações:
 
@@ -17,3 +17,5 @@ b) Terem obtido uma qualificação em área diferente e o novo estágio ser ness
 a) Declaração por parte do destinatário, no caso do n.º 3;
 
 b) Declaração por parte da empresa beneficiária, no caso do n.º 4.
+
+> Alterado pelo/a [Portaria n.º 156/2013](https://diariodarepublica.pt/dr/detalhe/portaria/156-2013-260404), publicado em 2013-04-18.

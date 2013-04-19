@@ -10,7 +10,7 @@ b) O prémio de integração;
 
 a) O subsídio de alimentação;
 
-b) O subsídio de transporte;
+b) (Revogada.)
 
 c) O seguro de acidentes de trabalho;
 
@@ -24,4 +24,6 @@ a) Ao subsídio de alimentação, até ao valor fixado para os trabalhadores que
 
 b) Às despesas de transporte de montante equivalente ao custo das viagens realizadas em transporte coletivo ou, se não for possível a utilização deste, subsídio de transporte, no montante máximo mensal de 10% do IAS;
 
-c) Ao prémio devido pelo seguro de acidentes de trabalho, até ao valor correspondente a 3% do valor total da bolsa de estágio definida nos termos da subalínea ii) da alínea b) do artigo 16.º.
+c) Ao prémio devido pelo seguro de acidentes de trabalho, até ao valor correspondente a 3% do valor total da bolsa de estágio referida na subalínea iii. da alínea a) do artigo 16.º, reportado ao período de duração do estágio respetivo.
+
+> Alterado pelo/a [Portaria n.º 156/2013](https://diariodarepublica.pt/dr/detalhe/portaria/156-2013-260404), publicado em 2013-04-18.

@@ -10,6 +10,8 @@
 
 [Artigo 4.º — Vigência](artigo-0004.md)
 
+[Artigo 14.º-A — Emissão de certificado](artigo-0014-a.md)
+
 ## Anexo — REGULAMENTO ESPECÍFICO PASSAPORTES EMPREGO 3i
 
 [Artigo 1.º — Objeto](anexo/artigo-0001.md)
