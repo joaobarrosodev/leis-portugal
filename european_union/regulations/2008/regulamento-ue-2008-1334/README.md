@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2008-12-31 | Regulamento (CE) n. o 1334/2008 do Parlamento Europeu e do Conselho de 16 de Dezembro de 2008 |
+| 2013-04-22 | REGULAMENTO DE EXECUÇÃO (UE) N. o 872/2012 |

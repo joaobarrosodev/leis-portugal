@@ -10,7 +10,7 @@ c) Se for caso disso, as condições especiais de armazenagem e/ou de utilizaç�
 
 d) Uma indicação que permita identificar o lote;
 
-e) A enumeração, por ordem decrescente de peso: i) Das categorias de aromas presentes; e ii) Do nome de cada uma das restantes substâncias ou materiais presentes no produto ou, se for caso disso, do respectivo número E;
+e) A enumeração, por ordem decrescente de peso:
 
 i) Das categorias de aromas presentes; e
 
