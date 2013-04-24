@@ -84,7 +84,9 @@
 
 ### Capítulo II — Lista de requisitos a cumprir para efeitos da homologação CE de um veículo
 
-[Parte I — Lista de directivas específicas](anexo-ii/parte-i.md)
+> Alterado pelo/a Anexo V do/a [Decreto-Lei n.º 53/2013 - Diário da República n.º 75/2013, Série I de 2013-04-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2013-260417), em vigor a partir de 2013-04-24
+
+[Parte I — Lista de diretivas específicas](anexo-ii/parte-i.md)
 
 [Parte II-A](anexo-ii/parte-ii-a.md)
 
@@ -96,7 +98,7 @@
 
 [Parte I — Definição dos veículos destinados a utilizações específicas e lista de requisitos a cumprir para efeitos da respectiva homologação CE](apendice-n-o-1/parte-i.md)
 
-[Parte II — Aplicabilidade das directivas específicas aos veículos destinados a utilizações específicas](apendice-n-o-1/parte-ii.md)
+[Parte II — Aplicabilidade das diretivas específicas aos veículos destinados a utilizações específicas](apendice-n-o-1/parte-ii.md)
 
 [APÊNDICE N.º 2](apendice-n-o-2/anexo.md)
 
