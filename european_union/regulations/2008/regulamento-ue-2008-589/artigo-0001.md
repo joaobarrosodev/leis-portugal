@@ -34,7 +34,7 @@ n) «Comercialização», a posse de ovos para efeitos de venda, incluindo a col
 
 o) «Operador», um produtor e qualquer outra pessoa singular ou colectiva envolvida na comercialização de ovos;
 
-p) «Unidade de produção», um estabelecimento de criação de galinhas poedeiras registado nos termos da Directiva 2002/4/CE da Comissão ([^10^](http://publications.europa.eu/resource/cellar/248b6fe9-99e3-406a-b621-d26d18cc5d60.0018.03/DOC_1#E0010));
+p) «Unidade de produção», um estabelecimento de criação de galinhas poedeiras registado nos termos da Directiva 2002/4/CE da Comissão ([^10^](http://publications.europa.eu/resource/cellar/116f217b-7165-4335-9187-e3d16236febe.0018.03/DOC_1#E0010));
 
 q) «Centro de embalagem», um centro de embalagem na acepção do Regulamento (CE) n.º 853/2004, autorizado nos termos do n.º 2 do artigo 5.º do presente regulamento e no qual os ovos sejam classificados em função da qualidade e do peso;
 
