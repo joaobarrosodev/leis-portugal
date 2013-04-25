@@ -1,0 +1,3 @@
+###### Artigo 25.º
+
+Em caso de diferendo entre autoridades competentes de Estados-Membros sobre uma avaliação, ato ou omissão de uma autoridade competente em domínios em que o presente regulamento requer cooperação ou coordenação entre as autoridades competentes de mais de um Estado-Membro, as autoridades competentes podem remeter a questão para a ESMA, que pode fazer uso da competência que lhe é conferida pelo artigo 19.º do Regulamento (UE) n.º 1095/2010, desde que o diferendo não se reporte ao artigo 3.º, n.º 1, alínea b), subalínea i) ou ao artigo 3.º, n.º 1, alínea d), subalínea i), do presente regulamento.
