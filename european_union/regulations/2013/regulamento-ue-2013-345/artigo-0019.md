@@ -1,0 +1,15 @@
+###### Artigo 19.º
+
+As autoridades competentes devem, nos termos da lei nacional, ser dotadas de todos os poderes de supervisão e investigação necessários para o exercício das suas atribuições. Devem, em especial, ter poderes para:
+
+a) Requerer o acesso a quaisquer documentos, independentemente da sua forma, e receber ou fazer cópia dos mesmos;
+
+b) Requerer aos gestores de fundos de capital de risco qualificados que lhes prestem informações sem demora;
+
+c) Solicitar informações a qualquer pessoa relacionada com as atividades do gestor de um fundo de capital de risco qualificado ou do próprio fundo;
+
+d) Realizar inspeções no local, com ou sem aviso prévio;
+
+e) Tomar medidas apropriadas para assegurar que o gestor de um fundo de capital de risco qualificado continue a cumprir o disposto no presente regulamento;
+
+f) Emitir ordens no sentido de assegurar que o gestor de um fundo de capital de risco qualificado cumpra o disposto no presente regulamento e não repita qualquer conduta que possa constituir uma violação do presente regulamento.
