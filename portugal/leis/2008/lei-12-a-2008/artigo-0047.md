@@ -2,11 +2,11 @@
 
 1 - Preenchem os universos definidos nos termos do artigo anterior os trabalhadores do órgão ou serviço, onde quer que se encontrem em exercício de funções, que, na falta de lei especial em contrário, tenham obtido, nas últimas avaliações do seu desempenho referido às funções exercidas durante o posicionamento remuneratório em que se encontram:
 
-a) Duas menções máximas, consecutivas;
+a) Uma menção máxima;
 
-b) Três menções imediatamente inferiores às máximas, consecutivas; ou
+b) Duas menções imediatamente inferiores às máximas, consecutivas; ou
 
-c) Cinco menções imediatamente inferiores às referidas na alínea anterior, desde que consubstanciem desempenho positivo, consecutivas.
+c) Três menções imediatamente inferiores às referidas na alínea anterior, desde que consubstanciem desempenho positivo, consecutivas.
 
 2 - Determinados os trabalhadores que preenchem cada um dos universos definidos, são ordenados, dentro de cada universo, por ordem decrescente da classificação quantitativa obtida na última avaliação do seu desempenho.
 
@@ -18,14 +18,16 @@ c) Cinco menções imediatamente inferiores às referidas na alínea anterior, d
 
 6 - Há lugar a alteração obrigatória para a posição remuneratória imediatamente seguinte àquela em que o trabalhador se encontra, quando a haja, independentemente dos universos definidos nos termos do artigo anterior, quando aquele, na falta de lei especial em contrário, tenha acumulado 10 pontos nas avaliações do seu desempenho referido às funções exercidas durante o posicionamento remuneratório em que se encontra, contados nos seguintes termos:
 
-a) Três pontos por cada menção máxima;
+a) Seis pontos por cada menção máxima;
 
-b) Dois pontos por cada menção imediatamente inferior à máxima;
+b) Quatro pontos por cada menção imediatamente inferior à máxima;
 
-c) Um ponto por cada menção imediatamente inferior à referida na alínea anterior, desde que consubstancie desempenho positivo;
+c) Dois pontos por cada menção imediatamente inferior à referida na alínea anterior, desde que consubstancie desempenho positivo;
 
-d) Um ponto negativo por cada menção correspondente ao mais baixo nível de avaliação.
+d) Dois pontos negativos por cada menção correspondente ao mais baixo nível de avaliação.
 
 7 - Na falta de lei especial em contrário, a alteração do posicionamento remuneratório reporta-se a 1 de Janeiro do ano em que tem lugar.
+
+> Alterado pelo/a Artigo 48.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 
 > Rectificado pelo/a [Declaração de Rectificação n.º 22-A/2008 - Diário da República n.º 81/2008, 1º Suplemento, Série I de 2008-04-24](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/22-a-2008-249529)

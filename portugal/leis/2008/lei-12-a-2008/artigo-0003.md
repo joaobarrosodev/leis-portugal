@@ -6,12 +6,14 @@
 
 3 - A presente lei é ainda aplicável, com as adaptações impostas pela observância das correspondentes competências, aos órgãos e serviços de apoio do Presidente da República, da Assembleia da República, dos tribunais e do Ministério Público e respectivos órgãos de gestão e de outros órgãos independentes.
 
-4 - A aplicabilidade da presente lei aos serviços periféricos externos do Estado, quer relativamente aos trabalhadores recrutados localmente quer aos que, de outra forma recrutados, neles exerçam funções, não prejudica a vigência:
+4 - A aplicabilidade da presente lei aos serviços periféricos externos do Ministério dos Negócios Estrangeiros, relativamente aos trabalhadores recrutados para neles exercerem funções, inclusive os trabalhadores das residências oficiais do Estado, não prejudica a vigência:
 
 a) Das normas e princípios de direito internacional que disponham em contrário;
 
-b) Dos regimes legais que sejam localmente aplicáveis; e
+b) Das normas imperativas de ordem pública local;
 
-c) Dos instrumentos e normativos especiais de mobilidade interna.
+c) Dos instrumentos e normativos especiais previstos em diploma próprio.
 
 5 - Sem prejuízo do disposto no n.º 2 do artigo anterior, a presente lei não é aplicável às entidades públicas empresariais nem aos gabinetes de apoio quer dos membros do Governo quer dos titulares dos órgãos referidos nos n.os 2 e 3.
+
+> Alterado pelo/a Artigo 43.º do/a [Decreto-Lei n.º 47/2013 - Diário da República n.º 67/2013, Série I de 2013-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2013-259966), em vigor a partir de 2013-05-01

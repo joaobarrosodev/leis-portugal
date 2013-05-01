@@ -22,6 +22,10 @@ d) Seja ocupado posto de trabalho previsto previamente no mapa de pessoal.
 
 5 - Quando se trate de trabalhador em situação de mobilidade especial, o disposto nas alíneas a) e c) do n.º 2 não é aplicável, podendo ainda o posto de trabalho referido na alínea d) do mesmo número ser automaticamente previsto quando necessário para a consolidação.
 
+6 - O disposto no presente artigo é aplicável, com as necessárias adaptações, às situações de cedência de interesse público, sempre que esteja em causa um trabalhador detentor de uma relação jurídica de emprego público por tempo indeterminado previamente estabelecida, desde que a consolidação se opere na mesma carreira e categoria e a entidade cessionária corresponda a órgão ou serviço abrangido pelo âmbito objetivo da presente lei.
+
+7 - Sem prejuízo do disposto no número anterior, a consolidação da cedência de interesse público, para além dos requisitos cumulativos enunciados no n.º 2, carece, igualmente, de despacho de concordância do membro do Governo competente na respetiva área, bem como de parecer prévio favorável dos membros do Governo responsáveis pelas áreas das finanças e da Administração Pública.
+
 > Alterado pelo/a Artigo 48.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 
 > Alterado pelo/a Artigo 35.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
