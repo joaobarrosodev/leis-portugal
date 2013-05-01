@@ -50,4 +50,14 @@ d) A quantidade e o valor dos instrumentos financeiros registados em cada conta,
 
 e) O valor dos fundos afectos a operações de investimento, a que se refere o n.º 2 anterior, incluindo os correspondentes às garantias de reembolso, na medida prevista na parte final da alínea e) do mesmo número, respeitantes a cada conta, na proporção da contitularidade do cliente.
 
+6 - A informação referida nos números anteriores é prestada, de forma desagregada, para cada cliente elegível, indicando:
+
+a) O valor dos instrumentos financeiros do cliente;
+
+b) O valor dos fundos afetos a operações de investimento do cliente, a que se refere o n.º 2 anterior, incluindo os correspondentes às garantias de reembolso, na medida prevista na parte final da alínea e) do mesmo número;
+
+7 - Sem prejuízo do disposto no número anterior, cada entidade participante deve dispor de um sistema de informação que permita, a todo o momento, prestar ao Sistema informação de forma desagregada por conta, por contitular de conta e por instrumento financeiro.
+
+> Alterado pelo/a Artigo 1.º do/a [Regulamento da CMVM n.º 2/2013 - Diário da República n.º 83/2013, Série II de 2013-04-30](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/2-2013-2600130), em vigor a partir de 2013-05-01
+
 > Alterado pelo/a Artigo 1.º do/a [Regulamento da CMVM n.º 2/2010 - Diário da República n.º 57/2010, Série II de 2010-03-23](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/2-2010-3153070), em vigor a partir de 2010-03-24

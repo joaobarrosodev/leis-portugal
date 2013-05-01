@@ -13,3 +13,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2000-01-21 | Regulamento da CMVM n.º 2/2000 |
 | 2010-03-24 | Regulamento da CMVM n.º 2/2010 - 2.ª Série |
+| 2013-05-01 | Regulamento da CMVM n.º 2/2013 - 2.ª Série |
