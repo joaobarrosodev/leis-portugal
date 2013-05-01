@@ -10,6 +10,8 @@
 
 [Artigo 4.º — Entrada em vigor](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — REGULAMENTO CONSULAR
 
 ### Capítulo I — Disposições gerais
