@@ -16,6 +16,8 @@
 
 [Artigo 7.º — Entrada em vigor](artigo-0007.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — ESTATUTO DISCIPLINAR DOS TRABALHADORES QUE EXERCEM FUNÇÕES PÚBLICAS
 
 ### Capítulo I — Âmbito de aplicação
