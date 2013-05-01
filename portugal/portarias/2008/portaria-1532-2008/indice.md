@@ -10,23 +10,49 @@
 
 [Artigo 4.º](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
+## Anexo — Regulamento técnico de segurança contra incêndio em edifícios
+
+[Anexo I — (a que se refere o n.º 1 do artigo 2.º do Regulamento Técnico de Segurança contra Incêndio em Edifícios)](anexo-i/anexo.md)
+
 ## Título I — Objecto e definições
+
+[Artigo 1.º — Aspectos gerais](anexo-i/artigo-0001.md)
+
+[Artigo 2.º — Acessibilidade](anexo-i/artigo-0002.md)
 
 [Artigo 1.º — Objecto](anexo/artigo-0001.md)
 
+[Artigo 3.º — Comportamento ao fogo](anexo-i/artigo-0003.md)
+
 [Artigo 2.º — Definições e remissões](anexo/artigo-0002.md)
+
+[Artigo 4.º — Evacuação](anexo-i/artigo-0004.md)
 
 ## Título II — Condições exteriores comuns
 
+[Artigo 5.º — Equipamentos técnicos do edifício](anexo-i/artigo-0005.md)
+
 ### Capítulo I — Condições exteriores de segurança e acessibilidade
+
+[Artigo 6.º — Detecção, alarme e alerta](anexo-i/artigo-0006.md)
 
 [Artigo 3.º — Critérios de segurança](anexo/artigo-0003.md)
 
+[Artigo 7.º — Controlo de fumo](anexo-i/artigo-0007.md)
+
 [Artigo 4.º — Vias de acesso aos edifícios com altura não superior a 9 m e a recintos ao ar livre](anexo/artigo-0004.md)
+
+[Artigo 8.º — Meios de extinção](anexo-i/artigo-0008.md)
 
 [Artigo 5.º — Vias de acesso a edifícios com altura superior a 9 m](anexo/artigo-0005.md)
 
+[Artigo 9.º — Intervenção dos bombeiros](anexo-i/artigo-0009.md)
+
 [Artigo 6.º — Acessibilidade às fachadas](anexo/artigo-0006.md)
+
+[Artigo 10.º — Medidas de autoprotecção](anexo-i/artigo-0010.md)
 
 ### Capítulo II — Limitações à propagação do incêndio pelo exterior
 
@@ -49,6 +75,8 @@
 ## Título III — Condições Gerais de Comportamento ao Fogo, Isolamento e Protecção
 
 ### Capítulo I — Resistência ao fogo de elementos estruturais e incorporados
+
+[Artigo 14.º — Critérios de segurança](anexo/artigo-0014.md)
 
 [Artigo 15.º — Resistência ao fogo de elementos estruturais](anexo/artigo-0015.md)
 
@@ -115,6 +143,8 @@
 [Artigo 40.º — Vias de evacuação verticais e câmaras corta-fogo](anexo/artigo-0040.md)
 
 [Artigo 42.º — Outras comunicações verticais dos edifícios](anexo/artigo-0042.md)
+
+[Artigo 41.º — Locais de risco](anexo/artigo-0041.md)
 
 [Artigo 43.º — Materiais de tectos falsos](anexo/artigo-0043.md)
 
@@ -439,6 +469,8 @@
 [Capítulo VI — Sistemas fixos de extinção automática de incêndios](anexo/capitulo-vi.md)
 
 #### Secção I — Sistemas fixos de extinção automática de incêndios por água
+
+[Artigo 172.º — Critérios gerais](anexo/artigo-0172.md)
 
 [Artigo 173.º — Utilização de sistemas fixos de extinção automática por água](anexo/artigo-0173.md)
 
