@@ -1,0 +1,5 @@
+###### Artigo 109.º — Comunicação de informações
+
+1. O administrador central deve facultar as informações enumeradas no anexo XIV aos destinatários nele definidos, de forma transparente e organizada, através do sítio Web do DOUE. O administrador central deve tomar todas as medidas razoáveis para disponibilizar as informações referidas no anexo XIV, com a frequência nele indicada. O administrador central não deve divulgar informações adicionais que constem do DOUE ou do Registo da União, exceto se tal for permitido ao abrigo do artigo 110.º.
+
+2. Os administradores nacionais podem também disponibilizar a parte das informações enumeradas no anexo XIV a que têm acesso nos termos do artigo 110.º, aos destinatários definidos no anexo XIV e com a frequência nele indicada, de uma forma transparente e organizada num sítio acessível ao público através da Internet. Os administradores nacionais não devem divulgar informações adicionais que constem do Registo da União, exceto se tal for permitido ao abrigo do artigo 110.º.

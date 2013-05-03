@@ -1,0 +1,9 @@
+###### Artigo 44.º — Transferência de licenças de emissão gerais para a reserva para novos operadores
+
+1. No momento oportuno, o administrador central deve transferir licenças de emissão gerais da conta de quantidade total UE para a conta de reserva para novos operadores UE numa quantidade correspondente a cinco por cento da quantidade de licenças de emissão a nível da União, determinada por decisões adotadas ao abrigo dos artigos 9.º e 9.º-A da Diretiva 2003/87/CE, deduzida do número a criar nos termos do artigo 41.º, n.º 2, do presente regulamento.
+
+2. Se a quantidade de licenças de emissão a nível da União for aumentada por decisão adotada ao abrigo dos artigos 9.º e 9.º-A da Diretiva 2003/87/CE, o administrador central deve transferir novas licenças de emissão gerais da conta de quantidade total UE para a conta de reserva para novos operadores UE numa quantidade correspondente a cinco por cento do aumento da quantidade de licenças de emissão a nível da União.
+
+3. Se a quantidade de licenças de emissão a nível da União for reduzida por decisão adotada ao abrigo dos artigos 9.º e 9.º-A da Diretiva 2003/87/CE, o administrador central deve suprimir licenças de emissão gerais da conta de reserva para novos operadores UE numa quantidade correspondente a cinco por cento da redução da quantidade de licenças de emissão a nível da União.
+
+4. No caso da atribuição de licenças de emissão a novos operadores ou da atribuição a novos operadores na sequência de uma extensão significativa da capacidade em conformidade com o estabelecido nos artigos 19.º e 20.º da Decisão 2011/278/UE, a quantidade final resultante de licenças de emissão atribuídas a título gratuito ao operador para a totalidade do período de comércio de emissões que é inscrita no DOUE em conformidade com o artigo 51.º, n.º 2, do presente regulamento deve ser transferida pelo administrador central da reserva para novos operadores UE para a conta de atribuição UE.

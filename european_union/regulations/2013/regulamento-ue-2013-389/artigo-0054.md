@@ -1,0 +1,5 @@
+###### Artigo 54.º — Inscrição das tabelas nacionais de atribuição para a aviação no DOUE
+
+1. Cada Estado-Membro deve comunicar à Comissão a sua tabela nacional de atribuição para o período de 2013-2020 até 30 de setembro de 2012. Os Estados-Membros devem assegurar que as tabelas nacionais de atribuição para a aviação incluem as informações previstas no anexo XI.
+
+2. A Comissão deve dar instruções ao administrador central para inscrever a tabela nacional de atribuição para a aviação no DOUE se considerar que a mesma está em conformidade com a Diretiva 2003/87/CE, em especial com as atribuições calculadas e publicadas pelos Estados-Membros ao abrigo do artigo 3.º-E, n.º 4, dessa diretiva. Caso contrário, deve recusar a tabela nacional de atribuição para a aviação num período razoável e informar sem demora o Estado-Membro em causa, indicando as razões e definindo os critérios a cumprir para que uma notificação subsequente seja aceite. O Estado-Membro deve apresentar à Comissão uma tabela nacional de atribuição para a aviação revista no prazo de três meses.
