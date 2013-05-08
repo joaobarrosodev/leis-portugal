@@ -18,7 +18,7 @@ g) «Objectivo de emissões específicas», em relação a um fabricante, a méd
 
 2. Para os efeitos do presente regulamento, entende-se por «grupo de fabricantes ligados» um fabricante e as empresas a ele ligadas. No que diz respeito aos fabricantes, entende-se por «empresas ligadas»:
 
-a) As empresas nas quais o fabricante detém, directa ou indirectamente: — o poder de exercer mais de metade dos direitos de voto, — o poder de designar mais de metade dos membros dos órgãos de fiscalização ou de administração ou dos órgãos que representam legalmente a empresa, ou — o direito de gerir os negócios da empresa;
+a) As empresas nas quais o fabricante detém, directa ou indirectamente:
 
 — o poder de exercer mais de metade dos direitos de voto,
 

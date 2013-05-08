@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-06-05 | Regulamento (CE) n. o 443/2009 do Parlamento Europeu e do Conselho, de 23 de Abril de 2009 |
+| 2013-05-08 | REGULAMENTO (UE) N. o 397/2013 |
