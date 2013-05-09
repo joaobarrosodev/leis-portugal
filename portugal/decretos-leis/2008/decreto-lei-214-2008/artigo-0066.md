@@ -1,6 +1,6 @@
 ###### Artigo 66.º — Período transitório
 
-1 — As actividades pecuárias já licenciadas ou autorizadas ao abrigo da legislação anterior devem promover junto da entidade coordenadora, até 31 de Março de 2013, a actualização dos registos das explorações e solicitar a reclassificação das suas actividades pecuárias, com a actualização do cadastro de acordo com as disposições do presente decreto -lei e das respectivas portarias.
+1 - Os titulares das atividades pecuárias já licenciadas ou autorizadas ao abrigo da legislação anterior devem promover junto da entidade coordenadora, até 30 de junho de 2013, a atualização dos registos das explorações e solicitar a reclassificação das suas atividades pecuárias, com a atualização do cadastro de acordo com as disposições do presente decreto-lei e das respetivas portarias.
 
 2 - De forma complementar, as actividades pecuárias já licenciadas ou autorizadas devem promover as necessárias adaptações até ao prazo fixado para o seu reexame, tendo em consideração os prazos previstos no artigo 45.º, após a emissão da licença ou título da actividade pecuária prevista no presente decreto-lei, sem prejuízo de assegurar a adaptação da actividade pecuária ao cumprimento das normas regulamentares e de gestão dos efluentes pecuários no prazo de 18 meses a contar do termo do prazo estabelecido no número anterior.
 
@@ -10,9 +10,11 @@
 
 5 - Uma licença ou um título de exploração, comprovativo da reclassificação da actividade pecuária, é atribuído após decisão de instrução favorável do processo.
 
-6 - A reclassificação das actividades pecuárias prevista neste artigo não tem custos para o seu titular caso seja solicitada e instruída favoravelmente no prazo previsto no n.º 1, sem prejuízo da aplicação das taxas das licenças ou títulos complementares que sejam solicitados.
+6 - [Revogado].
 
 7 - O prazo previsto no n.º 1 não prejudica a obrigatoriedade de cumprimento do disposto no artigo 10.º da Portaria n.º 631/2009, de 9 de Junho, bem como dos condicionalismos legais e regulamentares aplicáveis à actividade pecuária, designadamente em matéria de segurança, higiene e saúde no trabalho, ambiente, bem-estar animal e condições hígio-sanitárias, e recursos hídricos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 59/2013 - Diário da República n.º 88/2013, Série I de 2013-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2013-260886), em vigor a partir de 2013-05-09, produz efeitos a partir de 2013-04-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 107/2011 - Diário da República n.º 220/2011, Série I de 2011-11-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2011-146214), em vigor a partir de 2011-11-21, produz efeitos a partir de 2011-10-01
 
