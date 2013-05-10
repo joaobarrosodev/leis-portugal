@@ -1,0 +1,3 @@
+###### Artigo 101.º — Deveres das entidades comercializadoras
+
+As entidades comercializadoras estão sujeitas ao dever de disponibilizar ao investidor, nos termos do presente regime ou de regulamento da CMVM, a informação que para o efeito lhes tenha sido remetida pela entidade responsável pela gestão.
