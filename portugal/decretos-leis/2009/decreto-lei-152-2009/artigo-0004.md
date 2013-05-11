@@ -20,7 +20,7 @@ e) «Aquicultura» a criação ou a cultura de organismos aquáticos que aplica 
 
 f) «Aumento da mortalidade» a subida da mortalidade inexplicável e significativamente acima do nível considerado normal para a exploração ou para a zona de produção de moluscos em causa nas condições habituais, devendo ser decidido entre o criador e a autoridade competente;
 
-g) «Autoridade competente» a Direcção-Geral de Veterinária (DGV), como autoridade sanitária veterinária nacional;
+g) «Autoridade competente» a Direcção-Geral de Veterinária (DGAV), como autoridade sanitária veterinária nacional;
 
 h) «Criação em exploração» a criação de animais de aquicultura numa exploração ou numa zona de produção de moluscos;
 
@@ -38,7 +38,7 @@ o) «Espécie sensível» a espécie na qual foi diagnosticada uma infecção po
 
 p) «Espécie vectora» a espécie que não é sensível a uma doença mas que é susceptível de propagar a infecção por transportar os agentes patogénicos de um hospedeiro para outro;
 
-q) «Estabelecimento de transformação autorizado» qualquer empresa do sector alimentar aprovada nos termos do artigo 4.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0853" title="Link para Regulamento da Comunidade Europeia">853/2004</a>, do Parlamento Europeu e do Conselho, de 29 de Abril, que estabelece regras específicas de higiene aplicáveis aos géneros alimentícios de origem animal, para a transformação de animais de aquicultura que se destinem ao consumo humano e autorizada nos termos dos artigos 5.º e 6.º do presente decreto-lei;
+q) «Estabelecimento de transformação autorizado» qualquer empresa do sector alimentar aprovada nos termos do artigo 4.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0853" title="Link para Regulamento da Comunidade Europeia!�853/2004</`�, do Parlamento Europeu e do Conselho, de 29 de Abril, que estabelece regras específicas de higiene aplicáveis aos géneros alimentícios de origem animal, para a transformação de animais de aquicultura que se destinem ao consumo humano e autorizada nos termos dos artigos 5.º e 6.º do presente decreto-lei;
 
 r) «Exploração» ou «estabelecimento aquícola» qualquer local, zona vedada ou instalação de funcionamento de uma empresa de produção aquícola em que se criem animais de aquicultura com vista à sua colocação no mercado, à excepção daqueles em que os animais aquáticos selvagens colhidos ou capturados para fins de consumo humano permaneçam temporariamente sem ser alimentados, aguardando o abate;
 
@@ -76,10 +76,12 @@ jj) «Zona ou compartimento infectado» a zona ou compartimento onde se sabe que
 
 2 - Para efeitos do presente decreto-lei, aplicam-se sempre que necessário as definições constantes das disposições seguintes:
 
-a) Artigos 2.º e 3.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R0178" title="Link para Regulamento da Comunidade Europeia">178/2002</a>, do Parlamento Europeu e do Conselho, de 28 de Janeiro;
+a) Artigos 2.º e 3.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R0178" title="Link para Regulamento da Comunidade Europeia!�178/2002</`�, do Parlamento Europeu e do Conselho, de 28 de Janeiro;
 
-b) Artigo 2.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0852" title="Link para Regulamento da Comunidade Europeia">852/2004</a>, do Parlamento Europeu e do Conselho, de 29 de Abril;
+b) Artigo 2.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0852" title="Link para Regulamento da Comunidade Europeia!�852/2004</`�, do Parlamento Europeu e do Conselho, de 29 de Abril;
 
 c) Artigo 2.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0853" title="Link para Regulamento da Comunidade Europeia">853/2004</a>, do Parlamento Europeu e do Conselho, de 29 de Abril;
 
 d) Artigo 2.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0882" title="Link para Regulamento da Comunidade Europeia">882/2004</a>, do Parlamento Europeu e do Conselho, de 29 de Abril.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 63/2013 - Diário da República n.º 90/2013, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2013-261159), em vigor a partir de 2013-05-11

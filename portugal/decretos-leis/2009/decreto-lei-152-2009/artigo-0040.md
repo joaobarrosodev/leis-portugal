@@ -1,6 +1,6 @@
 ###### Artigo 40.º — Medidas de confinamento
 
-No caso de confirmação de uma doença não exótica incluída na lista da parte ii do anexo iii do presente decreto-lei, do qual faz parte integrante, numa zona ou num compartimento não declarados indemnes dessa doença, a DGV toma as medidas destinadas a confinar a doença, que podem consistir em:
+No caso de confirmação de uma doença não exótica incluída na lista da parte ii do anexo iii do presente decreto-lei, do qual faz parte integrante, numa zona ou num compartimento não declarados indemnes dessa doença, a DGAV toma as medidas destinadas a confinar a doença, que podem consistir em:
 
 a) Declarar infectada a exploração ou a zona de produção de moluscos;
 
@@ -12,4 +12,6 @@ i) Introduzidos em explorações ou zonas de exploração de moluscos, nos termo
 
 ii) Colhidos e abatidos para consumo humano, nos termos do n.º 1 do artigo 34.º;
 
-d) Remover e eliminar os peixes e crustáceos mortos, sob supervisão da autoridade competente, nos termos do Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1774" title="Link para Regulamento da Comunidade Europeia">1774/2002</a>, do Parlamento Europeu e do Conselho, de 3 de Outubro, num prazo adequado, que tenha em conta o tipo de produção e o risco que esses animais mortos representam em termos de propagação da doença.
+d) Remover e eliminar os peixes e crustáceos mortos, sob supervisão da autoridade competente, nos termos do Regulamento (CE) n.º 1069/2009, do Parlamento Europeu e do Conselho, de 21 de outubro, num prazo adequado, que tenha em conta o tipo de produção e o risco que esses animais mortos representam em termos de propagação da doença.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 63/2013 - Diário da República n.º 90/2013, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2013-261159), em vigor a partir de 2013-05-11

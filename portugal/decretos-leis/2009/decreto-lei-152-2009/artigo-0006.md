@@ -8,4 +8,6 @@ b) Terem instituído um sistema que lhes permita demonstrar à autoridade compet
 
 2 - Sempre que a actividade em questão implique um risco inaceitável de propagação de doenças a explorações, zonas de exploração de moluscos ou populações selvagens de animais aquáticos, nas imediações da exploração ou da zona de produção de moluscos, a autorização a que se refere o artigo anterior não é concedida desde que não possam ser adoptadas medidas de redução dos riscos, incluindo a possibilidade de uma localização alternativa para a actividade em questão.
 
-3 - Os operadores das empresas de produção aquícola ou dos estabelecimentos de transformação autorizados facultam à DGV todas as informações pertinentes para que aquela possa avaliar se estão preenchidas as condições de autorização, incluindo as informações exigidas nos termos do anexo i do presente decreto-lei, do qual faz parte integrante.
+3 - Os operadores das empresas de produção aquícola ou dos estabelecimentos de transformação autorizados facultam à DGAV todas as informações pertinentes para que aquela possa avaliar se estão preenchidas as condições de autorização, incluindo as informações exigidas nos termos do anexo i do presente decreto-lei, do qual faz parte integrante.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 63/2013 - Diário da República n.º 90/2013, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2013-261159), em vigor a partir de 2013-05-11

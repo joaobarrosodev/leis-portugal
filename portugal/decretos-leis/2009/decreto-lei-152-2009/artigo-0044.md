@@ -1,7 +1,9 @@
 ###### Artigo 44.º — Disposições destinadas a limitar o impacte de doenças não incluídas na lista da parte ii do anexo iii
 
-1 - Se uma doença não incluída na lista da parte ii do anexo iii do presente decreto-lei, do qual faz parte integrante, constituir um risco significativo para a situação sanitária dos animais de aquicultura ou dos animais aquáticos selvagens, a DGV pode adoptar medidas para impedir a introdução ou combater essa doença, não devendo essas medidas exceder os limites do que se considera ser adequado e necessário para impedir a introdução ou combater a doença.
+1 - Se uma doença não incluída na lista da parte ii do anexo iii do presente decreto-lei, do qual faz parte integrante, constituir um risco significativo para a situação sanitária dos animais de aquicultura ou dos animais aquáticos selvagens, a DGAV pode adoptar medidas para impedir a introdução ou combater essa doença, não devendo essas medidas exceder os limites do que se considera ser adequado e necessário para impedir a introdução ou combater a doença.
 
-2 - A DGV notifica a Comissão Europeia de quaisquer medidas referidas no número anterior susceptíveis de afectar as trocas comerciais entre Estados membros da União Europeia, as quais são sujeitas a aprovação nos termos do procedimento comunitariamente previsto.
+2 - A DGAV notifica a Comissão Europeia de quaisquer medidas referidas no número anterior susceptíveis de afectar as trocas comerciais entre Estados membros da União Europeia, as quais são sujeitas a aprovação nos termos do procedimento comunitariamente previsto.
 
 3 - A aprovação referida no número anterior só deve ser concedida quando o estabelecimento de restrições ao comércio intracomunitário seja necessário para impedir a introdução ou combater a doença e deve ter em conta o disposto nos capítulos ii, iii, iv e v.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 63/2013 - Diário da República n.º 90/2013, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2013-261159), em vigor a partir de 2013-05-11

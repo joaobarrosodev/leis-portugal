@@ -172,6 +172,8 @@
 
 [Artigo 62.º — Entrada em vigor](artigo-0062.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se refere o artigo 7.º)](anexo-i/anexo.md)
 
 [Parte I — Estabelecimentos aquícolas autorizados](anexo-i/parte-i.md)
@@ -184,7 +186,7 @@
 
 [Parte I — Critérios aplicáveis à inclusão de doenças na lista](anexo-iii/parte-i.md)
 
-[Parte II — Doenças incluídas na lista](anexo-iii/parte-ii.md)
+[Parte II — Lista de doenças](anexo-iii/parte-ii.md)
 
 [Anexo IV — (a que se refere o artigo 21.º)](anexo-iv/anexo.md)
 

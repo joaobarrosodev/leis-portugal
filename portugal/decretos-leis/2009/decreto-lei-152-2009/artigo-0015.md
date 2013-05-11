@@ -1,6 +1,6 @@
 ###### Artigo 15.º — Certificação zoossanitária
 
-1 - A colocação de animais de aquicultura no mercado depende da certificação zoossanitária a emitir pela DGV, sempre que os animais sejam introduzidos no território nacional, numa zona ou num compartimento declarado indemne nos termos dos artigos 50.º ou 51.º ou sujeita a um programa de vigilância ou de erradicação nos termos do n.º 1 ou do n.º 3 do artigo 45.º, para fins de:
+1 - A colocação de animais de aquicultura no mercado depende da certificação zoossanitária a emitir pela DGAV, sempre que os animais sejam introduzidos no território nacional, numa zona ou num compartimento declarado indemne nos termos dos artigos 50.º ou 51.º ou sujeita a um programa de vigilância ou de erradicação nos termos do n.º 1 ou do n.º 3 do artigo 45.º, para fins de:
 
 a) Criação em exploração e repovoamento;
 
@@ -17,3 +17,5 @@ ii) No que diz respeito aos moluscos e crustáceos, sejam expedidos como produto
 a) Deslocações de animais de aquicultura entre Estados membros da União Europeia onde seja exigida certificação zoossanitária nos termos do n.º 1 ou do número anterior;
 
 b) Todas as outras deslocações de animais de aquicultura vivos para fins de criação em exploração ou repovoamento entre Estados membros da União Europeia, nos termos do presente decreto-lei, onde não seja exigida certificação zoossanitária.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 63/2013 - Diário da República n.º 90/2013, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2013-261159), em vigor a partir de 2013-05-11

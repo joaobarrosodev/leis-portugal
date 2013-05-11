@@ -24,7 +24,7 @@ Os planos de emergência obedecem, pelo menos, aos seguintes requisitos:
 
 10 - Devem prever planos de emergência que tenham em conta os recursos necessários para combater um grande número de surtos que ocorram durante um período de tempo curto.
 
-11 - Sem prejuízo dos requisitos veterinários estabelecidos no Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1774" title="Link para Regulamento da Comunidade Europeia">1774/2002</a>, do Parlamento Europeu e do Conselho, de 3 de Outubro, os planos de emergência são elaborados de modo a assegurar que, em caso de surto de doenças, qualquer eliminação em massa de cadáveres e desperdícios de animais aquáticos seja realizada sem pôr em perigo a saúde animal e humana, utilizando processos ou métodos que evitem danos para o ambiente e, nomeadamente:
+11 - Sem prejuízo dos requisitos veterinários estabelecidos no Regulamento (CE) n.º 1069/2009, do Parlamento Europeu e do Conselho, de 21 de outubro, os planos de emergência são elaborados de modo a assegurar que, em caso de surto de doenças, qualquer eliminação em massa de cadáveres e desperdícios de animais aquáticos seja realizada sem pôr em perigo a saúde animal e humana, utilizando processos ou métodos que evitem danos para o ambiente e, nomeadamente:
 
 i) Constituam um risco mínimo para os solos, o ar, as águas de superfície e as águas subterrâneas, assim como para as plantas e os animais;
 
@@ -32,4 +32,6 @@ ii) Causem um mínimo de incómodos sonoros ou olfactivos;
 
 iii) Tenham um mínimo de efeitos negativos sobre a natureza ou os locais de interesse especial.
 
-12 - Esses planos incluem a identificação dos sítios e das empresas adequadas para o tratamento ou a eliminação dos cadáveres e desperdícios de animais em caso de surto de uma doença em conformidade com o Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1774" title="Link para Regulamento da Comunidade Europeia">1774/2002</a>, do Parlamento Europeu e do Conselho, de 3 de Outubro de 2002.
+12 - Esses planos incluem a identificação dos sítios e das empresas adequadas para o tratamento ou a eliminação dos cadáveres e desperdícios de animais em caso de surto de uma doença em conformidade com o Regulamento (CE) n.º 1069/2009, do Parlamento Europeu e do Conselho, de 21 de outubro de 2002.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 63/2013 - Diário da República n.º 90/2013, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2013-261159), em vigor a partir de 2013-05-11

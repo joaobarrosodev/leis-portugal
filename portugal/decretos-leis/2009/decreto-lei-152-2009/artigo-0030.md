@@ -16,6 +16,8 @@ c) Averiguar se foram infectadas outras explorações.
 
 3 - Se a investigação epizoótica prevista no n.º 1 revelar que a doença pode ter sido introduzida numa ou mais explorações, zonas de exploração de moluscos ou águas não fechadas, são aplicadas, nessas explorações, zonas de exploração de moluscos ou águas não fechadas, as medidas previstas no artigo anterior.
 
-4 - No caso de bacias hidrográficas ou zonas costeiras extensas, a DGV pode decidir limitar a aplicação do artigo anterior a uma área menos extensa, próxima da exploração ou da zona de produção de moluscos suspeita de estar infectada, se considerar que essa área menos extensa é suficientemente grande para garantir que a doença não se irá propagar.
+4 - No caso de bacias hidrográficas ou zonas costeiras extensas, a DGAV pode decidir limitar a aplicação do artigo anterior a uma área menos extensa, próxima da exploração ou da zona de produção de moluscos suspeita de estar infectada, se considerar que essa área menos extensa é suficientemente grande para garantir que a doença não se irá propagar.
 
-5 - A DGV pode, sempre que considere necessário, informar a autoridade competente do Estado membro da União Europeia limítrofe da suspeita de doença, para que aquela possa aplicar, no seu território, as medidas previstas no presente artigo.
+5 - A DGAV pode, sempre que considere necessário, informar a autoridade competente do Estado membro da União Europeia limítrofe da suspeita de doença, para que aquela possa aplicar, no seu território, as medidas previstas no presente artigo.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 63/2013 - Diário da República n.º 90/2013, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2013-261159), em vigor a partir de 2013-05-11
