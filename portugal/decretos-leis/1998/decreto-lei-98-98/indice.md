@@ -14,4 +14,8 @@
 
 [Artigo 6.º — Relatórios de actividades](artigo-0006.md)
 
+[Artigo 6.º-A — Apoio logístico, administrativo e financeiro](artigo-0006-a.md)
+
 [Artigo 7.º — Entrada em funcionamento](artigo-0007.md)
+
+[Assinatura](assinatura.md)
