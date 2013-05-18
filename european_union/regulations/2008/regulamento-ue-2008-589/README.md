@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-07-01 | Regulamento (CE) n. o 598/2008 |
 | 2010-07-01 | Regulamento (CE) n. o 598/2008 e mais 1 ato |
 | 2013-04-24 | Regulamento de Execução (UE) n. o 342/2013 |
+| 2013-05-18 | Regulamento de Execução (UE) n. o 458/2013 |
