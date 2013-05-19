@@ -22,6 +22,8 @@
 
 [Artigo 4.º — Supervisão e coordenação](anexo/artigo-0004.md)
 
+[Artigo 5.º — Apoio à gestão do SMP](anexo/artigo-0005.md)
+
 ### Capítulo II — Procedimento de mediação
 
 [Artigo 6.º — Início do procedimento](anexo/artigo-0006.md)
