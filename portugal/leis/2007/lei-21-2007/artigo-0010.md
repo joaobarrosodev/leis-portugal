@@ -10,4 +10,6 @@
 
 5 - Não é permitido ao mediador penal intervir, por qualquer forma, nomeadamente como testemunha, em quaisquer procedimentos subsequentes à mediação, como o processo judicial ou o acompanhamento psicoterapêutico, quer se tenha aí obtido ou não um acordo e ainda que tais procedimentos estejam apenas indirectamente relacionados com a mediação realizada.
 
-6 - A fiscalização da actividade dos mediadores penais cabe à comissão prevista no n.º 6 do artigo 33.º da Lei n.º 78/2001, de 13 de Julho.
+6 - (Revogado).
+
+> Alterado pelo/a Artigo 49.º do/a [Lei n.º 29/2013 - Diário da República n.º 77/2013, Série I de 2013-04-19](https://diariodarepublica.pt/dr/detalhe/lei/29-2013-260394), em vigor a partir de 2013-05-19
