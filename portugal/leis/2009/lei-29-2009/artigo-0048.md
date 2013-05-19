@@ -15,3 +15,5 @@ c) Não se dando o caso previsto nas alíneas anteriores, o donatário pode esco
 4 - A oposição do donatário deve ser declarada no próprio acto da conferência, se estiver presente, caso contrário, deve o donatário ser notificado, antes das licitações, para manifestar a sua oposição.
 
 5 - A avaliação pode ser requerida até à decisão da partilha.
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 23/2013 - Diário da República n.º 45/2013, Série I de 2013-03-05](https://diariodarepublica.pt/dr/detalhe/lei/23-2013-259267), em vigor a partir de 2013-09-02

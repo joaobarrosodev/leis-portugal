@@ -33,3 +33,5 @@ b) Assentos de óbito lavrados no mês anterior referentes a indivíduos cuja he
 3 - Para os efeitos do disposto no n.º 1, o conservador deve ouvir o declarante do óbito, através de auto lavrado imediatamente após a prestação da respectiva declaração.
 
 4 - (Anterior n.º 3.)»
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 23/2013 - Diário da República n.º 45/2013, Série I de 2013-03-05](https://diariodarepublica.pt/dr/detalhe/lei/23-2013-259267), em vigor a partir de 2013-09-02

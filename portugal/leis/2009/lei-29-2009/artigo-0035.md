@@ -25,3 +25,5 @@ i) Os direitos de crédito ou de outra natureza, cujo valor não seja ainda poss
 ii) As partes sociais em sociedades cuja dissolução seja determinada pela morte do inventariado, desde que a respectiva liquidação não esteja concluída, mencionando-se, entretanto, o valor que tinham segundo o último balanço.
 
 4 - A deliberação dos interessados presentes, relativa às matérias previstas no n.º 2, vincula os que não comparecerem, salvo se não tiverem sido devidamente notificados.
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 23/2013 - Diário da República n.º 45/2013, Série I de 2013-03-05](https://diariodarepublica.pt/dr/detalhe/lei/23-2013-259267), em vigor a partir de 2013-09-02

@@ -11,3 +11,5 @@
 5 - A decisão de inventário defere a quem compete a curadoria definitiva dos bens que não tiverem sido entregues nos termos do número anterior.
 
 6 - Quando o conservador ou notário exijam caução a algum curador definitivo e este a não preste, é ordenada no mesmo processo a entrega dos bens a outro curador.
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 23/2013 - Diário da República n.º 45/2013, Série I de 2013-03-05](https://diariodarepublica.pt/dr/detalhe/lei/23-2013-259267), em vigor a partir de 2013-09-02

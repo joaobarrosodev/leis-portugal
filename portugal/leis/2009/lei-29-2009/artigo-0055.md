@@ -9,3 +9,5 @@ b) Em seguida, determina-se o montante da quota de cada interessado e a parte qu
 c) Por fim, faz-se o preenchimento de cada quota com referência aos números das verbas da descrição.
 
 2 - Se aos co-herdeiros couberem fracções de verbas, deve mencionar-se esse facto.
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 23/2013 - Diário da República n.º 45/2013, Série I de 2013-03-05](https://diariodarepublica.pt/dr/detalhe/lei/23-2013-259267), em vigor a partir de 2013-09-02

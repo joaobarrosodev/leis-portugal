@@ -13,3 +13,5 @@ c) Nos casos em que algum dos herdeiros não possa, por motivo de ausência em p
 3 - Ao inventário destinado à realização dos fins previstos na segunda parte do n.º 1 é aplicável o presente regime jurídico, com as necessárias adaptações.
 
 4 - O inventário pode ainda destinar-se à partilha consequente à extinção da comunhão de bens entre os cônjuges, nos termos previstos no artigo 71.º
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 23/2013 - Diário da República n.º 45/2013, Série I de 2013-03-05](https://diariodarepublica.pt/dr/detalhe/lei/23-2013-259267), em vigor a partir de 2013-09-02

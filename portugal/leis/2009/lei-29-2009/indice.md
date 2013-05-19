@@ -4,7 +4,11 @@
 
 ### Capítulo I — Regime Jurídico do Processo de Inventário
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 23/2013 - Diário da República n.º 45/2013, Série I de 2013-03-05](https://diariodarepublica.pt/dr/detalhe/lei/23-2013-259267), em vigor a partir de 2013-09-02
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 23/2013 - Diário da República n.º 45/2013, Série I de 2013-03-05](https://diariodarepublica.pt/dr/detalhe/lei/23-2013-259267), em vigor a partir de 2013-09-02
 
 [Artigo 1.º — Funções do inventário](artigo-0001.md)
 
@@ -50,6 +54,8 @@
 
 #### Secção II — Requerimento de inventário e oposição dos interessados
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 23/2013 - Diário da República n.º 45/2013, Série I de 2013-03-05](https://diariodarepublica.pt/dr/detalhe/lei/23-2013-259267), em vigor a partir de 2013-09-02
+
 [Artigo 21.º — Requerimento de inventário](artigo-0021.md)
 
 [Artigo 22.º — Diligências oficiosas de instrução](artigo-0022.md)
@@ -76,13 +82,19 @@
 
 #### Secção III — Conferência de interessados e partilha
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 23/2013 - Diário da República n.º 45/2013, Série I de 2013-03-05](https://diariodarepublica.pt/dr/detalhe/lei/23-2013-259267), em vigor a partir de 2013-09-02
+
 ##### Subsecção I — Conferência de interessados
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 23/2013 - Diário da República n.º 45/2013, Série I de 2013-03-05](https://diariodarepublica.pt/dr/detalhe/lei/23-2013-259267), em vigor a partir de 2013-09-02
 
 [Artigo 33.º — Marcação da conferência de interessados e da partilha](artigo-0033.md)
 
 [Artigo 34.º — Actos praticados na conferência de interessados](artigo-0034.md)
 
 ##### Divisão I — Composição dos quinhões, aprovação do passivo e forma de cumprimento dos legados e encargos
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 23/2013 - Diário da República n.º 45/2013, Série I de 2013-03-05](https://diariodarepublica.pt/dr/detalhe/lei/23-2013-259267), em vigor a partir de 2013-09-02
 
 [Artigo 35.º — Composição dos quinhões dos interessados](artigo-0035.md)
 
@@ -103,6 +115,8 @@
 [Artigo 43.º — Insolvência da herança](artigo-0043.md)
 
 ##### Divisão II — Licitações
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 23/2013 - Diário da República n.º 45/2013, Série I de 2013-03-05](https://diariodarepublica.pt/dr/detalhe/lei/23-2013-259267), em vigor a partir de 2013-09-02
 
 [Artigo 44.º — Abertura das licitações](artigo-0044.md)
 
@@ -126,6 +140,8 @@
 
 ##### Subsecção II — Partilha
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 23/2013 - Diário da República n.º 45/2013, Série I de 2013-03-05](https://diariodarepublica.pt/dr/detalhe/lei/23-2013-259267), em vigor a partir de 2013-09-02
+
 [Artigo 54.º — Decisão da partilha](artigo-0054.md)
 
 [Artigo 55.º — Regras da partilha](artigo-0055.md)
@@ -146,6 +162,8 @@
 
 #### Secção IV — Emenda e anulação da partilha
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 23/2013 - Diário da República n.º 45/2013, Série I de 2013-03-05](https://diariodarepublica.pt/dr/detalhe/lei/23-2013-259267), em vigor a partir de 2013-09-02
+
 [Artigo 63.º — Emenda por acordo](artigo-0063.md)
 
 [Artigo 64.º — Emenda da partilha na falta de acordo](artigo-0064.md)
@@ -156,11 +174,15 @@
 
 #### Secção V — Partilhas adicionais
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 23/2013 - Diário da República n.º 45/2013, Série I de 2013-03-05](https://diariodarepublica.pt/dr/detalhe/lei/23-2013-259267), em vigor a partir de 2013-09-02
+
 [Artigo 67.º — Inventário do cônjuge supérstite](artigo-0067.md)
 
 [Artigo 68.º — Partilha adicional](artigo-0068.md)
 
 #### Secção VI — Processo de inventário em casos especiais
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 23/2013 - Diário da República n.º 45/2013, Série I de 2013-03-05](https://diariodarepublica.pt/dr/detalhe/lei/23-2013-259267), em vigor a partir de 2013-09-02
 
 [Artigo 69.º — Inventário em consequência de justificação de ausência](artigo-0069.md)
 
@@ -170,11 +192,15 @@
 
 #### Secção VII — Impugnação das decisões do conservador ou notário
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 23/2013 - Diário da República n.º 45/2013, Série I de 2013-03-05](https://diariodarepublica.pt/dr/detalhe/lei/23-2013-259267), em vigor a partir de 2013-09-02
+
 [Artigo 72.º — Impugnação das decisões que suspendam ou ponham termo ao processo](artigo-0072.md)
 
 [Artigo 73.º — Impugnação das decisões interlocutórias](artigo-0073.md)
 
 #### Secção VIII — Disposições finais
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 23/2013 - Diário da República n.º 45/2013, Série I de 2013-03-05](https://diariodarepublica.pt/dr/detalhe/lei/23-2013-259267), em vigor a partir de 2013-09-02
 
 [Artigo 74.º — Legislação subsidiária](artigo-0074.md)
 

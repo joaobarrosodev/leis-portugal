@@ -9,3 +9,5 @@
 4 - No caso previsto no número anterior, se mais de um interessado aceitar, abre-se logo licitação entre eles, sendo a coisa adjudicada ao que oferecer maior lanço.
 
 5 - Não havendo unanimidade na apreciação da reclamação deduzida, não se verificando a hipótese prevista no n.º 3 nem tendo havido a avaliação prevista nos termos do artigo 32.º, pode requerer-se a avaliação dos bens cujo valor foi questionado, a qual é efectuada nos termos do artigo 52.º
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 23/2013 - Diário da República n.º 45/2013, Série I de 2013-03-05](https://diariodarepublica.pt/dr/detalhe/lei/23-2013-259267), em vigor a partir de 2013-09-02

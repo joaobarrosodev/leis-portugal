@@ -73,3 +73,5 @@ a) Quando não houver acordo de todos os interessados na partilha;
 b) Quando o Ministério Público entenda que o interesse do incapaz a quem a herança é deferida implica aceitação beneficiária;
 
 c) Nos casos em que algum dos herdeiros não possa, por motivo de ausência em parte incerta ou de incapacidade de facto permanente, intervir em partilha realizada nas conservatórias ou nos cartórios notariais.»
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 23/2013 - Diário da República n.º 45/2013, Série I de 2013-03-05](https://diariodarepublica.pt/dr/detalhe/lei/23-2013-259267), em vigor a partir de 2013-09-02

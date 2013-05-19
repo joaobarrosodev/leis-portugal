@@ -17,3 +17,5 @@ f) Os créditos que sejam litigiosos ou que não estejam suficientemente comprov
 2 - Se se verificar que os bens doados, legados ou licitados excedem a quota do respectivo interessado ou a parte disponível do inventariado, o conservador ou o notário fazem referência ao facto, indicando o montante do excesso.
 
 3 - Se houver legados ou doações inoficiosas, o conservador ou notário ordena a notificação dos interessados para requererem a sua redução, podendo o legatário ou donatário escolher, entre os bens legados ou doados, os necessários a preencher o valor que tenha direito a receber.
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 23/2013 - Diário da República n.º 45/2013, Série I de 2013-03-05](https://diariodarepublica.pt/dr/detalhe/lei/23-2013-259267), em vigor a partir de 2013-09-02

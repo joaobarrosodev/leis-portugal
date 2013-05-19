@@ -14,4 +14,6 @@ b) Os inconvenientes no diferimento da partilha superem os que derivam da sua re
 
 5 - Se um dos interessados for nascituro, o inventário é suspenso a partir do momento em que deveria ser marcada a conferência de interessados e da partilha até ao momento do nascimento do interessado ou, se esta já tiver sido marcada ou realizada, desde o momento do conhecimento, por parte do conservador ou notário, da existência de um interessado nascituro.
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 23/2013 - Diário da República n.º 45/2013, Série I de 2013-03-05](https://diariodarepublica.pt/dr/detalhe/lei/23-2013-259267), em vigor a partir de 2013-09-02
+
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 44/2010 - Diário da República n.º 172/2010, Série I de 2010-09-03](https://diariodarepublica.pt/dr/detalhe/lei/44-2010-344382), em vigor a partir de 2010-09-04, produz efeitos a partir de 2010-07-18

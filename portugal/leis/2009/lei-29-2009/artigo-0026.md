@@ -9,3 +9,5 @@
 4 - Verificada, em qualquer altura, a falta de citação de algum interessado, é este citado com a cominação de que, se nada requerer no prazo de 10 dias, o processo se considera ratificado.
 
 5 - Dentro do prazo previsto no número anterior, é o citado admitido a exercer os direitos que lhe competiam.
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 23/2013 - Diário da República n.º 45/2013, Série I de 2013-03-05](https://diariodarepublica.pt/dr/detalhe/lei/23-2013-259267), em vigor a partir de 2013-09-02
