@@ -2,9 +2,9 @@
 
 [Diploma](preambulo.md)
 
-[Artigo 1.º — Repartição da quota](artigo-0001.md)
+[Artigo 1.º — Repartição e gestão da quota](artigo-0001.md)
 
-[Artigo 2.º — Transferência de quotas](artigo-0002.md)
+[Artigo 2.º — Transferência de quota](artigo-0002.md)
 
 [Artigo 3.º — Gestão das capturas](artigo-0003.md)
 

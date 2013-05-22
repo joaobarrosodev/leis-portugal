@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2010-05-04 | Portaria n.º 246/2010 |
 | 2011-03-30 | Portaria n.º 120/2011 |
 | 2012-06-01 | Portaria n.º 177/2012 |
+| 2013-05-22 | Portaria n.º 186/2013 |
