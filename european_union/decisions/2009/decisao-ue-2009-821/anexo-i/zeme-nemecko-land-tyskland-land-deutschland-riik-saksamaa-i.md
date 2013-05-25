@@ -7,8 +7,8 @@
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Bremen | DE BRE 1 | P |  | HC, NHC |  |
 | Bremerhaven | DE BRV 1 | P |  | HC, NHC |  |
-| Cuxhaven | DE CUX 1 | P | IC 1 | HC-T(FR)(3) |  |
-| IC 2 | HC-T(FR)(3) |  |  |  |  |
+| [▼M11](http://publications.europa.eu/resource/celex/32013D0235) |  |  |  |  |  |
+| Cuxhaven | DE CUX 1 | P |  | HC-T(FR)(2)(3) |  |
 | [▼M9](http://publications.europa.eu/resource/celex/32012D0450) |  |  |  |  |  |
 | Düsseldorf | DE DUS 4 | A |  | HC(2), NHC-T(CH)(2), NHC-NT(2) |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
@@ -19,10 +19,10 @@
 | Hamburg Hafen | DE HAM 1 | P | Burchardkai | HC, NHC-NT, NHC-T(FR) |  |
 | Altenwerder Kirchtal | HC, NHC-NT, NHC-T(FR) |  |  |  |  |
 | Reiherdamm | HC, NHC-T(FR), NHC-NT |  |  |  |  |
-| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
-| Hannover–Langenhagen | DE HAJ 4 | A |  | HC(2), NHC(2) | O |
+| [▼M11](http://publications.europa.eu/resource/celex/32013D0235) |  |  |  |  |  |
+| Hannover-Langenhagen | DE HAJ 4 | A |  | HC(2), NHC(2) | O (10) |
 | [▼M2](http://publications.europa.eu/resource/celex/32009D0870) ————— |  |  |  |  |  |
-| [▼M9](http://publications.europa.eu/resource/celex/32012D0450) |  |  |  |  |  |
+| [▼M11](http://publications.europa.eu/resource/celex/32013D0235) |  |  |  |  |  |
 | Jade-Weser-Port Wilhelmshaven | DE WVN 1 | P |  | HC, NHC-T(FR), NHC-NT |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Köln | DE CGN 4 | A |  | HC(2), NHC(2) | O |

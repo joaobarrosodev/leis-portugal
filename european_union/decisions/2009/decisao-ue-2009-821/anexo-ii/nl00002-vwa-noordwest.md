@@ -1,3 +1,0 @@
-### NL00002 VWA NOORDWEST
-
-NL01302 LVE Noordwest

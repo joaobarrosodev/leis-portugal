@@ -12,8 +12,7 @@
 | [▼M6](http://publications.europa.eu/resource/celex/32011D0394) |  |  |  |  |  |
 | Bologna-Borgo Panigale | IT BLQ 4 | A |  | HC(2), NHC(2) | O(14) |
 | [▼M8](http://publications.europa.eu/resource/celex/32012D0197) ————— |  |  |  |  |  |
-| [▼M8](http://publications.europa.eu/resource/celex/32012D0197) |  |  |  |  |  |
-| Brindisi (*) | IT BDS 1 | P |  | HC (*) |  |
+| [▼M11](http://publications.europa.eu/resource/celex/32013D0235) ————— |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32009D0870) |  |  |  |  |  |
 | Civitavecchia | IT CVV 1 | P |  | HC(2), NHC(2) |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
@@ -27,11 +26,11 @@
 | Gioia Tauro | IT GIT 1 | P |  | HC, NHC-NT |  |
 | [▼M8](http://publications.europa.eu/resource/celex/32012D0197) |  |  |  |  |  |
 | La Spezia | IT SPE 1 | P |  | HC, NHC | U (*), E (*) |
-| [▼M9](http://publications.europa.eu/resource/celex/32012D0450) |  |  |  |  |  |
+| [▼M11](http://publications.europa.eu/resource/celex/32013D0235) |  |  |  |  |  |
 | Livorno-Pisa | IT LIV 1 | P | Porto Commerciale | HC, NHC-NT |  |
-| Sintermar (*) | HC (*), NHC (*) |  |  |  |  |
+| Sintemar (*) | HC (*), NHC (*) |  |  |  |  |
 | Lorenzini | HC, NHC-NT |  |  |  |  |
-| Terminal Darsena Toscana | HC, NHC-NT, NHC-T(FR) |  |  |  |  |
+| Terminal Darsena Toscana | HC, NHC |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Livorno-Pisa | IT PSA 4 | A |  | HC(2), NHC(2) |  |
 | [▼M9](http://publications.europa.eu/resource/celex/32012D0450) |  |  |  |  |  |
@@ -59,7 +58,8 @@
 | [▼M6](http://publications.europa.eu/resource/celex/32011D0394) ————— |  |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Salerno | IT SAL 1 | P |  | HC, NHC |  |
-| Taranto | IT TAR 1 | P |  | HC, NHC |  |
+| [▼M11](http://publications.europa.eu/resource/celex/32013D0235) |  |  |  |  |  |
+| Taranto | IT TAR 1 | P |  | HC, NHC-NT |  |
 | [▼M9](http://publications.europa.eu/resource/celex/32012D0450) |  |  |  |  |  |
 | Torino-Caselle | IT CTI 4 | A |  | HC(2), NHC-NT(2) |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |

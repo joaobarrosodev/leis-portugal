@@ -3,7 +3,9 @@
 | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- |
 | Kena(13) | LT KEG 2 | F |  | HC-T(FR), HC-NT, NHC-T(FR), NHC-NT |  |
-| Kybartai(13) | LT KBK 3 | R |  | HC, NHC |  |
+| [▼M11](http://publications.europa.eu/resource/celex/32013D0235) |  |  |  |  |  |
+| Kybartai(13) | LT KBK 3 | R |  | HC, NHC | U, E, O |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Kybartai(13) | LT KBG 2 | F |  | HC, NHC |  |
 | Lavoriškės(13) | LT LVK 3 | R |  | HC, NHC |  |
 | Medininkai(13) | LT MDK 3 | R |  | HC, NHC-T(FR), NHC-NT | U, E, O |

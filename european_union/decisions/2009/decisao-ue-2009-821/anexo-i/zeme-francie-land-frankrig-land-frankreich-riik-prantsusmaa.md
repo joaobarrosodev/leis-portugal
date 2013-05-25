@@ -45,7 +45,9 @@
 | Station animalière |  | E, O(14) |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Rouen | FR URO 1 | P |  | HC-T(1)(2), HC-NT(2), NHC |  |
-| Sète | FR SET 1 | P | Frontignan | HC-T(1), HC-NT |  |
+| [▼M11](http://publications.europa.eu/resource/celex/32013D0235) |  |  |  |  |  |
+| Sète | FR SET 1 | P |  | HC(1)(2), NHC-NT |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Toulouse-Blagnac | FR TLS 4 | A |  | HC-T(1)(2), HC-NT(2), NHC(2) | O |
 | [▼M2](http://publications.europa.eu/resource/celex/32009D0870) |  |  |  |  |  |
 | Vatry | FR VRY 4 | A |  | HC-T(CH)(1)(2), NHC-NT(2) |  |

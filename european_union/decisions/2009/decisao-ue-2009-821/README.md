@@ -21,3 +21,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-04-18 | DECISÃO DE EXECUÇÃO DA COMISSÃO de 16 de abril de 2012 |
 | 2012-07-31 | DECISÃO DE EXECUÇÃO DA COMISSÃO de 27 de julho de 2012 |
 | 2012-12-08 | DECISÃO DE EXECUÇÃO DA COMISSÃO de 6 de dezembro de 2012 |
+| 2013-05-25 | DECISÃO DE EXECUÇÃO DA COMISSÃO de 23 de maio de 2013 |

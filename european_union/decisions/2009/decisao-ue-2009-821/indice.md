@@ -356,15 +356,15 @@
 
 #### РЕГИОНАЛНИ И ЛОКАЛНИ УЧАСТЪЦИ – REGIONINIAI IR VIETINIAI VIENETAI – KRAJSKÁ A MÍSTNÍ JEDNOTKA – REGIONÁLIS ÉS HELYI EGYSÉGEK – REGIONALE OG LOKALE ENHEDER – UNITA' REĠJONALI U LOKALI – REGIONALE UND ÖRTLICHE EINHEITEN – REGIONALE EN LOKALE EENHEDEN – PIIRKONDLIKUD JA KOHALIKUD ASUTUSED – REGIONALNE I LOKALNE JEDNOSTKI – ΠΕΡΙΦΕΡΕΙΑΚΕΣ ΚΑΙ ΤΟΠΙΚΕΣ ΜΟΝΑΔΕΣ – UNIDADES LOCAIS E REGIONAIS – REGIONAL AND LOCAL UNITS – UNITĂȚI LOCALE ȘI REGIONALE – UNIDADES REGIONALES Y LOCALES – REGIONÁLNE A MIESTNE JEDNOTKY – UNITÉS RÉGIONALES ET LOCALES – REGIONALNI IN OBMOČNI URADI – UNITÀ REGIONALI E LOCALI – ALUEELLISET JA PAIKALLISET YKSIKÖT – LOKĀLĀ VIENĪBA – REGIONALA OCH LOKALA ENHETER
 
-[NL00001 VWA NOORD](anexo-ii/nl00001-vwa-noord.md)
+[NL00001 NVWA NOORD](anexo-ii/nl00001-nvwa-noord.md)
 
-[NL00002 VWA NOORDWEST](anexo-ii/nl00002-vwa-noordwest.md)
+[NL00002 NVWA NOORDWEST](anexo-ii/nl00002-nvwa-noordwest.md)
 
-[NL00003 VWA OOST](anexo-ii/nl00003-vwa-oost.md)
+[NL00003 NVWA OOST](anexo-ii/nl00003-nvwa-oost.md)
 
-[NL00004 VWA ZUID](anexo-ii/nl00004-vwa-zuid.md)
+[NL00004 NVWA ZUID](anexo-ii/nl00004-nvwa-zuid.md)
 
-[NL00005 VWA ZUIDWEST](anexo-ii/nl00005-vwa-zuidwest.md)
+[NL00005 NVWA ZUIDWEST](anexo-ii/nl00005-nvwa-zuidwest.md)
 
 ### Страна: АВСТРИЯ – Šalis: AUSTRIJA – Země: RAKOUSKO – Ország: AUSZTRIA – Land: ØSTRIG – Pajjiż: AWSTRIJA – Land: ÖSTERREICH – Land: OOSTENRIJK – Riik: AUSTRIA – Kraj: AUSTRIA – Χώρα: ΑΥΣΤΡIΑ – País: ÁUSTRIA – Country: AUSTRIA – Țara: AUSTRIA – País: AUSTRIA – Krajina: RAKÚSKO – Pays: AUTRICHE – Država: AVSTRIJA – Paese: AUSTRIA – Maa: ITÄVALTA – Valsts: AUSTRIJA – Land: ÖSTERRIKE
 
@@ -536,28 +536,28 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/1c83847d-ba3c-459c-bab3-82a8065500d9.0018.03/DOC_1#src.E0001)) JO L 224 de 18.8.1990, p. 29.
+> ([^1^](http://publications.europa.eu/resource/cellar/3f925a59-a037-4e73-a879-8320057dc053.0018.03/DOC_1#src.E0001)) JO L 224 de 18.8.1990, p. 29.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/1c83847d-ba3c-459c-bab3-82a8065500d9.0018.03/DOC_1#src.E0002)) JO L 268 de 24.9.1991, p. 56.
+> ([^2^](http://publications.europa.eu/resource/cellar/3f925a59-a037-4e73-a879-8320057dc053.0018.03/DOC_1#src.E0002)) JO L 268 de 24.9.1991, p. 56.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/1c83847d-ba3c-459c-bab3-82a8065500d9.0018.03/DOC_1#src.E0003)) JO L 24 de 30.1.1998, p. 9.
+> ([^3^](http://publications.europa.eu/resource/cellar/3f925a59-a037-4e73-a879-8320057dc053.0018.03/DOC_1#src.E0003)) JO L 24 de 30.1.1998, p. 9.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/1c83847d-ba3c-459c-bab3-82a8065500d9.0018.03/DOC_1#src.E0004)) JO L 191 de 28.5.2004, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/3f925a59-a037-4e73-a879-8320057dc053.0018.03/DOC_1#src.E0004)) JO L 191 de 28.5.2004, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/1c83847d-ba3c-459c-bab3-82a8065500d9.0018.03/DOC_1#src.E0005)) JO L 326 de 11.12.2001, p. 44.
+> ([^5^](http://publications.europa.eu/resource/cellar/3f925a59-a037-4e73-a879-8320057dc053.0018.03/DOC_1#src.E0005)) JO L 326 de 11.12.2001, p. 44.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/1c83847d-ba3c-459c-bab3-82a8065500d9.0018.03/DOC_1#src.E0006)) JO L 146 de 13.6.2003, p. 1.
+> ([^6^](http://publications.europa.eu/resource/cellar/3f925a59-a037-4e73-a879-8320057dc053.0018.03/DOC_1#src.E0006)) JO L 146 de 13.6.2003, p. 1.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/1c83847d-ba3c-459c-bab3-82a8065500d9.0018.03/DOC_1#src.E0007)) JO L 77 de 24.3.2009, p. 1.
+> ([^7^](http://publications.europa.eu/resource/cellar/3f925a59-a037-4e73-a879-8320057dc053.0018.03/DOC_1#src.E0007)) JO L 77 de 24.3.2009, p. 1.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/1c83847d-ba3c-459c-bab3-82a8065500d9.0018.03/DOC_1#src.E0008)) JO L 38 de 12.2.1998, p. 10.
+> ([^8^](http://publications.europa.eu/resource/cellar/3f925a59-a037-4e73-a879-8320057dc053.0018.03/DOC_1#src.E0008)) JO L 38 de 12.2.1998, p. 10.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/1c83847d-ba3c-459c-bab3-82a8065500d9.0018.03/DOC_1#src.E0009)) JO L 221 de 9.8.1991, p. 30.
+> ([^9^](http://publications.europa.eu/resource/cellar/3f925a59-a037-4e73-a879-8320057dc053.0018.03/DOC_1#src.E0009)) JO L 221 de 9.8.1991, p. 30.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/1c83847d-ba3c-459c-bab3-82a8065500d9.0018.03/DOC_1#src.E0010)) JO L 159 de 17.6.2002, p. 27.
+> ([^10^](http://publications.europa.eu/resource/cellar/3f925a59-a037-4e73-a879-8320057dc053.0018.03/DOC_1#src.E0010)) JO L 159 de 17.6.2002, p. 27.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/1c83847d-ba3c-459c-bab3-82a8065500d9.0018.03/DOC_1#src.E0011)) JO L 243 de 25.8.1992, p. 27.
+> ([^11^](http://publications.europa.eu/resource/cellar/3f925a59-a037-4e73-a879-8320057dc053.0018.03/DOC_1#src.E0011)) JO L 243 de 25.8.1992, p. 27.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/1c83847d-ba3c-459c-bab3-82a8065500d9.0018.03/DOC_1#src.E0012)) JO L 8 de 14.1.2003, p. 44.
+> ([^12^](http://publications.europa.eu/resource/cellar/3f925a59-a037-4e73-a879-8320057dc053.0018.03/DOC_1#src.E0012)) JO L 8 de 14.1.2003, p. 44.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/1c83847d-ba3c-459c-bab3-82a8065500d9.0018.03/DOC_1#src.E0013)) JO L 94 de 31.3.2004, p. 63.
+> ([^13^](http://publications.europa.eu/resource/cellar/3f925a59-a037-4e73-a879-8320057dc053.0018.03/DOC_1#src.E0013)) JO L 94 de 31.3.2004, p. 63.

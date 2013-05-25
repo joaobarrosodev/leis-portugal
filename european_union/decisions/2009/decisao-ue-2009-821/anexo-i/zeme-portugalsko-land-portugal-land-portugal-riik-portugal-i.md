@@ -17,9 +17,12 @@
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Ponta Delgada (Açores) | PT PDL 4 | A |  | NHC-NT |  |
 | Ponta Delgada (Açores) | PT PDL 1 | P |  | HC-T(FR)(3), NHC-T(FR)(3) |  |
-| Porto | PT OPO 4 | A |  | HC-T(2), NHC-NT(2) | O |
+| [▼M11](http://publications.europa.eu/resource/celex/32013D0235) |  |  |  |  |  |
+| Porto | PT OPO 4 | A |  | HC-T(CH)(2), NHC-NT(2) |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Porto | PT OPO 1 | P |  | HC(2), NHC-NT |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32011D0394) ————— |  |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Sines | PT SIE 1 | P |  | HC(2), NHC |  |
-| Viana do Castelo | PT VDC 1 | P |  | HC-T(FR)(3) |  |
+| [▼M11](http://publications.europa.eu/resource/celex/32013D0235) ————— |  |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |

@@ -10,8 +10,8 @@
 | Animales |  | U, E, O |  |  |  |
 | Alicante | ES ALC 4 | A |  | HC(2), NHC(2) | O |
 | Alicante | ES ALC 1 | P |  | HC, NHC-NT |  |
-| [▼M6](http://publications.europa.eu/resource/celex/32011D0394) |  |  |  |  |  |
-| Almería | ES LEI 4 | A |  | HC(2), NHC(2) | O |
+| [▼M11](http://publications.europa.eu/resource/celex/32013D0235) |  |  |  |  |  |
+| Almeria (*) | ES LEI 4 | A |  | HC(2) (*), NHC(2) (*) | O (*) |
 | [▼M9](http://publications.europa.eu/resource/celex/32012D0450) |  |  |  |  |  |
 | Almería | ES LEI 1 | P |  | HC, NHC | O |
 | [▼M3](http://publications.europa.eu/resource/celex/32010D0277) |  |  |  |  |  |
@@ -22,42 +22,47 @@
 | WFS | HC(2) |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Barcelona | ES BCN 1 | P |  | HC, NHC |  |
-| Bilbao | ES BIO 4 | A |  | HC(2), NHC(2), | O |
+| [▼M11](http://publications.europa.eu/resource/celex/32013D0235) |  |  |  |  |  |
+| Bilbao (*) | ES BIO 4 | A |  | HC(2) (*), NHC(2) (*) | O (*) |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Bilbao | ES BIO 1 | P |  | HC, NHC |  |
 | Cádiz | ES CAD 1 | P |  | HC, NHC |  |
 | Cartagena | ES CAR 1 | P |  | HC, NHC |  |
 | Castellón | ES CAS 1 | P |  | HC, NHC |  |
 | [▼M10](http://publications.europa.eu/resource/celex/32012D0762) |  |  |  |  |  |
 | Ciudad Real (*) | ES CQM 4 | A |  | HC(2) (*), NHC(2) (*) |  |
+| [▼M11](http://publications.europa.eu/resource/celex/32013D0235) |  |  |  |  |  |
+| Gerona (*) | ES GRO 4 | A |  | HC(2) (*), NHC(2) (*) |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
-| Gerona | ES GRO 4 | A |  | HC(2), NHC(2) |  |
 | Gijón | ES GIJ 1 | P |  | HC, NHC |  |
 | Gran Canaria | ES LPA 4 | A |  | HC(2), NHC-NT(2) | O |
 | [▼M10](http://publications.europa.eu/resource/celex/32012D0762) |  |  |  |  |  |
 | Huelva | ES HUV 1 | P | Puerto Interior | HC-T(FR)(2), HC-T(CH)(2) |  |
 | Puerto Exterior (*) | NHC-NT (*) |  |  |  |  |
-| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
+| [▼M11](http://publications.europa.eu/resource/celex/32013D0235) |  |  |  |  |  |
 | Las Palmas de Gran Canaria | ES LPA 1 | P | Productos | HC, NHC |  |
-| Animales |  | U, E, O |  |  |  |
-| [▼M8](http://publications.europa.eu/resource/celex/32012D0197) |  |  |  |  |  |
-| Madrid | ES MAD 4 | A | Iberia | HC(2), NHC(2) | U, E, O |
+| Animales (*) |  | U (*), E (*), O (*) |  |  |  |
+| Madrid | ES MAD 4 | A | Iberia | HC-T(FR)(2), HC-NT(2), NHC(2) | U, E, O |
 | Flightcare | HC(2), NHC-T(CH)(2), NHC-NT(2) | O |  |  |  |
 | PER4 | HC-T(CH)(2) |  |  |  |  |
 | WFS: World Wide Flight Services | HC(2), NHC-T(CH)(2), NHC-NT | O |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Málaga | ES AGP 4 | A |  | HC(2), NHC(2) | O |
-| Málaga | ES AGP 1 | P |  | HC, NHC | U, E, O |
+| [▼M11](http://publications.europa.eu/resource/celex/32013D0235) |  |  |  |  |  |
+| Málaga | ES AGP 1 | P |  | HC, NHC (*) | U (*), E (*), O |
 | [▼M10](http://publications.europa.eu/resource/celex/32012D0762) |  |  |  |  |  |
 | Marín | ES MAR 1 | P |  | HC, NHC-T(FR), NHC-NT |  |
 | Protea Productos del Mar (*) | HC-T(FR)(3) (*) |  |  |  |  |
-| [▼M3](http://publications.europa.eu/resource/celex/32010D0277) |  |  |  |  |  |
-| Palma de Mallorca | ES PMI 4 | A |  | HC(2), NHC(2) | O |
+| [▼M11](http://publications.europa.eu/resource/celex/32013D0235) |  |  |  |  |  |
+| Palma de Mallorca (*) | ES PMI 4 | A |  | HC(2) (*), NHC(2) (*) | O (*) |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Santa Cruz de Tenerife | ES SCT 1 | P | Dársena | HC |  |
 | Dique | NHC | U, E, O |  |  |  |
-| Santander | ES SDR 4 | A |  | HC(2), NHC(2) |  |
-| Santander | ES SDR 1 | P |  | HC, NHC |  |
-| Santiago de Compostela | ES SCQ 4 | A |  | HC(2), NHC(2) |  |
+| [▼M11](http://publications.europa.eu/resource/celex/32013D0235) |  |  |  |  |  |
+| Santander (*) | ES SDR 4 | A |  | HC(2) (*), NHC(2) (*) |  |
+| Santander (*) | ES SDR 1 | P |  | HC(*), NHC(*) |  |
+| Santiago de Compostela (*) | ES SCQ 4 | A |  | HC(2) (*), NHC(2) (*) |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | San Sebastián (*) | ES EAS 4 | A |  | HC(2) (*), NHC(2) (*) |  |
 | [▼M10](http://publications.europa.eu/resource/celex/32012D0762) |  |  |  |  |  |
 | Sevilla (*) | ES SVQ 4 | A |  | HC(2) (*), NHC(2) (*) | O (*) |
@@ -73,7 +78,8 @@
 | Valencia | ES VLC 4 | A |  | HC(2), NHC(2) | O(10) |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Valencia | ES VLC 1 | P |  | HC, NHC |  |
-| Vigo | ES VGO 4 | A |  | HC(2), NHC(2) |  |
+| [▼M11](http://publications.europa.eu/resource/celex/32013D0235) |  |  |  |  |  |
+| Vigo (*) | ES VGO 4 | A |  | HC(2) (*), NHC(2) (*) |  |
 | [▼M10](http://publications.europa.eu/resource/celex/32012D0762) |  |  |  |  |  |
 | Vigo | ES VGO 1 | P | T.C. Guixar | HC, NHC-T(FR), NHC-NT |  |
 | Frioya | HC-T(FR)(2)(3) |  |  |  |  |
@@ -85,8 +91,7 @@
 | Vilagarcía-Ribeira-Caramiñal | ES RIB 1 | P | Vilagarcía | HC, NHC |  |
 | Ribeira | HC-T(FR)(3) |  |  |  |  |
 | Caramiñal | HC-T(FR)(3) |  |  |  |  |
-| [▼M3](http://publications.europa.eu/resource/celex/32010D0277) |  |  |  |  |  |
-| Vitoria | ES VIT 4 | A | Productos | HC(2), NHC-NT(2), NHC-T(CH)(2) |  |
-| Animales |  | U, E, O |  |  |  |
+| [▼M11](http://publications.europa.eu/resource/celex/32013D0235) |  |  |  |  |  |
+| Vitoria (*) | ES VIT 4 | A |  | HC(2) (*), NHC-NT(2) (*), NHC-T(CH)(2) (*) | U (*), E (*), O (*) |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Zaragoza | ES ZAZ 4 | A |  | HC(2) |  |
