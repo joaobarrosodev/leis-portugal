@@ -20,4 +20,6 @@ ii) está estabelecido que são suportados pelo beneficiário final,
 
 iii) estão claramente identificados na proposta de projecto;
 
-c) Custos relativos a uma garantia bancária ou garantia equivalente a ser prestada pelo beneficiário final de uma subvenção.
+c) Custos relativos a uma garantia bancária ou garantia equivalente a ser prestada pelo beneficiário final de uma subvenção;
+
+d) A aquisição de terrenos e edifícios existentes quando justificado pela natureza da operação.
