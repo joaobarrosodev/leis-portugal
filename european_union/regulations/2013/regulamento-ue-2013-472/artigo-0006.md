@@ -1,0 +1,7 @@
+###### Artigo 6.º — Avaliação da sustentabilidade da dívida pública
+
+Caso um Estado-Membro solicite a assistência financeira do MEEF, do MEE ou do FEEF, a Comissão avalia, em ligação com o BCE e, sempre que possível, com o FMI, a sustentabilidade da dívida pública desse Estado-Membro e as suas necessidades reais ou potenciais de financiamento. A Comissão deve apresentar essa avaliação ao Grupo de Trabalho do Eurogrupo caso a assistência financeira deva ser concedida no âmbito do MEE ou do FEEF, e ao CEF caso a assistência financeira deva ser concedida no âmbito do MEEF.
+
+A avaliação da sustentabilidade da dívida pública deve basear-se no cenário macroeconómico mais plausível ou num cenário e previsões orçamentais mais prudentes, utilizando a informação mais recente e tendo devidamente em conta o resultado do relatório referido no artigo 3.º, n.º 3, alínea a), bem como qualquer atividade de supervisão realizada nos termos do artigo 3.º, n.º 3, alínea b). A Comissão deve igualmente avaliar as repercussões de choques macroeconómicos e financeiros e de possíveis acontecimentos desfavoráveis na sustentabilidade da dívida pública.
+
+A Comissão torna público o cenário macroeconómico, incluindo o cenário de crescimento, os parâmetros relevantes subjacentes à avaliação da sustentabilidade da dívida pública do Estado-Membro em causa e as estimativas respeitantes ao impacto das medidas orçamentais agregadas no crescimento económico.

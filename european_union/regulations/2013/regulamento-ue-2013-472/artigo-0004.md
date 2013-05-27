@@ -1,0 +1,3 @@
+###### Artigo 4.º — Prestação de informações em caso de assistência financeira para recapitalização de instituições financeiras
+
+Os Estados-Membros sujeitos a supervisão reforçada ou a um programa de ajustamento macroeconómico que beneficiem de assistência financeira para a recapitalização das suas instituições financeiras devem informar o CEF duas vezes por ano das condições impostas a essas instituições financeiras, incluindo as condições relativas à remuneração dos gestores. Os referidos Estados-Membros devem também comunicar as condições de crédito oferecidas pelo setor financeiro à economia real.
