@@ -78,22 +78,146 @@
 
 [Artigo 26.º — Alterações ao Regulamento (UE) n.º 691/2010](artigo-0026.md)
 
+[«3. Ambiente](3-ambiente.md)
+
+[4. Capacidade](4-capacidade.md)
+
 [Artigo 27.º — Entrada em vigor](artigo-0027.md)
+
+## ANEXO I
+
+### FUNÇÃO DE CONCEPÇÃO DA REDE EUROPEIA DE ROTAS (CRER)
+
+#### PARTE A
+
+[Objectivo](anexo-i/objectivo.md)
+
+#### PARTE B
+
+[Princípios de planeamento](anexo-i/principios-de-planeamento.md)
+
+#### PARTE C
+
+[Princípios de organização do espaço aéreo](anexo-i/principios-de-organizacao-do-espaco-aereo.md)
+
+#### PARTE D
+
+[Acompanhamento permanente dos resultados do desempenho a nível da rede](anexo-i/acompanhamento-permanente-dos-resultados-do-desempenho-a-niv.md)
+
+## ANEXO II
+
+### FUNÇÃO RELATIVA ÀS RADIOFREQUÊNCIAS
+
+#### PARTE A
+
+[Requisitos para a execução da função](anexo-ii/requisitos-para-a-execucao-da-funcao.md)
+
+#### PARTE B
+
+[Requisitos para a organização da função](anexo-ii/requisitos-para-a-organizacao-da-funcao.md)
+
+## ANEXO III
+
+### A FUNÇÃO RELATIVA AOS CÓDIGOS DE TRANSPONDER
+
+#### PARTE A
+
+[Requisitos da função relativa aos códigos de transponder](anexo-iii/requisitos-da-funcao-relativa-aos-codigos-de-transponder.md)
+
+#### PARTE B
+
+[Requisitos do mecanismo específico de consulta](anexo-iii/requisitos-do-mecanismo-especifico-de-consulta.md)
+
+#### PARTE C
+
+[Requisitos para o fornecimento de dados](anexo-iii/requisitos-para-o-fornecimento-de-dados.md)
+
+## ANEXO IV
+
+[MODELO DE PLANO ESTRATÉGICO DA REDE](anexo-iv/modelo-de-plano-estrategico-da-rede.md)
+
+[1. INTRODUÇÃO](anexo-iv/1-introducao.md)
+
+[2. CONTEXTO E REQUISITOS GERAIS](anexo-iv/2-contexto-e-requisitos-gerais.md)
+
+[3. VISÃO ESTRATÉGICA](anexo-iv/3-visao-estrategica.md)
+
+[4. OBJETIVOS ESTRATÉGICOS](anexo-iv/4-objetivos-estrategicos.md)
+
+[5. PLANEAMENTO ESTRATÉGICO](anexo-iv/5-planeamento-estrategico.md)
+
+[6. AVALIAÇÃO DOS RISCOS](anexo-iv/6-avaliacao-dos-riscos.md)
+
+[7. RECOMENDAÇÕES](anexo-iv/7-recomendacoes.md)
+
+## ANEXO V
+
+[MODELO DE PLANO DE OPERAÇÕES DA REDE](anexo-v/modelo-de-plano-de-operacoes-da-rede.md)
+
+[1. INTRODUÇÃO](anexo-v/1-introducao.md)
+
+[2. DESCRIÇÃO DO PLANO DE OPERAÇÕES DA REDE, DOS OBJECTIVOS OPERACIONAIS E DOS OBJECTIVOS GERAIS](anexo-v/2-descricao-do-plano-de-operacoes-da-rede-dos-objectivos-ope.md)
+
+[3. PROCESSO GERAL DE PLANEAMENTO DAS OPERAÇÕES DA REDE](anexo-v/3-processo-geral-de-planeamento-das-operacoes-da-rede.md)
+
+[4. CONTEXTO GERAL E REQUISITOS OPERACIONAIS](anexo-v/4-contexto-geral-e-requisitos-operacionais.md)
+
+[5. PLANOS E ACÇÕES DE MELHORIA DO DESEMPENHO OPERACIONAL DA REDE A NÍVEL DA REDE](anexo-v/5-planos-e-accoes-de-melhoria-do-desempenho-operacional-da-r.md)
+
+[6. PLANOS E ACÇÕES PARA MELHORIA DO DESEMPENHO OPERACIONAL A NÍVEL LOCAL](anexo-v/6-planos-e-accoes-para-melhoria-do-desempenho-operacional-a.md)
+
+[7. EVENTOS ESPECIAIS](anexo-v/7-eventos-especiais.md)
+
+[8. REQUISITOS PARA O ESPAÇO AÉREO MILITAR](anexo-v/8-requisitos-para-o-espaco-aereo-militar.md)
+
+[9. PREVISÕES CONSOLIDADAS E ANÁLISE DO DESEMPENHO OPERACIONAL DA REDE](anexo-v/9-previsoes-consolidadas-e-analise-do-desempenho-operacional.md)
+
+[10. IDENTIFICAÇÃO DAS ZONAS DE ESTRANGULAMENTO OPERACIONAL E DAS SOLUÇÕES DE ATENUAÇÃO AO NÍVEL DA REDE E AO NÍVEL LOCAL](anexo-v/10-identificacao-das-zonas-de-estrangulamento-operacional-e.md)
+
+## Apêndice 1
+
+[Centros de Controlo Regional (ACC)](anexo-v/centros-de-controlo-regional-acc.md)
+
+## Apêndice 2
+
+[Aeroportos](anexo-v/aeroportos.md)
+
+## ANEXO VI
+
+### REQUISITOS GERAIS DAS FUNÇÕES DE REDE
+
+[1. ESTRUTURA ORGANIZACIONAL](anexo-vi/1-estrutura-organizacional.md)
+
+[2. SEGURANÇA OPERACIONAL](anexo-vi/2-seguranca-operacional.md)
+
+[3. SEGURANÇA](anexo-vi/3-seguranca.md)
+
+[4. MANUAIS DE OPERAÇÕES](anexo-vi/4-manuais-de-operacoes.md)
+
+[5. REQUISITOS EM MATÉRIA DE PESSOAL](anexo-vi/5-requisitos-em-materia-de-pessoal.md)
+
+[6. PLANOS DE EMERGÊNCIA](anexo-vi/6-planos-de-emergencia.md)
+
+[7. EXIGÊNCIAS EM MATÉRIA DE RELATÓRIOS](anexo-vi/7-exigencias-em-materia-de-relatorios.md)
+
+[8. MÉTODOS DE TRABALHO E PROCEDIMENTOS OPERATIVOS](anexo-vi/8-metodos-de-trabalho-e-procedimentos-operativos.md)
 
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/3af628f3-8420-4fbd-bb68-17ef086b8091.0015.03/DOC_1#ntc1-L_2011185PT.01000101-E0001) [JO L 96 de 31.3.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_096_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/3ff88b93-65dd-4e20-a417-4f3d541061e4.0018.03/DOC_1#src.E0001)) JO L 96 de 31.3.2004, p. 1.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/3af628f3-8420-4fbd-bb68-17ef086b8091.0015.03/DOC_1#ntc2-L_2011185PT.01000101-E0002) [JO L 96 de 31.3.2004, p. 20](http://publications.europa.eu/resource/oj/JOL_2004_096_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/3ff88b93-65dd-4e20-a417-4f3d541061e4.0018.03/DOC_1#src.E0002)) JO L 96 de 31.3.2004, p. 20.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/3af628f3-8420-4fbd-bb68-17ef086b8091.0015.03/DOC_1#ntc3-L_2011185PT.01000101-E0003) [JO L 108 de 24.4.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_108_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/3ff88b93-65dd-4e20-a417-4f3d541061e4.0018.03/DOC_1#src.E0003)) JO L 108 de 24.4.2002, p. 1.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/3af628f3-8420-4fbd-bb68-17ef086b8091.0015.03/DOC_1#ntc4-L_2011185PT.01000101-E0004) [JO L 80 de 26.3.2010, p. 10](http://publications.europa.eu/resource/oj/JOL_2010_080_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/3ff88b93-65dd-4e20-a417-4f3d541061e4.0018.03/DOC_1#src.E0004)) JO L 80 de 26.3.2010, p. 10.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/3af628f3-8420-4fbd-bb68-17ef086b8091.0015.03/DOC_1#ntc5-L_2011185PT.01000101-E0005) [JO L 14 de 22.1.1993, p. 1](http://publications.europa.eu/resource/oj/JOL_1993_014_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/3ff88b93-65dd-4e20-a417-4f3d541061e4.0018.03/DOC_1#src.E0005)) JO L 14 de 22.1.1993, p. 1.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/3af628f3-8420-4fbd-bb68-17ef086b8091.0015.03/DOC_1#ntc6-L_2011185PT.01000101-E0006) [JO L 201 de 3.8.2010, p. 1](http://publications.europa.eu/resource/oj/JOL_2010_201_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/3ff88b93-65dd-4e20-a417-4f3d541061e4.0018.03/DOC_1#src.E0007)) JO L 295 de 12.11.2010, p. 35.
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/3af628f3-8420-4fbd-bb68-17ef086b8091.0015.03/DOC_1#ntc7-L_2011185PT.01000101-E0007) [JO L 295 de 12.11.2010, p. 35](http://publications.europa.eu/resource/oj/JOL_2010_295_R_TOC).
+> ([^7^](http://publications.europa.eu/resource/cellar/3ff88b93-65dd-4e20-a417-4f3d541061e4.0018.03/DOC_1#src.E0008)) JO L 128 de 9.5.2013, p. 1.
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/3af628f3-8420-4fbd-bb68-17ef086b8091.0015.03/DOC_1#ntc8-L_2011185PT.01000101-E0008) [JO L 342 de 24.12.2005, p. 20](http://publications.europa.eu/resource/oj/JOL_2005_342_R_TOC).
+> ([^8^](http://publications.europa.eu/resource/cellar/3ff88b93-65dd-4e20-a417-4f3d541061e4.0018.03/DOC_1#src.E0009)) JO L 342 de 24.12.2005, p. 20.
+
+> ([^9^](http://publications.europa.eu/resource/cellar/3ff88b93-65dd-4e20-a417-4f3d541061e4.0018.03/DOC_1#src.E0010)) JO L 185 de 15.7.2011, p. 1.».

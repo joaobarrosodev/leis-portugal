@@ -20,7 +20,7 @@ h) ajudar a gerir as crises na rede;
 
 i) ajudar as diferentes partes interessadas operacionais na execução das obrigações que lhes incumbem, na implantação de sistemas e procedimentos em matéria de serviços de gestão do tráfego aéreo/serviços de navegação aérea (ATM/ANS) em conformidade com o plano director europeu ATM;
 
-j) fornecer apoio às entidades às quais é confiada a investigação de acidentes e incidentes da aviação civil ou a análise de ocorrências, na medida em que tais entidades o solicitem, no quadro do Regulamento (UE) n.º 996/2010 do Parlamento Europeu e do Conselho [([^7])](http://publications.europa.eu/resource/cellar/3af628f3-8420-4fbd-bb68-17ef086b8091.0015.03/DOC_1#ntr7-L_2011185PT.01000101-E0007);
+j) fornecer apoio às entidades às quais é confiada a investigação de acidentes e incidentes da aviação civil ou a análise de ocorrências, na medida em que tais entidades o solicitem, no quadro do Regulamento (UE) n.º 996/2010 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/3ff88b93-65dd-4e20-a417-4f3d541061e4.0018.03/DOC_1#E0007));
 
 k) garantir a coordenação com outras regiões e países terceiros que não participam no trabalho do gestor da rede.
 

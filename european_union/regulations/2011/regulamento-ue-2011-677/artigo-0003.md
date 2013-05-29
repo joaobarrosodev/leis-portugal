@@ -10,7 +10,7 @@
 
 a) Concepção da rede europeia de rotas, segundo o disposto no anexo I;
 
-b) Coordenação dos recursos escassos, nomeadamente: i) as radiofrequências dentro das faixas de frequências aeronáuticas utilizadas pelo tráfego aéreo geral, segundo o disposto no anexo II, ii) os códigos de *transponder* para SSR, segundo o disposto no anexo III.
+b) Coordenação dos recursos escassos, nomeadamente:
 
 i) as radiofrequências dentro das faixas de frequências aeronáuticas utilizadas pelo tráfego aéreo geral, segundo o disposto no anexo II,
 

@@ -8,7 +8,7 @@ a) coordenar a gestão da resposta às crises na rede, de acordo com o regulamen
 
 b) apoiar a activação e a coordenação dos planos de emergência a nível dos Estados-Membros;
 
-c) elaborar as medidas de mitigação a nível da rede para assegurar o fornecimento de uma resposta atempada a essas situações de crise, a fim de proteger e garantir a continuação e a segurança do funcionamento da rede. Para esse efeito, o gestor da rede: i) monitoriza a situação da rede em caso de crise 24 horas por dia, ii) garante a gestão e a comunicação eficazes das informações através da difusão de dados exactos, actualizados e consistentes que apoiem a aplicação dos princípios e processos de gestão de riscos na tomada de decisões, iii) facilita a recolha organizada e o armazenamento centralizado desses dados;
+c) elaborar as medidas de mitigação a nível da rede para assegurar o fornecimento de uma resposta atempada a essas situações de crise, a fim de proteger e garantir a continuação e a segurança do funcionamento da rede. Para esse efeito, o gestor da rede:
 
 i) monitoriza a situação da rede em caso de crise 24 horas por dia,
 
