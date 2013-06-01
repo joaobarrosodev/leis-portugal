@@ -11,3 +11,5 @@
 5 - O comandante operacional distrital reporta hierarquicamente ao comandante operacional nacional.
 
 6 - O 2.º comandante operacional distrital e o adjunto de operações distrital reportam directamente ao comandante operacional distrital e exercem as competências e funções que este determinar.
+
+> Revogado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 73/2013 - Diário da República n.º 105/2013, Série I de 2013-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2013-513609), em vigor a partir de 2013-06-01

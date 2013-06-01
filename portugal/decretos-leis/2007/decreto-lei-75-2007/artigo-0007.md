@@ -17,3 +17,5 @@ e) Solicitar a colaboração das autoridades administrativas e policiais para im
 3 - Da suspensão, cessação ou encerramento a que se refere a alínea c) do n.º 1 é lavrado auto de notícia, o qual é objecto de confirmação pelo presidente da ANPC no prazo máximo de 15 dias, sob pena de caducidade da medida preventiva determinada.
 
 4 - O pessoal e agentes credenciados da ANPC, titulares das prerrogativas previstas neste artigo, usam um documento de identificação próprio, de modelo a fixar por portaria do membro do Governo responsável pela área da Administração Interna, e devem exibi-lo quando no exercício das suas funções.
+
+> Revogado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 73/2013 - Diário da República n.º 105/2013, Série I de 2013-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2013-513609), em vigor a partir de 2013-06-01

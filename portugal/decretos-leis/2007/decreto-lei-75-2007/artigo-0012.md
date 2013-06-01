@@ -41,3 +41,5 @@ f) Atribuição de prémios, medalhas ou agradecimentos aos corpos de bombeiros 
 g) Os projectos de diplomas relativos à definição e desenvolvimento dos princípios orientadores do sector.
 
 5 - O Conselho elabora o seu próprio regimento, que é sujeito à homologação do membro do Governo responsável pela área da Administração Interna.
+
+> Revogado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 73/2013 - Diário da República n.º 105/2013, Série I de 2013-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2013-513609), em vigor a partir de 2013-06-01

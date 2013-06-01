@@ -4,6 +4,8 @@
 
 ### Capítulo I — Natureza, missão e atribuições
 
+> Revogado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 73/2013 - Diário da República n.º 105/2013, Série I de 2013-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2013-513609), em vigor a partir de 2013-06-01
+
 [Artigo 1.º — Natureza](artigo-0001.md)
 
 [Artigo 2.º — Missão e atribuições](artigo-0002.md)
@@ -22,6 +24,8 @@
 
 ### Capítulo II — Órgãos
 
+> Revogado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 73/2013 - Diário da República n.º 105/2013, Série I de 2013-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2013-513609), em vigor a partir de 2013-06-01
+
 [Artigo 9.º — Órgãos](artigo-0009.md)
 
 [Artigo 10.º — Presidente](artigo-0010.md)
@@ -31,6 +35,8 @@
 [Artigo 12.º — Conselho Nacional de Bombeiros](artigo-0012.md)
 
 ### Capítulo III — Organização
+
+> Revogado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 73/2013 - Diário da República n.º 105/2013, Série I de 2013-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2013-513609), em vigor a partir de 2013-06-01
 
 [Artigo 13.º — Tipo de organização interna](artigo-0013.md)
 
@@ -45,6 +51,8 @@
 [Artigo 18.º — Comandos distritais de operações de socorro](artigo-0018.md)
 
 ### Capítulo IV — Gestão
+
+> Revogado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 73/2013 - Diário da República n.º 105/2013, Série I de 2013-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2013-513609), em vigor a partir de 2013-06-01
 
 [Artigo 19.º — Receitas](artigo-0019.md)
 
@@ -63,6 +71,8 @@
 [Artigo 25.º — Condução de viaturas](artigo-0025.md)
 
 ### Capítulo VI — Disposições transitórias e finais
+
+> Revogado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 73/2013 - Diário da República n.º 105/2013, Série I de 2013-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2013-513609), em vigor a partir de 2013-06-01
 
 [Artigo 26.º — Sucessão](artigo-0026.md)
 

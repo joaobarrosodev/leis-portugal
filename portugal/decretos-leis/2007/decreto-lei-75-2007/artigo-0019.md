@@ -21,3 +21,5 @@ g) As percentagens legalmente atribuídas sobre os prémios de seguro;
 h) Quaisquer outras receitas que lhe sejam atribuídas por lei, regulamento, contrato ou outro título.
 
 3 - A cobrança, o depósito e o controlo das receitas são feitos nos termos da legislação aplicável aos organismos integrados.
+
+> Revogado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 73/2013 - Diário da República n.º 105/2013, Série I de 2013-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2013-513609), em vigor a partir de 2013-06-01
