@@ -65,12 +65,12 @@
 | 06.4.5 | Recheios para massas alimentícias (raviole e produtos semelhantes) |
 | 06.5 | Massas de tipo chinês (*noodles*) |
 | 06.6 | Polmes |
-| 06.7 | Cereais pré-cozidos ou transformados |
-| **07.** | **Produtos de panificação** |
+| 06.7 | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Cereais pré-cozinhados ou transformados**◄** |
+| **07.** | **[**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Produtos de panificação e pastelaria**◄**** |
 | 07.1 | Pão |
 | 07.1.1 | Pão preparado exclusivamente com os seguintes ingredientes: farinha de trigo, água, fermento ou massa levedada, sal |
 | 07.1.2 | *Pain courant français; Friss búzakenyér, fehér és félbarna kenyerek* |
-| 07.2 | Produtos de padaria fina |
+| 07.2 | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Produtos de padaria e pastelaria fina**◄** |
 | **08.** | **Carne** |
 | 08.1 | Carne não transformada |
 | 08.1.1 | Carne não transformada, excepto preparados de carne tal como definidos no Regulamento (CE) n.º 853/2004 |
@@ -116,16 +116,16 @@
 | 12.9 | Produtos proteicos, excepto os produtos abrangidos pela categoria 1.8 |
 | **13.** | **Géneros alimentícios destinados a uma alimentação especial, tal como definidos na Directiva 2009/39/CE** |
 | 13.1 | Alimentos destinados a lactentes e crianças jovens |
-| 13.1.1 | Fórmulas para lactentes, tal como definidas na Directiva 2006/141/CE da Comissão [(^1^)](http://publications.europa.eu/resource/cellar/5ef31bac-94f7-4426-ad9c-b9f80e3ce1eb.0018.03/DOC_1#E0056) |
+| 13.1.1 | Fórmulas para lactentes, tal como definidas na Directiva 2006/141/CE da Comissão [(^1^)](http://publications.europa.eu/resource/cellar/32bea8c9-a667-416f-8470-998f24fe6362.0018.03/DOC_1#E0056) |
 | 13.1.2 | Fórmulas de transição, tal como definidas na Directiva 2006/141/CE |
-| 13.1.3 | Alimentos à base de cereais e alimentos para bebés destinados a lactentes e crianças jovens, tal como definidos na Directiva 2006/125/CE da Comissão [(^2^)](http://publications.europa.eu/resource/cellar/5ef31bac-94f7-4426-ad9c-b9f80e3ce1eb.0018.03/DOC_1#E0057) |
+| 13.1.3 | Alimentos à base de cereais e alimentos para bebés destinados a lactentes e crianças jovens, tal como definidos na Directiva 2006/125/CE da Comissão [(^2^)](http://publications.europa.eu/resource/cellar/32bea8c9-a667-416f-8470-998f24fe6362.0018.03/DOC_1#E0057) |
 | 13.1.4 | Outros alimentos destinados a crianças jovens |
-| 13.1.5 | Alimentos dietéticos destinados a fins medicinais específicos para lactentes e crianças jovens, tal como definidos na Directiva 1999/21/CE da Comissão [(^3^)](http://publications.europa.eu/resource/cellar/5ef31bac-94f7-4426-ad9c-b9f80e3ce1eb.0018.03/DOC_1#E0058), e fórmulas especiais para lactentes |
+| 13.1.5 | Alimentos dietéticos destinados a fins medicinais específicos para lactentes e crianças jovens, tal como definidos na Directiva 1999/21/CE da Comissão [(^3^)](http://publications.europa.eu/resource/cellar/32bea8c9-a667-416f-8470-998f24fe6362.0018.03/DOC_1#E0058), e fórmulas especiais para lactentes |
 | 13.1.5.1 | Alimentos dietéticos destinados a fins medicinais específicos para lactentes e fórmulas especiais para lactentes |
 | 13.1.5.2 | Alimentos dietéticos destinados a fins medicinais específicos para lactentes e crianças jovens, tal como definidos na Directiva 1999/21/CE |
 | 13.2 | Alimentos dietéticos destinados a fins medicinais específicos, tal como definidos na Directiva 1999/21/CE (excepto os produtos da categoria 13.1.5) |
 | 13.3 | Alimentos dietéticos para dietas de controlo do peso destinados a substituir a ingestão diária total de alimentos ou uma refeição (a totalidade do regime alimentar diário ou parte dele) |
-| 13.4 | Géneros alimentícios destinados a pessoas com intolerância ao glúten, tal como definidos no Regulamento (CE) n.º 41/2009 da Comissão [(^4^)](http://publications.europa.eu/resource/cellar/5ef31bac-94f7-4426-ad9c-b9f80e3ce1eb.0018.03/DOC_1#E0059) |
+| 13.4 | Géneros alimentícios destinados a pessoas com intolerância ao glúten, tal como definidos no Regulamento (CE) n.º 41/2009 da Comissão [(^4^)](http://publications.europa.eu/resource/cellar/32bea8c9-a667-416f-8470-998f24fe6362.0018.03/DOC_1#E0059) |
 | **14.** | **Bebidas** |
 | 14.1 | Bebidas não-alcoólicas |
 | 14.1.1 | Água, incluindo águas minerais naturais, tal como definidas na Directiva 2009/54/CE, águas de nascente e todas as outras águas engarrafadas ou embaladas |
@@ -151,7 +151,7 @@
 | 15.1 | Aperitivos à base de batata, cereais, farinha ou amido |
 | 15.2 | Frutos de casca rija transformados |
 | **16.** | **Sobremesas, excepto produtos abrangidos pelas categorias 1, 3 e 4** |
-| **17.** | **Suplementos alimentares, tal como definidos na Directiva 2002/46/CE do Parlamento Europeu e do Conselho** [(^5^)](http://publications.europa.eu/resource/cellar/5ef31bac-94f7-4426-ad9c-b9f80e3ce1eb.0018.03/DOC_1#E0060), **excepto suplementos alimentares destinados a lactentes e crianças jovens** |
+| **17.** | **Suplementos alimentares, tal como definidos na Directiva 2002/46/CE do Parlamento Europeu e do Conselho** [(^5^)](http://publications.europa.eu/resource/cellar/32bea8c9-a667-416f-8470-998f24fe6362.0018.03/DOC_1#E0060), **excepto suplementos alimentares destinados a lactentes e crianças jovens** |
 | 17.1 | Suplementos alimentares que se apresentam em forma sólida, incluindo cápsulas, comprimidos e formas semelhantes, excepto as formas para mastigar |
 | 17.2 | Suplementos alimentares que se apresentam em forma líquida |
 | 17.3 | Suplementos alimentares que se apresentam em forma de xarope ou para mastigar |

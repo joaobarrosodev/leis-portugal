@@ -33,7 +33,12 @@
 | Grupo I | Aditivos |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* |  |  |  |  |
 | Grupo III | Corantes com um teor máximo em combinação | 150 |  |  |  |
-| Grupo IV | Polióis | *quantum satis* |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
+| Grupo IV | Polióis | *quantum satis* |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| E 104 | Amarelo de quinoleína | 10 | (61) |  |  |
+| E 110 | Amarelo-sol FCF/amarelo alaranjado S | 5 | (61) |  |  |
+| E 124 | Ponceau 4R, vermelho cochonilha A | 5 | (61) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160b | Anato, bixina, norbixina | 10 |  |  |  |
 | E 160d | Licopeno | 30 |  |  |  |
 | E 200-213 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos | 300 | (1) (2) | Unicamente sobremesas à base de produtos lácteos não submetidos a tratamento térmico |  |
@@ -50,18 +55,18 @@
 | E 481-482 | Estearoíl-2-lactilatos | 5 000 |  |  |  |
 | E 483 | Tartarato de estearilo | 5 000 |  |  |  |
 | E 491-495 | Ésteres de sorbitano | 5 000 |  |  |  |
-| E 950 | Acessulfame K | 350 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
-| E 951 | Aspartame | 1 000 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
-| E 952 | Ácido ciclâmico e seus sais de Na e Ca | 250 | (51) | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
-| E 954 | Sacarina e seus sais de Na, K e Ca | 100 | (52) | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
-| E 955 | Sucralose | 400 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
+| E 950 | Acessulfame K | 350 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 951 | Aspartame | 1 000 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 952 | Ácido ciclâmico e seus sais de Na e Ca | 250 | (51) | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 954 | Sacarina e seus sais de Na, K e Ca | 100 | (52) | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 955 | Sucralose | 400 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 957 | Taumatina | 5 |  | Unicamente como intensificador de sabor |  |
-| E 959 | Neo-hesperidina DC | 50 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
+| E 959 | Neo-hesperidina DC | 50 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | E 960 | Glicosídeos de esteviol | 100 | (60) | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 962 | Sal de aspartame-acessulfame | 350 | (11)a (49) (50) | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
-| E 961 | Neotame | 32 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
+| E 962 | Sal de aspartame-acessulfame | 350 | (11)a (49) (50) | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 961 | Neotame | 32 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
@@ -72,7 +77,9 @@
 | (52): Os teores máximos de utilização encontram-se expressos em imida livre |  |  |  |  |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| (61): A quantidade total de E 104, E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 | (74): Teor máximo para o alumínio proveniente de todas as lacas de alumínio: 15 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **01.5** | **Leite desidratado, tal como definido na Directiva 2001/114/CE** |  |  |  |  |
@@ -129,11 +136,19 @@
 | Grupo I | Aditivos |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  | Unicamente natas aromatizadas |  |
 | Grupo III | Corantes com um teor máximo em combinação | 150 |  | Unicamente natas aromatizadas |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| E 104 | Amarelo de quinoleína | 10 | (61) | Unicamente natas aromatizadas |  |
+| E 110 | Amarelo-sol FCF/amarelo alaranjado S | 5 | (61) | Unicamente natas aromatizadas |  |
+| E 124 | Ponceau 4R, vermelho cochonilha A | 5 | (61) | Unicamente natas aromatizadas |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 234 | Nisina | 10 |  | Unicamente natas coalhadas (*clotted cream*) |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 5 000 | (1) (4) | Unicamente natas esterilizadas, pasteurizadas, UHT e batidas |  |
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | 5 000 | (1) | Unicamente natas esterilizadas e natas esterilizadas com teor reduzido de matéria gorda |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| (61): A quantidade total de E 104, E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **01.7** | **Queijo e produtos à base de queijo** |  |  |  |  |
 | **01.7.1** | **Queijos não curados, excepto produtos abrangidos pela categoria 16** |  |  |  |  |
 | Grupo I | Aditivos |  |  | Excepto Mozzarella e queijos não curados, não aromatizados, fermentados com fermentos vivos |  |
@@ -184,10 +199,15 @@
 | **01.7.3** | **Casca de queijo comestível** |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
 | Grupo III | Corantes com um teor máximo em combinação | *quantum satis* |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| E 104 | Amarelo de quinoleína | 10 | (62) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160d | Licopeno | 30 |  |  |  |
 | E 180 | Litol-rubina BK | *quantum satis* |  |  |  |
 | E 160b | Anato, bixina, norbixina | 20 |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| (62): A quantidade total de E 104 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 | (67): Teor máximo para o alumínio proveniente de lacas de alumínio de E 120 cochonilha, ácido carmínico, carminas e de E 180 litol-rubina BK: 10 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **01.7.4** | **Queijos de soro de leite** |  |  |  |  |
@@ -207,11 +227,12 @@
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  | Unicamente queijos fundidos aromatizados |  |
 | E 100 | Curcumina | 100 | (33) | Unicamente queijos fundidos aromatizados |  |
 | E 102 | Tartarazina | 100 | (33) | Unicamente queijos fundidos aromatizados |  |
-| E 104 | Amarelo de quinoleína | 100 | (33) | Unicamente queijos fundidos aromatizados |  |
-| E 110 | Amarelo-sol FCF / amarelo alaranjado S | 100 | (33) | Unicamente queijos fundidos aromatizados |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) ————— |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 120 | Cochonilha, ácido carmínico, carminas | 100 | (33) | Unicamente queijos fundidos aromatizados |  |
 | E 122 | Azorubina, carmosina | 100 | (33) | Unicamente queijos fundidos aromatizados |  |
-| E 124 | Ponceau 4R, vermelho cochonilha A | 100 | (33) | Unicamente queijos fundidos aromatizados |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) ————— |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160e | Beta-apo-8′-carotenal (C 30) | 100 | (33) | Unicamente queijos fundidos aromatizados |  |
 | E 161b | Luteína | 100 | (33) | Unicamente queijos fundidos aromatizados |  |
 | E 160d | Licopeno | 5 |  | Unicamente queijos fundidos aromatizados |  |
@@ -227,8 +248,9 @@
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
 | (29): Esta substância pode encontrar-se naturalmente presente em alguns queijos como resultado dos processos de fermentação |  |  |  |  |  |
-| (33): Teor máximo individualmente ou para a combinação de E 100, E 102, E 104, E 110, E 120, E 122, E 124, E 160e e E 161b |  |  |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| (33): Teores máximos individualmente ou para a combinação de E 100, E 102, E 120, E 122, E160e e E 161b |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 | (66): Teor máximo para o alumínio proveniente de lacas de alumínio de E 120 cochonilha, ácido carmínico, carminas: 1,5 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **01.7.6** | **Produtos à base de queijo, excepto produtos abrangidos pela categoria 16** |  |  |  |  |
@@ -361,7 +383,7 @@
 | Grupo I | Aditivos |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
 | Grupo III | Corantes com um teor máximo em combinação | 150 | (25) |  |  |
-| Grupo IV | Polióis | *quantum satis* |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
+| Grupo IV | Polióis | *quantum satis* |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 160b | Anato, bixina, norbixina | 20 |  |  |  |
 | E 160d | Licopeno | 40 |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 1 000 | (1) (4) |  |  |
@@ -372,32 +394,34 @@
 | E 477 | Ésteres de propilenoglicol de ácidos gordos | 3 000 |  |  |  |
 | E 491-495 | Ésteres de sorbitano | 500 | (1) |  |  |
 | E 901 | Cera de abelhas (branca e amarela) | *quantum satis* |  | Unicamente bolachas com gelado pré-embaladas |  |
-| E 950 | Acessulfame K | 800 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
-| E 951 | Aspartame | 800 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
-| E 954 | Sacarina e seus sais de Na, K e Ca | 100 | (52) | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
-| E 955 | Sucralose | 320 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
-| E 957 | Taumatina | 50 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
-| E 959 | Neo-hesperidina DC | 50 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
+| E 950 | Acessulfame K | 800 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 951 | Aspartame | 800 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 954 | Sacarina e seus sais de Na, K e Ca | 100 | (52) | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 955 | Sucralose | 320 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 957 | Taumatina | 50 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 959 | Neo-hesperidina DC | 50 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | E 960 | Glicosídeos de esteviol | 200 | (60) | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 961 | Neotame | 26 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
-| E 962 | Sal de aspartame-acessulfame | 800 | (11)b (49) (50) | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
-| [▼M12](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
+| E 961 | Neotame | 26 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 962 | Sal de aspartame-acessulfame | 800 | (11)b (49) (50) | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| [▼M13](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
 | E 964 | Xarope de poliglicitol | 200 000 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar Período de aplicação: a partir de 29 de novembro de 2012 |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
 | (11): Os teores encontram-se expressos em a) equivalentes de acessulfame K ou em b) equivalentes de aspartame |  |  |  |  |  |
-| (25): A quantidade de cada um dos corantes E 110, E 122, E 124 e E 155 não pode exceder 50 mg/kg ou mg/l |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| (25): A quantidade de cada um dos corantes E 122 e E 155 não pode exceder 50 mg/kg ou mg/l |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (49): Os teores máximos de utilização são derivados dos teores máximos de utilização dos constituintes, aspartame (E 951) e acessulfame K (E 950) |  |  |  |  |  |
 | (50): A utilização do sal de aspartame-acessulfame, quer estreme quer combinado com E 950 ou E 951, não pode ter por consequência a ultrapassagem dos teores máximos quer de E 950 quer de E 951 |  |  |  |  |  |
 | (51): Os teores máximos de utilização encontram-se expressos em ácido livre |  |  |  |  |  |
 | (52): Os teores máximos de utilização encontram-se expressos em imida livre |  |  |  |  |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 | (75): Teor máximo para o alumínio proveniente de todas as lacas de alumínio: 30 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **04** | **Frutas e produtos hortícolas** |  |  |  |  |
@@ -408,11 +432,11 @@
 | E 220-228 | Dióxido de enxofre – sulfitos | 100 | (3) | Unicamente milho doce embalado em vácuo |  |
 | E 445 | Ésteres de glicerol de colofónia | 50 |  | Unicamente no tratamento da superfície de citrinos |  |
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | *quantum satis* | (1) | Unicamente no tratamento da superfície de frutos frescos |  |
-| [▼M14](http://publications.europa.eu/resource/celex/32012R1147) |  |  |  |  |  |
+| [▼M15](http://publications.europa.eu/resource/celex/32012R1147) |  |  |  |  |  |
 | E 901 | Cera de abelhas (branca e amarela) | *quantum satis* |  | Unicamente no tratamento da superfície de frutos: citrinos, melões, maçãs, peras, pêssegos, ananases, bananas, mangas, abacates e romãs e como agente de revestimento em frutos de casca rija Período de aplicação no que respeita às bananas, mangas, abacates e romãs: A partir de 25 de dezembro de 2012 |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 902 | Cera de candelilha | *quantum satis* |  | Unicamente no tratamento da superfície de citrinos, melões, maçãs, peras, pêssegos e ananases e como agente de revestimento em frutos de casca rija |  |
-| [▼M14](http://publications.europa.eu/resource/celex/32012R1147) |  |  |  |  |  |
+| [▼M15](http://publications.europa.eu/resource/celex/32012R1147) |  |  |  |  |  |
 | E 903 | Cera de carnaúba | 200 |  | Unicamente no tratamento da superfície de frutos: citrinos, melões, maçãs, peras, pêssegos, ananases, romãs, mangas, abacates e papaias e como agente de revestimento em frutos de casca rija Período de aplicação no que respeita às romãs, mangas, abacates e papaias: A partir de 25 de dezembro de 2012 |  |
 | E 904 | Goma laca | *quantum satis* |  | Unicamente no tratamento da superfície de frutos: citrinos, melões, maçãs, peras, pêssegos, ananases, romãs, mangas, abacates e papaias e como agente de revestimento em frutos de casca rija Período de aplicação no que respeita às romãs, mangas, abacates e papaias: A partir de 25 de dezembro de 2012 |  |
 | E 905 | Cera microcristalina | *quantum satis* |  | Unicamente no tratamento da superfície de frutos: melões, papaias, mangas, abacates e ananases Período de aplicação no que respeita a ananases: A partir de 25 de dezembro de 2012 |  |
@@ -451,7 +475,8 @@
 | E 101 | Riboflavinas | *quantum satis* |  | Unicamente conservas de frutos vermelhos |  |
 | E 120 | Cochonilha, ácido carmínico, carminas | 200 | (34) | Unicamente conservas de frutos vermelhos |  |
 | E 122 | Azorubina, carmosina | 200 | (34) | Unicamente conservas de frutos vermelhos |  |
-| E 124 | Ponceau 4R, vermelho cochonilha A | 200 | (34) | Unicamente conservas de frutos vermelhos |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) ————— |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 129 | Vermelho allura AG | 200 | (34) | Unicamente conservas de frutos vermelhos |  |
 | E 131 | Azul patenteado V | 200 | (34) | Unicamente conservas de frutos vermelhos |  |
 | E 133 | Azul brilhante FCF | 200 | (34) | Unicamente conservas de frutos vermelhos |  |
@@ -477,13 +502,16 @@
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | (3): Os teores máximos encontram-se expressos em SO2 e referem-se às quantidades totais, de todas as origens; um teor de SO2 não superior a 10 mg/kg ou 10 mg/l é considerado inexistente |  |  |  |  |  |
-| (34): Teores máximos individualmente ou para a combinação de E 120, E 122, E 124, E 129, E 131, E 133 |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| (34): Teores máximos individualmente ou para a combinação de E 120, E 122, E 129, E 131 e E 133 |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **04.2.2** | **Frutas e produtos hortícolas em vinagre, óleo ou salmoura** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
 | E 101 | Riboflavinas | *quantum satis* |  | Unicamente conservas de frutos vermelhos |  |
 | E 120 | Cochonilha, ácido carmínico, carminas | 200 | (34) | Unicamente conservas de frutos vermelhos |  |
 | E 122 | Azorubina, carmosina | 200 | (34) | Unicamente conservas de frutos vermelhos |  |
-| E 124 | Ponceau 4R, vermelho cochonilha A | 200 | (34) | Unicamente conservas de frutos vermelhos |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) ————— |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 129 | Vermelho allura AG | 200 | (34) | Unicamente conservas de frutos vermelhos |  |
 | E 131 | Azul patenteado V | 200 | (34) | Unicamente conservas de frutos vermelhos |  |
 | E 133 | Azul brilhante FCF | 200 | (34) | Unicamente conservas de frutos vermelhos |  |
@@ -523,7 +551,9 @@
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | (3): Os teores máximos encontram-se expressos em SO2 e referem-se às quantidades totais, de todas as origens; um teor de SO2 não superior a 10 mg/kg ou 10 mg/l é considerado inexistente |  |  |  |  |  |
 | (11): Os teores encontram-se expressos em a) equivalentes de acessulfame K ou em b) equivalentes de aspartame |  |  |  |  |  |
-| (34): Teores máximos individualmente ou para a combinação de E 120, E 122, E 124, E 129, E 131, E 133 |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| (34): Teores máximos individualmente ou para a combinação de E 120, E 122, E 129, E 131 e E 133 |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (49): Os teores máximos de utilização são derivados dos teores máximos de utilização dos constituintes, aspartame (E 951) e acessulfame K (E 950) |  |  |  |  |  |
 | (50): A utilização do sal de aspartame-acessulfame, quer estreme quer combinado com E 950 ou E 951, não pode ter por consequência a ultrapassagem dos teores máximos quer de E 950 quer de E 951 |  |  |  |  |  |
 | (52): Os teores máximos de utilização encontram-se expressos em imida livre |  |  |  |  |  |
@@ -535,7 +565,8 @@
 | E 101 | Riboflavinas | *quantum satis* |  | Unicamente conservas de frutos vermelhos |  |
 | E 120 | Cochonilha, ácido carmínico, carminas | 200 | (34) | Unicamente conservas de frutos vermelhos |  |
 | E 122 | Azorubina, carmosina | 200 | (34) | Unicamente conservas de frutos vermelhos |  |
-| E 124 | Ponceau 4R, vermelho cochonilha A | 200 | (34) | Unicamente conservas de frutos vermelhos |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) ————— |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 129 | Vermelho allura AG | 200 | (34) | Unicamente conservas de frutos vermelhos |  |
 | E 131 | Azul patenteado V | 200 | (34) | Unicamente conservas de frutos vermelhos |  |
 | E 133 | Azul brilhante FCF | 200 | (34) | Unicamente conservas de frutos vermelhos |  |
@@ -555,7 +586,7 @@
 | E 220-228 | Dióxido de enxofre – sulfitos | 250 | (3) | Unicamente rodelas de limão em frasco |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 100 | (3) | Unicamente cerejas de polpa branca em frasco; milho doce embalado em vácuo |  |
 | E 260 | Ácido acético | *quantum satis* |  |  |  |
-| [▼M18](http://publications.europa.eu/resource/celex/32013R0025) |  |  |  |  |  |
+| [▼M19](http://publications.europa.eu/resource/celex/32013R0025) |  |  |  |  |  |
 | E 261 | Acetatos de potássio | *quantum satis* |  | Período de aplicação: A partir de 6 de fevereiro de 2013 |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 262 | Acetatos de sódio | *quantum satis* |  |  |  |
@@ -586,17 +617,19 @@
 | E 579 | Gluconato ferroso | 150 | (56) | Unicamente azeitonas escurecidas por oxidação |  |
 | E 585 | Lactato ferroso | 150 | (56) | Unicamente azeitonas escurecidas por oxidação |  |
 | E 900 | Dimetilpolissiloxano | 10 |  |  |  |
-| E 950 | Acessulfame K | 350 |  | Unicamente fruta com baixo valor energético ou sem adição de açúcar |  |
-| E 951 | Aspartame | 1 000 |  | Unicamente fruta com baixo valor energético ou sem adição de açúcar |  |
-| E 952 | Ácido ciclâmico e seus sais de Na e Ca | 1 000 | (51) | Unicamente fruta com baixo valor energético ou sem adição de açúcar |  |
-| E 954 | Sacarina e seus sais de Na, K e Ca | 200 | (52) | Unicamente fruta com baixo valor energético ou sem adição de açúcar |  |
-| E 955 | Sucralose | 400 |  | Unicamente fruta com baixo valor energético ou sem adição de açúcar |  |
-| E 959 | Neo-hesperidina DC | 50 |  | Unicamente fruta com baixo valor energético ou sem adição de açúcar |  |
-| E 961 | Neotame | 32 |  | Unicamente fruta com baixo valor energético ou sem adição de açúcar |  |
-| E 962 | Sal de aspartame-acessulfame | 350 | (11)a (49) (50) | Unicamente fruta com baixo valor energético ou sem adição de açúcar |  |
+| E 950 | Acessulfame K | 350 |  | Unicamente fruta com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 951 | Aspartame | 1 000 |  | Unicamente fruta com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 952 | Ácido ciclâmico e seus sais de Na e Ca | 1 000 | (51) | Unicamente fruta com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 954 | Sacarina e seus sais de Na, K e Ca | 200 | (52) | Unicamente fruta com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 955 | Sucralose | 400 |  | Unicamente fruta com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 959 | Neo-hesperidina DC | 50 |  | Unicamente fruta com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 961 | Neotame | 32 |  | Unicamente fruta com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 962 | Sal de aspartame-acessulfame | 350 | (11)a (49) (50) | Unicamente fruta com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | (3): Os teores máximos encontram-se expressos em SO2 e referem-se às quantidades totais, de todas as origens; um teor de SO2 não superior a 10 mg/kg ou 10 mg/l é considerado inexistente |  |  |  |  |  |
 | (11): Os teores encontram-se expressos em a) equivalentes de acessulfame K ou em b) equivalentes de aspartame |  |  |  |  |  |
-| (34): Teores máximos individualmente ou para a combinação de E 120, E 122, E 124, E 129, E 131, E 133 |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| (34): Teores máximos individualmente ou para a combinação de E 120, E 122, E 129, E 131 e E 133 |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (49): Os teores máximos de utilização são derivados dos teores máximos de utilização dos constituintes, aspartame (E 951) e acessulfame K (E 950) |  |  |  |  |  |
 | (50): A utilização do sal de aspartame-acessulfame, quer estreme quer combinado com E 950 ou E 951, não pode ter por consequência a ultrapassagem dos teores máximos quer de E 950 quer de E 951 |  |  |  |  |  |
 | (51): Os teores máximos de utilização encontram-se expressos em ácido livre |  |  |  |  |  |
@@ -608,11 +641,18 @@
 | Grupo I | Aditivos |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  | Unicamente *mostarda di frutta* |  |
 | Grupo III | Corantes com um teor máximo em combinação | 200 |  | Unicamente *mostarda di frutta* |  |
-| Grupo IV | Polióis | *quantum satis* |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar, com exclusão dos destinados ao fabrico de bebidas à base de sumos de fruta |  |
+| Grupo IV | Polióis | *quantum satis* |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar, com exclusão dos destinados ao fabrico de bebidas à base de sumos de fruta |  |
 | E 101 | Riboflavinas | *quantum satis* |  | Unicamente conservas de frutos vermelhos |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| E 104 | Amarelo de quinoleína | 30 | (61) | Unicamente *mostarda di frutta* |  |
+| E 110 | Amarelo-sol FCF/amarelo alaranjado S | 35 | (61) | Unicamente *mostarda di frutta* |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 120 | Cochonilha, ácido carmínico, carminas | 200 | (34) | Unicamente conservas de frutos vermelhos |  |
 | E 122 | Azorubina, carmosina | 200 | (34) | Unicamente conservas de frutos vermelhos |  |
-| E 124 | Ponceau 4R, vermelho cochonilha A | 200 | (34) | Unicamente conservas de frutos vermelhos |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) ————— |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| E 124 | Ponceau 4R, vermelho cochonilha A | 20 | (61) | Unicamente *mostarda di frutta* |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 129 | Vermelho allura AG | 200 | (34) | Unicamente conservas de frutos vermelhos |  |
 | E 131 | Azul patenteado V | 200 | (34) | Unicamente conservas de frutos vermelhos |  |
 | E 133 | Azul brilhante FCF | 200 | (34) | Unicamente conservas de frutos vermelhos |  |
@@ -635,33 +675,37 @@
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 800 | (1) (4) | Unicamente preparações à base de fruta |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 4 000 | (1) (4) | Unicamente agentes de revestimento para produtos hortícolas |  |
 | E 405 | Alginato de propilenoglicol | 5 000 |  |  |  |
-| [▼M10](http://publications.europa.eu/resource/celex/32012R0583) |  |  |  |  |  |
+| [▼M11](http://publications.europa.eu/resource/celex/32012R0583) |  |  |  |  |  |
 | E 432-436 | Polissorbatos | 500 | (1) | Apenas leite de coco Período de aplicação: Desde 23 de julho de 2012 |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 481-482 | Estearoíl-2-lactilatos | 2 000 | (1) | Unicamente *mostarda di frutta* |  |
-| E 950 | Acessulfame K | 350 |  | Unicamente produtos com baixo valor energético |  |
-| E 951 | Aspartame | 1 000 |  | Unicamente produtos com baixo valor energético |  |
-| E 952 | Ácido ciclâmico e seus sais de Na e Ca | 250 | (51) | Unicamente produtos com baixo valor energético |  |
-| E 954 | Sacarina e seus sais de Na, K e Ca | 200 | (52) | Unicamente produtos com baixo valor energético |  |
-| E 955 | Sucralose | 400 |  | Unicamente produtos com baixo valor energético |  |
-| E 959 | Neo-hesperidina DC | 50 |  | Unicamente produtos com baixo valor energético |  |
+| E 950 | Acessulfame K | 350 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
+| E 951 | Aspartame | 1 000 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
+| E 952 | Ácido ciclâmico e seus sais de Na e Ca | 250 | (51) | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
+| E 954 | Sacarina e seus sais de Na, K e Ca | 200 | (52) | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
+| E 955 | Sucralose | 400 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
+| E 959 | Neo-hesperidina DC | 50 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | E 960 | Glicosídeos de esteviol | 200 | (60) | Unicamente com baixo valor energético |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 961 | Neotame | 32 |  | Unicamente produtos com baixo valor energético |  |
-| E 962 | Sal de aspartame-acessulfame | 350 | (11)a (49) (50) | Unicamente produtos com baixo valor energético |  |
+| E 961 | Neotame | 32 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
+| E 962 | Sal de aspartame-acessulfame | 350 | (11)a (49) (50) | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | (3): Os teores máximos encontram-se expressos em SO2 e referem-se às quantidades totais, de todas as origens; um teor de SO2 não superior a 10 mg/kg ou 10 mg/l é considerado inexistente |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
 | (11): Os teores encontram-se expressos em a) equivalentes de acessulfame K ou em b) equivalentes de aspartame |  |  |  |  |  |
-| (34): Teores máximos individualmente ou para a combinação de E 120, E 122, E 124, E 129, E 131, E 133 |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| (34): Teores máximos individualmente ou para a combinação de E 120, E 122, E 129, E 131 e E 133 |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (49): Os teores máximos de utilização são derivados dos teores máximos de utilização dos constituintes, aspartame (E 951) e acessulfame K (E 950) |  |  |  |  |  |
 | (50): A utilização do sal de aspartame-acessulfame, quer estreme quer combinado com E 950 ou E 951, não pode ter por consequência a ultrapassagem dos teores máximos quer de E 950 quer de E 951 |  |  |  |  |  |
 | (51): Os teores máximos de utilização encontram-se expressos em ácido livre |  |  |  |  |  |
 | (52): Os teores máximos de utilização encontram-se expressos em imida livre |  |  |  |  |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| (61): A quantidade total de E 104, E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **04.2.4.2** | **Compotas, excepto os produtos abrangidos pela categoria 16** |  |  |  |  |
 | E 300 | Ácido ascórbico | *quantum satis* |  |  |  |
@@ -675,9 +719,9 @@
 | E 509 | Cloreto de cálcio | *quantum satis* |  | Unicamente compota de frutas que não maçã |  |
 | **04.2.5** | **Doces, geleias, citrinadas e produtos semelhantes** |  |  |  |  |
 | **04.2.5.1** | **Doces extra e geleias extra, tal como definidos na Directiva 2001/113/CE** |  |  |  |  |
-| Grupo IV | Polióis | *quantum satis* |  | Unicamente doces, geleias e citrinadas com baixo valor energético ou sem adição de açúcar |  |
-| E 200-213 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos | 1 000 | (1) (2) | Unicamente produtos com baixo teor de açúcar e produtos semelhantes de baixo índice calórico ou não açucarados (isentos de açúcar); *mermeladas* |  |
-| E 210-213 | Ácido benzóico – benzoatos | 500 | (1) (2) | Unicamente produtos com baixo teor de açúcar e produtos semelhantes de baixo índice calórico ou não açucarados (isentos de açúcar); *mermeladas* |  |
+| Grupo IV | Polióis | *quantum satis* |  | Unicamente doces, geleias e citrinadas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 200-213 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos | 1 000 | (1) (2) | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente produtos com baixo teor de açúcar e produtos semelhantes de baixo valor calórico ou sem açúcar; *mermeladas* **◄** |  |
+| E 210-213 | Ácido benzóico – benzoatos | 500 | (1) (2) | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente produtos com baixo teor de açúcar e produtos semelhantes de baixo valor calórico ou sem açúcar; *mermeladas* **◄** |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 100 | (3) | Unicamente doces, geleias e citrinadas produzidos com fruta tratada com sulfitos |  |
 | E 270 | Ácido láctico | *quantum satis* |  |  |  |
 | E 296 | Ácido málico | *quantum satis* |  |  |  |
@@ -691,19 +735,19 @@
 | E 350 | Malatos de sódio | *quantum satis* |  |  |  |
 | E 440 | Pectinas | *quantum satis* |  |  |  |
 | E 471 | Mono e diglicéridos de ácidos gordos | *quantum satis* |  |  |  |
-| E 950 | Acessulfame K | 1 000 |  | Unicamente doces, geleias e citrinadas com baixo valor energético |  |
-| E 951 | Aspartame | 1 000 |  | Unicamente doces, geleias e citrinadas com baixo valor energético |  |
-| E 952 | Ácido ciclâmico e seus sais de Na e Ca | 1 000 |  | Unicamente doces, geleias e citrinadas com baixo valor energético |  |
-| E 954 | Sacarina e seus sais de Na, K e Ca | 200 | (51) | Unicamente doces, geleias e citrinadas com baixo valor energético |  |
-| E 955 | Sucralose | 400 | (52) | Unicamente doces, geleias e citrinadas com baixo valor energético |  |
-| E 959 | Neo-hesperidina DC | 50 |  | Unicamente doces, geleias e citrinadas com baixo valor energético |  |
+| E 950 | Acessulfame K | 1 000 |  | Unicamente doces, geleias e citrinadas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
+| E 951 | Aspartame | 1 000 |  | Unicamente doces, geleias e citrinadas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
+| E 952 | Ácido ciclâmico e seus sais de Na e Ca | 1 000 |  | Unicamente doces, geleias e citrinadas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
+| E 954 | Sacarina e seus sais de Na, K e Ca | 200 | (51) | Unicamente doces, geleias e citrinadas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
+| E 955 | Sucralose | 400 | (52) | Unicamente doces, geleias e citrinadas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
+| E 959 | Neo-hesperidina DC | 50 |  | Unicamente doces, geleias e citrinadas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | E 960 | Glicosídeos de esteviol | 200 | (60) | Unicamente doces, geleias e citrinadas com baixo valor energético |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 961 | Neotame | 32 |  | Unicamente doces, geleias e citrinadas com baixo valor energético |  |
-| E 961 | Neotame | 2 |  | Unicamente doces, geleias e citrinadas com baixo valor energético, como intensificador de sabor |  |
-| E 962 | Sal de aspartame-acessulfame | 1 000 | (11)b (49) (50) | Unicamente doces, geleias e citrinadas com baixo valor energético |  |
-| [▼M12](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
+| E 961 | Neotame | 32 |  | Unicamente doces, geleias e citrinadas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
+| E 961 | Neotame | 2 |  | Unicamente doces, geleias e citrinadas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄**, como intensificador de sabor |  |
+| E 962 | Sal de aspartame-acessulfame | 1 000 | (11)b (49) (50) | Unicamente doces, geleias e citrinadas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
+| [▼M13](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
 | E 964 | Xarope de poliglicitol | 500 000 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar Período de aplicação: a partir de 29 de novembro de 2012 |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
@@ -717,12 +761,13 @@
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **04.2.5.2** | **Doces, geleias, citrinadas e creme de castanha, tal como definidos na Directiva 2001/113/CE** |  |  |  |  |
-| Grupo IV | Polióis | *quantum satis* |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
+| Grupo IV | Polióis | *quantum satis* |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 100 | Curcumina | *quantum satis* |  | Excepto creme de castanha |  |
-| E 104 | Amarelo de quinoleína | 100 | (31) | Excepto creme de castanha |  |
-| E 110 | Amarelo-sol FCF / amarelo alaranjado S | 100 | (31) | Excepto creme de castanha |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) ————— |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 120 | Cochonilha, ácido carmínico, carminas | 100 | (31) | Excepto creme de castanha |  |
-| E 124 | Ponceau 4R, vermelho cochonilha A | 100 | (31) | Excepto creme de castanha |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) ————— |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 140 | Clorofilas e clorofilinas | *quantum satis* |  | Excepto creme de castanha |  |
 | E 141 | Complexos cúpricos de clorofilas e clorofilinas | *quantum satis* |  | Excepto creme de castanha |  |
 | E 142 | Verde S | 100 | (31) | Excepto creme de castanha |  |
@@ -733,8 +778,8 @@
 | E 161b | Luteína | 100 | (31) | Excepto creme de castanha |  |
 | E 162 | Vermelho de beterraba, betanina | *quantum satis* |  | Excepto creme de castanha |  |
 | E 163 | Antocianinas | *quantum satis* |  | Excepto creme de castanha |  |
-| E 200-213 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos | 1 000 | (1) (2) | Unicamente produtos para barrar com baixo teor de açúcar e produtos semelhantes de baixo índice calórico ou não açucarados; *mermeladas* |  |
-| E 210-213 | Ácido benzóico – benzoatos | 500 | (1) (2) | Unicamente produtos com baixo teor de açúcar e produtos semelhantes de baixo índice calórico ou não açucarados; *mermeladas* |  |
+| E 200-213 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos | 1 000 | (1) (2) | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente produtos para barrar com baixo teor de açúcar e produtos semelhantes de baixo valor calórico ou sem açúcar; *mermeladas* **◄** |  |
+| E 210-213 | Ácido benzóico – benzoatos | 500 | (1) (2) | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente produtos com baixo teor de açúcar e produtos semelhantes de baixo valor calórico ou sem açúcar; *mermeladas* **◄** |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 50 | (3) |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 100 | (3) | Unicamente doces, geleias e citrinadas produzidos com fruta tratada com sulfitos |  |
 | E 270 | Ácido láctico | *quantum satis* |  |  |  |
@@ -760,20 +805,20 @@
 | E 509 | Cloreto de cálcio | *quantum satis* |  |  |  |
 | E 524 | Hidróxido de sódio | *quantum satis* |  |  |  |
 | E 900 | Dimetilpolissiloxano | 10 |  |  |  |
-| E 950 | Acessulfame K | 1 000 |  | Unicamente doces, geleias e citrinadas com baixo valor energético |  |
-| E 951 | Aspartame | 1 000 |  | Unicamente doces, geleias e citrinadas com baixo valor energético |  |
-| E 952 | Ácido ciclâmico e seus sais de Na e Ca | 1 000 | (51) | Unicamente doces, geleias e citrinadas com baixo valor energético |  |
-| E 954 | Sacarina e seus sais de Na, K e Ca | 200 | (52) | Unicamente doces, geleias e citrinadas com baixo valor energético |  |
-| E 955 | Sucralose | 400 |  | Unicamente doces, geleias e citrinadas com baixo valor energético |  |
-| E 959 | Neo-hesperidina DC | 50 |  | Unicamente doces, geleias e citrinadas com baixo valor energético |  |
+| E 950 | Acessulfame K | 1 000 |  | Unicamente doces, geleias e citrinadas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
+| E 951 | Aspartame | 1 000 |  | Unicamente doces, geleias e citrinadas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
+| E 952 | Ácido ciclâmico e seus sais de Na e Ca | 1 000 | (51) | Unicamente doces, geleias e citrinadas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
+| E 954 | Sacarina e seus sais de Na, K e Ca | 200 | (52) | Unicamente doces, geleias e citrinadas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
+| E 955 | Sucralose | 400 |  | Unicamente doces, geleias e citrinadas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
+| E 959 | Neo-hesperidina DC | 50 |  | Unicamente doces, geleias e citrinadas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
 | E 959 | Neo-hesperidina DC | 5 |  | Unicamente geleias de frutos como intensificador de sabor |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | E 960 | Glicosídeos de esteviol | 200 | (60) | Unicamente doces, geleias e citrinadas com baixo valor energético |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 961 | Neotame | 32 |  | Unicamente doces, geleias e citrinadas com baixo valor energético |  |
-| E 961 | Neotame | 2 |  | Unicamente doces, geleias e citrinadas com baixo valor energético, como intensificador de sabor |  |
-| E 962 | Sal de aspartame-acessulfame | 1 000 | (11)b (49) (50) | Unicamente doces, geleias e citrinadas com baixo valor energético |  |
-| [▼M12](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
+| E 961 | Neotame | 32 |  | Unicamente doces, geleias e citrinadas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
+| E 961 | Neotame | 2 |  | Unicamente doces, geleias e citrinadas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄**, como intensificador de sabor |  |
+| E 962 | Sal de aspartame-acessulfame | 1 000 | (11)b (49) (50) | Unicamente doces, geleias e citrinadas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
+| [▼M13](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
 | E 964 | Xarope de poliglicitol | 500 000 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar Período de aplicação: a partir de 29 de novembro de 2012 |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
@@ -783,21 +828,24 @@
 | (50): A utilização do sal de aspartame-acessulfame, quer estreme quer combinado com E 950 ou E 951, não pode ter por consequência a ultrapassagem dos teores máximos quer de E 950 quer de E 951 |  |  |  |  |  |
 | (51): Os teores máximos de utilização encontram-se expressos em ácido livre |  |  |  |  |  |
 | (52): Os teores máximos de utilização encontram-se expressos em imida livre |  |  |  |  |  |
-| (31): Teores máximos individualmente ou em combinação com E 104, E 110, E 120, E 124, E 142, E 160d e E 161b |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| (31): Teores máximos individualmente ou para a combinação de E 120, E 142, E 160d e E 161b |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (32): Teores máximos individualmente ou em combinação com E 400 - 404, E 406, E 407, E 410, E 412, E 415 e E 418 |  |  |  |  |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 | (66): Teor máximo para o alumínio proveniente de lacas de alumínio de E 120 cochonilha, ácido carmínico, carminas: 1,5 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **04.2.5.3** | **Outras pastas de barrar semelhantes de frutas e produtos hortícolas** |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* |  |  | Excepto *crème de pruneaux* |  |
-| Grupo IV | Polióis | *quantum satis* |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
+| Grupo IV | Polióis | *quantum satis* |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 100 | Curcumina | *quantum satis* |  | Excepto *crème de pruneaux* |  |
-| E 104 | Amarelo de quinoleína | 100 | (31) | Excepto *crème de pruneaux* |  |
-| E 110 | Amarelo-sol FCF / amarelo alaranjado S | 100 | (31) | Excepto *crème de pruneaux* |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) ————— |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 120 | Cochonilha, ácido carmínico, carminas | 100 | (31) | Excepto *crème de pruneaux* |  |
-| E 124 | Ponceau 4R, vermelho cochonilha A | 100 | (31) | Excepto *crème de pruneaux* |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) ————— |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 142 | Verde S | 100 | (31) | Excepto *crème de pruneaux* |  |
 | E 160d | Licopeno | 10 | (31) | Excepto *crème de pruneaux* |  |
 | E 161b | Luteína | 100 | (31) | Excepto *crème de pruneaux* |  |
@@ -828,18 +876,18 @@
 | E 509 | Cloreto de cálcio | *quantum satis* |  |  |  |
 | E 524 | Hidróxido de sódio | *quantum satis* |  |  |  |
 | E 900 | Dimetilpolissiloxano | 10 |  |  |  |
-| E 950 | Acessulfame K | 1 000 |  | Unicamente pastas de barrar à base de fruta seca, com baixo valor energético ou sem adição de açúcar |  |
-| E 951 | Aspartame | 1 000 |  | Unicamente pastas de barrar à base de fruta seca, com baixo valor energético ou sem adição de açúcar |  |
-| E 952 | Ácido ciclâmico e seus sais de Na e Ca | 500 | (51) | Unicamente pastas de barrar à base de fruta seca, com baixo valor energético ou sem adição de açúcar |  |
-| E 954 | Sacarina e seus sais de Na, K e Ca | 200 | (52) | Unicamente pastas de barrar à base de fruta seca, com baixo valor energético ou sem adição de açúcar |  |
-| E 955 | Sucralose | 400 |  | Unicamente pastas de barrar à base de fruta seca, com baixo valor energético ou sem adição de açúcar |  |
-| E 959 | Neo-hesperidina DC | 50 |  | Unicamente pastas de barrar à base de fruta seca, com baixo valor energético ou sem adição de açúcar |  |
+| E 950 | Acessulfame K | 1 000 |  | Unicamente pastas de barrar à base de fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 951 | Aspartame | 1 000 |  | Unicamente pastas de barrar à base de fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 952 | Ácido ciclâmico e seus sais de Na e Ca | 500 | (51) | Unicamente pastas de barrar à base de fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 954 | Sacarina e seus sais de Na, K e Ca | 200 | (52) | Unicamente pastas de barrar à base de fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 955 | Sucralose | 400 |  | Unicamente pastas de barrar à base de fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 959 | Neo-hesperidina DC | 50 |  | Unicamente pastas de barrar à base de fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | E 960 | Glicosídeos de esteviol | 200 | (60) | Unicamente pastas de barrar à base de fruta seca, com baixo valor energético ou sem adição de açúcar |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 961 | Neotame | 32 |  | Unicamente pastas de barrar à base de fruta seca, com baixo valor energético ou sem adição de açúcar |  |
-| E 962 | Sal de aspartame-acessulfame | 1 000 | (11)b (49) (50) | Unicamente pastas de barrar à base de fruta seca, com baixo valor energético ou sem adição de açúcar |  |
-| [▼M12](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
+| E 961 | Neotame | 32 |  | Unicamente pastas de barrar à base de fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 962 | Sal de aspartame-acessulfame | 1 000 | (11)b (49) (50) | Unicamente pastas de barrar à base de fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| [▼M13](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
 | E 964 | Xarope de poliglicitol | 500 000 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar Período de aplicação: a partir de 29 de novembro de 2012 |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
@@ -850,7 +898,9 @@
 | (50): A utilização do sal de aspartame-acessulfame, quer estreme quer combinado com E 950 ou E 951, não pode ter por consequência a ultrapassagem dos teores máximos quer de E 950 quer de E 951 |  |  |  |  |  |
 | (51): Os teores máximos de utilização encontram-se expressos em ácido livre |  |  |  |  |  |
 | (52): Os teores máximos de utilização encontram-se expressos em imida livre |  |  |  |  |  |
-| (31): Teores máximos individualmente ou em combinação com E 104, E 110, E 120, E 124, E 142, E 160d e E 161b |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| (31): Teores máximos individualmente ou para a combinação de E 120, E 142, E 160d e E 161b |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (32): Teores máximos individualmente ou em combinação com E 400 - 404, E 406, E 407, E 410, E 412, E 415 e E 418 |  |  |  |  |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
@@ -871,7 +921,7 @@
 | E 220-228 | Dióxido de enxofre – sulfitos | 400 | (3) | Unicamente produtos à base de batata desidratados |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 100 | (3) |  |  |
 | E 310-320 | Galatos, TBHQ e BHA | 25 | (1) | Unicamente batata desidratada |  |
-| E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 5 000 | (1) (4) | Unicamente batata pré-frita congelada e ultracongelada |  |
+| E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 5 000 | (1) (4) | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Incluindo batata pré-frita congelada e ultracongelada**◄** |  |
 | E 392 | Extractos de rosmaninho | 200 | (46) | Unicamente produtos à base de batata desidratados |  |
 | E 426 | Hemicelulose de soja | 10 000 |  | Unicamente produtos à base de batata transformados e pré-embalados |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
@@ -881,8 +931,8 @@
 | (46): Expresso como a soma de carnosol e de ácido carnósico |  |  |  |  |  |
 | **05** | **Produtos de confeitaria** |  |  |  |  |
 | **05.1** | **Produtos de cacau e de chocolate abrangidos pela Directiva 2000/36/CE** |  |  |  |  |
-| Grupo I | Aditivos |  |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
-| Grupo IV | Polióis | *quantum satis* |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
+| Grupo I | Aditivos |  |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| Grupo IV | Polióis | *quantum satis* |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 170 | Carbonato de cálcio | 70 000 | (*) |  |  |
 | E 322 | Lecitinas | *quantum satis* |  |  |  |
 | E 330 | Ácido cítrico | 5 000 |  |  |  |
@@ -902,18 +952,18 @@
 | E 902 | Cera de candelilha | *quantum satis* |  | Unicamente como agente de revestimento |  |
 | E 903 | Cera de carnaúba | 500 |  | Unicamente como agente de revestimento |  |
 | E 904 | Goma laca | *quantum satis* |  | Unicamente como agente de revestimento |  |
-| E 950 | Acessulfame K | 500 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
-| E 951 | Aspartame | 2 000 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
-| E 954 | Sacarina e seus sais de Na, K e Ca | 500 | (52) | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
-| E 955 | Sucralose | 800 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
-| E 957 | Taumatina | 50 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
-| E 959 | Neo-hesperidina DC | 100 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
+| E 950 | Acessulfame K | 500 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 951 | Aspartame | 2 000 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 954 | Sacarina e seus sais de Na, K e Ca | 500 | (52) | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 955 | Sucralose | 800 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 957 | Taumatina | 50 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 959 | Neo-hesperidina DC | 100 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | E 960 | Glicosídeos de esteviol | 270 | (60) | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 961 | Neotame | 65 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
-| E 962 | Sal de aspartame-acessulfame | 500 | (11)a (49) (50) | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
-| [▼M12](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
+| E 961 | Neotame | 65 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 962 | Sal de aspartame-acessulfame | 500 | (11)a (49) (50) | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| [▼M13](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
 | E 964 | Xarope de poliglicitol | 200 000 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar Período de aplicação: a partir de 29 de novembro de 2012 |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (*) E 170, E 500 - 504, E 524 - 528 e E 530: 7 % em relação ao resíduo seco isento de matéria gorda, expressos em carbonatos de potássio |  |  |  |  |  |
@@ -930,10 +980,21 @@
 | Grupo III | Corantes com um teor máximo em combinação | 300 | (25) | Excepto frutas e produtos hortícolas confitados |  |
 | Grupo III | Corantes com um teor máximo em combinação | 200 |  | Unicamente frutas e produtos hortícolas confitados |  |
 | Grupo IV | Polióis | *quantum satis* |  | Unicamente produtos sem adição de açúcar |  |
-| Grupo IV | Polióis | *quantum satis* |  | Unicamente produtos de confeitaria à base de amido, com baixo valor energético ou sem adição de açúcar |  |
-| Grupo IV | Polióis | *quantum satis* |  | Unicamente pastas de barrar à base de cacau, fruta seca, leite ou matérias gordas, com baixo valor energético ou sem adição de açúcar |  |
-| Grupo IV | Polióis | *quantum satis* |  | Unicamente produtos de confeitaria à base de cacau ou fruta seca, com baixo valor energético ou sem adição de açúcar |  |
-| Grupo IV | Polióis | *quantum satis* |  | Unicamente fruta cristalizada com baixo valor energético ou sem adição de açúcar |  |
+| Grupo IV | Polióis | *quantum satis* |  | Unicamente produtos de confeitaria à base de amido, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| Grupo IV | Polióis | *quantum satis* |  | Unicamente pastas de barrar à base de cacau, fruta seca, leite ou matérias gordas, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| Grupo IV | Polióis | *quantum satis* |  | Unicamente produtos de confeitaria à base de cacau ou fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| Grupo IV | Polióis | *quantum satis* |  | Unicamente fruta cristalizada com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| E 104 | Amarelo de quinoleína | 30 | (61) | Exceto frutas e produtos hortícolas cristalizados; produtos de confeitaria tradicionais revestidos de açúcar, à base de frutos de casca rija ou de cacau, em forma de amêndoa ou de hóstia, normalmente com mais de 2 cm e geralmente consumidos em ocasiões comemorativas como, por exemplo, casamentos, comunhões, etc. |  |
+| E 110 | Amarelo-sol FCF/amarelo alaranjado S | 35 | (61) | Exceto frutas e produtos hortícolas cristalizados; produtos de confeitaria tradicionais revestidos de açúcar, à base de frutos de casca rija ou de cacau, em forma de amêndoa ou de hóstia, normalmente com mais de 2 cm e geralmente consumidos em ocasiões comemorativas como, por exemplo, casamentos, comunhões, etc. |  |
+| E 124 | Ponceau 4R, vermelho cochonilha A | 20 | (61) | Exceto frutas e produtos hortícolas cristalizados; produtos de confeitaria tradicionais revestidos de açúcar, à base de frutos de casca rija ou de cacau, em forma de amêndoa ou de hóstia, normalmente com mais de 2 cm e geralmente consumidos em ocasiões comemorativas como, por exemplo, casamentos, comunhões, etc. |  |
+| E 104 | Amarelo de quinoleína | 30 | (61) | Unicamente frutas e produtos hortícolas cristalizados |  |
+| E 110 | Amarelo-sol FCF/amarelo alaranjado S | 10 | (61) | Unicamente frutas e produtos hortícolas cristalizados |  |
+| E 124 | Ponceau 4R, vermelho cochonilha A | 10 | (61) | Unicamente frutas e produtos hortícolas cristalizados |  |
+| E 104 | Amarelo de quinoleína | 300 | (61) | Unicamente produtos de confeitaria tradicionais revestidos de açúcar, à base de frutos de casca rija ou de cacau, em forma de amêndoa ou de hóstia, normalmente com mais de 2 cm e geralmente consumidos em ocasiões comemorativas como, por exemplo, casamentos, comunhões, etc. |  |
+| E 110 | Amarelo-sol FCF/amarelo alaranjado S | 50 | (61) | Unicamente produtos de confeitaria tradicionais revestidos de açúcar, à base de frutos de casca rija ou de cacau, em forma de amêndoa ou de hóstia, normalmente com mais de 2 cm e geralmente consumidos em ocasiões comemorativas como, por exemplo, casamentos, comunhões, etc. |  |
+| E 124 | Ponceau 4R, vermelho cochonilha A | 50 | (61) | Unicamente produtos de confeitaria tradicionais revestidos de açúcar, à base de frutos de casca rija ou de cacau, em forma de amêndoa ou de hóstia, normalmente com mais de 2 cm e geralmente consumidos em ocasiões comemorativas como, por exemplo, casamentos, comunhões, etc. |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160d | Licopeno | 30 |  |  |  |
 | E 173 | Alumínio | *quantum satis* |  | Unicamente no revestimento externo de produtos de confeitaria à base de açúcar para a decoração de bolos e de produtos de pastelaria |  |
 | E 174 | Prata | *quantum satis* |  | Unicamente no revestimento externo de produtos de confeitaria |  |
@@ -949,7 +1010,7 @@
 | E 426 | Hemicelulose de soja | 10 000 |  | Unicamente produtos de confeitaria à base de gelificantes, excepto mini-embalagens de gelatina |  |
 | E 432-436 | Polissorbatos | 1 000 | (1) | Unicamente produtos de confeitaria à base de açúcar |  |
 | E 442 | Fosfatídeos de amónio | 10 000 |  | Unicamente produtos de confeitaria à base de cacau |  |
-| [▼M8](http://publications.europa.eu/resource/celex/32012R0472) |  |  |  |  |  |
+| [▼M9](http://publications.europa.eu/resource/celex/32012R0472) |  |  |  |  |  |
 | E 445 | Ésteres de glicerol de colofónia | 320 |  | Unicamente para impressão em produtos de confeitaria personalizados e/ou promocionais com cobertura dura Período de aplicação: A partir de 25 de junho de 2012 |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 459 | Beta-ciclodextrina | *quantum satis* |  | Unicamente géneros alimentícios em pastilhas e drageias |  |
@@ -969,45 +1030,45 @@
 | E 904 | Goma laca | *quantum satis* |  | Unicamente como agente de revestimento |  |
 | E 905 | Cera microcristalina | *quantum satis* |  | Unicamente tratamento da superfície |  |
 | E 907 | Poli-1-deceno hidrogenado | 2 000 |  | Unicamente como agente de revestimento em produtos de confeitaria à base de açúcar |  |
-| E 950 | Acessulfame K | 500 |  | Unicamente produtos à base de cacau ou fruta seca, com baixo valor energético ou sem adição de açúcar |  |
-| E 951 | Aspartame | 2 000 |  | Unicamente produtos à base de cacau ou fruta seca, com baixo valor energético ou sem adição de açúcar |  |
-| E 954 | Sacarina e seus sais de Na, K e Ca | 500 |  | Unicamente produtos à base de cacau ou fruta seca, com baixo valor energético ou sem adição de açúcar |  |
-| E 955 | Sucralose | 800 |  | Unicamente produtos à base de cacau ou fruta seca, com baixo valor energético ou sem adição de açúcar |  |
-| E 957 | Taumatina | 50 |  | Unicamente produtos à base de cacau ou fruta seca, com baixo valor energético ou sem adição de açúcar |  |
-| E 959 | Neo-hesperidina DC | 100 |  | Unicamente produtos à base de cacau ou fruta seca, com baixo valor energético ou sem adição de açúcar |  |
+| E 950 | Acessulfame K | 500 |  | Unicamente produtos à base de cacau ou fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 951 | Aspartame | 2 000 |  | Unicamente produtos à base de cacau ou fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 954 | Sacarina e seus sais de Na, K e Ca | 500 |  | Unicamente produtos à base de cacau ou fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 955 | Sucralose | 800 |  | Unicamente produtos à base de cacau ou fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 957 | Taumatina | 50 |  | Unicamente produtos à base de cacau ou fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 959 | Neo-hesperidina DC | 100 |  | Unicamente produtos à base de cacau ou fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | E 960 | Glicosídeos de esteviol | 270 | (60) | Unicamente produtos à base de cacau ou fruta seca, com baixo valor energético ou sem adição de açúcar |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 961 | Neotame | 65 |  | Unicamente produtos à base de cacau ou fruta seca, com baixo valor energético ou sem adição de açúcar |  |
-| E 962 | Sal de aspartame-acessulfame | 500 | (11)a | Unicamente produtos à base de cacau ou fruta seca, com baixo valor energético ou sem adição de açúcar |  |
-| [▼M12](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
+| E 961 | Neotame | 65 |  | Unicamente produtos à base de cacau ou fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 962 | Sal de aspartame-acessulfame | 500 | (11)a | Unicamente produtos à base de cacau ou fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| [▼M13](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
 | E 964 | Xarope de poliglicitol | 200 000 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar à base de cacau Período de aplicação: a partir de 29 de novembro de 2012 |  |
 | E 964 | Xarope de poliglicitol | 800 000 |  | Unicamente rebuçados de mascar sem adição de açúcar Período de aplicação: a partir de 29 de novembro de 2012 |  |
 | E 964 | Xarope de poliglicitol | 990 000 |  | Unicamente rebuçados de chupar sem adição de açúcar Período de aplicação: a partir de 29 de novembro de 2012 |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 950 | Acessulfame K | 500 |  | Unicamente produtos de confeitaria em forma de pastilhas de baixo valor energético |  |
-| E 955 | Sucralose | 200 |  | Unicamente produtos de confeitaria em forma de pastilhas de baixo valor energético |  |
-| E 961 | Neotame | 15 |  | Unicamente produtos de confeitaria em forma de pastilhas de baixo valor energético |  |
-| E 950 | Acessulfame K | 1 000 |  | Unicamente pastas de barrar à base de cacau, leite, fruta seca ou matérias gordas, com baixo valor energético ou sem adição de açúcar |  |
-| E 951 | Aspartame | 1 000 |  | Unicamente pastas de barrar à base de cacau, leite, fruta seca ou matérias gordas, com baixo valor energético ou sem adição de açúcar |  |
-| E 952 | Ácido ciclâmico e seus sais de Na e Ca | 500 | (51) | Unicamente pastas de barrar à base de cacau, leite, fruta seca ou matérias gordas, com baixo valor energético ou sem adição de açúcar |  |
-| E 954 | Sacarina e seus sais de Na, K e Ca | 200 | (52) | Unicamente pastas de barrar à base de cacau, leite, fruta seca ou matérias gordas, com baixo valor energético ou sem adição de açúcar |  |
-| E 955 | Sucralose | 400 |  | Unicamente pastas de barrar à base de cacau, leite, fruta seca ou matérias gordas, com baixo valor energético ou sem adição de açúcar |  |
-| E 959 | Neo-hesperidina DC | 50 |  | Unicamente pastas de barrar à base de cacau, leite, fruta seca ou matérias gordas, com baixo valor energético ou sem adição de açúcar |  |
+| E 950 | Acessulfame K | 500 |  | Unicamente produtos de confeitaria em forma de pastilhas de [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
+| E 955 | Sucralose | 200 |  | Unicamente produtos de confeitaria em forma de pastilhas de [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
+| E 961 | Neotame | 15 |  | Unicamente produtos de confeitaria em forma de pastilhas de [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
+| E 950 | Acessulfame K | 1 000 |  | Unicamente pastas de barrar à base de cacau, leite, fruta seca ou matérias gordas, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 951 | Aspartame | 1 000 |  | Unicamente pastas de barrar à base de cacau, leite, fruta seca ou matérias gordas, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 952 | Ácido ciclâmico e seus sais de Na e Ca | 500 | (51) | Unicamente pastas de barrar à base de cacau, leite, fruta seca ou matérias gordas, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 954 | Sacarina e seus sais de Na, K e Ca | 200 | (52) | Unicamente pastas de barrar à base de cacau, leite, fruta seca ou matérias gordas, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 955 | Sucralose | 400 |  | Unicamente pastas de barrar à base de cacau, leite, fruta seca ou matérias gordas, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 959 | Neo-hesperidina DC | 50 |  | Unicamente pastas de barrar à base de cacau, leite, fruta seca ou matérias gordas, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | E 960 | Glicosídeos de esteviol | 330 | (60) | Unicamente pastas de barrar à base de cacau, leite, fruta seca ou matérias gordas, com baixo valor energético ou sem adição de açúcar |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 961 | Neotame | 32 |  | Unicamente pastas de barrar à base de cacau, leite, fruta seca ou matérias gordas, com baixo valor energético ou sem adição de açúcar |  |
-| E 962 | Sal de aspartame-acessulfame | 1 000 | (11)b (49) (50) | Unicamente pastas de barrar à base de cacau, leite, fruta seca ou matérias gordas, com baixo valor energético ou sem adição de açúcar |  |
-| E 950 | Acessulfame K | 1 000 |  | Unicamente produtos de confeitaria à base de amido, com baixo valor energético ou sem adição de açúcar |  |
-| E 951 | Aspartame | 2 000 |  | Unicamente produtos de confeitaria à base de amido, com baixo valor energético ou sem adição de açúcar |  |
-| E 954 | Sacarina e seus sais de Na, K e Ca | 300 | (52) | Unicamente produtos de confeitaria à base de amido, com baixo valor energético ou sem adição de açúcar |  |
-| E 955 | Sucralose | 1 000 |  | Unicamente produtos de confeitaria à base de amido, com baixo valor energético ou sem adição de açúcar |  |
-| E 959 | Neo-hesperidina DC | 150 |  | Unicamente produtos de confeitaria à base de amido, com baixo valor energético ou sem adição de açúcar |  |
-| E 961 | Neotame | 65 |  | Unicamente produtos de confeitaria à base de amido, com baixo valor energético ou sem adição de açúcar |  |
-| E 961 | Neotame | 2 |  | Unicamente produtos de confeitaria à base de amido, com baixo valor energético ou sem adição de açúcar, como intensificador de sabor |  |
-| E 962 | Sal de aspartame-acessulfame | 1 000 | (11)a (49) (50) | Unicamente produtos de confeitaria à base de amido, com baixo valor energético ou sem adição de açúcar |  |
-| [▼M12](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
+| E 961 | Neotame | 32 |  | Unicamente pastas de barrar à base de cacau, leite, fruta seca ou matérias gordas, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 962 | Sal de aspartame-acessulfame | 1 000 | (11)b (49) (50) | Unicamente pastas de barrar à base de cacau, leite, fruta seca ou matérias gordas, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 950 | Acessulfame K | 1 000 |  | Unicamente produtos de confeitaria à base de amido, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 951 | Aspartame | 2 000 |  | Unicamente produtos de confeitaria à base de amido, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 954 | Sacarina e seus sais de Na, K e Ca | 300 | (52) | Unicamente produtos de confeitaria à base de amido, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 955 | Sucralose | 1 000 |  | Unicamente produtos de confeitaria à base de amido, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 959 | Neo-hesperidina DC | 150 |  | Unicamente produtos de confeitaria à base de amido, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 961 | Neotame | 65 |  | Unicamente produtos de confeitaria à base de amido, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 961 | Neotame | 2 |  | Unicamente produtos de confeitaria à base de amido, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar, como intensificador de sabor |  |
+| E 962 | Sal de aspartame-acessulfame | 1 000 | (11)a (49) (50) | Unicamente produtos de confeitaria à base de amido, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| [▼M13](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
 | E 964 | Xarope de poliglicitol | 600 000 |  | Unicamente produtos de confeitaria à base de amido, com baixo valor energético ou sem adição de açúcar Período de aplicação: a partir de 29 de novembro de 2012 |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 950 | Acessulfame K | 500 |  | Unicamente produtos de confeitaria sem adição de açúcar |  |
@@ -1049,11 +1110,15 @@
 | (50): A utilização do sal de aspartame-acessulfame, quer estreme quer combinado com E 950 ou E 951, não pode ter por consequência a ultrapassagem dos teores máximos quer de E 950 quer de E 951 |  |  |  |  |  |
 | (51): Os teores máximos de utilização encontram-se expressos em ácido livre |  |  |  |  |  |
 | (52): Os teores máximos de utilização encontram-se expressos em imida livre |  |  |  |  |  |
-| (25): A quantidade de cada um dos corantes E 110, E 122, E 124 e E 155 não pode exceder 50 mg/kg ou mg/l |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| (25): A quantidade de cada um dos corantes E 122 e E 155 não pode exceder 50 mg/kg ou mg/l |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (38): Expresso em alumínio |  |  |  |  |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| (61): A quantidade total de E 104, E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 | (72): Teor máximo para o alumínio proveniente de todas as lacas de alumínio: 70 mg/kg. Em derrogação a esta regra, o teor máximo para os mini-rebuçados, unicamente, é de 40 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **05.3** | **Gomas de mascar** |  |  |  |  |
@@ -1061,6 +1126,11 @@
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
 | Grupo III | Corantes com um teor máximo em combinação | 300 | (25) |  |  |
 | Grupo IV | Polióis | *quantum satis* |  | Unicamente produtos sem adição de açúcar |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| E 104 | Amarelo de quinoleína | 30 | (61) |  |  |
+| E 110 | Amarelo-sol FCF/amarelo alaranjado S | 10 | (61) |  |  |
+| E 124 | Ponceau 4R, vermelho cochonilha A | 10 | (61) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160d | Licopeno | 300 |  |  |  |
 | E 200-213 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos | 1 500 | (1) (2) |  |  |
 | E 297 | Ácido fumárico | 2 000 |  |  |  |
@@ -1104,7 +1174,7 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 250 |  | Unicamente produtos sem adição de açúcar |  |
 | E 962 | Sal de aspartame-acessulfame | 2 000 | (11)a (49) (50) | Unicamente produtos sem adição de açúcar |  |
-| [▼M12](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
+| [▼M13](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
 | E 964 | Xarope de poliglicitol | 200 000 |  | Unicamente produtos sem adição de açúcar Período de aplicação: a partir de 29 de novembro de 2012 |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 1518 | Triacetato de glicerilo (triacetina) | *quantum satis* |  |  |  |
@@ -1116,12 +1186,16 @@
 | (50): A utilização do sal de aspartame-acessulfame, quer estreme quer combinado com E 950 ou E 951, não pode ter por consequência a ultrapassagem dos teores máximos quer de E 950 quer de E 951 |  |  |  |  |  |
 | (52): Os teores máximos de utilização encontram-se expressos em imida livre |  |  |  |  |  |
 | (12): Se os aditivos E 950, E 951, E 957, E 959 e E 961 forem utilizados em combinação nas gomas de mascar, os respectivos teores máximos devem ser reduzidos proporcionalmente |  |  |  |  |  |
-| (25): A quantidade de cada um dos corantes E 110, E 122, E 124 e E 155 não pode exceder 50 mg/kg ou mg/l |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| (25): A quantidade de cada um dos corantes E 122 e E 155 não pode exceder 50 mg/kg ou mg/l |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (46): Expresso como a soma de carnosol e de ácido carnósico |  |  |  |  |  |
 | (47): O teor máximo é aplicável a todas as utilizações abrangidas pelo presente regulamento, incluindo o disposto no anexo III |  |  |  |  |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| (61): A quantidade total de E 104, E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 | (73): Teor máximo para o alumínio proveniente de todas as lacas de alumínio: 300 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **05.4** | **Produtos para decoração, revestimento e recheio, excepto os recheios à base de fruta abrangidos pela categoria 4.2.4** |  |  |  |  |
@@ -1131,6 +1205,14 @@
 | Grupo III | Corantes com um teor máximo em combinação | 300 | (25) | Unicamente recheios |  |
 | Grupo IV | Polióis | *quantum satis* |  | Unicamente produtos para decoração, revestimento e recheio, sem adição de açúcar |  |
 | Grupo IV | Polióis | *quantum satis* |  | Unicamente molhos |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| E 104 | Amarelo de quinoleína | 50 | (61) | Unicamente produtos para decoração, revestimento e molhos, excluindo os recheios |  |
+| E 110 | Amarelo-sol FCF/amarelo alaranjado S | 35 | (61) | Unicamente produtos para decoração, revestimento e molhos, excluindo os recheios |  |
+| E 124 | Ponceau 4R, vermelho cochonilha A | 55 | (61) | Unicamente produtos para decoração, revestimento e molhos, excluindo os recheios |  |
+| E 104 | Amarelo de quinoleína | 50 | (61) | Unicamente recheios |  |
+| E 110 | Amarelo-sol FCF/amarelo alaranjado S | 35 | (61) | Unicamente recheios |  |
+| E 124 | Ponceau 4R, vermelho cochonilha A | 55 | (61) | Unicamente recheios |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160b | Anato, bixina, norbixina | 20 |  | Unicamente produtos para decoração e revestimento |  |
 | E 160d | Licopeno | 30 |  | Excepto revestimento vermelho de produtos de confeitaria à base de chocolate revestidos com um açúcar endurecido |  |
 | E 160d | Licopeno | 200 |  | Unicamente revestimento vermelho de produtos de confeitaria à base de chocolate revestidos com um açúcar endurecido |  |
@@ -1143,16 +1225,16 @@
 | E 220-228 | Dióxido de enxofre – sulfitos | 40 | (3) | Unicamente coberturas (xaropes para panquecas, xaropes aromatizados para batidos de leite e gelados; produtos semelhantes) |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 100 | (3) | Unicamente recheios de fruta para produtos de pastelaria |  |
 | E 297 | Ácido fumárico | 1 000 |  |  |  |
-| E 297 | Ácido fumárico | 2 500 |  | Unicamente recheios e coberturas para padaria fina |  |
+| E 297 | Ácido fumárico | 2 500 |  | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente recheios e coberturas para padaria e pastelaria fina**◄** |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 5 000 | (1) (4) |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 3 000 | (1) (4) | Unicamente coberturas (xaropes para panquecas, xaropes aromatizados para batidos de leite e gelados; produtos semelhantes) |  |
-| E 355-357 | Ácido adípico – adipatos | 2 000 | (1) | Unicamente recheios e coberturas para padaria fina |  |
+| E 355-357 | Ácido adípico – adipatos | 2 000 | (1) | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente recheios e coberturas para padaria e pastelaria fina**◄** |  |
 | E 392 | Extractos de rosmaninho | 100 | (41) (46) | Unicamente molhos |  |
 | E 405 | Alginato de propilenoglicol | 1 500 |  |  |  |
-| E 405 | Alginato de propilenoglicol | 5 000 |  | Unicamente recheios, coberturas e revestimentos para padaria fina e sobremesas |  |
-| E 416 | Goma *karaya* | 5 000 |  | Unicamente recheios, coberturas e revestimentos para padaria fina e sobremesas |  |
+| E 405 | Alginato de propilenoglicol | 5 000 |  | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente recheios, coberturas e revestimentos para padaria e pastelaria fina e sobremesas**◄** |  |
+| E 416 | Goma *karaya* | 5 000 |  | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente recheios, coberturas e revestimentos para padaria e pastelaria fina e sobremesas**◄** |  |
 | E 426 | Hemicelulose de soja | 10 000 |  | Unicamente produtos de confeitaria à base de gelificantes, excepto mini-embalagens de gelatina |  |
-| E 427 | Goma de cássia | 2 500 |  | Unicamente recheios, coberturas e revestimentos para padaria fina e sobremesas |  |
+| E 427 | Goma de cássia | 2 500 |  | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente recheios, coberturas e revestimentos para padaria e pastelaria fina e sobremesas**◄** |  |
 | E 432-436 | Polissorbatos | 1 000 | (1) |  |  |
 | E 442 | Fosfatídeos de amónio | 10 000 |  | Unicamente produtos de confeitaria à base de cacau |  |
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | 5 000 |  |  |  |
@@ -1168,18 +1250,18 @@
 | E 901 | Cera de abelhas (branca e amarela) | *quantum satis* |  | Unicamente como agente de revestimento |  |
 | E 902 | Cera de candelilha | *quantum satis* |  | Unicamente como agente de revestimento |  |
 | E 903 | Cera de carnaúba | 500 |  | Unicamente como agente de revestimento |  |
-| E 903 | Cera de carnaúba | 200 |  | Unicamente como agente de revestimento em pequenos produtos de padaria fina revestidos de chocolate |  |
+| E 903 | Cera de carnaúba | 200 |  | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente como agente de revestimento em pequenos produtos de padaria e pastelaria fina revestidos de chocolate**◄** |  |
 | E 904 | Goma laca | *quantum satis* |  | Unicamente como agente de revestimento |  |
 | E 905 | Cera microcristalina | *quantum satis* |  | Unicamente tratamento da superfície |  |
 | E 907 | Poli-1-deceno hidrogenado | 2 000 |  | Unicamente como agente de revestimento |  |
-| E 950 | Acessulfame K | 1 000 |  | Unicamente produtos de confeitaria à base de amido, com baixo valor energético ou sem adição de açúcar |  |
-| E 951 | Aspartame | 2 000 |  | Unicamente produtos de confeitaria à base de amido, com baixo valor energético ou sem adição de açúcar |  |
-| E 954 | Sacarina e seus sais de Na, K e Ca | 300 | (52) | Unicamente produtos de confeitaria à base de amido, com baixo valor energético ou sem adição de açúcar |  |
-| E 955 | Sucralose | 1 000 |  | Unicamente produtos de confeitaria à base de amido, com baixo valor energético ou sem adição de açúcar |  |
-| E 959 | Neo-hesperidina DC | 150 |  | Unicamente produtos de confeitaria à base de amido, com baixo valor energético ou sem adição de açúcar |  |
-| E 961 | Neotame | 65 |  | Unicamente produtos de confeitaria à base de amido, com baixo valor energético ou sem adição de açúcar |  |
-| E 961 | Neotame | 2 |  | Unicamente produtos de confeitaria à base de amido, com baixo valor energético ou sem adição de açúcar, como intensificador de sabor |  |
-| E 962 | Sal de aspartame-acessulfame | 1 000 | (11)a (49) (50) | Unicamente produtos de confeitaria à base de amido, com baixo valor energético ou sem adição de açúcar |  |
+| E 950 | Acessulfame K | 1 000 |  | Unicamente produtos de confeitaria à base de amido, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 951 | Aspartame | 2 000 |  | Unicamente produtos de confeitaria à base de amido, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 954 | Sacarina e seus sais de Na, K e Ca | 300 | (52) | Unicamente produtos de confeitaria à base de amido, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 955 | Sucralose | 1 000 |  | Unicamente produtos de confeitaria à base de amido, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 959 | Neo-hesperidina DC | 150 |  | Unicamente produtos de confeitaria à base de amido, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 961 | Neotame | 65 |  | Unicamente produtos de confeitaria à base de amido, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 961 | Neotame | 2 |  | Unicamente produtos de confeitaria à base de amido, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar, como intensificador de sabor |  |
+| E 962 | Sal de aspartame-acessulfame | 1 000 | (11)a (49) (50) | Unicamente produtos de confeitaria à base de amido, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 950 | Acessulfame K | 500 |  | Unicamente produtos de confeitaria sem adição de açúcar |  |
 | E 951 | Aspartame | 1 000 |  | Unicamente produtos de confeitaria sem adição de açúcar |  |
 | E 954 | Sacarina e seus sais de Na, K e Ca | 500 | (52) | Unicamente produtos de confeitaria sem adição de açúcar |  |
@@ -1191,17 +1273,17 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 32 |  | Unicamente produtos de confeitaria sem adição de açúcar |  |
 | E 962 | Sal de aspartame-acessulfame | 500 | (11)a (49) (50) | Unicamente produtos de confeitaria sem adição de açúcar |  |
-| E 950 | Acessulfame K | 500 |  | Unicamente produtos à base de cacau ou fruta seca, com baixo valor energético ou sem adição de açúcar |  |
-| E 951 | Aspartame | 2 000 |  | Unicamente produtos à base de cacau ou fruta seca, com baixo valor energético ou sem adição de açúcar |  |
-| E 954 | Sacarina e seus sais de Na, K e Ca | 500 | (52) | Unicamente produtos à base de cacau ou fruta seca, com baixo valor energético ou sem adição de açúcar |  |
-| E 955 | Sucralose | 800 |  | Unicamente produtos à base de cacau ou fruta seca, com baixo valor energético ou sem adição de açúcar |  |
-| E 957 | Taumatina | 50 |  | Unicamente produtos à base de cacau ou fruta seca, com baixo valor energético ou sem adição de açúcar |  |
-| E 959 | Neo-hesperidina DC | 100 |  | Unicamente produtos à base de cacau ou fruta seca, com baixo valor energético ou sem adição de açúcar |  |
+| E 950 | Acessulfame K | 500 |  | Unicamente produtos à base de cacau ou fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 951 | Aspartame | 2 000 |  | Unicamente produtos à base de cacau ou fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 954 | Sacarina e seus sais de Na, K e Ca | 500 | (52) | Unicamente produtos à base de cacau ou fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 955 | Sucralose | 800 |  | Unicamente produtos à base de cacau ou fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 957 | Taumatina | 50 |  | Unicamente produtos à base de cacau ou fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 959 | Neo-hesperidina DC | 100 |  | Unicamente produtos à base de cacau ou fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | E 960 | Glicosídeos de esteviol | 270 | (60) | Unicamente produtos à base de cacau ou fruta seca, com baixo valor energético ou sem adição de açúcar |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 961 | Neotame | 65 |  | Unicamente produtos à base de cacau ou fruta seca, com baixo valor energético ou sem adição de açúcar |  |
-| E 962 | Sal de aspartame-acessulfame | 500 | (11)a (49) (50) | Unicamente produtos à base de cacau ou fruta seca, com baixo valor energético ou sem adição de açúcar |  |
+| E 961 | Neotame | 65 |  | Unicamente produtos à base de cacau ou fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 962 | Sal de aspartame-acessulfame | 500 | (11)a (49) (50) | Unicamente produtos à base de cacau ou fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 950 | Acessulfame K | 350 |  | Unicamente molhos |  |
 | E 951 | Aspartame | 350 |  | Unicamente molhos |  |
 | E 954 | Sacarina e seus sais de Na, K e Ca | 160 | (52) | Unicamente molhos |  |
@@ -1221,10 +1303,13 @@
 | (49): Os teores máximos de utilização são derivados dos teores máximos de utilização dos constituintes, aspartame (E 951) e acessulfame K (E 950) |  |  |  |  |  |
 | (50): A utilização do sal de aspartame-acessulfame, quer estreme quer combinado com E 950 ou E 951, não pode ter por consequência a ultrapassagem dos teores máximos quer de E 950 quer de E 951 |  |  |  |  |  |
 | (52): Os teores máximos de utilização encontram-se expressos em imida livre |  |  |  |  |  |
-| (25): A quantidade de cada um dos corantes E 110, E 122, E 124 e E 155 não pode exceder 50 mg/kg ou mg/l |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| (25): A quantidade de cada um dos corantes E 122 e E 155 não pode exceder 50 mg/kg ou mg/l |  |  |  |  |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| (61): A quantidade total de E 104, E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 | (73): Teor máximo para o alumínio proveniente de todas as lacas de alumínio: 300 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **06** | **Cereais e produtos à base de cereais** |  |  |  |  |
@@ -1247,7 +1332,7 @@
 | **06.3** | **Cereais para pequeno-almoço** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  | Unicamente cereais para pequeno-almoço com excepção dos extrudidos, expandidos e/ou aromatizados com fruta |  |
-| Grupo IV | Polióis | *quantum satis* |  | Unicamente cereais ou produtos à base de cereais para pequeno-almoço, com baixo valor energético ou sem adição de açúcar |  |
+| Grupo IV | Polióis | *quantum satis* |  | Unicamente cereais ou produtos à base de cereais para pequeno-almoço, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 120 | Cochonilha, ácido carmínico, carminas | 200 | (53) | Unicamente cereais para pequeno-almoço aromatizados com fruta |  |
 | E 150c | Caramelo de amónia | *quantum satis* |  | Unicamente cereais para pequeno-almoço extrudidos, expandidos ou aromatizados com fruta |  |
 | E 160a | Carotenos | *quantum satis* |  | Unicamente cereais para pequeno-almoço extrudidos, expandidos ou aromatizados com fruta |  |
@@ -1255,21 +1340,21 @@
 | E 160c | Extracto de pimentão, capsantina, capsorubina | *quantum satis* |  | Unicamente cereais para pequeno-almoço extrudidos, expandidos ou aromatizados com fruta |  |
 | E 162 | Vermelho de beterraba, betanina | 200 | (53) | Unicamente cereais para pequeno-almoço aromatizados com fruta |  |
 | E 163 | Antocianinas | 200 | (53) | Unicamente cereais para pequeno-almoço aromatizados com fruta |  |
-| E 310-320 | Galatos, TBHQ e BHA | 200 | (1) (13) | Unicamente cereais pré-cozidos |  |
+| E 310-320 | Galatos, TBHQ e BHA | 200 | (1) (13) | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente cereais pré-cozinhados**◄** |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 5 000 | (1) (4) |  |  |
 | E 475 | Ésteres de poliglicerol de ácidos gordos | 10 000 |  | Unicamente cereais para pequeno-almoço tipo Granola |  |
 | E 481-482 | Estearoíl-2-lactilatos | 5 000 | (1) |  |  |
-| E 950 | Acessulfame K | 1 200 |  | Unicamente cereais para pequeno-almoço com teor de fibras superior a 15 %, contendo pelo menos 20 % de farelo, de baixo valor energético ou sem adição de açúcar |  |
-| E 951 | Aspartame | 1 000 |  | Unicamente cereais para pequeno-almoço com teor de fibras superior a 15 %, contendo pelo menos 20 % de farelo, de baixo valor energético ou sem adição de açúcar |  |
-| E 954 | Sacarina e seus sais de Na, K e Ca | 100 | (52) | Unicamente cereais para pequeno-almoço com teor de fibras superior a 15 %, contendo pelo menos 20 % de farelo, de baixo valor energético ou sem adição de açúcar |  |
-| E 955 | Sucralose | 400 |  | Unicamente cereais para pequeno-almoço com teor de fibras superior a 15 %, contendo pelo menos 20 % de farelo, de baixo valor energético ou sem adição de açúcar |  |
-| E 959 | Neo-hesperidina DC | 50 |  | Unicamente cereais para pequeno-almoço com teor de fibras superior a 15 %, contendo pelo menos 20 % de farelo, de baixo valor energético ou sem adição de açúcar |  |
+| E 950 | Acessulfame K | 1 200 |  | Unicamente cereais para pequeno-almoço com teor de fibras superior a 15 %, contendo pelo menos 20 % de farelo, de [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 951 | Aspartame | 1 000 |  | Unicamente cereais para pequeno-almoço com teor de fibras superior a 15 %, contendo pelo menos 20 % de farelo, de [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 954 | Sacarina e seus sais de Na, K e Ca | 100 | (52) | Unicamente cereais para pequeno-almoço com teor de fibras superior a 15 %, contendo pelo menos 20 % de farelo, de [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 955 | Sucralose | 400 |  | Unicamente cereais para pequeno-almoço com teor de fibras superior a 15 %, contendo pelo menos 20 % de farelo, de [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 959 | Neo-hesperidina DC | 50 |  | Unicamente cereais para pequeno-almoço com teor de fibras superior a 15 %, contendo pelo menos 20 % de farelo, de [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | E 960 | Glicosídeos de esteviol | 330 | (60) | Unicamente cereais para pequeno-almoço com teor de fibras superior a 15 %, contendo pelo menos 20 % de farelo, de baixo valor energético ou sem adição de açúcar |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 961 | Neotame | 32 |  | Unicamente cereais para pequeno-almoço com teor de fibras superior a 15 %, contendo pelo menos 20 % de farelo, de baixo valor energético ou sem adição de açúcar |  |
-| E 962 | Sal de aspartame-acessulfame | 1 000 | (11)b (49) (50) | Unicamente cereais para pequeno-almoço com teor de fibras superior a 15 %, contendo pelo menos 20 % de farelo, de baixo valor energético ou sem adição de açúcar |  |
-| [▼M12](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
+| E 961 | Neotame | 32 |  | Unicamente cereais para pequeno-almoço com teor de fibras superior a 15 %, contendo pelo menos 20 % de farelo, de [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 962 | Sal de aspartame-acessulfame | 1 000 | (11)b (49) (50) | Unicamente cereais para pequeno-almoço com teor de fibras superior a 15 %, contendo pelo menos 20 % de farelo, de [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| [▼M13](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
 | E 964 | Xarope de poliglicitol | 200 000 |  | Unicamente cereais ou produtos à base de cereais para pequeno-almoço, com baixo valor energético ou sem adição de açúcar Período de aplicação: a partir de 29 de novembro de 2012 |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
@@ -1310,12 +1395,12 @@
 | **06.4.5** | **Recheios para massas alimentícias (raviole e produtos semelhantes)** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
 | E 200-203 | Ácido sórbico – sorbatos | 1 000 | (1) (2) |  |  |
-| [▼M16](http://publications.europa.eu/resource/celex/32012R1149) |  |  |  |  |  |
+| [▼M17](http://publications.europa.eu/resource/celex/32012R1149) |  |  |  |  |  |
 | E 392 | Extratos de rosmaninho | 250 | (41) (46) | Unicamente em recheios para massas alimentícias secas recheadas Período de aplicação: A partir de 25 de dezembro de 2012 |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
-| [▼M16](http://publications.europa.eu/resource/celex/32012R1149) |  |  |  |  |  |
+| [▼M17](http://publications.europa.eu/resource/celex/32012R1149) |  |  |  |  |  |
 | (41): Expresso em relação à matéria gorda |  |  |  |  |  |
 | (46): Expresso como a soma de carnosol e de ácido carnósico |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
@@ -1330,6 +1415,11 @@
 | Grupo I | Aditivos |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
 | Grupo III | Corantes com um teor máximo em combinação | 500 |  | Unicamente polmes para revestimento |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| E 104 | Amarelo de quinoleína | 50 | (61) |  |  |
+| E 110 | Amarelo-sol FCF/amarelo alaranjado S | 35 | (61) |  |  |
+| E 124 | Ponceau 4R, vermelho cochonilha A | 55 | (61) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160b | Anato, bixina, norbixina | 20 |  | Unicamente polmes para revestimento |  |
 | E 160d | Licopeno | 30 |  | Unicamente polmes para revestimento |  |
 | E 200-203 | Ácido sórbico – sorbatos | 2 000 | (1) (2) |  |  |
@@ -1339,25 +1429,28 @@
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
-| **06.7** | **Cereais pré-cozidos ou transformados** |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| (61): A quantidade total de E 104, E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
+| **06.7** | **[**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Cereais pré-cozinhados ou transformados**◄**** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
 | E 200-203 | Ácido sórbico – sorbatos | 200 | (1) (2) | Unicamente *polenta* |  |
 | E 200-203 | Ácido sórbico – sorbatos | 2 000 | (1) (2) | Unicamente *semmelknödelteig* |  |
-| E 310-320 | Galatos, TBHQ e BHA | 200 | (1) | Unicamente cereais pré-cozidos |  |
+| E 310-320 | Galatos, TBHQ e BHA | 200 | (1) | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente cereais pré-cozinhados**◄** |  |
 | E 426 | Hemicelulose de soja | 10 000 |  | Unicamente arroz e produtos à base de arroz pré-embalados e prontos a consumir, para venda a retalho |  |
 | E 471 | Mono e diglicéridos de ácidos gordos | *quantum satis* |  | Unicamente arroz de cozedura rápida |  |
 | E 472a | Ésteres acéticos de mono e diglicéridos de ácidos gordos | *quantum satis* |  | Unicamente arroz de cozedura rápida |  |
 | E 481-482 | Estearoíl-2-lactilatos | 4 000 | (2) | Unicamente arroz de cozedura rápida |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
-| **07** | **Produtos de panificação** |  |  |  |  |
+| **07** | **[**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Produtos de panificação e pastelaria**◄**** |  |  |  |  |
 | **07.1.** | **Pão** |  |  |  |  |
 | Grupo I | Aditivos |  |  | Excepto produtos das categorias 7.1.1 e 7.1.2 |  |
 | E 150a-d | Caramelos | *quantum satis* |  | Unicamente pão de malte |  |
-| E 200-203 | Ácido sórbico – sorbatos | 2 000 | (1) (2) | Unicamente pão pré-embalado em fatias e pão de centeio, produtos de panificação parcialmente cozidos pré-embalados destinados à venda a retalho e pão com baixo valor energético destinado à venda a retalho |  |
+| E 200-203 | Ácido sórbico – sorbatos | 2 000 | (1) (2) | Unicamente pão pré-embalado em fatias e pão de centeio, [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Produtos de panificação e pastelaria**◄** parcialmente cozidos pré-embalados destinados à venda a retalho e pão com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** destinado à venda a retalho |  |
 | E 280-283 | Ácido propiónico – propionatos | 3 000 | (1) (6) | Unicamente pão pré-embalado em fatias e pão de centeio |  |
-| E 280-283 | Ácido propiónico – propionatos | 2 000 | (1) (6) | Unicamente pão com baixo valor energético, pão parcialmente cozido pré-embalado, pãezinhos e pão pita pré-embalados, *pølsebrød, boller* e *dansk flutes* pré-embalados |  |
+| E 280-283 | Ácido propiónico – propionatos | 2 000 | (1) (6) | Unicamente pão com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄**, pão parcialmente cozido pré-embalado, pãezinhos e pão pita pré-embalados, *pølsebrød, boller* e *dansk flutes* pré-embalados |  |
 | E 280-283 | Ácido propiónico – propionatos | 1 000 | (1) (6) | Unicamente pão pré-embalado |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 20 000 | (1) (4) | Unicamente *soda bread* |  |
 | E 481-482 | Estearoíl-2-lactilatos | 3 000 | (1) | Excepto produtos das categorias 7.1.1 e 7.1.2 |  |
@@ -1368,7 +1461,7 @@
 | (6): O ácido propiónico e os seus sais podem estar presentes em determinados produtos fermentados como resultado dos processos de fermentação em condições de boas práticas de fabrico |  |  |  |  |  |
 | **07.1.1** | **Pão preparado exclusivamente com os seguintes ingredientes: farinha de trigo, água, fermento ou massa levedada, sal** |  |  |  |  |
 | E 260 | Ácido acético | *quantum satis* |  |  |  |
-| [▼M18](http://publications.europa.eu/resource/celex/32013R0025) |  |  |  |  |  |
+| [▼M19](http://publications.europa.eu/resource/celex/32013R0025) |  |  |  |  |  |
 | E 261 | Acetatos de potássio | *quantum satis* |  | Período de aplicação: A partir de 6 de fevereiro de 2013 |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 262 | Acetatos de sódio | *quantum satis* |  |  |  |
@@ -1389,7 +1482,7 @@
 | E 472f | Ésteres mistos acéticos e tartáricos de mono e diglicéridos de ácidos gordos | *quantum satis* |  |  |  |
 | **07.1.2** | ***Pain courant français; friss búzakenyér, fehér és félbarna kenyerek*** |  |  |  |  |
 | E 260 | Ácido acético | *quantum satis* |  |  |  |
-| [▼M18](http://publications.europa.eu/resource/celex/32013R0025) |  |  |  |  |  |
+| [▼M19](http://publications.europa.eu/resource/celex/32013R0025) |  |  |  |  |  |
 | E 261 | Acetatos de potássio | *quantum satis* |  | Unicamente *Friss búzakenyér, fehér és félbarna kenyerek* Período de aplicação: A partir de 6 de fevereiro de 2013 |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 262 | Acetatos de sódio | *quantum satis* |  | Unicamente *friss búzakenyér, fehér és félbarna kenyerek* |  |
@@ -1404,21 +1497,21 @@
 | E 326 | Lactato de potássio | *quantum satis* |  | Unicamente *friss búzakenyér, fehér és félbarna kenyerek* |  |
 | E 327 | Lactato de cálcio | *quantum satis* |  | Unicamente *friss búzakenyér, fehér és félbarna kenyerek* |  |
 | E 471 | Mono e diglicéridos de ácidos gordos | *quantum satis* |  |  |  |
-| **07.2** | **Produtos de padaria fina** |  |  |  |  |
+| **07.2** | **[**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Produtos de padaria e pastelaria fina**◄**** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
 | Grupo III | Corantes com um teor máximo em combinação | 200 | (25) |  |  |
-| Grupo IV | Polióis | *quantum satis* |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
+| Grupo IV | Polióis | *quantum satis* |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 160b | Anato, bixina, norbixina | 10 |  |  |  |
 | E 160d | Licopeno | 25 |  |  |  |
 | E 200-203 | Ácido sórbico – sorbatos | 2 000 | (1) (2) | Unicamente produtos com uma actividade da água superior a 0,65 |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 50 |  | Unicamente bolachas e biscoitos secos |  |
-| E 280-283 | Ácido propiónico – propionatos | 2 000 | (1) (6) | Unicamente padaria fina pré-embalada (incluindo produtos de pastelaria) com uma actividade da água superior a 0,65 |  |
+| E 280-283 | Ácido propiónico – propionatos | 2 000 | (1) (6) | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente padaria e pastelaria fina pré-embalada (incluindo produtos de confeitaria à base de farinha) com uma atividade da água superior a 0,65**◄** |  |
 | E 310-320 | Galatos, TBHQ e BHA | 200 | (1) | Unicamente misturas para bolos |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 20 000 | (1) (4) |  |  |
 | E 392 | Extractos de rosmaninho | 200 | (41) (46) |  |  |
 | E 405 | Alginato de propilenoglicol | 2 000 |  |  |  |
-| E 426 | Hemicelulose de soja | 10 000 |  | Unicamente produtos de padaria fina pré-embalados destinados à venda a retalho |  |
+| E 426 | Hemicelulose de soja | 10 000 |  | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente Produtos de padaria e pastelaria fina pré-embalados destinados à venda a retalho**◄** |  |
 | E 432-436 | Polissorbatos | 3 000 | (1) |  |  |
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | 10 000 | (1) |  |  |
 | E 475 | Ésteres de poliglicerol de ácidos gordos | 10 000 |  |  |  |
@@ -1427,10 +1520,10 @@
 | E 483 | Tartarato de estearilo | 4 000 |  |  |  |
 | E 491-495 | Ésteres de sorbitano | 10 000 | (1) |  |  |
 | E 541 | Fosfato ácido de alumínio e sódio | 1 000 | '(38) | Unicamente os *scones* e bolos semelhantes de massa esponjosa |  |
-| E 901 | Cera de abelhas (branca e amarela) | *quantum satis* |  | Unicamente como agente de revestimento em pequenos produtos de padaria fina revestidos de chocolate |  |
-| E 902 | Cera de candelilha | *quantum satis* |  | Unicamente como agente de revestimento em pequenos produtos de padaria fina revestidos de chocolate |  |
-| E 903 | Cera de carnaúba | 200 |  | Unicamente como agente de revestimento em pequenos produtos de padaria fina revestidos de chocolate |  |
-| E 904 | Goma laca | *quantum satis* |  | Unicamente como agente de revestimento em pequenos produtos de padaria fina revestidos de chocolate |  |
+| E 901 | Cera de abelhas (branca e amarela) | *quantum satis* |  | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente como agente de revestimento em pequenos produtos de padaria e pastelaria fina revestidos de chocolate**◄** |  |
+| E 902 | Cera de candelilha | *quantum satis* |  | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente como agente de revestimento em pequenos produtos de padaria e pastelaria fina revestidos de chocolate**◄** |  |
+| E 903 | Cera de carnaúba | 200 |  | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente como agente de revestimento em pequenos produtos de padaria e pastelaria fina revestidos de chocolate**◄** |  |
+| E 904 | Goma laca | *quantum satis* |  | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente como agente de revestimento em pequenos produtos de padaria e pastelaria fina revestidos de chocolate**◄** |  |
 | E 950 | Acessulfame K | 2 000 |  | Unicamente cornetos e bolachas sem açúcar adicionado, para gelados |  |
 | E 954 | Sacarina e seus sais de Na, K e Ca | 800 | (52) | Unicamente cornetos e bolachas sem açúcar adicionado, para gelados |  |
 | E 955 | Sucralose | 800 |  | Unicamente cornetos e bolachas sem açúcar adicionado, para gelados |  |
@@ -1445,15 +1538,15 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 60 |  | Unicamente hóstias e obreias (*essoblaten*) |  |
 | E 962 | Sal de aspartame-acessulfame | 1 000 | (11)b (49) (50) | Unicamente hóstias e obreias (*essoblaten*) |  |
-| E 950 | Acessulfame K | 1 000 |  | Unicamente produtos de padaria fina destinados a uma alimentação especial |  |
-| E 951 | Aspartame | 1 700 |  | Unicamente produtos de padaria fina destinados a uma alimentação especial |  |
-| E 952 | Ácido ciclâmico e seus sais de Na e Ca | 1 600 | (51) | Unicamente produtos de padaria fina destinados a uma alimentação especial |  |
-| E 954 | Sacarina e seus sais de Na, K e Ca | 170 | (52) | Unicamente produtos de padaria fina destinados a uma alimentação especial |  |
-| E 955 | Sucralose | 700 |  | Unicamente produtos de padaria fina destinados a uma alimentação especial |  |
-| E 959 | Neo-hesperidina DC | 150 |  | Unicamente produtos de padaria fina destinados a uma alimentação especial |  |
-| E 961 | Neotame | 55 |  | Unicamente produtos de padaria fina destinados a uma alimentação especial |  |
-| E 962 | Sal de aspartame-acessulfame | 1 000 | (11)a (49) (50) | Unicamente produtos de padaria fina destinados a uma alimentação especial |  |
-| [▼M12](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
+| E 950 | Acessulfame K | 1 000 |  | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente produtos de padaria e pastelaria fina destinados a uma alimentação especial**◄** |  |
+| E 951 | Aspartame | 1 700 |  | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente produtos de padaria e pastelaria fina destinados a uma alimentação especial**◄** |  |
+| E 952 | Ácido ciclâmico e seus sais de Na e Ca | 1 600 | (51) | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente produtos de padaria e pastelaria fina destinados a uma alimentação especial**◄** |  |
+| E 954 | Sacarina e seus sais de Na, K e Ca | 170 | (52) | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente produtos de padaria e pastelaria fina destinados a uma alimentação especial**◄** |  |
+| E 955 | Sucralose | 700 |  | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente produtos de padaria e pastelaria fina destinados a uma alimentação especial**◄** |  |
+| E 959 | Neo-hesperidina DC | 150 |  | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente produtos de padaria e pastelaria fina destinados a uma alimentação especial**◄** |  |
+| E 961 | Neotame | 55 |  | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente produtos de padaria e pastelaria fina destinados a uma alimentação especial**◄** |  |
+| E 962 | Sal de aspartame-acessulfame | 1 000 | (11)a (49) (50) | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente produtos de padaria e pastelaria fina destinados a uma alimentação especial**◄** |  |
+| [▼M13](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
 | E 964 | Xarope de poliglicitol | 300 000 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar Período de aplicação: a partir de 29 de novembro de 2012 |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
@@ -1466,12 +1559,14 @@
 | (50): A utilização do sal de aspartame-acessulfame, quer estreme quer combinado com E 950 ou E 951, não pode ter por consequência a ultrapassagem dos teores máximos quer de E 950 quer de E 951 |  |  |  |  |  |
 | (51): Os teores máximos de utilização encontram-se expressos em ácido livre |  |  |  |  |  |
 | (52): Os teores máximos de utilização encontram-se expressos em imida livre |  |  |  |  |  |
-| (25): A quantidade de cada um dos corantes E 110, E 122, E 124 e E 155 não pode exceder 50 mg/kg ou mg/l |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| (25): A quantidade de cada um dos corantes E 122 e E 155 não pode exceder 50 mg/kg ou mg/l |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (38): Expresso em alumínio |  |  |  |  |  |
 | (46): Expresso como a soma de carnosol e de ácido carnósico |  |  |  |  |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 | (76): Teor máximo para o alumínio proveniente de lacas de alumínio de E 120 cochonilha, ácido carmínico, carminas: 5 mg/kg. Não podem ser usadas outras lacas de alumínio. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **08** | **Carne** |  |  |  |  |
@@ -1486,7 +1581,7 @@
 | E 150a-d | Caramelos | *quantum satis* |  | Unicamente *breakfast sausages* com um teor mínimo de 6 % de cereais e *burger meat* com um teor mínimo de 4 % de cereais e/ou outros produtos vegetais misturados com a carne; nestes produtos, a carne é picada de tal forma que o tecido muscular e a gordura ficam completamente dispersos e a fibra forma uma emulsão com a gordura, conferindo aos produtos o seu aspecto típico |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 450 | (1) (3) | Unicamente *breakfast sausages; burger meat* com um teor mínimo de 4 % de cereais e/ou outros produtos vegetais misturados com a carne |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 450 | (1) (3) | Unicamente salsicha fresca, *longaniza fresca, butifarra fresca* |  |
-| [▼M18](http://publications.europa.eu/resource/celex/32013R0025) |  |  |  |  |  |
+| [▼M19](http://publications.europa.eu/resource/celex/32013R0025) |  |  |  |  |  |
 | E 261 | Acetatos de potássio | *quantum satis* |  | Unicamente preparados pré-embalados de carne fresca picada Período de aplicação: A partir de 6 de fevereiro de 2013 |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 262 | Acetatos de sódio | *quantum satis* |  | Unicamente preparados pré-embalados de carne fresca picada |  |
@@ -1510,12 +1605,16 @@
 | E 100 | Curcumina | 20 |  | Unicamente enchidos |  |
 | E 100 | Curcumina | *quantum satis* |  | Unicamente *pasturmas* |  |
 | E 101 | Riboflavinas | *quantum satis* |  | Unicamente *pasturmas* |  |
-| E 110 | Amarelo-sol FCF / amarelo alaranjado S | 135 |  | Unicamente *sobrasada* |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| E 110 | Amarelo-sol FCF/amarelo alaranjado S | 15 |  | Unicamente *sobrasada* |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 120 | Cochonilha, ácido carmínico, carminas | 100 |  | Unicamente enchidos |  |
 | E 120 | Cochonilha, ácido carmínico, carminas | 200 |  | Unicamente *chorizo/salchichón* |  |
 | E 120 | Cochonilha, ácido carmínico, carminas | *quantum satis* |  | Unicamente *pasturmas* |  |
-| E 124 | Ponceau 4R, vermelho cochonilha A | 250 |  | Unicamente *chorizo/salchichón* |  |
-| E 124 | Ponceau 4R, vermelho cochonilha A | 200 |  | Unicamente *sobrasada* |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| E 124 | Ponceau 4R, vermelho cochonilha A | 50 |  | Unicamente *chorizo/salchichón* |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) ————— |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 150a-d | Caramelos | *quantum satis* |  | Unicamente enchidos |  |
 | E 160a | Carotenos | 20 |  | Unicamente enchidos |  |
 | E 160c | Extracto de pimentão, capsantina, capsorubina | 10 |  | Unicamente enchidos |  |
@@ -1544,7 +1643,7 @@
 | (13): Teor máximo expresso em relação à matéria gorda |  |  |  |  |  |
 | (41): Expresso em relação à matéria gorda |  |  |  |  |  |
 | (46): Expresso como a soma de carnosol e de ácido carnósico |  |  |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 | (66): Teor máximo para o alumínio proveniente de lacas de alumínio de E 120 cochonilha, ácido carmínico, carminas: 1,5 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **08.2.2** | **Carne transformada tratada termicamente** |  |  |  |  |
@@ -1584,7 +1683,7 @@
 | (46): Expresso como a soma de carnosol e de ácido carnósico |  |  |  |  |  |
 | (58): O valor Fo igual a 3 é equivalente a 3 minutos de tratamento térmico a 121 °C (redução da carga bacteriana de mil milhões de esporos em cada 1 000 latas para um esporo em 1 000 latas) |  |  |  |  |  |
 | (59): Alguns produtos à base de carne tratados termicamente podem conter nitratos que resultam da conversão natural dos nitritos em nitratos num ambiente de baixa acidez |  |  |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 | (66): Teor máximo para o alumínio proveniente de lacas de alumínio de E 120 cochonilha, ácido carmínico, carminas: 1,5 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **08.2.3** | **Invólucros, revestimentos e elementos decorativos para carne** |  |  |  |  |
@@ -1596,7 +1695,15 @@
 | E 101 | Riboflavinas | *quantum satis* |  | Unicamente o revestimento externo comestível de *pasturmas* |  |
 | E 120 | Cochonilha, ácido carmínico, carminas | *quantum satis* |  | Unicamente o revestimento externo comestível de *pasturmas* |  |
 | E 160b | Anato, bixina, norbixina | 20 |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| E 104 | Amarelo de quinoleína | 50 | (61) | Unicamente elementos decorativos e revestimentos; exceto o revestimento externo comestível de *pasturmas* |  |
+| E 110 | Amarelo-sol FCF/amarelo alaranjado S | 35 | (61) | Unicamente elementos decorativos e revestimentos; exceto o revestimento externo comestível de *pasturmas* |  |
+| E 124 | Ponceau 4R, vermelho cochonilha A | 55 | (61) | Unicamente elementos decorativos e revestimentos; exceto o revestimento externo comestível de *pasturmas* |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160d | Licopeno | 500 |  | Unicamente elementos decorativos e revestimentos; excepto o revestimento externo comestível de *pasturmas* |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| E 104 | Amarelo de quinoleína | 10 | (62) | Unicamente invólucros comestíveis |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160d | Licopeno | 30 |  | Unicamente invólucros comestíveis |  |
 | E 200-203 | Ácido sórbico – sorbatos | *quantum satis* |  | Unicamente invólucros à base de colagénio com uma actividade da água superior a 0,6 |  |
 | E 200-203; 214-219 | Ácido sórbico – sorbatos; *p*-hidroxibenzoatos | 1 000 | (1) (2) | Unicamente revestimentos gelatinosos de produtos à base de carne (cozinhados, curados ou secos) |  |
@@ -1604,7 +1711,10 @@
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| (61): A quantidade total de E 104, E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
+| (62): A quantidade total de E 104 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 | (78): Teor máximo para o alumínio proveniente de lacas de alumínio de E 120 cochonilha, ácido carmínico, carminas: 10 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **08.2.4** | **Produtos à base de carne curados tradicionalmente que beneficiam de disposições específicas no que se refere aos nitritos e nitratos** |  |  |  |  |
@@ -1698,11 +1808,16 @@
 | E 100 | Curcumina | *quantum satis* |  | Unicamente pastas de peixe e de crustáceos |  |
 | E 101 | Riboflavinas | *quantum satis* |  | Unicamente pastas de peixe e de crustáceos |  |
 | E 102 | Tartarazina | 100 | (35) | Unicamente pastas de peixe e de crustáceos |  |
-| E 104 | Amarelo de quinoleína | 100 | (35) | Unicamente pastas de peixe e de crustáceos |  |
-| E 110 | Amarelo-sol FCF / amarelo alaranjado S | 100 | (35) | Unicamente pastas de peixe e de crustáceos |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) ————— |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| E 110 | Amarelo-sol FCF/amarelo alaranjado S | 200 | (63) | Unicamente em sucedâneos de salmão à base de *Theragra chalcogramma* e *Pollachius virens* |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 120 | Cochonilha, ácido carmínico, carminas | 100 | (35) | Unicamente pastas de peixe e de crustáceos |  |
 | E 122 | Azorubina, carmosina | 100 | (35) | Unicamente pastas de peixe e de crustáceos |  |
-| E 124 | Ponceau 4R, vermelho cochonilha A | 100 | (35) | Unicamente pastas de peixe e de crustáceos |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) ————— |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| E 124 | Ponceau 4R, vermelho cochonilha A | 200 | (63) | Unicamente em sucedâneos de salmão à base de *Theragra chalcogramma* e *Pollachius virens* |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 140 | Clorofilas e clorofilinas | *quantum satis* |  | Unicamente pastas de peixe e de crustáceos |  |
 | E 141 | Complexos cúpricos de clorofilas e clorofilinas | *quantum satis* |  | Unicamente pastas de peixe e de crustáceos |  |
 | E 142 | Verde S | 100 | (35) | Unicamente pastas de peixe e de crustáceos |  |
@@ -1721,10 +1836,12 @@
 | E 100 | Curcumina | 250 | (36) | Unicamente crustáceos pré-cozidos |  |
 | E 101 | Riboflavinas | *quantum satis* |  | Unicamente crustáceos pré-cozidos |  |
 | E 102 | Tartarazina | 250 | (36) | Unicamente crustáceos pré-cozidos |  |
-| E 110 | Amarelo-sol FCF / amarelo alaranjado S | 250 | (36) | Unicamente crustáceos pré-cozidos |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) ————— |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 120 | Cochonilha, ácido carmínico, carminas | 250 | (36) | Unicamente crustáceos pré-cozidos |  |
 | E 122 | Azorubina, carmosina | 250 | (36) | Unicamente crustáceos pré-cozidos |  |
-| E 124 | Ponceau 4R, vermelho cochonilha A | 250 | (36) | Unicamente crustáceos pré-cozidos |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) ————— |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 129 | Vermelho allura AG | 250 | (36) | Unicamente crustáceos pré-cozidos |  |
 | E 140 | Clorofilas e clorofilinas | *quantum satis* |  | Unicamente crustáceos pré-cozidos |  |
 | E 141 | Complexos cúpricos de clorofilas e clorofilinas | *quantum satis* |  | Unicamente crustáceos pré-cozidos |  |
@@ -1743,9 +1860,11 @@
 | E 100 | Curcumina | *quantum satis* |  | Unicamente peixe fumado |  |
 | E 101 | Riboflavinas | *quantum satis* |  | Unicamente peixe fumado |  |
 | E 102 | Tartarazina | 100 | (37) | Unicamente peixe fumado |  |
-| E 110 | Amarelo-sol FCF / amarelo alaranjado S | 100 | (37) | Unicamente peixe fumado |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) ————— |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 120 | Cochonilha, ácido carmínico, carminas | 100 | (37) | Unicamente peixe fumado |  |
-| E 124 | Ponceau 4R, vermelho cochonilha A | 100 | (37) | Unicamente peixe fumado |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) ————— |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 141 | Complexos cúpricos de clorofilas e clorofilinas | *quantum satis* |  | Unicamente peixe fumado |  |
 | E 151 | Negro brilhante BN, negro BN | 100 | (37) | Unicamente peixe fumado |  |
 | E 153 | Carvão vegetal | *quantum satis* |  | Unicamente peixe fumado |  |
@@ -1792,19 +1911,30 @@
 | (9): Os aditivos E 315 e E 316 são autorizados estremes ou em combinação; teor máximo expresso em ácido eritórbico |  |  |  |  |  |
 | (10): Teores máximos nas partes comestíveis |  |  |  |  |  |
 | (11): Os teores encontram-se expressos em a) equivalentes de acessulfame K ou em b) equivalentes de aspartame |  |  |  |  |  |
-| (35): Teores máximos individualmente ou para a combinação de E 102, E 104, E 110, E 120, E 122, E 124, E 142, E 151, E 160e e E 161b |  |  |  |  |  |
-| (36): Teores máximos individualmente ou para a combinação de E 102, E 110, E 120, E 122, E 124, E 129, E 142, E 151, E 160e e E 161b |  |  |  |  |  |
-| (37): Teores máximos individualmente ou para a combinação de E 102, E 110, E 120, E 124, E 151 e E 160e |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| (35): Teores máximos individualmente ou para a combinação de E 102, E 120, E 122, E 142, E 151, E 160e, E 161b |  |  |  |  |  |
+| (36): Teores máximos individualmente ou para a combinação de E 102, E 120, E 122, E 129, E 142, E 151, E 160e, E 161b |  |  |  |  |  |
+| (37): Teores máximos individualmente ou para a combinação de E 102, E 120, E 151, E 160e |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (41): Expresso em relação à matéria gorda |  |  |  |  |  |
 | (46): Expresso como a soma de carnosol e de ácido carnósico |  |  |  |  |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| (63): A quantidade total de E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **09.3** | **Ovas de peixe** |  |  |  |  |
 | Grupo I | Aditivos |  |  | Unicamente ovas de peixe transformadas |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  | Excepto ovas de esturjão (caviar) |  |
 | Grupo III | Corantes com um teor máximo em combinação | 300 |  | Excepto ovas de esturjão (caviar) |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| E 104 | Amarelo de quinoleína | 200 | (61) | Exceto ovas de esturjão (caviar) |  |
+| E 110 | Amarelo-sol FCF/amarelo alaranjado S | 200 | (61) | Exceto ovas de esturjão (caviar) |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 123 | Amarante | 30 |  | Excepto ovas de esturjão (caviar) |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| E 124 | Ponceau 4R, vermelho cochonilha A | 200 | (61) | Exceto ovas de esturjão (caviar) |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160d | Licopeno | 30 |  | Excepto ovas de esturjão (caviar) |  |
 | E 200-213 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos | 2 000 | (1) (2) | Unicamente semiconservas à base de peixe, incluindo produtos à base de ovas |  |
 | E 284 | Ácido bórico | 4 000 | (54) | Unicamente ovas de esturjão (caviar) |  |
@@ -1815,13 +1945,15 @@
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | (9): Os aditivos E 315 e E 316 são autorizados estremes ou em combinação; teor máximo expresso em ácido eritórbico |  |  |  |  |  |
 | (54): Expresso em ácido bórico |  |  |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| (61): A quantidade total de E 104, E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 | (68): Teor máximo para o alumínio proveniente de lacas de alumínio de E 123 amarante: 10 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **10** | **Ovos e ovoprodutos** |  |  |  |  |
 | **10.1** | **Ovos não transformados** |  |  |  |  |
 | Os corantes alimentares enumerados no ponto 1 da parte B podem ser usados para efeitos de coloração decorativa das cascas de ovos ou para carimbar os ovos, tal como previsto no Regulamento (CE) n.º 589/2008 |  |  |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 |  | (77): Teor máximo para o alumínio proveniente de todas as lacas de alumínio: *«quantum satis».* Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **10.2** | **Ovos e ovoprodutos transformados** |  |  |  |  |
@@ -1836,7 +1968,7 @@
 | E 426 | Hemicelulose de soja | 10 000 |  | Unicamente ovoprodutos desidratados concentrados, congelados e ultracongelados |  |
 | E 475 | Ésteres de poliglicerol de ácidos gordos | 1 000 |  |  |  |
 | E 520-523 | Sulfatos de alumínio | 30 | (1) (38) | Unicamente clara de ovo |  |
-| [▼M11](http://publications.europa.eu/resource/celex/32012R0675) |  |  |  |  |  |
+| [▼M12](http://publications.europa.eu/resource/celex/32012R0675) |  |  |  |  |  |
 | E 553b | Talco | 5 400 |  | Unicamente na superfície de ovos cozidos, coloridos e não descascados Período de aplicação: A partir de 13 de agosto de 2012 |  |
 | E 903 | Cera de carnaúba | 3 600 |  | Unicamente na superfície de ovos cozidos, coloridos e não descascados Período de aplicação: A partir de 13 de agosto de 2012 |  |
 | E 904 | Goma laca | *quantum satis* |  | Unicamente na superfície de ovos cozidos não descascados Período de aplicação: A partir de 13 de agosto de 2012 |  |
@@ -1847,7 +1979,7 @@
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
 | (38): Expresso em alumínio |  |  |  |  |  |
 | (46): Expresso como a soma de carnosol e de ácido carnósico |  |  |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 | (77): Teor máximo para o alumínio proveniente de todas as lacas de alumínio: *«quantum satis».* Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **11** | **Açúcares, xaropes, mel e edulcorantes de mesa** |  |  |  |  |
@@ -2017,7 +2149,7 @@
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
 | (57): O teor máximo encontra-se expresso em ferrocianeto de potássio anidro |  |  |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 | (38): Expresso em alumínio |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **12.1.2** | **Sucedâneos de sal** |  |  |  |  |
@@ -2040,6 +2172,9 @@
 | Grupo I | Aditivos |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  | Unicamente temperos, por exemplo pó de caril, mistura para *tandoori* |  |
 | Grupo III | Corantes com um teor máximo em combinação | 500 |  | Unicamente temperos, por exemplo pó de caril, mistura para *tandoori* |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| E 104 | Amarelo de quinoleína | 10 | (62) | Unicamente temperos, por exemplo pó de caril, mistura para *tandoori* |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160d | Licopeno | 50 |  |  |  |
 | E 200-213 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos | 1 000 | (1) (2) |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 200 | (3) | Unicamente temperos à base de sumos de citrinos |  |
@@ -2054,7 +2189,9 @@
 | (13): Teor máximo expresso em relação à matéria gorda |  |  |  |  |  |
 | (41): Expresso em relação à matéria gorda |  |  |  |  |  |
 | (46): Expresso como a soma de carnosol e de ácido carnósico |  |  |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| (62): A quantidade total de E 104 e os corantes do grupo III não deve exceder o máximo para o grupo III |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 | (70): Teor máximo para o alumínio proveniente de todas as lacas de alumínio: 120 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **12.3** | **Vinagres** |  |  |  |  |
@@ -2067,6 +2204,11 @@
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
 | Grupo III | Corantes com um teor máximo em combinação | 300 |  |  |  |
 | Grupo IV | Polióis | *quantum satis* |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| E 104 | Amarelo de quinoleína | 10 | (61) |  |  |
+| E 110 | Amarelo-sol FCF/amarelo alaranjado S | 50 | (61) |  |  |
+| E 124 | Ponceau 4R, vermelho cochonilha A | 35 | (61) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 200-213 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos | 1 000 | (1) (2) |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 250 | (3) | Excepto mostarda de Dijon |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 500 | (3) | Unicamente mostarda de Dijon |  |
@@ -2087,6 +2229,9 @@
 | (50): A utilização do sal de aspartame-acessulfame, quer estreme quer combinado com E 950 ou E 951, não pode ter por consequência a ultrapassagem dos teores máximos quer de E 950 quer de E 951 |  |  |  |  |  |
 | (52): Os teores máximos de utilização encontram-se expressos em imida livre |  |  |  |  |  |
 | (46): Expresso como a soma de carnosol e de ácido carnósico |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| (61): A quantidade total de E 104, E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **12.5** | **Sopas e caldos** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
@@ -2101,16 +2246,16 @@
 | E 432-436 | Polissorbatos | 1 000 | (1) | Unicamente sopas |  |
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | 2 000 | (1) |  |  |
 | E 900 | Dimetilpolissiloxano | 10 |  |  |  |
-| E 950 | Acessulfame K | 110 |  | Unicamente sopas com baixo valor energético |  |
-| E 951 | Aspartame | 110 |  | Unicamente sopas com baixo valor energético |  |
-| E 954 | Sacarina e seus sais de Na, K e Ca | 110 | (52) | Unicamente sopas com baixo valor energético |  |
-| E 955 | Sucralose | 45 |  | Unicamente sopas com baixo valor energético |  |
-| E 959 | Neo-hesperidina DC | 50 |  | Unicamente sopas com baixo valor energético |  |
+| E 950 | Acessulfame K | 110 |  | Unicamente sopas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
+| E 951 | Aspartame | 110 |  | Unicamente sopas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
+| E 954 | Sacarina e seus sais de Na, K e Ca | 110 | (52) | Unicamente sopas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
+| E 955 | Sucralose | 45 |  | Unicamente sopas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
+| E 959 | Neo-hesperidina DC | 50 |  | Unicamente sopas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | E 960 | Glicosídeos de esteviol | 40 | (60) | Unicamente sopas com baixo valor energético |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 961 | Neotame | 5 |  | Unicamente sopas com baixo valor energético |  |
-| E 962 | Sal de aspartame-acessulfame | 110 | (11)b (49) (50) | Unicamente sopas com baixo valor energético |  |
+| E 961 | Neotame | 5 |  | Unicamente sopas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
+| E 962 | Sal de aspartame-acessulfame | 110 | (11)b (49) (50) | Unicamente sopas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
@@ -2128,6 +2273,10 @@
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  | Excepto molhos à base de tomate |  |
 | Grupo III | Corantes com um teor máximo em combinação | 500 |  | Incluindo *pickles*, molhos aromáticos à base de vegetais ou frutas (*relishes*), *chutney* e *picalilli*; excepto molhos à base de tomate |  |
 | Grupo IV | Polióis | *quantum satis* |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| E 104 | Amarelo de quinoleína | 20 | (64) | Incluindo *pickles*, molhos aromáticos à base de vegetais ou frutas (*relishes*), *chutney* e *picalilli*; exceto molhos à base de tomate |  |
+| E 110 | Amarelo-sol FCF/amarelo alaranjado S | 30 | (64) | Unicamente em *pickles* e *picalilli* |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160d | Licopeno | 50 |  | Excepto molhos à base de tomate |  |
 | E 200-203 | Ácido sórbico – sorbatos | 2 000 | (1) (2) | Unicamente molhos emulsionados com menos de 60 % de matérias gordas |  |
 | E 200-203 | Ácido sórbico – sorbatos | 1 000 | (1) (2) | Unicamente molhos emulsionados com 60 % ou mais de matérias gordas |  |
@@ -2170,7 +2319,9 @@
 | (46): Expresso como a soma de carnosol e de ácido carnósico |  |  |  |  |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| (64): A quantidade total de E 104 e E 110 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 | (65): Teor máximo para o alumínio proveniente de lacas de alumínio de E 120 cochonilha, ácido carmínico, carminas: 10 mg/kg. Não podem ser usadas outras lacas de alumínio. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **12.7** | **Saladas e pastas de barrar salgadas** |  |  |  |  |
@@ -2197,6 +2348,11 @@
 | Grupo I | Aditivos |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
 | Grupo III | Corantes com um teor máximo em combinação | 100 |  | Unicamente sucedâneos de carne e peixe à base de proteínas vegetais |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| E 104 | Amarelo de quinoleína | 10 | (61) | Unicamente sucedâneos de carne e peixe à base de proteínas vegetais |  |
+| E 110 | Amarelo-sol FCF/amarelo alaranjado S | 20 | (61) | Unicamente sucedâneos de carne e peixe à base de proteínas vegetais |  |
+| E 124 | Ponceau 4R, vermelho cochonilha A | 10 | (61) | Unicamente sucedâneos de carne e peixe à base de proteínas vegetais |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160d | Licopeno | 30 |  | Unicamente sucedâneos de carne e peixe à base de proteínas vegetais |  |
 | E 200-203 | Ácido sórbico – sorbatos | 2 000 | (1) (2) | Unicamente sucedâneos de carne, peixe, crustáceos, cefalópodes e queijo à base de proteínas |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 200 | (3) | Unicamente sucedâneos de carne, peixe, crustáceos e cefalópodes |  |
@@ -2207,6 +2363,9 @@
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | (3): Os teores máximos encontram-se expressos em SO2 e referem-se às quantidades totais, de todas as origens; um teor de SO2 não superior a 10 mg/kg ou 10 mg/l é considerado inexistente |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| (61): A quantidade total de E 104, E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **13** | **Géneros alimentícios destinados a uma alimentação especial, tal como definidos na Directiva 2009/39/CE** |  |  |  |  |
 | **13.1** | **Alimentos destinados a lactentes e crianças jovens** |  |  |  |  |
 | PARTE INTRODUTÓRIA, APLICA-SE A TODAS AS SUBCATEGORIAS |  |  |  |  |  |
@@ -2271,7 +2430,7 @@
 | **13.1.3** | **Alimentos à base de cereais e alimentos para bebés destinados a lactentes e crianças jovens, tal como definidos na Directiva 2006/125/CE** |  |  |  |  |
 | E 170 | Carbonato de cálcio | *quantum satis* |  | Unicamente alimentos à base de cereais e alimentos para bebés, unicamente para ajuste do pH |  |
 | E 260 | Ácido acético | *quantum satis* |  | Unicamente alimentos à base de cereais e alimentos para bebés, unicamente para ajuste do pH |  |
-| [▼M18](http://publications.europa.eu/resource/celex/32013R0025) |  |  |  |  |  |
+| [▼M19](http://publications.europa.eu/resource/celex/32013R0025) |  |  |  |  |  |
 | E 261 | Acetatos de potássio | *quantum satis* |  | Unicamente alimentos à base de cereais e alimentos para bebés, unicamente para ajuste do pH Período de aplicação: A partir de 6 de fevereiro de 2013 |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 262 | Acetatos de sódio | *quantum satis* |  | Unicamente alimentos à base de cereais e alimentos para bebés, unicamente para ajuste do pH |  |
@@ -2452,6 +2611,11 @@
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
 | Grupo III | Corantes com um teor máximo em combinação | 50 |  |  |  |
 | Grupo IV | Polióis | *quantum satis* |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| E 104 | Amarelo de quinoleína | 10 | (61) |  |  |
+| E 110 | Amarelo-sol FCF/amarelo alaranjado S | 10 | (61) |  |  |
+| E 124 | Ponceau 4R, vermelho cochonilha A | 10 | (61) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160d | Licopeno | 30 |  |  |  |
 | E 200-213 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos | 1 500 | (1) (2) |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 5 000 | (1) (4) |  |  |
@@ -2484,12 +2648,19 @@
 | (52): Os teores máximos de utilização encontram-se expressos em imida livre |  |  |  |  |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| (61): A quantidade total de E 104, E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **13.3** | **Alimentos dietéticos para dietas de controlo do peso destinados a substituir a ingestão diária total de alimentos ou uma refeição (a totalidade do regime alimentar diário ou parte dele)** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
 | Grupo III | Corantes com um teor máximo em combinação | 50 |  |  |  |
 | Grupo IV | Polióis | *quantum satis* |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| E 104 | Amarelo de quinoleína | 10 | (61) |  |  |
+| E 110 | Amarelo-sol FCF/amarelo alaranjado S | 10 | (61) |  |  |
+| E 124 | Ponceau 4R, vermelho cochonilha A | 10 | (61) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160d | Licopeno | 30 |  |  |  |
 | E 200-213 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos | 1 500 | (1) (2) |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 5 000 | (1) (4) |  |  |
@@ -2521,6 +2692,8 @@
 | (52): Os teores máximos de utilização encontram-se expressos em imida livre |  |  |  |  |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| (61): A quantidade total de E 104, E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **13.4** | **Géneros alimentícios destinados a pessoas com intolerância ao glúten, tal como definidos no Regulamento (CE) n.º 41/2009** |  |  |  |  |
 | Os produtos pertencentes a esta categoria também podem conter os aditivos autorizados nas categorias de géneros alimentícios homólogas |  |  |  |  |  |
@@ -2568,17 +2741,17 @@
 | E 330 | Ácido cítrico | 5 000 |  |  |  |
 | E 440 | Pectinas | 3 000 |  | Unicamente ananás e maracujá |  |
 | E 466 | Carboximetilcelulose | *quantum satis* |  | Unicamente xaropes de citrinos tradicionais suecos e finlandeses |  |
-| E 950 | Acessulfame K | 350 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
-| E 951 | Aspartame | 600 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
-| E 952 | Ácido ciclâmico e seus sais de Na e Ca | 250 | (51) | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
-| E 954 | Sacarina e seus sais de Na, K e Ca | 80 | (52) | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
-| E 955 | Sucralose | 300 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
-| E 959 | Neo-hesperidina DC | 30 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
+| E 950 | Acessulfame K | 350 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 951 | Aspartame | 600 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 952 | Ácido ciclâmico e seus sais de Na e Ca | 250 | (51) | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 954 | Sacarina e seus sais de Na, K e Ca | 80 | (52) | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 955 | Sucralose | 300 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 959 | Neo-hesperidina DC | 30 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | E 960 | Glicosídeos de esteviol | 100 | (60) | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 961 | Neotame | 20 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
-| E 962 | Sal de aspartame-acessulfame | 350 | (11)a (49) (50) | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
+| E 961 | Neotame | 20 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 962 | Sal de aspartame-acessulfame | 350 | (11)a (49) (50) | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | (11): Os teores encontram-se expressos em a) equivalentes de acessulfame K ou em b) equivalentes de aspartame |  |  |  |  |  |
 | (49): Os teores máximos de utilização são derivados dos teores máximos de utilização dos constituintes, aspartame (E 951) e acessulfame K (E 950) |  |  |  |  |  |
 | (50): A utilização do sal de aspartame-acessulfame, quer estreme quer combinado com E 950 ou E 951, não pode ter por consequência a ultrapassagem dos teores máximos quer de E 950 quer de E 951 |  |  |  |  |  |
@@ -2591,6 +2764,11 @@
 | Grupo I | Aditivos |  |  | Os aditivos E 420, E 421, E 953, E 965, E 966, E 967 e E 968 não podem ser utilizados |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  | Excepto leite achocolatado e produtos de malte |  |
 | Grupo III | Corantes com um teor máximo em combinação | 100 | (25) | Excepto leite achocolatado e produtos de malte |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| E 104 | Amarelo de quinoleína | 10 | (61) | Exceto leite com chocolate e produtos de malte |  |
+| E 110 | Amarelo-sol FCF/amarelo alaranjado S | 20 | (61) | Exceto leite com chocolate e produtos de malte |  |
+| E 124 | Ponceau 4R, vermelho cochonilha A | 10 | (61) | Exceto leite com chocolate e produtos de malte |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160d | Licopeno | 12 |  | Excepto bebidas para diluir |  |
 | E 200-203 | Ácido sórbico – sorbatos | 300 | (1) (2) | Excepto bebidas de base láctea |  |
 | E 200-203 | Ácido sórbico – sorbatos | 250 | (1) (2) | O teor máximo aplica-se caso também se tenha usado E 210-213, ácido benzóico – benzoatos |  |
@@ -2617,21 +2795,21 @@
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | 10 000 | (1) | Unicamente produtos em pó para a preparação de bebidas quentes |  |
 | E 481-482 | Estearoíl-2-lactilatos de sódio e cálcio | 2 000 | (1) | Unicamente produtos em pó para a preparação de bebidas quentes |  |
 | E 900 | Dimetilpolissiloxano | 10 |  |  |  |
-| E 950 | Acessulfame K | 350 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
-| E 951 | Aspartame | 600 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
-| E 952 | Ácido ciclâmico e seus sais de Na e Ca | 250 | (51) | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
-| E 954 | Sacarina e seus sais de Na, K e Ca | 80 | (52) | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
-| E 954 | Sacarina e seus sais de Na, K e Ca | 100 | (52) | Unicamente *gaseosa* com baixo valor energético ou sem adição de açúcar |  |
-| E 955 | Sucralose | 300 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
-| E 959 | Neo-hesperidina DC | 30 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar, excepto bebidas aromatizadas à base de leite e derivados do leite |  |
-| E 959 | Neo-hesperidina DC | 50 |  | Unicamente bebidas aromatizadas à base de leite e derivados do leite, com baixo valor energético ou sem adição de açúcar |  |
+| E 950 | Acessulfame K | 350 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 951 | Aspartame | 600 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 952 | Ácido ciclâmico e seus sais de Na e Ca | 250 | (51) | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 954 | Sacarina e seus sais de Na, K e Ca | 80 | (52) | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 954 | Sacarina e seus sais de Na, K e Ca | 100 | (52) | Unicamente *gaseosa* com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 955 | Sucralose | 300 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 959 | Neo-hesperidina DC | 30 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar, excepto bebidas aromatizadas à base de leite e derivados do leite |  |
+| E 959 | Neo-hesperidina DC | 50 |  | Unicamente bebidas aromatizadas à base de leite e derivados do leite, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 957 | Taumatina | 0,5 |  | Unicamente bebidas aromatizadas à base de água, não alcoólicas; unicamente como intensificador de sabor |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | E 960 | Glicosídeos de esteviol | 80 | (60) | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 961 | Neotame | 20 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
-| E 961 | Neotame | 2 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar, como intensificador de sabor |  |
-| E 962 | Sal de aspartame-acessulfame | 350 | (11)a (49) (50) | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
+| E 961 | Neotame | 20 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 961 | Neotame | 2 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar, como intensificador de sabor |  |
+| E 962 | Sal de aspartame-acessulfame | 350 | (11)a (49) (50) | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 999 | Extracto de quilaia | 200 | (45) |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
@@ -2643,11 +2821,15 @@
 | (51): Os teores máximos de utilização encontram-se expressos em ácido livre |  |  |  |  |  |
 | (52): Os teores máximos de utilização encontram-se expressos em imida livre |  |  |  |  |  |
 | (24): Quantidade adicionada, resíduo não detectável |  |  |  |  |  |
-| (25): A quantidade de cada um dos corantes E 110, E 122, E 124 e E 155 não pode exceder 50 mg/kg ou mg/l |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| (25): A quantidade de cada um dos corantes E 122 e E 155 não pode exceder 50 mg/kg ou mg/l |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (45): Calculado como extracto anidro |  |  |  |  |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| (61): A quantidade total de E 104, E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 | (74): Teor máximo para o alumínio proveniente de todas as lacas de alumínio: 15 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **14.1.5** | **Café, chá, infusões de plantas e de frutos, chicória; extractos de chá, de infusões de plantas e de frutos e de chicória; preparações à base de chá, plantas, frutos e cereais para infusões, bem como misturas e misturas instantâneas destes produtos** |  |  |  |  |
@@ -2697,15 +2879,15 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 20 |  | Unicamente cerveja sem álcool ou com um teor alcoólico não superior a 1,2 % vol; «Bière de table/Tafelbier/Table Beer» (com um teor original de mosto inferior a 6 %) com exclusão da «Obergäriges Einfachbier»; cervejas com uma acidez mínima de 30 miliequivalentes, expressos em NaOH; cervejas pretas do tipo «oud bruin» |  |
 | E 962 | Sal de aspartame-acessulfame | 350 | (11)a (49) (50) | Unicamente cerveja sem álcool ou com um teor alcoólico não superior a 1,2 % vol; «Bière de table/Tafelbier/Table Beer» (com um teor original de mosto inferior a 6 %) com exclusão da «Obergäriges Einfachbier»; cervejas com uma acidez mínima de 30 miliequivalentes, expressos em NaOH; cervejas pretas do tipo «oud bruin» |  |
-| E 950 | Acessulfame K | 25 | (52) | Unicamente cerveja com baixo valor energético |  |
-| E 951 | Aspartame | 25 |  | Unicamente cerveja com baixo valor energético |  |
-| E 955 | Sucralose | 10 |  | Unicamente cerveja com baixo valor energético |  |
-| E 959 | Neo-hesperidina DC | 10 |  | Unicamente cerveja com baixo valor energético |  |
-| E 961 | Neotame | 1 |  | Unicamente cerveja com baixo valor energético |  |
-| E 962 | Sal de aspartame-acessulfame | 25 | (11)b (49) (50) | Unicamente cerveja com baixo valor energético |  |
-| [▼M7](http://publications.europa.eu/resource/celex/32012R0471) |  |  |  |  |  |
+| E 950 | Acessulfame K | 25 | (52) | Unicamente cerveja com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
+| E 951 | Aspartame | 25 |  | Unicamente cerveja com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
+| E 955 | Sucralose | 10 |  | Unicamente cerveja com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
+| E 959 | Neo-hesperidina DC | 10 |  | Unicamente cerveja com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
+| E 961 | Neotame | 1 |  | Unicamente cerveja com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
+| E 962 | Sal de aspartame-acessulfame | 25 | (11)b (49) (50) | Unicamente cerveja com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32012R0471) |  |  |  |  |  |
 | E 1105 | Lisozima | *quantum satis* |  | Unicamente em cervejas que não sejam pasteurizadas nem esterilizadas por filtração Período de aplicação: A partir de 25 de junho de 2012 |  |
-| [▼M6](http://publications.europa.eu/resource/celex/32012R0470) |  |  |  |  |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32012R0470) |  |  |  |  |  |
 | E 1200 | Polidextrose | *quantum satis* |  | Unicamente em cerveja com baixo valor energético e de baixo teor alcoólico Período de aplicação: A partir de 25 de junho de 2012 |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
@@ -2721,7 +2903,7 @@
 | **14.2.2** | **Vinho e outros produtos definidos no Regulamento (CE) n.º 1234/2007, bem como os seus sucedâneos sem álcool** |  |  |  |  |
 | A utilização de aditivos é autorizada ao abrigo do Regulamento (CE) n.º 1234/2007 do Conselho, da Decisão 2006/232/CE do Conselho, do Regulamento (CE) n.º 606/2009 da Comissão e das respectivas medidas de execução |  |  |  |  |  |
 | E 200-203 | Ácido sórbico – sorbatos | 200 | (1) (2) | Unicamente produtos sem álcool |  |
-| [▼M9](http://publications.europa.eu/resource/celex/32012R0570) |  |  |  |  |  |
+| [▼M10](http://publications.europa.eu/resource/celex/32012R0570) |  |  |  |  |  |
 | E 210-213 | Ácido benzoico – benzoatos | 200 | (1) (2) | Unicamente produtos sem álcool Período de aplicação: A partir de 19 de julho de 2012 |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 200 | (3) | Unicamente produtos sem álcool |  |
@@ -2734,6 +2916,10 @@
 | Grupo I | Aditivos |  |  | Os aditivos E 420, E 421, E 953, E 965, E 966, E 967 e E 968 não podem ser utilizados |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  | Excepto *cidre bouché* |  |
 | Grupo III | Corantes com um teor máximo em combinação | 200 |  | Excepto *cidre bouché* |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| E 104 | Amarelo de quinoleína | 25 | (64) | Exceto *cidre bouché* |  |
+| E 110 | Amarelo-sol FCF/amarelo alaranjado S | 10 | (64) | Exceto *cidre bouché* |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 150a-d | Caramelos | *quantum satis* |  | Unicamente *cidre bouché* |  |
 | E 200-203 | Ácido sórbico – sorbatos | 200 | (1) (2) |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 200 | (3) |  |  |
@@ -2760,10 +2946,18 @@
 | (52): Os teores máximos de utilização encontram-se expressos em imida livre |  |  |  |  |  |
 | (24): Quantidade adicionada, resíduo não detectável |  |  |  |  |  |
 | (45): Calculado como extracto anidro |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| (64): A quantidade total de E 104, E 110 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **14.2.4** | **Vinho de fruta e vinho artesanal** |  |  |  |  |
 | Grupo I | Aditivos |  |  | Os aditivos E 420, E 421, E 953, E 965, E 966, E 967 e E 968 não podem ser utilizados |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
 | Grupo III | Corantes com um teor máximo em combinação | 200 |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| E 104 | Amarelo de quinoleína | 20 | (61) |  |  |
+| E 110 | Amarelo-sol FCF/amarelo alaranjado S | 10 | (61) |  |  |
+| E 124 | Ponceau 4R, vermelho cochonilha A | 1 | (61) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160d | Licopeno | 10 |  |  |  |
 | E 200-203 | Ácido sórbico – sorbatos | 200 | (1) (2) |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 200 | (3) |  |  |
@@ -2777,6 +2971,9 @@
 | (3): Os teores máximos encontram-se expressos em SO2 e referem-se às quantidades totais, de todas as origens; um teor de SO2 não superior a 10 mg/kg ou 10 mg/l é considerado inexistente |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
 | (24): Quantidade adicionada, resíduo não detectável |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| (61): A quantidade total de E 104, E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **14.2.5** | **Hidromel** |  |  |  |  |
 | Grupo I | Aditivos |  |  | Os aditivos E 420, E 421, E 953, E 965, E 966, E 967 e E 968 não podem ser utilizados |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
@@ -2818,12 +3015,22 @@
 | E 100 | Curcumina | 100 | (26) (27) | Unicamente *americano, bitter vino* |  |
 | E 101 | Riboflavinas | 100 | (26) (27) | Unicamente *americano, bitter vino* |  |
 | E 102 | Tartarazina | 100 | (26) (27) | Unicamente *americano, bitter vino* |  |
-| E 104 | Amarelo de quinoleína | 100 | (26) (27) | Unicamente *americano, bitter vino* |  |
-| E 110 | Amarelo-sol FCF / amarelo alaranjado S | 100 | '(27) | Unicamente *bitter vino* |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| E 104 | Amarelo de quinoleína | 50 | (26) (27) | Unicamente *americano, bitter vino* |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| E 104 | Amarelo de quinoleína | 50 | (61) | Exceto *americano*, *bitter vino* |  |
+| E 110 | Amarelo-sol FCF/amarelo alaranjado S | 50 | (61) | Exceto *americano*, *bitter vino* |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| E 110 | Amarelo-sol FCF/amarelo alaranjado S | 50 | (27) | Unicamente *bitter vino* |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 120 | Cochonilha, ácido carmínico, carminas | 100 | (26) (27) | Unicamente *americano, bitter vino* |  |
 | E 122 | Azorubina, carmosina | 100 | (26) (27) | Unicamente *americano, bitter vino* |  |
 | E 123 | Amarante | 100 | (26) (27) | Unicamente *americano, bitter vino* |  |
-| E 124 | Ponceau 4R, vermelho cochonilha A | 100 | (26) (27) | Unicamente *americano, bitter vino* |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| E 124 | Ponceau 4R, vermelho cochonilha A | 50 | (26) (27) | Unicamente *americano, bitter vino* |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| E 124 | Ponceau 4R, vermelho cochonilha A | 50 | (61) | Exceto *americano*, *bitter vino* |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 129 | Vermelho allura AG | 100 | (27) | Unicamente *bitter vino* |  |
 | E 123 | Amarante | 30 |  | Unicamente vinhos aperitivos |  |
 | E 150a-d | Caramelos | *quantum satis* |  | Unicamente *americano, bitter vino* |  |
@@ -2838,6 +3045,9 @@
 | (24): Quantidade adicionada, resíduo não detectável |  |  |  |  |  |
 | (26): Em *americano*, os aditivos E 100, E 101, E 102, E 104, E 120, E 122, E 123 e E 124 são autorizados estremes ou em combinação |  |  |  |  |  |
 | (27): Em *bitter vino*, os aditivos E 100, E 101, E 102, E 104, E 110, E 120, E 122, E 123, E 124 e E 129 são autorizados estremes ou em combinação |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| (61): A quantidade total de E 104, E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **14.2.7.2** | **Bebidas aromatizadas à base de vinho** |  |  |  |  |
 | Grupo I | Aditivos |  |  | Os aditivos E 420, E 421, E 953, E 965, E 966, E 967 e E 968 não podem ser utilizados |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  | Excepto *bitter soda, sangría, clarea, zurra* |  |
@@ -2845,12 +3055,22 @@
 | E 100 | Curcumina | 100 | (28) | Unicamente *bitter soda* |  |
 | E 101 | Riboflavinas | 100 | (28) | Unicamente *bitter soda* |  |
 | E 102 | Tartarazina | 100 | (28) | Unicamente *bitter soda* |  |
-| E 104 | Amarelo de quinoleína | 100 | (28) | Unicamente *bitter soda* |  |
-| E 110 | Amarelo-sol FCF / amarelo alaranjado S | 100 | (28) | Unicamente *bitter soda* |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| E 104 | Amarelo de quinoleína | 50 | (28) | Unicamente *bitter soda* |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| E 104 | Amarelo de quinoleína | 50 | (61) | Excepto *bitter soda, sangría, clarea, zurra* |  |
+| E 110 | Amarelo-sol FCF/amarelo alaranjado S | 50 | (61) | Excepto *bitter soda, sangría, clarea, zurra* |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| E 110 | Amarelo-sol FCF/amarelo alaranjado S | 50 | (28) | Unicamente *bitter soda* |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 120 | Cochonilha, ácido carmínico, carminas | 100 | (28) | Unicamente *bitter soda* |  |
 | E 122 | Azorubina, carmosina | 100 | (28) | Unicamente *bitter soda* |  |
 | E 123 | Amarante | 100 | (28) | Unicamente *bitter soda* |  |
-| E 124 | Ponceau 4R, vermelho cochonilha A | 100 | (28) | Unicamente *bitter soda* |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| E 124 | Ponceau 4R, vermelho cochonilha A | 50 | (28) | Unicamente *bitter soda* |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| E 124 | Ponceau 4R, vermelho cochonilha A | 50 | (61) | Excepto *bitter soda, sangría, clarea, zurra* |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 129 | Vermelho allura AG | 100 | (28) | Unicamente *bitter soda* |  |
 | E 150a-d | Caramelos | *quantum satis* |  | Unicamente *bitter soda* |  |
 | E 160d | Licopeno | 10 |  |  |  |
@@ -2863,10 +3083,18 @@
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
 | (24): Quantidade adicionada, resíduo não detectável |  |  |  |  |  |
 | (28): Em *bitter soda*, os aditivos E 100, E 101, E 102, E 104, E 110, E 120, E 122, E 123, E 124 e E 129 são autorizados estremes ou em combinação |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| (61): A quantidade total de E 104, E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **14.2.7.3** | **Cocktails aromatizados de produtos vitivinícolas** |  |  |  |  |
 | Grupo I | Aditivos |  |  | Os aditivos E 420, E 421, E 953, E 965, E 966, E 967 e E 968 não podem ser utilizados |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
 | Grupo III | Corantes com um teor máximo em combinação | 200 |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| E 104 | Amarelo de quinoleína | 50 | (61) |  |  |
+| E 110 | Amarelo-sol FCF/amarelo alaranjado S | 50 | (61) |  |  |
+| E 124 | Ponceau 4R, vermelho cochonilha A | 50 | (61) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160d | Licopeno | 10 |  |  |  |
 | E 200-203 | Ácido sórbico – sorbatos | 200 | (1) (2) |  |  |
 | E 242 | Dicarbonato dimetílico | 250 | (24) |  |  |
@@ -2876,22 +3104,32 @@
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
 | (24): Quantidade adicionada, resíduo não detectável |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| (61): A quantidade total de E 104, E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **14.2.8** | **Outras bebidas alcoólicas, incluindo misturas de bebidas alcoólicas com bebidas não-alcoólicas e bebidas espirituosas contendo menos de 15 % de álcool** |  |  |  |  |
 | Grupo I | Aditivos |  |  | Os aditivos E 420, E 421, E 953, E 965, E 966, E 967 e E 968 não podem ser utilizados |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
 | Grupo III | Corantes com um teor máximo em combinação | 200 |  | Unicamente bebidas alcoólicas com menos de 15 % de álcool |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| E 104 | Amarelo de quinoleína | 180 | (61) | Unicamente bebidas alcoólicas com menos de 15 % de álcool |  |
+| E 110 | Amarelo-sol FCF/amarelo alaranjado S | 100 | (61) | Unicamente bebidas alcoólicas com menos de 15 % de álcool |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 123 | Amarante | 30 |  | Unicamente bebidas alcoólicas com menos de 15 % de álcool |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| E 124 | Ponceau 4R, vermelho cochonilha A | 170 | (61) | Unicamente bebidas alcoólicas com menos de 15 % de álcool |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160b | Anato, bixina, norbixina | 10 |  | Unicamente bebidas alcoólicas com menos de 15 % de álcool |  |
 | E 160d | Licopeno | 30 |  |  |  |
 | E 200-203 | Ácido sórbico – sorbatos | 200 | (1) (2) | Unicamente bebidas alcoólicas com menos de 15 % de álcool |  |
 | E 210-213 | Ácido benzóico – benzoatos | 200 | (1) (2) | Unicamente bebidas alcoólicas com menos de 15 % de álcool |  |
-| [▼M15](http://publications.europa.eu/resource/celex/32012R1148) |  |  |  |  |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32012R1148) |  |  |  |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 20 | (3) | Apenas em bebidas à base de mosto de uvas fermentado Período de aplicação: A partir de 25 de dezembro de 2012 |  |
-| [▼M17](http://publications.europa.eu/resource/celex/32012R1166) |  |  |  |  |  |
+| [▼M18](http://publications.europa.eu/resource/celex/32012R1166) |  |  |  |  |  |
 | E 242 | Dicarbonato de dimetilo | 250 | (24) | Período de aplicação: A partir de 28 de dezembro de 2012 |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 1 000 | (1) (4) |  |  |
-| [▼M15](http://publications.europa.eu/resource/celex/32012R1148) |  |  |  |  |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32012R1148) |  |  |  |  |  |
 | E 405 | Alginato de propilenoglicol | 100 |  | Apenas em bebidas à base de mosto de uvas fermentado Período de aplicação: A partir de 25 de dezembro de 2012 |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 444 | Acetoisobutirato de sacarose | 300 |  | Unicamente bebidas alcoólicas turvas e aromatizadas, com menos de 15 % de álcool |  |
@@ -2911,7 +3149,7 @@
 | E 962 | Sal de aspartame-acessulfame | 350 | (11)a (49) (50) |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
-| [▼M15](http://publications.europa.eu/resource/celex/32012R1148) |  |  |  |  |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32012R1148) |  |  |  |  |  |
 | (3): Os teores máximos encontram-se expressos em SO2 e referem-se às quantidades totais, de todas as origens; um teor de SO2 não superior a 10 mg/kg ou 10 mg/l é considerado inexistente. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
@@ -2923,6 +3161,8 @@
 | (24): Quantidade adicionada, resíduo não detectável |  |  |  |  |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| (61): A quantidade total de E 104, E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **15** | **Aperitivos e salgadinhos prontos a comer** |  |  |  |  |
 | **15.1** | **Aperitivos à base de batata, cereais, farinha ou amido** |  |  |  |  |
@@ -2970,7 +3210,7 @@
 | (46): Expresso como a soma de carnosol e de ácido carnósico |  |  |  |  |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 | (71): Teor máximo para o alumínio proveniente de todas as lacas de alumínio: 30 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **15.2** | **Frutos de casca rija transformados** |  |  |  |  |
@@ -3019,7 +3259,12 @@
 | Grupo I | Aditivos |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
 | Grupo III | Corantes com um teor máximo em combinação | 150 |  |  |  |
-| Grupo IV | Polióis | *quantum satis* |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
+| Grupo IV | Polióis | *quantum satis* |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| E 104 | Amarelo de quinoleína | 10 | (61) |  |  |
+| E 110 | Amarelo-sol FCF/amarelo alaranjado S | 5 | (61) |  |  |
+| E 124 | Ponceau 4R, vermelho cochonilha A | 10 | (61) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160b | Anato, bixina, norbixina | 10 |  |  |  |
 | E 160d | Licopeno | 30 |  |  |  |
 | E 200-203 | Ácido sórbico – sorbatos | 1 000 | (1) (2) | Unicamente *Frugtgrød, Rote Grütze* e *Pasha* |  |
@@ -3044,19 +3289,19 @@
 | E 481-482 | Estearoíl-2-lactilatos | 5 000 | (1) |  |  |
 | E 483 | Tartarato de estearilo | 5 000 |  |  |  |
 | E 491-495 | Ésteres de sorbitano | 5 000 | (1) |  |  |
-| E 950 | Acessulfame K | 350 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
-| E 951 | Aspartame | 1 000 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
-| E 952 | Ácido ciclâmico e seus sais de Na e Ca | 250 | (51) | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
-| E 954 | Sacarina e seus sais de Na, K e Ca | 100 | (52) | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
-| E 955 | Sucralose | 400 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
+| E 950 | Acessulfame K | 350 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 951 | Aspartame | 1 000 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 952 | Ácido ciclâmico e seus sais de Na e Ca | 250 | (51) | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 954 | Sacarina e seus sais de Na, K e Ca | 100 | (52) | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 955 | Sucralose | 400 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 957 | Taumatina | 5 |  | Unicamente como intensificador de sabor |  |
-| E 959 | Neo-hesperidina DC | 50 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
+| E 959 | Neo-hesperidina DC | 50 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | E 960 | Glicosídeos de esteviol | 100 | (60) | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 961 | Neotame | 32 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
-| E 962 | Sal de aspartame-acessulfame | 350 | (11)a (49) (50) | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
-| [▼M12](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
+| E 961 | Neotame | 32 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| E 962 | Sal de aspartame-acessulfame | 350 | (11)a (49) (50) | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| [▼M13](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
 | E 964 | Xarope de poliglicitol | 300 000 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar Período de aplicação: A partir de 29 de novembro de 2012 |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
@@ -3070,7 +3315,9 @@
 | (52): Os teores máximos de utilização encontram-se expressos em imida livre |  |  |  |  |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| (61): A quantidade total de E 104, E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 | (74): Teor máximo para o alumínio proveniente de todas as lacas de alumínio: 15 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **17** | **Suplementos alimentares, tal como definidos na Directiva 2002/46/CE, excepto suplementos alimentares destinados a lactentes e crianças jovens** |  |  |  |  |
@@ -3079,6 +3326,11 @@
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
 | Grupo III | Corantes com um teor máximo em combinação | 300 |  |  |  |
 | Grupo IV | Polióis | *quantum satis* |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| E 104 | Amarelo de quinoleína | 35 | (61) |  |  |
+| E 110 | Amarelo-sol FCF/amarelo alaranjado S | 10 | (61) |  |  |
+| E 124 | Ponceau 4R, vermelho cochonilha A | 35 | (61) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160d | Licopeno | 30 |  |  |  |
 | E 200-213 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos | 1 000 | (1) (2) | Unicamente produtos fornecidos em forma seca e que contenham preparações de vitamina A e de combinações de vitaminas A e D |  |
 | E 310-321 | Galatos, TBHQ, BHA e BHT | 400 | (1) |  |  |
@@ -3094,7 +3346,7 @@
 | E 475 | Ésteres de poliglicerol de ácidos gordos | *quantum satis* |  |  |  |
 | E 491-495 | Ésteres de sorbitano | *quantum satis* | (1) |  |  |
 | E 551-559 | Dióxido de silício – silicatos | 10 000 |  |  |  |
-| [▼M13](http://publications.europa.eu/resource/celex/32012R1057) |  |  |  |  |  |
+| [▼M14](http://publications.europa.eu/resource/celex/32012R1057) |  |  |  |  |  |
 | E 900 | Dimetilpolissiloxano | 10 |  | Unicamente suplementos alimentares sob a forma de comprimidos efervescentes Período de aplicação: A partir de 3 de dezembro de 2012 |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 901 | Cera de abelhas (branca e amarela) | *quantum satis* |  |  |  |
@@ -3130,15 +3382,22 @@
 | (46): Expresso como a soma de carnosol e de ácido carnósico |  |  |  |  |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| (61): A quantidade total de E 104, E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 | (69): Teor máximo para o alumínio proveniente de todas as lacas de alumínio: 150 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
-| [▼M13](http://publications.europa.eu/resource/celex/32012R1057) |  |  |  |  |  |
+| [▼M14](http://publications.europa.eu/resource/celex/32012R1057) |  |  |  |  |  |
 | (79): O teor máximo aplica-se ao suplemento alimentar dissolvido pronto para consumo quando diluído com 200 ml de água. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **17.2** | **Suplementos alimentares que se apresentam em forma líquida** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
 | Grupo III | Corantes com um teor máximo em combinação | 100 |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| E 104 | Amarelo de quinoleína | 10 | (61) |  |  |
+| E 110 | Amarelo-sol FCF/amarelo alaranjado S | 10 | (61) |  |  |
+| E 124 | Ponceau 4R, vermelho cochonilha A | 10 | (61) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160d | Licopeno | 30 |  |  |  |
 | E 200-213 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos | 2 000 | (1) (2) |  |  |
 | E 310-321 | Galatos, TBHQ, BHA e BHT | 400 | (1) |  |  |
@@ -3174,6 +3433,8 @@
 | (46): Expresso como a soma de carnosol e de ácido carnósico |  |  |  |  |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| (61): A quantidade total de E 104, E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **17.3** | **Suplementos alimentares que se apresentam em forma de xarope ou para mastigar** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
@@ -3181,6 +3442,11 @@
 | Grupo IV | Polióis | *quantum satis* |  |  |  |
 | Grupo III | Corantes com um teor máximo em combinação | 300 |  | Unicamente suplementos alimentares sólidos |  |
 | Grupo III | Corantes com um teor máximo em combinação | 100 |  | Unicamente suplementos alimentares líquidos |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| E 104 | Amarelo de quinoleína | 10 | (61) |  |  |
+| E 110 | Amarelo-sol FCF/amarelo alaranjado S | 10 | (61) |  |  |
+| E 124 | Ponceau 4R, vermelho cochonilha A | 10 | (61) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160d | Licopeno | 30 |  |  |  |
 | E 310-321 | Galatos, TBHQ, BHA e BHT | 400 | (1) |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | *quantum satis* |  |  |  |
@@ -3219,7 +3485,9 @@
 | (46): Expresso como a soma de carnosol e de ácido carnósico |  |  |  |  |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
+| (61): A quantidade total de E 104, E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 | (69): Teor máximo para o alumínio proveniente de todas as lacas de alumínio: 150 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **18** | **Géneros alimentícios transformados não abrangidos pelas categorias 1 a 17, excepto géneros alimentícios destinados a lactentes e crianças jovens** |  |  |  |  |

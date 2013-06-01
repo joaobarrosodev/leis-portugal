@@ -18,7 +18,7 @@
 | E 224 | Metabissulfito de potássio |  |  |  |  |
 | E 250 | Nitrito de sódio | 500 mg/kg | 0,01 mg/kg | Sem utilização |  |
 | E 260 | Ácido acético | *quantum satis* | *quantum satis* | *quantum satis* | Sim |
-| [▼M18](http://publications.europa.eu/resource/celex/32013R0025) |  |  |  |  |  |
+| [▼M19](http://publications.europa.eu/resource/celex/32013R0025) |  |  |  |  |  |
 | E 261 | Acetatos de potássio | *quantum satis* | *quantum satis* | *quantum satis* |  |
 | [▼M3](http://publications.europa.eu/resource/celex/32011R1130) |  |  |  |  |  |
 | E 262 | Acetatos de sódio | *quantum satis* | *quantum satis* | *quantum satis* |  |
@@ -147,7 +147,7 @@
 | E 1442 | Fosfato de hidroxipropildiamido | *quantum satis* | *quantum satis* | *quantum satis* | Sim |
 | E 1450 | Octenilsuccinato de amido sódico | *quantum satis* | *quantum satis* | *quantum satis* | Sim |
 | E 1451 | Amido oxidado acetilado | *quantum satis* | *quantum satis* | *quantum satis* | Sim |
-| E 1520 | Propano-1,2-diol (propilenoglicol) | 500 g/kg | (ver nota de rodapé) [(^2^)](http://publications.europa.eu/resource/cellar/5ef31bac-94f7-4426-ad9c-b9f80e3ce1eb.0018.03/DOC_1#E0065) | (ver nota de rodapé) [(^2^)](http://publications.europa.eu/resource/cellar/5ef31bac-94f7-4426-ad9c-b9f80e3ce1eb.0018.03/DOC_1#E0065) | Sim, unicamente como agente de transporte |
+| E 1520 | Propano-1,2-diol (propilenoglicol) | 500 g/kg | (ver nota de rodapé) [(^2^)](http://publications.europa.eu/resource/cellar/32bea8c9-a667-416f-8470-998f24fe6362.0018.03/DOC_1#E0065) | (ver nota de rodapé) [(^2^)](http://publications.europa.eu/resource/cellar/32bea8c9-a667-416f-8470-998f24fe6362.0018.03/DOC_1#E0065) | Sim, unicamente como agente de transporte |
 | (^1^)Incluindo enzimas autorizadas como aditivos alimentares (^2^)Teor máximo a partir de todas as fontes em géneros alimentícios 3 000 mg/kg (estremes ou em combinação com E 1505, E 1517 e E 1518). No caso das bebidas, com excepção dos licores emulsionados, o teor máximo de E 1520 é de 1 000 mg/l a partir de todas as fontes. |  |  |  |  |  |
 
 (1) Os aditivos alimentares constantes da parte 6, quadro 1, do presente anexo, geralmente autorizados em géneros alimentícios ao abrigo do princípio geral *quantum satis*, inscritos no anexo II, parte C, ponto 1, grupo I, foram incluídos como aditivos alimentares nas enzimas alimentares ao abrigo do princípio geral *quantum satis*, salvo indicação em contrário.
