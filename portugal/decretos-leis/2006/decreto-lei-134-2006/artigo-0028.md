@@ -14,6 +14,8 @@ c) Garantir permanentemente a unidade de comando, controlo e comunicações;
 
 d) Garantir permanentemente a segurança de todas as forças das organizações integrantes do SIOPS;
 
-e) Garantir a prioridade da intervenção para as zonas de maior risco florestal, nomeadamente áreas protegidas ou áreas de elevado valor económico;
+e) Garantir a prioridade da intervenção terrestre e aérea para as zonas de maior risco florestal, nomeadamente áreas protegidas ou áreas de elevado valor económico;
 
-f) Garantir permanentemente a defesa de pessoas e seus bens não florestais.
+f) Garantir permanentemente a defesa de pessoas e seus bens.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 72/2013 - Diário da República n.º 105/2013, Série I de 2013-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2013-513607), em vigor a partir de 2013-06-01

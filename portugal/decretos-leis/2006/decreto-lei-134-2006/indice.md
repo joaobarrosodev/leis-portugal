@@ -22,9 +22,15 @@
 
 [Artigo 7.º — Competências](artigo-0007.md)
 
-[Artigo 8.º — Célula de planeamento, operações e informações](artigo-0008.md)
+[Artigo 8.º — Célula operacional de planeamento, operações, monitorização e avaliação do risco e informações](artigo-0008.md)
 
-[Artigo 9.º — Célula de logística e meios especiais](artigo-0009.md)
+[Artigo 9.º — Célula operacional de logística e de comunicações](artigo-0009.md)
+
+[Artigo 9.º-A — Célula operacional de gestão de meios aéreos](artigo-0009-a.md)
+
+[Artigo 9.º-B — Agrupamento distrital de operações de socorro](artigo-0009-b.md)
+
+[Artigo 9.º-C — Competências](artigo-0009-c.md)
 
 [Artigo 10.º — Comando distrital de operações de socorro](artigo-0010.md)
 

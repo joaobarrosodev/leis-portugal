@@ -2,9 +2,9 @@
 
 1 - O Centro de Coordenação Operacional Nacional, adiante designado por CCON, assegura que todas as entidades e instituições de âmbito nacional imprescindíveis às operações de protecção e socorro, emergência e assistência previsíveis ou decorrentes de acidente grave ou catástrofe se articulam entre si, garantindo os meios considerados adequados à gestão da ocorrência em cada caso concreto.
 
-2 - O CCON integra representantes da Autoridade Nacional de Protecção Civil, da Guarda Nacional Republicana, da Polícia de Segurança Pública, do Instituto Nacional de Emergência Médica, do Instituto de Meteorologia e da Direcção-Geral dos Recursos Florestais e de outras entidades que cada ocorrência em concreto venha a justificar.
+2 - O CCON integra representantes da Autoridade Nacional de Proteção Civil, das Forças Armadas, da Guarda Nacional Republicana, da Polícia de Segurança Pública, do Instituto Nacional de Emergência Médica, I.P., do Instituto Português do Mar e da Atmosfera, I.P., e do Instituto de Conservação da Natureza e das Florestas, I.P., e de outras entidades que cada ocorrência em concreto venha a justificar.
 
-3 - O CCON pode ainda integrar um elemento das Forças Armadas desde que estejam empenhados nas operações de protecção e socorro, emergência e assistência meios humanos e materiais a estas solicitados.
+3 - [Revogado].
 
 4 - O CCON é coordenado pelo presidente da Autoridade Nacional de Protecção Civil, podendo este fazer-se substituir pelo comandante operacional nacional da Autoridade Nacional de Protecção Civil.
 
@@ -25,3 +25,5 @@ f) Avaliar a situação e propor à Comissão Nacional de Protecção Civil que 
 g) Assegurar o desencadeamento das acções consequentes às declarações das situações de alerta, de contingência e de calamidade.
 
 6 - A Autoridade Nacional de Protecção Civil garante os recursos humanos, materiais e informacionais necessários ao funcionamento do CCON.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 72/2013 - Diário da República n.º 105/2013, Série I de 2013-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2013-513607), em vigor a partir de 2013-06-01

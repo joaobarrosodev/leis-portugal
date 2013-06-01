@@ -6,18 +6,20 @@
 
 a) A determinação da estratégia apropriada;
 
-b) O estabelecimento dos objectivos gerais da operação;
+b) [Revogada];
 
-c) A definição de prioridades;
+c) [Revogada];
 
 d) A elaboração e actualização do plano estratégico de acção;
 
-e) A recepção e colocação de meios de reforço;
+e) [Revogada];
 
 f) A previsão e planeamento de resultados;
 
-g) A fixação de objectivos específicos a nível táctico.
+g) A fixação de objetivos específicos para o nível tático.
 
-3 - No nível táctico dirigem-se as actividades operacionais tendo em consideração os objectivos a alcançar de acordo com a estratégia definida.
+3 - No nível tático dirigem-se as atividades operacionais tendo em consideração os objetivos a alcançar de acordo com a estratégia definida pelo COS e definem-se as orientações para o nível de manobra.
 
-4 - No nível de manobra determinam-se tarefas específicas, normalmente realizadas e desenvolvidas com meios humanos e com o apoio de meios técnicos, de acordo com os objectivos tácticos definidos.
+4 - No nível de manobra determinam-se e executam-se tarefas específicas, normalmente realizadas e desenvolvidas com meios humanos e com o apoio de meios técnicos de acordo com os objetivos definidos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 72/2013 - Diário da República n.º 105/2013, Série I de 2013-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2013-513607), em vigor a partir de 2013-06-01

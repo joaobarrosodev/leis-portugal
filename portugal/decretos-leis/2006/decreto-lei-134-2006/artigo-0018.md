@@ -1,7 +1,9 @@
 ###### Artigo 18.º — Delimitação das zonas de intervenção
 
-1 - As zonas de intervenção configuram-se como áreas circulares, de amplitude variável e adaptadas às circunstâncias e à configuração do terreno, podendo compreender zonas de sinistro, zonas de apoio, zonas de concentração e reserva e zonas de recepção de reforços.
+1 - As zonas de intervenção caraterizam-se como áreas de configuração e amplitude variáveis e adaptadas às circunstâncias e condições do tipo de ocorrência, podendo compreender zonas de sinistro, zonas de apoio, zonas de concentração e reserva e zonas de receção de reforços.
 
-2 - As zonas de sinistro e de apoio são constituídas nas áreas consideradas de maior perigo.
+2 - [Revogado].
 
-3 - As zonas de apoio e as zonas de concentração e reserva podem sobrepor-se em caso de necessidade.
+3 - [Revogado].
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 72/2013 - Diário da República n.º 105/2013, Série I de 2013-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2013-513607), em vigor a partir de 2013-06-01

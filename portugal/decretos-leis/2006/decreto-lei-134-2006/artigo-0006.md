@@ -1,5 +1,7 @@
 ###### Artigo 6.º — Comando Nacional de Operações de Socorro
 
-1 - O Comando Nacional de Operações de Socorro, adiante designado por CNOS, é constituído pelo comandante operacional nacional, pelo 2.º comandante operacional nacional e por dois adjuntos de operações e compreende a célula de planeamento, operações e informações e a célula de logística.
+1 - O Comando Nacional de Operações de Socorro, adiante designado por CNOS, é constituído pelo comandante operacional nacional, pelo 2.º comandante operacional nacional e por três adjuntos de operações nacionais.
 
-2 - O CNOS pode ainda dispor, conjunturalmente, de células de gestão de meios aéreos e de comunicações.
+2 - O CNOS compreende a célula operacional de planeamento, operações, monotorização e avaliação do risco e informações, a célula operacional de logística e comunicações e a célula operacional de gestão de meios aéreos, dirigidas por chefes de células operacionais.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 72/2013 - Diário da República n.º 105/2013, Série I de 2013-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2013-513607), em vigor a partir de 2013-06-01

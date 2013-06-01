@@ -1,10 +1,10 @@
 ###### Artigo 7.º — Competências
 
-1 - Sem prejuízo de outras competências previstas na lei, são competências do CNOS no âmbito do SIOPS, designadamente:
+1 - Sem prejuízo de outras competências previstas na lei, são competências do CNOS no âmbito do SIOPS:
 
 a) Garantir o funcionamento, a operatividade e a articulação com todos os agentes de protecção civil integrantes do sistema de protecção e socorro;
 
-b) Coordenar operacionalmente os comandos distritais de operações de socorro;
+b) Coordenar operacionalmente os comandos de agrupamento distrital de operações de socorro;
 
 c) Assegurar o comando e controlo das situações que pela sua natureza, gravidade, extensão e meios envolvidos ou a envolver requeiram a sua intervenção;
 
@@ -20,4 +20,6 @@ h) Preparar directivas e normas operacionais e difundi-las aos escalões inferio
 
 i) Propor os dispositivos nacionais, os planos de afectação de meios, as políticas de gestão de recursos humanos e as ordens de operações.
 
-2 - O 2.º comandante operacional nacional e os adjuntos de operações reportam directamente ao comandante operacional nacional e exercem as competências e funções que este determinar.
+2 - O 2.º comandante operacional nacional, os adjuntos de operações nacionais e os chefes de células operacionais dependem hierarquicamente do comandante operacional nacional e exercem as competências e funções que este determinar.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 72/2013 - Diário da República n.º 105/2013, Série I de 2013-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2013-513607), em vigor a partir de 2013-06-01
