@@ -20,7 +20,7 @@ ii) não foi diagnosticado qualquer caso de tremor epizoótico clássico ou, ap�
 
 iii) só foram introduzidos na exploração ovinos e caprinos provenientes de explorações que cumprem os requisitos fixados nas subalíneas i) e ii), à excepção dos ovinos com o genótipo de proteína de prião ARR/ARR;
 
-d) No caso de subprodutos animais e produtos derivados com destino a Estados-Membros enumerados no anexo do Regulamento (CE) n.º 546/2006 da Comissão ([^28^](http://publications.europa.eu/resource/cellar/dcceef26-345e-484a-993a-66ca213bfe76.0018.03/DOC_1#E0034)), os ovinos ou caprinos de que estes produtos provêm devem ter permanecido continuamente, desde o nascimento ou nos últimos sete anos, numa exploração onde não é imposta qualquer restrição oficial à circulação devido a uma suspeita de EET e que há sete anos preenche os seguintes requisitos:
+d) No caso de subprodutos animais e produtos derivados com destino a Estados-Membros enumerados no anexo do Regulamento (CE) n.º 546/2006 da Comissão ([^31^](http://publications.europa.eu/resource/cellar/2267b2b5-2501-42a5-ba6f-00aa7a491a16.0018.03/DOC_1#E0037)), os ovinos ou caprinos de que estes produtos provêm devem ter permanecido continuamente, desde o nascimento ou nos últimos sete anos, numa exploração onde não é imposta qualquer restrição oficial à circulação devido a uma suspeita de EET e que há sete anos preenche os seguintes requisitos:
 
 i) foi regularmente sujeita a controlos veterinários oficiais,
 
