@@ -6,7 +6,15 @@
 
 3. A REORT para a Electricidade aprova:
 
-a) Instrumentos comuns para o funcionamento da rede destinados a assegurar a coordenação do funcionamento da rede em condições normais e de emergência, incluindo uma escala comum de classificação de incidentes, e planos comuns de investigação;
+a) Instrumentos comuns para o funcionamento da rede, a fim de assegurar a coordenação do funcionamento da rede em condições normais e de emergência, incluindo uma escala de classificação dos incidentes comuns, e planos comuns de investigação. Estes instrumentos especificam, entre outros aspetos:
+
+i) as informações, incluindo as informações apropriadas com um dia de antecedência, ao longo do próprio dia e em tempo real, que sejam úteis para melhorar coordenação operacional, assim como a frequência ótima para a recolha e a partilha dessas informações,
+
+ii) a plataforma tecnológica para o intercâmbio de informações em tempo real e, se for o caso, as plataformas tecnológicas para a recolha, o tratamento e a transmissão das restantes informações referidas na subalínea i), bem como para a aplicação dos procedimentos suscetíveis de aumentar a coordenação operacional entre os operadores de rede de transporte, a fim de que essa coordenação se estenda a toda a União,
+
+iii) a forma como os operadores de rede de transporte colocam as informações operacionais à disposição de outros operadores de rede de transporte ou de qualquer entidade devidamente mandatada para os apoiar na realização da coordenação operacional, e da Agência, e
+
+iv) que os operadores de redes de transporte designam um ponto de contacto encarregado de responder às perguntas colocadas por outros operadores de rede de transporte ou por qualquer entidade devidamente mandatada referida na subalínea iii), ou pela Agência, sobre as referidas informações.
 
 b) De dois em dois anos, um plano decenal não vinculativo de desenvolvimento da rede à escala comunitária (plano de desenvolvimento da rede à escala comunitária), incluindo uma perspectiva de adequação da produção à escala europeia;
 
@@ -58,7 +66,7 @@ l) Eficiência energética no respeitante às redes de electricidade.
 
 Mais concretamente, o plano de desenvolvimento da rede à escala comunitária deve:
 
-a) Basear-se nos planos de investimento nacionais, tendo em conta os planos de investimento regionais referidos no n.º 1 do artigo 12.º e, se for caso disso, os aspectos comunitários do planeamento das redes, designadamente as orientações para as redes transeuropeias de energia nos termos da Decisão n.º 1364/2006/CE do Parlamento Europeu e do Conselho [([^9])](http://publications.europa.eu/resource/cellar/924a1d7c-1961-4421-be9e-3c740524436e.0019.02/DOC_1#ntr9-L_2009211PT.01001501-E0009);
+a) Basear-se nos planos de investimento nacionais, tendo em conta os planos de investimento regionais referidos no artigo 12.º, n.º 1, e, se for caso disso, os aspetos relativos à União do planeamento das redes que figuram no Regulamento (UE) n.º 347/2013 do Parlamento Europeu e do Conselho, de 17 de abril de 2013, relativo relativo às orientações para as infraestruturas energéticas transeuropeias ([^9^](http://publications.europa.eu/resource/cellar/e6632f7e-12a9-4cce-9f6a-ce650cbb51a7.0019.03/DOC_1#E0009)); ser submetido a uma análise custo-benefício de acordo com a metodologia estabelecida tal como previsto no artigo 11.º do referido regulamento;
 
 b) No tocante às interligações transfronteiriças, basear-se também nas necessidades razoáveis dos utilizadores da rede e incluir compromissos de longo prazo dos investidores referidos nos artigos 8.º, 13.º e 22.º da Directiva 2009/72/CE; e
 

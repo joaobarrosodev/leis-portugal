@@ -1,6 +1,6 @@
 ###### Artigo 2.º — Definições
 
-1. Para efeitos do presente regulamento, são aplicáveis as definições constantes do artigo 2.º da Directiva 2009/72/CE do Parlamento Europeu e do Conselho, de 13 de Julho de 2009, que estabelece regras comuns para o mercado interno da electricidade [([^8])](http://publications.europa.eu/resource/cellar/924a1d7c-1961-4421-be9e-3c740524436e.0019.02/DOC_1#ntr8-L_2009211PT.01001501-E0008), excepto no que diz respeito à definição de «interligação», a qual se entende do seguinte modo:
+1. Para efeitos do presente regulamento, são aplicáveis as definições constantes do artigo 2.º da Directiva 2009/72/CE do Parlamento Europeu e do Conselho, de 13 de Julho de 2009, que estabelece regras comuns para o mercado interno da electricidade ([^8^](http://publications.europa.eu/resource/cellar/e6632f7e-12a9-4cce-9f6a-ce650cbb51a7.0019.03/DOC_1#E0008)), excepto no que diz respeito à definição de «interligação», a qual se entende do seguinte modo:
 
 — «Interligação», uma linha de transporte que atravessa ou transpõe uma fronteira entre Estados-Membros e que liga as redes de transporte nacionais desses Estados-Membros.
 

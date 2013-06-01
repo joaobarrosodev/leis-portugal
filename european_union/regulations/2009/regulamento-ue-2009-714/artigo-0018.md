@@ -34,6 +34,10 @@ Para esse efeito, a Comissão consulta a Agência e a REORT para a Electricidade
 
 4. As orientações para a gestão e a atribuição da capacidade de transporte disponível das interligações entre redes nacionais constam do anexo I.
 
+4-A. A Comissão pode adotar orientações sobre a aplicação da coordenação operacional entre os operadores de redes de transporte a nível da União. Estas orientações devem ser coerentes com os códigos de rede referidos no artigo 6.º do presente regulamento e basear-se neles e nas especificações adotadas, bem como no parecer da Agência referido no artigo 8.º, n.º 3, alínea a), do presente regulamento. Na adoção destas orientações, a Comissão tem em conta os diferentes requisitos operacionais regionais e nacionais.
+
+Essas orientações devem ser adotadas pelo procedimento de exame referido no artigo 23.º, n.º 3.
+
 5. A Comissão pode aprovar orientações sobre as questões enunciadas nos n.^os^ 1, 2 e 3. Pode alterar as orientações a que se refere o n.º 4, em conformidade com os princípios estabelecidos nos artigos 15.º e 16.º, nomeadamente para incluir orientações circunstanciadas sobre todos os métodos de atribuição de capacidade aplicados na prática e assegurar que os mecanismos de gestão de congestionamentos evoluam de forma compatível com os objectivos do mercado interno. Se for caso disso, essas alterações devem incluir o estabelecimento de regras comuns sobre normas mínimas de segurança e de funcionamento para a utilização e a exploração da rede, previstas no n.º 2 do artigo 15.º. Essas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, completando-o, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2 do artigo 23.º
 
 Quando aprovar ou alterar orientações, a Comissão deve:
