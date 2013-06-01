@@ -2,6 +2,6 @@
 
 O presente regulamento entra em vigor no vigésimo dia seguinte ao da sua publicação no *Jornal Oficial da União Europeia*.
 
-Той се прилага от 3 март 2011 г.
+É aplicável a partir de 3 de Março de 2011.
 
 O presente regulamento é obrigatório em todos os seus elementos e directamente aplicável em todos os Estados-Membros.

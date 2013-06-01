@@ -22,7 +22,7 @@
 
 [Artigo 10.º — Consultas](artigo-0010.md)
 
-[Artigo 11.º — Despesas](artigo-0011.md)
+[Artigo 11.º — Custos](artigo-0011.md)
 
 [Artigo 12.º — Cooperação regional dos operadores das redes de transporte](artigo-0012.md)
 
@@ -108,20 +108,20 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/f0d1b8d7-30de-4cba-ac80-d45a2239dede.0018.03/DOC_1#src.E0001)) JO C 211 de 19.8.2008, p. 23.
+> ([^1^](http://publications.europa.eu/resource/cellar/1a1ebe10-542c-4bca-b03f-257b1920e332.0018.03/DOC_1#src.E0001)) JO C 211 de 19.8.2008, p. 23.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/f0d1b8d7-30de-4cba-ac80-d45a2239dede.0018.03/DOC_1#src.E0002)) JO C 172 de 5.7.2008, p. 55.
+> ([^2^](http://publications.europa.eu/resource/cellar/1a1ebe10-542c-4bca-b03f-257b1920e332.0018.03/DOC_1#src.E0002)) JO C 172 de 5.7.2008, p. 55.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/f0d1b8d7-30de-4cba-ac80-d45a2239dede.0018.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 9 de Julho de 2008 (ainda não publicada no Jornal Oficial), posição comum do Conselho de 9 de Janeiro de 2009 (JO C 75 E de 31.3.2009, p 38) e posição do Parlamento Europeu de 22 de Abril de 2009 (ainda não publicada no Jornal Oficial). Decisão do Conselho de 25 de Junho de 2009.
+> ([^3^](http://publications.europa.eu/resource/cellar/1a1ebe10-542c-4bca-b03f-257b1920e332.0018.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 9 de Julho de 2008 (ainda não publicada no Jornal Oficial), posição comum do Conselho de 9 de Janeiro de 2009 (JO C 75 E de 31.3.2009, p 38) e posição do Parlamento Europeu de 22 de Abril de 2009 (ainda não publicada no Jornal Oficial). Decisão do Conselho de 25 de Junho de 2009.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/f0d1b8d7-30de-4cba-ac80-d45a2239dede.0018.03/DOC_1#src.E0004)) JO L 176 de 15.7.2003, p. 57.
+> ([^4^](http://publications.europa.eu/resource/cellar/1a1ebe10-542c-4bca-b03f-257b1920e332.0018.03/DOC_1#src.E0004)) JO L 176 de 15.7.2003, p. 57.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/f0d1b8d7-30de-4cba-ac80-d45a2239dede.0018.03/DOC_1#src.E0005)) JO L 289 de 3.11.2005, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/1a1ebe10-542c-4bca-b03f-257b1920e332.0018.03/DOC_1#src.E0005)) JO L 289 de 3.11.2005, p. 1.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/f0d1b8d7-30de-4cba-ac80-d45a2239dede.0018.03/DOC_1#src.E0006)) Ver página 94 do presente Jornal Oficial.
+> ([^6^](http://publications.europa.eu/resource/cellar/1a1ebe10-542c-4bca-b03f-257b1920e332.0018.03/DOC_1#src.E0006)) Ver página 94 do presente Jornal Oficial.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/f0d1b8d7-30de-4cba-ac80-d45a2239dede.0018.03/DOC_1#src.E0007)) Ver página 1 do presente Jornal Oficial.
+> ([^7^](http://publications.europa.eu/resource/cellar/1a1ebe10-542c-4bca-b03f-257b1920e332.0018.03/DOC_1#src.E0007)) Ver página 1 do presente Jornal Oficial.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/f0d1b8d7-30de-4cba-ac80-d45a2239dede.0018.03/DOC_1#src.E0008)) JO L 184 de 17.7.1999, p. 23.
+> ([^8^](http://publications.europa.eu/resource/cellar/1a1ebe10-542c-4bca-b03f-257b1920e332.0018.03/DOC_1#src.E0008)) JO L 184 de 17.7.1999, p. 23.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/f0d1b8d7-30de-4cba-ac80-d45a2239dede.0018.03/DOC_1#src.E0009)) JO L 262 de 22.9.2006, p. 1.
+> ([^9^](http://publications.europa.eu/resource/cellar/1a1ebe10-542c-4bca-b03f-257b1920e332.0018.03/DOC_1#src.E0009)) JO L 115 de 25.4.2013, p. 39.
