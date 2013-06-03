@@ -11,9 +11,15 @@
 | E 948 | Oxigénio | *quantum satis* |  |  |  |
 | E 949 | Hidrogénio | *quantum satis* |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 10 000 | (1) (4) (57) | Unicamente géneros alimentícios em forma pulverulenta seca (ou seja, géneros alimentícios secos durante o processo de produção e suas misturas), excluindo os géneros alimentícios enumerados no quadro 1 da parte A |  |
-| E 551-559 | Dióxido de silício – silicatos | 10 000 | (1) (57) | Unicamente géneros alimentícios em forma pulverulenta seca (ou seja, géneros alimentícios secos durante o processo de produção e suas misturas), excluindo os géneros alimentícios enumerados no quadro 1 da parte A |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| E 551-559 | Dióxido de silício – silicatos | 10 000 | (1) (57) | Unicamente géneros alimentícios em forma pulverulenta seca (ou seja, géneros alimentícios secos durante o processo de produção e suas misturas), excluindo os géneros alimentícios enumerados no quadro 1 da parte A Período de aplicação: até 31 de janeiro de 2014 |  |
+| E 551-553 | Dióxido de silício – silicatos | 10 000 | (1) (57) | Unicamente géneros alimentícios em forma pulverulenta seca (ou seja, géneros alimentícios secos durante o processo de produção e suas misturas), excluindo os géneros alimentícios enumerados no quadro 1 da parte A Período de aplicação: a partir de 1 de fevereiro de 2014 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 459 | Beta-ciclodextrina | *quantum satis* |  | Unicamente géneros alimentícios em comprimidos e drageias, excluindo os géneros alimentícios enumerados no quadro 1 da parte A |  |
-| E 551-559 | Dióxido de silício – silicatos | *quantum satis* | (1) | Unicamente géneros alimentícios em comprimidos e drageias, excluindo os géneros alimentícios enumerados no quadro 1 da parte A |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| E 551-559 | Dióxido de silício – silicatos | *quantum satis* | (1) | Unicamente géneros alimentícios em comprimidos e drageias, excluindo os géneros alimentícios enumerados no quadro 1 da parte A Período de aplicação: até 31 de janeiro de 2014 |  |
+| E 551-553 | Dióxido de silício – silicatos | *quantum satis* | (1) | Unicamente géneros alimentícios em comprimidos e drageias, excluindo os géneros alimentícios enumerados no quadro 1 da parte A Período de aplicação: a partir de 1 de fevereiro de 2014 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
 | (57): É aplicável o teor máximo a menos que se especifique um teor máximo diferente nas categorias 01 a 18 do presente quadro relativamente a determinados géneros alimentícios ou a determinadas categorias de géneros alimentícios |  |  |  |  |  |
@@ -31,8 +37,12 @@
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | **01.4** | **Produtos lácteos fermentados aromatizados, incluindo os produtos tratados termicamente** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
-| Grupo II | Corantes segundo o princípio *quantum satis* |  |  |  |  |
-| Grupo III | Corantes com um teor máximo em combinação | 150 |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  | Período de aplicação: até 31 de julho de 2014 |  |
+| Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* | (74) | Período de aplicação: a partir de 1 de agosto de 2014 |  |
+| Grupo III | Corantes com um teor máximo em combinação | 150 |  | Período de aplicação: até 31 de julho de 2014 |  |
+| Grupo III | Corantes com um teor máximo em combinação | 150 | (74) | Período de aplicação: a partir de 1 de agosto de 2014 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | Grupo IV | Polióis | *quantum satis* |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | E 104 | Amarelo de quinoleína | 10 | (61) |  |  |
@@ -151,7 +161,9 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **01.7** | **Queijo e produtos à base de queijo** |  |  |  |  |
 | **01.7.1** | **Queijos não curados, excepto produtos abrangidos pela categoria 16** |  |  |  |  |
-| Grupo I | Aditivos |  |  | Excepto Mozzarella e queijos não curados, não aromatizados, fermentados com fermentos vivos |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32013R0438) |  |  |  |  |  |
+| Grupo I | Aditivos |  |  | Exceto Mozzarella |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  | Unicamente queijos não curados aromatizados |  |
 | Grupo III | Corantes com um teor máximo em combinação | 150 |  | Unicamente queijos não curados aromatizados |  |
 | E 200-203 | Ácido sórbico – sorbatos | 1 000 | (1) (2) |  |  |
@@ -189,7 +201,10 @@
 | E 500(ii) | Hidrogenocarbonato de sódio | *quantum satis* |  | Unicamente queijo de leite coalhado |  |
 | E 504 | Carbonatos de magnésio | *quantum satis* |  |  |  |
 | E 509 | Cloreto de cálcio | *quantum satis* |  |  |  |
-| E 551-559 | Dióxido de silício – silicatos | 10 000 | (1) | Unicamente queijo de pasta dura e semidura em fatias ou ralado |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| E 551-559 | Dióxido de silício – silicatos | 10 000 | (1) | Unicamente queijo de pasta dura e semidura em fatias ou ralado Período de aplicação: até 31 de janeiro de 2014 |  |
+| E 551-553 | Dióxido de silício – silicatos | 10 000 | (1) | Unicamente queijo de pasta dura e semidura em fatias ou ralado Período de aplicação: a partir de 1 de fevereiro de 2014 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 575 | Glucono-delta-lactona | *quantum satis* |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
@@ -198,12 +213,17 @@
 | (30): No leite para queijo ou teor equivalente no caso de ser adicionado após a remoção do soro lácteo e a adição de água |  |  |  |  |  |
 | **01.7.3** | **Casca de queijo comestível** |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
-| Grupo III | Corantes com um teor máximo em combinação | *quantum satis* |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| Grupo III | Corantes com um teor máximo em combinação | *quantum satis* |  | Período de aplicação: até 31 de julho de 2014 |  |
+| Grupo III | Corantes com um teor máximo em combinação | *quantum satis* | (67) | Período de aplicação: a partir de 1 de agosto de 2014 |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | E 104 | Amarelo de quinoleína | 10 | (62) |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160d | Licopeno | 30 |  |  |  |
-| E 180 | Litol-rubina BK | *quantum satis* |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| E 180 | Litol-rubina BK | *quantum satis* |  | Período de aplicação: até 31 de julho de 2014 |  |
+| E 180 | Litol-rubina BK | *quantum satis* | (67) | Período de aplicação: a partir de 1 de agosto de 2014 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160b | Anato, bixina, norbixina | 20 |  |  |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | (62): A quantidade total de E 104 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
@@ -228,8 +248,10 @@
 | E 100 | Curcumina | 100 | (33) | Unicamente queijos fundidos aromatizados |  |
 | E 102 | Tartarazina | 100 | (33) | Unicamente queijos fundidos aromatizados |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32012R0232) ————— |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| E 120 | Cochonilha, ácido carmínico, carminas | 100 | (33) | Unicamente queijos fundidos aromatizados Período de aplicação: até 31 de julho de 2014 |  |
+| E 120 | Cochonilha, ácido carmínico, carminas | 100 | (33) (66) | Unicamente queijos fundidos aromatizados Período de aplicação: a partir de 1 de agosto de 2014 |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 120 | Cochonilha, ácido carmínico, carminas | 100 | (33) | Unicamente queijos fundidos aromatizados |  |
 | E 122 | Azorubina, carmosina | 100 | (33) | Unicamente queijos fundidos aromatizados |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32012R0232) ————— |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
@@ -243,7 +265,10 @@
 | E 234 | Nisina | 12,5 | (29) |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 20 000 | (1) (4) |  |  |
 | E 427 | Goma de cássia | 2 500 |  |  |  |
-| E 551- 559 | Dióxido de silício – silicatos | 10 000 | (1) |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| E 551-559 | Dióxido de silício – silicatos | 10 000 | (1) | Período de aplicação: até 31 de janeiro de 2014 |  |
+| E 551-553 | Dióxido de silício – silicatos | 10 000 | (1) | Período de aplicação: a partir de 1 de fevereiro de 2014 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
@@ -274,7 +299,10 @@
 | E 460 | Celulose em pó | *quantum satis* |  | Unicamente produtos curados e não curados em fatias ou ralados |  |
 | E 504 | Carbonatos de magnésio | *quantum satis* |  | Unicamente produtos curados |  |
 | E 509 | Cloreto de cálcio | *quantum satis* |  | Unicamente produtos curados |  |
-| E 551-559 | Dióxido de silício – silicatos | 10 000 | (1) | Unicamente produtos de pasta dura e semidura em fatias ou ralados |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| E 551-559 | Dióxido de silício, silicato de cálcio, silicato de magnésio, talco | 10 000 | (1) | Unicamente produtos de pasta dura e semidura em fatias ou ralados Período de aplicação: até 31 de janeiro de 2014 |  |
+| E 551-553 | Dióxido de silício – silicatos | 10 000 | (1) | Unicamente produtos de pasta dura e semidura em fatias ou ralados Período de aplicação: a partir de 1 de fevereiro de 2014 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 575 | Glucono-delta-lactona | *quantum satis* |  | Unicamente produtos curados |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
@@ -301,7 +329,10 @@
 | E 477 | Ésteres de propilenoglicol de ácidos gordos | 5 000 |  | Unicamente sucedâneos do leite e das natas |  |
 | E 481-482 | Estearoíl-2-lactilatos | 3 000 | (1) | Unicamente branqueadores para bebidas |  |
 | E 491-495 | Ésteres de sorbitano | 5 000 | (1) | Unicamente sucedâneos do leite e das natas; branqueadores para bebidas |  |
-| E 551-559 | Dióxido de silício – silicatos | 10 000 | (1) | Unicamente sucedâneos de queijo fundido e sucedâneos de queijo ralados ou em fatias; branqueadores para bebidas |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| E 551-559 | Dióxido de silício – silicatos | 10 000 | (1) | Unicamente sucedâneos de queijo fundido e sucedâneos de queijo ralados ou em fatias; branqueadores para bebidas Período de aplicação: até 31 de janeiro de 2014 |  |
+| E 551-553 | Dióxido de silício – silicatos | 10 000 | (1) | Unicamente sucedâneos de queijo fundido e sucedâneos de queijo ralados ou em fatias; branqueadores para bebidas Período de aplicação: a partir de 1 de fevereiro de 2014 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
@@ -361,7 +392,10 @@
 | E 479b | Óleo de soja oxidado termicamente em interacção com mono e diglicéridos de ácidos gordos | 5 000 |  | Unicamente emulsões gordas para fritura |  |
 | E 481-482 | Estearoíl-2-lactilatos | 10 000 | (1) |  |  |
 | E 491-495 | Ésteres de sorbitano | 10 000 | (1) |  |  |
-| E 551-559 | Dióxido de silício – silicatos | 30 000 | (1) | Unicamente produtos para untar formas |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| E 551-559 | Dióxido de silício – silicatos | 30 000 | (1) | Unicamente produtos para untar formas Período de aplicação: até 31 de janeiro de 2014 |  |
+| E 551-553 | Dióxido de silício – silicatos | 30 000 | (1) | Unicamente produtos para untar formas Período de aplicação: a partir de 1 de fevereiro de 2014 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 900 | Dimetilpolissiloxano | 10 |  | Unicamente óleos e gorduras para frituras |  |
 | E 959 | Neo-hesperidina DC | 5 |  | Unicamente como intensificador de sabor e unicamente nos grupos de matérias gordas B e C do apêndice do anexo XV do Regulamento (CE) n.º 1234/2007 |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
@@ -371,7 +405,10 @@
 | Grupo I | Aditivos |  |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 30 000 | (1) (4) | Unicamente emulsões aquosas em *spray* para revestimento de formas de padaria |  |
 | E 392 | Extractos de rosmaninho | 50 | (41) (46) | Unicamente gorduras e óleos utilizados no fabrico, por profissionais, de géneros alimentícios submetidos a tratamento térmico |  |
-| E 551-559 | Dióxido de silício – silicatos | 30 000 | (1) | Unicamente produtos para untar formas |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| E 551-559 | Dióxido de silício – silicatos | 30 000 | (1) | Unicamente produtos para untar formas Período de aplicação: até 31 de janeiro de 2014 |  |
+| E 551-553 | Dióxido de silício – silicatos | 30 000 | (1) | Unicamente produtos para untar formas Período de aplicação: a partir de 1 de fevereiro de 2014 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 943a | Butano | *quantum satis* |  | Unicamente óleos vegetais para pulverização em utilizações culinárias (exclusivamente para uso profissional) e emulsões aquosas em *spray* |  |
 | E 943b | Isobutano | *quantum satis* |  | Unicamente óleos vegetais para pulverização em utilizações culinárias (exclusivamente para uso profissional) e emulsões aquosas em *spray* |  |
 | E 944 | Propano | *quantum satis* |  | Unicamente óleos vegetais para pulverização em utilizações culinárias (exclusivamente para uso profissional) e emulsões aquosas em *spray* |  |
@@ -381,7 +418,10 @@
 | (46): Expresso como a soma de carnosol e de ácido carnósico |  |  |  |  |  |
 | **03** | **Sorvetes** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
-| Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  | Período de aplicação: até 31 de julho de 2014 |  |
+| Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* | (75) | Período de aplicação: a partir de 1 de agosto de 2014 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | Grupo III | Corantes com um teor máximo em combinação | 150 | (25) |  |  |
 | Grupo IV | Polióis | *quantum satis* |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 160b | Anato, bixina, norbixina | 20 |  |  |  |
@@ -450,6 +490,7 @@
 | E 220-228 | Dióxido de enxofre – sulfitos | 300 | (3) | Unicamente polpa de cebola, de alho e de chalota |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 800 | (3) | Unicamente polpa de rábano |  |
 | E 296 | Ácido málico | *quantum satis* |  | Unicamente batata não transformada e descascada pré-embalada |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32013R0438) |  |  |  |  |  |
 | E 300 | Ácido ascórbico | *quantum satis* |  | Unicamente frutas e produtos hortícolas não transformados, refrigerados, pré-embalados e prontos a consumir e batata não transformada e descascada pré-embalada |  |
 | E 301 | Ascorbato de sódio | *quantum satis* |  | Unicamente frutas e produtos hortícolas não transformados, refrigerados, pré-embalados e prontos a consumir e batata não transformada e descascada pré-embalada |  |
 | E 302 | Ascorbato de cálcio | *quantum satis* |  | Unicamente frutas e produtos hortícolas não transformados, refrigerados, pré-embalados e prontos a consumir e batata não transformada e descascada pré-embalada |  |
@@ -457,6 +498,7 @@
 | E 331 | Citratos de sódio | *quantum satis* |  | Unicamente frutas e produtos hortícolas não transformados, refrigerados, pré-embalados e prontos a consumir e batata não transformada e descascada pré-embalada |  |
 | E 332 | Citratos de potássio | *quantum satis* |  | Unicamente frutas e produtos hortícolas não transformados, refrigerados, pré-embalados e prontos a consumir e batata não transformada e descascada pré-embalada |  |
 | E 333 | Citratos de cálcio | *quantum satis* |  | Unicamente frutas e produtos hortícolas não transformados, refrigerados, pré-embalados e prontos a consumir e batata não transformada e descascada pré-embalada |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (3): Os teores máximos encontram-se expressos em SO2 e referem-se às quantidades totais, de todas as origens; um teor de SO2 não superior a 10 mg/kg ou 10 mg/l é considerado inexistente |  |  |  |  |  |
 | **04.1.3** | **Frutas e produtos hortícolas congelados** |  |  |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 50 | (3) | Unicamente produtos hortícolas de cor branca, incluindo cogumelos e leguminosas brancas |  |
@@ -764,8 +806,9 @@
 | Grupo IV | Polióis | *quantum satis* |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 100 | Curcumina | *quantum satis* |  | Excepto creme de castanha |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32012R0232) ————— |  |  |  |  |  |
-| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 120 | Cochonilha, ácido carmínico, carminas | 100 | (31) | Excepto creme de castanha |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| E 120 | Cochonilha, ácido carmínico, carminas | 100 | (31) | Exceto creme de castanha Período de aplicação: até 31 de julho de 2014 |  |
+| E 120 | Cochonilha, ácido carmínico, carminas | 100 | (31) (66) | Exceto creme de castanha Período de aplicação: a partir de 1 de agosto de 2014 |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32012R0232) ————— |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 140 | Clorofilas e clorofilinas | *quantum satis* |  | Excepto creme de castanha |  |
@@ -976,9 +1019,14 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **05.2** | **Outros produtos de confeitaria, incluindo mini-rebuçados para refrescar o hálito** |  |  |  |  |
 | Grupo I | Aditivos |  |  | As substâncias E 400, E 401, E 402, E 403, E 404, E 406, E 407, E 407a, E 410, E 412, E 413, E 414, E 415, E 417, E 418, E 425 e E 440 não podem ser utilizadas em mini-embalagens de gelatina definidas, para efeitos do presente regulamento, como produtos de confeitaria à base de gelificantes de consistência firme, embalados em mini-embalagens ou mini-cápsulas semi-rígidas, que se destinam a ser ingeridos de uma só vez exercendo pressão sobre a referida embalagem para projectar a gelatina directamente na boca; E 410, E 412, E 415 e E 417 não podem ser utilizados para produzir géneros alimentícios desidratados destinados a ser reidratados após a sua ingestão. E 425 não pode ser utilizado em produtos de confeitaria à base de gelificantes. |  |
-| Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
-| Grupo III | Corantes com um teor máximo em combinação | 300 | (25) | Excepto frutas e produtos hortícolas confitados |  |
-| Grupo III | Corantes com um teor máximo em combinação | 200 |  | Unicamente frutas e produtos hortícolas confitados |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  | Período de aplicação: até 31 de julho de 2014 |  |
+| Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* | (72) | Período de aplicação: a partir de 1 de agosto de 2014 |  |
+| Grupo III | Corantes com um teor máximo em combinação | 300 | (25) | Exceto frutas e produtos hortícolas confitados Período de aplicação: até 31 de julho de 2014 |  |
+| Grupo III | Corantes com um teor máximo em combinação | 300 | (25) (72) | Exceto frutas e produtos hortícolas confitados Período de aplicação: a partir de 1 de agosto de 2014 |  |
+| Grupo III | Corantes com um teor máximo em combinação | 200 |  | Unicamente frutas e produtos hortícolas confitados Período de aplicação: até 31 de julho de 2014 |  |
+| Grupo III | Corantes com um teor máximo em combinação | 200 | (72) | Unicamente frutas e produtos hortícolas confitados Período de aplicação: a partir de 1 de agosto de 2014 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | Grupo IV | Polióis | *quantum satis* |  | Unicamente produtos sem adição de açúcar |  |
 | Grupo IV | Polióis | *quantum satis* |  | Unicamente produtos de confeitaria à base de amido, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | Grupo IV | Polióis | *quantum satis* |  | Unicamente pastas de barrar à base de cacau, fruta seca, leite ou matérias gordas, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
@@ -986,17 +1034,19 @@
 | Grupo IV | Polióis | *quantum satis* |  | Unicamente fruta cristalizada com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | E 104 | Amarelo de quinoleína | 30 | (61) | Exceto frutas e produtos hortícolas cristalizados; produtos de confeitaria tradicionais revestidos de açúcar, à base de frutos de casca rija ou de cacau, em forma de amêndoa ou de hóstia, normalmente com mais de 2 cm e geralmente consumidos em ocasiões comemorativas como, por exemplo, casamentos, comunhões, etc. |  |
-| E 110 | Amarelo-sol FCF/amarelo alaranjado S | 35 | (61) | Exceto frutas e produtos hortícolas cristalizados; produtos de confeitaria tradicionais revestidos de açúcar, à base de frutos de casca rija ou de cacau, em forma de amêndoa ou de hóstia, normalmente com mais de 2 cm e geralmente consumidos em ocasiões comemorativas como, por exemplo, casamentos, comunhões, etc. |  |
-| E 124 | Ponceau 4R, vermelho cochonilha A | 20 | (61) | Exceto frutas e produtos hortícolas cristalizados; produtos de confeitaria tradicionais revestidos de açúcar, à base de frutos de casca rija ou de cacau, em forma de amêndoa ou de hóstia, normalmente com mais de 2 cm e geralmente consumidos em ocasiões comemorativas como, por exemplo, casamentos, comunhões, etc. |  |
 | E 104 | Amarelo de quinoleína | 30 | (61) | Unicamente frutas e produtos hortícolas cristalizados |  |
-| E 110 | Amarelo-sol FCF/amarelo alaranjado S | 10 | (61) | Unicamente frutas e produtos hortícolas cristalizados |  |
-| E 124 | Ponceau 4R, vermelho cochonilha A | 10 | (61) | Unicamente frutas e produtos hortícolas cristalizados |  |
 | E 104 | Amarelo de quinoleína | 300 | (61) | Unicamente produtos de confeitaria tradicionais revestidos de açúcar, à base de frutos de casca rija ou de cacau, em forma de amêndoa ou de hóstia, normalmente com mais de 2 cm e geralmente consumidos em ocasiões comemorativas como, por exemplo, casamentos, comunhões, etc. |  |
+| E 110 | Amarelo-sol FCF/amarelo alaranjado S | 35 | (61) | Exceto frutas e produtos hortícolas cristalizados; produtos de confeitaria tradicionais revestidos de açúcar, à base de frutos de casca rija ou de cacau, em forma de amêndoa ou de hóstia, normalmente com mais de 2 cm e geralmente consumidos em ocasiões comemorativas como, por exemplo, casamentos, comunhões, etc. |  |
+| E 110 | Amarelo-sol FCF/amarelo alaranjado S | 10 | (61) | Unicamente frutas e produtos hortícolas cristalizados |  |
 | E 110 | Amarelo-sol FCF/amarelo alaranjado S | 50 | (61) | Unicamente produtos de confeitaria tradicionais revestidos de açúcar, à base de frutos de casca rija ou de cacau, em forma de amêndoa ou de hóstia, normalmente com mais de 2 cm e geralmente consumidos em ocasiões comemorativas como, por exemplo, casamentos, comunhões, etc. |  |
+| E 124 | Ponceau 4R, vermelho cochonilha A | 20 | (61) | Exceto frutas e produtos hortícolas cristalizados; produtos de confeitaria tradicionais revestidos de açúcar, à base de frutos de casca rija ou de cacau, em forma de amêndoa ou de hóstia, normalmente com mais de 2 cm e geralmente consumidos em ocasiões comemorativas como, por exemplo, casamentos, comunhões, etc. |  |
+| E 124 | Ponceau 4R, vermelho cochonilha A | 10 | (61) | Unicamente frutas e produtos hortícolas cristalizados |  |
 | E 124 | Ponceau 4R, vermelho cochonilha A | 50 | (61) | Unicamente produtos de confeitaria tradicionais revestidos de açúcar, à base de frutos de casca rija ou de cacau, em forma de amêndoa ou de hóstia, normalmente com mais de 2 cm e geralmente consumidos em ocasiões comemorativas como, por exemplo, casamentos, comunhões, etc. |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160d | Licopeno | 30 |  |  |  |
-| E 173 | Alumínio | *quantum satis* |  | Unicamente no revestimento externo de produtos de confeitaria à base de açúcar para a decoração de bolos e de produtos de pastelaria |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| E 173 | Alumínio | *quantum satis* |  | Unicamente no revestimento externo de produtos de confeitaria à base de açúcar para a decoração de bolos e de produtos de pastelaria Período de aplicação: até 1 de fevereiro de 2014 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 174 | Prata | *quantum satis* |  | Unicamente no revestimento externo de produtos de confeitaria |  |
 | E 175 | Ouro | *quantum satis* |  | Unicamente no revestimento externo de produtos de confeitaria |  |
 | E 200-219 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos; *p*-hidroxibenzoatos | 1 500 | (1) (2) (5) | Excepto fruta e produtos hortícolas confitados, cristalizados ou glaceados |  |
@@ -1021,8 +1071,12 @@
 | E 481-482 | Estearoíl-2-lactilatos | 5 000 | (1) | Unicamente produtos de confeitaria à base de açúcar |  |
 | E 491-495 | Ésteres de sorbitano | 5 000 | (1) | Unicamente produtos de confeitaria à base de açúcar |  |
 | E 492 | Triestearato de sorbitano | 10 000 |  | Unicamente produtos de confeitaria à base de cacau |  |
-| E 520-523 | Sulfatos de alumínio | 200 | (1) (38) | Unicamente fruta e produtos hortícolas confitados, cristalizados ou glaceados |  |
-| E 551-559 | Dióxido de silício – silicatos | *quantum satis* | (1) | Unicamente tratamento da superfície |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| E 520-523 | Sulfatos de alumínio | 200 | (1) (38) | Unicamente fruta e produtos hortícolas confitados, cristalizados ou glaceados Período de aplicação: até 31 de janeiro de 2014 |  |
+| E 520-523 | Sulfatos de alumínio | 200 | (1) (38) | Unicamente cerejas confitadas Período de aplicação: a partir de 1 de fevereiro de 2014 |  |
+| E 551-559 | Dióxido de silício – silicatos | *quantum satis* | (1) | Unicamente tratamento da superfície Período de aplicação: até 31 de janeiro de 2014 |  |
+| E 551-553 | Dióxido de silício – silicatos | *quantum satis* | (1) | Unicamente tratamento da superfície Período de aplicação: a partir de 1 de fevereiro de 2014 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 900 | Dimetilpolissiloxano | 10 |  |  |  |
 | E 901 | Cera de abelhas (branca e amarela) | *quantum satis* |  | Unicamente como agente de revestimento |  |
 | E 902 | Cera de candelilha | *quantum satis* |  | Unicamente como agente de revestimento |  |
@@ -1123,8 +1177,12 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **05.3** | **Gomas de mascar** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
-| Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
-| Grupo III | Corantes com um teor máximo em combinação | 300 | (25) |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  | Período de aplicação: até 31 de julho de 2014 |  |
+| Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* | (73) | Período de aplicação: a partir de 1 de agosto de 2014 |  |
+| Grupo III | Corantes com um teor máximo em combinação | 300 | (25) | Período de aplicação: até 31 de julho de 2014 |  |
+| Grupo III | Corantes com um teor máximo em combinação | 300 | (25) (73) | Período de aplicação: a partir de 1 de agosto de 2014 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | Grupo IV | Polióis | *quantum satis* |  | Unicamente produtos sem adição de açúcar |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | E 104 | Amarelo de quinoleína | 30 | (61) |  |  |
@@ -1200,9 +1258,14 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **05.4** | **Produtos para decoração, revestimento e recheio, excepto os recheios à base de fruta abrangidos pela categoria 4.2.4** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
-| Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
-| Grupo III | Corantes com um teor máximo em combinação | 500 |  | Unicamente produtos para decoração, revestimento e molhos, excluindo os recheios |  |
-| Grupo III | Corantes com um teor máximo em combinação | 300 | (25) | Unicamente recheios |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  | Período de aplicação: até 31 de julho de 2014 |  |
+| Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* | (73) | Período de aplicação: a partir de 1 de agosto de 2014 |  |
+| Grupo III | Corantes com um teor máximo em combinação | 500 |  | Unicamente produtos para decoração, revestimento e molhos, excluindo os recheios Período de aplicação: até 31 de julho de 2014 |  |
+| Grupo III | Corantes com um teor máximo em combinação | 500 | (73) | Unicamente produtos para decoração, revestimento e molhos, excluindo os recheios Período de aplicação: a partir de 1 de agosto de 2014 |  |
+| Grupo III | Corantes com um teor máximo em combinação | 300 | (25) | Unicamente recheios Período de aplicação: até 31 de julho de 2014 |  |
+| Grupo III | Corantes com um teor máximo em combinação | 300 | (25) (73) | Unicamente recheios Período de aplicação: a partir de 1 de agosto de 2014 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | Grupo IV | Polióis | *quantum satis* |  | Unicamente produtos para decoração, revestimento e recheio, sem adição de açúcar |  |
 | Grupo IV | Polióis | *quantum satis* |  | Unicamente molhos |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
@@ -1245,7 +1308,10 @@
 | E 481-482 | Estearoíl-2-lactilatos | 5 000 | (1) |  |  |
 | E 491-495 | Ésteres de sorbitano | 5 000 | (1) |  |  |
 | E 492 | Triestearato de sorbitano | 10 000 |  | Unicamente produtos de confeitaria à base de cacau |  |
-| E 551-559 | Dióxido de silício – silicatos | *quantum satis* |  | Unicamente tratamento da superfície |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| E 551-559 | Dióxido de silício – silicatos | *quantum satis* |  | Unicamente tratamento da superfície Período de aplicação: até 31 de janeiro de 2014 |  |
+| E 551-553 | Dióxido de silício – silicatos | *quantum satis* |  | Unicamente tratamento da superfície Período de aplicação: a partir de 1 de fevereiro de 2014 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 900 | Dimetilpolissiloxano | 10 |  |  |  |
 | E 901 | Cera de abelhas (branca e amarela) | *quantum satis* |  | Unicamente como agente de revestimento |  |
 | E 902 | Cera de candelilha | *quantum satis* |  | Unicamente como agente de revestimento |  |
@@ -1500,7 +1566,10 @@
 | **07.2** | **[**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Produtos de padaria e pastelaria fina**◄**** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
-| Grupo III | Corantes com um teor máximo em combinação | 200 | (25) |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| Grupo III | Corantes com um teor máximo em combinação | 200 | (25) | Período de aplicação: até 31 de julho de 2014 |  |
+| Grupo III | Corantes com um teor máximo em combinação | 200 | (25) (76) | Período de aplicação: a partir de 1 de agosto de 2014 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | Grupo IV | Polióis | *quantum satis* |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 160b | Anato, bixina, norbixina | 10 |  |  |  |
 | E 160d | Licopeno | 25 |  |  |  |
@@ -1519,7 +1588,10 @@
 | E 481-482 | Estearoíl-2-lactilatos | 5 000 | (1) |  |  |
 | E 483 | Tartarato de estearilo | 4 000 |  |  |  |
 | E 491-495 | Ésteres de sorbitano | 10 000 | (1) |  |  |
-| E 541 | Fosfato ácido de alumínio e sódio | 1 000 | '(38) | Unicamente os *scones* e bolos semelhantes de massa esponjosa |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| E 541 | Fosfato ácido de alumínio e sódio | 1 000 | (38) | Unicamente os *scones* e bolos semelhantes de massa esponjosa Período de aplicação: até 31 de janeiro de 2014 |  |
+| E 541 | Fosfato ácido de alumínio e sódio | 400 | (38) | Unicamente bolos de massa esponjosa confecionados a partir de porções coloridas contrastantes, unidas por doce ou geleia e com cobertura de pasta de açúcar aromatizada (o teor máximo aplica-se apenas à parte do bolo constituída pela massa esponjosa) Período de aplicação: a partir de 1 de fevereiro de 2014 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 901 | Cera de abelhas (branca e amarela) | *quantum satis* |  | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente como agente de revestimento em pequenos produtos de padaria e pastelaria fina revestidos de chocolate**◄** |  |
 | E 902 | Cera de candelilha | *quantum satis* |  | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente como agente de revestimento em pequenos produtos de padaria e pastelaria fina revestidos de chocolate**◄** |  |
 | E 903 | Cera de carnaúba | 200 |  | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente como agente de revestimento em pequenos produtos de padaria e pastelaria fina revestidos de chocolate**◄** |  |
@@ -1607,10 +1679,14 @@
 | E 101 | Riboflavinas | *quantum satis* |  | Unicamente *pasturmas* |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | E 110 | Amarelo-sol FCF/amarelo alaranjado S | 15 |  | Unicamente *sobrasada* |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| E 120 | Cochonilha, ácido carmínico, carminas | 100 |  | Unicamente enchidos Período de aplicação: até 31 de julho de 2014 |  |
+| E 120 | Cochonilha, ácido carmínico, carminas | 100 | (66) | Unicamente enchidos Período de aplicação: a partir de 1 de agosto de 2014 |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 120 | Cochonilha, ácido carmínico, carminas | 100 |  | Unicamente enchidos |  |
 | E 120 | Cochonilha, ácido carmínico, carminas | 200 |  | Unicamente *chorizo/salchichón* |  |
-| E 120 | Cochonilha, ácido carmínico, carminas | *quantum satis* |  | Unicamente *pasturmas* |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| E 120 | Cochonilha, ácido carmínico, carminas | *quantum satis* |  | Unicamente *pasturmas* Período de aplicação: até 31 de julho de 2014 |  |
+| E 120 | Cochonilha, ácido carmínico, carminas | *quantum satis* | (66) | Unicamente *pasturmas* Período de aplicação: a partir de 1 de agosto de 2014 |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | E 124 | Ponceau 4R, vermelho cochonilha A | 50 |  | Unicamente *chorizo/salchichón* |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32012R0232) ————— |  |  |  |  |  |
@@ -1649,7 +1725,10 @@
 | **08.2.2** | **Carne transformada tratada termicamente** |  |  |  |  |
 | Grupo I | Aditivos |  |  | Excepto *foie gras, foie gras entier, blocs de foie gras, libamáj, libamáj egészben, libamáj tömbben* |  |
 | E 100 | Curcumina | 20 |  | Unicamente enchidos, patês e terrinas de carne |  |
-| E 120 | Cochonilha, ácido carmínico, carminas | 100 |  | Unicamente enchidos, patês e terrinas de carne |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| E 120 | Cochonilha, ácido carmínico, carminas | 100 |  | Unicamente enchidos, patês e terrinas de carne Período de aplicação: até 31 de julho de 2014 |  |
+| E 120 | Cochonilha, ácido carmínico, carminas | 100 | (66) | Unicamente enchidos, patês e terrinas de carne Período de aplicação: a partir de 1 de agosto de 2014 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 129 | Vermelho allura AG | 25 |  | Unicamente *luncheon meat* |  |
 | E 150a-d | Caramelos | *quantum satis* |  | Unicamente enchidos, patês e terrinas de carne |  |
 | E 160a | Carotenos | 20 |  | Unicamente enchidos, patês e terrinas de carne |  |
@@ -1657,7 +1736,13 @@
 | E 162 | Vermelho de beterraba, betanina | *quantum satis* |  | Unicamente enchidos, patês e terrinas de carne |  |
 | E 200-203; 214-219 | Ácido sórbico – sorbatos; *p*-hidroxibenzoatos | 1 000 | (1) (2) | Unicamente patês |  |
 | E 200-203 | Ácido sórbico – sorbatos | 1 000 | (1) (2) | Unicamente *aspic* |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32013R0438) |  |  |  |  |  |
+| E 200-219 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos; *p*-hidroxibenzoatos | *quantum satis* | (1) (2) | Unicamente tratamento da superfície de produtos à base de carne secos |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 210-213 | Ácido benzóico – benzoatos | 500 | (1) (2) | Unicamente *aspic* |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32013R0438) |  |  |  |  |  |
+| E 235 | Natamicina | 1 | (8) | Unicamente tratamento da superfície de enchidos curados e secos |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 249-250 | Nitritos | 150 | (7) (59) | Excepto produtos à base de carne esterilizados (Fo > 3,00) |  |
 | E 249-250 | Nitritos | 100 | (7) (58) (59) | Unicamente produtos à base de carne esterilizados (Fo > 3,00) |  |
 | E 300 | Ácido ascórbico | *quantum satis* |  | Unicamente *foie gras, foie gras entier, blocs de foie gras, libamáj, libamáj egészben, libamáj tömbben* |  |
@@ -1678,6 +1763,9 @@
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
 | (7): Teor máximo que pode ser adicionado durante o fabrico |  |  |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32013R0438) |  |  |  |  |  |
+| (8): mg/dm^2^ de superfície (ausente a 5 mm de profundidade) |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (9): Os aditivos E 315 e E 316 são autorizados estremes ou em combinação; teor máximo expresso em ácido eritórbico |  |  |  |  |  |
 | (41): Expresso em relação à matéria gorda |  |  |  |  |  |
 | (46): Expresso como a soma de carnosol e de ácido carnósico |  |  |  |  |  |
@@ -1689,11 +1777,18 @@
 | **08.2.3** | **Invólucros, revestimentos e elementos decorativos para carne** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | quantum satis |  | Excepto o revestimento externo comestível de *pasturmas* |  |
-| Grupo III | Corantes com um teor máximo em combinação | 500 |  | Unicamente elementos decorativos e revestimentos; excepto o revestimento externo comestível de *pasturmas* |  |
-| Grupo III | Corantes com um teor máximo em combinação | *quantum satis* |  | Unicamente invólucros comestíveis |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| Grupo III | Corantes com um teor máximo em combinação | 500 |  | Unicamente elementos decorativos e revestimentos; exceto o revestimento externo comestível de *pasturmas* Período de aplicação: até 31 de julho de 2014 |  |
+| Grupo III | Corantes com um teor máximo em combinação | 500 | (78) | Unicamente elementos decorativos e revestimentos; exceto o revestimento externo comestível de *pasturmas* Período de aplicação: a partir de 1 de agosto de 2014 |  |
+| Grupo III | Corantes com um teor máximo em combinação | *quantum satis* |  | Unicamente invólucros comestíveis Período de aplicação: até 31 de julho de 2014 |  |
+| Grupo III | Corantes com um teor máximo em combinação | *quantum satis* | (78) | Unicamente invólucros comestíveis Período de aplicação: a partir de 1 de agosto de 2014 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 100 | Curcumina | *quantum satis* |  | Unicamente o revestimento externo comestível de *pasturmas* |  |
 | E 101 | Riboflavinas | *quantum satis* |  | Unicamente o revestimento externo comestível de *pasturmas* |  |
-| E 120 | Cochonilha, ácido carmínico, carminas | *quantum satis* |  | Unicamente o revestimento externo comestível de *pasturmas* |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| E 120 | Cochonilha, ácido carmínico, carminas | *quantum satis* |  | Unicamente o revestimento externo comestível de *pasturmas* Período de aplicação: até 31 de julho de 2014 |  |
+| E 120 | Cochonilha, ácido carmínico, carminas | *quantum satis* | (78) | Unicamente o revestimento externo comestível de *pasturmas* Período de aplicação: a partir de 1 de agosto de 2014 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160b | Anato, bixina, norbixina | 20 |  |  |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | E 104 | Amarelo de quinoleína | 50 | (61) | Unicamente elementos decorativos e revestimentos; exceto o revestimento externo comestível de *pasturmas* |  |
@@ -1805,7 +1900,9 @@
 | Grupo I | Aditivos |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  | Unicamente surimi e produtos semelhantes e sucedâneos de salmão |  |
 | Grupo III | Corantes com um teor máximo em combinação | 500 |  | Unicamente surimi e produtos semelhantes e sucedâneos de salmão |  |
-| E 100 | Curcumina | *quantum satis* |  | Unicamente pastas de peixe e de crustáceos |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32013R0438) |  |  |  |  |  |
+| E 100 | Curcumina | 100 | (35) | Unicamente pastas de peixe e de crustáceos |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 101 | Riboflavinas | *quantum satis* |  | Unicamente pastas de peixe e de crustáceos |  |
 | E 102 | Tartarazina | 100 | (35) | Unicamente pastas de peixe e de crustáceos |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32012R0232) ————— |  |  |  |  |  |
@@ -1857,7 +1954,9 @@
 | E 162 | Vermelho de beterraba, betanina | *quantum satis* |  | Unicamente crustáceos pré-cozidos |  |
 | E 163 | Antocianinas | *quantum satis* |  | Unicamente crustáceos pré-cozidos |  |
 | E 171 | Dióxido de titânio | *quantum satis* |  | Unicamente crustáceos pré-cozidos |  |
-| E 100 | Curcumina | *quantum satis* |  | Unicamente peixe fumado |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32013R0438) |  |  |  |  |  |
+| E 100 | Curcumina | 100 | (37) | Unicamente peixe fumado |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 101 | Riboflavinas | *quantum satis* |  | Unicamente peixe fumado |  |
 | E 102 | Tartarazina | 100 | (37) | Unicamente peixe fumado |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32012R0232) ————— |  |  |  |  |  |
@@ -1911,10 +2010,10 @@
 | (9): Os aditivos E 315 e E 316 são autorizados estremes ou em combinação; teor máximo expresso em ácido eritórbico |  |  |  |  |  |
 | (10): Teores máximos nas partes comestíveis |  |  |  |  |  |
 | (11): Os teores encontram-se expressos em a) equivalentes de acessulfame K ou em b) equivalentes de aspartame |  |  |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
-| (35): Teores máximos individualmente ou para a combinação de E 102, E 120, E 122, E 142, E 151, E 160e, E 161b |  |  |  |  |  |
-| (36): Teores máximos individualmente ou para a combinação de E 102, E 120, E 122, E 129, E 142, E 151, E 160e, E 161b |  |  |  |  |  |
-| (37): Teores máximos individualmente ou para a combinação de E 102, E 120, E 151, E 160e |  |  |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32013R0438) |  |  |  |  |  |
+| (35): Teores máximos individualmente ou para a combinação de E 100, E 102, E 120, E 122, E 142, E 151, E 160e, E 161b |  |  |  |  |  |
+| (36): Teores máximos individualmente ou para a combinação de E 100, E 102, E 120, E 122, E 129, E 142, E 151, E 160e, E 161b |  |  |  |  |  |
+| (37): Teores máximos individualmente ou para a combinação de E 100, E 102, E 120, E 151 e E 160e |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (41): Expresso em relação à matéria gorda |  |  |  |  |  |
 | (46): Expresso como a soma de carnosol e de ácido carnósico |  |  |  |  |  |
@@ -1930,8 +2029,9 @@
 | [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | E 104 | Amarelo de quinoleína | 200 | (61) | Exceto ovas de esturjão (caviar) |  |
 | E 110 | Amarelo-sol FCF/amarelo alaranjado S | 200 | (61) | Exceto ovas de esturjão (caviar) |  |
-| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 123 | Amarante | 30 |  | Excepto ovas de esturjão (caviar) |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| E 123 | Amarante | 30 |  | Exceto ovas de esturjão (caviar) Período de aplicação: até 31 de julho de 2014 |  |
+| E 123 | Amarante | 30 | (68) | Exceto ovas de esturjão (caviar) Período de aplicação: a partir de 1 de agosto de 2014 |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | E 124 | Ponceau 4R, vermelho cochonilha A | 200 | (61) | Exceto ovas de esturjão (caviar) |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
@@ -1952,12 +2052,17 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **10** | **Ovos e ovoprodutos** |  |  |  |  |
 | **10.1** | **Ovos não transformados** |  |  |  |  |
-| Os corantes alimentares enumerados no ponto 1 da parte B podem ser usados para efeitos de coloração decorativa das cascas de ovos ou para carimbar os ovos, tal como previsto no Regulamento (CE) n.º 589/2008 |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| Os corantes alimentares enumerados no ponto 1 da parte B podem ser usados para efeitos de coloração decorativa das cascas de ovos ou para carimbar os ovos, tal como previsto no Regulamento (CE) n.º 589/2008 Período de aplicação: até 31 de julho de 2014 |  |  |  |  |  |
+| Os corantes alimentares enumerados no ponto 1 da parte B podem ser usados para efeitos de coloração decorativa das cascas de ovos ou para carimbar os ovos, tal como previsto no Regulamento (CE) n.º 589/2008 (77) Período de aplicação: a partir de 1 de agosto de 2014 |  |  |  |  |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 |  | (77): Teor máximo para o alumínio proveniente de todas as lacas de alumínio: *«quantum satis».* Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **10.2** | **Ovos e ovoprodutos transformados** |  |  |  |  |
-| Os corantes alimentares enumerados no ponto 1 da parte B podem ser usados para efeitos de coloração decorativa das cascas de ovos |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| Os corantes alimentares enumerados no ponto 1 da parte B podem ser usados para efeitos de coloração decorativa das cascas de ovos Período de aplicação: até 31 de julho de 2014 |  |  |  |  |  |
+| Os corantes alimentares enumerados no ponto 1 da parte B podem ser usados para efeitos de coloração decorativa das cascas de ovos (77) Período de aplicação: a partir de 1 de agosto de 2014 |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
 | E 1505 | Citrato trietílico | *quantum satis* |  | Unicamente clara de ovo desidratada |  |
 | E 200-203 | Ácido sórbico – sorbatos | 1 000 | (1) (2) | Unicamente ovoprodutos desidratados concentrados, congelados e ultracongelados |  |
@@ -1967,7 +2072,9 @@
 | E 392 | Extractos de rosmaninho | 200 | (46) |  |  |
 | E 426 | Hemicelulose de soja | 10 000 |  | Unicamente ovoprodutos desidratados concentrados, congelados e ultracongelados |  |
 | E 475 | Ésteres de poliglicerol de ácidos gordos | 1 000 |  |  |  |
-| E 520-523 | Sulfatos de alumínio | 30 | (1) (38) | Unicamente clara de ovo |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| E 520-523 | Sulfatos de alumínio | 30 | (1) (38) | Unicamente clara de ovo Período de aplicação: até 31 de janeiro de 2014 |  |
+| E 520 | Sulfato de alumínio | 25 | (38) | Unicamente clara de ovo líquida para bater em castelo Período de aplicação: a partir de 1 de fevereiro de 2014 |  |
 | [▼M12](http://publications.europa.eu/resource/celex/32012R0675) |  |  |  |  |  |
 | E 553b | Talco | 5 400 |  | Unicamente na superfície de ovos cozidos, coloridos e não descascados Período de aplicação: A partir de 13 de agosto de 2012 |  |
 | E 903 | Cera de carnaúba | 3 600 |  | Unicamente na superfície de ovos cozidos, coloridos e não descascados Período de aplicação: A partir de 13 de agosto de 2012 |  |
@@ -1987,8 +2094,12 @@
 | E 220-228 | Dióxido de enxofre – sulfitos | 10 | (3) | Unicamente açúcares, excepto xarope de glicose |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 20 | (3) | Unicamente xarope de glicose, desidratado ou não |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 10 000 | (4) | Unicamente géneros alimentícios secos em pó |  |
-| E 551-559 | Dióxido de silício – silicatos | *quantum satis* | (1) | Unicamente géneros alimentícios em pastilhas e drageias |  |
-| E 551-559 | Dióxido de silício – silicatos | 10 000 | (1) | Unicamente géneros alimentícios secos em pó |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| E 551-559 | Dióxido de silício – silicatos | *quantum satis* | (1) | Unicamente géneros alimentícios em pastilhas e drageias Período de aplicação: até 31 de janeiro de 2014 |  |
+| E 551-553 | Dióxido de silício – silicatos | *quantum satis* | (1) | Unicamente géneros alimentícios em pastilhas e drageias Período de aplicação: a partir de 1 de fevereiro de 2014 |  |
+| E 551-559 | Dióxido de silício – silicatos | 10 000 | (1) | Unicamente géneros alimentícios secos em pó Período de aplicação: até 31 de janeiro de 2014 |  |
+| E 551-553 | Dióxido de silício – silicatos | 10 000 | (1) | Unicamente géneros alimentícios secos em pó Período de aplicação: a partir de 1 de fevereiro de 2014 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (3): Os teores máximos encontram-se expressos em SO2 e referem-se às quantidades totais, de todas as origens; um teor de SO2 não superior a 10 mg/kg ou 10 mg/l é considerado inexistente |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
@@ -2075,7 +2186,10 @@
 | E 468 | Carboximetilcelulose de sódio reticulada | 50 000 |  |  |  |
 | E 500 | Carbonatos de sódio | *quantum satis* |  |  |  |
 | E 501 | Carbonatos de potássio | *quantum satis* |  |  |  |
-| E 551-559 | Dióxido de silício – silicatos | 10 000 | (1) |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| E 551-559 | Dióxido de silício – silicatos | 10 000 | (1) | Período de aplicação: até 31 de janeiro de 2014 |  |
+| E 551-553 | Dióxido de silício – silicatos | 10 000 | (1) | Período de aplicação: a partir de 1 de fevereiro de 2014 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 575 | Glucono-delta-lactona | *quantum satis* |  |  |  |
 | E 576 | Gluconato de sódio | *quantum satis* |  |  |  |
 | E 577 | Gluconato de potássio | *quantum satis* |  |  |  |
@@ -2122,7 +2236,10 @@
 | E 471 | Mono e diglicéridos de ácidos gordos | *quantum satis* |  |  |  |
 | E 500 | Carbonatos de sódio | *quantum satis* |  |  |  |
 | E 501 | Carbonatos de potássio | *quantum satis* |  |  |  |
-| E 551-559 | Dióxido de silício – silicatos | *quantum satis* |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| E 551-559 | Dióxido de silício – silicatos | *quantum satis* |  | Período de aplicação: até 31 de janeiro de 2014 |  |
+| E 551-553 | Dióxido de silício – silicatos | *quantum satis* |  | Período de aplicação: a partir de 1 de fevereiro de 2014 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 575 | Glucono-delta-lactona | *quantum satis* |  |  |  |
 | E 576 | Gluconato de sódio | *quantum satis* |  |  |  |
 | E 577 | Gluconato de potássio | *quantum satis* |  |  |  |
@@ -2145,7 +2262,11 @@
 | E 504 | Carbonatos de magnésio | *quantum satis* |  |  |  |
 | E 511 | Cloreto de magnésio | *quantum satis* |  | Unicamente sal marinho |  |
 | E 530 | Óxido de magnésio | *quantum satis* |  |  |  |
-| E 551-559 | Dióxido de silício – silicatos | 10 000 |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| E 551-559 | Dióxido de silício – silicatos | 10 000 |  | Período de aplicação: até 31 de janeiro de 2014 |  |
+| E 551-553 | Dióxido de silício – silicatos | 10 000 |  | Período de aplicação: a partir de 1 de fevereiro de 2014 |  |
+| E 554 | Silicato de alumínio e sódio | 20 mg/kg transferência para o queijo | (38) | Unicamente sal destinado ao tratamento da superfície de queijo curado da categoria 01.7.2 Período de aplicação: a partir de 1 de fevereiro de 2014 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
 | (57): O teor máximo encontra-se expresso em ferrocianeto de potássio anidro |  |  |  |  |  |
@@ -2156,7 +2277,10 @@
 | Grupo I | Aditivos |  |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 10 000 | (1) (4) |  |  |
 | E 535-538 | Ferrocianetos | 20 | (1) (57) |  |  |
-| E 551-559 | Dióxido de silício – silicatos | 20 000 |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| E 551-559 | Dióxido de silício – silicatos | 20 000 |  | Período de aplicação: até 31 de janeiro de 2014 |  |
+| E 551-553 | Dióxido de silício – silicatos | 20 000 |  | Período de aplicação: a partir de 1 de fevereiro de 2014 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 620-625 | Ácido glutâmico – glutamatos | *quantum satis* |  |  |  |
 | E 626-635 | Ribonucleótidos | *quantum satis* |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
@@ -2170,8 +2294,11 @@
 | (3): Os teores máximos encontram-se expressos em SO2 e referem-se às quantidades totais, de todas as origens; um teor de SO2 não superior a 10 mg/kg ou 10 mg/l é considerado inexistente |  |  |  |  |  |
 | **12.2.2** | **Temperos e condimentos** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
-| Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  | Unicamente temperos, por exemplo pó de caril, mistura para *tandoori* |  |
-| Grupo III | Corantes com um teor máximo em combinação | 500 |  | Unicamente temperos, por exemplo pó de caril, mistura para *tandoori* |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  | Unicamente temperos, por exemplo pó de caril, mistura para *tandoori* Período de aplicação: até 31 de julho de 2014 |  |
+| Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* | (70) | Unicamente temperos, por exemplo pó de caril, mistura para *tandoori* Período de aplicação: a partir de 1 de agosto de 2014 |  |
+| Grupo III | Corantes com um teor máximo em combinação | 500 |  | Unicamente temperos, por exemplo pó de caril, mistura para *tandoori* Período de aplicação: até 31 de julho de 2014 |  |
+| Grupo III | Corantes com um teor máximo em combinação | 500 | (70) | Unicamente temperos, por exemplo pó de caril, mistura para *tandoori* Período de aplicação: a partir de 1 de agosto de 2014 |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | E 104 | Amarelo de quinoleína | 10 | (62) | Unicamente temperos, por exemplo pó de caril, mistura para *tandoori* |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
@@ -2180,7 +2307,10 @@
 | E 220-228 | Dióxido de enxofre – sulfitos | 200 | (3) | Unicamente temperos à base de sumos de citrinos |  |
 | E 310-321 | Galatos, TBHQ, BHA e BHT | 200 | (1) (13) |  |  |
 | E 392 | Extractos de rosmaninho | 200 | (41) (46) |  |  |
-| E 551-559 | Dióxido de silício – silicatos | 30 000 | (1) | Unicamente temperos |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| E 551-559 | Dióxido de silício – silicatos | 30 000 | (1) | Unicamente temperos Período de aplicação: até 31 de janeiro de 2014 |  |
+| E 551-553 | Dióxido de silício – silicatos | 30 000 | (1) | Unicamente temperos Período de aplicação: a partir de 1 de fevereiro de 2014 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 620-625 | Ácido glutâmico – glutamatos | *quantum satis* |  |  |  |
 | E 626-635 | Ribonucleótidos | *quantum satis* |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
@@ -2271,7 +2401,10 @@
 | **12.6** | **Molhos** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  | Excepto molhos à base de tomate |  |
-| Grupo III | Corantes com um teor máximo em combinação | 500 |  | Incluindo *pickles*, molhos aromáticos à base de vegetais ou frutas (*relishes*), *chutney* e *picalilli*; excepto molhos à base de tomate |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| Grupo III | Corantes com um teor máximo em combinação | 500 |  | Incluindo *pickles*, molhos aromáticos à base de vegetais ou frutas (*relishes*), *chutney* e *picalilli*; exceto molhos à base de tomate Período de aplicação: até 31 de julho de 2014 |  |
+| Grupo III | Corantes com um teor máximo em combinação | 500 | (65) | Incluindo *pickles*, molhos aromáticos à base de vegetais ou frutas (*relishes*), *chutney* e *picalilli*; exceto molhos à base de tomate Período de aplicação: a partir de 1 de agosto de 2014 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | Grupo IV | Polióis | *quantum satis* |  |  |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | E 104 | Amarelo de quinoleína | 20 | (64) | Incluindo *pickles*, molhos aromáticos à base de vegetais ou frutas (*relishes*), *chutney* e *picalilli*; exceto molhos à base de tomate |  |
@@ -2523,9 +2656,11 @@
 | E 309 | Delta-tocoferol | 100 | (19) |  |  |
 | E 322 | Lecitinas | 10 000 | (14) |  |  |
 | E 330 | Ácido cítrico | *quantum satis* |  |  |  |
-| E 331 | Citratos de sódio | 2 000 |  |  |  |
-| E 332 | Citratos de potássio |  |  |  |  |
-| E 338 | Ácido fosfórico |  | (1) (4) |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32013R0438) |  |  |  |  |  |
+| E 331 | Citratos de sódio | 2 000 | (43) |  |  |
+| E 332 | Citratos de potássio | *quantum satis* | (43) |  |  |
+| E 338 | Ácido fosfórico |  | (1) (4) (44) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 339 | Fosfatos de sódio | 1 000 | (1) (4) (15) |  |  |
 | E 340 | Fosfatos de potássio | 1 000 | (1) (4) (15) |  |  |
 | E 407 | Carragenina | 300 |  |  |  |
@@ -2558,6 +2693,10 @@
 | (15): Os aditivos E 339 e E 340 são autorizados estremes ou em combinação e em conformidade com os limites estabelecidos nas Directivas 2006/141/CE, 2006/125/CE e 1999/21/CE |  |  |  |  |  |
 | (16): Os aditivos E 304, E 306, E 307, E 308 e E 309 são autorizados estremes ou em combinação |  |  |  |  |  |
 | (21): Os aditivos E 410, E 412, E 414, E 415 e E 440 são autorizados estremes ou em combinação |  |  |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32013R0438) |  |  |  |  |  |
+| (43): Os aditivos E 331 e E 332 são autorizados estremes ou em combinação e em conformidade com os limites estabelecidos nas Diretivas 2006/141/CE, 2006/125/CE e 1999/21/CE |  |  |  |  |  |
+| (44): Em conformidade com os limites estabelecidos nas Diretivas 2006/141/CE, 2006/125/CE e 1999/21/CE |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **13.1.5** | **Alimentos dietéticos destinados a fins medicinais específicos para lactentes e crianças jovens, tal como definidos na Directiva 1999/21/CE, e fórmulas especiais para lactentes** |  |  |  |  |
 | **13.1.5.1** | **Alimentos dietéticos destinados a fins medicinais específicos para lactentes e fórmulas especiais para lactentes** |  |  |  |  |
 | Podem usar-se os aditivos das categorias 13.1.1 e 13.1.2 |  |  |  |  |  |
@@ -2592,7 +2731,9 @@
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
 | (20): Os aditivos E 339, E 340 e E 341 são autorizados estremes ou em combinação |  |  |  |  |  |
 | **13.1.5.2** | **Alimentos dietéticos destinados a fins medicinais específicos para lactentes e crianças jovens, tal como definidos na Directiva 1999/21/CE** |  |  |  |  |
-| Podem usar-se os aditivos da categoria 13.1.3, excepto E 270, E 333 e E 341 |  |  |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32013R0438) |  |  |  |  |  |
+| Podem usar-se os aditivos das categorias 13.1.2 e 13.1.3, exceto E 270, E 333 e E 341 |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 401 | Alginato de sódio | 1 000 |  | A partir dos quatro meses, em produtos alimentares específicos com composição adaptada, destinados às perturbações do metabolismo e à alimentação geral por sondas |  |
 | E 405 | Alginato de propilenoglicol | 200 |  | A partir dos 12 meses, em dietas específicas para crianças jovens com intolerância ao leite de vaca ou problemas congénitos de metabolismo |  |
 | E 410 | Farinha de sementes de alfarroba (goma de alfarroba) | 10 000 |  | Desde o nascimento, em produtos destinados à redução do refluxo gastroesofágico |  |
@@ -2762,8 +2903,11 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **14.1.4** | **Bebidas aromatizadas** |  |  |  |  |
 | Grupo I | Aditivos |  |  | Os aditivos E 420, E 421, E 953, E 965, E 966, E 967 e E 968 não podem ser utilizados |  |
-| Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  | Excepto leite achocolatado e produtos de malte |  |
-| Grupo III | Corantes com um teor máximo em combinação | 100 | (25) | Excepto leite achocolatado e produtos de malte |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  | Exceto leite achocolatado e produtos de malte Período de aplicação: até 31 de julho de 2014 |  |
+| Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* | (74) | Exceto leite achocolatado e produtos de malte Período de aplicação: a partir de 1 de agosto de 2014 |  |
+| Grupo III | Corantes com um teor máximo em combinação | 100 | (25) | Exceto leite achocolatado e produtos de malte Período de aplicação: até 31 de julho de 2014 |  |
+| Grupo III | Corantes com um teor máximo em combinação | 100 | (25) (74) | Exceto leite achocolatado e produtos de malte Período de aplicação: a partir de 1 de agosto de 2014 |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | E 104 | Amarelo de quinoleína | 10 | (61) | Exceto leite com chocolate e produtos de malte |  |
 | E 110 | Amarelo-sol FCF/amarelo alaranjado S | 20 | (61) | Exceto leite com chocolate e produtos de malte |  |
@@ -2988,10 +3132,19 @@
 | (24): Quantidade adicionada, resíduo não detectável |  |  |  |  |  |
 | **14.2.6** | **Bebidas espirituosas, tal como definidas no Regulamento (CE) n.º 110/2008** |  |  |  |  |
 | Grupo I | Aditivos |  |  | Excepto *Whisky* ou *Whiskey*; os aditivos E 420, E 421, E 953, E 965, E 966, E 967 e E 968 não podem ser utilizados, excepto em licores |  |
-| Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  | Excepto: bebidas espirituosas, tal como definidas no artigo 5.º, n.º 1, e denominações de venda enumeradas no anexo II, categorias 1 a 14, do Regulamento (CE) n.º 110/2008, aguardente de (seguida do nome do fruto) obtida por maceração e destilação, *London gin, Sambuca, Maraschino, Marrasquino ou Maraskino e Mistrà* |  |
-| Grupo III | Corantes com um teor máximo em combinação | 200 |  | Excepto: bebidas espirituosas, tal como definidas no artigo 5.º, n.º 1, e denominações de venda enumeradas no anexo II, categorias 1 a 14, do Regulamento (CE) n.º 110/2008, aguardente de (seguida do nome do fruto) obtida por maceração e destilação, *London gin, Sambuca, Maraschino, Marrasquino ou Maraskino e Mistrà* |  |
-| E 123 | Amarante | 30 |  | Excepto: bebidas espirituosas, tal como definidas no artigo 5.º, n.º 1, e denominações de venda enumeradas no anexo II, categorias 1 a 14, do Regulamento (CE) n.º 110/2008, aguardente de (seguida do nome do fruto) obtida por maceração e destilação, *London gin, Sambuca, Maraschino, Marrasquino ou Maraskino e Mistrà* |  |
-| E 150a-d | Caramelos | *quantum satis* |  | Excepto: aguardentes de frutos, aguardente de (seguida do nome do fruto) obtida por maceração e destilação, *London gin, Sambuca, Maraschino, Marrasquino ou Maraskino e Mistrà. Whisky, Whiskey* só podem conter E 150a |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32013R0438) |  |  |  |  |  |
+| Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  | Exceto: bebidas espirituosas, tal como definidas no artigo 5.º, n.º 1, e denominações de venda enumeradas no anexo II, categorias 1 a 14, do Regulamento (CE) n.º 110/2008, aguardente de (seguida do nome do fruto) obtida por maceração e destilação, *Geist* de (seguido do nome do fruto ou da matéria-prima utilizada), *London gin*, *Sambuca*, *Maraschino*, *Marrasquino* ou *Maraskino* e *Mistrà* |  |
+| Grupo III | Corantes com um teor máximo em combinação | 200 |  | Exceto: bebidas espirituosas, tal como definidas no artigo 5.º, n.º 1, e denominações de venda enumeradas no anexo II, categorias 1 a 14, do Regulamento (CE) n.º 110/2008, aguardente de (seguida do nome do fruto) obtida por maceração e destilação, *Geist* de (seguido do nome do fruto ou da matéria-prima utilizada), *London gin*, *Sambuca*, *Maraschino*, *Marrasquino* ou *Maraskino* e *Mistrà* |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32013R0438) |  |  |  |  |  |
+| E 104 | Amarelo de quinoleína | 180 | (61) | Exceto: bebidas espirituosas, tal como definidas no artigo 5.º, n.º 1, e denominações de venda enumeradas no anexo II, categorias 1 a 14, do Regulamento (CE) n.º 110/2008, aguardente de (seguida do nome do fruto) obtida por maceração e destilação, *Geist* de (seguido do nome do fruto ou da matéria-prima utilizada), *London gin*, *Sambuca*, *Maraschino*, *Marrasquino* ou *Maraskino* e *Mistrà* |  |
+| E 110 | Amarelo-sol FCF/amarelo alaranjado S | 100 | (61) | Exceto: bebidas espirituosas, tal como definidas no artigo 5.º, n.º 1, e denominações de venda enumeradas no anexo II, categorias 1 a 14, do Regulamento (CE) n.º 110/2008, aguardente de (seguida do nome do fruto) obtida por maceração e destilação, *Geist* de (seguido do nome do fruto ou da matéria-prima utilizada), *London gin*, *Sambuca*, *Maraschino*, *Marrasquino* ou *Maraskino* e *Mistrà* |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32013R0438) |  |  |  |  |  |
+| E 123 | Amarante | 30 |  | Exceto: bebidas espirituosas, tal como definidas no artigo 5.º, n.º 1, e denominações de venda enumeradas no anexo II, categorias 1 a 14, do Regulamento (CE) n.º 110/2008, aguardente de (seguida do nome do fruto) obtida por maceração e destilação, *Geist* de (seguido do nome do fruto ou da matéria-prima utilizada), *London gin*, *Sambuca*, *Maraschino*, *Marrasquino* ou *Maraskino* e *Mistrà* |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32013R0438) |  |  |  |  |  |
+| E 124 | Ponceau 4R, vermelho cochonilha A | 170 | (61) | Exceto: bebidas espirituosas, tal como definidas no artigo 5.º, n.º 1, e denominações de venda enumeradas no anexo II, categorias 1 a 14, do Regulamento (CE) n.º 110/2008, aguardente de (seguida do nome do fruto) obtida por maceração e destilação, *Geist* de (seguido do nome do fruto ou da matéria-prima utilizada), *London gin*, *Sambuca*, *Maraschino*, *Marrasquino* ou *Maraskino* e *Mistrà* |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32013R0438) |  |  |  |  |  |
+| E 150a-d | Caramelos | *quantum satis* |  | Exceto: aguardentes de frutos, aguardente de (seguida do nome do fruto) obtida por maceração e destilação, *Geist* de (seguido do nome do fruto ou da matéria-prima utilizada), *London gin*, *Sambuca*, *Maraschino*, *Marrasquino* ou *Maraskino* e *Mistrà*. *Whisky*, *Whiskey* só podem conter E 150a |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160b | Anato, bixina, norbixina | 10 |  | Unicamente licores |  |
 | E 174 | Prata | *quantum satis* |  | Unicamente licores |  |
 | E 175 | Ouro | *quantum satis* |  | Unicamente licores |  |
@@ -3006,6 +3159,9 @@
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (3): Os teores máximos encontram-se expressos em SO2 e referem-se às quantidades totais, de todas as origens; um teor de SO2 não superior a 10 mg/kg ou 10 mg/l é considerado inexistente |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32013R0438) |  |  |  |  |  |
+| (61): A quantidade total de E 104, E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **14.2.7** | **Produtos aromatizados à base de vinho, tal como definidos no Regulamento (CEE) nº 1601/91** |  |  |  |  |
 | **14.2.7.1** | **Vinho aromatizado** |  |  |  |  |
 | Grupo I | Aditivos |  |  | Os aditivos E 420, E 421, E 953, E 965, E 966, E 967 e E 968 não podem ser utilizados |  |
@@ -3033,7 +3189,8 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 129 | Vermelho allura AG | 100 | (27) | Unicamente *bitter vino* |  |
 | E 123 | Amarante | 30 |  | Unicamente vinhos aperitivos |  |
-| E 150a-d | Caramelos | *quantum satis* |  | Unicamente *americano, bitter vino* |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32013R0438) ————— |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160d | Licopeno | 10 |  |  |  |
 | E 200-203 | Ácido sórbico – sorbatos | 200 | (1) (2) |  |  |
 | E 242 | Dicarbonato dimetílico | 250 | (24) |  |  |
@@ -3167,9 +3324,14 @@
 | **15** | **Aperitivos e salgadinhos prontos a comer** |  |  |  |  |
 | **15.1** | **Aperitivos à base de batata, cereais, farinha ou amido** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
-| Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
-| Grupo III | Corantes com um teor máximo em combinação | 100 |  | Excepto aperitivos salgados extrudidos ou expandidos |  |
-| Grupo III | Corantes com um teor máximo em combinação | 200 |  | Unicamente aperitivos salgados extrudidos ou expandidos |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  | Período de aplicação: até 31 de julho de 2014 |  |
+| Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* | (71) | Período de aplicação: a partir de 1 de agosto de 2014 |  |
+| Grupo III | Corantes com um teor máximo em combinação | 100 |  | Exceto aperitivos salgados extrudidos ou expandidos Período de aplicação: até 31 de julho de 2014 |  |
+| Grupo III | Corantes com um teor máximo em combinação | 100 | (71) | Exceto aperitivos salgados extrudidos ou expandidos Período de aplicação: a partir de 1 de agosto de 2014 |  |
+| Grupo III | Corantes com um teor máximo em combinação | 200 |  | Unicamente aperitivos salgados extrudidos ou expandidos Período de aplicação: até 31 de julho de 2014 |  |
+| Grupo III | Corantes com um teor máximo em combinação | 200 | (71) | Unicamente aperitivos salgados extrudidos ou expandidos Período de aplicação: a partir de 1 de agosto de 2014 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160b | Anato, bixina, norbixina | 10 |  | Excepto aperitivos salgados extrudidos ou expandidos |  |
 | E 160b | Anato, bixina, norbixina | 20 |  | Unicamente aperitivos salgados extrudidos ou expandidos |  |
 | E 160d | Licopeno | 30 |  |  |  |
@@ -3257,8 +3419,12 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **16** | **Sobremesas, excepto produtos abrangidos pelas categorias 1, 3 e 4** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
-| Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
-| Grupo III | Corantes com um teor máximo em combinação | 150 |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  | Período de aplicação: até 31 de julho de 2014 |  |
+| Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* | (74) | Período de aplicação: a partir de 1 de agosto de 2014 |  |
+| Grupo III | Corantes com um teor máximo em combinação | 150 |  | Período de aplicação: até 31 de julho de 2014 |  |
+| Grupo III | Corantes com um teor máximo em combinação | 150 | (74) | Período de aplicação: a partir de 1 de agosto de 2014 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | Grupo IV | Polióis | *quantum satis* |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | E 104 | Amarelo de quinoleína | 10 | (61) |  |  |
@@ -3323,8 +3489,12 @@
 | **17** | **Suplementos alimentares, tal como definidos na Directiva 2002/46/CE, excepto suplementos alimentares destinados a lactentes e crianças jovens** |  |  |  |  |
 | **17.1** | **Suplementos alimentares que se apresentam em forma sólida, incluindo cápsulas, comprimidos e formas semelhantes, excepto as formas para mastigar** |  |  |  |  |
 | Grupo I | Aditivos |  |  | E 410, E 412, E 415 e E 417 não podem ser utilizados para produzir géneros alimentícios desidratados que se destinem a ser reidratados após ingestão |  |
-| Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
-| Grupo III | Corantes com um teor máximo em combinação | 300 |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  | Período de aplicação: até 31 de julho de 2014 |  |
+| Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* | (69) | Período de aplicação: a partir de 1 de agosto de 2014 |  |
+| Grupo III | Corantes com um teor máximo em combinação | 300 |  | Período de aplicação: até 31 de julho de 2014 |  |
+| Grupo III | Corantes com um teor máximo em combinação | 300 | (69) | Período de aplicação: a partir de 1 de agosto de 2014 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | Grupo IV | Polióis | *quantum satis* |  |  |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | E 104 | Amarelo de quinoleína | 35 | (61) |  |  |
@@ -3345,7 +3515,9 @@
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | *quantum satis* | (1) |  |  |
 | E 475 | Ésteres de poliglicerol de ácidos gordos | *quantum satis* |  |  |  |
 | E 491-495 | Ésteres de sorbitano | *quantum satis* | (1) |  |  |
-| E 551-559 | Dióxido de silício – silicatos | 10 000 |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32013R0438) |  |  |  |  |  |
+| E 551-559 | Dióxido de silício – silicatos | *quantum satis* |  | Período de aplicação: Até 31 de janeiro de 2014 |  |
+| E 551-553 | Dióxido de silício – silicatos | *quantum satis* |  | Período de aplicação: A partir de 1 de fevereiro de 2014 |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R1057) |  |  |  |  |  |
 | E 900 | Dimetilpolissiloxano | 10 |  | Unicamente suplementos alimentares sob a forma de comprimidos efervescentes Período de aplicação: A partir de 3 de dezembro de 2012 |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
@@ -3410,7 +3582,10 @@
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | *quantum satis* | (1) |  |  |
 | E 475 | Ésteres de poliglicerol de ácidos gordos | *quantum satis* |  |  |  |
 | E 491-495 | Ésteres de sorbitano | *quantum satis* |  |  |  |
-| E 551-559 | Dióxido de silício – silicatos | 10 000 |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32013R0438) |  |  |  |  |  |
+| E 551-559 | Dióxido de silício – silicatos | *quantum satis* |  | Período de aplicação: Até 31 de janeiro de 2014 |  |
+| E 551-553 | Dióxido de silício – silicatos | *quantum satis* |  | Período de aplicação: A partir de 1 de fevereiro de 2014 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 950 | Acessulfame K | 350 |  |  |  |
 | E 951 | Aspartame | 600 |  |  |  |
 | E 952 | Ácido ciclâmico e seus sais de Na e Ca | 400 | (51) |  |  |
@@ -3438,9 +3613,15 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **17.3** | **Suplementos alimentares que se apresentam em forma de xarope ou para mastigar** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
-| Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  | Período de aplicação: até 31 de julho de 2014 |  |
+| Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* | (69) | Período de aplicação: a partir de 1 de agosto de 2014 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | Grupo IV | Polióis | *quantum satis* |  |  |  |
-| Grupo III | Corantes com um teor máximo em combinação | 300 |  | Unicamente suplementos alimentares sólidos |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| Grupo III | Corantes com um teor máximo em combinação | 300 |  | Unicamente suplementos alimentares sólidos Período de aplicação: até 31 de julho de 2014 |  |
+| Grupo III | Corantes com um teor máximo em combinação | 300 | (69) | Unicamente suplementos alimentares sólidos Período de aplicação: a partir de 1 de agosto de 2014 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | Grupo III | Corantes com um teor máximo em combinação | 100 |  | Unicamente suplementos alimentares líquidos |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | E 104 | Amarelo de quinoleína | 10 | (61) |  |  |
@@ -3458,7 +3639,10 @@
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | *quantum satis* | (1) |  |  |
 | E 475 | Ésteres de poliglicerol de ácidos gordos | *quantum satis* |  |  |  |
 | E 491-495 | Ésteres de sorbitano | *quantum satis* |  |  |  |
-| E 551-559 | Dióxido de silício – silicatos | 10 000 |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32013R0438) |  |  |  |  |  |
+| E 551-559 | Dióxido de silício – silicatos | *quantum satis* |  | Período de aplicação: Até 31 de janeiro de 2014 |  |
+| E 551-553 | Dióxido de silício – silicatos | *quantum satis* |  | Período de aplicação: A partir de 1 de fevereiro de 2014 |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 901 | Cera de abelhas (branca e amarela) | *quantum satis* |  |  |  |
 | E 902 | Cera de candelilha | *quantum satis* |  |  |  |
 | E 903 | Cera de carnaúba | 200 |  |  |  |
