@@ -62,4 +62,6 @@ Contratação de serviços
 
 5 - As normas do Serviço Regional de Saúde vinculam as entidades e os profissionais que celebrem contratos ou convenções, nos termos do n.º 1, ficando estes obrigados a cumprir as orientações emitidas por aquelas entidades públicas.»
 
+> Reposto em Vigor pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 17/2013/M - Diário da República n.º 106/2013, Série I de 2013-06-03](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/17-2013-513612), em vigor a partir de 2013-06-04, produz efeitos a partir de 2012-07-03
+
 > Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 12/2012/M - Diário da República n.º 126/2012, Série I de 2012-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2012-178530), em vigor a partir de 2012-07-03
