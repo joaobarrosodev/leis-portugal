@@ -36,6 +36,8 @@ i) O motivo justificativo da não aplicação do imposto, se aplicável;
 
 j) Montante de IVA liquidado.
 
+k) A menção «IVA - regime de caixa», se aplicável.
+
 5 - Até ao final do mês seguinte ao da sua emissão, a AT disponibiliza às pessoas singulares, no Portal das Finanças, os elementos indicados no número anterior relativamente às faturas que titulem prestações de serviços em que constem como adquirentes e que sejam emitidas por sujeitos passivos enquadrados para efeitos fiscais, de acordo com a Classificação Portuguesa das Atividades Económicas, Revisão 3, CAE - Rev. 3, aprovada pelo Decreto-Lei n.º 381/2007, de 14 de novembro, nos seguintes setores de atividade:
 
 a) Secção G, Classe 4520 - Manutenção e reparação de veículos automóveis;
@@ -51,5 +53,7 @@ d) Secção S, Classe 9602 - Atividades de salões de cabeleireiro e institutos 
 7 - As pessoas singulares devem indicar no Portal das Finanças, a partir da data referida no n.º 5, quais as faturas em que constem como adquirentes que titulam prestações de serviços enquadradas nos setores de atividade mencionados naquele número, sempre que o sujeito passivo emitente esteja também enquadrado, para efeitos fiscais, noutros setores de atividade, sob pena de aquelas faturas não serem elegíveis para o incentivo fiscal.
 
 8 - As pessoas singulares que sejam sujeitos passivos de IVA devem também indicar no Portal das Finanças, a partir da data referida no n.º 5, quais as faturas que titulam aquisições efetuadas fora do âmbito da sua atividade empresarial ou profissional, sob pena de todas as faturas em que constam como adquirentes não serem elegíveis para o incentivo fiscal.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 71/2013 - Diário da República n.º 104/2013, Série I de 2013-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2013-513603), em vigor a partir de 2013-06-04, produz efeitos a partir de 2013-10-01
 
 > Alterado pelo/a Artigo 202.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
