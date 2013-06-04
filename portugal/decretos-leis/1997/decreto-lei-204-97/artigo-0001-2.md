@@ -1,3 +1,5 @@
 ###### Artigo 1.º
 
-Encontram-se abrangidas pelo Regime Especial de Exigibilidade do Imposto sobre o Valor Acrescentado as empreitadas e subempreitadas de obras públicas em que é dono da obra o Estado.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 71/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2013-513603), publicado em 2013-05-30.

@@ -1,3 +1,5 @@
 ###### Artigo 2.º
 
-Para efeitos do presente Regime Especial, entende-se por Estado a administração central e os seus serviços locais.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 71/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2013-513603), publicado em 2013-05-30.
