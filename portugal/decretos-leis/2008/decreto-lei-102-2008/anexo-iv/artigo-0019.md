@@ -18,6 +18,8 @@ a) Em faturas passadas na forma legal;
 
 b) No recibo de pagamento do IVA que faz parte das declarações de importação, bem como em documentos emitidos por via eletrónica pela Autoridade Tributária e Aduaneira, nos quais constem o número e a data do movimento de caixa.
 
+c) Nos recibos emitidos a sujeitos passivos enquadrados no «regime de IVA de caixa», passados na forma legal prevista neste regime.
+
 3 - Não pode deduzir-se imposto que resulte de operação simulada ou em que seja simulado o preço constante da fatura.
 
 4 - Não pode igualmente deduzir-se o imposto que resulte de operações em que o transmitente dos bens ou prestador dos serviços não entregar nos cofres do Estado o imposto liquidado, quando o sujeito passivo tenha ou devesse ter conhecimento de que o transmitente dos bens ou prestador de serviços não dispõe de adequada estrutura empresarial susceptível de exercer a actividade declarada.
@@ -29,6 +31,8 @@ b) No recibo de pagamento do IVA que faz parte das declarações de importação
 7 - Não pode deduzir-se o imposto relativo a bens imóveis afectos à empresa, na parte em que esses bens sejam destinados a uso próprio do titular da empresa, do seu pessoal ou, em geral, a fins alheios à mesma.
 
 8 - Nos casos em que a obrigação de liquidação e pagamento do imposto compete ao adquirente dos bens e serviços, apenas confere direito a dedução o imposto que for liquidado por força dessa obrigação.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 71/2013 - Diário da República n.º 104/2013, Série I de 2013-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2013-513603), em vigor a partir de 2013-06-04, produz efeitos a partir de 2013-10-01
 
 > Alterado pelo/a Artigo 195.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 
