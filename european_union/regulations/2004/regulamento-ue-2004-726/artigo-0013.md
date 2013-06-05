@@ -12,6 +12,6 @@ O Relatório Público Europeu de Avaliação (EPAR) inclui um resumo escrito de 
 
 4. Após a concessão de uma autorização de introdução no mercado, o titular da autorização informa a Agência das datas de comercialização efectiva do medicamento para uso humano nos Estados-Membros, tendo em conta as diferentes apresentações autorizadas.
 
-O titular notifica igualmente a Agência de qualquer eventual cessação de comercialização do medicamento, tanto temporária como permanente. Salvo circunstâncias excepcionais, essa notificação faz-se, pelo menos, dois meses antes da interrupção da comercialização do medicamento.
+O titular da autorização de introdução no mercado notifica a Agência de qualquer cessação de comercialização do medicamento num Estado-Membro, tanto temporária como permanente. Salvo circunstâncias excecionais, essa notificação é feita pelo menos dois meses antes da interrupção da comercialização do medicamento. O titular da autorização de introdução no mercado informa a Agência dos motivos subjacentes à medida tomada, nos termos do artigo 14.º-B.
 
 A pedido da Agência, nomeadamente no âmbito da farmacovigilância, o titular da autorização de introdução no mercado fornece-lhe todos os dados relativos aos volumes de vendas a nível comunitário, discriminados por Estado-Membro, bem como quaisquer dados que possua relacionados com o volume de prescrições.

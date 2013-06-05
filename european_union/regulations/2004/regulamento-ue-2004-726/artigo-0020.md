@@ -22,6 +22,6 @@ Quando agir por sua própria iniciativa, o Estado-Membro informa a Comissão e a
 
 7. A Agência informa da decisão definitiva todos os interessados que o solicitem e tornará pública a decisão imediatamente após a respectiva adopção.
 
-8. Não obstante o disposto nos n.^os^ 1 a 7 do presente artigo, os procedimentos da União previstos nos artigos 31.º e 107.º-I da Directiva 2001/83/CE aplicam-se, consoante os casos, se a razão para o Estado-Membro ou a Comissão ponderarem a necessidade de tomar as decisões ou as medidas a que se refere o presente artigo tiver por fundamento a avaliação de dados resultantes de actividades de farmacovigilância.
+8. Caso o procedimento seja iniciado na sequência da avaliação de dados relativos à farmacovigilância, o parecer da Agência, nos termos do n.º 2 do presente artigo, é adotado pelo Comité dos Medicamentos para Uso Humano com base numa recomendação do Comité de Avaliação do Risco de Farmacovigilância, e aplica-se o artigo 107.º-J, n.º 2, da Diretiva 2001/83/CE.
 
 9. Em derrogação aos n.^os^ 1 a 7 do presente artigo, caso um procedimento previsto nos artigos 31.º ou 107.º-I a 107.º-K.º da Directiva 2001/83/CE diga respeito a uma gama de medicamentos ou a um grupo farmacoterapêutico, aplica-se aos medicamentos autorizados ao abrigo do presente regulamento, pertencentes a essa gama ou a esse grupo, unicamente o procedimento previsto nos artigos 31.º ou 107.º-I a 107.º-K.º dessa directiva.
