@@ -2,16 +2,24 @@
 
 1 - Os estabelecimentos e os serviços prestadores de cuidados de saúde abrangidos pelo presente decreto-lei dispensam, através dos seus serviços farmacêuticos, medicamentos para tratamento, sempre que tal se revele necessário por razões clínicas resultantes dos procedimentos de cirurgia de ambulatório.
 
-2 - A dispensa referida no número anterior só pode abranger medicamentos passíveis de serem administrados por via oral e em formulações orais sólidas, pertencentes aos seguintes grupos farmacológicos:
+2 - A dispensa referida no número anterior só pode abranger medicamentos passíveis de serem administrados por via oral, rectal ou tópica, em formulações orais sólidas ou líquidas, supositórios ou colírios, pertencentes aos seguintes grupos farmacológicos:
 
 a) Analgésicos, com excepção dos medicamentos estupefacientes e psicotrópicos;
 
 b) Anti-inflamatórios não esteróides;
 
-c) Antieméticos.
+c) Antieméticos;
 
-3 - A quantidade de medicamentos dispensados não pode ser superior àquela necessária para cinco dias de tratamento após a intervenção cirúrgica.
+d) Protetores da mucosa gástrica;
 
-4 - Os medicamentos são dispensados aquando da alta médica.
+e) Inibidores da bomba de protões.
 
-5 - Nos estabelecimentos abrangidos pela rede de prestação de cuidados de saúde, nos termos definidos pela Lei n.º 27/2002, de 8 de Novembro, a dispensa referida no n.º 1 é feita sem encargos para os doentes intervencionados.
+3 - São ainda dispensados analgésicos estupefacientes, como sejam o tramadol e a codeína, sempre que estejam em causa procedimentos cirúrgicos com dor esperada no pós-operatório de intensidade não controlável somente com fármacos anti-inflamatórios não esteroides, e nos quais se revele necessária a administração de analgésicos potencialmente mais eficazes.
+
+4 - A quantidade de medicamentos dispensados não pode ser superior à necessária para sete dias de tratamento após a intervenção cirúrgica.
+
+5 - Os medicamentos são dispensados aquando da alta médica.
+
+6 - Nos estabelecimentos abrangidos pela rede de prestação de cuidados de saúde, nos termos definidos pela Lei n.º 27/2002, de 8 de Novembro, a dispensa referida no n.º 1 é feita sem encargos para os doentes intervencionados.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 75/2013 - Diário da República n.º 107/2013, Série I de 2013-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2013-513620), em vigor a partir de 2013-06-05
