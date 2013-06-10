@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Entrada em vigor](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se refere o artigo 1.º)](anexo-i/anexo.md)
 
 [Capítulo I](anexo-i/capitulo-i.md)
@@ -36,7 +38,7 @@
 
 [Artigo 12.º — Rendimento por hectare](anexo-i/artigo-0012.md)
 
-[Artigo 13.º — Aguardente de vinho e beneficiação](anexo-i/artigo-0013.md)
+[Artigo 13.º — Aguardente de origem vitícola e beneficiação](anexo-i/artigo-0013.md)
 
 [Artigo 14.º — Comunicado de vindima](anexo-i/artigo-0014.md)
 
@@ -66,7 +68,7 @@
 
 #### Secção II — Moscatel do Douro
 
-[Artigo 24.º — Aguardente de vinho](anexo-i/artigo-0024.md)
+[Artigo 24.º — Aguardente de origem vitícola](anexo-i/artigo-0024.md)
 
 [Artigo 25.º — Título alcoométrico](anexo-i/artigo-0025.md)
 
