@@ -46,7 +46,7 @@ v) «Marca» o código que permite individualizar, no território nacional, a ex
 
 x) «Meio de transporte» as partes de veículos automóveis, veículos sobre carris, navios e aeronaves utilizados para o carregamento e transporte dos animais, bem como os contentores para transporte por terra, mar ou ar;
 
-z) «Número de registo» o número atribuído pelo sistema informático às explorações e centros de agrupamento, permitindo a sua identificação naquele sistema, e que agrega as marcas atribuídas com base nas espécies animais presentes na mesma exploração ou centro de agrupamento;
+z) (Revogada).
 
 aa) «Parcelário» a referência geográfica constante do documento P1 - «Documento de identificação de parcelas», emitido pelo Instituto Nacional de Intervenção e Garantia Agrícola (INGA);
 
@@ -63,5 +63,7 @@ ff) «Teste de pré-movimentação» os testes para a brucelose e tuberculose bo
 gg) «Transportador» qualquer pessoa, singular ou colectiva, que transporte, com carácter de actividade comercial ou com fins lucrativos, animais por conta própria ou por conta de terceiros ou, ainda, colocando à disposição de terceiros um meio de transporte destinado a transportar animais;
 
 hh) «Transporte» qualquer movimento de animais efectuado com o auxílio de um meio de transporte, incluindo a carga e a descarga dos animais.
+
+> Alterado pelo/a Artigo 67.º do/a [Decreto-Lei n.º 81/2013 - Diário da República n.º 113/2013, Série I de 2013-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2013-496729), em vigor a partir de 2013-06-15
 
 > Alterado pelo/a Artigo 64.º do/a [Decreto-Lei n.º 214/2008 - Diário da República n.º 218/2008, Série I de 2008-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-2008-439393), em vigor a partir de 2009-02-08
