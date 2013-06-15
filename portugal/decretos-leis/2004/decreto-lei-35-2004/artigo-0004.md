@@ -11,3 +11,5 @@
 5 - Os responsáveis pelos espaços de acesso condicionado ao público que, pelas suas características, possam ser considerados de elevado risco de segurança podem ser obrigados a adoptar um sistema de segurança nos termos e condições a aprovar por despacho do Ministro da Administração Interna.
 
 6 - Os sistemas de segurança a adoptar nos termos dos números anteriores, sem prejuízo de outras disposições legais e regulamentares aplicáveis, obedecem às normas do presente diploma, designadamente quanto ao regime fiscalizador e sancionatório.
+
+> Revogado pelo/a Artigo 67.º do/a [Lei n.º 34/2013 - Diário da República n.º 94/2013, Série I de 2013-05-16](https://diariodarepublica.pt/dr/detalhe/lei/34-2013-261089), em vigor a partir de 2013-06-15

@@ -9,3 +9,5 @@
 4 - A elaboração, a realização e a fiscalização de exames, bem como a respectiva avaliação dos candidatos à protecção pessoal, competem às forças de segurança, nos termos de portaria a aprovar pelo Ministro da Administração Interna na qual se prevê o pagamento a efectuar a essas forças.
 
 5 - Os formadores de segurança privada devem frequentar, com aproveitamento, um curso de conteúdo programático e duração fixados em portaria do Ministro da Administração Interna ou cursos equivalentes ministrados e reconhecidos noutro Estado membro da União Europeia.
+
+> Revogado pelo/a Artigo 67.º do/a [Lei n.º 34/2013 - Diário da República n.º 94/2013, Série I de 2013-05-16](https://diariodarepublica.pt/dr/detalhe/lei/34-2013-261089), em vigor a partir de 2013-06-15

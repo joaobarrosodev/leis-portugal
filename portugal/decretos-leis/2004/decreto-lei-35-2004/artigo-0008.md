@@ -37,3 +37,5 @@ b) Para desempenhar as funções de responsável pela autoprotecção, o requisi
 c) Para desempenhar as funções de vigilância, de protecção pessoal ou de assistente de recinto, os requisitos previstos nos n.os 2 e 5.
 
 7 - É requisito específico de admissão e permanência na profissão de director de segurança a frequência, com aproveitamento, de cursos de conteúdo programático e duração fixados em portaria do Ministro da Administração Interna ou de cursos equivalentes ministrados e reconhecidos noutro Estado membro da União Europeia.
+
+> Revogado pelo/a Artigo 67.º do/a [Lei n.º 34/2013 - Diário da República n.º 94/2013, Série I de 2013-05-16](https://diariodarepublica.pt/dr/detalhe/lei/34-2013-261089), em vigor a partir de 2013-06-15

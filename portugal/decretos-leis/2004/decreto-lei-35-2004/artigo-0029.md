@@ -13,3 +13,5 @@ b) A inexistência ou insuficiência de meios humanos ou materiais ou de instala
 c) A suspensão do alvará ou da licença prevista no n.º 1 por um período superior a seis meses.
 
 4 - As decisões de suspensão e cancelamento de alvarás ou licenças são notificadas aos membros permanentes do Conselho de Segurança Privada.
+
+> Revogado pelo/a Artigo 67.º do/a [Lei n.º 34/2013 - Diário da República n.º 94/2013, Série I de 2013-05-16](https://diariodarepublica.pt/dr/detalhe/lei/34-2013-261089), em vigor a partir de 2013-06-15

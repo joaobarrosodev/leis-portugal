@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 67.º do/a [Lei n.º 34/2013 - Diário da República n.º 94/2013, Série I de 2013-05-16](https://diariodarepublica.pt/dr/detalhe/lei/34-2013-261089), em vigor a partir de 2013-06-15
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Serviços de segurança privada](artigo-0002.md)
@@ -16,7 +18,11 @@
 
 ### Capítulo II — Pessoal e meios de segurança privada
 
+> Revogado pelo/a Artigo 67.º do/a [Lei n.º 34/2013 - Diário da República n.º 94/2013, Série I de 2013-05-16](https://diariodarepublica.pt/dr/detalhe/lei/34-2013-261089), em vigor a partir de 2013-06-15
+
 #### Secção I — Pessoal de segurança privada
+
+> Revogado pelo/a Artigo 67.º do/a [Lei n.º 34/2013 - Diário da República n.º 94/2013, Série I de 2013-05-16](https://diariodarepublica.pt/dr/detalhe/lei/34-2013-261089), em vigor a partir de 2013-06-15
 
 [Artigo 6.º — Pessoal e funções de vigilância](artigo-0006.md)
 
@@ -32,6 +38,8 @@
 
 #### Secção II — Meios de segurança
 
+> Revogado pelo/a Artigo 67.º do/a [Lei n.º 34/2013 - Diário da República n.º 94/2013, Série I de 2013-05-16](https://diariodarepublica.pt/dr/detalhe/lei/34-2013-261089), em vigor a partir de 2013-06-15
+
 [Artigo 12.º — Contacto permanente](artigo-0012.md)
 
 [Artigo 13.º — Meios de vigilância electrónica](artigo-0013.md)
@@ -44,6 +52,8 @@
 
 #### Secção III — Deveres
 
+> Revogado pelo/a Artigo 67.º do/a [Lei n.º 34/2013 - Diário da República n.º 94/2013, Série I de 2013-05-16](https://diariodarepublica.pt/dr/detalhe/lei/34-2013-261089), em vigor a partir de 2013-06-15
+
 [Artigo 17.º — Dever de colaboração](artigo-0017.md)
 
 [Artigo 18.º — Deveres especiais](artigo-0018.md)
@@ -52,11 +62,15 @@
 
 ### Capítulo III — Conselho de Segurança Privada
 
+> Revogado pelo/a Artigo 67.º do/a [Lei n.º 34/2013 - Diário da República n.º 94/2013, Série I de 2013-05-16](https://diariodarepublica.pt/dr/detalhe/lei/34-2013-261089), em vigor a partir de 2013-06-15
+
 [Artigo 20.º — Natureza e composição](artigo-0020.md)
 
 [Artigo 21.º — Competência](artigo-0021.md)
 
 ### Capítulo IV — Emissão de alvará e de licença
+
+> Revogado pelo/a Artigo 67.º do/a [Lei n.º 34/2013 - Diário da República n.º 94/2013, Série I de 2013-05-16](https://diariodarepublica.pt/dr/detalhe/lei/34-2013-261089), em vigor a partir de 2013-06-15
 
 [Artigo 22.º — Alvará e licença](artigo-0022.md)
 
@@ -78,13 +92,19 @@
 
 ### Capítulo V — Fiscalização
 
+> Revogado pelo/a Artigo 67.º do/a [Lei n.º 34/2013 - Diário da República n.º 94/2013, Série I de 2013-05-16](https://diariodarepublica.pt/dr/detalhe/lei/34-2013-261089), em vigor a partir de 2013-06-15
+
 [Artigo 31.º — Entidades competentes](artigo-0031.md)
 
 [Artigo 32.º — Organização de ficheiros](artigo-0032.md)
 
 ### Capítulo VI — Disposições sancionatórias
 
+> Revogado pelo/a Artigo 67.º do/a [Lei n.º 34/2013 - Diário da República n.º 94/2013, Série I de 2013-05-16](https://diariodarepublica.pt/dr/detalhe/lei/34-2013-261089), em vigor a partir de 2013-06-15
+
 #### Secção i — Crimes
+
+> Revogado pelo/a Artigo 67.º do/a [Lei n.º 34/2013 - Diário da República n.º 94/2013, Série I de 2013-05-16](https://diariodarepublica.pt/dr/detalhe/lei/34-2013-261089), em vigor a partir de 2013-06-15
 
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 38/2008 - Diário da República n.º 153/2008, Série I de 2008-08-08](https://diariodarepublica.pt/dr/detalhe/lei/38-2008-455125), em vigor a partir de 2008-08-13
 
@@ -93,6 +113,8 @@
 [Artigo 32.º-B — Responsabilidade criminal das pessoas colectivas e equiparadas](artigo-0032-b.md)
 
 #### Secção ii — Contra-ordenações
+
+> Revogado pelo/a Artigo 67.º do/a [Lei n.º 34/2013 - Diário da República n.º 94/2013, Série I de 2013-05-16](https://diariodarepublica.pt/dr/detalhe/lei/34-2013-261089), em vigor a partir de 2013-06-15
 
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 38/2008 - Diário da República n.º 153/2008, Série I de 2008-08-08](https://diariodarepublica.pt/dr/detalhe/lei/38-2008-455125), em vigor a partir de 2008-08-13
 
@@ -105,6 +127,8 @@
 [Artigo 36.º — Legislação aplicável](artigo-0036.md)
 
 ### Capítulo VII — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 67.º do/a [Lei n.º 34/2013 - Diário da República n.º 94/2013, Série I de 2013-05-16](https://diariodarepublica.pt/dr/detalhe/lei/34-2013-261089), em vigor a partir de 2013-06-15
 
 [Artigo 37.º — Norma revogatória](artigo-0037.md)
 

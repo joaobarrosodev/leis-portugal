@@ -19,3 +19,5 @@ e) Modelo de uniforme a utilizar pelo pessoal de vigilância, no caso de pedido 
 4 - É dispensada a apresentação de documentos que já constem do processo individual da entidade requerente, quando solicitar autorização para prestar novos tipos de serviços de segurança privada.
 
 5 - A Secretaria-Geral do Ministério da Administração Interna pode, no prazo de 30 dias a contar da data de entrada dos requerimentos, solicitar as informações e os documentos complementares necessários ao esclarecimento dos seus elementos instrutórios.
+
+> Revogado pelo/a Artigo 67.º do/a [Lei n.º 34/2013 - Diário da República n.º 94/2013, Série I de 2013-05-16](https://diariodarepublica.pt/dr/detalhe/lei/34-2013-261089), em vigor a partir de 2013-06-15

@@ -21,3 +21,5 @@ h) Comunicar à Secretaria-Geral do Ministério da Administração Interna as ad
 i) Comunicar à Secretaria-Geral do Ministério da Administração Interna, no prazo de oito dias, a cessação da actividade, para efeitos de cancelamento do alvará ou da licença concedida.
 
 2 - Constitui ainda dever especial das entidades titulares de alvará mencionar o respectivo número na facturação, correspondência e publicidade.
+
+> Revogado pelo/a Artigo 67.º do/a [Lei n.º 34/2013 - Diário da República n.º 94/2013, Série I de 2013-05-16](https://diariodarepublica.pt/dr/detalhe/lei/34-2013-261089), em vigor a partir de 2013-06-15

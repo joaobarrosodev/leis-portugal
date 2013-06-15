@@ -22,4 +22,6 @@ d) Operar as centrais de recepção e monitorização de alarme.
 
 7 - Mediante autorização expressa do membro do Governo responsável pela área da administração interna e por um período delimitado no tempo, o pessoal de vigilância devidamente qualificado para o exercício de funções de controlo de acesso a instalações aeroportuárias e portuárias, bem como a outros locais de acesso vedado ou condicionado ao público que justifiquem protecção reforçada, podem efectuar revistas pessoais e buscas de prevenção e segurança, utilizando meios técnicos adequados, designadamente raquetes de detecção de metais e de explosivos, bem como equipamentos de inspecção não intrusiva de bagagem, com o estrito objectivo de detectar e impedir a entrada de pessoas ou objectos proibidos e substâncias proibidas ou susceptíveis de gerar ou possibilitar actos que ponham em causa a segurança de pessoas e bens.
 
+> Revogado pelo/a Artigo 67.º do/a [Lei n.º 34/2013 - Diário da República n.º 94/2013, Série I de 2013-05-16](https://diariodarepublica.pt/dr/detalhe/lei/34-2013-261089), em vigor a partir de 2013-06-15
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 38/2008 - Diário da República n.º 153/2008, Série I de 2008-08-08](https://diariodarepublica.pt/dr/detalhe/lei/38-2008-455125), em vigor a partir de 2008-08-13

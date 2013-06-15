@@ -16,4 +16,6 @@ a)  Às entidades, pessoas singulares ou colectivas, estabelecidas noutro Estado
 
 b) Às entidades, pessoas singulares ou colectivas, estabelecidas noutro Estado membro da União Europeia, legalmente autorizadas e habilitadas para exercer a actividade de segurança privada nesse Estado, que pretendam exercer a sua actividade em Portugal de forma temporária e não duradoura ao abrigo da liberdade de prestação de serviços.
 
+> Revogado pelo/a Artigo 67.º do/a [Lei n.º 34/2013 - Diário da República n.º 94/2013, Série I de 2013-05-16](https://diariodarepublica.pt/dr/detalhe/lei/34-2013-261089), em vigor a partir de 2013-06-15
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 198/2005 - Diário da República n.º 216/2005, Série I-A de 2005-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2005-584642), produz efeitos a partir de 2004-03-22

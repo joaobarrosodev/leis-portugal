@@ -8,4 +8,6 @@
 
 4 - Os modelos dos cartões profissionais do pessoal de vigilância referidos no n.º 1 são aprovados por portaria do Ministro da Administração Interna.
 
+> Revogado pelo/a Artigo 67.º do/a [Lei n.º 34/2013 - Diário da República n.º 94/2013, Série I de 2013-05-16](https://diariodarepublica.pt/dr/detalhe/lei/34-2013-261089), em vigor a partir de 2013-06-15
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 198/2005 - Diário da República n.º 216/2005, Série I-A de 2005-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2005-584642), produz efeitos a partir de 2004-03-22

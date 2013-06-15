@@ -7,3 +7,5 @@
 3 - Nos lugares objecto de vigilância com recurso aos meios previstos nos números anteriores é obrigatória a afixação em local bem visível de um aviso com os seguintes dizeres, consoante o caso, «Para sua protecção, este lugar encontra-se sob vigilância de um circuito fechado de televisão» ou «Para sua protecção, este lugar encontra-se sob vigilância de um circuito fechado de televisão, procedendo-se à gravação de imagem e som», seguido de símbolo identificativo.
 
 4 - A autorização para a utilização dos meios de vigilância electrónica nos termos do presente diploma não prejudica a aplicação do regime geral em matéria de protecção de dados previsto na Lei n.º 67/98, de 26 de Outubro, designadamente em matéria de direito de acesso, informação, oposição de titulares e regime sancionatório.
+
+> Revogado pelo/a Artigo 67.º do/a [Lei n.º 34/2013 - Diário da República n.º 94/2013, Série I de 2013-05-16](https://diariodarepublica.pt/dr/detalhe/lei/34-2013-261089), em vigor a partir de 2013-06-15

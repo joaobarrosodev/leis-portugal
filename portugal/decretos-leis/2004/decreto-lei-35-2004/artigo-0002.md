@@ -11,3 +11,5 @@ c) A exploração e a gestão de centrais de recepção e monitorização de ala
 d) O transporte, a guarda, o tratamento e a distribuição de valores.
 
 2 - A prestação dos serviços previstos no número anterior obriga as entidades de segurança privada a possuírem instalações e meios materiais e humanos adequados ao exercício da sua actividade, cujos requisitos mínimos e regime sancionatório são definidos por portaria do Ministro da Administração Interna, sem prejuízo do estabelecido no presente diploma.
+
+> Revogado pelo/a Artigo 67.º do/a [Lei n.º 34/2013 - Diário da República n.º 94/2013, Série I de 2013-05-16](https://diariodarepublica.pt/dr/detalhe/lei/34-2013-261089), em vigor a partir de 2013-06-15
