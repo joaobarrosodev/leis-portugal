@@ -2,6 +2,8 @@
 
 [Diploma](preambulo.md)
 
+### Capítulo I — Investigação criminal
+
 [Artigo 1.º — Definição](artigo-0001.md)
 
 [Artigo 2.º — Direcção da investigação criminal](artigo-0002.md)

@@ -70,7 +70,9 @@ l) Informáticos e praticados com recurso a tecnologia informática;
 
 m) Tráfico e viciação de veículos e tráfico de armas;
 
-n) Conexos com os crimes referidos nas alíneas d), j) e l).
+n) Relativos ao exercício ilícito da atividade de segurança privada;
+
+o) Conexos com os crimes referidos nas alíneas d), j) e l).
 
 4 - Compete também à Polícia Judiciária, sem prejuízo das competências da Unidade de Acção Fiscal da Guarda Nacional Republicana, do Serviço de Estrangeiros e Fronteiras e da Comissão do Mercado dos Valores Mobiliários, a investigação dos seguintes crimes:
 
@@ -88,4 +90,4 @@ e) Relativos ao mercado de valores mobiliários.
 
 6 - Ressalva-se do disposto no presente artigo a competência reservada da Polícia Judiciária Militar em matéria de investigação criminal, nos termos do respectivo Estatuto, sendo aplicável o mecanismo previsto no n.º 3 do artigo 8.º
 
-> Nota: [Artigo 7.º, Lei n.º 73/2021 - Diário da República n.º 220/2021, Série I de 2021-11-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808) As alterações introduzidas no presente artigo produzem efeitos apenas a partir da entrada em vigor do decreto-lei a que se refere a alínea a) do n.º 1 do art.º 3.º, da Lei n.º 73/2021, nos termos do art.º 14.º-A do mesmo diploma, aditado pela Lei n.º 11/2022.
+> Alterado pelo/a Artigo 63.º do/a [Lei n.º 34/2013 - Diário da República n.º 94/2013, Série I de 2013-05-16](https://diariodarepublica.pt/dr/detalhe/lei/34-2013-261089), em vigor a partir de 2013-06-15
