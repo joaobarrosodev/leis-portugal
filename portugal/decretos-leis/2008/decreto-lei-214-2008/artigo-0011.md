@@ -1,3 +1,5 @@
 ###### Artigo 11.º — Cadastro das actividades pecuárias
 
 A informação disponibilizada no âmbito do processo de autorização, ou de alteração do exercício das actividades pecuárias, é objecto de tratamento, tendo em vista a gestão partilhada do processo e a manutenção actualizada dos registos das actividades pecuárias, a assegurar no âmbito do Sistema Nacional de Identificação e Registo Animal (SNIRA), criado pelo Decreto-Lei n.º 142/2006, de 27 de Julho, sendo o acesso a esta aplicação disponibilizado às entidades que participam no processo de autorização ou de alteração do exercício das actividades pecuárias e de fiscalização da aplicação do presente decreto-lei, bem como à autoridade nacional da água, sendo de considerar a sua articulação com o Sistema Nacional de Informação dos Títulos de Utilização dos Recursos Hídricos - SNITURH, previsto na Lei n.º 58/2005, de 29 de Dezembro, e no Decreto-Lei n.º 226-A/2007, de 31 de Maio.
+
+> Revogado pelo/a Artigo 67.º do/a [Decreto-Lei n.º 81/2013 - Diário da República n.º 113/2013, Série I de 2013-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2013-496729), em vigor a partir de 2013-06-15

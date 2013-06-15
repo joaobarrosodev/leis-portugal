@@ -10,4 +10,6 @@
 
 5 - A regularização de uma actividade pecuária que tenha obtido o título provisório pode também ser determinada no âmbito da sua vigência, pela entidade coordenadora, por sua iniciativa ou por solicitação à entidade coordenadora de qualquer das entidades que participam no referido grupo de trabalho, ou se forem observadas reclamações ou infracções associadas ao exercício da actividade pecuária, aplicando-se os procedimentos que venham a ser decididos.
 
+> Revogado pelo/a Artigo 67.º do/a [Decreto-Lei n.º 81/2013 - Diário da República n.º 113/2013, Série I de 2013-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2013-496729), em vigor a partir de 2013-06-15
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 78/2010 - Diário da República n.º 122/2010, Série I de 2010-06-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2010-334894), em vigor a partir de 2010-06-30

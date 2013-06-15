@@ -17,3 +17,5 @@ f) O encerramento total ou parcial da actividade pecuária.
 2 - As sanções acessórias referidas nas alíneas b) a f) do número anterior têm a duração máxima de dois anos contados da decisão condenatória definitiva e o reinício da actividade fica dependente de autorização expressa da autoridade competente, a qual não pode ser concedida enquanto não se verificar que a actividade pecuária reúne todos os requisitos para manutenção do exercício da actividade e da respectiva licença, título ou registo.
 
 3 - As sanções acessórias previstas nas alíneas a), c) e e) do n.º 1, quando aplicadas a actividades pecuárias da classe 1, são publicitadas pela autoridade que aplicou a coima, a expensas do infractor.
+
+> Revogado pelo/a Artigo 67.º do/a [Decreto-Lei n.º 81/2013 - Diário da República n.º 113/2013, Série I de 2013-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2013-496729), em vigor a partir de 2013-06-15

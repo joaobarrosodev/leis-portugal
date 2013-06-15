@@ -39,3 +39,5 @@ r) Portaria n.º 455/98, de 29 de Julho, que estabelece o Regulamento do Registo
 s) Portaria n.º 1057/2006, de 25 de Setembro, relativamente às taxas aplicáveis sobre as actividades pecuárias abrangidas pelo presente decreto-lei;
 
 t) Portaria n.º 107/2007, de 23 de Janeiro, relativamente às taxas aplicáveis ao licenciamento das explorações de bovinos.
+
+> Revogado pelo/a Artigo 67.º do/a [Decreto-Lei n.º 81/2013 - Diário da República n.º 113/2013, Série I de 2013-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2013-496729), em vigor a partir de 2013-06-15

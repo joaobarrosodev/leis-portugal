@@ -19,3 +19,5 @@ f) Promover as medidas de profilaxia e vigilância da saúde legalmente estabele
 g) Adoptar as medidas necessárias para evitar riscos em matéria de segurança e poluição, por forma que o local de actividade pecuária seja colocado em estado aceitável na altura da desactivação definitiva da actividade pecuária.
 
 3 - Sempre que seja detectada alguma anomalia no funcionamento da exploração, o produtor deve tomar as medidas adequadas para corrigir a situação, prioritariamente na fonte, dos danos causados ao ambiente e, se necessário, proceder à suspensão da actividade, devendo imediatamente comunicar esse facto à entidade coordenadora, que pode determinar medidas de correcção ou de recuperação.
+
+> Revogado pelo/a Artigo 67.º do/a [Decreto-Lei n.º 81/2013 - Diário da República n.º 113/2013, Série I de 2013-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2013-496729), em vigor a partir de 2013-06-15

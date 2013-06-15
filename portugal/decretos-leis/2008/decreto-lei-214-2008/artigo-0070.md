@@ -16,4 +16,6 @@ c) Aos actos previstos nos regimes jurídicos de servidões administrativas e re
 
 5 - Se a possibilidade da respectiva permanência no local for admitida, a entidade coordenadora pode agendar uma vistoria de reexame global da actividade pecuária, sendo aplicável, com as necessárias adaptações, o disposto no artigo 45.º, sendo para esta convocados todos os elementos do grupo de trabalho.
 
+> Revogado pelo/a Artigo 67.º do/a [Decreto-Lei n.º 81/2013 - Diário da República n.º 113/2013, Série I de 2013-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2013-496729), em vigor a partir de 2013-06-15
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 316/2009 - Diário da República n.º 210/2009, Série I de 2009-10-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2009-483397), em vigor a partir de 2009-11-03

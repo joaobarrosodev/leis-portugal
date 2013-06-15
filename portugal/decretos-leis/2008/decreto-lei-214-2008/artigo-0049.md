@@ -28,6 +28,8 @@ d) À validade do título de utilização dos recursos hídricos, quando aplicá
 
 6 - Nas situações em que o produtor não coincida com o titular da licença da actividade pecuária, a responsabilidade pelo cumprimento das obrigações referidas nos números anteriores é solidária relativamente aos núcleos de produção utilizados pelo produtor.
 
+> Revogado pelo/a Artigo 67.º do/a [Decreto-Lei n.º 81/2013 - Diário da República n.º 113/2013, Série I de 2013-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2013-496729), em vigor a partir de 2013-06-15
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 316/2009 - Diário da República n.º 210/2009, Série I de 2009-10-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2009-483397), em vigor a partir de 2009-11-03
 
 > Retificado pelo/a [Declaração de Rectificação n.º 1-A/2009 - Diário da República n.º 6/2009, 1º Suplemento, Série I de 2009-01-09](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/1-a-2009-144795), produz efeitos a partir de 2009-02-08

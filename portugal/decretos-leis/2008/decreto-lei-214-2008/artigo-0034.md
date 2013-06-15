@@ -25,3 +25,5 @@ c) Decisão desfavorável da CCDR em razão de localização.
 5 - Se forem verificadas desconformidades passíveis de correcção, a entidade coordenadora deve proferir decisão favorável condicionada e fixar um prazo para execução das correcções necessárias, findo o qual pode ser agendada vistoria para verificação do cumprimento das condições estabelecidas.
 
 6 - A decisão final sobre a declaração prévia é comunicada, no prazo de cinco dias, ao requerente e a todas as entidades que se pronunciaram no procedimento.
+
+> Revogado pelo/a Artigo 67.º do/a [Decreto-Lei n.º 81/2013 - Diário da República n.º 113/2013, Série I de 2013-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2013-496729), em vigor a partir de 2013-06-15

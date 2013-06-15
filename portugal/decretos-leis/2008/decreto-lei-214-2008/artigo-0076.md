@@ -6,4 +6,6 @@
 
 3 - Todos os actos praticados no âmbito da instrução dos pedidos de instalação, que tenham sido realizados durante a vigência das normas mencionadas no número anterior, e caso cumpram os requisitos previstos naquelas, consideram-se correctamente instruídos e os respectivos processos passíveis de licenciamento pela entidade competente prevista no presente diploma.
 
+> Revogado pelo/a Artigo 67.º do/a [Decreto-Lei n.º 81/2013 - Diário da República n.º 113/2013, Série I de 2013-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2013-496729), em vigor a partir de 2013-06-15
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 78/2010 - Diário da República n.º 122/2010, Série I de 2010-06-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2010-334894), em vigor a partir de 2010-06-30

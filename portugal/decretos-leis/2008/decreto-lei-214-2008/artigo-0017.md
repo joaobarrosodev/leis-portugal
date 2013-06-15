@@ -11,3 +11,5 @@
 5 - O recibo comprovativo do recebimento do pedido de autorização de instalação identifica os condicionamentos aplicáveis, bem como as entidades cuja consulta é obrigatória.
 
 6 - Por opção do requerente, o procedimento de avaliação de impacte ambiental relativo a projecto de execução bem como os procedimentos de aprovação do relatório de segurança e de emissão de título de utilização de recursos hídricos, nos termos do Decreto-Lei n.º 226-A/2007, de 31 de Maio, podem ser iniciados junto da entidade coordenadora e decorrer em simultâneo com o procedimento de autorização prévia a que se refere o presente capítulo.
+
+> Revogado pelo/a Artigo 67.º do/a [Decreto-Lei n.º 81/2013 - Diário da República n.º 113/2013, Série I de 2013-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2013-496729), em vigor a partir de 2013-06-15

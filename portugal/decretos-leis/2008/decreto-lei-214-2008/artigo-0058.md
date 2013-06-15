@@ -27,3 +27,5 @@ j) Apreciação dos pedidos de regularização das actividades pecuárias.
 3 - O pagamento das taxas é efectuado após a emissão das guias respectivas, excepto nos actos previstos nas alíneas a), b), g), i) e j) do n.º 1, em que é efectuado por autoliquidação previamente à apresentação do respectivo pedido.
 
 4 - As despesas a realizar com colheitas de amostras, ensaios laboratoriais ou quaisquer outras avaliações necessárias para apreciação das condições do exercício da actividade de uma actividade pecuária constituem encargo das entidades que as tenham promovido, salvo se decorrerem de obrigações legais ou se se verificar inobservância das prescrições técnicas obrigatórias, caso em que os encargos são suportados pelo produtor.
+
+> Revogado pelo/a Artigo 67.º do/a [Decreto-Lei n.º 81/2013 - Diário da República n.º 113/2013, Série I de 2013-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2013-496729), em vigor a partir de 2013-06-15

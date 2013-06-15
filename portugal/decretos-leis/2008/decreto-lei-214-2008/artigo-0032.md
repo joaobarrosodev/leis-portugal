@@ -9,3 +9,5 @@ b) Relatórios técnicos, elaborados por entidade ou entidades acreditadas para 
 2 - Os relatórios elaborados por entidade acreditada relativos à avaliação da conformidade com a legislação aplicável estão sujeitos ao disposto no n.º 2 do artigo 18.º
 
 3 - A decisão sobre a declaração prévia não depende da realização de vistoria prévia.
+
+> Revogado pelo/a Artigo 67.º do/a [Decreto-Lei n.º 81/2013 - Diário da República n.º 113/2013, Série I de 2013-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2013-496729), em vigor a partir de 2013-06-15

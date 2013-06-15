@@ -9,3 +9,5 @@
 4 - Não havendo lugar a consultas obrigatórias, o despacho de convite ao aperfeiçoamento deve ser proferido nos 10 dias subsequentes à apresentação da declaração prévia, suspendendo-se o prazo para a decisão até à recepção dos elementos adicionais solicitados.
 
 5 - Tendo sido proferido despacho de convite ao aperfeiçoamento, o requerente dispõe de um prazo máximo de 20 dias para corrigir ou completar a declaração, sob pena de indeferimento liminar.
+
+> Revogado pelo/a Artigo 67.º do/a [Decreto-Lei n.º 81/2013 - Diário da República n.º 113/2013, Série I de 2013-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2013-496729), em vigor a partir de 2013-06-15

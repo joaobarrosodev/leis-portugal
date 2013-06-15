@@ -21,3 +21,5 @@ c) Não estiver acompanhado dos elementos instrutórios cuja junção é obrigat
 7 - O exercício da actividade pecuária abrangida pela obrigação de registo não prejudica a eventual obtenção de título de utilização de recursos hídricos ou do título de utilização das edificações nem a apreciação da conformidade do uso agro-pecuário com os instrumentos de gestão territorial.
 
 8 - Ao regime previsto neste capítulo aplica-se o disposto no artigo 31.º
+
+> Revogado pelo/a Artigo 67.º do/a [Decreto-Lei n.º 81/2013 - Diário da República n.º 113/2013, Série I de 2013-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2013-496729), em vigor a partir de 2013-06-15

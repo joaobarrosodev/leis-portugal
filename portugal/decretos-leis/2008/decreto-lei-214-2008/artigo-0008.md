@@ -27,3 +27,5 @@ i) Disponibilizar informação sobre o andamento do processo através do sistema
 4 - O acto de designação do gestor do processo contém a determinação das competências que lhe são delegadas e não está sujeito aos requisitos estabelecidos no n.º 2 do artigo 37.º do Código do Procedimento Administrativo.
 
 5 - A entidade coordenadora deve aplicar no exercício das suas funções e sem prejuízo das competências próprias as normas técnicas emanadas pelo Gabinete de Planeamento e Políticas (GPP) produzidas em articulação com a Agência Portuguesa do Ambiente (APA) e o Instituto da Água, I. P. (INAG, I. P.), bem como a DGV, no que respeita à actividade pecuária, e a Direcção-Geral de Agricultura e Desenvolvimento Rural (DGADR) no que respeita à gestão de efluentes pecuários.
+
+> Revogado pelo/a Artigo 67.º do/a [Decreto-Lei n.º 81/2013 - Diário da República n.º 113/2013, Série I de 2013-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2013-496729), em vigor a partir de 2013-06-15

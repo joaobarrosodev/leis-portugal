@@ -11,3 +11,5 @@
 5 - O recibo comprovativo do recebimento da declaração prévia identifica os condicionamentos aplicáveis, bem como as entidades cuja consulta é obrigatória.
 
 6 - Por opção do requerente, os procedimentos de emissão de título de utilização de recursos hídricos, título de emissão de gases com efeito de estufa em instalações não sujeitas a licença ambiental, de operações de gestão de resíduos ou outros títulos, licenças ou autorizações previstos em legislação específica podem ser iniciados junto da entidade coordenadora e decorrer em simultâneo com o procedimento de declaração prévia a que se refere o presente capítulo.
+
+> Revogado pelo/a Artigo 67.º do/a [Decreto-Lei n.º 81/2013 - Diário da República n.º 113/2013, Série I de 2013-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2013-496729), em vigor a partir de 2013-06-15

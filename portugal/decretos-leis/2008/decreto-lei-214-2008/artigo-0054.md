@@ -34,4 +34,6 @@ o) O incumprimento das normas constantes da portaria referida no n.º 3 do artig
 
 3 - A negligência é punível, sendo os limites máximos e mínimos das coimas reduzidos a metade.
 
+> Revogado pelo/a Artigo 67.º do/a [Decreto-Lei n.º 81/2013 - Diário da República n.º 113/2013, Série I de 2013-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2013-496729), em vigor a partir de 2013-06-15
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 45/2011 - Diário da República n.º 60/2011, Série I de 2011-03-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2011-277655), em vigor a partir de 2011-03-30, produz efeitos a partir de 2011-01-01

@@ -9,3 +9,5 @@
 4 - No prazo de 60 dias contados a partir da data da comunicação prevista no número anterior, o requerente apresenta à entidade coordenadora um relatório sobre as modificações ou ampliações entretanto introduzidas na actividade pecuária e que não corresponderam a uma alteração da actividade pecuária, nos termos previstos no presente decreto-lei.
 
 5 - É aplicável às vistorias de reexame a disciplina estabelecida nos artigos 23.º e 24.º, com as devidas adaptações.
+
+> Revogado pelo/a Artigo 67.º do/a [Decreto-Lei n.º 81/2013 - Diário da República n.º 113/2013, Série I de 2013-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2013-496729), em vigor a partir de 2013-06-15

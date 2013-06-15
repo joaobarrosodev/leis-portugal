@@ -13,3 +13,5 @@
 6 - Exercida a faculdade prevista no número anterior, a entidade coordenadora analisa o pedido formulado pela entidade consultada, podendo, quando o considere pertinente, determinar ao requerente a junção ao processo dos elementos solicitados, nos termos regulados no artigo seguinte, ou indeferir, fundamentadamente, aquele pedido.
 
 7 - O prazo para pronúncia suspende-se na data em que é recebida pela entidade coordenadora a solicitação mencionada no n.º 5, retomando o seu curso com a recepção pela entidade consultada dos elementos adicionais solicitados ou da notificação do respectivo indeferimento.
+
+> Revogado pelo/a Artigo 67.º do/a [Decreto-Lei n.º 81/2013 - Diário da República n.º 113/2013, Série I de 2013-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2013-496729), em vigor a partir de 2013-06-15

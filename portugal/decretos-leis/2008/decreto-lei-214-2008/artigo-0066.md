@@ -14,6 +14,8 @@
 
 7 - O prazo previsto no n.º 1 não prejudica a obrigatoriedade de cumprimento do disposto no artigo 10.º da Portaria n.º 631/2009, de 9 de Junho, bem como dos condicionalismos legais e regulamentares aplicáveis à actividade pecuária, designadamente em matéria de segurança, higiene e saúde no trabalho, ambiente, bem-estar animal e condições hígio-sanitárias, e recursos hídricos.
 
+> Revogado pelo/a Artigo 67.º do/a [Decreto-Lei n.º 81/2013 - Diário da República n.º 113/2013, Série I de 2013-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2013-496729), em vigor a partir de 2013-06-15
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 59/2013 - Diário da República n.º 88/2013, Série I de 2013-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2013-260886), em vigor a partir de 2013-05-09, produz efeitos a partir de 2013-04-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 107/2011 - Diário da República n.º 220/2011, Série I de 2011-11-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2011-146214), em vigor a partir de 2011-11-21, produz efeitos a partir de 2011-10-01

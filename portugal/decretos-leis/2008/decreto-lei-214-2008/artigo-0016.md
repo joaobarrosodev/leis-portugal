@@ -9,3 +9,5 @@
 4 - A decisão global e vinculativa emitida pela CCDR substitui a consulta às entidades da administração central que se devam pronunciar sobre a operação urbanística em razão da localização, no âmbito do RJUE.
 
 5 - Sempre que se aplique o regime jurídico de avaliação de impacte ambiental ou o regime de prevenção de acidentes graves que envolvam substâncias perigosas, a consulta de entidades da administração central que se devam pronunciar em razão de localização é efectuada no âmbito daqueles regimes.
+
+> Revogado pelo/a Artigo 67.º do/a [Decreto-Lei n.º 81/2013 - Diário da República n.º 113/2013, Série I de 2013-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2013-496729), em vigor a partir de 2013-06-15

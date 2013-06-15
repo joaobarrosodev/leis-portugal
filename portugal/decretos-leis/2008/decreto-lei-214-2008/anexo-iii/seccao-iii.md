@@ -21,3 +21,5 @@ Indicação da origem da água utilizada na exploração pecuária;
 Identificação dos destinos previstos para os efluentes pecuários produzidos ou de outros efluentes das actividades pecuárias (se aplicável);
 
 C) Comprovativo do pagamento da taxa que for devida nos termos do REAP.
+
+> Revogado pelo/a Artigo 67.º do/a [Decreto-Lei n.º 81/2013 - Diário da República n.º 113/2013, Série I de 2013-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2013-496729), em vigor a partir de 2013-06-15

@@ -13,3 +13,5 @@ a) Conduzidos ao matadouro e abatidos, caso sejam aprovados para consumo e o val
 b) Destruídos nos termos da legislação em vigor, se não for possível assegurar a segurança sanitária dos animais, na perspectiva da sua aprovação para consumo.
 
 5 - A entidade coordenadora deve cooperar com outras entidades, nomeadamente, no âmbito do ordenamento do território, de defesa da saúde pública e do ambiente, no sentido de implementar as medidas cautelares antes previstas, de forma a assegurar o cumprimento da legislação própria desses sectores.
+
+> Revogado pelo/a Artigo 67.º do/a [Decreto-Lei n.º 81/2013 - Diário da República n.º 113/2013, Série I de 2013-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2013-496729), em vigor a partir de 2013-06-15

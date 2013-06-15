@@ -9,3 +9,5 @@ a) Pedido de informação prévia sobre a operação urbanística, não estando 
 b) Pedido de licença ou comunicação prévia, mas a câmara municipal só pode decidir depois de proferida a decisão favorável ou favorável condicionada sobre o pedido de autorização ou sobre a declaração prévia de actividade pecuária, ou emitida a certidão comprovativa do respectivo deferimento tácito.
 
 3 - Nas actividades pecuárias referidas no número anterior, o requerente apresenta obrigatoriamente pedido de informação prévia sobre a operação urbanística à câmara municipal competente sempre que, nos termos de instrumento de gestão territorial ou de licença ou comunicação prévia de loteamento, a actividade pecuária se situe em área que não admita expressamente o uso pretendido.
+
+> Revogado pelo/a Artigo 67.º do/a [Decreto-Lei n.º 81/2013 - Diário da República n.º 113/2013, Série I de 2013-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2013-496729), em vigor a partir de 2013-06-15

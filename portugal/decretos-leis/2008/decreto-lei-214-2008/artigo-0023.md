@@ -15,3 +15,5 @@ b) Qualquer dia de determinado período, que não deve exceder uma semana, e nes
 5 - Se após a apresentação do pedido de licença de exploração for também determinada a realização de vistoria no âmbito do RJUE, o requerente pode solicitar à entidade coordenadora que seja agendada uma única vistoria, a qual convocará a câmara municipal competente nos termos do n.º 2.
 
 6 - A realização de uma vistoria única nos termos do número anterior não prejudica o disposto no n.º 6 do artigo 65.º do RJUE.
+
+> Revogado pelo/a Artigo 67.º do/a [Decreto-Lei n.º 81/2013 - Diário da República n.º 113/2013, Série I de 2013-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2013-496729), em vigor a partir de 2013-06-15

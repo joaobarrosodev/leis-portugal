@@ -19,3 +19,5 @@
 9 - Se for emitida uma decisão desfavorável ao pedido de regularização da exploração pecuária em causa, a entidade coordenadora, mediante decisão fundamentada no parecer do grupo de trabalho, determina o encerramento da actividade num prazo a fixar, mas que não deve exceder um máximo de 18 meses, bem como estabelece as condições que devem ser asseguradas pelo titular até ao encerramento definitivo da actividade pecuária, devendo nesse período ser efectuado acompanhamento que verifique o cumprimento do estabelecido.
 
 10 - Se for verificado o não cumprimento das condições referidas nos números anteriores, a entidade coordenadora determina o encerramento da actividade pecuária, nos termos das medidas cautelares previstas no artigo 52.º
+
+> Revogado pelo/a Artigo 67.º do/a [Decreto-Lei n.º 81/2013 - Diário da República n.º 113/2013, Série I de 2013-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2013-496729), em vigor a partir de 2013-06-15

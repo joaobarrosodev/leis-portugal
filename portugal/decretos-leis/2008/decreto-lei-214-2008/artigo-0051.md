@@ -11,3 +11,5 @@
 5 - Quando qualquer das entidades competentes detectar o incumprimento das normas constantes no presente decreto-lei e portarias complementares, que sejam da sua competência, deve notificar o produtor e informar a respectiva entidade coordenadora, estabelecendo um prazo para a correcção das irregularidades verificadas.
 
 6 - A não regularização das situações referidas no número anterior no prazo estabelecido, deve a entidade competente notificar a entidade coordenadora para determinar a suspensão da actividade, no todo ou em parte, que foi considerada em incumprimento.
+
+> Revogado pelo/a Artigo 67.º do/a [Decreto-Lei n.º 81/2013 - Diário da República n.º 113/2013, Série I de 2013-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2013-496729), em vigor a partir de 2013-06-15

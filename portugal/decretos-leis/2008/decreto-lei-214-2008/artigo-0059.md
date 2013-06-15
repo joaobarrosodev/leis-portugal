@@ -25,3 +25,5 @@ c) O valor remanescente é rateado em partes iguais pelas entidades intervenient
 7 - No caso de actividades pecuárias da classe 3, as receitas provenientes da aplicação das taxas resultantes do registo ou da alteração de registo da actividade pecuária são cobradas e arrecadadas pela entidade que tenha assegurado o respectivo procedimento.
 
 8 - A entidade coordenadora deve assegurar a transferência para as demais entidades, por transferência bancária ou cheque, das respectivas participações na receita, com uma relação discriminada dos processos a que se referem, até ao dia 10 do mês seguinte.
+
+> Revogado pelo/a Artigo 67.º do/a [Decreto-Lei n.º 81/2013 - Diário da República n.º 113/2013, Série I de 2013-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2013-496729), em vigor a partir de 2013-06-15

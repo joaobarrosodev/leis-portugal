@@ -9,3 +9,5 @@ a) Termo de responsabilidade do responsável técnico do projecto no qual este d
 b) Título de utilização das edificações ou cópia do pedido de autorização de utilização apresentado à câmara municipal territorialmente competente.
 
 3 - Considera-se que a data do pedido de licença de exploração é a data aposta no respectivo recibo comprovativo de recebimento que a entidade coordenadora emite em papel ou através de dispositivo do sistema de informação no momento do pagamento da taxa prevista no artigo 58.º
+
+> Revogado pelo/a Artigo 67.º do/a [Decreto-Lei n.º 81/2013 - Diário da República n.º 113/2013, Série I de 2013-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2013-496729), em vigor a partir de 2013-06-15

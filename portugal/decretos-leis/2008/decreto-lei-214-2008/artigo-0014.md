@@ -5,3 +5,5 @@
 2 - Compete à entidade coordenadora acompanhar o cumprimento do disposto no número anterior, sem prejuízo das competências próprias das entidades às quais caiba a tutela do objecto do acordo ou contrato.
 
 3 - As entidades coordenadoras podem estabelecer acordos com organizações associativas de produtores ou outras no sentido de estas promoverem a divulgação e cooperação no âmbito do REAP, nomeadamente no âmbito do recenseamento, consulta e actualização dos registos das actividades pecuárias.
+
+> Revogado pelo/a Artigo 67.º do/a [Decreto-Lei n.º 81/2013 - Diário da República n.º 113/2013, Série I de 2013-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2013-496729), em vigor a partir de 2013-06-15

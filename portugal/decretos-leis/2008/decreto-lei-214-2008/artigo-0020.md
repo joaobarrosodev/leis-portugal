@@ -25,3 +25,5 @@ g) Decisão desfavorável da CCDR em razão da localização.
 5 - A decisão da entidade coordenadora sobre o pedido de autorização pode ser proferida antes da decisão final nos procedimentos de licença ambiental, de título de utilização de recursos hídricos ou de título de emissão de gases com efeito de estufa, que são apenas condição da licença de exploração do estabelecimento.
 
 6 - A decisão é comunicada e disponibilizada, no prazo de cinco dias após a respectiva prolação, a todas as entidades públicas com intervenção no procedimento, ao requerente e à câmara municipal territorialmente competente.
+
+> Revogado pelo/a Artigo 67.º do/a [Decreto-Lei n.º 81/2013 - Diário da República n.º 113/2013, Série I de 2013-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2013-496729), em vigor a partir de 2013-06-15

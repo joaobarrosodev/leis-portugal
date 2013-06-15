@@ -21,3 +21,5 @@ b) A entidade coordenadora considerar, em decisão fundamentada, que da alteraç
 c) Da alteração da actividade pecuária da classe 3 que implique a sua classificação como actividade pecuária da classe 2.
 
 4 - As alterações das actividades pecuárias não abrangidas pelos números anteriores ficam sujeitas a mera notificação à entidade coordenadora, nos termos dos artigos 42.º e 43.º
+
+> Revogado pelo/a Artigo 67.º do/a [Decreto-Lei n.º 81/2013 - Diário da República n.º 113/2013, Série I de 2013-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2013-496729), em vigor a partir de 2013-06-15

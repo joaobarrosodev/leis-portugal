@@ -25,3 +25,5 @@ h) Outras entidades previstas em legislação específica.
 4 - Na falta de parecer expresso da entidade consultada, disponibilizado à entidade coordenadora no prazo previsto no presente decreto-lei, considera-se que a entidade se pronunciou em sentido favorável à pretensão do requerente.
 
 5 - Os pareceres, autorizações ou aprovações legalmente exigidos podem ser previamente solicitados junto das entidades competentes e entregues com o pedido de autorização ou de declaração prévia, não havendo lugar a nova pronúncia, desde que não haja decorrido mais de um ano após a emissão daqueles pareceres, autorizações ou aprovações ou, tendo-se esgotado este prazo, não se tenham alterado os respectivos pressupostos de facto ou de direito.
+
+> Revogado pelo/a Artigo 67.º do/a [Decreto-Lei n.º 81/2013 - Diário da República n.º 113/2013, Série I de 2013-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2013-496729), em vigor a partir de 2013-06-15

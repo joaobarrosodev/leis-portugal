@@ -285,3 +285,5 @@ Data da saída.
 Declaração de alteração do efectivo e de existências
 
 Os titulares de explorações que detenham animais de outras espécies são obrigados a declarar periodicamente as alterações aos seus efectivos, bem como a proceder anualmente à declaração de existências de acordo com procedimentos a estabelecer por despacho do director-geral de Veterinária.»
+
+> Revogado pelo/a Artigo 67.º do/a [Decreto-Lei n.º 81/2013 - Diário da República n.º 113/2013, Série I de 2013-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2013-496729), em vigor a partir de 2013-06-15
