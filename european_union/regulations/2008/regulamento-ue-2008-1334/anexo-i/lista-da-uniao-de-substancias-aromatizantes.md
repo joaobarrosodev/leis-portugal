@@ -31,12 +31,12 @@ Coluna 7 (Restrições de utilização): a utilização das substâncias aromati
 | 10 | Ovos e ovoprodutos |
 | 11 | Açúcares, xaropes, mel e edulcorantes de mesa |
 | 12 | Sais, especiarias, sopas, molhos, saladas e produtos proteicos |
-| 13 | Géneros alimentícios destinados a uma alimentação especial, tal como definidos na Diretiva 2009/39/CE [(^1^)](http://publications.europa.eu/resource/cellar/0dfbb3b5-b6c5-499a-b0fe-6448a96664da.0018.03/DOC_1#E0022) |
+| 13 | Géneros alimentícios destinados a uma alimentação especial, tal como definidos na Diretiva 2009/39/CE [(^1^)](http://publications.europa.eu/resource/cellar/50144ee2-0600-4547-baf9-878a43c9e5f2.0018.03/DOC_1#E0022) |
 | 14.1 | Bebidas não-alcoólicas |
 | 14.2 | Bebidas alcoólicas, incluindo os sucedâneos sem álcool ou de baixo teor alcoólico |
 | 15 | Aperitivos e salgadinhos prontos a comer |
 | 16 | Sobremesas, exceto produtos abrangidos pelas categorias 1, 3 e 4 |
-| 17 | Suplementos alimentares, tal como definidos na Diretiva 2002/46/CE do Parlamento Europeu e do Conselho [(^2^)](http://publications.europa.eu/resource/cellar/0dfbb3b5-b6c5-499a-b0fe-6448a96664da.0018.03/DOC_1#E0023), exceto suplementos alimentares destinados a lactentes e crianças jovens |
+| 17 | Suplementos alimentares, tal como definidos na Diretiva 2002/46/CE do Parlamento Europeu e do Conselho [(^2^)](http://publications.europa.eu/resource/cellar/50144ee2-0600-4547-baf9-878a43c9e5f2.0018.03/DOC_1#E0023), exceto suplementos alimentares destinados a lactentes e crianças jovens |
 | 18 | Géneros alimentícios transformados não abrangidos pelas categorias 1 a 17, exceto géneros alimentícios destinados a lactentes e crianças jovens |
 | (^1^)JO L 124 de 20.5.2009, p. 21. (^2^)JO L 183 de 12.7.2002, p. 51. |  |
 
@@ -2437,7 +2437,8 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 15.021 | 2-Etoxitiazole | 15679-19-3 | 1056 | 11611 |  |  |  | AESA |
 | 15.022 | 2-(sec-Butil)tiazole | 18277-27-5 | 1033 | 11598 |  |  |  | AESA |
 | 15.023 | 4,5-Di-hidro-2-metiltiofen-3(2H)-ona | 13679-85-1 | 499 | 11601 |  |  |  | CMPAA |
-| 15.024 | 3-Acetil-2,5-dimetiltiofeno | 2530-10-1 | 1051 | 11603 |  |  | 2 | AESA |
+| [▼M2](http://publications.europa.eu/resource/celex/32013R0545) ————— |  |  |  |  |  |  |  |  |
+| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 15.025 | 3,5-Dimetil-1,2,4-tritiolano | 23654-92-4 | 573 | 11883 |  |  |  | CMPAA |
 | 15.026 | 2-Isopropil-4-metiltiazole | 15679-13-7 | 1037 |  |  |  |  | AESA |
 | 15.027 | 2-Propioniltiazole | 43039-98-1 | 1042 |  |  |  |  | AESA |
