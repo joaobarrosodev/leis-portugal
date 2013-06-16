@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1997-07-25 | Lei n.º 88-A/97 |
 | 2012-04-27 | Lei n.º 17/2012 |
+| 2013-06-16 | Lei n.º 35/2013 |
