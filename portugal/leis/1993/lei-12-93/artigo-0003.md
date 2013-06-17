@@ -4,6 +4,10 @@
 
 2 - Podem ainda ser feitas colheitas de tecidos para fins terapêuticos no decurso de autópsia nos institutos de medicina legal.
 
-3 - Os centros de transplante são autorizados pelo Ministério da Saúde e sujeitos à avaliação periódica das suas actividades e resultados por parte do mesmo Ministério.
+3 - (Revogado).
 
-4 - Os centros de transplante já em funcionamento não carecem da autorização prevista no número anterior, devendo, porém, submeter-se à avaliação periódica referida no mesmo número.
+4 - (Revogado).
+
+> Alterado pelo/a Artigo 26.º do/a [Lei n.º 36/2013 - Diário da República n.º 112/2013, Série I de 2013-06-12](https://diariodarepublica.pt/dr/detalhe/lei/36-2013-496738), em vigor a partir de 2013-06-17
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 22/2007 - Diário da República n.º 124/2007, Série I de 2007-06-29](https://diariodarepublica.pt/dr/detalhe/lei/22-2007-635827), em vigor a partir de 2007-06-04
