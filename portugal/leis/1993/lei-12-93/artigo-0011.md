@@ -2,6 +2,8 @@
 
 1 - É criado um Registo Nacional de não Dadores (RENNDA), informatizado, para registo de todos aqueles que hajam manifestado, junto do Ministério da Saúde, a sua qualidade de não dadores.
 
-2 - O Governo fica autorizado, precedendo parecer da Comissão Nacional de Protecção de Dados Pessoais Informatizados, a regular a organização e o funcionamento do RENNDA e a emissão de um cartão individual, no qual se fará menção da qualidade de não dador.
+2 - O Governo fica autorizado, precedendo parecer da Comissão Nacional de Protecção de Dados, a regular a organização e o funcionamento do RENNDA e a emissão de um cartão individual, no qual se fará menção da qualidade de não dador.
 
 3 - O RENNDA deve ser regulamentado e iniciar a sua actividade até 1 de Outubro de 1993.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 22/2007 - Diário da República n.º 124/2007, Série I de 2007-06-29](https://diariodarepublica.pt/dr/detalhe/lei/22-2007-635827), em vigor a partir de 2007-06-04

@@ -6,6 +6,8 @@
 
 [Artigo 1.º — Âmbito material de aplicação](artigo-0001.md)
 
+[Artigo 1.º-A — Definições](artigo-0001-a.md)
+
 [Artigo 2.º — Âmbito pessoal de aplicação](artigo-0002.md)
 
 [Artigo 3.º — Estabelecimentos autorizados e pessoas qualificadas](artigo-0003.md)
@@ -17,6 +19,8 @@
 ### Capítulo II — Da colheita em vida
 
 [Artigo 6.º — Admissibilidade](artigo-0006.md)
+
+[Artigo 6.º-A — Entidade de Verificação da Admissibilidade da Colheita para Transplante](artigo-0006-a.md)
 
 [Artigo 7.º — Informação](artigo-0007.md)
 
@@ -45,3 +49,5 @@
 [Artigo 17.º — Norma revogatória](artigo-0017.md)
 
 [Artigo 18.º — Entrada em vigor](artigo-0018.md)
+
+[Assinatura](assinatura.md)

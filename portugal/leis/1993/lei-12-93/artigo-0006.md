@@ -1,9 +1,23 @@
 ###### Artigo 6.º — Admissibilidade
 
-1 - Sem prejuízo do disposto no número seguinte, só são autorizadas as colheitas em vida de substâncias regeneráveis.
+1 - Sem prejuízo do disposto nos números seguintes, são admissíveis a dádiva e colheita em vida de órgãos, tecidos e células para fins terapêuticos ou de transplante.
 
-2 - Pode admitir-se a dádiva de órgãos ou substâncias não regeneráveis quando houver entre dador e receptor relação de parentesco até ao 3.º grau.
+2 - A colheita de órgãos e tecidos de uma pessoa viva só pode ser feita no interesse terapêutico do receptor e desde que não esteja disponível qualquer órgão ou tecido adequado colhido de dador post mortem e não exista outro método terapêutico alternativo de eficácia comparável.
 
-3 - São sempre proibidas as dádivas de substâncias não regeneráveis feitas por menores ou incapazes.
+3 - No caso de dádiva e colheita de órgãos ou tecidos não regeneráveis, a respectiva admissibilidade fica dependente de parecer favorável, emitido pela Entidade de Verificação da Admissibilidade da Colheita para Transplante (EVA).
 
-4 - A dádiva nunca é admitida quando, com elevado grau de probabilidade, envolver a diminuição grave e permanente da integridade física e da saúde do dador.
+4 - São sempre proibidas a dádiva e a colheita de órgãos ou de tecidos não regeneráveis quando envolvam menores ou outros incapazes.
+
+5 - A dádiva e a colheita de órgãos, de tecidos ou de células regeneráveis que envolvam menores ou outros incapazes só podem ser efectuadas quando se verifiquem os seguintes requisitos cumulativos:
+
+a) Inexistência de dador capaz compatível;
+
+b) O receptor ser irmão ou irmã do dador;
+
+c) A dádiva ser necessária à preservação da vida do receptor.
+
+6 - A dádiva e a colheita de órgãos ou tecidos não regeneráveis, que envolvam estrangeiros sem residência permanente em Portugal, só podem ser feitas mediante autorização judicial.
+
+7 - São sempre proibidas a dádiva e a colheita de órgãos, de tecidos ou de células quando, com elevado grau de probabilidade, envolvam a diminuição grave e permanente da integridade física ou da saúde do dador.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 22/2007 - Diário da República n.º 124/2007, Série I de 2007-06-29](https://diariodarepublica.pt/dr/detalhe/lei/22-2007-635827), em vigor a partir de 2007-06-04
