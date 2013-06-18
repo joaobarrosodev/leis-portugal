@@ -200,6 +200,8 @@
 
 [Artigo 68.º-A — Orientações genéricas](anexo/artigo-0068-a.md)
 
+[Artigo 68.º-B — Contribuintes de elevada relevância económica e fiscal](anexo/artigo-0068-b.md)
+
 ### Capítulo III — Do procedimento
 
 #### Secção I — Início do procedimento

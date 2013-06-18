@@ -2,7 +2,7 @@
 
 1 - As informações vinculativas sobre a situação tributária dos sujeitos passivos, incluindo, nos termos da lei, os pressupostos dos benefícios fiscais, são requeridas ao dirigente máximo do serviço, sendo o pedido acompanhado da descrição dos factos cuja qualificação jurídico-tributária se pretenda.
 
-2 - Mediante solicitação justificada do requerente, a informação vinculativa pode ser prestada com carácter de urgência, no prazo de 120 dias, desde que o pedido seja acompanhado de uma proposta de enquadramento jurídico-tributário.
+2 - Mediante solicitação justificada do requerente, a informação vinculativa pode ser prestada com carácter de urgência, no prazo de 90 dias, desde que o pedido seja acompanhado de uma proposta de enquadramento jurídico-tributário.
 
 3 - As informações vinculativas não podem compreender factos abrangidos por procedimento de inspecção tributária cujo início tenha sido notificado ao contribuinte antes do pedido.
 
@@ -37,6 +37,8 @@
 18 - O incumprimento do prazo previsto no n.º 4 do presente artigo, quando o contribuinte actue com base numa interpretação plausível e de boa-fé da lei, limita a sua responsabilidade à dívida do imposto, abrangendo essa exclusão de responsabilidade as coimas, os juros e outros acréscimos legais.
 
 19 - A limitação de responsabilidade prevista no número anterior compreende o período entre o termo do prazo para a prestação da informação vinculativa e a notificação desta ao requerente.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 82/2013 - Diário da República n.º 114/2013, Série I de 2013-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2013-496766), em vigor a partir de 2013-06-18
 
 > Alterado pelo/a Artigo 149.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 

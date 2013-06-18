@@ -8,7 +8,7 @@ b) Quando se verifiquem indícios da falta de veracidade do declarado ou esteja 
 
 c) Quando se verifiquem indícios da existência de acréscimos de património não justificados, nos termos da alínea f) do n.º 1 do artigo 87.º;
 
-d) Quando se trate da verificação de conformidade de documentos de suporte de registos contabilísticos dos sujeitos passivos de IRS e IRC que se encontrem sujeitos a contabilidade organizada;
+d) Quando se trate da verificação de conformidade de documentos de suporte de registos contabilísticos dos sujeitos passivos de IRS e IRC que se encontrem sujeitos a contabilidade organizada ou dos sujeitos passivos de IVA que tenham optado pelo regime de IVA de caixa;
 
 e) Quando exista a necessidade de controlar os pressupostos de regimes fiscais privilegiados de que o contribuinte usufrua;
 
@@ -35,6 +35,8 @@ g) Quando se verifique a existência comprovada de dívidas à administração f
 10 - Para os efeitos desta lei, considera-se documento bancário qualquer documento ou registo, independentemente do respectivo suporte, em que se titulem, comprovem ou registem operações praticadas por instituições de crédito ou sociedades financeiras no âmbito da respectiva actividade, incluindo os referentes a operações realizadas mediante utilização de cartões de crédito.
 
 11 - A administração tributária presta ao ministério da tutela informação anual de carácter estatístico sobre os processos em que ocorreu o levantamento do sigilo bancário, a qual é remetida à Assembleia da República com a apresentação da proposta de lei do Orçamento do Estado.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 71/2013 - Diário da República n.º 104/2013, Série I de 2013-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2013-513603), produz efeitos a partir de 2013-10-01
 
 > Alterado pelo/a Artigo 123.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01
 
