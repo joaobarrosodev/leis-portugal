@@ -103,3 +103,5 @@ Artigo 8.º
 Exclusividade do benefício
 
 A dedução a que se refere o artigo 4.º não é acumulável, relativamente ao mesmo investimento, com benefícios fiscais da mesma natureza, previstos noutros diplomas legais.»
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 82/2013 - Diário da República n.º 114/2013, Série I de 2013-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2013-496766), em vigor a partir de 2013-06-18
