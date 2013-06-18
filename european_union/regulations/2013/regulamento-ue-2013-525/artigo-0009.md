@@ -1,0 +1,5 @@
+###### Artigo 9.º — Procedimentos para completar as estimativas das emissões para elaborar o inventário da União
+
+1. A Comissão procede a um controlo inicial dos dados apresentados pelos Estados-Membros nos termos do artigo 7.º, n.º 1, para verificar a sua precisão. A Comissão comunica aos Estados-Membros os resultados desse controlo no prazo de seis semanas a contar do termo do prazo de apresentação dos dados. Os Estados-Membros respondem a todas as questões relevantes suscitadas pelo controlo inicial até 15 de março, juntamente com a apresentação do inventário final relativo ao ano X-2.
+
+2. Caso um Estado-Membro não apresente os dados do inventário necessários para a elaboração do inventário da União até 15 de março, a Comissão pode preparar estimativas para completar os dados apresentados pelo Estado-Membro, em consulta e estreita cooperação com o Estado-Membro em causa. Para o efeito, a Comissão utiliza as orientações aplicáveis à elaboração dos inventários nacionais de gases com efeito de estufa.
