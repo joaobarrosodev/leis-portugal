@@ -115,3 +115,5 @@ Limites máximos aplicáveis aos auxílios ao investimento com finalidade region
 2 - Os limites previstos no número anterior são majorados em 10 pontos percentuais para as médias empresas e em 20 pontos percentuais para as pequenas empresas tal como definidas na recomendação da Comissão, de 6 de Maio de 2003, relativa à definição de micro, pequenas e médias empresas, publicada no Jornal Oficial da União Europeia, n.º L 124, de 20 de Maio de 2003.
 
 3 - No caso de grandes projectos de investimento cujas despesas elegíveis excedam 50 milhões de euros, os limites previstos no n.º 1 estão sujeitos ao ajustamento estabelecido no n.º 67 das orientações relativas aos auxílios estatais com finalidade regional para o período de 2007-2013, publicadas no Jornal Oficial da União Europeia, n.º C 54, de 4 de Março de 2006.»
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 82/2013 - Diário da República n.º 114/2013, Série I de 2013-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2013-496766), em vigor a partir de 2013-06-18

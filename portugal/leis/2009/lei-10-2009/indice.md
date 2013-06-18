@@ -48,4 +48,6 @@
 
 [Artigo 18.º — Entrada em vigor e produção de efeitos](artigo-0018.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Quadro de alterações e transferências orçamentais](anexo/anexo.md)
