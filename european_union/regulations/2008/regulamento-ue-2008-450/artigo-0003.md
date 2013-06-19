@@ -58,6 +58,6 @@
 
 2. Tendo em conta as convenções e tratados que lhes são aplicáveis, consideram-se parte do território aduaneiro da Comunidade os seguintes territórios, incluindo as respectivas águas territoriais, as respectivas águas interiores e o respectivo espaço aéreo, situados fora do território dos Estados-Membros:
 
-a) FRANÇA O território do Principado do Mónaco, conforme definido na Convenção Aduaneira assinada em Paris, em 18 de Maio de 1963 [*Journal officiel de la République française* (Jornal Oficial da República Francesa), de 27 de Setembro de 1963, p. 8679];
+a) FRANÇA
 
-b) CHIPRE O território das zonas de soberania do Reino Unido de Akrotiri e Dhekelia, conforme definido no Tratado relativo à Fundação da República de Chipre, assinado em Nicósia, em 16 de Agosto de 1960 [United Kingdom Treaty Series No 4 (1961) Cmnd. 1252].
+b) CHIPRE

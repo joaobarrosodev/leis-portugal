@@ -690,30 +690,38 @@
 
 [Artigo 188.º — Aplicação](artigo-0188.md)
 
+## ANEXO
+
+### QUADROS DE CORRESPONDÊNCIA
+
+[1. Regulamento (CEE) n.º 2913/92](anexo/1-regulamento-cee-n-o-2913-92.md)
+
+[2. Regulamentos (CEE) n.º 3925/91 e (CE) n.º 1207/2001:](anexo/2-regulamentos-cee-n-o-3925-91-e-ce-n-o-1207-2001.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/3ac826c5-29db-4029-ba3d-57a52937609c.0019.02/DOC_1#ntc1-L_2008145PT.01000101-E0001) [JO C 309 de 16.12.2006, p. 22](http://publications.europa.eu/resource/oj/JOC_2006_309_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/2b87a1e6-692a-43fc-9b0d-bd81b92ada9d.0018.04/DOC_1#src.E0001)) JO C 309 de 16.12.2006, p. 22.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/3ac826c5-29db-4029-ba3d-57a52937609c.0019.02/DOC_1#ntc2-L_2008145PT.01000101-E0002) Parecer do Parlamento Europeu de 12 de Dezembro de 2006, posição comum do Conselho de 15 de Outubro de 2007 ([JO C 298 E de 11.12.2007, p. 1](http://publications.europa.eu/resource/oj/JOC_2007_298_E_TOC)) e posição do Parlamento Europeu de 19 de Fevereiro de 2008.
+> ([^2^](http://publications.europa.eu/resource/cellar/2b87a1e6-692a-43fc-9b0d-bd81b92ada9d.0018.04/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 12 de Dezembro de 2006, posição comum do Conselho de 15 de Outubro de 2007 (JO C 298 E de 11.12.2007, p. 1) e posição do Parlamento Europeu de 19 de Fevereiro de 2008.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/3ac826c5-29db-4029-ba3d-57a52937609c.0019.02/DOC_1#ntc3-L_2008145PT.01000101-E0003) [JO L 302 de 19.10.1992, p. 1](http://publications.europa.eu/resource/oj/JOL_1992_302_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1791/2006 ([JO L 363 de 20.12.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_363_R_TOC)).
+> ([^3^](http://publications.europa.eu/resource/cellar/2b87a1e6-692a-43fc-9b0d-bd81b92ada9d.0018.04/DOC_1#src.E0003)) JO L 302 de 19.10.1992, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1791/2006 (JO L 363 de 20.12.2006, p. 1).
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/3ac826c5-29db-4029-ba3d-57a52937609c.0019.02/DOC_1#ntc4-L_2008145PT.01000101-E0004) [JO L 86 de 3.4.2003, p. 21](http://publications.europa.eu/resource/oj/JOL_2003_086_R_TOC). Decisão alterada pela Decisão 2004/485/CE ([JO L 162 de 30.4.2004, p. 113](http://publications.europa.eu/resource/oj/JOL_2004_162_R_TOC)).
+> ([^4^](http://publications.europa.eu/resource/cellar/2b87a1e6-692a-43fc-9b0d-bd81b92ada9d.0018.04/DOC_1#src.E0004)) JO L 86 de 3.4.2003, p. 21. Decisão alterada pela Decisão 2004/485/CE (JO L 162 de 30.4.2004, p. 113).
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/3ac826c5-29db-4029-ba3d-57a52937609c.0019.02/DOC_1#ntc5-L_2008145PT.01000101-E0005) [JO L 347 de 11.12.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_347_R_TOC). Directiva com a última redacção que lhe foi dada pela Directiva 2008/8/CE ([JO L 44 de 20.2.2008, p. 11](http://publications.europa.eu/resource/oj/JOL_2008_044_R_TOC)).
+> ([^5^](http://publications.europa.eu/resource/cellar/2b87a1e6-692a-43fc-9b0d-bd81b92ada9d.0018.04/DOC_1#src.E0005)) JO L 347 de 11.12.2006, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2008/8/CE (JO L 44 de 20.2.2008, p. 11).
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/3ac826c5-29db-4029-ba3d-57a52937609c.0019.02/DOC_1#ntc6-L_2008145PT.01000101-E0006) [JO L 117 de 4.5.2005, p. 13](http://publications.europa.eu/resource/oj/JOL_2005_117_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/2b87a1e6-692a-43fc-9b0d-bd81b92ada9d.0018.04/DOC_1#src.E0006)) JO L 117 de 4.5.2005, p. 13.
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/3ac826c5-29db-4029-ba3d-57a52937609c.0019.02/DOC_1#ntc7-L_2008145PT.01000101-E0007) [JO L 184 de 17.7.1999, p. 23](http://publications.europa.eu/resource/oj/JOL_1999_184_R_TOC). Rectificação no [JO L 269 de 19.10.1999, p. 45](http://publications.europa.eu/resource/oj/JOL_1999_269_R_TOC). Decisão alterada pela Decisão 2006/512/CE ([JO L 200 de 22.7.2006, p. 11](http://publications.europa.eu/resource/oj/JOL_2006_200_R_TOC)).
+> ([^7^](http://publications.europa.eu/resource/cellar/2b87a1e6-692a-43fc-9b0d-bd81b92ada9d.0018.04/DOC_1#src.E0007)) JO L 184 de 17.7.1999, p. 23. Rectificação no JO L 269 de 19.10.1999, p. 45. Decisão alterada pela Decisão 2006/512/CE (JO L 200 de 22.7.2006, p. 11).
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/3ac826c5-29db-4029-ba3d-57a52937609c.0019.02/DOC_1#ntc8-L_2008145PT.01000101-E0008) [JO L 374 de 31.12.1991, p. 4](http://publications.europa.eu/resource/oj/JOL_1991_374_R_TOC). Regulamento alterado pelo Regulamento (CE) n.º 1882/2003 do Parlamento Europeu e do Conselho ([JO L 284 de 31.10.2003, p. 1](http://publications.europa.eu/resource/oj/JOL_2003_284_R_TOC)).
+> ([^8^](http://publications.europa.eu/resource/cellar/2b87a1e6-692a-43fc-9b0d-bd81b92ada9d.0018.04/DOC_1#src.E0008)) JO L 374 de 31.12.1991, p. 4. Regulamento alterado pelo Regulamento (CE) n.º 1882/2003 do Parlamento Europeu e do Conselho (JO L 284 de 31.10.2003, p. 1).
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/3ac826c5-29db-4029-ba3d-57a52937609c.0019.02/DOC_1#ntc9-L_2008145PT.01000101-E0009) [JO L 165 de 21.6.2001, p. 1](http://publications.europa.eu/resource/oj/JOL_2001_165_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 75/2008 ([JO L 24 de 29.1.2008, p. 1](http://publications.europa.eu/resource/oj/JOL_2008_024_R_TOC)).
+> ([^9^](http://publications.europa.eu/resource/cellar/2b87a1e6-692a-43fc-9b0d-bd81b92ada9d.0018.04/DOC_1#src.E0009)) JO L 165 de 21.6.2001, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 75/2008 (JO L 24 de 29.1.2008, p. 1).
 
-> [(^10^)](http://publications.europa.eu/resource/cellar/3ac826c5-29db-4029-ba3d-57a52937609c.0019.02/DOC_1#ntc10-L_2008145PT.01000101-E0010) [JO L 124 de 8.6.1971, p. 1](http://publications.europa.eu/resource/oj/JOL_1971_124_R_TOC).
+> ([^10^](http://publications.europa.eu/resource/cellar/2b87a1e6-692a-43fc-9b0d-bd81b92ada9d.0018.04/DOC_1#src.E0010)) JO L 124 de 8.6.1971, p. 1.
 
-> [(^11^)](http://publications.europa.eu/resource/cellar/3ac826c5-29db-4029-ba3d-57a52937609c.0019.02/DOC_1#ntc11-L_2008145PT.01000101-E0011) [JO L 256 de 7.9.1987, p. 1](http://publications.europa.eu/resource/oj/JOL_1987_256_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 275/2008 ([JO L 85 de 27.3.2008, p. 3](http://publications.europa.eu/resource/oj/JOL_2008_085_R_TOC)).
+> ([^11^](http://publications.europa.eu/resource/cellar/2b87a1e6-692a-43fc-9b0d-bd81b92ada9d.0018.04/DOC_1#src.E0011)) JO L 256 de 7.9.1987, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 275/2008 (JO L 85 de 27.3.2008, p. 3).
 
-> [(^12^)](http://publications.europa.eu/resource/cellar/3ac826c5-29db-4029-ba3d-57a52937609c.0019.02/DOC_1#ntc12-L_2008145PT.01000101-E0012) [JO L 105 de 23.4.1983, p. 1](http://publications.europa.eu/resource/oj/JOL_1983_105_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 274/2008 ([JO L 85 de 27.3.2008, p. 1](http://publications.europa.eu/resource/oj/JOL_2008_085_R_TOC)).
+> ([^12^](http://publications.europa.eu/resource/cellar/2b87a1e6-692a-43fc-9b0d-bd81b92ada9d.0018.04/DOC_1#src.E0012)) JO L 105 de 23.4.1983, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 274/2008 (JO L 85 de 27.3.2008, p. 1).
 
-> [(^13^)](http://publications.europa.eu/resource/cellar/3ac826c5-29db-4029-ba3d-57a52937609c.0019.02/DOC_1#ntc13-L_2008145PT.01000101-E0013) [JO L 118 de 25.5.1995, p. 10](http://publications.europa.eu/resource/oj/JOL_1995_118_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003.
+> ([^13^](http://publications.europa.eu/resource/cellar/2b87a1e6-692a-43fc-9b0d-bd81b92ada9d.0018.04/DOC_1#src.E0013)) JO L 118 de 25.5.1995, p. 10. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003.

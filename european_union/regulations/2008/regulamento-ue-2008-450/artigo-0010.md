@@ -16,7 +16,7 @@ a) O modelo dos formulários e o conteúdo dos dados a registar;
 
 b) A gestão desses dados pelas autoridades aduaneiras dos Estados-Membros;
 
-c) As regras de acesso a esses dados: i) Pelos operadores económicos; ii) Por outras autoridades competentes,
+c) As regras de acesso a esses dados:
 
 i) Pelos operadores económicos;
 

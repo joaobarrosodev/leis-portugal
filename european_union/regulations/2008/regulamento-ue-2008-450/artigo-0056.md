@@ -16,7 +16,7 @@ Se a garantia não tiver sido liberada, pode igualmente ser utilizada, dentro do
 
 6. Não são exigidas garantias ao Estado, a autoridades regionais e locais, nem a outros organismos de direito público, no que respeita a actividades exercidas na qualidade de autoridades públicas.
 
-7. As autoridades aduaneiras podem dispensar a constituição da garantia caso o montante dos direitos de importação ou de exportação a garantir não exceda o limiar estatístico para as declarações fixado nos termos do artigo 12.º do Regulamento (CE) n.º 1172/95 do Conselho, de 22 de Maio de 1995, relativo às estatísticas das trocas de bens da Comunidade e dos seus Estados-Membros com países terceiros [([^13])](http://publications.europa.eu/resource/cellar/3ac826c5-29db-4029-ba3d-57a52937609c.0019.02/DOC_1#ntr13-L_2008145PT.01000101-E0013).
+7. As autoridades aduaneiras podem dispensar a constituição da garantia caso o montante dos direitos de importação ou de exportação a garantir não exceda o limiar estatístico para as declarações fixado nos termos do artigo 12.º do Regulamento (CE) n.º 1172/95 do Conselho, de 22 de Maio de 1995, relativo às estatísticas das trocas de bens da Comunidade e dos seus Estados-Membros com países terceiros ([^13^](http://publications.europa.eu/resource/cellar/2b87a1e6-692a-43fc-9b0d-bd81b92ada9d.0018.04/DOC_1#E0013)).
 
 8. Qualquer garantia aceite ou autorizada pelas autoridades aduaneiras é válida em todo o território aduaneiro da Comunidade para os fins a que se destine.
 

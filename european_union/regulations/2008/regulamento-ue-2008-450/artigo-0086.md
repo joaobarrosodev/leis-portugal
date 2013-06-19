@@ -16,7 +16,7 @@ f) Caso as mercadorias passíveis de direitos de importação ou de exportação
 
 g) Caso o desaparecimento das mercadorias ou o incumprimento das obrigações decorrentes da legislação aduaneira resulte da inutilização total ou da perda irremediável das referidas mercadorias por causa inerente à própria natureza das mercadorias ou devido a caso fortuito ou de força maior, ou em consequência de instruções das autoridades aduaneiras; para efeitos da presente alínea, considera-se que as mercadorias estão irremediavelmente perdidas caso tenham sido inutilizadas por qualquer pessoa;
 
-h) Caso a dívida aduaneira tenha sido constituída por força dos artigos 46.º ou 49.º e estejam preenchidas as seguintes condições: i) O incumprimento que deu origem à constituição da dívida aduaneira não teve qualquer efeito significativo sobre o correcto funcionamento do regime aduaneiro em questão e não constituiu uma tentativa de fraude; ii) Todas as formalidades necessárias à regularização da situação das mercadorias são posteriormente cumpridas;
+h) Caso a dívida aduaneira tenha sido constituída por força dos artigos 46.º ou 49.º e estejam preenchidas as seguintes condições:
 
 i) O incumprimento que deu origem à constituição da dívida aduaneira não teve qualquer efeito significativo sobre o correcto funcionamento do regime aduaneiro em questão e não constituiu uma tentativa de fraude;
 

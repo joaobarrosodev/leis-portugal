@@ -4,24 +4,8 @@
 
 2. Todas as outras disposições são aplicáveis logo que sejam aplicáveis as disposições de execução aprovadas com base nos artigos referidos no n.º 1. As disposições de execução não entram em vigor antes de 24 de Junho de 2009.
 
-Não obstante a entrada em vigor das disposições de execução, as disposições do presente regulamento a que se refere o presente número são aplicáveis o mais tardar em 24 de Junho de 2013.
+Não obstante a entrada em vigor das disposições de execução, as disposições do presente regulamento a que se refere o presente número são aplicáveis o mais tardar em [**►M1**](http://publications.europa.eu/resource/celex/32013R0528) 1 de novembro de 2013**◄**.
 
 3. O n.º 1 do artigo 30.º é aplicável a partir de 1 de Janeiro de 2011.
 
 O presente regulamento é obrigatório em todos os seus elementos e directamente aplicável em todos os Estados-Membros.
-
-Feito em Estrasburgo, em 23 de Abril de 2008.
-
-***Pelo Parlamento Europeu***
-
-***O Presidente***
-
-**H.-G. PÖTTERING**
-
-***Pelo Conselho***
-
-***O Presidente***
-
-**J. LENARČIČ**
-
----

@@ -6,7 +6,7 @@ As outras medidas estabelecidas por disposições comunitárias específicas no 
 
 2. A Pauta Aduaneira Comum é constituída pelos seguintes elementos:
 
-a) A Nomenclatura Combinada das mercadorias instituída pelo Regulamento (CEE) n.º 2658/87 do Conselho, de 23 de Julho de 1987, relativo à nomenclatura pautal e estatística e à pauta aduaneira comum [([^11])](http://publications.europa.eu/resource/cellar/3ac826c5-29db-4029-ba3d-57a52937609c.0019.02/DOC_1#ntr11-L_2008145PT.01000101-E0011);
+a) A Nomenclatura Combinada das mercadorias instituída pelo Regulamento (CEE) n.º 2658/87 do Conselho, de 23 de Julho de 1987, relativo à nomenclatura pautal e estatística e à pauta aduaneira comum ([^11^](http://publications.europa.eu/resource/cellar/2b87a1e6-692a-43fc-9b0d-bd81b92ada9d.0018.04/DOC_1#E0011));
 
 b) Qualquer outra nomenclatura que se baseie total ou parcialmente na Nomenclatura Combinada ou que lhe acrescente subdivisões e que seja estabelecida por disposições comunitárias específicas tendo em vista a aplicação de medidas pautais no âmbito do comércio de mercadorias;
 

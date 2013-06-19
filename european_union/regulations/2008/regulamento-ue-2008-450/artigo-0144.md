@@ -14,7 +14,7 @@ c) A medidas de política comercial, na medida em que estas não proíbam a entr
 
 a) Ao abrigo do regime de trânsito comunitário externo;
 
-b) Nos termos da Convenção TIR, desde que: i) Tenha sido iniciada ou deva terminar fora do território aduaneiro da Comunidade; ou ii) Seja efectuada entre dois pontos situados no território aduaneiro da Comunidade, atravessando o território de um país ou território situado fora do território aduaneiro da Comunidade;
+b) Nos termos da Convenção TIR, desde que:
 
 i) Tenha sido iniciada ou deva terminar fora do território aduaneiro da Comunidade; ou
 

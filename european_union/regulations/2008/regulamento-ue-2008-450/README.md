@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2008-06-04 | Regulamento (CE) n. o 450/2008 do Parlamento Europeu e do Conselho, de 23 de Abril de 2008 |
+| 2013-06-19 | REGULAMENTO (UE) N. o 528/2013 |

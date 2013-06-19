@@ -2,7 +2,7 @@
 
 A franquia de direitos de importação prevista no artigo 130.º não é concedida:
 
-a) Às mercadorias exportadas do território aduaneiro da Comunidade ao abrigo do regime de aperfeiçoamento passivo, excepto se: i) Essas mercadorias se encontrarem ainda no estado em que se encontravam quando foram exportadas; ii) As regras aprovadas nos termos do artigo 134.º o permitirem;
+a) Às mercadorias exportadas do território aduaneiro da Comunidade ao abrigo do regime de aperfeiçoamento passivo, excepto se:
 
 i) Essas mercadorias se encontrarem ainda no estado em que se encontravam quando foram exportadas;
 
