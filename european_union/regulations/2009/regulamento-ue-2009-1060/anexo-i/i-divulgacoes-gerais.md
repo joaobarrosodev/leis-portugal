@@ -6,7 +6,7 @@ As agências de notação de risco devem geralmente divulgar o facto de se encon
 
 2. Uma lista dos serviços complementares que prestam;
 
-3. A política da agência de notação de risco em relação à publicação das suas notações de risco e de outras comunicações com elas relacionadas;
+3. A política da agência de notação de risco em relação à publicação das suas notações de risco e de outras comunicações com elas relacionadas, incluindo perspetivas de notação;
 
 4. A natureza geral da sua política de remunerações;
 

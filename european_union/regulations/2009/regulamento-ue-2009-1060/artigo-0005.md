@@ -1,6 +1,6 @@
 ###### Artigo 5.º — Equivalência e certificação baseada na equivalência
 
-1. As notações de risco relativas a entidades estabelecidas em países terceiros ou a instrumentos financeiros neles emitidos, produzidas por uma agência de notação de risco estabelecida num país terceiro podem ser utilizadas na Comunidade, nos termos do n.º 1 do artigo 4.º, sem serem validadas nos termos do n.º 3 do mesmo artigo, se:
+1. As notações de risco relativas a entidades estabelecidas em países terceiros ou a instrumentos financeiros neles emitidos, produzidas por uma agência de notação de risco estabelecida num país terceiro podem ser utilizadas na [**►M3**](http://publications.europa.eu/resource/celex/32013R0462) União**◄**, nos termos do n.º 1 do artigo 4.º, sem serem validadas nos termos do n.º 3 do mesmo artigo, se:
 
 a) A agência de notação de risco estiver autorizada ou registada e for objecto de supervisão no país terceiro em causa;
 
@@ -32,7 +32,7 @@ O enquadramento legal e de supervisão de um país terceiro pode ser considerado
 
 a) As agências de notação de risco do país terceiro em causa estarem sujeitas a autorização ou registo e a supervisão e controlo de cumprimento eficazes de forma permanente;
 
-b) As agências de notação de risco do país terceiro em causa estarem sujeitas a regras juridicamente vinculativas equivalentes às estabelecidas nos artigos 6.º a 12.º e no anexo I; e
+b) As agências de notação de risco do país terceiro em causa estarem sujeitas a regras juridicamente vinculativas equivalentes às estabelecidas nos Artigos 6.º a 12.º e no Anexo I, com exceção dos artigos 6.º-A, 6.º-B, 8.º-A, 8.º-B, 8.º-C e 11.º-A, ponto 3, alínea b-A) e do Anexo I, Secção B, pontos 3-A e 3-B; e
 
 c) O regime regulamentar em vigor no país terceiro em causa proibir a interferência das autoridades de supervisão e outras autoridades públicas do país em causa no conteúdo e nas metodologias de notação de risco.
 
@@ -44,4 +44,4 @@ a) O mecanismo de troca de informações entre a ESMA e as autoridades de superv
 
 b) Os procedimentos relativos à coordenação das actividades de supervisão.
 
-8. Os artigos 20.º e 24.º aplicam-se, com as necessárias adaptações, às agências de notação de risco certificadas e às notações de risco por elas emitidas.
+8. Os artigos 20.º, 23.º-B, e 24.º aplicam-se às agências de notação de risco certificadas nos termos do artigo 5.º, n.º 3, e às notações de risco por elas emitidas.

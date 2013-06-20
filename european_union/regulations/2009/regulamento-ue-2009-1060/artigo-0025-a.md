@@ -1,3 +1,3 @@
-###### Artigo 25.º-A — Autoridades sectoriais competentes responsáveis pela supervisão e aplicação do n.º 1 do artigo 4.º (utilização de notações de risco)
+###### Artigo 25.º-A — Autoridades setoriais competentes responsáveis pela supervisão e aplicação do artigo 4.º, n.º 1, e dos artigos 5.º-A, 8.º-B, 8.º-C e 8.º-D.
 
-As autoridades sectoriais competentes são responsáveis pela supervisão e aplicação do n.º 1 do artigo 4.º, de acordo com a legislação sectorial aplicável.
+As autoridades setoriais competentes são responsáveis pela supervisão e aplicação do artigo 4.º, n.º 1, e dos artigos 5.º-A, 8.º-B, 8.º-C e 8.º-D nos termos da legislação setorial aplicável.

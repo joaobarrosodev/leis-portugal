@@ -8,4 +8,4 @@
 
 4. As agências de notação de risco estabelecem um mecanismo de rotação gradual adequado para os analistas de notação de risco e as pessoas que aprovam as notações de risco, na acepção da secção C do anexo I. O mecanismo de rotação deve ser posto em prática por fases, com base em pessoas individuais em vez de equipas completas.
 
-5. A remuneração e a avaliação do desempenho dos analistas de notação de risco e das pessoas que aprovam as notações de risco não devem ser função das receitas que as agências de notação de risco obtenham da sua relação com as entidades objecto de notação ou com terceiros com ela relacionados.
+5. A remuneração e a avaliação do desempenho dos empregados que exercem atividades de notação de risco ou de elaboração de perspetivas de notação e das pessoas que aprovam as notações de risco ou as perspetivas de notação não podem depender das receitas que as agências de notação de risco obtenham das entidades objeto de notação ou de terceiros com elas relacionados.

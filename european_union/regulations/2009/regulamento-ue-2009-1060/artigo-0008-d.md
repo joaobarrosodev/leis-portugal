@@ -1,0 +1,7 @@
+###### Artigo 8.º-D — Recurso a múltiplas agências de notação de risco
+
+1. Caso um emitente ou um terceiro com ele relacionado tencione contratar pelo menos duas agências de notação de risco para a notação da mesma emissão ou entidade, deve ponderar a possibilidade de contratar pelo menos uma agência de notação de risco cuja quota de mercado total não seja superior a 10 % e que possa ser avaliada pelo emitente ou terceiro com ele relacionado como capaz de notar a emissão ou entidade em questão, desde que, de acordo com a lista da ESMA a que se refere o n.º 2, haja uma agência de notação de risco disponível para a notação de risco da emissão ou entidade em questão. Se o emitente ou o terceiro com ele relacionado não contratar pelo menos uma agência de notação de risco cuja quota de mercado total não seja superior a 10 %, tal facto deve ser documentado.
+
+2. A fim de facilitar a avaliação do emitente ou de terceiro com ele relacionado referida no n.º 1, a ESMA publica anualmente no seu sítio *web* uma lista das agências de notação de risco registadas, indicando a sua quota de mercado total e os tipos de notação de risco emitidos por cada uma, que pode ser utilizada pelo emitente como ponto de partida para a sua avaliação.
+
+3. Para efeitos do presente artigo, a quota de mercado total é calculada com base no volume de negócios anual proveniente das atividades de notação de risco e serviços complementares, a nível do grupo.

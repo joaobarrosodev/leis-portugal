@@ -1,6 +1,6 @@
 ### INFORMAÇÕES A FORNECER NO PEDIDO DE REGISTO
 
-1. Designação completa da agência de notação de risco e endereço da sua sede social na Comunidade;
+1. Designação completa da agência de notação de risco e endereço da sua sede social na [**►M3**](http://publications.europa.eu/resource/celex/32013R0462) União**◄**;
 
 2. Nome e contactos de uma pessoa de contacto e do responsável pela função de verificação do cumprimento;
 
@@ -33,5 +33,3 @@
 16. Documentos e informações pormenorizadas sobre as previsões de utilização da validação;
 
 17. Documentos e informações pormenorizadas sobre a política de subcontratação prevista, incluindo informações sobre as entidades que deverão assumir funções de subcontratantes.
-
----

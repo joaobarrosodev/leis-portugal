@@ -1,0 +1,9 @@
+###### Artigo 8.º-A — Notações soberanas
+
+1. As notações soberanas devem ser emitidas de forma a garantir que a especificidade de um determinado Estado-Membro seja analisada. São proibidas as declarações que anunciem a revisão de um dado grupo de países, se não forem acompanhadas de relatórios específicos por país. Tais relatórios devem ser postos à disposição do público.
+
+2. As comunicações públicas relativas a eventuais alterações de notações de risco que não sejam notações de risco, perspetivas de notação ou os comunicados de imprensa ou relatórios a elas anexos a que se refere o Anexo I, Secção D, Parte I, ponto 5, não podem basear-se em informações da esfera da entidade objeto de notação divulgadas sem o consentimento desta, a menos que tais informações provenham de fontes geralmente acessíveis ou não existam motivos legítimos para a entidade objeto de notação não autorizar a sua divulgação.
+
+3. As agências de notação de risco devem, tendo em consideração o disposto no artigo 8.º, n.º 5, segundo parágrafo, publicar no seu sítio *web* e submeter à apreciação da ESMA anualmente, no final de dezembro, nos termos do Anexo I, Secção D, Parte III, ponto 3, um calendário para os 12 meses seguintes, fixando um máximo de três datas para a publicação de notações soberanas e perspetivas de notação relacionadas não solicitadas, bem como as datas para a publicação de notações soberanas e perspetivas de notação relacionadas solicitadas. Essas datas devem ser fixadas à sexta-feira.
+
+4. O afastamento do calendário anunciado para a publicação das notações soberanas e perspetivas de notação relacionadas só é possível na medida em que tal seja necessário para a agência de notação de risco cumprir as obrigações que lhe são impostas pelo artigo 8.º, n.º 2, pelo artigo 10.º, n.º 1, e pelo artigo 11.º, n.º 1, e deve ser acompanhado de uma explicação pormenorizada dos motivos do afastamento.

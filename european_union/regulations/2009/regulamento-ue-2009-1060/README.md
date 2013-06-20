@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-12-07 | leis-portugal (ato por identificar) |
 | 2011-06-01 | REGULAMENTO (UE) N. o 513/2011 |
 | 2011-07-21 | DIRECTIVA 2011/61/UE |
+| 2013-06-20 | REGULAMENTO (UE) N. o 462/2013 |

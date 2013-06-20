@@ -1,6 +1,6 @@
 ###### Artigo 2.º — Âmbito de aplicação
 
-1. O presente regulamento aplica-se às notações de risco emitidas por agências de notação de risco registadas na Comunidade e divulgadas publicamente ou fornecidas por assinatura.
+1. O presente regulamento aplica-se às notações de risco emitidas por agências de notação de risco registadas na [**►M3**](http://publications.europa.eu/resource/celex/32013R0462) União**◄** e divulgadas publicamente ou fornecidas por assinatura.
 
 2. O presente regulamento não se aplica:
 
