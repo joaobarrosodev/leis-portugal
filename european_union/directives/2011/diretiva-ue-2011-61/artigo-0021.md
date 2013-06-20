@@ -50,13 +50,13 @@ Se as contas em numerário forem abertas em nome do depositário agindo em nome 
 
 8. Os activos do FIA ou do GFIA agindo em nome do FIA devem ser confiados ao depositário para guarda, nos seguintes termos:
 
-a) Instrumentos financeiros que podem ser guardados sob custódia: i) o depositário guarda sob custódia todos os instrumentos financeiros que possam ser registados numa conta de instrumentos financeiros aberta nos livros do depositário e todos os instrumentos financeiros que possam ser fisicamente entregues ao depositário, ii) para este efeito, o depositário deve assegurar que todos os instrumentos financeiros que possam ser registados numa conta de instrumentos financeiros aberta nos livros do depositário sejam registados nestes livros em contas separadas, nos termos do artigo 16.º da Directiva 2006/73/CE, em nome do FIA ou do GFIA agindo em nome do FIA, para que possam a todo o tempo ser claramente identificadas como pertencentes ao FIA, nos termos da lei aplicável;
+a) Instrumentos financeiros que podem ser guardados sob custódia:
 
 i) o depositário guarda sob custódia todos os instrumentos financeiros que possam ser registados numa conta de instrumentos financeiros aberta nos livros do depositário e todos os instrumentos financeiros que possam ser fisicamente entregues ao depositário,
 
 ii) para este efeito, o depositário deve assegurar que todos os instrumentos financeiros que possam ser registados numa conta de instrumentos financeiros aberta nos livros do depositário sejam registados nestes livros em contas separadas, nos termos do artigo 16.º da Directiva 2006/73/CE, em nome do FIA ou do GFIA agindo em nome do FIA, para que possam a todo o tempo ser claramente identificadas como pertencentes ao FIA, nos termos da lei aplicável;
 
-b) Outros activos: i) o depositário deve verificar a propriedade dos activos por parte do FIA ou do GFIA agindo em nome do FIA e manter um registo desses activos que considera serem propriedade do FIA ou do GFIA agindo em nome do FIA, ii) para avaliar se o FIA ou o GFIA agindo em nome do FIA detêm a propriedade devem usar-se como base as informações ou documentos fornecidos pelo FIA ou pelo GFIA e, caso estejam disponíveis, comprovativos externos, iii) o depositário deve manter o seu registo actualizado.
+b) Outros activos:
 
 i) o depositário deve verificar a propriedade dos activos por parte do FIA ou do GFIA agindo em nome do FIA e manter um registo desses activos que considera serem propriedade do FIA ou do GFIA agindo em nome do FIA,
 
@@ -92,7 +92,7 @@ b) O depositário poder provar que existem razões objectivas para a delegação
 
 c) O depositário ter usado toda a competência, zelo e diligência na selecção e nomeação dos terceiros em quem queira delegar parte das suas funções e continuar a usar toda a competência, zelo e diligência na revisão periódica e no acompanhamento contínuo dos terceiros em quem tenha delegado parte das suas funções e das disposições por estes tomadas em relação às funções delegadas; e
 
-d) O depositário ter assegurado que o terceiro preenche a todo o tempo as condições seguintes no desempenho das funções delegadas: i) ter as estruturas e os conhecimentos adequados e proporcionados à natureza e à complexidade dos activos do FIA ou do GFIA agindo em nome do FIA que lhe tenham sido confiados, ii) para a delegação das funções de custódia referidas na alínea a) do n.º 8, estar sujeito a regulamentação prudencial, incluindo requisitos mínimos de fundos próprios, e supervisão eficazes na jurisdição em causa e estar sujeito a auditorias externas periódicas destinadas a assegurar que os instrumentos financeiros continuam na sua posse, iii) ter separado os activos dos clientes do depositário dos seus próprios activos e dos activos do depositário para que tais activos possam, em qualquer momento, ser claramente identificados como pertencentes aos clientes de um depositário determinado, iv) não utilizar os activos sem o consentimento prévio do FIA ou do GFIA agindo em nome do FIA e sem notificar previamente o depositário, e v) cumprir as obrigações gerais e as proibições previstas nos n.^os^ 8 e 10.
+d) O depositário ter assegurado que o terceiro preenche a todo o tempo as condições seguintes no desempenho das funções delegadas:
 
 i) ter as estruturas e os conhecimentos adequados e proporcionados à natureza e à complexidade dos activos do FIA ou do GFIA agindo em nome do FIA que lhe tenham sido confiados,
 
@@ -152,7 +152,7 @@ a) Os elementos que devem ser incluídos no contrato escrito a que se refere o n
 
 b) Critérios gerais para avaliar se a regulamentação e a supervisão prudenciais de países terceiros a que se refere a alínea b) do n.º 6 têm o mesmo efeito que a legislação da União e são efectivamente aplicadas;
 
-c) As condições para desempenhar as funções de depositário nos termos dos n.^os^ 7, 8 e 9, nomeadamente: i) o tipo de instrumentos financeiros a incluir no âmbito das obrigações de custódia do depositário nos termos da alínea a) do n.º 8, ii) as condições em que o depositário pode desempenhar as suas funções de custódia dos instrumentos financeiros registados num depositário central, e iii) as condições em que o depositário pode exercer, nos termos da alínea b) do n.º 8, a guarda dos instrumentos financeiros emitidos sob forma nominal e registados num emissor ou central de depósito;
+c) As condições para desempenhar as funções de depositário nos termos dos n.^os^ 7, 8 e 9, nomeadamente:
 
 i) o tipo de instrumentos financeiros a incluir no âmbito das obrigações de custódia do depositário nos termos da alínea a) do n.º 8,
 

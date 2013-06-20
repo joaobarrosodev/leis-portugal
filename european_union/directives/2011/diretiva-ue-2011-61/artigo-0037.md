@@ -16,13 +16,13 @@ c) O GFIA e/ou o FIA extra-UE cumprem a norma equivalente referida na alínea b)
 
 a) Se um GFIA extra-UE pretender gerir um único FIA da UE ou vários FIAs da UE estabelecidos no mesmo Estado-Membro e não pretender comercializar qualquer FIA ao abrigo do artigo 39.º ou do artigo 40.º na União, o Estado-Membro de origem desse ou desses FIAs é considerado o Estado-Membro de referência, e as autoridades competentes desse Estado-Membro são competentes para o procedimento de autorização e para a supervisão do GFIA;
 
-b) Se o GFIA extra-UE pretender gerir vários FIAs da UE estabelecidos em diferentes Estados-Membros e não pretender comercializar qualquer FIA ao abrigo do artigo 39.º ou do artigo 40.º na União, o Estado-Membro de referência é: i) o Estado-Membro onde está estabelecida a maioria dos FIAs, ou ii) o Estado-Membro onde é gerido o maior volume de activos;
+b) Se o GFIA extra-UE pretender gerir vários FIAs da UE estabelecidos em diferentes Estados-Membros e não pretender comercializar qualquer FIA ao abrigo do artigo 39.º ou do artigo 40.º na União, o Estado-Membro de referência é:
 
 i) o Estado-Membro onde está estabelecida a maioria dos FIAs, ou
 
 ii) o Estado-Membro onde é gerido o maior volume de activos;
 
-c) Se o GFIA extra-UE pretender comercializar um único FIA da UE num único Estado-Membro, o Estado-Membro de referência é determinado do seguinte modo: i) se o FIA estiver autorizado ou registado num Estado-Membro, o Estado-Membro de origem do FIA ou o Estado-Membro onde o GFIA pretende comercializar o FIA, ii) se o FIA não estiver autorizado nem registado num Estado-Membro, o Estado-Membro onde o GFIA pretende comercializar o FIA;
+c) Se o GFIA extra-UE pretender comercializar um único FIA da UE num único Estado-Membro, o Estado-Membro de referência é determinado do seguinte modo:
 
 i) se o FIA estiver autorizado ou registado num Estado-Membro, o Estado-Membro de origem do FIA ou o Estado-Membro onde o GFIA pretende comercializar o FIA,
 
@@ -30,7 +30,7 @@ ii) se o FIA não estiver autorizado nem registado num Estado-Membro, o Estado-M
 
 d) Se o GFIA extra-UE pretender comercializar um único FIA extra-UE num único Estado-Membro, o Estado-Membro de referência é esse Estado-Membro.
 
-e) Se o GFIA extra-UE pretender comercializar um único FIA da UE em diferentes Estados-Membros, o Estado-Membro de referência é determinado do seguinte modo: i) se o FIA estiver autorizado ou registado num Estado-Membro, o Estado-Membro de origem do FIA ou um dos Estados-Membros onde o GFIA pretender de facto comercializar o FIA, ou ii) se o FIA não estiver autorizado nem registado num Estado-Membro, um dos Estados-Membros onde o GFIA pretender de facto comercializar o FIA;
+e) Se o GFIA extra-UE pretender comercializar um único FIA da UE em diferentes Estados-Membros, o Estado-Membro de referência é determinado do seguinte modo:
 
 i) se o FIA estiver autorizado ou registado num Estado-Membro, o Estado-Membro de origem do FIA ou um dos Estados-Membros onde o GFIA pretender de facto comercializar o FIA, ou
 
@@ -38,7 +38,7 @@ ii) se o FIA não estiver autorizado nem registado num Estado-Membro, um dos Est
 
 f) Se o GFIA extra-UE pretender comercializar um único FIA extra-UE em diferentes Estados-Membros, o Estado-Membro de referência é um desses Estados-Membros;
 
-g) Se o GFIA extra-UE pretender comercializar vários FIAs da UE na União, o Estado-Membro de referência é determinado do seguinte modo: i) se todos os FIAs em causa estiverem registados ou autorizados no mesmo Estado-Membro, o Estado-Membro desses FIAs ou o Estado-Membro onde o GFIA pretender de facto comercializar a maior parte desses FIAs, ii) se os FIAs não estiverem todos registados ou autorizados no mesmo Estado-Membro, o Estado-Membro onde o GFIA pretender de facto comercializar a maior parte desses FIAs;
+g) Se o GFIA extra-UE pretender comercializar vários FIAs da UE na União, o Estado-Membro de referência é determinado do seguinte modo:
 
 i) se todos os FIAs em causa estiverem registados ou autorizados no mesmo Estado-Membro, o Estado-Membro desses FIAs ou o Estado-Membro onde o GFIA pretender de facto comercializar a maior parte desses FIAs,
 
@@ -86,7 +86,7 @@ Caso a autoridade competente de um FIA da UE não cumpra o disposto na alínea d
 
 8. A autorização é concedida nos termos do capítulo IV, aplicável, com as necessárias adaptações, de acordo com os seguintes critérios:
 
-a) As informações a que se refere o n.º 2 do artigo 7.º devem ser complementadas por: i) uma justificação por parte do GFIA da sua avaliação relativa ao Estado-Membro de referência, de acordo com os critérios estabelecidos no n.º 4, com informações sobre a estratégia de comercialização, ii) uma lista das disposições da presente directiva cujo cumprimento pelo GFIA seja impossível por tal cumprimento ser, nos termos do n.º 2, incompatível com o cumprimento de disposições imperativas da legislação a que está sujeito o GFIA extra-UE e/ou o FIA extra-UE comercializado na União, iii) um comprovativo escrito, baseado nas normas técnicas de regulamentação desenvolvidas pela ESMA, de que a legislação do país terceiro em causa prevê uma norma equivalente às disposições cujo cumprimento é impossível, com o mesmo objectivo regulamentar e que oferece o mesmo nível de protecção aos investidores dos FIAs em causa, e de que o GFIA cumpre a referida norma equivalente; este comprovativo escrito deve ser sustentado por um parecer jurídico sobre a existência da disposição imperativa incompatível em causa na legislação do país terceiro e incluir uma descrição do objectivo regulamentar e da natureza da protecção dos investidores por ela visada, e iv) a identificação e o local onde está estabelecido o representante legal do GFIA;
+a) As informações a que se refere o n.º 2 do artigo 7.º devem ser complementadas por:
 
 i) uma justificação por parte do GFIA da sua avaliação relativa ao Estado-Membro de referência, de acordo com os critérios estabelecidos no n.º 4, com informações sobre a estratégia de comercialização,
 

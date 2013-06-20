@@ -202,18 +202,6 @@
 
 [Artigo 64.º — Alteração do Regulamento (CE) n.º 1060/2009](artigo-0064.md)
 
-## Notas
-
-> [(^*7^)](http://publications.europa.eu/resource/cellar/d75d4591-19f4-470f-a1ba-6833902d0d76.0003.03/DOC_1#ntc*7-L_2011174PT.01000101-E0037) [JO L 228 de 16.8.1973, p. 3](http://publications.europa.eu/resource/oj/JOL_1973_228_R_TOC)."
-
-> [(^*8^)](http://publications.europa.eu/resource/cellar/d75d4591-19f4-470f-a1ba-6833902d0d76.0003.03/DOC_1#ntc*8-L_2011174PT.01000101-E0038) [JO L 345 de 19.12.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_345_R_TOC)."
-
-> [(^*9^)](http://publications.europa.eu/resource/cellar/d75d4591-19f4-470f-a1ba-6833902d0d76.0003.03/DOC_1#ntc*9-L_2011174PT.01000101-E0039) [JO L 323 de 9.12.2005, p. 1](http://publications.europa.eu/resource/oj/JOL_2005_323_R_TOC)."
-
-> [(^*10^)](http://publications.europa.eu/resource/cellar/d75d4591-19f4-470f-a1ba-6833902d0d76.0003.03/DOC_1#ntc*10-L_2011174PT.01000101-E0040) [JO L 302 de 17.11.2009, p. 32](http://publications.europa.eu/resource/oj/JOL_2009_302_R_TOC)."
-
-> [(^*11^)](http://publications.europa.eu/resource/cellar/d75d4591-19f4-470f-a1ba-6833902d0d76.0003.03/DOC_1#ntc*11-L_2011174PT.01000101-E0041) [JO L 174 de 1.7.2011, p. 1](http://publications.europa.eu/resource/oj/JOL_2011_174_R_TOC).»."
-
 [Artigo 65.º — Alteração do Regulamento (UE) n.º 1095/2010](artigo-0065.md)
 
 [Artigo 66.º — Transposição](artigo-0066.md)
@@ -227,3 +215,105 @@
 [Artigo 70.º — Entrada em vigor](artigo-0070.md)
 
 [Artigo 71.º — Destinatários](artigo-0071.md)
+
+[ANEXO I](anexo-i/anexo.md)
+
+## ANEXO II
+
+[POLÍTICA DE REMUNERAÇÃO](anexo-ii/politica-de-remuneracao.md)
+
+## ANEXO III
+
+[DOCUMENTAÇÃO E INFORMAÇÕES A FACULTAR EM CASO DE COMERCIALIZAÇÃO PREVISTA NO ESTADO-MEMBRO DE ORIGEM DO GFIA](anexo-iii/documentacao-e-informacoes-a-facultar-em-caso-de-comercializ.md)
+
+## ANEXO IV
+
+[DOCUMENTAÇÃO E INFORMAÇÕES A FACULTAR EM CASO DE COMERCIALIZAÇÃO PREVISTA EM ESTADOS-MEMBROS DIFERENTES DO ESTADO-MEMBRO DE ORIGEM DO GFIA](anexo-iv/documentacao-e-informacoes-a-facultar-em-caso-de-comercializ.md)
+
+## Notas
+
+> ([^1^](http://publications.europa.eu/resource/cellar/17d43ac9-ab80-43cf-be6e-dc90330c2d0d.0018.03/DOC_1#src.E0001)) JO C 272 de 13.11.2009, p. 1.
+
+> ([^2^](http://publications.europa.eu/resource/cellar/17d43ac9-ab80-43cf-be6e-dc90330c2d0d.0018.03/DOC_1#src.E0002)) JO C 18 de 19.11.2011, p. 90.
+
+> ([^3^](http://publications.europa.eu/resource/cellar/17d43ac9-ab80-43cf-be6e-dc90330c2d0d.0018.03/DOC_1#src.E0003)) Posição do Parlamento Europeu de 11 de Novembro de 2010 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 27 de Maio de 2011.
+
+> ([^4^](http://publications.europa.eu/resource/cellar/17d43ac9-ab80-43cf-be6e-dc90330c2d0d.0018.03/DOC_1#src.E0004)) JO L 302 de 17.11.2009, p. 32.
+
+> ([^5^](http://publications.europa.eu/resource/cellar/17d43ac9-ab80-43cf-be6e-dc90330c2d0d.0018.03/DOC_1#src.E0005)) JO L 145 de 30.4.2004, p. 1.
+
+> ([^6^](http://publications.europa.eu/resource/cellar/17d43ac9-ab80-43cf-be6e-dc90330c2d0d.0018.03/DOC_1#src.E0006)) JO L 177 de 30.6.2006, p. 1.
+
+> ([^7^](http://publications.europa.eu/resource/cellar/17d43ac9-ab80-43cf-be6e-dc90330c2d0d.0018.03/DOC_1#src.E0007)) JO L 235 de 23.9.2003, p. 10.
+
+> ([^8^](http://publications.europa.eu/resource/cellar/17d43ac9-ab80-43cf-be6e-dc90330c2d0d.0018.03/DOC_1#src.E0008)) JO L 120 de 15.5.2009, p. 22.
+
+> ([^9^](http://publications.europa.eu/resource/cellar/17d43ac9-ab80-43cf-be6e-dc90330c2d0d.0018.03/DOC_1#src.E0009)) JO L 331 de 15.12.2010, p. 84.
+
+> ([^10^](http://publications.europa.eu/resource/cellar/17d43ac9-ab80-43cf-be6e-dc90330c2d0d.0018.03/DOC_1#src.E0010)) JO L 331 de 15.12.2010, p. 12.
+
+> ([^11^](http://publications.europa.eu/resource/cellar/17d43ac9-ab80-43cf-be6e-dc90330c2d0d.0018.03/DOC_1#src.E0011)) JO L 241 de 2.9.2006, p. 26.
+
+> ([^12^](http://publications.europa.eu/resource/cellar/17d43ac9-ab80-43cf-be6e-dc90330c2d0d.0018.03/DOC_1#src.E0012)) JO L 166 de 11.6.1998, p. 45.
+
+> ([^13^](http://publications.europa.eu/resource/cellar/17d43ac9-ab80-43cf-be6e-dc90330c2d0d.0018.03/DOC_1#src.E0013)) JO L 331 de 15.12.2010, p. 1.
+
+> ([^14^](http://publications.europa.eu/resource/cellar/17d43ac9-ab80-43cf-be6e-dc90330c2d0d.0018.03/DOC_1#src.E0014)) JO L 142 de 30.4.2004, p. 12.
+
+> ([^15^](http://publications.europa.eu/resource/cellar/17d43ac9-ab80-43cf-be6e-dc90330c2d0d.0018.03/DOC_1#src.E0015)) JO L 390 de 31.12.2004, p. 38.
+
+> ([^16^](http://publications.europa.eu/resource/cellar/17d43ac9-ab80-43cf-be6e-dc90330c2d0d.0018.03/DOC_1#src.E0016)) JO L 80 de 23.3.2002, p. 29.
+
+> ([^17^](http://publications.europa.eu/resource/cellar/17d43ac9-ab80-43cf-be6e-dc90330c2d0d.0018.03/DOC_1#src.E0017)) JO L 345 de 31.12.2003, p. 64.
+
+> ([^18^](http://publications.europa.eu/resource/cellar/17d43ac9-ab80-43cf-be6e-dc90330c2d0d.0018.03/DOC_1#src.E0018)) JO L 281 de 23.11.1995, p. 31.
+
+> ([^19^](http://publications.europa.eu/resource/cellar/17d43ac9-ab80-43cf-be6e-dc90330c2d0d.0018.03/DOC_1#src.E0019)) JO L 8 de 12.1.2001, p. 1.
+
+> ([^20^](http://publications.europa.eu/resource/cellar/17d43ac9-ab80-43cf-be6e-dc90330c2d0d.0018.03/DOC_1#src.E0020)) JO L 55 de 28.2.2011, p. 13.
+
+> ([^21^](http://publications.europa.eu/resource/cellar/17d43ac9-ab80-43cf-be6e-dc90330c2d0d.0018.03/DOC_1#src.E0021)) JO L 302 de 17.11.2009, p. 1.
+
+> ([^22^](http://publications.europa.eu/resource/cellar/17d43ac9-ab80-43cf-be6e-dc90330c2d0d.0018.03/DOC_1#src.E0022)) JO L 193 de 18.7.1983, p. 1.
+
+> ([^23^](http://publications.europa.eu/resource/cellar/17d43ac9-ab80-43cf-be6e-dc90330c2d0d.0018.03/DOC_1#src.E0023)) JO L 15 de 20.1.2009, p. 1.
+
+> ([^24^](http://publications.europa.eu/resource/cellar/17d43ac9-ab80-43cf-be6e-dc90330c2d0d.0018.03/DOC_1#src.E0024)) JO L 177 de 30.6.2006, p. 201.
+
+> ([^25^](http://publications.europa.eu/resource/cellar/17d43ac9-ab80-43cf-be6e-dc90330c2d0d.0018.03/DOC_1#src.E0025)) JO L 84 de 26.3.1997, p. 22.
+
+> ([^26^](http://publications.europa.eu/resource/cellar/17d43ac9-ab80-43cf-be6e-dc90330c2d0d.0018.03/DOC_1#src.E0026)) JO L 302 de 17.11.2009, p. 1.
+
+> ([^27^](http://publications.europa.eu/resource/cellar/17d43ac9-ab80-43cf-be6e-dc90330c2d0d.0018.03/DOC_1#src.E0027)) JO L 157 de 9.6.2006, p. 87.
+
+> ([^28^](http://publications.europa.eu/resource/cellar/17d43ac9-ab80-43cf-be6e-dc90330c2d0d.0018.03/DOC_1#src.E0028)) JO L 124 de 20.5.2003, p. 36.
+
+> ([^29^](http://publications.europa.eu/resource/cellar/17d43ac9-ab80-43cf-be6e-dc90330c2d0d.0018.03/DOC_1#src.E0029)) JO L 26 de 31.1.1977, p. 1.
+
+> ([^30^](http://publications.europa.eu/resource/cellar/17d43ac9-ab80-43cf-be6e-dc90330c2d0d.0018.03/DOC_1#src.E0030)) JO L 331 de 15.12.2010, p. 48.
+
+> ([^31^](http://publications.europa.eu/resource/cellar/17d43ac9-ab80-43cf-be6e-dc90330c2d0d.0018.03/DOC_1#src.E0031)) JO L 191 de 13.7.2001, p. 45.
+
+> ([^32^](http://publications.europa.eu/resource/cellar/17d43ac9-ab80-43cf-be6e-dc90330c2d0d.0018.03/DOC_1#src.E0032)) Primeira Directiva do Conselho, de 24 de Julho de 1973, relativa à coordenação das disposições legislativas, regulamentares e administrativas respeitantes ao acesso à actividade de seguro directo não vida e ao seu exercício (JO L 228 de 16.8.1973, p. 3).
+
+> ([^33^](http://publications.europa.eu/resource/cellar/17d43ac9-ab80-43cf-be6e-dc90330c2d0d.0018.03/DOC_1#src.E0033)) Directiva 85/611/CEE do Conselho, de 20 de Dezembro de 1985, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento colectivo em valores mobiliários (OICVM) (JO L 375 de 31.12.1985, p. 3).
+
+> ([^34^](http://publications.europa.eu/resource/cellar/17d43ac9-ab80-43cf-be6e-dc90330c2d0d.0018.03/DOC_1#src.E0034)) Directiva 93/22/CEE do Conselho, de 10 de Maio de 1993, relativa aos serviços de investimento no domínio dos valores mobiliários (JO L 141 de 11.6.1993, p.27).
+
+> ([^35^](http://publications.europa.eu/resource/cellar/17d43ac9-ab80-43cf-be6e-dc90330c2d0d.0018.03/DOC_1#src.E0035)) Directiva 2000/12/CE do Parlamento Europeu e do Conselho, de 20 de Março de 2000, relativa ao acesso à actividade das instituições de crédito e ao seu exercício (JO L 126 de 26.5.2000, p. 1).
+
+> ([^36^](http://publications.europa.eu/resource/cellar/17d43ac9-ab80-43cf-be6e-dc90330c2d0d.0018.03/DOC_1#src.E0036)) Directiva 2002/83/CE do Parlamento Europeu e do Conselho, de 5 de Novembro de 2002, relativa aos seguros de vida (JO L 345 de 19.12.2002, p. 1).
+
+> ([^37^](http://publications.europa.eu/resource/cellar/17d43ac9-ab80-43cf-be6e-dc90330c2d0d.0018.03/DOC_1#src.E0037)) Directiva 2011/61/UE do Parlamento Europeu e do Conselho, de 8 de Junho de 2011, relativa aos gestores de fundos alternativos (JO L 174 de 1.7.2011, p. 1).».
+
+> ([^38^](http://publications.europa.eu/resource/cellar/17d43ac9-ab80-43cf-be6e-dc90330c2d0d.0018.03/DOC_1#src.E0038)) JO L 228 de 16.8.1973, p. 3.
+
+> ([^39^](http://publications.europa.eu/resource/cellar/17d43ac9-ab80-43cf-be6e-dc90330c2d0d.0018.03/DOC_1#src.E0039)) JO L 345 de 19.12.2002, p. 1.
+
+> ([^40^](http://publications.europa.eu/resource/cellar/17d43ac9-ab80-43cf-be6e-dc90330c2d0d.0018.03/DOC_1#src.E0040)) JO L 323 de 9.12.2005, p. 1.
+
+> ([^41^](http://publications.europa.eu/resource/cellar/17d43ac9-ab80-43cf-be6e-dc90330c2d0d.0018.03/DOC_1#src.E0041)) JO L 302 de 17.11.2009, p. 32.
+
+> ([^42^](http://publications.europa.eu/resource/cellar/17d43ac9-ab80-43cf-be6e-dc90330c2d0d.0018.03/DOC_1#src.E0042)) JO L 174 de 1.7.2011, p. 1.».
+
+> ([^43^](http://publications.europa.eu/resource/cellar/17d43ac9-ab80-43cf-be6e-dc90330c2d0d.0018.03/DOC_1#src.E0043)) JO L 174, 1.7.2011, p. 1.».

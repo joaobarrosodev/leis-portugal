@@ -12,7 +12,7 @@ Os GFIAs autorizados nos termos da presente directiva devem cumprir a todo o tem
 
 a) Gestão de carteiras de investimentos, incluindo carteiras pertencentes a fundos de pensões ou instituições de realização de planos de pensões profissionais nos termos do n.º 1 do artigo 19.º da Directiva 2003/41/CE, de acordo com os mandatos conferidos pelos investidores de forma discricionária e individualizada;
 
-b) Serviços acessórios, nomeadamente: i) consultoria em matéria de investimentos, ii) guarda e administração de unidades de participação ou acções de organismos de investimento colectivo, iii) recepção e transmissão de ordens relativas a instrumentos financeiros.
+b) Serviços acessórios, nomeadamente:
 
 i) consultoria em matéria de investimentos,
 
