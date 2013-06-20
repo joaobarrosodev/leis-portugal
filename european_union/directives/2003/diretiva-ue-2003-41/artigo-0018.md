@@ -16,6 +16,8 @@ f) Os investimentos efectuados na empresa contribuinte não devem ser superiores
 
 Os Estados-Membros podem decidir não aplicar os requisitos das alíneas e) e f) aos investimentos em obrigações do Estado.
 
+1-A. Tendo em conta a natureza, a escala e a complexidade das atividades das instituições sob supervisão, os Estados-Membros asseguram que as autoridades competentes verifiquem a adequação dos processos de avaliação de crédito dessas instituições, avaliem a utilização de referências a notações de risco emitidas por agências de notação de risco na aceção do artigo 3.º, n.º 1, alínea b) do Regulamento (CE) n.º 1060/2009 do Parlamento Europeu e do Conselho, de 16 de setembro de 2009, relativo às agências de notação de risco ([^15^](http://publications.europa.eu/resource/cellar/25af5336-dbbb-40c7-97a5-7751873fdb21.0018.03/DOC_1#E0015)), nas suas políticas de investimento e, se for caso disso, incentivem a atenuação do impacto de tais referências, tendo em vista reduzir a sua dependência exclusiva e mecânica das referidas notações de risco.
+
 2. O Estado-Membro de origem deve proibir a instituição de contrair empréstimos, ou de actuar como avalista em nome de terceiros. No entanto, os Estados-Membros podem autorizar as instituições a contrair alguns empréstimos exclusivamente com fins de liquidez e numa base temporária.
 
 3. Os Estados-Membros não devem exigir que as instituições situadas no seu território invistam em categorias específicas de activos.

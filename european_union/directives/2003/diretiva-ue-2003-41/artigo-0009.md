@@ -2,7 +2,7 @@
 
 1. Em relação a cada instituição situada no seu território, cada Estado-Membro assegura que:
 
-a) A instituição seja inscrita pela autoridade competente num registo nacional ou esteja autorizada; em caso de actividade transfronteiriça referida no artigo 20.º, são igualmente indicados no registo os Estados-Membros em que a instituição opera; estas informações são transmitidas à Autoridade Europeia de Supervisão (Autoridade Europeia dos Seguros e Pensões Complementares de Reforma) (a seguir designada «EIOPA») criada pelo Regulamento (UE) n.º 1094/2010 do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/57ef1001-7753-4bc5-8bfd-60cc8461f528.0018.03/DOC_1#E0013)), que as publica no seu sítio Web;
+a) A instituição seja inscrita pela autoridade competente num registo nacional ou esteja autorizada; em caso de actividade transfronteiriça referida no artigo 20.º, são igualmente indicados no registo os Estados-Membros em que a instituição opera; estas informações são transmitidas à Autoridade Europeia de Supervisão (Autoridade Europeia dos Seguros e Pensões Complementares de Reforma) (a seguir designada «EIOPA») criada pelo Regulamento (UE) n.º 1094/2010 do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/25af5336-dbbb-40c7-97a5-7751873fdb21.0018.03/DOC_1#E0013)), que as publica no seu sítio Web;
 
 b) A instituição seja efectivamente dirigida por pessoas idóneas que devem possuir as habilitações e a experiência profissionais adequadas ou recorrer a assessores com as devidas habilitações e experiência profissionais;
 
