@@ -14,6 +14,8 @@
 
 ## Anexo — REGULAMENTO DO PROGRAMA DE OCUPAÇÃO DE TEMPOS LIVRES
 
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 205/2013 - Diário da República n.º 116/2013, Série I de 2013-06-19](https://diariodarepublica.pt/dr/detalhe/portaria/205-2013-496885), em vigor a partir de 2013-06-20
+
 [1.º — Objecto](anexo/1.md)
 
 [2.º — Natureza dos projectos](anexo/2.md)
