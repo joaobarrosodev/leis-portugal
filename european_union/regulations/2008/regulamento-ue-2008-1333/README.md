@@ -25,3 +25,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2013-02-06 | REGULAMENTO (UE) N. o 25/2013 |
 | 2013-06-01 | REGULAMENTO (UE) N. o 232/2012 e mais 2 atos |
 | 2013-06-03 | REGULAMENTO (UE) N. o 438/2013 |
+| 2013-06-24 | REGULAMENTO (UE) N. o 509/2013 e mais 1 ato |

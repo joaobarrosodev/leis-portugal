@@ -467,10 +467,16 @@
 | **04** | **Frutas e produtos hortícolas** |  |  |  |  |
 | **04.1** | **Frutas e produtos hortícolas não transformados** |  |  |  |  |
 | **04.1.1** | **Frutas e produtos hortícolas frescos e inteiros** |  |  |  |  |
+| [▼M24](http://publications.europa.eu/resource/celex/32013R0510) |  |  |  |  |  |
+| E 172 | Óxidos e hidróxidos de ferro | 6 |  | Unicamente como intensificador de contraste para a marcação de citrinos, melões e romãs, a fim de: — repetir todos ou alguns elementos informativos obrigatórios exigidos pela legislação da União e/ou pelo direito nacional, — e/ou — indicar voluntariamente a marca comercial, método de produção, o código PLU, o código QR e/ou o código de barras Período de aplicação: A partir de 24 de junho de 2013. |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 200-203 | Ácido sórbico – sorbatos | 20 |  | Unicamente no tratamento da superfície de citrinos frescos não descascados |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 10 | (3) | Unicamente uvas de mesa, líchias frescas (medido em relação às partes comestíveis) e mirtilos (apenas *Vaccinium corymbosum*) |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 100 | (3) | Unicamente milho doce embalado em vácuo |  |
 | E 445 | Ésteres de glicerol de colofónia | 50 |  | Unicamente no tratamento da superfície de citrinos |  |
+| [▼M24](http://publications.europa.eu/resource/celex/32013R0510) |  |  |  |  |  |
+| E 464 | Hidroxipropilmetilcelulose | 10 |  | Unicamente para citrinos, melões e romãs, a fim de: — repetir todos ou alguns elementos informativos obrigatórios exigidos pela legislação da União e/ou pelo direito nacional, — e/ou — indicar voluntariamente a marca comercial, método de produção, o código PLU, o código QR e/ou o código de barras Período de aplicação: A partir de 24 de junho de 2013. |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | *quantum satis* | (1) | Unicamente no tratamento da superfície de frutos frescos |  |
 | [▼M15](http://publications.europa.eu/resource/celex/32012R1147) |  |  |  |  |  |
 | E 901 | Cera de abelhas (branca e amarela) | *quantum satis* |  | Unicamente no tratamento da superfície de frutos: citrinos, melões, maçãs, peras, pêssegos, ananases, bananas, mangas, abacates e romãs e como agente de revestimento em frutos de casca rija Período de aplicação no que respeita às bananas, mangas, abacates e romãs: A partir de 25 de dezembro de 2012 |  |
@@ -3095,21 +3101,30 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **14.2.4** | **Vinho de fruta e vinho artesanal** |  |  |  |  |
 | Grupo I | Aditivos |  |  | Os aditivos E 420, E 421, E 953, E 965, E 966, E 967 e E 968 não podem ser utilizados |  |
-| Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
-| Grupo III | Corantes com um teor máximo em combinação | 200 |  |  |  |
+| [▼M23](http://publications.europa.eu/resource/celex/32013R0509) |  |  |  |  |  |
+| Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  | Exceto *wino owocowe markowe* |  |
+| Grupo III | Corantes com um teor máximo em combinação | 200 |  | Exceto *wino owocowe markowe* |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | E 104 | Amarelo de quinoleína | 20 | (61) |  |  |
 | E 110 | Amarelo-sol FCF/amarelo alaranjado S | 10 | (61) |  |  |
 | E 124 | Ponceau 4R, vermelho cochonilha A | 1 | (61) |  |  |
+| [▼M23](http://publications.europa.eu/resource/celex/32013R0509) |  |  |  |  |  |
+| E 160d | Licopeno | 10 |  | Exceto *wino owocowe markowe* |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 160d | Licopeno | 10 |  |  |  |
 | E 200-203 | Ácido sórbico – sorbatos | 200 | (1) (2) |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 200 | (3) |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 260 | (3) | Unicamente vinho artesanal (*made wine*) |  |
-| E 242 | Dicarbonato dimetílico | 250 | (24) | Unicamente vinhos de frutas e vinho de baixo teor alcoólico |  |
+| [▼M23](http://publications.europa.eu/resource/celex/32013R0509) |  |  |  |  |  |
+| E 242 | Dicarbonato dimetílico | 250 | (24) | Unicamente vinhos de frutas, vinho de baixo teor alcoólico, *wino owocowe markowe*, *wino owocowe wzmocnione*, *wino owocowe aromatyzowane*, *wino z soku winogronowego* e *aromatyzowane wino z soku winogronowego* |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 1 000 | (1) (4) |  |  |
-| E 353 | Ácido metatartárico | 100 |  | Unicamente vinho artesanal (*made wine*) |  |
+| [▼M23](http://publications.europa.eu/resource/celex/32013R0509) |  |  |  |  |  |
+| E 353 | Ácido metatartárico | 100 |  | Unicamente vinho artesanal (*made wine*), *wino z soku winogronowego* e *aromatyzowane wino z soku winogronowego* |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | 5 000 |  |  |  |
+| [▼M23](http://publications.europa.eu/resource/celex/32013R0509) |  |  |  |  |  |
+| E 1105 | Lisozima | *quantum satis* |  | Unicamente *wino z soku winogronowego* e *aromatyzowane wino z soku winogronowego* |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | (3): Os teores máximos encontram-se expressos em SO2 e referem-se às quantidades totais, de todas as origens; um teor de SO2 não superior a 10 mg/kg ou 10 mg/l é considerado inexistente |  |  |  |  |  |
@@ -3267,25 +3282,32 @@
 | **14.2.8** | **Outras bebidas alcoólicas, incluindo misturas de bebidas alcoólicas com bebidas não-alcoólicas e bebidas espirituosas contendo menos de 15 % de álcool** |  |  |  |  |
 | Grupo I | Aditivos |  |  | Os aditivos E 420, E 421, E 953, E 965, E 966, E 967 e E 968 não podem ser utilizados |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
-| Grupo III | Corantes com um teor máximo em combinação | 200 |  | Unicamente bebidas alcoólicas com menos de 15 % de álcool |  |
+| [▼M23](http://publications.europa.eu/resource/celex/32013R0509) |  |  |  |  |  |
+| Grupo III | Corantes com um teor máximo em combinação | 200 |  | Unicamente bebidas alcoólicas com menos de 15 % de álcool, *nalewka na winie owocowym, aromatyzowana nalewka na winie owocowym, nalewka na winie z soku winogronowego, aromatyzowana nalewka na winie z soku winogronowego, napój winny owocowy lub miodowy, aromatyzowany napój winny owocowy lub miodowy, wino owocowe niskoalkoholowe* e *aromatyzowane wino owocowe niskoalkoholowe* |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | E 104 | Amarelo de quinoleína | 180 | (61) | Unicamente bebidas alcoólicas com menos de 15 % de álcool |  |
 | E 110 | Amarelo-sol FCF/amarelo alaranjado S | 100 | (61) | Unicamente bebidas alcoólicas com menos de 15 % de álcool |  |
-| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 123 | Amarante | 30 |  | Unicamente bebidas alcoólicas com menos de 15 % de álcool |  |
+| [▼M23](http://publications.europa.eu/resource/celex/32013R0509) |  |  |  |  |  |
+| E 123 | Amarante | 30 |  | Unicamente bebidas alcoólicas com menos de 15 % de álcool, *nalewka na winie owocowym, aromatyzowana nalewka na winie owocowym, nalewka na winie z soku winogronowego, aromatyzowana nalewka na winie z soku winogronowego, napój winny owocowy lub miodowy, aromatyzowany napój winny owocowy lub miodowy, wino owocowe niskoalkoholowe* e *aromatyzowane wino owocowe niskoalkoholowe* |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | E 124 | Ponceau 4R, vermelho cochonilha A | 170 | (61) | Unicamente bebidas alcoólicas com menos de 15 % de álcool |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160b | Anato, bixina, norbixina | 10 |  | Unicamente bebidas alcoólicas com menos de 15 % de álcool |  |
 | E 160d | Licopeno | 30 |  |  |  |
-| E 200-203 | Ácido sórbico – sorbatos | 200 | (1) (2) | Unicamente bebidas alcoólicas com menos de 15 % de álcool |  |
+| [▼M23](http://publications.europa.eu/resource/celex/32013R0509) |  |  |  |  |  |
+| E 200-203 | Ácido sórbico – sorbatos | 200 | (1) (2) | Unicamente bebidas alcoólicas com menos de 15 % de álcool, *nalewka na winie owocowym, aromatyzowana nalewka na winie owocowym, nalewka na winie z soku winogronowego, aromatyzowana nalewka na winie z soku winogronowego, napój winny owocowy lub miodowy, aromatyzowany napój winny owocowy lub miodowy, wino owocowe niskoalkoholowe* e *aromatyzowane wino owocowe niskoalkoholowe* |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 210-213 | Ácido benzóico – benzoatos | 200 | (1) (2) | Unicamente bebidas alcoólicas com menos de 15 % de álcool |  |
+| [▼M23](http://publications.europa.eu/resource/celex/32013R0509) |  |  |  |  |  |
+| E 220-228 | Dióxido de enxofre – sulfitos | 200 | (3) | Unicamente *nalewka na winie owocowym, aromatyzowana nalewka na winie owocowym, nalewka na winie z soku winogronowego, aromatyzowana nalewka na winie z soku winogronowego, napój winny owocowy lub miodowy, aromatyzowany napój winny owocowy lub miodowy, wino owocowe niskoalkoholowe* e *aromatyzowane wino owocowe niskoalkoholowe* |  |
 | [▼M16](http://publications.europa.eu/resource/celex/32012R1148) |  |  |  |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 20 | (3) | Apenas em bebidas à base de mosto de uvas fermentado Período de aplicação: A partir de 25 de dezembro de 2012 |  |
 | [▼M18](http://publications.europa.eu/resource/celex/32012R1166) |  |  |  |  |  |
 | E 242 | Dicarbonato de dimetilo | 250 | (24) | Período de aplicação: A partir de 28 de dezembro de 2012 |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 1 000 | (1) (4) |  |  |
+| [▼M23](http://publications.europa.eu/resource/celex/32013R0509) |  |  |  |  |  |
+| E 353 | Ácido metatartárico | 100 |  | Unicamente *nalewka na winie z soku winogronowego* e *aromatyzowana nalewka na winie z soku winogronowego* |  |
 | [▼M16](http://publications.europa.eu/resource/celex/32012R1148) |  |  |  |  |  |
 | E 405 | Alginato de propilenoglicol | 100 |  | Apenas em bebidas à base de mosto de uvas fermentado Período de aplicação: A partir de 25 de dezembro de 2012 |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
@@ -3304,6 +3326,9 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 20 |  |  |  |
 | E 962 | Sal de aspartame-acessulfame | 350 | (11)a (49) (50) |  |  |
+| [▼M23](http://publications.europa.eu/resource/celex/32013R0509) |  |  |  |  |  |
+| E 1105 | Lisozima | *quantum satis* |  | Unicamente *nalewka na winie owocowym, aromatyzowana nalewka na winie owocowym, nalewka na winie z soku winogronowego, aromatyzowana nalewka na winie z soku winogronowego, napój winny owocowy lub miodowy, aromatyzowany napój winny owocowy lub miodowy, wino owocowe niskoalkoholowe* e *aromatyzowane wino owocowe niskoalkoholowe* |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | [▼M16](http://publications.europa.eu/resource/celex/32012R1148) |  |  |  |  |  |

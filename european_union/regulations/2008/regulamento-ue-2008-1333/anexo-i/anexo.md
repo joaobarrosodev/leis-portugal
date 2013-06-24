@@ -53,3 +53,5 @@ Classes funcionais de aditivos presentes em produtos alimentares e de aditivos p
 25. «Espessantes»: substâncias que aumentam a viscosidade dos géneros alimentícios.
 
 26. «Agentes de tratamento da farinha»: substâncias, com excepção dos emulsionantes, adicionadas à farinha ou à massa para melhorar a qualidade da cozedura.
+
+27. «Intensificadores de contraste»: substâncias que, quando aplicadas na superfície externa dos frutos ou dos produtos hortícolas após despigmentação de partes predefinidas (por tratamento laser, por exemplo), ajudam a distinguir essas partes do resto da superfície conferindo cor depois de interagirem com determinados componentes da epiderme.
