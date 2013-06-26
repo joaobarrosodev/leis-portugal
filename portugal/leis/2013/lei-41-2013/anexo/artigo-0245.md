@@ -1,0 +1,15 @@
+###### Artigo 245.º — Dilação
+
+1 - Ao prazo de defesa do citando acresce uma dilação de cinco dias quando:
+
+a) A citação tenha sido realizada em pessoa diversa do réu, nos termos dos n.os 2 do artigo 228.º e 2 e 4 do artigo 232.º;
+
+b) O réu tenha sido citado fora da área da comarca sede do tribunal onde pende a ação, sem prejuízo do disposto no número seguinte.
+
+2 - Quando o réu haja sido citado para a causa no território das Regiões Autónomas, correndo a ação no continente ou em outra ilha, ou vice-versa, a dilação é de 15 dias.
+
+3 - Quando o réu haja sido citado para a causa no estrangeiro, a citação haja sido edital ou se verifique o caso do n.º 5 do artigo 229.º, a dilação é de 30 dias.
+
+4 - A dilação resultante do disposto na alínea a) do n.º 1 acresce à que eventualmente resulte do estabelecido na alínea b) e nos n.os 2 e 3.
+
+> Nota: [Artigo 16.º, Decreto-Lei n.º 87/2024 - Diário da República n.º 216/2024, Série I de 2024-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2024-895836368) As alterações introduzidas aos n.ºs 3 e 4 do presente artigo produzem efeitos na data em que produzem efeitos as disposições do diploma a que se refere o n.º 1 do artigo 230.º-A do Código
