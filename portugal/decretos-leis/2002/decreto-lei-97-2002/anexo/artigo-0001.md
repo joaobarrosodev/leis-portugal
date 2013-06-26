@@ -1,7 +1,13 @@
 ###### Artigo 1.º — Natureza, finalidade e sede
 
-1 - A Entidade Reguladora dos Serviços Energéticos (ERSE) é uma pessoa colectiva de direito público dotada de autonomia administrativa e financeira e de património próprio.
+1 - A Entidade Reguladora dos Serviços Energéticos (ERSE) é uma pessoa coletiva de direito público, com a natureza de entidade administrativa independente.
 
-2 - A ERSE tem por finalidade a regulação dos sectores do gás natural e da electricidade, nos termos dos presentes Estatutos e no quadro da lei, dos contratos de concessão e das licenças existentes.
+2 - A ERSE é dotada de autonomia administrativa e financeira, de autonomia de gestão, de independência orgânica, funcional e técnica e de património próprio e goza de poderes de regulação, regulamentação, supervisão, fiscalização e sancionatórios.
 
-3 - A ERSE tem sede em Lisboa.
+3 - A ERSE tem por finalidade a regulação dos setores da eletricidade e do gás natural, bem como da atividade de gestão de operações da rede de mobilidade elétrica, em conformidade com o disposto no regime de enquadramento das entidades reguladoras, na legislação setorial, nos presentes Estatutos, e na regulamentação aplicável, ao nível nacional, da União Europeia e internacional.
+
+4 - A ERSE tem sede em Lisboa.
+
+5 - A regulação da ERSE abrange todo o território nacional, sem prejuízo da sua adequação às especificidades das Regiões Autónomas dos Açores e da Madeira, de acordo com o disposto na legislação e regulamentação aplicáveis.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 84/2013 - Diário da República n.º 120/2013, Série I de 2013-06-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2013-497411), em vigor a partir de 2013-06-26

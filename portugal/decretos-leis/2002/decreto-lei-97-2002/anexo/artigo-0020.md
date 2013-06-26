@@ -1,13 +1,15 @@
-###### Artigo 20.º — Resolução de conflitos
+###### Artigo 20.º — Resolução de litígios
 
 1 - No exercício das suas competências em matéria de resolução de conflitos entre os operadores sujeitos à regulação da ERSE, ou entre eles e os seus clientes ou terceiros, cabe à ERSE:
 
-a) Efetuar ações de conciliação ou promover o recurso à arbitragem sempre que tal esteja previsto na lei ou mediante solicitação dos interessados;
+a) Efetuar ações de conciliação e mediação ou promover o recurso à arbitragem sempre que tal esteja previsto na lei ou mediante solicitação dos interessados;
 
 b) Tomar conhecimento das queixas dos clientes e adotar as providências necessárias, nos termos da lei.
 
 2 - A ERSE dispõe, no desempenho das suas atribuições, de um balcão único destinado ao atendimento, informação, processamento e tratamento das reclamações.
 
 3 - A ERSE deve assegurar que os procedimentos adotados nos termos do n.º 1 são decididos no prazo máximo de dois meses a contar da data da receção do pedido, podendo este prazo ser prorrogado por igual período quando a ERSE necessitar de informações complementares, ou, ainda, por um período superior mediante acordo com o queixoso.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 84/2013 - Diário da República n.º 120/2013, Série I de 2013-06-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2013-497411), em vigor a partir de 2013-06-26
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 212/2012 - Diário da República n.º 186/2012, Série I de 2012-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/212-2012-175526), em vigor a partir de 2012-09-26

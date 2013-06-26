@@ -42,7 +42,9 @@
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 212/2012 - Diário da República n.º 186/2012, Série I de 2012-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/212-2012-175526), em vigor a partir de 2012-09-26
 
-#### Secção I — Competências genéricas da ERSE
+#### Secção I — Competências genéricas
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 84/2013 - Diário da República n.º 120/2013, Série I de 2013-06-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2013-497411), em vigor a partir de 2013-06-26
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 212/2012 - Diário da República n.º 186/2012, Série I de 2012-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/212-2012-175526), em vigor a partir de 2012-09-26
 
@@ -72,7 +74,7 @@
 
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 212/2012 - Diário da República n.º 186/2012, Série I de 2012-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/212-2012-175526), em vigor a partir de 2012-09-26
 
-[Artigo 15.º — Pareceres no âmbito de cooperação administrativa e jurisdicional](anexo/artigo-0015.md)
+[Artigo 15.º — Pareceres no âmbito de cooperação administrativa e judicial](anexo/artigo-0015.md)
 
 [Artigo 16.º — Consultas e pareceres da ERSE](anexo/artigo-0016.md)
 
@@ -86,11 +88,13 @@
 
 [Artigo 19.º — Poderes sancionatórios](anexo/artigo-0019.md)
 
-#### Secção VI — Resolução de conflitos
+#### Secção VI — Resolução de litígios
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 84/2013 - Diário da República n.º 120/2013, Série I de 2013-06-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2013-497411), em vigor a partir de 2013-06-26
 
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 212/2012 - Diário da República n.º 186/2012, Série I de 2012-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/212-2012-175526), em vigor a partir de 2012-09-26
 
-[Artigo 20.º — Resolução de conflitos](anexo/artigo-0020.md)
+[Artigo 20.º — Resolução de litígios](anexo/artigo-0020.md)
 
 [Artigo 21.º — Inspeção dos registos de queixas](anexo/artigo-0021.md)
 
@@ -138,7 +142,7 @@
 
 [Artigo 35.º — Função](anexo/artigo-0035.md)
 
-[Artigo 36.º — Nomeação](anexo/artigo-0036.md)
+[Artigo 36.º — Designação](anexo/artigo-0036.md)
 
 [Artigo 37.º — Mandato e estatuto](anexo/artigo-0037.md)
 
@@ -174,11 +178,17 @@
 
 [Artigo 49.º — Funcionamento](anexo/artigo-0049.md)
 
-### Capítulo IV — Receitas, orçamento e contas
+### Capítulo IV — Gestão económica, financeira e patrimonial
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 84/2013 - Diário da República n.º 120/2013, Série I de 2013-06-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2013-497411), em vigor a partir de 2013-06-26
+
+[Artigo 49.º-A — Regime orçamental e financeiro](anexo/artigo-0049-a.md)
+
+[Artigo 49.º-B — Património](anexo/artigo-0049-b.md)
 
 [Artigo 50.º — Receitas](anexo/artigo-0050.md)
 
-[Artigo 51.º — Orçamento](anexo/artigo-0051.md)
+[Artigo 51.º — Plano de atividades, orçamento e respetivo plano plurianual](anexo/artigo-0051.md)
 
 [Artigo 52.º — Relatório e contas](anexo/artigo-0052.md)
 
@@ -186,21 +196,25 @@
 
 [Artigo 53.º — Serviços](anexo/artigo-0053.md)
 
-[Artigo 54.º — Estatuto do pessoal](anexo/artigo-0054.md)
+[Artigo 54.º — Estatuto dos trabalhadores](anexo/artigo-0054.md)
 
 [Artigo 55.º — Outro pessoal](anexo/artigo-0055.md)
+
+[Artigo 55.º-A — Diligência e sigilo profissional](anexo/artigo-0055-a.md)
 
 [Artigo 56.º — Actividade de fiscalização](anexo/artigo-0056.md)
 
 [Artigo 57.º — Contratação de serviços externos e protocolos de cooperação](anexo/artigo-0057.md)
 
-### Capítulo VI — Tutela, responsabilidade e controlo judicial
+### Capítulo VI — Independência, responsabilidade e controlo judicial
 
-[Artigo 58.º — Tutela](anexo/artigo-0058.md)
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 84/2013 - Diário da República n.º 120/2013, Série I de 2013-06-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2013-497411), em vigor a partir de 2013-06-26
 
-[Artigo 59.º — Relatório ao Governo e à Assembleia da República e audições parlamentares](anexo/artigo-0059.md)
+[Artigo 58.º — Independência](anexo/artigo-0058.md)
 
-[Artigo 60.º — Responsabilidade jurídica](anexo/artigo-0060.md)
+[Artigo 59.º — Cooperação com o Governo e com a Assembleia da República](anexo/artigo-0059.md)
+
+[Artigo 60.º — Responsabilidade civil, criminal, disciplinar e financeira](anexo/artigo-0060.md)
 
 [Artigo 61.º — Controlo judicial](anexo/artigo-0061.md)
 

@@ -42,7 +42,7 @@ r) Coordenar o desenvolvimento de todos os códigos de rede para os operadores d
 
 s) Supervisionar a cooperação técnica entre o gestor ou operador da rede nacional de transporte, os gestores ou operadores das redes de transporte da União Europeia e os gestores ou operadores das redes de transporte de países terceiros;
 
-t) Decidir os litígios que surjam entre os intervenientes nos sectores da eletricidade e do gás natural, no quadro das competências que lhe estão atribuídas na legislação e regulamentação aplicáveis;
+t) Promover a resolução dos litígios que surjam entre os intervenientes nos setores da eletricidade e do gás natural, no quadro das competências que lhe estão atribuídas na legislação e regulamentação aplicáveis;
 
 u) Promover a realização da arbitragem entre os operadores e os consumidores, nos termos da legislação aplicável, com vista à resolução de litígios relativos a matérias sobre as quais não esteja obrigada a decidir nos termos da alínea anterior;
 
@@ -79,5 +79,7 @@ g) Quando notificada pelo responsável pela conformidade sobre as propostas de d
 h) Efetuar inspeções, incluindo inspeções não anunciadas, nas instalações da empresa verticalmente integrada e do operador da rede de transporte;
 
 i) Atribuir todas as funções, ou funções específicas do operador da rede de transporte, a um operador de rede independente nos termos da lei, em caso de incumprimento reiterado por parte do operador da rede de transporte das obrigações que lhe incumbem nos termos da lei, em especial em caso de comportamento discriminatório persistente a favor da empresa verticalmente integrada.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 84/2013 - Diário da República n.º 120/2013, Série I de 2013-06-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2013-497411), em vigor a partir de 2013-06-26
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 212/2012 - Diário da República n.º 186/2012, Série I de 2012-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/212-2012-175526), em vigor a partir de 2012-09-26

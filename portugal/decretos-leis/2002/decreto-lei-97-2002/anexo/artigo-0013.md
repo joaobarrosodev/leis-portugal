@@ -6,8 +6,14 @@ a) Identificar, para posterior atuação, as entidades que infrinjam as leis e r
 
 b) Obter o auxílio das autoridades administrativas ou policiais quando o julguem necessário ao desempenho das suas funções;
 
-c) Aceder às instalações, equipamentos e serviços das entidades sujeitas à regulação da ERSE, assim como aos respetivos documentos, livros e sistemas informáticos e de comunicações.
+c) Aceder às instalações, terrenos, meios de transporte e serviços das entidades sujeitas à regulação da ERSE e de quem colabore com aquelas, assim como aos respetivos documentos, livros, registos e sistemas informáticos e de comunicações;
+
+d) Obter, por qualquer forma, cópias ou extratos dos documentos referidos na alínea anterior;
+
+e) Solicitar, a qualquer representante legal, trabalhador ou colaborador das entidades sujeitas à regulação da ERSE e a quem colabore com as mesmas entidades, esclarecimentos sobre factos ou documentos relacionados com o objeto e a finalidade da inspeção ou auditoria e registar as suas respostas.
 
 2 - Às pessoas referidas no número anterior que desempenhem as funções aí enunciadas é atribuído um cartão de identificação, aprovado e assinado pelo presidente do conselho de administração ou, na ausência ou impedimento deste, pela assinatura conjunta de dois membros do conselho de administração.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 84/2013 - Diário da República n.º 120/2013, Série I de 2013-06-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2013-497411), em vigor a partir de 2013-06-26
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 212/2012 - Diário da República n.º 186/2012, Série I de 2012-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/212-2012-175526), em vigor a partir de 2012-09-26
