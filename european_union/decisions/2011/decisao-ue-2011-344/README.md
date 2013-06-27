@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-07-20 | DECISÃO DE EXECUÇÃO DO CONSELHO de 10 de julho de 2012 |
 | 2012-10-25 | DECISÃO DE EXECUÇÃO DO CONSELHO de 9 de outubro de 2012 |
 | 2013-01-26 | DECISÃO DE EXECUÇÃO DO CONSELHO de 20 de dezembro de 2012 |
+| 2013-06-27 | DECISÃO DE EXECUÇÃO DO CONSELHO de 21 de junho de 2013 |

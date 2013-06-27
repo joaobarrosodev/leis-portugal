@@ -1,6 +1,6 @@
 ###### Artigo 1.º
 
-1. A União Europeia coloca à disposição de Portugal um empréstimo no montante máximo de 26 mil milhões de EUR, com um prazo médio de vencimento não superior a 12,5 anos. O prazo de vencimento de cada uma das parcelas do empréstimo pode ir até 30 anos.
+1. A União Europeia coloca à disposição de Portugal um empréstimo no montante máximo de 26 mil milhões de EUR, com um prazo médio de vencimento não superior a 19,5 anos. O prazo de vencimento de cada uma das parcelas do empréstimo pode ir até 30 anos.
 
 2. A assistência financeira é disponibilizada durante três anos a contar do primeiro dia após a entrada em vigor da presente decisão.
 
@@ -15,3 +15,5 @@
 7. Se necessário e a fim de financiar o empréstimo, é permitida a utilização prudente de *swaps* de taxa de juro com contrapartes da mais elevada qualidade de crédito e de empréstimos antecipados.
 
 8. A Comissão decide do montante e da disponibilização de fracções complementares. A Comissão decide do montante das parcelas.
+
+9. A pedido de Portugal, a Comissão pode prorrogar o prazo de vencimento de uma prestação ou fração, desde que o prazo médio máximo de vencimento previsto no n.º 1 seja respeitado. A Comissão pode proceder ao refinanciamento da totalidade ou de parte dos seus empréstimos para esse efeito. Os fundos dos empréstimos previamente contraídos devem ser depositados numa conta aberta pela Comissão junto do BCE para efeitos de gestão da assistência financeira.
