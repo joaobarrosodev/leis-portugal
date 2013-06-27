@@ -1,0 +1,7 @@
+###### Artigo 14.º — Aplicação dos requisitos da Parte V em base consolidada
+
+1. As empresas-mãe e respetivas filiais abrangidas pelo presente regulamento cumprem as obrigações previstas na Parte V em base consolidada ou subconsolidada, por forma a assegurarem que os respetivos dispositivos, processos e mecanismos exigidos por essas disposições são consistentes e bem integrados e a poderem apresentar todos os dados e informações relevantes para efeitos da supervisão. Em particular, asseguram que as filiais não abrangidas pelo presente regulamento apliquem dispositivos, processos e mecanismos para assegurar o cumprimento dessas disposições.
+
+2. Ao aplicarem o artigo 92.º em base consolidada ou subconsolidada, as instituições aplicam um ponderador de risco adicional nos termos do artigo 407.º, caso os requisitos dos artigos 405.º ou 406.º não sejam cumpridos ao nível de uma entidade estabelecida num país terceiro incluída na consolidação nos termos do artigo 18.º, se o incumprimento for relevante em relação ao perfil de risco global do grupo.
+
+3. As obrigações resultantes da Parte V relativas às filiais que não sejam abrangidas pelo presente regulamento não são aplicáveis se a instituição-mãe na UE ou as instituições controladas por uma companhia financeira-mãe na UE ou por uma companhia financeira mista-mãe na UE puderem demonstrar às autoridades competentes que a aplicação da Parte V é ilegal ao abrigo da legislação do país terceiro no qual está estabelecida a filial.

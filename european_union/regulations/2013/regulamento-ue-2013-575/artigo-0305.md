@@ -1,0 +1,17 @@
+###### Artigo 305.º — Tratamento das posições em risco dos clientes
+
+1. Sempre que uma instituição seja cliente, calcula os requisitos de fundos próprios para as suas operações com o membro compensador relacionadas com a CCP nos termos das secções 1 a 8 do presente capítulo e do Título VI da Parte III, consoante aplicável.
+
+2. Sem prejuízo do método especificado no n.º 1, uma instituição que seja cliente pode calcular os requisitos de fundos próprios no que se refere aos seus riscos comerciais para as operações com o membro compensador relacionadas com a CCP nos termos do artigo 306.º, desde que estejam cumulativamente preenchidas as seguintes condições:
+
+a) As posições em risco e os ativos da instituição relacionados com essas operações são destacados e separados, ao nível do membro compensador e da CCP, com base nas posições em risco e ativos do membro compensador e dos outros clientes desse membro compensador e, em resultado da separação, as referidas posições em risco e ativos passam a estar em situação de falência remota em caso de incumprimento ou insolvência do membro compensador ou de um ou mais dos seus outros clientes;
+
+b) As leis, regulamentos, normas e disposições contratuais aplicáveis ou vinculativas relativamente à instituição ou à CCP facilitam a transferência das posições em risco do cliente relativas a esses contratos e operações e das cauções correspondentes para outro membro compensador dentro do período de risco relativo à margem, em caso de incumprimento ou insolvência do membro compensador inicial. Nessas circunstâncias, as posições em risco do cliente e as cauções são transferidas ao valor de mercado, a menos que o cliente exija a liquidação da posição ao valor de mercado;
+
+c) A instituição dispõe de um parecer jurídico independente, escrito e fundamentado que conclui que, em caso de contestação judicial, os tribunais e as autoridades administrativas competentes entenderiam que o cliente não deveria suportar as perdas incorridas por insolvência do seu membro compensador ou de qualquer dos clientes do seu membro compensador ao abrigo da legislação da jurisdição da instituição, do seu membro compensador e da CCP, da legislação que rege as operações e contratos que a instituição compensa através da CCP, da legislação que rege as cauções e da legislação que rege quaisquer contratos ou acordos necessários para satisfazer a condição da alínea b);
+
+d) A CCP é uma QCCP.
+
+3. Sem prejuízo das condições especificadas no n.º 2, se uma instituição que seja cliente não estiver protegida de perdas em caso de insolvência conjunta do membro compensador e de outro cliente do membro compensador, mas estiverem cumulativamente preenchidas as outras condições estabelecidas no n.º 2, o cliente pode calcular os requisitos de fundos próprios no que se refere aos seus riscos comerciais para as operações com o membro compensador relacionadas com a CCP nos termos do artigo 306.º, desde que substitua o ponderador de risco de 2 % do n.º 1, alínea a), desse artigo por um ponderador de risco de 4 %.
+
+4. Se uma instituição que é um cliente aceder aos serviços de uma CCP através de mecanismos de compensação indireta, nos termos do artigo 4.º, n.º 3, do Regulamento (UE) n.º 648/2012, essa instituição só pode aplicar o tratamento previsto no n.º 2 ou 3 se estiverem preenchidas as condições estabelecidas em cada um desses números em todos os níveis da cadeia de intermediários.

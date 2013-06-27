@@ -1,0 +1,7 @@
+###### Artigo 177.º — Testes de esforço utilizados na avaliação da adequação dos fundos próprios
+
+1. As instituições aplicam processos sólidos em matéria de testes de esforço para a avaliação da adequação dos fundos próprios. Os testes de esforço envolvem a identificação de possíveis eventos ou de futuras alterações das condições económicas suscetíveis de vir a ter um impacto desfavorável nas posições sujeitas a risco de crédito da instituição e na avaliação da capacidade da instituição para as enfrentar.
+
+2. As instituições realizam regularmente testes de esforço do risco de crédito para avaliar o efeito de determinadas condições específicas nos seus requisitos de fundos próprios globais para cobertura do risco de crédito. Os testes são escolhidos pela instituição, sob reserva da aprovação das autoridades de supervisão. Os testes devem ser adequados e prever as consequências de cenários de recessão severa mas plausível. As instituições avaliam igualmente a migração das suas notações no âmbito dos cenários dos testes de esforço. As carteiras objeto dos testes de esforço incluem a vasta maioria das posições em risco globais de uma instituição.
+
+3. As instituições que utilizam o tratamento previsto no artigo 153.º, n.º 3, têm em conta, no quadro dos seus testes de esforço, o impacto da deterioração da qualidade de crédito de prestadores de proteção, em especial o impacto dos prestadores de proteção não abrangidos pelos critérios de elegibilidade.

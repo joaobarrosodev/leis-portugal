@@ -1,0 +1,5 @@
+###### Artigo 108.º — Utilização de técnica de redução do risco de crédito no âmbito do Método-Padrão e do Método IRB
+
+1. No caso de uma posição em risco a que uma instituição aplique o Método Padrão a título do Capítulo 2 ou o Método IRB a título do Capítulo 3, mas sem utilizar estimativas próprias de perda dado o incumprimento (LGD) e de fatores de conversão a título do artigo 151.º, a instituição pode mitigar o risco de crédito nos termos do Capítulo 4 para efeitos do cálculo dos montantes das posições ponderadas pelo risco a que se refere o artigo 92.º, n.º 3, alíneas a) e f), ou, se for caso disso, os montantes das perdas esperadas para efeitos do cálculo a que se referem os artigos 36.º, n.º 1, alínea d), e artigo 62.º, alínea c).
+
+2. No caso de uma posição em risco a que uma instituição aplique o Método IRB utilizando estimativas próprias de LGD e de fatores de conversão a título do artigo 151.º, a instituição pode utilizar a redução do risco de crédito nos termos do Capítulo 3.

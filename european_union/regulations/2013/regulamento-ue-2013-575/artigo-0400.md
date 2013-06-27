@@ -1,0 +1,59 @@
+###### Artigo 400.º — Isenções
+
+1. Os seguintes elementos ficam isentos da aplicação do artigo 395.º, n.º 1:
+
+a) Ativos representativos de créditos sobre administrações centrais, bancos centrais ou entidades do setor público aos quais, se não estivessem garantidos, seria aplicado um ponderador de risco de 0 % nos termos da Parte III, Título II, Capítulo 2;
+
+b) Ativos representativos de créditos sobre organizações internacionais ou bancos multilaterais de desenvolvimento aos quais, se não estivessem garantidos, seria aplicado um ponderador de risco de 0 %, nos termos da Parte III, Título II, Capítulo 2;
+
+c) Ativos representativos de créditos que beneficiem de garantia expressa de administrações centrais, bancos centrais, organizações internacionais, bancos multilaterais de desenvolvimento ou entidades do setor público, sempre que aos riscos não garantidos sobre a entidade que fornece a garantia fosse aplicado um ponderador de risco de 0 % nos termos da Parte III, Título II, Capítulo 2;
+
+d) Outros riscos sobre administrações centrais, bancos centrais, organizações internacionais, bancos multilaterais de desenvolvimento ou entidades do setor público, ou por estes garantidos, sempre que a um risco não caucionado sobre a entidade à qual o risco é atribuível ou pela qual é garantido fosse aplicado um ponderador de risco de 0 %, nos termos da Parte III, Título II, Capítulo 2;
+
+e) Ativos representativos de créditos sobre administrações regionais ou autoridades locais dos Estados-Membros sempre que seja aplicado a esses créditos um ponderador de risco de 0 % nos termos da Parte III, Título II, Capítulo 2, e outras posições em risco sobre essas administrações regionais ou autoridades locais, ou garantidas pelas mesmas, às quais seja aplicado um ponderador de risco de 0 %, nos termos da Parte III, Título II, Capítulo 2;
+
+f) Posições em risco sobre contrapartes referidas no artigo 113.º, n.^os^ 6 ou 7, caso lhes seja aplicado um ponderador de risco de 0 % nos termos da Parte III, Título II, Capítulo 2. Posições em risco que não satisfazem estes critérios, estejam ou não isentas do disposto no artigo 395.º, n.º 1, são tratadas como riscos sobre terceiros;
+
+g) Ativos e outros riscos caucionados por depósitos em numerário junto da instituição mutuante ou de uma instituição que seja a empresa-mãe ou uma filial da instituição mutuante;
+
+h) Ativos e outros riscos caucionados por certificados de depósito emitidos pela instituição mutuante ou por uma instituição que seja a empresa-mãe ou uma filial da instituição mutuante e depositados numa delas;
+
+i) Posições em risco decorrentes de linhas de crédito não utilizadas classificadas como elementos extrapatrimoniais de baixo risco no Anexo I e desde que tenha sido celebrado um acordo com o cliente ou grupo de clientes ligados entre si nos termos do qual a linha de crédito só pode ser utilizada na condição de ter sido confirmado que não implica a inobservância do limite aplicável ao abrigo do artigo 395.º, n.º 1;
+
+j) Riscos comerciais sobre contrapartes centrais e contribuições para o fundo de proteção de contrapartes centrais;
+
+k) Riscos sobre regimes de garantias de depósitos, nos termos da Diretiva 94/19/CE, decorrentes do financiamento desses regimes, caso as instituições que integram o regime tenham a obrigação legal ou contratual de o financiar.
+
+O numerário recebido no âmbito de um título de dívida indexado a crédito emitido pela instituição e os empréstimos e depósitos de uma contraparte junto da instituição, sujeitos a um acordo de compensação entre elementos patrimoniais reconhecido nos termos da Parte III, Título II, Capítulo 4, consideram-se abrangidos pela alínea g).
+
+2. As autoridades competentes podem isentar total ou parcialmente os seguintes elementos:
+
+a) Obrigações cobertas abrangidas pelo disposto no artigo 129.º, n.^os^ 1, 3 e 6;
+
+b) Ativos representativos de créditos sobre administrações regionais ou autoridades locais dos Estados-Membros sempre que seja aplicado a esses créditos um ponderador de risco de 20 % nos termos da Parte III, Título II, Capítulo 2, e outras posições em risco sobre essas administrações regionais ou autoridades locais, ou garantidas pelas mesmas, às quais seja aplicado um ponderador de risco de 20 %, nos termos da Parte III, Título II, Capítulo 2;
+
+c) Riscos, incluindo participações ou outros tipos de ativos, incorridos por uma instituição sobre a sua empresa-mãe, sobre outras filiais da empresa-mãe ou sobre as suas próprias filiais, desde que essas empresas estejam incluídas na supervisão em base consolidada a que está sujeita a própria instituição, nos termos do presente regulamento, da Diretiva 2002/87/CE, ou de normas equivalentes vigentes num país terceiro; as posições em risco que não cumpram estes critérios, estejam ou não isentas do disposto no artigo 395.º, n.º 1, são tratadas como riscos sobre terceiros;
+
+d) Ativos representativos de créditos e outros riscos, incluindo participações ou outros tipos de ativos, sobre instituições de crédito regionais ou centrais, às quais a instituição de crédito se encontre associada no âmbito de uma rede, por força de disposições legais ou estatutárias, e que sejam responsáveis, nos termos dessas disposições, pelas operações de liquidez a nível da rede;
+
+e) Ativos representativos de créditos e outros riscos sobre instituições de crédito incorridos por instituições de crédito, uma das quais opere numa base não competitiva, e conceda ou garanta empréstimos, ao abrigo de programas legislativos ou dos seus estatutos, com vista a promover setores específicos da economia sob uma qualquer forma de fiscalização governamental e de restrições à utilização de empréstimos, desde que as respetivas posições em risco decorram desses empréstimos transmitidos aos beneficiários através de instituições de crédito ou das garantias desses empréstimos;
+
+f) Ativos representativos de créditos e outros riscos sobre instituições, desde que esses riscos não constituam fundos próprios dessas instituições, não tenham uma duração superior ao dia útil seguinte e não estejam expressos numa das moedas comerciais mais importantes;
+
+g) Ativos representativos de créditos sobre bancos centrais sob a forma de reservas mínimas obrigatórias detidas nesses bancos centrais, expressos nas suas moedas nacionais;
+
+h) Ativos representativos de créditos sobre as administrações centrais sob a forma de requisitos legais de liquidez detidos em títulos do Estado, expressos e financiados na moeda nacional do mutuário, desde que, por decisão da autoridade competente, a avaliação de crédito dessas administrações centrais atribuída por uma ECAI reconhecida seja considerada grau de investimento;
+
+i) 50 % dos créditos documentários extrapatrimoniais de risco médio/baixo e das linhas de crédito extrapatrimoniais não utilizadas de risco médio/baixo referidos no Anexo I e, sob reserva do acordo das autoridades competentes, 80 % das garantias com fundamento legal ou regulamentar, exceto garantias de empréstimo, dadas aos seus próprios clientes associados pelas sociedades de garantia mútua que tenham o estatuto de instituição de crédito;
+
+j) Garantias legalmente exigidas e utilizadas quando um empréstimo hipotecário financiado pela emissão de títulos hipotecários é pago ao mutuário da hipoteca antes da inscrição definitiva desta última no registo predial, desde que tais garantias não sejam utilizadas para reduzir o risco no cálculo dos montantes das posições ponderadas pelo risco;
+
+k) Elementos do ativo representativos de créditos e outras posições em risco sobre bolsas reconhecidas.
+
+3. As autoridades competentes só podem utilizar a isenção prevista no n.º 2 se estiverem preenchidas as seguintes condições:
+
+a) A natureza específica da posição em risco, da contraparte ou da relação entre a instituição e a contraparte eliminam ou reduzem o risco da exposição; e
+
+b) O eventual risco de concentração remanescente pode ser tratado por outros meios igualmente eficazes tais como os dispositivos, processos e mecanismos previstos no artigo 79.º da Diretiva 201336/UE
+
+As autoridades competentes informam a EBA sobre se tencionam ou não utilizar alguma das isenções previstas no n.º 2 de acordo com as alíneas a) e b) do presente número e consultam-na sobre esta opção.
