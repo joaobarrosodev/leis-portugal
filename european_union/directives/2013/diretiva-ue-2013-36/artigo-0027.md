@@ -1,0 +1,5 @@
+###### Artigo 27.º — Critérios para determinação de participações qualificadas
+
+Para determinar se são cumpridos os critérios para determinação das participações qualificadas a que se referem os artigos 22.º, 25.º e 26.º, são tidos em conta os direitos de voto a que se referem os artigos 9.º, 10.º e 11.º da Diretiva 2004/109/CE e as condições relativas à sua agregação previstas no artigo 12.º, n.^os^ 4 e 5, da mesma diretiva.
+
+Para determinar se são cumpridos os critérios aplicáveis às participações qualificadas a que se refere o artigo 26.º, os Estados-Membros não podem ter em conta os direitos de voto ou as ações que as instituições possam deter como resultado da tomada firme de instrumentos financeiros ou da colocação de instrumentos financeiros com garantia incluídos no Anexo I, Secção A, ponto 6, da Diretiva 2004/39/CE, desde que esses direitos de voto não sejam exercidos ou de outra forma utilizados para intervir na gestão do emitente e sejam alienados no prazo de um ano a contar da aquisição.

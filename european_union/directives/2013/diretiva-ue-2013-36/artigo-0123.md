@@ -1,0 +1,5 @@
+###### Artigo 123.º — Supervisão
+
+1. Sem prejuízo da Parte IV do Regulamento (UE) n.º 575/2013, os Estados-Membros asseguram que, quando a empresa-mãe de uma ou mais instituições for uma companhia mista, as autoridades competentes responsáveis pela supervisão destas instituições exerçam uma supervisão global das operações que estas efetuem com a companhia mista e as suas filiais.
+
+2. As autoridades competentes exigem que as instituições disponham de processos de gestão dos riscos e mecanismos de controlo interno adequados, nomeadamente procedimentos de comunicação e contabilísticos sólidos que lhes permitam identificar, avaliar, fiscalizar e controlar, de modo adequado, as operações com a companhia mista-mãe e respetivas filiais. As autoridades competentes exigem que as instituições lhes comuniquem quaisquer operações significativas com essas entidades, além das informações previstas no artigo 394.º do Regulamento (UE) n.º 575/2013. Estes procedimentos e operações significativas são objeto de análise por parte das autoridades competentes.

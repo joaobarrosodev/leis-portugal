@@ -1,0 +1,5 @@
+###### Artigo 122.º — Pedidos de informações e inspeções
+
+1. Até à coordenação posterior dos métodos de consolidação, os Estados-Membros asseguram que, sempre que a empresa-mãe de uma ou mais instituições seja uma companhia mista, as autoridades competentes responsáveis pela autorização e supervisão dessas instituições exijam da companhia mista e das suas filiais, quer dirigindo-se diretamente a elas, quer através das instituições filiais, a comunicação de todas as informações úteis para o exercício da supervisão dessas filiais.
+
+2. Os Estados-Membros providenciam para que as suas autoridades competentes possam proceder ou mandar proceder por inspetores externos à verificação in loco das informações recebidas das companhias mistas e das suas filiais. Se a companhia mista ou uma das suas filiais for uma empresa seguradora, pode-se também recorrer ao procedimento previsto no artigo 125.º. Se a companhia mista ou uma das suas filiais estiver situada num Estado-Membro diferente daquele em que está situada a instituição filial, a verificação das informações in loco é feita nos termos do artigo 118.º.

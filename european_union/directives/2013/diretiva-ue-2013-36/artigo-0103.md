@@ -1,0 +1,7 @@
+###### Artigo 103.º — Aplicação de medidas de supervisão a instituições com perfis de risco semelhantes
+
+1. Caso as autoridades competentes determinem, nos termos do artigo 97.º, que instituições com perfis de risco semelhantes, tais como modelos de negócio semelhantes ou localização geográfica semelhante das posições em risco, estão ou podem vir a estar expostas a riscos semelhantes ou colocam riscos semelhantes ao sistema financeiro, podem aplicar o processo de revisão e avaliação a que se refere o artigo 97.º a essas instituições de modo semelhante ou idêntico. Para o efeito, os Estados-Membros asseguram que as autoridades competentes tenham os poderes legais necessários para impor a essas instituições requisitos ao abrigo da presente diretiva e do Regulamento (UE) n.º 575/2013 de modo semelhante ou idêntico, incluindo, em especial, no exercício de poderes de supervisão ao abrigo dos artigos 104.º, 105.º e 106.º.
+
+Os tipos de instituições a que se refere o primeiro parágrafo podem ser determinados, em especial, de acordo com os critérios a que se refere o artigo 98.º, n.º 1, alínea j).
+
+2. As autoridades competentes notificam a EBA sempre que apliquem o n.º 1. A EBA monitoriza as práticas de supervisão e emite orientações para especificar a forma como devem ser avaliados riscos semelhantes e a forma como pode ser assegurada a aplicação coerente do n.º 1 em toda a União. Essas orientações são adotadas nos termos do artigo 16.º do Regulamento (UE) n.º 1093/2010.

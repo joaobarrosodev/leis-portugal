@@ -1,0 +1,3 @@
+###### Artigo 60.º — Divulgação de informações obtidas através de verificações e inspeções in loco
+
+Os Estados-Membros asseguram que as informações recebidas ao abrigo do artigo 52.º, n.º 3, do artigo 53.º, n.º 2, e do artigo 56.º, bem como as informações obtidas por meio das verificações *in loco* ou inspeções a que se refere o artigo 52.º, n.^os^ 1 e 2, não sejam divulgadas ao abrigo do artigo 59.º, salvo acordo expresso das autoridades competentes que tenham divulgado as informações ou das autoridades competentes do Estado-Membro onde a verificação *in loco* ou inspeção tenha sido efetuada.

@@ -1,0 +1,3 @@
+###### Artigo 81.º — Risco de concentração
+
+As autoridades competentes asseguram que o risco de concentração decorrente das posições em risco sobre cada contraparte individualmente considerada, incluindo contrapartes centrais, grupos de contrapartes ligadas entre si e contrapartes que operam no mesmo setor económico ou na mesma região geográfica, ou decorrente da mesma atividade ou mercadoria, ou da aplicação de técnicas de redução do risco de crédito, nomeadamente do risco associado a grandes riscos indiretos, por exemplo em relação a um único emitente de garantias, seja tratado e controlado designadamente por meio de políticas e procedimentos definidos por escrito.

@@ -1,0 +1,5 @@
+###### Artigo 61.º — Divulgação de informações relativas aos serviços de compensação e liquidação
+
+1. O disposto no presente capítulo não obsta a que as autoridades competentes de um Estado-Membro comuniquem as informações a que se referem os artigos 53.º, 54.º e 55.º a uma câmara de compensação ou organismo similar reconhecido pelo direito nacional para prestar serviços de compensação ou liquidação num dos respetivos mercados nacionais, caso considerem que tal comunicação é necessária para assegurar o funcionamento correto desses organismos em caso de incumprimento, mesmo potencial, por parte dos intervenientes nesse mercado. As informações recebidas ficam sujeitas a regras de sigilo profissional no mínimo equivalentes às previstas no artigo 53.º, n.º 1.
+
+2. Os Estados-Membros asseguram, no entanto, que as informações recebidas ao abrigo do artigo 53.º, n.º 2, não sejam divulgadas no caso previsto no n.º 1 sem o consentimento expresso das autoridades competentes que as tenham divulgado.

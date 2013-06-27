@@ -1,0 +1,13 @@
+###### Artigo 32.º — Disposições transitórias
+
+1. Não obstante o disposto no artigo 28.º, n.º 2, no artigo 29.º, n.^os^ 1 e 3, e no artigo 30.º, os Estados-Membros podem continuar a autorizar as empresas de investimento e empresas abrangidas pelo artigo 30.º existentes em 31 de dezembro de 1995 cujos fundos próprios sejam inferiores aos níveis de capital inicial para elas fixado no artigo 28.º, n.º 2, no artigo 29.º, n.^os^ 1 e 3, e no artigo 30.º.
+
+Os fundos próprios das referidas empresas de investimento e empresas abrangidas pelo artigo 30.º não podem ser inferiores ao nível de referência mais elevado calculado após 23 de março de 1993. Esse nível de referência é o nível médio diário dos fundos próprios calculado no decurso do período de seis meses que preceda a data do cálculo. O nível de referência deve ser calculado de seis em seis meses para o período anterior correspondente.
+
+2. Se o controlo de uma empresa de investimento ou de uma empresa abrangida pelo n.º 1 passar a ser exercido por uma pessoa singular ou coletiva que não seja a pessoa que o exercia em 31 de dezembro de 1995, os fundos próprios dessa empresa devem atingir pelo menos o nível para ela fixado no artigo 28.º, n.º 2, no artigo 29.º, n.^os^ 1 ou 3, ou no artigo 30.º, exceto no caso de uma primeira transferência por herança efetuada após 31 de dezembro de 1995, sob reserva de aprovação pelas autoridades competentes e por período não superior a dez anos a contar da data da referida transferência.
+
+3. Em caso de fusão de duas ou mais empresas de investimento ou de empresas abrangidas pelo artigo 30.º, os fundos próprios da empresa resultante dessa fusão não têm de atingir o nível fixado no artigo 28.º, n.º 2, no artigo 29.º, n.^os^ 1 e 3, ou no artigo 30.º. No entanto, durante qualquer período em que não sejam atingidos os níveis fixados no artigo 28.º, n.º 2, no artigo 29.º, n.^os^ 1 ou 3, ou no artigo 30.º, os fundos próprios da empresa resultante da fusão não podem ser inferiores ao total dos fundos próprios das empresas objeto de fusão à data em que esta tenha ocorrido.
+
+4. Os fundos próprios das empresas de investimento e das empresas abrangidas pelo artigo 30.º não podem descer a um nível inferior aos níveis fixados no artigo 28.º, n.º 2, no artigo 29.º, n.^os^ 1 ou 3, e no artigo 30.º, bem como nos n.^os^ 1 e 3 do presente artigo.
+
+5. Os n.^os^ 1, 2 e 3 não se aplicam caso as autoridades competentes considerem que o cumprimento dos requisitos estabelecidos no n.º 4 é necessário para garantir a solvência das referidas empresas de investimento e empresas abrangidas pelo artigo 30.º.
