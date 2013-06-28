@@ -10,6 +10,18 @@
 
 [Artigo 4.º — Entrada em vigor](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
+## Anexo — Estatutos da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P.
+
+[Artigo 1.º — Estrutura](anexo/artigo-0001.md)
+
+[Artigo 2.º — Cargos dirigentes intermédios](anexo/artigo-0002.md)
+
+[Artigo 3.º — Departamento de Saúde Pública](anexo/artigo-0003.md)
+
+[Artigo 4.º — Departamento de Planeamento e Contratualização](anexo/artigo-0004.md)
+
 [Artigo 5.º — Departamento de Gestão e Administração Geral](anexo/artigo-0005.md)
 
 [Artigo 6.º — Departamento de Recursos Humanos](anexo/artigo-0006.md)
@@ -17,3 +29,5 @@
 [Artigo 7.º — Departamento de Instalações e Equipamentos](anexo/artigo-0007.md)
 
 [Artigo 8.º — Gabinete Jurídico e do Cidadão](anexo/artigo-0008.md)
+
+[Artigo 9.º — Divisão de Intervenção nos Comportamentos Aditivos e nas Dependências](anexo/artigo-0009.md)
