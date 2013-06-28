@@ -2,4 +2,6 @@
 
 1 - Os departamentos são dirigidos por diretores, cargo de direção intermédia de 1.º grau.
 
-2 - O Gabinete Jurídico e do Cidadão e as unidades flexíveis são dirigidos por coordenadores, cargo de direção intermédia de 2.º grau.
+2 - O Gabinete Jurídico e do Cidadão, a Divisão de Intervenção nos Comportamentos Aditivos e nas Dependências e as unidades orgânicas flexíveis são dirigidos por coordenadores, cargo de direção intermédia de 2º grau.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 214/2013 - Diário da República n.º 122/2013, Série I de 2013-06-27](https://diariodarepublica.pt/dr/detalhe/portaria/214-2013-497381), em vigor a partir de 2013-06-28

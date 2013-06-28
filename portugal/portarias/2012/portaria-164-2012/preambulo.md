@@ -1,5 +1,3 @@
-Portaria n.º 164/2012
-
 de 22 de maio
 
 O Decreto-Lei n.º 22/2012, de 30 de janeiro, definiu a missão e as atribuições das Administrações Regionais de Saúde, I. P. Importa agora, no desenvolvimento daquele diploma, determinar a organização interna da Administração Regional de Saúde do Centro, I. P., abreviadamente designada por ARSC, I. P., mediante a aprovação dos respetivos estatutos.
