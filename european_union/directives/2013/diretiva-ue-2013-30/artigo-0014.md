@@ -1,0 +1,7 @@
+###### Artigo 14.º — Planos internos de resposta a emergências
+
+1. Os Estados-Membros devem assegurar que os operadores ou os proprietários, se for caso disso, elaborem planos internos de resposta a emergências, a submeter nos termos do artigo 11.º, n.º 1, alínea g). Os planos devem ser elaborados nos termos do artigo 28.º, tendo em conta a avaliação dos riscos de acidente grave efetuada durante a elaboração do mais recente relatório sobre riscos graves. Os planos devem incluir uma análise da eficácia da resposta a derrames de petróleo.
+
+2. Caso a perfuração de uma sondagem seja feita a partir de uma instalação móvel de não-produção, o plano interno de resposta a emergências deve ter em conta a avaliação de risco efetuada durante a elaboração da notificação da operação de sondagem prevista no artigo 11.º, n.º 1, alínea h). Caso o plano interno de resposta a emergências deva ser atualizado devido à natureza particular ou à localização da sondagem, os Estados-Membros devem assegurar que o operador da sondagem submete o plano interno de resposta a emergências atualizado ou uma descrição adequada do mesmo à autoridade competente como complemento à pertinente notificação da operação de sondagem.
+
+3. No caso de se utilizar uma instalação de não-produção para efetuar operações combinadas, o plano interno de resposta a emergências deve ser alterado para incluir as operações combinadas e ser submetido à autoridade competente como complemento à pertinente notificação das operações combinadas.

@@ -1,0 +1,7 @@
+###### Artigo 39.º — Relatórios ao Parlamento Europeu e ao Conselho
+
+1. A Comissão apresenta, até 31 de dezembro de 2014, ao Parlamento Europeu e ao Conselho um relatório sobre a disponibilidade de instrumentos de garantia financeira e sobre o tratamento dos pedidos de indemnização, acompanhado, se for caso disso, de propostas legislativas.
+
+2. A Comissão apresenta, até 19 de julho de 2015, ao Parlamento Europeu e ao Conselho um relatório sobre a sua avaliação da eficácia dos regimes de responsabilidade na União no que diz respeito aos danos causados pelas operações *offshore* de petróleo e gás. Esse relatório deve incluir uma avaliação sobre se será adequado alargar o âmbito das disposições em matéria de responsabilidade. O relatório deve ser acompanhado, se for caso disso, de propostas legislativas.
+
+3. A Comissão analisa a conveniência de incluir certas condutas suscetíveis de levar a um acidente grave no âmbito da Diretiva 2008/99/CE do Parlamento Europeu e do Conselho, de 19 de novembro de 2008, relativa à proteção do ambiente através do direito penal [([^23])](http://publications.europa.eu/resource/cellar/31df3ef0-dff2-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntr23-L_2013178PT.01006601-E0023). A Comissão apresenta, até 31 de dezembro de 2014, ao Parlamento Europeu e ao Conselho um relatório sobre as suas conclusões, acompanhado, se for caso disso, de propostas legislativas, sob reserva de serem facultadas aos Estados-Membros as informações adequadas.
