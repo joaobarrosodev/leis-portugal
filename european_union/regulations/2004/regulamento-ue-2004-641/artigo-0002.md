@@ -1,0 +1,13 @@
+###### Artigo 2.º
+
+1. Sem prejuízo dos n.^os^ 3 e 5 do artigo 5.º e dos n.^os^ 3 e 5 do artigo 17.º do Regulamento (CE) n.º 1829/2003, e tendo em conta as orientações da Autoridade Europeia para o Segurança dos Alimentos (a Autoridade) previstas no n.º 8 do artigo 5.º e no n.º 8 do artigo 17.º do mesmo diploma, os pedidos de autorização apresentados nos termos dos artigos 5.º e 17.º do Regulamento (CE) n.º 1829/2003 (os pedidos) devem observar os requisitos dos n.^os^ 1 a 4 do presente artigo e dos artigos 3.º e 4.º do presente regulamento.
+
+2. Dando a informação exigida na alínea b) do n.º 3 do artigo 5.º e na alínea b) do n.º 3 do artigo 17.º do Regulamento (CE) n.º 1829/2003, o pedido deve identificar claramente os produtos que dele são objecto em conformidade com o n.º 1 do artigo 3.º e o n.º 1 do artigo 15.º do referido regulamento. Sempre que o pedido se restrinja à utilização ou como género alimentício ou como alimento para animais, deve ser apresentada uma justificação susceptível de verificação quanto aos motivos pelos quais a autorização não deve abranger ambas as utilizações, nos termos do artigo 27.º do Regulamento (CE) n.º 1829/2003.
+
+3. O pedido deve indicar claramente as partes do pedido consideradas confidenciais, juntamente com uma justificação susceptível de verificação, em conformidade com o artigo 30.º do Regulamento (CE) n.º 1829/2003. As partes confidenciais devem ser apresentadas em documentos separados.
+
+4. Dando a informação exigida na alínea c) do n.º 3 do artigo 5.º e na alínea c) do n.º 3 do artigo 17.º do Regulamento (CE) n.º 1829/2003, o pedido deve precisar se a informação constante do pedido pode ser notificada como tal ao Centro de Intercâmbio de Informações para a Segurança Biológica do Protocolo de Cartagena sobre a Segurança Biológica, anexo à Convenção sobre a Diversidade Biológica (Protocolo de Cartagena), aprovado pela Decisão 2002/628/CE do Conselho ([^4^](http://publications.europa.eu/resource/cellar/fda22018-d216-4fcc-9f20-86636149766e.0018.03/DOC_1#E0004)).
+
+Se o pedido não puder ser notificado como tal, deve incluir em documento separado e claramente identificado a informação exigida pelo anexo II do Protocolo de Cartagena e que a Comissão possa notificar ao Centro de Intercâmbio de Informações para a Segurança Biológica, nos termos do artigo 44.º do Regulamento (CE) n.º 1829/2003.
+
+5. O n.º 4 não é aplicável a pedidos relacionados unicamente com géneros alimentícios e alimentos para animais, produzidos a partir de organismos geneticamente modificados (OGM) ou que contenham ingredientes produzidos a partir de OGM.
