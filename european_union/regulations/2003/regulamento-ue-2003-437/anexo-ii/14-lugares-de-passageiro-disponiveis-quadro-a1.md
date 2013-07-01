@@ -8,4 +8,8 @@ Número total de lugares de passageiro disponíveis para venda entre cada par de
 
 *Exclui os lugares não efectivamente disponíveis para transporte de passageiros devido aos limites de peso máximo bruto.*
 
-*Caso não se disponha de informação nesta base, deve fornecer-se uma das estimativas seguintes (por ordem de preferência da mais à menos adequada): 1. a configuração específica da aeronave expressa em número de lugares de passageiro disponíveis na aeronave (identificada pelo número de matrícula da aeronave), 2. a configuração média da aeronave expressa em número médio de lugares de passageiro disponíveis para o tipo de aeronave para a transportadora, 3. a configuração média da aeronave expressa em número médio de lugares de passageiro disponíveis para o tipo de aeronave.*
+1. a configuração específica da aeronave expressa em número de lugares de passageiro disponíveis na aeronave (identificada pelo número de matrícula da aeronave),
+
+2. a configuração média da aeronave expressa em número médio de lugares de passageiro disponíveis para o tipo de aeronave para a transportadora,
+
+3. a configuração média da aeronave expressa em número médio de lugares de passageiro disponíveis para o tipo de aeronave.

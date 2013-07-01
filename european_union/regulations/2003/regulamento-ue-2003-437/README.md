@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2005-04-29 | REGULAMENTO (CE) N. o 546/2005 |
 | 2007-01-01 | VERORDNUNG (EG) NR. 1791/2006 |
 | 2009-04-20 | REGULAMENTO (CE) N. o 219/2009 |
+| 2013-07-01 | REGULAMENTO (UE) N. o 517/2013 |

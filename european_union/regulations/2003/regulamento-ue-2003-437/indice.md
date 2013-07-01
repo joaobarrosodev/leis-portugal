@@ -100,20 +100,20 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/9e1274a4-3993-470b-92cd-6123b697c0d9.0017.03/DOC_1#src.E0001)) JO C 325 de 6.12.1995, p. 11.
+> ([^1^](http://publications.europa.eu/resource/cellar/e9841374-9785-41d4-8de5-2fede2a88492.0015.02/DOC_1#src.E0001)) JO C 325 de 6.12.1995, p. 11.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/9e1274a4-3993-470b-92cd-6123b697c0d9.0017.03/DOC_1#src.E0002)) JO C 39 de 12.2.1996, p. 25.
+> ([^2^](http://publications.europa.eu/resource/cellar/e9841374-9785-41d4-8de5-2fede2a88492.0015.02/DOC_1#src.E0002)) JO C 39 de 12.2.1996, p. 25.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/9e1274a4-3993-470b-92cd-6123b697c0d9.0017.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 29 de Fevereiro de 1996 (JO C 78 de 18.3.1996, p. 28), confirmado em 16 de Setembro de 1999 (JO C 54 de 25.2.2000, p. 79), posição comum do Conselho de 30 de Setembro de 2002 (JO C 275 E de 12.11.2002, p. 33) e decisão do Parlamento Europeu de 18 de Dezembro de 2002 (ainda não publicada no Jornal Oficial).
+> ([^3^](http://publications.europa.eu/resource/cellar/e9841374-9785-41d4-8de5-2fede2a88492.0015.02/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 29 de Fevereiro de 1996 (JO C 78 de 18.3.1996, p. 28), confirmado em 16 de Setembro de 1999 (JO C 54 de 25.2.2000, p. 79), posição comum do Conselho de 30 de Setembro de 2002 (JO C 275 E de 12.11.2002, p. 33) e decisão do Parlamento Europeu de 18 de Dezembro de 2002 (ainda não publicada no Jornal Oficial).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/9e1274a4-3993-470b-92cd-6123b697c0d9.0017.03/DOC_1#src.E0004)) JO L 42 de 16.2.1999, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/e9841374-9785-41d4-8de5-2fede2a88492.0015.02/DOC_1#src.E0004)) JO L 42 de 16.2.1999, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/9e1274a4-3993-470b-92cd-6123b697c0d9.0017.03/DOC_1#src.E0005)) JO L 52 de 22.2.1997, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/e9841374-9785-41d4-8de5-2fede2a88492.0015.02/DOC_1#src.E0005)) JO L 52 de 22.2.1997, p. 1.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/9e1274a4-3993-470b-92cd-6123b697c0d9.0017.03/DOC_1#src.E0006)) JO L 184 de 17.7.1999, p. 23.
+> ([^6^](http://publications.europa.eu/resource/cellar/e9841374-9785-41d4-8de5-2fede2a88492.0015.02/DOC_1#src.E0006)) JO L 184 de 17.7.1999, p. 23.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/9e1274a4-3993-470b-92cd-6123b697c0d9.0017.03/DOC_1#src.E0007)) JO L 181 de 28.6.1989, p. 47.
+> ([^7^](http://publications.europa.eu/resource/cellar/e9841374-9785-41d4-8de5-2fede2a88492.0015.02/DOC_1#src.E0007)) JO L 181 de 28.6.1989, p. 47.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/9e1274a4-3993-470b-92cd-6123b697c0d9.0017.03/DOC_1#src.E0008)) Em 2003, aceitam-se «pelo menos, dados trimestrais».
+> ([^8^](http://publications.europa.eu/resource/cellar/e9841374-9785-41d4-8de5-2fede2a88492.0015.02/DOC_1#src.E0008)) Em 2003, aceitam-se «pelo menos, dados trimestrais».
 
-> ([^9^](http://publications.europa.eu/resource/cellar/9e1274a4-3993-470b-92cd-6123b697c0d9.0017.03/DOC_1#src.E0009)) Em 2003, aceitam-se «dados trimestrais».
+> ([^9^](http://publications.europa.eu/resource/cellar/e9841374-9785-41d4-8de5-2fede2a88492.0015.02/DOC_1#src.E0009)) Em 2003, aceitam-se «dados trimestrais».
