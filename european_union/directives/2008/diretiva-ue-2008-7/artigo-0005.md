@@ -8,7 +8,7 @@ b) Empréstimos ou prestações de serviços, efectuadas no âmbito das entradas
 
 c) Registo ou qualquer outra formalidade prévia ao exercício de uma actividade a que uma sociedade de capitais esteja sujeita em consequência da sua forma jurídica;
 
-d) Alterações do acto constitutivo ou dos estatutos de uma sociedade de capitais, designadamente as seguintes: i) a transformação de uma sociedade de capitais numa sociedade de capitais de tipo diferente, ii) a transferência de um Estado-Membro para outro Estado-Membro da sede de direcção efectiva ou da sede estatutária de uma sociedade de capitais, iii) a alteração do objecto social de uma sociedade de capitais, iv) a extensão do período de duração de uma sociedade de capitais;
+d) Alterações do acto constitutivo ou dos estatutos de uma sociedade de capitais, designadamente as seguintes:
 
 i) a transformação de uma sociedade de capitais numa sociedade de capitais de tipo diferente,
 

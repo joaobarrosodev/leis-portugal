@@ -56,12 +56,26 @@
 
 [Artigo 19.º — Destinatários](artigo-0019.md)
 
+## ANEXO I
+
+[LISTA DAS SOCIEDADES REFERIDAS NA ALÍNEA A) DO N.º 1 DO ARTIGO 2.º](anexo-i/lista-das-sociedades-referidas-na-alinea-a-do-n-o-1-do-artig.md)
+
+## ANEXO II
+
+[PARTE A](anexo-ii/parte-a.md)
+
+[PARTE B](anexo-ii/parte-b.md)
+
+[ANEXO III](anexo-iii/anexo.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/99aeb253-b195-4075-ac4a-32eb4847c913.0018.02/DOC_1#ntc1-L_2008046PT.01001101-E0001) Parecer emitido em 12 de Dezembro de 2007 (ainda não publicado no Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/bb7eb38e-5420-4dce-a922-aa8a926b83de.0018.03/DOC_1#src.E0001)) Parecer emitido em 12 de Dezembro de 2007 (ainda não publicado no Jornal Oficial).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/99aeb253-b195-4075-ac4a-32eb4847c913.0018.02/DOC_1#ntc2-L_2008046PT.01001101-E0002) [JO C 126 de 7.6.2007, p. 6](http://publications.europa.eu/resource/oj/JOC_2007_126_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/bb7eb38e-5420-4dce-a922-aa8a926b83de.0018.03/DOC_1#src.E0002)) JO C 126 de 7.6.2007, p. 6.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/99aeb253-b195-4075-ac4a-32eb4847c913.0018.02/DOC_1#ntc3-L_2008046PT.01001101-E0003) [JO L 249 de 3.10.1969, p. 25](http://publications.europa.eu/resource/oj/JOL_1969_249_R_TOC). Directiva com a última redacção que lhe foi dada pela Directiva 2006/98/CE ([JO L 363 de 20.12.2006, p. 129](http://publications.europa.eu/resource/oj/JOL_2006_363_R_TOC)).
+> ([^3^](http://publications.europa.eu/resource/cellar/bb7eb38e-5420-4dce-a922-aa8a926b83de.0018.03/DOC_1#src.E0003)) JO L 249 de 3.10.1969, p. 25. Directiva com a última redacção que lhe foi dada pela Directiva 2006/98/CE (JO L 363 de 20.12.2006, p. 129).
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/99aeb253-b195-4075-ac4a-32eb4847c913.0018.02/DOC_1#ntc4-L_2008046PT.01001101-E0004) Cf. parte A do anexo II.
+> ([^4^](http://publications.europa.eu/resource/cellar/bb7eb38e-5420-4dce-a922-aa8a926b83de.0018.03/DOC_1#src.E0004)) Cf. parte A do anexo II.
+
+> ([^5^](http://publications.europa.eu/resource/cellar/bb7eb38e-5420-4dce-a922-aa8a926b83de.0018.03/DOC_1#src.E0005)) JO L 294 de 10.11.2001, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1791/2006 (JO L 363 de 20.12.2006, p. 1).

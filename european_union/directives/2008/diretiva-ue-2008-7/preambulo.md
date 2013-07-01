@@ -8,13 +8,11 @@ Tendo em conta o Tratado que institui a Comunidade Europeia, nomeadamente os art
 
 Tendo em conta a proposta da Comissão,
 
-Tendo em conta o parecer do Parlamento Europeu [([^1])](http://publications.europa.eu/resource/cellar/99aeb253-b195-4075-ac4a-32eb4847c913.0018.02/DOC_1#ntr1-L_2008046PT.01001101-E0001),
+Tendo em conta o parecer do Parlamento Europeu ([^1^](http://publications.europa.eu/resource/cellar/bb7eb38e-5420-4dce-a922-aa8a926b83de.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social Europeu [([^2])](http://publications.europa.eu/resource/cellar/99aeb253-b195-4075-ac4a-32eb4847c913.0018.02/DOC_1#ntr2-L_2008046PT.01001101-E0002),
+Tendo em conta o parecer do Comité Económico e Social Europeu ([^2^](http://publications.europa.eu/resource/cellar/bb7eb38e-5420-4dce-a922-aa8a926b83de.0018.03/DOC_1#E0002)),
 
-Considerando o seguinte:
-
-(1) A Directiva 69/335/CEE do Conselho, de 17 de Julho de 1969, relativa aos impostos indirectos que incidem sobre as reuniões de capitais [([^3])](http://publications.europa.eu/resource/cellar/99aeb253-b195-4075-ac4a-32eb4847c913.0018.02/DOC_1#ntr3-L_2008046PT.01001101-E0003), foi substancialmente alterada diversas vezes [([^4])](http://publications.europa.eu/resource/cellar/99aeb253-b195-4075-ac4a-32eb4847c913.0018.02/DOC_1#ntr4-L_2008046PT.01001101-E0004). Dado que devem ser introduzidas novas alterações, é conveniente, por razões de clareza, proceder à reformulação da directiva.
+(1) A Directiva 69/335/CEE do Conselho, de 17 de Julho de 1969, relativa aos impostos indirectos que incidem sobre as reuniões de capitais ([^3^](http://publications.europa.eu/resource/cellar/bb7eb38e-5420-4dce-a922-aa8a926b83de.0018.03/DOC_1#E0003)), foi substancialmente alterada diversas vezes ([^4^](http://publications.europa.eu/resource/cellar/bb7eb38e-5420-4dce-a922-aa8a926b83de.0018.03/DOC_1#E0004)). Dado que devem ser introduzidas novas alterações, é conveniente, por razões de clareza, proceder à reformulação da directiva.
 
 (2) Os impostos indirectos que incidem sobre as reuniões de capitais, designadamente o imposto sobre as entradas de capital (imposto que incide sobre as entradas de capital nas sociedades), o imposto de selo sobre os títulos, e o imposto sobre as operações de reestruturação, independentemente de essas operações envolverem ou não um aumento de capital, dão origem a discriminações, duplas tributações e disparidades que dificultam a livre circulação de capitais. O mesmo se aplica a outros impostos indirectos com características idênticas às do imposto sobre as entradas de capital e do imposto de selo sobre os títulos.
 
