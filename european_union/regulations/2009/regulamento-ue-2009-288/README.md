@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2011-01-26 | REGULAMENTO (UE) N. o 34/2011 |
 | 2011-08-01 | REGULAMENTO DE EXECUÇÃO (UE) N. o 1208/2011 |
 | 2013-01-25 | REGULAMENTO DE EXECUÇÃO (UE) N. o 30/2013 |
+| 2013-07-01 | leis-portugal (ato por identificar) |

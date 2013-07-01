@@ -14,7 +14,7 @@ d) Sempre que seja indicada a capacidade de utilizar fundos adicionais, como pre
 
 e) Orçamento total solicitado.
 
-O pedido de ajuda deve ser apresentado em conformidade com o Regulamento (CE) n.º 792/2009 da Comissão ([^3^](http://publications.europa.eu/resource/cellar/168247ea-e652-4346-aa5b-4639e887198d.0018.03/DOC_1#E0003)).
+O pedido de ajuda deve ser apresentado em conformidade com o Regulamento (CE) n.º 792/2009 da Comissão ([^3^](http://publications.europa.eu/resource/cellar/ab0fd3db-72f2-422d-8b67-425deb0557ec.0018.03/DOC_1#E0003)).
 
 2. Os Estados-Membros que, antes da entrada em vigor do presente regulamento, já tinham um regime de distribuição de fruta nas escolas ou outros regimes de distribuição nas escolas que incluam a distribuição de fruta são elegíveis para a ajuda comunitária nas condições estabelecidas no n.º 6 do artigo 103.º-GA do Regulamento (CE) n.º 1234/2007. Esses Estados-Membros comunicam as suas estratégias à Comissão dentro do prazo estabelecido no n.º 1.
 
@@ -26,7 +26,7 @@ A redistribuição de ajuda da União referida no primeiro parágrafo é efetuad
 
 A Comissão decide a dotação definitiva de ajuda comunitária aos Estados-Membros até 31 de Março do ano em que tenha início o período referido no n.º 1.
 
-5. A redistribuição será limitada pelo nível de execução da dotação para o ano letivo que terminou antes da apresentação do pedido de ajuda, determinado em 15 de outubro do ano letivo seguinte. Esse nível é determinado com base nas declarações de despesas enviadas à Comissão em conformidade com o artigo 4.º do Regulamento (CE) n.º 883/2006 da Comissão ([^4^](http://publications.europa.eu/resource/cellar/168247ea-e652-4346-aa5b-4639e887198d.0018.03/DOC_1#E0004)). Os limites são os seguintes:
+5. A redistribuição será limitada pelo nível de execução da dotação para o ano letivo que terminou antes da apresentação do pedido de ajuda, determinado em 15 de outubro do ano letivo seguinte. Esse nível é determinado com base nas declarações de despesas enviadas à Comissão em conformidade com o artigo 4.º do Regulamento (CE) n.º 883/2006 da Comissão ([^4^](http://publications.europa.eu/resource/cellar/ab0fd3db-72f2-422d-8b67-425deb0557ec.0018.03/DOC_1#E0004)). Os limites são os seguintes:
 
 a) Quando a execução da dotação for inferior ou igual a 50 % da dotação final, não será concedida qualquer dotação adicional;
 
