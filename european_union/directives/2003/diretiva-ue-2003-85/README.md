@@ -24,3 +24,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2011-01-08 | Decisão da Comissão de 7 de Janeiro de 2011 |
 | 2011-06-28 | DECISÃO DE EXECUÇÃO DA COMISSÃO de 27 de Junho de 2011 |
 | 2012-12-11 | DECISÃO DE EXECUÇÃO DA COMISSÃO de 7 de dezembro de 2012 |
+| 2013-07-01 | DIRETIVA 2013/20/UE DO CONSELHO de 13 de maio de 2013 |

@@ -15,6 +15,8 @@
 | ES | Espanha | — Laboratorio Central de Sanidad Animal, Algete, Madrid; — Centro de Investigación en Sanidad Animal (CISA), Valdeolmos, Madrid; | Espanha |
 | [▼M7](http://publications.europa.eu/resource/celex/32011D0007) |  |  |  |
 | FR | França | Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES), Laboratoire de santé animale de Maisons-Alfort | França |
+| [▼M10](http://publications.europa.eu/resource/celex/32013L0020) |  |  |  |
+| HR | Croácia | Hrvatski veterinarski institut, Zagreb | Croácia |
 | [▼M4](http://publications.europa.eu/resource/celex/32008D0339) |  |  |  |
 | HU | Hungria | Országos Állategészségügyi Intézet (OÁI), Budapest | Hungria |
 | IT | Itália | Istituto zooprofilattico sperimentale della Lombardia e dell'Emilia-Romagna, Brescia | Itália Chipre |
