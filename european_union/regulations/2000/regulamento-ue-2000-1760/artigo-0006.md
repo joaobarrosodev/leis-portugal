@@ -6,6 +6,8 @@ A autoridade competente na República Checa, na Estónia, em Chipre, na Letónia
 
 A autoridade competente na Bulgária e na Roménia deve, a partir da data da adesão, emitir um passaporte para cada animal que tenha de ser identificado nos termos do disposto no artigo 4.º, no prazo de 14 dias a contar da notificação do seu nascimento, ou, no que respeita aos animais importados de países terceiros, no prazo de 14 dias a contar da notificação da sua reidentificação pelo Estado-Membro em causa, nos termos do n.º 3 do artigo 4.º.
 
+A autoridade competente na Croácia deve, a partir da data da adesão, emitir um passaporte para cada animal que tenha de ser identificado nos termos do disposto no artigo 4.º, no prazo de 14 dias a contar da notificação do seu nascimento, ou, se se tratar de animais importados de países terceiros, no prazo de 14 dias a contar da notificação da sua reidentificação pelo Estado-Membro em causa, nos termos do artigo 4.º, n.º 3.
+
 Contudo, a pedido de um Estado-Membro e nos termos do n.º 2 do artigo 23.º, a Comissão pode determinar as circunstâncias em que o prazo máximo pode ser prorrogado.
 
 2. O animal deve ser acompanhado do respectivo passaporte em todas as suas deslocações.
