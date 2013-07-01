@@ -2,7 +2,7 @@
 
 Para efeitos do presente regulamento, entende-se por:
 
-1. «Estado-Membro não dotado de armas nucleares» designa a Bélgica, a República Checa, a Dinamarca, Alemanha, Estónia, Grécia, Espanha, Irlanda, Itália, Chipre, Letónia, Lituânia, Luxemburgo, Hungria, Malta, os Países Baixos, a Áustria, Polónia, Portugal, Eslovénia, Eslováquia, Finlândia e Suécia.
+1. «Estado-Membro não dotado de armas nucleares» designa a Bélgica, a República Checa, a Dinamarca, Alemanha, Estónia, Grécia, Espanha, Irlanda, [**►M1**](http://publications.europa.eu/resource/celex/32013R0519) Croatia**◄**, Itália, Chipre, Letónia, Lituânia, Luxemburgo, Hungria, Malta, os Países Baixos, a Áustria, Polónia, Portugal, Eslovénia, Eslováquia, Finlândia e Suécia.
 
 2. «Estado-Membro dotado de armas nucleares» designa a França e o Reino Unido.
 
@@ -26,19 +26,19 @@ Para efeitos do presente regulamento, entende-se por:
 
 12. «Dados relativos ao lote» designa o peso total de cada categoria dos materiais nucleares e, no caso do urânio e do plutónio, a composição isotópica, se for caso disso. Para os relatórios somam-se os pesos dos diferentes artigos do lote antes de arredondar à unidade mais próxima.
 
-13. «Quilograma efectivo» designa uma unidade especial utilizada na aplicação de salvaguardas aos materiais nucleares. É obtida considerando: a) No caso do plutónio, o seu peso em quilogramas; b) No caso do urânio com um enriquecimento igual ou superior a 0,01 (1 %), o produto do seu peso em quilogramas pelo quadrado do enriquecimento; c) No caso do urânio com um enriquecimento inferior a 0,01 (1 %) mas superior a 0,005 (0,5 %), o produto do seu peso em quilogramas por 0,0001; e d) No caso do urânio empobrecido com um enriquecimento igual ou inferior a 0,005 (0,5 %) e no caso do tório, o seu peso em quilogramas multiplicado por 0,00005.
+13. «Quilograma efectivo» designa uma unidade especial utilizada na aplicação de salvaguardas aos materiais nucleares. É obtida considerando:
 
 a) No caso do plutónio, o seu peso em quilogramas;
 
 b) No caso do urânio com um enriquecimento igual ou superior a 0,01 (1 %), o produto do seu peso em quilogramas pelo quadrado do enriquecimento;
 
-c) No caso do urânio com um enriquecimento inferior a 0,01 (1 %) mas superior a 0,005 (0,5 %), o produto do seu peso em quilogramas por 0,0001; e
+c) No caso do urânio com um enriquecimento inferior a 0,01 (1 %) mas superior a 0,005 (0,5 %), o produto do seu peso em quilogramas por 0,0001;
 
 d) No caso do urânio empobrecido com um enriquecimento igual ou inferior a 0,005 (0,5 %) e no caso do tório, o seu peso em quilogramas multiplicado por 0,00005.
 
-14. «Área de balanço dos materiais» designa uma zona na qual, a fim de que possa ser estabelecido o balanço dos materiais: a) A quantidade de materiais nucleares transferida possa ser determinada à entrada e à saída de cada área de balanço dos materiais; e b) O inventário físico dos materiais nucleares em cada área de balanço dos materiais possa ser determinado, quando necessário, de acordo com processos especificados.
+14. «Área de balanço dos materiais» designa uma zona na qual, a fim de que possa ser estabelecido o balanço dos materiais:
 
-a) A quantidade de materiais nucleares transferida possa ser determinada à entrada e à saída de cada área de balanço dos materiais; e
+a) A quantidade de materiais nucleares transferida possa ser determinada à entrada e à saída de cada área de balanço dos materiais;
 
 b) O inventário físico dos materiais nucleares em cada área de balanço dos materiais possa ser determinado, quando necessário, de acordo com processos especificados.
 
@@ -54,7 +54,7 @@ b) O inventário físico dos materiais nucleares em cada área de balanço dos m
 
 20. «Dados de base» designa os dados, registados durante as medições ou as calibragens, ou utilizados para obter relações empíricas, que permitem identificar os materiais nucleares e determinar os dados referentes ao lote, incluindo: o peso dos compostos, os factores de conversão aplicados para determinar o peso do elemento, o peso específico, a concentração do elemento, as relações isotópicas, a relação entre as leituras volumétrica e manométrica, e a relação entre o plutónio produzido e a energia gerada.
 
-21. «Local» designa uma área delimitada pela Comunidade e pelo Estado-Membro, abrangendo uma ou várias instalações, incluindo instalações encerradas, tal como definido nas suas características técnicas fundamentais relevantes. a) As instalações de tratamento de resíduos ou de armazenagem de resíduos não constituem, por si próprias, um local; b) No caso de uma instalação encerrada em que se utilizassem habitualmente matérias-primas ou materiais cindíveis especiais em quantidades inferiores a um quilograma efectivo, esta designação diz apenas respeito às localizações com células quentes ou em que se levassem a efeito actividades relacionadas com a transformação, o enriquecimento, o fabrico de combustível ou o reprocessamento; c) «Local» inclui também todas as unidades implantadas na mesma localização que as instalações e que proporcionam ou utilizam serviços essenciais incluindo as células quentes para o tratamento de materiais irradiados que não contenham materiais nucleares, as unidades de tratamento, armazenagem e eliminação de resíduos, bem como os edifícios associados às actividades especificadas no anexo 1 do Protocolo adicional 1999/188/Euratom e identificados pelo Estado em causa.
+21. «Local» designa uma área delimitada pela Comunidade e pelo Estado-Membro, abrangendo uma ou várias instalações, incluindo instalações encerradas, tal como definido nas suas características técnicas fundamentais relevantes.
 
 a) As instalações de tratamento de resíduos ou de armazenagem de resíduos não constituem, por si próprias, um local;
 

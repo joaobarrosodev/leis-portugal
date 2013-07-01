@@ -10,7 +10,7 @@ Nas notificações, as quantidades podem ser arredondadas à unidade inferior se
 
 a) O peso total dos elementos urânio, tório, plutónio e, além disso, no caso do urânio enriquecido, o peso total dos isótopos cindíveis;
 
-b) Relatórios de balanço dos materiais separados bem como registos separados nos relatórios de alteração de inventário e nas relações de inventário físico para as categorias de materiais nucleares a seguir referidas: i) urânio empobrecido, ii) urânio natural, iii) urânio enriquecido a menos de 20 %, iv) urânio enriquecido a 20 % e superior, v) plutónio, vi) tório.
+b) Relatórios de balanço dos materiais separados bem como registos separados nos relatórios de alteração de inventário e nas relações de inventário físico para as categorias de materiais nucleares a seguir referidas:
 
 i) urânio empobrecido,
 

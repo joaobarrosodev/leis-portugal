@@ -2,7 +2,7 @@
 
 Para cada área de balanço dos materiais, as pessoas e empresas referidas no primeiro parágrafo do n.º 1 do artigo 3.º apresentarão à Comissão:
 
-a) Relatórios de balanço dos materiais, em conformidade com o anexo IV, indicando: i) o inventário físico inicial, ii) as alterações de inventário (primeiro os aumentos, depois as diminuições), iii) o inventário de contabilidade final, iv) o inventário físico final, v) a diferença inexplicada de material;
+a) Relatórios de balanço dos materiais, em conformidade com o anexo IV, indicando:
 
 i) o inventário físico inicial,
 

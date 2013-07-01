@@ -2,7 +2,7 @@
 
 1. O presente regulamento não se aplica:
 
-a) às instalações ou partes de instalações destinadas a satisfazer necessidades de defesa situadas no território dum Estado-Membro dotado de armas nucleares; nem
+a) às instalações ou partes de instalações destinadas a satisfazer necessidades de defesa situadas no território dum Estado-Membro dotado de armas nucleares;
 
 b) aos materiais nucleares destinados por um Estado-Membro dotado de armas nucleares a satisfazer necessidades de defesa.
 

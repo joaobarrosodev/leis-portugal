@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2005-02-28 | Regulamento (Euratom) n.° 302/2005 da Comissão, de 8 de Fevereiro de 2005 |
+| 2013-07-01 | REGULAMENTO (UE) N. o 519/2013 |

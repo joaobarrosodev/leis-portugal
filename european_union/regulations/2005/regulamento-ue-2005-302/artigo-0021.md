@@ -10,7 +10,7 @@ c) Forem recebidos num Estado-Membro dotado de armas nucleares provenientes de u
 
 2. As notificações prévias só são necessárias se:
 
-a) A expedição for superior a um quilograma efectivo; ou
+a) A expedição for superior a um quilograma efectivo;
 
 b) Uma instalação importar ou receber de um determinado Estado uma quantidade total de materiais que possa exceder um quilograma efectivo em qualquer período consecutivo de 12 meses, embora nenhuma expedição isolada exceda um quilograma efectivo.
 
