@@ -1,5 +1,5 @@
 ### CAPÍTULO IV: ROTULAGEM
 
-1. Os operadores das empresas do sector alimentar deverão cumprir, para além dos requisitos da Directiva 2000/13/CE ([^24^](http://publications.europa.eu/resource/cellar/d46888d2-fafc-49bb-80fc-41bd72aa23e2.0018.03/DOC_1#E0024)), o requisito do ponto 2 se, e na medida em que, a legislação nacional do Estado-Membro em cujo território os produtos são colocados no mercado assim o exigir.
+1. Os operadores das empresas do sector alimentar deverão cumprir, para além dos requisitos da Directiva 2000/13/CE ([^24^](http://publications.europa.eu/resource/cellar/3e8fd9e8-4445-43b8-86fa-fa5c92a6cf6c.0018.04/DOC_1#E0024)), o requisito do ponto 2 se, e na medida em que, a legislação nacional do Estado-Membro em cujo território os produtos são colocados no mercado assim o exigir.
 
 2. As embalagens destinadas ao consumidor final que contenham carne de aves de capoeira ou de solípedes ou preparados de carne que contenham carne separada mecanicamente deverão ostentar a indicação de que tais produtos deverão ser cozinhados antes de serem consumidos.

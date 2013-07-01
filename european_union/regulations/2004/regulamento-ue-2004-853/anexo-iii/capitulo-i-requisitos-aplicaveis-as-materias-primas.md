@@ -2,7 +2,7 @@
 
 1. Para a produção de gelatina destinada a ser utilizada nos géneros alimentícios podem ser utilizadas as seguintes matérias-primas:
 
-a) Ossos, que não sejam matérias de risco especificadas tal como definidas no artigo 3.º, n.º 1, alínea g), do Regulamento (CE) n.º 999/2001 do Parlamento Europeu e do Conselho ([^31^](http://publications.europa.eu/resource/cellar/d46888d2-fafc-49bb-80fc-41bd72aa23e2.0018.03/DOC_1#E0037));
+a) Ossos, que não sejam matérias de risco especificadas tal como definidas no artigo 3.º, n.º 1, alínea g), do Regulamento (CE) n.º 999/2001 do Parlamento Europeu e do Conselho ([^31^](http://publications.europa.eu/resource/cellar/3e8fd9e8-4445-43b8-86fa-fa5c92a6cf6c.0018.04/DOC_1#E0037));
 
 b) Peles e couros de ruminantes de criação;
 
