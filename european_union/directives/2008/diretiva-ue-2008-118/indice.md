@@ -196,30 +196,30 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/2a845392-c45e-46a7-9272-3cac0af6e030.0018.03/DOC_1#src.E0001)) Parecer emitido em 18 de Novembro de 2008 (ainda não publicado no Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/882f2c25-a95c-4af3-b80e-293def4b43f2.0018.03/DOC_1#src.E0001)) Parecer emitido em 18 de Novembro de 2008 (ainda não publicado no Jornal Oficial).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/2a845392-c45e-46a7-9272-3cac0af6e030.0018.03/DOC_1#src.E0002)) Parecer emitido em 22 de Outubro de 2008 (ainda não publicado no Jornal Oficial).
+> ([^2^](http://publications.europa.eu/resource/cellar/882f2c25-a95c-4af3-b80e-293def4b43f2.0018.03/DOC_1#src.E0002)) Parecer emitido em 22 de Outubro de 2008 (ainda não publicado no Jornal Oficial).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/2a845392-c45e-46a7-9272-3cac0af6e030.0018.03/DOC_1#src.E0003)) JO L 76 de 23.3.1992, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/882f2c25-a95c-4af3-b80e-293def4b43f2.0018.03/DOC_1#src.E0003)) JO L 76 de 23.3.1992, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/2a845392-c45e-46a7-9272-3cac0af6e030.0018.03/DOC_1#src.E0004)) JO L 316 de 31.10.1992, p. 8.
+> ([^4^](http://publications.europa.eu/resource/cellar/882f2c25-a95c-4af3-b80e-293def4b43f2.0018.03/DOC_1#src.E0004)) JO L 316 de 31.10.1992, p. 8.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/2a845392-c45e-46a7-9272-3cac0af6e030.0018.03/DOC_1#src.E0005)) JO L 316 de 31.10.1992, p. 10.
+> ([^5^](http://publications.europa.eu/resource/cellar/882f2c25-a95c-4af3-b80e-293def4b43f2.0018.03/DOC_1#src.E0005)) JO L 316 de 31.10.1992, p. 10.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/2a845392-c45e-46a7-9272-3cac0af6e030.0018.03/DOC_1#src.E0006)) JO L 316 de 31.10.1992, p. 21.
+> ([^6^](http://publications.europa.eu/resource/cellar/882f2c25-a95c-4af3-b80e-293def4b43f2.0018.03/DOC_1#src.E0006)) JO L 316 de 31.10.1992, p. 21.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/2a845392-c45e-46a7-9272-3cac0af6e030.0018.03/DOC_1#src.E0007)) JO L 316 de 31.10.1992, p. 29.
+> ([^7^](http://publications.europa.eu/resource/cellar/882f2c25-a95c-4af3-b80e-293def4b43f2.0018.03/DOC_1#src.E0007)) JO L 316 de 31.10.1992, p. 29.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/2a845392-c45e-46a7-9272-3cac0af6e030.0018.03/DOC_1#src.E0008)) JO L 291 de 6.12.1995, p. 40.
+> ([^8^](http://publications.europa.eu/resource/cellar/882f2c25-a95c-4af3-b80e-293def4b43f2.0018.03/DOC_1#src.E0008)) JO L 291 de 6.12.1995, p. 40.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/2a845392-c45e-46a7-9272-3cac0af6e030.0018.03/DOC_1#src.E0009)) JO L 283 de 31.10.2003, p. 51.
+> ([^9^](http://publications.europa.eu/resource/cellar/882f2c25-a95c-4af3-b80e-293def4b43f2.0018.03/DOC_1#src.E0009)) JO L 283 de 31.10.2003, p. 51.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/2a845392-c45e-46a7-9272-3cac0af6e030.0018.03/DOC_1#src.E0010)) JO L 302 de 19.10.1992, p. 1.
+> ([^10^](http://publications.europa.eu/resource/cellar/882f2c25-a95c-4af3-b80e-293def4b43f2.0018.03/DOC_1#src.E0010)) JO L 302 de 19.10.1992, p. 1.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/2a845392-c45e-46a7-9272-3cac0af6e030.0018.03/DOC_1#src.E0011)) JO L 162 de 1.7.2003, p. 5.
+> ([^11^](http://publications.europa.eu/resource/cellar/882f2c25-a95c-4af3-b80e-293def4b43f2.0018.03/DOC_1#src.E0011)) JO L 162 de 1.7.2003, p. 5.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/2a845392-c45e-46a7-9272-3cac0af6e030.0018.03/DOC_1#src.E0012)) JO L 184 de 17.7.1999, p. 23.
+> ([^12^](http://publications.europa.eu/resource/cellar/882f2c25-a95c-4af3-b80e-293def4b43f2.0018.03/DOC_1#src.E0012)) JO L 184 de 17.7.1999, p. 23.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/2a845392-c45e-46a7-9272-3cac0af6e030.0018.03/DOC_1#src.E0013)) JO L 253 de 11.10.1993, p. 1.
+> ([^13^](http://publications.europa.eu/resource/cellar/882f2c25-a95c-4af3-b80e-293def4b43f2.0018.03/DOC_1#src.E0013)) JO L 253 de 11.10.1993, p. 1.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/2a845392-c45e-46a7-9272-3cac0af6e030.0018.03/DOC_1#src.E0014)) JO L 128 de 10.5.2001, p. 32.
+> ([^14^](http://publications.europa.eu/resource/cellar/882f2c25-a95c-4af3-b80e-293def4b43f2.0018.03/DOC_1#src.E0014)) JO L 128 de 10.5.2001, p. 32.
