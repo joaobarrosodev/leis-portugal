@@ -22,7 +22,7 @@ c) Não terem quaisquer efeitos inaceitáveis nos vegetais ou nos produtos veget
 
 d) Não provocarem sofrimentos nem dores desnecessários aos animais vertebrados a controlar;
 
-e) Não terem efeitos inaceitáveis no ambiente, tendo particularmente em conta o seguinte, caso estejam disponíveis métodos científicos aceites pela Autoridade para avaliar esses efeitos: i) o seu destino e distribuição no ambiente, particularmente no que respeita à contaminação das águas superficiais, incluindo as águas estuarinas e costeiras, das águas subterrâneas, do ar e do solo, tendo em conta locais distantes do local de utilização devido ao seu transporte a longa distância no ambiente, ii) o seu impacto sobre as espécies não visadas, nomeadamente sobre o comportamento actual dessas espécies, iii) o seu impacto na biodiversidade e no ecossistema.
+e) Não terem efeitos inaceitáveis no ambiente, tendo particularmente em conta o seguinte, caso estejam disponíveis métodos científicos aceites pela Autoridade para avaliar esses efeitos:
 
 i) o seu destino e distribuição no ambiente, particularmente no que respeita à contaminação das águas superficiais, incluindo as águas estuarinas e costeiras, das águas subterrâneas, do ar e do solo, tendo em conta locais distantes do local de utilização devido ao seu transporte a longa distância no ambiente,
 

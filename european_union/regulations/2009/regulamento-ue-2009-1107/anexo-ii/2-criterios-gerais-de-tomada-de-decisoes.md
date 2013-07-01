@@ -1,0 +1,7 @@
+### 2. Critérios gerais de tomada de decisões
+
+2.1. Considerar-se-á cumprido o disposto no artigo 4.º apenas quando, com base no processo apresentado, se espera que, pelo menos num Estado-Membro, seja possível a autorização de, pelo menos, um produto fitofarmacêutico que contenha a substância activa em causa relativamente a, pelo menos, uma das utilizações representativas.
+
+2.2. Apresentação de informações complementaresEm princípio, uma substância activa, um protector de fitotoxicidade ou um agente sinérgico só são aprovados se for apresentado um processo completo. Em casos excepcionais, uma substância activa, um protector de fitotoxicidade ou um agente sinérgico podem ser aprovados, apesar de certas informações ainda não terem sido apresentadas, se: a) Os requisitos em matéria de dados tiverem sido alterados ou actualizados após a apresentação do processo; ou b) As informações forem consideradas de natureza confirmatória, tal como exigido para aumentar a confiança na decisão.
+
+2.3. Restrições à aprovaçãoSe necessário, a aprovação pode ser sujeita a condições e restrições, tal como referido no artigo 6.º. Caso o Estado-Membro relator considere que o processo facultado não contém determinada informação e que, por isso, a substância activa apenas poderá ser aprovada com restrições, contacta o requerente, numa fase inicial, a fim de obter informação complementar que permita, eventualmente, a eliminação dessas restrições.

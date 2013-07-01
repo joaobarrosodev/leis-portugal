@@ -4,7 +4,7 @@
 
 a) As suas substâncias activas, protectores de fitotoxicidade e agentes sinérgicos foram aprovados;
 
-b) No caso de as suas substâncias activas, protectores de fitotoxicidade ou agentes sinérgicos terem sido produzidos a partir de uma origem diferente, ou da mesma origem mas com alteração do processo de fabrico e/ou localização do fabrico: i) As especificações, nos termos do artigo 38.º, não se afastam significativamente das especificações incluídas no regulamento que aprova a substância, o protector de fitotoxicidade ou o agente sinérgico; e ii) As substâncias activas, protectores de fitotoxicidade ou agentes sinérgicos não têm maior nocividade, na acepção dos n.^os^ 2 e 3 do artigo 4.º, devido às suas impurezas, do que se tivessem sido produzidos de acordo com o método de fabrico especificado no processo que suporta a aprovação;
+b) No caso de as suas substâncias activas, protectores de fitotoxicidade ou agentes sinérgicos terem sido produzidos a partir de uma origem diferente, ou da mesma origem mas com alteração do processo de fabrico e/ou localização do fabrico:
 
 i) As especificações, nos termos do artigo 38.º, não se afastam significativamente das especificações incluídas no regulamento que aprova a substância, o protector de fitotoxicidade ou o agente sinérgico; e
 

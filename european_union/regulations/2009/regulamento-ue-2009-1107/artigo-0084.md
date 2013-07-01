@@ -17,19 +17,3 @@ e) O regulamento com os requisitos em matéria de rotulagem de produtos fitofarm
 O presente regulamento é aplicável a partir de 14 de Junho de 2011.
 
 O presente regulamento é obrigatório em todos os seus elementos e directamente aplicável em todos os Estados-Membros.
-
-Feito em Estrasburgo, em 21 de Outubro de 2009.
-
-***Pelo Parlamento Europeu***
-
-***O Presidente***
-
-**J. BUZEK**
-
-***Pelo Conselho***
-
-***A Presidente***
-
-**C. MALMSTRÖM**
-
----

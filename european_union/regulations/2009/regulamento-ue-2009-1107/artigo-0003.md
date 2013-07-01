@@ -8,7 +8,7 @@ Para efeitos do disposto no presente regulamento, entende-se por:
 
 3. «Preparações», as misturas ou soluções compostas por duas ou mais substâncias destinadas a serem utilizadas como produtos fitofarmacêuticos ou como adjuvantes;
 
-4. «Substâncias potencialmente perigosas», quaisquer substâncias com capacidade própria para causar um efeito prejudicial nos seres humanos, nos animais ou no ambiente e que estão presentes ou são produzidas num produto fitofarmacêutico em concentração suficiente para que haja riscos de ocorrência desse efeito. Tais substâncias incluem, entre outras, as que preenchem os critérios para serem classificadas como perigosas nos termos do Regulamento (CE) n.º 1272/2008 do Parlamento Europeu e do Conselho, de 16 de Dezembro de 2008, relativo à classificação, rotulagem e embalagem de substâncias e misturas [([^16])](http://publications.europa.eu/resource/cellar/1ad90f5a-4dfe-4ad2-adda-e290d0e23c8b.0019.03/DOC_1#ntr16-L_2009309PT.01000101-E0016), e que estão presentes no produto fitofarmacêutico numa concentração que leva a que este seja considerado perigoso, na acepção do artigo 3.º da Directiva 1999/45/CE;
+4. «Substâncias potencialmente perigosas», quaisquer substâncias com capacidade própria para causar um efeito prejudicial nos seres humanos, nos animais ou no ambiente e que estão presentes ou são produzidas num produto fitofarmacêutico em concentração suficiente para que haja riscos de ocorrência desse efeito.
 
 5. «Vegetais», os vegetais vivos e as partes vivas de vegetais, incluindo as frutas frescas, os produtos hortícolas e as sementes;
 
@@ -32,13 +32,13 @@ Para efeitos do disposto no presente regulamento, entende-se por:
 
 15. «Microrganismos», qualquer entidade microbiológica, incluindo fungos inferiores e vírus, celular ou não celular, dotada de capacidade de replicação ou de transferência de material genético;
 
-16. «Organismos geneticamente modificados», os organismos cujo material genético foi modificado, na acepção do ponto 2 do artigo 2.º da Directiva 2001/18/CE do Parlamento Europeu e do Conselho, de 12 de Março de 2001, relativa à libertação deliberada no ambiente de organismos geneticamente modificados [([^17])](http://publications.europa.eu/resource/cellar/1ad90f5a-4dfe-4ad2-adda-e290d0e23c8b.0019.03/DOC_1#ntr17-L_2009309PT.01000101-E0017);
+16. «Organismos geneticamente modificados», os organismos cujo material genético foi modificado, na acepção do ponto 2 do artigo 2.º da Directiva 2001/18/CE do Parlamento Europeu e do Conselho, de 12 de Março de 2001, relativa à libertação deliberada no ambiente de organismos geneticamente modificados ([^17^](http://publications.europa.eu/resource/cellar/2ade671e-d464-4639-ab15-3fb1cb33a69c.0018.03/DOC_1#E0017));
 
-17. «Zona», um grupo de Estados-Membros, tal como definido no anexo I; Para efeitos de utilização em estufas, como tratamento pós-colheita, para o tratamento de locais de armazenamento vazios e o tratamento de sementes, a zona abrange todas as zonas definidas no anexo I;
+17. «Zona», um grupo de Estados-Membros, tal como definido no anexo I;
 
 18. «Boas práticas fitossanitárias», práticas mediante as quais os tratamentos que envolvem a aplicação de produtos fitofarmacêuticos a determinados vegetais ou produtos vegetais, em conformidade com as condições das suas utilizações autorizadas, são seleccionados, doseados e distribuídos no tempo para assegurar uma eficácia aceitável com a quantidade mínima necessária, tendo devidamente em conta as condições locais e as possibilidades de controlo biológico e das culturas;
 
-19. «Boas práticas de laboratório», as práticas definidas no ponto 2.1 do anexo I da Directiva 2004/10/CE do Parlamento Europeu e do Conselho, de 11 de Fevereiro de 2004, relativa à aproximação das disposições legislativas, regulamentares e administrativas respeitantes à aplicação dos princípios de boas práticas de laboratório e ao controlo da sua aplicação nos ensaios sobre as substâncias químicas [([^18])](http://publications.europa.eu/resource/cellar/1ad90f5a-4dfe-4ad2-adda-e290d0e23c8b.0019.03/DOC_1#ntr18-L_2009309PT.01000101-E0018);
+19. «Boas práticas de laboratório», as práticas definidas no ponto 2.1 do anexo I da Directiva 2004/10/CE do Parlamento Europeu e do Conselho, de 11 de Fevereiro de 2004, relativa à aproximação das disposições legislativas, regulamentares e administrativas respeitantes à aplicação dos princípios de boas práticas de laboratório e ao controlo da sua aplicação nos ensaios sobre as substâncias químicas ([^18^](http://publications.europa.eu/resource/cellar/2ade671e-d464-4639-ab15-3fb1cb33a69c.0018.03/DOC_1#E0018));
 
 20. «Boas práticas experimentais», as práticas que respeitam as orientações 181 e 152 da Organização Europeia para a Protecção das Plantas (OEPP);
 
@@ -52,13 +52,13 @@ Para efeitos do disposto no presente regulamento, entende-se por:
 
 25. «Utilizador profissional», utilizador profissional na acepção do n.º 1 do artigo 3.º da Directiva 2009/128/CE;
 
-26. «Utilização menor», a utilização de um produto fitofarmacêutico, num determinado Estado-Membro, em vegetais ou produtos vegetais que: a) Não são cultivados em grande escala nesse Estado-Membro, ou b) São cultivados em grande escala, para satisfazer necessidades excepcionais em matéria fitossanitária;
+26. «Utilização menor», a utilização de um produto fitofarmacêutico, num determinado Estado-Membro, em vegetais ou produtos vegetais que:
 
 a) Não são cultivados em grande escala nesse Estado-Membro, ou
 
 b) São cultivados em grande escala, para satisfazer necessidades excepcionais em matéria fitossanitária;
 
-27. «Estufa», um local de produção de culturas acessível, estático e fechado, dotado, normalmente, de uma cobertura exterior transparente, que permite trocas controladas de materiais e energia com o meio circundante e que impede a libertação de produtos fitofarmacêuticos para o ambiente. Para efeitos do presente regulamento, os locais de produção fechados cuja cobertura exterior não é transparente (tais como os destinados à produção de cogumelos ou endívias) são também considerados estufas;
+27. «Estufa», um local de produção de culturas acessível, estático e fechado, dotado, normalmente, de uma cobertura exterior transparente, que permite trocas controladas de materiais e energia com o meio circundante e que impede a libertação de produtos fitofarmacêuticos para o ambiente.
 
 28. «Tratamento pós-colheita», o tratamento de vegetais ou produtos vegetais após a colheita num local isolado em que não é possível qualquer escorrimento, por exemplo num armazém;
 
@@ -68,6 +68,6 @@ b) São cultivados em grande escala, para satisfazer necessidades excepcionais e
 
 31. «Publicidade», qualquer meio de promover a venda ou utilização de produtos fitofarmacêuticos (junto de qualquer entidade que não o titular da autorização, a pessoa que coloca o produto fitofarmacêutico no mercado e os agentes destes), por meios impressos ou electrónicos;
 
-32. «Metabolito», qualquer metabolito ou produto de degradação de uma substância activa, protector de fitotoxicidade ou agente sinérgico formado nos organismos ou no ambiente. Considera-se que determinado metabolito é relevante caso existam motivos para presumir que possui propriedades intrínsecas comparáveis às da substância original em termos de actividade biológica-alvo, apresenta para os organismos um risco superior ou comparável ao da substância original ou possui determinadas propriedades toxicológicas consideradas inaceitáveis. Tal metabolito é relevante para a decisão global de aprovação ou para a definição das medidas de redução dos riscos;
+32. «Metabolito», qualquer metabolito ou produto de degradação de uma substância activa, protector de fitotoxicidade ou agente sinérgico formado nos organismos ou no ambiente.
 
 33. «Impureza», qualquer componente que não seja a substância activa pura nem uma variante pura da mesma presente no material técnico (nomeadamente os componentes provenientes do processo de fabrico ou da degradação durante o armazenamento).

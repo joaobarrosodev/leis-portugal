@@ -4,9 +4,9 @@
 
 a) Às substâncias activas para as quais tenha sido adoptada uma decisão nos termos do n.º 3 do artigo 6.º da Directiva 91/414/CEE, antes de 14 de Junho de 2011;
 
-b) Às substâncias activas enumeradas no anexo I do Regulamento (CE) n.º 737/2007 da Comissão [([^20])](http://publications.europa.eu/resource/cellar/1ad90f5a-4dfe-4ad2-adda-e290d0e23c8b.0019.03/DOC_1#ntr20-L_2009309PT.01000101-E0020);
+b) Às substâncias activas enumeradas no anexo I do Regulamento (CE) n.º 737/2007 da Comissão ([^20^](http://publications.europa.eu/resource/cellar/2ade671e-d464-4639-ab15-3fb1cb33a69c.0018.03/DOC_1#E0020));
 
-c) Às substâncias activas cuja completude tenha sido confirmada nos termos do artigo 16.º do Regulamento (CE) n.º 33/2008 da Comissão [([^21])](http://publications.europa.eu/resource/cellar/1ad90f5a-4dfe-4ad2-adda-e290d0e23c8b.0019.03/DOC_1#ntr21-L_2009309PT.01000101-E0021);
+c) Às substâncias activas cuja completude tenha sido confirmada nos termos do artigo 16.º do Regulamento (CE) n.º 33/2008 da Comissão ([^21^](http://publications.europa.eu/resource/cellar/2ade671e-d464-4639-ab15-3fb1cb33a69c.0018.03/DOC_1#E0021));
 
 d) Às substâncias activas cuja completude tenha sido confirmada nos termos do artigo 6.º do Regulamento (CE) n.º 33/2008 antes de 14 de Junho de 2011.
 

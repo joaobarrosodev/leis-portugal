@@ -18,4 +18,4 @@ f) Informações relativas à composição completa de um produto fitofarmacêut
 
 g) Nomes e endereços das pessoas que participam nos testes em animais vertebrados.
 
-3. O presente artigo não prejudica a aplicação da Directiva 2003/4/CE do Parlamento Europeu e do Conselho, de 28 de Janeiro de 2003, relativa ao acesso do público às informações sobre ambiente [([^19])](http://publications.europa.eu/resource/cellar/1ad90f5a-4dfe-4ad2-adda-e290d0e23c8b.0019.03/DOC_1#ntr19-L_2009309PT.01000101-E0019).
+3. O presente artigo não prejudica a aplicação da Directiva 2003/4/CE do Parlamento Europeu e do Conselho, de 28 de Janeiro de 2003, relativa ao acesso do público às informações sobre ambiente ([^19^](http://publications.europa.eu/resource/cellar/2ade671e-d464-4639-ab15-3fb1cb33a69c.0018.03/DOC_1#E0019)).
