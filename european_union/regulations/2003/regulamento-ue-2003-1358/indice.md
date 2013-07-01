@@ -108,8 +108,8 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/666f45b5-c2e2-4f8b-bac2-1e191bf31467.0017.03/DOC_1#src.E0001)) JO L 66 de 11.3.2003, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/88bdacbf-e34e-414d-b2ec-78477b045343.0018.04/DOC_1#src.E0001)) JO L 66 de 11.3.2003, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/666f45b5-c2e2-4f8b-bac2-1e191bf31467.0017.03/DOC_1#src.E0002)) JO L 181 de 28.6.1989, p. 47.
+> ([^2^](http://publications.europa.eu/resource/cellar/88bdacbf-e34e-414d-b2ec-78477b045343.0018.04/DOC_1#src.E0002)) JO L 181 de 28.6.1989, p. 47.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/666f45b5-c2e2-4f8b-bac2-1e191bf31467.0017.03/DOC_1#src.E0003)) Em 2003, aceitam-se “pelo menos, dados trimestrais”.
+> ([^3^](http://publications.europa.eu/resource/cellar/88bdacbf-e34e-414d-b2ec-78477b045343.0018.04/DOC_1#src.E0003)) Em 2003, aceitam-se “pelo menos, dados trimestrais”.

@@ -241,6 +241,16 @@ Os pormenores referentes a derrogações parciais (caso existam) seguem-se aos q
 | TFFJ | St-Barthélemy (Guadeloupe) | 2 |
 | **TFFR** | **Pointe-à-Pitre (Guadeloupe)** | **3** |
 
+| ICAO Código ICAO do aeroporto | Aeroportos Nome | Aeroportos Categoria em 2011 |
+| --- | --- | --- |
+| **LDZA** | **Zagreb/Pleso** | **3** |
+| LDSP | Split/Kaštela | 2 |
+| LDDU | Dubrovnik/Čilipi | 2 |
+| LDPL | Pula/Pula | 2 |
+| LDRI | Rijeka/Krk | 1 |
+| LDZD | Zadar/Zemunik | 2 |
+| LDOS | Osijek/Klisa | 1 |
+
 | Código OACI do aeroporto | Nome do aeroporto | Categoria do aeroporto em 2007 |
 | --- | --- | --- |
 | *EICA* | *Connemara Regional Airport* | *1* |

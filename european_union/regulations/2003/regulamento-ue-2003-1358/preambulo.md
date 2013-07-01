@@ -8,7 +8,7 @@ A COMISSÃO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia,
 
-Tendo em conta o Regulamento (CE) n.º 437/2003 do Parlamento Europeu e do Conselho, de 27 de Fevereiro de 2003, relativo às estatísticas sobre o transporte aéreo de passageiros, carga e correio ([^1^](http://publications.europa.eu/resource/cellar/666f45b5-c2e2-4f8b-bac2-1e191bf31467.0017.03/DOC_1#E0001)), e, nomeadamente, o seu artigo 10.º,
+Tendo em conta o Regulamento (CE) n.º 437/2003 do Parlamento Europeu e do Conselho, de 27 de Fevereiro de 2003, relativo às estatísticas sobre o transporte aéreo de passageiros, carga e correio ([^1^](http://publications.europa.eu/resource/cellar/88bdacbf-e34e-414d-b2ec-78477b045343.0018.04/DOC_1#E0001)), e, nomeadamente, o seu artigo 10.º,
 
 (1) Nos termos do artigo 10.º do Regulamento (CE) n.º 437/2003, a Comissão deve determinar as modalidades de aplicação deste regulamento.
 
@@ -24,6 +24,6 @@ Tendo em conta o Regulamento (CE) n.º 437/2003 do Parlamento Europeu e do Conse
 
 (7) O Regulamento (CE) n.º 437/2003 deve, por conseguinte, ser alterado.
 
-(8) As medidas previstas no presente regulamento são conformes ao parecer do Comité do Programa Estatístico criado pela Decisão 89/382/CEE, Euratom ([^2^](http://publications.europa.eu/resource/cellar/666f45b5-c2e2-4f8b-bac2-1e191bf31467.0017.03/DOC_1#E0002)),
+(8) As medidas previstas no presente regulamento são conformes ao parecer do Comité do Programa Estatístico criado pela Decisão 89/382/CEE, Euratom ([^2^](http://publications.europa.eu/resource/cellar/88bdacbf-e34e-414d-b2ec-78477b045343.0018.04/DOC_1#E0002)),
 
 ADOPTOU O PRESENTE REGULAMENTO:
