@@ -4,13 +4,13 @@
 
 a) Vinho aromatizado:
 
-— obtida a partir de um ou mais dos produtos vinícolas definidos no anexo I, pontos 5 e 12 a 18 do Regulamento (CEE) n.º 822/87 ([^11^](http://publications.europa.eu/resource/cellar/5adcc386-fa74-4ee7-940d-75a9ca89cf7a.0018.03/DOC_1#E0011)), incluindo os vinhos de qualidade produzidos em regiões determinadas, definidos no n.º 2 do artigo 1.º do Regulamento (CEE) n.º 823/87 ([^12^](http://publications.europa.eu/resource/cellar/5adcc386-fa74-4ee7-940d-75a9ca89cf7a.0018.03/DOC_1#E0012)), com excepção do vinho de mesa «*retsina*», a que, eventualmente, se adicionaram mostos de uvas e/ou mostos de uvas parcialmente fermentados,
+— obtida a partir de um ou mais dos produtos vinícolas definidos no anexo I, pontos 5 e 12 a 18 do Regulamento (CEE) n.º 822/87 ([^11^](http://publications.europa.eu/resource/cellar/e825034e-b83e-4f4a-a2b7-cf9884e98607.0018.03/DOC_1#E0011)), incluindo os vinhos de qualidade produzidos em regiões determinadas, definidos no n.º 2 do artigo 1.º do Regulamento (CEE) n.º 823/87 ([^12^](http://publications.europa.eu/resource/cellar/e825034e-b83e-4f4a-a2b7-cf9884e98607.0018.03/DOC_1#E0012)), com excepção do vinho de mesa «*retsina*», a que, eventualmente, se adicionaram mostos de uvas e/ou mostos de uvas parcialmente fermentados,
 
 — que foi objecto de adição de álcool tal como definida na alínea d) do ponto 3,
 
 — que tenha sido sujeita a aromatização com utilização de:
 
-— substâncias aromatizantes e/ou preparações aromatizantes tal como definidas nas alíneas b) e d) do n.º 2 do artigo 3.º do Regulamento (CE) n.º 1334/2008 do Parlamento Europeu e do Conselho, de 16 de Dezembro de 2008, relativo aos aromas alimentares e a determinados ingredientes alimentares com propriedades aromatizantes utilizados nos e sobre os géneros alimentícios ([^13^](http://publications.europa.eu/resource/cellar/5adcc386-fa74-4ee7-940d-75a9ca89cf7a.0018.03/DOC_1#E0013)), e/ou
+— substâncias aromatizantes e/ou preparações aromatizantes tal como definidas nas alíneas b) e d) do n.º 2 do artigo 3.º do Regulamento (CE) n.º 1334/2008 do Parlamento Europeu e do Conselho, de 16 de Dezembro de 2008, relativo aos aromas alimentares e a determinados ingredientes alimentares com propriedades aromatizantes utilizados nos e sobre os géneros alimentícios ([^13^](http://publications.europa.eu/resource/cellar/e825034e-b83e-4f4a-a2b7-cf9884e98607.0018.03/DOC_1#E0013)), e/ou
 
 — ervas aromáticas e/ou especiarias e/ou géneros alimentícios sápidos,
 
@@ -64,7 +64,7 @@ b) *Vinho aromatizado amargo:*
 
 c) *Vinho aromatizado à base de ovo:*
 
-d) *Väkevä viiniglögiStarkvinsglögg:*
+d) *Väkevä viiniglögiStarkvinsglögg*:
 
 3. Definições das diferentes categorias de bebidas aromatizadas à base de vinho cuja denominação pode:
 
