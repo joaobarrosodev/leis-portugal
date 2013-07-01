@@ -8,7 +8,7 @@
 
 4. Sem prejuízo das medidas a tomar no âmbito das organizações comuns de mercado com o objectivo de apoiar o mercado, a participação financeira específica ao abrigo da presente decisão é igual a 60 % das despesas suportadas pelo Estado-Membro a título:
 
-a) De indemnização aos proprietários: i) Pelo abate e destruição dos animais; ii) Pela destruição do leite; iii) Pela limpeza e desinfecção da exploração; iv) Pela destruição dos alimentos contaminados e dos materiais contaminados quando estes não puderem ser desinfectados; v) Pelos prejuízos sofridos pelos criadores devido às restrições à comercialização de animais de exploração e de engorda, na sequência da reintrodução da vacinação de urgência, nos termos do n.º 3 do artigo 50.º da Directiva 2003/85/CE;
+a) De indemnização aos proprietários:
 
 i) Pelo abate e destruição dos animais;
 

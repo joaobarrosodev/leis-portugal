@@ -58,7 +58,7 @@ Em caso de atraso na apresentação dos pedidos de pagamento, a participação f
 
 Anualmente, até 30 de Outubro, o mais tardar, a Comissão toma uma decisão relativa ao pagamento da participação comunitária, tendo em conta os relatórios técnicos e financeiros apresentados pelo Estado-Membro em conformidade com o n.º 7 do presente artigo.
 
-9. Os peritos da Comissão podem proceder a controlos no local, em colaboração com a autoridade competente, desde que tal seja necessário para garantir a aplicação uniforme da presente decisão, em conformidade com o artigo 45.º do Regulamento (CE) n.º 882/2004 do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, relativo aos controlos oficiais realizados para assegurar a verificação do cumprimento da legislação relativa aos alimentos para animais e aos géneros alimentícios e das normas relativas à saúde e ao bem-estar dos animais [([^18])](http://publications.europa.eu/resource/cellar/dadfc845-8c67-4652-8a25-71e7978917e2.0018.02/DOC_1#ntr18-L_2009155PT.01003001-E0018).
+9. Os peritos da Comissão podem proceder a controlos no local, em colaboração com a autoridade competente, desde que tal seja necessário para garantir a aplicação uniforme da presente decisão, em conformidade com o artigo 45.º do Regulamento (CE) n.º 882/2004 do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, relativo aos controlos oficiais realizados para assegurar a verificação do cumprimento da legislação relativa aos alimentos para animais e aos géneros alimentícios e das normas relativas à saúde e ao bem-estar dos animais ([^18^](http://publications.europa.eu/resource/cellar/84ad79f5-a641-42cb-9536-cae41f324883.0018.03/DOC_1#E0018)).
 
 Na realização desses controlos, os peritos da Comissão podem ser assistidos por um grupo de peritos instituído nos termos do n.º 2 do artigo 40.º
 
@@ -73,3 +73,5 @@ a) A taxa de ajuda deve ser conforme com a taxa estabelecida no Regulamento (CE)
 b) Não é aplicável o n.º 8 do presente artigo.
 
 A erradicação deve ser realizada nos termos do n.º 1 do artigo 38.º da Directiva 2006/88/CE ou ao abrigo de um programa de erradicação.
+
+12. As datas de 30 de abril (mencionada no n.º 2), de 15 de setembro (mencionada no n.º 4) e de 30 de novembro (mencionada no n.º 5) não são aplicáveis aos programas a executar pela Croácia durante 2013.
