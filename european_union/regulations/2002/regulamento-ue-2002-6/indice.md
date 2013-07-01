@@ -364,16 +364,16 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/12489020-8f83-4861-abdd-fbad22385196.0018.03/DOC_1#src.E0001)) JO C 29 de 31.1.1994, p. 20 e JO C 248 de 29.8.2000, p. 3.
+> ([^1^](http://publications.europa.eu/resource/cellar/06a939a1-29a7-4b42-93f5-5ed2d30fdb5d.0018.03/DOC_1#src.E0001)) JO C 29 de 31.1.1994, p. 20 e JO C 248 de 29.8.2000, p. 3.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/12489020-8f83-4861-abdd-fbad22385196.0018.03/DOC_1#src.E0002)) JO C 67 de 1.3.2001, p. 318.
+> ([^2^](http://publications.europa.eu/resource/cellar/06a939a1-29a7-4b42-93f5-5ed2d30fdb5d.0018.03/DOC_1#src.E0002)) JO C 67 de 1.3.2001, p. 318.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/12489020-8f83-4861-abdd-fbad22385196.0018.03/DOC_1#src.E0003)) JO C 110 de 2.5.1995, p. 12 e JO C 75 de 15.3.2000, p. 35.
+> ([^3^](http://publications.europa.eu/resource/cellar/06a939a1-29a7-4b42-93f5-5ed2d30fdb5d.0018.03/DOC_1#src.E0003)) JO C 110 de 2.5.1995, p. 12 e JO C 75 de 15.3.2000, p. 35.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/12489020-8f83-4861-abdd-fbad22385196.0018.03/DOC_1#src.E0004)) JO L 289 de 28.10.1998, p. 28.
+> ([^4^](http://publications.europa.eu/resource/cellar/06a939a1-29a7-4b42-93f5-5ed2d30fdb5d.0018.03/DOC_1#src.E0004)) JO L 289 de 28.10.1998, p. 28.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/12489020-8f83-4861-abdd-fbad22385196.0018.03/DOC_1#src.E0005)) JO L 184 de 17.7.1999, p. 23.
+> ([^5^](http://publications.europa.eu/resource/cellar/06a939a1-29a7-4b42-93f5-5ed2d30fdb5d.0018.03/DOC_1#src.E0005)) JO L 184 de 17.7.1999, p. 23.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/12489020-8f83-4861-abdd-fbad22385196.0018.03/DOC_1#src.E0006)) JO L 11 de 14.1.1994, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 3288/94 (JO L 349 de 31.12.1994, p. 83).
+> ([^6^](http://publications.europa.eu/resource/cellar/06a939a1-29a7-4b42-93f5-5ed2d30fdb5d.0018.03/DOC_1#src.E0006)) JO L 11 de 14.1.1994, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 3288/94 (JO L 349 de 31.12.1994, p. 83).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/12489020-8f83-4861-abdd-fbad22385196.0018.03/DOC_1#src.E0007)) JO L 299 de 31.12.1972, p. 32. Convenção com a redacção que lhe foi dada pelas convenções relativas à adesão a essa Convenção dos Estados aderentes às Comunidades Europeias.
+> ([^7^](http://publications.europa.eu/resource/cellar/06a939a1-29a7-4b42-93f5-5ed2d30fdb5d.0018.03/DOC_1#src.E0007)) JO L 299 de 31.12.1972, p. 32. Convenção com a redacção que lhe foi dada pelas convenções relativas à adesão a essa Convenção dos Estados aderentes às Comunidades Europeias.

@@ -1,6 +1,6 @@
 ###### Artigo 110.º-A — Disposições relativas ao alargamento da Comunidade
 
-1. A partir da data da adesão da Bulgária, da República Checa, da Estónia, de Chipre, da Letónia, da Lituânia, da Hungria, de Malta, da Polónia, da Roménia, da Eslovénia e da Eslováquia (a seguir designados por «novos Estados‐Membros»), os desenhos ou modelos comunitários protegidos ou pedidos nos termos do presente regulamento antes da respectiva data de adesão são tornados extensivos ao território desses Estados‐Membros a fim de produzir os mesmos efeitos em toda a Comunidade.
+1. A partir da data da adesão da Bulgária, da República Checa, da Estónia, da Croácia, de Chipre, da Letónia, da Lituânia, da Hungria, de Malta, da Polónia, da Roménia, da Eslovénia e da Eslováquia (a seguir designados «novos Estados-Membros»), os desenhos ou modelos comunitários protegidos ou pedidos nos termos do presente regulamento antes da respectiva data de adesão são tornados extensivos ao território desses Estados-Membros a fim de produzirem os mesmos efeitos em toda a Comunidade.
 
 2. O pedido de registo de um desenho ou modelo comunitário não pode ser recusado com base em nenhum dos fundamentos para a recusa do pedido de registo enumerados no n.º 1 do artigo 47.º, se esses fundamentos apenas se tiverem tornado aplicáveis devido à adesão de um novo Estado-Membro.
 

@@ -6,17 +6,17 @@ O CONSELHO DA UNIÃO EUROPEIA,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o seu artigo 308.º,
 
-Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/12489020-8f83-4861-abdd-fbad22385196.0018.03/DOC_1#E0001)),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/06a939a1-29a7-4b42-93f5-5ed2d30fdb5d.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/12489020-8f83-4861-abdd-fbad22385196.0018.03/DOC_1#E0002)),
+Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/06a939a1-29a7-4b42-93f5-5ed2d30fdb5d.0018.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/12489020-8f83-4861-abdd-fbad22385196.0018.03/DOC_1#E0003)),
+Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/06a939a1-29a7-4b42-93f5-5ed2d30fdb5d.0018.03/DOC_1#E0003)),
 
 (1) A instituição de um sistema unificado para a obtenção de um desenho ou modelo comunitário, beneficiando de protecção uniforme e produzindo os mesmos efeitos em todo o território da Comunidade, contribui para a prossecução dos objectivos da Comunidade definidos no Tratado.
 
 (2) Só os países do Benelux introduziram uma legislação uniforme em matéria de protecção dos desenhos ou modelos, enquanto, em todos os outros Estados-Membros, a protecção dos desenhos ou modelos é concedida com base nas legislações nacionais relevantes e está confinada ao território do Estado-Membro em questão. Os desenhos ou modelos idênticos podem pois ser protegidos de modo diferente em diferentes Estados-Membros e em benefício de diferentes proprietários. Esta situação conduz inevitavelmente a conflitos nas trocas comerciais entre Estados-Membros.
 
-(3) As diferenças substanciais que se verificam entre as legislações dos Estados-Membros em matéria de desenhos ou modelos impedem e distorcem a concorrência a nível comunitário entre os produtores de bens protegidos, uma vez que, em comparação com o comércio e a concorrência a nível nacional entre produtos que integram um desenho ou modelo, o comércio e a concorrência a nível comunitário são impedidos e distorcidos em virtude do elevado número de pedidos, serviços, processos, legislações, direitos exclusivos circunscritos ao território nacional e custos administrativos associados, que originam custos e taxas igualmente elevados para o requerente. A Directiva 98/71/CE do Parlamento Europeu e do Conselho, de 13 de Outubro de 1998 relativa à protecção legal de desenhos e modelos ([^4^](http://publications.europa.eu/resource/cellar/12489020-8f83-4861-abdd-fbad22385196.0018.03/DOC_1#E0004)), contribui para resolver esta situação.
+(3) As diferenças substanciais que se verificam entre as legislações dos Estados-Membros em matéria de desenhos ou modelos impedem e distorcem a concorrência a nível comunitário entre os produtores de bens protegidos, uma vez que, em comparação com o comércio e a concorrência a nível nacional entre produtos que integram um desenho ou modelo, o comércio e a concorrência a nível comunitário são impedidos e distorcidos em virtude do elevado número de pedidos, serviços, processos, legislações, direitos exclusivos circunscritos ao território nacional e custos administrativos associados, que originam custos e taxas igualmente elevados para o requerente. A Directiva 98/71/CE do Parlamento Europeu e do Conselho, de 13 de Outubro de 1998 relativa à protecção legal de desenhos e modelos ([^4^](http://publications.europa.eu/resource/cellar/06a939a1-29a7-4b42-93f5-5ed2d30fdb5d.0018.03/DOC_1#E0004)), contribui para resolver esta situação.
 
 (4) O facto de o efeito da protecção dos desenhos ou modelos estar limitado ao território de cada um dos Estados-Membros, quer as suas legislações tenham ou não sido objecto de aproximação, pode conduzir à divisão do mercado interno no que diz respeito aos produtos com incorporação de um desenho ou modelo sujeito a direitos nacionais detidos por diversas pessoas, constituindo assim um obstáculo à livre circulação de mercadorias.
 
@@ -76,6 +76,6 @@ Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publicatio
 
 (32) Na falta de uma harmonização total da legislação em matéria de direitos de autor, é importante consagrar o princípio da cumulação da protecção específica dos desenhos ou modelos comunitários e da protecção pelo direito de autor, deixando simultaneamente aos Estados-Membros toda a liberdade para determinar o alcance da protecção pelo direito de autor e as condições em que essa protecção é conferida.
 
-(33) As medidas necessárias à execução do presente regulamento serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^5^](http://publications.europa.eu/resource/cellar/12489020-8f83-4861-abdd-fbad22385196.0018.03/DOC_1#E0005)),
+(33) As medidas necessárias à execução do presente regulamento serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^5^](http://publications.europa.eu/resource/cellar/06a939a1-29a7-4b42-93f5-5ed2d30fdb5d.0018.03/DOC_1#E0005)),
 
 ADOPTOU O PRESENTE REGULAMENTO:
