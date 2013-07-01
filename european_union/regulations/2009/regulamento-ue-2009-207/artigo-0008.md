@@ -1,4 +1,6 @@
-###### Artigo 8.º — Motivos relativos de recusa
+###### Artigo 8.º
+
+Motivos relativos de recusa
 
 1. Após oposição do titular de uma marca anterior, o pedido de registo de marca será recusado:
 
@@ -8,7 +10,7 @@ b) Quando, devido à sua identidade ou semelhança com a marca anterior e devido
 
 2. São consideradas «marcas anteriores», na acepção do n.º 1:
 
-a) As marcas cuja data de depósito seja anterior à do pedido de marca comunitária, tendo em conta, se aplicável, o direito de prioridade invocado em apoio dessas marcas, e que pertençam às seguintes categorias: i) marcas comunitárias, ii) marcas registadas num Estado-Membro ou, no que se refere à Bélgica, ao Luxemburgo e aos Países Baixos, no Instituto Benelux da Propriedade Intelectual, iii) marcas que tenham sido objecto de registo internacional com efeitos num Estado-Membro, iv) marcas que tenham sido objecto de registo internacional com efeitos na Comunidade;
+a) As marcas cuja data de depósito seja anterior à do pedido de marca comunitária, tendo em conta, se aplicável, o direito de prioridade invocado em apoio dessas marcas, e que pertençam às seguintes categorias:
 
 i) marcas comunitárias,
 

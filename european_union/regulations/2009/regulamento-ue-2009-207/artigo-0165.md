@@ -1,6 +1,8 @@
-###### Artigo 165.º — Disposições relativas ao alargamento da Comunidade
+###### Artigo 165.º
 
-1. A partir da data de adesão da Bulgária, da República Checa, da Estónia, de Chipre, da Letónia, da Lituânia, da Hungria, de Malta, da Polónia, da Roménia, da Eslovénia e da Eslováquia (a seguir designados «novo Estado-Membro», «novos Estados-Membros»), as marcas comunitárias registadas ou requeridas nos termos do presente regulamento antes das datas respectivas de adesão devem ser tornadas extensivas ao território destes Estados-Membros, a fim de produzirem os mesmos efeitos em toda a Comunidade.
+Disposições relativas ao alargamento da Comunidade
+
+1. A partir da data da adesão da Bulgária, da República Checa, da Estónia, da Croácia, de Chipre, da Letónia, da Lituânia, da Hungria, de Malta, da Polónia, da Roménia, da Eslovénia e da Eslováquia, adiante designados por «novos Estados-Membros», as marcas comunitárias registadas ou requeridas nos termos do presente regulamento antes das respectivas datas de adesão devem ser tornadas extensivas ao território desses Estados-Membros, a fim de produzirem os mesmos efeitos em toda a Comunidade.
 
 2. O registo de uma marca comunitária cujo pedido tenha sido apresentado antes da data de adesão não pode ser recusado com base em nenhum dos motivos absolutos de recusa enumerados no n.º 1 do artigo 7.º, se esses motivos apenas se tiverem tornado aplicáveis devido à adesão de um novo Estado-Membro.
 

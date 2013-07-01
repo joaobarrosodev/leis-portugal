@@ -1,4 +1,6 @@
-###### Artigo 7.º — Motivos absolutos de recusa
+###### Artigo 7.º
+
+Motivos absolutos de recusa
 
 1. Será recusado o registo:
 
@@ -10,7 +12,7 @@ c) De marcas compostas exclusivamente por sinais ou indicações que possam serv
 
 d) De marcas constituídas exclusivamente por sinais ou indicações que se tenham tornado habituais na linguagem corrente ou nos hábitos leais e constantes do comércio;
 
-e) De sinais exclusivamente compostos: i) pela forma imposta pela própria natureza do produto, ii) pela forma do produto necessária para obter um resultado técnico, iii) pela forma que confere um valor substancial ao produto;
+e) De sinais exclusivamente compostos:
 
 i) pela forma imposta pela própria natureza do produto,
 
@@ -28,7 +30,7 @@ i) De marcas que incluam emblemas, insígnias ou escudos que não os abrangidos 
 
 j) De marcas de vinhos que contenham ou consistam em indicações geográficas que identifiquem vinhos, ou de marcas de bebidas espirituosas que contenham ou consistam em indicações geográficas que identifiquem bebidas espirituosas, em relação a vinhos ou bebidas espirituosas que não tenham essa origem;
 
-k) De marcas que contenham ou que sejam compostas por uma denominação de origem ou por uma indicação geográfica registada nos termos do Regulamento (CE) n.º 510/2006 do Conselho, de 20 de Março de 2006, relativo à protecção das indicações geográficas e denominações de origem dos produtos agrícolas e dos géneros alimentícios [([^6])](http://publications.europa.eu/resource/cellar/40e46fc3-8742-4a43-94ad-258635a5bcdb.0018.02/DOC_1#ntr6-L_2009078PT.01000101-E0006), quando corresponderem a uma das situações referidas no artigo 13.º do referido regulamento e disserem respeito ao mesmo tipo de produtos, desde que o pedido de registo da marca seja apresentado posteriormente à data de depósito do pedido de registo da denominação de origem ou da indicação geográfica na Comissão.
+k) De marcas que contenham ou que sejam compostas por uma denominação de origem ou por uma indicação geográfica registada nos termos do Regulamento (CE) n.º 510/2006 do Conselho, de 20 de Março de 2006, relativo à protecção das indicações geográficas e denominações de origem dos produtos agrícolas e dos géneros alimentícios ([^6^](http://publications.europa.eu/resource/cellar/bd3e0bcf-e766-4159-a193-a91e9a1de566.0018.03/DOC_1#E0006)), quando corresponderem a uma das situações referidas no artigo 13.º do referido regulamento e disserem respeito ao mesmo tipo de produtos, desde que o pedido de registo da marca seja apresentado posteriormente à data de depósito do pedido de registo da denominação de origem ou da indicação geográfica na Comissão.
 
 2. O n.º 1 é aplicável mesmo que os motivos de recusa apenas existam numa parte da Comunidade.
 
