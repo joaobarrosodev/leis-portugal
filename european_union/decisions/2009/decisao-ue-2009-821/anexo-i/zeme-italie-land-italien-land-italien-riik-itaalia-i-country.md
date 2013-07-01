@@ -1,4 +1,4 @@
-#### Страна: ИТАЛИЯ – Země: ITÁLIE – Land: ITALIEN – Land: ITALIEN – Riik: ITAALIA – Χώρα: ΙΤΑΛIΑ – Country: ITALY – País: ITALIA – Pays: ITALIE – Paese: ITALIA – Valsts: ITĀLIJA – Šalis: ITALIJA – Ország: OLASZORSZÁG – Pajjiż: ITALJA – Land: ITALIË – Kraj: WŁOCHY – País: ITÁLIA – Țara: ITALIA – Krajina: TALIANSKO – Država: ITALIJA – Maa: ITALIA – Land: ITALIEN
+#### Страна: ИТАЛИЯ – Země: ITÁLIE – Land: ITALIEN – Land: ITALIEN – Riik: ITAALIA – Χώρα: ΙΤΑΛIΑ – Country: ITALY – País: ITALIA – Pays: ITALIE – [►M12](http://publications.europa.eu/resource/celex/32013R0519) Zemlja: ITALIJA – ◄ Paese: ITALIA – Valsts: ITĀLIJA – Šalis: ITALIJA – Ország: OLASZORSZÁG – Pajjiż: ITALJA – Land: ITALIË – Kraj: WŁOCHY – País: ITÁLIA – Țara: ITALIA – Krajina: TALIANSKO – Država: ITALIJA – Maa: ITALIA – Land: ITALIEN
 
 | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- |

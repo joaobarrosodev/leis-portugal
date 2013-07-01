@@ -1,4 +1,4 @@
-#### Страна: ИСПАНИЯ – Země: ŠPANĚLSKO – Land: SPANIEN – Land: SPANIEN – Riik: HISPAANIA – Χώρα: ΙΣΠΑΝIΑ – Country: SPAIN – País: ESPAÑA – Pays: ESPAGNE – Paese: SPAGNA – Valsts: SPĀNIJA – Šalis: ISPANIJA – Ország: SPANYOLORSZÁG – Pajjiż: SPANJA – Land: SPANJE – Kraj: HISZPANIA – País: ESPANHA – Țara: SPANIA – Krajina: ŠPANIELSKO – Država: ŠPANIJA – Maa: ESPANJA – Land: SPANIEN
+#### Страна: ИСПАНИЯ – Země: ŠPANĚLSKO – Land: SPANIEN – Land: SPANIEN – Riik: HISPAANIA – Χώρα: ΙΣΠΑΝIΑ – Country: SPAIN – País: ESPAÑA – Pays: ESPAGNE – [►M12](http://publications.europa.eu/resource/celex/32013R0519) Zemlja: ŠPANJOLSKA – ◄ Paese: SPAGNA – Valsts: SPĀNIJA – Šalis: ISPANIJA – Ország: SPANYOLORSZÁG – Pajjiż: SPANJA – Land: SPANJE – Kraj: HISZPANIA – País: ESPANHA – Țara: SPANIA – Krajina: ŠPANIELSKO – Država: ŠPANIJA – Maa: ESPANJA – Land: SPANIEN
 
 | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- |

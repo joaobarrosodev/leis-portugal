@@ -1,4 +1,4 @@
-#### Страна: ДАНИЯ – Země: DÁNSKO – Land: DANMARK – Land: DÄNEMARK – Riik: TAANI – Χώρα: ΔΑΝIΑ – Country: DENMARK – País: DINAMARCA – Pays: DANEMARK – Paese: DANIMARCA – Valsts: DĀNIJA – Šalis: DANIJA – Ország: DÁNIA – Pajjiż: DANIMARKA – Land: DENEMARKEN – Kraj: DANIA – País: DINAMARCA – Țara: DANEMARCA – Krajina: DÁNSKO – Država: DANSKA – Maa: TANSKA – Land: DANMARK
+#### Страна: ДАНИЯ – Země: DÁNSKO – Land: DANMARK – Land: DÄNEMARK – Riik: TAANI – Χώρα: ΔΑΝIΑ – Country: DENMARK – País: DINAMARCA – Pays: DANEMARK – [►M12](http://publications.europa.eu/resource/celex/32013R0519) Zemlja: DANSKA – ◄ Paese: DANIMARCA – Valsts: DĀNIJA – Šalis: DANIJA – Ország: DÁNIA – Pajjiż: DANIMARKA – Land: DENEMARKEN – Kraj: DANIA – País: DINAMARCA – Țara: DANEMARCA – Krajina: DÁNSKO – Država: DANSKA – Maa: TANSKA – Land: DANMARK
 
 | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- |

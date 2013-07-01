@@ -1,4 +1,4 @@
-#### Страна: РУМЪНИЯ – Země: RUMUNSKO – Land: RUMÆNIEN – Land: RUMÄNIEN – Riik: RUMEENIA – Χώρα: ΡΟΥΜΑΝIΑ – Country: ROMANIA – País: RUMANÍA – Pays: ROUMANIE – Paese: ROMANIA – Valsts: RUMĀNIJA – Šalis: RUMUNIJA – Ország: ROMÁNIA – Pajjiż: RUMANIJA – Land: ROEMENIË – Kraj: RUMUNIA – País: ROMÉNIA – Țara: ROMÂNIA – Krajina: RUMUNSKO – Država: ROMUNIJA – Maa: ROMANIA – Land: RUMÄNIEN
+#### Страна: РУМЪНИЯ – Země: RUMUNSKO – Land: RUMÆNIEN – Land: RUMÄNIEN – Riik: RUMEENIA – Χώρα: ΡΟΥΜΑΝIΑ – Country: ROMANIA – País: RUMANÍA – Pays: ROUMANIE – [►M12](http://publications.europa.eu/resource/celex/32013R0519) Zemlja: RUMUNJSKA – ◄ Paese: ROMANIA – Valsts: RUMĀNIJA – Šalis: RUMUNIJA – Ország: ROMÁNIA – Pajjiż: RUMANIJA – Land: ROEMENIË – Kraj: RUMUNIA – País: ROMÉNIA – Țara: ROMÂNIA – Krajina: RUMUNSKO – Država: ROMUNIJA – Maa: ROMANIA – Land: RUMÄNIEN
 
 | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- |

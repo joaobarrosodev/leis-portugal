@@ -1,4 +1,4 @@
-#### Страна: ШВЕЦИЯ – Země: ŠVÉDSKO – Land: SVERIGE – Land: SCHWEDEN – Riik: ROOTSI – Χώρα: ΣΟΥΗΔIΑ – Country: SWEDEN – País: SUECIA – Pays: SUÈDE – Paese: SVEZIA – Valsts: ZVIEDRIJA – Šalis: ŠVEDIJA – Ország: SVÉDORSZÁG – Pajjiż: SVEZJA – Land: ZWEDEN – Kraj: SZWECJA – País: SUÉCIA – Țara: SUEDIA – Krajina: ŠVÉDSKO – Država: ŠVEDSKA – Maa: RUOTSI – Land: SVERIGE
+#### Страна: ШВЕЦИЯ – Země: ŠVÉDSKO – Land: SVERIGE – Land: SCHWEDEN – Riik: ROOTSI – Χώρα: ΣΟΥΗΔIΑ – Country: SWEDEN – País: SUECIA – Pays: SUÈDE – [►M12](http://publications.europa.eu/resource/celex/32013R0519) Zemlja: ŠVEDSKA – ◄ Paese: SVEZIA – Valsts: ZVIEDRIJA – Šalis: ŠVEDIJA – Ország: SVÉDORSZÁG – Pajjiż: SVEZJA – Land: ZWEDEN – Kraj: SZWECJA – País: SUÉCIA – Țara: SUEDIA – Krajina: ŠVÉDSKO – Država: ŠVEDSKA – Maa: RUOTSI – Land: SVERIGE
 
 | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- |

@@ -1,4 +1,4 @@
-#### Страна: ЕСТОНИЯ – Země: ESTONSKO – Land: ESTLAND – Land: ESTLAND – Riik: EESTI – Χώρα: ΕΣΘΟΝIΑ – Country: ESTONIA – País: ESTONIA – Pays: ESTONIE – Paese: ESTONIA – Valsts: IGAUNIJA – Šalis: ESTIJA – Ország: ÉSZTORSZÁG – Pajjiż: ESTONJA – Land: ESTLAND – Kraj: ESTONIA – País: ESTÓNIA – Țara: ESTONIA – Krajina: ESTÓNSKO – Država: ESTONIJA – Maa: VIRO – Land: ESTLAND
+#### Страна: ЕСТОНИЯ – Země: ESTONSKO – Land: ESTLAND – Land: ESTLAND – Riik: EESTI – Χώρα: ΕΣΘΟΝIΑ – Country: ESTONIA – País: ESTONIA – Pays: ESTONIE – [►M12](http://publications.europa.eu/resource/celex/32013R0519) Zemlja: ESTONIJA – ◄ Paese: ESTONIA – Valsts: IGAUNIJA – Šalis: ESTIJA – Ország: ÉSZTORSZÁG – Pajjiż: ESTONJA – Land: ESTLAND – Kraj: ESTONIA – País: ESTÓNIA – Țara: ESTONIA – Krajina: ESTÓNSKO – Država: ESTONIJA – Maa: VIRO – Land: ESTLAND
 
 | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- |

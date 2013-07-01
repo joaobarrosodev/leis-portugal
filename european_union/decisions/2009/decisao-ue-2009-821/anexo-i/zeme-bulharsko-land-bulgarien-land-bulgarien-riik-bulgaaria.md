@@ -1,4 +1,4 @@
-#### Страна: БЪЛГАРИЯ – Země: BULHARSKO – Land: BULGARIEN – Land: BULGARIEN – Riik: BULGAARIA – Χώρα: ΒΟΥΛΓΑΡΙΑ – Country: BULGARIA – País: BULGARIA – Pays: BULGARIE – Paese: BULGARIA – Valsts: BULGĀRIJA – Šalis: BULGARIJA – Ország: BULGÁRIA – Pajjiż: BULGARIJA – Land: BULGARIJE – Kraj: BUŁGARIA – País: BULGÁRIA – Țara: BULGARIA – Krajina: BULHARSKO – Država: BOLGARIJA – Maa: BULGARIA – Land: BULGARIEN
+#### Страна: БЪЛГАРИЯ – Země: BULHARSKO – Land: BULGARIEN – Land: BULGARIEN – Riik: BULGAARIA – Χώρα: ΒΟΥΛΓΑΡΙΑ – Country: BULGARIA – País: BULGARIA – Pays: BULGARIE – [►M12](http://publications.europa.eu/resource/celex/32013R0519) Zemlja: BUGARSKA – ◄ Paese: BULGARIA – Valsts: BULGĀRIJA – Šalis: BULGARIJA – Ország: BULGÁRIA – Pajjiż: BULGARIJA – Land: BULGARIJE – Kraj: BUŁGARIA – País: BULGÁRIA – Țara: BULGARIA – Krajina: BULHARSKO – Država: BOLGARIJA – Maa: BULGARIA – Land: BULGARIEN
 
 | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- |

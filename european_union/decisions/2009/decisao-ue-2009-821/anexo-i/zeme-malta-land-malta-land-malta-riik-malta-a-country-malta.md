@@ -1,4 +1,4 @@
-#### Страна: МАЛТА – Země: MALTA – Land: MALTA – Land: MALTA – Riik: MALTA – Χώρα: ΜAΛΤΑ – Country: MALTA – País: MALTA – Pays: MALTE – Paese: MALTA – Valsts: MALTA – Šalis: MALTA – Ország: MÁLTA – Pajjiż: MALTA – Land: MALTA – Kraj: MALTA – País: MALTA – Țara: MALTA – Krajina: MALTA – Država: MALTA – Maa: MALTA – Land: MALTA
+#### Страна: МАЛТА – Země: MALTA – Land: MALTA – Land: MALTA – Riik: MALTA – Χώρα: ΜAΛΤΑ – Country: MALTA – País: MALTA – Pays: MALTE – [►M12](http://publications.europa.eu/resource/celex/32013R0519) Zemlja: MALTA – ◄ Paese: MALTA – Valsts: MALTA – Šalis: MALTA – Ország: MÁLTA – Pajjiż: MALTA – Land: MALTA – Kraj: MALTA – País: MALTA – Țara: MALTA – Krajina: MALTA – Država: MALTA – Maa: MALTA – Land: MALTA
 
 | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- |

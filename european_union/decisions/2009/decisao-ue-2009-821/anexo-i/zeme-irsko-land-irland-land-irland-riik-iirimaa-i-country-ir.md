@@ -1,4 +1,4 @@
-#### Страна: ИРЛАНДИЯ – Země: IRSKO – Land: IRLAND – Land: IRLAND – Riik: IIRIMAA – Χώρα: ΙΡΛΑΝΔIΑ – Country: IRELAND – País: IRLANDA – Pays: IRLANDE – Paese: IRLANDA – Valsts: ĪRIJA – Šalis: AIRIJA – Ország: ÍRORSZÁG – Pajjiż: IRLANDA – Land: IERLAND – Kraj: IRLANDIA – País: IRLANDA – Țara: IRLANDA – Krajina: ÍRSKO – Država: IRSKA – Maa: IRLANTI – Land: IRLAND
+#### Страна: ИРЛАНДИЯ – Země: IRSKO – Land: IRLAND – Land: IRLAND – Riik: IIRIMAA – Χώρα: ΙΡΛΑΝΔIΑ – Country: IRELAND – País: IRLANDA – Pays: IRLANDE – [►M12](http://publications.europa.eu/resource/celex/32013R0519) Zemlja: IRSKA – ◄ Paese: IRLANDA – Valsts: ĪRIJA – Šalis: AIRIJA – Ország: ÍRORSZÁG – Pajjiż: IRLANDA – Land: IERLAND – Kraj: IRLANDIA – País: IRLANDA – Țara: IRLANDA – Krajina: ÍRSKO – Država: IRSKA – Maa: IRLANTI – Land: IRLAND
 
 | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- |

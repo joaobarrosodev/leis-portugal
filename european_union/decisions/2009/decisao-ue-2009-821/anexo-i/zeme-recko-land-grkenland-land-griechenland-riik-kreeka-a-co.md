@@ -1,4 +1,4 @@
-#### Страна: ГЪРЦИЯ – Země: ŘECKO – Land: GRÆKENLAND – Land: GRIECHENLAND – Riik: KREEKA – Χώρα: ΕΛΛAΣ – Country: GREECE – País: GRECIA – Pays: GRÈCE – Paese: GRECIA – Valsts: GRIEĶIJA – Šalis: GRAIKIJA – Ország: GÖRÖGORSZÁG – Pajjiż: GREĊJA – Land: GRIEKENLAND – Kraj: GRECJA – País: GRÉCIA – Țara: GRECIA – Krajina: GRÉCKO – Država: GRČIJA – Maa: KREIKKA – Land: GREKLAND
+#### Страна: ГЪРЦИЯ – Země: ŘECKO – Land: GRÆKENLAND – Land: GRIECHENLAND – Riik: KREEKA – Χώρα: ΕΛΛAΣ – Country: GREECE – País: GRECIA – Pays: GRÈCE – [►M12](http://publications.europa.eu/resource/celex/32013R0519) Zemlja: GRČKA – ◄ Paese: GRECIA – Valsts: GRIEĶIJA – Šalis: GRAIKIJA – Ország: GÖRÖGORSZÁG – Pajjiż: GREĊJA – Land: GRIEKENLAND – Kraj: GRECJA – País: GRÉCIA – Țara: GRECIA – Krajina: GRÉCKO – Država: GRČIJA – Maa: KREIKKA – Land: GREKLAND
 
 | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- |

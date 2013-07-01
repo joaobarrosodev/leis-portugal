@@ -1,4 +1,4 @@
-#### Страна: ЛИТВА – Země: LITVA – Land: LITAUEN – Land: LITAUEN – Riik: LEEDU – Χώρα: ΛΙΘΟΥΑΝIΑ – Country: LITHUANIA – País: LITUANIA – Pays: LITUANIE – Paese: LITUANIA – Valsts: LIETUVA – Šalis: LIETUVA – Ország: LITVÁNIA – Pajjiż: LITWANJA – Land: LITOUWEN – Kraj: LITWA – País: LITUÂNIA – Țara: LITUANIA – Krajina: LITVA – Država: LITVA – Maa: LIETTUA – Land: LITAUEN
+#### Страна: ЛИТВА – Země: LITVA – Land: LITAUEN – Land: LITAUEN – Riik: LEEDU – Χώρα: ΛΙΘΟΥΑΝIΑ – Country: LITHUANIA – País: LITUANIA – Pays: LITUANIE – [►M12](http://publications.europa.eu/resource/celex/32013R0519) Zemlja: LITVA – ◄ Paese: LITUANIA – Valsts: LIETUVA – Šalis: LIETUVA – Ország: LITVÁNIA – Pajjiż: LITWANJA – Land: LITOUWEN – Kraj: LITWA – País: LITUÂNIA – Țara: LITUANIA – Krajina: LITVA – Država: LITVA – Maa: LIETTUA – Land: LITAUEN
 
 | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- |

@@ -1,4 +1,4 @@
-#### Страна: СЛОВАКИЯ – Země: SLOVENSKO – Land: SLOVAKIET – Land: SLOWAKEI – Riik: SLOVAKKIA – Χώρα: ΣΛΟΒΑΚIΑ – Country: SLOVAKIA – País: ESLOVAQUIA – Pays: SLOVAQUIE – Paese: SLOVACCHIA – Valsts: SLOVĀKIJA – Šalis: SLOVAKIJA – Ország: SZLOVÁKIA – Pajjiż: SLOVAKJA – Land: SLOWAKIJE – Kraj: SŁOWACJA – País: ESLOVÁQUIA – Țara: SLOVACIA – Krajina: SLOVENSKO – Država: SLOVAŠKA – Maa: SLOVAKIA – Land: SLOVAKIEN
+#### Страна: СЛОВАКИЯ – Země: SLOVENSKO – Land: SLOVAKIET – Land: SLOWAKEI – Riik: SLOVAKKIA – Χώρα: ΣΛΟΒΑΚIΑ – Country: SLOVAKIA – País: ESLOVAQUIA – Pays: SLOVAQUIE – [►M12](http://publications.europa.eu/resource/celex/32013R0519) Zemlja: SLOVAČKA – ◄ Paese: SLOVACCHIA – Valsts: SLOVĀKIJA – Šalis: SLOVAKIJA – Ország: SZLOVÁKIA – Pajjiż: SLOVAKJA – Land: SLOWAKIJE – Kraj: SŁOWACJA – País: ESLOVÁQUIA – Țara: SLOVACIA – Krajina: SLOVENSKO – Država: SLOVAŠKA – Maa: SLOVAKIA – Land: SLOVAKIEN
 
 | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- |

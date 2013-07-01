@@ -1,4 +1,4 @@
-#### Страна: ЛАТВИЯ – Země: LOTYŠSKO – Land: LETLAND – Land: LETTLAND – Riik: LÄTI – Χώρα: ΛΕΤΤΟΝIΑ – Country: LATVIA – Pais: LETONIA – Pays: LETTONIE – Paese: LETTONIA – Valsts: LATVIJA – Šalis: LATVIJA – Ország: LETTORSZÁG – Pajjiż: LATVJA – Land: LETLAND – Kraj: ŁOTWA – País: LETÓNIA – Țara: LETONIA – Krajina: LOTYŠSKO – Država: LATVIJA – Maa: LATVIA – Land: LETTLAND
+#### Страна: ЛАТВИЯ – Země: LOTYŠSKO – Land: LETLAND – Land: LETTLAND – Riik: LÄTI – Χώρα: ΛΕΤΤΟΝIΑ – Country: LATVIA – Pais: LETONIA – Pays: LETTONIE – [►M12](http://publications.europa.eu/resource/celex/32013R0519) Zemlja: LATVIJA – ◄ Paese: LETTONIA – Valsts: LATVIJA – Šalis: LATVIJA – Ország: LETTORSZÁG – Pajjiż: LATVJA – Land: LETLAND – Kraj: ŁOTWA – País: LETÓNIA – Țara: LETONIA – Krajina: LOTYŠSKO – Država: LATVIJA – Maa: LATVIA – Land: LETTLAND
 
 | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- |

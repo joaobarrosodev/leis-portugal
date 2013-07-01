@@ -1,4 +1,4 @@
-#### Страна: НИДЕРЛАНДИЯ – Země: NIZOZEMSKO – Land: NEDERLANDENE – Land: NIEDERLANDE – Riik: HOLLAND – Χώρα: ΚAΤΩ ΧΩΡΕΣ – Country: NETHERLANDS – País: PAÍSES BAJOS – Pays: PAYS-BAS – Paese: PAESI BASSI – Valsts: NĪDERLANDE – Šalis: NYDERLANDAI – Ország: HOLLANDIA – Pajjiż: OLANDA – Land: NEDERLAND – Kraj: NIDERLANDY – País: PAÍSES BAIXOS – Țara: ȚĂRILE DE JOS – Krajina: HOLANDSKO – Država: NIZOZEMSKA – Maa: ALANKOMAAT – Land: NEDERLÄNDERNA
+#### Страна: НИДЕРЛАНДИЯ – Země: NIZOZEMSKO – Land: NEDERLANDENE – Land: NIEDERLANDE – Riik: HOLLAND – Χώρα: ΚAΤΩ ΧΩΡΕΣ – Country: NETHERLANDS – País: PAÍSES BAJOS – Pays: PAYS-BAS – [►M12](http://publications.europa.eu/resource/celex/32013R0519) Zemlja: NIZOZEMSKA – ◄ Paese: PAESI BASSI – Valsts: NĪDERLANDE – Šalis: NYDERLANDAI – Ország: HOLLANDIA – Pajjiż: OLANDA – Land: NEDERLAND – Kraj: NIDERLANDY – País: PAÍSES BAIXOS – Țara: ȚĂRILE DE JOS – Krajina: HOLANDSKO – Država: NIZOZEMSKA – Maa: ALANKOMAAT – Land: NEDERLÄNDERNA
 
 | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- |

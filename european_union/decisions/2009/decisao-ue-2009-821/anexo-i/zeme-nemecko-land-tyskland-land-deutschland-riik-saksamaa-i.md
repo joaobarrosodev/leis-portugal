@@ -1,4 +1,4 @@
-#### Страна: ГЕРМАНИЯ – Země: NĚMECKO – Land: TYSKLAND – Land: DEUTSCHLAND – Riik: SAKSAMAA – Χώρα: ΓΕΡΜΑΝIΑ – Country: GERMANY – País: ALEMANIA – Pays: ALLEMAGNE – Paese: GERMANIA – Valsts: VĀCIJA – Šalis: VOKIETIJA – Ország: NÉMETORSZÁG – Pajjiż: ĠERMANJA – Land: DUITSLAND – Kraj: NIEMCY – País: ALEMANHA – Țara: GERMANIA – Krajina: NEMECKO – Država: NEMČIJA – Maa: SAKSA – Land: TYSKLAND
+#### Страна: ГЕРМАНИЯ – Země: NĚMECKO – Land: TYSKLAND – Land: DEUTSCHLAND – Riik: SAKSAMAA – Χώρα: ΓΕΡΜΑΝIΑ – Country: GERMANY – País: ALEMANIA – Pays: ALLEMAGNE – [►M12](http://publications.europa.eu/resource/celex/32013R0519) Zemlja: NJEMAČKA – ◄ Paese: GERMANIA – Valsts: VĀCIJA – Šalis: VOKIETIJA – Ország: NÉMETORSZÁG – Pajjiż: ĠERMANJA – Land: DUITSLAND – Kraj: NIEMCY – País: ALEMANHA – Țara: GERMANIA – Krajina: NEMECKO – Država: NEMČIJA – Maa: SAKSA – Land: TYSKLAND
 
 | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- |

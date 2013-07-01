@@ -1,4 +1,4 @@
-#### Страна: БЕЛГИЯ – Země: BELGIE – Land: BELGIEN – Land: BELGIEN – Riik: BELGIA – Χώρα: ΒΕΛΓΙΟ – Country: BELGIUM – País: BÉLGICA – Pays: BELGIQUE – Paese: BELGIO – Valsts: BEĻĢIJA – Šalis: BELGIJA – Ország: BELGIUM – Pajjiż: BELĠJU – Land: BELGIË – Kraj: BELGIA – País: BÉLGICA – Țara: BELGIA – Krajina: BELGICKO – Država: BELGIJA – Maa: BELGIA – Land: BELGIEN
+#### Страна: БЕЛГИЯ – Země: BELGIE – Land: BELGIEN – Land: BELGIEN – Riik: BELGIA – Χώρα: ΒΕΛΓΙΟ – Country: BELGIUM – País: BÉLGICA – Pays: BELGIQUE – [►M12](http://publications.europa.eu/resource/celex/32013R0519) Zemlja: BELGIJA – ◄ Paese: BELGIO – Valsts: BEĻĢIJA – Šalis: BELGIJA – Ország: BELGIUM – Pajjiż: BELĠJU – Land: BELGIË – Kraj: BELGIA – País: BÉLGICA – Țara: BELGIA – Krajina: BELGICKO – Država: BELGIJA – Maa: BELGIA – Land: BELGIEN
 
 | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- |

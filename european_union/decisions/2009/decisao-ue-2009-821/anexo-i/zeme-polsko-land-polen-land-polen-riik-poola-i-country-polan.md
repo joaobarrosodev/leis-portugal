@@ -1,4 +1,4 @@
-#### Страна: ПОЛША – Země: POLSKO – Land: POLEN – Land: POLEN – Riik: POOLA – Χώρα: ΠΟΛΩΝIΑ – Country: POLAND – País: POLONIA – Pays: POLOGNE – Paese: POLONIA – Valsts: POLIJA – Šalis: LENKIJA – Ország: LENGYELORSZÁG – Pajjiż: POLONJA – Land: POLEN – Kraj: POLSKA – País: POLÓNIA – Țara: POLONIA – Krajina: POĽSKO – Država: POLJSKA – Maa: PUOLA – Land: POLEN
+#### Страна: ПОЛША – Země: POLSKO – Land: POLEN – Land: POLEN – Riik: POOLA – Χώρα: ΠΟΛΩΝIΑ – Country: POLAND – País: POLONIA – Pays: POLOGNE – [►M12](http://publications.europa.eu/resource/celex/32013R0519) Zemlja: POLJSKA – ◄ Paese: POLONIA – Valsts: POLIJA – Šalis: LENKIJA – Ország: LENGYELORSZÁG – Pajjiż: POLONJA – Land: POLEN – Kraj: POLSKA – País: POLÓNIA – Țara: POLONIA – Krajina: POĽSKO – Država: POLJSKA – Maa: PUOLA – Land: POLEN
 
 | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- |

@@ -1,4 +1,4 @@
-#### Страна: АВСТРИЯ – Země: RAKOUSKO – Land: ØSTRIG – Land: ÖSTERREICH – Riik: AUSTRIA – Χώρα: ΑΥΣΤΡIΑ – Country: AUSTRIA – País: AUSTRIA – Pays: AUTRICHE – Paese: AUSTRIA – Valsts: AUSTRIJA – Šalis: AUSTRIJA – Ország: AUSZTRIA – Pajjiż: AWSTRIJA – Land: OOSTENRIJK – Kraj: AUSTRIA – País: ÁUSTRIA – Țara: AUSTRIA – Krajina: RAKÚSKO – Država: AVSTRIJA – Maa: ITÄVALTA – Land: ÖSTERRIKE
+#### Страна: АВСТРИЯ – Země: RAKOUSKO – Land: ØSTRIG – Land: ÖSTERREICH – Riik: AUSTRIA – Χώρα: ΑΥΣΤΡIΑ – Country: AUSTRIA – País: AUSTRIA – Pays: AUTRICHE – [►M12](http://publications.europa.eu/resource/celex/32013R0519) Zemlja: AUSTRIJA – ◄ Paese: AUSTRIA – Valsts: AUSTRIJA – Šalis: AUSTRIJA – Ország: AUSZTRIA – Pajjiż: AWSTRIJA – Land: OOSTENRIJK – Kraj: AUSTRIA – País: ÁUSTRIA – Țara: AUSTRIA – Krajina: RAKÚSKO – Država: AVSTRIJA – Maa: ITÄVALTA – Land: ÖSTERRIKE
 
 | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- |

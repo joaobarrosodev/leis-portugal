@@ -1,4 +1,4 @@
-#### Страна: ФРАНЦИЯ – Země: FRANCIE – Land: FRANKRIG – Land: FRANKREICH – Riik: PRANTSUSMAA – Χώρα: ΓΑΛΛIΑ – Country: FRANCE – País: FRANCIA – Pays: FRANCE – Paese: FRANCIA – Valsts: FRANCIJA – Šalis: PRANCŪZIJA – Ország: FRANCIAORSZÁG – Pajjiż: FRANZA – Land: FRANKRIJK – Kraj: FRANCJA – País: FRANÇA – Țara: FRANȚA – Krajina: FRANCÚZSKO – Država: FRANCIJA – Maa: RANSKA – Land: FRANKRIKE
+#### Страна: ФРАНЦИЯ – Země: FRANCIE – Land: FRANKRIG – Land: FRANKREICH – Riik: PRANTSUSMAA – Χώρα: ΓΑΛΛIΑ – Country: FRANCE – País: FRANCIA – Pays: FRANCE – [►M12](http://publications.europa.eu/resource/celex/32013R0519) Zemlja: FRANCUSKA – ◄ Paese: FRANCIA – Valsts: FRANCIJA – Šalis: PRANCŪZIJA – Ország: FRANCIAORSZÁG – Pajjiż: FRANZA – Land: FRANKRIJK – Kraj: FRANCJA – País: FRANÇA – Țara: FRANȚA – Krajina: FRANCÚZSKO – Država: FRANCIJA – Maa: RANSKA – Land: FRANKRIKE
 
 | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- |
@@ -51,4 +51,3 @@
 | Toulouse-Blagnac | FR TLS 4 | A |  | HC-T(1)(2), HC-NT(2), NHC(2) | O |
 | [▼M2](http://publications.europa.eu/resource/celex/32009D0870) |  |  |  |  |  |
 | Vatry | FR VRY 4 | A |  | HC-T(CH)(1)(2), NHC-NT(2) |  |
-| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |

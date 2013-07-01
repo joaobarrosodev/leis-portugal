@@ -1,4 +1,4 @@
-#### Страна: ПОРТУГАЛИЯ - Země: PORTUGALSKO – Land: PORTUGAL – Land: PORTUGAL – Riik: PORTUGAL – Χώρα: ΠΟΡΤΟΓΑΛIΑ – Country: PORTUGAL – País: PORTUGAL – Pays: PORTUGAL – Paese: PORTOGALLO – Valsts: PORTUGĀLE – Šalis: PORTUGALIJA – Ország: PORTUGÁLIA – Pajjiż: PORTUGALL – Land: PORTUGAL – Kraj: PORTUGALIA – País: PORTUGAL – Țara: PORTUGALIA – Krajina: PORTUGALSKO – Država: PORTUGALSKA – Maa: PORTUGALI – Land: PORTUGAL
+#### Страна: ПОРТУГАЛИЯ - Země: PORTUGALSKO – Land: PORTUGAL – Land: PORTUGAL – Riik: PORTUGAL – Χώρα: ΠΟΡΤΟΓΑΛIΑ – Country: PORTUGAL – País: PORTUGAL – Pays: PORTUGAL – [►M12](http://publications.europa.eu/resource/celex/32013R0519) Zemlja: PORTUGAL – ◄ Paese: PORTOGALLO – Valsts: PORTUGĀLE – Šalis: PORTUGALIJA – Ország: PORTUGÁLIA – Pajjiż: PORTUGALL – Land: PORTUGAL – Kraj: PORTUGALIA – País: PORTUGAL – Țara: PORTUGALIA – Krajina: PORTUGALSKO – Država: PORTUGALSKA – Maa: PORTUGALI – Land: PORTUGAL
 
 | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- |
