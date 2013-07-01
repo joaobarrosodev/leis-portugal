@@ -1,19 +1,17 @@
-### Países Baixos
+#### Países Baixos
 
-Por hectolitro de álcool etílico:
+Por hectolitro de etanol absoluto:
 
-5 litros de uma mistura, consistindo em:
+5 litros de uma mistura que consiste em:
 
 — 60 %, em volume, de metanol,
 
-— 11 %, em volume, de óleo de fusel (um concentrado de produtos derivados da destilação do álcool),
-
 — 20 %, em volume, de acetona,
+
+— 11 %, em volume, de óleo de fusel (um concentrado de subprodutos derivados da destilação do álcool),
 
 — 8 %, em volume, de água,
 
-— 0,5 %, em volume, de butanol,
+— 0,5 %, em volume, de metiletilcetona (MEK),
 
-— 0,5 %, em volume, de formalina (uma solução aquosa de 37 %, em massa, de formaldeído),
-
-juntamente com corante, cuja quantidade e componentes devem preencher as condições estabelecidas pelo Serviço de Química do Serviço Fiscal.
+— 0,5 %, em volume, de formalina (uma solução aquosa de 37 %, em peso, de formaldeído).

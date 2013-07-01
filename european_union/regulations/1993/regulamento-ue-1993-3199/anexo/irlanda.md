@@ -1,13 +1,17 @@
-### Irlanda
+#### Irlanda
 
-Álcool desnaturado:
+A base consiste numa mistura de:
 
-— 9,5 % de «wood naphtha»,
+— 90 %, em volume, de etanol,
 
-— 0,5 % de piridina em bruto,
+— 9,5 %, em volume, de nafta de madeira,
 
-— 0,025 onças de corante de violeta de metilo (por cada 100 galões de álcool etílico puro),
+— 0,5 %, em volume, de piridina em bruto.
 
-— 0,375 % de petróleo.
+A cada 10 hectolitros da base, acrescentar:
 
-*NB:* A «wood naphtha» e a piridina em bruto podem substituídas por 10 % de álcool metílico.
+— 3,75 litros de nafta mineral (petróleo),
+
+— 1,5 gramas de violeta de metilo.
+
+*Nota:* Os componentes de nafta de madeira e de piridina em bruto da base podem ser substituídos por 10 %, em volume, de metanol.

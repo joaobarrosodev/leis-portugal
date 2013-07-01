@@ -1,9 +1,11 @@
-### Finlândia
+#### Finlândia
 
-Por hectolitro de álcool etílico:
+Por hectolitro de etanol absoluto, uma das seguintes formulações:
 
-— 2 litros de metiletilcetona e 3 litros de metilisobutilcetona,
+2 litros de metiletilcetona (MEK),
 
-— 2 litros de acetona e 3 litros de metilisobutilcetona,
+3 litros de metilisobutilcetona.
 
-— 3 litros de acetona e 2 gramas de benzoato de denatónio.
+2 litros de acetona,
+
+3 litros de metilisobutilcetona.

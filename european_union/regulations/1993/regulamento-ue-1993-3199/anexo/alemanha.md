@@ -1,19 +1,13 @@
-### Alemanha
+#### Alemanha
 
-Por hectolitro de álcool puro:
+Por hectolitro de etanol absoluto:
 
-1. 0,75 litro de metiletilcetona, consistindo em:
+1 litro de mistura de cetona, que consiste em:
 
-— 95 % a 96 % em massa, de metiletilcetona,
+— 95 % a 96 %, em peso, de metiletilcetona (MEK),
 
-— 2,5 % a 3 % em massa, de metilisopropilcetona,
+— 2,5 % a 3 %, em peso, de metilisopropilcetona (3-metil-2-butanona),
 
-— 1,5 % a 2 % em massa, de etilisoamilcetona (5-metil-3-heptanon),
+— 1,5 % a 2 %, em peso, de etil-*sec*-amilcetona (5- metil – 3 – heptanona),
 
-2. 1 litro de metiletilcetona, consistindo em:
-
-— 95 % a 96 % em massa, de metiletilcetona,
-
-— 2,5 % a 3 % em massa, de metilisopropilcetona,
-
-— 1,5 % a 2 % em massa, de etilisoamilcetona (5-metil-heptanon),
+juntamente com um grama de benzoato de denatónio.

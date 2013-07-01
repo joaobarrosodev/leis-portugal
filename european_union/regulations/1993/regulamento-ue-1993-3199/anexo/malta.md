@@ -1,17 +1,15 @@
-### Malta
+#### Malta
 
-Álcool desnaturado mineralizado —
+A base consiste numa mistura de:
 
-Base:
+— 90 %, em volume, de etanol,
 
-Etanol a 90 % vol
+— 9,5 %, em volume, de nafta de madeira,
 
-9,5 %, em volume, de metanol e
+— 0,5 %, em volume, de piridina em bruto.
 
-0,5 %, em volume, de piridina em bruto
+A cada 10 hectolitros da base, acrescentar:
 
-Sendo adicionados a cada 1 000 litros de base:
+— 3,75 litros de nafta mineral (petróleo),
 
-— 3,75 litros de petróleo e ainda
-
-— 1,50 ppm de violeta de metilo.
+— 1,5 gramas de violeta de metilo.

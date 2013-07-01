@@ -6,31 +6,43 @@
 
 [Artigo 2.º](artigo-0002.md)
 
-## ANEXO
+[ANEXO](anexo/anexo.md)
 
-[Bélgica](anexo/belgica.md)
+[I. Processo de desnaturação utilizado em todos os Estados-Membros](anexo/i-processo-de-desnaturacao-utilizado-em-todos-os-estados-mem.md)
 
-[Dinamarca](anexo/dinamarca.md)
+### II. Processos de desnaturação adicionais utilizados em determinados Estados-Membros
+
+[República Checa](anexo/republica-checa.md)
 
 [Alemanha](anexo/alemanha.md)
 
-[Grécia](anexo/grecia.md)
-
-[Espanha](anexo/espanha.md)
-
-[França](anexo/franca.md)
+[Estónia](anexo/estonia.md)
 
 [Irlanda](anexo/irlanda.md)
 
+[Grécia](anexo/grecia.md)
+
 [Itália](anexo/italia.md)
 
-[Luxemburgo](anexo/luxemburgo.md)
+[Letónia](anexo/letonia.md)
+
+[Lituânia](anexo/lituania.md)
+
+[Hungria](anexo/hungria.md)
+
+[Malta](anexo/malta.md)
 
 [Países Baixos](anexo/paises-baixos.md)
 
 [Áustria](anexo/austria.md)
 
-[Portugal](anexo/portugal.md)
+[Polónia](anexo/polonia.md)
+
+[Roménia](anexo/romenia.md)
+
+[Eslovénia](anexo/eslovenia.md)
+
+[Eslováquia](anexo/eslovaquia.md)
 
 [Finlândia](anexo/finlandia.md)
 
@@ -38,54 +50,10 @@
 
 [Reino Unido](anexo/reino-unido.md)
 
-[Chipre](anexo/chipre.md)
-
-[República Checa](anexo/republica-checa.md)
-
-[Estónia](anexo/estonia.md)
-
-[Hungria](anexo/hungria.md)
-
-[Letónia](anexo/letonia.md)
-
-[Lituânia](anexo/lituania.md)
-
-[Malta](anexo/malta.md)
-
-[Polónia](anexo/polonia.md)
-
-[Eslováquia](anexo/eslovaquia.md)
-
-[Eslovénia](anexo/eslovenia.md)
-
-[Bulgária](anexo/bulgaria.md)
-
-[Roménia](anexo/romenia.md)
-
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/0fb8e334-9889-4918-a45c-38c23ac6666c.0018.03/DOC_1#src.E0001)) JO n.º L 316 de 31. 10. 1992, p. 21.
+> ([^1^](http://publications.europa.eu/resource/cellar/67f74c68-d5aa-439e-99fd-502bf6f49fe2.0018.03/DOC_1#src.E0001)) JO n.º L 316 de 31. 10. 1992, p. 21.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/0fb8e334-9889-4918-a45c-38c23ac6666c.0018.03/DOC_1#src.E0002)) JO n.º L 76 de 23. 3. 1992, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/67f74c68-d5aa-439e-99fd-502bf6f49fe2.0018.03/DOC_1#src.E0002)) JO n.º L 76 de 23. 3. 1992, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/0fb8e334-9889-4918-a45c-38c23ac6666c.0018.03/DOC_1#src.E0003)) JO n.º L 390 de 31. 12. 1992, p. 124.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/0fb8e334-9889-4918-a45c-38c23ac6666c.0018.03/DOC_1#src.E0004)) A «wood naphtha» é um produto eventualmente de síntese, capaz de conferir a uma mistura de 5 % de «wood naphtha» e 95 % de álcool etílico propriedades que a tornam imprópria para consumo como bebida. Tal é obtido mediante a produção de uma «mistura» relativamente complexa mas extável estável de substâncias que não podem ser facilmente eliminadas do álcool metílico
-
-> Composição da «wood naphtha»:
-
-> Não existe uma lista obrigatória de componentes, mas a «wood naphtha» de síntese autorizada contém todos ou algunsdos seguintes elementos:
-
-> — piridina,
-
-> — bases pirídicas,
-
-> — álcool alílico,
-
-> — crotomaldeído,
-
-> — picoleno,
-
-> — benzoato de denatónio,
-
-> — álcool metílico.
+> ([^3^](http://publications.europa.eu/resource/cellar/67f74c68-d5aa-439e-99fd-502bf6f49fe2.0018.03/DOC_1#src.E0003)) JO n.º L 390 de 31. 12. 1992, p. 124.

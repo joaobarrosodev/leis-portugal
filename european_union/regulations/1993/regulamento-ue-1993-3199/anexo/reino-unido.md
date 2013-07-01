@@ -1,15 +1,17 @@
-### Reino Unido
+#### Reino Unido
 
-Base:
+A base consiste numa mistura de:
 
-— 90 % em massa, de etanol,
+— 90 %, em volume, de etanol,
 
-— 9,5 %, em volume, de «wood naphtha» ([^4^](http://publications.europa.eu/resource/cellar/0fb8e334-9889-4918-a45c-38c23ac6666c.0018.03/DOC_1#E0004)) e
+— 9,5 %, em volume, de nafta de madeira,
 
 — 0,5 %, em volume, de piridina em bruto.
 
-Sendo acrescentados a cada 1 000 litros desta mistura:
+A cada 10 hectolitros da base, acrescentar:
 
-— 3,75 litros de nafta mineral (petróleo), e
+— 3,75 litros de nafta mineral (petróleo),
 
-— 1,5 ppm de violeta de metil.
+— 1,5 gramas de violeta de metilo (C.I. n.º 42555).
+
+---

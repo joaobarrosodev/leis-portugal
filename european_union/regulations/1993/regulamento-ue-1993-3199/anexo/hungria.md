@@ -1,13 +1,9 @@
-### Hungria
+#### Hungria
 
-Os produtos alcoólicos podem ser considerados álcool desnaturado (obtido por desnaturação) se contiverem, relativamente à sua quantidade de álcool etílico puro, pelo menos:
+Os produtos alcoólicos por referência à sua quantidade de álcool puro contêm, pelo menos, uma das seguintes formulações:
 
-a) 2 %, em massa, de metiletilcetona, 3 %, em massa, de metilisobutilcetona e 0,001 %, em massa, de benzoato de denatónio; ou
+a) 2 %, em peso, de metiletilcetona (MEK), 3 %, em peso, de metilisobutilcetona e 0,001 %, em peso, de benzoato de denatónio;
 
-b) 1 %, em massa, de metiletilcetona e 0,001 %, em massa, de benzoato de denatónio; ou
+b) 1 %, em peso, de metiletilcetona (MEK) e 0,001 %, em peso, de benzoato de denatónio;
 
-c) 2 %, em massa, de álcool isopropílico, 1 %, em massa, de álcool terbutílico e 0,001 %, em massa, de benzoato de denatónio
-
-e o seu teor alcoólico não for inferior a 92 % vol.
-
-Só podem ser considerados produtos desnaturados os produtos químicos cuja qualidade seja comprovada por certificados de análise.
+c) 2 %, em peso, de álcool isopropílico, 1 %, em peso, de álcool *terc*-butílico e 0,001 %, em peso, de benzoato de denatónio.

@@ -1,19 +1,19 @@
-### Polónia
+#### Polónia
 
-Por hectolitro de álcool puro:
+Por hectolitro de etanol absoluto, uma das seguintes formulações:
 
-1) 0,75 litros de metiletilcetona, constituído por
+1. 0,75 litros de mistura de cetona, que consiste em:
 
-— 95 % a 96 %, em massa, de metiletilcetona,
+— 95 % a 96 %, em peso, de metiletilcetona (MEK),
 
-— 2,5 % a 3 %, em massa, de metilisopropilcetona,
+— 2,5 % a 3 %, em peso, de metilisopropilcetona,
 
-— 1,5 % a 2 %, em massa, de etilisoamilcetona (5-metil-3-heptanona)
+— 1,5 % a 2 %, em peso, de etil-*sec*-amilcetona,
 
-2) Um litro de metiletilcetona, constituído por
+2. 1 litro de mistura de cetona, que consiste em:
 
-— 95 % a 96 %, em massa, de metiletilcetona,
+— 95 % a 96 %, em peso, de metiletilcetona (MEK),
 
-— 2,5 % a 3 %, em massa, de metilisopropilcetona,
+— 2,5 % a 3 %, em peso, de metilisopropilcetona,
 
-— 1,5 % a 2 %, em massa, de etilisoamilcetona (5-metil-3-heptanona),
+— 1,5 % a 2 %, em peso, de etil-*sec*-amilcetona,

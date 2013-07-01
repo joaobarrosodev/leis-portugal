@@ -1,7 +1,7 @@
-### Suécia
+#### Suécia
 
-Por hectolitro de álcool etílico:
+Por hectolitro de etanol absoluto:
 
-— 2 litros de metiletilcetona e
+— 3 litros de metilisobutilcetona,
 
-— 3 litros de metilisobutilcetona.
+— 2 litros de metiletilcetona (MEK).

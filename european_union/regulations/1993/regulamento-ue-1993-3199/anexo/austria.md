@@ -1,17 +1,13 @@
-### Áustria
+#### Áustria
 
-1. Por hectolitro de álcool etílico:
+Por hectolitro de etanol absoluto:
 
-— 0,5 kg de óleo de fusel (um subproduto da rectificação do álcool),
+1 litro de mistura de cetona, que consiste em:
 
-— 0.05 kg de gasóleo correspondente ao código NC 2710, e
+— 95 % a 96 %, em peso, de metiletilcetona (MEK),
 
-— 1 kg de metiletilcetona.
+— 2,5 % a 3 %, em peso, de metilisopropilcetona,
 
-2. Por hectolitro de álcool etílico de produtos de cauda da destilação, enquanto subprodutos da rectificação do álcool de origem agrícola:
+— 1,5 % a 2 %, em peso, de etil-*sec*-amilcetona,
 
-— 1 kg de óleo de fusel (um subproduto da rectificação do álcool),
-
-— 0,01 kg de gasóleo correspondente ao código NC 2710, e
-
-— 0,2 kg de metiletilcetona.
+juntamente com um grama de benzoato de denatónio.

@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-01-29 | REGULAMENTO (CE) N. o 67/2008 |
 | 2008-09-01 | REGULAMENTO (CE) N. o 849/2008 |
 | 2011-08-06 | REGULAMENTO DE EXECUÇÃO (UE) N. o 767/2011 |
+| 2013-07-01 | REGULAMENTO DE EXECUÇÃO (UE) N. o 162/2013 |

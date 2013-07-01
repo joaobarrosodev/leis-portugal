@@ -1,29 +1,27 @@
-### Letónia
+#### Letónia
 
-Quantidade mínima por hectolitro de álcool:
+1. Por hectolitro de etanol absoluto, uma das seguintes formulações:
 
-1. Mistura das seguintes substâncias:
+a) no mínimo:
 
 — 9 litros de álcool isopropílico,
 
 — 1 litro de acetona,
 
-— 0,4 gramas de azul de metileno ou azul de timol ou violeta de metilo;
+— 0,4 gramas de azul de metileno ou azul de timol ou violeta de cristal;
 
-2. Mistura das seguintes substâncias:
+b) no mínimo:
 
-— 2 litros de metiletilcetona,
+— 3 litros de metilisobutilcetona,
 
-— 3 litros de metilisobutilcetona;
+— 2 litros de metiletilcetona (MEK);
 
-3. Mistura das seguintes substâncias:
+c) no mínimo:
 
 — 3 litros de acetona,
 
 — 2 gramas de benzoato de denatónio;
 
-4. 10 litros de acetato de etilo.
+d) no mínimo, 10 litros de acetato de etilo.
 
-Quantidade mínima por hectolitro de álcool etílico desidratado (contendo, no máximo, 0,5 % de água):
-
-1. Mínimo 5 litros e máximo 7 litros de éter de petróleo ou petróleo.
+2. Por hectolitro de álcool etílico desidratado (contendo não mais de 0,5 % de água):

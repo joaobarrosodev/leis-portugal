@@ -1,11 +1,9 @@
-### Eslovénia
+#### Eslovénia
 
-Por hectolitro de álcool etílico puro:
+Por hectolitro de etanol absoluto:
 
-— 1 580 g de álcool isopropílico e
+— 1 580 gramas de álcool isopropílico,
 
-— 790 g de álcool terbutílico e
+— 790 gramas de álcool *terc*-butílico,
 
-— 0,79 g de benzoato de denatónio.
-
----
+— 0,79 gramas de benzoato de denatónio.

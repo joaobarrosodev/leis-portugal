@@ -1,13 +1,15 @@
-### Grécia
+#### Grécia
 
-Álcool etílico de baixa qualidade (destilados de cabeça e de cauda), com teor alcoólico volúmico não inferior a 93 % e não superior a 96 %, ao qual são adicionadas as seguintes substâncias por hectolitro de álcool hidratado a 93 % (vol.):
+Apenas pode ser desnaturado álcool de qualidade inferior (destilados de cabeça e de cauda), com teor alcoólico volúmico não inferior a 93 % e não superior a 96 %.
 
-— metanol: 2 litros,
+Por hectolitro de álcool hidratado a 93 % volume são adicionadas as seguintes substâncias:
 
-— essência de terebintina: 1 litro,
+— 2 litros de metanol,
 
-— petróleo de iluminação: 0,50 litros,
+— 1 litro de essência de terebintina,
 
-— azul de metileno: 0,40 gramas.
+— 0,50 litros de petróleo de iluminação,
 
-À temperatura de 20 ºC, o produto final, no seu estado inalterado, deverá atingir 93 % (vol.).
+— 0,40 gramas de azul de metileno.
+
+À temperatura de 20 °C, o produto final, no seu estado inalterado, deverá atingir 93 % de volume.

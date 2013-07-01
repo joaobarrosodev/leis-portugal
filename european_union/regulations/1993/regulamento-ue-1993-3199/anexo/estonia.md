@@ -1,9 +1,7 @@
-### Estónia
+#### Estónia
 
-Por hectolitro de álcool etílico:
+Por hectolitro de etanol absoluto:
 
-1) 2 litros de metiletilcetona e 3 litros de metilisobutilcetona;
+— 3 litros de acetona,
 
-2) 2 litros de acetona e 3 litros de metilisobutilcetona;
-
-3) 3 litros de acetona e 2 gramas de benzoato de denatónio.
+— 2 gramas de benzoato de denatónio.
