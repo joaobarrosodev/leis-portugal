@@ -54,7 +54,7 @@
 
 ## ANEXO II
 
-[A. LABORATORIO COMUNITARIO DE REFERENCIA DE LA FIEBRE CATARRAL OVINAEF-REFERENCELABORATORIUM FOR BLUETONGUEGEMEINSCHAFTLICHES REFERENZLABORATORIUM FÜR DIE BLAUZUNGENKRANKHEITΚΟΙΝΟΤΙΚΟ ΕΡΓΑΣΤΗΡΙΟ ΑΝΑΦΟΡΑΣ ΓΙΑ ΤΟΝ ΚΑΤΑΡΡΟΪΚΟ ΠΥΡΕΤΟ ΤΟΥ ΠΡΟΒΑΤΟΥCOMMUNITY REFERENCE LABORATORY FOR BLUETONGUELABORATOIRE COMMUNAUTAIRE DE RÉFÉRENCE POUR LA FIÈVRE CATARRHALE DU MOUTONLABORATORIO COMUNITARIO DI RIFERIMENTO PER LA FEBBRE CATARRALE DEGLI OVINICOMMUNAUTAIR REFERENTIELABORATORIUM VOOR BLUETONGUELABORATÓRIO COMUNITÁRIO DE REFERÊNCIA EM RELAÇÃO À FEBRE CATARRAL OVINALAMPAAN BLUETONGUE-TAUTIA VARTEN NIMETTY YHTEISÖN VERTAILULABORATORIOGEMENSKAPENS REFERENSLABORATORIUM FÖR BLUETONGUE](anexo-ii/a-laboratorio-comunitario-de-referencia-de-la-fiebre-catarra.md)
+[A. LABORATORIO COMUNITARIO DE REFERENCIA DE LA FIEBRE CATARRAL OVINAEF-REFERENCELABORATORIUM FOR BLUETONGUEGEMEINSCHAFTLICHES REFERENZLABORATORIUM FÜR DIE BLAUZUNGENKRANKHEITΚΟΙΝΟΤΙΚΟ ΕΡΓΑΣΤΗΡΙΟ ΑΝΑΦΟΡΑΣ ΓΙΑ ΤΟΝ ΚΑΤΑΡΡΟΪΚΟ ΠΥΡΕΤΟ ΤΟΥ ΠΡΟΒΑΤΟΥCOMMUNITY REFERENCE LABORATORY FOR BLUETONGUELABORATOIRE COMMUNAUTAIRE DE RÉFÉRENCE POUR LA FIÈVRE CATARRHALE DU MOUTON►M6 REFERENTNI LABORATORIJ ZAJEDNICE ZA BOLEST PLAVOG JEZIKA◄LABORATORIO COMUNITARIO DI RIFERIMENTO PER LA FEBBRE CATARRALE DEGLI OVINICOMMUNAUTAIR REFERENTIELABORATORIUM VOOR BLUETONGUELABORATÓRIO COMUNITÁRIO DE REFERÊNCIA EM RELAÇÃO À FEBRE CATARRAL OVINALAMPAAN BLUETONGUE-TAUTIA VARTEN NIMETTY YHTEISÖN VERTAILULABORATORIOGEMENSKAPENS REFERENSLABORATORIUM FÖR BLUETONGUE](anexo-ii/a-laboratorio-comunitario-de-referencia-de-la-fiebre-catarra.md)
 
 [B. FUNÇÕES DO LABORATÓRIO COMUNITÁRIO DE REFERÊNCIA DA FEBRE CATARRAL OVINA](anexo-ii/b-funcoes-do-laboratorio-comunitario-de-referencia-da-febre.md)
 
@@ -64,12 +64,12 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/89463065-59c2-47d9-90ce-7f08045c891d.0018.03/DOC_1#src.E0001)) JO L 62 de 15.3.1993, p. 69. Directiva alterada pelo Acto de Adesão de 1994.
+> ([^1^](http://publications.europa.eu/resource/cellar/d4e6f801-9b76-4b08-a116-a5c90b62b55d.0018.04/DOC_1#src.E0001)) JO L 62 de 15.3.1993, p. 69. Directiva alterada pelo Acto de Adesão de 1994.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/89463065-59c2-47d9-90ce-7f08045c891d.0018.03/DOC_1#src.E0002)) JO L 157 de 10.6.1992, p. 19. Directiva alterada pelo Acto de Adesão de 1994.
+> ([^2^](http://publications.europa.eu/resource/cellar/d4e6f801-9b76-4b08-a116-a5c90b62b55d.0018.04/DOC_1#src.E0002)) JO L 157 de 10.6.1992, p. 19. Directiva alterada pelo Acto de Adesão de 1994.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/89463065-59c2-47d9-90ce-7f08045c891d.0018.03/DOC_1#src.E0003)) JO L 224 de 18.8.1990, p. 19. Decisão com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1258/1999 (JO L 160 de 26.6.1999, p. 103).
+> ([^3^](http://publications.europa.eu/resource/cellar/d4e6f801-9b76-4b08-a116-a5c90b62b55d.0018.04/DOC_1#src.E0003)) JO L 224 de 18.8.1990, p. 19. Decisão com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1258/1999 (JO L 160 de 26.6.1999, p. 103).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/89463065-59c2-47d9-90ce-7f08045c891d.0018.03/DOC_1#src.E0004)) JO L 363 de 27.12.1990, p. 51. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 1994.
+> ([^4^](http://publications.europa.eu/resource/cellar/d4e6f801-9b76-4b08-a116-a5c90b62b55d.0018.04/DOC_1#src.E0004)) JO L 363 de 27.12.1990, p. 51. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 1994.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/89463065-59c2-47d9-90ce-7f08045c891d.0018.03/DOC_1#src.E0005)) JO L 184 de 17.7.1999, p. 2.
+> ([^5^](http://publications.europa.eu/resource/cellar/d4e6f801-9b76-4b08-a116-a5c90b62b55d.0018.04/DOC_1#src.E0005)) JO L 184 de 17.7.1999, p. 2.

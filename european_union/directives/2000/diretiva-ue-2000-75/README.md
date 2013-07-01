@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-11-13 | DECISÃO DA COMISSÃO de 7 de Novembro de 2007 |
 | 2008-09-03 | DIRECTIVA 2008/73/CE |
 | 2012-03-22 | DIRETIVA 2012/5/UE |
+| 2013-07-01 | DIRETIVA 2013/20/UE DO CONSELHO de 13 de maio de 2013 |
