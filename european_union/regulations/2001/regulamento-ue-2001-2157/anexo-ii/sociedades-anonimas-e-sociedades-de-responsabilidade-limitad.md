@@ -54,6 +54,12 @@ la société anonyme
 
 la société à responsabilité limitée.
 
+CROÁCIA:
+
+dioničko društvo
+
+društvo s ograničenom odgovornošću.
+
 IRLANDA:
 
 public companies limited by shares

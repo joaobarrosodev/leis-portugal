@@ -38,6 +38,10 @@ FRANÇA:
 
 la société anonyme.
 
+CROÁCIA:
+
+dioničko društvo.
+
 IRLANDA:
 
 public companies limited by shares
