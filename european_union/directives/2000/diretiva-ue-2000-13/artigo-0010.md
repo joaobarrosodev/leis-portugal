@@ -22,6 +22,8 @@
 
 — em francês: «à consommer jusqu'au»,
 
+— em croata: «upotrijebiti do»,
+
 — em italiano: «da consumare entro»,
 
 — em letão: «izlietot līdz»,

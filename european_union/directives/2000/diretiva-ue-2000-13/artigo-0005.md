@@ -14,90 +14,48 @@ c) Em casos excepcionais, quando as disposições da alínea b) não forem sufic
 
 Todo o género alimentício que tenha sido tratado por radiação ionizante deve ostentar uma das seguintes menções:
 
-— em búlgaro:
+— em búlgaro: «облъчено» ou «обработено с йонизиращо лъчение»,
 
-— «облъчено» ou «обработено с йонизиращо лъчение»,
+— em espanhol: «irradiado» ou «tratado con radiación ionizante»,
 
-— em espanhol:
+— em checo: «ozářeno» ou «ošetřeno ionizujícím zářením»,
 
-— «irradiado» ou «tratado con radiación ionizante»,
+— em dinamarquês: «bestrålet/…» ou «strålekonserveret» ou «behandlet med ioniserende stråling» ou «konserveret med ioniserende stråling»,
 
-— em checo:
+— em alemão: «bestrahlt» ou «mit ionisierenden Strahlen behandelt»,
 
-— «ozářeno» ou «ošetřeno ionizujícím zářením»,
+— em estónio: «kiiritatud» ou «töödeldud ioniseeriva kiirgusega»,
 
-— em dinamarquês:
+— em grego: «επεξεργασμένο με ιονίζουσα ακτινοβολία» ou «ακτινοβολημένο»,
 
-— «bestrålet/…» ou «strålekonserveret» ou «behandlet med ioniserende stråling» ou «konserveret med ioniserende stråling»,
+— em inglês: «irradiated» ou «treated with ionising radiation»,
 
-— em alemão:
+— em francês: «traité par rayonnements ionisants» ou «traité par ionisation»,
 
-— «bestrahlt» ou «mit ionisierenden Strahlen behandelt»,
+— em croata: «konzervirano zračenjem» ou «podvrgnuto ionizirajućem zračenju»,
 
-— em estónio:
+— em italiano: «irradiato» ou «trattato con radiazioni ionizzanti»,
 
-— «kiiritatud» ou «töödeldud ioniseeriva kiirgusega»,
+— em letão: «apstarots» ou «apstrādāts ar jonizējoðo starojumu»,
 
-— em grego:
+— em lituano: «apšvitinta» ou «apdorota jonizuojančiąja spinduliuote»,
 
-— «επεξεργασμένο με ιονίζουσα ακτινοβολία» ou «ακτινοβολημένο»,
+— em húngaro: «sugárkezelt» ou «ionizáló energiával kezelt»,
 
-— em inglês:
+— em maltês: «ittrattat bir-radjazzjoni» ou «ittrattat b'radjazzjoni jonizzanti»,
 
-— «irradiated» ou «treated with ionising radiation»,
+— em neerlandês: «doorstraald» ou «door bestraling behandeld» ou «met ioniserende stralen behandeld»,
 
-— em francês:
+— em polaco: «napromieniony» ou «poddany działaniu promieniowania jonizującego»,
 
-— «traité par rayonnements ionisants» ou «traité par ionisation»,
+— em português: «irradiado» ou «tratado por irradiação» ou «tratado por radiação ionizante»,
 
-— em italiano:
+— em romeno: «iradiate» ou «tratate cu radiații ionizate»,
 
-— «irradiato» ou «trattato con radiazioni ionizzanti»,
+— em eslovaco: «ošetrené ionizujúcim žiarením»,
 
-— em letão:
+— em esloveno: «obsevano» ou «obdelano z ionizirajočim sevanjem»,
 
-— «apstarots» ou «apstrādāts ar jonizējošo starojumu»,
+— em finlandês: «säteilytetty» ou «käsitelty ionisoivalla säteilyllä»,
 
-— em lituano:
-
-— «apšvitinta» ou «apdorota jonizuojančiąja spinduliuote»,
-
-— em húngaro:
-
-— «sugárkezelt» vagy «ionizáló energiával kezelt»,
-
-— em maltês:
-
-— «ittrattat bir-radjazzjoni» ou «ittrattat b'radjazzjoni jonizzanti»,
-
-— em neerlandês:
-
-— «doorstraald» ou «door bestraling behandeld» ou «met ioniserende stralen behandeld»,
-
-— em polaco:
-
-— «napromieniony» ou «poddany działaniu promieniowania jonizującego»,
-
-— em português:
-
-— «irradiado» ou «tratado por irradiação» ou «tratado por radiação ionizante»,
-
-— em romeno:
-
-— «iradiate» ou «tratate cu radiații ionizate»,
-
-— em eslovaco:
-
-— «ošetrené ionizujúcim žiarením»,
-
-— em esloveno:
-
-— «obsevano» ou «obdelano z ionizirajočim sevanjem»,
-
-— em finlandês:
-
-— «säteilytetty» ou «käsitelty ionisoivalla säteilyllä»,
-
-— em sueco:
-
-— «bestrålad» ou «behandlad med joniserande strålning».
+— em sueco: «bestrålad» ou «behandlad med joniserande strålning».

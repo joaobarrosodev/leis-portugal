@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-01-20 | REGULAMENTO (CE) N. o 1332/2008 |
 | 2009-08-07 | REGULAMENTO (CE) N. o 596/2009 |
 | 2011-01-20 | REGULAMENTO (CE) N. o 1334/2008 |
+| 2013-07-01 | DIRETIVA 2013/20/UE DO CONSELHO, de 13 de maio de 2013 |
