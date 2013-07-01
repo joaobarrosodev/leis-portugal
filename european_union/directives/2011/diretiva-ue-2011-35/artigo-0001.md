@@ -2,111 +2,115 @@
 
 1. As medidas de coordenação prescritas pela presente directiva aplicam-se às disposições legislativas, regulamentares e administrativas dos Estados-Membros relativas aos seguintes tipos de sociedades:
 
-— para a Bélgica: — la société anonyme/de naamloze vennootschap;
+— para a Bélgica:
 
 — la société anonyme/de naamloze vennootschap;
 
-— para a Bulgária: — акционерно дружество;
+— para a Bulgária:
 
 — акционерно дружество;
 
-— para a República Checa: — akciová společnost;
+— para a República Checa:
 
 — akciová společnost;
 
-— para a Dinamarca: — aktieselskaber;
+— para a Dinamarca:
 
 — aktieselskaber;
 
-— para a Alemanha: — die Aktiengesellschaft;
+— para a Alemanha:
 
 — die Aktiengesellschaft;
 
-— para a Estónia: — aktsiaselts;
+— para a Estónia:
 
 — aktsiaselts;
 
-— para a Irlanda: — public companies limited by shares, public companies limited by guarantee having a share capital;
+— para a Irlanda:
 
 — public companies limited by shares, public companies limited by guarantee having a share capital;
 
-— para a Grécia: — ανώνυμη εταιρία;
+— para a Grécia:
 
 — ανώνυμη εταιρία;
 
-— para Espanha: — la sociedad anónima;
+— para Espanha:
 
 — la sociedad anónima;
 
-— para a França: — la société anonyme;
+— para a França:
 
 — la société anonyme;
 
-— para a Itália: — la società per azioni;
+— para a Croácia:
+
+— dioničko društvo;
+
+— para a Itália:
 
 — la società per azioni;
 
-— para Chipre: — Δημόσιες εταιρείες περιορισμένης ευθύνης με μετοχές, δημόσιες εταιρείεςπεριορισμένης ευθύνης με εγγύηση που διαθέτουν μετοχικό κεφάλαιο;
+— para Chipre:
 
 — Δημόσιες εταιρείες περιορισμένης ευθύνης με μετοχές, δημόσιες εταιρείεςπεριορισμένης ευθύνης με εγγύηση που διαθέτουν μετοχικό κεφάλαιο;
 
-— para a Letónia: — akciju sabiedrība;
+— para a Letónia:
 
 — akciju sabiedrība;
 
-— para a Lituânia: — akcinė bendrovė;
+— para a Lituânia:
 
 — akcinė bendrovė;
 
-— para o Luxemburgo: — la société anonyme;
+— para o Luxemburgo:
 
 — la société anonyme;
 
-— para a Hungria: — részvénytársaság;
+— para a Hungria:
 
 — részvénytársaság;
 
-— para Malta: — kumpannija pubblika/public limited liability company, kumpannija privata/private limited liability company;
+— para Malta:
 
 — kumpannija pubblika/public limited liability company, kumpannija privata/private limited liability company;
 
-— para os Países Baixos: — de naamloze vennootschap;
+— para os Países Baixos:
 
 — de naamloze vennootschap;
 
-— para a Áustria: — die Aktiengesellschaft;
+— para a Áustria:
 
 — die Aktiengesellschaft;
 
-— para a Polónia: — spółka akcyjna;
+— para a Polónia:
 
 — spółka akcyjna;
 
-— para Portugal: — a sociedade anónima;
+— para Portugal:
 
 — a sociedade anónima;
 
-— para a Roménia: — societate pe acțiuni;
+— para a Roménia:
 
 — societate pe acțiuni;
 
-— para a Eslovénia: — delniška družba,
+— para a Eslovénia:
 
 — delniška družba,
 
-— para a Eslováquia: — akciová spoločnosť;
+— para a Eslováquia:
 
 — akciová spoločnosť;
 
-— para a Finlândia: — julkinen osakeyhtiö/publikt aktiebolag;
+— para a Finlândia:
 
 — julkinen osakeyhtiö/publikt aktiebolag;
 
-— para a Suécia: — aktiebolag;
+— para a Suécia:
 
 — aktiebolag;
 
-— para o Reino Unido: — public companies limited by shares, public companies limited by guarantee having a share capital.
+— para o Reino Unido:
 
 — public companies limited by shares, public companies limited by guarantee having a share capital.
 

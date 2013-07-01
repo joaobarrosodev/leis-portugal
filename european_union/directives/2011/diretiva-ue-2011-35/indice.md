@@ -98,26 +98,34 @@
 
 [Artigo 34.º](artigo-0034.md)
 
+## ANEXO I
+
+[PARTE A](anexo-i/parte-a.md)
+
+[PARTE B](anexo-i/parte-b.md)
+
+[ANEXO II](anexo-ii/anexo.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/ecdfa717-7ccc-41f2-842f-a028aeedb57b.0021.03/DOC_1#ntc1-L_2011110PT.01000101-E0001) [JO C 51 de 17.2.2011, p. 36](http://publications.europa.eu/resource/oj/JOC_2011_051_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/5dd7c3e9-b4d6-4d8d-998c-4e04ce0fd9bf.0018.03/DOC_1#src.E0001)) JO C 51 de 17.2.2011, p. 36.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/ecdfa717-7ccc-41f2-842f-a028aeedb57b.0021.03/DOC_1#ntc2-L_2011110PT.01000101-E0002) Posição do Parlamento Europeu de 18 de Janeiro de 2011 (ainda não publicada no Jornal Oficial) e Decisão do Conselho de 21 de Março de 2011.
+> ([^2^](http://publications.europa.eu/resource/cellar/5dd7c3e9-b4d6-4d8d-998c-4e04ce0fd9bf.0018.03/DOC_1#src.E0002)) Posição do Parlamento Europeu de 18 de Janeiro de 2011 (ainda não publicada no Jornal Oficial) e Decisão do Conselho de 21 de Março de 2011.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/ecdfa717-7ccc-41f2-842f-a028aeedb57b.0021.03/DOC_1#ntc3-L_2011110PT.01000101-E0003) [JO L 295 de 20.10.1978, p. 36](http://publications.europa.eu/resource/oj/JOL_1978_295_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/5dd7c3e9-b4d6-4d8d-998c-4e04ce0fd9bf.0018.03/DOC_1#src.E0003)) JO L 295 de 20.10.1978, p. 36.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/ecdfa717-7ccc-41f2-842f-a028aeedb57b.0021.03/DOC_1#ntc4-L_2011110PT.01000101-E0004) Ver parte A do anexo I.
+> ([^4^](http://publications.europa.eu/resource/cellar/5dd7c3e9-b4d6-4d8d-998c-4e04ce0fd9bf.0018.03/DOC_1#src.E0004)) Ver parte A do anexo I.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/ecdfa717-7ccc-41f2-842f-a028aeedb57b.0021.03/DOC_1#ntc5-L_2011110PT.01000101-E0005) [JO 2 de 15.1.1962, p. 36/62](http://publications.europa.eu/resource/oj/JOP_1962_002_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/5dd7c3e9-b4d6-4d8d-998c-4e04ce0fd9bf.0018.03/DOC_1#src.E0005)) JO 2 de 15.1.1962, p. 36/62.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/ecdfa717-7ccc-41f2-842f-a028aeedb57b.0021.03/DOC_1#ntc6-L_2011110PT.01000101-E0006) [JO L 65 de 14.3.1968, p. 8](http://publications.europa.eu/resource/oj/JOL_1968_065_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/5dd7c3e9-b4d6-4d8d-998c-4e04ce0fd9bf.0018.03/DOC_1#src.E0006)) JO L 65 de 14.3.1968, p. 8.
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/ecdfa717-7ccc-41f2-842f-a028aeedb57b.0021.03/DOC_1#ntc7-L_2011110PT.01000101-E0007) [JO L 26 de 31.1.1977, p. 1](http://publications.europa.eu/resource/oj/JOL_1977_026_R_TOC).
+> ([^7^](http://publications.europa.eu/resource/cellar/5dd7c3e9-b4d6-4d8d-998c-4e04ce0fd9bf.0018.03/DOC_1#src.E0007)) JO L 26 de 31.1.1977, p. 1.
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/ecdfa717-7ccc-41f2-842f-a028aeedb57b.0021.03/DOC_1#ntc8-L_2011110PT.01000101-E0008) [JO L 222 de 14.8.1978, p. 11](http://publications.europa.eu/resource/oj/JOL_1978_222_R_TOC).
+> ([^8^](http://publications.europa.eu/resource/cellar/5dd7c3e9-b4d6-4d8d-998c-4e04ce0fd9bf.0018.03/DOC_1#src.E0008)) JO L 222 de 14.8.1978, p. 11.
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/ecdfa717-7ccc-41f2-842f-a028aeedb57b.0021.03/DOC_1#ntc9-L_2011110PT.01000101-E0009) [JO L 82 de 22.3.2001, p. 16](http://publications.europa.eu/resource/oj/JOL_2001_082_R_TOC).
+> ([^9^](http://publications.europa.eu/resource/cellar/5dd7c3e9-b4d6-4d8d-998c-4e04ce0fd9bf.0018.03/DOC_1#src.E0009)) JO L 82 de 22.3.2001, p. 16.
 
-> [(^10^)](http://publications.europa.eu/resource/cellar/ecdfa717-7ccc-41f2-842f-a028aeedb57b.0021.03/DOC_1#ntc10-L_2011110PT.01000101-E0010) [JO L 258 de 1.10.2009, p. 11](http://publications.europa.eu/resource/oj/JOL_2009_258_R_TOC).
+> ([^10^](http://publications.europa.eu/resource/cellar/5dd7c3e9-b4d6-4d8d-998c-4e04ce0fd9bf.0018.03/DOC_1#src.E0010)) JO L 258 de 1.10.2009, p. 11.
 
-> [(^11^)](http://publications.europa.eu/resource/cellar/ecdfa717-7ccc-41f2-842f-a028aeedb57b.0021.03/DOC_1#ntc11-L_2011110PT.01000101-E0011) [JO L 390 de 31.12.2004, p. 38](http://publications.europa.eu/resource/oj/JOL_2004_390_R_TOC).
+> ([^11^](http://publications.europa.eu/resource/cellar/5dd7c3e9-b4d6-4d8d-998c-4e04ce0fd9bf.0018.03/DOC_1#src.E0011)) JO L 390 de 31.12.2004, p. 38.

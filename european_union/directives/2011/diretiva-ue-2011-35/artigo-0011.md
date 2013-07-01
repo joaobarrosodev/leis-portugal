@@ -12,7 +12,7 @@ d) Quando aplicável, os relatórios dos órgãos de administração ou de direc
 
 e) Quando aplicável, os relatórios referidos no n.º 1 do artigo 10.º.
 
-Para efeitos da alínea c) do primeiro parágrafo, não é exigido um balanço contabilístico se a sociedade publicar um relatório financeiro semestral nos termos do artigo 5.º da Directiva 2004/109/CE do Parlamento Europeu e do Conselho, de 15 de Dezembro de 2004, relativa à harmonização dos requisitos de transparência no que se refere às informações respeitantes aos emitentes cujos valores mobiliários estão admitidos à negociação num mercado regulamentado [([^11])](http://publications.europa.eu/resource/cellar/ecdfa717-7ccc-41f2-842f-a028aeedb57b.0021.03/DOC_1#ntr11-L_2011110PT.01000101-E0011), e o colocar à disposição dos accionistas nos termos do presente número. Além disso, os Estados-Membros podem determinar que não seja exigido um balanço contabilístico se todos os accionistas e os portadores de outros títulos que confiram direito de voto de todas as sociedades que participam na fusão assim o decidirem.
+Para efeitos da alínea c) do primeiro parágrafo, não é exigido um balanço contabilístico se a sociedade publicar um relatório financeiro semestral nos termos do artigo 5.º da Directiva 2004/109/CE do Parlamento Europeu e do Conselho, de 15 de Dezembro de 2004, relativa à harmonização dos requisitos de transparência no que se refere às informações respeitantes aos emitentes cujos valores mobiliários estão admitidos à negociação num mercado regulamentado ([^11^](http://publications.europa.eu/resource/cellar/5dd7c3e9-b4d6-4d8d-998c-4e04ce0fd9bf.0018.03/DOC_1#E0011)), e o colocar à disposição dos accionistas nos termos do presente número. Além disso, os Estados-Membros podem determinar que não seja exigido um balanço contabilístico se todos os accionistas e os portadores de outros títulos que confiram direito de voto de todas as sociedades que participam na fusão assim o decidirem.
 
 2. O balanço contabilístico previsto na alínea c) do primeiro parágrafo do n.º 1 deve ser elaborado segundo os mesmos métodos e seguindo a mesma apresentação do último balanço anual.
 
@@ -20,7 +20,7 @@ Contudo, a legislação de um Estado-Membro pode estabelecer:
 
 a) Que não é necessário proceder a um novo inventário físico;
 
-b) Que as avaliações que figuram no último balanço apenas devem ser alteradas em função dos lançamentos contabilísticos. Todavia, devem ser tomadas em conta: — as amortizações e provisões provisórias, — as modificações importantes do valor real que não apareçam na contabilidade.
+b) Que as avaliações que figuram no último balanço apenas devem ser alteradas em função dos lançamentos contabilísticos. Todavia, devem ser tomadas em conta:
 
 — as amortizações e provisões provisórias,
 
