@@ -2,7 +2,7 @@
 
 1. Os Estados-Membros podem, até 30 de Junho de 2015, e por um período mínimo de dois anos, estabelecer que o devedor do imposto é o sujeito passivo ao qual tenha sido efectuada qualquer uma das seguintes prestações de serviços:
 
-a) Transferência de licenças de emissão de gases com efeito de estufa, na acepção do artigo 3.º da Directiva 2003/87/CE do Parlamento Europeu e do Conselho, de 13 de Outubro de 2003, relativa à criação de um regime de comércio de licenças de emissão de gases com efeito de estufa na Comunidade ([^10^](http://publications.europa.eu/resource/cellar/2b779fcc-5602-4a84-956d-88d21f1fe995.0018.03/DOC_1#E0010)), que sejam transferíveis nos termos do artigo 12.º dessa directiva;
+a) Transferência de licenças de emissão de gases com efeito de estufa, na acepção do artigo 3.º da Directiva 2003/87/CE do Parlamento Europeu e do Conselho, de 13 de Outubro de 2003, relativa à criação de um regime de comércio de licenças de emissão de gases com efeito de estufa na Comunidade ([^10^](http://publications.europa.eu/resource/cellar/f1d1e67d-f41d-40b1-928b-cfbf04ad3e06.0018.03/DOC_1#E0010)), que sejam transferíveis nos termos do artigo 12.º dessa directiva;
 
 b) Transferência de outras unidades que possam ser utilizadas pelos operadores para cumprimento da mesma directiva.
 
