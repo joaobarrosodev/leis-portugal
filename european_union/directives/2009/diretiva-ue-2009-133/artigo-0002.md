@@ -2,7 +2,7 @@
 
 Para efeitos da presente directiva, entende-se por:
 
-a) «Fusão», a operação pela qual: i) uma ou mais sociedades transferem, na sequência e por ocasião da sua dissolução sem liquidação, o conjunto do activo e do passivo que integra o seu património para outra sociedade já existente, mediante atribuição aos respectivos sócios de títulos representativos do capital social da outra sociedade e, eventualmente, de uma quantia em dinheiro não superior a 10 % do valor nominal ou, na ausência de valor nominal, do valor contabilístico desses títulos, ii) duas ou mais sociedades transferem, na sequência e por ocasião da sua dissolução sem liquidação, o conjunto do activo e do passivo que integra o seu património para uma sociedade que constituam, mediante a atribuição aos respectivos sócios de títulos representativos do capital social da sociedade nova e, eventualmente, de uma quantia em dinheiro não superior a 10 % do valor nominal ou, na ausência de valor nominal, do valor contabilístico desses títulos, iii) uma sociedade transfere, na sequência e por ocasião da sua dissolução sem liquidação, o conjunto do activo e do passivo que integra o seu património para a sociedade detentora da totalidade dos títulos representativos do seu capital social;
+a) «Fusão», a operação pela qual:
 
 i) uma ou mais sociedades transferem, na sequência e por ocasião da sua dissolução sem liquidação, o conjunto do activo e do passivo que integra o seu património para outra sociedade já existente, mediante atribuição aos respectivos sócios de títulos representativos do capital social da outra sociedade e, eventualmente, de uma quantia em dinheiro não superior a 10 % do valor nominal ou, na ausência de valor nominal, do valor contabilístico desses títulos,
 

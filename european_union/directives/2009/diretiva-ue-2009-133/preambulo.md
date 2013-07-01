@@ -10,13 +10,11 @@ Tendo em conta o Tratado que institui a Comunidade Europeia, nomeadamente o arti
 
 Tendo em conta a proposta da Comissão,
 
-Tendo em conta o parecer do Parlamento Europeu [([^1])](http://publications.europa.eu/resource/cellar/0cf825a4-d34c-4264-82bf-1f5493677ddd.0018.02/DOC_1#ntr1-L_2009310PT.01003401-E0001),
+Tendo em conta o parecer do Parlamento Europeu ([^1^](http://publications.europa.eu/resource/cellar/a8a3f464-4c94-4665-9e88-ad6b53f41989.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social Europeu [([^2])](http://publications.europa.eu/resource/cellar/0cf825a4-d34c-4264-82bf-1f5493677ddd.0018.02/DOC_1#ntr2-L_2009310PT.01003401-E0002),
+Tendo em conta o parecer do Comité Económico e Social Europeu ([^2^](http://publications.europa.eu/resource/cellar/a8a3f464-4c94-4665-9e88-ad6b53f41989.0018.03/DOC_1#E0002)),
 
-Considerando o seguinte:
-
-(1) A Directiva 90/434/CEE do Conselho, de 23 de Julho de 1990, relativa ao regime fiscal comum aplicável às fusões, cisões, entradas de activos e permutas de acções entre sociedades de Estados-Membros diferentes [([^3])](http://publications.europa.eu/resource/cellar/0cf825a4-d34c-4264-82bf-1f5493677ddd.0018.02/DOC_1#ntr3-L_2009310PT.01003401-E0003), foi por várias vezes alterada de modo substancial [([^4])](http://publications.europa.eu/resource/cellar/0cf825a4-d34c-4264-82bf-1f5493677ddd.0018.02/DOC_1#ntr4-L_2009310PT.01003401-E0004). Por razões de clareza e racionalidade, deverá proceder-se à codificação da referida directiva.
+(1) A Directiva 90/434/CEE do Conselho, de 23 de Julho de 1990, relativa ao regime fiscal comum aplicável às fusões, cisões, entradas de activos e permutas de acções entre sociedades de Estados-Membros diferentes ([^3^](http://publications.europa.eu/resource/cellar/a8a3f464-4c94-4665-9e88-ad6b53f41989.0018.03/DOC_1#E0003)), foi por várias vezes alterada de modo substancial ([^4^](http://publications.europa.eu/resource/cellar/a8a3f464-4c94-4665-9e88-ad6b53f41989.0018.03/DOC_1#E0004)). Por razões de clareza e racionalidade, deverá proceder-se à codificação da referida directiva.
 
 (2) As fusões, as cisões, as cisões parciais, as entradas de activos e as permutas de acções entre sociedades de Estados-Membros diferentes podem ser necessárias para criar, na Comunidade, condições análogas às de um mercado interno e assegurar deste modo o bom funcionamento daquele mercado interno. Essas operações não deverão ser entravadas por restrições, desvantagens ou distorções resultantes em particular das disposições fiscais dos Estados-Membros. Importa, por conseguinte, prever, para essas operações, regras fiscais neutras relativamente à concorrência, a fim de permitir que as empresas se adaptem às exigências do mercado interno, aumentem a sua produtividade e reforcem a sua posição concorrencial no plano internacional.
 

@@ -64,16 +64,38 @@
 
 [Artigo 19.º](artigo-0019.md)
 
+## ANEXO I
+
+### PARTE A
+
+[LISTA DAS SOCIEDADES REFERIDAS NA ALÍNEA A) DO ARTIGO 3.º](anexo-i/lista-das-sociedades-referidas-na-alinea-a-do-artigo-3-o.md)
+
+### PARTE B
+
+[LISTA DOS IMPOSTOS REFERIDA NA ALÍNEA C) DO ARTIGO 3.º](anexo-i/lista-dos-impostos-referida-na-alinea-c-do-artigo-3-o.md)
+
+## ANEXO II
+
+[PARTE A](anexo-ii/parte-a.md)
+
+[PARTE B](anexo-ii/parte-b.md)
+
+[ANEXO III](anexo-iii/anexo.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/0cf825a4-d34c-4264-82bf-1f5493677ddd.0018.02/DOC_1#ntc1-L_2009310PT.01003401-E0001) Parecer de 13 de Janeiro de 2009 (ainda não publicado no Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/a8a3f464-4c94-4665-9e88-ad6b53f41989.0018.03/DOC_1#src.E0001)) Parecer de 13 de Janeiro de 2009 (ainda não publicado no Jornal Oficial).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/0cf825a4-d34c-4264-82bf-1f5493677ddd.0018.02/DOC_1#ntc2-L_2009310PT.01003401-E0002) [JO C 100 de 30.4.2009, p. 153](http://publications.europa.eu/resource/oj/JOC_2009_100_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/a8a3f464-4c94-4665-9e88-ad6b53f41989.0018.03/DOC_1#src.E0002)) JO C 100 de 30.4.2009, p. 153.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/0cf825a4-d34c-4264-82bf-1f5493677ddd.0018.02/DOC_1#ntc3-L_2009310PT.01003401-E0003) [JO L 225 de 20.8.1990, p. 1](http://publications.europa.eu/resource/oj/JOL_1990_225_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/a8a3f464-4c94-4665-9e88-ad6b53f41989.0018.03/DOC_1#src.E0003)) JO L 225 de 20.8.1990, p. 1.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/0cf825a4-d34c-4264-82bf-1f5493677ddd.0018.02/DOC_1#ntc4-L_2009310PT.01003401-E0004) Ver parte A do anexo II.
+> ([^4^](http://publications.europa.eu/resource/cellar/a8a3f464-4c94-4665-9e88-ad6b53f41989.0018.03/DOC_1#src.E0004)) Ver parte A do anexo II.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/0cf825a4-d34c-4264-82bf-1f5493677ddd.0018.02/DOC_1#ntc5-L_2009310PT.01003401-E0005) [JO L 294 de 10.11.2001, p. 1](http://publications.europa.eu/resource/oj/JOL_2001_294_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/a8a3f464-4c94-4665-9e88-ad6b53f41989.0018.03/DOC_1#src.E0005)) JO L 294 de 10.11.2001, p. 1.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/0cf825a4-d34c-4264-82bf-1f5493677ddd.0018.02/DOC_1#ntc6-L_2009310PT.01003401-E0006) [JO L 207 de 18.8.2003, p. 1](http://publications.europa.eu/resource/oj/JOL_2003_207_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/a8a3f464-4c94-4665-9e88-ad6b53f41989.0018.03/DOC_1#src.E0006)) JO L 207 de 18.8.2003, p. 1.
+
+> ([^7^](http://publications.europa.eu/resource/cellar/a8a3f464-4c94-4665-9e88-ad6b53f41989.0018.03/DOC_1#src.E0007)) JO L 294 de 10.11.2001, p. 22.
+
+> ([^8^](http://publications.europa.eu/resource/cellar/a8a3f464-4c94-4665-9e88-ad6b53f41989.0018.03/DOC_1#src.E0008)) JO L 207 de 18.8.2003, p. 25.
