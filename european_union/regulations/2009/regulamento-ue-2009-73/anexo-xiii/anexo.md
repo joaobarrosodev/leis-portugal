@@ -4,13 +4,13 @@
 | --- | --- | --- |
 |  | 1. Ceres |  |
 | 1001 90 10 | *Triticum spelta* L. | 14,37 |
-| 1006 10 10 | *Oryza sativa* L. [(^1^)](http://publications.europa.eu/resource/cellar/3fd3ebef-b14b-49ae-b212-e73f2687aa48.0018.03/DOC_1#E0048) |  |
+| 1006 10 10 | *Oryza sativa* L. [(^1^)](http://publications.europa.eu/resource/cellar/ac1c60d9-7955-4e9c-a9e0-49ee616d3af1.0018.03/DOC_1#E0049) |  |
 | — variedades de grãos longos com um comprimento superior a 6,0 milímetros e com uma relação comprimento/largura superior ou igual a 3 | 17,27 |  |
 | — outras variedades de grãos com um comprimento superior, inferior ou igual a 6,0milímetros e com uma relação comprimento/largura inferior a 3. | 14,85 |  |
 |  | 2. Oleagineae |  |
 | ex120400 10 | *Linum usitatissimum* L. (fibre flax) | 28,38 |
 | ex120400 10 | *Linum usitatissimum* L. (linseed) | 22,46 |
-| ex120799 10 | *Cannabis sativa* L. [(^2^)](http://publications.europa.eu/resource/cellar/3fd3ebef-b14b-49ae-b212-e73f2687aa48.0018.03/DOC_1#E0049) (variedades com um teor em tetrahidrocanabinol não superior a 0,2 %) | 20,53 |
+| ex120799 10 | *Cannabis sativa* L. [(^2^)](http://publications.europa.eu/resource/cellar/ac1c60d9-7955-4e9c-a9e0-49ee616d3af1.0018.03/DOC_1#E0050) (variedades com um teor em tetrahidrocanabinol não superior a 0,2 %) | 20,53 |
 |  | 3. Gramineae |  |
 | ex120929 10 | *Agrostis canina* L. | 75,95 |
 | ex120929 10 | *Agrostis gigantea* Roth. | 75,95 |

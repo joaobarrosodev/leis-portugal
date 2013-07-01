@@ -7,3 +7,5 @@
 3. Em derrogação do n.º 2, os novos Estados-Membros podem decidir que, salvo em casos de força maior ou circunstâncias excepcionais, o número de direitos ao pagamento por agricultor seja igual à média anual de todos os hectares que, durante um ou mais anos de um período representativo a fixar pelo Estado-Membro, mas que não vá para além de 2008, tenham dado direito ao pagamento único por superfície.
 
 Todavia, sempre que um agricultor tenha iniciado uma actividade agrícola durante o período representativo, o número médio de hectares baseia-se nos pagamentos que lhe foram concedidos no ano ou anos civis durante os quais exerceu a actividade agrícola.
+
+4. A Comissão adopta, pelo procedimento referido no artigo 141.º, n.º 2, regras sobre a atribuição inicial dos direitos ao pagamento na Croácia.

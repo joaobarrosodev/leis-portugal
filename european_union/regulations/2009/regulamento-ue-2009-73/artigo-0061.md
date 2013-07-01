@@ -5,3 +5,5 @@ Os novos Estados-Membros podem também, de acordo com critérios objectivos e n�
 a) Em relação aos hectares de prados identificados em 30 de Junho de 2008 e a qualquer outro hectare elegível; ou,
 
 b) Em relação aos hectares de pastagens permanentes identificados em 30 de Junho de 2008 e a qualquer outro hectare elegível.
+
+Para a Croácia, a data referida nas alíneas a) e b) do primeiro parágrafo é 30 de Junho de 2011.

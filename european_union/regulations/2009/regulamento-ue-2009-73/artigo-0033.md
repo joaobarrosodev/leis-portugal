@@ -12,7 +12,7 @@ ii) a partir da reserva nacional,
 
 iii) nos termos do Anexo IX,
 
-iv) nos termos do n.º 2 do artigo 47.º, do artigo 59.º, do terceiro parágrafo do n.º 2 do artigo 64.º, do artigo 65.º e da alínea c) do n.º 4 do artigo 68.º.
+iv) nos termos do artigo 47.º, n.º 2, dos artigos 57.ºA e 59.º, do artigo 64.º, n.º 2, terceiro parágrafo, do artigo 65.º e do artigo 68.º, n.º 4, alínea c).
 
 2. Para efeitos do n.º 2 do artigo 47.º, do n.º 6 do artigo 57.º, do n.º 2 do artigo 64.º e do artigo 65.º, considera-se que um agricultor detém direitos ao pagamento quando lhe tenham sido atribuídos, ou tenham para ele sido definitivamente transferidos, direitos ao pagamento.
 

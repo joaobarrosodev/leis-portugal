@@ -15,6 +15,6 @@ O Regulamento (CE) n.º 247/2006 é alterado do seguinte modo:
 
 2. É inserido o seguinte artigo:
 
-1. Até 1 de Agosto de 2009, os Estados-Membros apresentam à Comissão os projectos de alterações dos seus programas globais, destinadas a repercutir as modificações introduzidas no n.º 2 do artigo 23.º pelo Regulamento (CE) n.º 73/2009 do Conselho, de 19 de Janeiro de 2009, que estabelece regras comuns para os regimes de apoio directo aos agricultores no âmbito da Política Agrícola Comum e institui determinados regimes de apoio aos agricultores ([^41^](http://publications.europa.eu/resource/cellar/3fd3ebef-b14b-49ae-b212-e73f2687aa48.0018.03/DOC_1#E0042)).
+1. Até 1 de Agosto de 2009, os Estados-Membros apresentam à Comissão os projectos de alterações dos seus programas globais, destinadas a repercutir as modificações introduzidas no n.º 2 do artigo 23.º pelo Regulamento (CE) n.º 73/2009 do Conselho, de 19 de Janeiro de 2009, que estabelece regras comuns para os regimes de apoio directo aos agricultores no âmbito da Política Agrícola Comum e institui determinados regimes de apoio aos agricultores ([^41^](http://publications.europa.eu/resource/cellar/ac1c60d9-7955-4e9c-a9e0-49ee616d3af1.0018.03/DOC_1#E0042)).
 
 2. A Comissão avalia as referidas alterações e toma uma decisão sobre a sua aprovação, no prazo de quatro meses a contar da respectiva apresentação, nos termos do n.º 2 do artigo 26.º. As alterações são aplicáveis a partir de 1 de Janeiro de 2010.

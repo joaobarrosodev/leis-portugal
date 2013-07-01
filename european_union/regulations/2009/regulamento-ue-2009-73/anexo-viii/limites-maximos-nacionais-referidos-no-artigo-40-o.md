@@ -34,3 +34,8 @@
 | Eslovénia | 87 942 | 103 394 | 117 423 | 131 575 | 144 274 | 144 274 | 144 274 | 144 274 |
 | Eslováquia | 240 014 | 280 364 | 316 964 | 355 242 | 388 176 | 388 176 | 388 176 | 388 176 |
 | (^1^)Limites máximos calculados tendo em conta o calendário de aumentos previsto no artigo 121.º |  |  |  |  |  |  |  |  |
+
+| Estado-Membro | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Croácia | 93 250 | 111 900 | 130 550 | 149 200 | 186 500 | 223 800 | 261 100 | 298 400 | 335 700 | 373 000 |
+| (^1^)Limites máximos tendo em conta o calendário de aumentos previsto no artigo 121.º. |  |  |  |  |  |  |  |  |  |  |

@@ -20,38 +20,25 @@ d) Outras circunstâncias excepcionais que levem a que os pagamentos efectuados 
 
 5. São aplicáveis os limites máximos nacionais a seguir indicados:
 
-Estado-Membro Limite máximo nacional
-
-Bélgica 394 253
-
-Bulgária 16 019
-
-República Checa 90 300
-
-Estónia 13 416
-
-Espanha 1 441 539
-
-França 3 779 866
-
-Chipre 500
-
-Letónia 19 368
-
-Lituânia 47 232
-
-Hungria 117 000
-
-Malta 454
-
-Áustria 375 000
-
-Polónia 325 581
-
-Portugal 458 941
-
-Roménia 150 000
-
-Eslovénia 86 384
-
-Eslováquia 28 080
+| Estado-Membro | Limite máximo nacional |
+| --- | --- |
+| Bélgica | 394 253 |
+| Bulgária | 16 019 |
+| República Checa | 90 300 |
+| Estónia | 13 416 |
+| Espanha | 1 441 539 |
+| França | 3 779 866 |
+| [▼A1](http://publications.europa.eu/resource/celex/12012J) |  |
+| Croácia | 105 270 |
+| [▼B](http://publications.europa.eu/resource/celex/32009R0073) |  |
+| Chipre | 500 |
+| Letónia | 19 368 |
+| Lituânia | 47 232 |
+| Hungria | 117 000 |
+| Malta | 454 |
+| Áustria | 375 000 |
+| Polónia | 325 581 |
+| Portugal | 458 941 |
+| Roménia | 150 000 |
+| Eslovénia | 86 384 |
+| Eslováquia | 28 080 |

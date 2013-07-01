@@ -23,3 +23,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-08-07 | REGULAMENTO (UE) N. o 671/2012 |
 | 2013-01-01 | leis-portugal (ato por identificar) |
 | 2013-04-02 | REGULAMENTO DE EXECUÇÃO (UE) N. o 287/2013 |
+| 2013-07-01 | REGULAMENTO (UE) N. o 517/2013 e mais 1 ato |

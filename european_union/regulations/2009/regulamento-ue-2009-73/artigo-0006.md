@@ -8,7 +8,7 @@ a) Antes de 1 de Janeiro de 2009, um Estado-Membro tiver definido, em relação 
 
 b) Forem aplicadas no Estado-Membro regras nacionais que prevejam a norma.
 
-2. Os Estados-Membros que não os novos Estados-Membros asseguram que as terras ocupadas por pastagens permanentes na data prevista para os pedidos de ajudas por superfície para 2003 sejam mantidas como pastagens permanentes. Os novos Estados-Membros, com excepção da Bulgária e da Roménia, asseguram que as terras ocupadas por pastagens permanentes em 1 de Maio de 2004 sejam mantidas como pastagens permanentes. A Bulgária e a Roménia asseguram que as terras ocupadas por pastagens permanentes em 1 de Janeiro de 2007 sejam mantidas como pastagens permanentes.
+2. Os Estados-Membros que não os novos Estados-Membros asseguram que as terras ocupadas por pastagens permanentes na data prevista para os pedidos de ajudas por superfície para 2003 sejam mantidas como pastagens permanentes. Os novos Estados-Membros, com excepção da Bulgária, da Croácia e da Roménia, asseguram que as terras ocupadas por pastagens permanentes em 1 de Maio de 2004 sejam mantidas como pastagens permanentes. A Bulgária e a Roménia asseguram que as terras ocupadas por pastagens permanentes em 1 de Janeiro de 2007 sejam mantidas como pastagens permanentes. A Croácia assegura que as terras ocupadas por pastagens permanentes em 1 de Julho de 2013 sejam mantidas como pastagens permanentes.
 
 Em circunstâncias devidamente justificadas, os Estados-Membros podem, no entanto, estabelecer derrogações do primeiro parágrafo, desde que tomem medidas para prevenir um decréscimo significativo da sua superfície total de pastagens permanentes.
 

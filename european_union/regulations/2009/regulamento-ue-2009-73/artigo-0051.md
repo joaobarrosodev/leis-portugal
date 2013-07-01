@@ -16,9 +16,13 @@ Os novos Estados-Membros que tiverem aplicado o regime de pagamento único por s
 
 Os Estados-Membros que tenham utilizado a opção de aplicar o regime de pagamento único a nível regional, prevista na Secção 2 do capítulo 5 do título III do Regulamento (CE) n.º 1782/2003, podem aplicar o disposto nos primeiro e segundo parágrafos ao mesmo nível regional.
 
+A Croácia pode decidir utilizar as opções previstas no artigo 52.º e no artigo 53.º, n.º 1, do presente regulamento. Essa decisão será notificada à Comissão até 15 de Julho de 2013.
+
 2. Com base na opção efectuada por cada Estado-Membro, a Comissão fixa, nos termos do n.º 2 do artigo 141.º, um limite máximo para cada um dos pagamentos directos referidos nos artigos 52.º, 53.º e 54.º, respectivamente.
 
 Esse limite máximo é igual à componente de cada tipo de pagamento directo nos limites máximos nacionais referidos no artigo 40.º, multiplicada pelas percentagens de redução aplicadas pelos Estados-Membros nos termos dos artigos 52.º, 53.º e 54.º.
+
+Em derrogação do segundo parágrafo, no caso da Croácia, esse limite máximo é determinado com base nos limites máximos nacionais fixados no artigo 104.º, n.º 4, e no artigo 112.º, n.º 5, no que se refere respectivamente aos pagamentos para a carne de ovino ou de caprino e aos pagamentos para a carne de bovino referidos nos artigos 52.º e 53.º, tendo em conta o calendário de introdução dos pagamentos directos estabelecido no artigo 121.º.
 
 3. Qualquer Estado-Membro que aplique a possibilidade prevista no quinto parágrafo do n.º 1 deverá apresentar, até 1 de Dezembro de 2009, as seguintes informações à Comissão:
 

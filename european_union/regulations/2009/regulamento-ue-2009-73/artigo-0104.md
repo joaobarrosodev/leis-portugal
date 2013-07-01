@@ -10,7 +10,7 @@ Depois do termo do período de aplicação do regime de pagamento único por sup
 
 4. São aplicáveis os limites máximos nacionais a seguir indicados:
 
-Estado-Membro Limite máximo nacional
+Estados-Membros Limite máximo nacional
 
 Bulgária 2 058 483
 
@@ -23,6 +23,8 @@ Estónia 48 000
 Espanha 19 580 000
 
 França 7 842 000
+
+Croácia 542 651
 
 Chipre 472 401
 
@@ -44,4 +46,4 @@ Eslováquia 305 756
 
 Finlândia 80 000
 
-Total 40 730 523
+Total 41 273 174

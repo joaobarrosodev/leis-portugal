@@ -12,6 +12,9 @@
 | Grécia | 400 | 0,4 |
 | Espanha | 300 | 2 |
 | França | 300 | 4 |
+| [▼A1](http://publications.europa.eu/resource/celex/12012J) |  |  |
+| Croácia | 100 | 1 |
+| [▼B](http://publications.europa.eu/resource/celex/32009R0073) |  |  |
 | Itália | 400 | 0,5 |
 | Chipre | 300 | 0,3 |
 | Letónia | 100 | 1 |

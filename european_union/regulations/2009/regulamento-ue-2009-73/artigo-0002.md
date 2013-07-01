@@ -14,6 +14,6 @@ e) «Pagamentos em determinado ano civil» ou «pagamentos no período represent
 
 f) «Produtos agrícolas»: os produtos enumerados no Anexo I do Tratado, excluindo os produtos da pesca, bem como o algodão;
 
-g) «Novos Estados-Membros»: a Bulgária, a República Checa, a Estónia, Chipre, a Letónia, a Lituânia, a Hungria, Malta, a Polónia, a Roménia, a Eslovénia e a Eslováquia;
+g) «Novos Estados-Membros»: a Bulgária, a República Checa, a Estónia, a Croácia, Chipre, a Letónia, a Lituânia, a Hungria, Malta, a Polónia, a Roménia, a Eslovénia e a Eslováquia;
 
 h) «Superfície agrícola»: qualquer superfície de terras aráveis, pastagens permanentes ou culturas permanentes.

@@ -1,6 +1,6 @@
 ###### Artigo 69.º — Disposições financeiras relativas ao apoio específico
 
-1. Até 1 de agosto de 2009, 1 de agosto de 2010, 1 de agosto de 2011, ou até 1 de setembro de 2012, os Estados-Membros podem decidir utilizar, a partir do ano seguinte a essa decisão, até 10 % dos seus limites máximos nacionais referidos no artigo 40.º ou, no caso de Malta, um montante de 2 000 000 EUR, para o apoio específico previsto no artigo 68.º, n.º 1.
+1. Até 1 de agosto de 2009, 1 de agosto de 2010, 1 de agosto de 2011, ou até 1 de setembro de 2012, os Estados-Membros podem decidir utilizar, a partir do ano seguinte a essa decisão, até 10 % dos seus limites máximos nacionais referidos no artigo 40.º ou, no caso de Malta, um montante de 2 000 000 EUR, para o apoio específico previsto no artigo 68.º, n.º 1. [**►A1**](http://publications.europa.eu/resource/celex/12012J) Até à data da adesão, a Croácia pode decidir utilizar, a partir do primeiro ano de aplicação do regime de pagamento único tal como previsto no artigo 59.º, n.º 2, até 10 % do limite máximo nacional referido no artigo 40.º tal como indicado no Quadro 3 do Anexo VIII.**◄**
 
 2. Os Estados-Membros podem aplicar a retenção de 10 % numa base sectorial, retendo até 10 % da componente dos seus limites máximos nacionais referidos no artigo 41.º do Regulamento (CE) n.º 1782/2003 correspondente a qualquer sector mencionado no Anexo VI desse regulamento. Os fundos retidos só podem ser utilizados para a aplicação do apoio referido no n.º 1 do artigo 68.º do presente regulamento nos sectores abrangidos pela retenção.
 
@@ -47,6 +47,8 @@ A utilização, pelos Estados-Membros, deste montantes não prejudica a aplicaç
 9. Os novos Estados-Membros podem decidir aplicar os n.^os^ 1, 2, 4, 5 e 6 do presente artigo e o n.º1 do artigo 131.º com base nos seus limites máximos nacionais:
 
 a) Especificados para o ano de 2016 no caso da Bulgária e da Roménia;
+
+a-A) Especificados para o ano de 2022 no caso da Croácia;
 
 b) Especificados para o ano de 2013 para os restantes novos Estados-Membros.
 
