@@ -4,9 +4,9 @@
 
 2. Quando este artigo for aplicado pela primeira vez a uma participação referida no nº 1, esta deverá ser inscrita no balanço:
 
-a) Seja pelo seu valor contabilístico avaliado de acordo com os artigos [**►M8**](http://publications.europa.eu/resource/celex/32001L0065) secção 7 ou 7A**◄**. A diferença entre este valor e o montante correspondente à fracção dos capitais próprios representada por esta participação deve ser mencionada separadamente no balanço ou no anexo. Esta diferença deve ser calculada na data em que o método tenha sido aplicado pela primeira vez.
+a) Seja pelo seu valor contabilístico avaliado de acordo com a [**►M8**](http://publications.europa.eu/resource/celex/32001L0065) secção 7 ou 7A**◄**. A diferença entre este valor e o montante correspondente à fracção dos capitais próprios representada por esta participação deve ser mencionada separadamente no balanço ou no anexo. Esta diferença deve ser calculada na data em que o método tenha sido aplicado pela primeira vez.
 
-b) Seja pelo montante correspondente à fracção dos capitais próprios representada por esta participação. A diferença entre este montante e valor contabilístico avaliado de acordo com as regras de avaliação previstas nos artigos [**►M8**](http://publications.europa.eu/resource/celex/32001L0065) secção 7 ou 7A**◄** deve ser mencionada separadamente no balanço ou no anexo. Esta diferença deve ser calculada na data em que o método tiver sido aplicado pela primeira vez.
+b) Seja pelo montante correspondente à fracção dos capitais próprios representada por esta participação. A diferença entre este montante e valor contabilístico avaliado de acordo com as regras de avaliação previstas a [**►M8**](http://publications.europa.eu/resource/celex/32001L0065) secção 7 ou 7A**◄** deve ser mencionada separadamente no balanço ou no anexo. Esta diferença deve ser calculada na data em que o método tiver sido aplicado pela primeira vez.
 
 c) Os Estados-membros podem determinar a aplicação de uma ou outra das alíneas a) e b). O balanço ou o anexo deve indicar qual das alíneas a) ou b) foi utilizada.
 

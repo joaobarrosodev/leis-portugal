@@ -1,6 +1,6 @@
 ###### Artigo 51º
 
-1. As contas anuais das sociedades devem ser fiscalizadas por uma ou mais pessoas aprovadas pelos Estados-Membros para realizar a fiscalização legal das contas com base na Oitava Directiva 84/253/CEE do Conselho, de 10 de Abril de 1984, relativa à aprovação das pessoas encarregadas da fiscalização legal dos documentos contabilísticos ([^13^](http://publications.europa.eu/resource/cellar/d2493987-6db5-45fb-9b76-9da3f56766c7.0018.03/DOC_1#E0013)).
+1. As contas anuais das sociedades devem ser fiscalizadas por uma ou mais pessoas aprovadas pelos Estados-Membros para realizar a fiscalização legal das contas com base na Oitava Directiva 84/253/CEE do Conselho, de 10 de Abril de 1984, relativa à aprovação das pessoas encarregadas da fiscalização legal dos documentos contabilísticos ([^13^](http://publications.europa.eu/resource/cellar/85a63db1-e660-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#E0013)).
 
 Os revisores oficiais de contas devem também emitir parecer acerca da concordância, ou não, do relatório de gestão com as contas anuais do mesmo exercício.
 

@@ -88,9 +88,9 @@ részvénytársaság, korlátolt felelősségű társaság;
 
 — em Malta:
 
-kumpanija pubblika —public limited liability company,kumpannija privata —private limited liability company,
+kumpanija pubblika / public limited liability company,kumpannija privata / private limited liability company,
 
-soċjeta in akkomandita bil-kapital maqsum f'azzjonijiet —partnership en commandite with the capital divided into shares;
+soċjeta in akkomandita bil-kapital maqsum f'azzjonijiet / partnership en commandite with the capital divided into shares;
 
 — na Polónia:
 
@@ -110,7 +110,11 @@ akciová spoločnosť, spoločnosť s ručením obmedzeným,
 
 — na Roménia:
 
-societate pe acțiuni, societate cu răspundere limitată, societate în comandită pe acțiuni.
+societate pe acțiuni, societate cu răspundere limitată, societate în comandită pe acțiuni;
+
+— na Croácia:
+
+dioničko društvo, društvo s ograničenom odgovornošću.
 
 As medidas de coordenação prescritas pela presente directiva aplicam-se igualmente às disposições legislativas, regulamentares e administrativas dos Estados-membros relativas às seguintes formas de sociedades:
 
@@ -200,7 +204,7 @@ közkereseti társaság, betéti társaság, közös vállalat, egyesülés;
 
 v) em Malta:
 
-Soċjeta f'isem kollettiv jew soċjeta in akkomandita, bil-kapital li mhux maqsum f'azzjonijiet meta s-soċji kollha li għandhom responsabbilita' llimitata huma soċjetajiet tat-tip deskritt f'sub paragrafu 1 —Partnership en nom collectif or partnership en commandite with capital that is not divided into shares, sempre que todos os sócios de responsabilidade ilimitada sejam sociedades sob uma das formas indicadas no primeiro parágrafo;
+Soċjeta f'isem kollettiv jew soċjeta in akkomandita, bil-kapital li mhux maqsum f'azzjonijiet meta s-soċji kollha li għandhom responsabbilita' llimitata huma soċjetajiet tat-tip deskritt f'sub paragrafu 1/ Partnership en nom collectif or partnership en commandite with capital that is not divided into shares, sempre que todos os sócios de responsabilidade ilimitada sejam sociedades sob uma das formas indicadas no primeiro parágrafo;
 
 w) na Polónia:
 
@@ -220,7 +224,11 @@ z) na Bulgária:
 
 aa) na Roménia:
 
-asocietate în nume colectiv, societate în comandită simplă
+asocietate în nume colectiv, societate în comandită simplă;
+
+ab) na Croácia:
+
+javno trgovačko društvo, komanditno društvo;
 
 sempre que todos os sócios de responsabilidade ilimitada sejam sociedades sob uma das formas indicadas no primeiro parágrafo ou sociedades não sujeitas à legislação de um Estado-membro, mas cuja forma jurídica seja comparável às referidas na Directiva 68/151/CEE.
 

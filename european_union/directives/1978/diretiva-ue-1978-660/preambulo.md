@@ -1,6 +1,6 @@
 de 25 de Julho de 1978
 
-baseada no artigo 54º, nº 3, alinea g), do Tratado, e relativa às contas anuais de certas formas de sociedades (*)
+baseada no artigo 54.º, n.º 3, alinea g), do Tratado, e relativa às contas anuais de certas formas de sociedades (*)
 
 (78/660/CEE)
 
@@ -10,13 +10,13 @@ Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomead
 
 Tendo em conta a proposta da Comissão,
 
-Tendo em conta o parecer do Parlamento Europeu ([^1^](http://publications.europa.eu/resource/cellar/d2493987-6db5-45fb-9b76-9da3f56766c7.0018.03/DOC_1#E0001)),
+Tendo em conta o parecer do Parlamento Europeu ([^1^](http://publications.europa.eu/resource/cellar/85a63db1-e660-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#E0001)),
 
-Tendo em conta a parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/d2493987-6db5-45fb-9b76-9da3f56766c7.0018.03/DOC_1#E0002)),
+Tendo em conta a parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/85a63db1-e660-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#E0002)),
 
 Considerando que a coordenação das disposições nacionais respeitantes à estrutura e conteúdo das contas anuais e do relatório de gestão, aos métodos de avaliação, assim como à publicidade destes documentos, no que respeita nomeadamente à sociedade anónima e à sociedade de responsabilidade limitada, reveste uma importância particular quanto à protecção dos associados e de terceiros;
 
-Considerando que se impõe uma coordenação simultânea nesses domínios para as referidas formas de sociedades, já que, por um lado, a actividade dessas sociedades se estende frequentemente para além dos limites do território nacional e que, por outro lado, só oferecem como garantia a terceiros o seu património social; que, aliás, a necessidade e a urgência de uma tal coordenação foram reconhecidas e confirmadas pelo artigo 2º, nº 1, alínea f), da Directiva 68/151/CEE ([^3^](http://publications.europa.eu/resource/cellar/d2493987-6db5-45fb-9b76-9da3f56766c7.0018.03/DOC_1#E0003));
+Considerando que se impõe uma coordenação simultânea nesses domínios para as referidas formas de sociedades, já que, por um lado, a actividade dessas sociedades se estende frequentemente para além dos limites do território nacional e que, por outro lado, só oferecem como garantia a terceiros o seu património social; que, aliás, a necessidade e a urgência de uma tal coordenação foram reconhecidas e confirmadas pelo artigo 2º, nº 1, alínea f), da Directiva 68/151/CEE ([^3^](http://publications.europa.eu/resource/cellar/85a63db1-e660-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#E0003));
 
 Considerando que, além disso, é necessário estabelecer na Comunidade regras jurídicas equivalentes mínimas quanto ao âmbito das informações financeiras a divulgar junto do público por sociedades concorrentes;
 
