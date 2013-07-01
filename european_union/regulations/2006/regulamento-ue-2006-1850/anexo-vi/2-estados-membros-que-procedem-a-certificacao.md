@@ -18,6 +18,8 @@ ES para a Espanha
 
 FR para a França
 
+HR para a Croácia
+
 IE para a Irlanda
 
 IT para a Itália

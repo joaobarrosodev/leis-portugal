@@ -27,6 +27,9 @@
 | Em francês | : | Produit certifié — Règlement (CE) nº 1850/2006, |
 | --- | --- | --- |
 
+| Em croata | : | Certificirani proizvod — Uredba (EZ) br. 1850/2006, |
+| --- | --- | --- |
+
 | Em italiano | : | Prodotto certificato — Regolamento (CE) n. 1850/2006, |
 | --- | --- | --- |
 

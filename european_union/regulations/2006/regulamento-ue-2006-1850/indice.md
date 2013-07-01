@@ -150,14 +150,14 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/0f6acfdc-490c-4d62-b0e5-5731965d72f2.0018.03/DOC_1#src.E0001)) JO L 314 de 30.11.2005, p. 1. Rectificação no JO L 317 de 3.12.2005, p. 29.
+> ([^1^](http://publications.europa.eu/resource/cellar/de43c06e-0d7b-4786-a7c2-b97f0a5944f2.0018.03/DOC_1#src.E0001)) JO L 314 de 30.11.2005, p. 1. Rectificação no JO L 317 de 3.12.2005, p. 29.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/0f6acfdc-490c-4d62-b0e5-5731965d72f2.0018.03/DOC_1#src.E0002)) JO L 200, de 8.8.1977, p. 1. Regulamento com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
+> ([^2^](http://publications.europa.eu/resource/cellar/de43c06e-0d7b-4786-a7c2-b97f0a5944f2.0018.03/DOC_1#src.E0002)) JO L 200, de 8.8.1977, p. 1. Regulamento com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/0f6acfdc-490c-4d62-b0e5-5731965d72f2.0018.03/DOC_1#src.E0003)) JO L 117 de 29.4.1978, p. 43. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2125/2004 (JO L 368 de 15.12.2004, p. 8).
+> ([^3^](http://publications.europa.eu/resource/cellar/de43c06e-0d7b-4786-a7c2-b97f0a5944f2.0018.03/DOC_1#src.E0003)) JO L 117 de 29.4.1978, p. 43. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2125/2004 (JO L 368 de 15.12.2004, p. 8).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/0f6acfdc-490c-4d62-b0e5-5731965d72f2.0018.03/DOC_1#src.E0004)) JO L 270 de 21.10.2003, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/de43c06e-0d7b-4786-a7c2-b97f0a5944f2.0018.03/DOC_1#src.E0004)) JO L 270 de 21.10.2003, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/0f6acfdc-490c-4d62-b0e5-5731965d72f2.0018.03/DOC_1#src.E0005)) JO L 228 de 1.9.2009, p. 3.
+> ([^5^](http://publications.europa.eu/resource/cellar/de43c06e-0d7b-4786-a7c2-b97f0a5944f2.0018.03/DOC_1#src.E0005)) JO L 228 de 1.9.2009, p. 3.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/0f6acfdc-490c-4d62-b0e5-5731965d72f2.0018.03/DOC_1#src.E0006)) http://ec.europa.eu
+> ([^6^](http://publications.europa.eu/resource/cellar/de43c06e-0d7b-4786-a7c2-b97f0a5944f2.0018.03/DOC_1#src.E0006)) http://ec.europa.eu
