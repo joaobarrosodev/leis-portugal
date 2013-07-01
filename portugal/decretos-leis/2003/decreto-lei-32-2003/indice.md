@@ -14,7 +14,7 @@
 
 [Artigo 6.º — Alteração ao Código Comercial](artigo-0006.md)
 
-[Artigo 7.º — Aplicação do regime da injunção](artigo-0007.md)
+[Artigo 7.º — Procedimentos especiais](artigo-0007.md)
 
 [Artigo 8.º — Alteração ao Decreto-Lei n.º 269/98, de 1 de Setembro](artigo-0008.md)
 

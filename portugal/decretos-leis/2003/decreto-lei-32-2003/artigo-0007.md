@@ -1,5 +1,7 @@
-###### Artigo 7.º — Aplicação do regime da injunção
+###### Artigo 7.º — Procedimentos especiais
 
-1 - O atraso de pagamento em transacções comerciais, nos termos previstos no presente diploma, confere ao credor o direito a recorrer à injunção, independentemente do valor da dívida.
+(Revogado.)
 
-2 - Para valores superiores à alçada do tribunal de 1.ª instância, a dedução de oposição no processo de injunção determina a remessa dos autos para o tribunal competente, aplicando-se a forma de processo comum.
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 107/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2005-233745), publicado em 2005-07-01.
+
+> Revogado pelo/a [Decreto-Lei n.º 62/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2013-261160), publicado em 2013-05-10.
