@@ -10,15 +10,13 @@ Tendo em conta o Tratado que institui a Comunidade Europeia, nomeadamente o n.º
 
 Tendo em conta a proposta da Comissão,
 
-Tendo em conta o parecer do Comité Económico e Social Europeu [([^1])](http://publications.europa.eu/resource/cellar/a3b1a793-7b18-49f7-a05c-19d10796cdff.0018.02/DOC_1#ntr1-L_2010020PT.01000701-E0001),
+Tendo em conta o parecer do Comité Económico e Social Europeu ([^1^](http://publications.europa.eu/resource/cellar/a592e30f-6d1c-414e-bc36-72e26f4d523b.0018.03/DOC_1#E0001)),
 
-Deliberando nos termos do artigo 251.º do Tratado [([^2])](http://publications.europa.eu/resource/cellar/a3b1a793-7b18-49f7-a05c-19d10796cdff.0018.02/DOC_1#ntr2-L_2010020PT.01000701-E0002),
+Deliberando nos termos do artigo 251.º do Tratado ([^2^](http://publications.europa.eu/resource/cellar/a592e30f-6d1c-414e-bc36-72e26f4d523b.0018.03/DOC_1#E0002)),
 
-Considerando o seguinte:
+(1) A Directiva 79/409/CEE do Conselho, de 2 de Abril de 1979, relativa à conservação das aves selvagens ([^3^](http://publications.europa.eu/resource/cellar/a592e30f-6d1c-414e-bc36-72e26f4d523b.0018.03/DOC_1#E0003)), foi por várias vezes alterada de modo substancial ([^4^](http://publications.europa.eu/resource/cellar/a592e30f-6d1c-414e-bc36-72e26f4d523b.0018.03/DOC_1#E0004)). Por razões de clareza e racionalidade, deverá proceder-se à codificação da referida directiva.
 
-(1) A Directiva 79/409/CEE do Conselho, de 2 de Abril de 1979, relativa à conservação das aves selvagens [([^3])](http://publications.europa.eu/resource/cellar/a3b1a793-7b18-49f7-a05c-19d10796cdff.0018.02/DOC_1#ntr3-L_2010020PT.01000701-E0003), foi por várias vezes alterada de modo substancial [([^4])](http://publications.europa.eu/resource/cellar/a3b1a793-7b18-49f7-a05c-19d10796cdff.0018.02/DOC_1#ntr4-L_2010020PT.01000701-E0004). Por razões de clareza e racionalidade, deverá proceder-se à codificação da referida directiva.
-
-(2) A Decisão n.º 1600/2002/CE do Parlamento Europeu e do Conselho, de 22 de Julho de 2002, que estabelece o sexto programa de acção comunitária para o ambiente [([^5])](http://publications.europa.eu/resource/cellar/a3b1a793-7b18-49f7-a05c-19d10796cdff.0018.02/DOC_1#ntr5-L_2010020PT.01000701-E0005), prevê acções específicas destinadas a garantir a biodiversidade, incluindo a protecção das aves e dos seus habitats.
+(2) A Decisão n.º 1600/2002/CE do Parlamento Europeu e do Conselho, de 22 de Julho de 2002, que estabelece o sexto programa de acção comunitária para o ambiente ([^5^](http://publications.europa.eu/resource/cellar/a592e30f-6d1c-414e-bc36-72e26f4d523b.0018.03/DOC_1#E0005)), prevê acções específicas destinadas a garantir a biodiversidade, incluindo a protecção das aves e dos seus habitats.
 
 (3) No território europeu dos Estados-Membros, um grande número de espécies de aves que vivem naturalmente no estado selvagem sofre uma regressão populacional muito rápida em alguns casos, e essa regressão constitui um risco sério para a conservação do meio natural, nomeadamente devido às ameaças que faz pesar sobre os equilíbrios biológicos.
 
@@ -46,7 +44,7 @@ Considerando o seguinte:
 
 (15) A Comissão elaborará e comunicará aos Estados-Membros, de três em três anos, um relatório de síntese baseado nas informações que os Estados-Membros lhe enviarem sobre a aplicação das disposições nacionais tomadas por força da presente directiva.
 
-(16) As medidas necessárias à execução da presente decisão deverão ser aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão [([^6])](http://publications.europa.eu/resource/cellar/a3b1a793-7b18-49f7-a05c-19d10796cdff.0018.02/DOC_1#ntr6-L_2010020PT.01000701-E0006).
+(16) As medidas necessárias à execução da presente decisão deverão ser aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^6^](http://publications.europa.eu/resource/cellar/a592e30f-6d1c-414e-bc36-72e26f4d523b.0018.03/DOC_1#E0006)).
 
 (17) Em especial, deverá ser atribuída competência à Comissão para alterar certos anexos em função do progresso científico e técnico verificado. Atendendo a que têm alcance geral e se destinam a alterar elementos não essenciais da presente directiva, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo previsto no artigo 5.º-A da Decisão 1999/468/CE.
 

@@ -2,8 +2,6 @@
 
 1. Os Estados-Membros podem derrogar os artigos 5.º a 8.º, se não existir outra solução satisfatória, com os fundamentos seguintes:
 
-a) — No interesse da saúde e da segurança públicas, — No interesse da segurança aeronáutica, — Para evitar danos importantes às culturas, ao gado, às florestas, às pescas ou às águas, — Para a protecção da flora e da fauna;
-
 — No interesse da saúde e da segurança públicas,
 
 — No interesse da segurança aeronáutica,

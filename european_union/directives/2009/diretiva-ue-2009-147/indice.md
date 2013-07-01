@@ -42,16 +42,216 @@
 
 [Artigo 20.º](artigo-0020.md)
 
+## ANEXO I
+
+### GAVIIFORMES
+
+[Gaviidae](anexo-i/gaviidae.md)
+
+### PODICIPEDIFORMES
+
+[Podicipedidae](anexo-i/podicipedidae.md)
+
+### PROCELLARIIFORMES
+
+[Procellariidae](anexo-i/procellariidae.md)
+
+[Hydrobatidae](anexo-i/hydrobatidae.md)
+
+### PELECANIFORMES
+
+[Pelecanidae](anexo-i/pelecanidae.md)
+
+[Phalacrocoracidae](anexo-i/phalacrocoracidae.md)
+
+### CICONIIFORMES
+
+[Ardeidae](anexo-i/ardeidae.md)
+
+[Ciconiidae](anexo-i/ciconiidae.md)
+
+[Threskiornithidae](anexo-i/threskiornithidae.md)
+
+### PHOENICOPTERIFORMES
+
+[Phoenicopteridae](anexo-i/phoenicopteridae.md)
+
+### ANSERIFORMES
+
+[Anatidae](anexo-i/anatidae.md)
+
+### FALCONIFORMES
+
+[Pandionidae](anexo-i/pandionidae.md)
+
+[Accipitridae](anexo-i/accipitridae.md)
+
+[Falconidae](anexo-i/falconidae.md)
+
+### GALLIFORMES
+
+[Tetraonidae](anexo-i/tetraonidae.md)
+
+[Phasianidae](anexo-i/phasianidae.md)
+
+### GRUIFORMES
+
+[Turnicidae](anexo-i/turnicidae.md)
+
+[Gruidae](anexo-i/gruidae.md)
+
+[Rallidae](anexo-i/rallidae.md)
+
+[Otididae](anexo-i/otididae.md)
+
+### CHARADRIIFORMES
+
+[Recurvirostridae](anexo-i/recurvirostridae.md)
+
+[Burhinidae](anexo-i/burhinidae.md)
+
+[Glareolidae](anexo-i/glareolidae.md)
+
+[Charadriidae](anexo-i/charadriidae.md)
+
+[Scolopacidae](anexo-i/scolopacidae.md)
+
+[Laridae](anexo-i/laridae.md)
+
+[Sternidae](anexo-i/sternidae.md)
+
+[Alcidae](anexo-i/alcidae.md)
+
+### PTEROCLIFORMES
+
+[Pteroclididae](anexo-i/pteroclididae.md)
+
+### COLUMBIFORMES
+
+[Columbidae](anexo-i/columbidae.md)
+
+### STRIGIFORMES
+
+[Strigidae](anexo-i/strigidae.md)
+
+### CAPRIMULGIFORMES
+
+[Caprimulgidae](anexo-i/caprimulgidae.md)
+
+### APODIFORMES
+
+[Apodidae](anexo-i/apodidae.md)
+
+### CORACIIFORMES
+
+[Alcedinidae](anexo-i/alcedinidae.md)
+
+[Coraciidae](anexo-i/coraciidae.md)
+
+### PICIFORMES
+
+[Picidae](anexo-i/picidae.md)
+
+### PASSERIFORMES
+
+[Alaudidae](anexo-i/alaudidae.md)
+
+[Motacillidae](anexo-i/motacillidae.md)
+
+[Troglodytidae](anexo-i/troglodytidae.md)
+
+[Muscicapidae (Turdinae)](anexo-i/muscicapidae-turdinae.md)
+
+[Muscicapidae (Sylviinae)](anexo-i/muscicapidae-sylviinae.md)
+
+[Muscicapidae (Muscicapinae)](anexo-i/muscicapidae-muscicapinae.md)
+
+[Paridae](anexo-i/paridae.md)
+
+[Sittidae](anexo-i/sittidae.md)
+
+[Certhiidae](anexo-i/certhiidae.md)
+
+[Laniidae](anexo-i/laniidae.md)
+
+[Corvidae](anexo-i/corvidae.md)
+
+[Fringillidae (Fringillinae)](anexo-i/fringillidae-fringillinae.md)
+
+[Fringillidae (Carduelinae)](anexo-i/fringillidae-carduelinae.md)
+
+[Emberizidae (Emberizinae)](anexo-i/emberizidae-emberizinae.md)
+
+## ANEXO II
+
+### PARTE A
+
+[ANSERIFORMES](anexo-ii/anseriformes.md)
+
+[GALLIFORMES](anexo-ii/galliformes.md)
+
+[GRUIFORMES](anexo-ii/gruiformes.md)
+
+[CHARADRIIFORMES](anexo-ii/charadriiformes.md)
+
+[COLUMBIFORMES](anexo-ii/columbiformes.md)
+
+### PARTE B
+
+[ANSERIFORMES](anexo-ii/anseriformes-2.md)
+
+[GALLIFORMES](anexo-ii/galliformes-2.md)
+
+[GRUIFORMES](anexo-ii/gruiformes-2.md)
+
+[CHARADRIIFORMES](anexo-ii/charadriiformes-2.md)
+
+[COLUMBIFORMES](anexo-ii/columbiformes-2.md)
+
+[PASSERIFORMES](anexo-ii/passeriformes.md)
+
+## ANEXO III
+
+### PARTE A
+
+[ANSERIFORMES](anexo-iii/anseriformes.md)
+
+[GALLIFORMES](anexo-iii/galliformes.md)
+
+[COLUMBIFORMES](anexo-iii/columbiformes.md)
+
+### PARTE B
+
+[ANSERIFORMES](anexo-iii/anseriformes-2.md)
+
+[GALLIFORMES](anexo-iii/galliformes-2.md)
+
+[GRUIFORMES](anexo-iii/gruiformes.md)
+
+[CHARADRIIFORMES](anexo-iii/charadriiformes.md)
+
+[ANEXO IV](anexo-iv/anexo.md)
+
+[ANEXO V](anexo-v/anexo.md)
+
+## ANEXO VI
+
+[PARTE A](anexo-vi/parte-a.md)
+
+[PARTE B](anexo-vi/parte-b.md)
+
+[ANEXO VII](anexo-vii/anexo.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/a3b1a793-7b18-49f7-a05c-19d10796cdff.0018.02/DOC_1#ntc1-L_2010020PT.01000701-E0001) Parecer emitido em 10 de Junho de 2009 (ainda não publicado no Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/a592e30f-6d1c-414e-bc36-72e26f4d523b.0018.03/DOC_1#src.E0001)) Parecer emitido em 10 de Junho de 2009 (ainda não publicado no Jornal Oficial).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/a3b1a793-7b18-49f7-a05c-19d10796cdff.0018.02/DOC_1#ntc2-L_2010020PT.01000701-E0002) Parecer do Parlamento Europeu de 20 de Outubro de 2009 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 26 de Novembro de 2009.
+> ([^2^](http://publications.europa.eu/resource/cellar/a592e30f-6d1c-414e-bc36-72e26f4d523b.0018.03/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 20 de Outubro de 2009 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 26 de Novembro de 2009.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/a3b1a793-7b18-49f7-a05c-19d10796cdff.0018.02/DOC_1#ntc3-L_2010020PT.01000701-E0003) [JO L 103 de 25.4.1979, p. 1](http://publications.europa.eu/resource/oj/JOL_1979_103_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/a592e30f-6d1c-414e-bc36-72e26f4d523b.0018.03/DOC_1#src.E0003)) JO L 103 de 25.4.1979, p. 1.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/a3b1a793-7b18-49f7-a05c-19d10796cdff.0018.02/DOC_1#ntc4-L_2010020PT.01000701-E0004) Ver partes A e B do anexo VI.
+> ([^4^](http://publications.europa.eu/resource/cellar/a592e30f-6d1c-414e-bc36-72e26f4d523b.0018.03/DOC_1#src.E0004)) Ver partes A e B do anexo VI.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/a3b1a793-7b18-49f7-a05c-19d10796cdff.0018.02/DOC_1#ntc5-L_2010020PT.01000701-E0005) [JO L 242 de 10.9.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_242_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/a592e30f-6d1c-414e-bc36-72e26f4d523b.0018.03/DOC_1#src.E0005)) JO L 242 de 10.9.2002, p. 1.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/a3b1a793-7b18-49f7-a05c-19d10796cdff.0018.02/DOC_1#ntc6-L_2010020PT.01000701-E0006) [JO L 184 de 17.7.1999, p. 23](http://publications.europa.eu/resource/oj/JOL_1999_184_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/a592e30f-6d1c-414e-bc36-72e26f4d523b.0018.03/DOC_1#src.E0006)) JO L 184 de 17.7.1999, p. 23.
