@@ -12,17 +12,15 @@ Tendo em conta a proposta da Comissão Europeia,
 
 Após transmissão do projecto de acto legislativo aos parlamentos nacionais,
 
-Tendo em conta o parecer do Parlamento Europeu [([^1])](http://publications.europa.eu/resource/cellar/c8791d2a-1fe4-43cc-a716-59c36d50e3f4.0014.03/DOC_1#ntr1-L_2011345PT.01000801-E0001),
+Tendo em conta o parecer do Parlamento Europeu ([^1^](http://publications.europa.eu/resource/cellar/a68f20f7-8710-4318-bfd4-a62f9acfbd40.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social Europeu [([^2])](http://publications.europa.eu/resource/cellar/c8791d2a-1fe4-43cc-a716-59c36d50e3f4.0014.03/DOC_1#ntr2-L_2011345PT.01000801-E0002),
+Tendo em conta o parecer do Comité Económico e Social Europeu ([^2^](http://publications.europa.eu/resource/cellar/a68f20f7-8710-4318-bfd4-a62f9acfbd40.0018.03/DOC_1#E0002)),
 
 Deliberando de acordo com um processo legislativo especial,
 
-Considerando o seguinte:
+(1) A Directiva 90/435/CEE do Conselho, de 23 de Julho de 1990, relativa ao regime fiscal comum aplicável às sociedades-mães e sociedades afiliadas de Estados-Membros diferentes ([^3^](http://publications.europa.eu/resource/cellar/a68f20f7-8710-4318-bfd4-a62f9acfbd40.0018.03/DOC_1#E0003)) foi alterada por diversas vezes de modo substancial ([^4^](http://publications.europa.eu/resource/cellar/a68f20f7-8710-4318-bfd4-a62f9acfbd40.0018.03/DOC_1#E0004)). Uma vez que são necessárias novas alterações, a Directiva deverá ser reformulada por razões de clareza.
 
-(1) A Directiva 90/435/CEE do Conselho, de 23 de Julho de 1990, relativa ao regime fiscal comum aplicável às sociedades-mães e sociedades afiliadas de Estados-Membros diferentes [([^3])](http://publications.europa.eu/resource/cellar/c8791d2a-1fe4-43cc-a716-59c36d50e3f4.0014.03/DOC_1#ntr3-L_2011345PT.01000801-E0003) foi alterada por diversas vezes de modo substancial [([^4])](http://publications.europa.eu/resource/cellar/c8791d2a-1fe4-43cc-a716-59c36d50e3f4.0014.03/DOC_1#ntr4-L_2011345PT.01000801-E0004). Uma vez que são necessárias novas alterações, a Directiva deverá ser reformulada por razões de clareza.
-
-(2) À luz do acórdão do Tribunal de Justiça de 6 de Maio de 2008 proferido no âmbito do processo C-133/06 [([^5])](http://publications.europa.eu/resource/cellar/c8791d2a-1fe4-43cc-a716-59c36d50e3f4.0014.03/DOC_1#ntr5-L_2011345PT.01000801-E0005), considera-se necessário reformular artigo 4.º, n.º 3, segundo parágrafo, da Directiva 90/435/CEE, com o objectivo de deixar claro que as regras a que aí é feita referência são adoptadas pelo Conselho pelo procedimento previsto no Tratado. Além disso, cumpre actualizar os anexos da referida directiva.
+(2) À luz do acórdão do Tribunal de Justiça de 6 de Maio de 2008 proferido no âmbito do processo C-133/06 ([^5^](http://publications.europa.eu/resource/cellar/a68f20f7-8710-4318-bfd4-a62f9acfbd40.0018.03/DOC_1#E0005)), considera-se necessário reformular artigo 4.º, n.º 3, segundo parágrafo, da Directiva 90/435/CEE, com o objectivo de deixar claro que as regras a que aí é feita referência são adoptadas pelo Conselho pelo procedimento previsto no Tratado. Além disso, cumpre actualizar os anexos da referida directiva.
 
 (3) O objectivo da presente Directiva é isentar de retenção na fonte os dividendos e outro tipo de distribuição de lucros pagos pelas sociedades afiliadas às respectivas sociedades-mãe, bem como suprimir a dupla tributação de tais rendimentos ao nível da sociedade-mãe.
 

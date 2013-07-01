@@ -24,14 +24,40 @@
 
 [Artigo 11.º](artigo-0011.md)
 
+## ANEXO I
+
+### PARTE A
+
+[Lista das sociedades a que se refere o artigo 2.º, alínea a), subalínea i)](anexo-i/lista-das-sociedades-a-que-se-refere-o-artigo-2-o-alinea-a-s.md)
+
+### PARTE B
+
+[Lista de impostos a que se refere o artigo 2.º, alínea a), subalínea iii)](anexo-i/lista-de-impostos-a-que-se-refere-o-artigo-2-o-alinea-a-suba.md)
+
+## ANEXO II
+
+[PARTE A](anexo-ii/parte-a.md)
+
+[PARTE B](anexo-ii/parte-b.md)
+
+[ANEXO III](anexo-iii/anexo.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/c8791d2a-1fe4-43cc-a716-59c36d50e3f4.0014.03/DOC_1#ntc1-L_2011345PT.01000801-E0001) Parecer emitido em 4 de Maio de 2011 (ainda não publicado no Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/a68f20f7-8710-4318-bfd4-a62f9acfbd40.0018.03/DOC_1#src.E0001)) Parecer emitido em 4 de Maio de 2011 (ainda não publicado no Jornal Oficial).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/c8791d2a-1fe4-43cc-a716-59c36d50e3f4.0014.03/DOC_1#ntc2-L_2011345PT.01000801-E0002) [JO C 107 de 6.4.2011, p. 73](http://publications.europa.eu/resource/oj/JOC_2011_107_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/a68f20f7-8710-4318-bfd4-a62f9acfbd40.0018.03/DOC_1#src.E0002)) JO C 107 de 6.4.2011, p. 73.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/c8791d2a-1fe4-43cc-a716-59c36d50e3f4.0014.03/DOC_1#ntc3-L_2011345PT.01000801-E0003) [JO L 225 de 20.8.1990, p. 6](http://publications.europa.eu/resource/oj/JOL_1990_225_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/a68f20f7-8710-4318-bfd4-a62f9acfbd40.0018.03/DOC_1#src.E0003)) JO L 225 de 20.8.1990, p. 6.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/c8791d2a-1fe4-43cc-a716-59c36d50e3f4.0014.03/DOC_1#ntc4-L_2011345PT.01000801-E0004) Ver Parte A do anexo II.
+> ([^4^](http://publications.europa.eu/resource/cellar/a68f20f7-8710-4318-bfd4-a62f9acfbd40.0018.03/DOC_1#src.E0004)) Ver Parte A do anexo II.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/c8791d2a-1fe4-43cc-a716-59c36d50e3f4.0014.03/DOC_1#ntc5-L_2011345PT.01000801-E0005) Colectânea [2008] I-03189.
+> ([^5^](http://publications.europa.eu/resource/cellar/a68f20f7-8710-4318-bfd4-a62f9acfbd40.0018.03/DOC_1#src.E0005)) Colectânea [2008] I-03189.
+
+> ([^6^](http://publications.europa.eu/resource/cellar/a68f20f7-8710-4318-bfd4-a62f9acfbd40.0018.03/DOC_1#src.E0006)) JO L 294 de 10.11.2001, p. 1.
+
+> ([^7^](http://publications.europa.eu/resource/cellar/a68f20f7-8710-4318-bfd4-a62f9acfbd40.0018.03/DOC_1#src.E0007)) JO L 294 de 10.11.2001, p. 22.
+
+> ([^8^](http://publications.europa.eu/resource/cellar/a68f20f7-8710-4318-bfd4-a62f9acfbd40.0018.03/DOC_1#src.E0008)) JO L 207 de 18.8.2003, p. 1.
+
+> ([^9^](http://publications.europa.eu/resource/cellar/a68f20f7-8710-4318-bfd4-a62f9acfbd40.0018.03/DOC_1#src.E0009)) JO L 207 de 18.8.2003, p. 25.

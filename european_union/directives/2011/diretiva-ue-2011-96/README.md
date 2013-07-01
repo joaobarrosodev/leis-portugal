@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2011-12-29 | Directiva 2011/96/UE do Conselho, de 30 de Novembro de 2011 |
+| 2013-07-01 | DIRETIVA 2013/13/UE DO CONSELHO de 13 de maio de 2013 |

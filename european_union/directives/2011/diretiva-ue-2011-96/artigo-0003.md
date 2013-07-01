@@ -2,7 +2,7 @@
 
 1. Para efeitos da presente directiva:
 
-a) É reconhecida a qualidade de sociedade-mãe: i) pelo menos a uma sociedade de um Estado-Membro que satisfaça as condições enunciadas no artigo 2.º e que detenha uma participação mínima de 10 % no capital de uma sociedade de outro Estado-Membro que satisfaça as mesmas condições, ii) nas mesmas condições, a uma sociedade de um Estado-Membro que detenha uma participação mínima de 10 % no capital de uma sociedade do mesmo Estado-Membro, total ou parcialmente, por intermédio de um estabelecimento estável da primeira sociedade situado noutro Estado-Membro.
+a) É reconhecida a qualidade de sociedade-mãe:
 
 i) pelo menos a uma sociedade de um Estado-Membro que satisfaça as condições enunciadas no artigo 2.º e que detenha uma participação mínima de 10 % no capital de uma sociedade de outro Estado-Membro que satisfaça as mesmas condições,
 
