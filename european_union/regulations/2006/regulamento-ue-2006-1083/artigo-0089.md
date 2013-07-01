@@ -12,6 +12,8 @@ iii) a declaração de encerramento a que se refere a alínea e) do n.º 1 do ar
 
 b) Não haja um parecer fundamentado da Comissão sobre eventuais infracções nos termos do artigo 226.º do Tratado, relativamente à operação ou às operações cujas despesas são declaradas no pedido de pagamento em questão.
 
+Relativamente à Croácia, o pedido de pagamento acompanhado dos documentos enumerados na alínea a), subalíneas i) a iii), deve ser enviado até 31 de Março de 2018.
+
 2. A não transmissão à Comissão de um dos documentos referidos no n.º 1 resulta na anulação automática do saldo final, em conformidade com o artigo 93.º
 
 3. A Comissão deve informar o Estado-Membro do seu parecer sobre o teor a declaração de encerramento referida na subalínea iii) da alínea a) do n.º 1, no prazo de cinco meses a contar da data de recepção da declaração. Na falta de observações da Comissão no prazo de cinco meses, considera-se que a declaração de encerramento foi aceite.

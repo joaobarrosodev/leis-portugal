@@ -8,7 +8,7 @@ Todavia, no que respeita apenas aos regimes de auxílios na acepção do artigo 
 
 a) Os adiantamentos estão sujeitos a uma garantia bancária apresentada por um banco ou outra instituição financeira estabelecida num Estado-Membro;
 
-c) Os adiantamentos estão cobertos pelas despesas pagas pelos beneficiários na execução do projecto e são comprovados por facturas, ou por documentos contabilísticos com valor probatório equivalente, o mais tardar três anos após o ano de pagamento do adiantamento ou em 31 de Dezembro de 2015, consoante a data que ocorrer primeiro; caso contrário, a declaração de despesas seguinte é corrigida em conformidade.
+c) Os adiantamentos estão cobertos pelas despesas pagas pelos beneficiários na execução do projecto e são comprovados por facturas, ou por documentos contabilísticos com valor probatório equivalente, o mais tardar três anos após o ano de pagamento do adiantamento ou em 31 de Dezembro de 2015, consoante a data que ocorrer primeiro; caso contrário, a declaração de despesas seguinte é corrigida em conformidade. [**►A1**](http://publications.europa.eu/resource/celex/12012J) Relativamente à Croácia, os adiantamentos estão cobertos pelas despesas pagas pelos beneficiários na execução do projecto e são comprovados por facturas, ou por documentos contabilísticos com valor probatório equivalente, o mais tardar três anos após o ano de pagamento do adiantamento ou em 31 de Dezembro de 2016, consoante a data que ocorrer primeiro; caso contrário, a declaração de despesas seguinte é corrigida em conformidade.**◄**
 
 O instrumento apresentado como garantia por uma entidade pública ou pelo próprio Estado-Membro é considerado equivalente às garantias referidas no primeiro parágrafo da alínea a).
 

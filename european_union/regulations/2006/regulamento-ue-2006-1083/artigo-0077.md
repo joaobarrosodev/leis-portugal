@@ -4,9 +4,9 @@
 
 2. Em derrogação do artigo 53.º, n.º 2 e n.º 4, segunda frase, e dos limites máximos fixados no anexo III, os pagamentos intermédios e os pagamentos do saldo final são aumentados em dez pontos percentuais acima da taxa de co-financiamento aplicável a cada eixo prioritário, sem exceder 100 %, a aplicar ao montante das despesas elegíveis inscritas de novo em cada declaração de despesas certificada apresentada durante o período em que o Estado-Membro preencha uma das seguintes condições:
 
-a) Ser-lhe concedida assistência financeira ao abrigo do Regulamento (UE) n.º 407/2010 do Conselho, de 11 de Maio de 2010, que cria um mecanismo europeu de estabilização financeira ([^19^](http://publications.europa.eu/resource/cellar/cd4249a1-d810-42e5-abff-d092794962e9.0018.03/DOC_1#E0019)), ou ter-lhe sido prestada assistência financeira por outros Estados-Membros da área do euro antes da entrada em vigor daquele regulamento;
+a) Ser-lhe concedida assistência financeira ao abrigo do Regulamento (UE) n.º 407/2010 do Conselho, de 11 de Maio de 2010, que cria um mecanismo europeu de estabilização financeira ([^20^](http://publications.europa.eu/resource/cellar/73e05683-9c05-4ad2-b55b-6bf5914c60d0.0018.03/DOC_1#E0020)), ou ter-lhe sido prestada assistência financeira por outros Estados-Membros da área do euro antes da entrada em vigor daquele regulamento;
 
-b) Ser-lhe concedida assistência financeira a médio prazo ao abrigo do Regulamento (CE) n.º 332/2002 do Conselho, de 18 de Fevereiro de 2002, que estabelece um mecanismo de apoio financeiro a médio prazo às balanças de pagamentos dos Estados-Membros ([^20^](http://publications.europa.eu/resource/cellar/cd4249a1-d810-42e5-abff-d092794962e9.0018.03/DOC_1#E0020));
+b) Ser-lhe concedida assistência financeira a médio prazo ao abrigo do Regulamento (CE) n.º 332/2002 do Conselho, de 18 de Fevereiro de 2002, que estabelece um mecanismo de apoio financeiro a médio prazo às balanças de pagamentos dos Estados-Membros ([^21^](http://publications.europa.eu/resource/cellar/73e05683-9c05-4ad2-b55b-6bf5914c60d0.0018.03/DOC_1#E0021));
 
 c) Ser-lhe concedida assistência financeira ao abrigo do Tratado que institui o Mecanismo Europeu de Estabilização Financeira, depois de este ter entrado em vigor.
 

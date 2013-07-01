@@ -13,3 +13,5 @@ A avaliação *ex post* é realizada em relação a cada um dos objectivos e dev
 A avaliação *ex post* identifica os factores que contribuem para o êxito ou o insucesso da execução dos programas operacionais, bem como as boas práticas.
 
 A avaliação *ex post* deve estar concluída até 31 de Dezembro de 2015.
+
+Relativamente à Croácia, a avaliação *ex post* dos programas operacionais deve estar concluída até 31 de Dezembro de 2016.

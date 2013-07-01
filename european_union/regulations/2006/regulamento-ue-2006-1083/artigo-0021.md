@@ -1,14 +1,14 @@
 ###### Artigo 21.º — Recursos para o Objectivo da Cooperação Territorial Europeia
 
-1. Os recursos globais para o Objectivo da Cooperação Territorial Europeia elevam-se a 2,52 % dos recursos referidos no n.º 1 do artigo 15.º (ou seja, um total de 7 750 081 461 EUR) e, com exclusão do montante referido no ponto 22 do anexo II, são distribuídos entre as diferentes vertentes do seguinte modo:
+1. Os recursos globais para o Objectivo da Cooperação Territorial Europeia elevam-se a 2,52 % dos recursos referidos no artigo 18.º, n.º 1, (ou seja, um total de 7 759 453 120 EUR) e, com exclusão do montante referido no ponto 22 do anexo II, são distribuídos entre as diferentes vertentes do seguinte modo:
 
-a) 73,86 % (ou seja, um total de 5 576 358 149 EUR) para o financiamento da cooperação transfronteiriça a que se refere o n.º 1 do artigo 7.º, utilizando como critério para calcular a repartição indicativa por Estado-Membro a população elegível;
+a) 73,86 % (ou seja, um total de 5 583 386 893 EUR) para o financiamento da cooperação transfronteiriça a que se refere o artigo 7.º, n.º 1, utilizando como critério para calcular a repartição indicativa por Estado-Membro a população elegível;
 
-b) 20,95 % (ou seja, um total de 1 581 720 322 EUR) para o financiamento da cooperação transnacional a que se refere o n.º 2 do artigo 7.º, utilizando como critério para calcular a repartição indicativa por Estado-Membro a população elegível;
+b) 20,95 % (ou seja, um total de 1 583 594 654 EUR) para o financiamento da cooperação transnacional a que se refere o artigo 7.º, n.º 2, utilizando como critério para calcular a repartição indicativa por Estado-Membro a população elegível;
 
-c) 5,19 % (ou seja, um total de 392 002 991 EUR) para o financiamento da cooperação inter-regional, das redes de cooperação e do intercâmbio de experiências a que se refere o n.º 3 do artigo 7.º
+c) 5,19 % (ou seja, um total de 392 471 574 EUR) para o financiamento da cooperação interregional, das redes de cooperação e do intercâmbio de experiências a que se refere o artigo 7.º, n.º 3.
 
-2. A participação do FEDER nos programas transfronteiriços e relativos às bacias marítimas a título do Instrumento Europeu de Vizinhança e Parceria e nos programas transfronteiriços a título do Instrumento de Assistência de Pré-adesão, ao abrigo do Regulamento (CE) n.º 1085/2006, eleva-se a 813 966 000 EUR, em resultado da indicação de cada Estado-Membro em causa, deduzidos das dotações indicadas na alínea a) do n.º 1. Estas participações do FEDER não estão sujeitas a reafectação entre os Estados-Membros em causa.
+2. A participação do FEDER nos programas transfronteiriços e relativos às bacias marítimas a título do Instrumento Europeu de Vizinhança e Parceria e nos programas transfronteiriços a título do Instrumento de Assistência de PréAdesão, ao abrigo do Regulamento (CE) n.º 1085/2006, eleva-se a 817 691 234 EUR, em resultado da indicação de cada Estado-Membro em causa, deduzidos das dotações indicadas no n.º 1, alínea a). Estas participações do FEDER não estão sujeitas a reafectação entre os Estados-Membros em causa.
 
 3. A participação do FEDER nos programas transfronteiriços e relativos às bacias marítimas a título dos instrumentos referidos no n.º 2 é concedida desde que a participação proveniente desses instrumentos em cada programa seja pelo menos equivalente à participação do FEDER. Todavia, essa equivalência está sujeita a um montante máximo de 465 690 000 EUR, a título do Instrumento Europeu de Vizinhança e Parceria, e de 243 782 000 EUR a título do Instrumento de Assistência de Pré-adesão.
 

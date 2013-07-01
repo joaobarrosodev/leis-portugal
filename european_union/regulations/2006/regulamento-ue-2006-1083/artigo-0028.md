@@ -2,9 +2,13 @@
 
 1. O quadro de referência estratégico nacional é preparado pelo Estado-Membro, após consulta aos parceiros pertinentes conforme referido no artigo 11.º, nos termos que considerar mais adequados e de acordo com a sua estrutura institucional. O quadro de referência estratégico nacional deve abranger o período compreendido entre 1 de Janeiro de 2007 e 31 de Dezembro de 2013.
 
+Relativamente à Croácia, o quadro de referência estratégico nacional abrange o período compreendido entre a data de adesão e 31 de Dezembro de 2013.
+
 Os Estados-Membros preparam o quadro de referência estratégico nacional em concertação com a Comissão a fim de assegurar uma abordagem comum.
 
 2. Cada Estado-Membro envia o quadro de referência estratégico nacional à Comissão no prazo de cinco meses a contar da aprovação das orientações estratégicas da Comunidade em matéria de coesão. A Comissão toma nota da estratégia nacional e dos temas prioritários escolhidos para a intervenção dos fundos e apresenta os comentários que considerar adequados no prazo de três meses a contar da data de recepção do quadro.
+
+A Croácia envia o quadro de referência estratégico nacional à Comissão no prazo de três meses a contar da data de adesão.
 
 Os Estados-Membros podem apresentar ao mesmo tempo o quadro de referência estratégico nacional e os programas operacionais referidos no artigo 32.º
 

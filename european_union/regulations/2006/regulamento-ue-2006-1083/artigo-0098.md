@@ -6,6 +6,8 @@
 
 Os recursos dos fundos assim libertados podem ser reutilizados pelo Estado-Membro, até 31 de Dezembro de 2015, no âmbito do programa operacional em causa, nos termos do n.º 3.
 
+Relativamente à Croácia, os recursos dos fundos assim libertados podem ser reutilizados pela Croácia até 31 de Dezembro de 2016.
+
 3. A participação anulada em conformidade com o n.º 2 não pode ser reutilizada para a operação ou operações que tenham sido objecto da correcção nem, no caso de uma correcção financeira efectuada devido a uma irregularidade sistémica, para operações realizadas no quadro da totalidade ou de parte do eixo prioritário em que ocorreu a irregularidade sistémica.
 
 4. Em caso de irregularidades sistémicas, o Estado-Membro deve alargar o alcance dos seus inquéritos de forma a cobrir todas as operações susceptíveis de serem afectadas.

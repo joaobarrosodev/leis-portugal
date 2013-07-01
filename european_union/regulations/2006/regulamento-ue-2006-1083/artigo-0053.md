@@ -8,7 +8,7 @@ b) Da despesa pública elegível.
 
 2. A participação dos fundos ao nível dos programas operacionais ao abrigo do Objectivo da Convergência e do Objectivo da Competitividade Regional e do Emprego fica sujeita aos limites máximos fixados no anexo III.
 
-3. Para os programas operacionais ao abrigo do Objectivo da Cooperação Territorial Europeia em que pelo menos um participante pertença a um Estado-Membro cujo PIB médio *per capita* no período de 2001 a 2003 se tenha situado abaixo de 85 % da média da UE-25 durante o mesmo período, a participação do FEDER não deve exceder 85 % da despesa elegível. Para todos os outros programas operacionais, a participação do FEDER não deve exceder 75 % da despesa elegível co-financiada pelo FEDER.
+3. Para os programas operacionais a título do Objectivo da Cooperação Territorial Europeia em que pelo menos um participante pertença a um Estado-Membro cujo PIB médio per capita no período de 2001 a 2003 se tenha situado abaixo de 85 % da média da UE25 durante o mesmo período, ou para os programas em que a Croácia seja país participante, a participação do FEDER não deve exceder 85 % da despesa elegível. Para todos os outros programas operacionais, a participação do FEDER não deve exceder 75 % da despesa elegível cofinanciada pelo FEDER.
 
 4. A participação dos fundos ao nível dos eixos prioritários não fica sujeita aos limites máximos fixados no n.º 3 e no anexo III. Todavia, a participação é estabelecida por forma a assegurar o respeito do montante máximo de participação dos fundos e a taxa de participação máxima de cada fundo estabelecida ao nível do programa operacional.
 

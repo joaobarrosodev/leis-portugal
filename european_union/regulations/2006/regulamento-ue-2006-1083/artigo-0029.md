@@ -21,3 +21,5 @@ b) As realizações, os desafios e as perspectivas futuras quanto à execução 
 c) Exemplos de boas práticas.
 
 4. As referências ao programa nacional de reformas no presente artigo dizem respeito às Orientações Integradas para o Crescimento e o Emprego (2005-2008) e aplicam-se igualmente a quaisquer orientações equivalentes definidas pelo Conselho Europeu.
+
+5. Os n.^os^ 1 a 4 não são aplicáveis à Croácia.

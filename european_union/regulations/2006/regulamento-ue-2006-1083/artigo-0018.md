@@ -1,6 +1,6 @@
 ###### Artigo 18.º — Recursos globais
 
-1. Os recursos disponíveis para autorização a título dos fundos para o período de 2007 a 2013 elevam-se a 308 041 000 000 EUR a preços de 2004, em conformidade com a repartição anual indicada no anexo I.
+1. Os recursos disponíveis para autorização a título dos fundos para o período de 2007 a 2013 elevam-se a 308 417 037 817 EUR a preços de 2004, em conformidade com a repartição anual indicada no Anexo I.
 
 Para efeitos da programação e subsequente inclusão no Orçamento Geral da União Europeia, os montantes referidos no primeiro parágrafo são indexados à taxa anual de 2 %.
 

@@ -2,6 +2,8 @@
 
 1. A partir de 2008, a autoridade de gestão transmite à Comissão, até 30 de Junho de cada ano, um relatório anual e, até 31 de Março de 2017, um relatório final sobre a execução do programa operacional.
 
+Relativamente à Croácia, a autoridade de gestão transmite à Comissão, até 31 de Março de 2018, um relatório final sobre a execução do programa operacional.
+
 2. A fim de poderem dar uma imagem clara da execução do programa operacional, os relatórios referidos no n.º 1 devem incluir os seguintes elementos:
 
 a) Progressos realizados na execução do programa operacional e seus eixos prioritários em relação aos seus objectivos específicos e verificáveis, incluindo, se e quando tal seja possível, uma quantificação utilizando os indicadores referidos na alínea c) do n.º 1 do artigo 37.º a nível do eixo prioritário;

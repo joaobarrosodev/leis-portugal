@@ -12,6 +12,8 @@ d) Caso se registem dificuldades de execução.
 
 Se necessário, os programas operacionais são revistos após a afectação das reservas a que se referem os artigos 50. e 51.º
 
+Relativamente à Croácia, os programas operacionais adoptados antes da data de adesão podem ser revistos com o único propósito de garantir um melhor alinhamento pelo presente regulamento.
+
 2. A Comissão adopta uma decisão sobre os pedidos de revisão de programas operacionais logo que possível e o mais tardar três meses após a sua apresentação formal pelo Estado-Membro.
 
 3. A revisão dos programas operacionais não implica a revisão da decisão da Comissão a que se refere o n.º 3 do artigo 28.º

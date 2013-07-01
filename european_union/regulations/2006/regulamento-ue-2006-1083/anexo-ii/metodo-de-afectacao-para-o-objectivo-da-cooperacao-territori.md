@@ -4,4 +4,8 @@
 
 a) Para a vertente transfronteiriça a que se refere o n.º 1 do artigo 7.º, com base na população das regiões do nível NUTS 3 nas zonas situadas nas fronteiras terrestres e marítimas, relativamente à população total de todas as regiões elegíveis;
 
-b) Para a vertente transnacional a que se refere o n.º 2 do artigo 7.º, com base na população total do Estado-Membro, relativamente à população total de todos os Estados-Membros em causa.
+b) Para a vertente transnacional a que se refere o n.º 2 do artigo 7.º, com base na população total do Estado-Membro, relativamente à população total de todos os Estados-Membros em causa;
+
+c) Para a Croácia, os recursos para o financiamento da cooperação transfronteiriça elevam-se a 7 028 744 EUR a preços de 2004;
+
+d) Para a Croácia, os recursos para o financiamento da cooperação transnacional elevam-se a 1 874 332 EUR a preços de 2004.
