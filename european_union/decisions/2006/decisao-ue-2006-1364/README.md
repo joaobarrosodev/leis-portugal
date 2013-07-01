@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2006-09-22 | Decisão n. o 1364/2006/CE do Parlamento Europeu e do Conselho, de 6 de Setembro de 2006 |
+| 2013-07-01 | REGULAMENTO (UE) N. o 517/2013 |
