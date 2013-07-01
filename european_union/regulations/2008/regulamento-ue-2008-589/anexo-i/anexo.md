@@ -11,6 +11,9 @@
 | EL | «Αυγά ελεύθερης βοσκής» | «Αυγά αχυρώνα ή αυγά στρωμνής» | «Αυγά κλωβοστοιχίας» |
 | EN | «Free range eggs» | «Barn eggs» | «Eggs from caged hens» |
 | FR | «Œufs de poules élevées en plein air» | «Œufs de poules élevées au sol» | «Œufs de poules élevées en cage» |
+| [▼M5](http://publications.europa.eu/resource/celex/32013R0519) |  |  |  |
+| HR | «Jaja iz slobodnog uzgoja» | «Jaja iz štalskog (podnog) uzgoja» | «Jaja iz kaveznog (baterijskog) uzgoja» |
+| [▼B](http://publications.europa.eu/resource/celex/32008R0589) |  |  |  |
 | GA | «Uibheacha saor-raoin» | «Uibheacha sciobóil» | «Uibheacha ó chearca chúbarnaí» |
 | IT | «Uova da allevamento all'aperto» | «Uova da allevamento a terra» | «Uova da allevamento in gabbie» |
 | LV | «Brīvās turēšanas apstākļos dētās olas» | «Kūtī dētas olas» | «Sprostos dētas olas» |
@@ -26,50 +29,31 @@
 | FI | «Ulkokanojen munia» | «Lattiakanojen munia» | «Häkkikanojen munia» |
 | SV | «Ägg från utehöns» | «Ägg från frigående höns inomhus» | «Ägg från burhöns» |
 
-Código Línguas
-
-BG «Уголемени клетки»
-
-ES «Jaulas acondicionadas»
-
-CS «Obohacené klece»
-
-DA «Stimulusberigede bure»
-
-DE «ausgestalteter Käfig»
-
-ET «Täiustatud puurid»
-
-EL «Αναβαθμισμένοι/Διευθετημένοι κλωβοί»
-
-EN «Enriched cages»
-
-FR «Cages aménagées»
-
-GA «Cásanna Saibhrithe»
-
-IT «Gabbie attrezzate»
-
-LV «Uzlaboti būri»
-
-LT «Pagerinti narveliai»
-
-HU «Feljavított ketrecek»
-
-MT «Gaġeg arrikkiti»
-
-NL «Aangepaste kooi» of «Verrijkte kooi»
-
-PL «Klatki ulepszone»
-
-PT «Gaiolas melhoradas»
-
-RO «Cuști îmbunătățite»
-
-SK «Obohatené klietky»
-
-SL «Obogatene kletke»
-
-FI «Varustellut häkit»
-
-SV «Inredd bur»
+| Código Línguas |  |
+| --- | --- |
+| BG | «Уголемени клетки» |
+| ES | «Jaulas acondicionadas» |
+| CS | «Obohacené klece» |
+| DA | «Stimulusberigede bure» |
+| DE | «ausgestalteter Käfig» |
+| ET | «Täiustatud puurid» |
+| EL | «Αναβαθμισμένοι/Διευθετημένοι κλωβοί» |
+| EN | «Enriched cages» |
+| FR | «Cages aménagées» |
+| [▼M5](http://publications.europa.eu/resource/celex/32013R0519) |  |
+| HR | «Obogaćeni kavezi» |
+| [▼B](http://publications.europa.eu/resource/celex/32008R0589) |  |
+| GA | «Cásanna Saibhrithe» |
+| IT | «Gabbie attrezzate» |
+| LV | «Uzlaboti būri» |
+| LT | «Pagerinti narveliai» |
+| HU | «Feljavított ketrecek» |
+| MT | «Gaġeg arrikkiti» |
+| NL | «Aangepaste kooi» of «Verrijkte kooi» |
+| PL | «Klatki ulepszone» |
+| PT | «Gaiolas melhoradas» |
+| RO | «Cuști îmbunătățite» |
+| SK | «Obohatené klietky» |
+| SL | «Obogatene kletke» |
+| FI | «Varustellut häkit» |
+| SV | «Inredd bur» |

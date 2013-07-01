@@ -20,7 +20,7 @@ Na identificação do modo de criação só devem ser utilizados os seguintes te
 
 a) Para a pecuária convencional, os termos constantes da parte A do anexo I, se estiverem preenchidas as condições pertinentes definidas no anexo II;
 
-b) Para o modo de produção biológico, os termos constantes do artigo 2.º do Regulamento (CEE) n.º 2092/91 do Conselho ([^11^](http://publications.europa.eu/resource/cellar/e5827240-f0b7-4888-91e8-87db1d561a3c.0018.03/DOC_1#E0011)).
+b) Para o modo de produção biológico, os termos constantes do artigo 2.º do Regulamento (CEE) n.º 2092/91 do Conselho ([^11^](http://publications.europa.eu/resource/cellar/9603346f-6a6c-48de-bcdc-8cd9341b8f20.0018.04/DOC_1#E0011)).
 
 O significado do código do produtor deve ser explicado no exterior ou no interior da embalagem.
 
