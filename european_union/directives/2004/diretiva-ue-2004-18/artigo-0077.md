@@ -1,6 +1,6 @@
 ###### Artigo 77.º — Procedimento de comité
 
-1. A Comissão é assistida pelo comité instituído pela Decisão 71/306/CEE do Conselho ([^26^](http://publications.europa.eu/resource/cellar/b68f328c-a722-4e4d-ac62-6042f3806daf.0018.03/DOC_1#E0026)).
+1. A Comissão é assistida pelo comité instituído pela Decisão 71/306/CEE do Conselho ([^26^](http://publications.europa.eu/resource/cellar/3d3b0311-0c8d-4476-8f21-53f84d9d2f85.0018.03/DOC_1#E0026)).
 
 2. Sempre que se faça referência ao presente número, são aplicáveis os artigos 3.º e 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no artigo 8.º.
 

@@ -1,4 +1,4 @@
-### XXII ROMÉNIA
+### XXIII ROMÉNIA
 
 — Academia Română
 

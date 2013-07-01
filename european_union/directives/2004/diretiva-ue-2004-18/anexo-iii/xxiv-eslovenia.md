@@ -1,4 +1,4 @@
-### XXIII ESLOVÉNIA
+### XXIV ESLOVÉNIA
 
 — Javni zavodi s področja vzgoje, izobraževanja ter športa (institutos públicos na área da guarda de crianças, da educação e do desporto)
 

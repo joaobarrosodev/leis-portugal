@@ -1,4 +1,4 @@
-### XXIV ESLOVÁQUIA
+### XXV ESLOVÁQUIA
 
 — Qualquer pessoa colectiva constituída ou estabelecida por regulamentação jurídica particular ou medida administrativa para satisfazer especificamente necessidades de interesse geral com carácter não industrial ou comercial, e que satisfaça igualmente pelo menos uma das seguintes condições:
 

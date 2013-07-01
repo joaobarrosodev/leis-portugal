@@ -16,6 +16,8 @@ São os seguintes os registos profissionais ou comerciais e as declarações e c
 
 — em França, o «Registre du commerce et des sociétés» e o «Répertoire des métiers»,
 
+— na Croácia, «Sudski registar trgovačkih društava u Republici Hrvatskoj» ou «Obrtni registar Republike Hrvatske»,
+
 — na Irlanda, o «Registrar of Companies» ou o «Registrar of Friendly Societies». Um fornecedor que não esteja inscrito pode ser convidado a apresentar um certificado atestando que declarou, sob compromisso de honra, que exerce a profissão em questão no país onde se encontra estabelecido, em lugar específico e sob firma determinada,
 
 — em Itália, o «Registro della Camera di commercio, industria, agricoltura e artigianato», o «Registro delle commissioni provinciali per l'artigianato» ou o «Consiglio nazionale degli ordini professionali»,
