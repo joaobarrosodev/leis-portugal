@@ -1,13 +1,14 @@
 ## ANEXO I
 
-| País [(^1^)](http://publications.europa.eu/resource/cellar/8e6e0ceb-408a-4f62-8c3b-031a12f5b396.0018.03/DOC_1#E0008) | Autoridade | Espécies referidas nas seguintes diretivas |
+| País [(^1^)](http://publications.europa.eu/resource/cellar/f9712c39-dd81-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#E0008) | Autoridade | Espécies referidas nas seguintes diretivas |
 | --- | --- | --- |
 | 1 | 2 | 3 |
 | AR | Instituto Nacional de Semillas (INASE)Av. Paseo Colón 922, 3 Piso1063 BUENOS AIRES | 66/401/CEE 66/402/CEE 2002/57/CE |
 | AU | Australian Seeds Authority LTD.P.O. BOX 187LINDFIELD, NSW 2070 | 66/401/CEE 66/402/CEE 2002/57/CE |
 | CA | Canadian Food Inspection Agency, Seed Section, Plant Health & Biosecurity Directorate59 Camelot Drive, Room 250, OTTAWA, ON K1A 0Y9 | 66/401/CEE 66/402/CEE 2002/57/CE |
 | CL | Ministerio de AgriculturaServicio Agricola y Ganadero, División de SemillasCasilla 1167, Paseo Bulnes 140 – SANTIAGO DE CHILE | 2002/54/CE 66/401/CEE 66/402/CEE 2002/57/CE |
-| HR | State Institute for Seed and Seedlings,Vinkovacka Cesta 6331000 OSIJEK | 2002/54/CE 66/401/CEE 66/402/CEE 2002/57/CE |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0517) ————— |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32012D1105) |  |  |
 | IL | Ministry of Agriculture & Rural DevelopmentPlant Protection and Inspection ServicesP.O. BOX 78, BEIT-DAGAN 50250 | 66/401/CEE 66/402/CEE 2002/57/CE |
 | MA | D.P.V.C.T.R.F.Service de Contrôle des Semences et Plants,B.P. 1308 RABAT | 66/401/CEE 66/402/CEE 2002/57/CE |
 | NZ | Ministry for Primary Industries,25 «THE TERRACE»P.O. BOX 25266140 WELLINGTON | 2002/54/CE 66/401/CEE 66/402/CEE 2002/57/CE |
