@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2004-01-29 | Directiva 2003/97/CE do Parlamento Europeu e do Conselho, de 10 de Novembro de 2003 |
+| 2013-07-01 | leis-portugal (ato por identificar) |
