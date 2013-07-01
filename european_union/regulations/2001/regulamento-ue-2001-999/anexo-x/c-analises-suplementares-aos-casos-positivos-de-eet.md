@@ -1,21 +1,3 @@
 ### c) Análises suplementares aos casos positivos de EET
 
-i) Análise molecular primária com um teste por *immunoblotting* discriminatório
-
-— Agence Française de Sécurité Sanitaire des Aliments, Laboratoire de pathologie bovine, 31, avenue Tony Garnier, BP 7033, F-69342 Lyon Cedex, France,
-
-— Veterinary Laboratories Agency, Woodham Lane, New Haw, Addlestone, Surrey KT15 3NB, United Kingdom, ou
-
-— para um laboratório, nomeado pela autoridade competente, que tenha participado com sucesso num teste de proficiência organizado pelo Laboratório Comunitário de Referência relativo à utilização de um método de tipagem molecular.
-
-ii) Prova do anel com métodos adicionais de análise molecular
-
-— um segundo *immunoblotting* discriminatório,
-
-— um estudo imunocitoquímico discriminatório, e
-
-— um teste ELISA (Enzyme linked ImmunoSorbent Assay) discriminatório
-
-Os resultados serão interpretados pelo laboratório comunitário de referência, assistido por um painel de peritos, que incluirá um representante do laboratório nacional de referência relevante. A Comissão será imediatamente informada acerca das conclusões dessa interpretação. As amostras que indiquem a presença da EEB por três diferentes métodos e aquelas que tenham tido resultados inconclusivos na prova do anel serão analisadas novamente através de um bioensaio em ratos, para confirmação final.
-
-Serão realizados mais testes sobre amostras positivas a EET detectadas em efectivos infectados na mesma exploração, pelo menos sobre os dois primeiros casos positivos de EET detectados todos os anos após o caso índice.
+As amostras de todos os casos positivos de BSE devem ser enviadas para um laboratório, nomeado pela autoridade competente, que tenha participado com sucesso num teste de proficiência organizado pelo laboratório de referência da União Europeia para testes discriminatórios de casos confirmados de BSE, onde serão novamente testadas em conformidade com os métodos e os protocolos estabelecidos no método do laboratório de referência da União Europeia para a classificação de EET isolados ([^33^](http://publications.europa.eu/resource/cellar/2525bc4d-8ebb-4560-bdf0-15d763dfaff4.0018.03/DOC_1#E0039)).

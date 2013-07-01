@@ -1,9 +1,25 @@
 ### Importações de ovinos e de caprinos
 
-Os ovinos e caprinos importados para a Comunidade após 1 de Outubro de 2003 deverão estar sujeitos à apresentação de um certificado sanitário que comprove que:
+Os ovinos e caprinos importados para a União devem ser sujeitos à apresentação de um certificado sanitário que ateste que foram mantidos continuamente, desde o seu nascimento, num país em que as seguintes condições são satisfeitas:
 
-a) Ou nasceram e foram permanentemente criados em explorações nas quais nunca foi diagnosticado nenhum caso de tremor epizoótico e, no caso de ovinos e caprinos reprodutores, cumprem os requisitos da secção I, alínea a), subalínea i), do capítulo A do anexo VIII;
+1. o tremor epizoótico clássico é de notificação obrigatória;
 
-b) Ou são ovinos com o genótipo de proteína de prião ARR/ARR, conforme definido no anexo I da Decisão 2002/1003/CE da Comissão, provenientes de uma exploração onde não se registou qualquer caso de tremor epizoótico nos últimos seis meses.
+2. está em funcionamento um sistema de sensibilização, vigilância e monitorização;
 
-Se se destinarem a um Estado-Membro que beneficie, na totalidade ou em parte do seu território, das disposições constantes da secção I, alínea b) ou c), do capítulo A do anexo VIII, devem satisfazer as garantias complementares, gerais ou específicas, que tiverem sido definidas em conformidade com o procedimento previsto no n.º 2 do artigo 24.º
+3. os ovinos e caprinos afetados com tremor epizoótico clássico são mortos e totalmente destruídos;
+
+4. a alimentação de animais das espécies ovina e caprina com farinhas de carne e de ossos ou torresmos provenientes de ruminantes foi proibida, tendo essa proibição sido aplicada de forma eficaz em todo o território do país, por um período de pelo menos sete anos;
+
+Para além das condições enumeradas nos pontos 1 a 4, o certificado sanitário deve atestar que:
+
+5. Em relação aos ovinos e caprinos para reprodução importados para a União e que se destinam a outros Estados-Membros que não os que apresentam um risco negligenciável de tremor epizoótico clássico ou os que dispõem de um programa nacional de luta contra o tremor epizoótico aprovado enumerados no ponto 3.2 da secção A do capítulo A do anexo VIII, devem ser cumpridas as seguintes condições:
+
+— os ovinos e caprinos importados provêm de uma exploração ou explorações que cumpriram as condições do ponto 1.3 da secção A do capítulo A do anexo VIII; ou
+
+— são ovinos com o genótipo de proteína de prião ARR/ARR, provenientes de uma exploração em que não tenha sido imposta qualquer restrição oficial de deslocação, devida à BSE ou ao tremor epizoótico clássico durante os últimos dois anos.
+
+6. Em relação aos ovinos e caprinos destinados a todas as utilizações à exceção do abate abate imediato importados para a União e que se destinam a um Estado-Membro que apresenta um risco negligenciável de tremor epizoótico clássico ou que dispõe de um programa nacional de luta contra o tremor epizoótico aprovado enumerado no ponto 3.2 da secção A do capítulo A do anexo VIII, devem ser cumpridas as seguintes condições:
+
+— provêm de uma exploração ou explorações que cumpriram as condições do ponto 1.2 da secção A do capítulo A do anexo VIII; ou
+
+— são ovinos com o genótipo de proteína de prião ARR/ARR, provenientes de uma exploração em que não tenha sido imposta qualquer restrição oficial de deslocação, devida à BSE ou ao tremor epizoótico clássico durante os últimos dois anos.

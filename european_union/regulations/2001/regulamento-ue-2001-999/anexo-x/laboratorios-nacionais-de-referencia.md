@@ -36,6 +36,9 @@ d) cooperar com o laboratório comunitário de referência.
 | Estónia: | Veterinaar- ja ToidulaboratooriumKreutzwaldi 30Tartu 51006 |
 | Finlândia: | Eläinlääkintä- ja elintarvikelaitosHämeentie 57FIN-00550 Helsinki |
 | França: | Agence française de sécurité sanitaire des alimentsLaboratoire de pathologie bovine31, avenue Tony Garnier69 364 LYON CEDEX 07 |
+| [▼M49](http://publications.europa.eu/resource/celex/32013R0517) |  |
+| Croácia: | Hrvatski veterinarski institutSavska cesta 14310 000 Zagreb |
+| [▼M23](http://publications.europa.eu/resource/celex/32005R1974) |  |
 | Alemanha: | Friedrich-Loeffler-Institut, Bundesforschungsinstitut für TiergesundheitAnstaltsteil Insel Riems Boddenblick 5AD-17498 Insel Riems |
 | Grécia: | Ministry of Agriculture — Veterinary Laboratory of Larisa7th km of Larisa — Trikala HighwayGR-411 10 Larisa |
 | Hungria: | Országos Állategészségügyi Intézet (OÁI)Pf. 2.Tábornok u. 2.H-1581 Budapest |

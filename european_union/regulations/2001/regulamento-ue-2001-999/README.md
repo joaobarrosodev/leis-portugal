@@ -38,3 +38,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2011-03-18 | Regulamento (UE) n. o 189/2011 |
 | 2012-11-17 | REGULAMENTO (UE) N. o 1064/2012 |
 | 2013-06-01 | REGULAMENTO (UE) N. o 56/2013 |
+| 2013-07-01 | REGULAMENTO (UE) N. o 517/2013 e mais 1 ato |

@@ -1,6 +1,6 @@
 #### Produtos
 
-Os seguintes produtos animais das espécies bovina, ovina ou caprina, definidos nos pontos 1.10, 1.13, 1.15, 7.1, 7.5, 7.6, 7.7 e 7.9 do anexo I do Regulamento (CE) n.º 853/2004 do Parlamento Europeu e do Conselho ([^29^](http://publications.europa.eu/resource/cellar/2267b2b5-2501-42a5-ba6f-00aa7a491a16.0018.03/DOC_1#E0035)), ficam sujeitos às condições previstas nas secções B, C ou D do presente capítulo, em função da categoria de risco de EEB do país de origem:
+Os seguintes produtos animais das espécies bovina, ovina ou caprina, definidos nos pontos 1.10, 1.13, 1.15, 7.1, 7.5, 7.6, 7.7, 7.8 e 7.9 do anexo I do Regulamento (CE) n.º 853/2004 do Parlamento Europeu e do Conselho [*], ficam sujeitos às condições previstas nas secções B, C ou D do presente capítulo, em função da categoria de risco de EEB do país de origem:
 
 — carne fresca,
 
@@ -14,6 +14,6 @@ Os seguintes produtos animais das espécies bovina, ovina ou caprina, definidos 
 
 — torresmos,
 
-— gelatina diferente da produzida a partir de peles e couros,
+— gelatina e colagénio diferentes dos derivados de peles e couros,
 
 — intestinos tratados.
