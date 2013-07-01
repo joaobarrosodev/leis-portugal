@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-06-23 | REGULAMENTO DE EXECUÇÃO (UE) N. o 537/2012 |
 | 2012-08-16 | REGULAMENTO DE EXECUÇÃO (UE) N. o 666/2012 |
 | 2013-02-16 | REGULAMENTO DE EXECUÇÃO (UE) N. o 129/2013 |
+| 2013-07-01 | REGULAMENTO (UE) N. o 426/2013 |

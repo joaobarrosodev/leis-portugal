@@ -7,6 +7,9 @@
 | Estónia | 5 608 |
 | Espanha | 6 500 |
 | França | 5 550 |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0426) |  |
+| Croácia | 5 571 |
+| [▼B](http://publications.europa.eu/resource/celex/32009R1121) |  |
 | Chipre | 6 559 |
 | Letónia | 4 796 |
 | Lituânia | 4 970 |
