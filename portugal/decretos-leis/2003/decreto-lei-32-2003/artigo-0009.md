@@ -1,3 +1,5 @@
 ###### Artigo 9.º — Aplicação no tempo
 
-O presente diploma aplica-se às prestações de contratos de execução continuada ou reiterada que se vençam a partir da data da sua entrada em vigor.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 62/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2013-261160), publicado em 2013-05-10.

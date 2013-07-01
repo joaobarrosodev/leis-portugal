@@ -1,8 +1,8 @@
 ###### Artigo 10.º — Disposições finais
 
-1 - O presente diploma entra em vigor no dia seguinte ao da sua publicação, sem prejuízo do disposto no número seguinte.
+(Revogado.)
 
-2 - Os artigos 7.º e 8.º do presente diploma entram em vigor no 30.º dia posterior à sua publicação.
+> Revogado pelo/a [Decreto-Lei n.º 62/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2013-261160), publicado em 2013-05-10.
 
 Visto e aprovado em Conselho de Ministros de 20 de Dezembro de 2002. - José Manuel Durão Barroso - Maria Manuela Dias Ferreira Leite - António Manuel de Mendonça Martins da Cruz - João Luís Mota de Campos - Carlos Manuel Tavares da Silva.
 
