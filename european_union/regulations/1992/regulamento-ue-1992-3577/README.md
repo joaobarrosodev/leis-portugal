@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1992-12-12 | Regulamento (CEE) nº 3577/92 do Conselho, de 7 de Dezembro de 1992 |
 | 1993-01-01 | leis-portugal (ato por identificar) |
+| 2013-07-01 | ►A1 |

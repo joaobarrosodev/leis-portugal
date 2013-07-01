@@ -14,25 +14,15 @@ c) Cabotagem insular: o transporte por mar de passageiros ou mercadorias entre:
 
 — portos situados nas ilhas de um mesmo Estado-membro.
 
-A Ceuta e Melilha deve ser dado tratamento idêntico ao dos portos insulares.
-
 2. «Armadores comunitários»:
 
 a) Os nacionais de um Estado-membro que estejam estabelecidos num Estado-membro ao abrigo da legislação desse Estado e que se dediquem a actividades de navegação;
 
-[▼C1](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:20::NOT)
-
-As companhias de navegação estabelecidas de acordo com a legislação de um Estado-membro cuja sede principal esteja situada num Estado-membro e cujo controlo efectivo seja exercido num Estado-membro;
-
-[▼B](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31992R3577:PT:NOT)
-
-ou
+b) As companhias de navegação estabelecidas de acordo com a legislação de um Estado-membro cuja sede principal esteja situada num Estado-membro e cujo controlo efectivo seja exercido num Estado-membro;
 
 c) Os nacionais de um Estado-membro estabelecidos fora da Comunidade ou as companhias de navegação estabelecidas fora da Comunidade e controladas por nacionais de um Estado-membro, se os seus navios estiverem registados num Estado-membro e arvorarem o respectivo pavilhão, de acordo com a sua legislação.
 
 3. «Contrato de fornecimento de serviços públicos»: um contrato celebrado entre as autoridades competentes de um Estado-membro e um armador comunitário com o objectivo de fornecer ao público serviços de transporte adequados.
-
-O contrato de fornecimento de serviços públicos pode incluir, em especial:
 
 — serviços de transporte que satisfaçam normas estabelecidas de continuidade, regularidade, capacidade e qualidade,
 
@@ -51,5 +41,3 @@ O contrato de fornecimento de serviços públicos pode incluir, em especial:
 — que se devam à actividade de cabotagem marítima ou por ela sejam agravados,
 
 — que impliquem uma ameaça séria para o equilíbrio financeiro e para a sobrevivência de um número significativo de armadores comunitários,
-
-na condição de as previsões a curto e médio prazo relativas ao mercado em questão não apontarem para melhorias substanciais e duradouras.
