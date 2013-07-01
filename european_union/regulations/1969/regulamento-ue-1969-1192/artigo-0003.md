@@ -72,6 +72,12 @@
 
 — Societatea Națională de Transport Feroviar de Călători C.F.R. Călători — S.A. (CFR Călători),
 
-— Societatea de Administrare Active Feroviare S.A.A.F. — S.A. (SAAF).
+— Societatea de Administrare Active Feroviare S.A.A.F. — S.A. (SAAF),
+
+— HŽ Infrastruktura d.o.o.,
+
+— HŽ Putnički prijevoz d.o.o.,
+
+— HŽ Cargo d.o.o.
 
 2. A Comissão apresentará ao Conselho, o mais tardar em 1 de Janeiro de 1973, as disposições que considerar necessárias, tendo em vista tornar extensiva a aplicação do presente regulamento a outras empresas que efectuem transportes ferroviários.

@@ -128,10 +128,10 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/e4b86006-d62e-4269-9b53-4cd68296809d.0018.03/DOC_1#src.E0001)) JO n.º 88 de 24. 5. 1965, p. 1500/65.
+> ([^1^](http://publications.europa.eu/resource/cellar/56374dae-b4ce-4e40-8262-928f3578f75a.0018.03/DOC_1#src.E0001)) JO n.º 88 de 24. 5. 1965, p. 1500/65.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/e4b86006-d62e-4269-9b53-4cd68296809d.0018.03/DOC_1#src.E0002)) JO n.º C 135 de 14. 12. 1968, p. 34.
+> ([^2^](http://publications.europa.eu/resource/cellar/56374dae-b4ce-4e40-8262-928f3578f75a.0018.03/DOC_1#src.E0002)) JO n.º C 135 de 14. 12. 1968, p. 34.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/e4b86006-d62e-4269-9b53-4cd68296809d.0018.03/DOC_1#src.E0003)) JO n.º C 118 de 11. 11. 1968, p. 7.
+> ([^3^](http://publications.europa.eu/resource/cellar/56374dae-b4ce-4e40-8262-928f3578f75a.0018.03/DOC_1#src.E0003)) JO n.º C 118 de 11. 11. 1968, p. 7.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/e4b86006-d62e-4269-9b53-4cd68296809d.0018.03/DOC_1#src.E0004)) JO n.º L 156 de 28. 6. 1969, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/56374dae-b4ce-4e40-8262-928f3578f75a.0018.03/DOC_1#src.E0004)) JO n.º L 156 de 28. 6. 1969, p. 1.

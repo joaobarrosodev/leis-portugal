@@ -6,13 +6,13 @@ O CONSELHO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, os seus artigos 75.º e 94.º,
 
-Tendo em conta a Decisão do Conselho, de 13 de Maio de 1965, relativa à harmonização de determinadas disposições com incidência sobre a concorrência no domínio dos transportes ferroviários, rodoviários e por via navegável ([^1^](http://publications.europa.eu/resource/cellar/e4b86006-d62e-4269-9b53-4cd68296809d.0018.03/DOC_1#E0001)),
+Tendo em conta a Decisão do Conselho, de 13 de Maio de 1965, relativa à harmonização de determinadas disposições com incidência sobre a concorrência no domínio dos transportes ferroviários, rodoviários e por via navegável ([^1^](http://publications.europa.eu/resource/cellar/56374dae-b4ce-4e40-8262-928f3578f75a.0018.03/DOC_1#E0001)),
 
 Tendo em conta a proposta da Comissão,
 
-Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/e4b86006-d62e-4269-9b53-4cd68296809d.0018.03/DOC_1#E0002)),
+Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/56374dae-b4ce-4e40-8262-928f3578f75a.0018.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/e4b86006-d62e-4269-9b53-4cd68296809d.0018.03/DOC_1#E0003)),
+Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/56374dae-b4ce-4e40-8262-928f3578f75a.0018.03/DOC_1#E0003)),
 
 Considerando que um dos objectivos da política comum de transportes é a eliminação das disparidades que se verificam pelo facto de os poderes públicos imporem encargos ou concederem benefícios às empresas de caminho de ferro que podem levar a uma distorção substancial das condições de concorrência;
 
@@ -22,7 +22,7 @@ Considerando que, no que diz respeito às categorias de encargos ou benefícios 
 
 Considerando que, para se proceder, no âmbito da normalização das contas, às compensações financeiras que esta normalização é susceptível de provocar, é necessário determinar, antes de mais, quais os encargos suportados ou benefícios usufruídos pelas empresas de caminho de ferro em comparação com a situação em que estariam se actuassem nas mesmas condições que as empresas dos outros modos de transporte;
 
-Considerando que, para essa determinação, é necessário definir as situações sobre as quais deve incidir a operação de normalização; que convém abranger todas as situações de facto existentes nos Estados-membros, com excepção, por um lado, das obrigações de serviço público referidas no Regulamento (CEE) n.º 1191/69 do Conselho, de 26 de Junho de 1969, relativo à acção dos Estados-membros em matéria de obrigações inerentes à noção de serviço público no domínio dos transportes ferroviários, rodoviários e por via navegável ([^4^](http://publications.europa.eu/resource/cellar/e4b86006-d62e-4269-9b53-4cd68296809d.0018.03/DOC_1#E0004)) e, por outro, das disparidades que se verificam no domínio dos encargos de infra-estrutura e dos encargos fiscais no regime dos três modos de transporte, disparidades que se destinam a ser eliminadas no âmbito das soluções projectadas em matéria de tarificação da infra-estrutura e aquando do ajustamento da fiscalidade geral e específica dos transportes;
+Considerando que, para essa determinação, é necessário definir as situações sobre as quais deve incidir a operação de normalização; que convém abranger todas as situações de facto existentes nos Estados-membros, com excepção, por um lado, das obrigações de serviço público referidas no Regulamento (CEE) n.º 1191/69 do Conselho, de 26 de Junho de 1969, relativo à acção dos Estados-membros em matéria de obrigações inerentes à noção de serviço público no domínio dos transportes ferroviários, rodoviários e por via navegável ([^4^](http://publications.europa.eu/resource/cellar/56374dae-b4ce-4e40-8262-928f3578f75a.0018.03/DOC_1#E0004)) e, por outro, das disparidades que se verificam no domínio dos encargos de infra-estrutura e dos encargos fiscais no regime dos três modos de transporte, disparidades que se destinam a ser eliminadas no âmbito das soluções projectadas em matéria de tarificação da infra-estrutura e aquando do ajustamento da fiscalidade geral e específica dos transportes;
 
 Considerando que, representando cada situação de normalização um caso especial, convém fixar para cada um desses casos o âmbito de aplicação e os princípios de cálculo a aplicar para a determinação dos encargos ou benefícios impostos ou concedidos às empresas de caminho de ferro;
 
