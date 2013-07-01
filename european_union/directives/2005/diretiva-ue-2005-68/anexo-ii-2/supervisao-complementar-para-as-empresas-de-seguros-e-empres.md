@@ -18,8 +18,6 @@
 
 — a um requisito de solvência estabelecido de acordo com os princípios enunciados na secção 2.3 do anexo I, quando se trate de uma empresa de seguros ou de resseguros de um país terceiro,
 
-e, no que se refere aos elementos admissíveis para efeitos da margem de solvência, sujeita às mesmas condições que as constantes do artigo 16.º da Directiva 73/239/CEE, do artigo 27.º da Directiva 2002/83/CE e do artigo 36.º da Directiva 2005/68/CE.
-
 4. **Indisponibilidade da informação necessária**
 
 ---

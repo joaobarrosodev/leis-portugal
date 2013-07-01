@@ -10,8 +10,6 @@ a) dos elementos a considerar na margem de solvência da empresa de seguros ou d
 
 b) da parte proporcional da empresa de seguros ou de resseguros participante nos elementos a considerar na margem de solvência da empresa de seguros ou de resseguros coligada,
 
-e
-
 ii) a soma:
 
 a) do valor contabilístico da empresa de seguros ou de resseguros coligada na empresa de seguros ou de resseguros participante, e

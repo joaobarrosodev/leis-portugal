@@ -18,6 +18,8 @@ Formas das empresas de resseguros:
 
 — no que diz respeito à República Francesa: «société anonyme», «société d'assurance mutuelle», «institution de prévoyance régie par le code de la sécurité sociale», «institution de prévoyance régie par le code rural» e «mutuelles régies par le code de la mutualité»,
 
+— no que diz respeito à República da Croácia: «dioničko društvo»,
+
 — no que diz respeito à Irlanda: «incorporated companies limited by shares or by guarantee or unlimited»,
 
 — no que diz respeito à República Italiana: «società per azioni»,

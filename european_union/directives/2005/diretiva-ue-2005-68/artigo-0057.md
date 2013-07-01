@@ -24,7 +24,7 @@ c) Controlada pela mesma pessoa, singular ou colectiva, que controla uma institu
 
 2. Ao n.º2 do artigo13.º é aditado o seguinte parágrafo:
 
-«O Estado-Membro de origem da empresa de seguros no pode recusar um contrato de resseguro celebrado pela empresa de seguros com uma empresa de resseguros autorizada nos termos da Directiva 2005/68/CE do Parlamento Europeu e do Conselho, de 16 de Novembro de 2005, relativa ao resseguro ([^28^](http://publications.europa.eu/resource/cellar/51de604a-691f-4276-b095-4d2749e95945.0018.03/DOC_1#E0028)), ou com uma empresa de seguros autorizada nos termos da presente directiva ou da Directiva 2002/83/CE do Parlamento Europeu e do Conselho, de 5 de Novembro de 2002, relativa aos seguros de vida ([^29^](http://publications.europa.eu/resource/cellar/51de604a-691f-4276-b095-4d2749e95945.0018.03/DOC_1#E0029)), por razes directamente relacionadas com a solidez financeira da empresa de resseguros ou da empresa de seguros.
+«O Estado-Membro de origem da empresa de seguros no pode recusar um contrato de resseguro celebrado pela empresa de seguros com uma empresa de resseguros autorizada nos termos da Directiva 2005/68/CE do Parlamento Europeu e do Conselho, de 16 de Novembro de 2005, relativa ao resseguro ([^27^](http://publications.europa.eu/resource/cellar/fb56e271-4950-46d4-85a4-8fdfcfc7ec2e.0018.03/DOC_1#E0027)), ou com uma empresa de seguros autorizada nos termos da presente directiva ou da Directiva 2002/83/CE do Parlamento Europeu e do Conselho, de 5 de Novembro de 2002, relativa aos seguros de vida ([^28^](http://publications.europa.eu/resource/cellar/fb56e271-4950-46d4-85a4-8fdfcfc7ec2e.0018.03/DOC_1#E0028)), por razes directamente relacionadas com a solidez financeira da empresa de resseguros ou da empresa de seguros.
 
 3. Os n.^os^ 2 e 3 do artigo15.º passam ater a seguinte redacção:
 
@@ -60,25 +60,25 @@ a) Participações que a empresa de seguros detenha em:
 
 a) O sétimo parágrafo do n.º 3 passa a ter a seguinte redacção:
 
-«A soma assim obtida é multiplicada pelo rácio existente, relativamente à soma dos últimos três exercícios financeiros, entre o montante dos sinistros que, após dedução dos montantes recuperáveis no quadro da retrocessão, ficam a cargo da empresa, e o montante bruto dos sinistros; este rácio não pode, em caso algum, ser inferior a 50%. Mediante pedido fundamentado da empresa de seguros à autoridade competente do Estado-Membro de origem, e após acordo dessa autoridade, os montantes recuperáveis das entidades instrumentais a que se refere o artigo 46.º da Directiva 2005/68/CE podem igualmente ser deduzidos a título de resseguro.»;
+«A soma assim obtida é multiplicada pelo rácio existente, relativamente à soma dos últimos três exercícios financeiros, entre o montante dos sinistros que, após dedução dos montantes recuperáveis no quadro da retrocessão, ficam a cargo da empresa, e o montante bruto dos sinistros; este rácio não pode, em caso algum, ser inferior a 50 %. Mediante pedido fundamentado da empresa de seguros à autoridade competente do Estado-Membro de origem, e após acordo dessa autoridade, os montantes recuperáveis das entidades instrumentais a que se refere o artigo 46.º da Directiva 2005/68/CE podem igualmente ser deduzidos a título de resseguro.»;
 
 b) O sétimo parágrafo do n.º 4 é passa a ter a seguinte redacção:
 
-«A soma assim obtida é multiplicada pelo rácio existente, relativamente à soma dos últimos três exercícios financeiros, entre o montante dos sinistros que, após dedução dos montantes recuperáveis no quadro da retrocessão, ficam a cargo da empresa, e o montante bruto dos sinistros; este rácio não pode, em caso algum, ser inferior a 50%. Mediante pedido fundamentado da empresa de seguros à autoridade competente do Estado-Membro de origem, e após acordo dessa autoridade, os montantes recuperáveis das entidades instrumentais a que se refere o artigo 46.º da Directiva 2005/68/CE podem igualmente ser deduzidos a título de resseguro.».
+«A soma assim obtida é multiplicada pelo rácio existente, relativamente à soma dos últimos três exercícios financeiros, entre o montante dos sinistros que, após dedução dos montantes recuperáveis no quadro da retrocessão, ficam a cargo da empresa, e o montante bruto dos sinistros; este rácio não pode, em caso algum, ser inferior a 50 %. Mediante pedido fundamentado da empresa de seguros à autoridade competente do Estado-Membro de origem, e após acordo dessa autoridade, os montantes recuperáveis das entidades instrumentais a que se refere o artigo 46.º da Directiva 2005/68/CE podem igualmente ser deduzidos a título de resseguro.».
 
 6. É inserido o seguinte artigo:
 
 1. Os Estados-Membros devem exigir que as empresas de seguros com administração central no seu território e que exerçam actividades de resseguro constituam, em relação à totalidade das suas actividades, um fundo de garantia mínimo de acordo com o disposto no artigo 40.º da Directiva 2005/68/CE, desde que esteja satisfeita uma das seguintes condições:
 
-a) Os prémios de resseguro cobrados serem superiores a 10% dos seus prémios totais;
+a) Os prémios de resseguro cobrados serem superiores a 10 % dos seus prémios totais;
 
 b) Os prémios de resseguro cobrados serem superiores a 50 000 000 de euros;
 
-c) As provisões técnicas resultantes dos resseguros por ela aceites serem superiores a 10% das suas provisões técnicas totais.
+c) As provisões técnicas resultantes dos resseguros por ela aceites serem superiores a 10 % das suas provisões técnicas totais.
 
 2. Os Estados-Membros podem decidir aplicar às empresas de seguros a que se refere o n.º 1 do presente artigo com administração central no seu território o disposto no artigo 34.º da Directiva 2005/68/CE no que diz respeito às suas actividades de aceitação de resseguros, desde que esteja satisfeita uma das condições previstas no referido n.º 1.
 
-Nesse caso, o Estado-Membro respectivo deve exigir que todos os activos utilizados pelas empresas de seguros para representar as provisões técnicas correspondentes às suas aceitações de resseguros sejam delimitados, geridos e organizados separadamente das actividades de seguro directo das mesmas empresas, sem qualquer possibilidade de transferência. Neste caso, e apenas no que respeita às actividades de aceitação de resseguros, as empresas de seguros não ficarão sujeitas aos artigos 20.º, 21.º e 22.º da Directiva 92/49/CEE ([^30^](http://publications.europa.eu/resource/cellar/51de604a-691f-4276-b095-4d2749e95945.0018.03/DOC_1#E0030)) nem ao anexo I da Directiva 88/357/CEE.
+Nesse caso, o Estado-Membro respectivo deve exigir que todos os activos utilizados pelas empresas de seguros para representar as provisões técnicas correspondentes às suas aceitações de resseguros sejam delimitados, geridos e organizados separadamente das actividades de seguro directo das mesmas empresas, sem qualquer possibilidade de transferência. Neste caso, e apenas no que respeita às actividades de aceitação de resseguros, as empresas de seguros não ficarão sujeitas aos artigos 20.º, 21.º e 22.º da Directiva 92/49/CEE ([^29^](http://publications.europa.eu/resource/cellar/fb56e271-4950-46d4-85a4-8fdfcfc7ec2e.0018.03/DOC_1#E0029)) nem ao anexo I da Directiva 88/357/CEE.
 
 Os Estados-Membros garantirão que as suas autoridades competentes verifiquem a separação prevista no segundo parágrafo.
 

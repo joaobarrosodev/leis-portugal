@@ -32,7 +32,7 @@ iii) sociedades gestoras de participações no sector dos seguros na acepção d
 
 iv) instituições de crédito e instituições financeiras na acepção dos n.^os^ 1 e 5 do artigo 1.º da Directiva 2000/12/CE;
 
-v) empresas de investimento e instituições financeiras na acepção do n.º 2 do artigo 1.º da Directiva 93/22/CEE ([^26^](http://publications.europa.eu/resource/cellar/51de604a-691f-4276-b095-4d2749e95945.0018.03/DOC_1#E0026)) e dos n.^os^ 4 e 7 do artigo 2.º da Directiva 93/6/CEE ([^27^](http://publications.europa.eu/resource/cellar/51de604a-691f-4276-b095-4d2749e95945.0018.03/DOC_1#E0027));
+v) empresas de investimento e instituições financeiras na acepção do n.º 2 do artigo 1.º da Directiva 93/22/CEE ([^25^](http://publications.europa.eu/resource/cellar/fb56e271-4950-46d4-85a4-8fdfcfc7ec2e.0018.03/DOC_1#E0025)) e dos n.^os^ 4 e 7 do artigo 2.º da Directiva 93/6/CEE ([^26^](http://publications.europa.eu/resource/cellar/fb56e271-4950-46d4-85a4-8fdfcfc7ec2e.0018.03/DOC_1#E0026));
 
 b) Os elementos a seguir indicados de que a empresa de resseguros seja titular relativamente às entidades referidas na alínea a) em que detenha uma participação:
 
@@ -52,7 +52,7 @@ Para efeitos de dedução das participações a que se refere o presente número
 
 3. A margem de solvência disponível pode ser igualmente constituída pelo seguinte:
 
-a) As acções preferenciais cumulativas e os empréstimos subordinados até ao limite de 50% da margem de solvência disponível ou da margem de solvência exigida, consoante a que for menor, dos quais 25%, no máximo, consistirão em empréstimos subordinados com prazo fixo ou acções preferenciais cumulativas com duração determinada, desde que existam acordos vinculativos nos termos dos quais, no caso de falência ou liquidação da empresa de resseguros, os empréstimos subordinados ou as acções preferenciais ocupem uma categoria inferior em relação aos créditos de todos os outros credores e só sejam reembolsados após liquidação de todas as outras dívidas pendentes nesse momento.
+a) As acções preferenciais cumulativas e os empréstimos subordinados até ao limite de 50 % da margem de solvência disponível ou da margem de solvência exigida, consoante a que for menor, dos quais 25 %, no máximo, consistirão em empréstimos subordinados com prazo fixo ou acções preferenciais cumulativas com duração determinada, desde que existam acordos vinculativos nos termos dos quais, no caso de falência ou liquidação da empresa de resseguros, os empréstimos subordinados ou as acções preferenciais ocupem uma categoria inferior em relação aos créditos de todos os outros credores e só sejam reembolsados após liquidação de todas as outras dívidas pendentes nesse momento.
 
 i) só devem ser tomados em consideração os fundos efectivamente pagos;
 
@@ -64,7 +64,7 @@ iv) o contrato de empréstimo não deve incluir quaisquer cláusulas que estabel
 
 v) o contrato de empréstimo só pode ser alterado depois de as autoridades competentes terem declarado que não se opõem à alteração;
 
-b) Os títulos de duração indeterminada e outros instrumentos, incluindo as acções preferenciais cumulativas diferentes das referidas na alínea a), até ao limite de 50% da margem de solvência disponível ou da margem de solvência exigida, consoante a que for menor, para o total desses títulos, e os empréstimos subordinados referidos na alínea a), desde que preencham as seguintes condições:
+b) Os títulos de duração indeterminada e outros instrumentos, incluindo as acções preferenciais cumulativas diferentes das referidas na alínea a), até ao limite de 50 % da margem de solvência disponível ou da margem de solvência exigida, consoante a que for menor, para o total desses títulos, e os empréstimos subordinados referidos na alínea a), desde que preencham as seguintes condições:
 
 i) não podem ser reembolsados por iniciativa do portador ou sem acordo prévio da autoridade competente;
 
@@ -78,20 +78,20 @@ v) apenas se têm em conta os montantes efectivamente pagos.
 
 4. Mediante pedido devidamente justificado da empresa de resseguros à autoridade competente do Estado-Membro de origem e com o consentimento desta, a margem de solvência disponível pode igualmente consistir no seguinte:
 
-a) Metade da parte ainda não realizada do capital social ou do fundo inicial, desde que a parte realizada atinja 25% desse capital ou fundo, até ao limite de 50% da margem de solvência disponível ou da margem de solvência exigida, consoante a que for menor;
+a) Metade da parte ainda não realizada do capital social ou do fundo inicial, desde que a parte realizada atinja 25 % desse capital ou fundo, até ao limite de 50 % da margem de solvência disponível ou da margem de solvência exigida, consoante a que for menor;
 
-b) Reforços de quotização que as mútuas e as sociedades sob a forma mútua do ramo não vida de quotizações variáveis podem exigir aos seus sócios, no decurso do exercício, até ao limite máximo de metade da diferença entre as quotizações máximas e as quotizações efectivamente exigidas; no entanto, estes eventuais reforços não podem representar mais de 50% da margem de solvência disponível ou da margem de solvência exigida, consoante a que for menor. As autoridades nacionais competentes devem elaborar directrizes para fixar as condições em que podem ser aceites quotizações suplementares;
+b) Reforços de quotização que as mútuas e as sociedades sob a forma mútua do ramo não vida de quotizações variáveis podem exigir aos seus sócios, no decurso do exercício, até ao limite máximo de metade da diferença entre as quotizações máximas e as quotizações efectivamente exigidas; no entanto, estes eventuais reforços não podem representar mais de 50 % da margem de solvência disponível ou da margem de solvência exigida, consoante a que for menor. As autoridades nacionais competentes devem elaborar directrizes para fixar as condições em que podem ser aceites quotizações suplementares;
 
 c) Total líquido das mais-valias latentes, que não tenham um carácter extraordinário, decorrentes da avaliação dos elementos do activo.
 
 5. Para além disso, no que diz respeito às actividades de resseguro de vida, a margem de solvência disponível pode, mediante pedido devidamente justificado da empresa de resseguros à autoridade competente do Estado-Membro de origem e com o consentimento desta, igualmente consistir no seguinte:
 
-a) Até 31 de Dezembro de 2009, um montante correspondente a 50% dos lucros futuros da empresa, mas não superior a 25% da margem de solvência disponível ou da margem de solvência exigida, consoante a que for menor. O montante dos lucros futuros obtém-se multiplicando o lucro anual previsto por um factor que representa a duração residual média dos contratos; este factor não pode exceder 6. O lucro anual previsto não deve ser superior à média aritmética dos lucros obtidos no decurso dos últimos cinco exercícios financeiros nas actividades enumeradas no n.º 1 do artigo 2.º da Directiva 2002/83/CE.
+a) Até 31 de Dezembro de 2009, um montante correspondente a 50 % dos lucros futuros da empresa, mas não superior a 25 % da margem de solvência disponível ou da margem de solvência exigida, consoante a que for menor. O montante dos lucros futuros obtém-se multiplicando o lucro anual previsto por um factor que representa a duração residual média dos contratos; este factor não pode exceder 6. O lucro anual previsto não deve ser superior à média aritmética dos lucros obtidos no decurso dos últimos cinco exercícios financeiros nas actividades enumeradas no n.º 1 do artigo 2.º da Directiva 2002/83/CE.
 
 i) quando for apresentado um relatório actuarial às autoridades competentes, justificando a probabilidade de realização destes lucros no futuro; e
 
 ii) desde que não tenha já sido tida em conta essa parte dos lucros futuros decorrentes do total líquido das mais-valias latentes referido na alínea c) do n.º 4;
 
-b) Se não for praticada a zillmerização ou no caso de uma zillmerização inferior à carga de aquisição contida no prémio, na diferença entre a provisão matemática não zillmerada ou parcialmente zillmerada e uma provisão matemática zillmerada à taxa de zillmerização igual à carga de aquisição contida no prémio. Este montante não pode, no entanto, exceder 3,5% da soma das diferenças entre os capitais «vida» e as provisões matemáticas para o conjunto dos contratos onde a zillmerização for possível. A essa diferença deve, eventualmente, deduzir-se o montante das despesas de aquisição não amortizadas, inscritas no activo.
+b) Se não for praticada a zillmerização ou no caso de uma zillmerização inferior à carga de aquisição contida no prémio, na diferença entre a provisão matemática não zillmerada ou parcialmente zillmerada e uma provisão matemática zillmerada à taxa de zillmerização igual à carga de aquisição contida no prémio. Este montante não pode, no entanto, exceder 3,5 % da soma das diferenças entre os capitais «vida» e as provisões matemáticas para o conjunto dos contratos onde a zillmerização for possível. A essa diferença deve, eventualmente, deduzir-se o montante das despesas de aquisição não amortizadas, inscritas no activo.
 
 6. As alterações aos n.^os^ 1 a 5 do presente artigo destinadas a ter em conta qualquer evolução que justifique uma adaptação técnica dos elementos elegíveis para efeitos da margem de solvência disponível devem ser aprovadas nos termos do n.º 2 do artigo 55.º.
