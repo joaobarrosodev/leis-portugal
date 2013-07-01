@@ -1,6 +1,6 @@
 ###### Artigo 28.º — Disposições gerais
 
-1. Salvo disposição em contrário do presente capítulo, o presente regulamento aplica-se aos novos Estados-Membros que tenham aplicado o regime de pagamento único por superfície.
+1. Salvo disposição em contrário do presente capítulo, o presente regulamento aplica-se aos novos Estados-Membros que tenham aplicado o regime de pagamento único por superfície e à Croácia.
 
 2. As referências no presente regulamento ao artigo 41.º do Regulamento (CE) n.º 73/2009 devem ser entendidas como referências ao artigo 57.º desse regulamento.
 
