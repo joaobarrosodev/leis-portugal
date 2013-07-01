@@ -102,30 +102,42 @@
 
 [Artigo 50.º](artigo-0050.md)
 
+## ANEXO I
+
+[TIPOS DE SOCIEDADES REFERIDOS NO ARTIGO 1.º, N.º 1, PRIMEIRO PARÁGRAFO](anexo-i/tipos-de-sociedades-referidos-no-artigo-1-o-n-o-1-primeiro-p.md)
+
+## ANEXO II
+
+[PARTE A](anexo-ii/parte-a.md)
+
+[PARTE B](anexo-ii/parte-b.md)
+
+[ANEXO III](anexo-iii/anexo.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/71672f03-2d99-11e2-ad46-01aa75ed71a1.0018.04/DOC_2#ntc1-L_2012315PT.01007401-E0001) [JO C 132 de 3.5.2011, p. 113](http://publications.europa.eu/resource/oj/JOC_2011_132_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/a0b4c64f-7a97-4b85-ab16-991f88c81e33.0018.03/DOC_1#src.E0001)) JO C 132 de 3.5.2011, p. 113.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/71672f03-2d99-11e2-ad46-01aa75ed71a1.0018.04/DOC_2#ntc2-L_2012315PT.01007401-E0002) Posição do Parlamento Europeu de 15 de novembro de 2011 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 10 de outubro de 2012.
+> ([^2^](http://publications.europa.eu/resource/cellar/a0b4c64f-7a97-4b85-ab16-991f88c81e33.0018.03/DOC_1#src.E0002)) Posição do Parlamento Europeu de 15 de novembro de 2011 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 10 de outubro de 2012.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/71672f03-2d99-11e2-ad46-01aa75ed71a1.0018.04/DOC_2#ntc3-L_2012315PT.01007401-E0003) [JO L 26 de 31.1.1977, p. 1](http://publications.europa.eu/resource/oj/JOL_1977_026_R_TOC). Nota: o título da Diretiva 77/91/CEE foi adaptado de modo a ter em conta a renumeração dos artigos do Tratado que institui a Comunidade Europeia, nos termos do artigo 5.º do Tratado de Lisboa: a referência original era ao artigo 58.º, segundo parágrafo, do Tratado.
+> ([^3^](http://publications.europa.eu/resource/cellar/a0b4c64f-7a97-4b85-ab16-991f88c81e33.0018.03/DOC_1#src.E0003)) JO L 26 de 31.1.1977, p. 1. Nota: o título da Diretiva 77/91/CEE foi adaptado de modo a ter em conta a renumeração dos artigos do Tratado que institui a Comunidade Europeia, nos termos do artigo 5.º do Tratado de Lisboa: a referência original era ao artigo 58.º, segundo parágrafo, do Tratado.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/71672f03-2d99-11e2-ad46-01aa75ed71a1.0018.04/DOC_2#ntc4-L_2012315PT.01007401-E0004) Ver parte A do Anexo II.
+> ([^4^](http://publications.europa.eu/resource/cellar/a0b4c64f-7a97-4b85-ab16-991f88c81e33.0018.03/DOC_1#src.E0004)) Ver parte A do Anexo II.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/71672f03-2d99-11e2-ad46-01aa75ed71a1.0018.04/DOC_2#ntc5-L_2012315PT.01007401-E0005) [JO L 65 de 14.3.1968, p. 8](http://publications.europa.eu/resource/oj/JOL_1968_065_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/a0b4c64f-7a97-4b85-ab16-991f88c81e33.0018.03/DOC_1#src.E0005)) JO L 65 de 14.3.1968, p. 8.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/71672f03-2d99-11e2-ad46-01aa75ed71a1.0018.04/DOC_2#ntc6-L_2012315PT.01007401-E0006) [JO L 258 de 1.10.2009, p. 11](http://publications.europa.eu/resource/oj/JOL_2009_258_R_TOC). Nota: o título da Diretiva 2009/101/CE foi adaptado de modo a ter em conta a renumeração dos artigos do Tratado que institui a Comunidade Europeia, nos termos do artigo 5.º do Tratado de Lisboa: a referência original era ao artigo 48.º, segundo parágrafo, do Tratado.
+> ([^6^](http://publications.europa.eu/resource/cellar/a0b4c64f-7a97-4b85-ab16-991f88c81e33.0018.03/DOC_1#src.E0006)) JO L 258 de 1.10.2009, p. 11. Nota: o título da Diretiva 2009/101/CE foi adaptado de modo a ter em conta a renumeração dos artigos do Tratado que institui a Comunidade Europeia, nos termos do artigo 5.º do Tratado de Lisboa: a referência original era ao artigo 48.º, segundo parágrafo, do Tratado.
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/71672f03-2d99-11e2-ad46-01aa75ed71a1.0018.04/DOC_2#ntc7-L_2012315PT.01007401-E0007) [JO L 96 de 12.4.2003, p. 16](http://publications.europa.eu/resource/oj/JOL_2003_096_R_TOC).
+> ([^7^](http://publications.europa.eu/resource/cellar/a0b4c64f-7a97-4b85-ab16-991f88c81e33.0018.03/DOC_1#src.E0007)) JO L 96 de 12.4.2003, p. 16.
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/71672f03-2d99-11e2-ad46-01aa75ed71a1.0018.04/DOC_2#ntc8-L_2012315PT.01007401-E0008) [JO L 336 de 23.12.2003, p. 33](http://publications.europa.eu/resource/oj/JOL_2003_336_R_TOC).
+> ([^8^](http://publications.europa.eu/resource/cellar/a0b4c64f-7a97-4b85-ab16-991f88c81e33.0018.03/DOC_1#src.E0008)) JO L 336 de 23.12.2003, p. 33.
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/71672f03-2d99-11e2-ad46-01aa75ed71a1.0018.04/DOC_2#ntc9-L_2012315PT.01007401-E0009) [JO L 162 de 30.4.2004, p. 70](http://publications.europa.eu/resource/oj/JOL_2004_162_R_TOC).
+> ([^9^](http://publications.europa.eu/resource/cellar/a0b4c64f-7a97-4b85-ab16-991f88c81e33.0018.03/DOC_1#src.E0009)) JO L 162 de 30.4.2004, p. 70.
 
-> [(^10^)](http://publications.europa.eu/resource/cellar/71672f03-2d99-11e2-ad46-01aa75ed71a1.0018.04/DOC_2#ntc10-L_2012315PT.01007401-E0010) Colet. 2008, pág. I-3189.
+> ([^10^](http://publications.europa.eu/resource/cellar/a0b4c64f-7a97-4b85-ab16-991f88c81e33.0018.03/DOC_1#src.E0010)) Colet. 2008, pág. I-3189.
 
-> [(^11^)](http://publications.europa.eu/resource/cellar/71672f03-2d99-11e2-ad46-01aa75ed71a1.0018.04/DOC_2#ntc11-L_2012315PT.01007401-E0011) [JO L 145 de 30.4.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_145_R_TOC).
+> ([^11^](http://publications.europa.eu/resource/cellar/a0b4c64f-7a97-4b85-ab16-991f88c81e33.0018.03/DOC_1#src.E0011)) JO L 145 de 30.4.2004, p. 1.
 
-> [(^12^)](http://publications.europa.eu/resource/cellar/71672f03-2d99-11e2-ad46-01aa75ed71a1.0018.04/DOC_2#ntc12-L_2012315PT.01007401-E0012) [JO L 157 de 9.6.2006, p. 87](http://publications.europa.eu/resource/oj/JOL_2006_157_R_TOC).
+> ([^12^](http://publications.europa.eu/resource/cellar/a0b4c64f-7a97-4b85-ab16-991f88c81e33.0018.03/DOC_1#src.E0012)) JO L 157 de 9.6.2006, p. 87.
 
-> [(^13^)](http://publications.europa.eu/resource/cellar/71672f03-2d99-11e2-ad46-01aa75ed71a1.0018.04/DOC_2#ntc13-L_2012315PT.01007401-E0013) [JO L 193 de 18.7.1983, p. 1](http://publications.europa.eu/resource/oj/JOL_1983_193_R_TOC). Nota: o título da Diretiva 83/349/CEE foi adaptado de modo a ter em conta a renumeração dos artigos do Tratado que institui a Comunidade Europeia, nos termos do artigo 5.º do Tratado de Lisboa: a referência original era ao artigo 54.º, n.º 3, alínea g), do Tratado.
+> ([^13^](http://publications.europa.eu/resource/cellar/a0b4c64f-7a97-4b85-ab16-991f88c81e33.0018.03/DOC_1#src.E0013)) JO L 193 de 18.7.1983, p. 1. Nota: o título da Diretiva 83/349/CEE foi adaptado de modo a ter em conta a renumeração dos artigos do Tratado que institui a Comunidade Europeia, nos termos do artigo 5.º do Tratado de Lisboa: a referência original era ao artigo 54.º, n.º 3, alínea g), do Tratado.

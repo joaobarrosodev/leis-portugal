@@ -8,7 +8,7 @@ Todavia, sempre que a sociedade anónima disponha indiretamente da maioria dos d
 
 2. Enquanto não se coordenarem as disposições legislativas nacionais sobre os grupos, os Estados-Membros podem:
 
-a) Definir os casos em que se presume que uma sociedade anónima pode exercer uma influência dominante noutra sociedade. Se um Estado-Membro fizer uso desta possibilidade, a sua legislação nacional deve, de qualquer modo, prever que existe a possibilidade de exercer uma influência dominante quando uma sociedade anónima: — tiver o direito de nomear ou destituir a maioria dos membros dos órgãos de administração, de direção ou de fiscalização e for simultaneamente acionista ou sócia da outra sociedade, ou — for acionista ou sócia da outra sociedade e tiver o controlo exclusivo da maioria dos direitos de voto dos acionistas ou sócios desta, por força de um acordo celebrado com outros acionistas ou sócios dessa sociedade. Os Estados-Membros não são obrigados a prever outros casos além dos referidos nos dois travessões anteriores;
+a) Definir os casos em que se presume que uma sociedade anónima pode exercer uma influência dominante noutra sociedade. Se um Estado-Membro fizer uso desta possibilidade, a sua legislação nacional deve, de qualquer modo, prever que existe a possibilidade de exercer uma influência dominante quando uma sociedade anónima:
 
 — tiver o direito de nomear ou destituir a maioria dos membros dos órgãos de administração, de direção ou de fiscalização e for simultaneamente acionista ou sócia da outra sociedade, ou
 
