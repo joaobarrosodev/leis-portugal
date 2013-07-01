@@ -130,46 +130,46 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/782ccd0e-226e-4179-ae81-db050147a5cd.0018.03/DOC_1#src.E0001)) JO C 151 de 17.6.2008, p. 16.
+> ([^1^](http://publications.europa.eu/resource/cellar/6482d82c-0e8e-4750-abea-030b2b40daa9.0018.04/DOC_1#src.E0001)) JO C 151 de 17.6.2008, p. 16.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/782ccd0e-226e-4179-ae81-db050147a5cd.0018.03/DOC_1#src.E0002)) JO C 14 de 19.1.2008, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/6482d82c-0e8e-4750-abea-030b2b40daa9.0018.04/DOC_1#src.E0002)) JO C 14 de 19.1.2008, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/782ccd0e-226e-4179-ae81-db050147a5cd.0018.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 21 de Maio de 2008 (ainda não publicado no Jornal Oficial), posição comum do Conselho de 9 de Janeiro de 2009 (JO C 62 E de 17.3.2009, p. 1), posição do Parlamento Europeu de 23 de Abril de 2009 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 24 de Setembro de 2009.
+> ([^3^](http://publications.europa.eu/resource/cellar/6482d82c-0e8e-4750-abea-030b2b40daa9.0018.04/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 21 de Maio de 2008 (ainda não publicado no Jornal Oficial), posição comum do Conselho de 9 de Janeiro de 2009 (JO C 62 E de 17.3.2009, p. 1), posição do Parlamento Europeu de 23 de Abril de 2009 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 24 de Setembro de 2009.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/782ccd0e-226e-4179-ae81-db050147a5cd.0018.03/DOC_1#src.E0004)) JO L 124 de 23.5.1996, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/6482d82c-0e8e-4750-abea-030b2b40daa9.0018.04/DOC_1#src.E0004)) JO L 124 de 23.5.1996, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/782ccd0e-226e-4179-ae81-db050147a5cd.0018.03/DOC_1#src.E0005)) Ver página 72 do presente Jornal Oficial.
+> ([^5^](http://publications.europa.eu/resource/cellar/6482d82c-0e8e-4750-abea-030b2b40daa9.0018.04/DOC_1#src.E0005)) Ver página 72 do presente Jornal Oficial.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/782ccd0e-226e-4179-ae81-db050147a5cd.0018.03/DOC_1#src.E0006)) Ver página 88 do presente Jornal Oficial.
+> ([^6^](http://publications.europa.eu/resource/cellar/6482d82c-0e8e-4750-abea-030b2b40daa9.0018.04/DOC_1#src.E0006)) Ver página 88 do presente Jornal Oficial.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/782ccd0e-226e-4179-ae81-db050147a5cd.0018.03/DOC_1#src.E0007)) JO L 281 de 23.11.1995, p. 31.
+> ([^7^](http://publications.europa.eu/resource/cellar/6482d82c-0e8e-4750-abea-030b2b40daa9.0018.04/DOC_1#src.E0007)) JO L 281 de 23.11.1995, p. 31.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/782ccd0e-226e-4179-ae81-db050147a5cd.0018.03/DOC_1#src.E0008)) JO L 184 de 17.7.1999, p. 23.
+> ([^8^](http://publications.europa.eu/resource/cellar/6482d82c-0e8e-4750-abea-030b2b40daa9.0018.04/DOC_1#src.E0008)) JO L 184 de 17.7.1999, p. 23.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/782ccd0e-226e-4179-ae81-db050147a5cd.0018.03/DOC_1#src.E0009)) JO L 222 de 14.8.1978, p. 11.
+> ([^9^](http://publications.europa.eu/resource/cellar/6482d82c-0e8e-4750-abea-030b2b40daa9.0018.04/DOC_1#src.E0009)) JO L 222 de 14.8.1978, p. 11.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/782ccd0e-226e-4179-ae81-db050147a5cd.0018.03/DOC_1#src.E0010)) JO L 102 de 11.4.2006, p. 35.
+> ([^10^](http://publications.europa.eu/resource/cellar/6482d82c-0e8e-4750-abea-030b2b40daa9.0018.04/DOC_1#src.E0010)) JO L 102 de 11.4.2006, p. 35.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/782ccd0e-226e-4179-ae81-db050147a5cd.0018.03/DOC_1#src.E0011)) JO L 370 de 31.12.1985, p. 8.
+> ([^11^](http://publications.europa.eu/resource/cellar/6482d82c-0e8e-4750-abea-030b2b40daa9.0018.04/DOC_1#src.E0011)) JO L 370 de 31.12.1985, p. 8.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/782ccd0e-226e-4179-ae81-db050147a5cd.0018.03/DOC_1#src.E0012)) JO L 102 de 11.4.2006, p. 1.
+> ([^12^](http://publications.europa.eu/resource/cellar/6482d82c-0e8e-4750-abea-030b2b40daa9.0018.04/DOC_1#src.E0012)) JO L 102 de 11.4.2006, p. 1.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/782ccd0e-226e-4179-ae81-db050147a5cd.0018.03/DOC_1#src.E0013)) Decisão 85/368/CEE do Conselho, de 16 de Julho de 1985, relativa à correspondência de qualificações de formação profissional entre Estados-Membros das Comunidades Europeias (JO L 199 de 31.7.1985, p. 56).
+> ([^13^](http://publications.europa.eu/resource/cellar/6482d82c-0e8e-4750-abea-030b2b40daa9.0018.04/DOC_1#src.E0013)) Decisão 85/368/CEE do Conselho, de 16 de Julho de 1985, relativa à correspondência de qualificações de formação profissional entre Estados-Membros das Comunidades Europeias (JO L 199 de 31.7.1985, p. 56).
 
-> ([^14^](http://publications.europa.eu/resource/cellar/782ccd0e-226e-4179-ae81-db050147a5cd.0018.03/DOC_1#src.E0014)) Directiva 2002/15/CE do Parlamento Europeu e do Conselho, de 11 de Março de 2002, relativa à organização do tempo de trabalho das pessoas que exercem actividades móveis de transporte rodoviário (JO L 80 de 23.3.2002, p. 35).
+> ([^14^](http://publications.europa.eu/resource/cellar/6482d82c-0e8e-4750-abea-030b2b40daa9.0018.04/DOC_1#src.E0014)) Directiva 2002/15/CE do Parlamento Europeu e do Conselho, de 11 de Março de 2002, relativa à organização do tempo de trabalho das pessoas que exercem actividades móveis de transporte rodoviário (JO L 80 de 23.3.2002, p. 35).
 
-> ([^15^](http://publications.europa.eu/resource/cellar/782ccd0e-226e-4179-ae81-db050147a5cd.0018.03/DOC_1#src.E0015)) Directiva 2003/59/CE do Parlamento Europeu e do Conselho, de 15 de Julho de 2003, relativa à qualificação inicial e à formação contínua dos motoristas de determinados veículos rodoviários afectos ao transporte de mercadorias e de passageiros (JO L 226 de 10.9.2003, p. 4).
+> ([^15^](http://publications.europa.eu/resource/cellar/6482d82c-0e8e-4750-abea-030b2b40daa9.0018.04/DOC_1#src.E0015)) Directiva 2003/59/CE do Parlamento Europeu e do Conselho, de 15 de Julho de 2003, relativa à qualificação inicial e à formação contínua dos motoristas de determinados veículos rodoviários afectos ao transporte de mercadorias e de passageiros (JO L 226 de 10.9.2003, p. 4).
 
-> ([^16^](http://publications.europa.eu/resource/cellar/782ccd0e-226e-4179-ae81-db050147a5cd.0018.03/DOC_1#src.E0016)) Directiva 2008/68/CE do Parlamento Europeu e do Conselho, de 24 de Setembro de 2008, relativa ao transporte terrestre de mercadorias perigosas (JO L 260 de 30.9.2008, p. 13).
+> ([^16^](http://publications.europa.eu/resource/cellar/6482d82c-0e8e-4750-abea-030b2b40daa9.0018.04/DOC_1#src.E0016)) Directiva 2008/68/CE do Parlamento Europeu e do Conselho, de 24 de Setembro de 2008, relativa ao transporte terrestre de mercadorias perigosas (JO L 260 de 30.9.2008, p. 13).
 
-> ([^17^](http://publications.europa.eu/resource/cellar/782ccd0e-226e-4179-ae81-db050147a5cd.0018.03/DOC_1#src.E0017)) Regulamento (CE) n.º 1013/2006 do Parlamento Europeu e do Conselho, de 14 de Junho de 2006, relativo a transferências de resíduos (JO L 190 de 12.7.2006, p. 1).
+> ([^17^](http://publications.europa.eu/resource/cellar/6482d82c-0e8e-4750-abea-030b2b40daa9.0018.04/DOC_1#src.E0017)) Regulamento (CE) n.º 1013/2006 do Parlamento Europeu e do Conselho, de 14 de Junho de 2006, relativo a transferências de resíduos (JO L 190 de 12.7.2006, p. 1).
 
-> ([^18^](http://publications.europa.eu/resource/cellar/782ccd0e-226e-4179-ae81-db050147a5cd.0018.03/DOC_1#src.E0020)) Riscar o que não interessa.
+> ([^18^](http://publications.europa.eu/resource/cellar/6482d82c-0e8e-4750-abea-030b2b40daa9.0018.04/DOC_1#src.E0020)) Riscar o que não interessa.
 
-> ([^19^](http://publications.europa.eu/resource/cellar/782ccd0e-226e-4179-ae81-db050147a5cd.0018.03/DOC_1#src.E0021)) Nome e apelido; local e data de nascimento.
+> ([^19^](http://publications.europa.eu/resource/cellar/6482d82c-0e8e-4750-abea-030b2b40daa9.0018.04/DOC_1#src.E0021)) Nome e apelido; local e data de nascimento.
 
-> ([^20^](http://publications.europa.eu/resource/cellar/782ccd0e-226e-4179-ae81-db050147a5cd.0018.03/DOC_1#src.E0022)) Identificação do exame.
+> ([^20^](http://publications.europa.eu/resource/cellar/6482d82c-0e8e-4750-abea-030b2b40daa9.0018.04/DOC_1#src.E0022)) Identificação do exame.
 
-> ([^21^](http://publications.europa.eu/resource/cellar/782ccd0e-226e-4179-ae81-db050147a5cd.0018.03/DOC_1#src.E0023)) JO L 300 de 14.11.2009, p. 51.
+> ([^21^](http://publications.europa.eu/resource/cellar/6482d82c-0e8e-4750-abea-030b2b40daa9.0018.04/DOC_1#src.E0023)) JO L 300 de 14.11.2009, p. 51.
 
-> ([^22^](http://publications.europa.eu/resource/cellar/782ccd0e-226e-4179-ae81-db050147a5cd.0018.03/DOC_1#src.E0024)) Carimbo e assinatura da autoridade ou organismo que emite o certificado.
+> ([^22^](http://publications.europa.eu/resource/cellar/6482d82c-0e8e-4750-abea-030b2b40daa9.0018.04/DOC_1#src.E0024)) Carimbo e assinatura da autoridade ou organismo que emite o certificado.

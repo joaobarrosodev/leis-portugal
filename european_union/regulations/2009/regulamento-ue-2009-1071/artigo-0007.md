@@ -4,7 +4,7 @@
 
 Para efeitos do presente regulamento, o valor do euro nas divisas dos Estados-Membros que não participam na terceira fase da União Económica e Monetária é fixado anualmente. As taxas a aplicar são as do primeiro dia útil de Outubro, publicadas no *Jornal Oficial da União Europeia*. As taxas entram em vigor em 1 de Janeiro do ano civil seguinte.
 
-As rubricas contabilísticas a que é feita referência no primeiro parágrafo são as definidas na Quarta Directiva 78/660/CEE do Conselho, de 25 de Julho de 1978, baseada no artigo 54.º, n.º 3, alínea g), do Tratado e relativa às contas anuais de certas formas de sociedades ([^9^](http://publications.europa.eu/resource/cellar/782ccd0e-226e-4179-ae81-db050147a5cd.0018.03/DOC_1#E0009)).
+As rubricas contabilísticas a que é feita referência no primeiro parágrafo são as definidas na Quarta Directiva 78/660/CEE do Conselho, de 25 de Julho de 1978, baseada no artigo 54.º, n.º 3, alínea g), do Tratado e relativa às contas anuais de certas formas de sociedades ([^9^](http://publications.europa.eu/resource/cellar/6482d82c-0e8e-4750-abea-030b2b40daa9.0018.04/DOC_1#E0009)).
 
 2. Em derrogação do n.º 1, a autoridade competente pode aceitar ou exigir que a empresa demonstre a sua capacidade financeira por meio de uma declaração, como uma garantia bancária ou um seguro, nomeadamente um seguro de responsabilidade profissional de um ou vários bancos ou outras instituições financeiras, incluindo seguradoras, que se constituem garantes solidários nos montantes fixados no primeiro parágrafo do n.º 1.
 

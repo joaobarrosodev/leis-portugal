@@ -16,7 +16,7 @@ Em relação ao transporte rodoviário de mercadorias e de passageiros, o candid
 
 7. Conhecer as diferentes técnicas do transporte combinado (rodo-ferroviário ou ro-ro);
 
-8. Ser capaz de pôr em prática procedimentos que cumpram as regras relativas ao transporte de mercadorias perigosas e de resíduos, nomeadamente as decorrentes da Directiva 2008/68/CE ([^16^](http://publications.europa.eu/resource/cellar/782ccd0e-226e-4179-ae81-db050147a5cd.0018.03/DOC_1#E0016)) e do Regulamento (CE) n.º 1013/2006 ([^17^](http://publications.europa.eu/resource/cellar/782ccd0e-226e-4179-ae81-db050147a5cd.0018.03/DOC_1#E0017));
+8. Ser capaz de pôr em prática procedimentos que cumpram as regras relativas ao transporte de mercadorias perigosas e de resíduos, nomeadamente as decorrentes da Directiva 2008/68/CE ([^16^](http://publications.europa.eu/resource/cellar/6482d82c-0e8e-4750-abea-030b2b40daa9.0018.04/DOC_1#E0016)) e do Regulamento (CE) n.º 1013/2006 ([^17^](http://publications.europa.eu/resource/cellar/6482d82c-0e8e-4750-abea-030b2b40daa9.0018.04/DOC_1#E0017));
 
 9. Ser capaz de pôr em prática procedimentos que cumpram as regras relativas ao transporte de produtos alimentares perecíveis, nomeadamente as decorrentes do Acordo relativo ao transporte internacional de produtos alimentares perecíveis e aos equipamentos especializados a utilizar nestes transportes (ATP);
 
