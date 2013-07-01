@@ -29,3 +29,5 @@ c) Transformação e preparação de géneros alimentícios de origem animal.
 7. No prazo de seis meses a contar do estabelecimento dos objectivos comunitários previstos no artigo 4.º, os Estados-Membros apresentarão à Comissão os respectivos programas nacionais de controlo e definirão as medidas a aplicar.
 
 No que se refere à Bulgária e à Roménia, caso já tenha passado a data fixada para a apresentação dos programas nacionais de controlo pelos outros Estados-Membros, a data de apresentação será a data de adesão.
+
+No que se refere à Croácia, cuja data de adesão é posterior à data fixada para a apresentação dos programas nacionais de controlo pelos outros Estados-Membros, a data de apresentação será a data de adesão.
