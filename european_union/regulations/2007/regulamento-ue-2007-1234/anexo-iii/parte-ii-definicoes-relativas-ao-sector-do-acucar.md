@@ -1,8 +1,8 @@
 ### Parte II: Definições relativas ao sector do açúcar
 
-1. «Açúcar branco»: o açúcar não aromatizado, não adicionado de corante nem de outras substâncias, contendo, no estado seco, em peso determinado segundo o método polarimétrico, 99,5% ou mais de sacarose;
+1. «Açúcar branco»: o açúcar não aromatizado, não adicionado de corante nem de outras substâncias, contendo, no estado seco, em peso determinado segundo o método polarimétrico, 99,5 % ou mais de sacarose;
 
-2. «Açúcar bruto»: o açúcar não-aromatizado: não adicionado de corantes nem de outras substâncias, que contém, no estado seco, em peso determinado segundo o método polarimétrico, menos de 99,5% de sacarose;
+2. «Açúcar bruto»: o açúcar não-aromatizado: não adicionado de corantes nem de outras substâncias, que contém, no estado seco, em peso determinado segundo o método polarimétrico, menos de 99,5 % de sacarose;
 
 3. «Isoglicose»: o produto obtido a partir de glicose ou dos seus polímeros, com um teor em peso no estado seco de pelo menos 10% de frutose;
 
@@ -34,10 +34,12 @@ d) Na falta de um acordo do tipo referido nas alíneas a) ou b), os acordos real
 
 — do Protocolo n.º 3 do Anexo V do Acordo de Parceria ACP-CE, ou
 
-— do Acordo entre a Comunidade Europeia e a República da Índia sobre o Açúcar de Cana ([^91^](http://publications.europa.eu/resource/cellar/2f2cf944-697c-4ccc-b6f3-68576ffa54d8.0018.03/DOC_1#E0095));
+— do Acordo entre a Comunidade Europeia e a República da Índia sobre o Açúcar de Cana ([^91^](http://publications.europa.eu/resource/cellar/ddb99159-a5c3-4158-8218-83f37f12a137.0018.03/DOC_3#E0095));
 
 13. «Refinaria a tempo inteiro»: uma unidade de produção:
 
-— cuja única actividade consiste em refinar açúcar bruto de cana importado, ou
+— cuja única actividade consiste em refinar açúcar bruto de cana importado,
 
-— que refinou, na campanha de comercialização de 2004/2005, uma quantidade igual ou superior a 15 000 toneladas de açúcar bruto de cana importado.
+— ou
+
+— que refinou, na campanha de comercialização de 2004/2005, uma quantidade igual ou superior a 15 000 toneladas de açúcar bruto de cana importado. Para efeitos do presente travessão, no caso da Croácia a campanha de comercialização é a de 2007/2008.

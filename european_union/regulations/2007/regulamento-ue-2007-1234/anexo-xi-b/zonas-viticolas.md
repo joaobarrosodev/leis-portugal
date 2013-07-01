@@ -42,7 +42,9 @@ f) Na Eslovénia, as superfícies plantadas com vinha das seguintes regiões:
 
 — na região de Posavje: Bizeljsko Sremič, Dolenjska e Bela krajina, e as superfícies plantadas com vinha das regiões não incluídas na alínea d) do ponto 4;
 
-g) Na Roménia, a região de Podișul Transilvaniei.
+g) Na Roménia, a região de Podișul Transilvaniei;
+
+h) Na Croácia, as superfícies plantadas com vinha das seguintes sub-regiões: Moslavina, PrigorjeBilogora, Plešivica, Pokuplje e ZagorjeMeđimurje.
 
 3. A zona vitícola C I compreende:
 
@@ -64,7 +66,9 @@ e) Na Hungria, todas as superfícies plantadas com vinha;
 
 f) Na Eslováquia, as superfícies plantadas com vinha do Tokajská vinohradnícka oblast’
 
-g) Na Roménia, as superfícies plantadas com vinha não incluídas na alínea g) do ponto 2 ou na alínea f) do ponto 4.
+g) Na Roménia, as superfícies plantadas com vinha não incluídas na alínea g) do ponto 2 ou na alínea f) do ponto 4;
+
+h) Na Croácia, as superfícies plantadas com vinha das seguintes sub-regiões: Hrvatsko Podunavlje e Slavonija.
 
 4. A zona vitícola C II compreende:
 
@@ -106,7 +110,9 @@ d) Na Eslovénia, as superfícies plantadas com vinha das seguintes regiões: Br
 
 e) Na Bulgária, as superfícies plantadas com vinha das seguintes regiões: Dunavska Ravnina (Дунавска равнина), Chernomorski Rayon (Черноморски район), Rozova Dolina (Розова долина);
 
-f) Na Roménia, as superfícies plantadas com vinha das seguintes regiões: Dealurile Buzăului, Dealu Mare, Severinului e Plaiurile Drâncei, Colinele Dobrogei, Terasele Dunării, a região vitícola do Sul, incluindo areias, e outras regiões favoráveis.
+f) Na Roménia, as superfícies plantadas com vinha das seguintes regiões: Dealurile Buzăului, Dealu Mare, Severinului e Plaiurile Drâncei, Colinele Dobrogei, Terasele Dunării, a região vitícola do Sul, incluindo areias, e outras regiões favoráveis;
+
+g) Na Croácia, as superfícies plantadas com vinha das seguintes sub-regiões: Hrvatska Istra, Hrvatsko primorje, Dalmatinska zagora, Sjeverna Dalmacija e Srednja i Južna Dalmacija.
 
 5. A zona vitícola C III a) compreende:
 

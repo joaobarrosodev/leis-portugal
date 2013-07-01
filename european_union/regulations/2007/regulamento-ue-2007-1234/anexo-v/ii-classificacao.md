@@ -4,7 +4,7 @@ As carcaças são divididas em classes de acordo com o teor estimado de carne ma
 
 | Classes | Carne magra em percentagem de peso da carcaça |
 | --- | --- |
-| S | 60 ou mais [(^1^)](http://publications.europa.eu/resource/cellar/2f2cf944-697c-4ccc-b6f3-68576ffa54d8.0018.03/DOC_1#E0098) |
+| S | 60 ou mais [(^1^)](http://publications.europa.eu/resource/cellar/ddb99159-a5c3-4158-8218-83f37f12a137.0018.03/DOC_3#E0098) |
 | E | 55 ou mais |
 | U | 50 até menos de 55 |
 | R | 45 até menos de 50 |

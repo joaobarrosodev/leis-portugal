@@ -1,8 +1,8 @@
 ## ANEXO VI
 
-| (toneladas) |  |  |  |
+| (em toneladas) |  |  |  |
 | --- | --- | --- | --- |
-| Estados-Membros ou regiões (1) | Açúcar (2) | Isoglicose (3) | Xarope de inulina (4) |
+| Estados-Membros ou regiões | Açúcar | Isoglicose | Xarope de inulina |
 | Bélgica | 676 235,0 | 114 580,2 | 0 |
 | Bulgária | 0 | 89 198,0 |  |
 | República Checa | 372 459,3 |  |  |
@@ -13,6 +13,7 @@
 | Espanha | 498 480,2 | 53 810,2 |  |
 | França (metrópole) | 3 004 811,15 |  | 0 |
 | Departamentos ultramarinos franceses | 432 220,05 |  |  |
+| Croácia | 192 877,0 |  |  |
 | Itália | 508 379,0 | 32 492,5 |  |
 | Letónia | 0 |  |  |
 | Lituânia | 90 252,0 |  |  |
@@ -28,4 +29,4 @@
 | Finlândia | 80 999,0 | 0 |  |
 | Suécia | 293 186,0 |  |  |
 | Reino Unido | 1 056 474,0 | 0 |  |
-| TOTAL | 13 336 741,2 | 690 440,8 | 0 |
+| TOTAL | 13 529 618,20 | 690 440,8 | 0 |

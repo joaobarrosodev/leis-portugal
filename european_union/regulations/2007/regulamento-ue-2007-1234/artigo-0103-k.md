@@ -8,6 +8,8 @@ As medidas de apoio dos programas de apoio são elaboradas ao nível geográfico
 
 Cada Estado-Membro apresenta um único projecto de programa de apoio, que pode contemplar especificidades regionais.
 
+O presente número não é aplicável à Croácia durante o exercício orçamental de 2013. A Croácia deve apresentar à Comissão um projecto de programa quinquenal de apoio para o período de programação 2014-2018.
+
 2. Os programas de apoio tornam-se aplicáveis três meses após a sua apresentação à Comissão.
 
 Contudo, se o programa de apoio apresentado não cumprir as condições estabelecidas na presente secção, a Comissão informa do facto o Estado-Membro. Em tal caso, o Estado-Membro apresenta um programa de apoio revisto à Comissão. O programa de apoio revisto é aplicável dois meses após a sua notificação, a menos que subsista uma incompatibilidade, caso em que se aplica o presente parágrafo.

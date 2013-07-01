@@ -19,3 +19,5 @@ d) Qualquer outra prática susceptível de induzir o consumidor em erro quanto �
 3. As denominações de origem protegidas ou indicações geográficas protegidas não devem tornar-se genéricas na Comunidade, na acepção do n.º 1 do artigo 118.º-K.
 
 4. Os Estados-Membros tomam as medidas necessárias para impedir a utilização ilegal das denominações de origem protegidas e das indicações geográficas protegidas a que se refere o n.º 2.
+
+5. Em derrogação dos n.^os^ 1 a 4, a Croácia é autorizada a colocar no mercado na Croácia ou a exportar para países terceiros, vinhos com a denominação «Mlado vino portugizac» até que sejam esgotadas as existências disponíveis à data da adesão. A Croácia deve estabelecer uma base de dados informatizada com informações sobre as existências disponíveis à data da adesão e comprometer-se a assegurar que essas existências sejam controladas e declaradas à Comissão.

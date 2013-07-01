@@ -1,6 +1,6 @@
 ###### Artigo 118.º-O — Designação da autoridade de controlo competente
 
-1. Os Estados-Membros designam a autoridade ou autoridades competentes responsáveis pelos controlos no que se refere às obrigações impostas pela presente subsecção, em conformidade com os critérios estabelecidos no artigo 4.º do Regulamento (CE) n.º 882/2004 do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, relativo aos controlos oficiais realizados para assegurar a verificação do cumprimento da legislação relativa aos alimentos para animais e aos géneros alimentícios e das normas relativas à saúde e ao bem-estar dos animais ([^75^](http://publications.europa.eu/resource/cellar/2f2cf944-697c-4ccc-b6f3-68576ffa54d8.0018.03/DOC_1#E0075)).
+1. Os Estados-Membros designam a autoridade ou autoridades competentes responsáveis pelos controlos no que se refere às obrigações impostas pela presente subsecção, em conformidade com os critérios estabelecidos no artigo 4.º do Regulamento (CE) n.º 882/2004 do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, relativo aos controlos oficiais realizados para assegurar a verificação do cumprimento da legislação relativa aos alimentos para animais e aos géneros alimentícios e das normas relativas à saúde e ao bem-estar dos animais ([^75^](http://publications.europa.eu/resource/cellar/ddb99159-a5c3-4158-8218-83f37f12a137.0018.03/DOC_3#E0075)).
 
 2. Os Estados-Membros garantem que qualquer operador que satisfaça o disposto na presente subsecção tenha direito a ser abrangido por um sistema de controlos.
 
