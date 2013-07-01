@@ -22,6 +22,8 @@ São os seguintes os registos profissionais e as declarações e certificados em
 
 — em França, o «Registre du commerce et des sociétés» e o «Répertoire des métiers»,
 
+— na Croácia, «Sudski registar trgovačkih društava u Republici Hrvatskoj» ou «Obrtni registar Republike Hrvatske»,
+
 — em Itália, o «Registro della Camera di commercio, industria, agricoltura e artigianato»,
 
 — em Chipre, o empreiteiro pode ser convidado a apresentar um certificado do «Council for the Registration and Audit of Civil Engineering and Building Contractors (Συμβούλιο Εγγραφήςκαι Ελέγχου Εργοληπτών Οικοδομικών και Τεχνικών Έργων)» em conformidade com a Registration and Audit of Civil Engineering and Building Contractors Law,

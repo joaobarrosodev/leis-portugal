@@ -2,6 +2,6 @@
 
 A Directiva 2004/18/CE é alterada do seguinte modo: O artigo 10.º passa a ter a seguinte redacção:
 
-Sem prejuízo do artigo 296.º do Tratado, a presente directiva é aplicável aos contratos públicos adjudicados nos domínios da defesa e da segurança, com excepção dos contratos a que se aplica a Directiva 2009/81/CE do Parlamento Europeu e do Conselho, de 13 de Julho de 2009, relativa à coordenação dos processos de adjudicação de determinados contratos de empreitada, contratos de fornecimento e contratos de serviços por autoridades ou entidades adjudicantes nos domínios da defesa e da segurança ([^28^](http://publications.europa.eu/resource/cellar/1d11485a-1243-45ee-ae09-6cc12bc71c2c.0018.03/DOC_1#E0028)).
+Sem prejuízo do artigo 296.º do Tratado, a presente directiva é aplicável aos contratos públicos adjudicados nos domínios da defesa e da segurança, com excepção dos contratos a que se aplica a Directiva 2009/81/CE do Parlamento Europeu e do Conselho, de 13 de Julho de 2009, relativa à coordenação dos processos de adjudicação de determinados contratos de empreitada, contratos de fornecimento e contratos de serviços por autoridades ou entidades adjudicantes nos domínios da defesa e da segurança ([^28^](http://publications.europa.eu/resource/cellar/8585de72-6b75-4909-a65e-c7a35f617b9a.0018.04/DOC_1#E0028)).
 
 A presente directiva não é aplicável aos contratos a que a Directiva 2009/81/CE não se aplica por força dos seus artigos 8.º, 12.º e 13.º.
