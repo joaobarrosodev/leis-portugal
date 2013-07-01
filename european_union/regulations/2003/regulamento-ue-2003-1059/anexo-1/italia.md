@@ -85,7 +85,7 @@
 | ITG2B |  |  | Medio Campidano |
 | ITG2C |  |  | Carbonia-Iglesias |
 | ITH | NORD-EST |  |  |
-| ITH1 |  | Provincia Autonoma di Bolzano/Bozen [(^1^)](http://publications.europa.eu/resource/cellar/75907902-2745-4329-ac8c-6fb1a8999c4a.0018.03/DOC_1#E0011) |  |
+| ITH1 |  | Provincia Autonoma di Bolzano/Bozen [(^1^)](http://publications.europa.eu/resource/cellar/30e44d2c-7c89-4418-a5ad-7ca4ec12b98a.0018.03/DOC_1#E0011) |  |
 | ITH10 |  |  | Bolzano-Bozen |
 | ITH2 |  | Provincia Autonoma di Trento |  |
 | ITH20 |  |  | Trento |
@@ -142,4 +142,4 @@
 | ITZ | EXTRA-REGIO NUTS 1 |  |  |
 | ITZZ |  | Extra-Regio NUTS 2 |  |
 | ITZZZ |  |  | Extra-Regio NUTS 3 |
-| (^1^) A província autónoma di «Bolzano/Bozen» e a província autónoma di «Trento» constituem a região «Trentino-Alto Adige/Südtirol». |  |  |  |
+| (^1^)A província autónoma di «Bolzano/Bozen» e a província autónoma di «Trento» constituem a região «Trentino-Alto Adige/Südtirol». |  |  |  |

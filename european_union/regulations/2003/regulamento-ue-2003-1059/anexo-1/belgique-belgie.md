@@ -5,9 +5,9 @@
 | BE |  |  |  |
 | BE1 | RÉGION DE BRUXELLES-CAPITALE/BRUSSELS HOOFDSTEDELIJK GEWEST |  |  |
 | BE10 |  | Région de Bruxelles-Capitale/Brussels Hoofdstedelijk Gewest |  |
-| BE100 |  |  | Arr. [(^1^)](http://publications.europa.eu/resource/cellar/75907902-2745-4329-ac8c-6fb1a8999c4a.0018.03/DOC_1#E0009) de Bruxelles-Capitale/Arr. van Brussel-Hoofdstad |
+| BE100 |  |  | Arr. [(^1^)](http://publications.europa.eu/resource/cellar/30e44d2c-7c89-4418-a5ad-7ca4ec12b98a.0018.03/DOC_1#E0009) de Bruxelles-Capitale/Arr. van Brussel-Hoofdstad |
 | BE2 | VLAAMS GEWEST |  |  |
-| BE21 |  | Prov. [(^2^)](http://publications.europa.eu/resource/cellar/75907902-2745-4329-ac8c-6fb1a8999c4a.0018.03/DOC_1#E0010) Antwerpen |  |
+| BE21 |  | Prov. [(^2^)](http://publications.europa.eu/resource/cellar/30e44d2c-7c89-4418-a5ad-7ca4ec12b98a.0018.03/DOC_1#E0010) Antwerpen |  |
 | BE211 |  |  | Arr. Antwerpen |
 | BE212 |  |  | Arr. Mechelen |
 | BE213 |  |  | Arr. Turnhout |
@@ -64,4 +64,4 @@
 | BEZ | EXTRA-REGIO NUTS 1 |  |  |
 | BEZZ |  | Extra-Regio NUTS 2 |  |
 | BEZZZ |  |  | Extra-Regio NUTS 3 |
-| (^1^) Arr. significa «Arrondissement administratif» em francês ou «Administratief arrondissement» em neerlandês. (^2^) Prov. significa «Province» em francês «Provincie» em neerlandês. |  |  |  |
+| (^1^)Arr. significa «Arrondissement administratif» em francês ou «Administratief arrondissement» em neerlandês. (^2^)Prov. significa «Province» em francês «Provincie» em neerlandês. |  |  |  |
