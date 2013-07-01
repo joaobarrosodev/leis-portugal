@@ -18,6 +18,8 @@ a) Adoptem uma das seguintes formas:
 
 — no que diz respeito à República Francesa: «société anonyme, société d'assurance mutuelle», «institution de prévoyance régie par le code de la sécurité sociale», «institution de prévoyance régie par le code rural ainsi que mutuelles régies par le code de la mutualité»,
 
+— no que diz respeito à República da Croácia: «dioničko društvo», «društvo za uzajamno osiguranje»,
+
 — no que diz respeito à Irlanda: «incorporated companies limited by shares or by guarantee or unlimited», «societies registered under the Industrial and Provident Societies Acts», «societies registered under the Friendly Societies Acts»,
 
 — no que diz respeito à República Italiana: «società per azioni», «società cooperativa», «mutua di assicurazione»,

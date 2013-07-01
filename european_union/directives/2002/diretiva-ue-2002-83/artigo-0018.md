@@ -18,7 +18,9 @@
 
 — 1 de Maio de 2004 para as empresas autorizadas na República Checa, Estónia, Chipre, Letónia, Lituânia, Hungria, Malta, Polónia, Eslovénia e Eslováquia,
 
-— 1 de Janeiro de 2007 para as empresas autorizadas na Bulgária e na Roménia, e
+— 1 de Janeiro de 2007 para as empresas autorizadas na Bulgária e na Roménia,
+
+— 1 de Julho de 2013 para as empresas autorizadas na Croácia e,
 
 — 15 de Março de 1979, para todas as outras empresas,
 
