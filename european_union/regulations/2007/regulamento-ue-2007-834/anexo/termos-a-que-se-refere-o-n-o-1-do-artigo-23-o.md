@@ -20,6 +20,8 @@ FR: biologique,
 
 GA: orgánach,
 
+HR: ekološki,
+
 IT: biologico,
 
 LV: bioloģisks, ekoloģisks,
