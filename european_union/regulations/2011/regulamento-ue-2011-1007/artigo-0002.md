@@ -2,13 +2,15 @@
 
 1. O presente regulamento é aplicável aos produtos têxteis disponíveis no mercado da União e aos produtos referidos no n.º 2.
 
-2. Para efeitos do presente regulamento, os seguintes produtos são equiparados a produtos têxteis:
+2.
+
+Para efeitos do presente regulamento, os seguintes produtos são equiparados a produtos têxteis:
 
 a) Os produtos que contenham pelo menos 80 %, em massa, de fibras têxteis;
 
 b) As coberturas de móveis, guarda-chuvas e guarda-sóis cujas partes têxteis representem pelo menos 80 % da sua massa;
 
-c) As partes têxteis: i) da camada superior das coberturas de chão com várias camadas, ii) dos revestimentos dos colchões, iii) dos revestimentos dos artigos de campismo, desde que representem pelo menos 80 % da massa dessas camadas superiores ou desses revestimentos;
+c) As partes têxteis:
 
 i) da camada superior das coberturas de chão com várias camadas,
 

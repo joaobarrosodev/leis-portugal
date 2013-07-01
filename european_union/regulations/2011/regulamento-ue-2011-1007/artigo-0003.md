@@ -1,10 +1,12 @@
 ###### Artigo 3.º — Definições
 
-1. Para efeitos do presente regulamento, entende-se por:
+1.
+
+Para efeitos do presente regulamento, entende-se por:
 
 a) «Produtos têxteis», todos os produtos que, no estado bruto, semitrabalhados, trabalhados, semimanufacturados, manufacturados, semiconfeccionados ou confeccionados, sejam exclusivamente compostos por fibras têxteis, independentemente das técnicas de mistura ou de união aplicadas;
 
-b) «Fibra têxtil», uma das seguintes opções: i) um elemento caracterizado pela sua flexibilidade, finura e grande comprimento relativamente à dimensão transversal máxima, que o tornam apto para aplicações têxteis, ii) uma fita flexível ou um tubo com largura aparente não superior a 5 mm, incluindo as fitas cortadas de fitas mais largas ou de folhas, fabricados a partir de substâncias que servem para o fabrico das fibras classificadas no quadro 2 do Anexo I e aptos para aplicações têxteis;
+b) «Fibra têxtil», uma das seguintes opções:
 
 i) um elemento caracterizado pela sua flexibilidade, finura e grande comprimento relativamente à dimensão transversal máxima, que o tornam apto para aplicações têxteis,
 

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2011-10-18 | Regulamento (UE) n. o 1007/2011 do Parlamento Europeu e do Conselho, de 27 de Setembro de 2011 |
+| 2013-07-01 | ADENDA ao Regulamento (UE) n. o 1007/2011 e mais 2 atos |
