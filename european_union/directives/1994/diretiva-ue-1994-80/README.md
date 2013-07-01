@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1994-12-31 | Directiva 94/80/CE do Conselho, de 19 de Dezembro de 1994 |
 | 2007-01-01 | M1 e mais 2 atos |
 | 2012-07-21 | DECISÃO DE EXECUÇÃO DA COMISSÃO de 19 de julho de 2012 |
+| 2013-07-01 | DIRETIVA 2013/19/UE DO CONSELHO de 13 de maio de 2013 |

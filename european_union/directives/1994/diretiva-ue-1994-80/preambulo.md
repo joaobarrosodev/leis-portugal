@@ -8,11 +8,11 @@ Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o n
 
 Tendo em conta a proposta da Comissão,
 
-Tendo em conta o parecer do Parlamento Europeu ([^1^](http://publications.europa.eu/resource/cellar/9250bcad-3283-4171-81cd-06adeb001883.0018.03/DOC_1#E0001)),
+Tendo em conta o parecer do Parlamento Europeu ([^1^](http://publications.europa.eu/resource/cellar/66b0bb24-9e5f-4de3-ac3a-6ea94c890516.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/9250bcad-3283-4171-81cd-06adeb001883.0018.03/DOC_1#E0002)),
+Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/66b0bb24-9e5f-4de3-ac3a-6ea94c890516.0018.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité das Regiões ([^3^](http://publications.europa.eu/resource/cellar/9250bcad-3283-4171-81cd-06adeb001883.0018.03/DOC_1#E0003)),
+Tendo em conta o parecer do Comité das Regiões ([^3^](http://publications.europa.eu/resource/cellar/66b0bb24-9e5f-4de3-ac3a-6ea94c890516.0018.03/DOC_1#E0003)),
 
 Considerando que o Tratado da União Europeia constitui uma nova etapa no processo de criação de uma união cada vez mais estreita entre os povos da Europa; que a União tem, nomeadamente, como missão organizar coerente e solidariamente as relações entre os povos dos Estados-membros e que um dos seus objectivos fundamentais é o reforço da defesa dos direitos e dos interesses dos nacionais dos seus Estados-membros mediante a instituição de uma cidadania da União;
 
