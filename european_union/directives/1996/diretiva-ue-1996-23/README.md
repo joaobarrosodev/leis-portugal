@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2006-01-01 | REGULAMENTO (CE) N. o 806/2003 e mais 2 atos |
 | 2007-01-01 | DIRECTIVA 2006/104/CE DO CONSELHO de 20 de Novembro de 2006 |
 | 2009-08-07 | REGULAMENTO (CE) N. o 596/2009 |
+| 2013-07-01 | DIRETIVA 2013/20/UE DO CONSELHO de 13 de maio de 2013 |

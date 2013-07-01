@@ -24,6 +24,8 @@ A República Checa, a Estónia, Chipre, a Letónia, a Lituânia, a Hungria, Malt
 
 A Bulgária e a Roménia comunicarão à Comissão, pela primeira vez até 31 de Março de 2008, os resultados do plano de pesquisa de resíduos e substâncias e das suas acções de controlo.
 
+A Croácia deve comunicar à Comissão, pela primeira vez até 31 de março de 2014, os resultados do seu plano de pesquisa de resíduos e substâncias e das suas ações de controlo.
+
 Os Estados-membros tornarão público o resultado da execução dos planos.
 
 A Comissão informará os Estados-membros, no âmbito do Comité veterinário permanente, da evolução da situação nas diversas regiões da Comunidade.
