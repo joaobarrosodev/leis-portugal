@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2008-06-19 | Regulamento (CE) n. o 566/2008 da Comissão, de 18 de Junho de 2008 |
+| 2013-07-01 | REGULAMENTO DE EXECUÇÃO (UE) N. o 565/2013 |

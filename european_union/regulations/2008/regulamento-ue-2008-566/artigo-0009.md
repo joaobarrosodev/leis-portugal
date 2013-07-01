@@ -1,9 +1,3 @@
-###### Artigo 9.º
+###### Artigo 9.º — Notificações
 
-Sempre que o Regulamento (CE) n.º 1234/2007 e o presente regulamento prevejam notificações à Comissão, estas devem ser dirigidas ao seguinte endereço:
-
-| Comissão Europeia |
-| --- |
-| Direcção-Geral da Agricultura e do Desenvolvimento Rural |
-| Fax: +32-2-295 33 10 |
-| Correio electrónico: agri-bovins@ec.europa.eu |
+As notificações a que se refere o artigo 4.º, n.^os^ 1 e 3, artigo 6.º, n.º 3, e artigo 8.º, n.^os^ 1 e 2, são efetuadas em conformidade com o Regulamento (CE) n.º 792/2009 da Comissão ([^3^](http://publications.europa.eu/resource/cellar/5042b3a4-ec9a-4712-91a0-38af01e2d525.0018.03/DOC_1#E0003)).
