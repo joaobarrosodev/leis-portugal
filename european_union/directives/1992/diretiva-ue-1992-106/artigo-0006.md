@@ -38,6 +38,10 @@ Todavia, os Estados-membros podem conceder essas reduções ou reembolsos tendo 
 
 — *taxe spéciale sur certains véhicules routiers*;
 
+— Croácia:
+
+— godišnja naknada za uporabu javnih cesta koja se plaća pri registraciji motornih i priključnih vozila;
+
 — Grécia:
 
 — *τέλη κυκλοφορίας αυτοκινήτων*;

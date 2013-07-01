@@ -6,13 +6,13 @@ O CONSELHO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 75.º e o n.º 2 do seu artigo 84.º,
 
-Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/b420865d-afcb-4065-9102-6f164b1f8044.0011.03/DOC_1#E0001)),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/a1470fa3-c6f8-4320-8720-4f4d9f6161df.0011.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/b420865d-afcb-4065-9102-6f164b1f8044.0011.03/DOC_1#E0002)),
+Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/a1470fa3-c6f8-4320-8720-4f4d9f6161df.0011.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/b420865d-afcb-4065-9102-6f164b1f8044.0011.03/DOC_1#E0003)),
+Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/a1470fa3-c6f8-4320-8720-4f4d9f6161df.0011.03/DOC_1#E0003)),
 
-Considerando que a Directiva 75/130/CEE do Conselho, de 17 de Fevereiro de 1975, relativa ao estabelecimento de regras comuns para certos transportes combinados rodo/ferroviários de mercadorias entre Estados-membros ([^4^](http://publications.europa.eu/resource/cellar/b420865d-afcb-4065-9102-6f164b1f8044.0011.03/DOC_1#E0004)), foi várias vezes alterada; que, efectuando-se agora novas alterações, se deve, por uma questão de clareza, proceder à reformulação da referida directiva;
+Considerando que a Directiva 75/130/CEE do Conselho, de 17 de Fevereiro de 1975, relativa ao estabelecimento de regras comuns para certos transportes combinados rodo/ferroviários de mercadorias entre Estados-membros ([^4^](http://publications.europa.eu/resource/cellar/a1470fa3-c6f8-4320-8720-4f4d9f6161df.0011.03/DOC_1#E0004)), foi várias vezes alterada; que, efectuando-se agora novas alterações, se deve, por uma questão de clareza, proceder à reformulação da referida directiva;
 
 Considerando que o mercado interno provocará um aumento do tráfego e que a Comunidade deve utilizar os meios necessários para gerir, da melhor forma possível e a bem do interesse colectivo, os seus recursos em matéria de transportes, o que implica o apelo aos transportes combinados;
 
