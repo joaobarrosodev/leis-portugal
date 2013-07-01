@@ -132,6 +132,10 @@
 
 [10. FAIXA COSTEIRA DA SUÉCIA](anexo-i/10-faixa-costeira-da-suecia.md)
 
+[11. FAIXA COSTEIRA DA CROÁCIA (^15^)](anexo-i/11-faixa-costeira-da-croacia-15.md)
+
+[12. FAIXA COSTEIRA DA ESLOVÉNIA (^16^)](anexo-i/12-faixa-costeira-da-eslovenia-16.md)
+
 ## ANEXO II
 
 ### ACANTOAMENTO DE SHETLAND
@@ -142,30 +146,34 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/d69323a0-5d8e-41c3-b453-3c4c9225bbfa.0018.03/DOC_1#src.E0001)) JO C 203 E de 27.8.2002, p. 284.
+> ([^1^](http://publications.europa.eu/resource/cellar/fce65c21-8bfb-42dc-a462-d452b8c25575.0018.03/DOC_1#src.E0001)) JO C 203 E de 27.8.2002, p. 284.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/d69323a0-5d8e-41c3-b453-3c4c9225bbfa.0018.03/DOC_1#src.E0002)) Parecer emitido em 5 de Dezembro de 2002 (ainda não publicado no Jornal Oficial).
+> ([^2^](http://publications.europa.eu/resource/cellar/fce65c21-8bfb-42dc-a462-d452b8c25575.0018.03/DOC_1#src.E0002)) Parecer emitido em 5 de Dezembro de 2002 (ainda não publicado no Jornal Oficial).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/d69323a0-5d8e-41c3-b453-3c4c9225bbfa.0018.03/DOC_1#src.E0003)) JO L 389 de 31.12.1992, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1181/98 (JO L 164 de 9.6.1998, p. 1).
+> ([^3^](http://publications.europa.eu/resource/cellar/fce65c21-8bfb-42dc-a462-d452b8c25575.0018.03/DOC_1#src.E0003)) JO L 389 de 31.12.1992, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1181/98 (JO L 164 de 9.6.1998, p. 1).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/d69323a0-5d8e-41c3-b453-3c4c9225bbfa.0018.03/DOC_1#src.E0004)) JO C 105 de 7.5.1981, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/fce65c21-8bfb-42dc-a462-d452b8c25575.0018.03/DOC_1#src.E0004)) JO C 105 de 7.5.1981, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/d69323a0-5d8e-41c3-b453-3c4c9225bbfa.0018.03/DOC_1#src.E0005)) JO L 261 de 20.10.1993, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1965/2001 (JO L 268 de 9.10.2001, p. 23).
+> ([^5^](http://publications.europa.eu/resource/cellar/fce65c21-8bfb-42dc-a462-d452b8c25575.0018.03/DOC_1#src.E0005)) JO L 261 de 20.10.1993, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1965/2001 (JO L 268 de 9.10.2001, p. 23).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/d69323a0-5d8e-41c3-b453-3c4c9225bbfa.0018.03/DOC_1#src.E0006)) JO L 167 de 2.7.1999, p. 5.
+> ([^6^](http://publications.europa.eu/resource/cellar/fce65c21-8bfb-42dc-a462-d452b8c25575.0018.03/DOC_1#src.E0006)) JO L 167 de 2.7.1999, p. 5.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/d69323a0-5d8e-41c3-b453-3c4c9225bbfa.0018.03/DOC_1#src.E0007)) JO L 184 de 17.7.1999, p. 23.
+> ([^7^](http://publications.europa.eu/resource/cellar/fce65c21-8bfb-42dc-a462-d452b8c25575.0018.03/DOC_1#src.E0007)) JO L 184 de 17.7.1999, p. 23.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/d69323a0-5d8e-41c3-b453-3c4c9225bbfa.0018.03/DOC_1#src.E0008)) JO L 20 de 28.1.1976, p. 19.
+> ([^8^](http://publications.europa.eu/resource/cellar/fce65c21-8bfb-42dc-a462-d452b8c25575.0018.03/DOC_1#src.E0008)) JO L 20 de 28.1.1976, p. 19.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/d69323a0-5d8e-41c3-b453-3c4c9225bbfa.0018.03/DOC_1#src.E0009)) JO L 274 de 25.9.1986, p. 1. Regulamento com a redacção que lhe foi dada pelo Regulamento (CE) n.º 3259/94 (JO L 339 de 29.12.1994, p. 11).
+> ([^9^](http://publications.europa.eu/resource/cellar/fce65c21-8bfb-42dc-a462-d452b8c25575.0018.03/DOC_1#src.E0009)) JO L 274 de 25.9.1986, p. 1. Regulamento com a redacção que lhe foi dada pelo Regulamento (CE) n.º 3259/94 (JO L 339 de 29.12.1994, p. 11).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/d69323a0-5d8e-41c3-b453-3c4c9225bbfa.0018.03/DOC_1#src.E0010)) JO L 203 de 4.8.2005, p. 3.
+> ([^10^](http://publications.europa.eu/resource/cellar/fce65c21-8bfb-42dc-a462-d452b8c25575.0018.03/DOC_1#src.E0010)) JO L 203 de 4.8.2005, p. 3.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/d69323a0-5d8e-41c3-b453-3c4c9225bbfa.0018.03/DOC_1#src.E0011)) JO L 223 de 15.8.2006, p. 1.
+> ([^11^](http://publications.europa.eu/resource/cellar/fce65c21-8bfb-42dc-a462-d452b8c25575.0018.03/DOC_1#src.E0011)) JO L 223 de 15.8.2006, p. 1.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/d69323a0-5d8e-41c3-b453-3c4c9225bbfa.0018.03/DOC_1#src.E0012)) JO L 175 de 3.7.1997, p. 27. Decisão com a redacção que lhe foi dada pela Decisão 2002/70/CE (JO L 31 de 1.2.2002, p. 77).
+> ([^12^](http://publications.europa.eu/resource/cellar/fce65c21-8bfb-42dc-a462-d452b8c25575.0018.03/DOC_1#src.E0012)) JO L 175 de 3.7.1997, p. 27. Decisão com a redacção que lhe foi dada pela Decisão 2002/70/CE (JO L 31 de 1.2.2002, p. 77).
 
-> ([^13^](http://publications.europa.eu/resource/cellar/d69323a0-5d8e-41c3-b453-3c4c9225bbfa.0018.03/DOC_1#src.E0013)) JO L 337 de 30.12.1999, p. 10. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 179/2002 (JO L 31 de 1.2.2002, p. 25).
+> ([^13^](http://publications.europa.eu/resource/cellar/fce65c21-8bfb-42dc-a462-d452b8c25575.0018.03/DOC_1#src.E0013)) JO L 337 de 30.12.1999, p. 10. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 179/2002 (JO L 31 de 1.2.2002, p. 25).
 
-> ([^14^](http://publications.europa.eu/resource/cellar/d69323a0-5d8e-41c3-b453-3c4c9225bbfa.0018.03/DOC_1#src.E0014)) JO L 55 de 24.2.2001, p. 3.
+> ([^14^](http://publications.europa.eu/resource/cellar/fce65c21-8bfb-42dc-a462-d452b8c25575.0018.03/DOC_1#src.E0014)) JO L 55 de 24.2.2001, p. 3.
+
+> ([^15^](http://publications.europa.eu/resource/cellar/fce65c21-8bfb-42dc-a462-d452b8c25575.0018.03/DOC_1#src.E0018)) O regime acima referido é aplicável a partir da plena execução da decisão arbitral decorrente da Convenção de Arbitragem entre o Governo da República da Eslovénia e o Governo da República da Croácia, assinada em Estocolmo a 4 de Novembro de 2009.
+
+> ([^16^](http://publications.europa.eu/resource/cellar/fce65c21-8bfb-42dc-a462-d452b8c25575.0018.03/DOC_1#src.E0019)) O regime acima referido é aplicável a partir da plena execução da decisão arbitral decorrente da Convenção de Arbitragem entre o Governo da República da Eslovénia e o Governo da República da Croácia, assinada em Estocolmo a 4 de Novembro de 2009.
