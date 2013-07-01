@@ -19,3 +19,5 @@ Capítulo 3. Regras em matéria de amostragem e preparação de amostras para an
 3.1. Regras gerais em matéria de amostragem e preparação de amostras para análise
 
 3.2. Amostragem para análise bacteriológica em matadouros e em estabelecimentos de produção de carne picada e de preparados de carne
+
+3.3. Regras de amostragem para rebentos
