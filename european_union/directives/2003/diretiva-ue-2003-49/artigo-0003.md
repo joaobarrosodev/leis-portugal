@@ -22,6 +22,8 @@ iii) que esteja sujeita a um dos impostos a seguir enumerados, sem beneficiar de
 
 — impôt sur les sociétés na França,
 
+— porez na dobit na Croácia,
+
 — corporation tax na Irlanda,
 
 — imposta sul reddito delle persone giuridiche na Itália,

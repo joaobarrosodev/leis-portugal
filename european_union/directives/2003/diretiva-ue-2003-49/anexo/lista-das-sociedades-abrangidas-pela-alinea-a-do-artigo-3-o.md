@@ -52,6 +52,8 @@ w) As sociedades de direito polaco conhecidas por: «spółka akcyjna», «spó�
 
 x) As sociedades de direito esloveno conhecidas por: «delniška družba», «komanditna delniška družba», «komanditna družba», «družba z omejeno odgovornostjo», «družba z neomejeno odgovornostjo»;
 
-y) As sociedades de direito eslovaco conhecidas por: «akciová spoločnos», «spoločnosť s ručením obmedzeným», «komanditná spoločnos», «verejná obchodná spoločnos», «družstvo».
+y) As sociedades de direito eslovaco conhecidas por: «akciová spoločnos», «spoločnosť s ručením obmedzeným», «komanditná spoločnos», «verejná obchodná spoločnos», «družstvo»;
+
+z) Sociedades de direito croata conhecidas por «dioničko društvo», «društvo s ograničenom odgovornošću», bem como outras sociedades de direito croata sujeitas ao imposto sobre lucros na Croácia.
 
 ---
