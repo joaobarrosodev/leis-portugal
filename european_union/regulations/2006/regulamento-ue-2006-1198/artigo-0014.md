@@ -4,7 +4,7 @@ A Comissão efectua uma repartição indicativa anual por Estado-Membro das dota
 
 a) Importância do sector das pescas no Estado-Membro em questão;
 
-b) Dimensão do ajustamento necessário do esforço de pesca; e
+b) Dimensão do ajustamento necessário do esforço de pesca;
 
 c) Nível de emprego no sector das pescas;
 

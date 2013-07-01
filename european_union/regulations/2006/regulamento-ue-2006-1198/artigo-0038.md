@@ -4,9 +4,9 @@
 
 2. Estas medidas devem dizer respeito:
 
-a) À construção ou instalação de dispositivos fixos ou móveis destinados a proteger e desenvolver a fauna e a flora aquáticas; ou
+a) À construção ou instalação de dispositivos fixos ou móveis destinados a proteger e desenvolver a fauna e a flora aquáticas;
 
-b) À recuperação de águas interiores, incluindo zonas de reprodução e rotas de migração das espécies migradoras; ou
+b) À recuperação de águas interiores, incluindo zonas de reprodução e rotas de migração das espécies migradoras;
 
 c) À protecção e melhoria do ambiente no âmbito da rede Natura 2000, quando as zonas desta disserem directamente respeito a actividades de pesca, com exclusão das despesas de funcionamento.
 

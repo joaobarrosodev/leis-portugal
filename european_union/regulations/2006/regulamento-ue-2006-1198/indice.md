@@ -280,6 +280,8 @@
 
 [Artigo 77.º — Regras para o cálculo dos pagamentos do saldo](artigo-0077.md)
 
+[Artigo 77.º-A — Limite da contribuição da União sob a forma de pagamentos intermédios e de pagamentos do saldo](artigo-0077-a.md)
+
 [Artigo 78.º — Declaração de despesas](artigo-0078.md)
 
 [Artigo 79.º — Acumulação de pré-financiamento e de pagamentos intermédios](artigo-0079.md)
@@ -386,64 +388,74 @@
 
 [Artigo 106.º — Entrada em vigor](artigo-0106.md)
 
+[ANEXO I](anexo-i/anexo.md)
+
+## ANEXO II
+
+[Intensidade da ajuda](anexo-ii/intensidade-da-ajuda.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/3aa4fce8-0547-47d0-add3-4ee7b1e60608.0017.03/DOC_1#ntc1-L_2006223PT.01000101-E0001) Parecer emitido em 6 de Julho de 2005 (ainda não publicado no Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/aca3f354-335e-4991-a94b-fd902632d49c.0018.03/DOC_1#src.E0001)) Parecer emitido em 6 de Julho de 2005 (ainda não publicado no Jornal Oficial).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/3aa4fce8-0547-47d0-add3-4ee7b1e60608.0017.03/DOC_1#ntc2-L_2006223PT.01000101-E0002) [JO C 267 de 27.10.2005, p. 50](http://publications.europa.eu/resource/oj/JOC_2005_267_R_TOC). Parecer emitido na sequência de consulta não obrigatória.
+> ([^2^](http://publications.europa.eu/resource/cellar/aca3f354-335e-4991-a94b-fd902632d49c.0018.03/DOC_1#src.E0002)) JO C 267 de 27.10.2005, p. 50. Parecer emitido na sequência de consulta não obrigatória.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/3aa4fce8-0547-47d0-add3-4ee7b1e60608.0017.03/DOC_1#ntc3-L_2006223PT.01000101-E0003) [JO C 164 de 5.7.2005, p. 31](http://publications.europa.eu/resource/oj/JOC_2005_164_R_TOC). Parecer emitido na sequência de consulta não obrigatória.
+> ([^3^](http://publications.europa.eu/resource/cellar/aca3f354-335e-4991-a94b-fd902632d49c.0018.03/DOC_1#src.E0003)) JO C 164 de 5.7.2005, p. 31. Parecer emitido na sequência de consulta não obrigatória.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/3aa4fce8-0547-47d0-add3-4ee7b1e60608.0017.03/DOC_1#ntc4-L_2006223PT.01000101-E0004) [JO L 358 de 31.12.2002, p. 59](http://publications.europa.eu/resource/oj/JOL_2002_358_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/aca3f354-335e-4991-a94b-fd902632d49c.0018.03/DOC_1#src.E0004)) JO L 358 de 31.12.2002, p. 59.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/3aa4fce8-0547-47d0-add3-4ee7b1e60608.0017.03/DOC_1#ntc5-L_2006223PT.01000101-E0005) [JO L 184 de 17.7.1999, p. 23](http://publications.europa.eu/resource/oj/JOL_1999_184_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/aca3f354-335e-4991-a94b-fd902632d49c.0018.03/DOC_1#src.E0005)) JO L 184 de 17.7.1999, p. 23.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/3aa4fce8-0547-47d0-add3-4ee7b1e60608.0017.03/DOC_1#ntc6-L_2006223PT.01000101-E0006) [JO L 124 de 20.5.2003, p. 36](http://publications.europa.eu/resource/oj/JOL_2003_124_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/aca3f354-335e-4991-a94b-fd902632d49c.0018.03/DOC_1#src.E0006)) JO L 124 de 20.5.2003, p. 36.
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/3aa4fce8-0547-47d0-add3-4ee7b1e60608.0017.03/DOC_1#ntc7-L_2006223PT.01000101-E0007) [JO L 134 de 30.4.2004, p. 114](http://publications.europa.eu/resource/oj/JOL_2004_134_R_TOC).
+> ([^7^](http://publications.europa.eu/resource/cellar/aca3f354-335e-4991-a94b-fd902632d49c.0018.03/DOC_1#src.E0007)) JO L 134 de 30.4.2004, p. 114.
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/3aa4fce8-0547-47d0-add3-4ee7b1e60608.0017.03/DOC_1#ntc8-L_2006223PT.01000101-E0008) [JO L 210 de 31.7.2006, p. 25](http://publications.europa.eu/resource/oj/JOL_2006_210_R_TOC).
+> ([^8^](http://publications.europa.eu/resource/cellar/aca3f354-335e-4991-a94b-fd902632d49c.0018.03/DOC_1#src.E0008)) JO L 210 de 31.7.2006, p. 25.
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/3aa4fce8-0547-47d0-add3-4ee7b1e60608.0017.03/DOC_1#ntc9-L_2006223PT.01000101-E0009) Regulamento (CE) n.º 1290/2005 do Conselho, de 21 de Junho de 2005, relativo ao financiamento da política agrícola comum ([JO L 209 de 11.8.2005, p. 1](http://publications.europa.eu/resource/oj/JOL_2005_209_R_TOC)).
+> ([^9^](http://publications.europa.eu/resource/cellar/aca3f354-335e-4991-a94b-fd902632d49c.0018.03/DOC_1#src.E0009)) Regulamento (CE) n.º 1290/2005 do Conselho, de 21 de Junho de 2005, relativo ao financiamento da política agrícola comum (JO L 209 de 11.8.2005, p. 1).
 
-> [(^10^)](http://publications.europa.eu/resource/cellar/3aa4fce8-0547-47d0-add3-4ee7b1e60608.0017.03/DOC_1#ntc10-L_2006223PT.01000101-E0010) [JO L 248 de 16.9.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_248_R_TOC).
+> ([^10^](http://publications.europa.eu/resource/cellar/aca3f354-335e-4991-a94b-fd902632d49c.0018.03/DOC_1#src.E0010)) JO L 248 de 16.9.2002, p. 1.
 
-> [(^11^)](http://publications.europa.eu/resource/cellar/3aa4fce8-0547-47d0-add3-4ee7b1e60608.0017.03/DOC_1#ntc11-L_2006223PT.01000101-E0011) [JO C 244 de 1.10.2004, p. 2](http://publications.europa.eu/resource/oj/JOC_2004_244_R_TOC).
+> ([^11^](http://publications.europa.eu/resource/cellar/aca3f354-335e-4991-a94b-fd902632d49c.0018.03/DOC_1#src.E0011)) JO C 244 de 1.10.2004, p. 2.
 
-> [(^12^)](http://publications.europa.eu/resource/cellar/3aa4fce8-0547-47d0-add3-4ee7b1e60608.0017.03/DOC_1#ntc12-L_2006223PT.01000101-E0012) [JO L 5 de 9.1.2004, p. 25](http://publications.europa.eu/resource/oj/JOL_2004_005_R_TOC).
+> ([^12^](http://publications.europa.eu/resource/cellar/aca3f354-335e-4991-a94b-fd902632d49c.0018.03/DOC_1#src.E0012)) JO L 5 de 9.1.2004, p. 25.
 
-> [(^13^)](http://publications.europa.eu/resource/cellar/3aa4fce8-0547-47d0-add3-4ee7b1e60608.0017.03/DOC_1#ntc13-L_2006223PT.01000101-E0013) [JO L 175 de 5.7.1985, p. 40](http://publications.europa.eu/resource/oj/JOL_1985_175_R_TOC). Directiva com a última redacção que lhe foi dada pela Directiva 2003/35/CE do Parlamento Europeu e do Conselho ([JO L 156 de 25.6.2003, p. 17](http://publications.europa.eu/resource/oj/JOL_2003_156_R_TOC)).
+> ([^13^](http://publications.europa.eu/resource/cellar/aca3f354-335e-4991-a94b-fd902632d49c.0018.03/DOC_1#src.E0013)) JO L 175 de 5.7.1985, p. 40. Directiva com a última redacção que lhe foi dada pela Directiva 2003/35/CE do Parlamento Europeu e do Conselho (JO L 156 de 25.6.2003, p. 17).
 
-> [(^14^)](http://publications.europa.eu/resource/cellar/3aa4fce8-0547-47d0-add3-4ee7b1e60608.0017.03/DOC_1#ntc14-L_2006223PT.01000101-E0014) [JO L 114 de 24.4.2001, p. 1](http://publications.europa.eu/resource/oj/JOL_2001_114_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 196/2006 da Comissão ([JO L 32 de 4.2.2006, p. 4](http://publications.europa.eu/resource/oj/JOL_2006_032_R_TOC)).
+> ([^14^](http://publications.europa.eu/resource/cellar/aca3f354-335e-4991-a94b-fd902632d49c.0018.03/DOC_1#src.E0014)) JO L 114 de 24.4.2001, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 196/2006 da Comissão (JO L 32 de 4.2.2006, p. 4).
 
-> [(^15^)](http://publications.europa.eu/resource/cellar/3aa4fce8-0547-47d0-add3-4ee7b1e60608.0017.03/DOC_1#ntc15-L_2006223PT.01000101-E0015) [JO L 198 de 22.7.1991, p. 1](http://publications.europa.eu/resource/oj/JOL_1991_198_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 780/2006 da Comissão ([JO L 137 de 25.5.2006, p. 9](http://publications.europa.eu/resource/oj/JOL_2006_137_R_TOC)).
+> ([^15^](http://publications.europa.eu/resource/cellar/aca3f354-335e-4991-a94b-fd902632d49c.0018.03/DOC_1#src.E0015)) JO L 198 de 22.7.1991, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 780/2006 da Comissão (JO L 137 de 25.5.2006, p. 9).
 
-> [(^16^)](http://publications.europa.eu/resource/cellar/3aa4fce8-0547-47d0-add3-4ee7b1e60608.0017.03/DOC_1#ntc16-L_2006223PT.01000101-E0016) [JO L 206 de 22.7.1992, p. 7](http://publications.europa.eu/resource/oj/JOL_1992_206_R_TOC). Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003 do Parlamento Europeu e do Conselho ([JO L 284 de 31.10.2003, p. 1](http://publications.europa.eu/resource/oj/JOL_2003_284_R_TOC)).
+> ([^16^](http://publications.europa.eu/resource/cellar/aca3f354-335e-4991-a94b-fd902632d49c.0018.03/DOC_1#src.E0016)) JO L 206 de 22.7.1992, p. 7. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003 do Parlamento Europeu e do Conselho (JO L 284 de 31.10.2003, p. 1).
 
-> [(^17^)](http://publications.europa.eu/resource/cellar/3aa4fce8-0547-47d0-add3-4ee7b1e60608.0017.03/DOC_1#ntc17-L_2006223PT.01000101-E0017) [JO L 224 de 18.8.1990, p. 19](http://publications.europa.eu/resource/oj/JOL_1990_224_R_TOC). Decisão com a última redacção que lhe foi dada pela Decisão 2006/53/CE ([JO L 29 de 2.2.2006, p. 37](http://publications.europa.eu/resource/oj/JOL_2006_029_R_TOC)).
+> ([^17^](http://publications.europa.eu/resource/cellar/aca3f354-335e-4991-a94b-fd902632d49c.0018.03/DOC_1#src.E0017)) JO L 224 de 18.8.1990, p. 19. Decisão com a última redacção que lhe foi dada pela Decisão 2006/53/CE (JO L 29 de 2.2.2006, p. 37).
 
-> [(^18^)](http://publications.europa.eu/resource/cellar/3aa4fce8-0547-47d0-add3-4ee7b1e60608.0017.03/DOC_1#ntc18-L_2006223PT.01000101-E0018) [JO L 17 de 21.1.2000, p. 22](http://publications.europa.eu/resource/oj/JOL_2000_017_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
+> ([^18^](http://publications.europa.eu/resource/cellar/aca3f354-335e-4991-a94b-fd902632d49c.0018.03/DOC_1#src.E0018)) JO L 17 de 21.1.2000, p. 22. Regulamento com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
 
-> [(^19^)](http://publications.europa.eu/resource/cellar/3aa4fce8-0547-47d0-add3-4ee7b1e60608.0017.03/DOC_1#ntc19-L_2006223PT.01000101-E0019) [JO L 93 de 31.3.2006, p. 12](http://publications.europa.eu/resource/oj/JOL_2006_093_R_TOC).
+> ([^19^](http://publications.europa.eu/resource/cellar/aca3f354-335e-4991-a94b-fd902632d49c.0018.03/DOC_1#src.E0019)) JO L 93 de 31.3.2006, p. 12.
 
-> [(^20^)](http://publications.europa.eu/resource/cellar/3aa4fce8-0547-47d0-add3-4ee7b1e60608.0017.03/DOC_1#ntc20-L_2006223PT.01000101-E0020) [JO L 154 de 21.6.2003, p. 1](http://publications.europa.eu/resource/oj/JOL_2003_154_R_TOC). Regulamento alterado pelo Regulamento (CE) n.º 1888/2005 ([JO L 309 de 25.11.2005, p. 1](http://publications.europa.eu/resource/oj/JOL_2005_309_R_TOC)).
+> ([^20^](http://publications.europa.eu/resource/cellar/aca3f354-335e-4991-a94b-fd902632d49c.0018.03/DOC_1#src.E0020)) JO L 154 de 21.6.2003, p. 1. Regulamento alterado pelo Regulamento (CE) n.º 1888/2005 (JO L 309 de 25.11.2005, p. 1).
 
-> [(^21^)](http://publications.europa.eu/resource/cellar/3aa4fce8-0547-47d0-add3-4ee7b1e60608.0017.03/DOC_1#ntc21-L_2006223PT.01000101-E0021) [JO L 145 de 31.5.2001, p. 43](http://publications.europa.eu/resource/oj/JOL_2001_145_R_TOC).
+> ([^21^](http://publications.europa.eu/resource/cellar/aca3f354-335e-4991-a94b-fd902632d49c.0018.03/DOC_1#src.E0021)) JO L 145 de 31.5.2001, p. 43.
 
-> [(^22^)](http://publications.europa.eu/resource/cellar/3aa4fce8-0547-47d0-add3-4ee7b1e60608.0017.03/DOC_1#ntc22-L_2006223PT.01000101-E0022) [JO L 145 de 13.6.1977, p. 1](http://publications.europa.eu/resource/oj/JOL_1977_145_R_TOC). Directiva com a última redacção que lhe foi dada pela Directiva 2006/18/CE ([JO L 51 de 22.2.2006, p. 12](http://publications.europa.eu/resource/oj/JOL_2006_051_R_TOC)).
+> ([^22^](http://publications.europa.eu/resource/cellar/aca3f354-335e-4991-a94b-fd902632d49c.0018.03/DOC_1#src.E0022)) JO L 145 de 13.6.1977, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2006/18/CE (JO L 51 de 22.2.2006, p. 12).
 
-> [(^23^)](http://publications.europa.eu/resource/cellar/3aa4fce8-0547-47d0-add3-4ee7b1e60608.0017.03/DOC_1#ntc23-L_2006223PT.01000101-E0023) [JO L 83 de 27.3.1999, p. 1](http://publications.europa.eu/resource/oj/JOL_1999_083_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Acto de Adesão de 2003. O título do Regulamento (CE) n.º 659/1999 foi adaptado para tomar em conta a renumeração dos artigos do Tratado que institui a Comunidade Europeia, nos termos do artigo 12.º do Tratado de Amesterdão; originalmente, o título referia o artigo 93.º do Tratado.
+> ([^23^](http://publications.europa.eu/resource/cellar/aca3f354-335e-4991-a94b-fd902632d49c.0018.03/DOC_1#src.E0023)) JO L 118 de 12.5.2010, p. 1.
 
-> [(^24^)](http://publications.europa.eu/resource/cellar/3aa4fce8-0547-47d0-add3-4ee7b1e60608.0017.03/DOC_1#ntc24-L_2006223PT.01000101-E0024) Regulamento (CEE) n.º 4028/86 do Conselho, de 18 de Dezembro de 1986, relativo a acções comunitárias para o melhoramento e a adaptação das estruturas do sector da pesca e da aquicultura ([JO L 376 de 31.12.1986, p. 7](http://publications.europa.eu/resource/oj/JOL_1986_376_R_TOC)). Regulamento revogado pelo Regulamento (CEE) n.º 2080/93 ([JO L 193 de 31.7.1993, p. 1](http://publications.europa.eu/resource/oj/JOL_1993_193_R_TOC)).
+> ([^24^](http://publications.europa.eu/resource/cellar/aca3f354-335e-4991-a94b-fd902632d49c.0018.03/DOC_1#src.E0024)) JO L 53 de 23.2.2002, p. 1.
 
-> [(^25^)](http://publications.europa.eu/resource/cellar/3aa4fce8-0547-47d0-add3-4ee7b1e60608.0017.03/DOC_1#ntc25-L_2006223PT.01000101-E0025) Regulamento (CE) n.º 3699/93 do Conselho, de 21 de Dezembro de 1993, que define os critérios e condições das intervenções comunitárias com finalidade estrutural no sector das pescas, da aquicultura e da transformação e comercialização dos seus produtos ([JO L 346 de 31.12.1993, p. 1](http://publications.europa.eu/resource/oj/JOL_1993_346_R_TOC)). Regulamento revogado pelo Regulamento (CE) n.º 2468/98 ([JO L 312 de 20.11.1998, p. 19](http://publications.europa.eu/resource/oj/JOL_1998_312_R_TOC)).
+> ([^25^](http://publications.europa.eu/resource/cellar/aca3f354-335e-4991-a94b-fd902632d49c.0018.03/DOC_1#src.E0025)) JO L 83 de 27.3.1999, p. 1. Regulamento com a última redacção que lhe foi dada pelo Acto de Adesão de 2003. O título do Regulamento (CE) n.º 659/1999 foi adaptado para tomar em conta a renumeração dos artigos do Tratado que institui a Comunidade Europeia, nos termos do artigo 12.º do Tratado de Amesterdão; originalmente, o título referia o artigo 93.º do Tratado.
 
-> [(^26^)](http://publications.europa.eu/resource/cellar/3aa4fce8-0547-47d0-add3-4ee7b1e60608.0017.03/DOC_1#ntc26-L_2006223PT.01000101-E0026) Regulamento (CE) n.º 2468/98 do Conselho, de 3 de Novembro de 1998, que define os critérios e as condições das intervenções comunitárias com finalidade estrutural no sector das pescas, da aquicultura e da transformação e comercialização dos seus produtos. Regulamento revogado pelo Regulamento (CE) n.º 2792/1999 ([JO L 337 de 30.12.1999, p. 10](http://publications.europa.eu/resource/oj/JOL_1999_337_R_TOC)).
+> ([^26^](http://publications.europa.eu/resource/cellar/aca3f354-335e-4991-a94b-fd902632d49c.0018.03/DOC_1#src.E0026)) Regulamento (CEE) n.º 4028/86 do Conselho, de 18 de Dezembro de 1986, relativo a acções comunitárias para o melhoramento e a adaptação das estruturas do sector da pesca e da aquicultura (JO L 376 de 31.12.1986, p. 7). Regulamento revogado pelo Regulamento (CEE) n.º 2080/93 (JO L 193 de 31.7.1993, p. 1).
 
-> [(^27^)](http://publications.europa.eu/resource/cellar/3aa4fce8-0547-47d0-add3-4ee7b1e60608.0017.03/DOC_1#ntc27-L_2006223PT.01000101-E0027) Regulamento (CE) n.º 2792/1999 do Conselho, de 17 de Dezembro de 1999, que define os critérios e condições das acções estruturais no sector das pescas ([JO L 81 de 30.3.2005, p. 1](http://publications.europa.eu/resource/oj/JOL_2005_081_R_TOC)).
+> ([^27^](http://publications.europa.eu/resource/cellar/aca3f354-335e-4991-a94b-fd902632d49c.0018.03/DOC_1#src.E0027)) Regulamento (CE) n.º 3699/93 do Conselho, de 21 de Dezembro de 1993, que define os critérios e condições das intervenções comunitárias com finalidade estrutural no sector das pescas, da aquicultura e da transformação e comercialização dos seus produtos (JO L 346 de 31.12.1993, p. 1). Regulamento revogado pelo Regulamento (CE) n.º 2468/98 (JO L 312 de 20.11.1998, p. 19).
 
-> [(^28^)](http://publications.europa.eu/resource/cellar/3aa4fce8-0547-47d0-add3-4ee7b1e60608.0017.03/DOC_1#ntc28-L_2006223PT.01000101-E0028) [JO L 161 de 26.6.1999, p. 1](http://publications.europa.eu/resource/oj/JOL_1999_161_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 173/2005 ([JO L 29 de 2.2.2005, p. 3](http://publications.europa.eu/resource/oj/JOL_2005_029_R_TOC)).
+> ([^28^](http://publications.europa.eu/resource/cellar/aca3f354-335e-4991-a94b-fd902632d49c.0018.03/DOC_1#src.E0028)) Regulamento (CE) n.º 2468/98 do Conselho, de 3 de Novembro de 1998, que define os critérios e as condições das intervenções comunitárias com finalidade estrutural no sector das pescas, da aquicultura e da transformação e comercialização dos seus produtos. Regulamento revogado pelo Regulamento (CE) n.º 2792/1999 (JO L 337 de 30.12.1999, p. 10).
 
-> [(^29^)](http://publications.europa.eu/resource/cellar/3aa4fce8-0547-47d0-add3-4ee7b1e60608.0017.03/DOC_1#ntc29-L_2006223PT.01000101-E0029) [JO L 161 de 26.6.1999, p. 54](http://publications.europa.eu/resource/oj/JOL_1999_161_R_TOC).
+> ([^29^](http://publications.europa.eu/resource/cellar/aca3f354-335e-4991-a94b-fd902632d49c.0018.03/DOC_1#src.E0029)) Regulamento (CE) n.º 2792/1999 do Conselho, de 17 de Dezembro de 1999, que define os critérios e condições das acções estruturais no sector das pescas (JO L 81 de 30.3.2005, p. 1).
 
-> [(^30^)](http://publications.europa.eu/resource/cellar/3aa4fce8-0547-47d0-add3-4ee7b1e60608.0017.03/DOC_1#ntc30-L_2006223PT.01000101-E0030) Regulamento (CE) n.º 366/2001 da Comissão, de 22 de Fevereiro de 2001, relativo às regras de execução das acções definidas pelo Regulamento (CE) n.º 2792/1999 do Conselho ([JO L 55 de 24.2.2001, p. 3](http://publications.europa.eu/resource/oj/JOL_2001_055_R_TOC)).
+> ([^30^](http://publications.europa.eu/resource/cellar/aca3f354-335e-4991-a94b-fd902632d49c.0018.03/DOC_1#src.E0030)) JO L 161 de 26.6.1999, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 173/2005 (JO L 29 de 2.2.2005, p. 3).
+
+> ([^31^](http://publications.europa.eu/resource/cellar/aca3f354-335e-4991-a94b-fd902632d49c.0018.03/DOC_1#src.E0031)) JO L 161 de 26.6.1999, p. 54.
+
+> ([^32^](http://publications.europa.eu/resource/cellar/aca3f354-335e-4991-a94b-fd902632d49c.0018.03/DOC_1#src.E0032)) Regulamento (CE) n.º 366/2001 da Comissão, de 22 de Fevereiro de 2001, relativo às regras de execução das acções definidas pelo Regulamento (CE) n.º 2792/1999 do Conselho (JO L 55 de 24.2.2001, p. 3).

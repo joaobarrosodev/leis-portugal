@@ -8,15 +8,15 @@ a) Progressos realizados na execução do programa operacional e seus eixos prio
 
 b) Qualquer alteração das condições gerais que tenha um impacto directo na execução da intervenção, nomeadamente as evoluções socioeconómicas significativas, as alterações às políticas nacionais, regionais ou sectoriais, e, se for caso disso, as suas repercussões na coerência entre a intervenção do FEP e a dos outros instrumentos financeiros;
 
-c) Dados relativos à execução financeira do programa operacional, indicando, separadamente para o Objectivo da Convergência e o Objectivo não ligado à Convergência, para cada um dos eixos prioritários: i) as despesas pagas pelos beneficiários incluídas nos pedidos de pagamento transmitidos à autoridade de gestão e a participação pública correspondente, ii) os pagamentos totais recebidos da Comissão, bem como uma quantificação dos indicadores financeiros a que se refere o n.º 2 do artigo 66.º, e iii) as despesas pagas pelo organismo responsável pelos pagamentos aos beneficiários;
+c) Dados relativos à execução financeira do programa operacional, indicando, separadamente para o Objectivo da Convergência e o Objectivo não ligado à Convergência, para cada um dos eixos prioritários:
 
 i) as despesas pagas pelos beneficiários incluídas nos pedidos de pagamento transmitidos à autoridade de gestão e a participação pública correspondente,
 
-ii) os pagamentos totais recebidos da Comissão, bem como uma quantificação dos indicadores financeiros a que se refere o n.º 2 do artigo 66.º, e
+ii) os pagamentos totais recebidos da Comissão, bem como uma quantificação dos indicadores financeiros a que se refere o n.º 2 do artigo 66.º,
 
 iii) as despesas pagas pelo organismo responsável pelos pagamentos aos beneficiários;
 
-d) Medidas adoptadas pela autoridade de gestão ou pelo comité de acompanhamento para assegurar a qualidade e a eficácia da execução, em especial: i) as medidas de acompanhamento e de avaliação, incluindo disposições em matéria de recolha de dados, ii) uma síntese dos problemas mais importantes encontrados durante a execução do programa operacional e das eventuais medidas adoptadas, incluindo as respostas às observações formuladas nos termos do n.º 2 do artigo 69.º, iii) a utilização da assistência técnica;
+d) Medidas adoptadas pela autoridade de gestão ou pelo comité de acompanhamento para assegurar a qualidade e a eficácia da execução, em especial:
 
 i) as medidas de acompanhamento e de avaliação, incluindo disposições em matéria de recolha de dados,
 

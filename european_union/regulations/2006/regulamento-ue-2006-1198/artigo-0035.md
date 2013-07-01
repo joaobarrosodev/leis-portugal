@@ -20,11 +20,11 @@ g) Comercialização de produtos provenientes essencialmente dos desembarques e 
 
 3. As ajudas aos investimentos ficam limitadas:
 
-a) Às micro, pequenas e médias empresas; e
+a) Às micro, pequenas e médias empresas;
 
 b) Às empresas não abrangidas pela definição da alínea f) do artigo 3.º com menos de 750 trabalhadores ou com um volume de negócios inferior a 200 milhões de euros.
 
-4. Em derrogação do n.º 3, nas regiões ultraperiféricas e nas ilhas gregas periféricas pode ser concedida ajuda a todas as empresas.
+4. Em derrogação do n.º 3, nas regiões ultraperiféricas e nas ilhas gregas periféricas, bem como nas ilhas croatas de Dugi otok, Vis, Mljet e Lastovo, pode ser concedida ajuda a todas as empresas.
 
 5. Os Estados-Membros asseguram que seja dada prioridade às micro e às pequenas empresas.
 

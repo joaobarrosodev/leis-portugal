@@ -2,9 +2,9 @@
 
 1. A Comissão pode suspender a totalidade ou parte dos pagamentos intermédios a nível dos eixos prioritários ou do programa operacional quando:
 
-a) O sistema de gestão e controlo do programa operacional apresentar uma deficiência grave que afecte a fiabilidade do processo de certificação dos pagamentos relativamente à qual não tenha sido tomada nenhuma medida correctiva; ou
+a) O sistema de gestão e controlo do programa operacional apresentar uma deficiência grave que afecte a fiabilidade do processo de certificação dos pagamentos relativamente à qual não tenha sido tomada nenhuma medida correctiva;
 
-b) As despesas constantes de uma declaração de despesas certificada estiverem relacionadas com uma irregularidade grave que não foi corrigida; ou
+b) As despesas constantes de uma declaração de despesas certificada estiverem relacionadas com uma irregularidade grave que não foi corrigida;
 
 c) Tiver havido uma grave violação por um Estado-Membro das obrigações que lhe incumbem por força dos n.^os^ 1 e 2 do artigo 70.º
 

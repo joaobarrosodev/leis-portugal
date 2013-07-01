@@ -12,13 +12,13 @@ c) Promover a qualidade do ambiente costeiro;
 
 d) Promover a cooperação nacional e transnacional entre zonas de pesca.
 
-3. Uma zona de pesca seleccionada para efeitos de intervenção é limitada nas suas dimensões e, regra geral, é mais pequena do que uma unidade territorial do nível NUTS 3 da Nomenclatura Comum das Unidades Territoriais Estatísticas na acepção do Regulamento (CE) n.º 1059/2003 do Parlamento Europeu e do Conselho, de 26 de Maio de 2003, relativo à instituição de uma Nomenclatura Comum das Unidades Territoriais Estatísticas (NUTS) [([^20])](http://publications.europa.eu/resource/cellar/3aa4fce8-0547-47d0-add3-4ee7b1e60608.0017.03/DOC_1#ntr20-L_2006223PT.01000101-E0020). A zona deveria ser suficientemente coerente do ponto de vista geográfico, económico e social.
+3. Uma zona de pesca seleccionada para efeitos de intervenção é limitada nas suas dimensões e, regra geral, é mais pequena do que uma unidade territorial do nível NUTS 3 da Nomenclatura Comum das Unidades Territoriais Estatísticas na acepção do Regulamento (CE) n.º 1059/2003 do Parlamento Europeu e do Conselho, de 26 de Maio de 2003, relativo à instituição de uma Nomenclatura Comum das Unidades Territoriais Estatísticas (NUTS) ([^20^](http://publications.europa.eu/resource/cellar/aca3f354-335e-4991-a94b-fd902632d49c.0018.03/DOC_1#E0020)). A zona deveria ser suficientemente coerente do ponto de vista geográfico, económico e social.
 
 4. A intervenção deveria incidir prioritariamente nas zonas caracterizadas por:
 
-a) Baixa densidade populacional; ou
+a) Baixa densidade populacional;
 
-b) Actividades de pesca em declínio; ou
+b) Actividades de pesca em declínio;
 
 c) Pequenas comunidades de pescadores.
 

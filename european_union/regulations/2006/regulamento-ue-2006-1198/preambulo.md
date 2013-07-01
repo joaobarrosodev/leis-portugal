@@ -8,15 +8,13 @@ Tendo em conta o Tratado que institui a Comunidade Europeia, nomeadamente os art
 
 Tendo em conta a proposta da Comissão,
 
-Tendo em conta o parecer do Parlamento Europeu [([^1])](http://publications.europa.eu/resource/cellar/3aa4fce8-0547-47d0-add3-4ee7b1e60608.0017.03/DOC_1#ntr1-L_2006223PT.01000101-E0001),
+Tendo em conta o parecer do Parlamento Europeu ([^1^](http://publications.europa.eu/resource/cellar/aca3f354-335e-4991-a94b-fd902632d49c.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social Europeu [([^2])](http://publications.europa.eu/resource/cellar/3aa4fce8-0547-47d0-add3-4ee7b1e60608.0017.03/DOC_1#ntr2-L_2006223PT.01000101-E0002),
+Tendo em conta o parecer do Comité Económico e Social Europeu ([^2^](http://publications.europa.eu/resource/cellar/aca3f354-335e-4991-a94b-fd902632d49c.0018.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité das Regiões [([^3])](http://publications.europa.eu/resource/cellar/3aa4fce8-0547-47d0-add3-4ee7b1e60608.0017.03/DOC_1#ntr3-L_2006223PT.01000101-E0003),
+Tendo em conta o parecer do Comité das Regiões ([^3^](http://publications.europa.eu/resource/cellar/aca3f354-335e-4991-a94b-fd902632d49c.0018.03/DOC_1#E0003)),
 
-Considerando o seguinte:
-
-(1) O desenvolvimento da frota de pesca comunitária deve ser regulado em consonância, nomeadamente, com as decisões que o Conselho e a Comissão devem tomar por força do capítulo II do Regulamento (CE) n.º 2371/2002 do Conselho, de 20 de Dezembro de 2002, relativo à conservação e à exploração sustentável dos recursos haliêuticos no âmbito da política comum das pescas [([^4])](http://publications.europa.eu/resource/cellar/3aa4fce8-0547-47d0-add3-4ee7b1e60608.0017.03/DOC_1#ntr4-L_2006223PT.01000101-E0004).
+(1) O desenvolvimento da frota de pesca comunitária deve ser regulado em consonância, nomeadamente, com as decisões que o Conselho e a Comissão devem tomar por força do capítulo II do Regulamento (CE) n.º 2371/2002 do Conselho, de 20 de Dezembro de 2002, relativo à conservação e à exploração sustentável dos recursos haliêuticos no âmbito da política comum das pescas ([^4^](http://publications.europa.eu/resource/cellar/aca3f354-335e-4991-a94b-fd902632d49c.0018.03/DOC_1#E0004)).
 
 (2) A política comum das pescas deverá ter por objectivo permitir a exploração sustentável dos recursos aquáticos vivos e da aquicultura, no contexto de um desenvolvimento sustentável, atendendo, de uma forma equilibrada, aos aspectos de ordem ambiental, económica e social.
 
@@ -112,7 +110,7 @@ Considerando o seguinte:
 
 (48) Os procedimentos de encerramento deverão ser simplificados, oferecendo aos Estados-Membros que o desejem a possibilidade de, em conformidade com o calendário que escolherem, encerrar parcialmente um programa operacional relativamente às operações concluídas. Deverá ser fornecido o enquadramento adequado para o efeito.
 
-(49) As medidas necessárias à execução do presente regulamento serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão [([^5])](http://publications.europa.eu/resource/cellar/3aa4fce8-0547-47d0-add3-4ee7b1e60608.0017.03/DOC_1#ntr5-L_2006223PT.01000101-E0005), pelo procedimento de gestão estabelecido no artigo 4.º da referida decisão. Todavia, em determinados casos e por uma questão de eficácia, o procedimento consultivo estabelecido no artigo 3.º da decisão é o mais adequado.
+(49) As medidas necessárias à execução do presente regulamento serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^5^](http://publications.europa.eu/resource/cellar/aca3f354-335e-4991-a94b-fd902632d49c.0018.03/DOC_1#E0005)), pelo procedimento de gestão estabelecido no artigo 4.º da referida decisão. Todavia, em determinados casos e por uma questão de eficácia, o procedimento consultivo estabelecido no artigo 3.º da decisão é o mais adequado.
 
 (50) Há que estabelecer disposições transitórias pormenorizadas, que permitam preparar a nova programação logo a partir da data de entrada em vigor do presente regulamento e que assegurem que a ajuda aos Estados-Membros não seja interrompida enquanto se aguarda a adopção do programa operacional, de acordo com o presente regulamento,
 

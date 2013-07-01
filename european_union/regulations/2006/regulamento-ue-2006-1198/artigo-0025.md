@@ -32,7 +32,7 @@ e) Protejam as capturas e as artes de pesca de predadores selvagens, inclusive a
 
 7. O FEP pode contribuir para o financiamento de investimentos relativos à selectividade das artes de pesca, incluindo um máximo de duas substituições das artes de pesca durante a totalidade do período compreendido entre 2007 e 2013, desde que:
 
-a) O navio de pesca em causa seja afectado por um plano de ajustamento do esforço de pesca referido na subalínea i) da alínea a) do artigo 21.º, mude de método de pesca e troque a pescaria em causa por outra pescaria em que o estado dos recursos permita o exercício de actividades de pesca; ou que
+a) O navio de pesca em causa seja afectado por um plano de ajustamento do esforço de pesca referido na subalínea i) da alínea a) do artigo 21.º, mude de método de pesca e troque a pescaria em causa por outra pescaria em que o estado dos recursos permita o exercício de actividades de pesca;
 
 b) A nova arte seja mais selectiva e respeite critérios e práticas ambientais reconhecidos, mais estritos do que as obrigações regulamentares vigentes ao abrigo da legislação comunitária.
 

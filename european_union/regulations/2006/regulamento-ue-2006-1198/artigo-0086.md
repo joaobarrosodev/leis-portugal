@@ -2,7 +2,7 @@
 
 1. A Comissão efectua o pagamento do saldo desde que:
 
-a) O Estado-Membro tenha enviado um pedido de pagamento acompanhado dos seguintes documentos até 31 de Março de 2017: i) um pedido de pagamento do saldo e uma declaração de despesas, nos termos do artigo 78.º, ii) o relatório final de execução relativo ao programa operacional, de que devem constar as informações indicadas no artigo 67.º, iii) a declaração de encerramento nos termos da alínea f) do n.º 1 do artigo 61.º; e
+a) O Estado-Membro tenha enviado um pedido de pagamento acompanhado dos seguintes documentos até 31 de Março de 2017:
 
 i) um pedido de pagamento do saldo e uma declaração de despesas, nos termos do artigo 78.º,
 
@@ -18,7 +18,7 @@ b) Não haja qualquer parecer fundamentado da Comissão sobre eventuais infracç
 
 4. Sob reserva das disponibilidades orçamentais, a Comissão efectua o pagamento do saldo no prazo máximo de quarenta e cinco dias a contar da última das datas a seguir indicadas:
 
-a) Data em que aceita o relatório final nos termos do n.º 4 do artigo 67.º; ou
+a) Data em que aceita o relatório final nos termos do n.º 4 do artigo 67.º;
 
 b) Data em que aceita a declaração de encerramento referida na subalínea iii) da alínea a) do n.º 1.
 

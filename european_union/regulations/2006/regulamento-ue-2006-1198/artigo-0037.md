@@ -28,7 +28,7 @@ l) Contribuir para os objectivos definidos para a pequena pesca costeira no n.º
 
 m) Melhorar a gestão e o controlo das condições de acesso às zonas de pesca, em especial através da elaboração de planos de gestão locais aprovados pelas autoridades competentes nacionais;
 
-n) Criar organizações de produtores reconhecidas nos termos do Regulamento (CE) n.º 104/2000 do Conselho, de 17 de Dezembro de 1999, que estabelece a organização comum de mercado no sector dos produtos da pesca e da aquicultura [([^18])](http://publications.europa.eu/resource/cellar/3aa4fce8-0547-47d0-add3-4ee7b1e60608.0017.03/DOC_1#ntr18-L_2006223PT.01000101-E0018), apoiar a sua reestruturação e favorecer a implementação dos seus planos de melhoria da qualidade;
+n) Criar organizações de produtores reconhecidas nos termos do Regulamento (CE) n.º 104/2000 do Conselho, de 17 de Dezembro de 1999, que estabelece a organização comum de mercado no sector dos produtos da pesca e da aquicultura ([^18^](http://publications.europa.eu/resource/cellar/aca3f354-335e-4991-a94b-fd902632d49c.0018.03/DOC_1#E0018)), apoiar a sua reestruturação e favorecer a implementação dos seus planos de melhoria da qualidade;
 
 o) Realizar estudos de viabilidade relacionados com a promoção de parcerias com países terceiros no sector das pescas.
 

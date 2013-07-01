@@ -17,3 +17,5 @@ e) A uma compensação não renovável para os pescadores que trabalharam a bord
 3. O prémio não deve exceder 15 % do custo de aquisição da propriedade nem exceder o montante de 50 000 EUR.
 
 4. As condições previstas na alínea e) do n.º 1 e no n.º 2 podem ser alteradas nos termos do n.º 3 do artigo 101.º
+
+5. O FEP pode contribuir para o financiamento de um regime de prémios individuais aos pescadores que beneficiarão do regime de acesso estabelecido na Parte11 do Anexo I do Regulamento (CE) n.º2371/2002, alterado pelo Acto de Adesão da Croácia. O regime apenas pode ser aplicado durante o período de 2014 a 2015 ou, se tal ocorrer antes, até à plena execução da decisão arbitral decorrente da Convenção de Arbitragem entre o Governo da República da Eslovénia e o Governo da República da Croácia, assinada em Estocolmo a 4 de Novembro de 2009.

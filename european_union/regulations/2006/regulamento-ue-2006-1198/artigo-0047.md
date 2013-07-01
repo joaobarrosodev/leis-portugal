@@ -16,6 +16,6 @@ b) Impacto dos eixos prioritários incorporados no programa operacional.
 
 5. Os métodos e normas de avaliação a aplicar são estabelecidos nos termos do n.º 3 do artigo 101.º
 
-6. As avaliações são realizadas por avaliadores independentes das autoridades a que se refere o artigo 58.º Salvo objecção expressa da autoridade responsável pela avaliação, os resultados são publicados de acordo com o Regulamento (CE) n.º 1049/2001 do Parlamento Europeu e do Conselho, de 30 de Maio de 2001, relativo ao acesso aos documentos do Parlamento Europeu, do Conselho e da Comissão [([^21])](http://publications.europa.eu/resource/cellar/3aa4fce8-0547-47d0-add3-4ee7b1e60608.0017.03/DOC_1#ntr21-L_2006223PT.01000101-E0021).
+6. As avaliações são realizadas por avaliadores independentes das autoridades a que se refere o artigo 58.º Salvo objecção expressa da autoridade responsável pela avaliação, os resultados são publicados de acordo com o Regulamento (CE) n.º 1049/2001 do Parlamento Europeu e do Conselho, de 30 de Maio de 2001, relativo ao acesso aos documentos do Parlamento Europeu, do Conselho e da Comissão ([^21^](http://publications.europa.eu/resource/cellar/aca3f354-335e-4991-a94b-fd902632d49c.0018.03/DOC_1#E0021)).
 
 7. As avaliações são financiadas pelo orçamento relativo à assistência técnica dos programas operacionais, no caso de serem efectuadas sob a responsabilidade do Estado-Membro, e pelo orçamento relativo à assistência técnica da Comissão, no caso de serem efectuadas sob a responsabilidade desta última.

@@ -2,7 +2,7 @@
 
 1. O FEP pode apoiar medidas de interesse comum destinadas a executar uma política de qualidade, de valorização, de desenvolvimento de novos mercados ou campanhas promocionais para os produtos da pesca e da aquicultura.
 
-2. As operações não podem visar marcas comerciais nem fazer referência a um país ou uma zona geográfica específica, excepto no caso dos produtos reconhecidos nos termos do Regulamento (CE) n.º 510/2006 do Conselho, de 20 de Março de 2006, relativo à protecção das indicações geográficas e denominações de origem dos produtos agrícolas e dos géneros alimentícios [([^19])](http://publications.europa.eu/resource/cellar/3aa4fce8-0547-47d0-add3-4ee7b1e60608.0017.03/DOC_1#ntr19-L_2006223PT.01000101-E0019).
+2. As operações não podem visar marcas comerciais nem fazer referência a um país ou uma zona geográfica específica, excepto no caso dos produtos reconhecidos nos termos do Regulamento (CE) n.º 510/2006 do Conselho, de 20 de Março de 2006, relativo à protecção das indicações geográficas e denominações de origem dos produtos agrícolas e dos géneros alimentícios ([^19^](http://publications.europa.eu/resource/cellar/aca3f354-335e-4991-a94b-fd902632d49c.0018.03/DOC_1#E0019)).
 
 3. As medidas devem dizer respeito, nomeadamente:
 

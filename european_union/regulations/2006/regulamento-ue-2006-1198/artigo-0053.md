@@ -26,7 +26,7 @@ Esse aumento é proporcional à razão entre as despesas totais para as operaç�
 
 Esse aumento é proporcional à razão entre as despesas totais para as operações referidas no primeiro parágrafo e as despesas totais para o eixo prioritário 1.
 
-9. Sempre que sejam financiadas pelo FEP operações nas ilhas gregas periféricas que, devido à distância, se encontram numa situação de desvantagem e nas regiões ultraperiféricas, o limite máximo da participação do FEP para cada eixo prioritário é aumentado até 10 pontos percentuais nas regiões elegíveis ao abrigo do Objectivo da Convergência e até 35 pontos percentuais nas regiões não elegíveis ao abrigo desse objectivo.
+9. Sempre que sejam financiadas pelo FEP operações nas ilhas gregas periféricas que, devido à distância, se encontram numa situação de desvantagem e nas regiões ultraperiféricas, bem como nas ilhas croatas de Dugi otok, Vis, Mljet e Lastovo, o limite máximo da participação do FEP para cada eixo prioritário é aumentado até 10 pontos percentuais nas regiões elegíveis ao abrigo do Objectivo da Convergência e até 35 pontos percentuais nas regiões não elegíveis ao abrigo desse objectivo.
 
 Relativamente a cada eixo prioritário, esse aumento é proporcional à razão entre as despesas totais para as operações referidas no primeiro parágrafo e as despesas totais para o eixo prioritário.
 

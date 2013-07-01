@@ -18,7 +18,7 @@ As novas despesas, acrescentadas aquando da alteração de um programa operacion
 
 5. Não são elegíveis as seguintes despesas:
 
-a) Imposto sobre o valor acrescentado, com excepção do imposto sobre o valor acrescentado não recuperável sempre que este seja verdadeira e definitivamente suportado por beneficiários que não sejam os sujeitos não passivos a que se refere o primeiro parágrafo do n.º 5 do artigo 4.º da Sexta Directiva 77/388/CEE do Conselho, de 17 de Maio de 1977, relativa à harmonização das legislações respeitantes aos impostos sobre o volume de negócios – sistema comum do imposto sobre o valor acrescentado: matéria colectável uniforme [([^22])](http://publications.europa.eu/resource/cellar/3aa4fce8-0547-47d0-add3-4ee7b1e60608.0017.03/DOC_1#ntr22-L_2006223PT.01000101-E0022).
+a) Imposto sobre o valor acrescentado, com excepção do imposto sobre o valor acrescentado não recuperável sempre que este seja verdadeira e definitivamente suportado por beneficiários que não sejam os sujeitos não passivos a que se refere o primeiro parágrafo do n.º 5 do artigo 4.º da Sexta Directiva 77/388/CEE do Conselho, de 17 de Maio de 1977, relativa à harmonização das legislações respeitantes aos impostos sobre o volume de negócios – sistema comum do imposto sobre o valor acrescentado: matéria colectável uniforme ([^22^](http://publications.europa.eu/resource/cellar/aca3f354-335e-4991-a94b-fd902632d49c.0018.03/DOC_1#E0022)).
 
 b) Juros devedores, sem prejuízo do n.º 8;
 

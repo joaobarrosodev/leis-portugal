@@ -1,6 +1,6 @@
 ###### Artigo 26.º — Pequena pesca costeira
 
-1. Para efeitos do presente artigo, entende-se por «pequena pesca costeira» a pesca exercida por navios de pesca de comprimento de fora a fora inferior a 12 metros e que não utilizem artes rebocadas enumeradas no quadro 3 do anexo I do Regulamento (CE) n.º 26/2004 da Comissão, de 30 de Dezembro de 2003, relativo ao ficheiro da frota de pesca comunitária [([^12])](http://publications.europa.eu/resource/cellar/3aa4fce8-0547-47d0-add3-4ee7b1e60608.0017.03/DOC_1#ntr12-L_2006223PT.01000101-E0012).
+1. Para efeitos do presente artigo, entende-se por «pequena pesca costeira» a pesca exercida por navios de pesca de comprimento de fora a fora inferior a 12 metros e que não utilizem artes rebocadas enumeradas no quadro 3 do anexo I do Regulamento (CE) n.º 26/2004 da Comissão, de 30 de Dezembro de 2003, relativo ao ficheiro da frota de pesca comunitária ([^12^](http://publications.europa.eu/resource/cellar/aca3f354-335e-4991-a94b-fd902632d49c.0018.03/DOC_1#E0012)).
 
 2. Nos casos em que o FEP contribua para o financiamento das medidas previstas no artigo 25.º a favor da pequena pesca costeira, a taxa de participação financeira privada constante do grupo 2 do quadro do anexo II pode ser reduzida em 20 pontos percentuais.
 
