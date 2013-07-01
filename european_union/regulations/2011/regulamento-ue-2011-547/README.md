@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2011-06-11 | Regulamento (UE) n. ° 547/2011 da Comissão, de 8 de Junho de 2011 |
+| 2013-07-01 | REGULAMENTO (UE) N. o 519/2013 |
