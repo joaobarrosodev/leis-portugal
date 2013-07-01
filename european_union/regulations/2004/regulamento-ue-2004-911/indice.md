@@ -44,12 +44,12 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/01198c43-67bd-4c89-b925-d67569e5cbaf.0017.03/DOC_1#src.E0001)) JO L 204 de 11.8.2000, p. 1. Regulamento alterado pelo Acto de Adesão de 2003.
+> ([^1^](http://publications.europa.eu/resource/cellar/17422ae9-75de-4067-8ba3-a4018054aa08.0014.02/DOC_1#src.E0001)) JO L 204 de 11.8.2000, p. 1. Regulamento alterado pelo Acto de Adesão de 2003.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/01198c43-67bd-4c89-b925-d67569e5cbaf.0017.03/DOC_1#src.E0002)) JO L 354 de 30.12.1997, p. 9. Regulamento com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
+> ([^2^](http://publications.europa.eu/resource/cellar/17422ae9-75de-4067-8ba3-a4018054aa08.0014.02/DOC_1#src.E0002)) JO L 354 de 30.12.1997, p. 9. Regulamento com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/01198c43-67bd-4c89-b925-d67569e5cbaf.0017.03/DOC_1#src.E0003)) JO L 121 de 29.7.1964, p.1977/64. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 21/2004 (JO L 5 de 9.1.2004, p. 8).
+> ([^3^](http://publications.europa.eu/resource/cellar/17422ae9-75de-4067-8ba3-a4018054aa08.0014.02/DOC_1#src.E0003)) JO L 121 de 29.7.1964, p.1977/64. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 21/2004 (JO L 5 de 9.1.2004, p. 8).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/01198c43-67bd-4c89-b925-d67569e5cbaf.0017.03/DOC_1#src.E0004)) JO L 160 de 26.6.1999, p. 21. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1782/2003 (JO L 270 de 21.10.2003, p. 1).
+> ([^4^](http://publications.europa.eu/resource/cellar/17422ae9-75de-4067-8ba3-a4018054aa08.0014.02/DOC_1#src.E0004)) JO L 160 de 26.6.1999, p. 21. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1782/2003 (JO L 270 de 21.10.2003, p. 1).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/01198c43-67bd-4c89-b925-d67569e5cbaf.0017.03/DOC_1#src.E0005)) JO L 340 de 11.12.1991, p. 17. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 806/2003 do Conselho (JO L 122 de 16.5.2003, p. 1).
+> ([^5^](http://publications.europa.eu/resource/cellar/17422ae9-75de-4067-8ba3-a4018054aa08.0014.02/DOC_1#src.E0005)) JO L 340 de 11.12.1991, p. 17. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 806/2003 do Conselho (JO L 122 de 16.5.2003, p. 1).

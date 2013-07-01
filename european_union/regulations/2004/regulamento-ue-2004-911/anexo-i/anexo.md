@@ -8,6 +8,8 @@ O código na marca auricular dos bovinos começará com as letras que identifica
 | Bélgica | BE |
 | [▼M1](http://publications.europa.eu/resource/celex/32006R1792) |  |
 | Bulgária | BG |
+| [▼M2](http://publications.europa.eu/resource/celex/32013R0519) |  |
+| Croatia | HR |
 | [▼B](http://publications.europa.eu/resource/celex/32004R0911) |  |
 | República Checa | CZ |
 | Chipre | CY |

@@ -16,7 +16,7 @@ d) O nome da autoridade emissora;
 
 e) A data de emissão do passaporte.
 
-2. Sem prejuízo do capítulo I.A.1 do anexo da Directiva 91/628/CEE do Conselho relativa à protecção dos animais durante o transporte ([^5^](http://publications.europa.eu/resource/cellar/01198c43-67bd-4c89-b925-d67569e5cbaf.0017.03/DOC_1#E0005)), os vitelos com menos de quatro semanas de idade podem ser transportados desde que o respectivo umbigo esteja cicatrizado. Nesse caso, os Estados-Membros podem prever que sejam acompanhados por um passaporte temporário contendo, pelo menos, a informação indicada no n.º 1, num formato aprovado pelo autoridade competente.
+2. Sem prejuízo do capítulo I.A.1 do anexo da Directiva 91/628/CEE do Conselho relativa à protecção dos animais durante o transporte ([^5^](http://publications.europa.eu/resource/cellar/17422ae9-75de-4067-8ba3-a4018054aa08.0014.02/DOC_1#E0005)), os vitelos com menos de quatro semanas de idade podem ser transportados desde que o respectivo umbigo esteja cicatrizado. Nesse caso, os Estados-Membros podem prever que sejam acompanhados por um passaporte temporário contendo, pelo menos, a informação indicada no n.º 1, num formato aprovado pelo autoridade competente.
 
 O passaporte temporário será estabelecido pelo primeiro detentor do vitelo e completado por cada um dos detentores seguintes, com excepção dos transportadores. O detentor apresentará o passaporte temporário à autoridade competente antes de o animal atingir a idade de quatro semanas ou, o mais tardar, no prazo de sete dias após o acontecimento se o animal morrer ou for abatido antes dessa idade. Se o vitelo ultrapassar essa idade, a autoridade competente emitirá um passaporte final, em conformidade com o n.º 1, no prazo de 14 dias após a recepção do passaporte temporário. Os passaportes finais registarão os pormenores de todas as deslocações anteriores do vitelo inscritas no passaporte temporário.
 
@@ -27,3 +27,5 @@ O vitelo não pode descolar-se mais de duas vezes de uma exploração para outra
 4. No caso da República Checa, da Estónia, de Chipre, da Letónia, da Lituânia, da Hungria, de Malta, da Polónia, da Eslovénia e da Eslováquia, a derrogação prevista no n.º 3 aplicar-se-á aos bovinos nascidos antes de 1 de Janeiro de 2004.
 
 5. No caso da Bulgária e da Roménia, a derrogação prevista no n.º 3 aplicar-se-á aos bovinos nascidos mais de seis meses antes da data da respectiva de adesão.
+
+6. No caso da Croácia, a derrogação prevista no n.º 3 aplicar-se-á aos bovinos nascidos mais de seis meses antes da data da respetiva de adesão.
