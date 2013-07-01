@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2004-07-02 | Regulamento (CE) n.° 1222/2004 do Conselho, de 28 de Junho de 2004 |
+| 2013-07-01 | REGULAMENTO (UE) N. o 517/2013 |
