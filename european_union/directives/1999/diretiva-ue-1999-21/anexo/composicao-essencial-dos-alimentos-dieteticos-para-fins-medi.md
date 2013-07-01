@@ -44,7 +44,7 @@ Valores relativos a vitaminas, minerais e oligoelementos em produtos alimentares
 | Chloreto (mg) | 12 | 29 | 50 | 125 |
 | Potássio (mg) | 15 | 35 | 60 | 145 |
 | Cálcio (mg) | 12 | 60 | 50 | 250 |
-| Fósforo (mg) [(^1^)](http://publications.europa.eu/resource/cellar/f7b96b26-906c-4e40-93d8-431b769135bb.0017.03/DOC_1#E0005) | 6 | 22 | 25 | 90 |
+| Fósforo (mg) [(^1^)](http://publications.europa.eu/resource/cellar/1e8fd13f-c947-4da9-a2c4-2a28d97efc16.0018.03/DOC_1#E0005) | 6 | 22 | 25 | 90 |
 | Magnésio (mg) | 1,2 | 3,6 | 5 | 15 |
 | Ferro (mg) | 0,12 | 0,5 | 0,5 | 2 |
 | Zinco (mg) | 0,12 | 0,6 | 0,5 | 2,4 |
@@ -67,7 +67,7 @@ Valores relativos a vitaminas, minerais e oligoelementos em produtos alimentares
 | --- | --- | --- | --- | --- |
 | Mínimo | Máximo | Mínimo | Máximo |  |
 | Vitamina A (μg RE) | 8,4 | 43 | 35 | 180 |
-| Vitamina D (μg) | 0,12 | 0,65/0,75 [(^1^)](http://publications.europa.eu/resource/cellar/f7b96b26-906c-4e40-93d8-431b769135bb.0017.03/DOC_1#E0006) | 0,5 | 2,5/3 [(^1^)](http://publications.europa.eu/resource/cellar/f7b96b26-906c-4e40-93d8-431b769135bb.0017.03/DOC_1#E0006) |
+| Vitamina D (μg) | 0,12 | 0,65/0,75 [(^1^)](http://publications.europa.eu/resource/cellar/1e8fd13f-c947-4da9-a2c4-2a28d97efc16.0018.03/DOC_1#E0006) | 0,5 | 2,5/3 [(^1^)](http://publications.europa.eu/resource/cellar/1e8fd13f-c947-4da9-a2c4-2a28d97efc16.0018.03/DOC_1#E0006) |
 | Vitamina K (μg) | 0,85 | 5 | 3,5 | 20 |
 | Vitamina C (mg) | 0,54 | 5,25 | 2,25 | 22 |
 | Tiamina (mg) | 0,015 | 0,12 | 0,06 | 0,5 |
@@ -87,7 +87,7 @@ Valores relativos a vitaminas, minerais e oligoelementos em produtos alimentares
 | Sódio (mg) | 7,2 | 42 | 30 | 175 |
 | Cloreto (mg) | 7,2 | 42 | 30 | 175 |
 | Potássio (mg) | 19 | 70 | 80 | 295 |
-| Cálcio (mg) | 8,4/12 [(^1^)](http://publications.europa.eu/resource/cellar/f7b96b26-906c-4e40-93d8-431b769135bb.0017.03/DOC_1#E0007) | 42/60 [(^1^)](http://publications.europa.eu/resource/cellar/f7b96b26-906c-4e40-93d8-431b769135bb.0017.03/DOC_1#E0007) | 35/50 [(^1^)](http://publications.europa.eu/resource/cellar/f7b96b26-906c-4e40-93d8-431b769135bb.0017.03/DOC_1#E0007) | 175/250 [(^1^)](http://publications.europa.eu/resource/cellar/f7b96b26-906c-4e40-93d8-431b769135bb.0017.03/DOC_1#E0007) |
+| Cálcio (mg) | 8,4/12 [(^1^)](http://publications.europa.eu/resource/cellar/1e8fd13f-c947-4da9-a2c4-2a28d97efc16.0018.03/DOC_1#E0007) | 42/60 [(^1^)](http://publications.europa.eu/resource/cellar/1e8fd13f-c947-4da9-a2c4-2a28d97efc16.0018.03/DOC_1#E0007) | 35/50 [(^1^)](http://publications.europa.eu/resource/cellar/1e8fd13f-c947-4da9-a2c4-2a28d97efc16.0018.03/DOC_1#E0007) | 175/250 [(^1^)](http://publications.europa.eu/resource/cellar/1e8fd13f-c947-4da9-a2c4-2a28d97efc16.0018.03/DOC_1#E0007) |
 | Fósforo (mg) | 7,2 | 19 | 30 | 80 |
 | Magnésio (mg) | 1,8 | 6 | 7,5 | 25 |
 | Ferro (mg) | 0,12 | 0,5 | 0,5 | 2,0 |

@@ -8,7 +8,7 @@ A COMISSÃO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia,
 
-Tendo em conta a Directiva 89/398/CEE do Conselho, de 3 de Maio de 1989, relativa à aproximação das legislações dos Estados-membros respeitantes aos géneros alimentícios destinados a uma alimentação especial ([^1^](http://publications.europa.eu/resource/cellar/f7b96b26-906c-4e40-93d8-431b769135bb.0017.03/DOC_1#E0001)), alterada pela Directiva 96/84/CE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/f7b96b26-906c-4e40-93d8-431b769135bb.0017.03/DOC_1#E0002)), e, nomeadamente o n.º 1 do seu artigo 4.º,
+Tendo em conta a Directiva 89/398/CEE do Conselho, de 3 de Maio de 1989, relativa à aproximação das legislações dos Estados-membros respeitantes aos géneros alimentícios destinados a uma alimentação especial ([^1^](http://publications.europa.eu/resource/cellar/1e8fd13f-c947-4da9-a2c4-2a28d97efc16.0018.03/DOC_1#E0001)), alterada pela Directiva 96/84/CE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/1e8fd13f-c947-4da9-a2c4-2a28d97efc16.0018.03/DOC_1#E0002)), e, nomeadamente o n.º 1 do seu artigo 4.º,
 
 Após consulta do Comité Científico da Alimentação Humana,
 
@@ -24,7 +24,7 @@ Após consulta do Comité Científico da Alimentação Humana,
 
 (6) Considerando que, nos termos do n.º 2, artigo 4.º, da Directiva 89/398/CEE, as normas relativas às substâncias com objectivo nutricional especial a utilizar na preparação dos alimentos dietéticos destinados a fins medicinais específicos constarão de outra directiva da Comissão;
 
-(7) Considerando que, nos termos do artigo 7.º da Directiva 89/398/CEE, os produtos por ela abrangidos estão sujeitos às normas gerais estabelecidas na Directiva 79/112/CEE do Conselho, de 18 de Dezembro de 1978, relativa à aproximação das legislações dos Estados-membros respeitantes à rotulagem, apresentação e publicidade dos géneros alimentícios ([^3^](http://publications.europa.eu/resource/cellar/f7b96b26-906c-4e40-93d8-431b769135bb.0017.03/DOC_1#E0003)), com a última redacção que lhe foi dada pela Directiva 1999/10/CE da Comissão ([^4^](http://publications.europa.eu/resource/cellar/f7b96b26-906c-4e40-93d8-431b769135bb.0017.03/DOC_1#E0004)); considerando que a presente directiva adopta e amplia os aditamentos e excepções às normas gerais, quando conveniente;
+(7) Considerando que, nos termos do artigo 7.º da Directiva 89/398/CEE, os produtos por ela abrangidos estão sujeitos às normas gerais estabelecidas na Directiva 79/112/CEE do Conselho, de 18 de Dezembro de 1978, relativa à aproximação das legislações dos Estados-membros respeitantes à rotulagem, apresentação e publicidade dos géneros alimentícios ([^3^](http://publications.europa.eu/resource/cellar/1e8fd13f-c947-4da9-a2c4-2a28d97efc16.0018.03/DOC_1#E0003)), com a última redacção que lhe foi dada pela Directiva 1999/10/CE da Comissão ([^4^](http://publications.europa.eu/resource/cellar/1e8fd13f-c947-4da9-a2c4-2a28d97efc16.0018.03/DOC_1#E0004)); considerando que a presente directiva adopta e amplia os aditamentos e excepções às normas gerais, quando conveniente;
 
 (8) Considerando em particular que, dada a natureza e o destino dos alimentos dietéticos destinados a fins medicinais específicos, é necessário fornecer informação sobre o valor energético e os principais nutrientes que estes produtos contêm;
 

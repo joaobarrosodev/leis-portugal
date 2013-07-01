@@ -38,6 +38,10 @@
 
 — «Aliment(s) diététique(s) destiné(s) a des fins médicales spéciales»
 
+— em croata:
+
+— «Hrana za posebne medicinske potrebe»
+
 — em italiano:
 
 — «Alimento dietetico destinato a fini medici speciali»
@@ -52,7 +56,7 @@
 
 — em húngaro:
 
-— «Speciális-gyógyászati célra szánt-tápszer»
+— «Speciális – gyógyászati célra szánt – tápszer»
 
 — em maltês:
 
@@ -76,7 +80,7 @@
 
 — em eslovaco:
 
-— «dietetická potravina na osobitné lekárske účely»
+— «Dietetická potravina na osobitné lekárske účely»
 
 — em esloveno:
 
