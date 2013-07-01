@@ -2,7 +2,7 @@
 
 1. dos agentes zoonóticos e da resistência antimicrobiana
 
-Cada Estado-Membro transmitirá à Comissão, até fins de Maio de cada ano, um relatório sobre as tendências e origens das zoonoses, dos agentes zoonóticos e da resistência antimicrobiana, cobrindo os dados recolhidos durante o ano precedente, em conformidade com os artigos 4.º, 7.º e 8.º. Os relatórios e quaisquer resumos destes serão tornados públicos.
+Cada Estado-Membro deve transmitir à Comissão até fins de maio de cada ano, no respeitante à Bulgária e à Roménia, pela primeira vez, até fins de maio de 2008 e, no respeitante à Croácia, pela primeira vez, até fins de maio de 2014, um relatório sobre as tendências e origens das zoonoses, dos agentes zoonóticos e da resistência antimicrobiana, cobrindo os dados recolhidos durante o ano precedente, nos termos dos artigos 4.o, 7.o e 8.o. Os relatórios e quaisquer resumos destes devem ser tornados públicos.
 
 Cada Estado-Membro transmitirá à Comissão, até fins de Maio de cada ano, um relatório sobre as tendências e origens das zoonoses, dos agentes zoonóticos e da resistência antimicrobiana, cobrindo os dados recolhidos durante o ano precedente, em conformidade com os artigos 4.º, 7.º e 8.º Os relatórios e quaisquer resumos destes serão tornados públicos.
 
@@ -18,7 +18,7 @@ A Comissão enviará os relatórios referidos no n.º 1 à Autoridade Europeia p
 
 — no artigo 8.º da Directiva 64/432/CEE,
 
-— no n.º 2 do artigo 14.º da Directiva 89/397/CEE ([^13^](http://publications.europa.eu/resource/cellar/12ce2054-afcd-4f62-9b87-b97ccb15e9e5.0017.03/DOC_1#E0013)),
+— no n.º 2 do artigo 14.º da Directiva 89/397/CEE ([^13^](http://publications.europa.eu/resource/cellar/8bb3a504-4775-4e9e-b89b-a9ba3202b216.0018.03/DOC_1#E0013)),
 
 — no artigo 24.º da Decisão n.º 90/424/CEE,
 
