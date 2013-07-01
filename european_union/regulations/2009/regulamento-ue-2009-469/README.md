@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-06-16 | Regulamento (CE) n. o 469/2009 do Parlamento Europeu e do Conselho, de 6 de Maio de 2009 |
+| 2013-07-01 | ►A1 |

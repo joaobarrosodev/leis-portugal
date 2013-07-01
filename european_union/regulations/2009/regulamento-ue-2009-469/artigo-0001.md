@@ -10,4 +10,4 @@ c) «Patente de base»: a patente que protege um produto como tal, um processo d
 
 d) «Certificado»: o certificado complementar de protecção;
 
-e) «Pedido de prorrogação da validade»: o pedido de prorrogação da validade de um certificado concedido nos termos do n.º 3 do artigo 13.º do presente regulamento e do artigo 36.º do Regulamento (CE) n.º 1901/2006 do Parlamento Europeu e do Conselho, de 12 de Dezembro de 2006, relativo a medicamentos para uso pediátrico [([^5])](http://publications.europa.eu/resource/cellar/29f72650-3871-46d8-b574-74c4d3e6fb83.0019.02/DOC_1#ntr5-L_2009152PT.01000101-E0005).
+e) «Pedido de prorrogação da validade»: o pedido de prorrogação da validade de um certificado concedido nos termos do n.º 3 do artigo 13.º do presente regulamento e do artigo 36.º do Regulamento (CE) n.º 1901/2006 do Parlamento Europeu e do Conselho, de 12 de Dezembro de 2006, relativo a medicamentos para uso pediátrico ([^5^](http://publications.europa.eu/resource/cellar/dc0519fc-44d8-4714-ba3f-b3473b8ef5df.0019.03/DOC_1#E0005)).

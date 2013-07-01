@@ -12,13 +12,11 @@ Tendo em conta o Tratado que institui a Comunidade Europeia, nomeadamente o arti
 
 Tendo em conta a proposta da Comissão,
 
-Tendo em conta o parecer do Comité Económico e Social Europeu [([^1])](http://publications.europa.eu/resource/cellar/29f72650-3871-46d8-b574-74c4d3e6fb83.0019.02/DOC_1#ntr1-L_2009152PT.01000101-E0001),
+Tendo em conta o parecer do Comité Económico e Social Europeu ([^1^](http://publications.europa.eu/resource/cellar/dc0519fc-44d8-4714-ba3f-b3473b8ef5df.0019.03/DOC_1#E0001)),
 
-Deliberando nos termos do artigo 251.º do Tratado [([^2])](http://publications.europa.eu/resource/cellar/29f72650-3871-46d8-b574-74c4d3e6fb83.0019.02/DOC_1#ntr2-L_2009152PT.01000101-E0002),
+Deliberando nos termos do artigo 251.º do Tratado ([^2^](http://publications.europa.eu/resource/cellar/dc0519fc-44d8-4714-ba3f-b3473b8ef5df.0019.03/DOC_1#E0002)),
 
-Considerando o seguinte:
-
-(1) O Regulamento (CEE) n.º 1768/92 do Conselho, de 18 de Junho de 1992, relativo à criação de um certificado complementar de protecção para os medicamentos [([^3])](http://publications.europa.eu/resource/cellar/29f72650-3871-46d8-b574-74c4d3e6fb83.0019.02/DOC_1#ntr3-L_2009152PT.01000101-E0003), foi por diversas vezes alterado de modo substancial [([^4])](http://publications.europa.eu/resource/cellar/29f72650-3871-46d8-b574-74c4d3e6fb83.0019.02/DOC_1#ntr4-L_2009152PT.01000101-E0004). Por razões de clareza e racionalidade, deverá proceder-se à codificação do referido regulamento.
+(1) O Regulamento (CEE) n.º 1768/92 do Conselho, de 18 de Junho de 1992, relativo à criação de um certificado complementar de protecção para os medicamentos ([^3^](http://publications.europa.eu/resource/cellar/dc0519fc-44d8-4714-ba3f-b3473b8ef5df.0019.03/DOC_1#E0003)), foi por diversas vezes alterado de modo substancial ([^4^](http://publications.europa.eu/resource/cellar/dc0519fc-44d8-4714-ba3f-b3473b8ef5df.0019.03/DOC_1#E0004)). Por razões de clareza e racionalidade, deverá proceder-se à codificação do referido regulamento.
 
 (2) A investigação no domínio farmacêutico contribui de forma decisiva para a melhoria contínua da saúde pública.
 

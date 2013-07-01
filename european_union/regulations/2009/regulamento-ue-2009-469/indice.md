@@ -48,18 +48,22 @@
 
 [Artigo 23.º — Entrada em vigor](artigo-0023.md)
 
+[ANEXO I](anexo-i/anexo.md)
+
+[ANEXO II](anexo-ii/anexo.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/29f72650-3871-46d8-b574-74c4d3e6fb83.0019.02/DOC_1#ntc1-L_2009152PT.01000101-E0001) [JO C 77 de 31.3.2009, p. 42](http://publications.europa.eu/resource/oj/JOC_2009_077_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/dc0519fc-44d8-4714-ba3f-b3473b8ef5df.0019.03/DOC_1#src.E0001)) JO C 77 de 31.3.2009, p. 42.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/29f72650-3871-46d8-b574-74c4d3e6fb83.0019.02/DOC_1#ntc2-L_2009152PT.01000101-E0002) Parecer do Parlamento Europeu de 21 de Outubro de 2008 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 6 de Abril de 2009.
+> ([^2^](http://publications.europa.eu/resource/cellar/dc0519fc-44d8-4714-ba3f-b3473b8ef5df.0019.03/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 21 de Outubro de 2008 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 6 de Abril de 2009.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/29f72650-3871-46d8-b574-74c4d3e6fb83.0019.02/DOC_1#ntc3-L_2009152PT.01000101-E0003) [JO L 182 de 2.7.1992, p. 1](http://publications.europa.eu/resource/oj/JOL_1992_182_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/dc0519fc-44d8-4714-ba3f-b3473b8ef5df.0019.03/DOC_1#src.E0003)) JO L 182 de 2.7.1992, p. 1.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/29f72650-3871-46d8-b574-74c4d3e6fb83.0019.02/DOC_1#ntc4-L_2009152PT.01000101-E0004) Ver anexo I.
+> ([^4^](http://publications.europa.eu/resource/cellar/dc0519fc-44d8-4714-ba3f-b3473b8ef5df.0019.03/DOC_1#src.E0004)) Ver anexo I.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/29f72650-3871-46d8-b574-74c4d3e6fb83.0019.02/DOC_1#ntc5-L_2009152PT.01000101-E0005) [JO L 378 de 27.12.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_378_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/dc0519fc-44d8-4714-ba3f-b3473b8ef5df.0019.03/DOC_1#src.E0005)) JO L 378 de 27.12.2006, p. 1.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/29f72650-3871-46d8-b574-74c4d3e6fb83.0019.02/DOC_1#ntc6-L_2009152PT.01000101-E0006) [JO L 311 de 28.11.2001, p. 67](http://publications.europa.eu/resource/oj/JOL_2001_311_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/dc0519fc-44d8-4714-ba3f-b3473b8ef5df.0019.03/DOC_1#src.E0006)) JO L 311 de 28.11.2001, p. 67.
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/29f72650-3871-46d8-b574-74c4d3e6fb83.0019.02/DOC_1#ntc7-L_2009152PT.01000101-E0007) [JO L 311 de 28.11.2001, p. 1](http://publications.europa.eu/resource/oj/JOL_2001_311_R_TOC).
+> ([^7^](http://publications.europa.eu/resource/cellar/dc0519fc-44d8-4714-ba3f-b3473b8ef5df.0019.03/DOC_1#src.E0007)) JO L 311 de 28.11.2001, p. 1.
