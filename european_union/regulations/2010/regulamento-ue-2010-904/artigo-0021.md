@@ -12,7 +12,7 @@ c) Números de identificação IVA das pessoas que efectuaram as entregas de ben
 
 d) Valor total das entregas de bens e das prestações de serviços a que se refere a alínea b), efectuadas por cada uma das pessoas a que se refere a alínea c) a cada pessoa titular de um número de identificação IVA a que se refere a alínea a);
 
-e) Valor total das entregas de bens e das prestações de serviços a que se refere a alínea b), efectuadas por cada uma das pessoas a que se refere a alínea c) a cada pessoa titular de um número de identificação IVA emitido por outro Estado-Membro, nas seguintes condições: i) o acesso deve estar relacionado com uma investigação de suspeita de fraude, ii) o acesso é efectuado através de um funcionário de ligação do EUROFISC, como referido no n.º 1 do artigo 36.º,que disporá de uma identificação pessoal como utilizador dos sistemas electrónicos que lhe permite aceder a estas informações, e iii) o acesso só será garantido durante o horário normal de trabalho.
+e) Valor total das entregas de bens e das prestações de serviços a que se refere a alínea b), efectuadas por cada uma das pessoas a que se refere a alínea c) a cada pessoa titular de um número de identificação IVA emitido por outro Estado-Membro, nas seguintes condições:
 
 i) o acesso deve estar relacionado com uma investigação de suspeita de fraude,
 

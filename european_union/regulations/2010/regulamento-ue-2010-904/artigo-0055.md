@@ -4,7 +4,7 @@
 
 Essas informações podem ser utilizadas para determinar a base tributável, ou para a cobrança ou o controlo administrativo do imposto a fim de determinar a base tributável.
 
-As informações podem também ser utilizadas para a determinação de outras taxas, direitos e impostos abrangidos pelo artigo 2.º da Directiva 2008/55/CE do Conselho, de 26 de Maio de 2008, relativa à assistência mútua em matéria de cobrança de créditos respeitantes a certas quotizações, direitos, impostos e outras medidas [([^9])](http://publications.europa.eu/resource/cellar/aa43e4f2-2557-4db6-b774-9e732f091a43.0006.02/DOC_1#ntr9-L_2010268PT.01000101-E0009).
+As informações podem também ser utilizadas para a determinação de outras taxas, direitos e impostos abrangidos pelo artigo 2.º da Directiva 2008/55/CE do Conselho, de 26 de Maio de 2008, relativa à assistência mútua em matéria de cobrança de créditos respeitantes a certas quotizações, direitos, impostos e outras medidas ([^9^](http://publications.europa.eu/resource/cellar/a79195f5-7e9c-4e66-9690-ed8d8a6b0cb5.0018.02/DOC_1#E0009)).
 
 Além disso, podem ser utilizadas em processos judiciais que possam acarretar sanções, instaurados na sequência de infracções à legislação fiscal, sem prejuízo das regras gerais e das disposições legais que regem os direitos dos arguidos e das testemunhas em processos dessa natureza.
 

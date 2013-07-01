@@ -13,13 +13,3 @@ O capítulo V, com excepção dos artigos 22.º e 23.º, é aplicável a partir 
 — os artigos 43.º a 47.º são aplicáveis a partir de 1 de Janeiro de 2015.
 
 O presente regulamento é obrigatório em todos os seus elementos e directamente aplicável em todos os Estados-Membros.
-
-Feito no Luxemburgo, em 7 de Outubro de 2010.
-
-***Pelo Conselho***
-
-***O Presidente***
-
-**S. VANACKERE**
-
----
