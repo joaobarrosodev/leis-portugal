@@ -48,6 +48,8 @@ em língua búlgara: «бързо замразена»;
 
 em língua romena: «congelare rapidă»;
 
+em língua croata: «brzo smrznuto»;
+
 b) A indicação da data de durabilidade mínima deve ser acompanhada da indicação do período durante o qual os produtos ultracongelados podem ser guardados pelo destinatário e da indicação da temperatura de conservação e/ou do equipamento de conservação necessários;
 
 c) A rotulagem de qualquer alimento ultracongelado deve incluir uma referência que permita a identificação do lote;
