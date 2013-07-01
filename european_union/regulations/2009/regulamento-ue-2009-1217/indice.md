@@ -84,6 +84,8 @@
 
 [França](anexo-i/franca.md)
 
+[Croácia](anexo-i/croacia.md)
+
 [Itália](anexo-i/italia.md)
 
 [Chipre](anexo-i/chipre.md)
@@ -124,12 +126,12 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/bf210dc9-89c7-4bcd-9ba2-0a9f62f68fe8.0018.03/DOC_1#src.E0001)) Parecer emitido em 20 de Outubro de 2009 (ainda não publicado no Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/5465a476-58f5-47e4-9625-910136ab94f0.0018.03/DOC_1#src.E0001)) Parecer emitido em 20 de Outubro de 2009 (ainda não publicado no Jornal Oficial).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/bf210dc9-89c7-4bcd-9ba2-0a9f62f68fe8.0018.03/DOC_1#src.E0002)) JO 109 de 23.6.1965, p. 1859/65.
+> ([^2^](http://publications.europa.eu/resource/cellar/5465a476-58f5-47e4-9625-910136ab94f0.0018.03/DOC_1#src.E0002)) JO 109 de 23.6.1965, p. 1859/65.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/bf210dc9-89c7-4bcd-9ba2-0a9f62f68fe8.0018.03/DOC_1#src.E0003)) Ver Anexo II.
+> ([^3^](http://publications.europa.eu/resource/cellar/5465a476-58f5-47e4-9625-910136ab94f0.0018.03/DOC_1#src.E0003)) Ver Anexo II.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/bf210dc9-89c7-4bcd-9ba2-0a9f62f68fe8.0018.03/DOC_1#src.E0004)) JO L 335 de 13.12.2008, p. 3.
+> ([^4^](http://publications.europa.eu/resource/cellar/5465a476-58f5-47e4-9625-910136ab94f0.0018.03/DOC_1#src.E0004)) JO L 335 de 13.12.2008, p. 3.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/bf210dc9-89c7-4bcd-9ba2-0a9f62f68fe8.0018.03/DOC_1#src.E0005)) JO L 184 de 17.7.1999, p. 23.
+> ([^5^](http://publications.europa.eu/resource/cellar/5465a476-58f5-47e4-9625-910136ab94f0.0018.03/DOC_1#src.E0005)) JO L 184 de 17.7.1999, p. 23.

@@ -1,6 +1,6 @@
 ###### Artigo 6.º
 
-1. Cada Estado-Membro cria um Comité Nacional da Rede de Informação, a seguir designado «Comité Nacional»
+1. Cada Estado-Membro cria um Comité Nacional da Rede de Informação, a seguir designado «Comité Nacional»[**►M2**](http://publications.europa.eu/resource/celex/32013R0517) A Croácia cria um Comité Nacional o mais tardar até ao final do sexto mês subsequente à data da adesão.**◄**
 
 2. O Comité Nacional é responsável pela selecção das explorações contabilísticas. Como tal, cumpre-lhe nomeadamente aprovar:
 
