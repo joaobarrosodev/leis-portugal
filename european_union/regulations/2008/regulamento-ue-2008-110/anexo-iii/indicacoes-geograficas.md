@@ -15,7 +15,7 @@
 |  | *Rum da Madeira* | Portugal |
 | 2. *Whisky/Whiskey* |  |  |
 |  | *Scotch Whisky* | Reino Unido (Escócia) |
-|  | *Irish Whiskey/Uisce Beatha Eireannach/Irish Whisky* [(^1^)](http://publications.europa.eu/resource/cellar/72371ad8-5d52-489b-bb5f-ec8300b06242.0018.03/DOC_1#E0023) | Irlanda |
+|  | *Irish Whiskey/Uisce Beatha Eireannach/Irish Whisky* [(^1^)](http://publications.europa.eu/resource/cellar/0038f344-101a-4205-91e6-598b5ea58e11.0018.03/DOC_1#E0023) | Irlanda |
 |  | *Whisky español* | Espanha |
 |  | *Whisky breton/Whisky de Bretagne* | França |
 |  | *Whisky alsacien/Whisky d'Alsace* | França |
@@ -207,6 +207,11 @@
 |  | *Horincă de Lăpuș* | Roménia |
 |  | *Turț de Oaș* | Roménia |
 |  | *Turț de Maramureș* | Roménia |
+| [▼A1](http://publications.europa.eu/resource/celex/12012J) |  |  |
+|  | Hrvatska loza | Croatia |
+|  | Hrvatska stara šljivovica | Croácia |
+|  | Slavonska šljivovica | Croácia |
+| [▼B](http://publications.europa.eu/resource/celex/32008R0110) |  |  |
 | 10. Aguardentes de sidra e de perada |  |  |
 |  | *Calvados* | França |
 |  | *Calvados Pays d'Auge* | França |
@@ -219,7 +224,7 @@
 |  | *Aguardiente de sidra de Asturias* | Espanha |
 |  | *Eau-de-vie de poiré du Maine* | França |
 | [▼M2](http://publications.europa.eu/resource/celex/32012R0164) |  |  |
-|  | *Somerset Cider Brandy* [(^2^)](http://publications.europa.eu/resource/cellar/72371ad8-5d52-489b-bb5f-ec8300b06242.0018.03/DOC_1#E0024) | Reino Unido |
+|  | *Somerset Cider Brandy* [(^2^)](http://publications.europa.eu/resource/cellar/0038f344-101a-4205-91e6-598b5ea58e11.0018.03/DOC_1#E0024) | Reino Unido |
 | [▼B](http://publications.europa.eu/resource/celex/32008R0110) |  |  |
 | 15. Vodka |  |  |
 |  | *Svensk Vodka/Swedish Vodka* | Suécia |
@@ -295,7 +300,7 @@
 |  | *Chiemseer Klosterlikör* | Alemanha |
 |  | *Bayerischer Kräuterlikör* | Alemanha |
 | [▼M2](http://publications.europa.eu/resource/celex/32012R0164) |  |  |
-|  | *Irish Cream* [(^3^)](http://publications.europa.eu/resource/cellar/72371ad8-5d52-489b-bb5f-ec8300b06242.0018.03/DOC_1#E0025) | Irlanda |
+|  | *Irish Cream* [(^3^)](http://publications.europa.eu/resource/cellar/0038f344-101a-4205-91e6-598b5ea58e11.0018.03/DOC_1#E0025) | Irlanda |
 | [▼B](http://publications.europa.eu/resource/celex/32008R0110) |  |  |
 |  | *Palo de Mallorca* | Espanha |
 |  | *Ginjinha portuguesa* | Portugal |
@@ -335,12 +340,18 @@
 |  | *Κουμκουάτ Κέρκυρας/Koum Kouat* de Corfu | Grécia |
 |  | *Τεντούρα/Tentoura* | Grécia |
 |  | *Poncha da Madeira* | Portugal |
+| [▼A1](http://publications.europa.eu/resource/celex/12012J) |  |  |
+|  | Hrvatski pelinkovac | Croácia |
+| [▼B](http://publications.europa.eu/resource/celex/32008R0110) |  |  |
 | 34. *Crème de cassis* |  |  |
 |  | *Cassis de Bourgogne* | França |
 |  | *Cassis de Dijon* | França |
 |  | *Cassis de Saintonge* | França |
 |  | *Cassis du Dauphiné* | França |
 |  | *Cassis de Beaufort* | Luxemburgo |
+| [▼A1](http://publications.europa.eu/resource/celex/12012J) |  |  |
+| 39. Maraschino/Marrasquino/Maraskino | Zadarski maraschino | Croácia |
+| [▼B](http://publications.europa.eu/resource/celex/32008R0110) |  |  |
 | 40. *Nocino* |  |  |
 |  | *Nocino di Modena* | Itália |
 |  | *Orehovec* | Eslovénia |
@@ -366,6 +377,8 @@
 |  | *Trauktinė* | Lituânia |
 |  | *Trauktinė Palanga* | Lituânia |
 |  | *Trauktinė Dainava* | Lituânia |
+| [▼A1](http://publications.europa.eu/resource/celex/12012J) |  |  |
+|  | Hrvatska travarica | Croácia |
 | (^1^)A indicação geográfica *Irish Whiskey/Uisce Beatha Eireannach/Irish Whisky* abrange o *whisky/whiskey* produzido na Irlanda e na Irlanda do Norte. (^2^)A indicação geográfica «Somerset Cider Brandy» tem de ser acompanhada pela denominação de venda «cider spirit». (^3^)A indicação geográfica «Irish Cream» abrange o licor correspondente produzido na Irlanda e na Irlanda do Norte. |  |  |
 
 ---

@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-02-13 | Regulamento (CE) n.° 110/2008 do Parlamento Europeu e do Conselho, de 15 de Janeiro de 2008 |
 | 2009-01-20 | REGULAMENTO (CE) N. o 1334/2008 |
 | 2012-02-26 | REGULAMENTO (UE) N. o 164/2012 |
+| 2013-07-01 | ►A1 |

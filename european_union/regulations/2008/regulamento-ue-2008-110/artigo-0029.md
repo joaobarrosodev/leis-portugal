@@ -2,4 +2,4 @@
 
 1. É revogado o Regulamento (CEE) n.º 1576/89. As remissões para o regulamento revogado devem entender-se como sendo feitas para o presente regulamento.
 
-2. Continuam a ser aplicáveis os Regulamentos (CEE) n.º 2009/92 ([^14^](http://publications.europa.eu/resource/cellar/72371ad8-5d52-489b-bb5f-ec8300b06242.0018.03/DOC_1#E0014)), (CE) n.º 1267/94 ([^15^](http://publications.europa.eu/resource/cellar/72371ad8-5d52-489b-bb5f-ec8300b06242.0018.03/DOC_1#E0015)) e (CE) n.º 2870/2000 ([^16^](http://publications.europa.eu/resource/cellar/72371ad8-5d52-489b-bb5f-ec8300b06242.0018.03/DOC_1#E0016)) da Comissão.
+2. Continuam a ser aplicáveis os Regulamentos (CEE) n.º 2009/92 ([^14^](http://publications.europa.eu/resource/cellar/0038f344-101a-4205-91e6-598b5ea58e11.0018.03/DOC_1#E0014)), (CE) n.º 1267/94 ([^15^](http://publications.europa.eu/resource/cellar/0038f344-101a-4205-91e6-598b5ea58e11.0018.03/DOC_1#E0015)) e (CE) n.º 2870/2000 ([^16^](http://publications.europa.eu/resource/cellar/0038f344-101a-4205-91e6-598b5ea58e11.0018.03/DOC_1#E0016)) da Comissão.
