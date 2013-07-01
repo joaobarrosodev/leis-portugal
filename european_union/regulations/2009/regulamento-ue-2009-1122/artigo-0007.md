@@ -12,7 +12,7 @@ d) Data da última activação;
 
 e) Origem, nomeadamente no respeitante à atribuição (direito inicial ou reserva nacional), compra, arrendamento ou herança;
 
-f) Tipo de direito, nomeadamente direitos especiais previstos no artigo 44.º do Regulamento (CE) n.º 73/2009, direitos atribuídos em conformidade com o artigo 68.º, n.º 1, alínea c), do Regulamento (CE) n.º 73/2009 e direitos ao pagamento objecto da derrogação prevista no artigo 64.º, n.º 2, do Regulamento (CE) n.º 73/2009.
+f) Tipo de direito, nomeadamente direitos especiais, previstos no artigo 44.º do Regulamento (CE) n.º 73/2009, direitos ao pagamento provenientes da reserva nacional especial para a desminagem na Croácia, previstos no artigo 57.º-A, n.º 10, do Regulamento (CE) n.º 73/2009, direitos atribuídos em conformidade com o artigo 68.º, n.º 1, alínea c), do Regulamento (CE) n.º 73/2009 e direitos ao pagamento objeto da derrogação prevista no artigo 64.º, n.º 2, do Regulamento (CE) n.º 73/2009;
 
 g) Se for caso disso, restrições regionais.
 

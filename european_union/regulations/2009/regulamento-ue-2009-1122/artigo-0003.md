@@ -32,4 +32,10 @@ a) As terras ocupadas com pastagens permanentes são as terras declaradas como t
 
 b) A superfície agrícola total é a superfície agrícola total declarada pelos agricultores em 2007.
 
+7-A. No que respeita à Croácia, a proporção de referência é estabelecida do seguinte modo:
+
+a) As terras ocupadas com pastagens permanentes são as terras declaradas como tal pelos agricultores em 2013, em conformidade com o artigo 13.º, n.º 8, do presente regulamento.
+
+b) A superfície agrícola total é a superfície agrícola total declarada pelos agricultores em 2013.
+
 8. Caso existam elementos objectivos que demonstrem que a evolução da proporção não reflecte a evolução efectiva das terras ocupadas com pastagens permanentes, os Estados-Membros devem adaptar a proporção de referência. Nesses casos, a Comissão deve ser rapidamente informada da adaptação efectuada e da justificação para essa adaptação.

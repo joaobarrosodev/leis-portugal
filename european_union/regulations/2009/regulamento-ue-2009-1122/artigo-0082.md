@@ -12,7 +12,7 @@ c) «Cessionário»: o agricultor a quem é cedida a exploração.
 
 3. As ajudas pedidas pelo cedente serão concedidas ao cessionário sempre que:
 
-a) Num período, contado a partir da cedência, a definir pelos Estados-Membros, o cessionário informe a autoridade competente da cedência e requeira o pagamento das ajudas;
+a) [**►C1**](http://publications.europa.eu/resource/celex/32009R1122R%2805%29) Num período, a determinar pelos Estados-Membros, o cessionário informe a autoridade competente da cedência e requeira o pagamento das ajudas;**◄**
 
 b) O cessionário apresente as provas exigidas pela autoridade competente;
 
