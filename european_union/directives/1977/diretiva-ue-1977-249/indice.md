@@ -22,10 +22,10 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/dec7c8d6-0072-4c49-8416-a72c939bb6c9.0017.03/DOC_1#src.E0001)) JO n.º C 103 de 5. 10. 1972, p. 19.
+> ([^1^](http://publications.europa.eu/resource/cellar/8aec1914-fe82-4a3a-89cf-5df7bf6f2d82.0018.02/DOC_1#src.E0001)) JO n.º C 103 de 5.10.1972, p. 19.
 
-> JO n.º C 53 de 8. 3. 1976, p. 33.
+> JO n.º C 53 de 8.3.1976, p. 33.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/dec7c8d6-0072-4c49-8416-a72c939bb6c9.0017.03/DOC_1#src.E0002)) JO n.º C 36 de 28. 3. 1970, p. 37.
+> ([^2^](http://publications.europa.eu/resource/cellar/8aec1914-fe82-4a3a-89cf-5df7bf6f2d82.0018.02/DOC_1#src.E0002)) JO n.º C 36 de 28.3.1970, p. 37.
 
-> JO n.º C 50 de 4. 3. 1976, p. 17.
+> JO n.º C 50 de 4.3.1976, p. 17.

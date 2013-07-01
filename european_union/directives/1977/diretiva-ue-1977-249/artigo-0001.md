@@ -38,5 +38,7 @@ Não obstante o disposto na presente directiva, os Estados-membros podem reserva
 | Eslováquia | Advokát/Komerčný právnik, |
 | [▼M1](http://publications.europa.eu/resource/celex/32006L0100) |  |
 | Bulgária: | Aдвокат, |
-| Roménia: | Avocat. |
+| Roménia: | Avocat, |
+| [▼M2](http://publications.europa.eu/resource/celex/32013L0025) |  |
+| Croácia: | Odvjetnik/Odvjetnica. |
 | [▼B](http://publications.europa.eu/resource/celex/31977L0249) |  |

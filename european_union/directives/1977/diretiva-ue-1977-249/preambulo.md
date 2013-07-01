@@ -10,9 +10,9 @@ Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomead
 
 Tendo em conta a proposta da Comissão,
 
-Tendo em conta o parecer do Parlamento Europeu ([^1^](http://publications.europa.eu/resource/cellar/dec7c8d6-0072-4c49-8416-a72c939bb6c9.0017.03/DOC_1#E0001)),
+Tendo em conta o parecer do Parlamento Europeu ([^1^](http://publications.europa.eu/resource/cellar/8aec1914-fe82-4a3a-89cf-5df7bf6f2d82.0018.02/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/dec7c8d6-0072-4c49-8416-a72c939bb6c9.0017.03/DOC_1#E0002)),
+Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/8aec1914-fe82-4a3a-89cf-5df7bf6f2d82.0018.02/DOC_1#E0002)),
 
 Considerando que, em aplicação do Tratado, toda e qualquer restrição em matéria de prestação de serviços em razão da nacionalidade ou da residência está proibida desde o termo do período de transição;
 
