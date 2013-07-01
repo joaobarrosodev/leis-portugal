@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2002-07-09 | Regulamento (CE) n.° 1221/2002 do Parlamento Europeu e do Conselho, de 10 de Junho de 2002 |
+| 2013-07-01 | REGULAMENTO (UE) N. o 517/2013 |
