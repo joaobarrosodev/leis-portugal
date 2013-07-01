@@ -168,7 +168,7 @@ Nos casos em que um resíduo específico ou uma determinada mistura de resíduos
 |  | B2100; B2110 |  |  |
 | da rubrica B2120: resíduos de soluções ácidas e básicas que contenham substâncias especificadas pela Bielorrússia | da rubrica B2120: todos os resíduos, excepto os resíduos de soluções ácidas e básicas que contenham substâncias especificadas pela Bielorrússia |  |  |
 |  |  | B2130 |  |
-|  | da rubrica B3010: — Sucatas plásticas dos seguintes polímeros e co-polímeros não halogenados:— — etileno — estireno — polipropileno — tereftalato de polietileno — acrilonitrilo — butadieno — poliamidas — tereftalato de polibutileno — policarbonatos — polímeros acrílicos — poliuretano (isento de CFC) — polimetacrilato de metilo — álcool polivinílico — polivinilibutiral — acetato de polivinilo — Resíduos curados de resinas ou produtos de condensação | da rubrica B3010: — Sucatas plásticas dos seguintes polímeros e co-polímeros não halogenados:— — poliacetais — poliéteres — sulfuretos de polifenileno — alcanos C10-C13 (plastificante) — polisiloxanos— — Os seguintes resíduos de polímeros fluoretados [(^1^)](http://publications.europa.eu/resource/cellar/8d590bbf-15dc-439d-973b-bfd828eecb0c.0018.03/DOC_1#E0003):— — perfluoroetileno/propileno (FEP) — perfluoroalcoxialcanos — tetrafluoroetileno/éter perfluorovinílico (PFA) — tetrafluoroetileno/éter perfluorometilvinílico (MFA) — polifluoreto de vinilo (PVF) — polifluoreto de vinilideno (PVDF) |  |
+|  | da rubrica B3010: — Sucatas plásticas dos seguintes polímeros e co-polímeros não halogenados:— — etileno — estireno — polipropileno — tereftalato de polietileno — acrilonitrilo — butadieno — poliamidas — tereftalato de polibutileno — policarbonatos — polímeros acrílicos — poliuretano (isento de CFC) — polimetacrilato de metilo — álcool polivinílico — polivinilibutiral — acetato de polivinilo — Resíduos curados de resinas ou produtos de condensação | da rubrica B3010: — Sucatas plásticas dos seguintes polímeros e co-polímeros não halogenados:— — poliacetais — poliéteres — sulfuretos de polifenileno — alcanos C10-C13 (plastificante) — polisiloxanos— — Os seguintes resíduos de polímeros fluoretados [(^1^)](http://publications.europa.eu/resource/cellar/6dcf984d-b40e-11e3-86f9-01aa75ed71a1.0018.04/DOC_1#E0003):— — perfluoroetileno/propileno (FEP) — perfluoroalcoxialcanos — tetrafluoroetileno/éter perfluorovinílico (PFA) — tetrafluoroetileno/éter perfluorometilvinílico (MFA) — polifluoreto de vinilo (PVF) — polifluoreto de vinilideno (PVDF) |  |
 |  |  | B3020 |  |
 |  | da rubrica B3030: — Resíduos de lã ou de pêlos finos ou grosseiros de animais, incluindo resíduos de fios mas com exclusão de farrapos | da rubrica B3030: todos os outros resíduos |  |
 |  |  | B3035 |  |
@@ -324,35 +324,8 @@ Nos casos em que um resíduo específico ou uma determinada mistura de resíduos
 | --- | --- | --- | --- |
 |  | Todos os resíduos enumerados no anexo III e as misturas de resíduos enumeradas no anexo III-A do Regulamento (CE) n.º 1013/2006 |  |  |
 
-| a) | b) | c) | d) |
+| a | b | c | d |
 | --- | --- | --- | --- |
-|  |  |  | B1010 |
-|  |  |  | B1031 |
-|  |  |  | B1050 |
-|  |  |  | B1070; B1080 |
-|  |  |  | B1115 |
-|  |  |  | B1250 |
-|  |  |  | B2060 |
-|  |  |  | B2130 |
-|  |  |  | B3010 |
-|  |  |  | B3030 |
-|  |  |  | B3035 |
-|  |  |  | B3060; B3065 |
-|  |  |  | GB040 71122620 302620 90 |
-|  |  |  | GC010 |
-|  |  |  | GC020 |
-|  |  |  | GC030 |
-|  |  |  | GC050 |
-|  |  |  | GE020 ex70 01ex70 19 39 |
-|  |  |  | GF010 |
-|  |  |  | GG030 |
-|  |  |  | GG040 |
-|  |  |  | GH013 3915 30ex39 04 10-40 |
-|  |  |  | GN010 |
-|  |  |  | GN020 |
-|  |  |  | GN030 |
-|  |  | todos os outros resíduos enumerados no anexo III do Regulamento (CE) n.º 1013/2006 |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32012R0674) |  |  |  |
 |  | Todos os resíduos enumerados no anexo III e as misturas de resíduos enumeradas no anexo III-A do Regulamento (CE) n.º 1013/2006 |  |  |
 
 | a | b | c | d |
@@ -475,10 +448,6 @@ Nos casos em que um resíduo específico ou uma determinada mistura de resíduos
 |  | GN020 |  |  |
 |  | GN030 |  |  |
 
-| a | b | c | d |
-| --- | --- | --- | --- |
-|  |  |  | Todos os resíduos enumerados no anexo III e as misturas de resíduos enumeradas no anexo III-A do Regulamento (CE) n.º 1013/2006 |
-
 | a) | b) | c) | d) |
 | --- | --- | --- | --- |
 |  |  | todos os resíduos enumerados no anexo III do Regulamento (CE) n.º 1013/2006 |  |
@@ -571,20 +540,8 @@ Nos casos em que um resíduo específico ou uma determinada mistura de resíduos
 |  |  |  | GN020 |
 |  |  |  | GN030 |
 
-| a) | b) | c) | d) |
+| a | b | c | d |
 | --- | --- | --- | --- |
-|  | B1010-B3020 |  |  |
-| From B3030: — Artefactos de matérias têxteis, calçado, chapéus e artefactos de uso semelhante, usados | Da rubrica B3030: todos os outros resíduos |  |  |
-|  | B3035 |  |  |
-| B3040 |  |  |  |
-|  | B3050-B3070 |  |  |
-| B3080 |  |  |  |
-|  | B3090-B4030 |  |  |
-|  | GB040 |  |  |
-| GC010 |  |  |  |
-| GC020 |  |  |  |
-|  | GC030-GN030 |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32012R0674) |  |  |  |
 |  |  |  | Todos os resíduos enumerados no anexo III e as misturas de resíduos enumeradas no anexo III-A do Regulamento (CE) n.º 1013/2006 |
 
 | a | b | c | d |
@@ -775,7 +732,7 @@ Nos casos em que um resíduo específico ou uma determinada mistura de resíduos
 |  | B1150 - B2030 |  | B1150 - B2030 |
 | da rubrica B2040: todos os outros resíduos | da rubrica B2040: — Escória proveniente da produção de cobre, quimicamente estabilizada, com um teor de ferro superior a 20 % e transformada de acordo com especificações industriais (por exemplo, DIN 4301 e DIN 8201), utilizada principalmente na construção e como abrasivo |  | B2040 |
 | B2060 - B2130 |  |  | B2060 - B2130 |
-| da rubrica B3010: — Sucatas plásticas dos seguintes polímeros e co-polímeros não halogenados:— — álcool polivinílico — polivinilibutira — acetato de polivinilo — Resíduos curados de resinas ou produtos de condensação — Os seguintes resíduos de polímeros fluoretados [(^1^)](http://publications.europa.eu/resource/cellar/8d590bbf-15dc-439d-973b-bfd828eecb0c.0018.03/DOC_1#E0004):— — perfluoroetileno/propileno (FEP) — perfluoroalcoxialcanos — tetrafluoroetileno/éter perfluorovinílico (PFA) — tetrafluoroetileno/éter perfluorometilvinílico (MFA) — polifluoreto de vinilo (PVF) — polifluoreto de vinilideno (PVDF) | da rubrica B3010: — Sucatas plásticas dos seguintes polímeros e co-polímeros não halogenados:— — etileno — estireno — polipropileno — tereftalato de polietileno — acrilonitrilo — butadieno — poliacetais — poliamidas — tereftalato de polibutileno — policarbonatos — poliéteres — sulfuretos de polifenilen — polímeros acrílicos — alcanos C10-C13 (plastificante) — poliuretano (isento de CFC) — polisiloxanos — polimetacrilato de metilo |  | B3010: |
+| da rubrica B3010: — Sucatas plásticas dos seguintes polímeros e co-polímeros não halogenados:— — álcool polivinílico — polivinilibutira — acetato de polivinilo — Resíduos curados de resinas ou produtos de condensação — Os seguintes resíduos de polímeros fluoretados [(^1^)](http://publications.europa.eu/resource/cellar/6dcf984d-b40e-11e3-86f9-01aa75ed71a1.0018.04/DOC_1#E0004):— — perfluoroetileno/propileno (FEP) — perfluoroalcoxialcanos — tetrafluoroetileno/éter perfluorovinílico (PFA) — tetrafluoroetileno/éter perfluorometilvinílico (MFA) — polifluoreto de vinilo (PVF) — polifluoreto de vinilideno (PVDF) | da rubrica B3010: — Sucatas plásticas dos seguintes polímeros e co-polímeros não halogenados:— — etileno — estireno — polipropileno — tereftalato de polietileno — acrilonitrilo — butadieno — poliacetais — poliamidas — tereftalato de polibutileno — policarbonatos — poliéteres — sulfuretos de polifenilen — polímeros acrílicos — alcanos C10-C13 (plastificante) — poliuretano (isento de CFC) — polisiloxanos — polimetacrilato de metilo |  | B3010: |
 |  | B3020 - B3130 |  | B3020 - B3130 |
 | B3140 |  |  | B3140 |
 |  | B4010 - B4030 |  | B4010 - B4030 |
@@ -892,7 +849,7 @@ Nos casos em que um resíduo específico ou uma determinada mistura de resíduos
 |  |  |  | B2010 - B2020 |
 |  | da rubrica B2030: — Fibras com base cerâmica não especificadas nem incluídas noutra rubrica da presente lista |  | da rubrica B2030: — Resíduos e escórias de «cermet» (compósito cerâmica/metal) |
 |  | B2040 - B2130 |  |  |
-|  | da rubrica B3010: — Sucatas plásticas dos seguintes polímeros e co-polímeros não halogenados:— — estireno — butadieno — poliacetais — poliamidas — tereftalato de polibutileno — policarbonatos — poliéteres — sulfuretos de polifenileno — polímeros acrílicos — lcanos C10-C13 (plastificante) — polisiloxanos — polimetacrilato de metilo — polivinilibutiral — acetato de polivinilo — Os seguintes resíduos de polímeros fluoretados [(^1^)](http://publications.europa.eu/resource/cellar/8d590bbf-15dc-439d-973b-bfd828eecb0c.0018.03/DOC_1#E0005):— — perfluoroetileno/propileno (FEP) — perfluoroalcoxialcanos — tetrafluoroetileno/éter perfluorovinílico (PFA) — tetrafluoroetileno/éter perfluorometilvinílico (MFA) — polifluoreto de vinilo (PVF) — polifluoreto de vinilideno (PVDF) |  | da rubrica B3010 — Sucatas plásticas dos seguintes polímeros e co polímeros não halogenados:— — etileno — polipropileno — tereftalato de polietileno — acrilonitrilo — poliuretano (isento de CFC) — álcool polivinílico — Resíduos curados de resinas ou produtos de condensação |
+|  | da rubrica B3010: — Sucatas plásticas dos seguintes polímeros e co-polímeros não halogenados:— — estireno — butadieno — poliacetais — poliamidas — tereftalato de polibutileno — policarbonatos — poliéteres — sulfuretos de polifenileno — polímeros acrílicos — lcanos C10-C13 (plastificante) — polisiloxanos — polimetacrilato de metilo — polivinilibutiral — acetato de polivinilo — Os seguintes resíduos de polímeros fluoretados [(^1^)](http://publications.europa.eu/resource/cellar/6dcf984d-b40e-11e3-86f9-01aa75ed71a1.0018.04/DOC_1#E0005):— — perfluoroetileno/propileno (FEP) — perfluoroalcoxialcanos — tetrafluoroetileno/éter perfluorovinílico (PFA) — tetrafluoroetileno/éter perfluorometilvinílico (MFA) — polifluoreto de vinilo (PVF) — polifluoreto de vinilideno (PVDF) |  | da rubrica B3010 — Sucatas plásticas dos seguintes polímeros e co polímeros não halogenados:— — etileno — polipropileno — tereftalato de polietileno — acrilonitrilo — poliuretano (isento de CFC) — álcool polivinílico — Resíduos curados de resinas ou produtos de condensação |
 |  |  |  | B3020 - B3050 |
 |  | da rubrica B3060: todos os outros resíduos |  | da rubrica B3060: — Cascas, películas e outros desperdícios de cacau |
 |  |  |  | B3065 |
@@ -916,10 +873,6 @@ Nos casos em que um resíduo específico ou uma determinada mistura de resíduos
 | --- | --- | --- | --- |
 |  | Todos os resíduos enumerados no anexo III e as misturas de resíduos enumeradas no anexo III-A do Regulamento (CE) n.º 1013/2006 |  |  |
 
-| a) | b) | c) | d) |
-| --- | --- | --- | --- |
-|  |  |  | B3020 |
-
 | a | b | c | d |
 | --- | --- | --- | --- |
 | Entradas de resíduos individuais |  |  |  |
@@ -939,6 +892,10 @@ Nos casos em que um resíduo específico ou uma determinada mistura de resíduos
 | GC010 |  |  |  |
 | GC020 |  |  |  |
 |  | todos os outros resíduos enumerados no anexo III do Regulamento (CE) n.º 1013/2006 |  |  |
+
+| a) | b) | c) | d) |
+| --- | --- | --- | --- |
+|  |  |  | B3020 |
 
 | a | b | c | d |
 | --- | --- | --- | --- |
@@ -967,35 +924,8 @@ Nos casos em que um resíduo específico ou uma determinada mistura de resíduos
 |  | da rubrica B3065: Resíduos de gorduras e óleos de origem animal (por exemplo, óleos de fritar), desde que não apresentem características do anexo III da Convenção de Basileia (substâncias perigosas) |  | da rubrica B3065: Resíduos de gorduras e óleos de origem vegetal (por exemplo, óleos de fritar), desde que não apresentem características do anexo III da Convenção de Basileia (substâncias perigosas) |
 |  |  |  | todos os outros resíduos enumerados no anexo III do Regulamento (CE) n.º 1013/2006 |
 
-| a) | b) | c) | d) |
+| a | b | c | d |
 | --- | --- | --- | --- |
-|  | B1010 - B1030 |  |  |
-| B1031 |  |  |  |
-|  | B1040 - B1080 |  |  |
-| B1090 |  |  |  |
-| da rubrica B1100: — Escórias que contenham zinco:— — Escórias de galvanização a quente (processo descontínuo) (> 92 % Zn) — Resíduos da escumação de zinco — Alumínio escumado (ou espumas), com exclusão das escórias salinas — Resíduos de revestimentos refractários, incluindo cadinhos, provenientes da fundição de cobre — Escórias do processamento de metais preciosos para refinação — Escórias de estanho contendo tântalo com menos de 0,5 % de estanho | da rubrica B1110: — Mates de galvanização — Escórias que contenham zinco:— — Mates de superfície de galvanização (> 90 % Zn) — Mates de fundo de galvanização (> 92 % Zn) — Escórias de fundição sob pressão (> 85 % Zn) |  |  |
-| da rubrica B1120: todos os outros resíduos | da rubrica B1120: — Manganésio — Ferro — Zinco |  |  |
-| B1130 - B2130 |  |  |  |
-|  | B3010 |  |  |
-| B3020 |  |  |  |
-| da rubrica B3030: — Estopas e resíduos (incluindo resíduos de fios e farrapos) de cânhamo (*Cannabis sativa L.*) — Trapos, resíduos de cordel, cordagens, corda e cabos usados e artigos fabricados com cordel, cordagens, corda e cabos têxteis já gastos, não triados | da rubrica B3030: todos os outros resíduos |  |  |
-| B3035 - B3130 |  |  |  |
-|  | B3140 |  |  |
-| B4010 - B4030 |  |  |  |
-| GB040 71122620 302620 90 |  |  |  |
-| GC010 |  |  |  |
-| GC020 |  |  |  |
-| GC030 |  |  |  |
-| GC050 |  |  |  |
-| GE020 ex70 01ex70 19 39 |  |  |  |
-| GF010 |  |  |  |
-| GG030 |  |  |  |
-| GG040 |  |  |  |
-| GH013 3915 30ex39 04 10-40 |  |  |  |
-| GN010 |  |  |  |
-| GN020 |  |  |  |
-| GN030 |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32012R0674) |  |  |  |
 | Entradas de resíduos individuais |  |  |  |
 | Todos os resíduos enumerados no anexo III do Regulamento (CE) n.º 1013/2006 |  |  |  |
 
