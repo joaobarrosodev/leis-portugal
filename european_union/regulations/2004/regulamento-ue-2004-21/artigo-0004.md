@@ -1,6 +1,6 @@
 ###### Artigo 4.º
 
-1. Todos os animais de uma exploração nascidos após 9 de Julho de 2005[**►M1**](http://publications.europa.eu/resource/celex/32006R1791) ou, para a Bulgária e a Roménia, a partir da data da adesão,**◄** devem ser identificados em conformidade com o n.º 2, num prazo a determinar pelo Estado-Membro, a partir do nascimento do animal e, em qualquer caso, antes de este deixar a exploração em que nasceu. Esse prazo não pode exceder seis meses.
+1. Todos os animais de uma exploração nascidos após 9 de Julho de 2005 [**►M7**](http://publications.europa.eu/resource/celex/32013R0517) ou, para a Bulgária, a Roménia e a Croácia, a partir da data da adesão,**◄** devem ser identificados em conformidade com o n.º 2, num prazo a determinar pelo Estado-Membro, a partir do nascimento do animal e, em qualquer caso, antes de este deixar a exploração em que nasceu. Esse prazo não pode exceder seis meses.
 
 Em derrogação deste requisito, os Estados-Membros podem alargar esse prazo, mas sem que ultrapasse nove meses no caso dos animais criados em regime extensivo ou ao ar livre. Os Estados-Membros em questão devem informar a Comissão da derrogação concedida. Se necessário, podem ser adoptadas normas de execução nos termos do n.º 2 do artigo 13.º
 
@@ -14,7 +14,7 @@ d) Os Estados-Membros que instaurarem o sistema referido na alínea c) devem sol
 
 3. Contudo, para os animais destinados ao abate antes da idade de 12 meses e que não se destinem a trocas comerciais intracomunitárias nem à exportação para países terceiros, a autoridade competente pode autorizar o método de identificação descrito no ponto 7 da parte A do anexo, em alternativa aos meios de identificação referidos no n.º 2.
 
-4. Qualquer animal importado de um país terceiro que tenha sido sujeito após 9 de Julho de 2005[**►M1**](http://publications.europa.eu/resource/celex/32006R1791) ou, para a Bulgária e a Roménia, a partir da data da adesão,**◄** aos controlos previstos na Directiva 91/496/CEE e permaneça no território da Comunidade deve ser identificado, em conformidade com o n.º 2, na exploração de destino em que é praticada uma actividade de criação, num prazo, a determinar pelo Estado-Membro, que não pode exceder 14 dias, após a realização dos referidos controlos e, de qualquer forma, antes de deixar a exploração.
+4. Qualquer animal importado de um país terceiro que tenha sido sujeito após 9 de Julho de 2005 [**►M7**](http://publications.europa.eu/resource/celex/32013R0517) ou, para a Bulgária, a Roménia e a Croácia, a partir da data da adesão,**◄** aos controlos previstos na Directiva 91/496/CEE e permaneça no território da Comunidade deve ser identificado, em conformidade com o n.º 2, na exploração de destino em que é praticada uma actividade de criação, num prazo, a determinar pelo Estado-Membro, que não pode exceder 14 dias, após a realização dos referidos controlos e, de qualquer forma, antes de deixar a exploração.
 
 A identificação inicial estabelecida pelo país terceiro deve ser inscrita no registo da exploração previsto no artigo 5.º, juntamente com o código de identificação atribuído pelo Estado-Membro de destino.
 

@@ -1,6 +1,6 @@
 ###### Artigo 13.º
 
-1. A Comissão é assistida pelo Comité Permanente da Cadeia Alimentar e da Saúde Animal instituído pelo Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/7d6642ab-bb8b-466c-9fae-304fbd133c64.0018.03/DOC_1#E0014)), a seguir designado «comité».
+1. A Comissão é assistida pelo Comité Permanente da Cadeia Alimentar e da Saúde Animal instituído pelo Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/8b1ebaf6-2fc5-449a-a25a-f7dfe32a52c8.0018.04/DOC_2#E0014)), a seguir designado «comité».
 
 2. Sempre que se faça referência ao presente número, são aplicáveis os artigos 5.º e 7.º da Decisão 1999/468/CE.
 

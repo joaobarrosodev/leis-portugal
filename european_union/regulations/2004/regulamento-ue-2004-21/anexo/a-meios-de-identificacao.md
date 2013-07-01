@@ -10,7 +10,7 @@ c) Ser de fácil remoção da cadeia alimentar.
 
 2. Os meios de identificação devem ostentar um código que faculte a seguinte informação, pela ordem indicada:
 
-a) O código alfabético de duas letras ou o código numérico de três dígitos ([^18^](http://publications.europa.eu/resource/cellar/7d6642ab-bb8b-466c-9fae-304fbd133c64.0018.03/DOC_1#E0018)), em conformidade com a norma ISO 3166, do Estado-Membro no qual se encontra a exploração onde o animal foi primeiro identificado («código do país»);
+a) O código alfabético de duas letras ou o código numérico de três dígitos ([^18^](http://publications.europa.eu/resource/cellar/8b1ebaf6-2fc5-449a-a25a-f7dfe32a52c8.0018.04/DOC_2#E0018)), em conformidade com a norma ISO 3166, do Estado-Membro no qual se encontra a exploração onde o animal foi primeiro identificado («código do país»);
 
 b) Um código animal individual com um máximo de 12 dígitos.
 
@@ -68,8 +68,8 @@ b) A marca auricular deve ser de material inalterável, infalsificável e facilm
 
 c) A marca auricular deve conter, pelo menos, as seguintes informações:
 
-i) o código do país de duas letras [(18)](http://publications.europa.eu/resource/cellar/7d6642ab-bb8b-466c-9fae-304fbd133c64.0018.03/DOC_1#E0018), bem como
+i) o código do país de duas letras [(18)](http://publications.europa.eu/resource/cellar/8b1ebaf6-2fc5-449a-a25a-f7dfe32a52c8.0018.04/DOC_2#E0018), bem como
 
 ii) o código de identificação da exploração de nascimento ou um código animal individual a partir do qual se possa determinar a exploração de nascimento.
 
-8. Em derrogação ao requisito de identificação previsto no artigo 4.º, n.º 1, a autoridade competente pode decidir que o disposto na secção A não se aplica a ovinos e caprinos que sejam mantidos nos jardins zoológicos aprovados em conformidade com o artigo 13.º, n.º 2, da Directiva 92/65/CEE do Conselho ([^19^](http://publications.europa.eu/resource/cellar/7d6642ab-bb8b-466c-9fae-304fbd133c64.0018.03/DOC_1#E0019)), ou transportados entre esses zoos, desde que os animais sejam individualmente identificados e rastreáveis.
+8. Em derrogação ao requisito de identificação previsto no artigo 4.º, n.º 1, a autoridade competente pode decidir que o disposto na secção A não se aplica a ovinos e caprinos que sejam mantidos nos jardins zoológicos aprovados em conformidade com o artigo 13.º, n.º 2, da Directiva 92/65/CEE do Conselho ([^19^](http://publications.europa.eu/resource/cellar/8b1ebaf6-2fc5-449a-a25a-f7dfe32a52c8.0018.04/DOC_2#E0019)), ou transportados entre esses zoos, desde que os animais sejam individualmente identificados e rastreáveis.

@@ -1,6 +1,6 @@
 ### B. REGISTO DA EXPLORAÇÃO
 
-1. Desde 9 de Julho de 2005, o registo da exploração deve conter, pelo menos, as seguintes informações:
+1. Desde 9 de Julho de 2005 [**►M7**](http://publications.europa.eu/resource/celex/32013R0517) ou, para a Croácia, a partir da data da adesão,**◄** o registo da exploração deve conter, pelo menos, as seguintes informações:
 
 a) O código de identificação da exploração;
 

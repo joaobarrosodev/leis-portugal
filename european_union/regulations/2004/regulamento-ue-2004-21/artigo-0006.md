@@ -1,6 +1,6 @@
 ###### Artigo 6.º
 
-1. A partir de 9 de Julho de 2005[**►M1**](http://publications.europa.eu/resource/celex/32006R1791) ou, para a Bulgária e a Roménia, a partir da data da adesão,**◄** sempre que um animal seja deslocado no território nacional entre duas explorações distintas, deve ser acompanhado de um documento de circulação baseado num modelo estabelecido pela autoridade competente, que contenha no mínimo as informações constantes da parte C do anexo, e preenchido pelo detentor caso a autoridade competente não o tenha feito.
+1. A partir de 9 de Julho de 2005 [**►M7**](http://publications.europa.eu/resource/celex/32013R0517) ou, para a Bulgária, a Roménia e a Croácia, a partir da data da adesão,**◄** sempre que um animal seja deslocado no território nacional entre duas explorações distintas, deve ser acompanhado de um documento de circulação baseado num modelo estabelecido pela autoridade competente, que contenha no mínimo as informações constantes da parte C do anexo, e preenchido pelo detentor caso a autoridade competente não o tenha feito.
 
 2. Os Estados-Membros podem aditar ou mandar aditar ao documento de circulação referido no n.º 1 informações complementares das constantes na parte C do anexo.
 

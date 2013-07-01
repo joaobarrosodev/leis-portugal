@@ -16,7 +16,7 @@ f) A data de partida;
 
 g) A assinatura do detentor.
 
-2. A partir de 1 de Janeiro de 2011, o detentor da exploração de partida deve registar no documento de circulação o código de identificação individual de cada animal identificado em conformidade com os pontos 1 a 6 da parte A, antes do início da circulação.
+2. A partir de 1 de Janeiro de 2011 [**►M7**](http://publications.europa.eu/resource/celex/32013R0517) ou, para a Croácia, a partir da data da adesão,**◄** o detentor da exploração de partida deve registar no documento de circulação o código de identificação individual de cada animal identificado em conformidade com os pontos 1 a 6 da parte A, antes do início da circulação.
 
 a) Os animais não são transportados nos mesmos meios de transporte que animais de outras explorações, excepto se os lotes de animais estiverem fisicamente separados uns dos outros;
 
