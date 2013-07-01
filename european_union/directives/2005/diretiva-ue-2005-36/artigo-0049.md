@@ -10,6 +10,8 @@ a) 1 de Janeiro de 1995 para a Áustria, a Finlândia e a Suécia;
 
 b) 1 de Maio de 2004 para a República Checa, a Estónia, Chipre, a Letónia, a Lituânia, a Hungria, Malta, a Polónia, a Eslovénia e a Eslováquia;
 
+b-A) 1 de julho de 2013 para a Croácia;
+
 c) 5 de Agosto de 1987 para os outros Estados-Membros.
 
 [**►C2**](http://publications.europa.eu/resource/celex/32005L0036R%2803%29) Os certificados referidos no primeiro parágrafo atestam que o seu titular**◄** foi autorizado a usar o título profissional de arquitecto o mais tardar nessa data e se dedicou efectivamente, no âmbito dessas regras, às actividades em causa durante, pelo menos, três anos consecutivos no decurso dos cinco que precederam a emissão do certificado.

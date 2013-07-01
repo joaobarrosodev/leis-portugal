@@ -13,6 +13,9 @@
 | Ελλάς | Πτυχίo Κτηvιατρικής | Πανεπιστήμιο Θεσσαλονίκης και Θεσσαλίας |  | 1 de Janeiro de 1981 |
 | España | Título de Licenciado en Veterinaria | — Ministerio de Educación y Cultura — El rector de una universidad |  | 1 de Janeiro de 1986 |
 | France | Diplôme d'Etat de docteur vétérinaire |  |  | 21 de Dezembro de 1980 |
+| [▼M8](http://publications.europa.eu/resource/celex/32013L0025) |  |  |  |  |
+| Hrvatska | Diploma «doktor veterinarske medicine/doktorica veterinarske medicine» | Veterinarski fakultet Sveučilišta u Zagrebu |  | 1 de julho de 2013 |
+| [▼B](http://publications.europa.eu/resource/celex/32005L0036) |  |  |  |  |
 | Ireland | — Diploma of Bachelor in/of Veterinary Medicine (MVB) — Diploma of Membership of the Royal College of Veterinary Surgeons (MRCVS) |  |  | 21 de Dezembro de 1980 |
 | Italia | Diploma di laurea in medicina veterinaria | Università | Diploma di abilitazione all'esercizio della medicina veterinaria | 1 de Janeiro de 1985 |
 | Κύπρος | Πιστοποιητικό Εγγραφής Κτηνιάτρου | Κτηνιατρικό Συμβούλιο |  | 1 de Maio de 2004 |

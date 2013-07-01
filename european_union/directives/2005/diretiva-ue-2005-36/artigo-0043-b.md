@@ -1,0 +1,3 @@
+###### Artigo 43.º-B
+
+Os direitos adquiridos em relação aos títulos de parteira não são aplicáveis aos seguintes títulos obtidos na Croácia antes de 1 de Julho de 2013: viša medicinska sestra ginekološko– opstetričkog smjera (enfermeira de nível superior especializada em ginecologia e obstetrícia), medicinska sestra ginekološkoopstetričkog smjera (enfermeira especializada em ginecologia e obstetrícia), viša medicinska sestra primaljskog smjera (enfermeira de nível superior com diploma de parteira), medicinska sestra primaljskog smjera (enfermeira com diploma de parteira), ginekološkoopstetrička primalja (parteira com formação em ginecologia e obstetrícia) e primalja (parteira).

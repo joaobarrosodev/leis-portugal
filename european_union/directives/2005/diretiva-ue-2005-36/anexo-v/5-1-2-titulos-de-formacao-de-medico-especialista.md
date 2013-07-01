@@ -17,6 +17,9 @@
 | 2. Attestation de médecin spécialiste qualifié | 2. Conseil de l'Ordre des médecins |  |  |
 | 3. Certificat d'études spéciales de médecine | 3. Universités |  |  |
 | 4. Diplôme d'études spécialisées ou spécialisation complémentaire qualifiante de médecine | 4. Universités |  |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32013L0025) |  |  |  |
+| Hrvatska | Diploma o specijalističkom usavršavanju | Ministarstvo nadležno za zdravstvo | 1 de julho de 2013 |
+| [▼B](http://publications.europa.eu/resource/celex/32005L0036) |  |  |  |
 | Ireland | Certificate of Specialist doctor | Competent authority | 20 de Dezembro de 1976 |
 | Italia | Diploma di medico specialista | Università | 20 de Dezembro de 1976 |
 | Κύπρος | Πιστοποιητικό Αναγνώρισης Ειδικότητας | Ιατρικό Συμβούλιο | 1 de Maio de 2004 |

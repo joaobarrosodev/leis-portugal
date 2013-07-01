@@ -16,6 +16,9 @@
 | 3. Πτυχίο Μαίας Ανωτέρας Σχολής Μαιών | 3. Υπουργείο Υγείας και Πρόνοιας |  |  |  |
 | España | — Título de Matrona — Título de Asistente obstétrico (matrona) — Título de Enfermería obstétrica-ginecológica | Ministerio de Educación y Cultura | — Matrona — Asistente obstétrico | 1 de Janeiro de 1986 |
 | France | Diplôme de sage-femme | L'Etat | Sage-femme | 23 de Janeiro de 1983 |
+| [▼M8](http://publications.europa.eu/resource/celex/32013L0025) |  |  |  |  |
+| Hrvatska | Svjedodžba «prvostupnik (*baccalaureus)* primaljstva/sveučilišna prvostupnica *(baccalaurea*) primaljstva» | — Medicinski fakulteti sveučilišta u Republici Hrvatskoj — Sveučilišta u Republici Hrvatskoj — Veleučilišta i visoke škole u Republici Hrvatskoj | prvostupnik *(baccalaureus)* primaljstva/prvostupnica *(baccalaurea)* primaljstva | 1 de julho de 2013 |
+| [▼B](http://publications.europa.eu/resource/celex/32005L0036) |  |  |  |  |
 | Ireland | Certificate in Midwifery | An Board Altranais | Midwife | 23 de Janeiro de 1983 |
 | Italia | Diploma d'ostetrica | Scuole riconosciute dallo Stato | Ostetrica | 23 de Janeiro de 1983 |
 | Κύπρος | Δίπλωμα στο μεταβασικό πρόγραμμα Μαιευτικής | Νοσηλευτική Σχολή | Εγγεγραμμένη Μαία | 1 de Maio de 2004 |

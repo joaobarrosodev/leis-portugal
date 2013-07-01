@@ -13,6 +13,9 @@
 | Ελλάς | Άδεια άσκησης φαρμακευτικού επαγγέλματος | Νομαρχιακή Αυτοδιοίκηση |  | 1 de Outubro de 1987 |
 | España | Título de Licenciado en Farmacia | — Ministerio de Educación y Cultura — El rector de una universidad |  | 1 de Outubro de 1987 |
 | France | — Diplôme d'Etat de pharmacien — Diplôme d'Etat de docteur en pharmacie | Universités |  | 1 de Outubro de 1987 |
+| [▼M8](http://publications.europa.eu/resource/celex/32013L0025) |  |  |  |  |
+| Hrvatska | Diploma «magistar farmacije/magistra farmacije» | — Farmaceutsko–biokemijski fakultet Sveučilišta u Zagrebu — Medicinski fakultet Sveučilišta u Splitu — Kemijsko–tehnološki fakultet Sveučilišta u Splitu |  | 1 de julho de 2013 |
+| [▼B](http://publications.europa.eu/resource/celex/32005L0036) |  |  |  |  |
 | Ireland | Certificate of Registered Pharmaceutical Chemist |  |  | 1 de Outubro de 1987 |
 | Italia | Diploma o certificato di abilitazione all'esercizio della professione di farmacista ottenuto in seguito ad un esame di Stato | Università |  | 1 de Novembro de 1993 |
 | Κύπρος | Πιστοποιητικό Εγγραφής Φαρμακοποιού | Συμβούλιο Φαρμακευτικής |  | 1 de Maio de 2004 |

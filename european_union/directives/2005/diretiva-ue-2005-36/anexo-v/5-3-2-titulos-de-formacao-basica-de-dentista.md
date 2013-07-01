@@ -13,6 +13,9 @@
 | Ελλάς | Πτυχίo Οδovτιατρικής | Παvεπιστήμιo |  | Οδοντίατρος ή χειρούργος οδοντίατρος | 1 de Janeiro de 1981 |
 | España | Título de Licenciado en Odontología | El rector de una universidad |  | Licenciado en odontología | 1 de Janeiro de 1986 |
 | France | Diplôme d'Etat de docteur en chirurgie dentaire | Universités |  | Chirurgien-dentiste | 28 de Janeiro de 1980 |
+| [▼M8](http://publications.europa.eu/resource/celex/32013L0025) |  |  |  |  |  |
+| Hrvatska | Diploma «doktor dentalne medicine/doktorica dentalne medicine» | Fakulteti sveučilišta u Republici Hrvatskoj |  | doktor dentalne medicine/doktorica dentalne medicine | 1 de julho de 2013 |
+| [▼B](http://publications.europa.eu/resource/celex/32005L0036) |  |  |  |  |  |
 | Ireland | — Bachelor in Dental Science (B.Dent.Sc.) — Bachelor of Dental Surgery (BDS) — Licentiate in Dental Surgery (LDS) | — Universities — Royal College of Surgeons in Ireland |  | — Dentist — Dental practitioner — Dental surgeon | 28 de Janeiro de 1980 |
 | Italia | Diploma di laurea in Odontoiatria e Protesi Dentaria | Università | Diploma di abilitazione all'esercizio della professione di odontoiatra | Odontoiatra | 28 de Janeiro de 1980 |
 | Κύπρος | Πιστοποιητικό Εγγραφής Οδοντιάτρου | Οδοντιατρικό Συμβούλιο |  | Οδοντίατρος | 1 de Maio de 2004 |

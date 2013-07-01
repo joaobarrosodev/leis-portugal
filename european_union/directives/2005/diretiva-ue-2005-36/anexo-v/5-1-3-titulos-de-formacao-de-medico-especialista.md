@@ -12,6 +12,9 @@
 | Ελλάς | Αvαισθησιoλoγία | Χειρoυργική |
 | España | Anestesiología y Reanimación | Cirugía general y del aparato digestivo |
 | France | Anesthésiologie-Réanimation chirurgicale | Chirurgie générale |
+| [▼M8](http://publications.europa.eu/resource/celex/32013L0025) |  |  |
+| Hrvatska | Anesteziologija, reanimatologija i intenzivna medicina | Opća kirurgija |
+| [▼M1](http://publications.europa.eu/resource/celex/32006L0100) |  |  |
 | Ireland | Anaesthesia | Cirugía general |
 | Italia | Anestesia e rianimazione | Chirurgia generale |
 | Κύπρος | Αναισθησιολογία | Γενική Χειρουργική |
@@ -43,6 +46,9 @@
 | Ελλάς | Νευρoχειρoυργική | Μαιευτική-Γυvαικoλoγία |
 | España | Neurocirugía | Obstetricia y ginecología |
 | France | Neurochirurgie | Gynécologie — obstétrique |
+| [▼M8](http://publications.europa.eu/resource/celex/32013L0025) |  |  |
+| Hrvatska | Neurokirurgija | Ginekologija i opstetricija |
+| [▼M1](http://publications.europa.eu/resource/celex/32006L0100) |  |  |
 | Ireland | Neurosurgery | Obstetrics and gynaecology |
 | Italia | Neurochirurgia | Ginecologia e ostetricia |
 | Κύπρος | Νευροχειρουργική | Μαιευτική — Γυναικολογία |
@@ -74,6 +80,9 @@
 | Ελλάς | Παθoλoγία | Οφθαλμoλoγία |
 | España | Medicina interna | Oftalmología |
 | France | Médecine interne | Ophtalmologie |
+| [▼M8](http://publications.europa.eu/resource/celex/32013L0025) |  |  |
+| Hrvatska | Opća interna medicina | Oftalmologija i optometrija |
+| [▼M1](http://publications.europa.eu/resource/celex/32006L0100) |  |  |
 | Ireland | General medicine | Ophthalmic surgery |
 | Italia | Medicina interna | Oftalmologia |
 | Κύπρος | Παθoλoγία | Οφθαλμολογία |
@@ -105,6 +114,9 @@
 | Ελλάς | Ωτoριvoλαρυγγoλoγία | Παιδιατρική |
 | España | Otorrinolaringología | PediatrÍa y sus áreas especÍfIcas |
 | France | Oto-rhino-laryngologie | Pédiatrie |
+| [▼M8](http://publications.europa.eu/resource/celex/32013L0025) |  |  |
+| Hrvatska | Otorinolaringologija | Pedijatrija |
+| [▼M1](http://publications.europa.eu/resource/celex/32006L0100) |  |  |
 | Ireland | Otolaryngology | Paediatrics |
 | Italia | Otorinolaringoiatria | Pédiatria |
 | Κύπρος | Ωτορινολαρυγγολογία | Παιδιατρική |
@@ -136,6 +148,9 @@
 | Ελλάς | Φυματιoλoγία- Πvευμovoλoγία | Ουρoλoγία |
 | España | Neumología | Urología |
 | France | Pneumologie | Urologie |
+| [▼M8](http://publications.europa.eu/resource/celex/32013L0025) |  |  |
+| Hrvatska | Pulmologija | Urologija |
+| [▼M1](http://publications.europa.eu/resource/celex/32006L0100) |  |  |
 | Ireland | Respiratory medicine | Urology |
 | Italia | Malattie dell'apparato respiratorio | Urologia |
 | Κύπρος | Πνευμονολογία — Φυματιολογία | Ουρολογία |
@@ -167,6 +182,9 @@
 | Ελλάς | Ορθoπεδική | Παθoλoγική Αvατoμική |
 | España | Cirugía ortopédica y traumatología | Anatomía patológica |
 | France | Chirurgie orthopédique et traumatologie | Anatomie et cytologie pathologiques |
+| [▼M8](http://publications.europa.eu/resource/celex/32013L0025) |  |  |
+| Hrvatska | Ortopedija i traumatologija | Patologija |
+| [▼M1](http://publications.europa.eu/resource/celex/32006L0100) |  |  |
 | Ireland | Trauma and orthopaedic surgery | Morbid anatomy and histopathology |
 | Italia | Ortopedia e traumatologia | Anatomia patologica |
 | Κύπρος | Ορθοπεδική | Παθολογοανατομία — Ιστολογία |
@@ -198,6 +216,9 @@
 | Ελλάς | Νευρoλoγία | Ψυχιατρική |
 | España | Neurología | Psiquiatría |
 | France | Neurologie | Psychiatrie |
+| [▼M8](http://publications.europa.eu/resource/celex/32013L0025) |  |  |
+| Hrvatska | Neurologija | Psihijatrija |
+| [▼M1](http://publications.europa.eu/resource/celex/32006L0100) |  |  |
 | Ireland | Neurology | Psychiatry |
 | Italia | Neurologia | Psichiatria |
 | Κύπρος | Νευρολογία | Ψυχιατρική |
@@ -229,6 +250,9 @@
 | Ελλάς | Ακτιvoδιαγvωστική | Ακτιvoθεραπευτική — Ογκολογία |
 | España | Radiodiagnóstico | Oncología radioterápica |
 | France | Radiodiagnostic et imagerie médicale | Oncologie radiothérapique |
+| [▼M8](http://publications.europa.eu/resource/celex/32013L0025) |  |  |
+| Hrvatska | Klinička radiologija | Onkologija i radioterapija |
+| [▼M1](http://publications.europa.eu/resource/celex/32006L0100) |  |  |
 | Ireland | Diagnostic radiology | Radiation oncology |
 | Italia | Radiodiagnostica | Radioterapia |
 | Κύπρος | Ακτινολογία | Ακτινοθεραπευτική Ογκολογία |
@@ -260,6 +284,9 @@
 | Ελλάς | Πλαστική Χειρoυργική | Χειρουργική Θώρακος |
 | España | Cirugía plástica, estética y reparadora | Análisis clínicos |
 | France | Chirurgie plastique, reconstructrice et esthétique | Biologie médicale |
+| [▼M8](http://publications.europa.eu/resource/celex/32013L0025) |  |  |
+| Hrvatska | Plastična, rekonstrukcijska i estetska kirurgija |  |
+| [▼M1](http://publications.europa.eu/resource/celex/32006L0100) |  |  |
 | Ireland | Plastic, reconstructive and aesthetic surgery |  |
 | Italia | Chirurgia plastica e ricostruttiva | Patologia clinica |
 | Κύπρος | Πλαστική Χειρουργική |  |
@@ -291,6 +318,9 @@
 | Ελλάς | 1. Iατρική Βιoπαθoλoγία 2. Μικρoβιoλoγία |  |
 | España | Microbiología y parasitología | Bioquímica clínica |
 | France |  |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32013L0025) |  |  |
+| Hrvatska | Klinična mikrobiologija |  |
+| [▼M1](http://publications.europa.eu/resource/celex/32006L0100) |  |  |
 | Ireland | Microbiology | Chemical pathology |
 | Italia | Microbiologia e virologia | Biochimica clinica |
 | Κύπρος | Μικροβιολογία |  |
@@ -313,7 +343,7 @@
 | País | Imunologia Período mínimo de formação: 4 anos | Cirurgia torácica Período mínimo de formação: 5 anos |
 | --- | --- | --- |
 | Título | Título |  |
-| Belgique/België/Belgien |  | Chirurgie thoracique/Heelkunde op de thorax [(^1^)](http://publications.europa.eu/resource/cellar/3ed98619-04b5-45ea-8730-fb3f9984ed3e.0018.03/DOC_1#E0030) |
+| Belgique/België/Belgien |  | Chirurgie thoracique/Heelkunde op de thorax [(^1^)](http://publications.europa.eu/resource/cellar/c9439900-4ebd-4f6f-bc72-b0ee909bb2ac.0018.03/DOC_1#E0030) |
 | България | Клинична имунология Имунология | Гръдна хирургия Кардиохирургия |
 | Česká republika | Alergologie a klinická imunologie | Kardiochirurgie |
 | Danmark | Klinisk immunologi | Thoraxkirurgi eller brysthulens kirurgiske sygdomme |
@@ -322,6 +352,9 @@
 | Ελλάς |  | Χειρουργική Θώρακος |
 | España | Inmunología | Cirugía torácica |
 | France |  | Chirurgie thoracique et cardiovasculaire |
+| [▼M8](http://publications.europa.eu/resource/celex/32013L0025) |  |  |
+| Hrvatska | Alergologija i klinička imunologija |  |
+| [▼M1](http://publications.europa.eu/resource/celex/32006L0100) |  |  |
 | Ireland | Immunology (clinical and laboratory) | Thoracic surgery |
 | Italia |  | Chirurgia toracica; Cardiochirurgia |
 | Κύπρος | Ανοσολογία | Χειρουργική Θώρακος |
@@ -340,12 +373,12 @@
 | Suomi/Finland |  | Sydän-ja rintaelinkirurgia/Hjärt- och thoraxkirurgi |
 | Sverige | Klinisk immunologi | Thoraxkirurgi |
 | United Kingdom | Immunology | Cardo-thoracic surgery |
-| (^1^)1 de Janeiro de 1983. |  |  |
+| (^1^)1 de Janeiro de 1983. Datas de revogação na acepção do nº 3 do artigo 27.º. |  |  |
 
 | País | Cirurgia pediátrica Período mínimo de formação: 5 anos | Cirurgia vascular Período mínimo de formação: 5 anos |
 | --- | --- | --- |
 | Título | Título |  |
-| Belgique/België/Belgien |  | Chirurgie des vaisseaux/Bloedvatenheelkunde [(^1^)](http://publications.europa.eu/resource/cellar/3ed98619-04b5-45ea-8730-fb3f9984ed3e.0018.03/DOC_1#E0031) |
+| Belgique/België/Belgien |  | Chirurgie des vaisseaux/Bloedvatenheelkunde [(^1^)](http://publications.europa.eu/resource/cellar/c9439900-4ebd-4f6f-bc72-b0ee909bb2ac.0018.03/DOC_1#E0031) |
 | България | Детска хирургия | Съдова хирургия |
 | Česká republika | Dětská chirurgie | Cévní chirurgie |
 | Danmark |  | Karkirurgi eller kirurgiske blodkarsygdomme |
@@ -354,6 +387,9 @@
 | Ελλάς | Χειρoυργική Παίδωv | Αγγειoχειρoυργική |
 | España | Cirugía pediátrica | Angiología y cirugía vascular |
 | France | Chirurgie infantile | Chirurgie vasculaire |
+| [▼M8](http://publications.europa.eu/resource/celex/32013L0025) |  |  |
+| Hrvatska | Dječja kirurgija | Vaskularna kirurgija |
+| [▼M1](http://publications.europa.eu/resource/celex/32006L0100) |  |  |
 | Ireland | Paediatric surgery |  |
 | Italia | Chirurgia pediatrica | Chirurgia vascolare |
 | Κύπρος | Χειρουργική Παίδων | Χειρουργική Αγγείων |
@@ -372,7 +408,7 @@
 | Suomi/Finland | Lastenkirurgia/Barnkirurgi | Verisuonikirurgia/Kärlkirurgi |
 | Sverige | Barn- och ungdomskirurgi |  |
 | United Kingdom | Paediatric surgery |  |
-| (^1^)1 de Janeiro de 1983. |  |  |
+| (^1^)1 de Janeiro de 1983. Datas de revogação na acepção do nº 3 do artigo 27.º. |  |  |
 
 | País | Cardiologia Período mínimo de formação: 4 anos | Gastrenterologia Período mínimo de formação: 4 anos |
 | --- | --- | --- |
@@ -386,6 +422,9 @@
 | Ελλάς | Καρδιoλoγία | Γαστρεvτερoλoγία |
 | España | Cardiología | Aparato digestivo |
 | France | Pathologie cardio-vasculaire | Gastro-entérologie et hépatologie |
+| [▼M8](http://publications.europa.eu/resource/celex/32013L0025) |  |  |
+| Hrvatska | Kardiologija | Gastroenterologija |
+| [▼M1](http://publications.europa.eu/resource/celex/32006L0100) |  |  |
 | Ireland | Cardiology | Gastro-enterology |
 | Italia | Cardiologia | Gastroenterologia |
 | Κύπρος | Καρδιολογία | Γαστρεντερολογία |
@@ -417,6 +456,9 @@
 | Ελλάς | Ρευματoλoγία | Αιματoλoγία |
 | España | Reumatología | Hematología y hemoterapia |
 | France | Rhumatologie |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32013L0025) |  |  |
+| Hrvatska | Reumatologija | Hematologija |
+| [▼M1](http://publications.europa.eu/resource/celex/32006L0100) |  |  |
 | Ireland | Rheumatology | Haematology (clinical and laboratory) |
 | Italia | Reumatologia | Ematologia |
 | Κύπρος | Ρευματολογία | Αιματολογία |
@@ -448,6 +490,9 @@
 | Ελλάς | Εvδoκριvoλoγία | Φυσική Iατρική και Απoκατάσταση |
 | España | Endocrinología y nutrición | Medicina física y rehabilitación |
 | France | Endocrinologie, maladies métaboliques | Rééducation et réadaptation fonctionnelles |
+| [▼M8](http://publications.europa.eu/resource/celex/32013L0025) |  |  |
+| Hrvatska | Endokrinologija i dijabetologija | Fizikalna medicina i rehabilitacija |
+| [▼M1](http://publications.europa.eu/resource/celex/32006L0100) |  |  |
 | Ireland | Endocrinology and diabetes mellitus |  |
 | Italia | Endocrinologia e malattie del ricambio | Medicina fisica e riabilitazione |
 | Κύπρος | Ενδοκρινολογία | Φυσική Ιατρική και Αποκατάσταση |
@@ -470,7 +515,7 @@
 | País | Neuropsiquiatria Período mínimo de formação: 5 anos | Dermatovenereologia Período mínimo de formação: 3 anos |
 | --- | --- | --- |
 | Título | Título |  |
-| Belgique/België/Belgien | Neuropsychiatrie [(^1^)](http://publications.europa.eu/resource/cellar/3ed98619-04b5-45ea-8730-fb3f9984ed3e.0018.03/DOC_1#E0032) | Dermato-vénéréologie/Dermato-venerologie |
+| Belgique/België/Belgien | Neuropsychiatrie [(^1^)](http://publications.europa.eu/resource/cellar/c9439900-4ebd-4f6f-bc72-b0ee909bb2ac.0018.03/DOC_1#E0032) | Dermato-vénéréologie/Dermato-venerologie |
 | България |  | Кожни и венерически болести |
 | Česká republika |  | Dermatovenerologie |
 | Danmark |  | Dermato-venerologi eller hud- og kønssygdomme |
@@ -478,16 +523,19 @@
 | Eesti |  | Dermatoveneroloogia |
 | Ελλάς | Νευρoλoγία — Ψυχιατρική | Δερματoλoγία — Αφρoδισιoλoγία |
 | España |  | Dermatología médico-quirúrgica y venereología |
-| France | Neuropsychiatrie [(^2^)](http://publications.europa.eu/resource/cellar/3ed98619-04b5-45ea-8730-fb3f9984ed3e.0018.03/DOC_1#E0033) | Dermatologie et vénéréologie |
+| France | Neuropsychiatrie [(^2^)](http://publications.europa.eu/resource/cellar/c9439900-4ebd-4f6f-bc72-b0ee909bb2ac.0018.03/DOC_1#E0033) | Dermatologie et vénéréologie |
+| [▼M8](http://publications.europa.eu/resource/celex/32013L0025) |  |  |
+| Hrvatska |  | Dermatologija i venerologija |
+| [▼M1](http://publications.europa.eu/resource/celex/32006L0100) |  |  |
 | Ireland |  |  |
-| Italia | Neuropsichiatria [(^3^)](http://publications.europa.eu/resource/cellar/3ed98619-04b5-45ea-8730-fb3f9984ed3e.0018.03/DOC_1#E0034) | Dermatologia e venerologia |
+| Italia | Neuropsichiatria [(^3^)](http://publications.europa.eu/resource/cellar/c9439900-4ebd-4f6f-bc72-b0ee909bb2ac.0018.03/DOC_1#E0034) | Dermatologia e venerologia |
 | Κύπρος | Νευρολογία — Ψυχιατρική | Δερματολογία — Αφροδισιολογία |
 | Latvija |  | Dermatoloģija un veneroloģija |
 | Lietuva |  | Dermatovenerologija |
-| Luxembourg | Neuropsychiatrie [(^4^)](http://publications.europa.eu/resource/cellar/3ed98619-04b5-45ea-8730-fb3f9984ed3e.0018.03/DOC_1#E0035) | Dermato-vénéréologie |
+| Luxembourg | Neuropsychiatrie [(^4^)](http://publications.europa.eu/resource/cellar/c9439900-4ebd-4f6f-bc72-b0ee909bb2ac.0018.03/DOC_1#E0035) | Dermato-vénéréologie |
 | Magyarország |  | Bőrgyógyászat |
 | Malta |  | Dermato-venerejoloġija |
-| Nederland | Zenuw — en zielsziekten [(^5^)](http://publications.europa.eu/resource/cellar/3ed98619-04b5-45ea-8730-fb3f9984ed3e.0018.03/DOC_1#E0036) | Dermatologie en venerologie |
+| Nederland | Zenuw — en zielsziekten [(^5^)](http://publications.europa.eu/resource/cellar/c9439900-4ebd-4f6f-bc72-b0ee909bb2ac.0018.03/DOC_1#E0036) | Dermatologie en venerologie |
 | Österreich | Neurologie und Psychiatrie | Haut- und Geschlechtskrankheiten |
 | Polska |  | Dermatologia i wenerologia |
 | Portugal |  | Dermatovenereologia |
@@ -497,7 +545,7 @@
 | Suomi/Finland |  | Ihotaudit ja allergologia/Hudsjukdomar och allergologi |
 | Sverige |  | Hud- och könssjukdomar |
 | United Kingdom |  |  |
-| (^1^)1 de Agosto de 1987 excepto para as pessoas que começaram a formação antes dessa data. (^2^)31.12.71. (^3^)31 de Outubro de 1999. (^4^)Os títulos de formação deixaram de ser emitidos para as formações começadas depois de 5 de Março de 1982. (^5^)9 de Julho de 1984. |  |  |
+| (^1^)1 de Agosto de 1987 excepto para as pessoas que começaram a formação antes dessa data. (^2^)31.12.71. (^3^)31 de Outubro de 1999. (^4^)Os títulos de formação deixaram de ser emitidos para as formações começadas depois de 5 de Março de 1982. (^5^)9 de Julho de 1984. Datas de revogação na acepção do nº 3 do artigo 27.º. |  |  |
 
 | País | Radiologia Período mínimo de formação: 4 anos | Pedopsiquiatria Período mínimo de formação: 4 anos |
 | --- | --- | --- |
@@ -510,16 +558,19 @@
 | Eesti |  |  |
 | Ελλάς | Ακτιvoλoγία — Ραδιoλoγία | Παιδoψυχιατρική |
 | España | Electroradiología |  |
-| France | Electro-radiologie [(^1^)](http://publications.europa.eu/resource/cellar/3ed98619-04b5-45ea-8730-fb3f9984ed3e.0018.03/DOC_1#E0037) | Pédo-psychiatrie |
+| France | Electro-radiologie [(^1^)](http://publications.europa.eu/resource/cellar/c9439900-4ebd-4f6f-bc72-b0ee909bb2ac.0018.03/DOC_1#E0037) | Pédo-psychiatrie |
+| [▼M8](http://publications.europa.eu/resource/celex/32013L0025) |  |  |
+| Hrvatska | Klinička radiologija | Dječja i adolescentna psihijatrija |
+| [▼M1](http://publications.europa.eu/resource/celex/32006L0100) |  |  |
 | Ireland | Radiology | Child and adolescent psychiatry |
-| Italia | Radiologia [(^2^)](http://publications.europa.eu/resource/cellar/3ed98619-04b5-45ea-8730-fb3f9984ed3e.0018.03/DOC_1#E0038) | Neuropsichiatria infantile |
+| Italia | Radiologia [(^2^)](http://publications.europa.eu/resource/cellar/c9439900-4ebd-4f6f-bc72-b0ee909bb2ac.0018.03/DOC_1#E0038) | Neuropsichiatria infantile |
 | Κύπρος |  | Παιδοψυχιατρική |
 | Latvija |  | Bērnu psihiatrija |
 | Lietuva |  | Vaikų ir paauglių psichiatrija |
-| Luxembourg | Électroradiologie [(^3^)](http://publications.europa.eu/resource/cellar/3ed98619-04b5-45ea-8730-fb3f9984ed3e.0018.03/DOC_1#E0039) | Psychiatrie infantile |
+| Luxembourg | Électroradiologie [(^3^)](http://publications.europa.eu/resource/cellar/c9439900-4ebd-4f6f-bc72-b0ee909bb2ac.0018.03/DOC_1#E0039) | Psychiatrie infantile |
 | Magyarország | Radiológia | Gyermek-és ifjúságpszichiátria |
 | Malta |  |  |
-| Nederland | Radiologie [(^4^)](http://publications.europa.eu/resource/cellar/3ed98619-04b5-45ea-8730-fb3f9984ed3e.0018.03/DOC_1#E0040) |  |
+| Nederland | Radiologie [(^4^)](http://publications.europa.eu/resource/cellar/c9439900-4ebd-4f6f-bc72-b0ee909bb2ac.0018.03/DOC_1#E0040) |  |
 | Österreich | Radiologie |  |
 | Polska |  | Psychiatria dzieci i młodzieży |
 | Portugal | Radiologia | Pedopsiquiatria |
@@ -529,7 +580,7 @@
 | Suomi/Finland |  | Lastenpsykiatria/Barnpsykiatri |
 | Sverige |  | Barn- och ungdomspsykiatri |
 | United Kingdom |  | Child and adolescent psychiatry |
-| (^1^)03.12.71. (^2^)31 de Outubro de 1993. (^3^)Os títulos de formação deixaram de ser emitidos para as formações começadas depois de 5 de Março de 1982. (^4^)8 de Julho de 1984. |  |  |
+| (^1^)03.12.71. (^2^)31 de Outubro de 1993. (^3^)Os títulos de formação deixaram de ser emitidos para as formações começadas depois de 5 de Março de 1982. (^4^)8 de Julho de 1984. Datas de revogação na acepção do nº 3 do artigo 27.º. |  |  |
 
 | País | Geriatria Período mínimo de formação: 4 anos | Nefrologia Período mínimo de formação: 4 anos |
 | --- | --- | --- |
@@ -543,6 +594,9 @@
 | Ελλάς |  | Νεφρoλoγία |
 | España | Geriatría | Nefrología |
 | France |  | Néphrologie |
+| [▼M8](http://publications.europa.eu/resource/celex/32013L0025) |  |  |
+| Hrvatska |  | Nefrologija |
+| [▼M1](http://publications.europa.eu/resource/celex/32006L0100) |  |  |
 | Ireland | Geriatric medicine | Nephrology |
 | Italia | Geriatria | Nefrologia |
 | Κύπρος | Γηριατρική | Νεφρολογία |
@@ -574,6 +628,9 @@
 | Ελλάς |  | Κοινωνική Ιατρική |
 | España |  | Medicina preventiva y salud pública |
 | France |  | Santé publique et médecine sociale |
+| [▼M8](http://publications.europa.eu/resource/celex/32013L0025) |  |  |
+| Hrvatska | Infektologija | Javnozdravstvena medicina |
+| [▼M1](http://publications.europa.eu/resource/celex/32006L0100) |  |  |
 | Ireland | Infectious diseases | Public health medicine |
 | Italia | Malattie infettive | Igiene e medicina preventiva |
 | Κύπρος | Λοιμώδη Νοσήματα | Υγειονολογία/Κοινοτική Ιατρική |
@@ -605,6 +662,9 @@
 | Ελλάς |  | Iατρική thς Εργασίας |
 | España | Farmacología clínica | Medicina del trabajo |
 | France |  | Médecine du travail |
+| [▼M8](http://publications.europa.eu/resource/celex/32013L0025) |  |  |
+| Hrvatska | Klinička farmakologija s toksikologijom | Medicina rada i športa |
+| [▼M1](http://publications.europa.eu/resource/celex/32006L0100) |  |  |
 | Ireland | Clinical pharmacology and therapeutics | Occupational medicine |
 | Italia | Farmacologia | Medicina del lavoro |
 | Κύπρος |  | Ιατρική της Εργασίας |
@@ -636,6 +696,9 @@
 | Ελλάς | Αλλεργιoλoγία | Πυρηvική Iατρική |
 | España | Alergología | Medicina nuclear |
 | France |  | Médecine nucléaire |
+| [▼M8](http://publications.europa.eu/resource/celex/32013L0025) |  |  |
+| Hrvatska | Alergologija i klinička imunologija | Nuklearna medicina |
+| [▼M1](http://publications.europa.eu/resource/celex/32006L0100) |  |  |
 | Ireland |  |  |
 | Italia | Allergologia ed immunologia clinica | Medicina nucleare |
 | Κύπρος | Αλλεργιολογία | Πυρηνική Ιατρική |
@@ -667,6 +730,9 @@
 | Ελλάς |  |
 | España | Cirugía oral y maxilofacial |
 | France | Chirurgie maxillo-faciale et stomatologie |
+| [▼M8](http://publications.europa.eu/resource/celex/32013L0025) |  |
+| Hrvatska | Maksilofacialna kirurgija |
+| [▼M1](http://publications.europa.eu/resource/celex/32006L0100) |  |
 | Ireland |  |
 | Italia | Chirurgia maxillo-facciale |
 | Κύπρος |  |
@@ -692,12 +758,15 @@
 | Belgique/België/Belgien |  |
 | България | Клинична хематология |
 | Česká republika |  |
-| Danmark | Klinisk blodtypeserologi [(^1^)](http://publications.europa.eu/resource/cellar/3ed98619-04b5-45ea-8730-fb3f9984ed3e.0018.03/DOC_1#E0041) |
+| Danmark | Klinisk blodtypeserologi [(^1^)](http://publications.europa.eu/resource/cellar/c9439900-4ebd-4f6f-bc72-b0ee909bb2ac.0018.03/DOC_1#E0041) |
 | Deutschland |  |
 | Eesti |  |
 | Ελλάς |  |
 | España |  |
 | France | Hématologie |
+| [▼M8](http://publications.europa.eu/resource/celex/32013L0025) |  |
+| Hrvatska |  |
+| [▼M1](http://publications.europa.eu/resource/celex/32006L0100) |  |
 | Ireland |  |
 | Italia |  |
 | Κύπρος |  |
@@ -716,7 +785,7 @@
 | Suomi/Finland |  |
 | Sverige |  |
 | United Kingdom |  |
-| (^1^)1 de Janeiro de 1983, excepto para as pessoas que começaram a formação antes desta data e que a terminaram antes do final de 1988. |  |
+| (^1^)1 de Janeiro de 1983, excepto para as pessoas que começaram a formação antes desta data e que a terminaram antes do final de 1988. Datas de revogação na acepção do nº 3 do artigo 27.º. |  |
 
 | País | Estomatologia Período mínimo de formação: 3 anos | Dermatologia Período mínimo de formação: 4 anos |
 | --- | --- | --- |
@@ -730,8 +799,11 @@
 | Ελλάς |  |  |
 | España | Estomatología |  |
 | France | Stomatologie |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32013L0025) |  |  |
+| Hrvatska |  |  |
+| [▼M1](http://publications.europa.eu/resource/celex/32006L0100) |  |  |
 | Ireland |  | Dermatology |
-| Italia | Odontostomatologia [(^1^)](http://publications.europa.eu/resource/cellar/3ed98619-04b5-45ea-8730-fb3f9984ed3e.0018.03/DOC_1#E0042) |  |
+| Italia | Odontostomatologia [(^1^)](http://publications.europa.eu/resource/cellar/c9439900-4ebd-4f6f-bc72-b0ee909bb2ac.0018.03/DOC_1#E0042) |  |
 | Κύπρος |  |  |
 | Latvija |  |  |
 | Lietuva |  |  |
@@ -748,7 +820,7 @@
 | Suomi/Finland |  |  |
 | Sverige |  |  |
 | United Kingdom |  | Dermatology |
-| (^1^)31.12.94. |  |  |
+| (^1^)31.12.94. Datas de revogação na acepção do nº 3 do artigo 27.º. |  |  |
 
 | País | Venereologia Período mínimo de formação: 4 anos | Medicina tropical Período mínimo de formação: 4 anos |
 | --- | --- | --- |
@@ -762,6 +834,9 @@
 | Ελλάς |  |  |
 | España |  |  |
 | France |  |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32013L0025) |  |  |
+| Hrvatska |  |  |
+| [▼M1](http://publications.europa.eu/resource/celex/32006L0100) |  |  |
 | Ireland | Genito-urinary medicine | Tropical medicine |
 | Italia |  | Medicina tropicale |
 | Κύπρος |  |  |
@@ -784,7 +859,7 @@
 | País | Cirurgia gastro-intestinal Período mínimo de formação: 5 anos | Medicina intensiva Período mínimo de formação: 5 anos |
 | --- | --- | --- |
 | Título | Título |  |
-| Belgique/België/Belgien | Chirurgie abdominale/Heelkunde op het abdomen [(^1^)](http://publications.europa.eu/resource/cellar/3ed98619-04b5-45ea-8730-fb3f9984ed3e.0018.03/DOC_1#E0043) |  |
+| Belgique/België/Belgien | Chirurgie abdominale/Heelkunde op het abdomen [(^1^)](http://publications.europa.eu/resource/cellar/c9439900-4ebd-4f6f-bc72-b0ee909bb2ac.0018.03/DOC_1#E0043) |  |
 | България |  | Спешна медицина |
 | Česká republika |  | Traumatologie Urgentní medicína |
 | Danmark | Kirurgisk gastroenterologi eller kirurgiske mave-tarmsygdomme |  |
@@ -793,6 +868,9 @@
 | Ελλάς |  |  |
 | España | Cirugía del aparato digestivo |  |
 | France | Chirurgie viscérale et digestive |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32013L0025) |  |  |
+| Hrvatska | Abdominalna kirurgija | Hitna medicina |
+| [▼M1](http://publications.europa.eu/resource/celex/32006L0100) |  |  |
 | Ireland |  | Emergency medicine |
 | Italia | Chirurgia dell'apparato digerente |  |
 | Κύπρος |  |  |
@@ -811,9 +889,9 @@
 | Suomi/Finland | Gastroenterologinen kirurgia/Gastroenterologisk kirurgi |  |
 | Sverige |  |  |
 | United Kingdom |  | Accident and emergency medicine |
-| (^1^)1 de Janeiro de 1983. |  |  |
+| (^1^)1 de Janeiro de 1983. Datas de revogação na acepção do nº 3 do artigo 27.º. |  |  |
 
-| País | Neurofisiologia clínica Período mínimo de formação: 4 anos | Cirurgia dentária, oral e maxilo-facial (formação de base de médico e de dentista) [(^1^)](http://publications.europa.eu/resource/cellar/3ed98619-04b5-45ea-8730-fb3f9984ed3e.0018.03/DOC_1#E0044) Período mínimo de formação: 4 anos |
+| País | Neurofisiologia clínica Período mínimo de formação: 4 anos | Cirurgia dentária, oral e maxilo-facial (formação de base de médico e de dentista) [(^1^)](http://publications.europa.eu/resource/cellar/c9439900-4ebd-4f6f-bc72-b0ee909bb2ac.0018.03/DOC_1#E0044) Período mínimo de formação: 4 anos |
 | --- | --- | --- |
 | Título | Título |  |
 | Belgique/België/Belgien |  | Stomatologie et chirurgie orale et maxillo-faciale/Stomatologie en mond-, kaak- en aangezichtschirurgie |
@@ -825,6 +903,9 @@
 | Ελλάς |  |  |
 | España | Neurofisiologia clínica |  |
 | France |  |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32013L0025) |  |  |
+| Hrvatska |  |  |
+| [▼M1](http://publications.europa.eu/resource/celex/32006L0100) |  |  |
 | Ireland | Clinical neurophysiology | Oral and maxillo-facial surgery |
 | Italia |  |  |
 | Κύπρος |  | Στοματο-Γναθο-Προσωποχειρουργική |
@@ -857,6 +938,9 @@
 | Ελλάς | Παθολογική Ογκολογία |  |
 | España |  |  |
 | France | Oncologie | Génétique médicale |
+| [▼M8](http://publications.europa.eu/resource/celex/32013L0025) |  |  |
+| Hrvatska |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32011R0213) |  |  |
 | Ireland | Medical oncology | Clinical genetics |
 | Italia | Oncologia medica | Genetica medica |
 | Κύπρος | Ακτινοθεραπευτική Ογκολογία |  |

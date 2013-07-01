@@ -6,7 +6,7 @@
 | 1. Architecte/Architect 2. Architecte/Architect 3. Architect 4. Architecte/Architect 5. Architecte/Architect 6. Ingénieur-civil — architecte | 1. Ecoles nationales supérieures d'architecture 2. Instituts supérieurs d'architecture 3. Ecole provinciale supérieure d'architecture de Hasselt 4. Académies royales des Beaux-Arts 5. Ecoles Saint-Luc 6. Facultés des sciences appliquées des universités 6. Faculté polytechnique de Mons |  |  |  |
 | Danmark | Arkitekt cand. arch. | — Kunstakademiets Arkitektskole i København — Arkitektskolen i Århus |  | 1988/1989 |
 | Deutschland | Diplom-Ingenieur, Diplom-Ingenieur Univ. | — Universitäten (Architektur/Hochbau) — Technische Hochschulen (Architektur/Hochbau) — Technische Universitäten (Architektur/Hochbau) — Universitäten-Gesamthochschulen (Architektur/Hochbau) — Hochschulen für bildende Künste — Hochschulen für Künste |  | 1988/1989 |
-| Diplom-Ingenieur, Diplom-Ingenieur FH | — Fachhochschulen (Architektur/Hochbau) [(^1^)](http://publications.europa.eu/resource/cellar/3ed98619-04b5-45ea-8730-fb3f9984ed3e.0018.03/DOC_1#E0045) — Universitäten-Gesamthochschulen (Architektur/Hochbau) bei entsprechenden Fachhochschulstudiengängen |  |  |  |
+| Diplom-Ingenieur, Diplom-Ingenieur FH | — Fachhochschulen (Architektur/Hochbau) [(^1^)](http://publications.europa.eu/resource/cellar/c9439900-4ebd-4f6f-bc72-b0ee909bb2ac.0018.03/DOC_1#E0045) — Universitäten-Gesamthochschulen (Architektur/Hochbau) bei entsprechenden Fachhochschulstudiengängen |  |  |  |
 | Eλλάς | Δίπλωμα αρχιτέκτονα — μηχανικού | — Εθνικό Μετσόβιο Πολυτεχνείο (ΕΜΠ), τμήμα αρχιτεκτόνων — μηχανικών — Αριστοτέλειο Πανεπιστήμο Θεσσαλονίκης (ΑΠΘ), τμήμα αρχιτεκτόνων — μηχανικών της Πολυτεχνικής σχολής | Βεβαίωση που χορηγεί το Τεχνικό Επιμελητήριο Ελλάδας (ΤΕΕ) και η οποία επιτρέπει την άσκηση δραστηριοτήτων στον τομέα της αρχιτεκτονικής | 1988/1989 |
 | [▼C2](http://publications.europa.eu/resource/celex/32005L0036R%2803%29) |  |  |  |  |
 | España | Título oficial de arquitecto | Rectores de las universidades enumeradas a continuación: |  | 1988/1989 |
@@ -31,6 +31,9 @@
 | France | 1. Diplôme d'architecte DPLG, y compris dans le cadre de la formation professionnelle continue et de la promotion sociale. | 1. Le ministre chargé de l'architecture |  | 1988/1989 |
 | 2. Diplôme d'architecte ESA | 2. Ecole spéciale d'architecture de Paris |  |  |  |
 | 3. Diplôme d'architecte ENSAIS | 3. Ecole nationale supérieure des arts et industries de Strasbourg, section architecture |  |  |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32013L0025) |  |  |  |  |
+| Hrvatska |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32005L0036) |  |  |  |  |
 | Ireland | 1. Degree of Bachelor of Architecture (B.Arch. NUI) | 1. National University of Ireland to architecture graduates of University College Dublin |  | 1988/1989 |
 | 2. Degree of Bachelor of Architecture (B.Arch.) *(Previously, until 2002* — *Degree standard diploma in architecture (Dip. Arch)* | 2. Dublin Institute of Technology, Bolton Street, Dublin (College of Technology, Bolton Street, Dublin) |  |  |  |
 | 3. Certificate of associateship (ARIAI) | 3. Royal Institute of Architects of Ireland |  |  |  |

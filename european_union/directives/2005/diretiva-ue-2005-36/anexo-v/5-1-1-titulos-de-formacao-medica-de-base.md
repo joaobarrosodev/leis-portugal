@@ -13,6 +13,9 @@
 | Ελλάς | Πτυχίo Iατρικής | — Iατρική Σχoλή Παvεπιστημίoυ, — Σχoλή Επιστημώv Υγείας, Τμήμα Iατρικής Παvεπιστημίoυ |  | 1 de Janeiro de 1981 |
 | España | Título de Licenciado en Medicina y Cirugía | — Ministerio de Educación y Cultura — El rector de una Universidad |  | 1 de Janeiro de 1986 |
 | France | Diplôme d'Etat de docteur en médecine | Universités |  | 20 de Dezembro de 1976 |
+| [▼M8](http://publications.europa.eu/resource/celex/32013L0025) |  |  |  |  |
+| Hrvatska | Diploma «doktor medicine/doktorica medicine» | Medicinski fakulteti sveučilišta u Republici Hrvatskoj |  | 1 de julho de 2013 |
+| [▼B](http://publications.europa.eu/resource/celex/32005L0036) |  |  |  |  |
 | Ireland | Primary qualification | Competent examining body | Certificate of experience | 20 de Dezembro de 1976 |
 | Italia | Diploma di laurea in medicina e chirurgia | Università | Diploma di abilitazione all'esercizio della medicina e chirurgia | 20 de Dezembro de 1976 |
 | Κύπρος | Πιστοποιητικό Εγγραφής Ιατρού | Ιατρικό Συμβούλιο |  | 1 de Maio de 2004 |

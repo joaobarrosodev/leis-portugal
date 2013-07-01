@@ -13,6 +13,9 @@
 | Ελλάς | Tίτλος ιατρικής ειδικότητας γενικής ιατρικής | Iατρός με ειδικότητα γενικής ιατρικής | 31 de Dezembro de 1994 |
 | España | Título de especialista en medicina familiar y comunitaria | Especialista en medicina familiar y comunitaria | 31 de Dezembro de 1994 |
 | France | Diplôme d'Etat de docteur en médecine (avec document annexé attestant la formation spécifique en médecine générale) | Médecin qualifié en médecine générale | 31 de Dezembro de 1994 |
+| [▼M8](http://publications.europa.eu/resource/celex/32013L0025) |  |  |  |
+| Hrvatska | Diploma o specijalističkom usavršavanju | specijalist obiteljske medicine | 1 de julho de 2013 |
+| [▼B](http://publications.europa.eu/resource/celex/32005L0036) |  |  |  |
 | Ireland | Certificate of specific qualifications in general medical practice | General medical practitioner | 31 de Dezembro de 1994 |
 | Italia | Attestato di formazione specifica in medicina generale | Medico di medicina generale | 31 de Dezembro de 1994 |
 | Κύπρος | Τίτλος Ειδικότητας Γενικής Ιατρικής | Ιατρός Γενικής Ιατρικής | 1 de Maio de 2004 |

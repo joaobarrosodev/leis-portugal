@@ -19,6 +19,9 @@
 | 6. Πτυχίο Τμήματος Νοσηλευτικής | 6. ΚΑΤΕΕ Υπουργείου Εθνικής Παιδείας και Θρησκευμάτων |  |  |  |
 | España | Título de Diplomado universitario en Enfermería | — Ministerio de Educación y Cultura — El rector de una universidad | Enfermero/a diplomado/a | 1 de Janeiro de 1986 |
 | France | — Diplôme d'Etat d'infirmier(ère) — Diplôme d'Etat d'infirmier(ère) délivré en vertu du décret no 99-1147 du 29 décembre 1999 | Le ministère de la santé | Infirmer(ère) | 29 de Junho de 1979 |
+| [▼M8](http://publications.europa.eu/resource/celex/32013L0025) |  |  |  |  |
+| Hrvatska | 1. Svjedodžba «medicinska sestra opće njege/medicinski tehničar opće njege» 2. Svjedodžba «prvostupnik (*baccalaureus)* sestrinstva/prvostupnica (*baccalaurea*) sestrinstva» | 1. Srednje strukovne škole koje izvode program za stjecanje kvalifikacije «medicinska sestra opće njege/medicinski tehničar opće njege» 2. Medicinski fakulteti sveučilišta u Republici Hrvatskoj Sveučilišta u Republici Hrvatskoj Veleučilišta u Republici Hrvatskoj | 1. medicinska sestra opće njege/medicinski tehničar opće njege 2. prvostupnik (*baccalaureus)* sestrinstva/prvostupnica *(baccalaurea*) sestrinstva | 1 de julho de 2013 |
+| [▼B](http://publications.europa.eu/resource/celex/32005L0036) |  |  |  |  |
 | Ireland | Certificate of Registered General Nurse | An Bord Altranais (The Nursing Board) | Registered General Nurse | 29 de Junho de 1979 |
 | Italia | Diploma di infermiere professionale | Scuole riconosciute dallo Stato | Infermiere professionale | 29 de Junho de 1979 |
 | Κύπρος | Δίπλωμα Γενικής Νοσηλευτικής | Νοσηλευτική Σχολή | Εγγεγραμμένος Νοσηλευτής | 1 de Maio de 2004 |
