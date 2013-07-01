@@ -25,3 +25,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-08-21 | DIRECTIVA 2009/81/CE |
 | 2010-01-01 | REGULAMENTO (CE) N. o 1177/2009 |
 | 2012-01-01 | REGULAMENTO (UE) N. o 1251/2011 |
+| 2013-07-01 | DIRETIVA 2013/16/UE DO CONSELHO de 13 de maio de 2013 |
