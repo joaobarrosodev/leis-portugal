@@ -11,3 +11,5 @@ b) O poder de designar pelo menos um dos membros do órgão de administração, 
 3 - Para além do disposto no número anterior, os estatutos da sociedade desportiva podem subordinar à autorização do clube fundador as deliberações da assembleia geral relativas a matérias neles especificadas.
 
 4 - O clube fundador pode participar no capital social da respectiva sociedade desportiva através de uma sociedade gestora de participações sociais, desde que nesta detenha a maioria do capital social.
+
+> Revogado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 10/2013 - Diário da República n.º 18/2013, Série I de 2013-01-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2013-256983), em vigor a partir de 2013-07-01

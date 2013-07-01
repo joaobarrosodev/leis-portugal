@@ -4,6 +4,8 @@
 
 ### Capítulo I — Das sociedades desportivas em geral
 
+> Revogado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 10/2013 - Diário da República n.º 18/2013, Série I de 2013-01-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2013-256983), em vigor a partir de 2013-07-01
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Sociedade desportiva](artigo-0002.md)
@@ -60,11 +62,15 @@
 
 ### Capítulo II — Sociedades constituídas a partir da transformação de um clube desportivo e sociedades que resultem da personalização jurídica das equipas. Disposições comuns.
 
+> Revogado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 10/2013 - Diário da República n.º 18/2013, Série I de 2013-01-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2013-256983), em vigor a partir de 2013-07-01
+
 [Artigo 28.º — Direito de preferência](artigo-0028.md)
 
 [Artigo 29.º — Relações com a federação desportiva](artigo-0029.md)
 
 ### Capítulo III — Sociedades que resultem da personalização jurídica das equipas. Disposições particulares
+
+> Revogado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 10/2013 - Diário da República n.º 18/2013, Série I de 2013-01-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2013-256983), em vigor a partir de 2013-07-01
 
 [Artigo 30.º — Participação do clube fundador](artigo-0030.md)
 
@@ -82,6 +88,8 @@
 
 ### Capítulo IV — Do regime especial de gestão
 
+> Revogado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 10/2013 - Diário da República n.º 18/2013, Série I de 2013-01-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2013-256983), em vigor a partir de 2013-07-01
+
 [Artigo 37.º — Autonomização das secções profissionais dos clubes desportivos](artigo-0037.md)
 
 [Artigo 38.º — Dirigentes responsáveis pelas secções profissionais](artigo-0038.md)
@@ -97,6 +105,8 @@
 [Artigo 43.º — Convocação das assembleias gerais dos clubes desportivos](artigo-0043.md)
 
 ### Capítulo V — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 10/2013 - Diário da República n.º 18/2013, Série I de 2013-01-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2013-256983), em vigor a partir de 2013-07-01
 
 [Artigo 44.º — Contabilidade dos clubes desportivos](artigo-0044.md)
 
