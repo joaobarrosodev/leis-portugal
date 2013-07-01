@@ -46,6 +46,10 @@ personenvennootschap met beperkte aansprakelijkheid, société de personnes à r
 
 — société anonyme, société en commandite par actions, société à responsabilité limitée, société par actions simplifiée,
 
+— para a Croácia:
+
+— dioničko društvo, društvo s ograničenom odgovornošću,
+
 — para Itália:
 
 — società per azioni, società in accomandita per azioni, società a responsabilità limitata,

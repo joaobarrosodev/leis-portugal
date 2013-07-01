@@ -22,7 +22,7 @@ O custo da obtenção de uma cópia integral ou parcial dos documentos ou indica
 
 As cópias em suporte de papel fornecidas são autenticadas, salvo se o requerente dispensar tal autenticação. As cópias em formato electrónico não são autenticadas, salvo se o requerente expressamente solicitar tal autenticação.
 
-Os Estados-Membros tomam as medidas necessárias para assegurar que a autenticação das cópias em formato electrónico garanta tanto a autenticidade da sua origem como a integridade do respectivo conteúdo, pelo menos através de uma assinatura electrónica avançada na acepção do n.º 2 do artigo 2.º da Directiva 1999/93/CE ([^10^](http://publications.europa.eu/resource/cellar/962da68e-d05f-4531-b960-66aafd3585d9.0018.03/DOC_1#E0010)).
+Os Estados-Membros tomam as medidas necessárias para assegurar que a autenticação das cópias em formato electrónico garanta tanto a autenticidade da sua origem como a integridade do respectivo conteúdo, pelo menos através de uma assinatura electrónica avançada na acepção do n.º 2 do artigo 2.º da Directiva 1999/93/CE ([^10^](http://publications.europa.eu/resource/cellar/bde84a84-a1bd-4ac2-baa5-4ab81a27f1c0.0018.02/DOC_1#E0010)).
 
 5. Os documentos e as indicações referidos no n.º 3 são objecto de publicação integral ou por extracto, sob a forma de uma menção que assinale o arquivamento do documento no processo ou pela sua transcrição no registo, no jornal oficial nacional designado pelo Estado-Membro. O jornal oficial nacional designado para esse efeito pode ser arquivado sob forma electrónica.
 

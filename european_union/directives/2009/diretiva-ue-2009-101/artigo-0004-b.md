@@ -2,7 +2,7 @@
 
 1. A Comissão decide desenvolver e/ou explorar a plataforma, quer pelos seus próprios meios, quer através de terceiros.
 
-Caso a Comissão decida desenvolver e/ou explorar a plataforma através de terceiros, a escolha desse terceiro e a execução pela Comissão do acordo com ele celebrado são realizadas nos termos do Regulamento (CE, Euratom) n.º 1605/2002 do Conselho, de 25 de junho de 2002, que institui o Regulamento Financeiro aplicável ao orçamento geral das Comunidades Europeias ([^11^](http://publications.europa.eu/resource/cellar/962da68e-d05f-4531-b960-66aafd3585d9.0018.03/DOC_1#E0011)).
+Caso a Comissão decida desenvolver e/ou explorar a plataforma através de terceiros, a escolha desse terceiro e a execução pela Comissão do acordo com ele celebrado são realizadas nos termos do Regulamento (CE, Euratom) n.º 1605/2002 do Conselho, de 25 de junho de 2002, que institui o Regulamento Financeiro aplicável ao orçamento geral das Comunidades Europeias ([^11^](http://publications.europa.eu/resource/cellar/bde84a84-a1bd-4ac2-baa5-4ab81a27f1c0.0018.02/DOC_1#E0011)).
 
 2. Caso decida conferir a terceiros o desenvolvimento da plataforma, a Comissão fixa, por meio de atos de execução, as especificações técnicas para efeitos do processo de adjudicação dos contratos públicos, bem como a duração do acordo a celebrar com esses terceiros.
 
