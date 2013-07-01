@@ -20,7 +20,7 @@ De dois em dois anos, com início nas emissões de gases com efeito de estufa co
 
 4. No relatório referido no n.º 3, a Comissão avalia a aplicação geral da presente decisão, nomeadamente a utilização e a qualidade dos créditos MDL e a necessidade de outras medidas e políticas comuns e coordenadas a nível comunitário nos sectores abrangidos pela presente decisão para ajudar os Estados-Membros no cumprimento dos compromissos decorrentes da presente decisão, e apresenta as propostas adequadas.
 
-5. Para aplicar a presente decisão, a Comissão deve apresentar, se for caso disso, propostas de alteração da Decisão n.º 280/2004/CE e aprovar alterações à Decisão 2005/166/CE da Comissão [([^9])](http://publications.europa.eu/resource/cellar/96e9d2d4-ff06-4da6-8789-97d94b340454.0018.03/DOC_1#ntr9-L_2009140PT.01013601-E0009), tendo em vista a aplicação dos actos de alteração a partir de 1 de Janeiro de 2013, a fim de assegurar, nomeadamente:
+5. Para aplicar a presente decisão, a Comissão deve apresentar, se for caso disso, propostas de alteração da Decisão n.º 280/2004/CE e aprovar alterações à Decisão 2005/166/CE da Comissão ([^9^](http://publications.europa.eu/resource/cellar/1e4be72c-d098-40f1-b3b7-b5eb1c59d56f.0018.03/DOC_1#E0009)), tendo em vista a aplicação dos actos de alteração a partir de 1 de Janeiro de 2013, a fim de assegurar, nomeadamente:
 
 a) Uma monitorização, comunicação de informações e verificação mais rápidas, eficientes, transparentes e económicas das emissões de gases com efeito de estufa;
 

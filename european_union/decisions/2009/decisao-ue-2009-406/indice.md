@@ -34,24 +34,36 @@
 
 [Artigo 16.o — Destinatários](artigo-0016.md)
 
+## ANEXO I
+
+[CATEGORIAS REFERIDAS NO PONTO 1 DO ARTIGO 2.º DA PRESENTE DECISÃO ESPECIFICADAS NO ANEXO I, CATEGORIAS 1 A 4 E 6 DA DECISÃO 2005/166/CE](anexo-i/categorias-referidas-no-ponto-1-do-artigo-2-o-da-presente-de.md)
+
+## ANEXO II
+
+[LIMITES DAS EMISSÕES DE GASES COM EFEITO DE ESTUFA DOS ESTADOS-MEMBROS AO ABRIGO DO ARTIGO 3.º](anexo-ii/limites-das-emissoes-de-gases-com-efeito-de-estufa-dos-estad.md)
+
+## ANEXO III
+
+[ESTADOS-MEMBROS REFERIDOS NO N.º 5 DO ARTIGO 5.º](anexo-iii/estados-membros-referidos-no-n-o-5-do-artigo-5-o.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/96e9d2d4-ff06-4da6-8789-97d94b340454.0018.03/DOC_1#ntc1-L_2009140PT.01013601-E0001) [JO C 27 de 3.2.2009, p. 71](http://publications.europa.eu/resource/oj/JOC_2009_027_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/1e4be72c-d098-40f1-b3b7-b5eb1c59d56f.0018.03/DOC_1#src.E0001)) JO C 27 de 3.2.2009, p. 71.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/96e9d2d4-ff06-4da6-8789-97d94b340454.0018.03/DOC_1#ntc2-L_2009140PT.01013601-E0002) Parecer do Parlamento Europeu de 17 de Dezembro de 2008 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 6 de Abril de 2009.
+> ([^2^](http://publications.europa.eu/resource/cellar/1e4be72c-d098-40f1-b3b7-b5eb1c59d56f.0018.03/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 17 de Dezembro de 2008 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 6 de Abril de 2009.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/96e9d2d4-ff06-4da6-8789-97d94b340454.0018.03/DOC_1#ntc3-L_2009140PT.01013601-E0003) [JO L 33 de 7.2.1994, p. 11](http://publications.europa.eu/resource/oj/JOL_1994_033_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/1e4be72c-d098-40f1-b3b7-b5eb1c59d56f.0018.03/DOC_1#src.E0003)) JO L 33 de 7.2.1994, p. 11.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/96e9d2d4-ff06-4da6-8789-97d94b340454.0018.03/DOC_1#ntc4-L_2009140PT.01013601-E0004) Directiva 2003/87/CE do Parlamento Europeu e do Conselho, de 13 de Outubro de 2003, relativa à criação de um regime de comércio de licenças de emissão de gases com efeito de estufa na Comunidade ([JO L 275 de 25.10.2003, p. 32](http://publications.europa.eu/resource/oj/JOL_2003_275_R_TOC)).
+> ([^4^](http://publications.europa.eu/resource/cellar/1e4be72c-d098-40f1-b3b7-b5eb1c59d56f.0018.03/DOC_1#src.E0004)) Directiva 2003/87/CE do Parlamento Europeu e do Conselho, de 13 de Outubro de 2003, relativa à criação de um regime de comércio de licenças de emissão de gases com efeito de estufa na Comunidade (JO L 275 de 25.10.2003, p. 32).
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/96e9d2d4-ff06-4da6-8789-97d94b340454.0018.03/DOC_1#ntc5-L_2009140PT.01013601-E0005) [JO L 49 de 19.2.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_049_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/1e4be72c-d098-40f1-b3b7-b5eb1c59d56f.0018.03/DOC_1#src.E0005)) JO L 49 de 19.2.2004, p. 1.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/96e9d2d4-ff06-4da6-8789-97d94b340454.0018.03/DOC_1#ntc6-L_2009140PT.01013601-E0006) Ver página 16 do presente Jornal Oficial.
+> ([^6^](http://publications.europa.eu/resource/cellar/1e4be72c-d098-40f1-b3b7-b5eb1c59d56f.0018.03/DOC_1#src.E0006)) Ver página 16 do presente Jornal Oficial.
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/96e9d2d4-ff06-4da6-8789-97d94b340454.0018.03/DOC_1#ntc7-L_2009140PT.01013601-E0007) [JO L 184 de 17.7.1999, p. 23](http://publications.europa.eu/resource/oj/JOL_1999_184_R_TOC).
+> ([^7^](http://publications.europa.eu/resource/cellar/1e4be72c-d098-40f1-b3b7-b5eb1c59d56f.0018.03/DOC_1#src.E0007)) JO L 184 de 17.7.1999, p. 23.
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/96e9d2d4-ff06-4da6-8789-97d94b340454.0018.03/DOC_1#ntc8-L_2009140PT.01013601-E0008) Decisão 2002/358/CE do Conselho, de 25 de Abril de 2002, relativa à aprovação, em nome da Comunidade Europeia, do Protocolo de Quito da Convenção-Quadro das Nações Unidas sobre as Alterações Climáticas e ao cumprimento conjunto dos respectivos compromissos ([JO L 130 de 15.5.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_130_R_TOC)).
+> ([^8^](http://publications.europa.eu/resource/cellar/1e4be72c-d098-40f1-b3b7-b5eb1c59d56f.0018.03/DOC_1#src.E0008)) Decisão 2002/358/CE do Conselho, de 25 de Abril de 2002, relativa à aprovação, em nome da Comunidade Europeia, do Protocolo de Quito da Convenção-Quadro das Nações Unidas sobre as Alterações Climáticas e ao cumprimento conjunto dos respectivos compromissos (JO L 130 de 15.5.2002, p. 1).
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/96e9d2d4-ff06-4da6-8789-97d94b340454.0018.03/DOC_1#ntc9-L_2009140PT.01013601-E0009) Decisão 2005/166/CE da Comissão, de 10 de Fevereiro de 2005, que estabelece as regras de aplicação da Decisão n.º 280/2004/CE do Parlamento Europeu e do Conselho, relativa à criação de um mecanismo de vigilância das emissões comunitárias de gases com efeito de estufa e de implementação do Protocolo de Quioto ([JO L 55 de 1.3.2005, p. 57](http://publications.europa.eu/resource/oj/JOL_2005_055_R_TOC)).
+> ([^9^](http://publications.europa.eu/resource/cellar/1e4be72c-d098-40f1-b3b7-b5eb1c59d56f.0018.03/DOC_1#src.E0009)) Decisão 2005/166/CE da Comissão, de 10 de Fevereiro de 2005, que estabelece as regras de aplicação da Decisão n.º 280/2004/CE do Parlamento Europeu e do Conselho, relativa à criação de um mecanismo de vigilância das emissões comunitárias de gases com efeito de estufa e de implementação do Protocolo de Quioto (JO L 55 de 1.3.2005, p. 57).
 
-> [(^10^)](http://publications.europa.eu/resource/cellar/96e9d2d4-ff06-4da6-8789-97d94b340454.0018.03/DOC_1#ntc10-L_2009140PT.01013601-E0010) [JO L 271 de 11.10.2008, p. 3](http://publications.europa.eu/resource/oj/JOL_2008_271_R_TOC).
+> ([^10^](http://publications.europa.eu/resource/cellar/1e4be72c-d098-40f1-b3b7-b5eb1c59d56f.0018.03/DOC_1#src.E0010)) JO L 271 de 11.10.2008, p. 3.
