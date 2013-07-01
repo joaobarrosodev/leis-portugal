@@ -14,6 +14,6 @@ c) O veículo de turismo deve ter sido adquirido ou importado nas condições ge
 
 2. A isenção prevista no n.º 1 terá a duração, contínua ou não, de:
 
-— sete meses, em cada período de doze meses, no caso de importação de um veículo de turismo pelos intermediários comerciais referidos no artigo 3.º da Directiva 64/224/CEE ([^5^](http://publications.europa.eu/resource/cellar/90a9aef8-0ff9-4068-9201-cd19bf9d29d7.0018.03/DOC_1#E0005));
+— sete meses, em cada período de doze meses, no caso de importação de um veículo de turismo pelos intermediários comerciais referidos no artigo 3.º da Directiva 64/224/CEE ([^5^](http://publications.europa.eu/resource/cellar/fc618d66-0782-4184-a2f7-fc355ac0c0de.0018.03/DOC_1#E0005));
 
 — seis meses, em cada período de doze meses, em todos os outros casos.

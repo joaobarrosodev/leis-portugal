@@ -76,14 +76,16 @@
 
 [ROMÉNIA](anexo/romenia.md)
 
+[CROÁCIA](anexo/croacia.md)
+
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/90a9aef8-0ff9-4068-9201-cd19bf9d29d7.0018.03/DOC_1#src.E0001)) JO n.º C 267 de 21. 11. 1975, p. 8.
+> ([^1^](http://publications.europa.eu/resource/cellar/fc618d66-0782-4184-a2f7-fc355ac0c0de.0018.03/DOC_1#src.E0001)) JO n.º C 267 de 21. 11. 1975, p. 8.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/90a9aef8-0ff9-4068-9201-cd19bf9d29d7.0018.03/DOC_1#src.E0002)) JO n.º C 53 de 8. 3. 1976, p. 37.
+> ([^2^](http://publications.europa.eu/resource/cellar/fc618d66-0782-4184-a2f7-fc355ac0c0de.0018.03/DOC_1#src.E0002)) JO n.º C 53 de 8. 3. 1976, p. 37.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/90a9aef8-0ff9-4068-9201-cd19bf9d29d7.0018.03/DOC_1#src.E0003)) JO n.º C 131 de 12. 6. 1976, p. 50.
+> ([^3^](http://publications.europa.eu/resource/cellar/fc618d66-0782-4184-a2f7-fc355ac0c0de.0018.03/DOC_1#src.E0003)) JO n.º C 131 de 12. 6. 1976, p. 50.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/90a9aef8-0ff9-4068-9201-cd19bf9d29d7.0018.03/DOC_1#src.E0004)) JO n.º L 145 de 13. 6. 1977, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/fc618d66-0782-4184-a2f7-fc355ac0c0de.0018.03/DOC_1#src.E0004)) JO n.º L 145 de 13. 6. 1977, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/90a9aef8-0ff9-4068-9201-cd19bf9d29d7.0018.03/DOC_1#src.E0005)) JO n.º 56 de 4. 4. 1964, p. 869/64.
+> ([^5^](http://publications.europa.eu/resource/cellar/fc618d66-0782-4184-a2f7-fc355ac0c0de.0018.03/DOC_1#src.E0005)) JO n.º 56 de 4. 4. 1964, p. 869/64.

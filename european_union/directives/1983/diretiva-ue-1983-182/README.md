@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2007-01-01 | leis-portugal (ato por identificar) |
+| 2013-07-01 | DIRETIVA 2013/13/UE DO CONSELHO de 13 de maio de 2013 |
