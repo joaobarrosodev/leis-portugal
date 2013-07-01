@@ -16,7 +16,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 7) «Troca espontânea», a comunicação, sem pedido prévio, de informações não abrangidas pelo artigo 21.º, pontos 5) e 6), da Diretiva 2008/118/CE;
 
-8) «Sistema informatizado», o sistema informatizado de acompanhamento e de controlo da circulação dos produtos sujeitos a impostos especiais de consumo previsto na Decisão n.º 1152/2003/CE do Parlamento Europeu e do Conselho, de 16 de junho de 2003, relativa à informatização dos movimentos e dos controlos dos produtos sujeitos a impostos especiais de consumo [([^10])](http://publications.europa.eu/resource/cellar/83bae21f-9266-4c4c-908a-b939f649a31d.0006.02/DOC_1#ntr10-L_2012121PT.01000101-E0010);
+8) «Sistema informatizado», o sistema informatizado de acompanhamento e de controlo da circulação dos produtos sujeitos a impostos especiais de consumo previsto na Decisão n.º 1152/2003/CE do Parlamento Europeu e do Conselho, de 16 de junho de 2003, relativa à informatização dos movimentos e dos controlos dos produtos sujeitos a impostos especiais de consumo ([^10^](http://publications.europa.eu/resource/cellar/c0d2aa9f-9ced-4d12-9e58-179a514cf85a.0018.03/DOC_1#E0010));
 
 9) «Pessoa», uma pessoa singular, uma pessoa coletiva, qualquer associação de pessoas à qual seja reconhecida, ao abrigo do direito da União ou do direito nacional, capacidade para praticar atos jurídicos, sem ter o estatuto jurídico de pessoa coletiva, ou qualquer outra estrutura jurídica, seja qual for a sua natureza ou forma, dotada ou não de personalidade jurídica;
 

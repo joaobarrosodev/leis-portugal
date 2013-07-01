@@ -12,4 +12,4 @@ A autoridade requerida não pode recusar-se a dar seguimento a um pedido de noti
 
 5. A autoridade requerente só apresenta um pedido de notificação ao abrigo do presente artigo quando não estiver em condições de notificar o destinatário nos termos das disposições que regem a notificação dos instrumentos em causa no Estado-Membro requerente, ou quando tal notificação acarretar dificuldades desproporcionadas.
 
-6. O presente artigo não se aplica aos documentos a que se refere o artigo 8.º da Diretiva 2010/24/UE do Conselho, de 16 de março de 2010, relativa à assistência mútua em matéria de cobrança de créditos respeitantes a impostos, direitos e outras medidas [([^11])](http://publications.europa.eu/resource/cellar/83bae21f-9266-4c4c-908a-b939f649a31d.0006.02/DOC_1#ntr11-L_2012121PT.01000101-E0011).
+6. O presente artigo não se aplica aos documentos a que se refere o artigo 8.º da Diretiva 2010/24/UE do Conselho, de 16 de março de 2010, relativa à assistência mútua em matéria de cobrança de créditos respeitantes a impostos, direitos e outras medidas ([^11^](http://publications.europa.eu/resource/cellar/c0d2aa9f-9ced-4d12-9e58-179a514cf85a.0018.03/DOC_1#E0011)).

@@ -2,7 +2,7 @@
 
 1. Cada Estado-Membro deve dispor de uma base de dados eletrónica contendo os seguintes registos:
 
-a) Um registo dos operadores económicos pertencentes a uma das seguintes categorias: i) depositários autorizados, na aceção do artigo 4.º, ponto 1, da Diretiva 2008/118/CE, ii) destinatários registados, na aceção do artigo 4.º, ponto 9, da Diretiva 2008/118/CE, iii) expedidores registados, na aceção do artigo 4.º, ponto 10, da Diretiva 2008/118/CE;
+a) Um registo dos operadores económicos pertencentes a uma das seguintes categorias:
 
 i) depositários autorizados, na aceção do artigo 4.º, ponto 1, da Diretiva 2008/118/CE,
 
@@ -18,7 +18,7 @@ a) O número único de imposto especial de consumo emitido pela autoridade compe
 
 b) O nome e o endereço do operador económico ou do local;
 
-c) A categoria do produto sujeito a impostos especiais de consumo (CAT) e/ou o código do produto sujeito a impostos especiais de consumo (EPC) abrangidos pela autorização a que se refere o Anexo II, lista de códigos 11, do Regulamento (CE) n.º 684/2009, de 24 de julho de 2009, que aplica a Diretiva 2008/118/CE do Conselho no que diz respeito aos processos informatizados para a circulação de produtos sujeitos a impostos especiais de consumo em regime de suspensão do imposto [([^12])](http://publications.europa.eu/resource/cellar/83bae21f-9266-4c4c-908a-b939f649a31d.0006.02/DOC_1#ntr12-L_2012121PT.01000101-E0012);
+c) A categoria do produto sujeito a impostos especiais de consumo (CAT) e/ou o código do produto sujeito a impostos especiais de consumo (EPC) abrangidos pela autorização a que se refere o Anexo II, lista de códigos 11, do Regulamento (CE) n.º 684/2009, de 24 de julho de 2009, que aplica a Diretiva 2008/118/CE do Conselho no que diz respeito aos processos informatizados para a circulação de produtos sujeitos a impostos especiais de consumo em regime de suspensão do imposto ([^12^](http://publications.europa.eu/resource/cellar/c0d2aa9f-9ced-4d12-9e58-179a514cf85a.0018.03/DOC_1#E0012));
 
 d) A identificação do serviço central de ligação dos impostos especiais de consumo ou do serviço dos impostos especiais de consumo junto do qual possam ser obtidas outras informações;
 
