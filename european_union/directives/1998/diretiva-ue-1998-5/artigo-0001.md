@@ -21,6 +21,9 @@ a) «Advogado», qualquer pessoa, nacional de um Estado-membro, habilitada a exe
 | na Grécia: | Δικηγόρος |
 | em Espanha: | Abogado/Advocat/Avogado/Abokatu |
 | em França: | Avocat |
+| [▼M2](http://publications.europa.eu/resource/celex/32013L0025) |  |
+| Croácia: | Odvjetnik/Odvjetnica |
+| [▼B](http://publications.europa.eu/resource/celex/31998L0005) |  |
 | na Irlanda: | Barrister/Solicitor |
 | em Itália: | Avvocato |
 | [▼A1](http://publications.europa.eu/resource/celex/12003T) |  |
