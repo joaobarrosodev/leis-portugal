@@ -38,6 +38,10 @@
 
 «… pêché …» ou «… pêché en eaux douces …» ou «… élevé …»,
 
+— em croata:
+
+«… ulovljeno u moru …» or «… ulovljeno u kopnenim vodama …» or «… uzgojeno …»,
+
 — na língua italiana:
 
 [**►C1**](http://publications.europa.eu/resource/celex/32001R2065R%2801%29) «… pescato …», …«… pescatto in acque dolci …», …«… allevato…»**◄**,
@@ -92,4 +96,4 @@
 
 2. Relativamente às espécies pescadas no mar, o Estado-Membro pode permitir a omissão do método de produção na venda ao consumidor final, desde que resulte claramente da denominação comercial, assim como da zona de captura, que se trata de uma espécie pescada no mar. Tal permissão não pode ser concedida em caso de dúvida sobre o método de produção.
 
-3. Para efeitos de indicação do método de produção, os produtos da aquicultura são os resultantes da actividade aquícola prevista no n.º 2, alínea a), do ponto 2 do anexo III do Regulamento (CE) n.º 2792/1999 do Conselho ([^4^](http://publications.europa.eu/resource/cellar/f1d1777f-d345-4609-ba26-9bc070114a72.0017.03/DOC_1#E0004))
+3. Para efeitos de indicação do método de produção, os produtos da aquicultura são os resultantes da actividade aquícola prevista no n.º 2, alínea a), do ponto 2 do anexo III do Regulamento (CE) n.º 2792/1999 do Conselho ([^4^](http://publications.europa.eu/resource/cellar/63cbbd9d-6b47-49ae-898d-39ec7494a0f6.0018.04/DOC_1#E0004))
