@@ -2,6 +2,8 @@
 
 Sem prejuízo das restantes disposições do presente regulamento, aplica-se o seguinte:
 
+a)
+
 i) Pode ser concedido um certificado para qualquer produto fitofarmacêutico que esteja protegido por uma patente de base em vigor na República Checa e para o qual tenha sido obtida uma primeira autorização de colocação no mercado como produto fitofarmacêutico na República Checa após 10 de Novembro de 1999, desde que o pedido de certificado tenha sido apresentado no prazo de seis meses a contar da data de obtenção da primeira autorização de comercialização;
 
 ii) Pode ser concedido um certificado para qualquer produto fitofarmacêutico que esteja protegido por uma patente de base em vigor na República Checa e para o qual tenha sido obtida uma primeira autorização de colocação no mercado como produto fitofarmacêutico na Comunidade durante os seis meses anteriores à data da adesão, desde que o pedido de certificado tenha sido apresentado no prazo de seis meses a contar da data de obtenção da primeira autorização de comercialização;
@@ -26,4 +28,6 @@ j) Pode ser concedido um certificado para qualquer produto fitofarmacêutico que
 
 k) Pode ser concedido um certificado na Bulgária para qualquer produto fitofarmacêutico que esteja protegido por uma patente de base em vigor e para o qual tenha sido obtida uma primeira autorização de colocação no mercado como produto fitofarmacêutico após 1 de Janeiro de 2000, desde que o pedido de certificado seja apresentado no prazo de seis meses a contar da data da adesão;
 
-l) Pode ser concedido um certificado na Roménia para qualquer produto fitofarmacêutico que esteja protegido por uma patente de base em vigor e para o qual tenha sido obtida uma primeira autorização de colocação no mercado como produto fitofarmacêutico após 1 de Janeiro de 2000. No caso de ter expirado o prazo previsto no n.º 1 do artigo 7.º, o pedido de certificado poderá ser apresentado durante um período de seis meses a contar, o mais tardar, da data da adesão.
+l) Pode ser concedido um certificado na Roménia para qualquer produto fitofarmacêutico que esteja protegido por uma patente de base em vigor e para o qual tenha sido obtida uma primeira autorização de colocação no mercado como produto fitofarmacêutico após 1 de Janeiro de 2000. No caso de ter expirado o prazo previsto no n.º 1 do artigo 7.º, o pedido de certificado poderá ser apresentado durante um período de seis meses a contar, o mais tardar, da data da adesão;
+
+m) Pode ser concedido um certificado na Croácia para qualquer produto fitofarmacêutico que esteja protegido por uma patente de base em vigor e para o qual tenha sido obtida uma primeira autorização de colocação no mercado como produto fitofarmacêutico após 1 de Janeiro de 2003, desde que o pedido de certificado seja apresentado no prazo de seis meses a contar da data da adesão.
