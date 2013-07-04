@@ -6,11 +6,11 @@ a) Participar na planificação das actividades de formação e na preparação 
 
 b) Elaborar os programas e os sumários relativos às matérias e áreas das componentes formativas, em conformidade com os planos aprovados;
 
-c) Organizar e dirigir as sessões de grupos de auditores de justiça e assegurar o respectivo acompanhamento pedagógico, durante o 1.º ciclo do curso de formação teórico-prática;
+c) Organizar e dirigir as sessões de grupos de auditores de justiça e assegurar o respetivo acompanhamento pedagógico, durante o 1.º ciclo do curso de formação teórico-prática, colaborando ainda com os coordenadores regionais na preparação e execução dos estágios intercalares;
 
 d) Proceder à avaliação dos auditores de justiça, nos termos estabelecidos na presente lei;
 
-e) Participar na preparação e intervir na realização de outras actividades de formação, de estudo e investigação, realizadas pelo CEJ, no âmbito da respectiva missão;
+e) Participar na preparação e intervir na realização de outras atividades de formação, no âmbito do 2.º ciclo do curso de formação teórico-prática e da fase de estágio, no âmbito da formação contínua, bem como no âmbito de atividades de estudo e investigação, realizadas pelo CEJ, no quadro da respetiva missão;
 
 f) Exercer as funções nas estruturas do CEJ, quando estiver prevista a sua intervenção;
 
@@ -21,3 +21,5 @@ h) Integrar comissões ou grupos de trabalho em que seja solicitada a intervenç
 i) Desempenhar as demais funções previstas na lei e no regulamento interno.
 
 2 - O disposto no número anterior é aplicável aos docentes a tempo parcial, com as necessárias adaptações.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 45/2013 - Diário da República n.º 126/2013, Série I de 2013-07-03](https://diariodarepublica.pt/dr/detalhe/lei/45-2013-497433), em vigor a partir de 2013-07-04

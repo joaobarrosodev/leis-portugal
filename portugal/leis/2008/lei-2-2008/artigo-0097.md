@@ -36,6 +36,8 @@ a) Aprovar o plano anual de actividades e apreciar o relatório anual de activid
 
 b) Aprovar o regulamento interno;
 
-c) Pronunciar-se sobre a nomeação e a renovação das comissões de serviço do director e dos directores-adjuntos;
+c) Pronunciar-se sobre a nomeação e a renovação da comissão de serviço do diretor;
 
 d) Deliberar sobre quaisquer questões relativas à organização ou ao funcionamento do CEJ que não sejam da competência de outros órgãos ou lhe sejam submetidas pelo Ministro da Justiça ou pelo director.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 45/2013 - Diário da República n.º 126/2013, Série I de 2013-07-03](https://diariodarepublica.pt/dr/detalhe/lei/45-2013-497433), em vigor a partir de 2013-07-04
