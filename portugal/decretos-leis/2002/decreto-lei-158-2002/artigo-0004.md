@@ -14,11 +14,11 @@ e) A partir dos 60 anos de idade do participante;
 
 f) Frequência ou ingresso do participante ou de qualquer dos membros do seu agregado familiar em curso do ensino profissional ou do ensino superior, quando geradores de despesas no ano respectivo;
 
-g) Utilização para pagamento de prestações de crédito à aquisição de habitação própria e permanente.
+g) Utilização para pagamento de prestações de contratos de crédito garantidos por hipoteca sobre imóvel destinado a habitação própria e permanente do participante.
 
-2 - O reembolso efectuado ao abrigo das alíneas a), e) e f) do número anterior só se pode verificar quanto a entregas relativamente às quais já tenham decorrido pelo menos cinco anos após as respectivas datas de aplicação pelo participante.
+2 - O reembolso efetuado ao abrigo das alíneas a), e), f) e g) do número anterior só se pode verificar quanto a entregas relativamente às quais já tenham decorrido pelo menos cinco anos após as respetivas datas de aplicação pelo participante.
 
-3 - Porém, decorrido que seja o prazo de cinco anos após a data da primeira entrega, o participante pode exigir o reembolso da totalidade do valor do PPR/E, ao abrigo das alíneas a), e) e f) do n.º 1, se o montante das entregas efectuadas na primeira metade da vigência do contrato representar, pelo menos, 35% da totalidade das entregas.
+3 - Decorrido o prazo de cinco anos após a data da primeira entrega, o participante pode exigir o reembolso da totalidade do valor do PPR/E, ao abrigo das alíneas a), e), f) e g) do n.º 1, se o montante das entregas efetuadas na primeira metade da vigência do contrato representar, pelo menos, 35 % da totalidade das entregas.
 
 4 - O disposto nos n.os 2 e 3 aplica-se igualmente às situações de reembolso previstas nas alíneas b) a d), nos casos em que o sujeito em cujas condições pessoais se funde o pedido de reembolso se encontrasse, à data de cada entrega, numa dessas situações.
 
@@ -37,5 +37,15 @@ b) Quando o autor da sucessão tenha sido o cônjuge do participante e, por for�
 9 - Ao reembolso do valor do PPR aplicam-se todas as disposições dos números anteriores, com excepção da alínea f) do n.º 1.
 
 10 - Ao reembolso do valor do PPE aplicam-se todas as disposições dos números anteriores, com excepção das alíneas a) e e) do n.º 1, do n.º 6 e do n.º 9.
+
+11 - Para efeitos da alínea g) do n.º 1 são considerados:
+
+a) Os contratos de crédito à aquisição, construção e realização de obras de conservação ordinária, extraordinária e de beneficiação de habitação própria e permanente;
+
+b) Os contratos de crédito à aquisição de terreno para construção de habitação própria e permanente;
+
+c) Os demais contratos de crédito garantidos por hipoteca sobre imóvel destinado a habitação própria e permanente do participante.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 44/2013 - Diário da República n.º 126/2013, Série I de 2013-07-03](https://diariodarepublica.pt/dr/detalhe/lei/44-2013-497434), em vigor a partir de 2013-07-04, produz efeitos a partir de 2013-07-04
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 57/2012 - Diário da República n.º 217/2012, Série I de 2012-11-09](https://diariodarepublica.pt/dr/detalhe/lei/57-2012-191991), em vigor a partir de 2013-01-01, produz efeitos a partir de 2013-01-01
