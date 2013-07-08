@@ -24,12 +24,36 @@
 
 [Artigo 11.º — Destinatários](artigo-0011.md)
 
+## ANEXO I
+
+[LISTA DAS DIRECTIVAS REFERIDAS NO ARTIGO 1.º (^5^)](anexo-i/lista-das-directivas-referidas-no-artigo-1-o-5.md)
+
+## ANEXO II
+
+### PARTE A
+
+### Directiva revogada e suas alterações sucessivas
+
+[(referidas no artigo 9.º)](anexo-ii/referidas-no-artigo-9-o.md)
+
+### PARTE B
+
+### Prazos de transposição para o direito nacional e de aplicação
+
+[(referidos no artigo 9.º)](anexo-ii/referidos-no-artigo-9-o.md)
+
+[ANEXO III](anexo-iii/anexo.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/9f4748ef-f612-41cb-bc89-b2a7a2a64949.0018.02/DOC_1#ntc1-L_2009110PT.01003001-E0001) [JO C 161 de 13.7.2007, p. 39](http://publications.europa.eu/resource/oj/JOC_2007_161_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/f25b4bcf-b93c-4f99-b861-90a6e9e0a2cb.0018.03/DOC_1#src.E0001)) JO C 161 de 13.7.2007, p. 39.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/9f4748ef-f612-41cb-bc89-b2a7a2a64949.0018.02/DOC_1#ntc2-L_2009110PT.01003001-E0002) Parecer do Parlamento Europeu de 19 de Junho de 2007 ([JO C 146 E de 12.6.2008, p. 73](http://publications.europa.eu/resource/oj/JOC_2008_146_E_TOC)) e Decisão do Conselho de 23 de Março de 2009.
+> ([^2^](http://publications.europa.eu/resource/cellar/f25b4bcf-b93c-4f99-b861-90a6e9e0a2cb.0018.03/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 19 de Junho de 2007 (JO C 146 E de 12.6.2008, p. 73) e Decisão do Conselho de 23 de Março de 2009.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/9f4748ef-f612-41cb-bc89-b2a7a2a64949.0018.02/DOC_1#ntc3-L_2009110PT.01003001-E0003) [JO L 166 de 11.6.1998, p. 51](http://publications.europa.eu/resource/oj/JOL_1998_166_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/f25b4bcf-b93c-4f99-b861-90a6e9e0a2cb.0018.03/DOC_1#src.E0003)) JO L 166 de 11.6.1998, p. 51.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/9f4748ef-f612-41cb-bc89-b2a7a2a64949.0018.02/DOC_1#ntc4-L_2009110PT.01003001-E0004) Ver parte A do anexo II.
+> ([^4^](http://publications.europa.eu/resource/cellar/f25b4bcf-b93c-4f99-b861-90a6e9e0a2cb.0018.03/DOC_1#src.E0004)) Ver parte A do anexo II.
+
+> ([^5^](http://publications.europa.eu/resource/cellar/f25b4bcf-b93c-4f99-b861-90a6e9e0a2cb.0018.03/DOC_1#src.E0005)) As directivas citadas nos pontos 5, 6, 9 e 11 contêm disposições específicas sobre acções inibitórias.
+
+> ([^6^](http://publications.europa.eu/resource/cellar/f25b4bcf-b93c-4f99-b861-90a6e9e0a2cb.0018.03/DOC_1#src.E0006)) A referida directiva é revogada e substituída pela Directiva 2008/48/CE do Parlamento Europeu e do Conselho, de 23 de Abril de 2008, relativa a contratos de crédito aos consumidores (JO L 133 de 22.5.2008, p. 66), com efeitos a partir de 12 de Maio de 2010.
