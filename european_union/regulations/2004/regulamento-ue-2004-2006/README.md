@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2011-10-07 | REGULAMENTO (UE) N. o 954/2011 |
 | 2012-12-18 | REGULAMENTO (UE) N. o 1177/2010 |
 | 2013-03-01 | REGULAMENTO (UE) N. o 181/2011 |
+| 2013-07-08 | DIRETIVA 2013/11/UE |
