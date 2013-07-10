@@ -430,6 +430,70 @@ b) Juntamente com os estratos superior e inferior de rocha impermeável (por exe
 
 4.2.3.1.5 - Na armazenagem em profundidade em rochas duras poderá verificar-se a formação de gás decorrente da degradação a longo prazo dos resíduos, das embalagens e das estruturas construídas. Tal facto deverá ser tomado em consideração na concepção das instalações.
 
+5 - Disposições especificamente aplicáveis ao mercúrio metálico
+
+Na armazenagem temporária de mercúrio metálico por períodos superiores a um ano, deve respeitar-se o seguinte:
+
+5.1 - Composição do mercúrio
+
+O mercúrio metálico deve respeitar as seguintes especificações:
+
+a) Teor ponderal de mercúrio superior a 99,9%;
+
+b) Ausência de impurezas que corroam aços-carbono ou aços inoxidáveis (designadamente, ácido nítrico e soluções de cloretos).
+
+5.2 - Confinamento
+
+Os recipientes utilizados na armazenagem de mercúrio metálico devem resistir à corrosão e ao choque. Não devem, portanto, ter costuras de soldadura.
+
+5.2.1 - Os recipientes devem, designadamente, respeitar as seguintes especificações:
+
+a) Material: aço-carbono (mínimo ASTM A36) ou aço inoxidável (AISI 304, 316L);
+
+b) Impermeabilidade a gases e a líquidos;
+
+c) Resistência da superfície exterior dos recipientes às condições de armazenagem;
+
+d) Aprovação do tipo de recipiente nos ensaios de gotejamento e de estanqueidade descritos nos capítulos 6.1.5.3. e 6.1.5.4 do UN recomendations on the Transport of Dangerous Goods, Manual of tests and Criteria (Manual de Ensaios e Critérios das Recomendações da ONU relativas ao Transporte de Mercadorias Perigosas).
+
+5.2.2 - Os recipientes não devem ser cheios além de 80% do seu volume, para que neles exista volume livre suficiente e não possam sofrer deformações permanentes, nem deles possam ocorrer fugas em resultado da expansão do líquido devido a elevações de temperatura.
+
+5.3 - Admissão
+
+Só são admitidos recipientes que disponham de um atestado de conformidade com o exigido no presente ponto.
+
+5.3.1 - Condições de admissão:
+
+a) Apenas é admitido mercúrio metálico que respeite os critérios de admissão mínimos acima especificados;
+
+b) Os recipientes são inspecionados visualmente antes da armazenagem: não são admitidos recipientes danificados, com fugas ou corroídos;
+
+c) Nos recipientes devem ser gravados de modo indelével (por punção) o número de identificação, o material constitutivo, a massa em vazio, a referência do fabricante e a data de fabrico do recipiente;
+
+d) Os recipientes ostentam uma placa que lhes foi aposta com carácter permanente e que indica o número de identificação do atestado.
+
+5.4 - Atestado
+
+O atestado referido no ponto 5.3 deve conter os seguintes elementos:
+
+a) Nome e endereço do produtor dos resíduos;
+
+b) Nome e endereço do responsável pelo enchimento dos recipientes;
+
+c) Local e data do enchimento;
+
+d) Quantidade de mercúrio;
+
+e) Grau de pureza do mercúrio e, se for caso disso, descrição das impurezas, incluindo o relatório analítico;
+
+f) Confirmação da utilização exclusiva dos recipientes no transporte/armazenagem de mercúrio;
+
+g) Números de identificação dos recipientes;
+
+h) Eventuais observações específicas.
+
+5.4.1 - Os atestados devem ser passados pelo produtor dos resíduos ou, não sendo possível, pelo responsável pela gestão dos resíduos.
+
 Parte C
 
 Métodos de amostragem e de ensaio
@@ -501,5 +565,7 @@ ENV 13370 - análise de eluatos - determinação de amónio, AOX, condutividade,
 prEN 14039 - determinação do teor de hidrocarbonetos na gama C10-C40 através de cromatografia gasosa.
 
 V - Outros métodos podem resultar de normas CEN.
+
+> Alterado pelo/a Anexo IV do/a [Decreto-Lei n.º 88/2013 - Diário da República n.º 130/2013, Série I de 2013-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2013-497866), em vigor a partir de 2013-07-10
 
 > Retificado pelo/a [Declaração de Rectificação n.º 74/2009 - Diário da República n.º 196/2009, Série I de 2009-10-09](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/74-2009-491263)

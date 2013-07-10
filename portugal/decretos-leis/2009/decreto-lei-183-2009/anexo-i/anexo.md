@@ -127,3 +127,21 @@ f) Incêndios.
 5 - Requisitos de encerramento e integração paisagística
 
 O encerramento de um aterro deve obedecer aos requisitos indicados na tabela n.º 1. Deve igualmente ser prevista a respectiva integração paisagística.
+
+6 - Armazenagem temporária de mercúrio metálico
+
+Na armazenagem temporária de mercúrio metálico por períodos superiores a um ano, deve respeitar-se o seguinte:
+
+a) Armazenagem de mercúrio metálico separado de outros resíduos;
+
+b) Armazenagem dos recipientes em bacias coletoras adequadamente revestidas, de modo a não apresentarem fissuras nem intervalos e a serem impermeáveis ao mercúrio metálico, cujo volume de confinamento se adeque à quantidade de mercúrio armazenada;
+
+c) Existência, no sítio de armazenagem, de barreiras naturais ou artificiais que protejam adequadamente o ambiente contra emissões de mercúrio e cujo volume de confinamento se adeque à quantidade de mercúrio armazenada;
+
+d) Pavimentação do sítio de armazenagem com matérias selantes impermeáveis ao mercúrio, devendo ser garantida a existência de um declive com coletor;
+
+e) Garantir que o local de armazenamento cumpre as condições de segurança contra incêndios previstas na legislação em vigor;
+
+f) Arrumação dos recipientes de um modo que permita a fácil remoção.
+
+> Alterado pelo/a Anexo do/a [Decreto-Lei n.º 88/2013 - Diário da República n.º 130/2013, Série I de 2013-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2013-497866), em vigor a partir de 2013-07-10

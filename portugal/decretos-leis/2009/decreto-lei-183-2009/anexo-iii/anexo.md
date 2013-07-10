@@ -144,6 +144,32 @@ c) O programa de reposição das condições ambientais anteriores ao incidente,
 
 Em aterros para resíduos não perigosos e exclusivamente com o intuito de promover o processo de degradação biológica dos resíduos, é permitida a humidificação dos mesmos, através da reinjecção de concentrado da unidade de tratamento avançado por membranas, de afluente e de lamas da unidade de tratamento dos lixiviados, desde que os potenciais impactes adversos sobre o ambiente sejam minimizados.
 
+11 - Disposições especificamente aplicáveis ao mercúrio metálico
+
+Na armazenagem temporária de mercúrio metálico por períodos superiores a um ano, deve respeitar-se o seguinte:
+
+11.1 - Disposições relativas a monitorização, inspeção e situações de emergência.
+
+a) Deve ser instalado no local de armazenagem um sistema de monitorização contínua de vapores de mercúrio, com sensibilidade não inferior a 0,02 mg de mercúrio por metro cúbico.
+
+b) Devem existir sensores ao nível do pavimento e do teto.
+
+c) O sistema de monitorização deve compreender dispositivos de alerta óticos e acústicos.
+
+d) A manutenção do sistema deve ser anual.
+
+e) O local de armazenagem e os recipientes devem ser inspecionados visualmente por uma pessoa autorizada pelo menos uma vez por mês.
+
+f) Se forem detetadas fugas, o operador deve tomar imediatamente as medidas necessárias para evitar emissões de mercúrio para o ambiente e restaurar a segurança da armazenagem do mercúrio, designadamente a contenção do derrame com material adequado, de acordo com a respetiva ficha de segurança.
+
+g) Considera-se que qualquer fuga tem efeitos negativos significativos sobre o ambiente, na aceção da alínea c) do n.º 1 do artigo 40.º.
+
+h) O local de armazenamento deve estar dotado de plano de emergência interno e equipamento de proteção individual adequado à manipulação de mercúrio metálico.
+
+11.2 - Manutenção de registos
+
+Os documentos que contêm as informações referidas no ponto 5, parte B, do anexo IV e no ponto 11.1 do presente anexo, incluindo o atestado que acompanha cada recipiente, bem como os registos da desarmazenagem e da expedição do mercúrio metálico, depois da armazenagem temporária, e do destino e do tratamento previsto do mercúrio, devem ser conservados durante pelo menos três anos após o termo da armazenagem.
+
 PARTE B
 
 Fase pós-encerramento
@@ -249,3 +275,5 @@ h) As operações supracitadas devem ser custeadas pelo operador.
 20 - Outros requisitos
 
 Em aterros para resíduos não perigosos e exclusivamente com o intuito de promover o processo de degradação biológica dos resíduos, é permitida a humidificação dos mesmos através da reinjecção de concentrado da unidade de tratamento avançado por membranas, de afluente e de lamas da unidade de tratamento dos lixiviados, desde que os potenciais impactes adversos sobre o ambiente sejam minimizados.
+
+> Alterado pelo/a Anexo III do/a [Decreto-Lei n.º 88/2013 - Diário da República n.º 130/2013, Série I de 2013-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2013-497866), em vigor a partir de 2013-07-10
