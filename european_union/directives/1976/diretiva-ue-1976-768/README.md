@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1976-09-27 | Directiva 76/768/CEE do Conselho, de 27 de Julho de 1976 |
 | 2011-06-03 | leis-portugal (ato por identificar) |
 | 2011-11-18 | leis-portugal (ato por identificar) |
+| 2013-07-11 | leis-portugal (ato por identificar) |
