@@ -1,29 +1,9 @@
-de 29 de Agosto de 2007
+> 2007L0054 — PT — 11.07.2013 — 001.001
 
-que altera a Directiva 76/768/CEE do Conselho, no que se refere aos produtos cosméticos, a fim de adaptar os seus anexos II e III ao progresso técnico
+> Este documento constitui um instrumento de documentação e não vincula as instituições
 
-(Texto relevante para efeitos do EEE)
+[►B](http://publications.europa.eu/resource/celex/32007L0054) [DIRECTIVA 2007/54/CE DA COMISSÃO](http://publications.europa.eu/resource/celex/32007L0054) [de 29 de Agosto de 2007](http://publications.europa.eu/resource/celex/32007L0054) [que altera a Directiva 76/768/CEE do Conselho, no que se refere aos produtos cosméticos, a fim de adaptar os seus anexos II e III ao progresso técnico](http://publications.europa.eu/resource/celex/32007L0054) [(Texto relevante para efeitos do EEE)](http://publications.europa.eu/resource/celex/32007L0054) (JO L 226, 30.8.2007, p.21)
 
-A COMISSÃO DAS COMUNIDADES EUROPEIAS,
+**revogado por:**
 
-Tendo em conta o Tratado que institui a Comunidade Europeia,
-
-Tendo em conta a Directiva 76/768/CEE do Conselho, de 27 de Julho de 1976, relativa à aproximação das legislações dos Estados-Membros respeitantes aos produtos cosméticos ([^1^](http://publications.europa.eu/resource/cellar/f3a5a65b-d26e-460a-8a58-e8037fb1057a.0018.03/DOC_1#E0001)), nomeadamente o n.º 2 do artigo 8.º,
-
-Após consulta do Comité Científico dos Produtos de Consumo,
-
-(1) No seguimento da publicação, em 2001, de um estudo científico intitulado «*Use of permanent hair dyes and bladder cancer risk*», o Comité Científico dos Produtos Cosméticos e dos Produtos não Alimentares Destinados aos Consumidores, substituído pelo Comité Científico dos Produtos de Consumo (CCPC) pela Decisão 2004/210/CE da Comissão ([^2^](http://publications.europa.eu/resource/cellar/f3a5a65b-d26e-460a-8a58-e8037fb1057a.0018.03/DOC_1#E0002)), concluiu que os riscos potenciais constituíam motivo de preocupação, tendo recomendado à Comissão que tomasse medidas adicionais para controlar a utilização de produtos químicos nos corantes capilares.
-
-(2) O Comité Científico dos Produtos de Consumo recomendou uma estratégia geral de avaliação da segurança dos corantes capilares, incluindo os requisitos a aplicar na realização de ensaios da potencial genotoxicidade/mutagenicidade das substâncias que entram na composição dos corantes capilares.
-
-(3) Tendo em conta os pareceres do CCPC, a Comissão, os Estados-Membros e as partes interessadas acordaram numa estratégia geral para estabelecer a disciplina em matéria de substâncias que entram na composição dos corantes capilares, segundo a qual se solicitou à indústria que apresentasse um caderno técnico com dados científicos sobre os corantes capilares que o CCPC deve avaliar.
-
-(4) Devem incluir-se no anexo II as substâncias para as quais não tenham sido apresentados dossiês de segurança actualizados que permitam realizar uma avaliação dos riscos adequada.
-
-(5) No entanto, a 4,4’-diaminodifenilamina e seus sais, a 4-dietilamino-o-toluidina e seus sais, a N,N-dietil-p-fenilenodiamina e seus sais, a N,N-dimetil-p-fenilenodiamina e seus sais e a tolueno-3,4-diamina e seus sais encontram-se actualmente referenciadas com os números de ordem 8 e 9 na primeira parte do anexo III, tratando-se de entradas gerais. Por conseguinte, deveriam ser expressamente suprimidas dessas entradas gerais do anexo III, sendo adequado incluí-las no anexo II. Convém, portanto, alterar os referidos anexos em conformidade.
-
-(6) A Directiva 76/768/CEE deve, por conseguinte, ser alterada em conformidade.
-
-(7) As medidas previstas na presente directiva estão em conformidade com o parecer do Comité Permanente dos Produtos Cosméticos,
-
-ADOPTOU A PRESENTE DIRECTIVA:
+- [Regulamento (CE) n.o 1223/2009 do Parlamento Europeu e do Conselho de 30 de Novembro de 2009](http://publications.europa.eu/resource/celex/32009R1223) — L 342 — 59 — 22.12.2009
