@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2008-09-24 | Directiva 2008/88/CE da Comissão, de 23 de Setembro de 2008 |
 | 2008-10-14 | leis-portugal (ato por identificar) |
+| 2013-07-11 | leis-portugal (ato por identificar) |
