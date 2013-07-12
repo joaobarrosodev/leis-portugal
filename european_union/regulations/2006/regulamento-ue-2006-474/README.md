@@ -34,3 +34,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2011-11-23 | REGULAMENTO DE EXECUÇÃO (UE) N. o 1197/2011 |
 | 2012-04-05 | REGULAMENTO DE EXECUÇÃO (UE) N. o 295/2012 |
 | 2012-12-06 | REGULAMENTO DE EXECUÇÃO (UE) N. o 1146/2012 |
+| 2013-07-12 | REGULAMENTO DE EXECUÇÃO (UE) N. o 659/2013 |
