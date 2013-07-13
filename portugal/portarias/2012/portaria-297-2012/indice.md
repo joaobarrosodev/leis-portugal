@@ -22,6 +22,8 @@
 
 [Artigo 8.º — Constituição dos grupos de formação](artigo-0008.md)
 
+[Artigo 8.º-A — Contratualização do desenvolvimento da formação](artigo-0008-a.md)
+
 [Artigo 9.º — RVCC profissional](artigo-0009.md)
 
 [Artigo 10.º — Emissão de certificados](artigo-0010.md)
@@ -36,7 +38,7 @@
 
 [Artigo 14.º — Pagamento do apoio ao emprego](artigo-0014.md)
 
-[Artigo 15.º — Pagamento do apoio à formação](artigo-0015.md)
+[Artigo 15.º — Pagamento do apoio às entidades formadoras](artigo-0015.md)
 
 [Artigo 16.º — Requisitos para o pagamento dos apoios](artigo-0016.md)
 
@@ -49,6 +51,8 @@
 [Artigo 19.º — Acompanhamento e regulamentação do Programa](artigo-0019.md)
 
 [Artigo 20.º — Vigência](artigo-0020.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Atividades económicas elegíveis](anexo-i/anexo.md)
 

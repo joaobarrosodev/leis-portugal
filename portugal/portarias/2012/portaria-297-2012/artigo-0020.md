@@ -1,3 +1,5 @@
 ###### Artigo 20.º — Vigência
 
-A presente portaria entra em vigor no dia seguinte ao da sua publicação e vigora até 31 de dezembro de 2013.
+(Revogado).
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 227/2013 - Diário da República n.º 133/2013, Série I de 2013-07-12](https://diariodarepublica.pt/dr/detalhe/portaria/227-2013-497873), em vigor a partir de 2013-07-13
