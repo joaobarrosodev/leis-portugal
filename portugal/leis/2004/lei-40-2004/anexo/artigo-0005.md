@@ -20,8 +20,10 @@ f) Participação em júris de concursos, exames ou avaliações estranhos à in
 
 g) Participação em júris e comissões de avaliação e emissão de pareceres solicitados por organismos nacionais ou estrangeiros.
 
-h) Prestação de serviço docente pelos bolseiros de pós-doutoramento, exclusivamente no âmbito de programa de estudos avançados conducentes ao grau de doutor, quando, com autorização prévia da instituição de acolhimento, se realize sem prejuízo da exequibilidade do programa de trabalhos subjacente à bolsa e não exceda, em média anual, um total de quatro horas semanais.
+h) Prestação de serviço docente pelos bolseiros em instituição de ensino superior quando, com a concordância dos próprios, a autorização prévia da instituição de acolhimento e sem prejuízo da exequibilidade do programa de trabalhos subjacente à bolsa, se realize até um máximo de quatro horas por semana, não excedendo um valor médio de três horas semanais por semestre, não podendo ainda abranger a responsabilidade exclusiva por cursos ou unidades curriculares.
 
 4 - Considera-se, ainda, compatível com o regime de dedicação exclusiva a realização de atividades externas à entidade de acolhimento, ainda que remuneradas, desde que diretamente relacionadas com o plano de atividades subjacente à bolsa e desempenhadas sem caráter de permanência.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 89/2013 - Diário da República n.º 130/2013, Série I de 2013-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2013-497867), em vigor a partir de 2013-07-14
 
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 202/2012 - Diário da República n.º 165/2012, Série I de 2012-08-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2012-174557), em vigor a partir de 2012-08-28
