@@ -1,7 +1,7 @@
 ###### Artigo 13.º — Apoio ao estudo
 
-1 - No 2.º ciclo, a oferta de Apoio ao Estudo é obrigatória para as escolas e agrupamentos de escolas.
+1 - No 1.º ciclo, o Apoio ao Estudo é de frequência obrigatória e tem por objetivo apoiar os alunos na criação de métodos de estudo e de trabalho, visando prioritariamente o reforço do apoio nas disciplinas de Português e de Matemática.
 
-2 - A oferta de Apoio ao Estudo é de frequência obrigatória para os alunos para tal indicados pelo conselho de turma, desde que obtido o acordo dos encarregados de educação.
+2 - No 2.º ciclo, a oferta de Apoio ao Estudo é obrigatória para as escolas e agrupamentos de escolas, podendo, por indicação do conselho de turma e desde que obtido o acordo dos encarregados de educação ser de frequência obrigatória para os alunos para tal indicados.
 
-> Nota: [Artigo 36.º, Decreto-Lei n.º 55/2018 - Diário da República n.º 129/2018, Série I de 2018-07-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2018-115652962) O Decreto-Lei n.º 139/2012, de 5 de julho mantêm a vigência transitória, das normas relativas a: a) Cursos de educação e formação de adultos; b) Ensinos básico e secundário na modalidade de ensino recorrente.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 91/2013 - Diário da República n.º 131/2013, Série I de 2013-07-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2013-497860), em vigor a partir de 2013-07-15

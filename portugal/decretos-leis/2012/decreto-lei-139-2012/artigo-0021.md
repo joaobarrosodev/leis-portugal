@@ -22,8 +22,8 @@ b) Fomentar, no 1.º ciclo, a colaboração nas áreas das expressões de profes
 
 c) Promover, no 1.º ciclo, e através de apoios específicos, um acompanhamento mais eficaz face ao desempenho dos alunos, através de apoios específicos;
 
-d) Dar continuidade ao apoio ao estudo no 1.º ciclo, a par das outras atividades de enriquecimento curricular, a definir por despacho do membro do Governo responsável pela área da educação;
+d) Revogada;
 
 e) Prestar um maior acompanhamento aos alunos, através de uma oferta de apoio ao estudo, no 2.º ciclo.
 
-> Nota: [Artigo 36.º, Decreto-Lei n.º 55/2018 - Diário da República n.º 129/2018, Série I de 2018-07-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2018-115652962) O Decreto-Lei n.º 139/2012, de 5 de julho mantêm a vigência transitória, das normas relativas a: a) Cursos de educação e formação de adultos; b) Ensinos básico e secundário na modalidade de ensino recorrente.
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 91/2013 - Diário da República n.º 131/2013, Série I de 2013-07-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2013-497860), em vigor a partir de 2013-07-15

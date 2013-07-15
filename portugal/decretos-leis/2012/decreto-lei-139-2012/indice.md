@@ -100,6 +100,8 @@
 
 [Artigo 38.º — Produção de efeitos](artigo-0038.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se referem os artigos 2.º e 8.º)](anexo-i/anexo.md)
 
 [Anexo II — (a que se referem os artigos 2.º e 8.º)](anexo-ii/anexo.md)

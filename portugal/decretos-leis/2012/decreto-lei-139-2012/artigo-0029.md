@@ -10,9 +10,9 @@ b) A avaliação sumativa externa, da responsabilidade dos serviços ou entidade
 
 a) Aos alunos dos cursos científico-humanísticos, excluindo os da modalidade de ensino recorrente;
 
-b) Aos alunos dos cursos científico-humanísticos da modalidade de ensino recorrente que pretendam prosseguir estudos no ensino superior;
+b) Aos alunos dos cursos científico-humanísticos da modalidade de ensino recorrente que pretendam prosseguir estudos em cursos de ensino superior conferentes de grau académico;
 
-c) A todos os alunos dos outros cursos que pretendam prosseguir estudos no ensino superior.
+c) A todos os alunos dos outros cursos que pretendam prosseguir estudos em cursos do ensino superior conferentes de grau académico.
 
 3 - A avaliação sumativa externa para os alunos dos cursos científico-humanísticos realiza-se no ano terminal da respetiva disciplina, nos termos seguintes:
 
@@ -40,4 +40,4 @@ b) Na disciplina bienal de Filosofia da componente de formação geral.
 
 7 - Em todas as disciplinas constantes dos planos de estudo são atribuídas classificações na escala de 0 a 20 valores.
 
-> Nota: [Artigo 36.º, Decreto-Lei n.º 55/2018 - Diário da República n.º 129/2018, Série I de 2018-07-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2018-115652962) O Decreto-Lei n.º 139/2012, de 5 de julho mantêm a vigência transitória, das normas relativas a: a) Cursos de educação e formação de adultos; b) Ensinos básico e secundário na modalidade de ensino recorrente.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 91/2013 - Diário da República n.º 131/2013, Série I de 2013-07-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2013-497860), em vigor a partir de 2013-07-15

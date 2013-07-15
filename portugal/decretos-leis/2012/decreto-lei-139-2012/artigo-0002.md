@@ -4,8 +4,8 @@
 
 2 - O currículo concretiza-se em planos de estudo elaborados em consonância com as matrizes curriculares constantes dos anexos i a vii do presente diploma, do qual fazem parte integrante, ou outras a aprovar nos termos legalmente previstos.
 
-3 - Os conhecimentos e capacidades a adquirir e a desenvolver pelos alunos de cada nível e de cada ciclo de ensino têm como referência os programas das disciplinas e áreas curriculares disciplinares, bem como as metas curriculares a atingir por ano de escolaridade e ciclo de ensino, homologados por despacho do membro do Governo responsável pela área da educação.
+3 - Os conhecimentos e capacidades a adquirir e a desenvolver pelos alunos de cada nível e de cada ciclo de ensino têm como referência os programas das disciplinas, bem como as metas curriculares a atingir por ano de escolaridade e ciclo de ensino, homologados por despacho do membro do Governo responsável pela área da educação.
 
 4 - As estratégias de concretização e desenvolvimento do currículo são objeto de planos de atividades, integrados no respetivo projeto educativo, adaptados às características das turmas, através de programas próprios, a desenvolver pelos professores titulares de turma, em articulação com o conselho de docentes, ou pelo conselho de turma, consoante os ciclos.
 
-> Nota: [Artigo 36.º, Decreto-Lei n.º 55/2018 - Diário da República n.º 129/2018, Série I de 2018-07-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2018-115652962) O Decreto-Lei n.º 139/2012, de 5 de julho mantêm a vigência transitória, das normas relativas a: a) Cursos de educação e formação de adultos; b) Ensinos básico e secundário na modalidade de ensino recorrente.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 91/2013 - Diário da República n.º 131/2013, Série I de 2013-07-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2013-497860), em vigor a partir de 2013-07-15
