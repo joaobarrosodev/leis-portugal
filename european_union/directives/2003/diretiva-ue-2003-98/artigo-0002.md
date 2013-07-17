@@ -21,3 +21,11 @@ b) Qualquer parte desse conteúdo.
 4. «Reutilização» significa a utilização por pessoas singulares ou colectivas de documentos na posse de organismos do sector público, para fins comerciais ou não comerciais diferentes do fim inicial de serviço público para o qual os documentos foram produzidos. O intercâmbio de documentos entre organismos do sector público exclusivamente no desempenho das suas funções não constitui reutilização.
 
 5. «Dados pessoais» significa os dados definidos nos termos da alínea a) do artigo 2.º da Directiva 95/46/CE.
+
+6. «Formato legível por máquina» significa um formato de ficheiro estruturado de modo a ser facilmente possível, por meio de aplicações de *software*, identificar, reconhecer e extrair dados específicos, incluindo declarações de facto, e a sua estrutura interna.
+
+7. «Formato aberto» significa um formato de ficheiro independente da plataforma e disponibilizado ao público sem qualquer restrição que impede a reutilização de documentos.
+
+8. «Norma formal aberta» significa uma norma estabelecida em forma escrita, que pormenoriza especificações no que diz respeito aos requisitos para assegurar a interoperabilidade de *software*.
+
+9. «Universidade» significa qualquer organismo do setor público que ministra ensino superior pós-secundário conducente a graus académicos.
