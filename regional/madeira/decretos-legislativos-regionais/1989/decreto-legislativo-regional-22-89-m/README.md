@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1989-09-02 | Decreto Legislativo Regional n.º 22/89/M |
+| 2013-07-17 | leis-portugal (ato por identificar) |
