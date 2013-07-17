@@ -20,12 +20,14 @@ O Comité Conjunto apresenta à Comissão esses projectos de normas técnicas de
 
 2. A fim de assegurar condições uniformes de aplicação da presente directiva, as ESAs podem, nos termos do artigo 56.º do Regulamento (UE) n.º 1093/2010, do Regulamento (UE) n.º 1094/2010, e do Regulamento (UE) n.º 1095/2010, elaborar projectos de normas técnicas de execução no que respeita:
 
-a) Ao n.º 2 do artigo 6.º, a fim de assegurar condições uniformes de aplicação dos métodos de cálculo constantes da parte II do anexo I, mas sem prejuízo do disposto no n.º 4 do artigo 6.º;
-
 b) Ao n.º 2 do artigo 7.º, a fim de assegurar condições uniformes de aplicação dos procedimentos de inclusão dos elementos que se enquadram no âmbito da definição de «concentrações de riscos» na supervisão a que se refere o segundo parágrafo daquele número;
 
 c) Ao n.º 2 do artigo 8.º, a fim de assegurar condições uniformes de aplicação dos procedimentos de inclusão dos elementos que se enquadram no âmbito da definição de «operações intragrupo» na supervisão a que se refere o terceiro parágrafo daquele número.
 
 É atribuída à Comissão competência para adoptar as normas técnicas de execução a que se referem as alíneas a), b) e c) do primeiro parágrafo, nos termos do artigo 15.º do Regulamento (UE) n.º 1093/2010, do Regulamento (UE) n.º 1094/2010 e do Regulamento (UE) n.º 1095/2010.
 
-3. No prazo de dois anos a contar da adopção de normas técnicas de execução nos termos do n.º 2, alínea a), os Estados-Membros devem exigir um modelo uniforme e determinar a frequência e as datas de comunicação dos cálculos referidos no presente artigo.
+3. A fim de assegurar uma aplicação harmonizada dos métodos de cálculo constantes do Anexo I, Parte II, da presente diretiva, em conjugação com o artigo 49.º, n.º 1, do Regulamento (UE) n.º 575/2013 e com o artigo 228.º, n.º 1, da Diretiva 2009/138/CE, mas sem prejuízo do artigo 6.º, n.º 4, da presente diretiva, as ESA devem, por intermédio do Comité Misto, elaborar projetos de normas técnicas de regulamentação no que diz respeito ao artigo 6.º, n.º 2 da presente diretiva.
+
+As ESA apresentam à Comissão esses projetos de normas técnicas de regulamentação até ao termo do período de cinco meses anterior à data de aplicação a que se refere o artigo 309.º, n.º 1 da Diretiva 2009/138/CE.
+
+É delegado na Comissão o poder de adotar as normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010, do Regulamento (UE) n.º 1094/2010 e do Regulamento (UE) n.º 1095/2010, respetivamente.

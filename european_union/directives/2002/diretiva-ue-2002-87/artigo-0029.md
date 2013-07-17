@@ -10,7 +10,7 @@ a) O ponto 9 passa a ter a seguinte redacção:
 
 b) Os pontos 21 e 22 passam a ter a seguinte redacção:
 
-«21. “Companhia financeira”: uma instituição financeira cujas filiais são exclusiva ou principalmente instituições de crédito ou instituições financeiras, sendo pelo menos uma destas filiais uma instituição de crédito, e que não é uma companhia financeira mista na acepção da Directiva 2002/87/CE do Parlamento Europeu e do Conselho, de 16 de Dezembro de 2002, relativa à supervisão complementar de instituições de crédito, empresas de seguros e empresas de investimento de um conglomerado financeiro ([^43^](http://publications.europa.eu/resource/cellar/f68e34d5-1554-42a6-9d4a-8252167defd3.0018.03/DOC_1#E0043)).
+«21. “Companhia financeira”: uma instituição financeira cujas filiais são exclusiva ou principalmente instituições de crédito ou instituições financeiras, sendo pelo menos uma destas filiais uma instituição de crédito, e que não é uma companhia financeira mista na acepção da Directiva 2002/87/CE do Parlamento Europeu e do Conselho, de 16 de Dezembro de 2002, relativa à supervisão complementar de instituições de crédito, empresas de seguros e empresas de investimento de um conglomerado financeiro ([^43^](http://publications.europa.eu/resource/cellar/43f24477-e912-43eb-be42-e43423ecfb84.0018.03/DOC_1#E0043)).
 
 22. “Companhia mista”: uma empresa-mãe que não é uma companhia financeira ou uma instituição de crédito ou uma companhia financeira mista na acepção da Directiva 2002/87/CE, sendo pelo menos uma das filiais uma instituição de crédito.
 
@@ -42,7 +42,7 @@ a) No primeiro parágrafo, os pontos 12 e 13 são substituídos pelo seguinte te
 
 15. As participações na acepção do ponto 9 do artigo 1.º detidas por uma instituição de crédito em:
 
-— empresas de seguros na acepção do artigo 6.º da Directiva 73/239/CEE, do artigo 6.º da Directiva 79/267/CEE ou da alínea b) do artigo 1.º da Directiva 98/78/CE do Parlamento Europeu e do Conselho ([^44^](http://publications.europa.eu/resource/cellar/f68e34d5-1554-42a6-9d4a-8252167defd3.0018.03/DOC_1#E0044)),
+— empresas de seguros na acepção do artigo 6.º da Directiva 73/239/CEE, do artigo 6.º da Directiva 79/267/CEE ou da alínea b) do artigo 1.º da Directiva 98/78/CE do Parlamento Europeu e do Conselho ([^44^](http://publications.europa.eu/resource/cellar/43f24477-e912-43eb-be42-e43423ecfb84.0018.03/DOC_1#E0044)),
 
 — empresas de resseguros na acepção da alínea c) do artigo 1.º da Directiva 98/78/CE,
 
