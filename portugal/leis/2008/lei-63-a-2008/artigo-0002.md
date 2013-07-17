@@ -2,9 +2,11 @@
 
 1 - O reforço da solidez financeira das instituições de crédito é efetuado através de operações de capitalização com recurso a investimento público, tendo em vista o cumprimento do rácio core tier 1 estabelecido de acordo com a legislação e regulamentação aplicáveis.
 
-2 - O recurso ao investimento público é realizado de acordo, nomeadamente, com princípios de necessidade e proporcionalidade, de remuneração e garantia dos capitais investidos e de minimização dos riscos de distorção da concorrência, não podendo o Estado exercer, qualquer que seja a sua participação no capital social da instituição de crédito, domínio ou controlo sobre a instituição, nos termos do artigo 486.º do Código das Sociedades Comerciais e do n.º 2 do artigo 13.º do Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo Decreto-Lei n.º 298/92, de 31 de dezembro, sem prejuízo do disposto no artigo 16.º-A da presente lei.
+2 - O recurso ao investimento público é realizado de acordo, nomeadamente, com princípios de adequação, necessidade e proporcionalidade de remuneração e garantia dos capitais investidos e de minimização dos riscos de distorção da concorrência.
 
 3 - As modalidades previstas no n.º 1 têm natureza subsidiária e temporária, sendo aplicáveis a operações de capitalização de instituições de crédito a realizar até 31 de dezembro de 2013.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 48/2013 - Diário da República n.º 135/2013, Série I de 2013-07-16](https://diariodarepublica.pt/dr/detalhe/lei/48-2013-497797), em vigor a partir de 2013-07-17
 
 > Alterado pelo/a Artigo 181.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 

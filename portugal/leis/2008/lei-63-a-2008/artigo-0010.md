@@ -4,4 +4,8 @@
 
 2 - A assembleia geral delibera, para todos os efeitos previstos na presente lei, por maioria simples dos votos presentes e sem exigência de quórum constitutivo.
 
+3 - O disposto nos números anteriores é aplicável à assembleia geral convocada para proceder às alterações estatutárias necessárias a permitir o acesso ao investimento público ao abrigo da presente lei, nomeadamente no caso previsto no n.º 2 do artigo 3.º, não sendo exigível qualquer outro formalismo prévio ou deliberativo, independentemente de disposição diversa da lei ou do contrato de sociedade, com exceção do disposto no artigo 34.º do Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo Decreto-Lei n.º 298/92, de 31 de dezembro.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 48/2013 - Diário da República n.º 135/2013, Série I de 2013-07-16](https://diariodarepublica.pt/dr/detalhe/lei/48-2013-497797), em vigor a partir de 2013-07-17
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 4/2012 - Diário da República n.º 8/2012, Série I de 2012-01-11](https://diariodarepublica.pt/dr/detalhe/lei/4-2012-477151), em vigor a partir de 2012-01-12

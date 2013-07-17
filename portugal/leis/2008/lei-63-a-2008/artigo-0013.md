@@ -1,6 +1,6 @@
 ###### Artigo 13.º — Decisão
 
-1 - Compete ao membro do Governo responsável pela área das finanças, mediante despacho, decidir sobre a realização da operação de capitalização, tendo por base a proposta de decisão que lhe seja para o efeito remetida pelo Banco de Portugal, de acordo com o disposto nos n.os 2, 3 e 4 do artigo 12.º
+1 - Compete ao membro do Governo responsável pela área das finanças, mediante despacho, decidir sobre a realização da operação de capitalização e fixar os seus termos e condições, tendo por base a proposta de decisão que lhe seja para o efeito remetida pelo Banco de Portugal, de acordo com o disposto nos n.os 2, 3 e 4 do artigo 12.º
 
 2 - Na ponderação da decisão, o membro do Governo responsável pela área das finanças tem em consideração, nomeadamente, o contributo da instituição de crédito interessada para o financiamento da economia e a necessidade de reforço de fundos próprios.
 
@@ -11,5 +11,7 @@
 5 - Sem prejuízo do disposto no artigo 16.º-A, o despacho referido no n.º 1 pode ser modificado em caso de incumprimento grave ou sistemático das obrigações assumidas pela instituição de crédito ou em caso de alteração anormal das circunstâncias em que o mesmo se fundou.
 
 6 - A decisão a que se refere o n.º 1 deve ser precedida de consulta prévia à instituição de crédito interessada com dispensa de qualquer formalidade de notificação e através dos meios de comunicação que se mostrem adequados à situação em causa, caso em que o prazo previsto no n.º 4 se suspende.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 48/2013 - Diário da República n.º 135/2013, Série I de 2013-07-16](https://diariodarepublica.pt/dr/detalhe/lei/48-2013-497797), em vigor a partir de 2013-07-17
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 4/2012 - Diário da República n.º 8/2012, Série I de 2012-01-11](https://diariodarepublica.pt/dr/detalhe/lei/4-2012-477151), em vigor a partir de 2012-01-12

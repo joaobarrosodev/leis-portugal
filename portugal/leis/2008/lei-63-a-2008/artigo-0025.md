@@ -8,4 +8,10 @@
 
 4 - As disposições da presente lei em matéria de competência dos órgãos, de convocação de assembleias gerais e de deliberações sociais são aplicáveis no âmbito do acionamento das garantias concedidas ao abrigo da Lei n.º 60-A/2008, de 20 de outubro, e respetiva regulamentação, sendo o aumento de capital por conversão de crédito do Estado considerado como aumento de capital em numerário.
 
+5 - O disposto no artigo 10.º é aplicável à assembleia geral convocada para proceder às alterações estatutárias necessárias para efeitos do acesso ao regime de garantias pessoais do Estado nos termos do disposto na Lei n.º 60-A/2008, de 20 de outubro, nomeadamente no caso previsto no n.º 2 do artigo 3.º da presente lei.
+
+6 - Às caixas económicas que beneficiem de garantias de Estado ao abrigo do disposto na Lei n.º 60-A/2008, de 20 de outubro, não se aplica o disposto no artigo 4.º do Decreto-Lei n.º 136/79, de 18 de maio.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 48/2013 - Diário da República n.º 135/2013, Série I de 2013-07-16](https://diariodarepublica.pt/dr/detalhe/lei/48-2013-497797), em vigor a partir de 2013-07-17
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 4/2012 - Diário da República n.º 8/2012, Série I de 2012-01-11](https://diariodarepublica.pt/dr/detalhe/lei/4-2012-477151), em vigor a partir de 2012-01-12

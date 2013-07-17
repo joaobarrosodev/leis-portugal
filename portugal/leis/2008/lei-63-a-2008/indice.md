@@ -44,7 +44,9 @@
 
 [Artigo 16.º — Âmbito da intervenção](artigo-0016.md)
 
-### Capítulo IV — Incumprimento do plano de recapitalização com recurso a capitais públicos
+### Capítulo IV — Incumprimento do plano de recapitalização e operações de capitalização obrigatória
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 48/2013 - Diário da República n.º 135/2013, Série I de 2013-07-16](https://diariodarepublica.pt/dr/detalhe/lei/48-2013-497797), em vigor a partir de 2013-07-17
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 4/2012 - Diário da República n.º 8/2012, Série I de 2012-01-11](https://diariodarepublica.pt/dr/detalhe/lei/4-2012-477151), em vigor a partir de 2012-01-12
 
