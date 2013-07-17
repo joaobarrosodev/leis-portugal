@@ -20,8 +20,32 @@
 
 [Artigo 9.º — Entrada em vigor](artigo-0009.md)
 
+## ANEXO I
+
+### REQUISITOS DE CONCEPÇÃO ECOLÓGICA
+
+[1. CONSUMO ENERGÉTICO EM VAZIO E EFICIÊNCIA MÉDIA NO ESTADO ACTIVO](anexo-i/1-consumo-energetico-em-vazio-e-eficiencia-media-no-estado-a.md)
+
+[2. MEDIÇÕES](anexo-i/2-medicoes.md)
+
+[3. INFORMAÇÕES A FORNECER PELOS FABRICANTES](anexo-i/3-informacoes-a-fornecer-pelos-fabricantes.md)
+
+## ANEXO II
+
+[PROCEDIMENTO DE VERIFICAÇÃO](anexo-ii/procedimento-de-verificacao.md)
+
+## ANEXO III
+
+### PARÂMETROS DE REFERÊNCIA INDICATIVOS A QUE SE REFERE O ARTIGO 6.º
+
+[a) Em vazio](anexo-iii/a-em-vazio.md)
+
+[b) Eficiência média no estado activo](anexo-iii/b-eficiencia-media-no-estado-activo.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/d17ce55d-809f-44a7-9416-66effbf62af6.0018.02/DOC_1#ntc1-L_2009093PT.01000301-E0001) [JO L 191 de 22.7.2005, p. 29](http://publications.europa.eu/resource/oj/JOL_2005_191_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/07c8dae4-902b-4121-bd5d-744eea7cf61e.0018.03/DOC_1#src.E0001)) JO L 191 de 22.7.2005, p. 29.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/d17ce55d-809f-44a7-9416-66effbf62af6.0018.02/DOC_1#ntc2-L_2009093PT.01000301-E0002) [JO L 339 de 18.12.2008, p. 45](http://publications.europa.eu/resource/oj/JOL_2008_339_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/07c8dae4-902b-4121-bd5d-744eea7cf61e.0018.03/DOC_1#src.E0002)) JO L 339 de 18.12.2008, p. 45.
+
+> ([^3^](http://publications.europa.eu/resource/cellar/07c8dae4-902b-4121-bd5d-744eea7cf61e.0018.03/DOC_1#src.E0003)) JO L 175 de 27.6.2013, p. 13.

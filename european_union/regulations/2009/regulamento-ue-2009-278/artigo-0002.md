@@ -4,7 +4,7 @@ Para efeitos do presente regulamento, aplicam-se as definições constantes da D
 
 Aplicam-se igualmente as seguintes definições:
 
-1. «fonte de alimentação externa», dispositivo que preencha todos os seguintes critérios: a) ser concebido para converter a entrada de corrente alterna (CA) da rede eléctrica na entrada em corrente contínua (CD) ou corrente alternada (CA) de menor tensão na saída; b) poder apenas, em cada momento, efectuar a conversão para uma única tensão de saída CC ou CA; c) destinar-se a ser utilizado com dispositivo separado que constitui a carga primária; d) estar contido num invólucro físico separado do dispositivo que constitui a carga primária; e) estar ligado ao dispositivo que constitui a carga primária através de uma ligação, cabo, cordão ou outro tipo de conexão eléctrica macho/fêmea, amovível ou fixa; f) ter uma potência de saída nominal não superior a 250 W; g) destinar-se a ser utilizado com equipamento eléctrico e electrónico doméstico e de escritório tal como referido no n.º 1 do artigo 2.º do Regulamento (CE) n.º 1275/2008;
+1. «fonte de alimentação externa», dispositivo que preencha todos os seguintes critérios:
 
 a) ser concebido para converter a entrada de corrente alterna (CA) da rede eléctrica na entrada em corrente contínua (CD) ou corrente alternada (CA) de menor tensão na saída;
 
@@ -18,7 +18,7 @@ e) estar ligado ao dispositivo que constitui a carga primária através de uma l
 
 f) ter uma potência de saída nominal não superior a 250 W;
 
-g) destinar-se a ser utilizado com equipamento eléctrico e electrónico doméstico e de escritório tal como referido no n.º 1 do artigo 2.º do Regulamento (CE) n.º 1275/2008;
+g) destinar-se a ser utilizado com equipamento elétrico e eletrónico doméstico e de escritório tal como referido no artigo 2.º, n.º 1, do Regulamento (CE) n.º 1275/2008 ou com computadores, conforme definido no Regulamento (UE) n.º 617/2013 da Comissão ([^3^](http://publications.europa.eu/resource/cellar/07c8dae4-902b-4121-bd5d-744eea7cf61e.0018.03/DOC_1#E0003));
 
 2. «fonte de alimentação externa de baixa tensão», fonte de alimentação externa com uma tensão de saída nominal inferior a 6 V e uma corrente de saída nominal igual ou superior a 550 mA;
 
