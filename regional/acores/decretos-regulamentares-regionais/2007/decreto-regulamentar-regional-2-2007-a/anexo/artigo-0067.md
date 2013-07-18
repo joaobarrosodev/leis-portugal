@@ -25,3 +25,5 @@ j) Desenvolver programas ocupacionais e de tempos livres para jovens;
 k) Elaborar e desenvolver programas e acções que visem a promoção da cidadania e a participação cívica dos jovens.
 
 2 - A DRJ presta apoio logístico e técnico ao CRJ.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 8/2013/A - Diário da República n.º 136/2013, Série I de 2013-07-17](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/8-2013-497839), em vigor a partir de 2013-07-18

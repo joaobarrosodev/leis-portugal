@@ -27,3 +27,5 @@ a) Divisão de Associativismo e Cidadania Juvenil (DACJ);
 b) Divisão de Programas para a Juventude (DPJ).
 
 3 - A DSJ é dirigida por um director de serviços.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 8/2013/A - Diário da República n.º 136/2013, Série I de 2013-07-17](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/8-2013-497839), em vigor a partir de 2013-07-18
