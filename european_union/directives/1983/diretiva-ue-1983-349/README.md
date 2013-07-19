@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-01-01 | DIRECTIVA 2006/99/CE DO CONSELHO de 20 de Novembro de 2006 |
 | 2009-07-16 | DIRECTIVA 2009/49/CE |
 | 2013-07-01 | leis-portugal (ato por identificar) |
+| 2013-07-19 | leis-portugal (ato por identificar) |
