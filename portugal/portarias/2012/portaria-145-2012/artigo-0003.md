@@ -2,7 +2,7 @@
 
 Compete à Direção de Serviços Jurídicos:
 
-a) Coordenar a atividade de provedoria da IGEC;
+a) (Revogada);
 
 b) Elaborar estudos e pareceres de natureza jurídica em matérias de interesse para a IGEC;
 
@@ -17,3 +17,5 @@ f) Proceder ao registo e análise das reclamações inscritas nos livros de recl
 g) Coordenar o apoio técnico-jurídico às escolas e agrupamentos no âmbito da ação disciplinar;
 
 h) Representar o MEC em processos de contencioso administrativo relacionados com o exercício das atividades da IGEC.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 230/2013 - Diário da República n.º 137/2013, Série I de 2013-07-18](https://diariodarepublica.pt/dr/detalhe/portaria/230-2013-497825), em vigor a partir de 2013-07-19
