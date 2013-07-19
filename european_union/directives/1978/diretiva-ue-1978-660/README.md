@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-07-16 | DIRECTIVA 2009/49/CE |
 | 2012-04-10 | DIRETIVA 2012/6/UE |
 | 2013-07-01 | DIRETIVA 2013/24/UE DO CONSELHO de 13 de maio de 2013 |
+| 2013-07-19 | leis-portugal (ato por identificar) |

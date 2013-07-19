@@ -1,3 +1,0 @@
-###### Artigo 61.º-A
-
-A Comissão deve analisar até 1 de Julho de 2007 as disposições dos artigos 42.º-A a 42.º-F, dos pontos 10 e 14 do n.º 1 do artigo 43.º, do n.º 1 do artigo 44.º, da alínea f) do n.º 2 do artigo 46.º e das alíneas a) e b) do n.º 2 do artigo 59.º à luz da experiência adquirida com a aplicação das disposições em matéria de contabilidade pelo justo valor, nomeadamente da norma IAS 39, tal como aprovada nos termos do Regulamento (CE) n.º 1606/2002, e tendo em conta a evolução a nível internacional no domínio da contabilidade e, sendocaso disso, deve apresentar uma proposta ao Parlamento Europeu e ao Conselho tendo em vista a alteração dos artigos acima citados.
