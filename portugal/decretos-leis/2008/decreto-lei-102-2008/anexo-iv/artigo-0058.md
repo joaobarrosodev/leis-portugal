@@ -1,6 +1,6 @@
-###### Artigo 58.º — Obrigações declarativas e período em que passa a ser devido o imposto
+###### Artigo 58.º — Obrigações de faturação, declarativas e período em que passa a ser devido o imposto
 
-1 - Os sujeitos passivos isentos nos termos do artigo 53.º são obrigados ao cumprimento do disposto na alínea i) do n.º 1 do artigo 29.º e nos artigos 31.º, 32.º e 33.º.
+1 - Sem prejuízo do disposto nos números seguintes, os sujeitos passivos isentos nos termos do artigo 53.º devem cumprir o disposto nas alíneas b) e i) do n.º 1 do artigo 29.º e nos artigos 31.º, 32.º e 33.º
 
 2 - Quando se deixarem de verificar as condições de aplicação do regime de isenção do artigo 53.º, os sujeitos passivos são obrigados a apresentar a declaração de alterações prevista no artigo 32.º, nos seguintes prazos:
 
@@ -17,3 +17,5 @@ c) No prazo de 15 dias a contar do momento em que se deixar de verificar qualque
 5 - É devido imposto com referência às operações efectuadas pelos sujeitos passivos a partir do mês seguinte àquele em que se torne obrigatória a entrega das declarações a que se referem os n.os 2 ou 4.
 
 6 - Não obstante o disposto no número anterior, nos casos em que se deixam de verificar as circunstâncias a que se refere a alínea c) do n.º 2, a aplicação do regime normal de tributação produz efeitos a partir desse momento.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 51/2013 - Diário da República n.º 141/2013, Série I de 2013-07-24](https://diariodarepublica.pt/dr/detalhe/lei/51-2013-498764), em vigor a partir de 2013-07-25

@@ -16,6 +16,8 @@ c) O preço líquido de imposto, as taxas aplicáveis e o montante de imposto de
 
 d) Número de identificação fiscal do adquirente ou destinatário, quando for sujeito passivo.
 
+e) O motivo justificativo da não aplicação do imposto, se for caso disso.
+
 3 - As faturas referidas nos números anteriores devem ainda conter o número de identificação fiscal do adquirente ou destinatário que não seja sujeito passivo quando este o solicite.
 
 4 - As faturas referidas nos números anteriores podem ser processadas nos termos previstos no artigo 5.º do Decreto-Lei n.º 198/90, de 19 de junho, ou ainda por outros meios eletrónicos, nomeadamente máquinas registadoras, terminais eletrónicos ou balanças eletrónicas, com registo obrigatório das operações no rolo interno da fita da máquina ou em registo interno por cada transmissão de bens ou prestação de serviços, sendo-lhes aplicável, em qualquer caso, quanto às matérias não especificamente reguladas neste artigo, as restantes disposições que regem a emissão de faturas.
@@ -29,5 +31,7 @@ b) Transmissões de bens efetuadas através de aparelhos de distribuição autom
 6 - A faculdade referida no número anterior pode ser declarada aplicável pelo Ministro das Finanças a outras categorias de sujeitos passivos que forneçam a consumidores finais serviços caracterizados pela sua uniformidade, frequência e valor limitado.
 
 7 - O Ministro das Finanças pode, nos casos em que julgue conveniente, e para os fins previstos neste Código, equiparar certos documentos de uso comercial a faturas.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 51/2013 - Diário da República n.º 141/2013, Série I de 2013-07-24](https://diariodarepublica.pt/dr/detalhe/lei/51-2013-498764), em vigor a partir de 2013-07-25
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 197/2012 - Diário da República n.º 164/2012, Série I de 2012-08-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2012-174548), em vigor a partir de 2013-01-01

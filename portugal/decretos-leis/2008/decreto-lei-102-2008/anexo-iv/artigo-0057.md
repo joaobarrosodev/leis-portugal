@@ -1,3 +1,5 @@
 ###### Artigo 57.º — Facturação
 
-Os sujeitos passivos isentos nos termos do artigo 53.º, quando emitam facturas por bens transmitidos ou serviços prestados no exercício da sua actividade comercial, industrial ou profissional, devem sempre apor-lhe a menção «IVA - regime de isenção».
+As faturas emitidas pelos sujeitos passivos referidos no artigo 53.º no exercício da sua atividade devem sempre conter a menção «IVA - regime de isenção».
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 51/2013 - Diário da República n.º 141/2013, Série I de 2013-07-24](https://diariodarepublica.pt/dr/detalhe/lei/51-2013-498764), em vigor a partir de 2013-07-25

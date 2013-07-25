@@ -172,7 +172,7 @@
 
 [Artigo 57.º — Facturação](anexo-iv/artigo-0057.md)
 
-[Artigo 58.º — Obrigações declarativas e período em que passa a ser devido o imposto](anexo-iv/artigo-0058.md)
+[Artigo 58.º — Obrigações de faturação, declarativas e período em que passa a ser devido o imposto](anexo-iv/artigo-0058.md)
 
 [Artigo 59.º — Dispensa de obrigações](anexo-iv/artigo-0059.md)
 
