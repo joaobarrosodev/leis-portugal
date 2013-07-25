@@ -1,3 +1,5 @@
 ###### Artigo 201.º — Regime transitório no âmbito do Decreto-Lei n.º 147/2003, de 11 de julho
 
-Os sujeitos passivos que se encontrem abrangidos pela obrigação prevista no n.º 1 do artigo 1.º do Decreto-Lei n.º 147/2003, de 11 de julho, podem utilizar, até 31 de dezembro de 2013, os documentos de transporte impressos ao abrigo do regime em vigor até 1 de maio de 2013, sem prejuízo do cumprimento da obrigação de comunicação dos mesmos, nos termos do disposto no artigo 5.º do referido diploma legal.
+Os sujeitos passivos que se encontrem abrangidos pela obrigação prevista no artigo 1.º do Decreto-Lei n.º 147/2003, de 11 de julho, podem utilizar, até 31 de dezembro de 2013, os documentos de transporte impressos ao abrigo do regime em vigor até 1 de maio de 2013, sem prejuízo do cumprimento da obrigação de comunicação dos mesmos, nos termos do disposto no artigo 5.º do referido diploma legal.
+
+> Retificado pelo/a [Declaração de Retificação n.º 11/2013 - Diário da República n.º 42/2013, Série I de 2013-02-28](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/11-2013-259248), produz efeitos a partir de 2013-01-01

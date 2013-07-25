@@ -19,3 +19,5 @@
 9 - O regime fixado no presente artigo tem natureza imperativa e excecional, prevalecendo sobre quaisquer outras normas, especiais ou excecionais, em contrário e sobre instrumentos de regulamentação coletiva de trabalho e contratos de trabalho, não podendo ser afastado ou modificado pelos mesmos.
 
 > Nota: [III, Acórdão do Tribunal Constitucional n.º 187/2013 - Diário da República n.º 78/2013, Série I de 2013-04-22](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/187-2013-260391) Declara a inconstitucionalidade, com força obrigatória geral, por violação do princípio da igualdade, consagrado no artigo 13.º da Constituição da República Portuguesa.
+
+> Declarada Inconstitucionalidade pelo/a III do/a [Acórdão do Tribunal Constitucional n.º 187/2013 - Diário da República n.º 78/2013, Série I de 2013-04-22](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/187-2013-260391), produz efeitos a partir de 2013-01-01
