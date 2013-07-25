@@ -18,7 +18,7 @@
 
 [Artigo 8.º — Dispensa de cobrança de taxas moderadoras](artigo-0008.md)
 
-[Artigo 8.º-A — Contraordenação pela utilização dos serviços de saúde sem pagamento de taxa moderadora](artigo-0008-a.md)
+[Artigo 8.º-A — Contraordenação pelo não pagamento de taxas moderadoras devidas pela utilização dos serviços de saúde](artigo-0008-a.md)
 
 [Artigo 9.º — Alteração ao Decreto-Lei n.º 70/2010, de 16 de Junho](artigo-0009.md)
 
