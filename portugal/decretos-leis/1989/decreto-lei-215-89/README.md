@@ -77,3 +77,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-11-12 | Lei n.º 31/2012 |
 | 2013-01-01 | Lei n.º 66-B/2012 e mais 1 ato |
 | 2013-06-18 | Decreto-Lei n.º 82/2013 |
+| 2013-07-25 | Lei n.º 51/2013 |

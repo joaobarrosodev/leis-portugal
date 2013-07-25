@@ -1,6 +1,6 @@
 ###### Artigo 66.º-B — Dedução em sede de IRS de IVA suportado em fatura
 
-1 - À coleta do IRS devido pelos sujeitos passivos é dedutível um montante correspondente a 5 % do IVA suportado por qualquer membro do agregado familiar, com o limite global de (euro) 250, que conste de faturas que titulem prestações de serviços comunicadas à Autoridade Tributária e Aduaneira (AT) nos termos do Decreto-Lei n.º 197/2012, enquadradas, de acordo com a Classificação Portuguesa das Atividades Económicas, Revisão 3, CAE - Rev. 3, aprovada pelo Decreto-Lei n.º 381/2007, de 14 de novembro, nos seguintes setores de atividade:
+1 - À coleta do IRS devido pelos sujeitos passivos é dedutível um montante correspondente a 15 % do IVA suportado por qualquer membro do agregado familiar, com o limite global de (euro) 250, que conste de faturas que titulem prestações de serviços comunicadas à Autoridade Tributária e Aduaneira (AT) nos termos do Decreto-Lei n.º 197/2012, de 24 de agosto, enquadradas, de acordo com a Classificação Portuguesa das Atividades Económicas, Revisão 3, CAE - Rev. 3, aprovada pelo Decreto-Lei n.º 381/2007, de 14 de novembro, nos seguintes setores de atividade:
 
 a) Secção G, Classe 4520 - Manutenção e reparação de veículos automóveis;
 
@@ -27,6 +27,8 @@ d) Secção S, Classe 9602 - Atividades de salões de cabeleireiro e institutos 
 9 - Havendo divergências entre os elementos comunicados pelos adquirentes e pelos sujeitos passivos emitentes, ou havendo indícios de que as faturas não correspondem a prestações de serviços reais enquadradas no n.º 1, o direito ao incentivo depende de confirmação pela AT da veracidade da operação.
 
 10 - Este incentivo não se encontra abrangido pelos limites constantes da tabela do n.º 2 do artigo 88.º do Código do IRS.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 51/2013 - Diário da República n.º 141/2013, Série I de 2013-07-24](https://diariodarepublica.pt/dr/detalhe/lei/51-2013-498764), em vigor a partir de 2013-07-25, produz efeitos a partir de 2013-01-01
 
 > Alterado pelo/a Artigo 218.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 
