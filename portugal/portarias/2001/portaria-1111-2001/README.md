@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2001-09-19 | Portaria n.º 1111/2001 |
+| 2013-07-25 | leis-portugal (ato por identificar) |
