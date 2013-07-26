@@ -52,7 +52,7 @@
 
 [Artigo 2.º — Provas de aptidão](anexo-i/artigo-0002.md)
 
-[Artigo 3.º — Júri da prova](anexo-i/artigo-0003.md)
+[Artigo 3 — Júri da prova](anexo-i/artigo-0003.md)
 
 [Artigo 4.º — Secretariado da prova](anexo-i/artigo-0004.md)
 
