@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2013-05-22 | Decreto Regulamentar Regional n.º 9/2013/M |
+| 2013-07-27 | Decreto Regulamentar Regional n.º 12/2013/M |
