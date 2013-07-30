@@ -58,6 +58,8 @@
 
 [Artigo 22.º — Entrada em vigor](artigo-0022.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — ESTATUTOS
 
 ### Capítulo I — Disposições gerais
