@@ -36,11 +36,15 @@ h) A Administração Central do Sistema de Saúde, I. P.;
 
 i) O INFARMED - Autoridade Nacional do Medicamento e Produtos de Saúde, I. P.;
 
-j) Os institutos públicos cujas leis orgânicas prevejam, expressamente, atribuições relacionadas com a gestão, em qualquer das suas vertentes, de programas de aplicação, de medidas programáticas, de sistemas de apoio e de ajudas ou de financiamento, suportados por fundos europeus.
+j) O Instituto de Avaliação Educativa, I.P.;
+
+k) Os institutos públicos cujas leis orgânicas prevejam, expressamente, atribuições relacionadas com a gestão, em qualquer das suas vertentes, de programas de aplicação, de medidas programáticas, de sistemas de apoio e de ajudas ou de financiamento, suportados por fundos europeus.
 
 4 - (Revogado.)
 
 5 - Excepcionam-se do disposto no n.º 1 do artigo 19.º o Estádio Universitário de Lisboa, I. P., e o Centro Científico e Cultural de Macau, I. P., cujo órgão de direcção é um presidente, cargo de direcção superior de 1.º grau.
+
+> Alterado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 102/2013 - Diário da República n.º 142/2013, Série I de 2013-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2013-498755), em vigor a partir de 2013-07-30
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 123/2012 - Diário da República n.º 118/2012, Série I de 2012-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2012-178817), em vigor a partir de 2012-06-21
 
