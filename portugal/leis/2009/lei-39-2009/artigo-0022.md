@@ -2,7 +2,7 @@
 
 1 - São condições de acesso dos espectadores ao recinto desportivo:
 
-a) A posse de título de ingresso válido;
+a) A posse de título de ingresso válido e de documento de identificação com fotografia;
 
 b) A observância das normas do regulamento de segurança e de utilização dos espaços de acesso público;
 
@@ -25,3 +25,5 @@ h) Consentir na recolha de imagem e som, nos termos da Lei n.º 67/98, de 26 de 
 4 - As autoridades policiais destacadas para o espectáculo desportivo podem submeter a testes de controlo de alcoolemia ou de outras substâncias tóxicas os indivíduos que apresentem indícios de estarem sob a influência das mesmas, bem como os que manifestem comportamentos violentos ou que coloquem em perigo a segurança desse mesmo espectáculo desportivo.
 
 5 - É vedado o acesso ao recinto desportivo àqueles cujos testes se revelem positivos e a todos os que recusem submeter-se aos mesmos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 52/2013 - Diário da República n.º 142/2013, Série I de 2013-07-25](https://diariodarepublica.pt/dr/detalhe/lei/52-2013-498756), em vigor a partir de 2013-07-30

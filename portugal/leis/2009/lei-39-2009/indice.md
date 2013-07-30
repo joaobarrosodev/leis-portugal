@@ -22,13 +22,15 @@
 
 [Artigo 7.º — Regulamentos de segurança e de utilização dos espaços de acesso público](artigo-0007.md)
 
-[Artigo 8.º — Deveres dos promotores do espectáculo desportivo](artigo-0008.md)
+[Artigo 8.º — Deveres dos promotores, organizadores e proprietários](artigo-0008.md)
 
 [Artigo 9.º — Acções de prevenção sócio-educativa](artigo-0009.md)
 
 #### Secção II — Da segurança
 
 [Artigo 10.º — Coordenador de segurança](artigo-0010.md)
+
+[Artigo 10.º-A — Ponto de contacto para a segurança](artigo-0010-a.md)
 
 [Artigo 11.º — Policiamento de espectáculos desportivos](artigo-0011.md)
 
@@ -42,7 +44,7 @@
 
 [Artigo 15.º — Registo dos grupos organizados de adeptos](artigo-0015.md)
 
-[Artigo 16.º — Acesso dos grupos organizados de adeptos ao recinto desportivo](artigo-0016.md)
+[Artigo 16.º — Deslocação e acesso a recintos](artigo-0016.md)
 
 #### Secção IV — Recinto desportivo
 
@@ -82,11 +84,11 @@
 
 [Artigo 32.º — Invasão da área do espectáculo desportivo](artigo-0032.md)
 
-[Artigo 33.º — Ofensas à integridade física actuando em grupo](artigo-0033.md)
+[Artigo 33.º — Ofensas à integridade física atuando com a colaboração de outra pessoa](artigo-0033.md)
 
-[Artigo 34.º — Crimes contra agentes desportivos específicos](artigo-0034.md)
+[Artigo 34.º — Crimes contra agentes desportivos, responsáveis pela segurança e membros dos órgãos da comunicação social](artigo-0034.md)
 
-[Artigo 35.º — Pena acessória de privação do direito de entrar em recintos desportivos](artigo-0035.md)
+[Artigo 35.º — Pena acessória de interdição de acesso a recintos desportivos](artigo-0035.md)
 
 [Artigo 36.º — Medida de coacção de interdição de acesso a recintos desportivos](artigo-0036.md)
 
@@ -98,13 +100,19 @@
 
 [Artigo 39.º — Contra-ordenações](artigo-0039.md)
 
+[Artigo 39.º-A — Contraordenações referentes a promotores, organizadores e proprietários](artigo-0039-a.md)
+
+[Artigo 39.º-B — Contraordenações relativas ao regime dos grupos organizados de adeptos em especial](artigo-0039-b.md)
+
 [Artigo 40.º — Coimas](artigo-0040.md)
 
 [Artigo 41.º — Determinação da medida da coima](artigo-0041.md)
 
-[Artigo 42.º — Sanção acessória](artigo-0042.md)
+[Artigo 41.º-A — Reincidência](artigo-0041-a.md)
 
-[Artigo 43.º — Instrução do processo e aplicação da coima](artigo-0043.md)
+[Artigo 42.º — Sanções acessórias](artigo-0042.md)
+
+[Artigo 43.º — Instrução e aplicação de coimas e sanções acessórias](artigo-0043.md)
 
 [Artigo 44.º — Produto das coimas](artigo-0044.md)
 

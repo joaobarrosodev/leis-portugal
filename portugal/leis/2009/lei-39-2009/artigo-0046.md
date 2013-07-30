@@ -10,7 +10,7 @@ c) Multa.
 
 2 - As sanções previstas na alínea a) do número anterior são aplicáveis, consoante a gravidade dos actos e das suas consequências, aos clubes, associações e sociedades desportivas intervenientes no respectivo espectáculo desportivo cujos sócios, adeptos ou simpatizantes pratiquem uma das seguintes infracções:
 
-a) Agressão aos agentes desportivos, elementos das forças de segurança em serviço, coordenador de segurança, assistentes de recinto desportivo, bem como a todas as pessoas autorizadas por lei ou por regulamento a permanecerem na área do espectáculo desportivo que levem justificadamente o árbitro a não dar início ou reinício ao espectáculo desportivo ou mesmo dá-lo por findo antes do tempo regulamentar;
+a) Agressão aos agentes desportivos, elementos das forças de segurança em serviço, ponto de contacto para a segurança, coordenador de segurança, assistentes de recinto desportivo, bem como a todas as pessoas autorizadas por lei ou por regulamento a permanecerem na área do espetáculo desportivo que levem o árbitro, juiz ou cronometrista, justificadamente, a não dar início ou reinício ao espetáculo desportivo ou mesmo dá-lo por findo antes do tempo regulamentar;
 
 b) Invasão da área do espectáculo desportivo que, de forma justificada, impeça o início ou conclusão do espectáculo desportivo;
 
@@ -34,4 +34,4 @@ c) Ocorrência de distúrbios que provoquem, de forma injustificada, o atraso no
 
 5 - Se das situações previstas no número anterior resultarem danos para as infra-estruturas desportivas que ponham em causa as condições de segurança, o recinto desportivo permanece interdito pelo período necessário à reposição das mesmas.
 
-> Nota: [Artigo 6.º, Lei n.º 40/2023 - Diário da República n.º 155/2023, Série I de 2023-08-10](https://diariodarepublica.pt/dr/detalhe/lei/40-2023-217571940) O disposto no n.º 1 e na alínea d) do n.º 3 do presente artigo, com a redação dada pela presente lei, produz efeitos no dia 6 de janeiro de 2024.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 52/2013 - Diário da República n.º 142/2013, Série I de 2013-07-25](https://diariodarepublica.pt/dr/detalhe/lei/52-2013-498756), em vigor a partir de 2013-07-30
