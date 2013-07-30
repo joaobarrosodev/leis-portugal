@@ -56,6 +56,8 @@
 
 [Artigo 21.º — Agência Nacional para a Qualificação e o Ensino Profissional, I. P.](artigo-0021.md)
 
+[Artigo 21.º-A — Instituto de Avaliação Educativa, I.P.](artigo-0021-a.md)
+
 #### Secção III — Órgãos consultivos
 
 [Artigo 22.º — Conselho Nacional de Educação](artigo-0022.md)
