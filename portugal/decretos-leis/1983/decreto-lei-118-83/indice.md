@@ -16,6 +16,8 @@
 
 ##### Subsecção I — Dos organismos autónomos
 
+[Artigo 3.º — (Titulares)](artigo-0003.md)
+
 [Artigo 4.º — (Autonomia administrativa e financeira ou equiparada)](artigo-0004.md)
 
 ##### Subsecção II — Autarquias locais

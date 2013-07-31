@@ -22,3 +22,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2010-04-29 | Lei n.º 3-B/2010 |
 | 2011-01-01 | Lei n.º 55-A/2010 |
 | 2012-01-01 | Lei n.º 64-B/2011 |
+| 2013-07-31 | Decreto-Lei n.º 105/2013 |

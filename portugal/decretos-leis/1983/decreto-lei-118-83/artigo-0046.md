@@ -1,6 +1,10 @@
 ###### Artigo 46.º — Descontos nas remunerações
 
-A remuneração base dos beneficiários titulares fica sujeita ao desconto de 1,5%, nos termos da alínea c) do n.º 1 do artigo 14.º do Decreto-Lei n.º 353-A/89, de 16 de Outubro.
+A remuneração base dos beneficiários titulares fica sujeita ao desconto de 2,50% nos termos do n.º 1 do artigo 8.º-A da Lei n.º 53-D/2006, de 29 de dezembro, alterada pela Lei n.º 3-B/2010, de 28 de abril, e pelo Decreto-Lei n.º 29-A/2011, de 1 de março.
+
+> Nota: [Artigo 5.º, Decreto-Lei n.º 105/2013 - Diário da República n.º 145/2013, Série I de 2013-07-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2013-498702) As percentagens referidas no n.º 1 do artigo 46.º e no n.º 1 do artigo 47.º do Decreto-Lei n.º 118/83, de 25 de fevereiro, na redação dada pelo presente decreto-lei, são até 31 de dezembro de 2013, de 2,25%.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 105/2013 - Diário da República n.º 145/2013, Série I de 2013-07-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2013-498702), em vigor a partir de 2013-07-31
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 53-D/2006 - Diário da República n.º 249/2006, 4º Suplemento, Série I de 2006-12-29](https://diariodarepublica.pt/dr/detalhe/lei/53-d-2006-197491), em vigor a partir de 2007-01-01
 
