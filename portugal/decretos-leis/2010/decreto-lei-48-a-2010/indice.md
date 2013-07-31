@@ -96,7 +96,7 @@
 
 [Artigo 24.º — Sujeição ao sistema de preços de referência](anexo-i/artigo-0024.md)
 
-[Artigo 25.º — Cálculo e aprovação do preço de referência](anexo-i/artigo-0025.md)
+[Artigo 25.º — Cálculo e publicação do preço de referência](anexo-i/artigo-0025.md)
 
 [Artigo 26.º — Preços dos medicamentos a comparticipar](anexo-i/artigo-0026.md)
 
