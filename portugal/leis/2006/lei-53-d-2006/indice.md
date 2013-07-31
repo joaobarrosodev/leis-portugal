@@ -18,6 +18,8 @@
 
 [Artigo 8.º — Aditamento ao Decreto-Lei n.º 212/2005, de 9 de Dezembro](artigo-0008.md)
 
+[Artigo 8.º-A — Descontos para a ADSE ou para sistemas de assistência na doença](artigo-0008-a.md)
+
 [Artigo 9.º — Disposições transitórias](artigo-0009.md)
 
 [Artigo 10.º — Norma revogatória](artigo-0010.md)
