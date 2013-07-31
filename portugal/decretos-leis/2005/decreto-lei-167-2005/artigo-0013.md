@@ -1,11 +1,15 @@
 ###### Artigo 13.º — Descontos obrigatórios
 
-1 - A remuneração base dos beneficiários titulares, no activo, na reserva ou na pré-aposentação, e dos beneficiários extraordinários fica sujeita ao desconto de 1,5%.
+1 - A remuneração base dos beneficiários titulares, no ativo, na reserva ou na pré-aposentação, e dos beneficiários extraordinários fica sujeita ao desconto de 2,50%.
 
-2 - As pensões de aposentação e reforma dos beneficiários titulares e extraordinários, quando o seu montante for igual ou superior ao valor correspondente a uma vez e meia a retribuição mínima mensal garantida, ficam imediatamente sujeitas ao desconto de 1%, sendo objecto de actualização anual até ao montante máximo previsto no número anterior.
+2 - As pensões de aposentação e reforma dos beneficiários titulares e extraordinários, quando o seu montante for igual ou superior ao valor correspondente a uma vez e meia a retribuição mínima mensal garantida, ficam imediatamente sujeitas ao desconto de 2,50%.
 
-3 - Quando da aplicação da percentagem prevista no número anterior resultar pensão de valor inferior a uma vez e meia a retribuição mínima mensal garantida, esta fica isenta de desconto.
+3 - Quando da aplicação da percentagem prevista no número anterior resultar pensão de valor inferior à retribuição mínima mensal garantida, esta fica isenta de desconto.
 
-4 - Os descontos referidos no número anterior constituem receita do IASFA.
+4 - Os descontos referidos nos n.os 1 e 2 constituem receita do IASFA.
+
+5 - O suplemento de condição militar integra o conceito de remuneração base a que se refere o n.º 1.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 105/2013 - Diário da República n.º 145/2013, Série I de 2013-07-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2013-498702), em vigor a partir de 2013-07-31
 
 > Alterado pelo/a Artigo 5.º do/a [Lei n.º 53-D/2006 - Diário da República n.º 249/2006, 4º Suplemento, Série I de 2006-12-29](https://diariodarepublica.pt/dr/detalhe/lei/53-d-2006-197491), em vigor a partir de 2007-01-01
