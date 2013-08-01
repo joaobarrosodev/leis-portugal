@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-07-11 | Regulamento (CE) n. o 657/2008 da Comissão, de 10 de Julho de 2008 |
 | 2009-10-17 | REGULAMENTO (CE) N. o 966/2009 |
 | 2011-10-11 | REGULAMENTO DE EXECUÇÃO (UE) N. o 996/2011 |
+| 2013-08-01 | REGULAMENTO DE EXECUÇÃO (UE) N. o 756/2013 |

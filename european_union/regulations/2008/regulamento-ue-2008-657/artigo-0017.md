@@ -1,6 +1,6 @@
 ###### Artigo 17.º — Notificações
 
-1. Até ao dia 31 de Janeiro seguinte ao termo do período transacto compreendido entre 1 de Agosto e 31 de Julho, os Estados-Membros transmitem à Comissão as seguintes informações, discriminadas por requerente na acepção do artigo 6.º do presente regulamento:
+1. Até 31 de outubro de cada ano, os Estados-Membros transmitem à Comissão as seguintes informações respeitantes aos produtos distribuídos durante o ano letivo, compreendido entre 1 de agosto e 31 de julho, que terminou no ano civil anterior, discriminadas por requerente na aceção do artigo 6.º do presente regulamento:
 
 a) Número de requerentes;
 
@@ -32,6 +32,10 @@ c) As despesas da UE;
 
 d) O número aproximado de alunos que participam no regime de distribuição de leite às escolas;
 
-e) O pagamento nacional complementar.
+e) O pagamento nacional complementar;
 
-3. As notificações referidas no presente regulamento são efectuadas em conformidade com o Regulamento (CE) n.º 792/2009 da Comissão ([^7^](http://publications.europa.eu/resource/cellar/96c9dc47-b045-491e-808d-92db0145b7ce.0018.03/DOC_1#E0007)).
+f) O número aproximado de alunos que frequentam regularmente todos os estabelecimentos de ensino participantes no regime de distribuição de leite às escolas;
+
+g) O número aproximado de alunos elegíveis para o regime de distribuição de leite às escolas.
+
+3. As notificações referidas no presente regulamento são efectuadas em conformidade com o Regulamento (CE) n.º 792/2009 da Comissão ([^7^](http://publications.europa.eu/resource/cellar/49cfc412-6d68-40e6-89f0-87f39a53252e.0018.03/DOC_1#E0007)).

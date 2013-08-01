@@ -14,7 +14,11 @@ c) Utilização dos produtos subvencionados em conformidade com o presente regul
 
 3. O número total de verificações no local efectuadas em relação a cada período compreendido entre 1 de Agosto e 31 de Julho abrange pelo menos 5 % de todos os requerentes referidos no artigo 6.º. Quando o número de requerentes de um Estado-Membro for inferior a 100, são efectuadas verificações no local nas instalações de cinco requerentes. Quando o número de requerentes de um Estado-Membro for inferior a cinco, são controlados 100 % dos requerentes. O número total de verificações no local efectuadas em relação a cada período compreendido entre 1 de Agosto e 31 de Julho abrange, além disso, pelo menos 5 % da ajuda distribuída a nível nacional.
 
-4. As verificações no local são efectuadas durante o período compreendido entre 1 de Agosto e 31 de Julho e incidem, pelo menos, nos doze meses precedentes.
+4. As verificações no local são efetuadas durante o ano letivo a que se referem, compreendido entre 1 de agosto e 31 de julho (período N), ou nos doze meses seguintes (período N + 1), ou em ambos.
+
+As verificações no local devem abranger um período de, pelo menos, quatro meses do ano letivo a que se referem (período N).
+
+As verificações no local devem ser consideradas concluídas quando for disponibilizado o respetivo relatório, referido no n.º 8.
 
 5. Os requerentes submetidos a verificações no local são seleccionados pela autoridade de controlo competente tendo devidamente em conta as diferentes áreas geográficas e com base numa análise de risco que atenda especialmente à natureza recorrente dos erros e aos resultados das verificações efectuadas em anos anteriores. A análise de risco tem também em conta os diferentes montantes de ajuda em causa e os tipos de requerentes referidos no n.º 2 do artigo 6.º
 
@@ -40,6 +44,8 @@ ii) natureza e extensão das verificações efectuadas,
 
 iii) observações e conclusões.
 
-9. Para a recuperação de montantes pagos indevidamente, são aplicáveis *mutatis mutandis* os n.^os^ 1, 3, 4 e 8 do artigo 73.º do Regulamento (CE) n.º 796/2004 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/96c9dc47-b045-491e-808d-92db0145b7ce.0018.03/DOC_1#E0006)).
+Todos os relatórios de controlo devem estar concluídos, o mais tardar, 12 meses após o termo do ano letivo, compreendido entre 1 de agosto e 31 de julho, a que se referem as verificações no local correspondentes (período N + 1).
+
+9. Para a recuperação de montantes pagos indevidamente, são aplicáveis *mutatis mutandis* os n.^os^ 1, 3, 4 e 8 do artigo 73.º do Regulamento (CE) n.º 796/2004 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/49cfc412-6d68-40e6-89f0-87f39a53252e.0018.03/DOC_1#E0006)).
 
 10. Sem prejuízo do artigo 10.º, em caso de fraude, o requerente paga, além dos montantes correspondentes à recuperação de pagamentos indevidos em conformidade com o n.º 9, um montante igual à diferença entre o montante inicialmente pago e o montante a que o requerente teria direito.
