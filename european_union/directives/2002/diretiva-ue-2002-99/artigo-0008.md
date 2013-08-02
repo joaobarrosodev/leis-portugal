@@ -1,10 +1,8 @@
 ###### Artigo 8.º — Cumprimento das regras comunitárias
 
-A fim de assegurar o cumprimento da obrigação geral prevista no artigo 7.o, são estabelecidas nos termos do n.o 2 do artigo 12.o:
+A fim de assegurar o cumprimento da obrigação geral prevista no artigo 7.º, são estabelecidas nos termos do n.º 2 do artigo 12.º:
 
 1. Listas dos países terceiros ou partes de países terceiros dos quais são permitidas importações de produtos de origem animal especificados. Um país terceiro só será inserido nessas listas se tiver sido feita a esse país uma auditoria comunitária que comprove que as autoridades veterinárias competentes fornecem garantias adequadas quanto ao cumprimento ou da legislação comunitária.
-
-Ao elaborar ou actualizar essas listas, deve tomar-se nomeadamente em consideração:
 
 a) A legislação do país terceiro;
 
@@ -26,16 +24,14 @@ i) As regras de prevenção e controlo de doenças animais infecciosas ou contag
 
 2. A Comissão aprova as disposições necessárias para que sejam facultadas ao público versões regulares actualizadas de todas as listas estabelecidas ou actualizadas em conformidade com o presente artigo. As listas estabelecidas em conformidade com o presente artigo podem ser combinadas com outras listas estabelecidas para fins de saúde animal e pública, e podem também incluir modelos de certificados sanitários.
 
-3. As regras de origem para os produtos de origem animal e para os animais a partir dos quais estes produtos são obtidos são estabelecidas nos termos do n.o 2 do artigo 12.o
+3. As regras de origem para os produtos de origem animal e para os animais a partir dos quais estes produtos são obtidos são estabelecidas nos termos do n.º 2 do artigo 12.º
 
-4. As condições especiais de importação para cada país terceiro ou grupo de países terceiros, atendendo à situação de saúde animal do país ou países terceiros em questão, são estabelecidas nos termos do n.o 2 do artigo 12.o
+4. As condições especiais de importação para cada país terceiro ou grupo de países terceiros, atendendo à situação de saúde animal do país ou países terceiros em questão, são estabelecidas nos termos do n.º 2 do artigo 12.º
 
 5. Sempre que necessário:
 
-- as regras de execução do presente artigo,
+— as regras de execução do presente artigo,
 
-- os critérios de classificação dos países terceiros e regiões de países terceiros, no que diz respeito às doenças animais,
+— os critérios de classificação dos países terceiros e regiões de países terceiros, no que diz respeito às doenças animais,
 
-- as regras específicas relativas a tipos de introdução ou a produtos específicos, tais como a introdução por viajantes ou a introdução de amostras comerciais,
-
-podem ser estabelecidos nos termos do n.o 2 do artigo 12.o
+— as regras específicas relativas a tipos de introdução ou a produtos específicos, tais como a introdução por viajantes ou a introdução de amostras comerciais,

@@ -1,4 +1,4 @@
-## ANEXO IV — Princípios gerais da certificação
+### Princípios gerais da certificação
 
 1. O representante da autoridade de expedição competente que emitir um certificado de acompanhamento de uma remessa de produtos de origem animal deve assinar o certificado e garantir que lhe foi aposto um carimbo oficial. Este requisito é aplicável a todas as folhas do certificado, caso tenha mais do que uma.
 
@@ -12,7 +12,7 @@ a) Uma só folha de papel; ou
 
 b) Duas ou mais páginas que sejam parte integrante e inseparável de uma única folha de papel; ou
 
-c) Uma sequência de páginas numeradas por forma a indicar que cada uma delas constitui parte integrante de uma sequência finita (por exemplo, "página 2 de 4").
+c) Uma sequência de páginas numeradas por forma a indicar que cada uma delas constitui parte integrante de uma sequência finita (por exemplo, «página 2 de 4»).
 
 5. Os certificados devem ostentar um número de identificação único. Quando o certificado for constituído por uma sequência de páginas, o número deve constar em cada uma delas.
 

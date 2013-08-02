@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2003-01-23 | Directiva 2002/99/CE do Conselho, de 16 de Dezembro de 2002 |
+| 2013-08-02 | DIRETIVA 2013/20/UE DO CONSELHO de 13 de maio de 2013 e mais 1 ato |
