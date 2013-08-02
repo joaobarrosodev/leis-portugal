@@ -12,13 +12,11 @@ iii) exaustores de cozinha com uma potência eléctrica máxima total de entrada
 
 3. O presente regulamento não se aplica a ventoinhas:
 
-a) concebidas especificamente para funcionar em atmosferas potencialmente explosivas, tal como se encontra definido na Directiva 94/9/CE do Parlamento Europeu e do Conselho [([^6])](http://publications.europa.eu/resource/cellar/c765ffb6-5f03-4a3f-ac61-08fc3f3874b7.0001.03/DOC_1#ntr6-L_2011090PT.01000801-E0006);
+a) concebidas especificamente para funcionar em atmosferas potencialmente explosivas, tal como se encontra definido na Directiva 94/9/CE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/69a93151-6233-44c6-8512-777e7c27ad8e.0019.03/DOC_1#E0006));
 
-b) concebidas exclusivamente para utilização em caso de emergência, para funcionamento de curta duração, com respeito aos requisitos de protecção contra incêndios definidos na Directiva 89/106/CE do Conselho [([^7])](http://publications.europa.eu/resource/cellar/c765ffb6-5f03-4a3f-ac61-08fc3f3874b7.0001.03/DOC_1#ntr7-L_2011090PT.01000801-E0007);
+b) concebidas exclusivamente para utilização em caso de emergência, para funcionamento de curta duração, com respeito aos requisitos de protecção contra incêndios definidos na Directiva 89/106/CE do Conselho ([^7^](http://publications.europa.eu/resource/cellar/69a93151-6233-44c6-8512-777e7c27ad8e.0019.03/DOC_1#E0007));
 
-c) concebidas especificamente para funcionar: i) a. em locais onde a temperatura do gás movido exceda 100 °C, b. em locais onde a temperatura ambiente do motor que acciona a ventoinha, se estiver situado fora do fluxo de gás, exceda 65 °C, ii) em locais onde a temperatura média anual do gás movido e/ou a temperatura ambiente com o motor em funcionamento, se estiver situado fora do fluxo de gás, sejam inferiores a – 40 °C, iii) com uma tensão de alimentação > 1 000 V CA ou > 1 500 V CC, iv) em ambientes tóxicos, altamente corrosivos ou inflamáveis ou em ambientes com substâncias abrasivas;
-
-i) a. em locais onde a temperatura do gás movido exceda 100 °C, b. em locais onde a temperatura ambiente do motor que acciona a ventoinha, se estiver situado fora do fluxo de gás, exceda 65 °C,
+c) concebidas especificamente para funcionar:
 
 a. em locais onde a temperatura do gás movido exceda 100 °C,
 
@@ -30,4 +28,6 @@ iii) com uma tensão de alimentação > 1 000 V CA ou > 1 500 V CC,
 
 iv) em ambientes tóxicos, altamente corrosivos ou inflamáveis ou em ambientes com substâncias abrasivas;
 
-d) colocadas no mercado antes de 1 de Janeiro de 2015 como peças de substituição de ventoinhas idênticas integradas em produtos que tenham sido colocados no mercado antes de 1 de Janeiro de 2013; mas a embalagem, a informação sobre o produto e a documentação técnica devem indicar claramente, no que respeita às alíneas a), b) e c), que a ventoinha deve ser utilizada unicamente para os fins a que se destina e, no que respeita à alínea d), o(s) produto(s) a que se destina.
+d) colocadas no mercado antes de 1 de Janeiro de 2015 como peças de substituição de ventoinhas idênticas integradas em produtos que tenham sido colocados no mercado antes de 1 de Janeiro de 2013;
+
+e) destinadas a funcionar com eficiência energética ótima à velocidade de 8 000 rotações por minuto ou superior.

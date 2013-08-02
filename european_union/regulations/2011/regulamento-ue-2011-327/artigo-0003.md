@@ -4,15 +4,13 @@
 
 2. Cada requisito de eficiência energética para as ventoinhas constante do anexo I, secção 2, é aplicável em conformidade com o seguinte calendário:
 
-a) **primeira fase**: a partir de 1 de Janeiro de 2013, a meta de eficiência energética das ventoinhas de ventilação não pode ser inferior à definida no anexo I, secção 2, quadro 1;
+a) primeira fase: a partir de 1 de Janeiro de 2013, a meta de eficiência energética das ventoinhas de ventilação não pode ser inferior à definida no anexo I, secção 2, quadro 1;
 
-b) **segunda fase**: a partir de 1 de Janeiro 2015, a meta de eficiência energética de qualquer ventoinha não pode ser inferior à definida no anexo I, secção 2, quadro 2.
+b) segunda fase: a partir de 1 de Janeiro 2015, a meta de eficiência energética de qualquer ventoinha não pode ser inferior à definida no anexo I, secção 2, quadro 2.
 
 3. Os requisitos aplicáveis à informação sobre o produto que deve acompanhar as ventoinhas e à respectiva apresentação são definidos no anexo I, secção 3. Estes requisitos são aplicáveis a partir de 1 de Janeiro de 2013.
 
 4. Os requisitos de eficiência energética para as ventoinhas constantes do anexo I, secção 2, não são aplicáveis às ventoinhas concebidas para funcionarem:
-
-a) com uma eficiência energética óptima a uma velocidade de 8 000 rotações por minuto ou superior;
 
 b) em aplicações cujo «rácio específico» seja superior a 1,11;
 

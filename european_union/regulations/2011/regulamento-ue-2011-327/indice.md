@@ -18,18 +18,50 @@
 
 [Artigo 8º. — Entrada em vigor](artigo-0008.md)
 
+## ANEXO I
+
+### REQUISITOS DE CONCEPÇÃO ECOLÓGICA PARA AS VENTOINHAS
+
+[1. Definições para efeitos do anexo I](anexo-i/1-definicoes-para-efeitos-do-anexo-i.md)
+
+[2. Requisitos de eficiência energética das ventoinhas](anexo-i/2-requisitos-de-eficiencia-energetica-das-ventoinhas.md)
+
+[3. Requisitos aplicáveis à informação sobre o produto que deve acompanhar as ventoinhas](anexo-i/3-requisitos-aplicaveis-a-informacao-sobre-o-produto-que-dev.md)
+
+## ANEXO II
+
+### MEDIÇÕES E CÁLCULOS
+
+[1. Definições para efeitos do anexo II](anexo-ii/1-definicoes-para-efeitos-do-anexo-ii.md)
+
+[2. Método de medição](anexo-ii/2-metodo-de-medicao.md)
+
+[3. Método de cálculo](anexo-ii/3-metodo-de-calculo.md)
+
+[4. Metodologia para o cálculo da meta de eficiência energética](anexo-ii/4-metodologia-para-o-calculo-da-meta-de-eficiencia-energetic.md)
+
+[5. Aplicação da meta de eficiência energética](anexo-ii/5-aplicacao-da-meta-de-eficiencia-energetica.md)
+
+## ANEXO III
+
+[PROCEDIMENTO DE VERIFICAÇÃO PARA EFEITOS DE FISCALIZAÇÃO DO MERCADO](anexo-iii/procedimento-de-verificacao-para-efeitos-de-fiscalizacao-do.md)
+
+## ANEXO IV
+
+[PADRÕES DE REFERÊNCIA INDICATIVOS A QUE SE REFERE O ARTIGO 6.º](anexo-iv/padroes-de-referencia-indicativos-a-que-se-refere-o-artigo-6.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/c765ffb6-5f03-4a3f-ac61-08fc3f3874b7.0001.03/DOC_1#ntc1-L_2011090PT.01000801-E0001) [JO L 285 de 31.10.2009, p. 10](http://publications.europa.eu/resource/oj/JOL_2009_285_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/69a93151-6233-44c6-8512-777e7c27ad8e.0019.03/DOC_1#src.E0001)) JO L 285 de 31.10.2009, p. 10.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/c765ffb6-5f03-4a3f-ac61-08fc3f3874b7.0001.03/DOC_1#ntc2-L_2011090PT.01000801-E0002) [JO L 191 de 23.7.2009, p. 26](http://publications.europa.eu/resource/oj/JOL_2009_191_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/69a93151-6233-44c6-8512-777e7c27ad8e.0019.03/DOC_1#src.E0002)) JO L 191 de 23.7.2009, p. 26.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/c765ffb6-5f03-4a3f-ac61-08fc3f3874b7.0001.03/DOC_1#ntc3-L_2011090PT.01000801-E0003) [JO L 157 de 9.6.2006, p. 24](http://publications.europa.eu/resource/oj/JOL_2006_157_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/69a93151-6233-44c6-8512-777e7c27ad8e.0019.03/DOC_1#src.E0003)) JO L 157 de 9.6.2006, p. 24.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/c765ffb6-5f03-4a3f-ac61-08fc3f3874b7.0001.03/DOC_1#ntc4-L_2011090PT.01000801-E0004) [JO L 153 de 18.6.2010, p. 13](http://publications.europa.eu/resource/oj/JOL_2010_153_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/69a93151-6233-44c6-8512-777e7c27ad8e.0019.03/DOC_1#src.E0004)) JO L 153 de 18.6.2010, p. 13.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/c765ffb6-5f03-4a3f-ac61-08fc3f3874b7.0001.03/DOC_1#ntc5-L_2011090PT.01000801-E0005) [JO L 204 de 21.7.1998, p. 37](http://publications.europa.eu/resource/oj/JOL_1998_204_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/69a93151-6233-44c6-8512-777e7c27ad8e.0019.03/DOC_1#src.E0005)) JO L 204 de 21.7.1998, p. 37.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/c765ffb6-5f03-4a3f-ac61-08fc3f3874b7.0001.03/DOC_1#ntc6-L_2011090PT.01000801-E0006) [JO L 100 de 19.4.1994, p. 1](http://publications.europa.eu/resource/oj/JOL_1994_100_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/69a93151-6233-44c6-8512-777e7c27ad8e.0019.03/DOC_1#src.E0006)) JO L 100 de 19.4.1994, p. 1.
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/c765ffb6-5f03-4a3f-ac61-08fc3f3874b7.0001.03/DOC_1#ntc7-L_2011090PT.01000801-E0007) [JO L 40 de 11.2.1989, p. 12](http://publications.europa.eu/resource/oj/JOL_1989_040_R_TOC).
+> ([^7^](http://publications.europa.eu/resource/cellar/69a93151-6233-44c6-8512-777e7c27ad8e.0019.03/DOC_1#src.E0007)) JO L 40 de 11.2.1989, p. 12.

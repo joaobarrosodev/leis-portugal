@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2011-04-06 | Regulamento (UE) n. ° 327/2011 da Comissão, de 30 de Março de 2011 |
+| 2013-08-02 | REGULAMENTO (UE) N. o 666/2013 |
