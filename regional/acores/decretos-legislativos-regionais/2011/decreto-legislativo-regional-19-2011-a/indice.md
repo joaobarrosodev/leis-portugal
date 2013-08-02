@@ -12,15 +12,15 @@
 
 #### Secção I — Condições subjectivas
 
-[Artigo 3.º — Carteira profissional](artigo-0003.md)
+[Artigo 3.º — Habilitação profissional](artigo-0003.md)
 
-[Artigo 4.º — Averbamento de língua estrangeira](artigo-0004.md)
+[Artigo 4.º — Formação em língua estrangeira](artigo-0004.md)
 
 [Artigo 5.º — Formação](artigo-0005.md)
 
 [Artigo 6.º — Equiparação de cursos de formação](artigo-0006.md)
 
-[Artigo 7.º — Carteira profissional e distintivo](artigo-0007.md)
+[Artigo 7.º — Distintivo](artigo-0007.md)
 
 #### Secção II — Condições objectivas
 
@@ -51,3 +51,5 @@
 [Artigo 18.º — Revogação](artigo-0018.md)
 
 [Artigo 19.º — Entrada em vigor](artigo-0019.md)
+
+[Assinatura](assinatura.md)

@@ -5,3 +5,5 @@
 2 - Os profissionais de informação turística titulares de carteira profissional emitida antes da entrada em vigor do presente diploma devem requerer, no prazo de 90 dias após a entrada em vigor do presente regime, ao serviço competente do departamento do Governo Regional com atribuições em matéria do trabalho a emissão do distintivo previsto no n.º 1 do artigo 7.º, juntando para o efeito cópia da carteira profissional de que são titulares.
 
 3 - Mantêm o reconhecimento de equiparação do plano de estudos os cursos de formação que, antes da entrada em vigor do presente diploma, o tenham sido por despacho emitido em conformidade com a Portaria n.º 79/2004, de 23 de Setembro.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 9/2013/A - Diário da República n.º 147/2013, Série I de 2013-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/9-2013-498561), em vigor a partir de 2013-08-02

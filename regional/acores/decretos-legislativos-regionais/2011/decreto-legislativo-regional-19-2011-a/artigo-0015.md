@@ -21,3 +21,5 @@ b) O procedimento a observar;
 c) Os critérios a que obedece a ponderação do mérito curricular, na situação prevista na alínea a) do n.º 1;
 
 d) O plano de curso e de estudos e respectivo regime de avaliação de conhecimentos do curso qualificante previsto na alínea b) do n.º 1.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 9/2013/A - Diário da República n.º 147/2013, Série I de 2013-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/9-2013-498561), em vigor a partir de 2013-08-02
