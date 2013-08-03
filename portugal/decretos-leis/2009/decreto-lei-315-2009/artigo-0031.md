@@ -1,7 +1,11 @@
 ###### Artigo 31.º — Lutas entre animais
 
-1 - Quem promover ou participar com animais em lutas entre estes é punido com pena de prisão até 1 ano ou com pena de multa.
+1 - Quem promover, por qualquer forma, lutas entre animais, nomeadamente através da organização de evento, divulgação, venda de ingressos, fornecimento de instalações, prestação de auxílio material ou qualquer outra atividade dirigida à sua realização, é punido com pena de prisão até 3 anos ou com pena de multa.
 
-2 - A tentativa é punível.
+2 - Quem participar, por qualquer forma, com animais em lutas entre estes é punido com pena de prisão até 2 anos ou com pena de multa.
 
-3 - Excepcionam-se do disposto no n.º 1 os eventos de carácter cultural que garantam a protecção da saúde pública e animal, devidamente autorizados pela DGV.
+3 - A tentativa é punível.
+
+4 - Excecionam-se do disposto nos números anteriores os eventos de carácter cultural que garantam a proteção da saúde pública e animal, devidamente autorizados pela DGAV.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 46/2013 - Diário da República n.º 127/2013, Série I de 2013-07-04](https://diariodarepublica.pt/dr/detalhe/lei/46-2013-497605), em vigor a partir de 2013-08-03

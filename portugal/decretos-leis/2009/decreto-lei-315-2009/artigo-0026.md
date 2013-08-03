@@ -1,9 +1,11 @@
-###### Artigo 26.º — Provas
+###### Artigo 26.º — Certificado de qualificações
 
-1 - Os candidatos à certificação de treinadores de cães perigosos ou potencialmente perigosos devem ser capazes de demonstrar a sua habilitação técnica para influenciar e adaptar o carácter do canídeo, bem como promover a sua integração no meio ambiente, com segurança.
+1 - O certificado de qualificações de treinador de cães perigosos e potencialmente perigosos, referido na alínea d) do n.º 2 do artigo anterior, é emitido por entidade certificadora, após aprovação em provas teóricas e práticas através das quais o candidato demonstre a sua habilitação técnica para influenciar e adaptar o carácter do canídeo, bem como promover a sua integração no meio ambiente, com segurança, devendo ser dado conhecimento do certificado à DGAV, no prazo máximo de 10 dias.
 
-2 - A aptidão de treinador deve ser comprovada por meio de provas teóricas e provas práticas.
+2 - As provas teóricas referidas no número anterior devem incidir sobre comportamento animal, metodologia de treino, aprendizagem e extinção de comportamentos, devendo a avaliação prática fazer-se com a presença de animal próprio ou de terceiros, sempre devidamente identificados, para que cada cão só possa realizar a prova com um candidato.
 
-3 - As provas teóricas referidas no número anterior devem incidir sobre comportamento animal, metodologia de treino, aprendizagem e extinção de comportamentos, devendo a avaliação prática fazer-se com a presença de animal próprio ou de terceiros, sempre devidamente identificados, para que cada cão só possa realizar a prova com um candidato.
+3 - A certificação das entidades certificadoras, o modelo de provas e a avaliação dos candidatos são definidos por portaria do membro do Governo responsável pela área da agricultura.
 
-4 - Em caso de aprovação do treinador, é-lhe emitido um certificado pela entidade certificadora que comprove a sua habilitação de treinador de cães perigosos ou potencialmente perigosos, com validade de cinco anos.
+4 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 46/2013 - Diário da República n.º 127/2013, Série I de 2013-07-04](https://diariodarepublica.pt/dr/detalhe/lei/46-2013-497605)

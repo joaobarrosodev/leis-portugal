@@ -16,9 +16,13 @@
 
 [Artigo 5.º — Detenção de cães perigosos ou potencialmente perigosos](artigo-0005.md)
 
+[Artigo 5.º-A — Comprovativo de aprovação em formação](artigo-0005-a.md)
+
 [Artigo 6.º — Detenção de outros animais perigosos ou potencialmente perigosos](artigo-0006.md)
 
-[Artigo 7.º — Registo de animais](artigo-0007.md)
+[Artigo 6.º-A — Validade da licença](artigo-0006-a.md)
+
+[Artigo 7.º — Identificação e registo de animais](artigo-0007.md)
 
 [Artigo 8.º — Taxas](artigo-0008.md)
 
@@ -56,23 +60,25 @@
 
 [Artigo 23.º — Locais destinados ao treino](artigo-0023.md)
 
-[Artigo 24.º — Certificação dos treinadores](artigo-0024.md)
+[Artigo 24.º — Reserva de atividade de treinadores de cães perigosos e potencialmente perigosos](artigo-0024.md)
 
-[Artigo 25.º — Condições de acesso à certificação](artigo-0025.md)
+[Artigo 25.º — Título profissional de treinador de cães perigosos e potencialmente perigosos](artigo-0025.md)
 
-[Artigo 26.º — Provas](artigo-0026.md)
+[Artigo 26.º — Certificado de qualificações](artigo-0026.md)
 
-[Artigo 27.º — Lista de treinadores certificados](artigo-0027.md)
+[Artigo 27.º — Lista de treinadores de cães perigosos e potencialmente perigosos](artigo-0027.md)
 
 [Artigo 28.º — Obrigações dos treinadores](artigo-0028.md)
 
-[Artigo 29.º — Suspensão ou cancelamento da certificação](artigo-0029.md)
+[Artigo 29.º — Suspensão ou cassação do título profissional](artigo-0029.md)
 
 ### Capítulo V — Regime sancionatório
 
 #### Secção I — Princípios gerais relativos aos crimes e às contra-ordenações
 
 [Artigo 30.º — Fiscalização](artigo-0030.md)
+
+[Artigo 30.º-A](artigo-0030-a.md)
 
 #### Secção II — Crimes
 
@@ -81,6 +87,8 @@
 [Artigo 32.º — Ofensas à integridade física dolosas](artigo-0032.md)
 
 [Artigo 33.º — Ofensas à integridade física negligentes](artigo-0033.md)
+
+[Artigo 33.º-A — Detentor sob efeito de álcool ou de substâncias estupefacientes ou psicotrópicas](artigo-0033-a.md)
 
 [Artigo 34.º — Aplicação subsidiária](artigo-0034.md)
 
@@ -94,11 +102,15 @@
 
 [Artigo 38.º — Contra-ordenações](artigo-0038.md)
 
+[Artigo 38.º-A — Reincidência](artigo-0038-a.md)
+
 [Artigo 39.º — Medidas preventivas](artigo-0039.md)
 
 [Artigo 40.º — Sanções acessórias](artigo-0040.md)
 
-[Artigo 41.º — Processamento das contra-ordenações e destino das coimas](artigo-0041.md)
+[Artigo 41.º — Tramitação processual e destino das coimas](artigo-0041.md)
+
+[Artigo 41.º-A — Registo de infrações](artigo-0041-a.md)
 
 ### Capítulo VI — Disposições finais e transitórias
 
@@ -109,5 +121,7 @@
 [Artigo 44.º — Norma revogatória](artigo-0044.md)
 
 [Artigo 45.º — Entrada em vigor](artigo-0045.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — Termo de responsabilidade para licença de detenção de animais perigosos e potencialmente perigosos](anexo/anexo.md)

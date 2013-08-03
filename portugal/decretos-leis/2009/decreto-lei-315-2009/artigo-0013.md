@@ -6,4 +6,6 @@
 
 3 - Aquando da utilização de cães potencialmente perigosos em actos de terapia social realizados em local devidamente delimitado para o efeito, ou durante os actos venatórios, estes são dispensados da utilização dos meios de contenção previstos no número anterior.
 
-4 - As câmaras municipais, no âmbito das suas competências, podem regular as condições de autorização de circulação e permanência de animais potencialmente perigosos e animais perigosos nas ruas, parques, jardins e outros locais públicos, podendo determinar, por razões de segurança e ordem pública, as zonas onde seja proibida a sua permanência e circulação e, no que se refere a cães, também as zonas e horas em que a circulação é permitida, estabelecendo as condições em que esta se pode fazer sem o uso de trela ou de açaimo funcional.
+4 - Os municípios, no âmbito das suas competências, regulam e publicitam as condições de autorização de circulação e permanência de animais potencialmente perigosos e animais perigosos nas ruas, parques, jardins e outros locais públicos, podendo determinar, por razões de segurança e ordem pública, as zonas onde é proibida a sua permanência e circulação e, no que se refere a cães, também as zonas e horas em que a circulação é permitida, estabelecendo as condições em que esta se pode fazer sem o uso de trela ou de açaimo funcional.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 46/2013 - Diário da República n.º 127/2013, Série I de 2013-07-04](https://diariodarepublica.pt/dr/detalhe/lei/46-2013-497605), em vigor a partir de 2013-08-03

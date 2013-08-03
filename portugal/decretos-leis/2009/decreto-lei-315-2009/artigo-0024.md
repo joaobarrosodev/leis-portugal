@@ -1,9 +1,11 @@
-###### Artigo 24.º — Certificação dos treinadores
+###### Artigo 24.º — Reserva de atividade de treinadores de cães perigosos e potencialmente perigosos
 
-1 - O treino de cães perigosos ou potencialmente perigosos previsto no artigo 21.º só pode ser ministrado por treinadores certificados para esse efeito.
+1 - O treino de cães perigosos ou potencialmente perigosos, previsto no artigo 21.º, só pode ser ministrado por treinador possuidor do respetivo título profissional, emitido nos termos do artigo seguinte.
 
-2 - A certificação dos treinadores é da competência da DGV ou de entidades às quais seja reconhecida a capacidade para proceder a tal certificação por despacho do director-geral de Veterinária publicado no Diário da República, 2.ª série.
+2 - (Revogado.)
 
-3 - Para que lhes seja reconhecida a capacidade para proceder à certificação de treinadores nos termos do número anterior, as entidades referidas no número anterior devem submeter à aprovação do director-geral de Veterinária o modelo de avaliação dos candidatos, elaborado de acordo com os critérios estabelecidos nos artigos seguintes.
+3 - (Revogado.)
 
-4 - O modelo de avaliação dos candidatos é divulgado no sítio da Internet da DGV.
+4 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 46/2013 - Diário da República n.º 127/2013, Série I de 2013-07-04](https://diariodarepublica.pt/dr/detalhe/lei/46-2013-497605), em vigor a partir de 2013-08-03

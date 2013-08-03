@@ -1,16 +1,20 @@
 ###### Artigo 5.º — Detenção de cães perigosos ou potencialmente perigosos
 
-1 - A detenção de cães perigosos ou potencialmente perigosos, enquanto animais de companhia, carece de licença emitida pela junta de freguesia da área de residência do detentor, entre os três e os seis meses de idade.
+1 - A detenção de cães perigosos ou potencialmente perigosos, enquanto animais de companhia, carece de licença emitida pela junta de freguesia da área de residência do detentor, entre os 3 e os 6 meses de idade do animal, atribuída após comprovação da idoneidade do detentor.
 
-2 - A licença referida no número anterior é obtida pelo detentor após a entrega na junta de freguesia respectiva dos seguintes elementos, além daqueles exigidos nas normas vigentes em matéria de identificação de cães e gatos:
+2 - Para efeitos do disposto no número anterior, o detentor entrega na junta de freguesia respetiva os seguintes elementos, além dos exigidos nas normas vigentes em matéria de identificação de cães e gatos:
 
 a) Termo de responsabilidade, conforme modelo constante do anexo ao presente decreto-lei, do qual faz parte integrante;
 
-b) Pedido de certificado do registo criminal, nos termos do disposto no Decreto-Lei n.º 381/98, de 27 de Novembro, com a redacção que lhe foi dada pelo Decreto-Lei n.º 20/2007, de 23 de Janeiro, ou, quando tal não seja possível, certificado do registo criminal, do qual resulte não ter sido o detentor condenado, por sentença transitada em julgado, há menos de cinco anos, por crimes dolosos contra a vida, integridade física, saúde pública ou paz pública;
+b) Certificado do registo criminal, constituindo indício de falta de idoneidade o facto de o detentor ter sido condenado, por sentença transitada em julgado, por qualquer dos crimes previstos no presente decreto-lei, por crime de homicídio por negligência, por crime doloso contra a vida, a integridade física, a liberdade pessoal, a liberdade e autodeterminação sexual, a saúde pública ou a paz pública, tráfico de estupefacientes e substâncias psicotrópicas, tráfico de pessoas, tráfico de armas, ou por outro crime doloso cometido com uso de violência;
 
 c) Documento que certifique a formalização de um seguro de responsabilidade civil, nos termos do disposto no artigo 10.º;
 
 d) Comprovativo da esterilização, quando aplicável.
+
+e) Boletim sanitário atualizado, que comprove, em especial, a vacinação antirrábica; e
+
+f) Comprovativo de aprovação em formação para a detenção de cães perigosos ou potencialmente perigosos.
 
 3 - A licença pode ser solicitada pela autoridade competente, a qualquer momento, devendo o detentor, aquando de qualquer deslocação dos cães perigosos ou potencialmente perigosos, estar sempre acompanhado da mesma.
 
@@ -28,6 +32,8 @@ iv) Que a estada terá uma duração inferior a quatro meses, indicando a data d
 
 b) Quando a permanência em território nacional seja de duração igual ou superior a quatro meses, o detentor do animal ou animais deve:
 
-i) Apresentar-se ao veterinário municipal da área em que se encontra, o qual procede ao registo do animal ou animais, no Sistema de Identificação de Caninos e Felinos (SICAFE);
+i) Apresentar-se ao veterinário municipal da área em que se encontra, o qual procede ao registo do animal ou animais no Sistema de Identificação de Caninos e Felinos (SICAFE), aprovado pelo Decreto-Lei n.º 313/2003, de 17 de dezembro, alterado pela Lei n.º 49/2007, de 31 de agosto;
 
 ii) Sem prejuízo do disposto no n.º 3 do artigo 19.º, proceder à esterilização do animal ou animais, no prazo de 15 dias, remetendo o comprovativo daquela intervenção à direcção de serviços veterinários da respectiva área, no prazo máximo de 15 dias após a realização da mesma, a qual dá conhecimento ao médico veterinário do ponto de entrada.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 46/2013 - Diário da República n.º 127/2013, Série I de 2013-07-04](https://diariodarepublica.pt/dr/detalhe/lei/46-2013-497605), em vigor a partir de 2013-08-03
