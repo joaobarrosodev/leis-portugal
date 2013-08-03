@@ -46,6 +46,14 @@ f) O limite máximo do subsídio a fundo perdido é de (euro) 1500000 e o total 
 
 4 - Quando se trate de projectos de potencial interesse nacional (PIN), não se aplica o disposto no n.º 1, sendo fixados no despacho a que se refere o n.º 2 do artigo 11.º a natureza e o montante dos apoios a conceder.
 
+5 - Excecionalmente, os subsídios reembolsáveis, para os projetos de investimento de montante superior a (euro) 50.000 e de montante igual ou inferior a (euro) 50.000, podem ser amortizados, no prazo máximo de oito e de seis anos, respetivamente, mediante a apresentação, pelo beneficiário, de requerimento devidamente fundamentado, dirigido ao Instituto de Financiamento da Agricultura e Pescas, I. P. (IFAP, I. P.).
+
+6 - O IFAP, I. P., define e publica, previamente, no seu sítio da internet, os critérios e as condições de revisão da amortização dos subsídios, e aprova os novos planos de reembolso.
+
+7 - O prazo de quatro, seis e oito anos, previsto nos números 2 e 3, é contado a partir da data do pagamento do subsídio.
+
+> Alterado pelo/a Artigo 5.º do/a [Portaria n.º 244/2013 - Diário da República n.º 148/2013, Série I de 2013-08-02](https://diariodarepublica.pt/dr/detalhe/portaria/244-2013-498528), em vigor a partir de 2013-08-03
+
 > Alterado pelo/a Artigo 9.º do/a [Portaria n.º 89/2007 - Diário da República n.º 14/2007, Série I de 2007-01-19](https://diariodarepublica.pt/dr/detalhe/portaria/89-2007-522644), em vigor a partir de 2007-01-24
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1413/2006 - Diário da República n.º 241/2006, Série I de 2006-12-18](https://diariodarepublica.pt/dr/detalhe/portaria/1413-2006-552352), em vigor a partir de 2006-12-23
