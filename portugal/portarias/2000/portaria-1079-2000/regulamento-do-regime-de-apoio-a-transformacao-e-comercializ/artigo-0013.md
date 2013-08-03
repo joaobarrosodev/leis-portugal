@@ -52,7 +52,17 @@ d) O limite máximo do subsídio a fundo perdido é de (euro) 1820000 e o do tot
 
 3 - O subsídio reembolsável assume a forma de empréstimo à taxa 0, amortizável no prazo máximo de seis anos, sendo de três anos o período de carência e de três anos o período de reembolso, para os projectos de investimento de montante superior a (euro) 50000. Para os projectos de investimento de montante igual ou inferior a (euro) 50000, o prazo é de quatro anos, sendo de dois anos o período de carência e de dois anos o período de reembolso.
 
+4 - Excecionalmente, os subsídios reembolsáveis, para os projetos de investimento de montante superior a (euro) 50.000 e de montante igual ou inferior a (euro) 50.000, podem ser amortizados, no prazo máximo de oito e de seis anos, respetivamente, mediante a apresentação, pelo beneficiário, de requerimento devidamente fundamentado, dirigido ao Instituto de Financiamento da Agricultura e Pescas, I. P. (IFAP, I. P.).
+
+5 - O IFAP, I. P., define e publica, previamente, no seu sítio da internet, os critérios e as condições de revisão da amortização dos subsídios, e aprova os novos planos de reembolso.
+
+6 - O prazo de quatro, seis e oito anos, previsto nos números 3 e 4, é contado a partir da data do pagamento do subsídio.
+
+> Nota: [Artigo 8.º, Portaria n.º 244/2013 - Diário da República n.º 148/2013, Série I de 2013-08-02](https://diariodarepublica.pt/dr/detalhe/portaria/244-2013-498528) A alteração ao presente artigo aplica-se aos montantes ainda não reembolsados ou cobrados, relativos a investimentos em situação regular.
+
 > Nota: [2.º, Portaria n.º 393/2006 - Diário da República n.º 80/2006, Série I-B de 2006-04-24](https://diariodarepublica.pt/dr/detalhe/portaria/393-2006-661552) A alteração ao n.º 3 do presente artigo aplica-se às operações já aprovadas cujo período de reembolso não esteja ainda a decorrer. Para operações cujo período de reembolso já esteja em curso, o prazo de reembolso inicialmente fixado é acrescido de um ano.
+
+> Alterado pelo/a Artigo 4.º do/a [Portaria n.º 244/2013 - Diário da República n.º 148/2013, Série I de 2013-08-02](https://diariodarepublica.pt/dr/detalhe/portaria/244-2013-498528), em vigor a partir de 2013-08-03
 
 > Alterado pelo/a 1.º do/a [Portaria n.º 393/2006 - Diário da República n.º 80/2006, Série I-B de 2006-04-24](https://diariodarepublica.pt/dr/detalhe/portaria/393-2006-661552), em vigor a partir de 2006-04-29
 
