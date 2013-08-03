@@ -10,7 +10,7 @@
 
 ### Capítulo II — Âmbito da actividade das empresas de animação turística
 
-[Artigo 3.º — Actividades próprias e acessórias das empresas de animação turística](artigo-0003.md)
+[Artigo 3.º — Actividades de animação turística](artigo-0003.md)
 
 [Artigo 4.º — Tipo de actividades](artigo-0004.md)
 
@@ -28,13 +28,17 @@
 
 [Artigo 10.º — Obrigação de comunicação](artigo-0010.md)
 
-### Capítulo IV — Inscrição no RNAAT
+[Artigo 10.º-A — Informação pública no RNAAT](artigo-0010-a.md)
 
-[Artigo 11.º — Requerimento de inscrição no RNAAT](artigo-0011.md)
+### Capítulo IV — Mera comunicação prévia para inscrição no RNAAT
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 95/2013 - Diário da República n.º 138/2013, Série I de 2013-07-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/95-2013-498127), em vigor a partir de 2013-08-03
+
+[Artigo 11.º — Acesso à atividade de animação turística](artigo-0011.md)
 
 [Artigo 12.º — Tramitação](artigo-0012.md)
 
-[Artigo 13.º — Consulta ao ICNB, I. P.](artigo-0013.md)
+[Artigo 13.º — Reconhecimento de atividades de turismo de natureza](artigo-0013.md)
 
 [Artigo 14.º — Decisão sobre o registo](artigo-0014.md)
 
@@ -42,15 +46,17 @@
 
 [Artigo 16.º — Taxas](artigo-0016.md)
 
+[Artigo 16.º-A — Acesso de empresas de animação turística às atividades próprias das agências de viagens e turismo](artigo-0016-a.md)
+
 [Artigo 17.º — Início da actividade](artigo-0017.md)
 
 [Artigo 18.º — Validade e cancelamento do registo](artigo-0018.md)
 
-[Artigo 19.º — Sistema de informação](artigo-0019.md)
+[Artigo — Sistema de informação](artigo-0019.md)
 
 ### Capítulo V — Turismo de natureza
 
-[Artigo 20.º — Pedido de reconhecimento](artigo-0020.md)
+[Artigo 20.º — Reconhecimento de atividades de turismo de natureza](artigo-0020.md)
 
 [Artigo 21.º — Critérios de reconhecimento](artigo-0021.md)
 
@@ -66,21 +72,27 @@
 
 [Artigo 26.º — Utilização de meios de transporte](artigo-0026.md)
 
-### Capítulo VII — Das garantias
+### Capítulo VII — Das garantias financeiras
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 95/2013 - Diário da República n.º 138/2013, Série I de 2013-07-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/95-2013-498127), em vigor a partir de 2013-08-03
 
 [Artigo 27.º — Seguros obrigatórios](artigo-0027.md)
 
-[Artigo 28.º — Causas de exclusão](artigo-0028.md)
+[Artigo 28.º — Isenções gerais](artigo-0028.md)
 
-### Capítulo VIII — Empresas estabelecidas fora do território nacional
+[Artigo 28.º-A — Isenção específica para livre prestação de serviços](artigo-0028-a.md)
 
-[Artigo 29.º — Empresas estabelecidas na União Europeia](artigo-0029.md)
+### Capítulo VIII — Empresas em livre prestação de serviços em território nacional
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 95/2013 - Diário da República n.º 138/2013, Série I de 2013-07-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/95-2013-498127), em vigor a partir de 2013-08-03
+
+[Artigo 29.º — Livre prestação de serviços](artigo-0029.md)
 
 ### Capítulo IX — Regime sancionatório
 
 [Artigo 30.º — Competência para a fiscalização](artigo-0030.md)
 
-[Artigo 31.º — Contra-ordenações](artigo-0031.md)
+[Artigo 31.º — Contraordenações](artigo-0031.md)
 
 [Artigo 32.º — Sanções acessórias](artigo-0032.md)
 
@@ -90,7 +102,7 @@
 
 [Artigo 35.º — Produto das coimas](artigo-0035.md)
 
-[Artigo 36.º — Suspensão temporária](artigo-0036.md)
+[Artigo 36.º — Aplicação de medidas cautelares](artigo-0036.md)
 
 ### Capítulo X — Disposições finais e transitórias
 
@@ -102,8 +114,14 @@
 
 [Artigo 40.º — Regiões Autónomas](artigo-0040.md)
 
+[Artigo 40.º-A — Cooperação Administrativa](artigo-0040-a.md)
+
 [Artigo 41.º — Empresas de animação turística e operadores marítimo-turísticos existentes](artigo-0041.md)
 
 [Artigo 42.º — Norma revogatória](artigo-0042.md)
 
 [Artigo 43.º — Entrada em vigor](artigo-0043.md)
+
+[Anexo — Lista exemplificativa de atividades de empresas de animação turística (a que se refere o n.º 1 do artigo 3.º)](anexo/anexo.md)
+
+[Assinatura](anexo/assinatura.md)

@@ -11,3 +11,5 @@ b) Tenha sido previamente paga a taxa prevista no artigo anterior;
 c) Tenha sido entregue uma declaração prévia de início de actividade ao Turismo de Portugal, I. P., na qual o requerente se responsabiliza pelo cumprimento dos requisitos adequados ao exercício da respectiva actividade.
 
 3 - Verificados os pressupostos referidos no número anterior, o Turismo de Portugal, I. P., procede ao registo da empresa no prazo máximo de 10 dias contados da recepção da declaração prévia de início de actividade.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 95/2013 - Diário da República n.º 138/2013, Série I de 2013-07-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/95-2013-498127), em vigor a partir de 2013-08-03

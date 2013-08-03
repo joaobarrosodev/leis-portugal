@@ -17,3 +17,5 @@ e) Seja expressamente pedido o cancelamento pela empresa registada.
 3 - Para efeitos da alínea d) do número anterior, considera-se que a empresa de animação turística ou o operador marítimo-turístico violou de forma reiterada o presente decreto-lei, ou as normas de protecção ambiental, quando, durante o período de dois anos, incorra em pelo menos três contra-ordenações punidas com coima.
 
 4 - A decisão de cancelamento é fundamentada e notificada à empresa visada, salvo no caso previsto na alínea e) do n.º 2 em que é dispensada a fundamentação da decisão.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 95/2013 - Diário da República n.º 138/2013, Série I de 2013-07-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/95-2013-498127), em vigor a partir de 2013-08-03

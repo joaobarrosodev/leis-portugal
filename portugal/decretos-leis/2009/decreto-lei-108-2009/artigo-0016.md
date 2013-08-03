@@ -1,31 +1,45 @@
 ###### Artigo 16.º — Taxas
 
-1 - Pelo registo das empresas de animação turística no RNAAT é devida uma taxa única no valor de:
+1 - Sem prejuízo do disposto no n.º 3, pela inscrição no RNAAT de empresas de animação turística estabelecidas em território nacional é devida uma taxa, com o valor a seguir indicado, consoante o caso:
 
-a) (euro) 950, para empresas certificadas como microempresas de acordo com o previsto no Decreto-Lei n.º 372/2007, de 6 de Novembro;
+a) 135,00 EUR, para empresas de animação turística e operadores marítimo-turísticos que não pretendam reconhecimento como prestando atividades de turismo de natureza;
 
-b) (euro) 1500, para as restantes.
+b) 240,00 EUR, para empresas de animação turística e operadores marítimo-turísticos que pretendam reconhecimento como prestando atividades de turismo de natureza;
 
-2 - Pelo registo de operadores marítimo-turísticos no RNAAT é devida uma taxa única no valor de (euro) 245.
+c) 90,00 EUR, para empresas de animação turística cuja atividade seja exclusivamente o desenvolvimento, em ambiente urbano, de percursos pedestres e visitas a museus, palácios e monumentos e, simultaneamente, se encontrem isentas da obrigação de contratação dos seguros previstos no artigo 27.º, nos termos da alínea b) do n.º 1 do artigo 28.º.
 
-3 - Os operadores marítimo-turísticos que pretendam registar-se como empresas de animação turística e reúnam os requisitos previstos no presente decreto-lei para o efeito pagam uma taxa de valor correspondente ao diferencial entre o valor pago pelo registo como operadores marítimo-turísticos e o valor da taxa devida pelo registo como empresas de animação turística.
+2 - As empresas de animação turística e operadores marítimo-turísticos, em regime de livre prestação de serviços em território nacional que pretendam reconhecimento como prestando atividades de turismo de natureza ficam sujeitas ao pagamento de uma taxa de 75,00 EUR.
 
-4 - Os valores das taxas referidos nos n.os 1 e 2 são automaticamente actualizados a 1 de Março de cada ano, com base na variação do índice médio de preços no consumidor no continente, relativo ao ano anterior, excluindo a habitação, e publicado pelo Instituto Nacional de Estatística.
+3 - Quando se trate de microempresas, os valores previstos nos números anteriores são reduzidos, respetivamente, para:
 
-5 - O produto das taxas referidas nos números anteriores, reverte em:
+a) 90,00 EUR, quanto ao valor referido na alínea a) do n.º 1;
 
-a) 20 % para o ICNB, I. P.;
+b) 160,00 EUR, quanto ao valor referido na alínea b) do n.º 1;
 
-b) 20 % para o IPTM, I. P.;
+c) 20,00 EUR, quanto ao valor referido na alínea c) do n.º 1;
+
+d) 45,00 EUR, quanto ao valor referido no número anterior.
+
+4 - As empresas registadas no RNAAT que queiram ver reconhecida a sua atividade como de turismo de natureza, pagam uma taxa de valor correspondente à diferença entre o valor pago e o valor devido nos termos dos números anteriores.
+
+5 - Os valores das taxas referidos nos n.os 1 a 3 são atualizados a 1 de março, de três em três anos, a partir de 2016, com base na média de variação do índice médio de preços ao consumidor no continente, relativo aos três anos anteriores, excluindo a habitação, e publicado pelo Instituto Nacional de Estatística, I. P. (INE, I. P.).
+
+6 - Consideram-se microempresas as empresas certificadas como tal de acordo com o Decreto-Lei n.º 372/2007, de 6 de novembro, alterado pelo Decreto-Lei n.º 143/2009, de 16 de junho, no momento em que sejam devidas as taxas referidas nos números anteriores.
+
+7 - O produto das taxas referidas nos n.os 1 a 3, reverte em:
+
+a) 20 % para o ICNF, I. P.;
+
+b) 20 % para a DGRM;
 
 c) 20 % para a DGAM;
 
-d) 40 % para o Turismo de Portugal, I. P.
+d) 40 % para o Turismo de Portugal, I. P..
 
-6 - Com o pagamento das taxas a que se referem os n.os 1 e 2, as empresas de animação turística e os operadores marítimo-turísticos ficam isentos do pagamento de quaisquer outras taxas ou licenças exigidas para o exercício das suas actividades próprias, sem prejuízo da necessidade de pagamento:
+8 - Sem prejuízo do disposto no artigo 25.º, com a inscrição no RNAAT e o pagamento das taxas a que se refere o presente artigo, as empresas de animação turística e os operadores marítimo-turísticos ficam isentos da obrigação de obtenção de permissões administrativas e do pagamento de quaisquer outras taxas exigidas para o exercício das atividades abrangidas pelo presente decreto-lei, sendo contudo devido o pagamento das:
 
-a) De licenças individuais de pesca turística quando seja exercida esta modalidade da actividade marítimo-turística;
+a) Taxas relativas a licenças individuais de pesca turística quando seja exercida esta modalidade da atividade marítimo-turística;
 
-b) De taxas e licenças referentes à realização de espectáculos de natureza artística;
+b) Taxas e cauções, devidas pela emissão de títulos de utilização privativa de recursos hídricos nos termos do disposto no artigo 59.º na Lei da Água, aprovada pela Lei n.º 58/2005, de 29 de dezembro, e alterada pelos Decretos-Leis n.os 245/2009, de 22 de setembro, e 130/2012, de 22 de junho, e respetiva legislação complementar e regulamentar, quando esteja em causa a reserva de áreas do domínio público hídrico para o exercício da atividade ou instalação de estruturas de apoio ou quando tal utilização implicar alteração no estado dos recursos ou colocar esse estado em perigo.
 
-c) Das taxas, incluindo a prestação de cauções, devidas pela emissão de títulos de utilização de recursos hídricos nos termos do disposto na Lei da Água, aprovada pela Lei n.º 58/2005, de 29 de Dezembro, e respectiva legislação complementar e regulamentar.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 95/2013 - Diário da República n.º 138/2013, Série I de 2013-07-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/95-2013-498127), em vigor a partir de 2008-03-03

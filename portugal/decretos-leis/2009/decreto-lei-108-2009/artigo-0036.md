@@ -1,3 +1,17 @@
-###### Artigo 36.º — Suspensão temporária
+###### Artigo 36.º — Aplicação de medidas cautelares
 
-A ASAE é competente para determinar a suspensão temporária do funcionamento das empresas de animação turística e dos operadores marítimo-turísticos, na sua totalidade ou em parte, quando a falta de cumprimento das disposições legais aplicáveis puser em causa a segurança dos utilizadores.
+1 - A ASAE é competente para determinar a suspensão temporária, total ou parcial, do exercício da atividade e o encerramento temporário do estabelecimento nos seguintes casos:
+
+a) Quando deixe de se verificar algum dos requisitos legais exigidos para o exercício da atividade;
+
+b) Havendo declaração de insolvência da empresa, sem aprovação do respetivo plano;
+
+c) Quando não seja entregue ao Turismo de Portugal, I. P., o comprovativo de que os seguros obrigatórios, ou seguros, garantias financeiras ou instrumentos equivalentes se encontram em vigor, nos termos dos n.os 6 a 8 do artigo 27.º;
+
+d) Em caso de violação reiterada das normas estabelecidas no presente decreto-lei ou das normas de proteção ambiental.
+
+2 - A aplicação de medidas cautelares no caso previsto na alínea d) do número anterior é devidamente fundamentada e pressupõe a ocorrência de um prejuízo grave para os consumidores, para o ambiente ou para o mercado.
+
+3 - A aplicação de medidas cautelares é comunicada ao Turismo de Portugal, I. P., no prazo de três dias após a respetiva aplicação, para efeitos de averbamento ao registo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 95/2013 - Diário da República n.º 138/2013, Série I de 2013-07-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/95-2013-498127), em vigor a partir de 2013-08-03

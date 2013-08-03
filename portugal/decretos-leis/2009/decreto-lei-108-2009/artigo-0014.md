@@ -7,3 +7,5 @@
 3 - Com a inscrição no RNAAT, é emitido e enviado ao requerente, preferencialmente por via electrónica, um certificado de registo com os elementos referidos nas alíneas a) a g) do n.º 2 do artigo 9.º
 
 4 - No prazo de 10 dias a contar da data do registo, o Turismo de Portugal, I. P., comunica ao Instituto Portuário e dos Transportes Marítimos, I. P. (IPTM, I. P.), ou à Direcção-Geral da Autoridade Marítima (DGAM), consoante os casos, e ao Instituto da Água, I. P., o registo de operadores marítimo-turísticos e de empresas de animação turística cujo projecto de actividades inclua o exercício de actividades marítimo-turísticas, e à Direcção-Geral das Pescas e Aquicultura (DGPA), quando o exercício destas actividades inclua a modalidade da pesca turística.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 95/2013 - Diário da República n.º 138/2013, Série I de 2013-07-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/95-2013-498127), em vigor a partir de 2013-08-03

@@ -1,6 +1,6 @@
 ###### Artigo 4.º — Tipo de actividades
 
-1 - As actividades de animação turística desenvolvidas em áreas classificadas ou outras com valores naturais designam-se por actividades de turismo de natureza, desde que sejam reconhecidas como tal pelo Instituto de Conservação da Natureza e da Biodiversidade, I. P. (ICNB, I. P.), nos termos previstos no capítulo v.
+1 - As atividades de animação turística desenvolvidas em áreas classificadas ou outras com valores naturais designam-se por atividades de turismo de natureza, desde que sejam reconhecidas como tal, nos termos previstos no artigo 13.º e no capítulo v.
 
 2 - As actividades de animação turística desenvolvidas mediante utilização de embarcações com fins lucrativos designam-se por actividades marítimo-turísticas e integram as seguintes modalidades:
 
@@ -21,3 +21,5 @@ g) Aluguer ou utilização de motas de água e de pequenas embarcações dispens
 h) Outros serviços, designadamente os respeitantes a serviços de reboque de equipamentos de carácter recreativo, tais como bananas, pára-quedas, esqui aquático.
 
 3 - As embarcações, com ou sem propulsão, e demais meios náuticos utilizados na actividade marítimo-turística estão sujeitos aos requisitos e procedimentos técnicos, designadamente em termos de segurança, regulados por diploma próprio.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 95/2013 - Diário da República n.º 138/2013, Série I de 2013-07-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/95-2013-498127), em vigor a partir de 2013-08-03
