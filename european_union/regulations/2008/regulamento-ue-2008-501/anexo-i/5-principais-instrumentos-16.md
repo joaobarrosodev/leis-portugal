@@ -1,13 +1,15 @@
 ### 5. Principais instrumentos
 
-— Internet,
+— Internet e outros meios eletrónicos,
 
-— relações públicas com os meios de informação e o sector publicitário (imprensa científica e especializada, imprensa feminina, imprensa culinária),
+— promoção nos locais de venda (provas, receitas, difusão de informação),
 
-— contactos com as associações de consumidores,
+— relações com a imprensa e relações públicas (eventos, participação em feiras, etc.),
 
-— meios de informação audiovisuais,
+— publicidade (ou publirreportagem) na imprensa,
 
-— documentação escrita (prospectos, brochuras, etc.),
+— meios de informação audiovisuais (televisão e rádio),
 
-— informação nos locais de venda.
+— participação em feiras,
+
+— outros instrumentos.

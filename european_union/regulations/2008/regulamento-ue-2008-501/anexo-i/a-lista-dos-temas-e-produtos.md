@@ -24,8 +24,8 @@
 
 — símbolo gráfico das regiões ultraperiféricas, como definido na legislação agrícola,
 
-— denominação de origem protegida (DOP), indicação geográfica protegida (IGP) ou especialidade tradicional garantida (ETG), em conformidade com os Regulamentos (CE) n.º 509/2006 do Conselho ([^11^](http://publications.europa.eu/resource/cellar/8065125d-f77b-42a2-a5b6-428bcfe6ab86.0018.03/DOC_1#E0011)) e (CE) n.º 510/2006 do Conselho ([^12^](http://publications.europa.eu/resource/cellar/8065125d-f77b-42a2-a5b6-428bcfe6ab86.0018.03/DOC_1#E0012)), e produtos registados ao abrigo desses regimes,
+— produtos cobertos pelos regimes relativos às denominações de origem protegidas (DOP), indicações geográficas protegidas (IGP), especialidades tradicionais garantidas (ETG) ou menções de qualidade facultativas, em conformidade com o Regulamento (UE) n.º 1152/2012 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/80a35fe3-7c15-4131-868b-fb34b8ede514.0018.04/DOC_1#E0011)),
 
-— modo de produção biológico, em conformidade com o Regulamento (CEE) n.º 2092/91 do Conselho ([^13^](http://publications.europa.eu/resource/cellar/8065125d-f77b-42a2-a5b6-428bcfe6ab86.0018.03/DOC_1#E0013)), e produtos registados ao abrigo desse regulamento,
+— modo de produção biológico, em conformidade com o Regulamento (CEE) n.º 2092/91 do Conselho ([^12^](http://publications.europa.eu/resource/cellar/80a35fe3-7c15-4131-868b-fb34b8ede514.0018.04/DOC_1#E0012)), e produtos registados ao abrigo desse regulamento,
 
-— carne de aves de capoeira.
+— carne de ovino.

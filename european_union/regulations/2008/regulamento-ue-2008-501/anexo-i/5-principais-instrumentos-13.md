@@ -1,6 +1,6 @@
 ### 5. Principais instrumentos
 
-— Instrumentos electrónicos (sítio internet),
+— Internet e outros meios eletrónicos,
 
 — relações públicas com os meios de informação (imprensa especializada, imprensa feminina, imprensa culinária),
 
@@ -10,8 +10,8 @@
 
 — meios de informação audiovisuais (nomeadamente, *spots* televisivos),
 
-— documentação escrita (prospectos, brochuras, etc.),
+— documentação escrita (prospetos, brochuras, etc.),
 
 — participação em feiras e exposições,
 
-— acções/seminários de informação e formação sobre o funcionamento dos regimes comunitários DOP, IGP e ETG.
+— seminários e ações de informação e formação sobre o funcionamento dos regimes da União relativos às DOP, IGP, ETG e menções de qualidade facultativas.

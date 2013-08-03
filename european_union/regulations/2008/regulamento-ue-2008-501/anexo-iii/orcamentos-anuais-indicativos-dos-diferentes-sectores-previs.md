@@ -22,10 +22,10 @@
 
 11. Vinhos com denominação de origem protegida ou indicação geográfica protegida, vinhos com indicação da casta de uva de vinho: 12 milhões de EUR.
 
-12. Produtos com denominação de origem protegida (DOP) ou indicação geográfica protegida (IGP) e especialidades tradicionais garantidas (ETG): 3 milhões EUR.
+12. Produtos cobertos pelos regimes relativos às denominações de origem protegidas (DOP), indicações geográficas protegidas (IGP), especialidades tradicionais garantidas (ETG) ou menções de qualidade facultativas, em conformidade com o Regulamento (UE) n.º 1152/2012: 3 milhões de EUR.
 
 13. Informação sobre o símbolo gráfico das regiões ultraperiféricas: 1 milhão EUR.
 
 14. Produtos da agricultura biológica: 3 milhões EUR.
 
-15. Carne de aves de capoeira: p.m.
+16. Carne de ovino: p.m.

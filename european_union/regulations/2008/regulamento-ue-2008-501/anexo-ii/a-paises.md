@@ -1,10 +1,16 @@
 ### A. Países
 
-— África do Sul
+— Albânia
 
 — Antiga República jugoslava da Macedónia
 
+— Arménia
+
 — Austrália
+
+— Azerbaijão
+
+— Bielorrússia
 
 — Bósnia e Herzegovina
 
@@ -12,19 +18,25 @@
 
 — Coreia do Sul
 
-— Croácia
+— Geórgia
 
 — Índia
 
 — Japão
 
+— Cazaquistão
+
 — Kosovo
+
+— Moldávia
 
 — Montenegro
 
 — Noruega
 
 — Nova Zelândia
+
+— Usbequistão
 
 — Rússia
 

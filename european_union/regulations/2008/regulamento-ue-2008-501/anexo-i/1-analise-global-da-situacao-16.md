@@ -1,5 +1,3 @@
 ### 1. Análise global da situação
 
-A crise de confiança dos consumidores em relação à carne de aves de capoeira, ligada à mediatização da gripe aviária, traduziu-se numa baixa substancial do consumo. É, portanto, conveniente reforçar a confiança dos consumidores na carne de aves de capoeira de origem comunitária.
-
-Para isso, há que fornecer informações objectivas sobre os sistemas de produção comunitários (normas de comercialização) e o controlo que são exigidos para além da legislação geral relativa ao controlo e à segurança dos alimentos.
+O setor da carne de ovino é um setor muito frágil e em crise: o consumo, a produção e os preços da carne de ovino estão em declínio e os custos (introdução da identificação eletrónica, preços dos alimentos para animais, produção tradicional, como é o caso da transumância) estão a aumentar. Além disso, a oferta de carne de ovino de países terceiros está a aumentar. Face à descida da rentabilidade, muitos produtores são obrigados a abandonar a produção, o que pode ter repercussões negativas sobre a variedade da carne na União e contribuir para o êxodo rural. A carne de ovino é uma parte importante do património culinário na União e a sua produção desempenha um papel especial, sobretudo nas zonas com condições difíceis para a agricultura, em termos de conservação da paisagem e do impacto socioeconómico.

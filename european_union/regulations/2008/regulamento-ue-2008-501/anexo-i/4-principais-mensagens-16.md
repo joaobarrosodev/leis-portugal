@@ -1,7 +1,13 @@
 ### 4. Principais mensagens
 
-— A carne de aves de capoeira comercializada no território da União Europeia está sujeita a regulamentação comunitária que cobre toda a cadeia de produção, o abate e o consumo,
+— Métodos de produção respeitadores do ambiente e tradicionais,
 
-— foram instauradas diversas medidas de segurança, inclusive ao nível do controlo,
+— rastreabilidade (identificação eletrónica),
 
-— conselhos gerais de higiene relativos à manipulação de produtos alimentares de origem animal.
+— a rotulagem da carne permite ao consumidor identificar a origem e as características dos produtos,
+
+— informar o consumidor sobre a diversidade e as qualidades organolépticas e nutricionais da carne de ovino,
+
+— conselhos de utilização, receitas,
+
+— as campanhas de informação e promoção são limitadas a produtos da União.

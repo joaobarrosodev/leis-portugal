@@ -20,6 +20,8 @@
 
 — plantas vivas e produtos das culturas ornamentais,
 
-— produtos com denominação de origem protegida (DOP) ou indicação geográfica protegida (IGP) e especialidades tradicionais garantidas (ETG), em conformidade com o Regulamento (CE) n.º 509/2006 ou o Regulamento (CE) n.º 510/2006,
+— produtos cobertos pelos regimes relativos às denominações de origem protegidas (DOP), indicações geográficas protegidas (IGP) ou especialidades tradicionais garantidas (ETG), em conformidade com o Regulamento (UE) n.º 1152/2012,
 
-— produtos da agricultura biológica, em conformidade com o Regulamento (CEE) n.º 2092/91.
+— produtos da agricultura biológica, em conformidade com o Regulamento (CEE) n.º 2092/91,
+
+— carne de ovino.

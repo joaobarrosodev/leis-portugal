@@ -1,6 +1,6 @@
 ### B. Zonas geográficas
 
-— África do Norte
+— África
 
 — América do Norte
 

@@ -1,11 +1,9 @@
 ### 3. Grupos-alvo
 
-— Consumidores e respectivas associações,
+— Produtores e transformadores,
 
-— pessoas responsáveis pelas compras nos agregados familiares,
+— distribuidores (grande distribuição, grossistas, comércio retalhista, fornecedores de refeições, cantinas, restaurantes),
 
-— instituições (restaurantes, hospitais, escolas, etc.),
+— consumidores (sobretudo os jovens, com idades entre 18 e 40 anos) e associações de consumidores,
 
-— distribuidores e respectivas associações,
-
-— jornalistas e formadores de opinião.
+— difusores de informação, jornalistas, peritos gastronómicos.
