@@ -8,6 +8,6 @@
 
 4. Nos casos em que uma alteração origine, ou decorra de, outras alterações dos termos da mesma autorização de introdução no mercado, uma descrição da relação entre estas alterações.
 
-5. No que diz respeito às alterações das autorizações de introdução no mercado por procedimento centralizado, a taxa respectiva prevista no Regulamento (CE) n.º 297/95 do Conselho ([^10^](http://publications.europa.eu/resource/cellar/795b76ea-b9e5-4e52-abfd-57c8d5994add.0018.03/DOC_1#E0010)).
+5. No que diz respeito às alterações das autorizações de introdução no mercado por procedimento centralizado, a taxa respectiva prevista no Regulamento (CE) n.º 297/95 do Conselho ([^9^](http://publications.europa.eu/resource/cellar/fdee20e5-926e-4df9-9142-8a05efa0e0fd.0018.03/DOC_1#E0009)).
 
 6. No que diz respeito às alterações das autorizações de introdução no mercado concedidas pelas autoridades competentes dos Estados-Membros: a) uma lista desses Estados-Membros, indicando, se for caso disso, o Estado-Membro de referência; b) as taxas respectivas previstas na regulamentação nacional aplicável dos Estados-Membros envolvidos.

@@ -1,4 +1,4 @@
-### Casos que justificam o agrupamento de alterações previsto no artigo 7.º, n.º 2, alínea b)
+### Casos que justificam o agrupamento de alterações previsto no artigo 7.º, n.º 2, alínea b), e no artigo 13.º-D, n.º 2, alínea d)
 
 1. Uma das alterações no grupo é uma extensão da autorização de introdução no mercado.
 
