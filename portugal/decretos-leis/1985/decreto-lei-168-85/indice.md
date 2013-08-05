@@ -44,23 +44,31 @@
 
 [Artigo 7.º — (Órgãos da Fundação)](anexo/artigo-0007.md)
 
-#### Secção II — Conselho directivo
+#### Secção II — conselho de administração
 
-[Artigo 8.º — Constituição, competência e funcionamento](anexo/artigo-0008.md)
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 107/2013 - Diário da República n.º 146/2013, Série I de 2013-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2013-498680), em vigor a partir de 2013-08-05
+
+[Artigo 8.º — Conselho de administração](anexo/artigo-0008.md)
 
 #### Secção III — Conselho executivo
 
-[Artigo 9.º — Constituição e funcionamento](anexo/artigo-0009.md)
+[Artigo 9.º — Conselho executivo](anexo/artigo-0009.md)
 
 [Artigo 10.º — (Competência)](anexo/artigo-0010.md)
 
 [Artigo 11.º — Vinculação da Fundação](anexo/artigo-0011.md)
 
-#### Secção IV — Conselho consultivo
+#### Secção IV — conselho de curadores
 
-[Artigo 12.º — Constituição e mandato](anexo/artigo-0012.md)
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 107/2013 - Diário da República n.º 146/2013, Série I de 2013-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2013-498680), em vigor a partir de 2013-08-05
 
-[Artigo 13.º — (Funcionamento e competência)](anexo/artigo-0013.md)
+[Artigo 12.º — Conselho de curadores](anexo/artigo-0012.md)
+
+#### Secção V — fiscal único
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 107/2013 - Diário da República n.º 146/2013, Série I de 2013-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2013-498680), em vigor a partir de 2013-08-05
+
+[Artigo 13.º — Fiscal único](anexo/artigo-0013.md)
 
 ### Capítulo IV — Extinção da Fundação
 

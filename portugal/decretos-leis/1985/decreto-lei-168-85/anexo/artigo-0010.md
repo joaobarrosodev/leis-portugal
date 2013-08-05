@@ -19,3 +19,5 @@ g) Representar a Fundação, quer em juízo, activa e passivamente, quer perante
 h) Instituir, manter e conservar sistemas internos de controle contabilístico, incluindo os livros e registos respeitantes a todas as transacções e entradas e saídas de fundos, por forma a reflectirem correctamente, em cada momento, a situação patrimonial e financeira da Fundação;
 
 i) Providenciar para que os livros e registos contabilísticos da Fundação sejam devidamente fiscalizados, pelo menos uma vez por ano, por uma empresa independente de auditoria, oficialmente registada e internacionalmente reconhecida;j) Preparar e submeter à aprovação do conselho directivo o relatório anual, o balanço e as contas de cada exercício, bem como o parecer dos auditores.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 107/2013 - Diário da República n.º 146/2013, Série I de 2013-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2013-498680), em vigor a partir de 2013-08-05
