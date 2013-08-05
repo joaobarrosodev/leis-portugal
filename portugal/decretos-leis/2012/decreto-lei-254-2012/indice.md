@@ -58,7 +58,11 @@
 
 #### Secção II — Das taxas
 
+[Artigo 24.º — Âmbito e isenções das taxas](artigo-0024.md)
+
 ##### Subsecção I — Classificação e tipologia das taxas
+
+[Artigo 25.º — Classificação](artigo-0025.md)
 
 ##### Divisão I — Taxas de tráfego
 
@@ -205,3 +209,5 @@
 [Artigo 83.º — Norma revogatória](artigo-0083.md)
 
 [Artigo 84.º — Entrada em vigor](artigo-0084.md)
+
+[Assinatura](assinatura.md)

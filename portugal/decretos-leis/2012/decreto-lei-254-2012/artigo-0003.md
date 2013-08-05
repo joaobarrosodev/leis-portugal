@@ -2,6 +2,8 @@
 
 1 - Os aeroportos ou aeródromos, situados em território português, abertos ao tráfego comercial podem ser geridos isoladamente ou podem fazer parte de uma rede aeroportuária gerida por uma entidade gestora aeroportuária, ou, em alternativa, por duas ou mais entidades gestoras aeroportuárias se estiverem numa relação de domínio total entre si.
 
-2 - O conjunto dos aeroportos cuja gestão, exploração e desenvolvimento se encontram cometidos à ANA, S. A., constitui uma rede aeroportuária para efeitos do disposto no presente decreto-lei e no contrato de concessão.
+2 - Os aeroportos cuja gestão, exploração e desenvolvimento se encontram cometidos à ANA, S.A., e à ANAM, S.A., constituem uma única rede aeroportuária para efeitos do disposto no presente diploma legal e nos respetivos contratos de concessão.
 
 3 - Os termos da utilização da Infraestrutura Aeroportuária da Base Aérea n.º 11, em Beja, por aeronaves civis, para apoio ao Terminal Civil de Beja, são os definidos nos protocolos celebrados e a celebrar, entre as entidades competentes.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 108/2013 - Diário da República n.º 146/2013, Série I de 2013-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2013-498683), em vigor a partir de 2013-08-05
