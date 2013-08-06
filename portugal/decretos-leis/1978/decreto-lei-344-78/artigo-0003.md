@@ -5,3 +5,5 @@
 2 - O prazo das operações de desconto de letras, livranças, extractos de factura, warrants e outros efeitos comerciais é o que decorre entre a data da efectivação da operação e a do respectivo vencimento.
 
 3 - Nas operações de concessão de crédito é sempre obrigatória a fixação do respectivo vencimento.
+
+> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 58/2013 - Diário da República n.º 88/2013, Série I de 2013-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2013-260888), em vigor a partir de 2013-08-06

@@ -12,4 +12,6 @@ b) À taxa de juro máxima permitida para as operações de crédito activas de 
 
 4 - O disposto nos n.os 1 e 2 deste artigo não se aplica às operações activas e aos serviços relativamente aos quais sejam fixadas, legal ou administrativamente, taxas especiais de juros moratórios, nem às operações de locação financeira ou outras actividades parabancárias relativamente às quais o Banco de Portugal estabeleça taxas de mora específicas.
 
+> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 58/2013 - Diário da República n.º 88/2013, Série I de 2013-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2013-260888), em vigor a partir de 2013-08-06
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 83/86 - Diário da República n.º 103/1986, Série I de 1986-05-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-1986-227446), em vigor a partir de 1986-06-05
