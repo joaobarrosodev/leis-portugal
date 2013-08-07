@@ -14,7 +14,11 @@ c) Anexo Q da informação empresarial simplificada (IES).
 
 4 - Para além das causas de caducidade da adjudicação previstas no n.º 1 do artigo 86.º do Código dos Contratos Públicos, na Região Autónoma da Madeira, constitui igualmente causa de caducidade da adjudicação o incorrecto ou inadequado preenchimento dos documentos relativos às obrigações fiscais declarativas a apresentar pelo adjudicatário e ou subcontratados nos termos do disposto nos n.os 2 e 3.
 
-5 - Quando o adjudicatário tenha declarado nos termos do artigo anterior que não preenche os pressupostos de incidência, previstos nos artigos 16º, 17º e 21º da Lei da Finanças Regionais, aprovada pela Lei Orgânica nº 1/2007, de 19 de fevereiro, não está obrigado a apresentar os documentos referidos nas alíneas a), b) e c) do número anterior.
+5 - Os adjudicatários que não estejam legalmente obrigados ao cumprimento das obrigações declarativas relativas a rendimentos gerados no território da Região Autónoma da Madeira devem apresentar declaração sob compromisso de honra, subscrita por quem os obriga, referindo expressamente essa situação.
+
+6 - Quando o adjudicatário tenha declarado nos termos do número anterior que não preenche os pressupostos de incidência, previstos nos artigos 16.º, 17.º e 21.º da Lei da Finanças Regionais, aprovada pela Lei Orgânica n.º 1/2007, de 19 de fevereiro, não está obrigado a apresentar os documentos referidos nas alíneas a), b) e c) do n.º 2 do presente diploma.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 28/2013/M - Diário da República n.º 150/2013, Série I de 2013-08-06](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/28-2013-498484), em vigor a partir de 2013-08-07, produz efeitos a partir de 2013-01-01
 
 > Alterado pelo/a Artigo 54.º-A do/a [Decreto Legislativo Regional n.º 42/2012/M - Diário da República n.º 252/2012, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/42-2012-189511), em vigor a partir de 2013-01-01, produz efeitos a partir de 2013-01-01
 
