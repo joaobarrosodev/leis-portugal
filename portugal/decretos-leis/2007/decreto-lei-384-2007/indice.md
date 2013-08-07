@@ -26,6 +26,8 @@
 
 [Artigo 9.º — Acesso e divulgação da informação constante do registo central](artigo-0009.md)
 
+[Artigo 9.º-A — Informação a solicitação do interessado](artigo-0009-a.md)
+
 [Artigo 10.º — Dever de informação dos serviços e entidades](artigo-0010.md)
 
 ### Capítulo IV — Regime contra-ordenacional e fiscalização
@@ -43,3 +45,5 @@
 [Artigo 15.º — Regulamentação](artigo-0015.md)
 
 [Artigo 16.º — Entrada em vigor](artigo-0016.md)
+
+[Assinatura](assinatura.md)

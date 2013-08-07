@@ -24,6 +24,6 @@ i) Tipo de contrato;
 
 ii) Número ou código de identificação do contrato.
 
-d) Identificação do beneficiário:
+d) [Revogada]
 
-i) Os elementos que permitam identificar o beneficiário, designadamente o nome ou a designação completos, a sede ou o domicílio e os números de identificação civil e fiscal.
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 112/2013 - Diário da República n.º 150/2013, Série I de 2013-08-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2013-498479), em vigor a partir de 2013-08-07

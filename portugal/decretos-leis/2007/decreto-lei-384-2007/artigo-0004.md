@@ -4,6 +4,8 @@
 
 2 - O segurador está obrigado a disponibilizar no seu sítio da Internet toda a informação referida no número anterior.
 
-3 - O segurador deve comunicar ao tomador do seguro e ao segurado, no caso de não coincidirem na mesma pessoa, as consequências da falta de pagamento do prémio, bem como o termo do contrato e o prazo para o resgate ou para o reembolso.
+3 - [Revogado]
 
-4 - O segurador deve contactar o tomador do seguro e o segurado, no caso de não coincidirem na mesma pessoa, ou o subscritor, quando não tenha sido paga a prestação resultante do contrato de seguro ou da operação de capitalização.
+4 - [Revogado]
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 112/2013 - Diário da República n.º 150/2013, Série I de 2013-08-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2013-498479), em vigor a partir de 2013-08-07
