@@ -30,7 +30,7 @@
 
 [Artigo 10º — Recuperação de créditos](artigo-0010.md)
 
-[Artigo 11º — Aquisição de ativos e assunção e regularização de passivos e responsabilidades](artigo-0011.md)
+[Artigo 11.º — Aquisição de ativos e assunção e regularização de passivos e responsabilidades](artigo-0011.md)
 
 [Artigo 12º — Alienação de participações sociais da Região](artigo-0012.md)
 
@@ -52,7 +52,7 @@
 
 [Artigo 19º — Execução](artigo-0019.md)
 
-[Artigo 20º — Alterações orçamentais](artigo-0020.md)
+[Artigo 20.º — Alterações orçamentais](artigo-0020.md)
 
 [Artigo 21º — Cativações orçamentais](artigo-0021.md)
 
@@ -82,7 +82,7 @@
 
 [Artigo 32º — Concessão de subsídios e outras formas de apoio](artigo-0032.md)
 
-[Artigo 33º — Subsídios e outras formas de apoio abrangidos pelo artigo 32º deste diploma](artigo-0033.md)
+[Artigo 33.º — Subsídios e outras formas de apoio abrangidos pelo artigo 32º deste diploma](artigo-0033.md)
 
 [Artigo 34º — Apoio humanitário](artigo-0034.md)
 
@@ -90,7 +90,7 @@
 
 [Artigo 36º — Transferências e apoios para entidades de direito privado](artigo-0036.md)
 
-[Artigo 37º — Acompanhamento e fiscalização de subsídios e outros apoios](artigo-0037.md)
+[Artigo 37.º — Acompanhamento e fiscalização de subsídios e outros apoios](artigo-0037.md)
 
 ### CAPÍTULO IX — Autonomia administrativa e financeira
 
@@ -102,7 +102,7 @@
 
 ### CAPÍTULO X — Disposições relativas a trabalhadores do setor público
 
-[Artigo 41º — Contenção da despesa](artigo-0041.md)
+[Artigo 41.º — Contenção da despesa](artigo-0041.md)
 
 [Artigo 42º — Controlo do recrutamento de trabalhadores](artigo-0042.md)
 
@@ -114,7 +114,7 @@
 
 [Artigo 45º-A — Rede de Cuidados Continuados Integrados da Região Autónoma da Madeira e Rede Regional de Cuidados Paliativos da Região Autónoma da Madeira](artigo-0045-a.md)
 
-[Artigo 46º — Contenção e redução de despesa no setor empresarial da Região Autónoma da Madeira](artigo-0046.md)
+[Artigo 46.º — Contenção e redução de despesa no setor empresarial da Região Autónoma da Madeira](artigo-0046.md)
 
 [Artigo 47º — Informação relativa a pessoal das entidades públicas regionais](artigo-0047.md)
 
