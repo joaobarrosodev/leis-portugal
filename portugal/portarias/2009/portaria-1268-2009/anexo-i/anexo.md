@@ -56,7 +56,7 @@ Limites às elegibilidades
 
 13 - O investimento constante no n.º 4 é elegível quando o seu uso for indispensável à execução da operação, sendo o seu limite definido em OTE.
 
-14 - As despesas relativas aos n.os 8 e 9 são limitadas a uma percentagem das despesas totais elegíveis, a definir em OTE.
+14 - As despesas relativas aos n.os 8 e 9 são limitadas a uma percentagem do valor elegível aprovado das restantes despesas, a definir em OTE.
 
 15 - São elegíveis as despesas do IVA quando os beneficiários se encontrem sujeitos ao regime de isenção, com excepção dos isentos ao abrigo do artigo 53.º do CIVA, cujo IVA não é elegível.
 
@@ -97,3 +97,5 @@ Outras despesas não elegíveis
 29 - Constituição de cauções - salvo as relativas aos adiantamentos referidos no n.º 5 do artigo 17.º
 
 30 - Custos gerais relacionados com contratos de locação financeira, como a margem do locador, os custos do refinanciamento dos juros, as despesas gerais e os prémios de seguro.
+
+> Alterado pelo/a Artigo 16.º do/a [Portaria n.º 253/2013 - Diário da República n.º 151/2013, Série I de 2013-08-07](https://diariodarepublica.pt/dr/detalhe/portaria/253-2013-498497), em vigor a partir de 2013-08-08
