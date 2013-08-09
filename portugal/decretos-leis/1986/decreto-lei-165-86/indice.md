@@ -27,3 +27,5 @@
 [Artigo 12.º — (Empresas de prestação de serviços)](artigo-0012.md)
 
 [Artigo 13.º — (Regime fiscal de concessionária)](artigo-0013.md)
+
+[Assinatura](assinatura.md)
