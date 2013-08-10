@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2013-08-09 | Regulamento de Execução (UE) n. ° 768/2013 da Comissão, de 8 de agosto de 2013 |
+| 2013-08-10 | leis-portugal (ato por identificar) |

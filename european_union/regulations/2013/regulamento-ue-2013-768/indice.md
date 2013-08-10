@@ -6,8 +6,12 @@
 
 [Artigo 2.º](artigo-0002.md)
 
+## ANEXO
+
+[«ANEXO I](anexo/anexo-i.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/7280126f-00c5-11e3-a352-01aa75ed71a1.0019.03/DOC_1#ntc1-L_2013214PT.01000701-E0001) [JO L 299 de 16.11.2007, p. 1](http://publications.europa.eu/resource/oj/JOL_2007_299_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/ca0db27e-fe8c-47cf-990e-637d863d897d.0015.02/DOC_1#src.E0001)) JO L 299 de 16.11.2007, p. 1.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/7280126f-00c5-11e3-a352-01aa75ed71a1.0019.03/DOC_1#ntc2-L_2013214PT.01000701-E0002) [JO L 163 de 30.4.2004, p. 83](http://publications.europa.eu/resource/oj/JOL_2004_163_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/ca0db27e-fe8c-47cf-990e-637d863d897d.0015.02/DOC_1#src.E0002)) JO L 163 de 30.4.2004, p. 83.
