@@ -27,3 +27,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2011-01-01 | DIRECTIVA 2010/88/UE DO CONSELHO de 7 de Dezembro de 2010 |
 | 2013-01-01 | leis-portugal (ato por identificar) |
 | 2013-07-01 | ►A1 |
+| 2013-08-15 | DIRETIVA 2013/42/UE DO CONSELHO de 22 de julho de 2013 e mais 1 ato |
