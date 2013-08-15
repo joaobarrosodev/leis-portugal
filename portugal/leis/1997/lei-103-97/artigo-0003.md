@@ -1,9 +1,15 @@
 ###### Artigo 3.º — Amortizações
 
-1 - Para todos os efeitos legais, considera-se como elemento do activo imobilizado incorpóreo o direito de contratação dos jogadores profissionais, desde que inscritos em competições desportivas de carácter profissional ao serviço da sociedade desportiva.
+1 - São aceites como gasto as amortizações dos ativos intangíveis correspondentes aos direitos de contratação dos jogadores profissionais, desde que inscritos em competições desportivas de carácter profissional ao serviço da sociedade desportiva ou ao serviço de outras sociedades desportivas, neste último caso quando haja cedência temporária do jogador.
 
-2 - O cálculo das amortizações do exercício relativas aos elementos do activo imobilizado referidos no número anterior que sejam de praticar nos termos da respectiva legislação far-se-á pelo método das quotas constantes.
+2 - Para efeitos do número anterior, o valor amortizável do direito de contratação fiscalmente amortizável corresponde ao respetivo custo de aquisição ou, não o havendo, aos custos de formação do atleta, devidamente certificados por revisor oficial de contas independente.
 
-3 - As taxas de amortização aplicáveis serão determinadas em função da duração do contrato celebrado entre o jogador e a sociedade desportiva.
+3 - O valor amortizável do direito de contratação inclui, ainda, as quantias pagas pela sociedade desportiva às entidades detentoras dos direitos económico-desportivos relativos ao jogador como contrapartida da transferência, as importâncias pagas ao próprio jogador pelo facto de celebrar ou renovar o contrato e os montantes pagos pela sociedade desportiva a agentes ou mandatários, relativos a transferências de jogadores.
 
-4 - Para efeitos do disposto neste artigo, ter-se-ão em conta na determinação do valor do direito de contratação as quantias pagas pela sociedade desportiva à entidade donde provém o jogador, como contrapartida da sua transferência, e as pagas ao próprio jogador pelo facto de celebrar ou renovar o contrato, sem prejuízo do disposto na legislação geral.
+4 - A quota anual de amortização que pode ser aceite como gasto fiscal é a que corresponde à aplicação das taxas de amortização determinadas em função da duração do contrato celebrado com a sociedade, utilizando o método das quotas constantes.
+
+5 - Excluem-se do disposto no número anterior os valores pagos ou, por qualquer forma, atribuídos a quaisquer entidades residentes fora do território português e aí submetidas a um regime fiscal claramente mais favorável, designadamente quando o território de residência das mesmas conste da lista aprovada por portaria do membro do Governo responsável pela área das finanças.
+
+6 - Considera-se revisor oficial de contas independente aquele que não faça parte dos órgãos sociais e demais órgãos estatutários do clube ou da sociedade desportiva, nem com estes possua relações especiais, nos termos do n.º 4 do artigo 63.º do Código do IRC.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 56/2013 - Diário da República n.º 156/2013, Série I de 2013-08-14](https://diariodarepublica.pt/dr/detalhe/lei/56-2013-499220), em vigor a partir de 2013-08-15

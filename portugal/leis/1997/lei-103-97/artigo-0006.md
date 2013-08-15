@@ -1,11 +1,13 @@
 ###### Artigo 6.º — Disposição transitória
 
-1 - Às transmissões de elementos do activo imobilizado efectuadas do clube desportivo para a sociedade desportiva ou para outra sociedade cujo capital social seja maioritariamente detido pela sociedade desportiva ou pelo clube fundador é aplicável, durante os primeiros cinco anos a contar da data do início da actividade, com as necessárias adaptações, o disposto no artigo 62.º-B do Código do Imposto sobre o Rendimento das Pessoas Colectivas.
+1 - À transmissão dos elementos do ativo do clube desportivo para a sociedade desportiva ou para outra sociedade, cujo capital social seja maioritariamente detido pela sociedade desportiva ou pelo clube fundador aplica-se, durante os primeiros cinco anos a contar da data do início da atividade, com as necessárias adaptações, o disposto no artigo 74.º do Código do IRC.
 
-2 - Os elementos do activo imobilizado a transmitir podem ser reavaliados pelo clube desportivo tendo por base valores certificados por revisor oficial de contas.
+2 - Os elementos do ativo a transmitir podem ser reavaliados pelo clube desportivo tendo por base valores certificados por revisor oficial de contas independente, nos mesmos termos do disposto no n.º 6 do artigo 3.º
 
-3 - Para efeitos de determinação do lucro tributável da sociedade desportiva é aplicável, com as necessárias adaptações, relativamente ao imobilizado transmitido que tenha sido reavaliado nos termos do n.º 2, o disposto no artigo 6.º do Decreto-Lei n.º 22/92, de 14 de Fevereiro, sobre não dedutibilidade de custos ou perdas.
+3 - Para efeitos de determinação do lucro tributável da sociedade desportiva é aplicável, com as necessárias adaptações, relativamente ao ativo transmitido que tenha sido reavaliado nos termos do número anterior, o disposto no artigo 6.º do Decreto-Lei n.º 22/92, de 14 de fevereiro, sobre não dedutibilidade de gastos.
 
-4 - A opção pelo regime jurídico das sociedades desportivas não pode ser feita enquanto os clubes desportivos não tiverem a respectiva situação tributária regularizada, nomeadamente no que diz respeito ao pagamento de impostos e contribuições.
+4 - (Revogado.)
 
-5 - Entende-se por situação tributária regularizada o pagamento integral de impostos e contribuições, a inexistência de situações de mora ou a sua regularização ao abrigo do Código de Processo Tributário e legislação complementar e o cumprimento de planos de regularização de dívidas nos termos da legislação em vigor.
+5 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 56/2013 - Diário da República n.º 156/2013, Série I de 2013-08-14](https://diariodarepublica.pt/dr/detalhe/lei/56-2013-499220), em vigor a partir de 2013-08-15
