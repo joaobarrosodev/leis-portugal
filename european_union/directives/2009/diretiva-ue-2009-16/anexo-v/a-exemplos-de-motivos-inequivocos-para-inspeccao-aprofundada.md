@@ -6,7 +6,7 @@
 
 3. Inexactidões apuradas quando da verificação dos certificados e outros documentos.
 
-4. Indicações de incapacidade dos membros da tripulação para respeitarem o disposto, relativamente à comunicação a bordo, no artigo 18.º da Directiva 2008/106/CE do Parlamento Europeu e do Conselho, de 19 de Novembro de 2008, relativa ao nível mínimo de formação dos marítimos ([^18^](http://publications.europa.eu/resource/cellar/d363f7f0-adcb-4af0-b5e3-036b2c95b0ba.0018.03/DOC_1#E0018)).
+4. Indicações de incapacidade dos membros da tripulação para respeitarem o disposto, relativamente à comunicação a bordo, no artigo 18.º da Directiva 2008/106/CE do Parlamento Europeu e do Conselho, de 19 de Novembro de 2008, relativa ao nível mínimo de formação dos marítimos ([^18^](http://publications.europa.eu/resource/cellar/2ab32b49-2a66-422e-b85d-3573a36489d3.0018.03/DOC_1#E0018)).
 
 5. Certificado obtido de forma fraudulenta ou cujo detentor não é a pessoa em nome da qual foi inicialmente emitido.
 
@@ -29,3 +29,11 @@
 14. Informações ou provas de que o comandante ou a tripulação não estão familiarizados com as operações de bordo essenciais para a segurança da navegação ou a prevenção da poluição ou de não terem sido realizadas tais operações.
 
 15. Falta de um quadro da organização do trabalho a bordo ou dos registos das horas de trabalho e descanso dos marítimos.
+
+16. Não apresentação, não conservação ou falsa conservação dos documentos exigidos pela CTM 2006 ou o facto de os documentos apresentados não conterem as informações exigidas pela CTM 2006 ou serem de qualquer outro modo inválidos.
+
+17. Não conformidade das condições de vida e de trabalho a bordo do navio com as prescrições da CTM 2006.
+
+18. Motivos razoáveis para crer que o navio mudou de bandeira com o propósito de evitar o cumprimento da CTM 2006.
+
+19. Existência de uma queixa alegando a não conformidade das condições de vida e de trabalho a bordo do navio com as prescrições da CTM 2006.

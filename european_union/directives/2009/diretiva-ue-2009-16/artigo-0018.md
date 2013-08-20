@@ -6,6 +6,6 @@ Se for caso disso, a autoridade competente dá o seguimento adequado à denúnci
 
 Sempre que considerar que uma denúncia é manifestamente infundada, a autoridade competente informa o denunciante da sua decisão e dos seus motivos.
 
-A identidade do autor da denúncia não deve ser revelada ao comandante nem ao proprietário do navio em causa. O inspector garante a confidencialidade das entrevistas aos tripulantes.
+A identidade do autor da queixa não deve ser revelada ao comandante nem ao armador do navio em causa. O inspetor deve tomar as medidas adequadas para assegurar a confidencialidade das queixas apresentadas pelos marítimos, nomeadamente garantindo a confidencialidade das entrevistas aos marítimos.
 
 Os Estados-Membros informam a administração do Estado de bandeira, se for o caso com cópia para a Organização Internacional do Trabalho (OIT), das denúncias não manifestamente infundadas e do seguimento que lhes tiver sido dado.

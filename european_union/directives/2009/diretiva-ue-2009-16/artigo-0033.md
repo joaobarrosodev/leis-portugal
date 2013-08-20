@@ -1,3 +1,3 @@
 ###### Artigo 33.º — Regras de execução
 
-Ao elaborar as regras de execução a que se referem o n.º 4 do artigo 8.º, o n.º 3 do artigo 10.º, o n.º 4 do artigo 14.º, o n.º 4 do artigo 15.º, o n.º 5 do artigo 23.º e o artigo 27.º nos termos dos n.^os^ 2 e 3 do artigo 31.º, a Comissão cuida expressamente de que essas regras tenham em consideração as competências e a experiência adquiridas com o regime de inspecções na Comunidade e na região do MA de Paris.
+Ao elaborar as regras de execução a que se referem o artigo 10.º, n.º 3, o artigo 14.º, n.º 4, o artigo 15.º, n.º 4, o artigo 18.º-A, n.º 7, o artigo 23.º, n.º 5, e o artigo 27.º nos termos do artigo 31.º, n.º 3, a Comissão assegura, em especial, que essas regras tenham em consideração as competências especializadas e a experiência adquiridas com o regime de inspeções na União e se baseiem nas competências especializadas do MA de Paris.

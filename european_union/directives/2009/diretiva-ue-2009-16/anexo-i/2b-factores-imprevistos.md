@@ -10,7 +10,7 @@ Os navios aos quais se aplicam os seguintes factores imprevistos podem ser subme
 
 — Navios relativamente aos quais não tenham sido cumpridos os deveres de comunicação relevantes referidos no artigo 9.º da presente directiva, na Directiva 2000/59/CE, na Directiva 2002/59/CE e, se adequado, no Regulamento (CE) n.º 725/2004.
 
-— Navios que tenham sido objecto de relatório ou denúncia do comandante, de um membro da tripulação ou de qualquer pessoa ou organização com interesse legítimo na segurança da exploração do navio, nas condições de vida e de trabalho a bordo ou na prevenção da poluição, a menos que o Estado-Membro em causa considere o relatório ou denúncia manifestamente infundados.
+— Navios que tenham sido objeto de relatório ou de queixa, incluindo queixa em terra, apresentados pelo comandante, por um membro da tripulação ou por qualquer pessoa ou organização com interesse legítimo na segurança da operação do navio, nas condições de vida e de trabalho a bordo ou na prevenção da poluição, a não ser que o Estado-Membro em causa considere o relatório ou a queixa manifestamente infundados.
 
 — Navios que tenham sido objecto de uma detenção há mais de três meses.
 
@@ -21,3 +21,5 @@ Os navios aos quais se aplicam os seguintes factores imprevistos podem ser subme
 — Navios cujo modo de operação representa um perigo para pessoas, bens ou o ambiente.
 
 — Navios relativamente aos quais tenha sido revelada a informação, proveniente de uma fonte fidedigna, de que os respectivos parâmetros de risco diferem dos registados, aumentando assim o nível de risco.
+
+— Navios em relação aos quais tenha sido acordado um plano de medidas para corrigir as anomalias referidas no artigo 19.º, n.º 2-A, sem que a execução do plano tenha sido verificada por um inspetor.

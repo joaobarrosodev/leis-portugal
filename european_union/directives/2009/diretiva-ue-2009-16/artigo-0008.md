@@ -23,5 +23,3 @@ a) O navio for inspeccionado noutro porto ou ancoradouro da Comunidade ou da reg
 b) A escala do navio ocorrer apenas durante o período nocturno, ou se a duração desta for demasiado curta para a inspecção ser efectuada satisfatoriamente, e se o motivo da não realização de inspecção for registado na base de dados da inspecção; ou
 
 c) No entender da autoridade competente a realização da inspecção comportar um risco para a segurança dos inspectores, do navio, da sua tripulação ou do porto, ou para o meio marinho, e se o motivo da não realização de inspecção for registado na base de dados da inspecção.
-
-4. As medidas que têm por objecto alterar elementos não essenciais da presente directiva, completando-a, relativas às regras de execução do presente artigo, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 31.º.

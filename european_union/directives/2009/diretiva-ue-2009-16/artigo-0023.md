@@ -14,4 +14,4 @@
 
 4. Os Estados-Membros garantem que as anomalias visíveis comunicadas pelos pilotos e pelas autoridades ou organismos portuários sejam objecto de medidas de seguimento adequadas, e registam em pormenor as medidas tomadas.
 
-5. A Comissão pode, pelo procedimento de regulamentação a que se refere o n.º 2 do artigo 31.º, tomar medidas para a aplicação do presente artigo, incluindo um formulário electrónico harmonizado e procedimentos para a comunicação de anomalias visíveis por pilotos e por autoridades ou organismos portuários e das medidas de acompanhamento tomadas pelos Estados-Membros.
+5. São conferidas competências de execução à Comissão para adotar medidas de execução do presente artigo, incluindo procedimentos harmonizados para a comunicação das anomalias manifestas pelos pilotos e autoridades ou organismos portuários e das medidas de acompanhamento tomadas pelos Estados-Membros. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 31.º, n.º 3.

@@ -8,10 +8,4 @@ a) Parâmetros genéricos
 
 b) Parâmetros históricos
 
-3. As medidas que têm por objecto alterar elementos não essenciais da presente directiva, completando-a, relativas às regras de execução do presente artigo, nomeadamente:
-
-a) Ao critério do Estado de bandeira;
-
-b) Aos critérios do desempenho da companhia,
-
-são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 31.º, com base na competência técnica do MA de Paris.
+3. São conferidas competências de execução à Comissão tendo em vista a aplicação de uma metodologia de ponderação dos parâmetros de risco genéricos no que respeita, designadamente, aos critérios do Estado de bandeira e aos critérios de desempenho da companhia. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 31.º, n.º 3.

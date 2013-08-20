@@ -16,9 +16,13 @@ e) A Convenção sobre o regulamento internacional para evitar abalroamentos no 
 
 f) A Convenção internacional sobre a arqueação dos navios de 1969 (ITC 69);
 
-g) A Convenção sobre as normas mínimas a observar nos navios mercantes de 1976 (OIT N.º 147);
-
 h) A Convenção internacional sobre a responsabilidade civil pelos prejuízos devidos à poluição por hidrocarbonetos, 1992 (CLC 92);
+
+i) A Convenção do Trabalho Marítimo, 2006 (CTM 2006);
+
+j) A Convenção Internacional relativa ao controlo dos sistemas antivegetativos nocivos nos navios, 2001 (AFS 2001);
+
+k) A Convenção Internacional sobre a Responsabilidade Civil por Danos resultantes da Poluição causada por Combustível de Bancas, de 2001 (Convenção «Bancas», 2001).
 
 2. «MA de Paris», o Memorando de Acordo de Paris para a inspecção de navios pelo Estado do porto, assinado em Paris em 26 de Janeiro de 1982, na versão actualizada;
 
@@ -60,4 +64,10 @@ h) A Convenção internacional sobre a responsabilidade civil pelos prejuízos d
 
 21. «Certificado de classe», um documento emitido para atestar a conformidade com a SOLAS 74, capítulo II-1, parte A-1, regra 3-1;
 
-22. «Base de dados das inspecções», o sistema de informação que contribui para a aplicação do regime de inspecção pelo Estado do porto na Comunidade, referente aos dados relativos às inspecções efectuadas na Comunidade e na região do MA de Paris.
+22. «Base de dados das inspecções», o sistema de informação que contribui para a aplicação do regime de inspecção pelo Estado do porto na Comunidade, referente aos dados relativos às inspecções efectuadas na Comunidade e na região do MA de Paris;
+
+23. «Certificado de trabalho marítimo», o certificado referido na Regra 5.1.3 da CTM 2006;
+
+24. «Declaração de conformidade do trabalho marítimo», a declaração referida na Regra 5.1.3 da CTM 2006.
+
+Todas as referências feitas na presente diretiva a convenções, códigos internacionais e resoluções, inclusive no respeitante a certificados e outros documentos, devem ser consideradas como sendo referências às versões atualizadas dessas convenções, códigos internacionais e resoluções.

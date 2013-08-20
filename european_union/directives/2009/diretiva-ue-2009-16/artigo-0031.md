@@ -1,9 +1,7 @@
-###### Artigo 31.º — Procedimento de comité
+###### Artigo 31.º — Comité
 
-1. A Comissão é assistida pelo Comité para a Segurança Marítima e a Prevenção da Poluição por Navios (COSS), estabelecido pelo artigo 3.º do Regulamento (CE) n.º 2099/2002 do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/d363f7f0-adcb-4af0-b5e3-036b2c95b0ba.0018.03/DOC_1#E0015)).
+1. A Comissão é assistida pelo Comité para a Segurança Marítima e a Prevenção da Poluição por Navios (COSS), criado pelo artigo 3.º do Regulamento (CE) n.º 2099/2002 do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/2ab32b49-2a66-422e-b85d-3573a36489d3.0018.03/DOC_1#E0015)). Este comité deve ser entendido como comité na aceção do Regulamento (UE) n.º 182/2011.
 
-2. Sempre que se faça referência ao presente número, são aplicáveis os artigos 5.º e 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no seu artigo 8.º.
+2. Caso se faça referência ao presente número, aplica-se o artigo 5.º do Regulamento (UE) n.º 182/2011.
 
-O prazo previsto no n.º 6 do artigo 5.º da Decisão 1999/468/CE é de três meses.
-
-3. Sempre que se faça referência ao presente número, são aplicáveis os n.^os^ 1 a 4 do artigo 5.º-A e o artigo 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no seu artigo 8.º.
+Na falta de parecer do comité sobre um projeto de ato de execução a adotar nos termos do artigo 10.º, n.º 3, do artigo 23.º, n.º 5, ou do artigo 27.º, segundo parágrafo, a Comissão não pode adotar o projeto de ato de execução, aplicando-se o artigo 5.º, n.º 4, terceiro parágrafo, do Regulamento (UE) n.º 182/2011.

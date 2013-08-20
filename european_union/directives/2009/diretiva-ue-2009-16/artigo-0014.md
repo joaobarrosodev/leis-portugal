@@ -16,4 +16,4 @@ Sem prejuízo das medidas de controlo necessárias para efeitos de protecção, 
 
 3. Após recepção de uma comunicação de um navio elegível para uma inspecção periódica alargada, a autoridade competente informa o navio caso a inspecção alargada não se realize.
 
-4. O âmbito de uma inspecção alargada, incluindo as zonas de risco a cobrir consta do anexo VII. A Comissão aprova, nos termos do n.º 2 do artigo 31.º, medidas para a execução do anexo VII.
+4. O âmbito de uma inspeção alargada, incluindo os domínios de risco a cobrir, consta do Anexo VII. A Comissão pode adotar normas de execução para assegurar condições uniformes de aplicação do Anexo VII. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 31.º, n.º 3.

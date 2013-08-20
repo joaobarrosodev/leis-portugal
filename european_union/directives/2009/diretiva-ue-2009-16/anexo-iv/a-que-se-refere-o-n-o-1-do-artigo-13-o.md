@@ -42,11 +42,11 @@
 
 13. Certificados ou quaisquer outros documentos exigidos nos termos das disposições da STCW 78/95
 
-14. Certificados médicos (em conformidade com a Convenção n.º 73 da OIT, relativa aos exames médicos dos marítimos)
+14. Atestados médicos (ver CTM 2006)
 
-15. Quadro da organização do trabalho a bordo (Convenção n.º 180 da OIT e STCW 78/95)
+15. Quadro da organização do trabalho a bordo (ver CTM 2006 e STCW 78/95)
 
-16. Registos das horas de trabalho e descanso dos marítimos (Convenção n.º 180 da OIT)
+16. Registos das horas de trabalho e de descanso dos marítimos (ver CTM 2006)
 
 17. Informações sobre a estabilidade
 
@@ -96,10 +96,18 @@
 
 40. Certificado de seguro ou qualquer outra garantia financeira de responsabilidade civil para o risco de poluição por hidrocarbonetos (Convenção Internacional sobre a Responsabilidade Civil pelos Prejuízos devidos à Poluição por Hidrocarbonetos, 1992)
 
-41. Certificado exigido nos termos da Directiva 2009/20/CE do Parlamento Europeu e do Conselho, de 23 de Abril de 2009, relativa ao seguro dos proprietários de navios para os sinistros marítimos ([^16^](http://publications.europa.eu/resource/cellar/d363f7f0-adcb-4af0-b5e3-036b2c95b0ba.0018.03/DOC_1#E0016))
+41. Certificado exigido nos termos da Directiva 2009/20/CE do Parlamento Europeu e do Conselho, de 23 de Abril de 2009, relativa ao seguro dos proprietários de navios para os sinistros marítimos ([^16^](http://publications.europa.eu/resource/cellar/2ab32b49-2a66-422e-b85d-3573a36489d3.0018.03/DOC_1#E0016))
 
-42. Certificado exigido ao abrigo do Regulamento (CE) n.º 392/2009, do Parlamento Europeu e do Conselho, de 23 de Abril de 2009, relativo à responsabilidade dos transportadores de passageiros por mar em caso de acidente ([^17^](http://publications.europa.eu/resource/cellar/d363f7f0-adcb-4af0-b5e3-036b2c95b0ba.0018.03/DOC_1#E0017))
+42. Certificado exigido ao abrigo do Regulamento (CE) n.º 392/2009, do Parlamento Europeu e do Conselho, de 23 de Abril de 2009, relativo à responsabilidade dos transportadores de passageiros por mar em caso de acidente ([^17^](http://publications.europa.eu/resource/cellar/2ab32b49-2a66-422e-b85d-3573a36489d3.0018.03/DOC_1#E0017))
 
 43. Certificado Internacional de Prevenção da Poluição do Ar
 
 44. Certificado Internacional de Prevenção da Poluição por Esgotos Sanitários
+
+45. Certificado de trabalho marítimo
+
+46. Declaração de conformidade do trabalho marítimo, Partes I e II
+
+47. Certificado internacional de sistema antivegetativo
+
+48. Certificado de seguro ou qualquer outra garantia financeira de responsabilidade civil para o risco de poluição causada por combustível de bancas
