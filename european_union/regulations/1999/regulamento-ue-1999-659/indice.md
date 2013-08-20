@@ -18,9 +18,15 @@
 
 [Artigo 4.º — Análise preliminar da notificação e decisões da Comissão](artigo-0004.md)
 
-[Artigo 5.º — Pedido de informações](artigo-0005.md)
+[Artigo 5.º](artigo-0005.md)
+
+[Pedido de informações apresentado ao Estado-Membro notificante](pedido-de-informacoes-apresentado-ao-estado-membro-notifican.md)
 
 [Artigo 6.º — Procedimento formal de investigação](artigo-0006.md)
+
+[Artigo 6.º-A — Pedido de informações apresentado a outras fontes](artigo-0006-a.md)
+
+[Artigo 6.º-B — ►C1 Coimas◄ e ►C1 sanções pecuniárias compulsórias◄](artigo-0006-b.md)
 
 [Artigo 7.º — Decisão da Comissão de encerramento do procedimento formal de investigação](artigo-0007.md)
 
@@ -42,7 +48,17 @@
 
 [Artigo 14.º — Recuperação do auxílio](artigo-0014.md)
 
-[Artigo 15.º — Prazo de prescrição](artigo-0015.md)
+## CAPÍTULO III-A
+
+### PRAZOS DE PRESCRIÇÃO
+
+[Artigo 15.º](artigo-0015.md)
+
+[Prazo de prescrição para a recuperação dos auxílios](prazo-de-prescricao-para-a-recuperacao-dos-auxilios.md)
+
+[Artigo 15.º-A — Prazo de prescrição para a imposição de ►C1 coimas◄ e ►C1 sanções pecuniárias compulsórias◄](artigo-0015-a.md)
+
+[Artigo 15.º-B — Prazos de prescrição em matéria de execução de ►C1 coimas◄ e ►C1 sanções pecuniárias compulsórias◄](artigo-0015-b.md)
 
 ## CAPÍTULO IV
 
@@ -66,6 +82,12 @@
 
 [Artigo 20.º — Direitos das partes interessadas](artigo-0020.md)
 
+## CAPÍTULO VI-A
+
+### INVESTIGAÇÕES POR SETORES ECONÓMICOS E POR INSTRUMENTOS DE AUXÍLIO
+
+[Artigo 20.º-A — Investigações por setores económicos e por instrumentos de auxílio](artigo-0020-a.md)
+
 ## CAPÍTULO VII
 
 ### CONTROLO
@@ -76,13 +98,19 @@
 
 [Artigo 23.º — Incumprimento de decisões e acórdãos](artigo-0023.md)
 
+## CAPÍTULO VII-A
+
+### COOPERAÇÃO COM OS TRIBUNAIS NACIONAIS
+
+[Artigo 23.º-A — Cooperação com os tribunais nacionais](artigo-0023-a.md)
+
 ## CAPÍTULO VIII
 
 ### DISPOSIÇÕES COMUNS
 
 [Artigo 24.º — Sigilo profissional](artigo-0024.md)
 
-[Artigo 25.º — Destinatários das decisões](artigo-0025.md)
+[Artigo 25.º — Destinatário das decisões](artigo-0025.md)
 
 [Artigo 26.º — Publicação das decisões](artigo-0026.md)
 
@@ -96,8 +124,8 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/2b9c3b6f-b405-4b65-82c0-6555f4b09191.0018.03/DOC_1#src.E0001)) JO C 116 de 16. 4. 1998, p. 13.
+> ([^1^](http://publications.europa.eu/resource/cellar/bf3b8f2e-c846-4276-8846-425001e5b6e0.0018.03/DOC_2#src.E0001)) JO C 116 de 16. 4. 1998, p. 13.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/2b9c3b6f-b405-4b65-82c0-6555f4b09191.0018.03/DOC_1#src.E0002)) Parecer emitido em 14 de Janeiro de 1999 (ainda não publicado no Jornal Oficial).
+> ([^2^](http://publications.europa.eu/resource/cellar/bf3b8f2e-c846-4276-8846-425001e5b6e0.0018.03/DOC_2#src.E0002)) Parecer emitido em 14 de Janeiro de 1999 (ainda não publicado no Jornal Oficial).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/2b9c3b6f-b405-4b65-82c0-6555f4b09191.0018.03/DOC_1#src.E0003)) JO C 284 de 14. 9. 1998, p. 10.
+> ([^3^](http://publications.europa.eu/resource/cellar/bf3b8f2e-c846-4276-8846-425001e5b6e0.0018.03/DOC_2#src.E0003)) JO C 284 de 14. 9. 1998, p. 10.

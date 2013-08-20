@@ -6,7 +6,7 @@ a) «Auxílio», qualquer medida que satisfaça os critérios fixados no n.º 1 
 
 b) «Auxílios existentes»:
 
-i) Sem prejuízo dos artigos 144.º e 172.º do Acto de Adesão da Áustria, da Finlândia e da Suécia, do ponto 3 do Anexo IV e do Apêndice a esse Anexo do Acto de Adesão da República Checa, da Estónia, de Chipre, da Letónia, da Lituânia, da Hungria, de Malta, da Polónia, da Eslovénia e da Eslováquia e dos pontos pontos 2 e 3 b) do Anexo V e do Apêndice a esse Anexo do Acto de Adesão da Bulgária e da Roménia, qualquer auxílio que já existisse antes da entrada em vigor do Tratado no respectivo Estado-Membro, isto é, os regimes de auxílio e os auxílios individuais em execução antes da data de entrada em vigor do Tratado e que continuem a ser aplicáveis depois dessa data,
+i) Sem prejuízo dos artigos 144.º e 172.º do Ato de Adesão da Áustria, da Finlândia e da Suécia, do anexo IV, ponto 3, e do apêndice a esse anexo do Ato de Adesão da República Checa, da Estónia, de Chipre, da Letónia, da Lituânia, da Hungria, de Malta, da Polónia, da Eslovénia e da Eslováquia, do anexo V, ponto 2 e ponto 3, alínea b), e do apêndice a esse anexo do Ato de Adesão da Bulgária e da Roménia e do anexo IV, ponto 2 e ponto 3, alínea b), e do apêndice a esse anexo do Ato de Adesão da Croácia, qualquer auxílio que já existisse antes da entrada em vigor do Tratado no respetivo Estado-Membro, isto é, os regimes de auxílio e os auxílios individuais em execução antes da data de entrada em vigor do Tratado e que continuem a ser aplicáveis depois dessa data,
 
 ii) O auxílio autorizado, isto é, os regimes de auxílio e os auxílios individuais que tenham sido autorizados pela Comissão ou pelo Conselho,
 

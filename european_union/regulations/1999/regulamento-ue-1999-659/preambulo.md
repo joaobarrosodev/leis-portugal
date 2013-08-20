@@ -1,16 +1,16 @@
-de 22 de Março de 1999
+de 22 de março de 1999,
 
-que estabelece as regras de execução do artigo 93.º do Tratado CE
+que estabelece as regras de execução do artigo 108.º do tratado sobre o funcionamento da união Europeia
 
 O CONSELHO DA UNIÃO EUROPEIA,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o seu artigo 94.º,
 
-Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/2b9c3b6f-b405-4b65-82c0-6555f4b09191.0018.03/DOC_1#E0001)),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/bf3b8f2e-c846-4276-8846-425001e5b6e0.0018.03/DOC_2#E0001)),
 
-Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/2b9c3b6f-b405-4b65-82c0-6555f4b09191.0018.03/DOC_1#E0002)),
+Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/bf3b8f2e-c846-4276-8846-425001e5b6e0.0018.03/DOC_2#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/2b9c3b6f-b405-4b65-82c0-6555f4b09191.0018.03/DOC_1#E0003)),
+Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/bf3b8f2e-c846-4276-8846-425001e5b6e0.0018.03/DOC_2#E0003)),
 
 (1) Considerando que, sem prejuízo de normas processuais específicas previstas em regulamentos para determinados sectores, o presente regulamento deverá ser aplicável aos auxílios em todos os sectores; que, para efeitos de aplicação dos artigos 77.º e 92.º do Tratado, a Comissão, por força do artigo 93.º do mesmo, tem competência específica para decidir da compatibilidade dos auxílios estatais com o mercado comum, quando procede ao exame dos auxílios existentes, quando toma decisões sobre auxílios novos ou alterados e quando adopta medidas relativas ao não cumprimento das suas decisões ou da obrigação de notificação;
 

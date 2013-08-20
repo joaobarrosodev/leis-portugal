@@ -4,6 +4,8 @@
 
 2. A Comissão publicará no *Jornal Oficial das Comunidades Europeias* as decisões que tomar nos termos do n.º 4 do artigo 4.º na versão linguística que faz fé. Nos Jornais Oficiais publicados nas línguas que não sejam a da versão linguística que faz fé, a versão linguística que faz fé será acompanhada de um resumo completo na língua desse Jornal Oficial.
 
+2-A. A Comissão publica no *Jornal Oficial da União Europeia* as decisões que tomar nos termos do artigo 6.º-B, n.^os^ 1 e 2.
+
 3. A Comissão publicará no *Jornal Oficial das Comunidades Europeias* as decisões que tomar nos termos do artigo 7.º
 
 4. Se for aplicável o disposto no n.º 6 do artigo 4.º ou no n.º 2 do artigo 8.º, será publicada uma comunicação sucinta no *Jornal Oficial das Comunidades Europeias*.
