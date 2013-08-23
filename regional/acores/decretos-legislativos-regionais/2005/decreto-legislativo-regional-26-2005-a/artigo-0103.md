@@ -8,4 +8,6 @@ b) Entre 15% e 25% do custo total da obra, para os estabelecimentos privados ou 
 
 2 - O valor do financiamento, a fundo perdido, a suportar pela Região Autónoma dos Açores na ampliação, remodelação e beneficiação de infra-estruturas de estabelecimentos de educação pré-escolar é de 25% a 50% do custo total da obra, para as instituições particulares de solidariedade social e instituições sem fins lucrativos que prossigam actividades no domínio da educação e do ensino.
 
-3 - Por resolução, devidamente fundamentada, do Conselho do Governo Regional, na zona prevista na alínea a) do n.º 2 do artigo 98.º, o valor do financiamento, a fundo perdido, referido na alínea a) do n.º 1 e no número anterior pode ser fixado até 100% do custo total da obra, nos casos de construção, ampliação, remodelação ou beneficiação de infra-estruturas de educação pré-escolar.
+3- Por resolução, devidamente fundamentada, do Conselho do Governo Regional, na zona prevista na alínea a) do n.º 2 do artigo 102.º, o valor do financiamento, a fundo perdido, referido na alínea a) do n.º 1 e no número anterior pode ser fixado até 100 % do custo total da obra, nos casos de construção, ampliação, remodelação ou beneficiação de infraestruturas de educação pré-escolar.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 11/2013/A - Diário da República n.º 161/2013, Série I de 2013-08-22](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2013-499065), em vigor a partir de 2013-08-23

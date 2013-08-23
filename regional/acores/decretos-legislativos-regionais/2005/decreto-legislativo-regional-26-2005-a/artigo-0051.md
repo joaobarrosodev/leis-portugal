@@ -7,3 +7,7 @@
 3 - Para efeitos do disposto no número anterior, até 30 dias após o início do ano escolar, o encarregado de educação entrega, no estabelecimento frequentado, um formulário, do mesmo modelo que for utilizado para determinação do escalão de apoio social nos estabelecimentos da rede pública, devidamente preenchido.
 
 4 - O estabelecimento envia o formulário a que se refere o número anterior à direcção regional competente em matéria de administração educativa, entidade à qual compete a análise e consequente atribuição do escalão, comunicando a decisão ao encarregado de educação e ao estabelecimento.
+
+5- Sem prejuízo do disposto nos números anteriores, a atribuição dos benefícios e regalias anteriormente referidos só tem lugar nas valências educativas com contrato de associação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 11/2013/A - Diário da República n.º 161/2013, Série I de 2013-08-22](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2013-499065), em vigor a partir de 2013-08-23

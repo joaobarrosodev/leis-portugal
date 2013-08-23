@@ -7,3 +7,7 @@
 3 - Os contratos a que se refere o número anterior são celebrados entre a direcção regional competente em matéria de educação, representada pelo respectivo director regional, e quem, nos termos do respectivo estatuto, possa obrigar a entidade proprietária da escola.
 
 4 - Os contratos a que se referem os números anteriores são publicados na 2.ª série do Jornal Oficial, não podendo ser processadas quaisquer quantias antes daquela publicação.
+
+5- A comparticipação referida no presente artigo é fixada em portaria conjunta dos membros do Governo Regional competentes em matéria de finanças e educação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 11/2013/A - Diário da República n.º 161/2013, Série I de 2013-08-22](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2013-499065), em vigor a partir de 2013-08-23

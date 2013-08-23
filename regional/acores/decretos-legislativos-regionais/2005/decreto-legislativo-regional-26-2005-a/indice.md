@@ -284,7 +284,7 @@
 
 ### Capítulo XII — Ensino individual e doméstico
 
-[Artigo 111.º — Autorização para frequência](artigo-0111.md)
+[Artigo 111.º — Ensino individual e doméstico](artigo-0111.md)
 
 ### Capítulo XIII — Regime contra-ordenacional
 
