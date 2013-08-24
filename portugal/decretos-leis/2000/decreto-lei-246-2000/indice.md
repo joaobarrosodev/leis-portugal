@@ -6,7 +6,11 @@
 
 [Artigo 1.º — Objecto](artigo-0001.md)
 
-[Artigo 2.º — Conceito e modalidades](artigo-0002.md)
+[Artigo 1.º-A — Princípios orientadores](artigo-0001-a.md)
+
+[Artigo 2.º — Conceito](artigo-0002.md)
+
+[Artigo 2.º-A — Modalidades de pesca lúdica](artigo-0002-a.md)
 
 [Artigo 3.º — Pesca de lazer](artigo-0003.md)
 
@@ -31,6 +35,8 @@
 [Artigo 12.º — Licenciamento](artigo-0012.md)
 
 [Artigo 12.º-A — Taxas](artigo-0012-a.md)
+
+[Artigo 12.º-B — Disponibilização de dados](artigo-0012-b.md)
 
 ### Capítulo III — Fiscalização e regime contra-ordenacional
 

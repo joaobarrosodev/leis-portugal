@@ -1,12 +1,12 @@
 ###### Artigo 14.º — Contra-ordenações
 
-1 - Constitui contra-ordenação punível com coima no montante mínimo de (euro) 500 e nos montantes máximos de (euro) 3740 ou (euro) 24939, consoante o agente seja pessoa singular ou colectiva:
+1 - Constitui contraordenação punível com coima no montante mínimo de 200,00 EUR e no montante máximo de 2 000,00 EUR ou mínimo de 500,00 EUR e máximo de 20 000,00 EUR, consoante o agente seja pessoa singular ou coletiva, a prática das seguintes infrações:
 
 a) Exercer a pesca sem para tal ser titular de licença;
 
 b) A utilização de embarcação sem dispor do adequado registo e certificação técnica, equipamentos de navegação, segurança e comunicações, lotação de segurança ou sem dispor da autorização respectiva;
 
-c) O exercício da pesca turística por empresas não licenciadas como empresas de animação turística;
+c) (Revogada.)
 
 d) Exercer a pesca submarina no período nocturno, entre o pôr e o nascer do Sol;
 
@@ -22,21 +22,27 @@ i) Lançar ao mar objectos ou substâncias susceptíveis de prejudicar o meio ma
 
 j) Efectuar competições de pesca desportiva sem a respectiva autorização ou sem cumprir o regulamento aprovado;
 
-l) Ter a bordo ou instalar nas embarcações equipamentos destinados às manobras de pesca com artes de pesca não autorizadas na pesca lúdica;
+k) Ter a bordo ou instalar nas embarcações, equipamentos destinados às manobras de pesca com artes de pesca não autorizadas na pesca lúdica;
 
-m) Deter, transportar, manter a bordo, transbordar ou desembarcar espécimes cuja pesca seja proibida;
+l) Deter, transportar, manter a bordo, transbordar ou desembarcar espécimes cuja pesca seja proibida;
 
-n) Deter, transportar, manter a bordo, transbordar ou desembarcar capturas cujos quantitativos excedam os legalmente estabelecidos;
+m) Deter, transportar, manter a bordo, transbordar ou desembarcar capturas cujos quantitativos excedam os legalmente estabelecidos;
 
-o) Utilizar como isco ou engodo ovas de peixe ou substâncias passíveis de causar danos ambientais.
+n) Utilizar como isco ou engodo ovas de peixe ou substâncias passíveis de causar danos ambientais;
 
-2 - Constitui contra-ordenação punível com coima no montante mínimo de (euro) 250 e nos montantes máximos de (euro) 2493 ou (euro) 14963, consoante o agente seja pessoa singular ou colectiva:
+o) Exercer a pesca submarina sem a boia de sinalização ou com uso de equipamentos de respiração artificial;
+
+p) Exercer a pesca lúdica realizada a bordo de embarcações em águas oceânicas e interiores marítimas sem envergar auxiliares individuais de flutuação;
+
+q) Exercer a pesca lúdica sem uso de meios de segurança individual na pesca lúdica apeada, nos termos a definir em portaria.
+
+2 - Constitui contraordenação punível com coima no montante mínimo de 100,00 EUR e no montante máximo de 1 000,00 EUR ou mínimo de 250,00 EUR e máximo de 10 000,00 EUR, consoante o agente seja pessoa singular ou coletiva, a prática das seguintes infrações:
 
 a) Deter, transportar, manter a bordo, transbordar ou desembarcar espécimes que não tenham o tamanho ou o peso mínimo exigidos;
 
-b) Utilizar fontes luminosas como dispositivo, excepto para o uso da toneira;
+b) Utilizar fontes luminosas como dispositivo de chamariz, exceto para o uso da toneira;
 
-c) Exercer a pesca sem ser portador da respectiva licença;
+c) (Revogada.)
 
 d) Exercer a pesca a distâncias inferiores às legalmente estabelecidas em relação às orlas das praias concessionadas durante a época balnear;
 
@@ -48,6 +54,12 @@ g) Exercer qualquer actividade de pesca com fins lucrativos, bem como ter a bord
 
 h) Exercer a pesca lúdica sem respeitar as distâncias mínimas entre praticantes, nos termos definidos na regulamentação do presente diploma.
 
+i) Utilizar embarcações de pesca profissional, nas competições, sem autorização prévia da capitania do porto competente;
+
+j) Descarregar ou transportar espécimes sem o corte do lóbulo superior da barbatana caudal, exceto se tiverem sido capturados em pesca submarina;
+
+k) Não disponibilizar a informação de registo de esforço de pesca e capturas prevista nos n.os 1 e 3 do artigo 12.º-B.
+
 3 - As artes, os instrumentos de pesca e os equipamentos ilegais são sempre cautelarmente apreendidos.
 
 4 - Os bens apreendidos nos termos do número anterior são considerados perdidos a favor do Estado quando não seja possível identificar o seu proprietário.
@@ -55,6 +67,8 @@ h) Exercer a pesca lúdica sem respeitar as distâncias mínimas entre praticant
 5 - A negligência e a tentativa são puníveis, sendo os montantes mínimos e máximos das coimas reduzidos para metade.
 
 6 - A negligência e a tentativa são sempre puníveis.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 101/2013 - Diário da República n.º 142/2013, Série I de 2013-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-2013-498751), em vigor a partir de 2013-08-24
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 56/2007 - Diário da República n.º 51/2007, Série I de 2007-03-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2007-518464), em vigor a partir de 2007-03-14
 
