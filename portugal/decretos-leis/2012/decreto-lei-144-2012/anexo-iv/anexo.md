@@ -95,3 +95,5 @@ c) Um diferencial máximo de 30', entre as medições para os lados direito e es
 Veículos 10 a 12 do anexo i:
 
 7 - Todas as observações e verificações correspondentes a uma inspeção periódica, com as devidas adaptações.
+
+> Rectificado pelo/a [Declaração de Retificação n.º 44/2012 - Diário da República n.º 174/2012, Série I de 2012-09-07](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/44-2012-174866), em vigor a partir de 2012-08-10

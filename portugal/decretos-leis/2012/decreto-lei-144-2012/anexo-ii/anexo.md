@@ -67,3 +67,5 @@ Os certificados de controlo técnico emitidos ao abrigo do controlo técnico per
 A inspeção deve incidir, pelo menos, nos pontos e aplicar as normas e métodos mínimos abaixo indicados, sendo as razões da não aprovação exemplos de defeitos passíveis de ser detetados.
 
 (ver documento original)
+
+> Rectificado pelo/a [Declaração de Retificação n.º 44/2012 - Diário da República n.º 174/2012, Série I de 2012-09-07](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/44-2012-174866), em vigor a partir de 2012-08-10

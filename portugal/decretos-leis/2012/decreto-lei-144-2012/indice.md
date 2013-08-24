@@ -38,6 +38,8 @@
 
 [Artigo 18.º — Entrada em vigor e produção de efeitos](artigo-0018.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Veículos sujeitos a inspeção periódica](anexo-i/anexo.md)
 
 [Anexo II — Pontos de controlo obrigatórios](anexo-ii/anexo.md)
