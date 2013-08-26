@@ -4,40 +4,58 @@
 
 2 - Integram a Presidência do Conselho de Ministros:
 
-a) Os ministros de Estado;
+a) O Vice-Primeiro-Ministro;
 
-b) O Ministro Adjunto e dos Assuntos Parlamentares;
+b) Os ministros de Estado;
 
-c) O Secretário de Estado da Presidência do Conselho de Ministros;
+c) O Ministro da Presidência e dos Assuntos Parlamentares;
 
-d) O Secretário de Estado Adjunto do Primeiro-Ministro;
+d) O Ministro Adjunto e do Desenvolvimento Regional;
 
-e) O Secretário de Estado da Cultura;
+e) O Secretário de Estado Adjunto do Primeiro-Ministro;
 
-f) O Secretário de Estado Adjunto do Ministro Adjunto e dos Assuntos Parlamentares;
+f) O Secretário de Estado da Cultura;
 
 g) A Secretária de Estado dos Assuntos Parlamentares e da Igualdade;
 
-h) O Secretário de Estado da Administração Local e Reforma Administrativa;
+h) O Secretário de Estado do Desporto e Juventude;
 
-i) O Secretário de Estado do Desporto e Juventude;
+i) O Secretário de Estado Adjunto do Ministro Adjunto e do Desenvolvimento Regional;
 
-j) A Subsecretária de Estado Adjunta do Ministro de Estado e dos Negócios Estrangeiros.
+j) O Secretário de Estado do Desenvolvimento Regional;
 
-3 - A Presidência do Conselho de Ministros compreende os serviços, organismos, entidades e estruturas identificados nos Decretos-Leis n.os 202/2006 e 215/2006, ambos de 27 de Outubro, e ainda todos os serviços, organismos e estruturas que não tenham sido expressamente incorporados em outros ministérios.
+k) O Secretário de Estado para a Modernização Administrativa;
 
-4 - Ficam também integrados na Presidência do Conselho de Ministros a Agência para o Investimento e o Comércio Externo de Portugal, E. P. E., e o Instituto da Investigação Científica Tropical, I. P.
+l) O Secretário de Estado da Administração Local.
+
+3 - A Presidência do Conselho de Ministros compreende os serviços, organismos, entidades e estruturas identificados no Decreto-Lei n.º 126-A/2011, de 29 de dezembro, e ainda todos os serviços, organismos e estruturas que não tenham sido expressamente integrados em outros ministérios.
+
+4 - Ficam também integrados na Presidência do Conselho de Ministros as Comissões de Coordenação e Desenvolvimento Regional, a Agência para o Investimento e Comércio Externo de Portugal, E.P.E., o Instituto Financeiro para o Desenvolvimento Regional, I.P., o Instituto de Gestão do Fundo Social Europeu, I.P., e o Observatório do Quadro de Referência Estratégico Nacional.
 
 5 - Sem prejuízo dos poderes conferidos por lei ao Conselho de Ministros, fica na dependência do Primeiro-Ministro, com faculdade de delegação, a definição de orientações à Sociedade para o Financiamento do Desenvolvimento, Instituição Financeira de Crédito, S. A.
 
-6 - Os serviços, organismos, entidades e estruturas incorporados na Presidência do Conselho de Ministros dependem do Primeiro-Ministro, salvo disposição legal em contrário e sem prejuízo do disposto nos números seguintes, podendo a respectiva competência ser delegada nos membros do Governo referidos no n.º 2.
+6 - Os serviços, organismos, entidades e estruturas integrados na Presidência do Conselho de Ministros dependem do Primeiro-Ministro, salvo disposição legal em contrário e sem prejuízo do disposto nos números seguintes, podendo a respetiva competência ser delegada, com faculdade de subdelegação, em outros membros do Governo.
 
-7 - A competência para o reconhecimento de fundações cometida pelo Decreto-Lei n.º 284/2007, de 17 de Agosto, ao Ministro da Presidência fica na dependência do Primeiro-Ministro, podendo ser objecto de delegação nos termos previstos no número anterior.
+7 - [Revogado].
 
 8 - A Presidência do Conselho de Ministros assegura o apoio aos serviços dependentes do Primeiro-Ministro, nos termos do disposto no respectivo diploma orgânico.
 
-9 - Ao Ministro Adjunto e dos Assuntos Parlamentares compete assegurar as relações do Governo com a Assembleia da República e com os grupos parlamentares, bem como definir, em articulação com a Ministra da Agricultura, do Mar, do Ambiente e do Ordenamento do Território, orientações, estratégias e fixação de objectivos às comissões de coordenação e desenvolvimento regional, no domínio do apoio às autarquias locais e às suas associações.
+9 - Ao Ministro da Presidência e dos Assuntos Parlamentares compete assegurar as relações do Governo com a Assembleia da República e com os grupos parlamentares.
 
-10 - Sem prejuízo dos poderes conferidos por lei ao Conselho de Ministros e ao membro do Governo responsável pela área das finanças, ficam na dependência do Ministro Adjunto e dos Assuntos Parlamentares as entidades do sector empresarial do Estado no domínio da comunicação social, bem como o Gabinete para os Meios de Comunicação Social.
+10 -  [Revogado].
 
-11 - Consideram-se delegadas no Secretário de Estado da Cultura as competências de definição e execução de políticas de desenvolvimento cultural, de incentivo à criação artística e à difusão e internacionalização da cultura e da língua portuguesa, para o efeito ficando sob a sua superintendência e tutela os serviços, organismos e estruturas integrados ou dependentes do extinto Ministério da Cultura.
+11 - Sem prejuízo dos poderes conferidos por lei ao Conselho de Ministros e ao membro do Governo responsável pela área das finanças, ficam na dependência do Ministro Adjunto e do Desenvolvimento Regional as entidades do setor empresarial do Estado no domínio da comunicação social, bem como o Gabinete para os Meios de Comunicação Social.
+
+12 - A definição de orientações, acompanhamento, avaliação e controlo global da gestão e execução dos investimentos financiados por fundos comunitários, no âmbito da política de coesão, são competência do Ministro Adjunto e do Desenvolvimento Regional, em articulação com a Ministra de Estado e das Finanças e com os demais ministros relevantes em razão das respetivas estruturas de gestão.
+
+13 -  [Revogado].
+
+14 - Consideram-se delegadas no Secretário de Estado da Cultura as competências de definição e execução de políticas de desenvolvimento cultural, de incentivo à criação artística e à difusão e internacionalização da cultura e da língua portuguesa, para o efeito ficando sob a sua superintendência e tutela os serviços, organismos e estruturas integrados ou dependentes do extinto Ministério da Cultura.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 119/2013 - Diário da República n.º 160/2013, Série I de 2013-08-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/119-2013-499049), em vigor a partir de 2013-08-26
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 60/2013 - Diário da República n.º 89/2013, Série I de 2013-05-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-2013-260881), produz efeitos a partir de 2013-04-13
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 29/2013 - Diário da República n.º 37/2013, Série I de 2013-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2013-258495), produz efeitos a partir de 2013-02-01
+
+> Retificado pelo/a [Declaração de Rectificação n.º 29/2011 - Diário da República n.º 169/2011, Série I de 2011-09-02](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/29-2011-671659), produz efeitos a partir de 2011-06-21

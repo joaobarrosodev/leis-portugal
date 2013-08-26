@@ -1,25 +1,35 @@
-###### Artigo 2.º — Ministros
+###### Artigo 2.º — Vice-Primeiro-Ministro e ministros
 
-Integram o Governo os seguintes Ministros:
+Integram o Governo os:
 
-a) Ministro de Estado e das Finanças;
+a) Vice-Primeiro-Ministro;
 
-b) Ministro de Estado e dos Negócios Estrangeiros;
+b) Ministra de Estado e das Finanças;
 
-c) Ministro da Defesa Nacional;
+c) Ministro de Estado e dos Negócios Estrangeiros;
 
-d) Ministro da Administração Interna;
+d) Ministro da Defesa Nacional;
 
-e) Ministra da Justiça;
+e) Ministro da Administração Interna;
 
-f) Ministro Adjunto e dos Assuntos Parlamentares;
+f) Ministra da Justiça;
 
-g) Ministro da Economia e do Emprego;
+g) Ministro da Presidência e dos Assuntos Parlamentares;
 
-h) Ministra da Agricultura, do Mar, do Ambiente e do Ordenamento do Território;
+h) Ministro Adjunto e do Desenvolvimento Regional;
 
-i) Ministro da Saúde;
+i) Ministro da Economia;
 
-j) Ministro da Educação e Ciência;
+j) Ministro do Ambiente, Ordenamento do Território e Energia;
 
-l) Ministro da Solidariedade e da Segurança Social.
+k) Ministra da Agricultura e do Mar;
+
+l) Ministro da Saúde;
+
+m) Ministro da Educação e Ciência;
+
+n) Ministro da Solidariedade, Emprego e Segurança Social.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 119/2013 - Diário da República n.º 160/2013, Série I de 2013-08-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/119-2013-499049), em vigor a partir de 2013-08-26
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 60/2013 - Diário da República n.º 89/2013, Série I de 2013-05-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-2013-260881), produz efeitos a partir de 2013-04-13

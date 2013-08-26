@@ -6,7 +6,7 @@
 
 [Artigo 1.º — Composição](artigo-0001.md)
 
-[Artigo 2.º — Ministros](artigo-0002.md)
+[Artigo 2.º — Vice-Primeiro-Ministro e ministros](artigo-0002.md)
 
 [Artigo 3.º — Secretários e Subsecretária de Estado](artigo-0003.md)
 
@@ -22,7 +22,7 @@
 
 [Artigo 8.º — Competência dos restantes membros do Governo](artigo-0008.md)
 
-[Artigo 9.º — Ausência e impedimento dos ministros](artigo-0009.md)
+[Artigo 9.º — Ausência e impedimento do Vice-Primeiro-Ministro e dos ministros](artigo-0009.md)
 
 ### Capítulo III — Orgânica do Governo
 
@@ -38,15 +38,17 @@
 
 [Artigo 15.º — Justiça](artigo-0015.md)
 
-[Artigo 16.º — Economia e Emprego](artigo-0016.md)
+[Artigo 16.º — Economia](artigo-0016.md)
 
-[Artigo 17.º — Agricultura, Mar, Ambiente e Ordenamento do Território](artigo-0017.md)
+[Artigo 16.º-A — Ambiente, Ordenamento do Território e Energia](artigo-0016-a.md)
+
+[Artigo 17.º — Agricultura e do Mar](artigo-0017.md)
 
 [Artigo 18.º — Saúde](artigo-0018.md)
 
 [Artigo 19.º — Educação e Ciência](artigo-0019.md)
 
-[Artigo 20.º — Solidariedade e Segurança Social](artigo-0020.md)
+[Artigo 20.º — Solidariedade, Emprego e Segurança Social](artigo-0020.md)
 
 ### Capítulo IV — Disposições finais e transitórias
 
@@ -63,3 +65,5 @@
 [Artigo 26.º — Gabinete do Secretário de Estado da Presidência do Conselho de Ministros](artigo-0026.md)
 
 [Artigo 27.º — Produção de efeitos](artigo-0027.md)
+
+[Assinatura](assinatura.md)
