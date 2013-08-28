@@ -76,14 +76,14 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/83de8bd3-1a5d-491f-a87f-1e8637faaeb2.0018.03/DOC_1#src.E0001)) Parecer emitido em 11 de Março de 2008 (ainda não publicado no Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/4355c8c2-9f7c-483a-ab3f-2fb390738273.0018.03/DOC_1#src.E0001)) Parecer emitido em 11 de Março de 2008 (ainda não publicado no Jornal Oficial).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/83de8bd3-1a5d-491f-a87f-1e8637faaeb2.0018.03/DOC_1#src.E0002)) JO L 157 de 10.6.1992, p. 1. Directiva com a última redacção que lhe foi dada pela Decisão 2007/699/CE da Comissão (JO L 284 de 30.10.2007, p. 33).
+> ([^2^](http://publications.europa.eu/resource/cellar/4355c8c2-9f7c-483a-ab3f-2fb390738273.0018.03/DOC_1#src.E0002)) JO L 157 de 10.6.1992, p. 1. Directiva com a última redacção que lhe foi dada pela Decisão 2007/699/CE da Comissão (JO L 284 de 30.10.2007, p. 33).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/83de8bd3-1a5d-491f-a87f-1e8637faaeb2.0018.03/DOC_1#src.E0003)) Ver parte A do anexo III.
+> ([^3^](http://publications.europa.eu/resource/cellar/4355c8c2-9f7c-483a-ab3f-2fb390738273.0018.03/DOC_1#src.E0003)) Ver parte A do anexo III.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/83de8bd3-1a5d-491f-a87f-1e8637faaeb2.0018.03/DOC_1#src.E0004)) JO L 193 de 20.7.2002, p. 33. Directiva com a última redacção que lhe foi dada pela Directiva 2006/124/CE da Comissão (JO L 339 de 6.12.2006, p. 12).
+> ([^4^](http://publications.europa.eu/resource/cellar/4355c8c2-9f7c-483a-ab3f-2fb390738273.0018.03/DOC_1#src.E0004)) JO L 193 de 20.7.2002, p. 33. Directiva com a última redacção que lhe foi dada pela Directiva 2006/124/CE da Comissão (JO L 339 de 6.12.2006, p. 12).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/83de8bd3-1a5d-491f-a87f-1e8637faaeb2.0018.03/DOC_1#src.E0005)) JO L 169 de 10.7.2000, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2008/64/CE da Comissão (JO L 168 de 28.6.2008, p. 31).
+> ([^5^](http://publications.europa.eu/resource/cellar/4355c8c2-9f7c-483a-ab3f-2fb390738273.0018.03/DOC_1#src.E0005)) JO L 169 de 10.7.2000, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2008/64/CE da Comissão (JO L 168 de 28.6.2008, p. 31).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/83de8bd3-1a5d-491f-a87f-1e8637faaeb2.0018.03/DOC_1#src.E0006)) JO L 184 de 17.7.1999, p. 23. Decisão alterada pela Decisão 2006/512/CE (JO L 200 de 22.7.2006, p. 11).
+> ([^6^](http://publications.europa.eu/resource/cellar/4355c8c2-9f7c-483a-ab3f-2fb390738273.0018.03/DOC_1#src.E0006)) JO L 184 de 17.7.1999, p. 23. Decisão alterada pela Decisão 2006/512/CE (JO L 200 de 22.7.2006, p. 11).

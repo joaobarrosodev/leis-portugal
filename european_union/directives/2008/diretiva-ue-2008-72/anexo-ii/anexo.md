@@ -26,7 +26,7 @@
 | *Daucus carota* L. | Cenoura Cenoura forrageira |
 | *Foeniculum vulgare* Mill. | Funcho |
 | *Lactuca sativa* L. | Alface |
-| *Lycopersicon esculentum* Mill. | Tomate |
+| [**►M2**](http://publications.europa.eu/resource/celex/32013L0045) *Solanum lycopersicum* L.**◄** | Tomate |
 | *Petroselinum crispum* (Mill.) Nyman ex A. W. Hill | Salsa |
 | *Phaseolus coccineus* L. | Feijão-escarlate |
 | *Phaseolus vulgaris* L. | Feijões |

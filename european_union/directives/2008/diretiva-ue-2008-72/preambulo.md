@@ -12,19 +12,19 @@ Tendo em conta o Tratado que institui a Comunidade Europeia, nomeadamente o arti
 
 Tendo em conta a proposta da Comissão,
 
-Tendo em conta o parecer do Parlamento Europeu ([^1^](http://publications.europa.eu/resource/cellar/83de8bd3-1a5d-491f-a87f-1e8637faaeb2.0018.03/DOC_1#E0001)),
+Tendo em conta o parecer do Parlamento Europeu ([^1^](http://publications.europa.eu/resource/cellar/4355c8c2-9f7c-483a-ab3f-2fb390738273.0018.03/DOC_1#E0001)),
 
-(1) A Directiva 92/33/CEE do Conselho, de 28 de Abril de 1992, relativa à comercialização de material de propagação e plantação de produtos hortícolas, com excepção das sementes ([^2^](http://publications.europa.eu/resource/cellar/83de8bd3-1a5d-491f-a87f-1e8637faaeb2.0018.03/DOC_1#E0002)), foi várias vezes alterada de modo substancial ([^3^](http://publications.europa.eu/resource/cellar/83de8bd3-1a5d-491f-a87f-1e8637faaeb2.0018.03/DOC_1#E0003)). Por questões de clareza e racionalidade deverá proceder-se à codificação da referida directiva.
+(1) A Directiva 92/33/CEE do Conselho, de 28 de Abril de 1992, relativa à comercialização de material de propagação e plantação de produtos hortícolas, com excepção das sementes ([^2^](http://publications.europa.eu/resource/cellar/4355c8c2-9f7c-483a-ab3f-2fb390738273.0018.03/DOC_1#E0002)), foi várias vezes alterada de modo substancial ([^3^](http://publications.europa.eu/resource/cellar/4355c8c2-9f7c-483a-ab3f-2fb390738273.0018.03/DOC_1#E0003)). Por questões de clareza e racionalidade deverá proceder-se à codificação da referida directiva.
 
 (2) A produção de produtos hortícolas ocupa um lugar importante na agricultura da Comunidade.
 
-(3) A obtenção de resultados satisfatórios na cultura de produtos hortícolas depende em larga medida da qualidade e do estado fitossanitário não apenas das sementes, já objecto da Directiva 2002/55/CE do Conselho, de 13 de Junho de 2002, respeitante à comercialização de sementes de produtos hortícolas ([^4^](http://publications.europa.eu/resource/cellar/83de8bd3-1a5d-491f-a87f-1e8637faaeb2.0018.03/DOC_1#E0004)), mas também dos materiais de propagação utilizados.
+(3) A obtenção de resultados satisfatórios na cultura de produtos hortícolas depende em larga medida da qualidade e do estado fitossanitário não apenas das sementes, já objecto da Directiva 2002/55/CE do Conselho, de 13 de Junho de 2002, respeitante à comercialização de sementes de produtos hortícolas ([^4^](http://publications.europa.eu/resource/cellar/4355c8c2-9f7c-483a-ab3f-2fb390738273.0018.03/DOC_1#E0004)), mas também dos materiais de propagação utilizados.
 
 (4) As diferenças no tratamento dispensado aos materiais de propagação e plantação nos vários Estados-Membros podem criar entraves ao comércio e dessa forma impedir a livre circulação desses produtos na Comunidade.
 
 (5) Condições harmonizadas a nível comunitário deverão garantir que, em toda a Comunidade, os compradores recebam materiais de propagação e plantação em bom estado fitossanitário e de boa qualidade.
 
-(6) Na medida em que digam respeito aos aspectos fitossanitários, as referidas condições harmonizadas devem ser conformes à Directiva 2000/29/CE do Conselho, de 8 de Maio de 2000, relativa às medidas de protecção contra a introdução na Comunidade de organismos prejudiciais aos vegetais e produtos vegetais e contra a sua propagação no interior da Comunidade ([^5^](http://publications.europa.eu/resource/cellar/83de8bd3-1a5d-491f-a87f-1e8637faaeb2.0018.03/DOC_1#E0005)).
+(6) Na medida em que digam respeito aos aspectos fitossanitários, as referidas condições harmonizadas devem ser conformes à Directiva 2000/29/CE do Conselho, de 8 de Maio de 2000, relativa às medidas de protecção contra a introdução na Comunidade de organismos prejudiciais aos vegetais e produtos vegetais e contra a sua propagação no interior da Comunidade ([^5^](http://publications.europa.eu/resource/cellar/4355c8c2-9f7c-483a-ab3f-2fb390738273.0018.03/DOC_1#E0005)).
 
 (7) Sem prejuízo das disposições fitossanitárias contidas na Directiva 2000/29/CE, não é conveniente aplicar as normas comunitárias relativas à comercialização de material de propagação e plantação quando se provar que esses materiais e plantas se destinam à exportação para países terceiros, uma vez que as disposições em vigor nesses países podem ser diferentes das previstas na presente directiva.
 
@@ -50,7 +50,7 @@ Tendo em conta o parecer do Parlamento Europeu ([^1^](http://publications.europa
 
 (18) A fim de harmonizar as técnicas de controlo utilizadas nos Estados-Membros e de comparar o material de propagação e plantação produzido na Comunidade com o produzido em países terceiros, deverão ser efectuados ensaios comparativos que permitam verificar a conformidade do material de propagação e plantação com as exigências da presente directiva.
 
-(19) As medidas necessárias à execução da presente directiva deverão ser aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^6^](http://publications.europa.eu/resource/cellar/83de8bd3-1a5d-491f-a87f-1e8637faaeb2.0018.03/DOC_1#E0006)).
+(19) As medidas necessárias à execução da presente directiva deverão ser aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^6^](http://publications.europa.eu/resource/cellar/4355c8c2-9f7c-483a-ab3f-2fb390738273.0018.03/DOC_1#E0006)).
 
 (20) A presente directiva não deverá prejudicar as obrigações dos Estados-Membros relativas aos prazos de transposição para o direito interno e de aplicação das directivas indicados na parte B do anexo III,
 
