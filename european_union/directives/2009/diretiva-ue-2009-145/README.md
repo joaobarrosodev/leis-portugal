@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-11-27 | Directiva 2009/145/CE da Comissão, de 26 de Novembro de 2009 |
+| 2013-08-28 | DIRETIVA DE EXECUÇÃO 2013/45/UE |
