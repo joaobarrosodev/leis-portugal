@@ -15,3 +15,5 @@
 [Artigo 6.º — Isenção de responsabilidade](artigo-0006.md)
 
 [Artigo 7.º — Legislação revogada](artigo-0007.md)
+
+[Assinatura](assinatura.md)
