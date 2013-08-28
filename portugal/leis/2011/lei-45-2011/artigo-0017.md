@@ -11,3 +11,7 @@ b) Em 50 % para o IGFIJ, I. P.
 a) As disposições do artigo 39.º do Decreto-Lei n.º 15/93, de 22 de Janeiro, do artigo 110.º da Lei n.º 144/99, de 31 de Agosto, do artigo 18.º da Lei n.º 88/2009, de 31 de Agosto, bem como as constantes de acordos, tratados ou convenções que vinculem o Estado Português;
 
 b) O produto da receita de bens conexos com crimes de natureza tributária, bem como receitas que constituam recursos próprios comunitários.
+
+c) O produto da receita de bens conexos com o crime de tráfico de pessoas, que reverte para a entidade coordenadora do Plano Nacional contra o Tráfico de Seres Humanos, destinando-se ao apoio de ações, medidas e programas de prevenção do tráfico de pessoas e de assistência e proteção das suas vítimas.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 60/2013 - Diário da República n.º 162/2013, Série I de 2013-08-23](https://diariodarepublica.pt/dr/detalhe/lei/60-2013-499058), em vigor a partir de 2013-08-28

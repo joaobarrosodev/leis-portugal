@@ -57,3 +57,5 @@
 [Artigo 22.º — Transparência e monitorização](artigo-0022.md)
 
 [Artigo 23.º — Aplicação da lei no tempo](artigo-0023.md)
+
+[Assinatura](assinatura.md)
