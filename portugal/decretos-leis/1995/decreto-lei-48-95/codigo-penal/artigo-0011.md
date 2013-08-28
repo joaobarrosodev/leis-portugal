@@ -2,7 +2,7 @@
 
 1 - Salvo o disposto no número seguinte e nos casos especialmente previstos na lei, só as pessoas singulares são susceptíveis de responsabilidade criminal.
 
-2 - As pessoas colectivas e entidades equiparadas, com excepção do Estado, de outras pessoas colectivas públicas e de organizações internacionais de direito público, são responsáveis pelos crimes previstos nos artigos 152.º-A e 152.º-B, nos artigos 159.º e 160.º, nos artigos 163.º a 166.º, sendo a vítima menor, e nos artigos 168.º, 169.º, 171.º a 176.º, 217.º a 222.º, 240.º, 256.º, 258.º, 262.º a 283.º, 285.º, 299.º, 335.º, 348.º, 353.º, 363.º, 367.º, 368.º-A e 372.º a 374.º, quando cometidos:
+2 - As pessoas coletivas e entidades equiparadas, com exceção do Estado, de outras pessoas coletivas públicas e de organizações internacionais de direito público, são responsáveis pelos crimes previstos nos artigos 152.º-A e 152.º-B, nos artigos 159.º e 160.º, nos artigos 163.º a 166.º, sendo a vítima menor, e nos artigos 168.º, 169.º, 171.º a 176.º, 217.º a 222.º, 240.º, 256.º, 258.º, 262.º a 283.º, 285.º, 299.º, 335.º, 348.º, 353.º, 363.º, 367.º, 368.º-A e 372.º a 374.º, quando cometidos:
 
 a) Em seu nome e no interesse colectivo por pessoas que nelas ocupem uma posição de liderança; ou
 
@@ -41,5 +41,7 @@ c) Praticados anteriormente, quando a decisão definitiva de as aplicar tiver si
 10 - Sendo várias as pessoas responsáveis nos termos do número anterior, é solidária a sua responsabilidade.
 
 11 - Se as multas ou indemnizações forem aplicadas a uma entidade sem personalidade jurídica, responde por elas o património comum e, na sua falta ou insuficiência, solidariamente, o património de cada um dos associados.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 60/2013 - Diário da República n.º 162/2013, Série I de 2013-08-23](https://diariodarepublica.pt/dr/detalhe/lei/60-2013-499058), em vigor a partir de 2013-08-28
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/59-2007-640142), em vigor a partir de 2007-09-15
