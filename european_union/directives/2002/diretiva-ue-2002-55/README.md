@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2005-01-25 | DIRECTIVA 2003/61/CE DO CONSELHO de 18 de Junho de 2003 e mais 2 atos |
 | 2006-12-26 | DIRECTIVA 2006/124/CE |
 | 2009-07-04 | DIRECTIVA 2009/74/CE |
+| 2013-08-28 | DIRETIVA DE EXECUÇÃO 2013/45/UE |
