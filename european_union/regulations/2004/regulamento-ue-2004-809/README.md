@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-07-01 | REGULAMENTO DELEGADO (UE) N. o 486/2012 |
 | 2012-09-22 | REGULAMENTO DELEGADO (UE) N. o 862/2012 |
 | 2013-07-01 | M7 |
+| 2013-08-28 | REGULAMENTO DELEGADO (UE) N. o 759/2013 |
