@@ -24,13 +24,17 @@ j) Contrabando;
 
 l) Tráfico e viciação de veículos furtados;
 
-m) Lenocínio e lenocínio e tráfico de menores;
+m) Lenocínio e lenocínio de menores;
 
-n) Contrafacção de moeda e de títulos equiparados a moeda.
+n) Tráfico de pessoas;
 
-2 - O disposto na presente lei só é aplicável aos crimes previstos nas alíneas j) a n) do número anterior se o crime for praticado de forma organizada.
+o) Contrafacção de moeda e de títulos equiparados a moeda.
+
+2 - O disposto na presente lei só é aplicável aos crimes previstos nas alíneas j) a o) do número anterior se o crime for praticado de forma organizada.
 
 3 - O disposto nos capítulos II e III é ainda aplicável aos demais crimes referidos no n.º 1 do artigo 1.º da Lei n.º 36/94, de 29 de Setembro.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 60/2013 - Diário da República n.º 162/2013, Série I de 2013-08-23](https://diariodarepublica.pt/dr/detalhe/lei/60-2013-499058), em vigor a partir de 2013-08-28
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 19/2008 - Diário da República n.º 78/2008, Série I de 2008-04-21](https://diariodarepublica.pt/dr/detalhe/lei/19-2008-249976), em vigor a partir de 2008-04-26
 
