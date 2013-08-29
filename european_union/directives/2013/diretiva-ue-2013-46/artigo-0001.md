@@ -1,0 +1,13 @@
+###### Artigo 1.º
+
+A Diretiva 2006/141/CE é alterada do seguinte modo:
+
+1) O artigo 7.º é alterado do seguinte modo: a) No n.º 1, o segundo parágrafo passa a ter a seguinte redação: «No caso das fórmulas para lactentes fabricadas a partir de proteínas do leite de vaca ou do leite de cabra definidas no ponto 2.1 do anexo I, com um teor proteico entre o valor mínimo e 0,5 g/100 kJ (2 g/100 kcal), a adequação da fórmula para lactentes à alimentação especial dos lactentes deve ser demonstrada através de estudos apropriados, realizados de acordo com orientações especializadas geralmente aceites sobre a conceção e a realização desses estudos.»; b) Ao n.º 2 é aditado o seguinte parágrafo: «No caso das fórmulas de transição fabricadas a partir de hidrolisados de proteínas definidos no ponto 2.2 do anexo II, com um teor proteico entre o mínimo e 0,56 g/100 kJ (2,25 g/100 kcal), a adequação da fórmula de transição à alimentação especial dos lactentes deve ser demonstrada através de estudos apropriados, realizados de acordo com orientações especializadas geralmente aceites sobre a conceção e a realização desses estudos e deve respeitar as especificações correspondentes estabelecidas no anexo VI.».
+
+a) No n.º 1, o segundo parágrafo passa a ter a seguinte redação: «No caso das fórmulas para lactentes fabricadas a partir de proteínas do leite de vaca ou do leite de cabra definidas no ponto 2.1 do anexo I, com um teor proteico entre o valor mínimo e 0,5 g/100 kJ (2 g/100 kcal), a adequação da fórmula para lactentes à alimentação especial dos lactentes deve ser demonstrada através de estudos apropriados, realizados de acordo com orientações especializadas geralmente aceites sobre a conceção e a realização desses estudos.»;
+
+b) Ao n.º 2 é aditado o seguinte parágrafo: «No caso das fórmulas de transição fabricadas a partir de hidrolisados de proteínas definidos no ponto 2.2 do anexo II, com um teor proteico entre o mínimo e 0,56 g/100 kJ (2,25 g/100 kcal), a adequação da fórmula de transição à alimentação especial dos lactentes deve ser demonstrada através de estudos apropriados, realizados de acordo com orientações especializadas geralmente aceites sobre a conceção e a realização desses estudos e deve respeitar as especificações correspondentes estabelecidas no anexo VI.».
+
+2) No artigo 12.º, o proémio passa a ter a seguinte redação: «A denominação pela qual são vendidas as fórmulas para lactentes ou fórmulas de transição integralmente fabricadas a partir das proteínas do leite de vaca ou do leite de cabra deve ser, respetivamente:».
+
+3) Os anexos I, II, III e VI são alterados em conformidade com o anexo da presente diretiva.
