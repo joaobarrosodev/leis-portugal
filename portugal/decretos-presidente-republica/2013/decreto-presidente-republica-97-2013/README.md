@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2013-08-21 | Decreto do Presidente da República n.º 97/2013 |
+| 2013-08-30 | Decreto do Presidente da República n.º 99/2013 |
