@@ -12,7 +12,7 @@
 
 a) Dos órgãos e serviços de apoio ao Presidente da República, à Assembleia da República e aos tribunais;
 
-b) Das Forças Armadas, das forças e serviços de segurança e dos órgãos públicos que exercem funções de segurança interna, nos termos definidos pela Lei de Segurança Interna, bem como do Sistema de Informações da República Portuguesa e do serviço que tenha por missão assegurar a gestão do sistema prisional;
+b) Das Forças Armadas, das forças e serviços de segurança e dos órgãos públicos que exercem funções de segurança interna, nos termos definidos pela Lei de Segurança Interna, bem como do Sistema de Informações da República Portuguesa, do Gabinete Nacional de Segurança e do serviço que tenha por missão assegurar a gestão do sistema prisional;
 
 c) Dos órgãos de gestão dos estabelecimentos de ensino;
 
@@ -21,6 +21,14 @@ d) Dos órgãos de gestão dos estabelecimentos do sector público administrativ
 e) Do Ministério dos Negócios Estrangeiros que, por força de disposição legal própria, tenham de ser providos por pessoal da carreira diplomática ou para cujo provimento tenha sido escolhido pessoal da mesma carreira ou que sejam exercidos nos serviços externos;
 
 f) Integrados em carreiras.
+
+6 - Os titulares dos cargos de direção superior dos serviços e organismos do Ministério da Justiça que devam ser providos por magistrados judiciais ou por magistrados do Ministério Público são designados por despacho do membro do Governo responsável pela área da justiça.
+
+7 - O titular do cargo de direção superior de 1.º grau da Autoridade Nacional de Proteção Civil quando provido por oficial das Forças Armadas ou das forças de segurança, assim como os titulares dos cargos de direção superior dos serviços e organismos do Ministério da Administração Interna quando, nos termos dos respetivos diplomas orgânicos ou estatutários que expressamente o permitam, sejam efetivamente providos por magistrados judiciais ou por magistrados do Ministério Público, são designados por despacho do membro do Governo responsável pela área da administração interna.
+
+8 - As designações realizadas nos termos do n.º 6 e do número anterior operam sem necessidade de recurso a procedimento concursal, em regime de comissão de serviço, por um período de três anos, renovável por igual período, aplicando-se, com as necessárias adaptações, o disposto nos artigos 18.º e 19.º da presente lei.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 68/2013 - Diário da República n.º 166/2013, Série I de 2013-08-29](https://diariodarepublica.pt/dr/detalhe/lei/68-2013-499502), em vigor a partir de 2013-08-30
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 64/2011 - Diário da República n.º 244/2011, Série I de 2011-12-22](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), em vigor a partir de 2011-12-23
 
