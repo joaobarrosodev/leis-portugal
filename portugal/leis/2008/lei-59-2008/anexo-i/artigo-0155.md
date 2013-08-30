@@ -1,10 +1,10 @@
 ###### Artigo 155.º — Duração
 
-1 - O período normal de trabalho diário do trabalhador nocturno, quando vigore regime de adaptabilidade, não deve ser superior a sete horas diárias, em média semanal, salvo disposição diversa estabelecida em instrumento de regulamentação colectiva de trabalho.
+1 - O período normal de trabalho diário do trabalhador noturno, quando vigore regime de adaptabilidade, não deve ser superior a oito horas diárias, em média semanal, salvo disposição diversa estabelecida em instrumento de regulamentação coletiva de trabalho.
 
 2 - Para o apuramento da média referida no número anterior não se contam os dias de descanso semanal obrigatório ou complementar e os dias feriados.
 
-3 - O trabalhador nocturno cuja actividade implique riscos especiais ou uma tensão física ou mental significativa não deve prestá-la por mais de sete horas num período de vinte e quatro horas em que execute trabalho nocturno.
+3 - O trabalhador noturno cuja atividade implique riscos especiais ou uma tensão física ou mental significativa não deve prestá-la por mais de oito horas num período de vinte e quatro horas em que execute trabalho noturno.
 
 4 - O disposto nos números anteriores não é aplicável a trabalhadores titulares de cargos dirigentes e a chefes de equipas multidisciplinares.
 
@@ -31,3 +31,5 @@ f) Actividades em que o processo de trabalho não possa ser interrompido por mot
 g) Investigação e desenvolvimento.
 
 7 - O disposto no número anterior é extensivo aos casos de acréscimo previsível de actividade no turismo.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 68/2013 - Diário da República n.º 166/2013, Série I de 2013-08-29](https://diariodarepublica.pt/dr/detalhe/lei/68-2013-499502), em vigor a partir de 2013-09-28, produz efeitos a partir de 2013-09-28
