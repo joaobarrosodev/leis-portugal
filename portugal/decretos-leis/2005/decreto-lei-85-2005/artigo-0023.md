@@ -19,3 +19,5 @@ b) Salvo quando tal procedimento se afigure inadequado, designadamente por se tr
 4 - As recolhas de amostras a que se refere a alínea b) do número anterior destinam-se a viabilizar a realização de operações de controlo e a permitir às entidades fiscalizadoras a identificação da natureza dos resíduos tratados, devendo o operador conservá-las durante pelo menos um mês após a realização da operação.
 
 5 - Desde que observados os demais requisitos constantes do presente diploma, a autoridade competente pode dispensar, caso a caso, do cumprimento de alguma ou algumas das obrigações previstas nos n.os 2 e 3 do presente artigo as instalações e unidades industriais que apenas procedam à incineração ou à co-incineração dos seus próprios resíduos e no local de produção dos mesmos.
+
+> Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31

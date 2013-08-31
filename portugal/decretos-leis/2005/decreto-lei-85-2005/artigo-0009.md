@@ -20,6 +20,8 @@
 
 10 - São nulos os actos praticados com desrespeito pelo disposto nos n.os 3 e 4 do presente artigo.
 
+> Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31
+
 > Alterado pelo/a Artigo 40.º do/a [Decreto-Lei n.º 92/2010 - Diário da República n.º 143/2010, Série I de 2010-07-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2010-334094), em vigor a partir de 2010-10-01
 
 > Alterado pelo/a Artigo 79.º do/a [Decreto-Lei n.º 178/2006 - Diário da República n.º 171/2006, Série I de 2006-09-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-2006-540016), em vigor a partir de 2006-09-10

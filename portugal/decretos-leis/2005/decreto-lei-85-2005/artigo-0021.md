@@ -19,3 +19,5 @@ c) Sempre que as medições contínuas previstas no presente diploma indiquem qu
 6 - Sem prejuízo do disposto no número anterior, deve igualmente ser prevista para aqueles locais uma capacidade de armazenamento para as águas da chuva contaminadas que ali escorram ou para as águas contaminadas provenientes de derrames ou de operações de combate a incêndios.
 
 7 - A capacidade de armazenamento referida no número anterior deve ser suficiente para garantir que essas águas possam ser, sempre que necessário, analisadas e tratadas antes da sua descarga ou envio para destino final.
+
+> Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31

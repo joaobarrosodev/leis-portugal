@@ -11,3 +11,5 @@
 5 - Nos casos de co-incineração dos próprios resíduos no local em que são produzidos, em caldeiras de casca já existentes no sector da indústria da pasta de papel e do papel, a autorização a que se refere o n.º 3 é sempre condicionada na licença da instalação ao cumprimento das disposições relativas aos valores limites de emissão de COT estipuladas no anexo V.
 
 6 - Todas as condições excepcionais de funcionamento permitidas pela autoridade competente nas licenças de instalação das instalações, ao abrigo do disposto no presente artigo, bem como os resultados das verificações efectuadas neste âmbito pela autoridade competente são comunicados à Comissão Europeia, através do Instituto dos Resíduos.
+
+> Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31

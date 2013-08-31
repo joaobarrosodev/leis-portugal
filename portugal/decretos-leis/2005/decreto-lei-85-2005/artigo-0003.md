@@ -61,3 +61,5 @@ m) «Resíduos urbanos mistos» os resíduos domésticos, do comércio, da indú
 n) «Valores limites de emissão» a massa, expressa em termos de determinados parâmetros específicos, concentração, percentagem e ou nível de uma emissão, que não pode ser excedida durante um ou mais períodos de tempo.
 
 2 - Sempre que a co-incineração se der de forma que o objectivo principal da instalação deixe de ser a produção de energia ou de materiais e passe a ser o tratamento térmico dos resíduos, a instalação é considerada instalação de incineração, nos termos estabelecidos na alínea e) do n.º 1.
+
+> Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31

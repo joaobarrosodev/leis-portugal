@@ -11,3 +11,5 @@
 5 - Os resultados da monitorização realizada para verificação da conformidade com os valores limites de emissão devem ser aferidos em harmonia com o disposto nos artigos 30.º e 31.º
 
 6 - A autoridade competente pode, ainda, nas condições a definir expressamente na licença, estabelecer valores limites de emissão para outros poluentes, nomeadamente para os hidrocarbonetos aromáticos policíclicos.
+
+> Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31

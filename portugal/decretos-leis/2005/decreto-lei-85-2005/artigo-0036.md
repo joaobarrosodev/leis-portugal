@@ -7,3 +7,5 @@
 3 - Tratando-se de instalações de incineração ou de co-incineração com uma capacidade nominal igual ou superior a 2 t/h, o Instituto dos Resíduos assegura, ainda, a divulgação do relatório anual sobre o funcionamento e o controlo da instalação, a que se refere a alínea d) do artigo 18.º
 
 4 - Compete, também, ao Instituto dos Resíduos a elaboração e a colocação à disposição do público de uma lista das instalações de incineração e de co-incineração com uma capacidade nominal inferior a 2 t/h.
+
+> Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31

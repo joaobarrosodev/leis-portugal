@@ -23,3 +23,5 @@ d) Seja cumprido o disposto na alínea e) do segundo travessão do anexo V ou no
 5 - Não podem ser excluídos mais de 10 valores médios diários por ano devido ao mau funcionamento ou à manutenção do sistema de monitorização em contínuo.
 
 6 - Os valores médios obtidos durante o período de amostragem e no caso das medições periódicas de HF, HCl e SO(índice 2) são determinados em harmonia com o estabelecido na alínea c) do n.º 1 do artigo 6.º, no n.º 4 do artigo 21.º e no anexo III.
+
+> Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31

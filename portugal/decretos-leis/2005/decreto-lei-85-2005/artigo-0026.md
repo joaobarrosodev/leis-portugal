@@ -31,3 +31,5 @@ c) No ponto da descarga final das águas residuais provenientes da instalação 
 9 - Se, nos casos a que se refere o número anterior, a unidade não se destinar exclusivamente ao tratamento de águas residuais provenientes da incineração ou de co-incineração, o operador deve efectuar o cálculo dos balanços ponderais de acordo com o previsto nas alíneas a) e c) do n.º 5, tendo em vista a determinação dos níveis de emissão, na descarga final de águas residuais, susceptíveis de serem atribuídos às águas residuais resultantes do tratamento dos efluentes gasosos, com o propósito da verificação do cumprimento dos valores limite de emissão constantes do anexo IV relativamente ao fluxo de águas residuais provenientes do processo de tratamento dos efluentes gasosos.
 
 10 - Nos casos a que se refere o número anterior é correspondentemente aplicável a proibição prevista no n.º 7.
+
+> Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31

@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Âmbito](artigo-0002.md)
@@ -13,6 +15,8 @@
 [Artigo 4.º — Autoridade competente](artigo-0004.md)
 
 ### Capítulo II — Licenciamento das instalações
+
+> Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31
 
 [Artigo 5.º — Licenças](artigo-0005.md)
 
@@ -44,7 +48,11 @@
 
 ### Capítulo III — Das instalações de incineração e de co-incineração
 
+> Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31
+
 #### Secção I — Concepção, equipamento, construção e exploração
+
+> Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31
 
 [Artigo 19.º — Instalações de incineração](artigo-0019.md)
 
@@ -54,21 +62,31 @@
 
 #### Secção II — Recepção dos resíduos
 
+> Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31
+
 [Artigo 22.º — Disposições comuns](artigo-0022.md)
 
 [Artigo 23.º — Recepção de resíduos perigosos](artigo-0023.md)
 
 #### Secção III — Exploração
 
+> Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31
+
 ##### Subsecção I — Disposição genérica
+
+> Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31
 
 [Artigo 24.º — Exploração](artigo-0024.md)
 
 ##### Subsecção II — Emissões para a atmosfera
 
+> Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31
+
 [Artigo 25.º — Valores limites de emissão para a atmosfera](artigo-0025.md)
 
 ##### Subsecção III — Descargas de águas residuais
+
+> Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31
 
 [Artigo 26.º — Descargas de águas residuais provenientes do tratamento dos efluentes gasosos](artigo-0026.md)
 
@@ -76,9 +94,13 @@
 
 ##### Subsecção IV — Resíduos
 
+> Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31
+
 [Artigo 28.º — Redução, transporte, armazenamento e reciclagem dos resíduos](artigo-0028.md)
 
 ##### Subsecção V — Controlo e monitorização
+
+> Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31
 
 [Artigo 29.º — Monitorização das emissões](artigo-0029.md)
 
@@ -94,17 +116,23 @@
 
 ##### Subsecção VI — Condições anormais de exploração das instalações
 
+> Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31
+
 [Artigo 35.º — Condições anormais de exploração](artigo-0035.md)
 
 [Artigo 35.º-A — Balcão único e registos informáticos](artigo-0035-a.md)
 
 ### Capítulo IV — Participação pública e relatórios
 
+> Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31
+
 [Artigo 36.º — Acesso à informação e participação pública](artigo-0036.md)
 
 [Artigo 37.º — Relatório técnico](artigo-0037.md)
 
 ### Capítulo V — Fiscalização e sanções
+
+> Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31
 
 [Artigo 38.º — Taxas](artigo-0038.md)
 
@@ -121,6 +149,8 @@
 [Artigo 44.º — Produto das coimas](artigo-0044.md)
 
 ### Capítulo VI — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31
 
 [Artigo 45.º — Regulamentação](artigo-0045.md)
 

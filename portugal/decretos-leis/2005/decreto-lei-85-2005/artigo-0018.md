@@ -16,4 +16,6 @@ f) Entregar anualmente à APA, até ao dia 31 de Janeiro, um relatório sobre o 
 
 2 - O relatório a que se refere o número anterior deve ser redigido em linguagem acessível ao público, descrevendo o desenrolar das diversas operações na respectiva instalação e as emissões de poluentes para a atmosfera e para o meio aquático, estabelecendo a comparação dessas emissões com as normas de emissão constantes do presente diploma.
 
+> Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31
+
 > Alterado pelo/a Artigo 40.º do/a [Decreto-Lei n.º 92/2010 - Diário da República n.º 143/2010, Série I de 2010-07-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2010-334094), em vigor a partir de 2010-10-01

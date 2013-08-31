@@ -7,3 +7,5 @@ a) Estabelecer valores limites de emissão para substâncias poluentes, constant
 b) Fixar parâmetros de controlo operacional das águas residuais, pelo menos no tocante ao pH, à temperatura e ao caudal.
 
 2 - A comissão de coordenação e desenvolvimento regional territorialmente competente pode, também, nas condições a definir na licença, estabelecer valores limites de emissão para outros poluentes, nomeadamente para os hidrocarbonetos aromáticos policíclicos.
+
+> Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31

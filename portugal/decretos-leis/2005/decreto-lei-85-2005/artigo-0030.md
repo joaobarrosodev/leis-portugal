@@ -39,3 +39,5 @@ d) O operador demonstre à autoridade competente, através de uma avaliação ba
 e) Os critérios de qualidade e o novo período de monitorização pontual constem expressamente da licença da instalação.
 
 10 - Sempre que a monitorização realizada indique que foram excedidos os valores limites de emissão fixados pelo presente diploma, o operador deve dar imediato conhecimento do mesmo à autoridade competente.
+
+> Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31

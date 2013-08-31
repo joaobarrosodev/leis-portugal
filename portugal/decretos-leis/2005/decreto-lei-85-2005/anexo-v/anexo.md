@@ -51,3 +51,5 @@ e) Não podem ser excedidos os seguintes valores limites de emissão de concentr
 150 mg/m3 de gás de combustão em, pelo menos, 95% de todas as medições determinadas como valores médios a intervalos de dez minutos ou 100 mg/m3 de gás de combustão de todas as medições determinadas como valores médios a intervalos de trinta minutos, obtidas durante um período de vinte e quatro horas.
 
 A autoridade competente pode autorizar isenções para instalações de incineração que utilizem tecnologia de leito fluidizado desde que a licença preveja um valor limite de emissão para o monóxido de carbono (CO) não superior a 100 mg/m3, como valor médio por hora.
+
+> Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31

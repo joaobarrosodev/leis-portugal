@@ -11,3 +11,5 @@
 5 - A monitorização pontual das emissões para a atmosfera e para a água deve ser efectuada de acordo com o estabelecido nos n.os 1 e 2 do anexo III, sendo que a periodicidade dessa monitorização deve constar das condições da licença da instalação.
 
 6 - Os operadores devem comunicar à autoridade competente os resultados obtidos no autocontrolo das emissões para a atmosfera e para a água e os resultados da verificação dos aparelhos de medida, bem como os resultados de todas as outras operações de medições efectuadas para controlar o cumprimento do presente diploma, nos termos fixados nas normas regulamentares e legislação aplicável.
+
+> Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31

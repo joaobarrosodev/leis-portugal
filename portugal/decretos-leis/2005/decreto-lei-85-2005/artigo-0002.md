@@ -36,4 +36,6 @@ iii) O seu poder calorífico líquido seja de, pelo menos, 30 MJ/kg;
 
 b) Quaisquer resíduos líquidos combustíveis que, nos gases directamente resultantes da sua combustão, não dêem origem a outras emissões que não as resultantes da combustão de gasóleo, tal como definido na Portaria n.º 949/94, de 25 de Outubro, ou emissões com concentrações mais elevadas do que as resultantes da combustão do gasóleo assim definido.
 
+> Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31
+
 > Retificado pelo/a [Declaração de Rectificação n.º 44/2005 - Diário da República n.º 111/2005, Série I-A de 2005-06-09](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/44-2005-227413), em vigor a partir de 2005-04-29

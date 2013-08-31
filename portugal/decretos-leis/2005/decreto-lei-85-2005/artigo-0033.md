@@ -13,3 +13,5 @@ d) Pelo menos, medições semestrais das dioxinas e furanos, devendo, contudo, s
 2 - A monitorização da concentração dos poluentes presentes nas águas residuais tratadas é efectuada de acordo com a legislação aplicável e prevista na licença a que se refere o artigo 26.º, da qual deve constar, igualmente, a frequência das medições.
 
 3 - É correspondentemente aplicável o disposto no n.º 10 do artigo 30.º
+
+> Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31
