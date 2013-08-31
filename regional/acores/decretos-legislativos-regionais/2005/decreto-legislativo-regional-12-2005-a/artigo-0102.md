@@ -6,4 +6,6 @@
 
 3 - Os processos eleitorais realizam-se por sufrágio directo, secreto e presencial.
 
-4 - Os resultados dos processos eleitorais para a assembleia, para o conselho executivo e para o coordenador de estabelecimento produzem efeitos cinco dias após comunicação ao director regional competente em matéria de administração escolar.
+4 - Os resultados dos processos eleitorais para a assembleia, para o conselho executivo e para o coordenador de estabelecimento produzem efeitos no dia seguinte ao da tomada de posse dos mesmos.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 13/2013/A - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2013-499551)

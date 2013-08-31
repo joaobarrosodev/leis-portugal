@@ -16,11 +16,15 @@ b) Coordenador de departamento curricular, a que se refere o artigo 88.º;
 
 c) Coordenador de conselho de directores de turma, a que se refere o artigo 93.º
 
-6 - As gratificações previstas no n.º 4 e na alínea b) do n.º 5 são cumulativas.
+6 - As gratificações previstas no artigo 84.º e no n.º 4 do presente artigo são acumuláveis com a gratificação a que se refere a alínea b) do n.º 5.
 
 7 - O abono das gratificações previstas pelo exercício de cargos nos órgãos de gestão e administração e nas estruturas de gestão intermédias depende do exercício efectivo de funções.
 
-8 - O disposto no número anterior aplica-se ainda à gratificação prevista para o cargo de director do centro de formação das associações de escolas.
+8 - Nas situações em que se verifique o impedimento do titular para o exercício de cargos a que se refere o número anterior por períodos que se prevejam superiores a trinta dias, pode o presidente do conselho executivo designar um substituto que reúna os requisitos para o exercício do cargo.
+
+9 - A substituição cessará na data em que o titular retorne funções, tendo o substituto direito à gratificação atribuída ao cargo que desempenha.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 13/2013/A - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2013-499551)
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 17/2010/A - Diário da República n.º 71/2010, Série I de 2010-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/17-2010-613402), em vigor a partir de 2010-04-14
 

@@ -1,4 +1,4 @@
-###### Artigo 72.º — Gratificações
+###### Artigo 77.º — Gratificações
 
 1 - O presidente do conselho executivo beneficia de uma gratificação mensal, calculada do seguinte modo:
 
@@ -15,3 +15,5 @@ a) Nas escolas de pequena dimensão, uma gratificação de valor equivalente a 2
 b) Nas escolas de média dimensão, uma gratificação de valor equivalente a 30% do índice 218 da escala indiciária da carreira dos educadores de infância e dos professores dos ensinos básico e secundário;
 
 c) Nas escolas de grande dimensão, uma gratificação de valor equivalente a 40% do índice 218 da escala indiciária da carreira dos educadores de infância e dos professores dos ensinos básico e secundário.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 13/2013/A - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2013-499551), em vigor a partir de 2013-08-31

@@ -10,6 +10,8 @@ c) Desenvolver métodos específicos de avaliação dos alunos, sem prejuízo da
 
 d) Apreciar e decidir sobre reclamações de encarregados de educação relativas ao processo de avaliação dos seus educandos;
 
-e) Organizar e coordenar as provas de avaliação final e exames a seu cargo;
+e) Organizar, coordenar e proceder à aplicação das provas de avaliação final e exames a seu cargo;
 
-f) Organizar, coordenar e proceder à aplicação das provas aferidas e de outras que lhe sejam solicitadas pela administração educativa.
+f) Organizar, coordenar e proceder à aplicação das provas que lhe sejam solicitadas pela administração educativa.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 13/2013/A - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2013-499551), em vigor a partir de 2013-08-31

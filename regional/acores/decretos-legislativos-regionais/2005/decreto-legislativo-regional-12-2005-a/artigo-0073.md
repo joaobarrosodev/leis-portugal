@@ -1,15 +1,19 @@
-###### Artigo 68.º — Mandato
+###### Artigo 73.º — Mandato
 
 1 - O mandato dos membros do conselho executivo tem a duração de três anos.
 
-2 - O mandato dos membros do conselho executivo pode cessar:
+2 - Não é permitida a eleição para um quarto mandato consecutivo durante o triénio imediatamente subsequente ao termo do terceiro mandato.
 
-a) No final do ano escolar, quando assim for deliberado por mais de dois terços dos membros da assembleia em efectividade de funções, em caso de manifesta desadequação da respectiva gestão, fundada em factos provados e informações fundamentadas apresentados por qualquer membro da assembleia;
+3 - O mandato dos membros do conselho executivo pode cessar:
 
-b) A todo o momento, por despacho fundamentado do director regional competente em matéria de administração escolar, na sequência de processo disciplinar que tenha concluído pela aplicação de sanção disciplinar;
+a) No final do ano escolar, quando assim for deliberado por mais de dois terços dos membros da assembleia em efetividade de funções, em caso de comprovada desadequação da respetiva gestão, fundada em factos provados e informações fundamentadas apresentados por qualquer membro da assembleia;
 
-c) A requerimento do interessado dirigido ao presidente da assembleia, com a antecedência mínima de 45 dias, fundamentado em motivos devidamente justificados.
+b) A todo o momento, por despacho fundamentado do diretor regional competente em matéria de educação, na sequência de processo disciplinar que tenha concluído pela aplicação de sanção disciplinar;
 
-3 - A cessação do mandato de um dos vice-presidentes do conselho executivo determina a sua substituição por um docente que reúna as condições dos n.os 5 e 6 do artigo 65.º do presente regime jurídico, o qual será cooptado pelos restantes membros.
+c) A requerimento do interessado dirigido ao presidente da assembleia, com a antecedência mínima de quarenta e cinco dias, fundamentado em motivos devidamente justificados.
 
-4 - A cessação do mandato do presidente ou dos dois vice-presidentes eleitos do conselho executivo determina a abertura de um novo processo eleitoral para este órgão.
+4 - A cessação do mandato de um dos vice-presidentes do conselho executivo determina a sua substituição por um docente que reúna as condições dos n.os 5 e 6 do artigo 70.º do presente regime jurídico, o qual será cooptado pelos restantes membros.
+
+5 - A cessação do mandato do presidente ou dos dois vice-presidentes eleitos do conselho executivo determina a abertura de um novo processo eleitoral para este órgão, no prazo máximo de trinta dias.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 13/2013/A - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2013-499551), em vigor a partir de 2013-08-31

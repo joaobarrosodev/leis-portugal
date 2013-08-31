@@ -7,3 +7,5 @@ a) Um docente quando o número de unidades orgânicas associadas seja igual ou i
 b) Dois docentes quando o número de unidades orgânicas seja superior àquele número.
 
 2 - Os destacamentos são por um ano escolar, sendo-lhes aplicáveis as normas legais e regulamentares respectivas.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 13/2013/A - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2013-499551), em vigor a partir de 2013-08-31

@@ -62,7 +62,7 @@
 
 [Artigo 22.º — Difusão cultural](artigo-0022.md)
 
-[Artigo 23.º — Animação sócio-cultural](artigo-0023.md)
+[Artigo 23.º — Animação sociocultural](artigo-0023.md)
 
 [Artigo 24.º — Promoção desportiva](artigo-0024.md)
 
@@ -154,41 +154,41 @@
 
 #### Secção III — Conselho executivo
 
-[Artigo 61.º — Definição](artigo-0066.md)
+[Artigo 61.º — Definição](artigo-0061.md)
 
-[Artigo 62.º — Composição](artigo-0067.md)
+[Artigo 62.º — Composição](artigo-0062.md)
 
-[Artigo 63.º — Competências](artigo-0068.md)
+[Artigo 63.º — Competências](artigo-0063.md)
 
-[Artigo 64.º — Presidente do conselho executivo](artigo-0069.md)
+[Artigo 64.º — Funcionamento](artigo-0074.md)
 
-[Artigo 65.º — Assembleia eleitoral e recrutamento](artigo-0070.md)
-
-[Artigo 66.º — Eleição](artigo-0071.md)
-
-[Artigo 67.º — Provimento](artigo-0072.md)
-
-[Artigo 68.º — Mandato](artigo-0073.md)
-
-[Artigo 69.º — Comissão executiva provisória](artigo-0074-2.md)
-
-[Artigo 70.º — Assessoria do conselho executivo](artigo-0075.md)
-
-[Artigo 71.º — Regime de exercício de funções](artigo-0076.md)
-
-[Artigo 72.º — Gratificações](artigo-0077.md)
+[Artigo 65.º — Gratificação do presidente](artigo-0065.md)
 
 #### Secção IV — Conselho pedagógico
 
-[Artigo 73.º — Definição](artigo-0061.md)
+[Artigo 66.º — Definição](artigo-0066.md)
 
-[Artigo 74.º — Composição](artigo-0062.md)
+[Artigo 67.º — Composição](artigo-0067.md)
 
-[Artigo 75.º — Competências](artigo-0063.md)
+[Artigo 68.º — Competências](artigo-0068.md)
 
-[Artigo 76.º — Funcionamento](artigo-0074.md)
+[Artigo 69.º — Presidente do conselho executivo](artigo-0069.md)
 
-[Artigo 77.º — Gratificação do presidente](artigo-0065.md)
+[Artigo 70.º — Assembleia eleitoral e recrutamento](artigo-0070.md)
+
+[Artigo 71.º — Eleição](artigo-0071.md)
+
+[Artigo 72.º — Provimento](artigo-0072.md)
+
+[Artigo 73.º — Mandato](artigo-0073.md)
+
+[Artigo 74.º — Comissão executiva provisória](artigo-0074-2.md)
+
+[Artigo 75.º — Assessoria do conselho executivo](artigo-0075.md)
+
+[Artigo 76.º — Regime de exercício de funções](artigo-0076.md)
+
+[Artigo 77.º — Gratificações](artigo-0077.md)
 
 #### Secção V — Conselho administrativo
 
@@ -214,9 +214,9 @@
 
 [Artigo 87.º — Estruturas de orientação educativa](artigo-0087.md)
 
-[Artigo 88.º — Articulação curricular](artigo-0088.md)
+[Artigo 88.º — Departamentos curriculares](artigo-0088.md)
 
-[Artigo 89.º — Organização das actividades de turma](artigo-0089.md)
+[Artigo 89.º — Projeto curricular de turma](artigo-0089.md)
 
 [Artigo 90.º — Conselho de turma](artigo-0090.md)
 
@@ -248,7 +248,7 @@
 
 [Artigo 103.º — Mandatos de substituição](artigo-0103.md)
 
-[Artigo 104.º — Inelegibilidade](artigo-0104.md)
+[Artigo 104.º — Impedimentos](artigo-0104.md)
 
 [Artigo 105.º — Regimento](artigo-0105.md)
 

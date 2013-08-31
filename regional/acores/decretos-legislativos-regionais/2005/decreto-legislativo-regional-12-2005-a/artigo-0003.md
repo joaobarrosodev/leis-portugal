@@ -16,24 +16,32 @@ f) «Estruturas pedagógicas» as estruturas de coordenação e apoio de cada un
 
 g) «Ano escolar» o período compreendido entre 1 de Setembro de cada ano e 31 de Agosto do ano seguinte;
 
-h) «Docente» o educador de infância ou professor de qualquer nível ou grau de ensino;
+h) «Ano letivo» o período compreendido entre o início e o termo das atividades letivas;
 
-i) «Projecto educativo» o documento que consagra a orientação educativa da unidade orgânica, elaborado e aprovado pelos seus órgãos de administração e gestão para um horizonte de três anos, no qual se explicitam os princípios, os valores, as metas e as estratégias segundo os quais a unidade orgânica se propõe cumprir a sua função educativa;
+i) «Docente» o educador de infância ou professor de qualquer nível ou grau de ensino;
 
-j) «Regulamento interno» o documento que define o regime de funcionamento da unidade orgânica, de cada um dos seus órgãos de administração e gestão, das estruturas de orientação e dos serviços de apoio educativo, bem como os direitos e os deveres dos membros da comunidade escolar;
+j) «Projecto educativo» o documento que consagra a orientação educativa da unidade orgânica, elaborado e aprovado pelos seus órgãos de administração e gestão para um horizonte de três anos, no qual se explicitam os princípios, os valores, as metas e as estratégias segundo os quais a unidade orgânica se propõe cumprir a sua função educativa;
 
-l) «Plano anual de actividades» o documento de planeamento, elaborado e aprovado pelos órgãos de administração e gestão da unidade orgânica, que define, em função do projecto educativo, os objectivos, as formas de organização e de programação das actividades e que procede à identificação dos recursos envolvidos;
+l) «Regulamento interno» o documento que define o regime de funcionamento da unidade orgânica, de cada um dos seus órgãos de administração e gestão, das estruturas de orientação e dos serviços de apoio educativo, bem como os direitos e os deveres dos membros da comunidade escolar;
 
-m) «Orçamento» o documento em que se prevêem, de forma discriminada, as receitas a obter e as despesas a realizar pela unidade orgânica;
+m) «Plano anual de actividades» o documento de planeamento, elaborado e aprovado pelos órgãos de administração e gestão da unidade orgânica, que define, em função do projecto educativo, os objectivos, as formas de organização e de programação das actividades e que procede à identificação dos recursos envolvidos;
 
-n) «Relatório anual de actividades» o documento que relaciona as actividades efectivamente realizadas na unidade orgânica e identifica os recursos utilizados nessa realização;
+n) «Orçamento» o documento em que se prevêem, de forma discriminada, as receitas a obter e as despesas a realizar pela unidade orgânica;
 
-o) «Conta de gerência» o documento que relaciona as receitas obtidas e despesas realizadas pela unidade orgânica;
+o) «Relatório anual de actividades» o documento que relaciona as actividades efectivamente realizadas na unidade orgânica e identifica os recursos utilizados nessa realização;
 
-p) «Relatório de auto-avaliação» o documento que procede à identificação do grau de concretização dos objectivos fixados no projecto educativo, à avaliação das actividades realizadas pela unidade orgânica e à avaliação da sua organização e gestão, designadamente no que diz respeito aos resultados escolares e à prestação do serviço educativo;
+p) «Conta de gerência» o documento que relaciona as receitas obtidas e despesas realizadas pela unidade orgânica;
 
-q) «Projecto curricular» o documento que estabelece as orientações a seguir pela unidade orgânica em matéria de desenvolvimento curricular, avaliação e gestão pedagógica dos alunos;
+q) «Relatório de auto-avaliação» o documento que procede à identificação do grau de concretização dos objectivos fixados no projecto educativo, à avaliação das actividades realizadas pela unidade orgânica e à avaliação da sua organização e gestão, designadamente no que diz respeito aos resultados escolares e à prestação do serviço educativo;
 
-r) «Desporto escolar» o conjunto de práticas lúdico-desportivas e de formação desenvolvidas como complemento curricular e ocupação de tempos livres dos alunos, devendo este assentar num regime de participação voluntário, integrado no plano de actividades da unidade orgânica e coordenado no âmbito do sistema educativo em articulação com o sistema desportivo.
+r) «Projecto curricular» o documento que estabelece as orientações a seguir pela unidade orgânica em matéria de desenvolvimento curricular, avaliação e gestão pedagógica dos alunos;
+
+s) «Desporto escolar» o conjunto de práticas lúdico-desportivas e de formação desenvolvidas como complemento curricular e ocupação de tempos livres dos alunos, devendo este assentar num regime de participação voluntário, integrado no plano de actividades da unidade orgânica e coordenado no âmbito do sistema educativo em articulação com o sistema desportivo.
+
+t) «Atividades culturais escolares» o conjunto de atividades culturais e de formação desenvolvidas como complemento curricular e ocupação de tempos livres dos alunos, devendo este assentar num regime de participação voluntário, integrado no plano de atividades da unidade orgânica e coordenado no âmbito do sistema educativo;
+
+u) «Projeto curricular de turma» o documento que estabelece a estratégia de concretização e desenvolvimento do currículo e do projeto curricular de escola, adaptados às características de cada sala de atividades ou turma, através de programas próprios, a desenvolver pelos educadores de infância, professores titulares de turma ou pelos conselhos de turma, consoante os ciclos, os níveis ou as modalidades de ensino.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 13/2013/A - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2013-499551), em vigor a partir de 2013-08-31
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 17/2010/A - Diário da República n.º 71/2010, Série I de 2010-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/17-2010-613402), em vigor a partir de 2010-04-14

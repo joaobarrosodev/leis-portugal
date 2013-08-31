@@ -2,7 +2,7 @@
 
 1 - À assembleia compete:
 
-a) Eleger o respectivo presidente, de entre os seus membros docentes;
+a) Eleger o respetivo presidente, de entre os seus membros, à exceção dos representantes dos alunos e das câmaras municipais;
 
 b) Aprovar o projecto educativo, acompanhar e avaliar a sua execução;
 
@@ -43,5 +43,7 @@ q) Exercer as demais competências que lhe forem atribuídas por lei ou regulame
 5 - As competências previstas nas alíneas b), c), d) e f) do n.º 1 exercem-se sem prejuízo do disposto no n.º 2 do artigo 75.º do presente diploma.
 
 6 - Quando a assembleia delibere rejeitar a proposta de qualquer dos documentos previstos nas alíneas b), c), d) e f) do n.º 1, são aqueles devolvidos ao conselho executivo com a devida fundamentação, que reiniciará o processo de aprovação.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 13/2013/A - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2013-499551), em vigor a partir de 2013-08-31
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 35/2006/A - Diário da República n.º 172/2006, Série I de 2006-09-06](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/35-2006-539978), em vigor a partir de 2006-09-07

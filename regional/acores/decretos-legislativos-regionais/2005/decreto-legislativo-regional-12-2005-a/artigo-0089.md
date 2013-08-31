@@ -1,9 +1,11 @@
-###### Artigo 89.º — Organização das actividades de turma
+###### Artigo 89.º — Projeto curricular de turma
 
-Em cada unidade orgânica, a organização, o acompanhamento e a avaliação das actividades a desenvolver com os alunos pressupõem a elaboração de um projecto curricular de turma, o qual deve integrar estratégias de diferenciação pedagógica e de adequação curricular para o contexto da sala de actividades ou da turma, destinadas a promover a melhoria das condições de aprendizagem e a articulação entre a escola e a família, sendo da responsabilidade:
+Em cada unidade orgânica, a organização, o acompanhamento e a avaliação das atividades a desenvolver com os alunos pressupõem a elaboração de um projeto curricular de turma, o qual deve integrar estratégias de diferenciação pedagógica e de adequação curricular para o contexto da sala de atividades ou da turma, destinadas a promover a melhoria das condições de aprendizagem e a articulação entre a escola e a família, sendo da responsabilidade:
 
 a) Dos educadores de infância, na educação pré-escolar;
 
 b) Dos professores titulares das turmas, no 1.º ciclo do ensino básico;
 
 c) Do conselho de turma, nos restantes ciclos e níveis de ensino.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 13/2013/A - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2013-499551)

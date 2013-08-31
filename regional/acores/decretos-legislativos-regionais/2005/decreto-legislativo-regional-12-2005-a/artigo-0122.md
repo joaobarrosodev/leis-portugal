@@ -15,3 +15,5 @@ d) Outras quantias que por lei ou regulamento sejam atribuídas à associação 
 3 - A autorização de despesas e a movimentação das verbas cabe ao conselho administrativo da unidade orgânica sede, precedendo obrigatoriamente requisição por parte do presidente da assembleia geral ou do director do centro de formação.
 
 4 - A autorização de despesa apenas pode ser negada se não estiverem cumpridos os necessários requisitos legais.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 13/2013/A - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2013-499551), em vigor a partir de 2013-08-31

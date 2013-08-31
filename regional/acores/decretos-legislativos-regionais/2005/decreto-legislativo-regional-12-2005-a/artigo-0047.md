@@ -1,6 +1,6 @@
 ###### Artigo 47.º — Processo de candidatura
 
-1 - As unidades orgânicas que pretendam candidatar-se ao desenvolvimento da sua autonomia, através dos seus conselhos executivos, apresentam à direcção regional competente em matéria de administração escolar uma proposta de contrato, aprovada pela assembleia e acompanhada dos seguintes elementos:
+1 - As unidades orgânicas que se candidatem ao desenvolvimento da sua autonomia, através dos seus conselhos executivos, apresentam à direção regional competente em matéria de educação uma proposta de contrato, aprovada pelo conselho pedagógico e pela assembleia e acompanhada dos seguintes elementos:
 
 a) Projectos e actividades educativas e formativas a realizar;
 
@@ -25,3 +25,5 @@ d) Comprometimento dos órgãos e dos parceiros envolvidos na execução dos pla
 e) Adequação dos recursos a afectar à prossecução dos objectivos da proposta e às suas condições específicas e do meio em que se insere;
 
 f) Mecanismos e instrumentos que possibilitem a sua realização.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 13/2013/A - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2013-499551), em vigor a partir de 2013-08-31

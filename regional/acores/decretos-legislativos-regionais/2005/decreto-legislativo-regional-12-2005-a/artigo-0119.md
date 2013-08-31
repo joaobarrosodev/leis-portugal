@@ -9,3 +9,5 @@
 4 - O disposto nos números anteriores não impede que cada uma das unidades orgânicas elabore o seu plano de formação, nos termos regulamentares aplicáveis, e possa executar independentemente as acções de formação que entenda necessárias.
 
 5 - As normas regulamentadoras da realização dos planos de formação e sua calendarização são fixadas por despacho do membro do Governo Regional competente em matéria de educação, ouvidos os parceiros sociais.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 13/2013/A - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2013-499551), em vigor a partir de 2013-08-31

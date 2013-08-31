@@ -1,4 +1,4 @@
-###### Artigo 23.º — Animação sócio-cultural
+###### Artigo 23.º — Animação sociocultural
 
 São atribuições da unidade orgânica, no âmbito da animação sócio-cultural, designadamente:
 
@@ -22,4 +22,6 @@ i) Colaborar em iniciativas de solidariedade social, particularmente nas que vis
 
 j) Desenvolver e colaborar em iniciativas que visem a promoção da segurança rodoviária, incluindo a aprendizagem das regras de trânsito e da condução;
 
-l) Promover o reconhecimento e a validação de competências, colaborando com os respectivos centros e realizando acções visando o preenchimento dos requisitos de formação que sejam estabelecidos.
+l) Promover o reconhecimento e a validação de competências, realizando ações visando o preenchimento dos requisitos de formação que sejam estabelecidos.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 13/2013/A - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2013-499551), em vigor a partir de 2013-08-31

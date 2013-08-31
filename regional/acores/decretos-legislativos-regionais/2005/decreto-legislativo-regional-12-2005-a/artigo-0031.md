@@ -2,7 +2,7 @@
 
 No âmbito da formação e gestão do pessoal docente e não docente, compete à unidade orgânica:
 
-a) Preparar e administrar a formação e actualização dos seus docentes, em cooperação com os centros de formação e outras entidades formativas;
+a) Preparar e administrar a formação e atualização dos seus docentes, em cooperação com outras entidades formativas, sem prejuízo e no respeito pela liberdade dos docentes estabelecerem o seu próprio percurso de formação individual;
 
 b) Cooperar com as instituições de ensino superior e com as escolas profissionais na realização de estágios e noutras tarefas de formação inicial de pessoal docente e não docente;
 
@@ -24,10 +24,12 @@ j) Atribuir o serviço docente, segundo critérios previamente definidos, respei
 
 l) Atribuir os diferentes cargos pedagógicos, segundo critérios previamente definidos, dando a posse para o seu exercício;
 
-m) Avaliar o desempenho e o serviço docente nos termos da lei;
+m) Avaliar o desempenho do pessoal docente e não docente nos termos da lei;
 
 n) Decidir sobre os pedidos de resignação de cargos;
 
 o) Dar parecer sobre pedidos de colocação de pessoal docente em regime especial;
 
-p) Estabelecer o período de férias do pessoal docente e não docente, sem prejuízo do legalmente fixado.
+p) Estabelecer o período de férias do pessoal docente e não docente e aprovar os respetivos mapas de férias, sem prejuízo do legalmente fixado.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 13/2013/A - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2013-499551), em vigor a partir de 2013-08-31

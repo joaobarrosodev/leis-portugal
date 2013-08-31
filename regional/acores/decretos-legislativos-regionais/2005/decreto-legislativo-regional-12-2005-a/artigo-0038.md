@@ -28,4 +28,6 @@ m) Responsabilizar os utentes, a nível individual e ou colectivo, pela conserva
 
 n) Ceder, em termos a regulamentar por portaria do membro do Governo Regional competente em matéria de educação, a título gratuito ou oneroso, a utilização dos edifícios e equipamentos escolares por entidades terceiras e cobrar as contrapartidas que forem estabelecidas;
 
-o) Contratar serviços de limpeza e de manutenção de instalações e equipamentos, incluindo os de assistência técnica que se mostrem necessários à segurança e operação das instalações eléctricas, de telecomunicações e de informática.
+o) Contratar serviços de limpeza e de manutenção de instalações e equipamentos, incluindo os de assistência técnica que se mostrem necessários à segurança e operação das instalações elétricas, de telecomunicações e de informática, nos termos da legislação aplicável.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 13/2013/A - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2013-499551), em vigor a partir de 2013-08-31

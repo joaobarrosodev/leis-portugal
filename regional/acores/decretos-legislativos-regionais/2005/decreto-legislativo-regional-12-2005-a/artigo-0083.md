@@ -25,3 +25,7 @@ e) Submeter ao órgão executivo os resultados da avaliação das aprendizagens 
 f) Exercer as demais competências que lhe forem atribuídas pelo conselho executivo, bem como as fixadas no regulamento interno ou no regimento do conselho executivo.
 
 3 - Ao encarregado de estabelecimento compete a gestão diária do estabelecimento e as demais competências que lhe forem atribuídas pelo coordenador de núcleo e as fixadas no regulamento interno.
+
+4 - Sem prejuízo do disposto na alínea b) do n.º 1 do presente artigo e de acordo com o estipulado no regulamento interno, cada núcleo escolar poderá reunir separadamente, por ano de escolaridade, quando se trate de reuniões de avaliação de alunos.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 13/2013/A - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2013-499551)

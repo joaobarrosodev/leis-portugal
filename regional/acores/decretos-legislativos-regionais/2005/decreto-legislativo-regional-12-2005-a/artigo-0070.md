@@ -1,4 +1,4 @@
-###### Artigo 65.º — Assembleia eleitoral e recrutamento
+###### Artigo 70.º — Assembleia eleitoral e recrutamento
 
 1 - Os membros do conselho executivo são eleitos em assembleia eleitoral, a constituir para o efeito, integrada pela totalidade do pessoal docente e não docente em exercício efectivo de funções na unidade orgânica, por representantes dos alunos do ensino secundário, bem como por representantes dos pais e encarregados de educação.
 
@@ -21,5 +21,7 @@ b) Possuam experiência correspondente a um mandato completo no exercício de ca
 5 - Os candidatos a vice-presidente são obrigatoriamente docentes do quadro de nomeação definitiva da unidade orgânica a que se candidatam, em exercício de funções na mesma, com pelo menos três anos de serviço.
 
 6 - Quando numa unidade orgânica não existam pelo menos seis docentes que satisfaçam as condições estabelecidas nos n.os 3 e 5 do presente artigo, são elegíveis para os cargos de presidente ou vice-presidente os docentes profissionalizados em exercício de funções na unidade orgânica, qualquer que seja o quadro a que pertençam e tempo de serviço de que sejam detentores.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 13/2013/A - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2013-499551), em vigor a partir de 2013-08-31
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 17/2010/A - Diário da República n.º 71/2010, Série I de 2010-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/17-2010-613402), em vigor a partir de 2010-04-14

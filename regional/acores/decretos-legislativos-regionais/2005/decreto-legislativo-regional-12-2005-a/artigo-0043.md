@@ -8,6 +8,8 @@
 
 4 - Quando a despesa a autorizar exceda a competência legalmente fixada para os responsáveis por fundos autónomos, mediante proposta do conselho administrativo, a despesa será autorizada pela entidade competente em razão do montante.
 
-5 - O conselho administrativo prestará contas da gestão do fundo escolar, integrando-o na conta de gerência da unidade orgânica, nos termos da lei.
+5 - O conselho administrativo prestará contas da gestão do fundo escolar, elaborando a respetiva conta de gerência da unidade orgânica, nos termos da lei.
 
 6 - Os fundos escolares estão isentos do dever de reposição anual das verbas no que respeita aos fundos provenientes de receitas próprias e dos destinados à manutenção de imóveis, à aquisição de materiais e equipamentos e à acção social escolar.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 13/2013/A - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2013-499551), em vigor a partir de 2013-08-31

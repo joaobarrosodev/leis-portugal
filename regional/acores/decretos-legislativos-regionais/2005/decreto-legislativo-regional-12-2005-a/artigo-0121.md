@@ -15,3 +15,5 @@ e) Promover a articulação de projectos a desenvolver pelas unidades orgânicas
 f) Criar e gerir centros de recursos, incluindo os necessários para a formação mediatizada e a utilização das tecnologias da informação e comunicação;
 
 g) Executar outras tarefas de formação que lhe sejam cometidas pelas unidades orgânicas associadas ou pela administração educativa.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 13/2013/A - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2013-499551), em vigor a partir de 2013-08-31

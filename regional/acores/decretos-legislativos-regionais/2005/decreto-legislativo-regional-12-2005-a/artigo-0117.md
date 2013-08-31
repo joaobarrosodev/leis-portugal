@@ -11,3 +11,5 @@
 5 - A associação de escolas extingue-se por deliberação aprovada pela maioria das unidades orgânicas associadas.
 
 6 - Considera-se automaticamente extinta a associação de escolas cujo número de associados decresça para menos de cinco unidades orgânicas.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 13/2013/A - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2013-499551), em vigor a partir de 2013-08-31
