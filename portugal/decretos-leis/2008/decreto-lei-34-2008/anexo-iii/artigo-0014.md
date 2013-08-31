@@ -2,7 +2,7 @@
 
 1 - O pagamento da primeira ou única prestação da taxa de justiça faz-se até ao momento da prática do acto processual a ela sujeito, devendo:
 
-a) Nas entregas electrónicas, ser comprovado por verificação electrónica, nos termos da portaria prevista no n.º 1 do artigo 138.º-A do Código do Processo Civil;
+a) Nas entregas eletrónicas, ser comprovado por verificação eletrónica, nos termos da portaria prevista no n.º 1 do artigo 132.º do Código de Processo Civil;
 
 b) Nas entregas em suporte de papel, o interessado proceder à entrega do documento comprovativo do pagamento.
 
@@ -21,5 +21,9 @@ b) Nas entregas em suporte de papel, o interessado proceder à entrega do docume
 8 - Se o interessado não pretender apresentar o documento comprovativo em juízo, requer ao Instituto de Gestão Financeira e das Infra-Estruturas da Justiça, I. P., no prazo de seis meses após a emissão, a sua devolução, mediante entrega do original ou documento de igual valor, sob pena de reversão para o referido Instituto.
 
 9 - Nas situações em que deva ser pago o remanescente nos termos do n.º 7 do artigo 6.º e o responsável pelo impulso processual não seja condenado a final, o mesmo deve ser notificado para efectuar o referido pagamento, no prazo de 10 dias a contar da notificação da decisão que ponha termo ao processo.
+
+> Nota: [Artigo 5.º, Decreto-Lei n.º 126/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2013-499545) A alteração ao presente artigo é aplicável a todos os processos iniciados após 1 de setembro de 2013 e aos processos pendentes nessa data.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 126/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2013-499545), em vigor a partir de 2013-09-01.
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 7/2012 - Diário da República n.º 31/2012, Série I de 2012-02-13](https://diariodarepublica.pt/dr/detalhe/lei/7-2012-543045), em vigor a partir de 2012-03-29.

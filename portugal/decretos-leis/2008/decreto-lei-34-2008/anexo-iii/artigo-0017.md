@@ -20,29 +20,23 @@ b) Remuneração em função do número de páginas ou fracção de um parecer o
 
 8 - Nas acções emergentes de acidente de trabalho ou de doença profissional incumbe à pessoa legalmente responsável pelo acidente ou pela doença, ainda que isenta de custas, o pagamento da remuneração aos peritos e da despesa realizada com autópsias ou outras diligências necessárias ao diagnóstico clínico do efeito do sinistro ou da doença.
 
-9 - As remunerações dos serviços prestados por instituições de acordo com o disposto nos artigos 833.º-A e 861.º-A do Código de Processo Civil obedecem ao seguinte:
+9 - (Revogado;)
 
-a) Metade de uma UC pelo conjunto de pesquisas efectuadas no âmbito do artigo 833.º-A do Código do Processo Civil;
+10 - (Revogado;)
 
-b) Um quinto de UC quando sejam apreendidos saldos de conta bancária ou valores mobiliários existentes em nome do executado;
+11 - (Revogado;)
 
-c) Um décimo de UC quando não haja saldos ou valores em nome do executado.
+12 - (Revogado;)
 
-10 - As remunerações previstas nas alíneas b) e c) do número anterior são reduzidas a um décimo quando, por facto imputável à instituição bancária, não sejam utilizados meios electrónicos.
+13 - (Revogado;)
 
-11 - As remunerações previstas nos n.os 9 e 10 são devidas apenas nos casos em que o exequente seja uma sociedade comercial que tenha dado entrada num tribunal, secretaria judicial ou balcão, no ano anterior, a 200 ou mais providências cautelares, acções, procedimentos ou execuções.
+14 - (Revogado;)
 
-12 - As remunerações previstas nos n.os 9 e 10 constituem receita:
+15 - (Revogado;)
 
-a) Nas acções em que a consulta ou apreensão é realizada por agente de execução, da instituição gestora da base de dados consultada, do IGFIJ, I. P., do ITIJ, I. P., e da Câmara dos Solicitadores, na proporção de 25 %, 35 %, 15 % e 25 % respectivamente;
+> Nota: [Artigo 5.º, Decreto-Lei n.º 126/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2013-499545) A alteração ao presente artigo é aplicável a todos os processos iniciados após 1 de setembro de 2013 e aos processos pendentes nessa data.
 
-b) Nas acções em que a consulta ou apreensão é efectuada pelo tribunal ou por outra entidade, da instituição gestora da base de dados consultada, do IGFIJ, I. P., e do ITIJ, I. P., na proporção de 50 %, 25 % e 25 % respectivamente.
-
-13 - As remunerações previstas nos n.os 9 e 10 são consideradas despesas do processo e devem ser previamente pagas pelo exequente, em qualquer fase do processo, nos termos a regulamentar por portaria do membro do Governo responsável pela área da justiça.
-
-14 - As remunerações previstas nos n.os 9 e 10 são da responsabilidade exclusiva do exequente e não integram nem os honorários do agente de execução, nem as custas da execução, nem podem ser reclamadas a título de custas de parte.
-
-15 - A forma de cobrança, de distribuição da receita de forma proporcional ao volume total de consultas e o modo e forma de pagamento anual da receita devida às instituições gestoras de bases de dados referidas no n.º 12, bem como os demais aspectos de gestão do sistema, são regulamentadas por portaria do membro do Governo responsável pela área da justiça.
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 126/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2013-499545), em vigor a partir de 2013-09-01.
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 7/2012 - Diário da República n.º 31/2012, Série I de 2012-02-13](https://diariodarepublica.pt/dr/detalhe/lei/7-2012-543045), em vigor a partir de 2012-03-29.
 

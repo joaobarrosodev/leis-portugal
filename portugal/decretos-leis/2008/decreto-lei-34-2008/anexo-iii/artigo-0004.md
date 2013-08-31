@@ -22,7 +22,7 @@ i) Os menores ou respectivos representantes legais, nos recursos de decisões re
 
 j) Os arguidos detidos, sujeitos a prisão preventiva ou a cumprimento de pena de prisão efectiva, em estabelecimento prisional, quando a secretaria do Tribunal tenha concluído pela sua insuficiência económica nos termos da lei de acesso ao direito e aos tribunais, em quaisquer requerimentos ou oposições, nos habeas corpus e nos recursos interpostos em qualquer instância, desde que a situação de prisão ou detenção se mantenha no momento do devido pagamento;
 
-l) Os incapazes, ausentes e incertos quando representados pelo Ministério Público ou por defensor oficioso, mesmo que os processos decorram nas Conservatórias de Registo Civil;
+l) Os incapazes, ausentes e incertos quando representados pelo Ministério Público ou por defensor oficioso, mesmo que os processos decorram nas conservatórias de registo civil;
 
 m) Os agentes das forças e serviços de segurança, em processo penal por ofensa sofrida no exercício das suas funções, ou por causa delas;
 
@@ -30,7 +30,7 @@ n) O demandante e o arguido demandado, no pedido de indemnização civil apresen
 
 o) O Fundo de Garantia Automóvel, no exercício do direito de sub-rogação previsto no regime jurídico do seguro obrigatório de responsabilidade civil automóvel;
 
-p) O Fundo de Garantia Salarial, no requerimento judicial de falência ou recuperação de empresa apresentado nos termos do Decreto-Lei n.º 219/99, de 15 de Junho;
+p) Os incapazes, ausentes e incertos quando representados pelo Ministério Público ou por defensor oficioso, mesmo que os processos decorram nas Conservatórias de Registo Civil;
 
 q) O Fundo de Estabilização Financeira da Segurança Social, nos processos em que intervenha na defesa dos direitos dos trabalhadores, dos contribuintes e do património do Fundo;
 
@@ -69,6 +69,10 @@ g) (Revogada.)
 6 - Sem prejuízo do disposto no número anterior, nos casos previstos nas alíneas b), f), g), h), s) e t) do n.º 1 e na alínea b) do n.º 2, a parte isenta é responsável, a final, pelos encargos a que deu origem no processo, quando a respectiva pretensão for totalmente vencida.
 
 7 - Com excepção dos casos de insuficiência económica, nos termos da lei de acesso ao direito e aos tribunais, a isenção de custas não abrange os reembolsos à parte vencedora a título de custas de parte, que, naqueles casos, as suportará.
+
+> Nota: [Artigo 5.º, Decreto-Lei n.º 126/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2013-499545) A alteração ao presente artigo é aplicável a todos os processos iniciados após 31 de agosto de 2013 e aos processos pendentes nessa data.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 126/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2013-499545), em vigor a partir de 2013-08-31, com efeitos a partir de 2013-01-01.
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 7/2012 - Diário da República n.º 31/2012, Série I de 2012-02-13](https://diariodarepublica.pt/dr/detalhe/lei/7-2012-543045), em vigor a partir de 2012-03-29.
 

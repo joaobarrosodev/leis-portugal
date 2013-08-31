@@ -4,7 +4,7 @@
 
 2 - Nos recursos, a taxa de justiça é fixada nos termos da tabela i-B e é paga pelo recorrente com as alegações e pelo recorrido que contra-alegue, com a apresentação das contra-alegações.
 
-3 - Nos processos de expropriação só é devida taxa de justiça com a interposição do recurso da decisão arbitral ou do recurso subordinado, no termos da tabela i-A, que é paga pelo recorrente e recorrido.
+3 - Nos processos de expropriação é devida taxa de justiça com a interposição do recurso da decisão arbitral ou do recurso subordinado, nos termos da tabela i-A, que é paga pelo recorrente e recorrido.
 
 4 - A taxa de justiça devida pelos incidentes e procedimentos cautelares, pelos procedimentos de injunção, incluindo os procedimentos europeus de injunção de pagamento, pelos procedimentos anómalos e pelas execuções é determinada de acordo com a tabela ii, que faz parte integrante do presente Regulamento.
 
@@ -15,6 +15,10 @@
 7 - Quando o incidente ou procedimento revistam especial complexidade, o juiz pode determinar, a final, o pagamento de um valor superior, dentro dos limites estabelecidos na tabela ii.
 
 8 - Consideram-se procedimentos ou incidentes anómalos as ocorrências estranhas ao desenvolvimento normal da lide que devam ser tributados segundo os princípios que regem a condenação em custas.
+
+> Nota: [Artigo 5.º, Decreto-Lei n.º 126/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2013-499545) A alteração ao presente artigo é aplicável a todos os processos iniciados após 1 de setembro de 2013 e aos processos pendentes nessa data.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 126/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2013-499545), em vigor a partir de 2013-09-01.
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 7/2012 - Diário da República n.º 31/2012, Série I de 2012-02-13](https://diariodarepublica.pt/dr/detalhe/lei/7-2012-543045), em vigor a partir de 2012-03-29.
 
