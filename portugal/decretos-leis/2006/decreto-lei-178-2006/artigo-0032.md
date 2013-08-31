@@ -24,7 +24,7 @@ j) Valorização de resíduos tendo em vista a recuperação de metais preciosos
 
 l) (Revogada).
 
-m) Co-incineração de resíduos combustíveis não perigosos resultantes do tratamento mecânico de resíduos.
+m) (Revogada).
 
 2 - O pedido de licenciamento simplificado é instruído com os seguintes elementos:
 
@@ -55,5 +55,7 @@ c) Compatibilidade da localização pretendida com os instrumentos de gestão te
 8 - Sem prejuízo da possibilidade de exercício dos meios de garantia jurisdicional ao dispor do requerente para reagir à omissão administrativa, a falta de decisão da entidade licenciadora no prazo referido no n.º 1 do presente artigo concede ao requerente a faculdade de notificar para o efeito aquela entidade, a qual tem o prazo de oito dias contados da recepção da notificação para se pronunciar, equivalendo a falta de pronúncia à emissão de decisão favorável.
 
 9 - As actividades abrangidas pelo licenciamento simplificado estão sujeitas a vistoria de controlo, efectuada pela entidade licenciadora no prazo máximo de seis meses após emissão do alvará, aplicando-se, com as necessárias adaptações, o disposto no artigo 30.º
+
+> Alterado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 73/2011 - Diário da República n.º 116/2011, Série I de 2011-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2011-670034), em vigor a partir de 2011-06-18
