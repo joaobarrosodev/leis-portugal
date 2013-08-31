@@ -39,3 +39,5 @@ j) Indicação expressa de que a licença de exploração da instalação só po
 9 - Sem prejuízo do disposto na Lei n.º 19/2006, de 12 de Junho, e antes da tomada de decisão, a APA disponibiliza ao público interessado, designadamente no seu sítio da Internet, outras informações, tais como os principais relatórios e pareceres que sejam apresentados no âmbito do pedido de licença ambiental, e as informações relevantes para a decisão que não foram disponibilizadas nos termos dos números anteriores.
 
 10 - O disposto no presente artigo não se aplica a documentos objecto de segredo comercial ou industrial, devendo o operador identificar e destacar, em volume próprio, os documentos em causa.
+
+> Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31

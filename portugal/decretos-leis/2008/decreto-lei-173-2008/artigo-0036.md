@@ -7,3 +7,5 @@
 3 - A requerimento do operador, as disposições constantes do presente decreto-lei podem ser aplicadas aos procedimentos de licença ambiental em curso, com excepção dos n.os 1 a 5 do artigo 16.º e do artigo 17.º
 
 4 - Até à entrada em vigor das portarias regulamentares previstas no presente decreto-lei, mantêm-se em vigor as Portarias n.os 1047/2001, de 1 de Setembro, 1252/2001 (2.ª série), de 20 de Julho, 1057/2006, de 25 de Setembro, e 583/2007, de 9 de Maio.
+
+> Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31

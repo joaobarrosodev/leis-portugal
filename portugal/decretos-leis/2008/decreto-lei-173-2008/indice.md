@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Definições](artigo-0002.md)
@@ -21,6 +23,8 @@
 [Artigo 8.º — Comissão Consultiva para a Prevenção e Controlo Integrado da Poluição](artigo-0008.md)
 
 ### Capítulo II — Procedimento de licença ambiental
+
+> Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31
 
 [Artigo 9.º — Licença ambiental](artigo-0009.md)
 
@@ -54,6 +58,8 @@
 
 ### Capítulo III — Articulação com outros regimes
 
+> Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31
+
 [Artigo 24.º — Gestão de resíduos](artigo-0024.md)
 
 [Artigo 25.º — Comércio europeu de licenças de emissão de gases com efeito de estufa](artigo-0025.md)
@@ -61,6 +67,8 @@
 [Artigo 26.º — Utilização dos recursos hídricos](artigo-0026.md)
 
 ### Capítulo IV — Apresentação de documentos ou informações e taxas
+
+> Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31
 
 [Artigo 27.º — Apresentação de documentos](artigo-0027.md)
 
@@ -72,6 +80,8 @@
 
 ### Capítulo V — Fiscalização e regime sancionatório
 
+> Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31
+
 [Artigo 31.º — Fiscalização](artigo-0031.md)
 
 [Artigo 32.º — Classificação das contra-ordenações](artigo-0032.md)
@@ -81,6 +91,8 @@
 [Artigo 34.º — Instrução de processos e aplicação de sanções](artigo-0034.md)
 
 ### Capítulo VI — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31
 
 [Artigo 35.º — Intercâmbio de informações](artigo-0035.md)
 

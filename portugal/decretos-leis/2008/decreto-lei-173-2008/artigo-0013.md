@@ -19,3 +19,5 @@ b) Indefere liminarmente o pedido, com a consequente extinção do procedimento,
 7 - Não ocorrendo indeferimento liminar ou não se verificando a situação referida na alínea a) do n.º 2, considera-se que o pedido de licença ambiental foi correctamente instruído.
 
 8 - Decorrido o prazo previsto no n.º 1 a APA informa a EC da regular instrução do pedido ou do indeferimento liminar.
+
+> Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31

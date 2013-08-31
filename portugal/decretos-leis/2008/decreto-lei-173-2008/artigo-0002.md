@@ -51,3 +51,5 @@ r) «Resumo não técnico» documento que integra o pedido de licença ambiental
 s) «Substância» qualquer elemento químico e seus compostos, com excepção das substâncias radioactivas, na acepção do Decreto-Lei n.º 348/89, de 12 de Outubro, na redacção dada pelo Decreto-Lei n.º 180/2002, de 8 de Agosto, e dos organismos geneticamente modificados, na acepção do Decreto-Lei n.º 72/2003, de 10 de Abril, na redacção dada pelo Decreto-Lei n.º 164/2004, de 3 de Julho;
 
 t) «Valor limite de emissão» a massa, expressa em função de determinados parâmetros específicos, a concentração ou o nível de uma emissão que não deve ser excedido durante um ou mais períodos determinados.
+
+> Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31

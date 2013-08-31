@@ -31,3 +31,5 @@ b) Ter em consideração as características técnicas da instalação em causa,
 6 - Em qualquer dos casos previstos no número anterior, as condições da licença ambiental devem prever disposições relativas à minimização da poluição a longa distância ou transfronteiras e garantir um nível elevado de protecção do ambiente no seu todo.
 
 7 - A licença de uma instalação abrangida pelo anexo i ao Decreto-Lei n.º 233/2004, de 14 de Dezembro, na redacção dada pelo Decreto-Lei n.º 72/2006, de 24 de Março, não deve incluir um valor limite de emissão aplicável às emissões directas de um gás com efeito de estufa, previsto no mesmo anexo, a menos que seja necessário assegurar que não é causada qualquer poluição local significativa.
+
+> Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31

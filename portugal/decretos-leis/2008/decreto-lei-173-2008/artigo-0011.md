@@ -37,3 +37,5 @@ n) Menção expressa de entrega do estudo de impacte ambiental (EIA), do pedido 
 5 - No caso de uma alteração da instalação que obrigue a alteração da licença ambiental, o pedido abrange apenas as partes da instalação e os elementos referidos no n.º 1 que possam ser afectados por essa alteração.
 
 6 - O pedido de licença ambiental relativo a instalações abrangidas pelos regimes jurídicos de acesso à produção de electricidade pode ser apresentado directamente pelo operador à APA, dando obrigatoriamente conhecimento à EC.
+
+> Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31

@@ -7,3 +7,5 @@
 3 - A decisão da EC sobre o pedido de autorização de instalação pode ser proferida antes da decisão final no procedimento de licença ambiental, que é apenas condição do início da exploração da instalação.
 
 4 - São nulas e de nenhum efeito as decisões relativas ao início da exploração da instalação proferidas em violação dos n.os 1 e 2.
+
+> Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31

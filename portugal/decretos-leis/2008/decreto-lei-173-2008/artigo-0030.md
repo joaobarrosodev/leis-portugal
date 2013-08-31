@@ -13,3 +13,5 @@ b) 70 % para a APA.
 4 - No caso de ter decorrido o prazo para decisão do pedido de licença ambiental sem que esta tenha sido proferida, a EC ou a APA, procedem à devolução, ao operador, do valor da taxa paga pela apreciação do pedido.
 
 5 - A entrega junto da APA dos elementos necessários à instrução do pedido de título de emissão de gases com efeito de estufa e ou do pedido de título de utilização de recursos hídricos, em simultâneo com o formulário PCIP, nos termos dos artigos 25.º e 26.º, respectivamente, não prejudica a cobrança das taxas e ou a prestação de cauções devidas ao abrigo dos respectivos regimes jurídicos ou de legislação complementar.
+
+> Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31

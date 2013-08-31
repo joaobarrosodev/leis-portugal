@@ -9,3 +9,5 @@
 4 - No caso de proposta de alteração validada por entidade acreditada o prazo referido no número anterior é reduzido para metade.
 
 5 - A comunicação prevista no n.º 3 para o caso de instalações abrangidas pelos regimes jurídicos de acesso à produção de electricidade é feita directamente ao operador, com conhecimento à EC.
+
+> Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31

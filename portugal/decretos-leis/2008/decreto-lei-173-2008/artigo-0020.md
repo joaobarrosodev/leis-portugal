@@ -15,3 +15,5 @@ c) A segurança operacional do processo ou da actividade exija a utilização de
 d) Novas disposições legislativas assim o exijam.
 
 4 - Sempre que ocorra alguma das situações previstas no número anterior a APA comunica ao operador, através da EC, a obrigatoriedade de requerer a renovação da licença ambiental, fixando o prazo para o efeito.
+
+> Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31

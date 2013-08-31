@@ -13,3 +13,5 @@ c) O acompanhamento da evolução e a promoção da adopção das MTDs, das medi
 d) A pronúncia sobre questões da sua competência sempre que solicitada pelas restantes entidades intervenientes.
 
 3 - O funcionamento da CCPCIP é definido por portaria conjunta dos membros do Governo responsáveis pelas áreas do ambiente, da economia, da agricultura e da saúde.
+
+> Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31

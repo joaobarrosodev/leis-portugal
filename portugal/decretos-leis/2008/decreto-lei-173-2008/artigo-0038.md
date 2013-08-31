@@ -5,3 +5,5 @@
 2 - É revogado o artigo 41.º do Decreto-Lei n.º 178/2006, de 5 de Setembro.
 
 3 - São revogados o n.º 1 do artigo 3.º e o artigo 4.º do Decreto-Lei n.º 288/2007, de 17 de Agosto.
+
+> Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31

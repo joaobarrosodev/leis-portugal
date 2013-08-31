@@ -7,3 +7,5 @@
 3 - A APA, após analisar o requerimento entregue pelo operador, nos termos do n.º 2, e verificar as condições constantes da licença ambiental, informa o operador, por escrito, da sua decisão e, no caso de entender que as condições da licença ambiental se mantêm válidas, estabelece um prazo máximo para o início da exploração da instalação.
 
 4 - A exploração de uma instalação relativamente à qual se tenha verificado a caducidade da licença implica a formulação de um novo pedido de licença ambiental, podendo a APA determinar, em decisão fundamentada, quais os trâmites procedimentais que não necessitam de ser repetidos.
+
+> Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31

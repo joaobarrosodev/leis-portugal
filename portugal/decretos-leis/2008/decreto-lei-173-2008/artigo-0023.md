@@ -15,3 +15,5 @@
 7 - A APA analisa e coloca à disposição do público, nos termos e nos prazos fixados no artigo 15.º, a informação remetida pelos demais Estados membros.
 
 8 - A APA transmite os resultados da sua análise e os resultados da participação do público interessado à autoridade competente do Estado membro onde decorra o procedimento de licenciamento ambiental.
+
+> Revogado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 127/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), em vigor a partir de 2013-08-31
