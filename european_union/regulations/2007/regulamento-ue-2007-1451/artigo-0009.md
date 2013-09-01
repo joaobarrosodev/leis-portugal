@@ -13,3 +13,5 @@ b) Tipos de produto 16, 18, 19 e 21: entre 1 de Novembro de 2005 e 30 de Abril d
 c) Tipos de produto 1, 2, 3, 4, 5, 6 e 13: entre 1 de Fevereiro de 2007 e 31 de Julho de 2007;
 
 d) Tipos de produto 7, 9, 10, 11, 12, 15, 17, 20, 22 e 23: entre 1 de Maio de 2008 e 31 de Outubro de 2008.
+
+3. Em derrogação do n.º 2, no caso das combinações substância ativa/tipo de produto incluídas no anexo II em conformidade com o artigo 3.º-C, n.º 1, alínea a), ou das combinações relativamente às quais tenha sido anulada uma decisão em conformidade com o artigo 3.º-C, n.º 1, alínea b), os pedidos de aprovação de substâncias ativas em conformidade com o artigo 7.º do Regulamento (UE) n.º 528/2012 devem ser apresentados no prazo máximo de dois anos a contar da data da decisão adotada nos termos do artigo 3.º-C, n.º 1, alíneas a) ou b).

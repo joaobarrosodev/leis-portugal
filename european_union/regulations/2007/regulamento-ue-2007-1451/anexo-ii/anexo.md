@@ -46,8 +46,8 @@
 | Benzoato de benzilo | UK | 204-402-9 | 120-51-4 |  | 2 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 18 |  |  |  |  |  |
 | Cloreto de benzetónio | BE | 204-479-9 | 121-54-0 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Fenitrotião | UK | 204-524-2 | 122-14-5 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 18 |  |  |  |  |  |
-| Cloreto de cetalcónio [(^1^)](http://publications.europa.eu/resource/cellar/8401e396-1c72-4e04-aaac-6145d33f3311.0018.03/DOC_1#E0008) |  | 204-526-3 | 122-18-9 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Cloreto de benzildimetil(octadecil)amónio [(^1^)](http://publications.europa.eu/resource/cellar/8401e396-1c72-4e04-aaac-6145d33f3311.0018.03/DOC_1#E0008) |  | 204-527-9 | 122-19-0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Cloreto de cetalcónio [(^1^)](http://publications.europa.eu/resource/cellar/b13b899a-93a1-4375-a69c-17fe4aa4d060.0018.03/DOC_1#E0009) |  | 204-526-3 | 122-18-9 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Cloreto de benzildimetil(octadecil)amónio [(^1^)](http://publications.europa.eu/resource/cellar/b13b899a-93a1-4375-a69c-17fe4aa4d060.0018.03/DOC_1#E0009) |  | 204-527-9 | 122-19-0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 2-Fenoxietanol | UK | 204-589-7 | 122-99-6 | 1 | 2 | 3 | 4 |  | 6 | 7 |  |  | 10 | 11 |  | 13 |  |  |  |  |  |  |  |  |  |  |
 | Cloreto de cetilpiridínio | UK | 204-593-9 | 123-03-5 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |  | 9 |  |  |  |  |  |  |  |  |  |  | 20 |  |  |  |
 | Ácido octanóico | AT | 204-677-5 | 124-07-2 |  |  |  | 4 |  |  |  |  |  |  |  |  |  |  |  |  |  | 18 |  |  |  |  |  |
@@ -68,8 +68,8 @@
 | Metilditiocarbamato de potássio | CZ | 205-292-5 | 137-41-7 |  | 2 |  |  |  |  |  |  | 9 |  | 11 | 12 |  |  |  |  |  |  |  |  |  |  |  |
 | Metame-sódio | BE | 205-293-0 | 137-42-8 |  | 2 |  | 4 |  | 6 |  |  | 9 |  | 11 | 12 | 13 |  |  |  |  |  |  | 20 |  |  |  |
 | Cianoditiocarbamato dissódico | CZ | 205-346-8 | 138-93-2 |  | 2 |  |  |  |  |  |  | 9 |  | 11 | 12 |  |  |  |  |  |  |  |  |  |  |  |
-| Cloreto de benzododecínio [(^1^)](http://publications.europa.eu/resource/cellar/8401e396-1c72-4e04-aaac-6145d33f3311.0018.03/DOC_1#E0008) |  | 205-351-5 | 139-07-1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Cloreto de miristalcónio [(^1^)](http://publications.europa.eu/resource/cellar/8401e396-1c72-4e04-aaac-6145d33f3311.0018.03/DOC_1#E0008) |  | 205-352-0 | 139-08-2 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Cloreto de benzododecínio [(^1^)](http://publications.europa.eu/resource/cellar/b13b899a-93a1-4375-a69c-17fe4aa4d060.0018.03/DOC_1#E0009) |  | 205-351-5 | 139-07-1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Cloreto de miristalcónio [(^1^)](http://publications.europa.eu/resource/cellar/b13b899a-93a1-4375-a69c-17fe4aa4d060.0018.03/DOC_1#E0009) |  | 205-352-0 | 139-08-2 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 1,3-bis(Hidroximetil)ureia | HU | 205-444-0 | 140-95-4 |  | 2 |  |  |  | 6 |  |  | 9 |  | 11 | 12 | 13 |  |  |  |  |  |  |  |  |  |  |
 | Nabame | PL | 205-547-0 | 142-59-6 |  | 2 |  | 4 |  | 6 |  |  | 9 | 10 | 11 | 12 | 13 |  |  |  |  |  |  |  |  |  |  |
 | Ácido láurico | DE | 205-582-1 | 143-07-7 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 19 |  |  |  |  |
@@ -106,7 +106,7 @@
 | Fluometurão | EL | 218-500-4 | 2164-17-2 |  |  |  |  |  | 6 | 7 |  | 9 | 10 | 11 | 12 | 13 |  |  |  |  |  |  |  |  |  |  |
 | 4-(2-Nitrobutil)morfolina | UK | 218-748-3 | 2224-44-4 |  |  |  |  |  | 6 |  |  |  |  |  |  | 13 |  |  |  |  |  |  |  |  |  |  |
 | *N*-(3-Aminopropil)-*N*-dodecilpropano-1,3-diamina | PT | 219-145-8 | 2372-82-9 | 1 | 2 | 3 | 4 |  | 6 |  | 8 | 9 | 10 | 11 | 12 | 13 |  |  |  |  |  |  |  |  |  |  |
-| Brometo de didecildimetilamónio [(^2^)](http://publications.europa.eu/resource/cellar/8401e396-1c72-4e04-aaac-6145d33f3311.0018.03/DOC_1#E0009) |  | 219-234-1 | 2390-68-3 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Brometo de didecildimetilamónio [(^2^)](http://publications.europa.eu/resource/cellar/b13b899a-93a1-4375-a69c-17fe4aa4d060.0018.03/DOC_1#E0010) |  | 219-234-1 | 2390-68-3 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Tolnaftato | PL | 219-266-6 | 2398-96-1 |  |  |  |  |  |  |  |  | 9 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 2,2′-Ditiobis[*N*-metilbenzamida] | PL | 219-768-5 | 2527-58-4 |  |  |  |  |  | 6 | 7 |  | 9 |  |  | 12 | 13 |  |  |  |  |  |  |  |  |  |  |
 | 1,2-Benzisotiazol-3(2*H*)-ona | ES | 220-120-9 | 2634-33-5 |  | 2 |  |  |  | 6 | 7 |  | 9 | 10 | 11 | 12 | 13 |  |  |  |  |  |  |  |  | 22 |  |
@@ -126,7 +126,7 @@
 | 3-Cloroalilocloreto de metenamina | PL | 223-805-0 | 4080-31-3 |  |  |  |  |  | 6 |  |  | 9 |  |  | 12 | 13 |  |  |  |  |  |  |  |  |  |  |
 | 2,2′,2″-(Hexa-hidro-1,3,5-triazina-1,3,5-triil)trietanol | PL | 225-208-0 | 4719-04-4 |  | 2 | 3 | 4 |  | 6 |  |  | 9 |  | 11 | 12 | 13 |  |  |  |  |  |  |  |  |  |  |
 | Tetra-hidro-1,3,4,6-tetraquis(hidroximetil)imidazo[4,5-*d*]imidazole-2,5(1*H*,3*H*)-diona | ES | 226-408-0 | 5395-50-6 |  | 2 | 3 | 4 |  | 6 |  |  | 9 | 10 | 11 | 12 | 13 |  |  |  |  |  |  |  |  |  |  |
-| Cloreto de dimetildioctilamónio [(^2^)](http://publications.europa.eu/resource/cellar/8401e396-1c72-4e04-aaac-6145d33f3311.0018.03/DOC_1#E0009) |  | 226-901-0 | 5538-94-3 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Cloreto de dimetildioctilamónio [(^2^)](http://publications.europa.eu/resource/cellar/b13b899a-93a1-4375-a69c-17fe4aa4d060.0018.03/DOC_1#E0010) |  | 226-901-0 | 5538-94-3 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | *N,N*’-Metilenobismorfolina | AT | 227-062-3 | 5625-90-1 |  |  |  |  |  | 6 |  |  | 9 |  | 11 |  | 13 |  |  |  |  |  |  |  |  |  |  |
 | Cumatetralilo | DK | 227-424-0 | 5836-29-3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 14 |  |  |  |  |  |  |  |  |  |
 | Terbutilazina | UK | 227-637-9 | 5915-41-3 |  | 2 |  |  |  |  |  |  |  |  | 11 | 12 |  |  |  |  |  |  |  |  |  |  |  |
@@ -135,7 +135,7 @@
 | 1,3-bis(Hidroximetil)-5,5-dimetilimidazolidina-2,4-diona | PL | 229-222-8 | 6440-58-0 |  | 2 |  |  |  | 6 |  |  |  |  | 11 | 12 | 13 |  |  |  |  |  |  |  |  |  |  |
 | (2-Bromo-2-nitrovinil)benzeno | SK | 230-515-8 | 7166-19-0 |  |  |  |  |  | 6 |  |  |  |  | 11 | 12 | 13 |  |  |  |  |  |  |  |  |  |  |
 | Cloreto de didecildimetilamónio | IT | 230-525-2 | 7173-51-5 | 1 | 2 | 3 | 4 |  | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 |  |  |  |  |  |  |  |  |  |  |
-| Brometo de benzildodecildimetilamónio [(^1^)](http://publications.europa.eu/resource/cellar/8401e396-1c72-4e04-aaac-6145d33f3311.0018.03/DOC_1#E0008) |  | 230-698-4 | 7281-04-1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Brometo de benzildodecildimetilamónio [(^1^)](http://publications.europa.eu/resource/cellar/b13b899a-93a1-4375-a69c-17fe4aa4d060.0018.03/DOC_1#E0009) |  | 230-698-4 | 7281-04-1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Prometrina | PT | 230-711-3 | 7287-19-6 |  |  |  |  |  | 6 | 7 |  | 9 | 10 | 11 | 12 | 13 |  |  |  |  |  |  |  |  |  |  |
 | Prata | SE | 231-131-3 | 7440-22-4 |  | 2 |  | 4 | 5 |  |  |  | 9 |  | 11 |  |  |  |  |  |  |  |  |  |  |  |  |
 | Cobre | FR | 231-159-6 | 7440-50-8 |  | 2 |  | 4 | 5 |  |  |  |  |  | 11 |  |  |  |  |  |  |  |  |  | 21 |  |  |
@@ -208,14 +208,14 @@
 | *N*′-terc-butil-N-ciclopropil-6-(metiltio)-1,3,5-triazina-2,4-diamina | NL | 248-872-3 | 28159-98-0 |  |  |  |  |  |  | 7 |  | 9 | 10 |  |  |  |  |  |  |  |  |  |  | 21 |  |  |
 | 3-[3-(4’-Bromo[1,1’-bifenil]-4-il)-3-hidroxi-1-fenilpropil]-4-hidroxi-2-benzopirona/Bromadiolona | SE | 249-205-9 | 28772-56-7 |  |  |  |  |  |  |  |  |  |  |  |  |  | 14 |  |  |  |  |  |  |  |  |  |
 | Acetato de (*Z,E*)-tetradeca-9,12-dienilo | AT | 250-753-6 | 30507-70-1^8^ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 19 |  |  |  |  |
-| Cloreto de decildimetiloctilamónio [(^2^)](http://publications.europa.eu/resource/cellar/8401e396-1c72-4e04-aaac-6145d33f3311.0018.03/DOC_1#E0009) |  | 251-035-5 | 32426-11-2 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Cloreto de decildimetiloctilamónio [(^2^)](http://publications.europa.eu/resource/cellar/b13b899a-93a1-4375-a69c-17fe4aa4d060.0018.03/DOC_1#E0010) |  | 251-035-5 | 32426-11-2 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Bromocloro-5,5-dimetilimidazolidina2,4-diona | NL | 251-171-5 | 32718-18-6 |  | 2 | 3 | 4 | 5 | 6 |  |  | 9 |  | 11 | 12 | 13 |  |  |  |  |  |  |  |  |  |  |
 | 3-(4-Isopropilfenil)-1,1-dimetilureia/Isoproturão | DE | 251-835-4 | 34123-59-6 |  |  |  |  |  | 6 | 7 |  | 9 | 10 | 11 | 12 | 13 |  |  |  |  |  |  |  |  |  |  |
 | *N*-[[(4-Clorofenil)amino]carbonil]-2,6-difluorobenzamida | SE | 252-529-3 | 35367-38-5 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 18 |  |  |  |  |  |
 | 1-[2-(Aliloxi)-2-(2,4-diclorofenil)etil]-1*H*-imidazole/Imazalil | DE | 252-615-0 | 35554-44-0 |  | 2 | 3 | 4 |  |  |  |  |  |  |  |  | 13 |  |  |  |  |  |  | 20 |  |  |  |
 | *O,O*-Dimetiltiofosfato de *S*-[(6-cloro-2-oxooxazolo[4,5-*b*]piridin-3(2*H*)-il)metilo]/Azametifos | UK | 252-626-0 | 35575-96-3 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 18 |  |  |  |  |  |
 | 2-Bromo-2-(bromometil)pentanodinitrilo | CZ | 252-681-0 | 35691-65-7 |  |  |  |  |  | 6 | 7 |  | 9 | 10 | 11 |  | 13 |  |  |  |  |  |  |  |  |  |  |
-| Cloreto de benzildimetiloleilamónio [(^1^)](http://publications.europa.eu/resource/cellar/8401e396-1c72-4e04-aaac-6145d33f3311.0018.03/DOC_1#E0008) |  | 253-363-4 | 37139-99-4 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Cloreto de benzildimetiloleilamónio [(^1^)](http://publications.europa.eu/resource/cellar/b13b899a-93a1-4375-a69c-17fe4aa4d060.0018.03/DOC_1#E0009) |  | 253-363-4 | 37139-99-4 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Óxido de cálcio e magnésio/cal dolomítica | UK | 253-425-0 | 37247-91-9 |  | 2 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Tetra-hidróxido de cálcio e magnésio/hidróxido de cálcio e magnésio/cal dolomítica hidratada | UK | 254-454-1 | 39445-23-3 |  | 2 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 2,2-Dimetil-3-(2-metilprop-1-enil)ciclopropanocarboxilato de *α*-ciano-3-fenoxibenzilo | EL | 254-484-5 | 39515-40-7 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 18 |  |  |  |  |  |
@@ -232,11 +232,11 @@
 | 3-(3-Bifenil-4-il-1,2,3,4-tetra-hidro-1-naftil)-4-hidroxicumarina/Difenacume | FI | 259-978-4 | 56073-07-5 |  |  |  |  |  |  |  |  |  |  |  |  |  | 14 |  |  |  |  |  |  |  |  |  |
 | 4-Hidroxi-3-(3-(4′-bromo-4-bifenilil)-1,2,3,4-tetra-hidro-1-naftil)cumarina/Brodifacume | IT | 259-980-5 | 56073-10-0 |  |  |  |  |  |  |  |  |  |  |  |  |  | 14 |  |  |  |  |  |  |  |  |  |
 | 1-[[2-(2,4-Diclorofenil)-4-propil-1,3-dioxolan-2-il]metil]-1*H*-1,2,4-triazole/Propiconazole | FI | 262-104-4 | 60207-90-1 | 1 | 2 |  | 4 |  |  | 7 | 8 | 9 | 10 |  | 12 | 13 |  |  |  |  |  |  | 20 |  |  |  |
-| Compostos de amónio quaternário, (alquilo de coco)trimetilo, cloretos [(^3^)](http://publications.europa.eu/resource/cellar/8401e396-1c72-4e04-aaac-6145d33f3311.0018.03/DOC_1#E0010) |  | 263-038-9 | 61789-18-2 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Compostos de amónio quaternário, benzil(alquilo de coco)bis(hidroxietilo), cloretos [(^1^)](http://publications.europa.eu/resource/cellar/8401e396-1c72-4e04-aaac-6145d33f3311.0018.03/DOC_1#E0008) |  | 263-080-8 | 61789-71-7 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Compostos de amónio quaternário, di(alquilo de coco)dimetilo, cloretos [(^2^)](http://publications.europa.eu/resource/cellar/8401e396-1c72-4e04-aaac-6145d33f3311.0018.03/DOC_1#E0009) |  | 263-087-6 | 61789-77-3 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Compostos de amónio quaternário, bis(alquilo de sebo hidrogenado)dimetilo, cloretos [(^2^)](http://publications.europa.eu/resource/cellar/8401e396-1c72-4e04-aaac-6145d33f3311.0018.03/DOC_1#E0009) |  | 263-090-2 | 61789-80-8 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Compostos de amónio quaternário, benzilalquilo(C8-18)dimetilo, cloretos [(^1^)](http://publications.europa.eu/resource/cellar/8401e396-1c72-4e04-aaac-6145d33f3311.0018.03/DOC_1#E0008) |  | 264-151-6 | 63449-41-2 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Compostos de amónio quaternário, (alquilo de coco)trimetilo, cloretos [(^3^)](http://publications.europa.eu/resource/cellar/b13b899a-93a1-4375-a69c-17fe4aa4d060.0018.03/DOC_1#E0011) |  | 263-038-9 | 61789-18-2 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Compostos de amónio quaternário, benzil(alquilo de coco)bis(hidroxietilo), cloretos [(^1^)](http://publications.europa.eu/resource/cellar/b13b899a-93a1-4375-a69c-17fe4aa4d060.0018.03/DOC_1#E0009) |  | 263-080-8 | 61789-71-7 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Compostos de amónio quaternário, di(alquilo de coco)dimetilo, cloretos [(^2^)](http://publications.europa.eu/resource/cellar/b13b899a-93a1-4375-a69c-17fe4aa4d060.0018.03/DOC_1#E0010) |  | 263-087-6 | 61789-77-3 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Compostos de amónio quaternário, bis(alquilo de sebo hidrogenado)dimetilo, cloretos [(^2^)](http://publications.europa.eu/resource/cellar/b13b899a-93a1-4375-a69c-17fe4aa4d060.0018.03/DOC_1#E0010) |  | 263-090-2 | 61789-80-8 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Compostos de amónio quaternário, benzilalquilo(C8-18)dimetilo, cloretos [(^1^)](http://publications.europa.eu/resource/cellar/b13b899a-93a1-4375-a69c-17fe4aa4d060.0018.03/DOC_1#E0009) |  | 264-151-6 | 63449-41-2 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 4,5-Dicloro-2-octil-2*H*-isotiazol-3-ona | N | 264-843-8 | 64359-81-5 |  |  |  |  |  | 6 | 7 | 8 | 9 | 10 | 11 | 12 |  |  |  |  |  |  |  |  | 21 |  |  |
 | 2-Cloro-*N*-[[[4-(trifluorometoxi)fenil]amino]carbonil]benzamida | IT | 264-980-3 | 64628-44-0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 18 |  |  |  |  |  |
 | 3,3′-Metilenobis[5-metiloxazolidina]/Oxazolidina | AT | 266-235-8 | 66204-44-2 |  | 2 |  |  |  | 6 |  |  |  | 10 | 11 | 12 | 13 |  |  |  |  |  |  |  |  |  |  |
@@ -244,12 +244,12 @@
 | *cis*-4-[3-(*p-terc*-Butilfenil)-2-metilpropil]-2,6-dimetilmorfolina/Fenepropimorfe | ES | 266-719-9 | 67564-91-4 |  |  |  |  |  | 6 | 7 | 8 | 9 | 10 |  | 12 | 13 |  |  |  |  |  |  |  |  |  |  |
 | 3-(2,2-Diclorovinil)-2,2-dimetilciclopropanocarboxilato de *α*-ciano-4-fluoro-3-fenoxibenzilo/Ciflutrina | DE | 269-855-7 | 68359-37-5 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 18 |  |  |  |  |  |
 | Compostos de amónio quaternário, benzilalquilo(C12-18)dimetilo, cloretos | IT | 269-919-4 | 68391-01-5 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |  | 9 | 10 | 11 | 12 | 13 |  |  |  | 17 |  |  |  |  | 22 |  |
-| Compostos de amónio quaternário, di[alquilo(C6-12)]dimetilo, cloretos [(^2^)](http://publications.europa.eu/resource/cellar/8401e396-1c72-4e04-aaac-6145d33f3311.0018.03/DOC_1#E0009) |  | 269-925-7 | 68391-06-0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Compostos de amónio quaternário, benzil[alquilo(C8-16)]dimetilo, cloretos [(^1^)](http://publications.europa.eu/resource/cellar/8401e396-1c72-4e04-aaac-6145d33f3311.0018.03/DOC_1#E0008) |  | 270-324-7 | 68424-84-0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Compostos de amónio quaternário, di[alquilo(C6-12)]dimetilo, cloretos [(^2^)](http://publications.europa.eu/resource/cellar/b13b899a-93a1-4375-a69c-17fe4aa4d060.0018.03/DOC_1#E0010) |  | 269-925-7 | 68391-06-0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Compostos de amónio quaternário, benzil[alquilo(C8-16)]dimetilo, cloretos [(^1^)](http://publications.europa.eu/resource/cellar/b13b899a-93a1-4375-a69c-17fe4aa4d060.0018.03/DOC_1#E0009) |  | 270-324-7 | 68424-84-0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Compostos de amónio quaternário, benzilalquilo(C12-16)dimetilo, cloretos | IT | 270-325-2 | 68424-85-1 | 1 | 2 | 3 | 4 |  | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 |  |  |  |  |  |  |  |  |  |  |
 | Compostos de amónio quaternário, dialquilo(C8-10)dimetilo, cloretos | IT | 270-331-5 | 68424-95-3 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |  | 9 | 10 | 11 | 12 | 13 |  |  |  |  |  |  |  |  | 22 |  |
 | Ácidos gordos, coco, produtos de reacção com dietanolamina | HU | 270-430-3 | 68440-04-0 |  |  | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Compostos de amónio quaternário, benzilalquilo(C10-16)dimetilo, cloretos [(^1^)](http://publications.europa.eu/resource/cellar/8401e396-1c72-4e04-aaac-6145d33f3311.0018.03/DOC_1#E0008) |  | 273-544-1 | 68989-00-4 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Compostos de amónio quaternário, benzilalquilo(C10-16)dimetilo, cloretos [(^1^)](http://publications.europa.eu/resource/cellar/b13b899a-93a1-4375-a69c-17fe4aa4d060.0018.03/DOC_1#E0009) |  | 273-544-1 | 68989-00-4 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Compostos de amónio quaternário, benzilalquilo(C12-18)dimetilo, sais de 1,1 dióxido de 1,2-benzisotiazol-3(2*H*)-ona (1:1) | MT | 273-545-7 | 68989-01-5 |  | 2 |  | 4 |  |  |  |  |  |  | 11 | 12 |  |  |  |  |  |  |  |  |  |  |  |
 | *N*-(Hidroximetil)glicinato de sódio | AT | 274-357-8 | 70161-44-3 |  |  |  |  |  | 6 | 7 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Aminas, alquilo(C10-16)dimetílicas, *N*-óxidos | PT | 274-687-2 | 70592-80-2 | 1 | 2 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -268,7 +268,7 @@
 | Compostos de amónio quaternário, alquilo(C12-14)[(etilfenil)metil]dimetilo, cloretos | IT | 287-090-7 | 85409-23-0 | 1 | 2 | 3 | 4 | 5 | 6 |  |  | 9 |  | 11 | 12 | 13 |  |  |  | 17 |  |  |  |  | 22 |  |
 | *Chrysanthemum cinerariaefolium,* extracto | ES | 289-699-3 | 89997-63-7 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 18 |  |  |  |  |  |
 | Ureia, *N,N*′-bis(hidroximetil)-, produtos de reacção com 2-(2-butoxietoxi)etanol, etilenoglicol e formaldeído | PL | 292-348-7 | 90604-54-9 |  | 2 |  |  |  | 6 |  |  |  |  | 11 | 12 | 13 |  |  |  |  |  |  |  |  |  |  |
-| Compostos de amónio quaternário, benzilalquilo(C8-18)dimetilo, brometos [(^1^)](http://publications.europa.eu/resource/cellar/8401e396-1c72-4e04-aaac-6145d33f3311.0018.03/DOC_1#E0008) |  | 293-522-5 | 91080-29-4 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Compostos de amónio quaternário, benzilalquilo(C8-18)dimetilo, brometos [(^1^)](http://publications.europa.eu/resource/cellar/b13b899a-93a1-4375-a69c-17fe4aa4d060.0018.03/DOC_1#E0009) |  | 293-522-5 | 91080-29-4 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Alfazema, *Lavandula hybrida*, extracto/Óleo de lavandina | PT | 294-470-6 | 91722-69-9 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 19 |  |  |  |  |
 | Extracto de pinho | LV | 304-455-9 | 94266-48-5 |  |  |  |  |  |  |  |  |  | 10 |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Compostos de amónio quaternário, [2-[[2-[(2-carboxietil)(2-hidroxietil)amino]etil]amino]-2-oxoetil](alquilo de coco)dimetilo, hidróxidos, sais internos | LT | 309-206-8 | 100085-64-1 | 1 | 2 | 3 | 4 |  | 6 | 7 |  |  | 10 | 11 | 12 | 13 |  |  |  |  |  |  |  |  |  |  |
@@ -308,7 +308,7 @@
 | *Bacillus sphaericus* | IT | Microorganismo | 143447-72-7 |  | 2 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 18 |  |  |  |  |  |
 | *Bacillus thuringiensis* ssp. *Israelensis* serótipo H14 | IT | Microorganismo | - |  | 2 |  |  | 5 |  |  |  |  |  |  |  |  |  |  |  |  | 18 |  |  |  |  |  |
 | *Bacillus subtilis* | DE | Microorganismo | - |  |  | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Cloreto de alquilbenzildimetilamónio/Cloreto de benzalcónio [(^1^)](http://publications.europa.eu/resource/cellar/8401e396-1c72-4e04-aaac-6145d33f3311.0018.03/DOC_1#E0008) |  | Mistura | 8001-54-5 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Cloreto de alquilbenzildimetilamónio/Cloreto de benzalcónio [(^1^)](http://publications.europa.eu/resource/cellar/b13b899a-93a1-4375-a69c-17fe4aa4d060.0018.03/DOC_1#E0009) |  | Mistura | 8001-54-5 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Mistura de 5-cloro-2-metil-2*H*-isotiazol-3-ona (EINECS 247-500-7) e 2 metil-2*H*-isotiazol-3-ona (EINECS 220-239-6) | FR | Mistura | 55965-84-9 |  | 2 | 3 | 4 |  | 6 | 7 |  | 9 | 10 | 11 | 12 | 13 |  |  |  |  |  |  |  |  |  |  |
 | Aminas, *n*-alquilo(C10-16)trimetilenodi-, produtos de reacção com ácido cloroacético | IE | Mistura | 139734-65-9 | 1 | 2 | 3 | 4 |  | 6 | 7 |  |  | 10 | 11 | 12 | 13 |  |  |  |  |  |  |  |  |  |  |
 | Iodetos de amónio quaternário | ES | Mistura | 308074-50-2 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |

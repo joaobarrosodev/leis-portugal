@@ -6,10 +6,12 @@
 
 Essa lista inclui as seguintes substâncias activas:
 
-a) Substâncias activas existentes notificadas em conformidade com o n.º 1 do artigo 4.º do Regulamento (CE) n.º 1896/2000 ou com o n.º 2 do artigo 4.º do Regulamento (CE) n.º 1687/2002 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/8401e396-1c72-4e04-aaac-6145d33f3311.0018.03/DOC_1#E0006));
+a) Substâncias activas existentes notificadas em conformidade com o n.º 1 do artigo 4.º do Regulamento (CE) n.º 1896/2000 ou com o n.º 2 do artigo 4.º do Regulamento (CE) n.º 1687/2002 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/b13b899a-93a1-4375-a69c-17fe4aa4d060.0018.03/DOC_1#E0006));
 
 b) Substâncias activas existentes que não foram notificadas, mas relativamente às quais um Estado-Membro manifestou interesse em sustentar a inclusão das mesmas no anexo I, IA ou IB da Directiva 98/8/CE;
 
-c) Substâncias activas existentes que não foram notificadas, mas relativamente às quais foi apresentado um processo a um dos Estados-Membros até 1 de Março de 2006, o qual foi considerado conforme com os requisitos do anexo III e aceite como completo.
+c) Substâncias activas existentes que não foram notificadas, mas relativamente às quais foi apresentado um processo a um dos Estados-Membros até 1 de Março de 2006, o qual foi considerado conforme com os requisitos do anexo III e aceite como completo;
+
+d) Substâncias ativas existentes notificadas em conformidade com o artigo 3.º-B.
 
 A mesma lista especifica, para cada substância activa existente dela constante, os tipos de produto relativamente aos quais a substância será examinada no âmbito do programa de análise, bem como o Estado-Membro relator designado para efectuar a avaliação.

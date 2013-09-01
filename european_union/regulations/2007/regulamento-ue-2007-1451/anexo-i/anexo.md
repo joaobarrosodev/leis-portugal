@@ -590,7 +590,7 @@
 | Heptadecafluorooctanossulfonato de lítio | 249-644-6 | 29457-72-5 |
 | 5-Bromo-5-nitro-1,3-dioxano | 250-001-7 | 30007-47-7 |
 | *trans*-3-[[(Etilamino)metoxifosfinotioil]oxi]crotonato de isopropilo | 250-517-2 | 31218-83-4 |
-| Acetato de (*Z*,*E*)-tetradeca-9,12-dienilo | 250-753-6 | 30507-70-1 [(^1^)](http://publications.europa.eu/resource/cellar/8401e396-1c72-4e04-aaac-6145d33f3311.0018.03/DOC_1#E0007) |
+| Acetato de (*Z*,*E*)-tetradeca-9,12-dienilo | 250-753-6 | 30507-70-1 [(^1^)](http://publications.europa.eu/resource/cellar/b13b899a-93a1-4375-a69c-17fe4aa4d060.0018.03/DOC_1#E0008) |
 | Cloreto de decildimetiloctilamónio | 251-035-5 | 32426-11-2 |
 | Bromocloro-5,5-dimetilimidazolidina-2,4-diona | 251-171-5 | 32718-18-6 |
 | Amitraz | 251-375-4 | 33089-61-1 |

@@ -8,6 +8,12 @@
 
 [Artigo 3.º — Substâncias activas existentes](artigo-0003.md)
 
+[Artigo 3.º-A — Procedimento de declaração da intenção de notificar](artigo-0003-a.md)
+
+[Artigo 3.º-B — Procedimento de notificação](artigo-0003-b.md)
+
+[Artigo 3.º-C — Inclusão no programa de análise ou exclusão desse programa](artigo-0003-c.md)
+
 [Artigo 4.º — Não inclusão](artigo-0004.md)
 
 [Artigo 5.º — Derrogação aplicável às utilizações essenciais](artigo-0005.md)
@@ -50,16 +56,18 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/8401e396-1c72-4e04-aaac-6145d33f3311.0018.03/DOC_1#src.E0001)) JO L 123 de 24.4.1998, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2007/47/CE (JO L 247 de 21.9.2007, p. 21).
+> ([^1^](http://publications.europa.eu/resource/cellar/b13b899a-93a1-4375-a69c-17fe4aa4d060.0018.03/DOC_1#src.E0001)) JO L 123 de 24.4.1998, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2007/47/CE (JO L 247 de 21.9.2007, p. 21).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/8401e396-1c72-4e04-aaac-6145d33f3311.0018.03/DOC_1#src.E0002)) JO L 228 de 8.9.2000, p. 6. Regulamento alterado pelo Regulamento (CE) n.º 2032/2003 (JO L 307 de 24.11.2003, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/b13b899a-93a1-4375-a69c-17fe4aa4d060.0018.03/DOC_1#src.E0002)) JO L 228 de 8.9.2000, p. 6. Regulamento alterado pelo Regulamento (CE) n.º 2032/2003 (JO L 307 de 24.11.2003, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/8401e396-1c72-4e04-aaac-6145d33f3311.0018.03/DOC_1#src.E0003)) JO L 307 de 24.11.2003, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1849/2006 (JO L 355 de 15.12.2006, p. 63).
+> ([^3^](http://publications.europa.eu/resource/cellar/b13b899a-93a1-4375-a69c-17fe4aa4d060.0018.03/DOC_1#src.E0003)) JO L 307 de 24.11.2003, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1849/2006 (JO L 355 de 15.12.2006, p. 63).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/8401e396-1c72-4e04-aaac-6145d33f3311.0018.03/DOC_1#src.E0004)) JO L 262 de 27.9.1976, p. 201. Directiva com a última redacção que lhe foi dada pela Directiva 2007/51/CE do Parlamento Europeu e do Conselho (JO L 257 de 3.10.2007, p. 13).
+> ([^4^](http://publications.europa.eu/resource/cellar/b13b899a-93a1-4375-a69c-17fe4aa4d060.0018.03/DOC_1#src.E0004)) JO L 262 de 27.9.1976, p. 201. Directiva com a última redacção que lhe foi dada pela Directiva 2007/51/CE do Parlamento Europeu e do Conselho (JO L 257 de 3.10.2007, p. 13).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/8401e396-1c72-4e04-aaac-6145d33f3311.0018.03/DOC_1#src.E0005)) Pelo Regulamento (CE) n.º 1048/2005 (JO L 178 de 9.7.2005, p. 1) e pelo Regulamento (CE) n.º 1849/2006 (JO L 355 de 15.12.2006, p. 63).
+> ([^5^](http://publications.europa.eu/resource/cellar/b13b899a-93a1-4375-a69c-17fe4aa4d060.0018.03/DOC_1#src.E0005)) Pelo Regulamento (CE) n.º 1048/2005 (JO L 178 de 9.7.2005, p. 1) e pelo Regulamento (CE) n.º 1849/2006 (JO L 355 de 15.12.2006, p. 63).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/8401e396-1c72-4e04-aaac-6145d33f3311.0018.03/DOC_1#src.E0006)) JO L 258 de 26.9.2002, p. 15.
+> ([^6^](http://publications.europa.eu/resource/cellar/b13b899a-93a1-4375-a69c-17fe4aa4d060.0018.03/DOC_1#src.E0006)) JO L 258 de 26.9.2002, p. 15.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/8401e396-1c72-4e04-aaac-6145d33f3311.0018.03/DOC_1#src.E0011)) JO L 230 de 19.8.1991, p. 1.
+> ([^7^](http://publications.europa.eu/resource/cellar/b13b899a-93a1-4375-a69c-17fe4aa4d060.0018.03/DOC_1#src.E0007)) JO L 167 de 27.6.2012, p. 1.
+
+> ([^8^](http://publications.europa.eu/resource/cellar/b13b899a-93a1-4375-a69c-17fe4aa4d060.0018.03/DOC_1#src.E0012)) JO L 230 de 19.8.1991, p. 1.
