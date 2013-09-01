@@ -14,7 +14,9 @@
 
 7 - Nas situações em que os requerentes não se conformem com as alterações indicadas pelo Ministério Público e mantenham o propósito de se divorciar, o processo é remetido ao tribunal da comarca a que pertença a conservatória.
 
-8 - É aplicável o disposto no n.º 2 do artigo 272.º do Código de Registo Civil e nos artigos 1420.º, 1421.º, 1422.º e 1424.º do Código de Processo Civil, com as necessárias adaptações.
+8 - É aplicável o disposto no n.º 2 do artigo 272.º do Código do Registo Civil e nos artigos 995.º a 997.º e 999.º do Código de Processo Civil, com as necessárias adaptações.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 122/2013 - Diário da República n.º 163/2013, Série I de 2013-08-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/122-2013-499517), em vigor a partir de 2013-09-01
 
 > Alterado pelo/a Artigo 6.º do/a [Lei n.º 61/2008 - Diário da República n.º 212/2008, Série I de 2008-10-31](https://diariodarepublica.pt/dr/detalhe/lei/61-2008-439097), em vigor a partir de 2008-11-30
 
