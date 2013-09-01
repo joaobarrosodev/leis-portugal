@@ -31,3 +31,9 @@
 [Artigo 11.º — Aplicação no tempo](artigo-0011.md)
 
 [Artigo 12.º — Entrada em vigor](artigo-0012.md)
+
+[Assinatura](anexo-ii/assinatura.md)
+
+[ANEXO I — Texto da notificação do executado nos termos do n.º 1 do artigo 750.º do Código de Processo Civil (a que se refere o n.º 3 do artigo 3.º da Portaria n.º 313/2009, de 30 de março)](anexo-i/anexo.md)
+
+[ANEXO II — Texto da notificação de extinção (a que se refere o n.º 4 do artigo 4.º da Portaria n.º 313/2009, de 30 de março)](anexo-ii/anexo.md)
