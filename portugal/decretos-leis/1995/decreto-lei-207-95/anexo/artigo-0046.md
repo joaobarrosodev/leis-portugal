@@ -14,7 +14,7 @@ e) A menção das procurações e dos documentos relativos ao instrumento que ju
 
 f) A menção de todos os documentos que fiquem arquivados, mediante a referência a esta circunstância, acompanhada da indicação da natureza do documento, e, ainda, tratando-se de conhecimento do imposto municipal de sisa, a indicação do respectivo número, data e repartição emitente;
 
-g) A menção dos documentos apenas exibidos com indicação da sua natureza, data de emissão e repartição emitente quando esta não constar do próprio acto;
+g) A menção dos documentos apenas exibidos com indicação da sua natureza, data de emissão e entidade emitente e, ainda, tratando-se de certidões de registo, a indicação do respetivo número de ordem ou, no caso de certidão permanente, do respetivo código de acesso;
 
 h) O nome completo, estado e residência habitual das pessoas que devam intervir como abonadores, intérpretes, peritos médicos, testemunhas e leitores;
 
@@ -39,6 +39,8 @@ n) As assinaturas, em seguida ao contexto, dos outorgantes que possam e saibam a
 6 - Os instrumentos de actas de reuniões de órgãos sociais são lavrados pelo notário, com base na declaração de quem dirigir a assembleia, devendo ser assinados pelos sócios presentes e pelo notário, quando relativos a sociedades em nome colectivo ou sociedades por quotas, e pelos membros da mesa e pelo notário quanto às demais.
 
 7 - O notário pode inserir, nas actas a que se refere o número anterior, qualquer declaração dos intervenientes que lhe seja requerida para delas constar.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 125/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2013-499550), em vigor a partir de 2013-09-01
 
 > Alterado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, Suplemento n.º 1, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
 
