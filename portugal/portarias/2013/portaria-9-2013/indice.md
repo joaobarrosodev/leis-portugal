@@ -103,3 +103,7 @@
 [Artigo 37.º — Acesso à informação e prática de atos](artigo-0037.md)
 
 [Artigo 38.º — Entrada em vigor](artigo-0038.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo](anexo/anexo.md)

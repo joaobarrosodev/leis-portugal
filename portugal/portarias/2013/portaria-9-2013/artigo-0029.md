@@ -5,3 +5,5 @@
 2 - A alteração do valor pecuniário fixado pelo agente de execução ou notário só é aplicável nos processos em que a disponibilização, ao agente de execução ou notário, do título ou da decisão judicial para desocupação do locado seja posterior à publicitação do novo valor, nos termos do número seguinte.
 
 3 - A Câmara dos Solicitadores e a Ordem dos Notários disponibilizam ao BNA, com vista à sua publicitação e disponibilização ao requerente, o valor fixado nos termos do número anterior relativamente a cada agente de execução ou notário.
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 225/2013 - Diário da República n.º 131/2013, Série I de 2013-07-10](https://diariodarepublica.pt/dr/detalhe/portaria/225-2013-497862), em vigor a partir de 2013-09-01, produz efeitos a partir de 2013-09-01
