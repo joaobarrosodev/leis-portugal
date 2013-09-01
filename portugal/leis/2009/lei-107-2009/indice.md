@@ -36,6 +36,38 @@
 
 #### Secção I — Da fase administrativa
 
+[Artigo 13.º — Auto de notícia e participação](artigo-0013.md)
+
+[Artigo 14.º — Auto de infracção](artigo-0014.md)
+
+[Artigo 15.º — Elementos do auto de notícia, da participação e do auto de infracção](artigo-0015.md)
+
+[Artigo 15.º-A — Procedimento a adotar em caso de utilização indevida do contrato de prestação de serviços](artigo-0015-a.md)
+
+[Artigo 16.º — Impedimentos](artigo-0016.md)
+
+[Artigo 17.º — Notificação ao arguido das infracções laborais](artigo-0017.md)
+
+[Artigo 18.º — Notificação ao arguido das infracções de segurança social](artigo-0018.md)
+
+[Artigo 19.º — Pagamento voluntário da coima](artigo-0019.md)
+
+[Artigo 20.º — Responsabilidade solidária pelo pagamento da coima](artigo-0020.md)
+
+[Artigo 21.º — Testemunhas](artigo-0021.md)
+
+[Artigo 22.º — Adiamento da diligência de inquirição de testemunhas](artigo-0022.md)
+
+[Artigo 23.º — Legitimidade das associações sindicais como assistentes](artigo-0023.md)
+
+[Artigo 24.º — Prazo para a instrução](artigo-0024.md)
+
+[Artigo 25.º — Decisão condenatória](artigo-0025.md)
+
+[Artigo 26.º — Natureza de título executivo](artigo-0026.md)
+
+[Artigo 27.º — Pagamento da coima em prestações](artigo-0027.md)
+
 ##### Subsecção I — Processo especial
 
 [Artigo 28.º — Âmbito](artigo-0028.md)
@@ -121,3 +153,5 @@
 [Artigo 64.º — Norma revogatória](artigo-0064.md)
 
 [Artigo 65.º — Entrada em vigor](artigo-0065.md)
+
+[Assinatura](assinatura.md)
