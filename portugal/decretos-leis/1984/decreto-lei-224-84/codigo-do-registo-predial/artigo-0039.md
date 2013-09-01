@@ -12,7 +12,9 @@ b) Os advogados, os notários e os solicitadores.
 
 4 - A representação abrange sempre a faculdade de requerer urgência na realização do registo, subsiste até à feitura do registo e implica a responsabilidade solidária do representante no pagamento dos respectivos encargos.
 
-5 - Compete ao Ministério Público requerer o registo quando, em processo de inventário, for adjudicado a incapaz ou ausente em parte incerta qualquer direito sobre imóveis.
+5 - Compete ao respetivo representante legal ou ao Ministério Público requerer o registo quando, em processo de inventário, for adjudicado a incapaz ou ausente em parte incerta qualquer direito sobre imóveis.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 23/2013 - Diário da República n.º 45/2013, Série I de 2013-03-05](https://diariodarepublica.pt/dr/detalhe/lei/23-2013-259267), em vigor a partir de 2013-09-02
 
 > Alterado pelo/a Artigo 80.º do/a [Lei n.º 29/2009 - Diário da República n.º 123/2009, Série I de 2009-06-29](https://diariodarepublica.pt/dr/detalhe/lei/29-2009-491936), em vigor a partir de 2010-07-18
 

@@ -1,10 +1,12 @@
 ###### Artigo 145.º — (Impugnação judicial)
 
-1 - Tendo o recurso hierárquico sido julgado improcedente ou não tendo a decisão sido proferida no prazo legal, o interessado pode ainda impugnar judicialmente a decisão de qualificação do acto de registo.
+1 - Tendo o recurso hierárquico sido julgado improcedente, o interessado pode ainda impugnar judicialmente a decisão de qualificação do ato de registo.
 
 2 - A impugnação judicial é proposta mediante apresentação do requerimento no serviço de registo competente, no prazo de 20 dias a contar da data da notificação da decisão que tiver julgado improcedente o recurso hierárquico.
 
 3 - O processo é remetido ao tribunal no prazo de cinco dias, instruído com o de recurso hierárquico.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 125/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2013-499550), em vigor a partir de 2013-09-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 116/2008 - Diário da República n.º 128/2008, Série I de 2008-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2008-456492), em vigor a partir de 2008-07-21
 

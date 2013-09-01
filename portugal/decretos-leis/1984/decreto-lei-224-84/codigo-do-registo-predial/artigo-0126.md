@@ -6,7 +6,9 @@
 
 3 - Os registos de outros factos que venham a ser efectuados e que dependam, directa ou indirectamente, da rectificação pendente estão sujeitos ao regime de provisoriedade previsto na alínea b) do n.º 2 do artigo 92.º, sendo-lhes aplicável, com as adaptações necessárias, os n.os 6 a 8 do mesmo artigo.
 
-4 - O averbamento da pendência é oficiosamente cancelado mediante decisão definitiva que indefira a rectificação ou declare findo o processo.
+4 - O averbamento da pendência é oficiosamente cancelado mediante decisão definitiva que indefira a retificação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 125/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2013-499550), em vigor a partir de 2013-09-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 116/2008 - Diário da República n.º 128/2008, Série I de 2008-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2008-456492), em vigor a partir de 2008-07-21
 

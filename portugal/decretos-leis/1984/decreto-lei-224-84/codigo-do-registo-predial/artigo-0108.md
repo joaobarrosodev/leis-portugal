@@ -12,13 +12,15 @@ d) Residência habitual ou domicílio profissional;
 
 e) Número de identificação fiscal.
 
-2 - Relativamente aos apresentantes dos pedidos de registo, são recolhidos os dados referidos nas alíneas a) e d) do número anterior e ainda os seguintes:
+2 - Relativamente aos apresentantes dos pedidos de registo, são recolhidos os dados referidos nas alíneas a), d) e e) do número anterior e ainda os seguintes:
 
 a) Número do documento de identificação ou da cédula profissional;
 
 b) Número de identificação bancária, se disponibilizado pelo apresentante.
 
 3 - São ainda recolhidos quaisquer outros dados referentes à situação jurídica dos prédios.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 125/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2013-499550), em vigor a partir de 2013-09-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 116/2008 - Diário da República n.º 128/2008, Série I de 2008-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2008-456492), em vigor a partir de 2008-07-21
 

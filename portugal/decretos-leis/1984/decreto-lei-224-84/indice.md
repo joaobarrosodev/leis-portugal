@@ -56,7 +56,7 @@
 
 [Artigo 8.º-C — Prazos para promover o registo](codigo-do-registo-predial/artigo-0008-c.md)
 
-[Artigo 8.º-D — Incumprimento da obrigação de registar](codigo-do-registo-predial/artigo-0008-d.md)
+[Artigo 8.º-D — Cumprimento tardio da obrigação de registar](codigo-do-registo-predial/artigo-0008-d.md)
 
 [Artigo 9.º — (Legitimação de direitos sobre imóveis)](codigo-do-registo-predial/artigo-0009.md)
 
@@ -79,6 +79,8 @@
 [Artigo 16.º — (Causas de nulidade)](codigo-do-registo-predial/artigo-0016.md)
 
 [Artigo 16.º-A — Confirmação](codigo-do-registo-predial/artigo-0016-a.md)
+
+[Artigo 16.º-B — Invocação da falsidade dos documentos](codigo-do-registo-predial/artigo-0016-b.md)
 
 [Artigo 17.º — (Declaração da nulidade)](codigo-do-registo-predial/artigo-0017.md)
 
@@ -166,7 +168,7 @@
 
 [Artigo 41.º-B — Modalidades do pedido](codigo-do-registo-predial/artigo-0041-b.md)
 
-[Artigo 41.º-C — Pedido de registo por via electrónica e por telecópia](codigo-do-registo-predial/artigo-0041-c.md)
+[Artigo 41.º-C — Pedido de registo por via eletrónica](codigo-do-registo-predial/artigo-0041-c.md)
 
 [Artigo 41.º-D — Pedido de registo pelo correio](codigo-do-registo-predial/artigo-0041-d.md)
 
@@ -182,6 +184,10 @@
 
 [Artigo 43.º — (Prova documental)](codigo-do-registo-predial/artigo-0043.md)
 
+[Artigo 43.º-A — Prova do direito estrangeiro](codigo-do-registo-predial/artigo-0043-a.md)
+
+[Artigo 43.º-B — Documentos arquivados eletronicamente](codigo-do-registo-predial/artigo-0043-b.md)
+
 [Artigo 44.º — (Menções obrigatórias)](codigo-do-registo-predial/artigo-0044.md)
 
 [Artigo 45.º — (Forma das declarações para registo)](codigo-do-registo-predial/artigo-0045.md)
@@ -195,6 +201,8 @@
 [Artigo 48.º — Penhora](codigo-do-registo-predial/artigo-0048.md)
 
 [Artigo 48.º-A — Aquisição por venda em processo judicial](codigo-do-registo-predial/artigo-0048-a.md)
+
+[Artigo 48.º-B — Conversão da penhora em hipoteca](codigo-do-registo-predial/artigo-0048-b.md)
 
 [Artigo 49.º — (Aquisição em comunhão hereditária)](codigo-do-registo-predial/artigo-0049.md)
 
@@ -466,9 +474,15 @@
 
 [Artigo 130.º — (Instrução e decisão)](codigo-do-registo-predial/artigo-0130.md)
 
-[Artigo 131.º — (Impugnação judicial)](codigo-do-registo-predial/artigo-0131.md)
+[Artigo 131.º — Recurso hierárquico e impugnação judicial](codigo-do-registo-predial/artigo-0131.md)
 
-[Artigo 132.º — (Decisão do recurso)](codigo-do-registo-predial/artigo-0132.md)
+[Artigo 131.º-A — Tramitação subsequente](codigo-do-registo-predial/artigo-0131-a.md)
+
+[Artigo 131.º-B — Decisão do recurso hierárquico](codigo-do-registo-predial/artigo-0131-b.md)
+
+[Artigo 131.º-C — Impugnação judicial](codigo-do-registo-predial/artigo-0131-c.md)
+
+[Artigo 132.º — Decisão da impugnação judicial](codigo-do-registo-predial/artigo-0132.md)
 
 [Artigo 132.º-A — Recurso para o tribunal da Relação](codigo-do-registo-predial/artigo-0132-a.md)
 
@@ -496,9 +510,9 @@
 
 ## Título VII — Da impugnação das decisões do conservador
 
-[Artigo 140.º — (Admissibilidade do recurso)](codigo-do-registo-predial/artigo-0140.md)
+[Artigo 140.º — Admissibilidade da impugnação](codigo-do-registo-predial/artigo-0140.md)
 
-[Artigo 141.º — (Prazos)](codigo-do-registo-predial/artigo-0141.md)
+[Artigo 141.º — Prazos e legitimidade](codigo-do-registo-predial/artigo-0141.md)
 
 [Artigo 142.º — (Interposição de recurso hierárquico e de impugnação judicial)](codigo-do-registo-predial/artigo-0142.md)
 
@@ -518,7 +532,7 @@
 
 [Artigo 147.º-B — Direito subsidiário](codigo-do-registo-predial/artigo-0147-b.md)
 
-[Artigo 147.º-C — Impugnação da conta dos actos e da recusa de passagem de certidões](codigo-do-registo-predial/artigo-0147-c.md)
+[Artigo 147.º-C — Impugnação da recusa de emissão de certidões](codigo-do-registo-predial/artigo-0147-c.md)
 
 [Artigo 148.º — (Efeitos da impugnação)](codigo-do-registo-predial/artigo-0148.md)
 
@@ -528,13 +542,19 @@
 
 [Artigo 150.º — (Emolumentos)](codigo-do-registo-predial/artigo-0150.md)
 
-[Artigo 151.º — (Pagamento dos emolumentos e taxas)](codigo-do-registo-predial/artigo-0151.md)
+[Artigo 151.º — Pagamento das quantias devidas](codigo-do-registo-predial/artigo-0151.md)
 
 [Artigo 152.º — (Isenções)](codigo-do-registo-predial/artigo-0152.md)
 
 [Artigo 153.º — (Responsabilidade civil e criminal)](codigo-do-registo-predial/artigo-0153.md)
 
 [Artigo 153.º-A — Tramitação electrónica](codigo-do-registo-predial/artigo-0153-a.md)
+
+[Artigo 154.º — Notificações](codigo-do-registo-predial/artigo-0154.md)
+
+[Artigo 155.º — Contagem dos prazos](codigo-do-registo-predial/artigo-0155.md)
+
+[Artigo 156.º — Direito subsidiário](codigo-do-registo-predial/artigo-0156.md)
 
 [Assinatura](codigo-do-registo-predial/assinatura.md)
 

@@ -32,7 +32,7 @@ n) As alterações às operações de transformação fundiária.
 
 a) As providências decretadas nos procedimentos cautelares registados;
 
-b) A conversão do arresto em penhora;
+b) A conversão do arresto em penhora ou da penhora em hipoteca;
 
 c) A decisão final das acções inscritas;
 
@@ -49,6 +49,8 @@ g) O cancelamento total ou parcial dos registos.
 4 - A conversão em definitiva da inscrição de acção em que se julgue modificado ou extinto um facto registado, ou se declare nulo ou anulado um registo, determina o correspondente averbamento oficioso de alteração ou cancelamento.
 
 5 - A inscrição de aquisição, em processo de execução ou de insolvência, de bens penhorados ou apreendidos determina o averbamento oficioso de cancelamento dos registos dos direitos reais que caducam nos termos do n.º 2 do artigo 824.º do Código Civil.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 125/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2013-499550), em vigor a partir de 2013-09-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 116/2008 - Diário da República n.º 128/2008, Série I de 2008-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2008-456492), em vigor a partir de 2008-07-21
 

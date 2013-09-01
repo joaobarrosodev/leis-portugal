@@ -4,7 +4,7 @@
 
 a) A identidade dos sujeitos, nos termos da alínea e) do n.º 1 do artigo 93.º;
 
-b) O número da descrição dos prédios ou as menções necessárias à sua descrição;
+b) O número da descrição dos prédios ou as menções necessárias à sua descrição, bem como a indicação do número, data de emissão e entidade emitente das certidões de registo que tenham sido apresentadas ou, no caso de certidão permanente, a indicação do respetivo código de acesso;
 
 c) A indicação do registo prévio a que se refere o n.º 1 do artigo 9.º ou do modo como foi comprovada a urgência prevista na alínea c) do n.º 2 do mesmo artigo;
 
@@ -19,6 +19,8 @@ f) (Revogada);
 3 — Se o prédio não estiver descrito, deve ser comprovada essa circunstância por certidão passada pela conservatória com antecedência não superior a três meses.
 
 4 — Da certidão dos actos referidos no n.o 1, passada para fins de registo, devem constar todos os elementos aí previstos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 125/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2013-499550), em vigor a partir de 2013-09-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 116/2008 - Diário da República n.º 128/2008, Série I de 2008-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2008-456492), em vigor a partir de 2008-07-21
 

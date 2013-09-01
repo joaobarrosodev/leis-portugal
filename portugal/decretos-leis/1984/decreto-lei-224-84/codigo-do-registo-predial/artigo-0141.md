@@ -1,8 +1,14 @@
-###### Artigo 141.º — (Prazos)
+###### Artigo 141.º — Prazos e legitimidade
 
-1 - O prazo para a interposição da impugnação judicial é de 30 dias a contar da notificação a que se refere o artigo 71.º
+1 - O prazo para a interposição de recurso hierárquico ou de impugnação judicial é de 30 dias a contar da notificação a que se refere o artigo 71.º.
 
 2 - (Revogado).
+
+3 - A interposição da impugnação judicial faz precludir o direito de interpor recurso hierárquico e equivale à desistência deste, quando já interposto.
+
+4 - Tem legitimidade para interpor recurso hierárquico ou impugnação judicial o apresentante do registo ou a pessoa que por ele tenha sido representada.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 125/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2013-499550), em vigor a partir de 2013-09-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 116/2008 - Diário da República n.º 128/2008, Série I de 2008-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2008-456492), em vigor a partir de 2008-07-21
 
