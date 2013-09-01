@@ -39,3 +39,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-12-17 | DIRETIVA 2012/38/UE e mais 4 atos |
 | 2013-03-14 | DIRETIVA 2013/3/UE e mais 4 atos |
 | 2013-08-20 | DIRETIVA 2013/27/UE e mais 2 atos |
+| 2013-09-01 | leis-portugal (ato por identificar) |
