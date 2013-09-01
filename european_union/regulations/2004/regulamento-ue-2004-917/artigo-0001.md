@@ -1,30 +1,30 @@
 ###### Artigo 1.º
 
-Os programas nacionais referidos no artigo 105.º do Regulamento (CE) n.º 1234/2007 ([^4^](http://publications.europa.eu/resource/cellar/326249e1-1e8a-4e7a-a8bb-2303c41efe78.0018.03/DOC_1#E0004)) do Conselho (a seguir designados «programas apícolas») devem incluir:
+Os programas nacionais referidos no artigo 105.º do Regulamento (CE) n.º 1234/2007 ([^4^](http://publications.europa.eu/resource/cellar/efa788ec-3b16-4829-9901-238c033f861f.0019.03/DOC_1#E0004)) do Conselho (a seguir designados «programas apícolas») devem incluir:
 
 a) A descrição da situação do setor, de forma a permitir atualizar regularmente os dados estruturais constantes do estudo a que se refere o artigo 107.º do Regulamento (CE) nº 1234/2007, nomeadamente:
 
 i) o número total de apicultores,
 
-ii) o número de apicultores profissionais com mais de 150 colmeias cada,
+iii) o número de apicultores profissionais com mais de 150 colmeias cada,
 
 iii) o número total de colmeias,
 
 iv) a produção de mel,
 
-v) a lista dos objetivos do programa;
+iv) a lista dos objetivos do programa;
 
 b) A descrição precisa das ações, com uma estimativa dos custos e um plano de financiamento aos níveis nacional e regional, discriminado por exercício anual, em função das rubricas seguintes:
 
-i) assistência técnica aos apicultores,
+ii) assistência técnica aos apicultores,
 
-ii) combate à varroose,
+iii) combate à varroose,
 
 iii) racionalização da transumância,
 
 iv) análise do mel,
 
-v) repovoamento do efetivo apícola,
+iv) repovoamento do efetivo apícola,
 
 vi) programas de investigação aplicada;
 

@@ -2,6 +2,8 @@
 
 1. Os Estados-Membros comunicarão à Comissão os programas antes de 15 de Abril do primeiro ano do período trienal abrangido pelo programa.
 
-2. Os exercícios anuais do programa apícola são fixados de 16 de Outubro de cada ano a 15 de Outubro do ano seguinte.
+2. Cada ano do programa apícola («ano apícola») decorre durante 12 meses consecutivos, de 1 de setembro a 31 de agosto.
 
-3. [**►M3**](http://publications.europa.eu/resource/celex/32007R0811) As acções dos programas apícolas, previstas para cada ano do período trienal, deverão ser executadas na íntegra antes de 31 de Agosto do exercício anual a que dizem respeito.**◄** Os pagamentos atinentes deverão efectuar-se durante o exercício.
+3. As ações dos programas apícolas previstas para cada ano apícola devem ser executadas na íntegra durante o ano apícola em causa.
+
+Os pagamentos relativos às medidas executadas durante cada ano apícola devem ser efetuados durante o período de doze meses com início em 16 de outubro desse ano apícola e termo em 15 de outubro do ano seguinte.
