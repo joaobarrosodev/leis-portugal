@@ -1,6 +1,6 @@
 ###### Artigo 508.º — Consequências do não comparecimento da testemunha
 
-1 - Findo o prazo a que alude o n.º 2 do artigo 598.º, assiste ainda à parte a faculdade de substituir testemunhas nos casos previstos no número seguinte; a substituição deve ser requerida logo que a parte tenha conhecimento do facto que a determina.
+1 - Findo o prazo a que alude o n.º 2 do artigo 598.º, assiste ainda à parte a faculdade de substituir testemunhas nos casos previstos no n.º 3; a substituição deve ser requerida logo que a parte tenha conhecimento do facto que a determina.
 
 2 - A falta de testemunha não constitui motivo de adiamento dos outros atos de produção de prova, sendo as testemunhas presentes ouvidas, mesmo que tal implique alteração da ordem referida na primeira parte do n.º 1 do artigo 512.º.
 
@@ -15,3 +15,5 @@ c) Se faltar sem motivo justificado e não for encontrada para vir depor nos ter
 4 - O juiz ordena que a testemunha que sem justificação tenha faltado compareça sob custódia, sem prejuízo da multa aplicável, que é logo fixada em ata.
 
 5 - A sanção referida no número anterior não é aplicada à testemunha faltosa quando o julgamento seja adiado por razão diversa da respetiva falta, desde que a parte se comprometa a apresentá-la no dia designado para a realização da audiência.
+
+> Rectificado pelo/a [Declaração de Retificação n.º 36/2013 - Diário da República n.º 154/2013, Série I de 2013-08-12](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/36-2013-499191), em vigor a partir de 2013-09-01, produz efeitos a partir de 2013-09-01

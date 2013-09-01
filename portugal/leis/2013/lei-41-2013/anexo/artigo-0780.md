@@ -10,7 +10,7 @@ a) Identifica o executado, indicando o seu nome, domicílio ou sede e, em altern
 
 b) Determina o limite da penhora, expresso em euros, calculado de acordo com o n.º 3 do artigo 735.º.
 
-4 - Salvo o disposto no n.º 9, as quantias bloqueadas só podem ser movimentadas pelo agente de execução.
+4 - Salvo o disposto no n.º 10, as quantias bloqueadas só podem ser movimentadas pelo agente de execução.
 
 5 - Sendo vários os titulares do depósito, o bloqueio incide sobre a quota-parte do executado na conta comum, presumindo-se que as quotas são iguais.
 
@@ -45,3 +45,5 @@ b) Operações de débito decorrentes da apresentação a pagamento, em data ant
 13 - Findo o prazo de oposição, se esta não tiver sido deduzida, ou julgada a oposição improcedente, o agente de execução entrega ao exequente as quantias penhoradas que não garantam crédito reclamado, até ao valor da dívida exequenda, depois de descontado o montante relativo a despesas de execução referido no n.º 3 do artigo 735.º.
 
 14 - Os números anteriores aplicam-se, com as necessárias adaptações, à penhora de valores mobiliários, escriturais ou titulados, integrados em sistema centralizado, registados ou depositados em intermediário financeiro ou registados junto do respetivo emitente.
+
+> Rectificado pelo/a [Declaração de Retificação n.º 36/2013 - Diário da República n.º 154/2013, Série I de 2013-08-12](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/36-2013-499191), em vigor a partir de 2013-09-01, produz efeitos a partir de 2013-09-01

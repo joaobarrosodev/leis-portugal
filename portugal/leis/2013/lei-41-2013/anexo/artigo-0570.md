@@ -8,8 +8,10 @@
 
 4 - Após a verificação, por qualquer meio, do decurso do prazo referido no n.º 2, sem que o documento aí mencionado tenha sido junto ao processo, a secretaria notifica o réu para os efeitos previstos no número anterior.
 
-5 - Findos os articulados e sem prejuízo do prazo concedido no n.º 3, se não tiver sido junto o documento comprovativo do pagamento da taxa de justiça devida e da multa por parte do réu, ou não tiver sido efetuada a comprovação desse pagamento, o juiz profere despacho nos termos da alínea c) do n.º 1 do artigo 590.º, convidando o réu a proceder, no prazo de 10 dias, ao pagamento da taxa de justiça e da multa em falta, acrescida de multa de valor igual ao da taxa de justiça inicial, com o limite mínimo de 5 UC e máximo de 15 UC.
+5 - Findos os articulados e sem prejuízo do prazo concedido no n.º 3, se não tiver sido junto o documento comprovativo do pagamento da taxa de justiça devida e da multa por parte do réu, ou não tiver sido efetuada a comprovação desse pagamento, o juiz profere despacho nos termos da alínea c) do n.º 2 do artigo 590.º, convidando o réu a proceder, no prazo de 10 dias, ao pagamento da taxa de justiça e da multa em falta, acrescida de multa de valor igual ao da taxa de justiça inicial, com o limite mínimo de 5 UC e máximo de 15 UC.
 
 6 - Se, no termo do prazo concedido no número anterior, o réu persistir na omissão, o tribunal determina o desentranhamento da contestação.
 
 7 - Não sendo efetuado o pagamento omitido, não é devida qualquer multa.
+
+> Rectificado pelo/a [Declaração de Retificação n.º 36/2013 - Diário da República n.º 154/2013, Série I de 2013-08-12](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/36-2013-499191), em vigor a partir de 2013-09-01, produz efeitos a partir de 2013-09-01

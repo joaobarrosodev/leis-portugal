@@ -22,6 +22,8 @@ e) Alegações orais, nas quais os advogados exponham as conclusões, de facto e
 
 6 - O advogado pode ser interrompido pelo juiz ou pelo advogado da parte contrária, mas, neste caso, só com o seu consentimento e o do juiz, devendo a interrupção ter sempre por fim o esclarecimento ou retificação de qualquer afirmação.
 
-7 - O juiz pode, em qualquer momento, antes das alegações orais, durante os mesmos ou depois de findos, ouvir o técnico designado.
+7 -O juiz pode, em qualquer momento, antes das alegações orais, durante as mesmas ou depois de findas, ouvir o técnico designado.
 
 8 - O juiz pode, nos casos em que tal se justifique, alterar a ordem de produção de prova referida no n.º 3; pode ainda o juiz, quando o considere conveniente para a descoberta da verdade, determinar a audição em simultâneo, sobre determinados factos, de testemunhas de ambas as partes.
+
+> Rectificado pelo/a [Declaração de Retificação n.º 36/2013 - Diário da República n.º 154/2013, Série I de 2013-08-12](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/36-2013-499191), em vigor a partir de 2013-09-01, produz efeitos a partir de 2013-09-01

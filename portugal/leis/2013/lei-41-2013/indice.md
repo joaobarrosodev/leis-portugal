@@ -18,6 +18,8 @@
 
 [Artigo 8.º — Entrada em vigor](artigo-0008.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — CÓDIGO DE PROCESSO CIVIL
 
 ## Livro I — Da ação, das partes e do tribunal
@@ -2592,6 +2594,8 @@
 
 [Artigo 1081.º — Decisão](anexo/artigo-1081.md)
 
+## Livro VI — Do tribunal arbitral necessário
+
 [Artigo 1082.º — Regime do julgamento arbitral necessário](anexo/artigo-1082.md)
 
 [Artigo 1083.º — Nomeação dos árbitros - Árbitro de desempate](anexo/artigo-1083.md)
@@ -2599,5 +2603,3 @@
 [Artigo 1084.º — Substituição dos árbitros - Responsabilidade dos remissos](anexo/artigo-1084.md)
 
 [Artigo 1085.º — Aplicação das disposições relativas ao tribunal arbitral voluntário](anexo/artigo-1085.md)
-
-## Livro VI — Do tribunal arbitral necessário

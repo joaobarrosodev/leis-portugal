@@ -1,6 +1,6 @@
 ###### Artigo 591.º — Audiência prévia
 
-1 - Concluídas as diligências resultantes do preceituado no n.º 1 do artigo anterior, se a elas houver lugar, é convocada audiência prévia, a realizar num dos 30 dias subsequentes, destinada a algum ou alguns dos fins seguintes:
+1 - Concluídas as diligências do preceituado no n.º 2 do artigo anterior, se a elas houver lugar, é convocada audiência prévia, a realizar num dos 30 dias subsequentes, destinada a algum ou alguns dos fins seguintes:
 
 a) Realizar tentativa de conciliação, nos termos do artigo 594.º;
 
@@ -21,3 +21,5 @@ g) Programar, após audição dos mandatários, os atos a realizar na audiência
 3 - Não constitui motivo de adiamento a falta das partes ou dos seus mandatários.
 
 4 - A audiência prévia é, sempre que possível, gravada, aplicando-se, com as necessárias adaptações, o disposto no artigo 155.º.
+
+> Rectificado pelo/a [Declaração de Retificação n.º 36/2013 - Diário da República n.º 154/2013, Série I de 2013-08-12](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/36-2013-499191), em vigor a partir de 2013-09-01, produz efeitos a partir de 2013-09-01

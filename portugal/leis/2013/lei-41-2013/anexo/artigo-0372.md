@@ -8,4 +8,6 @@ b) Deduzir oposição, quando pretenda alegar factos ou produzir meios de prova 
 
 2 - O requerido pode impugnar, por qualquer dos meios referidos no número anterior, a decisão que tenha invertido o contencioso.
 
-3 - No caso a que se refere a alínea b) do n.º 1, o juiz decide da manutenção, redução ou revogação da providência anteriormente decretada, cabendo recurso desta decisão, e, se for o caso, da manutenção ou revogação da inversão do contencioso; qualquer das decisões constitui complemento e parte integrante da inicialmente preferida.
+3 - No caso a que se refere a alínea b) do n.º 1, o juiz decide da manutenção, redução ou revogação da providência anteriormente decretada, cabendo recurso desta decisão, e, se for o caso, da manutenção ou revogação da inversão do contencioso; qualquer das decisões constitui complemento e parte integrante da inicialmente proferida.
+
+> Rectificado pelo/a [Declaração de Retificação n.º 36/2013 - Diário da República n.º 154/2013, Série I de 2013-08-12](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/36-2013-499191), em vigor a partir de 2013-09-01, produz efeitos a partir de 2013-09-01
