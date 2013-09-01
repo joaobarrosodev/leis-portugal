@@ -10,4 +10,8 @@
 
 5 - Nas residências oficiais do Estado são observados os dias feriados a definir pelo chefe de missão diplomática no início do ano civil e após audição dos trabalhadores, de entre os dias feriados locais e os dias feriados portugueses, de modo a perfazer o mesmo número de feriados estabelecidos para os demais trabalhadores em funções públicas.
 
-6 - A atividade laboral dos trabalhadores das residências oficiais do Estado é objeto de controlo de assiduidade e de cumprimento de horário, nos termos consagrados no RCTFP.
+6 - Sem prejuízo do disposto no número anterior, sob proposta do chefe de missão, pode o membro do Governo responsável pela área dos negócios estrangeiros, através de despacho fundamentado, e considerando o interesse para a representação externa do Estado Português, bem como a conveniência do serviço, autorizar o gozo de feriados locais que excedam o número estabelecido para os demais trabalhadores em funções públicas, sendo aqueles objeto de compensação em regime de banco de horas, a regular por instrumento de regulamentação coletiva de trabalho.
+
+7 - A atividade laboral dos trabalhadores das residências oficiais do Estado é objeto de controlo de assiduidade e de cumprimento de horário, nos termos consagrados no RCTFP.
+
+> Alterado pelo/a [Lei n.º 66/2013 - Diário da República n.º 164/2013, Série I de 2013-08-27](https://diariodarepublica.pt/dr/detalhe/lei/66-2013-499524), em vigor a partir de 2013-09-01
