@@ -8,7 +8,7 @@
 
 ### Capítulo II — Pedido de registo predial
 
-[Artigo 2.º — Pedido presencial, por via postal e por via imediata](artigo-0002.md)
+[Artigo 2.º — Pedido presencial e por via postal](artigo-0002.md)
 
 [Artigo 3.º — Elementos do pedido de registo](artigo-0003.md)
 
@@ -33,3 +33,5 @@
 ### Capítulo V — Disposição final
 
 [Artigo 11.º — Entrada em vigor](artigo-0011.md)
+
+[Assinatura](assinatura.md)

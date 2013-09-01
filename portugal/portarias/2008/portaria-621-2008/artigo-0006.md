@@ -13,3 +13,5 @@
 6 - Os advogados, as câmaras de comércio e indústria, os notários e os solicitadores requerentes do registo por telecópia devem manter arquivados os originais do requerimento e dos documentos transmitidos.
 
 7 - O pedido de registo predial efectuado por telecópia deve ainda respeitar o disposto no n.º 2 do artigo 2.º, no artigo 3.º, nos n.os 1 a 4 do artigo 4.º e no artigo 5.º
+
+> Revogado pelo/a Artigo 6.º do/a [Portaria n.º 283/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/portaria/283-2013-499548), em vigor a partir de 2013-09-01
