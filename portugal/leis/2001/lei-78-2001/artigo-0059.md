@@ -4,4 +4,8 @@
 
 2 - As testemunhas não são notificadas, incumbindo às partes apresentá-las na audiência de julgamento.
 
-3 - Requerida a prova pericial, cessa a competência do julgado de paz, remetendo-se os autos ao tribunal competente para aí prosseguirem os seus termos, com aproveitamento dos actos já praticados.
+3 - Requerida a prova pericial e ouvida a parte contrária, se o juiz de paz entender que a diligência é pertinente ou não dilatória, manda remeter os autos ao tribunal de 1.ª instância competente, para a produção da prova necessária.
+
+4 - Produzida a prova pericial, são os autos devolvidos ao julgado de paz onde a ação corria termos para aí prosseguir o julgamento da causa.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 54/2013 - Diário da República n.º 146/2013, Série I de 2013-07-31](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), em vigor a partir de 2013-09-01

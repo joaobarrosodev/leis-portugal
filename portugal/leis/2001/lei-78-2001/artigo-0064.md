@@ -1,15 +1,9 @@
-###### Artigo 64.º — Projecto experimental
+###### Artigo 64.º — Rede dos julgados de paz
 
-1 - Até ao final do corrente ano o Governo criará e providenciará a instalação de julgados de paz, como projectos experimentais, no âmbito dos seguintes municípios:
+1 - (Caducado).
 
-a) Lisboa;
+2 - Fica o Governo habilitado a estabelecer com os municípios ou com entidades públicas de reconhecido mérito a área de competência territorial dos julgados de paz.
 
-b) Oliveira do Bairro;
+3 - O Governo celebra com as autarquias ou com as entidades públicas de reconhecido mérito protocolos relativos às instalações, equipamentos e pessoal de apoio necessários à instalação e ao funcionamento dos julgados de paz.
 
-c) Seixal;
-
-d) Vila Nova de Gaia.
-
-2 - Fica o Governo habilitado a estabelecer, no âmbito dos municípios estabelecidos no número anterior, a freguesia ou freguesias que integrem a área de competência territorial dos julgados de paz.
-
-3 - O Governo celebrará com as autarquias da área ou áreas das circunscrições previstas nos números anteriores protocolos relativos às instalações, equipamentos e pessoal de apoio necessários à instalação dos projectos experimentais.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 54/2013 - Diário da República n.º 146/2013, Série I de 2013-07-31](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), em vigor a partir de 2013-09-01

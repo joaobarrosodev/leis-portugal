@@ -1,13 +1,15 @@
 ###### Artigo 53.º — Mediação
 
-1 - A mediação tem por principal objectivo proporcionar às partes a possibilidade de resolverem as suas divergências de forma amigável e concertada.
+1 - Ao processo de mediação é aplicável o disposto na Lei da Mediação, aprovada pela Lei n.º 29/2013, de 19 de abril, com as especificidades previstas na presente lei.
 
-2 - O processo de mediação é conduzido pelo mediador em cooperação com as partes.
+2 - (Revogado).
 
-3 - O mediador pode, com autorização das partes, ter encontros separados com cada uma delas, para clarificar as questões e buscar diferentes possibilidades de acordo.
+3 - (Revogado).
 
-4 - As pessoas colectivas devem fazer-se representar por mandatários com poderes especiais para desistir, confessar ou transigir.
+4 - (Revogado).
 
-5 - As partes podem ser assistidas por advogados, peritos, técnicos ou outras pessoas nomeadas.
+5 - (Revogado).
 
-6 - Cabe ao mediador avaliar do andamento das sessões e decidir da necessidade da sua continuação, devendo conduzir a mediação de forma que esta se conclua em prazo adequado à natureza e complexidade do litígio em causa.
+6 - (Revogado).
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 54/2013 - Diário da República n.º 146/2013, Série I de 2013-07-31](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), em vigor a partir de 2013-09-01, produz efeitos a partir de 2013-05-19

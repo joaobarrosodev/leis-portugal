@@ -1,13 +1,15 @@
 ###### Artigo 33.º — Listas de mediadores
 
-1 - Em cada julgado de paz há uma lista contendo, por ordem alfabética, os nomes das pessoas habilitadas a exercer as funções de mediador e, bem assim, o endereço profissional respectivo.
+1 - Em cada julgado de paz há uma lista contendo, por ordem alfabética, os nomes das pessoas habilitadas a exercer as funções de mediador nesse julgado de paz e, bem assim, o respetivo endereço profissional.
 
 2 - As listas são anualmente actualizadas, por despacho do Ministro da Justiça, e publicadas no Diário da República.
 
-3 - A inscrição nas listas é efectuada a pedido dos interessados que preencham os requisitos previstos no artigo 31.º da presente lei.
+3 - A inscrição nas listas é efetuada automaticamente no seguimento de seleção no procedimento referido no artigo anterior.
 
 4 - A referida inscrição não investe os inscritos na qualidade de agente nem garante o pagamento de qualquer remuneração fixa por parte do Estado.
 
 5 - É excluído da lista o mediador que haja sido condenado ou pronunciado por crime doloso.
 
-6 - A fiscalização da actividade dos mediadores é feita por uma comissão a ser criada para o efeito por portaria do Ministro da Justiça.
+6 - A fiscalização da atividade dos mediadores que exerçam funções em julgados de paz é da competência do serviço do Ministério da Justiça definido por portaria do membro do Governo responsável pela área da justiça.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 54/2013 - Diário da República n.º 146/2013, Série I de 2013-07-31](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), em vigor a partir de 2013-09-01

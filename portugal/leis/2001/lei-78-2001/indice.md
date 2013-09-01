@@ -82,7 +82,7 @@
 
 [Artigo 31.º — Requisitos](artigo-0031.md)
 
-[Artigo 32.º — Selecção](artigo-0032.md)
+[Artigo 32.º — Seleção e reconhecimento de qualificações de mediadores](artigo-0032.md)
 
 [Artigo 33.º — Listas de mediadores](artigo-0033.md)
 
@@ -107,6 +107,8 @@
 #### Secção I — Disposições gerais
 
 [Artigo 41.º — Incidentes](artigo-0041.md)
+
+[Artigo 41.º-A — Procedimentos cautelares](artigo-0041-a.md)
 
 [Artigo 42.º — Distribuição dos processos](artigo-0042.md)
 
@@ -142,6 +144,10 @@
 
 [Artigo 56.º — Acordo](artigo-0056.md)
 
+#### Secção IV — Do julgamento
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 54/2013 - Diário da República n.º 146/2013, Série I de 2013-07-31](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), em vigor a partir de 2013-09-01
+
 [Artigo 57.º — Audiência de julgamento](artigo-0057.md)
 
 [Artigo 58.º — Efeitos das faltas](artigo-0058.md)
@@ -152,18 +158,24 @@
 
 [Artigo 61.º — Valor da sentença](artigo-0061.md)
 
+#### Secção V — Disposições finais
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 54/2013 - Diário da República n.º 146/2013, Série I de 2013-07-31](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), em vigor a partir de 2013-09-01
+
 [Artigo 62.º — Recursos](artigo-0062.md)
 
 [Artigo 63.º — Direito subsidiário](artigo-0063.md)
 
 ### Capítulo VII — Disposições finais e transitórias
 
-[Artigo 64.º — Projecto experimental](artigo-0064.md)
+[Artigo 64.º — Rede dos julgados de paz](artigo-0064.md)
 
-[Artigo 65.º — Conselho de acompanhamento](artigo-0065.md)
+[Artigo 65.º — Conselho dos Julgados de Paz](artigo-0065.md)
 
 [Artigo 66.º — Desenvolvimento do projecto](artigo-0066.md)
 
 [Artigo 67.º — Processos pendentes](artigo-0067.md)
 
 [Artigo 68.º — Entrada em vigor](artigo-0068.md)
+
+[Assinatura](assinatura.md)

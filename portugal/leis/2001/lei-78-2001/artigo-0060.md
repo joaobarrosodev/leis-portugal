@@ -15,3 +15,7 @@ e) O local e a data em que foi proferida;
 f) A identificação e a assinatura do juiz de paz que a proferiu.
 
 2 - A sentença é pessoalmente notificada às partes, imediatamente antes do encerramento da audiência de julgamento.
+
+3 - Nos processos em que sejam partes incapazes, incertos e ausentes, a sentença é notificada ao Ministério Público junto do tribunal judicial territorialmente competente.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 54/2013 - Diário da República n.º 146/2013, Série I de 2013-07-31](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), em vigor a partir de 2013-09-01

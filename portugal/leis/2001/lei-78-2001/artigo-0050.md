@@ -6,4 +6,6 @@
 
 3 - Verificada negativamente a vontade das partes, o mediador dá desse facto conhecimento ao juiz de paz, que designa data para a audiência de julgamento.
 
-4 - O mediador que procede à pré-mediação não deve intervir como mediador na fase subsequente.
+4 - (Revogado).
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 54/2013 - Diário da República n.º 146/2013, Série I de 2013-07-31](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), em vigor a partir de 2013-09-01
