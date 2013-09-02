@@ -558,7 +558,7 @@
 
 [Artigo 202.º-A — Menção da habilitação de herdeiros e do processo de inventário](anexo/artigo-0202-a.md)
 
-[Artigo 202.º-B — Comunicações a efectuar pelos tribunais, conservatórias e notários](anexo/artigo-0202-b.md)
+[Artigo 202.º-B — Comunicações a efetuar pelos tribunais e notários](anexo/artigo-0202-b.md)
 
 ##### Subsecção III — Óbitos ocorridos em hospitais, cadeias e estabelecimentos equivalentes
 
