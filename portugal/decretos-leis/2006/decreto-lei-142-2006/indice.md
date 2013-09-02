@@ -140,6 +140,8 @@
 
 ## Anexo IV — Marcação, identificação, registo e circulação de equídeos
 
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 123/2013 - Diário da República n.º 165/2013, Série I de 2013-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2013-499500), em vigor a partir de 2013-09-02
+
 [Artigo 1.º — Princípios gerais](anexo-iv/artigo-0001.md)
 
 [Artigo 2.º — Marcação](anexo-iv/artigo-0002.md)
