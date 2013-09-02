@@ -45,3 +45,5 @@
 [Artigo 14.º — Aplicação no tempo](artigo-0014.md)
 
 [Artigo 15.º — Entrada em vigor](artigo-0015.md)
+
+[Assinatura](assinatura.md)

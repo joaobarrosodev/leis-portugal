@@ -7,3 +7,5 @@
 3 - A comunicação deve ser efectuada via web, para o sítio electrónico da Inspecção-Geral de Finanças, que procede à divulgação de informação agregada, relativa a cada exercício.
 
 4 - O disposto no presente artigo não prejudica a aplicação de exigências específicas de publicidade previstas no regime jurídico que cria a subvenção.
+
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 64/2013 - Diário da República n.º 164/2013, Série I de 2013-08-27](https://diariodarepublica.pt/dr/detalhe/lei/64-2013-499522), em vigor a partir de 2013-09-02
