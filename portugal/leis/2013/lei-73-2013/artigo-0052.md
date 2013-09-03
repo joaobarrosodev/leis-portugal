@@ -1,0 +1,13 @@
+###### Artigo 52.º — Limite da dívida total
+
+1 - A dívida total de operações orçamentais do município, incluindo a das entidades previstas no artigo 54.º, não pode ultrapassar, em 31 de dezembro de cada ano, 1,5 vezes a média da receita corrente líquida cobrada nos três exercícios anteriores.
+
+2 - A dívida total de operações orçamentais do município engloba os empréstimos, tal como definidos no n.º 1 do artigo 49.º, os contratos de locação financeira e quaisquer outras formas de endividamento, por iniciativa dos municípios, junto de instituições financeiras, bem como todos os restantes débitos a terceiros decorrentes de operações orçamentais.
+
+3 - Sempre que um município:
+
+a) Não cumpra o limite previsto no n.º 1, deve reduzir, no exercício subsequente, pelo menos 10 % do montante em excesso, até que aquele limite seja cumprido, sem prejuízo do previsto na secção iii;
+
+b) Cumpra o limite previsto no n.º 1, só pode aumentar, em cada exercício, o valor correspondente a 20 % da margem disponível no início de cada um dos exercícios.
+
+4 - Para efeito de responsabilidade financeira, o incumprimento da obrigação prevista no número anterior é equiparado à ultrapassagem do limite previsto no n.º 1, nos termos e para os efeitos da Lei de Organização e Processo do Tribunal de Contas, aprovada pela Lei n.º 98/97, de 26 de agosto.
