@@ -1,0 +1,16 @@
+# Lei n.º 72/2013
+
+Décima terceira alteração ao Código da Estrada, aprovado pelo Decreto-Lei n.º 114/94, de 3 de maio, e primeira alteração
+
+- Identificador: `pt:dre:499526:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2013-116041830)
+- Registo no leis-portugal: `data/portugal/leis/2013/lei-72-2013.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2013-09-03 | Lei n.º 72/2013 |
