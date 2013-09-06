@@ -1,6 +1,6 @@
 ###### Artigo 20.º — Director técnico
 
-1 - A direção técnica da farmácia é assegurada, em permanência, durante o horário de trabalho, por farmacêutico diretor técnico, registado no INFARMED no prazo máximo de 10 dias após o início de funções, sem prejuízo do disposto no n.º 3.
+1 - Sem prejuízo do disposto no n.º 3, a direção técnica da farmácia é assegurada em permanência por farmacêutico diretor técnico, registado no INFARMED, I.P., no prazo máximo de 10 dias após o início de funções, não podendo haver acumulação destas com outras funções durante o horário de trabalho.
 
 2 - O director técnico é independente, técnica e deontologicamente, no exercício das respectivas funções, da proprietária da farmácia, sem prejuízo das situações de identidade entre a propriedade e a direcção técnica da farmácia.
 
@@ -19,5 +19,7 @@ c) Diretor ou responsável técnico, ou substituto deste, ao serviço de serviç
 d) Diretor ou responsável técnico, ou substituto deste, ao serviço de outra farmácia ou, quando não excecionado, de posto farmacêutico, ou de medicamentos, ou local de venda de medicamentos não sujeitos a receita médica.
 
 6 - A proprietária deve assegurar a veracidade do registo referido no n.º 3.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 128/2013 - Diário da República n.º 171/2013, Série I de 2013-09-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2013-499269), em vigor a partir de 2013-09-06, produz efeitos a partir de 2013-08-04
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 171/2012 - Diário da República n.º 148/2012, Série I de 2012-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/171-2012-179072), em vigor a partir de 2012-08-02

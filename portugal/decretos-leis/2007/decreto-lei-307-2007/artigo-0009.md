@@ -1,8 +1,8 @@
 ###### Artigo 9.º — Locais de dispensa de medicamentos
 
-1 - Sem prejuízo da possibilidade de apresentação do pedido por qualquer meio de comunicação, incluindo a página eletrónica na Internet de cada farmácia, a dispensa e entrega de medicamentos ao público só pode ser efetuada pelo pessoal da farmácia a que se referem os artigos 23.º e 24.º, nas instalações desta ou no domicílio do utente.
+1 - Por razões de proteção da saúde pública, e sem prejuízo da possibilidade de apresentação do pedido por qualquer meio de comunicação, incluindo a página eletrónica na Internet de cada farmácia, a dispensa e entrega de medicamentos ao público em território nacional só pode ser efetuada pelo pessoal da farmácia a que se referem os artigos 23.º e 24.º, nas instalações desta ou no domicílio do utente, incluindo os medicamentos não sujeitos a receita médica que dependam de dispensa exclusiva em farmácia.
 
-2 - A venda ao público de medicamentos não sujeitos a receita médica pode, ainda, ser efetuada pelos locais de venda de medicamentos não sujeitos a receita médica, de acordo com o respetivo regime jurídico, pelo pessoal desses locais de venda.
+2 - Pelas mesmas razões previstas no número anterior, a venda ao público de medicamentos não sujeitos a receita médica que não dependam de dispensa exclusiva em farmácia, só pode, adicionalmente, ser efetuada, em território nacional, pelo pessoal dos locais de venda de medicamentos não sujeitos a receita médica, de acordo com o respetivo regime jurídico.
 
 3 - A atividade de entrega de medicamentos ao domicílio nos termos dos números anteriores, ou a utilização de página eletrónica na Internet, depende de comunicação prévia ao INFARMED.
 
@@ -11,5 +11,7 @@
 5 - Nos casos previstos nos n.os 1 e 2, a prestação da informação necessária à adequada utilização do medicamento, bem como o registo de cada pedido de entrega ao domicílio, é da responsabilidade do diretor técnico da farmácia ou do responsável técnico do local de venda de medicamentos não sujeitos a receita médica, consoante o caso.
 
 6 - O disposto nos números anteriores é regulamentado por portaria do membro do Governo responsável pela área da saúde.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 128/2013 - Diário da República n.º 171/2013, Série I de 2013-09-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2013-499269), em vigor a partir de 2013-09-06, produz efeitos a partir de 2013-08-04
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 171/2012 - Diário da República n.º 148/2012, Série I de 2012-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/171-2012-179072), em vigor a partir de 2012-08-02

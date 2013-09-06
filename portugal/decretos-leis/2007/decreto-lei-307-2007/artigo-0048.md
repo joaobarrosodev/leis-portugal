@@ -2,9 +2,9 @@
 
 1 - Sem prejuízo das demais sanções que ao caso couberem, constitui contraordenação punível com coima de (euro) 2000 a (euro) 3740 ou de (euro) 2000 a (euro) 44 890, consoante o agente seja pessoa singular ou coletiva:
 
-a) A violação do dever de dispensa dos medicamentos, previsto no n.º 1 e no n.º 3 do artigo 6.º;
+a) A violação do dever de dispensa dos medicamentos, de acordo com as exigências aplicáveis, previsto nos n.os 1 a 3 do artigo 6.º;
 
-b) A violação do preceituado nos n.os 1 a 4 do artigo 9.º, ou a dispensa de medicamentos fora dos casos permitidos pela portaria a que se refere o n.º 6 do mesmo artigo;
+b) A violação do preceituado nos n.os 1 a 4 do artigo 9.º, ou a dispensa de medicamentos fora dos casos permitidos pela portaria a que se refere o n.º 6 do mesmo artigo, bem como a oferta ou venda à distância de medicamentos, através de serviços da sociedade da informação, fora dos casos permitidos pelo artigo 9.º-A;
 
 c) A detenção ou o exercício, em simultâneo, direta ou indiretamente, da propriedade, da exploração ou da gestão de mais de quatro farmácias, em violação do disposto no artigo 15.º;
 
@@ -35,6 +35,8 @@ a) A propriedade da farmácia pertencer a pessoa coletiva que não assuma a form
 b) As ações da sociedade comercial proprietária da farmácia, ou de sociedade que direta ou indiretamente participe no capital daquela, não serem nominativas, em violação do n.º 2 do artigo 14.º
 
 3 - A tentativa e a negligência são puníveis.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 128/2013 - Diário da República n.º 171/2013, Série I de 2013-09-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2013-499269), em vigor a partir de 2013-09-06, produz efeitos a partir de 2013-08-04
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 171/2012 - Diário da República n.º 148/2012, Série I de 2012-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/171-2012-179072), em vigor a partir de 2012-08-02
 

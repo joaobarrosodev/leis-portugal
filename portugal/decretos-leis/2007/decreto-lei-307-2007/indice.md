@@ -22,6 +22,8 @@
 
 [Artigo 9.º — Locais de dispensa de medicamentos](artigo-0009.md)
 
+[Artigo 9.º-A — Venda à distância de medicamentos ao público](artigo-0009-a.md)
+
 [Artigo 10.º — Acessibilidade de cidadãos portadores de deficiência](artigo-0010.md)
 
 [Artigo 11.º — Dever de sigilo](artigo-0011.md)
