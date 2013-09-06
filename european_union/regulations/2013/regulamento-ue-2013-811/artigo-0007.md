@@ -1,0 +1,3 @@
+###### Artigo 7.º — Revisão
+
+A Comissão deve rever o presente regulamento com base no progresso tecnológico o mais tardar cinco anos após a sua entrada em vigor. A revisão deve avaliar, nomeadamente, as eventuais alterações significativas na quota de mercado dos diferentes tipos de aquecedores no que respeita aos rótulos previstos nos pontos 1.2. e 2.2. do anexo III, a viabilidade e a utilidade de indicar a eficiência do aquecedor para além da eficiência das bombas de calor com base em estações de aquecimento normalizadas, a adequação das fichas e rótulos de sistema previstos nos pontos 3 e 4 do anexo III e nos pontos 5 e 6 do anexo IV e a conveniência de incluir os dispositivos passivos de recuperação de calor no âmbito do presente regulamento.
