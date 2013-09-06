@@ -27,3 +27,5 @@ f) Uma análise comparativa entre a organização fixada para o ciclo de estudos
 3 - O Ministro da Ciência, Tecnologia e Ensino Superior, sob proposta do director-geral do Ensino Superior, ouvidos o Conselho de Reitores das Universidades Portuguesas, o Conselho Coordenador dos Institutos Superiores Politécnicos e a Associação Portuguesa do Ensino Superior Privado, aprova, por despacho a publicar na 2.ª série do Diário da República, as regras técnicas, os prazos e um instrumento normalizado de apresentação dos pedidos de autorização de funcionamento.
 
 4 - São indeferidos liminarmente os pedidos que não se encontrem formalmente instruídos nos termos fixados pelos números anteriores.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 115/2013 - Diário da República n.º 151/2013, Série I de 2013-08-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2013-498487), em vigor a partir de 2013-09-06

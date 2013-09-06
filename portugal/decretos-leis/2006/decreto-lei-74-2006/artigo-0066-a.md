@@ -20,4 +20,6 @@ c) As medidas de estímulo à inserção na vida activa.
 
 7 - O relatório é elaborado para os anos lectivos de 2006-2007 a 2010-2011, inclusive, e é publicado no sítio da Internet do estabelecimento de ensino até 31 de Dezembro seguinte ao término do ano lectivo a que se reporta.
 
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 115/2013 - Diário da República n.º 151/2013, Série I de 2013-08-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2013-498487), em vigor a partir de 2013-09-06
+
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 107/2008 - Diário da República n.º 121/2008, Série I de 2008-06-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2008-456200), em vigor a partir de 2008-06-26

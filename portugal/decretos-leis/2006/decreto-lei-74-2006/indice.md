@@ -110,6 +110,10 @@
 
 [Artigo 45.º — Creditação](artigo-0045.md)
 
+[Artigo 45.º-A — Regras aplicáveis à creditação](artigo-0045-a.md)
+
+[Artigo 45.º-B — Formações não passíveis de creditação](artigo-0045-b.md)
+
 ### Capítulo VIII — Outras disposições
 
 [Artigo 46.º — Inscrição em unidades curriculares de ciclos de estudos subsequentes](artigo-0046.md)
@@ -134,9 +138,11 @@
 
 [Artigo 52.º — Acreditação](artigo-0052.md)
 
-[Artigo 53.º — Agência de acreditação](artigo-0053.md)
+[Artigo 53.º — Competência para a acreditação](artigo-0053.md)
 
 [Artigo 54.º — Entrada em funcionamento de um ciclo de estudos](artigo-0054.md)
+
+[Artigo 54.º-A — Procedimento de acreditação e registo de ciclos de estudos](artigo-0054-a.md)
 
 [Artigo 55.º — Modalidades de acreditação](artigo-0055.md)
 
@@ -146,9 +152,13 @@
 
 [Artigo 58.º — Intransmissibilidade](artigo-0058.md)
 
-[Artigo 59.º — Validade](artigo-0059.md)
+[Artigo 59.º — Validade da acreditação](artigo-0059.md)
 
-[Artigo 60.º — Cancelamento da acreditação](artigo-0060.md)
+[Artigo 59.º-A — Publicidade da acreditação e do registo](artigo-0059-a.md)
+
+[Artigo 60.º — Revogação da acreditação](artigo-0060.md)
+
+[Artigo 60.º-A — Tramitação desmaterializada](artigo-0060-a.md)
 
 ## Título IV — Adequação dos ciclos de estudos
 
@@ -208,13 +218,29 @@
 
 [Artigo 76.º — Regime aplicável às alterações](artigo-0076.md)
 
+[Artigo 76.º-A — Elementos caraterizadores de um ciclo de estudos](artigo-0076-a.md)
+
+[Artigo 76.º-B — Entrada em funcionamento das alterações](artigo-0076-b.md)
+
+[Artigo 76.º-C — Instrução do processo de registo](artigo-0076-c.md)
+
 [Artigo 77.º — Início de funcionamento](artigo-0077.md)
 
 [Artigo 78.º — Instrução dos processos de alteração](artigo-0078.md)
 
 [Artigo 79.º — Decisão sobre os processos de alteração](artigo-0079.md)
 
+[Artigo 79.º-A — Indeferimento liminar](artigo-0079-a.md)
+
+[Artigo 79.º-B — Prazo de decisão](artigo-0079-b.md)
+
+[Artigo 79.º-C — Prazo](artigo-0079-c.md)
+
 [Artigo 80.º — Publicação das alterações](artigo-0080.md)
+
+[Artigo 80.º-A — Cooperação administrativa](artigo-0080-a.md)
+
+[Artigo 80.º-B — Título de doutor honoris causa](artigo-0080-b.md)
 
 ## Título VII — Normas finais e transitórias
 

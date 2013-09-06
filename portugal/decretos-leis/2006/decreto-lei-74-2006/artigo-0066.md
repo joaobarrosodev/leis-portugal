@@ -11,3 +11,5 @@ b) Os necessários regimes de creditação na nova organização de estudos da f
 c) Que da sua aplicação não resulte um aumento da carga lectiva prevista na anterior organização.
 
 3 - A coexistência entre a nova organização de estudos e a anterior, se prevista nas regras de transição, não deve exceder um ano lectivo, podendo, excepcional e justificadamente, prolongar-se por mais um.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 115/2013 - Diário da República n.º 151/2013, Série I de 2013-08-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2013-498487), em vigor a partir de 2013-09-06.

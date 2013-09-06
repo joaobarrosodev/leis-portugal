@@ -15,3 +15,5 @@ d) Da fixação do número total de créditos, e consequente duração do ciclo 
 3 - A adequação deve ser realizada até ao final do ano lectivo de 2008-2009, inclusive, e nela participam, obrigatoriamente, docentes e alunos, designadamente através dos órgãos científico e pedagógico do estabelecimento de ensino e ou da unidade orgânica, conforme for o caso.
 
 4 - No ano lectivo de 2009-2010, todos os ciclos de estudos devem estar organizados de acordo com o regime jurídico fixado pelo presente decreto-lei.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 115/2013 - Diário da República n.º 151/2013, Série I de 2013-08-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2013-498487), em vigor a partir de 2013-09-06

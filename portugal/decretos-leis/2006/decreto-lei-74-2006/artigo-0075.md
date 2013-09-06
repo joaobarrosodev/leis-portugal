@@ -1,3 +1,5 @@
 ###### Artigo 75.º — Regime aplicável às alterações
 
-A alteração de planos de estudos e de outros elementos caracterizadores de um ciclo de estudos que não modifiquem os seus objectivos fica sujeita ao regime fixado pelo presente título.
+A alteração dos elementos caraterizadores de um ciclo de estudos, modificando ou não os seus objetivos, fica sujeita ao regime fixado pelo presente título.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 115/2013 - Diário da República n.º 151/2013, Série I de 2013-08-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2013-498487), em vigor a partir de 2013-09-06
