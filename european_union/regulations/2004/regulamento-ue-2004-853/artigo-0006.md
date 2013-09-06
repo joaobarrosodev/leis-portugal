@@ -24,9 +24,9 @@ d) Forem cumpridos os requisitos do artigo14.º do Regulamento (CE) n.º 854/200
 
 3. Os operadores das empresas do sector alimentar que importem produtos de origem animal devem assegurar que:
 
-a) Os produtos estejam disponíveis para controlo aquando da importação nos termos da Directiva 97/78/CE ([^20^](http://publications.europa.eu/resource/cellar/3e8fd9e8-4445-43b8-86fa-fa5c92a6cf6c.0018.04/DOC_1#E0020));
+a) Os produtos estejam disponíveis para controlo aquando da importação nos termos da Directiva 97/78/CE ([^20^](http://publications.europa.eu/resource/cellar/8d223ddc-b40e-11e3-86f9-01aa75ed71a1.0018.03/DOC_1#E0020));
 
-b) A importação cumpra os requisitos da Directiva 2002/99/CE ([^21^](http://publications.europa.eu/resource/cellar/3e8fd9e8-4445-43b8-86fa-fa5c92a6cf6c.0018.04/DOC_1#E0021));
+b) A importação cumpra os requisitos da Directiva 2002/99/CE ([^21^](http://publications.europa.eu/resource/cellar/8d223ddc-b40e-11e3-86f9-01aa75ed71a1.0018.03/DOC_1#E0021));
 
 c) As operações sob o seu controlo, após a importação, sejam efectuadas segundo os requisitos do anexo III.
 

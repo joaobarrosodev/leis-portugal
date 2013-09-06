@@ -1,4 +1,4 @@
-#### CAPÍTULO V: REGRAS SANITÁRIAS APLICÁVEIS AOS MOLUSCOS BIVALVES VIVOS
+### CAPÍTULO V: REGRAS SANITÁRIAS APLICÁVEIS AOS MOLUSCOS BIVALVES VIVOS
 
 Para além de garantir o cumprimento dos critérios microbiológicos adoptados nos termos do Regulamento (CE) n.º 852/2004, os operadores das empresas do sector alimentar devem assegurar que os moluscos bivalves vivos colocados no mercado para consumo humano satisfaçam as normas estabelecidas no presente capítulo.
 
@@ -12,6 +12,6 @@ b) Para as toxinas ASP («Amnesic Shellfish Poison»), 20 miligramas de ácido d
 
 c) Para o ácido ocadaico, dinofisistoxinas mais pectenotoxinas, 160 microgramas de equivalentes de ácido ocadaico por quilograma;
 
-d) Para as iessotoxinas, 1 miligrama de equivalente de iessotoxinas por quilograma;
+d) Para as iessotoxinas, 3,75 miligrama de equivalente de iessotoxinas por quilograma;
 
 e) Para os azaspirácidos, 160 microgramas de equivalentes de azaspirácidos por quilograma.
