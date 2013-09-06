@@ -40,12 +40,16 @@ b) A Agência, de todas as suspeitas de reações adversas graves ocorridas no t
 
 c) Mediante pedido nesse sentido, as mesmas suspeitas referidas na alínea anterior às autoridades nacionais competentes dos Estados membros nos quais o medicamento está autorizado.
 
-11 - Enquanto a Agência não puder garantir as funcionalidades da base de dados Eudravigilance, tal como descritas no artigo 24.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0726" title="Link para Regulamento da Comunidade Europeia">726/2004</a>, do Parlamento Europeu e do Conselho, de 31 de março de 2004, os titulares da autorização de introdução no mercado devem, no prazo de 90 dias, a contar do conhecimento, notificar o INFARMED, I.P., de todas as suspeitas de reações adversas não graves que ocorram em território nacional.
+11 - Enquanto a Agência não puder garantir as funcionalidades da base de dados Eudravigilance, tal como descritas no artigo 24.º do Regulamento (CE) n.º 726/2004, do Parlamento Europeu e do Conselho, de 31 de março de 2004, os titulares da autorização de introdução no mercado devem, notificar o INFARMED, I.P., mediante pedido deste nesse sentido, de todas as suspeitas de reações adversas não graves que ocorram em território nacional.
 
-12 - No caso previsto na alínea a) do n.º 10, é aplicável o disposto na alínea a) do n.º 6 do artigo 172.º do Decreto-Lei n.º 176/2006, de 30 de agosto, na redação dada pelo presente diploma.
+12 - No caso previsto na alínea a) do n.º 10, é aplicável o disposto na alínea a) do n.º 7 do artigo 172.º do Decreto-Lei n.º 176/2006, de 30 de agosto, na redação dada pelo Decreto-Lei n.º 128/2013, de 5 de setembro.
 
 13 - A obrigação imposta ao titular da autorização de introdução no mercado de transmitir à Agência relatórios periódicos de segurança nos termos do n.º 1 do artigo 173.º do Decreto-Lei n.º 176/2006, de 30 de agosto, na redação dada pelo presente diploma, apenas se aplica 12 meses após as funcionalidades do repositório terem sido estabelecidas e esse facto ter sido anunciado pela Agência.
 
 14 - Enquanto a Agência não estiver em condições de assegurar as funcionalidades do repositório dos relatórios periódicos de segurança, os titulares de autorizações de introdução no mercado apresentam os relatórios periódicos de segurança ao INFARMED, I.P.
 
 15 - O disposto nos n.os 5 a 7 do artigo 159.º do Decreto-Lei n.º 176/2006, de 30 de agosto, na redação resultante do presente diploma apenas produz efeitos a partir da data da sua entrada em vigor.
+
+16 - Durante o período a que se refere o n.º 11, o INFARMED, I.P., apenas procede à notificação prevista na alínea b) do n.º 7 do artigo 172.º do Decreto-Lei n.º 176/2006, de 30 de agosto, na redação dada pelo Decreto-Lei n.º 128/2013, de 5 de setembro, se solicitado pela Agência.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 128/2013 - Diário da República n.º 171/2013, Série I de 2013-09-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2013-499269), em vigor a partir de 2013-09-06, produz efeitos a partir de 2013-08-04
