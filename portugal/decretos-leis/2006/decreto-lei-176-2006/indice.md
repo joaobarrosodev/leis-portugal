@@ -178,6 +178,8 @@
 
 [Artigo 72.º — Suspensão e recolha](artigo-0072.md)
 
+[Artigo 72.º-A — Registo do circuito de substâncias ativas](artigo-0072-a.md)
+
 #### Secção II — Importação e exportação
 
 [Artigo 73.º — Autorização de importação](artigo-0073.md)
@@ -226,11 +228,13 @@
 
 #### Secção III — Autorizações especiais
 
-[Artigo 92.º — Autorização de utilização especial](artigo-0092.md)
+[Artigo 92.º — Autorização de utilização excecional](artigo-0092.md)
 
-[Artigo 93.º — Autorização excepcional](artigo-0093.md)
+[Artigo 93.º — Autorização de comercialização de medicamentos sem autorização ou registo válidos em Portugal](artigo-0093.md)
 
-#### Secção IV — Distribuição por grosso
+#### Secção IV — Distribuição por grosso e intermediação de medicamentos
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 128/2013 - Diário da República n.º 171/2013, Série I de 2013-09-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2013-499269), em vigor a partir de 2013-09-06
 
 [Artigo 94.º — Autorização](artigo-0094.md)
 
@@ -248,6 +252,10 @@
 
 [Artigo 101.º — Suspensão, revogação e interdição](artigo-0101.md)
 
+[Artigo 101.º-A — Distribuição para países terceiros](artigo-0101-a.md)
+
+[Artigo 101.º-B — Intermediação de medicamentos](artigo-0101-b.md)
+
 [Artigo 102.º — Legislação especial](artigo-0102.md)
 
 #### Secção V — Preços e comparticipação
@@ -259,6 +267,8 @@
 [Artigo 104.º — Princípios gerais](artigo-0104.md)
 
 [Artigo 105.º — Rotulagem](artigo-0105.md)
+
+[Artigo 105.º-A — Dispositivos de segurança](artigo-0105-a.md)
 
 [Artigo 106.º — Folheto informativo](artigo-0106.md)
 
@@ -472,7 +482,7 @@
 
 [Artigo 177.º — Relatórios, autos e certificados](artigo-0177.md)
 
-[Artigo 178.º — Recolha de medicamentos](artigo-0178.md)
+[Artigo 178.º — Sistema de prevenção e recolha de medicamentos](artigo-0178.md)
 
 #### Secção II — Suspensão, revogação ou alteração e outras consequências da desconformidade com a autorização ou registo
 
@@ -494,7 +504,9 @@
 
 [Artigo 185.º — Responsabilidade](artigo-0185.md)
 
-### Capítulo XII — Instituto Nacional da Farmácia e do Medicamento
+### Capítulo XII — INFARMED - Autoridade Nacional do Medicamento e Produtos de Saúde, I.P.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 128/2013 - Diário da República n.º 171/2013, Série I de 2013-09-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2013-499269), em vigor a partir de 2013-09-06
 
 #### Secção I — Direitos, Obrigações e Competências
 

@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2006-08-30 | Decreto-Lei n.º 176/2006 |
 | 2013-02-15 | Decreto-Lei n.º 20/2013 |
+| 2013-09-06 | Declaração de Retificação n.º 47/2013 e mais 1 ato |
