@@ -6,6 +6,8 @@
 
 3 - A autorização apenas se aplica aos locais e aos medicamentos ou formas farmacêuticas indicadas no requerimento previsto no artigo anterior ou especificamente autorizadas.
 
-4 - O INFARMED transmite à Agência, em simultâneo com a notificação ao requerente, cópia da autorização, para efeitos de introdução na base de dados comunitária.
+4 - O INFARMED, I.P., em simultâneo com a notificação ao requerente, regista, na base de dados comunitária, a informação da autorização concedida.
 
 5 - O INFARMED revoga ou suspende a autorização de fabrico para um medicamento ou uma forma farmacêutica sempre que qualquer das exigências resultantes dos números anteriores não for observada.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 128/2013 - Diário da República n.º 171/2013, Série I de 2013-09-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2013-499269), em vigor a partir de 2013-09-06

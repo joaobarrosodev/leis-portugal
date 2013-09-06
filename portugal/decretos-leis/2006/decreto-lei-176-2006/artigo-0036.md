@@ -23,3 +23,5 @@ g) No caso de alterações relacionadas com questões de segurança, uma propost
 4 - Até à decisão, o INFARMED pode ordenar ao requerente a prestação de informações complementares, em prazo para o efeito fixado, ficando suspensos os prazos de decisão até à recepção das informações solicitadas.
 
 5 - A decisão do INFARMED sobre o pedido de alteração é notificada ao requerente, acompanhada, no caso de indeferimento, dos respectivos fundamentos.
+
+> Revogado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 128/2013 - Diário da República n.º 171/2013, Série I de 2013-09-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2013-499269), em vigor a partir de 2013-09-06

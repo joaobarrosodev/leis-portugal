@@ -4,7 +4,7 @@
 
 a) Garantir que cada lote de medicamentos foi fabricado e controlado no respeito pela lei e das boas práticas de fabrico, de acordo com os métodos e técnicas fixados no processo de autorização de introdução no mercado;
 
-b) Assegurar que cada lote de medicamentos que não tenha sido fabricado num Estado membro é objecto de uma análise qualitativa completa, de uma análise quantitativa abrangendo pelo menos todas as substâncias activas e da realização de todos os ensaios ou verificações necessários para assegurar a qualidade do medicamento de acordo com a respectiva autorização de introdução no mercado;
+b) Assegurar que cada lote de medicamentos que não tenha sido fabricado num Estado membro é objeto de uma análise qualitativa completa, de uma análise quantitativa abrangendo pelo menos todas as substâncias ativas e da realização de todos os ensaios ou verificações necessários para assegurar a qualidade do medicamento de acordo com a respetiva autorização de introdução no mercado, bem como que os mesmos medicamentos dispõem dos dispositivos de segurança afixados nas respetivas embalagens;
 
 c) Atestar que cada lote de fabrico respeita o disposto nas normas aplicáveis, procedendo ao respectivo registo em documento próprio, que é mantido permanentemente actualizado;
 
@@ -29,3 +29,5 @@ b) Provier de um Estado que não seja Estado membro, adiante designado como Esta
 4 - A responsabilidade do director técnico não exclui nem limita a responsabilidade do fabricante.
 
 5 - Em caso de incumprimento pelo director técnico das suas obrigações, o INFARMED pode decidir suspender ou solicitar à associação ou ordem profissional respectiva, consoante os casos, que determine a suspensão do exercício das suas funções até à conclusão do procedimento criminal, contra-ordenacional ou disciplinar instaurado ou a instaurar, nos termos da lei, pelas entidades competentes.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 128/2013 - Diário da República n.º 171/2013, Série I de 2013-09-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2013-499269), em vigor a partir de 2013-09-06

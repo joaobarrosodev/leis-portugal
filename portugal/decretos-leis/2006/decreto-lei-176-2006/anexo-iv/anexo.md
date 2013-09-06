@@ -30,4 +30,6 @@ iv) Alteração ou introdução de uma nova forma farmacêutica;
 
 v) Alteração ou introdução de uma nova via de administração (no que respeita à administração parentérica, importa distinguir entre as vias intra-arterial, intravenosa, intramuscular, subcutânea e outras).
 
+> Revogado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 128/2013 - Diário da República n.º 171/2013, Série I de 2013-09-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2013-499269), em vigor a partir de 2013-09-06
+
 > Rectificado pelo/a [Declaração de Rectificação n.º 73/2006 - Diário da República n.º 207/2006, Série I de 2006-10-26](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/73-2006-545794)

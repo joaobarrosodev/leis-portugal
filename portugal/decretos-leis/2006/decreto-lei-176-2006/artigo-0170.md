@@ -30,8 +30,10 @@ e) Atualizar o sistema de gestão do risco e monitorizar os dados de farmacovigi
 
 7 - O titular da autorização de introdução no mercado deve comunicar e manter permanentemente atualizados:
 
-a) O nome, residência habitual, domicílio profissional, números de telefone e telefax e endereço de correio eletrónico da pessoa qualificada prevista no n.º 5, junto do INFARMED, I.P., e da Agência;
+a) O nome, Estado membro de residência, domicílio profissional, números de telefone e telefax e endereço de correio eletrónico da pessoa qualificada prevista no n.º 5, junto do INFARMED, I.P., e da Agência;
 
-b) O nome, residência habitual, domicílio profissional, números de telefone e telefax e endereço de correio eletrónico da pessoa de contacto para questões de farmacovigilância prevista no n.º 6, junto do INFARMED, I.P.
+b) O nome, distrito onde reside, domicílio profissional, números de telefone e telefax e endereço de correio eletrónico da pessoa de contacto para questões de farmacovigilância prevista no n.º 6, junto do INFARMED, I.P.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 128/2013 - Diário da República n.º 171/2013, Série I de 2013-09-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2013-499269), em vigor a partir de 2013-09-06
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2013 - Diário da República n.º 32/2013, Série I de 2013-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2013-258706), em vigor a partir de 2013-02-15

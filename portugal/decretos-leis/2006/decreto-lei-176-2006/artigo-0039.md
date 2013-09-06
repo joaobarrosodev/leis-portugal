@@ -13,3 +13,5 @@ b) Determinar as formas de implementação das medidas urgentes de segurança, e
 4 - O disposto nos números anteriores não prejudica a obrigação de apresentação, pelo titular da autorização, no prazo de quinze dias após o início da implementação das medidas urgentes de segurança, da notificação prevista nos artigos 34.º ou 36.º, devidamente instruída.
 
 5 - As notificações previstas nos n.os 1 e 2 são feitas por via electrónica ou por telecópia, em termos a definir pelo INFARMED.
+
+> Revogado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 128/2013 - Diário da República n.º 171/2013, Série I de 2013-09-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2013-499269), em vigor a partir de 2013-09-06

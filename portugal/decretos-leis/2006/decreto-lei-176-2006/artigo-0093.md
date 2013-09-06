@@ -1,4 +1,4 @@
-###### Artigo 93.º — Autorização excepcional
+###### Artigo 93.º — Autorização de comercialização de medicamentos sem autorização ou registo válidos em Portugal
 
 1 - O INFARMED pode autorizar, por razões fundamentadas de saúde pública, ainda que abrangidas pelo disposto no artigo anterior, a comercialização de medicamentos que não beneficiem de autorização ou registo válidos em Portugal ou que não tenham sido objecto de um pedido de autorização ou registo válido.
 
@@ -19,5 +19,7 @@ b) Pode solicitar à autoridade competente do referido Estado membro uma cópia 
 7 - O INFARMED define os requisitos, prazos e demais elementos a que devem obedecer os pedidos de autorização a que se referem os n.os 1 e 2, os documentos com que os mesmos devem ser instruídos, bem como os elementos, documentação e registos que devem ser conservados pelas instituições de saúde e pelos requerentes.
 
 8 - O INFARMED pode indeferir o pedido sempre que não estiver devidamente demonstrada a segurança, a eficácia ou a qualidade do medicamento, designadamente quanto às condições de aquisição ou de transporte do mesmo.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 128/2013 - Diário da República n.º 171/2013, Série I de 2013-09-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2013-499269), em vigor a partir de 2013-09-06
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2013 - Diário da República n.º 32/2013, Série I de 2013-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2013-258706), em vigor a partir de 2013-02-15

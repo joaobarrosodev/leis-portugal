@@ -1,6 +1,6 @@
 ###### Artigo 2.º — Âmbito de aplicação
 
-1 - Sem prejuízo do disposto em legislação especial e nos números seguintes, o presente decreto-lei aplica-se aos medicamentos preparados industrialmente ou em cujo fabrico intervenha um processo industrial.
+1 - Sem prejuízo do disposto no artigo 101.º-A e nas alíneas b) e c) do n.º 2 do artigo 178.º, em legislação especial e nos números seguintes, o presente decreto-lei aplica-se aos medicamentos preparados industrialmente ou em cujo fabrico intervenha um processo industrial.
 
 2 - Excluem-se do âmbito de aplicação do presente decreto-lei:
 
@@ -27,5 +27,7 @@ d) Do regime previsto na legislação comunitária aplicável aos medicamentos c
 4 - Aos produtos intermédios e aos medicamentos exclusivamente destinados a exportação é aplicável o disposto nos artigos 55.º a 76.º
 
 5 - O disposto no capítulo X é aplicável aos medicamentos experimentais.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 128/2013 - Diário da República n.º 171/2013, Série I de 2013-09-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2013-499269), em vigor a partir de 2013-09-06
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2013 - Diário da República n.º 32/2013, Série I de 2013-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2013-258706), em vigor a partir de 2013-02-15

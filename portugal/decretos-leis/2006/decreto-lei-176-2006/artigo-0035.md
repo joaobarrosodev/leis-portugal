@@ -19,3 +19,5 @@
 9 - Consideram-se indeferidos os pedidos de alteração se a notificação não for completada ou corrigida ou se as informações não forem prestadas, no prazo para o efeito fixado pelo INFARMED.
 
 10 - Os actos praticados pelo INFARMED ao abrigo do presente artigo são comunicados ao notificante.
+
+> Revogado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 128/2013 - Diário da República n.º 171/2013, Série I de 2013-09-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2013-499269), em vigor a partir de 2013-09-06

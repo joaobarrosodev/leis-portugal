@@ -20,7 +20,13 @@ h) O incumprimento do disposto nos artigos 62.º a 72.º, bem como nas demais di
 
 2 - A autorização, ou registo, de introdução no mercado de um medicamento não pode ser alterada, suspensa ou revogada com fundamento na eventual existência de direitos de propriedade industrial.
 
-3 - As autorizações ou os registos podem ainda ser revogados pelo INFARMED a pedido dos respectivos titulares.
+3 - As autorizações ou os registos podem ainda ser revogados pelo INFARMED, I.P.:
+
+a) A pedido dos respetivos titulares;
+
+b) Caso o fabrico do medicamento não se realize no modo descrito de acordo com a alínea g) do n.º 2 do artigo 15.º;
+
+c) Caso os controlos não sejam efetuados segundo os métodos descritos de acordo com a alínea h) do n.º 2 do artigo 15.º.
 
 4 - A decisão de suspensão é notificada ao titular da autorização, acompanhada dos respectivos fundamentos e da indicação de um prazo para o suprimento das deficiências que lhe deram origem.
 
@@ -31,6 +37,8 @@ h) O incumprimento do disposto nos artigos 62.º a 72.º, bem como nas demais di
 7 - A suspensão ou revogação de uma autorização relativa a um medicamento implicam sempre a retirada do medicamento do mercado, no prazo fixado na respectiva decisão ou em regulamento do INFARMED.
 
 8 - No caso de um medicamento cujo fornecimento tenha sido proibido ou que tenha sido retirado do mercado em conformidade com o disposto no n.º 1, o INFARMED, I.P., pode, em circunstâncias excecionais e durante um período de transição, autorizar o fornecimento do medicamento a doentes que já estejam a ser tratados com o medicamento.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 128/2013 - Diário da República n.º 171/2013, Série I de 2013-09-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2013-499269), em vigor a partir de 2013-09-06
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2013 - Diário da República n.º 32/2013, Série I de 2013-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2013-258706), em vigor a partir de 2013-02-15
 

@@ -11,3 +11,5 @@ c) Referência a outras notificações apresentadas ou a apresentar relativament
 d) Versão revista do resumo das características do medicamento, da rotulagem ou do folheto informativo, se a alteração implicar uma tal revisão.
 
 2 - Se uma alteração menor de tipo IA implicar outras alterações de tipo IA ou se uma alteração de tipo IB implicar alterações de tipo IA e ou de tipo IB, estas podem ser incluídas numa única notificação, a qual descreve a relação existente entre as várias alterações do mesmo tipo efectuadas, sem prejuízo do pagamento das taxas devidas por cada alteração.
+
+> Revogado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 128/2013 - Diário da República n.º 171/2013, Série I de 2013-09-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2013-499269), em vigor a partir de 2013-09-06
