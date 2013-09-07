@@ -10,10 +10,10 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/29bfca0e-2354-4f4c-a1bf-cce9f45704ab.0018.03/DOC_1#src.E0001)) JO L 275 de 25.10.2003, p. 32.
+> ([^1^](http://publications.europa.eu/resource/cellar/12586cf9-43c3-4c6a-9028-3ae9bb521f7c.0018.03/DOC_1#src.E0001)) JO L 275 de 25.10.2003, p. 32.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/29bfca0e-2354-4f4c-a1bf-cce9f45704ab.0018.03/DOC_1#src.E0002)) JO L 8 de 13.1.2009, p. 3.
+> ([^2^](http://publications.europa.eu/resource/cellar/12586cf9-43c3-4c6a-9028-3ae9bb521f7c.0018.03/DOC_1#src.E0002)) JO L 8 de 13.1.2009, p. 3.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/29bfca0e-2354-4f4c-a1bf-cce9f45704ab.0018.03/DOC_1#src.E0003)) JO C 36 de 13.2.2009, p. 11. Os pormenores relativos à metodologia utilizada na elaboração da lista preliminar encontram-se disponíveis no sítio Web da Comissão: http://ec.europa.eu/environment/climat/aviation_en.htm.
+> ([^3^](http://publications.europa.eu/resource/cellar/12586cf9-43c3-4c6a-9028-3ae9bb521f7c.0018.03/DOC_1#src.E0003)) JO C 36 de 13.2.2009, p. 11. Os pormenores relativos à metodologia utilizada na elaboração da lista preliminar encontram-se disponíveis no sítio Web da Comissão: http://ec.europa.eu/environment/climat/aviation_en.htm.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/29bfca0e-2354-4f4c-a1bf-cce9f45704ab.0018.03/DOC_1#src.E0004)) JO L 344 de 27.12.2005, p. 15.
+> ([^4^](http://publications.europa.eu/resource/cellar/12586cf9-43c3-4c6a-9028-3ae9bb521f7c.0018.03/DOC_1#src.E0004)) JO L 344 de 27.12.2005, p. 15.
