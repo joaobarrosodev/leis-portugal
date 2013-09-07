@@ -16,27 +16,43 @@ iii) Dominada pelas mesmas pessoas singulares ou colectivas que dominem uma soci
 
 c) No n.º 6 do artigo 16.º, a referência feita à Directiva n.º 2006/48/CE, do Parlamento Europeu e do Conselho, de 14 de Junho, é substituída pela referência ao artigo 15.º da Directiva n.º 2004/39/CE, do Parlamento Europeu e do Conselho, de 21 de Abril;
 
-d) O artigo 33.º aplica-se sem prejuízo do disposto em lei especial.
+d) O prazo relevante para os efeitos previstos na alínea d) do n.º 1 do artigo 22.º é de seis meses;
 
-3 - O estabelecimento de sucursais e a prestação de serviços em outros Estados membros da Comunidade Europeia por sociedades gestoras de fundos de investimento mobiliário com sede em Portugal rege-se, com as necessárias adaptações, pelo disposto nos artigos 36.º, 37.º, n.º 1, 38.º a 40.º e 43.º, com as modificações seguintes:
+e) O artigo 33.º aplica-se sem prejuízo do disposto em lei especial.
 
-a) As notificações referidas no n.º 1 do artigo 36.º e no n.º 1 do artigo 43.º devem ser feitas também à Comissão do Mercado de Valores Mobiliários;
+3 - O estabelecimento de sucursais e a prestação de serviços em outros Estados-Membros da União Europeia por sociedades gestoras de fundos de investimento mobiliário com sede em Portugal rege-se, com as necessárias adaptações, pelo disposto no artigo 36.º, no n.º 1 do artigo 37.º, nos artigos 38.º, 39.º, no n.º 1 do artigo 40.º, e no artigo 43.º, com as modificações seguintes:
 
-b) As comunicações e as certificações referidas no n.º 1 do artigo 37.º e no n.º 2 do artigo 43.º só podem ser transmitidas à autoridade de supervisão do Estado membro de acolhimento se o Banco de Portugal e a Comissão do Mercado de Valores Mobiliários se pronunciarem em sentido favorável à pretensão;
+a) As notificações referidas no n.º 1 do artigo 36.º, e no n.º 1 do artigo 43.º devem ser feitas também à Comissão do Mercado de Valores Mobiliários e incluir ainda os seguintes elementos:
 
-c) Se aplicável, a comunicação referida no n.º 1 do artigo 37.º é acompanhada dos esclarecimentos necessários sobre os sistemas de garantia dos quais a sociedade gestora seja membro;
+i) Descrição dos procedimentos de gestão de riscos;
 
-d) A fundamentação da decisão de recusa, a que se refere o n.º 2 do artigo 38.º, deve ser notificada à instituição interessada no prazo de dois meses;
+ii) Descrição dos procedimentos e regras estabelecidos para o tratamento de reclamações;
 
-e) Nos artigos 39.º e 43.º, a referência às operações constantes da lista anexa à Directiva n.º 2006/48/CE, do Parlamento Europeu e do Conselho, de 14 de Junho, é substituída pela referência à actividade e serviços enumerados nos n.os 2 e 3 do artigo 5.º da Directiva n.º 85/611/CEE, de 20 de Dezembro, tal como modificada pela Directiva n.º 2001/107/CE, do Parlamento Europeu e do Conselho, de 21 de Janeiro;
+b) Dos elementos que acompanham a notificação prevista no n.º 1 do artigo 37.º, e no n.º 2 do artigo 43.º devem constar ainda:
 
-f) O Banco de Portugal ou a Comissão do Mercado de Valores Mobiliários informam a autoridade de supervisão do Estado membro de acolhimento das modificações que ocorram nos sistemas de garantia referidos na alínea c);
+i) Os elementos adicionais referidos na alínea anterior;
 
-g) A comunicação a que se refere o n.º 1 do artigo 40.º deve ser feita também à Comissão do Mercado de Valores Mobiliários;
+ii) Os esclarecimentos necessários sobre os sistemas de garantia dos quais a sociedade gestora de fundos de investimento mobiliário seja membro e sobre os dados relativos ao sistema de indemnização aos investidores; e
 
-h) Em caso de modificação do plano de actividades a que se refere o n.º 1 do artigo 43.º, a sociedade gestora comunicá-lo-á, por escrito, com a antecedência mínima de um mês face à data da sua implementação, ao Banco de Portugal e à Comissão do Mercado de Valores Mobiliários e à autoridade de supervisão do Estado membro de acolhimento;
+iii) O âmbito da autorização concedida e as eventuais restrições aos tipos de OICVM que a sociedade gestora de fundos de investimento está autorizada a gerir;
 
-i) A competência para a transmissão das informações à autoridade de supervisão do Estado membro de acolhimento a que se referem as alíneas b), c) e f) deste número é exercida pelo Banco de Portugal em relação aos Estados membros de acolhimento nos quais a autoridade de supervisão destinatária tenha competência para a supervisão das instituições de crédito e pela Comissão do Mercado de Valores Mobiliários nos demais casos.
+c) As comunicações e as certificações referidas no n.º 1 do artigo 37.º, e no n.º 2 do artigo 43.º são transmitidas à autoridade de supervisão do Estado-Membro de acolhimento pela Comissão do Mercado de Valores Mobiliários, após parecer favorável do Banco de Portugal que se pronuncia no prazo de 20 dias;
+
+d) A comunicação referida no n.º 1 do artigo 37.º, deve ser efetuada no prazo de dois meses;
+
+e) A fundamentação da decisão de recusa, a que se refere o n.º 2 do artigo 38.º, deve ser notificada à instituição interessada no prazo de dois meses;
+
+f) A Comissão do Mercado de Valores Mobiliários informa a autoridade competente do Estado-Membro de acolhimento caso haja alteração:
+
+i) Das informações relativas ao âmbito da autorização da sociedade gestora de fundos de investimento mobiliário ou de quaisquer restrições aos tipos de OICVM que a mesma está autorizada a gerir, atualizando a certificação referida na alínea c);
+
+ii) Nos sistemas de garantia bem como nos dados relativos ao sistema de indemnização aos investidores;
+
+g) Nos artigos 39.º e 43.º, a referência às operações constantes da lista anexa à Diretiva n.º 2006/48/CE, do Parlamento Europeu e do Conselho, de 14 de junho de 2006, é substituída pela referência à atividade e serviços enumerados nos n.os 2 e 3 do artigo 6.º da Diretiva n.º 2009/65/CE, do Parlamento Europeu e do Conselho, de 13 de julho de 2009;
+
+h) A comunicação a que se refere o n.º 1 do artigo 40.º deve ser feita também à Comissão do Mercado de Valores Mobiliários, um mês antes de a mesma produzir efeitos, de modo a permitir que a Comissão Europeia se pronuncie sobre a alteração, quer junto da autoridade competente do Estado-Membro de acolhimento, quer junto da sociedade gestora de fundos de investimento mobiliário;
+
+i) Em caso de modificação do plano de atividades a que se refere o n.º 1 do artigo 43.º, a sociedade gestora de fundos de investimento mobiliário comunicá-lo-á, por escrito, com a antecedência mínima de um mês face à data da sua implementação à Comissão do Mercado de Valores Mobiliários, ao Banco de Portugal e à autoridade de supervisão do Estado-Membro de acolhimento.
 
 4 - O estabelecimento de sucursais e a prestação de serviços, em Portugal, por sociedades gestoras de fundos de investimento mobiliário com sede em outros Estados membros da Comunidade Europeia rege-se, com as necessárias adaptações, pelo disposto nos artigos 44.º, 46.º a 56.º, 60.º e 61.º, com as modificações seguintes:
 
@@ -44,13 +60,33 @@ a) A competência conferida ao Banco de Portugal nos artigos 46.º, 47.º, 49.º
 
 b) Não são aplicáveis as alíneas d), e) e f) do n.º 1 do artigo 49.º;
 
-c) Nos artigos 52.º e 60.º, a referência às operações constantes da lista anexa à Directiva n.º 2006/48/CE, do Parlamento Europeu e do Conselho, de 14 de Junho, é substituída pela referência à actividade e serviços enumerados nos n.os 2 e 3 do artigo 5.º da Directiva n.º 85/611/CEE, de 20 de Dezembro, tal como modificada pela Directiva n.º 2001/107/CE, do Parlamento Europeu e do Conselho, de 21 de Janeiro;
+c) Dos elementos que acompanham as notificações à Comissão do Mercado de Valores Mobiliários deve também constar:
 
-d) As normas a que se refere o n.º 1 do artigo 53.º são as normas de conduta, as que regem a forma e o conteúdo das acções publicitárias e as que regulam a comercialização de unidades de participação de fundos de investimento mobiliário ou de acções de sociedades de investimento mobiliário, bem como as relativas às obrigações de informação, de declaração e de publicação;
+i) A descrição dos procedimentos de gestão de riscos;
 
-e) Na medida em que tal se mostre necessário para o exercício das competências das autoridades de supervisão dos Estados membros de origem, e a pedido destas, a Comissão do Mercado de Valores Mobiliários informá-las-á de todas as providências que tenham sido adoptadas nos termos do n.º 6 do artigo 53.º;
+ii) A descrição dos procedimentos e regras estabelecidos para o tratamento de reclamações;
 
-f) Em caso de modificação do plano de actividades a que se refere o n.º 1 do artigo 61.º, a sociedade gestora comunicá-lo-á previamente à Comissão do Mercado de Valores Mobiliários, podendo esta, sendo caso disso, indicar à empresa qualquer alteração ou complemento em relação às informações que tiverem sido comunicadas nos termos do n.º 1 do artigo 50.º
+iii) Os dados relativos aos sistemas de indemnização aos investidores; e
+
+iv) As eventuais restrições aos tipos de OICVM que a sociedade gestora de fundos de investimento mobiliário está autorizada a gerir;
+
+d) Nos artigos 52.º e 60.º, a referência às operações constantes da lista anexa à Diretiva n.º 2006/48/CE, do Parlamento Europeu e do Conselho, de 14 de junho de 2006, é substituída pela referência à atividade e serviços enumerados nos n.os 2 e 3 do artigo 6.º da Diretiva n.º 2009/65/CE, do Parlamento Europeu e do Conselho, de 13 de julho de 2009;
+
+e) As normas a que se refere o n.º 1 do artigo 53.º são as normas de conduta, as que regem a forma e o conteúdo das acções publicitárias e as que regulam a comercialização de unidades de participação de fundos de investimento mobiliário ou de acções de sociedades de investimento mobiliário, bem como as relativas às obrigações de informação, de declaração e de publicação;
+
+f) Na medida em que tal se mostre necessário para o exercício das competências das autoridades de supervisão dos Estados membros de origem, e a pedido destas, a Comissão do Mercado de Valores Mobiliários informá-las-á de todas as providências que tenham sido adoptadas nos termos do n.º 6 do artigo 53.º;
+
+g) Em caso de modificação do plano de actividades a que se refere o n.º 1 do artigo 61.º, a sociedade gestora comunicá-lo-á previamente à Comissão do Mercado de Valores Mobiliários, podendo esta, sendo caso disso, indicar à empresa qualquer alteração ou complemento em relação às informações que tiverem sido comunicadas nos termos do n.º 1 do artigo 50.º
+
+5 - As sociedades gestoras de fundos de investimento mobiliário com sede em Portugal que exerçam as atividades para as quais estão autorizadas no território de outro Estado-Membro da União Europeia em liberdade de prestação de serviços devem cumprir com as leis portuguesas, nomeadamente no que respeita às regras de conduta.
+
+6 - As sociedades gestoras de fundos de investimento mobiliário com sede em Portugal que exerçam a atividade de gestão de OIC no território de outro Estado-Membro da União Europeia devem cumprir com as leis portuguesas, nomeadamente no que respeita à sua organização, incluindo as regras de subcontratação, aos procedimentos de gestão de riscos, às regras prudenciais e de supervisão e às obrigações de notificação que lhes incumbem.
+
+7 - O Banco de Portugal e a Comissão do Mercado de Valores Mobiliários são responsáveis pela supervisão do cumprimento das regras referidas nos n.os 5 e 6, devendo ainda assegurar que a sociedade gestora está apta a cumprir as obrigações e normas relativas à constituição e funcionamento de todos os OICVM por si geridos.
+
+8 - As atividades de sociedades gestoras de fundos de investimento mobiliário com sede noutro Estado-Membro da União Europeia que exerçam atividades em Portugal mediante o estabelecimento de uma sucursal ficam sujeitas às regras de conduta previstas na legislação portuguesa.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 71/2010 - Diário da República n.º 117/2010, Série I de 2010-06-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2010-335466), em vigor a partir de 2010-06-23
 

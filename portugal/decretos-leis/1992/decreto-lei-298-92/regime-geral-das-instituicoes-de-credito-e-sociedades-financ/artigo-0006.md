@@ -4,7 +4,7 @@
 
 a) As sociedades financeiras de corretagem;
 
-b) As sociedades correctoras;
+b) As sociedades corretoras;
 
 c) As sociedades mediadoras dos mercados monetário ou de câmbios;
 
@@ -26,9 +26,11 @@ l) Outras empresas que sejam como tal qualificadas pela lei.
 
 2 - É também sociedade financeira a FINANGESTE - Empresa Financeira de Gestão e Desenvolvimento, S. A.
 
-3 - Para os efeitos deste diploma, não se consideram sociedades financeiras as empresas de seguros e as sociedades gestoras de fundos de pensões.
+3 - Para efeitos deste diploma, não se consideram sociedades financeiras as empresas de seguros, as sociedades gestoras de fundos de pensões e as sociedades de investimento mobiliário e imobiliário.
 
-4 - Rege-se por legislação especial a actividade das casas de penhores.
+4 - Rege-se por legislação especial a atividade das casas de penhores.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 317/2009 - Diário da República n.º 211/2009, Série I de 2009-10-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-2009-483411), em vigor a partir de 2009-11-01
 

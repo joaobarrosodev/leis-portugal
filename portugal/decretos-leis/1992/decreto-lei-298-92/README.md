@@ -40,3 +40,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-11-08 | Decreto-Lei n.º 242/2012 |
 | 2012-12-21 | Lei n.º 64/2012 |
 | 2013-02-07 | Decreto-Lei n.º 18/2013 |
+| 2013-09-07 | Decreto-Lei n.º 63-A/2013 |

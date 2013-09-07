@@ -2,7 +2,7 @@
 
 Para efeitos deste título, entende-se por:
 
-1.º Serviços e actividades de investimento:
+1 - Serviços e actividades de investimento:
 
 a) A recepção e transmissão, por conta de clientes, de ordens relativas a um ou mais instrumentos financeiros referidos no n.º 3.º;
 
@@ -18,15 +18,17 @@ f) A colocação, com ou sem tomada firme, de um ou mais instrumentos financeiro
 
 g) A gestão de sistemas de negociação multilateral;
 
-2.º Serviços auxiliares: os indicados na secção B do anexo i da Directiva n.º 2004/39/CE, do Parlamento Europeu e do Conselho, de 21 de Abril;
+2 - Serviços auxiliares: os indicados na secção B do anexo i da Directiva n.º 2004/39/CE, do Parlamento Europeu e do Conselho, de 21 de Abril;
 
-3.º Instrumentos financeiros: qualquer contrato que dê origem, simultaneamente, a um activo financeiro de uma parte e a um passivo financeiro ou instrumento de capital de outra parte, incluindo, no mínimo, os instrumentos referidos na secção C do anexo i da Directiva n.º 2004/39/CE, do Parlamento Europeu e do Conselho, de 21 de Abril;
+3 - Instrumentos financeiros: qualquer contrato que dê origem, simultaneamente, a um activo financeiro de uma parte e a um passivo financeiro ou instrumento de capital de outra parte, incluindo, no mínimo, os instrumentos referidos na secção C do anexo i da Directiva n.º 2004/39/CE, do Parlamento Europeu e do Conselho, de 21 de Abril;
 
-4.º Empresas de investimento: as empresas em cuja actividade habitual se inclua a prestação de um ou mais serviços de investimento a terceiros e ou o exercício de uma ou mais actividades de investimento e que estejam sujeitas aos requisitos previstos na Directiva n.º 2004/39/CE, do Parlamento Europeu e do Conselho, de 21 de Abril, com excepção das instituições de crédito e das entidades abrangidas no âmbito da previsão do n.º 1 do artigo 2.º da mesma directiva;
+4 - Empresas de investimento: as empresas em cuja actividade habitual se inclua a prestação de um ou mais serviços de investimento a terceiros e ou o exercício de uma ou mais actividades de investimento e que estejam sujeitas aos requisitos previstos na Directiva n.º 2004/39/CE, do Parlamento Europeu e do Conselho, de 21 de Abril, com excepção das instituições de crédito e das entidades abrangidas no âmbito da previsão do n.º 1 do artigo 2.º da mesma directiva;
 
-5.º Agente vinculado: a pessoa singular ou colectiva que, sob a responsabilidade total e incondicional de uma única empresa de investimento em cujo nome actua, promove serviços de investimento e ou serviços auxiliares junto de clientes ou clientes potenciais, recebe e transmite instruções ou ordens de clientes relativamente a serviços de investimento ou instrumentos financeiros, coloca instrumentos financeiros e ou presta um aconselhamento aos clientes ou clientes potenciais relativamente a esses instrumentos financeiros ou serviços;
+5 - Agente vinculado: a pessoa singular ou colectiva que, sob a responsabilidade total e incondicional de uma única empresa de investimento em cujo nome actua, promove serviços de investimento e ou serviços auxiliares junto de clientes ou clientes potenciais, recebe e transmite instruções ou ordens de clientes relativamente a serviços de investimento ou instrumentos financeiros, coloca instrumentos financeiros e ou presta um aconselhamento aos clientes ou clientes potenciais relativamente a esses instrumentos financeiros ou serviços;
 
-6.º Sociedade gestora de fundos de investimento mobiliário: qualquer sociedade cuja actividade principal consista na gestão de fundos de investimento mobiliário ou de sociedades de investimento mobiliário que obedeçam aos requisitos da Directiva n.º 85/611/CEE, do Conselho, de 20 de Dezembro.
+6 - «Sociedade gestora de fundos de investimento mobiliário», a sociedade cuja atividade habitual consista na gestão de organismos de investimento coletivo em valores mobiliários, podendo gerir, em paralelo, outros organismos de investimento coletivo.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, 2º Suplemento, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 
