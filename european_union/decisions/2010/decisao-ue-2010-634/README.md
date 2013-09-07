@@ -12,3 +12,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2010-10-23 | eu:celex:32010D0634:por |
+| 2013-09-07 | DECISÃO DA COMISSÃO de 5 de setembro de 2013 |
