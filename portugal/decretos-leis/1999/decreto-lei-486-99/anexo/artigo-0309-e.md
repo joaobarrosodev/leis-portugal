@@ -16,4 +16,8 @@ b) O intermediário financeiro seja imediatamente informado de todas as operaç�
 
 c) Seja mantido um registo de cada operação pessoal, incluindo indicação de qualquer autorização ou proibição relativa à mesma.
 
+3 - Para efeitos da alínea b) do número anterior, se determinadas atividades forem asseguradas por entidades subcontratadas, o intermediário financeiro deve garantir que a entidade subcontratada mantém um registo das operações pessoais realizadas e presta essa informação ao intermediário imediatamente, quando esta lhe for solicitada.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07, produz efeitos a partir de 2013-09-07
+
 > Aditado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01

@@ -10,7 +10,7 @@ b) No caso de um investidor não qualificado, enviar uma nota de execução da o
 
 3 - A pedido do cliente, o intermediário deve prestar-lhe informação acerca do estado da ordem.
 
-4 - No caso de ordens de um investidor não qualificado, que incidam sobre unidades de participação ou títulos de capital de organismos de investimento colectivo e sejam executadas periodicamente, o intermediário financeiro deve enviar a comunicação referida na alínea b) do n.º 1 ou prestar ao cliente, pelo menos semestralmente, a informação indicada no número seguinte.
+4 - No caso de ordens de um investidor não qualificado, que incidam sobre unidades de participação e sejam executadas periodicamente, o intermediário financeiro deve enviar a comunicação referida na alínea b) do n.º 1 ou prestar ao cliente, pelo menos semestralmente, a informação indicada no número seguinte.
 
 5 - A nota de execução da operação referida na alínea b) do n.º 1 inclui, se aplicável:
 
@@ -49,5 +49,7 @@ p) No caso de a contraparte do cliente ser o próprio intermediário financeiro 
 7 - O intermediário financeiro pode prestar ao cliente a informação referida no n.º 5 através de códigos harmonizados, se apresentar igualmente uma explicação dos códigos utilizados.
 
 8 - Cada nota de execução reporta-se a um único dia e é feita em duplicado, destinando-se o original ao ordenador e um duplicado, ao arquivo obrigatório do intermediário financeiro.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07, produz efeitos a partir de 2013-09-07
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01

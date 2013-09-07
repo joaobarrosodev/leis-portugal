@@ -10,7 +10,13 @@ b) De registo prévio na CMVM.
 
 3 - A CMVM organiza uma lista das instituições de crédito e das empresas de investimento que exerçam actividades de intermediação financeira em Portugal em regime de livre prestação de serviços.
 
-4 - A CMVM comunica à Autoridade Europeia dos Valores Mobiliários e dos Mercados o registo de empresas de investimento e instituições de crédito que prestem serviços ou exerçam atividades de investimento.
+4 - A CMVM comunica à Autoridade Europeia dos Valores Mobiliários e dos Mercados o registo de:
+
+a) Empresas de investimento e instituições de crédito que prestem serviços ou exerçam atividades de investimento;
+
+b) Sociedades gestoras de fundos de investimento mobiliário e de sociedades de investimento mobiliário que giram organismos de investimento coletivo em valores mobiliários.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07, produz efeitos a partir de 2013-09-07
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 18/2013 - Diário da República n.º 26/2013, Série I de 2013-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2013-258114), em vigor a partir de 2013-02-07, produz efeitos a partir de 2013-02-07
 

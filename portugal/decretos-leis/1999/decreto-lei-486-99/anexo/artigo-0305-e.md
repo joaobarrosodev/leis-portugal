@@ -18,4 +18,8 @@ c) A identificação do colaborador que praticou o acto reclamado;
 
 d) A apreciação efectuada pelo intermediário financeiro, as medidas tomadas para resolver a questão e a data da sua comunicação ao reclamante.
 
+3 - Os investidores podem apresentar reclamações de forma gratuita, sendo igualmente gratuito o acesso à resposta a reclamações apresentadas.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07, produz efeitos a partir de 2013-09-07
+
 > Aditado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01

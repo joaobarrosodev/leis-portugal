@@ -1024,6 +1024,8 @@
 
 [Artigo 309.º-F — Operação pessoal](anexo/artigo-0309-f.md)
 
+[Artigo 309.º-G — Gestão de ativos](anexo/artigo-0309-g.md)
+
 ##### Subsecção VII — Defesa do mercado
 
 > Aditado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
@@ -1141,6 +1143,8 @@
 [Artigo 323.º-B — Deveres de informação adicionais](anexo/artigo-0323-b.md)
 
 [Artigo 323.º-C — Extracto relativo ao património de clientes](anexo/artigo-0323-c.md)
+
+[Artigo 323.º-D — Particularidades relativas à execução de ordens de subscrição e de resgate](anexo/artigo-0323-d.md)
 
 [Artigo 324.º — Responsabilidade contratual](anexo/artigo-0324.md)
 

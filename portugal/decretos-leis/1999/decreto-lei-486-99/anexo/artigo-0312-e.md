@@ -18,6 +18,8 @@ d) Quaisquer requisitos em matéria de margens ou obrigações análogas, aplic�
 
 5 - No caso de instrumentos financeiros que incluem uma garantia de um terceiro, a informação sobre a garantia deve incluir elementos suficientes sobre o garante e a garantia, a fim de permitir uma avaliação correcta por parte de um investidor não qualificado.
 
-6 - Um prospecto simplificado relativo a unidades de participação num organismo de investimento colectivo harmonizado e que respeite o artigo 28.º da Directiva n.º 85/611/CEE, do Conselho, de 20 de Dezembro, é considerado adequado para efeitos do disposto na alínea d) do n.º 1 do artigo 312.º
+6 - No caso de unidades de participação de organismo de investimento coletivo em valores mobiliários, o documento relativo à informação fundamental ao investidor é considerado adequado para efeitos do disposto na alínea d) do n.º 1 do artigo 312.º.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07, produz efeitos a partir de 2013-09-07
 
 > Aditado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
