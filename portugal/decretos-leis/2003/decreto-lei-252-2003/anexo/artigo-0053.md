@@ -16,4 +16,6 @@ c) São publicamente acessíveis e o seu fornecedor é independente do OICVM que
 
 5 - O limite referido no n.º 1 é elevado para 35 %, apenas em relação a uma única entidade, se tal for justificado por condições excepcionais verificadas nos mercados regulamentados em que predominem determinados valores mobiliários ou instrumentos do mercado monetário.
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 148/2009 - Diário da República n.º 121/2009, Série I de 2009-06-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/148-2009-491956), em vigor a partir de 2009-06-26

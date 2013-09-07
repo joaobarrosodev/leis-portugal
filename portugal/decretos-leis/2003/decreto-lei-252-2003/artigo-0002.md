@@ -7,3 +7,5 @@
 3 - Em casos excepcionais, devidamente justificados, mediante requerimento da sociedade gestora, apresentado antes de se ter esgotado o prazo referido no n.º 1, a CMVM poderá prorrogar o prazo fixado naquele número.
 
 4 - Os pedidos de constituição de OIC sobre os quais ainda não tenha recaído decisão na data da entrada em vigor do presente diploma devem adequar-se ao nele disposto.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07

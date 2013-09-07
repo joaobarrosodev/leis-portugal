@@ -37,3 +37,5 @@ c) Tem um impacte significativo sobre o perfil de risco e a determinação do pr
 10 - Considera-se que um valor mobiliário ou um instrumento de mercado monetário não incorpora um derivado se contiver um elemento que é contratualmente transmissível, independentemente do valor mobiliário ou do instrumento de mercado monetário, sendo esse elemento considerado um instrumento financeiro distinto.
 
 11 - A sociedade gestora utiliza processos de gestão de riscos que lhe permitam em qualquer momento controlar e avaliar as suas posições em instrumentos financeiros derivados e a respectiva contribuição para o perfil de risco geral da carteira, os quais permitem uma avaliação precisa e independente dos instrumentos financeiros derivados negociados fora de mercado regulamentado.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07

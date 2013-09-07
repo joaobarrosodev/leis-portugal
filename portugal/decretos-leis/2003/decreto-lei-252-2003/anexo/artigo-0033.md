@@ -11,3 +11,5 @@ a) Através de representante comum a entidade que com ela se encontre em relaç�
 b) No sentido de apoiar a inclusão ou manutenção de cláusulas estatutárias de intransmissibilidade, cláusulas limitativas do direito de voto ou outras cláusulas susceptíveis de impedir o êxito de ofertas públicas de aquisição;
 
 c) Com o objectivo principal de reforçar a influência societária por parte de entidade que com ela se encontre em relação de domínio ou de grupo.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07

@@ -31,3 +31,5 @@ ii) À aplicação dos rendimentos do OIC;
 iii) Ao cálculo do valor, à emissão, ao resgate e ao reembolso das unidades de participação.
 
 3 - A guarda dos activos dos OIC pode ser confiada, no todo ou em parte, com o acordo da entidade gestora, a um terceiro, através de contrato escrito, o que não afecta a responsabilidade do depositário.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07

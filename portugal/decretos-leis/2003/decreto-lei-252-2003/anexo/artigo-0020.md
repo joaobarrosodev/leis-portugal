@@ -25,3 +25,5 @@ d) O depositário mantém os seus deveres e responsabilidades.
 8 - As contas da liquidação do OIC, contendo a indicação expressa das operações efectuadas fora de mercado regulamentado, se for o caso, são enviadas à CMVM, acompanhadas de um relatório de auditoria elaborado por auditor registado na CMVM, no prazo de cinco dias contados do termo da liquidação.
 
 9 - O OIC considera-se extinto no momento da recepção pela CMVM das contas da liquidação.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07

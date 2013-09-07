@@ -16,4 +16,6 @@ d) Vicissitudes a que estão sujeitos os OIC, em particular no que respeita à f
 
 4 - A dispensa a que se refere o número anterior deve ser devidamente fundamentada, designadamente no que respeita ao seu carácter instrumental e necessário para a protecção dos interesses dos participantes, e prever a sua duração, até ao limite máximo de três meses, renovável por igual período, podendo ser acompanhada de deveres de informação acessórios à CMVM e aos participantes e ser revogada a todo o tempo.
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07
+
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 211-A/2008 - Diário da República n.º 213/2008, 1º Suplemento, Série I de 2008-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/211-a-2008-626446), produz efeitos a partir de 2008-10-12

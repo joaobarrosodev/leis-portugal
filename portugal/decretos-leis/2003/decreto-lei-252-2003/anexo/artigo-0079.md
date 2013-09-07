@@ -7,3 +7,5 @@
 3 - A liquidação dos OICVM harmonizados e a suspensão das operações de subscrição e de resgate das unidades de participação são imediatamente comunicadas pela CMVM à autoridade competente do Estado membro onde as unidades de participação dos OICVM são comercializadas.
 
 4 - Qualquer decisão de revogar autorização concedida ou qualquer outra medida grave tomada pela CMVM quanto a um OICVM harmonizado é comunicada de imediato à autoridade competente do Estado membro onde as suas unidades de participação são comercializadas.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07

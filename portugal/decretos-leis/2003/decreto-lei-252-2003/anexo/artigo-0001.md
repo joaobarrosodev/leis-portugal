@@ -27,3 +27,5 @@ c) Se dirija, pelo menos, a 100 destinatários.
 10 - Para os efeitos do presente diploma, a existência de uma relação de domínio ou de grupo determina-se nos termos dos artigos 20.º e 21.º do Código dos Valores Mobiliários.
 
 11 - O disposto no presente diploma não deverá ser entendido como proibição da criação, pela via da contratação individual de esquemas de investimento colectivo, de estrutura e funcionamento semelhante aos dos OIC, em que não exista recolha de capitais junto do público.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07

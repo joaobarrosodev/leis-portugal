@@ -22,4 +22,6 @@ ii) Um serviço da sociedade gestora do OICVM independente do departamento respo
 
 4 - A referência a instrumentos financeiros líquidos exclui os instrumentos derivados sobre mercadorias.
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07
+
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 148/2009 - Diário da República n.º 121/2009, Série I de 2009-06-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/148-2009-491956), em vigor a partir de 2009-06-26

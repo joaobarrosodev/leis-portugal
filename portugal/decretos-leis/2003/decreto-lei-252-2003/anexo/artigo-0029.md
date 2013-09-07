@@ -19,3 +19,5 @@ a) Erros e irregularidades na avaliação ou na imputação de operações à ca
 b) Erros e irregularidades no processamento das subscrições e resgates;
 
 c) Cobrança de quantias indevidas.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07

@@ -19,3 +19,5 @@ e) A taxa de supervisão devida à CMVM.
 4 - Constituem, nomeadamente, receitas dos OICVM as resultantes do investimento ou transacção dos activos que os compõem, sem prejuízo do disposto no número seguinte, bem como os rendimentos desses activos.
 
 5 - O destino das receitas ou proveitos pagos à entidade gestora ou a entidades que com ela se encontrem em relação de domínio ou de grupo em consequência directa ou indirecta do exercício da sua actividade é definido em lei ou regulamento.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07

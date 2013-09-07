@@ -20,4 +20,6 @@ b) Assentem em dados de mercado ou em modelos de avaliação, incluindo sistemas
 
 6 - Considera-se que os critérios referidos nos n.os 4 e 5 são respeitados no caso de instrumentos financeiros que são normalmente negociados no mercado monetário, conforme referidos no n.º 1, e que são admitidos à negociação ou negociados num mercado regulamentado, em conformidade com a alínea a) do n.º 1 do artigo 45.º, a menos que o OICVM disponha de informações que conduzam a uma conclusão diferente.
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07
+
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 148/2009 - Diário da República n.º 121/2009, Série I de 2009-06-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/148-2009-491956), em vigor a partir de 2009-06-26

@@ -21,3 +21,5 @@ h) Outras matérias que os documentos constitutivos façam depender de delibera�
 2 - A assembleia de participantes não pode pronunciar-se sobre decisões concretas de investimento ou aprovar orientações ou recomendações sobre esta matéria para além do disposto na alínea b) do número anterior, salvo previsão diversa dos documentos constitutivos.
 
 3 - A convocação e o funcionamento da assembleia de participantes regem-se pelo disposto na lei para as assembleias de accionistas, salvo previsão diversa dos documentos constitutivos, nos termos da alínea d) do n.º 3 do artigo 65.º
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07

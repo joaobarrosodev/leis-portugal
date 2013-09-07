@@ -25,3 +25,5 @@ a) 20% das acções sem direito de voto de um mesmo emitente;
 b) 50% das obrigações de um mesmo emitente;
 
 c) 60% das unidades de participação de um mesmo OICVM.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07

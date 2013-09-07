@@ -49,3 +49,5 @@ b) Conceder crédito ou prestar garantias por conta dos OICVM, não obstante a p
 c) Efectuar por conta dos OICVM vendas a descoberto dos activos referidos nas alíneas a), b), c), e), f) e g) do n.º 1 do artigo 45.º;
 
 d) Adquirir para o OICVM quaisquer activos objecto de garantias reais, penhora ou procedimentos cautelares.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07

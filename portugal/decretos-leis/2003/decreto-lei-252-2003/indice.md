@@ -2,6 +2,10 @@
 
 [Diploma](preambulo.md)
 
+[Artigo 45.º-A — Instrumentos financeiros derivados](artigo-0045-a.md)
+
+[Artigo 44.º-A — Instrumentos do mercado monetário](artigo-0044-a.md)
+
 [Artigo 1.º — Regime jurídico dos organismos de investimento colectivo](artigo-0001.md)
 
 [Artigo 2.º — Regime transitório](artigo-0002.md)
@@ -28,9 +32,15 @@
 
 ## Anexo — Regime jurídico dos organismos de investimento colectivo
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07
+
 ## Título I — Dos organismos de investimento colectivo
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07
+
 ### Capítulo I — Disposições gerais
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07
 
 [Artigo 1.º — Âmbito de aplicação e definições](anexo/artigo-0001.md)
 
@@ -54,6 +64,8 @@
 
 ### Capítulo II — Vicissitudes dos OIC
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07
+
 [Artigo 11.º — Autorização e constituição](anexo/artigo-0011.md)
 
 [Artigo 12.º — Recusa da autorização](anexo/artigo-0012.md)
@@ -76,6 +88,8 @@
 
 ### Capítulo III — OIC fechados
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07
+
 [Artigo 21.º — Regime aplicável](anexo/artigo-0021.md)
 
 [Artigo 22.º — Participantes, unidades de participação e capital](anexo/artigo-0022.md)
@@ -94,9 +108,15 @@
 
 ## Título II — Das entidades relacionadas com os OIC
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07
+
 ### Capítulo I — Entidades gestoras
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07
 
 [Artigo 29.º — Entidades gestoras](anexo/artigo-0029.md)
 
@@ -104,17 +124,23 @@
 
 #### Secção II — Objecto social e fundos próprios
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07
+
 [Artigo 31.º — Objecto social das sociedades gestoras de fundos de investimento mobiliário](anexo/artigo-0031.md)
 
 [Artigo 32.º — Fundos próprios das sociedades gestoras de fundos de investimento mobiliário](anexo/artigo-0032.md)
 
 #### Secção III — Deveres
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07
+
 [Artigo 33.º — Deveres gerais](anexo/artigo-0033.md)
 
 [Artigo 34.º — Conflito de interesses e operações proibidas](anexo/artigo-0034.md)
 
 #### Secção IV — Subcontratação
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07
 
 [Artigo 35.º — Princípios](anexo/artigo-0035.md)
 
@@ -124,6 +150,8 @@
 
 ### Capítulo II — Depositários
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07
+
 [Artigo 38.º — Depositários](anexo/artigo-0038.md)
 
 [Artigo 39.º — Remuneração](anexo/artigo-0039.md)
@@ -132,27 +160,33 @@
 
 ### Capítulo III — Entidades comercializadoras
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07
+
 [Artigo 41.º — Entidades comercializadoras](anexo/artigo-0041.md)
 
 [Artigo 42.º — Deveres das entidades comercializadoras](anexo/artigo-0042.md)
 
 ### Capítulo IV — Outras entidades
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07
+
 [Artigo 43.º — Auditores](anexo/artigo-0043.md)
 
 ## Título III — Da actividade dos OICVM
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07
+
 ### Capítulo I — Património dos OICVM
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07
 
 #### Secção I — Activos
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07
+
 [Artigo 44.º — Valores mobiliários](anexo/artigo-0044.md)
 
-[Artigo 44.º-A — Instrumentos do mercado monetário](artigo-0044-a.md)
-
 [Artigo 45.º — Instrumentos financeiros elegíveis](anexo/artigo-0045.md)
-
-[Artigo 45.º-A — Instrumentos financeiros derivados](artigo-0045-a.md)
 
 [Artigo 45.º-B — Índices financeiros](anexo/artigo-0045-b.md)
 
@@ -163,6 +197,8 @@
 [Artigo 48.º — Endividamento](anexo/artigo-0048.md)
 
 #### Secção II — Limites
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07
 
 [Artigo 49.º — Limites por entidade](anexo/artigo-0049.md)
 
@@ -180,9 +216,13 @@
 
 #### Secção III — Encargos e receitas
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07
+
 [Artigo 56.º — Encargos e receitas](anexo/artigo-0056.md)
 
 #### Secção IV — Valorização das carteiras e das unidades de participação
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07
 
 [Artigo 57.º — Princípio de valorização](anexo/artigo-0057.md)
 
@@ -190,13 +230,19 @@
 
 ### Capítulo II — Conflitos de interesses e operações proibidas
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07
+
 [Artigo 59.º — Participações qualificadas](anexo/artigo-0059.md)
 
 [Artigo 60.º — Operações proibidas](anexo/artigo-0060.md)
 
 ### Capítulo III — Informação
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07
+
 #### Secção I — Documentos constitutivos
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07
 
 [Artigo 61.º — Documentos constitutivos](anexo/artigo-0061.md)
 
@@ -212,6 +258,8 @@
 
 #### Secção II — Contas
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07
+
 [Artigo 67.º — Relatórios e contas dos OICVM](anexo/artigo-0067.md)
 
 [Artigo 68.º — Divulgação](anexo/artigo-0068.md)
@@ -219,6 +267,8 @@
 [Artigo 69.º — Contabilidade](anexo/artigo-0069.md)
 
 #### Secção III — Outra informação
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07
 
 [Artigo 70.º — Meios de publicação](anexo/artigo-0070.md)
 
@@ -232,7 +282,11 @@
 
 ### Capítulo IV — Comercialização
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07
+
 #### Secção I — Comercialização em Portugal
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07
 
 [Artigo 75.º — Subscrição e resgate](anexo/artigo-0075.md)
 
@@ -242,11 +296,15 @@
 
 #### Secção II — Comercialização transfronteiriça
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07
+
 [Artigo 78.º — Comercialização em Portugal](anexo/artigo-0078.md)
 
 [Artigo 79.º — Comercialização no estrangeiro](anexo/artigo-0079.md)
 
 ### Capítulo V — Agrupamentos de OICVM e OIC garantidos
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07
 
 [Artigo 80.º — Agrupamentos](anexo/artigo-0080.md)
 
@@ -254,9 +312,13 @@
 
 ### Capítulo VI — Sociedades de investimento mobiliário
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07
+
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 71/2010 - Diário da República n.º 117/2010, Série I de 2010-06-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2010-335466), em vigor a partir de 2010-06-23
 
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 71/2010 - Diário da República n.º 117/2010, Série I de 2010-06-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2010-335466), em vigor a partir de 2010-06-23
 
@@ -271,6 +333,8 @@
 [Artigo 81.º-E — Fundos próprios](anexo/artigo-0081-e.md)
 
 #### Secção II — Acesso e exercício da actividade
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 71/2010 - Diário da República n.º 117/2010, Série I de 2010-06-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2010-335466), em vigor a partir de 2010-06-23
 
@@ -297,6 +361,8 @@
 [Artigo 81.º-Q — Liquidação e partilha](anexo/artigo-0081-q.md)
 
 ## Título IV — Supervisão e regulamentação
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07
 
 [Artigo 82.º — Supervisão](anexo/artigo-0082.md)
 
