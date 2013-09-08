@@ -22,6 +22,8 @@ e) Orçamento baseado na espécie e quantidade de trabalhos constantes das medi�
 
 f) Outros elementos estruturantes do projecto, nomeadamente, fichas técnicas, plantas topográficas, esquemas da rede de tubagem e cablagem, quadros de dimensionamento, cálculos de níveis de sinal, esquemas de instalação eléctrica e terras das infra-estruturas, análise das especificidades das ligações às infra-estruturas de telecomunicações das empresas de comunicações electrónicas.
 
-2 - Nas situações previstas na alínea c) do n.º 1 do artigo 67.º o projecto só pode ser subscrito por técnico habilitado.
+2 - (Revogado.)
 
 3 - O ICP-ANACOM pode publicar modelos de projectos técnicos a serem seguidos em determinados tipos de instalação.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 47/2013 - Diário da República n.º 131/2013, Série I de 2013-07-10](https://diariodarepublica.pt/dr/detalhe/lei/47-2013-497859), em vigor a partir de 2013-09-08

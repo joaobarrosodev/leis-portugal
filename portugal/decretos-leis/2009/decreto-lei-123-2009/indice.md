@@ -102,15 +102,17 @@
 
 [Artigo 41.º — Qualificações do instalador ITUR](artigo-0041.md)
 
-[Artigo 42.º — Inscrição de instalador ITUR](artigo-0042.md)
+[Artigo 42.º — Título profissional de instalador ITUR habilitado pelo ICP-ANACOM](artigo-0042.md)
 
 [Artigo 43.º — Obrigações do instalador ITUR](artigo-0043.md)
 
-#### Secção V — Entidades formadoras de instaladores ITUR
+#### Secção V — Entidades formadoras ITUR
 
-[Artigo 44.º — Formação habilitante de instaladores ITUR](artigo-0044.md)
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 47/2013 - Diário da República n.º 131/2013, Série I de 2013-07-10](https://diariodarepublica.pt/dr/detalhe/lei/47-2013-497859), em vigor a partir de 2013-09-08
 
-[Artigo 45.º — Registo de entidades formadoras de instaladores ITUR](artigo-0045.md)
+[Artigo 44.º — Formação de projetistas e instaladores ITUR](artigo-0044.md)
+
+[Artigo 45.º — Certificação de entidades formadoras de projetistas e instaladores ITUR](artigo-0045.md)
 
 [Artigo 46.º — Regime do registo de entidades formadoras de instaladores ITUR](artigo-0046.md)
 
@@ -118,7 +120,7 @@
 
 [Artigo 48.º — Alterações ao registo de entidades formadoras de instaladores ITUR](artigo-0048.md)
 
-[Artigo 49.º — Obrigações da entidade formadora de instaladores ITUR](artigo-0049.md)
+[Artigo 49.º — Obrigações da entidade formadora de projetistas e instaladores ITUR](artigo-0049.md)
 
 #### Secção VI — Alteração de infra-estruturas de telecomunicações em ITUR privadas
 
@@ -170,7 +172,7 @@
 
 [Artigo 67.º — Qualificação do projectista ITED](artigo-0067.md)
 
-[Artigo 68.º — Renovação da inscrição prévia de projectista ITED](artigo-0068.md)
+[Artigo 68.º — Título profissional de projetista ITED habilitado pelo ICP-ANACOM](artigo-0068.md)
 
 [Artigo 69.º — Obrigações do projectista ITED](artigo-0069.md)
 
@@ -186,17 +188,17 @@
 
 [Artigo 74.º — Qualificações do instalador ITED](artigo-0074.md)
 
-[Artigo 75.º — Inscrição de instalador ITED](artigo-0075.md)
+[Artigo 75.º — Título profissional de instalador ITED habilitado pelo ICP-ANACOM](artigo-0075.md)
 
 [Artigo 76.º — Obrigações do instalador ITED](artigo-0076.md)
 
 #### Secção V — Entidades formadoras ITED
 
-[Artigo 77.º — Formação habilitante de projectista e instaladores ITED](artigo-0077.md)
+[Artigo 77.º — Formação habilitante de projetistas e instaladores ITED](artigo-0077.md)
 
-[Artigo 78.º — Registo de entidades formadoras ITED](artigo-0078.md)
+[Artigo 78.º — Certificação de entidades formadoras de projetistas e instaladores ITED](artigo-0078.md)
 
-[Artigo 79.º — Obrigações da entidade formadora ITED](artigo-0079.md)
+[Artigo 79.º — Obrigações da entidade formadora de projetistas e instaladores ITED](artigo-0079.md)
 
 [Artigo 80.º — Encargos de projecto e instalação das ITED](artigo-0080.md)
 
@@ -206,7 +208,7 @@
 
 #### Secção VI — ITED dos edifícios construídos
 
-[Artigo 83.º — Alteração de infra-estruturas em edifícios com certificado ITED](artigo-0083.md)
+[Artigo 83.º — Alteração de infraestruturas em edifícios](artigo-0083.md)
 
 [Artigo 84.º — Alteração de infra-estruturas em edifícios sem certificado ITED](artigo-0084.md)
 
@@ -235,6 +237,8 @@
 [Artigo 93.º — Auto de notícia](artigo-0093.md)
 
 [Artigo 94.º — Perda a favor do Estado](artigo-0094.md)
+
+[Artigo 94.º-A — Falsidade de elemento comprovativo dos requisitos de emissão do título profissional e incumprimento](artigo-0094-a.md)
 
 ### Capítulo VIII — Disposições transitórias e finais
 
@@ -268,9 +272,15 @@
 
 [Artigo 106.º — Aprovação dos manuais ITUR e ITED](artigo-0106.md)
 
+[Artigo 106.º-A — Divulgação de informação relativa às ITUR e às ITED](artigo-0106-a.md)
+
 [Artigo 107.º — Contagem de prazos](artigo-0107.md)
 
+[Artigo 107.º-A — Desmaterialização dos procedimentos](artigo-0107-a.md)
+
 [Artigo 108.º — Apresentação de documentos disponíveis na Internet](artigo-0108.md)
+
+[Artigo 108.º-A — Cooperação administrativa](artigo-0108-a.md)
 
 [Artigo 109.º — Norma revogatória](artigo-0109.md)
 

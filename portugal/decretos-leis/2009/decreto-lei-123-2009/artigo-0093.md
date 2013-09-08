@@ -1,9 +1,5 @@
 ###### Artigo 93.º — Auto de notícia
 
-1 - Os autos de notícia lavrados no cumprimento das disposições do presente decreto-lei fazem fé sobre os factos presenciados pelos autuantes, até prova em contrário.
+(Revogado.)
 
-2 - O disposto no número anterior aplica-se aos elementos de prova obtidos através de aparelhos ou instrumentos aprovados nos termos legais e regulamentares.
-
-3 - Do auto de notícia deve constar o endereço do autuado, sendo este advertido de que o endereço fornecido vale para efeitos de notificação.
-
-4 - Quando o responsável pela contra-ordenação for uma pessoa colectiva ou uma sociedade, deve indicar-se, sempre que possível, a identificação, a residência e o local de trabalho dos respectivos gerentes, administradores ou directores.
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 47/2013 - Diário da República n.º 131/2013, Série I de 2013-07-10](https://diariodarepublica.pt/dr/detalhe/lei/47-2013-497859), em vigor a partir de 2013-09-08

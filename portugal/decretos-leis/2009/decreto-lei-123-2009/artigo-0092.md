@@ -1,3 +1,5 @@
 ###### Artigo 92.º — Notificações em processo contra-ordenacional
 
-Quando, em processo de contra-ordenação, o notificando não for encontrado ou se recusar a receber a notificação efectuada nos termos gerais, a mesma é feita através da publicação de anúncios em dois números seguidos de um dos jornais de maior circulação na localidade da última residência do notificando ou de maior circulação nacional.
+(Revogado.)
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 47/2013 - Diário da República n.º 131/2013, Série I de 2013-07-10](https://diariodarepublica.pt/dr/detalhe/lei/47-2013-497859), em vigor a partir de 2013-09-08

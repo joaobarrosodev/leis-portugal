@@ -4,7 +4,7 @@
 
 a) Elaborar, publicitar e comunicar ao ICP-ANACOM, no prazo de 90 dias a contar da data da publicação do presente decreto-lei, os procedimentos e condições relativos à atribuição dos direitos de passagem previstos no artigo 6.º;
 
-b) Publicitar e comunicar ao ICP-ANACOM, no prazo de 30 dias a contar da data da publicação do presente decreto-lei, as instruções técnicas previstas no n.º 1 do artigo 10.º, aplicáveis à construção ou a qualquer intervenção sobre as infra-estruturas.
+b) Publicitar e comunicar ao ICP-ANACOM, no prazo de 30 dias a contar da data da publicação do presente decreto-lei, as instruções técnicas previstas no n.º 1 do artigo 11.º, aplicáveis à construção ou a qualquer intervenção sobre as infraestruturas.
 
 2 - As entidades referidas no artigo 2.º do presente decreto-lei devem, no prazo de 30 dias a contar da data da publicação do presente decreto-lei:
 
@@ -25,3 +25,5 @@ d) Comunicar ao ICP-ANACOM quais as empresas de comunicações electrónicas que
 4 - Enquanto o SIC não estiver em funcionamento, os anúncios de realização de obras previstos no n.º 1 do artigo 9.º devem ser comunicados ao ICP-ANACOM que fica obrigado a divulgá-los simplificadamente no seu sítio na Internet, com indicação da entidade promotora e do ponto de contacto.
 
 > Nota: [Artigo 5.º, Decreto-Lei n.º 258/2009 - Diário da República n.º 187/2009, Série I de 2009-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/258-2009-490675) As empresas de comunicações electrónicas dispõem de 30 dias, cuja contagem inicia no dia 25 de setembro de 2009, para cumprir o disposto no n.º 2 do presente artigo.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 47/2013 - Diário da República n.º 131/2013, Série I de 2013-07-10](https://diariodarepublica.pt/dr/detalhe/lei/47-2013-497859), em vigor a partir de 2013-09-08
