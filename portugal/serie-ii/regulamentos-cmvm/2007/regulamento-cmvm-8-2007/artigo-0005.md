@@ -56,4 +56,6 @@ aa) Contacto para esclarecimentos sobre quaisquer dúvidas relativas ao contrato
 
 bb) Lei aplicável ao contrato.
 
+> Revogado pelo/a Artigo 107.º do/a [Regulamento da CMVM n.º 5/2013 - Diário da República n.º 173/2013, 1º Suplemento, Série II de 2013-09-09](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/5-2013-2019136), em vigor a partir de 2013-09-10, produz efeitos a partir de 2013-09-07
+
 > Alterado pelo/a Artigo 7.º do/a [Regulamento da CMVM n.º 1/2009 - Diário da República n.º 146/2009, Série II de 2009-07-30](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/1-2009-757016), em vigor a partir de 2009-07-31

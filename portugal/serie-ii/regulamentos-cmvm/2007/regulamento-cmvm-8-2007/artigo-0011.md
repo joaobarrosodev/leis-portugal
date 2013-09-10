@@ -15,3 +15,5 @@
 7 - Em derrogação ao número anterior, podem ser utilizados períodos de referência que correspondam a anos civis completos.
 
 8 - Os valores divulgados referentes a medidas de rendibilidade de fundos de pensões devem corresponder a fundos individualmente considerados, não podendo ser divulgadas medidas de rendibilidade médias que integrem no seu cálculo mais que um fundo de pensões.
+
+> Revogado pelo/a Artigo 107.º do/a [Regulamento da CMVM n.º 5/2013 - Diário da República n.º 173/2013, 1º Suplemento, Série II de 2013-09-09](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/5-2013-2019136), em vigor a partir de 2013-09-10, produz efeitos a partir de 2013-09-07

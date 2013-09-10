@@ -15,3 +15,5 @@ e) A divulgação do rendimento mínimo garantido, se aplicável.
 2 - Sempre que sejam divulgadas medidas de rendibilidade anualizadas que tenham por base um período de referência superior a 1 ano, é feita menção de que tal rendibilidade apenas seria obtida se o investimento fosse efectuado durante a totalidade do período de referência.
 
 3 - Sempre que sejam divulgadas medidas de rendibilidade é igualmente divulgado o risco.
+
+> Revogado pelo/a Artigo 107.º do/a [Regulamento da CMVM n.º 5/2013 - Diário da República n.º 173/2013, 1º Suplemento, Série II de 2013-09-09](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/5-2013-2019136), em vigor a partir de 2013-09-10, produz efeitos a partir de 2013-09-07
