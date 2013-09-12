@@ -1,0 +1,16 @@
+# Lei n.º 75/2013
+
+Estabelece o regime jurídico das autarquias locais, aprova o estatuto das entidades intermunicipais, estabelece o
+
+- Identificador: `pt:dre:500023:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2013-56366098)
+- Registo no leis-portugal: `data/portugal/leis/2013/lei-75-2013.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2013-09-12 | Lei n.º 75/2013 |
