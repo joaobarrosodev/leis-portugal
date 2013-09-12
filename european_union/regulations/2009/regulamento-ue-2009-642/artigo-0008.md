@@ -11,13 +11,3 @@ Os requisitos de concepção ecológica estabelecidos na parte 2, secção 1, al
 Os requisitos de concepção ecológica estabelecidos na parte 2, secção 2, alíneas a) a e), do anexo I são aplicáveis a partir de 20 de Agosto de 2011.
 
 O presente regulamento é obrigatório em todos os seus elementos e directamente aplicável em todos os Estados-Membros.
-
-Feito em Bruxelas, em 22 de Julho de 2009.
-
-***Pela Comissão***
-
-**Andris PIEBALGS**
-
-***Membro da Comissão***
-
----
