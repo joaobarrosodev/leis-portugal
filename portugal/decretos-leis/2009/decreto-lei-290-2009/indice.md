@@ -184,7 +184,7 @@
 
 [Artigo 73.º — Procedimento de avaliação](artigo-0073.md)
 
-[Artigo 74.º — Fase obrigatória](artigo-0074.md)
+[Artigo 74.º — Procedimento de avaliação](artigo-0074.md)
 
 [Artigo 75.º — Avaliação complementar](artigo-0075.md)
 

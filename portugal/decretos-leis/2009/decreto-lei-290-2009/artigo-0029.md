@@ -18,4 +18,8 @@ a) O valor do IAS, por cada destinatário colocado com contrato de trabalho a te
 
 b) Uma vez e meia o valor do IAS, por cada destinatário que crie o próprio emprego ou que seja colocado com contrato de trabalho sem termo.
 
-5 - Para efeitos do disposto no n.º 2 são elegíveis os custos com o pessoal afecto, rendas, alugueres e amortizações, preparação e desenvolvimento das acções e encargos gerais dos projectos.
+5 - A contagem do prazo máximo de um ano referido no número anterior suspende-se caso o destinatário seja integrado num estágio ou num contrato emprego-inserção que constitua uma etapa prévia do processo de inserção profissional, sendo retomada logo que este termine.
+
+6 - Para efeitos do disposto no n.º 2 são elegíveis os custos com o pessoal afecto, rendas, alugueres e amortizações, preparação e desenvolvimento das acções e encargos gerais dos projectos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 131/2013 - Diário da República n.º 175/2013, Série I de 2013-09-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-2013-500020), em vigor a partir de 2013-09-12

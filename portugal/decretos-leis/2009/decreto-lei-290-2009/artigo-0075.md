@@ -8,6 +8,6 @@ a) A construção do perfil de competências profissionais da pessoa com defici�
 
 b) A validação do processo em conjunto com a equipa técnica responsável pela fase obrigatória, elaborando novo relatório fundamentado.
 
-3 - Com base no relatório previsto nos n.os 5 e 6 do artigo anterior e na alínea b) do número anterior, a equipa técnica referida no artigo anterior emite parecer sobre o coeficiente de capacidade de trabalho a atribuir à pessoa com deficiências e incapacidades.
+3 - (Revogado).
 
-> Nota: [Decreto-Lei n.º 108/2015 - Diário da República n.º 116/2015, Série I de 2015-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2015-67507927) A Revogação foi operada nos termos da republicação do Diploma, constante do anexo ao Decreto-Lei n.º108/2015, de 17 de junho.
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 131/2013 - Diário da República n.º 175/2013, Série I de 2013-09-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-2013-500020), em vigor a partir de 2013-09-12
