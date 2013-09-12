@@ -1,6 +1,6 @@
-de 17 de Dezembro de 2008
+de 17 de dezembro de 2008
 
-que dá execução à Directiva 2005/32/CE do Parlamento Europeu e do Conselho no que respeita aos requisitos de concepção ecológica para o consumo de energia do equipamento eléctrico e electrónico doméstico e de escritório nos estados de vigília e de desactivação
+que dá execução à Diretiva 2005/32/CE do Parlamento Europeu e do Conselho no que respeita aos requisitos de conceção ecológica para o consumo de energia do equipamento elétrico e eletrónico doméstico e de escritório nos estados de vigília e desativação e de vigília em rede
 
 (Texto relevante para efeitos do EEE)
 
@@ -8,7 +8,7 @@ A COMISSÃO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia,
 
-Tendo em conta a Directiva 2005/32/CE do Parlamento Europeu e do Conselho, de 6 de Julho de 2005, relativa à criação de um quadro para definir os requisitos de concepção ecológica dos produtos que consomem energia e que altera a Directiva 92/42/CEE do Conselho e as Directivas 96/57/CE e 2000/55/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/17073f86-4e02-4222-9520-3c45d7b2e59f.0018.03/DOC_1#E0001)), nomeadamente o n.º 1 do artigo 15.º,
+Tendo em conta a Directiva 2005/32/CE do Parlamento Europeu e do Conselho, de 6 de Julho de 2005, relativa à criação de um quadro para definir os requisitos de concepção ecológica dos produtos que consomem energia e que altera a Directiva 92/42/CEE do Conselho e as Directivas 96/57/CE e 2000/55/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/fb0ee745-b637-4050-bb27-015d72fd299d.0018.03/DOC_1#E0001)), nomeadamente o n.º 1 do artigo 15.º,
 
 Após consulta do Fórum de Consulta sobre a concepção ecológica,
 
