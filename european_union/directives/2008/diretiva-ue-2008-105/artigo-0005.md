@@ -15,5 +15,3 @@ O período de referência para o estabelecimento dos valores inscritos nos inven
 Os Estados-Membros publicam os inventários actualizados nos seus planos de gestão de bacias hidrográficas actualizados, nos termos do n.º 7 do artigo 13.º da Directiva 2000/60/CE.
 
 5. Até 2018, a Comissão verifica se as emissões, descargas e perdas inscritas no inventário progridem no sentido do cumprimento dos objectivos de redução ou cessação estabelecidos na subalínea iv) da alínea a) do n.º 1 do artigo 4.º da Directiva 2000/60/CE, sem prejuízo dos n.^os^ 4 e 5 do artigo 4.º dessa directiva.
-
-6. As orientações técnicas para o estabelecimento de inventários são aprovadas pelo procedimento de regulamentação a que se refere o n.º 2 do artigo 9.º da presente directiva.

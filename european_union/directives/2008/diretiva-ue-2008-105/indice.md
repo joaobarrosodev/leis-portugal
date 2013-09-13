@@ -16,9 +16,19 @@
 
 [Artigo 7.º — Relatórios e revisão](artigo-0007.md)
 
-[Artigo 8.º — Revisão do Anexo X da Directiva 2000/60/CE](artigo-0008.md)
+[Artigo 7.º-A — Coordenação](artigo-0007-a.md)
+
+[Artigo 8º — Revisão do Anexo X da Diretiva 2000/60/CE](artigo-0008.md)
+
+[Artigo 8º-A — Disposições específicas para certas substâncias](artigo-0008-a.md)
+
+[Artigo 8º-B — Lista de vigilância](artigo-0008-b.md)
+
+[Artigo 8º-C — Disposições específicas para substâncias farmacêuticas](artigo-0008-c.md)
 
 [Artigo 9.º — Procedimento de comité](artigo-0009.md)
+
+[Artigo 9.º-A — Exercício da delegação](artigo-0009-a.md)
 
 [Artigo 10.º — Alteração da Directiva 2000/60/CE](artigo-0010.md)
 
@@ -32,42 +42,66 @@
 
 [Artigo 15.º — Destinatários](artigo-0015.md)
 
+## ANEXO I
+
+### NORMAS DE QUALIDADE AMBIENTAL E OUTROS POLUENTES
+
+[PARTE A: NORMAS DE QUALIDADE AMBIENTAL (NQA)](anexo-i/parte-a-normas-de-qualidade-ambiental-nqa.md)
+
+[PARTE B: APLICAÇÃO DAS NQA ESTABELECIDAS NA PARTE A](anexo-i/parte-b-aplicacao-das-nqa-estabelecidas-na-parte-a.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/66d82696-784f-4a55-9060-678e1076ae7d.0018.02/DOC_1#ntc1-L_2008348PT.01008401-E0001) [JO C 97 de 28.4.2007, p. 3](http://publications.europa.eu/resource/oj/JOC_2007_097_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/5fc45447-1b6e-4c30-beec-c2cfebc52582.0018.03/DOC_1#src.E0001)) JO C 97 de 28.4.2007, p. 3.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/66d82696-784f-4a55-9060-678e1076ae7d.0018.02/DOC_1#ntc2-L_2008348PT.01008401-E0002) Parecer do Parlamento Europeu de 22 de Maio de 2007 ([JO C 102 E de 24.4.2008, p. 90](http://publications.europa.eu/resource/oj/JOC_2008_102_E_TOC)), Posição Comum do Conselho de 20 de Dezembro de 2007 ([JO C 71 E de 18.3.2008, p. 1](http://publications.europa.eu/resource/oj/JOC_2008_071_E_TOC)) e Posição do Parlamento Europeu de 17 de Junho de 2008 (ainda não publicada no Jornal Oficial). Decisão do Conselho de 20 de Outubro de 2008.
+> ([^2^](http://publications.europa.eu/resource/cellar/5fc45447-1b6e-4c30-beec-c2cfebc52582.0018.03/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 22 de Maio de 2007 (JO C 102 E de 24.4.2008, p. 90), Posição Comum do Conselho de 20 de Dezembro de 2007 (JO C 71 E de 18.3.2008, p. 1) e Posição do Parlamento Europeu de 17 de Junho de 2008 (ainda não publicada no Jornal Oficial). Decisão do Conselho de 20 de Outubro de 2008.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/66d82696-784f-4a55-9060-678e1076ae7d.0018.02/DOC_1#ntc3-L_2008348PT.01008401-E0003) [JO L 242 de 10.9.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_242_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/5fc45447-1b6e-4c30-beec-c2cfebc52582.0018.03/DOC_1#src.E0003)) JO L 242 de 10.9.2002, p. 1.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/66d82696-784f-4a55-9060-678e1076ae7d.0018.02/DOC_1#ntc4-L_2008348PT.01008401-E0004) [JO L 327 de 22.12.2000, p. 1](http://publications.europa.eu/resource/oj/JOL_2000_327_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/5fc45447-1b6e-4c30-beec-c2cfebc52582.0018.03/DOC_1#src.E0004)) JO L 327 de 22.12.2000, p. 1.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/66d82696-784f-4a55-9060-678e1076ae7d.0018.02/DOC_1#ntc5-L_2008348PT.01008401-E0005) [JO L 331 de 15.12.2001, p. 1](http://publications.europa.eu/resource/oj/JOL_2001_331_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/5fc45447-1b6e-4c30-beec-c2cfebc52582.0018.03/DOC_1#src.E0005)) JO L 331 de 15.12.2001, p. 1.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/66d82696-784f-4a55-9060-678e1076ae7d.0018.02/DOC_1#ntc6-L_2008348PT.01008401-E0006) [JO L 181 de 4.7.1986, p. 16](http://publications.europa.eu/resource/oj/JOL_1986_181_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/5fc45447-1b6e-4c30-beec-c2cfebc52582.0018.03/DOC_1#src.E0006)) JO L 181 de 4.7.1986, p. 16.
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/66d82696-784f-4a55-9060-678e1076ae7d.0018.02/DOC_1#ntc7-L_2008348PT.01008401-E0007) [JO L 81 de 27.3.1982, p. 29](http://publications.europa.eu/resource/oj/JOL_1982_081_R_TOC).
+> ([^7^](http://publications.europa.eu/resource/cellar/5fc45447-1b6e-4c30-beec-c2cfebc52582.0018.03/DOC_1#src.E0007)) JO L 81 de 27.3.1982, p. 29.
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/66d82696-784f-4a55-9060-678e1076ae7d.0018.02/DOC_1#ntc8-L_2008348PT.01008401-E0008) [JO L 291 de 24.10.1983, p. 1](http://publications.europa.eu/resource/oj/JOL_1983_291_R_TOC).
+> ([^8^](http://publications.europa.eu/resource/cellar/5fc45447-1b6e-4c30-beec-c2cfebc52582.0018.03/DOC_1#src.E0008)) JO L 291 de 24.10.1983, p. 1.
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/66d82696-784f-4a55-9060-678e1076ae7d.0018.02/DOC_1#ntc9-L_2008348PT.01008401-E0009) [JO L 74 de 17.3.1984, p. 49](http://publications.europa.eu/resource/oj/JOL_1984_074_R_TOC).
+> ([^9^](http://publications.europa.eu/resource/cellar/5fc45447-1b6e-4c30-beec-c2cfebc52582.0018.03/DOC_1#src.E0009)) JO L 74 de 17.3.1984, p. 49.
 
-> [(^10^)](http://publications.europa.eu/resource/cellar/66d82696-784f-4a55-9060-678e1076ae7d.0018.02/DOC_1#ntc10-L_2008348PT.01008401-E0010) [JO L 274 de 17.10.1984, p. 11](http://publications.europa.eu/resource/oj/JOL_1984_274_R_TOC).
+> ([^10^](http://publications.europa.eu/resource/cellar/5fc45447-1b6e-4c30-beec-c2cfebc52582.0018.03/DOC_1#src.E0010)) JO L 274 de 17.10.1984, p. 11.
 
-> [(^11^)](http://publications.europa.eu/resource/cellar/66d82696-784f-4a55-9060-678e1076ae7d.0018.02/DOC_1#ntc11-L_2008348PT.01008401-E0011) [JO L 330 de 5.12.1998, p. 32](http://publications.europa.eu/resource/oj/JOL_1998_330_R_TOC).
+> ([^11^](http://publications.europa.eu/resource/cellar/5fc45447-1b6e-4c30-beec-c2cfebc52582.0018.03/DOC_1#src.E0011)) JO L 330 de 5.12.1998, p. 32.
 
-> [(^12^)](http://publications.europa.eu/resource/cellar/66d82696-784f-4a55-9060-678e1076ae7d.0018.02/DOC_1#ntc12-L_2008348PT.01008401-E0012) [JO L 33 de 4.2.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_033_R_TOC).
+> ([^12^](http://publications.europa.eu/resource/cellar/5fc45447-1b6e-4c30-beec-c2cfebc52582.0018.03/DOC_1#src.E0012)) JO L 33 de 4.2.2006, p. 1.
 
-> [(^13^)](http://publications.europa.eu/resource/cellar/66d82696-784f-4a55-9060-678e1076ae7d.0018.02/DOC_1#ntc13-L_2008348PT.01008401-E0013) [JO L 230 de 19.8.1991, p. 1](http://publications.europa.eu/resource/oj/JOL_1991_230_R_TOC).
+> ([^13^](http://publications.europa.eu/resource/cellar/5fc45447-1b6e-4c30-beec-c2cfebc52582.0018.03/DOC_1#src.E0013)) JO L 230 de 19.8.1991, p. 1.
 
-> [(^14^)](http://publications.europa.eu/resource/cellar/66d82696-784f-4a55-9060-678e1076ae7d.0018.02/DOC_1#ntc14-L_2008348PT.01008401-E0014) [JO L 24 de 29.1.2008, p. 8](http://publications.europa.eu/resource/oj/JOL_2008_024_R_TOC).
+> ([^14^](http://publications.europa.eu/resource/cellar/5fc45447-1b6e-4c30-beec-c2cfebc52582.0018.03/DOC_1#src.E0014)) JO L 24 de 29.1.2008, p. 8.
 
-> [(^15^)](http://publications.europa.eu/resource/cellar/66d82696-784f-4a55-9060-678e1076ae7d.0018.02/DOC_1#ntc15-L_2008348PT.01008401-E0015) [JO L 227 de 8.9.1993, p. 9](http://publications.europa.eu/resource/oj/JOL_1993_227_R_TOC).
+> ([^15^](http://publications.europa.eu/resource/cellar/5fc45447-1b6e-4c30-beec-c2cfebc52582.0018.03/DOC_1#src.E0015)) JO L 227 de 8.9.1993, p. 9.
 
-> [(^16^)](http://publications.europa.eu/resource/cellar/66d82696-784f-4a55-9060-678e1076ae7d.0018.02/DOC_1#ntc16-L_2008348PT.01008401-E0016) [JO L 123 de 24.4.1998, p. 1](http://publications.europa.eu/resource/oj/JOL_1998_123_R_TOC).
+> ([^16^](http://publications.europa.eu/resource/cellar/5fc45447-1b6e-4c30-beec-c2cfebc52582.0018.03/DOC_1#src.E0016)) JO L 123 de 24.4.1998, p. 1.
 
-> [(^17^)](http://publications.europa.eu/resource/cellar/66d82696-784f-4a55-9060-678e1076ae7d.0018.02/DOC_1#ntc17-L_2008348PT.01008401-E0017) [JO L 396 de 30.12.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_396_R_TOC). Rectificação no [JO L 136 de 29.5.2007, p. 3](http://publications.europa.eu/resource/oj/JOL_2007_136_R_TOC).
+> ([^17^](http://publications.europa.eu/resource/cellar/5fc45447-1b6e-4c30-beec-c2cfebc52582.0018.03/DOC_1#src.E0017)) JO L 396 de 30.12.2006, p. 1. Rectificação no JO L 136 de 29.5.2007, p. 3.
 
-> [(^18^)](http://publications.europa.eu/resource/cellar/66d82696-784f-4a55-9060-678e1076ae7d.0018.02/DOC_1#ntc18-L_2008348PT.01008401-E0018) [JO C 321 de 31.12.2003, p. 1](http://publications.europa.eu/resource/oj/JOC_2003_321_R_TOC).
+> ([^18^](http://publications.europa.eu/resource/cellar/5fc45447-1b6e-4c30-beec-c2cfebc52582.0018.03/DOC_1#src.E0018)) JO C 321 de 31.12.2003, p. 1.
 
-> [(^19^)](http://publications.europa.eu/resource/cellar/66d82696-784f-4a55-9060-678e1076ae7d.0018.02/DOC_1#ntc19-L_2008348PT.01008401-E0019) [JO L 184 de 17.7.1999, p. 23](http://publications.europa.eu/resource/oj/JOL_1999_184_R_TOC).
+> ([^19^](http://publications.europa.eu/resource/cellar/5fc45447-1b6e-4c30-beec-c2cfebc52582.0018.03/DOC_1#src.E0019)) JO L 184 de 17.7.1999, p. 23.
+
+> ([^20^](http://publications.europa.eu/resource/cellar/5fc45447-1b6e-4c30-beec-c2cfebc52582.0018.03/DOC_1#src.E0020)) JO L 201 de 1.8.2009, p. 36.
+
+> ([^21^](http://publications.europa.eu/resource/cellar/5fc45447-1b6e-4c30-beec-c2cfebc52582.0018.03/DOC_1#src.E0021)) JO L 41 de 14.2.2003, p. 26.
+
+> ([^22^](http://publications.europa.eu/resource/cellar/5fc45447-1b6e-4c30-beec-c2cfebc52582.0018.03/DOC_1#src.E0022)) Regulamento (CE) n.º 1107/2009 do Parlamento Europeu e do Conselho, de 21 de outubro de 2009, relativo à colocação dos produtos fitofarmacêuticos no mercado (JO L 309 de 24.11.2009, p. 1).
+
+> ([^23^](http://publications.europa.eu/resource/cellar/5fc45447-1b6e-4c30-beec-c2cfebc52582.0018.03/DOC_1#src.E0023)) Regulamento (UE) n.º 528/2012 do Parlamento Europeu e do Conselho, de 22 de maio de 2012, relativo à disponibilização no mercado e à utilização de produtos biocidas (JO L 167 de 27.6.2012, p. 1).
+
+> ([^24^](http://publications.europa.eu/resource/cellar/5fc45447-1b6e-4c30-beec-c2cfebc52582.0018.03/DOC_1#src.E0024)) Diretiva 2010/75/UE do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, relativa às emissões industriais (prevenção e controlo integrados da poluição) (JO L 334 de 17.12.2010, p. 17).
+
+> ([^25^](http://publications.europa.eu/resource/cellar/5fc45447-1b6e-4c30-beec-c2cfebc52582.0018.03/DOC_1#src.E0025)) Diretiva 2001/82/CE do Parlamento Europeu e do Conselho, de 6 de novembro de 2001, que estabelece um código comunitário relativo aos medicamentos veterinários (JO L 311 de 28.11.2001, p. 1).
+
+> ([^26^](http://publications.europa.eu/resource/cellar/5fc45447-1b6e-4c30-beec-c2cfebc52582.0018.03/DOC_1#src.E0026)) Diretiva 2001/83/CE do Parlamento Europeu e do Conselho, de 6 de novembro de 2001, que estabelece um código comunitário relativo aos medicamentos para uso humano (JO L 311 de 28.11.2001, p. 67).
+
+> ([^27^](http://publications.europa.eu/resource/cellar/5fc45447-1b6e-4c30-beec-c2cfebc52582.0018.03/DOC_1#src.E0027)) JO L 55 de 28.2.2011, p. 13.

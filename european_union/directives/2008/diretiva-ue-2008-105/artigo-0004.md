@@ -13,5 +13,3 @@ b) Das medidas tomadas para reduzir a dimensão das zonas de mistura no futuro, 
 a) Limitada à proximidade do ponto de descarga;
 
 b) Proporcionada, atendendo à concentração de poluentes no ponto de descarga e às condições relativas a emissões de poluentes constantes da legislação anterior, tais como as autorizações e/ou licenças referidas na alínea g) do n.º 3 do artigo 11.º da Directiva 2000/60/CE e demais legislação comunitária aplicável, em conformidade com a aplicação das melhores técnicas disponíveis e com o artigo 10.º da Directiva 2000/60/CE, em especial após a revisão dessa legislação anterior.
-
-4. As orientações técnicas para a identificação das zonas de mistura são aprovadas pelo procedimento de regulamentação a que se refere o n.º 2 do artigo 9.º da presente directiva.
