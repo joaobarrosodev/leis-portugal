@@ -1,0 +1,11 @@
+###### Artigo 2.º — Âmbito de aplicação
+
+1. A presente Portaria aplica-se aos empregadores que celebrem, após a sua entrada em vigor, contratos de trabalho, regulados pelo Código do Trabalho, aprovado pela [Lei n.º 7/2009](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), de 12 de fevereiro, e alterado pelas Leis n.os [105/2009](https://diariodarepublica.pt/dr/detalhe/lei/105-2009-489755), de 14 de setembro, [53/2011](https://diariodarepublica.pt/dr/detalhe/lei/53-2011-668541), de 14 de outubro, [23/2012](https://diariodarepublica.pt/dr/detalhe/lei/23-2012-178501), de 25 de junho, [47/2012](https://diariodarepublica.pt/dr/detalhe/lei/47-2012-174796), de 29 de agosto, e [69/2013](https://diariodarepublica.pt/dr/detalhe/lei/69-2013-499541), de 30 de agosto.
+
+2. A presente Portaria tem aplicação às empresas de trabalho temporário, qualquer que seja a duração do contrato celebrado com o trabalhador temporário.
+
+3. Excluem-se do âmbito da presente Portaria:
+
+a) Os empregadores que celebrem contratos de trabalho de muito curta duração, regulados no artigo 142.º do Código do Trabalho;
+
+b) Os órgãos e serviços a que se referem os n.os 1 a 4 do artigo 3.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, que estabelece os regimes de vinculação, de carreiras e de remunerações dos trabalhadores que exercem funções públicas, alterada pelas Leis n.os [64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de dezembro, [3-B/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), de 28 de abril, [34/2010](https://diariodarepublica.pt/dr/detalhe/lei/34-2010-344267), de 2 de setembro, [55-A/2010](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), de 31 de dezembro, [64-B/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), de 30 de dezembro, [66/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-2012-189513), de 31 de dezembro, e [66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), de 31 de dezembro, e pelo [Decreto-Lei n.º 47/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2013-259966), de 5 de abril, incluindo os institutos públicos de regime especial e ainda as entidades públicas reclassificadas.
