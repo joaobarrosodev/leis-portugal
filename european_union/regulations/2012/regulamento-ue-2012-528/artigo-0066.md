@@ -1,6 +1,6 @@
 ###### Artigo 66.º — Confidencialidade
 
-1. O Regulamento (CE) n.º 1049/2001 do Parlamento Europeu e do Conselho, de 30 de maio de 2001, relativo ao acesso do público aos documentos do Parlamento Europeu, do Conselho e da Comissão [([^50])](http://publications.europa.eu/resource/cellar/fa07f386-c733-11e1-b84a-01aa75ed71a1.0019.04/DOC_1#ntr50-L_2012167PT.01000101-E0050) e as regras do Conselho de Administração da Agência, adotadas nos termos do artigo 118.º, n.º 3, do Regulamento (CE) n.º 1907/2006, são aplicáveis, para fins do presente regulamento, aos documentos que se encontrem na posse da Agência.
+1. O Regulamento (CE) n.º 1049/2001 do Parlamento Europeu e do Conselho, de 30 de maio de 2001, relativo ao acesso do público aos documentos do Parlamento Europeu, do Conselho e da Comissão ([^50^](http://publications.europa.eu/resource/cellar/ec8058e3-d4a8-48a7-8a11-3924b1f680bf.0019.03/DOC_1#E0050)) e as regras do Conselho de Administração da Agência, adotadas nos termos do artigo 118.º, n.º 3, do Regulamento (CE) n.º 1907/2006, são aplicáveis, para fins do presente regulamento, aos documentos que se encontrem na posse da Agência.
 
 2. A Agência e as autoridades competentes recusam o acesso às informações se a sua divulgação prejudicar a proteção dos interesses comerciais, da privacidade ou da segurança das pessoas em causa.
 

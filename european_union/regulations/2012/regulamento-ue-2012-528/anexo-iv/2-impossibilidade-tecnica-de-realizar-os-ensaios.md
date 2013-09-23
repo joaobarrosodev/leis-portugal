@@ -1,0 +1,3 @@
+### 2. IMPOSSIBILIDADE TÉCNICA DE REALIZAR OS ENSAIOS
+
+Se, devido às propriedades da substância (por exemplo, por não poderem ser utilizadas substâncias muito voláteis, muito reativas ou instáveis, por a mistura da substância com água poder provocar incêndios ou explosões ou por não ser possível a radio marcação da substância, necessária em certos estudos), não for tecnicamente possível efetuar um determinado estudo, os ensaios relativos ao parâmetro específico podem ser dispensados. Devem ser sempre respeitadas as orientações constantes dos métodos de ensaio pertinentes, nomeadamente no tocante às limitações técnicas dos métodos.

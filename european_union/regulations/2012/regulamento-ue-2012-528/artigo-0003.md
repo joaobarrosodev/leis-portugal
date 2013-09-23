@@ -2,7 +2,7 @@
 
 1. Para efeitos do presente regulamento, entende-se por:
 
-a) «Produtos biocidas» — qualquer substância ou mistura, na forma em que são fornecidos ao utilizador, que consistam, contenham ou que gerem uma ou mais substâncias ativas, com o objetivo de destruir, repelir ou neutralizar um organismo prejudicial, prevenir a sua ação ou controlá-la de qualquer outra forma, por meios que não sejam a simples ação física ou mecânica, — qualquer substância ou mistura gerada a partir de substâncias ou misturas que não sejam abrangidas pelo âmbito de aplicação do primeiro travessão e utilizada com o objetivo de destruir, repelir ou neutralizar um organismo prejudicial, prevenir a sua ação ou controlá-la de qualquer outra forma, por meios que não sejam a simples ação física ou mecânica. Um artigo tratado que tenha uma função biocida primária é considerado um produto biocida;
+a) «Produtos biocidas»
 
 — qualquer substância ou mistura, na forma em que são fornecidos ao utilizador, que consistam, contenham ou que gerem uma ou mais substâncias ativas, com o objetivo de destruir, repelir ou neutralizar um organismo prejudicial, prevenir a sua ação ou controlá-la de qualquer outra forma, por meios que não sejam a simples ação física ou mecânica,
 
@@ -16,7 +16,7 @@ d) «Substância ativa existente» uma substância que se encontrava no mercado 
 
 e) «Nova substância ativa» uma substância que não se encontrava no mercado em 14 de maio de 2000 enquanto substância ativa de um produto biocida para fins diferentes da investigação e desenvolvimento científicos ou da investigação e desenvolvimento orientados para produtos e processos;
 
-f) «Substância que suscita preocupação» qualquer substância, com exceção da substância ativa, com capacidade própria para causar de imediato ou num futuro mais distante um efeito adverso nos seres humanos, especialmente nos grupos vulneráveis, nos animais ou no ambiente e que esteja presente ou seja produzida num produto biocida em concentração suficiente para que se verifiquem riscos desse efeito. Normalmente, exceto se houver outros motivos de preocupação, tal substância: — está classificada como substância perigosa ou preenche os critérios para ser classificada como substância perigosa nos termos da Diretiva 67/548/CEE e está presente no produto biocida numa concentração que leva a que este seja considerado perigoso, na aceção dos artigos 5.º, 6.º e 7.º da Diretiva 1999/45/CE, ou — está classificada como substância perigosa ou preenche os critérios para ser classificada como substância perigosa nos termos do Regulamento (CE) n.º 1272/2008 e está presente no produto biocida numa concentração que leva a que este seja considerado perigoso, na aceção desse regulamento, — preenche os critérios para ser classificada como poluente orgânico persistente (POP) nos termos do Regulamento (CE) n.º 850/2004, ou preenche os critérios para ser classificada como persistente, bioacumulável e tóxica (PBT) ou muito persistente e muito bioacumulável (mPmB) nos termos do Anexo XIII do Regulamento (CE) n.º 1907/2006;
+f) «Substância que suscita preocupação» qualquer substância, com exceção da substância ativa, com capacidade própria para causar de imediato ou num futuro mais distante um efeito adverso nos seres humanos, especialmente nos grupos vulneráveis, nos animais ou no ambiente e que esteja presente ou seja produzida num produto biocida em concentração suficiente para que se verifiquem riscos desse efeito.
 
 — está classificada como substância perigosa ou preenche os critérios para ser classificada como substância perigosa nos termos da Diretiva 67/548/CEE e está presente no produto biocida numa concentração que leva a que este seja considerado perigoso, na aceção dos artigos 5.º, 6.º e 7.º da Diretiva 1999/45/CE, ou
 
@@ -62,7 +62,7 @@ x) «Agência» a Agência Europeia dos Produtos Químicos criada pelo Regulamen
 
 y) «Publicidade» qualquer meio de promover a venda ou utilização de produtos biocidas por meios impressos, eletrónicos ou outros;
 
-z) «Nano material» uma substância natural ou fabricada ativa ou não ativa, que contém partículas num estado desagregado ou na forma de um agregado ou de um aglomerado, e em cuja distribuição número-tamanho 50 % ou mais das partículas têm uma ou mais dimensões externas na gama de tamanhos compreendidos entre 1 nm e 100 nm. Os fulerenos, flocos de grafeno e nano tubos de carbono de parede simples com uma ou mais dimensões externas inferiores a 1 nm devem ser considerados nano materiais. Para efeitos da definição de nano material, os termos «partícula», «aglomerado» e «agregado» são definidos do seguinte modo: — «partícula», uma porção minúscula de matéria com fronteiras físicas definidas, — «aglomerado», um conjunto de partículas levemente agregadas ou de agregados em que a superfície externa é igual à soma das superfícies dos componentes específicos, — «agregado», uma partícula composta por partículas fortemente ligadas ou aglutinadas;
+z) «Nano material» uma substância natural ou fabricada ativa ou não ativa, que contém partículas num estado desagregado ou na forma de um agregado ou de um aglomerado, e em cuja distribuição número-tamanho 50 % ou mais das partículas têm uma ou mais dimensões externas na gama de tamanhos compreendidos entre 1 nm e 100 nm.
 
 — «partícula», uma porção minúscula de matéria com fronteiras físicas definidas,
 
@@ -78,7 +78,7 @@ a-C) «Alteração importante» uma alteração de uma autorização existente q
 
 a-D) «Grupos vulneráveis» pessoas para as quais é necessária especial atenção no contexto da avaliação dos efeitos agudos e crónicos dos produtos biocidas na saúde. Incluem-se neste grupo as grávidas e lactantes, os fetos, os lactentes e as crianças, os idosos e, quando sujeitos a elevada exposição aos produtos biocidas a longo prazo, os trabalhadores e os residentes;
 
-a-E) «Pequenas e médias empresas» ou «PME» pequenas e médias empresas, conforme definidas na Recomendação 2003/361/CE da Comissão, de 6 de maio de 2003, relativa à definição de micro, pequenas e médias empresas [([^40])](http://publications.europa.eu/resource/cellar/fa07f386-c733-11e1-b84a-01aa75ed71a1.0019.04/DOC_1#ntr40-L_2012167PT.01000101-E0040).
+a-E) «Pequenas e médias empresas» ou «PME» pequenas e médias empresas, conforme definidas na Recomendação 2003/361/CE da Comissão, de 6 de maio de 2003, relativa à definição de micro, pequenas e médias empresas ([^40^](http://publications.europa.eu/resource/cellar/ec8058e3-d4a8-48a7-8a11-3924b1f680bf.0019.03/DOC_1#E0040)).
 
 2. Para efeitos do presente regulamento, as definições constantes do artigo 3.º do Regulamento (CE) n.º 1907/2006 são aplicáveis aos seguintes termos:
 
@@ -92,6 +92,6 @@ d) Investigação e desenvolvimento orientados para produtos e processos;
 
 e) Investigação e desenvolvimento científicos.
 
-3. A pedido de um Estado-Membro, a Comissão pode decidir, por meio de atos de execução, se uma substância é um nano material, tendo em conta, em particular, a Recomendação 2011/696/UE da Comissão, de 18 de outubro de 2011 sobre a definição de nano material [([^41])](http://publications.europa.eu/resource/cellar/fa07f386-c733-11e1-b84a-01aa75ed71a1.0019.04/DOC_1#ntr41-L_2012167PT.01000101-E0041), e se um determinado produto ou grupo de produtos é um produto biocida ou um artigo tratado, ou nenhum deles. Esses atos de execução são adotados pelo procedimento de exame a que se refere o artigo 82.º, n.º 3.
+3. A pedido de um Estado-Membro, a Comissão pode decidir, por meio de atos de execução, se uma substância é um nano material, tendo em conta, em particular, a Recomendação 2011/696/UE da Comissão, de 18 de outubro de 2011 sobre a definição de nano material ([^41^](http://publications.europa.eu/resource/cellar/ec8058e3-d4a8-48a7-8a11-3924b1f680bf.0019.03/DOC_1#E0041)), e se um determinado produto ou grupo de produtos é um produto biocida ou um artigo tratado, ou nenhum deles. Esses atos de execução são adotados pelo procedimento de exame a que se refere o artigo 82.º, n.º 3.
 
 4. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 83.º, a fim de adaptar a definição de nano material que figura no n.º 1, alínea z), do presente artigo ao progresso técnico e científico e tendo em conta a Recomendação 2011/696/UE.

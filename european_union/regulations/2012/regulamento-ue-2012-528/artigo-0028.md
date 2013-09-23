@@ -4,7 +4,7 @@
 
 2. As substâncias ativas suscitam preocupações caso:
 
-a) Preencham os seguintes critérios para classificação nos termos do Regulamento (CE) n.º 1272/2008: — explosivas/facilmente inflamáveis, — peróxidos orgânicos, — apresentando uma toxicidade aguda das categorias 1, 2, ou 3, — corrosivas da categoria 1A, 1B ou 1C, — sensibilizantes respiratórios, — sensibilizantes cutâneos, — mutagénicas em células germinativas da categoria 1 ou 2, — cancerígenas da categoria 1 ou 2, — tóxicas para a reprodução humana da categoria 1 ou 2, ou com efeitos sobre a lactação ou através dela, — tóxicas para órgãos-alvo específicos por exposição única ou repetida, ou — tóxicas para os organismos aquáticos, de toxicidade aguda da categoria 1;
+a) Preencham os seguintes critérios para classificação nos termos do Regulamento (CE) n.º 1272/2008:
 
 — explosivas/facilmente inflamáveis,
 

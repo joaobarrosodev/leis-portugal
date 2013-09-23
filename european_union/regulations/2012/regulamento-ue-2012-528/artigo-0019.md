@@ -4,7 +4,7 @@
 
 a) As substâncias ativas foram aprovadas para o tipo de produto em causa e estão preenchidas todas as condições especificadas para estas substâncias ativas;
 
-b) Foi estabelecido, de acordo com os princípios comuns de avaliação de dossiers de produtos biocidas definidos no Anexo VI, que o produto biocida, quando utilizado de acordo com a autorização e tendo em conta os fatores referidos no n.º 2 do presente artigo, satisfaz os seguintes critérios: i) o produto biocida é suficientemente eficaz, ii) o produto biocida não tem efeitos inaceitáveis nos organismos visados, em particular fenómenos de resistência ou resistência cruzada inaceitáveis, ou dor e sofrimento desnecessários nos vertebrados, iii) o produto biocida não tem, por si só nem em consequência dos seus resíduos, efeitos inaceitáveis, imediatos ou a prazo, na saúde dos seres humanos, incluindo a saúde dos grupos vulneráveis, nem na saúde dos animais, diretamente ou através da água potável, dos géneros alimentícios, dos alimentos para animais ou do ar, ou através de quaisquer outros efeitos indiretos, iv) o produto biocida não tem, por si mesmo nem em consequência dos seus resíduos, efeitos inaceitáveis no ambiente, tendo especialmente em conta o seguinte: — o destino e a distribuição do produto biocida no ambiente, — a contaminação das águas superficiais (incluindo as águas estuarinas e marinhas), das águas subterrâneas e da água potável, do ar e do solo, tendo em conta o transporte a longa distância no ambiente para locais distantes do local de utilização, — o impacto do produto biocida nos organismos não visados, — o impacto do produto biocida na biodiversidade e no ecossistema;
+b) Foi estabelecido, de acordo com os princípios comuns de avaliação de dossiers de produtos biocidas definidos no Anexo VI, que o produto biocida, quando utilizado de acordo com a autorização e tendo em conta os fatores referidos no n.º 2 do presente artigo, satisfaz os seguintes critérios:
 
 i) o produto biocida é suficientemente eficaz,
 
@@ -12,7 +12,7 @@ ii) o produto biocida não tem efeitos inaceitáveis nos organismos visados, em 
 
 iii) o produto biocida não tem, por si só nem em consequência dos seus resíduos, efeitos inaceitáveis, imediatos ou a prazo, na saúde dos seres humanos, incluindo a saúde dos grupos vulneráveis, nem na saúde dos animais, diretamente ou através da água potável, dos géneros alimentícios, dos alimentos para animais ou do ar, ou através de quaisquer outros efeitos indiretos,
 
-iv) o produto biocida não tem, por si mesmo nem em consequência dos seus resíduos, efeitos inaceitáveis no ambiente, tendo especialmente em conta o seguinte: — o destino e a distribuição do produto biocida no ambiente, — a contaminação das águas superficiais (incluindo as águas estuarinas e marinhas), das águas subterrâneas e da água potável, do ar e do solo, tendo em conta o transporte a longa distância no ambiente para locais distantes do local de utilização, — o impacto do produto biocida nos organismos não visados, — o impacto do produto biocida na biodiversidade e no ecossistema;
+iv) o produto biocida não tem, por si mesmo nem em consequência dos seus resíduos, efeitos inaceitáveis no ambiente, tendo especialmente em conta o seguinte:
 
 — o destino e a distribuição do produto biocida no ambiente,
 
@@ -26,7 +26,7 @@ c) É possível determinar, de acordo com os requisitos aplicáveis dos Anexos I
 
 d) As propriedades físicas e químicas do produto biocida foram determinadas e consideradas aceitáveis para uma utilização e transporte adequados do produto;
 
-e) Se for caso disso, foram estabelecidos limites máximos de resíduos para o géneros alimentícios e os alimentos para animais no que respeita às substâncias ativas contidas no produto biocida, nos termos do Regulamento (CEE) n.º 315/93 do Conselho, de 8 de fevereiro de 1993, que estabelece procedimentos comunitários para os contaminantes presentes nos géneros alimentícios [([^42])](http://publications.europa.eu/resource/cellar/fa07f386-c733-11e1-b84a-01aa75ed71a1.0019.04/DOC_1#ntr42-L_2012167PT.01000101-E0042), do Regulamento (CE) n.º 1935/2004 do Parlamento Europeu e do Conselho, de 27 de outubro de 2004, relativo aos materiais e objetos destinados a entrar em contacto com os alimentos [([^43])](http://publications.europa.eu/resource/cellar/fa07f386-c733-11e1-b84a-01aa75ed71a1.0019.04/DOC_1#ntr43-L_2012167PT.01000101-E0043), do Regulamento (CE) n.º 396/2005 do Parlamento Europeu e do Conselho, de 23 de fevereiro de 2005, relativo aos limites máximos de resíduos de pesticidas no interior e à superfície dos géneros alimentícios e dos alimentos para animais, de origem vegetal ou animal [([^44])](http://publications.europa.eu/resource/cellar/fa07f386-c733-11e1-b84a-01aa75ed71a1.0019.04/DOC_1#ntr44-L_2012167PT.01000101-E0044), do Regulamento (CE) n.º 470/2009 do Parlamento Europeu e do Conselho, de 6 de maio de 2009, que prevê procedimentos comunitários para o estabelecimento de limites máximos de resíduos de substâncias farmacologicamente ativas nos alimentos de origem animal [([^45])](http://publications.europa.eu/resource/cellar/fa07f386-c733-11e1-b84a-01aa75ed71a1.0019.04/DOC_1#ntr45-L_2012167PT.01000101-E0045) ou da Diretiva 2002/32/CE do Parlamento Europeu e do Conselho, de 7 de maio de 2002, relativa às substâncias indesejáveis nos alimentos para animais [([^46])](http://publications.europa.eu/resource/cellar/fa07f386-c733-11e1-b84a-01aa75ed71a1.0019.04/DOC_1#ntr46-L_2012167PT.01000101-E0046).
+e) Se for caso disso, foram estabelecidos limites máximos de resíduos para o géneros alimentícios e os alimentos para animais no que respeita às substâncias ativas contidas no produto biocida, nos termos do Regulamento (CEE) n.º 315/93 do Conselho, de 8 de fevereiro de 1993, que estabelece procedimentos comunitários para os contaminantes presentes nos géneros alimentícios ([^42^](http://publications.europa.eu/resource/cellar/ec8058e3-d4a8-48a7-8a11-3924b1f680bf.0019.03/DOC_1#E0042)), do Regulamento (CE) n.º 1935/2004 do Parlamento Europeu e do Conselho, de 27 de outubro de 2004, relativo aos materiais e objetos destinados a entrar em contacto com os alimentos ([^43^](http://publications.europa.eu/resource/cellar/ec8058e3-d4a8-48a7-8a11-3924b1f680bf.0019.03/DOC_1#E0043)), do Regulamento (CE) n.º 396/2005 do Parlamento Europeu e do Conselho, de 23 de fevereiro de 2005, relativo aos limites máximos de resíduos de pesticidas no interior e à superfície dos géneros alimentícios e dos alimentos para animais, de origem vegetal ou animal ([^44^](http://publications.europa.eu/resource/cellar/ec8058e3-d4a8-48a7-8a11-3924b1f680bf.0019.03/DOC_1#E0044)), do Regulamento (CE) n.º 470/2009 do Parlamento Europeu e do Conselho, de 6 de maio de 2009, que prevê procedimentos comunitários para o estabelecimento de limites máximos de resíduos de substâncias farmacologicamente ativas nos alimentos de origem animal ([^45^](http://publications.europa.eu/resource/cellar/ec8058e3-d4a8-48a7-8a11-3924b1f680bf.0019.03/DOC_1#E0045)) ou da Diretiva 2002/32/CE do Parlamento Europeu e do Conselho, de 7 de maio de 2002, relativa às substâncias indesejáveis nos alimentos para animais ([^46^](http://publications.europa.eu/resource/cellar/ec8058e3-d4a8-48a7-8a11-3924b1f680bf.0019.03/DOC_1#E0046)).
 
 f) Quando forem utilizados nano materiais nesse produto, os riscos para a saúde humana, para a saúde animal e para o ambiente tenham sido avaliados separadamente.
 
@@ -46,7 +46,7 @@ e) Os efeitos sinérgicos.
 
 4. Não pode ser autorizada a disponibilização no mercado do produto biocida, para utilização pelo público, se o produto:
 
-a) Preencher os seguintes critérios de classificação da Diretiva 1999/45/CE: — tóxico ou muito tóxico, — cancerígeno das categorias 1 ou 2, — mutagénico das categorias 1 ou 2, ou — tóxico para a reprodução das categorias 1 ou 2;
+a) Preencher os seguintes critérios de classificação da Diretiva 1999/45/CE:
 
 — tóxico ou muito tóxico,
 
@@ -56,7 +56,7 @@ a) Preencher os seguintes critérios de classificação da Diretiva 1999/45/CE: 
 
 — tóxico para a reprodução das categorias 1 ou 2;
 
-b) Preencher os seguintes critérios de classificação do Regulamento (CE) n.º 1272/2008: — toxicidade aguda por via oral da categoria 1, 2 ou 3, — toxicidade aguda por via cutânea da categoria 1, 2 ou 3, — toxicidade aguda por via inalatória (gases e poeiras/névoas) da categoria 1, 2 ou 3, — toxicidade aguda por via inalatória (vapores) da categoria 1 ou 2, — cancerígeno da categoria 1A ou 1B, — mutagéneo da categoria 1A ou 1B, ou — tóxico para a reprodução da categoria 1A ou 1B;
+b) Preencher os seguintes critérios de classificação do Regulamento (CE) n.º 1272/2008:
 
 — toxicidade aguda por via oral da categoria 1, 2 ou 3,
 
