@@ -5,3 +5,5 @@
 2 - A comissão técnica é constituída por um representante de cada uma das entidades públicas representadas no conselho de acompanhamento e coordenada pelo representante da entidade certificadora.
 
 3 - A comissão técnica reúne de dois em dois meses, ou a pedido de qualquer um dos seus membros.
+
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 208/2013 - Diário da República n.º 121/2013, Série I de 2013-06-26](https://diariodarepublica.pt/dr/detalhe/portaria/208-2013-497404), em vigor a partir de 2013-09-24

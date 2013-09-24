@@ -8,19 +8,21 @@
 
 [Artigo 3.º — Conceitos](artigo-0003.md)
 
-[Artigo 4.º — Destinatários](artigo-0004.md)
+[Artigo 4.º — Entidades formadoras](artigo-0004.md)
 
 [Artigo 5.º — Requisitos prévios da certificação](artigo-0005.md)
 
-[Artigo 6.º — Entidade certificadora](artigo-0006.md)
+[Artigo 6.º — Entidades certificadoras](artigo-0006.md)
 
-[Artigo 7.º — Referencial de qualidade da certificação de entidade formadora](artigo-0007.md)
+[Artigo 7.º — Referencial de certificação de entidade formadora](artigo-0007.md)
 
 [Artigo 8.º — Manutenção dos requisitos da certificação](artigo-0008.md)
 
 [Artigo 9.º — Certificado](artigo-0009.md)
 
 [Artigo 10.º — Procedimento de certificação](artigo-0010.md)
+
+[Artigo 10.º-A — Decisão](artigo-0010-a.md)
 
 [Artigo 11.º — Auditorias](artigo-0011.md)
 
@@ -40,12 +42,16 @@
 
 [Artigo 19.º — Comissão técnica de acompanhamento da certificação](artigo-0019.md)
 
+[Artigo 19.º-A — Regiões Autónomas](artigo-0019-a.md)
+
 [Artigo 20.º — Norma revogatória](artigo-0020.md)
 
 [Artigo 21.º — Norma transitória](artigo-0021.md)
 
 [Artigo 22.º — Entrada em vigor](artigo-0022.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Requisitos prévios da certificação](anexo-i/anexo.md)
 
-[Anexo II — Referencial de qualidade da certificação de entidade formadora](anexo-ii/anexo.md)
+[Anexo II — Referencial de certificação de entidade formadora](anexo-ii/anexo.md)

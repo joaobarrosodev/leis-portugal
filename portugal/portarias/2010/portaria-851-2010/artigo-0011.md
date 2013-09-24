@@ -1,10 +1,10 @@
 ###### Artigo 11.º — Auditorias
 
-1 - A actividade da entidade formadora certificada é objecto de auditoria que incide sobre a manutenção do cumprimento dos requisitos prévios de acesso à certificação e dos que respeitam ao referencial de qualidade estabelecidos na presente portaria.
+1 - A atividade da entidade formadora certificada é objeto de auditoria que incide sobre a manutenção do cumprimento dos requisitos prévios de acesso à certificação e dos que respeitam ao referencial de certificação estabelecidos na presente portaria.
 
 2 - A auditoria incide, ainda, quando aplicável, sobre a conformidade da oferta formativa da entidade certificada com os referenciais constantes do Catálogo Nacional de Qualificações.
 
-3 - A entidade certificadora pode, a todo o tempo, determinar a realização de auditorias com base em indícios de incumprimento do referencial de qualidade estabelecido na presente portaria, informando previamente a entidade formadora dessa determinação.
+3 - A entidade certificadora pode, a todo o tempo, determinar a realização de auditorias com fundamento em indícios de incumprimento do referencial de certificação estabelecido na presente portaria, informando previamente a entidade formadora dessa determinação.
 
 4 - As auditorias são realizadas por trabalhadores da entidade certificadora ou por auditores externos que prestem serviço a empresa especializada e contratada para o efeito pela entidade certificadora.
 
@@ -17,3 +17,7 @@ b) Utilizar instalações de entidade auditada adequadas ao exercício das suas 
 c) Obter a colaboração necessária por parte de quem preste trabalho à entidade auditada;
 
 d) Examinar quaisquer elementos indispensáveis sobre assuntos de interesse para o exercício das suas funções, em poder da entidade auditada.
+
+e) Fazer uso da cooperação entre autoridades administrativas, nos termos do Capítulo VI do Decreto-Lei n.º 92/2010, de 26 de julho, nomeadamente recorrendo ao Sistema de Informação do Mercado Interno (IMI).
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 208/2013 - Diário da República n.º 121/2013, Série I de 2013-06-26](https://diariodarepublica.pt/dr/detalhe/portaria/208-2013-497404), em vigor a partir de 2013-09-24
