@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1992-06-22 | Directiva 92/42/CEE do Conselho, de 21 de Maio de 1992 |
+| 2013-09-26 | DIRECTIVA 93/68/CEE DO CONSELHO de 22 de Julho de 1993 e mais 4 atos |

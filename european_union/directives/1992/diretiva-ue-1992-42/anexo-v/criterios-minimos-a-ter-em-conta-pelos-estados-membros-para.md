@@ -1,6 +1,6 @@
-## ANEXO V
+### Critérios mínimos a ter em conta pelos Estados-membros para a notificação dos organismos
 
-Critérios mínimos a ter em conta pelos Estados-membros para a notificação dos organismos 1. O organismo, o seu director e o pessoal encarregado de executar as operações de verificação não podem ser nem o conceptor nem o construtor nem o fornecedor nem o instalador dos aparelhos que controlam nem o mandatário de uma destas pessoas. Não podem intervir, nem directamente nem como mandatários, na concepção, construção, comercialização ou manutenção destas caldeiras e aparelhos. Tal não exclui a possibilidade de um intercâmbio de informações técnicas entre o contrutor e o organismo.
+1. O organismo, o seu director e o pessoal encarregado de executar as operações de verificação não podem ser nem o conceptor nem o construtor nem o fornecedor nem o instalador dos aparelhos que controlam nem o mandatário de uma destas pessoas. Não podem intervir, nem directamente nem como mandatários, na concepção, construção, comercialização ou manutenção destas caldeiras e aparelhos. Tal não exclui a possibilidade de um intercâmbio de informações técnicas entre o contrutor e o organismo.
 
 2. O organismo e o pessoal encarregados do controlo devem executar as operações de verificação com a maior integridade profissional e com a maior competência técnica e devem estar isentos de qualquer pressão ou incitamento, nomeadamente de ordem financeira, susceptível de influenciar o seu julgamento ou os resultados do seu controlo, em especial os provenientes de pessoas ou de grupos de pessoas interessados nos resultados das verificações.
 
@@ -8,11 +8,11 @@ Critérios mínimos a ter em conta pelos Estados-membros para a notificação do
 
 4. O pessoal encarregado dos controlos deve possuir:
 
-- uma boa formaçaõ técnica e profissional,
+— uma boa formação técnica e profissional,
 
-- um conhecimento satisfatório das normas relativas aos controlos que efectua e uma prática suficiente dos mesmos,
+— um conhecimento satisfatório das normas relativas aos controlos que efectua e uma prática suficiente dos mesmos,
 
-- a competência necessária para redigir os certificados, as actas e os relatórios que constituem a materialização dos controlos efectuados.
+— a competência necessária para redigir os certificados, as actas e os relatórios que constituem a materialização dos controlos efectuados.
 
 5. Deve ser garantida a independência do pessoal encarregado do controlo. A remuneração de cada agente não deve depender do número de controlos que efectua nem dos resultados desses mesmos controlos.
 

@@ -1,0 +1,9 @@
+### Módulo C: conformidade com o tipo
+
+1. Este módulo descreve a parte do procedimento pela qual o fabricante ou o seu mandatário estabelecido na Comunidade garante e declara que os aparelhos em causa se encontram em conformidade com o tipo descrito no certificado de exame «CE» de tipo e que dão cumprimento às exigências da presente directiva. [**►M1**](http://publications.europa.eu/resource/celex/31993L0068) O fabricante ou o seu mandatário estabelecido na Comunidade deve apor a marcação «CE» em cada aparelho e redigir uma declaração de conformidade.**◄**
+
+2. O fabricante deve tomar todas as medidas necessárias para que o processo de fabrico assegure a conformidade do produto fabricado com o tipo descrito no certificado de exame «CE» de tipo e com as exigências de rendimento da directiva.
+
+3. O fabricante ou o seu mandatário deve conservar uma cópia da declaração de conformidade por um prazo de, pelo menos, 10 anos, a contar da última data de fabrico do produto. Quando nem o fabricante nem o seu mandatário se encontrarem estabelecidos na Comunidade, a obrigação de manter a documentação técnica à disposição das autoridades cabe à pessoa responsável pela introdução do produto no mercado comunitário.
+
+4. O fabricante escolherá um organismo notificado que procederá ou mandará proceder a controlos de produto a intervalos aleatórios. O organismo notificado recolherá no local uma amostra apropriada do produto acabado, que será controlada e submetida aos ensaios apropriados definidos na ou nas normas aplicáveis referidas no n.º 2 do artigo 5.º ou a ensaios equivalentes para se determinar a conformidade da produção com as exigências da directiva correspondente. Caso um ou mais dos exemplares controlados não estejam conformes, o organismo notificado tomará as medidas apropriadas.
