@@ -73,3 +73,5 @@ e) Electricista com o curso de electricista, montador electricista ou equiparado
 9 - As EI devem elaborar relatórios anuais, contemplando as actividades desenvolvidas, os quais devem ser entregues na DGE até ao final do mês de Janeiro do ano seguinte àquele a que respeitam.
 
 9.1 - As EI devem informar, por escrito, as câmaras municipais no caso de os proprietários não cumprirem as suas determinações, se entenderem que essa situação põe em risco a segurança de pessoas ou de bens.
+
+> Revogado pelo/a Artigo 40.º do/a [Lei n.º 65/2013 - Diário da República n.º 164/2013, Série I de 2013-08-27](https://diariodarepublica.pt/dr/detalhe/lei/65-2013-499523), em vigor a partir de 2013-09-26

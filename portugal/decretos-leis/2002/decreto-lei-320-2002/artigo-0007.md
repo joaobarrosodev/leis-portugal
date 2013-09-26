@@ -14,4 +14,6 @@ c) Realizar inquéritos a acidentes decorrentes da utilização ou das operaçõ
 
 4 - As câmaras municipais podem definir, mediante a celebração de contrato ou por via de regulamento municipal, as condições de prestação de serviços pelas entidades mencionadas no número anterior.
 
-5 - O reconhecimento dos serviços técnicos camarários que exerçam as actividades mencionadas no n.º 1 junto da DGE depende da verificação dos requisitos constantes das seguintes disposições do anexo IV: n.os 2, 3, 5, 8 e 9.
+5 - (Revogado.)
+
+> Alterado pelo/a Artigo 40.º do/a [Lei n.º 65/2013 - Diário da República n.º 164/2013, Série I de 2013-08-27](https://diariodarepublica.pt/dr/detalhe/lei/65-2013-499523), em vigor a partir de 2013-09-26

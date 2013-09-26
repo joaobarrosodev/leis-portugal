@@ -93,3 +93,5 @@ e) Dissolução, falência ou suspensão da actividade da empresa.
 9.1 - As EMA são obrigadas a comunicar à DGE, no prazo de 30 dias, quaisquer alterações aos dados fornecidos quando da sua inscrição ou renovação da inscrição.
 
 10 - Os serviços de manutenção objecto de contrato entre o proprietário e a EMA constam do anexo II ao presente diploma.
+
+> Revogado pelo/a Artigo 40.º do/a [Lei n.º 65/2013 - Diário da República n.º 164/2013, Série I de 2013-08-27](https://diariodarepublica.pt/dr/detalhe/lei/65-2013-499523), em vigor a partir de 2013-09-26

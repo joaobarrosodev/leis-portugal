@@ -72,6 +72,8 @@
 
 [Artigo 29.º — Entrada em vigor](artigo-0029.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Estatuto das Empresas de Manutenção de Ascensores (EMA)](anexo-i/anexo.md)
 
 [Anexo II — Serviços constantes do contrato de manutenção](anexo-ii/anexo.md)
