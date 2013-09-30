@@ -13,3 +13,5 @@
 6 - Das decisões tomadas pelo presidente ou pelos vereadores no exercício de competências da câmara, que nele ou neles estejam delegadas ou subdelegadas, cabe recurso para o plenário daquele órgão, sem prejuízo da sua impugnação contenciosa.
 
 7 - O recurso para o plenário a que se refere o número anterior pode ter por fundamento a ilegalidade, inoportunidade ou inconveniência da decisão e é apreciado pela câmara municipal no prazo máximo de 30 dias após a sua recepção.
+
+> Revogado pelo/a Artigo 3.º do/a [Lei n.º 75/2013 - Diário da República n.º 176/2013, Série I de 2013-09-12](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), em vigor a partir de 2013-09-30

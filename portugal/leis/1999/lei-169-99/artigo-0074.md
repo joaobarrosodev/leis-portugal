@@ -11,3 +11,5 @@
 5 - Os membros dos gabinetes de apoio pessoal não podem beneficiar de quaisquer gratificações ou abonos suplementares não previstos na presente disposição, nomeadamente a título de trabalho extraordinário.
 
 6 - Aos membros dos gabinetes de apoio pessoal referidos nos números anteriores é aplicável, em matéria de recrutamento, competências, garantias, deveres e incompatibilidades, o regime relativo ao pessoal dos gabinetes dos membros do Governo, com as adaptações constantes deste artigo e do artigo anterior e as inerentes às características do gabinete em que se integram.
+
+> Revogado pelo/a Artigo 3.º do/a [Lei n.º 75/2013 - Diário da República n.º 176/2013, Série I de 2013-09-12](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), em vigor a partir de 2013-09-30

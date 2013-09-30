@@ -19,3 +19,5 @@ b) Nos restantes municípios, um secretário.
 4 - Os presidentes de câmara e os vereadores podem delegar a prática de actos de administração ordinária nos chefes do gabinete e adjuntos dos respectivos gabinetes de apoio pessoal.
 
 5 - Os presidentes das câmaras devem disponibilizar a todos os vereadores o espaço físico, meios e apoio pessoal necessários ao exercício do respectivo mandato, através dos serviços que considere adequados.
+
+> Revogado pelo/a Artigo 3.º do/a [Lei n.º 75/2013 - Diário da República n.º 176/2013, Série I de 2013-09-12](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), em vigor a partir de 2013-09-30

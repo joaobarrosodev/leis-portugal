@@ -61,3 +61,5 @@ n) Praticar outros actos e formalidades de carácter instrumental necessários a
 5 - O acto de delegação ou de subdelegação pode conter directivas ou instruções vinculativas para o delegado ou subdelegado sobre o modo como devem ser exercidos os poderes conferidos.
 
 6 - Às delegações ou subdelegações previstas no número anterior é aplicável, com as necessárias adaptações, o disposto nos n.os 3 a 7 do artigo 65.º
+
+> Revogado pelo/a Artigo 3.º do/a [Lei n.º 75/2013 - Diário da República n.º 176/2013, Série I de 2013-09-12](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), em vigor a partir de 2013-09-30

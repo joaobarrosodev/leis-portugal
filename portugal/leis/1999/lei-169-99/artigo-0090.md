@@ -11,3 +11,5 @@
 5 - Quando necessária, a fundamentação das deliberações tomadas por escrutínio secreto é feita pelo presidente após a votação, tendo em conta a discussão que a tiver precedido.
 
 6 - Não podem estar presentes no momento da discussão nem da votação os membros do órgão que se encontrem ou se considerem impedidos.
+
+> Revogado pelo/a Artigo 3.º do/a [Lei n.º 75/2013 - Diário da República n.º 176/2013, Série I de 2013-09-12](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), em vigor a partir de 2013-09-30

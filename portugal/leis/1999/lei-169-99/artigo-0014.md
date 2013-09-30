@@ -11,3 +11,5 @@ c) Por um número de cidadãos eleitores inscritos no recenseamento eleitoral da
 2 - O presidente da assembleia, nos cinco dias subsequentes à iniciativa da mesa ou à recepção dos requerimentos previstos no número anterior, por edital e por carta com aviso de recepção ou através de protocolo, procede à convocação da sessão para um dos 15 dias posteriores à apresentação dos pedidos tendo em conta que a convocatória deve ser feita com a antecedência mínima de 5 dias sobre a data da realização da sessão extraordinária.
 
 3 - Quando o presidente da mesa da assembleia de freguesia não efectue a convocação que lhe tenha sido requerida, nos termos do número anterior, podem os requerentes efectuá-la directamente, com invocação dessa circunstância, observando o disposto no número anterior com as devidas adaptações e publicitando-a nos locais habituais.
+
+> Revogado pelo/a Artigo 3.º do/a [Lei n.º 75/2013 - Diário da República n.º 176/2013, Série I de 2013-09-12](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), em vigor a partir de 2013-09-30

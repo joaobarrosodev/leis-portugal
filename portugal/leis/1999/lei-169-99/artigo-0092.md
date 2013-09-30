@@ -7,3 +7,5 @@
 3 - As actas ou o texto das deliberações mais importantes podem ser aprovadas em minuta, no final das reuniões, desde que tal seja deliberado pela maioria dos membros presentes, sendo assinadas, após aprovação, pelo presidente e por quem as lavrou.
 
 4 - As deliberações dos órgãos só adquirem eficácia depois de aprovadas e assinadas as respectivas actas ou depois de assinadas as minutas, nos termos dos números anteriores.
+
+> Revogado pelo/a Artigo 3.º do/a [Lei n.º 75/2013 - Diário da República n.º 176/2013, Série I de 2013-09-12](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), em vigor a partir de 2013-09-30

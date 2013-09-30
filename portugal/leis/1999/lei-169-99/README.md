@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2002-01-16 | Lei n.º 5-A/2002 |
 | 2008-01-30 | Lei n.º 67/2007 |
 | 2011-12-01 | Lei Orgânica n.º 1/2011 |
+| 2013-09-30 | Lei n.º 75/2013 |

@@ -7,3 +7,5 @@
 3 - O presidente convoca a reunião para um dos oito dias subsequentes à recepção do requerimento previsto no n.º 1.
 
 4 - Quando o presidente da junta de freguesia não efectue a convocação que lhe tenha sido requerida nos termos do número anterior, podem os requerentes efectuá-la directamente, com invocação dessa circunstância, observando o disposto no número anterior com as devidas adaptações e publicitando-a nos locais habituais.
+
+> Revogado pelo/a Artigo 3.º do/a [Lei n.º 75/2013 - Diário da República n.º 176/2013, Série I de 2013-09-12](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), em vigor a partir de 2013-09-30
