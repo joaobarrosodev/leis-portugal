@@ -26,4 +26,6 @@ Compete aos directores de serviços:
 
 § 3.º Nos casos de breve ausência do concelho, em serviço, poderá o presidente, quando falte ou esteja impedido o vice-presidente, delegar o despacho de todos os negócios da sua competência no director de serviços que designar.
 
+> Revogado pelo/a Artigo 3.º do/a [Lei n.º 75/2013 - Diário da República n.º 176/2013, Série I de 2013-09-12](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), em vigor a partir de 2013-09-30
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 38065 - Diário do Governo n.º 241/1950, Série I de 1950-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38065-1950-490902)

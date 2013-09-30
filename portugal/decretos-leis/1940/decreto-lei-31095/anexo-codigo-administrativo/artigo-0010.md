@@ -9,3 +9,5 @@ Sempre que seja criada qualquer nova circunscrição administrativa ou transferi
 3.ºº Os bens do logradouro comum continuarão na posse exclusiva dos moradores que os fruíam anteriormente.
 
 § único. Se no território transferido existirem instalações da rêde geral de algum serviço municipalizado ou explorado por concessão do concelho de origem serão essas instalações mantidas, prosseguindo os respectivos fornecimentos ou utilizações, mediante acôrdo entre as câmaras, se se tratar de serviço municipalizado, ou por nova concessão feita pelo concelho novo ou beneficiado ao mesmo concessionário e nas mesmas condições tratando-se de serviço explorado por concessão.
+
+> Revogado pelo/a Artigo 3.º do/a [Lei n.º 75/2013 - Diário da República n.º 176/2013, Série I de 2013-09-12](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), em vigor a partir de 2013-09-30

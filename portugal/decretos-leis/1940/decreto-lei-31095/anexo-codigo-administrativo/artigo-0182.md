@@ -8,4 +8,6 @@ As câmaras dos municípios federados exercem, na federação, as atribuïções
 
 § 3.º As câmaras podem deliberar separadamente ou em sessão conjunta, contando-se, neste caso, um voto por cada câmara.
 
+> Revogado pelo/a Artigo 3.º do/a [Lei n.º 75/2013 - Diário da República n.º 176/2013, Série I de 2013-09-12](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), em vigor a partir de 2013-09-30
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 48/71 - Diário do Governo n.º 44/1971, Série I de 1971-02-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-1971-446896)

@@ -60,13 +60,13 @@
 
 [Artigo 1.º](anexo-codigo-administrativo/artigo-0001.md)
 
-[Artigo 2.º — Os concelhos classificam-se em urbanos e rurais.](anexo-codigo-administrativo/artigo-0002.md)
+[Artigo 2.º](anexo-codigo-administrativo/artigo-0002.md)
 
-[Artigo 3.º — Os concelhos, com excepção dos de Lisboa e Porto, podem ser de 1.ª, 2.ª e 3.ª ordem.](anexo-codigo-administrativo/artigo-0003.md)
+[Artigo 3.º](anexo-codigo-administrativo/artigo-0003.md)
 
 [Artigo 4.º](anexo-codigo-administrativo/artigo-0004.md)
 
-[Artigo 5.º — Os distritos podem ser de 1.ª e 2.ª ordem.](anexo-codigo-administrativo/artigo-0005.md)
+[Artigo 5.º](anexo-codigo-administrativo/artigo-0005.md)
 
 [Artigo 6.º](anexo-codigo-administrativo/artigo-0006.md)
 

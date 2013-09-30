@@ -8,4 +8,6 @@ Os serviços municipalizados da federação serão geridos por um conselho de ad
 
 § 3.º O mandato dos vogais do conselho de administração durará um ano, podendo ser reconduzidos.
 
+> Revogado pelo/a Artigo 3.º do/a [Lei n.º 75/2013 - Diário da República n.º 176/2013, Série I de 2013-09-12](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), em vigor a partir de 2013-09-30
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 49479 - Diário do Governo n.º 303/1969, Série I de 1969-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49479-1969-213063)
