@@ -990,7 +990,7 @@ Artigo 385.º
 
 ...
 
-a) Não cumprir o disposto no n.º 3 do artigo 374.º ou nos n.os 1 a 3 do artigo 375.º;
+a) Não cumprir o disposto nos n.os 3 e 4 do artigo 374.º ou nos n.os 1 a 3 do artigo 375.º;
 
 b) ...
 
@@ -1099,3 +1099,5 @@ Artigo 560.º
 [...]
 
 A coima prevista para as contraordenações referidas no n.º 4 do artigo 353.º, no n.º 2 do artigo 355.º, no n.º 7 do artigo 356.º, no n.º 8 do artigo 357.º, no n.º 6 do artigo 358.º, no n.º 6 do artigo 360.º, no n.º 6 do artigo 361.º, no n.º 6 do artigo 363.º, no n.º 6 do artigo 368.º, no n.º 2 do artigo 369.º, no n.º 5 do artigo 371.º, no n.º 8 do artigo 375.º, no n.º 3 do artigo 376.º, no n.º 3 do artigo 378.º e no n.º 3 do artigo 380.º, na parte em que se refere a violação do n.º 1 do mesmo artigo, não se aplica caso o empregador assegure ao trabalhador os direitos a que se refere o artigo 389.º»
+
+> Retificado pelo/a [Declaração de Retificação n.º 38/2012 - Diário da República n.º 141/2012, Série I de 2012-07-23](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/38-2012-179507), produz efeitos a partir de 2012-08-01

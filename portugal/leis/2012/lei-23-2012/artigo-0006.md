@@ -29,3 +29,5 @@ a) Igual ou superior a 12 vezes a retribuição base mensal e diuturnidades do t
 b) Inferior a 12 vezes a retribuição base mensal e diuturnidades do trabalhador ou a 240 vezes a retribuição mínima mensal garantida, o montante global da compensação não pode ser superior a estes valores.
 
 5 - Em caso de cessação de contrato de trabalho celebrado antes de 1 de novembro de 2011, constitui contraordenação grave o pagamento de compensação de valor inferior ao resultante do disposto neste artigo.
+
+> Revogado pelo/a Artigo 9.º do/a [Lei n.º 69/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/lei/69-2013-499541), em vigor a partir de 2013-10-01
