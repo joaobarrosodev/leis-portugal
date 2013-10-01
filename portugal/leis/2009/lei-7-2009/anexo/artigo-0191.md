@@ -19,3 +19,7 @@ b) Outros créditos retributivos por ordem de pedido;
 c) Indemnizações e compensações pela cessação do contrato de trabalho temporário;
 
 d) Demais encargos com os trabalhadores.
+
+7 - Relativamente aos trabalhadores com novos contratos de trabalho estão excluídas dos critérios de precedência as compensações por cessação de contrato de trabalho previstas na alínea c) do número anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 69/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/lei/69-2013-499541), em vigor a partir de 2013-10-01

@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-08-01 | Declaração de Retificação n.º 38/2012 e mais 1 ato |
 | 2012-09-03 | Lei n.º 47/2012 |
 | 2013-01-29 | Lei n.º 11/2013 |
+| 2013-10-01 | Lei n.º 69/2013 |
