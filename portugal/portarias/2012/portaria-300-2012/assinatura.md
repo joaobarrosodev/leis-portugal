@@ -1,0 +1,1 @@
+O Ministro de Estado e das Finanças, Vítor Louçã Rabaça Gaspar, em 28 de setembro de 2012. - Pela Ministra da Agricultura, do Mar, do Ambiente e do Ordenamento do Território, José Diogo Santiago de Albuquerque, Secretário de Estado da Agricultura, em 24 de julho de 2012.
