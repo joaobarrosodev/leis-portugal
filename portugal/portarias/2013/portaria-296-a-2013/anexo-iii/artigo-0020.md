@@ -1,0 +1,7 @@
+###### Artigo 20.º
+
+Não há lugar ao pagamento da taxa prevista no artigo anterior, quando:
+
+a) Seja solicitado o prolongamento no tempo do estado de reserva dos direitos de utilização de números;
+
+b) Seja solicitada a alteração do estado do recurso de reservado para atribuído.

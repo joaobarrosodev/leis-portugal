@@ -1,0 +1,3 @@
+###### Artigo 2.º
+
+As taxas anuais devidas pelo exercício da atividade de fornecedor de redes e serviços de comunicações eletrónicas, pela utilização de números e pela utilização de frequências, previstas, respetivamente, nas alíneas b), e) e f) do n.º 1 do artigo 105.º da Lei n.º 5/2004, de 10 de fevereiro, bem como pelo exercício da atividade de prestador de serviços postais, prevista no n.º 2 do artigo 44.º da Lei n.º 17/2012, de 26 de abril, são liquidadas no mês de setembro de cada ano civil.

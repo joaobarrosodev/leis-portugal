@@ -1,0 +1,3 @@
+###### Artigo 3.º
+
+Para efeitos da liquidação das taxas anuais relativas ao exercício da atividade de fornecedor de redes e serviços de comunicações eletrónicas e da atividade de prestador de serviços postais, devem os respetivos prestadores remeter ao ICP-ANACOM, até 30 de junho de cada ano civil, declaração assinada pelo próprio, no caso de pessoa singular, ou por entidade com poderes para vincular a pessoa coletiva, se for este o caso, como tal reconhecida na qualidade, com indicação do montante dos rendimentos relevantes relacionados diretamente com o exercício da atividade obtidos no ano civil anterior.

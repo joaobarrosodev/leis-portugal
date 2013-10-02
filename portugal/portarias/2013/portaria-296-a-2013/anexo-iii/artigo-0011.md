@@ -1,0 +1,3 @@
+###### Artigo 11.º
+
+O disposto no artigo anterior não é aplicável à utilização do espectro resultante da atribuição de novos direitos de utilização de frequências, bem como da emissão de novas licenças radioelétricas.
