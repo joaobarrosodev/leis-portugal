@@ -66,6 +66,6 @@
 
 [Anexo VII — Taxas aplicáveis à construção de infra-estruturas de telecomunicações em loteamentos, urbanizações, conjuntos de edifícios e edifícios](anexo-vii/anexo.md)
 
-[Anexo VIII — Taxas de acesso e exercício da actividade de prestador de serviços de áudio-texto e de valor acrescentado baseados no envio de mensagem (n.os 1 e 2 do artigo 11.º do Decreto-Lei n.º 177/99, de 21 de Maio, alterado pela Lei n.º 95/2001, de 20 de Agosto, e pelo Decreto-Lei n.º 63/2009, de 10 de Março).](anexo-viii/anexo.md)
+[Anexo VIII — Taxas de acesso e de exercício da atividade de prestador de serviços de audiotexto e de valor acrescentado baseados no envio de mensagem (n.os 1 e 2 do artigo 11.º do Decreto-Lei n.º 177/99, de 21 de maio)](anexo-viii/anexo.md)
 
-[Anexo IX — Taxas de acesso e exercício da actividade de serviços postais (n.º 1 do artigo 19.º do Decreto-Lei n.º 150/2001, de 7 de Maio, alterado pelo Decreto-Lei n.º 116/2003, de 12 de Junho).](anexo-ix/anexo.md)
+[Anexo IX — Taxas de acesso e exercício da atividade de prestador de serviços postais](anexo-ix/anexo.md)

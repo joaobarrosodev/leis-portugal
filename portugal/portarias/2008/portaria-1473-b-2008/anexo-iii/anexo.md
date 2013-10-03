@@ -18,13 +18,15 @@ b) Factor multiplicativo que correlaciona cada uma das taxas B, C e D com a taxa
 
 (ver documento original)
 
-5 - Em aplicação do princípio «ocupador-pagador», a taxa de utilização correspondente a um código/número do Plano Nacional de Numeração de Telecomunicações (E.164) com um comprimento superior ou inferior a nove dígitos decresce ou cresce em múltiplos de 10 na razão inversa desse comprimento.
+5 - Em aplicação do princípio «ocupador-pagador», a taxa de utilização correspondente a um código/número do Plano Nacional de Numeração de Telecomunicações (E.164) com um comprimento superior ou inferior a nove dígitos decresce ou cresce em potências de base 10 na razão inversa desse comprimento, pelo que ao cálculo dessa taxa é aplicado o fator 10(elevado a (9-x)) para um número de x dígitos
 
 6 - Devido a limitações não imputáveis aos prestadores de serviços, a taxa de utilização de números do serviço de acesso a redes de dados e do serviço de audiotexto é determinada com base nos seguintes critérios específicos:
 
 a) Cada indicativo do serviço de acesso a redes de dados, cujo número tem o formato «67PPxy000», em que «67» é o indicativo do serviço, «PP» o código do prestador, «xy» o campo gerido pelo prestador e «000» o campo obrigatório de formatação do número a nove dígitos, corresponde à utilização efectiva de 100 números;
 
 b) Cada indicativo do serviço de audiotexto, cujo número tem o formato «6XXTPPabc», em que «6XX» é o indicativo do serviço, «T» a tarifa a definir pelo prestador, «PP» o código do prestador de audiotexto e «abc» o campo de três dígitos geridos pelo prestador, corresponde à utilização efectiva de 1000 números para cada tarifa T utilizada pelo prestador.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 296-A/2013 - Diário da República n.º 190/2013, 1º Suplemento, Série I de 2013-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/296-a-2013-244541), em vigor a partir de 2013-10-03
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 291-A/2011 - Diário da República n.º 212/2011, 1º Suplemento, Série I de 2011-11-04](https://diariodarepublica.pt/dr/detalhe/portaria/291-a-2011-472104), em vigor a partir de 2011-11-05
 
