@@ -16,9 +16,9 @@
 
 [Artigo 7.º — Autoridades de saúde de âmbito regional](artigo-0007.md)
 
-[Artigo 8.º — Autoridade de saúde de nível municipal](artigo-0008.md)
+[Artigo 8.º — Autoridade de saúde a nível local](artigo-0008.md)
 
-[Artigo 9.º — º](artigo-0009.md)
+[Artigo 9.º — Funções da autoridade de saúde](artigo-0009.md)
 
 [Artigo 10.º — Remuneração](artigo-0010.md)
 
@@ -34,8 +34,12 @@
 
 [Artigo 16.º — Sanções](artigo-0016.md)
 
+[Artigo 16.º-A — Regiões Autónomas](artigo-0016-a.md)
+
 [Artigo 17.º — Disposição transitória](artigo-0017.md)
 
 [Artigo 18.º — Norma revogatória](artigo-0018.md)
 
 [Artigo 19.º — Entrada em vigor](artigo-0019.md)
+
+[Assinatura](assinatura.md)
