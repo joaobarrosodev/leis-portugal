@@ -39,7 +39,7 @@
 | SEA |  | U, E |  |  |  |
 | Cargo City MLE | HC(2) | O |  |  |  |
 | [▼M3](http://publications.europa.eu/resource/celex/32010D0277) |  |  |  |  |  |
-| Napoli | IT NAP 1 | P | Molo Bausan | HC, C-NT |  |
+| Napoli | IT NAP 1 | P | Molo Bausan | HC, NHC-NT |  |
 | [▼M8](http://publications.europa.eu/resource/celex/32012D0197) |  |  |  |  |  |
 | Napoli (*) | IT NAP 4 | A |  | HC (*), NHC-NT (*) |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32011D0394) ————— |  |  |  |  |  |
@@ -66,7 +66,8 @@
 | Trapani | IT TPS 1 | P |  | HC |  |
 | Trieste | IT TRS 1 | P | Hangar 69 | HC, NHC |  |
 | Venezia | IT VCE 4 | A |  | HC(2), NHC-T(CH)(2), NHC-NT(2) |  |
-| Venezia | IT VCE 1 | P |  | HC-T, NHC-NT |  |
+| [▼M14](http://publications.europa.eu/resource/celex/32013D0491) |  |  |  |  |  |
+| Venezia | IT VCE 1 | P |  | HC, NHC |  |
 | [▼M8](http://publications.europa.eu/resource/celex/32012D0197) |  |  |  |  |  |
 | Verona (*) | IT VRN 4 | A |  | HC(2) (*), NHC(2) (*) |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32009D0870) |  |  |  |  |  |

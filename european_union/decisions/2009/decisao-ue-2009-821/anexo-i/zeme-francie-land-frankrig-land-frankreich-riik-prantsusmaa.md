@@ -29,15 +29,16 @@
 | Hangar 23 | HC-T(1)(2), HC-NT(2) |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Marseille – Fos-sur-Mer | FR FOS 1 | P |  | HC-T(1), HC-NT, NHC |  |
-| [▼M3](http://publications.europa.eu/resource/celex/32010D0277) |  |  |  |  |  |
-| Marseille Aéroport | FR MRS 4 | A |  | HC-T(1), HC-NT |  |
+| [▼M14](http://publications.europa.eu/resource/celex/32013D0491) |  |  |  |  |  |
+| Marseille Aéroport | FR MRS 4 | A |  | HC-T(CH)(1)(2), HC-NT |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Nantes – Saint-Nazaire | FR NTE 1 | P |  | HC-T(1), HC-NT, NHC-NT |  |
 | [▼M10](http://publications.europa.eu/resource/celex/32012D0762) |  |  |  |  |  |
 | Nice | FR NCE 4 | A |  | HC-T(CH)(1)(2), NHC-NT(2) | O(14) |
+| [▼M14](http://publications.europa.eu/resource/celex/32013D0491) |  |  |  |  |  |
+| Orly | FR ORY 4 | A | SFS | HC-T(1)(2), HC-NT(2), NHC-NT |  |
+| Réunion-Port Réunion | FR LPT 1 | P |  | HC(1)(2), NHC-T(FR)(2), NHC-NT |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
-| Orly | FR ORY 4 | A | SFS | HC-T(1)(2), HC-NT(2), NHC |  |
-| Réunion Port Réunion | FR LPT 1 | P |  | HC(1), NHC |  |
 | Réunion Roland-Garros | FR RUN 4 | A |  | HC(1), NHC | O |
 | [▼M2](http://publications.europa.eu/resource/celex/32009D0870) |  |  |  |  |  |
 | Roissy Charles-de-Gaulle | FR CDG 4 | A | Air France | HC-T(1), HC-NT, NHC-NT |  |
@@ -47,7 +48,7 @@
 | Rouen | FR URO 1 | P |  | HC-T(1)(2), HC-NT(2), NHC |  |
 | [▼M11](http://publications.europa.eu/resource/celex/32013D0235) |  |  |  |  |  |
 | Sète | FR SET 1 | P |  | HC(1)(2), NHC-NT |  |
-| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
-| Toulouse-Blagnac | FR TLS 4 | A |  | HC-T(1)(2), HC-NT(2), NHC(2) | O |
+| [▼M14](http://publications.europa.eu/resource/celex/32013D0491) |  |  |  |  |  |
+| Toulouse-Blagnac | FR TLS 4 | A |  | HC-T(1)(2), HC-NT(2), NHC(2) | O (14) |
 | [▼M2](http://publications.europa.eu/resource/celex/32009D0870) |  |  |  |  |  |
 | Vatry | FR VRY 4 | A |  | HC-T(CH)(1)(2), NHC-NT(2) |  |

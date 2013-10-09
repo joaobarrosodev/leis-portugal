@@ -19,8 +19,8 @@
 | Hamburg Hafen | DE HAM 1 | P | Burchardkai | HC, NHC-NT, NHC-T(FR) |  |
 | Altenwerder Kirchtal | HC, NHC-NT, NHC-T(FR) |  |  |  |  |
 | Reiherdamm | HC, NHC-T(FR), NHC-NT |  |  |  |  |
-| [▼M11](http://publications.europa.eu/resource/celex/32013D0235) |  |  |  |  |  |
-| Hannover-Langenhagen | DE HAJ 4 | A |  | HC(2), NHC(2) | O (10) |
+| [▼M14](http://publications.europa.eu/resource/celex/32013D0491) |  |  |  |  |  |
+| Hannover-Langenhagen | DE HAJ 4 | A |  | HC-T(FR)(2), HC-NT(2), NHC(2) | O (10) |
 | [▼M2](http://publications.europa.eu/resource/celex/32009D0870) ————— |  |  |  |  |  |
 | [▼M11](http://publications.europa.eu/resource/celex/32013D0235) |  |  |  |  |  |
 | Jade-Weser-Port Wilhelmshaven | DE WVN 1 | P |  | HC, NHC-T(FR), NHC-NT |  |
@@ -32,7 +32,7 @@
 | München | DE MUC 4 | A |  | HC(2), NHC(2) | O |
 | [▼M6](http://publications.europa.eu/resource/celex/32011D0394) ————— |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32009D0870) ————— |  |  |  |  |  |
-| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
-| Schönefeld | DE SXF 4 | A |  | HC(2), NHC(2) | U, E, O |
+| [▼M14](http://publications.europa.eu/resource/celex/32013D0491) |  |  |  |  |  |
+| Schönefeld | DE SXF 4 | A |  | HC(2), NHC | O |
 | [▼M10](http://publications.europa.eu/resource/celex/32012D0762) ————— |  |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |

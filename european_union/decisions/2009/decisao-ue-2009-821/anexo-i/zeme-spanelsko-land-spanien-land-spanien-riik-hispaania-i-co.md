@@ -16,9 +16,9 @@
 | Almería | ES LEI 1 | P |  | HC, NHC | O |
 | [▼M3](http://publications.europa.eu/resource/celex/32010D0277) |  |  |  |  |  |
 | Asturias (*) | ES AST 4 | A |  | HC(2) (*) |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32011D0093) |  |  |  |  |  |
+| [▼M14](http://publications.europa.eu/resource/celex/32013D0491) |  |  |  |  |  |
 | Barcelona | ES BCN 4 | A | Iberia | HC(2), NHC-T(CH)(2), NHC-NT(2) | O |
-| Flightcare | HC(2), NHC(2) | O |  |  |  |
+| Swissport | HC(2), NHC(2) | O |  |  |  |
 | WFS | HC(2) |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Barcelona | ES BCN 1 | P |  | HC, NHC |  |
@@ -42,8 +42,9 @@
 | [▼M11](http://publications.europa.eu/resource/celex/32013D0235) |  |  |  |  |  |
 | Las Palmas de Gran Canaria | ES LPA 1 | P | Productos | HC, NHC |  |
 | Animales (*) |  | U (*), E (*), O (*) |  |  |  |
+| [▼M14](http://publications.europa.eu/resource/celex/32013D0491) |  |  |  |  |  |
 | Madrid | ES MAD 4 | A | Iberia | HC-T(FR)(2), HC-NT(2), NHC(2) | U, E, O |
-| Flightcare | HC(2), NHC-T(CH)(2), NHC-NT(2) | O |  |  |  |
+| Swissport | HC(2), NHC-T(CH)(2), NHC-NT(2) | O |  |  |  |
 | PER4 | HC-T(CH)(2) |  |  |  |  |
 | WFS: World Wide Flight Services | HC(2), NHC-T(CH)(2), NHC-NT | O |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |

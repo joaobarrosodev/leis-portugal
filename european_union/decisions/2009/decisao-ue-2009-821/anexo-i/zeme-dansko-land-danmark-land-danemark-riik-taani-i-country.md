@@ -6,9 +6,8 @@
 | Aalborg 2 (Greenland Port) | DK AAL 1b | P |  | HC(2), NHC(2) |  |
 | [▼M7](http://publications.europa.eu/resource/celex/32011D0707) |  |  |  |  |  |
 | Aarhus | DK AAR 1 | P |  | HC(1)(2), NHC(2) |  |
-| [▼M11](http://publications.europa.eu/resource/celex/32013D0235) |  |  |  |  |  |
-| Esbjerg | DK EBJ 1 | P | Intercargo Coldstores ApS | HC-T(FR)(1)(2), HC-NT(6), NHC-T(FR)(2), NHC-NT(6)(11) |  |
-| E D & F Man Terminals Denmark ApS | HC-NT(6), NHC-NT(6)(11) |  |  |  |  |
+| [▼M14](http://publications.europa.eu/resource/celex/32013D0491) |  |  |  |  |  |
+| Esbjerg | DK EBJ 1 | P | E D & F Man Terminals Denmark ApS | HC-NT(6), NHC-NT(4)(6)(11) |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Fredericia | DK FRC 1 | P |  | HC(1)(2), NHC(2), NHC-NT(11) |  |
 | Hanstholm | DK HAN 1 | P |  | HC-T(FR)(1)(3) |  |

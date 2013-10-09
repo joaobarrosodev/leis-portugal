@@ -13,7 +13,8 @@
 | Korczowa | PL KOC 3 | R |  | HC, NHC | U, E, O |
 | Kukuryki–Koroszczyn | PL KOR 3 | R |  | HC, NHC | U, E, O |
 | Kuźnica Białostocka(13) | PL KUB 3 | R |  | HC, NHC | U, E, O |
-| Świnoujście | PL SWI 1 | P |  | HC, NHC |  |
+| [▼M14](http://publications.europa.eu/resource/celex/32013D0491) ————— |  |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Szczecin | PL SZZ 1 | P |  | HC, NHC |  |
 | Terespol–Kobylany | PL TKO 2 | F |  | HC, NHC |  |
 | Warszawa Okęcie | PL WAW 4 | A |  | HC(2), NHC(2) | U, E, O |

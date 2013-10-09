@@ -23,3 +23,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-12-08 | DECISÃO DE EXECUÇÃO DA COMISSÃO de 6 de dezembro de 2012 |
 | 2013-05-25 | DECISÃO DE EXECUÇÃO DA COMISSÃO de 23 de maio de 2013 |
 | 2013-07-01 | REGULAMENTO (UE) N. o 519/2013 e mais 1 ato |
+| 2013-10-09 | DECISÃO DE EXECUÇÃO DA COMISSÃO de 7 de outubro de 2013 |
