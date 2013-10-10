@@ -1,0 +1,3 @@
+###### Artigo 62.º — Delegação de poderes
+
+A Comissão fica habilitada a adotar atos delegados, nos termos do artigo 284.º, que estabeleçam as regras por força das quais se considera que as mercadorias cuja determinação da origem não preferencial é necessária, para efeitos de aplicação das medidas da União referidas no artigo 59.º, foram inteiramente obtidas num mesmo país ou território ou foram objeto do último processamento ou operação de complemento de fabrico substancial, economicamente justificado, efetuado numa empresa equipada para esse efeito, que resulte na obtenção de um produto novo ou que represente uma fase importante do fabrico, num dado país ou território, em conformidade com o artigo 60.º.
