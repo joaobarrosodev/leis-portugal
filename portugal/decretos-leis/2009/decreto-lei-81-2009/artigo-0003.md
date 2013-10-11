@@ -16,4 +16,28 @@ f) Participar na execução das actividades dos programas descritos na alínea a
 
 g) Promover e participar na formação pré-graduada e pós-graduada e contínua dos diversos grupos profissionais que integram.
 
-2 - As competências dos serviços de natureza operativa de saúde pública integram o exercício do poder de autoridade de saúde, no cumprimento da obrigação do Estado de intervir na defesa da saúde pública.
+2 - Os serviços de natureza operativa de saúde pública devem orientar a sua intervenção para a prossecução das Operações Essenciais de Saúde Pública, nos termos da Organização Mundial da Saúde, nomeadamente:
+
+a) Manter a vigilância da saúde e bem-estar dos cidadãos, incluindo a recolha de dados para a produção de estatísticas, e medidas de acompanhamento nas áreas das doenças comunicáveis e não comunicáveis, saúde mental, saúde materna e infantil, saúde ocupacional e ambiente, bem como proceder a inquéritos e outras medidas de seguimento de estilos de vida e padrões de comportamento;
+
+b) Monitorização e resposta a riscos e emergências em saúde pública, incluindo riscos químicos, biológicos, radiológicos e nucleares;
+
+c) Contribuir para assegurar a proteção da saúde nas vertentes ambiental, climática, ocupacional, alimentar e de outras constantes do Plano Nacional de Saúde;
+
+d) Promover a saúde através de ações sobre os determinantes sociais, com especial enfoque na identificação de pessoas e populações com riscos diferenciados, contribuindo para políticas intersetoriais que promovam a saúde e progressivamente eliminem as desigualdades;
+
+e) Atuar na prevenção da doença, em particular pela eliminação da exposição a agentes nocivos para a saúde, garantir a cobertura vacinal adequada, modelação de comportamentos e participando em programas de deteção precoce;
+
+f) Contribuir para a planificação das ações e atividades necessárias para a manutenção da saúde das populações, incluindo a avaliação de impactos na saúde de políticas transversais;
+
+g) Manter a formação e certificação dos recursos humanos da saúde pública;
+
+h) Promover a gestão sustentável de recursos financeiros e materiais disponíveis;
+
+i) Assegurar a sensibilização das pessoas, mantendo e melhorando continuadamente a comunicação sobre saúde e a mobilização social para as responsabilidades individuais e coletivas para com a saúde pública;
+
+j) Prosseguir investigação em saúde pública, incluindo sobre serviços de saúde, com vista a produzir conhecimentos para a elaboração e implementação de políticas de saúde.
+
+3 - As competências dos serviços de natureza operativa de saúde pública integram o exercício do poder de autoridade de saúde, no cumprimento da obrigação do Estado de intervir na defesa da saúde pública, conforme legislação especial aplicável.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 137/2013 - Diário da República n.º 193/2013, Série I de 2013-10-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2013-500071), em vigor a partir de 2013-10-12

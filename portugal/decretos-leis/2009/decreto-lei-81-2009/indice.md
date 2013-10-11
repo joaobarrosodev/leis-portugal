@@ -14,6 +14,8 @@
 
 [Artigo 5.º — Situações de risco para a saúde pública](artigo-0005.md)
 
+[Artigo 5.º-A — Designação](artigo-0005-a.md)
+
 ### Capítulo II — Serviços de âmbito regional
 
 [Artigo 6.º — Director do departamento de saúde pública](artigo-0006.md)
@@ -28,10 +30,16 @@
 
 [Artigo 10.º — Coordenação da unidade de saúde pública](artigo-0010.md)
 
-### Capítulo V — Disposições finais e transitórias
+[Artigo 10.º-A — Regiões Autónomas](artigo-0010-a.md)
 
-[Artigo 13.º — Disposição transitória](artigo-0011.md)
+### Capítulo IV — Disposições finais e transitórias
 
-[Artigo 14.º — Norma revogatória](artigo-0012.md)
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 137/2013 - Diário da República n.º 193/2013, Série I de 2013-10-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2013-500071), em vigor a partir de 2013-10-12
 
-[Artigo 15.º — Entrada em vigor](artigo-0013.md)
+[Artigo 11.º — Disposição transitória](artigo-0011.md)
+
+[Artigo 12.º — Norma revogatória](artigo-0012.md)
+
+[Artigo 13.º — Entrada em vigor](artigo-0013.md)
+
+[Assinatura](assinatura.md)
