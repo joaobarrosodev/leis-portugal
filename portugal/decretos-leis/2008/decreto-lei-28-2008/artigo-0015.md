@@ -8,7 +8,7 @@ b) O coordenador da UCC é designado de entre enfermeiros com o título de enfer
 
 c) O coordenador da URAP é designado de entre profissionais de saúde com pelo menos cinco anos de experiência na respectiva área profissional;
 
-d) O coordenador da USP é designado de entre médicos com o grau de especialista em saúde pública com experiência efectiva de, pelo menos, três anos de exercício ininterrupto de funções em serviços de saúde pública.
+d) O coordenador da USP é designado de entre médicos com o grau de especialista em saúde pública com experiência efetiva de, pelo menos, três anos de exercício ininterrupto de funções em serviços de saúde pública ou, não sendo possível, a título transitório e apenas enquanto não forem colocados médicos da especialidade de saúde pública na unidade de saúde pública, de entre médicos com grau de especialista em áreas relevantes para a saúde pública, pelo período de um ano, renovável até três anos consecutivos.
 
 2 - Constituem critérios preferenciais de designação:
 
@@ -17,6 +17,10 @@ a) A competência demonstrada no exercício de funções de coordenação e gest
 b) A competência técnica;
 
 c) A formação em gestão, preferencialmente na área da saúde.
+
+3 - O processo de designação do coordenador da unidade de saúde pública envolve as diligências e formalidades previstas para a designação da autoridade de saúde, nos termos da legislação aplicável, não sendo aplicável, neste caso, o disposto no n.º 1.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 137/2013 - Diário da República n.º 193/2013, Série I de 2013-10-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2013-500071), em vigor a partir de 2013-10-12
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 253/2012 - Diário da República n.º 229/2012, Série I de 2012-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/253-2012-191138), em vigor a partir de 2012-11-28
 
