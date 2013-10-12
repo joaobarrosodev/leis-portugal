@@ -18,4 +18,8 @@ c) Assegurar uma exploração equilibrada, racional e sustentável dos recursos 
 
 6 - Aquando da elaboração das estratégias marinhas, as autoridades referidas nos n.os 1 e 2 do artigo 4.º devem consultar o Turismo de Portugal, I. P., o Instituto da Mobilidade e dos Transportes, I. P., e as administrações portuárias com jurisdição na respetiva subdivisão.
 
+7 - Quando o estado do mar seja de tal modo crítico que exija uma ação urgente numa região ou sub-região marinha partilhada com outro Estado membro ou outros Estados membros deve ser adotado, nos termos do disposto no presente artigo e do artigo 7.º, em conjunto com o respetivo Estado membro ou Estados membros, um plano de ação que inclua a antecipação do início da execução dos programas de medidas e eventuais medidas de proteção mais rigorosas, desde que tal não impeça a prossecução ou a manutenção do bom estado ambiental noutra região ou sub-região marinha.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 136/2013 - Diário da República n.º 193/2013, Série I de 2013-10-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2013-500072), em vigor a partir de 2013-10-12
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 201/2012 - Diário da República n.º 165/2012, Série I de 2012-08-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2012-174560), em vigor a partir de 2012-08-28

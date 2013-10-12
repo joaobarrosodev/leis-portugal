@@ -24,8 +24,14 @@ a) Da fundamentação para as derrogações previstas nos n.os 1 e 5 do artigo 1
 
 b) De quaisquer problemas com impacto no estado ambiental das águas marinhas nacionais que não possam ser resolvidos através de medidas tomadas a nível nacional, ou que esteja ligado a outra política da União Europeia ou a um acordo internacional, de forma fundamentada e, quando necessário, transmitir as recomendações apropriadas à Comissão e ao Conselho sobre medidas relativas a esses problemas.
 
-6 - A DGRM assegura o envio das atualizações das estratégias marinhas, previstas no artigo 15.º, à Comissão Europeia, ao secretariado da Convenção OSPAR e a quaisquer Estados membros interessados, no prazo máximo de três meses a contar da sua publicação.
+6 - A DGRM assegura o envio das atualizações das estratégias marinhas, previstas no artigo 15.º, à Comissão Europeia, ao secretariado da Convenção OSPAR e a quaisquer Estados membros interessados, no prazo máximo de três meses a contar da sua publicação
 
 7 - Nos termos do artigo 22.º do Decreto-Lei n.º 180/2009, de 7 de Agosto, deve ser concedido à Comissão Europeia, para a execução das tarefas relacionadas com a Directiva n.º <a href="eurlex.asp?ano=2007&id=307L0002" title="Link para Directiva da Comunidade Europeia">2007/2/CE</a>, em particular com a revisão do estado do ambiente marinho na União Europeia, nos termos da alínea b) do n.º 3 do artigo 20.º da referida Directiva, o direito de acesso aos dados e informações resultantes das avaliações iniciais efectuadas em aplicação do artigo 8.º e dos programas de monitorização estabelecidos em aplicação do artigo 11.º, e de utilização dos mesmos.
+
+8 - Caso a gestão de uma atividade humana a nível comunitário ou internacional seja suscetível de ter impacto significativo no meio marinho, a DGRM, individualmente ou em conjunto com os organismos competentes do Estado membro ou dos Estados membros com os quais é partilhada a região ou sub-região marinha, informa a autoridade ou a organização internacional competente, para que sejam ponderadas e, se necessário, adotadas as medidas adequadas para a prossecução dos objetivos do presente decreto-lei, garantindo a manutenção ou a recuperação da integridade, da estrutura e do funcionamento dos ecossistemas.
+
+9 - Sempre que se verifique a situação prevista no n.º 7 do artigo 6.º, a DGRM informa, ainda, a Comissão Europeia da revisão do calendário fixado no artigo 7.º e convida-a a prestar apoio no âmbito dos esforços suplementares para melhorar o meio marinho tornando a região em causa num projeto-piloto.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 136/2013 - Diário da República n.º 193/2013, Série I de 2013-10-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2013-500072), em vigor a partir de 2013-10-12
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 201/2012 - Diário da República n.º 165/2012, Série I de 2012-08-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2012-174560), em vigor a partir de 2012-08-28
