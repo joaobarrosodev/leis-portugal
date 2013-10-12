@@ -2,6 +2,8 @@
 
 [Diploma](preambulo.md)
 
+## Anexo — REGULAMENTO INTERNO DO JULGADO DE PAZ DO CONCELHO DO PORTO
+
 [Artigo 1.º — Sede](anexo/artigo-0001.md)
 
 [Artigo 2.º — Funcionamento](anexo/artigo-0002.md)
