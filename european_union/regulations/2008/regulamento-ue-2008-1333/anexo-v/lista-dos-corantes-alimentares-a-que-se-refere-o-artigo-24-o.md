@@ -2,12 +2,12 @@
 
 | Géneros alimentícios que contêm um ou mais dos seguintes corantes alimentares: | Informações |
 | --- | --- |
-| Amarelo-sol (E 110) [(^1^)](http://publications.europa.eu/resource/cellar/55a0a985-dd73-4970-9cce-09bb63e0828e.0018.03/DOC_1#E0069) | «nome ou número E do(s) corante(s): pode causar efeitos negativos na actividade e na atenção das crianças». |
-| Amarelo de quinoleína (E 104) [(^1^)](http://publications.europa.eu/resource/cellar/55a0a985-dd73-4970-9cce-09bb63e0828e.0018.03/DOC_1#E0069) |  |
-| Carmosina (E 122) [(^1^)](http://publications.europa.eu/resource/cellar/55a0a985-dd73-4970-9cce-09bb63e0828e.0018.03/DOC_1#E0069) |  |
-| Vermelho allura (E129) [(^1^)](http://publications.europa.eu/resource/cellar/55a0a985-dd73-4970-9cce-09bb63e0828e.0018.03/DOC_1#E0069) |  |
-| Tartarazina (E 102) [(^1^)](http://publications.europa.eu/resource/cellar/55a0a985-dd73-4970-9cce-09bb63e0828e.0018.03/DOC_1#E0069) |  |
-| Ponceau 4R (E 124) [(^1^)](http://publications.europa.eu/resource/cellar/55a0a985-dd73-4970-9cce-09bb63e0828e.0018.03/DOC_1#E0069) |  |
+| Amarelo-sol (E 110) [(^1^)](http://publications.europa.eu/resource/cellar/f195e7be-dabb-4fb3-84f8-13b17ed20f9c.0018.03/DOC_1#E0069) | «nome ou número E do(s) corante(s): pode causar efeitos negativos na actividade e na atenção das crianças». |
+| Amarelo de quinoleína (E 104) [(^1^)](http://publications.europa.eu/resource/cellar/f195e7be-dabb-4fb3-84f8-13b17ed20f9c.0018.03/DOC_1#E0069) |  |
+| Carmosina (E 122) [(^1^)](http://publications.europa.eu/resource/cellar/f195e7be-dabb-4fb3-84f8-13b17ed20f9c.0018.03/DOC_1#E0069) |  |
+| Vermelho allura (E129) [(^1^)](http://publications.europa.eu/resource/cellar/f195e7be-dabb-4fb3-84f8-13b17ed20f9c.0018.03/DOC_1#E0069) |  |
+| Tartarazina (E 102) [(^1^)](http://publications.europa.eu/resource/cellar/f195e7be-dabb-4fb3-84f8-13b17ed20f9c.0018.03/DOC_1#E0069) |  |
+| Ponceau 4R (E 124) [(^1^)](http://publications.europa.eu/resource/cellar/f195e7be-dabb-4fb3-84f8-13b17ed20f9c.0018.03/DOC_1#E0069) |  |
 | (^1^) [**►M1**](http://publications.europa.eu/resource/celex/32010R0238) **◄** |  |
 
 ---

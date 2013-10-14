@@ -690,10 +690,17 @@
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  | Unicamente *mostarda di frutta* |  |
 | Grupo III | Corantes com um teor máximo em combinação | 200 |  | Unicamente *mostarda di frutta* |  |
 | Grupo IV | Polióis | *quantum satis* |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar, com exclusão dos destinados ao fabrico de bebidas à base de sumos de fruta |  |
+| [▼M26](http://publications.europa.eu/resource/celex/32013R0738) |  |  |  |  |  |
+| E 100 | Curcumina | 50 |  | Apenas sucedâneos de ovas de peixe à base de algas marinhas |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 101 | Riboflavinas | *quantum satis* |  | Unicamente conservas de frutos vermelhos |  |
+| [▼M26](http://publications.europa.eu/resource/celex/32013R0738) |  |  |  |  |  |
+| E 101 | Riboflavinas | *quantum satis* |  | Apenas sucedâneos de ovas de peixe à base de algas marinhas |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | E 104 | Amarelo de quinoleína | 30 | (61) | Unicamente *mostarda di frutta* |  |
 | E 110 | Amarelo-sol FCF/amarelo alaranjado S | 35 | (61) | Unicamente *mostarda di frutta* |  |
+| [▼M26](http://publications.europa.eu/resource/celex/32013R0738) |  |  |  |  |  |
+| E 120 | Cochonilha, ácido carmínico, carminas | 100 |  | Apenas sucedâneos de ovas de peixe à base de algas marinhas |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 120 | Cochonilha, ácido carmínico, carminas | 200 | (34) | Unicamente conservas de frutos vermelhos |  |
 | E 122 | Azorubina, carmosina | 200 | (34) | Unicamente conservas de frutos vermelhos |  |
@@ -706,11 +713,33 @@
 | E 133 | Azul brilhante FCF | 200 | (34) | Unicamente conservas de frutos vermelhos |  |
 | E 140 | Clorofilas e clorofilinas | *quantum satis* |  | Unicamente conservas de frutos vermelhos |  |
 | E 141 | Complexos cúpricos de clorofilas e clorofilinas | *quantum satis* |  | Unicamente conservas de frutos vermelhos |  |
+| [▼M26](http://publications.europa.eu/resource/celex/32013R0738) |  |  |  |  |  |
+| E 141 | Complexos cúpricos de clorofilas e clorofilinas | *quantum satis* |  | Apenas sucedâneos de ovas de peixe à base de algas marinhas |  |
+| E 150a | Caramelo simples | *quantum satis* |  | Apenas sucedâneos de ovas de peixe à base de algas marinhas |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 150a-d | Caramelos | *quantum satis* |  | Unicamente conservas de frutos vermelhos |  |
+| [▼M26](http://publications.europa.eu/resource/celex/32013R0738) |  |  |  |  |  |
+| E 153 | Carvão vegetal | *quantum satis* |  | Apenas sucedâneos de ovas de peixe à base de algas marinhas |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160a | Carotenos | *quantum satis* |  | Unicamente conservas de frutos vermelhos |  |
+| [▼M26](http://publications.europa.eu/resource/celex/32013R0738) |  |  |  |  |  |
+| E 160a | Carotenos | *quantum satis* |  | Apenas sucedâneos de ovas de peixe à base de algas marinhas |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160c | Extracto de pimentão, capsantina, capsorubina | *quantum satis* |  | Unicamente conservas de frutos vermelhos |  |
+| [▼M26](http://publications.europa.eu/resource/celex/32013R0738) |  |  |  |  |  |
+| E 160c | Extracto de pimentão, capsantina, capsorubina | *quantum satis* |  | Apenas sucedâneos de ovas de peixe à base de algas marinhas |  |
+| E 160e | Beta-apo-8′-carotenal (C 30) | 100 |  | Apenas sucedâneos de ovas de peixe à base de algas marinhas |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 162 | Vermelho de beterraba, betanina | *quantum satis* |  | Unicamente produtos hortícolas (excepto azeitonas) |  |
+| [▼M26](http://publications.europa.eu/resource/celex/32013R0738) |  |  |  |  |  |
+| E 162 | Vermelho de beterraba, betanina | *quantum satis* |  | Apenas sucedâneos de ovas de peixe à base de algas marinhas |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 163 | Antocianinas | *quantum satis* |  | Unicamente conservas de frutos vermelhos |  |
+| [▼M26](http://publications.europa.eu/resource/celex/32013R0738) |  |  |  |  |  |
+| E 163 | Antocianinas | *quantum satis* |  | Apenas sucedâneos de ovas de peixe à base de algas marinhas |  |
+| E 171 | Dióxido de titânio | *quantum satis* |  | Apenas sucedâneos de ovas de peixe à base de algas marinhas |  |
+| E 172 | Óxidos e hidróxidos de ferro | *quantum satis* |  | Apenas sucedâneos de ovas de peixe à base de algas marinhas |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 200-203 | Ácido sórbico – sorbatos | 1 000 | (1) (2) | Unicamente preparações de frutas e produtos hortícolas, incluindo preparações à base de algas, molhos à base de frutas, *aspic* e excepto purés, mousses, compotas, saladas e produtos similares, em lata ou em frasco |  |
 | E 210-213 | Ácido benzóico – benzoatos | 500 | (1) (2) | Unicamente preparações à base de algas e azeitonas e preparações à base de azeitona |  |
 | E 210-213 | Ácido benzóico – benzoatos | 2 000 | (1) (2) | Unicamente beterraba-vermelha cozida |  |
@@ -721,7 +750,13 @@
 | E 220-228 | Dióxido de enxofre – sulfitos | 800 | (3) | Unicamente polpa de rábano |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 800 | (3) | Unicamente extractos de frutos gelificantes e pectina líquida, destinados a venda ao consumidor final |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 800 | (1) (4) | Unicamente preparações à base de fruta |  |
+| [▼M26](http://publications.europa.eu/resource/celex/32013R0738) |  |  |  |  |  |
+| E 338 - 452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 1 000 | (1) (4) | Apenas sucedâneos de ovas de peixe à base de algas marinhas |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 4 000 | (1) (4) | Unicamente agentes de revestimento para produtos hortícolas |  |
+| [▼M26](http://publications.europa.eu/resource/celex/32013R0738) |  |  |  |  |  |
+| E 392 | Extratos de rosmaninho | 200 | (46) | Apenas sucedâneos de ovas de peixe à base de algas marinhas |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 405 | Alginato de propilenoglicol | 5 000 |  |  |  |
 | [▼M11](http://publications.europa.eu/resource/celex/32012R0583) |  |  |  |  |  |
 | E 432-436 | Polissorbatos | 500 | (1) | Apenas leite de coco Período de aplicação: Desde 23 de julho de 2012 |  |
@@ -730,6 +765,9 @@
 | E 950 | Acessulfame K | 350 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
 | E 951 | Aspartame | 1 000 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
 | E 952 | Ácido ciclâmico e seus sais de Na e Ca | 250 | (51) | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
+| [▼M26](http://publications.europa.eu/resource/celex/32013R0738) |  |  |  |  |  |
+| E 954 | Sacarina e seus sais de Na, K e Ca | 50 | (52) | Apenas sucedâneos de ovas de peixe à base de algas marinhas |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 954 | Sacarina e seus sais de Na, K e Ca | 200 | (52) | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
 | E 955 | Sucralose | 400 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
 | E 959 | Neo-hesperidina DC | 50 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
@@ -745,6 +783,8 @@
 | (11): Os teores encontram-se expressos em a) equivalentes de acessulfame K ou em b) equivalentes de aspartame |  |  |  |  |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | (34): Teores máximos individualmente ou para a combinação de E 120, E 122, E 129, E 131 e E 133 |  |  |  |  |  |
+| [▼M26](http://publications.europa.eu/resource/celex/32013R0738) |  |  |  |  |  |
+| (46): Expresso como a soma de carnosol e de ácido carnósico |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (49): Os teores máximos de utilização são derivados dos teores máximos de utilização dos constituintes, aspartame (E 951) e acessulfame K (E 950) |  |  |  |  |  |
 | (50): A utilização do sal de aspartame-acessulfame, quer estreme quer combinado com E 950 ou E 951, não pode ter por consequência a ultrapassagem dos teores máximos quer de E 950 quer de E 951 |  |  |  |  |  |
@@ -925,14 +965,16 @@
 | E 509 | Cloreto de cálcio | *quantum satis* |  |  |  |
 | E 524 | Hidróxido de sódio | *quantum satis* |  |  |  |
 | E 900 | Dimetilpolissiloxano | 10 |  |  |  |
-| E 950 | Acessulfame K | 1 000 |  | Unicamente pastas de barrar à base de fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| [▼M31](http://publications.europa.eu/resource/celex/32013R0913) |  |  |  |  |  |
+| E 950 | Acessulfame K | 1 000 |  | Unicamente pastas de barrar de frutas e produtos hortícolas com baixo valor energético e pastas de barrar à base de fruta seca com baixo valor energético ou sem adição de açúcar |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 951 | Aspartame | 1 000 |  | Unicamente pastas de barrar à base de fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
-| E 952 | Ácido ciclâmico e seus sais de Na e Ca | 500 | (51) | Unicamente pastas de barrar à base de fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
-| E 954 | Sacarina e seus sais de Na, K e Ca | 200 | (52) | Unicamente pastas de barrar à base de fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
-| E 955 | Sucralose | 400 |  | Unicamente pastas de barrar à base de fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
-| E 959 | Neo-hesperidina DC | 50 |  | Unicamente pastas de barrar à base de fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
-| [▼M4](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
-| E 960 | Glicosídeos de esteviol | 200 | (60) | Unicamente pastas de barrar à base de fruta seca, com baixo valor energético ou sem adição de açúcar |  |
+| [▼M31](http://publications.europa.eu/resource/celex/32013R0913) |  |  |  |  |  |
+| E 952 | Ácido ciclâmico e seus sais de Na e Ca | 500 | (51) | Unicamente pastas de barrar de frutas e produtos hortícolas com baixo valor energético e pastas de barrar à base de fruta seca com baixo valor energético ou sem adição de açúcar |  |
+| E 954 | Sacarina e seus sais de Na, K e Ca | 200 | (52) | Unicamente pastas de barrar de frutas e produtos hortícolas com baixo valor energético e pastas de barrar à base de fruta seca com baixo valor energético ou sem adição de açúcar |  |
+| E 955 | Sucralose | 400 |  | Unicamente pastas de barrar de frutas e produtos hortícolas com baixo valor energético e pastas de barrar à base de fruta seca com baixo valor energético ou sem adição de açúcar |  |
+| E 959 | Neo-hesperidina DC | 50 |  | Unicamente pastas de barrar de frutas e produtos hortícolas com baixo valor energético e pastas de barrar à base de fruta seca com baixo valor energético ou sem adição de açúcar |  |
+| E 960 | Glicosídeos de esteviol | 200 | (60) | Unicamente pastas de barrar de frutas e produtos hortícolas com baixo valor energético e pastas de barrar à base de fruta seca com baixo valor energético ou sem adição de açúcar |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 32 |  | Unicamente pastas de barrar à base de fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 962 | Sal de aspartame-acessulfame | 1 000 | (11)b (49) (50) | Unicamente pastas de barrar à base de fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
@@ -1302,6 +1344,9 @@
 | E 405 | Alginato de propilenoglicol | 1 500 |  |  |  |
 | E 405 | Alginato de propilenoglicol | 5 000 |  | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente recheios, coberturas e revestimentos para padaria e pastelaria fina e sobremesas**◄** |  |
 | E 416 | Goma *karaya* | 5 000 |  | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente recheios, coberturas e revestimentos para padaria e pastelaria fina e sobremesas**◄** |  |
+| [▼M29](http://publications.europa.eu/resource/celex/32013R0817) |  |  |  |  |  |
+| E 423 | Goma-arábica modificada por ácido octenilsuccínico | 10 000 | Unicamente massa de açúcar |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 426 | Hemicelulose de soja | 10 000 |  | Unicamente produtos de confeitaria à base de gelificantes, excepto mini-embalagens de gelatina |  |
 | E 427 | Goma de cássia | 2 500 |  | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente recheios, coberturas e revestimentos para padaria e pastelaria fina e sobremesas**◄** |  |
 | E 432-436 | Polissorbatos | 1 000 | (1) |  |  |
@@ -1712,7 +1757,10 @@
 | E 316 | Eritorbato de sódio | 500 | (9) | Unicamente produtos curados e produtos em conserva |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 5 000 | (1) (4) |  |  |
 | E 392 | Extractos de rosmaninho | 100 | (46) | Unicamente enchidos secos |  |
-| E 392 | Extractos de rosmaninho | 150 | (41) (46) | Excepto enchidos secos |  |
+| [▼M25](http://publications.europa.eu/resource/celex/32013R0723) |  |  |  |  |  |
+| E 392 | Extratos de rosmaninho | 15 | (46) | Unicamente carne com um teor de gordura não superior a 10 %, exceto enchidos secos |  |
+| E 392 | Extratos de rosmaninho | 150 | (41) (46) | Unicamente carne com um teor de gordura superior a 10 %, exceto enchidos secos |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 392 | Extractos de rosmaninho | 150 | (46) | Unicamente carne desidratada |  |
 | E 553b | Talco | *quantum satis* |  | Tratamento da superfície de enchidos |  |
 | E 959 | Neo-hesperidina DC | 5 |  | Unicamente como intensificador de sabor |  |
@@ -1757,7 +1805,10 @@
 | E 316 | Eritorbato de sódio | 500 | (9) | Unicamente produtos à base de carne curados e produtos à base de carne em conserva |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 5 000 | (1) (4) | Excepto *foie gras, foie gras entier, blocs de foie gras, libamáj, libamáj egészben, libamáj tömbben* |  |
 | E 385 | Etilenodiaminotetracetato de cálcio dissódico (EDTA de cálcio dissódico) | 250 |  | Unicamente *libamáj, libamáj egészben, libamáj tömbben* |  |
-| E 392 | Extractos de rosmaninho | 150 | (41) (46) | Excepto enchidos secos |  |
+| [▼M25](http://publications.europa.eu/resource/celex/32013R0723) |  |  |  |  |  |
+| E 392 | Extratos de rosmaninho | 15 | (46) | Unicamente carne com um teor de gordura não superior a 10 %, exceto enchidos secos |  |
+| E 392 | Extratos de rosmaninho | 150 | (41) (46) | Unicamente carne com um teor de gordura superior a 10 %, exceto enchidos secos |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 392 | Extractos de rosmaninho | 100 | (46) | Unicamente enchidos secos |  |
 | E 392 | Extractos de rosmaninho | 150 | (46) | Unicamente carne desidratada |  |
 | E 427 | Goma de cássia | 1 500 |  |  |  |
@@ -1995,7 +2046,10 @@
 | E 251-252 | Nitratos | 500 |  | Unicamente conservas de arenque e espadilha em vinagre |  |
 | E 315 | Ácido eritórbico | 1 500 | (9) | Unicamente conservas e semiconservas à base de peixe |  |
 | E 316 | Eritorbato de sódio | 1 500 | (9) | Unicamente conservas e semiconservas à base de peixe |  |
-| E 392 | Extractos de rosmaninho | 150 | (41) (46) |  |  |
+| [▼M25](http://publications.europa.eu/resource/celex/32013R0723) |  |  |  |  |  |
+| E 392 | Extratos de rosmaninho | 15 | (46) | Unicamente peixe e produtos da pesca, incluindo moluscos e crustáceos, com um teor de gordura não superior a 10 % |  |
+| E 392 | Extratos de rosmaninho | 150 | (41) (46) | Unicamente peixe e produtos da pesca, incluindo moluscos e crustáceos, com um teor de gordura superior a 10 % |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 950 | Acessulfame K | 200 |  | Unicamente conservas e semiconservas agridoces de peixe e marinadas de peixe, crustáceos e moluscos |  |
 | E 951 | Aspartame | 300 |  | Unicamente conservas e semiconservas agridoces de peixe e marinadas de peixe, crustáceos e moluscos |  |
 | E 954 | Sacarina e seus sais de Na, K e Ca | 160 |  | Unicamente conservas e semiconservas agridoces de peixe e marinadas de peixe, crustáceos e moluscos |  |
@@ -2430,6 +2484,9 @@
 | E 427 | Goma de cássia | 2 500 |  |  |  |
 | E 405 | Alginato de propilenoglicol | 8 000 |  |  |  |
 | E 416 | Goma *karaya* | 10 000 |  | Unicamente molhos emulsionados |  |
+| [▼M29](http://publications.europa.eu/resource/celex/32013R0817) |  |  |  |  |  |
+| E 423 | Goma-arábica modificada por ácido octenilsuccínico | 10 000 |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 426 | Hemicelulose de soja | 30 000 |  | Unicamente molhos emulsionados |  |
 | E 432-436 | Polissorbatos | 5 000 | (1) | Unicamente molhos emulsionados |  |
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | 10 000 | (1) |  |  |
@@ -2937,6 +2994,9 @@
 | E 355-357 | Ácido adípico – adipatos | 10 000 | (1) | Unicamente substâncias em pó para preparação caseira de bebidas |  |
 | E 363 | Ácido succínico | 3 000 |  | Unicamente substâncias em pó para preparação caseira de bebidas |  |
 | E 405 | Alginato de propilenoglicol | 300 |  |  |  |
+| [▼M29](http://publications.europa.eu/resource/celex/32013R0817) |  |  |  |  |  |
+| E 423 | Goma-arábica modificada por ácido octenilsuccínico | 1 000 | Apenas em bebidas energéticas e nas bebidas que contenham sumos de frutos |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 426 | Hemicelulose de soja | 5 000 |  | Unicamente bebidas de base láctea para venda a retalho |  |
 | E 444 | Acetoisobutirato de sacarose | 300 |  | Unicamente bebidas de aspecto turvo |  |
 | E 445 | Ésteres de glicerol de colofónia | 100 |  | Unicamente bebidas de aspecto turvo |  |
@@ -3315,6 +3375,10 @@
 | E 445 | Ésteres de glicerol de colofónia | 100 |  | Unicamente bebidas alcoólicas turvas e aromatizadas, com menos de 15 % de álcool |  |
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | 5 000 | (1) |  |  |
 | E 481-482 | Estearoíl-2-lactilatos | 8 000 | (1) | Unicamente bebidas aromatizadas, com menos de 15 % de álcool |  |
+| [▼M27](http://publications.europa.eu/resource/celex/32013R0739) |  |  |  |  |  |
+| E 499 | Esteróis vegetais ricos em estigmasterol | 80 | (80) | Apenas para *cocktails* alcoólicos prontos a congelar à base de água |  |
+| E 499 | Esteróis vegetais ricos em estigmasterol | 800 | (80) | Apenas para *cocktails* alcoólicos prontos a congelar à base de natas |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 950 | Acessulfame K | 350 |  |  |  |
 | E 951 | Aspartame | 600 |  |  |  |
 | E 952 | Ácido ciclâmico e seus sais de Na e Ca | 250 | (51) | Unicamente misturas de bebidas alcoólicas com bebidas não-alcoólicas |  |
@@ -3345,6 +3409,8 @@
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | (61): A quantidade total de E 104, E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
+| [▼M27](http://publications.europa.eu/resource/celex/32013R0739) |  |  |  |  |  |
+| (80): Os requisitos de rotulagem estabelecidos no Regulamento (CE) n.º 608/2004 da Comissão (JO L 97 de 1.4.2004, p. 44) não são aplicáveis. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **15** | **Aperitivos e salgadinhos prontos a comer** |  |  |  |  |
 | **15.1** | **Aperitivos à base de batata, cereais, farinha ou amido** |  |  |  |  |
@@ -3567,6 +3633,10 @@
 | E 1203 | Poli(álcool vinílico) (PVA) | 18 000 |  | Unicamente em cápsulas e comprimidos |  |
 | E 1204 | Pululana | *quantum satis* |  | Unicamente em cápsulas e comprimidos |  |
 | E 1205 | Copolímero de metacrilato básico | 100 000 |  |  |  |
+| [▼M28](http://publications.europa.eu/resource/celex/32013R0816) |  |  |  |  |  |
+| E 1206 | Copolímero de metacrilato neutro | 200 000 |  |  |  |
+| E 1207 | Copolímero de metacrilato aniónico | 100 000 |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 1505 | Citrato trietílico | 3 500 |  | Unicamente em cápsulas e comprimidos |  |
 | E 1521 | Polietilenoglicol | 10 000 |  | Unicamente em cápsulas e comprimidos |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
