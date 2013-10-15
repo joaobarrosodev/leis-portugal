@@ -14,6 +14,8 @@
 
 [6.º — Remuneração dos terrenos que integram o domínio público hídrico](6.md)
 
+[6.º-A — Relatório anual sobre o desempenho da entidade concessionária da RNT](6-a.md)
+
 [7.º — Comissão arbitral](7.md)
 
 [8.º — Produção de efeitos](8.md)
