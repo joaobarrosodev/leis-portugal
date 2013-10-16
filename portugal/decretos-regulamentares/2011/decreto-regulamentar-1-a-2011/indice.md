@@ -130,7 +130,9 @@
 
 [Artigo 54.º — Enquadramento](artigo-0054.md)
 
-[Artigo 54.º-A — Atualização de dados](artigo-0054-a.md)
+[Artigo 54.º-A — Atualização de dados dos trabalhadores independentes](artigo-0054-a.md)
+
+[Artigo 54.º-B — Produção de efeitos da aplicação da taxa contributiva](artigo-0054-b.md)
 
 [Artigo 55.º — Opção das cooperativas pelo regime dos trabalhadores independentes](artigo-0055.md)
 
