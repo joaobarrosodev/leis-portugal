@@ -2,23 +2,23 @@
 
 1. ESTADOS
 
-Albânia ([^9^](http://publications.europa.eu/resource/cellar/1cd582e8-8d80-4908-8fc2-d3406ace19b6.0018.03/DOC_1#E0009))
+Albânia ([^10^](http://publications.europa.eu/resource/cellar/60a74141-0567-44b3-b096-033f8124ef73.0018.03/DOC_1#E0010))
 
-antiga República Jugoslava da Macedónia ([^10^](http://publications.europa.eu/resource/cellar/1cd582e8-8d80-4908-8fc2-d3406ace19b6.0018.03/DOC_1#E0010))
+antiga República Jugoslava da Macedónia ([^11^](http://publications.europa.eu/resource/cellar/60a74141-0567-44b3-b096-033f8124ef73.0018.03/DOC_1#E0011))
 
 Andorra
 
-Antígua e Barbuda ([^11^](http://publications.europa.eu/resource/cellar/1cd582e8-8d80-4908-8fc2-d3406ace19b6.0018.03/DOC_1#E0011))
+Antígua e Barbuda ([^12^](http://publications.europa.eu/resource/cellar/60a74141-0567-44b3-b096-033f8124ef73.0018.03/DOC_1#E0012))
 
 Argentina
 
 Austrália
 
-Bahamas [(11)](http://publications.europa.eu/resource/cellar/1cd582e8-8d80-4908-8fc2-d3406ace19b6.0018.03/DOC_1#E0011)
+Bahamas [(12)](http://publications.europa.eu/resource/cellar/60a74141-0567-44b3-b096-033f8124ef73.0018.03/DOC_1#E0012)
 
-Barbados [(11)](http://publications.europa.eu/resource/cellar/1cd582e8-8d80-4908-8fc2-d3406ace19b6.0018.03/DOC_1#E0011)
+Barbados [(12)](http://publications.europa.eu/resource/cellar/60a74141-0567-44b3-b096-033f8124ef73.0018.03/DOC_1#E0012)
 
-Bósnia e Herzegovina [(11)](http://publications.europa.eu/resource/cellar/1cd582e8-8d80-4908-8fc2-d3406ace19b6.0018.03/DOC_1#E0009)
+Bósnia e Herzegovina [(12)](http://publications.europa.eu/resource/cellar/60a74141-0567-44b3-b096-033f8124ef73.0018.03/DOC_1#E0010)
 
 Brasil
 
@@ -32,8 +32,6 @@ Coreia do Sul
 
 Costa Rica
 
-Croácia
-
 Estados Unidos
 
 Guatemala
@@ -46,13 +44,13 @@ Japão
 
 Malásia
 
-Maurícia [(11)](http://publications.europa.eu/resource/cellar/1cd582e8-8d80-4908-8fc2-d3406ace19b6.0018.03/DOC_1#E0011)
+Maurícia [(12)](http://publications.europa.eu/resource/cellar/60a74141-0567-44b3-b096-033f8124ef73.0018.03/DOC_1#E0012)
 
 México
 
 Mónaco
 
-Montenegro [(11)](http://publications.europa.eu/resource/cellar/1cd582e8-8d80-4908-8fc2-d3406ace19b6.0018.03/DOC_1#E0010)
+Montenegro [(12)](http://publications.europa.eu/resource/cellar/60a74141-0567-44b3-b096-033f8124ef73.0018.03/DOC_1#E0011)
 
 Nicarágua
 
@@ -64,13 +62,13 @@ Paraguai
 
 Salvador
 
-São Cristóvão e Nevis [(11)](http://publications.europa.eu/resource/cellar/1cd582e8-8d80-4908-8fc2-d3406ace19b6.0018.03/DOC_1#E0011)
+São Cristóvão e Nevis [(12)](http://publications.europa.eu/resource/cellar/60a74141-0567-44b3-b096-033f8124ef73.0018.03/DOC_1#E0012)
 
 São Marinho
 
-Seicheles [(11)](http://publications.europa.eu/resource/cellar/1cd582e8-8d80-4908-8fc2-d3406ace19b6.0018.03/DOC_1#E0011)
+Seicheles [(12)](http://publications.europa.eu/resource/cellar/60a74141-0567-44b3-b096-033f8124ef73.0018.03/DOC_1#E0012)
 
-Sérvia [excluindo os titulares de passaportes sérvios emitidos pela Direcção de Coordenação Ssérvia (em sérvio: *Koordinaciona uprava*)] [(11)](http://publications.europa.eu/resource/cellar/1cd582e8-8d80-4908-8fc2-d3406ace19b6.0018.03/DOC_1#E0010)
+Sérvia [excluindo os titulares de passaportes sérvios emitidos pela Direcção de Coordenação Ssérvia (em sérvio: *Koordinaciona uprava*)] [(12)](http://publications.europa.eu/resource/cellar/60a74141-0567-44b3-b096-033f8124ef73.0018.03/DOC_1#E0011)
 
 Singapura
 
@@ -82,9 +80,9 @@ Venezuela
 
 2. REGIÕES ADMINISTRATIVAS ESPECIAIS DA REPÚBLICA POPULAR DA CHINA
 
-Região Administrativa Especial de Hong Kong ([^12^](http://publications.europa.eu/resource/cellar/1cd582e8-8d80-4908-8fc2-d3406ace19b6.0018.03/DOC_1#E0013))
+Região Administrativa Especial de Hong Kong ([^13^](http://publications.europa.eu/resource/cellar/60a74141-0567-44b3-b096-033f8124ef73.0018.03/DOC_1#E0014))
 
-Região Administrativa Especial de Macau ([^13^](http://publications.europa.eu/resource/cellar/1cd582e8-8d80-4908-8fc2-d3406ace19b6.0018.03/DOC_1#E0014))
+Região Administrativa Especial de Macau ([^14^](http://publications.europa.eu/resource/cellar/60a74141-0567-44b3-b096-033f8124ef73.0018.03/DOC_1#E0015))
 
 3. CIDADÃOS BRITÂNICOS QUE NÃO SEJAM NACIONAIS DO REINO UNIDO DA GRÃ-BRETANHA E DA IRLANDA DO NORTE NA ACEPÇÃO DO DIREITO COMUNITÁRIO:
 
