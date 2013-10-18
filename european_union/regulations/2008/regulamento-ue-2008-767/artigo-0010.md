@@ -20,7 +20,7 @@ h) Número de entradas autorizadas pelo visto no território para o qual é vál
 
 i) Duração da estada autorizada pelo visto;
 
-j) Se for caso disso, a informação de que o visto foi emitido numa folha separada, nos termos do Regulamento (CE) n.º 333/2002 do Conselho, de 18 de Fevereiro de 2002, relativo a um modelo uniforme de impresso para a aposição de vistos concedidos pelos Estados-Membros a titulares de documentos de viagem não reconhecidos pelo Estado-Membro que emite o impresso ([^22^](http://publications.europa.eu/resource/cellar/7f4f93c3-f92a-4041-b2bd-82272ccc87a6.0019.03/DOC_1#E0022));
+j) Se for caso disso, a informação de que o visto foi emitido numa folha separada, nos termos do Regulamento (CE) n.º 333/2002 do Conselho, de 18 de Fevereiro de 2002, relativo a um modelo uniforme de impresso para a aposição de vistos concedidos pelos Estados-Membros a titulares de documentos de viagem não reconhecidos pelo Estado-Membro que emite o impresso ([^22^](http://publications.europa.eu/resource/cellar/9792d6b8-d9ae-4abb-962f-29c313a1f951.0019.03/DOC_1#E0022));
 
 k) Se for caso disso, a informação de que a vinheta de visto foi preenchida à mão.
 

@@ -1,6 +1,6 @@
 ###### Artigo 49.º — Comité
 
-1. A Comissão é assistida pelo comité criado pelo n.º 1 do artigo 51.º do Regulamento (CE) n.º 1987/2006 do Parlamento Europeu e do Conselho, de 20 de Dezembro de 2006, relativo ao estabelecimento, ao funcionamento e à utilização do Sistema de Informação de Schengen de segunda geração (SIS II) ([^25^](http://publications.europa.eu/resource/cellar/7f4f93c3-f92a-4041-b2bd-82272ccc87a6.0019.03/DOC_1#E0025)).
+1. A Comissão é assistida pelo comité criado pelo n.º 1 do artigo 51.º do Regulamento (CE) n.º 1987/2006 do Parlamento Europeu e do Conselho, de 20 de Dezembro de 2006, relativo ao estabelecimento, ao funcionamento e à utilização do Sistema de Informação de Schengen de segunda geração (SIS II) ([^25^](http://publications.europa.eu/resource/cellar/9792d6b8-d9ae-4abb-962f-29c313a1f951.0019.03/DOC_1#E0025)).
 
 2. Sempre que se faça referência ao presente número, são aplicáveis os artigos 4.º e 7.º da Decisão 1999/468/CE.
 

@@ -18,7 +18,7 @@ ii) não justificar o objectivo e as condições da estada prevista,
 
 iii) não apresentar documentos comprovativos de que dispõe de meios de subsistência suficientes, tanto para a duração da estada prevista como para o regresso ao país de origem ou de residência ou para o trânsito para um país terceiro em que a sua admissão esteja garantida, ou de que não tem condições de obter licitamente esses meios,
 
-iv) já ter permanecido três meses no território dos Estados-Membros durante o período de seis meses em curso, ao abrigo de um visto uniforme ou de um visto com validade territorial limitada,
+iv) já tiver permanecido 90 dias no território dos Estados-Membros durante o período de 180 dias em curso, ao abrigo de um visto uniforme ou de um visto com validade territorial limitada,
 
 v) ser objecto de uma indicação no SIS para efeitos de recusa de entrada,
 
