@@ -40,7 +40,9 @@
 
 [Artigo 11.º](anexo/artigo-0011.md)
 
-### Capítulo IV — Funções de banco central
+### Capítulo IV — Funções
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 142/2013 - Diário da República n.º 202/2013, Série I de 2013-10-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-2013-503027), em vigor a partir de 2013-10-19
 
 #### Secção I — Disposições gerais
 
@@ -56,17 +58,35 @@
 
 [Artigo 16.º](anexo/artigo-0016.md)
 
-#### Secção III — Exercício da supervisão
+#### Secção III — Política macroprudencial
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 142/2013 - Diário da República n.º 202/2013, Série I de 2013-10-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-2013-503027), em vigor a partir de 2013-10-19
+
+[Artigo 16.º-A](anexo/artigo-0016-a.md)
+
+#### Secção IV — Supervisão
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 142/2013 - Diário da República n.º 202/2013, Série I de 2013-10-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-2013-503027), em vigor a partir de 2013-10-19
 
 [Artigo 17.º](anexo/artigo-0017.md)
 
-#### Secção IV — Relações entre o Estado e o Banco
+#### Secção V — Resolução
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 142/2013 - Diário da República n.º 202/2013, Série I de 2013-10-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-2013-503027), em vigor a partir de 2013-10-19
+
+[Artigo 17.º-A](anexo/artigo-0017-a.md)
+
+#### Secção VI — Relações entre o Estado e o Banco
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 142/2013 - Diário da República n.º 202/2013, Série I de 2013-10-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-2013-503027), em vigor a partir de 2013-10-19
 
 [Artigo 18.º](anexo/artigo-0018.md)
 
 [Artigo 19.º](anexo/artigo-0019.md)
 
-#### Secção V — Relações monetárias internacionais
+#### Secção VII — Relações monetárias internacionais
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 142/2013 - Diário da República n.º 202/2013, Série I de 2013-10-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-2013-503027), em vigor a partir de 2013-10-19
 
 [Artigo 20.º](anexo/artigo-0020.md)
 
@@ -76,7 +96,9 @@
 
 [Artigo 23.º](anexo/artigo-0023.md)
 
-#### Secção VI — Operações do Banco
+#### Secção VIII — Operações do Banco
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 142/2013 - Diário da República n.º 202/2013, Série I de 2013-10-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-2013-503027), em vigor a partir de 2013-10-19
 
 [Artigo 24.º](anexo/artigo-0024.md)
 

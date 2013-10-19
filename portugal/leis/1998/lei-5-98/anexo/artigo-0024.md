@@ -31,3 +31,5 @@ c) Operações com instituições estrangeiras ou internacionais, no âmbito da 
 d) Reciprocidade prevista em acordos ou contratos bilaterais celebrados pelo Estado ou pelo Banco;
 
 e) Expressa estipulação em acordos multilaterais de compensação e pagamentos.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 142/2013 - Diário da República n.º 202/2013, Série I de 2013-10-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-2013-503027)
