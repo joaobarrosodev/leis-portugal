@@ -1,13 +1,17 @@
 ###### Artigo 3.º — Definições
 
-Para efeitos deste diploma, são considerados:
+Para efeitos do disposto no presente decreto-lei, são considerados:
 
-a) Autoridades de supervisão do sistema financeiro as autoridades a quem compete, em Portugal, a supervisão prudencial:
+a) Autoridades de supervisão do sistema financeiro, as autoridades nacionais a quem compete, em Portugal, a supervisão:
 
-i) Das instituições de crédito e sociedades financeiras, incluindo as empresas de investimento na acepção do Regime Geral das Instituições de Crédito a Sociedades Financeiras;
+i) Das instituições de crédito e sociedades financeiras, incluindo as empresas de investimento, na aceção do Regime Geral das Instituições de Crédito e Sociedades Financeiras;
 
-ii) Da actividade seguradora, resseguradora e de intermediação de seguros, das empresas conexas ou complementares daquelas e das actividades dos fundos de pensões;
+ii) Da atividade seguradora, resseguradora e de intermediação de seguros, das empresas conexas ou complementares daquelas e das atividades dos fundos de pensões;
 
 iii) Do mercado de valores mobiliários;
 
-b) Conglomerados financeiros: grupos de empresas que abranjam, simultaneamente, entidades sujeitas a supervisão prudencial do Banco de Portugal e do Instituto de Seguros de Portugal.
+b) Entidades e atividades financeiras, as entidades e atividades sujeitas à regulação e supervisão das autoridades identificadas na alínea anterior;
+
+c) Conglomerados financeiros, grupos de empresas que abranjam, simultaneamente, entidades sujeitas a supervisão do Banco de Portugal e do Instituto de Seguros de Portugal.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 143/2013 - Diário da República n.º 202/2013, Série I de 2013-10-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2013-503035), em vigor a partir de 2013-10-19

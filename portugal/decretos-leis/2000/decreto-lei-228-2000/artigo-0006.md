@@ -1,5 +1,11 @@
 ###### Artigo 6.º — Deliberações
 
-1 - As conclusões das reuniões do Conselho serão objecto de uma súmula, que será apresentada em sessão do órgão de administração de cada uma das autoridades representadas.
+1 - As deliberações do Conselho são objeto de uma súmula, que deve ser apresentada, para informação, em sessão do órgão de administração de cada uma das autoridades de supervisão do sistema financeiro representadas.
 
-2 - As conclusões consensuais que não contenham elementos por lei sujeitos a sigilo poderão ser levadas ao conhecimento do Ministro das Finanças, de quaisquer entidades do sector público ou privado, bem como do público em geral, se tal for consensualmente considerado conveniente.
+2 - Em matéria macroprudencial, a súmula referida no número anterior é enviada ao membro do Governo responsável pela área das finanças.
+
+3 - As deliberações consensuais do Conselho que não contenham elementos sujeitos por lei a sigilo podem ser levadas ao conhecimento de quaisquer entidades do setor público ou privado, bem como do público em geral, se tal for consensualmente considerado conveniente.
+
+4 - As reuniões do Conselho podem realizar-se através do recurso a meios telemáticos, desde que com o consentimento prévio de todos os seus membros.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 143/2013 - Diário da República n.º 202/2013, Série I de 2013-10-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2013-503035), em vigor a partir de 2013-10-19
