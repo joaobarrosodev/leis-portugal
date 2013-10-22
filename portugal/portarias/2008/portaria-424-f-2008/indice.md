@@ -44,8 +44,10 @@
 
 [Artigo 21.º — Cobertura orçamental](artigo-0021.md)
 
-[Anexo I — Critério para avaliação de situação financeira](anexo-i/anexo.md)
+[Anexo I — Critério para avaliação de situação financeira pré-projeto](anexo-i/anexo.md)
 
 [Anexo II — Montante máximo de despesas elegíveis](anexo-ii/anexo.md)
 
 [Anexo III — Metodologia para o cálculo da pontuação final (PF)](anexo-iii/anexo.md)
+
+[Anexo IV — Critério para avaliação de situação financeira pós-projeto](anexo-iv/anexo.md)

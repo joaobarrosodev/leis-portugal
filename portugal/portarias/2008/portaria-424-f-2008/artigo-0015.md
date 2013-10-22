@@ -10,4 +10,8 @@ b) Ao membro do Governo responsável pelo sector das pescas para as candidaturas
 
 3 - O Instituto de Financiamento da Agricultura e Pescas, adiante designado por IFAP, notifica o promotor, no prazo de 10 dias após o seu conhecimento, da decisão final de concessão do apoio, remetendo o contrato para assinatura, ou informando o local onde o mesmo pode ser assinado.
 
+4 - O IFAP, após a receção do contrato devidamente assinado pelo promotor, dispõe de 10 dias para o outorgar e devolver um exemplar ao promotor.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 312/2013 - Diário da República n.º 203/2013, Série I de 2013-10-21](https://diariodarepublica.pt/dr/detalhe/portaria/312-2013-503051), em vigor a partir de 2013-10-22
+
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 225/2010 - Diário da República n.º 77/2010, Série I de 2010-04-21](https://diariodarepublica.pt/dr/detalhe/portaria/225-2010-613231), em vigor a partir de 2010-04-22
