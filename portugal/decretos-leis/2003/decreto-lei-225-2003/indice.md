@@ -36,12 +36,12 @@
 
 [Assinatura](assinatura.md)
 
-[Anexo I — Denominações de venda, definições e características dos produtos](anexo-i/anexo.md)
+[Anexo I — Denominações, definições e características dos produtos](anexo-i/anexo.md)
 
 [Anexo II — Definições das matérias-primas](anexo-ii/anexo.md)
 
-[Anexo III — Denominações específicas para determinados produtos enumerados no anexo I](anexo-iii/anexo.md)
+[Anexo III — Denominações específicas para determinados produtos definidos no anexo I](anexo-iii/anexo.md)
 
 [Anexo IV — Disposições específicas relativas aos néctares de frutos](anexo-iv/anexo.md)
 
-[Anexo V](anexo-v/anexo.md)
+[Anexo V — Graduação Brix mínima dos sumos de frutos reconstituídos e dos polmes de frutos reconstituídos](anexo-v/anexo.md)
