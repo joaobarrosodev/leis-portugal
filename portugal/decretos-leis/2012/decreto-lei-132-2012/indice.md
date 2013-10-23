@@ -154,4 +154,6 @@
 
 [Artigo 56.º — Entrada em vigor](artigo-0056.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se refere o artigo 43.º)](anexo/anexo.md)
