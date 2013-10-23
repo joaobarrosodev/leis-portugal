@@ -16,6 +16,8 @@
 
 [Artigo 7.º — Entrada em vigor](artigo-0007.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — ESTATUTO DA CARREIRA DOS EDUCADORES DE INFÂNCIA E DOS PROFESSORES DOS ENSINOS BÁSICO E SECUNDÁRIO](anexo/anexo.md)
 
 ### Capítulo I — Princípios gerais
@@ -197,30 +199,6 @@
 [Artigo 74.º — Acumulação de funções](anexo/artigo-0074.md)
 
 [Capítulo X — Condições de trabalho](anexo/capitulo-x.md)
-
-[Artigo 75.º — Regime geral](anexo/artigo-0075.md)
-
-[Artigo 76.º — Duração semanal](anexo/artigo-0076.md)
-
-[Artigo 77.º — Componente lectiva](anexo/artigo-0077.md)
-
-[Artigo 78.º — Organização da componente lectiva](anexo/artigo-0078.md)
-
-[Artigo 79.º — Redução da componente lectiva](anexo/artigo-0079.md)
-
-[Artigo 80.º — Exercício de outras funções pedagógicas](anexo/artigo-0080.md)
-
-[Artigo 81.º — Dispensa da componente lectiva](anexo/artigo-0081.md)
-
-[Artigo 82.º — Componente não lectiva](anexo/artigo-0082.md)
-
-[Artigo 83.º — Serviço docente extraordinário](anexo/artigo-0083.md)
-
-[Artigo 84.º — Serviço docente nocturno](anexo/artigo-0084.md)
-
-[Artigo 85.º — Tempo parcial](anexo/artigo-0085.md)
-
-[Artigo 86.º — Regime geral](anexo/artigo-0086.md)
 
 #### Secção I — Férias
 
