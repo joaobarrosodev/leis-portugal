@@ -12,9 +12,9 @@
 
 [Artigo 3.º — Objectivo](artigo-0003.md)
 
-[Artigo 4.º — Natureza](artigo-0004.md)
+[Artigo 4.º — Calendário](artigo-0004.md)
 
-[Artigo 5.º — Estrutura e modalidades](artigo-0005.md)
+[Artigo 5.º — Modalidades](artigo-0005.md)
 
 [Artigo 6.º — Periodicidade](artigo-0006.md)
 
@@ -48,7 +48,7 @@
 
 [Artigo 18.º — Funcionamento interno](artigo-0018.md)
 
-[Artigo 19.º — Centros de provas](artigo-0019.md)
+[Artigo 19.º — Locais de Realização das Provas](artigo-0019.md)
 
 ### Capítulo VI — Disposições finais
 

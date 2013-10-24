@@ -1,11 +1,13 @@
-###### Artigo 19.º — Centros de provas
+###### Artigo 19.º — Locais de Realização das Provas
 
-1 - Cabe a cada direcção regional de educação propor ao Júri Nacional da Prova a rede de centros de provas a constituir na sua área de jurisdição, tendo em conta critérios de segurança, eficácia e eficiência do processo de apreciação e classificação das provas.
+1 - Cabe ao IAVE, I.P., propor ao JNP a lista das escolas designadas para a realização das provas, tendo em conta critérios de segurança, de eficácia e de eficiência inerentes ao processo de realização das mesmas.
 
-2 - A cada centro de provas cabe:
+2 - A cada escola a que se refere o número anterior compete assegurar, de acordo com as normas emanadas do JNP, a realização e a circulação das provas em condições que salvaguardem, com segurança, o seu anonimato e o das escolas em que foram realizadas.
 
-a) Organizar o serviço de apreciação e classificação das provas realizadas nas escolas que lhe estão adstritas;
+a) [Revogada];
 
-b) Constituir, mediante designação dos órgãos de gestão das escolas, bolsas de professores titulares que assegurem a apreciação e classificação das várias componentes das provas nas várias áreas de docência;
+b) [Revogada];
 
-c) Assegurar, de acordo com as normas emanadas do Júri Nacional da Prova, a circulação das provas em condições que salvaguardem, com segurança, o seu anonimato e o das escolas em que foram realizadas.
+c) [Revogada].
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 7/2013 - Diário da República n.º 205/2013, Série I de 2013-10-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/7-2013-502976), em vigor a partir de 2013-10-24

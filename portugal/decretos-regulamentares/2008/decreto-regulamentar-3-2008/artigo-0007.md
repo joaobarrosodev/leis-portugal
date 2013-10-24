@@ -1,7 +1,9 @@
 ###### Artigo 7.º — Duração
 
-1 - A componente comum da prova tem a duração de 120 minutos, podendo ser concedida uma tolerância de 30 minutos.
+1 - A componente comum da prova tem a duração máxima de 120 minutos.
 
-2 - A duração máxima da componente específica, nas modalidades de prova escrita e, ou, oral ou prática é a definida pela portaria prevista no n.º 2 do artigo 4.º
+2 - A duração máxima de cada uma das componentes específicas da prova é fixada por despacho do membro do Governo responsável pela área da educação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 7/2013 - Diário da República n.º 205/2013, Série I de 2013-10-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/7-2013-502976), em vigor a partir de 2013-10-24
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 27/2009 - Diário da República n.º 193/2009, Série I de 2009-10-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/27-2009-491398), em vigor a partir de 2009-10-11
