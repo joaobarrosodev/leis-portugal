@@ -32,7 +32,7 @@ e) O dispositivo deve ser suficientemente resistente a forças aplicadas paralel
 
 7 - Os pontos P1 estão situados a uma distância de 30 cm dos planos longitudinais tangentes às faces exteriores das rodas do eixo da retaguarda; os pontos P2 situam-se na linha que une os pontos P1 e estão dispostos simetricamente em relação ao plano médio longitudinal do veículo, a uma distância um do outro compreendida entre 70 cm e 100 cm, inclusive, sendo a sua posição exacta especificada pelo construtor; a altura em relação ao solo dos pontos P1 e P2 é definida pelo construtor do veículo entre as linhas que limitam horizontalmente o dispositivo, não devendo essa altura, contudo, ultrapassar 60 cm com o veículo sem carga; o ponto P3 é o ponto médio do segmento de recta que une os pontos P2.
 
-8 - Deve ser aplicada sucessivamente nos dois pontos P1 e no ponto P3 uma força horizontal correspondente a 12,5% da massa máxima tecnicamente admissível do veículo, mas não superior a 2,5 x 10(elevado a 4) N.
+8 - Deve ser aplicada sucessivamente nos dois pontos P1 e no ponto P3 uma força horizontal correspondente a 25 % da massa máxima tecnicamente admissível do veículo, mas não superior a 5 x 104N.
 
 9 - Deve ser aplicada sucessivamente nos dois pontos P2 uma força horizontal correspondente a 50% da massa máxima tecnicamente admissível do veículo, mas não superior a 10 x 10(elevado a 4) N.
 
@@ -51,3 +51,5 @@ a) Tractores de semi-reboques;
 b) Zorras e outros reboques análogos destinados ao transporte de toros ou de outros objectos de grande comprimento;
 
 c) Veículos cuja utilização seja incompatível com a existência de uma protecção à retaguarda contra o encaixe.
+
+> Alterado pelo/a [Decreto-Lei n.º 133/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2008-456790), publicado em 2008-07-21.
