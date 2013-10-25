@@ -72,6 +72,8 @@
 
 [Artigo 21.º — Generalidades](anexo/artigo-0021.md)
 
+[Artigo 21.º-A — Ensaio do veículo](anexo/artigo-0021-a.md)
+
 [Artigo 22.º — Definições](anexo/artigo-0022.md)
 
 #### SECÇÃO II — Do pedido e da homologação CE
@@ -85,6 +87,8 @@
 #### SECÇÃO III — Das especificações dos veículos
 
 [Artigo 26.º — Especificações](anexo/artigo-0026.md)
+
+[Artigo 26.º-A — Veículos equipados com plataforma elevatória](anexo/artigo-0026-a.md)
 
 #### SECÇÃO IV — Da marca de homologação CE
 
