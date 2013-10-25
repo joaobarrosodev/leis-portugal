@@ -44,6 +44,8 @@ Secção 1: a letra minúscula «e», seguida das letras ou números distintivos
 
 24 para a Irlanda;
 
+25 para a Croácia;
+
 26 para a Eslovénia;
 
 27 para a Eslováquia;
@@ -54,7 +56,7 @@ Secção 1: a letra minúscula «e», seguida das letras ou números distintivos
 
 34 para a Bulgária;
 
-36 para a Lituânia,
+36 para a Lituânia;
 
 49 para Chipre;
 
@@ -113,3 +115,5 @@ e11*98/14*0004
 9 - O anexo vii não é aplicável aos regulamentos UNECE enumerados no anexo iv do presente Regulamento. As homologações concedidas em conformidade com os regulamentos UNECE continuam a utilizar o sistema de numeração apropriado, previsto nos respectivos regulamentos.
 
 (1) Os componentes e as unidades técnicas devem ser marcados de acordo com as disposições dos actos regulamentares pertinentes.
+
+> Alterado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 148/2013 - Diário da República n.º 206/2013, Série I de 2013-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/148-2013-502980), em vigor a partir de 2013-10-25

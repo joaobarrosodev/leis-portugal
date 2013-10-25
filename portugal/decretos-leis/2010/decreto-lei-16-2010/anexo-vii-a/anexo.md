@@ -42,6 +42,8 @@
 
 24 para a Irlanda;
 
+25 para a Croácia;
+
 26 para a Eslovénia;
 
 27 para a Eslováquia;
@@ -65,3 +67,5 @@
 2 - A marca de homologação CE de componente ou de unidade técnica deve ser aposta na unidade técnica ou no componente de forma a ser indelével e claramente legível.
 
 3 - A adenda contém um exemplo de uma marca de homologação CE de componente ou de unidade técnica.
+
+> Alterado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 148/2013 - Diário da República n.º 206/2013, Série I de 2013-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/148-2013-502980), em vigor a partir de 2013-10-25
