@@ -22,6 +22,8 @@
 
 [Artigo 8.º — Requisitos dos postos de inspecção fronteiriços](artigo-0008.md)
 
+[Artigo 8.º-A — Lista dos postos de inspecção fronteiriços](artigo-0008-a.md)
+
 [Artigo 9.º — Importação](artigo-0009.md)
 
 [Artigo 10.º — Importações com condições específicas](artigo-0010.md)
