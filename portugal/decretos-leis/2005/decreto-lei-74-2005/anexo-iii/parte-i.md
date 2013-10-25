@@ -258,57 +258,249 @@ CH(índice 4): ... g/kWh;
 
 Partículas: ... g/kWh.
 
-16 - Potência(s) [ou classe(s) fiscal(is)]:
+«ANEXO II
 
-Itália: ...
+[...]
 
-Bélgica: ...
+Capítulo I
 
-Dinamarca: ...
+[...]
 
-Reino Unido: ...
+Capítulo II
 
-Áustria: ...
+[...]
 
-República Checa: ...
+Capítulo III
 
-Letónia: ...
+[...]
 
-Malta: ...
+Parte I
 
-França: ...
+[...]
 
-Alemanha: ...
+0 - [...]
 
-Países Baixos: ...
+1 - [...]
 
-Irlanda: ...
+2 - [...]
 
-Finlândia: ...
+3 - [...]
 
-Estónia: ...
+4 - [...]
 
-Lituânia: ...
+Parte II
 
-Polónia: ...
+[...]
 
-Espanha: ...
+[...]
 
-Luxemburgo: ...
+1 - [...]
 
-Grécia: ...
+2 - [...]
 
-Portugal: ...
+3 - [...]
 
-Suécia: ...
+APÊNDICE N.º 1
 
-Chipre: ...
+[...]
 
-Hungria: ...
+1 - [...].
 
-Eslovénia: ...
+Secção 1 - [...]:
 
-Eslováquia: ...
+1 para a Alemanha;
+
+2 para a França;
+
+3 para a Itália;
+
+4 para os Países Baixos;
+
+5 para a Suécia;
+
+6 para a Bélgica;
+
+7 para a Hungria;
+
+8 para a República Checa;
+
+9 para a Espanha;
+
+11 para o Reino Unido;
+
+12 para a Áustria;
+
+13 para o Luxemburgo;
+
+17 para a Finlândia;
+
+18 para a Dinamarca;
+
+19 para a Roménia;
+
+20 para a Polónia;
+
+21 para Portugal;
+
+23 para a Grécia;
+
+24 para a Irlanda;
+
+25 para a Croácia;
+
+26 para a Eslovénia;
+
+27 para a Eslováquia;
+
+29 para a Estónia;
+
+32 para a Letónia;
+
+34 para a Bulgária;
+
+36 para a Lituânia;
+
+CY para Chipre;
+
+MT para Malta.
+
+Secção 2 - [...].
+
+Secção 3 - [...].
+
+Secção 4 - [...].
+
+Secção 5 - [...].
+
+2 - [...].
+
+3 - [...].
+
+4 - [...].
+
+5 - [...].
+
+6 - [...].
+
+ANEXO III
+
+[...]
+
+[...]
+
+Parte I
+
+0 - [...].
+
+A - [...]
+
+1 - [...].
+
+2 - [...].
+
+3 - [...].
+
+4 - [...].
+
+7 - [...].
+
+8 - [...].
+
+10 - [...].
+
+11 - [...].
+
+12 - [...].
+
+13 - [...].
+
+14 - [...].
+
+15 - [...].
+
+16 - Potência(s) [ou classe(s) fiscal(is)] (quando aplicável)
+
+(ver documento original)
+
+17 - [...].
+
+B - [...]
+
+1 - [...].
+
+2 - [...].
+
+8 - [...].
+
+11 - [...].
+
+12 - [...].
+
+16 - Potência(s) [ou classe(s) fiscal(is)] (quando aplicável)
+
+(ver documento original)
+
+17 - [...].
+
+C - [...]
+
+1 - [...].
+
+2 - [...].
+
+8 - [...].
+
+10 - [...].
+
+11 - [...].
+
+12 - [...].
+
+16 - Potência(s) [ou classe(s) fiscal(is)] (quando aplicável)
+
+(ver documento original)
+
+17 - [...].
+
+Parte II
+
+0 - [...].
+
+A - [...]
+
+1 - [...].
+
+2 - [...].
+
+8 - [...].
+
+11 - [...].
+
+12 - [...].
+
+16 - Potência(s) [ou classe(s) fiscal(is)] (quando aplicável)
+
+(ver documento original)
+
+17 - [...].
+
+B - [...]
+
+1 - [...].
+
+2 - [...].
+
+8 - [...].
+
+11 - [...].
+
+12 - [...].
+
+16 - Potência(s) [ou classe(s) fiscal(is)] (quando aplicável)
+
+(ver documento original)
+
+17 - [...]»
 
 17 - Observações (ver nota 4):
 
@@ -390,57 +582,9 @@ Não travado/com travagem independente/com travagem por inércia/com travagem as
 
 (ver documento original)
 
-16 - Potência(s) [ou classe(s) fiscal(is)] (quando aplicável):
+16 - Potência(s) [ou classe(s) fiscal(is)] (quando aplicável)
 
-Itália: ...
-
-Bélgica: ...
-
-Dinamarca: ...
-
-Reino Unido: ...
-
-Áustria: ...
-
-República Checa: ...
-
-Letónia: ...
-
-Malta: ...
-
-França: ...
-
-Alemanha: ...
-
-Países Baixos: ...
-
-Irlanda: ...
-
-Finlândia: ...
-
-Estónia: ...
-
-Lituânia: ...
-
-Polónia: ...
-
-Espanha: ...
-
-Luxemburgo: ...
-
-Grécia: ...
-
-Portugal: ...
-
-Suécia: ...
-
-Chipre: ...
-
-Hungria: ...
-
-Eslovénia: ...
-
-Eslováquia: ...
+(ver documento original)
 
 17 - Observações (ver nota 3):
 
@@ -524,57 +668,9 @@ Não travado/com travagem independente/com travagem por inércia/com travagem as
 
 (ver documento original)
 
-16 - Potência(s) [ou classe(s) fiscal(is)](quando aplicável):
+16 - Potência(s) [ou classe(s) fiscal(is)] (quando aplicável)
 
-Itália: ...
-
-Bélgica: ...
-
-Dinamarca: ...
-
-Reino Unido: ...
-
-Áustria: ...
-
-República Checa: ...
-
-Letónia: ...
-
-Malta: ...
-
-França: ...
-
-Alemanha: ...
-
-Países Baixos: ...
-
-Irlanda: ...
-
-Finlândia: ...
-
-Estónia: ...
-
-Lituânia: ...
-
-Polónia: ...
-
-Espanha: ...
-
-Luxemburgo: ...
-
-Grécia: ...
-
-Portugal: ...
-
-Suécia: ...
-
-Chipre: ...
-
-Hungria: ...
-
-Eslovénia: ...
-
-Eslováquia: ...
+(ver documento original)
 
 17 - Observações (ver nota 3): ...
 
@@ -585,6 +681,8 @@ Eslováquia: ...
 (nota 2) Indicar os valores mínimos.
 
 (nota 3) Entre outras, todas as indicações necessárias no que diz respeito aos diferentes domínios ou valores facultativos e interdependências (se necessário, sob a forma de quadro).
+
+> Alterado pelo/a Anexo X do/a [Decreto-Lei n.º 148/2013 - Diário da República n.º 206/2013, Série I de 2013-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/148-2013-502980), em vigor a partir de 2013-10-25
 
 > Alterado pelo/a Anexo II do/a [Decreto-Lei n.º 227/2007 - Diário da República n.º 107/2007, Série I de 2007-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-2007-638704), em vigor a partir de 2007-06-05
 
