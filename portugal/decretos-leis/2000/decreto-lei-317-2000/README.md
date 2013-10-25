@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2000-12-13 | Decreto-Lei n.º 317/2000 |
+| 2013-10-25 | Decreto-Lei n.º 148/2013 e mais 1 ato |
