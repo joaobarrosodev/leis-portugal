@@ -8,8 +8,10 @@
 
 a) Calçado em segunda mão;
 
-b) Calçado de protecção, abrangido pelo Decreto-Lei n.º 128/93, de 22 de Abril, e Portaria n.º 1131/93, de 4 de Novembro;
+b) Calçado de proteção, abrangido pelo Decreto-Lei n.º 128/93, de 22 de abril, alterado pelos Decretos-Leis n.os 139/95, de 14 de junho, e 374/98, de 24 de novembro, e pela Portaria n.º 1131/93, de 4 de novembro, alterada pelas Portarias n.os 109/96, de 10 de abril, e 695/97, de 19 de agosto;
 
-c) Calçado abrangido pela Directiva n.º <a href="eurlex.asp?ano=1976&id=376L0769" title="Link para Directiva da Comunidade Europeia">76/769/CEE</a>, de 27 de Julho;
+c) Calçado abrangido pelo Regulamento (CE) n.º 1907/2006, do Parlamento Europeu e do Conselho, de 18 de dezembro de 2006, relativo ao registo, avaliação, autorização e restrição de substâncias químicas;
 
 d) Calçado de brinquedo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 149/2013 - Diário da República n.º 206/2013, Série I de 2013-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/149-2013-502984), em vigor a partir de 2013-10-25

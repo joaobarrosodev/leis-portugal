@@ -12,7 +12,7 @@
 
 [Artigo 5.º — Significado dos pictogramas](artigo-0005.md)
 
-[Artigo 6.º — Fiscalização](artigo-0006.md)
+[Artigo 6.º — Competência sancionatória](artigo-0006.md)
 
 [Artigo 7.º — Contra-ordenações](artigo-0007.md)
 
@@ -21,6 +21,8 @@
 [Artigo 9.º — Disposição transitória](artigo-0009.md)
 
 [Artigo 10.º — Entrada em vigor](artigo-0010.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — 1 - Definição dos componentes a identificar e correspondentes pictogramas e indicações escritas](anexo-i/anexo.md)
 
