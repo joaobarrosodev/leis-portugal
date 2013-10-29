@@ -1,0 +1,17 @@
+###### Artigo 18.º — Sanções administrativas
+
+1. Para efeitos do exercício das atribuições que lhe são conferidas pelo presente regulamento, caso as instituições de crédito, as companhias financeiras ou as companhias financeiras mistas infrinjam, dolosa ou negligentemente, uma violação de um dever previsto nos atos pertinentes diretamente aplicáveis da legislação da União, em consequência dos quais as autoridades competentes devem aplicar sanções administrativas pecuniárias, nos termos da legislação aplicável da União, o BCE pode aplicar sanções administrativas pecuniárias até ao montante máximo correspondente ao dobro do montante dos lucros obtidos com a infração ou das perdas que ela permitiu evitar, caso este montante possa ser determinado, ou até ao montante máximo de 10 % do volume de negócios anual total, tal como definido na legislação aplicável da União, realizado pela pessoa coletiva no exercício financeiro anterior, ou outras sanções pecuniárias eventualmente previstas na legislação aplicável da União.
+
+2. Se a pessoa coletiva for uma filial de uma empresa-mãe, o volume de negócios anual total relevante referido no n.º 1 é o volume de negócios anual total que resulta das contas consolidadas da que, em última instância, seja considerada sua empresa-mãe no exercício financeiro anterior.
+
+3. As sanções aplicadas devem ser efetivas, proporcionadas e dissuasivas. Ao decidir sobre a aplicação de uma sanção e ao fixar a sanção adequada, o BCE exerce os poderes nos termos do disposto no artigo 9.º, n.º 2.
+
+4. O BCE aplica o presente artigo de acordo com os atos a que se refere o artigo 4.º, n.º 3, primeiro parágrafo, do presente regulamento, incluindo, sempre que adequado, os procedimentos previstos no Regulamento (CE) n.º 2532/98.
+
+5. Nos casos não abrangidos pelo n.º 1 do presente artigo, e se necessário para o exercício das atribuições que lhe são conferidas pelo presente regulamento, o BCE pode solicitar às autoridades nacionais competentes que instaurem um processo, com vista a assegurar que seja possível aplicar sanções adequadas de acordo com os atos a que se refere o artigo 4.º, n.º 3, primeiro parágrafo, e com qualquer legislação nacional aplicável que confira poderes específicos atualmente não exigidos pelo direito da União. As sanções aplicadas pelas autoridades nacionais competentes devem ser efetivas, proporcionadas e dissuasivas.
+
+O primeiro parágrafo deste número aplica-se em especial às sanções pecuniárias a aplicar às instituições de crédito, companhias financeiras ou companhias financeiras mistas pela infração à legislação nacional que transpõe as diretivas aplicáveis da União, bem como às sanções ou medidas administrativas a aplicar aos membros do conselho de administração de uma instituição de crédito, companhia financeira ou companhia financeira mista ou outras pessoas que, de acordo com o direito nacional, são responsáveis pela violação de um dever por parte de uma instituição de crédito, companhia financeira ou companhia financeira mista.
+
+6. O BCE publica todas as sanções referidas no n.º 1, quer tenham sido ou não objeto de recurso, nos casos e de acordo com as condições previstas na legislação aplicável da União.
+
+7. Sem prejuízo dos n.^os^ 1 a 6, e para efeitos do exercício das atribuições que lhe são conferidas pelo presente regulamento, o BCE pode aplicar sanções nos termos do Regulamento (CE) n.º 2532/98, no caso de infrações aos regulamentos ou decisões do BCE.
