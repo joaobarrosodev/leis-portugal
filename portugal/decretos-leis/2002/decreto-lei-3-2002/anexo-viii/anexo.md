@@ -43,3 +43,5 @@ Pelas letras «V» ou «Va», conforme o ensaio efectuado tenha sido dinâmico (
 Exemplo de marca de homologação CE
 
 (ver figura no documento original)
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 148/2013 - Diário da República n.º 206/2013, Série I de 2013-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/148-2013-502980), em vigor a partir de 2013-10-29
