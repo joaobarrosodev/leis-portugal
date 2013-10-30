@@ -1,3 +1,3 @@
-###### Artigo 3.º — Responsabilidade das Autoridades
+###### Artigo 3.º — Responsabilização das Autoridades
 
-As autoridades a que se referem as alíneas a) a d) do n.º 2 do artigo 2.º são responsáveis perante o Parlamento Europeu e o Conselho.
+As Autoridades a que se referem o artigo 2.º, n.º 2, alíneas a) a d), são responsáveis perante o Parlamento Europeu e o Conselho. O Banco Central Europeu é responsável perante o Parlamento Europeu e o Conselho, no que diz respeito ao exercício das atribuições de supervisão que lhe são conferidas pelo Regulamento (UE) n.º 1024/2013, nos termos do mesmo regulamento.

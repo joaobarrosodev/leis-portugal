@@ -16,4 +16,4 @@ Por outro lado, a obrigação estabelecida pelo n.º 1 e pelo primeiro parágraf
 
 Essas informações estão sujeitas ao sigilo profissional previsto nos n.^os^ 1 e 2. A Autoridade estabelece no seu regulamento interno os mecanismos práticos de aplicação das regras de confidencialidade referidas nos n.^os^ 1 e 2.
 
-4. A Autoridade aplica a Decisão 2001/844/CE/CECA/Euratom da Comissão, de 29 de Novembro de 2001, que altera o seu Regulamento Interno [([^42])](http://publications.europa.eu/resource/cellar/c2eecef2-5a33-4525-931e-53cf6e6f96c7.0016.03/DOC_1#ntr42-L_2010331PT.01001201-E0042).
+4. A Autoridade aplica a Decisão 2001/844/CE/CECA/Euratom da Comissão, de 29 de Novembro de 2001, que altera o seu Regulamento Interno ([^46^](http://publications.europa.eu/resource/cellar/c8214e14-e346-40f9-997b-2d5c47d44f71.0020.02/DOC_1#E0046)).

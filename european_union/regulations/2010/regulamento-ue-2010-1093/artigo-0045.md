@@ -4,7 +4,7 @@
 
 Cada um dos membros do Conselho de Administração, com excepção do Presidente, tem um suplente, que o pode substituir nas suas faltas e impedimentos.
 
-O mandato dos membros eleitos pelo Conselho de Supervisores é de dois anos e meio. Esse mandato pode ser renovado uma vez. A composição do Conselho de Administração deve ser equilibrada e proporcionada, devendo reflectir a União no seu conjunto. Os mandatos sobrepõem-se, aplicando-se um sistema de rotatividade adequado.
+O mandato dos membros eleitos pelo Conselho de Supervisores é de dois anos e meio. Esse mandato pode ser renovado uma vez. A composição do Conselho de Administração deve ser equilibrada e proporcionada, devendo refletir a União no seu conjunto. O Conselho de Administração deve incluir, no mínimo, dois representantes de Estados-Membros não participantes. Os mandatos sobrepõem-se, aplicando-se um sistema de rotatividade adequado.
 
 2. O Conselho de Administração adopta as suas decisões por maioria dos membros presentes. Cada membro dispõe de um voto.
 

@@ -2,7 +2,7 @@
 
 1. Até 2 de Janeiro de 2014 e, em seguida, de três em três anos, a Comissão publica um relatório geral sobre a experiência adquirida com o funcionamento da Autoridade e com os procedimentos estabelecidos no presente regulamento. Esse relatório deve avaliar, nomeadamente:
 
-a) O grau de convergência das práticas de supervisão alcançado pelas autoridades competentes: i) O grau de convergência da independência funcional das autoridades competentes e das normas correspondentes ao governo das empresas, ii) O grau de imparcialidade, objectividade e autonomia da Autoridade;
+a) O grau de convergência das práticas de supervisão alcançado pelas autoridades competentes:
 
 i) O grau de convergência da independência funcional das autoridades competentes e das normas correspondentes ao governo das empresas,
 
@@ -36,6 +36,6 @@ g) Se os recursos da Autoridade são adequados ao desempenho das suas funções;
 
 h) Se a localização da sede da Autoridade se deve manter ou se convém transferir as ESAs para uma sede única, a fim de melhorar a coordenação entre elas.
 
-3. Quanto à questão da supervisão directa das instituições ou infra-estruturas de alcance pan-europeu, e tendo em conta a evolução do mercado, a Comissão elabora um relatório anual sobre a pertinência de atribuir à Autoridade novas responsabilidades de supervisão neste domínio.
+3. Quanto à questão da supervisão direta das instituições ou infraestruturas de alcance pan-europeu, e tendo em conta a evolução do mercado, a estabilidade do mercado interno e a coesão da União no seu conjunto, a Comissão elabora um relatório anual sobre a oportunidade de atribuir à Autoridade responsabilidades de supervisão adicionais nesse domínio.
 
 4. O relatório e quaisquer propostas que o acompanhem são, na medida do necessário, transmitidos ao Parlamento Europeu e ao Conselho.

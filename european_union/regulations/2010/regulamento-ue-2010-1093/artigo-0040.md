@@ -8,7 +8,7 @@ b) Pelo mais alto dirigente da autoridade pública nacional competente para a su
 
 c) Por um representante da Comissão, sem direito a voto;
 
-d) Por um representante do Banco Central Europeu, sem direito a voto;
+d) Por um representante nomeado pelo Conselho de Supervisores do Banco Central Europeu, sem direito a voto;
 
 e) Por um representante do ESRB, sem direito a voto;
 
@@ -19,6 +19,8 @@ f) Por um representante de cada uma das outras duas Autoridades Europeias de Sup
 3. Cada autoridade competente é responsável pela nomeação de um alto funcionário na qualidade de suplente, que pode substituir o membro do Conselho de Supervisores referido na alínea b) do n.º 1 nas suas faltas e impedimentos.
 
 4. Caso a autoridade referida na alínea b) do n.º 1 não seja um banco central, o membro do Conselho de Supervisores referido nessa alínea pode decidir fazer-se acompanhar de um representante do Banco Central do Estado-Membro em questão, sem direito a voto.
+
+4-A. Nos debates que não digam respeito a instituições financeiras concretas, nos termos do artigo 44.º, n.º 4, o representante nomeado pelo Conselho de Supervisores do Banco Central Europeu pode ser acompanhado por um representante do Banco Central Europeu especializado em atribuições dos bancos centrais.
 
 5. Nos Estados-Membros em que exista mais de uma autoridade competente para a supervisão nos termos do presente regulamento, essas autoridades escolhem, de comum acordo, o seu representante comum. Não obstante, nos casos em que uma questão a debater pelo Conselho de Supervisores não faça parte das competências da autoridade nacional representada pelo membro referido na alínea b) no n.º 1, esse membro pode fazer-se acompanhar de um representante da autoridade nacional competente, sem direito a voto.
 

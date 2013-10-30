@@ -13,3 +13,5 @@ d) Analisar a aplicação das normas técnicas de regulamentação e execução 
 e) Estabelecer programas de formação sectoriais e intersectoriais, facilitar os intercâmbios de pessoal e encorajar as autoridades competentes a intensificarem a utilização dos regimes de destacamento de pessoal e outros instrumentos.
 
 2. A Autoridade pode, na medida do necessário, desenvolver novos instrumentos práticos e ferramentas de convergência para promover abordagens e práticas comuns de supervisão.
+
+A fim de criar uma cultura comum de supervisão, a Autoridade elabora e mantém atualizado, tendo em conta, nomeadamente, quaisquer alterações das práticas e modelos empresariais das instituições financeiras, um guia de supervisão europeu sobre a supervisão das instituições financeiras no conjunto da União. O guia de supervisão europeu deve estabelecer as melhores práticas de supervisão em matéria de metodologias e processos.

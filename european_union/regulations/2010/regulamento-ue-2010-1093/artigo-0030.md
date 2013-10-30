@@ -12,6 +12,8 @@ c) As melhores práticas desenvolvidas por algumas autoridades competentes cuja 
 
 d) A eficácia e o grau de convergência alcançados na aplicação das disposições adoptadas por força da legislação da União, incluindo medidas administrativas e sanções impostas contra as pessoas responsáveis nos casos em que não tenha sido dado cumprimento a essas disposições.
 
-3. Com base na avaliação entre pares, a Autoridade pode emitir orientações e recomendações nos termos do artigo 16.º. Nos termos do n.º 3 do artigo 16.º, as autoridades competentes devem esforçar-se por dar cumprimento a essas orientações e recomendações. A Autoridade toma em consideração os resultados da avaliação entre pares na elaboração dos projectos de normas técnicas de regulamentação e de execução a adoptar nos termos dos artigos 10.º a 15.º.
+3. Com base na avaliação pelos pares, a Autoridade pode emitir orientações e recomendações ao abrigo do artigo 16.º. Nos termos do n.º 3 desse artigo, as autoridades competentes devem esforçar-se por dar cumprimento a essas orientações e recomendações. Ao redigir projetos de normas técnicas de regulamentação e de execução nos termos dos artigos 10.º a 15.º, a Autoridade deve ter em conta os resultados da avaliação pelos pares, bem como quaisquer outras informações obtidas no exercício das suas atribuições, a fim de assegurar a convergência de normas e práticas da mais elevada qualidade.
+
+3-A. A Autoridade dá parecer à Comissão sempre que a avaliação pelos pares ou qualquer outra informação obtida no exercício das suas atribuições mostrar que é necessária uma iniciativa legislativa para assegurar uma maior harmonização das regras prudenciais.
 
 4. A Autoridade torna publicamente disponíveis as melhores práticas que podem ser identificadas nessas avaliações entre pares. Além disso, todos os outros resultados das avaliações entre pares podem ser divulgados ao público, sob reserva do acordo da autoridade competente objecto da avaliação.

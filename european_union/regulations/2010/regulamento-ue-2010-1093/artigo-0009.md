@@ -14,7 +14,7 @@ d) Contribuir para o desenvolvimento de normas comuns de divulgação.
 
 3. A Autoridade pode igualmente formular alertas no caso de uma actividade financeira constituir uma séria ameaça para os objectivos referidos no n.º 5 do artigo 1.º.
 
-4. A Autoridade cria, como parte integrante da Autoridade, um Comité para a Inovação Financeira que reúne todas as autoridades nacionais de supervisão competentes, com vista a obter uma abordagem coordenada do tratamento regulamentar e de supervisão das actividades financeiras novas ou inovadoras e a prestar aconselhamento que a Autoridade faculta ao Parlamento Europeu, ao Conselho e à Comissão.
+4. A Autoridade cria, como parte integrante da sua organização, um Comité para a Inovação Financeira que reúne todas as autoridades de supervisão competentes interessadas com vista a obter uma abordagem coordenada do tratamento regulamentar e de supervisão das atividades financeiras novas ou inovadoras e a prestar aconselhamento, que a Autoridade faculta ao Parlamento Europeu, ao Conselho e à Comissão.
 
 5. A Autoridade pode proibir ou restringir temporariamente determinadas actividades financeiras que ameacem o funcionamento ordenado e a integridade dos mercados financeiros ou a estabilidade da totalidade ou de parte do sistema financeiro da União nos casos especificados e nas condições estabelecidas nos actos legislativos referidos no n.º 2 do artigo 1.º, ou, se necessário, no caso de uma situação de emergência, nos termos e condições estabelecidos no artigo 18.º.
 
@@ -22,4 +22,4 @@ A Autoridade reavalia a decisão a que se refere o primeiro parágrafo a interva
 
 Os Estados-Membros podem solicitar à Autoridade que reconsidere a sua decisão. Nesse caso, a Autoridade decide, nos termos do segundo parágrafo no n.º 1 do artigo 44.º se mantém a sua decisão.
 
-A Autoridade pode igualmente avaliar a necessidade de proibir ou restringir determinados tipos de actividades financeiras e, se necessário, informar a Comissão, a fim de facilitar a imposição de qualquer proibição ou restrição.
+A Autoridade pode igualmente avaliar a necessidade de proibir ou restringir determinados tipos de atividades financeiras e, se necessário, informar a Comissão e as autoridades competentes, a fim de facilitar a adoção de qualquer proibição ou restrição.

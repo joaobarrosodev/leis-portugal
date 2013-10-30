@@ -8,6 +8,8 @@ b) Susceptível de ter graves consequências negativas para o mercado interno e 
 
 A Autoridade tem em conta, se for caso disso, a monitorização e a avaliação do risco sistémico assegurada pelo ESRB e pela Autoridade, e responde aos alertas e recomendações do ESRB nos termos do artigo 17.º do Regulamento (UE) n.º 1092/2010.
 
+1-A. Pelo menos uma vez por ano, a Autoridade pondera a conveniência de realizar, a nível da União, avaliações da resiliência das instituições financeiras, nos termos do artigo 32.º, e informa o Parlamento Europeu, o Conselho e a Comissão das suas reflexões. Quando tais avaliações forem efetuadas, a Autoridade divulga, se o considerar apropriado, os resultados relativos a cada instituição financeira participante.
+
 2. A Autoridade, em colaboração com o ESRB, desenvolve um conjunto comum de indicadores quantitativos e qualitativos (painel de riscos), para identificação e medição do risco sistémico.
 
 A Autoridade desenvolve também um sistema de testes de esforço adequados para ajudar a identificar as instituições que possam apresentar um risco sistémico. Essas instituições devem ser objecto de uma supervisão reforçada e, se necessário, dos procedimentos de recuperação ou resolução a que se refere o artigo 25.º.

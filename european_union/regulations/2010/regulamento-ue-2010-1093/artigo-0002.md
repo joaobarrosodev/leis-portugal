@@ -8,13 +8,13 @@ a) O Comité Europeu do Risco Sistémico (ESRB), para a execução das atribuiç
 
 b) A Autoridade;
 
-c) A Autoridade Europeia de Supervisão (Autoridade Europeia dos Seguros e Pensões Complementares de Reforma) criada pelo Regulamento (UE) n.º 1094/2010 do Parlamento Europeu e do Conselho [([^38])](http://publications.europa.eu/resource/cellar/c2eecef2-5a33-4525-931e-53cf6e6f96c7.0016.03/DOC_1#ntr38-L_2010331PT.01001201-E0038);
+c) A Autoridade Europeia de Supervisão (Autoridade Europeia dos Seguros e Pensões Complementares de Reforma) criada pelo Regulamento (UE) n.º 1094/2010 do Parlamento Europeu e do Conselho ([^41^](http://publications.europa.eu/resource/cellar/c8214e14-e346-40f9-997b-2d5c47d44f71.0020.02/DOC_1#E0041));
 
-d) A Autoridade Europeia de Supervisão (Autoridade Europeia dos Valores Mobiliários e dos Mercados) criada pelo Regulamento (UE) n.º 1095/2010 do Parlamento Europeu e do Conselho [([^39])](http://publications.europa.eu/resource/cellar/c2eecef2-5a33-4525-931e-53cf6e6f96c7.0016.03/DOC_1#ntr39-L_2010331PT.01001201-E0039);
+d) A Autoridade Europeia de Supervisão (Autoridade Europeia dos Valores Mobiliários e dos Mercados) criada pelo Regulamento (UE) n.º 1095/2010 do Parlamento Europeu e do Conselho ([^42^](http://publications.europa.eu/resource/cellar/c8214e14-e346-40f9-997b-2d5c47d44f71.0020.02/DOC_1#E0042));
 
 e) O Comité Conjunto das Autoridades Europeias de Supervisão (Comité Conjunto), para a execução das atribuições especificadas nos artigos 54.º a 57.º do presente regulamento, do Regulamento (UE) n.º 1094/2010 e do Regulamento (UE) n.º 1095/2010;
 
-f) As autoridades competentes ou de supervisão dos Estados-Membros especificadas nos actos da União referidos no n.º 2 dos artigos 1.º do presente regulamento, do Regulamento (UE) n.º 1094/2010 e do Regulamento (UE) n.º 1095/2010.
+f) As autoridades competentes ou de supervisão especificadas nos atos da União referidos no artigo 1.º, n.º 2, do presente regulamento, incluindo o Banco Central Europeu no que diz respeito às atribuições que lhe são conferidas pelo Regulamento (UE) n.º 1024/2013, do Regulamento (UE) n.º 1094/2010 e do Regulamento (UE) n.º 1095/2010.
 
 3. A Autoridade coopera regular e estreitamente com o ESRB, com a Autoridade Europeia de Supervisão (Autoridade Europeia dos Seguros e Pensões Complementares de Reforma) e com a Autoridade Europeia de Supervisão (Autoridade Europeia dos Valores Mobiliários e dos Mercados) através do Comité Conjunto, para garantir a coerência intersectorial dos trabalhos e obter posições comuns na área da supervisão dos conglomerados financeiros e noutras questões intersectoriais.
 

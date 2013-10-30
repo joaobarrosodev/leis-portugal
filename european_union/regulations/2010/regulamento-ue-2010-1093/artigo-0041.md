@@ -2,8 +2,18 @@
 
 1. O Conselho de Supervisores pode criar comités ou painéis internos para o exercício de competências específicas que lhe estejam atribuídas e pode delegar nesses comités ou painéis, no Conselho de Administração ou no seu Presidente certas competências e decisões claramente definidas.
 
-2. Para os efeitos do artigo 19.º, o Conselho de Supervisores convoca um painel independente com a função de facilitar uma resolução imparcial dos diferendos, composto pelo Presidente e por dois dos seus membros que não sejam representantes das autoridades competentes em diferendo e que não tenham qualquer interesse no conflito nem ligações directas às autoridades competentes em causa.
+1-A. Para os efeitos do artigo 17.º, o Conselho de Supervisores convoca um painel independente, composto pelo Presidente do Conselho de Supervisores e por seis outros membros que não sejam representantes da autoridade competente que alegadamente violou o direito da União e não tenham nem interesse na questão nem ligações diretas com a autoridade competente em causa.
 
-3. Sem prejuízo do disposto no n.º 2 do artigo 19.º, o painel propõe uma decisão a submeter à aprovação final do Conselho de Supervisores, nos termos do terceiro parágrafo do n.º 1 do artigo 44.º.
+Cada membro do painel dispõe de um voto.
 
-4. O Conselho de Supervisores adopta o regulamento interno do painel a que se refere o n.º 2.
+As decisões do painel são tomadas quando pelo menos quatro membros votam a favor.
+
+2. Para os efeitos do artigo 19.º, o Conselho de Supervisores convoca um painel independente, composto pelo seu Presidente e por seis outros membros que não sejam representantes das autoridades competentes em diferendo e que não tenham nem interesse na questão nem ligações diretas com as autoridades competentes em causa.
+
+Cada membro do painel dispõe de um voto.
+
+As decisões do painel são tomadas quando pelo menos quatro membros votam a favor.
+
+3. Os painéis a que se refere o presente artigo propõem decisões nos termos do artigo 17.º ou do artigo 19.º para adoção final pelo Conselho de Supervisores.
+
+4. O Conselho de Supervisores adota o regulamento interno dos painéis a que se refere o presente artigo.

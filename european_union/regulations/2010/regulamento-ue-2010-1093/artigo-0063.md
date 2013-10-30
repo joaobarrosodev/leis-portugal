@@ -11,5 +11,3 @@
 5. O orçamento da Autoridade é aprovado pelo Conselho de Supervisores. Após a aprovação do Orçamento Geral da União Europeia, o orçamento da Autoridade é considerado definitivo. Se for caso disso, é adaptado em conformidade.
 
 6. O Conselho de Administração notifica prontamente a autoridade orçamental da sua intenção de executar qualquer projecto que possa ter implicações financeiras significativas para o financiamento do seu orçamento, em especial projectos imobiliários como o arrendamento ou a aquisição de imóveis. Do facto informa a Comissão. Sempre que um ramo da autoridade orçamental tencione emitir um parecer, deve notificar a Autoridade, no prazo de duas semanas a contar da recepção da informação sobre o projecto, da sua intenção de emitir parecer. Na falta de resposta, a Autoridade pode proceder à operação projectada.
-
-7. No primeiro ano de funcionamento da Autoridade, que termina em 31 de Dezembro de 2011, o seu financiamento pela União fica sujeito ao acordo da autoridade orçamental, nos termos do ponto 47 do Acordo Interinstitucional sobre a disciplina orçamental e a boa gestão financeira.

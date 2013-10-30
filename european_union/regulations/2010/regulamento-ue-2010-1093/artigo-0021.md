@@ -1,8 +1,8 @@
 ###### Artigo 21.º — Colégios de autoridades de supervisão
 
-1. A Autoridade contribui para promover e monitorizar o funcionamento eficiente, eficaz e coerente dos colégios de autoridades de supervisão referidos na Directiva 2006/48/CE e promover a coerência da aplicação da legislação da União pelos diferentes colégios. A fim de assegurar a convergência das melhores práticas de supervisão, o pessoal da Autoridade pode participar nas actividades dos colégios de autoridades de supervisão, incluindo em inspecções no local, efectuadas em conjunto por duas ou mais autoridades competentes.
+1. A Autoridade promove, no âmbito das suas competências, o funcionamento eficiente, eficaz e coerente dos colégios de autoridades de supervisão referidos no Regulamento (UE) n.º 575/2013 e na Diretiva 2013/36/UE, bem como a coerência da aplicação da legislação da União pelos diferentes colégios de autoridades de supervisão. A fim de assegurar a convergência das melhores práticas de supervisão, a Autoridade promove planos de supervisão conjuntos e inspeções conjuntas, e o pessoal da Autoridade pode participar nas atividades dos colégios de autoridades de supervisão, inclusive em inspeções no local, efetuadas em conjunto por duas ou mais autoridades competentes.
 
-2. A Autoridade tem um papel de liderança para assegurar o funcionamento uniforme e coerente dos colégios de autoridades de supervisão relativamente às instituições que desenvolvem actividades transfronteiriças na União, tendo em conta o risco sistémico apresentado pelas instituições financeiras a que se refere o artigo 23.º.
+2. A Autoridade tem um papel de liderança para assegurar um funcionamento coerente dos colégios de autoridades de supervisão relativamente às instituições transfronteiriças de toda a União, tendo em conta o risco sistémico apresentado pelas instituições financeiras referidas no artigo 23.º, e, se for caso disso, convoca reuniões dos colégios.
 
 Para efeitos do presente número e do n.º 1 do presente artigo, a Autoridade deve ser considerada uma «autoridade competente» na acepção da legislação aplicável.
 

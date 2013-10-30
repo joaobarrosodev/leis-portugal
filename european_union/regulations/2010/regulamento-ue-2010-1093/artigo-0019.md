@@ -1,6 +1,6 @@
 ###### Artigo 19.º — Resolução de diferendos entre autoridades competentes em situações transfronteiriças
 
-1. Sem prejuízo das competências estabelecidas no artigo 17.º, caso uma autoridade competente não concorde com o procedimento ou o teor de uma medida adoptada por uma autoridade competente de outro Estado-Membro ou com a inacção desta última em casos especificados nos actos referidos no n.º 2 do artigo 1.º, a Autoridade pode, a pedido de uma ou mais das autoridades competentes interessadas, dar-lhes assistência na procura de um acordo nos termos dos n.^os^ 2 a 4 do presente artigo.
+1. Sem prejuízo das competências estabelecidas no artigo 17.º, caso uma autoridade competente não concorde com o procedimento ou o teor de uma medida adotada por outra autoridade competente ou com a inação desta última nos casos especificados nos atos normativos da União referidos no artigo 1.º, n.º 2, a Autoridade pode, a pedido de uma ou mais das autoridades competentes interessadas, dar assistência às autoridades competentes na procura de um acordo nos termos dos n.^os^ 2 a 4 do presente artigo.
 
 Nos casos especificados da legislação referida no n.º 2 do artigo 1.º, e sempre que, com base em critérios objectivos, se possa determinar a existência de um diferendo entre as autoridades competentes de diferentes Estados-Membros, a Autoridade pode, por sua própria iniciativa, dar-lhes assistência na procura de um acordo nos termos dos n.^os^ 2 a 4 do presente artigo.
 

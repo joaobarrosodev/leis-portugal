@@ -1,6 +1,6 @@
 ###### Artigo 73.º — Regime linguístico
 
-1. Aplica-se à Autoridade o Regulamento n.º 1 do Conselho, que estabelece o regime linguístico da Comunidade Económica Europeia [([^43])](http://publications.europa.eu/resource/cellar/c2eecef2-5a33-4525-931e-53cf6e6f96c7.0016.03/DOC_1#ntr43-L_2010331PT.01001201-E0043).
+1. Aplica-se à Autoridade o Regulamento n.º 1 do Conselho, que estabelece o regime linguístico da Comunidade Económica Europeia ([^47^](http://publications.europa.eu/resource/cellar/c8214e14-e346-40f9-997b-2d5c47d44f71.0020.02/DOC_1#E0047)).
 
 2. O Conselho de Administração decide o regime linguístico interno da Autoridade.
 
