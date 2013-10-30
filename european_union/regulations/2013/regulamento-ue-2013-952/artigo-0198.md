@@ -4,7 +4,7 @@
 
 a) Não ter sido cumprida uma das obrigações previstas na legislação aduaneira em matéria de introdução de mercadorias não-UE no território aduaneiro da União, ou as mercadorias terem sido subtraídas à fiscalização aduaneira;
 
-b) Não poder ser concedida a autorização de saída das mercadorias por uma das seguintes razões: i) não ter sido possível, por motivos imputáveis ao declarante, iniciar ou prosseguir a verificação das mercadorias nos prazos fixados pelas autoridades aduaneiras, ii) não terem sido exibidos os documentos indispensáveis à sujeição das mercadorias ao regime aduaneiro solicitado ou à concessão da autorização de saída para esse regime, iii) não ter sido efetuado o pagamento ou prestada a garantia, dentro do prazo fixado, relativamente aos direitos de importação ou de exportação, consoante o caso, iv) as mercadorias estarem sujeitas a proibições ou restrições;
+b) Não poder ser concedida a autorização de saída das mercadorias por uma das seguintes razões:
 
 i) não ter sido possível, por motivos imputáveis ao declarante, iniciar ou prosseguir a verificação das mercadorias nos prazos fixados pelas autoridades aduaneiras,
 

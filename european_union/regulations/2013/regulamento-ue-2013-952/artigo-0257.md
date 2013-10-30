@@ -1,6 +1,6 @@
 ###### Artigo 257.º — Período de apuramento
 
-1. As autoridades aduaneiras devem determinar o período durante o qual deve ser apurado o regime de aperfeiçoamento ativo, nos termos do artigo 216.º.
+1. [**►C2**](http://publications.europa.eu/resource/celex/32013R0952R%2803%29) As autoridades aduaneiras devem determinar o período durante o qual deve ser apurado o regime de aperfeiçoamento ativo, nos termos do artigo 215.º.**◄**
 
 Esse período começa a correr na data em que as mercadorias não-UE são sujeitas ao regime, devendo ter em conta o tempo necessário para efetuar as operações de aperfeiçoamento e para apurar o regime.
 

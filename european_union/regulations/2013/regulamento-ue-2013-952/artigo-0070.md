@@ -6,7 +6,7 @@
 
 3. O valor transacional é aplicável desde que se encontrem preenchidas cumulativamente as seguintes condições:
 
-a) Não existam restrições quanto à cessão ou utilização das mercadorias pelo comprador, para além de qualquer uma das restrições que: i) sejam impostas ou exigidas pela lei ou pelas autoridades públicas na União, ii) limitem a zona geográfica na qual as mercadorias podem ser revendidas, iii) não afetem substancialmente o valor aduaneiro das mercadorias;
+a) Não existam restrições quanto à cessão ou utilização das mercadorias pelo comprador, para além de qualquer uma das restrições que:
 
 i) sejam impostas ou exigidas pela lei ou pelas autoridades públicas na União,
 

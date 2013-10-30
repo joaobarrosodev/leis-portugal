@@ -20,7 +20,7 @@ a) As autoridades aduaneiras consideram que as circunstâncias especiais resulta
 
 b) As autoridades aduaneiras consideram que a Comissão cometeu um erro na aceção do artigo 119.º;
 
-c) As circunstâncias do caso em apreço estão relacionadas com os resultados de um inquérito da União efetuado em conformidade com as disposições do Regulamento (CE) n.º 515/97 do Conselho, de 13 de março de 1997, relativo à assistência mútua entre as autoridades administrativas dos Estados-membros e à colaboração entre estas e a Comissão, tendo em vista assegurar a correta aplicação das regulamentações aduaneira e agrícola [([^17])](http://publications.europa.eu/resource/cellar/80502785-3178-11e3-8d1c-01aa75ed71a1.0020.03/DOC_1#ntr17-L_2013269PT.01000101-E0017), ou com base noutra disposição legislativa da União ou em acordos celebrados pela União com países ou grupos de países que prevejam a possibilidade de proceder a tais inquéritos;
+c) As circunstâncias do caso em apreço estão relacionadas com os resultados de um inquérito da União efetuado em conformidade com as disposições do Regulamento (CE) n.º 515/97 do Conselho, de 13 de março de 1997, relativo à assistência mútua entre as autoridades administrativas dos Estados-membros e à colaboração entre estas e a Comissão, tendo em vista assegurar a correta aplicação das regulamentações aduaneira e agrícola ([^5^](http://publications.europa.eu/resource/cellar/fde836e6-b255-403e-93eb-526b3ffb8571.0016.02/DOC_2#E0005)), ou com base noutra disposição legislativa da União ou em acordos celebrados pela União com países ou grupos de países que prevejam a possibilidade de proceder a tais inquéritos;
 
 d) O montante de que a pessoa em causa seja devedora, em relação a uma ou mais operações de importação ou exportação é igual ou superior a 500 000 EUR, em resultado de um erro ou de circunstâncias especiais.
 
@@ -30,7 +30,7 @@ a) A Comissão já adotou uma decisão sobre um caso em que se apresentavam elem
 
 b) Já foi apresentado à Comissão um caso em que se apresentavam elementos de facto e de direito comparáveis.
 
-4 Sob reserva das regras de competência em matéria de decisões, caso, nos prazos a que se refere o artigo 121.º, n.º 1, as próprias autoridades aduaneiras verifiquem que o montante dos direitos de importação ou de exportação pode ser objeto de reembolso ou de dispensa de pagamento nos termos dos artigos 117.º, 119.º ou 120.º, procedem por iniciativa própria a esse reembolso ou dispensa.
+4. Sob reserva das regras de competência em matéria de decisões, caso, nos prazos a que se refere o artigo 121.º, n.º 1, as próprias autoridades aduaneiras verifiquem que o montante dos direitos de importação ou de exportação pode ser objeto de reembolso ou de dispensa de pagamento nos termos dos artigos 117.º, 119.º ou 120.º, procedem por iniciativa própria a esse reembolso ou dispensa.
 
 5. Não é concedido qualquer reembolso ou dispensa de pagamento caso a situação que esteve na origem da notificação da dívida aduaneira resulte de um ato fraudulento por parte do devedor.
 
@@ -42,4 +42,4 @@ Neste caso, são pagos juros entre a data de termo do prazo de três meses e a d
 
 7. Caso o reembolso ou a dispensa de pagamento tenham sido erradamente concedidos pelas autoridades aduaneiras, a dívida aduaneira inicial torna-se novamente devida, se não tiver caducado por força do artigo 103.º.
 
-Neste caso, devem ser reembolsados os juros eventualmente pagos ao abrigo do n.º 5, segundo parágrafo.
+Neste caso, [**►C2**](http://publications.europa.eu/resource/celex/32013R0952R%2803%29) devem ser reembolsados os juros eventualmente pagos ao abrigo do n.º 6, segundo parágrafo.**◄**

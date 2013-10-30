@@ -20,7 +20,7 @@ Se a garantia não tiver sido liberada, pode igualmente ser utilizada, dentro do
 
 5. A pedido da pessoa a que se refere o n.º 3 do presente artigo, as autoridades aduaneiras podem, nos termos do artigo 95.º, n.^os^ 1, 2 e 3, autorizar a prestação de uma garantia global para cobrir o montante dos direitos de importação ou de exportação correspondente à dívida aduaneira em relação a duas ou mais operações, declarações ou regimes aduaneiros.
 
-6 As autoridades aduaneiras monitorizam a garantia.
+6. As autoridades aduaneiras monitorizam a garantia.
 
 7. Não são exigidas garantias ao Estado, a autoridades regionais e locais, nem a outros organismos de direito público, no que respeita a atividades exercidas na qualidade de autoridades públicas.
 
@@ -34,4 +34,4 @@ c) Em casos específicos em que as mercadorias são sujeitas a um regime de impo
 
 d) Mercadorias sujeitas ao regime de trânsito da União com recurso à simplificação a que se refere o artigo 233.º, n.º 4, alínea e), transportadas por via marítima ou aérea entre portos ou aeroportos da União.
 
-9. As autoridades aduaneiras podem dispensar a prestação da garantia caso o montante dos direitos de importação ou de exportação a garantir não exceda o limiar do valor estatístico para as declarações fixado nos termos do artigo 3.º, n.º 4, do Regulamento (CE) n.º 471/2009 do Parlamento Europeu e do Conselho, de 6 de maio de 2009, relativo às estatísticas comunitárias do comércio externo com países terceiros [([^16])](http://publications.europa.eu/resource/cellar/80502785-3178-11e3-8d1c-01aa75ed71a1.0020.03/DOC_1#ntr16-L_2013269PT.01000101-E0016).
+9. As autoridades aduaneiras podem dispensar a prestação da garantia caso o montante dos direitos de importação ou de exportação a garantir não exceda o limiar do valor estatístico para as declarações fixado nos termos do artigo 3.º, n.º 4, do Regulamento (CE) n.º 471/2009 do Parlamento Europeu e do Conselho, de 6 de maio de 2009, relativo às estatísticas comunitárias do comércio externo com países terceiros ([^4^](http://publications.europa.eu/resource/cellar/fde836e6-b255-403e-93eb-526b3ffb8571.0016.02/DOC_2#E0004)).

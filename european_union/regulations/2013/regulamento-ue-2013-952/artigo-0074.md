@@ -12,7 +12,7 @@ b) O valor transacional de mercadorias similares vendidas para exportação para
 
 c) O valor baseado no preço unitário correspondente às vendas, no território aduaneiro da União, das mercadorias importadas ou de mercadorias idênticas ou similares importadas que totalizem a quantidade mais elevada, feitas a pessoas não coligadas com os vendedores; ou
 
-d) O valor calculado, igual à soma: i) do custo ou do valor das matérias e das operações de fabrico ou outras, utilizadas ou efetuadas para produzir as mercadorias importadas, ii) de um montante representativo dos lucros e das despesas gerais igual ao que é geralmente contabilizado nas vendas de mercadorias da mesma natureza ou da mesma espécie que as mercadorias a avaliar, efetuadas por produtores do país de exportação para a exportação com destino à União, iii) do custo ou do valor dos elementos referidos no artigo 71.º, n.º 1, alínea e).
+d) O valor calculado, igual à soma:
 
 i) do custo ou do valor das matérias e das operações de fabrico ou outras, utilizadas ou efetuadas para produzir as mercadorias importadas,
 

@@ -6,7 +6,7 @@ a) O custo de transporte das mercadorias importadas após a entrada destas no te
 
 b) As despesas para trabalhos de construção, instalação, montagem, manutenção ou assistência técnica realizadas depois da entrada no território aduaneiro da União, relativas às mercadorias importadas, tais como instalações, máquinas ou equipamentos industriais;
 
-c) Os montantes dos juros a título de um acordo de financiamento concluído pelo comprador e relativo à compra das mercadorias importadas, independentemente de o financiamento ser assegurado pelo vendedor ou por outra pessoa, desde que o acordo de financiamento tenha sido estabelecido por escrito e que comprador possa demonstrar, se assim lhe for pedido, que se encontram preenchidas as seguintes condições: i) Tais mercadorias são efetivamente vendidas ao preço declarado como preço efetivamente pago ou a pagar, ii) A taxa de juro exigida não excede o nível normalmente praticado em tais transações no momento e no país em que o financiamento foi assegurado;
+c) Os montantes dos juros a título de um acordo de financiamento concluído pelo comprador e relativo à compra das mercadorias importadas, independentemente de o financiamento ser assegurado pelo vendedor ou por outra pessoa, desde que o acordo de financiamento tenha sido estabelecido por escrito e que comprador possa demonstrar, se assim lhe for pedido, que se encontram preenchidas as seguintes condições:
 
 i) Tais mercadorias são efetivamente vendidas ao preço declarado como preço efetivamente pago ou a pagar,
 

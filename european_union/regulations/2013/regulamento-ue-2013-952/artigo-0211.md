@@ -14,7 +14,7 @@ a) Existe uma necessidade económica comprovada;
 
 b) O pedido não está relacionado com uma tentativa de fraude;
 
-c) O requerente demonstrou, com base na contabilidade ou em registos, que: i) estão preenchidos todos os requisitos do regime, ii) se for caso disso, é possível identificar as mercadorias para o período em causa, iii) a contabilidade ou os registos permitem que o regime seja controlado;
+c) O requerente demonstrou, com base na contabilidade ou em registos, que:
 
 i) estão preenchidos todos os requisitos do regime,
 

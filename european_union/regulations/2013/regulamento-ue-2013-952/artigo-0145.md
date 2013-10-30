@@ -4,7 +4,7 @@
 
 2. Sempre que a legislação da União assim o exigir ou sempre que tal seja necessário para os controlos aduaneiros, os documentos relativos às mercadorias em depósito temporário devem ser fornecidos às autoridades aduaneiras.
 
-3. A declaração de depósito temporário deve ser entregue por uma das pessoas a que se refere o artigo 139.º, n.^os^ 1 ou 2, o mais tardar no momento da apresentação das mercadorias à alfândega.
+3. [**►C2**](http://publications.europa.eu/resource/celex/32013R0952R%2803%29) A declaração de depósito temporário deve ser entregue por uma das pessoas a que se refere o artigo 139.º, n.^os^ 1 ou 3**◄**, o mais tardar no momento da apresentação das mercadorias à alfândega.
 
 4. Exceto em caso de dispensa da entrega de declaração sumária de entrada, a declaração de depósito temporário deve fazer referência a qualquer declaração sumária de entrada entregue para as mercadorias apresentadas à alfândega, exceto se estas já tiverem estado em depósito temporário ou estiverem sujeitas a um regime aduaneiro e não tiverem saído do território aduaneiro da União.
 
