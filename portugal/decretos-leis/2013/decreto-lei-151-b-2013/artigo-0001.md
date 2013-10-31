@@ -1,0 +1,45 @@
+###### Artigo 1.º — Objeto e âmbito de aplicação
+
+1 - O presente decreto-lei estabelece o regime jurídico da avaliação de impacte ambiental (AIA) dos projetos públicos e privados suscetíveis de produzirem efeitos significativos no ambiente, transpondo para a ordem jurídica interna a Diretiva n.º <a href="eurlex.asp?ano=2011&id=311L0092" title="Link para Directiva da Comunidade Europeia">2011/92/UE</a>, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2011, relativa à avaliação dos efeitos de determinados projetos públicos e privados no ambiente.
+
+2 - As decisões proferidas no procedimento de AIA e no procedimento de verificação da conformidade ambiental do projeto de execução são prévias ao licenciamento ou autorização dos projetos suscetíveis de provocar efeitos significativos no ambiente, abrangidos pelo presente decreto-lei, devendo a entidade licenciadora ou competente para a autorização do projeto indeferir o pedido de licenciamento ou autorização sempre que não tenha sido previamente obtida decisão, expressa ou tácita, sobre a AIA.
+
+3 - Estão sujeitos a AIA, nos termos do presente decreto-lei:
+
+a) Os projetos tipificados no anexo I ao presente decreto-lei, do qual faz parte integrante, sem prejuízo do disposto no n.º 5;
+
+b) Os projetos tipificados no anexo II ao presente decreto-lei, do qual faz parte integrante, que:
+
+i) Estejam abrangidos pelos limiares fixados; ou
+
+ii) Se localizem, parcial ou totalmente, em área sensível e sejam considerados, por decisão da autoridade de AIA, como suscetíveis de provocar impacte significativo no ambiente em função da sua localização, dimensão ou natureza, de acordo com os critérios estabelecidos no anexo III ao presente decreto-lei, do qual faz parte integrante; ou
+
+iii) Não estando abrangidos pelos limiares fixados, nem se localizando em área sensível, sejam considerados, por decisão da entidade licenciadora ou competente para a autorização do projeto e ouvida obrigatoriamente a autoridade de AIA, nos termos do artigo 3.º, como suscetíveis de provocar impacte significativo no ambiente em função da sua localização, dimensão ou natureza, de acordo com os critérios estabelecidos no anexo III;
+
+c) Os projetos que em função da sua localização, dimensão ou natureza sejam considerados, por decisão conjunta do membro do Governo competente na área do projeto em razão da matéria e do membro do Governo responsável pela área do ambiente, como suscetíveis de provocar um impacte significativo no ambiente, tendo em conta os critérios estabelecidos no anexo III.
+
+4 - São ainda sujeitas a AIA, nos termos do presente decreto-lei:
+
+a) Qualquer alteração ou ampliação de projetos incluídos no anexo I se tal alteração ou ampliação, em si mesma, corresponder aos limiares fixados no referido anexo;
+
+b) Qualquer alteração ou ampliação de projetos enquadrados nas tipologias do anexo I ou do anexo II, já autorizados, executados ou em execução e que não tinham sido anteriormente sujeitos a AIA, quando:
+
+i) Tal alteração ou ampliação, em si mesma, corresponda ao limiar fixado para a tipologia em causa; ou
+
+ii) O resultado final do projeto existente com a alteração ou ampliação prevista atinja ou ultrapasse o limiar fixado para a tipologia em causa e tal alteração ou ampliação seja, em si mesma, igual ou superior a 20% da capacidade instalada ou da área de instalação do projeto existente, ou sendo inferior, seja considerado, com base em análise caso a caso nos termos do artigo 3.º, como suscetível de provocar impacte significativo no ambiente; ou
+
+iii) Não estando fixado limiar para a tipologia em causa, tal alteração ou ampliação seja considerada, com base em análise caso a caso nos termos do artigo 3.º, como suscetível de provocar impacte significativo no ambiente.
+
+c) Qualquer alteração ou ampliação de projetos incluídos no anexo I ou no anexo II, anteriormente sujeitos a AIA e já autorizados, executados ou em execução, que:
+
+i) Corresponda a um aumento de 20% do limiar e que seja considerada, com base em análise caso a caso nos termos do artigo 3.º, como suscetível de provocar impacte significativo no ambiente; ou
+
+ii) Não estando fixado limiar para a tipologia em causa ou não se caracterizando a alteração ou ampliação por um aumento desse limiar, seja considerada, com base em análise caso a caso nos termos do artigo 3.º, como suscetível de provocar impacte significativo no ambiente.
+
+5 - Estão igualmente sujeitos a AIA os projetos do anexo I que se destinem exclusiva ou essencialmente a desenvolver e ensaiar novos métodos ou produtos e que não sejam utilizados durante mais de dois anos, considerados, com base em análise caso a caso nos termos do artigo 3.º, como suscetíveis de provocar impacte significativo no ambiente.
+
+6 - Nos termos do n.º 2 do artigo 59.º do anexo ao Decreto-Lei n.º 169/2012, de 1 de agosto, que criou o Sistema da Indústria Responsável, os estabelecimentos industriais a instalar em Zona Empresarial Responsável (ZER) não são sujeitos a procedimento de AIA no caso de o Estudo de Impacte Ambiental (EIA) da ZER ter incluído os requisitos de informação necessários ao EIA do estabelecimento em causa.
+
+7 - O presente decreto-lei não se aplica a projetos destinados unicamente à defesa nacional, ou à proteção civil sempre que os membros do Governo responsáveis pelas áreas da defesa nacional ou da administração interna, respetivamente, reconheçam que o procedimento de AIA tem efeitos adversos sobre os objetivos desses projetos, sem prejuízo de a aprovação e execução dos mesmos ter em consideração o respetivo impacte ambiental.
+
+8 - Nos casos previstos nas subalíneas ii) e iii) das alíneas b) e nas alíneas c) dos n.os 3 e 4 e no n.º 5 a decisão de abertura de procedimento administrativo para avaliação da sujeição a AIA é notificada ao proponente.
