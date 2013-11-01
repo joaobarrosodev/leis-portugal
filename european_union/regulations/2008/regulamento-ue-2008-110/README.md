@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-01-20 | REGULAMENTO (CE) N. o 1334/2008 |
 | 2012-02-26 | REGULAMENTO (UE) N. o 164/2012 |
 | 2013-07-01 | ►A1 |
+| 2013-11-01 | REGULAMENTO (UE) N. o 1065/2013 |

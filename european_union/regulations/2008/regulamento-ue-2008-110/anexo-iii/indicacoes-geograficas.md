@@ -15,7 +15,7 @@
 |  | *Rum da Madeira* | Portugal |
 | 2. *Whisky/Whiskey* |  |  |
 |  | *Scotch Whisky* | Reino Unido (Escócia) |
-|  | *Irish Whiskey/Uisce Beatha Eireannach/Irish Whisky* [(^1^)](http://publications.europa.eu/resource/cellar/0038f344-101a-4205-91e6-598b5ea58e11.0018.03/DOC_1#E0023) | Irlanda |
+|  | *Irish Whiskey/Uisce Beatha Eireannach/Irish Whisky* [(^1^)](http://publications.europa.eu/resource/cellar/62664cb5-b40e-11e3-86f9-01aa75ed71a1.0018.03/DOC_1#E0023) | Irlanda |
 |  | *Whisky español* | Espanha |
 |  | *Whisky breton/Whisky de Bretagne* | França |
 |  | *Whisky alsacien/Whisky d'Alsace* | França |
@@ -211,6 +211,8 @@
 |  | Hrvatska loza | Croatia |
 |  | Hrvatska stara šljivovica | Croácia |
 |  | Slavonska šljivovica | Croácia |
+| [▼M3](http://publications.europa.eu/resource/celex/32013R1065) |  |  |
+|  | *Pisco* [(^4^)](http://publications.europa.eu/resource/cellar/62664cb5-b40e-11e3-86f9-01aa75ed71a1.0018.03/DOC_1#E0026) | Peru |
 | [▼B](http://publications.europa.eu/resource/celex/32008R0110) |  |  |
 | 10. Aguardentes de sidra e de perada |  |  |
 |  | *Calvados* | França |
@@ -224,7 +226,7 @@
 |  | *Aguardiente de sidra de Asturias* | Espanha |
 |  | *Eau-de-vie de poiré du Maine* | França |
 | [▼M2](http://publications.europa.eu/resource/celex/32012R0164) |  |  |
-|  | *Somerset Cider Brandy* [(^2^)](http://publications.europa.eu/resource/cellar/0038f344-101a-4205-91e6-598b5ea58e11.0018.03/DOC_1#E0024) | Reino Unido |
+|  | *Somerset Cider Brandy* [(^2^)](http://publications.europa.eu/resource/cellar/62664cb5-b40e-11e3-86f9-01aa75ed71a1.0018.03/DOC_1#E0024) | Reino Unido |
 | [▼B](http://publications.europa.eu/resource/celex/32008R0110) |  |  |
 | 15. Vodka |  |  |
 |  | *Svensk Vodka/Swedish Vodka* | Suécia |
@@ -300,7 +302,7 @@
 |  | *Chiemseer Klosterlikör* | Alemanha |
 |  | *Bayerischer Kräuterlikör* | Alemanha |
 | [▼M2](http://publications.europa.eu/resource/celex/32012R0164) |  |  |
-|  | *Irish Cream* [(^3^)](http://publications.europa.eu/resource/cellar/0038f344-101a-4205-91e6-598b5ea58e11.0018.03/DOC_1#E0025) | Irlanda |
+|  | *Irish Cream* [(^3^)](http://publications.europa.eu/resource/cellar/62664cb5-b40e-11e3-86f9-01aa75ed71a1.0018.03/DOC_1#E0025) | Irlanda |
 | [▼B](http://publications.europa.eu/resource/celex/32008R0110) |  |  |
 |  | *Palo de Mallorca* | Espanha |
 |  | *Ginjinha portuguesa* | Portugal |
@@ -379,6 +381,6 @@
 |  | *Trauktinė Dainava* | Lituânia |
 | [▼A1](http://publications.europa.eu/resource/celex/12012J) |  |  |
 |  | Hrvatska travarica | Croácia |
-| (^1^)A indicação geográfica *Irish Whiskey/Uisce Beatha Eireannach/Irish Whisky* abrange o *whisky/whiskey* produzido na Irlanda e na Irlanda do Norte. (^2^)A indicação geográfica «Somerset Cider Brandy» tem de ser acompanhada pela denominação de venda «cider spirit». (^3^)A indicação geográfica «Irish Cream» abrange o licor correspondente produzido na Irlanda e na Irlanda do Norte. |  |  |
+| (^1^)A indicação geográfica *Irish Whiskey/Uisce Beatha Eireannach/Irish Whisky* abrange o *whisky/whiskey* produzido na Irlanda e na Irlanda do Norte. (^2^)A indicação geográfica «Somerset Cider Brandy» tem de ser acompanhada pela denominação de venda «cider spirit». (^3^)A indicação geográfica «Irish Cream» abrange o licor correspondente produzido na Irlanda e na Irlanda do Norte. (^4^)A proteção da indicação geográfica «Pisco» ao abrigo do presente regulamento não prejudica a utilização da denominação «Pisco» para os produtos originários do Chile protegidos pelo Acordo de Associação entre a União e o Chile, de 2002. |  |  |
 
 ---
