@@ -1,4 +1,4 @@
-## Anexo I — Projectos abrangidos pelo n.º 2 do artigo 1.º
+## Anexo I — Projetos abrangidos pela alínea a) do n.º 3 do artigo 1.º
 
 1 - a) Refinarias de petróleo bruto (excluindo as empresas que produzem unicamente lubrificantes a partir do petróleo bruto).
 
@@ -74,7 +74,11 @@ Em qualquer dos casos excluem-se as transferências de água potável.
 
 15 - Barragens e outras instalações concebidas para retenção ou armazenagem permanente de água em que um novo volume ou um volume adicional de água retida ou armazenada seja superior a 10 milhões de m3.
 
-16 - Condutas para o transporte de gás, de petróleo ou de produtos químicos de diâmetro superior a 800 mm e de comprimento superior a 40 km.
+16 - Condutas com diâmetro superior a 800 mm e comprimento superior a 40 km:
+
+Para o transporte de gás, petróleo ou produtos químicos; e
+
+Para o transporte de fluxos de dióxido de carbono (CO(índice 2)) para efeitos de armazenamento geológico, incluindo estações de bombagem associadas.
 
 17 - Instalações industriais de:
 
@@ -89,5 +93,13 @@ b) Fabrico de papel e cartão com uma capacidade de produção superior a 200 t/
 20 - Instalações de armazenagem de petróleo, produtos petroquímicos ou produtos químicos com uma capacidade de pelo menos 200000 t.
 
 21 - Qualquer alteração ou ampliação de projectos incluídos no presente anexo, se tal alteração ou ampliação, em si mesma, corresponde aos limiares estabelecidos no presente anexo.
+
+22 - Locais de armazenamento conformes com o regime jurídico relativo ao armazenamento geológico de dióxido de carbono.
+
+23 - Instalações destinadas à captura para efeitos de armazenamento geológico de fluxos de CO(índice 2) destinados aos locais de armazenamento abrangidos pelo presente anexo ou nas quais a captura anual total de CO(índice 2) é igual ou superior a 1,5 megatoneladas.
+
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 151-B/2013 - Diário da República n.º 211/2013, 2º Suplemento, Série I de 2013-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-b-2013-513863), em vigor a partir de 2013-11-01
+
+> Alterado pelo/a Artigo 46.º do/a [Decreto-Lei n.º 60/2012 - Diário da República n.º 53/2012, Série I de 2012-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-2012-553447), em vigor a partir de 2005-11-13
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 197/2005 - Diário da República n.º 214/2005, Série I-A de 2005-11-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2005-583190), em vigor a partir de 2005-11-13

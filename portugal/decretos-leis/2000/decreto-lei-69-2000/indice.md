@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 151-B/2013 - Diário da República n.º 211/2013, 2º Suplemento, Série I de 2013-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-b-2013-513863), em vigor a partir de 2013-11-01
+
 [Artigo 1.º — Objecto e âmbito de aplicação](artigo-0001.md)
 
 [Artigo 2.º — Conceitos](artigo-0002.md)
@@ -15,6 +17,8 @@
 [Artigo 4.º — Objectivos da AIA](artigo-0004.md)
 
 ### Capítulo II — Entidades intervenientes e competências
+
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 151-B/2013 - Diário da República n.º 211/2013, 2º Suplemento, Série I de 2013-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-b-2013-513863), em vigor a partir de 2013-11-01
 
 [Artigo 5.º — Entidades intervenientes](artigo-0005.md)
 
@@ -30,11 +34,17 @@
 
 ### Capítulo III — Componentes de AIA
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 151-B/2013 - Diário da República n.º 211/2013, 2º Suplemento, Série I de 2013-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-b-2013-513863), em vigor a partir de 2013-11-01
+
 #### Secção I — Delimitação do âmbito do EIA
+
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 151-B/2013 - Diário da República n.º 211/2013, 2º Suplemento, Série I de 2013-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-b-2013-513863), em vigor a partir de 2013-11-01
 
 [Artigo 11.º — Definição do âmbito do EIA](artigo-0011.md)
 
 #### Secção II — Procedimento de AIA
+
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 151-B/2013 - Diário da República n.º 211/2013, 2º Suplemento, Série I de 2013-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-b-2013-513863), em vigor a partir de 2013-11-01
 
 [Artigo 12.º — Elaboração e conteúdo do EIA](artigo-0012.md)
 
@@ -48,6 +58,8 @@
 
 #### Secção III — Declaração de impacte ambiental
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 151-B/2013 - Diário da República n.º 211/2013, 2º Suplemento, Série I de 2013-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-b-2013-513863), em vigor a partir de 2013-11-01
+
 [Artigo 17.º — Conteúdo](artigo-0017.md)
 
 [Artigo 18.º — Competência e prazos](artigo-0018.md)
@@ -59,6 +71,8 @@
 [Artigo 21.º — Caducidade](artigo-0021.md)
 
 #### Secção IV — Publicidade das componentes de AIA
+
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 151-B/2013 - Diário da República n.º 211/2013, 2º Suplemento, Série I de 2013-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-b-2013-513863), em vigor a partir de 2013-11-01
 
 [Artigo 22.º — Princípio geral](artigo-0022.md)
 
@@ -72,6 +86,8 @@
 
 #### Secção V — Pós-avaliação
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 151-B/2013 - Diário da República n.º 211/2013, 2º Suplemento, Série I de 2013-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-b-2013-513863), em vigor a partir de 2013-11-01
+
 [Artigo 27.º — Objectivos](artigo-0027.md)
 
 [Artigo 28.º — Relatório e parecer de conformidade com a DIA](artigo-0028.md)
@@ -84,6 +100,8 @@
 
 ### Capítulo IV — Impactes transfronteiriços
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 151-B/2013 - Diário da República n.º 211/2013, 2º Suplemento, Série I de 2013-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-b-2013-513863), em vigor a partir de 2013-11-01
+
 [Artigo 32.º — Consulta recíproca](artigo-0032.md)
 
 [Artigo 33.º — Projectos com impactes nos outros Estados membros da União Europeia](artigo-0033.md)
@@ -95,6 +113,8 @@
 [Artigo 35.º-A — Acesso à justiça](artigo-0035-a.md)
 
 ### Capítulo V — Fiscalização e sanções
+
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 151-B/2013 - Diário da República n.º 211/2013, 2º Suplemento, Série I de 2013-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-b-2013-513863), em vigor a partir de 2013-11-01
 
 [Artigo 36.º — Competências](artigo-0036.md)
 
@@ -112,6 +132,8 @@
 
 ### Capítulo VI — Disposições finais
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 151-B/2013 - Diário da República n.º 211/2013, 2º Suplemento, Série I de 2013-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-b-2013-513863), em vigor a partir de 2013-11-01
+
 [Artigo 43.º — Prazos](artigo-0043.md)
 
 [Artigo 44.º — Regiões Autónomas](artigo-0044.md)
@@ -122,7 +144,7 @@
 
 [Assinatura](assinatura.md)
 
-[Anexo I — Projectos abrangidos pelo n.º 2 do artigo 1.º](anexo-i/anexo.md)
+[Anexo I — Projetos abrangidos pela alínea a) do n.º 3 do artigo 1.º](anexo-i/anexo.md)
 
 [Anexo II — Projectos abrangidos pelo n.º 2 do artigo 1.º](anexo-ii/anexo.md)
 

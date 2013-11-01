@@ -13,3 +13,5 @@ d) Encerramento de estabelecimento cujo funcionamento esteja sujeito a autoriza�
 2 - As sanções referidas nas alíneas b) a d) do número anterior têm a duração máxima de dois anos contados a partir da decisão condenatória definitiva e a sua aplicação está sujeita ao disposto no regime geral das contra-ordenações.
 
 3 - Nos casos previstos nas alíneas a), b) e c) do n.º 1 do artigo anterior, deve a autoridade competente para a aplicação da coima, a expensas do infractor, dar publicidade à punição pela prática das contra-ordenações aí previstas.
+
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 151-B/2013 - Diário da República n.º 211/2013, 2º Suplemento, Série I de 2013-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-b-2013-513863), em vigor a partir de 2013-11-01
