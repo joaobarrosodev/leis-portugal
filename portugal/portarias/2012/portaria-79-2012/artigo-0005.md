@@ -16,4 +16,8 @@ f) Preparar e encaminhar a informação interna classificada;
 
 g) Praticar os atos de expediente administrativo solicitados superiormente;
 
-h) Assegurar todas as tarefas em matéria de informação, documentação, arquivo e expediente que não façam parte das atribuições de unidades orgânicas flexíveis ou matriciais.
+h) Assegurar todas as tarefas em matéria de informação, documentação, arquivo e expediente que não façam parte das atribuições de unidades orgânicas flexíveis ou matriciais;
+
+i) Promover a publicação dos diplomas do Governo, garantindo o registo, preparação, envio e controlo da publicação dos diplomas no Diário da República.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 323/2013 - Diário da República n.º 211/2013, Série I de 2013-10-31](https://diariodarepublica.pt/dr/detalhe/portaria/323-2013-504992), em vigor a partir de 2013-11-01

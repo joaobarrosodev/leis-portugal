@@ -4,7 +4,7 @@
 
 a) Preparar, propor e executar as medidas relativas à gestão dos recursos patrimoniais que sejam necessários ao funcionamento do Conselho de Ministros e dos gabinetes do Primeiro-Ministro, ministros e demais membros do Governo integrados na PCM, bem como das entidades e serviços integrados na PCM cuja orgânica não contemple estruturas para o efeito;
 
-b) Gerir os contratos com fornecedores no quadro do funcionamento do sistema de compras públicas, assegurando as funções de unidade ministerial de compras;
+b) (Revogada).
 
 c) Administrar, conservar e zelar pela segurança dos imóveis afetos, nomeadamente a residência oficial do Primeiro-Ministro, respetivos recheio e equipamentos, sem prejuízo das atribuições cometidas aos serviços e organismos responsáveis pela administração do património cultural imóvel e instalações museológicas;
 
@@ -19,3 +19,5 @@ g) Assegurar o cumprimento do Regulamento de Viaturas Automóveis, bem como a af
 h) Coordenar a execução, na PCM, dos programas para o desenvolvimento de políticas de eficiência energética na Administração Pública, nos termos que lhe sejam definidos;
 
 i) Emitir as autorizações de parqueamento.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 323/2013 - Diário da República n.º 211/2013, Série I de 2013-10-31](https://diariodarepublica.pt/dr/detalhe/portaria/323-2013-504992), em vigor a partir de 2013-11-01
