@@ -9,3 +9,9 @@
 4 - Quem infringir o disposto no n.º 2 é sancionado com coima de (euro) 100 a (euro) 500.
 
 5 - Quem infringir o disposto no n.º 3 é sancionado com coima de (euro) 700 a (euro) 3500, podendo ainda os meios de publicidade em causa ser mandados retirar pela entidade competente.
+
+6 - As entidades fiscalizadoras do trânsito devem remeter à Direcção-Geral de Viação cópia das participações de acidente de que tomem conhecimento, sempre que lhes seja solicitado.
+
+7 - As entidades fiscalizadoras do trânsito devem proceder à recolha de todos os elementos necessários ao preenchimento dos documentos estatísticos relativos aos acidentes de viação, bem como proceder ao respetivo envio, preferencialmente através de meios eletrónicos, para a Autoridade Nacional de Segurança Rodoviária.
+
+> Alterado pelo/a Artigo 8.º do/a [Lei n.º 72/2013 - Diário da República n.º 169/2013, Série I de 2013-09-03](https://diariodarepublica.pt/dr/detalhe/lei/72-2013-499526), em vigor a partir de 2013-11-02
