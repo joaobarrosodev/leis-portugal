@@ -10,7 +10,7 @@
 
 ### Capítulo II — Formação em competências TIC
 
-[Artigo 3.º — Cursos de formação em competências TIC](artigo-0003.md)
+[Artigo 3.º — Formação em competências TIC](artigo-0003.md)
 
 [Artigo 4.º — Formação em competências digitais](artigo-0004.md)
 
