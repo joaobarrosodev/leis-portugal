@@ -10,6 +10,8 @@
 
 [Artigo 4.º — Entrada em vigor](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — REGULAMENTO DO PROGRAMA DE OCUPAÇÃO DE TEMPOS LIVRES](anexo/anexo.md)
 
 ### Capítulo I — Disposições Gerais
