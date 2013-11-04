@@ -1,0 +1,3 @@
+###### Artigo 33.º — Reconhecimento de interesse público
+
+As escolas particulares e cooperativas que se enquadrem nos objetivos do sistema educativo e formativo português e se encontrem em situação de regular funcionamento nos termos do presente Estatuto, bem como as sociedades, associações ou fundações que tenham como finalidade dominante a criação ou manutenção de estabelecimentos de ensino particular e cooperativo, podem gozar, nos termos da legislação aplicável, das prerrogativas das pessoas coletivas de utilidade pública, beneficiando dos direitos e deveres inerentes àquele reconhecimento, previstos na lei.
