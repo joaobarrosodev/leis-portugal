@@ -1,0 +1,3 @@
+###### Artigo 19.º — Relatórios respeitantes à presente decisão
+
+Até 7 de novembro de 2015, e subsequentemente de três em três anos, a Comissão apresenta ao Parlamento Europeu e ao Conselho um relatório sobre a aplicação da presente decisão. O relatório deve incluir, em especial, uma avaliação do funcionamento do EWRS e da rede de vigilância epidemiológica, bem como informações sobre o modo como os mecanismos e estruturas estabelecidas ao abrigo da presente decisão complementam outros sistemas de alerta a nível da União e nos termos do Tratado Euratom protegem de forma eficaz a saúde pública, evitando simultaneamente duplicações estruturais. A Comissão pode fazer acompanhar esse relatório de propostas para alterar as disposições relevantes da União.
