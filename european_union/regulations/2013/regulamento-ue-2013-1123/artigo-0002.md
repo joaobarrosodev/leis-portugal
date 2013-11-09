@@ -1,0 +1,5 @@
+###### Artigo 2.º
+
+1. Os Estados-Membros devem calcular e publicar o direito de crédito internacional relativo a cada um dos seus operadores em conformidade com o disposto no artigo 1.º, n.º 1, e notificar a Comissão em conformidade com o disposto no artigo 59.º do Regulamento (UE) n.º 389/2013, no prazo de um mês a contar da data de entrada em vigor do presente regulamento.
+
+2. Para cada um dos operadores referidos no artigo 1.º, n.º 2, e dos operadores de aeronaves referidos no artigo 1.º, n.º 5, é calculado, com base nas emissões verificadas, um direito de crédito internacional, a atualizar anualmente. Para os operadores referidos no artigo 1.º, n.^os^ 3 e 4, é calculado um direito de crédito internacional atualizado, equivalente ao maior dos seguintes montantes: o calculado no artigo 1.º, n.º 1; ou 4,5% das emissões verificadas no período de 2013 a 2020. Logo que sejam aprovadas as emissões verificadas, os Estados-Membros devem notificar a Comissão das alterações das suas tabelas de direitos de crédito internacionais, em conformidade com o artigo 59.º do Regulamento (UE) n.º 389/2013.
