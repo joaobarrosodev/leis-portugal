@@ -36,6 +36,8 @@ b) Espécies constantes do anexo A-III, quando as aves tenham sido legalmente ca
 
 c) Espécies constantes do anexo D, quando aqueles actos sejam permitidos pela legislação que regula o exercício da caça.
 
+d) Espécies aquícolas, quando aqueles atos sejam permitidos pela legislação que regula o exercício da pesca.
+
 8 - O parecer previsto na alínea b) do número anterior deve ser emitido no prazo de 45 dias úteis a contar da data da sua solicitação.
 
 9 - A ausência de parecer no prazo previsto no número anterior equivale à emissão de parecer favorável.
@@ -45,5 +47,7 @@ c) Espécies constantes do anexo D, quando aqueles actos sejam permitidos pela l
 a) Instituir um sistema de vigilância permanente das capturas ou abates acidentais das espécies da fauna previstas no n.º 1;
 
 b) Promover as investigações ou medidas de conservação subsequentes que se revelem adequadas para garantir que as capturas ou abates acidentais não têm um impacte negativo importante nas espécies em questão.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 156-A/2013 - Diário da República n.º 217/2013, 2º Suplemento, Série I de 2013-11-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/156-a-2013-536213), em vigor a partir de 2013-11-13
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 49/2005 - Diário da República n.º 39/2005, Série I-A de 2005-02-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2005-608175), em vigor a partir de 2005-02-25

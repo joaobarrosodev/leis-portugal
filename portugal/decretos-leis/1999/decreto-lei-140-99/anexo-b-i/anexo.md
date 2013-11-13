@@ -1,4 +1,4 @@
-## Anexo B-I — Tipos de habitats naturais de interesse comunitário cuja conservação exige a designação de zonas especiais de conservação Interpretação
+## Anexo B-I — Tipos de habitats naturais de interesse da comunidade cuja conservação exige a designação de zonas especiais de conservação Interpretação
 
 Interpretação
 
@@ -487,3 +487,5 @@ Florestas (sub)naturais de essências indígenas no estado de matas em alto fust
 9570 * Florestas de Tetraclinis articulata.
 
 9580 * Florestas mediterrânicas de Taxus baccata.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 156-A/2013 - Diário da República n.º 217/2013, 2º Suplemento, Série I de 2013-11-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/156-a-2013-536213), em vigor a partir de 2013-11-13

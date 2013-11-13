@@ -108,13 +108,13 @@
 
 [Anexo A-III — Espécies de aves cujo comércio pode ser objecto de limitações conforme definido na alínea b) do n.º 4 do artigo 11.º](anexo-a-iii/anexo.md)
 
-[Anexo B-I — Tipos de habitats naturais de interesse comunitário cuja conservação exige a designação de zonas especiais de conservação Interpretação](anexo-b-i/anexo.md)
+[Anexo B-I — Tipos de habitats naturais de interesse da comunidade cuja conservação exige a designação de zonas especiais de conservação Interpretação](anexo-b-i/anexo.md)
 
 [Anexo B-II — Espécies animais e vegetais de interesse comunitário cuja conservação exige a designação de zonas especiais de conservação Interpretação](anexo-b-ii/anexo.md)
 
 [Anexo B-III — Critérios de selecção dos sítios susceptíveis de serem identificados como sítios de importância comunitária e designados como zonas especiais de conservação](anexo-b-iii/anexo.md)
 
-[Anexo B-IV — Espécies animais e vegetais de interesse comunitário que exigem uma protecção rigorosa](anexo-b-iv/anexo.md)
+[Anexo B-IV — Espécies animais e vegetais de interesse da comunidade que exigem uma proteção rigorosa](anexo-b-iv/anexo.md)
 
 [Anexo B-V — Espécies animais e vegetais de interesse comunitário cuja captura ou colheita na Natureza e exploração podem ser objecto de medidas de gestão](anexo-b-v/anexo.md)
 
