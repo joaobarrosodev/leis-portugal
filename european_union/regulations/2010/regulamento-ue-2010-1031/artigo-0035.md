@@ -1,6 +1,6 @@
 ###### Artigo 35.º — Requisitos aplicáveis à designação das plataformas de leilões
 
-1. Os leilões são realizados apenas em plataformas de leilões autorizadas como mercado regulamentado.
+1. Os leilões devem ser realizados apenas em plataformas de leilões que tenham sido autorizadas como mercado regulamentado cujo operador organiza um mercado de licenças de emissão ou de derivados de licenças de emissão.
 
 2. Uma plataforma de leilões designada nos termos do presente regulamento para fins de venda dos produtos à vista a dois dias ou futuros a cinco dias, será autorizada, sem necessidade de cumprimento de outros requisitos jurídicos ou administrativos dos Estados-Membros, a assegurar modalidades adequadas para facilitar o acesso e a participação nos leilões dos licitantes referidos no artigo 18.º, n.^os^ 1 e 2.
 

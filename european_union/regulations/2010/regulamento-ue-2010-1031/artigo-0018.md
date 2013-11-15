@@ -2,7 +2,7 @@
 
 1. São elegíveis para a apresentação de candidaturas de admissão a licitação directa em leilões as seguintes pessoas:
 
-a) Operadores ou operadores de aeronaves titulares de uma conta de detenção de operadores, que licitem por conta própria, incluindo as empresas-mãe ou empresas filiais ou coligadas que integrem o mesmo grupo de empresas que o operador ou o operador de aeronaves;
+a) Operadores ou operadores de aeronaves titulares de uma conta de depósito de operadores ou de uma conta de depósito de operadores de aeronaves, que licitem por conta própria, incluindo as empresas-mãe ou empresas filiais ou coligadas que integrem o mesmo grupo de empresas que o operador ou o operador de aeronaves;
 
 b) Empresas de investimento autorizadas ao abrigo da Directiva 2004/39/CE a licitar por conta própria ou em nome dos seus clientes;
 

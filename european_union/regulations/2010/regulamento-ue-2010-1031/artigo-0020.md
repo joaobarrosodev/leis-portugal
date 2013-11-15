@@ -4,7 +4,7 @@
 
 Quando uma plataforma de leilões organiza um mercado secundário, os membros ou participantes no mercado secundário organizado pela plataforma de leilões em causa que cumpram os requisitos estabelecidos no artigo 19.º, n.º 1, são admitidos a leilões sem necessidade de apresentação de candidatura ao abrigo do primeiro parágrafo do presente número.
 
-2. A candidatura de admissão a leilões apresentada ao abrigo do n.º 1 é efectuada mediante o preenchimento de um formulário electrónico de candidatura acessível através da Internet. A candidatura por via electrónica e o seu acesso através da Internet devem ser proporcionados e mantidos pela plataforma de leilões em questão.
+2. A candidatura de admissão a leilões apresentada ao abrigo do n.º 1 é efetuada mediante a apresentação de um formulário de candidatura preenchido à plataforma de leilões. O formulário de candidatura e o seu acesso através da Internet são fornecidos e mantidos pela plataforma de leilões em questão.
 
 3. A candidatura de admissão a leilões deve ser acompanhada de cópias devidamente autenticadas de todos os documentos justificativos exigidos pela plataforma de leilões para demonstrar que o candidato cumpre os requisitos estabelecidos no artigo 19.º, n.^os^ 2 e 3. A candidatura de admissão a leilões deve incluir, no mínimo, os elementos enumerados no anexo II.
 

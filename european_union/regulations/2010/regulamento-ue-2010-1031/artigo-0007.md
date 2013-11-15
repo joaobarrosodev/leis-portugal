@@ -14,16 +14,14 @@ Os volumes licitados são adicionados, partindo do preço de licitação mais el
 
 6. Quando o preço final de leilão é significativamente inferior ao preço no mercado secundário prevalecente durante e imediatamente antes do período de licitação, quando se tem em conta a volatilidade a curto prazo do preço das licenças de emissão ao longo de um período definido de tempo antes do leilão, a plataforma de leilões deve anular o leilão.
 
-7. Antes do início de um leilão, a plataforma de leilões estabelece a metodologia a utilizar na aplicação do disposto no n.º 6, após consulta ao supervisor de leilões e obtenção do respetivo parecer, bem como após notificação às autoridades nacionais competentes referidas no artigo 56.º.
+7. Antes do início de um leilão, a plataforma de leilões estabelece a metodologia a utilizar na aplicação do disposto no n.º 6, após ter consultado o supervisor de leilões, se designado, e depois de notificar as autoridades nacionais competentes referidas no artigo 56.º.
 
-Entre dois períodos de licitação na mesma plataforma de leilões, a plataforma de leilões em causa pode alterar a metodologia após consulta ao supervisor de leilões, e obtenção do respetivo parecer, e notificação às autoridades nacionais competentes mencionadas no artigo 56.º.
+Entre dois períodos de licitação na mesma plataforma de leilões, a plataforma de leilões em causa pode alterar a metodologia. Notifica sem demora deste facto o supervisor de leilões, se designado, e as autoridades nacionais competentes mencionadas no artigo 56.º.
 
-Caso o supervisor de leilões não tenha sido designado com uma antecedência mínima de um mês relativamente ao início do leilão em causa, a plataforma de leilões pode aplicar a metodologia prevista sem ter obtido o parecer do supervisor de leilões.
+A plataforma de leilões em questão deve ter na máxima consideração o parecer do supervisor de leilões, caso seja emitido.
 
-A plataforma de leilões em questão deve ter na máxima consideração o parecer do supervisor de leilões.
+8. Se um ou mais leilões forem consecutivamente anulados nos termos dos n.^os^ 5 ou 6, o volume combinado de licenças de emissão desses leilões é distribuído de maneira uniforme pelos leilões seguintes programados na mesma plataforma de leilões.
 
-8. Se um leilão for anulado nos termos dos n.^os^ 5 ou 6, o volume leiloado é distribuído de maneira uniforme pelos leilões seguintes programados na mesma plataforma de leilões.
+No caso das licenças de emissão abrangidas pelo capítulo III da Diretiva 2003/87/CE, o número de leilões pelos quais o volume combinado a leiloar deve ser distribuído será quatro vezes superior ao número de leilões anulados.
 
-No caso das licenças de emissão abrangidas pelo capítulo III da Directiva 2003/87/CE, o volume a leiloar é distribuído uniformemente pelos quatro leilões seguintes programados.
-
-No caso das licenças de emissão abrangidas pelo capítulo II da Directiva 2003/87/CE, o volume a leiloar é distribuído uniformemente pelos dois leilões seguintes programados.
+No caso das licenças de emissão abrangidas pelo capítulo II da Diretiva 2003/87/CE, o número de leilões pelos quais o volume combinado a leiloar deve ser distribuído será duas vezes superior ao número de leilões anulados.
