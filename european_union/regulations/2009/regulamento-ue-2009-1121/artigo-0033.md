@@ -8,7 +8,7 @@ b) Os primeiros transformadores aprovados têm uma capacidade de produção adeq
 
 2. Os Estados-Membros estabelecem um procedimento de supervisão da aprovação.
 
-3. As aprovações concedidas de acordo com os Regulamentos (CE) n.º 2201/96 ([^14^](http://publications.europa.eu/resource/cellar/e6be3303-ac3c-4c0f-88f4-cae56815dcb7.0018.03/DOC_1#E0014)), (CE) n.º 2202/96 ([^15^](http://publications.europa.eu/resource/cellar/e6be3303-ac3c-4c0f-88f4-cae56815dcb7.0018.03/DOC_1#E0015)) e (CE) n.º 1234/2007 do Conselho permanecem válidas para efeitos do presente capítulo.
+3. As aprovações concedidas de acordo com os Regulamentos (CE) n.º 2201/96 ([^14^](http://publications.europa.eu/resource/cellar/9f3ba700-33ae-4eb9-a54f-44bfe0a452c7.0014.02/DOC_1#E0014)), (CE) n.º 2202/96 ([^15^](http://publications.europa.eu/resource/cellar/9f3ba700-33ae-4eb9-a54f-44bfe0a452c7.0014.02/DOC_1#E0015)) e (CE) n.º 1234/2007 do Conselho permanecem válidas para efeitos do presente capítulo.
 
 4. Se se concluir que um primeiro transformador ou colector aprovado não cumpre as obrigações estabelecidas no presente capítulo ou as disposições nacionais adoptadas com base no mesmo, ou se um primeiro transformador ou colector aprovado não aceitar ou não facilitar as verificações a realizar pelas autoridades competentes em conformidade com o Regulamento (CE) n.º 1122/2009, os Estados-Membros devem impor sanções adequadas. As taxas das sanções são calculadas em função da gravidade da infracção.
 

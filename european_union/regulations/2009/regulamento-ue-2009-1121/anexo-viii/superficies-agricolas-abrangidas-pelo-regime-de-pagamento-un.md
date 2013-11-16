@@ -3,7 +3,9 @@
 | Novos Estados-Membros | Superfícies agrícolas abrangidas pelo regime de pagamento único por superfície, referidas no artigo 124.º, n.º 1, do Regulamento (CE) n.º 73/2009 (milhares de hectares) |
 | --- | --- |
 | Bulgária | 3 492 |
-| Chipre | 140 |
+| [▼M8](http://publications.europa.eu/resource/celex/32013R1147) |  |
+| Chipre | 127 |
+| [▼B](http://publications.europa.eu/resource/celex/32009R1121) |  |
 | República Checa | 3 469 |
 | Estónia | 800 |
 | Hungria | 4 829 |
