@@ -44,20 +44,18 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/7cb81f51-bc93-4803-b1e8-dabb134c595f.0018.03/DOC_1#src.E0001)) JO C 231 de 9.8.1996, p. 1 eJO C 118 de 17.4.1998, p. 10.
+> ([^1^](http://publications.europa.eu/resource/cellar/4ec22cc4-4db5-4bbe-bf53-354eacaae15c.0018.04/DOC_1#src.E0001)) JO C 231 de 9.8.1996, p. 1 eJO C 118 de 17.4.1998, p. 10.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/7cb81f51-bc93-4803-b1e8-dabb134c595f.0018.03/DOC_1#src.E0002)) JO C 56 de 24.2.1997, p. 20.
+> ([^2^](http://publications.europa.eu/resource/cellar/4ec22cc4-4db5-4bbe-bf53-354eacaae15c.0018.04/DOC_1#src.E0002)) JO C 56 de 24.2.1997, p. 20.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/7cb81f51-bc93-4803-b1e8-dabb134c595f.0018.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 23 de Outubro de 1997 (JO C 339 de 10.11.1997, p. 128), posição comum do Conselho de 28 de Outubro de 1999 (JO C 10 de 13.1.2000, p. 1) e decisão do Parlamento Europeu de 15 de Março de 2000 (ainda não publicada no Jornal Oficial). Decisão do Conselho de 25 de Maio de 2000.
+> ([^3^](http://publications.europa.eu/resource/cellar/4ec22cc4-4db5-4bbe-bf53-354eacaae15c.0018.04/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 23 de Outubro de 1997 (JO C 339 de 10.11.1997, p. 128), posição comum do Conselho de 28 de Outubro de 1999 (JO C 10 de 13.1.2000, p. 1) e decisão do Parlamento Europeu de 15 de Março de 2000 (ainda não publicada no Jornal Oficial). Decisão do Conselho de 25 de Maio de 2000.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/7cb81f51-bc93-4803-b1e8-dabb134c595f.0018.03/DOC_1#src.E0004)) JO L 228 de 16.8.1973, p. 23. Directiva com a última redacção que lhe foi dada pela Directiva 89/344/CEE (JO L 142 de 25.5.1989, p. 19).
+> ([^4^](http://publications.europa.eu/resource/cellar/4ec22cc4-4db5-4bbe-bf53-354eacaae15c.0018.04/DOC_1#src.E0004)) JO L 228 de 16.8.1973, p. 23. Directiva com a última redacção que lhe foi dada pela Directiva 89/344/CEE (JO L 142 de 25.5.1989, p. 19).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/7cb81f51-bc93-4803-b1e8-dabb134c595f.0018.03/DOC_1#src.E0005)) JO L 33 de 8.2.1979, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 97/4/CE do Parlamento Europeu e do Conselho (JO L 43 de 14.2.1997, p. 21).
+> ([^5^](http://publications.europa.eu/resource/cellar/4ec22cc4-4db5-4bbe-bf53-354eacaae15c.0018.04/DOC_1#src.E0005)) JO L 33 de 8.2.1979, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 97/4/CE do Parlamento Europeu e do Conselho (JO L 43 de 14.2.1997, p. 21).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/7cb81f51-bc93-4803-b1e8-dabb134c595f.0018.03/DOC_1#src.E0006)) JO L 184 de 17.7.1999, p. 23.
+> ([^6^](http://publications.europa.eu/resource/cellar/4ec22cc4-4db5-4bbe-bf53-354eacaae15c.0018.04/DOC_1#src.E0006)) JO L 184 de 17.7.1999, p. 23.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/7cb81f51-bc93-4803-b1e8-dabb134c595f.0018.03/DOC_1#src.E0007)) JO L 31 de 1.2.2002, p. 1.
+> ([^7^](http://publications.europa.eu/resource/cellar/4ec22cc4-4db5-4bbe-bf53-354eacaae15c.0018.04/DOC_1#src.E0007)) JO L 356 de 27.12.1973, p. 71. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 1985.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/7cb81f51-bc93-4803-b1e8-dabb134c595f.0018.03/DOC_1#src.E0008)) JO L 356 de 27.12.1973, p. 71. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 1985.
-
-> ([^9^](http://publications.europa.eu/resource/cellar/7cb81f51-bc93-4803-b1e8-dabb134c595f.0018.03/DOC_1#src.E0009)) P (ácido palmítico), O (ácido oleico), St (ácido esteárico).
+> ([^8^](http://publications.europa.eu/resource/cellar/4ec22cc4-4db5-4bbe-bf53-354eacaae15c.0018.04/DOC_1#src.E0008)) P (ácido palmítico), O (ácido oleico), St (ácido esteárico).

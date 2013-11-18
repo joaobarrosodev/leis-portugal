@@ -6,15 +6,15 @@ O PARLAMENTO EUROPEU E O CONSELHO DA UNIÃO EUROPEIA,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o seu artigo 95.º,
 
-Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/7cb81f51-bc93-4803-b1e8-dabb134c595f.0018.03/DOC_1#E0001)),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/4ec22cc4-4db5-4bbe-bf53-354eacaae15c.0018.04/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/7cb81f51-bc93-4803-b1e8-dabb134c595f.0018.03/DOC_1#E0002)),
+Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/4ec22cc4-4db5-4bbe-bf53-354eacaae15c.0018.04/DOC_1#E0002)),
 
-Deliberando nos termos do artigo 251.º do Tratado ([^3^](http://publications.europa.eu/resource/cellar/7cb81f51-bc93-4803-b1e8-dabb134c595f.0018.03/DOC_1#E0003)),
+Deliberando nos termos do artigo 251.º do Tratado ([^3^](http://publications.europa.eu/resource/cellar/4ec22cc4-4db5-4bbe-bf53-354eacaae15c.0018.04/DOC_1#E0003)),
 
 (1) Segundo as conclusões do Conselho Europeu de Edimburgo, de 11 e 12 de Dezembro de 1992, confirmadas pelas do Conselho Europeu de Bruxelas, de 10 e 11 de Dezembro de 1993, é necessário proceder à simplificação de determinadas directivas verticais no domínio dos géneros alimentícios, a fim de tomar exclusivamente em conta os requisitos essenciais que os produtos por elas abrangidos devem satisfazer para poderem circular livremente no mercado interno.
 
-(2) A adopção da Directiva 73/241/CEE do Conselho, de 24 de Julho de 1973, relativa à aproximação das legislações dos Estados-Membros respeitantes aos produtos de cacau e de chocolate destinados à alimentação humana ([^4^](http://publications.europa.eu/resource/cellar/7cb81f51-bc93-4803-b1e8-dabb134c595f.0018.03/DOC_1#E0004)), foi justificada pelo facto de as diferenças entre as legislações nacionais no que respeita a vários tipos de produtos de cacau e de chocolate poderem entravar a livre circulação dos produtos em questão, influenciando deste modo directamente a realização e o funcionamento do mercado comum.
+(2) A adopção da Directiva 73/241/CEE do Conselho, de 24 de Julho de 1973, relativa à aproximação das legislações dos Estados-Membros respeitantes aos produtos de cacau e de chocolate destinados à alimentação humana ([^4^](http://publications.europa.eu/resource/cellar/4ec22cc4-4db5-4bbe-bf53-354eacaae15c.0018.04/DOC_1#E0004)), foi justificada pelo facto de as diferenças entre as legislações nacionais no que respeita a vários tipos de produtos de cacau e de chocolate poderem entravar a livre circulação dos produtos em questão, influenciando deste modo directamente a realização e o funcionamento do mercado comum.
 
 (3) Neste contexto, a referida directiva teve por objectivo estabelecer definições e regras comuns no que respeita à composição, às características de fabrico, ao acondicionamento e à rotulagem dos produtos de cacau e de chocolate, por forma a garantir a sua livre circulação na Comunidade.
 
@@ -26,7 +26,7 @@ Deliberando nos termos do artigo 251.º do Tratado ([^3^](http://publications.eu
 
 (7) Para garantir a unidade do mercado interno, todos os produtos de chocolate abrangidos pela presente directiva devem poder circular na Comunidade sob as denominações de venda previstas no anexo I.
 
-(8) Por força das regras gerais de rotulagem dos géneros alimentícios estabelecidas na Directiva 79/112/CEE do Conselho, de 18 de Dezembro de 1978, relativa à aproximação das legislações dos Estados-Membros respeitantes à rotulagem, apresentação e publicidade dos géneros alimentícios ([^5^](http://publications.europa.eu/resource/cellar/7cb81f51-bc93-4803-b1e8-dabb134c595f.0018.03/DOC_1#E0005)), nomeadamente a indicação da lista dos ingredientes, segundo o artigo 6.º, é obrigatória. A presente directiva torna a Directiva 79/112/CEE aplicável aos produtos de cacau e de chocolate, o que garante uma informação correcta dos consumidores.
+(8) Por força das regras gerais de rotulagem dos géneros alimentícios estabelecidas na Directiva 79/112/CEE do Conselho, de 18 de Dezembro de 1978, relativa à aproximação das legislações dos Estados-Membros respeitantes à rotulagem, apresentação e publicidade dos géneros alimentícios ([^5^](http://publications.europa.eu/resource/cellar/4ec22cc4-4db5-4bbe-bf53-354eacaae15c.0018.04/DOC_1#E0005)), nomeadamente a indicação da lista dos ingredientes, segundo o artigo 6.º, é obrigatória. A presente directiva torna a Directiva 79/112/CEE aplicável aos produtos de cacau e de chocolate, o que garante uma informação correcta dos consumidores.
 
 (9) No caso dos produtos de chocolate a que tenham sido adicionadas outras gorduras vegetais além da manteiga de cacau, é necessário facultar ao consumidor uma informação correcta, neutra e objectiva, para além da lista dos ingredientes.
 
@@ -42,7 +42,7 @@ Deliberando nos termos do artigo 251.º do Tratado ([^3^](http://publications.eu
 
 (15) O cacau, a manteiga de cacau e diversas outras gorduras vegetais utilizadas no fabrico de chocolate são produzidas predominantemente em países desenvolvimento. No interesse da população destes países, devem ser concluídos acordos com a maior duração possível. A Comissão deve verificar, neste contexto, de que modo a Comunidade pode dar o seu apoio no que se refere à manteiga de cacau e a outras gorduras vegetais (nomeadamente, promovendo o comércio leal).
 
-(16) As medidas necessárias à execução da presente directiva serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^6^](http://publications.europa.eu/resource/cellar/7cb81f51-bc93-4803-b1e8-dabb134c595f.0018.03/DOC_1#E0006)).
+(16) As medidas necessárias à execução da presente directiva serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^6^](http://publications.europa.eu/resource/cellar/4ec22cc4-4db5-4bbe-bf53-354eacaae15c.0018.04/DOC_1#E0006)).
 
 (17) Para evitar que sejam criados novos entraves à livre circulação, os Estados-Membros devem abster-se de adoptar, para os produtos em causa, disposições nacionais que não estejam previstas na presente directiva,
 

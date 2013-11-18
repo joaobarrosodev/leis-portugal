@@ -2,7 +2,7 @@
 
 As gorduras vegetais a que se refere o n.º 1 do artigo 2.º são, estremes ou em mistura, equivalentes à manteiga de cacau e obedecem aos seguintes critérios:
 
-a) Serem gorduras vegetais não láruicas, ricas em triglicéridos monoinsaturados simétricos do tipo POP, POSt, StOSt ([^9^](http://publications.europa.eu/resource/cellar/7cb81f51-bc93-4803-b1e8-dabb134c595f.0018.03/DOC_1#E0009));
+a) Serem gorduras vegetais não láruicas, ricas em triglicéridos monoinsaturados simétricos do tipo POP, POSt, StOSt ([^8^](http://publications.europa.eu/resource/cellar/4ec22cc4-4db5-4bbe-bf53-354eacaae15c.0018.04/DOC_1#E0008));
 
 b) Serem miscíveis em qualquer proporção com a manteiga de cacau e compatíveis com as suas propriedades físicas (ponto de fusão e temperatura de cristalização, velocidade de fusão, necessidade de fase de temperagem);
 
