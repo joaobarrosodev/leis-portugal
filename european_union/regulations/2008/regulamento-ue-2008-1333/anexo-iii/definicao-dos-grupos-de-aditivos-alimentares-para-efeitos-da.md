@@ -4,9 +4,9 @@
 | --- | --- |
 | E 170 | Carbonato de cálcio |
 | E 260 | Ácido acético |
-| [▼M19](http://publications.europa.eu/resource/celex/32013R0025) |  |
+| [▼M20](http://publications.europa.eu/resource/celex/32013R0025) |  |
 | E 261 | Acetatos de potássio |
-| [▼M3](http://publications.europa.eu/resource/celex/32011R1130) |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32011R1130) |  |
 | E 262 | Acetatos de sódio |
 | E 263 | Acetato de cálcio |
 | E 270 | Ácido láctico |

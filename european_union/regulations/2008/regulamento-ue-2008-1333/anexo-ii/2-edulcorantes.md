@@ -12,12 +12,12 @@
 | E 955 | Sucralose |
 | E 957 | Taumatina |
 | E 959 | Neo-hesperidina DC |
-| [▼M4](http://publications.europa.eu/resource/celex/32011R1131) |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32011R1131) |  |
 | E 960 | Glicosídeos de esteviol |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |
 | E 961 | Neotame |
 | E 962 | Sal de aspartame-acessulfame |
-| [▼M13](http://publications.europa.eu/resource/celex/32012R1049) |  |
+| [▼M14](http://publications.europa.eu/resource/celex/32012R1049) |  |
 | E 964 | Xarope de poliglicitol |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |
 | E 965 | Maltitóis |
