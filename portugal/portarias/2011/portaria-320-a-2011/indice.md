@@ -70,6 +70,8 @@
 
 [Artigo 34.º — Unidade dos Grandes Contribuintes](artigo-0034.md)
 
+[Artigo 34.º-A — Direção de Serviços de Gestão do Risco](artigo-0034-a.md)
+
 [Artigo 35.º — Organização dos serviços desconcentrados](artigo-0035.md)
 
 [Artigo 36.º — Direções de finanças](artigo-0036.md)
@@ -93,3 +95,5 @@
 [Artigo 45.º — Norma revogatória](artigo-0045.md)
 
 [Artigo 46.º — Entrada em vigor](artigo-0046.md)
+
+[Assinatura](assinatura.md)

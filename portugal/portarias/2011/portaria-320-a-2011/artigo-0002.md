@@ -66,4 +66,8 @@ ee) Direção de Serviços de Comunicação e Apoio ao Contribuinte;
 
 ff) Unidade dos Grandes Contribuintes.
 
+gg) Direção de Serviços de Gestão de Risco.
+
 2 - Aos dirigentes dos serviços centrais cumpre gerir, a nível nacional, as áreas de resultado cuja responsabilidade lhes esteja cometida, incluindo a tomada de medidas e o prosseguimento das ações tendentes à uniformização de procedimentos nos serviços desconcentrados.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 337/2013 - Diário da República n.º 225/2013, Série I de 2013-11-20](https://diariodarepublica.pt/dr/detalhe/portaria/337-2013-504276), em vigor a partir de 2013-11-21
