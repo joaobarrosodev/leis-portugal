@@ -30,7 +30,7 @@
 
 [Artigo 14.º — Avanço das águas](artigo-0014.md)
 
-[Artigo 15.º — Reconhecimento de propriedade privada sobre parcelas de leitos e margens públicos](artigo-0015.md)
+[Artigo 15.º — Reconhecimento de direitos adquiridos por particulares sobre parcelas de leitos e margens públicos](artigo-0015.md)
 
 [Artigo 16.º — Constituição de propriedade pública sobre parcelas privadas de leitos e margens de águas públicas](artigo-0016.md)
 
@@ -61,3 +61,5 @@
 [Artigo 29.º — Norma revogatória](artigo-0029.md)
 
 [Artigo 30.º — Entrada em vigor](artigo-0030.md)
+
+[Assinatura](assinatura.md)
