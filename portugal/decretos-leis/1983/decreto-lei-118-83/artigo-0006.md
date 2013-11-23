@@ -18,6 +18,12 @@ a) Pela ADSE, quando se trate de funcionários e agentes oriundos de serviços i
 
 b) Pelos organismos autónomos ou Regiões e autarquias locais, relativamente aos seus funcionários e agentes.
 
-5 - Os funcionários na situação de aposentação só podem inscrever-se como beneficiários titulares desde que não estejam abrangidos por outro subsistema de saúde integrado na Administração Pública.
+5 - Os trabalhadores referidos na alínea d) do artigo 3.º mantêm a qualidade de beneficiário titular se exercerem essa opção.
+
+6 - A opção pela manutenção da qualidade de beneficiário titular deve constar do acordo de cessação, do ato de exoneração ou do ato de demissão, consoante o caso.
+
+7 - Os funcionários na situação de aposentação só podem inscrever-se como beneficiários titulares desde que não estejam abrangidos por outro subsistema de saúde integrado na Administração Pública.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 161/2013 - Diário da República n.º 227/2013, Série I de 2013-11-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/161-2013-503835), em vigor a partir de 2013-11-23
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 234/2005 - Diário da República n.º 250/2005, Série I-A de 2005-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-2005-473499), em vigor a partir de 2006-01-01

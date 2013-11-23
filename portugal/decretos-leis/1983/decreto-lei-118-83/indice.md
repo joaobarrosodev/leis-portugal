@@ -14,9 +14,9 @@
 
 #### Secção II — Beneficiários titulares
 
-##### Subsecção I — Dos organismos autónomos
-
 [Artigo 3.º — (Titulares)](artigo-0003.md)
+
+##### Subsecção I — Dos organismos autónomos
 
 [Artigo 4.º — (Autonomia administrativa e financeira ou equiparada)](artigo-0004.md)
 
@@ -135,6 +135,8 @@
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 53-D/2006 - Diário da República n.º 249/2006, 4º Suplemento, Série I de 2006-12-29](https://diariodarepublica.pt/dr/detalhe/lei/53-d-2006-197491), em vigor a partir de 2007-01-01
 
 [Artigo 46.º — Descontos nas remunerações](artigo-0046.md)
+
+[Artigo 46.º-A — Contribuição para a ADSE em caso de cessação da relação jurídica de emprego público](artigo-0046-a.md)
 
 [Artigo 47.º — Descontos nas pensões](artigo-0047.md)
 
