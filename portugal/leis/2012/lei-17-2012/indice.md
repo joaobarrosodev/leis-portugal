@@ -40,6 +40,8 @@
 
 [Artigo 14.º — Regime de preços](artigo-0014.md)
 
+[Artigo 14.º-A — Regime de preços especiais](artigo-0014-a.md)
+
 #### Secção III — Sistema de contabilidade analítica
 
 [Artigo 15.º — Regras gerais relativas ao sistema de contabilidade analítica](artigo-0015.md)
@@ -173,3 +175,5 @@
 [Artigo 61.º — Norma revogatória](artigo-0061.md)
 
 [Artigo 62.º — Entrada em vigor](artigo-0062.md)
+
+[Assinatura](assinatura.md)

@@ -8,15 +8,9 @@ b) Orientação para os custos, devendo os preços incentivar uma prestação ef
 
 c) Transparência e não discriminação.
 
-2 - Os preços especiais e condições associadas dos serviços postais que integram a oferta do serviço universal, aplicados pelos prestadores de serviço universal, nomeadamente para serviços às empresas, a remetentes de envios em quantidade ou a intermediários responsáveis pelo agrupamento de envios de vários utilizadores, devem ainda:
+2 - [Revogado].
 
-a) Ter em conta os custos evitados em relação ao serviço normalizado que oferece as quatro operações integradas no serviço postal;
-
-b) Ser aplicados de igual modo, independentemente do tipo de beneficiário;
-
-c) Ser aplicados a utilizadores que efetuem envios em condições similares, em especial os utilizadores individuais e as pequenas e médias empresas.
-
-3 - O ICP-ANACOM fixa, para cada ano, os critérios a que deve obedecer a formação dos preços dos serviços postais que compõem o serviço universal.
+3 - O ICP-ANACOM fixa, para um período plurianual mínimo de três anos, os critérios a que deve obedecer a formação dos preços dos serviços postais que compõem o serviço universal.
 
 4 - Os prestadores do serviço universal devem notificar anualmente o ICP-ANACOM dos preços a praticar em relação aos serviços postais que integram a oferta do serviço universal, incluindo qualquer alteração aos mesmos, com a antecedência mínima de 30 dias em relação à data da sua entrada em vigor.
 
@@ -34,4 +28,6 @@ b) Impor mecanismos de controlo de preços, incluindo limites máximos de preço
 
 c) Determinar que alguns serviços postais destinados a serem utilizados por cegos e amblíopes sejam prestados gratuitamente;
 
-d) Determinar a alteração dos preços dos serviços postais que integram a oferta do serviço universal, bem como alteração ou eliminação das condições associadas aos preços, devidamente fundamentada em termos do cumprimento dos princípios previstos nos n.os 1 e 2 tendo em conta a qualidade do serviço prestado, na medida em que tal seja necessário para promover a concorrência ou defender os direitos e interesses dos utilizadores.
+d) Determinar a alteração dos preços dos serviços postais que integram a oferta do serviço universal, bem como a alteração ou eliminação das condições associadas aos preços, devidamente fundamentada em termos do cumprimento dos princípios previstos no n.º 1, tendo em conta a qualidade do serviço prestado, na medida em que tal seja necessário para promover a concorrência ou defender os direitos e interesses dos utilizadores.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 160/2013 - Diário da República n.º 224/2013, Série I de 2013-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/160-2013-504161), em vigor a partir de 2013-11-24
