@@ -1,11 +1,17 @@
-###### Base IX — Obrigações específicas no âmbito da rede postal pública
+###### Base IX — Obrigações específicas no âmbito da rede postal
 
-São obrigações da concessionária no tocante à rede postal pública:
+1 - Constituem obrigações da concessionária no tocante à rede postal afeta à concessão:
 
-a) Disponibilizar, nos termos da lei, às entidades habilitadas ao exercício da actividade postal o acesso, em condições de igualdade e não discriminação, à rede postal pública;
+a) Estabelecer e manter em bom estado de funcionamento, segurança e conservação a rede postal, bem como zelar pela sua operacionalidade e adequada exploração;
 
-b) Estabelecer e manter em bom estado de funcionamento, segurança e conservação a rede postal pública, bem como zelar pela sua operacionalidade e adequada exploração;
+b) Desenvolver, qualitativa e quantitativamente, a rede postal, de modo a assegurar os níveis de qualidade adequados aos serviços que nela se suportem, cumprindo, nomeadamente os objetivos que vierem a ser fixados nos termos da base XV;
 
-c) Desenvolver, qualitativa e quantitativamente, a rede postal pública, cumprindo, nomeadamente, os objectivos que vierem a ser fixados no convénio a que alude a base XV, de modo a assegurar os níveis de qualidade adequados aos serviços que nelas se suportem;
+c) Cumprir a legislação aplicável no domínio do ordenamento do território, da proteção do ambiente e do património.
 
-d) Cumprir a legislação aplicável no domínio do ordenamento do território, da protecção do ambiente e do património.
+2 - Para além do disposto no número anterior, constituem ainda obrigações da concessionária:
+
+a) Assegurar aos outros prestadores de serviços postais o acesso, em condições transparentes e não discriminatórias, à rede do serviço universal, nos termos do artigo 38.º da Lei n.º 17/2012, de 26 de abril;
+
+b) Disponibilizar aos outros prestadores de serviços postais o acesso a elementos da sua infraestrutura postal ou a serviços por si prestados, nos termos do artigo 39.º da Lei n.º 17/2012, de 26 de abril.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 160/2013 - Diário da República n.º 224/2013, Série I de 2013-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/160-2013-504161), em vigor a partir de 2013-11-24

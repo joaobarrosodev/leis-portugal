@@ -1,3 +1,7 @@
 ###### Base XII — Qualidade dos serviços
 
-A concessionária obriga-se a prestar os serviços postais referidos nas subalíneas 1) e 2) da alínea b) e na alínea c) da base II de acordo com padrões e indicadores de qualidade a fixar por convénio, nos termos do n.º 5 do artigo 8.º da lei de bases.
+1 - A concessionária obriga-se a prestar os serviços que integram o serviço universal de acordo com os parâmetros de qualidade de serviço e os objetivos de desempenho fixados pelo ICP-ANACOM, nos termos do n.º 1 do artigo 13.º da Lei n.º 17/2012, de 26 de abril.
+
+2 - Sem prejuízo das sanções aplicáveis, em caso de incumprimento dos objetivos de desempenho fixados nos termos do n.º 1 do artigo 13.º da Lei n.º 17/2012, de 26 de abril, o ICP-ANACOM deve aplicar mecanismos de compensação destinados aos utilizadores do serviço universal, nos termos do artigo 47.º da Lei n.º 17/2012, de 26 de abril.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 160/2013 - Diário da República n.º 224/2013, Série I de 2013-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/160-2013-504161), em vigor a partir de 2013-11-24

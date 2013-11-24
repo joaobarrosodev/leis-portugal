@@ -16,13 +16,13 @@
 
 #### Secção II — Objecto e âmbito da concessão
 
-[Base II — Objecto da concessão](anexo/base-ii.md)
+[Base II — Objeto e âmbito da concessão](anexo/base-ii.md)
 
 [Base III — Âmbito da concessão](anexo/base-iii.md)
 
 [Base IV — Regime de exploração](anexo/base-iv.md)
 
-[Base V — Rede postal pública](anexo/base-v.md)
+[Base V — Rede postal afeta à concessão](anexo/base-v.md)
 
 [Base VI — Prazo da concessão](anexo/base-vi.md)
 
@@ -32,9 +32,9 @@
 
 [Base VIII — Obrigações genéricas da concessionária](anexo/base-viii.md)
 
-[Base IX — Obrigações específicas no âmbito da rede postal pública](anexo/base-ix.md)
+[Base IX — Obrigações específicas no âmbito da rede postal](anexo/base-ix.md)
 
-[Base X — Obrigações específicas no âmbito dos serviços reservados](anexo/base-x.md)
+[Base X — Obrigações específicas no âmbito dos serviços concessionados](anexo/base-x.md)
 
 [Base XI — Obrigações específicas no âmbito dos serviços não reservados](anexo/base-xi.md)
 
@@ -44,7 +44,7 @@
 
 [Base XIV — Inventário da concessionária](anexo/base-xiv.md)
 
-[Base XV — Objectivos de desenvolvimento da rede postal pública e de ofertas mínimas de serviços](anexo/base-xv.md)
+[Base XV — Objetivos de densidade da rede postal e de ofertas mínimas de serviços](anexo/base-xv.md)
 
 [Base XVI — Plano de desenvolvimento](anexo/base-xvi.md)
 
@@ -64,11 +64,11 @@
 
 [Base XXIII — Direitos da concessionária](anexo/base-xxiii.md)
 
-[Base XXIV — Sistema de preços](anexo/base-xxiv.md)
+[Base XXIV — Regime de preços do serviço universal](anexo/base-xxiv.md)
 
 [Base XXV — Encargos terminais](anexo/base-xxv.md)
 
-[Base XXVI — Fundo de compensação pela prestação do serviço universal](anexo/base-xxvi.md)
+[Base XXVI — Compensação e financiamento do serviço universal](anexo/base-xxvi.md)
 
 #### Secção V — Incumprimento do contrato
 
@@ -96,7 +96,7 @@
 
 #### Secção VII — Resolução de diferendos
 
-[Base XXXVII — Processo de resolução de conflitos](anexo/base-xxxvii.md)
+[Base XXXVII — Processo de resolução de litígios](anexo/base-xxxvii.md)
 
 [Base XXXVIII — Tribunal arbitral](anexo/base-xxxviii.md)
 

@@ -1,7 +1,9 @@
 ###### Base XIII — Contabilidade analítica
 
-1 - A concessionária obriga-se a implantar um sistema de contabilidade anual que, de forma analítica, permita a determinação das receitas e dos custos, directos e indirectos, de cada um dos serviços reservados e de cada um dos serviços não reservados que compõem o serviço universal.
+1 - A concessionária obriga-se a dispor de um sistema de contabilidade anual analítica, nos termos do disposto nos artigos 15.º e 16.º da Lei n.º 17/2012, de 26 de abril.
 
-2 - O sistema de contabilidade analítica deve, adicionalmente, permitir a separação entre os custos associados às diversas operações básicas integrantes do serviço postal previstas no n.º 7 do artigo 4.º da lei de bases.
+2 - O sistema de contabilidade analítica referido no número anterior deve adicionalmente permitir a separação de contas entre cada um dos serviços e produtos objeto da concessão, aplicando-se, com as necessárias adaptações, o disposto nos artigos 15.º e 16.º da Lei n.º 17/2012, de 26 de abril.
 
-3 - Compete ao ICP a aprovação da metodologia a utilizar na implantação e utilização do sistema a que aludem os números anteriores.
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 160/2013 - Diário da República n.º 224/2013, Série I de 2013-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/160-2013-504161), em vigor a partir de 2013-11-24

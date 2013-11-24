@@ -2,26 +2,28 @@
 
 1 - O concedente pode rescindir a concessão, sem prejuízo do disposto no n.º 2, em casos de violação grave, contínua e não sanada ou não sanável das obrigações da concessionária, nomeadamente por verificação dos seguintes factos:
 
-a) Desvio do objecto da concessão;
+a) Incumprimento das obrigações assumidas pela concessionária ao abrigo do contrato de concessão;
 
-b) Violação da legislação aplicável à actividade objecto da concessão ou de qualquer das cláusulas do respectivo contrato;
+b) Violação da legislação aplicável à atividade objeto da concessão;
 
 c) Dissolução da concessionária;
 
-d) Oposição infundada e repetida ao exercício da fiscalização e reiterada e injustificada desobediência às legítimas determinações do concedente e do ICP;
+d) Oposição infundada e repetida ao exercício da fiscalização e reiterada e injustificada desobediência às legítimas determinações do concedente e do ICP- ANACOM;
 
-e) Recusa em proceder devidamente à conservação e reparação das instalações e equipamentos que constituam a rede postal pública;
+e) Recusa em proceder devidamente à conservação e reparação das instalações e equipamentos que constituam a rede postal afeta à concessão;
 
 f) Recusa ou impossibilidade da concessionária em retomar a exploração da concessão, nos termos do n.º 5 da base XXIX, ou, quando o tiver feito, se mantenham as situações que motivaram o sequestro;
 
-g) Incumprimento culposo de decisões judiciais ou arbitrais.
+g) Incumprimento culposo de decisões judiciais ou arbitrais transitadas em julgado.
 
-2 - Verificando-se um dos casos de incumprimento que, nos termos do n.º 1, fundamentem a rescisão da concessão, o concedente notificará a concessionária para, no prazo que razoavelmente for fixado, sejam integralmente cumpridas as suas obrigações e corrigidas ou reparadas as consequências dos seus actos, excepto tratando-se de violação não sanável.
+2 - Verificando-se um dos casos de incumprimento que, nos termos do número anterior, fundamentem a rescisão da concessão, o concedente notifica a concessionária para que, no prazo que razoavelmente for fixado, sejam integralmente cumpridas as suas obrigações e corrigidas ou reparadas as consequências dos seus atos, exceto tratando-se de violação não sanável.
 
 3 - Caso a concessionária não promova a correcção ou reparação das consequências do incumprimento nos termos determinados pelo concedente, pode este rescindir a concessão, mediante notificação enviada à concessionária.
 
 4 - A rescisão é da competência do membro do Governo responsável pela área das comunicações e produz efeitos mediante notificação à concessionária, independentemente de qualquer outra formalidade.
 
 5 - Em caso de rescisão, a universalidade constituída por todos os bens e direitos afectos, de modo permanente e necessário, à concessão reverte a favor do Estado, sem qualquer indemnização e sem prejuízo da responsabilidade civil em que incorrer a concessionária e das sanções previstas na lei ou no contrato de concessão.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 160/2013 - Diário da República n.º 224/2013, Série I de 2013-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/160-2013-504161), em vigor a partir de 2013-11-24
 
 > Retificado pelo/a [Declaração de Rectificação n.º 23-A/99 - Diário da República n.º 303/1999, 2º Suplemento, Série I-A de 1999-12-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/23-a-1999-249984), produz efeitos a partir de 1999-11-09

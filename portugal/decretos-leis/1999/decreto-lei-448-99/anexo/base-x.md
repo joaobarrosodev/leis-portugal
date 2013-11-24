@@ -1,17 +1,19 @@
-###### Base X — Obrigações específicas no âmbito dos serviços reservados
+###### Base X — Obrigações específicas no âmbito dos serviços concessionados
 
-1 - Constituem obrigações específicas da concessionária no domínio da prestação dos serviços reservados relativos a envios de correspondência, referidos nas subalíneas 1) e 2) da alínea b) do n.º 1 da base II:
+1 - Constituem obrigações específicas da concessionária no domínio da prestação dos serviços de envios postais incluídos no âmbito do serviço postal universal, referido na alínea a) do n.º 1 da base II:
 
-a) A sua recolha, pelo menos uma vez por dia e em todos os dias úteis, salvo circunstâncias ou condições geográficas excepcionais, como tal reconhecidas pelo ICP, dos marcos e caixas colocados para o efeito na via pública ou em locais da concessionária adequados à recepção dos referidos envios postais;
+a) A sua recolha, pelo menos uma vez por dia e em todos os dias úteis, dos pontos de acesso à rede do serviço universal, salvo em circunstâncias ou condições geográficas excecionais previamente definidas pelo ICP-ANACOM;
 
-b) A sua distribuição, pelo menos uma vez por dia e em todos os dias úteis, salvo circunstâncias ou condições geográficas excepcionais, como tal reconhecidas pelo ICP, no domicílio de cada destinatário ou, nos termos regulamentares, em instalações apropriadas.
+b) A sua distribuição, pelo menos uma vez por dia e em todos os dias úteis, salvo em circunstâncias ou condições geográficas excecionais previamente definidas pelo ICP-ANACOM, no domicílio de cada destinatário ou, nos casos e condições previamente definidos pelo ICP-ANACOM, em instalações apropriadas.
 
-2 - Os funcionários da concessionária que prestarem os serviços referidos na subalínea 2) da alínea b) do n.º 1 da base II:
+2 - Os distribuidores dos envios postais no âmbito dos serviços de citação e notificação judiciais por via postal, previstos na alínea a) do n.º 1 da base II:
 
-a) São considerados funcionários para efeitos da alínea c) do artigo 386.º do Código Penal;
+a) São considerados funcionários para efeitos da alínea d) do n.º 1 do artigo 386.º do Código Penal;
 
-b) Devem respeitar as regras processuais relativas à citação e notificação judiciais por via postal, designadamente o disposto no artigo 236.º do Código de Processo Civil e no artigo 113.º do Código de Processo Penal.
+b) Devem respeitar as regras processuais relativas à citação e notificação judiciais por via postal, designadamente o disposto nos artigos 228.º e 246.º do Código de Processo Civil e no artigo 113.º do Código de Processo Penal.
 
-3 - As obrigações específicas da concessionária no domínio da emissão e venda de selos, referida na subalínea 3) da alínea b) do n.º 1 da base II, são as que constam como tais em regulamentação própria.
+3 - As obrigações específicas da concessionária no domínio da emissão e venda de selos, de bilhetes-postais estampilhados e de outras formas estampilhadas, do serviço de caixa postal eletrónica e do serviço de vales postais referidos nas alíneas b), d) e e) do n.º 1 da base II, constam de regulamentação própria, nacional e internacional no caso do serviço de vales postais.
 
-4 - As obrigações específicas da concessionária no domínio da emissão de vales postais, referida na subalínea 4) da alínea b) do n.º 1 da base II, são as que constam como tais em regulamentação própria, nacional e internacional.
+4 - (Revogado.)
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 160/2013 - Diário da República n.º 224/2013, Série I de 2013-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/160-2013-504161), em vigor a partir de 2013-11-24

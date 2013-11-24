@@ -8,7 +8,7 @@ a) Cessação ou interrupção, total ou parcial, do desenvolvimento das activid
 
 b) Deficiências graves no regular desenvolvimento das actividades e serviços objecto da concessão, bem como situações de insegurança de pessoas e bens;
 
-c) Deficiências no estado geral das instalações e equipamentos da rede postal pública que comprometam a continuidade e ou a qualidade da prestação dos serviços objecto da concessão.
+c) Deficiências no estado geral das instalações e equipamentos da rede postal afeta à concessão que comprometam a continuidade e ou a qualidade da prestação dos serviços objeto da concessão.
 
 3 - Verificando-se qualquer situação que possa dar lugar ao sequestro da concessão nos termos previstos nos números anteriores, observa-se, com as devidas adaptações, o processo de sanação do incumprimento previsto nos n.os 2 e 3 da base XXXIV.
 
@@ -17,5 +17,7 @@ c) Deficiências no estado geral das instalações e equipamentos da rede postal
 5 - Logo que cessem as razões que motivaram o sequestro e o concedente o julgue oportuno, será a concessionária notificada para retomar, no prazo que lhe for fixado, a normalidade da exploração das actividades e serviços objecto da concessão.
 
 6 - Se a concessionária não quiser ou não puder retomar a concessão ou, quando o tiver feito, continuarem a verificar-se graves deficiências na exploração das actividades e serviços objecto da concessão, poderá o concedente determinar a imediata rescisão do contrato.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 160/2013 - Diário da República n.º 224/2013, Série I de 2013-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/160-2013-504161), em vigor a partir de 2013-11-24
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 112/2006 - Diário da República n.º 112/2006, Série I-A de 2006-06-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2006-346360), em vigor a partir de 2006-06-10
