@@ -2,10 +2,10 @@
 
 | Aplicabilidade |  |  |  |
 | --- | --- | --- | --- |
-| Tecnologia | Substâncias regulamentadas [(^1^)](http://publications.europa.eu/resource/cellar/9db14185-51ad-428a-a11e-abf368274e75.0018.03/DOC_1#E0024) [(^2^)](http://publications.europa.eu/resource/cellar/9db14185-51ad-428a-a11e-abf368274e75.0018.03/DOC_1#E0025) | Fontes diluídas [(^3^)](http://publications.europa.eu/resource/cellar/9db14185-51ad-428a-a11e-abf368274e75.0018.03/DOC_1#E0026) |  |
+| Tecnologia | Substâncias regulamentadas [(^1^)](http://publications.europa.eu/resource/cellar/8763c086-b40e-11e3-86f9-01aa75ed71a1.0018.03/DOC_1#E0024) [(^2^)](http://publications.europa.eu/resource/cellar/8763c086-b40e-11e3-86f9-01aa75ed71a1.0018.03/DOC_1#E0025) | Fontes diluídas [(^3^)](http://publications.europa.eu/resource/cellar/8763c086-b40e-11e3-86f9-01aa75ed71a1.0018.03/DOC_1#E0026) |  |
 |  | Substâncias regulamentadas enumeradas no anexo I, grupos I, II, IV, V, VIII | Halons enumerados no anexo I, grupo III | Espuma |
-| Eficiência de destruição e remoção (DRE) [(^4^)](http://publications.europa.eu/resource/cellar/9db14185-51ad-428a-a11e-abf368274e75.0018.03/DOC_1#E0027) | 99,99 % | 99,99 % | 95 % |
-| Fornos de cimento | Aprovada [(^5^)](http://publications.europa.eu/resource/cellar/9db14185-51ad-428a-a11e-abf368274e75.0018.03/DOC_1#E0028) | Não aprovada | Não aplicável |
+| Eficiência de destruição e remoção (DRE) [(^4^)](http://publications.europa.eu/resource/cellar/8763c086-b40e-11e3-86f9-01aa75ed71a1.0018.03/DOC_1#E0027) | 99,99 % | 99,99 % | 95 % |
+| Fornos de cimento | Aprovada [(^5^)](http://publications.europa.eu/resource/cellar/8763c086-b40e-11e3-86f9-01aa75ed71a1.0018.03/DOC_1#E0028) | Não aprovada | Não aplicável |
 | Incineração por injecção de líquido | Aprovada | Aprovada | Não aplicável |
 | Oxidação por fumo/gás | Aprovada | Aprovada | Não aplicável |
 | Incineração de resíduos sólidos urbanos | Não aplicável | Não aplicável | Aprovada |

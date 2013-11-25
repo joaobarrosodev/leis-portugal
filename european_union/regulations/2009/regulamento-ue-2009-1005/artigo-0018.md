@@ -48,7 +48,15 @@ g) A estância aduaneira onde as mercadorias serão declaradas;
 
 h) No caso da importação de substâncias regulamentadas ou produtos e equipamentos destinados a destruição, o nome e o endereço da instalação onde ocorrerá a destruição;
 
-i) Quaisquer outras informações consideradas necessárias pela autoridade competente de um Estado-Membro.
+i) Quaisquer outras informações consideradas necessárias pela autoridade competente de um Estado-Membro;
+
+j) Em derrogação do disposto nas alíneas a) a h), no caso das importações e exportações de produtos e equipamentos que contenham halons ou deles dependam para as utilizações críticas em aeronaves previstas no anexo VI, pontos 4.1 a 4.6:
+
+1) O objetivo e o tipo dos produtos e equipamentos a importar ou exportar, conforme descrito no anexo VI, pontos 4.1 a 4.6;
+
+2) Os tipos de halons que os produtos e equipamentos a importar ou exportar contenham ou dos quais dependam;
+
+3) O código da Nomenclatura Combinada dos produtos ou equipamentos a importar ou exportar.
 
 4. Os importadores ou exportadores devem comunicar à Comissão qualquer alteração dos dados transmitidos nos termos do n.º 3 que ocorra dentro do prazo da licença.
 
