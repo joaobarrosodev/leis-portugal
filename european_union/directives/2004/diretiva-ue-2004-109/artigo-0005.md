@@ -1,6 +1,6 @@
 ###### Artigo 5.º — Relatórios financeiros semestrais
 
-1. O emitente de acções ou de títulos de dívida deve divulgar ao público um relatório financeiro semestral abrangendo os primeiros seis meses do exercício, logo que possível após o termo do período relevante, e o mais tardar decorridos dois meses. O emitente deve garantir que o relatório financeiro semestral se mantenha à disposição do público durante pelo menos cinco anos.
+1. Os emitentes de ações ou de títulos de dívida devem divulgar publicamente um relatório financeiro semestral que abranja os primeiros seis meses do exercício, tão cedo quanto possível após o termo do período relevante e decorridos, no máximo, três meses. O emitente deve assegurar que o relatório financeiro semestral seja mantido à disposição do público durante pelo menos dez anos.
 
 2. O relatório financeiro semestral deve incluir:
 

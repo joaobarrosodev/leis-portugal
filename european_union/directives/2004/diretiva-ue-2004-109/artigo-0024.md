@@ -30,6 +30,18 @@ h) Analisar se as informações referidas na presente directiva são elaboradas 
 
 i) Realizar inspecções no local no seu território, nos termos da legislação nacional, a fim de verificar o cumprimento do disposto na presente directiva e nas respectivas medidas de execução. Sempre que necessário, nos termos da legislação nacional, a autoridade ou autoridades competentes podem exercer estes poderes recorrendo à autoridade judicial relevante e/ou em cooperação com outras autoridades.
 
+4-A. Sem prejuízo do n.º 4, as autoridades competentes são dotadas de todos os poderes de investigação necessários para o exercício das suas funções. Esses poderes devem ser exercidos nos termos da lei nacional.
+
+4-B. As autoridades competentes exercem os seus poderes sancionatórios, nos termos da presente diretiva e do direito nacional, de qualquer dos seguintes modos:
+
+— diretamente;
+
+— em colaboração com outras autoridades;
+
+— sob sua responsabilidade, por delegação nessas autoridades;
+
+— por requerimento às autoridades judiciais competentes.
+
 5. Os n.^os^ 1 a 4 não prejudicam a possibilidade de um Estado-Membro prever disposições legais e administrativas distintas, relativamente a territórios ultramarinos europeus por cujas relações externas esse Estado-Membro seja responsável.
 
 6. A divulgação às autoridades competentes, pelos auditores, de factos ou decisões relacionados com pedidos efectuados pela autoridade competente nos termos da alínea a) do n.º 4, não constitui violação de qualquer restrição à divulgação de informações imposta por contrato ou por qualquer disposição legislativa, regulamentar ou administrativa, nem acarreta para esses revisores oficiais de contas qualquer tipo de responsabilidade.

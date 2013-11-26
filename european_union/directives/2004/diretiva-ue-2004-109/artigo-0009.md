@@ -20,11 +20,19 @@ a) Seja autorizado pelo seu Estado-Membro de origem nos termos da Directiva 2004
 
 b) Não intervenha na gestão do emitente em causa nem exerça qualquer influência no sentido de induzir o emitente a adquirir essas acções ou a apoiar o seu preço.
 
-6. O Estado-Membro de origem, definido nos termos da alínea i) do n.º 1 do artigo 2.º, pode determinar que, tal como definido no n.º 6 do artigo 2.º da Directiva 93/6/CEE do Conselho, de 15 de Março de 1993, relativa à adequação dos fundos próprios das empresas de investimento e das instituições de crédito ([^17^](http://publications.europa.eu/resource/cellar/4f707817-e8fa-4f89-9f73-3a5ff97bc23a.0018.03/DOC_1#E0017)), os direitos de voto detidos na carteira de negociação de instituições de crédito ou empresas de investimento não sejam tidos em consideração para efeitos do presente artigo, desde que:
+6. O presente artigo não se aplica aos direitos de voto detidos na carteira de negociação, na aceção do artigo 11.º da Diretiva 2006/49/CE do Parlamento Europeu e do Conselho, de 14 de junho de 2006, relativa à adequação dos fundos próprios das empresas de investimento e das instituições de crédito ([^20^](http://publications.europa.eu/resource/cellar/6e93848f-b40e-11e3-86f9-01aa75ed71a1.0018.02/DOC_1#E0020)), de instituições de crédito ou empresas de investimento, desde que:
 
 a) Os direitos de voto detidos na carteira de negociação não excedam 5 %; e
 
-b) As instituições de crédito ou as empresas de investimento assegurem que os direitos de voto decorrentes das acções detidas na carteira de negociação não serão exercidos ou de outra forma utilizados para intervir na gestão do emitente.
+b) Os direitos de voto associados às ações detidas na carteira de negociação não sejam exercidos nem de outro modo utilizados para intervir na gestão do emitente.
+
+6-A. O presente artigo não se aplica aos direitos de voto associados a ações adquiridas para efeitos de estabilização ao abrigo do Regulamento (CE) n.º 2273/2003 da Comissão, de 22 de dezembro de 2003, que estabelece as medidas de aplicação da Diretiva 2003/6/CE do Parlamento Europeu e do Conselho no que diz respeito às derrogações para os programas de recompra e para as operações de estabilização de instrumentos financeiros ([^21^](http://publications.europa.eu/resource/cellar/6e93848f-b40e-11e3-86f9-01aa75ed71a1.0018.02/DOC_1#E0021)), desde que os direitos de voto associados a essas ações não sejam exercidos nem de outro modo utilizados para intervir na gestão do emitente.
+
+6-B. A ESMA redige projetos de normas técnicas de regulamentação destinadas a especificar o método de cálculo do limiar de 5 % a que se referem os n.^os^ 5 e 6, inclusive no caso de grupos de empresas, tendo em conta o artigo 12.º, n.^os^ 4 e 5.
+
+A ESMA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 27 de novembro de 2014.
+
+É delegado na Comissão o poder de adotar as normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.
 
 7. A fim de ter em conta a evolução técnica dos mercados financeiros e especificar os requisitos previstos nos n.^os^ 2, 4 e 5, a Comissão adopta medidas através de actos delegados, nos termos dos n.^os^ 2-A, 2-B e 2-C do artigo 27.º e nas condições previstas nos artigos 27.º-A e 27.º-B.
 

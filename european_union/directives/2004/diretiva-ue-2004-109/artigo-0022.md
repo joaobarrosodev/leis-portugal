@@ -1,11 +1,19 @@
-###### Artigo 22.º — Orientações
+###### Artigo 22.º — Acesso a informações regulamentares a nível da União
 
-1. A ESMA deve definir orientações, nos termos do artigo 16.º do Regulamento (UE) n.º 1095/2010, para facilitar o acesso do público à informação a divulgar nos termos da Directiva 2003/6/CE, da Directiva 2003/71/CE e da presente directiva.
+1. A ESMA redige projetos de normas técnicas de regulamentação destinadas a estabelecer os requisitos técnicos relativos ao acesso a informações regulamentares a nível da União, a fim de especificar o seguinte:
 
-Essas orientações têm por objectivo a criação de:
+a) Os requisitos técnicos relativos às tecnologias de comunicação utilizadas pelos mecanismos a que se refere o artigo 21.º, n.º 2;
 
-a) Uma rede electrónica a constituir a nível nacional entre reguladores nacionais dos mercados de valores mobiliários, operadores de mercados regulamentados e registos nacionais de sociedades abrangidos pela Directiva 68/151/CEE do Conselho, de 9 de Março de 1968, tendente a coordenar as garantias que, para protecção dos interesses dos sócios e de terceiros, são exigidas nos Estados-Membros às sociedades, na acepção do segundo parágrafo do artigo 48.º ([^19^](http://publications.europa.eu/resource/cellar/4f707817-e8fa-4f89-9f73-3a5ff97bc23a.0018.03/DOC_1#E0019)) do Tratado, a fim de tornar equivalentes essas garantias em toda a Comunidade ([^20^](http://publications.europa.eu/resource/cellar/4f707817-e8fa-4f89-9f73-3a5ff97bc23a.0018.03/DOC_1#E0020)); e
+b) Os requisitos técnicos de funcionamento do ponto de acesso central para a pesquisa de informações regulamentares a nível da União;
 
-b) Uma rede electrónica única, ou uma plataforma de redes electrónicas, ligando todos os Estados-Membros.
+c) Os requisitos técnicos relativos à utilização, pelos mecanismos a que se refere o artigo 21.º, n.º 2, de um identificador único para cada emitente;
 
-2. A Comissão deve analisar os resultados alcançados nos termos do n.º 1 até 31 de Dezembro de 2006 e pode, nos termos do n. o 2 do artigo 27.º, adoptar medidas de execução destinadas a facilitar o cumprimento dos artigos 19.º e 21.º
+d) O formato comum para a comunicação de informações regulamentares pelos mecanismos a que se refere o artigo 21.º, n.º 2;
+
+e) A classificação comum das informações regulamentares pelos mecanismos a que se refere o artigo 21.º, n.º 2 e a lista comum de tipos de informações regulamentares.
+
+2. Na elaboração dos projetos de normas técnicas de regulamentação, a ESMA deve ter em conta os requisitos técnicos relativos ao sistema de interconexão dos registos de empresas estabelecido pela Diretiva 2012/17/UE do Parlamento Europeu e do Conselho, de 13 de junho de 2012 ([^23^](http://publications.europa.eu/resource/cellar/6e93848f-b40e-11e3-86f9-01aa75ed71a1.0018.02/DOC_1#E0023)).
+
+A ESMA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 27 de novembro de 2015.
+
+É delegado na Comissão o poder de adotar as normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.

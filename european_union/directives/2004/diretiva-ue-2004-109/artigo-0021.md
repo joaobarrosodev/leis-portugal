@@ -6,12 +6,12 @@
 
 3. Quando os valores mobiliários estejam admitidos à negociação apenas num mercado regulamentado de um Estado-Membro de acolhimento, e não no Estado-Membro de origem, o Estado-Membro de acolhimento deve assegurar a divulgação das informações regulamentares em conformidade com os requisitos referidos no n.º 1.
 
-4. A fim de ter em conta a evolução técnica dos mercados financeiros, atender à evolução das tecnologias da informação e da comunicação e especificar os requisitos previstos nos n.^os^ 1, 2 e 3, a Comissão adopta medidas através de actos delegados, nos termos dos n.^os^ 2-A, 2-B e 2-C do artigo 27.º e nas condições previstas nos artigos 27.º-A e 27.º-B.
+4. A Comissão fica habilitada a adotar, por meio de atos delegados nos termos do artigo 27.º, n.^os^ 2-A, 2-B e 2-C e nas condições previstas nos artigos 27.º-A e 27.º-B, medidas destinadas a especificar o seguinte:
 
-A Comissão deve, nomeadamente, especificar:
+a) Normas mínimas para a divulgação de informações regulamentares a que se refere o n.º 1;
 
-a) Normas mínimas para a divulgação das informações regulamentares a que se refere o n.º 1;
+b) Normas mínimas para o mecanismo de armazenamento central a que se refere o n.º 2;
 
-b) Normas mínimas para o mecanismo de armazenamento central a que se refere o n.º 2.
+c) Regras destinadas a assegurar a interoperabilidade das tecnologias de informação e comunicação utilizadas pelos mecanismos a que se refere o n.º 2 e o acesso a informações regulamentares a nível da União a que se refere o mesmo número.
 
-A Comissão pode igualmente especificar e actualizar uma lista de meios de comunicação a utilizar para a divulgação de informação ao público.
+A Comissão pode igualmente especificar e atualizar uma lista de meios de comunicação a utilizar para a divulgação de informações ao público.

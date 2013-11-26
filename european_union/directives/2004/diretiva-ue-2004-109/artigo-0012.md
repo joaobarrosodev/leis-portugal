@@ -10,7 +10,7 @@ c) A data em que o limiar foi atingido ou excedido; e
 
 d) A identidade do accionista, mesmo que este não possa exercer direitos de voto nas condições do artigo 10.º, bem como da pessoa singular ou colectiva habilitada a exercer os direitos de voto em nome do accionista.
 
-2. A notificação ao emitente deve ser efectuada o mais rapidamente possível, no prazo máximo de quatro dias de negociação a contar do dia seguinte à data em que o accionista ou a pessoa singular ou colectiva referida no artigo 10.º:
+2. [**►M4**](http://publications.europa.eu/resource/celex/32013L0050) A notificação ao emitente deve ser efetuada rapidamente, no prazo máximo de quatro dias de negociação a contar da data em que o acionista ou a pessoa singular ou coletiva referida no artigo 10.º.**◄**
 
 a) Toma conhecimento da aquisição ou alienação ou da possibilidade de exercer direitos de voto, ou em que, atendendo às circunstâncias, deveria ter tomado conhecimento desse facto, independentemente da data em que a aquisição, a alienação ou a possibilidade de exercer direitos de voto produzam efeitos; ou
 
@@ -46,6 +46,6 @@ d) Destinadas a clarificar em que circunstâncias o accionista ou a pessoa singu
 
 e) Destinadas a clarificar as condições de independência a serem respeitadas pelas sociedades de gestão e respectivas empresas-mãe ou pelas empresas de investimento e respectivas empresas-mãe, por forma a beneficiarem das isenções previstas nos n.^os^ 4.º e 5.º
 
-9. A fim de assegurar condições uniformes de aplicação do presente artigo e de ter em conta a evolução técnica dos mercados financeiros, a Autoridade Europeia de Supervisão (Autoridade Europeia dos Valores Mobiliários e dos Mercados) (a seguir designada «ESMA»), criada pelo Regulamento (UE) n.º 1095/2010 do Parlamento Europeu e do Conselho ([^18^](http://publications.europa.eu/resource/cellar/4f707817-e8fa-4f89-9f73-3a5ff97bc23a.0018.03/DOC_1#E0018)), pode elaborar projectos de normas técnicas de execução destinadas a criar formulários, modelos e procedimentos normalizados para efeitos de notificação ao emitente das informações exigidas nos termos do n.º 1 do presente artigo ou para apresentação de informações nos termos do n.º 3 do artigo 19.º.
+9. A fim de assegurar condições uniformes de aplicação do presente artigo e de ter em conta a evolução técnica dos mercados financeiros, a Autoridade Europeia de Supervisão (Autoridade Europeia dos Valores Mobiliários e dos Mercados) (a seguir designada «ESMA»), criada pelo Regulamento (UE) n.º 1095/2010 do Parlamento Europeu e do Conselho ([^22^](http://publications.europa.eu/resource/cellar/6e93848f-b40e-11e3-86f9-01aa75ed71a1.0018.02/DOC_1#E0022)), pode elaborar projectos de normas técnicas de execução destinadas a criar formulários, modelos e procedimentos normalizados para efeitos de notificação ao emitente das informações exigidas nos termos do n.º 1 do presente artigo ou para apresentação de informações nos termos do n.º 3 do artigo 19.º.
 
 É atribuída à Comissão competência para adoptar as normas técnicas de execução a que se refere o primeiro parágrafo, nos termos do artigo 15.º do Regulamento (UE) n.º 1095/2010.

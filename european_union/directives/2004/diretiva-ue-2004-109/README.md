@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2004-12-31 | Directiva 2004/109/CE do Parlamento Europeu e do Conselho, de 15 de Dezembro de 2004 |
 | 2008-03-20 | DIRECTIVA 2008/22/CE |
 | 2011-01-04 | DIRECTIVA 2010/73/UE e mais 1 ato |
+| 2013-11-26 | DIRETIVA 2013/50/UE |

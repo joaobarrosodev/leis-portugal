@@ -4,6 +4,8 @@
 
 A autoridade competente informa a ESMA da isenção concedida.
 
+As informações abrangidas pelos requisitos estabelecidos no país terceiro devem ser apresentadas de acordo com o artigo 19.º e divulgadas de acordo com os artigos 20.º e 21.º.
+
 2. Em derrogação do disposto no n.º 1, os emitentes com sede estatutária num país terceiro ficam isentos de apresentar as suas demonstrações financeiras nos termos dos artigos 4.º ou 5.º antes do exercício financeiro que tiver início em ou após 1 de Janeiro de 2007, desde que as apresentem em conformidade com as normas internacionalmente aceites referidas no artigo 9.ºdo Regulamento (CE) n.º 1606/2002.
 
 3. A autoridade competente do Estado-Membro de origem deve assegurar que as informações divulgadas no país terceiro e susceptíveis de se revestirem de importância para o público na Comunidade sejam divulgadas em conformidade com os artigos 20.º e 21.º, mesmo que não constituam informações regulamentares na acepção da alínea k) do n.º 1 do artigo 2.º
