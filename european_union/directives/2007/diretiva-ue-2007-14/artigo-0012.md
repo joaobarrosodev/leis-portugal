@@ -1,4 +1,8 @@
-###### Artigo 12.º — Requisitos mínimos
+###### Artigo 12.º
+
+Requisitos mínimos
+
+(N.º 1 do artigo 21.º da Directiva 2004/109/CE)
 
 1. A divulgação de informações regulamentares para os efeitos do n.º 1 do artigo 21.º da Directiva 2004/109/CE deve ser efectuada de acordo com os requisitos mínimos estabelecidos nos n.^os^ 2 a 5.
 

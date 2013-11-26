@@ -1,4 +1,8 @@
-###### Artigo 6.º — Mecanismos do controlo a exercer pelas autoridades competentes sobre os criadores de mercado
+###### Artigo 6.º
+
+Mecanismos do controlo a exercer pelas autoridades competentes sobre os criadores de mercado
+
+(N.º 5 do artigo 9.º da Directiva 2004/109/CE)
 
 1. O criador de mercado que pretenda beneficiar da isenção prevista no n.º 5 do artigo 9.º da Directiva 2004/109/CE deve informar a autoridade competente do Estado-Membro de origem do emitente, o mais tardar na data-limite estabelecida no n.º 2 do artigo 12.º da Directiva 2004/109/CE, de que exerce ou tenciona exercer actividades de criação de mercado relativamente a um determinado emitente.
 

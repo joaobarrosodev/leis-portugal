@@ -1,4 +1,8 @@
-###### Artigo 23.º — Equivalência relativamente ao teste de independência para empresas-mães de sociedades gestoras e empresas de investimento
+###### Artigo 23.º
+
+Equivalência relativamente ao teste de independência para empresas-mães de sociedades gestoras e empresas de investimento
+
+(N.º 6 do artigo 23.º da Directiva 2004/109/CE)
 
 1. Considera-se que um país terceiro estabeleceu condições de independência equivalentes às dos n.^os^ 4 e 5 do artigo 12.º da Directiva 2004/109/CE se a sua legislação obrigar as sociedades gestoras ou empresas de investimento referidas no n.º 6 do artigo 23.º daquela directiva a satisfazer as seguintes condições:
 

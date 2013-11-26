@@ -1,4 +1,8 @@
-###### Artigo 3.º — Conteúdo mínimo das demonstrações financeiras semestrais não consolidadas
+###### Artigo 3.º
+
+Conteúdo mínimo das demonstrações financeiras semestrais não consolidadas
+
+(N.º 3, segundo parágrafo, do artigo 5.º da Directiva 2004/109/CE)
 
 1. O conteúdo mínimo do conjunto das demonstrações financeiras semestrais condensadas, quando esse conjunto não for elaborado em conformidade com as normas internacionais de contabilidade adoptadas nos termos do artigo 6.º do Regulamento (CE) n.º 1606/2002, deve estar em conformidade com o disposto nos n.^os^ 2 e 3 do presente artigo.
 

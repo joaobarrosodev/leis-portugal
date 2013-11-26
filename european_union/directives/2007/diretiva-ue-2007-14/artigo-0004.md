@@ -1,4 +1,8 @@
-###### Artigo 4.º — Principais transacções pertinentes entre as partes relacionadas
+###### Artigo 4.º
+
+Principais transacções pertinentes entre as partes relacionadas
+
+(N.º 4, segunda frase, do artigo 5.º da Directiva 2004/109/CE)
 
 1. Nos relatórios de gestão intercalares, os emitentes de acções devem divulgar, relativamente às principais transacções pertinentes entre as partes relacionadas, no mínimo, os seguintes elementos:
 

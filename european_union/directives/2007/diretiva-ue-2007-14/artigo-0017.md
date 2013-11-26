@@ -1,4 +1,8 @@
-###### Artigo 17.º — Requisitos equivalentes aos do n.º 3 do artigo 4.º da Directiva 2004/109/CE
+###### Artigo 17.º
+
+Requisitos equivalentes aos do n.º 3 do artigo 4.º da Directiva 2004/109/CE
+
+(N.º 1 do artigo 23.º da Directiva 2004/109/CE)
 
 Considera-se que um país terceiro estabeleceu requisitos equivalentes aos do n.º 3, primeiro parágrafo, do artigo 4.º da Directiva 2004/109/CE se a sua legislação, embora não obrigando a empresa-mãe a elaborar contas individuais, impuser ao emitente, cuja sede estatutária se situa nesse país terceiro, a inclusão, no âmbito da elaboração das contas consolidadas, das seguintes informações:
 

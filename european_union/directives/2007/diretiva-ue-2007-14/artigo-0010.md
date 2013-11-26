@@ -1,4 +1,8 @@
-###### Artigo 10.º — Condições de independência a satisfazer pelas sociedades gestoras e empresas de investimento envolvidas na gestão individualizada de carteiras
+###### Artigo 10.º
+
+Condições de independência a satisfazer pelas sociedades gestoras e empresas de investimento envolvidas na gestão individualizada de carteiras
+
+(N.º 4, primeiro parágrafo, e n.º 5, primeiro parágrafo, do artigo 12.º da Directiva 2004/109/CE)
 
 1. Para efeitos da isenção da obrigação de agregação de participações estabelecida nos primeiros parágrafos dos n.^os^ 4 e 5 do artigo 12.º da Directiva 2004/109/CE, uma empresa-mãe de uma sociedade gestora ou de uma empresa de investimento deve satisfazer as seguintes condições:
 

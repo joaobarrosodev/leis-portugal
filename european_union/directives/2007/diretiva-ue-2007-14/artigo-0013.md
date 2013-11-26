@@ -1,4 +1,8 @@
-###### Artigo 13.º — Requisitos equivalentes aos do n.º 2, alínea b), do artigo 4.º da Directiva 2004/109/CE
+###### Artigo 13.º
+
+Requisitos equivalentes aos do n.º 2, alínea b), do artigo 4.º da Directiva 2004/109/CE
+
+(N.º 1 do artigo 23.º da Directiva 2004/109/CE)
 
 Considera-se que um país terceiro estabeleceu requisitos equivalentes aos do n.º 2, alínea b), do artigo 4.º da Directiva 2004/109/CE se a sua legislação requerer que o relatório de gestão anual inclua, pelo menos, as seguintes informações:
 
