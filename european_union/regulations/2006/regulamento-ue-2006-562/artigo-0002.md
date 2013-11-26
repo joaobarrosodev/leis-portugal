@@ -2,31 +2,33 @@
 
 Para os efeitos do presente regulamento, entende-se por:
 
-1. «Fronteiras internas»: a) As fronteiras comuns terrestres, incluindo as fronteiras fluviais e lacustres, dos Estados-Membros; b) Os aeroportos dos Estados-Membros, no que respeita aos voos internos; c) Os portos marítimos, fluviais e lacustres dos Estados-Membros no que diz respeito às ligações regulares por *ferry*;
+1. «Fronteiras internas»:
 
 a) As fronteiras comuns terrestres, incluindo as fronteiras fluviais e lacustres, dos Estados-Membros;
 
 b) Os aeroportos dos Estados-Membros, no que respeita aos voos internos;
 
-c) Os portos marítimos, fluviais e lacustres dos Estados-Membros no que diz respeito às ligações regulares por *ferry*;
+c) Os portos marítimos, fluviais e lacustres dos Estados-Membros no que diz respeito às ligações regulares internas por *ferry*;
 
 2. «Fronteiras externas», as fronteiras terrestres, inclusive as fronteiras fluviais e as lacustres, as fronteiras marítimas, bem como os aeroportos, portos fluviais, portos marítimos e portos lacustres dos Estados-Membros, desde que não sejam fronteiras internas;
 
 3. «Voo interno», qualquer voo exclusivamente proveniente ou destinado aos territórios dos Estados-Membros sem aterragem no território de um país terceiro;
 
-4. «Ligação regular por *ferry*», as ligações por *ferry* entre dois ou mais portos situados no território dos Estados-Membros, sem escala em portos situados fora do território dos Estados-Membros e que incluam o transporte de pessoas e veículos de acordo com um horário publicado;
+4. «Ligação regular interna por *ferry*», uma ligação por *ferry* entre dois ou mais portos situados no território dos Estados-Membros, sem escala em portos situados fora do território dos Estados-Membros, e que inclua o transporte de pessoas e veículos de acordo com um horário publicado;
 
-5. «Beneficiários do direito comunitário à livre circulação»: a) Os cidadãos da União, na acepção do n.º 1 do artigo 17.º do Tratado, bem como os nacionais de países terceiros membros da família de um cidadão da União que exerça o seu direito à livre circulação no território da União Europeia, tal como referidos na Directiva 2004/38/CE, do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, relativa ao direito de livre circulação e residência dos cidadãos da União e dos membros das suas famílias no território dos Estados-Membros [([^15])](http://publications.europa.eu/resource/cellar/f7c5f31d-7fbf-4245-9547-ddac7a0908cd.0017.03/DOC_1#ntr15-L_2006105PT.01000101-E0015); b) Os nacionais de países terceiros e membros das suas famílias, independentemente da sua nacionalidade que, por força de acordos celebrados entre a Comunidade e os seus Estados-Membros, por um lado, e esses países terceiros, por outro, beneficiem de direitos em matéria de livre circulação equivalentes aos dos cidadãos da União;
+5. «Beneficiários do direito à livre circulação ao abrigo do direito da União»:
 
-a) Os cidadãos da União, na acepção do n.º 1 do artigo 17.º do Tratado, bem como os nacionais de países terceiros membros da família de um cidadão da União que exerça o seu direito à livre circulação no território da União Europeia, tal como referidos na Directiva 2004/38/CE, do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, relativa ao direito de livre circulação e residência dos cidadãos da União e dos membros das suas famílias no território dos Estados-Membros [([^15])](http://publications.europa.eu/resource/cellar/f7c5f31d-7fbf-4245-9547-ddac7a0908cd.0017.03/DOC_1#ntr15-L_2006105PT.01000101-E0015);
+a) Os cidadãos da União, na acepção do [**►M5**](http://publications.europa.eu/resource/celex/32013R0610) artigo 20.º, n.º 1,**◄** do Tratado, bem como os nacionais de países terceiros membros da família de um cidadão da União que exerça o seu direito à livre circulação no território da União Europeia, tal como referidos na Directiva 2004/38/CE, do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, relativa ao direito de livre circulação e residência dos cidadãos da União e dos membros das suas famílias no território dos Estados-Membros ([^15^](http://publications.europa.eu/resource/cellar/e28df596-c3b6-4afd-915e-cf8674657881.0018.03/DOC_17#E0015));
 
-b) Os nacionais de países terceiros e membros das suas famílias, independentemente da sua nacionalidade que, por força de acordos celebrados entre a Comunidade e os seus Estados-Membros, por um lado, e esses países terceiros, por outro, beneficiem de direitos em matéria de livre circulação equivalentes aos dos cidadãos da União;
+b) Os nacionais de países terceiros e membros das suas famílias, independentemente da sua nacionalidade que, por força de acordos celebrados entre a [**►M5**](http://publications.europa.eu/resource/celex/32013R0610) União**◄** e os seus Estados-Membros, por um lado, e esses países terceiros, por outro, beneficiem de direitos em matéria de livre circulação equivalentes aos dos cidadãos da União;
 
-6. «Nacional de país terceiro», qualquer pessoa que não seja cidadão da União na acepção do n.º 1 do artigo 17.º do Tratado nem seja abrangida pelo ponto 5 do presente artigo;
+6. «Nacional de país terceiro», qualquer pessoa que não seja cidadão da União na acepção do [**►M5**](http://publications.europa.eu/resource/celex/32013R0610) artigo 20.º, n.º 1,**◄** do Tratado nem seja abrangida pelo ponto 5 do presente artigo;
 
 7. «Pessoa indicada para efeitos de não admissão», qualquer nacional de país terceiro indicado no Sistema de Informação Schengen («SIS») nos termos e para efeitos do disposto no artigo 96.º da Convenção de Schengen;
 
 8. «Ponto de passagem de fronteira», qualquer ponto de passagem autorizado pelas autoridades competentes para a passagem das fronteiras externas;
+
+8-A. «Ponto de passagem de fronteira partilhado», um ponto de passagem de fronteira situado no território de um Estado-Membro ou no território de um país terceiro, em que os guardas de fronteira do Estado-Membro e os guardas de fronteira do país terceiro efetuam controlos de entrada e saída, um após o outro, nos termos do direito nacional e ao abrigo de um acordo bilateral;
 
 9. «Controlo fronteiriço», a actividade que é exercida numa fronteira, nos termos e para efeitos do presente regulamento, unicamente com base na intenção ou no acto de passar essa fronteira, independentemente de qualquer outro motivo, e que consiste nos controlos de fronteira e a vigilância de fronteiras;
 
@@ -40,16 +42,22 @@ b) Os nacionais de países terceiros e membros das suas famílias, independentem
 
 14. «Transportador», qualquer pessoa singular ou colectiva que assegure, a título profissional, o transporte de pessoas;
 
-15. «Título de residência»: a) Todos os títulos de residência emitidos pelos Estados-Membros em conformidade com o modelo uniforme de título de residência estabelecido pelo Regulamento (CE) n.º 1030/2002 do Conselho, de 13 de Junho de 2002, que estabelece um modelo uniforme de título de residência para os nacionais de países terceiros [([^16])](http://publications.europa.eu/resource/cellar/f7c5f31d-7fbf-4245-9547-ddac7a0908cd.0017.03/DOC_1#ntr16-L_2006105PT.01000101-E0016); b) Todos os outros documentos emitidos por um Estado-Membro a nacionais de países terceiros concedendo a estes autorização para permanecerem ou regressarem ao seu território, com excepção dos títulos temporários emitidos na pendência da análise de um primeiro pedido de título de residência na acepção da alínea a), ou de um pedido de asilo;
+15. «Título de residência»:
 
-a) Todos os títulos de residência emitidos pelos Estados-Membros em conformidade com o modelo uniforme de título de residência estabelecido pelo Regulamento (CE) n.º 1030/2002 do Conselho, de 13 de Junho de 2002, que estabelece um modelo uniforme de título de residência para os nacionais de países terceiros [([^16])](http://publications.europa.eu/resource/cellar/f7c5f31d-7fbf-4245-9547-ddac7a0908cd.0017.03/DOC_1#ntr16-L_2006105PT.01000101-E0016);
+a) Todos os títulos de residência emitidos pelos Estados-Membros segundo o modelo uniforme estabelecido pelo Regulamento (CE) n.º 1030/2002 do Conselho, de 13 de junho de 2002, que estabelece um modelo uniforme de título de residência para os nacionais de países terceiros ([^16^](http://publications.europa.eu/resource/cellar/e28df596-c3b6-4afd-915e-cf8674657881.0018.03/DOC_17#E0016)), bem como os cartões de residência emitidos nos termos da Diretiva 2004/38/CE;
 
-b) Todos os outros documentos emitidos por um Estado-Membro a nacionais de países terceiros concedendo a estes autorização para permanecerem ou regressarem ao seu território, com excepção dos títulos temporários emitidos na pendência da análise de um primeiro pedido de título de residência na acepção da alínea a), ou de um pedido de asilo;
+b) Todos os outros documentos emitidos por um Estado-Membro a nacionais de países terceiros autorizando a sua permanência no seu território, desde que tenham sido objeto de notificação e publicação ulterior nos termos do artigo 34.º, com exceção:
+
+i) das autorizações temporárias emitidas enquanto se aguarda a análise de um primeiro pedido do título de residência a que se refere a alínea a), ou de um pedido de asilo, e
+
+ii) dos vistos emitidos pelos Estados-Membros segundo o modelo uniforme previsto pelo Regulamento (CE) n.º 1683/95 do Conselho, de 29 de maio de 1995, que estabelece um modelo-tipo de visto ([^17^](http://publications.europa.eu/resource/cellar/e28df596-c3b6-4afd-915e-cf8674657881.0018.03/DOC_17#E0017));
 
 16. «Navio de cruzeiro», um navio que efectua uma viagem segundo um itinerário pré-estabelecido, que inclui um programa de actividades turísticas nos vários portos, e que normalmente não embarca nem desembarca passageiros durante a viagem;
 
 17. «Navegação de recreio», a utilização de embarcações de recreio para efeitos desportivos ou turísticos;
 
 18. «Pesca costeira», as actividades de pesca efectuadas em embarcações que regressem diariamente, ou no prazo de 36 horas, a um porto situado no território de um Estado-Membro sem fazer escala em portos situados num país terceiro;
+
+18-A. «Trabalhador *offshore*», uma pessoa que trabalha numa instalação *offshore* localizada nas águas territoriais ou numa zona marítima de exploração económica exclusiva dos Estados-Membros definida pelo direito marítimo internacional, e que regressa periodicamente por via aérea ou marítima ao território dos Estados-Membros;
 
 19. «Ameaça para a saúde pública», qualquer doença de carácter potencialmente epidémico na acepção do Regulamento Sanitário Internacional da Organização Mundial da Saúde, e outras doenças infecciosas ou parasíticas contagiosas, se estiverem sujeitas a disposições de protecção aplicáveis a nacionais dos Estados-Membros.

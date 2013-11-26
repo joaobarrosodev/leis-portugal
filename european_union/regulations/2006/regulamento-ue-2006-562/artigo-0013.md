@@ -14,6 +14,6 @@ Sem prejuízo de uma eventual compensação concedida nos termos do direito naci
 
 4. Os guardas de fronteira asseguram que o nacional de país terceiro a quem tenha sido recusada a entrada não entre no território do Estado-Membro em causa.
 
-5. Os Estados-Membros recolhem estatísticas sobre o número de pessoas a quem tenha sido recusada a entrada, sobre os motivos da recusa, a nacionalidade das pessoas cuja entrada tenha sido recusada e o tipo de fronteira (terrestre, aérea ou marítima) em que lhes foi recusada a entrada. Os Estados-Membros transmitem essas estatísticas à Comissão, uma vez por ano. A Comissão publica, de dois em dois anos, uma compilação das estatísticas fornecidas pelos Estados-Membros.
+5. Os Estados-Membros recolhem estatísticas sobre o número de pessoas às quais tenha sido recusada a entrada, sobre os motivos da recusa, sobre a nacionalidade das pessoas cuja entrada tenha sido recusada e sobre o tipo de fronteira (terrestre, aérea ou marítima) em que lhes foi recusada a entrada, e apresentam-nas anualmente à Comissão (Eurostat) nos termos do Regulamento (CE) n.º 862/2007 do Parlamento Europeu e do Conselho, de 11 de julho de 2007, relativo às estatísticas comunitárias sobre migração e proteção internacional ([^23^](http://publications.europa.eu/resource/cellar/e28df596-c3b6-4afd-915e-cf8674657881.0018.03/DOC_17#E0023)).
 
 6. As regras pormenorizadas relativas à recusa de entrada figuram na parte A do anexo V.

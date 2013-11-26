@@ -1,11 +1,11 @@
-###### Artigo 33.º — Comité
+###### Artigo 33.º — Exercício da delegação
 
-1. A Comissão é assistida por um Comité, a seguir designado «Comité».
+1. O poder de adotar atos delegados é conferido à Comissão nas condições estabelecidas no presente artigo.
 
-2. Sempre que se faça referência ao presente número, são aplicáveis os artigos 5.º e 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no seu artigo 8.º, desde que as medidas de execução adoptadas nestes termos não alterem as disposições essenciais do presente regulamento.
+2. O poder de adotar atos delegados referido no artigo 12.º, n.º 5, e no artigo 32.º é conferido à Comissão por prazo indeterminado, a partir de 19 de julho de 2013.
 
-O prazo previsto no n.º 6 do artigo 5.º da Decisão 1999/468/CE é de três meses.
+3. A delegação de poderes referida no artigo 12.º, n.º 5, e no artigo 32.º pode ser revogada em qualquer momento pelo Parlamento Europeu ou pelo Conselho. A decisão de revogação põe termo à delegação dos poderes nela especificados. A decisão de revogação produz efeitos a partir do dia seguinte ao da sua publicação no *Jornal Oficial da União Europeia* ou de uma data posterior nela especificada. A decisão de revogação não afeta os atos delegados já em vigor.
 
-3. O Comité aprova o seu regulamento interno.
+4. Assim que adotar um ato delegado, a Comissão notifica-o simultaneamente ao Parlamento Europeu e ao Conselho.
 
-4. Sem prejuízo das medidas de execução já adoptadas, a aplicação do disposto no presente regulamento no que se refere à adopção de normas e decisões técnicas nos termos do n.º 2 é suspensa quatro anos após a entrada em vigor do presente regulamento. Sob proposta da Comissão, o Parlamento Europeu e o Conselho podem prorrogar a vigência das disposições em causa nos termos do artigo 251.º do Tratado, devendo, para esse efeito, reapreciá-las antes do termo do referido prazo de quatro anos.
+5. Os actos delegados adotados nos termos do artigo 12.º, n.º 5, e do artigo 32.º só entram em vigor se não tiverem sido formuladas objeções pelo Parlamento Europeu ou pelo Conselho no prazo de dois meses a contar da notificação desse ato ao Parlamento Europeu e ao Conselho, ou se, antes do termo desse prazo, o Parlamento Europeu e o Conselho tiverem informado a Comissão de que não têm objeções a formular. O referido prazo é prorrogado por dois meses por iniciativa do Parlamento Europeu ou do Conselho.

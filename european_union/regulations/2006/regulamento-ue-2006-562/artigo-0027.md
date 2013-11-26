@@ -1,3 +1,3 @@
-###### Artigo 27.º — Informação ao Parlamento Europeu
+###### Artigo 27.º — Informação do Parlamento Europeu e do Conselho
 
-O Estado-Membro em questão ou, se for esse o caso, o Conselho informam o Parlamento Europeu o mais rapidamente possível das medidas adoptadas ao abrigo dos artigos 24.º, 25.º e 26.º A partir do terceiro prolongamento consecutivo nos termos do artigo 26.º, o Estado-Membro em questão apresenta ao Parlamento Europeu, se este o solicitar, um relatório sobre a necessidade de controlo nas fronteiras internas.
+A Comissão e o(s) Estado(s)-Membro(s) em causa informam o Parlamento Europeu e o Conselho, o mais rapidamente possível, de quaisquer razões suscetíveis de desencadear a aplicação dos artigos 19.º-A e 23.º a 26.º-A.

@@ -14,4 +14,6 @@ Para além das indicações referidas nas alíneas a) e b), pode ser dado ao nac
 
 Os Estados-Membros informam os restantes Estados-Membros, a Comissão e o Secretariado-Geral do Conselho sobre as respectivas práticas nacionais no que respeita às indicações referidas no presente artigo.
 
-3. Caso não seja ilidida a presunção a que se refere o n.º 1, o nacional de país terceiro pode ser expulso pelas autoridades competentes do território do Estado-Membro em questão.
+3. Caso não seja ilidida a presunção a que se refere o n.º 1, o nacional do país terceiro pode ser repatriado nos termos da Diretiva 2008/115/CE do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008, relativa a normas e procedimentos comuns nos Estados-Membros para o regresso de nacionais de países terceiros em situação irregular ([^22^](http://publications.europa.eu/resource/cellar/e28df596-c3b6-4afd-915e-cf8674657881.0018.03/DOC_17#E0022)), e do direito nacional que dê cumprimento a essa diretiva.
+
+4. As disposições pertinentes dos n.^os^ 1 e 2 aplicam-se, com as necessárias adaptações, na falta do carimbo de saída.
