@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2013-11-06 | Diretiva 2013/50/UE do Parlamento Europeu e do Conselho, de 22 de outubro de 2013 |
+| 2013-11-26 | leis-portugal (ato por identificar) |
