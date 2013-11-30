@@ -32,6 +32,10 @@ e) Largura máxima das estruturas elevatórias ou patins - 1,5 cm na parte anter
 
 f) O espaçamento entre barras é de 27 mm para a captura dirigida à amêijola, de 12 mm para a captura dirigida à amêijoa-branca e pé-de-burrinho, 8 mm para a captura dirigida à conquilha e 9 mm para a captura dirigida à navalha e longueirão, com uma tolerância de (mais ou menos) 0,5 mm, desde que, em média, em cada uma das faces da grelha, não seja ultrapassado o valor aqui fixado para o espaçamento entre barras.
 
+7 - Na parte posterior da grelha metálica a que se refere o número anterior pode ser colocado um saco de rede desde que a malhagem mínima, em função das espécies a que se destina, esteja conforme o disposto no n.º 5.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 349/2013 - Diário da República n.º 232/2013, Série I de 2013-11-29](https://diariodarepublica.pt/dr/detalhe/portaria/349-2013-484165), em vigor a partir de 2013-11-30
+
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 769/2006 - Diário da República n.º 151/2006, Série I de 2006-08-07](https://diariodarepublica.pt/dr/detalhe/portaria/769-2006-538633), em vigor a partir de 2006-08-12
 
 > Alterado pelo/a [Portaria n.º 1423-B/2003 - Diário da República n.º 301/2003, 3º Suplemento, Série I-B de 2003-12-31](https://diariodarepublica.pt/dr/detalhe/portaria/1423-b-2003-302512), em vigor a partir de 2004-01-01
