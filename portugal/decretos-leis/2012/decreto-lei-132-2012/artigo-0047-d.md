@@ -1,0 +1,11 @@
+###### Artigo 47.º-D — Identificação dos docentes
+
+A identificação dos docentes a quem se aplicam os procedimentos da mobilidade obedece às seguintes regras:
+
+a) Havendo no agrupamento de escolas ou escola não agrupada mais docentes interessados na mobilidade que os necessários, os candidatos são identificados por ordem decrescente da graduação profissional;
+
+b) Havendo no agrupamento de escolas ou escola não agrupada um número insuficiente de docentes interessados na mobilidade, os docentes são identificados por ordem crescente da sua graduação profissional.
+
+c) Na identificação dos docentes de quadro de zona pedagógica aplica-se o disposto nas alíneas anteriores, considerando a lista de graduação por quadro de zona pedagógica.
+
+> Aditado pelo/a Artigo 42.º do/a [Lei n.º 80/2013 - Diário da República n.º 231/2013, Série I de 2013-11-28](https://diariodarepublica.pt/dr/detalhe/lei/80-2013-484160), em vigor a partir de 2013-12-01

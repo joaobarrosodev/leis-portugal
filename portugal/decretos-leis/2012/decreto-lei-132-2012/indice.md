@@ -132,7 +132,37 @@
 
 [Artigo 47.º — Procedimento da permuta](artigo-0047.md)
 
-#### Secção III — Normas transitórias
+#### Secção III — Mobilidade por iniciativa da Administração
+
+> Aditado pelo/a Artigo 43.º do/a [Lei n.º 80/2013 - Diário da República n.º 231/2013, Série I de 2013-11-28](https://diariodarepublica.pt/dr/detalhe/lei/80-2013-484160), em vigor a partir de 2013-12-01
+
+[Artigo 47.º-A — Natureza](artigo-0047-a.md)
+
+[Artigo 47.º-B — Âmbito de aplicação](artigo-0047-b.md)
+
+[Artigo 47.º-C — Âmbito geográfico](artigo-0047-c.md)
+
+[Artigo 47.º-D — Identificação dos docentes](artigo-0047-d.md)
+
+[Artigo 47.º-E — Manifestação de preferências](artigo-0047-e.md)
+
+[Artigo 47.º-F — Procedimentos](artigo-0047-f.md)
+
+#### Secção IV — Requalificação
+
+> Nota: [Artigo 44.º, Lei n.º 80/2013 - Diário da República n.º 231/2013, Série I de 2013-11-28](https://diariodarepublica.pt/dr/detalhe/lei/80-2013-484160) O regime de requalificação, na redação dada pela Lei n.º 80/2013, de 28 de novembro, é aplicado aos docentes a partir do ano escolar de 2014-2015.
+
+> Aditado pelo/a Artigo 43.º do/a [Lei n.º 80/2013 - Diário da República n.º 231/2013, Série I de 2013-11-28](https://diariodarepublica.pt/dr/detalhe/lei/80-2013-484160), em vigor a partir de 2013-12-01
+
+[Artigo 47.º-G — Requalificação](artigo-0047-g.md)
+
+[Artigo 47.º-H — Contagem do prazo](artigo-0047-h.md)
+
+[Artigo 47.º-I — Regime supletivo](artigo-0047-i.md)
+
+#### Secção V — Normas transitórias
+
+> Alterado pelo/a Artigo 43.º do/a [Lei n.º 80/2013 - Diário da República n.º 231/2013, Série I de 2013-11-28](https://diariodarepublica.pt/dr/detalhe/lei/80-2013-484160), em vigor a partir de 2013-12-01
 
 [Artigo 48.º — Consolidação da mobilidade](artigo-0048.md)
 
