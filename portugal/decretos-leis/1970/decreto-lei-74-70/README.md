@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1993-08-14 | Decreto-Lei n.º 275-A/93 |
 | 2000-05-01 | Decreto-Lei n.º 503/99 |
 | 2008-01-01 | Lei n.º 67-A/2007 |
+| 2013-12-01 | Lei n.º 80/2013 |
