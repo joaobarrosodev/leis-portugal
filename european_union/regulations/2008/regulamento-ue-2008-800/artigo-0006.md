@@ -10,7 +10,7 @@ c) Auxílios em matéria de consultoria a favor das PME: 2 milhões de euros por
 
 d) Auxílios a favor da participação de PME em feiras: 2 milhões de euros por empresa e por projecto;
 
-e) Auxílios a favor de projectos de investigação e desenvolvimento e de estudos de viabilidade: i) 20 milhões de euros por empresa e por projecto/estudo de viabilidade, se o projecto consistir predominantemente em investigação fundamental; ii) 10 milhões de euros por empresa e por projecto/estudo de viabilidade, se o projecto consistir predominantemente em investigação industrial; iii) 7,5 milhões de euros por empresa e por projecto/estudo de viabilidade, para todos os outros projectos; iv) Se se tratar de um projecto EUREKA, os montantes previstos nos pontos i), ii) e iii) serão duplicados.
+e) Auxílios a favor de projectos de investigação e desenvolvimento e de estudos de viabilidade:
 
 i) 20 milhões de euros por empresa e por projecto/estudo de viabilidade, se o projecto consistir predominantemente em investigação fundamental;
 

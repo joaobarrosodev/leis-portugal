@@ -8,7 +8,7 @@ a) Os auxílios incluídos em subvenções e em bonificações de taxas de juro;
 
 b) Os auxílios incluídos em empréstimos, desde que o equivalente-subvenção bruto tenha sido calculado com base nas taxas de referência prevalecentes na data da sua concessão;
 
-c) Os auxílios incluídos em regimes de garantias: i) Desde que a metodologia destinada a calcular o equivalente-subvenção bruto das garantias tenha sido aceite na sequência da sua notificação à Comissão, no contexto da aplicação do presente regulamento e do Regulamento (CE) n.º 1628/2006, e a metodologia aprovada abranja expressamente o tipo de garantias e de operações subjacentes em causa; ou ii) Sempre que o beneficiário seja uma pequena ou média empresa e o equivalente-subvenção bruto tenha sido calculado com base nos prémios de limiar de segurança estabelecidos na Comunicação da Comissão relativa à aplicação dos artigos 87.º e 88.º do Tratado CE aos auxílios estatais sob forma de garantias;
+c) Os auxílios incluídos em regimes de garantias:
 
 i) Desde que a metodologia destinada a calcular o equivalente-subvenção bruto das garantias tenha sido aceite na sequência da sua notificação à Comissão, no contexto da aplicação do presente regulamento e do Regulamento (CE) n.º 1628/2006, e a metodologia aprovada abranja expressamente o tipo de garantias e de operações subjacentes em causa; ou
 

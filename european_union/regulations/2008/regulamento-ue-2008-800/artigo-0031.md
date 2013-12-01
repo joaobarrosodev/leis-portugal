@@ -28,15 +28,15 @@ No caso de auxílios concedidos a um projecto de investigação e desenvolviment
 
 a) Quando o auxílio é concedido a PME, a intensidade do auxílio pode ser majorada em 10 pontos percentuais para as médias empresas e em 20 pontos percentuais para as pequenas empresas; e
 
-b) Pode ser acrescentado um prémio de 15 pontos percentuais, até uma intensidade máxima de auxílio de 80 % dos custos elegíveis, se: i) O projecto implicar uma cooperação efectiva entre pelo menos duas empresas independentes uma da outra e estiverem preenchidas as condições seguintes: — nenhuma empresa individual suportar por si só mais de 70 % dos custos elegíveis do projecto de cooperação; — o projecto envolver uma cooperação com pelo menos uma PME ou for realizado em pelo menos dois Estados-Membros; ou ii) O projecto implicar uma cooperação efectiva entre uma empresa e um organismo de investigação e estiverem satisfeitas as condições seguintes: — o organismo de investigação suporta pelo menos 10 % dos custos elegíveis do projecto; e — o organismo de investigação tem o direito de publicar os resultados dos projectos de investigação, na medida em que resultem da investigação realizada por esse organismo; ou iii) No caso da investigação industrial, os resultados do projecto forem amplamente divulgados através de conferências técnicas e científicas ou mediante a sua publicação em revistas científicas ou técnicas ou armazenados em repositórios de acesso livre (bases de dados às quais seja facultado gratuitamente o acesso por parte do público em geral), ou através de programas informáticos gratuitos ou públicos.
+b) Pode ser acrescentado um prémio de 15 pontos percentuais, até uma intensidade máxima de auxílio de 80 % dos custos elegíveis, se:
 
-i) O projecto implicar uma cooperação efectiva entre pelo menos duas empresas independentes uma da outra e estiverem preenchidas as condições seguintes: — nenhuma empresa individual suportar por si só mais de 70 % dos custos elegíveis do projecto de cooperação; — o projecto envolver uma cooperação com pelo menos uma PME ou for realizado em pelo menos dois Estados-Membros; ou
+i) O projecto implicar uma cooperação efectiva entre pelo menos duas empresas independentes uma da outra e estiverem preenchidas as condições seguintes:
 
 — nenhuma empresa individual suportar por si só mais de 70 % dos custos elegíveis do projecto de cooperação;
 
 — o projecto envolver uma cooperação com pelo menos uma PME ou for realizado em pelo menos dois Estados-Membros; ou
 
-ii) O projecto implicar uma cooperação efectiva entre uma empresa e um organismo de investigação e estiverem satisfeitas as condições seguintes: — o organismo de investigação suporta pelo menos 10 % dos custos elegíveis do projecto; e — o organismo de investigação tem o direito de publicar os resultados dos projectos de investigação, na medida em que resultem da investigação realizada por esse organismo; ou
+ii) O projecto implicar uma cooperação efectiva entre uma empresa e um organismo de investigação e estiverem satisfeitas as condições seguintes:
 
 — o organismo de investigação suporta pelo menos 10 % dos custos elegíveis do projecto; e
 

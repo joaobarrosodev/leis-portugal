@@ -8,21 +8,19 @@ A COMISSÃO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia,
 
-Tendo em conta o Regulamento (CE) n.º 994/98 do Conselho, de 7 de Maio de 1998, relativo à aplicação dos artigos 92.º e 93.º do Tratado que institui a Comunidade Europeia a determinadas categorias de auxílios estatais horizontais [([^1])](http://publications.europa.eu/resource/cellar/b1e24aa4-d04e-4593-b587-09df9e505275.0018.02/DOC_1#ntr1-L_2008214PT.01000301-E0001), e, nomeadamente, as alíneas a) e b) do n.º 1 do seu artigo 1.º,
+Tendo em conta o Regulamento (CE) n.º 994/98 do Conselho, de 7 de Maio de 1998, relativo à aplicação dos artigos 92.º e 93.º do Tratado que institui a Comunidade Europeia a determinadas categorias de auxílios estatais horizontais ([^1^](http://publications.europa.eu/resource/cellar/d7a5281e-bd42-41ab-94f5-37235be20ed4.0019.03/DOC_1#E0001)), e, nomeadamente, as alíneas a) e b) do n.º 1 do seu artigo 1.º,
 
-Após publicação do projecto do presente regulamento [([^2])](http://publications.europa.eu/resource/cellar/b1e24aa4-d04e-4593-b587-09df9e505275.0018.02/DOC_1#ntr2-L_2008214PT.01000301-E0002),
+Após publicação do projecto do presente regulamento ([^2^](http://publications.europa.eu/resource/cellar/d7a5281e-bd42-41ab-94f5-37235be20ed4.0019.03/DOC_1#E0002)),
 
 Após consulta do Comité Consultivo em matéria de auxílios estatais,
 
-Considerando o seguinte:
-
 (1) O Regulamento (CE) n.º 994/98 confere poderes à Comissão para declarar, em conformidade com o disposto no artigo 87.º do Tratado, que, em certas condições, os auxílios a pequenas e médias empresas («PME»), os auxílios à investigação e desenvolvimento, os auxílios à protecção do ambiente, os auxílios ao emprego e à formação, bem como os auxílios que respeitem o mapa aprovado pela Comissão relativamente a cada Estado-Membro com vista à concessão de auxílios com finalidade regional são compatíveis com o mercado comum e não estão sujeitos à obrigação de notificação estabelecida no n.º 3 do artigo 88.º do Tratado.
 
-(2) A Comissão aplicou os artigos 87.º e 88.º do Tratado em inúmeras decisões e adquiriu experiência suficiente para definir critérios de compatibilidade gerais no que diz respeito aos auxílios a favor das PME, sob forma de auxílios ao investimento nas regiões assistidas e fora destas, sob forma de programas de capital de risco e a favor da investigação, desenvolvimento e inovação, nomeadamente no quadro da aplicação do Regulamento (CE) n.º 70/2001 da Comissão, de 12 de Janeiro de 2001, relativo à aplicação dos artigos 87.º e 88.º do Tratado CE aos auxílios estatais a favor das pequenas e médias empresas [([^3])](http://publications.europa.eu/resource/cellar/b1e24aa4-d04e-4593-b587-09df9e505275.0018.02/DOC_1#ntr3-L_2008214PT.01000301-E0003), e, no que respeita à extensão do âmbito de aplicação desse regulamento por forma a incluir os auxílios à investigação e desenvolvimento, da aplicação do Regulamento (CE) n.º 364/2004, de 25 de Fevereiro de 2004, que altera o Regulamento (CE) n.º 70/2001 [([^4])](http://publications.europa.eu/resource/cellar/b1e24aa4-d04e-4593-b587-09df9e505275.0018.02/DOC_1#ntr4-L_2008214PT.01000301-E0004), da aplicação da Comunicação da Comissão sobre os auxílios estatais e o capital de risco [([^5])](http://publications.europa.eu/resource/cellar/b1e24aa4-d04e-4593-b587-09df9e505275.0018.02/DOC_1#ntr5-L_2008214PT.01000301-E0005) e das Orientações comunitárias relativas aos auxílios estatais e capital de risco a pequenas e médias empresas [([^6])](http://publications.europa.eu/resource/cellar/b1e24aa4-d04e-4593-b587-09df9e505275.0018.02/DOC_1#ntr6-L_2008214PT.01000301-E0006), bem como da aplicação do Enquadramento comunitário dos auxílios estatais à investigação e desenvolvimento e à inovação [([^7])](http://publications.europa.eu/resource/cellar/b1e24aa4-d04e-4593-b587-09df9e505275.0018.02/DOC_1#ntr7-L_2008214PT.01000301-E0007).
+(2) A Comissão aplicou os artigos 87.º e 88.º do Tratado em inúmeras decisões e adquiriu experiência suficiente para definir critérios de compatibilidade gerais no que diz respeito aos auxílios a favor das PME, sob forma de auxílios ao investimento nas regiões assistidas e fora destas, sob forma de programas de capital de risco e a favor da investigação, desenvolvimento e inovação, nomeadamente no quadro da aplicação do Regulamento (CE) n.º 70/2001 da Comissão, de 12 de Janeiro de 2001, relativo à aplicação dos artigos 87.º e 88.º do Tratado CE aos auxílios estatais a favor das pequenas e médias empresas ([^3^](http://publications.europa.eu/resource/cellar/d7a5281e-bd42-41ab-94f5-37235be20ed4.0019.03/DOC_1#E0003)), e, no que respeita à extensão do âmbito de aplicação desse regulamento por forma a incluir os auxílios à investigação e desenvolvimento, da aplicação do Regulamento (CE) n.º 364/2004, de 25 de Fevereiro de 2004, que altera o Regulamento (CE) n.º 70/2001 ([^4^](http://publications.europa.eu/resource/cellar/d7a5281e-bd42-41ab-94f5-37235be20ed4.0019.03/DOC_1#E0004)), da aplicação da Comunicação da Comissão sobre os auxílios estatais e o capital de risco ([^5^](http://publications.europa.eu/resource/cellar/d7a5281e-bd42-41ab-94f5-37235be20ed4.0019.03/DOC_1#E0005)) e das Orientações comunitárias relativas aos auxílios estatais e capital de risco a pequenas e médias empresas ([^6^](http://publications.europa.eu/resource/cellar/d7a5281e-bd42-41ab-94f5-37235be20ed4.0019.03/DOC_1#E0006)), bem como da aplicação do Enquadramento comunitário dos auxílios estatais à investigação e desenvolvimento e à inovação ([^7^](http://publications.europa.eu/resource/cellar/d7a5281e-bd42-41ab-94f5-37235be20ed4.0019.03/DOC_1#E0007)).
 
-(3) A Comissão adquiriu também experiência suficiente na aplicação dos artigos 87.º e 88.º do Tratado em matéria de auxílios à formação, auxílios ao emprego, auxílios à protecção do ambiente, auxílios à investigação e desenvolvimento e auxílios com finalidade regional, tanto no que diz respeito tanto às PME como às grandes empresas, nomeadamente no quadro da aplicação do Regulamento (CE) n.º 68/2001 da Comissão, de 12 de Janeiro de 2001, relativo à aplicação dos artigos 87.º e 88.º do Tratado CE aos auxílios à formação [([^8])](http://publications.europa.eu/resource/cellar/b1e24aa4-d04e-4593-b587-09df9e505275.0018.02/DOC_1#ntr8-L_2008214PT.01000301-E0008), do Regulamento (CE) n.º 2204/2002 da Comissão, de 12 de Dezembro de 2002, relativo à aplicação dos artigos 87.º e 88.º do Tratado CE aos auxílios estatais ao emprego [([^9])](http://publications.europa.eu/resource/cellar/b1e24aa4-d04e-4593-b587-09df9e505275.0018.02/DOC_1#ntr9-L_2008214PT.01000301-E0009), do Regulamento (CE) n.º 1628/2006 da Comissão, de 24 de Outubro de 2006, relativo à aplicação dos artigos 87.º e 88.º do Tratado aos auxílios estatais ao investimento com finalidade regional [([^10])](http://publications.europa.eu/resource/cellar/b1e24aa4-d04e-4593-b587-09df9e505275.0018.02/DOC_1#ntr10-L_2008214PT.01000301-E0010) do Enquadramento comunitário dos auxílios estatais à investigação e desenvolvimento [([^11])](http://publications.europa.eu/resource/cellar/b1e24aa4-d04e-4593-b587-09df9e505275.0018.02/DOC_1#ntr11-L_2008214PT.01000301-E0011), do Enquadramento comunitário dos auxílios estatais à investigação e desenvolvimento e à inovação, do Enquadramento comunitário dos auxílios estatais a favor do ambiente (2001) [([^12])](http://publications.europa.eu/resource/cellar/b1e24aa4-d04e-4593-b587-09df9e505275.0018.02/DOC_1#ntr12-L_2008214PT.01000301-E0012), do Enquadramento comunitário dos auxílios estatais a favor do ambiente (2008) [([^13])](http://publications.europa.eu/resource/cellar/b1e24aa4-d04e-4593-b587-09df9e505275.0018.02/DOC_1#ntr13-L_2008214PT.01000301-E0013) e das Orientações relativas aos auxílios estatais com finalidade regional para o período de 2007-2013 [([^14])](http://publications.europa.eu/resource/cellar/b1e24aa4-d04e-4593-b587-09df9e505275.0018.02/DOC_1#ntr14-L_2008214PT.01000301-E0014).
+(3) A Comissão adquiriu também experiência suficiente na aplicação dos artigos 87.º e 88.º do Tratado em matéria de auxílios à formação, auxílios ao emprego, auxílios à protecção do ambiente, auxílios à investigação e desenvolvimento e auxílios com finalidade regional, tanto no que diz respeito tanto às PME como às grandes empresas, nomeadamente no quadro da aplicação do Regulamento (CE) n.º 68/2001 da Comissão, de 12 de Janeiro de 2001, relativo à aplicação dos artigos 87.º e 88.º do Tratado CE aos auxílios à formação ([^8^](http://publications.europa.eu/resource/cellar/d7a5281e-bd42-41ab-94f5-37235be20ed4.0019.03/DOC_1#E0008)), do Regulamento (CE) n.º 2204/2002 da Comissão, de 12 de Dezembro de 2002, relativo à aplicação dos artigos 87.º e 88.º do Tratado CE aos auxílios estatais ao emprego ([^9^](http://publications.europa.eu/resource/cellar/d7a5281e-bd42-41ab-94f5-37235be20ed4.0019.03/DOC_1#E0009)), do Regulamento (CE) n.º 1628/2006 da Comissão, de 24 de Outubro de 2006, relativo à aplicação dos artigos 87.º e 88.º do Tratado aos auxílios estatais ao investimento com finalidade regional ([^10^](http://publications.europa.eu/resource/cellar/d7a5281e-bd42-41ab-94f5-37235be20ed4.0019.03/DOC_1#E0010)) do Enquadramento comunitário dos auxílios estatais à investigação e desenvolvimento ([^11^](http://publications.europa.eu/resource/cellar/d7a5281e-bd42-41ab-94f5-37235be20ed4.0019.03/DOC_1#E0011)), do Enquadramento comunitário dos auxílios estatais à investigação e desenvolvimento e à inovação, do Enquadramento comunitário dos auxílios estatais a favor do ambiente (2001) ([^12^](http://publications.europa.eu/resource/cellar/d7a5281e-bd42-41ab-94f5-37235be20ed4.0019.03/DOC_1#E0012)), do Enquadramento comunitário dos auxílios estatais a favor do ambiente (2008) ([^13^](http://publications.europa.eu/resource/cellar/d7a5281e-bd42-41ab-94f5-37235be20ed4.0019.03/DOC_1#E0013)) e das Orientações relativas aos auxílios estatais com finalidade regional para o período de 2007-2013 ([^14^](http://publications.europa.eu/resource/cellar/d7a5281e-bd42-41ab-94f5-37235be20ed4.0019.03/DOC_1#E0014)).
 
-(4) À luz desta experiência, é necessário adaptar algumas das condições estabelecidas nos Regulamentos (CE) n.^os^ 68/2001, 70/2001, 2204/2002 e 1628/2006. Por razões de simplificação e a fim de garantir um controlo mais eficaz dos auxílios por parte da Comissão, é conveniente substitui-los por um único regulamento. A simplificação deve resultar, nomeadamente, de um conjunto de definições harmonizadas comuns e das disposições horizontais comuns estabelecidas no Capítulo I do presente regulamento. A fim de garantir a coerência da legislação em matéria de auxílios estatais, as definições de auxílios e de regimes de auxílios devem ser idênticas às definições apresentadas para estas noções no Regulamento (CE) n.º 659/1999 do Conselho, de 22 de Março de 1999, que estabelece as regras de execução do artigo 93.º do Tratado CE [([^15])](http://publications.europa.eu/resource/cellar/b1e24aa4-d04e-4593-b587-09df9e505275.0018.02/DOC_1#ntr15-L_2008214PT.01000301-E0015). Tal simplificação afigura-se essencial para garantir que a Estratégia de Lisboa para o crescimento e o emprego produza resultados, especialmente para as PME.
+(4) À luz desta experiência, é necessário adaptar algumas das condições estabelecidas nos Regulamentos (CE) n.^os^ 68/2001, 70/2001, 2204/2002 e 1628/2006. Por razões de simplificação e a fim de garantir um controlo mais eficaz dos auxílios por parte da Comissão, é conveniente substitui-los por um único regulamento. A simplificação deve resultar, nomeadamente, de um conjunto de definições harmonizadas comuns e das disposições horizontais comuns estabelecidas no Capítulo I do presente regulamento. A fim de garantir a coerência da legislação em matéria de auxílios estatais, as definições de auxílios e de regimes de auxílios devem ser idênticas às definições apresentadas para estas noções no Regulamento (CE) n.º 659/1999 do Conselho, de 22 de Março de 1999, que estabelece as regras de execução do artigo 93.º do Tratado CE ([^15^](http://publications.europa.eu/resource/cellar/d7a5281e-bd42-41ab-94f5-37235be20ed4.0019.03/DOC_1#E0015)). Tal simplificação afigura-se essencial para garantir que a Estratégia de Lisboa para o crescimento e o emprego produza resultados, especialmente para as PME.
 
 (5) O presente regulamento deve isentar todos os auxílios que cumpram cumulativamente as condições nele previstas, bem como qualquer regime de auxílio, desde que os auxílios individuais susceptíveis de serem concedidos em aplicação do referido regime satisfaçam todas as condições mencionadas. A fim de garantir a transparência e um controlo mais eficaz dos auxílios, os regimes de auxílios individuais concedidos ao abrigo do presente regulamento devem incluir uma referência expressa à disposição aplicável do Capítulo II e à legislação nacional em que o auxílio individual assentou.
 
@@ -34,29 +32,29 @@ Considerando o seguinte:
 
 (9) O presente regulamento deve aplicar-se a praticamente todos os sectores. No sector da pesca e da aquicultura, o presente regulamento deve isentar apenas os auxílios nos domínios da investigação, desenvolvimento e inovação, os auxílios sob a forma de capital risco, os auxílios à formação e os auxílios a favor dos trabalhadores desfavorecidos e com deficiência.
 
-(10) No sector agrícola, tendo em conta as regras específicas aplicáveis à produção primária de produtos agrícolas, o presente regulamento deve isentar apenas os auxílios nos domínios da investigação e desenvolvimento, os auxílios sob a forma de capital risco, os auxílios à formação, os auxílios à protecção do ambiente e os auxílios a favor dos trabalhadores desfavorecidos e com deficiência, na medida em que estas categorias de auxílios não sejam abrangidas pelo Regulamento (CE) n.º 1857/2006 da Comissão, de 15 de Dezembro de 2006, relativo à aplicação dos artigos 87.º e 88.º do Tratado aos auxílios estatais a favor das pequenas e médias empresas que se dedicam à produção de produtos agrícolas e que altera o Regulamento (CE) n.º 70/2001 [([^16])](http://publications.europa.eu/resource/cellar/b1e24aa4-d04e-4593-b587-09df9e505275.0018.02/DOC_1#ntr16-L_2008214PT.01000301-E0016).
+(10) No sector agrícola, tendo em conta as regras específicas aplicáveis à produção primária de produtos agrícolas, o presente regulamento deve isentar apenas os auxílios nos domínios da investigação e desenvolvimento, os auxílios sob a forma de capital risco, os auxílios à formação, os auxílios à protecção do ambiente e os auxílios a favor dos trabalhadores desfavorecidos e com deficiência, na medida em que estas categorias de auxílios não sejam abrangidas pelo Regulamento (CE) n.º 1857/2006 da Comissão, de 15 de Dezembro de 2006, relativo à aplicação dos artigos 87.º e 88.º do Tratado aos auxílios estatais a favor das pequenas e médias empresas que se dedicam à produção de produtos agrícolas e que altera o Regulamento (CE) n.º 70/2001 ([^16^](http://publications.europa.eu/resource/cellar/d7a5281e-bd42-41ab-94f5-37235be20ed4.0019.03/DOC_1#E0016)).
 
 (11) Tendo em conta as semelhanças entre a transformação e a comercialização dos produtos agrícolas e não agrícolas, o presente regulamento deve aplicar-se à transformação e à comercialização dos produtos agrícolas, desde que sejam cumpridas determinadas condições.
 
 (12) Nem as actividades de preparação dos produtos para a primeira venda efectuadas nas explorações agrícolas, nem a primeira venda a revendedores ou a transformadores devem ser consideradas actividades de transformação ou de comercialização para efeitos do presente regulamento. A jurisprudência do Tribunal de Justiça das Comunidades Europeias estabeleceu que, a partir do momento em que a Comunidade tenha adoptado uma regulamentação que institua uma organização comum de mercado num determinado sector agrícola, os Estados-Membros devem abster-se de adoptar qualquer medida susceptível de impedir ou prejudicar essa organização. Por conseguinte, o presente regulamento não deve aplicar-se a auxílios cujo montante seja estabelecido com base no preço ou na quantidade de produtos adquiridos ou colocados no mercado, nem a auxílios que estejam associados a uma obrigação de partilha com produtores primários.
 
-(13) Tendo em conta o Regulamento (CE) n.º 1407/2002 do Conselho, de 23 de Julho de 2002, relativo aos auxílios estatais à indústria do carvão [([^17])](http://publications.europa.eu/resource/cellar/b1e24aa4-d04e-4593-b587-09df9e505275.0018.02/DOC_1#ntr17-L_2008214PT.01000301-E0017), o presente regulamento não deve também aplicar-se aos auxílios concedidos a actividades do sector do carvão, à excepção dos auxílios à formação, dos auxílios à investigação e desenvolvimento e à inovação e dos auxílios à protecção do ambiente.
+(13) Tendo em conta o Regulamento (CE) n.º 1407/2002 do Conselho, de 23 de Julho de 2002, relativo aos auxílios estatais à indústria do carvão ([^17^](http://publications.europa.eu/resource/cellar/d7a5281e-bd42-41ab-94f5-37235be20ed4.0019.03/DOC_1#E0017)), o presente regulamento não deve também aplicar-se aos auxílios concedidos a actividades do sector do carvão, à excepção dos auxílios à formação, dos auxílios à investigação e desenvolvimento e à inovação e dos auxílios à protecção do ambiente.
 
-(14) Quando um regime de auxílios com finalidade regional prossegue objectivos de natureza regional, mas visa sectores de actividade económica bem precisos, o objectivo e os efeitos prováveis do regime podem ser mais sectoriais do que horizontais. Por conseguinte, os regimes de auxílios com finalidade regional que visam sectores de actividade económica específicos, bem como os auxílios regionais concedidos a actividades dos sectores da siderurgia, da construção naval, tal como previsto na Comunicação da Comissão relativa à prorrogação do Enquadramento dos auxílios estatais à construção naval [([^18])](http://publications.europa.eu/resource/cellar/b1e24aa4-d04e-4593-b587-09df9e505275.0018.02/DOC_1#ntr18-L_2008214PT.01000301-E0018), e das fibras sintéticas, não devem ser abrangidos pela isenção de notificação. Contudo, o sector do turismo desempenha um importante papel nas economias nacionais e em geral tem um efeito particularmente positivo no desenvolvimento regional. Os regimes de auxílios com finalidade regional que visam actividades no sector do turismo devem, por conseguinte, ser isentos da obrigação de notificação.
+(14) Quando um regime de auxílios com finalidade regional prossegue objectivos de natureza regional, mas visa sectores de actividade económica bem precisos, o objectivo e os efeitos prováveis do regime podem ser mais sectoriais do que horizontais. Por conseguinte, os regimes de auxílios com finalidade regional que visam sectores de actividade económica específicos, bem como os auxílios regionais concedidos a actividades dos sectores da siderurgia, da construção naval, tal como previsto na Comunicação da Comissão relativa à prorrogação do Enquadramento dos auxílios estatais à construção naval ([^18^](http://publications.europa.eu/resource/cellar/d7a5281e-bd42-41ab-94f5-37235be20ed4.0019.03/DOC_1#E0018)), e das fibras sintéticas, não devem ser abrangidos pela isenção de notificação. Contudo, o sector do turismo desempenha um importante papel nas economias nacionais e em geral tem um efeito particularmente positivo no desenvolvimento regional. Os regimes de auxílios com finalidade regional que visam actividades no sector do turismo devem, por conseguinte, ser isentos da obrigação de notificação.
 
-(15) Os auxílios concedidos a empresas em dificuldade na acepção das Orientações comunitárias relativas aos auxílios estatais de emergência e à reestruturação a empresas em dificuldade [([^19])](http://publications.europa.eu/resource/cellar/b1e24aa4-d04e-4593-b587-09df9e505275.0018.02/DOC_1#ntr19-L_2008214PT.01000301-E0019) devem ser apreciados à luz das referidas orientações, a fim de evitar que estas sejam contornadas. Por conseguinte, os auxílio concedidos a essas empresas deverão ser excluídos do âmbito de aplicação do presente regulamento. A fim de reduzir a carga administrativa que pesa sobre os Estados-Membros, aquando da concessão de auxílios às PME abrangidos pelo presente regulamento, a definição do que é considerado uma empresa em dificuldade deve ser simplificada, face à definição utilizada no referido enquadramento. Além disso, as PME criadas há menos de três anos não devem, para efeitos do presente regulamento, ser consideradas empresas em dificuldade durante esse período, a menos que preencham os critérios estabelecidos no direito nacional para serem objecto de um processo colectivo de insolvência. Estas simplificações não devem prejudicar a classificação destas PME no que diz respeito a auxílios não abrangidos pelo presente regulamento nem a classificação de grandes empresas como empresas em dificuldade, ao abrigo do presente regulamento, que se mantêm sujeitas à definição completa enunciada no referido enquadramento.
+(15) Os auxílios concedidos a empresas em dificuldade na acepção das Orientações comunitárias relativas aos auxílios estatais de emergência e à reestruturação a empresas em dificuldade ([^19^](http://publications.europa.eu/resource/cellar/d7a5281e-bd42-41ab-94f5-37235be20ed4.0019.03/DOC_1#E0019)) devem ser apreciados à luz das referidas orientações, a fim de evitar que estas sejam contornadas. Por conseguinte, os auxílio concedidos a essas empresas deverão ser excluídos do âmbito de aplicação do presente regulamento. A fim de reduzir a carga administrativa que pesa sobre os Estados-Membros, aquando da concessão de auxílios às PME abrangidos pelo presente regulamento, a definição do que é considerado uma empresa em dificuldade deve ser simplificada, face à definição utilizada no referido enquadramento. Além disso, as PME criadas há menos de três anos não devem, para efeitos do presente regulamento, ser consideradas empresas em dificuldade durante esse período, a menos que preencham os critérios estabelecidos no direito nacional para serem objecto de um processo colectivo de insolvência. Estas simplificações não devem prejudicar a classificação destas PME no que diz respeito a auxílios não abrangidos pelo presente regulamento nem a classificação de grandes empresas como empresas em dificuldade, ao abrigo do presente regulamento, que se mantêm sujeitas à definição completa enunciada no referido enquadramento.
 
 (16) A Comissão deve garantir que os auxílios autorizados não alteram as condições das trocas comerciais numa medida contrária ao interesse comum. Por conseguinte, os auxílios concedidos a um beneficiário, objecto de uma injunção de recuperação na sequência de uma decisão da Comissão que declara auxílios ilegais e incompatíveis com o mercado comum, devem ser excluídos do âmbito de aplicação do presente regulamento. Os auxílios *ad hoc* pagos a um beneficiário desse tipo e os regimes de auxílios que não prevejam qualquer disposição que exclua expressamente esses beneficiários continuam a estar, por conseguinte, sujeitos à obrigação de notificação prevista no n.º 3 do artigo 88.º do Tratado. Essa disposição não deve prejudicar o princípio das expectativas legítimas dos beneficiários dos regimes de auxílios que não tenham sido objecto de uma injunção de recuperação.
 
 (17) A fim de garantir uma aplicação coerente das regras comunitárias relativas aos auxílios estatais e por razões de simplificação administrativa, é conveniente harmonizar as definições aplicáveis às diferentes categorias de auxílios abrangidas pelo presente regulamento.
 
-(18) Para efeitos de cálculo da intensidade do auxílio, os valores utilizados devem ser os valores anteriores a qualquer dedução fiscal ou de outros encargos. Para efeitos de cálculo das intensidades de auxílio, o valor dos auxílios desembolsáveis em várias prestações será o seu valor reportado ao momento da sua concessão. A taxa de juros a utilizar para efeitos de desconto e para o cálculo do montante do auxílio, que não assuma a forma de subvenção, será a taxa de referência aplicável no momento da concessão, tal como estabelecido na Comunicação da Comissão sobre a revisão do método de fixação das taxas de referência e de actualização [([^20])](http://publications.europa.eu/resource/cellar/b1e24aa4-d04e-4593-b587-09df9e505275.0018.02/DOC_1#ntr20-L_2008214PT.01000301-E0020).
+(18) Para efeitos de cálculo da intensidade do auxílio, os valores utilizados devem ser os valores anteriores a qualquer dedução fiscal ou de outros encargos. Para efeitos de cálculo das intensidades de auxílio, o valor dos auxílios desembolsáveis em várias prestações será o seu valor reportado ao momento da sua concessão. A taxa de juros a utilizar para efeitos de desconto e para o cálculo do montante do auxílio, que não assuma a forma de subvenção, será a taxa de referência aplicável no momento da concessão, tal como estabelecido na Comunicação da Comissão sobre a revisão do método de fixação das taxas de referência e de actualização ([^20^](http://publications.europa.eu/resource/cellar/d7a5281e-bd42-41ab-94f5-37235be20ed4.0019.03/DOC_1#E0020)).
 
 (19) Nos casos em que o auxílio é concedido sob a forma de isenções ou reduções de impostos futuros, sob reserva do respeito de uma determinada intensidade de auxílio definida em termos de equivalente-subvenção bruto, o valor descontado das parcelas de auxílio deve ser determinado com base nas taxas de referência aplicáveis nas diferentes datas em que os benefícios fiscais se tornarem efectivos. Nos casos em que o auxílio é concedido sob a forma de isenções ou reduções de impostos futuros, a taxa de referência aplicável e o montante exacto das parcelas de auxílio podem não ser previamente conhecidas. Nesse caso, os Estados-Membros devem fixar antecipadamente um limite máximo sobre o valor actualizado do auxílio no que diz respeito à intensidade do auxílio aplicável. Posteriormente, quando o montante da parcela do auxílio num determinado ano se tornar conhecido, o valor descontado pode efectuar-se com base na taxa de referência aplicável nesse momento. O valor descontado de cada parcela de auxílio deve ser deduzido do montante global do limite máximo.
 
 (20) Para efeitos de transparência, igualdade de tratamento e eficácia dos controlos, o presente regulamento só deve aplicar-se aos auxílios transparentes. Por «auxílio transparente» entende-se um auxílio relativamente ao qual seja possível calcular previamente e com precisão o equivalente-subvenção bruto sem que seja necessário realizar uma avaliação dos riscos. Os auxílios incluídos em empréstimos, em especial, devem ser considerados transparentes, quando o equivalente-subvenção bruto tenha sido calculado com base na taxa de referência tal como estabelecido na Comunicação da Comissão sobre a revisão do método de fixação das taxas de referência e de actualização. Os auxílios incluídos em medidas fiscais devem ser considerados transparentes, desde que as medidas prevejam um limite máximo que garanta a não superação do limiar aplicável. No caso de reduções de impostos ambientais não sujeitos a um limiar de notificação individual ao abrigo do presente regulamento, não é necessária a inclusão de um limite máximo para a medida ser considerada transparente.
 
-(21) Os auxílios que consistam em regimes de garantias devem ser considerados transparentes, quando o método de cálculo do equivalente-subvenção bruto tiver sido aprovado após a respectiva notificação à Comissão, bem como, no caso de auxílios ao investimento com finalidade regional, quando a Comissão tiver aprovado este método após a adopção do Regulamento (CE) n.º 1628/2006. A Comissão apreciará essas notificações com base na Comunicação da Comissão relativa à aplicação dos artigos 87.º e 88.º do Tratado CE aos auxílios estatais sob forma de garantias [([^21])](http://publications.europa.eu/resource/cellar/b1e24aa4-d04e-4593-b587-09df9e505275.0018.02/DOC_1#ntr21-L_2008214PT.01000301-E0021). Os auxílios que consistam em regimes de garantias devem também ser considerados transparentes, quando o beneficiário é uma PME e o equivalente-subvenção bruto tiver sido calculado com base nos prémios de limiar de segurança estabelecidos nos pontos 3.3 e 3.5 da referida comunicação.
+(21) Os auxílios que consistam em regimes de garantias devem ser considerados transparentes, quando o método de cálculo do equivalente-subvenção bruto tiver sido aprovado após a respectiva notificação à Comissão, bem como, no caso de auxílios ao investimento com finalidade regional, quando a Comissão tiver aprovado este método após a adopção do Regulamento (CE) n.º 1628/2006. A Comissão apreciará essas notificações com base na Comunicação da Comissão relativa à aplicação dos artigos 87.º e 88.º do Tratado CE aos auxílios estatais sob forma de garantias ([^21^](http://publications.europa.eu/resource/cellar/d7a5281e-bd42-41ab-94f5-37235be20ed4.0019.03/DOC_1#E0021)). Os auxílios que consistam em regimes de garantias devem também ser considerados transparentes, quando o beneficiário é uma PME e o equivalente-subvenção bruto tiver sido calculado com base nos prémios de limiar de segurança estabelecidos nos pontos 3.3 e 3.5 da referida comunicação.
 
 (22) Tendo em conta a dificuldade de calcular o equivalente-subvenção dos auxílios sob a forma de adiantamentos de fundos reembolsáveis, é conveniente que esses auxílios apenas sejam abrangidos pelo âmbito de aplicação do presente regulamento se o montante total dos adiantamentos reembolsáveis for inferior ao limiar de notificação individual aplicável e às intensidades máximas de auxílio previstas no presente regulamento.
 
@@ -76,7 +74,7 @@ Considerando o seguinte:
 
 (30) No que se refere aos auxílios destinados aos trabalhadores desfavorecidos ou com deficiência, considera-se que existe um efeito de incentivo quando a medida de auxílio em causa dá origem a um aumento líquido do número de trabalhadores desfavorecidos ou com deficiência contratados pela empresa em causa ou a custos adicionais relativos a instalações ou equipamento destinados a trabalhadores com deficiência. No caso de um beneficiário de um auxílio ao emprego de trabalhadores com deficiência sob forma de subvenções salariais ter já beneficiado de um auxílio deste tipo, que tenha satisfeito as condições estabelecidas no Regulamento (CE) n.º 2204/2002 ou tenha sido aprovado individualmente pela Comissão, presumir-se-á que a condição de um aumento líquido do número de trabalhadores com deficiência, que foi satisfeita para as medidas de auxílio pré-existentes, continuará a ser satisfeita para efeitos do presente regulamento.
 
-(31) As medidas de auxílio fiscais devem ser sujeitas a condições específicas no que diz respeito ao seu efeito de incentivo, tendo em conta o facto de serem concedidas com base em procedimentos diferentes dos que são seguidos para as outras categorias de auxílios. Presumir-se-á que as reduções de impostos ambientais que satisfaçam as condições previstas na Directiva 2003/96/CE do Conselho, de 27 de Outubro de 2003, que reestrutura o quadro comunitário de tributação dos produtos energéticos e da electricidade [([^22])](http://publications.europa.eu/resource/cellar/b1e24aa4-d04e-4593-b587-09df9e505275.0018.02/DOC_1#ntr22-L_2008214PT.01000301-E0022) e sejam abrangidas pelo presente regulamento têm um efeito de incentivo, tendo em conta o facto de estas taxas reduzidas contribuírem pelo menos indirectamente para uma melhoria da protecção do ambiente, permitindo a adopção ou a continuação do regime fiscal em causa na sua generalidade, incentivando desta forma as empresas sujeitas ao imposto ambiental a reduzirem o seu nível de poluição.
+(31) As medidas de auxílio fiscais devem ser sujeitas a condições específicas no que diz respeito ao seu efeito de incentivo, tendo em conta o facto de serem concedidas com base em procedimentos diferentes dos que são seguidos para as outras categorias de auxílios. Presumir-se-á que as reduções de impostos ambientais que satisfaçam as condições previstas na Directiva 2003/96/CE do Conselho, de 27 de Outubro de 2003, que reestrutura o quadro comunitário de tributação dos produtos energéticos e da electricidade ([^22^](http://publications.europa.eu/resource/cellar/d7a5281e-bd42-41ab-94f5-37235be20ed4.0019.03/DOC_1#E0022)) e sejam abrangidas pelo presente regulamento têm um efeito de incentivo, tendo em conta o facto de estas taxas reduzidas contribuírem pelo menos indirectamente para uma melhoria da protecção do ambiente, permitindo a adopção ou a continuação do regime fiscal em causa na sua generalidade, incentivando desta forma as empresas sujeitas ao imposto ambiental a reduzirem o seu nível de poluição.
 
 (32) Além disso, uma vez que se considera difícil estabelecer o efeito de incentivo dos auxílios *ad hoc* concedidos a grandes empresas, esta forma de auxílio deve ser excluída do âmbito de aplicação do presente regulamento. A Comissão analisará a existência desse efeito de incentivo no contexto da notificação do auxílio em causa, com base nos critérios estabelecidos nas orientações, enquadramentos ou outros instrumentos comunitários aplicáveis.
 
@@ -120,7 +118,7 @@ Considerando o seguinte:
 
 (52) No que se refere aos investimentos associados às centrais hidroeléctricas, é de referir que o seu impacto sobre o ambiente pode ser duplo. Apresentam indubitavelmente potencialidades em termos de redução das emissões de gás com efeito de estufa. Por outro lado, tais instalações podem ter igualmente um impacto negativo, por exemplo, a nível dos sistemas hídricos e da biodiversidade.
 
-(53) A fim da eliminar as disparidades que possam dar origem a distorções da concorrência e de facilitar a coordenação entre as diferentes iniciativas comunitárias e nacionais relativas às PME, bem como com uma preocupação de clareza administrativa e segurança jurídica, a definição de PME utilizada no presente regulamento deve basear-se na definição da Recomendação 2003/361/CE da Comissão, de 6 de Maio de 2003, relativa à definição de micro, pequenas e médias empresas [([^23])](http://publications.europa.eu/resource/cellar/b1e24aa4-d04e-4593-b587-09df9e505275.0018.02/DOC_1#ntr23-L_2008214PT.01000301-E0023).
+(53) A fim da eliminar as disparidades que possam dar origem a distorções da concorrência e de facilitar a coordenação entre as diferentes iniciativas comunitárias e nacionais relativas às PME, bem como com uma preocupação de clareza administrativa e segurança jurídica, a definição de PME utilizada no presente regulamento deve basear-se na definição da Recomendação 2003/361/CE da Comissão, de 6 de Maio de 2003, relativa à definição de micro, pequenas e médias empresas ([^23^](http://publications.europa.eu/resource/cellar/d7a5281e-bd42-41ab-94f5-37235be20ed4.0019.03/DOC_1#E0023)).
 
 (54) As PME desempenham um papel determinante na criação de emprego e, em termos mais gerais, representam um factor de estabilidade social e de dinamismo económico. Contudo, o seu desenvolvimento pode ser limitado pelas deficiências do mercado, o que as expõe a dificuldades específicas. As PME encontram frequentemente dificuldades no acesso a capitais próprios, ao capital de risco ou ao crédito, dadas as reticências de certos mercados financeiros em assumirem riscos e as garantias por vezes limitadas que estas empresas podem oferecer. Os seus limitados recursos podem igualmente restringir o seu acesso à informação, nomeadamente no que diz respeito às novas tecnologias e aos mercados potenciais. A fim de facilitar o desenvolvimento das actividades económicas das PME, o presente regulamento deve, por conseguinte, isentar algumas categorias de auxílios, quando estes são concedidos a favor de PME. Por conseguinte, justifica-se isentar esses auxílios da obrigação de notificação prévia e considerar que, para efeitos apenas da aplicação do presente regulamento, quando um beneficiário corresponde á definição de PME constante do presente regulamento, pode considerar-se que, quando o montante do auxílio não ultrapassa o limite máximo de notificação aplicável, a PME é limitada no seu desenvolvimento pelas dificuldades específicas provocadas pelas deficiências do mercado.
 
@@ -154,182 +152,65 @@ Considerando o seguinte:
 
 ADOPTOU O PRESENTE REGULAMENTO:
 
-| Capítulo I | DISPOSIÇÕES COMUNS | 14 |
-| --- | --- | --- |
-
-| Artigo 1.º | Âmbito de aplicação | 14 |
-| --- | --- | --- |
-
-| Artigo 2.º | Definições | 16 |
-| --- | --- | --- |
-
-| Artigo 3.º | Condições de isenção | 18 |
-| --- | --- | --- |
-
-| Artigo 4.º | Intensidade do auxílio e custos elegíveis | 18 |
-| --- | --- | --- |
-
-| Artigo 5.º | Transparência dos auxílios | 19 |
-| --- | --- | --- |
-
-| Artigo 6.º | Limiares de notificação individual | 19 |
-| --- | --- | --- |
-
-| Artigo 7.º | Cumulação | 20 |
-| --- | --- | --- |
-
-| Artigo 8.º | Efeito de incentivo | 20 |
-| --- | --- | --- |
-
-| Artigo 9.º | Transparência | 21 |
-| --- | --- | --- |
-
-| Artigo 10.º | Monitorização | 21 |
-| --- | --- | --- |
-
-| Artigo 11.º | Relatórios anuais | 22 |
-| --- | --- | --- |
-
-| Artigo 12.º | Condições específicas aplicáveis aos auxílios ao investimento | 22 |
-| --- | --- | --- |
-
-| Capítulo II | DISPOSIÇÕES ESPECÍFICAS APLICÁVEIS ÀS DIFERENTES CATEGORIAS DE AUXÍLIOS | 23 |
-| --- | --- | --- |
-
-| Secção 1 | Auxílios com finalidade regional | 23 |
-| --- | --- | --- |
-
-| Artigo 13.º | Auxílios com finalidade regional a favor do investimento e do emprego | 23 |
-| --- | --- | --- |
-
-| Artigo 14.º | Auxílios às pequenas empresas recentemente criadas | 24 |
-| --- | --- | --- |
-
-| Secção 2 | Auxílios ao investimento e ao emprego a favor das PME | 25 |
-| --- | --- | --- |
-
-| Artigo 15.º | Auxílios ao investimento e ao emprego a favor das PME | 25 |
-| --- | --- | --- |
-
-| Secção 3 | Auxílios a favor de mulheres empresárias | 25 |
-| --- | --- | --- |
-
-| Artigo 16.º | Auxílios concedidos a pequenas empresas recentemente criadas por mulheres empresárias | 25 |
-| --- | --- | --- |
-
-| Secção 4 | Auxílios à protecção do ambiente | 26 |
-| --- | --- | --- |
-
-| Artigo 17.º | Definições | 26 |
-| --- | --- | --- |
-
-| Artigo 18.º | Auxílios ao investimento que permitem às empresas superar as normas comunitárias em matéria de protecção do ambiente ou, na sua ausência, aumentar o nível de protecção do ambiente | 26 |
-| --- | --- | --- |
-
-| Artigo 19.º | Auxílios à aquisição de novos veículos de transporte que superem as normas comunitárias ou, na sua ausência, que melhorem o nível de protecção do ambiente | 27 |
-| --- | --- | --- |
-
-| Artigo 20.º | Auxílios à adaptação antecipada a futuras normas comunitárias a favor das PME | 28 |
-| --- | --- | --- |
-
-| Artigo 21.º | Auxílios ao investimento a favor de medidas de poupança de energia | 28 |
-| --- | --- | --- |
-
-| Artigo 22.º | Auxílios ao investimento no domínio do ambiente a favor da co-geração de elevada eficiência | 29 |
-| --- | --- | --- |
-
-| Artigo 23.º | Auxílios ao investimento no domínio do ambiente a favor da promoção da energia produzida a partir de fontes renováveis | 29 |
-| --- | --- | --- |
-
-| Artigo 24.º | Auxílios a favor de estudos ambientais | 29 |
-| --- | --- | --- |
-
-| Artigo 25.º | Auxílios sob a forma de reduções dos impostos ambientais | 29 |
-| --- | --- | --- |
-
-| Secção 5 | Auxílios em matéria de consultoria a favor de PME e auxílios à participação de PME em feiras | 30 |
-| --- | --- | --- |
-
-| Artigo 26.º | Auxílios em matéria de consultoria a favor das PME | 30 |
-| --- | --- | --- |
-
-| Artigo 27.º | Auxílios à participação de PME em feiras | 30 |
-| --- | --- | --- |
-
-| Secção 6 | Auxílios sob forma de capital de risco | 30 |
-| --- | --- | --- |
-
-| Artigo 28.º | Definições | 30 |
-| --- | --- | --- |
-
-| Artigo 29.º | Auxílios sob forma de capital de risco | 30 |
-| --- | --- | --- |
-
-| Secção 7 | Auxílios à investigação e desenvolvimento e inovação | 31 |
-| --- | --- | --- |
-
-| Artigo 30.º | Definições | 31 |
-| --- | --- | --- |
-
-| Artigo 31.º | Auxílios a projectos de investigação e desenvolvimento | 32 |
-| --- | --- | --- |
-
-| Artigo 32.º | Auxílio para estudos de viabilidade técnica | 33 |
-| --- | --- | --- |
-
-| Artigo 33.º | Auxílios destinados a cobrir as despesas de direitos de propriedade industrial das PME | 33 |
-| --- | --- | --- |
-
-| Artigo 34.º | Auxílios à investigação e desenvolvimento nos sectores agrícola e das pescas | 33 |
-| --- | --- | --- |
-
-| Artigo 35.º | Auxílios a jovens empresas inovadoras | 34 |
-| --- | --- | --- |
-
-| Artigo 36.º | Auxílios para serviços de consultoria em inovação e para serviços de apoio à inovação | 34 |
-| --- | --- | --- |
-
-| Artigo 37.º | Auxílios para a contratação de pessoal altamente qualificado | 34 |
-| --- | --- | --- |
-
-| Secção 8 | Auxílios à formação | 35 |
-| --- | --- | --- |
-
-| Artigo 38.º | Definições | 35 |
-| --- | --- | --- |
-
-| Artigo 39.º | Auxílios à formação | 35 |
-| --- | --- | --- |
-
-| Secção 9 | Auxílios a favor de trabalhadores desfavorecidos e com deficiência | 36 |
-| --- | --- | --- |
-
-| Artigo 40.º | Auxílios à contratação de trabalhadores desfavorecidos sob a forma de subvenções salariais | 36 |
-| --- | --- | --- |
-
-| Artigo 41.º | Auxílios à contratação de trabalhadores com deficiência sob a forma de subvenções salariais | 36 |
-| --- | --- | --- |
-
-| Artigo 42.º | Auxílios sob a forma de compensação dos custos adicionais decorrentes do emprego de trabalhadores com deficiência | 36 |
-| --- | --- | --- |
-
-| Capítulo III | DISPOSIÇÕES FINAIS | 37 |
-| --- | --- | --- |
-
-| Artigo 43.º | Revogação | 37 |
-| --- | --- | --- |
-
-| Artigo 44.º | Disposições transitórias | 37 |
-| --- | --- | --- |
-
-| Artigo 45.º | Entrada em vigor e aplicabilidade | 37 |
-| --- | --- | --- |
-
-| Anexo I | Definição de PME | 38 |
-| --- | --- | --- |
-
-| Anexo II | Modelo para a apresentação do resumo de informações relativas aos auxílios à investigação e desenvolvimento abrangidos pela obrigação alargada de apresentação de relatórios prevista no n.º 4 do artigo 9.º Modelo para a apresentação do resumo de informações relativas aos auxílios para grandes projectos de investimento abrangidos pela obrigação alargada de apresentação de relatórios prevista no n.º 4 do artigo 9.º | 41 |
-| --- | --- | --- |
-
-| Anexo III | Modelo para o fornecimento, nos termos do n.º 1 do artigo n.º 9, do resumo de informações | 43 |
-| --- | --- | --- |
+| ÍNDICE |  |
+| --- | --- |
+| Capítulo I | DISPOSIÇÕES COMUNS |
+| Artigo 1.º | Âmbito de aplicação |
+| Artigo 2.º | Definições |
+| Artigo 3.º | Condições de isenção |
+| Artigo 4.º | Intensidade do auxílio e custos elegíveis |
+| Artigo 5.º | Transparência dos auxílios |
+| Artigo 6.º | Limiares de notificação individual |
+| Artigo 7.º | Cumulação |
+| Artigo 8.º | Efeito de incentivo |
+| Artigo 9.º | Transparência |
+| Artigo 10.º | Monitorização |
+| Artigo 11.º | Relatórios anuais |
+| Artigo 12.º | Condições específicas aplicáveis aos auxílios ao investimento |
+| Capítulo II | DISPOSIÇÕES ESPECÍFICAS APLICÁVEIS ÀS DIFERENTES CATEGORIAS DE AUXÍLIOS |
+| Secção 1 | Auxílios com finalidade regional |
+| Artigo 13.º | Auxílios com finalidade regional a favor do investimento e do emprego |
+| Artigo 14.º | Auxílios às pequenas empresas recentemente criadas |
+| Secção 2 | Auxílios ao investimento e ao emprego a favor das PME |
+| Artigo 15.º | Auxílios ao investimento e ao emprego a favor das PME |
+| Secção 3 | Auxílios a favor de mulheres empresárias |
+| Artigo 16.º | Auxílios concedidos a pequenas empresas recentemente criadas por mulheres empresárias |
+| Secção 4 | Auxílios à protecção do ambiente |
+| Artigo 17.º | Definições |
+| Artigo 18.º | Auxílios ao investimento que permitem às empresas superar as normas comunitárias em matéria de protecção do ambiente ou, na sua ausência, aumentar o nível de protecção do ambiente |
+| Artigo 19.º | Auxílios à aquisição de novos veículos de transporte que superem as normas comunitárias ou, na sua ausência, que melhorem o nível de protecção do ambiente |
+| Artigo 20.º | Auxílios à adaptação antecipada a futuras normas comunitárias a favor das PME |
+| Artigo 21.º | Auxílios ao investimento a favor de medidas de poupança de energia |
+| Artigo 22.º | Auxílios ao investimento no domínio do ambiente a favor da co-geração de elevada eficiência |
+| Artigo 23.º | Auxílios ao investimento no domínio do ambiente a favor da promoção da energia produzida a partir de fontes renováveis |
+| Artigo 24.º | Auxílios a favor de estudos ambientais |
+| Artigo 25.º | Auxílios sob a forma de reduções dos impostos ambientais |
+| Secção 5 | Auxílios em matéria de consultoria a favor de PME e auxílios à participação de PME em feiras |
+| Artigo 26.º | Auxílios em matéria de consultoria a favor das PME |
+| Artigo 27.º | Auxílios à participação de PME em feiras |
+| Secção 6 | Auxílios sob forma de capital de risco |
+| Artigo 28.º | Definições |
+| Artigo 29.º | Auxílios sob forma de capital de risco |
+| Secção 7 | Auxílios à investigação e desenvolvimento e inovação |
+| Artigo 30.º | Definições |
+| Artigo 31.º | Auxílios a projectos de investigação e desenvolvimento |
+| Artigo 32.º | Auxílio para estudos de viabilidade técnica |
+| Artigo 33.º | Auxílios destinados a cobrir as despesas de direitos de propriedade industrial das PME |
+| Artigo 34.º | Auxílios à investigação e desenvolvimento nos sectores agrícola e das pescas |
+| Artigo 35.º | Auxílios a jovens empresas inovadoras |
+| Artigo 36.º | Auxílios para serviços de consultoria em inovação e para serviços de apoio à inovação |
+| Artigo 37.º | Auxílios para a contratação de pessoal altamente qualificado |
+| Secção 8 | Auxílios à formação |
+| Artigo 38.º | Definições |
+| Artigo 39.º | Auxílios à formação |
+| Secção 9 | Auxílios a favor de trabalhadores desfavorecidos e com deficiência |
+| Artigo 40.º | Auxílios à contratação de trabalhadores desfavorecidos sob a forma de subvenções salariais |
+| Artigo 41.º | Auxílios à contratação de trabalhadores com deficiência sob a forma de subvenções salariais |
+| Artigo 42.º | Auxílios sob a forma de compensação dos custos adicionais decorrentes do emprego de trabalhadores com deficiência |
+| Capítulo III | DISPOSIÇÕES FINAIS |
+| Artigo 43.º | Revogação |
+| Artigo 44.º | Disposições transitórias |
+| Artigo 45.º | Entrada em vigor e aplicabilidade |
+| Anexo I | Definição de PME |
+| Anexo II | Modelo para a apresentação do resumo de informações relativas aos auxílios à investigação e desenvolvimento abrangidos pela obrigação alargada de apresentação de relatórios prevista no n.º 4 do artigo 9.º Modelo para a apresentação do resumo de informações relativas aos auxílios para grandes projectos de investimento abrangidos pela obrigação alargada de apresentação de relatórios prevista no n.º 4 do artigo 9.º |
+| Anexo III | Modelo para o fornecimento, nos termos do n.º 1 do artigo n.º 9, do resumo de informações |

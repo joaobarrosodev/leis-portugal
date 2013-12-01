@@ -28,11 +28,11 @@ b) Aos auxílios condicionados à utilização de produtos nacionais em detrimen
 
 3. O presente regulamento é aplicável aos auxílios concedidos em todos os sectores da economia, com excepção dos seguintes:
 
-a) Auxílios a favor das actividades nos sectores da pesca e da aquicultura abrangidas pelo Regulamento (CE) n.º 104/2000 do Conselho [([^24])](http://publications.europa.eu/resource/cellar/b1e24aa4-d04e-4593-b587-09df9e505275.0018.02/DOC_1#ntr24-L_2008214PT.01000301-E0024), com excepção dos auxílios à formação, dos auxílios sob forma de capital de risco, dos auxílios à investigação, desenvolvimento e inovação e dos auxílios a favor de trabalhadores desfavorecidos e com deficiência;
+a) Auxílios a favor das actividades nos sectores da pesca e da aquicultura abrangidas pelo Regulamento (CE) n.º 104/2000 do Conselho ([^24^](http://publications.europa.eu/resource/cellar/d7a5281e-bd42-41ab-94f5-37235be20ed4.0019.03/DOC_1#E0024)), com excepção dos auxílios à formação, dos auxílios sob forma de capital de risco, dos auxílios à investigação, desenvolvimento e inovação e dos auxílios a favor de trabalhadores desfavorecidos e com deficiência;
 
 b) Auxílios concedidos em benefício das actividades de produção primária de produtos agrícolas, excepto os auxílios à formação, os auxílios sob a forma de capital de risco, os auxílios à investigação e desenvolvimento, os auxílios a favor do ambiente e os auxílios para trabalhadores desfavorecidos e com deficiência, na medida em que estas categorias de auxílios não sejam abrangidas pelo Regulamento (CE) n.º 1857/2006 da Comissão;
 
-c) Auxílios a favor de actividades de transformação e comercialização de produtos agrícolas, nos seguintes casos: i) Sempre que o montante do auxílio for fixado com base no preço ou na quantidade dos produtos adquiridos junto de produtores primários ou colocados no mercado pelas empresas em causa; ou ii) Sempre que o auxílio estiver subordinado à condição de ser total ou parcialmente repercutido para os produtores primários;
+c) Auxílios a favor de actividades de transformação e comercialização de produtos agrícolas, nos seguintes casos:
 
 i) Sempre que o montante do auxílio for fixado com base no preço ou na quantidade dos produtos adquiridos junto de produtores primários ou colocados no mercado pelas empresas em causa; ou
 

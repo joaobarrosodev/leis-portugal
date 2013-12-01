@@ -14,7 +14,7 @@ a) Serem exclusivamente utilizados na empresa beneficiária do auxílio: no que 
 
 b) Serem considerados elementos do activo amortizáveis;
 
-c) Serem adquiridos a um terceiro em condições de mercado, sem que o adquirente tenha a possibilidade de exercer controlo, na acepção do artigo 3.º do Regulamento (CE) n.º 139/2004 do Conselho [([^28])](http://publications.europa.eu/resource/cellar/b1e24aa4-d04e-4593-b587-09df9e505275.0018.02/DOC_1#ntr28-L_2008214PT.01000301-E0028), sobre o vendedor, ou vice-versa;
+c) Serem adquiridos a um terceiro em condições de mercado, sem que o adquirente tenha a possibilidade de exercer controlo, na acepção do artigo 3.º do Regulamento (CE) n.º 139/2004 do Conselho ([^28^](http://publications.europa.eu/resource/cellar/d7a5281e-bd42-41ab-94f5-37235be20ed4.0019.03/DOC_1#E0028)), sobre o vendedor, ou vice-versa;
 
 d) No caso de auxílio ao investimento a favor das PME, devem ser incluídos nos activos da empresa durante pelo menos três anos: no caso de auxílios ao investimento com finalidade regional, devem ser incluídos nos activos da empresa e permanecer no estabelecimento beneficiário do auxílio por um período mínimo de cinco anos ou, no caso das PME, de três anos.
 

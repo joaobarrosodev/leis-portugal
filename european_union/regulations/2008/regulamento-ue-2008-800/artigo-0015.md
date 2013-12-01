@@ -18,7 +18,7 @@ b) Os custos salariais estimados dos postos de trabalho criados directamente pel
 
 a) 75 % dos investimentos elegíveis nas regiões ultraperiféricas;
 
-b) 65 % dos investimentos elegíveis nas ilhas menores do mar Egeu, na acepção do Regulamento (CE) n.º 1405/2006 do Conselho [([^29])](http://publications.europa.eu/resource/cellar/b1e24aa4-d04e-4593-b587-09df9e505275.0018.02/DOC_1#ntr29-L_2008214PT.01000301-E0029);
+b) 65 % dos investimentos elegíveis nas ilhas menores do mar Egeu, na acepção do Regulamento (CE) n.º 1405/2006 do Conselho ([^29^](http://publications.europa.eu/resource/cellar/d7a5281e-bd42-41ab-94f5-37235be20ed4.0019.03/DOC_1#E0029));
 
 c) 50 % dos investimentos elegíveis nas regiões abrangidas pelo n.º 3, alínea a), do artigo 87.º do Tratado;
 

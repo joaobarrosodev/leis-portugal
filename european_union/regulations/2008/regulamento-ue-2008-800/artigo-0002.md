@@ -6,7 +6,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 2. «Regime de auxílios», qualquer acto com base no qual, sem que sejam necessárias outras medidas de execução, podem ser concedidos auxílios individuais a empresas nele definidas de forma geral e abstracta e qualquer acto com base no qual podem ser concedidos a uma ou mais empresas auxílios não ligados a um projecto específico, por um período de tempo indeterminado e/ou com um montante indeterminado;
 
-3. «Auxílio individual», a) auxílios ad hoc; e b) auxílios sujeitos a notificação, concedidos ao abrigo de um regime de auxílios;
+3. «Auxílio individual»,
 
 a) auxílios ad hoc; e
 
@@ -34,7 +34,7 @@ b) auxílios sujeitos a notificação, concedidos ao abrigo de um regime de aux�
 
 14. «Postos de trabalho directamente criados por um projecto de investimento», os postos de trabalho ligados à actividade relacionada com o investimento, incluindo postos de trabalho criados na sequência do aumento da taxa de utilização da capacidade criada pelo investimento;
 
-15. «Custos salariais», o montante total efectivo a pagar pelo beneficiário do auxílio relativamente aos postos de trabalho em causa, incluindo: a) O salário bruto, isto é, antes de impostos; b) As contribuições obrigatórias, como as contribuições para a segurança social; e c) Despesas de guarda de crianças e ascendentes;
+15. «Custos salariais», o montante total efectivo a pagar pelo beneficiário do auxílio relativamente aos postos de trabalho em causa, incluindo:
 
 a) O salário bruto, isto é, antes de impostos;
 
@@ -46,7 +46,7 @@ c) Despesas de guarda de crianças e ascendentes;
 
 17. «Auxílios ao investimento», auxílios com finalidade regional ao investimento e ao emprego nos termos do artigo 13.º, auxílios ao investimento e ao emprego a favor das PME nos termos do artigo 15.º e auxílios ao investimento em matéria de protecção do ambiente nos termos dos artigos 18.º a 23.º;
 
-18. «Trabalhador desfavorecido», qualquer pessoa que: a) Não tenha exercido de forma regular, nos últimos seis meses, uma actividade profissional remunerada; ou b) Não tenha concluído instrução ou formação de nível secundário superior (CITE 3); ou c) Tenha mais de 50 anos de idade; ou d) Viva sem um cônjuge e com uma ou mais pessoas a cargo; ou e) Trabalhe num sector ou profissão caracterizado por um desequilíbrio entre os géneros, superior em 25 % ou mais ao desequilíbrio médio em todos os sectores económicos nesse Estado-Membro, e pertença a esse género subrepresentado; ou f) Faça parte de uma minoria étnica num Estado-Membro e que necessite de desenvolver o seu perfil linguístico, de formação profissional ou de experiência laboral, a fim de aumentar as suas perspectivas de aceder a um emprego estável;
+18. «Trabalhador desfavorecido», qualquer pessoa que:
 
 a) Não tenha exercido de forma regular, nos últimos seis meses, uma actividade profissional remunerada; ou
 
@@ -62,7 +62,7 @@ f) Faça parte de uma minoria étnica num Estado-Membro e que necessite de desen
 
 19. «Trabalhador seriamente desfavorecido», qualquer pessoa que tenha estado desempregada há pelo menos 24 meses;
 
-20. «Trabalhador com deficiência», qualquer pessoa: a) Considerada deficiente pela legislação nacional; ou b) Com limitações reconhecidas decorrentes de uma deficiência física, mental ou psicológica;
+20. «Trabalhador com deficiência», qualquer pessoa:
 
 a) Considerada deficiente pela legislação nacional; ou
 
@@ -70,19 +70,19 @@ b) Com limitações reconhecidas decorrentes de uma deficiência física, mental
 
 21. «Emprego protegido», o emprego numa empresa em que pelo menos 50 % dos trabalhadores têm deficiência;
 
-22. «Produto agrícola»: a) Os produtos enumerados no anexo I do Tratado, excepto os produtos da pesca e da aquicultura abrangidos pelo Regulamento (CE) n.º 104/2000; b) Os produtos abrangidos pelos códigos NC 4502, 4503 e 4504 (produtos de cortiça); c) Os produtos de imitação ou substituição do leite ou dos produtos lácteos, referidos no Regulamento (CE) n.º 1234/2007 do Conselho [([^25])](http://publications.europa.eu/resource/cellar/b1e24aa4-d04e-4593-b587-09df9e505275.0018.02/DOC_1#ntr25-L_2008214PT.01000301-E0025);
+22. «Produto agrícola»:
 
 a) Os produtos enumerados no anexo I do Tratado, excepto os produtos da pesca e da aquicultura abrangidos pelo Regulamento (CE) n.º 104/2000;
 
 b) Os produtos abrangidos pelos códigos NC 4502, 4503 e 4504 (produtos de cortiça);
 
-c) Os produtos de imitação ou substituição do leite ou dos produtos lácteos, referidos no Regulamento (CE) n.º 1234/2007 do Conselho [([^25])](http://publications.europa.eu/resource/cellar/b1e24aa4-d04e-4593-b587-09df9e505275.0018.02/DOC_1#ntr25-L_2008214PT.01000301-E0025);
+c) Os produtos de imitação ou substituição do leite ou dos produtos lácteos, referidos no Regulamento (CE) n.º 1234/2007 do Conselho ([^25^](http://publications.europa.eu/resource/cellar/d7a5281e-bd42-41ab-94f5-37235be20ed4.0019.03/DOC_1#E0025));
 
 23. «Transformação de produtos agrícolas», qualquer operação realizada sobre um produto agrícola de que resulte um produto que continua a ser um produto agrícola, com excepção das actividades agrícolas necessárias à preparação de um produto animal ou vegetal para a primeira venda;
 
 24. «Comercialização de produtos agrícolas», a detenção ou a exposição com vista à venda, a colocação à venda, a entrega ou qualquer outra forma de colocação no mercado, excepto a primeira venda de um produtor primário a revendedores e transformadores e qualquer actividade de preparação de um produto para a primeira venda; a venda por um produtor primário aos consumidores finais será considerada comercialização quando efectuada em instalações específicas reservadas a tal fim;
 
-25. «Actividades turísticas», as seguintes actividades constantes da NACE Rev. 2: a) NACE 55: Alojamento; b) NACE 56: Actividades de restauração; c) NACE 79: Actividades das agências de viagens, operadores turísticos, serviços de reservas e actividades conexas; d) NACE 90: Actividades criativas, artísticas e de espectáculos; e) NACE 91: Actividades de bibliotecas, arquivos, museus, locais históricos, jardins botânicos e zoológicos e reservas naturais; f) NACE 93: Actividades desportivas, de diversão e recreativas;
+25. «Actividades turísticas», as seguintes actividades constantes da NACE Rev. 2:
 
 a) NACE 55: Alojamento;
 
@@ -100,25 +100,25 @@ f) NACE 93: Actividades desportivas, de diversão e recreativas;
 
 27. «Capital de risco», o financiamento através de capitais próprios e quase-capital de empresas durante as suas fases de crescimento inicial (constituição, arranque e expansão);
 
-28. «Empresa recentemente criada por uma mulher empresária», uma pequena empresa que satisfaz as seguintes condições: a) Uma ou várias mulheres possuem pelo menos 51 % do capital da pequena empresa em causa ou são os proprietários declarados da pequena empresa em causa; e b) A pequena empresa é gerida por uma mulher;
+28. «Empresa recentemente criada por uma mulher empresária», uma pequena empresa que satisfaz as seguintes condições:
 
 a) Uma ou várias mulheres possuem pelo menos 51 % do capital da pequena empresa em causa ou são os proprietários declarados da pequena empresa em causa; e
 
 b) A pequena empresa é gerida por uma mulher;
 
-29. «Sector siderúrgico», todas as actividades relacionadas com o fabrico dos seguintes produtos: a) Gusa e ligas de ferro: Gusa para o fabrico de aço, ferro de fundição e outros ferros fundidos em bruto, ferro spiegel (especular) e ferro-manganês com alto teor de carbono, não incluindo as outras ferro-ligas; b) Produtos em bruto e semi-acabados de ferro macio, de aço corrente ou de aço especial: Aço líquido vazado ou não em lingotes, incluindo os lingotes destinados à forja de produtos semi-acabados: «blooms», biletes e brames; «larget» e «bobinas»; bobinas largas laminadas a quente, com excepção da produção de aço líquido para peças vazadas de pequenas e médias empresas de fundição; c) Produtos acabados a quente de ferro macio, de aço corrente ou de aço especial: Carris, dormentes, eclissas, placas de apoio ou assentamento, perfis, perfis pesados com pelo menos 80 mm, estacas-pranchas, barras e perfis com menos de 80 mm e produtos planos com menos de 150 mm, fio-máquina, tubos de secção circular ou quadrada, bandas laminadas a quente (incluindo bandas para tubos), chapa laminada a quente (revestida ou não revestida), chapas com pelo menos 3 mm de espessura, chapa grossa em formatos com pelo menos 150 mm, com a excepção de arames e outros produtos de trefilaria, barras polidas e produtos de fundição; d) Produtos acabados a frio: Folha-de-flandres, chapa com banho de chumbo, chapa preparada, chapas galvanizadas, outras chapas revestidas, chapas laminadas a frio, chapas magnéticas e bandas destinadas à produção de folha-de-flandres, chapas grossas laminadas a frio, em rolos e em folhas; e) Tubos: Todos os tubos de aço sem costura, tubos de aço soldados com um diâmetro superior a 406,4 mm;
+29. «Sector siderúrgico», todas as actividades relacionadas com o fabrico dos seguintes produtos:
 
-a) Gusa e ligas de ferro: Gusa para o fabrico de aço, ferro de fundição e outros ferros fundidos em bruto, ferro spiegel (especular) e ferro-manganês com alto teor de carbono, não incluindo as outras ferro-ligas;
+a) Gusa e ligas de ferro:
 
-b) Produtos em bruto e semi-acabados de ferro macio, de aço corrente ou de aço especial: Aço líquido vazado ou não em lingotes, incluindo os lingotes destinados à forja de produtos semi-acabados: «blooms», biletes e brames; «larget» e «bobinas»; bobinas largas laminadas a quente, com excepção da produção de aço líquido para peças vazadas de pequenas e médias empresas de fundição;
+b) Produtos em bruto e semi-acabados de ferro macio, de aço corrente ou de aço especial:
 
-c) Produtos acabados a quente de ferro macio, de aço corrente ou de aço especial: Carris, dormentes, eclissas, placas de apoio ou assentamento, perfis, perfis pesados com pelo menos 80 mm, estacas-pranchas, barras e perfis com menos de 80 mm e produtos planos com menos de 150 mm, fio-máquina, tubos de secção circular ou quadrada, bandas laminadas a quente (incluindo bandas para tubos), chapa laminada a quente (revestida ou não revestida), chapas com pelo menos 3 mm de espessura, chapa grossa em formatos com pelo menos 150 mm, com a excepção de arames e outros produtos de trefilaria, barras polidas e produtos de fundição;
+c) Produtos acabados a quente de ferro macio, de aço corrente ou de aço especial:
 
-d) Produtos acabados a frio: Folha-de-flandres, chapa com banho de chumbo, chapa preparada, chapas galvanizadas, outras chapas revestidas, chapas laminadas a frio, chapas magnéticas e bandas destinadas à produção de folha-de-flandres, chapas grossas laminadas a frio, em rolos e em folhas;
+d) Produtos acabados a frio:
 
-e) Tubos: Todos os tubos de aço sem costura, tubos de aço soldados com um diâmetro superior a 406,4 mm;
+e) Tubos:
 
-30. «Sector das fibras sintéticas»: a) A extrusão/texturização de todos os tipos genéricos de fibras e fios com base em poliéster, poliamida, acrílico ou polipropileno, independentemente da sua utilização final; ou b) A polimerização (incluindo a policondensação), quando esta se encontra integrada na extrusão em temos do equipamento utilizado; ou c) Qualquer processo industrial conexo associado à instalação simultânea de uma capacidade de extrusão/texturização pelo futuro beneficiário ou por outra empresa pertencente ao mesmo grupo e que, na actividade industrial específica em causa, possua normalmente tais capacidades em termos de equipamento utilizado.
+30. «Sector das fibras sintéticas»:
 
 a) A extrusão/texturização de todos os tipos genéricos de fibras e fios com base em poliéster, poliamida, acrílico ou polipropileno, independentemente da sua utilização final; ou
 
