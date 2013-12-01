@@ -178,6 +178,8 @@
 
 [Artigo 64.º — Formas de mobilidade](anexo/artigo-0064.md)
 
+[Artigo 64.º-A — Sistema de requalificação](anexo/artigo-0064-a.md)
+
 [Artigo 65.º — Concurso](anexo/artigo-0065.md)
 
 [Artigo 66.º — Permuta](anexo/artigo-0066.md)
