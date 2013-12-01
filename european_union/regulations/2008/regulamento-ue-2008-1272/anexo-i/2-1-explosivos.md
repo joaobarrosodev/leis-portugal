@@ -41,7 +41,7 @@ e) Divisão 1.5 Substâncias ou misturas muito insensíveis que apresentam perig
 | Categoria | Critérios |
 | --- | --- |
 | Explosivos instáveis ou explosivos das Divisões 1.1 a 1.6 | Em relação aos explosivos das Divisões 1.1 a 1.6, os ensaios essenciais que têm de ser realizados são os seguintes: |
-| Explosibilidade: de acordo com a Série de Ensaios 2 da ONU (secção 12 do Manual de Ensaios e Critérios das Recomendações da ONU relativas ao Transporte de Mercadorias Perigosas). Os explosivos intencionais [()](http://publications.europa.eu/resource/cellar/d78af101-d8de-41cd-9dac-47aadb196cf6.0017.02/DOC_1#E0035) não serão submetidos aos ensaios da série 2 da ONU. |  |
+| Explosibilidade: de acordo com a Série de Ensaios 2 da ONU (secção 12 do Manual de Ensaios e Critérios das Recomendações da ONU relativas ao Transporte de Mercadorias Perigosas). Os explosivos intencionais [()](http://publications.europa.eu/resource/cellar/70bed1a0-acd3-4e52-8b09-463b958e8462.0018.03/DOC_2#E0035) não serão submetidos aos ensaios da série 2 da ONU. |  |
 | Sensibilidade: de acordo com a Série de Ensaios 3 da ONU (secção 13 do Manual de Ensaios e Critérios das Recomendações da ONU relativas ao Transporte de Mercadorias Perigosas). |  |
 | Estabilidade térmica: de acordo com o ensaio 3.c) da série de Ensaios da ONU (subsecção 13.6.1 do Manual de Ensaios e Critérios das Recomendações da ONU relativas ao Transporte de Mercadorias Perigosas). São necessários mais ensaios para a atribuição da divisão correcta |  |
 | (^1^) Incluem-se substâncias, misturas e artigos fabricados com vista a produzir um efeito prático explosivo ou pirotécnico. |  |

@@ -24,6 +24,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Unstable explosives. |
 |  | FR | Explosif instable. |
 |  | GA | Pléascáin éagobhsaí. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Nestabilni eksplozivi. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Esplosivo instabile. |
 |  | LV | Nestabili sprādzienbīstami materiāli. |
 |  | LT | Nestabilios sprogios medžiagos. |
@@ -50,6 +53,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Explosive; mass explosion hazard. |
 |  | FR | Explosif; danger d'explosion en masse. |
 |  | GA | Pléascach; guais mhórphléasctha. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Eksplozivno; opasnost od eksplozije ogromnih razmjera. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Esplosivo; pericolo di esplosione di massa. |
 |  | LV | Sprādzienbīstams; masveida sprādzienbīstamība. |
 |  | LT | Sprogios medžiagos, kelia masinio sprogimo pavojų. |
@@ -76,6 +82,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Explosive, severe projection hazard. |
 |  | FR | Explosif; danger sérieux de projection. |
 |  | GA | Pléascach, guais throm teilgin. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Eksplozivno; velika opasnost od rasprskavanja. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Esplosivo; grave pericolo di proiezione. |
 |  | LV | Sprādzienbīstams; augsta izmetes bīstamība. |
 |  | LT | Sprogios medžiagos, kelia didelį išsvaidymo pavojų. |
@@ -102,6 +111,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Explosive; fire, blast or projection hazard. |
 |  | FR | Explosif; danger d'incendie, d'effet de souffle ou de projection. |
 |  | GA | Pléascach; guais dóiteáin, phléasctha nó teilgin. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Eksplozivno; opasnost od vatre, udarnog vala ili rasprskavanja. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Esplosivo; pericolo di incendio, di spostamento d'aria o di proiezione. |
 |  | LV | Sprādzienbīstams; uguns, triecienviļņa vai izmetes bīstamība. |
 |  | LT | Sprogios medžiagos, kelia gaisro, sprogimo arba išsvaidymo pavojų. |
@@ -128,6 +140,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Fire or projection hazard. |
 |  | FR | Danger d'incendie ou de projection. |
 |  | GA | Guais dóiteáin nó teilgin. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Opasnost od vatre ili rasprskavanja. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Pericolo di incendio o di proiezione. |
 |  | LV | Uguns vai izmetes bīstamība. |
 |  | LT | Gaisro arba išsvaidymo pavojus. |
@@ -154,6 +169,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | May mass explode in fire. |
 |  | FR | Danger d'explosion en masse en cas d'incendie. |
 |  | GA | D'fhéadfadh sé go mbeadh mórphléascadh i dtine. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | U vatri može izazvati eksploziju ogromnih razmjera. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Pericolo di esplosione di massa in caso d'incendio. |
 |  | LV | Ugunī var masveidā eksplodēt. |
 |  | LT | Per gaisrą gali sukelti masinį sprogimą. |
@@ -180,6 +198,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Extremely flammable gas. |
 |  | FR | Gaz extrêmement inflammable. |
 |  | GA | Gás fíor-inadhainte. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Vrlo lako zapaljivi plin. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Gas altamente infiammabile. |
 |  | LV | Īpaši viegli uzliesmojoša gāze. |
 |  | LT | Ypač degios dujos. |
@@ -206,6 +227,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Flammable gas. |
 |  | FR | Gaz inflammable. |
 |  | GA | Gás inadhainte. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Zapaljivi plin. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Gas infiammabile. |
 |  | LV | Uzliesmojoša gāze. |
 |  | LT | Degios dujos. |
@@ -232,6 +256,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Extremely flammable aerosol. |
 |  | FR | Aérosol extrêmement inflammable. |
 |  | GA | Aerasól fíor-inadhainte. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Vrlo lako zapaljivi aerosol. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Aerosol altamente infiammabile. |
 |  | LV | Īpaši viegli uzliesmojošs aerosols. |
 |  | LT | Ypač degus aerozolis. |
@@ -258,6 +285,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Flammable aerosol. |
 |  | FR | Aérosol inflammable. |
 |  | GA | Aerasól inadhainte. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Zapaljivi aerosol. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Aerosol infiammabile. |
 |  | LV | Uzliesmojošs aerosols. |
 |  | LT | Degus aerozolis. |
@@ -284,6 +314,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Extremely flammable liquid and vapour. |
 |  | FR | Liquide et vapeurs extrêmement inflammables. |
 |  | GA | Leacht fíor-inadhainte agus gal fhíor-inadhainte. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Vrlo lako zapaljiva tekućina i para. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Liquido e vapori altamente infiammabili. |
 |  | LV | Īpaši viegli uzliesmojošs šķidrums un tvaiki. |
 |  | LT | Ypač degūs skystis ir garai. |
@@ -310,6 +343,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Highly flammable liquid and vapour. |
 |  | FR | Liquide et vapeurs très inflammables. |
 |  | GA | Leacht an-inadhainte agus gal an-inadhainte. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Lako zapaljiva tekućina i para. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Liquido e vapori facilmente infiammabili. |
 |  | LV | Viegli uzliesmojošs šķidrums un tvaiki. |
 |  | LT | Labai degūs skystis ir garai. |
@@ -336,6 +372,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Flammable liquid and vapour. |
 |  | FR | Liquide et vapeurs inflammables. |
 |  | GA | Leacht inadhainte agus gal inadhainte. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Zapaljiva tekućina i para. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Liquido e vapori infiammabili. |
 |  | LV | Uzliesmojošs šķidrums un tvaiki. |
 |  | LT | Degūs skystis ir garai. |
@@ -362,6 +401,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Flammable solid. |
 |  | FR | Matière solide inflammable. |
 |  | GA | Solad inadhainte. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Zapaljiva krutina. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Solido infiammabile. |
 |  | LV | Uzliesmojoša cieta viela. |
 |  | LT | Degi kietoji medžiaga. |
@@ -388,6 +430,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Heating may cause an explosion. |
 |  | FR | Peut exploser sous l'effet de la chaleur. |
 |  | GA | D'fhéadfadh téamh a bheith ina chúis le pléascadh. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Zagrijavanje može uzrokovati eksploziju. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Rischio di esplosione per riscaldamento. |
 |  | LV | Sakaršana var izraisīt eksploziju. |
 |  | LT | Kaitinant gali sprogti. |
@@ -414,6 +459,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Heating may cause a fire or explosion. |
 |  | FR | Peut s'enflammer ou exploser sous l'effet de la chaleur. |
 |  | GA | D'fhéadfadh téamh a bheith ina chúis le dóiteán nó le pléascadh. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Zagrijavanje može uzrokovati požar ili eksploziju. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Rischio d'incendio o di esplosione per riscaldamento. |
 |  | LV | Sakaršana var izraisīt degšanu vai eksploziju. |
 |  | LT | Kaitinant gali sukelti gaisrą arba sprogti. |
@@ -440,6 +488,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Heating may cause a fire. |
 |  | FR | Peut s'enflammer sous l'effet de la chaleur. |
 |  | GA | D'fhéadfadh téamh a bheith ina chúis le dóiteán. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Zagrijavanje može uzrokovati požar. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Rischio d'incendio per riscaldamento. |
 |  | LV | Sakaršana var izraisīt degšanu. |
 |  | LT | Kaitinant gali sukelti gaisrą. |
@@ -466,6 +517,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Catches fire spontaneously if exposed to air. |
 |  | FR | S'enflamme spontanément au contact de l'air. |
 |  | GA | Téann trí thine go spontáineach má nochtar don aer. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Samozapaljivo u dodiru sa zrakom. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Spontaneamente infiammabile all'aria. |
 |  | LV | Spontāni aizdegas saskarē ar gaisu. |
 |  | LT | Veikiami oro savaime užsidega. |
@@ -492,6 +546,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Self-heating: may catch fire. |
 |  | FR | Matière auto-échauffante; peut s'enflammer. |
 |  | GA | Féintéamh: d'fhéadfadh sé dul trí thine. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Samozagrijavanje; može se zapaliti. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Autoriscaldante; può infiammarsi. |
 |  | LV | Pašsasilstošs; var aizdegties. |
 |  | LT | Savaime kaistančios, gali užsidegti. |
@@ -518,6 +575,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Self-heating in large quantities; may catch fire. |
 |  | FR | Matière auto-échauffante en grandes quantités; peut s'enflammer. |
 |  | GA | Féintéamh ina mhórchainníochtaí; d'fhéadfadh sé dul trí thine. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Samozagrijavanje u velikim količinama; može se zapaliti. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Autoriscaldante in grandi quantità; può infiammarsi. |
 |  | LV | Lielos apjomos pašsasilstošs; var aizdegties. |
 |  | LT | Laikant dideliais kiekiais savaime kaista, gali užsidegti. |
@@ -544,6 +604,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | In contact with water releases flammable gases which may ignite spontaneously. |
 |  | FR | Dégage au contact de l'eau des gaz inflammables qui peuvent s'enflammer spontanément. |
 |  | GA | I dteagmháil le huisce scaoiltear gáis inadhainte a d'fhéadfadh uathadhaint. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | U dodiru s vodom oslobađa zapaljive plinove koji se mogu spontano zapaliti. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | A contatto con l'acqua libera gas infiammabili che possono infiammarsi spontaneamente. |
 |  | LV | Nonākot saskarē ar ūdeni, izdala uzliesmojošas gāzes, kas var spontāni aizdegties. |
 |  | LT | Kontaktuodami su vandeniu išskiria degias dujas, kurios gali savaime užsidegti. |
@@ -570,6 +633,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | In contact with water releases flammable gases. |
 |  | FR | Dégage au contact de l'eau des gaz inflammables. |
 |  | GA | I dteagmháil le huisce scaoiltear gáis inadhainte. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | U dodiru s vodom oslobađa zapaljive plinove. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | A contatto con l'acqua libera gas infiammabili. |
 |  | LV | Nonākot saskarē ar ūdeni, izdala uzliesmojošu gāzi. |
 |  | LT | Kontaktuodami su vandeniu išskiria degias dujas |
@@ -596,6 +662,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | May cause or intensify fire; oxidiser. |
 |  | FR | Peut provoquer ou aggraver un incendie; comburant. |
 |  | GA | D'fhéadfadh sé a bheith ina chúis le tine nó cur le tine; ocsaídeoir. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Može uzrokovati ili pojačati požar; oksidans. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Può provocare o aggravare un incendio; comburente. |
 |  | LV | Var izraisīt vai pastiprināt degšanu, oksidētājs. |
 |  | LT | Gali sukelti arba padidinti gaisrą, oksidatorius. |
@@ -622,6 +691,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | May cause fire or explosion; strong oxidiser. |
 |  | FR | Peut provoquer un incendie ou une explosion; comburant puissant. |
 |  | GA | D'fhéadfadh sé a bheith ina chúis le tine nó le pléascadh; an-ocsaídeoir. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Može uzrokovati požar ili eksploziju; jaki oksidans. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Può provocare un incendio o un'esplosione; molto comburente. |
 |  | LV | Var izraisīt degšanu vai eksploziju, oksidētājs. |
 |  | LT | Gali sukelti gaisrą arba sprogimą, stiprus oksidatorius. |
@@ -648,6 +720,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | May intensify fire; oxidiser. |
 |  | FR | Peut aggraver un incendie; comburant. |
 |  | GA | D'fhéadfadh sé cur le tine; ocsaídeoir. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Može pojačati požar; oksidans. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Può aggravare un incendio; comburente. |
 |  | LV | Var pastiprināt degšanu; oksidētājs. |
 |  | LT | Gali padidinti gaisrą, oksidatorius. |
@@ -674,6 +749,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Contains gas under pressure; may explode if heated. |
 |  | FR | Contient un gaz sous pression; peut exploser sous l'effet de la chaleur. |
 |  | GA | Gás istigh ann, faoi bhrú; d'fhéadfadh sé pléascadh, má théitear. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Sadrži stlačeni plin; zagrijavanje može uzrokovati eksploziju. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Contiene gas sotto pressione; può esplodere se riscaldato. |
 |  | LV | Satur gāzi zem spiediena; karstumā var eksplodēt. |
 |  | LT | Turi slėgio veikiamų dujų, kaitinant gali sprogti. |
@@ -700,6 +778,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Contains refrigerated gas; may cause cryogenic burns or injury. |
 |  | FR | Contient un gaz réfrigéré; peut causer des brûlures ou blessures cryogéniques. |
 |  | GA | Gás cuisnithe istigh ann; d'fhéadfadh sé a bheith ina chúis le dónna crióigineacha nó le díobháil chrióigineach. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Sadrži pothlađeni, ukapljeni plin; može uzrokovati kriogene opekline ili ozljede. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Contiene gas refrigerato; può provocare ustioni o lesioni criogeniche. |
 |  | LV | Satur atdzesētu gāzi; var radīt kriogēnus apdegumus vai ievainojumus. |
 |  | LT | Turi atšaldytų dujų, gali sukelti kriogeninius nušalimus arba pažeidimus. |
@@ -726,6 +807,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | May be corrosive to metals. |
 |  | FR | Peut être corrosif pour les métaux. |
 |  | GA | D'fhéadfadh sé a bheith creimneach do mhiotail. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Može nagrizati metale. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Può essere corrosivo per i metalli. |
 |  | LV | Var kodīgi iedarboties uz metāliem. |
 |  | LT | Gali ėsdinti metalus. |
@@ -752,6 +836,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Fatal if swallowed. |
 |  | FR | Mortel en cas d’ingestion. |
 |  | GA | Marfach má shlogtar. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Smrtonosno ako se proguta. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Letale se ingerito. |
 |  | LV | Norijot iestājas nāve. |
 |  | LT | Mirtina prarijus. |
@@ -778,6 +865,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Toxic if swallowed. |
 |  | FR | Toxique en cas d’ingestion. |
 |  | GA | Tocsaineach má shlogtar. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Otrovno ako se proguta. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Tossico se ingerito. |
 |  | LV | Toksisks, ja norij. |
 |  | LT | Toksiška prarijus. |
@@ -804,6 +894,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Harmful if swallowed. |
 |  | FR | Nocif en cas d’ingestion. |
 |  | GA | Díobhálach má shlogtar. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Štetno ako se proguta. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Nocivo se ingerito. |
 |  | LV | Kaitīgs, ja norij. |
 |  | LT | Kenksminga prarijus. |
@@ -830,6 +923,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | May be fatal if swallowed and enters airways. |
 |  | FR | Peut être mortel en cas d’ingestion et de pénétration dans les voies respiratoires. |
 |  | GA | D’fhéadfadh sé a bheith marfach má shlogtar é agus má théann sé isteach sna haerbhealaí. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Može biti smrtonosno ako se proguta i uđe u dišni sustav. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | HU | Lenyelve és a légutakba kerülve halálos lehet. |
 |  | IT | Può essere letale in caso di ingestione e di penetrazione nelle vie respiratorie. |
 |  | LV | Var izraisīt nāvi, ja norij vai iekļūst elpceļos. |
@@ -856,6 +952,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Fatal in contact with skin. |
 |  | FR | Mortel par contact cutané. |
 |  | GA | Marfach i dteagmháil leis an gcraiceann. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Smrtonosno u dodiru s kožom. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | HU | Bőrrel érintkezve halálos. |
 |  | IT | Letale per contatto con la pelle. |
 |  | LV | Nonākot saskarē ar ādu, iestājas nāve. |
@@ -882,6 +981,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Toxic in contact with skin. |
 |  | FR | Toxique par contact cutané. |
 |  | GA | Tocsaineach i dteagmháil leis an gcraiceann. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Otrovno u dodiru s kožom. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Tossico per contatto con la pelle. |
 |  | LV | Toksisks, ja nonāk saskarē ar ādu. |
 |  | LT | Toksiška susilietus su oda. |
@@ -908,6 +1010,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Harmful in contact with skin. |
 |  | FR | Nocif par contact cutané. |
 |  | GA | Díobhálach i dteagmháil leis an gcraiceann. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Štetno u dodiru s kožom. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Nocivo per contatto con la pelle. |
 |  | LV | Kaitīgs, ja nonāk saskarē ar ādu. |
 |  | LT | Kenksminga susilietus su oda. |
@@ -934,6 +1039,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Causes severe skin burns and eye damage. |
 |  | FR | Provoque des brûlures de la peau et des lésions oculaires graves. |
 |  | GA | Ina chúis le dónna tromchúiseacha craicinn agus le damáiste don tsúil. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Uzrokuje teške opekline kože i ozljede oka. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Provoca gravi ustioni cutanee e gravi lesioni oculari. |
 |  | LV | Izraisa smagus ādas apdegumus un acu bojājumus. |
 |  | LT | Smarkiai nudegina odą ir pažeidžia akis. |
@@ -960,6 +1068,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Causes skin irritation. |
 |  | FR | Provoque une irritation cutanée. |
 |  | GA | Ina chúis le greannú craicinn. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Nadražuje kožu. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Provoca irritazione cutanea. |
 |  | LV | Kairina ādu. |
 |  | LT | Dirgina odą. |
@@ -986,6 +1097,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | May cause an allergic skin reaction. |
 |  | FR | Peut provoquer une allergie cutanée. |
 |  | GA | D’fhéadfadh sé a bheith ina chúis le frithghníomh ailléirgeach craicinn. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Može izazvati alergijsku reakciju na koži. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Può provocare una reazione allergica cutanea. |
 |  | LV | Var izraisīt alerģisku ādas reakciju. |
 |  | LT | Gali sukelti alerginę odos reakciją. |
@@ -1012,6 +1126,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Causes serious eye damage. |
 |  | FR | Provoque des lésions oculaires graves. |
 |  | GA | Ina chúis le damáiste tromchúiseach don tsúil. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Uzrokuje teške ozljede oka. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Provoca gravi lesioni oculari. |
 |  | LV | Izraisa nopietnus acu bojājumus. |
 |  | LT | Smarkiai pažeidžia akis. |
@@ -1038,6 +1155,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Causes serious eye irritation. |
 |  | FR | Provoque une sévère irritation des yeux. |
 |  | GA | Ina chúis le greannú tromchúiseach don tsúil. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Uzrokuje jako nadraživanje oka. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Provoca grave irritazione oculare. |
 |  | LV | Izraisa nopietnu acu kairinājumu. |
 |  | LT | Sukelia smarkų akių dirginimą. |
@@ -1064,6 +1184,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Fatal if inhaled. |
 |  | FR | Mortel par inhalation. |
 |  | GA | Marfach má ionanálaítear. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Smrtonosno ako se udiše. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Letale se inalato. |
 |  | LV | Ieelpojot, iestājas nāve. |
 |  | LT | Mirtina įkvėpus. |
@@ -1090,6 +1213,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Toxic if inhaled. |
 |  | FR | Toxique par inhalation. |
 |  | GA | Tocsaineach má ionanálaítear. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Otrovno ako se udiše. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Tossico se inalato. |
 |  | LV | Toksisks ieelpojot. |
 |  | LT | Toksiška įkvėpus. |
@@ -1116,6 +1242,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Harmful if inhaled. |
 |  | FR | Nocif par inhalation. |
 |  | GA | Díobhálach má ionanálaítear. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Štetno ako se udiše. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Nocivo se inalato. |
 |  | LV | Kaitīgs ieelpojot. |
 |  | LT | Kenksminga įkvėpus. |
@@ -1142,6 +1271,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | May cause allergy or asthma symptoms or breathing difficulties if inhaled. |
 |  | FR | Peut provoquer des symptômes allergiques ou d’asthme ou des difficultés respiratoires par inhalation. |
 |  | GA | D’fhéadfadh sé a bheith ina chúis le siomptóim ailléirge nó asma nó le deacrachtaí análaithe má ionanálaítear é. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Ako se udiše može izazvati simptome alergije ili astme ili poteškoće s disanjem. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Può provocare sintomi allergici o asmatici o difficoltà respiratorie se inalato. |
 |  | LV | Ja ieelpo, var izraisīt alerģiju vai astmas simptomus, vai apgrūtināt elpošanu. |
 |  | LT | Įkvėpus gali sukelti alerginę reakciją, astmos simptomus arba apsunkinti kvėpavimą. |
@@ -1168,6 +1300,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | May cause respiratory irritation. |
 |  | FR | Peut irriter les voies respiratoires. |
 |  | GA | D’fhéadfadh sé a bheith ina chúis le greannú riospráide. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Može nadražiti dišni sustav. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Può irritare le vie respiratorie. |
 |  | LV | Var izraisīt elpceļu kairinājumu. |
 |  | LT | Gali dirginti kvėpavimo takus. |
@@ -1194,6 +1329,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | May cause drowsiness or dizziness. |
 |  | FR | Peut provoquer somnolence ou vertiges. |
 |  | GA | D’fhéadfadh sé a bheith ina chúis le codlatacht nó le meadhrán. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Može izazvati pospanost ili vrtoglavicu. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Può provocare sonnolenza o vertigini. |
 |  | LV | Var izraisīt miegainību vai reiboņus. |
 |  | LT | Gali sukelti mieguistumą arba galvos svaigimą. |
@@ -1220,6 +1358,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | May cause genetic defects *<state route of exposure if it is conclusively proven that no other routes of exposure cause the hazard>*. |
 |  | FR | Peut induire des anomalies génétiques *<indiquer la voie d'exposition s'il est formellement prouvé qu'aucune autre voie d'exposition ne conduit au même danger>.* |
 |  | GA | D’fhéadfadh sé a bheith ina chúis le héalanga géiniteacha *<tabhair an bealach nochta má tá sé cruthaithe go cinntitheach nach bealach nochta ar bith eile is cúis leis an nguais>*. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Može izazvati genetska oštećenja <*navesti način izloženosti ako je nedvojbeno dokazano da niti jedan drugi način izloženosti ne uzrokuje takvu opasnost*>. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Può provocare alterazioni genetiche *<indicare la via di esposizione se è accertato che nessun'altra via di esposizione comporta il medesimo pericolo>*. |
 |  | LV | Var izraisīt ģenētiskus bojājumus *<norādīt iedarbības ceļu, ja ir nepārprotami pierādīts, ka citi iedarbības ceļi nerada bīstamību>.* |
 |  | LT | Gali sukelti genetinius defektus <*nurodyti veikimo būdą, jeigu įtikinamai nustatyta, kad kiti veikimo būdai nepavojingi>*. |
@@ -1246,6 +1387,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Suspected of causing genetic defects *<state route of exposure if it is conclusively proven that no other routes of exposure cause the hazard>*. |
 |  | FR | Susceptible d’induire des anomalies génétiques *<indiquer la voie d'exposition s''il est formellement prouvé qu'aucune autre voie d'exposition ne conduit au même danger>.* |
 |  | GA | Ceaptar go bhféadfadh sé a bheith ina chúis le héalanga géiniteacha <*tabhair an bealach nochta má tá sé cruthaithe go cinntitheach nach bealach nochta ar bith eile is cúis leis an nguais>*. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Sumnja na moguća genetska oštećenja <*navesti način izloženosti ako je nedvojbeno dokazano da niti jedan drugi način izloženosti ne uzrokuje takvu opasnost*>. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Sospettato di provocare alterazioni genetiche *<indicare la via di esposizione se è accertato che nessun'altra via di esposizione comporta il medesimo pericolo>*. |
 |  | LV | Ir aizdomas, ka var izraisīt ģenētiskus bojājumus *<norādīt iedarbības ceļu, ja ir nepārprotami pierādīts, ka citi iedarbības ceļi nerada bīstamību>.* |
 |  | LT | Įtariama, kad gali sukelti genetinius defektus <*nurodyti veikimo būdą, jeigu įtikinamai nustatyta, kad kiti veikimo būdai nepavojingi>*. |
@@ -1272,6 +1416,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | May cause cancer *<state route of exposure if it is conclusively proven that no other routes of exposure cause the hazard>*. |
 |  | FR | Peut provoquer le cancer *<indiquer la voie d’exposition s’il est formellement prouvé qu’aucune autre voie d’exposition ne conduit au même danger>.* |
 |  | GA | D’fhéadfadh sé a bheith ina chúis le hailse *<tabhair an bealach nochta má tá sé cruthaithe go cinntitheach nach bealach nochta ar bith eile is cúis leis an nguais>*. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Može uzrokovati rak <*navesti način izloženosti ako je nedvojbeno dokazano da niti jedan drugi način izloženosti ne uzrokuje takvu opasnost*>. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Può provocare il cancro*<indicare la via di esposizione se è accertato che nessun'altra via di esposizione comporta il medesimo pericolo>*. |
 |  | LV | Var izraisīt vēzi *<norādīt iedarbības ceļu, ja ir nepārprotami pierādīts, ka citi iedarbības ceļi nerada bīstamību>.* |
 |  | LT | Gali sukelti vėžį <*nurodyti veikimo būdą, jeigu įtikinamai nustatyta, kad kiti veikimo būdai nepavojingi>*. |
@@ -1298,6 +1445,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Suspected of causing cancer *<state route of exposure if it is conclusively proven that no other routs of exposure cause the hazard>*. |
 |  | FR | Susceptible de provoquer le cancer *<indiquer la voie d’exposition s’il est formellement prouvé qu’aucune autre voie d’exposition ne conduit au même danger>.* |
 |  | GA | Ceaptar go bhféadfadh sé a bheith ina chúis le hailse *<tabhair an bealach nochta má tá sé cruthaithe go cinntitheach nach bealach nochta ar bith eile is cúis leis an nguais>*. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Sumnja na moguće uzrokovanje raka <*navesti način izloženosti ako je nedvojbeno dokazano da niti jedan drugi način izloženosti ne uzrokuje takvu opasnost*>. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Sospettato di provocare il cancro *<indicare la via di esposizione se è accertato che nessun'altra via di esposizione comporta il medesimo pericolo>*. |
 |  | LV | Ir aizdomas, ka var izraisīt vēzi *<norādīt iedarbības ceļu, ja ir nepārprotami pierādīts, ka citi iedarbības ceļi nerada bīstamību>*. |
 |  | LT | Įtariama, kad sukelia vėžį <*nurodyti veikimo būdą, jeigu įtikinamai nustatyta, kad kiti veikimo būdai nepavojingi>*. |
@@ -1324,6 +1474,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | May damage fertility or the unborn child *<state specific effect if known > <state route of exposure if it is conclusively proven that no other routes of exposure cause the hazard>*. |
 |  | FR | Peut nuire à la fertilité ou au fœtus *<indiquer l’effet spécifique s’il est connu> <indiquer la voie d’exposition s’il est formellement prouvé qu’aucune autre voie d’exposition ne conduit au même danger>.* |
 |  | GA | D’fhéadfadh sé damáiste a dhéanamh do thorthúlacht nó don leanbh sa bhroinn <*tabhair an tsainéifeacht más eol* > <*tabhair an bealach nochta má tá sé cruthaithe go cinntitheach nach bealach nochta ar bith eile is cúis leis an nguais*>. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Može štetno djelovati na plodnost ili naškoditi nerođenom djetetu <*navesti konkretan učinak ako je poznat* > <*navesti način izloženosti ako je nedvojbeno dokazano da niti jedan drugi način izloženosti ne uzrokuje takvu opasnost*>. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Può nuocere alla fertilità o al feto *<indicare l'effetto specifico, se noto><indicare la via di esposizione se è accertato che nessun'altra via di esposizione comporta il medesimo pericolo>*. |
 |  | LV | Var kaitēt auglībai vai nedzimušajam bērnam *<norādīt īpašo ietekmi, ja tā ir zināma> <norādīt iedarbības ceļu, ja ir nepārprotami pierādīts, ka citi iedarbības ceļi nerada bīstamību>.* |
 |  | LT | Gali pakenkti vaisingumui arba negimusiam vaikui <*nurodyti konkretų poveikį, jeigu žinomas>* <*nurodyti veikimo būdą, jeigu įtikinamai nustatyta, kad kiti veikimo būdai nepavojingi>.* |
@@ -1350,6 +1503,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Suspected of damaging fertility or the unborn child *<state specific effect if known> <state route of exposure if it is conclusively proven that no other routes of exposure cause the hazard>*. |
 |  | FR | Susceptible de nuire à la fertilité ou au fœtus *<indiquer l'effet s'il est connu> <indiquer la voie d'exposition s'il est formellement prouvé qu'aucune autre voie d'exposition ne conduit au même danger>*. |
 |  | GA | Ceaptar go bhféadfadh sé damáiste a dhéanamh do thorthúlacht nó don leanbh sa bhroinn <*tabhair an tsainéifeacht más eol* > <*tabhair an bealach nochta má tá sé cruthaithe go cinntitheach nach bealach nochta ar bith eile is cúis leis an nguais*>. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Sumnja na moguće štetno djelovanje na plodnost ili mogućnost štetnog djelovanja na nerođeno dijete <*navesti konkretan učinak ako je poznat* > <*navesti način izloženosti ako je nedvojbeno dokazano da niti jedan drugi način izloženosti ne uzrokuje takvu opasnost*>. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Sospettato di nuocere alla fertilità o al feto *<indicare l'effetto specifico, se noto> <indicare la via di esposizione se è accertato che nessun'altra via di esposizione comporta il medesimo pericolo>*. |
 |  | LV | Ir aizdomas, ka var kaitēt auglībai vai nedzimušajam bērnam *<norādīt īpašo ietekmi, ja tā ir zināma> <norādīt iedarbības ceļu, ja ir nepārprotami pierādīts, ka citi iedarbības ceļi nerada bīstamību>.* |
 |  | LT | Įtariama, kad kenkia vaisingumui arba negimusiam vaikui <*nurodyti konkretų poveikį, jeigu žinomas>* <*nurodyti veikimo būdą, jeigu įtikinamai nustatyta, kad kiti veikimo būdai nepavojingi>.* |
@@ -1376,6 +1532,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | May cause harm to breast-fed children. |
 |  | FR | Peut être nocif pour les bébés nourris au lait maternel. |
 |  | GA | D’fhéadfadh sé díobháil a dhéanamh do leanaí diúil. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Može štetno djelovati na djecu koja se hrane majčinim mlijekom. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Può essere nocivo per i lattanti allattati al seno. |
 |  | LV | Var radīt kaitējumu ar krūti barotam bērnam. |
 |  | LT | Gali pakenkti žindomam vaikui. |
@@ -1402,6 +1561,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Causes damage to organs *<or state all organs affected, if known> <state route of exposure if it is conclusively proven that no other routes of exposure cause the hazard>*. |
 |  | FR | Risque avéré d'effets graves pour les organes *<ou indiquer tous les organes affectés, s'ils sont connus> <indiquer la voie d'exposition s'il est formellement prouvé qu'aucune autre voie d'exposition ne conduit au même danger>*. |
 |  | GA | Déanann sé damáiste d’orgáin <*nó tabhair na horgáin go léir a bhuailtear, más eol*> <*tabhair an bealach nochta má tá sé cruthaithe go cinntitheach nach bealach nochta ar bith eile is cúis leis an nguais*>. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Uzrokuje oštećenje organa <*ili navesti sve organe na koje djeluje ako je poznato*> <*navesti način izloženosti ako je nedvojbeno dokazano da niti jedan drugi način izloženosti ne uzrokuje takvu opasnost*>. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Provoca danni agli organi *<o indicare tutti gli organi interessati, se noti> <indicare la via di esposizione se è accertato che nessun'altra via di esposizione comporta il medesimo pericolo>*. |
 |  | LV | Rada orgānu bojājumus *<vai norādīt visus skartos orgānus, ja tie ir zināmi> <norādīt iedarbības ceļu, ja ir nepārprotami pierādīts, ka citi iedarbības ceļi nerada bīstamību>.* |
 |  | LT | Kenkia organams <*arba nurodyti visus veikiamus organus, jeigu žinomi>* <*nurodyti veikimo būdą, jeigu įtikinamai nustatyta, kad kiti veikimo būdai nepavojingi>.* |
@@ -1428,6 +1590,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | May cause damage to organs *<or state all organs affected, if known> <state route of exposure if it is conclusively proven that no other routes of exposure cause the hazard>*. |
 |  | FR | Risque présumé d'effets graves pour les organes *<ou indiquer tous les organes affectés, s'ils sont connus> <indiquer la voie d'exposition s'il est formellement prouvé qu'aucune autre voie d'exposition ne conduit au même danger>.* |
 |  | GA | D’fhéadfadh damáiste a dhéanamh d’orgáin <*nó tabhair na horgáin go léir a bhuailtear, más eol*> <*tabhair an bealach nochta má tá sé cruthaithe go cinntitheach nach bealach nochta ar bith eile is cúis leis an nguais*>. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Može uzrokovati oštećenje organa <*ili navesti sve organe na koje djeluje ako je poznato*> <*navesti način izloženosti ako je nedvojbeno dokazano da niti jedan drugi način izloženosti ne uzrokuje takvu opasnost*>. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Può provocare danni agli organi *<o indicare tutti gli organi interessati, se noti> <indicare la via di esposizione se è accertato che nessun'altra via di esposizione comporta il medesimo pericolo>*. |
 |  | LV | Var izraisīt orgānu bojājumus *<vai norādīt visus skartos orgānus, ja tie ir zināmi> <norādīt iedarbības ceļu, ja ir nepārprotami pierādīts, ka citi iedarbības ceļi nerada bīstamību>.* |
 |  | LT | Gali pakenkti organams <*arba nurodyti visus veikiamus organus, jeigu žinomi>* <*nurodyti veikimo būdą, jeigu įtikinamai nustatyta, kad kiti veikimo būdai nepavojingi>*. |
@@ -1454,6 +1619,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Causes damage to organs *<or state all organs affected, if known>* through prolonged or repeated exposure *<state route of exposure if it is conclusively proven that no other routes of exposure cause the hazard>*. |
 |  | FR | Risque avéré d'effets graves pour les organes *<indiquer tous les organes affectés, s'ils sont connus>* à la suite d'expositions répétées ou d'une exposition prolongée *<indiquer la voie d'exposition s'il est formellement prouvé qu'aucune autre voie d'exposition ne conduit au même danger>*. |
 |  | GA | Déanann damáiste d’orgáin <*nó tabhair na horgáin go léir a bhuailtear, más eol*> trí nochtadh fada nó ilnochtadh <tabhair *an bealach nochta má tá sé cruthaithe go cinntitheach nach bealach nochta ar bith eile is cúis leis an nguais*>. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Uzrokuje oštećenje organa <*ili navesti sve organe na koje djeluje ako je poznato*> tijekom produljene ili ponavljane izloženosti <*navesti način izloženosti ako je nedvojbeno dokazano da niti jedan drugi način izloženosti ne uzrokuje takvu opasnost*>. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Provoca danni agli organi *<o indicare tutti gli organi interessati, se noti>* in caso di esposizione prolungata o ripetuta *<indicare la via di esposizione se è accertato che nessun'altra via di esposizione comporta il medesimo pericolo>*. |
 |  | LV | Izraisa orgānu bojājumus *<vai norādīt visus skartos orgānus, ja tie ir zināmi>* ilgstošas vai atkārtotas iedarbības rezultātā *<norādīt iedarbības ceļu, ja ir nepārprotami pierādīts, ka citi iedarbības ceļi nerada bīstamību>.* |
 |  | LT | Kenkia organams <*arba nurodyti visus veikiamus organus, jeigu žinoma>,* jeigu medžiaga veikia ilgai arba kartotinai <*nurodyti veikimo būdą, jeigu įtikinamai nustatyta, kad kiti veikimo būdai nepavojingi>.* |
@@ -1480,6 +1648,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | May cause damage to organs *<or state all organs affected, if known>* through prolonged or repeated exposure *<state route of exposure if it is conclusively proven that no other routes of exposure cause the hazard>*. |
 |  | FR | Risque présumé d'effets graves pour les organes *<ou indiquer tous les organes affectés, s'ils sont connus>* à la suite d'expositions répétées ou d'une exposition prolongée *<indiquer la voie d'exposition s'il est formellement prouvé qu'aucune autre voie d'exposition ne conduit au même danger>*. |
 |  | GA | D’fhéadfadh sé damáiste a dhéanamh d’orgáin <*nó tabhair na horgáin go léir a bhuailtear, más eol*> trí nochtadh fada nó ilnochtadh *<tabhair an bealach nochta má tá sé cruthaithe go cinntitheach nach bealach nochta ar bith eile is cúis leis an nguais*>. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Može uzrokovati oštećenje organa <*ili navesti sve organe na koje djeluje ako je poznato*> tijekom produljene ili ponavljane izloženosti <*navesti način izloženosti ako je nedvojbeno dokazano da niti jedan drugi način izloženosti ne uzrokuje takvu opasnost*>. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Può provocare danni agli organi *<o indicare tutti gli organi interessati, se noti>* in caso di esposizione prolungata o ripetuta *<indicare la via di esposizione se è accertato che nessun'altra via di esposizione comporta il medesimo pericolo>*. |
 |  | LV | Var izraisīt orgānu bojājumus *<vai norādīt visus skartos orgānus, ja tie ir zināmi>* ilgstošas vai atkārtotas iedarbības rezultātā *<norādīt iedarbības ceļu, ja ir nepārprotami pierādīts, ka citi iedarbības ceļi nerada bīstamību>.* |
 |  | LT | Gali pakenkti organams <*arba nurodyti visus veikiamus organus, jeigu žinomi>*, jeigu medžiaga veikia ilgai arba kartotinai <*nurodyti veikimo būdą, jeigu įtikinamai nustatyta, kad kiti veikimo būdai nepavojingi>.* |
@@ -1506,6 +1677,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Fatal if swallowed or in contact with skin |
 |  | FR | Mortel par ingestion ou par contact cutané |
 |  | GA | Ábhar marfach é seo má shlogtar é nó má theagmhaíonn leis an gcraiceann |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Smrtonosno ako se proguta ili u dodiru s kožom |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R0286) |  |  |
 |  | IT | Mortale in caso di ingestione o a contatto con la pelle |
 |  | LV | Var izraisīt nāvi, ja norīts vai saskaras ar ādu |
 |  | LT | Mirtina prarijus arba susilietus su oda |
@@ -1532,6 +1706,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Fatal if swallowed or if inhaled |
 |  | FR | Mortel par ingestion ou par inhalation |
 |  | GA | Ábhar marfach é seo má shlogtar nó má ionanálaítear é |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Smrtonosno ako se proguta ili ako se udiše |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R0286) |  |  |
 |  | IT | Mortale se ingerito o inalato |
 |  | LV | Var izraisīt nāvi, ja norīts vai iekļūst elpceļos |
 |  | LT | Mirtina prarijus arba įkvėpus |
@@ -1558,6 +1735,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Fatal in contact with skin or if inhaled |
 |  | FR | Mortel par contact cutané ou par inhalation |
 |  | GA | Ábhar marfach é seo má theagmhaíonn leis an gcraiceann nó má ionanálaítear é |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Smrtonosno u dodiru s kožom ili ako se udiše |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R0286) |  |  |
 |  | IT | Mortale a contatto con la pelle o in caso di inalazione |
 |  | LV | Var izraisīt nāvi, ja saskaras ar ādu vai nonāk elpceļos |
 |  | LT | Mirtina susilietus su oda arba įkvėpus |
@@ -1584,6 +1764,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Fatal if swallowed, in contact with skin or if inhaled |
 |  | FR | Mortel par ingestion, par contact cutané ou par inhalation |
 |  | GA | Ábhar marfach é seo má shlogtar, má theagmhaíonn leis an gcraiceann nó má ionanálaítear é |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Smrtonosno ako se proguta, u dodiru s kožom ili ako se udiše |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R0286) |  |  |
 |  | IT | Mortale se ingerito, a contatto con la pelle o se inalato |
 |  | LV | Var izraisīt nāvi, ja norīts, saskaras ar ādu vai iekļūst elpceļos |
 |  | LT | Mirtina prarijus, susilietus su oda arba įkvėpus |
@@ -1610,6 +1793,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Toxic if swallowed or in contact with skin |
 |  | FR | Toxique par ingestion ou par contact cutané |
 |  | GA | Ábhar tocsaineach má shlogtar é nó má theagmhaíonn leis an gcraiceann |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Otrovno ako se proguta ili u dodiru s kožom |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R0286) |  |  |
 |  | IT | Tossico se ingerito o a contatto con la pelle |
 |  | LV | Toksisks, ja norīts vai saskaras ar ādu |
 |  | LT | Toksiška prarijus arba susilietus su oda |
@@ -1636,6 +1822,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Toxic if swallowed or if inhaled |
 |  | FR | Toxique par ingestion ou par inhalation |
 |  | GA | Ábhar tocsaineach má shlogtar nó má ionanálaítear é |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Otrovno ako se proguta ili ako se udiše |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R0286) |  |  |
 |  | IT | Tossico se ingerito o inalato |
 |  | LV | Toksisks, ja norīts vai iekļūst elpceļos |
 |  | LT | Toksiška prarijus arba įkvėpus |
@@ -1662,6 +1851,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Toxic in contact with skin or if inhaled |
 |  | FR | Toxique par contact cutané ou par inhalation |
 |  | GA | Ábhar tocsaineach má theagmhaíonn leis an gcraiceann nó má ionanálaítear é |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Otrovno u dodiru s kožom ili ako se udiše |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R0286) |  |  |
 |  | IT | Tossico a contatto con la pelle o se inalato |
 |  | LV | Toksisks saskarē ar ādu vai ja iekļūst elpceļos |
 |  | LT | Toksiška susilietus su oda arba įkvėpus |
@@ -1688,6 +1880,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Toxic if swallowed, in contact with skin or if inhaled |
 |  | FR | Toxique par ingestion, par contact cutané ou par inhalation |
 |  | GA | Ábhar tocsaineach má shlogtar, má theagmhaíonn leis an gcraiceann nó má ionanálaítear é |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Otrovno ako se proguta, u dodiru s kožom ili ako se udiše |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R0286) |  |  |
 |  | IT | Tossico se ingerito, a contatto con la pelle o se inalato |
 |  | LV | Toksisks, ja norīts, saskaras ar ādu vai iekļūst elpceļos |
 |  | LT | Toksiška prarijus, susilietus su oda arba įkvėpus |
@@ -1714,6 +1909,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Harmful if swallowed or in contact with skin |
 |  | FR | Nocif en cas d’ingestion ou de contact cutané |
 |  | GA | Ábhar dochrach má shlogtar é nó má theagmhaíonn leis an gcraiceann |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Štetno ako se proguta ili u dodiru s kožom |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R0286) |  |  |
 |  | IT | Nocivo se ingerito o a contatto con la pelle |
 |  | LV | Kaitīgs, ja norīts vai saskaras ar ādu |
 |  | LT | Kenksminga prarijus arba susilietus su oda |
@@ -1740,6 +1938,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Harmful if swallowed or if inhaled |
 |  | FR | Nocif en cas d’ingestion ou d’inhalation |
 |  | GA | Ábhar dochrach má shlogtar nó má ionanálaítear é |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Štetno ako se proguta ili ako se udiše |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R0286) |  |  |
 |  | IT | Nocivo se ingerito o inalato |
 |  | LV | Kaitīgs, ja norīts vai iekļūst elpceļos |
 |  | LT | Kenksminga prarijus arba įkvėpus |
@@ -1766,6 +1967,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Harmful in contact with skin or if inhaled |
 |  | FR | Nocif en cas de contact cutané ou d’inhalation |
 |  | GA | Ábhar dochrach má theagmhaíonn leis an gcraiceann nó má ionanálaítear é |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Štetno u dodiru s kožom ili ako se udiše |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R0286) |  |  |
 |  | IT | Nocivo a contatto con la pelle o se inalato |
 |  | LV | Kaitīgs saskarē ar ādu vai ja iekļūst elpceļos |
 |  | LT | Kenksminga susilietus su oda arba įkvėpus |
@@ -1792,6 +1996,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Harmful if swallowed, in contact with skin or if inhaled |
 |  | FR | Nocif en cas d’ingestion, de contact cutané ou d’inhalation |
 |  | GA | Ábhar dochrach má shlogtar, má theagmhaíonn leis an gcraiceann nó má ionanálaítear é |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Štetno ako se proguta, u dodiru s kožom ili ako se udiše |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R0286) |  |  |
 |  | IT | Nocivo se ingerito, a contatto con la pelle o se inalato |
 |  | LV | Kaitīgs, ja norīts, saskaras ar ādu vai nonāk elpceļos |
 |  | LT | Kenksminga prarijus, susilietus su oda arba įkvėpus |
@@ -1818,6 +2025,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Very toxic to aquatic life. |
 |  | FR | Très toxique pour les organismes aquatiques. |
 |  | GA | An-tocsaineach don saol uisceach. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Vrlo otrovno za vodeni okoliš. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Molto tossico per gli organismi acquatici. |
 |  | LV | Ļoti toksisks ūdens organismiem. |
 |  | LT | Labai toksiška vandens organizmams. |
@@ -1844,6 +2054,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Very toxic to aquatic life with long lasting effects. |
 |  | FR | Très toxique pour les organismes aquatiques, entraîne des effets néfastes à long terme. |
 |  | GA | An-tocsaineach don saol uisceach, le héifeachtaí fadtréimhseacha. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Vrlo otrovno za vodeni okoliš, s dugotrajnim učincima. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Molto tossico per gli organismi acquatici con effetti di lunga durata. |
 |  | LV | Ļoti toksisks ūdens organismiem ar ilgstošām sekām. |
 |  | LT | Labai toksiška vandens organizmams, sukelia ilgalaikius pakitimus. |
@@ -1870,6 +2083,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Toxic to aquatic life with long lasting effects. |
 |  | FR | Toxique pour les organismes aquatiques, entraîne des effets néfastes à long terme. |
 |  | GA | Tocsaineach don saol uisceach, le héifeachtaí fadtréimhseacha. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Otrovno za vodeni okoliš s dugotrajnim učincima. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Tossico per gli organismi acquatici con effetti di lunga durata. |
 |  | LV | Toksisks ūdens organismiem ar ilgstošām sekām. |
 |  | LT | Toksiška vandens organizmams, sukelia ilgalaikius pakitimus. |
@@ -1896,6 +2112,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Harmful to aquatic life with long lasting effects. |
 |  | FR | Nocif pour les organismes aquatiques, entraîne des effets néfastes à long terme. |
 |  | GA | Díobhálach don saol uisceach, le héifeachtaí fadtréimhseacha. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Štetno za vodeni okoliš s dugotrajnim učincima. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Nocivo per gli organismi acquatici con effetti di lunga durata. |
 |  | LV | Kaitīgs ūdens organismiem ar ilgstošām sekām. |
 |  | LT | Kenksminga vandens organizmams, sukelia ilgalaikius pakitimus. |
@@ -1922,6 +2141,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | May cause long lasting harmful effects to aquatic life. |
 |  | FR | Peut être nocif à long terme pour les organismes aquatiques. |
 |  | GA | D’fhéadfadh sé a bheith ina chúis le héifeachtaí fadtréimhseacha díobhálacha ar an saol uisceach. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Može uzrokovati dugotrajne štetne učinke na vodeni okoliš. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Può essere nocivo per gli organismi acquatici con effetti di lunga durata. |
 |  | LV | Var radīt ilgstošas kaitīgas sekas ūdens organismiem. |
 |  | LT | Gali sukelti ilgalaikį kenksmingą poveikį vandens organizmams. |
@@ -1948,6 +2170,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | EN | Harms public health and the environment by destroying ozone in the upper atmosphere |
 |  | FR | Nuit à la santé publique et à l’environnement en détruisant l’ozone dans la haute atmosphère |
 |  | GA | Déanann an t-ábhar seo díobháil don tsláinte phoiblí agus don chomhshaol trí ózón san atmaisféar uachtarach a scriosadh |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Štetno za zdravlje ljudi i okoliš zbog uništavanja ozona u višoj atmosferi |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R0286) |  |  |
 |  | IT | Nuoce alla salute pubblica e all’ambiente distruggendo l’ozono dello strato superiore dell’atmosfera |
 |  | LV | Bīstams sabiedrības veselībai un videi, jo iznīcina ozonu atmosfēras augšējā slānī |
 |  | LT | Kenkia visuomenės sveikatai ir aplinkai, nes naikina ozono sluoksnį viršutinėje atmosferoje |

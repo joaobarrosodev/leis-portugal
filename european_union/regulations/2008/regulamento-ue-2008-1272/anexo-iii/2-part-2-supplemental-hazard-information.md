@@ -12,6 +12,9 @@
 |  | EN | Explosive when dry. |
 |  | FR | Explosif à l'état sec. |
 |  | GA | Pléascach agus é tirim. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Eksplozivno u suhom stanju. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Esplosivo allo stato secco. |
 |  | LV | Sprādzienbīstams sausā veidā. |
 |  | LT | Sausos būsenos gali sprogti. |
@@ -38,6 +41,9 @@
 |  | EN | Explosive with or without contact with air. |
 |  | FR | Danger d'explosion en contact ou sans contact avec l'air. |
 |  | GA | Pléascach i dteagmháil le haer nó gan é. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Eksplozivno u dodiru ili bez dodira sa zrakom. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Esplosivo a contatto o senza contatto con l'aria. |
 |  | LV | Sprādzienbīstams gaisa un bezgaisa vidē. |
 |  | LT | Gali sprogti ore arba beorėje erdvėje. |
@@ -64,6 +70,9 @@
 |  | EN | Reacts violently with water. |
 |  | FR | Réagit violemment au contact de l'eau. |
 |  | GA | Imoibríonn go foirtil le huisce. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Burno reagira s vodom. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Reagisce violentemente con l'acqua. |
 |  | LV | Aktīvi reaģē ar ūdeni. |
 |  | LT | Smarkiai reaguoja su vandeniu. |
@@ -90,6 +99,9 @@
 |  | EN | In use may form flammable/explosive vapour-air mixture. |
 |  | FR | Lors de l'utilisation, formation possible de mélange vapeur-air inflammable/explosif. |
 |  | GA | Agus é á úsáid d’fhéadfaí meascán inadhainte/pléascach gaile-aeir a chruthú. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Pri uporabi može nastati zapaljiva/eksplozivna smjesa parazrak. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Durante l'uso può formarsi una miscela vapore-aria esplosiva/infiammabile. |
 |  | LV | Izmantojot var veidot uzliesmojošu vai sprādzienbīstamu tvaiku un gaisa maisījumu. |
 |  | LT | Naudojama gali sudaryti degius (sprogius) garų-oro mišinius. |
@@ -116,6 +128,9 @@
 |  | EN | May form explosive peroxides. |
 |  | FR | Peut former des peroxydes explosifs. |
 |  | GA | D’fhéadfadh sé sárocsaídí pléascacha a chruthú. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Može stvarati eksplozivne perokside. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Può formare perossidi esplosivi. |
 |  | LV | Var veidot sprādzienbīstamus peroksīdus. |
 |  | LT | Gali sudaryti sprogius peroksidus. |
@@ -142,6 +157,9 @@
 |  | EN | Risk of explosion if heated under confinement. |
 |  | FR | Risque d'explosion si chauffé en ambiance confinée. |
 |  | GA | Baol pléasctha arna théamh i limistéar iata. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Opasnost od eksplozije ako se zagrijava u zatvorenom prostoru. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Rischio di esplosione per riscaldamento in ambiente confinato. |
 |  | LV | Sprādziena draudi, karsējot slēgtā vidē. |
 |  | LT | Gali sprogti, jei kaitinama sandariai uždaryta. |
@@ -168,6 +186,9 @@
 |  | EN | Contact with water liberates toxic gas. |
 |  | FR | Au contact de l'eau, dégage des gaz toxiques. |
 |  | GA | I dteagmháil le huisce scaoiltear gás tocsaineach. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | U dodiru s vodom oslobađa otrovni plin. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | A contatto con l'acqua libera un gas tossico. |
 |  | LV | Saskaroties ar ūdeni, izdala toksiskas gāzes. |
 |  | LT | Kontaktuodama su vandeniu išskiria toksiškas dujas. |
@@ -194,6 +215,9 @@
 |  | EN | Contact with acids liberates toxic gas. |
 |  | FR | Au contact d'un acide, dégage un gaz toxique. |
 |  | GA | I dteagmháil le haigéid scaoiltear gás tocsaineach. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | U dodiru s kiselinama oslobađa otrovni plin. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | A contatto con acidi libera gas tossici. |
 |  | LV | Saskaroties ar skābēm, izdala toksiskas gāzes. |
 |  | LT | Kontaktuodama su rūgštimis išskiria toksiškas dujas. |
@@ -220,6 +244,9 @@
 |  | EN | Contact with acids liberates very toxic gas. |
 |  | FR | Au contact d'un acide, dégage un gaz très toxique. |
 |  | GA | I dteagmháil le haigéid scaoiltear gás an-tocsaineach. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | U dodiru s kiselinama oslobađa vrlo otrovni plin. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | A contatto con acidi libera gas molto tossici. |
 |  | LV | Saskaroties ar skābēm, izdala ļoti toksiskas gāzes. |
 |  | LT | Kontaktuodama su rūgštimis išskiria labai toksiškas dujas. |
@@ -246,6 +273,9 @@
 |  | EN | Repeated exposure may cause skin dryness or cracking. |
 |  | FR | L'exposition répétée peut provoquer dessèchement ou gerçures de la peau. |
 |  | GA | D’fhéadfadh tirimeacht chraicinn nó scoilteadh craicinn a bheith mar thoradh ar ilnochtadh. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Ponavljano izlaganje može prouzročiti sušenje ili pucanje kože. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | L'esposizione ripetuta può provocare secchezza o screpolature della pelle. |
 |  | LV | Atkārtota iedarbība var radīt sausu ādu vai izraisīt tās sprēgāšanu. |
 |  | LT | Pakartotinis poveikis gali sukelti odos džiūvimą arba skilinėjimą. |
@@ -272,6 +302,9 @@
 |  | EN | Toxic by eye contact. |
 |  | FR | Toxique par contact oculaire. |
 |  | GA | Tocsaineach trí theagmháil leis an tsúil. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Otrovno u dodiru s očima. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Tossico per contatto oculare. |
 |  | LV | Toksisks saskarē ar acīm. |
 |  | LT | Toksiška patekus į akis. |
@@ -298,6 +331,9 @@
 |  | EN | Corrosive to the respiratory tract. |
 |  | FR | Corrosif pour les voies respiratoires. |
 |  | GA | Creimneach don chonair riospráide. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Nagrizajuće za dišni sustav. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Corrosivo per le vie respiratorie. |
 |  | LV | Kodīgs elpceļiem. |
 |  | LT | Ėsdina kvėpavimo takus. |

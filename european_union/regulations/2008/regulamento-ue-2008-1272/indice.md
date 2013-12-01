@@ -424,32 +424,32 @@
 
 > () JO L 144 de 4.6.1997, p. 19.
 
-> ([^*1^](http://publications.europa.eu/resource/cellar/d78af101-d8de-41cd-9dac-47aadb196cf6.0017.02/DOC_1#src.E0029)) JO L 353 de 31.12.2008, p. 1»;
+> ([^*1^](http://publications.europa.eu/resource/cellar/70bed1a0-acd3-4e52-8b09-463b958e8462.0018.03/DOC_2#src.E0029)) JO L 353 de 31.12.2008, p. 1»;
 
-> ([^*2^](http://publications.europa.eu/resource/cellar/d78af101-d8de-41cd-9dac-47aadb196cf6.0017.02/DOC_1#src.E0030)) JO L 353 de 31.12.2008, p. 1».
+> ([^*2^](http://publications.europa.eu/resource/cellar/70bed1a0-acd3-4e52-8b09-463b958e8462.0018.03/DOC_2#src.E0030)) JO L 353 de 31.12.2008, p. 1».
 
-> ([^*3^](http://publications.europa.eu/resource/cellar/d78af101-d8de-41cd-9dac-47aadb196cf6.0017.02/DOC_1#src.E0031)) JO L 353 de 31.12.2008, p. 1»
+> ([^*3^](http://publications.europa.eu/resource/cellar/70bed1a0-acd3-4e52-8b09-463b958e8462.0018.03/DOC_2#src.E0031)) JO L 353 de 31.12.2008, p. 1»
 
-> [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) ([^1^](http://publications.europa.eu/resource/cellar/d78af101-d8de-41cd-9dac-47aadb196cf6.0017.02/DOC_1#src.E0037)) Até à data, o método de cálculo encontra-se validado para as misturas que contenham menos de 6 componentes voláteis. Esses componentes podem ser líquidos inflamáveis como os hidrocarbonetos, éteres, álcoois, ésteres (com excepção dos acrilatos) e água. Contudo, não se encontra ainda validado para as misturas que contenham compostos sulfurosos halogenados e/ou componentes fosfóricos, bem como acrilatos reactivos.
+> [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) ([^1^](http://publications.europa.eu/resource/cellar/70bed1a0-acd3-4e52-8b09-463b958e8462.0018.03/DOC_2#src.E0037)) Até à data, o método de cálculo encontra-se validado para as misturas que contenham menos de 6 componentes voláteis. Esses componentes podem ser líquidos inflamáveis como os hidrocarbonetos, éteres, álcoois, ésteres (com excepção dos acrilatos) e água. Contudo, não se encontra ainda validado para as misturas que contenham compostos sulfurosos halogenados e/ou componentes fosfóricos, bem como acrilatos reactivos.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/d78af101-d8de-41cd-9dac-47aadb196cf6.0017.02/DOC_1#src.E0038)) Se o ponto de inflamação calculado exceder em menos de 5 °C o critério de classificação relevante, o método de cálculo não pode ser utilizado e o ponto de inflamação deve ser determinado experimentalmente.**◄**
+> ([^2^](http://publications.europa.eu/resource/cellar/70bed1a0-acd3-4e52-8b09-463b958e8462.0018.03/DOC_2#src.E0038)) Se o ponto de inflamação calculado exceder em menos de 5 °C o critério de classificação relevante, o método de cálculo não pode ser utilizado e o ponto de inflamação deve ser determinado experimentalmente.**◄**
 
-> ([^2^](http://publications.europa.eu/resource/cellar/d78af101-d8de-41cd-9dac-47aadb196cf6.0017.02/DOC_1#src.E0040)) Ver pontos 28.1, 28.2 e 28.3 e Quadro 28.3 das Recomendações da ONU relativas ao Transporte de Mercadorias Perigosas, Manual de Ensaios e Critérios das Nações Unidas.
+> ([^2^](http://publications.europa.eu/resource/cellar/70bed1a0-acd3-4e52-8b09-463b958e8462.0018.03/DOC_2#src.E0040)) Ver pontos 28.1, 28.2 e 28.3 e Quadro 28.3 das Recomendações da ONU relativas ao Transporte de Mercadorias Perigosas, Manual de Ensaios e Critérios das Nações Unidas.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/d78af101-d8de-41cd-9dac-47aadb196cf6.0017.02/DOC_1#src.E0041)) Ver pontos 28.1, 28.2 e 28.3 e Quadro 28.3 das Recomendações da ONU relativas ao Transporte de Mercadorias Perigosas, Manual de Ensaios e Critérios.
+> ([^2^](http://publications.europa.eu/resource/cellar/70bed1a0-acd3-4e52-8b09-463b958e8462.0018.03/DOC_2#src.E0041)) Ver pontos 28.1, 28.2 e 28.3 e Quadro 28.3 das Recomendações da ONU relativas ao Transporte de Mercadorias Perigosas, Manual de Ensaios e Critérios.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/d78af101-d8de-41cd-9dac-47aadb196cf6.0017.02/DOC_1#src.E0042)) Conforme determinado pelos ensaios da série E prescritos na Parte II das Recomendações da ONU relativas ao Transporte de Mercadorias Perigosas, Manual de Ensaios e Critérios.
+> ([^2^](http://publications.europa.eu/resource/cellar/70bed1a0-acd3-4e52-8b09-463b958e8462.0018.03/DOC_2#src.E0042)) Conforme determinado pelos ensaios da série E prescritos na Parte II das Recomendações da ONU relativas ao Transporte de Mercadorias Perigosas, Manual de Ensaios e Critérios.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/d78af101-d8de-41cd-9dac-47aadb196cf6.0017.02/DOC_1#src.E0044)) [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) Quando as misturas contêm componentes para os quais não se dispõe de dados de toxicidade aguda em relação a todas as vias de exposição, podem extrapolar-se estimativas de toxicidade aguda a partir dos dados disponíveis, aplicados às vias pertinentes (ver ponto 3.1.3.2). Todavia, legislação específica pode exigir que uma determinada via de exposição seja submetida a ensaio. Nestes casos, a classificação é efectuada para essa via, com base nas exigências legais.**◄**
+> ([^2^](http://publications.europa.eu/resource/cellar/70bed1a0-acd3-4e52-8b09-463b958e8462.0018.03/DOC_2#src.E0044)) [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) Quando as misturas contêm componentes para os quais não se dispõe de dados de toxicidade aguda em relação a todas as vias de exposição, podem extrapolar-se estimativas de toxicidade aguda a partir dos dados disponíveis, aplicados às vias pertinentes (ver ponto 3.1.3.2). Todavia, legislação específica pode exigir que uma determinada via de exposição seja submetida a ensaio. Nestes casos, a classificação é efectuada para essa via, com base nas exigências legais.**◄**
 
-> ([^3^](http://publications.europa.eu/resource/cellar/d78af101-d8de-41cd-9dac-47aadb196cf6.0017.02/DOC_1#src.E0046)) Actualmente, não existem modelos animais reconhecidos e validados para testar a hipersensibilidade respiratória. Em determinadas circunstâncias, os dados obtidos em estudos com animais podem proporcionar informações úteis para uma avaliação da suficiência da prova.
+> ([^3^](http://publications.europa.eu/resource/cellar/70bed1a0-acd3-4e52-8b09-463b958e8462.0018.03/DOC_2#src.E0046)) Actualmente, não existem modelos animais reconhecidos e validados para testar a hipersensibilidade respiratória. Em determinadas circunstâncias, os dados obtidos em estudos com animais podem proporcionar informações úteis para uma avaliação da suficiência da prova.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/d78af101-d8de-41cd-9dac-47aadb196cf6.0017.02/DOC_1#src.E0047)) Não se conhecem completamente os mecanismos que levam as substâncias a induzir sintomas de asma. Como medida preventiva, essas substâncias são consideradas sensibilizantes respiratórios. No entanto, se se puder demonstrar, com base em provas, que essas substâncias induzem sintomas de asma por irritação apenas em pessoas com hiper-reactividade brônquica, não deviam ser consideradas sensibilizantes respiratórios.
+> ([^4^](http://publications.europa.eu/resource/cellar/70bed1a0-acd3-4e52-8b09-463b958e8462.0018.03/DOC_2#src.E0047)) Não se conhecem completamente os mecanismos que levam as substâncias a induzir sintomas de asma. Como medida preventiva, essas substâncias são consideradas sensibilizantes respiratórios. No entanto, se se puder demonstrar, com base em provas, que essas substâncias induzem sintomas de asma por irritação apenas em pessoas com hiper-reactividade brônquica, não deviam ser consideradas sensibilizantes respiratórios.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/d78af101-d8de-41cd-9dac-47aadb196cf6.0017.02/DOC_1#src.E0049)) Reconhece-se que o índice de acasalamento e o índice de fertilidade podem também ser afectados pelo macho.
+> ([^4^](http://publications.europa.eu/resource/cellar/70bed1a0-acd3-4e52-8b09-463b958e8462.0018.03/DOC_2#src.E0049)) Reconhece-se que o índice de acasalamento e o índice de fertilidade podem também ser afectados pelo macho.
 
-> ([^*4^](http://publications.europa.eu/resource/cellar/d78af101-d8de-41cd-9dac-47aadb196cf6.0017.02/DOC_1#src.E0050)) A Agência Europeia dos Produtos Químicos emitiu orientações específicas sobre o modo como estes dados respeitantes a essas substâncias podem ser usados de modo a respeitarem os requisitos dos critérios de classificação.
+> ([^5^](http://publications.europa.eu/resource/cellar/70bed1a0-acd3-4e52-8b09-463b958e8462.0018.03/DOC_2#src.E0050)) A Agência Europeia dos Produtos Químicos emitiu orientações específicas sobre o modo como estes dados respeitantes a essas substâncias podem ser usados de modo a respeitarem os requisitos dos critérios de classificação.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/d78af101-d8de-41cd-9dac-47aadb196cf6.0017.02/DOC_1#src.E0055)) JO L 286 de 31.10.2009, p. 1.
+> ([^6^](http://publications.europa.eu/resource/cellar/70bed1a0-acd3-4e52-8b09-463b958e8462.0018.03/DOC_2#src.E0055)) JO L 286 de 31.10.2009, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/d78af101-d8de-41cd-9dac-47aadb196cf6.0017.02/DOC_1#src.E0057)) JO C 146 A de 15.6.1990.
+> ([^6^](http://publications.europa.eu/resource/cellar/70bed1a0-acd3-4e52-8b09-463b958e8462.0018.03/DOC_2#src.E0057)) JO C 146 A de 15.6.1990.

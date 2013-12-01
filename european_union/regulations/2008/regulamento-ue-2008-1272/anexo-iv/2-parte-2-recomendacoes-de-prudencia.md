@@ -14,6 +14,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | If medical advice is needed, have product container or label at hand. |
 |  | FR | En cas de consultation d’un médecin, garder à disposition le récipient ou l’étiquette. |
 |  | GA | Más gá comhairle liachta, bíodh coimeádán nó lipéad an táirge ina aice láimhe. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Ako je potrebna liječnička pomoć pokazati spremnik ili naljepnicu. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | In caso di consultazione di un medico, tenere a disposizione il contenitore o l'etichetta del prodotto. |
 |  | LV | Medicīniska padoma nepieciešamības gadījumā attiecīgā informācija ir norādīta uz iepakojuma vai etiķetes. |
 |  | LT | Jei reikalinga gydytojo konsultacija, su savimi turėkite produkto talpyklą ar jo etiketę. |
@@ -40,6 +43,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Keep out of reach of children. |
 |  | FR | Tenir hors de portée des enfants. |
 |  | GA | Coimeád as aimsiú leanaí. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Čuvati izvan dohvata djece. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Tenere fuori dalla portata dei bambini. |
 |  | LV | Sargāt no bērniem. |
 |  | LT | Laikyti vaikams neprieinamoje vietoje. |
@@ -66,6 +72,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Read label before use. |
 |  | FR | Lire l’étiquette avant utilisation. |
 |  | GA | Léigh an lipéad roimh úsáid. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Prije uporabe pročitati naljepnicu. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Leggere l’etichetta prima dell’uso. |
 |  | LV | Pirms izmantošanas izlasīt etiķeti. |
 |  | LT | Prieš naudojimą perskaityti etiketę. |
@@ -92,6 +101,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Obtain special instructions before use. |
 |  | FR | Se procurer les instructions avant utilisation. |
 |  | GA | Faigh treoracha speisialta roimh úsáid. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Prije uporabe pribaviti posebne upute. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Procurarsi istruzioni specifiche prima dell’uso. |
 |  | LV | Pirms lietošanas saņemt speciālu instruktāžu. |
 |  | LT | Prieš naudojimą gauti specialias instrukcijas. |
@@ -118,6 +130,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Do not handle until all safety precautions have been read and understood. |
 |  | FR | Ne pas manipuler avant d’avoir lu et compris toutes les précautions de sécurité. |
 |  | GA | Ná láimhsigh go dtí go léifear agus go dtuigfear gach ráiteas réamhchúraim sábháilteachta. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Ne rukovati prije upoznavanja i razumijevanja sigurnosnih mjera predostrožnosti. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Non manipolare prima di avere letto e compreso tutte le avvertenze. |
 |  | LV | Neizmantot pirms nav izlasīti un saprasti visi apzīmējumi. |
 |  | LT | Nenaudoti, jeigu neperskaityti ar nesuprasti visi saugos įspėjimai. |
@@ -144,6 +159,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Keep away from heat/sparks/open flames/hot surfaces. — No smoking. |
 |  | FR | Tenir à l’écart de la chaleur/des étincelles/des flammes nues/des surfaces chaudes. — Ne pas fumer. |
 |  | GA | Coimeád ó theas/splancacha/lasair gan chosaint/dromchlaí te. — Ná caitear tobac. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Čuvati odvojeno od topline/iskre/otvorenog plamena/vrućih površina. – Ne pušiti. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Tenere lontano da fonti di calore/scintille/fiamme libere/superfici riscaldate. — Non fumare. |
 |  | LV | Nelietot vietās, kur ir sastopams karstums/dzirksteles/atklāta uguns/…/karstas virsmas. Nesmēķēt. |
 |  | LT | Laikyti atokiau nuo šilumos šaltinių/žiežirbų/atviros liepsnos/karštų paviršių. — Nerūkyti. |
@@ -170,6 +188,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Do not spray on an open flame or other ignition source. |
 |  | FR | Ne pas vaporiser sur une flamme nue ou sur toute autre source d’ignition. |
 |  | GA | Ná spraeáil ar lasair gan chosaint ná ar fhoinse eile adhainte. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Ne prskati u otvoreni plamen ili drugi izvor paljenja. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Non vaporizzare su una fiamma libera o altra fonte di accensione. |
 |  | LV | Neizsmidzināt uz atklātas uguns vai citiem aizdegšanās avotiem. |
 |  | LT | Nepurkšti į atvirą liepsną arba kitus degimo šaltinius. |
@@ -196,6 +217,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Keep/Store away from clothing/…/combustible materials. |
 |  | FR | Tenir/stocker à l’écart des vêtements/…/matières combustibles |
 |  | GA | Coimeád/Stóráil glan ar éadaí/…/ábhair indóite. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Čuvati/skladištiti odvojeno od odjeće/…/zapaljivih materijala. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Tenere/conservare lontano da indumenti/……./materiali combustibili. |
 |  | LV | Turēt/uzglabāt vietās, kur nav piekļuves drēbēm/…/uzliesmojošiem materiāliem. |
 |  | LT | Laikyti/sandėliuoti atokiau nuo drabužių/…/degių medžiagų. |
@@ -222,6 +246,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Take any precaution to avoid mixing with combustibles… |
 |  | FR | Prendre toutes précautions pour éviter de mélanger avec des matières combustibles… |
 |  | GA | Déan gach réamhchúram chun meascadh le hábhair indóite a sheachaint… |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Poduzeti sve mjere opreza za sprječavanje miješanja sa zapaljivim… |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Prendere ogni precauzione per evitare di miscelare con sostanze combustibili…. |
 |  | LV | Nekādā gadījumā nemaisīt ar viegli uzliesmojošām vielām… |
 |  | LT | Imtis visų atsargumo priemonių, kad nebūtų sumaišyta su degiomis medžiagomis… |
@@ -248,6 +275,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Do not allow contact with air. |
 |  | FR | Ne pas laisser au contact de l’air. |
 |  | GA | Ná ceadaigh teagmháil le haer. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Spriječiti dodir sa zrakom. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Evitare il contatto con l’aria. |
 |  | LV | Nepieļaut kontaktu ar gaisu. |
 |  | LT | Saugoti nuo kontakto su oru. |
@@ -274,6 +304,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Keep away from any possible contact with water, because of violent reaction and possible flash fire. |
 |  | FR | Éviter tout contact avec l’eau, à cause du risque de réaction violente et d’inflammation spontanée. |
 |  | GA | Ná ceadaigh teagmháil de shaghas ar bith le huisce, mar gheall ar imoibriú foirtil agus splancthine a d’fhéadfadh a bheith ann. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Spriječiti svaki dodir s vodom zbog burne reakcije i mogućeg zapaljenja. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Evitare qualsiasi contatto con l’acqua: pericolo di reazione violenta e di infiammazione spontanea. |
 |  | LV | Nepieļaut kontaktu ar ūdeni īpaši stipras reakcijas un iespējamas eksplozijas dēļ. |
 |  | LT | Saugoti nuo bet kokio galimo kontakto su vandeniu, nes smarkiai reaguoja ir gali susidaryti ugnies pliūpsnis. |
@@ -300,6 +333,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Keep wetted with… |
 |  | FR | Maintenir humidifié avec… |
 |  | GA | Coimeád fliuchta le… |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Čuvati navlaženo s… |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Mantenere umido con…. |
 |  | LV | Vienmēr samitrināt ar … |
 |  | LT | Laikyti sudrėkintą (kuo) |
@@ -326,6 +362,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Handle under inert gas. |
 |  | FR | Manipuler sous gaz inerte. |
 |  | GA | Láimhsigh faoi thriathghás. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Rukovati u inertnom plinu. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Manipolare in atmosfera di gas inerte. |
 |  | LV | Rīkoties tikai inertas gāzes apstākļos. |
 |  | LT | Tvarkyti inertinėse dujose. |
@@ -352,6 +391,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Protect from moisture. |
 |  | FR | Protéger de l’humidité. |
 |  | GA | Cosain ar thaise. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Zaštititi od vlage. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Proteggere dall’umidità. |
 |  | LV | Aizsargāt no mitruma. |
 |  | LT | Saugoti nuo drėgmės. |
@@ -378,6 +420,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Keep container tightly closed. |
 |  | FR | Maintenir le récipient fermé de manière étanche. |
 |  | GA | Coimeád an coimeádán dúnta go docht. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Čuvati u dobro zatvorenom spremniku. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Tenere il recipiente ben chiuso. |
 |  | LV | Tvertni stingri noslēgt. |
 |  | LT | Talpyklą laikyti sandariai uždarytą. |
@@ -404,6 +449,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Keep only in original container. |
 |  | FR | Conserver uniquement dans le récipient d’origine. |
 |  | GA | Coimeád sa choimeádán bunaidh amháin. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Čuvati samo u originalnom spremniku. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Conservare soltanto nel contenitore originale. |
 |  | LV | Turēt tikai oriģinālā iepakojumā. |
 |  | LT | Laikyti tik originalioje talpykloje. |
@@ -430,6 +478,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Keep cool. |
 |  | FR | Tenir au frais. |
 |  | GA | Coimeád fionnuar é |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Održavati hladnim. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Conservare in luogo fresco. |
 |  | LV | Turēt vēsumā. |
 |  | LT | Laikyti vėsioje vietoje. |
@@ -456,6 +507,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Ground/bond container and receiving equipment. |
 |  | FR | Mise à la terre/liaison équipotentielle du récipient et du matériel de réception. |
 |  | GA | Nasc an coimeádán agus an trealamh glactha leis an talamh. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Uzemljiti/učvrstiti spremnik i opremu za prihvat kemikalije. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Mettere a terra/massa il contenitore e il dispositivo ricevente. |
 |  | LV | Tvertnes un iekārtas saņemšanai ievietot zemē/sasaistīt |
 |  | LT | Įžeminti/įtvirtinti talpyklą ir priėmimo įrangą. |
@@ -482,6 +536,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Use explosion-proof electrical/ventilating/lighting/…/equipment. |
 |  | FR | Utiliser du matériel électrique/de ventilation/d’éclairage/…/antidéflagrant. |
 |  | GA | Bain úsáid as trealamh pléascdhíonach leictreach/aerála/soilsiúcháin/…. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Rabiti električnu/ventilacijsku/rasvjetnu/…/opremu koja neće izazvati eksploziju. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Utilizzare impianti elettrici/di ventilazione/d’illuminazione/…/a prova di esplosione. |
 |  | LV | Izmantot sprādziendrošas elektriskas/ar ventilāciju/izgaismotas/…/iekārtas |
 |  | LT | Naudoti sprogimui atsparią elektros/ventiliacijos/apšvietimo/…/įrangą. |
@@ -508,6 +565,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Use only non-sparking tools. |
 |  | FR | Ne pas utiliser d'outils produisant des étincelles. |
 |  | GA | Bain úsáid as uirlisí neamhspréachta amháin. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Rabiti samo neiskreći alat. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Utilizzare solo utensili antiscintillamento. |
 |  | LV | Izmantot instrumentus, kas nerada dzirksteles. |
 |  | LT | Naudoti tik kibirkščių nekeliančius įrankius. |
@@ -534,6 +594,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Take precautionary measures against static discharge. |
 |  | FR | Prendre des mesures de précaution contre les décharges électrostatiques. |
 |  | GA | Déan bearta réamhchúraim in aghaidh díluchtú statach. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Poduzeti mjere protiv pojave statičkog elektriciteta. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Prendere precauzioni contro le scariche elettrostatiche. |
 |  | LV | Nodrošināties pret statiskās enerģijas izlādi. |
 |  | LT | Imtis atsargumo priemonių statinei iškrovai išvengti. |
@@ -560,6 +623,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Keep reduction valves free from grease and oil. |
 |  | FR | S’assurer de l’absence de graisse ou d’huile sur les soupapes de réduction. |
 |  | GA | Coimeád comhlaí brúlaghdaithe saor ó ghréisc agus ó ola. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Spriječiti dodir redukcijskih ventila s masti i uljem. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Mantenere le valvole di riduzione libere da grasso e olio. |
 |  | LV | Turēt reducēšanās vārstus tīrus no taukiem un eļļas. |
 |  | LT | Saugoti, kad ant redukcinių vožtuvų nepatektų riebalų ir tepalų. |
@@ -586,6 +652,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Do not subject to grinding/shock/…/friction. |
 |  | FR | Éviter les abrasions/les chocs/…/les frottements. |
 |  | GA | Ná nocht do mheilt/do thurraing/…/do fhrithchuimilt. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Ne izlagati mrvljenju/udarcima/…/trenju. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Evitare le abrasioni/gli urti/…./gli attriti. |
 |  | LV | Nepakļaut drupināšanai/triecienam/…/berzei |
 |  | LT | Nešlifuoti/netrankyti/…/netrinti. |
@@ -612,6 +681,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Pressurized container: Do not pierce or burn, even after use. |
 |  | FR | Récipient sous pression: ne pas perforer, ni brûler, même après usage. |
 |  | GA | Coimeádán brúchóirithe: Ná toll agus ná dóigh, fiú tar éis úsáide. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Posuda je pod tlakom: ne bušiti, niti paliti čak niti nakon uporabe. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Recipiente sotto pressione: non perforare né bruciare, neppure dopo l’uso. |
 |  | LV | Tvertne zem spiediena: nedurt vai nededzināt, arī pēc izlietošanas. |
 |  | LT | Slėginis indas. Nepradurti ir nedeginti net panaudoto. |
@@ -638,6 +710,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Do not breathe dust/fume/gas/mist/vapours/spray. |
 |  | FR | Ne pas respirer les poussières/fumées/gaz/brouillards/vapeurs/aérosols. |
 |  | GA | Ná hanálaigh deannach/múch/gás/ceo/gala/sprae. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Ne udisati prašinu/dim/plin/maglu/pare/aerosol. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Non respirare la polvere/i fumi/i gas/la nebbia/i vapori/gli aerosol. |
 |  | LV | Neieelpot putekļus/tvaikus/gāzi/dūmus/izgarojumus/smidzinājumu. |
 |  | LT | Neįkvėpti dulkių/dūmų/dujų/rūko/garų/aerozolio. |
@@ -664,6 +739,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Avoid breathing dust/fume/gas/mist/vapours/spray. |
 |  | FR | Éviter de respirer les poussières/fumées/gaz/brouillards/vapeurs/aérosols. |
 |  | GA | Seachain deannach/múch/gás/ceo/gala/sprae a análú. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Izbjegavati udisanje prašine/dima/plina/magle/pare/aerosola. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Evitare di respirare la polvere/i fumi/i gas/la nebbia/i vapori/gli aerosol. |
 |  | LV | Izvairīties ieelpot putekļus/tvaikus/gāzi/dūmus/izgarojumus/smidzinājumu. |
 |  | LT | Stengtis neįkvėpti dulkių/dūmų/dujų/rūko/garų/aerozolio. |
@@ -690,6 +768,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Do not get in eyes, on skin, or on clothing. |
 |  | FR | Éviter tout contact avec les yeux, la peau ou les vêtements. |
 |  | GA | Ná lig sna súile, ar an gcraiceann, ná ar éadaí. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Spriječiti dodir s očima, kožom ili odjećom. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Evitare il contatto con gli occhi, la pelle o gli indumenti. |
 |  | LV | Nepieļaut nokļūšanu acīs, uz ādas vai uz drēbēm. |
 |  | LT | Saugotis, kad nepatektų į akis, ant odos ar drabužių. |
@@ -716,6 +797,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Avoid contact during pregnancy/while nursing. |
 |  | FR | Éviter tout contact avec la substance au cours de la grossesse/pendant l’allaitement. |
 |  | GA | Seachain teagmháil le linn toirchis/agus an chíoch á tabhairt. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Izbjegavati dodir tijekom trudnoće/dojenja. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Evitare il contatto durante la gravidanza/l’allattamento. |
 |  | LV | Izvairīties no saskares grūtniecības laikā/barojot bērnu ar krūti. |
 |  | LT | Vengti kontakto nėštumo metu/maitinant krūtimi. |
@@ -742,6 +826,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Wash … thoroughly after handling. |
 |  | FR | Se laver … soigneusement après manipulation. |
 |  | GA | Nigh … go lánchúramach tar éis láimhsithe. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Nakon uporabe temeljito oprati …. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Lavare accuratamente … dopo l’uso. |
 |  | LV | Pēc izmantošanas … kārtīgi nomazgāt. |
 |  | LT | Po naudojimo kruopščiai nuplauti … |
@@ -768,6 +855,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Do no eat, drink or smoke when using this product. |
 |  | FR | Ne pas manger, boire ou fumer en manipulant ce produit. |
 |  | GA | Ná hith, ná hól agus ná caitear tobac agus an táirge seo á úsáid. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Pri rukovanju proizvodom ne jesti, piti niti pušiti. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Non mangiare, né bere, né fumare durante l’uso. |
 |  | LV | Neēst, nedzert un nesmēķēt produkta izmantošanas laikā. |
 |  | LT | Naudojant šį produktą, nevalgyti, negerti ir nerūkyti. |
@@ -794,6 +884,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Use only outdoors or in a well-ventilated area. |
 |  | FR | Utiliser seulement en plein air ou dans un endroit bien ventilé. |
 |  | GA | Úsáid amuigh faoin aer nó i limistéar dea-aerálaithe amháin. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Rabiti samo na otvorenom ili u dobro prozračenom prostoru. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Utilizzare soltanto all’aperto o in luogo ben ventilato. |
 |  | LV | Izmantot tikai ārā vai labi vēdināmās telpās. |
 |  | LT | Naudoti tik lauke arba gerai vėdinamoje patalpoje. |
@@ -820,6 +913,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Contaminated work clothing should not be allowed out of the workplace. |
 |  | FR | Les vêtements de travail contaminés ne devraient pas sortir du lieu de travail. |
 |  | GA | Níor chóir éadaí éillithe oibre a ligean amach as an láthair oibre. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Zagađena radna odjeća ne smije se iznositi izvan radnog prostora. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Gli indumenti da lavoro contaminati non devono essere portati fuori dal luogo di lavoro. |
 |  | LV | Piesārņoto darba apģērbu neiznest ārpus darba telpām. |
 |  | LT | Užterštų darbo drabužių negalima išnešti iš darbo vietos. |
@@ -846,6 +942,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Avoid release to the environment. |
 |  | FR | Éviter le rejet dans l’environnement. |
 |  | GA | Ná scaoiltear amach sa chomhshaol. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Izbjegavati ispuštanje u okoliš. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Non disperdere nell’ambiente. |
 |  | LV | Izvairīties no izplatīšanas apkārtējā vidē. |
 |  | LT | Saugoti, kad nepatektų į aplinką. |
@@ -872,6 +971,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Wear protective gloves/protective clothing/eye protection/face protection. |
 |  | FR | Porter des gants de protection/des vêtements de protection/un équipement de protection des yeux/du visage. |
 |  | GA | Caith lámhainní cosanta/éadaí cosanta/cosaint súile/cosaint aghaidhe. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Nositi zaštitne rukavice/zaštitno odijelo/zaštitu za oči/zaštitu za lice. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Indossare guanti/indumenti protettivi/Proteggere gli occhi/il viso. |
 |  | LV | Izmantot aizsargcimdus/aizsargdrēbes/acu aizsargus/sejas aizsargus. |
 |  | LT | Mūvėti apsaugines pirštines/dėvėti apsauginius drabužius/naudoti akių (veido) apsaugos priemones. |
@@ -898,6 +1000,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Use personal protective equipment as required. |
 |  | FR | Utiliser l’équipement de protection individuel requis. |
 |  | GA | Bain úsáid as an trealamh cosanta pearsanta faoi mar a éilítear. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Nositi propisanu osobnu zaštitnu opremu. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Utilizzare il dispositivo di protezione individuale richiesto. |
 |  | LV | Izmantot personisko aizsargaprīkojumu atbilstoši prasībām. |
 |  | LT | Naudoti reikalaujamas asmenines apsaugos priemones. |
@@ -924,6 +1029,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Wear cold insulating gloves/face shield/eye protection. |
 |  | FR | Porter des gants isolants contre le froid/un équipement de protection du visage/des yeux. |
 |  | GA | Caith lámhainní inslithe fuachta/aghaidhsciath/cosaint súile. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Nositi zaštitne rukavice za hladnoću/zaštitu za lice/zaštitu za oči. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Utilizzare guanti termici/schermo facciale/Proteggere gli occhi. |
 |  | LV | Izmantot aizsargcimdus/sejas aizsargus/acu aizsargus ar aukstuma izolāciju. |
 |  | LT | Mūvėti nuo šalčio izoliuojančias pirštines/naudoti veido skydelį/akių apsaugos priemones. |
@@ -950,6 +1058,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Wear fire/flame resistant/retardant clothing. |
 |  | FR | Porter des vêtements résistant au feu/aux flammes/ignifuges. |
 |  | GA | Caith éadaí dódhíonacha/lasairdhíonacha nó dómhoillitheacha/lasairmhoillitheacha. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Nositi otpornu na vatru/nezapaljivu odjeću. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Indossare indumenti completamente ignifughi o in tessuti ritardanti di fiamma. |
 |  | LV | Izmantot aizsargapģērbu pret uguni/liesmām. |
 |  | LT | Dėvėti ugniai/liepsnai atsparius/antipireninius drabužius. |
@@ -976,6 +1087,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Wear respiratory protection. |
 |  | FR | Porter un équipement de protection respiratoire. |
 |  | GA | Caith cosaint riospráide. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Nositi sredstva za zaštitu dišnog sustava. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Utilizzare un apparecchio respiratorio. |
 |  | LV | Izmantot gāzmasku. |
 |  | LT | Naudoti kvėpavimo takų apsaugos priemones. |
@@ -1002,6 +1116,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | In case of inadequate ventilation wear respiratory protection. |
 |  | FR | Lorsque la ventilation du local est insuffisante, porter un équipement de protection respiratoire. |
 |  | GA | I gcás aerála uireasaigh caith cosaint riospráide. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | U slučaju nedovoljnog prozračivanja nositi sredstva za zaštitu dišnog sustava. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | In caso di ventilazione insufficiente utilizzare un apparecchio respiratorio. |
 |  | LV | Neatbilstošas ventilācijas gadījumā izmantot gāzmasku. |
 |  | LT | Esant nepakankamam vėdinimui, naudoti kvėpavimo takų apsaugos priemones. |
@@ -1028,6 +1145,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Handle under inert gas. Protect from moisture. |
 |  | FR | Manipuler sous gaz inerte. Protéger de l’humidité. |
 |  | GA | Láimhsigh faoi thriathghás. Cosain ó thaise. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Rukovati u inertnom plinu. Zaštititi od vlage. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Manipolare in atmosfera di gas inerte. Tenere al riparo dall’umidità. |
 |  | LV | Izmantot tikai inertas gāzes apstākļos. Aizsargāt no mitruma. |
 |  | LT | Tvarkyti inertinėse dujose. Saugoti nuo drėgmės. |
@@ -1054,6 +1174,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Keep cool. Protect from sunlight. |
 |  | FR | Tenir au frais. Protéger du rayonnement solaire. |
 |  | GA | Coimeád fionnuar. Cosain ó sholas na gréine. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Održavati hladnim. Zaštititi od sunčevog svjetla. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Tenere in luogo fresco. Proteggere dai raggi solari. |
 |  | LV | Turēt vēsumā. Aizsargāt no saules gaismas. |
 |  | LT | Laikyti vėsioje vietoje. Saugoti nuo saulės šviesos. |
@@ -1080,6 +1203,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | IF SWALLOWED: |
 |  | FR | EN CAS D’INGESTION: |
 |  | GA | MÁ SHLOGTAR: |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | AKO SE PROGUTA: |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | IN CASO DI INGESTIONE: |
 |  | LV | NORĪŠANAS GADĪJUMĀ: |
 |  | LT | PRARIJUS: |
@@ -1106,6 +1232,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | IF ON SKIN: |
 |  | FR | EN CAS DE CONTACT AVEC LA PEAU: |
 |  | GA | I gCÁS TEAGMHÁLA LEIS AN gCRAICEANN: |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | U SLUČAJU DODIRA S KOŽOM: |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | IN CASO DI CONTATTO CON LA PELLE: |
 |  | LV | SASKARĒ AR ĀDU: |
 |  | LT | PATEKUS ANT ODOS: |
@@ -1132,6 +1261,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | IF ON SKIN (or hair): |
 |  | FR | EN CAS DE CONTACT AVEC LA PEAU (ou les cheveux): |
 |  | GA | I gCÁS TEAGMHÁLA LEIS AN gCRAICEANN (nó le gruaig): |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | U SLUČAJU DODIRA S KOŽOM (ili kosom): |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | IN CASO DI CONTATTO CON LA PELLE (o con i capelli): |
 |  | LV | SASKARĒ AR ĀDU (vai matiem): |
 |  | LT | PATEKUS ANT ODOS (arba plaukų): |
@@ -1158,6 +1290,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | IF INHALED: |
 |  | FR | EN CAS D’INHALATION: |
 |  | GA | MÁ IONANÁLAÍTEAR: |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | AKO SE UDIŠE: |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | IN CASO DI INALAZIONE: |
 |  | LV | IEELPOJOT: |
 |  | LT | ĮKVĖPUS: |
@@ -1184,6 +1319,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | IF IN EYES: |
 |  | FR | EN CAS DE CONTACT AVEC LES YEUX: |
 |  | GA | I gCÁS TEAGMHÁLA LEIS NA SÚILE: |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | U SLUČAJU DODIRA S OČIMA: |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | IN CASO DI CONTATTO CON GLI OCCHI: |
 |  | LV | IEKĻŪSTOT ACĪS: |
 |  | LT | PATEKUS Į AKIS: |
@@ -1210,6 +1348,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | IF ON CLOTHING: |
 |  | FR | EN CAS DE CONTACT AVEC LES VÊTEMENTS: |
 |  | GA | I gCÁS TEAGMHÁLA LE hÉADAÍ: |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | U SLUČAJU DODIRA S ODJEĆOM: |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | IN CASO DI CONTATTO CON GLI INDUMENTI: |
 |  | LV | SASKARĒ AR APĢĒRBU: |
 |  | LT | PATEKUS ANT DRABUŽIŲ: |
@@ -1236,6 +1377,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | IF exposed: |
 |  | FR | EN CAS d’exposition: |
 |  | GA | I gCÁS nochta: |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | U SLUČAJU izloženosti: |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | IN CASO di esposizione: |
 |  | LV | JA saskaras: |
 |  | LT | Esant sąlyčiui: |
@@ -1262,6 +1406,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | IF exposed or concerned: |
 |  | FR | EN CAS d’exposition prouvée ou suspectée: |
 |  | GA | I gCÁS nochta nó má mheastar a bheith nochtaithe: |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | U SLUČAJU izloženosti ili sumnje na izloženost: |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | IN CASO di esposizione o di possibile esposizione: |
 |  | LV | Ja saskaras vai saistīts ar: |
 |  | LT | Esant sąlyčiui arba jeigu numanomas sąlytis: |
@@ -1288,6 +1435,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | IF exposed or if you feel unwell: |
 |  | FR | EN CAS d’exposition ou d'un malaise: |
 |  | GA | I gCÁS nochta nó má bhraitear tinn: |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | U SLUČAJU izloženosti ili zdravstvenih tegoba: |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | IN CASO di esposizione o di malessere: |
 |  | LV | JA saskaras vai ja jums ir slikta pašsajūta: |
 |  | LT | Esant sąlyčiui arba blogai pasijutus: |
@@ -1314,6 +1464,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Immediately call a POISON CENTER or doctor/physician. |
 |  | FR | Appeler immédiatement un CENTRE ANTIPOISON ou un médecin. |
 |  | GA | Cuir glao láithreach ar IONAD NIMHE nó ar dhoctúir/lia. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Odmah nazvati CENTAR ZA KONTROLU OTROVANJA ili liječnika. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Contattare immediatamente un CENTRO ANTIVELENI o un medico. |
 |  | LV | Nekavējoties sazinieties ar SAINDĒŠANĀS CENTRU vai ārstu. |
 |  | LT | Nedelsiant skambinti į APSINUODIJIMŲ KONTROLĖS IR INFORMACIJOS BIURĄ arba kreiptis į gydytoją. |
@@ -1340,6 +1493,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Call a POISON CENTER or doctor/physician. |
 |  | FR | Appeler un CENTRE ANTIPOISON ou un médecin. |
 |  | GA | Cuir glao ar IONAD NIMHE nó ar dhoctúir/lia. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Nazvati CENTAR ZA KONTROLU OTROVANJA ili liječnika. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Contattare un CENTRO ANTIVELENI o un medico. |
 |  | LV | Sazinieties ar SAINDĒŠANĀS CENTRU vai ārstu. |
 |  | LT | Skambinti į APSINUODIJIMŲ KONTROLĖS IR INFORMACIJOS BIURĄ arba kreiptis į gydytoją. |
@@ -1366,6 +1522,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Call a POISON CENTER or doctor/physician if you feel unwell. |
 |  | FR | Appeler un CENTRE ANTIPOISON ou un médecin en cas de malaise. |
 |  | GA | Cuir glao ar IONAD NIMHE nó ar dhoctúir/lia má bhraitheann tú tinn. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | U slučaju zdravstvenih tegoba nazvati CENTAR ZA KONTROLU OTROVANJA ili liječnika. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | In caso di malessere, contattare un CENTRO ANTIVELENI o un medico. |
 |  | LV | Sazinieties ar SAINDĒŠANĀS CENTRU vai ārstu, ja jums ir slikta pašsajūta. |
 |  | LT | Pasijutus blogai, skambinti į APSINUODIJIMŲ KONTROLĖS IR INFORMACIJOS BIURĄ arba kreiptis į gydytoją. |
@@ -1392,6 +1551,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Get medical advice/attention. |
 |  | FR | Consulter un médecin. |
 |  | GA | Faigh comhairle/cúram liachta. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Zatražiti savjet/pomoć liječnika. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Consultare un medico. |
 |  | LV | Lūdziet palīdzību mediķiem. |
 |  | LT | Kreiptis į gydytoją. |
@@ -1418,6 +1580,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Get medical advice/attention if you feel unwell. |
 |  | FR | Consulter un médecin en cas de malaise. |
 |  | GA | Faigh comhairle/cúram liachta má bhraitheann tú tinn. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | U slučaju zdravstvenih tegoba zatražiti savjet/pomoć liječnika. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | In caso di malessere, consultare un medico. |
 |  | LV | Lūdziet palīdzību mediķiem, ja jums ir slikta pašsajūta. |
 |  | LT | Pasijutus blogai, kreiptis į gydytoją. |
@@ -1444,6 +1609,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Get immediate medical advice/attention. |
 |  | FR | Consulter immédiatement un médecin. |
 |  | GA | Faigh comhairle/cúram liachta láithreach. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Hitno zatražiti savjet/pomoć liječnika. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Consultare immediatamente un medico. |
 |  | LV | Nekavējoties lūdziet palīdzību mediķiem. |
 |  | LT | Nedelsiant kreiptis į gydytoją. |
@@ -1470,6 +1638,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Specific treatment is urgent (see … on this label). |
 |  | FR | Un traitement spécifique est urgent (voir … sur cette étiquette). |
 |  | GA | Tá sé práinneach go bhfaightear cóir leighis ar leith (féach … ar an lipéad seo). |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Hitno je potrebna posebna liječnička obrada (vidi … na ovoj naljepnici). |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Trattamento specifico urgente (vedere……. su questa etichetta). |
 |  | LV | Steidzami nepieciešama īpaša medicīniskā palīdzība (skat. … uz šīs etiķetes). |
 |  | LT | Būtinas skubus specialus gydymas (žr. … šioje etiketėje). |
@@ -1496,6 +1667,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Specific treatment (see … on this label). |
 |  | FR | Traitement spécifique (voir … sur cette étiquette). |
 |  | GA | Cóir liachta ar leith (féach … ar an lipéad seo). |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Potrebna je posebna liječnička obrada (vidi … na ovoj naljepnici). |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Trattamento specifico (vedere …….su questa etichetta). |
 |  | LV | Īpaša medicīniskā palīdzība (skat. … uz šīs etiķetes). |
 |  | LT | Specialus gydymas (žr. … šioje etiketėje). |
@@ -1522,6 +1696,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Specific measures (see … on this label). |
 |  | FR | Mesures spécifiques (voir … sur cette étiquette). |
 |  | GA | Bearta ar leith (féach … ar an lipéad seo). |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Potrebne su posebne mjere (vidi … na ovoj naljepnici). |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Misure specifiche (vedere …su questa etichetta). |
 |  | LV | Īpaši pasākumi (skat. … uz šīs etiķetes). |
 |  | LT | Specialios priemonės (žr. … šioje etiketėje). |
@@ -1548,6 +1725,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Rinse mouth. |
 |  | FR | Rincer la bouche. |
 |  | GA | Sruthlaítear an béal. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Isprati usta. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Sciacquare la bocca. |
 |  | LV | Izskalot muti. |
 |  | LT | Išskalauti burną. |
@@ -1574,6 +1754,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Do NOT induce vomiting. |
 |  | FR | NE PAS faire vomir. |
 |  | GA | NÁ spreagtar urlacan. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | NE izazivati povraćanje. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | NON provocare il vomito. |
 |  | LV | NEIZRAISĪT vemšanu. |
 |  | LT | NESKATINTI vėmimo. |
@@ -1600,6 +1783,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | If skin irritation occurs: |
 |  | FR | En cas d’irritation cutanée: |
 |  | GA | I gcás greannú craicinn: |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | U slučaju nadražaja kože: |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | In caso di irritazione della pelle: |
 |  | LV | Ja rodas ādas iekaisums: |
 |  | LT | Jeigu sudirginama oda: |
@@ -1626,6 +1812,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | If skin irritation or rash occurs: |
 |  | FR | En cas d’irritation ou d’éruption cutanée: |
 |  | GA | I gcás greannú nó grís craicinn: |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | U slučaju nadražaja ili osipa na koži: |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | In caso di irritazione o eruzione della pelle: |
 |  | LV | Ja rodas ādas iekaisums vai izsitumi: |
 |  | LT | Jeigu sudirginama oda arba ją išberia. |
@@ -1652,6 +1841,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Immerse in cool water/wrap in wet bandages. |
 |  | FR | Rincer à l’eau fraîche/poser une compresse humide. |
 |  | GA | Tum in uisce fionnuar/cuir bréid fliuch air. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Uroniti u hladnu vodu/omotati vlažnim zavojem. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Immergere in acqua fredda/avvolgere con un bendaggio umido. |
 |  | LV | Iegremdēt vēsā ūdenī/ietīt mitros apsējos. |
 |  | LT | Įmerkti į vėsų vandenį/apvynioti šlapiais tvarsčiais. |
@@ -1678,6 +1870,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Brush off loose particles from skin. |
 |  | FR | Enlever avec précaution les particules déposées sur la peau. |
 |  | GA | Glan cáithníní scaoilte den chraiceann. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Izmesti zaostale čestice s kože. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Rimuovere le particelle depositate sulla pelle. |
 |  | LV | Noberzt no ādas nepiestiprinātās daļiņas. |
 |  | LT | Neprilipusias daleles nuvalyti nuo odos. |
@@ -1704,6 +1899,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Thaw frosted parts with lukewarm water. Do no rub affected area. |
 |  | FR | Dégeler les parties gelées avec de l’eau tiède. Ne pas frotter les zones touchées. |
 |  | GA | Leáigh codanna sioctha le huisce alabhog. Ná cuimil an réimse lena mbaineann. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Zamrznute dijelove odmrznuti mlakom vodom. Ne trljati oštećeno mjesto. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Sgelare le parti congelate usando acqua tiepida. Non sfregare la parte interessata. |
 |  | LV | Atkausēt sasalušās daļas ar remdenu ūdeni. Skarto zonu neberzt. |
 |  | LT | Prišalusias daleles atitirpinti drungnu vandeniu. Netrinti paveiktos zonos. |
@@ -1730,6 +1928,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | If eye irritation persists: |
 |  | FR | Si l’irritation oculaire persiste: |
 |  | GA | Má mhaireann an greannú súile: |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Ako nadražaj oka ne prestaje: |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Se l’irritazione degli occhi persiste: |
 |  | LV | Ja acu iekaisums nepāriet: |
 |  | LT | Jei akių dirginimas nepraeina: |
@@ -1756,6 +1957,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Remove contact lenses, if present and easy to do. Continue rinsing. |
 |  | FR | Enlever les lentilles de contact si la victime en porte et si elles peuvent être facilement enlevées. Continuer à rincer. |
 |  | GA | Tóg amach na tadhall-lionsaí, más ann dóibh agus más furasta é sin a dhéanamh. Lean den sruthlú. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Ukloniti kontaktne leće ukoliko ih nosite i ako se one lako uklanjaju. Nastaviti ispiranje. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Togliere le eventuali lenti a contatto se è agevole farlo. Continuare a sciacquare. |
 |  | LV | Izņemiet kontaktlēcas, ja tās ir ievietotas un to ir viegli izdarīt. Turpiniet skalot. |
 |  | LT | Išimti kontaktinius lęšius, jeigu jie yra ir jeigu lengvai galima tai padaryti. Toliau plauti akis. |
@@ -1782,6 +1986,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Remove victim to fresh air and keep at rest in a position comfortable for breathing. |
 |  | FR | Transporter la victime à l'extérieur et la maintenir au repos dans une position où elle peut confortablement respirer. |
 |  | GA | Tabhair amach faoin aer an duine agus coimeád socair é, i riocht ina bhféadfaidh sé anáil a tharraingt go réidh. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Premjestiti unesrećenog na svježi zrak, umiriti ga i postaviti u položaj koji olakšava disanje. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Trasportare l'infortunato all’aria aperta e mantenerlo a riposo in posizione che favorisca la respirazione. |
 |  | LV | Izvest cietušo svaigā gaisā un turēt miera stāvoklī, lai būtu ērti elpot. |
 |  | LT | Išnešti nukentėjusįjį į gryną orą; jam būtina ramybė ir padėtis, leidžianti laisvai kvėpuoti. |
@@ -1808,6 +2015,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | If breathing is difficult, remove victim to fresh air and keep at rest in a position comfortable for breathing. |
 |  | FR | S'il y a difficulté à respirer, transporter la victime à l'extérieur et la maintenir au repos dans une position où elle peut confortablement respirer. |
 |  | GA | Más deacair don duine análú, tabhair amach faoin aer é agus coimeád socair é, i riocht ina bhféadfaidh sé anáil a tharraingt go réidh. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | U slučaju otežanog disanja premjestiti unesrećenog na svježi zrak, umiriti ga i postaviti u položaj koji olakšava disanje. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Se la respirazione è difficile, trasportare l'infortunato all’aria aperta e mantenerlo a riposo in posizione che favorisca la respirazione. |
 |  | LV | Ja elpošana ir apgrūtināta, izvest cietušo svaigā gaisā un turēt miera stāvoklī, lai būtu ērti elpot. |
 |  | LT | Jeigu nukentėjusiajam sunku kvėpuoti, išnešti jį į gryną orą; jam būtina ramybė ir padėtis, leidžianti laisvai kvėpuoti. |
@@ -1834,6 +2044,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | If experiencing respiratory symptoms: |
 |  | FR | En cas de symptômes respiratoires: |
 |  | GA | I gcás siomptóm riospráide: |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Pri otežanom disanju: |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | In caso di sintomi respiratori: |
 |  | LV | Ja rodas elpošanas traucējumu simptomi: |
 |  | LT | Jeigu pasireiškia respiraciniai simptomai: |
@@ -1860,6 +2073,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Gently wash with plenty of soap and water. |
 |  | FR | Laver avec précaution et abondamment à l’eau et au savon. |
 |  | GA | Nigh go bog le neart gallúnaí agus uisce. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Nježno oprati velikom količinom sapuna i vode. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Lavare delicatamente e abbondantemente con acqua e sapone. |
 |  | LV | Maigi izskalot ar lielu daudzumu ziepēm un ūdeni. |
 |  | LT | Atsargiai nuplauti dideliu kiekiu muilo ir vandens. |
@@ -1886,6 +2102,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Rinse cautiously with water for several minutes. |
 |  | FR | Rincer avec précaution à l’eau pendant plusieurs minutes. |
 |  | GA | Sruthlaítear go faichilleach le huisce ar feadh roinnt nóiméad. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Oprezno ispirati vodom nekoliko minuta. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Sciacquare accuratamente per parecchi minuti. |
 |  | LV | Uzmanīgi skalot ar ūdeni vairākas minūtes. |
 |  | LT | Atsargiai plauti vandeniu kelias minutes. |
@@ -1912,6 +2131,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Wash with plenty of soap and water. |
 |  | FR | Laver abondamment à l’eau et au savon. |
 |  | GA | Nigh le neart gallúnaí agus uisce. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Oprati velikom količinom sapuna i vode. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Lavare abbondantemente con acqua e sapone. |
 |  | LV | Mazgāt ar lielu daudzmu ziepēm un ūdeni. |
 |  | LT | Plauti dideliu kiekiu muilo ir vandens. |
@@ -1938,6 +2160,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Rinse skin with water/shower. |
 |  | FR | Rincer la peau à l’eau/se doucher. |
 |  | GA | Sruthlaítear an craiceann le huisce/glac cithfholcadh. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Isprati kožu vodom/tuširanjem. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Sciacquare la pelle/fare una doccia. |
 |  | LV | Noskalot ādu ar ūdeni/dušā. |
 |  | LT | Odą nuplauti vandeniu/čiurkšle. |
@@ -1964,6 +2189,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Rinse immediately contaminated clothing and skin with plenty of water before removing clothes. |
 |  | FR | Rincer immédiatement et abondamment avec de l’eau les vêtements contaminés et la peau avant de les enlever. |
 |  | GA | Sruthlaítear éadaí éillithe agus an craiceann láithreach le neart uisce sula mbaineann an duine na héadaí de. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Odmah isprati zagađenu odjeću i kožu velikom količinom vode prije uklanjanja odjeće. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Sciacquare immediatamente e abbondantemente gli indumenti contaminati e la pelle prima di togliersi gli indumenti. |
 |  | LV | Nekavējoties noskalot piesārņoto apģērbu un skarto ādu ar lielu daudzumu ūdens pirms apģērba novilkšanas. |
 |  | LT | Prieš nuvelkant užterštus drabužius, nedelsiant juos ir odą nuplauti dideliu kiekiu vandens. |
@@ -1990,6 +2218,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Remove/Take off immediately all contaminated clothing. |
 |  | FR | Enlever immédiatement les vêtements contaminés. |
 |  | GA | Bain díot láithreach na héadaí éillithe go léir. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Odmah ukloniti/skinuti svu zagađenu odjeću. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Togliersi di dosso immediatamente tutti gli indumenti contaminati. |
 |  | LV | Noņemt/Novilkt nekavējoties visu piesārņoto apģērbu. |
 |  | LT | Nedelsiant nuvilkti/pašalinti visus užterštus drabužius. |
@@ -2016,6 +2247,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Take off contaminated clothing and wash before reuse. |
 |  | FR | Enlever les vêtements contaminés et les laver avant réutilisation |
 |  | GA | Bain díot láithreach na héadaí éillithe go léir agus nigh iad sula ndéanfar iad a athúsáid. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Skinuti zagađenu odjeću i oprati prije ponovne uporabe. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Togliersi di dosso gli indumenti contaminati e lavarli prima di indossarli nuovamente. |
 |  | LV | Novilkt piesārņoto apģērbu un pirms atkārtotas lietošanas izmazgāt. |
 |  | LT | Nusivilkti užterštus drabužius ir išskalbti prieš vėl juos apsivelkant. |
@@ -2042,6 +2276,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Wash contaminated clothing before reuse. |
 |  | FR | Laver les vêtements contaminés avant réutilisation. |
 |  | GA | Nigh éadaí éillithe sula ndéanfar iad a athúsáid. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Oprati zagađenu odjeću prije ponovne uporabe. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Lavare gli indumenti contaminati prima di indossarli nuovamente. |
 |  | LV | Pirms atkārtotas lietošanas piesārņoto apģērbu izmazgāt. |
 |  | LT | Užterštus drabužius išskalbti prieš vėl juos apsivelkant. |
@@ -2068,6 +2305,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | In case of fire: |
 |  | FR | En cas d’incendie: |
 |  | GA | I gcás dóiteáin: |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | U slučaju požara: |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | In caso di incendio: |
 |  | LV | Ugunsgrēka gadījumā: |
 |  | LT | Gaisro atveju: |
@@ -2094,6 +2334,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | In case of major fire and large quantities: |
 |  | FR | En cas d’incendie important et s’il s’agit de grandes quantités: |
 |  | GA | I gcás mórdhóiteáin agus má tá cainníochtaí móra i gceist: |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | U slučaju velikog požara i velikih količina: |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | In caso di incendio grave e di quantità rilevanti: |
 |  | LV | Ugunsgrēka un lielu apjomu gadījumā: |
 |  | LT | Didelio gaisro ir didelių kiekių atveju: |
@@ -2120,6 +2363,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Explosion risk in case of fire. |
 |  | FR | Risque d’explosion en cas d’incendie. |
 |  | GA | Baol pléasctha i gcás dóiteáin. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Opasnost od eksplozije u slučaju požara. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Rischio di esplosione in caso di incendio. |
 |  | LV | Eksplozijas risks ugunsgrēka gadījumā: |
 |  | LT | Sprogimo pavojus gaisro atveju. |
@@ -2146,6 +2392,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | DO NOT fight fire when fire reaches explosives. |
 |  | FR | NE PAS combattre l’incendie lorsque le feu atteint les explosifs. |
 |  | GA | NÁ DÉAN an dóiteán a chomhrac má shroicheann sé pléascáin. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | NE gasiti vatru kada plamen može zahvatiti eksplozive. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | NON utilizzare mezzi estinguenti se l’incendio raggiunge materiali esplosivi. |
 |  | LV | NECENSTIES dzēst ugunsgrēku, ja uguns piekļūst sprādzienbīstamām vielām. |
 |  | LT | NEGESINTI gaisro, jeigu ugnis pasiekia sprogmenis. |
@@ -2172,6 +2421,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Fight fire with normal precautions from a reasonable distance. |
 |  | FR | Combattre l’incendie à distance en prenant les précautions normales. |
 |  | GA | Déan na gnáth-réamhchúraimí chun an dóiteán a chomhrac gan a bheith níos gaire dó ná mar atá réasúnta. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Gasiti vatru uz odgovarajući oprez s primjerene udaljenosti. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Utilizzare i mezzi estinguenti con le precauzioni abituali a distanza ragionevole. |
 |  | LV | Dzēst ugunsgrēku, ņemot vērā parastos drošības nosacījumus un no saprātīga attāluma. |
 |  | LT | Gaisrą gesinti laikantis įprastinio atsargumo pakankamu atstumu. |
@@ -2198,6 +2450,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Fight fire remotely due to the risk of explosion. |
 |  | FR | Combattre l’incendie à distance à cause du risque d’explosion. |
 |  | GA | Téigh i gcianghleic leis an dóiteán mar gheall ar an mbaol pléasctha. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Gasiti s veće udaljenosti zbog opasnosti od eksplozije. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Rischio di esplosione. Utilizzare i mezzi estinguenti a grande distanza. |
 |  | LV | Dzēst ugunsgrēku no attāluma eksplozijas riska dēļ. |
 |  | LT | Gaisrą gesinti iš toli dėl sprogimo pavojaus. |
@@ -2224,6 +2479,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Stop leak if safe to do so. |
 |  | FR | Obturer la fuite si cela peut se faire sans danger. |
 |  | GA | Cuir stop leis an sceitheadh má tá sé sábháilte é sin a dhéanamh. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Ako je sigurno, zaustaviti istjecanje. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Bloccare la perdita se non c’è pericolo. |
 |  | LV | Apstādināt noplūdi, ja to var izdarīt drošā veidā. |
 |  | LT | Sustabdyti nuotėkį, jeigu galima saugiai tai padaryti. |
@@ -2250,6 +2508,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Leaking gas fire: Do not extinguish, unless leak can be stopped safely. |
 |  | FR | Fuite de gaz enflammé: Ne pas éteindre si la fuite ne peut pas être arrêtée sans danger. |
 |  | GA | Tine gháis ag sceitheadh: Ná múch, mura i ndán agus gur féidir stop a chur leis an sceitheadh go sábháilte. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Požar zbog istjecanja plina: ne gasiti ako nije moguće sa sigurnošću zaustaviti istjecanje. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | In caso d’incendio dovuto a perdita di gas, non estinguere a meno che non sia possibile bloccare la perdita senza pericolo. |
 |  | LV | Degšanas gāzes noplūde: Nedzēst, ja vien noplūdi var apstādināt drošā veidā. |
 |  | LT | Dujų nuotėkio sukeltas gaisras: Negesinti, nebent nuotėkį būtų galima saugiai sustabdyti. |
@@ -2276,6 +2537,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Use … for extinction. |
 |  | FR | Utiliser … pour l’extinction. |
 |  | GA | Úsáid … le haghaidh múchta. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Za gašenje rabiti …. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Estinguere con … |
 |  | LV | Nodzēšanai izmantot … |
 |  | LT | Gesinimui naudoti … |
@@ -2302,6 +2566,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Evacuate area. |
 |  | FR | Évacuer la zone. |
 |  | GA | Aslonnaigh gach duine as an limistéar. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Evakuirati područje. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Evacuare la zona. |
 |  | LV | Evakuēt zonu. |
 |  | LT | Evakuoti zoną. |
@@ -2328,6 +2595,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Eliminate all ignition sources if safe to do so. |
 |  | FR | Éliminer toutes les sources d’ignition si cela est faisable sans danger. |
 |  | GA | Díothaigh gach foinse adhainte, má tá sé sábháilte é sin a dhéanamh. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Ukloniti sve izvore paljenja ukoliko je to moguće sigurno učiniti. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Eliminare ogni fonte di accensione se non c’è pericolo. |
 |  | LV | Novērst visus uzliesmošanas avotus, ja to var izdarīt droši. |
 |  | LT | Pašalinti visus uždegimo šaltinius, jeigu galima saugiai tai padaryti. |
@@ -2354,6 +2624,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Absorb spillage to prevent material damage. |
 |  | FR | Absorber toute substance répandue pour éviter qu’elle attaque les matériaux environnants. |
 |  | GA | Ionsúigh doirteadh chun damáiste d’ábhar a chosc. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Apsorbirati proliveno kako bi se spriječila materijalna šteta. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Assorbire la fuoriuscita per evitare danni materiali. |
 |  | LV | Uzsūkt izšļakstījumus, lai novērstu materiālus zaudējumus. |
 |  | LT | Absorbuoti išsiliejusią medžiagą, siekiant išvengti materialinės žalos. |
@@ -2380,6 +2653,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Collect spillage. |
 |  | FR | Recueillir le produit répandu. |
 |  | GA | Bailigh doirteadh. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Sakupiti proliveno/rasuto. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Raccogliere il materiale fuoriuscito. |
 |  | LV | Savākt izšļakstīto šķidrumu. |
 |  | LT | Surinkti ištekėjusią medžiagą. |
@@ -2406,6 +2682,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | IF SWALLOWED: Immediately call a POISON CENTER or doctor/physician. |
 |  | FR | EN CAS D’INGESTION: appeler immédiatement un CENTRE ANTIPOISON ou un médecin. |
 |  | GA | MÁ SHLOGTAR: Cuir glao láithreach ar IONAD NIMHE nó ar dhoctúir/lia. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | AKO SE PROGUTA: odmah nazvati CENTAR ZA KONTROLU OTROVANJA ili liječnika. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | IN CASO DI INGESTIONE: contattare immediatamente un CENTRO ANTIVELENI o un medico |
 |  | LV | NORĪŠANAS GADĪJUMĀ: Nekavējoties sazināties ar SAINDĒŠANĀS CENTRU vai ārstu. |
 |  | LT | PRARIJUS: Nedelsiant skambinti į APSINUODIJIMŲ KONTROLĖS IR INFORMACIJOS BIURĄ arba kreiptis į gydytoją. |
@@ -2432,6 +2711,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | IF SWALLOWED: Call a POISON CENTER or doctor/physician if you feel unwell. |
 |  | FR | EN CAS D’INGESTION: appeler un CENTRE ANTIPOISON ou un médecin en cas de malaise. |
 |  | GA | MÁ SHLOGTAR: Cuir glao ar IONAD NIMHE nó ar dhoctúir/lia má bhraitheann tú tinn. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | AKO SE PROGUTA: u slučaju zdravstvenih tegoba nazvati CENTAR ZA KONTROLU OTROVANJA ili liječnika. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | IN CASO DI INGESTIONE accompagnata da malessere: contattare un CENTRO ANTIVELENI o un medico. |
 |  | LV | NORĪŠANAS GADĪJUMĀ: sazināties ar SAINDĒŠANĀS CENTRU vai ārstu, ja jums ir slikta pašsajūta. |
 |  | LT | PRARIJUS: Pasijutus blogai, skambinti į APSINUODIJIMŲ KONTROLĖS IR INFORMACIJOS BIURĄ arba kreiptis į gydytoją. |
@@ -2458,6 +2740,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | IF SWALLOWED: rinse mouth. Do NOT induce vomiting. |
 |  | FR | EN CAS D’INGESTION: rincer la bouche. NE PAS faire vomir. |
 |  | GA | MÁ SHLOGTAR: sruthlaítear an béal. NÁ déan urlacan a spreagadh. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | AKO SE PROGUTA: isprati usta. NE izazivati povraćanje. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | IN CASO DI INGESTIONE: sciacquare la bocca. NON provocare il vomito. |
 |  | LV | NORĪŠANAS GADĪJUMĀ: izskalot muti. NEIZRAISĪT vemšanu. |
 |  | LT | PRARIJUS: išskalauti burną. NESKATINTI vėmimo. |
@@ -2484,6 +2769,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | IF ON SKIN: Immerse in cool water/wrap in wet bandages. |
 |  | FR | EN CAS DE CONTACT AVEC LA PEAU: rincer à l’eau fraîche/poser une compresse humide. |
 |  | GA | I gCÁS TEAGMHÁLA LEIS AN gCRAICEANN: Tum in uisce fionnuar/cuir bréid fliuch air. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | U SLUČAJU DODIRA S KOŽOM: uroniti u hladnu vodu/omotati vlažnim zavojem. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | IN CASO DI CONTATTO CON LA PELLE: immergere in acqua fredda/avvolgere con un bendaggio umido. |
 |  | LV | SASKARĒ AR ĀDU: iegremdēt vēsā ūdenī/ietīt mitros apsējos. |
 |  | LT | PATEKUS ANT ODOS: Įmerkti į vėsų vandenį/apvynioti šlapiais tvarsčiais. |
@@ -2510,6 +2798,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | IF ON SKIN: Gently wash with plenty of soap and water. |
 |  | FR | EN CAS DE CONTACT AVEC LA PEAU: laver avec précaution et abondamment à l’eau et au savon. |
 |  | GA | I gCÁS TEAGMHÁLA LEIS AN gCRAICEANN: Nigh go bog le neart gallúnaí agus uisce. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | U SLUČAJU DODIRA S KOŽOM: nježno oprati velikom količinom sapuna i vode. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | IN CASO DI CONTATTO CON LA PELLE: lavare delicatamente e abbondantemente con acqua e sapone. |
 |  | LV | SASKARĒ AR ĀDU: maigi nomazgāt ar lielu ziepju un ūdens daudzumu. |
 |  | LT | PATEKUS ANT ODOS: Atsargiai nuplauti dideliu kiekiu muilo ir vandens. |
@@ -2536,6 +2827,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | IF ON SKIN: Wash with plenty of soap and water. |
 |  | FR | EN CAS DE CONTACT AVEC LA PEAU: laver abondamment à l’eau et au savon. |
 |  | GA | I gCÁS TEAGMHÁLA LEIS AN gCRAICEANN: Nigh le neart gallúnaí agus uisce. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | U SLUČAJU DODIRA S KOŽOM: oprati velikom količinom sapuna i vode. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | IN CASO DI CONTATTO CON LA PELLE: lavare abbondantemente con acqua e sapone. |
 |  | LV | SASKARĒ AR ĀDU: nomazgāt ar lielu ziepju un ūdens daudzumu. |
 |  | LT | PATEKUS ANT ODOS: Nuplauti dideliu kiekiu muilo ir vandens. |
@@ -2562,6 +2856,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | IF ON SKIN (or hair): Remove/Take off immediately all contaminated clothing. Rinse skin with water/shower. |
 |  | FR | EN CAS DE CONTACT AVEC LA PEAU (ou les cheveux): enlever immédiatement les vêtements contaminés. Rincer la peau à l’eau/se doucher. |
 |  | GA | I gCÁS TEAGMHÁLA LEIS AN gCRAICEANN(nó le gruaig): Bain díot láithreach na héadaí éillithe go léir. Sruthlaítear an craiceann le huisce/glac cithfholcadh. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | U SLUČAJU DODIRA S KOŽOM (ili kosom): odmah ukloniti/skinuti svu zagađenu odjeću. Isprati kožu vodom/tuširanjem. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | IN CASO DI CONTATTO CON LA PELLE (o con i capelli): togliersi di dosso immediatamente tutti gli indumenti contaminati. Sciacquare la pelle/fare una doccia. |
 |  | LV | SASKARĒ AR ĀDU (vai matiem): noģērbt visu piesārņoto apģērbu. Noskalot ādu ar ūdeni/dušā. |
 |  | LT | PATEKUS ANT ODOS (arba plaukų): Nedelsiant nuvilkti/pašalinti visus užterštus drabužius. Odą nuplauti vandeniu/čiurkšle. |
@@ -2588,6 +2885,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | IF INHALED: Remove victim to fresh air and keep at rest in a position comfortable for breathing. |
 |  | FR | EN CAS D’INHALATION: transporter la victime à l’extérieur et la maintenir au repos dans une position où elle peut confortablement respirer. |
 |  | GA | MÁ IONÁLAÍTEAR, tabhair amach faoin aer an duine agus coimeád socair é, i riocht ina bhféadfaidh sé anáil a tharraingt go réidh. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | AKO SE UDIŠE: premjestiti unesrećenog na svježi zrak, umiriti ga i postaviti u položaj koji olakšava disanje. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | IN CASO DI INALAZIONE: trasportare l'infortunato all’aria aperta e mantenerlo a riposo in posizione che favorisca la respirazione. |
 |  | LV | IEELPOŠANAS GADĪJUMĀ: izvest cietušo svaigā gaisā un turēt miera stāvoklī, lai būtu ērti elpot. |
 |  | LT | ĮKVĖPUS: Išnešti nukentėjusįjį į gryną orą; jam būtina ramybė ir padėtis, leidžianti laisvai kvėpuoti. |
@@ -2614,6 +2914,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | IF INHALED: If breathing is difficult, remove victim to fresh air and keep at rest in a position comfortable for breathing. |
 |  | FR | EN CAS D’INHALATION: s'il y a difficulté à respirer, transporter la victime à l'extérieur et la maintenir au repos dans une position où elle peut confortablement respirer. |
 |  | GA | MÁ THÉANN AN TÁIRGE SEO LE hANÁIL DUINE, tabhair amach faoin aer an duine agus coimeád socair é, i riocht ina bhféadfaidh sé anáil a tharraingt go réidh. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | AKO SE UDIŠE: u slučaju otežanog disanja premjestiti unesrećenog na svježi zrak, umiriti ga i postaviti u položaj koji olakšava disanje. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | IN CASO DI INALAZIONE: se la respirazione è difficile, trasportare l'infortunato all’aria aperta e mantenerlo a riposo in posizione che favorisca la respirazione. |
 |  | LV | IEELPOŠANAS GADĪJUMĀ: ja elpošana ir apgrūtināta, izvest cietušo svaigā gaisā un turēt miera stāvoklī, lai būtu ērti elpot. |
 |  | LT | ĮKVĖPUS: Jeigu nukentėjusiajam sunku kvėpuoti, išnešti jį į gryną orą; jam būtina ramybė ir padėtis, leidžianti laisvai kvėpuoti. |
@@ -2640,6 +2943,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | IF IN EYES: Rinse cautiously with water for several minutes. Remove contact lenses, if present and easy to do. Continue rinsing. |
 |  | FR | EN CAS DE CONTACT AVEC LES YEUX: rincer avec précaution à l’eau pendant plusieurs minutes. Enlever les lentilles de contact si la victime en porte et si elles peuvent être facilement enlevées. Continuer à rincer. |
 |  | GA | I gCÁS TEAGMHÁLA LEIS NA SÚILE: Sruthlaigh go cúramach le huisce ar feadh roinnt nóiméad. Tóg amach na tadhall-lionsaí, más ann dóibh agus más furasta. Lean den sruthlú. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | U SLUČAJU DODIRA S OČIMA: oprezno ispirati vodom nekoliko minuta. Ukloniti kontaktne leće ukoliko ih nosite i ako se one lako uklanjaju. Nastaviti ispiranje. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | IN CASO DI CONTATTO CON GLI OCCHI: sciacquare accuratamente per parecchi minuti. Togliere le eventuali lenti a contatto se è agevole farlo. Continuare a sciacquare. |
 |  | LV | SASKARĒ AR ACĪM: uzmanīgi izskalot ar ūdeni vairākas minūtes. Izņemt kontaktlēcas, ja tās ir ievietotas un ja to ir viegli izdarīt. Turpināt skalot. |
 |  | LT | PATEKUS Į AKIS: Kelias minutes atsargiai plauti vandeniu. Išimti kontaktinius lęšius, jeigu jie yra ir jeigu lengvai galima tai padaryti. Toliau plauti akis. |
@@ -2666,6 +2972,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | IF ON CLOTHING: rinse immediately contaminated clothing and skin with plenty of water before removing clothes. |
 |  | FR | EN CAS DE CONTACT AVEC LES VÊTEMENTS: rincer immédiatement et abondamment avec de l’eau les vêtements contaminés et la peau avant de les enlever. |
 |  | GA | I gCÁS TEAGMHÁLA LE hÉADAÍ: sruthlaítear éadaí éillithe agus an craiceann láithreach le neart uisce sula ndéantar na héadaí a bhaint den duine. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | U SLUČAJU DODIRA S ODJEĆOM: odmah isprati zagađenu odjeću i kožu velikom količinom vode prije uklanjanja odjeće. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | IN CASO DI CONTATTO CON GLI INDUMENTI: sciacquare immediatamente e abbondantemente gli indumenti contaminati e la pelle prima di togliersi gli indumenti. |
 |  | LV | SASKARĒ AR APĢĒRBU: nekavējoties izskalot piesārņoto apģērbu un ādu ar lielu daudzumu ūdeni, pirms apģērba novilkšanas. |
 |  | LT | PATEKUS ANT DRABUŽIŲ: Prieš nuvelkant užterštus drabužius, nedelsiant juos ir odą nuplauti dideliu kiekiu vandens. |
@@ -2692,6 +3001,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | IF exposed: Call a POISON CENTER or doctor/physician. |
 |  | FR | EN CAS d’exposition: appeler un CENTRE ANTIPOISON ou un médecin. |
 |  | GA | I gCÁS nochta: Cuir glao ar IONAD NIMHE nó ar dhoctúir/lia. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | U SLUČAJU izloženosti: nazvati CENTAR ZA KONTROLU OTROVANJA ili liječnika. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | IN CASO di esposizione, contattare un CENTRO ANTIVELENI o un medico. |
 |  | LV | Ja ir saskarē: Sazināties ar SAINDĒŠANĀS CENTRU vai ārstu. |
 |  | LT | Esant sąlyčiui: Skambinti į APSINUODIJIMŲ KONTROLĖS IR INFORMACIJOS BIURĄ arba kreiptis į gydytoją. |
@@ -2718,6 +3030,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | IF exposed or concerned: Get medical advice/attention. |
 |  | FR | EN CAS d’exposition prouvée ou suspectée: consulter un médecin. |
 |  | GA | I gCÀS nochta nó má mheastar a bheith nochtaithe: Faigh comhairle/cúram liachta. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | U SLUČAJU izloženosti ili sumnje na izloženost: zatražiti savjet/pomoć liječnika. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | IN CASO di esposizione o di possibile esposizione, consultare un medico. |
 |  | LV | Ja nokļūst saskarē vai saistīts ar to: lūdziet mediķu palīdzību. |
 |  | LT | Esant sąlyčiui arba jeigu numanomas sąlytis: kreiptis į gydytoją. |
@@ -2744,6 +3059,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | IF exposed or if you feel unwell: Call a POISON CENTER or doctor/physician. |
 |  | FR | EN CAS d’exposition ou de malaise: appeler un CENTRE ANTIPOISON ou un médecin. |
 |  | GA | I gCÀS nochta nó má bhraitear tinn: Cuir glao ar IONAD NIMHE nó ar dhoctúir/lia. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | U SLUČAJU izloženosti ili zdravstvenih tegoba: nazvati CENTAR ZA KONTROLU OTROVANJA ili liječnika. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | IN CASO di esposizione o di malessere, contattare un CENTRO ANTIVELENI o un medico. |
 |  | LV | Ja nokļūst saskarē vai jums ir slikta pašsajūta: sazinieties ar SAINDĒŠANĀS CENTRU vai ārstu. |
 |  | LT | Esant sąlyčiui arba pasijutus blogai: Skambinti į APSINUODIJIMŲ KONTROLĖS IR INFORMACIJOS BIURĄ arba kreiptis į gydytoją. |
@@ -2770,6 +3088,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | If skin irritation occurs: Get medical advice/attention. |
 |  | FR | En cas d’irritation cutanée: consulter un médecin. |
 |  | GA | I gcás greannú craicinn: Faigh comhairle/cúram liachta. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | U slučaju nadražaja kože: zatražiti savjet/pomoć liječnika. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | In caso di irritazione della pelle: consultare un medico. |
 |  | LV | Ja rodas ādas iekaisums: lūdziet mediķu palīdzību. |
 |  | LT | Jeigu sudirginama oda: kreiptis į gydytoją. |
@@ -2796,6 +3117,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | If skin irritation or rash occurs: Get medical advice/attention. |
 |  | FR | En cas d’irritation ou d'éruption cutanée: consulter un médecin. |
 |  | GA | Má tharlaíonn greannú nó gríos craicinn: Faigh comhairle/cúram liachta. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | U slučaju nadražaja ili osipa na koži: zatražiti savjet/pomoć liječnika. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | In caso di irritazione o eruzione della pelle: consultare un medico. |
 |  | LV | Ja rodas ādas iekaisums vai izsitumi: lūdziet mediķu palīdzību. |
 |  | LT | Jeigu sudirginama oda arba ją išberia: kreiptis į gydytoją. |
@@ -2822,6 +3146,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Brush off loose particles from skin. Immerse in cool water/wrap in wet bandages. |
 |  | FR | Enlever avec précaution les particules déposées sur la peau. Rincer à l’eau fraîche/poser une compresse humide. |
 |  | GA | Scuab cáithníní scaoilte den chraiceann. Tum in uisce fionnuar/cuir bréid fliuch air. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Izmesti zaostale čestice s kože. Uroniti u hladnu vodu/omotati vlažnim zavojem. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Rimuovere le particelle depositate sulla pelle. Immergere in acqua fredda/avvolgere con un bendaggio umido. |
 |  | LV | Noberziet brīvās daļiņas no ādas. Iegremdējiet vēsā ūdenī/ietiniet mitros apsējos. |
 |  | LT | Neprilipusias daleles nuvalyti nuo odos. Įmerkti į vėsų vandenį/apvynioti šlapiais tvarsčiais. |
@@ -2848,6 +3175,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | If eye irritation persists: Get medical advice/attention. |
 |  | FR | Si l’irritation oculaire persiste: consulter un médecin. |
 |  | GA | Má mhaireann an greannú súile: Faigh comhairle/cúram liachta. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Ako nadražaj oka ne prestaje: zatražiti savjet/pomoć liječnika. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Se l’irritazione degli occhi persiste, consultare un medico. |
 |  | LV | Ja acu iekaisums nepāriet: lūdziet mediķu palīdzību. |
 |  | LT | Jei akių dirginimas nepraeina: kreiptis į gydytoją. |
@@ -2874,6 +3204,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | If experiencing respiratory symptoms: Call a POISON CENTER or doctor/physician. |
 |  | FR | En cas de symptômes respiratoires: appeler un CENTRE ANTIPOISON ou un médecin. |
 |  | GA | I gcás siomptóm riospráide: Cuir glao ar IONAD NIMHE nó ar dhoctúir/lia. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Pri otežanom disanju: nazvati CENTAR ZA KONTROLU OTROVANJA ili liječnika. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | In caso di sintomi respiratori: contattare un CENTRO ANTIVELENI o un medico. |
 |  | LV | Ja rodas elpas trūkuma simptomi: sazinieties ar SAINDĒŠANĀS CENTRU vai ārstu. |
 |  | LT | Jeigu pasireiškia respiraciniai simptomai: skambinti į APSINUODIJIMŲ KONTROLĖS IR INFORMACIJOS BIURĄ arba kreiptis į gydytoją. |
@@ -2900,6 +3233,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | In case of fire: Stop leak if safe to do so. |
 |  | FR | En cas d’incendie: obturer la fuite si cela peut se faire sans danger. |
 |  | GA | I gcás dóiteáin: Cuir stop leis an sceitheadh má tá sé sábháilte é sin a dhéanamh. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | U slučaju požara: ako je sigurno, zaustaviti istjecanje. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | In caso di incendio: bloccare la perdita se non c’è pericolo. |
 |  | LV | Ugunsgrēka gadījumā: apturiet noplūdi, ja to darīt ir droši. |
 |  | LT | Gaisro atveju: sustabdyti nuotėkį, jeigu galima saugiai tai padaryti. |
@@ -2926,6 +3262,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | In case of fire: Use … for extinction. |
 |  | FR | En cas d’incendie: utiliser … pour l’extinction. |
 |  | GA | I gcás dóiteáin: Úsáid … le haghaidh múchta. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | U slučaju požara: za gašenje rabiti …. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | In caso di incendio: estinguere con…. |
 |  | LV | Ugunsgrēka gadījumā: dzēšanai izmantojiet … |
 |  | LT | Gaisro atveju: gesinimui naudoti … |
@@ -2952,6 +3291,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | In case of fire: Evacuate area. |
 |  | FR | En cas d’incendie: évacuer la zone. |
 |  | GA | I gcás dóiteáin: Aslonnaigh gach duine as an limistéar. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | U slučaju požara: evakuirati područje. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Evacuare la zona in caso di incendio. |
 |  | LV | Ugunsgrēka gadījumā: evakuēt zonu. |
 |  | LT | Gaisro atveju: evakuoti zoną. |
@@ -2978,6 +3320,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | In case of fire: Evacuate area. Fight fire remotely due to the risk of explosion. |
 |  | FR | En cas d’incendie: évacuer la zone. Combattre l’incendie à distance à cause du risque d’explosion. |
 |  | GA | I gcás dóiteáin: Aslonnaigh gach duine as an limistéar. Téigh i gcianghleic leis an dóiteán mar gheall ar an mbaol pléasctha. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | U slučaju požara: evakuirati područje. Gasiti s veće udaljenosti zbog opasnosti od eksplozije. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | In caso di incendio: evacuare la zona. Rischio di esplosione. Utilizzare i mezzi estinguenti a grande distanza. |
 |  | LV | Ugunsgrēka gadījumā: evakuēt zonu. Dzēst uguni no attāluma eksplozijas riska dēļ. |
 |  | LT | Gaisro atveju: evakuoti zoną. Gaisrą gesinti iš toli dėl sprogimo pavojaus. |
@@ -3004,6 +3349,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | In case of major fire and large quantities: Evacuate area. Fight fire remotely due to the risk of explosion. |
 |  | FR | En cas d’incendie important et s’il s’agit de grandes quantités: évacuer la zone. Combattre l’incendie à distance à cause du risque d’explosion. |
 |  | GA | I gcás mórdhóiteáin agus mórchainníochtaí: Aslonnaigh gach duine as an limistéar. Téigh i gcianghleic leis an dóiteán mar gheall ar an mbaol pléasctha. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | U slučaju velikog požara i velikih količina: evakuirati područje. Gasiti s veće udaljenosti zbog opasnosti od eksplozije. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | In caso di incendio grave e di grandi quantità: evacuare la zona. Rischio di esplosione. Utilizzare i mezzi estinguenti a grande distanza. |
 |  | LV | Ugunsgrēka vai liela apjoma gadījumā: evakuēt zonu. Dzēst uguni no attāluma eksplozijas riska dēļ. |
 |  | LT | Didelio gaisro ir didelių kiekių atveju: evakuoti zoną. Gaisrą gesinti iš toli dėl sprogimo pavojaus. |
@@ -3030,6 +3378,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Store … |
 |  | FR | Stocker … |
 |  | GA | Stóráil … |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Skladištiti … |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Conservare… |
 |  | LV | Glabāt… |
 |  | LT | Laikyti… |
@@ -3056,6 +3407,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Store in a dry place. |
 |  | FR | Stocker dans un endroit sec. |
 |  | GA | Stóráil in áit thirim. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Skladištiti na suhom mjestu. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Conservare in luogo asciutto. |
 |  | LV | Glabāt sausā vietā. |
 |  | LT | Laikyti sausoje vietoje. |
@@ -3082,6 +3436,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Store in a well-ventilated place. |
 |  | FR | Stocker dans un endroit bien ventilé. |
 |  | GA | Stóráil in áit dhea-aeráilte. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Skladištiti na dobro prozračenom mjestu. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Conservare in luogo ben ventilato. |
 |  | LV | Glabāt labi vēdināmā vietā. |
 |  | LT | Laikyti gerai vėdinamoje vietoje. |
@@ -3108,6 +3465,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Store in a closed container. |
 |  | FR | Stocker dans un récipient fermé. |
 |  | GA | Stóráil i gcoimeádán iata. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Skladištiti u zatvorenom spremniku. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Conservare in un recipiente chiuso. |
 |  | LV | Glabāt slēgtā tvertnē. |
 |  | LT | Laikyti uždaroje talpykloje. |
@@ -3134,6 +3494,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Store locked up. |
 |  | FR | Garder sous clef. |
 |  | GA | Stóráil faoi ghlas. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Skladištiti pod ključem. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Conservare sotto chiave. |
 |  | LV | Glabāt slēgtā veidā. |
 |  | LT | Laikyti užrakintą. |
@@ -3160,6 +3523,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Store in corrosive resistant/… container with a resistant inner liner. |
 |  | FR | Stocker dans un récipient résistant à la corrosion/récipient en … avec doublure intérieure résistant à la corrosion. |
 |  | GA | Stóráil i gcoimeádán … frithchreimneach/… le líneáil frithchreimneach laistigh. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Skladištiti u spremniku otpornom na nagrizanje/… spremniku s otpornom unutarnjom oblogom. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Conservare in recipiente resistente alla corrosione/… provvisto di rivestimento interno resistente. |
 |  | LV | Glabāt tvertnē, kas aizsargā pret koroziju/… tvertnes ar iekšējo pretkorozijas izolāciju. |
 |  | LT | Laikyti korozijai atsparioje talpykloje/…, turinčioje atsparią vidinę dangą. |
@@ -3186,6 +3552,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Maintain air gap between stacks/pallets. |
 |  | FR | Maintenir un intervalle d’air entre les piles/palettes. |
 |  | GA | Coimeád bearna aeir idir chruacha/phailléid. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Osigurati razmak između polica/paleta. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Mantenere uno spazio libero tra gli scaffali/i pallet. |
 |  | LV | Saglabāt gaisa spraugu starp krāvumiem/paletēm. |
 |  | LT | Palikti oro tarpą tarp eilių/palečių. |
@@ -3212,6 +3581,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Protect from sunlight. |
 |  | FR | Protéger du rayonnement solaire. |
 |  | GA | Cosain ó sholas na gréine. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Zaštititi od sunčevog svjetla. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Proteggere dai raggi solari. |
 |  | LV | Aizsargāt no saules gaismas. |
 |  | LT | Saugoti nuo saulės šviesos. |
@@ -3238,6 +3610,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Store at temperatures not exceeding … ºC/…ºF. |
 |  | FR | Stocker à une température ne dépassant pas … ºC/… ºF. |
 |  | GA | Stóráil ag teocht nach airde ná … ºC/…ºF. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Skladištiti na temperaturi koja ne prelazi …ºC/…ºF. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Conservare a temperature non superiori a … ºC/…ºF. |
 |  | LV | Uzglabāt temperatūrā, kas nepārsniedz … ºC/…ºF. |
 |  | LT | Laikyti ne aukštesnėje kaip … ºC/…ºF temperatūroje. |
@@ -3264,6 +3639,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Do not expose to temperatures exceeding 50 ºC/122ºF. |
 |  | FR | Ne pas exposer à une température supérieure à 50 ºC/122 ºF. |
 |  | GA | Ná nocht do theocht níos airde ná 50 ºC/122ºF. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Ne izlagati temperaturi višoj od 50 ºC/122 ºF. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Non esporre a temperature superiori a 50 ºC/122ºF. |
 |  | LV | Nepakļaut temperatūrai, kas pārsniedz 50 ºC/122ºF. |
 |  | LT | Nelaikyti aukštesnėje kaip 50 ºC/122ºF temperatūroje. |
@@ -3290,6 +3668,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Store bulk masses greater than … kg/… lbs at temperatures not exceeding … ºC/…ºF. |
 |  | FR | Stocker les quantités en vrac de plus de … kg/… lb à une température ne dépassant pas … ºC/… ºF. |
 |  | GA | Stóráil bulcmhaiseanna os cionn … kg/… lb ag teocht nach airde ná … ºC/…ºF. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Skladištiti količine veće od … kg/ … lbs na temperaturi koja ne prelazi … ºC/… ºF. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Conservare le rinfuse di peso superiore a …kg/…lb a temperature non superiori a … ºC/…ºF. |
 |  | LV | Lielus apjomus, kas pārsniedz … kg/… lbs, uzglabāt temperatūrā, kas nepārsniedz … ºC/…ºF. |
 |  | LT | Didesnius kaip … kg/… lbs medžiagos kiekius laikyti ne aukštesnėje kaip … ºC/…ºF temperatūroje. |
@@ -3316,6 +3697,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Store away from other materials. |
 |  | FR | Stocker à l’écart des autres matières. |
 |  | GA | Stóráil glan ar ábhair eile. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Skladištiti odvojeno od drugih materijala. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Conservare lontano da altri materiali. |
 |  | LV | Glabāt atsevišķi no citiem materiāliem. |
 |  | LT | Laikyti atokiau nuo kitų medžiagų. |
@@ -3342,6 +3726,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Store contents under … |
 |  | FR | Stocker le contenu sous … |
 |  | GA | Stóráil an t-ábhar faoi … |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Skladištiti uz ove uvjete … |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Conservare sotto… |
 |  | LV | Saturu uzglabāt zem… |
 |  | LT | Turinį laikyti … |
@@ -3368,6 +3755,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Store in a dry place. Store in a closed container. |
 |  | FR | Stocker dans un endroit sec. Stocker dans un récipient fermé. |
 |  | GA | Stóráil in áit thirim. Stóráil i gcoimeádán iata. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Skladištiti na suhom mjestu. Skladištiti u zatvorenom spremniku. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Conservare in luogo asciutto e in recipiente chiuso. |
 |  | LV | Glabāt sausā vietā. Glabāt aizvērtā tvertnē. |
 |  | LT | Laikyti sausoje vietoje. Laikyti uždaroje talpykloje. |
@@ -3394,6 +3784,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Store in a well-ventilated place. Keep container tightly closed. |
 |  | FR | Stocker dans un endroit bien ventilé. Maintenir le récipient fermé de manière étanche. |
 |  | GA | Stóráil in áit dhea-aeráilte. Coimeád an coimeádán dúnta go docht. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Skladištiti na dobro prozračenom mjestu. Čuvati u dobro zatvorenom spremniku. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Tenere il recipiente ben chiuso e in luogo ben ventilato. |
 |  | LV | Glabāt labi vēdināmās telpās. Tvertni turēt cieši noslēgtu. |
 |  | LT | Laikyti gerai vėdinamoje vietoje. Talpyklą laikyti sandariai uždarytą. |
@@ -3420,6 +3813,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Store in a well-ventilated place. Keep cool. |
 |  | FR | Stocker dans un endroit bien ventilé. Tenir au frais. |
 |  | GA | Stóráil in áit dhea-aeráilte. Coimeád fionnuar. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Skladištiti na dobro prozračenom mjestu. Održavati hladnim. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Conservare in luogo fresco e ben ventilato. |
 |  | LV | Glabāt labi vēdināmās telpās. Turēt vēsumā. |
 |  | LT | Laikyti gerai vėdinamoje vietoje. Laikyti vėsioje vietoje. |
@@ -3446,6 +3842,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Protect from sunlight. Store in a well-ventilated place. |
 |  | FR | Protéger du rayonnement solaire. Stocker dans un endroit bien ventilé. |
 |  | GA | Cosain ó sholas na gréine. Stóráil in áit dhea-aeráilte. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Zaštititi od sunčevog svjetla. Skladištiti na dobro prozračenom mjestu. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Proteggere dai raggi solari. Conservare in luogo ben ventilato. |
 |  | LV | Aizsargāt no saules gaismas. Glabāt labi vēdināmās telpās. |
 |  | LT | Saugoti nuo saulės šviesos. Laikyti gerai vėdinamoje vietoje. |
@@ -3472,6 +3871,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Protect from sunlight. Do no expose to temperatures exceeding 50 ºC/122ºF. |
 |  | FR | Protéger du rayonnement solaire. Ne pas exposer à une température supérieure à 50 ºC/122 ºF. |
 |  | GA | Cosain ó sholas na gréine. Ná nocht do theocht níos airde ná 50 ºC/122ºF. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Zaštititi od sunčevog svjetla. Ne izlagati temperaturi višoj od 50 ºC/122 ºF. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Proteggere dai raggi solari. Non esporre a temperature superiori a 50 ºC/122ºF. |
 |  | LV | Aizsargāt no saules gaismas. Nepakļaut temperatūrai, kas pārsniedz 50 ºC/122ºF. |
 |  | LT | Saugoti nuo saulės šviesos. Nelaikyti aukštesnėje kaip 50 ºC/122ºF temperatūroje. |
@@ -3498,6 +3900,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Store at temperatures not exceeding … ºC/…ºF. Keep cool. |
 |  | FR | Stocker à une température ne dépassant pas … ºC/… ºF. Tenir au frais. |
 |  | GA | Stóráil ag teocht nach airde ná … ºC/…ºF. Coimeád fionnuar. |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Skladištiti na temperaturi koja ne prelazi … ºC/… ºF. Održavati hladnim. |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Conservare in luogo fresco a temperature non superiori a ….ºC/…ºF. |
 |  | LV | Glabāt temperatūrā, kas nepārsniedz … ºC/…ºF. Turēt vēsumā. |
 |  | LT | Laikyti ne aukštesnėje kaip … ºC/…ºF temperatūroje. Laikyti vėsioje vietoje. |
@@ -3524,6 +3929,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Dispose of contents/container to … |
 |  | FR | Éliminer le contenu/récipient dans … |
 |  | GA | Diúscair an t-ábhar/an coimeádán i … |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Odložiti sadržaj/spremnik u/na … |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Smaltire il prodotto/recipiente in … |
 |  | LV | Atbrīvoties no satura/tvertnes…. |
 |  | LT | Turinį/talpyklą išpilti (išmesti) į … |
@@ -3550,6 +3958,9 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | EN | Refer to manufacturer/supplier for information on recovery/recycling |
 |  | FR | Se reporter au fabricant/fournisseur pour des informations concernant la récupération/le recyclage |
 |  | GA | Féach an fhaisnéis ón monaróir/soláthróir maidir le haisghabháil/athchúrsáil |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+|  | HR | Pogledajte proizvođača/dobavljača zatražiti podatke o recikliranju/preradi |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R0286) |  |  |
 |  | IT | Chiedere informazioni al produttore o fornitore per il recupero/riciclaggio |
 |  | LV | Informācija par rekuperāciju/pārstrādi saņemama pie ražotāja/piegādātāja |
 |  | LT | Kreiptis į gamintoją (tiekėją) informacijai apie šių medžiagų ar preparatų panaudojimą arba perdirbimą gauti |

@@ -45,11 +45,11 @@ ii) Para as substâncias para as quais não tenha sido fixado um factor-M para a
 | Toxicidade aguda: |  |
 | — Categorias 1-3 | 0,1 % |
 | — Categoria 4 | 1 % |
-| Corrosão/irritação cutânea | 1 % [()](http://publications.europa.eu/resource/cellar/d78af101-d8de-41cd-9dac-47aadb196cf6.0017.02/DOC_1#E0032) |
-| Lesões oculares graves/irritação ocular | 1 % [()](http://publications.europa.eu/resource/cellar/d78af101-d8de-41cd-9dac-47aadb196cf6.0017.02/DOC_1#E0033) |
+| Corrosão/irritação cutânea | 1 % [()](http://publications.europa.eu/resource/cellar/70bed1a0-acd3-4e52-8b09-463b958e8462.0018.03/DOC_2#E0032) |
+| Lesões oculares graves/irritação ocular | 1 % [()](http://publications.europa.eu/resource/cellar/70bed1a0-acd3-4e52-8b09-463b958e8462.0018.03/DOC_2#E0033) |
 | Perigoso para o ambiente aquático |  |
-| — Toxicidade aguda da categoria 1 | 0,1 % [()](http://publications.europa.eu/resource/cellar/d78af101-d8de-41cd-9dac-47aadb196cf6.0017.02/DOC_1#E0034) |
-| — Toxicidade crónica da categoria 1 | 0,1 % [()](http://publications.europa.eu/resource/cellar/d78af101-d8de-41cd-9dac-47aadb196cf6.0017.02/DOC_1#E0034) |
+| — Toxicidade aguda da categoria 1 | 0,1 % [()](http://publications.europa.eu/resource/cellar/70bed1a0-acd3-4e52-8b09-463b958e8462.0018.03/DOC_2#E0034) |
+| — Toxicidade crónica da categoria 1 | 0,1 % [()](http://publications.europa.eu/resource/cellar/70bed1a0-acd3-4e52-8b09-463b958e8462.0018.03/DOC_2#E0034) |
 | — Toxicidade crónica das categorias 2-4 | 1 % |
 | (^1^) Ou < 1 % quando necessário, ver ponto 3.2.3.3.1. (^2^) Ou < 1 % quando necessário, ver ponto 3.3.3.3.1. (^3^) Ou < 0,1 % quando necessário, ver ponto 4.1.3.1. |  |
 

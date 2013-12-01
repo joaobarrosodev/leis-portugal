@@ -18,7 +18,7 @@
 | Ver: | Nota a) Nota b) |  |  |  |
 | Cutânea (mg/kg de peso corporal) | ATE ≤ 50 | 50 < ATE ≤ 200 | 200 < ATE ≤ 1 000 | 1 000 < ATE ≤ 2 000 |
 | Ver: | Nota a) Nota b) |  |  |  |
-| Gás (ppmV [(^1^)](http://publications.europa.eu/resource/cellar/d78af101-d8de-41cd-9dac-47aadb196cf6.0017.02/DOC_1#E0043)) | ATE ≤ 100 | 100 < ATE ≤ 500 | 500 < ATE ≤ 2 500 | 2 500 < ATE ≤ 20 000 |
+| Gás (ppmV [(^1^)](http://publications.europa.eu/resource/cellar/70bed1a0-acd3-4e52-8b09-463b958e8462.0018.03/DOC_2#E0043)) | ATE ≤ 100 | 100 < ATE ≤ 500 | 500 < ATE ≤ 2 500 | 2 500 < ATE ≤ 20 000 |
 | Ver: | Nota a) Nota b) Nota c) |  |  |  |
 | Vapor (mg/l) | ATE ≤ 0,5 | 0,5 < ATE ≤ 2,0 | 2,0 < ATE ≤ 10,0 | 10,0 < ATE ≤ 20,0 |
 | Ver: | Nota a) Nota b) Nota c) Nota d) |  |  |  |
@@ -104,7 +104,7 @@ em que:
 
 3.1.3.6.2.1 Quando não existir uma ATE para um dado ingrediente da mistura, mas estiverem disponíveis informações, como as enumeradas abaixo, que permitam obter um valor de conversão derivado conforme estabelecido, nomeadamente, no Quadro 3.1.2, deve aplicar-se a fórmula indicada no ponto 3.1.3.6.1.
 
-a) Fazer uma extrapolação entre as estimativas da toxicidade aguda por vira oral, cutânea e inalatória ([^34^](http://publications.europa.eu/resource/cellar/d78af101-d8de-41cd-9dac-47aadb196cf6.0017.02/DOC_1#E0044)). Essa avaliação poderia exigir dados farmacodinâmicos e farmacocinéticos adequados;
+a) Fazer uma extrapolação entre as estimativas da toxicidade aguda por vira oral, cutânea e inalatória ([^34^](http://publications.europa.eu/resource/cellar/70bed1a0-acd3-4e52-8b09-463b958e8462.0018.03/DOC_2#E0044)). Essa avaliação poderia exigir dados farmacodinâmicos e farmacocinéticos adequados;
 
 b) Avaliar os dados da exposição humana que indiquem efeitos tóxicos mas não forneçam dados sobre a dose letal;
 
