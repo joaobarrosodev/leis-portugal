@@ -32,7 +32,9 @@
 
 [Artigo 13.º — Prémios de desempenho](artigo-0013.md)
 
-### Capítulo III — Reorganização de serviços e mobilidade especial
+### Capítulo III — Reorganização de serviços e sistema de requalificação de trabalhadores
+
+> Alterado pelo/a Artigo 41.º do/a [Lei n.º 80/2013 - Diário da República n.º 231/2013, Série I de 2013-11-28](https://diariodarepublica.pt/dr/detalhe/lei/80-2013-484160), em vigor a partir de 2013-12-01
 
 > Alterado pelo/a Artigo 10.º do/a [Lei n.º 66/2012 - Diário da República n.º 252/2012, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-2012-189513), em vigor a partir de 2013-01-01
 
@@ -40,7 +42,9 @@
 
 [Artigo 15.º — Competência](artigo-0015.md)
 
-[Artigo 16.º — Mobilidade especial](artigo-0016.md)
+[Artigo 16.º — Sistema de requalificação de trabalhadores](artigo-0016.md)
+
+[Artigo 16.º-A — Entidades gestoras subsidiárias](artigo-0016-a.md)
 
 [Artigo 17.º — Transição para as carreiras gerais](artigo-0017.md)
 
