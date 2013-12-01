@@ -22,4 +22,6 @@ b) Artigo 76.º e alínea b) do artigo 89.º do Decreto-Lei n.º 100/99, de 31 d
 
 c) Artigo 84.º e alínea a) do artigo 89.º do Decreto-Lei n.º 100/99, de 31 de Março, nos casos em que a licença tenha duração inferior à prevista, respectivamente, no n.º 2 do artigo 85.º e no n.º 5 do artigo 90.º
 
+> Revogado pelo/a Artigo 45.º do/a [Lei n.º 80/2013 - Diário da República n.º 231/2013, Série I de 2013-11-28](https://diariodarepublica.pt/dr/detalhe/lei/80-2013-484160), em vigor a partir de 2013-12-01
+
 > Aditado pelo/a Artigo 38.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01

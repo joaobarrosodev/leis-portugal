@@ -27,3 +27,5 @@ h) A apoio para futuro encaminhamento profissional para o mercado de trabalho pr
 5 - O pessoal referido no n.º 1 tem direito a requerer, a qualquer momento, a sua passagem a qualquer das fases seguintes.
 
 6 - O pessoal em situação de mobilidade especial que se encontre a exercer funções a título transitório goza dos direitos conferidos ao pessoal com idênticas funções da entidade para a qual presta serviço, bem como, sendo o caso, dos previstos nas alíneas e) a h) do n.º 2 e nos n.os 3 e 5.
+
+> Revogado pelo/a Artigo 45.º do/a [Lei n.º 80/2013 - Diário da República n.º 231/2013, Série I de 2013-11-28](https://diariodarepublica.pt/dr/detalhe/lei/80-2013-484160), em vigor a partir de 2013-12-01

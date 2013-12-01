@@ -19,3 +19,5 @@ b) Nível de experiência profissional relevante para os postos de trabalho em c
 7 - O nível de adequação exprime-se numa pontuação final que resulta da média aritmética simples dos valores atribuídos aos factores indicados nos n.os 2 e 6.
 
 8 - A pontuação final está sujeita a aprovação pelo dirigente responsável pelo processo de reorganização ou pelo titular de cargo de direcção superior de 2.º grau em quem delegue.
+
+> Revogado pelo/a Artigo 45.º do/a [Lei n.º 80/2013 - Diário da República n.º 231/2013, Série I de 2013-11-28](https://diariodarepublica.pt/dr/detalhe/lei/80-2013-484160), em vigor a partir de 2013-12-01

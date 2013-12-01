@@ -4,6 +4,8 @@
 
 ### Capítulo I — Objecto, âmbito e instrumentos de mobilidade
 
+> Revogado pelo/a Artigo 45.º do/a [Lei n.º 80/2013 - Diário da República n.º 231/2013, Série I de 2013-11-28](https://diariodarepublica.pt/dr/detalhe/lei/80-2013-484160), em vigor a partir de 2013-12-01
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Âmbito de aplicação](artigo-0002.md)
@@ -11,6 +13,8 @@
 [Artigo 3.º — Instrumentos de mobilidade](artigo-0003.md)
 
 ### Capítulo II — Mobilidade geral
+
+> Revogado pelo/a Artigo 45.º do/a [Lei n.º 80/2013 - Diário da República n.º 231/2013, Série I de 2013-11-28](https://diariodarepublica.pt/dr/detalhe/lei/80-2013-484160), em vigor a partir de 2013-12-01
 
 [Artigo 4.º — Transferência](artigo-0004.md)
 
@@ -28,7 +32,11 @@
 
 ### Capítulo III — Mobilidade especial
 
+> Revogado pelo/a Artigo 45.º do/a [Lei n.º 80/2013 - Diário da República n.º 231/2013, Série I de 2013-11-28](https://diariodarepublica.pt/dr/detalhe/lei/80-2013-484160), em vigor a partir de 2013-12-01
+
 #### Secção I — Procedimentos geradores dos instrumentos de mobilidade especial
+
+> Revogado pelo/a Artigo 45.º do/a [Lei n.º 80/2013 - Diário da República n.º 231/2013, Série I de 2013-11-28](https://diariodarepublica.pt/dr/detalhe/lei/80-2013-484160), em vigor a partir de 2013-12-01
 
 [Artigo 11.º — Enumeração](artigo-0011.md)
 
@@ -56,9 +64,13 @@
 
 #### Secção II — Reafectação
 
+> Revogado pelo/a Artigo 45.º do/a [Lei n.º 80/2013 - Diário da República n.º 231/2013, Série I de 2013-11-28](https://diariodarepublica.pt/dr/detalhe/lei/80-2013-484160), em vigor a partir de 2013-12-01
+
 [Artigo 21.º — Regime](artigo-0021.md)
 
 #### Secção III — Enquadramento do pessoal em situação de mobilidade especial
+
+> Revogado pelo/a Artigo 45.º do/a [Lei n.º 80/2013 - Diário da República n.º 231/2013, Série I de 2013-11-28](https://diariodarepublica.pt/dr/detalhe/lei/80-2013-484160), em vigor a partir de 2013-12-01
 
 [Artigo 22.º — Processo](artigo-0022.md)
 
@@ -72,6 +84,8 @@
 
 #### Secção IV — Complexo jurídico-funcional do pessoal em situação de mobilidade especial
 
+> Revogado pelo/a Artigo 45.º do/a [Lei n.º 80/2013 - Diário da República n.º 231/2013, Série I de 2013-11-28](https://diariodarepublica.pt/dr/detalhe/lei/80-2013-484160), em vigor a partir de 2013-12-01
+
 [Artigo 27.º — Princípios](artigo-0027.md)
 
 [Artigo 28.º — Direitos do pessoal nas fases de transição e de requalificação](artigo-0028.md)
@@ -84,9 +98,13 @@
 
 #### Secção V — Licença extraordinária
 
+> Revogado pelo/a Artigo 45.º do/a [Lei n.º 80/2013 - Diário da República n.º 231/2013, Série I de 2013-11-28](https://diariodarepublica.pt/dr/detalhe/lei/80-2013-484160), em vigor a partir de 2013-12-01
+
 [Artigo 32.º — Regime](artigo-0032.md)
 
 #### Secção VI — Reinício de funções do pessoal em situação de mobilidade especial
+
+> Revogado pelo/a Artigo 45.º do/a [Lei n.º 80/2013 - Diário da República n.º 231/2013, Série I de 2013-11-28](https://diariodarepublica.pt/dr/detalhe/lei/80-2013-484160), em vigor a partir de 2013-12-01
 
 [Artigo 33.º — Reinício de funções em serviço](artigo-0033.md)
 
@@ -106,6 +124,8 @@
 
 #### Secção VII — Gestão do pessoal em situação de mobilidade especial
 
+> Revogado pelo/a Artigo 45.º do/a [Lei n.º 80/2013 - Diário da República n.º 231/2013, Série I de 2013-11-28](https://diariodarepublica.pt/dr/detalhe/lei/80-2013-484160), em vigor a partir de 2013-12-01
+
 [Artigo 38.º — Afectação](artigo-0038.md)
 
 [Artigo 39.º — Entidade gestora da mobilidade](artigo-0039.md)
@@ -115,6 +135,8 @@
 [Artigo 40.º — Transmissão de informação](artigo-0040.md)
 
 ### Capítulo IV — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 45.º do/a [Lei n.º 80/2013 - Diário da República n.º 231/2013, Série I de 2013-11-28](https://diariodarepublica.pt/dr/detalhe/lei/80-2013-484160), em vigor a partir de 2013-12-01
 
 [Artigo 41.º — Procedimento prévio de recrutamentos](artigo-0041.md)
 

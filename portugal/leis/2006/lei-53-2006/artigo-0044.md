@@ -5,3 +5,5 @@
 2 - Nos casos do número anterior, a decisão sobre a relação jurídica laboral dos trabalhadores contratados por tempo indeterminado é tomada, nos termos da legislação aplicável, após a aplicação dos procedimentos previstos no artigo 11.º
 
 3 - Os procedimentos referidos no número anterior incidem conjunta e indistintamente sobre todo o pessoal previsto no n.º 1.
+
+> Revogado pelo/a Artigo 45.º do/a [Lei n.º 80/2013 - Diário da República n.º 231/2013, Série I de 2013-11-28](https://diariodarepublica.pt/dr/detalhe/lei/80-2013-484160), em vigor a partir de 2013-12-01

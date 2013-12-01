@@ -38,6 +38,8 @@ c) Mapa comparativo entre o número de efectivos existentes no serviço extinto,
 
 > Nota: [Artigo 2.º, Lei n.º 11/2008 - Diário da República n.º 36/2008, Série I de 2008-02-20](https://diariodarepublica.pt/dr/detalhe/lei/11-2008-247991) O pessoal referido no n.º 9 do artigo 13.º da presente lei que, à data da entrada em vigor da Lei n.º 11/2008, de 20 de fevereiro, tenha iniciado as funções neles mencionadas após a publicação do diploma que determinou a extinção do serviço de origem pode optar pelo regime que lhe era aplicável face à redacção original da presente lei.
 
+> Revogado pelo/a Artigo 45.º do/a [Lei n.º 80/2013 - Diário da República n.º 231/2013, Série I de 2013-11-28](https://diariodarepublica.pt/dr/detalhe/lei/80-2013-484160), em vigor a partir de 2013-12-01
+
 > Alterado pelo/a Artigo 38.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 
 > Alterado pelo/a Artigo 32.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01

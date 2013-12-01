@@ -19,3 +19,5 @@ c) Mapa comparativo entre o número de efectivos existentes no serviço e o núm
 6 - No caso referido no n.º 4, a aprovação dos membros do Governo referida no n.º 3 equivale ao acto de reconhecimento de que o pessoal que está afecto ao serviço é desajustado face às suas necessidades permanentes ou à prossecução de objectivos.
 
 7 - Para selecção do pessoal a colocar em situação de mobilidade especial aplicam-se os métodos referidos nos artigos 16.º a 18.º
+
+> Revogado pelo/a Artigo 45.º do/a [Lei n.º 80/2013 - Diário da República n.º 231/2013, Série I de 2013-11-28](https://diariodarepublica.pt/dr/detalhe/lei/80-2013-484160), em vigor a partir de 2013-12-01

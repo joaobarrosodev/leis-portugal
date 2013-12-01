@@ -19,3 +19,5 @@
 9 - Para efeitos do disposto no número anterior, a contagem dos prazos previstos nas disposições legais nele referidas inicia-se com o início de vigência da presente lei.
 
 10 - Para efeitos do disposto nos números anteriores são efectuadas as transferências orçamentais que se justifiquem.
+
+> Revogado pelo/a Artigo 45.º do/a [Lei n.º 80/2013 - Diário da República n.º 231/2013, Série I de 2013-11-28](https://diariodarepublica.pt/dr/detalhe/lei/80-2013-484160), em vigor a partir de 2013-12-01

@@ -20,4 +20,6 @@
 
 10 - A aplicação do presente artigo não prejudica o disposto na alínea d) do n.º 1 do artigo 54.º e no n.º 7 do artigo 106.º, ambos da Lei n.º 12-A/2008, de 27 de Fevereiro, alterada pelas Leis n.os 64-A/2008, de 31 de Dezembro, 3-B/2010, de 28 de Abril, 34/2010, de 2 de Setembro, e 55-A/2010, de 31 de Dezembro.
 
+> Revogado pelo/a Artigo 45.º do/a [Lei n.º 80/2013 - Diário da República n.º 231/2013, Série I de 2013-11-28](https://diariodarepublica.pt/dr/detalhe/lei/80-2013-484160), em vigor a partir de 2013-12-01
+
 > Aditado pelo/a Artigo 38.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
