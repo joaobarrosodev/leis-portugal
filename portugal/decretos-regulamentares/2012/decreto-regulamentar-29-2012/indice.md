@@ -20,6 +20,8 @@
 
 [Artigo 9.º — Mapa de cargos de direção](artigo-0009.md)
 
+[Artigo 9.º-A — Comissão mista](artigo-0009-a.md)
+
 [Artigo 10.º — Sucessão](artigo-0010.md)
 
 [Artigo 11.º — Critérios de seleção de pessoal](artigo-0011.md)
@@ -28,4 +30,6 @@
 
 [Artigo 13.º — Entrada em vigor](artigo-0013.md)
 
-[Anexo — (mapa a que se refere o artigo 9.º)](anexo/anexo.md)
+[Assinatura](assinatura.md)
+
+[Anexo — (a que se refere o artigo 9.º)](anexo/anexo.md)

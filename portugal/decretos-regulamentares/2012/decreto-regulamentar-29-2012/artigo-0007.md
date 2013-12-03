@@ -8,10 +8,16 @@ a) As quantias cobradas pela prestação de serviços no âmbito das suas atribu
 
 b) O produto de venda de publicações e de trabalhos editados pela SG;
 
-c) Os subsídios, subvenções e comparticipações de entidades públicas e privadas;
+c) Os subsídios, subvenções, comparticipações, doações e legados que lhe forem atribuídos por quaisquer entidades de direito público ou privado, nacionais ou estrangeiras;
 
-d) Quaisquer receitas que, por lei, contrato ou outro título lhe sejam atribuídas.
+d) As verbas provenientes de taxas e coimas que lhe caibam nos termos da lei;
+
+e) Os rendimentos de bens que possua a qualquer título;
+
+f) Quaisquer receitas que, por lei, contrato ou outro título lhe sejam atribuídas.
 
 3 - As receitas referidas no número anterior obedecem ao regime de tesouraria do Estado e são consignadas à realização de despesas da SG durante a execução do orçamento do ano a que respeitam.
 
 4 - As quantias cobradas pela SG são fixadas e atualizadas por despacho dos membros do Governo responsáveis pelas áreas das finanças e da administração interna, tendo em atenção os meios humanos e materiais mobilizados em cada caso, devendo ainda ser tidos em conta os custos indiretos de funcionamento.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 161-A/2013 - Diário da República n.º 233/2013, 1º Suplemento, Série I de 2013-12-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/161-a-2013-263689), em vigor a partir de 2013-12-03
