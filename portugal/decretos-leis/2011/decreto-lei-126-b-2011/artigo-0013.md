@@ -10,11 +10,11 @@ b) Coordenar e acompanhar a política de instalações das forças de segurança
 
 c) Planear, contratar e acompanhar as obras de construção de novas instalações e outras infra-estruturas, bem como as obras de beneficiação, quando tal lhe seja determinado;
 
-d) Elaborar e propor, com a cooperação das forças de segurança e dos serviços do MAI, os planos plurianuais de equipamento, e executá-los quando legalmente aprovados;
+d) Revogada;
 
-e) Proceder à aquisição de bens e serviços referentes a equipamentos e aplicações, no âmbito do armamento, equipamento policial e sistemas de informação e comunicações, segundo orientação superior;
+e) Proceder à aquisição de bens e serviços referentes a equipamentos informáticos e aplicações, no âmbito dos sistemas de informação e comunicações, segundo orientação superior;
 
-f) Definir e promover a normalização de conceitos e definir normas gerais e específicas relativas à negociação e administração de contratos de aquisição, bem como procedimentos de utilização de equipamentos e aplicações, e prestar assessoria técnica nos domínios referidos na alínea anterior;
+f) Definir e promover a normalização de conceitos e definir normas gerais e específicas relativas à negociação e administração de contratos de empreitadas de obras públicas, no âmbito das competências referidas nas alíneas b) e c);
 
 g) Assegurar a gestão de sistemas de utilização comum entre forças de segurança e serviços do MAI, nomeadamente no âmbito das tecnologias de informação e comunicações;
 
@@ -28,4 +28,6 @@ l) Assegurar o apoio técnico ao utilizador na área das tecnologias de informa�
 
 3 - O apoio administrativo e logístico necessário ao funcionamento da DGIE, no âmbito da prestação de serviços comuns, é assegurado pela Secretaria-Geral.
 
-4 - A DGIE é dirigida por um director-geral, coadjuvado por um subdirector-geral, cargos de direcção superior de 1.º e 2.º graus, respectivamente.
+4 - A DGIE é dirigida por um diretor-geral, coadjuvado por dois subdiretores-gerais, cargos de direção superior de 1.º e 2.º graus, respetivamente.
+
+> Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 161-A/2013 - Diário da República n.º 233/2013, 1º Suplemento, Série I de 2013-12-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/161-a-2013-263689), em vigor a partir de 2013-12-03

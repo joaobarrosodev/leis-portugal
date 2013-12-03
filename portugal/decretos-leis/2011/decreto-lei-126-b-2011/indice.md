@@ -52,4 +52,6 @@
 
 [Artigo 21.º — Norma revogatória](artigo-0021.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se refere o artigo 15.º)](anexo/anexo.md)

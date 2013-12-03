@@ -10,12 +10,14 @@ c) A Autoridade Nacional de Protecção Civil;
 
 d) A Autoridade Nacional de Segurança Rodoviária.
 
-2 - Integram ainda a administração directa do Estado, no âmbito do MAI, os seguintes serviços centrais de suporte:
+2 - Integram ainda a administração direta do Estado, no âmbito do MAI, os seguintes serviços centrais:
 
 a) A Secretaria-Geral;
 
 b) A Inspecção-Geral da Administração Interna;
 
-c) A Direcção-Geral de Administração Interna;
+c) Revogada;
 
 d) A Direcção-Geral de Infra-Estruturas e Equipamentos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 161-A/2013 - Diário da República n.º 233/2013, 1º Suplemento, Série I de 2013-12-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/161-a-2013-263689), em vigor a partir de 2013-12-03
