@@ -16,6 +16,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/9ec5e7d8-92a8-4a4e-adda-6060c2015ec8.0018.03/DOC_1#src.E0001)) JO L 118 de 12.5.2010, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/ec4f5a24-56ff-4a38-9fdd-427fa9cb2748.0018.03/DOC_1#src.E0001)) JO L 118 de 12.5.2010, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/9ec5e7d8-92a8-4a4e-adda-6060c2015ec8.0018.03/DOC_1#src.E0002)) JO L 376 de 27.12.2006, p. 36.
+> ([^2^](http://publications.europa.eu/resource/cellar/ec4f5a24-56ff-4a38-9fdd-427fa9cb2748.0018.03/DOC_1#src.E0002)) Diretiva 2006/123/CE do Parlamento Europeu e do Conselho, de 12 de dezembro de 2006 relativa aos serviços no mercado interno (JO L 376 de 27.12.2006, p. 36).
