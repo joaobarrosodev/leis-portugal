@@ -30,12 +30,20 @@
 
 [Artigo 11.º — Registo electrónico da citação](artigo-0011.md)
 
-### Capítulo IV — Disposições finais e transitórias
+### Capítulo IV — Diligências de execução promovidas por oficial de justiça
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 350/2013 - Diário da República n.º 234/2013, Série I de 2013-12-03](https://diariodarepublica.pt/dr/detalhe/portaria/350-2013-484173), em vigor a partir de 2013-12-04
 
 [Artigo 12.º — Diligências de execução promovidas por oficial de justiça](artigo-0012.md)
 
 [Artigo 13.º — Regime transitório](artigo-0013.md)
 
+### Capítulo V — Disposições finais e transitórias
+
+> Aditado pelo/a Artigo 3.º do/a [Portaria n.º 350/2013 - Diário da República n.º 234/2013, Série I de 2013-12-03](https://diariodarepublica.pt/dr/detalhe/portaria/350-2013-484173), em vigor a partir de 2013-12-04
+
 [Artigo 14.º — Aplicação no tempo](artigo-0014.md)
 
 [Artigo 15.º — Entrada em vigor](artigo-0015.md)
+
+[Assinatura](assinatura.md)

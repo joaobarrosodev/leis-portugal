@@ -9,3 +9,5 @@ b) igfss-dgd@seg-social.pt, no que respeita ao Instituto de Gestão Financeira d
 c) iss-citar@seg-social.pt, no que respeita ao Instituto da Segurança Social, I. P.
 
 2 - Às citações previstas no número anterior é aplicável, com as necessárias adaptações, o disposto nos artigos 2.º e 3.º da Portaria n.º 642/2004, de 16 de Junho.
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 350/2013 - Diário da República n.º 234/2013, Série I de 2013-12-03](https://diariodarepublica.pt/dr/detalhe/portaria/350-2013-484173), em vigor a partir de 2013-12-04

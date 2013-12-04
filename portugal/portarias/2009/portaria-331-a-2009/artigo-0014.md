@@ -1,5 +1,7 @@
 ###### Artigo 14.º — Aplicação no tempo
 
-1 - A presente portaria aplica-se às acções executivas cíveis iniciadas após a sua entrada em vigor.
+1 - A presente portaria aplica-se às ações executivas cíveis pendentes.
 
-2 - Os artigos 9.º a 11.º da presente portaria aplicam-se às citações por transmissão electrónica de dados da Fazenda Pública, do Instituto da Segurança Social, I. P., e do Instituto de Gestão Financeira da Segurança Social, I. P., realizadas após 14 de Abril.
+2 - [Revogado].
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 350/2013 - Diário da República n.º 234/2013, Série I de 2013-12-03](https://diariodarepublica.pt/dr/detalhe/portaria/350-2013-484173), em vigor a partir de 2013-12-04
