@@ -38,4 +38,8 @@ q) Representar Portugal nas reuniões que tratem da protecção e salvaguarda da
 
 r) Propor a celebração e colaborar na elaboração dos acordos bilaterais de segurança da informação classificada, em articulação com o Ministério dos Negócios Estrangeiros.
 
-3 - Compete ao subdirector-geral substituir o director-geral nas suas faltas e impedimentos e exercer as competências que por este lhe sejam delegadas ou subdelegadas.
+3 - O diretor-geral exerce ainda as competências previstas para os titulares de cargos de direção superior nos termos do estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado, aprovado pela Lei n.º 2/2004, de 15 de janeiro.
+
+4 - Compete ao subdirector-geral substituir o director-geral nas suas faltas e impedimentos e exercer as competências que por este lhe sejam delegadas ou subdelegadas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 162/2013 - Diário da República n.º 235/2013, Série I de 2013-12-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-2013-484376), em vigor a partir de 2013-12-05
