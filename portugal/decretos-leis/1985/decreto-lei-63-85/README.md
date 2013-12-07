@@ -22,3 +22,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2006-07-05 | Lei n.º 24/2006 |
 | 2008-04-06 | Lei n.º 16/2008 |
 | 2012-12-21 | Lei n.º 65/2012 |
+| 2013-12-07 | Lei n.º 82/2013 |

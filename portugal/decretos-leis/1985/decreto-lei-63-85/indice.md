@@ -452,6 +452,8 @@
 
 [Artigo 183.º — Duração dos direitos conexos](anexo/artigo-0183.md)
 
+[Artigo 183.º-A — Disponibilização de fonogramas pelo produtor](anexo/artigo-0183-a.md)
+
 [Artigo 184.º — Autorização do produtor](anexo/artigo-0184.md)
 
 [Artigo 185.º — Identificação dos fonogramas a videogramas](anexo/artigo-0185.md)
