@@ -15,3 +15,5 @@ d) Ser assegurada pelo INH a previsão, no contrato de comparticipação, de que
 3 - As entidades beneficiárias obrigam-se a informar o INH, em prazo a fixar no contrato de comparticipação, sobre quaisquer alterações aos valores das rendas pagas pelos subarrendatários.
 
 4 - Os prédios ou as habitações arrendadas às entidades beneficiárias podem ser adquiridos por estas com financiamento concedido nos termos do presente diploma, devendo, nesse caso, o montante da comparticipação à aquisição ser deduzido das quantias já comparticipadas pelo INH para o arrendamento.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 163/2013 - Diário da República n.º 237/2013, Série I de 2013-12-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/163-2013-484123), em vigor a partir de 2013-12-07

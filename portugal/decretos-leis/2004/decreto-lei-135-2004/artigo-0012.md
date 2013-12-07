@@ -12,4 +12,6 @@ d) Realização de obras de reabilitação de prédios ou fracções autónomas 
 
 e) Aquisição de prédios ou fracções autónomas de prédios devolutos degradados e realização de obras para a respectiva reabilitação;
 
-f) Arrendamento de prédios ou de fracções autónomas de prédios urbanos destinados a habitação.
+f) (Revogado.)
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 163/2013 - Diário da República n.º 237/2013, Série I de 2013-12-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/163-2013-484123), em vigor a partir de 2013-12-07
