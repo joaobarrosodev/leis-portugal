@@ -8,8 +8,6 @@ Tendo em conta o Tratado da União Europeia, nomeadamente o artigo 42.º, n.º 4
 
 Tendo em conta a proposta da Alta Representante da União para os Negócios Estrangeiros e a Política de Segurança,
 
-Considerando o seguinte:
-
 (1) Em 23 de julho de 2012, o Conselho reconheceu que as dramáticas mudanças no Mali exigiam uma revisão das medidas a tomar pela União a fim de apoiar o restabelecimento do governo democrático e do Estado de direito em todo o território do Mali. O Conselho solicitou à Alta Representante da União para os Negócios Estrangeiros e a Política de Segurança (AR) e à Comissão que apresentassem propostas concretas de medidas a tomar pela União em diversos domínios para dar resposta à evolução da situação.
 
 (2) Por carta de 18 de setembro de 2012, o Presidente da República do Mali solicitou à União apoio com vista a restabelecer a integridade territorial do Mali.
@@ -28,7 +26,7 @@ Considerando o seguinte:
 
 (9) É necessário negociar e celebrar acordos internacionais sobre o estatuto das unidades e do pessoal da União e sobre a participação de Estados terceiros nas missões da União.
 
-(10) As despesas operacionais decorrentes da presente decisão que tenham implicações no domínio militar ou da defesa ficam a cargo dos Estados-Membros, por força do artigo 41.º, n.º 2, do TUE e em conformidade com a Decisão 2011/871/PESC do Conselho, de 19 de dezembro de 2011, que institui um mecanismo de administração do financiamento dos custos comuns das operações da União Europeia com implicações militares ou no domínio da defesa (Athena) [([^1])](http://publications.europa.eu/resource/cellar/e827b1f4-6166-11e2-9294-01aa75ed71a1.0018.04/DOC_1#ntr1-L_2013014PT.01001901-E0001).
+(10) As despesas operacionais decorrentes da presente decisão que tenham implicações no domínio militar ou da defesa ficam a cargo dos Estados-Membros, por força do artigo 41.º, n.º 2, do TUE e em conformidade com a Decisão 2011/871/PESC do Conselho, de 19 de dezembro de 2011, que institui um mecanismo de administração do financiamento dos custos comuns das operações da União Europeia com implicações militares ou no domínio da defesa (Athena) ([^1^](http://publications.europa.eu/resource/cellar/7ee8ad50-05cd-11e4-831f-01aa75ed71a1.0014.03/DOC_1#E0001)).
 
 (11) Nos termos do artigo 5.º do Protocolo relativo à posição da Dinamarca, anexo ao Tratado da União Europeia e ao Tratado sobre o Funcionamento da União Europeia (TFUE), a Dinamarca não participa na elaboração nem na execução de decisões e ações da União com implicações em matéria de defesa. A Dinamarca não participa na execução da presente decisão e, por conseguinte, não participa no financiamento da missão,
 

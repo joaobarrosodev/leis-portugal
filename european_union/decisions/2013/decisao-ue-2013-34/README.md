@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2013-01-18 | Decisão 2013/34/PESC do Conselho, de 17 de janeiro de 2013 |
+| 2013-12-09 | DECISÃO 2013/729/PESC DO CONSELHO de 9 de dezembro de 2013 |

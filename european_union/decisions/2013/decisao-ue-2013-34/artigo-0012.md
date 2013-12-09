@@ -6,12 +6,4 @@
 
 3. A presente decisão será revogada a contar da data de encerramento do Quartel-General da missão, de acordo com o planeamento aprovado para o termo da EUTM Mali, e sem prejuízo dos procedimentos relativamente à auditoria e à apresentação das contas da missão militar da EUTM Mali previstos na Decisão 2011/871/PESC.
 
-Feito em Bruxelas, em 17 de janeiro de 2013.
-
-***Pelo Conselho***
-
-***A Presidente***
-
-**C. ASHTON**
-
 ---
