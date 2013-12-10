@@ -16,17 +16,17 @@ b) Criação de seis ou mais postos de trabalho, nos seis primeiros meses de act
 
 3 - As entidades referidas nos números anteriores ficam sujeitas à limitação do benefício a conceder, através da aplicação de plafonds máximos à matéria colectável a que é aplicável a taxa reduzida prevista, nos termos seguintes:
 
-a) 2 milhões de euros pela criação de 1 e até 2 postos de trabalho;
+a) 2,73 milhões de euros pela criação de 1 até 2 postos de trabalho;
 
-b) 2,6 milhões de euros pela criação de 3 e até 5 postos de trabalho;
+b) 3,55 milhões de euros pela criação de 3 a 5 postos de trabalho;
 
-c) 16 milhões de euros pela criação de 6 e até 30 postos de trabalho;
+c) 21,87 milhões de euros pela criação de 6 a 30 postos de trabalho;
 
-d) 26 milhões de euros pela criação de 31 e até 50 postos de trabalho;
+d) 35,54 milhões de euros pela criação de 31 a 50 postos de trabalho;
 
-e) 40 milhões de euros, pela criação de 51 e até 100 postos de trabalho;
+e) 54,68 milhões de euros pela criação de 51 a 100 postos de trabalho;
 
-f) 150 milhões de euros pela criação de mais de 100 postos de trabalho.
+f) 205,50 milhões de euros pela criação de mais de 100 postos de trabalho.
 
 4 - Os limites máximos da matéria colectável previstos no número anterior são determinados em função do número de postos de trabalho que as entidades beneficiárias mantêm em cada exercício.
 
@@ -69,6 +69,8 @@ i) Outras actividades de serviços colectivos (NACE Rev. 1.1, secção O, códig
 9 - Às restantes situações não referidas nos números anteriores são aplicáveis, nos termos da legislação respectiva e relativamente às actividades industriais, comerciais, de transportes marítimos e de outros serviços não excluídos do presente regime, os demais benefícios fiscais e condicionalismos actualmente vigentes na Zona Franca da Madeira.
 
 10 - As entidades que estejam licenciadas ao abrigo dos regimes previstos nos artigos 33.º e 34.º do presente Estatuto podem beneficiar do novo regime, a partir de 1 de Janeiro de 2012.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 83/2013 - Diário da República n.º 238/2013, Série I de 2013-12-09](https://diariodarepublica.pt/dr/detalhe/lei/83-2013-484127), em vigor a partir de 2013-12-10, produz efeitos a partir de 2013-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 108/2008 - Diário da República n.º 122/2008, Série I de 2008-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221), em vigor a partir de 2008-07-01
 
