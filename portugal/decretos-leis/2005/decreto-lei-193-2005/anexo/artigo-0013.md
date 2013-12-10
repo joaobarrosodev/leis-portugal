@@ -1,7 +1,13 @@
 ###### Artigo 13.º — Correcção das retenções e reembolsos na transmissão
 
-1 - Sem prejuízo do disposto nos números seguintes, a correcção das retenções ou reembolsos indevidamente efectuados aquando da transmissão de valores mobiliários abrangidos pelo presente Regime é efectuada nos termos gerais previstos no Código de Procedimento e de Processo Tributário.
+1 - A correção das retenções ou reembolsos indevidamente efetuados aquando da transmissão de valores mobiliários abrangidos por este Regime Especial deve ser solicitada através de formulário dirigido ao diretor-geral da Autoridade Tributária e Aduaneira, acompanhado dos elementos que comprovem a legitimidade do pedido, no prazo de dois anos contados a partir do termo do ano em que ocorra a transmissão dos valores mobiliários.
 
-2 - Sempre que haja transferência de valores mobiliários de uma conta de entidade não sujeita a retenção ou isenta para uma conta de entidade sujeita a retenção, o transmissário, quando não estiver obrigado à entrega de declaração periódica de rendimentos para efeitos de IRS ou de IRC, pode solicitar o reembolso do imposto retido relativo aos juros contáveis à data da referida transferência.
+2 - O disposto no número anterior é igualmente aplicável nas situações em que ocorra a transferência de valores mobiliários de uma conta de entidade não sujeita a retenção ou isenta para uma conta de entidade sujeita a retenção, sem que exista uma transmissão de titularidade, e o beneficiário efetivo não esteja obrigado à entrega de declaração periódica de rendimentos para efeitos de IRS ou de IRC.
 
-3 - O reembolso previsto no número anterior deve ser solicitado através de formulário dirigido ao director-geral dos Impostos no prazo de 90 dias a contar da data em que foi efectuada a retenção.
+3 - [Revogado.]
+
+4 - A correção das retenções ou reembolsos deve ser efetuada até ao final do terceiro mês posterior à apresentação do formulário e dos elementos que comprovem os respetivos pressupostos e, em caso de incumprimento desse prazo, acrescem à quantia a reembolsar juros indemnizatórios calculados a taxa idêntica à aplicável aos juros compensatórios a favor do Estado.
+
+5 - Para efeitos da contagem do prazo referido no número anterior, considera-se que o mesmo se interrompe sempre que o procedimento estiver parado por motivo imputável ao requerente.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 83/2013 - Diário da República n.º 238/2013, Série I de 2013-12-09](https://diariodarepublica.pt/dr/detalhe/lei/83-2013-484127), em vigor a partir de 2013-12-10, produz efeitos a partir de 2013-01-01

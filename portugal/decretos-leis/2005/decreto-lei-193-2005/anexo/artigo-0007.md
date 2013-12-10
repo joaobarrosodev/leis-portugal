@@ -4,6 +4,8 @@
 
 2 - Para efeitos do presente Regime, quando não seja possível identificar individualmente o valor da taxa de juro nominal bruta, esta taxa é determinada com base nos valores de colocação, de acordo com fórmula de cálculo fixada por despacho do Ministro de Estado e das Finanças, e comunicada pela entidade emitente às entidades registadoras directas.
 
-3 - Tratando-se de valores mobiliários representativos de dívida pública directa emitida a desconto, a liquidação a que se refere o n.º 1 é efectuada pela taxa de juro para o efeito divulgada pelo Instituto de Gestão do Crédito Público.
+3 - Tratando-se de valores mobiliários representativos de dívida pública direta emitida a desconto, designadamente de bilhetes do Tesouro, a liquidação a que se refere o n.º 1 é efetuada pela taxa de juro para o efeito divulgada pela Agência de Gestão da Tesouraria e da Dívida Pública.
 
 4 - Sempre que da não comunicação tempestiva do valor da taxa de juro nominal bruta prevista no n.º 2, bem como da comunicação de valor incorrecto, resultar liquidação de imposto de valor inferior ao que resultaria da aplicação daquela taxa, a entidade emitente é responsável pelo pagamento do valor dessa diferença.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 83/2013 - Diário da República n.º 238/2013, Série I de 2013-12-09](https://diariodarepublica.pt/dr/detalhe/lei/83-2013-484127), em vigor a partir de 2013-12-10, produz efeitos a partir de 2013-01-01

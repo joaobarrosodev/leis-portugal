@@ -52,7 +52,7 @@
 
 [Artigo 16.º — Organismos de investimento colectivo](anexo/artigo-0016.md)
 
-[Artigo 17.º — Valores transaccionados em sistema de liquidação internacional](anexo/artigo-0017.md)
+[Artigo 17.º — Valores transacionados e integrados em sistema de liquidação internacional](anexo/artigo-0017.md)
 
 [Artigo 18.º — Outros beneficiários efectivos](anexo/artigo-0018.md)
 

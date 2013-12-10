@@ -1,13 +1,13 @@
 ###### Artigo 15.º — Instituições financeiras e de direito público e organismos internacionais
 
-1 - No caso de bancos centrais, instituições de direito público, organismos internacionais, instituições de crédito, sociedades financeiras, fundos de pensões e empresas de seguros, domiciliados em qualquer país da OCDE ou em país com o qual Portugal tenha celebrado convenção para evitar a dupla tributação internacional, a prova a que se refere a alínea a) do artigo anterior efectua-se através dos seguintes elementos:
+1 - A prova que se refere a alínea a) do n.º 1 do artigo anterior efetua-se através dos seguintes elementos:
 
-a) A respectiva identificação fiscal; ou
+a) Declaração do próprio titular devidamente assinada e autenticada, no caso de bancos centrais, entidades de direito público e respetivas agências, bem como organizações internacionais reconhecidas pelo Estado português;
 
-b) Certidão da entidade responsável pelo registo ou pela supervisão que ateste a existência jurídica do titular e o seu domicílio; ou
+b) Documento oficial de identificação fiscal ou certidão da entidade responsável pelo registo ou pela supervisão, ou pela autoridade fiscal, que ateste a existência jurídica do titular e o seu domicílio, no caso de instituições de crédito, sociedades financeiras, fundos de pensões e empresas de seguros, domiciliados em qualquer país da Organização para a Cooperação e Desenvolvimento Económico (OCDE) ou com o qual Portugal tenha celebrado convenção para evitar a dupla tributação internacional.
 
-c) Prova da qualidade de não residente, nos termos do artigo 18.º, caso o titular opte pelos meios de prova aí previstos; ou
+2 - Nos casos previstos no número anterior a prova da qualidade de não residente é feita uma única vez, sendo dispensada a sua renovação periódica, devendo o beneficiário efetivo informar imediatamente a entidade registadora das alterações verificadas nos pressupostos de que depende a isenção.
 
-d) Declaração do próprio titular devidamente assinada e autenticada se se tratar de bancos centrais, organismos internacionais ou instituições de direito público que integrem a administração pública central, regional ou a demais administração periférica, estadual indirecta ou autónoma do Estado de residência fiscalmente relevante.
+3 - Não obstante o disposto nos números anteriores, o titular pode, ainda, optar por comprovar a sua qualidade de não residente nos termos previstos no artigo 18.º
 
-2 - A prova da qualidade de não residente, quando estejam em causa bancos centrais ou agências de natureza governamental, é feita uma única vez, sendo dispensada a sua renovação periódica.
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 83/2013 - Diário da República n.º 238/2013, Série I de 2013-12-09](https://diariodarepublica.pt/dr/detalhe/lei/83-2013-484127), em vigor a partir de 2013-12-10, produz efeitos a partir de 2013-01-01

@@ -8,6 +8,8 @@ a) Sendo credor, a respectiva importância é entregue nos cofres do Estado até
 
 b) Sendo devedor, a respectiva importância pode ser compensada nas entregas de imposto retido sobre rendimentos de capitais, a efectuar em qualquer momento após o seu apuramento.
 
-3 - Sempre que, após a compensação prevista na alínea b) do número anterior, se mantenha um saldo devedor pelo período consecutivo de três meses, ou o seu valor ultrapasse (euro) 50000, as entidades registadoras directas podem solicitar ao director-geral dos Impostos o respectivo reembolso.
+3 - Sempre que, após a compensação prevista na alínea b) do número anterior, se mantenha um saldo devedor pelo período consecutivo de três meses, ou o seu valor ultrapasse (euro) 50 000, a entidade registadora direta ou o seu representante pode solicitar ao diretor-geral da Autoridade Tributária e Aduaneira o respetivo reembolso, através de requerimento a apresentar na Unidade de Grandes Contribuintes.
 
-4 - O Ministro de Estado e das Finanças pode definir, por portaria, os procedimentos específicos a adoptar para efeitos de processamento e contabilização do imposto devido na data do vencimento do cupão ou no reembolso dos valores mobiliários, bem como os termos e os prazos do pedido de reembolso referido no número anterior.
+4 - O membro do Governo responsável pela área das finanças pode definir, por portaria, os procedimentos específicos a adotar para efeitos de processamento e contabilização do imposto devido na data do vencimento do cupão ou do reembolso dos valores mobiliários, bem como os termos e os prazos do pedido de reembolso referido no número anterior.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 83/2013 - Diário da República n.º 238/2013, Série I de 2013-12-09](https://diariodarepublica.pt/dr/detalhe/lei/83-2013-484127), em vigor a partir de 2013-12-10, produz efeitos a partir de 2013-01-01

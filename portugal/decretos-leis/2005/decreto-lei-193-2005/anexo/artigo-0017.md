@@ -1,11 +1,29 @@
-###### Artigo 17.º — Valores transaccionados em sistema de liquidação internacional
+###### Artigo 17.º — Valores transacionados e integrados em sistema de liquidação internacional
 
-1 - Quando os valores mobiliários referidos no artigo 3.º estejam registados em conta mantida junto de entidade gestora de sistema de liquidação internacional e a mesma se comprometa, relativamente a esses valores mobiliários, a não prestar serviços de registo a residentes para efeitos fiscais em Portugal, que não beneficiem de isenção ou dispensa de retenção na fonte de IRS ou de IRC, e a não residentes aos quais não seja, nos termos do presente Regime, aplicável a isenção de IRS ou de IRC, a comprovação dos pressupostos da isenção é efectuada, anualmente, através de certificado que contenha o nome e o endereço de cada beneficiário efectivo, o respectivo número de identificação fiscal, sempre que dele disponha, bem como a identificação e a quantidade dos valores mobiliários por ele detidos e a justificação da isenção ou dispensa de retenção de IRS ou de IRC.
+1 - Quando os valores mobiliários referidos no artigo 3.º estejam registados em conta mantida junto de entidade gestora de sistema de liquidação internacional, para efeitos da comprovação dos pressupostos de aplicação deste Regime Especial, deve ser transmitida, em cada data de vencimento dos rendimentos, a identificação e quantidade dos valores mobiliários, bem como o montante dos rendimentos e, quando aplicável, o montante do imposto retido, desagregado pelas seguintes categorias de beneficiários:
 
-2 - A comprovação dos pressupostos da isenção a que se refere o número anterior pode, ainda, ser efectuada através de declaração anual de que os beneficiários efectivos estão isentos ou dispensados de retenção na fonte de IRS ou de IRC, devendo, neste caso, ser transmitida, em cada data de vencimento do cupão, uma lista que contenha, relativamente a cada beneficiário efectivo, o nome, o endereço e o respectivo número de identificação fiscal, sempre que dele disponha, bem como a justificação da isenção ou dispensa de retenção e a identificação e a quantidade dos valores mobiliários por ele detidos.
+a) Entidades com residência, sede ou direção efetiva em território português ou que aí possuam estabelecimento estável ao qual os rendimentos sejam imputáveis, não isentas e sujeitas a retenção na fonte;
 
-3 - Os certificados referidos nos números anteriores são transmitidos por cada participante à entidade registadora directa, através da entidade gestora de sistema de liquidação internacional, e devem referir-se ao universo das contas sob sua gestão, respeitantes aos beneficiários efectivos isentos ou dispensados de retenção na fonte de IRS ou de IRC.
+b) Entidades residentes em país, território ou região com um regime de tributação claramente mais favorável, constante de lista aprovada, por portaria, pelo membro do Governo responsável pela área das finanças, não isentas e sujeitas a retenção na fonte;
 
-4 - A entidade gestora do sistema de liquidação internacional comunica às entidades registadoras directas o montante dos rendimentos dos valores mobiliários pagos referentes a cada participante.
+c) Entidades com residência, sede ou direção efetiva em território português ou que aí possuam estabelecimento estável ao qual os rendimentos sejam imputáveis, isentas ou não sujeitas a retenção na fonte;
 
-5 - As obrigações previstas no artigo 119.º e no n.º 1 do artigo 125.º do Código do IRS não são aplicáveis aos valores mobiliários sujeitos ao regime de comprovação estabelecido neste artigo.
+d) Demais entidades que não tenham residência, sede ou direção efetiva em território português nem aí possuam estabelecimento estável ao qual os rendimentos sejam imputáveis.
+
+2 - Em cada data de vencimento dos rendimentos devem, ainda, ser transmitidos, pelo menos, os seguintes elementos relativos a cada um dos beneficiários referidos nas alíneas a), b) e c) do número anterior:
+
+a) Nome e endereço;
+
+b) Número de identificação fiscal, quando dele disponha;
+
+c) Identificação e quantidade dos valores mobiliários detidos;
+
+d) Montante dos rendimentos.
+
+3 - As informações referidas nos números anteriores são transmitidas pela entidade gestora de sistema de liquidação à entidade registadora direta, ou aos seus representantes, e devem referir-se ao universo das contas sob a sua gestão.
+
+4 - [Revogado.]
+
+5 - As obrigações previstas no artigo 11.º deste Regime Especial, no artigo 119.º e no n.º 1 do artigo 125.º, ambos do Código do IRS, não são aplicáveis aos valores mobiliários sujeitos ao regime de comprovação estabelecido neste artigo.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 83/2013 - Diário da República n.º 238/2013, Série I de 2013-12-09](https://diariodarepublica.pt/dr/detalhe/lei/83-2013-484127), em vigor a partir de 2013-12-10, produz efeitos a partir de 2013-01-01

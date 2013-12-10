@@ -4,14 +4,18 @@
 
 a) «Beneficiário efectivo» qualquer entidade que obtenha rendimentos de valores mobiliários representativos de dívida por conta própria e não na qualidade de agente ou mandatário;
 
-b) «Entidade registadora directa» entidade filiada no sistema centralizado no qual estão integrados os valores mobiliários representativos de dívida;
+b) «Entidade registadora direta» a entidade junto da qual são abertas as contas de registo individualizado dos valores mobiliários representativos de dívida integrados em sistema centralizado;
 
 c) «Entidade registadora indirecta» a entidade que, não assumindo a qualidade de entidade registadora directa, é cliente desta e presta serviços de registo e depósito de valores mobiliários, gestão de carteiras ou outros similares;
 
-d) «Entidade gestora de sistema de liquidação internacional» entidade que procede, no mercado internacional, à compensação, liquidação ou transferência de valores mobiliários integrados em sistemas centralizados ou nos seus próprios sistemas de registo e reconhecida por despacho do Ministro de Estado e das Finanças;
+d) «Entidade gestora de sistema de liquidação internacional» a entidade que procede, no mercado internacional, à compensação, liquidação ou transferência de valores mobiliários integrados em sistemas centralizados ou nos seus próprios sistemas de registo;
 
-e) «Participante» entidade que opera em sistema de liquidação internacional.
+e) «Representante» a entidade residente em território português designada, nos termos do n.º 2 do artigo 125.º do Código do IRS, pela entidade registadora direta que não seja considerada residente em território português nem possua estabelecimento estável aí situado ou pela entidade gestora de sistema de liquidação internacional;
 
-2 - No caso de valores mobiliários representativos de dívida pública directa do Estado consideram-se reconhecidos, para efeitos do presente regime, os sistemas centralizados geridos por uma entidade gestora de sistema de liquidação internacional.
+f) «Participante» entidade que opera em sistema de liquidação internacional.
+
+2 - (Revogado).
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 83/2013 - Diário da República n.º 238/2013, Série I de 2013-12-09](https://diariodarepublica.pt/dr/detalhe/lei/83-2013-484127), em vigor a partir de 2013-12-10, produz efeitos a partir de 2013-01-01
 
 > Alterado pelo/a Artigo 83.º do/a [Decreto-Lei n.º 29-A/2011 - Diário da República n.º 42/2011, 1º Suplemento, Série I de 2011-03-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-a-2011-144217), em vigor a partir de 2011-03-02, produz efeitos a partir de 2011-01-01
