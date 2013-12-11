@@ -74,6 +74,8 @@
 
 [Artigo 27.º — Impugnação administrativa](artigo-0027.md)
 
+### Capítulo III — Disposições finais e transitórias
+
 [Artigo 28.º — Restituição e destruição de documentos](artigo-0028.md)
 
 [Artigo 29.º — Execução de decisão jurisdicional procedente](artigo-0029.md)
@@ -87,3 +89,5 @@
 [Artigo 33.º — Norma revogatória](artigo-0033.md)
 
 [Artigo 34.º — Entrada em vigor](artigo-0034.md)
+
+[Assinatura](assinatura.md)
