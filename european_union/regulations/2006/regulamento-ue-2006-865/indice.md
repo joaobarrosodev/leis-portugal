@@ -300,14 +300,14 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/8fc93e0b-9542-4295-b20e-4fe7657993e9.0018.03/DOC_1#src.E0001)) JO L 61 de 3.3.1997, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/b8f1e1d1-9e86-47fb-8d8f-1542ed4395b7.0018.04/DOC_1#src.E0001)) JO L 61 de 3.3.1997, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/8fc93e0b-9542-4295-b20e-4fe7657993e9.0018.03/DOC_1#src.E0002)) JO L 384 de 31.12.1982, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2727/95 da Comissão (JO L 284 de 28.11.1995, p. 3).
+> ([^2^](http://publications.europa.eu/resource/cellar/b8f1e1d1-9e86-47fb-8d8f-1542ed4395b7.0018.04/DOC_1#src.E0002)) JO L 384 de 31.12.1982, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2727/95 da Comissão (JO L 284 de 28.11.1995, p. 3).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/8fc93e0b-9542-4295-b20e-4fe7657993e9.0018.03/DOC_1#src.E0003)) JO L 250 de 19.9.2001, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/b8f1e1d1-9e86-47fb-8d8f-1542ed4395b7.0018.04/DOC_1#src.E0003)) JO L 250 de 19.9.2001, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/8fc93e0b-9542-4295-b20e-4fe7657993e9.0018.03/DOC_1#src.E0004)) JO L 242 de 7.9.2012, p. 13.
+> ([^4^](http://publications.europa.eu/resource/cellar/b8f1e1d1-9e86-47fb-8d8f-1542ed4395b7.0018.04/DOC_1#src.E0004)) JO L 242 de 7.9.2012, p. 13.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/8fc93e0b-9542-4295-b20e-4fe7657993e9.0018.03/DOC_1#src.E0005)) JO L 344 de 7.12.1983, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/b8f1e1d1-9e86-47fb-8d8f-1542ed4395b7.0018.04/DOC_1#src.E0005)) JO L 344 de 7.12.1983, p. 1.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/8fc93e0b-9542-4295-b20e-4fe7657993e9.0018.03/DOC_1#src.E0012)) Utilizar apenas em conjunto com outro código.
+> ([^6^](http://publications.europa.eu/resource/cellar/b8f1e1d1-9e86-47fb-8d8f-1542ed4395b7.0018.04/DOC_1#src.E0012)) Utilizar apenas em conjunto com outro código.

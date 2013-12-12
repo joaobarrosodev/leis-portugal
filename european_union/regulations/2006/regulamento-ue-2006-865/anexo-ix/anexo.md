@@ -40,8 +40,8 @@ C Animais criados em cativeiro nos termos do capítulo XIII do Regulamento (CE) 
 
 F Animais nascidos em cativeiro aos quais não se aplicam os critérios do capítulo XIII do Regulamento (CE) n.º 865/2006, bem como respectivas partes e derivados
 
-I Espécimes confiscados ou apreendidos ([^6^](http://publications.europa.eu/resource/cellar/8fc93e0b-9542-4295-b20e-4fe7657993e9.0018.03/DOC_1#E0012))
+I Espécimes confiscados ou apreendidos ([^6^](http://publications.europa.eu/resource/cellar/b8f1e1d1-9e86-47fb-8d8f-1542ed4395b7.0018.04/DOC_1#E0012))
 
-O Pré-convenção [(6)](http://publications.europa.eu/resource/cellar/8fc93e0b-9542-4295-b20e-4fe7657993e9.0018.03/DOC_1#E0012)
+O Pré-convenção [(6)](http://publications.europa.eu/resource/cellar/b8f1e1d1-9e86-47fb-8d8f-1542ed4395b7.0018.04/DOC_1#E0012)
 
 U Proveniência desconhecida (justificar)

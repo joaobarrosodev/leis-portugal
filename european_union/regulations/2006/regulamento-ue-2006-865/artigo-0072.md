@@ -2,7 +2,7 @@
 
 Medidas transitórias
 
-1. Os certificados emitidos em conformidade com o artigo 11.º do Regulamento (CEE) n.º 3626/82 e com o artigo 22.º do Regulamento (CEE) n.º 3418/83 ([^5^](http://publications.europa.eu/resource/cellar/8fc93e0b-9542-4295-b20e-4fe7657993e9.0018.03/DOC_1#E0005)) podem continuar a ser usados para efeitos da alínea b) do n.º 2, das alíneas b), c) e d) do n.º 3 e do n.º 4 do artigo 5.º, e das alíneas a) e d) a h) do n.º 3 do artigo 8.º do Regulamento (CE) n.º 338/97.
+1. Os certificados emitidos em conformidade com o artigo 11.º do Regulamento (CEE) n.º 3626/82 e com o artigo 22.º do Regulamento (CEE) n.º 3418/83 ([^5^](http://publications.europa.eu/resource/cellar/b8f1e1d1-9e86-47fb-8d8f-1542ed4395b7.0018.04/DOC_1#E0005)) podem continuar a ser usados para efeitos da alínea b) do n.º 2, das alíneas b), c) e d) do n.º 3 e do n.º 4 do artigo 5.º, e das alíneas a) e d) a h) do n.º 3 do artigo 8.º do Regulamento (CE) n.º 338/97.
 
 2. As isenções concedidas no que respeita às proibições referidas no n.º 1 do artigo 6.º do Regulamento (CEE) n.º 3626/82 serão válidas até ao último dia da sua validade, quando a mesma esteja especificada.
 
