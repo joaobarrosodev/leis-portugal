@@ -1,20 +1,14 @@
-**Regulamento (CE) n.o 2508/2000 da Comissão, de 15 de Novembro de 2000, que estabelece as regras de execução do Regulamento (CE) n.o 104/2000 do Conselho no que diz respeito aos programas operacionais no sector das pescas** *Jornal Oficial nº L 289 de 16/11/2000 p. 0008 - 0010*
-
-Regulamento (CE) n.o 2508/2000 da Comissão
-
 de 15 de Novembro de 2000
 
-que estabelece as regras de execução do Regulamento (CE) n.o 104/2000 do Conselho no que diz respeito aos programas operacionais no sector das pescas
+que estabelece as regras de execução do Regulamento (CE) n.º 104/2000 do Conselho no que diz respeito aos programas operacionais no sector das pescas
 
 A COMISSÃO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia,
 
-Tendo em conta o Regulamento (CE) n.o 104/2000 do Conselho, de 17 de Dezembro de 1999, que estabelece a organização comum de mercado no sector dos produtos da pesca e da aquicultura(1), e, nomeadamente, o n.o 5 do seu artigo 9.o e o n.o 4 do seu artigo 10.o,
+Tendo em conta o Regulamento (CE) n.º 104/2000 do Conselho, de 17 de Dezembro de 1999, que estabelece a organização comum de mercado no sector dos produtos da pesca e da aquicultura ([^1^](http://publications.europa.eu/resource/cellar/70a8fed6-6885-4ace-bd28-0f2c32bc7d12.0019.02/DOC_1#E0001)), e, nomeadamente, o n.º 5 do seu artigo 9.º e o n.º 4 do seu artigo 10.º,
 
-Considerando o seguinte:
-
-(1) O Regulamento (CE) n.o 104/2000 estabelece que as organizações de produtores devem apresentar, no início de cada campanha de pesca, um programa operacional de planificação da oferta e fixar antecipadamente as entregas dos seus membros.
+(1) O Regulamento (CE) n.º 104/2000 estabelece que as organizações de produtores devem apresentar, no início de cada campanha de pesca, um programa operacional de planificação da oferta e fixar antecipadamente as entregas dos seus membros.
 
 (2) O conteúdo do programa operacional deve ser definido de tal forma que as organizações de produtores cumpram as suas obrigações. Em consequência, é necessário precisar os elementos necessários na estratégia de comercialização, no plano de captura e no plano de produção das organizações de produtores do sector das pescas e do sector da aquicultura.
 

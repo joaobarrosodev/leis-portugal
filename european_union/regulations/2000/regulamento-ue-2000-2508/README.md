@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2000-11-16 | Regulamento (CE) n.o 2508/2000 da Comissão, de 15 de Novembro de 2000 |
+| 2013-12-14 | M1 |
