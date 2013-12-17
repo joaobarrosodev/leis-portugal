@@ -1,45 +1,67 @@
-###### Artigo 5.º — Superintendência e tutela
+###### Artigo 5.º — Função acionista
 
-1 - A EGREP, E. P. E., está sujeita à superintendência e à tutela dos membros do Governo responsáveis pelas áreas das finanças e da economia, a exercer nos termos dos números seguintes.
+1 - A ENMC, E.P.E., está sujeita à função acionista do membro do Governo responsável pela área das finanças em articulação com o membro do Governo responsável pela área da energia, a exercer nos termos do regime jurídico do setor público empresarial (RJSPE), aprovado pelo Decreto-Lei n.º 133/2013, de 3 de outubro, e dos números seguintes.
 
-2 - No âmbito dos seus poderes de superintendência, o membro do Governo responsável pela área da economia pode definir orientações e dirigir recomendações e directivas para serem observadas pelos órgãos sociais da EGREP, E. P. E., na prossecução dos seus objectivos e no exercício das suas atribuições, de acordo com a legislação em vigor.
+2 - No âmbito da função acionista, e no respeito pelas orientações estratégicas e setoriais, tal como previstas no artigo 24.º do RJSPE, pelos objetivos financeiros e pelas restrições orçamentais em vigor em cada ano, compete exclusivamente ao membro do Governo responsável pela área da energia, designadamente:
 
-3 - No âmbito dos seus poderes de tutela sobre a EGREP, E. P. E., compete exclusivamente ao membro do Governo responsável pela área da economia:
+a) Definir e comunicar a política setorial a prosseguir, com base na qual a ENMC, E.P.E., desenvolve a sua atividade;
 
-a) Definir a fracção das reservas que a EGREP, E. P. E., deve constituir em substituição das entidades que detêm a obrigação, quando superior ao mínimo previsto na lei;
+b) Emitir as orientações específicas, recomendações e diretivas à ENMC, E.P.E.;
 
-b) Determinar a venda de reservas, em caso de perturbação grave do abastecimento de produtos petrolíferos no País, nomeadamente caso se configure uma situação de crise energética como definida no artigo 2.º do Decreto-Lei n.º 114/2001, de 7 de Abril;
+c) Definir os objetivos a alcançar pela ENMC, E.P.E., no exercício da respetiva atividade operacional;
 
-c) Autorizar a venda de reservas excedentárias;
+d) Apresentar ao membro do Governo responsável pela área das finanças as propostas para a designação dos membros do conselho de administração da ENMC, E.P.E.;
 
-d) Autorizar a abertura de delegações ou outras formas de representação em qualquer local do território nacional;
+e) Designar os membros do órgão previsto na alínea e) do n.º 1 do artigo 7.º e os membros previstos nas alíneas a), d) e e) do n.º 1 do artigo 16.º;
 
-e) Autorizar a aceitação de doações, legados ou heranças;
+f) Determinar a mobilização de reservas, em caso de perturbação grave do abastecimento de produtos petrolíferos no País, nomeadamente caso se configure uma situação de crise energética, como definida no artigo 2.º do Decreto-Lei n.º 114/2001, de 7 de abril, alterado pelo Decreto-Lei n.º 224/2002, de 30 de outubro;
 
-f) Aprovar anualmente os montantes das prestações a pagar pelas entidades sujeitas à obrigação de constituição e manutenção de reservas;
+g) Autorizar a celebração dos contratos de gestão das reservas em operadores económicos previstos no n.º 1 do artigo 14.º do Decreto-Lei n.º 165/2013, de 16 de dezembro;
 
-g) (Revogada.)
+h) Autorizar a abertura de delegações ou outras formas de representação em qualquer local do território nacional;
 
-h) Autorizar ou aprovar outros actos previstos na lei.
+i) Autorizar a aceitação de doações, legados ou heranças;
 
-4 - No âmbito da tutela a exercer conjuntamente sobre a EGREP, E. P. E., compete aos membros do Governo responsáveis pelas áreas das finanças e da economia:
+j) Aprovar anualmente os montantes das prestações a pagar pelos operadores obrigados;
 
-a) Aprovar os planos estratégicos, de actividades e de investimento, e os orçamentos anuais, assim como as dotações para capital, subsídios e indemnizações compensatórias;
+k) Autorizar ou aprovar outros atos previstos na lei.
 
-b) Aprovar os relatórios e contas anuais, após parecer da Inspecção-Geral de Finanças;
+3 - [Revogado].
+
+4 - No âmbito da função acionista a exercer conjuntamente sobre a ENMC, E.P.E., compete aos membros do Governo responsáveis pelas áreas das finanças e da energia:
+
+a) Aprovar as propostas de planos de atividades e orçamento e os planos de investimento para cada ano de atividade, observado o procedimento previsto nos n.os 6 a 9 do artigo 39.º do RJSPE;
+
+b) Aprovar os relatórios de atividades e contas anuais;
 
 c) Aprovar a fixação de prestações extraordinárias relativas ao ano em curso quando as condições do mercado internacional assim o justificar;
 
-d) Aprovar o contrato tipo a que deve obedecer a delegação de reservas;
+d) [Revogada];
 
-e) Aprovar os valores dos seguros por que deverão ficar cobertas as reservas detidas pela EGREP, E. P. E.;
+e) Autorizar a venda de reservas excedentárias a preço inferior ao custo médio de aquisição, tal como previsto no n.º 3 do artigo 17.º do Decreto-Lei n.º 165/2013, de 16 de dezembro;
 
-f) Autorizar a aquisição e a alienação de bens imóveis, nos termos da lei;
+f) Aprovar os critérios de fixação dos valores dos seguros por que devem ficar cobertas as reservas detidas pela ENMC, E.P.E., quando diferentes do custo de reposição;
 
-g) Autorizar a realização de operações de crédito de médio e longo prazos necessárias ao desenvolvimento da sua actividade;
+g) Autorizar a aquisição e a alienação de bens imóveis, nos termos da lei;
 
-h) Autorizar ou determinar alterações ao capital estatutário, nos termos da lei;
+h) Autorizar a realização de operações de crédito de médio e longo prazo necessárias ao desenvolvimento da sua atividade, sem prejuízo do disposto na alínea b) do número seguinte;
 
-i) Autorizar ou aprovar outros actos previstos na lei.
+i) Autorizar ou determinar alterações ao capital estatutário, nos termos da lei;
+
+j) Autorizar ou aprovar outros actos previstos na lei.
+
+5 - No âmbito da função acionista sobre a ENMC, E.P.E., compete exclusivamente ao membro do Governo responsável pela área das finanças:
+
+a) Autorizar a prestação de garantias pela ENMC, E.P.E., em benefício de outra entidade;
+
+b) Autorizar a celebração de todo e qualquer ato ou negócio jurídico do qual resultem para a ENMC, E.P.E., responsabilidades financeiras efetivas ou contingentes que ultrapassem o orçamento anual, ou que não decorram do plano de investimentos aprovado;
+
+c) Propor a designação de um vogal do conselho de administração, que deve aprovar expressamente qualquer matéria cujo impacto financeiro na ENMC, E.P.E., seja superior a 1% do ativo líquido;
+
+d) Propor a designação dos restantes vogais do conselho de administração, observado o disposto na alínea d) do n.º 2;
+
+e) Designar os membros dos órgãos sociais a que se referem as alíneas b) e c) do n.º 1 do artigo 7.º
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 165/2013 - Diário da República n.º 243/2013, Série I de 2013-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-2013-483938), em vigor a partir de 2013-12-17
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 242/2008 - Diário da República n.º 244/2008, Série I de 2008-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2008-443897), em vigor a partir de 2008-12-19

@@ -1,25 +1,27 @@
-###### Artigo 17.º — Competências do conselho consultivo
+###### Artigo 17.º — Competências do conselho consultivo da unidade de reservas petrolíferas
 
-1 - Cabe ao conselho consultivo da EGREP, E. P. E., acompanhar a actividade da EGREP, E. P. E., e formular as propostas, sugestões e recomendações que entenda convenientes e, designadamente:
+1 - Cabe ao conselho consultivo da URP acompanhar a atividade desta e formular as propostas, sugestões e recomendações ao diretor da URP e ao conselho de administração que entenda convenientes e, designadamente:
 
-a) Emitir parecer sobre o plano estratégico e sobre o plano de actividades e orçamento anuais;
+a) Emitir parecer sobre o plano estratégico da URP e sobre o seu plano de atividades e orçamento anuais;
 
-b) Emitir parecer sobre o relatório e contas anuais;
+b) Emitir parecer sobre o relatório e contas anuais da URP;
 
-c) Dar parecer sobre as propostas de alteração da fracção de reservas a cargo da EGREP, E. P. E.;
+c) Dar parecer sobre as propostas de definição da proporção de reservas a cargo da URP, para efeitos do disposto no artigo 13.º do Decreto-Lei n.º 165/2013, de 16 de dezembro;
 
-d) Pronunciar-se sobre a aquisição, oneração ou alienação de bens imóveis;
+d) Pronunciar-se sobre a aquisição, oneração ou alienação de bens imóveis afetos à manutenção das reservas estratégicas;
 
-e) Emitir parecer sobre a estrutura do quadro de pessoal;
+e) [Revogada];
 
 f) Emitir parecer sobre as prestações anuais e extraordinárias;
 
-g) Emitir parecer sobre a venda de reservas excedentárias;
+g) Emitir parecer sobre a venda de reservas excedentárias, apuradas após cumprimento da obrigatoriedade de substituição parcial de reservas prevista no artigo 13.º do Decreto-Lei n.º 165/2013, de 16 de dezembro;
 
-h) Emitir parecer sobre os contratos tipo referidos no n.º 2 do artigo 28.º;
+h) [Revogada];
 
-i) Pronunciar-se sobre quaisquer assuntos que o conselho de administração entenda dever submeter ao seu parecer.
+i) Pronunciar-se sobre quaisquer assuntos que o diretor da URP ou o conselho de administração entendam dever submeter ao seu parecer.
 
-2 - Os pareceres emitidos pelo conselho consultivo são apensos à documentação correspondente a submeter a aprovação da tutela.
+2 - Os pareceres emitidos pelo conselho consultivo da URP são apensos à documentação correspondente a submeter a aprovação dos membros do Governo responsáveis pelas áreas das finanças e da energia.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 165/2013 - Diário da República n.º 243/2013, Série I de 2013-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-2013-483938), em vigor a partir de 2013-12-17
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 242/2008 - Diário da República n.º 244/2008, Série I de 2008-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2008-443897), em vigor a partir de 2008-12-19

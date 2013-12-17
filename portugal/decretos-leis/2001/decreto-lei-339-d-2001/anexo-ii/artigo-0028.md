@@ -13,3 +13,5 @@ c) Manutenção das reservas em reservatórios que obedeçam ao preceituado no a
 d) Garantia e mecanismos de manutenção da qualidade dos produtos nos termos do artigo 29.º
 
 3 - A entidade a contratar deverá ser reconhecidamente qualificada e idónea, em termos técnicos e em termos comerciais, e manterá permanentemente a totalidade dos produtos objecto do contrato à disposição da EGREP, E. P. E., não lhes podendo dar qualquer outra afectação.
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 165/2013 - Diário da República n.º 243/2013, Série I de 2013-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-2013-483938), em vigor a partir de 2013-12-17
