@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2001-12-28 | Decreto-Lei n.º 339-D/2001 |
 | 2004-03-30 | Decreto-Lei n.º 71/2004 |
 | 2008-12-19 | Decreto-Lei n.º 242/2008 |
+| 2013-12-17 | Declaração de Retificação n.º 9-A/2014 e mais 1 ato |
