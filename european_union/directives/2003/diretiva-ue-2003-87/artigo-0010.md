@@ -38,7 +38,7 @@ Considera-se que os Estados-Membros cumprem o disposto no presente número quand
 
 Os Estados-Membros informam a Comissão sobre a utilização das receitas e sobre as medidas aprovadas nos termos do presente número nos relatórios que apresentem ao abrigo da Decisão n.º 280/2004/CE.
 
-4. Até 30 de Junho de 2010, a Comissão aprova um regulamento relativo ao calendário, administração e outros aspectos dos leilões, a fim de assegurar que estes se processem de forma aberta, transparente, harmonizada e não discriminatória. Para esse fim, o processo deverá ser previsível, designadamente no que respeita ao calendário, à sequência dos leilões e aos volumes de licenças de emissão a disponibilizar.
+4. Até 30 de Junho de 2010, a Comissão aprova um regulamento relativo ao calendário, administração e outros aspectos dos leilões, a fim de assegurar que estes se processem de forma aberta, transparente, harmonizada e não discriminatória. Para esse fim, o processo deverá ser previsível, designadamente no que respeita ao calendário, à sequência dos leilões e aos volumes de licenças de emissão a disponibilizar. [**►M5**](http://publications.europa.eu/resource/celex/32013D1359) Caso uma avaliação revele, para os setores industriais individualmente considerados, que não se espera um impacto importante nos setores ou subsetores expostos a um risco significativo de fuga de carbono, a Comissão pode adaptar, em circunstâncias excecionais, o calendário relativo ao período referido no artigo 13.º, n.º 1, com início em 1 de janeiro de 2013, a fim de assegurar o funcionamento correto do mercado. A Comissão só pode efetuar uma única adaptação desse tipo para um número máximo de 900 milhões de licenças de emissão.**◄**
 
 Os leilões devem ser realizados de forma a garantir que:
 
