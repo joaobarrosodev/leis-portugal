@@ -1,0 +1,9 @@
+###### Artigo 4.º — Critérios de intervenção
+
+1. É concedida uma contribuição financeira do FEG caso as condições previstas no artigo 2.º estejam preenchidas e deem origem ao seguinte:
+
+a) Pelo menos 500 trabalhadores assalariados serem despedidos ou trabalhadores independentes terem cessado a atividade, durante um período de referência de quatro meses, numa empresa de um Estado-Membro, incluindo-se neste número os trabalhadores assalariados despedidos e os trabalhadores independentes cuja atividade tenha cessado nas empresas fornecedoras ou produtoras a jusante da referida empresa;
+
+b) Pelo menos 500 trabalhadores assalariados serem despedidos ou trabalhadores independentes terem cessado a atividade, durante um período de referência de nove meses, nomeadamente em PME pertencentes ao mesmo setor económico da divisão da NACE Rev. 2, situadas numa região ou em duas regiões contíguas ao nível NUTS 2, ou em mais de duas regiões contíguas ao nível NUTS 2, desde que tenham sido afetados mais de 500 trabalhadores assalariados ou trabalhadores independentes em duas das regiões combinadas.
+
+2. Em mercados de trabalho de pequenas dimensões ou em circunstâncias excecionais, nomeadamente tratando-se de candidaturas coletivas que envolvam PME, devidamente justificadas pelo Estado-Membro requerente, pode considerar-se admissível uma candidatura a uma contribuição do FEG ao abrigo do presente artigo mesmo que os critérios de intervenção previstos nas alíneas a) ou b) não se encontrem totalmente reunidos, desde que os despedimentos tenham graves repercussões no emprego e na economia local, regional ou nacional. O Estado-Membro requerente deve especificar os critérios de intervenção previstos no n.º 1, alíneas a) e b), que não se encontram completamente cumpridos. O montante agregado das contribuições em circunstâncias excecionais não pode exceder 15 % da dotação anual máxima do FEG.

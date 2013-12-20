@@ -1,0 +1,5 @@
+###### Artigo 19.º — Relatório bienal
+
+1. Até 1 de agosto de 2015 e, em seguida, de dois em dois anos, a Comissão apresenta ao Parlamento Europeu e ao Conselho um relatório quantitativo e qualitativo completo sobre as atividades realizadas nos dois anos anteriores ao abrigo do presente regulamento e do Regulamento (CE) n.º 1927/2006. Do relatório, centrado essencialmente nos resultados obtidos pelo FEG, devem constar, em especial, informações relativas às candidaturas apresentadas, às decisões adotadas, às ações financiadas, incluindo estatísticas sobre a taxa de reintegração dos beneficiários por Estado-Membro e a sua complementaridade com as ações financiadas por outros fundos da União, nomeadamente o FSE, e ao encerramento das contribuições financeiras concedidas. O relatório deve conter igualmente informações sobre as candidaturas rejeitadas ou reduzidas por falta de dotações suficientes ou por inelegibilidade.
+
+2. O relatório é transmitido, para conhecimento, ao Tribunal de Contas, ao Comité Económico e Social Europeu, ao Comité das Regiões e aos parceiros sociais.
