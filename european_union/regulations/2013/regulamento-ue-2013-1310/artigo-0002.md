@@ -1,0 +1,3 @@
+###### Artigo 2.º — Continuação da aplicação dos artigos 50.º-A e 51.º do Regulamento (CE) n.º 1698/2005
+
+Sem prejuízo do artigo 88.º do Regulamento (UE) n.º 1305/2013, os artigos 50.º-A e 51.º do Regulamento (CE) n.º 1698/2005 continuam a aplicar-se até 31 de dezembro de 2014 no que se refere às operações selecionadas ao abrigo dos programas de desenvolvimento rural do período de programação 2014-2020, nos termos do artigo 21.º, n.º 1, alíneas a) e b), do Regulamento (UE) n.º 1305/2013 no que diz respeito ao prémio anual, e nos termos dos artigos 28.º a 31.º, 33.º e 34.º do mesmo regulamento.
