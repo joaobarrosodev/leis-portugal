@@ -1,0 +1,5 @@
+###### Artigo 56.º — Disposições específicas para o FEADER
+
+Caso sejam detetadas irregularidades e negligências nas operações ou nos programas de desenvolvimento rural, os Estados-Membros efetuam as correções financeiras através da supressão total ou parcial do financiamento da União em causa. Os Estados-Membros tomam em consideração a natureza e a gravidade das irregularidades constatadas, bem como o nível do prejuízo financeiro para o FEADER.
+
+Os montantes excluídos do financiamento da União e os montantes recuperados, no âmbito do FEADER, bem como os respetivos juros, são reafetados ao programa em questão. No entanto, os fundos da União excluídos ou recuperados apenas podem ser reutilizados pelo Estado-Membro numa operação prevista no mesmo programa de desenvolvimento rural e sob reserva de esses fundos não serem reafetados a operações que tenham sido objeto de uma correção financeira. Após o encerramento de um programa de desenvolvimento rural, o Estado-Membro transfere os montantes recuperados para o orçamento da União.

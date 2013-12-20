@@ -1,0 +1,7 @@
+###### Artigo 65.º — Suspensão dos pagamentos aos Estados-Membros em determinados casos abrangidos pelo Regulamento (UE) n.º 1308/2013
+
+1. Sempre que o Regulamento (UE) n.º 1308/2013 determinar que os Estados-Membros devem apresentar, num prazo determinado, informações específicas, e os Estados-Membros não as enviem dentro do prazo ou não as enviem de todo, ou enviem informações incorretas, a Comissão pode suspender os pagamentos mensais a que se refere o artigo 18.º, desde que tenha disponibilizado aos Estados-Membros em devido tempo todas as informações, formulários e explicações necessários. O montante a suspender deve corresponder às despesas com medidas de mercado para as quais a informação exigida não tenha sido enviada, ou não tenha sido enviada a tempo ou seja incorreta.
+
+2. A fim de assegurar o respeito do princípio da proporcionalidade na aplicação do n.º 1, a Comissão fica habilitada a adotar atos delegados, nos termos do artigo 115.º, relativamente às medidas de mercado abrangidas pela suspensão e à taxa e ao período da suspensão dos pagamentos referidos no n.º 1.
+
+3. A Comissão adota atos de execução que estabelecem regras de execução sobre o procedimento e outras modalidades práticas do bom funcionamento da suspensão dos pagamentos mensais referido no n.º 1. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 116.º, n.º 3.

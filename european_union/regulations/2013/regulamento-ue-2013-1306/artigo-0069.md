@@ -1,0 +1,9 @@
+###### Artigo 69.º — Base de dados informatizada
+
+1. Na base de dados informatizada ("base de dados") são registados, em relação a cada beneficiário do apoio referido no artigo 67.º, n.º 2, os dados constantes dos pedidos de ajuda e dos pedidos de pagamento.
+
+A base de dados permite, nomeadamente, a consulta, junto da autoridade competente do Estado-Membro, dos dados relativos ao ano civil e/ou à campanha de comercialização em curso e aos correspondentes dez anos ou campanhas anteriores. Caso o nível de apoio aos agricultores seja afetado pelos dados relativos aos anos civis e/ou às campanhas de comercialização anteriores, a partir de 2000, a base de dados permite também a consulta desses dados. A base de dados permite ainda a consulta direta e imediata dos dados relativos, pelo menos, aos últimos quatro anos civis consecutivos e, para os dados relacionados com as "pastagens permanentes" definidas no artigo 2.º, alínea c), do Regulamento (CE) n.º 1120/2009 da Comissão [([^37])](http://publications.europa.eu/resource/cellar/1dc2a025-6c04-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntr37-L_2013347PT.01054901-E0037) na sua versão original e, para os períodos previstos a partir da respetiva data de aplicação, com os "prados permanentes e pastagens permanentes" definidos no artigo 4.º, n.º 1, alínea h), do Regulamento (UE) n.º 1307/2013, relativos pelo menos aos últimos cinco anos civis consecutivos.
+
+Em derrogação do segundo parágrafo, os Estados-Membros que aderiram à União em 2004 ou posteriormente apenas estão obrigados a assegurar a consulta de dados a partir do ano da sua adesão.
+
+2. Os Estados-Membros podem criar bases de dados descentralizadas, desde que essas bases, bem como os procedimentos administrativos relativos ao registo e à consulta dos dados, sejam concebidos de forma homogénea em todo o território do Estado-Membro em questão e sejam compatíveis entre si, a fim de permitir controlos cruzados.
