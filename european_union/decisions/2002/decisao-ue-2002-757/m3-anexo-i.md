@@ -1,4 +1,4 @@
-## ANEXO
+## [►M3](http://publications.europa.eu/resource/celex/32013D0782) ANEXO I◄
 
 1A. Sem prejuízo do disposto na parte A, ponto 2, do anexo III e na parte A, pontos 11.1, 39 e 40 da secção I, do anexo IV da Directiva 2000/29/CE, os vegetais susceptíveis originários dos Estados Unidos da América devem ser acompanhados do certificado fitossanitário previsto [**►M1**](http://publications.europa.eu/resource/celex/32004D0426) no n.º 1 do artigo 13.º da Directiva 2000/29/CE**◄**:
 
@@ -47,5 +47,3 @@ iii) relativamente a todos os outros vegetais susceptíveis no local de produç�
 iv) foram tomadas medidas fitossanitárias adequadas na superfície de cultura, num raio de 2 metros dos vegetais infectados.
 
 4. Nos casos em que tiverem sido detectados sinais do organismo prejudicial em quaisquer vegetais em locais da Comunidade, com excepção dos locais de produção, os Estados-Membros tomarão as medidas apropriadas para, pelo menos, circunscrever o organismo prejudicial. Tais medidas podem incluir a determinação da zona em causa em que as medidas devem ser aplicadas.
-
----
