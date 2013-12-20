@@ -1,0 +1,9 @@
+###### Artigo 130.º — Regras comuns de cálculo dos pagamentos intercalares e dos pagamentos do saldo final
+
+1. No que se refere aos pagamentos intercalares, a Comissão reembolsa 90 % do montante que resulta da aplicação da taxa de cofinanciamento, fixada para cada prioridade na decisão de adoção do programa operacional, à despesa elegível da prioridade incluída no pedido de pagamento. A Comissão determina os montantes remanescentes a reembolsar sob a forma de pagamentos intercalares, ou a recuperar em conformidade com o artigo 139.º.
+
+2. A contribuição dos Fundos ou do FEAMP para uma prioridade, sob a forma de pagamentos intercalares e de pagamentos do saldo final, não pode ser superior:
+
+a) À despesa pública elegível indicada no pedido de pagamento para o eixo prioritário; ou
+
+b) À contribuição dos Fundos ou do FEAMP para a prioridade prevista na decisão da Comissão que aprova o programa operacional.
