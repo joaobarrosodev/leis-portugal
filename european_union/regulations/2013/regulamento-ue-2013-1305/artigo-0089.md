@@ -1,0 +1,3 @@
+###### Artigo 89.º — Disposições transitórias
+
+A fim de facilitar a transição do regime estabelecido pelo Regulamento (CE) n.º 1698/2005 para o estabelecido pelo presente regulamento, a Comissão fica habilitada a adotar atos delegados nos termos do artigo 83.º que estabeleçam condições em que o apoio aprovado pela Comissão, ao abrigo do Regulamento (CE) n.º 1698/2005, pode ser integrado no apoio previsto ao abrigo do presente regulamento, incluindo no que se refere à assistência técnica e às avaliações *ex post*. Esses atos delegados podem também prever condições de transição do apoio ao desenvolvimento rural para a Croácia ao abrigo do Regulamento (CE) n.º 1085/2006 para o apoio previsto pelo presente regulamento.
