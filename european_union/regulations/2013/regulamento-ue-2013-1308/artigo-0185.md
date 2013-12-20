@@ -1,0 +1,3 @@
+###### Artigo 185.º — Contingentes pautais específicos
+
+A fim de dar aplicação aos contingentes pautais de importação de 2 000 000 de toneladas de milho e de 300 000 toneladas de sorgo para Espanha e de 500 000 toneladas de milho para Portugal, a Comissão fica habilitada a adotar atos delegados, nos termos do artigo 227.º, que estabeleçam as disposições necessárias à realização das importações contingentárias, bem como, se for caso disso, ao armazenamento público das quantidades importadas pelos organismos pagadores dos Estados-Membros em causa e ao seu escoamento nos mercados desses Estados-Membros.

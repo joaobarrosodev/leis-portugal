@@ -1,0 +1,3 @@
+###### Artigo 82.º — Utilização específica dos vinhos que não correspondam às categorias enumeradas no Anexo VII, Parte II
+
+Excetuados os vinhos engarrafados em relação aos quais existam provas de que o engarrafamento é anterior a 1 de setembro de 1971, os vinhos provenientes de castas de uva de vinho incluídas nas classificações estabelecidas nos termos do artigo 81.º, n.º 2, primeiro parágrafo, mas que não correspondam a nenhuma das categorias estabelecidas no Anexo VII, Parte II, só podem ser utilizados para consumo familiar do produtor de vinho, para produção de vinagre de vinho ou para destilação.

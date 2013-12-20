@@ -1,0 +1,3 @@
+###### Artigo 155.º — Externalização
+
+Os Estados-Membros podem autorizar uma organização de produtores reconhecida ou uma associação de organizações de produtores reconhecida nos setores indicados pela Comissão nos termos do artigo 173.º, n.º 1, alínea f), a externalizar qualquer das suas atividades com exceção da produção, inclusive para as filiais, desde que a organização de produtores ou associação de organizações de produtores continue a ser responsável por garantir a realização da atividade externalizada e o controlo global da gestão e supervisão do acordo comercial para a realização da atividade.

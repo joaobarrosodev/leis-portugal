@@ -1,0 +1,3 @@
+###### Artigo 104.º — Registo
+
+A Comissão estabelece e mantém um registo eletrónico, acessível ao público, das denominações de origem protegidas e das indicações geográficas protegidas de vinhos. As denominações de origem e as indicações geográficas de produtos de países terceiros que estejam protegidas na União ao abrigo de um acordo internacional no qual a União seja parte contratante podem ser inscritas no registo. A menos que estejam especificamente identificados nesse acordo como denominações de origem protegidas na aceção do presente regulamento, os nomes em questão são inscritos no registo como indicações geográficas protegidas.
