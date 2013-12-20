@@ -1,0 +1,7 @@
+###### Artigo 32.º — Proteção dos interesses financeiros da União
+
+1. A Comissão ou os seus representantes e o Tribunal de Contas têm poderes para efetuar auditorias, com base em documentos e em visitas *in situ*, em relação a todos os beneficiários de subvenções, contratantes, subcontratantes e outras partes que tenham recebido fundos da União. Podem também efetuar auditorias e controlos às agências nacionais.
+
+2. O OLAF pode realizar controlos e inspeções *in situ* a operadores económicos que tenham beneficiado direta ou indiretamente de financiamento, de acordo com o procedimento previsto no Regulamento (Euratom, CE) n.º 2185/96 do Conselho [([^20])](http://publications.europa.eu/resource/cellar/9f8f714d-6bfe-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntr20-L_2013347PT.01005001-E0020), com vista a apurar a existência de fraude, corrupção ou outras atividades ilícitas que afetem os interesses financeiros da União, no âmbito de uma convenção de subvenção, de uma decisão de subvenção ou de um contrato relativo a financiamento da União.
+
+3. Sem prejuízo do disposto nos n.^os^ 1 e 2, os acordos de cooperação com países terceiros e organizações internacionais, assim como as convenções de subvenção, as decisões de subvenção e os contratos resultantes da aplicação do presente regulamento devem expressamente atribuir poderes à Comissão, ao Tribunal de Contas e ao OLAF para conduzirem tais auditorias, controlos e inspeções no local.
