@@ -1,0 +1,5 @@
+###### Artigo 12.º — Disposições específicas sobre o tratamento de particularidades territoriais
+
+1. O FSE pode apoiar estratégias de desenvolvimento local de base comunitária em zonas urbanas e rurais, tal como referido nos artigos 32.º, 33.º e 34.º do Regulamento (UE) n.º 1303/2013, pactos territoriais e iniciativas locais em prol do emprego, incluindo o emprego dos jovens, da educação e da inclusão social, bem como investimentos territoriais integrados, tal como referido no artigo 36.º do Regulamento (UE) n.º 1303/2013.
+
+2. Em complemento das intervenções do FEDER, tal como referido no artigo 7.º do Regulamento (UE) n.º 1301/2013 do Parlamento Europeu e do Conselho [([^6])](http://publications.europa.eu/resource/cellar/7d8756a3-6c03-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntr6-L_2013347PT.01047001-E0006), o FSE pode apoiar estratégias de desenvolvimento urbano sustentável que contemplem ações integradas destinadas a dar resposta aos desafios económicos, ambientais e sociais que afetam as zonas urbanas identificadas pelos Estados-Membros com base nos princípios estabelecidos nos seus respetivos acordos de parceria.

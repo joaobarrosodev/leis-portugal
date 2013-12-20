@@ -1,0 +1,9 @@
+###### Artigo 16.º — Iniciativa para o Emprego dos Jovens
+
+A IEJ apoia o combate ao desemprego dos jovens nas regiões elegíveis da União, através da prestação de apoio a ações abrangidas pelo artigo 3.º, n.º 1, alínea a), subalínea ii), do presente regulamento. A IEJ visa os jovens com idade inferior a 25 anos que não trabalham, não estudam, nem seguem qualquer formação e residem nas regiões elegíveis, bem como os que se encontram em situação de inatividade ou desemprego, designadamente os desempregados de longa duração, independentemente de estarem ou não registados como candidatos a emprego. Os Estados-Membros podem decidir alargar o grupo-alvo a jovens com idade inferior a 30 anos, numa base voluntária.
+
+Para efeitos da IEJ no período de 2014-2015, as “regiões elegíveis” são as regiões de nível NUTS 2 com uma taxa de desemprego dos jovens com idade entre os 15 e os 24 anos superior a 25 % em 2012 e, para os Estados-Membros em que a taxa de desemprego dos jovens tenha aumentado mais de 30 % em 2012, as regiões de nível NUTS 2 com uma taxa de desemprego dos jovens superior a 20 % em 2012.
+
+Os recursos para a IEJ podem ser revistos em alta para o período de 2016 a 2020 no âmbito do processo orçamental, nos termos do artigo 14.º do Regulamento (UE) n.º 1311/2013. Para determinar as regiões elegíveis para a IEJ no período de 2016-2020, a referência aos dados de 2012 no segundo parágrafo deve entender-se como sendo uma referência aos últimos dados anuais disponíveis. A repartição dos recursos adicionais por Estado-Membro é feita nos mesmo termos que a da dotação inicial, nos termos do Anexo VIII do Regulamento (UE) n.º 1303/2013.
+
+Os Estados-Membros podem decidir afetar, de acordo com a Comissão, um montante limitado, que não pode exceder 10 % dos fundos destinados à IEJ, para apoiar jovens residentes em sub-regiões com taxas de desemprego juvenil elevadas, situadas fora das regiões elegíveis de nível NUTS 2.
