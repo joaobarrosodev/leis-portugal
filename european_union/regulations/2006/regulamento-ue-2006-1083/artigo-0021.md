@@ -1,6 +1,6 @@
 ###### Artigo 21.º — Recursos para o Objectivo da Cooperação Territorial Europeia
 
-1. Os recursos globais para o Objectivo da Cooperação Territorial Europeia elevam-se a 2,52 % dos recursos referidos no artigo 18.º, n.º 1, (ou seja, um total de 7 759 453 120 EUR) e, com exclusão do montante referido no ponto 22 do anexo II, são distribuídos entre as diferentes vertentes do seguinte modo:
+Os recursos globais para o objetivo da cooperação territorial europeia ascendem a 2,51 % dos recursos referidos no artigo 18.º, n.º 1 (ou seja, um total de 7 759 453 120 EUR) e, com exclusão do montante referido no ponto 22 do Anexo II, são distribuídos entre as diferentes vertentes do seguinte modo:
 
 a) 73,86 % (ou seja, um total de 5 583 386 893 EUR) para o financiamento da cooperação transfronteiriça a que se refere o artigo 7.º, n.º 1, utilizando como critério para calcular a repartição indicativa por Estado-Membro a população elegível;
 

@@ -10,7 +10,11 @@ Esse prazo deve igualmente ser aplicado à autorização orçamental anual de 20
 
 2A. Não obstante o disposto no primeiro parágrafo do n.º 1 e no n.º 2, os prazos para a anulação automática de autorizações não se aplicam à autorização orçamental anual relativa à participação anual total para 2007.
 
+2B. Em derrogação do n.º 1, primeiro parágrafo, e do n.º 2, no que diz respeito aos Estados-Membros cujas dotações da Política de Coesão no período de programação de 2014-2020 são limitadas a 110 % do seu nível real no período de 2007-2013, o prazo referido no n.º 1 deve ser 31 de dezembro do terceiro ano seguinte ao ano da autorização orçamental anual de 2007 a 2012 no âmbito dos respetivos programas operacionais.
+
 3. É automaticamente anulada a parte das autorizações orçamentais ainda em aberto em 31 de Dezembro de 2015 se a Comissão não tiver recebido, até 31 de Março de 2017, qualquer pedido de pagamento considerado admissível.
+
+O disposto no primeiro parágrafo não prejudica a aplicação do prazo indicado no n.º 2-B à autorização orçamental de 2012 para o Estado-Membro referido nesse parágrafo.
 
 3A. Em derrogação dos n.^os^ 1 a 3, relativamente à Croácia, a Comissão aplica o mecanismo de anulação automática de autorizações especificado no n.º1 do seguinte modo:
 

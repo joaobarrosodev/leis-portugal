@@ -4,4 +4,6 @@
 
 1A. Relativamente à Croácia, as autorizações orçamentais do FEDER, do Fundo de Coesão e do FSE para 2013 são concedidas com base na decisão a que se refere o artigo 28.º, n.º 3, antes de ser tomada qualquer decisão da Comissão sobre a revisão de um programa operacional adoptado. A decisão a que se refere o artigo 28.º, n.º 3, constitui uma decisão de financiamento na acepção do artigo 75.º do Regulamento (CE, Euratom) n.º 1605/2002 relativamente a qualquer autorização orçamental a favor da Croácia.
 
+1B. Não obstante o n.º 1, as autorizações orçamentais para os montantes referidos no ponto 32 do Anexo II devem ser apresentadas até 30 de junho de 2014.
+
 2. [**►C4**](http://publications.europa.eu/resource/celex/32006R1083R%2804%29) Sempre que não tenham sido efectuados quaisquer pagamentos, o Estado-Membro pode solicitar, até 30 de Setembro do ano n, que sejam transferidas para outros programas operacionais quaisquer autorizações dos programas operacionais**◄** relacionados com a reserva nacional para imprevistos referida no artigo 51.º No seu pedido, o Estado-Membro deve especificar quais os programas operacionais que beneficiarão dessa transferência.

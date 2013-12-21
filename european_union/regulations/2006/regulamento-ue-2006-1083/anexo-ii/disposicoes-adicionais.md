@@ -39,3 +39,5 @@
 30. Será afectada uma dotação adicional de 167 milhões de euros aos Länder Orientais da Alemanha elegíveis para apoio ao abrigo do Objectivo da Convergência a que se refere o n.º 1 do artigo 5.º Será afectada uma dotação adicional de 58 milhões de euros aos Länder Orientais da Alemanha elegíveis para o apoio transitório a que se refere o n.º 1 do artigo 8.º
 
 31. Não obstante o disposto no ponto 7, será afectada ao Objectivo da Cooperação Territorial Europeia uma dotação adicional do FEDER de 300 milhões de euros, repartida do seguinte modo: 200 milhões de euros para a cooperação transnacional, na acepção do n.º 2 do artigo 7.º, e 100 milhões de euros para a cooperação inter-regional, na acepção do n.º 3 do artigo 7.º
+
+32. Para o ano de 2013, será afetado um envelope adicional de 125 513 290 EUR a título do FSE, de acordo com a seguinte repartição: 83 675 527 EUR para a França, 25 102 658 EUR para a Itália e 16 735 105 EUR para a Espanha.
