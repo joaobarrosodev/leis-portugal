@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2010-08-05 | Decisão n. ° 661/2010/UE do Parlamento Europeu e do Conselho, de 7 de Julho de 2010 |
 | 2013-07-01 | REGULAMENTO (UE) N. o 517/2013 |
+| 2013-12-21 | leis-portugal (ato por identificar) |

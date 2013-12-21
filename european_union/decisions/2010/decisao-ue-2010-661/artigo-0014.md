@@ -1,7 +1,0 @@
-###### Artigo 14.º — Características
-
-1. A rede transeuropeia de aeroportos é composta pelos aeroportos situados no território da União, abertos ao tráfego aéreo comercial, que respeitem as especificações da secção 6 do anexo II. Estes aeroportos são designados de forma diferente consoante o nível e o tipo de tráfego que assegurem e de acordo com as funções que desempenhem dentro da rede. Permitem o desenvolvimento de ligações aéreas e a interconexão do transporte aéreo com os outros modos de transporte.
-
-2. Os pontos de conexão internacionais e os pontos de conexão da União constituem o núcleo da rede transeuropeia de aeroportos. As ligações entre a União e o resto do mundo são asseguradas na maior parte dos casos pelos pontos de conexão internacionais. Os pontos de conexão da União asseguram essencialmente ligações no interior da União, sendo as ligações para fora da União uma parte ainda secundária da sua actividade. Os pontos de conexão regionais e os pontos de acesso facilitam o acesso ao núcleo da rede ou contribuem para quebrar o isolamento das regiões periféricas e isoladas.
-
-3. Os pontos de conexão internacionais e da União devem ser progressivamente ligados às linhas de alta velocidade da rede ferroviária, sempre que adequado. A rede compreende as infra-estruturas e os equipamentos necessários à integração dos serviços de transporte aéreo e ferroviário e, sempre que adequado, dos serviços de transporte marítimo.
