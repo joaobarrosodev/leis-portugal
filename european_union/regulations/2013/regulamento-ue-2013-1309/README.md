@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2013-12-20 | Regulamento (UE) n. ° 1309/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013 |
+| 2013-12-21 | leis-portugal (ato por identificar) |
