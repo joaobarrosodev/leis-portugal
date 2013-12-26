@@ -14,7 +14,7 @@ e) A duração do ERIC e o procedimento de liquidação nos termos do artigo 16.
 
 f) O regime de responsabilidade, em aplicação do n.º 2 do artigo 14.º;
 
-g) Princípios básicos, incluindo: i) a política de acesso dos utilizadores, ii) a política em matéria de avaliação científica, iii) a política de difusão, iv) a política em matéria de direitos de propriedade intelectual, v) a política de emprego, incluindo a igualdade de oportunidades, vi) a política em matéria de contratos públicos no respeito dos princípios da transparência, da não discriminação e da concorrência, vii) as disposições em matéria de desactivação, se relevantes, viii) a política relativa aos dados;
+g) Princípios básicos, incluindo:
 
 i) a política de acesso dos utilizadores,
 

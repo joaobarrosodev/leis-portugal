@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-08-08 | Regulamento (CE) n. o 723/2009 do Conselho, de 25 de Junho de 2009 |
+| 2013-12-26 | REGULAMENTO (UE) N. o 1261/2013 |
