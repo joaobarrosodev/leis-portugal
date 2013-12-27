@@ -60,7 +60,9 @@
 | E 463 | Hidroxipropilcelulose |
 | E 464 | Hidroxipropilmetilcelulose |
 | E 465 | Etilmetilcelulose |
-| E 466 | Carboximetilcelulose, carboximetilcelulose de sódio, goma de celulose |
+| [▼M35](http://publications.europa.eu/resource/celex/32013R1274) |  |
+| E 466 | Carboximetilcelulose de sódio, goma de celulose |
+| [▼M4](http://publications.europa.eu/resource/celex/32011R1130) |  |
 | E 469 | Carboximetilcelulose hidrolisada enzimaticamente, goma de celulose hidrolisada enzimaticamente |
 | E 470a | Sais de cálcio, potássio e sódio de ácidos gordos |
 | E 470b | Sais de magnésio de ácidos gordos |

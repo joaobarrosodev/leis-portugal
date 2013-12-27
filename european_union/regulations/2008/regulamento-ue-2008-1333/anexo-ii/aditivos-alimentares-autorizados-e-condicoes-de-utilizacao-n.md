@@ -119,7 +119,9 @@
 | E 401 | Alginato de sódio | *quantum satis* |  |  |  |
 | E 402 | Alginato de potássio | *quantum satis* |  |  |  |
 | E 407 | Carragenina | *quantum satis* |  |  |  |
-| E 466 | Carboximetilcelulose | *quantum satis* |  |  |  |
+| [▼M35](http://publications.europa.eu/resource/celex/32013R1274) |  |  |  |  |  |
+| E 466 | Carboximetilcelulose de sódio, goma de celulose | *quantum satis* |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 471 | Mono e diglicéridos de ácidos gordos | *quantum satis* |  |  |  |
 | **01.6.2** | **Produtos à base de natas não aromatizados, fermentados com fermentos vivos, e seus sucedâneos com um teor de matéria gorda inferior a 20 %** |  |  |  |  |
 | E 406 | Ágar-ágar | *quantum satis* |  |  |  |
@@ -129,7 +131,9 @@
 | E 415 | Goma xantana | *quantum satis* |  |  |  |
 | E 440 | Pectinas | *quantum satis* |  |  |  |
 | E 460 | Celulose | *quantum satis* |  |  |  |
-| E 466 | Carboximetilcelulose | *quantum satis* |  |  |  |
+| [▼M35](http://publications.europa.eu/resource/celex/32013R1274) |  |  |  |  |  |
+| E 466 | Carboximetilcelulose de sódio, goma de celulose | *quantum satis* |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 471 | Mono e diglicéridos de ácidos gordos | *quantum satis* |  |  |  |
 | E 1404 | Amido oxidado | *quantum satis* |  |  |  |
 | E 1410 | Fosfato de monoamido | *quantum satis* |  |  |  |
@@ -1982,7 +1986,9 @@
 | E 141 | Complexos cúpricos de clorofilas e clorofilinas | *quantum satis* |  | Unicamente pastas de peixe e de crustáceos |  |
 | E 142 | Verde S | 100 | (35) | Unicamente pastas de peixe e de crustáceos |  |
 | E 150a-d | Caramelos | *quantum satis* |  | Unicamente pastas de peixe e de crustáceos |  |
-| E 151 | Negro brilhante BN, negro BN | 100 | (35) | Unicamente pastas de peixe e de crustáceos |  |
+| [▼M35](http://publications.europa.eu/resource/celex/32013R1274) |  |  |  |  |  |
+| E 151 | Negro brilhante PN | 100 | (35) | Unicamente pastas de peixe e de crustáceos |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 153 | Carvão vegetal | *quantum satis* |  | Unicamente pastas de peixe e de crustáceos |  |
 | E 160a | Carotenos | *quantum satis* |  | Unicamente pastas de peixe e de crustáceos |  |
 | E 160c | Extracto de pimentão, capsantina, capsorubina | *quantum satis* |  | Unicamente pastas de peixe e de crustáceos |  |
@@ -2007,7 +2013,9 @@
 | E 141 | Complexos cúpricos de clorofilas e clorofilinas | *quantum satis* |  | Unicamente crustáceos pré-cozidos |  |
 | E 142 | Verde S | 250 | (36) | Unicamente crustáceos pré-cozidos |  |
 | E 150a-d | Caramelos | *quantum satis* |  | Unicamente crustáceos pré-cozidos |  |
-| E 151 | Negro brilhante BN, negro BN | 250 | (36) | Unicamente crustáceos pré-cozidos |  |
+| [▼M35](http://publications.europa.eu/resource/celex/32013R1274) |  |  |  |  |  |
+| E 151 | Negro brilhante PN | 250 | (36) | Unicamente crustáceos pré-cozidos |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 153 | Carvão vegetal | *quantum satis* |  | Unicamente crustáceos pré-cozidos |  |
 | E 155 | Castanho HT | *quantum satis* |  | Unicamente crustáceos pré-cozidos |  |
 | E 160a | Carotenos | *quantum satis* |  | Unicamente crustáceos pré-cozidos |  |
@@ -2028,7 +2036,9 @@
 | [▼M6](http://publications.europa.eu/resource/celex/32012R0232) ————— |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 141 | Complexos cúpricos de clorofilas e clorofilinas | *quantum satis* |  | Unicamente peixe fumado |  |
-| E 151 | Negro brilhante BN, negro BN | 100 | (37) | Unicamente peixe fumado |  |
+| [▼M35](http://publications.europa.eu/resource/celex/32013R1274) |  |  |  |  |  |
+| E 151 | Negro brilhante PN | 100 | (37) | Unicamente peixe fumado |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 153 | Carvão vegetal | *quantum satis* |  | Unicamente peixe fumado |  |
 | E 160a | Carotenos | *quantum satis* |  | Unicamente peixe fumado |  |
 | E 160b | Anato, bixina, norbixina | 10 |  | Unicamente peixe fumado |  |
@@ -2210,11 +2220,15 @@
 | E 418 | Goma gelana | *quantum satis* |  |  |  |
 | E 422 | Glicerol | *quantum satis* |  |  |  |
 | E 440 | Pectinas | *quantum satis* |  |  |  |
-| E 460(i) | Celulose microcristalina | *quantum satis* |  |  |  |
+| [▼M35](http://publications.europa.eu/resource/celex/32013R1274) |  |  |  |  |  |
+| E 460(i) | Celulose microcristalina, gel de celulose | *quantum satis* |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 463 | Hidroxipropilcelulose | *quantum satis* |  |  |  |
 | E 464 | Hidroxipropilmetilcelulose | *quantum satis* |  |  |  |
 | E 465 | Etilmetilcelulose | *quantum satis* |  |  |  |
-| E 466 | Carboximetilcelulose | *quantum satis* |  |  |  |
+| [▼M35](http://publications.europa.eu/resource/celex/32013R1274) |  |  |  |  |  |
+| E 466 | Carboximetilcelulose de sódio, goma de celulose | *quantum satis* |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 500 | Carbonatos de sódio | *quantum satis* |  |  |  |
 | E 501 | Carbonatos de potássio | *quantum satis* |  |  |  |
 | E 575 | Glucono-delta-lactona | *quantum satis* |  |  |  |
@@ -2256,7 +2270,9 @@
 | E 463 | Hidroxipropilcelulose | *quantum satis* |  |  |  |
 | E 464 | Hidroxipropilmetilcelulose | *quantum satis* |  |  |  |
 | E 465 | Etilmetilcelulose | *quantum satis* |  |  |  |
-| E 466 | Carboximetilcelulose | *quantum satis* |  |  |  |
+| [▼M35](http://publications.europa.eu/resource/celex/32013R1274) |  |  |  |  |  |
+| E 466 | Carboximetilcelulose de sódio, goma de celulose | *quantum satis* |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 468 | Carboximetilcelulose de sódio reticulada | 50 000 |  |  |  |
 | E 500 | Carbonatos de sódio | *quantum satis* |  |  |  |
 | E 501 | Carbonatos de potássio | *quantum satis* |  |  |  |
@@ -2297,13 +2313,17 @@
 | E 414 | Goma arábica (goma de acácia) | *quantum satis* |  |  |  |
 | E 440 | Pectinas | *quantum satis* |  |  |  |
 | E 460 | Celulose | *quantum satis* |  |  |  |
-| E 460(i) | Celulose microcristalina | *quantum satis* |  |  |  |
+| [▼M35](http://publications.europa.eu/resource/celex/32013R1274) |  |  |  |  |  |
+| E 460(i) | Celulose microcristalina, gel de celulose | *quantum satis* |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 460(ii) | Celulose em pó | *quantum satis* |  |  |  |
 | E 461 | Metilcelulose | *quantum satis* |  |  |  |
 | E 463 | Hidroxipropilcelulose | *quantum satis* |  |  |  |
 | E 464 | Hidroxipropilmetilcelulose | *quantum satis* |  |  |  |
 | E 465 | Etilmetilcelulose | *quantum satis* |  |  |  |
-| E 466 | Carboximetilcelulose | *quantum satis* |  |  |  |
+| [▼M35](http://publications.europa.eu/resource/celex/32013R1274) |  |  |  |  |  |
+| E 466 | Carboximetilcelulose de sódio, goma de celulose | *quantum satis* |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 468 | Carboximetilcelulose de sódio reticulada | 50 000 |  |  |  |
 | E 470a | Sais de cálcio, potássio e sódio de ácidos gordos | *quantum satis* |  |  |  |
 | E 470b | Sais de magnésio de ácidos gordos | *quantum satis* |  |  |  |
@@ -2792,7 +2812,9 @@
 | E 412 | Goma de guar | 10 000 |  | Desde o nascimento, em produtos de fórmulas líquidas que contêm proteínas hidrolisadas, péptidos ou aminoácidos |  |
 | E 415 | Goma xantana | 1 200 |  | Desde o nascimento, para a utilização em produtos à base de aminoácidos ou péptidos destinados a doentes com problemas relacionados com a má absorção de proteínas, perturbação do aparelho gastrointestinal ou problemas congénitos de metabolismo |  |
 | E 440 | Pectinas | 10 000 |  | Desde o nascimento, em produtos utilizados no caso de perturbações gastrointestinais |  |
-| E 466 | Carboximetilcelulose | 10 000 |  | Desde o nascimento, em produtos destinados à gestão dietética de perturbações do metabolismo |  |
+| [▼M35](http://publications.europa.eu/resource/celex/32013R1274) |  |  |  |  |  |
+| E 466 | Carboximetilcelulose de sódio, goma de celulose | 10 000 |  | Desde o nascimento, em produtos destinados à gestão dietética de perturbações do metabolismo |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 471 | Mono e diglicéridos de ácidos gordos | 5 000 |  | Desde o nascimento, em dietas específicas, em particular nas desprovidas de proteínas |  |
 | E 472c | Ésteres cítricos de mono e diglicéridos de ácidos gordos | 7 500 |  | Unicamente quando vendidos sob a forma de pó; desde o nascimento |  |
 | E 472c | Ésteres cítricos de mono e diglicéridos de ácidos gordos | 9 000 |  | Unicamente quando vendidos na forma líquida; desde o nascimento |  |
@@ -2817,7 +2839,9 @@
 | E 412 | Goma de guar | 10 000 |  | Desde o nascimento, em produtos de fórmulas líquidas que contêm proteínas hidrolisadas, péptidos ou aminoácidos |  |
 | E 415 | Goma xantana | 1 200 |  | Desde o nascimento, para a utilização em produtos à base de aminoácidos ou péptidos destinados a doentes com problemas relacionados com a má absorção de proteínas, perturbação do aparelho gastrointestinal ou problemas congénitos de metabolismo |  |
 | E 440 | Pectinas | 10 000 |  | Desde o nascimento, em produtos utilizados no caso de perturbações gastrointestinais |  |
-| E 466 | Carboximetilcelulose | 10 000 |  | Desde o nascimento, em produtos destinados à gestão dietética de perturbações do metabolismo |  |
+| [▼M35](http://publications.europa.eu/resource/celex/32013R1274) |  |  |  |  |  |
+| E 466 | Carboximetilcelulose de sódio, goma de celulose | 10 000 |  | Desde o nascimento, em produtos destinados à gestão dietética de perturbações do metabolismo |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 471 | Mono e diglicéridos de ácidos gordos | 5 000 |  | Desde o nascimento, em dietas específicas, em particular nas desprovidas de proteínas |  |
 | E 472c | Ésteres cítricos de mono e diglicéridos de ácidos gordos | 7 500 |  | Unicamente quando vendidos sob a forma de pó; desde o nascimento |  |
 | E 472c | Ésteres cítricos de mono e diglicéridos de ácidos gordos | 9 000 |  | Unicamente quando vendidos na forma líquida; desde o nascimento |  |
@@ -2958,7 +2982,9 @@
 | E 300 | Ácido ascórbico | *quantum satis* |  |  |  |
 | E 330 | Ácido cítrico | 5 000 |  |  |  |
 | E 440 | Pectinas | 3 000 |  | Unicamente ananás e maracujá |  |
-| E 466 | Carboximetilcelulose | *quantum satis* |  | Unicamente xaropes de citrinos tradicionais suecos e finlandeses |  |
+| [▼M35](http://publications.europa.eu/resource/celex/32013R1274) |  |  |  |  |  |
+| E 466 | Carboximetilcelulose de sódio, goma de celulose | *quantum satis* |  | Unicamente xaropes de citrinos tradicionais suecos e finlandeses |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 950 | Acessulfame K | 350 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 951 | Aspartame | 600 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 952 | Ácido ciclâmico e seus sais de Na e Ca | 250 | (51) | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |

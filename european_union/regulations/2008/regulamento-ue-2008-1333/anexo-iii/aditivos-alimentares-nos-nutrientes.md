@@ -64,7 +64,9 @@
 | E 463 | Hidroxipropilcelulose | *quantum satis* | Todos os nutrientes | Sim |
 | E 464 | Hidroxipropilmetilcelulose | *quantum satis* | Todos os nutrientes | Sim |
 | E 465 | Etilmetilcelulose | *quantum satis* | Todos os nutrientes | Sim |
-| E 466 | Carboximetilcelulose Carboximetilcelulose de sódio Goma de celulose | *quantum satis* | Todos os nutrientes | Sim |
+| [▼M35](http://publications.europa.eu/resource/celex/32013R1274) |  |  |  |  |
+| E 466 | Carboximetilcelulose de sódio, goma de celulose | *quantum satis* | Todos os nutrientes | Sim |
+| [▼M4](http://publications.europa.eu/resource/celex/32011R1130) |  |  |  |  |
 | E 469 | Carboximetilcelulose hidrolisada enzimaticamente | *quantum satis* | Todos os nutrientes | Sim |
 | E 470a | Sais de cálcio, potássio e sódio de ácidos gordos | *quantum satis* | Todos os nutrientes | Sim |
 | E 470b | Sais de magnésio de ácidos gordos | *quantum satis* | Todos os nutrientes | Sim |
@@ -137,8 +139,8 @@
 | E 1450 | Octenilsuccinato de amido sódico | *quantum satis* | Todos os nutrientes | Sim |
 | E 1451 | Amido oxidado acetilado | *quantum satis* | Todos os nutrientes | Sim |
 | E 1452 | Octenilsuccinato de amido alumínico | 35 000 mg/kg no género alimentício final | Em suplementos alimentares, tal como definidos na Directiva 2002/46/CE, em virtude da sua utilização em preparações de vitaminas, unicamente para fins de encapsulação | Sim |
-| E 1518 | Triacetato de glicerilo (triacetina) | (ver nota de rodapé) [(^1^)](http://publications.europa.eu/resource/cellar/b30b6d1e-fd41-4180-8918-5f25cf8b5282.0018.03/DOC_1#E0068) | Todos os nutrientes | Sim, unicamente como agente de transporte |
-| E 1520 [(^1^)](http://publications.europa.eu/resource/cellar/b30b6d1e-fd41-4180-8918-5f25cf8b5282.0018.03/DOC_1#E0068) | Propano-1,2-diol (propilenoglicol) | 1 000 mg/kg no género alimentício final (por transferência) | Todos os nutrientes | Sim, unicamente como agente de transporte |
+| E 1518 | Triacetato de glicerilo (triacetina) | (ver nota de rodapé) [(^1^)](http://publications.europa.eu/resource/cellar/65adeea3-f8e7-4342-a572-636c18c9a2e2.0018.02/DOC_1#E0068) | Todos os nutrientes | Sim, unicamente como agente de transporte |
+| E 1520 [(^1^)](http://publications.europa.eu/resource/cellar/65adeea3-f8e7-4342-a572-636c18c9a2e2.0018.02/DOC_1#E0068) | Propano-1,2-diol (propilenoglicol) | 1 000 mg/kg no género alimentício final (por transferência) | Todos os nutrientes | Sim, unicamente como agente de transporte |
 | (^1^)Teor máximo de E 1518 e E 1520 a partir de todas as fontes em géneros alimentícios 3 000 mg/kg (estremes ou em combinação com E 1505 e E 1517). No caso das bebidas, com excepção dos licores emulsionados, o teor máximo de E 1520 é de 1 000 mg/l a partir de todas as fontes. |  |  |  |  |
 
 — Aditivos alimentares adicionados aos nutrientes para uso em alimentos destinados a lactentes e crianças jovens, constantes do anexo II, parte E, ponto 13.1
@@ -167,7 +169,9 @@
 | E 415 | Goma xantana | Para utilizações em preparações de nutrientes na condição de que não seja excedido o teor máximo nos géneros alimentícios referidos no anexo II, parte E, ponto 13.1.3 | Todos os nutrientes | Alimentos à base de cereais e alimentos para bebés destinados a lactentes e crianças jovens, tal como definidos na Directiva 2006/125/CE |
 | E 421 | Manitol | 1 000 vezes mais do que a vitamina B12, 3 mg/kg transferência total | Como agente de transporte da vitamina B12 | Alimentos destinados a lactentes e crianças jovens |
 | E 440 | Pectinas | Para utilizações em preparações de nutrientes na condição de que não seja excedido o teor máximo nos géneros alimentícios referidos no anexo II, parte E, ponto 13.1 | Todos os nutrientes | Fórmulas de transição e alimentos à base de cereais e alimentos para bebés destinados a lactentes e crianças jovens, tal como definidos na Directiva 2006/125/CE |
-| E 466 | Carboximetilcelulose, carboximetilcelulose de sódio, goma de celulose | Para utilizações em preparações de nutrientes na condição de que não seja excedido o teor máximo nos géneros alimentícios referidos no anexo II, parte E, ponto 13.1 | Todos os nutrientes | Alimentos dietéticos destinados a fins medicinais específicos para lactentes e crianças jovens, tal como definidos na Directiva 1999/21/CE |
+| [▼M35](http://publications.europa.eu/resource/celex/32013R1274) |  |  |  |  |
+| E 466 | Carboximetilcelulose de sódio, goma de celulose | Para utilizações em preparações de nutrientes na condição de que não seja excedido o teor máximo nos géneros alimentícios referidos no anexo II, parte E, ponto 13.1 | Todos os nutrientes | Alimentos dietéticos destinados a fins medicinais específicos para lactentes e crianças jovens, tal como definidos na Diretiva 1999/21/CE |
+| [▼M4](http://publications.europa.eu/resource/celex/32011R1130) |  |  |  |  |
 | E 471 | Mono e diglicéridos de ácidos gordos | Para utilizações em preparações de nutrientes na condição de que não seja excedido o teor máximo nos géneros alimentícios referidos no anexo II, parte E, ponto 13.1 e de que sejam respeitadas as condições de utilização aí especificadas | Todos os nutrientes | Alimentos destinados a lactentes e crianças jovens |
 | E 472c | Ésteres cítricos de mono e diglicéridos de ácidos gordos | Para utilizações em preparações de nutrientes na condição de que não seja excedido o teor máximo nos géneros alimentícios referidos no anexo II, parte E, ponto 13.1 | Todos os nutrientes | Fórmulas para lactentes e fórmulas de transição para lactentes e crianças jovens saudáveis |
 | E 551 | Dióxido de silício | 10 000 mg/kg em preparações de nutrientes | Preparações de nutrientes secas em pó | Alimentos destinados a lactentes e crianças jovens |

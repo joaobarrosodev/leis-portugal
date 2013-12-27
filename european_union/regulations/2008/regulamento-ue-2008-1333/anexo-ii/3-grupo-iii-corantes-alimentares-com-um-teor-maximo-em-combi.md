@@ -15,7 +15,9 @@
 | E 132 | Indigotina, carmim de índigo |
 | E 133 | Azul brilhante FCF |
 | E 142 | Verde S |
-| E 151 | Negro brilhante BN, negro BN |
+| [▼M35](http://publications.europa.eu/resource/celex/32013R1274) |  |
+| E 151 | Negro brilhante PN |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |
 | E 155 | Castanho HT |
 | E 160e | Beta-apo-8′-carotenal (C 30) |
 | E 161b | Luteína |
