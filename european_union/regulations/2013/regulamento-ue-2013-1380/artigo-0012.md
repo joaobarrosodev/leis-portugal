@@ -1,0 +1,7 @@
+###### Artigo 12.º — Medidas da Comissão em caso de ameaça grave para os recursos biológicos marinhos
+
+1. Por motivos imperativos de urgência relacionados com uma ameaça grave para a conservação dos recursos biológicos marinhos ou para o ecossistema marinho, baseada em provas, a Comissão pode adotar, mediante pedido fundamentado de um Estado-Membro ou por sua própria iniciativa, medidas por meio de atos de execução imediatamente aplicáveis por um prazo máximo de seis meses, pelo procedimento a que se refere o artigo 47.º, n.º 3, a fim de atenuar essa ameaça.
+
+2. O Estado-Membro notifica o pedido referido no n.º 1 simultaneamente à Comissão, aos outros Estados-Membros e aos conselhos consultivos em causa. Os outros Estados-Membros e os conselhos consultivos podem apresentar observações escritas no prazo de sete dias úteis a contar da data de receção da notificação. A Comissão toma uma decisão no prazo de 15 dias úteis a contar da data de receção do pedido referido no n.º 1.
+
+3. Antes do termo do prazo de aplicação inicial dos atos de execução imediatamente aplicáveis referidos no n.º 1, a Comissão pode adotar, se estiverem reunidas as condições previstas nesse número, atos de execução imediatamente aplicáveis a fim de prorrogar a aplicação dessa medida de emergência pelo prazo máximo de seis meses, com efeito imediato. Esses atos de execução são adotados pelo procedimento a que se refere o artigo 47.º, n.º 3.

@@ -1,0 +1,15 @@
+###### Artigo 11.º — Medidas de conservação necessárias para o cumprimento das obrigações da legislação ambiental da União
+
+1. Os Estados-Membros podem adotar medidas de conservação, que não afetem os navios de pesca de outros Estados-Membros, aplicáveis às águas sob a sua soberania ou a sua jurisdição, necessárias para o cumprimento das suas obrigações nos termos do artigo 13.º, n.º 4, da Diretiva 2008/56/CE, do artigo 4.º da Diretiva 2009/147/CE ou do artigo 6.º da Diretiva 92/43/CEE, desde que essas medidas sejam compatíveis com os objetivos estabelecidos no artigo 2.º do presente regulamento, cumpram os objetivos da legislação aplicável da União que se destinam a aplicar e sejam pelo menos tão estritas como as medidas previstas pela legislação da União.
+
+2. Caso um Estado-Membro ("Estado-Membro que iniciou o processo") considere que devem ser adotadas medidas para dar cumprimento às obrigações previstas no n.º 1 e outros Estados-Membros tenham interesses diretos de gestão na pescaria afetada por essas medidas, a Comissão fica habilitada a adotar essas medidas, a pedido, por meio de atos delegados nos termos do artigo 46.º. Para esse efeito, aplica-se, com as necessárias adaptações, o artigo 18.º, n.^os^ 1 a 4 e n.º 6.
+
+3. O Estado-Membro que iniciou o processo fornece à Comissão e aos outros Estados-Membros com interesses diretos de gestão informações pertinentes sobre as medidas solicitadas, incluindo a sua fundamentação, provas científicas de apoio e pormenores sobre a sua aplicação e execução práticas. O Estado-Membro que iniciou o processo e os outros Estados-Membros com interesses diretos de gestão podem apresentar uma recomendação comum nos termos do artigo 18.º, n.º 1, no prazo de seis meses a contar da prestação das informações suficientes. A Comissão adota as medidas, tendo em conta os pareceres científicos disponíveis, no prazo de três meses a contar da receção de um pedido completo.
+
+Se nem todos os Estados-Membros chegarem a acordo sobre uma recomendação comum a apresentar à Comissão nos termos do primeiro parágrafo no prazo nele estabelecido, ou se a recomendação comum não for considerada compatível com os requisitos referidos no n.º 1, a Comissão pode apresentar uma proposta de acordo com o Tratado.
+
+4. Em derrogação do n.º 3, na falta da recomendação comum referida nesse número, em casos de urgência, a Comissão adota as medidas. As medidas a adotar em caso de urgência limitam-se às medidas cuja falta ponha em perigo a realização dos objetivos associados ao estabelecimento das medidas de conservação nos termos das diretivas a que se refere o n.º 1 e de acordo com as intenções do Estado-Membro.
+
+5. As medidas a que se refere o n.º 4 aplicam-se por um prazo máximo de 12 meses, que pode ser prorrogado por um período máximo de 12 meses se as condições previstas nesse número continuarem a estar reunidas.
+
+6. A Comissão facilita a cooperação entre o Estado-Membro em causa e os outros Estados-Membros com interesses diretos de gestão na pescaria, no processo de aplicação e execução das medidas adotadas nos termos dos n.^os^ 2, 3 e 4.
