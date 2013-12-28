@@ -12,6 +12,8 @@
 
 [Artigo 5.º](artigo-0005.md)
 
+[Artigo 5.º-A](artigo-0005-a.md)
+
 [Artigo 6.º](artigo-0006.md)
 
 [Artigo 7.º](artigo-0007.md)
@@ -28,6 +30,8 @@
 
 [Artigo 13.º](artigo-0013.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se refere o artigo 2.º)](anexo-i/anexo.md)
 
-[Anexo II — (a que se refere o artigo 4.º)](anexo-ii/anexo.md)
+[Anexo II — (a que se refere o artigo 2.º)](anexo-ii/anexo.md)

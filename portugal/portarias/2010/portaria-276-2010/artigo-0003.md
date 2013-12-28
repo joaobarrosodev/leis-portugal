@@ -36,4 +36,8 @@ Litossolos derivados de xistos;
 
 Solos mediterrânicos vermelhos, amarelos ou pardos, em geral derivados de xistos e calcários;
 
-Solos podzolizados não hidromórficos.
+Solos podzolizados não hidromórficos;
+
+Solos calcários pardos vermelhos.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 20/2010 - Diário da República n.º 132/2010, Série I de 2010-07-09](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/20-2010-334585), em vigor a partir de 2010-05-20
