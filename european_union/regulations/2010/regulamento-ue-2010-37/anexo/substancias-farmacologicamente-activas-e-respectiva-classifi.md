@@ -148,7 +148,9 @@
 | Carbonato de cálcio | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Carbonato de cobalto | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Carbonato de magnésio | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
-| Carbonato de manganês | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso oral | NENHUMA ENTRADA |
+| [▼M30](http://publications.europa.eu/resource/celex/32013R1057) |  |  |  |  |  |  |
+| Carbonato de manganês | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR NÃO EXIGIDO | NÃO SE APLICA | NENHUMA ENTRADA | Trato digestivo e metabolismo/sais minerais |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | *Cardiospermum halicacabum* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso em medicamentos veterinários homeopáticos preparados segundo farmacopeias homeopáticas, em concentrações correspondentes à tintura-mãe e respectivas diluições | NENHUMA ENTRADA |
 | *Carlinae radix* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso tópico | NENHUMA ENTRADA |
 | Carnitina | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
@@ -599,7 +601,14 @@
 | *Myristicae aetheroleum* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Unicamente para utilização em animais recém-nascidos | NENHUMA ENTRADA |
 | Nafcilina | Nafcilina | Todos os ruminantes | 300 μg/kg 300 μg/kg 300 μg/kg 300 μg/kg 30 μg/kg | Músculo Tecido adiposo Fígado Rim Leite | Exclusivamente para uso intramamário | Agentes anti-infecciosos/antibióticos |
 | Natamicina | NÃO SE APLICA | Bovinos, equídeos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso tópico | NENHUMA ENTRADA |
-| Neomicina (incluindo framicetina) | Neomicina B | Todas as espécies destinadas à produção de alimentos | 500 μg/kg 500 μg/kg 500 μg/kg 5 000 μg/kg 1 500 μg/kg 500 μg/kg | Músculo Tecido adiposo Fígado Rim Leite Ovos | No tocante aos peixes de barbatana, o LMR para músculo refere-se a «músculo e pele em proporções naturais». Os LMR para o tecido adiposo, fígado e rim não se aplicam aos peixes de barbatana. Para suínos e aves de capoeira, o LMR para o tecido adiposo refere-se a «pele e tecido adiposo em proporções naturais». | Agentes anti-infecciosos/antibióticos |
+| [▼M29](http://publications.europa.eu/resource/celex/32013R1056) |  |  |  |  |  |  |
+| Neomicina (incluindo framicetina) | Neomicina B | Todas as espécies destinadas à produção de alimentos | 500 μg/kg | Músculo | No tocante aos peixes de barbatana, o LMR para músculo refere-se a «músculo e pele em proporções naturais». Os LMR para tecido adiposo, fígado e rim não se aplicam aos peixes de barbatana. No tocante aos suínos e aves de capoeira, o LMR para o tecido adiposo refere-se a «pele e tecido adiposo em proporções naturais» | Agentes anti-infecciosos/ antibióticos |
+| 500 μg/kg | Tecido adiposo |  |  |  |  |  |
+| 5 500 μg/kg | Fígado |  |  |  |  |  |
+| 9 000 μg/kg | Rim |  |  |  |  |  |
+| 1 500 μg/kg | Leite |  |  |  |  |  |
+| 500 μg/kg | Ovos |  |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Neostigmina | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Netobimina | Soma de óxido de albendazole, albendazole-sulfona e albendazole-2-amino-sulfona, expressos como albendazole | Bovinos, ovinos | 100 μg/kg 100 μg/kg 1 000 μg/kg 500 μg/kg 100 μg/kg | Músculo Tecido adiposo Fígado Rim Leite | Exclusivamente para uso oral | Agentes antiparasitários/Agentes activos contra os endoparasitas |
 | Nicoboxil | NÃO SE APLICA | Equídeos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso tópico | NENHUMA ENTRADA |
