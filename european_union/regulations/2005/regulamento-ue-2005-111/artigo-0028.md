@@ -1,3 +1,3 @@
 ###### Artigo 28.º
 
-Para além das medidas de aplicação referidas no presente regulamento, o comité estabelecerá, sempre que necessário, regras pormenorizadas para assegurar o controlo efectivo do comércio de precursores de drogas entre a Comunidade e países terceiros, a fim de evitar o desvio dessas substâncias, designadamente no que respeita à concepção e à utilização de formulários de exportação e importação.
+Para além das medidas referidas no artigo 26.º, a Comissão fica habilitada a tomar, se necessário, por meio de atos de execução, medidas destinadas a assegurar uma monitorização eficaz do comércio de precursores de drogas entre a União e países terceiros, em especial no que diz respeito à conceção e utilização dos formulários de exportação e de importação, a fim de evitar o desvio de precursores de drogas. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 30.º, n.º 2.

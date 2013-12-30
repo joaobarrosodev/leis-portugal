@@ -1,6 +1,6 @@
 ###### Artigo 3.º
 
-Todas as importações, exportações e actividades intermédias que envolvam substâncias inventariadas devem ser documentadas pelos operadores através de documentos aduaneiros e comerciais, como declarações sumárias, declarações aduaneiras, facturas, manifestos de carga, documentos de transporte e outros documentos de expedição.
+Todas as importações, exportações e atividades intermédias que envolvam substâncias inventariadas, com exceção das substâncias enumeradas na categoria 4 do Anexo, devem ser documentadas pelos operadores por meio de documentos aduaneiros e comerciais, como declarações sumárias, declarações aduaneiras, faturas, manifestos de carga, documentos de transporte ou outros documentos de expedição.
 
 Tais documentos devem conter as seguintes informações:
 

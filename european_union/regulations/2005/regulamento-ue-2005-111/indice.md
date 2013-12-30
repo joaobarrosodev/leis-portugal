@@ -98,13 +98,15 @@
 
 ## CAPÍTULO V
 
-### MEDIDAS DE APLICAÇÃO E ALTERAÇÕES
+### ATOS DELEGADOS E ATOS DE EXECUÇÃO
 
 [Artigo 28.º](artigo-0028.md)
 
-[Artigo 29.º](artigo-0029.md)
-
 [Artigo 30.º](artigo-0030.md)
+
+[Artigo 30.º-A](artigo-0030-a.md)
+
+[Artigo 30.º-B](artigo-0030-b.md)
 
 ## CAPÍTULO VI
 
@@ -114,22 +116,38 @@
 
 [Artigo 32.º](artigo-0032.md)
 
+[Artigo 32.º-A](artigo-0032-a.md)
+
 [Artigo 33.º](artigo-0033.md)
 
 [Artigo 34.º](artigo-0034.md)
 
 [Artigo 35.º](artigo-0035.md)
 
+[ANEXO](anexo/anexo.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/75239962-3f7b-44f8-ab7b-1468fac10586.0016.03/DOC_1#ntc1-L_2005022PT.01000101-E0001) [JO L 326 de 24.11.1990, p. 56](http://publications.europa.eu/resource/oj/JOL_1990_326_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/cbe5d70b-314d-4e78-a18b-ed8c3be0a1b7.0019.02/DOC_1#src.E0001)) JO L 326 de 24.11.1990, p. 56.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/75239962-3f7b-44f8-ab7b-1468fac10586.0016.03/DOC_1#ntc2-L_2005022PT.01000101-E0002) [JO L 357 de 20.12.1990, p. 1](http://publications.europa.eu/resource/oj/JOL_1990_357_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1232/2002 da Comissão ([JO L 180 de 10.7.2002, p. 5](http://publications.europa.eu/resource/oj/JOL_2002_180_R_TOC)).
+> ([^2^](http://publications.europa.eu/resource/cellar/cbe5d70b-314d-4e78-a18b-ed8c3be0a1b7.0019.02/DOC_1#src.E0002)) JO L 357 de 20.12.1990, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1232/2002 da Comissão (JO L 180 de 10.7.2002, p. 5).
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/75239962-3f7b-44f8-ab7b-1468fac10586.0016.03/DOC_1#ntc3-L_2005022PT.01000101-E0003) [JO L 82 de 22.3.1997, p. 1](http://publications.europa.eu/resource/oj/JOL_1997_082_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 807/2003 ([JO L 122 de 16.5.2003, p. 36](http://publications.europa.eu/resource/oj/JOL_2003_122_R_TOC)).
+> ([^3^](http://publications.europa.eu/resource/cellar/cbe5d70b-314d-4e78-a18b-ed8c3be0a1b7.0019.02/DOC_1#src.E0003)) JO L 82 de 22.3.1997, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 807/2003 (JO L 122 de 16.5.2003, p. 36).
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/75239962-3f7b-44f8-ab7b-1468fac10586.0016.03/DOC_1#ntc4-L_2005022PT.01000101-E0004) [JO L 184 de 17.7.1999, p. 23](http://publications.europa.eu/resource/oj/JOL_1999_184_R_TOC) (Rectificação: [JO L 269 de 19.10.1999, p. 45](http://publications.europa.eu/resource/oj/JOL_1999_269_R_TOC)).
+> ([^4^](http://publications.europa.eu/resource/cellar/cbe5d70b-314d-4e78-a18b-ed8c3be0a1b7.0019.02/DOC_1#src.E0004)) JO L 184 de 17.7.1999, p. 23 (Rectificação: JO L 269 de 19.10.1999, p. 45).
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/75239962-3f7b-44f8-ab7b-1468fac10586.0016.03/DOC_1#ntc5-L_2005022PT.01000101-E0005) [JO L 311 de 28.11.2001, p. 67](http://publications.europa.eu/resource/oj/JOL_2001_311_R_TOC). Directiva com a última redacção que lhe foi dada pela Directiva 2004/27/CE ([JO L 136 de 30.4.2004, p. 34](http://publications.europa.eu/resource/oj/JOL_2004_136_R_TOC)).
+> ([^5^](http://publications.europa.eu/resource/cellar/cbe5d70b-314d-4e78-a18b-ed8c3be0a1b7.0019.02/DOC_1#src.E0005)) Diretiva 2001/83/CE do Parlamento Europeu e do Conselho, de 6 de novembro de 2001, que estabelece um código comunitário relativo aos medicamentos para uso humano (JO L 311 de 28.11.2001, p. 67).
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/75239962-3f7b-44f8-ab7b-1468fac10586.0016.03/DOC_1#ntc6-L_2005022PT.01000101-E0006) [JO L 302 de 19.10.1992, p. 1](http://publications.europa.eu/resource/oj/JOL_1992_302_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
+> ([^6^](http://publications.europa.eu/resource/cellar/cbe5d70b-314d-4e78-a18b-ed8c3be0a1b7.0019.02/DOC_1#src.E0006)) Diretiva 2001/82/CE do Parlamento Europeu e do Conselho, de 6 de novembro de 2001, que estabelece um código comunitário relativo aos medicamentos veterinários (JO L 311 de 28.11.2001, p. 1.).
+
+> ([^7^](http://publications.europa.eu/resource/cellar/cbe5d70b-314d-4e78-a18b-ed8c3be0a1b7.0019.02/DOC_1#src.E0007)) Regulamento (CEE) n.º 2913/92 do Conselho, de 12 de outubro de 1992, que estabelece o Código Aduaneiro Comunitário (JO L 302 de 19.10.1992, p. 1).
+
+> ([^8^](http://publications.europa.eu/resource/cellar/cbe5d70b-314d-4e78-a18b-ed8c3be0a1b7.0019.02/DOC_1#src.E0008)) Regulamento (CE) n.º 1907/2006 do Parlamento Europeu e do Conselho, de 18 de dezembro de 2006, relativo ao registo, avaliação, autorização e restrição dos produtos químicos (REACH), que cria a Agência Europeia dos Produtos Químicos, que altera a Diretiva 1999/45/CE e revoga o Regulamento (CEE) n.º 793/93 do Conselho e o Regulamento (CE) n.º 1488/94 da Comissão, bem como a Diretiva 76/769/CEE do Conselho e as Diretivas 91/155/CEE, 93/67/CEE, 93/105/CE e 2000/21/CE da Comissão (JO L 396 de 30.12.2006, p. 1).
+
+> ([^9^](http://publications.europa.eu/resource/cellar/cbe5d70b-314d-4e78-a18b-ed8c3be0a1b7.0019.02/DOC_1#src.E0009)) Regulamento (CE) n.º 273/2004 do Parlamento Europeu e do Conselho, de 11 de fevereiro de 2004, relativo aos precursores de drogas (JO L 47 de 18.2.2004, p. 1).
+
+> ([^10^](http://publications.europa.eu/resource/cellar/cbe5d70b-314d-4e78-a18b-ed8c3be0a1b7.0019.02/DOC_1#src.E0010)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
+
+> ([^11^](http://publications.europa.eu/resource/cellar/cbe5d70b-314d-4e78-a18b-ed8c3be0a1b7.0019.02/DOC_1#src.E0011)) Diretiva 95/46/CE do Parlamento Europeu e do Conselho, de 24 de outubro de 1995, relativa à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados (JO L 281 de 23.11.1995, p. 31).
+
+> ([^12^](http://publications.europa.eu/resource/cellar/cbe5d70b-314d-4e78-a18b-ed8c3be0a1b7.0019.02/DOC_1#src.E0012)) Regulamento (CE) n.º 45/2001 do Parlamento Europeu e do Conselho, de 18 de dezembro de 2000, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos comunitários e à livre circulação desses dados (JO L 8 de 12.1.2001, p. 1).

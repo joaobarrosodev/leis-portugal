@@ -1,6 +1,6 @@
 ###### Artigo 22.º
 
-A licença de importação deve acompanhar a remessa desde o ponto de entrada no território aduaneiro da Comunidade até às instalações do importador ou destinatário final.
+A licença de importação deve acompanhar a remessa desde o ponto de entrada no [**►M1**](http://publications.europa.eu/resource/celex/32013R1259) território aduaneiro da União**◄** até às instalações do importador ou destinatário final.
 
 A licença de importação deve ser apresentada à estância aduaneira na altura em que as substâncias inventariadas sejam declaradas para um regime aduaneiro.
 

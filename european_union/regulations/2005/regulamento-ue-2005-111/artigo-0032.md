@@ -1,7 +1,9 @@
 ###### Artigo 32.º
 
-As autoridades competentes de cada Estado-Membro comunicarão à Comissão, pelo menos uma vez por ano, todas as informações pertinentes sobre a aplicação das medidas de controlo previstas no presente regulamento, bem como sobre as substâncias inventariadas utilizadas no fabrico ilegal de estupefacientes ou substâncias psicotrópicas, sobre os métodos de desvio e fabrico ilegal e sobre os respectivos comércio, utilização e necessidades para fins lícitos.
+1. As autoridades competentes dos Estados-Membros devem comunicar à Comissão em tempo útil, por via eletrónica, através da base de dados europeia, todas as informações relevantes sobre a aplicação das medidas de monitorização previstas no presente regulamento, nomeadamente no que se refere a substâncias utilizadas no fabrico ilegal de estupefacientes ou de substâncias psicotrópicas, a métodos de desvio e de fabrico ilegal e ao comércio legal de tais substâncias.
 
-Com base nessa informação, a Comissão, em consulta com os Estados-Membros, deve avaliar a eficácia do presente regulamento e, nos termos do n.º 12 do artigo 12.º da Convenção das Nações Unidas, elaborar um relatório anual a apresentar ao Conselho Internacional para o Controlo de Estupefacientes.
+2. A Comissão fica habilitada a adotar atos delegados, nos termos do artigo 30.º-B, a fim de especificar as condições e requisitos aplicáveis às informações a prestar por força do disposto no n.º 1 do presente artigo.
 
-A Comissão apresentará ao Conselho um relatório sobre o funcionamento do presente regulamento até ao final de Agosto de 2008.
+3. Com base nas informações referidas no n.º 1 do presente artigo, a Comissão, em consulta com os Estados-Membros, avalia a eficácia do presente regulamento e, nos termos do artigo 12.º, n.º 12, da Convenção das Nações Unidas, elabora um relatório anual a apresentar ao Conselho Internacional para o Controlo de Estupefacientes.
+
+4. Até 31 de dezembro de 2019, a Comissão apresenta ao Parlamento Europeu e ao Conselho um relatório sobre a aplicação e o funcionamento do presente regulamento, em particular sobre a possível necessidade de medidas adicionais para monitorizar e controlar transações suspeitas de substâncias não inventariadas.

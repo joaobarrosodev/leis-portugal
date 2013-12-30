@@ -1,3 +1,3 @@
 ###### Artigo 19.º
 
-As autoridades competentes poderão aplicar procedimentos simplificados para a concessão de licenças de exportação caso tenham a certeza de que tal não implicará qualquer risco de desvio de substâncias inventariadas. Será aplicado o procedimento de comitologia para determinar esses procedimentos e para estabelecer os critérios comuns a aplicar pelas autoridades competentes.
+As autoridades competentes podem aplicar procedimentos simplificados para a concessão de licenças de exportação nos casos em que, comprovadamente, tal não implique qualquer risco de desvio de substâncias inventariadas. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 30.º-B para estabelecer esses procedimentos e definir os critérios comuns a aplicar pelas autoridades competentes.
