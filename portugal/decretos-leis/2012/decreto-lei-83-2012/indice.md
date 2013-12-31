@@ -2,7 +2,7 @@
 
 [Diploma](preambulo.md)
 
-[Artigo 1.º — Natureza](artigo-0001.md)
+[Artigo 1 — Natureza](artigo-0001.md)
 
 [Artigo 2.º — Jurisdição territorial e sede](artigo-0002.md)
 
@@ -41,3 +41,5 @@
 [Artigo 19.º — Norma revogatória](artigo-0019.md)
 
 [Artigo 20.º — Entrada em vigor](artigo-0020.md)
+
+[Assinatura](assinatura.md)
