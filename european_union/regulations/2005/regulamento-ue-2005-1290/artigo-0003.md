@@ -10,11 +10,9 @@ c) Os pagamentos directos a agricultores previstos no âmbito da política agrí
 
 d) A contribuição financeira da Comunidade para as acções de informação e de promoção dos produtos agrícolas no mercado interno da Comunidade e em países terceiros, realizadas por intermédio dos Estados-Membros com base em programas que não os referidos no artigo 4.º, aprovados pela Comissão;
 
-e) A ajuda à reestruturação, a ajuda à diversificação, a ajuda suplementar à diversificação e a ajuda transitória previstas nos artigos 3.º, 6.º, 7.º, 8.º e 9.º do Regulamento (CE) n.º 320/2006 do Conselho, de 20 de Fevereiro de 2006, que estabelece um regime temporário de reestruturação da indústria açucareira na Comunidade ([^13^](http://publications.europa.eu/resource/cellar/ff39b38d-a966-4cee-8a21-95a92b10dd01.0018.03/DOC_1#E0013));
+e) A ajuda à reestruturação, a ajuda à diversificação, a ajuda suplementar à diversificação e a ajuda transitória previstas nos artigos 3.º, 6.º, 7.º, 8.º e 9.º do Regulamento (CE) n.º 320/2006 do Conselho, de 20 de Fevereiro de 2006, que estabelece um regime temporário de reestruturação da indústria açucareira na Comunidade ([^13^](http://publications.europa.eu/resource/cellar/8b545bab-b40e-11e3-86f9-01aa75ed71a1.0018.04/DOC_1#E0013));
 
-f) A contribuição financeira da Comunidade para o regime de distribuição de fruta nas escolas referido no n.º 1 do artigo 103.º-GA do Regulamento (CE) n.º 1234/2007 do Conselho ([^14^](http://publications.europa.eu/resource/cellar/ff39b38d-a966-4cee-8a21-95a92b10dd01.0018.03/DOC_1#E0014));
-
-g) O regime de distribuição de géneros alimentícios às pessoas mais necessitadas da União, previsto no artigo 27.o do Regulamento (CE) n.o 1234/2007.
+f) A contribuição financeira da Comunidade para o regime de distribuição de fruta nas escolas referido no n.º 1 do artigo 103.º-GA do Regulamento (CE) n.º 1234/2007 do Conselho ([^14^](http://publications.europa.eu/resource/cellar/8b545bab-b40e-11e3-86f9-01aa75ed71a1.0018.04/DOC_1#E0014)).
 
 2. O FEAGA financia, de forma centralizada, as despesas a seguir indicadas, efectuadas de acordo com o direito comunitário:
 
