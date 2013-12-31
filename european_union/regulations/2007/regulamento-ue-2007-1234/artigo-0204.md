@@ -32,8 +32,6 @@ Os artigos 27.º, 39.º e 172.º são aplicáveis a partir de 1 de Janeiro de 20
 
 5. No que se refere à fécula de batata, a Parte II, Título I, Capítulo III, Secção III-A é aplicável até ao fim da campanha de comercialização de fécula de batata de 2011/2012.
 
-6. O artigo 27.º é aplicável com efeitos desde 1 de janeiro de 2012 até à conclusão do plano anual para 2013.
-
 7. No que se refere ao setor do leite e dos produtos lácteos, o artigo 122.º, primeiro parágrafo, alínea a), subalínea iii-A), o artigo 123.º, n.º 4, e os artigos 126.º-A, 126.º-B, 126.º-E e 177.º-A aplicam-se a partir de 2 de abril de 2012 e até 30 de junho de 2020, e os artigos 126.º-C, 126.º-D, 185.º-E e 185.º-F aplicam-se a partir de 3 de outubro de 2012 e até 30 de junho de 2020.
 
 O presente regulamento é obrigatório em todos os seus elementos e directamente aplicável em todos os Estados-Membros.

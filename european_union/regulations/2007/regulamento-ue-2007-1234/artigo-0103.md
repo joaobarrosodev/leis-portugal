@@ -2,7 +2,17 @@
 
 Ajudas às organizações de operadores
 
-1. A Comunidade financia programas de trabalho trienais a elaborar pelas organizações de operadores referidas no artigo 125.º em um ou mais dos seguintes domínios.
+1. A Comunidade financia programas de trabalho trienais a elaborar pelas organizações de operadores referidas no artigo 125.º em um ou mais dos seguintes domínios:
+
+a) Acompanhamento e gestão administrativa do mercado no sector do azeite e da azeitona de mesa;
+
+b) Melhoria do impacto ambiental da olivicultura;
+
+c) Melhoria da qualidade da produção de azeite e azeitonas de mesa;
+
+d) Sistema de rastreabilidade, certificação e protecção da qualidade do azeite e das azeitonas de mesa, nomeadamente pelo controlo da qualidade do azeite vendido ao consumidor final, sob a autoridade das administrações nacionais;
+
+e) Divulgação de informação sobre as actividades das organizações de operadores com vista a melhorar a qualidade do azeite.
 
 1-A. O financiamento anual pela Comunidade dos programas de trabalho é o seguinte:
 

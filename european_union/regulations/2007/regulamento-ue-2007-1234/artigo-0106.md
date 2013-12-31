@@ -16,4 +16,4 @@ e) Medidas de apoio ao repovoamento do efectivo apícola da Comunidade;
 
 f) Colaboração com organismos especializados na execução de programas de investigação aplicada no domínio da apicultura e dos produtos da apicultura.
 
-As medidas financiadas pelo FEADER em conformidade com o Regulamento (CE) n.º 1698/2005 do Conselho ([^70^](http://publications.europa.eu/resource/cellar/ddb99159-a5c3-4158-8218-83f37f12a137.0018.03/DOC_3#E0070)) são excluídas dos programas apícolas.
+As medidas financiadas pelo FEADER em conformidade com o Regulamento (CE) n.º 1698/2005 do Conselho ([^12^](http://publications.europa.eu/resource/cellar/60104ec3-b40e-11e3-86f9-01aa75ed71a1.0018.03/DOC_2#E0012)) são excluídas dos programas apícolas.

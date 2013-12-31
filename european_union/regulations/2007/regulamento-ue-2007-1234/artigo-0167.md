@@ -14,7 +14,7 @@ A Comissão pode adoptar medidas adequadas para evitar a utilização abusiva da
 
 3. Em derrogação do n.º 1, a Comissão pode decidir que, no caso dos ovos para incubação e dos pintos do dia, os certificados de exportação possam ser emitidos *ex post*.
 
-4. Pode ser decidido, pelo procedimento a que se refere o n.º 2 do artigo 16.º do Regulamento (CE) n.º 3448/93 do Conselho ([^87^](http://publications.europa.eu/resource/cellar/ddb99159-a5c3-4158-8218-83f37f12a137.0018.03/DOC_3#E0087)), aplicar os n.º 1 e 2 aos produtos indicados na alínea b) do n.º 1 do artigo 162.º do presente regulamento.
+4. Pode ser decidido, pelo procedimento a que se refere o n.º 2 do artigo 16.º do Regulamento (CE) n.º 3448/93 do Conselho ([^29^](http://publications.europa.eu/resource/cellar/60104ec3-b40e-11e3-86f9-01aa75ed71a1.0018.03/DOC_2#E0029)), aplicar os n.º 1 e 2 aos produtos indicados na alínea b) do n.º 1 do artigo 162.º do presente regulamento.
 
 5. A Comissão pode conceder derrogações aos n.^os^ 1 e 2 em relação a produtos que beneficiem de restituições à exportação no âmbito de acções de ajuda alimentar.
 

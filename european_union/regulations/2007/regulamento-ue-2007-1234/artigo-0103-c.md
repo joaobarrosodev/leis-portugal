@@ -38,7 +38,7 @@ a) Os programas operacionais incluam duas ou mais acções ambientais, ou
 
 b) Pelo menos 10 % das despesas no âmbito dos programas operacionais digam respeito a acções ambientais.
 
-As acções ambientais devem respeitar os requisitos relativos aos pagamentos agro-ambientais previstos no primeiro parágrafo do n.º 3 do artigo 39.º do Regulamento (CE) n.º 1698/2005 do Conselho, de 20 de Setembro de 2005, relativo ao apoio ao desenvolvimento rural pelo Fundo Europeu Agrícola de Desenvolvimento Rural (FEADER) ([^63^](http://publications.europa.eu/resource/cellar/ddb99159-a5c3-4158-8218-83f37f12a137.0018.03/DOC_3#E0063)).
+As acções ambientais devem respeitar os requisitos relativos aos pagamentos agro-ambientais previstos no primeiro parágrafo do n.º 3 do artigo 39.º do Regulamento (CE) n.º 1698/2005 do Conselho, de 20 de Setembro de 2005, relativo ao apoio ao desenvolvimento rural pelo Fundo Europeu Agrícola de Desenvolvimento Rural (FEADER) ([^5^](http://publications.europa.eu/resource/cellar/60104ec3-b40e-11e3-86f9-01aa75ed71a1.0018.03/DOC_2#E0005)).
 
 Quando pelo menos 80 % dos produtores membros de uma organização de produtores estejam sujeitos a um ou mais compromissos agro-ambientais idênticos no âmbito da referida disposição, cada um desses compromissos conta como uma acção ambiental, na acepção da alínea a) do primeiro parágrafo.
 
