@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-01-01 | REGULAMENTO (CE, EURATOM) N. o 1995/2006 |
 | 2007-12-27 | REGULAMENTO (CE) N. o 1525/2007 |
 | 2010-11-29 | REGULAMENTO (UE, EURATOM) N. o 1081/2010 |
+| 2013-12-31 | leis-portugal (ato por identificar) |
