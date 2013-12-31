@@ -257,3 +257,5 @@
 [Artigo 109.º — Norma revogatória](artigo-0109.md)
 
 [Artigo 110.º — Entrada em vigor e produção de efeitos](artigo-0110.md)
+
+[Assinatura](assinatura.md)
