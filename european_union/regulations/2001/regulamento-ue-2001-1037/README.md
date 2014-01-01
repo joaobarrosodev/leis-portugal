@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2001-05-31 | Regulamento (CE) n.° 1037/2001 do Conselho, de 22 de Maio de 2001 |
 | 2005-12-21 | M1 e mais 1 ato |
+| 2014-01-01 | leis-portugal (ato por identificar) |
