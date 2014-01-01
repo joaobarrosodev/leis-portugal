@@ -184,6 +184,8 @@
 
 [Artigo 63.º — Fundamentação da decisão](anexo/artigo-0063.md)
 
+[Artigo 63.º-A — Informação sobre operações realizadas com contingência fiscal](anexo/artigo-0063-a.md)
+
 ### Capítulo II — Efeitos do procedimento de inspecção
 
 [Artigo 64.º — Eficácia vinculativa do relatório](anexo/artigo-0064.md)
