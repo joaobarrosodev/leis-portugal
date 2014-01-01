@@ -58,7 +58,7 @@
 
 [Artigo 15.º — Regime legal aplicável](anexo/artigo-0015.md)
 
-[Artigo 16.º — Reclassificação dos técnicos superiores](anexo/artigo-0016.md)
+[Artigo 16.º — Transição de carreiras](anexo/artigo-0016.md)
 
 #### Secção IV — Do pessoal de administração tributária - GAT
 
