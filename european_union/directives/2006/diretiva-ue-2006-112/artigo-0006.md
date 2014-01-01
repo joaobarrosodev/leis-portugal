@@ -6,7 +6,7 @@ a) Monte Atos;
 
 b) Ilhas Canárias;
 
-c) Departamentos franceses ultramarinos;
+c) Os territórios franceses referidos no artigo 349.º e no artigo 355.º, n.º 1, do Tratado sobre o Funcionamento da União Europeia;
 
 d) Ilhas Åland;
 
