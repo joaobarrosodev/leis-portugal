@@ -4,7 +4,7 @@
 
 ## CAPÍTULO I
 
-### CRIAÇÃO DE UMA REDE COMUNITÁRIA DE INFORMAÇÃO CONTABILÍSTICA AGRÍCOLA
+### CRIAÇÃO DE UMA REDE DE INFORMAÇÃO CONTABILÍSTICA AGRÍCOLA DA UNIÃO
 
 [Artigo 1.º](artigo-0001.md)
 
@@ -14,35 +14,21 @@
 
 ## CAPÍTULO II
 
-### VERIFICAÇÃO DOS RENDIMENTOS NAS EXPLORAÇÕES AGRÍCOLAS
+### DADOS PARA A VERIFICAÇÃO DOS RENDIMENTOS E PARA A ANÁLISE DO FUNCIONAMENTO ECONÓMICO DAS EXPLORAÇÕES AGRÍCOLAS
 
 [Artigo 4.º](artigo-0004.md)
 
 [Artigo 5.º](artigo-0005.md)
+
+[Artigo 5.º-A](artigo-0005-a.md)
+
+[Artigo 5.º-B](artigo-0005-b.md)
 
 [Artigo 6.º](artigo-0006.md)
 
 [Artigo 7.º](artigo-0007.md)
 
 [Artigo 8.º](artigo-0008.md)
-
-[Artigo 9.º](artigo-0009.md)
-
-[Artigo 10.º](artigo-0010.md)
-
-## CAPÍTULO III
-
-### RECOLHA DOS DADOS CONTABILÍSTICOS COM VISTA A ANALISAR O FUNCIONAMENTO ECONÓMICO DE EXPLORAÇÕES AGRÍCOLAS
-
-[Artigo 11.º](artigo-0011.md)
-
-[Artigo 12.º](artigo-0012.md)
-
-[Artigo 13.º](artigo-0013.md)
-
-[Artigo 14.º](artigo-0014.md)
-
-[Artigo 15.º](artigo-0015.md)
 
 ## CAPÍTULO IV
 
@@ -52,9 +38,11 @@
 
 [Artigo 17.º](artigo-0017.md)
 
-[Artigo 18.º](artigo-0018.md)
-
 [Artigo 19.º](artigo-0019.md)
+
+[Artigo 19.º-A](artigo-0019-a.md)
+
+[Artigo 19.º-B](artigo-0019-b.md)
 
 [Artigo 20.º](artigo-0020.md)
 
@@ -62,7 +50,7 @@
 
 ## ANEXO I
 
-### Lista das circunscrições referidas na alínea d) do artigo 2.º
+### Lista das circunscrições da RICA referidas no artigo 2.º, alínea d)
 
 [Bélgica](anexo-i/belgica.md)
 
@@ -126,12 +114,14 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/5465a476-58f5-47e4-9625-910136ab94f0.0018.03/DOC_1#src.E0001)) Parecer emitido em 20 de Outubro de 2009 (ainda não publicado no Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/6ea5c9bb-466c-4353-a01e-06d8d53d4f7e.0018.02/DOC_1#src.E0001)) Parecer emitido em 20 de Outubro de 2009 (ainda não publicado no Jornal Oficial).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/5465a476-58f5-47e4-9625-910136ab94f0.0018.03/DOC_1#src.E0002)) JO 109 de 23.6.1965, p. 1859/65.
+> ([^2^](http://publications.europa.eu/resource/cellar/6ea5c9bb-466c-4353-a01e-06d8d53d4f7e.0018.02/DOC_1#src.E0002)) JO 109 de 23.6.1965, p. 1859/65.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/5465a476-58f5-47e4-9625-910136ab94f0.0018.03/DOC_1#src.E0003)) Ver Anexo II.
+> ([^3^](http://publications.europa.eu/resource/cellar/6ea5c9bb-466c-4353-a01e-06d8d53d4f7e.0018.02/DOC_1#src.E0003)) Ver Anexo II.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/5465a476-58f5-47e4-9625-910136ab94f0.0018.03/DOC_1#src.E0004)) JO L 335 de 13.12.2008, p. 3.
+> ([^4^](http://publications.europa.eu/resource/cellar/6ea5c9bb-466c-4353-a01e-06d8d53d4f7e.0018.02/DOC_1#src.E0004)) JO L 335 de 13.12.2008, p. 3.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/5465a476-58f5-47e4-9625-910136ab94f0.0018.03/DOC_1#src.E0005)) JO L 184 de 17.7.1999, p. 23.
+> ([^5^](http://publications.europa.eu/resource/cellar/6ea5c9bb-466c-4353-a01e-06d8d53d4f7e.0018.02/DOC_1#src.E0005)) JO L 184 de 17.7.1999, p. 23.
+
+> ([^6^](http://publications.europa.eu/resource/cellar/6ea5c9bb-466c-4353-a01e-06d8d53d4f7e.0018.02/DOC_1#src.E0006)) JO L 55 de 28.2.2011, p. 13.

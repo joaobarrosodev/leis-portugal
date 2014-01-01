@@ -1,6 +1,6 @@
 de 30 de Novembro de 2009
 
-que cria uma rede de informação contabilística agrícola sobre os rendimentos e a economia das explorações agrícolas na Comunidade Europeia
+que cria uma rede de informação contabilística agrícola sobre os rendimentos e a economia das explorações agrícolas na União Europeia
 
 (versão codificada)
 
@@ -10,9 +10,9 @@ Tendo em conta o Tratado que institui a Comunidade Económica Europeia, nomeadam
 
 Tendo em conta a proposta da Comissão,
 
-Tendo em conta o parecer do Parlamento Europeu ([^1^](http://publications.europa.eu/resource/cellar/5465a476-58f5-47e4-9625-910136ab94f0.0018.03/DOC_1#E0001)),
+Tendo em conta o parecer do Parlamento Europeu ([^1^](http://publications.europa.eu/resource/cellar/6ea5c9bb-466c-4353-a01e-06d8d53d4f7e.0018.02/DOC_1#E0001)),
 
-(1) O Regulamento n.º 79/65/CEE do Conselho, de 15 de Junho de 1965, que cria uma rede de informação contabilística agrícola sobre os rendimentos e a economia das explorações agrícolas na Comunidade Económica Europeia ([^2^](http://publications.europa.eu/resource/cellar/5465a476-58f5-47e4-9625-910136ab94f0.0018.03/DOC_1#E0002)), foi por várias vezes alterado de modo substancial ([^3^](http://publications.europa.eu/resource/cellar/5465a476-58f5-47e4-9625-910136ab94f0.0018.03/DOC_1#E0003)). Por razões de clareza e racionalidade, deverá proceder-se à codificação do referido regulamento.
+(1) O Regulamento n.º 79/65/CEE do Conselho, de 15 de Junho de 1965, que cria uma rede de informação contabilística agrícola sobre os rendimentos e a economia das explorações agrícolas na Comunidade Económica Europeia ([^2^](http://publications.europa.eu/resource/cellar/6ea5c9bb-466c-4353-a01e-06d8d53d4f7e.0018.02/DOC_1#E0002)), foi por várias vezes alterado de modo substancial ([^3^](http://publications.europa.eu/resource/cellar/6ea5c9bb-466c-4353-a01e-06d8d53d4f7e.0018.02/DOC_1#E0003)). Por razões de clareza e racionalidade, deverá proceder-se à codificação do referido regulamento.
 
 (2) Para o desenvolvimento da política agrícola comum, é necessário dispor de informações objectivas e funcionais nomeadamente sobre os rendimentos nas diversas categorias de explorações agrícolas e sobre o funcionamento económico das explorações que pertencem às categorias que requerem uma atenção particular ao nível da Comunidade.
 
@@ -22,7 +22,7 @@ Tendo em conta o parecer do Parlamento Europeu ([^1^](http://publications.europa
 
 (5) Os objectivos pretendidos só podem ser atingidos por uma rede comunitária de informação contabilística agrícola, a seguir designada «rede de informação», que se apoie nos serviços contabilísticos agrícolas em cada Estado-Membro e que, beneficiando da confiança dos interessados, se baseie na sua participação voluntária.
 
-(6) A fim de obter resultados contabilísticos suficientemente homogéneos a nível comunitário, é conveniente, nomeadamente, distribuir as explorações pelas diferentes circunscrições e pelas diferentes classes de exploração, com base numa estratificação do campo de observação determinado pelo tipologia comunitária das explorações agrícolas definida pelo Regulamento (CE) n.º 1242/2008 da Comissão, de 8 de Dezembro de 2008, que estabelece uma tipologia comunitária das explorações agrícolas ([^4^](http://publications.europa.eu/resource/cellar/5465a476-58f5-47e4-9625-910136ab94f0.0018.03/DOC_1#E0004)).
+(6) A fim de obter resultados contabilísticos suficientemente homogéneos a nível comunitário, é conveniente, nomeadamente, distribuir as explorações pelas diferentes circunscrições e pelas diferentes classes de exploração, com base numa estratificação do campo de observação determinado pelo tipologia comunitária das explorações agrícolas definida pelo Regulamento (CE) n.º 1242/2008 da Comissão, de 8 de Dezembro de 2008, que estabelece uma tipologia comunitária das explorações agrícolas ([^4^](http://publications.europa.eu/resource/cellar/6ea5c9bb-466c-4353-a01e-06d8d53d4f7e.0018.02/DOC_1#E0004)).
 
 (7) As circunscrições da rede de informação deverão ser, tanto quanto possível, idênticas às consideradas para a apresentação de outros dados regionais essenciais para a orientação da política agrícola comum.
 
@@ -44,6 +44,6 @@ Tendo em conta o parecer do Parlamento Europeu ([^1^](http://publications.europa
 
 (16) A rede de informação constitui um instrumento útil, que permite à Comunidade desenvolver a Política Agrícola Comum e que, nesta medida, serve quer os Estados-Membros quer a Comunidade. É conveniente, por conseguinte, que os custos dos sistemas informáticos de que depende a rede, bem como de estudos e actividades de desenvolvimento relativos a outros aspectos da mesma, sejam elegíveis para financiamento comunitário.
 
-(17) As medidas necessárias à execução do presente regulamento deverão ser aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^5^](http://publications.europa.eu/resource/cellar/5465a476-58f5-47e4-9625-910136ab94f0.0018.03/DOC_1#E0005)),
+(17) As medidas necessárias à execução do presente regulamento deverão ser aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^5^](http://publications.europa.eu/resource/cellar/6ea5c9bb-466c-4353-a01e-06d8d53d4f7e.0018.02/DOC_1#E0005)),
 
 APROVOU O PRESENTE REGULAMENTO:

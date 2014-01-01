@@ -2,12 +2,16 @@
 
 Para aplicação do presente regulamento entende-se por:
 
-a) **«Chefe de exploração»**: a pessoa física que assegura a gestão corrente e quotidiana da exploração agrícola;
+a) [**►M3**](http://publications.europa.eu/resource/celex/32013R1318) «agricultor»**◄**: a pessoa física que assegura a gestão corrente e quotidiana da exploração agrícola;
 
-b) **«Classe de explorações»**: no conjunto das explorações agrícolas pertencentes às mesmas classes de orientação técnico-económica e de dimensão económica de exploração, tal como definidas na tipologia comunitária das explorações agrícolas, estabelecida pelo Regulamento (CE) n.º 1242/2008;
+-b) «Exploração»: uma unidade técnico-económica, em conformidade com o uso geral que lhe é dado no âmbito dos inquéritos e recenseamentos agrícolas da União;
 
-c) **«Exploração contabilística»**: qualquer exploração agrícola incluída ou a incluir no âmbito da rede de informação;
+b) «Classe de explorações»: um conjunto de explorações agrícolas pertencentes às mesmas classes de orientação técnico-económica e de dimensão económica de exploração, tal como definidas na tipologia da União relativa às explorações agrícolas;
 
-d) **«Circunscrição»**: território de um Estado-Membro ou parte do território de um Estado-Membro delimitada com vista à escolha das explorações contabilísticas; a lista das circunscrições está estabelecida no anexo I;
+c) «Exploração contabilística»: qualquer exploração agrícola incluída ou a incluir no âmbito da rede de informação;
 
-e) **«Dados contabilísticos»**: qualquer dado técnico, financeiro ou económico que caracterize uma exploração agrícola, resultante de uma contabilidade que compreenda registos sistemáticos e regulares durante o exercício contabilístico.
+d) «Circunscrição da Rede de Informação Contabilística Agrícola» ou «circunscrição da RICA»: o território de um Estado-Membro, ou parte do território de um Estado-Membro, delimitado com vista à escolha das explorações contabilísticas (a lista dessas circunscrições consta do Anexo I);
+
+e) «Dados contabilísticos»: qualquer dado técnico, financeiro ou económico que caracterize uma exploração agrícola, resultante de uma contabilidade que compreenda registos sistemáticos e regulares durante o exercício contabilístico;
+
+f) «Valor da produção-padrão»: o valor-padrão da produção bruta.
