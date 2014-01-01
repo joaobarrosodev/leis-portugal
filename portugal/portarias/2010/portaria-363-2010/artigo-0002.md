@@ -4,21 +4,23 @@
 
 2 - Excluem-se do disposto no número anterior os sujeitos passivos que reúnam algum dos seguintes requisitos:
 
-a) Utilizem software produzido internamente ou por empresa integrada no mesmo grupo económico, do qual sejam detentores dos respetivos direitos de autor;
+a) [Revogada];
 
 b) Tenham tido, no período de tributação anterior, um volume de negócios inferior ou igual a (euro) 100 000;
 
-c) Tenham emitido, no período de tributação anterior, um número de faturas inferior a 1 000 unidades;
+c) [Revogada];
 
-d) Efetuem transmissões de bens através de aparelhos de distribuição automática ou prestações de serviços em que seja habitual a emissão de talão, bilhete de ingresso ou de transporte, senha ou outro documento pré-impresso e ao portador comprovativo do pagamento.
+d) Os documentos emitidos através de aparelhos de distribuição automática ou prestações de serviços em que seja habitual a emissão de talão, bilhete de ingresso ou de transporte, senha ou outro documento pré-impresso e ao portador comprovativo do pagamento.
 
 3 - São ainda obrigados a utilizar programa certificado:
 
-a) Os sujeitos passivos referidos no n.º 1, ainda que abrangidos por qualquer das exclusões constantes das alíneas b) a d) do n.º 2, quando optem, a partir da entrada em vigor da presente portaria, pela utilização de programa informático de faturação;
+a) Os sujeitos passivos referidos no n.º 1, ainda que abrangidos por qualquer das exclusões constantes do número anterior, quando optem, a partir da entrada em vigor da presente portaria, pela utilização de programa informático de faturação;
 
 b) Os sujeitos passivos que utilizem programa de faturação multiempresa.
 
 4 - Para efeitos do disposto no n.º 1, consideram-se também programas de faturação os programas que emitam apenas guias de transporte ou de remessa, que sirvam de documento de transporte, de acordo com o disposto no regime de bens em circulação, aprovado pelo Decreto-Lei n.º 147/2003, de 11 de julho.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 340/2013 - Diário da República n.º 227/2013, Série I de 2013-11-22](https://diariodarepublica.pt/dr/detalhe/portaria/340-2013-503842), em vigor a partir de 2014-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 160/2013 - Diário da República n.º 79/2013, Série I de 2013-04-23](https://diariodarepublica.pt/dr/detalhe/portaria/160-2013-260384), em vigor a partir de 2013-04-28
 

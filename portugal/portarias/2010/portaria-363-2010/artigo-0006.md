@@ -18,6 +18,10 @@ e) A assinatura gerada no documento anterior, do mesmo tipo e série de document
 
 a) Um conjunto de quatro caracteres da assinatura a que se refere o número anterior, correspondentes à 1.ª, 11.ª, 21.ª e 31.ª posições, e separado por hífen;
 
-b) O número do certificado atribuído ao respectivo programa, utilizando para o efeito a expressão «Processado por programa certificado n.º ...», que substitui a prevista no n.º 3 do artigo 8.º do regime de bens em circulação, aprovado pelo Decreto-Lei n.º 147/2003, de 11 de Julho.
+b) O número do certificado atribuído ao respetivo programa, utilizando para o efeito a expressão "Processado por programa certificado n.º...";
+
+c) A identificação única dos documentos, conforme alínea c) do n.º 1 do presente artigo e pontos iii) das alíneas a) e b) do n.º 2 do artigo seguinte.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 340/2013 - Diário da República n.º 227/2013, Série I de 2013-11-22](https://diariodarepublica.pt/dr/detalhe/portaria/340-2013-503842), em vigor a partir de 2014-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 160/2013 - Diário da República n.º 79/2013, Série I de 2013-04-23](https://diariodarepublica.pt/dr/detalhe/portaria/160-2013-260384), em vigor a partir de 2013-04-28
