@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1972-05-05 | Regulamento (CEE) nº 922/72 do Conselho, de 2 de Maio de 1972 |
 | 1974-04-01 | leis-portugal (ato por identificar) |
+| 2014-01-01 | leis-portugal (ato por identificar) |
