@@ -46,20 +46,20 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/8c6b1090-9839-4786-9731-454997cd0611.0018.03/DOC_1#src.E0001)) JO C 211 de 19.8.2008, p. 12.
+> ([^1^](http://publications.europa.eu/resource/cellar/87ed8b50-8177-4741-82aa-8371f953d22e.0018.02/DOC_1#src.E0001)) JO C 211 de 19.8.2008, p. 12.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/8c6b1090-9839-4786-9731-454997cd0611.0018.03/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 16 de Dezembro de 2008 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 8 de Junho de 2009.
+> ([^2^](http://publications.europa.eu/resource/cellar/87ed8b50-8177-4741-82aa-8371f953d22e.0018.02/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 16 de Dezembro de 2008 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 8 de Junho de 2009.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/8c6b1090-9839-4786-9731-454997cd0611.0018.03/DOC_1#src.E0003)) JO L 263 de 9.10.2007, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/87ed8b50-8177-4741-82aa-8371f953d22e.0018.02/DOC_1#src.E0003)) JO L 263 de 9.10.2007, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/8c6b1090-9839-4786-9731-454997cd0611.0018.03/DOC_1#src.E0004)) JO L 242 de 10.9.2002, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/87ed8b50-8177-4741-82aa-8371f953d22e.0018.02/DOC_1#src.E0004)) JO L 242 de 10.9.2002, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/8c6b1090-9839-4786-9731-454997cd0611.0018.03/DOC_1#src.E0005)) JO L 375 de 31.12.1980, p. 46.
+> ([^5^](http://publications.europa.eu/resource/cellar/87ed8b50-8177-4741-82aa-8371f953d22e.0018.02/DOC_1#src.E0005)) JO L 375 de 31.12.1980, p. 46.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/8c6b1090-9839-4786-9731-454997cd0611.0018.03/DOC_1#src.E0006)) JO L 171 de 29.6.2007, p. 1.
+> ([^6^](http://publications.europa.eu/resource/cellar/87ed8b50-8177-4741-82aa-8371f953d22e.0018.02/DOC_1#src.E0006)) JO L 171 de 29.6.2007, p. 1.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/8c6b1090-9839-4786-9731-454997cd0611.0018.03/DOC_1#src.E0007)) Directiva 2005/55/CE do Parlamento Europeu e do Conselho, de 28 de Setembro de 2005, relativa à aproximação das legislações dos Estados-Membros respeitantes às medidas a tomar contra a emissão de gases e partículas poluentes provenientes dos motores de ignição por compressão utilizados em veículos e a emissão de gases poluentes provenientes dos motores de ignição comandada alimentados a gás natural ou a gás de petróleo liquefeito utilizados em veículo (JO L 275 de 20.10.2005, p. 1).
+> ([^7^](http://publications.europa.eu/resource/cellar/87ed8b50-8177-4741-82aa-8371f953d22e.0018.02/DOC_1#src.E0007)) Directiva 2005/55/CE do Parlamento Europeu e do Conselho, de 28 de Setembro de 2005, relativa à aproximação das legislações dos Estados-Membros respeitantes às medidas a tomar contra a emissão de gases e partículas poluentes provenientes dos motores de ignição por compressão utilizados em veículos e a emissão de gases poluentes provenientes dos motores de ignição comandada alimentados a gás natural ou a gás de petróleo liquefeito utilizados em veículo (JO L 275 de 20.10.2005, p. 1).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/8c6b1090-9839-4786-9731-454997cd0611.0018.03/DOC_1#src.E0008)) Directiva 2005/78/CE da Comissão, de 14 de Novembro de 2005, que aplica a Directiva 2005/55/CE e altera os seus anexos I, II, III, IV e VI (JO L 313 de 29.11.2005, p. 1).
+> ([^8^](http://publications.europa.eu/resource/cellar/87ed8b50-8177-4741-82aa-8371f953d22e.0018.02/DOC_1#src.E0008)) Directiva 2005/78/CE da Comissão, de 14 de Novembro de 2005, que aplica a Directiva 2005/55/CE e altera os seus anexos I, II, III, IV e VI (JO L 313 de 29.11.2005, p. 1).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/8c6b1090-9839-4786-9731-454997cd0611.0018.03/DOC_1#src.E0009)) JO L 184 de 17.7.1999, p. 23.
+> ([^9^](http://publications.europa.eu/resource/cellar/87ed8b50-8177-4741-82aa-8371f953d22e.0018.02/DOC_1#src.E0009)) JO L 184 de 17.7.1999, p. 23.
