@@ -14,7 +14,7 @@ a) Prestar um serviço de assistência e fornecer informações sobre a PEI aos 
 
 b) Incentivar a criação de grupos operacionais e prestar informações sobre as oportunidades oferecidas pelas políticas da União;
 
-c) Facilitar a criação de polos e projetos-piloto ou de demonstração que podem incidir nomeadamente sobre: i) o aumento da produtividade, viabilidade económica, sustentabilidade e produção agrícolas e a utilização mais eficiente dos recursos; ii) a inovação ao serviço da bioeconomia; iii) a biodiversidade, os serviços ecossistémicos, a funcionalidade dos solos e a gestão sustentável da água; iv) produtos e serviços inovadores para a cadeia de abastecimento integrada; v) a abertura para novos produtos e oportunidades de mercado para os produtores primários; vi) a qualidade e segurança dos alimentos e um regime alimentar saudável; vii) a redução das perdas pós-colheita e do desperdício de alimentos.
+c) Facilitar a criação de polos e projetos-piloto ou de demonstração que podem incidir nomeadamente sobre:
 
 i) o aumento da produtividade, viabilidade económica, sustentabilidade e produção agrícolas e a utilização mais eficiente dos recursos;
 

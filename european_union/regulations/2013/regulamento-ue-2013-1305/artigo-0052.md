@@ -28,7 +28,7 @@ f) Organizar reuniões e seminários, a nível da União, para pessoas ativament
 
 g) Apoiar as redes nacionais e as iniciativas de cooperação transnacional, bem como o intercâmbio relativo a experiências sobre ações no domínio do desenvolvimento rural com redes em países terceiros;
 
-h) Cabe especificamente aos grupos de ação local: i) criar sinergias com as atividades realizadas, a nível nacional ou regional, ou a ambos os níveis, pelas respetivas redes no que respeita às ações de reforço das capacidades e de intercâmbio de experiências; ii) cooperar com os organismos encarregues da ligação em rede e do apoio técnico para o desenvolvimento local instituídos pelo FEDER, FSE e FEAMP, no que respeita às suas atividades de desenvolvimento local e à cooperação transnacional.
+h) Cabe especificamente aos grupos de ação local:
 
 i) criar sinergias com as atividades realizadas, a nível nacional ou regional, ou a ambos os níveis, pelas respetivas redes no que respeita às ações de reforço das capacidades e de intercâmbio de experiências;
 

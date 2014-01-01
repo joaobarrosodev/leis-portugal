@@ -18,7 +18,7 @@ d) Fomentar a inovação na agricultura, na produção alimentar, nas florestas 
 
 a) As estruturas necessárias ao funcionamento da rede;
 
-b) A preparação e execução de um plano de ação que abranja pelo menos os seguintes elementos: i) atividades relativas à recolha de exemplos de projetos que abrangem todas as prioridades dos programas de desenvolvimento rural, ii) atividades relativas à facilitação dos intercâmbios temáticos e analíticos entre as partes interessadas no desenvolvimento rural, bem como a partilha e divulgação dos resultados, iii) atividades relativas à prestação de formação e fornecimento de ligação em rede destinadas aos grupos de ação local e, em especial, assistência técnica à cooperação interterritorial e transnacional, facilitação da cooperação entre os grupos de ação local e procura de parceiros para a medida referida no artigo 36.º, iv) atividades relativas ao fornecimento de ligação em rede para os conselheiros e serviços de apoio à inovação; v) as atividades relativas à partilha e divulgação dos resultados do acompanhamento e da avaliação; vi) um plano de comunicação que inclua publicidade e informação sobre o programa de desenvolvimento rural em articulação com as autoridades de gestão, bem como atividades de informação e comunicação destinadas ao grande público, vii) a possibilidade de atividades relativas à participação nas atividades dna rede europeia de desenvolvimento rural e à contribuição para essa atividade.
+b) A preparação e execução de um plano de ação que abranja pelo menos os seguintes elementos:
 
 i) atividades relativas à recolha de exemplos de projetos que abrangem todas as prioridades dos programas de desenvolvimento rural,
 

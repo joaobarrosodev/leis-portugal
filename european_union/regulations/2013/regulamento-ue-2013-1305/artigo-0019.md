@@ -2,7 +2,7 @@
 
 1. O apoio concedido no âmbito desta medida abrange:
 
-a) A ajuda ao arranque da atividade destinada: i) a jovens agricultores; ii) a atividades não agrícolas em zonas rurais; iii) ao desenvolvimento de pequenas explorações agrícolas;
+a) A ajuda ao arranque da atividade destinada:
 
 i) a jovens agricultores;
 

@@ -6,7 +6,7 @@ a) Garantir a existência de um sistema eletrónico seguro e adequado, para regi
 
 b) Fornecer à Comissão, até 31 de janeiro e 31 de outubro em cada ano do programa, dados pertinentes dos indicadores sobre as operações selecionadas para financiamento, nomeadamente informações sobre resultados e indicadores financeiros;
 
-c) Assegurar que os beneficiários e outros organismos envolvidos na execução das operações: i) estejam informados das suas obrigações decorrentes da ajuda concedida e mantenham um sistema de contabilidade separado ou uma codificação contabilística adequada para todas as transações referentes à operação; ii) estejam conscientes dos requisitos referentes à apresentação de dados à autoridade de gestão e ao registo das realizações e resultados;
+c) Assegurar que os beneficiários e outros organismos envolvidos na execução das operações:
 
 i) estejam informados das suas obrigações decorrentes da ajuda concedida e mantenham um sistema de contabilidade separado ou uma codificação contabilística adequada para todas as transações referentes à operação;
 

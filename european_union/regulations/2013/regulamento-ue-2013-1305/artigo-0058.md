@@ -10,7 +10,7 @@
 
 5. Os fundos transferidos por um Estado-Membro ao abrigo do artigo 14.º, n.º 2, do Regulamento (UE) n.º 1306/2013 são deduzidos dos montantes atribuídos a esse Estado-Membro nos termos do n.º 4.
 
-6. Os fundos transferidos para o FEADER em aplicação do artigo 7.º, n.º 2, e do artigo 14.º, n.º 1, do Regulamento (UE) n.º 1307/2013 e os fundos transferidos para o FEADER em aplicação dos artigos 10.º-B e 136.º do Regulamento (CE) n.º 73/2009 do Conselho [([^27])](http://publications.europa.eu/resource/cellar/c973adc4-6c03-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntr27-L_2013347PT.01048701-E0027) no respeitante ao ano civil de 2013 devem ser igualmente incluídos na repartição anual referida no n.º 4.
+6. Os fundos transferidos para o FEADER em aplicação do artigo 136.º-A, n.º 1, do Regulamento (CE) n.º 73/2009 e do artigo 7.º, n.º 2, do Regulamento (UE) n.º 1307/2013, e os fundos transferidos para o FEADER em aplicação dos artigos 10.º-B, 136.º e 136.º-B do Regulamento (CE) n.º 73/2009, relativamente aos anos civis de 2013 e 2014, são igualmente incluídos na repartição anual a que se refere o n.º 4 do presente artigo.
 
 7. A fim de ter em conta a evolução relativa à repartição anual referida no n.º 4, incluindo as transferências referidas nos n.^os^ 5 e 6; de proceder a ajustamentos técnicos sem alterar as dotações globais; ou de ter em conta qualquer outra alteração prevista num ato legislativo após a adoção do presente regulamento, a Comissão fica habilitada a adotar atos delegados, nos termos do artigo 83.º, n.º 5, para rever os limites máximos fixados no Anexo I.
 

@@ -2,21 +2,21 @@
 
 1. O apoio concedido no âmbito desta medida abrange os agricultores e agrupamentos de agricultores que participam pela primeira vez em:
 
-a) Regimes de qualidade criados ao abrigo dos seguintes regulamentos e disposições: i) Regulamento (UE) n.º 1151/2012 do Parlamento Europeu e do Conselho [([^18])](http://publications.europa.eu/resource/cellar/c973adc4-6c03-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntr18-L_2013347PT.01048701-E0018); ii) Regulamento (CE) n.º 834/2007 do Conselho [([^19])](http://publications.europa.eu/resource/cellar/c973adc4-6c03-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntr19-L_2013347PT.01048701-E0019); iii) Regulamento (CE) n.º 110/2008 do Parlamento Europeu e do Conselho [([^20])](http://publications.europa.eu/resource/cellar/c973adc4-6c03-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntr20-L_2013347PT.01048701-E0020); iv) Regulamento (CE) n.º 1601/91 do Conselho [([^21])](http://publications.europa.eu/resource/cellar/c973adc4-6c03-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntr21-L_2013347PT.01048701-E0021); v) Parte II, Título II, Capítulo I, Secção 2, do Regulamento (UE) n.º 1308/2013, no que diz respeito aos produtos vitivinícolas;
+a) Regimes de qualidade criados ao abrigo dos seguintes regulamentos e disposições:
 
-i) Regulamento (UE) n.º 1151/2012 do Parlamento Europeu e do Conselho [([^18])](http://publications.europa.eu/resource/cellar/c973adc4-6c03-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntr18-L_2013347PT.01048701-E0018);
+i) Regulamento (UE) n.º 1151/2012 do Parlamento Europeu e do Conselho ([^18^](http://publications.europa.eu/resource/cellar/d527cc58-d1ce-11e3-8cd4-01aa75ed71a1.0016.02/DOC_1#E0018));
 
-ii) Regulamento (CE) n.º 834/2007 do Conselho [([^19])](http://publications.europa.eu/resource/cellar/c973adc4-6c03-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntr19-L_2013347PT.01048701-E0019);
+ii) Regulamento (CE) n.º 834/2007 do Conselho ([^19^](http://publications.europa.eu/resource/cellar/d527cc58-d1ce-11e3-8cd4-01aa75ed71a1.0016.02/DOC_1#E0019));
 
-iii) Regulamento (CE) n.º 110/2008 do Parlamento Europeu e do Conselho [([^20])](http://publications.europa.eu/resource/cellar/c973adc4-6c03-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntr20-L_2013347PT.01048701-E0020);
+iii) Regulamento (CE) n.º 110/2008 do Parlamento Europeu e do Conselho ([^20^](http://publications.europa.eu/resource/cellar/d527cc58-d1ce-11e3-8cd4-01aa75ed71a1.0016.02/DOC_1#E0020));
 
-iv) Regulamento (CE) n.º 1601/91 do Conselho [([^21])](http://publications.europa.eu/resource/cellar/c973adc4-6c03-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntr21-L_2013347PT.01048701-E0021);
+iv) Regulamento (CE) n.º 1601/91 do Conselho ([^21^](http://publications.europa.eu/resource/cellar/d527cc58-d1ce-11e3-8cd4-01aa75ed71a1.0016.02/DOC_1#E0021));
 
 v) Parte II, Título II, Capítulo I, Secção 2, do Regulamento (UE) n.º 1308/2013, no que diz respeito aos produtos vitivinícolas;
 
-b) Regimes de qualidade, nomeadamente regimes de certificação das explorações agrícolas, aplicáveis aos produtos agrícolas, ao algodão ou aos géneros alimentícios que os Estados-Membros reconheçam como cumprindo os seguintes critérios: i) A especificidade do produto final obtido ao abrigo desses regimes decorre de obrigações precisas que garantem qualquer dos seguintes elementos: — as características específicas do produto, — métodos agrícolas ou de produção específicos, ou — uma qualidade do produto final que vai significativamente além das normas comerciais correntes em termos de saúde pública, sanidade animal ou fitossanidade, bem-estar animal ou proteção ambiental; ii) O regime está aberto a todos os produtores; iii) O regime prevê cadernos de especificações obrigatórios, cujo cumprimento é verificado pelas autoridades públicas ou por um organismo de inspeção independente; iv) O regime é transparente e assegura total rastreabilidade dos produtos; ou
+b) Regimes de qualidade, nomeadamente regimes de certificação das explorações agrícolas, aplicáveis aos produtos agrícolas, ao algodão ou aos géneros alimentícios que os Estados-Membros reconheçam como cumprindo os seguintes critérios:
 
-i) A especificidade do produto final obtido ao abrigo desses regimes decorre de obrigações precisas que garantem qualquer dos seguintes elementos: — as características específicas do produto, — métodos agrícolas ou de produção específicos, ou — uma qualidade do produto final que vai significativamente além das normas comerciais correntes em termos de saúde pública, sanidade animal ou fitossanidade, bem-estar animal ou proteção ambiental;
+i) A especificidade do produto final obtido ao abrigo desses regimes decorre de obrigações precisas que garantem qualquer dos seguintes elementos:
 
 — as características específicas do produto,
 
