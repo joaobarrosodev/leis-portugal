@@ -198,7 +198,7 @@
 
 [Artigo 66.º — Interposição do recurso hierárquico](anexo/artigo-0066.md)
 
-[Artigo 67.º — Recurso hierárquico Relações com o recurso contencioso](anexo/artigo-0067.md)
+[Artigo 67.º — Recurso hierárquico - Relações com o recurso contencioso](anexo/artigo-0067.md)
 
 ### Capítulo VI — Do procedimento de reclamação graciosa
 
@@ -221,6 +221,10 @@
 [Artigo 76.º — Recurso hierárquico. Relações com o recurso contencioso](anexo/artigo-0076.md)
 
 [Artigo 77.º — Agravamento da colecta](anexo/artigo-0077.md)
+
+[Artigo 77.º-A — Reclamação graciosa em matéria de classificação pautal, origem ou valor aduaneiro das mercadorias](anexo/artigo-0077-a.md)
+
+[Artigo 77.º-B — Relação com a impugnação judicial](anexo/artigo-0077-b.md)
 
 ### Capítulo VII — Da cobrança
 
@@ -370,7 +374,9 @@
 
 [Artigo 126.º — Notificação da sentença](anexo/artigo-0126.md)
 
-#### Secção VII — Dos incidentes
+#### Secção VII — Da impugnação dos atos de autoliquidação, substituição tributária, pagamentos por conta e dos atos de liquidação com fundamento em classificação pautal, origem ou valor aduaneiro das mercadorias
+
+> Alterado pelo/a Artigo 218.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 
 [Artigo 127.º — Incidentes](anexo/artigo-0127.md)
 
@@ -387,6 +393,8 @@
 [Artigo 132.º — Impugnação em caso de retenção na fonte](anexo/artigo-0132.md)
 
 [Artigo 133.º — Impugnação em caso de pagamento por conta](anexo/artigo-0133.md)
+
+[Artigo 133.º-A — Impugnação com fundamento em matéria de classificação pautal, origem ou valor aduaneiro das mercadorias](anexo/artigo-0133-a.md)
 
 [Artigo 134.º — Objecto da impugnação](anexo/artigo-0134.md)
 

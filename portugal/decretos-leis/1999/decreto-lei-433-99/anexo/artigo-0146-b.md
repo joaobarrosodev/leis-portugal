@@ -10,4 +10,8 @@
 
 5 - As regras dos números precedentes aplicam-se, com as necessárias adaptações, ao recurso previsto no artigo 89.º-A da Lei Geral Tributária.
 
+> Nota: [Acórdão do Tribunal Constitucional n.º 759/2013 - Diário da República n.º 223/2013, Série I de 2013-11-18](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/759-2013-504145) Declara-se com força obrigatória geral a inconstitucionalidade, por violação dos artigos 20.º, n.º 1, em conjugação com o artigo 18.º, n.º 2, ambos da Constituição, da norma constante da parte final do n.º 3 do artigo 146.º-B do Código de Processo e Procedimento Tributário, aprovado pelo Decreto-Lei n.º 433/99, de 26 de outubro, quando aplicável por força do disposto no n.º 8 do artigo 89.º-A da Lei Geral Tributária, na medida em que exclui em absoluto a produção de prova testemunhal, nos casos em que esta é, em geral, admissível.
+
+> Declarada Inconstitucionalidade pelo/a [Acórdão do Tribunal Constitucional n.º 759/2013 - Diário da República n.º 223/2013, Série I de 2013-11-18](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/759-2013-504145), em vigor a partir de 2001-01-01
+
 > Aditado pelo/a Artigo 16.º do/a [Lei n.º 30-G/2000 - Diário da República n.º 299/2000, 3º Suplemento, Série I-A de 2000-12-29](https://diariodarepublica.pt/dr/detalhe/lei/30-g-2000-212015), em vigor a partir de 2001-01-01
