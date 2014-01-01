@@ -4,9 +4,9 @@
 
 a) Prédios rústicos: 0,8%;
 
-b) Prédios urbanos: 0,5 % a 0,8 %;
+b) (Revogada.)
 
-c) Prédios urbanos avaliados, nos termos do CIMI: 0,3 % a 0,5 %.
+c) Prédios urbanos - de 0,3 % a 0,5 %.
 
 2 - Tratando-se de prédios constituídos por parte rústica e urbana, aplica-se ao valor patrimonial tributário de cada parte a respectiva taxa.
 
@@ -43,6 +43,8 @@ c) Não terem sido neles praticadas as operações silvícolas mínimas necessá
 15 - Para efeitos da aplicação da taxa do IMI prevista no n.º 3, a identificação dos prédios ou fracções autónomas em ruínas compete às câmaras municipais e deve ser comunicada à Direcção-Geral dos Impostos, nos termos e prazos referidos no n.º 13.
 
 16 - O disposto no n.º 4 não se aplica aos prédios que sejam propriedade de pessoas singulares.
+
+> Alterado pelo/a Artigo 203.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 
 > Alterado pelo/a Artigo 215.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 

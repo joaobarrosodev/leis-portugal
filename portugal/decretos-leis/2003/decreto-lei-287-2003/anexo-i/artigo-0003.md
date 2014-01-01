@@ -10,8 +10,10 @@ b) Não tendo a afectação indicada na alínea anterior, não se encontrem cons
 
 3 - São ainda prédios rústicos:
 
-a) Os edifícios e construções directamente afectos à produção de rendimentos agrícolas, quando situados nos terrenos referidos nos números anteriores;
+a) Os edifícios e construções diretamente afetos à produção de rendimentos agropecuários, quando situados nos terrenos referidos nos números anteriores;
 
 b) As águas e plantações nas situações a que se refere o n.º 1 do artigo 2.º
 
 4 - Para efeitos do presente Código, consideram-se aglomerados urbanos, além dos situados dentro de perímetros legalmente fixados, os núcleos com um mínimo de 10 fogos servidos por arruamentos de utilização pública, sendo o seu perímetro delimitado por pontos distanciados 50 m do eixo dos arruamentos, no sentido transversal, e 20 m da última edificação, no sentido dos arruamentos.
+
+> Alterado pelo/a Artigo 203.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01

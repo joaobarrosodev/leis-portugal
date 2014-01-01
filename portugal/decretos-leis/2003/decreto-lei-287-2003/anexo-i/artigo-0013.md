@@ -40,11 +40,13 @@ e) À inscrição do valor patrimonial tributário definitivo determinado nos te
 
 4 - As inscrições ou actualizações matriciais devem referir o ano em que tenham sido efectuadas, bem como os elementos que as justifiquem.
 
-5 - Sempre que haja lugar à junção dos elementos referidos nos n.os 2 e 3 do artigo 37.º, têm-se por não entregues as declarações que não sejam por eles acompanhadas.
+5 - Na situação prevista na alínea g) do n.º 1 o prazo para apresentação da declaração é de 30 dias.
 
 6 - Sempre que haja lugar à junção dos elementos referidos nos n.os 2 e 3 do artigo 37.º, têm-se por não entregues as declarações que não sejam por eles acompanhadas.
 
 7 - A Direcção-Geral dos Impostos procede ao pré-preenchimento da declaração a que se refere o n.º 1, quanto disponha dos elementos previstos no artigo 128.º, sem prejuízo da validação a efectuar pelo sujeito passivo.
+
+> Alterado pelo/a Artigo 203.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 
 > Alterado pelo/a Artigo 215.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 
