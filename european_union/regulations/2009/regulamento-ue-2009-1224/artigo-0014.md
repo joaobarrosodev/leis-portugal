@@ -24,7 +24,7 @@ g) Número de operações de pesca.
 
 5. Nas pescarias sujeitas a um regime comunitário de gestão do esforço de pesca, os capitães dos navios de pesca comunitários registam e contabilizam nos seus diários de pesca o tempo passado numa zona indicando:
 
-a) Em relação às artes de arrasto: i) a entrada e saída do porto situado na zona; ii) cada entrada e saída de qualquer zona marítima em que são aplicáveis regras específicas de acesso às águas e aos recursos; iii) as capturas mantidas a bordo por espécie, expressas em quilogramas de peso vivo, no momento da saída da zona ou antes da entrada num porto situado na zona;
+a) Em relação às artes de arrasto:
 
 i) a entrada e saída do porto situado na zona;
 
@@ -32,7 +32,7 @@ ii) cada entrada e saída de qualquer zona marítima em que são aplicáveis reg
 
 iii) as capturas mantidas a bordo por espécie, expressas em quilogramas de peso vivo, no momento da saída da zona ou antes da entrada num porto situado na zona;
 
-b) Em relação às artes fixas: i) a entrada e saída do porto situado na zona; ii) cada entrada e saída de qualquer zona marítima em que são aplicáveis regras específicas de acesso às águas e aos recursos; iii) a data e hora da calagem ou da nova calagem das artes fixas nas zonas em questão; iv) a data e hora da conclusão das operações de pesca com utilização de artes fixas; v) as capturas mantidas a bordo por espécie, expressas em quilogramas de peso vivo, no momento da saída da zona ou antes da entrada num porto situado na zona.
+b) Em relação às artes fixas:
 
 i) a entrada e saída do porto situado na zona;
 

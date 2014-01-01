@@ -13,13 +13,3 @@ b) Os artigos 6.º, 7.º, 14.º, 21.º e 23.º são aplicáveis a partir da data
 c) O artigo 92.º é aplicável seis meses após a entrada em vigor das suas regras de execução.
 
 O presente regulamento é obrigatório em todos os seus elementos e directamente aplicável em todos os Estados-Membros.
-
-Feito em Bruxelas, em 20 de Novembro de 2009.
-
-***Pelo Conselho***
-
-***O Presidente***
-
-**E. ERLANDSSON**
-
----

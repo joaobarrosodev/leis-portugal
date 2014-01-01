@@ -4,7 +4,7 @@
 
 2. Os Estados-Membros garantem que todos os dados registados em conformidade com o presente regulamento sejam exactos, completos e cumpram os prazos fixados para a apresentação dos mesmos, previstos no âmbito da Política Comum das Pescas. Em especial:
 
-a) Os Estados-Membros procedem a controlos cruzados, análises e verificações dos seguintes dados através de algoritmos e mecanismos informáticos automatizados: i) dados do sistema de monitorização dos navios; ii) dados relativos às actividades de pesca, nomeadamente diários de bordo, declarações de desembarque, declarações de transbordo e notificações prévias; iii) dados das declarações de tomada a cargo, de documentos de transporte e de notas de venda; iv) dados das licenças de pesca e das autorizações de pesca; v) dados dos relatórios de inspecção; vi) dados sobre a potência do motor;
+a) Os Estados-Membros procedem a controlos cruzados, análises e verificações dos seguintes dados através de algoritmos e mecanismos informáticos automatizados:
 
 i) dados do sistema de monitorização dos navios;
 
@@ -18,7 +18,7 @@ v) dados dos relatórios de inspecção;
 
 vi) dados sobre a potência do motor;
 
-b) Caso aplicável, os seguintes dados serão também submetidos a controlos cruzados, análise e verificação: i) dados do sistema de detecção dos navios; ii) dados sobre avistamentos; iii) dados relativos a acordos internacionais de pesca; iv) dados sobre entradas e saídas de zonas de pesca, de zonas marítimas em que são aplicáveis regras específicas de acesso às águas e aos recursos, de áreas de regulamentação das organizações regionais de gestão das pescas e de organizações similares e de águas de um país terceiro; v) dados do sistema de identificação automática.
+b) Caso aplicável, os seguintes dados serão também submetidos a controlos cruzados, análise e verificação:
 
 i) dados do sistema de detecção dos navios;
 
