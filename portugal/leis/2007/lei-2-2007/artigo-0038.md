@@ -23,3 +23,5 @@
 11 - É vedada aos municípios, associações de municípios e entidades do sector empresarial local a concessão de empréstimos a entidades públicas ou privadas, salvo nos casos expressamente permitidos por lei.
 
 12 - É vedada aos municípios a celebração de contratos com entidades financeiras com a finalidade de consolidar dívida de curto prazo, bem como a cedência de créditos não vencidos.
+
+> Revogado pelo/a Artigo 91.º do/a [Lei n.º 73/2013 - Diário da República n.º 169/2013, Série I de 2013-09-03](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), em vigor a partir de 2014-01-01

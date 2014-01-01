@@ -27,3 +27,5 @@ iii) 15% na razão directa do número de adultos com mais de 65 anos residentes 
 2 - Tratando-se de uma transferência financeira consignada a um fim específico, caso o município não realize despesa elegível de montante pelo menos igual à verba que lhe foi afecta, no ano subsequente é deduzida à verba a que teria direito ao abrigo do FSM a diferença entre a receita de FSM e a despesa correspondente.
 
 3 - Para efeitos do disposto no número anterior, a contabilidade analítica por centro de custos deve permitir identificar os custos referentes às funções educação, saúde e acção social.
+
+> Revogado pelo/a Artigo 91.º do/a [Lei n.º 73/2013 - Diário da República n.º 169/2013, Série I de 2013-09-03](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), em vigor a partir de 2014-01-01

@@ -15,3 +15,5 @@ c) Proceder à verificação dos valores patrimoniais do município, ou por ele 
 d) Remeter semestralmente ao órgão deliberativo do município ou da entidade associativa municipal, consoante o caso, informação sobre a respectiva situação económica e financeira;
 
 e) Emitir parecer sobre as contas do exercício, nomeadamente sobre a execução orçamental, o balanço e a demonstração de resultados consolidados e anexos às demonstrações financeiras exigidas por lei ou determinados pela assembleia municipal.
+
+> Revogado pelo/a Artigo 91.º do/a [Lei n.º 73/2013 - Diário da República n.º 169/2013, Série I de 2013-09-03](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), em vigor a partir de 2014-01-01

@@ -36,4 +36,6 @@ em que N(índice i) é a população residente no município i, IDO(índice i) �
 
 13 - Para efeitos de cálculo do índice de compensação fiscal (ICF), a colecta do IMI a considerar é a que resultaria se a liquidação tivesse tido por base as taxas iguais aos valores médios dos intervalos previstos no código do IMI.
 
+> Revogado pelo/a Artigo 91.º do/a [Lei n.º 73/2013 - Diário da República n.º 169/2013, Série I de 2013-09-03](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), em vigor a partir de 2014-01-01
+
 > Alterado pelo/a Artigo 32.º do/a [Lei n.º 3-B/2010 - Diário da República n.º 82/2010, 1º Suplemento, Série I de 2010-04-28](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), em vigor a partir de 2010-04-29

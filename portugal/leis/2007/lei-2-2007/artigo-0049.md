@@ -21,3 +21,5 @@ a) Os planos de actividades e os relatórios de actividades dos últimos dois an
 b) Os planos plurianuais de investimentos e os orçamentos, bem como os relatórios de gestão, os balanços e a demonstração de resultados, inclusivamente os consolidados, os mapas de execução orçamental e os anexos às demonstrações financeiras, dos últimos dois anos;
 
 c) Os dados relativos à execução anual dos planos plurianuais.
+
+> Revogado pelo/a Artigo 91.º do/a [Lei n.º 73/2013 - Diário da República n.º 169/2013, Série I de 2013-09-03](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), em vigor a partir de 2014-01-01

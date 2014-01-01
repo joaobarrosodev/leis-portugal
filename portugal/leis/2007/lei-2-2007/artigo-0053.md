@@ -13,3 +13,5 @@
 6 - A revisão intercalar do programa plurianual de transferência de competências não pode determinar um aumento da despesa pública global prevista na programação inicial para o ano da revisão.
 
 7 - Sem prejuízo do disposto nos números anteriores, podem ser transferidas competências por diploma avulso, com carácter transitório, desde que sejam acompanhadas dos recursos financeiros adequados e integradas no programa plurianual de transferência de competências na revisão intercalar seguinte.
+
+> Revogado pelo/a Artigo 91.º do/a [Lei n.º 73/2013 - Diário da República n.º 169/2013, Série I de 2013-09-03](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), em vigor a partir de 2014-01-01

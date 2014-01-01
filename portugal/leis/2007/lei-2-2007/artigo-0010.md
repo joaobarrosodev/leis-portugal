@@ -26,4 +26,8 @@ l) O produto de empréstimos, incluindo os resultantes da emissão de obrigaçõ
 
 m) Outras receitas estabelecidas por lei ou regulamento a favor dos municípios.
 
+> Nota: [Artigo 81.º, Lei n.º 73/2013 - Diário da República n.º 169/2013, Série I de 2013-09-03](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528) A alínea a) do presente artigo, mantém-se, relativamente ao imposto municipal sobre a transmissão onerosa de imóveis, em vigor até 31 de dezembro de 2017.
+
+> Revogado pelo/a Artigo 91.º do/a [Lei n.º 73/2013 - Diário da República n.º 169/2013, Série I de 2013-09-03](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), em vigor a partir de 2014-01-01
+
 > Alterado pelo/a Artigo 6.º do/a [Lei n.º 22-A/2007 - Diário da República n.º 124/2007, 1º Suplemento, Série I de 2007-06-29](https://diariodarepublica.pt/dr/detalhe/lei/22-a-2007-226204), em vigor a partir de 2007-07-01

@@ -11,3 +11,5 @@ b) Pela exclusão das dívidas contraídas para desenvolvimento de actividades d
 c) Pela concessão de isenções e benefícios fiscais, relativos a impostos a cuja receita os municípios têm direito, a contribuintes que prossigam as suas actividades de acordo com padrões de qualidade ambiental e urbanística;
 
 d) Pela utilização de instrumentos tributários orientados para a promoção de finalidades sociais e de qualidade urbanística, territorial e ambiental, designadamente taxas.
+
+> Revogado pelo/a Artigo 91.º do/a [Lei n.º 73/2013 - Diário da República n.º 169/2013, Série I de 2013-09-03](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), em vigor a partir de 2014-01-01

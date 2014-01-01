@@ -17,3 +17,5 @@
 8 - Quando o endividamento a fornecedores não cumpra o disposto no número anterior o montante da dívida deve ser reduzido, em cada ano subsequente, em 10%, até que o limite se encontre cumprido.
 
 9 - No caso previsto no número anterior, compete ao órgão executivo elaborar plano de redução da dívida até ao limite de endividamento previsto no n.º 6 e apresentá-lo à assembleia de freguesia para a aprovação.
+
+> Revogado pelo/a Artigo 91.º do/a [Lei n.º 73/2013 - Diário da República n.º 169/2013, Série I de 2013-09-03](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), em vigor a partir de 2014-01-01

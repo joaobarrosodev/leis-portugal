@@ -15,3 +15,5 @@
 7 - Excluem-se do disposto do número anterior as isenções automáticas e as que decorram de obrigações de direito internacional a que o Estado Português esteja vinculado.
 
 8 - Os municípios devem ter acesso à respectiva informação desagregada respeitante à despesa fiscal adveniente da concessão de benefícios fiscais relativos aos impostos municipais constantes da alínea a) do artigo 10.º da presente lei.
+
+> Revogado pelo/a Artigo 91.º do/a [Lei n.º 73/2013 - Diário da República n.º 169/2013, Série I de 2013-09-03](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), em vigor a partir de 2014-01-01

@@ -13,3 +13,5 @@ d) Concessão de isenções e benefícios fiscais, nos termos do n.º 2 do artig
 e) Compensação pela concessão de benefícios fiscais relativos a impostos e outros tributos a cuja receita tenham direito, por parte do Governo, nos termos do n.º 4 do artigo 12.º;
 
 f) Outros poderes previstos em legislação tributária.
+
+> Revogado pelo/a Artigo 91.º do/a [Lei n.º 73/2013 - Diário da República n.º 169/2013, Série I de 2013-09-03](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), em vigor a partir de 2014-01-01

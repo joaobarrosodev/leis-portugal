@@ -4,6 +4,8 @@
 
 ## Título I — Objecto e princípios fundamentais
 
+> Revogado pelo/a Artigo 91.º do/a [Lei n.º 73/2013 - Diário da República n.º 169/2013, Série I de 2013-09-03](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), em vigor a partir de 2014-01-01
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Princípio da coerência](artigo-0002.md)
@@ -24,7 +26,11 @@
 
 ## Título II — Receitas das autarquias locais
 
+> Revogado pelo/a Artigo 91.º do/a [Lei n.º 73/2013 - Diário da República n.º 169/2013, Série I de 2013-09-03](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), em vigor a partir de 2014-01-01
+
 ### Capítulo I — Receitas dos municípios
+
+> Revogado pelo/a Artigo 91.º do/a [Lei n.º 73/2013 - Diário da República n.º 169/2013, Série I de 2013-09-03](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), em vigor a partir de 2014-01-01
 
 [Artigo 10.º — Receitas municipais](artigo-0010.md)
 
@@ -42,11 +48,15 @@
 
 ### Capítulo II — Receitas das freguesias
 
+> Revogado pelo/a Artigo 91.º do/a [Lei n.º 73/2013 - Diário da República n.º 169/2013, Série I de 2013-09-03](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), em vigor a partir de 2014-01-01
+
 [Artigo 17.º — Receitas das freguesias](artigo-0017.md)
 
 [Artigo 18.º — Taxas das freguesias](artigo-0018.md)
 
 ## Título III — Repartição de recursos públicos entre o Estado e as autarquias locais
+
+> Revogado pelo/a Artigo 91.º do/a [Lei n.º 73/2013 - Diário da República n.º 169/2013, Série I de 2013-09-03](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), em vigor a partir de 2014-01-01
 
 [Artigo 19.º — Repartição de recursos públicos entre o Estado e os municípios](artigo-0019.md)
 
@@ -82,6 +92,8 @@
 
 ## Título IV — Endividamento autárquico
 
+> Revogado pelo/a Artigo 91.º do/a [Lei n.º 73/2013 - Diário da República n.º 169/2013, Série I de 2013-09-03](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), em vigor a partir de 2014-01-01
+
 [Artigo 35.º — Princípios orientadores](artigo-0035.md)
 
 [Artigo 36.º — Conceito de endividamento líquido municipal](artigo-0036.md)
@@ -104,6 +116,8 @@
 
 ## Título V — Contabilidade, prestação e auditoria externa das contas
 
+> Revogado pelo/a Artigo 91.º do/a [Lei n.º 73/2013 - Diário da República n.º 169/2013, Série I de 2013-09-03](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), em vigor a partir de 2014-01-01
+
 [Artigo 45.º — Contabilidade](artigo-0045.md)
 
 [Artigo 46.º — Consolidação de contas](artigo-0046.md)
@@ -120,6 +134,8 @@
 
 ## Título VI — Transferência de atribuições e competências
 
+> Revogado pelo/a Artigo 91.º do/a [Lei n.º 73/2013 - Diário da República n.º 169/2013, Série I de 2013-09-03](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), em vigor a partir de 2014-01-01
+
 [Artigo 52.º — Transferência de atribuições e competências](artigo-0052.md)
 
 [Artigo 53.º — Financiamento de novas competências](artigo-0053.md)
@@ -127,6 +143,8 @@
 [Artigo 54.º — Programas de parceria pública](artigo-0054.md)
 
 ## Título VII — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 91.º do/a [Lei n.º 73/2013 - Diário da República n.º 169/2013, Série I de 2013-09-03](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), em vigor a partir de 2014-01-01
 
 [Artigo 55.º — Coimas](artigo-0055.md)
 

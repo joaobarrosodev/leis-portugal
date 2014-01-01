@@ -15,3 +15,5 @@
 7 - A informação referida no número anterior é disponibilizada através da Internet e actualizada mensalmente, tendo cada município acesso apenas à informação relativa à sua situação financeira.
 
 8 - São devidos juros de mora por parte da administração central, nos casos de atrasos nas transferências para os municípios de receitas tributárias que lhes sejam próprias.
+
+> Revogado pelo/a Artigo 91.º do/a [Lei n.º 73/2013 - Diário da República n.º 169/2013, Série I de 2013-09-03](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), em vigor a partir de 2014-01-01

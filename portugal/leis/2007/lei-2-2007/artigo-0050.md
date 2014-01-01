@@ -19,3 +19,5 @@ c) Fundamentação de eventuais aumentos de despesa com pessoal, que não result
 6 - A informação a prestar nos termos dos números anteriores deve ser remetida por ficheiro constante da aplicação informática definida e fornecida pelas Direcções-Gerais do Orçamento e das Autarquias Locais.
 
 7 - Em caso de incumprimento, por parte dos municípios, dos deveres de informação previstos no presente artigo, bem como dos respectivos prazos, são retidos 10% do duodécimo das transferências correntes do FGM.
+
+> Revogado pelo/a Artigo 91.º do/a [Lei n.º 73/2013 - Diário da República n.º 169/2013, Série I de 2013-09-03](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), em vigor a partir de 2014-01-01

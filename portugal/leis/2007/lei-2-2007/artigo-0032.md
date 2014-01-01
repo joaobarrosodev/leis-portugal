@@ -27,3 +27,5 @@ d) 15% na razão directa da área.
 6 - A participação de cada freguesia no FFF não pode sofrer um acréscimo superior a 5% da participação relativa às transferências financeiras do ano anterior.
 
 7 - A compensação necessária para assegurar o montante mínimo previsto no n.º 4 efectua-se mediante dedução proporcional à diferença entre as transferências previstas e os montantes mínimos garantidos para as freguesias que tenham transferências superiores aos montantes mínimos a que teriam direito.
+
+> Revogado pelo/a Artigo 91.º do/a [Lei n.º 73/2013 - Diário da República n.º 169/2013, Série I de 2013-09-03](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), em vigor a partir de 2014-01-01

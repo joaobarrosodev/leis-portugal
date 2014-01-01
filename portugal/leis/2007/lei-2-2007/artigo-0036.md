@@ -12,4 +12,6 @@ b) O endividamento líquido e os empréstimos das entidades que integram o secto
 
 4 - O montante de empréstimos das associações de freguesias releva igualmente para os limites estabelecidos na presente lei para os empréstimos das respectivas freguesias.
 
+> Revogado pelo/a Artigo 91.º do/a [Lei n.º 73/2013 - Diário da República n.º 169/2013, Série I de 2013-09-03](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), em vigor a partir de 2014-01-01
+
 > Alterado pelo/a Artigo 29.º do/a [Lei n.º 67-A/2007 - Diário da República n.º 251/2007, 1º Suplemento, Série I de 2007-12-31](https://diariodarepublica.pt/dr/detalhe/lei/67-a-2007-529450), em vigor a partir de 2008-01-01

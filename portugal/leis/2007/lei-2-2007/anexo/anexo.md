@@ -67,3 +67,5 @@ I SA = índice de existência de saneamento básico na UA, obtido de acordo com 
 I SA = P SA/P t x 100
 
 sendo P SA = população residente com instalações sanitárias com retrete (privativa ou não privativa) ligada a um qualquer tipo de sistema público de drenagem de águas residuais, particular ou outro tipo de saneamento.
+
+> Revogado pelo/a Artigo 91.º do/a [Lei n.º 73/2013 - Diário da República n.º 169/2013, Série I de 2013-09-03](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), em vigor a partir de 2014-01-01

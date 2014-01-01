@@ -13,3 +13,5 @@
 6 - Podem excepcionar-se do disposto no n.º 2 os empréstimos e as amortizações destinados exclusivamente ao financiamento de projectos com comparticipação de fundos comunitários, desde que o montante máximo do crédito não exceda 75% do montante da participação pública nacional necessária para a execução dos projectos co-financiados pelo Fundo Europeu de Desenvolvimento Regional (FEDER) ou pelo Fundo de Coesão, os quais devem ser autorizados por despacho do Ministro das Finanças, devendo ser tido em consideração o nível existente de endividamento global das autarquias locais.
 
 7 - São igualmente excepcionados do limite previsto no n.º 2 os empréstimos e as amortizações destinados ao financiamento de investimentos na recuperação de infra-estruturas municipais afectadas por situações de calamidade pública.
+
+> Revogado pelo/a Artigo 91.º do/a [Lei n.º 73/2013 - Diário da República n.º 169/2013, Série I de 2013-09-03](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), em vigor a partir de 2014-01-01

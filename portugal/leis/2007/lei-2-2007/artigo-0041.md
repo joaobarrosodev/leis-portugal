@@ -39,3 +39,5 @@ b) A aquisição de bens e serviços ou adjudicação de empreitadas de valor su
 8 - O incumprimento das obrigações de comunicação previstas neste artigo, bem como os desvios relativamente aos objectivos definidos no plano de reequilíbrio, determina a retenção de 20% do duodécimo das transferências do FEF até à regularização da situação.
 
 9 - O despacho conjunto referido no n.º 4 e o plano de reequilíbrio financeiro são publicados na 2.ª série do Diário da República.
+
+> Revogado pelo/a Artigo 91.º do/a [Lei n.º 73/2013 - Diário da República n.º 169/2013, Série I de 2013-09-03](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), em vigor a partir de 2014-01-01

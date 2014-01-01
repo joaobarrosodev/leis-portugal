@@ -7,3 +7,5 @@
 3 - Até 2009, da aplicação dos critérios de repartição do FEF previstos no artigo 21.º não pode resultar uma redução do montante global das transferências para os municípios com mais de 50% de área afecta à Rede Natura 2000 e de área protegida.
 
 4 - O disposto na alínea d) do n.º 1 do artigo 26.º não é aplicável em 2007.
+
+> Revogado pelo/a Artigo 91.º do/a [Lei n.º 73/2013 - Diário da República n.º 169/2013, Série I de 2013-09-03](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), em vigor a partir de 2014-01-01

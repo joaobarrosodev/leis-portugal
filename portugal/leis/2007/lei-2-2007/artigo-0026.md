@@ -25,3 +25,5 @@ e) De 40001 a 80000 habitantes - 0,75;
 f) Mais de 80000 habitantes - 1.
 
 3 - Os elementos e os indicadores para aplicação dos critérios referidos nos números anteriores devem ser comunicados, de forma discriminada, à Assembleia da República, juntamente com a proposta de Lei do Orçamento do Estado.
+
+> Revogado pelo/a Artigo 91.º do/a [Lei n.º 73/2013 - Diário da República n.º 169/2013, Série I de 2013-09-03](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), em vigor a partir de 2014-01-01

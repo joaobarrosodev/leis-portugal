@@ -36,4 +36,6 @@ c) Valorizações remuneratórias dos trabalhadores em funções públicas e out
 
 9 - Ao incumprimento das medidas e dos deveres a que se referem os números anteriores é aplicável o disposto no n.º 7 do artigo 50.º da presente lei e no n.º 3 do artigo 92.º da lei de enquadramento orçamental, aprovada pela Lei n.º 91/2001, de 20 de Agosto, alterada e republicada pela Lei n.º 52/2011, de 13 de Outubro.
 
+> Revogado pelo/a Artigo 91.º do/a [Lei n.º 73/2013 - Diário da República n.º 169/2013, Série I de 2013-09-03](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), em vigor a partir de 2014-01-01
+
 > Alterado pelo/a Artigo 57.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01

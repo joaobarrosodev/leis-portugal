@@ -9,3 +9,5 @@
 4 - As posturas e regulamentos referidos nos números anteriores não podem entrar em vigor antes de decorridos 15 dias sobre a sua publicação, nos termos legais.
 
 5 - A competência para determinar a instrução dos processos de contra-ordenação e para a aplicação das coimas pertence ao presidente dos órgãos executivos dos municípios e das freguesias, podendo ser delegada em qualquer dos restantes membros.
+
+> Revogado pelo/a Artigo 91.º do/a [Lei n.º 73/2013 - Diário da República n.º 169/2013, Série I de 2013-09-03](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), em vigor a partir de 2014-01-01

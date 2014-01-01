@@ -19,3 +19,5 @@ b) No que respeita ao IVA, a receita consignada, de carácter excepcional ou tem
 4 - Para efeitos do disposto na alínea c) do n.º 1, considera-se como domicílio fiscal o do sujeito passivo identificado em primeiro lugar na respectiva declaração de rendimentos.
 
 > Nota: [Artigo 262.º, Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448) Para efeitos do disposto na alínea c) do n.º 1 do presente artigo, a participação variável de 5 % no IRS a favor das autarquias locais das regiões autónomas é deduzida à receita de IRS cobrada na respetiva região autónoma, devendo o Estado proceder diretamente à sua entrega às autarquias locais.
+
+> Revogado pelo/a Artigo 91.º do/a [Lei n.º 73/2013 - Diário da República n.º 169/2013, Série I de 2013-09-03](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), em vigor a partir de 2014-01-01

@@ -9,3 +9,5 @@ a) Os empréstimos e os encargos com empréstimos anteriormente contraídos ao a
 b) Os empréstimos e os encargos com empréstimos a contrair para a conclusão dos programas especiais de realojamento (PER) cujos acordos de adesão tenham sido celebrados até 1995;
 
 c) As dívidas dos municípios às empresas concessionárias do serviço de distribuição de energia eléctrica em baixa tensão, consolidadas até 31 de Dezembro de 1988.
+
+> Revogado pelo/a Artigo 91.º do/a [Lei n.º 73/2013 - Diário da República n.º 169/2013, Série I de 2013-09-03](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), em vigor a partir de 2014-01-01

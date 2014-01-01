@@ -22,4 +22,6 @@
 
 11 - O produto da derrama paga é transferido para os municípios até ao último dia útil do mês seguinte ao do respectivo apuramento pela Direcção-Geral dos Impostos.
 
+> Revogado pelo/a Artigo 91.º do/a [Lei n.º 73/2013 - Diário da República n.º 169/2013, Série I de 2013-09-03](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), em vigor a partir de 2014-01-01
+
 > Alterado pelo/a Artigo 57.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01

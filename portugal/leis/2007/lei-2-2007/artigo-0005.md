@@ -7,3 +7,5 @@
 3 - Tendo em vista assegurar a coordenação efectiva entre as finanças do Estado e as finanças das autarquias locais, a Lei do Orçamento do Estado pode definir limites máximos ao endividamento municipal diferentes daqueles que se encontram estabelecidos na presente lei.
 
 4 - A violação do limite de endividamento líquido previsto para cada município no n.º 1 do artigo 37.º origina uma redução no mesmo montante das transferências orçamentais devidas no ano subsequente pelo subsector Estado, o qual é afecto ao Fundo de Regularização Municipal, nos termos do artigo 42.º da presente lei.
+
+> Revogado pelo/a Artigo 91.º do/a [Lei n.º 73/2013 - Diário da República n.º 169/2013, Série I de 2013-09-03](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), em vigor a partir de 2014-01-01

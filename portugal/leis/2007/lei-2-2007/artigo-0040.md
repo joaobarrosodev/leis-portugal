@@ -25,3 +25,5 @@ b) A impossibilidade de acesso à cooperação técnica e financeira com a admin
 6 - Os empréstimos para saneamento financeiro não podem ter um prazo superior a 12 anos e um período máximo de diferimento de 3 anos.
 
 7 - Durante o período de vigência do contrato, a apresentação anual de contas à assembleia municipal inclui, em anexo ao balanço, a demonstração do cumprimento do plano de saneamento financeiro.
+
+> Revogado pelo/a Artigo 91.º do/a [Lei n.º 73/2013 - Diário da República n.º 169/2013, Série I de 2013-09-03](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), em vigor a partir de 2014-01-01

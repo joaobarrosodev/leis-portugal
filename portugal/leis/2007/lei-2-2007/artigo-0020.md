@@ -13,3 +13,5 @@
 6 - Para efeitos do disposto no presente artigo, considera-se como domicílio fiscal o do sujeito passivo identificado em primeiro lugar na respectiva declaração de rendimentos.
 
 7 - O produto da participação variável no IRS é transferido para os municípios até ao último dia útil do mês seguinte ao do respectivo apuramento pela Direcção-Geral dos Impostos.
+
+> Revogado pelo/a Artigo 91.º do/a [Lei n.º 73/2013 - Diário da República n.º 169/2013, Série I de 2013-09-03](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), em vigor a partir de 2014-01-01

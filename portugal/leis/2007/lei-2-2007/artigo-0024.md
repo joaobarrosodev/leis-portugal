@@ -21,3 +21,5 @@ g) As despesas de funcionamento de creches, jardins de infância e lares ou cent
 h) As despesas de funcionamento de programas de acção social de âmbito municipal no domínio do combate à toxicodependência e da inclusão social.
 
 3 - As despesas de funcionamento previstas no número anterior podem, na parte aplicável, integrar a aplicação de programas municipais de promoção da igualdade de género, nomeadamente na perspectiva integrada da promoção da conciliação da vida profissional e familiar, da inclusão social e da protecção das vítimas de violência.
+
+> Revogado pelo/a Artigo 91.º do/a [Lei n.º 73/2013 - Diário da República n.º 169/2013, Série I de 2013-09-03](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), em vigor a partir de 2014-01-01
