@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2006-08-15 | Regulamento (CE) n. o 1198/2006 do Conselho, de 27 de Julho de 2006 |
 | 2013-07-01 | REGULAMENTO (UE) N. o 387/2012 e mais 1 ato |
+| 2014-01-01 | leis-portugal (ato por identificar) |
