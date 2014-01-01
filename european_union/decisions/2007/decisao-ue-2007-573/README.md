@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2010-06-17 | DECISÃO N. o 458/2010/UE |
 | 2012-03-31 | DECISÃO N. o 281/2012/UE |
 | 2013-03-23 | DECISÃO N. o 258/2013/UE |
+| 2014-01-01 | leis-portugal (ato por identificar) |
