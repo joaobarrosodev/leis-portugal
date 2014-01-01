@@ -20,13 +20,27 @@ As taxas devidas pela utilização de frequências, nos termos do n.º 3 do arti
 
 (ver documento original)
 
-1.2.3 - Serviço móvel terrestre - sistema de comunicações ferroviárias (GSM -R):
-
-Taxa aplicável por «área de serviço» e por mega-hertz:
+1.2.3 - Serviço móvel terrestre - sistema de comunicações ferroviárias (GSM-R): taxa aplicável por 'área de serviço' e por megahertz:
 
 (ver documento original)
 
-Na atribuição de espectro para o estabelecimento de novas redes de radiocomunicações, o valor da taxa aplicável tem uma redução de 50 % nos primeiros três anos de vigência da licença radioelétrica.
+Onde:
+
+A é a área de serviço, em quilómetros quadrados, calculada pela seguinte expressão:
+
+A = L*10
+
+em que:
+
+L representa o comprimento (extensão) em quilómetros da rede ferroviária nacional, atualmente com 2600 km;
+
+10 representa o valor de referência, em quilómetros, que se assume como a largura do corredor associado à ferrovia, igual à distância típica média entre estações de base da rede, implantadas ao longo da mesma;
+
+S representa a área do território nacional: 92 002 km2;
+
+Fr representa a taxa de referência por megahertz ((euro) 82 000/MHz).
+
+Na atribuição de espectro para o estabelecimento de novas redes de radiocomunicações, o valor da taxa aplicável tem uma redução de 50% nos primeiros três anos de vigência da licença radioelétrica.
 
 1.2.4 - Serviço móvel terrestre - redes privativas:
 
@@ -221,6 +235,8 @@ Taxa aplicável, por estação, para telecomando, telemedida, telealarme, transm
 1.8 - Taxas aplicáveis ao sistema de transmissão de dados em radiodifusão (RDS) - para a instalação e operação do RDS, nos termos do n.º 1 do artigo 8.º do Decreto-Lei n.º 272/98, de 2 de setembro, aplicam-se as seguintes taxas:
 
 (ver documento original)
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 378-D/2013 - Diário da República n.º 253/2013, 3º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/portaria/378-d-2013-164422), em vigor a partir de 2014-01-01
 
 > Alterado pelo/a Artigo 4.º do/a [Portaria n.º 296-A/2013 - Diário da República n.º 190/2013, 1º Suplemento, Série I de 2013-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/296-a-2013-244541), em vigor a partir de 2013-10-03
 
