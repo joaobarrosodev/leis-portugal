@@ -32,7 +32,7 @@ n) Os valores efectivamente devidos a título de despesas de representação des
 
 o) As gratificações, pelo valor total atribuído, devidas por força do contrato ou das normas que o regem, ainda que a sua atribuição esteja condicionada aos bons serviços dos trabalhadores, bem como as que, pela sua importância e carácter regular e permanente, devam, segundo os usos, considerar-se como elemento integrante da remuneração;
 
-p) As importâncias atribuídas a título de ajudas de custo, abonos de viagem, despesas de transporte e outras equivalentes;
+p) As importâncias atribuídas a título de ajudas de custo, abonos de viagem, despesas de transporte e outras equivalentes, na parte em que excedam os limites legais ou quando não sejam observados os pressupostos da sua atribuição aos servidores do Estado;
 
 q) Os abonos para falhas;
 
@@ -52,10 +52,12 @@ z) As importâncias auferidas pela utilização de automóvel próprio em servi�
 
 aa) As prestações relacionadas com o desempenho obtido pela empresa quando, quer no respectivo título atributivo quer pela sua atribuição regular e permanente, revistam carácter estável independentemente da variabilidade do seu montante.
 
-3 - As prestações a que se referem as alíneas l), p), q), u), v) e z) do número anterior estão sujeitas a incidência contributiva, nos mesmos termos previstos no Código do Imposto sobre o Rendimento das Pessoas Singulares.
+3 - As prestações a que se referem as alíneas l), q), u), v) e z) do número anterior estão sujeitas a incidência contributiva, nos mesmos termos previstos no Código do Imposto sobre o Rendimento das Pessoas Singulares.
 
 4 - Para as prestações a que se referem as alíneas p), q), v) e z) do número anterior, o limite previsto no Código do Imposto sobre o Rendimento das Pessoas Singulares pode ser acrescido até 50 %, desde que o acréscimo resulte de aplicação, de forma geral por parte da entidade empregadora, de instrumento de regulação colectiva de trabalho.
 
 5 - Constituem base de incidência contributiva, além das prestações a que se referem os números anteriores, todas as que sejam atribuídas ao trabalhador, com carácter de regularidade, em dinheiro ou em espécie, directa ou indirectamente como contrapartida da prestação do trabalho.
+
+> Alterado pelo/a Artigo 171.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 
 > Alterado pelo/a Artigo 69.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, Suplemento n.º 1, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01

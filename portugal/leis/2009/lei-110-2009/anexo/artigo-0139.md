@@ -4,7 +4,7 @@
 
 a) Os advogados e os solicitadores que, em função do exercício da sua actividade profissional, estejam integrados obrigatoriamente no âmbito pessoal da respectiva Caixa de Previdência, mesmo quando a actividade em causa seja exercida na qualidade de sócios ou membros das sociedades referidas na alínea b) do artigo 133.º;
 
-b) Os titulares de direitos sobre explorações agrícolas ou equiparadas, ainda que nelas desenvolvam alguma actividade, desde que da área, do tipo e da organização da exploração se deva concluir que os produtos se destinam predominantemente ao consumo dos seus titulares e dos respectivos agregados familiares;
+b) Os titulares de direitos sobre explorações agrícolas ou equiparadas, ainda que nelas desenvolvam alguma atividade, desde que da área, do tipo e da organização da exploração se deva concluir que os produtos se destinam predominantemente ao consumo dos seus titulares e dos respetivos agregados familiares e os rendimentos de atividade não ultrapassem o montante anual de quatro vezes o valor do IAS;
 
 c) Os trabalhadores que exerçam em Portugal, com carácter temporário, actividade por conta própria e que provem o seu enquadramento em regime de protecção social obrigatório de outro país.
 
@@ -12,8 +12,14 @@ d) Os proprietários de embarcações de pesca local e costeira, que integrem o 
 
 e) Os apanhadores de espécies marinhas e os pescadores apeados.
 
+f) Os titulares de rendimentos da categoria B resultantes exclusivamente da produção de eletricidade por intermédio de unidades de microprodução, quando estes rendimentos sejam excluídos de tributação em IRS, nos termos previstos no regime jurídico próprio;
+
+g) Os agricultores que recebam subsídios ou subvenções no âmbito da Política Agrícola Comum (PAC) de montante anual inferior a quatro vezes o valor do IAS e que não tenham quaisquer outros rendimentos suscetíveis de os enquadrar no regime dos trabalhadores independentes.
+
 2 - Para efeitos da exclusão prevista na alínea c) do número anterior apenas relevam os regimes de protecção social estrangeiros cujo âmbito material integre, pelo menos, as eventualidades de invalidez, velhice e morte, sendo ainda aplicável, com as devidas adequações, o disposto nos n.os 2 e 3 do artigo anterior.
 
 3 - Os sujeitos previstos nas alíneas d) e e) são excluídos do regime de trabalhador independente atendendo à especificidade de apuramento da base contributiva da sua actividade, estando sujeitos ao regime previsto nos artigos 97.º a 99.º
+
+> Alterado pelo/a Artigo 171.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 
 > Alterado pelo/a Artigo 81.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01

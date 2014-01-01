@@ -72,6 +72,8 @@
 
 [Artigo 23.º — Direito à informação](anexo/artigo-0023.md)
 
+[Artigo 23.º-A — Caixa postal eletrónica](anexo/artigo-0023-a.md)
+
 ## Parte II — Regimes contributivos do sistema previdencial
 
 ## Título I — Regime geral dos trabalhadores por conta de outrem
@@ -336,6 +338,14 @@
 
 [Artigo 115.º — Taxa contributiva](anexo/artigo-0115.md)
 
+##### Subsecção II-A — Trabalhadores que exercem funções sindicais
+
+> Aditado pelo/a Artigo 171.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
+
+[Artigo 115.º-A — Âmbito pessoal](anexo/artigo-0115-a.md)
+
+[Artigo 115.º-B — Base de incidência](anexo/artigo-0115-b.md)
+
 ##### Subsecção III — Trabalhadores do serviço doméstico
 
 [Artigo 116.º — Âmbito pessoal](anexo/artigo-0116.md)
@@ -426,7 +436,7 @@
 
 [Artigo 151.º — Obrigação contributiva](anexo/artigo-0151.md)
 
-[Artigo 152.º — Declaração do valor da actividade](anexo/artigo-0152.md)
+[Artigo 152.º — Declaração anual da atividade](anexo/artigo-0152.md)
 
 [Artigo 153.º — Declaração de serviços adquiridos](anexo/artigo-0153.md)
 
@@ -452,7 +462,7 @@
 
 [Artigo 163.º — Base de incidência contributiva dos trabalhadores independentes](anexo/artigo-0163.md)
 
-[Artigo 164.º — Base de incidência contributiva facultativa](anexo/artigo-0164.md)
+[Artigo 164.º — Escolha da base de incidência contributiva](anexo/artigo-0164.md)
 
 [Artigo 165.º — Determinação da base de incidência contributiva em situações especiais](anexo/artigo-0165.md)
 
