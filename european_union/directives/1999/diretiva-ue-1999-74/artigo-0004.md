@@ -8,13 +8,11 @@ a) Manjedouras em linha com, pelo menos, 10 cm de comprimento por galinha ou de 
 
 b) Bebedouros contínuos com 2,5 cm de comprimento por galinha ou bebedouros circulares com 1 cm de comprimento por galinha.
 
-Além disso, se forem utilizadas tetinas ou taças, deve haver, pelo menos, uma tetina ou taça por cada 10 galinhas. Se forem utilizados bebedouros ligados, deve haver, pelo menos, duas tetinas ou taças ao alcance de cada galinha;
-
-c) Pelo menos, um ninho por cada 7 galinhas. Se forem utilizados ninhos colectivos, deve haver, pelo menos, 1 m2 de espaço no ninho para um máximo de 120 galinhas;
+c) Pelo menos, um ninho por cada 7 galinhas. Se forem utilizados ninhos colectivos, deve haver, pelo menos, 1 m^2^ de espaço no ninho para um máximo de 120 galinhas;
 
 d) Poleiros adequados, sem arestas cortantes e com um espaço de, pelo menos, 15 cm por galinha. Os poleiros não devem ser montados sobre a área da cama; a distância horizontal entre poleiros não deve ser inferior a 30 cm e entre o poleiro e a parede não deve ser inferior a 20 cm;
 
-e) Pelo menos, 250 cm2 da superfície da cama por galinha, devendo a cama ocupar, pelo menos, um terço da superfície do chão do aviário.
+e) Pelo menos, 250 cm^2^ da superfície da cama por galinha, devendo a cama ocupar, pelo menos, um terço da superfície do chão do aviário.
 
 2. O chão das instalações deve ser construído de modo a poder suportar de forma adequada cada uma das garras anteriores de cada pata.
 
@@ -40,8 +38,6 @@ ii) o espaço exterior deve:
 
 — dispor de abrigos contra as intempéries e os predadores e, se necessário, de bebedouros adequados.
 
-4. A densidade animal não deve ultrapassar nove galinhas poedeiras por m2 de superfície utilizável.
+4. A densidade animal não deve ultrapassar nove galinhas poedeiras por m^2^ de superfície utilizável.
 
-No entanto, quando a superfície utilizável corresponder à superfície disponível no solo, os Estados-Membros podem autorizar, até 31 de Dezembro de 2011, uma densidade animal de 12 galinhas por m2 de superfície disponível nos estabelecimentos que apliquem este sistema em 3 de Agosto de 1999.
-
-2. Os Estados-Membros zelam por que, a partir de 1 de Janeiro de 2007, as exigências mínimas previstas no n.o 1 se apliquem a todos os sistemas alternativos.
+2. Os Estados-Membros zelam por que, a partir de 1 de Janeiro de 2007, as exigências mínimas previstas no n.º 1 se apliquem a todos os sistemas alternativos.

@@ -7,5 +7,3 @@ Esse relatório deve ser também elaborado com base num estudo sobre as implica�
 Além disso, o relatório deve ser acompanhado de propostas adequadas que tenham em conta as conclusões nele apresentadas, bem como os resultados das negociações no âmbito da Organização Mundial do Comércio.
 
 O Conselho delibera por maioria qualificada sobre essas propostas, no prazo de 12 meses a contar da data da sua apresentação.
-
-[▼M1](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32003R0806:PT:NOT)
