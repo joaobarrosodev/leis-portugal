@@ -1,6 +1,8 @@
 ###### Artigo 15.º — Taxas - categoria G
 
-A taxa aplicável aos veículos da categoria G é de (euro) 0,64/kg, tendo o imposto o limite superior de (euro) 11 825.
+A taxa aplicável aos veículos da categoria G é de (euro) 0,65/kg, tendo o imposto o limite superior de (euro) 11 945.
+
+> Alterado pelo/a Artigo 201.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 
 > Alterado pelo/a Artigo 214.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 

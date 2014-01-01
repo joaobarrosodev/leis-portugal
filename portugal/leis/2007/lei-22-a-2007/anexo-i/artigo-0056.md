@@ -16,6 +16,8 @@ d) A inaptidão para a condução, caso exista.
 
 4 - Dentro do prazo de caducidade do direito à liquidação do imposto, sempre que a Direcção-Geral das Alfândegas e dos Impostos Especiais sobre o Consumo venha a dispor de informação nova e relevante que não tenha sido considerada no acto de reconhecimento da isenção, pode notificar as pessoas com deficiência em nome de quem foram emitidas as declarações de incapacidade referidas nos números anteriores para se submeterem a nova junta médica, considerando-se haver introdução ilegal no consumo em caso de recusa não fundamentada.
 
-5 - Em derrogação do prazo a que se refere o n.º 1, nas situações de pessoas com deficiência motora definitiva com grau de incapacidade permanente igual ou superior a 90 %, o atestado médico de incapacidade multiúso tem validade vitalícia.
+5 - Em derrogação do prazo a que se refere o n.º 1, nas situações de pessoas com deficiência definitiva não sujeita a reavaliação, o atestado médico de incapacidade multiúso tem validade vitalícia.
+
+> Alterado pelo/a Artigo 198.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 
 > Alterado pelo/a Artigo 212.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01

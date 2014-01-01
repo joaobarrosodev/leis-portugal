@@ -4,6 +4,8 @@
 
 2 - O estatuto de operador reconhecido é objecto de reconhecimento pelo director de alfândega da área de residência ou sede, mediante pedido formulado pelas pessoas singulares ou colectivas interessadas, reunidos que estejam os requisitos a que se refere o artigo 13.º, com exclusão das alíneas b) e c) do n.º 1.
 
-3 - O estatuto de operador reconhecido confere ao sujeito passivo o direito de deter os veículos tributáveis em suspensão de imposto pelo prazo máximo de dois anos depois de apresentada a declaração aduaneira de veículos, implicando o cumprimento das obrigações a que estão sujeitos os operadores registados, sob pena de revogação da autorização nos termos estabelecidos no artigo anterior.
+3 - O estatuto de operador reconhecido confere ao sujeito passivo o direito de deter os veículos tributáveis em suspensão de imposto pelo prazo máximo de três anos depois de apresentada a declaração aduaneira de veículos, implicando o cumprimento das obrigações a que estão sujeitos os operadores registados, sob pena de revogação da autorização nos termos estabelecidos no artigo anterior.
+
+> Alterado pelo/a Artigo 198.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 
 > Alterado pelo/a Artigo 89.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01
