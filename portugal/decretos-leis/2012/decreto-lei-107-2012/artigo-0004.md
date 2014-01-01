@@ -10,4 +10,8 @@ b) Desalinhamento possível do projeto com a arquitetura das tecnologias de info
 
 c) Desadequação possível dos custos em relação aos objetivos do projeto.
 
+d) Inexistência de soluções alternativas em «software livre ou de código aberto» ou de soluções em «software livre ou de código aberto» cujo custo total de utilização da solução seja inferior à solução em software proprietário ou sujeito a licenciamento específico, sempre que a decisão de contratar seja relativa à aquisição de licenças de software previstas nas rubricas «Software informático» dos orçamentos dos serviços integrados e dos serviços e fundos autónomos.
+
 3 - O disposto no presente artigo não é aplicável às situações previstas nos n.os 3, 4 e 5 do artigo 1.º
+
+> Alterado pelo/a Artigo 164.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
