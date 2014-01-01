@@ -50,6 +50,8 @@
 
 [Artigo 24.º — Vigência](artigo-0024.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Áreas no âmbito da agricultura (CAE)](anexo-i/anexo.md)
 
 [Anexo II — Quadro Nacional de Qualificações](anexo-ii/anexo.md)

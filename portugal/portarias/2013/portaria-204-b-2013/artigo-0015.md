@@ -2,13 +2,13 @@
 
 1 - O pagamento do valor correspondente às bolsas de estágio referidas no artigo 12.º é comparticipado pelo IEFP integralmente nas seguintes situações:
 
-a) Primeiro estagiário, no âmbito de candidaturas apresentadas até ao fim da vigência do Impulso Jovem, no caso de entidades promotoras com 10 trabalhadores ou menos ou no caso das entidades referidas na alínea b) do n.º 1 do artigo 4.º, desde que não tenham já obtido idênticas condições de apoio noutro estágio financiado por fundos públicos;
+a) Primeiro estagiário, no âmbito de candidaturas apresentadas até 31 de dezembro de 2014, no caso de entidades promotoras com 10 trabalhadores ou menos ou no caso das entidades referidas na alínea b) do n.º 1 do artigo 4.º, desde que não tenham já obtido idênticas condições de apoio noutro estágio financiado por fundos públicos;
 
-b) Estágios que se enquadrem nas áreas constantes do anexo III da presente portaria e no anexo I da Portaria n.º 1193/2003, de 13 de outubro, que define o "Repertório de atividades artesanais", relativamente aos primeiros 10 estagiários por entidade no âmbito de candidaturas apresentadas até 31 de dezembro de 2013;
+b) Estágios que se enquadrem nas áreas constantes do anexo iii da presente portaria e no anexo i da Portaria n.º 1193/2003, de 13 de outubro, que define o 'Repertório de atividades artesanais', relativamente aos primeiros 10 estagiários por entidade no âmbito de candidaturas apresentadas até 31 de dezembro de 2014;
 
-c) Estágios desenvolvidos, no âmbito de candidaturas apresentadas até ao fim da vigência do Impulso Jovem, por:
+c) Estágios desenvolvidos, no âmbito de candidaturas apresentadas até 31 de dezembro de 2014, por:
 
-i. Instituições particulares de solidariedade social registadas ou reconhecidas pela Direção Geral da Segurança Social e entidades a estas equiparadas;
+i. Instituições particulares de solidariedade social registadas ou reconhecidas pela Direção-Geral da Segurança Social e entidades a estas equiparadas;
 
 ii. Associações mutualistas;
 
@@ -30,4 +30,4 @@ c) O prémio do seguro de acidentes de trabalho, até ao valor correspondente a 
 
 5 - A comparticipação financeira do IEFP nos apoios previstos nos artigos 12.º a 14.º pode ser substituída, mediante despacho do membro do Governo responsável pela área do emprego, por uma forma de comparticipação baseada na modalidade de custos unitários, por mês e por estágio.
 
-> Nota: [Artigo 2.º, Portaria n.º 20-A/2014 - Diário da República n.º 21/2014, 1º Suplemento, Série I de 2014-01-30](https://diariodarepublica.pt/dr/detalhe/portaria/20-a-2014-398489) A redação dada pela Portaria n.º 375/2013, de 27 de dezembro a este artigo, aplica-se a todas as candidaturas que venham a ser decididas após a sua entrada em vigor (01-01-2014), independentemente da data da respetiva apresentação.
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 375/2013 - Diário da República n.º 251/2013, Série I de 2013-12-27](https://diariodarepublica.pt/dr/detalhe/portaria/375-2013-483674), em vigor a partir de 2014-01-01
