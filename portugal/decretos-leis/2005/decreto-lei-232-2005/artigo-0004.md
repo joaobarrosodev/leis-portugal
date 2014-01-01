@@ -2,7 +2,7 @@
 
 1 - O reconhecimento do direito ao complemento solidário para idosos depende de o requerente satisfazer, cumulativamente, as seguintes condições:
 
-a) Ter idade igual ou superior a 65 anos, sem prejuízo da aplicação do disposto no artigo 24.º;
+a) Ter idade igual ou superior à idade normal de acesso à pensão de velhice do regime geral de segurança social;
 
 b) Residir em território nacional, pelo menos, nos últimos seis anos imediatamente anteriores à data da apresentação do requerimento da prestação;
 
@@ -27,3 +27,5 @@ b) Declarar a disponibilidade para exercer o direito a outras prestações de se
 c) Declarar a disponibilidade para exercer o direito de crédito que tenha ou venha a ter sobre terceiros.
 
 5 - As condições previstas no número anterior são extensíveis ao cônjuge ou pessoa que com o requerente viva em união de facto, nos termos previstos no artigo seguinte.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 167-E/2013 - Diário da República n.º 253/2013, 3º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/167-e-2013-164427), em vigor a partir de 2014-01-01
