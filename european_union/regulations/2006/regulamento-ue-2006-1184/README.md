@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-01-01 | leis-portugal (ato por identificar) |
 | 2008-07-01 | REGULAMENTO (CE) N. o 361/2008 |
 | 2009-08-01 | REGULAMENTO (CE) N. o 491/2009 |
+| 2014-01-01 | REGULAMENTO (UE) N. o 1379/2013 |
