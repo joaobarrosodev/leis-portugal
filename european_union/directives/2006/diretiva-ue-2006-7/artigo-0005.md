@@ -1,6 +1,4 @@
-###### Artigo 5.º
-
-Classificação da qualidade das águas balneares
+###### Artigo 5.º — Classificação da qualidade das águas balneares
 
 1. Em função da avaliação da qualidade das águas balneares efectuada em conformidade com o artigo 4.º, os Estados-Membros procedem, em conformidade com os critérios definidos no anexo II, à classificação das águas balneares como:
 
@@ -14,7 +12,11 @@ d) «Excelentes».
 
 2. A primeira classificação em função dos requisitos estabelecidos na presente directiva deve estar concluída até ao final da época balnear de 2015.
 
+No que respeita a Maiote enquanto região ultraperiférica na aceção do artigo 349.º do Tratado sobre o Funcionamento da União Europeia (a seguir: «Maiote»), o termo do prazo a que se refere o primeiro parágrafo é 31 de dezembro de 2019.
+
 3. Os Estados-Membros garantem que, até ao final da época balnear de 2015, todas as águas balneares sejam, no mínimo, «suficientes». Devem tomar medidas realistas e proporcionadas que considerem adequadas para aumentar o número de águas balneares classificadas como «excelentes» ou «boas».
+
+No que respeita a Maiote, o termo do prazo a que se refere o primeiro parágrafo é 31 de dezembro de 2031.
 
 4. Contudo, não obstante a obrigação geral estabelecida no n.º 3, as águas balneares podem ser classificadas temporariamente como «medíocres» e continuar a ser conformes com a presente directiva. Nesses casos, os Estados-Membros garantem o cumprimento das seguintes condições:
 

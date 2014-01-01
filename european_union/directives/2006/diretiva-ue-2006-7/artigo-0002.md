@@ -44,4 +44,4 @@ i) Desenvolvimento de acções para reduzir o risco de poluição.
 
 12. «Proliferação de cianobactérias» significa um crescimento de cianobactérias sob a forma de florescência, tapete ou espuma.
 
-13. O termo «público interessado» tem a mesma acepção que na Directiva 85/337/CEE do Conselho, de 27 de Junho de 1985, relativa à avaliação dos efeitos de determinados projectos públicos e privados no ambiente ([^13^](http://publications.europa.eu/resource/cellar/14d1530f-10f9-4c71-8d69-c845c9826e1f.0019.03/DOC_1#E0013)).
+13. O termo «público interessado» tem a mesma acepção que na Directiva 85/337/CEE do Conselho, de 27 de Junho de 1985, relativa à avaliação dos efeitos de determinados projectos públicos e privados no ambiente ([^13^](http://publications.europa.eu/resource/cellar/c137dbd0-21c5-492f-81ad-736a1295fc68.0019.02/DOC_1#E0013)).
