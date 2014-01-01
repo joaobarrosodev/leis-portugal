@@ -6,7 +6,7 @@ a) Utilizados na elaboração de determinados produtos, a que se refere o artigo
 
 b) Objeto de reporte para a quota de produção da campanha de comercialização seguinte, nos termos do artigo 141.º;
 
-c) Utilizados no âmbito do regime específico de abastecimento das regiões ultraperiféricas, nos termos do Capítulo III do Regulamento (UE) n.º 228/2013 do Parlamento Europeu e do Conselho [([^38])](http://publications.europa.eu/resource/cellar/ce1fdb47-6c04-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntr38-L_2013347PT.01067101-E0038);
+c) Utilizados no âmbito do regime específico de abastecimento das regiões ultraperiféricas, nos termos do Capítulo III do Regulamento (UE) n.º 228/2013 do Parlamento Europeu e do Conselho ([^38^](http://publications.europa.eu/resource/cellar/3eff96cc-d1da-11e3-8cd4-01aa75ed71a1.0016.02/DOC_2#E0038));
 
 d) Exportados, dentro de limites quantitativos a ser fixados pela Comissão, por meio de atos de execução, no respeito dos compromissos decorrentes dos acordos internacionais celebrados nos termos do TFUE;
 
@@ -16,4 +16,4 @@ As medidas previstas no n.º 1, alínea e), do presente artigo são aplicadas an
 
 As outras quantidades excedentárias são sujeitas à imposição sobre os excedentes referida no artigo 142.º.
 
-2. Os atos de execução não abrigo do presente artigo são adotados pelo procedimento de exame referido no artigo 229.º, n.º 2.
+[**►C3**](http://publications.europa.eu/resource/celex/32013R1308R%2806%29) 2. Os atos de execução ao abrigo do presente artigo**◄** são adotados pelo procedimento de exame referido no artigo 229.º, n.º 2.

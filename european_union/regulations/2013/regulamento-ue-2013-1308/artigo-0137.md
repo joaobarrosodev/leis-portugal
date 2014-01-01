@@ -12,6 +12,6 @@ c) Não sejam objeto de suspensão ou retirada da aprovação.
 
 a) As quantidades de beterraba ou de cana que tenham sido objeto de um contrato de entrega, bem como os rendimentos correspondentes de beterraba ou de cana e de açúcar previstos por hectare;
 
-b) Os dados relativos às entregas previstas e efetivas de beterraba açucareira, cana-de-açúcar e açúcar bruto, e à produção de açúcar e às existências de açúcar;
+b) Os dados relativos às entregas previstas e efetivas de [**►C3**](http://publications.europa.eu/resource/celex/32013R1308R%2806%29) beterraba sacarina**◄**, cana-de-açúcar e açúcar bruto, e à produção de açúcar e às existências de açúcar;
 
 c) As quantidades de açúcar branco vendidas e os preços e condições correspondentes.

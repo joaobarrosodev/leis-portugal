@@ -6,6 +6,6 @@
 
 3. Os Estados-Membros comunicam à Comissão, até 1 de março de cada ano, a dimensão total das superfícies comprovadamente plantadas com vinhas sem autorização após 1 de janeiro de 2016, bem como das superfícies arrancadas nos termos dos n.^os^ 1 e 2.
 
-4. Os produtores que não cumpram as obrigação estabelecida no n.º 1 do presente artigo ficam sujeitos a sanções a estabelecer nos termos do artigo 64.º do Regulamento (UE) n.º 1306/2013.
+[**►C3**](http://publications.europa.eu/resource/celex/32013R1308R%2806%29) 4. Os produtores que não cumpram a obrigação estabelecida no n.º 1 do presente artigo**◄** ficam sujeitos a sanções a estabelecer nos termos do artigo 64.º do Regulamento (UE) n.º 1306/2013.
 
 5. As superfícies plantadas com vinhas, sem autorização, não beneficiarão de nenhuma medida de apoio nacional ou da União.

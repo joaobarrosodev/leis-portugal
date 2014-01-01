@@ -2,7 +2,7 @@
 
 1. O poder de adotar atos delegados é conferido à Comissão nas condições estabelecidas no presente artigo.
 
-2. O poder de adotar atos delegados referido no presente regulamento é conferido à Comissão por um prazo de 20 de dezembro de 2013 A Comissão elabora um relatório relativo à delegação de poderes pelo menos nove meses antes do final do prazo de sete anos. A delegação de poderes é tacitamente prorrogada por prazos de igual duração, salvo se o Parlamento Europeu ou o Conselho a tal se opuserem pelo menos três meses antes do final de cada período.
+[**►C3**](http://publications.europa.eu/resource/celex/32013R1308R%2806%29) 2. O poder de adotar atos delegados referido no presente regulamento é conferido à Comissão por um prazo de sete anos a contar de 20 de dezembro de 2013.**◄** A Comissão elabora um relatório relativo à delegação de poderes pelo menos nove meses antes do final do prazo de sete anos. A delegação de poderes é tacitamente prorrogada por prazos de igual duração, salvo se o Parlamento Europeu ou o Conselho a tal se opuserem pelo menos três meses antes do final de cada período.
 
 3. A delegação de poderes referida no presente regulamento pode ser revogada em qualquer momento pelo Parlamento Europeu ou pelo Conselho. A decisão de revogação põe termo à delegação dos poderes nela especificados. A decisão de revogação produz efeitos a partir do dia seguinte ao da sua publicação no *Jornal Oficial da União Europeia* ou de uma data posterior nela especificada. A decisão de revogação não afeta os atos delegados já em vigor.
 

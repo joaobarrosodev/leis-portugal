@@ -2,7 +2,7 @@
 
 A Comissão pode adotar atos de execução que:
 
-a) Estabeleçam a lista do leite e dos produtos lácteos a que se refere o Anexo VII, Parte III, ponto 5, segundo parágrafo, e das matérias gordas para barrar a que se refere o Anexo VII, Parte VII, Secção I, sexto parágrafo, alínea a), com base em listas indicativas de produtos que os Estados-Membros considerem corresponder, nos seus territórios, a essas disposições e que os Estados-Membros enviam à Comissão;
+[**►C3**](http://publications.europa.eu/resource/celex/32013R1308R%2806%29) a) Estabeleçam a lista do leite e dos produtos lácteos a que se refere o Anexo VII, Parte III, ponto 5, segundo parágrafo, e das matérias gordas para barrar a que se refere o Anexo VII, Parte VII, ponto I, sexto parágrafo, alínea a),**◄** com base em listas indicativas de produtos que os Estados-Membros considerem corresponder, nos seus territórios, a essas disposições e que os Estados-Membros enviam à Comissão;
 
 b) Estabeleçam regras para a aplicação das normas de comercialização por setor ou produto;
 

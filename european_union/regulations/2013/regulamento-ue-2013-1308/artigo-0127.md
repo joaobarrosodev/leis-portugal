@@ -2,7 +2,7 @@
 
 1. Para além dos requisitos impostos no artigo 125.º, n.º 1, os acordos interprofissionais devem satisfazer as condições de compra estabelecidas no Anexo XI.
 
-2. Nos contratos de entrega, é feita uma distinção, consoante as quantidades de açúcar a fabricar a partir da beterraba açucareira correspondam:
+2. Nos contratos de entrega, é feita uma distinção, consoante as quantidades de açúcar a fabricar a partir da [**►C3**](http://publications.europa.eu/resource/celex/32013R1308R%2806%29) beterraba sacarina**◄** correspondam:
 
 a) A açúcar de quota; ou
 

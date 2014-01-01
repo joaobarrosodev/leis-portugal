@@ -1,6 +1,6 @@
 ###### Artigo 13.º — Abertura e suspensão da intervenção pública
 
-1. Nos períodos referidos no artigo 11.º, a intervenção pública:
+1. Nos períodos referidos no artigo 12.º, a intervenção pública:
 
 a) É aberta para o trigo mole, a manteiga e o leite em pó desnatado;
 

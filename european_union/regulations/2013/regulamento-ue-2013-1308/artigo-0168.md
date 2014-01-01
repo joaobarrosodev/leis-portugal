@@ -20,9 +20,9 @@ a) Ser feitos antes da entrega;
 
 b) Ser feitos por escrito; e
 
-c) Incluir, em particular, os seguintes elementos: i) o preço a pagar pela entrega, o qual deve: — ser fixo e ser indicado no contrato, e/ou — ser calculado através da combinação de vários fatores indicados no contrato, que podem incluir indicadores de mercado que reflitam as alterações das condições de mercado, as quantidades entregues e a qualidade ou composição dos produtos agrícolas entregues; ii) a quantidade e a qualidade dos produtos em causa que podem ou devem ser entregues, assim como o calendário dessas entregas; iii) a duração do contrato, a qual pode ter uma duração determinada ou indeterminada com cláusulas de rescisão; iv) informações relativas aos prazos e processos de pagamento; v) modalidades de recolha ou de entrega dos produtos agrícolas, e vi) as regras aplicáveis em caso de força maior.
+c) Incluir, em particular, os seguintes elementos:
 
-i) o preço a pagar pela entrega, o qual deve: — ser fixo e ser indicado no contrato, e/ou — ser calculado através da combinação de vários fatores indicados no contrato, que podem incluir indicadores de mercado que reflitam as alterações das condições de mercado, as quantidades entregues e a qualidade ou composição dos produtos agrícolas entregues;
+i) o preço a pagar pela entrega, o qual deve:
 
 — ser fixo e ser indicado no contrato, e/ou
 

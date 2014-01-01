@@ -1,6 +1,6 @@
 ###### Artigo 62.º — Autorizações
 
-1. As castas de uva de vinho classificadas nos termos do artigo 81.º, n.º 2, só podem ser plantadas ou replantadas se for concedida uma autorização nos termos dos artigos 64.º, 66.º e 68.º, nas condições estabelecidas no presente capítulo.
+1. As vinhas de castas de uva de vinho classificadas nos termos do artigo 81.º, n.º 2, só podem ser plantadas ou replantadas se for concedida uma autorização nos termos dos artigos 64.º, 66.º e 68.º, nas condições estabelecidas no presente capítulo.
 
 2. Os Estados-Membros concedem a autorização a que se refere o n.º 1, para uma superfície específica expressa em hectares, após apresentação de pedido dos produtores que cumpra critérios de elegibilidade objetivos e não discriminatórios. A autorização é concedida sem que seja cobrada uma taxa aos produtores.
 

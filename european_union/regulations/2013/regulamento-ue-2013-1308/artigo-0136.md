@@ -6,4 +6,4 @@
 
 A quota atribuída a cada empresa é igual à quota que tiver sido atribuída à empresa em causa para a campanha de comercialização de 2010/2011, no âmbito do Regulamento (CE) n.º 1234/2007.
 
-3. Em caso de atribuição de uma quota a uma empresa açucareira que disponha de mais do que uma unidade de produção, os Estados-Membros adotam as medidas que considerem necessárias para terem devidamente em conta os interesses dos produtores de beterraba açucareira e de cana-de-açúcar.
+3. Em caso de atribuição de uma quota a uma empresa açucareira que disponha de mais do que uma unidade de produção, os Estados-Membros adotam as medidas que considerem necessárias para terem devidamente em conta os interesses dos produtores de [**►C3**](http://publications.europa.eu/resource/celex/32013R1308R%2806%29) beterraba sacarina**◄** e de cana-de-açúcar.

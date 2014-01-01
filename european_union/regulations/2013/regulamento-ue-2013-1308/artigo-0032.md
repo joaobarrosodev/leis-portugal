@@ -2,7 +2,7 @@
 
 1. As organizações de produtores do setor das frutas e produtos hortícolas e/ou as respetivas associações podem constituir fundos operacionais. Esse fundo é financiado:
 
-a) Pelas contribuições financeiras: i) dos membros da organização de produtores e/ou da própria organização de produtores; ou ii) das associações de organizações de produtores, através dos membros dessas associações;
+a) Pelas contribuições financeiras:
 
 i) dos membros da organização de produtores e/ou da própria organização de produtores; ou
 

@@ -1,6 +1,6 @@
 ###### Artigo 41.º — Apresentação dos programas de apoio
 
-1. Cada Estado-Membro produtor referido no Anexo VI apresenta à Comissão um projeto de programa de apoio quinquenal, constituído, pelo menos, por uma das medidas elegíveis previstas no artigo 38.º.
+1. Cada Estado-Membro produtor referido no Anexo VI apresenta à Comissão um projeto de programa de apoio quinquenal, constituído, pelo menos, por uma das medidas elegíveis previstas no artigo 43.º.
 
 2. As medidas de apoio dos projetos de programas de apoio são elaboradas ao nível geográfico considerado mais adequado pelos Estados-Membros. Os Estados-Membros consultam as autoridades e organizações competentes ao nível territorial adequado sobre o projeto de programa de apoio antes de o apresentar à Comissão.
 

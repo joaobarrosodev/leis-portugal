@@ -4,11 +4,11 @@
 
 2. As empresas que tomem a decisão referida no n.º 1:
 
-a) Devem comunicar ao Estado-Membro em causa, antes de uma data a determinar por este: i) entre 1 de fevereiro e 31 de agosto da campanha de comercialização em curso, as quantidades de açúcar de cana objeto de reporte; ii) entre 1 de fevereiro e 31 de agosto da campanha de comercialização em curso, as restantes quantidades de açúcar de beterraba, isoglicose e xarope de inulina objeto de reporte;
+a) Devem comunicar ao Estado-Membro em causa, antes de uma data a determinar por este:
 
 i) entre 1 de fevereiro e 31 de agosto da campanha de comercialização em curso, as quantidades de açúcar de cana objeto de reporte;
 
-ii) entre 1 de fevereiro e 31 de agosto da campanha de comercialização em curso, as restantes quantidades de açúcar de beterraba, isoglicose e xarope de inulina objeto de reporte;
+ii) entre 1 de fevereiro e 31 de agosto da campanha de comercialização em curso, as quantidades de açúcar de beterraba e xarope de inulina objeto de reporte;
 
 b) Devem comprometer-se a armazenar essas quantidades, a expensas próprias, até ao final da campanha de comercialização em curso.
 
@@ -16,4 +16,4 @@ b) Devem comprometer-se a armazenar essas quantidades, a expensas próprias, at�
 
 4. As quantidades objeto de reporte são consideradas as primeiras quantidades produzidas dentro da quota da campanha de comercialização seguinte.
 
-5. O açúcar armazenado durante uma campanha de comercialização ao abrigo do presente artigo não pode ser objeto de quaisquer outras medidas de armazenagem previstas nos artigos 16.º e 130.º.
+5. O açúcar armazenado durante uma campanha de comercialização ao abrigo do presente artigo não pode ser objeto de quaisquer outras medidas de armazenagem previstas nos artigos 17.º e 130.º.

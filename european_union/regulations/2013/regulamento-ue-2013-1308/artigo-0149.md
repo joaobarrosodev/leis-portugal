@@ -8,7 +8,7 @@ a) Com ou sem transferência da propriedade do leite cru, pelos agricultores, pa
 
 b) Quer o preço negociado seja ou não o mesmo para a produção conjunta de alguns ou da totalidade dos agricultores membros;
 
-c) Desde que, no que se refere a essa organização de produtores todas as condições seguintes estejam cumpridas: i) o volume de leite cru objeto dessas negociações não exceda 3,5 % da produção total da União, ii) o volume de leite cru objeto dessas negociações, produzido em qualquer Estado-Membro, não exceda 33 % da produção nacional total desse Estado-Membro, e iii) o volume de leite cru objeto dessas negociações, entregue em qualquer Estado-Membro, não exceda 33 % da produção nacional total desse Estado-Membro;
+c) Desde que, no que se refere a essa organização de produtores todas as condições seguintes estejam cumpridas:
 
 i) o volume de leite cru objeto dessas negociações não exceda 3,5 % da produção total da União,
 
@@ -36,8 +36,8 @@ As decisões referidas no presente número não são aplicáveis antes da data d
 
 7. Para efeitos do presente artigo, entende-se por:
 
-a) "Autoridade nacional da concorrência", a autoridade referida no artigo 5.º do Regulamento (CE) n.º 1/2003 do Conselho [([^39])](http://publications.europa.eu/resource/cellar/ce1fdb47-6c04-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntr39-L_2013347PT.01067101-E0039);
+a) «Autoridade nacional da concorrência», a autoridade referida no artigo 5.º do Regulamento (CE) n.º 1/2003 do Conselho ([^39^](http://publications.europa.eu/resource/cellar/3eff96cc-d1da-11e3-8cd4-01aa75ed71a1.0016.02/DOC_2#E0039));
 
-b) "PME", uma micro, pequena ou média empresa, na aceção da Recomendação 2003/361/CE.
+b) «PME», uma micro, pequena ou média empresa, na aceção da Recomendação 2003/361/CE.
 
 8. Os Estados-Membros onde decorrerem as negociações nos termos do presente artigo notificam a Comissão da aplicação do n.º 2, alínea f), e do n.º 6.

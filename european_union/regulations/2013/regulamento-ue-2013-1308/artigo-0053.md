@@ -12,7 +12,7 @@ d) Regras relativas à utilização de termos na aceção da presente secção;
 
 e) Regras relativas à fixação de um limite máximo para as despesas de replantação de pomares por motivos de saúde ou de fitossanidade, nos termos do artigo 46.º, n.º 3, primeiro parágrafo, alínea c);
 
-f) Regras relativas à prevenção do duplo financiamento entre: i) as diversas ações de um programa de apoio ao setor vitivinícola de um Estado-Membro, e ii) um programa de apoio ao setor vitivinícola de um Estado-Membro e os seus programas de desenvolvimento rural ou promocionais;
+f) Regras relativas à prevenção do duplo financiamento entre:
 
 i) as diversas ações de um programa de apoio ao setor vitivinícola de um Estado-Membro, e
 

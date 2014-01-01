@@ -6,7 +6,7 @@ a) 1 de janeiro a 31 de dezembro de um dado ano, para os setores das frutas e pr
 
 b) De 1 de abril a 31 de março do ano seguinte, para o setor das forragens secas e o setor dos bichos-da-seda;
 
-c) De 1 de julho a 30 de junho do ano seguinte, para: i) o setor dos cereais; ii) o setor das sementes; iii) o setor do azeite e das azeitonas de mesa; iv) o setor do linho e do cânhamo; v) o setor do leite e dos produtos lácteos;
+c) De 1 de julho a 30 de junho do ano seguinte, para:
 
 i) o setor dos cereais;
 

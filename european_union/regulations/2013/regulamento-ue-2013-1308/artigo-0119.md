@@ -4,9 +4,9 @@
 
 a) Denominação da categoria do produto vitivinícola nos termos do Anexo VII, Parte II;
 
-b) Para vinhos com denominação de origem protegida ou indicação geográfica protegida: i) menções "denominação de origem protegida" ou "indicação geográfica protegida", e ii) nome da denominação de origem protegida ou da indicação geográfica protegida;
+b) Para vinhos com denominação de origem protegida ou indicação geográfica protegida:
 
-i) menções "denominação de origem protegida" ou "indicação geográfica protegida", e
+i) menções «denominação de origem protegida» ou «indicação geográfica protegida», e
 
 ii) nome da denominação de origem protegida ou da indicação geográfica protegida;
 
@@ -22,7 +22,7 @@ g) Indicação do teor de açúcar, em caso de vinho espumante natural, vinho es
 
 2. Em derrogação do n.º 1, alínea a), a referência à categoria do produto vitivinícola pode ser omitida no caso de vinhos cujo rótulo inclua o nome de uma denominação de origem protegida ou de uma indicação geográfica protegida.
 
-3. Em derrogação do n.º 1, alínea b), a referência aos termos "denominação de origem protegida" ou "indicação geográfica protegida" pode ser omitida nos seguintes casos:
+3. Em derrogação do n.º 1, alínea b), a referência aos termos «denominação de origem protegida» ou «indicação geográfica protegida» pode ser omitida nos seguintes casos:
 
 a) Quando o rótulo ostentar uma menção tradicional nos termos do artigo 112.º, alínea a), de acordo com a especificação de produto prevista no artigo 94.º, n.º 2;
 

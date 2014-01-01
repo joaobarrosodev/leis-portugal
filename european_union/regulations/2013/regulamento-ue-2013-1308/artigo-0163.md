@@ -20,7 +20,7 @@ b) Efetuam verificações, com periodicidade fixada por eles próprios, do cumpr
 
 c) Em caso de incumprimento ou de irregularidades na aplicação das medidas previstas no presente regulamento, impõem às organizações em causa as sanções aplicáveis que tenham fixado, e, se necessário, decidem se devem retirar-lhes o reconhecimento;
 
-d) Retiram o reconhecimento se: i) os requisitos e as condições para o reconhecimento estabelecidos no presente artigo deixarem de ser satisfeitos; ii) a organização interprofissional participar em algum dos acordos, decisões ou práticas concertadas a que se refere no artigo 210.º, n.º 4, essa retirada do reconhecimento não prejudica outras sanções a impor em aplicação do direito nacional; iii) a organização interprofissional não cumprir a obrigação de notificação a que se refere o artigo 210.º, n.º 2, primeiro parágrafo, alínea a);
+d) Retiram o reconhecimento se:
 
 i) os requisitos e as condições para o reconhecimento estabelecidos no presente artigo deixarem de ser satisfeitos;
 

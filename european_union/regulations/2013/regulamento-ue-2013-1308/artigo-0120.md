@@ -20,7 +20,7 @@ g) No caso de vinhos com uma denominação de origem protegida ou uma indicaçã
 
 a) Os Estados-Membros adotam disposições legislativas, regulamentares ou administrativas para assegurar os procedimentos de certificação, aprovação e verificação a fim de garantir a veracidade das informações em causa;
 
-b) Os Estados-Membros podem, com base em critérios objetivos e não discriminatórios e considerando devidamente a concorrência leal, para vinhos produzidos a partir de castas de uva de vinho no seu território, estabelecer listas de castas de uva de vinho excluídas, em especial se: i) houver risco de confusão dos consumidores quanto à verdadeira origem do vinho devido ao facto de a casta ser parte integrante de uma denominação de origem protegida ou indicação geográfica protegida já existente, ii) os controlos não forem eficazes em termos de custos devido ao facto de a casta em causa representar uma parte muito pequena da vinha do Estado-Membro;
+b) Os Estados-Membros podem, com base em critérios objetivos e não discriminatórios e considerando devidamente a concorrência leal, para vinhos produzidos a partir de castas de uva de vinho no seu território, estabelecer listas de castas de uva de vinho excluídas, em especial se:
 
 i) houver risco de confusão dos consumidores quanto à verdadeira origem do vinho devido ao facto de a casta ser parte integrante de uma denominação de origem protegida ou indicação geográfica protegida já existente,
 

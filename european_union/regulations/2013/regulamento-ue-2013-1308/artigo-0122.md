@@ -4,7 +4,7 @@
 
 a) À apresentação e utilização das indicações de rotulagem, com exceção das previstas na presente secção;
 
-b) Às indicações obrigatórias, relativamente: i) às menções a utilizar para formular as indicações obrigatórias e às respetivas condições de utilização, ii) às menções a uma exploração e às respetivas condições de utilização, iii) às disposições que permitem aos Estados-Membros produtores estabelecer regras adicionais relativas a indicações obrigatórias, iv) às disposições que permitem outras derrogações, para além das referidas no artigo 119.º, n.º 2, no que respeita à omissão da referência à categoria do produto vitivinícola; e v) às disposições relativas à utilização das línguas;
+b) Às indicações obrigatórias, relativamente:
 
 i) às menções a utilizar para formular as indicações obrigatórias e às respetivas condições de utilização,
 
@@ -16,17 +16,17 @@ iv) às disposições que permitem outras derrogações, para além das referida
 
 v) às disposições relativas à utilização das línguas;
 
-c) Às indicações facultativas, relativamente: i) às menções a utilizar para formular as indicações facultativas e às respetivas condições de utilização, ii) às disposições que permitem aos Estados-Membros produtores estabelecer regras adicionais relativas a indicações facultativas;
+c) Às indicações facultativas, relativamente:
 
 i) às menções a utilizar para formular as indicações facultativas e às respetivas condições de utilização,
 
 ii) às disposições que permitem aos Estados-Membros produtores estabelecer regras adicionais relativas a indicações facultativas;
 
-d) À apresentação, relativamente: i) às condições de utilização de determinadas formas de garrafa e a uma lista de determinadas formas de garrafa específicas, ii) às condições de utilização de garrafas e dispositivos de fecho de tipo "vinho espumante", iii) às disposições que permitem aos Estados-Membros produtores estabelecer regras adicionais relativas à apresentação, iv) às disposições relativas à utilização das línguas.
+d) À apresentação, relativamente:
 
 i) às condições de utilização de determinadas formas de garrafa e a uma lista de determinadas formas de garrafa específicas,
 
-ii) às condições de utilização de garrafas e dispositivos de fecho de tipo "vinho espumante",
+ii) às condições de utilização de garrafas e dispositivos de fecho de tipo «vinho espumante»,
 
 iii) às disposições que permitem aos Estados-Membros produtores estabelecer regras adicionais relativas à apresentação,
 

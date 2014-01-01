@@ -4,6 +4,6 @@
 
 Tal conversão é efetuada a pedido desses produtores, devendo esse pedido ser apresentado antes de 31 de dezembro de 2015. Os Estados-Membros podem decidir autorizar os produtores a apresentarem o pedido para converterem os direitos em autorizações até 31 de dezembro de 2020.
 
-2. As autorizações concedidas ao abrigo do n.º 1 são válidas pelo mesmo período que os direitos de plantação a que se refere o n.º 1. Se não forem utilizadas, as autorizações caducam, o mais tardar, em 31 de dezembro de 2018 ou, se os Estados-Membros tiverem tomado a decisão a que se refere o n.º 1, segundo parágrafo, o mais tardar, em 31 de dezembro de 2023.
+[**►C3**](http://publications.europa.eu/resource/celex/32013R1308R%2806%29) 2. As autorizações concedidas ao abrigo do n.º 1 têm o mesmo período de validade que os direitos de plantação a que se refere o n.º 1.**◄** Se não forem utilizadas, as autorizações caducam, o mais tardar, em 31 de dezembro de 2018 ou, se os Estados-Membros tiverem tomado a decisão a que se refere o n.º 1, segundo parágrafo, o mais tardar, em 31 de dezembro de 2023.
 
 3. As superfícies abrangidas pelas autorizações concedidas ao abrigo do n.º 1 não são contadas para efeitos do artigo 63.º.

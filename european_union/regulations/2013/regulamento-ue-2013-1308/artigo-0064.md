@@ -8,7 +8,7 @@ a) O requerente deve possuir uma superfície agrícola cuja área não seja infe
 
 b) O requerente deve possuir qualificações e competências profissionais adequadas;
 
-c) Presume-se que o pedido não envolve um risco significativo de apropriação indevida da reputação de determinadas denominações de origem protegidas, a não ser que a existência desse risco seja comprovada pelas autoridades públicas;
+c) O pedido não deve envolver um risco significativo de apropriação indevida da reputação de determinadas denominações de origem protegidas, o que se presume a não ser que a existência desse risco seja comprovada pelas autoridades públicas;
 
 d) Se devidamente fundamentados, um ou vários dos critérios referidos no n.º 2, desde que sejam aplicados de forma objetiva e não discriminatória.
 

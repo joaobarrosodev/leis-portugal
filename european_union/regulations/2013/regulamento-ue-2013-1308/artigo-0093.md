@@ -2,7 +2,7 @@
 
 1. Para efeitos da presente secção, entende-se por:
 
-a) "Denominação de origem", o nome de uma região, de um local determinado ou, em casos excecionais e devidamente justificáveis, de um país, utilizado para designar um produto a que se refere o artigo 92.º, n.º 1, que cumpra os seguintes requisitos: i) a qualidade e as características do produto são essencial ou exclusivamente devidas a um meio geográfico específico, com os fatores naturais e humanos inerentes ao mesmo, ii) as uvas a partir das quais o produto é produzido provêm exclusivamente dessa zona geográfica, iii) a produção ocorre nessa zona geográfica, e iv) o produto é obtido a partir de castas pertencentes à espécie *Vitis vinifera*;
+a) «Denominação de origem», o nome de uma região, de um local determinado ou, em casos excecionais e devidamente justificáveis, de um país, utilizado para designar um produto a que se refere o artigo 92.º, n.º 1, que cumpra os seguintes requisitos:
 
 i) a qualidade e as características do produto são essencial ou exclusivamente devidas a um meio geográfico específico, com os fatores naturais e humanos inerentes ao mesmo,
 
@@ -12,7 +12,7 @@ iii) a produção ocorre nessa zona geográfica, e
 
 iv) o produto é obtido a partir de castas pertencentes à espécie *Vitis vinifera*;
 
-b) "Indicação geográfica", uma indicação relativa a uma região, um local determinado ou, em casos excecionais e devidamente justificáveis, um país, utilizado para designar um produto a que se refere o artigo 92.º, n.º 1, que cumpra os seguintes requisitos: i) possui determinada qualidade, reputação ou outras características que podem ser atribuídas a essa origem geográfica, ii) pelo menos 85 % das uvas utilizadas para a sua produção provêm exclusivamente dessa zona geográfica, iii) a sua produção ocorre nessa zona geográfica, e iv) é obtido a partir de castas pertencentes à espécie *Vitis vinifera* ou provenientes de um cruzamento entre a espécie *Vitis vinifera* e outra espécie do género *Vitis*.
+b) «Indicação geográfica», uma indicação relativa a uma região, um local determinado ou, em casos excecionais e devidamente justificáveis, um país, utilizado para designar um produto a que se refere o artigo 92.º, n.º 1, que cumpra os seguintes requisitos:
 
 i) possui determinada qualidade, reputação ou outras características que podem ser atribuídas a essa origem geográfica,
 

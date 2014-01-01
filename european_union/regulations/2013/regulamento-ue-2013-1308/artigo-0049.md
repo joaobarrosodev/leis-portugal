@@ -8,7 +8,7 @@ Os contratos de seguro exigem que os beneficiários tomem as medidas necessária
 
 a) 80 % do custo dos prémios pagos pelos produtores por seguros contra prejuízos resultantes de fenómenos climáticos adversos que possam ser equiparados a catástrofes naturais;
 
-b) 50 % do custo dos prémios pagos pelos produtores por seguros: i) contra os prejuízos referidos na alínea a) e outros prejuízos causados por fenómenos climáticos adversos, ii) contra os prejuízos causados por animais, doenças das plantas ou pragas.
+b) 50 % do custo dos prémios pagos pelos produtores por seguros:
 
 i) contra os prejuízos referidos na alínea a) e outros prejuízos causados por fenómenos climáticos adversos,
 

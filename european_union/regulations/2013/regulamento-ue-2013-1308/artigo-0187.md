@@ -4,7 +4,7 @@ A Comissão pode adotar atos de execução que estabeleçam:
 
 a) Os contingentes pautais anuais, se necessário de acordo com um escalonamento adequado durante o ano, e o método de gestão a aplicar;
 
-b) Os procedimentos a seguir para a execução das disposições específicas constantes do acordo ou ato que adota o regime de importação ou de exportação, designadamente no que se refere: i) às garantias relativas à natureza, proveniência e origem do produto, ii) ao reconhecimento do documento utilizado para verificar as garantias referidas na subalínea i), iii) à apresentação de um documento emitido pelo país de exportação, iv) ao destino e utilização dos produtos;
+b) Os procedimentos a seguir para a execução das disposições específicas constantes do acordo ou ato que adota o regime de importação ou de exportação, designadamente no que se refere:
 
 i) às garantias relativas à natureza, proveniência e origem do produto,
 

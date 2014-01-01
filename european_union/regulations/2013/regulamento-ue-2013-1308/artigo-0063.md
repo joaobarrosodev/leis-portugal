@@ -8,7 +8,7 @@ a) Aplicar a nível nacional uma percentagem inferior à que é indicada no n.º
 
 b) Limitar a emissão de autorizações a nível regional, para determinadas zonas elegíveis para a produção de vinhos com denominação de origem protegida, para zonas elegíveis para a produção de vinhos com indicação geográfica protegida ou para zonas sem indicação geográfica.
 
-3. As limitações a que se refere o n.º 2 devem contribuir para um aumento ordenado das plantações de vinha, devem ser estabelecidas acima de 0 % e devem ser justificadas por um ou vários dos seguintes motivos específicos:
+3. As limitações a que se refere o n.º 2 devem contribuir para um aumento ordenado das plantações de vinha, devem ser estabelecidas acima de 0 % e devem ser justificadas por um ou vários dos seguintes fundamentos específicos:
 
 a) A necessidade de evitar um risco comprovado de excedente na oferta de produtos vitivinícolas em relação às perspetivas de mercado para os referidos produtos, não excedendo o que é necessário para suprir essa necessidade;
 

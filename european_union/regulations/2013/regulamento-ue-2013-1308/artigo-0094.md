@@ -16,7 +16,7 @@ Do caderno de especificações deve constar, pelo menos:
 
 a) O nome a proteger;
 
-b) Uma descrição do vinho ou dos vinhos: i) no que diz respeito à denominação de origem, às principais características analíticas e organolépticas; ii) no que diz respeito à indicação geográfica, às principais características analíticas, bem como a uma avaliação ou indicação das suas características organolépticas;
+b) Uma descrição do vinho ou dos vinhos:
 
 i) no que diz respeito à denominação de origem, às principais características analíticas e organolépticas;
 

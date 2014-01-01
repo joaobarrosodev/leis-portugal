@@ -2,11 +2,11 @@
 
 1. Se uma organização de produtores reconhecida, uma associação de organizações de produtores reconhecida ou uma organização interprofissional reconhecida que opere numa determinada circunscrição ou circunscrições económicas de um Estado-Membro for considerada representativa da produção, do comércio ou da transformação de um dado produto, o Estado-Membro em causa pode, a pedido dessa organização, tornar obrigatórios certos acordos, decisões ou práticas concertadas acordados no âmbito da mesma organização, por um período limitado, para outros operadores individuais ou agrupamentos que não sejam membros da organização ou associação e que operem na circunscrição ou circunscrições económicas em causa.
 
-2. Para efeitos da presente secção, entende-se por "circunscrição económica" uma zona geográfica constituída por regiões de produção limítrofes ou vizinhas em que as condições de produção e comercialização são homogéneas.
+2. Para efeitos da presente secção, entende-se por «circunscrição económica» uma zona geográfica constituída por regiões de produção limítrofes ou vizinhas em que as condições de produção e comercialização são homogéneas.
 
 3. Considera-se que uma organização ou associação é representativa se, na circunscrição ou circunscrições económicas em causa de um Estado-Membro:
 
-a) Abranger, em proporção do volume da produção, do comércio ou da transformação do produto ou produtos em causa: i) no caso das organizações de produtores no setor das frutas e produtos hortícolas, pelo menos 60 %, ou ii) nos outros casos, pelo menos dois terços, e
+a) Abranger, em proporção do volume da produção, do comércio ou da transformação do produto ou produtos em causa:
 
 i) no caso das organizações de produtores no setor das frutas e produtos hortícolas, pelo menos 60 %, ou
 

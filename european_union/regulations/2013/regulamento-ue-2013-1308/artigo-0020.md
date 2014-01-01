@@ -30,7 +30,7 @@ m) À duração do período de armazenamento privado e às disposições segundo
 
 n) Aos procedimentos a seguir para a compra a preço fixado, incluindo os procedimentos relativos à garantia a constituir e o montante da mesma, ou para a concessão de uma ajuda ao armazenamento privado fixada antecipadamente;
 
-o) À realização de concursos, tanto para intervenção pública como para armazenamento privado, designadamente no que respeita: i) à apresentação de ofertas ou propostas e à quantidade mínima para um pedido ou uma oferta/proposta; ii) aos procedimentos relativos à garantia a constituir e ao montante da mesma; e iii) à seleção das propostas, assegurando que seja dada preferência às mais favoráveis para a União, permitindo ao mesmo tempo que o concurso não seja necessariamente seguido de uma adjudicação;
+o) À realização de concursos, tanto para intervenção pública como para armazenamento privado, designadamente no que respeita:
 
 i) à apresentação de ofertas ou propostas e à quantidade mínima para um pedido ou uma oferta/proposta;
 
@@ -46,7 +46,7 @@ r) Aos fatores de correção a aplicar pelos Estados-Membros se for utilizada um
 
 s) Às modalidades práticas aplicáveis à marcação de carcaças classificadas e ao cálculo, pela Comissão, do preço médio ponderado da União para as carcaças de bovinos, de suínos e de ovinos;
 
-t) À autorização dos Estados-Membros a preverem, no que diz respeito aos suínos abatidos no seu território, uma apresentação das carcaças de suínos diferente da estabelecida no Anexo IV, ponto B.III, se for preenchida uma das seguintes condições: i) a prática comercial normalmente seguida no seu território afasta-se da apresentação-tipo definida no Anexo IV, ponto B.III, primeiro parágrafo; ii) justifica-se por exigências técnicas; iii) as carcaças foram despojadas da pele de maneira uniforme;
+t) À autorização dos Estados-Membros a preverem, no que diz respeito aos suínos abatidos no seu território, uma apresentação das carcaças de suínos diferente da estabelecida no Anexo IV, ponto B.III, se for preenchida uma das seguintes condições:
 
 i) a prática comercial normalmente seguida no seu território afasta-se da apresentação-tipo definida no Anexo IV, ponto B.III, primeiro parágrafo;
 

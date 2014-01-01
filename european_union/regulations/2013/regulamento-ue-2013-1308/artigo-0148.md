@@ -4,7 +4,7 @@
 
 Se o Estado-Membro decidir que as entregas de leite cru efetuadas por um agricultor a um transformador de leite cru devem ser objeto de um contrato escrito entre as partes, deve decidir igualmente que fase ou fases da entrega devem ser abrangidas por tal contrato, se a entrega de leite cru for efetuada por intermédio de um ou vários recoletores.
 
-Para efeitos do presente artigo, entende-se por "recoletor" uma empresa que transporte leite cru de um agricultor ou de outro recoletor para um transformador de leite cru ou para outro recoletor, sendo a propriedade do leite cru transferida em cada caso.
+Para efeitos do presente artigo, entende-se por «recoletor» uma empresa que transporte leite cru de um agricultor ou de outro recoletor para um transformador de leite cru ou para outro recoletor, sendo a propriedade do leite cru transferida em cada caso.
 
 2. O contrato e/ou a proposta de contrato a que se refere o n.º 1 devem:
 
@@ -12,9 +12,9 @@ a) Ser feitos antes da entrega,
 
 b) Ser feitos por escrito, e
 
-c) Incluir, em particular, os seguintes elementos: i) o preço a pagar pela entrega, o qual deve: — ser fixo e ser indicado no contrato, e/ou — ser calculado através da combinação de vários fatores indicados no contrato, que podem incluir indicadores de mercado que reflitam as alterações das condições de mercado, o volume entregue e a qualidade ou composição do leite cru entregue, ii) o volume de leite cru que pode e/ou deve ser entregue e o calendário dessas entregas, iii) a duração do contrato, a qual pode ser determinada ou indeterminada com cláusulas de rescisão, iv) informações relativas aos prazos e processos de pagamento, v) as modalidades de recolha ou de entrega de leite cru, e vi) as regras aplicáveis em caso de força maior.
+c) Incluir, em particular, os seguintes elementos:
 
-i) o preço a pagar pela entrega, o qual deve: — ser fixo e ser indicado no contrato, e/ou — ser calculado através da combinação de vários fatores indicados no contrato, que podem incluir indicadores de mercado que reflitam as alterações das condições de mercado, o volume entregue e a qualidade ou composição do leite cru entregue,
+i) o preço a pagar pela entrega, o qual deve:
 
 — ser fixo e ser indicado no contrato, e/ou
 

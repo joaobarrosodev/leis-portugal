@@ -12,7 +12,7 @@ d) As organizações e associações transnacionais, incluindo as regras referid
 
 e) As regras relativas ao estabelecimento e às condições da assistência administrativa a prestar pelas autoridades competentes no caso da cooperação transnacional;
 
-f) Os setores aos quais se aplica o artigo 161.º, as condições para a externalização de atividades, a natureza das atividades suscetíveis de serem externalizadas e o fornecimento de meios técnicos pelas organizações ou associações;
+[**►C3**](http://publications.europa.eu/resource/celex/32013R1308R%2806%29) f) Os setores aos quais se aplica o artigo 155.º,**◄** as condições para a externalização de atividades, a natureza das atividades suscetíveis de serem externalizadas e o fornecimento de meios técnicos pelas organizações ou associações;
 
 g) A base de cálculo do volume ou valor mínimos da produção comercializável das organizações e associações;
 

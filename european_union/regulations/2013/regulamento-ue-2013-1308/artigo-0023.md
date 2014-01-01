@@ -12,7 +12,7 @@ b) Certos custos conexos relacionados com a logística, a distribuição, o equi
 
 Todavia, em casos devidamente justificados, por exemplo se um Estado-Membro quiser que o seu regime abranja uma ampla gama de produtos ou se pretender torná-lo mais atrativo, a sua estratégia pode prever a elegibilidade daqueles produtos, desde que as substâncias referidas no Anexo III-B apenas sejam adicionadas em quantidades limitadas.
 
-Os Estados-Membros asseguram que as suas autoridades de saúde competentes aprovam a lista dos produtos que são elegíveis no âmbito do seu regime.
+Os Estados-Membros asseguram que as suas autoridades de saúde competentes aprovem a lista dos produtos elegíveis no âmbito do respetivo regime.
 
 Os Estados-Membros selecionam os produtos com base em critérios objetivos, que podem incluir considerações de saúde e ambientais, a sazonalidade, a variedade ou disponibilidade do produto, dando a prioridade, tanto quanto praticável, a produtos originários da União, particularmente à compra local, aos mercados locais, a cadeias de abastecimento curtas ou os benefícios para o ambiente.
 

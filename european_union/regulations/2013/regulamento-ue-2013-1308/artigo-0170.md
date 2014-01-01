@@ -10,7 +10,7 @@ Uma organização de produtores satisfaz os objetivos mencionados no presente n�
 
 Tal pode ser concretizado na condição de que:
 
-a) A organização de produtores realize pelo menos uma das seguintes atividades: i) a distribuição conjunta, incluindo uma plataforma de venda conjunta ou o transporte conjunto; ii) a promoção conjunta; iii) a organização conjunta do controlo de qualidade; iv) a utilização conjunta de equipamentos ou instalações de armazenamento; v) a gestão conjunta de resíduos diretamente relacionados com a produção de gado vivo; vi) a aquisição conjunta de fatores de produção;
+a) A organização de produtores realize pelo menos uma das seguintes atividades:
 
 i) a distribuição conjunta, incluindo uma plataforma de venda conjunta ou o transporte conjunto;
 
@@ -52,6 +52,6 @@ No que se refere a negociações que envolvam mais do que um Estado-Membro, a de
 
 As decisões referidas no presente número não são aplicáveis antes da data da sua notificação às empresas em causa.
 
-Para efeitos do presente artigo, é aplicável a definição de "autoridade nacional da concorrência" constante do artigo 149.º, n.º 7, alínea a).
+Para efeitos do presente artigo, é aplicável a definição de «autoridade nacional da concorrência» constante do artigo 149.º, n.º 7, alínea a).
 
 6. Os Estados-Membros onde decorrerem as negociações nos termos do presente artigo notificam à Comissão a aplicação do n.º 2, alínea g), e do n.º 5.
