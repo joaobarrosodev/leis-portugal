@@ -52,6 +52,8 @@
 
 [Artigo 20.º — Suspensão e reposição de vigência](artigo-0020.md)
 
+[Artigo 20.º-A — Execução](artigo-0020-a.md)
+
 [Artigo 21.º — Entrada em vigor e produção de efeitos](artigo-0021.md)
 
 [Artigo 22.º — Prazo de vigência](artigo-0022.md)

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2010-06-16 | Lei Orgânica n.º 2/2010 |
+| 2014-01-01 | Lei n.º 55-A/2010 e mais 2 atos |
