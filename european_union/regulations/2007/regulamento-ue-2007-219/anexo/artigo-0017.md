@@ -1,7 +1,9 @@
-###### Artigo 17.º — Protecção dos interesses financeiros da Comunidade
+###### Artigo 17.º — Proteção dos interesses financeiros da União
 
-1. A Comissão tem o direito de verificar que estão protegidos os interesses financeiros da Comunidade, através de uma fiscalização eficaz. Caso detecte irregularidades, a Comissão reserva-se o direito de reduzir ou suspender qualquer pagamento futuro à Empresa Comum.
+1. A Empresa Comum toma as medidas adequadas para garantir que, quando forem executadas ações financiadas a título do presente regulamento, os interesses financeiros da União sejam protegidos mediante a aplicação de medidas preventivas contra a fraude, a corrupção e outras atividades ilícitas, uma fiscalização efetiva e, caso sejam detetadas irregularidades, a recuperação dos montantes indevidamente pagos e, quando se justificarem, a imposição de sanções eficazes, proporcionadas e dissuasivas.
 
-2. O montante reduzido ou suspenso nos termos do n.º 1 será equivalente ao montante das irregularidades efectivamente apuradas pela Comissão.
+2. A Comissão, ou os seus representantes, e o Tribunal de Contas dispõem de competências para realizarem auditorias com base em documentação e no local, no que respeita a todos os beneficiários de subvenções, contratantes e subcontratantes que tenham recebido financiamento da União.
 
-3. Todas as decisões tomadas e os contratos celebrados pela empresa comum devem prever expressamente que o OLAF e o Tribunal de Contas podem proceder a inspecções no local aos documentos de todos os contratantes e subcontratantes que tenham beneficiado de fundos comunitários, inclusivamente nas instalações dos beneficiários finais.
+3. O Organismo Europeu de Luta Antifraude («OLAF») é autorizado a efetuar verificações e inspeções no local aos operadores económicos direta ou indiretamente implicados em tais financiamentos, de acordo com os procedimentos previstos no Regulamento (Euratom, CE) n.º 2185/96 do Conselho ([^9^](http://publications.europa.eu/resource/cellar/7f3484fe-dc3e-4555-baba-31f7d55dfb47.0015.02/DOC_1#E0010)), tendo em vista determinar a existência de fraude, corrupção ou qualquer outra atividade ilícita que afete os interesses financeiros da União relacionados com uma convenção de subvenção ou uma decisão ou um contrato de financiamento pela União.
+
+4. Sem prejuízo dos n.^os^ 1, 2 e 3, os acordos de cooperação com organizações internacionais, as convenções de subvenção, as decisões e os contratos resultantes da aplicação do presente regulamento autorizam expressamente a Comissão, o Tribunal de Contas e o OLAF a realizarem tais auditorias, inspeções e verificações no local.

@@ -12,7 +12,7 @@ d) Autorizar negociações e decidir sobre a adesão de novos membros e sobre os
 
 e) Supervisionar a execução de acordos entre membros e a Empresa Comum;
 
-f) Nomear e demitir o director executivo e aprovar o organigrama;[**►M1**](http://publications.europa.eu/resource/celex/32008R1361) e acompanhar o desempenho do director executivo;**◄**
+f) Nomear e demitir o director executivo e aprovar o organigrama; [**►M1**](http://publications.europa.eu/resource/celex/32008R1361) e acompanhar o desempenho do director executivo;**◄**
 
 g) Deliberar sobre os montantes e as modalidades de pagamento das contribuições financeiras dos membros e sobre os procedimentos para a avaliação das contribuições em espécie;
 
@@ -26,9 +26,9 @@ k) Deliberar sobre propostas apresentadas à Comissão relativas à duração e 
 
 l) Estabelecer as modalidades de concessão de direitos de acesso a activos que sejam propriedade da Empresa Comum, bem como as modalidades da respectiva transferência;
 
-m) Fixar as regras e procedimentos de adjudicação dos contratos necessários à execução do Plano Director ATM, incluindo os procedimentos específicos relativos a situações de conflito de interesses;
+m) Estabelecer as regras e os procedimentos de adjudicação de contratos ou de concessão de subvenções e quaisquer outros acordos necessários à execução do Plano Diretor ATM, incluindo os procedimentos específicos destinados a evitar conflitos de interesses;
 
-n) Deliberar sobre propostas apresentadas à Comissão para alteração dos Estatutos, nos termos do artigo 24.º;
+n) Deliberar sobre propostas de alteração dos Estatutos apresentadas à Comissão;
 
 o) Exercer todos os restantes poderes e assumir todas as restantes funções, incluindo, se for caso disso, a criação dos órgãos subsidiários necessários à fase de desenvolvimento do Projecto SESAR;
 
@@ -36,7 +36,7 @@ p) Aprovar as disposições para aplicação do artigo 8.º
 
 2. O Conselho de Administração aprova o seu regulamento interno, que deve assegurar que os seus trabalhos decorram de maneira funcional e eficiente, nomeadamente no caso de expansão significativa dos membros. Estas regras devem incluir as seguintes disposições:
 
-a) O Conselho de Administração reunirá pelo menos quatro vezes por ano. As reuniões extraordinárias terão lugar a pedido de um terço dos membros do Conselho de Administração, representativos de, pelo menos, 30 % dos direitos de voto, ou a pedido da Comunidade ou do director executivo;
+a) O Conselho de Administração reúne-se pelo menos três vezes por ano. As reuniões extraordinárias são convocadas a pedido de um terço dos seus membros, representativos de, pelo menos, 30 % dos direitos de voto, a pedido da Comissão ou do diretor executivo;
 
 b) As reuniões terão em princípio lugar na sede da Empresa Comum;
 

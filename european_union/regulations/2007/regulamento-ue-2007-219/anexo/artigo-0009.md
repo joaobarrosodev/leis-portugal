@@ -1,6 +1,6 @@
 ###### Artigo 9.º — Acordos
 
-1. Para executar as actividades definidas no n.º 5 do artigo 1.º do presente regulamento, a Empresa Comum pode celebrar acordos específicos com os seus membros.
+1. Para executar as atividades definidas no artigo 1.º, n.º 5, do presente regulamento, a Empresa Comum pode celebrar acordos específicos com os seus membros e conceder-lhes subvenções nos termos da regulamentação financeira aplicável.
 
 2. O papel e contribuição do Eurocontrol serão definidos num acordo com a Empresa Comum. Esse acordo deve:
 

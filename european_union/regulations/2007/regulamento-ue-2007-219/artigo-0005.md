@@ -2,8 +2,6 @@
 
 1. O Comité do Céu Único, instituído pelo artigo 5.º do Regulamento (CE) n.º 549/2004 («Comité»), é regularmente informado dos trabalhos da Empresa Comum. Para o efeito, a Comissão inclui o Projecto SESAR como ponto da ordem do dia das reuniões do Comité.
 
-2. A Comissão adopta a posição da Comunidade no Conselho de Administração.
+2. A Comissão adota a posição da União no Conselho de Administração.
 
-3. Todavia, a posição da Comunidade no Conselho de Administração sobre as decisões relativas à nomeação do director executivo, às questões financeiras estratégicas ou às decisões tomadas nos termos do artigo 23.º dos Estatutos é adoptada nos termos do n.º 2 do artigo 6.º do presente regulamento.
-
-4. A posição da Comunidade no Conselho de Administração no que respeita às decisões relativas à adesão de novos membros e a alterações significativas ao Plano Director ATM é aprovada nos termos do n.º 3 do artigo 6.º
+4. Sem prejuízo do n.º 2 do presente artigo, a posição da União no Conselho de Administração no que respeita às decisões relativas a alterações significativas do Plano Diretor ATM é adotada pela Comissão através de atos de execução adotados pelo procedimento de exame a que se refere o artigo 6.º, n.º 2.

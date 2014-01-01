@@ -8,6 +8,6 @@
 
 4. Os efectivos são determinados no quadro de pessoal da empresa comum que constará do orçamento anual.
 
-5. O pessoal da empresa comum é constituído por agentes temporários e agentes contratuais com contratos a termo certo que só podem ser renovados uma vez e por um período fixo. O período total de vigência do contrato não excede oito anos e em caso algum pode ser superior ao período de existência da empresa comum.
+5. O pessoal da Empresa Comum é constituído por agentes temporários e agentes contratuais. O período total de vigência do contrato não pode, em caso algum, ser superior ao período de existência da Empresa Comum.
 
 6. As despesas de pessoal são suportadas pela empresa comum.

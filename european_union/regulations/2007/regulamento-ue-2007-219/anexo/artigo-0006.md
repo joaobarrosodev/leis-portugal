@@ -1,6 +1,6 @@
 ###### Artigo 6.º — Prevenção de situações de conflito de interesses
 
-1. Os membros da Empresa Comum ou do Conselho de Administração e o pessoal da Empresa Comum não estão autorizados a participar na preparação, na avaliação ou no processo de adjudicação de contratos públicos se tiverem acordos de parceria com organismos que sejam potenciais candidatos aos concursos públicos ou se representarem esses organismos.
+1. Os membros da Empresa Comum ou do Conselho de Administração e o pessoal da Empresa Comum não estão autorizados a participar na preparação, na avaliação ou no processo de concessão de apoio financeiro da Empresa Comum, nomeadamente na sequência de concursos ou convites à apresentação de propostas, se forem proprietários, representarem ou tiverem celebrado acordos com organismos que sejam potenciais candidatos ou proponentes.
 
 2. Os membros da Empresa Comum e os membros do Conselho de Administração devem comunicar quaisquer interesses, pessoais ou colectivos, directos ou indirectos, que tenham no resultado das deliberações do Conselho de Administração relativamente a qualquer questão constante da ordem do dia. Este requisito é igualmente aplicável aos membros do pessoal em relação às tarefas que lhes competem.
 

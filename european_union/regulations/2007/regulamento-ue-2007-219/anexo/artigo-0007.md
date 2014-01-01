@@ -1,8 +1,18 @@
 ###### Artigo 7.º — Director executivo
 
-1. O director executivo é responsável pela gestão corrente da Empresa Comum, sendo igualmente o seu representante legal. [▼M1](http://publications.europa.eu/resource/celex/32008R1361) O director executivo exerce, em relação ao pessoal, os poderes previstos no n.º 2 do artigo 2.º-A do Regulamento (CE) n.º 219/2007.
+1. O director executivo é responsável pela gestão corrente da Empresa Comum, sendo igualmente o seu representante legal. [**►M1**](http://publications.europa.eu/resource/celex/32008R1361) O director executivo exerce, em relação ao pessoal, os poderes previstos no n.º 2 do artigo 2.º-A do Regulamento (CE) n.º 219/2007.**◄**
 
-2. O director executivo é nomeado pelo Conselho de Administração com base numa lista de, pelo menos, três candidatos proposta pela Comissão na sequência de um convite a manifestações de interesse publicado no *Jornal Oficial da União Europeia* e noutros meios de comunicação escrita ou na internet. O director executivo é nomeado por um período de três anos. Após uma avaliação pelo Conselho de Administração do desempenho do director executivo durante esse período, o seu mandato pode ser prolongado uma vez por um período não superior a quatro anos. Em qualquer caso, o mandato não pode exceder a duração da empresa comum definida no n.º 2 do artigo 1.º do Regulamento (CE) n.º 219/2007.
+2. O diretor executivo é contratado como agente temporário da Empresa Comum, nos termos do artigo 2.º, alínea a), do Regime aplicável aos outros agentes. O diretor executivo é nomeado pelo Conselho de Administração de entre uma lista de candidatos proposta pela Comissão, na sequência de um processo de seleção aberto e transparente.
+
+Para fins de celebração do contrato de diretor executivo, a Empresa Comum é representada pelo presidente do Conselho de Administração.
+
+O mandato do diretor executivo tem uma duração de cinco anos. No final desse prazo, a Comissão procede a uma avaliação que tenha em conta a avaliação do desempenho do diretor executivo e as atividades e os desafios futuros da Empresa Comum.
+
+O Conselho de Administração, deliberando sob proposta da Comissão, que tenha em conta a avaliação referida no presente número, terceiro parágrafo, pode prorrogar, uma vez, o mandato do diretor executivo, por um período não superior a cinco anos.
+
+Um diretor executivo cujo mandato tenha sido prorrogado não pode, no termo do período global, participar noutro processo de seleção para o mesmo posto.
+
+O diretor executivo só pode ser destituído das suas funções por decisão do Conselho de Administração, deliberando sob proposta da Comissão.
 
 3. O director executivo desempenha as suas funções com total independência, no âmbito dos poderes que lhe são atribuídos.
 

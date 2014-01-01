@@ -1,15 +1,5 @@
-###### Artigo 6.º — Comitologia
+###### Artigo 6.º — Procedimento de Comité
 
-1. A Comissão é assistida pelo Comité a que se refere o artigo 5.º
+1. A Comissão é assistida pelo Comité do Céu Único, criado pelo Regulamento (CE) n.º 549/2004. Esse comité deve ser entendido como comité na aceção do Regulamento (UE) n.º 182/2011.
 
-2. Sempre que seja feita referência ao presente número, são aplicáveis os artigos 4.º e 7.º da Decisão 1999/468/CE.
-
-O prazo previsto no n.º 3 do artigo 4.º da Decisão 1999/468/CE é de um mês.
-
-3. Sempre que seja feita referência ao presente número, são aplicáveis os artigos 5.º e 7.º da Decisão 1999/468/CE.
-
-O prazo previsto no n.º 6 do artigo 5.º da Decisão 1999/468/CE é de um mês.
-
-4. A Comissão pode consultar o Comité sobre qualquer outra questão relacionada com a aplicação do presente regulamento.
-
-5. O Comité aprova o seu regulamento interno.
+2. Caso que se faça referência ao presente número, aplica-se o artigo 5.º do Regulamento (UE) n.º 182/2011. Na falta de parecer do comité, a Comissão não pode adotar o projeto de ato de execução, aplicando-se o artigo 5.º, n.º 4, terceiro parágrafo, do Regulamento (UE) n.º 182/2011.
