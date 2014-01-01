@@ -14,6 +14,10 @@
 
 7 - A falta de apresentação no prazo que a administração tributária fixar dos elementos referidos no n.º 9 do artigo 66.º do Código do IRC é punível com coima de (euro) 500 a (euro) 10 000.
 
+8 - A falta de apresentação ou a apresentação fora do prazo legal das declarações previstas nas alíneas b) e d) do n.º 8 do artigo 69.º do Código do IRC é punível com coima de (euro) 500 a (euro) 22 500.
+
+> Alterado pelo/a Artigo 222.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
+
 > Alterado pelo/a Artigo 224.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 
 > Alterado pelo/a Artigo 12.º do/a [Lei n.º 20/2012 - Diário da República n.º 93/2012, Série I de 2012-05-14](https://diariodarepublica.pt/dr/detalhe/lei/20-2012-552023), em vigor a partir de 2012-05-15

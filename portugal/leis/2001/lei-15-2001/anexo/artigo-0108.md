@@ -6,7 +6,7 @@
 
 3 - A mesma coima é aplicável:
 
-a) Quando for violada a disciplina legal dos regimes aduaneiros;
+a) Quando for violada a disciplina legal dos regimes aduaneiros ou destinos aduaneiros;
 
 b) Quando tenha havido desvio do fim pressuposto no regime aduaneiro aplicado à mercadoria;
 
@@ -23,6 +23,8 @@ d) Quando, através de diversos formulários de despacho, se proceder à importa
 7 - Considera-se que esse dever não foi cumprido quando a informação constante do formulário não esteja correcta ou esteja incompleta, salvo quando os elementos incorrectos ou em falta possam ser supridos ou mandados suprir ao declarante, no acto de controlo, e as inexactidões ou omissões não sejam culposas.
 
 8 - A tentativa é punível.
+
+> Alterado pelo/a Artigo 222.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 
 > Alterado pelo/a Artigo 155.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 

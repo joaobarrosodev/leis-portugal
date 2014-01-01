@@ -40,7 +40,7 @@ r) Utilizar produtos que beneficiem de isenção, sem o reconhecimento prévio d
 
 3 - A coima prevista no número anterior é igualmente aplicável a quem:
 
-a) Introduzir no consumo, utilizar ou mantiver a posse de veículos tributáveis sem o cumprimento das obrigações prescritas por lei;
+a) Introduzir no consumo, expedir, exportar, utilizar ou mantiver a posse de veículos tributáveis sem o cumprimento das obrigações prescritas por lei;
 
 b) Utilizar veículo tributável com documentos inválidos ou fora das condições prescritas por lei ou pela Direcção-Geral das Alfândegas e dos Impostos Especiais sobre o Consumo ou violar o prazo de apresentação à alfândega de veículos tributáveis que se destinem a ser introduzidos no consumo ou a permanecer temporariamente em território nacional;
 
@@ -55,6 +55,8 @@ e) Obtiver benefício ou vantagem fiscal em veículos tributáveis por meio de f
 5 - O montante das coimas nos números anteriores é reduzido a metade no caso de os produtos objecto da infracção serem tributados à taxa zero.
 
 6 - O montante máximo da coima é agravado para o dobro nos casos previstos na alínea p) do n.º 2.
+
+> Alterado pelo/a Artigo 222.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 
 > Alterado pelo/a Artigo 224.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 

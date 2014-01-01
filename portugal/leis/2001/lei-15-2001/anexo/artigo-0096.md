@@ -8,7 +8,7 @@ b) Produzir, receber, armazenar, expedir, transportar, detiver ou consumir produ
 
 c) Receber, armazenar, expedir, transportar, detiver ou consumir produtos tributáveis, já introduzidos no consumo noutro Estado membro, sem o cumprimento das formalidades legalmente exigidas;
 
-d) Introduzir no consumo, detiver ou consumir produtos tributáveis com violação das normas nacionais ou comunitárias aplicáveis em matéria de marcação, coloração, desnaturação ou selagem;
+d) Introduzir no consumo, comercializar, detiver ou consumir produtos tributáveis com violação das normas nacionais ou europeias aplicáveis em matéria de marcação, coloração, desnaturação ou selagem;
 
 e) Introduzir no consumo, detiver ou consumir produtos tributáveis destinados a consumo noutra parcela do território nacional ou com fiscalidade diferenciada;
 
@@ -21,6 +21,8 @@ f) Obtiver, mediante falsas declarações ou qualquer outro meio fraudulento, um
 2 - Na mesma pena incorre quem, com intenção de se subtrair ao pagamento da prestação tributária devida, introduzir no consumo veículo tributável com obtenção de benefício ou vantagem fiscal mediante falsas declarações, ou qualquer outro meio fraudulento, se o valor da prestação tributária em falta for superior a (euro) 15 000.
 
 3 - A tentativa é punível.
+
+> Alterado pelo/a Artigo 222.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 
 > Alterado pelo/a Artigo 155.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 
