@@ -116,6 +116,8 @@
 
 [Artigo 41.º — Emissão de guias](artigo-0041.md)
 
+[Artigo 42.º-A — Pessoas coletivas](artigo-0042-a.md)
+
 #### Secção I — Princípios gerais
 
 [Artigo 43.º — Âmbito](artigo-0043.md)
