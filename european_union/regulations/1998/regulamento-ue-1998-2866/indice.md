@@ -8,12 +8,12 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/b940fd01-a1e0-4041-9c45-26f9f407a11d.0012.03/DOC_1#src.E0001)) JO C 412 de 31. 12. 1998, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/6d605bbc-b40e-11e3-86f9-01aa75ed71a1.0012.02/DOC_1#src.E0001)) JO C 412 de 31. 12. 1998, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/b940fd01-a1e0-4041-9c45-26f9f407a11d.0012.03/DOC_1#src.E0002)) Decisão 98/317/CE do Conselho, de 3 de Maio de 1998, nos termos do artigo 109.ºJ do Tratado (JO L 139 de 11. 5. 1998, p. 30).
+> ([^2^](http://publications.europa.eu/resource/cellar/6d605bbc-b40e-11e3-86f9-01aa75ed71a1.0012.02/DOC_1#src.E0002)) Decisão 98/317/CE do Conselho, de 3 de Maio de 1998, nos termos do artigo 109.ºJ do Tratado (JO L 139 de 11. 5. 1998, p. 30).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/b940fd01-a1e0-4041-9c45-26f9f407a11d.0012.03/DOC_1#src.E0003)) JO L 139 de 11. 5. 1998, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/6d605bbc-b40e-11e3-86f9-01aa75ed71a1.0012.02/DOC_1#src.E0003)) JO L 139 de 11. 5. 1998, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/b940fd01-a1e0-4041-9c45-26f9f407a11d.0012.03/DOC_1#src.E0004)) JO L 162 de 19. 6. 1997, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/6d605bbc-b40e-11e3-86f9-01aa75ed71a1.0012.02/DOC_1#src.E0004)) JO L 162 de 19. 6. 1997, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/b940fd01-a1e0-4041-9c45-26f9f407a11d.0012.03/DOC_1#src.E0005)) JO C 160 de 27. 5. 1998, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/6d605bbc-b40e-11e3-86f9-01aa75ed71a1.0012.02/DOC_1#src.E0005)) JO C 160 de 27. 5. 1998, p. 1.

@@ -16,6 +16,8 @@ As taxas de conversão irrevogavelmente fixadas entre o euro e as moedas dos Est
 | = | 1 936,27 | liras italianas |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32007R1135) |  |  |  |
 | = | 0,585274 | libras cipriotas |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0870) |  |  |  |
+| = | 0,702804 | lats letão |  |
 | [▼B](http://publications.europa.eu/resource/celex/31998R2866) |  |  |  |
 | = | 40,3399 | francos luxemburgueses |  |
 | [▼M3](http://publications.europa.eu/resource/celex/32007R1134) |  |  |  |
