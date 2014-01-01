@@ -4,13 +4,13 @@ Para efeitos da presente directiva, entende-se por:
 
 a) «Cuidados de saúde», os serviços de saúde prestados por profissionais de saúde aos doentes com o objectivo de avaliar, manter ou reabilitar o seu estado de saúde, incluindo a prescrição, a dispensa e o fornecimento de medicamentos e dispositivos médicos;
 
-b) «Pessoa segurada»: i) as pessoas, incluindo os membros da sua família e os seus sobreviventes, abrangidas pelo artigo 2.º do Regulamento (CE) n.º 883/2004 e que sejam pessoas seguradas na acepção da alínea c) do artigo 1.º do mesmo regulamento, e ii) os nacionais de um país terceiro abrangidos pelo Regulamento (CE) n.º 859/2003 ou pelo Regulamento (UE) n.º 1231/2010, ou que satisfaçam as condições estabelecidas na legislação do Estado-Membro de afiliação relativa ao direito às prestações;
+b) «Pessoa segurada»:
 
 i) as pessoas, incluindo os membros da sua família e os seus sobreviventes, abrangidas pelo artigo 2.º do Regulamento (CE) n.º 883/2004 e que sejam pessoas seguradas na acepção da alínea c) do artigo 1.º do mesmo regulamento, e
 
 ii) os nacionais de um país terceiro abrangidos pelo Regulamento (CE) n.º 859/2003 ou pelo Regulamento (UE) n.º 1231/2010, ou que satisfaçam as condições estabelecidas na legislação do Estado-Membro de afiliação relativa ao direito às prestações;
 
-c) «Estado-Membro de afiliação», i) para as pessoas a que se refere a subalínea i) da alínea b), o Estado-Membro competente para conceder às pessoas seguradas uma autorização prévia para receber tratamento adequado fora do Estado-Membro de residência nos termos do Regulamento (CE) n.º 883/2004 e do Regulamento (CE) n.º 987/2009, ii) para as pessoas a que se refere a subalínea ii) da alínea b), o Estado-Membro competente para conceder às pessoas seguradas uma autorização prévia para receber tratamento adequado noutro Estado-Membro nos termos do Regulamento (CE) n.º 859/2003 ou do Regulamento (UE) n.º 1231/2010. Se nenhum Estado-Membro for competente nos termos dos referidos regulamentos, o Estado-Membro de afiliação é o Estado-Membro em que as pessoas estão seguradas ou têm direito a prestações de doença nos termos da legislação desse Estado-Membro;
+c) «Estado-Membro de afiliação»,
 
 i) para as pessoas a que se refere a subalínea i) da alínea b), o Estado-Membro competente para conceder às pessoas seguradas uma autorização prévia para receber tratamento adequado fora do Estado-Membro de residência nos termos do Regulamento (CE) n.º 883/2004 e do Regulamento (CE) n.º 987/2009,
 

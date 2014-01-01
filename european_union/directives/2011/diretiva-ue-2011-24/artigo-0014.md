@@ -6,7 +6,7 @@
 
 a) Criação de sistemas e serviços de saúde em linha e aplicações interoperáveis que proporcionem vantagens económicas e sociais sustentáveis, com vista a alcançar um elevado nível de confiança e segurança, reforçar a continuidade dos cuidados e assegurar o acesso a cuidados de saúde seguros e de elevada qualidade;
 
-b) Elaboração de orientações sobre: i) uma lista não exaustiva de dados a incluir nos resumos sobre os doentes, que pode ser partilhada entre os profissionais de saúde, a fim de permitir a continuidade dos cuidados e de promover a segurança do doente além-fronteiras, e ii) métodos eficazes que permitam utilizar as informações médicas para efeitos de saúde pública e de investigação;
+b) Elaboração de orientações sobre:
 
 i) uma lista não exaustiva de dados a incluir nos resumos sobre os doentes, que pode ser partilhada entre os profissionais de saúde, a fim de permitir a continuidade dos cuidados e de promover a segurança do doente além-fronteiras, e
 

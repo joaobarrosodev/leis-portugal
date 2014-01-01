@@ -4,7 +4,7 @@
 
 2. Os cuidados de saúde que podem ser sujeitos a autorização prévia ficam limitados aos cuidados de saúde que:
 
-a) Estejam sujeitos a requisitos de planeamento relacionados com o objectivo de garantir um acesso suficiente e permanente a uma gama equilibrada de tratamentos de elevada qualidade no Estado-Membro em questão ou com o desejo de controlar os custos e evitar, tanto quanto possível, o desperdício de recursos financeiros, técnicos e humanos, e: i) que impliquem o internamento hospitalar do doente durante, pelo menos, uma noite, ou ii) exijam o recurso a infra-estruturas ou equipamentos médicos altamente especializados e onerosos;
+a) Estejam sujeitos a requisitos de planeamento relacionados com o objectivo de garantir um acesso suficiente e permanente a uma gama equilibrada de tratamentos de elevada qualidade no Estado-Membro em questão ou com o desejo de controlar os custos e evitar, tanto quanto possível, o desperdício de recursos financeiros, técnicos e humanos, e:
 
 i) que impliquem o internamento hospitalar do doente durante, pelo menos, uma noite, ou
 

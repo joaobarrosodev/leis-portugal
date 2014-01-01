@@ -28,7 +28,7 @@ b) Fomentando a participação dos prestadores de cuidados de saúde e dos centr
 
 4. Para efeitos do n.º 1, a Comissão:
 
-a) Adopta uma lista dos critérios e condições que as redes europeias de referência deverão satisfazer, bem como as condições e critérios exigidos aos prestadores de cuidados de saúde que desejem integrar as redes europeias de referência. Estes critérios e condições destinam-se a garantir, nomeadamente, que as redes europeias de referência: i) disponham das capacidades e conhecimentos adequados para diagnosticar, acompanhar e gerir os doentes, com base nos bons resultados conseguidos, quando aplicável, ii) adoptem uma abordagem multidisciplinar, iii) disponham de um nível elevado de conhecimentos e de capacidades que lhes permitam elaborar orientações sobre boas práticas, aplicar medidas com base nos resultados e garantir o controlo da qualidade, iv) contribuam para o desenvolvimento da investigação, v) organizem actividades de ensino e formação, e vi) colaborem estreitamente com outros centros e redes de conhecimento especializado aos níveis nacional e internacional;
+a) Adopta uma lista dos critérios e condições que as redes europeias de referência deverão satisfazer, bem como as condições e critérios exigidos aos prestadores de cuidados de saúde que desejem integrar as redes europeias de referência. Estes critérios e condições destinam-se a garantir, nomeadamente, que as redes europeias de referência:
 
 i) disponham das capacidades e conhecimentos adequados para diagnosticar, acompanhar e gerir os doentes, com base nos bons resultados conseguidos, quando aplicável,
 
