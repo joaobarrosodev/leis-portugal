@@ -1,0 +1,9 @@
+###### Artigo 12.º — Monitorização e avaliação das ações
+
+1. A Comissão procede regularmente à monitorização das suas ações e à revisão dos progressos realizados para alcançar os resultados previstos, em termos de realizações e de consequências. A Comissão procede também à avaliação do impacto e da eficácia das suas políticas e ações setoriais e da eficácia da programação, recorrendo sempre que necessário a avaliações externas independentes. São devidamente tidas em conta as propostas apresentadas pelo Parlamento Europeu ou pelo Conselho para a realização de avaliações externas independentes. As avaliações devem basear-se nos princípios de boas práticas do CAD da OCDE, procurando determinar se foram atingidos os objetivos específicos, sempre que possível tendo em conta a igualdade de género, e formular recomendações tendo em vista a melhoria das futuras operações. Essas avaliações são realizadas com base em indicadores pré-definidos, claros, transparentes e, se for caso disso, específicos por país e mensuráveis.
+
+2. A Comissão envia os seus relatórios de avaliação ao Parlamento Europeu, ao Conselho e aos Estados-Membros através do comité pertinente referido no artigo 16.º. A pedido dos Estados-Membros, podem ser debatidas nesse comité avaliações específicas. Os resultados devem ser tidos em conta na conceção dos programas e na afetação dos recursos.
+
+3. A Comissão associa na medida adequada todas as partes interessadas à fase de avaliação da assistência da União prestada ao abrigo do presente regulamento e pode, sempre que adequado, proceder a avaliações conjuntas com Estados-Membros e parceiros do desenvolvimento.
+
+4. O relatório referido no artigo 13.º reflete os principais ensinamentos retirados e o seguimento dado às recomendações das avaliações realizadas nos anos anteriores.

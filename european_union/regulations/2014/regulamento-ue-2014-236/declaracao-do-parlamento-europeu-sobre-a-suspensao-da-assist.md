@@ -1,0 +1,7 @@
+## Declaração do Parlamento Europeu sobre a suspensão da assistência concedida ao abrigo dos instrumentos financeiros
+
+O Parlamento Europeu observa que o Regulamento (UE) n.º 233/2014 do Parlamento Europeu e do Conselho, de 11 de março de 2014, que cria um Instrumento de Financiamento da Cooperação para o Desenvolvimento para o período 2014-2020, o Regulamento (UE) n.º 232/2014 do Parlamento Europeu e do Conselho, de 11 de março de 2014, que cria um Instrumento Europeu de Vizinhança, o Regulamento (UE) n.º 234/2014 do Parlamento Europeu e do Conselho, de 11 de março de 2014, que cria um Instrumento de Parceria para a cooperação com países terceiros, e o Regulamento (UE) n.º 231/2014 do Parlamento Europeu e do Conselho, de 11 de março de 2014, relativo ao Instrumento de Assistência de Pré-Adesão (IPA II) não contêm qualquer referência explícita à possibilidade de suspensão da assistência nos casos em que um país beneficiário não respeite os princípios básicos definidos no instrumento e, nomeadamente, os princípios da democracia, do Estado de direito e do respeito pelos direitos humanos.
+
+O Parlamento Europeu considera que qualquer suspensão da assistência ao abrigo destes instrumentos modificaria o regime financeiro global acordado nos termos do processo legislativo ordinário. Enquanto colegislador e um dos ramos da autoridade orçamental, o Parlamento Europeu poderá, por conseguinte, exercer plenamente as suas prerrogativas a esse respeito, caso tal decisão venha a ser tomada.
+
+---
