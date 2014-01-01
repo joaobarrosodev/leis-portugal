@@ -12,6 +12,8 @@ c) Assistência mútua e cooperação da administração tributária com as admi
 
 d) Colaboração com a justiça nos termos do Código de Processo Civil e Código de Processo Penal.
 
+e) Confirmação do número de identificação fiscal e domicílio fiscal às entidades legalmente competentes para a realização do registo comercial, predial ou automóvel.
+
 3 - O dever de confidencialidade comunica-se a quem quer que, ao abrigo do número anterior, obtenha elementos protegidos pelo segredo fiscal, nos mesmos termos do sigilo da administração tributária.
 
 4 - O dever de confidencialidade não prejudica o acesso do sujeito passivo aos dados sobre a situação tributária de outros sujeitos passivos que sejam comprovadamente necessários à fundamentação da reclamação, recurso ou impugnação judicial, desde que expurgados de quaisquer elementos susceptíveis de identificar a pessoa ou pessoas a que dizem respeito.
@@ -23,6 +25,8 @@ a) A divulgação de listas de contribuintes cuja situação tributária não se
 b) A publicação de rendimentos declarados ou apurados por categorias de rendimentos, contribuintes, sectores de actividades ou outras, de acordo com listas que a administração tributária deve organizar anualmente a fim de assegurar a transparência e publicidade.
 
 6 - Considera-se como situação tributária regularizada, para efeitos do disposto na alínea a) do número anterior, o pagamento integral de quaisquer tributos, a inexistência de situações de mora ou a sua regularização em conformidade com as disposições e planos previstos no Código de Procedimento e de Processo Tributário e demais legislação em vigor.
+
+> Alterado pelo/a Artigo 213.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 
 > Alterado pelo/a Artigo 57.º do/a [Lei n.º 60-A/2005 - Diário da República n.º 250/2005, 1º Suplemento, Série I-A de 2005-12-30](https://diariodarepublica.pt/dr/detalhe/lei/60-a-2005-376234), em vigor a partir de 2006-01-01
 

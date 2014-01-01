@@ -6,4 +6,8 @@
 
 3 - A administração tributária deve proceder à conversão das informações vinculativas ou de outro tipo de entendimento prestado aos contribuintes em circulares administrativas, quando tenha sido colocada questão de direito relevante e esta tenha sido apreciada no mesmo sentido em três pedidos de informação ou seja previsível que o venha a ser.
 
+4 - A administração tributária deve rever as orientações genéricas referidas no n.º 1 atendendo, nomeadamente, à jurisprudência dos tribunais superiores.
+
+> Alterado pelo/a Artigo 213.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
+
 > Aditado pelo/a Artigo 108.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01

@@ -1,6 +1,6 @@
 ###### Artigo 75.º — Declaração e outros elementos dos contribuintes
 
-1 - Presumem-se verdadeiras e de boa fé as declarações dos contribuintes apresentadas nos termos previstos na lei, bem como os dados e apuramentos inscritos na sua contabilidade ou escrita, quando estas estiverem organizadas de acordo com a legislação comercial e fiscal.
+1 - Presumem-se verdadeiras e de boa-fé as declarações dos contribuintes apresentadas nos termos previstos na lei, bem como os dados e apuramentos inscritos na sua contabilidade ou escrita, quando estas estiverem organizadas de acordo com a legislação comercial e fiscal, sem prejuízo dos demais requisitos de que depende a dedutibilidade dos gastos.
 
 2 - A presunção referida no número anterior não se verifica quando:
 
@@ -13,5 +13,7 @@ c) A matéria tributável do sujeito passivo se afastar significativamente para 
 d) Os rendimentos declarados em sede de IRS se afastarem significativamente para menos, sem razão justificativa, dos padrões de rendimento que razoavelmente possam permitir as manifestações de fortuna evidenciadas pelo sujeito passivo nos termos do artigo 89.º-A.
 
 3 - A força probatória dos dados informáticos dos contribuintes depende, salvo o disposto em lei especial, do fornecimento da documentação relativa à sua análise, programação e execução e da possibilidade de a administração tributária os confirmar.
+
+> Alterado pelo/a Artigo 213.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 
 > Alterado pelo/a Artigo 13.º do/a [Lei n.º 30-G/2000 - Diário da República n.º 299/2000, Suplemento n.º 3, Série I-A de 2000-12-29](https://diariodarepublica.pt/dr/detalhe/lei/30-g-2000-212015), em vigor a partir de 2001-01-01
