@@ -24,6 +24,8 @@ Esse limite máximo é igual à componente de cada tipo de pagamento directo nos
 
 Em derrogação do segundo parágrafo, no caso da Croácia, esse limite máximo é determinado com base nos limites máximos nacionais fixados no artigo 104.º, n.º 4, e no artigo 112.º, n.º 5, no que se refere respectivamente aos pagamentos para a carne de ovino ou de caprino e aos pagamentos para a carne de bovino referidos nos artigos 52.º e 53.º, tendo em conta o calendário de introdução dos pagamentos directos estabelecido no artigo 121.º.
 
+Em relação a 2014, os limites máximos para os pagamentos diretos referidos nos artigos 52.º e 53.º devem ser idênticos aos limites previstos para 2013, multiplicados por um coeficiente a calcular em relação a cada Estado-Membro em causa, dividindo o limite máximo nacional relativo a 2014, indicado no Anexo VIII, pelo limite máximo nacional relativo a 2013. Esta multiplicação só é aplicável aos Estados-Membros em que o limite máximo nacional relativo a 2014, fixado no Anexo VIII, seja inferior ao limite máximo nacional relativo a 2013.
+
 3. Qualquer Estado-Membro que aplique a possibilidade prevista no quinto parágrafo do n.º 1 deverá apresentar, até 1 de Dezembro de 2009, as seguintes informações à Comissão:
 
 a) A repartição por região dos montantes previstos para a medida ou medidas em questão para os anos 2010 a 2012, segundo critérios objectivos,

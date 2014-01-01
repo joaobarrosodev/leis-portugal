@@ -8,6 +8,4 @@ a) As alterações dos montantes máximos dos pagamentos directos que podem ser 
 
 b) As alterações do regime de modulação voluntária previsto no Regulamento (CE) n.º 378/2007;
 
-c) As alterações estruturais das explorações;
-
-d) As transferências para o FEADER de acordo com o artigo 136.º do presente regulamento.
+c) As alterações estruturais das explorações.

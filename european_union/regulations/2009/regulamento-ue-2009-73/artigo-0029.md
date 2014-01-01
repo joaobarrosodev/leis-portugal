@@ -15,3 +15,5 @@ b) Autorizar os Estados-Membros, sob reserva da situação orçamental, a pagar 
 i) até 50 % dos pagamentos,
 
 ii) até 80 % dos pagamentos, caso tenham já sido previstos adiantamentos.
+
+5. Em derrogação do n.º 2, os Estados-Membros podem, a partir de 16 de outubro de 2014, pagar adiantamentos aos agricultores até 50 % dos pagamentos diretos, a título dos regimes de apoio enumerados no Anexo I, relativamente aos pedidos efetuados em 2014. No que diz respeito aos pagamentos para a carne de bovino previstos no Título IV, Capítulo 1, Secção 11, os Estados-Membros podem aumentar essa percentagem até ao limite de 80 %.

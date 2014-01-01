@@ -6,7 +6,7 @@ O Regulamento (CE) n.º 378/2007 é alterado do seguinte modo:
 
 a) O n.º 3 passa a ter a seguinte redacção:
 
-«3. As reduções ao abrigo da modulação voluntária processam-se numa base idêntica à do cálculo aplicável à modulação, em aplicação do artigo 7.º do Regulamento (CE) n.º 73/2009 do Conselho, de 19 de Janeiro de 2009, que estabelece regras comuns para os regimes de apoio directo aos agricultores no âmbito da Política Agrícola Comum e institui determinados regimes de apoio aos agricultores ([^42^](http://publications.europa.eu/resource/cellar/ac1c60d9-7955-4e9c-a9e0-49ee616d3af1.0018.03/DOC_1#E0043)).
+«3. As reduções ao abrigo da modulação voluntária processam-se numa base idêntica à do cálculo aplicável à modulação, em aplicação do artigo 7.º do Regulamento (CE) n.º 73/2009 do Conselho, de 19 de Janeiro de 2009, que estabelece regras comuns para os regimes de apoio directo aos agricultores no âmbito da Política Agrícola Comum e institui determinados regimes de apoio aos agricultores ([^44^](http://publications.europa.eu/resource/cellar/9a0efa19-c724-49aa-ae7e-e37ea603cdc4.0041.03/DOC_2#E0045)).
 
 b) É aditado o seguinte número:
 

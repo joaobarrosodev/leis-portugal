@@ -2,19 +2,23 @@
 
 | Ponto A. |  |  |
 | --- | --- | --- |
-| 1. | Directiva 79/409/CEE do Conselho, de 2 de Abril de 1979, relativa à conservação das aves selvagens (JO L 103 de 25.4.1979, p. 1) | N.º 1 e alínea b) do n.º 2 do artigo 3.º, n.^os^ 1, 2 e 4 do artigo 4.º e alíneas a), b) e d) do artigo 5.º |
-| 2. | Directiva 80/68/CEE do Conselho, de 17 de Dezembro de 1979, relativa à protecção das águas subterrâneas contra a poluição causada por certas substâncias perigosas (JO L 20 de 26.1.1980, p. 43) | Artigos 4.º e 5.º |
-| 3. | Directiva 86/278/CEE do Conselho, de 12 de Junho de 1986, relativa à protecção do ambiente, e em especial dos solos, na utilização agrícola de lamas de depuração (JO L 181 de 4.7.1986, p. 6) | Artigo 3.º |
-| 4. | Directiva 91/676/CEE do Conselho, de 12 de Dezembro de 1991, relativa à protecção das águas contra a poluição causada por nitratos de origem agrícola (JO L 375 de 31.12.1991, p. 1) | Artigos 4.º e 5.º |
-| 5. | Directiva 92/43/CEE do Conselho, de 21 de Maio de 1992, relativa à preservação dos habitats naturais e da fauna e da flora selvagens (JO L 206 de 22.7.1992, p. 7) | Artigo 6.º e alínea a) do n.º 1 do artigo 13.º |
+| [▼M13](http://publications.europa.eu/resource/celex/32013R1310) |  |  |
+| 1. | Diretiva 79/409/CEE do Conselho, de 2 de abril de 1979, relativa à conservação das aves selvagens (JO L 103 de 25.4.1979, p. 1) | Artigo 3.º, n.º 1, artigo 3.º, n.º 2, alínea b), artigo 4.º, n.^os^ 1, 2 e 4, e artigo 5.º, alíneas a), b) e d) |
+| 2. | — | — |
+| 3. | Diretiva 86/278/CEE do Conselho, de 12 de junho de 1986, relativa à proteção do ambiente, e em especial dos solos, na utilização agrícola de lamas de depuração (JO L 181 de 4.7.1986, p. 6) | Artigo 3.º |
+| 4. | Diretiva 91/676/CEE do Conselho, de 12 de dezembro de 1991, relativa à proteção das águas contra a poluição causada por nitratos de origem agrícola (JO L 375 de 31.12.1991, p. 1) | Artigos 4.º e 5.º |
+| 5. | Diretiva 92/43/CEE do Conselho, de 21 de maio de 1992, relativa à preservação dos habitats naturais e da fauna e da flora selvagens (JO L 206 de 22.7.1992, p. 7) | Artigo 6.º e artigo 13.º, n.º 1, alínea a) |
+| [▼B](http://publications.europa.eu/resource/celex/32009R0073) |  |  |
 | Saúde pública e saúde animal |  |  |
 | 6. | Directiva 2008/71/CE do Conselho, de 15 de Julho de 2008, relativa à identificação e ao registo de suínos (JO L 213 de 8.8.2008, p. 31) | Artigos 3.º, 4.º e 5.º |
 | 7. | Regulamento (CE) n.º 1760/2000 do Parlamento Europeu e do Conselho, de 17 de Julho de 2000, que estabelece um regime de identificação e registo de bovinos e relativo à rotulagem da carne de bovino e dos produtos à base de carne de bovino (JO L 204 de 11.8.2000, p. 1) | Artigos 4.º e 7.º |
 | 8. | Regulamento (CE) n.º 21/2004 do Conselho, de 17 de Dezembro de 2003, que estabelece um sistema de identificação e registo de ovinos e caprinos (JO L 5 de 9.1.2004, p. 8) | Artigos 3.º, 4.º e 5.º |
 | Ponto B. |  |  |
-| 9. | Directiva 91/414/CEE do Conselho, de 15 de Julho de 1991, relativa à colocação dos produtos fitofarmacêuticos no mercado (JO L 230 de 19.8.1991, p. 1) | Artigo 3.º |
+| [▼M13](http://publications.europa.eu/resource/celex/32013R1310) |  |  |
+| 9. | Regulamento (CE) n.º 1107/2009 do Parlamento Europeu e do Conselho, de 21 de outubro de 2009, relativo à colocação dos produtos fitofarmacêuticos no mercado e que revoga as Diretivas 79/117/CEE e 91/414/CEE do Conselho (JO L 309 de 24.11.2009, p. 1). | Artigo 55.º, primeira e segunda frases |
+| [▼B](http://publications.europa.eu/resource/celex/32009R0073) |  |  |
 | 10. | Directiva 96/22/CE do Conselho, de 29 de Abril de 1996, relativa à proibição de utilização de certas substâncias com efeitos hormonais ou tireostáticos e de substâncias β-agonistas em produção animal (JO L 125 de 23.5.1996, p. 3) | Alíneas a), b), d) e e) do artigo 3.º e artigos 4.º, 5.º e 7.º |
-| 11. | Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho, de 28 de Janeiro de 2002, que determina os princípios e normas gerais da legislação alimentar, cria a Autoridade Europeia para a Segurança dos Alimentos e estabelece procedimentos em matéria de segurança dos géneros alimentícios (JO L 31 de 1.2.2002, p. 1) | Artigos 14.º e 15.º, n.º 1 do artigo 17.º [(^1^)](http://publications.europa.eu/resource/cellar/ac1c60d9-7955-4e9c-a9e0-49ee616d3af1.0018.03/DOC_1#E0045) e artigos 18.º, 19.º e 20.º |
+| 11. | Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho, de 28 de Janeiro de 2002, que determina os princípios e normas gerais da legislação alimentar, cria a Autoridade Europeia para a Segurança dos Alimentos e estabelece procedimentos em matéria de segurança dos géneros alimentícios (JO L 31 de 1.2.2002, p. 1) | Artigos 14.º e 15.º, n.º 1 do artigo 17.º [(^1^)](http://publications.europa.eu/resource/cellar/9a0efa19-c724-49aa-ae7e-e37ea603cdc4.0041.03/DOC_2#E0047) e artigos 18.º, 19.º e 20.º |
 | 12. | Regulamento (CE) n.º 999/2001 do Parlamento Europeu e do Conselho, de 22 de Maio de 2001, que estabelece regras para a prevenção, o controlo e a erradicação de determinadas encefalopatias espongiformes transmissíveis (JO L 147 de 31.5.2001, p. 1) | Artigos 7.º, 11.º, 12.º, 13.º e 15.º |
 | Notificação de doenças |  |  |
 | 13. | Directiva 85/511/CEE do Conselho, de 18 de Novembro de 1985, que estabelece medidas comunitárias de luta contra a febre aftosa (JO L 315 de 26.11.1985, p. 11) | Artigo 3.º |

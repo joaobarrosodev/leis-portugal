@@ -4,7 +4,7 @@
 
 a) Os limites máximos nacionais fixados no Anexo VIII do presente regulamento; e
 
-b) O valor total de todos os direitos ao pagamento atribuídos e dos limites máximos fixados nos termos do n.º 2 do artigo 51.º e do n.º 3 do artigo 69.º do presente regulamento ou, para 2009, dos limites máximos fixados nos termos do n.º 2 do artigo 64.º do Regulamento (CE) n.º 1782/2003.
+b) O valor total de todos os direitos ao pagamento atribuídos e os limites máximos fixados nos termos do artigo 51.º, n.º 2, do artigo 69.º, n.º 3, e do artigo 72.º-B do presente regulamento.
 
 2. Os Estados-Membros podem utilizar a reserva nacional para atribuir, com carácter prioritário, de acordo com critérios objectivos e de uma forma que assegure a igualdade de tratamento dos agricultores e evite distorções do mercado e da concorrência direitos ao pagamento a agricultores que iniciem a sua actividade agrícola,.
 

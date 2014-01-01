@@ -220,6 +220,14 @@
 
 [Artigo 72.º — Disposições transitórias](artigo-0072.md)
 
+## CAPÍTULO 5-A
+
+### Pagamento redistributivo em 2014
+
+[Artigo 72.º-A — Regras gerais](artigo-0072-a.md)
+
+[Artigo 72.º-B — Disposições financeiras](artigo-0072-b.md)
+
 ## TÍTULO IV
 
 ### OUTROS REGIMES DE AJUDA
@@ -400,6 +408,14 @@
 
 [Artigo 125.º — Comunicação](artigo-0125.md)
 
+## CAPÍTULO 2-A
+
+### Pagamento redistributivo em 2014
+
+[Artigo 125.º-A — Regras gerais](artigo-0125-a.md)
+
+[Artigo 125.º-B — Disposições financeiras](artigo-0125-b.md)
+
 ## CAPÍTULO 3
 
 ### Pagamentos específicos e apoio específico
@@ -424,13 +440,19 @@
 
 [Artigo 133.º — Ajudas estatais em Chipre](artigo-0133.md)
 
-[Artigo 133.º-A — Ajuda nacional transitória](artigo-0133-a.md)
+[Artigo 133.º-A](artigo-0133-a.md)
+
+[Ajuda nacional transitória em 2013](ajuda-nacional-transitoria-em-2013.md)
+
+[Artigo 133.º-B — Ajuda nacional transitória em 2014](artigo-0133-b.md)
 
 ## TÍTULO VI
 
 ### Transferências financeiras
 
-[Artigo 136.º — Transferência para o FEADER](artigo-0136.md)
+[Artigo 136.º-A — Flexibilidade entre pilares](artigo-0136-a.md)
+
+[Artigo 136.º-B — Transferência para o FEADER](artigo-0136-b.md)
 
 ## TÍTULO VII
 
@@ -447,6 +469,8 @@
 [Artigo 139.º — Ajudas estatais](artigo-0139.md)
 
 [Artigo 140.º — Transmissão de informações à Comissão](artigo-0140.md)
+
+[Artigo 140.º-A — Delegação de poderes](artigo-0140-a.md)
 
 [Artigo 141.º — Comité de Gestão dos Pagamentos Directos](artigo-0141.md)
 
@@ -492,9 +516,17 @@
 
 [ANEXO VII](anexo-vii/anexo.md)
 
-## ANEXO VIII
+[ANEXO VIII](anexo-viii/anexo.md)
 
-[Limites máximos nacionais referidos no artigo 40.º](anexo-viii/limites-maximos-nacionais-referidos-no-artigo-40-o.md)
+## ANEXO VIII-A
+
+[Montantes resultantes da aplicação do artigo 136.º-A em 2014](anexo-viii-a/montantes-resultantes-da-aplicacao-do-artigo-136-o-a-em-2014.md)
+
+[ANEXO VIII-B](anexo-viii-b/anexo.md)
+
+[ANEXO VIII-C](anexo-viii-c/anexo.md)
+
+[ANEXO VIII-D](anexo-viii-d/anexo.md)
 
 ## ANEXO IX
 
@@ -528,94 +560,98 @@
 
 [ANEXO XVII](anexo-xvii/anexo.md)
 
-## ANEXO XVII-A
-
-[AJUDAS NACIONAIS TRANSITÓRIAS EM CHIPRE](anexo-xvii-a/ajudas-nacionais-transitorias-em-chipre.md)
+[Anexo XVII-A](anexo-xvii-a/anexo.md)
 
 [ANEXO XVIII](anexo-xviii/anexo.md)
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/ac1c60d9-7955-4e9c-a9e0-49ee616d3af1.0018.03/DOC_1#src.E0001)) Parecer emitido em 19 de Novembro de 2008 (ainda não publicado no Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/9a0efa19-c724-49aa-ae7e-e37ea603cdc4.0041.03/DOC_2#src.E0001)) Parecer emitido em 19 de Novembro de 2008 (ainda não publicado no Jornal Oficial).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/ac1c60d9-7955-4e9c-a9e0-49ee616d3af1.0018.03/DOC_1#src.E0002)) Parecer emitido em 23 de Outubro de 2008 (ainda não publicado no Jornal Oficial). Parecer emitido na sequência de consulta não obrigatória.
+> ([^2^](http://publications.europa.eu/resource/cellar/9a0efa19-c724-49aa-ae7e-e37ea603cdc4.0041.03/DOC_2#src.E0002)) Parecer emitido em 23 de Outubro de 2008 (ainda não publicado no Jornal Oficial). Parecer emitido na sequência de consulta não obrigatória.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/ac1c60d9-7955-4e9c-a9e0-49ee616d3af1.0018.03/DOC_1#src.E0003)) Parecer emitido em 8 de Outubro de 2008 (ainda não publicado no Jornal Oficial). Parecer emitido na sequência de consulta não obrigatória.
+> ([^3^](http://publications.europa.eu/resource/cellar/9a0efa19-c724-49aa-ae7e-e37ea603cdc4.0041.03/DOC_2#src.E0003)) Parecer emitido em 8 de Outubro de 2008 (ainda não publicado no Jornal Oficial). Parecer emitido na sequência de consulta não obrigatória.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/ac1c60d9-7955-4e9c-a9e0-49ee616d3af1.0018.03/DOC_1#src.E0004)) JO L 270 de 21.10.2003, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/9a0efa19-c724-49aa-ae7e-e37ea603cdc4.0041.03/DOC_2#src.E0004)) JO L 270 de 21.10.2003, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/ac1c60d9-7955-4e9c-a9e0-49ee616d3af1.0018.03/DOC_1#src.E0005)) Decisão 2002/358/CE do Conselho, de 25 de Abril de 2002, relativa à aprovação, em nome da Comunidade Europeia, do Protocolo de Quioto da Convenção-Quadro das Nações Unidas sobre as alterações climáticas e ao cumprimento conjunto dos respectivos compromissos (JO L 130 de 15.5.2002, p. 1).
+> ([^5^](http://publications.europa.eu/resource/cellar/9a0efa19-c724-49aa-ae7e-e37ea603cdc4.0041.03/DOC_2#src.E0005)) Decisão 2002/358/CE do Conselho, de 25 de Abril de 2002, relativa à aprovação, em nome da Comunidade Europeia, do Protocolo de Quioto da Convenção-Quadro das Nações Unidas sobre as alterações climáticas e ao cumprimento conjunto dos respectivos compromissos (JO L 130 de 15.5.2002, p. 1).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/ac1c60d9-7955-4e9c-a9e0-49ee616d3af1.0018.03/DOC_1#src.E0006)) JO L 299 de 16.11.2007, p. 1.
+> ([^6^](http://publications.europa.eu/resource/cellar/9a0efa19-c724-49aa-ae7e-e37ea603cdc4.0041.03/DOC_2#src.E0006)) JO L 299 de 16.11.2007, p. 1.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/ac1c60d9-7955-4e9c-a9e0-49ee616d3af1.0018.03/DOC_1#src.E0007)) JO L 277 de 21.10.2005, p. 1.
+> ([^7^](http://publications.europa.eu/resource/cellar/9a0efa19-c724-49aa-ae7e-e37ea603cdc4.0041.03/DOC_2#src.E0007)) JO L 277 de 21.10.2005, p. 1.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/ac1c60d9-7955-4e9c-a9e0-49ee616d3af1.0018.03/DOC_1#src.E0008)) JO L 95 de 5.4.2007, p. 1.
+> ([^8^](http://publications.europa.eu/resource/cellar/9a0efa19-c724-49aa-ae7e-e37ea603cdc4.0041.03/DOC_2#src.E0008)) JO L 95 de 5.4.2007, p. 1.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/ac1c60d9-7955-4e9c-a9e0-49ee616d3af1.0018.03/DOC_1#src.E0009)) JO L 209 de 11.8.2005, p. 1.
+> ([^9^](http://publications.europa.eu/resource/cellar/9a0efa19-c724-49aa-ae7e-e37ea603cdc4.0041.03/DOC_2#src.E0009)) JO L 209 de 11.8.2005, p. 1.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/ac1c60d9-7955-4e9c-a9e0-49ee616d3af1.0018.03/DOC_1#src.E0010)) JO L 63 de 23.6.2007, p. 17.
+> ([^10^](http://publications.europa.eu/resource/cellar/9a0efa19-c724-49aa-ae7e-e37ea603cdc4.0041.03/DOC_2#src.E0010)) JO L 63 de 23.6.2007, p. 17.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/ac1c60d9-7955-4e9c-a9e0-49ee616d3af1.0018.03/DOC_1#src.E0011)) Ver página 1 do presente Jornal Oficial.
+> ([^11^](http://publications.europa.eu/resource/cellar/9a0efa19-c724-49aa-ae7e-e37ea603cdc4.0041.03/DOC_2#src.E0011)) Ver página 1 do presente Jornal Oficial.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/ac1c60d9-7955-4e9c-a9e0-49ee616d3af1.0018.03/DOC_1#src.E0012)) JO L 204 de 11.8.2000, p. 1.
+> ([^12^](http://publications.europa.eu/resource/cellar/9a0efa19-c724-49aa-ae7e-e37ea603cdc4.0041.03/DOC_2#src.E0012)) JO L 204 de 11.8.2000, p. 1.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/ac1c60d9-7955-4e9c-a9e0-49ee616d3af1.0018.03/DOC_1#src.E0013)) JO L 5 de 9.1.2004, p. 8.
+> ([^13^](http://publications.europa.eu/resource/cellar/9a0efa19-c724-49aa-ae7e-e37ea603cdc4.0041.03/DOC_2#src.E0013)) JO L 5 de 9.1.2004, p. 8.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/ac1c60d9-7955-4e9c-a9e0-49ee616d3af1.0018.03/DOC_1#src.E0014)) JO L 58 de 28.2.2006, p. 42.
+> ([^14^](http://publications.europa.eu/resource/cellar/9a0efa19-c724-49aa-ae7e-e37ea603cdc4.0041.03/DOC_2#src.E0014)) JO L 58 de 28.2.2006, p. 42.
 
-> ([^15^](http://publications.europa.eu/resource/cellar/ac1c60d9-7955-4e9c-a9e0-49ee616d3af1.0018.03/DOC_1#src.E0015)) JO L 42 de 14.2.2006, p. 1.
+> ([^15^](http://publications.europa.eu/resource/cellar/9a0efa19-c724-49aa-ae7e-e37ea603cdc4.0041.03/DOC_2#src.E0015)) JO L 42 de 14.2.2006, p. 1.
 
-> ([^16^](http://publications.europa.eu/resource/cellar/ac1c60d9-7955-4e9c-a9e0-49ee616d3af1.0018.03/DOC_1#src.E0016)) JO L 184 de 17.7.1999, p. 23.
+> ([^16^](http://publications.europa.eu/resource/cellar/9a0efa19-c724-49aa-ae7e-e37ea603cdc4.0041.03/DOC_2#src.E0016)) JO L 184 de 17.7.1999, p. 23.
 
-> ([^17^](http://publications.europa.eu/resource/cellar/ac1c60d9-7955-4e9c-a9e0-49ee616d3af1.0018.03/DOC_1#src.E0017)) JO C 139 de 14.6.2006, p. 1.
+> ([^17^](http://publications.europa.eu/resource/cellar/9a0efa19-c724-49aa-ae7e-e37ea603cdc4.0041.03/DOC_2#src.E0017)) JO C 139 de 14.6.2006, p. 1.
 
-> ([^18^](http://publications.europa.eu/resource/cellar/ac1c60d9-7955-4e9c-a9e0-49ee616d3af1.0018.03/DOC_1#src.E0018)) JO L 323 de 28.11.2002, p. 48.
+> ([^18^](http://publications.europa.eu/resource/cellar/9a0efa19-c724-49aa-ae7e-e37ea603cdc4.0041.03/DOC_2#src.E0018)) JO L 323 de 28.11.2002, p. 48.
 
-> ([^19^](http://publications.europa.eu/resource/cellar/ac1c60d9-7955-4e9c-a9e0-49ee616d3af1.0018.03/DOC_1#src.E0019)) JO L 213 de 8.8.2008, p. 31.
+> ([^19^](http://publications.europa.eu/resource/cellar/9a0efa19-c724-49aa-ae7e-e37ea603cdc4.0041.03/DOC_2#src.E0019)) JO L 213 de 8.8.2008, p. 31.
 
-> ([^20^](http://publications.europa.eu/resource/cellar/ac1c60d9-7955-4e9c-a9e0-49ee616d3af1.0018.03/DOC_1#src.E0020)) JO L 103 de 25.4.1979, p. 1.
+> ([^20^](http://publications.europa.eu/resource/cellar/9a0efa19-c724-49aa-ae7e-e37ea603cdc4.0041.03/DOC_2#src.E0020)) JO L 103 de 25.4.1979, p. 1.
 
-> ([^21^](http://publications.europa.eu/resource/cellar/ac1c60d9-7955-4e9c-a9e0-49ee616d3af1.0018.03/DOC_1#src.E0021)) JO L 206 de 22.7.1992, p. 7.
+> ([^21^](http://publications.europa.eu/resource/cellar/9a0efa19-c724-49aa-ae7e-e37ea603cdc4.0041.03/DOC_2#src.E0021)) JO L 206 de 22.7.1992, p. 7.
 
-> ([^22^](http://publications.europa.eu/resource/cellar/ac1c60d9-7955-4e9c-a9e0-49ee616d3af1.0018.03/DOC_1#src.E0022)) JO L 327 de 22.12.2000, p. 1.
+> ([^22^](http://publications.europa.eu/resource/cellar/9a0efa19-c724-49aa-ae7e-e37ea603cdc4.0041.03/DOC_2#src.E0022)) JO L 327 de 22.12.2000, p. 1.
 
-> ([^23^](http://publications.europa.eu/resource/cellar/ac1c60d9-7955-4e9c-a9e0-49ee616d3af1.0018.03/DOC_1#src.E0023)) JO L 160 de 26.6.1999, p. 80.
+> ([^23^](http://publications.europa.eu/resource/cellar/9a0efa19-c724-49aa-ae7e-e37ea603cdc4.0041.03/DOC_2#src.E0023)) JO L 160 de 26.6.1999, p. 80.
 
-> ([^24^](http://publications.europa.eu/resource/cellar/ac1c60d9-7955-4e9c-a9e0-49ee616d3af1.0018.03/DOC_1#src.E0024)) JO L 148 de 6.6.2008, p. 1.
+> ([^24^](http://publications.europa.eu/resource/cellar/9a0efa19-c724-49aa-ae7e-e37ea603cdc4.0041.03/DOC_2#src.E0024)) Regulamento (UE) n.º 1306/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, relativo ao financiamento, à gestão e ao acompanhamento da Política Agrícola Comum e que revoga os Regulamentos (CEE) n.º 352/78, (CE) n.º 165/94, (CE) n.º 2799/98, (CE) n.º 814/2000, (CE) n.º 1290/2005 e (CE) n.º 485/2008 do Conselho (JO L 347 de 20.12.2013, p. 549).
 
-> ([^25^](http://publications.europa.eu/resource/cellar/ac1c60d9-7955-4e9c-a9e0-49ee616d3af1.0018.03/DOC_1#src.E0025)) JO L 297 de 21.11.1996, p. 29.
+> ([^25^](http://publications.europa.eu/resource/cellar/9a0efa19-c724-49aa-ae7e-e37ea603cdc4.0041.03/DOC_2#src.E0025)) JO L 297 de 21.11.1996, p. 29.
 
-> ([^26^](http://publications.europa.eu/resource/cellar/ac1c60d9-7955-4e9c-a9e0-49ee616d3af1.0018.03/DOC_1#src.E0026)) JO L 297 de 21.11.1996, p. 49.
+> ([^26^](http://publications.europa.eu/resource/cellar/9a0efa19-c724-49aa-ae7e-e37ea603cdc4.0041.03/DOC_2#src.E0026)) JO L 297 de 21.11.1996, p. 49.
 
-> ([^27^](http://publications.europa.eu/resource/cellar/ac1c60d9-7955-4e9c-a9e0-49ee616d3af1.0018.03/DOC_1#src.E0027)) JO L 93 de 31.3.2006, p. 1.
+> ([^27^](http://publications.europa.eu/resource/cellar/9a0efa19-c724-49aa-ae7e-e37ea603cdc4.0041.03/DOC_2#src.E0027)) JO L 93 de 31.3.2006, p. 1.
 
-> ([^28^](http://publications.europa.eu/resource/cellar/ac1c60d9-7955-4e9c-a9e0-49ee616d3af1.0018.03/DOC_1#src.E0028)) JO L 93 de 31.3.2006, p. 12.
+> ([^28^](http://publications.europa.eu/resource/cellar/9a0efa19-c724-49aa-ae7e-e37ea603cdc4.0041.03/DOC_2#src.E0028)) JO L 93 de 31.3.2006, p. 12.
 
-> ([^29^](http://publications.europa.eu/resource/cellar/ac1c60d9-7955-4e9c-a9e0-49ee616d3af1.0018.03/DOC_1#src.E0029)) JO L 189 de 20.7.2007, p. 1.
+> ([^29^](http://publications.europa.eu/resource/cellar/9a0efa19-c724-49aa-ae7e-e37ea603cdc4.0041.03/DOC_2#src.E0029)) JO L 189 de 20.7.2007, p. 1.
 
-> ([^30^](http://publications.europa.eu/resource/cellar/ac1c60d9-7955-4e9c-a9e0-49ee616d3af1.0018.03/DOC_1#src.E0030)) JO L 3 de 5.1.2008, p. 1.
+> ([^30^](http://publications.europa.eu/resource/cellar/9a0efa19-c724-49aa-ae7e-e37ea603cdc4.0041.03/DOC_2#src.E0030)) JO L 3 de 5.1.2008, p. 1.
 
-> ([^31^](http://publications.europa.eu/resource/cellar/ac1c60d9-7955-4e9c-a9e0-49ee616d3af1.0018.03/DOC_1#src.E0031)) JO L 224 de 18.8.1990, p. 19.
+> ([^31^](http://publications.europa.eu/resource/cellar/9a0efa19-c724-49aa-ae7e-e37ea603cdc4.0041.03/DOC_2#src.E0031)) JO L 224 de 18.8.1990, p. 19.
 
-> ([^32^](http://publications.europa.eu/resource/cellar/ac1c60d9-7955-4e9c-a9e0-49ee616d3af1.0018.03/DOC_1#src.E0032)) JO L 58 de 28.2.2006, p. 1.
+> ([^32^](http://publications.europa.eu/resource/cellar/9a0efa19-c724-49aa-ae7e-e37ea603cdc4.0041.03/DOC_2#src.E0032)) JO L 58 de 28.2.2006, p. 1.
 
-> ([^33^](http://publications.europa.eu/resource/cellar/ac1c60d9-7955-4e9c-a9e0-49ee616d3af1.0018.03/DOC_1#src.E0033)) JO L 210 de 31.7.2006, p. 25.
+> ([^33^](http://publications.europa.eu/resource/cellar/9a0efa19-c724-49aa-ae7e-e37ea603cdc4.0041.03/DOC_2#src.E0033)) JO L 210 de 31.7.2006, p. 25.
 
-> ([^34^](http://publications.europa.eu/resource/cellar/ac1c60d9-7955-4e9c-a9e0-49ee616d3af1.0018.03/DOC_1#src.E0034)) JO L 125 de 23.5.1996, p. 10.
+> ([^34^](http://publications.europa.eu/resource/cellar/9a0efa19-c724-49aa-ae7e-e37ea603cdc4.0041.03/DOC_2#src.E0034)) JO L 125 de 23.5.1996, p. 10.
 
-> ([^35^](http://publications.europa.eu/resource/cellar/ac1c60d9-7955-4e9c-a9e0-49ee616d3af1.0018.03/DOC_1#src.E0035)) JO L 125 de 23.5.1996, p. 3.
+> ([^35^](http://publications.europa.eu/resource/cellar/9a0efa19-c724-49aa-ae7e-e37ea603cdc4.0041.03/DOC_2#src.E0035)) JO L 125 de 23.5.1996, p. 3.
 
-> ([^36^](http://publications.europa.eu/resource/cellar/ac1c60d9-7955-4e9c-a9e0-49ee616d3af1.0018.03/DOC_1#src.E0037)) JO L 214 de 4.8.2006, p. 7.
+> ([^36^](http://publications.europa.eu/resource/cellar/9a0efa19-c724-49aa-ae7e-e37ea603cdc4.0041.03/DOC_2#src.E0037)) Regulamento (UE) n.º 1305/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, relativo ao apoio ao desenvolvimento rural pelo Fundo Europeu Agrícola de Desenvolvimento Rural (FEADER) e que revoga o Regulamento n.º 1698/2005 do Conselho (JO L 347 de 20.12.2013, p. 487).
 
-> ([^37^](http://publications.europa.eu/resource/cellar/ac1c60d9-7955-4e9c-a9e0-49ee616d3af1.0018.03/DOC_1#src.E0038)) JO L 55 de 28.2.2011, p. 13.
+> ([^37^](http://publications.europa.eu/resource/cellar/9a0efa19-c724-49aa-ae7e-e37ea603cdc4.0041.03/DOC_2#src.E0038)) Regulamento (UE) n.º 1307/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, que estabelece regras para os pagamentos diretos aos agricultores ao abrigo de regimes de apoio no âmbito da política agrícola comum e que revoga o Regulamento (CE) n.º 637/2008 do Conselho e o Regulamento (CE) n.º 73/2009 do Conselho (JO L 347 de 20.12.2013, p. 608)."
 
-> ([^38^](http://publications.europa.eu/resource/cellar/ac1c60d9-7955-4e9c-a9e0-49ee616d3af1.0018.03/DOC_1#src.E0039)) JO L 30 de 31.1.2009, p. 16.
+> ([^38^](http://publications.europa.eu/resource/cellar/9a0efa19-c724-49aa-ae7e-e37ea603cdc4.0041.03/DOC_2#src.E0039)) JO L 214 de 4.8.2006, p. 7.
 
-> ([^39^](http://publications.europa.eu/resource/cellar/ac1c60d9-7955-4e9c-a9e0-49ee616d3af1.0018.03/DOC_1#src.E0040)) JO L 95 de 5.4.2007, p. 1.
+> ([^39^](http://publications.europa.eu/resource/cellar/9a0efa19-c724-49aa-ae7e-e37ea603cdc4.0041.03/DOC_2#src.E0040)) JO L 55 de 28.2.2011, p. 13.
 
-> ([^40^](http://publications.europa.eu/resource/cellar/ac1c60d9-7955-4e9c-a9e0-49ee616d3af1.0018.03/DOC_1#src.E0041)) JO L 148 de 6.6.2007, p. 1».
+> ([^40^](http://publications.europa.eu/resource/cellar/9a0efa19-c724-49aa-ae7e-e37ea603cdc4.0041.03/DOC_2#src.E0041)) JO L 30 de 31.1.2009, p. 16.
 
-> ([^41^](http://publications.europa.eu/resource/cellar/ac1c60d9-7955-4e9c-a9e0-49ee616d3af1.0018.03/DOC_1#src.E0042)) JO L 30 de 31.1.2009, p. 16.»
+> ([^41^](http://publications.europa.eu/resource/cellar/9a0efa19-c724-49aa-ae7e-e37ea603cdc4.0041.03/DOC_2#src.E0042)) JO L 95 de 5.4.2007, p. 1.
 
-> ([^42^](http://publications.europa.eu/resource/cellar/ac1c60d9-7955-4e9c-a9e0-49ee616d3af1.0018.03/DOC_1#src.E0043)) JO L 30 de 31.1.2009, p. 16.»
+> ([^42^](http://publications.europa.eu/resource/cellar/9a0efa19-c724-49aa-ae7e-e37ea603cdc4.0041.03/DOC_2#src.E0043)) JO L 148 de 6.6.2007, p. 1».
+
+> ([^43^](http://publications.europa.eu/resource/cellar/9a0efa19-c724-49aa-ae7e-e37ea603cdc4.0041.03/DOC_2#src.E0044)) JO L 30 de 31.1.2009, p. 16.»
+
+> ([^44^](http://publications.europa.eu/resource/cellar/9a0efa19-c724-49aa-ae7e-e37ea603cdc4.0041.03/DOC_2#src.E0045)) JO L 30 de 31.1.2009, p. 16.»
+
+> ([^45^](http://publications.europa.eu/resource/cellar/9a0efa19-c724-49aa-ae7e-e37ea603cdc4.0041.03/DOC_2#src.E0049)) Limites máximos calculados tendo em conta o calendário de aumentos previsto no artigo 121.º.

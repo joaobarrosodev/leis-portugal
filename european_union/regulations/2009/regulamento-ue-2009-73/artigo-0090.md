@@ -22,13 +22,13 @@
 
 3. O montante da ajuda por hectare elegível é estabelecido multiplicando os rendimentos previstos no n.º 2 pelos seguintes montantes de referência:
 
-— Bulgária: 671,33 EUR,
+— Bulgária: 520,20 EUR,
 
-— Grécia: 251,75 EUR,
+— Grécia: 234,18 EUR,
 
-— Espanha: 400,00 EUR,
+— Espanha: 362,15 EUR,
 
-— Portugal: 252,73 EUR.
+— Portugal: 228,00 EUR.
 
 4. Se a superfície elegível de algodão num dado Estado-Membro e em determinado ano exceder a superfície de base estabelecida no n.º 1, a ajuda referida no n.º 3 para esse Estado-Membro é reduzida proporcionalmente à superação da superfície de base.
 
