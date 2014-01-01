@@ -1,3 +1,5 @@
 ###### Artigo 100.º — Aplicação do factor de sustentabilidade aos beneficiários já inscritos na segurança social
 
-O factor de sustentabilidade previsto no artigo 35.º não é aplicável aos beneficiários que à data da entrada em vigor do presente decreto-lei estejam inscritos na segurança social e que venham a ser titulares de pensão de invalidez absoluta por um período superior a metade do tempo que decorre entre a data da entrada em vigor do presente decreto-lei e a data em que completarem os 65 anos de idade.
+O fator de sustentabilidade previsto no artigo 35.º não é aplicável aos beneficiários que à data da entrada em vigor do presente decreto-lei estejam inscritos na segurança social e que venham a ser titulares de pensão de invalidez absoluta por um período superior a metade do tempo que decorre entre a data da entrada em vigor do presente decreto-lei e a data em que completarem a idade normal de acesso à pensão de velhice.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 167-E/2013 - Diário da República n.º 253/2013, 3º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/167-e-2013-164427), em vigor a partir de 2014-01-01

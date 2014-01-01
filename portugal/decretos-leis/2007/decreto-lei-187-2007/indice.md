@@ -104,7 +104,7 @@
 
 [Artigo 37.º — Montante da pensão bonificada](artigo-0037.md)
 
-[Artigo 38.º — Bonificação de períodos contributivos cumpridos antes dos 65 anos](artigo-0038.md)
+[Artigo 38.º — Bonificação de períodos contributivos cumpridos antes da idade normal de acesso à pensão](artigo-0038.md)
 
 #### Secção IV — Pensão proporcional
 

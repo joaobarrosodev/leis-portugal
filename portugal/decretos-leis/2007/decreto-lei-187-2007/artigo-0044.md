@@ -4,4 +4,6 @@
 
 2 - Quando esteja em causa a atribuição de pensão proporcional prevista no artigo 39.º, é garantida, como valor mínimo, uma percentagem da pensão mínima aplicável correspondente à fracção do período contributivo cumprido no âmbito do regime geral.
 
-3 - O valor mínimo de pensão previsto no n.º 1 não é aplicável às pensões antecipadas atribuídas ao abrigo do regime de flexibilização da idade de pensão de velhice, previsto na alínea a) do artigo 20.º
+3 - O valor mínimo de pensão previsto no n.º 1 não é aplicável às pensões antecipadas atribuídas ao abrigo do regime de flexibilização da idade de pensão de velhice, previsto na alínea a) do n.º 1 do artigo 20.º
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 167-E/2013 - Diário da República n.º 253/2013, 3º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/167-e-2013-164427), em vigor a partir de 2014-01-01
