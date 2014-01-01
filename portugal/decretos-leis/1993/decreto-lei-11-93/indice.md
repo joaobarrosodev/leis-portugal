@@ -86,6 +86,8 @@
 
 [Artigo 22.º-B — Organização do tempo de trabalho no âmbito do Serviço Nacional de Saúde](anexo/artigo-0022-b.md)
 
+[Artigo 22.º-C — Procedimentos concursais no âmbito das carreiras da saúde](anexo/artigo-0022-c.md)
+
 ### Capítulo IV — Recursos financeiros
 
 [Artigo 23.º — Responsabilidade pelos encargos](anexo/artigo-0023.md)
