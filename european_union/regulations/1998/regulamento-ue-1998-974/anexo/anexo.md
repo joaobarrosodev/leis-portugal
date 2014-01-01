@@ -14,6 +14,8 @@
 | Itália | 1 de Janeiro de 1999 | 1 de Janeiro de 2002 | n/a |
 | [▼M4](http://publications.europa.eu/resource/celex/32007R0835) |  |  |  |
 | Chipre | 1 de Janeiro de 2008 | 1 de Janeiro de 2008 | Não |
+| [▼M8](http://publications.europa.eu/resource/celex/32013R0678) |  |  |  |
+| Letónia | 1 de janeiro de 2014 | 1 de janeiro de 2014 | N.º |
 | [▼M2](http://publications.europa.eu/resource/celex/32005R2169) |  |  |  |
 | Luxemburgo | 1 de Janeiro de 1999 | 1 de Janeiro de 2002 | n/a |
 | [▼M5](http://publications.europa.eu/resource/celex/32007R0836) |  |  |  |
