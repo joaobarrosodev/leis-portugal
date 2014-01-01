@@ -8,13 +8,13 @@ O CONSELHO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 130.ºS,
 
-Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/74c73415-316a-4f19-a0a6-860698289217.0018.03/DOC_1#E0001)),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/8fe6a8dc-c62e-44e1-881d-fb2d37a676d3.0014.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/74c73415-316a-4f19-a0a6-860698289217.0018.03/DOC_1#E0002)),
+Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/8fe6a8dc-c62e-44e1-881d-fb2d37a676d3.0014.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/74c73415-316a-4f19-a0a6-860698289217.0018.03/DOC_1#E0003)),
+Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/8fe6a8dc-c62e-44e1-881d-fb2d37a676d3.0014.03/DOC_1#E0003)),
 
-Considerando que a resolução do Conselho, de 28 de Junho de 1988, relativa à protecção do mar do Norte e outras águas comunitárias ([^4^](http://publications.europa.eu/resource/cellar/74c73415-316a-4f19-a0a6-860698289217.0018.03/DOC_1#E0004)), convidou a Comissão a apresentar propostas de medidas, necessárias ao nível comunitário, para o tratamento das águas residuais urbanas;
+Considerando que a resolução do Conselho, de 28 de Junho de 1988, relativa à protecção do mar do Norte e outras águas comunitárias ([^4^](http://publications.europa.eu/resource/cellar/8fe6a8dc-c62e-44e1-881d-fb2d37a676d3.0014.03/DOC_1#E0004)), convidou a Comissão a apresentar propostas de medidas, necessárias ao nível comunitário, para o tratamento das águas residuais urbanas;
 
 Considerando que a poluição devida ao tratamento insuficiente das águas residuais num Estado-membro afecta frequentemente as águas de outro Estado-membro e se torna portanto necessário actuar ao nível comunitário, nos termos do artigo 130.ºR;
 

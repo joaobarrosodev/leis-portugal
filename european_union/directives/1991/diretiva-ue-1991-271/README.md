@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1991-05-30 | Directiva 91/271/CEE do Conselho, de 21 de Maio de 1991 |
 | 2008-12-11 | DIRECTIVA 98/15/CE e mais 2 atos |
+| 2014-01-01 | Diretiva 2013/64/UE do Conselho de 17 de dezembro de 2013 |

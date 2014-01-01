@@ -2,7 +2,11 @@
 
 1. Até de 31 de Dezembro de 1993, os Estados-membros devem proceder à elaboração de um programa de aplicação da presente directiva.
 
+Em derrogação do primeiro parágrafo, em relação a Maiote, a França deve proceder à elaboração de um programa de aplicação da presente diretiva até 30 de junho de 2014.
+
 2. Até de 30 de Junho de 1994, os Estados-membros devem fornecer à Comissão informações sobre o programa.
+
+Em derrogação do primeiro parágrafo, em relação a Maiote, a França deve fornecer à Comissão informações sobre o programa até 31 de dezembro de 2014.
 
 3. De dois em dois anos, se necessário, os Estados-membros devem fornecer à Comissão, até 30 de Junho, uma actualização das informações a que se refere o n.º 2.
 

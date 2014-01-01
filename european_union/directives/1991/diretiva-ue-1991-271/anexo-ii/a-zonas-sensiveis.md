@@ -8,6 +8,6 @@ i) lagos e cursos de água, afluentes de lagos/albufeiras/baías fechadas cujas 
 
 ii) estuários, baías e outras águas costeiras cujas águas têm uma fraca renovação ou que recebem grandes quantidades de nutrientes. As descargas de pequenas aglomerações têm geralmente pouca importância nessas zonas mas, no caso de grandes aglomerações, deve-se proceder à remoção do fósforo e/ou azoto, excepto se se demonstrar que a remoção não terá qualquer efeito no nível de eutrofização;
 
-b) Águas doces de superfície destinadas à captação de água potável, cujo teor em nitratos possa exceder a concentração de nitrato estabelecida nas disposições pertinentes da Directiva 75/440/CEE, de 16 de Julho de 1975, relativa à qualidade das águas superficiais destinadas à produção de água potável nos Estados-membros ([^8^](http://publications.europa.eu/resource/cellar/74c73415-316a-4f19-a0a6-860698289217.0018.03/DOC_1#E0014)), se não forem tomadas medidas de protecção;
+b) Águas doces de superfície destinadas à captação de água potável, cujo teor em nitratos possa exceder a concentração de nitrato estabelecida nas disposições pertinentes da Directiva 75/440/CEE, de 16 de Julho de 1975, relativa à qualidade das águas superficiais destinadas à produção de água potável nos Estados-membros ([^7^](http://publications.europa.eu/resource/cellar/8fe6a8dc-c62e-44e1-881d-fb2d37a676d3.0014.03/DOC_1#E0013)), se não forem tomadas medidas de protecção;
 
 c) Zonas em que é necessário outro tratamento para além do previsto no artigo 4.º para cumprir o disposto nas directivas do Conselho.

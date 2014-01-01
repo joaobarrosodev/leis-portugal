@@ -1,4 +1,4 @@
-### A. Sistemas colectores ([^6^](http://publications.europa.eu/resource/cellar/74c73415-316a-4f19-a0a6-860698289217.0018.03/DOC_1#E0006))
+### A. Sistemas colectores ([^6^](http://publications.europa.eu/resource/cellar/8fe6a8dc-c62e-44e1-881d-fb2d37a676d3.0014.03/DOC_1#E0006))
 
 Os sistemas colectores devem ter em conta os requisitos de tratamento das águas residuais urbanas.
 

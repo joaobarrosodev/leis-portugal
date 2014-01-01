@@ -1,4 +1,4 @@
-### B. Descarga das estações de tratamento de águas residuais urbanas nas águas receptoras ([^7^](http://publications.europa.eu/resource/cellar/74c73415-316a-4f19-a0a6-860698289217.0018.03/DOC_1#E0007))
+### B. Descarga das estações de tratamento de águas residuais urbanas nas águas receptoras [(6)](http://publications.europa.eu/resource/cellar/8fe6a8dc-c62e-44e1-881d-fb2d37a676d3.0014.03/DOC_1#E0006)
 
 1. As estações de tratamento de águas residuais serão concebidas ou modificadas de forma a que se possam obter amostras representativas das águas residuais à chegada e dos efluentes tratados, antes da descarga nas águas receptoras.
 

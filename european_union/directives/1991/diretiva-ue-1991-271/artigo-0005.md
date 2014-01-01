@@ -4,6 +4,8 @@
 
 2. Os Estados-membros devem garantir que, antes de serem lançadas em zonas sensíveis, as águas residuais urbanas que entrem nos sistemas colectores sejam sujeitas a um tratamento mais rigoroso que aquele a que se refere o artigo 4.º, o mais tardar a partir de 31 de Dezembro de 1998, quanto a todas as descargas a partir de aglomerações com um e. p. superior a 10 000.
 
+2-A. Em derrogação do disposto no n.º 2, no que diz respeito a Maiote, a França deve garantir que, antes de serem lançadas em zonas sensíveis, as águas residuais urbanas que entrem nos sistemas coletores sejam sujeitas a um tratamento mais rigoroso que aquele a que se refere o artigo 4.º, o mais tardar até 31 de dezembro de 2020, quanto às aglomerações com um equivalente de população (e. p.) superior a 10 000, bem como quanto às aglomerações referidas no artigo 4.º, n.º 1, alínea a), o que abrangerá, pelo menos, 70 % da carga gerada em Maiote
+
 3. As descargas das estações de tratamento de águas residuais urbanas a que se refere o n.º 2 devem satisfazer os requisitos do ponto B do anexo I na matéria. A Comissão pode alterar estes requisitos. Essas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 18.º.
 
 4. Em alternativa, não será necessária a aplicação dos requisitos para as estações de tratamento individuais constantes dos n.^os^ 2 e 3 às zonas sensíveis onde possa ser comprovado que a percentagem mínima de redução da carga total em todas as estações de tratamento de águas residuais urbanas dessa zona é, pelo menos, de 75 % quanto ao fósforo total e, pelo menos, de 75 % quanto ao azoto total.
