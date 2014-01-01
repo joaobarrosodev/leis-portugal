@@ -12,7 +12,7 @@
 
 — o território do Reino de Espanha, excepto Ceuta e Melilha,
 
-— o território da República Francesa, com excepção dos territórios ultramarinos, de São Pedro e Miquelon e de Mayotte,
+— o território da República Francesa, com excepção dos territórios ultramarinos, de São Pedro e Miquelon[**►M8**](http://publications.europa.eu/resource/celex/32013R0952) —————**◄**,
 
 — o território da Irlanda,
 
@@ -54,7 +54,9 @@
 
 — o território da República da Bulgária,
 
-— o território da Roménia.
+— o território da Roménia,
+
+— o território da República da Croácia.
 
 2. Tendo em conta as Convenções e Tratados que lhes são aplicáveis, considera-se igualmente que fazem parte do território aduaneiro da Comunidade, apesar de situados fora do território dos Estados-Membros, os seguintes territórios:
 
