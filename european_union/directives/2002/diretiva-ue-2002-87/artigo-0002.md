@@ -6,7 +6,7 @@ Para efeitos da presente directiva entende-se por:
 
 2) «Empresa de seguros», uma empresa de seguros na acepção do artigo 13.º, pontos 1, 2 ou 3, da Directiva 2009/138/CE;
 
-3) «Empresa de investimento», uma empresa de investimento na acepção do artigo 4.º, n.º 1, ponto 1, da Directiva 2004/39/CE, incluindo as empresas referidas no artigo 3.º, n.º 1, alínea d), da Directiva 2006/49/CE do Parlamento Europeu e do Conselho, de 14 de Junho de 2006, relativa à adequação dos fundos próprios das empresas de investimento e das instituições de crédito ([^21^](http://publications.europa.eu/resource/cellar/43f24477-e912-43eb-be42-e43423ecfb84.0018.03/DOC_1#E0021)), ou uma sociedade cuja sede estatutária se situe num país terceiro e que necessitaria de autorização ao abrigo da Directiva 2004/39/CE caso a sua sede estatutária se situasse na União;
+3) «Empresa de investimento», uma empresa de investimento na acepção do artigo 4.º, n.º 1, ponto 1, da Directiva 2004/39/CE, incluindo as empresas referidas no artigo 3.º, n.º 1, alínea d), da Directiva 2006/49/CE do Parlamento Europeu e do Conselho, de 14 de Junho de 2006, relativa à adequação dos fundos próprios das empresas de investimento e das instituições de crédito ([^8^](http://publications.europa.eu/resource/cellar/e9c0f89d-aef1-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0008)), ou uma sociedade cuja sede estatutária se situe num país terceiro e que necessitaria de autorização ao abrigo da Directiva 2004/39/CE caso a sua sede estatutária se situasse na União;
 
 4) «Entidade regulamentada», uma instituição de crédito, uma empresa de seguros ou de resseguros, uma empresa de investimento, uma sociedade de gestão de activos ou um gestor de fundos de investimento alternativos;
 
@@ -26,11 +26,11 @@ b) Empresas de seguros, empresas de resseguros ou sociedades gestoras de partici
 
 c) Empresas de investimento na acepção do artigo 3.º, n.º 1, alínea b), da Directiva 2006/49/CE (a seguir colectivamente designadas «sector dos serviços de investimento»);
 
-9) «Empresa-mãe», uma empresa-mãe na acepção do artigo 1.º da Sétima Directiva 83/349/CEE do Conselho, de 13 de Junho de 1983, relativa às contas consolidadas ([^22^](http://publications.europa.eu/resource/cellar/43f24477-e912-43eb-be42-e43423ecfb84.0018.03/DOC_1#E0022)), ou qualquer empresa que, no parecer das autoridades competentes, exerça efectivamente uma influência dominante sobre outra empresa;
+9) «Empresa-mãe», uma empresa-mãe na acepção do artigo 1.º da Sétima Directiva 83/349/CEE do Conselho, de 13 de Junho de 1983, relativa às contas consolidadas ([^9^](http://publications.europa.eu/resource/cellar/e9c0f89d-aef1-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0009)), ou qualquer empresa que, no parecer das autoridades competentes, exerça efectivamente uma influência dominante sobre outra empresa;
 
 10) «Empresa filial», uma empresa filial na acepção do artigo 1.º da Directiva 83/349/CEE ou qualquer empresa sobre a qual, no parecer das autoridades competentes, é efectivamente exercida uma influência dominante por uma empresa-mãe, ou todas as filiais dessas empresas filiais;
 
-11) «Participação», uma participação na acepção do artigo 17.º, primeiro período, da Quarta Directiva 78/660/CEE do Conselho, de 25 de Julho de 1978, relativa às contas anuais de certas formas de sociedades ([^23^](http://publications.europa.eu/resource/cellar/43f24477-e912-43eb-be42-e43423ecfb84.0018.03/DOC_1#E0023)), ou o facto de deter, directa ou indirectamente, 20 % ou mais dos direitos de voto ou do capital de uma empresa;
+11) «Participação», uma participação na acepção do artigo 17.º, primeiro período, da Quarta Directiva 78/660/CEE do Conselho, de 25 de Julho de 1978, relativa às contas anuais de certas formas de sociedades ([^10^](http://publications.europa.eu/resource/cellar/e9c0f89d-aef1-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0010)), ou o facto de deter, directa ou indirectamente, 20 % ou mais dos direitos de voto ou do capital de uma empresa;
 
 12) «Grupo», um grupo de empresas constituído por uma empresa-mãe, pelas suas filiais e pelas entidades em que a empresa-mãe e as suas filiais detenham uma participação, ou empresas ligadas entre si por uma relação na acepção do artigo 12.º, n.º 1, da Directiva 83/349/CEE, incluindo qualquer subgrupo das mesmas;
 
