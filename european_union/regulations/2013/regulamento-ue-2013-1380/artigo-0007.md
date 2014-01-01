@@ -26,7 +26,7 @@ j) Medidas técnicas referidas no n.º 2.
 
 a) As características das artes de pesca e as regras relativas à sua utilização;
 
-b) As especificações relativas à construção das artes de pesca, incluindo: i) alterações ou dispositivos adicionais para aumentar a seletividade ou para minimizar o impacto negativo no ecossistema, ii) alterações ou dispositivos adicionais para reduzir a captura acidental de espécies em perigo, ameaçadas e protegidas, bem como para reduzir outras capturas indesejadas;
+b) As especificações relativas à construção das artes de pesca, incluindo:
 
 i) alterações ou dispositivos adicionais para aumentar a seletividade ou para minimizar o impacto negativo no ecossistema,
 

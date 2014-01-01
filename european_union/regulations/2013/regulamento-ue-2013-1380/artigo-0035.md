@@ -16,7 +16,7 @@ f) Contribuir para assegurar que os consumidores dispõem de um abastecimento di
 
 g) Fornecer ao consumidor informações verificáveis e precisas sobre a origem do produto e o seu modo de produção, em especial através da marcação e rotulagem.
 
-2. A organização comum de mercados aplica-se aos produtos da pesca e da aquicultura constantes do Anexo I do Regulamento (UE) n.º 1379/2013 do Parlamento Europeu e do Conselho [([^24])](http://publications.europa.eu/resource/cellar/127ceea5-76cc-11e3-b889-01aa75ed71a1.0020.05/DOC_1#ntr24-L_2013354PT.01002201-E0024), comercializados na União.
+2. A organização comum de mercados aplica-se aos produtos da pesca e da aquicultura constantes do Anexo I do Regulamento (UE) n.º 1379/2013 do Parlamento Europeu e do Conselho ([^24^](http://publications.europa.eu/resource/cellar/9fd86cad-d087-11e3-8cd4-01aa75ed71a1.0015.02/DOC_1#E0024)), comercializados na União.
 
 3. A organização comum de mercados inclui, nomeadamente:
 

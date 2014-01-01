@@ -1,0 +1,6 @@
+### 8. Faixa costeira da croácia [(27)](http://publications.europa.eu/resource/cellar/9fd86cad-d087-11e3-8cd4-01aa75ed71a1.0015.02/DOC_1#E0029)
+
+| Zona geográfica | Estado-Membro | Espécies | Volume ou características especiais |
+| --- | --- | --- | --- |
+| 12 milhas limitadas à zona marítima sob soberania da Croácia situada a norte do paralelo 45 o e 10' de latitude norte ao longo da costa ocidental da Ístria, a partir do limite do mar territorial da Croácia, no ponto em que este paralelo toca a costa ocidental da Ístria (o cabo Grgatov rt Funtana) | Eslovénia | Espécies demersais ou pequenas espécies pelágicas, incluindo sardinha e biqueirão | 100 toneladas para um número máximo de 25 navios de pesca, em que se incluem cinco navios de pesca equipados com redes de arrasto |
+| (^1^)O regime acima referido é aplicável a partir da plena execução da decisão arbitral decorrente da Convenção de Arbitragem entre o Governo da República da Eslovénia e o Governo da República da Croácia, assinada em Estocolmo a 4 de novembro de 2009. |  |  |  |

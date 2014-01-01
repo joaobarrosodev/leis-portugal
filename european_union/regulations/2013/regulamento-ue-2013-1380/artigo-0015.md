@@ -2,7 +2,7 @@
 
 1. As capturas de espécies sujeitas a limites de capturas e, no Mar Mediterrâneo, também as capturas de espécies sujeitas a tamanhos mínimos na aceção do Anexo III do Regulamento (CE) n.º 1967/2006, efetuadas durante atividades de pesca realizadas nas águas da União, ou por navios de pesca da União fora das águas da União em águas que não estejam sob a soberania ou jurisdição de países terceiros, nas pescarias e zonas geográficas a seguir indicadas, são aladas e mantidas a bordo dos navios de pesca, registadas, desembarcadas e imputadas às quotas aplicáveis, exceto se forem utilizadas como isco vivo, em conformidade com o seguinte calendário:
 
-a) O mais tardar a partir de 1 de janeiro de 2015: — pequenas pescarias pelágicas (ou seja, pescarias de sarda, arenque, carapau, verdinho, pimpim, biqueirão, argentinas, sardinha e espadilha), — grandes pescarias pelágicas (ou seja, pescarias de atum-rabilho, espadarte, atum-voador, atum-patudo, espadim-azul e espadim-branco), — pescarias para fins industriais (nomeadamente, pescarias de capelim, galeota e faneca-da-noruega), — pescarias de salmão no mar Báltico;
+a) O mais tardar a partir de 1 de janeiro de 2015:
 
 — pequenas pescarias pelágicas (ou seja, pescarias de sarda, arenque, carapau, verdinho, pimpim, biqueirão, argentinas, sardinha e espadilha),
 
@@ -14,9 +14,9 @@ a) O mais tardar a partir de 1 de janeiro de 2015: — pequenas pescarias pelág
 
 b) O mais tardar a partir de 1 de janeiro de 2015 para as espécies que definem as pescarias, e o mais tardar a partir de 1 de janeiro de 2017 para todas as outras espécies nas pescarias nas águas da União no Mar Báltico de espécies sujeitas a limites de captura não abrangidas pela alínea a).
 
-c) O mais tardar a partir de 1 de janeiro de 2016 para as espécies que definem as pescarias, e o mais tardar a partir de 1 de janeiro de 2019 para todas as outras espécies: i) no Mar do Norte: — pescarias de bacalhau, arinca, badejo, escamudo, — pescarias de lagostim, — pescarias de linguado-legítimo e solha, — pescarias de pescada, — pescarias de camarão-ártico, ii) nas Águas Ocidentais Norte: — pescarias de bacalhau, arinca, badejo, escamudo, — pescarias de lagostim, — pescarias de linguado-legítimo e solha, — pescarias de pescada, iii) nas Águas Ocidentais Sul: — pescarias de lagostim, — pescarias de linguado-legítimo e solha, — pescarias de pescada, iv) outras pescarias de espécies sujeitas a limites de capturas.
+c) O mais tardar a partir de 1 de janeiro de 2016 para as espécies que definem as pescarias, e o mais tardar a partir de 1 de janeiro de 2019 para todas as outras espécies:
 
-i) no Mar do Norte: — pescarias de bacalhau, arinca, badejo, escamudo, — pescarias de lagostim, — pescarias de linguado-legítimo e solha, — pescarias de pescada, — pescarias de camarão-ártico,
+i) no Mar do Norte:
 
 — pescarias de bacalhau, arinca, badejo, escamudo,
 
@@ -28,7 +28,7 @@ i) no Mar do Norte: — pescarias de bacalhau, arinca, badejo, escamudo, — pes
 
 — pescarias de camarão-ártico,
 
-ii) nas Águas Ocidentais Norte: — pescarias de bacalhau, arinca, badejo, escamudo, — pescarias de lagostim, — pescarias de linguado-legítimo e solha, — pescarias de pescada,
+ii) nas Águas Ocidentais Norte:
 
 — pescarias de bacalhau, arinca, badejo, escamudo,
 
@@ -38,7 +38,7 @@ ii) nas Águas Ocidentais Norte: — pescarias de bacalhau, arinca, badejo, esca
 
 — pescarias de pescada,
 
-iii) nas Águas Ocidentais Sul: — pescarias de lagostim, — pescarias de linguado-legítimo e solha, — pescarias de pescada,
+iii) nas Águas Ocidentais Sul:
 
 — pescarias de lagostim,
 
@@ -68,7 +68,7 @@ a) Disposições específicas relativas às pescarias ou às espécies abrangida
 
 b) A especificação das isenções da obrigação de desembarcar no caso das espécies referidas no n.º 4, alínea b);
 
-c) Disposições que prevejam isenções de minimis até 5 % do total das capturas anuais de todas as espécies sujeitas à obrigação de desembarcar referida no n.º 1. As isenções de minimis aplicam-se nos seguintes casos: i) quando estiver cientificamente comprovado que é muito difícil aumentar a seletividade, ou ii) para evitar custos desproporcionados de manipulação das capturas indesejadas, no caso das artes de pesca cujas capturas indesejadas por arte não representam mais do que uma determinada percentagem, a estabelecer num plano, do total anual de capturas dessa arte. As capturas abrangidas pelo disposto na presente alínea não são imputadas às quotas aplicáveis; no entanto, estas capturas devem ser integralmente registadas. Durante um período transitório de quatro anos, a percentagem das capturas anuais totais referida na presente alínea regista um aumento de: i) dois pontos percentuais nos dois primeiros anos de aplicação da obrigação de desembarcar, e ii) um ponto percentual nos dois anos seguintes;
+c) Disposições que prevejam isenções de minimis até 5 % do total das capturas anuais de todas as espécies sujeitas à obrigação de desembarcar referida no n.º 1. As isenções de minimis aplicam-se nos seguintes casos:
 
 i) quando estiver cientificamente comprovado que é muito difícil aumentar a seletividade, ou
 
