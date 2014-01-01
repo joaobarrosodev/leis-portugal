@@ -1,6 +1,6 @@
 #### ÁUSTRIA
 
-a) Pensões de velhice com base numa conta-reforma nos termos da Lei geral relativa a pensões (APG) de 18 de Novembro de 2004;
+a) Pensões de velhice e pensões de sobrevivência que delas derivam com base numa conta-reforma, em conformidade com a lei geral relativa a pensões (APG) de 18 de novembro de 2004;
 
 b) Prestações obrigatórias nos termos do artigo 41.º da Lei Federal de 28 de Dezembro de 2001, BGBI I n.º 154 relativa ao fundo geral de salários dos farmacêuticos austríacos (*Pharmazeutische Gehaltskasse für Österreich*);
 
