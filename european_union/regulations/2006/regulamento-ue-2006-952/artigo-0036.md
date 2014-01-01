@@ -18,7 +18,7 @@ Contudo, as diferenças referidas no n.º 1 são substituídas por:
 
 — 1,0 unidades de tipo de cor, para o açúcar da categoria 3,
 
-— 0,2°S, para a polarização,
+— 0,2^os^, para a polarização,
 
 — 0,02 %, para a humidade,
 

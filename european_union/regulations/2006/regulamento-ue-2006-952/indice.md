@@ -172,7 +172,7 @@
 
 ### DISPOSIÇÕES GERAIS E FINAIS
 
-[Artigo 58.º — Comunicações](artigo-0058.md)
+[Artigo 58.º — Comunicações e notificações](artigo-0058.md)
 
 [Artigo 59.º — Revogação](artigo-0059.md)
 
@@ -212,20 +212,22 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/ee376c90-39a3-49ec-b6da-1817edd2c120.0018.03/DOC_1#src.E0001)) JO L 58 de 28.2.2006, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/57c62c31-fc82-11e3-831f-01aa75ed71a1.0014.02/DOC_1#src.E0001)) JO L 58 de 28.2.2006, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/ee376c90-39a3-49ec-b6da-1817edd2c120.0018.03/DOC_1#src.E0002)) JO L 178 de 30.6.2001, p. 46.
+> ([^2^](http://publications.europa.eu/resource/cellar/57c62c31-fc82-11e3-831f-01aa75ed71a1.0014.02/DOC_1#src.E0002)) JO L 178 de 30.6.2001, p. 46.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/ee376c90-39a3-49ec-b6da-1817edd2c120.0018.03/DOC_1#src.E0003)) JO L 178 de 30.6.2001, p. 48. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 218/2006 (JO L 38 de 9.2.2006, p. 19).
+> ([^3^](http://publications.europa.eu/resource/cellar/57c62c31-fc82-11e3-831f-01aa75ed71a1.0014.02/DOC_1#src.E0003)) JO L 178 de 30.6.2001, p. 48. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 218/2006 (JO L 38 de 9.2.2006, p. 19).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/ee376c90-39a3-49ec-b6da-1817edd2c120.0018.03/DOC_1#src.E0004)) JO L 50 de 21.1.2002, p. 40. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 493/2006 (JO L 89 de 28.3.2006, p. 11).
+> ([^4^](http://publications.europa.eu/resource/cellar/57c62c31-fc82-11e3-831f-01aa75ed71a1.0014.02/DOC_1#src.E0004)) JO L 50 de 21.1.2002, p. 40. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 493/2006 (JO L 89 de 28.3.2006, p. 11).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/ee376c90-39a3-49ec-b6da-1817edd2c120.0018.03/DOC_1#src.E0005)) JO L 89 de 28.3.2006, p. 11.
+> ([^5^](http://publications.europa.eu/resource/cellar/57c62c31-fc82-11e3-831f-01aa75ed71a1.0014.02/DOC_1#src.E0005)) JO L 89 de 28.3.2006, p. 11.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/ee376c90-39a3-49ec-b6da-1817edd2c120.0018.03/DOC_1#src.E0006)) JO L 78 de 17.3.2007, p. 20.
+> ([^6^](http://publications.europa.eu/resource/cellar/57c62c31-fc82-11e3-831f-01aa75ed71a1.0014.02/DOC_1#src.E0006)) JO L 78 de 17.3.2007, p. 20.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/ee376c90-39a3-49ec-b6da-1817edd2c120.0018.03/DOC_1#src.E0007)) JO L 348 de 31.12.2007, p. 1.
+> ([^7^](http://publications.europa.eu/resource/cellar/57c62c31-fc82-11e3-831f-01aa75ed71a1.0014.02/DOC_1#src.E0007)) JO L 348 de 31.12.2007, p. 1.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/ee376c90-39a3-49ec-b6da-1817edd2c120.0018.03/DOC_1#src.E0008)) JO L 169 de 30.6.2005, p. 1.
+> ([^8^](http://publications.europa.eu/resource/cellar/57c62c31-fc82-11e3-831f-01aa75ed71a1.0014.02/DOC_1#src.E0008)) JO L 169 de 30.6.2005, p. 1.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/ee376c90-39a3-49ec-b6da-1817edd2c120.0018.03/DOC_1#src.E0009)) JO L 288 de 9.11.1996, p. 6.
+> ([^9^](http://publications.europa.eu/resource/cellar/57c62c31-fc82-11e3-831f-01aa75ed71a1.0014.02/DOC_1#src.E0009)) JO L 288 de 9.11.1996, p. 6.
+
+> ([^10^](http://publications.europa.eu/resource/cellar/57c62c31-fc82-11e3-831f-01aa75ed71a1.0014.02/DOC_1#src.E0012)) JO L 228 de 1.9.2009, p. 3.

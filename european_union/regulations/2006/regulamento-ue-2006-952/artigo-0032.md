@@ -44,7 +44,7 @@ c) 7,5 unidades de coloração da solução, determinada pelo método ICUMSA.
 
 a) Qualidade sã, íntegra e comercializável, seco, constituído por cristais de granulometria homogénea, de escoamento livre;
 
-b) Polarização mínima: 99,7°S;
+b) Polarização mínima: 99,7^os^;
 
 c) Humidade máxima: 0,06 %;
 
