@@ -1,3 +1,5 @@
 ###### Artigo 10.º — Competência para o processo
 
-A Direcção-Geral dos Transportes Terrestres e Fluviais é a entidade competente para a instauração e instrução dos processos de contra-ordenação referidos na presente lei, assim como para a decisão de aplicação das respectivas coimas, com excepção dos processos relativos aos modos de transporte ferroviário, cuja competência cabe ao Instituto Nacional do Transporte Ferroviário.
+O serviço de finanças da área do domicílio fiscal do agente de contraordenação é competente para a instauração e instrução dos processos de contraordenação a que se refere a presente lei, bem como para aplicação das respetivas coimas.
+
+> Alterado pelo/a Artigo 168.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01

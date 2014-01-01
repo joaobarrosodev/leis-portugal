@@ -1,6 +1,6 @@
 ###### Artigo 7.º — Falta de título de transporte válido
 
-1 - A falta de título de transporte válido, a exibição de título de transporte inválido ou a recusa da sua exibição na utilização do sistema de transporte colectivo de passageiros, em comboios, autocarros, troleicarros, carros eléctricos, transportes fluviais, ferroviários, metropolitano e metro ligeiro, é punida com coima de valor mínimo correspondente a 100 vezes o montante em vigor para o bilhete de menor valor e de valor máximo correspondente a 150 vezes o referido montante, com o respeito pelos limites máximos previstos no artigo 17.º do regime geral do ilícito de mera ordenação social e respectivo processo, constante do Decreto-Lei n.º 433/82, de 27 de Outubro, alterado pelos Decretos-Leis n.os 356/89, de 17 de Outubro, 244/95, de 14 de Setembro, e 323/2001, de 17 de Dezembro, e pela Lei n.º 109/2001, de 24 de Dezembro, e sem prejuízo do disposto no n.º 3 do presente artigo.
+1 - A falta de título de transporte válido, a exibição de título de transporte inválido ou a recusa da sua exibição na utilização do sistema de transporte coletivo de passageiros, em comboios, autocarros, troleicarros, carros elétricos, transportes fluviais, ferroviários, metropolitano, metro ligeiro e transporte por cabo, perante agentes ou no sistema de bilhética sem contacto, é punida com coima de valor mínimo correspondente a 100 vezes o montante em vigor para o bilhete de menor valor e de valor máximo correspondente a 150 vezes o referido montante, com o respeito pelos limites máximos previstos no Regime Geral das Infrações Tributárias.
 
 2 - Considera-se bilhete de menor valor, para efeitos do disposto no número anterior, o bilhete de bordo ou, nos casos em que este não exista, o bilhete simples vigente para o percurso e modo de transporte em causa.
 
@@ -35,3 +35,5 @@ m) O título de transporte sem validação, nos casos em que esta é exigida.
 5 - A verificação do disposto nas alíneas e) a m) do número anterior determina a imediata apreensão do título de transporte pelos agentes de fiscalização.
 
 6 - A negligência é punível, sendo reduzidos de um terço os limites mínimos e máximos das coimas aplicáveis nos termos do presente artigo.
+
+> Alterado pelo/a Artigo 168.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
