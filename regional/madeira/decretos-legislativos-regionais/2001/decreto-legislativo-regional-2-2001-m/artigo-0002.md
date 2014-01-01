@@ -1,6 +1,6 @@
 ###### Artigo 2.º — Taxas
 
-1 - A taxa do imposto sobre o rendimento das pessoas colectivas, prevista no n.º 1 do artigo 87.º do Código do IRC, para vigorar na Região Autónoma da Madeira, é de 25%.
+1 - A taxa do imposto sobre o rendimento das pessoas coletivas, prevista no n.º 1 do artigo 87.º do Código do IRC, para vigorar na Região Autónoma da Madeira, é de 23%.
 
 2 - As taxas referidas no número anterior são aplicáveis aos sujeitos passivos do IRC que:
 
@@ -13,6 +13,8 @@ c) Tenham sede ou direcção efectiva fora do território nacional e possuam est
 3 - Incluem-se na noção de representação permanente, um local, ou estaleiro de construção, de instalação ou de montagem e as actividades de coordenação, fiscalização e supervisão em conexão com os mesmos, se a sua duração ou a duração da obra ou da actividade exceder seis meses.
 
 4 - Para efeitos da contagem do prazo referido no número anterior, no caso dos estaleiros de construção, de fiscalização ou de montagem, o prazo aplica-se a cada estaleiro, individualmente, a partir da data de início de actividade, incluindo os trabalhos preparatórios, não sendo relevantes as interrupções voluntárias ou a empreitada ter sido encomendada a diversas pessoas ou ainda, as subempreitadas.
+
+> Alterado pelo/a Artigo 18.º do/a [Decreto Legislativo Regional n.º 31-A/2013/M - Diário da República n.º 253/2013, 2º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/31-a-2013-164412), em vigor a partir de 2014-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 20/2011/M - Diário da República n.º 246/2011, Série I de 2011-12-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2011-145060), em vigor a partir de 2012-01-01
 
