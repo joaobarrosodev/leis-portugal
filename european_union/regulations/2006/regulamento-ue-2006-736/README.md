@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2006-05-17 | Regulamento (CE) n. o 736/2006 da Comissão, de 16 de Maio de 2006 |
 | 2012-02-06 | REGULAMENTO DE EXECUÇÃO (UE) N. o 90/2012 |
+| 2014-01-01 | leis-portugal (ato por identificar) |
