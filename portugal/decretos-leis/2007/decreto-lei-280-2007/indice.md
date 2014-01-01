@@ -214,7 +214,9 @@
 
 [Artigo 84.º — Informação e publicidade](artigo-0084.md)
 
-[Artigo 85.º — Pagamento](artigo-0085.md)
+[Artigo 85.º — Modalidade de pagamento](artigo-0085.md)
+
+[Artigo 85.º-A — Transmissão de propriedade](artigo-0085-a.md)
 
 ##### Subsecção II — Hasta pública
 

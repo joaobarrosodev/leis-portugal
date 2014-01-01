@@ -2,17 +2,19 @@
 
 1 - Pode o membro do Governo responsável pela área das finanças autorizar o arrendamento por ajuste directo nas seguintes situações:
 
-a) Quando não tenham sido apresentadas propostas no procedimento por negociação;
+a) Quando o valor da renda anual seja inferior a (euro) 7500;
 
-b) Quando a praça da hasta pública tenha ficado deserta;
+b) Quando não tenham sido apresentadas propostas no procedimento por negociação;
 
-c) Quando o arrendatário pertença ao sector público administrativo ou ao sector empresarial do Estado, das regiões autónomas e das autarquias locais;
+c) Quando a praça da hasta pública tenha ficado deserta;
 
-d) Quando o arrendatário seja pessoa colectiva de utilidade pública e o imóvel se destine directa e imediatamente à realização dos seus fins por um período determinado;
+d) Quando o arrendatário pertença ao sector público administrativo ou ao sector empresarial do Estado, das regiões autónomas e das autarquias locais;
 
-e) Quando o imóvel esteja ocupado há mais de cinco anos e o arrendatário seja o próprio ocupante;
+e) Quando o arrendatário seja pessoa colectiva de utilidade pública e o imóvel se destine directa e imediatamente à realização dos seus fins por um período determinado;
 
-f) Por motivos de interesse público, devidamente fundamentado.
+f) Quando o imóvel esteja ocupado há mais de cinco anos e o arrendatário seja o próprio ocupante;
+
+g) Por motivos de interesse público, devidamente fundamentado.
 
 2 - O membro do Governo responsável pela área das finanças fixa, com base em proposta da Direcção-Geral do Tesouro e Finanças, a importância da respectiva renda e as condições a que o arrendamento fica sujeito.
 
@@ -21,6 +23,8 @@ f) Por motivos de interesse público, devidamente fundamentado.
 4 - Os institutos públicos devem remeter à Direção-Geral do Tesouro e Finanças os contratos de arrendamento que celebrem.
 
 5 - Ao arrendamento por ajuste directo é aplicável, com as devidas adaptações, o procedimento previsto nos artigos 105.º e seguintes.
+
+> Alterado pelo/a Artigo 169.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 
 > Alterado pelo/a Artigo 169.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 
