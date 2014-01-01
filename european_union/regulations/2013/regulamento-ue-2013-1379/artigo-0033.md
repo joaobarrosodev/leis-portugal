@@ -12,14 +12,14 @@ b) Às especificações dos produtos conservados, em conformidade com os requisi
 
 a) Regulamento (CE) n.º 178/2002;
 
-b) Regulamento (CE) n.º 852/2004 do Parlamento Europeu e do Conselho [([^14])](http://publications.europa.eu/resource/cellar/576caa84-76c9-11e3-b889-01aa75ed71a1.0020.05/DOC_1#ntr14-L_2013354PT.01000101-E0014);
+b) Regulamento (CE) n.º 852/2004 do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/62eb680a-1e44-4cfb-8440-92f2410b3eb1.0019.02/DOC_1#E0014));
 
-c) Regulamento (CE) n.º 853/2004 do Parlamento Europeu e do Conselho [([^15])](http://publications.europa.eu/resource/cellar/576caa84-76c9-11e3-b889-01aa75ed71a1.0020.05/DOC_1#ntr15-L_2013354PT.01000101-E0015);
+c) Regulamento (CE) n.º 853/2004 do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/62eb680a-1e44-4cfb-8440-92f2410b3eb1.0019.02/DOC_1#E0015));
 
-d) Regulamento (CE) n.º 854/2004 do Parlamento Europeu e do Conselho [([^16])](http://publications.europa.eu/resource/cellar/576caa84-76c9-11e3-b889-01aa75ed71a1.0020.05/DOC_1#ntr16-L_2013354PT.01000101-E0016);
+d) Regulamento (CE) n.º 854/2004 do Parlamento Europeu e do Conselho ([^16^](http://publications.europa.eu/resource/cellar/62eb680a-1e44-4cfb-8440-92f2410b3eb1.0019.02/DOC_1#E0016));
 
-e) Regulamento (CE) n.º 882/2004 do Parlamento Europeu e do Conselho [([^17])](http://publications.europa.eu/resource/cellar/576caa84-76c9-11e3-b889-01aa75ed71a1.0020.05/DOC_1#ntr17-L_2013354PT.01000101-E0017);
+e) Regulamento (CE) n.º 882/2004 do Parlamento Europeu e do Conselho ([^17^](http://publications.europa.eu/resource/cellar/62eb680a-1e44-4cfb-8440-92f2410b3eb1.0019.02/DOC_1#E0017));
 
-f) Regulamento (CE) n.º 1005/2008 do Conselho [([^18])](http://publications.europa.eu/resource/cellar/576caa84-76c9-11e3-b889-01aa75ed71a1.0020.05/DOC_1#ntr18-L_2013354PT.01000101-E0018);
+f) Regulamento (CE) n.º 1005/2008 do Conselho ([^18^](http://publications.europa.eu/resource/cellar/62eb680a-1e44-4cfb-8440-92f2410b3eb1.0019.02/DOC_1#E0018));
 
 g) Regulamento (CE) n.º 1224/2009.

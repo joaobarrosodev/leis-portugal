@@ -14,6 +14,6 @@ d) Efetua estudos de mercado *ad hoc* e fornece um método para a realização d
 
 a) Facilita o acesso aos dados disponíveis sobre os produtos da pesca e da aquicultura, recolhidos em conformidade com a legislação da União;
 
-b) Disponibiliza a todas as partes interessadas e ao público em geral informações sobre o mercado, tais como inquéritos sobre os preços, análises e estudos de mercado, em moldes acessíveis e inteligíveis, sem prejuízo do disposto no Regulamento (CE) n.º 45/2001 do Parlamento Europeu e do Conselho [([^19])](http://publications.europa.eu/resource/cellar/576caa84-76c9-11e3-b889-01aa75ed71a1.0020.05/DOC_1#ntr19-L_2013354PT.01000101-E0019).
+b) Disponibiliza a todas as partes interessadas e ao público em geral informações sobre o mercado, tais como inquéritos sobre os preços, análises e estudos de mercado, em moldes acessíveis e inteligíveis, sem prejuízo do disposto no Regulamento (CE) n.º 45/2001 do Parlamento Europeu e do Conselho ([^19^](http://publications.europa.eu/resource/cellar/62eb680a-1e44-4cfb-8440-92f2410b3eb1.0019.02/DOC_1#E0019)).
 
 3. Os Estados-Membros contribuem para a prossecução dos objetivos previstos no n.º 1.

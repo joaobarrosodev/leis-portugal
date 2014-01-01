@@ -4,7 +4,7 @@
 
 a) A denominação comercial da espécie e o seu nome científico;
 
-b) O método de produção, em especial através das menções seguintes: "… capturado …" ou "… capturado em água doce …" ou "… de aquicultura …";
+b) O método de produção, em especial através das menções seguintes: «… capturado …» ou «… capturado em água doce …» ou «… de aquicultura …»;
 
 c) A zona em que o produto foi capturado ou cultivado, bem como a categoria de arte utilizada na pesca de captura, em conformidade com o Anexo III, primeira coluna, do presente regulamento;
 
@@ -29,3 +29,5 @@ d) Aos produtos da pesca e da aquicultura que tenham sido descongelados antes do
 4. Os Estados-Membros podem isentar dos requisitos previstos no n.º 1 as pequenas quantidades de produtos vendidas diretamente a partir dos navios de pesca aos consumidores, desde que essas quantidades não excedam o valor referido no artigo 58.º, n.º 8, do Regulamento (CE) n.º 1224/2009.
 
 5. Os produtos da pesca e da aquicultura e as embalagens rotuladas ou marcadas antes de 13 de dezembro de 2014 que não satisfaçam o disposto no presente artigo podem ser comercializados até ao esgotamento das existências.
+
+6. Até 31 de dezembro de 2021, os n.ºs 1, 2 e 3 não se aplicam aos produtos oferecidos para venda a retalho ao consumidor final em Maiote enquanto região ultraperiférica na aceção do artigo 349.º do TFUE.
