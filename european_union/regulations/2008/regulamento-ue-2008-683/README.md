@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2008-07-24 | Regulamento (CE) n. o 683/2008 do Parlamento Europeu e do Conselho, de 9 de Julho de 2008 |
 | 2010-11-09 | REGULAMENTO (UE) N. o 912/2010 |
+| 2014-01-01 | leis-portugal (ato por identificar) |
