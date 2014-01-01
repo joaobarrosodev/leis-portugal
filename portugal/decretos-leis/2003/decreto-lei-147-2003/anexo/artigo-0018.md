@@ -12,4 +12,6 @@ c) Se verificar o trânsito em julgado da decisão que qualifica a infracção o
 
 3 - Nos casos de apreensão em que o remetente não seja transportador dos bens, o levantamento da apreensão, quer dos bens quer do veículo, será efectuado nos termos do número anterior, relativamente a cada um deles, independentemente da regularização efectuada pelo outro infractor.
 
+> Revogado pelo/a Artigo 188.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
+
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 198/2012 - Diário da República n.º 164/2012, Série I de 2012-08-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2012-174543), em vigor a partir de 2013-01-01

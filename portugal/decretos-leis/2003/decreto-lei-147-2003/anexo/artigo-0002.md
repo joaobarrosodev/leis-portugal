@@ -8,7 +8,7 @@ b) 'Documento de transporte' a fatura, guia de remessa, nota de devolução, gui
 
 c) «Valor normal» o preço de aquisição ou de custo devidamente comprovado pelo sujeito passivo ou, na falta deste o valor normal determinado nos termos do n.º 4 do artigo 16.º do Código do Imposto sobre o Valor Acrescentado;
 
-d) «Remetente» a pessoa singular ou colectiva ou entidade fiscalmente equiparada que colocou os bens em circulação à disposição do transportador para efectivação do respectivo transporte ou operações de carga, bem como o transportador quando os bens em circulação lhe pertençam;
+d) 'Remetente' a pessoa singular ou coletiva ou entidade fiscalmente equiparada que coloca os bens em circulação à disposição do transportador para efetivação do respetivo transporte ou operações de carga, bem como o transportador quando os bens em circulação lhe pertençam;
 
 e) «Transportador» a pessoa singular ou colectiva ou entidade fiscalmente equiparada que, recebendo do remetente ou de anterior transportador os bens em circulação, realiza ou se propõe realizar o seu transporte até ao local de destino ou de transbordo ou, em caso de dúvida, a pessoa em nome de quem o veículo transportador se encontra registado, salvo se o mesmo for objecto de um contrato de locação financeira, considerando-se aqui o respectivo locatário;
 
@@ -26,6 +26,8 @@ j) «Primeiro local de chegada» o local onde se verificar a primeira ruptura de
 
 a) Consideram-se «bens em circulação» todos os que se encontrem fora dos locais de produção, fabrico, transformação, exposição, dos estabelecimentos de venda por grosso e a retalho ou de armazém de retém, por motivo de transmissão onerosa, incluindo a troca, de transmissão gratuita, de devolução, de afectação a uso próprio, de entrega à experiência ou para fins de demonstração, ou de incorporação em prestações de serviços, de remessa à consignação ou de simples transferência, efectuadas pelos sujeitos passivos referidos no artigo 2.º do Código do Imposto sobre o Valor Acrescentado;
 
-b) Consideram-se ainda bens em circulação os bens encontrados em veículos nos actos de descarga ou transbordo mesmo quando tenham lugar no interior dos estabelecimentos comerciais, lojas, armazéns ou recintos fechados que não sejam casa de habitação, bem como os bens expostos para venda em feiras e mercados a que se referem os Decretos-Leis n.os 252/86, de 25 de Agosto, e 259/95, de 30 de Setembro.
+b) Consideram-se ainda 'bens em circulação' os bens encontrados em veículos nos atos de descarga ou transbordo mesmo quando tenham lugar no interior dos estabelecimentos comerciais, lojas, armazéns ou recintos fechados que não sejam casa de habitação, bem como os bens expostos para venda em feiras e mercados a que se referem a Lei n.º 27/2013, de 12 de abril, e o Decreto-Lei n.º 173/2012, de 2 de agosto.
+
+> Alterado pelo/a Artigo 187.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 198/2012 - Diário da República n.º 164/2012, Série I de 2012-08-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2012-174543), em vigor a partir de 2013-01-01

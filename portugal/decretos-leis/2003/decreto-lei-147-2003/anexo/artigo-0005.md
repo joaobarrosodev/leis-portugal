@@ -6,7 +6,7 @@ a) Por via eletrónica, devendo estar garantida a autenticidade da sua origem e 
 
 b) Através de programa informático que tenha sido objeto de prévia certificação pela Autoridade Tributária e Aduaneira (AT), nos termos da Portaria n.º 363/2010, de 23 de junho, alterada pela Portaria n.º 22-A/2012, de 24 de janeiro;
 
-c) Através de software produzido internamente pela empresa ou por empresa integrada no mesmo grupo económico, de cujos respetivos direitos de autor seja detentor;
+c) Através de software produzido internamente pela empresa ou por empresa integrada no mesmo grupo económico, que seja detentora dos respetivos direitos de autor;
 
 d) Diretamente no Portal das Finanças;
 
@@ -35,6 +35,8 @@ b) Através de serviço telefónico disponibilizado para o efeito, com indicaç�
 10 - A comunicação prevista nos n.os 5 e 6 não é obrigatória para os sujeitos passivos que, no período de tributação anterior, para efeitos dos impostos sobre o rendimento, tenham um volume de negócios inferior ou igual a (euro) 100 000.
 
 11 - Nos casos em que a fatura serve também de documento de transporte e seja emitida pelos sistemas informáticos previstos nas alíneas a) a d) do n.º 1, fica dispensada a comunicação prevista no n.º 6, devendo a circulação dos bens ser acompanhada da respetiva fatura emitida.
+
+> Alterado pelo/a Artigo 187.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 
 > Alterado pelo/a Artigo 200.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 
