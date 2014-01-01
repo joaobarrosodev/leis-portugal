@@ -2,7 +2,9 @@
 
 1 - A unidade tributável das bebidas espirituosas é constituída pelo hectolitro de álcool contido, na base de 100 % de volume, à temperatura de 20ºC.
 
-2 - A taxa do imposto aplicável às bebidas espirituosas é de (euro) 1192,11/hl.
+2 - A taxa do imposto aplicável às bebidas espirituosas é de (euro) 1251,72/hl.
+
+> Alterado pelo/a Artigo 195.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 
 > Alterado pelo/a Artigo 207.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 

@@ -24,7 +24,7 @@ i) «Destilado etílico» o líquido com teor alcoólico inferior a 96 % vol. a 
 
 j) «Álcool etílico parcialmente desnaturado» o álcool a que se adicionaram, como desnaturante, substâncias químicas que o tornam impróprio para o consumo humano por ingestão;
 
-l) «Álcool etílico totalmente desnaturado» o álcool a que foram adicionados em cada Estado membro os respectivos desnaturantes, descritos no anexo ao Regulamento (CE) n.º <a href="eurlex.asp?ano=1993&id=393R3199" title="Link para Regulamento da Comunidade Europeia">3199/93</a>, da Comissão, de 22 de Novembro, com a redacção que lhe foi dada pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=1995&id=395R2546" title="Link para Regulamento da Comunidade Europeia">2546/95</a>, da Comissão, de 30 de Outubro;
+l) 'Álcool etílico totalmente desnaturado' o álcool a que foram adicionados os desnaturantes nas proporções descritas no ponto i do anexo ao Regulamento de Execução (UE) n.º 162/2013, da Comissão, de 21 de fevereiro;
 
 m) «Bebidas espirituosas» os produtos compreendidos no código NC 2208 definidos nos termos do artigo 2.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0110" title="Link para Regulamento da Comunidade Europeia">110/2008</a>, do Parlamento Europeu e do Conselho, de 15 de Janeiro.
 
@@ -33,3 +33,5 @@ m) «Bebidas espirituosas» os produtos compreendidos no código NC 2208 definid
 a) Os produtos não compreendidos nas alíneas g) a i), com um teor alcoólico em volume superior a 1,2 % vol. abrangidos pelos códigos NC 2207 e 2208, mesmo quando estes produtos constituam parte de um produto abrangido por outro capítulo da Nomenclatura Combinada;
 
 b) Os produtos abrangidos pelos códigos NC 2204, 2205 e 2206 de teor alcoólico adquirido superior a 22 % vol.
+
+> Alterado pelo/a Artigo 195.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01

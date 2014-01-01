@@ -1,6 +1,6 @@
 ###### Artigo 68.º — Álcool desnaturado
 
-1 - Para efeitos de isenção do imposto, o álcool utilizado em fins industriais deve ser objecto de desnaturação, através de desnaturante a identificar por portaria dos membros do Governo responsáveis pelas áreas das finanças e da economia, ou através de um dos desnaturantes, e nas proporções descritas no anexo do Regulamento (CE) n.º <a href="eurlex.asp?ano=1993&id=393R3199" title="Link para Regulamento da Comunidade Europeia">3199/93</a>, de 22 de Novembro, com a redacção que lhe foi dada pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=1995&id=395R2546" title="Link para Regulamento da Comunidade Europeia">2546/95</a>, de 30 de Outubro, relativamente a Portugal.
+1 - Para efeitos de isenção do imposto, o álcool utilizado em fins industriais deve ser objeto de desnaturação, através de desnaturante a identificar por portaria dos membros do Governo responsáveis pelas áreas das finanças e da economia, ou através dos desnaturantes nas proporções descritas no ponto i do anexo ao Regulamento de Execução (UE) n.º 162/2013, da Comissão, de 21 de fevereiro, sendo que, para efeitos de comercialização exclusivamente em território nacional, é permitida a adição de corante - azul de metileno - à fórmula prevista naquele regulamento, na proporção de 2 g/hl de álcool a desnaturar.
 
 2 - Em derrogação do disposto no número anterior, o álcool para utilização em fins industriais pode excepcionalmente não ser desnaturado desde que, comprovadamente, a desnaturação se revele prejudicial à saúde pública.
 
@@ -13,3 +13,5 @@
 6 - Os operadores referidos no n.º 1 do artigo 4.º, que pretendam receber álcool parcialmente desnaturado de outro Estado membro ou de países terceiros, devem comunicar à estância aduaneira competente, no termo da operação de circulação ou no acto da importação, consoante o caso, o desnaturante utilizado e as respectivas quantidades.
 
 7 - Para efeitos do número anterior, só se considera álcool desnaturado se a desnaturação tiver sido realizada nos termos da legislação nacional aplicável.
+
+> Alterado pelo/a Artigo 195.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01

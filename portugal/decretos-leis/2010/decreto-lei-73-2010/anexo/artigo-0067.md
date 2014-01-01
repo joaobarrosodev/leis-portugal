@@ -24,7 +24,7 @@ h) No fabrico de produtos agro-alimentares desde que se trate de vinhos modifica
 
 a) Utilizado em fins industriais, nos termos do artigo 69.º;
 
-b) Distribuído sob a forma de álcool totalmente desnaturado, nos termos fixados pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=1993&id=393R3199" title="Link para Regulamento da Comunidade Europeia">3199/93</a>, da Comissão, de 22 de Novembro, e pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=1995&id=395R2546" title="Link para Regulamento da Comunidade Europeia">2546/95</a>, da Comissão, de 30 de Outubro;
+b) Distribuído sob a forma de álcool totalmente desnaturado nos termos fixados pelo Regulamento de Execução (UE) n.º 162/2013, da Comissão, de 21 de fevereiro;
 
 c) Destinado a consumo próprio dos hospitais e demais estabelecimentos de saúde, públicos e privados;
 
@@ -33,3 +33,5 @@ d) Destinado a testes laboratoriais e à investigação científica;
 e) Destinado a fins terapêuticos e sanitários;
 
 f) Utilizado no fabrico de medicamentos, tal como definidos na alínea ee) do artigo 3.º do Decreto-Lei n.º 176/2006, de 30 de Agosto.
+
+> Alterado pelo/a Artigo 195.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01

@@ -10,7 +10,7 @@ a) Motores estacionários utilizados na rega;
 
 b) Embarcações referidas nas alíneas c) e h) do n.º 1 do artigo 89.º;
 
-c) Tractores agrícolas, ceifeiras-debulhadoras, moto-cultivadores, moto-enxadas, moto-ceifeiras, colhedores de batatas automotrizes, colhedores de ervilha, colhedores de forragem para silagem, colhedores de tomate, gadanheiras-condicionadoras, máquinas de vindimar, vibradores de tronco para colheita de azeitona e outros frutos, bem como outros equipamentos, aprovados por portaria dos membros do Governo responsáveis pelas áreas das finanças e da agricultura;
+c) Tratores agrícolas, ceifeiras-debulhadoras, motocultivadores, motoenxadas, motoceifeiras, colhedores de batata automotrizes, colhedores de ervilha, colhedores de forragem para silagem, colhedores de tomate, gadanheiras-condicionadoras, máquinas de vindimar, vibradores de tronco para colheita de azeitona e outros frutos, bem como outros equipamentos, incluindo os utilizados para a atividade aquícola, aprovados por portaria dos membros do Governo responsáveis pelas áreas das finanças, da agricultura e do mar;
 
 d) Veículos de transporte de passageiros e de mercadorias por caminhos de ferro;
 
@@ -29,5 +29,7 @@ f) Motores frigoríficos autónomos, instalados em veículos pesados de transpor
 8 - Enquanto não existirem condições técnicas para a implementação do gasóleo de aquecimento com as características previstas no anexo vi do Decreto-Lei n.º 89/2008, de 30 de Maio, pode ser utilizado na Região Autónoma da Madeira, colorido e marcado, o gasóleo classificado pelos códigos NC 2710 19 41, 2710 19 45 e 2710 19 49.
 
 9 - Na aquisição do gasóleo colorido e marcado na Região Autónoma da Madeira é dispensada a utilização do cartão electrónico, enquanto não existirem as condições técnicas descritas no número anterior.
+
+> Alterado pelo/a Artigo 195.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 
 > Alterado pelo/a Artigo 132.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
