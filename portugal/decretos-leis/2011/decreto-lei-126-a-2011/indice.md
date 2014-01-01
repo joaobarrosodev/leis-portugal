@@ -106,6 +106,8 @@
 
 [Artigo 35.º — Gabinete para os Meios de Comunicação Social](artigo-0035.md)
 
+[Artigo 35.º-A — Comissões de coordenação e desenvolvimento regional](artigo-0035-a.md)
+
 #### Secção II — Organismos da administração indirecta do Estado
 
 [Artigo 36.º — Alto Comissariado para a Imigração e Diálogo Intercultural, I. P.](artigo-0036.md)
@@ -114,13 +116,15 @@
 
 [Artigo 38.º — Instituto Português do Desporto e Juventude, I. P.](artigo-0038.md)
 
+[Artigo 38.º-A — Agência para o Desenvolvimento e Coesão, I.P.](artigo-0038-a.md)
+
 #### Secção III — Entidades do sector empresarial do Estado
 
 [Artigo 39.º — Sector empresarial do Estado no domínio da comunicação social](artigo-0039.md)
 
 ### Capítulo VI — Disposições transitórias e finais
 
-[Artigo 40.º](artigo-0040.md)
+[Artigo 40.º — Superintendências e tutelas conjuntas e articulações no âmbito da Presidência do Conselho de Ministros](artigo-0040.md)
 
 [Artigo 41.º — Mapas de pessoal dirigente](artigo-0041.md)
 
@@ -141,6 +145,8 @@
 [Artigo 49.º — Transição de regimes](artigo-0049.md)
 
 [Artigo 50.º — Norma revogatória](artigo-0050.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — (a que se refere o artigo 41.º)](anexo-i/anexo.md)
 

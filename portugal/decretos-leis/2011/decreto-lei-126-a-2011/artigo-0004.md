@@ -10,30 +10,14 @@ c) O Gabinete Nacional de Segurança;
 
 d) O Centro Jurídico;
 
-e) O Centro de Gestão da Rede Informática do Governo;
+e) A Comissão de Coordenação e Desenvolvimento Regional do Norte;
 
-f) A Inspecção-Geral das Actividades Culturais;
+f) A Comissão de Coordenação e Desenvolvimento Regional do Centro;
 
-g) O Gabinete de Estratégia, Planeamento e Avaliação Culturais;
+g) A Comissão de Coordenação e Desenvolvimento Regional de Lisboa e Vale do Tejo;
 
-h) A Biblioteca Nacional de Portugal;
+h) A Comissão de Coordenação e Desenvolvimento Regional do Alentejo;
 
-i) A Direcção-Geral das Artes;
+i) A Comissão de Coordenação e Desenvolvimento Regional do Algarve.
 
-j) A Direcção-Geral do Livro, dos Arquivos e das Bibliotecas;
-
-l) A Direcção-Geral do Património Cultural;
-
-m) A Direcção-Geral das Autarquias Locais;
-
-n) O Gabinete para os Meios de Comunicação Social.
-
-2 - Integram ainda a administração directa do Estado, no âmbito da PCM, os seguintes serviços periféricos:
-
-a) A Direcção Regional da Cultura do Norte;
-
-b) A Direcção Regional da Cultura do Centro;
-
-c) A Direcção Regional da Cultura do Alentejo;
-
-d) A Direcção Regional da Cultura do Algarve.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 167-A/2013 - Diário da República n.º 253/2013, 3º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/167-a-2013-164417), em vigor a partir de 2014-01-01

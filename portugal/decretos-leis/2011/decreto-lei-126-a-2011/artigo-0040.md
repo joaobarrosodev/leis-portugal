@@ -1,9 +1,9 @@
-###### Artigo 40.º
+###### Artigo 40.º — Superintendências e tutelas conjuntas e articulações no âmbito da Presidência do Conselho de Ministros
 
-Superintendências e tutelas conjuntas e articulações no âmbito da Presidência do Conselho de Ministros
+1 - [Revogado].
 
-1 - A definição das orientações estratégicas e a fixação de objectivos para as comissões de coordenação e desenvolvimento regional do Ministério da Agricultura, do Mar, do Ambiente e do Ordenamento do Território, no domínio do apoio às autarquias locais e às suas associações, bem como o acompanhamento da sua execução, são articulados entre os membros do Governo responsáveis pelas áreas das autarquias locais, do ambiente e do ordenamento do território.
-
-2 - A definição das orientações estratégicas e a fixação de objectivos para a Comissão para a Igualdade no Trabalho e no Emprego do Ministério da Economia e do Emprego, bem como o acompanhamento da sua execução, são articulados entre os membros do Governo responsáveis pelas áreas da igualdade de género, do emprego e da solidariedade e segurança social.
+2 - A definição das orientações estratégicas e a fixação de objetivos para a Comissão para a Igualdade no Trabalho e no Emprego do Ministério da Solidariedade, Emprego e Segurança Social, bem como o acompanhamento da sua execução, é articulada entre os membros do Governo responsáveis pelas áreas da igualdade de género e do emprego.
 
 3 - O Conselho Nacional para as Políticas de Solidariedade, Voluntariado, Família, Reabilitação e Segurança Social do Ministério da Solidariedade e Segurança Social, funciona sob articulação dos membros do Governo responsáveis pelas áreas da igualdade de género, da solidariedade e da segurança social.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 167-A/2013 - Diário da República n.º 253/2013, 3º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/167-a-2013-164417), em vigor a partir de 2014-01-01

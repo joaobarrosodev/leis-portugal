@@ -8,7 +8,7 @@ b) Desenvolver o planeamento estratégico necessário à execução do Programa 
 
 c) Promover a coordenação interministerial entre os diversos departamentos governamentais;
 
-d) Assegurar as relações institucionais do Governo com a Presidência da República e com a Assembleia da República;
+d) Desenvolvimento Regional, Modernização Administrativa e Administração Local;
 
 e) Assegurar a prestação de apoio jurídico, informativo, técnico e administrativo ao Primeiro-Ministro, ao Conselho de Ministros e aos demais membros do Governo integrados na PCM;
 
@@ -53,3 +53,5 @@ d) Administração Local e Reforma Administrativa;
 e) Desporto e Juventude;
 
 f) Comunicação Social.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 167-A/2013 - Diário da República n.º 253/2013, 3º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/167-a-2013-164417), em vigor a partir de 2014-01-01
