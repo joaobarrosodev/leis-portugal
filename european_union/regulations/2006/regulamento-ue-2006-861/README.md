@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2006-06-14 | Regulamento (CE) n. o 861/2006 do Conselho, de 22 de Maio de 2006 |
 | 2011-07-23 | Regulamento (UE) n. o 693/2011 |
+| 2014-01-01 | leis-portugal (ato por identificar) |
