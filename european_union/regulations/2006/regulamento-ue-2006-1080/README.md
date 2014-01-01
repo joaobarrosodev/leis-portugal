@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2006-07-31 | Regulamento (CE) n. o 1080/2006 do Parlamento Europeu e do Conselho, de 5 de Julho de 2006 |
 | 2009-06-10 | REGULAMENTO (CE) N. o 397/2009 |
 | 2010-06-18 | REGULAMENTO (UE) N. o 437/2010 |
+| 2014-01-01 | leis-portugal (ato por identificar) |
