@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1979-02-09 | Regulamento (CEE) nº 234/79 do Conselho, de 5 de Fevereiro de 1979 |
 | 1995-07-01 | leis-portugal (ato por identificar) |
+| 2014-01-01 | leis-portugal (ato por identificar) |
