@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2007-06-06 | Decisão n. o 575/2007/CE do Parlamento Europeu e do Conselho, de 23 de Maio de 2007 |
 | 2013-03-23 | DECISÃO N. o 258/2013/UE |
+| 2014-01-01 | leis-portugal (ato por identificar) |
