@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2010-01-01 | REGULAMENTO (CE) N. o 1224/2009 |
 | 2013-01-01 | REGULAMENTO (UE) N. o 1152/2012 |
 | 2013-07-01 | ►A1 |
+| 2014-01-01 | leis-portugal (ato por identificar) |
