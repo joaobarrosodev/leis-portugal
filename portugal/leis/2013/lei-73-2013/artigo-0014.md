@@ -8,7 +8,7 @@ b) O produto da cobrança de derramas lançadas nos termos do artigo 18.º;
 
 c) A parcela do produto do imposto único de circulação que caiba aos municípios, nos termos do artigo 3.º da Lei n.º 22-A/2007, de 29 de junho;
 
-d) O produto da cobrança de taxas e preços resultantes da concessão de licenças e da prestação de serviços pelo município, de acordo com o disposto nos artigos 15.º e 16.º;
+d) O produto da cobrança de taxas e preços resultantes da concessão de licenças e da prestação de serviços pelo município, de acordo com o disposto nos artigos 20.º e 21.º
 
 e) O produto da participação nos recursos públicos determinada nos termos do disposto nos artigos 25.º e seguintes;
 
@@ -27,3 +27,5 @@ k) O produto da alienação de bens próprios, móveis ou imóveis;
 l) O produto de empréstimos, incluindo os resultantes da emissão de obrigações municipais;
 
 m) Outras receitas estabelecidas por lei ou regulamento a favor dos municípios.
+
+> Retificado pelo/a [Declaração de Retificação n.º 46-B/2013 - Diário da República n.º 212/2013, 2º Suplemento, Série I de 2013-11-01](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/46-b-2013-263233), em vigor a partir de 2014-01-01

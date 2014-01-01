@@ -1,6 +1,6 @@
 ###### Artigo 26.º — Participação variável no IRS
 
-1 - Os municípios têm direito, em cada ano, a uma participação variável até 5 % no IRS dos sujeitos passivos com domicílio fiscal na respetiva circunscrição territorial, relativa aos rendimentos do ano imediatamente anterior, calculada sobre a respetiva coleta líquida das deduções previstas no n.º 1 do artigo 78.º do Código do IRS, deduzido do montante afeto ao Índice Sintético de Desenvolvimento Social nos termos do n.º 2 do artigo 69.º.
+1 - Os municípios têm direito, em cada ano, a uma participação variável até 5 % no IRS dos sujeitos passivos com domicílio fiscal na respetiva circunscrição territorial, relativa aos rendimentos do ano imediatamente anterior, calculada sobre a respetiva coleta líquida das deduções previstas no n.º 1 do artigo 78.º do Código do IRS, deduzido do montante afeto ao Índice Sintético de Desenvolvimento Regional nos termos do n.º 2 do artigo 69.º
 
 2 - A participação referida no número anterior depende de deliberação sobre a percentagem de IRS pretendida pelo município, a qual é comunicada por via eletrónica pela respetiva câmara municipal à AT, até 31 de dezembro do ano anterior àquele a que respeitam os rendimentos.
 
@@ -13,3 +13,5 @@
 6 - Para efeitos do disposto no presente artigo, considera-se como domicílio fiscal o do sujeito passivo identificado em primeiro lugar na respetiva declaração de rendimentos.
 
 7 - O percentual e o montante da participação variável no IRS constam da nota de liquidação dos sujeitos passivos deste imposto.
+
+> Retificado pelo/a [Declaração de Retificação n.º 46-B/2013 - Diário da República n.º 212/2013, 2º Suplemento, Série I de 2013-11-01](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/46-b-2013-263233), em vigor a partir de 2014-01-01

@@ -2,7 +2,7 @@
 
 1 - A repartição dos recursos públicos entre o Estado e os municípios, tendo em vista atingir os objetivos de equilíbrio financeiro horizontal e vertical, é obtida através das seguintes formas de participação:
 
-a) Uma subvenção geral, determinada a partir do Fundo de Equilíbrio Financeiro (FEF), cujo valor é igual a 19,5 % da média aritmética simples da receita proveniente dos impostos sobre o rendimento das pessoas singulares (IRS), o IRC e imposto sobre o valor acrescentado (IVA), deduzido do montante afeto ao Índice Sintético de Desenvolvimento Social, nos termos do n.º 2 do artigo 69.º;
+a) Uma subvenção geral, determinada a partir do Fundo de Equilíbrio Financeiro (FEF), cujo valor é igual a 19,5 % da média aritmética simples da receita proveniente dos impostos sobre o rendimento das pessoas singulares (IRS), o IRC e imposto sobre o valor acrescentado (IVA), deduzido do montante afeto ao Índice Sintético de Desenvolvimento Regional, nos termos do n.º 2 do artigo 69.º;
 
 b) Uma subvenção específica, determinada a partir do Fundo Social Municipal (FSM), cujo valor corresponde às despesas relativas às atribuições e competências transferidas da administração central para os municípios;
 
@@ -17,3 +17,5 @@ b) No que respeita ao IVA, a receita consignada, de caráter excecional ou tempo
 3 - Para efeitos do disposto no número anterior, entende-se por receita líquida o valor inscrito no mapa de execução orçamental, segundo a classificação económica, respeitante aos serviços integrados.
 
 4 - Para efeitos do disposto na alínea c) do n.º 1, considera-se como domicílio fiscal o do sujeito passivo identificado em primeiro lugar na respetiva declaração de rendimentos.
+
+> Retificado pelo/a [Declaração de Retificação n.º 46-B/2013 - Diário da República n.º 212/2013, 2º Suplemento, Série I de 2013-11-01](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/46-b-2013-263233), em vigor a partir de 2014-01-01
