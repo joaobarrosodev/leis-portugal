@@ -20,4 +20,8 @@ c) A existência de fundados indícios de fraude nas operações referidas;
 
 d) Não terem sido apresentadas as declarações a que se refere o artigo 41.º, bem como aquelas a que se refere a alínea c) do n.º 1 do artigo 23.º do Regime do IVA nas Transações Intracomunitárias, por um período de, pelo menos, um ano ou, tendo sido apresentadas, não evidenciem qualquer atividade, por igual período.
 
+7 - As alterações oficiosas com fundamento na aplicação das alíneas a), b) ou c) do número anterior produzem efeitos imediatos, devendo as mesmas, em todo o caso, ser posteriormente notificadas ao sujeito passivo no prazo de 10 dias.
+
+> Alterado pelo/a Artigo 181.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
+
 > Alterado pelo/a Artigo 195.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01

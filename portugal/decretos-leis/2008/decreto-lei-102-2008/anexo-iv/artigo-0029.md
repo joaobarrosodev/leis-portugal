@@ -22,7 +22,11 @@ i) Indicar na declaração recapitulativa a que se refere a alínea c) do n.º 1
 
 2 - A obrigação de declaração periódica prevista no número anterior subsiste mesmo que não haja, no período correspondente, operações tributáveis.
 
-3 - Estão dispensados das obrigações referidas nas alíneas b), c), d) e g) do n.º 1 os sujeitos passivos que pratiquem exclusivamente operações isentas de imposto, excepto quando essas operações dêem direito a dedução nos termos da alínea b) do n.º 1 do artigo 20.º
+3 - Não obstante o disposto no n.º 1, estão dispensados do cumprimento:
+
+a) Das obrigações referidas nas suas alíneas b), c), d) e g), os sujeitos passivos que pratiquem exclusivamente operações isentas de imposto, exceto quanto essas operações conferem direito à dedução nos termos da alínea b) do n.º 1 do artigo 20.º;
+
+b) Da obrigação referida na sua alínea b), os sujeitos passivos relativamente às operações isentas ao abrigo das alíneas 27) e 28) do artigo 9.º, quando o destinatário esteja estabelecido ou domiciliado noutro Estado membro da União Europeia e seja um sujeito passivo do IVA.
 
 4 - Se, por motivos de alteração da actividade, o sujeito passivo passar a praticar exclusivamente operações isentas que não conferem direito à dedução, a dispensa do envio da declaração referida na alínea c) do n.º 1 produz efeitos a partir de 1 de Janeiro do ano civil seguinte àquele em que é apresentada a respectiva declaração.
 
@@ -63,6 +67,8 @@ c) Podem não ser incluídas as prestações de serviços que sejam isentas do i
 19 - Não é permitida aos sujeitos passivos a emissão e entrega de documentos de natureza diferente da fatura para titular a transmissão de bens ou prestação de serviços aos respetivos adquirentes ou destinatários, sob pena de aplicação das penalidades legalmente previstas.
 
 20 - A obrigação referida na alínea b) do n.º 1 pode ser cumprida mediante a emissão de outros documentos pelas pessoas coletivas de direito público, organismos sem finalidade lucrativa e instituições particulares de solidariedade social, relativamente às transmissões de bens e prestações de serviços isentas ao abrigo do artigo 9.º
+
+> Alterado pelo/a Artigo 181.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 
 > Alterado pelo/a Artigo 5.º do/a [Lei n.º 51/2013 - Diário da República n.º 141/2013, Série I de 2013-07-24](https://diariodarepublica.pt/dr/detalhe/lei/51-2013-498764), em vigor a partir de 2013-07-25
 

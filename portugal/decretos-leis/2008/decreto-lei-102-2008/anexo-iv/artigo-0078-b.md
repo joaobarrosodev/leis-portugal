@@ -4,7 +4,7 @@
 
 2 - Sem prejuízo do disposto no n.º 4, o pedido de autorização prévia deve ser apreciado pela Autoridade Tributária e Aduaneira no prazo máximo de oito meses, findo o qual se considera indeferido.
 
-3 - No caso de créditos abrangidos pela alínea b) do n.º 2 e pelo n.º 4 do artigo anterior, a dedução é efetuada pelo sujeito passivo sem necessidade de pedido de autorização prévia, reservando-se a Autoridade Tributária e Aduaneira a faculdade de controlar posteriormente a legalidade da pretensão do sujeito passivo.
+3 - No caso de créditos abrangidos pela alínea b) do n.º 2 e pelo n.º 4 do artigo anterior, a dedução é efetuada pelo sujeito passivo sem necessidade de pedido de autorização prévia, no prazo de dois anos a contar do 1.º dia do ano civil seguinte, reservando-se à Autoridade Tributária e Aduaneira a faculdade de controlar posteriormente a legalidade da pretensão do sujeito passivo.
 
 4 - No caso de créditos não abrangidos pelo número anterior que sejam inferiores a (euro) 150 000, IVA incluído, por fatura, decorrido o prazo previsto no n.º 2, o pedido de autorização prévia é considerado deferido, reservando-se a Autoridade Tributária e Aduaneira a faculdade de controlar posteriormente a legalidade da pretensão do sujeito passivo.
 
@@ -16,7 +16,11 @@
 
 8 - A dedução do imposto a favor do sujeito passivo deve ser efetuada na respetiva declaração periódica, até ao final do período seguinte àquele em que se verificar o deferimento do pedido de autorização prévia pela Autoridade Tributária e Aduaneira.
 
-9 - Os procedimentos para apresentação do pedido de autorização prévia e os modelos a utilizar são aprovados por portaria do membro do Governo responsável pela área das finanças.
+9 - No caso previsto no n.º 4 do artigo anterior, é comunicado ao adquirente do bem ou serviço, que seja um sujeito passivo do imposto, a anulação total ou parcial do imposto, para efeitos de retificação da dedução inicialmente efetuada.
+
+10 - Os procedimentos para apresentação do pedido de autorização prévia e os modelos a utilizar são aprovados por portaria do membro do Governo responsável pela área das finanças.
+
+> Alterado pelo/a Artigo 181.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 
 > Retificado pelo/a [Declaração de Retificação n.º 11/2013 - Diário da República n.º 42/2013, Série I de 2013-02-28](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/11-2013-259248), em vigor a partir de 2013-01-01
 

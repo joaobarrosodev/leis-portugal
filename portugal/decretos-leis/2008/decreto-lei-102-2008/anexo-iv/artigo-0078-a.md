@@ -20,7 +20,7 @@ c) Em processo especial de revitalização, após homologação do plano de recu
 
 d) Nos termos previstos no Sistema de Recuperação de Empresas por Via Extrajudicial (SIREVE), após celebração do acordo previsto no artigo 12.º do Decreto-Lei n.º 178/2012, de 3 de agosto.
 
-5 - A dedução do imposto nos termos do número anterior exclui a possibilidade de dedução nos termos do n.º 1.
+5 - A dedução do imposto nos termos do número anterior exclui a possibilidade de dedução nos termos do n.º 2.
 
 6 - Não são considerados créditos incobráveis ou de cobrança duvidosa:
 
@@ -33,6 +33,8 @@ c) Os créditos em que, no momento da realização da operação, o adquirente o
 d) Os créditos sobre o Estado, regiões autónomas e autarquias locais ou aqueles em que estas entidades tenham prestado aval.
 
 7 - Os sujeitos passivos perdem o direito à dedução do imposto respeitante a créditos considerados de cobrança duvidosa ou incobráveis sempre que ocorra a transmissão da titularidade dos créditos subjacentes.
+
+> Alterado pelo/a Artigo 181.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 
 > Retificado pelo/a [Declaração de Retificação n.º 11/2013 - Diário da República n.º 42/2013, Série I de 2013-02-28](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/11-2013-259248), em vigor a partir de 2013-01-01
 
