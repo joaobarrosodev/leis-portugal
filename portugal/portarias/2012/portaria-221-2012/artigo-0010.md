@@ -12,6 +12,8 @@ d) Escoamento de águas nas fossas;
 
 e) Via de fuga.
 
-2 - As entidades gestoras de CITV mencionadas no artigo anterior, dispõem do prazo de um ano, após a publicação da presente portaria, para promover o cumprimento dos requisitos nela estabelecidos, salvo no que se refere ao disposto nas alíneas a) a e) do número anterior.
+2 - As entidades gestoras de CITV mencionadas no artigo anterior dispõem do prazo de um ano, após a publicação da presente portaria, para promover o cumprimento dos novos requisitos nela estabelecidos, salvo no que se refere ao disposto nas alíneas a) a e) do número anterior.
 
 3 - Os frenómetros para veículos ligeiros e pesados, aprovados ao abrigo de anterior regulamentação, são considerados como frenómetros para veículos pesados.
+
+> Retificado pelo/a [Declaração de Retificação n.º 49/2012 - Diário da República n.º 181/2012, Série I de 2012-09-18](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/49-2012-176281), produz efeitos a partir de 2012-07-21

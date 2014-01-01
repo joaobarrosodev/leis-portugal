@@ -26,6 +26,8 @@
 
 [Artigo 12.º — Entrada em vigor e produção de efeitos](artigo-0012.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Requisitos a observar pelos CITV da categoria A](anexo-i/anexo.md)
 
 [Anexo II — Requisitos a observar pelos CITV da categoria B](anexo-ii/anexo.md)
