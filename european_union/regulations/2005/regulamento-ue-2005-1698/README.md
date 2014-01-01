@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-01-01 | Regulamento (CE) n. o 74/2009 |
 | 2010-01-01 | Regulamento (CE) n. o 473/2009 |
 | 2011-12-21 | Regulamento (CE) n. o 1463/2006 e mais 6 atos |
+| 2014-01-01 | leis-portugal (ato por identificar) |
