@@ -1,6 +1,6 @@
 ###### Artigo 6.º-A — Contribuições
 
-1 - Todas as entidades, independentemente da respetiva natureza jurídica e do seu grau de autonomia, contribuem mensalmente para a CGA, I. P., com 20 % da remuneração sujeita a desconto de quota dos trabalhadores abrangidos pelo regime de proteção social convergente ao seu serviço.
+1 - Todas as entidades, independentemente da respetiva natureza jurídica e do seu grau de autonomia, contribuem mensalmente para a CGA, I. P., com 23,75 % da remuneração sujeita a desconto de quota dos trabalhadores abrangidos pelo regime de proteção social convergente ao seu serviço.
 
 2 - O disposto no número anterior prevalece sobre quaisquer disposições legais, gerais ou especiais, em contrário, com excepção das seguintes:
 
@@ -17,6 +17,8 @@ b) Para as entidades com pessoal relativamente ao qual a CGA, I. P., seja respon
 6 - O Governo deve mediante aprovação de decreto-lei garantir o cumprimento do disposto no número anterior.
 
 > Nota: [Artigo 80.º, Decreto-Lei n.º 72-A/2010 - Diário da República n.º 117/2010, 1º Suplemento, Série I de 2010-06-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-a-2010-569757) Determinado que a alteração ao disposto no artigo 6º-A do Estatuto da Aposentação, introduzida pelo artigo 29º da Lei 3-B/2010 de 28 abril, produza efeitos a 01 de janeiro de 2010.
+
+> Alterado pelo/a Artigo 81.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 
 > Alterado pelo/a Artigo 79.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 
