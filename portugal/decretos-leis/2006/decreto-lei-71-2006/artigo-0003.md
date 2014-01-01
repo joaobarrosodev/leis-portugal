@@ -28,10 +28,12 @@ c) 70 % do produto das compensações pelo não cumprimento da obrigação de in
 
 d) O montante das receitas de leilões para o setor da aviação, conforme previsto no Decreto-Lei n.º 93/2010, de 27 de julho;
 
-e) O montante das receitas nacionais de leilões relativos ao comércio europeu de licenças de emissão (CELE), no âmbito dos artigos 16.º-B e 16.º-C do Decreto-Lei n.º 233/2004, de 14 de dezembro;
+e) O montante das receitas nacionais de leilões relativos ao comércio europeu de licenças de emissão (CELE), no âmbito do artigo 17.º do Decreto-Lei n.º 38/2013, de 15 de março;
 
 f) O montante de outras receitas que venham a ser afetas a seu favor.
 
 3 - Os saldos que vierem a ser apurados no fim do ano económico transitam para o ano seguinte, nos termos do decreto de execução orçamental em vigor.
+
+> Alterado pelo/a Artigo 173.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 
 > Alterado pelo/a Artigo 178.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
