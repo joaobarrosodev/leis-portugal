@@ -2,7 +2,7 @@
 
 A Comissão pode adotar atos de execução que estabeleçam normas sobre:
 
-a) A forma, conteúdo, periodicidade, prazos e regras de transmissão ou de disponibilização à Comissão: i) das declarações de despesas e dos mapas previsionais de despesas, e das suas atualizações, incluindo as receitas afetadas; ii) declaração de gestão e das contas anuais dos organismos pagadores, assim como dos resultados disponíveis de todos os controlos e auditorias efetuados; iii) dos relatórios de certificação das contas; iv) dos dados de identificação dos organismos pagadores acreditados, dos organismos de coordenação acreditados e dos organismos de certificação; v) das regras de tomada em consideração e de pagamento das despesas financiadas ao abrigo dos Fundos; vi) das notificações das correções financeiras efetuadas pelos Estados-Membros no âmbito de operações ou de programas de desenvolvimento rural e dos mapas recapitulativos dos procedimentos de recuperação aplicados pelos Estados-Membros na sequência de irregularidades; vii) das informações relativas às medidas tomadas nos termos do artigo 58.º.
+a) A forma, conteúdo, periodicidade, prazos e regras de transmissão ou de disponibilização à Comissão:
 
 i) das declarações de despesas e dos mapas previsionais de despesas, e das suas atualizações, incluindo as receitas afetadas;
 

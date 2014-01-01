@@ -10,7 +10,7 @@ Contudo, se, por motivos não imputáveis ao Estado-Membro em causa, a recupera�
 
 3. Em casos devidamente justificados, os Estados-Membros podem decidir não proceder à recuperação. Essa decisão apenas pode ser tomada nos seguintes casos:
 
-a) Se o conjunto dos custos efetuados e dos custos previsíveis da recuperação for superior ao montante a recuperar, condição que se pode considerar preenchida se: i) o montante a recuperar do beneficiário no contexto de um pagamento individual para um regime de ajuda ou uma medida de apoio, não incluindo juros, não exceder 100 EUR, ou ii) o montante a recuperar do beneficiário no contexto de um pagamento individual para um regime de ajuda ou uma medida de apoio, não incluindo juros, se situar entre 100 EUR e 150 EUR e o Estado-Membro em causa aplicar um limite igual ou superior ao montante a recuperar nos termos da respetiva legislação nacional sobre a não recuperação de dívidas a nível nacional;
+a) Se o conjunto dos custos efetuados e dos custos previsíveis da recuperação for superior ao montante a recuperar, condição que se pode considerar preenchida se:
 
 i) o montante a recuperar do beneficiário no contexto de um pagamento individual para um regime de ajuda ou uma medida de apoio, não incluindo juros, não exceder 100 EUR, ou
 

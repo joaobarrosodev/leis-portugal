@@ -14,7 +14,7 @@ e) Informação sobre a PAC, nos termos do artigo 45.º;
 
 f) Estudos sobre a PAC e a avaliação das medidas financiadas pelos Fundos, incluindo a melhoria dos métodos de avaliação e o intercâmbio de informações sobre as práticas no âmbito da PAC;
 
-g) Se for caso disso, agências de execução criadas nos termos do Regulamento (CE) n.º 58/2003 do Conselho [([^29])](http://publications.europa.eu/resource/cellar/1dc2a025-6c04-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntr29-L_2013347PT.01054901-E0029), que intervêm no quadro da PAC;
+g) Se for caso disso, agências de execução criadas nos termos do Regulamento (CE) n.º 58/2003 do Conselho ([^29^](http://publications.europa.eu/resource/cellar/16d6adb9-d1cf-11e3-8cd4-01aa75ed71a1.0016.02/DOC_2#E0029)), que intervêm no quadro da PAC;
 
 h) Ações relativas à difusão de informações, sensibilização, promoção da cooperação e intercâmbio de experiências ao nível da União, realizadas no âmbito do desenvolvimento rural, incluindo a ligação em rede dos intervenientes em causa;
 

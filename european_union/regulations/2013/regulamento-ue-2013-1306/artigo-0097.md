@@ -12,4 +12,4 @@ Para efeitos do presente número, por "cedência" entende-se qualquer tipo de tr
 
 Sempre que um Estado-Membro decida utilizar a opção prevista no primeiro parágrafo, no ano seguinte, a autoridade competente toma, relativamente a uma amostra de beneficiários, as medidas necessárias para verificar se o beneficiário corrigiu o incumprimento constatado. As constatações e a obrigação de tomar medidas corretivas são notificadas ao beneficiário.
 
-4. A aplicação de sanções administrativas não afeta a legalidade e a regularidade dos pagamentos aos quais se aplique.
+4. A aplicação de sanções administrativas não afeta a legalidade e a regularidade dos pagamentos aos quais se apliquem.

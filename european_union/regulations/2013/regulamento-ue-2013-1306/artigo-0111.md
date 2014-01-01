@@ -2,7 +2,7 @@
 
 1. Os Estados-Membros asseguram a publicação anual *ex post* dos beneficiários dos Fundos. A publicação deve conter os seguintes elementos:
 
-a) Sem prejuízo do artigo 112.º, primeiro parágrafo, do presente regulamento, o nome dos beneficiários, como segue: i) Nome e apelido, quando os beneficiários sejam pessoas singulares; ii) Denominação social completa, conforme registada, quando os beneficiários sejam pessoas coletivas com personalidade jurídica própria, nos termos da legislação do Estado-Membro em causa; iii) Denominação completa da associação, conforme registada ou por outro meio reconhecida oficialmente, quando os beneficiários sejam associações sem personalidade jurídica própria;
+a) Sem prejuízo do artigo 112.º, primeiro parágrafo, do presente regulamento, o nome dos beneficiários, como segue:
 
 i) Nome e apelido, quando os beneficiários sejam pessoas singulares;
 

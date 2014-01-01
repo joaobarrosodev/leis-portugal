@@ -10,7 +10,7 @@ c) Os montantes que tenham sido cobrados na sequência da aplicação de sançõ
 
 d) Os montantes correspondentes a sanções aplicadas nos termos das regras de condicionalidade estabelecidas no Título VI, Capítulo II, no que respeita às despesas no âmbito do FEAGA;
 
-e) Qualquer caução, fiança ou garantia constituída nos termos do direito da União, adotada no âmbito da PAC, excluindo o desenvolvimento rural, que ulteriormente seja executada. Contudo, são retidas pelos Estados-Membros as cauções executadas constituídas por ocasião da emissão de licenças de exportação ou importação, ou no âmbito de um processo de concurso, unicamente para garantir a apresentação de ofertas sérias por parte dos concorrentes.
+[**►C1**](http://publications.europa.eu/resource/celex/32013R1306R%2801%29) e) Qualquer caução, fiança ou garantia constituída nos termos do direito da União adotado no âmbito da PAC, excluindo o desenvolvimento rural, que ulteriormente seja executada.**◄** Contudo, são retidas pelos Estados-Membros as cauções executadas constituídas por ocasião da emissão de licenças de exportação ou importação, ou no âmbito de um processo de concurso, unicamente para garantir a apresentação de ofertas sérias por parte dos concorrentes.
 
 2. Os montantes referidos no n.º 1 são transferidos para o orçamento da União e, em caso de reutilização, são utilizados exclusivamente para financiar, respetivamente, despesas do FEAGA ou do FEADER.
 
