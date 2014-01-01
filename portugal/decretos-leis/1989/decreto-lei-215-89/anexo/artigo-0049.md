@@ -1,8 +1,10 @@
 ###### Artigo 49.º — Fundos de investimento imobiliário, fundos de pensões e fundos de poupança-reforma
 
-1 - Ficam isentos de imposto municipal sobre imóveis e de imposto municipal sobre as transmissões onerosas de imóveis os prédios integrados em fundos de investimento imobiliário abertos ou fechados de subscrição pública, em fundos de pensões e em fundos de poupança-reforma, que se constituam e operem de acordo com a legislação nacional.
+1 - São reduzidas para metade as taxas de imposto municipal sobre imóveis e de imposto municipal sobre as transmissões onerosas de imóveis aplicáveis aos prédios integrados em fundos de investimento imobiliário abertos ou fechados de subscrição pública, em fundos de pensões e em fundos de poupança-reforma que se constituam e operem de acordo com a legislação nacional.
 
 2 - (Revogado.)
+
+> Alterado pelo/a Artigo 206.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 
 > Alterado pelo/a Artigo 119.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01
 

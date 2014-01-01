@@ -18,6 +18,8 @@
 
 9 - O disposto nos n.os 2 e 3 é igualmente aplicável a sociedades cuja sede ou direcção efectiva esteja situada em território português, constituídas segundo o direito de outro Estado membro da União Europeia, que tenham por único objecto contratual a gestão de participações sociais de outras sociedades, desde que preencham os demais requisitos a que se encontram sujeitas as sociedades regidas pelo Decreto-Lei n.º 495/88, de 30 de Dezembro.
 
+> Revogado pelo/a Artigo 210.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2004-01-01
+
 > Alterado pelo/a Artigo 144.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 
 > Alterado pelo/a Artigo 119.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01

@@ -1,8 +1,8 @@
 ###### Artigo 32.º-A — Sociedades de capital de risco (SCR) e investidores de capital de risco (ICR)
 
-1 - As mais-valias e as menos-valias realizadas pelas SCR e os ICR de partes de capital de que sejam titulares, desde que detidas por período não inferior a um ano, e, bem assim, os encargos financeiros suportados com a sua aquisição não concorrem para a formação do lucro tributável destas sociedades.
+1 - (Revogado).
 
-2 - O disposto no número anterior não é aplicável relativamente às mais-valias realizadas e aos encargos financeiros suportados quando as partes de capital tenham sido adquiridas a entidades com as quais existam relações especiais, nos termos do n.º 4 do artigo 63.º do Código do IRC, ou a entidades com domicílio, sede ou direcção efectiva em território sujeito a um regime fiscal mais favorável, constante de lista aprovada por portaria do Ministro das Finanças, ou residentes em território português sujeitas a um regime especial de tributação, e desde que tenham sido detidas, pela alienante, por período inferior a três anos e, bem assim, quando a alienante tenha resultado de transformação de sociedade à qual não fosse aplicável o regime previsto naquele número, relativamente às mais-valias das partes de capital objecto de transmissão, desde que, neste último caso, tenham decorrido menos de três anos entre a data da transformação e a data da transmissão.
+2 - (Revogado).
 
 3 - As SCR podem deduzir ao montante apurado nos termos da alínea a) do n.º 1 do artigo 90.º do Código do IRC, e até à sua concorrência, uma importância correspondente ao limite da soma das colectas de IRC dos cinco exercícios anteriores àquele a que respeita o benefício, desde que seja utilizada na realização de investimentos em sociedades com potencial de crescimento e valorização.
 
@@ -17,5 +17,7 @@ a) Investimentos em sociedades cotadas em bolsa de valores e em sociedades cujo 
 b) Investimentos em sociedades sujeitas a regulação pelo Banco de Portugal ou pelo Instituto dos Seguros de Portugal.
 
 7 - Por valor investido entende-se a entrada de capitais em dinheiro destinados à subscrição ou aquisição de quotas ou acções ou à realização de prestações acessórias ou suplementares de capital em sociedades que usem efectivamente essas entradas de capital na realização de investimentos com potencial de crescimento e valorização.
+
+> Alterado pelo/a Artigo 210.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 
 > Aditado pelo/a Artigo 145.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01

@@ -12,7 +12,7 @@
 
 6 - Nos casos previstos neste artigo, a isenção é reconhecida pelo chefe de finanças da área da situação do prédio, em requerimento devidamente documentado.
 
-7 - Se o pedido for apresentado para além do prazo, ou se a afectação a residência própria e permanente do sujeito passivo ou do seu agregado familiar ocorrer após o decurso do prazo, a isenção inicia-se a partir do ano imediato, inclusive, ao da verificação de tais pressupostos, cessando, todavia, no ano em que findaria se a afectação se tivesse verificado nos seis meses imediatos ao da conclusão da construção, ampliação, melhoramentos ou aquisição a título oneroso.
+7 - Se o pedido for apresentado para além do prazo, ou se a afetação a residência própria e permanente do sujeito passivo ou do seu agregado familiar ocorrer após o decurso do prazo, a isenção inicia-se a partir do ano da comunicação, cessando, todavia, no ano em que findaria se a afetação se tivesse verificado nos seis meses imediatos ao da conclusão da construção, ampliação, melhoramentos ou aquisição a título oneroso.
 
 8 - Os benefícios fiscais a que se refere este artigo cessam logo que deixem de verificar-se os pressupostos que os determinaram, devendo os proprietários, usufrutuários ou superficiários dar cumprimento ao disposto no n.º 1 do artigo 13.º do Código do Imposto Municipal sobre Imóveis.
 
@@ -25,6 +25,8 @@
 12 - A isenção prevista no n.º 3 pode ser reconhecida ao mesmo sujeito passivo por cada prédio ou fracção autónoma destinada ao fim nele prevista.
 
 13 - Podem beneficiar da isenção prevista neste artigo os emigrantes, na definição que lhes é dada pelo artigo 3.º do Decreto-Lei n.º 323/95, de 29 de Novembro, desde que verificados os condicionalismos previstos, salvo quanto ao prazo para a respectiva afectação do imóvel a sua habitação própria e permanente ou do respectivo agregado familiar.
+
+> Alterado pelo/a Artigo 206.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 
 > Alterado pelo/a Artigo 144.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 

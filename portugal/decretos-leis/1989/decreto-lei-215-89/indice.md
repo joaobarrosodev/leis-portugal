@@ -214,7 +214,7 @@
 
 > Aditado pelo/a Artigo 83.º do/a [Lei n.º 53-A/2006 - Diário da República n.º 249/2006, 1º Suplemento, Série I de 2006-12-29](https://diariodarepublica.pt/dr/detalhe/lei/53-a-2006-197511), em vigor a partir de 2007-01-01
 
-[Artigo 60.º — Reorganização de empresas em resultado de actos de concentração ou de acordos de cooperação](anexo/artigo-0060.md)
+[Artigo 60.º — Reorganização de empresas em resultado de operações de restruturação ou de acordos de cooperaçã](anexo/artigo-0060.md)
 
 ### Capítulo X — Benefícios fiscais relativos ao mecenato
 
@@ -247,6 +247,30 @@
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 198/2012 - Diário da República n.º 164/2012, Série I de 2012-08-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2012-174543), em vigor a partir de 2013-01-01
 
 [Artigo 66.º-B — Dedução em sede de IRS de IVA suportado em fatura](anexo/artigo-0066-b.md)
+
+### Capítulo XIII — Benefício ao reinvestimento de lucros e reservas
+
+> Aditado pelo/a Artigo 208.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
+
+[Artigo 66.º-C — Objeto](anexo/artigo-0066-c.md)
+
+[Artigo 66.º-D — Âmbito de aplicação subjetiva](anexo/artigo-0066-d.md)
+
+[Artigo 66.º-E — Dedução por lucros retidos e reinvestidos](anexo/artigo-0066-e.md)
+
+[Artigo 66.º-F — Ativos elegíveis](anexo/artigo-0066-f.md)
+
+[Artigo 66.º-G — Não cumulação](anexo/artigo-0066-g.md)
+
+[Artigo 66.º-H — Reserva especial por lucros retidos e reinvestidos](anexo/artigo-0066-h.md)
+
+[Artigo 66.º-I — Outras obrigações acessórias](anexo/artigo-0066-i.md)
+
+[Artigo 66.º-J — Resultado da liquidação](anexo/artigo-0066-j.md)
+
+[Artigo 66.º-K — Norma sancionatória](anexo/artigo-0066-k.md)
+
+[Artigo 66.º-L — Lucros reinvestidos no exercício de 2014](anexo/artigo-0066-l.md)
 
 ## Parte III — Benefícios fiscais com carácter temporário
 
