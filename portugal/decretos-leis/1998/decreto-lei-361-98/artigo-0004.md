@@ -2,10 +2,12 @@
 
 1 - O regime da pensão unificada baseia-se na totalização dos períodos de pagamento de contribuições e de quotizações para o regime geral de segurança social e para a Caixa Geral de Aposentações, sendo os períodos de sobreposição contributiva contados uma só vez.
 
-2 - Não relevam para efeitos da pensão unificada os períodos cumpridos ao abrigo de legislação de outro país, sem prejuízo do que se encontra previsto no Regulamento (CEE) n.º <a href="eurlex.asp?ano=1971&id=371R1408" title="Link para Regulamento da Comunidade Europeia">1408/71</a>, do Conselho, de 14 de Junho.
+2 - Os períodos cumpridos ao abrigo de legislação de outro país podem relevar para efeitos de pensão unificada, exclusivamente para abertura do direito à pensão, se tanto o regime geral da segurança social como a CGA aplicarem o instrumento legal que permite a totalização desses períodos.
 
 3 - Os períodos contributivos de um regime correspondentes a carreiras legalmente integradas no outro regime apenas relevam para efeito do regime que as passou a integrar.
 
 4 - A titularidade do direito, as condições de atribuição e a avaliação das situações de incapacidade permanente são as do último regime.
 
 5 - A pensão unificada é considerada, para todos os efeitos legais, como pensão do último regime, sem prejuízo do que neste diploma se disponha em contrário.
+
+> Alterado pelo/a Artigo 80.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
