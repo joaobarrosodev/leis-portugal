@@ -14,4 +14,6 @@ a) A opção prevista no n.º 1 produz efeitos no mês de janeiro do ano seguint
 
 b) A comunicação a que se refere o n.º 3 é feita a todo o tempo e produz efeitos no período de imposto seguinte ao da comunicação.
 
-6 - Os termos e as condições das comunicações previstas no presente artigo são definidos por portaria do Ministro das Finanças.
+6 - (Revogado).
+
+> Alterado pelo/a Artigo 186.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01

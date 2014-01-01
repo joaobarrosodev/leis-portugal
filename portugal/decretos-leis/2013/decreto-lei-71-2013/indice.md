@@ -18,6 +18,8 @@
 
 [Artigo 8.º — Produção de efeitos](artigo-0008.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se refere o artigo 2.º)](anexo/anexo.md)
 
 [Artigo 1.º — Âmbito](anexo/artigo-0001.md)
@@ -25,6 +27,8 @@
 [Artigo 2.º — Exigibilidade](anexo/artigo-0002.md)
 
 [Artigo 3.º — Dedução do imposto pelo sujeito passivo abrangido pelo regime](anexo/artigo-0003.md)
+
+[Artigo 3.º-A — Dedução do imposto pelo adquirente dos bens ou serviços](anexo/artigo-0003-a.md)
 
 [Artigo 4.º — Opção pelo regime](anexo/artigo-0004.md)
 
