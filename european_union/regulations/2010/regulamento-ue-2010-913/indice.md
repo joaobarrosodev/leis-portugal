@@ -72,22 +72,24 @@
 
 [Artigo 25.º — Entrada em vigor](artigo-0025.md)
 
+[ANEXO](anexo/anexo.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/cd569fe1-94b0-4401-9cef-c5b7b6a9e14f.0013.02/DOC_1#ntc1-L_2010276PT.01002201-E0001) [JO C 317 de 23.12.2009, p. 94](http://publications.europa.eu/resource/oj/JOC_2009_317_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/59934288-dd4d-11e3-8cd4-01aa75ed71a1.0015.02/DOC_2#src.E0001)) JO C 317 de 23.12.2009, p. 94.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/cd569fe1-94b0-4401-9cef-c5b7b6a9e14f.0013.02/DOC_1#ntc2-L_2010276PT.01002201-E0002) [JO C 79 de 27.3.2010, p. 45](http://publications.europa.eu/resource/oj/JOC_2010_079_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/59934288-dd4d-11e3-8cd4-01aa75ed71a1.0015.02/DOC_2#src.E0002)) JO C 79 de 27.3.2010, p. 45.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/cd569fe1-94b0-4401-9cef-c5b7b6a9e14f.0013.02/DOC_1#ntc3-L_2010276PT.01002201-E0003) Posição do Parlamento Europeu de 23 de Abril de 2009 ([JO C 184 E de 8.7.2010, p. 354](http://publications.europa.eu/resource/oj/JOC_2010_184_E_TOC)), posição do Conselho em primeira leitura de 22 de Fevereiro de 2010 ([JO C 114 E de 4.5.2010, p. 1](http://publications.europa.eu/resource/oj/JOC_2010_114_E_TOC)), posição do Parlamento Europeu de 15 de Junho de 2010 (ainda não publicada no Jornal oficial) e decisão do Conselho de 13 de Setembro de 2010.
+> ([^3^](http://publications.europa.eu/resource/cellar/59934288-dd4d-11e3-8cd4-01aa75ed71a1.0015.02/DOC_2#src.E0003)) Posição do Parlamento Europeu de 23 de Abril de 2009 (JO C 184 E de 8.7.2010, p. 354), posição do Conselho em primeira leitura de 22 de Fevereiro de 2010 (JO C 114 E de 4.5.2010, p. 1), posição do Parlamento Europeu de 15 de Junho de 2010 (ainda não publicada no Jornal oficial) e decisão do Conselho de 13 de Setembro de 2010.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/cd569fe1-94b0-4401-9cef-c5b7b6a9e14f.0013.02/DOC_1#ntc4-L_2010276PT.01002201-E0004) [JO L 237 de 24.8.1991, p. 25](http://publications.europa.eu/resource/oj/JOL_1991_237_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/59934288-dd4d-11e3-8cd4-01aa75ed71a1.0015.02/DOC_2#src.E0004)) JO L 237 de 24.8.1991, p. 25.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/cd569fe1-94b0-4401-9cef-c5b7b6a9e14f.0013.02/DOC_1#ntc5-L_2010276PT.01002201-E0005) [JO L 75 de 15.3.2001, p. 29](http://publications.europa.eu/resource/oj/JOL_2001_075_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/59934288-dd4d-11e3-8cd4-01aa75ed71a1.0015.02/DOC_2#src.E0005)) JO L 75 de 15.3.2001, p. 29.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/cd569fe1-94b0-4401-9cef-c5b7b6a9e14f.0013.02/DOC_1#ntc6-L_2010276PT.01002201-E0006) [JO L 184 de 17.7.1999, p. 23](http://publications.europa.eu/resource/oj/JOL_1999_184_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/59934288-dd4d-11e3-8cd4-01aa75ed71a1.0015.02/DOC_2#src.E0006)) JO L 184 de 17.7.1999, p. 23.
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/cd569fe1-94b0-4401-9cef-c5b7b6a9e14f.0013.02/DOC_1#ntc7-L_2010276PT.01002201-E0007) Ver o anexo III da Decisão n.º 661/2010/UE do Parlamento Europeu e do Conselho, de 7 de Julho de 2010, sobre as orientações da União para o desenvolvimento da rede transeuropeia de transportes (reformulação) ([JO L 204 de 5.8.2010, p. 1](http://publications.europa.eu/resource/oj/JOL_2010_204_R_TOC)).
+> ([^7^](http://publications.europa.eu/resource/cellar/59934288-dd4d-11e3-8cd4-01aa75ed71a1.0015.02/DOC_2#src.E0007)) Ver o anexo III da Decisão n.º 661/2010/UE do Parlamento Europeu e do Conselho, de 7 de Julho de 2010, sobre as orientações da União para o desenvolvimento da rede transeuropeia de transportes (reformulação) (JO L 204 de 5.8.2010, p. 1).
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/cd569fe1-94b0-4401-9cef-c5b7b6a9e14f.0013.02/DOC_1#ntc8-L_2010276PT.01002201-E0008) [JO L 199 de 31.7.1985, p. 1](http://publications.europa.eu/resource/oj/JOL_1985_199_R_TOC).
+> ([^8^](http://publications.europa.eu/resource/cellar/59934288-dd4d-11e3-8cd4-01aa75ed71a1.0015.02/DOC_2#src.E0008)) JO L 199 de 31.7.1985, p. 1.
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/cd569fe1-94b0-4401-9cef-c5b7b6a9e14f.0013.02/DOC_1#ntc9-L_2010276PT.01002201-E0009) [JO L 191 de 18.7.2008, p. 1](http://publications.europa.eu/resource/oj/JOL_2008_191_R_TOC).
+> ([^9^](http://publications.europa.eu/resource/cellar/59934288-dd4d-11e3-8cd4-01aa75ed71a1.0015.02/DOC_2#src.E0009)) JO L 191 de 18.7.2008, p. 1.

@@ -1,6 +1,6 @@
 ###### Artigo 14.º — Capacidades atribuídas aos comboios de mercadorias
 
-1. O conselho de gestão deve definir o quadro de repartição das capacidades da infra-estrutura nos corredores de transporte de mercadorias de acordo com o n.º 1 do artigo 4.º da Directiva 2001/14/CE.
+1. O conselho executivo deve definir o quadro de repartição das capacidades da infraestrutura nos corredores de transporte de mercadorias de acordo com o n.º 1 do artigo 4.º da Diretiva 2001/14/CE.
 
 2. O conselho de gestão deve avaliar a necessidade de atribuir capacidade a comboios de mercadorias que circulem no corredor de transporte de mercadorias tendo em conta o estudo sobre o mercado dos transportes referido no n.º 3 do artigo 9.º do presente regulamento, os pedidos de capacidade de infra-estrutura relacionados com os horários de serviço passados e presentes e os acordos-quadro.
 

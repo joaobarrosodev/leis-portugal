@@ -8,7 +8,7 @@
 
 4. O conselho executivo toma as suas decisões por mútuo consentimento dos representantes das autoridades dos Estados-Membros interessados.
 
-5. O conselho de gestão toma as suas decisões, nomeadamente as relativas ao seu estatuto jurídico, à definição da sua estrutura organizativa, aos seus recursos e ao seu pessoal, por mútuo consentimento dos gestores de infra-estruturas interessados. O conselho de gestão pode ser uma entidade jurídica independente. Pode assumir a forma de um agrupamento europeu de interesse económico na acepção do Regulamento (CEE) n.º 2137/85 do Conselho, de 25 de Julho de 1985, relativo à instituição de um Agrupamento Europeu de Interesse Económico (AEIE) [([^8])](http://publications.europa.eu/resource/cellar/cd569fe1-94b0-4401-9cef-c5b7b6a9e14f.0013.02/DOC_1#ntr8-L_2010276PT.01002201-E0008).
+5. O conselho de gestão toma as suas decisões, nomeadamente as relativas ao seu estatuto jurídico, à definição da sua estrutura organizativa, aos seus recursos e ao seu pessoal, por mútuo consentimento dos gestores de infra-estruturas interessados. O conselho de gestão pode ser uma entidade jurídica independente. Pode assumir a forma de um agrupamento europeu de interesse económico na acepção do Regulamento (CEE) n.º 2137/85 do Conselho, de 25 de Julho de 1985, relativo à instituição de um Agrupamento Europeu de Interesse Económico (AEIE) ([^8^](http://publications.europa.eu/resource/cellar/59934288-dd4d-11e3-8cd4-01aa75ed71a1.0015.02/DOC_2#E0008)).
 
 6. A competência do conselho executivo e do conselho de gestão não prejudica a independência dos gestores de infra-estruturas prevista no n.º 2 do artigo 4.º da Directiva 91/440/CEE.
 

@@ -6,7 +6,7 @@ a) A passagem do corredor de transporte de mercadorias pelo território de pelo 
 
 b) A coerência do corredor de transporte de mercadorias com a RTE-T, com os corredores do ERTMS e com os corredores definidos pela RNE;
 
-c) A integração dos projectos prioritários da RTE-T [([^7])](http://publications.europa.eu/resource/cellar/cd569fe1-94b0-4401-9cef-c5b7b6a9e14f.0013.02/DOC_1#ntr7-L_2010276PT.01002201-E0007) no corredor de transporte de mercadorias;
+c) A integração dos projectos prioritários da RTE-T ([^7^](http://publications.europa.eu/resource/cellar/59934288-dd4d-11e3-8cd4-01aa75ed71a1.0015.02/DOC_2#E0007)) no corredor de transporte de mercadorias;
 
 d) O equilíbrio entre os custos e os benefícios socioeconómicos decorrentes da criação do corredor de transporte de mercadorias;
 
