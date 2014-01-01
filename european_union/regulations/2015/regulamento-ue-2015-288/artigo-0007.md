@@ -1,0 +1,5 @@
+###### Artigo 7.º — Transferência de propriedade
+
+1. No caso de venda ou de outro tipo de transferência de propriedade de um navio de pesca, o período de inadmissibilidade aplicável ao operador que transfere o navio de pesca em resultado de infrações graves cometidas antes da mudança de propriedade não é transferido para o novo operador*.* A inadmissibilidade dos pedidos apresentados pelo novo operador só pode resultar de novas infrações graves que este cometa.
+
+2. Contudo, nos casos em que são atribuídos pontos por infração por infrações graves na aceção do artigo 42.º, n.º 1, alínea a), do Regulamento (CE) n.º 1005/2008, enumeradas nos pontos 1, 2 e 5 do anexo XXX do Regulamento de Execução (UE) n.º 404/2011, cometidas antes da mudança de propriedade do navio de pesca, estes pontos devem ser tidos em conta para efeitos de cálculo do período de inadmissibilidade do novo operador, nos termos do artigo 3.º, n.º 2, e do artigo 6.º, n.º 2, alínea b), se este cometer nova infração grave abrangida pelo artigo 42.º, n.º 1, alínea a), do Regulamento (CE) n.º 1005/2008 e enumerada nos pontos 1, 2 e 5 do anexo XXX do Regulamento dev Execução (UE) n.º 404/2011.
