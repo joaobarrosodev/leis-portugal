@@ -8,7 +8,9 @@ a) Emissão do título profissional de treinador de desporto por via de Licencia
 
 b) Emissão do título profissional de treinador de desporto por via da qualificação na área do treino desportivo, no âmbito do Sistema Nacional de Qualificações, por via da formação - (euro) 30;
 
-c) Emissão do título profissional de treinador de desporto por via do reconhecimento de competências profissionais adquiridas e desenvolvidas ao longo da vida - (euro) 250;
+c) Emissão do título profissional de treinador de desporto por via do reconhecimento de competências profissionais adquiridas e desenvolvidas ao longo da vida - (euro) 30;
+
+> Alterado pelo/a [Despacho n.º 116/2014](https://diariodarepublica.pt/dr/detalhe/despacho/116-2014-1994302), publicado em 2014-01-06.
 
 d) Emissão do título profissional de treinador de desporto por via do reconhecimento de qualificações profissionais reconhecidas nos termos da [Lei n.º 9/2009](https://diariodarepublica.pt/dr/detalhe/lei/9-2009-604779), de 4 de março - (euro) 100;
 
