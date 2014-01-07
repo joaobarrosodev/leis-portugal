@@ -1,29 +1,25 @@
 ### CONDIÇÕES MÍNIMAS A QUE DEVE OBEDECER A BATATA DE SEMENTE
 
-1. As sementes de base obedecem às seguintes condições:
+1. As sementes de base obedecem às seguintes condições mínimas:
 
-a) Na altura da inspecção oficial de campo a percentagem em número de plantas atingidas de pé negro não deve ultrapassar 2 %;
+a) Na altura da inspeção oficial de campo, a percentagem em número de plantas atingidas de pé negro não deve ultrapassar 1,0 %;
 
-b) Na descendência directa, a percentagem em número de plantas não conformes com a variedade não deve ultrapassar 0,25 % e a de plantas de variedades estranhas não deve ultrapassar 0,1 %;
+b) A percentagem em número de plantas em crescimento não conformes com a variedade e de plantas de variedades estranhas não deve ultrapassar, em conjunto, 0,1 %, e na descendência direta não deve ultrapassar, em conjunto, 0,25 %;
 
-c) Na descendência directa, a percentagem em número de plantas que apresentam sintomas de viroses graves ou ligeiras não deve ultrapassar 4 %.
+c) Na descendência direta, a percentagem em número de plantas com sintomas de viroses não deve ultrapassar 4,0 %;
 
-2. As sementes certificadas obedecem às seguintes condições:
+d) Na altura da inspeção oficial de campo, a percentagem em número de plantas com sintomas de mosaicos e de plantas com sintomas causados pelo vírus do enrolamento da batateira não deve ultrapassar, em conjunto, 0,8 %.
 
-a) Na altura da inspecção oficial de campo, a percentagem do número de plantas atingidas de pé negro não deve ultrapassar 4 %;
+2. As sementes certificadas obedecem às seguintes condições mínimas:
 
-b) Na descendência directa, a percentagem em número de plantas não conformes com a variedade não deve ultrapassar 0,5 % e a de plantas de variedades estranhas não deve ultrapassar 0,2 %;
+a) Na altura da inspeção oficial de campo, a percentagem em número de plantas atingidas de pé negro não deve ultrapassar 4,0 %;
 
-c) Na descendência directa, a percentagem em número de plantas que apresentam sintomas de viroses graves ou ligeiras não deve ultrapassar 10 %. Não serão tidos em conta os mosaicos ligeiros, isto é, simples descolorações sem deformação de folhagem.
+b) A percentagem em número de plantas não conformes com a variedade e de plantas de variedades estranhas não deve ultrapassar, em conjunto, 0,5 %, e na descendência direta não deve ultrapassar, em conjunto, 0,5 %;
 
-3. Na apreciação da descendência de uma variedade atingida de virose crónica não serão tidos em conta sintomas ligeiros causados pelo vírus em questão.
+c) Na descendência direta, a percentagem em número de plantas com sintomas de viroses não deve ultrapassar 10,0 %;
 
-4. As tolerâncias previstas na alínea c) do n.º 1, na alínea c) do n.º 2 e no n.º 3 aplicam-se apenas às viroses causadas por vírus espalhados pela Europa.
+d) Na altura da inspeção oficial de campo, a percentagem em número de plantas com sintomas de mosaicos e de plantas com sintomas causados pelo vírus do enrolamento da batateira não deve ultrapassar, em conjunto, 6,0 %.
 
-5. O campo de produção não está contaminado por *Heterodera rostochiensis* Woll.
+4. As tolerâncias previstas nas alíneas c) e d) do n.º 1 e nas alíneas c) e d) do n.º 2 aplicam-se apenas às viroses causadas por vírus espalhados pela Europa.
 
-6. A cultura está isenta de:
-
-a) *Synchytrium endobioticum* (Schilb.) Perc.,
-
-b) *Corynebacterium sepedonicum* (Spieck. e Kotth.) Skapt. e Burkh.
+7. O número máximo de gerações de batatas de base é quatro e o número máximo de gerações combinadas de batatas de pré-base no campo e de batatas de base é sete.

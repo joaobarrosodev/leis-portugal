@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2005-12-16 | M1 e mais 2 atos |
 | 2008-12-23 | DECISÃO DA COMISSÃO de 15 de Dezembro de 2008 |
 | 2011-12-09 | DECISÃO DE EXECUÇÃO DA COMISSÃO de 7 de Dezembro de 2011 |
+| 2014-01-07 | DIRETIVA DE EXECUÇÃO 2013/63/UE |
