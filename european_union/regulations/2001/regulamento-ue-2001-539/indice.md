@@ -4,9 +4,17 @@
 
 [Artigo 1.º](artigo-0001.md)
 
+[Artigo 1.º-A](artigo-0001-a.md)
+
+[Artigo 1.º-B](artigo-0001-b.md)
+
 [Artigo 2.º](artigo-0002.md)
 
 [Artigo 4.º](artigo-0004.md)
+
+[Artigo 4.º-A](artigo-0004-a.md)
+
+[Artigo 4.º-B](artigo-0004-b.md)
 
 [Artigo 5.º](artigo-0005.md)
 
@@ -26,32 +34,32 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/60a74141-0567-44b3-b096-033f8124ef73.0018.03/DOC_1#src.E0001)) JO C 177 E de 27.6.2000, p. 66.
+> ([^1^](http://publications.europa.eu/resource/cellar/96d63194-7c8b-4770-bf94-d26fdff09c7c.0018.02/DOC_1#src.E0001)) JO C 177 E de 27.6.2000, p. 66.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/60a74141-0567-44b3-b096-033f8124ef73.0018.03/DOC_1#src.E0002)) Parecer de 5.7.2000 (ainda não publicado no Jornal Oficial).
+> ([^2^](http://publications.europa.eu/resource/cellar/96d63194-7c8b-4770-bf94-d26fdff09c7c.0018.02/DOC_1#src.E0002)) Parecer de 5.7.2000 (ainda não publicado no Jornal Oficial).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/60a74141-0567-44b3-b096-033f8124ef73.0018.03/DOC_1#src.E0003)) JO L 176 de 10.7.1999, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/96d63194-7c8b-4770-bf94-d26fdff09c7c.0018.02/DOC_1#src.E0003)) JO L 176 de 10.7.1999, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/60a74141-0567-44b3-b096-033f8124ef73.0018.03/DOC_1#src.E0004)) JO L 176 de 10.7.1999, p. 31.
+> ([^4^](http://publications.europa.eu/resource/cellar/96d63194-7c8b-4770-bf94-d26fdff09c7c.0018.02/DOC_1#src.E0004)) JO L 176 de 10.7.1999, p. 31.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/60a74141-0567-44b3-b096-033f8124ef73.0018.03/DOC_1#src.E0005)) JO L 405 de 30.12.2006, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/96d63194-7c8b-4770-bf94-d26fdff09c7c.0018.02/DOC_1#src.E0005)) JO L 405 de 30.12.2006, p. 1.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/60a74141-0567-44b3-b096-033f8124ef73.0018.03/DOC_1#src.E0006)) JO L 327 de 19.12.1994, p. 1.;
+> ([^6^](http://publications.europa.eu/resource/cellar/96d63194-7c8b-4770-bf94-d26fdff09c7c.0018.02/DOC_1#src.E0006)) JO L 327 de 19.12.1994, p. 1.;
 
-> ([^7^](http://publications.europa.eu/resource/cellar/60a74141-0567-44b3-b096-033f8124ef73.0018.03/DOC_1#src.E0007)) JO L 243 de 15.9.2009, p. 1.
+> ([^7^](http://publications.europa.eu/resource/cellar/96d63194-7c8b-4770-bf94-d26fdff09c7c.0018.02/DOC_1#src.E0007)) JO L 243 de 15.9.2009, p. 1.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/60a74141-0567-44b3-b096-033f8124ef73.0018.03/DOC_1#src.E0008)) JO L 116 de 26.4.2001, p. 2. Regulamento alterado pela Decisão 2004/927/CE (JO L 396 de 31.12.2004, p. 45);
+> ([^8^](http://publications.europa.eu/resource/cellar/96d63194-7c8b-4770-bf94-d26fdff09c7c.0018.02/DOC_1#src.E0008)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/60a74141-0567-44b3-b096-033f8124ef73.0018.03/DOC_1#src.E0009)) JO L 72 de 18.3.1999, p. 2.
+> ([^9^](http://publications.europa.eu/resource/cellar/96d63194-7c8b-4770-bf94-d26fdff09c7c.0018.02/DOC_1#src.E0009)) JO L 72 de 18.3.1999, p. 2.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/60a74141-0567-44b3-b096-033f8124ef73.0018.03/DOC_1#src.E0010)) A isenção da obrigação de visto aplica-se unicamente aos titulares de passaportes biométricos.
+> ([^10^](http://publications.europa.eu/resource/cellar/96d63194-7c8b-4770-bf94-d26fdff09c7c.0018.02/DOC_1#src.E0010)) A isenção da obrigação de visto aplica-se unicamente aos titulares de passaportes biométricos.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/60a74141-0567-44b3-b096-033f8124ef73.0018.03/DOC_1#src.E0011)) O requerimento de isenção de visto aplica-se unicamente aos titulares de passaportes biométricos.
+> ([^11^](http://publications.europa.eu/resource/cellar/96d63194-7c8b-4770-bf94-d26fdff09c7c.0018.02/DOC_1#src.E0011)) O requerimento de isenção de visto aplica-se unicamente aos titulares de passaportes biométricos.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/60a74141-0567-44b3-b096-033f8124ef73.0018.03/DOC_1#src.E0012)) A isenção da obrigação de visto aplicar-se-á a partir da data de entrada em vigor de um acordo sobre isenção de vistos que será celebrado com a Comunidade Europeia.
+> ([^12^](http://publications.europa.eu/resource/cellar/96d63194-7c8b-4770-bf94-d26fdff09c7c.0018.02/DOC_1#src.E0012)) A isenção da obrigação de visto aplicar-se-á a partir da data de entrada em vigor de um acordo sobre isenção de vistos que será celebrado com a Comunidade Europeia.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/60a74141-0567-44b3-b096-033f8124ef73.0018.03/DOC_1#src.E0014)) A isenção da obrigação de visto aplica-se unicamente aos titulares do passaporte «Hong Kong Special Administrative Region».
+> ([^13^](http://publications.europa.eu/resource/cellar/96d63194-7c8b-4770-bf94-d26fdff09c7c.0018.02/DOC_1#src.E0014)) A isenção da obrigação de visto aplica-se unicamente aos titulares do passaporte «Hong Kong Special Administrative Region».
 
-> ([^14^](http://publications.europa.eu/resource/cellar/60a74141-0567-44b3-b096-033f8124ef73.0018.03/DOC_1#src.E0015)) A isenção da obrigação de visto aplica-se unicamente aos titulares do passaporte «Região Administrativa Especial de Macau».
+> ([^14^](http://publications.europa.eu/resource/cellar/96d63194-7c8b-4770-bf94-d26fdff09c7c.0018.02/DOC_1#src.E0015)) A isenção da obrigação de visto aplica-se unicamente aos titulares do passaporte «Região Administrativa Especial de Macau».
 
-> ([^15^](http://publications.europa.eu/resource/cellar/60a74141-0567-44b3-b096-033f8124ef73.0018.03/DOC_1#src.E0016)) A isenção da obrigação de visto só é aplicável aos titulares de passaportes emitidos por Taiwan que contenham um número de bilhete de identidade.
+> ([^15^](http://publications.europa.eu/resource/cellar/96d63194-7c8b-4770-bf94-d26fdff09c7c.0018.02/DOC_1#src.E0016)) A isenção da obrigação de visto só é aplicável aos titulares de passaportes emitidos por Taiwan que contenham um número de bilhete de identidade.
