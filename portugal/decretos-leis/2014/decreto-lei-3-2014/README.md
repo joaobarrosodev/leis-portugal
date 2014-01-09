@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 3/2014
+
+Aprova o Estatuto do Corpo da Guarda Prisional
+
+- Identificador: `pt:dre:606115:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2014-106542310)
+- Registo no leis-portugal: `data/portugal/decretos-leis/2014/decreto-lei-3-2014.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2014-01-09 | Decreto-Lei n.º 3/2014 |
