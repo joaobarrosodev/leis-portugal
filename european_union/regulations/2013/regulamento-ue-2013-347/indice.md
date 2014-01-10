@@ -66,10 +66,6 @@
 
 [Artigo 20.º — Alteração do Regulamento (CE) n.º 713/2009](artigo-0020.md)
 
-## Notas
-
-> [(^*1^)](http://publications.europa.eu/resource/cellar/579d92a9-acc7-11e2-ab01-01aa75ed71a1.0019.04/DOC_1#ntc*1-L_2013115PT.01003901-E0024) [JO L 115 de 25.4.2013, p. 39](http://publications.europa.eu/resource/oj/JOL_2013_115_R_TOC).»."
-
 [Artigo 21.º — Alteração do Regulamento (CE) n.º 714/2009](artigo-0021.md)
 
 [Artigo 22.º — Alteração do Regulamento (CE) n.º 715/2009](artigo-0022.md)
@@ -77,3 +73,111 @@
 [Artigo 23.º — Revogação](artigo-0023.md)
 
 [Artigo 24.º — Entrada em vigor](artigo-0024.md)
+
+## ANEXO I
+
+[CORREDORES E DOMÍNIOS PRIORITÁRIOS DAS INFRAESTRUTURAS ENERGÉTICAS](anexo-i/corredores-e-dominios-prioritarios-das-infraestruturas-energ.md)
+
+[1. CORREDORES PRIORITÁRIOS NO SETOR DA ELETRICIDADE](anexo-i/1-corredores-prioritarios-no-setor-da-eletricidade.md)
+
+[2. CORREDORES PRIORITÁRIOS NO SETOR DO GÁS](anexo-i/2-corredores-prioritarios-no-setor-do-gas.md)
+
+[3. CORREDORES PRIORITÁRIOS NO SETOR PETROLÍFERO](anexo-i/3-corredores-prioritarios-no-setor-petrolifero.md)
+
+[4. DOMÍNIOS TEMÁTICOS PRIORITÁRIOS](anexo-i/4-dominios-tematicos-prioritarios.md)
+
+## ANEXO II
+
+[CATEGORIAS DE INFRAESTRUTURAS ENERGÉTICAS](anexo-ii/categorias-de-infraestruturas-energeticas.md)
+
+## ANEXO III
+
+### LISTAS REGIONAIS DOS PROJETOS DE INTERESSE COMUM
+
+[1. REGRAS APLICÁVEIS AOS GRUPOS](anexo-iii/1-regras-aplicaveis-aos-grupos.md)
+
+[2. PROCESSO DE ESTABELECIMENTO DE LISTAS REGIONAIS](anexo-iii/2-processo-de-estabelecimento-de-listas-regionais.md)
+
+## ANEXO IV
+
+[REGRAS E INDICADORES RELATIVOS AOS CRITÉRIOS APLICÁVEIS AOS PROJETOS DE INTERESSE COMUM](anexo-iv/regras-e-indicadores-relativos-aos-criterios-aplicaveis-aos.md)
+
+## ANEXO V
+
+[ANÁLISE DE CUSTO-BENEFÍCIO A NÍVEL DO SISTEMA DE ENERGIA](anexo-v/analise-de-custo-beneficio-a-nivel-do-sistema-de-energia.md)
+
+## ANEXO VI
+
+[ORIENTAÇÕES EM MATÉRIA DE TRANSPARÊNCIA E DE PARTICIPAÇÃO PÚBLICA](anexo-vi/orientacoes-em-materia-de-transparencia-e-de-participacao-pu.md)
+
+## ANEXO VII
+
+[Lista da União de projetos de interesse comum («Lista da União») referida no artigo 3.º, n.º 4](anexo-vii/lista-da-uniao-de-projetos-de-interesse-comum-lista-da-uniao.md)
+
+[Declaração da Comissão Europeia sobre a elegibilidade dos projetos de interesse comum para assistência financeira da UE no contexto das infraestruturas energéticas transeuropeias Capítulo V do Regulamento (UE) n.º 347/2013 do Parlamento Europeu e do Conselho ([^32^)]](anexo-vii/declaracao-da-comissao-europeia-sobre-a-elegibilidade-dos-pr.md)
+
+## Notas
+
+> ([^1^](http://publications.europa.eu/resource/cellar/c3454cc8-05d1-11e4-831f-01aa75ed71a1.0014.03/DOC_1#src.E0001)) JO C 143 de 22.5.2012, p. 125.
+
+> ([^2^](http://publications.europa.eu/resource/cellar/c3454cc8-05d1-11e4-831f-01aa75ed71a1.0014.03/DOC_1#src.E0002)) JO C 277 de 13.9.2012, p. 137.
+
+> ([^3^](http://publications.europa.eu/resource/cellar/c3454cc8-05d1-11e4-831f-01aa75ed71a1.0014.03/DOC_1#src.E0003)) Posição do Parlamento Europeu de 12 de março de 2013 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 21 de março de 2013.
+
+> ([^4^](http://publications.europa.eu/resource/cellar/c3454cc8-05d1-11e4-831f-01aa75ed71a1.0014.03/DOC_1#src.E0004)) Resolução do Parlamento Europeu, de 5 de julho de 2011, sobre as prioridades em infraestruturas energéticas para 2020 e mais além (JO C 33 E de 5.2.2013, p. 46).
+
+> ([^5^](http://publications.europa.eu/resource/cellar/c3454cc8-05d1-11e4-831f-01aa75ed71a1.0014.03/DOC_1#src.E0005)) JO L 262 de 22.9.2006, p. 1.
+
+> ([^6^](http://publications.europa.eu/resource/cellar/c3454cc8-05d1-11e4-831f-01aa75ed71a1.0014.03/DOC_1#src.E0006)) Diretiva 2009/28/CE do Parlamento Europeu e do Conselho, de 23 de abril de 2009, relativa à promoção da utilização de energia proveniente de fontes renováveis (JO L 140 de 5.6.2009, p. 16).
+
+> ([^7^](http://publications.europa.eu/resource/cellar/c3454cc8-05d1-11e4-831f-01aa75ed71a1.0014.03/DOC_1#src.E0007)) JO L 211 de 14.8.2009, p. 55.
+
+> ([^8^](http://publications.europa.eu/resource/cellar/c3454cc8-05d1-11e4-831f-01aa75ed71a1.0014.03/DOC_1#src.E0008)) JO L 211 de 14.8.2009, p. 94.
+
+> ([^9^](http://publications.europa.eu/resource/cellar/c3454cc8-05d1-11e4-831f-01aa75ed71a1.0014.03/DOC_1#src.E0009)) JO L 345 de 23.12.2008, p. 75.
+
+> ([^10^](http://publications.europa.eu/resource/cellar/c3454cc8-05d1-11e4-831f-01aa75ed71a1.0014.03/DOC_1#src.E0010)) JO L 211 de 14.8.2009, p. 15.
+
+> ([^11^](http://publications.europa.eu/resource/cellar/c3454cc8-05d1-11e4-831f-01aa75ed71a1.0014.03/DOC_1#src.E0011)) JO L 55 de 28.2.2011, p. 13.
+
+> ([^12^](http://publications.europa.eu/resource/cellar/c3454cc8-05d1-11e4-831f-01aa75ed71a1.0014.03/DOC_1#src.E0012)) JO L 211 de 14.8.2009, p. 1.
+
+> ([^13^](http://publications.europa.eu/resource/cellar/c3454cc8-05d1-11e4-831f-01aa75ed71a1.0014.03/DOC_1#src.E0013)) JO L 206 de 22.7.1992, p. 7.
+
+> ([^14^](http://publications.europa.eu/resource/cellar/c3454cc8-05d1-11e4-831f-01aa75ed71a1.0014.03/DOC_1#src.E0014)) JO L 327 de 22.12.2000, p. 1.
+
+> ([^15^](http://publications.europa.eu/resource/cellar/c3454cc8-05d1-11e4-831f-01aa75ed71a1.0014.03/DOC_1#src.E0015)) JO L 26 de 28.1.2012, p. 1.
+
+> ([^16^](http://publications.europa.eu/resource/cellar/c3454cc8-05d1-11e4-831f-01aa75ed71a1.0014.03/DOC_1#src.E0016)) JO L 197 de 21.7.2001, p. 30.
+
+> ([^17^](http://publications.europa.eu/resource/cellar/c3454cc8-05d1-11e4-831f-01aa75ed71a1.0014.03/DOC_1#src.E0017)) JO L 124 de 17.5.2005, p. 4.
+
+> ([^18^](http://publications.europa.eu/resource/cellar/c3454cc8-05d1-11e4-831f-01aa75ed71a1.0014.03/DOC_1#src.E0018)) JO L 211 de 14.8.2009, p. 36.
+
+> ([^19^](http://publications.europa.eu/resource/cellar/c3454cc8-05d1-11e4-831f-01aa75ed71a1.0014.03/DOC_1#src.E0019)) JO L 200 de 31.7.2009, p. 31.
+
+> ([^20^](http://publications.europa.eu/resource/cellar/c3454cc8-05d1-11e4-831f-01aa75ed71a1.0014.03/DOC_1#src.E0020)) Diretiva 2003/55/CE do Parlamento Europeu e do Conselho, de 26 de junho de 2003, que estabelece regras comuns para o mercado interno de gás natural (JO L 176 de 15.7.2003, p. 57).
+
+> ([^21^](http://publications.europa.eu/resource/cellar/c3454cc8-05d1-11e4-831f-01aa75ed71a1.0014.03/DOC_1#src.E0021)) Regulamento (CE) n.º 1228/2003 do Parlamento Europeu e do Conselho, de 26 de junho de 2003, relativo às condições de acesso à rede para o comércio transfronteiriço de eletricidade (JO L 176 de 15.7.2003, p. 1).
+
+> ([^22^](http://publications.europa.eu/resource/cellar/c3454cc8-05d1-11e4-831f-01aa75ed71a1.0014.03/DOC_1#src.E0022)) JO L 162 de 22.6.2007, p. 1.
+
+> ([^23^](http://publications.europa.eu/resource/cellar/c3454cc8-05d1-11e4-831f-01aa75ed71a1.0014.03/DOC_1#src.E0023)) JO L 210 de 31.7.2006, p. 25
+
+> ([^24^](http://publications.europa.eu/resource/cellar/c3454cc8-05d1-11e4-831f-01aa75ed71a1.0014.03/DOC_1#src.E0024)) JO L 115 de 25.4.2013, p. 39.».
+
+> ([^25^](http://publications.europa.eu/resource/cellar/c3454cc8-05d1-11e4-831f-01aa75ed71a1.0014.03/DOC_1#src.E0025)) JO L 115 de 25.4.2013, p. 39.»;
+
+> ([^26^](http://publications.europa.eu/resource/cellar/c3454cc8-05d1-11e4-831f-01aa75ed71a1.0014.03/DOC_1#src.E0026)) JO L 55 de 28.2.2011, p. 13.».
+
+> ([^27^](http://publications.europa.eu/resource/cellar/c3454cc8-05d1-11e4-831f-01aa75ed71a1.0014.03/DOC_1#src.E0027)) JO L 115 de 25.4.2013, p. 39.»;
+
+> ([^28^](http://publications.europa.eu/resource/cellar/c3454cc8-05d1-11e4-831f-01aa75ed71a1.0014.03/DOC_1#src.E0028)) Sob reserva e a contar da data de adesão da Croácia.
+
+> ([^29^](http://publications.europa.eu/resource/cellar/c3454cc8-05d1-11e4-831f-01aa75ed71a1.0014.03/DOC_1#src.E0029)) Sem prejuízo e a contar da data de adesão da Croácia.
+
+> ([^30^](http://publications.europa.eu/resource/cellar/c3454cc8-05d1-11e4-831f-01aa75ed71a1.0014.03/DOC_1#src.E0030)) JO L 140 de 5.6.2009, p. 114.
+
+> ([^31^](http://publications.europa.eu/resource/cellar/c3454cc8-05d1-11e4-831f-01aa75ed71a1.0014.03/DOC_1#src.E0031)) JO L 295 de 12.11.2010, p. 1.
+
+> ([^32^](http://publications.europa.eu/resource/cellar/c3454cc8-05d1-11e4-831f-01aa75ed71a1.0014.03/DOC_1#src.E0033)) Ver página 39 do presente Jornal Oficial.

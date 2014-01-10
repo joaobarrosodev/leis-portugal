@@ -12,7 +12,7 @@ Para efeitos do presente regulamento, para além das definições previstas nas 
 
 5) «Estrangulamento da infraestrutura energética», limitação dos fluxos físicos num sistema energético devida à insuficiente capacidade de transporte, o que inclui, nomeadamente, a falta de infraestrutura;
 
-6) «Promotor do projeto», um dos seguintes: a) O ORT, o operador de rede de distribuição, ou outro operador ou investidor que desenvolva um projeto de interesse comum; b) Se existirem vários ORT, operadores de redes de distribuição, outros operadores, investidores, ou um grupo dos mesmos, a entidade com personalidade jurídica nos termos da legislação nacional aplicável, que tenha sido designada por meio de um acordo contratual celebrado entre eles e que tenha capacidade para assumir compromissos jurídicos em nome das partes no acordo contratual, bem como a respetiva responsabilidade financeira;
+6) «Promotor do projeto», um dos seguintes:
 
 a) O ORT, o operador de rede de distribuição, ou outro operador ou investidor que desenvolva um projeto de interesse comum;
 

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2013-04-25 | Regulamento (UE) n. ° 347/2013 do Parlamento Europeu e do Conselho, de 17 de abril de 2013 |
+| 2014-01-10 | REGULAMENTO DELEGADO (UE) N. o 1391/2013 |
