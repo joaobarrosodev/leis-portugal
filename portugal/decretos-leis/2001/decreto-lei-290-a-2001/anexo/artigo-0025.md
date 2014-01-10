@@ -1,6 +1,6 @@
 ###### Artigo 25.º — Métodos de selecção
 
-1 - Nos concursos externos serão utilizados obrigatoriamente, sendo cada um deles eliminatório, os seguintes métodos de selecção:
+1 - Nos concursos são utilizados obrigatoriamente, sendo cada um deles eliminatório, os seguintes métodos de seleção:
 
 a) Provas de conhecimentos de cultura geral e de línguas;
 
@@ -17,3 +17,5 @@ e) Exame psicológico de selecção.
 3 - Cada uma das provas ou fases que integram os diferentes métodos de selecção referidos nos n.os 1 e 2 poderão ser eliminatórias de per si.
 
 4 - Por razões de celeridade do processo de concurso, o disposto nos números anteriores não obsta a que o candidato seja sujeito à totalidade dos métodos de selecção, ainda que não lhe tenha sido dado conhecimento do resultado obtido nos anteriormente realizados.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 2/2014 - Diário da República n.º 6/2014, Série I de 2014-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2014-606114), em vigor a partir de 2014-01-10
