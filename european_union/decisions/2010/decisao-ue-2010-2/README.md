@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2010-01-05 | eu:celex:32010D0002:por |
 | 2011-11-17 | DECISÃO DA COMISSÃO de 11 de Novembro de 2011 |
 | 2012-09-07 | DECISÃO DA COMISSÃO de 17 de agosto de 2012 |
+| 2014-01-14 | DECISÃO DA COMISSÃO de 18 de dezembro de 2013 |
