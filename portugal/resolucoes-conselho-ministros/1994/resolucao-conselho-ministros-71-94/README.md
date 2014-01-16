@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1994-08-22 | Resolução do Conselho de Ministros n.º 71/94 |
+| 2014-01-16 | Aviso n.º 7614/2012 e mais 1 ato |
