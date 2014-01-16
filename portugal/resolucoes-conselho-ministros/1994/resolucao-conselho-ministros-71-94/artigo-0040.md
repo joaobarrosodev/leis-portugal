@@ -4,9 +4,7 @@
 
 2 - Nas restantes áreas do concelho, nomeadamente nas zonas agrícolas e nas zonas florestais, não são permitidas operações de loteamento urbano. A edificação apenas será permitida de acordo com o que para o efeito o presente Regulamento determinar.
 
-3 - Só poderão ser licenciadas pela Câmara Municipal instalações pecuárias, designadamente aviários, pocilgas, ovis, vacarias, viteleiros e matadouros, desde que seja assegurada a minimização do impacte ambiental das respectivas actividades, nomeadamente no que se refere às águas residuais, efluentes gasosos ou resíduos sólidos produzidos, garantido o cumprimento da legislação aplicável nestes domínios.
-
-As instalações pecuárias só podem ser instaladas nas zonas florestais e agrícolas não incluídas na RAN e na REN a uma distância mínima de 300 m de habitações ou do limite de aglomerados urbanos quando se trate de aviários e de 400 m quando se trate de pocilgas, sem prejuízo de outras servidões.
+3 - Só poderão ser licenciadas pela Câmara Municipal instalações pecuárias, designadamente aviários, pocilgas, ovis, vacarias, viteleiros e matadouros, desde que seja assegurada a minimização do impacte ambiental das respetivas atividades, nomeadamente no que se refere às águas residuais, efluentes gasosos ou resíduos sólidos produzidos, garantindo o cumprimento da legislação aplicável nestes domínios. As instalações pecuárias só podem ser instaladas nas zonas florestais e agrícolas não incluídas na RAN e na REN.
 
 4 - É obrigatório o licenciamento industrial nos termos legais, [Decreto-Lei n.º 109/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-1991-475542) e [Decreto Regulamentar n.º 25/93](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/25-1993-329816), de 15 de Março e 17 de Agosto, respectivamente, não somente para as indústrias a instalar na Zona Industrial (artigo 32.º) mas também para as que possam vir a ser instaladas nos aglomerados (artigo 31.º).
 
@@ -19,3 +17,5 @@ a) Serem possuidores da licença de obras emitida pela Câmara Municipal;
 b) Respeitarem a legislação aplicável em vigor, nomeadamente, entre outra, poluição sonora e atmosférica e resíduos sólidos e líquidos;
 
 c) Obterem parecer favorável da Câmara Municipal, que para tal poderá solicitar os pareceres às entidades envolvidas no licenciamento industrial. A Câmara deverá fornecer os elementos solicitados por estas e julgados necessários para emissão fundamentada.
+
+> Alterado pelo/a [Aviso n.º 7614/2012](https://diariodarepublica.pt/dr/detalhe/aviso/7614-2012-2523390), publicado em 2012-05-31.
