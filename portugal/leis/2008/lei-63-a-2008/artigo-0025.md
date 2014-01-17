@@ -12,6 +12,8 @@
 
 6 - Às caixas económicas que beneficiem de garantias de Estado ao abrigo do disposto na Lei n.º 60-A/2008, de 20 de outubro, não se aplica o disposto no artigo 4.º do Decreto-Lei n.º 136/79, de 18 de maio.
 
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 1/2014 - Diário da República n.º 11/2014, Série I de 2014-01-16](https://diariodarepublica.pt/dr/detalhe/lei/1-2014-571006), em vigor a partir de 2014-01-17
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 48/2013 - Diário da República n.º 135/2013, Série I de 2013-07-16](https://diariodarepublica.pt/dr/detalhe/lei/48-2013-497797), em vigor a partir de 2013-07-17
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 4/2012 - Diário da República n.º 8/2012, Série I de 2012-01-11](https://diariodarepublica.pt/dr/detalhe/lei/4-2012-477151), em vigor a partir de 2012-01-12

@@ -1,6 +1,6 @@
 ###### Artigo 8.º — Desinvestimento público
 
-1 - Mostrando-se assegurada, pela instituição de crédito, a manutenção de níveis adequados de fundos próprios, designadamente core tier 1, o desinvestimento público é realizado tendo em conta, nomeadamente, as condições de mercado, a garantia dos capitais investidos e da sua adequada remuneração, bem como os objetivos de estabilidade financeira.
+1 - Mostrando-se assegurada, pela instituição de crédito, a manutenção de níveis adequados de fundos próprios, o desinvestimento público é realizado tendo em conta, nomeadamente, as condições de mercado, a garantia dos capitais investidos e da sua adequada remuneração, bem como os objetivos de estabilidade financeira.
 
 2 - Sem prejuízo do disposto no número anterior e salvaguardado o previsto no n.º 2 do artigo 4.º-A da presente lei, havendo montantes distribuíveis gerados no exercício, a título de dividendos, e sem prejuízo do disposto no número anterior, são os mesmos obrigatoriamente afetos ao desinvestimento público, designadamente através de aquisição de ações próprias, de outros instrumentos financeiros através dos quais se tenha efetuado a operação de capitalização pública ou da amortização de ações com redução do capital social, pela instituição de crédito, nos termos definidos no despacho a que se refere o n.º 1 do artigo 13.º
 
@@ -11,5 +11,7 @@
 5 - As ações em que se consubstancie a participação do Estado convertem-se automaticamente, no momento do desinvestimento, em ações ordinárias.
 
 6 - O disposto no presente artigo aplica-se, com as necessárias adaptações, aos títulos de capital previstos nos n.os 3 e 5 do artigo 3.º
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 1/2014 - Diário da República n.º 11/2014, Série I de 2014-01-16](https://diariodarepublica.pt/dr/detalhe/lei/1-2014-571006), em vigor a partir de 2014-01-17
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 4/2012 - Diário da República n.º 8/2012, Série I de 2012-01-11](https://diariodarepublica.pt/dr/detalhe/lei/4-2012-477151), em vigor a partir de 2012-01-12

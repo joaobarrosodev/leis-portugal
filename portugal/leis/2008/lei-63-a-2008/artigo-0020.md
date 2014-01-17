@@ -6,4 +6,6 @@
 
 3 - Se da intervenção pública decorrer uma operação de concentração em que se verifique alguma das condições previstas no n.º 1 do artigo 9.º da Lei n.º 18/2003, de 11 de junho, esta operação pode realizar-se antes de ter sido objeto de uma decisão de não oposição por parte da Autoridade da Concorrência, não dependendo a validade dos negócios jurídicos realizados no âmbito dessa operação de autorização, expressa ou tácita, daquela Autoridade.
 
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 1/2014 - Diário da República n.º 11/2014, Série I de 2014-01-16](https://diariodarepublica.pt/dr/detalhe/lei/1-2014-571006), em vigor a partir de 2014-01-17
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 4/2012 - Diário da República n.º 8/2012, Série I de 2012-01-11](https://diariodarepublica.pt/dr/detalhe/lei/4-2012-477151), em vigor a partir de 2012-01-12

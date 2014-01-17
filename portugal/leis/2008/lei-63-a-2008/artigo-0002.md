@@ -1,10 +1,12 @@
-###### Artigo 2.º — Reforço do rácio core tier 1
+###### Artigo 2.º — Reforço dos rácios de fundos próprios
 
-1 - O reforço da solidez financeira das instituições de crédito é efetuado através de operações de capitalização com recurso a investimento público, tendo em vista o cumprimento do rácio core tier 1 estabelecido de acordo com a legislação e regulamentação aplicáveis.
+1 - O reforço da solidez financeira das instituições de crédito é efetuado através de operações de capitalização com recurso a investimento público, tendo em vista o cumprimento dos rácios de fundos próprios estabelecidos de acordo com a legislação e regulamentação aplicáveis.
 
 2 - O recurso ao investimento público é realizado de acordo, nomeadamente, com princípios de adequação, necessidade e proporcionalidade de remuneração e garantia dos capitais investidos e de minimização dos riscos de distorção da concorrência.
 
 3 - As modalidades previstas no n.º 1 têm natureza subsidiária e temporária, sendo aplicáveis a operações de capitalização de instituições de crédito a realizar até 31 de dezembro de 2014.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 1/2014 - Diário da República n.º 11/2014, Série I de 2014-01-16](https://diariodarepublica.pt/dr/detalhe/lei/1-2014-571006), em vigor a partir de 2014-01-17
 
 > Alterado pelo/a Artigo 174.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 

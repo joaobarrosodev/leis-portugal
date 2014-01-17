@@ -6,7 +6,7 @@
 
 [Artigo 1.º — Objecto](artigo-0001.md)
 
-[Artigo 2.º — Reforço do rácio core tier 1](artigo-0002.md)
+[Artigo 2.º — Reforço dos rácios de fundos próprios](artigo-0002.md)
 
 [Artigo 3.º — Âmbito subjectivo](artigo-0003.md)
 
@@ -22,9 +22,51 @@
 
 [Artigo 8.º — Desinvestimento público](artigo-0008.md)
 
-### Capítulo II — Reforço de fundos próprios
+### Capítulo II — Redução da insuficiência de fundos próprios
 
-[Artigo 9.º — Acesso ao investimento público e deliberações da sociedade](artigo-0009.md)
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 1/2014 - Diário da República n.º 11/2014, Série I de 2014-01-16](https://diariodarepublica.pt/dr/detalhe/lei/1-2014-571006), em vigor a partir de 2014-01-17
+
+#### Secção I — Disposição geral
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 1/2014 - Diário da República n.º 11/2014, Série I de 2014-01-16](https://diariodarepublica.pt/dr/detalhe/lei/1-2014-571006), em vigor a partir de 2014-01-17
+
+[Artigo 8.º-A — Enquadramento](artigo-0008-a.md)
+
+#### Secção II — Reforço de capitais
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 1/2014 - Diário da República n.º 11/2014, Série I de 2014-01-16](https://diariodarepublica.pt/dr/detalhe/lei/1-2014-571006), em vigor a partir de 2014-01-17
+
+[Artigo 8.º-B — Plano de reforço de capitais](artigo-0008-b.md)
+
+[Artigo 8.º-C — Revisão da qualidade dos ativos e apreciação prospetiva da adequação de fundos próprios](artigo-0008-c.md)
+
+#### Secção III — Repartição de encargos
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 1/2014 - Diário da República n.º 11/2014, Série I de 2014-01-16](https://diariodarepublica.pt/dr/detalhe/lei/1-2014-571006), em vigor a partir de 2014-01-17
+
+[Artigo 8.º-D — Princípios gerais](artigo-0008-d.md)
+
+[Artigo 8.º-E — Competência](artigo-0008-e.md)
+
+[Artigo 8.º-F — Conversão em ações ordinárias](artigo-0008-f.md)
+
+[Artigo 8.º-G — Efeitos da conversão](artigo-0008-g.md)
+
+[Artigo 8.º-H — Redução do valor nominal](artigo-0008-h.md)
+
+[Artigo 8.º-I — Consequências das medidas de repartição de encargos](artigo-0008-i.md)
+
+[Artigo 8.º-J — Exceções](artigo-0008-j.md)
+
+### Capítulo III — Reestruturação e acesso ao investimento público
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 1/2014 - Diário da República n.º 11/2014, Série I de 2014-01-16](https://diariodarepublica.pt/dr/detalhe/lei/1-2014-571006), em vigor a partir de 2014-01-17
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 4/2012 - Diário da República n.º 8/2012, Série I de 2012-01-11](https://diariodarepublica.pt/dr/detalhe/lei/4-2012-477151), em vigor a partir de 2012-01-12
+
+[Artigo 8.º-K — Plano de reestruturação](artigo-0008-k.md)
+
+[Artigo 9.º — Deliberações da sociedade](artigo-0009.md)
 
 [Artigo 10.º — Forma e âmbito das deliberações da sociedade](artigo-0010.md)
 
@@ -32,29 +74,63 @@
 
 [Artigo 12.º — Plano de recapitalização com recurso a capitais públicos](artigo-0012.md)
 
-[Artigo 13.º — Decisão](artigo-0013.md)
+### Capítulo IV — Reforço de fundos próprios
 
-[Artigo 14.º — Obrigações da instituição de crédito](artigo-0014.md)
-
-[Artigo 15.º — Responsabilidade](artigo-0015.md)
-
-### Capítulo III — Iniciativa pública de recapitalização
-
-> Alterado pelo/a Artigo 3.º do/a [Lei n.º 4/2012 - Diário da República n.º 8/2012, Série I de 2012-01-11](https://diariodarepublica.pt/dr/detalhe/lei/4-2012-477151), em vigor a partir de 2012-01-12
-
-[Artigo 16.º — Âmbito da intervenção](artigo-0016.md)
-
-### Capítulo IV — Incumprimento do plano de recapitalização e operações de capitalização obrigatória
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 1/2014 - Diário da República n.º 11/2014, Série I de 2014-01-16](https://diariodarepublica.pt/dr/detalhe/lei/1-2014-571006), em vigor a partir de 2014-01-17
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 48/2013 - Diário da República n.º 135/2013, Série I de 2013-07-16](https://diariodarepublica.pt/dr/detalhe/lei/48-2013-497797), em vigor a partir de 2013-07-17
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 4/2012 - Diário da República n.º 8/2012, Série I de 2012-01-11](https://diariodarepublica.pt/dr/detalhe/lei/4-2012-477151), em vigor a partir de 2012-01-12
 
-[Artigo 16.º-A — Reforço dos poderes do Estado na instituição de crédito](artigo-0016-a.md)
+[Artigo 13.º — Decisão](artigo-0013.md)
 
-### Capítulo v — Disposições finais
+[Artigo 14.º — Obrigações da instituição de crédito](artigo-0014.md)
+
+[Artigo 14.º-A — Nomeação de membros dos órgãos de administração e fiscalização](artigo-0014-a.md)
+
+[Artigo 15.º — Responsabilidade](artigo-0015.md)
+
+[Artigo 15.º-A — Política remuneratória](artigo-0015-a.md)
+
+### Capítulo v — Regimes excecionais
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 1/2014 - Diário da República n.º 11/2014, Série I de 2014-01-16](https://diariodarepublica.pt/dr/detalhe/lei/1-2014-571006), em vigor a partir de 2014-01-17
 
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 4/2012 - Diário da República n.º 8/2012, Série I de 2012-01-11](https://diariodarepublica.pt/dr/detalhe/lei/4-2012-477151), em vigor a partir de 2012-01-12
+
+#### Secção I — Condições excecionais de acesso
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 1/2014 - Diário da República n.º 11/2014, Série I de 2014-01-16](https://diariodarepublica.pt/dr/detalhe/lei/1-2014-571006), em vigor a partir de 2014-01-17
+
+[Artigo 15.º-B — Investimento público excecional](artigo-0015-b.md)
+
+[Artigo 15.º-C — Investimento público em instituições de menor dimensão](artigo-0015-c.md)
+
+#### Secção II — Processo de acesso ao investimento público
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 1/2014 - Diário da República n.º 11/2014, Série I de 2014-01-16](https://diariodarepublica.pt/dr/detalhe/lei/1-2014-571006), em vigor a partir de 2014-01-17
+
+[Artigo 15.º-D — Pedido de acesso ao investimento público](artigo-0015-d.md)
+
+[Artigo 15.º-E — Plano de recapitalização com recurso ao investimento público](artigo-0015-e.md)
+
+[Artigo 15.º-F — Regime jurídico](artigo-0015-f.md)
+
+### Capítulo VI — Iniciativa pública de recapitalização
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 1/2014 - Diário da República n.º 11/2014, Série I de 2014-01-16](https://diariodarepublica.pt/dr/detalhe/lei/1-2014-571006), em vigor a partir de 2014-01-17
+
+[Artigo 16.º — Âmbito da intervenção](artigo-0016.md)
+
+### Capítulo VII — Incumprimento materialmente relevante e operações de capitalização obrigatória
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 1/2014 - Diário da República n.º 11/2014, Série I de 2014-01-16](https://diariodarepublica.pt/dr/detalhe/lei/1-2014-571006), em vigor a partir de 2014-01-17
+
+[Artigo 16.º-A — Reforço dos poderes do Estado na instituição de crédito](artigo-0016-a.md)
+
+### Capítulo VIII — Disposições finais
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 1/2014 - Diário da República n.º 11/2014, Série I de 2014-01-16](https://diariodarepublica.pt/dr/detalhe/lei/1-2014-571006), em vigor a partir de 2014-01-17
 
 [Artigo 17.º — Financiamento](artigo-0017.md)
 
@@ -73,6 +149,10 @@
 [Artigo 24.º — Prazo de desinvestimento público](artigo-0024.md)
 
 [Artigo 25.º — Articulação com o regime das garantias](artigo-0025.md)
+
+[Artigo 25.º-A — Articulação com outros regimes jurídicos](artigo-0025-a.md)
+
+[Artigo 25.º-B — Regime sancionatório](artigo-0025-b.md)
 
 [Artigo 26.º — Entrada em vigor](artigo-0026.md)
 
