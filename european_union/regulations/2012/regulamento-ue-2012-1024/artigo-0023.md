@@ -4,7 +4,7 @@
 
 a) As informações sejam tratadas ao abrigo de uma disposição de um ato da União constante da lista do anexo e de uma disposição equivalente da legislação do país terceiro;
 
-b) As informações sejam trocadas ou disponibilizadas nos termos de um acordo internacional que preveja: i) a aplicação de uma disposição de um ato da União constante da lista do anexo pelo país terceiro, ii) a utilização do IMI, e iii) os princípios e as modalidades desse intercâmbio; e
+b) As informações sejam trocadas ou disponibilizadas nos termos de um acordo internacional que preveja:
 
 i) a aplicação de uma disposição de um ato da União constante da lista do anexo pelo país terceiro,
 
