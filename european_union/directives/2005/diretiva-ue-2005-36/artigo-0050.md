@@ -16,4 +16,8 @@ b) Se o título de formação emitido corresponde ao que teria sido concedido se
 
 c) Se o título de formação confere os mesmos direitos profissionais no território do Estado-Membro em que foi emitido.
 
+3-A. Em caso de dúvida justificada, o Estado-Membro de acolhimento pode exigir das autoridades competentes de outro Estado-Membro a confirmação de que o requerente não tem o exercício da profissão suspenso ou proibido devido a falta profissional grave ou condenação por infração penal no exercício de qualquer uma das suas atividades profissionais.
+
+3-B. O intercâmbio de informações entre as autoridades competentes dos diferentes Estados-Membros, nos termos do presente artigo, deve ocorrer através do IMI.
+
 4. Quando o Estado-Membro de acolhimento exigir aos seus nacionais um juramento ou uma declaração solene para obter acesso a uma profissão regulamentada, e caso a fórmula de tal juramento ou declaração não possa ser utilizada pelos nacionais dos outros Estados-Membros, o Estado-Membro de acolhimento assegurará que os interessados possam usar uma fórmula equivalente adequada.

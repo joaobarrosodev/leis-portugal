@@ -4,7 +4,7 @@
 
 a) Se o prestador de serviços estiver legalmente estabelecido num Estado-Membro para nele exercer a mesma profissão (adiante designado «Estado-Membro de estabelecimento»); e
 
-b) Em caso de deslocação, se o prestador de serviços tiver exercido essa profissão no Estado-Membro de estabelecimento durante, pelo menos, dois anos no decurso dos 10 anos anteriores à prestação de serviços, se a profissão não se encontrar aí regulamentada. A condição relativa aos dois anos de exercício não se aplicará se a profissão ou a formação conducente à profissão estiver regulamentada.
+b) Em caso de deslocação, se o prestador de serviços tiver exercido essa profissão em um ou mais Estados-Membros durante, pelo menos, um ano no decurso dos 10 anos anteriores à prestação de serviços, se a profissão não se encontrar regulamentada no Estado-Membro de estabelecimento. A condição relativa a um ano de exercício não se aplica se a profissão ou a formação conducente à profissão estiver regulamentada.
 
 2. As disposições do presente título apenas serão aplicáveis quando o prestador de serviços se deslocar ao território do Estado-Membro de acolhimento para exercer, de forma temporária e ocasional, a profissão referida no n.º 1.
 

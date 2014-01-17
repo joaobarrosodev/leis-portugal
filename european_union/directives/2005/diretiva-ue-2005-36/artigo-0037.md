@@ -25,3 +25,15 @@ c) Essas pessoas estão autorizadas a exercer, ou exercem já de modo efectivo, 
 Ficam dispensadas da existência da prova de aptidão prevista na alínea a) do segundo parágrafo as pessoas que tenham tido aproveitamento em estudos com a duração de, pelo menos, três anos, comprovados pelas autoridades competentes como sendo equivalentes à formação referida no artigo 34.º
 
 As pessoas que tenham iniciado a sua formação universitária de médico após 31 de Dezembro de 1984 têm os mesmos direitos que as acima mencionadas, desde que os três anos de estudos referidos *supra* tenham sido iniciados antes de 31 de Dezembro de 1994.
+
+3. No que diz respeito aos títulos de formação dos dentistas, os Estados-Membros devem reconhecer esses títulos nos termos do artigo 21.º nos casos em que os requerentes tenham iniciado a sua formação em ou antes de 18 de janeiro de 2016.
+
+4. Os Estados-Membros devem reconhecer os títulos de formação de médico emitidos em Espanha aos profissionais que tenham iniciado a sua formação universitária de médico entre 1 de janeiro de 1986 e 31 de dezembro de 1997, se esses títulos vierem acompanhados de um certificado emitido pelas autoridades competentes espanholas.
+
+O certificado deve confirmar o cumprimento das seguintes condições:
+
+a) O profissional em questão concluiu com êxito pelo menos três anos de estudos, reconhecidos pelas autoridades competentes espanholas como sendo equivalentes à formação referida no artigo 34.º;
+
+b) O profissional em questão dedicou-se, em Espanha, de modo efetivo, lícito e a título principal, às atividades referidas no artigo 36.º, durante, pelo menos, três anos consecutivos no decurso dos cinco anos que precederam a emissão do certificado;
+
+c) O profissional em questão está autorizado a exercer, ou exerce já de modo efetivo, lícito e a título principal, as atividades referidas no artigo 36.º, nas mesmas condições que os detentores do título de formação relativo a Espanha constante do ponto 5.3.2 do Anexo V.

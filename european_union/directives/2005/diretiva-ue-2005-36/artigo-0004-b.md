@@ -1,0 +1,11 @@
+###### Artigo 4.º-B — Pedido da carteira profissional europeia e criação de um processo no IMI
+
+1. O Estado-Membro de origem permite ao titular de uma qualificação profissional solicitar uma carteira profissional europeia através de uma ferramenta informática em linha, fornecida pela Comissão, que cria automaticamente um processo do IMI para esse requerente. Caso um Estado-Membro de origem autorize igualmente os pedidos escritos, adota todas as disposições necessárias para a criação de um processo do IMI, a transmissão de todas e quaisquer informações ao requerente e a emissão de uma carteira profissional europeia.
+
+2. Os pedidos devem ser acompanhados dos documentos exigidos nos atos de execução a adotar nos termos do artigo 4.º-A, n.º 7.
+
+3. No prazo de uma semana a contar da receção do pedido, a autoridade competente do Estado-Membro de origem acusa a receção do pedido e informa sem demora o requerente de qualquer documento em falta.
+
+Se for caso disso, a autoridade competente do Estado-Membro de origem emite qualquer certificado comprovativo exigido a título da presente diretiva. A autoridade do Estado-Membro de origem verifica se o requerente se encontra legalmente estabelecido no Estado-Membro de origem e se todos os documentos necessários emitidos no Estado-Membros de origem são válidos e autênticos. Em caso de dúvida devidamente justificada, a autoridade competente do Estado-Membro de origem consulta o organismo competente e pode solicitar ao requerente que forneça cópias autenticadas de documentos. Se, posteriormente, o mesmo requerente apresentar outros pedidos, as autoridades competentes dos Estado-Membros de origem e de acolhimento podem não solicitar a reapresentação de documentos já constantes do processo do IMI e ainda válidos.
+
+4. A Comissão pode, por via de atos de execução, adotar as especificações técnicas, as medidas necessárias para assegurar a integridade, a confidencialidade e a exatidão das informações contidas na carteira profissional europeia e no processo do IMI e as condições e procedimentos de emissão da carteira profissional europeia ao respetivo titular, incluindo a possibilidade de descarregá-la ou de enviar atualizações destinadas ao processo do IMI. Esses atos de execução são adotados pelo procedimento de exame a que se refere o artigo 58.º, n.º 2.

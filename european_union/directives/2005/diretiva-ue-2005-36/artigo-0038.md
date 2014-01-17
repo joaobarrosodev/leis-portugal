@@ -1,27 +1,23 @@
 ###### Artigo 38.º — Formação de veterinário
 
-1. A formação de veterinário compreende um mínimo de cinco anos de estudos teóricos e práticos a tempo inteiro numa universidade ou instituto superior de nível equivalente ou sob a orientação de uma universidade que correspondam, pelo menos, ao programa constante do ponto 5.4.1 do anexo V.
+1. A formação de veterinário compreende um mínimo de cinco anos de estudos teóricos e práticos a tempo inteiro, que podem, complementarmente, ser expressos sob a forma de créditos ECTS equivalentes, ministrados numa universidade ou instituto superior de nível equivalente ou sob a orientação de uma universidade, e que correspondam, pelo menos, ao programa constante do ponto 5.4.1 do Anexo V.
 
-A Comissão pode adaptar as listas de disciplinas constantes do ponto 5.4.1 do anexo V ao progresso científico e técnico. Essa medida, que tem por objecto alterar elementos não essenciais da presente directiva, é aprovada pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 58.º.
+A Comissão fica habilitada a adotar, nos termos do artigo 57.º-C, atos delegados com vista à alteração da lista constante do ponto 5.4.1 do Anexo V com vista à sua adaptação ao progresso científico e técnico.
 
-Essa actualização não pode implicar, para nenhum Estado-Membro, uma alteração dos princípios legislativos existentes relativamente ao regime das profissões, no que diz respeito à formação e às condições de acesso das pessoas singulares.
+As alterações referidas no segundo parágrafo não devem implicar a alteração de princípios legislativos essenciais existentes nos Estados-Membros relativamente ao regime das profissões, no que diz respeito à formação e às condições de acesso das pessoas singulares. Essas alterações devem respeitar a responsabilidade dos Estados-Membros relativamente à organização de sistemas de ensino, estabelecida no artigo 165.º, n.º 1, do TFUE.
 
 2. A admissão à formação de veterinário pressupõe a posse de um diploma ou certificado que faculte o acesso aos estudos em causa em estabelecimentos universitários ou em institutos superiores de um Estado-Membro que tenham um nível reconhecido como equivalente no que diz respeito a esses estudos.
 
-3. A formação de veterinário garante que o interessado adquiriu os conhecimentos e as competências seguintes:
+3. A formação de veterinário garante que o profissional em questão adquiriu os conhecimentos e as aptidões seguintes:
 
-a) Conhecimentos adequados das ciências em que assentam as actividades de veterinário;
+a) Conhecimentos suficientes das ciências em que assentam as atividades de veterinário e da legislação da União relativa a esta atividade;
 
-b) Conhecimentos adequados da estrutura e das funções dos animais de boa saúde, da sua criação, da sua reprodução, da sua higiene em geral, bem como da sua alimentação, incluindo a tecnologia aplicada no fabrico e conservação dos alimentos que correspondam às suas necessidades;
+b) Conhecimentos suficientes da estrutura, das funções, do comportamento e das necessidades fisiológicas dos animais, bem como as aptidões e competências necessárias para a sua criação, alimentação, bem-estar, reprodução e higiene em geral;
 
-c) Conhecimentos adequados nos domínios do comportamento e da protecção dos animais;
+c) As aptidões e competências clínicas, epidemiológicas e analíticas necessárias para a prevenção, o diagnóstico e o tratamento das doenças dos animais, incluindo anestesia, cirurgia assética e morte indolor, quer individualmente quer em grupo, incluindo conhecimentos específicos sobre as doenças que podem ser transmitidas aos seres humanos;
 
-d) Conhecimentos adequados das causas, natureza, desenvolvimento, efeitos, diagnósticos e tratamento das doenças dos animais quer sejam considerados individualmente, quer em grupos; entre estes, um conhecimento especial das doenças transmissíveis ao homem;
+d) Conhecimentos, aptidões e competências suficientes para exercer a medicina preventiva, incluindo competências em matéria de tratamento de pedidos e certificação;
 
-e) Conhecimentos adequados de medicina preventiva;
+e) Conhecimentos suficientes sobre a higiene e tecnologia envolvidas na produção, fabrico e colocação no mercado dos produtos alimentares animais ou de origem animal destinados ao consumo humano, incluindo as aptidões e competências necessárias para a compreensão e explicação das boas práticas neste domínio;
 
-f) Conhecimentos adequados da higiene e da tecnologia aplicada na obtenção, fabrico e colocação em circulação de géneros alimentícios animais ou de origem animal destinados ao consumo humano;
-
-g) Conhecimentos adequados no que diz respeito às disposições legislativas, regulamentares e administrativas relativas às matérias acima mencionadas;
-
-h) Experiência clínica e prática adequada sob orientação adequada.
+f) Os conhecimentos, aptidões e competências necessários para a utilização responsável e razoável dos medicamentos veterinários com vista a tratar os animais e a garantir a segurança da cadeia alimentar e a proteção do ambiente.

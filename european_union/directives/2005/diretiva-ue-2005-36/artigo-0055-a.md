@@ -1,0 +1,5 @@
+###### Artigo 55.º-A — Reconhecimento do estágio profissional
+
+1. Se o acesso a uma profissão regulamentada no Estado-Membro de origem for condicionado à conclusão de um estágio profissional, a autoridade competente do Estado-Membro de origem deve, ao examinar um pedido de autorização para exercer a profissão regulamentada, reconhecer os estágios profissionais efetuados noutro Estado-Membro, na condição de que sejam conformes com as orientações publicadas referidas no n.º 2, e deve ter em conta estágios profissionais efetuados num país terceiro. Os Estados-Membros podem, no entanto, fixar na legislação nacional um limite razoável à duração da parte do estágio profissional que pode ser efetuada no estrangeiro.
+
+2. O reconhecimento do estágio profissional não substitui os requisitos em vigor para passar num exame tendo em vista o acesso à profissão em causa. As autoridades competentes devem publicar orientações sobre a organização e o reconhecimento de estágios profissionais efetuados noutro Estado-Membro ou num país terceiro, em especial sobre o papel do supervisor do estágio profissional.

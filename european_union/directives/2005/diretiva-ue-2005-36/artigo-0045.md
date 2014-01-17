@@ -2,7 +2,7 @@
 
 1. Para efeitos da presente directiva, as actividades de farmacêutico são as actividades cujo acesso e exercício estejam sujeitos, num ou mais Estados-Membros, a condições de qualificação profissional e possam ser executadas pelos titulares de um dos títulos de formação enumerados no ponto 5.6.2 do anexo V.
 
-2. Os Estados-Membros assegurarão que os titulares de um título de formação em farmácia, de nível universitário ou reconhecido como equivalente, que satisfaça as condições do artigo 44.º, estejam habilitados, pelo menos, para o acesso e o exercício das actividades seguintes, sob reserva, se for caso disso, da exigência de experiência profissional complementar:
+2. Os Estados-Membros asseguram que os detentores de um título de formação em farmácia, de nível universitário ou reconhecido como equivalente, que satisfaça as condições do artigo 44.º, estejam habilitados, pelo menos, para o acesso e o exercício das atividades seguintes, sem prejuízo, se for caso disso, da exigência de experiência profissional complementar:
 
 a) Preparação da forma farmacêutica dos medicamentos;
 
@@ -12,11 +12,17 @@ c) Controlo de medicamentos num laboratório de ensaio de medicamentos;
 
 d) Armazenamento, conservação e distribuição de medicamentos na fase do comércio por grosso;
 
-e) Preparação, ensaio, armazenamento e distribuição de medicamentos em farmácias abertas ao público;
+e) Aprovisionamento, preparação, controlo, armazenamento, distribuição e venda de medicamentos seguros, eficazes e com a qualidade exigida nas farmácias abertas ao público;
 
-f) Preparação, ensaio, armazenamento e distribuição de medicamentos em hospitais;
+f) Preparação, ensaio, armazenamento e distribuição de medicamentos seguros, eficazes e com a qualidade exigida em hospitais;
 
-g) Difusão de informações e conselhos sobre medicamentos.
+g) Informação e aconselhamento sobre os medicamentos em si, incluindo a sua utilização apropriada;
+
+h) Notificação de reações adversas a produtos farmacêuticos às autoridades competentes;
+
+i) Apoio personalizado a doentes que aplicam a sua própria medicação;
+
+j) Contribuição para campanhas de saúde pública locais ou nacionais.
 
 3. Quando, num Estado-Membro, o acesso a uma das actividades de farmacêutico ou o seu exercício estiverem sujeitos, para além da posse do título de formação referido no ponto 5.6.2 do anexo V, à exigência de experiência profissional complementar, esse Estado-Membro reconhecerá como prova suficiente dessa experiência um certificado emitido pelas autoridades competentes do Estado-Membro de origem, comprovando que o interessado nele exerceu as referidas actividades durante um período equivalente.
 

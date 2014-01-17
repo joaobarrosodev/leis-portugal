@@ -15,3 +15,5 @@ f) Sempre que um Estado-Membro de acolhimento exija aos seus nacionais, para o a
 — prova da capacidade financeira do requerente,
 
 — prova de que o requerente se encontra coberto por um seguro contra os riscos pecuniários decorrentes da sua responsabilidade profissional de acordo com os requisitos legais e regulamentares vigentes no Estado-Membro de acolhimento no que se refere às modalidades e ao âmbito dessa garantia,
+
+g) Caso o Estado-Membro o exija aos seus nacionais, um documento que ateste a inexistência de suspensão temporária ou definitiva do exercício da profissão ou uma certidão negativa do registo criminal referente a condenações penais.

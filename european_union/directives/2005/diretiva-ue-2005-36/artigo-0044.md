@@ -2,15 +2,15 @@
 
 1. A admissão à formação de farmacêutico pressupõe a posse de um diploma ou certificado que faculte o acesso aos estudos em causa em estabelecimentos universitários ou em institutos superiores de um Estado-Membro que tenham um nível reconhecido como equivalente.
 
-2. O título de formação de farmacêutico sanciona uma formação de, pelo menos, cinco anos, dos quais, no mínimo:
+2. O título de formação de farmacêutico sanciona uma formação de, pelo menos, cinco anos, que podem, complementarmente, ser expressos sob a forma de créditos ECTS equivalentes, dos quais, no mínimo:
 
-a) Quatro anos de ensino teórico e prático a tempo inteiro, ministrado numa universidade, num instituto superior de nível reconhecido como equivalente ou sob a orientação de uma universidade;
+a) Quatro anos de formação teórica e prática a tempo inteiro, ministrado numa universidade, num instituto superior de nível reconhecido como equivalente ou sob a orientação de uma universidade;
 
-b) Seis meses de estágio em farmácia aberta ao público ou num hospital, sob a orientação do serviço farmacêutico desse hospital.
+b) No decurso ou no fim do forrrmação teórica e prática, seis meses de estágio em farmácia aberta ao público ou num hospital, sob a orientação do serviço farmacêutico desse hospital.
 
-Este ciclo de formação compreende, pelo menos, o programa constante do ponto 5.6.1 do anexo V.[**►M4**](http://publications.europa.eu/resource/celex/32008R1137) A Comissão pode adaptar as listas de disciplinas constantes do ponto 5.6.1 do anexo V ao progresso científico e técnico. Essa medida, que tem por objecto alterar elementos não essenciais da presente directiva, é aprovada pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 58.º.**◄**
+O ciclo de formação referido no presente número compreende, pelo menos, o programa constante do ponto 5.6.1 do Anexo V. A Comissão fica habilitad a adotar, nos termos do artigo 57.º-C, atos delegados no sentido de alterar a lista constante do ponto 5.6.1 do Anexo V, com vista à sua adaptação ao progresso científico e técnico, incluindo a evolução da prática farmacológica.
 
-Essa actualização não pode implicar, para nenhum Estado-Membro, a alteração dos princípios legislativos existentes relativamente ao regime das profissões, no que diz respeito à formação e às condições de acesso das pessoas singulares.
+As alterações referidas no segundo parágrafo não devem implicar a alteração de princípios legislativos essenciais existentes nos Estados-Membros relativamente ao regime das profissões, no que diz respeito à formação e às condições de acesso das pessoas singulares. Essas alterações devem respeitar a responsabilidade dos Estados-Membros relativamente à organização de sistemas de ensino, estabelecida no artigo 165.º, n.º 1, do TFUE.
 
 3. A formação de farmacêutico garante que o interessado adquiriu os conhecimentos e as competências seguintes:
 

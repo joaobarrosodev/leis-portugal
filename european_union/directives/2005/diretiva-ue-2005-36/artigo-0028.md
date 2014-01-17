@@ -1,6 +1,6 @@
 ###### Artigo 28.º — Formação específica em medicina geral
 
-1. A admissão à formação específica em medicina geral pressupõe a realização completa e com êxito de seis anos de estudos, no âmbito do ciclo de formação referido no artigo 24.º
+1. A admissão à formação específica em medicina geral pressupõe a realização completa e com êxito do ciclo de formação médica de base referido no artigo 24.º, n.º 2 no decurso do qual o candidato tenha adquirido conhecimentos adequados de medicina de base.
 
 2. A formação específica em medicina geral conducente à obtenção dos títulos de formação emitidos antes de 1 de Janeiro de 2006 tem a duração de, pelo menos, dois anos a tempo inteiro. No que se refere aos títulos de formação emitidos após esta data, essa formação tem uma duração de, pelo menos, três anos a tempo inteiro.
 

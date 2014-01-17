@@ -12,11 +12,11 @@ d) «Autoridade competente»: todas as autoridades ou organismos investidos de a
 
 e) «Formação regulamentada»: qualquer formação especificamente orientada para o exercício de determinada profissão e que consista num ciclo de estudos eventualmente completado por uma formação profissional, um estágio profissional ou prática profissional.
 
-f) «Experiência profissional»: o exercício efectivo e lícito da profissão em causa num Estado-Membro;
+f) «Experiência profissional»: o exercício efetivo e lícito, a tempo inteiro ou equivalente a tempo parcial, da profissão em causa num Estado-Membro;
 
 g) «Estágio de adaptação»: o exercício, no Estado-Membro de acolhimento, de uma profissão regulamentada sob a responsabilidade de um profissional qualificado, podendo este exercício ser eventualmente acompanhado de uma formação complementar. Este estágio de adaptação será objecto de uma avaliação. As regras pormenorizadas do estágio de adaptação e da sua avaliação, bem como o estatuto do migrante, serão determinados pela autoridade competente do Estado-Membro de acolhimento.
 
-h) «Prova de aptidão»: um teste que incidirá exclusivamente sobre os conhecimentos profissionais do requerente, efectuado pelas autoridades competentes do Estado-Membro de acolhimento com a finalidade de avaliar a aptidão do requerente para exercer uma profissão regulamentada nesse Estado-Membro. Para permitir a realização desse teste, as autoridades competentes elaborarão uma lista das matérias que, com base numa comparação entre a formação exigida no Estado-Membro a que pertencem e a formação recebida pelo requerente, não estejam abrangidas pelo diploma ou outro(s) título(s) de formação apresentado(s) pelo requerente.
+h) «Prova de aptidão»: um teste que incide sobre os conhecimentos, as aptidões e as competências profissionais do requerente, realizado ou reconhecido pelas autoridades competentes do Estado-Membro de acolhimento com a finalidade de avaliar a aptidão do requerente para exercer uma profissão regulamentada nesse Estado-Membro.
 
 i) «Dirigente de empresa»: qualquer pessoa que tenha exercido numa empresa do ramo profissional correspondente uma das seguintes funções:
 
@@ -26,10 +26,22 @@ ii) Adjunto do empresário ou do dirigente de empresa, se esta função implicar
 
 iii) Quadro superior com funções comerciais e/ou técnicas e com responsabilidade por um ou mais departamentos da empresa.
 
+j) «Estágio profissional»: sem prejuízo do disposto no artigo 46.º, n.º 4, um período de prática profissional sob supervisão desde que constitua uma condição de acesso a uma profissão regulamentada, e que pode ter lugar durante ou após conclusão de uma formação conducente a um diploma;
+
+k) «Carteira profissional europeia»: certificado eletrónico que comprova que o profissional cumpriu todas as condições necessárias para prestar serviços num Estado-Membro de acolhimento a título temporário e ocasional ou o reconhecimento das qualificações profissionais para efeitos de estabelecimento num Estado-Membro de acolhimento;
+
+l) «Aprendizagem ao longo da vida»: qualquer forma de ensino geral, de educação e formação profissionais, de educação não formal e de aprendizagem informal seguida ao longo da vida, que permita melhorar os conhecimentos, aptidões e competências, que podem incluir a deontologia profissional;
+
+m) «Razões imperiosas de interesse geral»: razões reconhecidas como tal pela jurisprudência do Tribunal de Justiça da União Europeia;
+
+n) «Sistema Europeu de Transferência e Acumulação de Créditos»« ou créditos ECTS»: sistema de créditos para o ensino superior utilizado no espaço europeu do ensino superior.
+
 2. Serão consideradas profissões regulamentadas as profissões exercidas pelos membros das associações ou organizações referidas no anexo I.
 
 As associações ou organizações referidas no primeiro parágrafo têm nomeadamente por objectivo fomentar e manter um nível elevado na área profissional em questão. Para tal, são reconhecidas de forma especial por um Estado-Membro e concedem títulos de formação aos seus membros, submetem-nos a normas de conduta profissional por elas estabelecidas e conferem-lhes o direito ao uso de um título ou de uma designação abreviada, ou ao benefício de um estatuto correspondente a esses títulos de formação.
 
-Sempre que um Estado-Membro conceda o reconhecimento a uma das associações ou organizações referidas no primeiro parágrafo, informará desse facto a Comissão, que publicará uma comunicação adequada no Jornal Oficial da União Europeia.
+Sempre que um Estado-Membro conceda o reconhecimento a uma das associações ou organizações referidas no primeiro parágrafo, deve informar desse facto a Comissão. A Comissão verifica se essa associação ou organização preenche as condições estabelecidas no segundo parágrafo. A fim de ter em conta a evolução regulamentar nos Estados-Membros, a Comissão fica habilitada a adotar, nos termos do artigo 57.º-C, atos delegados com vista à atualização do Anexo I, caso as condições previstas no segundo parágrafo sejam satisfeitas.
+
+Se as condições previstas no segundo parágrafo não forem satisfeitas, a Comissão deve adotar um ato de execução a fim de indeferir o pedido de atualização do Anexo I.
 
 3. Será considerado título de formação qualquer título de formação emitido num país terceiro, desde que o seu titular tenha, nessa profissão, uma experiência profissional de três anos no território do Estado-Membro que reconheceu o referido título, nos termos do n.º 2 do artigo 2.º, certificada por esse Estado-Membro.

@@ -6,7 +6,7 @@
 | 1. Architecte/Architect 2. Architecte/Architect 3. Architect 4. Architecte/Architect 5. Architecte/Architect 6. Ingénieur-civil — architecte | 1. Ecoles nationales supérieures d'architecture 2. Instituts supérieurs d'architecture 3. Ecole provinciale supérieure d'architecture de Hasselt 4. Académies royales des Beaux-Arts 5. Ecoles Saint-Luc 6. Facultés des sciences appliquées des universités 6. Faculté polytechnique de Mons |  |  |  |
 | Danmark | Arkitekt cand. arch. | — Kunstakademiets Arkitektskole i København — Arkitektskolen i Århus |  | 1988/1989 |
 | Deutschland | Diplom-Ingenieur, Diplom-Ingenieur Univ. | — Universitäten (Architektur/Hochbau) — Technische Hochschulen (Architektur/Hochbau) — Technische Universitäten (Architektur/Hochbau) — Universitäten-Gesamthochschulen (Architektur/Hochbau) — Hochschulen für bildende Künste — Hochschulen für Künste |  | 1988/1989 |
-| Diplom-Ingenieur, Diplom-Ingenieur FH | — Fachhochschulen (Architektur/Hochbau) [(^1^)](http://publications.europa.eu/resource/cellar/c9439900-4ebd-4f6f-bc72-b0ee909bb2ac.0018.03/DOC_1#E0045) — Universitäten-Gesamthochschulen (Architektur/Hochbau) bei entsprechenden Fachhochschulstudiengängen |  |  |  |
+| Diplom-Ingenieur, Diplom-Ingenieur FH | — Fachhochschulen (Architektur/Hochbau) [(^1^)](http://publications.europa.eu/resource/cellar/92fa2e60-d5a9-40e8-8847-524743fee76e.0018.03/DOC_4#E0052) — Universitäten-Gesamthochschulen (Architektur/Hochbau) bei entsprechenden Fachhochschulstudiengängen |  |  |  |
 | Eλλάς | Δίπλωμα αρχιτέκτονα — μηχανικού | — Εθνικό Μετσόβιο Πολυτεχνείο (ΕΜΠ), τμήμα αρχιτεκτόνων — μηχανικών — Αριστοτέλειο Πανεπιστήμο Θεσσαλονίκης (ΑΠΘ), τμήμα αρχιτεκτόνων — μηχανικών της Πολυτεχνικής σχολής | Βεβαίωση που χορηγεί το Τεχνικό Επιμελητήριο Ελλάδας (ΤΕΕ) και η οποία επιτρέπει την άσκηση δραστηριοτήτων στον τομέα της αρχιτεκτονικής | 1988/1989 |
 | [▼C2](http://publications.europa.eu/resource/celex/32005L0036R%2803%29) |  |  |  |  |
 | España | Título oficial de arquitecto | Rectores de las universidades enumeradas a continuación: |  | 1988/1989 |
@@ -16,7 +16,7 @@
 | — Universidad politécnica de Valencia, escuela técnica superior de arquitectura de Valencia; |  |  |  |  |
 | — Universidad de Sevilla, escuela técnica superior de arquitectura de Sevilla; |  |  |  |  |
 | — Universidad de Valladolid, escuela técnica superior de arquitectura de Valladolid; |  |  |  |  |
-| — Universidad de Santiago de Compostela, escuela técnica superior de arquitectura de La Coruña; |  |  |  |  |
+| [**►C3**](http://publications.europa.eu/resource/celex/32005L0036R%2805%29) — Universidad de A Coruña, escuela técnica superior de arquitectura de La Coruña;**◄** |  |  |  |  |
 | — Universidad del País Vasco, escuela técnica superior de arquitectura de San Sebastián; |  |  |  |  |
 | — Universidad de Navarra, escuela técnica superior de arquitectura de Pamplona; |  |  |  |  |
 | — Universidad de Alcalá de Henares, escuela politécnica de Alcalá de Henares; | 1999/2000 |  |  |  |
