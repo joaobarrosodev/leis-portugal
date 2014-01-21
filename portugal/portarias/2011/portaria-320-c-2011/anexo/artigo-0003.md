@@ -20,7 +20,7 @@ c) (euro) 45, quando seja solicitado o serviço urgente para remessa do passapor
 
 7 - O emolumento previsto no n.º 1 reverte:
 
-a) Para a Imprensa Nacional-Casa da Moeda (INCM), através da Direção-Geral dos Assuntos Consulares e Comunidades Portuguesas (DGACCP), em (euro) 27,50;
+a) Para a Imprensa Nacional-Casa da Moeda (INCM), através da Direção-Geral dos Assuntos Consulares e Comunidades Portuguesas (DGACCP), em (euro) 22,50;
 
 b) Do remanescente, para o Serviço de Estrangeiros e Fronteiras (SEF) em 20 % e para o Fundo para as Relações Internacionais (FRI) em 80 %.
 
@@ -33,3 +33,5 @@ a) A quantia prevista no n.º 3 do presente artigo constitui receita do FRI;
 b) As quantias previstas nos n.os 4 e 5 são em 80 % receita do SEF e em 20 % receita da entidade concedente;
 
 c) A quantia prevista no n.º 6 reverte em 20 % para o FRI e em 80 % para o SEF.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 11/2014 - Diário da República n.º 13/2014, Série I de 2014-01-20](https://diariodarepublica.pt/dr/detalhe/portaria/11-2014-571024), em vigor a partir de 2014-01-21, produz efeitos a partir de 2013-11-01
