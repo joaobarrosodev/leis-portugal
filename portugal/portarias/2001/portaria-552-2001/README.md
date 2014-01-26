@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-09-01 | Portaria n.º 973/2009 |
 | 2013-03-22 | Portaria n.º 112/2013 |
 | 2013-04-13 | Portaria n.º 148/2013 |
+| 2014-01-26 | Portaria n.º 15/2014 |
