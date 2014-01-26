@@ -20,4 +20,6 @@ b) Títulos compostos, em que o número é impresso em tantas fracções quantas
 
 a) Na frente - a modalidade de Lotaria Nacional e a denominação do sorteio se atribuída, o número e a data da extracção, o preço, o número de série se existir mais de uma, o número do bilhete e da fracção, o código de barras, o número de segurança e as assinaturas de chancela do provedor da Santa Casa da Misericórdia de Lisboa e de um administrador executivo do Departamento de Jogos;
 
-b) No verso - um resumo do plano de prémios, o número de séries, o número de bilhetes emitidos, a data da caducidade do direito aos prémios, a norma que proíbe a venda ao público por preço superior ao valor facial, a norma que proíbe a venda a menores e a outros incapazes, a norma que proíbe a subdivisão de fracções e, eventualmente, outras.
+b) No verso - um resumo do plano de prémios, o número de séries, o número de bilhetes emitidos, o prazo de caducidade do direito aos prémios, a norma que proíbe a venda ao público por preço superior ao valor facial, a norma que proíbe a venda a menores e a outros incapazes, a norma que proíbe a subdivisão de frações e, eventualmente, outras.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 15/2014 - Diário da República n.º 16/2014, Série I de 2014-01-23](https://diariodarepublica.pt/dr/detalhe/portaria/15-2014-571049), em vigor a partir de 2014-01-26
