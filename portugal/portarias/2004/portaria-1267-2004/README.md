@@ -23,3 +23,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2011-05-07 | Portaria n.º 127/2011 |
 | 2012-02-15 | Portaria n.º 320-F/2011 |
 | 2013-03-22 | Portaria n.º 113/2013 |
+| 2014-01-26 | Portaria n.º 15/2014 |
