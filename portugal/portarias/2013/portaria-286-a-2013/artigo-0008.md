@@ -1,6 +1,6 @@
 ###### Artigo 8.º — Suspensão e cessação do apoio financeiro
 
-1. Sempre que o II, I.P., detete a não verificação dos requisitos que condicionam a atribuição do Incentivo, o IEFP, I.P., suspende o pagamento do apoio financeiro ao empregador até à respetiva regularização, a efetuar até ao termo da verificação trimestral seguinte.
+1 - Sempre que seja detetada a não verificação dos requisitos que condicionam a atribuição do Incentivo, o IEFP, I. P., suspende o pagamento do apoio financeiro ao empregador até à respetiva regularização, a efetuar até ao termo da verificação trimestral seguinte.
 
 2. A verificação trimestral é efetuada nos prazos seguintes:
 
@@ -19,3 +19,5 @@ d) Até ao dia 25 de janeiro, relativamente ao trimestre correspondente aos mese
 5. Para efeito do pagamento do apoio financeiro, a regularização referida no n.º 1 não pode ter lugar após o termo de vigência da presente Portaria.
 
 6. O empregador deve restituir ao IEFP, I.P., os eventuais montantes indevidamente recebidos, sem prejuízo de participação criminal por eventuais indícios da prática do crime de fraude na obtenção de subsídio de natureza pública.
+
+> Alterado pelo/a [Portaria n.º 17/2014](https://diariodarepublica.pt/dr/detalhe/portaria/17-2014-571061), publicado em 2014-01-27.
