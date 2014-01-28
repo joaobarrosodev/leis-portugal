@@ -6,17 +6,21 @@
 
 [Artigo 1.º — Objecto](artigo-0001.md)
 
-### Capítulo II — Empreendimentos turísticos
+### Capítulo II — Empreendimentos turísticos e alojamento local
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 15/2014 - Diário da República n.º 16/2014, Série I de 2014-01-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2014-571048), em vigor a partir de 2014-01-28
 
 #### Secção I — Noção e tipologias
 
 [Artigo 2.º — Noção de empreendimentos turísticos](artigo-0002.md)
 
-[Artigo 3.º — Alojamento local](artigo-0003.md)
+[Artigo 3.º — Noção de alojamento local](artigo-0003.md)
 
 [Artigo 4.º — Tipologias de empreendimentos turísticos](artigo-0004.md)
 
-#### Secção II — Requisitos comuns
+#### Secção II — «Requisitos comuns dos empreendimentos turísticos»
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 15/2014 - Diário da República n.º 16/2014, Série I de 2014-01-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2014-571048), em vigor a partir de 2014-01-28
 
 [Artigo 5.º — Requisitos gerais de instalação](artigo-0005.md)
 
@@ -62,9 +66,11 @@
 
 [Artigo 19.º — Noção de parques de campismo e de caravanismo](artigo-0019.md)
 
-#### Secção X — Empreendimentos de turismo de natureza
+#### Secção X — Turismo de natureza
 
-[Artigo 20.º — Noção de empreendimentos de turismo de natureza](artigo-0020.md)
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 15/2014 - Diário da República n.º 16/2014, Série I de 2014-01-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2014-571048), em vigor a partir de 2014-01-28
+
+[Artigo 20.º — Turismo de natureza](artigo-0020.md)
 
 ### Capítulo III — Competências
 
@@ -92,7 +98,9 @@
 
 [Artigo 28.º — Instalação de conjuntos turísticos (resorts)](artigo-0028.md)
 
-#### Secção IV — Obras isentas de licença e não sujeitas a comunicação prévia
+#### Secção IV — Obras isentas de controlo prévio
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 15/2014 - Diário da República n.º 16/2014, Série I de 2014-01-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2014-571048), em vigor a partir de 2014-01-28
 
 [Artigo 29.º — Processo](artigo-0029.md)
 
@@ -188,7 +196,9 @@
 
 [Artigo 68.º — Sanções acessórias](artigo-0068.md)
 
-[Artigo 69.º — Limites da coima em caso de tentativa e de negligência](artigo-0069.md)
+[Artigo 69.º — Negligência e tentativa](artigo-0069.md)
+
+[Artigo 69.º-A — Regime subsidiário](artigo-0069-a.md)
 
 [Artigo 70.º — Competência sancionatória](artigo-0070.md)
 
