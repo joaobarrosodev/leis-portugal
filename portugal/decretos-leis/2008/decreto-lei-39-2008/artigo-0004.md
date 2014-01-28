@@ -16,10 +16,14 @@ f) Empreendimentos de turismo no espaço rural;
 
 g) Parques de campismo e de caravanismo;
 
-h) Empreendimentos de turismo da natureza.
+h)  [Revogada].
 
 2 - Os requisitos específicos da instalação, classificação e funcionamento de cada tipo de empreendimento turístico referido no número anterior são definidos:
 
-a) Por portaria conjunta dos membros do Governo responsáveis pelas áreas do turismo e do ordenamento do território, nos casos das alíneas a) a d);
+a) Por portaria dos membros do Governo responsáveis pelas áreas do turismo e do ordenamento do território, nos casos das alíneas a) a d);
 
-b) Por portaria conjunta dos membros do Governo responsáveis pelas áreas do turismo, da administração local e da agricultura e do desenvolvimento rural, no caso das alíneas e) a g).
+b) Por portaria dos membros do Governo responsáveis pelas áreas do turismo, da administração local e da agricultura e do desenvolvimento rural, no caso das alíneas e) a g).
+
+3 - As tipologias de empreendimentos turísticos identificados no n.º 1 podem ser reconhecidas como turismo de natureza ou associadas a uma marca nacional de áreas classificadas, nos termos previstos no artigo 20.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 15/2014 - Diário da República n.º 16/2014, Série I de 2014-01-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2014-571048), em vigor a partir de 2014-01-28

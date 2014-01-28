@@ -15,3 +15,5 @@ d) No caso de a vistoria ter imposto condicionantes, termo de responsabilidade a
 3 - Decorrido o prazo referido no número anterior, o interessado na obtenção de alvará de utilização para fins turísticos pode recorrer ao mecanismo da intimação judicial para a prática de acto legalmente devido previsto no artigo 112.º do regime jurídico da urbanização e da edificação.
 
 4 - Caso se venha a verificar grave ou significativa desconformidade do empreendimento em funcionamento com o projecto aprovado, os subscritores dos termos de responsabilidade a que se referem as alíneas a), b) e d) do n.º 1 respondem solidariamente com a entidade exploradora do empreendimento, pelos danos causados por força da desconformidade em causa, sem prejuízo das demais sanções aplicáveis.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 15/2014 - Diário da República n.º 16/2014, Série I de 2014-01-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2014-571048), em vigor a partir de 2014-01-28

@@ -2,7 +2,7 @@
 
 1 - É livre o acesso aos empreendimentos turísticos, salvo o disposto nos números seguintes.
 
-2 - Pode ser recusado o acesso ou a permanência nos empreendimentos turísticos a quem perturbe o seu funcionamento normal.
+2 - A entidade exploradora ou o responsável pelo empreendimento turístico podem recusar o acesso ao mesmo, a quem perturbe o seu funcionamento normal.
 
 3 - O disposto no n.º 1 não prejudica, desde que devidamente publicitadas:
 
@@ -13,3 +13,5 @@ b) A reserva temporária de parte ou da totalidade do empreendimento turístico.
 4 - A entidade exploradora dos empreendimentos turísticos pode reservar para os utentes neles alojados e seus acompanhantes o acesso e a utilização dos serviços, equipamentos e instalações do empreendimento.
 
 5 - As normas de funcionamento e de acesso ao empreendimento devem ser devidamente publicitadas pela entidade exploradora.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 15/2014 - Diário da República n.º 16/2014, Série I de 2014-01-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2014-571048), em vigor a partir de 2014-01-28
