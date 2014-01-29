@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2014-01-09 | Diretiva Delegada 2014/5/UE da Comissão, de 18 de outubro de 2013 |
+| 2014-01-29 | leis-portugal (ato por identificar) |

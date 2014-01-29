@@ -8,9 +8,7 @@ A COMISSÃO EUROPEIA,
 
 Tendo em conta o Tratado sobre o Funcionamento da União Europeia,
 
-Tendo em conta a Diretiva 2011/65/UE do Parlamento Europeu e do Conselho, de 8 de junho de 2011, relativa à restrição do uso de determinadas substâncias perigosas em equipamentos elétricos e eletrónicos [([^1])](http://publications.europa.eu/resource/cellar/b2e0d8d6-793e-11e3-b889-01aa75ed71a1.0019.03/DOC_1#ntr1-L_2014004PT.01005301-E0001), nomeadamente o artigo 5.º, n.º 1, alínea a),
-
-Considerando o seguinte:
+Tendo em conta a Diretiva 2011/65/UE do Parlamento Europeu e do Conselho, de 8 de junho de 2011, relativa à restrição do uso de determinadas substâncias perigosas em equipamentos elétricos e eletrónicos ([^1^](http://publications.europa.eu/resource/cellar/418fe33f-fe0f-11e3-831f-01aa75ed71a1.0002.02/DOC_1#E0001)), nomeadamente o artigo 5.º, n.º 1, alínea a),
 
 (1) A Diretiva 2011/65/UE proíbe a utilização de chumbo nos equipamentos elétricos e eletrónicos colocados no mercado.
 

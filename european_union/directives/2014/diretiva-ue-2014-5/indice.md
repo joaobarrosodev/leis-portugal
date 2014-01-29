@@ -10,6 +10,8 @@
 
 [Artigo 4.º](artigo-0004.md)
 
+[ANEXO](anexo/anexo.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/b2e0d8d6-793e-11e3-b889-01aa75ed71a1.0019.03/DOC_1#ntc1-L_2014004PT.01005301-E0001) [JO L 174 de 1.7.2011, p. 88](http://publications.europa.eu/resource/oj/JOL_2011_174_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/418fe33f-fe0f-11e3-831f-01aa75ed71a1.0002.02/DOC_1#src.E0001)) JO L 174 de 1.7.2011, p. 88.
