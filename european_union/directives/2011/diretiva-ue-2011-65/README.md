@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2011-07-01 | Directiva 2011/65/UE do Parlamento Europeu e do Conselho, de 8 de Junho de 2011 |
 | 2011-07-21 | leis-portugal (ato por identificar) |
 | 2013-01-07 | DIRETIVA DELEGADA 2012/50/UE e mais 1 ato |
+| 2014-01-29 | DIRETIVA DELEGADA 2014/1/UE e mais 15 atos |

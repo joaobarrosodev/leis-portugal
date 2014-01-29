@@ -9,6 +9,9 @@
 | 1 d) | Para iluminação geral (≥ 150 W): 15 mg |  |
 | 1 e) | De forma circular ou quadrada e tubo de diâmetro não superior a 17 mm, para iluminação geral | Sem limite de utilização até 31 de Dezembro de 2011; podem utilizar-se 7 mg por elemento luminoso a partir de 1 de Janeiro de 2012 |
 | 1 f) | Para fins especiais: 5 mg |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32014L0014) |  |  |
+| 1 g) | Para iluminação geral (< 30 W e vida útil igual ou superior a 20 000 h): 3,5 mg | Caduca em 31 de dezembro de 2017 |
+| [▼B](http://publications.europa.eu/resource/celex/32011L0065) |  |  |
 | 2 a) | Mercúrio em lâmpadas fluorescentes lineares de casquilho duplo, para iluminação geral – quantidade máxima (por lâmpada): |  |
 | 2 a) 1) | Fósforo tribanda com vida útil normal e tubo de diâmetro inferior a 9 mm (p. ex. T2): 5 mg | Caduca em 31 de Dezembro de 2011; podem utilizar-se 4 mg por lâmpada a partir de 1 de Janeiro de 2012 |
 | 2 a) 2) | Fósforo tribanda com vida útil normal e tubo de diâmetro não inferior a 9 mm e não superior a 17 mm (p. ex. T5): 5 mg | Caduca em 31 de Dezembro de 2011; podem utilizar-se 3 mg por lâmpada a partir de 1 de Janeiro de 2012 |
@@ -72,7 +75,7 @@
 | 25 | Óxido de chumbo em ecrãs de emissão de electrões com condução em superfície (SED) utilizados em elementos estruturais, nomeadamente na frita de selagem e no anel de frita |  |
 | 26 | Óxido de chumbo no vidro das lâmpadas BLB (*Black Light Blue*) | Caduca em 1 de Junho de 2011 |
 | 27 | Ligas de chumbo como soldas para transdutores utilizados em altifalantes de alta potência (destinados a funcionar várias horas a potências sonoras iguais ou superiores a 125 db SPL) | Caducou em 1 de Julho de 2010 |
-| 29 | Chumbo do vidro cristal conforme definido no anexo I (categorias 1, 2, 3 e 4) da Directiva 69/493/CEE do Conselho [(^1^)](http://publications.europa.eu/resource/cellar/a30a6212-6e39-4561-811e-0add41af912e.0018.03/DOC_1#E0021) |  |
+| 29 | Chumbo do vidro cristal conforme definido no anexo I (categorias 1, 2, 3 e 4) da Directiva 69/493/CEE do Conselho [(^1^)](http://publications.europa.eu/resource/cellar/134f64f6-f337-4309-91c8-e706d4131150.0018.02/DOC_1#E0021) |  |
 | 30 | Ligas de cádmio como juntas de soldadura eléctrica/mecânica para condutores eléctricos situados directamente nas bobinas de som de transdutores utilizados em altifalantes de alta potência com níveis de pressão acústica iguais ou superiores a 100 dB (A) |  |
 | 31 | Chumbo nos materiais de soldadura das lâmpadas fluorescentes planas sem mercúrio (utilizadas, por exemplo, em ecrãs de cristais líquidos ou em iluminação decorativa ou industrial) |  |
 | 32 | Óxido de chumbo na frita de selagem utilizada na montagem de janelas para tubos *laser* de árgon e crípton |  |

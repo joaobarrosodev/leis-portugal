@@ -4,7 +4,7 @@ Os Estados-Membros devem assegurar que:
 
 a) Os importadores apenas coloquem EEE conformes com a presente directiva no mercado da União;
 
-b) Antes de colocarem um EEE no mercado, os importadores asseguram-se de que o fabricante aplicou o procedimento de avaliação da conformidade adequado, –e também de que o fabricante elaborou a documentação técnica, que o EEE ostenta a marcação CE e vem acompanhado dos documentos necessários e que o fabricante respeitou os requisitos previstos nas alíneas f) e g) do artigo 7.º;
+b) Antes de colocarem um EEE no mercado, os importadores asseguram-se de que o fabricante aplicou o procedimento de avaliação da conformidade adequado, –e também de que o fabricante elaborou a documentação técnica, que o EEE ostenta a marcação CE e vem acompanhado dos documentos necessários [**►C3**](http://publications.europa.eu/resource/celex/32011L0065R%2802%29) e que o fabricante respeitou os requisitos previstos nas alíneas g) e h) do artigo 7.º;**◄**
 
 c) Sempre que considere ou tenha motivos para crer que um EEE não está conforme com o artigo 4.º, o importador não pode colocá-lo no mercado até que a sua conformidade esteja garantida e que o fabricante e as autoridades de fiscalização do mercado sejam informados desse facto;
 
