@@ -1,3 +1,5 @@
 ###### Artigo 2.º — Trabalho socialmente necessário
 
-Considera-se trabalho socialmente necessário a realização de actividades por desempregados inscritos nos centros de emprego que satisfaçam necessidades sociais ou colectivas temporárias, prestadas em entidade pública ou privada sem fins lucrativos.
+Considera-se trabalho socialmente necessário a realização, por desempregados inscritos no Instituto do Emprego e da Formação Profissional, I. P. (IEFP, I. P.), de atividades que satisfaçam necessidades sociais ou coletivas temporárias. .
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 378-H/2013 - Diário da República n.º 253/2013, 3º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/portaria/378-h-2013-164429), em vigor a partir de 2014-01-30

@@ -18,6 +18,8 @@
 
 ### Capítulo III — Beneficiários
 
+[Artigo 5.º-A — Âmbito pessoal](artigo-0005-a.md)
+
 [Artigo 6.º — Selecção dos beneficiários](artigo-0006.md)
 
 [Artigo 7.º — Restrições e impedimentos](artigo-0007.md)
@@ -30,7 +32,7 @@
 
 [Artigo 10.º — Regime jurídico de protecção no desemprego](artigo-0010.md)
 
-[Artigo 11.º — Cessação ou resolução do contrato](artigo-0011.md)
+[Artigo 11.º — Cessação ou suspensão do contrato](artigo-0011.md)
 
 [Artigo 12.º — Substituição do beneficiário](artigo-0012.md)
 
