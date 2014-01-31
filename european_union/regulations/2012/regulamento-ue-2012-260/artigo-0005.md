@@ -22,7 +22,7 @@ c) O PSP do beneficiário deve fornecer ou disponibilizar ao beneficiário os da
 
 3. Os PSP efetuam débitos diretos de acordo com os seguintes requisitos, sem prejuízo das obrigações eventualmente previstas na legislação nacional de transposição da Diretiva 95/46/CE:
 
-a) O PSP do beneficiário deve assegurar que: i) o beneficiário forneça os dados especificados no ponto 3, alínea a), do anexo aquando do primeiro débito direto ou de um débito direto pontual, e aquando de cada operação de pagamento subsequente, ii) o ordenante dê o seu consentimento tanto ao beneficiário como ao PSP do ordenante (diretamente, ou indiretamente, por intermédio do beneficiário); os mandatos, juntamente com as alterações posteriores ou o cancelamento, são armazenados pelo beneficiário ou por terceiros em nome do beneficiário e o beneficiário deve ser informado desta obrigação pelo seu PSP nos termos dos artigos 41.º e 42.º da Diretiva 2007/64/CE;
+a) O PSP do beneficiário deve assegurar que:
 
 i) o beneficiário forneça os dados especificados no ponto 3, alínea a), do anexo aquando do primeiro débito direto ou de um débito direto pontual, e aquando de cada operação de pagamento subsequente,
 
@@ -32,7 +32,7 @@ b) O PSP do beneficiário deve fornecer ao PSP do ordenante os dados especificad
 
 c) O PSP do ordenante deve fornecer ou disponibilizar ao ordenante os dados especificados no ponto 3, alínea c), do anexo.
 
-d) Os ordenantes devem ter o direito de dar instruções ao seu PSP: i) para que limite as cobranças de débitos diretos a um determinado montante ou periodicidade, ou ambos, ii) caso o mandato do modelo de pagamentos não preveja o direito ao re-embolso, para que verifique cada operação de débito direto com base nas informações relativas ao mandato e confira se o montante e a periodicidade da operação de débito direto transmitida é igual ao montante e à periodicidade acordados no mandato antes de debitar a sua conta de pagamento, iii) para que bloqueie todos os débitos diretos na conta de pagamento do ordenante, bloqueie todos os débitos diretos iniciados por um ou mais beneficiários concretos ou autorize somente os débitos diretos iniciados por um ou mais beneficiários concretos.
+d) Os ordenantes devem ter o direito de dar instruções ao seu PSP:
 
 i) para que limite as cobranças de débitos diretos a um determinado montante ou periodicidade, ou ambos,
 

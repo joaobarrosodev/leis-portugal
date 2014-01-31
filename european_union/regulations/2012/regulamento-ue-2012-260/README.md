@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2012-03-30 | Regulamento (UE) n. ° 260/2012 do Parlamento Europeu e do Conselho, de 14 de março de 2012 |
+| 2014-01-31 | REGULAMENTO (UE) N. o 248/2014 |
