@@ -10,7 +10,9 @@ c) As pessoas com deficiência e incapacidade;
 
 d) As pessoas que integrem família monoparental;
 
-e) As pessoas cujos cônjuges ou pessoas com quem vivam em união de facto se encontrem igualmente inscritos como desempregados no IEFP.
+e) As pessoas cujos cônjuges ou pessoas com quem vivam em união de facto se encontrem igualmente inscritos como desempregados no IEFP;
+
+f) As vítimas de violência doméstica.
 
 2 - Até 31 de dezembro de 2014 e no caso de estágios que se enquadrem nas áreas identificadas no anexo i da presente portaria, são ainda destinatários da Medida os jovens entre os 31 e os 35 anos, inclusive, inscritos como desempregados no IEFP e detentores de uma qualificação de nível 2, 3, 4, 5, 6, 7 ou 8 do QNQ.
 
@@ -33,5 +35,7 @@ b) Obtida uma qualificação em área diferente e o novo estágio seja nessa ár
 9 - Consideram-se ainda elegíveis os destinatários identificados pela entidade promotora que reúnam condições à data da apresentação da candidatura, salvo se a não elegibilidade, na data referida no número anterior, decorrer de incumprimento imputável ao destinatário.
 
 > Nota: [Artigo 2.º, Portaria n.º 375/2013 - Diário da República n.º 251/2013, Série I de 2013-12-27](https://diariodarepublica.pt/dr/detalhe/portaria/375-2013-483674) A redação dada pela Portaria n.º 375/2013, de 27 de dezembro a este artigo, aplica-se a todas as candidaturas que venham a ser decididas após a sua entrada em vigor (01-01-2014), independentemente da data da respetiva apresentação.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 20-A/2014 - Diário da República n.º 21/2014, 1º Suplemento, Série I de 2014-01-30](https://diariodarepublica.pt/dr/detalhe/portaria/20-a-2014-398489), em vigor a partir de 2014-01-31
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 375/2013 - Diário da República n.º 251/2013, Série I de 2013-12-27](https://diariodarepublica.pt/dr/detalhe/portaria/375-2013-483674), em vigor a partir de 2014-01-01

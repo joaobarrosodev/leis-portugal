@@ -28,6 +28,10 @@ b) As despesas ou subsídio de transporte, na totalidade, nas situações previs
 
 c) O prémio do seguro de acidentes de trabalho, até ao valor correspondente a 3% do valor total da bolsa de estágio referida na alínea c) do n.º 1 do artigo 12.º, reportado ao período de duração do estágio respetivo.
 
-5 - A comparticipação financeira do IEFP nos apoios previstos nos artigos 12.º a 14.º pode ser substituída, mediante despacho do membro do Governo responsável pela área do emprego, por uma forma de comparticipação baseada na modalidade de custos unitários, por mês e por estágio.
+5 - A comparticipação financeira do IEFP, I.P. prevista no presente artigo pode ser substituída, mediante despacho do membro do Governo responsável pela área do emprego, por uma forma de comparticipação baseada na modalidade de custos unitários, por mês e por estágio.
+
+> Nota: [Artigo 2.º, Portaria n.º 20-A/2014 - Diário da República n.º 21/2014, 1º Suplemento, Série I de 2014-01-30](https://diariodarepublica.pt/dr/detalhe/portaria/20-a-2014-398489) A redação dada pela Portaria n.º 375/2013, de 27 de dezembro a este artigo, aplica-se a todas as candidaturas que venham a ser decididas após a sua entrada em vigor (01-01-2014), independentemente da data da respetiva apresentação.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 20-A/2014 - Diário da República n.º 21/2014, 1º Suplemento, Série I de 2014-01-30](https://diariodarepublica.pt/dr/detalhe/portaria/20-a-2014-398489), em vigor a partir de 2014-01-31
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 375/2013 - Diário da República n.º 251/2013, Série I de 2013-12-27](https://diariodarepublica.pt/dr/detalhe/portaria/375-2013-483674), em vigor a partir de 2014-01-01
