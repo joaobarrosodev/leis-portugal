@@ -2,7 +2,7 @@
 
 São deveres dos gestores públicos e, em especial, dos que exerçam funções executivas:
 
-a) Dar cumprimento às orientações estratégicas a que se refere o artigo anterior;
+a) Dar cumprimento às orientações e recomendações a que se refere o artigo anterior;
 
 b) Prosseguir a realização dos objectivos da empresa definidos em assembleia geral ou, quando existam, em contratos de gestão;
 
@@ -19,3 +19,5 @@ g) Assegurar a suficiência, a veracidade e a fiabilidade das informações rela
 h) Guardar sigilo profissional sobre os factos e documentos cujo conhecimento resulte do exercício das suas funções e não divulgar ou utilizar, seja qual for a finalidade, em proveito próprio ou alheio, directamente ou por interposta pessoa, o conhecimento que advenha de tais factos ou documentos;
 
 i) Participar, com assiduidade e eficiência, na actividade dos órgãos em que se integram, prosseguindo critérios de racionalização dos recursos humanos, materiais e financeiros da empresa e promovendo a motivação dos respectivos trabalhadores.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 31/2013/M - Diário da República n.º 250/2013, Série I de 2013-12-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/31-2013-484080), em vigor a partir de 2014-02-01

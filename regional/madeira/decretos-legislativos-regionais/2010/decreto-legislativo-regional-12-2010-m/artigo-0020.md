@@ -2,7 +2,7 @@
 
 1 - O órgão de eleição ou nomeação pode demitir o gestor público quando lhe seja individualmente imputável uma das seguintes situações:
 
-a) A avaliação de desempenho seja negativa, designadamente por incumprimento dos objectivos referidos nas orientações fixadas ao abrigo do artigo 3.º do presente diploma ou no contrato de gestão, desde que tal possibilidade esteja contemplada nesse contrato;
+a) A avaliação de desempenho seja negativa, designadamente por incumprimento dos objetivos referidos nas orientações fixadas ao abrigo do artigo 11.º do Decreto Legislativo Regional n.º 13/2010/M, de 5 de agosto, alterado pelo Decreto Legislativo Regional n.º 2/2011/M, de 10 de janeiro, ou no contrato de gestão;
 
 b) A violação grave, por acção ou por omissão, da lei ou dos estatutos da empresa;
 
@@ -13,3 +13,5 @@ d) A violação do dever de sigilo profissional.
 2 - A demissão requer audiência prévia do gestor público e é fundamentada.
 
 3 - A demissão implica a cessação do mandato, não havendo lugar a qualquer subvenção ou compensação pela cessação de funções.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 31/2013/M - Diário da República n.º 250/2013, Série I de 2013-12-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/31-2013-484080), em vigor a partir de 2014-02-01

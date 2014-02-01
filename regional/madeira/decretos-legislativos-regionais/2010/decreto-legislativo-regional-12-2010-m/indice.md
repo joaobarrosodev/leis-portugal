@@ -28,6 +28,8 @@
 
 [Artigo 9.º — Designação dos gestores](artigo-0009.md)
 
+[Artigo 9.º-A — Requisitos](artigo-0009-a.md)
+
 [Artigo 10.º — Duração do mandato](artigo-0010.md)
 
 [Artigo 11.º — Comissão de serviço e mobilidade](artigo-0011.md)
@@ -56,7 +58,7 @@
 
 [Artigo 20.º — Demissão por situação imputável](artigo-0020.md)
 
-[Artigo 21.º — Demissão por mera conveniência ou dissolução](artigo-0021.md)
+[Artigo 21.º — Demissão e dissolução por mera conveniência](artigo-0021.md)
 
 [Artigo 22.º — Renúncia](artigo-0022.md)
 
@@ -65,6 +67,10 @@
 [Artigo 23.º — Princípios gerais de remuneração](artigo-0023.md)
 
 [Artigo 24.º — Fixação de remunerações](artigo-0024.md)
+
+[Artigo 24.º-A — Utilização de cartões de crédito, comunicações e de viaturas](artigo-0024-a.md)
+
+[Artigo 24.º-B — Subsídio de refeição e abono de ajudas de custo e transporte](artigo-0024-b.md)
 
 [Artigo 25.º — Benefícios sociais](artigo-0025.md)
 
