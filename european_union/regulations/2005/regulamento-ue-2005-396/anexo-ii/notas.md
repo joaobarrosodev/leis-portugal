@@ -1,6 +1,8 @@
 ## Notas
 
-> Acetamipride — código 1000000: Soma de acetamipride e N-desmetil-acetamipride (IM-2-1), expressa em acetamipride
+> 2,4-DB-código 1000000 exceto 1040000: soma de 2,4-DB e respetivos conjugados, expressa em 2,4-DB
+
+> Acetamipride - código 1000000: Soma de acetamipride e N-desmetil-acetamipride (IM-2-1), expressa em acetamipride
 
 > Bentazona — código 1000000: Bentazona
 
@@ -10,7 +12,7 @@ Canfecloro — código 1000000: soma dos três compostos indicadores Parlar n.º
 
 > Canfecloro — código 0500000: canfecloro (canfeno clorado com 67-69 % de cloro)
 
-> Captana: A definição de resíduo para efeitos de controlo do cumprimento para os seguintes códigos é «a soma de captana e folpete»: 0130000; 0152000; 0153010; 0153030; 0154030; 0154040; 0231010; 0260010; 0260020
+> **Captana (R)**: A definição de resíduo para efeitos de controlo do cumprimento para os seguintes códigos é «a soma de captana e folpete»: 0130000; 0152000; 0153010; 0153030; 0154030; 0154040; 0231010; 0260010; 0260020;
 
 > Clordano — código 1000000: soma dos isómeros cis e trans e do oxiclordano, expressa em clordano
 
@@ -52,15 +54,17 @@ Canfecloro — código 1000000: soma dos três compostos indicadores Parlar n.º
 
 > Fluroxipir — código 1000000: fluroxipir
 
+> **Folpete (R)**: A definição de resíduo para efeitos de controlo do cumprimento para os seguintes códigos é «a soma de captana e folpete»: 0130000; 0152000; 0153010; 0153030; 0154030; 0154040; 0231010; 0260010; 0260020;
+
 > Iprodiona — código 1000000: soma de vinclozolina, iprodiona, procimidona e de todos os metabolitos que contenham a fracção 3,5-dicloroanilina, expressa em 3,5-dicloroanilina
 
-> Cresoxime-metilo — código1010000: 490M1, expresso em cresoxime-metilo produtos lácteos: 490M9, expresso em cresoxime-metilo
+> Cresoxime-metilo - código 1010000: 490M1, expresso em cresoxime-metilo
 
-> Cresoxime-metilo — código 1020000: 490M9, expresso em cresoxime-metilo
+> Cresoxime-metilo - código 1020000: 490M9, expresso em cresoxime-metilo
 
-Metabolito 490M1 = ácido 2-metoxi-imino-2-[2-(o-toliloximetil)fenil]acético. Metabolito 490M9 = ácido 2-[2-(4-hidroxi-2-metilfenoximetil)fenil]-2-metoxi-iminoacético
+> Metabolito 490M1 = ácido 2-metoxi-imino-2-[2-(o-toliloximetil)fenil]acético. Metabolito 490M9 = ácido 2-[2-(4-hidroxi-2-metilfenoximetil)fenil]-2-metoxi-iminoacético
 
-> Lambda-cialotrina — código 1000000: lambda-cialotrina, incluindo outras misturas de isómeros constituintes (soma dos isómeros)
+> Lambda-cialotrina - código 1000000 exceto 1040000: lambda-cialotrina, incluindo outras misturas de isómeros constituintes (soma dos isómeros)
 
 > Hidrazida maleica — código 1020000: hidrazida maleica e seus conjugados, expressos em hidrazida maleica
 
@@ -74,7 +78,7 @@ Metabolito 490M1 = ácido 2-metoxi-imino-2-[2-(o-toliloximetil)fenil]acético. M
 
 > Fenemedifame — código 1000000: fenemedifame (N-(3-hidroxifenil)carbamato de metilo) (MHPC), expresso em fenemedifame
 
-> Procimidona — código 1000000: vinclozolina, iprodiona, procimidona, soma dos compostos e de todos os metabolitos que contenham a fracção 3,5-dicloroanilina, expressa em 3,5-dicloroanilina
+> Procimidona - código 1000000:: vinclozolina, iprodiona, procimidona, soma dos compostos e de todos os metabolitos que contenham a fracção 3,5-dicloroanilina, expressa em 3,5-dicloroanilina
 
 > Propizamida — código 1000000: soma da propizamida e de todos os metabolitos que contenham a fracção ácido 3,5-diclorobenzóico, expressa em propizamida
 
@@ -83,5 +87,7 @@ Metabolito 490M1 = ácido 2-metoxi-imino-2-[2-(o-toliloximetil)fenil]acético. M
 > Tiofanato-metilo — código 1000000: carbendazime e tiofanato-metilo, expressos em carbendazime
 
 > Tolilfluanida — código 1000000: tolilfluanida analisada como dimetilaminossulfotoluidida e expressa em tolilfluanida
+
+> Trifloxistrobina - cod 1000000: Soma da trifloxistrobina e do seu metabolito ácido (E, E)-metoxi-imino- {2-[1-(3-trifluorometil-fenil)-etilidenoamino-oximetil]-fenil}-acético (CGA 321113)
 
 > Vinclozolina — código 1000000: vinclozolina, iprodiona, procimidona, soma dos compostos e de todos os metabolitos que contenham a fracção 3,5-dicloroanilina, expressa em 3,5-dicloroanilina

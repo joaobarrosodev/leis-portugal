@@ -198,4 +198,8 @@
 
 [Lista de substâncias activas de produtos fitofarmacêuticos avaliadas no âmbito da Directiva 91/414/CEE, para as quais não são exigidos LMR, referidas no n.º 1 do artigo 5.º](anexo-iv/lista-de-substancias-activas-de-produtos-fitofarmaceuticos-a.md)
 
+## ANEXO V
+
+[Lista dos valores por defeito a que se refere o artigo 18.º, n.º 1, alínea b)](anexo-v/lista-dos-valores-por-defeito-a-que-se-refere-o-artigo-18-o.md)
+
 [ANEXO VII](anexo-vii/anexo.md)
