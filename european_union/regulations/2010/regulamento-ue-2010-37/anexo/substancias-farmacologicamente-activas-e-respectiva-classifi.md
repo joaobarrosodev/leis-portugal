@@ -129,7 +129,9 @@
 | Bronopol | NÃO SE APLICA | Peixes de barbatana | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Brotizolam | NÃO SE APLICA | Bovinos | LMR não exigido | NÃO SE APLICA | Exclusivamente para utilizações terapêuticas | NENHUMA ENTRADA |
 | Buserelina | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
-| Butafosfano | NÃO SE APLICA | Bovinos | LMR não exigido | NÃO SE APLICA | Exclusivamente por via endovenosa | NENHUMA ENTRADA |
+| [▼M33](http://publications.europa.eu/resource/celex/32014R0020) |  |  |  |  |  |  |
+| Butafosfano | NÃO APLICÁVEL | Todos os mamíferos destinados à produção de alimentos | LMR não exigido | NÃO APLICÁVEL | NENHUMA ENTRADA | Trato digestivo e metabolismo/sais minerais |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | *n*-Butano | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | *n*-Butanol | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | A utilizar como excipiente | NENHUMA ENTRADA |
 | Butóxido de piperonilo | NÃO SE APLICA | Bovinos, ovinos, caprinos, equídeos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso tópico | NENHUMA ENTRADA |
@@ -218,6 +220,9 @@
 | Clormadinona | Clormadinona | Bovinos | 4 μg/kg 2 μg/kg 2,5 μg/kg | Tecido adiposo Fígado Leite | Exclusivamente para utilização zootécnica | Agentes que actuam sobre o sistema reprodutor |
 | Clorocresol | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Clorofenamina |  | Todos os mamíferos destinados à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
+| [▼M32](http://publications.europa.eu/resource/celex/32014R0019) |  |  |  |  |  |  |
+| Clorofórmio | NÃO APLICÁVEL | Todos os mamíferos destinados à produção de alimentos | LMR não exigido | NÃO APLICÁVEL | A ser utilizado apenas como excipiente em vacinas e apenas em concentrações não superiores a 1 % p/v e o número total de doses não pode ser superior a 20 mg por animal. | NENHUMA ENTRADA |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Clorotetraciclina | Soma do princípio activo e do seu 4-epímero | Todas as espécies destinadas à produção de alimentos | 100 μg/kg 300 μg/kg 600 μg/kg 100 μg/kg 200 μg/kg | Músculo Fígado Rim Leite Ovos | No tocante aos peixes de barbatana, o LMR para músculo refere-se a «músculo e pele em proporções naturais». Os LMR para fígado e rim não se aplicam aos peixes de barbatana. | Agentes anti-infecciosos/antibióticos |
 | [▼M19](http://publications.europa.eu/resource/celex/32012R0466) |  |  |  |  |  |  |
 | Clorsulon | Clorsulon | Bovinos | 35 μg/kg | Músculo |  | Agentes antiparasitários/Agentes ativos contra os endoparasitas |
@@ -267,11 +272,15 @@
 | Dexpantenol | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Diazinão | Diazinão | Bovinos, ovinos, caprinos, suínos | 20 μg/kg 700 μg/kg 20 μg/kg 20 μg/kg | Músculo Tecido adiposo Fígado Rim | No tocante aos suínos, o LMR para tecido adiposo refere-se a «pele e tecido adiposo em proporções naturais» | Agentes antiparasitários/Agentes activos contra os ectoparasitas |
 | Bovinos, ovinos, caprinos | 20 μg/kg | Leite |  |  |  |  |
-| [▼M24](http://publications.europa.eu/resource/celex/32013R0115) |  |  |  |  |  |  |
-| Diclazuril | NÃO APLICÁVEL | Todos os ruminantes, suínos | LMR não exigido | NÃO APLICÁVEL | Apenas para utilização oral. | NENHUMA ENTRADA |
-| Aves de capoeira | 500 μg/kg | Músculo | Não utilizar em animais produtores de ovos para consumo humano | Agentes antiparasitários/Agentes ativos contra os protozoários |  |  |
+| [▼M31](http://publications.europa.eu/resource/celex/32013R1235) |  |  |  |  |  |  |
+| Diclazuril | NÃO APLICÁVEL | Todos os ruminantes, suínos | LMR não exigido | NÃO APLICÁVEL | Apenas para utilização oral | NENHUMA ENTRADA |
+| Diclazuril | Aves de capoeira | 500 μg/kg | Músculo | Não utilizar em animais produtores de ovos para consumo humano | Agentes antiparasitários/Agentes ativos contra os protozoários |  |
 | 500 μg/kg | Pele e tecido adiposo em proporções normais |  |  |  |  |  |
 | 1 500 μg/kg | Fígado |  |  |  |  |  |
+| 1 000 μg/kg | Rim |  |  |  |  |  |
+| Coelhos | 150 μg/kg | Músculo |  |  |  |  |
+| 300 μg/kg | Tecido adiposo |  |  |  |  |  |
+| 2 500 μg/kg | Fígado |  |  |  |  |  |
 | 1 000 μg/kg | Rim |  |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Diclofenac | Diclofenac | Bovinos | 5 μg/kg 1 μg/kg 5 μg/kg 10 μg/kg 0,1 μg/kg | Músculo Tecido adiposo Fígado Rim Leite | No tocante aos suínos, o LMR para tecido adiposo refere-se a «pele e tecido adiposo em proporções naturais». | Agentes anti-inflamatórios/Agentes anti-inflamatórios não esteróides |
@@ -855,26 +864,18 @@
 | Vitamina D | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Vitamina E | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 
-Substância farmacologicamente activa LMR
-
-*Aristolochia spp*. e suas preparações Não é possível estabelecer um LMR
-
-Cloranfenicol Não é possível estabelecer um LMR
-
-Clorofórmio Não é possível estabelecer um LMR
-
-Clorpromazina Não é possível estabelecer um LMR
-
-Colchicina Não é possível estabelecer um LMR
-
-Dapsona Não é possível estabelecer um LMR
-
-Dimetridazol Não é possível estabelecer um LMR
-
-Metronidazol Não é possível estabelecer um LMR
-
-Nitrofuranos (incluindo furazolidona) Não é possível estabelecer um LMR
-
-Ronidazol Não é possível estabelecer um LMR
+| Substância farmacologicamente activa | LMR |
+| --- | --- |
+| *Aristolochia spp*. e suas preparações | Não é possível estabelecer um LMR |
+| Cloranfenicol | Não é possível estabelecer um LMR |
+| [▼M32](http://publications.europa.eu/resource/celex/32014R0019) ————— |  |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |
+| Clorpromazina | Não é possível estabelecer um LMR |
+| Colchicina | Não é possível estabelecer um LMR |
+| Dapsona | Não é possível estabelecer um LMR |
+| Dimetridazol | Não é possível estabelecer um LMR |
+| Metronidazol | Não é possível estabelecer um LMR |
+| Nitrofuranos (incluindo furazolidona) | Não é possível estabelecer um LMR |
+| Ronidazol | Não é possível estabelecer um LMR |
 
 ---
