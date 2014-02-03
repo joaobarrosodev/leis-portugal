@@ -42,4 +42,6 @@
 
 [Artigo 15.º — Produção de efeitos](artigo-0015.md)
 
+[Anexo I](anexo-i/anexo.md)
+
 [Assinatura](anexo-i/assinatura.md)
