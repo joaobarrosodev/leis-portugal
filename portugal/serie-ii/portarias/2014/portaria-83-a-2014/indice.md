@@ -1,0 +1,9 @@
+# Portaria n.º 83-A/2014
+
+[preambulo](preambulo.md)
+
+[Artigo 1.º](artigo-0001.md)
+
+[Artigo 2.º](artigo-0002.md)
+
+[Artigo 3.º](artigo-0003.md)
