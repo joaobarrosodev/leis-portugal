@@ -6,4 +6,6 @@
 
 [Artigo 2.º — Entrada em vigor](artigo-0002.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — REGULAMENTO DE DESEMPENHO ENERGÉTICO DOS EDIFÍCIOS DE COMÉRCIO E SERVIÇOS (RECS)](anexo/anexo.md)

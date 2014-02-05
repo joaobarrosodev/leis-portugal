@@ -170,7 +170,7 @@ b) Ao próprio edifício e em função do tipo de materiais usados na construç�
 
 (ver documento original)
 
-3 - Para efeitos do número anterior, o requisito de caudal de ar novo deve ser calculado através da seguinte expressão:
+4 - Para efeitos do número anterior, o requisito de caudal de ar novo deve ser calculado através da seguinte expressão:
 
 (ver documento original)
 
@@ -334,4 +334,4 @@ Tabela I.12 - Condições específicas para verificação da conformidade de fun
 
 2 - As análises microbiológicas (fungos, bactérias e legionella) devem ser realizadas por laboratórios acreditados ou por quaisquer laboratórios que participem anualmente em Ensaios de Comparação Interlaboratorial (ECI) organizados pelas entidades nacionais reconhecidas para o efeito.
 
-> Nota: [Artigo 45.º, Decreto-Lei n.º 101-D/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704) A presente Portaria encontra-se revogada, na sua redação atual, salvo o disposto no n.º 1 do ponto 4.1., do n.º 1 do ponto 4.2. e no n.º 2 do ponto 4.3. do presente anexo, no respeitante a Legionella;
+> Retificado pelo/a [Declaração de Retificação n.º 2/2014 - Diário da República n.º 22/2014, Série I de 2014-01-31](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/2-2014-570721), em vigor a partir de 2014-02-05
