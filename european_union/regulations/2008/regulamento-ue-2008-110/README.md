@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-02-26 | REGULAMENTO (UE) N. o 164/2012 |
 | 2013-07-01 | ►A1 |
 | 2013-11-01 | REGULAMENTO (UE) N. o 1065/2013 |
+| 2014-02-07 | REGULAMENTO (UE) N. o 97/2014 e mais 1 ato |

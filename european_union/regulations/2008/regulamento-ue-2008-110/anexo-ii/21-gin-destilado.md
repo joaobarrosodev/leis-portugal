@@ -9,3 +9,5 @@ ii) a mistura do produto dessa destilação com álcool etílico de origem agrí
 b) O título alcoométrico volúmico mínimo do *gin* destilado é de 37,5 %;
 
 c) O *gin* obtido unicamente por adição de essências ou aromas ao álcool etílico de origem agrícola não é considerado *gin* destilado.
+
+d) Se não forem adicionados ao produto edulcorantes cujo teor de açúcares represente mais de 0,1 gramas por litro no produto final, o termo «*gin* destilado» pode ser acompanhado do termo «*dry*».

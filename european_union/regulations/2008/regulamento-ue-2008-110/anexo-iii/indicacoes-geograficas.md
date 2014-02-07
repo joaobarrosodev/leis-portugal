@@ -13,9 +13,12 @@
 |  | *Ron de Málaga* | Espanha |
 |  | *Ron de Granada* | Espanha |
 |  | *Rum da Madeira* | Portugal |
+| [▼M4](http://publications.europa.eu/resource/celex/32014R0097) |  |  |
+|  | *Ron de Guatemala* | Guatemala |
+| [▼B](http://publications.europa.eu/resource/celex/32008R0110) |  |  |
 | 2. *Whisky/Whiskey* |  |  |
 |  | *Scotch Whisky* | Reino Unido (Escócia) |
-|  | *Irish Whiskey/Uisce Beatha Eireannach/Irish Whisky* [(^1^)](http://publications.europa.eu/resource/cellar/62664cb5-b40e-11e3-86f9-01aa75ed71a1.0018.03/DOC_1#E0023) | Irlanda |
+|  | *Irish Whiskey/Uisce Beatha Eireannach/Irish Whisky* [(^1^)](http://publications.europa.eu/resource/cellar/fb5dcda1-dd44-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#E0023) | Irlanda |
 |  | *Whisky español* | Espanha |
 |  | *Whisky breton/Whisky de Bretagne* | França |
 |  | *Whisky alsacien/Whisky d'Alsace* | França |
@@ -186,6 +189,9 @@
 |  | *Szabolcsi Almapálinka* | Hungria |
 |  | *Gönci Barackpálinka* | Hungria |
 |  | *Pálinka* | Hungria, Áustria (no que diz respeito às aguardentes de alperce, só as produzidas nos seguintes Estados Federados: Baixa Áustria, Burgenland, Steiermark e Viena) |
+| [▼M5](http://publications.europa.eu/resource/celex/32014R0098) |  |  |
+|  | *Újfehértói meggypálinka* | Hungria |
+| [▼B](http://publications.europa.eu/resource/celex/32008R0110) |  |  |
 |  | *Bošácka slivovica* | Eslováquia |
 |  | *Brinjevec* | Eslovénia |
 |  | *Dolenjski sadjevec* | Eslovénia |
@@ -212,7 +218,7 @@
 |  | Hrvatska stara šljivovica | Croácia |
 |  | Slavonska šljivovica | Croácia |
 | [▼M3](http://publications.europa.eu/resource/celex/32013R1065) |  |  |
-|  | *Pisco* [(^4^)](http://publications.europa.eu/resource/cellar/62664cb5-b40e-11e3-86f9-01aa75ed71a1.0018.03/DOC_1#E0026) | Peru |
+|  | *Pisco* [(^4^)](http://publications.europa.eu/resource/cellar/fb5dcda1-dd44-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#E0026) | Peru |
 | [▼B](http://publications.europa.eu/resource/celex/32008R0110) |  |  |
 | 10. Aguardentes de sidra e de perada |  |  |
 |  | *Calvados* | França |
@@ -226,7 +232,7 @@
 |  | *Aguardiente de sidra de Asturias* | Espanha |
 |  | *Eau-de-vie de poiré du Maine* | França |
 | [▼M2](http://publications.europa.eu/resource/celex/32012R0164) |  |  |
-|  | *Somerset Cider Brandy* [(^2^)](http://publications.europa.eu/resource/cellar/62664cb5-b40e-11e3-86f9-01aa75ed71a1.0018.03/DOC_1#E0024) | Reino Unido |
+|  | *Somerset Cider Brandy* [(^2^)](http://publications.europa.eu/resource/cellar/fb5dcda1-dd44-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#E0024) | Reino Unido |
 | [▼B](http://publications.europa.eu/resource/celex/32008R0110) |  |  |
 | 15. Vodka |  |  |
 |  | *Svensk Vodka/Swedish Vodka* | Suécia |
@@ -294,6 +300,8 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32012R0164) |  |  |
 | 31. Vodka Aromatizado |  |  |
 |  | Vodka à base de ervas da planície da Podláquia do Norte aromatizado com um extrato de «erva de bisonte»/*Wódka ziołowa z Niziny Północnopodlaskiej aromatyzowana ekstraktem z trawy żubrowej* | Polónia |
+| [▼M5](http://publications.europa.eu/resource/celex/32014R0098) |  |  |
+|  | *Polska Wódka*/*Polish Vodka* [(^5^)](http://publications.europa.eu/resource/cellar/fb5dcda1-dd44-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#E0027) *Originali lietuviška degtinė*/*Original Lithuanian vodka* [(^5^)](http://publications.europa.eu/resource/cellar/fb5dcda1-dd44-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#E0027) | Polónia Lituânia |
 | [▼B](http://publications.europa.eu/resource/celex/32008R0110) |  |  |
 | 32. Licor |  |  |
 |  | *Berliner Kümmel* | Alemanha |
@@ -302,7 +310,7 @@
 |  | *Chiemseer Klosterlikör* | Alemanha |
 |  | *Bayerischer Kräuterlikör* | Alemanha |
 | [▼M2](http://publications.europa.eu/resource/celex/32012R0164) |  |  |
-|  | *Irish Cream* [(^3^)](http://publications.europa.eu/resource/cellar/62664cb5-b40e-11e3-86f9-01aa75ed71a1.0018.03/DOC_1#E0025) | Irlanda |
+|  | *Irish Cream* [(^3^)](http://publications.europa.eu/resource/cellar/fb5dcda1-dd44-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#E0025) | Irlanda |
 | [▼B](http://publications.europa.eu/resource/celex/32008R0110) |  |  |
 |  | *Palo de Mallorca* | Espanha |
 |  | *Ginjinha portuguesa* | Portugal |
@@ -381,6 +389,6 @@
 |  | *Trauktinė Dainava* | Lituânia |
 | [▼A1](http://publications.europa.eu/resource/celex/12012J) |  |  |
 |  | Hrvatska travarica | Croácia |
-| (^1^)A indicação geográfica *Irish Whiskey/Uisce Beatha Eireannach/Irish Whisky* abrange o *whisky/whiskey* produzido na Irlanda e na Irlanda do Norte. (^2^)A indicação geográfica «Somerset Cider Brandy» tem de ser acompanhada pela denominação de venda «cider spirit». (^3^)A indicação geográfica «Irish Cream» abrange o licor correspondente produzido na Irlanda e na Irlanda do Norte. (^4^)A proteção da indicação geográfica «Pisco» ao abrigo do presente regulamento não prejudica a utilização da denominação «Pisco» para os produtos originários do Chile protegidos pelo Acordo de Associação entre a União e o Chile, de 2002. |  |  |
+| (^1^)A indicação geográfica *Irish Whiskey/Uisce Beatha Eireannach/Irish Whisky* abrange o *whisky/whiskey* produzido na Irlanda e na Irlanda do Norte. (^2^)A indicação geográfica «Somerset Cider Brandy» tem de ser acompanhada pela denominação de venda «cider spirit». (^3^)A indicação geográfica «Irish Cream» abrange o licor correspondente produzido na Irlanda e na Irlanda do Norte. (^4^)A proteção da indicação geográfica «Pisco» ao abrigo do presente regulamento não prejudica a utilização da denominação «Pisco» para os produtos originários do Chile protegidos pelo Acordo de Associação entre a União e o Chile, de 2002. (^5^)A denominação de venda «vodka aromatizado» é obrigatória no rótulo do produto. O termo «aromatizado» pode ser substituído pela designação do aroma predominante. |  |  |
 
 ---
