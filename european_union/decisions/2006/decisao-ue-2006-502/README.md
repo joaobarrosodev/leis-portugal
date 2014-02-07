@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2011-03-22 | Decisão da Comissão de 21 de Março de 2011 |
 | 2012-01-31 | DECISÃO DE EXECUÇÃO DA COMISSÃO de 27 de janeiro de 2012 |
 | 2013-03-05 | DECISÃO DE EXECUÇÃO DA COMISSÃO de 1 de março de 2013 |
+| 2014-02-07 | DECISÃO DE EXECUÇÃO DA COMISSÃO de 5 de fevereiro de 2014 |
