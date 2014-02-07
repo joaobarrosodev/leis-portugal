@@ -43,3 +43,7 @@ Manter de 20 m em 20 m uma faixa, sem mobilização do solo ou, quando mobilizad
 16 - Em parceria com as autoridades competentes - autarquias, direcções regionais do ambiente, Instituto dos Resíduos -, proceder à remoção dos depósitos de entulhos e outros resíduos.
 
 (nota 1) Baseiam-se em objectivos ambientais que decorrem dos critérios de gestão florestal sustentável (GFS) aprovados no âmbito da Resolução L 2 da III Conferência Ministerial para a Protecção das Florestas (Lisboa, 1998).
+
+> Nota: [Artigo 13.º, Portaria n.º 32/2014 - Diário da República n.º 26/2014, Série I de 2014-02-06](https://diariodarepublica.pt/dr/detalhe/portaria/32-2014-570751) A revogação do presente anexo, produz efeitos a partir da: a) Campanha de 2013, para os projetos em curso aprovados no âmbito da intervenção «Florestação de terras agrícolas» do RURIS; b) Campanha de 2014, para os projetos em curso aprovados no âmbito das medidas florestais na agricultura instituídas pelo Regulamento (CEE) n.º 2080/92, do Conselho, de 30 de junho, e das medidas florestais nas explorações agrícolas do Regulamento (CEE) n.º 2328/91, do Conselho, de 15 de julho.
+
+> Revogado pelo/a Artigo 12.º do/a [Portaria n.º 32/2014 - Diário da República n.º 26/2014, Série I de 2014-02-06](https://diariodarepublica.pt/dr/detalhe/portaria/32-2014-570751), em vigor a partir de 2014-02-07.

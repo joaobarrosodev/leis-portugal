@@ -2,7 +2,7 @@
 
 1 - Na execução do projecto, constituem, nomeadamente, obrigações dos beneficiários:
 
-a) Cumprir as boas práticas florestais previstas no anexo IX, sem prejuízo do cumprimento de outras obrigações de natureza ambiental impostas por lei;
+a) [Revogada.]
 
 b) Respeitar os objectivos específicos do projecto;
 
@@ -37,6 +37,10 @@ b) Respeitar integralmente os requisitos de concessão da ajuda.
 5 - As densidades mínimas constantes do anexo VII em situações que assegurem a viabilidade do projecto podem ser excepcionadas por despacho do Ministro da Agricultura, Desenvolvimento Rural e Pescas.
 
 6 - Após o período mínimo de 10 anos referido na alínea c) do n.º 1, o beneficiário pode prescindir dos prémios por perda de rendimento e solicitar a desvinculação do cumprimento das obrigações emergentes da concessão do apoio, mediante requerimento dirigido ao Instituto de Financiamento da Agricultura e Pescas, I. P., devidamente justificado, cujo deferimento depende, designadamente, da confirmação da regularidade do projeto de investimento pelas entidades competentes.
+
+> Nota: [Artigo 13.º, Portaria n.º 32/2014 - Diário da República n.º 26/2014, Série I de 2014-02-06](https://diariodarepublica.pt/dr/detalhe/portaria/32-2014-570751) A alteração ao presente artigo, produz efeitos a partir da: a) Campanha de 2013, para os projetos em curso aprovados no âmbito da intervenção «Florestação de terras agrícolas» do RURIS; b) Campanha de 2014, para os projetos em curso aprovados no âmbito das medidas florestais na agricultura instituídas pelo Regulamento (CEE) n.º 2080/92, do Conselho, de 30 de junho, e das medidas florestais nas explorações agrícolas do Regulamento (CEE) n.º 2328/91, do Conselho, de 15 de julho.
+
+> Alterado pelo/a Artigo 12.º do/a [Portaria n.º 32/2014 - Diário da República n.º 26/2014, Série I de 2014-02-06](https://diariodarepublica.pt/dr/detalhe/portaria/32-2014-570751), em vigor a partir de 2014-02-07.
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 301/2012 - Diário da República n.º 191/2012, Série I de 2012-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/301-2012-175811), em vigor a partir de 2012-10-03.
 
