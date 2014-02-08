@@ -10,4 +10,8 @@ c) No exercício das suas funções praticarem actos manifestamente ofensivos da
 
 d) Manifestarem comprovada incompetência ou falta de idoneidade moral para o exercício de funções;
 
-e) Violarem segredo profissional ou cometerem inconfidências de que resultem prejuízos materiais e morais para o corpo de bombeiros, associação humanitária que o detém ou para terceiros.
+e) Violarem segredo profissional ou cometerem inconfidências de que resultem prejuízos materiais e morais para o corpo de bombeiros, associação humanitária que o detém ou para terceiros;
+
+f) No mesmo ano civil, deem três faltas seguidas ou seis interpoladas, sem justificação, a serviços operacionais para os quais estejam escalados.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 32-B/2014 - Diário da República n.º 27/2014, 3º Suplemento, Série I de 2014-02-07](https://diariodarepublica.pt/dr/detalhe/portaria/32-b-2014-660356), em vigor a partir de 2014-02-08

@@ -2,6 +2,10 @@
 
 [Diploma](preambulo.md)
 
+[Assinatura](assinatura.md)
+
+## Anexo — Regulamento Disciplinar dos Bombeiros Voluntários
+
 [Artigo 1.º — Âmbito de aplicação](anexo/artigo-0001.md)
 
 [Artigo 2.º — Responsabilidade disciplinar](anexo/artigo-0002.md)
