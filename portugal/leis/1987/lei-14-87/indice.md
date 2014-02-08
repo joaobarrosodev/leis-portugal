@@ -38,6 +38,10 @@
 
 [Artigo 14.º-B — Voto múltiplo](artigo-0014-b.md)
 
+[Artigo 14.º-C — Falsas declarações](artigo-0014-c.md)
+
+[Artigo 14.º-D — Verificação de elegibilidade de cidadão português](artigo-0014-d.md)
+
 [Artigo 15.º — Duração transitória do mandato](artigo-0015.md)
 
 [Artigo 16.º — Comissão Nacional de Eleições](artigo-0016.md)
