@@ -4,7 +4,7 @@
 | --- | --- | --- | --- |
 | 1 | Anos | Numérico 2 | 05 |
 | 2 | Identificador do Estado Membro em que o e-AD foi apresentado em primeiro lugar | Alfabético 2 | ES |
-| 3 | Código específico, atribuído a nível nacional | Alfanumérico 16 | 7R19YTE17UIC8J45 |
+| 3 | Código específico, atribuído a nível nacional | [**►M3**](http://publications.europa.eu/resource/celex/32014R0076) Alfanumérico 16 (dígitos e letras maiúsculas)**◄** | 7R19YTE17UIC8J45 |
 | 4 | Dígito de controlo | Numérico 1 | 9 |
 
 O campo 1 é composto pelos dois últimos dígitos do ano de aceitação formal da circulação.

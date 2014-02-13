@@ -2,7 +2,7 @@
 
 | EPC | CAT | UNIDADE | Descrição | A | P | D |
 | --- | --- | --- | --- | --- | --- | --- |
-| T200 | T | 4 | Cigarros, tal como definidos no n.º 1 do artigo 4.º e no n.º 2 do artigo 7.º da Directiva 95/59/CE [(^1^)](http://publications.europa.eu/resource/cellar/76bf7f7a-b40e-11e3-86f9-01aa75ed71a1.0018.03/DOC_1#E0013) | N | N | N |
+| T200 | T | 4 | Cigarros, tal como definidos no n.º 1 do artigo 4.º e no n.º 2 do artigo 7.º da Directiva 95/59/CE [(^1^)](http://publications.europa.eu/resource/cellar/809aa855-afb6-4a8b-8d6d-99896f347c95.0018.02/DOC_1#E0013) | N | N | N |
 | T300 | T | 4 | Charutos e cigarrilhas, tal como definidos no artigo 3.º e no n.º 1 do artigo 7.º da Directiva 95/59/CE | N | N | N |
 | T400 | T | 1 | Tabaco de corte fino destinado a cigarros de enrolar, conforme definidos no artigo 6.º da Directiva 95/59/CE | N | N | N |
 | T500 | T | 1 | Restantes tabacos de fumar, tal como definidos no artigo 5.º e no n.º 2 do artigo 7.º da Directiva 95/59/CE | N | N | N |
@@ -14,7 +14,7 @@
 | S300 | S | 3 | Álcool etílico, tal como definido no primeiro travessão do artigo 20.º da Directiva 92/83/CEE, classificado nos códigos NC 2207 e 2208, com excepção das bebidas espirituosas (S200) | S | N | N |
 | S400 | S | 3 | Álcool parcialmente desnaturado, na acepção do artigo 20.º da Directiva 92/83/CEE, tratando se de álcool que foi desnaturado mas ainda não satisfaz as condições para beneficiar da isenção prevista no n.º 1, alíneas a) ou b), do artigo 27.º dessa directiva, com excepção das bebidas espirituosas (S200) e do álcool parcialmente desnaturado (S400) | S | N | N |
 | S500 | S | 3 | Produtos que contenham álcool etílico, tal como definidos no primeiro travessão do artigo 20.º da Directiva 92/83/CEE, classificado nos códigos NC que não os códigos 2207 e 2208 | S | N | N |
-| E200 | E | 2 | Óleos vegetais e animais – Produtos abrangidos pelos códigos NC 1507 a 1518, quando destinados a serem utilizados como carburante ou combustível de aquecimento [n.º 1, alínea a), do artigo 20.º da Directiva 2003/96/CE do Conselho [(^2^)](http://publications.europa.eu/resource/cellar/76bf7f7a-b40e-11e3-86f9-01aa75ed71a1.0018.03/DOC_1#E0014)] | N | N | S |
+| E200 | E | 2 | Óleos vegetais e animais – Produtos abrangidos pelos códigos NC 1507 a 1518, quando destinados a serem utilizados como carburante ou combustível de aquecimento [n.º 1, alínea a), do artigo 20.º da Directiva 2003/96/CE do Conselho [(^2^)](http://publications.europa.eu/resource/cellar/809aa855-afb6-4a8b-8d6d-99896f347c95.0018.02/DOC_1#E0014)] | N | N | S |
 | E300 | E | 2 | Óleos minerais (produtos energéticos) Produtos abrangidos pelos códigos NC 2707 10, 2707 20, 2707 30 e 2707 50 [n.º 1, alínea b), do artigo 20.º da Directiva 2003/96/CE] | N | N | S |
 | E410 | E | 2 | Gasolina com chumbo abrangida pelos códigos NC 2710 11 31, 2710 11 51 e 2710 11 59 [n.º 1, alínea c), do artigo 20.º da Directiva 2003/96/CE] | N | N | S |
 | E420 | E | 2 | Gasolina sem chumbo abrangida pelos códigos NC 2710 11 31, 2710 11 41, 2710 11 45 e 2710 11 49 [n.º 1, alínea c), do artigo 20.º da Directiva 2003/96/CE] | N | N | S |
