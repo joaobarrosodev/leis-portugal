@@ -5,7 +5,7 @@
 | E 170 | Carbonato de cálcio | *quantum satis* |
 | E 260 | Ácido acético | *quantum satis* |
 | [▼M20](http://publications.europa.eu/resource/celex/32013R0025) |  |  |
-| E 261 | Acetatos de potássio [(^4^)](http://publications.europa.eu/resource/cellar/65adeea3-f8e7-4342-a572-636c18c9a2e2.0018.02/DOC_1#E0053) | *quantum satis* |
+| E 261 | Acetatos de potássio [(^4^)](http://publications.europa.eu/resource/cellar/07de0ae0-dd6e-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#E0053) | *quantum satis* |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |
 | E 262 | Acetatos de sódio | *quantum satis* |
 | E 263 | Acetato de cálcio | *quantum satis* |
@@ -37,24 +37,24 @@
 | E 352 | Malatos de cálcio | *quantum satis* |
 | E 354 | Tartarato de cálcio | *quantum satis* |
 | E 380 | Citrato triamónico | *quantum satis* |
-| E 400 | Ácido algínico | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/65adeea3-f8e7-4342-a572-636c18c9a2e2.0018.02/DOC_1#E0050) |
-| E 401 | Alginato de sódio | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/65adeea3-f8e7-4342-a572-636c18c9a2e2.0018.02/DOC_1#E0050) |
-| E 402 | Alginato de potássio | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/65adeea3-f8e7-4342-a572-636c18c9a2e2.0018.02/DOC_1#E0050) |
-| E 403 | Alginato de amónio | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/65adeea3-f8e7-4342-a572-636c18c9a2e2.0018.02/DOC_1#E0050) |
-| E 404 | Alginato de cálcio | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/65adeea3-f8e7-4342-a572-636c18c9a2e2.0018.02/DOC_1#E0050) |
-| E 406 | Ágar-ágar | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/65adeea3-f8e7-4342-a572-636c18c9a2e2.0018.02/DOC_1#E0050) |
-| E 407 | Carragenina | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/65adeea3-f8e7-4342-a572-636c18c9a2e2.0018.02/DOC_1#E0050) |
-| E 407a | Algas *Eucheuma* transformadas | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/65adeea3-f8e7-4342-a572-636c18c9a2e2.0018.02/DOC_1#E0050) |
-| E 410 | Farinha de sementes de alfarroba (goma de alfarroba) | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/65adeea3-f8e7-4342-a572-636c18c9a2e2.0018.02/DOC_1#E0050) [(^2^)](http://publications.europa.eu/resource/cellar/65adeea3-f8e7-4342-a572-636c18c9a2e2.0018.02/DOC_1#E0051) |
-| E 412 | Goma de guar | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/65adeea3-f8e7-4342-a572-636c18c9a2e2.0018.02/DOC_1#E0050) [(^2^)](http://publications.europa.eu/resource/cellar/65adeea3-f8e7-4342-a572-636c18c9a2e2.0018.02/DOC_1#E0051) |
-| E 413 | Goma adragante | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/65adeea3-f8e7-4342-a572-636c18c9a2e2.0018.02/DOC_1#E0050) |
-| E 414 | Goma arábica (goma de acácia) | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/65adeea3-f8e7-4342-a572-636c18c9a2e2.0018.02/DOC_1#E0050) |
-| E 415 | Goma xantana | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/65adeea3-f8e7-4342-a572-636c18c9a2e2.0018.02/DOC_1#E0050) [(^2^)](http://publications.europa.eu/resource/cellar/65adeea3-f8e7-4342-a572-636c18c9a2e2.0018.02/DOC_1#E0051) |
-| E 417 | Goma de tara | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/65adeea3-f8e7-4342-a572-636c18c9a2e2.0018.02/DOC_1#E0050) [(^2^)](http://publications.europa.eu/resource/cellar/65adeea3-f8e7-4342-a572-636c18c9a2e2.0018.02/DOC_1#E0051) |
-| E 418 | Goma gelana | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/65adeea3-f8e7-4342-a572-636c18c9a2e2.0018.02/DOC_1#E0050) |
+| E 400 | Ácido algínico | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/07de0ae0-dd6e-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#E0050) |
+| E 401 | Alginato de sódio | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/07de0ae0-dd6e-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#E0050) |
+| E 402 | Alginato de potássio | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/07de0ae0-dd6e-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#E0050) |
+| E 403 | Alginato de amónio | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/07de0ae0-dd6e-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#E0050) |
+| E 404 | Alginato de cálcio | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/07de0ae0-dd6e-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#E0050) |
+| E 406 | Ágar-ágar | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/07de0ae0-dd6e-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#E0050) |
+| E 407 | Carragenina | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/07de0ae0-dd6e-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#E0050) |
+| E 407a | Algas *Eucheuma* transformadas | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/07de0ae0-dd6e-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#E0050) |
+| E 410 | Farinha de sementes de alfarroba (goma de alfarroba) | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/07de0ae0-dd6e-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#E0050) [(^2^)](http://publications.europa.eu/resource/cellar/07de0ae0-dd6e-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#E0051) |
+| E 412 | Goma de guar | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/07de0ae0-dd6e-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#E0050) [(^2^)](http://publications.europa.eu/resource/cellar/07de0ae0-dd6e-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#E0051) |
+| E 413 | Goma adragante | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/07de0ae0-dd6e-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#E0050) |
+| E 414 | Goma arábica (goma de acácia) | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/07de0ae0-dd6e-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#E0050) |
+| E 415 | Goma xantana | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/07de0ae0-dd6e-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#E0050) [(^2^)](http://publications.europa.eu/resource/cellar/07de0ae0-dd6e-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#E0051) |
+| E 417 | Goma de tara | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/07de0ae0-dd6e-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#E0050) [(^2^)](http://publications.europa.eu/resource/cellar/07de0ae0-dd6e-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#E0051) |
+| E 418 | Goma gelana | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/07de0ae0-dd6e-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#E0050) |
 | E 422 | Glicerol | *quantum satis* |
-| E 425 | *Konjac* i) Goma de *Konjac* ii) Glucomanano de *Konjac* | 10 g/kg, estreme ou em combinação [(^1^)](http://publications.europa.eu/resource/cellar/65adeea3-f8e7-4342-a572-636c18c9a2e2.0018.02/DOC_1#E0050) [(^3^)](http://publications.europa.eu/resource/cellar/65adeea3-f8e7-4342-a572-636c18c9a2e2.0018.02/DOC_1#E0052) |
-| E 440 | Pectinas | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/65adeea3-f8e7-4342-a572-636c18c9a2e2.0018.02/DOC_1#E0050) |
+| E 425 | *Konjac* i) Goma de *Konjac* ii) Glucomanano de *Konjac* | 10 g/kg, estreme ou em combinação [(^1^)](http://publications.europa.eu/resource/cellar/07de0ae0-dd6e-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#E0050) [(^3^)](http://publications.europa.eu/resource/cellar/07de0ae0-dd6e-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#E0052) |
+| E 440 | Pectinas | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/07de0ae0-dd6e-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#E0050) |
 | E 460 | Celulose | *quantum satis* |
 | E 461 | Metilcelulose | *quantum satis* |
 | E 462 | Etilcelulose | *quantum satis* |

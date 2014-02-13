@@ -759,7 +759,7 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 4 000 | (1) (4) | Unicamente agentes de revestimento para produtos hortícolas |  |
 | [▼M27](http://publications.europa.eu/resource/celex/32013R0738) |  |  |  |  |  |
-| E 392 | Extratos de rosmaninho | 200 | (46) | Apenas sucedâneos de ovas de peixe à base de algas marinhas |  |
+| E 392 | Extratos de [**►C2**](http://publications.europa.eu/resource/celex/32013R0738R%2801%29) alecrim**◄** | 200 | (46) | Apenas sucedâneos de ovas de peixe à base de algas marinhas |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 405 | Alginato de propilenoglicol | 5 000 |  |  |  |
 | [▼M12](http://publications.europa.eu/resource/celex/32012R0583) |  |  |  |  |  |
@@ -1517,7 +1517,7 @@
 | Grupo I | Aditivos |  |  |  |  |
 | E 200-203 | Ácido sórbico – sorbatos | 1 000 | (1) (2) |  |  |
 | [▼M18](http://publications.europa.eu/resource/celex/32012R1149) |  |  |  |  |  |
-| E 392 | Extratos de rosmaninho | 250 | (41) (46) | Unicamente em recheios para massas alimentícias secas recheadas Período de aplicação: A partir de 25 de dezembro de 2012 |  |
+| E 392 | Extratos de [**►C4**](http://publications.europa.eu/resource/celex/32012R1149R%2801%29) alecrim**◄** | 250 | (41) (46) | Unicamente em recheios para massas alimentícias secas recheadas Período de aplicação: A partir de 25 de dezembro de 2012 |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
@@ -1762,8 +1762,8 @@
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 5 000 | (1) (4) |  |  |
 | E 392 | Extractos de rosmaninho | 100 | (46) | Unicamente enchidos secos |  |
 | [▼M26](http://publications.europa.eu/resource/celex/32013R0723) |  |  |  |  |  |
-| E 392 | Extratos de rosmaninho | 15 | (46) | Unicamente carne com um teor de gordura não superior a 10 %, exceto enchidos secos |  |
-| E 392 | Extratos de rosmaninho | 150 | (41) (46) | Unicamente carne com um teor de gordura superior a 10 %, exceto enchidos secos |  |
+| E 392 | Extratos de [**►C5**](http://publications.europa.eu/resource/celex/32013R0723R%2801%29) alecrim**◄** | 15 | (46) | Unicamente carne com um teor de gordura não superior a 10 %, exceto enchidos secos |  |
+| E 392 | Extratos de [**►C5**](http://publications.europa.eu/resource/celex/32013R0723R%2801%29) alecrim**◄** | 150 | (41) (46) | Unicamente carne com um teor de gordura superior a 10 %, exceto enchidos secos |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 392 | Extractos de rosmaninho | 150 | (46) | Unicamente carne desidratada |  |
 | E 553b | Talco | *quantum satis* |  | Tratamento da superfície de enchidos |  |
@@ -1810,8 +1810,8 @@
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 5 000 | (1) (4) | Excepto *foie gras, foie gras entier, blocs de foie gras, libamáj, libamáj egészben, libamáj tömbben* |  |
 | E 385 | Etilenodiaminotetracetato de cálcio dissódico (EDTA de cálcio dissódico) | 250 |  | Unicamente *libamáj, libamáj egészben, libamáj tömbben* |  |
 | [▼M26](http://publications.europa.eu/resource/celex/32013R0723) |  |  |  |  |  |
-| E 392 | Extratos de rosmaninho | 15 | (46) | Unicamente carne com um teor de gordura não superior a 10 %, exceto enchidos secos |  |
-| E 392 | Extratos de rosmaninho | 150 | (41) (46) | Unicamente carne com um teor de gordura superior a 10 %, exceto enchidos secos |  |
+| E 392 | Extratos de [**►C5**](http://publications.europa.eu/resource/celex/32013R0723R%2801%29) alecrim**◄** | 15 | (46) | Unicamente carne com um teor de gordura não superior a 10 %, exceto enchidos secos |  |
+| E 392 | Extratos de [**►C5**](http://publications.europa.eu/resource/celex/32013R0723R%2801%29) alecrim**◄** | 150 | (41) (46) | Unicamente carne com um teor de gordura superior a 10 %, exceto enchidos secos |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 392 | Extractos de rosmaninho | 100 | (46) | Unicamente enchidos secos |  |
 | E 392 | Extractos de rosmaninho | 150 | (46) | Unicamente carne desidratada |  |
@@ -2063,8 +2063,8 @@
 | E 315 | Ácido eritórbico | 1 500 | (9) | Unicamente conservas e semiconservas à base de peixe |  |
 | E 316 | Eritorbato de sódio | 1 500 | (9) | Unicamente conservas e semiconservas à base de peixe |  |
 | [▼M26](http://publications.europa.eu/resource/celex/32013R0723) |  |  |  |  |  |
-| E 392 | Extratos de rosmaninho | 15 | (46) | Unicamente peixe e produtos da pesca, incluindo moluscos e crustáceos, com um teor de gordura não superior a 10 % |  |
-| E 392 | Extratos de rosmaninho | 150 | (41) (46) | Unicamente peixe e produtos da pesca, incluindo moluscos e crustáceos, com um teor de gordura superior a 10 % |  |
+| E 392 | Extratos de [**►C5**](http://publications.europa.eu/resource/celex/32013R0723R%2801%29) alecrim**◄** | 15 | (46) | Unicamente peixe e produtos da pesca, incluindo moluscos e crustáceos, com um teor de gordura não superior a 10 % |  |
+| E 392 | Extratos de [**►C5**](http://publications.europa.eu/resource/celex/32013R0723R%2801%29) alecrim**◄** | 150 | (41) (46) | Unicamente peixe e produtos da pesca, incluindo moluscos e crustáceos, com um teor de gordura superior a 10 % |  |
 | [▼M33](http://publications.europa.eu/resource/celex/32013R1068) |  |  |  |  |  |
 | E 450 | Difosfatos | 5 000 | (4), (79) | Unicamente peixe salgado da família *Gadidae* que tenha sido pré-salgado por injeção e/ou imersão em salmoura com uma solução de pelo menos 18% de sal, frequentemente seguida de salga a seco Período de aplicação: a partir de 31 de dezembro de 2013 |  |
 | E 451 | Trifosfatos | 5 000 | (4), (79) | Unicamente peixe salgado da família *Gadidae* que tenha sido pré-salgado por injeção e/ou imersão em salmoura com uma solução de pelo menos 18% de sal, frequentemente seguida de salga a seco Período de aplicação: a partir de 31 de dezembro de 2013 |  |
@@ -3308,11 +3308,17 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160d | Licopeno | 10 |  |  |  |
 | E 200-203 | Ácido sórbico – sorbatos | 200 | (1) (2) |  |  |
+| [▼M36](http://publications.europa.eu/resource/celex/32014R0059) |  |  |  |  |  |
+| E 220-228 | Dióxido de enxofre - sulfitos | 200 | (3) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 242 | Dicarbonato dimetílico | 250 | (24) |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 1 000 | (1) (4) |  |  |
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | 5 000 | (1) |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
+| [▼M36](http://publications.europa.eu/resource/celex/32014R0059) |  |  |  |  |  |
+| (3): Os teores máximos encontram-se expressos em SO2 e referem-se às quantidades totais, de todas as origens; um teor de SO2 não superior a 10 mg/kg ou 10 mg/l é considerado inexistente |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
 | (24): Quantidade adicionada, resíduo não detectável |  |  |  |  |  |
 | (26): Em *americano*, os aditivos E 100, E 101, E 102, E 104, E 120, E 122, E 123 e E 124 são autorizados estremes ou em combinação |  |  |  |  |  |
@@ -3347,11 +3353,17 @@
 | E 150a-d | Caramelos | *quantum satis* |  | Unicamente *bitter soda* |  |
 | E 160d | Licopeno | 10 |  |  |  |
 | E 200-203 | Ácido sórbico – sorbatos | 200 | (1) (2) |  |  |
+| [▼M36](http://publications.europa.eu/resource/celex/32014R0059) |  |  |  |  |  |
+| E 220-228 | Dióxido de enxofre - sulfitos | 200 | (3) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 242 | Dicarbonato dimetílico | 250 | (24) |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 1 000 | (1) (4) |  |  |
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | 5 000 | (1) |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
+| [▼M36](http://publications.europa.eu/resource/celex/32014R0059) |  |  |  |  |  |
+| (3): Os teores máximos encontram-se expressos em SO2 e referem-se às quantidades totais, de todas as origens; um teor de SO2 não superior a 10 mg/kg ou 10 mg/l é considerado inexistente |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
 | (24): Quantidade adicionada, resíduo não detectável |  |  |  |  |  |
 | (28): Em *bitter soda*, os aditivos E 100, E 101, E 102, E 104, E 110, E 120, E 122, E 123, E 124 e E 129 são autorizados estremes ou em combinação |  |  |  |  |  |
@@ -3369,11 +3381,17 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160d | Licopeno | 10 |  |  |  |
 | E 200-203 | Ácido sórbico – sorbatos | 200 | (1) (2) |  |  |
+| [▼M36](http://publications.europa.eu/resource/celex/32014R0059) |  |  |  |  |  |
+| E 220-228 | Dióxido de enxofre - sulfitos | 200 | (3) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 242 | Dicarbonato dimetílico | 250 | (24) |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 1 000 | (1) (4) |  |  |
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | 5 000 | (1) |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
+| [▼M36](http://publications.europa.eu/resource/celex/32014R0059) |  |  |  |  |  |
+| (3): Os teores máximos encontram-se expressos em SO2 e referem-se às quantidades totais, de todas as origens; um teor de SO2 não superior a 10 mg/kg ou 10 mg/l é considerado inexistente |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
 | (24): Quantidade adicionada, resíduo não detectável |  |  |  |  |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
