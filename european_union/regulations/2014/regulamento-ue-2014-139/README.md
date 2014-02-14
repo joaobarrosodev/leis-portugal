@@ -1,0 +1,16 @@
+# Regulamento (UE) n. ° 139/2014 da Comissão, de 12 de fevereiro de 2014
+
+Regulamento (UE) n. ° 139/2014 da Comissão, de 12 de fevereiro de 2014 , que estabelece requisitos e procedimentos
+
+- Identificador: `eu:celex:32014R0139:por`
+- Texto consolidado: [EUR-Lex](https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A02014R0139-20260222)
+- Registo no leis-portugal: `data/european_union/regulations/2014/regulamento-ue-2014-139.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Jornal Oficial da União Europeia.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2014-02-14 | Regulamento (UE) n. ° 139/2014 da Comissão, de 12 de fevereiro de 2014 |
