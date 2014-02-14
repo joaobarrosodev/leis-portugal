@@ -1,52 +1,56 @@
 ###### Artigo 3.º — Composição
 
-1 - O Conselho Consultivo é presidido pela directora regional das Comunidades e tem a seguinte composição:
+1 - O Conselho Consultivo é presidido pelo membro do Governo Regional com competência em matéria de imigração, que será substituído, nas suas ausências e impedimentos, pelo diretor regional com competência na mesma matéria.
 
-a) O director regional da Educação e Formação;
+2 - O Conselho Consultivo tem a seguinte composição:
 
-b) O director regional da Solidariedade e Segurança Social;
+a) O diretor regional com competência em matéria de imigração;
 
-c) O director regional da Juventude;
+b) O diretor regional com competência em matéria de educação;
 
-d) O director regional do Trabalho, Qualificação Profissional e Defesa do Consumidor;
+c) O diretor regional com competência em matéria de solidariedade social;
 
-e) O director regional da Saúde;
+d) O diretor regional com competência em matéria de emprego e qualificação profissional;
 
-f) O inspector regional do Trabalho;
+e) Um representante de cada associação de imigrantes com presença e actividade na Região;
 
-g) O inspector regional das Actividades Económicas;
+f) Um representante das instituições particulares de solidariedade social que trabalham com imigrantes, designado pela União das Instituições Particulares de Solidariedade Social;
 
-h) Um representante de cada associação de imigrantes com presença e actividade na Região;
+g) Um representante da Associação de Municípios da Região Autónoma dos Açores;
 
-i) Um representante de cada uma das confederações sindicais;
+h) Um representante do Serviço de Estrangeiros e Fronteiras nos Açores;
 
-j) Um representante das instituições particulares de solidariedade social que trabalham com imigrantes, designado pela União das Instituições Particulares de Solidariedade Social;
+i) Um representante do Alto-Comissário para a Imigração e Diálogo Intercultural.
 
-k) Um representante das misericórdias que trabalham com imigrantes, designado pela União Regional das Misericórdias dos Açores;
+j) (revogado);
 
-l) Um representante do Serviço Diocesano de Apoio à Pastoral da Mobilidade Humana da Igreja Católica;
+k) (revogado);
 
-m) Um representante da Associação de Municípios da Região Autónoma dos Açores;
+l) (revogado);
 
-n) Um representante da Câmara do Comércio e Indústria dos Açores;
+m) (revogado);
 
-o) Um representante da Associação de Industriais de Construção Civil e Obras Públicas dos Açores;
+n) (revogado);
 
-p) Um representante do Serviço de Estrangeiros e Fronteiras nos Açores;
+o) (revogado);
 
-q) Um representante do Alto-Comissário para a Imigração e Diálogo Intercultural.
+p) (revogado);
 
-r) O director regional da Igualdade de Oportunidades;
+q) (revogado);
 
-s) O director regional da Prevenção e Combate às Dependências;
+r) (revogado);
 
-t) O assessor da Presidência do Governo Regional para os Assuntos Sociais;
+s) (revogado);
 
-u) Um representante de cada organização não prevista nas alíneas anteriores, em cujos estatutos conste o apoio social e cultural aos imigrantes, com actividade permanente reconhecida na Região.
+t) (revogado);
 
-2 - As instituições, associações e comunidades representadas no Conselho Consultivo designarão membros efectivos e um número de suplentes não superior àqueles.
+u) (revogado).
 
-3 - O mandato dos membros do Conselho Consultivo é exercido gratuitamente, não dando direito à percepção de senhas de presença.
+3 - Sempre que se verificar algum impedimento, os membros do Conselho Consultivo podem fazer-se representar, devendo comunicar previamente tal facto ao respetivo presidente.
+
+4 - O mandato dos membros do Conselho Consultivo é exercido gratuitamente, não dando direito à perceção de senhas de presença.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 3/2014/A - Diário da República n.º 31/2014, Série I de 2014-02-13](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2014-572575), em vigor a partir de 2014-02-14
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 10/2009/A - Diário da República n.º 144/2009, Série I de 2009-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/10-2009-492759), em vigor a partir de 2009-07-29
 

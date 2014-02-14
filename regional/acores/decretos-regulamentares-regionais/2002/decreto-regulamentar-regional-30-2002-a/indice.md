@@ -2,7 +2,7 @@
 
 [Diploma](preambulo.md)
 
-[Artigo 1.º — Objectivos](artigo-0001.md)
+[Artigo 1.º — Objetivos](artigo-0001.md)
 
 [Artigo 2.º — Competências](artigo-0002.md)
 
