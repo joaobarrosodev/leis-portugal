@@ -4,7 +4,7 @@
 
 2 - O Vice-Primeiro-Ministro é coadjuvado no exercício das suas funções pelo Secretário de Estado Adjunto do Vice-Primeiro-Ministro e pela Subsecretária de Estado Adjunta do Vice-Primeiro-Ministro.
 
-3 - A Ministra de Estado e das Finanças é coadjuvada no exercício das suas funções pelo Secretário de Estado Adjunto e do Orçamento, pelo Secretário de Estado do Tesouro, pelo Secretário de Estado das Finanças, pelo Secretário de Estado dos Assuntos Fiscais e pelo Secretário de Estado da Administração Pública.
+3 - A Ministra de Estado e das Finanças é coadjuvada no exercício das suas funções pelo Secretário de Estado Adjunto e do Orçamento, pela Secretária de Estado do Tesouro, pelo Secretário de Estado das Finanças, pelo Secretário de Estado dos Assuntos Fiscais e pelo Secretário de Estado da Administração Pública.
 
 4 - O Ministro de Estado e dos Negócios Estrangeiros é coadjuvado no exercício das suas funções pelo Secretário de Estado dos Negócios Estrangeiros e da Cooperação, pelo Secretário de Estado dos Assuntos Europeus e pelo Secretário de Estado das Comunidades Portuguesas.
 
@@ -12,7 +12,7 @@
 
 6 - O Ministro da Administração Interna é coadjuvado no exercício das suas funções pelo Secretário de Estado Adjunto do Ministro da Administração Interna e pelo Secretário de Estado da Administração Interna.
 
-7 - A Ministra da Justiça é coadjuvada no exercício das suas funções pelo Secretário de Estado da Administração Patrimonial e Equipamentos do Ministério da Justiça.
+7 - A Ministra da Justiça é coadjuvada no exercício das suas funções pelo Secretário de Estado da Justiça.
 
 8 - O Ministro da Presidência e dos Assuntos Parlamentares é coadjuvado no exercício das suas funções pela Secretária de Estado dos Assuntos Parlamentares e da Igualdade e pelo Secretário de Estado do Desporto e Juventude.
 
@@ -29,6 +29,10 @@
 14 - O Ministro da Educação e Ciência é coadjuvado no exercício das suas funções pelo Secretário de Estado do Ensino Superior, pela Secretária de Estado da Ciência, pelo Secretário de Estado do Ensino e da Administração Escolar e pelo Secretário de Estado do Ensino Básico e Secundário.
 
 15 - O Ministro da Solidariedade, Emprego e Segurança Social é coadjuvado no exercício das suas funções pelo Secretário de Estado da Solidariedade e da Segurança Social e pelo Secretário de Estado do Emprego.
+
+> Nota: [Artigo 3.º, Decreto-Lei n.º 20/2014 - Diário da República n.º 28/2014, Série I de 2014-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2014-570735) As alterações ao presente diploma produzem efeitos, respetivamente, a partir de 2 de setembro de 2013 e de 30 de dezembro de 2013, relativamente a cada um dos membros do Governo a que respeitam, nomeados nessas datas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2014 - Diário da República n.º 28/2014, Série I de 2014-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2014-570735), em vigor a partir de 2014-02-15
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 119/2013 - Diário da República n.º 160/2013, Série I de 2013-08-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/119-2013-499049), em vigor a partir de 2013-08-26
 
