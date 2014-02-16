@@ -7,3 +7,5 @@ Entidades financeiras previstas no artigo 13.º da Lei n.º 11/2004, de 27 de Ma
 Instituições de crédito, sociedades financeiras ou empresas seguradoras, na medida em que estas exerçam actividades no âmbito do ramo Vida, estabelecidas em outro Estado membro da União Europeia ou em país ou território constante do anexo n.º 1 da Instrução do Banco de Portugal n.º 26/2005, incluindo as sucursais estabelecidas nesses espaços geográficos.
 
 2 - O disposto no número anterior não isenta as instituições de procederem à rigorosa conferência e à recolha dos elementos que legitimam a concessão e o exercício dos poderes de representação para a abertura das contas.
+
+> Revogado pelo/a Artigo 61.º do/a [Aviso do Banco de Portugal n.º 5/2013 - Diário da República n.º 245/2013, Série II de 2013-12-18](https://diariodarepublica.pt/dr/detalhe/aviso-banco-portugal/5-2013-1009517), em vigor a partir de 2014-02-16
