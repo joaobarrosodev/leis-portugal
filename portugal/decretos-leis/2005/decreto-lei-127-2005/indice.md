@@ -38,7 +38,7 @@
 
 ### Capítulo III — Funcionamento das zonas de intervenção florestal
 
-[Artigo 13.º — Gestão das zonas de intervenção florestal](artigo-0013.md)
+[Artigo 13.º — Administração das zonas de intervenção florestal](artigo-0013.md)
 
 [Artigo 14.º — Elementos estruturantes das zonas de intervenção florestal](artigo-0014.md)
 

@@ -9,3 +9,5 @@ b) Privação do direito a subsídios ou benefícios outorgados por entidades ou
 2 - As sanções referidas têm a duração máxima de dois anos contados a partir da decisão condenatória definitiva e a sua aplicação está sujeita ao disposto no regime geral das contra-ordenações.
 
 3 - A autoridade competente para a aplicação da coima deve, a expensas do infractor, dar publicidade à punição pela prática das contra-ordenações previstas no n.º 1 do artigo anterior.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 27/2014 - Diário da República n.º 34/2014, Série I de 2014-02-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2014-572470), em vigor a partir de 2014-02-19

@@ -8,18 +8,20 @@ b) Plano de gestão florestal da área ZIF;
 
 c) Plano específico de intervenção florestal da ZIF;
 
-d) Cadastro predial, geométrico ou simplificado dos prédios abrangidos pelos aderentes ou, na falta daquele, inventário da estrutura da propriedade na escala adequada à sua identificação;
+d) Inventário da estrutura da propriedade, nos termos da alínea j) do artigo 3.º;
 
-e) Inventário florestal dos prédios de que não se conheçam os respectivos proprietários ou produtores florestais, ou o seu paradeiro, e sobre os quais sejam efectuadas intervenções silvícolas;
+e) (Revogada);
 
 f) Carta com a delimitação territorial na escala de 1:25000 referenciada à carta militar;
 
-g) Registo dos proprietários e produtores florestais aderentes;
+g) Relação dos proprietários e produtores florestais aderentes;
 
-h) Calendário de progressão e representatividade territorial da ZIF com a duração de cinco anos;
+h) (Revogada);
 
-i) Registo da programação e execução das acções planeadas.
+i) (Revogada).
 
-2 - O elemento referido na alínea e) só é obrigatório se e quando à entidade gestora da ZIF for cometida a execução de intervenções silvícolas nesses espaços.
+2 - (Revogado).
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 27/2014 - Diário da República n.º 34/2014, Série I de 2014-02-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2014-572470), em vigor a partir de 2014-02-19
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 15/2009 - Diário da República n.º 9/2009, Série I de 2009-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2009-397362), em vigor a partir de 2009-01-15
