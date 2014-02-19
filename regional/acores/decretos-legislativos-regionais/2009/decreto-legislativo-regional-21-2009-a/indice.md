@@ -62,7 +62,7 @@
 
 [Artigo 25.º — Cálculo das comparticipações financeiras](artigo-0025.md)
 
-[Artigo 26.º — Limites do co-financiamento para viagens e apoios complementares](artigo-0026.md)
+[Artigo 26.º — Limites do cofinanciamento para viagens e apoios complementares](artigo-0026.md)
 
 [Artigo 27.º — Actividade competitiva de âmbito regional](artigo-0027.md)
 
@@ -126,7 +126,7 @@
 
 [Artigo 51.º — Selecções nacionais e outras representações nacionais](artigo-0051.md)
 
-[Artigo 52.º — Atletas integrados no projecto de preparação aos Jogos Olímpicos](artigo-0052.md)
+[Artigo 52.º — Atletas integrados em projeto especiais de preparação aos Jogos Olímpicos ou Paralímpicos](artigo-0052.md)
 
 #### Secção III — Apoios a conceder ao fomento da excelência desportiva
 

@@ -9,3 +9,7 @@
 4 - O texto definitivo do contrato é reduzido a escrito em tantos exemplares quantas as partes outorgantes e por elas assinados.
 
 5 - Os contratos-programa, ou seu extracto, são obrigatoriamente publicados na 2.ª série do Jornal Oficial.
+
+6 - Os contratos-programa serão preferencialmente celebrados com correspondência a um ano económico.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 4/2014/A - Diário da República n.º 34/2014, Série I de 2014-02-18](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2014-572471), em vigor a partir de 2014-02-19

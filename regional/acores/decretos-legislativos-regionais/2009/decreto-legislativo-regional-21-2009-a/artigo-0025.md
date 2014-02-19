@@ -4,8 +4,10 @@
 
 a) O valor do apoio para viagens é obtido multiplicando o custo unitário da tarifa pelo número de elementos da comitiva oficial;
 
-b) O valor dos apoios complementares é obtido multiplicando o valor unitário dos apoios complementares pelo número de elementos da comitiva oficial e pelo número de dias previstos para a deslocação.
+b) O valor dos apoios complementares é obtido multiplicando o valor unitário dos apoios complementares específico de cada deslocação, pelo número de elementos da comitiva oficial e pelo número de dias ou parcelas de dias, previstos para a deslocação.
 
 2 - Nos desportos individuais, o valor das comparticipações é calculado para o conjunto das deslocações e em conformidade com as regras de participação nos quadros competitivos constantes do programa de desenvolvimento desportivo.
 
 3 - Os apoios complementares e as respectivas majorações apenas podem ser concedidos às entidades do movimento associativo desportivo que utilizem exclusivamente atletas com residência fiscal nos Açores.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 4/2014/A - Diário da República n.º 34/2014, Série I de 2014-02-18](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2014-572471), em vigor a partir de 2014-02-19

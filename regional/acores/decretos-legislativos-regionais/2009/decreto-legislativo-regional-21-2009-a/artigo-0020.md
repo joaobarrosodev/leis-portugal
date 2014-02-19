@@ -30,7 +30,7 @@ a) 25 % quando o clube tenha mantido, de forma ininterrupta, durante os últimos
 
 b) Até 75 % em função da realidade desportiva e da modalidade, das qualificações do treinador, das distâncias a percorrer e de outras orientações a estabelecer em documento orientador a elaborar pelo departamento da administração regional autónoma competente em matéria de desporto e a fixar no contrato-programa.
 
-7 - O apoio determinado é devido em duas prestações iguais e processado nas condições a fixar no respectivo contrato-programa.
+7 - O apoio determinado é devido, no mínimo, em duas prestações e processado nas condições a fixar no respetivo contrato-programa.
 
 8 - Os clubes desportivos que utilizem instalações desportivas próprias para as actividades de treino e competição dos escalões de formação podem beneficiar de apoio por parte do departamento da administração regional autónoma competente em matéria de desporto, que é calculado atendendo aos seguintes indicadores:
 
@@ -39,3 +39,5 @@ a) Número mínimo de horas de treino definidas para os escalões de formação 
 b) Duração da actividade formativa durante o tempo previsto na alínea b) do n.º 2 do presente artigo;
 
 c) Valor das taxas de referência definidas para o protocolo de utilização das instalações desportivas escolares, previsto no n.º 5 do artigo 80.º
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 4/2014/A - Diário da República n.º 34/2014, Série I de 2014-02-18](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2014-572471), em vigor a partir de 2014-02-19

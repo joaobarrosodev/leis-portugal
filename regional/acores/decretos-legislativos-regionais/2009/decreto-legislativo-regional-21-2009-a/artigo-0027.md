@@ -18,6 +18,6 @@ b) Majoração dos apoios complementares em 20 %;
 
 c) Comparticipação financeira pela utilização de atletas formados nos Açores nos termos dos artigos 42.º e 43.º, aplicando-se os índices para o último nível competitivo constantes da tabela do anexo iii do presente diploma.
 
-4 - Os apoios referidos no número anterior serão atribuídos aos clubes que cumpram cumulativamente os requisitos definidos na alínea b) do n.º 2 do presente artigo.
+4 - O número limite de equipas a apoiar será de 10 equipas.
 
-5 - O número limite de equipas a apoiar será de 12 equipas.
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 4/2014/A - Diário da República n.º 34/2014, Série I de 2014-02-18](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2014-572471), em vigor a partir de 2014-02-19
