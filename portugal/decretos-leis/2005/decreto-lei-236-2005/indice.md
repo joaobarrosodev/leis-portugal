@@ -62,7 +62,7 @@
 
 [Assinatura](assinatura.md)
 
-[Anexo I — Definições, símbolos e abreviaturas, marcações dos motores, especificações e ensaios, especificação das avaliações da conformidade da produção, parâmetros de definição da família de motores e escolha do motor precursor.](anexo-i/anexo.md)
+[Anexo I — Definições, símbolos e abreviaturas, marcações dos motores, especificações e ensaios, especificação das avaliações da conformidade da produção, parâmetros de definição da família de motores e escolha do motor precursor](anexo-i/anexo.md)
 
 [Anexo II — Ficha de informações n.º ...](anexo-ii/anexo.md)
 

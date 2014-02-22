@@ -1,13 +1,7 @@
 ## Anexo VI — (modelo)
 
-[Carimbo da autoridade administrativa]
-
 Certificado de homologação
 
-Comunicação relativa à :
+(ver documento original)
 
-- extensão/recusa/revogação da homologação (1) de um tipo de motor ou família de tipos de motores no que diz respeito à emissão de poluentes nos termos da Directiva n.º <a href="eurlex.asp?ano=1997&id=397L0068" title="Link para Directiva da Comunidade Europeia">97/68/CE</a>, com a última redacção que lhe foi dada pela Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0026" title="Link para Directiva da Comunidade Europeia">2004/26/CE</a>
-
-Número de homologação: ... Número de extensão: ...
-
-Razão da extensão (se aplicável): ...
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 28/2014 - Diário da República n.º 37/2014, Série I de 2014-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2014-572626), em vigor a partir de 2014-02-22

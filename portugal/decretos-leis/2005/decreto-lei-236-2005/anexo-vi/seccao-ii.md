@@ -1,6 +1,6 @@
 #### Secção II — 1 - Restrições de utilização (se existirem): ...
 
-1.1 - Condições especiais a respeitar na instalação do(s) motor(es) na máquina:
+1.1 - Condições especiais a respeitar na instalação do(s) motor(es) na máquina
 
 1.1.1 - Depressão máxima admissível à admissão: ... kPa
 
@@ -12,7 +12,7 @@
 
 4 - Número do relatório de ensaio: ...
 
-5 - O abaixo-assinado certifica que a descrição do(s) motor(es) acima descrito(s) é exacta e que os resultados dos ensaios em anexo são aplicáveis ao tipo. A(s) amostra(s) foi (foram) seleccionada(s) pela autoridade de homologação e apresentada(s) pelo fabricante como o(s) tipo(s) de motor precursor (1)
+5 - O abaixo-assinado certifica que a descrição do(s) motor(es) acima descrito(s) é exata e que os resultados dos ensaios em anexo são aplicáveis ao tipo. A(s) amostra(s) foi (foram) selecionada(s) pela autoridade de homologação e apresentada(s) pelo fabricante como o(s) tipo(s) de motor precursor (1)
 
 A homologação é concedida/estendida/recusada/revogada (1)
 
@@ -22,21 +22,33 @@ Data: ...
 
 Assinatura: ...
 
-Anexos:
-
-Processo de homologação.
+Anexos: Processo de homologação.
 
 Resultados dos ensaios (ver apêndice 1)
 
-Estudo de correlação relativo aos sistemas de recolha de amostras utilizados que sejam diferentes dos sistemas de referência,(4) se aplicável.
+Estudo de correlação relativo aos sistemas de recolha de amostras utilizados que sejam diferentes dos sistemas de referência (2), se aplicável.
+
+(1) Riscar o que não interessa
+
+(2) Especificados no n.º 3.2 do anexo I
+
+(3) Preencher com n.a. se os ensaios foram efetuados pelas próprias autoridades de homologação
 
 APÊNDICE 1
 
-Resultados dos ensaios para motores de ignição por compressão (resultados dos ensaios)
+Relatório de ensaio para os motores de ignição por compressão
 
-1 - Informações relativas à condução do(s) ensaio(s) (ver nota 1)
+Resultados dos ensaios (1)
 
-1.1 - Combustível de referência utilizado no ensaio:
+Informações sobre o motor submetido a ensaio
+
+Tipo de motor: ...
+
+Número de identificação do motor ...
+
+1 - Informações relativas à realização do ensaio: ...
+
+1.1 - Combustível de referência utilizado no ensaio
 
 1.1.1 - Índice de cetano: ...
 
@@ -48,88 +60,92 @@ Resultados dos ensaios para motores de ignição por compressão (resultados dos
 
 1.2.1 - Marca(s): ...
 
-1.2.2 - Tipo(s): ... , indicar a percentagem de óleo na mistura se o lubrificante e o combustível forem misturados.
+1.2.2 - Tipo(s): ...
 
-1.3 - Equipamentos movidos pelo motor, se aplicável:
+(indicar percentagem de óleo na mistura se lubrificante e combustível forem misturados)
+
+1.3 - Equipamentos movidos pelo motor (se aplicável)
 
 1.3.1 - Enumeração e pormenores identificadores: ...
 
-1.3.2 - Potência absorvida às velocidades do motor indicadas, conforme especificadas pelo fabricante:
+1.3.2 - Potência absorvida às velocidades do motor indicadas (conforme especificadas pelo fabricante):
 
-(ver quadro no documento original)
+(ver documento original)
 
-1.4 - Comportamento funcional do motor:
+1.4 - Desempenho do motor
 
-1.4.1 - Número de rotações do motor:
+1.4.1 - Velocidades do motor:
 
-Em marcha lenta sem carga: ... rpm
+Marcha lenta sem carga: ... min(elevado a -1)
 
-Intermédia: ... rpm
+Intermédia: ... min(elevado a -1)
 
-Nominal: ... rpm
+Potência máxima: ... min(elevado a -1)
 
-1.4.2 - Potência do motor (ver nota 1):
+Nominal (2): ... min(elevado a -1)
 
-(ver quadro no documento original)
+1.4.2 - Potência do motor (3)
 
-(nota 1) Potência não corrigida, medida nos termos do n.º 1.4 do anexo I.
+(ver documento original)
 
-1.5 - Níveis de emissão:
+2 - Informações relativas à realização do ensaio NRSC:
 
-1.5.1 - Regulação do dinamómetro (kW):
+2.1 - Regulação do dinamómetro (kW)
 
-(ver quadro no documento original)
+(ver documento original)
 
-1.5.2 - Resultados das emissões no ciclo de ensaio NRSC:
+2.2 - Resultados das emissões do motor/motor precursor (4):
 
-CO: ... (g/kWh)
+Fator de deterioração (DF): calculado/fixado (4)
 
-HC: ... (g/kWh)
+Especificar os valores dos DF e os resultados das emissões no quadro seguinte (4):
 
-NO(índice X) : ... (g/kWh)
+(ver documento original)
 
-NMHC + NO(índice X) : ... (g/kWh)
+2.3 - Sistema de recolha de amostras utilizado para o ensaio NRSC:
 
-Partículas: ... (g/kWh)
+2.3.1 - Emissões gasosas (5): ...
 
-1.5.3 - Sistema de recolha de amostras utilizado para o ensaio NRSC:
+2.3.2 - PM (5): ...
 
-1.5.3.1 - Emissões gasosas (ver nota 1) : ...
+2.3.2.1 - Método (4): Filtro simples/filtros múltiplos
 
-1.5.3.2 - Partículas (ver nota 1): ...
+3 - Informações relativas à realização do ensaio NRTC (se aplicável):
 
-1.5.3.2.1 - Método (ver nota 2): Filtro simples/filtros múltiplos.
+3.1 - Resultados das emissões do motor/motor precursor (4):
 
-2 - Informações relativas à condução do(s) ensaio(s) NRTC (ver nota 1)
+Fator de deterioração (DF): calculado/fixado (4)
 
-2.1 - Resultados das emissões no ciclo de ensaio NRTC:
+Especificar os valores dos DF e os resultados das emissões no quadro seguinte (4):
 
-CO: ... (g/kWh)
+Os dados relativos à regeneração podem ser comunicados para os motores da fase IV.
 
-HC: ... (g/kWh)
+(ver documento original)
 
-NO(índice X) : ... (g/kWh)
+Trabalho do ciclo para arranque a quente sem regeneração kWh
 
-NMHC + NO(índice X) : ... (g/kWh)
+3.2 - Sistema de recolha de amostras utilizado para o ensaio NRTC:
 
-Partículas: ... (g/kWh)
+Emissões gasosas (5): ...
 
-2.2 - Sistema de recolha de amostras utilizado para o ensaio NRTC:
+PM (5): ...
 
-Emissões gasosas (ver nota 2): ...
+Método (4): Filtro simples/filtros múltiplos
 
-Partículas (ver nota 2): ...
+(1) No caso de vários motores percursores, indicar separadamente para cada um deles
 
-Método (ver nota 3): Filtro simples/filtros múltiplos ...
+(2) Inserir velocidade do motor correspondente a 100% da velocidade normalizada se o ensaio NRSC utilizar esta velocidade
 
-(nota 1) No caso de vários motores precursores a indicar para cada um deles.
+(3) Potência não corrigida medida em conformidade com o n.º 1.4 do anexo I
 
-(nota 2) Indicar os números das figuras definidos no n.º 1 do anexo V.
+(4) Riscar o que não interessa
 
-(nota 3) Riscar o que não interessa.
+(5) Indicar o número da figura do sistema utilizado, tal como definido no n.º 1 do anexo V ou no n.º 9 do anexo 4-B do Regulamento UNECE n.º 96, com a redação que lhe foi dada pela série 03 de alterações, conforme aplicável.
 
 APÊNDICE 2
 
-Equipamentos e dispositivos auxiliares a incluir para o ensaio com vista à determinação da potência do motor quando aplicáveis.
+Equipamentos e dispositivos auxiliares a incluir para o ensaio com vista à determinação da potência do motor quando aplicáveis
 
-(ver quadro no documento original)
+(ver documento original)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 28/2014 - Diário da República n.º 37/2014, Série I de 2014-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2014-572626), em vigor a partir de 2014-02-22
