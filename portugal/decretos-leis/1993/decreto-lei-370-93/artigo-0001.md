@@ -8,4 +8,6 @@
 
 4 - Não são consideradas discriminatórias as ofertas de objectos desprovidos de valor comercial.
 
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 166/2013 - Diário da República n.º 251/2013, Série I de 2013-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2013-483672), em vigor a partir de 2014-02-25
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 140/98 - Diário da República n.º 113/1998, Série I-A de 1998-05-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-1998-521596), em vigor a partir de 1998-07-01
