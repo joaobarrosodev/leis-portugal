@@ -62,6 +62,8 @@
 
 [Artigo 24.º — Diligências subsequentes](artigo-0024.md)
 
+[Artigo 24.º-A — Comunicação eletrónica pelos agentes de execução ou por oficial de justiça](artigo-0024-a.md)
+
 [Artigo 25.º — Distribuição](artigo-0025.md)
 
 ### Capítulo IV — Disposições finais
