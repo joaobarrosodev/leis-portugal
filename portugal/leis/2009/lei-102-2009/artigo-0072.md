@@ -24,4 +24,6 @@ j) A realização em instalações frigoríficas em que possa existir risco de f
 
 l) A realização em matadouros, talhos, peixarias, aviários, fábricas de enchidos ou conservas de carne ou de peixe, depósitos de distribuição de leite e queijarias.
 
-2 - Nos casos de violação do disposto nas alíneas b) a d) do número anterior são solidariamente responsáveis pelo pagamento da coima as entidades executantes.
+2 - Nos casos de violação do disposto nas alíneas b) a d) do número anterior a responsabilidade contraordenacional recai sobre o empregador e as entidades executantes.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 3/2014 - Diário da República n.º 19/2014, Série I de 2014-01-28](https://diariodarepublica.pt/dr/detalhe/lei/3-2014-571052), em vigor a partir de 2014-02-27

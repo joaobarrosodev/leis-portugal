@@ -6,7 +6,7 @@ a) As condições de trabalho dos trabalhadores da entidade requerente;
 
 b) As instalações tendo em conta as condições de funcionamento no âmbito da segurança;
 
-c) As situações de subcontratação;
+c) As situações de subcontratação, nos termos da alínea e) do n.º 1 do artigo 85.º;
 
 d) O funcionamento dos serviços a prestar na área da segurança no trabalho, nomeadamente quanto aos equipamentos de trabalho a utilizar, aos utensílios e equipamentos de avaliação de riscos e de protecção individual;
 
@@ -39,3 +39,5 @@ c) Notifica o requerente para pagamento de taxa referente à vistoria.
 a) A não realização das condições impostas nos termos do n.º 5;
 
 b) A falta de pedido de 2.ª vistoria no prazo estabelecido no n.º 6.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 3/2014 - Diário da República n.º 19/2014, Série I de 2014-01-28](https://diariodarepublica.pt/dr/detalhe/lei/3-2014-571052), em vigor a partir de 2014-02-27

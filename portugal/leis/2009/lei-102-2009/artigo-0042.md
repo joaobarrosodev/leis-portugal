@@ -15,3 +15,5 @@ c) As recomendações dos organismos competentes no domínio da segurança e da 
 4 - A avaliação de riscos deve identificar os trabalhadores expostos e aqueles que, sendo particularmente sensíveis, podem necessitar de medidas de protecção especial.
 
 5 - Constitui contra-ordenação muito grave a violação do disposto nos números anteriores.
+
+> Alterado pelo/a [Lei n.º 3/2014 - Diário da República n.º 19/2014, Série I de 2014-01-28](https://diariodarepublica.pt/dr/detalhe/lei/3-2014-571052)

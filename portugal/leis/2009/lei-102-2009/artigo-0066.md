@@ -6,7 +6,7 @@ a) Risco de desabamento;
 
 b) Manipulação de aparelhos de produção, de armazenamento ou de utilização de gases comprimidos, liquefeitos ou dissolvidos;
 
-c) Utilização de cubas, tanques, reservatórios, garrafas ou botijas que contenham agentes, substâncias ou preparações químicos referidos no artigo 64.º;
+c) Utilização de cubas, tanques, reservatórios, garrafas ou botijas que contenham agentes químicos, substâncias ou misturas referidos no artigo 64.º;
 
 d) Condução ou operação de veículos de transporte, tractores, empilhadores e máquinas de terraplanagem;
 
@@ -29,3 +29,5 @@ m) Realizadas em actividades que decorram em clubes nocturnos e similares;
 n) Cuja cadência seja condicionada por máquinas e a retribuição determinada em função do resultado.
 
 2 - São, ainda, proibidas a menor com idade inferior a 16 anos as actividades que sejam realizadas em discotecas e similares.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 3/2014 - Diário da República n.º 19/2014, Série I de 2014-01-28](https://diariodarepublica.pt/dr/detalhe/lei/3-2014-571052), em vigor a partir de 2014-02-27

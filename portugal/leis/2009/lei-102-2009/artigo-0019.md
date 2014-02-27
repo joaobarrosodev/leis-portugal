@@ -6,7 +6,7 @@ a) As matérias referidas na alínea j) do n.º 1 do artigo anterior;
 
 b) As medidas e as instruções a adoptar em caso de perigo grave e iminente;
 
-c) As medidas de primeiros socorros, de combate a incêndios e de evacuação dos trabalhadores em caso de sinistro, bem como os trabalhadores ou serviços encarregues de as pôr em prática.
+c) As medidas de emergência e primeiros socorros, de evacuação de trabalhadores e de combate a incêndios, bem como os trabalhadores ou serviços encarregues de as pôr em prática.
 
 2 - Sem prejuízo da formação adequada, a informação a que se refere o número anterior deve ser sempre disponibilizada ao trabalhador nos seguintes casos:
 
@@ -31,3 +31,5 @@ e) Actividades que envolvam trabalhadores de diversas empresas.
 7 - Constitui contra-ordenação muito grave a violação do disposto nos n.os 1 e 2.
 
 8 - Constitui contra-ordenação leve a violação do disposto nos n.os 3, 4, 5 e 6.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 3/2014 - Diário da República n.º 19/2014, Série I de 2014-01-28](https://diariodarepublica.pt/dr/detalhe/lei/3-2014-571052), em vigor a partir de 2014-02-27

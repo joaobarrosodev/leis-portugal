@@ -10,8 +10,10 @@ c) Aprendiz ao serviço de um artesão;
 
 d) Trabalhador do serviço doméstico;
 
-e) Trabalhador da actividade de pesca em embarcações com comprimento até 15 m não pertencentes a frota pesqueira de armador ou empregador equivalente;
+e) Trabalhador da atividade de pesca em embarcação com comprimento inferior a 15 m cujo armador não explore mais do que duas embarcações de pesca até esse comprimento;
 
 f) Trabalhadores de microempresas que não exerçam actividade de risco elevado.
 
 2 - O empregador e o trabalhador independente devem fazer prova da situação prevista no número anterior que confira direito à assistência através de unidades do Serviço Nacional de Saúde, bem como pagar os respectivos encargos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 3/2014 - Diário da República n.º 19/2014, Série I de 2014-01-28](https://diariodarepublica.pt/dr/detalhe/lei/3-2014-571052), em vigor a partir de 2014-02-27

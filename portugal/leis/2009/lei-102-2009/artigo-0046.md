@@ -16,8 +16,10 @@ e) Identificação do médico responsável pela vigilância da saúde.
 
 3 - Os registos e arquivos referidos nos números anteriores são conservados durante, pelo menos, 40 anos após ter terminado a exposição dos trabalhadores a que digam respeito.
 
-4 - Se a empresa cessar a actividade, os registos e arquivos devem ser transferidos para o organismo competente do ministério responsável pela área laboral que assegura a sua confidencialidade.
+4 - Se a empresa cessar a atividade, os registos e arquivos devem ser transferidos para o organismo competente do membro do Governo responsável pela área laboral, com exceção das fichas clínicas, que devem ser enviadas para o organismo competente do ministério responsável pela área da saúde, os quais asseguram a sua confidencialidade.
 
 5 - Todos os tratamentos de dados pessoais referidos no n.º 1 deverão respeitar a legislação disciplinadora da protecção de dados pessoais.
 
 6 - Constitui contra-ordenação grave a violação do disposto nos números anteriores.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 3/2014 - Diário da República n.º 19/2014, Série I de 2014-01-28](https://diariodarepublica.pt/dr/detalhe/lei/3-2014-571052), em vigor a partir de 2014-02-27

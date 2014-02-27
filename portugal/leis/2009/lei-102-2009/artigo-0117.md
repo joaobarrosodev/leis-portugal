@@ -7,3 +7,5 @@
 3 - A falta de pedido de vistoria nos termos do número anterior determina a extinção do processo.
 
 4 - Nos casos previstos no n.º 2, o prazo para a concessão da autorização recomeça a contar a partir da data do requerimento para marcação de vistoria, sendo alargado para 120 dias.
+
+> Alterado pelo/a [Lei n.º 3/2014 - Diário da República n.º 19/2014, Série I de 2014-01-28](https://diariodarepublica.pt/dr/detalhe/lei/3-2014-571052)

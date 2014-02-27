@@ -2,7 +2,7 @@
 
 Para efeitos da presente lei, entende-se por:
 
-a) «Trabalhador» a pessoa singular que, mediante retribuição, se obriga a prestar um serviço a um empregador e, bem assim, o tirocinante, o estagiário e o aprendiz que estejam na dependência económica do empregador em razão dos meios de trabalho e do resultado da sua actividade;
+a) 'Trabalhador' a pessoa singular que, mediante retribuição, se obriga a prestar serviço a um empregador e, bem assim, o tirocinante, o estagiário, o aprendiz e os que estejam na dependência económica do empregador em razão dos meios de trabalho e do resultado da sua atividade, embora não titulares de uma relação jurídica de emprego;
 
 b) «Trabalhador independente» a pessoa singular que exerce uma actividade por conta própria;
 
@@ -19,3 +19,7 @@ g) «Perigo» a propriedade intrínseca de uma instalação, actividade, equipam
 h) «Risco» a probabilidade de concretização do dano em função das condições de utilização, exposição ou interacção do componente material do trabalho que apresente perigo;
 
 i) «Prevenção» o conjunto de políticas e programas públicos, bem como disposições ou medidas tomadas ou previstas no licenciamento e em todas as fases de actividade da empresa, do estabelecimento ou do serviço, que visem eliminar ou diminuir os riscos profissionais a que estão potencialmente expostos os trabalhadores.
+
+j) 'Auditoria' a atividade ou o conjunto de atividades desenvolvidas pelos organismos competentes para a promoção da segurança e saúde no trabalho dos ministérios responsáveis pelas áreas laboral e da saúde, com o objetivo de verificar o cumprimento dos pressupostos que deram origem à autorização para a prestação dos serviços de segurança e saúde no trabalho, bem como a qualidade do serviço prestado.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 3/2014 - Diário da República n.º 19/2014, Série I de 2014-01-28](https://diariodarepublica.pt/dr/detalhe/lei/3-2014-571052), em vigor a partir de 2014-02-27

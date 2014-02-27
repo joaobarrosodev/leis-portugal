@@ -21,3 +21,5 @@ d) Assegura a qualquer trabalhador que tenha estado exposto a agentes ou factore
 3 - O trabalhador tem acesso, a seu pedido, ao registo de saúde que lhe diga respeito, podendo solicitar a revisão desse resultado.
 
 4 - Constitui contra-ordenação grave a violação do disposto nos números anteriores.
+
+> Alterado pelo/a [Lei n.º 3/2014 - Diário da República n.º 19/2014, Série I de 2014-01-28](https://diariodarepublica.pt/dr/detalhe/lei/3-2014-571052)
