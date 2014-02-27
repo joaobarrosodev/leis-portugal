@@ -6,6 +6,16 @@
 
 O volume de licenças de emissão abrangidas pelo capítulo III da Directiva 2003/87/CE a leiloar em cada ano civil a partir de 2015 deve corresponder à quantidade de licenças de emissão determinada nos termos dos artigos 9.º e 9.º-A dessa mesma Directiva para o ano civil em questão, depois de deduzidas as licenças atribuídas a título gratuito previstas nos artigos 10.º-A, n.º 7, e 11.º, n.º 2, dessa mesma Directiva.
 
+O volume de licenças de emissão a leiloar num dado ano do período 2014-2016, determinado de acordo com o primeiro ou o segundo parágrafo, é reduzido na quantidade de licenças que figura para o ano em causa na segunda coluna do quadro do anexo IV do presente regulamento.
+
+Quando, em 2014, o volume de redução apresentado no anexo IV não puder ser distribuído ao longo de um período de mais de 9 meses, esse volume deve ser diminuído de 100 milhões de licenças de emissão e, posteriormente, da mesma quantidade para cada trimestre do ano. Nesse caso, os volumes de redução para 2015 e 2016 devem ser ajustados, correspondentemente, em quantidades iguais.
+
+O volume de licenças de emissão a leiloar num dado ano do período 2019-2020, determinado de acordo com o primeiro ou o segundo parágrafo, é aumentado na quantidade de licenças que figura para o ano em causa na terceira coluna do quadro do anexo IV do presente regulamento.
+
+No que respeita aos Estados-Membros que aplicam o disposto no artigo 10.º-C da diretiva, e sem prejuízo do disposto no artigo 10.º-C, n.º 2, primeiro período, da diretiva, a quantidade total de licenças de emissão a leiloar num dado ano na sequência do ajustamento constante da segunda coluna do quadro do anexo IV do presente regulamento não pode ser inferior à quantidade de licenças de emissão que serão atribuídas transitoriamente a título gratuito a instalações de produção de eletricidade no mesmo ano.
+
+Se necessário, será correspondentemente aumentada a quantidade total de licenças de emissão a leiloar num dado ano, no período de 2014-2016, por um Estado-Membro que aplica o disposto no artigo 10.º-C da diretiva. Caso a quantidade total de licenças de emissão a vender em leilão seja aumentada em conformidade com o disposto no período anterior, essa quantidade será posteriormente reduzida para garantir o cumprimento da distribuição decorrente do disposto no primeiro parágrafo. Os volumes de licenças de emissão a leiloar, referidos nas segunda e terceira colunas do quadro do anexo IV do presente regulamento, são adaptados, em reflexo dos aumentos e reduções.
+
 Qualquer quantidade destinada a venda em leilão nos termos do artigo 24.º da Directiva 2003/87/CE deve ser adicionada ao volume de licenças de emissão a leiloar num determinado ano civil, determinado ao abrigo do primeiro ou segundo parágrafos do presente número.
 
 No volume de licenças de emissão abrangidas pelo capítulo III da Directiva 2003/87/CE destinado a venda em leilão no último ano de cada período de negociação, devem ser tidos em conta a cessação de actividades de instalações nos termos do artigo 10.º-A, n.º 19, da referida directiva, qualquer ajustamento do nível das atribuições a título gratuito nos termos do artigo 10.º-A, n.º 20, dessa mesma directiva, bem como as licenças que permaneçam em reserva para novos operadores previstas no artigo 10.º-A, n.º 7, da mesma directiva.
