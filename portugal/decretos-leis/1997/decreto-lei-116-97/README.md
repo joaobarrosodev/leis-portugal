@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1997-05-12 | Decreto-Lei n.º 116/97 |
 | 1999-12-01 | Lei n.º 113/99 |
+| 2014-02-27 | Lei n.º 3/2014 |
