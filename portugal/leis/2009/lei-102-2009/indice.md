@@ -100,8 +100,6 @@
 
 ### Capítulo V — Protecção do património genético
 
-#### Secção I — Disposições gerais
-
 [Artigo 41.º — Riscos para o património genético](artigo-0041.md)
 
 [Artigo 42.º — Avaliação de riscos susceptíveis de efeitos prejudiciais no património genético](artigo-0042.md)
@@ -116,15 +114,23 @@
 
 [Artigo 47.º — Orientações práticas](artigo-0047.md)
 
-#### Secção II — Actividades proibidas ou condicionadas em geral
+### Capítulo VI — Atividades proibidas ou condicionadas em geral
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 3/2014 - Diário da República n.º 19/2014, Série I de 2014-01-28](https://diariodarepublica.pt/dr/detalhe/lei/3-2014-571052)
 
 [Artigo 48.º — Actividades proibidas ou condicionadas](artigo-0048.md)
 
 [Artigo 49.º — Utilização de agentes proibidos](artigo-0049.md)
 
-[Secção III — Actividades proibidas ou condicionadas a trabalhadoras grávidas, puérperas ou lactantes](seccao-iii.md)
+### Capítulo VII — Atividades proibidas ou condicionadas a trabalhadoras grávidas, puérperas ou lactantes
 
-##### Subsecção I — Actividades proibidas a trabalhadora grávida e lactante
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 3/2014 - Diário da República n.º 19/2014, Série I de 2014-01-28](https://diariodarepublica.pt/dr/detalhe/lei/3-2014-571052)
+
+[Artigo 50.º — Remissão legal](artigo-0050.md)
+
+#### Secção I — Atividades proibidas a trabalhadora grávida e lactante
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 3/2014 - Diário da República n.º 19/2014, Série I de 2014-01-28](https://diariodarepublica.pt/dr/detalhe/lei/3-2014-571052)
 
 [Artigo 51.º — Agentes físicos](artigo-0051.md)
 
@@ -138,7 +144,9 @@
 
 [Artigo 56.º — Exercício de actividades proibidas](artigo-0056.md)
 
-##### Subsecção II — Actividades condicionadas
+#### Secção II — Atividades condicionadas
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 3/2014 - Diário da República n.º 19/2014, Série I de 2014-01-28](https://diariodarepublica.pt/dr/detalhe/lei/3-2014-571052)
 
 [Artigo 57.º — Agentes físicos](artigo-0057.md)
 
@@ -148,9 +156,13 @@
 
 [Artigo 60.º — Processos industriais e condições de trabalho](artigo-0060.md)
 
-#### Secção IV — Actividades proibidas ou condicionadas a menor
+### Capítulo VIII — Atividades proibidas ou condicionadas a menor
 
-##### Subsecção I — Actividades, agentes, processos e condições de trabalho proibidos a menor
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 3/2014 - Diário da República n.º 19/2014, Série I de 2014-01-28](https://diariodarepublica.pt/dr/detalhe/lei/3-2014-571052)
+
+#### Secção I — Atividades, agentes, processos e condições de trabalho proibidos a menor
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 3/2014 - Diário da República n.º 19/2014, Série I de 2014-01-28](https://diariodarepublica.pt/dr/detalhe/lei/3-2014-571052)
 
 [Artigo 61.º — Actividades](artigo-0061.md)
 
@@ -158,7 +170,7 @@
 
 [Artigo 63.º — Agentes biológicos](artigo-0063.md)
 
-[Artigo 64.º — Agentes, substâncias e preparações químicos](artigo-0064.md)
+[Artigo 64.º — Agentes químicos, substâncias e misturas](artigo-0064.md)
 
 [Artigo 65.º — Processos](artigo-0065.md)
 
@@ -166,7 +178,9 @@
 
 [Artigo 67.º — Exercício de actividades proibidas](artigo-0067.md)
 
-##### Subsecção II — Trabalho condicionado a menor com idade igual ou superior a 16 anos
+#### Secção II — Trabalho condicionado a menor com idade igual ou superior a 16 anos
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 3/2014 - Diário da República n.º 19/2014, Série I de 2014-01-28](https://diariodarepublica.pt/dr/detalhe/lei/3-2014-571052)
 
 [Artigo 68.º — Actividades, processos e condições de trabalho condicionados](artigo-0068.md)
 
@@ -178,21 +192,33 @@
 
 [Artigo 72.º — Condições de trabalho](artigo-0072.md)
 
-### Capítulo VI — Serviços da segurança e da saúde no trabalho
+### Capítulo IX — Serviços da segurança e da saúde no trabalho
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 3/2014 - Diário da República n.º 19/2014, Série I de 2014-01-28](https://diariodarepublica.pt/dr/detalhe/lei/3-2014-571052)
 
 #### Secção I — Organização dos serviços da segurança e da saúde no trabalho
 
+> Aditado pelo/a Artigo 3.º do/a [Lei n.º 3/2014 - Diário da República n.º 19/2014, Série I de 2014-01-28](https://diariodarepublica.pt/dr/detalhe/lei/3-2014-571052), em vigor a partir de 2014-02-27
+
 [Artigo 73.º — Disposições gerais](artigo-0073.md)
+
+[Artigo 73.º-A — Objetivos](artigo-0073-a.md)
+
+[Artigo 73.º-B — Atividades principais do serviço de segurança e de saúde no trabalho](artigo-0073-b.md)
 
 [Artigo 74.º — Modalidades dos serviços](artigo-0074.md)
 
-[Artigo 75.º — Primeiros socorros, combate a incêndios e evacuação de trabalhadores](artigo-0075.md)
+[Artigo 74.º-A — Qualificação do serviço interno e comum](artigo-0074-a.md)
+
+[Artigo 75.º — Emergência e primeiros socorros, evacuação de trabalhadores e combate a incêndios](artigo-0075.md)
 
 [Artigo 76.º — Serviço Nacional de Saúde](artigo-0076.md)
 
 [Artigo 77.º — Representante do empregador](artigo-0077.md)
 
 #### Secção II — Serviço interno
+
+> Alterado pelo/a [Lei n.º 3/2014 - Diário da República n.º 19/2014, Série I de 2014-01-28](https://diariodarepublica.pt/dr/detalhe/lei/3-2014-571052)
 
 [Artigo 78.º — Âmbito e obrigatoriedade de serviço interno da segurança e saúde no trabalho](artigo-0078.md)
 
@@ -204,9 +230,13 @@
 
 #### Secção III — Serviço comum
 
-[Artigo 82.º — Autorização de serviço comum](artigo-0082.md)
+> Alterado pelo/a [Lei n.º 3/2014 - Diário da República n.º 19/2014, Série I de 2014-01-28](https://diariodarepublica.pt/dr/detalhe/lei/3-2014-571052)
+
+[Artigo 82.º — Comunicação de serviço comum](artigo-0082.md)
 
 #### Secção IV — Serviço externo
+
+> Alterado pelo/a [Lei n.º 3/2014 - Diário da República n.º 19/2014, Série I de 2014-01-28](https://diariodarepublica.pt/dr/detalhe/lei/3-2014-571052)
 
 ##### Subsecção I — Disposições gerais
 
@@ -242,7 +272,11 @@
 
 [Artigo 96.º — Suspensão, revogação ou redução da autorização](artigo-0096.md)
 
+[Artigo 96.º-A — Balcão único e registos informáticos](artigo-0096-a.md)
+
 #### Secção V — Funcionamento do serviço de segurança e de saúde no trabalho
+
+> Alterado pelo/a [Lei n.º 3/2014 - Diário da República n.º 19/2014, Série I de 2014-01-28](https://diariodarepublica.pt/dr/detalhe/lei/3-2014-571052)
 
 [Artigo 97.º — Objectivos](artigo-0097.md)
 
@@ -252,6 +286,8 @@
 
 #### Secção VI — Serviço de segurança no trabalho
 
+> Alterado pelo/a [Lei n.º 3/2014 - Diário da República n.º 19/2014, Série I de 2014-01-28](https://diariodarepublica.pt/dr/detalhe/lei/3-2014-571052)
+
 [Artigo 100.º — Actividades técnicas](artigo-0100.md)
 
 [Artigo 101.º — Garantia mínima de funcionamento do serviço de segurança no trabalho](artigo-0101.md)
@@ -259,6 +295,8 @@
 [Artigo 102.º — Informação e consulta ao serviço de segurança e de saúde no trabalho](artigo-0102.md)
 
 #### Secção VII — Serviço de saúde no trabalho
+
+> Alterado pelo/a [Lei n.º 3/2014 - Diário da República n.º 19/2014, Série I de 2014-01-28](https://diariodarepublica.pt/dr/detalhe/lei/3-2014-571052)
 
 [Artigo 103.º — Médico do trabalho](artigo-0103.md)
 
@@ -276,7 +314,9 @@
 
 [Artigo 110.º — Ficha de aptidão](artigo-0110.md)
 
-### Capítulo VII — Disposições complementares, finais e transitórias
+### Capítulo X — Disposições complementares, finais e transitórias
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 3/2014 - Diário da República n.º 19/2014, Série I de 2014-01-28](https://diariodarepublica.pt/dr/detalhe/lei/3-2014-571052)
 
 [Artigo 111.º — Comunicações](artigo-0111.md)
 
@@ -286,7 +326,7 @@
 
 [Artigo 114.º — Publicitação da lista de autorizações](artigo-0114.md)
 
-[Artigo 115.º — Sanções acessórias](artigo-0115.md)
+[Artigo 115.º — Regime das contraordenações](artigo-0115.md)
 
 [Artigo 116.º — Taxas de incidência e de gravidade de acidentes de trabalho](artigo-0116.md)
 
@@ -295,6 +335,8 @@
 [Artigo 118.º — Alteração de estatutos](artigo-0118.md)
 
 [Artigo 119.º — Regiões autónomas](artigo-0119.md)
+
+[Artigo 119.º-A — Validade nacional](artigo-0119-a.md)
 
 [Artigo 120.º — Norma revogatória](artigo-0120.md)
 
