@@ -1,0 +1,11 @@
+###### Artigo 33.º — Responsabilidade das empresas de transporte
+
+1. Cabe às empresas de transportes assegurar que os seus condutores estão devidamente formados e instruídos sobre o bom funcionamento do tacógrafo, seja ele digital ou analógico, e efetuar controlos regulares para velar por que os seus condutores façam uma utilização correta do tacógrafo e não lhes dar incentivos diretos nem indiretos que possam fomentar a má utilização do tacógrafo.
+
+As empresas de transportes distribuem aos condutores dos veículos equipados com tacógrafo analógico um número suficiente de folhas de registo, tendo em conta o caráter individual das folhas de registo, a duração do serviço e a eventual necessidade de substituir as folhas de registo danificadas ou apreendidas por um agente de controlo autorizado. As empresas de transportes entregam aos condutores apenas folhas de modelo homologado, adequadas ao aparelho instalado no veículo.
+
+Se o veículo estiver equipado com um tacógrafo digital, a empresa de transportes e o condutor certificam-se de que, tendo em conta a duração do serviço, a impressão de dados a partir do tacógrafo a pedido de um agente de controlo pode ser corretamente efetuada em caso de controlo.
+
+2. As empresas de transportes devem conservar as folhas de registo e impressões, sempre que estas últimas tiverem sido feitas em cumprimento do artigo 35.º, por ordem cronológica e de forma legível, durante um período de, pelo menos, um ano a partir da sua utilização e remeter cópias aos condutores interessados, caso estes o solicitem. As empresas de transportes remetem também aos condutores interessados que o solicitem cópias dos dados descarregados do cartão do condutor, em conjunto com impressões dessas cópias. As folhas de registo, impressões e dados descarregados devem ser apresentados ou entregues, a pedido, aos agentes de controlo autorizados.
+
+3. A empresa de transportes é responsável pelas infrações ao presente regulamento cometidas pelos seus condutores ou pelos condutores que estão à sua disposição. Todavia, os Estados-Membros podem tornar esta responsabilidade dependente da infração ao primeiro parágrafo do n.º 1 do presente artigo e ao artigo 10.º, n.^os^ 1 e 2, do Regulamento (CE) n.º 561/2006, por parte da empresa de transportes.

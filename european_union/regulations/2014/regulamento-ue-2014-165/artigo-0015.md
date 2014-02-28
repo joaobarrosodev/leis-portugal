@@ -1,0 +1,3 @@
+###### Artigo 15.º — Deferimento ou indeferimento do pedido
+
+As autoridades competentes dos Estados-Membros a que tenham sido apresentados pedidos de homologação enviam às autoridades dos outros Estados-Membros, no prazo de um mês, uma cópia do certificado de homologação acompanhada de uma cópia das especificações pertinentes, incluindo as respeitantes aos selos, para cada modelo de unidade-veículo, sensor de movimentos, folha de registo ou cartão tacográfico que tenham homologado. Caso indefiram pedidos de homologação, as autoridades competentes informam desse facto as autoridades dos outros Estados-Membros, indicando os motivos que justificaram a decisão.
