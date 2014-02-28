@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2012-10-31 | Regulamento (UE) n. ° 978/2012 do Parlamento Europeu e do Conselho, de 25 de outubro de 2012 |
+| 2014-02-28 | REGULAMENTO DELEGADO (UE) N. o 154/2013 e mais 3 atos |

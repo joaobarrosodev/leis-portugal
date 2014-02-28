@@ -6,7 +6,7 @@ a) For considerado vulnerável devido à falta de diversificação e a uma integ
 
 b) Tiver ratificado todas as convenções incluídas na lista do Anexo VIII (a seguir designadas «convenções relevantes») e as mais recentes conclusões dos órgãos de controlo no âmbito das referidas convenções (a seguir designados «órgãos de controlo competentes») não identificarem uma grave incapacidade para aplicar efetivamente qualquer dessas convenções;
 
-c) Não tiver apresentado, em relação a qualquer das convenções relevantes, uma reserva proibida por alguma dessas convenções ou que, para efeitos do presente artigo, seja considerada incompatível com o objeto e a finalidade da convenção em causa. Para efeitos do presente artigo, as reservas não são consideradas incompatíveis com o objeto e a finalidade de uma convenção, salvo se: i) um processo explicitamente estabelecido para o efeito ao abrigo da convenção tenha determinado essa incompatibilidade, ou ii) na ausência de tal processo, a União, quando Parte na convenção, e/ou uma maioria qualificada de Estados-Membros Partes na convenção, de acordo com as competências respetivas estabelecidas nos Tratados, se oponha à reserva alegando que a mesma é incompatível com o objeto e a finalidade da convenção e impeça a entrada em vigor da convenção entre si e o Estado autor da reserva, nos termos do disposto na Convenção de Viena sobre o Direito dos Tratados;
+c) Não tiver apresentado, em relação a qualquer das convenções relevantes, uma reserva proibida por alguma dessas convenções ou que, para efeitos do presente artigo, seja considerada incompatível com o objeto e a finalidade da convenção em causa.
 
 i) um processo explicitamente estabelecido para o efeito ao abrigo da convenção tenha determinado essa incompatibilidade, ou
 

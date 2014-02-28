@@ -9,19 +9,3 @@ No entanto, as preferências pautais previstas no âmbito dos regimes preferenci
 3. O regime é aplicável até 31 de dezembro de 2023. No entanto, o termo de vigência não se aplica ao regime especial a favor dos países menos avançados nem, na medida em que seja aplicada conjuntamente com esse regime, a qualquer outra disposição do presente regulamento.
 
 O presente regulamento é obrigatório em todos os seus elementos e diretamente aplicável em todos os Estados-Membros.
-
-Feito em Estrasburgo, em 25 de outubro de 2012.
-
-***Pelo Parlamento Europeu***
-
-***O Presidente***
-
-**Martin SCHULZ**
-
-***Pelo Conselho***
-
-***O Presidente***
-
-**A. D. MAVROYIANNIS**
-
----
