@@ -138,7 +138,7 @@ hidróxido de sódio
 
 sais de sódio do ácido ortofosfórico
 
-levedura enriquecida em selénio ([^11^](http://publications.europa.eu/resource/cellar/60139180-403c-4337-aa0b-40acbdd3c973.0018.03/DOC_1#E0011))
+levedura enriquecida em selénio ([^11^](http://publications.europa.eu/resource/cellar/49fa7a22-2a4d-4421-9b9c-9dcb992aca40.0018.02/DOC_1#E0011))
 
 selenato de sódio
 
@@ -173,6 +173,8 @@ cloreto de crómio (III) e a sua forma hexa-hidratada
 sulfato de crómio (III) e a sua forma hexa-hidratada
 
 picolinato de crómio
+
+lactato de crómio (III) tri-hidratado
 
 molibdato de amónio [molibdénio (VI)]
 

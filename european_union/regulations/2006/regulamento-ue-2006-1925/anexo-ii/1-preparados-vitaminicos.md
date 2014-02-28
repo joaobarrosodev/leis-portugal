@@ -24,7 +24,7 @@ succinato ácido de D-alfa-tocoferilo
 
 filoquinona (fitomenadiona)
 
-menaquinona ([^10^](http://publications.europa.eu/resource/cellar/60139180-403c-4337-aa0b-40acbdd3c973.0018.03/DOC_1#E0010))
+menaquinona ([^10^](http://publications.europa.eu/resource/cellar/49fa7a22-2a4d-4421-9b9c-9dcb992aca40.0018.02/DOC_1#E0010))
 
 cloridrato de tiamina
 
