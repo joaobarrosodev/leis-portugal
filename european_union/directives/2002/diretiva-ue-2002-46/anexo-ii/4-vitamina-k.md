@@ -2,4 +2,4 @@
 
 a) filoquinona (fitomenadiona)
 
-b) menaquinona ([^12^](http://publications.europa.eu/resource/cellar/c3bf9448-ec2b-44b8-8672-d24fe77fcc8d.0018.03/DOC_1#E0012))
+b) menaquinona ([^12^](http://publications.europa.eu/resource/cellar/d5b4ebed-00ba-44e6-bbdc-91d49edcc8bf.0018.02/DOC_1#E0012))
