@@ -17,3 +17,5 @@ e) As receitas resultantes de doações, heranças ou legados;
 f) O produto de subsídios e comparticipações concedidos por quaisquer pessoas, públicas ou privadas, a favor do ACIDI, I. P.;
 
 g) Quaisquer outras receitas que lhe sejam atribuídas por lei, contrato ou a qualquer outro título.
+
+> Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 31/2014 - Diário da República n.º 41/2014, Série I de 2014-02-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-2014-572382), em vigor a partir de 2014-03-01

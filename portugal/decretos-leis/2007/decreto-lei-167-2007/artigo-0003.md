@@ -29,3 +29,5 @@ l) Promover a inclusão social de crianças e jovens provenientes de contextos s
 m) Promover o diálogo com as religiões através do conhecimento das diferentes culturas e religiões e da construção de uma atitude de respeito mútuo e de afecto pela diversidade, quer dentro das fronteiras nacionais, quer na relação de Portugal com o mundo.
 
 3 - Os serviços, organismos e outras entidades da Administração Pública estão sujeitos ao dever de cooperação com o ACIDI, I. P., na prossecução das suas atribuições.
+
+> Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 31/2014 - Diário da República n.º 41/2014, Série I de 2014-02-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-2014-572382), em vigor a partir de 2014-03-01

@@ -36,8 +36,10 @@
 
 [Artigo 17.º — Transição](artigo-0017.md)
 
-[Artigo 18.º — Regime financeiro do Programa Escolhas](artigo-0018.md)
+[Artigo 18.º — Regime financeiro específico](artigo-0018.md)
 
 [Artigo 19.º — Norma revogatória](artigo-0019.md)
 
 [Artigo 20.º — Entrada em vigor](artigo-0020.md)
+
+[Assinatura](assinatura.md)

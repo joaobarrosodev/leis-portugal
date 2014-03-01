@@ -57,3 +57,5 @@ e) Exercer outras competências que lhe sejam atribuídas por lei.
 7 - Podem participar nas reuniões do Conselho Consultivo, a pedido do seu presidente, representantes e técnicos de departamentos governamentais ou de outras entidades públicas ou privadas, bem como cidadãos cuja audição ou contributo sejam relevantes para a actividade do Conselho Consultivo.
 
 8 - O mandato dos membros do Conselho Consultivo é exercido gratuitamente, não dando direito à percepção de senhas de presença.
+
+> Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 31/2014 - Diário da República n.º 41/2014, Série I de 2014-02-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-2014-572382), em vigor a partir de 2014-03-01
