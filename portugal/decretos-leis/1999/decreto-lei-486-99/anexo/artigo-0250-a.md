@@ -8,7 +8,9 @@ b) Emitentes de valores mobiliários representativos de dívida admitidos à neg
 
 2 - O disposto nas alíneas b) e d) do n.º 2 e no n.º 4 do artigo 249.º não se aplica ao Estado e suas autoridade regionais e locais.
 
-3 - A presente subsecção não é aplicável a valores mobiliários representativos de dívida emitidos por prazo inferior a um ano.
+3 - A presente subsecção não é aplicável a valores mobiliários representativos de dívida emitidos por prazo inferior a um ano, salvo o que diferentemente se estabeleça em legislação especial.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 29/2014 - Diário da República n.º 39/2014, Série I de 2014-02-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2014-572638), em vigor a partir de 2014-03-02, produz efeitos a partir de 2014-03-02
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 18/2013 - Diário da República n.º 26/2013, Série I de 2013-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2013-258114), em vigor a partir de 2013-02-07, produz efeitos a partir de 2013-02-07
 
