@@ -1,14 +1,22 @@
 #### ML1Armas de canos de alma lisa de calibre inferior a 20 mm, outras armas e armas automáticas de calibre igual ou inferior a 12,7 mm (calibre 0,50 polegada) e acessórios, como se segue, e componentes especialmente concebidos para as mesmas:
 
-a. Espingardas, carabinas, revólveres, pistolas, pistolas-metralhadoras e metralhadoras;
+*Nota* *O ponto ML1. não abrange:*
 
-*Nota* *O ponto ML1.a. não abrange os seguintes artigos*:
+*a.* *Armas de fogo especialmente concebidas para munições inertes e inaptas para lançar um projétil:*
 
-*a.* *Mosquetes, espingardas e carabinas de fabrico anterior a 1938*;
+*b.* *Armas de fogo especialmente concebidas para lançar projéteis com cabo de ligação sem carga altamente explosiva ou ligação de comunicações, com alcance igual ou inferior a 500 m;*
 
-*b.* *Réplicas de mosquetes, espingardas e carabinas cujos originais tenham sido fabricados antes de 1890*;
+*c.* *Armas de percussão periférica e que não sejam de tipo totalmente automático.*
 
-*c.* *Revólveres, pistolas e metralhadoras de fabrico anterior a 1890 e respetivas réplicas*;
+a. Espingardas e armas combinadas, pistolas e revólveres, metralhadoras, pistolas-metralhadoras e armas de canos rotativos;
+
+*Nota* *O ponto ML1.a. não abrange os seguintes artigos:*
+
+a. *Espingardas e armas combinadas de fabrico anterior a 1938;*
+
+b. *Réplicas de espingardas e armas combinadas cujos originais tenham sido fabricados antes de 1890;*
+
+c. *Pistolas e revólveres, armas de canos rotativos e metralhadoras de fabrico anterior a 1890 e respetivas réplicas.*
 
 b. Armas de canos de alma lisa, como se segue:
 
@@ -18,16 +26,32 @@ b. Armas de canos de alma lisa, como se segue:
 
 a. De tipo totalmente automático;
 
-b. De tipo semi-automático ou de tipo "pump";
+b. De tipo semi-automático ou de tipo *pump*;
+
+*Nota* *O ponto ML1.b. não abrange os seguintes artigos:*
+
+*a.* *Armas de canos de alma lisa de fabrico anterior a 1938;*
+
+*b.* *Réplicas de armas de canos de alma lisa cujos originais tenham sido fabricados antes de 1890;*
+
+*c.* *Armas de cano de alma lisa destinadas à caça ou a fins desportivos. Estas armas não podem ser especialmente concebidas para uso militar nem de tipo totalmente automático;*
+
+*d.* *Armas de cano de alma lisa especialmente concebidas para qualquer das seguintes atividades:*
+
+*1.* *Abate de animais domésticos;*
+
+*2.* *Tranquilização de animais;*
+
+*3.* *Realização de testes sísmicos;*
+
+*4.* *Lançamento de projéteis industriais; ou*
+
+*5.* *Paralisação de Engenhos Explosivos Improvisados (IED).*
+
+*N.B.* *Para equipamento de paralisação, ver também os pontos ML4 e 1A006 da Lista de Produtos e Tecnologias de Dupla Utilização da União Europeia.*
 
 c. Armas que utilizem munições sem caixa de cartucho;
 
-d. Silenciadores, suportes especiais para armas de tiro, carregadores, miras e tapa chamas destinados às armas referidas nos pontos ML1.a., ML1.b. ou ML1.c.
+d. Carregadores amovíveis, silenciadores, suportes especiais para armas de tiro, alças óticas e tapa chamas destinados às armas referidas nos pontos ML1.a., ML1.b. ou ML1.c.
 
-*Nota 1* *O ponto ML1 não abrange as armas de cano de alma lisa destinadas à caça ou a fins desportivos. Estas armas não podem ser especialmente concebidas para uso militar nem de tipo totalmente automático*.
-
-*Nota 2* *O ponto ML1 não abrange as armas de fogo especialmente concebidas para munições inertes e inaptas para utilizar munições referidas no ponto ML3*.
-
-*Nota 3* *O ponto ML1 não abrange as armas de percussão periférica e que não sejam de tipo totalmente automático*.
-
-*Nota 4* *O ponto ML1.d. não abrange alças óticas sem tratamento de imagem eletrónico com uma ampliação inferior ou igual a 4 x, desde que não sejam especialmente concebidas ou modificadas para uso militar*.
+*Nota* *O ponto ML1.d. não abrange as alças óticas sem tratamento de imagem eletrónico com uma ampliação inferior ou igual a 9 x, desde que não sejam especialmente concebidas ou modificadas para uso militar, nem incorporem retículos especialmente concebidos para uso militar.*
