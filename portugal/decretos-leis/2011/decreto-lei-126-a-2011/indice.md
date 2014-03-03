@@ -110,7 +110,7 @@
 
 #### Secção II — Organismos da administração indirecta do Estado
 
-[Artigo 36.º — Alto Comissariado para a Imigração e Diálogo Intercultural, I. P.](artigo-0036.md)
+[Artigo 36.º — Alto Comissariado para as Migrações, I.P.](artigo-0036.md)
 
 [Artigo 37.º — Agência para a Modernização Administrativa, I. P.](artigo-0037.md)
 
