@@ -228,6 +228,8 @@
 
 [Artigo 92.º — Monitorização e fiscalização](artigo-0092.md)
 
+[Artigo 92.º-A — Entidades interlocutoras](artigo-0092-a.md)
+
 [Artigo 93.º — Norma revogatória](artigo-0093.md)
 
 [Assinatura](assinatura.md)
