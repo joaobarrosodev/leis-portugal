@@ -18,7 +18,7 @@ ii) Qualquer molusco pertencente ao filo *Mollusca*;
 
 iii) Qualquer crustáceo pertencente ao subfilo *Crustacea*;
 
-f) «Estabelecimento de transformação autorizado»: qualquer empresa do sector alimentar acreditada, nos termos do artigo 4.º do Regulamento (CE) n.º 853/2004do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, que estabelece regras específicas de higiene aplicáveis aos géneros alimentícios de origem animal ([^17^](http://publications.europa.eu/resource/cellar/4ccc1ea9-9cbc-4e9b-a863-8ff9cef4ad6c.0018.03/DOC_1#E0017)), para a transformação de animais de aquicultura que se destinem ao consumo humano; e autorizada nos termos dos artigos 4.º e 5.º da presente directiva;
+f) «Estabelecimento de transformação autorizado»: qualquer empresa do sector alimentar acreditada, nos termos do artigo 4.º do Regulamento (CE) n.º 853/2004do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, que estabelece regras específicas de higiene aplicáveis aos géneros alimentícios de origem animal ([^17^](http://publications.europa.eu/resource/cellar/476d15e4-2403-4a43-8690-60822afdb5c6.0018.02/DOC_1#E0017)), para a transformação de animais de aquicultura que se destinem ao consumo humano; e autorizada nos termos dos artigos 4.º e 5.º da presente directiva;
 
 g) «Operador de um estabelecimento de transformação autorizado»: a pessoa singular ou colectiva responsável pelo cumprimento dos requisitos da presente directiva no estabelecimento de transformação autorizado sob o seu controlo;
 
@@ -46,7 +46,7 @@ a) As definições técnicas constantes do anexo I;
 
 b) Se for caso disso, as definições estabelecidas:
 
-i) Nos artigos 2.º e 3.º do Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho, de 28 de Janeiro de 2002, que determina os princípios e normas gerais da legislação alimentar, cria a Autoridade Europeia para a Segurança dos Alimentos e estabelece procedimentos em matéria de segurança dos géneros alimentícios ([^18^](http://publications.europa.eu/resource/cellar/4ccc1ea9-9cbc-4e9b-a863-8ff9cef4ad6c.0018.03/DOC_1#E0018));
+i) Nos artigos 2.º e 3.º do Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho, de 28 de Janeiro de 2002, que determina os princípios e normas gerais da legislação alimentar, cria a Autoridade Europeia para a Segurança dos Alimentos e estabelece procedimentos em matéria de segurança dos géneros alimentícios ([^18^](http://publications.europa.eu/resource/cellar/476d15e4-2403-4a43-8690-60822afdb5c6.0018.02/DOC_1#E0018));
 
 ii) No artigo 2.º do Regulamento (CE) n.º 852/2004;
 

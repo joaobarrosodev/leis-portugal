@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2006-12-14 | leis-portugal (ato por identificar) |
 | 2008-05-21 | DIRECTIVA 2008/53/CE |
 | 2012-11-15 | DIRETIVA DE EXECUÇÃO 2012/31/EU |
+| 2014-03-06 | DIRETIVA DE EXECUÇÃO 2014/22/UE |
