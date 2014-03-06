@@ -8,9 +8,7 @@ A COMISSÃO EUROPEIA,
 
 Tendo em conta o Tratado sobre o Funcionamento da União Europeia,
 
-Tendo em conta o Regulamento (CE) n.º 216/2008 do Parlamento Europeu e do Conselho, de 20 de fevereiro de 2008, relativo a regras comuns no domínio da aviação civil e que cria a Agência Europeia para a Segurança da Aviação, e que revoga a Diretiva 91/670/CEE do Conselho, o Regulamento (CE) n.º 1592/2002 e a Diretiva 2004/36/CE [([^1])](http://publications.europa.eu/resource/cellar/3cc00bdc-955e-11e3-8c34-01aa75ed71a1.0019.03/DOC_1#ntr1-L_2014044PT.01000101-E0001), conforme alterado pelo Regulamento (CE) n.º 1108/2009 do Parlamento Europeu e do Conselho, de 21 de outubro de 2009 [([^2])](http://publications.europa.eu/resource/cellar/3cc00bdc-955e-11e3-8c34-01aa75ed71a1.0019.03/DOC_1#ntr2-L_2014044PT.01000101-E0002), nomeadamente o artigo 8.º-A, n.º 5,
-
-Considerando o seguinte:
+Tendo em conta o Regulamento (CE) n.º 216/2008 do Parlamento Europeu e do Conselho, de 20 de fevereiro de 2008, relativo a regras comuns no domínio da aviação civil e que cria a Agência Europeia para a Segurança da Aviação, e que revoga a Diretiva 91/670/CEE do Conselho, o Regulamento (CE) n.º 1592/2002 e a Diretiva 2004/36/CE ([^1^](http://publications.europa.eu/resource/cellar/8720af13-47b1-4807-b0d6-5a7e6aa5d20c.0001.02/DOC_1#E0001)), conforme alterado pelo Regulamento (CE) n.º 1108/2009 do Parlamento Europeu e do Conselho, de 21 de outubro de 2009 ([^2^](http://publications.europa.eu/resource/cellar/8720af13-47b1-4807-b0d6-5a7e6aa5d20c.0001.02/DOC_1#E0002)), nomeadamente o artigo 8.º-A, n.º 5,
 
 (1) O Regulamento (CE) n.º 216/2008 visa garantir e manter um nível elevado e uniforme de segurança operacional da aviação civil em toda a Europa.
 

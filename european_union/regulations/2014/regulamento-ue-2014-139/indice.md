@@ -24,8 +24,54 @@
 
 [Artigo 11.º — Entrada em vigor e aplicação](artigo-0011.md)
 
+## ANEXO I
+
+[Definições dos termos utilizados nos anexos II a IV](anexo-i/definicoes-dos-termos-utilizados-nos-anexos-ii-a-iv.md)
+
+## ANEXO II
+
+### Parte Requisitos aplicáveis às autoridades — Aeródromos (Parte ADR.AR)
+
+[SUBPARTE A — REQUISITOS GERAIS (ADR.AR.A)](anexo-ii/subparte-a.md)
+
+[SUBPARTE B — GESTÃO (ADR.AR.B)](anexo-ii/subparte-b.md)
+
+[SUBPARTE C — SUPERVISÃO, CERTIFICAÇÃO E REGIME SANCIONATÓRIO (ADR.AR.C)](anexo-ii/subparte-c.md)
+
+## ANEXO III
+
+### Parte Requisitos aplicáveis às organizações — Operadores de aeródromos (Parte-ADR.OR)
+
+[SUBPARTE A — REQUISITOS GERAIS (ADR.OR.A)](anexo-iii/subparte-a.md)
+
+[SUBPARTE B — CERTIFICAÇÃO (ADR.OR.B)](anexo-iii/subparte-b.md)
+
+[SUBPARTE C — RESPONSABILIDADES ADICIONAIS DO OPERADOR DO AERÓDROMO (ADR.OR.C)](anexo-iii/subparte-c.md)
+
+[SUBPARTE D — GESTÃO (ADR.OR.D)](anexo-iii/subparte-d.md)
+
+[SUBPARTE E — MANUAL E DOCUMENTAÇÃO DO AERÓDROMO (ADR.OR.E)](anexo-iii/subparte-e.md)
+
+## ANEXO IV
+
+### Parte Requisitos aplicáveis às operações — Aeródromos (Parte ADR.OPS)
+
+[SUBPARTE A — DADOS DO AERÓDROMO (ADR.OPS.A)](anexo-iv/subparte-a.md)
+
+[SUBPARTE B — SERVIÇOS OPERACIONAIS, EQUIPAMENTO E INSTALAÇÕES DO AERÓDROMO (ADR.OPS.B)](anexo-iv/subparte-b.md)
+
+[SUBPARTE C — MANUTENÇÃO DO AERÓDROMO (ADR.OPS.C)](anexo-iv/subparte-c.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/3cc00bdc-955e-11e3-8c34-01aa75ed71a1.0019.03/DOC_1#ntc1-L_2014044PT.01000101-E0001) [JO L 79 de 13.3.2008, p. 1](http://publications.europa.eu/resource/oj/JOL_2008_079_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/8720af13-47b1-4807-b0d6-5a7e6aa5d20c.0001.02/DOC_1#src.E0001)) JO L 79 de 13.3.2008, p. 1.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/3cc00bdc-955e-11e3-8c34-01aa75ed71a1.0019.03/DOC_1#ntc2-L_2014044PT.01000101-E0002) [JO L 309 de 24.11.2009, p. 51](http://publications.europa.eu/resource/oj/JOL_2009_309_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/8720af13-47b1-4807-b0d6-5a7e6aa5d20c.0001.02/DOC_1#src.E0002)) JO L 309 de 24.11.2009, p. 51.
+
+> ([^3^](http://publications.europa.eu/resource/cellar/8720af13-47b1-4807-b0d6-5a7e6aa5d20c.0001.02/DOC_1#src.E0003)) JO L 167 de 4.7.2003, p. 23.
+
+> ([^4^](http://publications.europa.eu/resource/cellar/8720af13-47b1-4807-b0d6-5a7e6aa5d20c.0001.02/DOC_1#src.E0004)) JO L 295 de 12.11.2010, p. 35.
+
+> ([^5^](http://publications.europa.eu/resource/cellar/8720af13-47b1-4807-b0d6-5a7e6aa5d20c.0001.02/DOC_1#src.E0005)) JO L 294 de 13.11.2007, p. 3.
+
+> ([^6^](http://publications.europa.eu/resource/cellar/8720af13-47b1-4807-b0d6-5a7e6aa5d20c.0001.02/DOC_1#src.E0006)) JO L 295 de 14.11.2007, p. 7.

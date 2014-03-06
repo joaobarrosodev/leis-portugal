@@ -26,7 +26,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 12) «Movimento», a descolagem ou aterragem;
 
-13) «Obstáculo», todos os objetos fixos (temporários ou permanentes) e móveis, ou partes dos mesmos: — localizados numa área destinada ao movimento de aeronaves no solo, ou — erguidos acima de uma superfície definida para proteger as aeronaves em voo, ou — situados fora dessas superfícies definidas e que tenham sido avaliados como sendo um perigo para a navegação aérea;
+13) «Obstáculo», todos os objetos fixos (temporários ou permanentes) e móveis, ou partes dos mesmos:
 
 — localizados numa área destinada ao movimento de aeronaves no solo, ou
 
