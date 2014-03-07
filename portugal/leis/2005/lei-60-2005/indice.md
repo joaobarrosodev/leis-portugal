@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Condições de aposentação ordinária](artigo-0003.md)
 
+[Artigo 3.º-A — Condições de aposentação ordinária](artigo-0003-a.md)
+
 [Artigo 4.º — Condições de aposentação antecipada](artigo-0004.md)
 
 [Artigo 5.º — Cálculo da pensão de aposentação](artigo-0005.md)
