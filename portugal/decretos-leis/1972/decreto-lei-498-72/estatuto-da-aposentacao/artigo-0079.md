@@ -1,8 +1,8 @@
-###### Artigo 79.º — Cumulação de pensão e remuneração
+###### Artigo 79.º — Suspensão da pensão
 
-1 - Os aposentados, bem como os referidos no n.º 6 do artigo anterior, autorizados a exercer funções públicas não podem cumular o recebimento da pensão com qualquer remuneração correspondente àquelas funções.
+1 - No período que durar o exercício das funções públicas autorizadas os aposentados, reformados, reservistas fora de efetividade e equiparados não recebem pensão ou remuneração de reserva ou equiparada.
 
-2 - Durante o exercício daquelas funções é suspenso o pagamento da pensão ou da remuneração, consoante a opção do aposentado.
+2 - Cessado o exercício de funções públicas, o pagamento da pensão ou da remuneração de reserva ou equiparada, com valor atualizado nos termos gerais, é retomado.
 
 3 - Caso seja escolhida a suspensão da pensão, o pagamento da mesma é retomado, sendo esta actualizada nos termos gerais, findo o período da suspensão.
 
@@ -10,9 +10,7 @@
 
 5 - O incumprimento pontual do dever de comunicação estabelecido no número anterior constitui o dirigente máximo do serviço, entidade ou empresa, pessoal e solidariamente responsável, juntamente com o aposentado, pelo reembolso à CGA, I. P., das importâncias que esta venha a abonar indevidamente em consequência daquela omissão.»
 
-2 - O disposto nos artigos 78.º e 79.º do Decreto-Lei n.º 498/72, de 9 de Dezembro, alterado pelo Decreto-Lei n.º 179/2005, de 2 de Novembro, tem natureza imperativa, prevalecendo sobre quaisquer outras normas, gerais ou excepcionais, em contrário, sem prejuízo do disposto no número seguinte.
-
-3 - É ressalvado do disposto no número anterior o regime constante do Decreto-Lei n.º 89/2010, de 21 de Julho, durante o período da sua vigência, que permite aos sujeitos por ele abrangidos cumular a pensão com uma terça parte da remuneração base que competir às funções exercidas ou, quando lhes seja mais favorável, cumular a remuneração base que competir a tais funções acrescida de uma terça parte da pensão que lhes seja devida.
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 11/2014 - Diário da República n.º 46/2014, Série I de 2014-03-06](https://diariodarepublica.pt/dr/detalhe/lei/11-2014-572144), em vigor a partir de 2014-03-07
 
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 137/2010 - Diário da República n.º 250/2010, Série I de 2010-12-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2010-306615), em vigor a partir de 2010-12-29
 

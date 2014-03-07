@@ -14,6 +14,8 @@ e) Sejam mandados reformar por deliberação do Conselho de Ministros, nos termo
 
 f) Devam ser reformados, segundo a lei, por efeito da aplicação de outra pena.»
 
+> Revogado pelo/a Artigo 7.º do/a [Lei n.º 11/2014 - Diário da República n.º 46/2014, Série I de 2014-03-06](https://diariodarepublica.pt/dr/detalhe/lei/11-2014-572144), em vigor a partir de 2014-03-07
+
 > Alterado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 503/99 - Diário da República n.º 271/1999, Série I-A de 1999-11-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/503-1999-643282), em vigor a partir de 2000-05-01
 
 > Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 241/98 - Diário da República n.º 181/1998, Série I-A de 1998-08-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/241-1998-435237), em vigor a partir de 1998-08-12
