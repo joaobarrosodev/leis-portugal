@@ -50,6 +50,10 @@ O limite de 20 t, no caso das embarcações licenciadas ao abrigo da alínea e).
 
 8.º O não cumprimento das limitações previstas no que diz respeito às artes de pesca referidas no número anterior ou dos limites previstos na alínea b) do n.º 4, bem assim do disposto nos artigos 5.º e 6.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R2347" title="Link para Regulamento da Comunidade Europeia">2347/2002</a>, de 16 de Dezembro, poderá implicar a não renovação da licença para a pesca dirigida a espécies de profundidade.
 
-9.º No continente, o desembarque de espécies de profundidade em quantidade superior a 100 kg só pode ter lugar nos seguintes portos: Viana do Castelo, Póvoa de Varzim, Matosinhos, Aveiro, Figueira da Foz, Nazaré, Peniche, Sesimbra, Setúbal, Sines, Sagres, Portimão, Olhão e Vila Real de Santo António.
+9.º (Revogado)
 
 10.º Em 2004, os armadores que pretendam licenciar embarcações para a pesca de espécies de profundidade, nos termos do presente diploma, dispõem de 10 dias úteis, contados a partir da data da sua entrada em vigor, para requerer o licenciamento respectivo à Direcção-Geral das Pescas e Aquicultura.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1157/2010 - Diário da República n.º 215/2010, Série I de 2010-11-05](https://diariodarepublica.pt/dr/detalhe/portaria/1157-2010-309066), produz efeitos a partir de 2010-11-06
+
+> Alterado pelo/a Artigo 7.º do/a [Portaria n.º 58/2014 - Diário da República n.º 47/2014, Série I de 2014-03-07](https://diariodarepublica.pt/dr/detalhe/portaria/58-2014-572420), em vigor a partir de 2014-03-08
