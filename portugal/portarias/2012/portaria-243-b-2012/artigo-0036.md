@@ -16,4 +16,12 @@ P é a classificação, na escala inteira de 0 a 200 pontos, obtida no exame a q
 
 4 - Só podem ser certificados para efeitos de prosseguimento de estudos no ensino superior os alunos em que o valor de CFCEPE e a classificação obtida no exame a que se refere a alínea a) do n.º 2 do artigo 31.º da presente portaria sejam iguais ou superiores a 95.
 
+5 - Para os alunos abrangidos pelo disposto na alínea c) do n.º 2 e n.º 5 do artigo 29.º do Decreto-Lei n.º 139/2012, de 5 de julho, alterado pelo Decreto-Lei n.º 91/2013, de 10 de julho, que, cumulativamente, se encontrem matriculados, concluam o 12.º ano de escolaridade e venham a requerer a avaliação sumativa externa no ano letivo de 2013-2014, a CFCEPE é, segundo a opção do aluno:
+
+a) O valor resultante do cálculo da expressão (7CFC+3M)/10, aplicando-se o previsto nos n.os 1 e 2 do presente artigo;
+
+b) O valor resultante do cálculo da expressão (8CFC+2P)/10, aplicando-se o previsto nos n.os 3 e 4 do presente artigo.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 59-B/2014 - Diário da República n.º 47/2014, 1º Suplemento, Série I de 2014-03-07](https://diariodarepublica.pt/dr/detalhe/portaria/59-b-2014-302501), em vigor a partir de 2014-03-08
+
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 419-B/2012 - Diário da República n.º 246/2012, 1º Suplemento, Série I de 2012-12-20](https://diariodarepublica.pt/dr/detalhe/portaria/419-b-2012-292693), em vigor a partir de 2012-12-21
