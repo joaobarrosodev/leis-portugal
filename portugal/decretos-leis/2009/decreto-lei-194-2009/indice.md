@@ -10,7 +10,7 @@
 
 [Artigo 3.º — Serviços de interesse geral](artigo-0003.md)
 
-[Artigo 4.º — Exclusividade territorial](artigo-0004.md)
+[Artigo 4.º — Exclusividade territorial e obrigação de ligação](artigo-0004.md)
 
 [Artigo 5.º — Princípios gerais](artigo-0005.md)
 
@@ -27,6 +27,10 @@
 [Artigo 10.º — Análise de desempenho](artigo-0010.md)
 
 [Artigo 11.º — Entidade reguladora dos serviços](artigo-0011.md)
+
+[Artigo 11.º-A — Regulação económica](artigo-0011-a.md)
+
+[Artigo 11.º-B — Incumprimento dos regulamentos tarifários](artigo-0011-b.md)
 
 [Artigo 12.º — Regulação de níveis de qualidade do serviço prestado aos utilizadores](artigo-0012.md)
 
