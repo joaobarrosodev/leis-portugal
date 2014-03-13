@@ -45,3 +45,5 @@ i) Sejam efetuadas em parcelas com um declive igual ou superior a 15% em pelo me
 ii) Quando a parcela possua mais de 50% da sua superfície com declive inferior a 15%, a ajuda será calculada em função da respetiva repartição, «com» e «sem» alteração do perfil.
 
 6 - No caso da Região Demarcada do Douro a alteração do perfil com terraceamento ou manutenção dos socalcos do Douro aplica-se, independentemente do declive, à abertura sistemática de terraços, ou de terraços de trabalho para instalação de vinhas ao alto, ou manutenção dos socalcos do Douro, em pelo menos 50% da sua área total, entendendo-se por socalcos do Douro plataformas horizontais ou inclinadas suportadas por muros em pedra posta.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 67/2014 - Diário da República n.º 50/2014, Série I de 2014-03-12](https://diariodarepublica.pt/dr/detalhe/portaria/67-2014-571899), em vigor a partir de 2014-03-13
