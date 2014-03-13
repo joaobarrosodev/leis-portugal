@@ -1,9 +1,11 @@
-###### Artigo 19.º — Licença e registo do exercício de actividade de agência
+###### Artigo 19.º — Informação sobre o exercício de atividade de agência
 
-1 - O exercício da actividade de agência está sujeito à emissão de licença, que deve constar de alvará numerado.
+1 - (Revogado).
 
-2 - O serviço público de emprego mantém actualizado e disponibiliza por via electrónica para acesso público o registo nacional das agências, com a informação prevista no n.º 2 do artigo 8.º
+2 - O serviço público de emprego mantém atualizado e disponibiliza por via eletrónica para acesso público o registo nacional das agências, o qual contém a identificação das agências privadas de colocação de candidatos a emprego, estabelecidas em território nacional ou não estabelecidas em território nacional que nele prestem serviços ocasionais e esporádicos, incluindo o número de identificação fiscal ou número de identificação de pessoa coletiva, o domicílio, sede ou estabelecimento principal, a indicação de eventual suspensão, interdição ou cessação de atividade e, caso seja aplicável, informação sobre a constituição de caução para o repatriamento de candidato a emprego, ou de instrumento financeiro equivalente, no caso de agências não estabelecidas.
 
 3 - O registo referido no número anterior tem carácter público, podendo qualquer interessado pedir certidão das inscrições nele constantes.
 
-4 - Constitui contra-ordenação muito grave a violação do disposto no n.º 1 punível com coima de (euro) 1400 a (euro) 3000 ou (euro) 6000, consoante se trate de pessoa singular ou pessoa colectiva.
+4 - (Revogado).
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 5/2014 - Diário da República n.º 30/2014, Série I de 2014-02-12](https://diariodarepublica.pt/dr/detalhe/lei/5-2014-572582), em vigor a partir de 2014-03-13

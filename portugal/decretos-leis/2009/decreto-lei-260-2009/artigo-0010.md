@@ -12,7 +12,7 @@ c) Assegurar o repatriamento dos trabalhadores, findo o trabalho objecto do cont
 
 3 - A empresa de trabalho temporário deve, ainda, comunicar com cinco dias de antecedência ao serviço com competência inspectiva do ministério responsável pela área laboral a identidade dos trabalhadores a ceder para o estrangeiro, o utilizador, o local de trabalho, o início e o termo previsíveis da deslocação, bem como a constituição da caução e a garantia das prestações, nos termos das alíneas a) e b) do n.º 1.
 
-4 - O disposto nos n.os 6 a 8 do artigo 7.º do presente decreto-lei bem como no artigo 190.º e no n.º 1 do artigo 191.º do Código do Trabalho é aplicável à caução referida na alínea a) do n.º 1.
+4 - O disposto nos n.os 10 a 12 do artigo 7.º, bem como no artigo 190.º e no n.º 1 do artigo 191.º do Código do Trabalho é aplicável à caução referida na alínea a) do n.º 1.
 
 5 - Se a empresa de trabalho temporário não assegurar o repatriamento nas situações referidas na alínea c) do n.º 1, a pedido dos trabalhadores, o serviço público de emprego procede ao pagamento das despesas de repatriamento por conta da caução.
 
@@ -23,3 +23,5 @@ c) Assegurar o repatriamento dos trabalhadores, findo o trabalho objecto do cont
 8 - O serviço com competência inspectiva do ministério responsável pela área laboral deve comunicar imediatamente ao serviço público de emprego a informação obtida nos termos do disposto no n.º 3.
 
 9 - Constitui contra-ordenação grave a violação do disposto no n.º 1 e contra-ordenação leve a violação do disposto no n.º 3.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 5/2014 - Diário da República n.º 30/2014, Série I de 2014-02-12](https://diariodarepublica.pt/dr/detalhe/lei/5-2014-572582), em vigor a partir de 2014-03-13

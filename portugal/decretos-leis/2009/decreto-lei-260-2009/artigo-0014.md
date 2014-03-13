@@ -14,4 +14,6 @@ d) Selecção, orientação ou formação profissional, desde que desenvolvida c
 
 3 - Para efeitos do disposto nos números anteriores, deve a agência realizar por si os serviços que constituem o seu objecto, sem recorrer a subcontratação de terceiros.
 
-4 - Constitui contra-ordenação muito grave a violação do disposto no número anterior punível com coima de (euro) 1400 a (euro) 3000 ou (euro) 6000, consoante se trate de pessoa singular ou pessoa colectiva.
+4 - A violação do disposto no número anterior constitui contraordenação muito grave, punível com coima de (euro) 2800 a (euro) 6000 ou (euro) 12 000, consoante se trate de pessoa singular ou pessoa coletiva.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 5/2014 - Diário da República n.º 30/2014, Série I de 2014-02-12](https://diariodarepublica.pt/dr/detalhe/lei/5-2014-572582), em vigor a partir de 2014-03-13

@@ -1,15 +1,9 @@
-###### Artigo 22.º — Cessação da licença para o exercício da actividade de agência
+###### Artigo 22.º — Exercício ilegal e interdição temporária da atividade
 
-1 - O membro do Governo responsável pela área laboral revoga, sob proposta do serviço público de emprego, a licença de exercício de actividade da agência, sempre que:
+1 - O serviço com competência inspetiva do ministério responsável pela área laboral interdita temporariamente, nos termos do regime geral do ilícito de mera ordenação social, constante do Decreto-Lei n.º 433/82, de 27 de outubro, alterado pelos Decretos-Leis n.os 356/89, de 17 de outubro, 244/95, de 14 de setembro, e 323/2001, de 17 de dezembro, e pela Lei n.º 109/2001, de 24 de dezembro, o exercício de atividade da agência sempre que se verifique a sua ilegalidade por violação do disposto no n.º 3 do artigo 14.º, no n.º 7 do artigo 16.º, na alínea f) do n.º 1 do artigo 23.º, no n.º 1 do artigo 26.º e no n.º 1 do artigo 28.º
 
-a) Não seja feita prova, durante o prazo previsto no n.º 1 do artigo anterior, dos requisitos cuja ausência originou a suspensão;
+2 - A condenação na sanção acessória prevista no número anterior por ausência de situação contributiva regularizada perante a administração tributária ou a segurança social nacionais não pode ter lugar na pendência do processo de autorização do pagamento em prestações da dívida em causa.
 
-b) Haja violação do disposto no n.º 3 do artigo 14.º;
+3 - A interdição é comunicada ao serviço público de emprego no prazo de 10 dias a contar da decisão final de aplicação da sanção.
 
-c) Cobre directa ou indirectamente de forma reiterada quaisquer importâncias em numerário ou em espécie ao candidato a emprego;
-
-d) Efectue colocações de candidato a emprego de forma reiterada que não garantam boas condições de trabalho, tanto do ponto de vista físico como moral, nos termos previstos nas alíneas a) a c) do n.º 1 e a) e b) do n.º 2 do artigo 27.º
-
-2 - A licença caduca se a agência suspender o exercício da actividade durante 12 meses, por motivo diverso da proibição ou interdição do exercício da actividade.
-
-3 - O titular da licença está obrigado à devolução do respectivo alvará ao serviço público de emprego, sempre que haja lugar a alteração do seu termo ou a mesma cesse.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 5/2014 - Diário da República n.º 30/2014, Série I de 2014-02-12](https://diariodarepublica.pt/dr/detalhe/lei/5-2014-572582), em vigor a partir de 2014-03-13

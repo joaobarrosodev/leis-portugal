@@ -36,7 +36,9 @@
 
 [Artigo 13.º — Segurança social e seguro de acidente de trabalho](artigo-0013.md)
 
-### Capítulo III — Do exercício e licenciamento da actividade de agência
+### Capítulo III — Do acesso e exercício à atividade de agência
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 5/2014 - Diário da República n.º 30/2014, Série I de 2014-02-12](https://diariodarepublica.pt/dr/detalhe/lei/5-2014-572582), em vigor a partir de 2014-03-13
 
 #### Secção I — Do exercício da actividade de agência
 
@@ -44,21 +46,23 @@
 
 [Artigo 15.º — Incompatibilidades](artigo-0015.md)
 
-#### Secção II — Procedimento de concessão da licença
+#### Secção II — Do acesso à atividade de agência
 
-[Artigo 16.º — Licença para o exercício da actividade de agência](artigo-0016.md)
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 5/2014 - Diário da República n.º 30/2014, Série I de 2014-02-12](https://diariodarepublica.pt/dr/detalhe/lei/5-2014-572582), em vigor a partir de 2014-03-13
+
+[Artigo 16.º — Mera comunicação prévia](artigo-0016.md)
 
 [Artigo 17.º — Procedimento de concessão da licença para o exercício da actividade de agência](artigo-0017.md)
 
 [Artigo 18.º — Caução para o exercício da actividade de agência](artigo-0018.md)
 
-[Artigo 19.º — Licença e registo do exercício de actividade de agência](artigo-0019.md)
+[Artigo 19.º — Informação sobre o exercício de atividade de agência](artigo-0019.md)
 
 [Artigo 20.º — Verificação da manutenção dos requisitos para o exercício da actividade de agência](artigo-0020.md)
 
 [Artigo 21.º — Suspensão da licença para o exercício da actividade de agência](artigo-0021.md)
 
-[Artigo 22.º — Cessação da licença para o exercício da actividade de agência](artigo-0022.md)
+[Artigo 22.º — Exercício ilegal e interdição temporária da atividade](artigo-0022.md)
 
 #### Secção III — Da relação da intermediação laboral
 
@@ -74,6 +78,8 @@
 
 [Artigo 28.º — Dever de informação](artigo-0028.md)
 
+[Artigo 28.º-A — Responsabilidade penal e civil por não repatriamento](artigo-0028-a.md)
+
 ### Capítulo IV — Do controlo do exercício da actividade
 
 [Artigo 29.º — Competência para inspecção](artigo-0029.md)
@@ -81,6 +87,12 @@
 ### Capítulo V — Disposições complementares, transitórias e finais
 
 [Artigo 30.º — Eliminação de certidões](artigo-0030.md)
+
+[Artigo 30.º-A — Reconhecimento mútuo](artigo-0030-a.md)
+
+[Artigo 30.º-B — Balcão único eletrónico dos serviços](artigo-0030-b.md)
+
+[Artigo 30.º-C — Cooperação administrativa](artigo-0030-c.md)
 
 [Artigo 31.º — Regime das contra-ordenações](artigo-0031.md)
 
@@ -93,3 +105,5 @@
 [Artigo 35.º — Norma revogatória](artigo-0035.md)
 
 [Artigo 36.º — Entrada em vigor](artigo-0036.md)
+
+[Assinatura](assinatura.md)

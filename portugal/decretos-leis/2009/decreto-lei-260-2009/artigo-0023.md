@@ -16,8 +16,10 @@ f) Assegurar a gratuitidade dos serviços prestados ao candidato a emprego, não
 
 g) Respeitar as normas sobre idade mínima de admissão para prestar trabalho e escolaridade obrigatória na inscrição e colocação de candidatos a emprego.
 
-2 - Constitui contra-ordenação muito grave a violação do disposto nas alíneas b) e g) do número anterior punível com coima de (euro) 1400 a (euro) 3000 ou (euro) 6000, consoante se trate de pessoa singular ou pessoa colectiva.
+2 - Constitui contraordenação muito grave a violação do disposto nas alíneas b) e g) do número anterior, punível com coima de (euro) 2800 a (euro) 6000 ou (euro) 12 000, consoante se trate de pessoa singular ou pessoa coletiva.
 
-3 - Constitui contra-ordenação grave a violação do disposto nas alíneas a), e) e f) do número anterior punível com coima de (euro) 600 a (euro) 1300 ou (euro) 2000, consoante se trate de pessoa singular ou pessoa colectiva.
+3 - Constitui contraordenação grave a violação do disposto nas alíneas a), e) e f) do n.º 1, punível com coima de (euro) 1200 a (euro) 2600 ou (euro) 4000, consoante se trate de pessoa singular ou pessoa coletiva.
 
-4 - Constitui contra-ordenação leve a violação do disposto nas alíneas c) e d) do número anterior punível com coima de (euro) 150 a (euro) 300 ou (euro) 600, consoante se trate de pessoa singular ou pessoa colectiva.
+4 - Constitui contraordenação leve a violação do disposto nas alíneas c) e d) do n.º 1, punível com coima de (euro) 300 a (euro) 600 ou (euro) 1200, consoante se trate de pessoa singular ou pessoa coletiva.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 5/2014 - Diário da República n.º 30/2014, Série I de 2014-02-12](https://diariodarepublica.pt/dr/detalhe/lei/5-2014-572582), em vigor a partir de 2014-03-13

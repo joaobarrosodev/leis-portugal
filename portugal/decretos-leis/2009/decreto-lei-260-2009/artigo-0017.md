@@ -21,3 +21,5 @@ b) Verificação da adequação das instalações através de visita técnica, r
 8 - Após a assinatura do despacho para a emissão da licença, o serviço público de emprego notifica o requerente para, no prazo de 15 dias, fazer prova da constituição da caução.
 
 9 - A licença só é emitida e notificada ao requerente depois da apresentação da prova referida no número anterior.
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 5/2014 - Diário da República n.º 30/2014, Série I de 2014-02-12](https://diariodarepublica.pt/dr/detalhe/lei/5-2014-572582), em vigor a partir de 2014-03-13

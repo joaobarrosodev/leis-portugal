@@ -20,8 +20,12 @@ c) Recusar responder a questionários ou testes que não se relacionem com as ap
 
 d) Receber um documento comprovativo da sua inscrição como candidato a emprego na agência.
 
+e) Ser informado sobre a eventual existência de caução ou de instrumento financeiro equivalente, previstos no artigo 18.º, com a finalidade de garantir o repatriamento referido no n.º 3 do artigo 27.
+
 3 - O candidato a emprego está obrigado a responder e a prestar informações de acordo com o princípio da boa fé.
 
-4 - Constitui contra-ordenação grave a violação do disposto no n.º 2 punível com coima de (euro) 600 a (euro) 1300 ou (euro) 2000, consoante se trate de pessoa singular ou pessoa colectiva.
+4 - Constitui contraordenação grave a violação do disposto no n.º 2, punível com coima de (euro) 1200 a (euro) 2600 ou (euro) 4000, consoante se trate de pessoa singular ou pessoa coletiva.
 
-5 - Constitui contra-ordenação leve a violação do disposto no n.º 1 punível com coima de (euro) 150 a (euro) 300 ou (euro) 600, consoante se trate de pessoa singular ou pessoa colectiva.
+5 - Constitui contraordenação leve a violação do disposto no n.º 1, punível com coima de (euro) 300 a (euro) 600 ou (euro) 1200, consoante se trate de pessoa singular ou pessoa coletiva.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 5/2014 - Diário da República n.º 30/2014, Série I de 2014-02-12](https://diariodarepublica.pt/dr/detalhe/lei/5-2014-572582), em vigor a partir de 2014-03-13

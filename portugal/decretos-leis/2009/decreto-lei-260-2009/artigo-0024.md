@@ -1,19 +1,31 @@
 ###### Artigo 24.º — Deveres da agência
 
-1 - A agência deve comunicar, no prazo de 15 dias, ao serviço público de emprego, através da unidade orgânica local competente, as alterações a que se refere o n.º 1 do artigo 9.º
+1 - A agência deve comunicar ao serviço público de emprego através do balcão único eletrónico dos serviços, as seguintes informações:
 
-2 - A agência deve ainda:
+a) A alteração do domicílio, sede ou estabelecimento principal em Portugal, no prazo de 15 dias;
 
-a) Incluir em todos os contratos, correspondência, publicações, anúncios e de modo geral em toda a sua actividade externa o número e a data do alvará de licença para o exercício da respectiva actividade;
+b) A cessação da atividade em território nacional, quando neste estabelecida, ou no Estado membro de origem, quando opere a essa data em território nacional nos termos do n.º 3 do artigo 4.º do Decreto-Lei n.º 92/2010, de 26 de julho, no prazo de 15 dias;
 
-b) Comunicar à unidade orgânica local competente do serviço público de emprego, até 31 de Janeiro, por via electrónica, listagens com dados sobre a actividade desenvolvida no ano anterior, com a indicação do número de candidatos a emprego inscritos, das ofertas de emprego recebidas e das colocações efectuadas, por profissões e sectores de actividade económica;
+c) As listagens com dados sobre a atividade desenvolvida no ano anterior, com a indicação do número de candidatos a emprego inscritos, das ofertas de emprego recebidas e das colocações efetuadas, por profissões e setores de atividade económica, até ao dia 15 de janeiro;
 
-c) Comunicar ao serviço competente pelos assuntos consulares e comunidades portuguesas do ministério responsável pela área dos negócios estrangeiros, no caso de colocação no estrangeiro, por via electrónica, no prazo mínimo de 15 dias antes da saída do território nacional, a identificação do candidato a emprego, a identificação da entidade contratante, o local de trabalho e o início e termo previsíveis da colocação.
+d) A constituição e a extinção da caução ou do instrumento financeiro equivalente, previstos no artigo 18.º
 
-3 - O serviço competente pelos assuntos consulares e comunidades portuguesas do ministério responsável pela área dos negócios estrangeiros envia ao serviço com competência inspectiva do ministério responsável pela área laboral e ao serviço público de emprego a informação obtida nos termos da alínea c) do número anterior.
+2 - A agência deve ainda comunicar, por via eletrónica, ao serviço competente pelos assuntos consulares e comunidades portuguesas do ministério responsável pela área dos negócios estrangeiros, no caso de colocação no estrangeiro, no prazo mínimo de 15 dias antes da saída do território nacional:
 
-4 - A agência deve acautelar que o cidadão estrangeiro candidato a emprego é detentor do título de autorização de residência no País, nos termos definidos na legislação aplicável.
+a) A identificação do candidato a emprego;
 
-5 - Constitui contra-ordenação grave a violação do disposto no n.º 1 e nas alíneas b) a c) do n.º 2 punível com coima de (euro) 600 a (euro) 1300 ou (euro) 2000, consoante se trate de pessoa singular ou pessoa colectiva.
+b) A identificação da entidade contratante;
 
-6 - Constitui contra-ordenação leve a violação do disposto na alínea a) do n.º 2 punível com coima de (euro) 150 a (euro) 300 ou (euro) 600, consoante se trate de pessoa singular ou pessoa colectiva.
+c) O local de trabalho;
+
+d) O início e termo previsíveis da colocação.
+
+3 - O serviço competente pelos assuntos consulares e comunidades portuguesas do ministério responsável pela área dos negócios estrangeiros envia ao serviço com competência inspetiva do ministério responsável pela área laboral e ao serviço público de emprego a informação obtida nos termos do número anterior.
+
+4 - A agência deve acautelar que o cidadão nacional de país terceiro candidato a emprego em território nacional é detentor de título de autorização de residência em Portugal, ou outro título que lhe permita o exercício de atividade laboral, nos termos definidos na legislação aplicável.
+
+5 - Constitui contraordenação grave a violação do disposto nos n.os 1, 2 e 4, punível com coima de (euro) 1200 a (euro) 2600 ou (euro) 4000, consoante se trate de pessoa singular ou pessoa coletiva.
+
+6 - (Revogado).
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 5/2014 - Diário da República n.º 30/2014, Série I de 2014-02-12](https://diariodarepublica.pt/dr/detalhe/lei/5-2014-572582), em vigor a partir de 2014-03-13
