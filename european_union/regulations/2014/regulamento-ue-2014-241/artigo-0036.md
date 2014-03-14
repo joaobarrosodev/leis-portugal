@@ -1,0 +1,7 @@
+###### Artigo 36.º — Elementos excluídos dos direitos adquiridos de instrumentos de fundos próprios que não constituem auxílios estatais nos fundos próprios principais de nível 1, fundos próprios adicionais de nível 1 e outros elementos dos fundos próprios para efeitos do artigo 487.º, n.^os^ 1 e 2, do Regulamento (UE) n.º 575/2013
+
+1. Quando os instrumentos dos fundos forem objeto do tratamento previsto no artigo 487.º, n.^os^ 1 e 2, do Regulamento (UE) n.º 575/2013 durante o período de 1 de janeiro de 2014 a 31 de dezembro de 2021, podem ser objeto desse tratamento no todo ou em parte. Qualquer tratamento desse tipo não terá qualquer efeito sobre o cálculo do limite especificado no artigo 486.º, n.º 4, do Regulamento (UE) n.º 575/2013.
+
+2. Os instrumentos de fundos próprios a que se refere o n.º 1 poderão voltar a ser tratados como elementos a que se refere o artigo 484.º, n.º 3, do Regulamento (UE) n.º 575/2013, desde que sejam elementos a que se refere o artigo 484.º, n.º 3, do Regulamento (UE) n.º 575/2013 e que o seu montante já não exceda as percentagens aplicáveis a que se refere o artigo 486.º, n.º 2, do referido regulamento.
+
+3. Os instrumentos de fundos próprios a que se refere o n.º 1 poderão voltar a ser tratados como elementos a que se refere o artigo 484.º, n.º 4, do Regulamento (UE) n.º 575/2013, desde que sejam elementos a que se refere o artigo 484.º, n.^os^ 3 ou 4, do Regulamento (UE) n.º 575/2013 e que o seu montante já não exceda as percentagens aplicáveis a que se refere o artigo 486.º, n.º 3, do referido regulamento.

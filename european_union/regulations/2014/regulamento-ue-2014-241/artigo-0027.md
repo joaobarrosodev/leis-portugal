@@ -1,0 +1,3 @@
+###### Artigo 27.º — Significado de sustentável no que respeita à capacidade da instituição em termos de receitas para efeitos do artigo 78.º, n.º 1, alínea a), do Regulamento (UE) n.º 575/2013
+
+Sustentável, no que respeita à capacidade da instituição em termos de receitas nos termos do artigo 78.º, n.º 1, alínea a), do Regulamento (UE) n.º 575/2013 significa que a rentabilidade da instituição, tal como avaliada pela autoridade competente, continuará a ser sólida ou que não se antevê nenhuma mudança negativa após a substituição dos instrumentos por instrumentos de fundos próprios de qualidade igual ou superior, à data e no futuro previsível. A avaliação da autoridade competente deve ter em conta a rentabilidade da instituição em momentos de pressão.

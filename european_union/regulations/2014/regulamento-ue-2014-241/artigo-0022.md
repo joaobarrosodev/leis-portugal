@@ -1,0 +1,9 @@
+###### Artigo 22.º — Procedimentos e prazos para determinar se ocorreu um evento de desencadeamento para efeitos do artigo 52.º, n.º 1, alínea n), do Regulamento (UE) n.º 575/2013
+
+1. Se a instituição tiver estabelecido que o seu rácio de fundos próprios principais de nível 1 sofreu uma redução para um valor inferior àquele que ativa a conversão ou a diminuição do valor do instrumento ao nível da aplicação dos requisitos definidos na parte I, título II, do Regulamento (UE) n.º 575/2013, o órgão de administração ou qualquer outro órgão relevante da instituição determinará sem demora que ocorreu um evento de desencadeamento e haverá uma obrigação irrevogável de redução do valor ou de conversão do instrumento.
+
+2. O montante a reduzir ou converter deve ser determinado logo que possível e no período máximo de um mês a contar do momento em que se determina ter ocorrido o evento de desencadeamento nos termos do n.º 1.
+
+3. A autoridade competente pode exigir que o período máximo de um mês referido no n.º 2 seja reduzido nos casos em que considera existir certeza suficiente quanto ao montante a converter ou reduzir ou em que considera ser necessária uma conversão ou redução imediata.
+
+4. Nos casos em que é necessária uma reapreciação independente do montante a reduzir ou converter de acordo com as disposições que regem o instrumento de fundos próprios adicionais de nível 1, ou em que a autoridade competente exige uma reapreciação independente para determinar o montante a reduzir ou converter, a órgão de administração ou qualquer outro órgão relevante da instituição deve garantir que essa reapreciação tenha imediatamente lugar. Tal reapreciação deve ser concluída o mais rapidamente possível e não deve criar obstáculos à redução de valor ou à conversão, por parte da instituição, do instrumento de fundos próprios adicionais de nível 1, nem ao cumprimento dos requisitos dos n.^os^ 2 e 3.
