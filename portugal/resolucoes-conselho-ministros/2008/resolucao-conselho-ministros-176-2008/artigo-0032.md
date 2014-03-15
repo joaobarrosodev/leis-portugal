@@ -20,4 +20,10 @@ e) Em situações de risco ou calamidade.
 
 5 - Sem prejuízo das restrições previstas na legislação aplicável e no presente Regulamento, a navegação fica sujeita a parecer vinculativo do ICNB, I. P., o qual especificará as condições em que a navegação pode ser efectuada nos troços e períodos navegáveis e as actividades que podem ser desenvolvidas.
 
-6 - Em toda a área navegável dos rios Tejo e Ponsul, só pode operar, em cada momento, uma embarcação marítimo-turística.
+6 - Sem prejuízo do disposto no número anterior e no artigo 20.º, pode navegar em toda a área navegável dos rios Tejo e Ponsul, em cada momento, uma embarcação marítimo-turística destinada à atividade de turismo de natureza, na modalidade de passeio de barco com motor.
+
+7 - O disposto no número anterior não prejudica a extensão de igual permissão a uma embarcação devidamente autorizada pelas autoridades do Reino de Espanha, em regime de reciprocidade.
+
+8 - Do conjunto das embarcações marítimo-turísticas licenciadas, o número máximo de passagens diárias em todo o troço do Rio Ponsul, no período de 15 de fevereiro a 31 de julho, é fixado nos termos da respetiva licença.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 67/2013](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/67-2013-502844), publicado em 2013-10-28.
