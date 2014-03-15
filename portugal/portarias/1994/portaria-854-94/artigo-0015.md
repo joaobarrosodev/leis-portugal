@@ -19,3 +19,5 @@ g) Gerir financeiramente o programa e propor a distribuição regional das verba
 h) Reunir e tratar toda a informação necessária à avaliação do impacte sócio-económico e estrutural resultante da execução do programa e elaborar os relatórios sobre a execução do mesmo;
 
 i) Praticar os demais actos necessários à regular e plena execução das ajudas.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 38/2014 - Diário da República n.º 52/2014, Série I de 2014-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2014-571914), em vigor a partir de 2014-03-15
