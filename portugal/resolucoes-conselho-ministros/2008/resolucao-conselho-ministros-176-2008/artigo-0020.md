@@ -48,7 +48,29 @@ d) Recolha de animais em montarias;
 
 e) Situações de risco ou calamidade.
 
-5 - Nos casos referidos nas alíneas a), b) e d) do número anterior, a navegação está sujeita a parecer vinculativo do ICNB, I. P.
+f) Atividades de turismo de natureza, nas modalidades de passeios de barco com motor, sem prejuízo do disposto no n.º 6 do artigo 32.º;
+
+g) Atividades de turismo de natureza, nas modalidades de passeios de barco sem motor, remo, canoagem e atividades náuticas similares, exclusivamente no rio Tejo;
+
+h) Pesca profissional.
+
+5 - No exercício das atividades previstas na alínea f) do número anterior, não pode verificar-se a navegação simultânea de duas ou mais embarcações em cada um dos troços da albufeira correspondentes aos rios Ponsul e Tejo.
+
+6 - O disposto no n.º 4, para os pescadores profissionais, no máximo de seis, fica condicionado à emissão de autorização prévia, com validade anual, a conceder mediante publicação de edital pelo ICNF, I.P., desde que verificados os seguintes requisitos:
+
+a) Exercício da pesca profissional em águas interiores da região centro;
+
+b) Exercício da pesca profissional na albufeira de Monte Fidalgo / Cedilho, desde 2008;
+
+c) Inscrição, em sede tributária, como pescador profissional - pesca em águas interiores;
+
+d) Evidência de que o rendimento do respetivo agregado familiar depende do exercício dessa atividade ou de atividade dependente da mesma;
+
+e) A navegação e a pesca apenas podem ser realizadas no troço principal dos rios Tejo e Ponsul, não podendo ser realizadas nos respetivos afluentes.
+
+7 - Nos casos referidos nas alíneas a), b), d), f), g) e h) do n.º 4, a navegação está sujeita a parecer vinculativo do ICNF, I.P.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 19/2014](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/19-2014-572426), publicado em 2014-03-10.
 
 DIVISÃO II
 
