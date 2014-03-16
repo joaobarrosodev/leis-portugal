@@ -1,5 +1,15 @@
-###### Artigo 4.º — Prestação de serviços como actividade acessória
+###### Artigo 4.º — Mera comunicação prévia
 
-1 - As entidades que pretendam prestar os serviços a que se refere o presente diploma com veículos da sua propriedade ou adquiridos em regime de locação financeira, apenas como complemento ou acessório da sua actividade principal, carecem de um certificado a emitir pela DGTT.
+1 - Os prestadores estabelecidos em território nacional para a prestação de serviços por meio de veículos pronto-socorro devem enviar, antes do início da atividade em causa, mera comunicação prévia ao Instituto da Mobilidade e dos Transportes, I.P. (IMT, I.P.), ou à autoridade territorialmente competente nas Regiões Autónomas dos Açores ou da Madeira, conforme o caso aplicável, com:
 
-2 - O certificado será emitido por um período não superior a cinco anos a todas as entidades que o requeiram, desde que se encontrem regularmente constituídas nos termos da lei comercial para o exercício da sua actividade principal e acessória.
+a) A sua identificação, e indicação do local de estabelecimento, entendendo-se como tal as instalações utilizadas para a gestão e operação da atividade;
+
+b) A identificação dos veículos pronto-socorro que pretendem utilizar;
+
+c) A indicação do exercício da atividade a título principal ou acessório, identificando neste caso a atividade principal conexa;
+
+d) Declaração de regularidade da situação contributiva perante a administração tributária e a segurança social.
+
+2 - A comunicação referida no número anterior tem validade nacional, independentemente de ser apresentada ao IMT, I.P., ou à autoridade territorialmente competente de uma Região Autónoma.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 25/2014 - Diário da República n.º 32/2014, Série I de 2014-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/25-2014-572451), em vigor a partir de 2014-03-16

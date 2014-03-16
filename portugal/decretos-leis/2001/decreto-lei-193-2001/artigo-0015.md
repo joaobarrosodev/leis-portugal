@@ -2,16 +2,16 @@
 
 1 - As infracções ao disposto no presente diploma constituem contra-ordenações, puníveis com as seguintes coimas:
 
-a) O exercício da actividade por entidade não licenciada nos termos do artigo 3.º, com coima de (euro) 500 a (euro) 1500 ou de (euro) 1000 a (euro) 3000, consoante se trate de pessoa singular ou colectiva;
+a) O exercício da atividade por entidade em violação do disposto no artigo 3.º, com coima de 750,00 EUR a 2000,00 EUR ou de 1 500,00 EUR a 4 000,00 EUR, consoante se trate de pessoa singular ou coletiva;
 
-b) A prestação de serviços por entidade não certificada nos termos do artigo 4.º, com coima de (euro) 500 a (euro) 1500 ou de (euro) 1000 a (euro) 1500, consoante se trate de pessoa singular ou colectiva;
+b) O não cumprimento do dever de informação a que se refere o artigo 10.º, com coima de 100,00 EUR a 300,00 EUR ou de 200,00 EUR a 600,00 EUR, consoante se trate de pessoa singular ou coletiva;
 
-c) A realização de serviços com veículos pronto-socorro não licenciados, nos termos do artigo 12.º, com coima de (euro) 75 a (euro) 225;
+c) A prestação de serviços através de veículo não homologado nos termos do n.º 1 do artigo 12.º, com coima de 100,00 EUR a 300,00 EUR ou de 200,00 EUR a 600,00 EUR, consoante se trate de pessoa singular ou coletiva;
 
-d) A mera falta de exibição da licença durante a realização de serviços, com coima de (euro) 50 a (euro) 150;
+d) A falta do dístico a que se refere o n.º 3 do artigo 12.º, com coima de 75,00 EUR a 225,00 EUR ou de 150,00 EUR a 450,00 EUR, consoante se trate de pessoa singular ou coletiva;
 
-e) A falta de descrição do serviço no caderno de registo de serviços a que se refere o n.º 2 do artigo 13.º, com coima de (euro) 75 a (euro) 225;
+e) A falta de registo dos serviços nos termos do artigo 13.º, com coima de 100,00 EUR a 300,00 EUR ou de 200,00 EUR a 600,00 EUR, consoante se trate de pessoa singular ou coletiva.
 
-f) O não cumprimento do dever de informação a que se refere o artigo 10.º, com coima de (euro) 75 a (euro) 225.
+2 - A negligência e a tentativa são puníveis, nos termos gerais.
 
-2 - A negligência é punível.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 25/2014 - Diário da República n.º 32/2014, Série I de 2014-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/25-2014-572451), em vigor a partir de 2014-03-16

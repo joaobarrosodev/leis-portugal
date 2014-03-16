@@ -12,7 +12,7 @@
 
 [Artigo 3.º — Acesso à actividade](artigo-0003.md)
 
-[Artigo 4.º — Prestação de serviços como actividade acessória](artigo-0004.md)
+[Artigo 4.º — Mera comunicação prévia](artigo-0004.md)
 
 [Artigo 5.º — Requisitos de acesso à actividade](artigo-0005.md)
 
@@ -28,11 +28,13 @@
 
 [Artigo 11.º — Falta superveniente de requisitos](artigo-0011.md)
 
-### Capítulo III — Acesso e organização do mercado
+### Capítulo III — Exercício da atividade
 
-[Artigo 12.º — Licenciamento dos veículos pronto-socorro](artigo-0012.md)
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 25/2014 - Diário da República n.º 32/2014, Série I de 2014-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/25-2014-572451), em vigor a partir de 2014-03-16
 
-[Artigo 13.º — Caderno de registo de serviços](artigo-0013.md)
+[Artigo 12.º — Veículos pronto-socorro](artigo-0012.md)
+
+[Artigo 13.º — Caderno de registo de serviços ou guia de transporte](artigo-0013.md)
 
 ### Capítulo IV — Fiscalização e regime sancionatório
 
@@ -46,9 +48,11 @@
 
 ### Capítulo V — Disposições finais e transitórias
 
-[Artigo 18.º — Modelos de licenças e certificados](artigo-0018.md)
+[Artigo 18.º — Modelos de dísticos e cadernos de registo](artigo-0018.md)
 
-[Artigo 19.º — Afectação de receitas](artigo-0019.md)
+[Artigo 19.º — Taxas](artigo-0019.md)
+
+[Artigo 19.º-A — Cooperação administrativa](artigo-0019-a.md)
 
 [Artigo 20.º — Disposições transitórias](artigo-0020.md)
 
@@ -57,3 +61,5 @@
 [Artigo 22.º — Produção de efeitos](artigo-0022.md)
 
 [Artigo 23.º — Entrada em vigor](artigo-0023.md)
+
+[Assinatura](assinatura.md)
