@@ -1,0 +1,21 @@
+###### Artigo 1.º — Objeto
+
+1 - O presente decreto-lei assegura a execução, na ordem jurídica interna, do Regulamento (UE) n.º <a href="eurlex.asp?ano=2012&id=312R0648" title="Link para Regulamento da Comunidade Europeia">648/2012</a>, do Parlamento Europeu e do Conselho, de 4 de julho de 2012, relativo aos derivados do mercado de balcão, às contrapartes centrais e aos repositórios de transações (Regulamento), bem como dos atos delegados e atos de execução que o desenvolvem.
+
+2 - Para concretização do disposto no número anterior, o presente decreto-lei procede:
+
+a) À designação das autoridades competentes para a supervisão de contrapartes financeiras, contrapartes não financeiras e contrapartes centrais e à designação da autoridade competente para a verificação da autenticidade das decisões da Autoridade Europeia dos Valores Mobiliários e dos Mercados (ESMA);
+
+b) À definição do regime sancionatório aplicável às contrapartes financeiras e às contrapartes não financeiras da violação das normas do Regulamento;
+
+c) À alteração:
+
+i) Ao Código dos Valores Mobiliários, aprovado pelo Decreto-Lei n.º 486/99, de 13 de novembro,
+
+ii) Ao Decreto-Lei n.º 221/2000, de 9 de setembro, alterado pelos Decretos-Leis n.os 85/2011, de 29 de junho, e 18/2013, de 6 de fevereiro,
+
+iii) Ao Decreto-Lei n.º 357-C/2007, de 31 de outubro, alterado pelos Decretos-Leis n.os 52/2010, de 26 de maio; 18/2013, de 6 de fevereiro;
+
+iv) À Portaria n.º 1619/2007, de 26 de dezembro; e
+
+d) À aprovação do regime jurídico das contrapartes centrais.
