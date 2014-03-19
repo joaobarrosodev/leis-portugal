@@ -11,3 +11,7 @@ b) Categorias BE, C1E, CE, D1E e DE, de titularidade de carta de condução vál
 a) Se destinem exclusivamente a fins de recreio ou a ser utilizados para fins sociais prosseguidos por organizações não comerciais;
 
 b) Não permitam o transporte de mais de nove passageiros, incluindo o condutor, nem de mercadorias de qualquer natureza que não as indispensáveis à utilização que lhes for atribuída.
+
+3 - A condução de conjuntos de veículos compostos por um veículo trator da categoria B e um reboque com massa máxima autorizada superior a 750 kg, em que a massa máxima do conjunto assim formado seja superior a 3 500 kg e não exceda 4 250 kg, pode ser exercida por titulares de carta de condução da categoria B que tenham sido aprovados na prova prática específica cujo conteúdo programático consta da secção VI da parte II do anexo VII do presente Regulamento, do qual faz parte integrante.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37/2014 - Diário da República n.º 52/2014, Série I de 2014-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2014-571913), em vigor a partir de 2014-03-19

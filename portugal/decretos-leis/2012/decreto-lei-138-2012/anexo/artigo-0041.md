@@ -1,6 +1,6 @@
 ###### Artigo 41.º — Faltas, interrupção e anulação das provas de exame
 
-1 - As faltas às provas componentes do exame de condução não são justificáveis, podendo o candidato requerer nova marcação, mediante o pagamento da taxa correspondente, prevista em portaria aprovada pelo membro do Governo responsável pela área da economia.
+1 - As faltas às provas componentes do exame de condução não são justificáveis, podendo o candidato requerer nova marcação mediante o pagamento da taxa correspondente, prevista em portaria aprovada pelo membro do Governo responsável pela área dos transportes.
 
 2 - Quando qualquer prova do exame for interrompida por caso fortuito ou de força maior, é marcada data para a sua repetição, sem pagamento de nova taxa.
 
@@ -15,3 +15,5 @@ c) Tenha sido titular de título de condução cassado e ainda não tenha decorr
 d) Tenha prestado falsas declarações ou apresentado documentos falsos ou viciados;
 
 e) Se tenha feito substituir por outra pessoa ou praticado qualquer outra fraude na realização de prova de exame.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37/2014 - Diário da República n.º 52/2014, Série I de 2014-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2014-571913), em vigor a partir de 2014-03-19

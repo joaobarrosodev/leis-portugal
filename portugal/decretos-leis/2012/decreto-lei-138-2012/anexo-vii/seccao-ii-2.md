@@ -1,0 +1,65 @@
+#### Secção II — Características específicas dos veículos de exame
+
+1 - Os veículos a utilizar na prova prática devem ainda possuir as seguintes características:
+
+Categoria AM:
+
+Ciclomotor de duas rodas, com cilindrada não superior a 50 cm3, cuja velocidade máxima de projeto não seja inferior a 25 km/h nem exceda 45 km/h, com pelo menos duas velocidades ou equipado com variador contínuo de velocidade e dois espelhos retrovisores, um de cada lado;
+
+Categoria A1:
+
+Motociclo da categoria A1 sem carro lateral, com uma cilindrada mínima de 120 cm3, capaz de atingir uma velocidade de, pelo menos, 90 km/h;
+
+Categoria A2:
+
+Motociclo sem carro lateral, com uma cilindrada mínima de 400 cm3 e uma potência de pelo menos 25 kW, capaz de atingir uma velocidade de, pelo menos, 100 km/h;
+
+Categoria A:
+
+Motociclo sem carro lateral, com uma cilindrada mínima de 600 cm3 e uma potência de pelo menos 40 kW, capaz de atingir uma velocidade de, pelo menos, 100 km/h;
+
+Categoria B1:
+
+Quadriciclo a motor capaz de atingir a velocidade de, pelo menos, 60 km/h;
+
+Categoria B:
+
+Veículo da categoria B de quatro rodas, capaz de atingir a velocidade de, pelo menos, 100 km/h. Este veículo deve ainda possuir caixa fechada, lotação de cinco lugares;
+
+Categoria BE:
+
+Conjunto composto por um veículo de exame da categoria B e um reboque com massa máxima autorizada de, pelo menos, 1000 kg, que não se inclua na categoria B, capaz de atingir a velocidade de, pelo menos, 100 km/h; o compartimento de carga do reboque deve consistir numa caixa fechada, cujas largura e altura sejam pelo menos iguais às do veículo trator, ou com largura ligeiramente menor, desde que a visão para a retaguarda só seja possível através do uso de espelhos retrovisores exteriores do veículo a motor; o reboque deve ser apresentado com um mínimo de 800 kg de massa real total;
+
+Categoria C1:
+
+Veículo da categoria C1 com massa máxima autorizada não inferior a 4000 kg, comprimento não inferior a 5 m, capaz de atingir a velocidade de, pelo menos, 80 km/h, equipado de sistema de travagem antibloqueio e tacógrafo; o compartimento de carga deve consistir num corpo de caixa fechada cujas largura e altura sejam pelo menos iguais às da cabina;
+
+Categoria C:
+
+Veículo da categoria C, com massa máxima autorizada de, pelo menos, 12 000 kg, comprimento mínimo de 8 m e largura não inferior a 2,40 m, capaz de atingir a velocidade de, pelo menos, 80 km/h, equipado com sistema de travagem antibloqueio, caixa de pelo menos oito relações de transmissão para a frente e tacógrafo; o compartimento de carga deve consistir num corpo de caixa fechada cujas largura e altura sejam pelo menos iguais às da cabina; o veículo deve ser apresentado com um mínimo de 10 000 kg de massa real total;
+
+Categoria C1E:
+
+Conjunto composto por um veículo de exame da categoria C1 e por um reboque com massa máxima autorizada não inferior a 1250 kg; o conjunto deve ter comprimento não inferior a 8 m e poder atingir a velocidade de, pelo menos, 80 km/h; o compartimento de carga do reboque deve consistir num corpo de caixa fechada cujas largura e altura sejam pelo menos iguais às da cabina, podendo esta caixa ser ligeiramente menos larga do que a cabine, desde que a visão para a retaguarda só seja possível através do uso dos retrovisores exteriores do veículo a motor; o reboque deve ser apresentado com um mínimo de 800 kg de massa real total;
+
+Categoria CE:
+
+Veículo articulado ou conjunto composto por um veículo de exame da categoria C e um reboque com comprimento mínimo de 7,5 m; quer o veículo articulado quer o conjunto devem ter uma massa máxima autorizada não inferior a 20 000 kg, o comprimento e a largura mínimos respetivamente, de 14 m e 2,40 m e capacidade para atingir a velocidade de, pelo menos, 80 km/h; devem estar equipados com sistema de travagem antibloqueio, caixa de, pelo menos, oito relações de transmissão para marcha à frente e tacógrafo; o compartimento de carga deve consistir num corpo de caixa fechada cujas largura e altura sejam pelo menos iguais às da cabina; quer o veículo articulado quer o conjunto devem ser apresentados com um mínimo de 15 000 kg de massa real total;
+
+Categoria D1:
+
+Veículo da categoria D1 com massa máxima autorizada não inferior a 4000 kg, comprimento mínimo de 5 m, capaz de atingir a velocidade de, pelo menos, 80 km/h, equipado com sistema de travagem antibloqueio, tacógrafo e um banco destinado ao examinador situado à direita do condutor;
+
+Categoria D:
+
+Veículo da categoria D com o comprimento mínimo de 10 m e largura não inferior a 2,40 m, capaz de atingir a velocidade de, pelo menos, 80 km/h, equipado com sistema de travagem antibloqueio, tacógrafo, e um banco destinado ao examinador situado à direita do condutor;
+
+Categoria D1E:
+
+Conjunto composto por um veículo de exame da categoria D1 e por um reboque com massa máxima autorizada não inferior a 1250 kg, capaz de atingir a velocidade de, pelo menos, 80 km/h; o compartimento de carga do reboque deve consistir num corpo de caixa fechada cujas largura e altura sejam de pelo menos 2 m; o reboque deve ser apresentado com o mínimo de 800 kg de massa real total;
+
+Categoria DE:
+
+Conjunto composto por um veículo de exame da categoria D e por um reboque massa máxima autorizada não inferior a 1250 kg, com a largura mínima de 2,40 m e capaz de atingir a velocidade de pelo menos 80 km/h; o compartimento de carga do reboque deve consistir num corpo de caixa fechada cujas largura e altura sejam de pelo menos 2 m; o reboque deve ser apresentado com o mínimo de 800 kg de massa real total.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 37/2014 - Diário da República n.º 52/2014, Série I de 2014-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2014-571913)

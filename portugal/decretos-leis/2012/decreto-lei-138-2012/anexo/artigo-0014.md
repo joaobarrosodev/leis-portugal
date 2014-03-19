@@ -6,16 +6,18 @@
 
 a) Documento legal de identificação pessoal válido;
 
-b) Comprovativo de residência em território nacional;
+b) Comprovativo de residência ou da condição de estudante em território nacional;
 
-c) Declaração que ateste a validade do título de condução, emitida pelo respetivo serviço emissor ou pela embaixada do país de origem do condutor.
+c) Declaração que ateste a validade do título de condução emitida pelo respetivo serviço emissor ou pela embaixada do país de origem do título quando este não pertencer à União europeia ou ao espaço económico europeu;
 
-3 - Em caso de perda ou furto do título emitido por Estado membro da União Europeia ou do espaço económico europeu em território nacional, pode ser emitida carta de condução portuguesa mediante a apresentação de certidão do título extraviado, emitida pela autoridade estrangeira competente, acompanhada dos documentos referidos no número anterior.
+3 - O título de condução estrangeiro apreendido em Portugal em consequência de crime ou contraordenação rodoviária só pode ser trocado por carta de condução nacional após cumprimento da pena de proibição ou inibição de conduzir imposta ao condutor.
 
-4 - O título trocado deve ser remetido à autoridade emissora com indicação do número e data de emissão da carta portuguesa pela qual foram trocados.
+4 - O título de condução estrangeiro deve ser remetido à autoridade emissora com indicação do número e data de emissão da carta portuguesa pela qual foi trocado.
 
-5 - O título de condução estrangeiro apreendido em Portugal em consequência de crime ou contraordenação rodoviária só pode ser trocado por carta de condução nacional após cumprimento da pena de proibição ou inibição de conduzir imposta ao condutor.
+5 - Em caso de perda ou furto do título emitido por Estado-membro da União Europeia ou do espaço económico europeu em território nacional, pode ser emitida carta de condução portuguesa mediante a apresentação de certidão do título extraviado, emitida pela autoridade estrangeira competente, acompanhada dos documentos referidos no n.º 2.
 
 6 - Na carta de condução concedida por troca, bem como em qualquer revalidação ou substituição posterior, são registados o número do título estrangeiro que lhe deu origem e o respetivo Estado emissor.
 
-7 - As disposições nacionais em matéria de validade e de avaliação da aptidão física, mental e psicológica são verificadas antes de se proceder à troca do título de condução estrangeiro.
+7 - Não obstante os averbamentos constantes do título estrangeiro, as disposições nacionais relativas a prazos de validade e de aptidão física, mental e psicológica dos condutores são exigidas para a emissão de carta de condução portuguesa por troca, substituição ou revalidação daquele título, sendo as condições de aptidão do condutor, verificadas antes da emissão do título nacional.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37/2014 - Diário da República n.º 52/2014, Série I de 2014-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2014-571913), em vigor a partir de 2014-03-19

@@ -10,9 +10,9 @@
 
 5 - Na parte destinada à circulação em vias urbanas, os percursos devem incluir a passagem por zonas residenciais, escolas, passagens para peões e rotundas.
 
-6 - Os percursos de exame são identificados por numeração sequencial de 1 a 10, são compostos por um ponto de partida, um ponto de termo e um ponto de passagem obrigatório para cada percurso.
+6 - Os percursos de exame são identificados por numeração sequencial de 1 a 10 e compostos por um ponto de início, um ponto de termo e um ponto de passagem obrigatória para cada percurso e ainda, quando ocorra a formação de pares de candidatos, por um ponto de troca entre candidatos.
 
-7 - O ponto de termo do percurso coincide com o ponto de início do mesmo, salvo nas provas das categorias A1, A2, A, B1 e B, quando ocorra a formação de pares de candidatos, em que o ponto de termo do percurso do primeiro candidato coincide com o ponto de início do percurso do segundo candidato e o ponto de termo do segundo com o ponto de início do primeiro.
+7 - O ponto de termo do percurso coincide com o ponto de início do mesmo, salvo nas provas das categorias A1, A2, A, B1 e B, em que ocorra a formação de pares de candidatos, caso em que o ponto de termo do percurso do primeiro candidato coincide com o ponto de troca entre candidatos e início da prova do segundo candidato, e o ponto de termo do segundo candidato com o ponto de início do primeiro.
 
 8 - Por sorteio informático são determinados:
 
@@ -31,3 +31,5 @@ c) A série de manobras a efetuar, dentro de cada bloco de manobras dos previsto
 12 - Os percursos têm a validade de dois anos, devendo os centros de exame, nos três meses que antecedem o fim daquele prazo, requerer, na direção regional de mobilidade e transportes competente, a aprovação de novos percursos.
 
 13 - Sem prejuízo do disposto no número anterior, os diretores regionais de mobilidade e transportes devem, por sua iniciativa ou a solicitação do centro de exames, aprovar novo percurso sempre que um dos anteriormente aprovados se mostre inadequado ou impraticável.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37/2014 - Diário da República n.º 52/2014, Série I de 2014-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2014-571913), em vigor a partir de 2014-03-19

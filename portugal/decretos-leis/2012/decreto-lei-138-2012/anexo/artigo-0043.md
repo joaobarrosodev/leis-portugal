@@ -6,7 +6,7 @@ a) Categorias B1 e B - 30 questões sobre as disposições comuns relativas a to
 
 b) Categorias A1, A2 e A - 40 questões, das quais 30 são sobre disposições comuns relativas a todas as categorias de veículos e 10 sobre as disposições específicas para estas categorias, respetivamente constantes da secção II e ponto I da secção III;
 
-c) Categorias A2 e A, requerida por candidato habilitado com a categoria B1 ou B - 10 questões sobre as disposições específicas relativas a estas categorias, constantes do ponto I da secção III;
+c) Categorias A1, A2 e A, requerida por candidato habilitado com a categoria B1 ou B - 10 questões, sobre as disposições específicas relativas a estas categorias, constantes do ponto I da secção III;
 
 d) Categoria AM - 20 questões do programa específico desta categoria constante da secção I;
 
@@ -23,3 +23,5 @@ f) Categorias D1 e D - 20 questões sobre as disposições específicas relativa
 5 - A resposta considerada certa pelo examinando deve ser assinalada através de toque com o dedo no monitor sensível, fazendo aparecer o símbolo «X» na quadrícula.
 
 6 - A resposta pode ser alterada pelo candidato com toque na alternativa que pretenda.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37/2014 - Diário da República n.º 52/2014, Série I de 2014-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2014-571913), em vigor a partir de 2014-03-19

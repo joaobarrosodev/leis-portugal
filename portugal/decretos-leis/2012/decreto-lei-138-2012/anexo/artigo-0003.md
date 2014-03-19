@@ -20,13 +20,13 @@ d) A - motociclos, com ou sem carro lateral e triciclos a motor;
 
 e) B1 - quadriciclos de potência não superior a 15 kW e cuja massa máxima sem carga, excluindo a massa das baterias para os veículos elétricos, não exceda 400 kg ou 550 kg, consoante se destine respetivamente ao transporte de passageiros ou de mercadorias;
 
-f) B - veículos a motor com massa máxima autorizada não superior a 3500 kg, concebidos e construídos para transportar o máximo de oito passageiros, excluindo o condutor, a que pode ser atrelado um reboque com massa máxima autorizada não superior a 750 kg, desde que a massa máxima do conjunto assim formado não exceda 3500 kg;
+f) B - veículos a motor com massa máxima autorizada não superior a 3 500 kg, concebidos e construídos para transportar um número de passageiros não superior a oito, excluindo o condutor, a que pode ser atrelado um reboque com massa máxima até 750 kg ou, sendo esta superior, desde que a massa máxima do conjunto formado não exceda 3 500 kg;
 
 g) BE - Conjuntos de veículos acoplados compostos por um veículo trator da categoria B e um reboque ou semirreboque com massa máxima autorizada não superior a 3500 kg;
 
 h) C1 - veículos a motor diferentes dos das categorias D1 ou D, com massa máxima autorizada superior a 3500 kg e inferior a 7500 kg, concebidos e construídos para transportar um número de passageiros não superior a oito, excluindo o condutor; a estes veículos pode ser atrelado um reboque com massa máxima autorizada não superior 750 kg;
 
-i) C1E - conjuntos de veículos acoplados, compostos por um veículo trator da categoria C1 e reboque ou semirreboque com massa máxima autorizada superior a 750 kg, sendo que a massa máxima autorizada do conjunto formado não pode exceder 12 000 kg e o peso bruto do reboque não pode exceder a tara do veículo trator; conjuntos de veículos acoplados, compostos por um veículo trator da categoria B e um reboque ou semirreboque com massa máxima autorizada superior a 3500 kg desde que a massa máxima do conjunto formado não exceda 12 000 kg;
+i) C1E - conjuntos de veículos acoplados, compostos por um veículo trator da categoria C1 e reboque ou semirreboque com massa máxima autorizada superior a 750 kg, desde que a massa máxima do conjunto formado não exceda 12 000 kg; conjuntos de veículos acoplados, compostos por um veículo trator da categoria B e reboque ou semirreboque com massa máxima autorizada superior a 3 500 kg, desde que a massa máxima do conjunto formado não exceda 12 000 kg;
 
 j) C - veículos a motor diferentes dos das categorias D1 e D, cuja massa máxima autorizada exceda 3500 kg, concebidos e construídos para transportar um número de passageiros não superior a oito, excluindo o condutor; a estes veículos pode ser atrelado um reboque com massa máxima autorizada não superior a 750 kg;
 
@@ -34,7 +34,7 @@ k) CE - conjuntos de veículos acoplados, compostos por veículo trator da categ
 
 l) D1 - veículos a motor concebidos e construídos para o transporte de um número de passageiros não superior a 16, excluindo o condutor, com o comprimento máximo não superior a 8 m; a estes veículos pode ser atrelado um reboque com massa máxima autorizada não superior a 750 kg;
 
-m) D1E - conjuntos de veículos acoplados, compostos por veículo trator da categoria D1 e um reboque ou semirreboque com massa máxima autorizada superior a 750 kg;
+m) D1E - conjuntos de veículos acoplados, compostos por veículo trator da categoria D1 e um reboque com massa máxima autorizada superior a 750 kg;
 
 n) D - veículos a motor concebidos e construídos para o transporte de um número de passageiros superior a oito, excluindo o condutor; a estes veículos pode ser atrelado um reboque com massa máxima autorizada não superior a 750 kg;
 
@@ -48,26 +48,44 @@ b) «Motociclo» o veículo de duas rodas com ou sem carro lateral, dotado de mo
 
 c) «Triciclo» o veículo dotado de três rodas dispostas simetricamente e de motor de propulsão de cilindrada superior a 50 cm3 se for de combustão interna ou que, por construção, exceda a velocidade de 45 km/h.
 
+d) «Massa máxima autorizada» o conjunto do peso do veículo em ordem de marcha e do peso máximo de carga admissível.
+
 4 - As cartas de condução válidas, emitidas para as categorias indicadas no n.º 1 habilitam, ainda e respetivamente, os seus titulares a conduzir:
 
-a) Categoria A1: veículos da categoria AM;
+a) Categoria AM: motociclos de cilindrada não superior a 50 cm3 e veículos agrícolas da categoria I;
 
-b) Categoria A2: veículos das categorias AM e A1;
+b) Categoria A1: veículos da categoria AM;
 
-c) Categoria A: veículos das categorias AM, A1, A2;
+c) Categoria A2: veículos das categorias AM e A1;
 
-d) Categoria B: veículos das categorias AM e A1, se o titular for maior de 25 anos ou, não o sendo, se for titular da categoria AM ou de licença de condução de ciclomotores; triciclos a motor de potência superior a 15 kW, se o titular for maior de 21 anos;
+d) Categoria A: veículos das categorias AM, A1, A2;
 
-e) Categoria B1: tratores agrícolas ou florestais simples ou com equipamentos montados desde que a massa máxima autorizada do conjunto não exceda 6000 kg, máquinas agrícolas ou florestais ligeiras, motocultivadores, tratocarros e máquinas industriais ligeiras;
+e) Categoria B:
 
-f) Categoria C: veículos da categoria C1 e tratores agrícolas ou florestais com ou sem reboque, máquinas agrícolas ou florestais e industriais;
+i) Veículos da categoria AM;
 
-g) Categoria D: veículos da categoria D1 e tratores agrícolas ou florestais com ou sem reboque, máquinas agrícolas ou florestais e industriais;
+ii) Veículos da categoria A1, se o titular for maior de 25 anos ou, não o sendo, se for titular da categoria AM ou de licença de condução de ciclomotores;
 
-h) Categorias C1E, D1E, CE, e DE: conjuntos de veículos acoplados da categoria BE, máquinas industriais acopladas com massa máxima autorizada superior a 3500 kg e inferior a 7500 kg, compostos por um veículo trator e reboque ou semirreboque com massa máxima autorizada até 750 kg;
+iii) Triciclos a motor de potência superior a 15 kW, se o titular for maior de 21 anos;
 
-i) Categorias CE e DE: conjuntos de veículos acoplados das categorias C1E e D1E, respetivamente;
+iv) Veículos da categoria B1;
 
-j) Categoria CE: conjuntos de veículos acoplados da categoria DE desde que o titular possua a categoria D.
+v) Veículos agrícolas das categorias I e II;
+
+vi) Máquinas industriais ligeiras;
+
+f) Categoria C: veículos da categoria C1, veículos agrícolas das categorias I, II e III e máquinas industriais pesadas;
+
+g) Categoria D: veículos da categoria D1, veículos agrícolas das categorias I, II e III e máquinas industriais pesadas;
+
+h) Categoria BE: Tratores agrícolas ou florestais com reboque ou com máquina agrícola ou florestal rebocada, desde que a massa máxima do conjunto não exceda 6 000 kg;
+
+i) Categorias C1E, D1E: conjuntos de veículos acoplados da categoria BE; conjuntos de máquinas acopladas compostos por um veículo trator ou máquina industrial com massa máxima autorizada superior a 3 500 kg e inferior a 7 500 kg, e reboque ou semirreboque com massa máxima autorizada superior a 750 kg, não podendo a massa máxima do conjunto formado exceder 12 000 kg;
+
+j) Categorias CE e DE: conjuntos de veículos acoplados das categorias C1E e D1E, respetivamente;
+
+k) Categoria CE: conjuntos de veículos acoplados da categoria DE desde que o titular possua a categoria D.
 
 5 - As categorias de veículos abrangidas pela extensão de habilitação referidas no número anterior são também registadas na carta de condução, com exceção da categoria A1 quando obtida por extensão da categoria B.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37/2014 - Diário da República n.º 52/2014, Série I de 2014-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2014-571913), em vigor a partir de 2014-03-19

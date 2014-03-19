@@ -2,14 +2,18 @@
 
 1 - A prova prática da categoria AM tem a duração de 30 minutos, sendo prestada em circulação em condições normais de trânsito em vias urbanas e não urbanas.
 
-2 - A prova prática das categorias A1, A2 e A tem a duração mínima de 40 minutos, dos quais:
+2 - A prova prática das categorias A1, A2 e A tem a duração mínima de 35 minutos distribuídos da seguinte forma:
 
-a) Pelo menos 15 são dedicados à parte das manobras a realizar em espaço designado; e
+a) No máximo 5 minutos, dedicados à preparação e verificação técnica do veículo;
 
-b) 25, à parte relativa à circulação em condições normais de trânsito em vias urbanas e não urbanas.
+b) No máximo 15 minutos, dedicados à parte das manobras a realizar em espaço especial designado para o efeito;
 
-3 - A prova prática para as categorias B1, B e BE tem a duração mínima de 40 minutos.
+c) No mínimo 25 minutos dedicados à circulação em condições normais de trânsito em vias urbanas e não urbanas.
 
-4 - Para as restantes categorias, a prova prática tem a duração mínima de 60 minutos.
+3 - A prova prática para as categorias B1, B e BE tem a duração mínima de 40 minutos, dos quais, 5 minutos, no máximo, são dedicados à preparação e verificação técnica do veículo.
 
-5 - A duração das provas referidas nos números anteriores não inclui a receção do candidato, a preparação e verificação técnica do veículo para uma condução em segurança e a divulgação dos resultados.
+4 - A prova prática para as restantes categorias tem a duração mínima de 60 minutos, dos quais, 5 minutos, no máximo, são dedicados à preparação e verificação técnica do veículo.
+
+5 - A duração das provas, referidas nos números anteriores, não inclui o tempo dedicado à verificação dos documentos de identificação do candidato, do instrutor e do veículo, bem como o da divulgação dos resultados.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37/2014 - Diário da República n.º 52/2014, Série I de 2014-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2014-571913), em vigor a partir de 2014-03-19

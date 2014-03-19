@@ -1,15 +1,23 @@
 ###### Artigo 56.º — Prova para a categoria BE
 
-1 - No início da prova, o candidato deve proceder conforme o disposto no n.º 1 do artigo anterior e ainda demonstrar conhecimento e proceder à verificação:
+1 - No início da prova para a categoria BE, o candidato deve demonstrar conhecimento ou proceder à verificação, de forma aleatória e por indicação do examinador, de três dos temas indicados nos pontos 1.1 a 1.2.7 da secção IV da parte II do anexo VII, bem como obedecer aos procedimentos prévios constantes dos pontos 1.3 a 1.6 da referida secção.
 
-a) Do mecanismo de acoplamento, sistema de travagem e ligações elétricas;
+2 - Durante a parte da prova destinada à circulação, o candidato deve executar as manobras previstas no n.º 4 do artigo anterior, e ainda:
 
-b) Dos fatores de segurança relativos às operações de carga do veículo: carroçaria, chapas, portas do compartimento de carga, travamento da cabina, processo de carregamento e amarração da carga.
+a) Proceder à travagem de serviço;
 
-2 - Na parte da prova destinada à circulação em vias urbanas e não urbanas, o candidato deve executar as manobras previstas nos n.os 2 a 4 do artigo anterior e ainda:
+b) Arrancar em rampa com, pelo menos, 8% de inclinação;
 
-a) Atrelar e desatrelar o reboque/semirreboque ao veículo: esta manobra deve ser iniciada com o veículo e o seu reboque/semirreboque lado a lado de forma a permitir avaliar a capacidade do candidato de os alinhar com segurança, bem como da sua capacidade em atrelar e desatrelar o veículo ao reboque/semirreboque;
+c) Circular em marcha atrás contornando uma esquina à direita ou à esquerda mantendo a trajetória;
 
-b) Estacionar de forma segura para efetuar operações de carga ou descarga.
+d) Reduzir a velocidade, com utilização da caixa de velocidades nos veículos de caixa manual;
+
+e) Estacionar em segurança para simulação de operações de carga e descarga;
+
+f) Atrelar e desatrelar o reboque/semirreboque ao veículo trator, iniciando-se a manobra com os veículos estacionados lado a lado.
 
 3 - As manobras referidas no número anterior devem ser efetuadas em local que não interfira com o trânsito.
+
+4 - O disposto no presente artigo é aplicável, com as necessárias adaptações, à prova prática específica prevista no n.º 3 do artigo 21.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37/2014 - Diário da República n.º 52/2014, Série I de 2014-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2014-571913), em vigor a partir de 2014-03-19

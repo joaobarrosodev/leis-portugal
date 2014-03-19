@@ -1,15 +1,19 @@
 ###### Artigo 58.º — Princípios a observar durante a prova
 
-1 - Durante a prova prática e relativamente a cada uma das situações de condução, o candidato deve:
+1 - Durante a prova prática, os candidatos a qualquer das categorias de veículos devem demonstrar conhecimentos, aptidões e comportamentos que lhes permitam:
 
-a) Observar as regras e sinais do trânsito;
+a) Discernir os perigos originados pelo trânsito e avaliar o seu grau de gravidade;
 
-b) Demonstrar facilidade em manobrar os diferentes comandos;
+b) Dominar o veículo, a fim de não criar situações de perigo e reagir de forma adequada caso surjam tais situações;
 
-c) Demonstrar capacidade para se inserir com segurança no trânsito, dominando o veículo e aplicar a observação a 360º, compreendendo o modo de utilização correta dos espelhos, bem como a visão a longa, média e curta distâncias.
+c) Cumprir as disposições legais em matéria de trânsito rodoviário, designadamente as relativas à segurança rodoviária e à fluidez do trânsito;
 
-2 - Ao longo da prova, o candidato deve:
+d) Detetar as avarias técnicas mais importantes dos veículos, designadamente as que ponham em causa a segurança rodoviária e tomar as medidas adequadas à sua correção;
 
-a) Transmitir segurança na condução;
+e) Tomar em consideração os fatores que afetam o comportamento dos condutores designadamente o álcool, a fadiga, a acuidade visual e outras, de forma a manter plena posse das faculdades necessárias a uma condução segura;
 
-b) Não cometer erros ou adotar comportamentos perigosos que ponham em causa a segurança imediata do veículo de exame, dos seus passageiros ou dos outros utentes da via, exijam ou não a intervenção do examinador.
+f) Contribuir para a segurança dos restantes utentes da estrada, especialmente os mais vulneráveis, mediante uma atitude de respeito pelos outros.
+
+2 - [Revogado].
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37/2014 - Diário da República n.º 52/2014, Série I de 2014-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2014-571913), em vigor a partir de 2014-03-19

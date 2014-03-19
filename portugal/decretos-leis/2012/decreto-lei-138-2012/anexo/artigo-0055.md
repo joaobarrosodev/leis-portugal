@@ -1,16 +1,6 @@
 ###### Artigo 55.º — Prova para as categorias B1 e B
 
-1 - No início da prova, o candidato deve:
-
-a) Demonstrar conhecimento e proceder à verificação do limpa-para-brisas, estado dos pneumáticos, sistema de direção, sistema de travagem, fluidos, luzes, catadióptricos, indicadores de mudança de direção, sinais sonoros, bem como a colocação e ajustamento de um dispositivo de retenção de crianças, de forma aleatória por indicação do examinador;
-
-b) Regular o banco na medida necessária e os apoios de cabeça a fim de encontrar a posição correta;
-
-c) Regular os espelhos retrovisores;
-
-d) Colocar e regular o cinto de segurança;
-
-e) Confirmar se as portas estão fechadas.
+1 - No início da prova para as categorias B1 e B, o candidato deve demonstrar conhecimento ou proceder à verificação, de forma aleatória e por indicação do examinador, de três dos temas indicados nos pontos 1.1 a 1.8 da secção III da parte II do anexo VII, bem como obedecer aos procedimentos prévios constantes do ponto 1.9 da referida secção.
 
 2 - Na parte da prova destinada à circulação em vias urbanas e não urbanas, o candidato deve executar as seguintes manobras especiais:
 
@@ -55,3 +45,5 @@ g) Ultrapassar e ser ultrapassado por outros veículos, se possível;
 h) Tomar as precauções necessárias ao sair do veículo;
 
 i) Realizar uma condução económica e ecológica, tendo em conta as rotações por minuto e a utilização correta da caixa de velocidades, travagem e aceleração.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37/2014 - Diário da República n.º 52/2014, Série I de 2014-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2014-571913), em vigor a partir de 2014-03-19

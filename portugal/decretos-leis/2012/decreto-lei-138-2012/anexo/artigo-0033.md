@@ -1,6 +1,6 @@
 ###### Artigo 33.º — Admissão a exame de condução
 
-1 - Só podem ser admitidos a exame de condução os indivíduos que preencham os requisitos previstos nas alíneas a), b), e), f), g) e h) do n.º 1 do artigo 18.º
+1 - Só podem ser admitidos a exame de condução os candidatos que preencham os requisitos previstos nas alíneas a), b), e), f), g), h) e i) do n.º 1 do artigo 18.º
 
 2 - A admissão a exame de condução depende ainda de propositura por escola de condução, exceto para os veículos das categorias:
 
@@ -27,3 +27,7 @@ b) Os titulares de título de condução cujo prazo de validade tenha expirado h
 c) Os titulares de título de condução caducado por reprovação na avaliação médica ou psicológica, nos termos da alínea b) do n.º 1 do artigo 130.º do Código da Estrada;
 
 d) Os titulares de certificado de condução emitido pelas forças militares e de segurança que não tenham requerido a sua equivalência a carta de condução, nos termos do artigo 5.º
+
+e) Os titulares de carta de condução da categoria B que pretendam habilitar-se à condução dos conjuntos de veículos referidos no n.º 3 do artigo 21.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37/2014 - Diário da República n.º 52/2014, Série I de 2014-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2014-571913), em vigor a partir de 2014-03-19

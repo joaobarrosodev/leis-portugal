@@ -1,6 +1,6 @@
 ###### Artigo 13.º — Títulos de condução estrangeiros
 
-1 - Os títulos de condução que obedeçam ao modelo comunitário, emitidos por qualquer dos Estados membros da União Europeia ou do espaço económico europeu, são reconhecidos em Portugal para a condução das categorias de veículos que habilitam, com as restrições deles constantes, desde que:
+1 - Os títulos de condução emitidos por Estados-membros da União Europeia ou do espaço económico europeu são reconhecidos em Portugal para a condução das categorias de veículos a que habilitam, com as restrições deles constantes, desde que:
 
 a) Se encontrem válidos;
 
@@ -12,8 +12,12 @@ a) Os títulos de condução que se encontrem apreendidos, suspensos, caducados 
 
 b) Os títulos de condução emitidos por Estado membro da União Europeia ou do espaço económico europeu a cujo titular tenha sido aplicada, em território nacional, uma sanção de inibição de conduzir ainda não integralmente cumprida ou cujo título tenha sido cassado em Portugal.
 
-3 - O titular de título de condução emitido por um dos Estados referidos no n.º 1 que fixe residência habitual em Portugal fica sujeito às disposições nacionais relativas ao período de validade e à avaliação da aptidão física, mental e psicológica dos condutores.
+3 - Os títulos de condução referidos no n.º 1 que mencionem prazo de validade e cujos titulares tenham residência habitual em Portugal, após caducarem, são revalidados nos termos e com os requisitos exigidos na lei portuguesa para os títulos nacionais.
 
-4 - Caso o título de condução referido no número anterior não tenha limite de validade ou este não coincida com o imposto pela lei nacional, o seu titular deve revalidá-lo no prazo de dois anos contado sobre a fixação da residência.
+4 - É fixado o prazo de validade administrativa de dois anos, a partir da data em que o seu titular fixe residência em território nacional, aos títulos de condução emitidos por Estados-membros da União Europeia ou do espaço económico europeu que não mencionem termo de validade.
 
-5 - As condições impostas nas alíneas a) e b) do n.º 1 são aplicáveis a todos os títulos de condução que habilitam a conduzir em Portugal.
+5 - Findo o prazo referido no número anterior, o título deve ser revalidado nos termos e com os requisitos exigidos na lei portuguesa para os títulos nacionais.
+
+6 - As condições impostas no n.º 1 são aplicáveis a todos os títulos de condução que habilitem a conduzir em Portugal.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37/2014 - Diário da República n.º 52/2014, Série I de 2014-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2014-571913), em vigor a partir de 2014-03-19

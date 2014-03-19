@@ -10,12 +10,18 @@ c) Apresentem certificado escolar de frequência, no mínimo, do 7.º ano de esc
 
 d) Sejam aprovados em exame de condução, após frequência de ação especial de formação ministrada por entidade autorizada para o efeito pelo IMT, I. P.
 
-2 - O programa de formação, a sua duração bem como os requisitos a preencher por entidade formadora são definidos por portaria dos membros do Governo responsáveis pelas áreas da administração interna, da economia e do emprego e educação.
+2 - O programa de formação, a sua duração bem como os requisitos a preencher pelas entidades formadora e examinadora, são definidos por portaria dos membros do Governo responsáveis pelas áreas da administração interna, dos transportes e da educação e ciência.
 
-3 - O exame de condução é efetuado pela entidade que ministra a formação.
+3 - [Revogado].
 
-4 - A licença é cancelada pelo IMT, I. P., quando se verificar que o seu titular praticou infração rodoviária sancionada com pena acessória de proibição ou de inibição de conduzir.
+4 - As licenças de condução referidas no n.º 1 caducam quando o seu titular complete 16 anos de idade.
 
-5 - As licenças de condução referidas no n.º 1 caducam quando o seu titular complete 16 anos de idade.
+5 - Nos seis meses subsequentes à caducidade do título, pode ser requerida, no serviço desconcentrado do IMT, I. P., da área da residência do titular, a emissão de carta de condução da categoria AM com dispensa de exame.
 
-6 - Nos seis meses subsequentes à caducidade do título, pode ser requerida, no serviço desconcentrado do IMT, I. P., da área da residência do titular, a emissão de carta de condução da categoria AM com dispensa de exame.
+6 - A licença de condução é cancelada pelo IMT, I.P.:
+
+a) Quando se verificar que o seu titular praticou infração rodoviária sancionada com pena acessória de proibição ou inibição de conduzir;
+
+b) Seis meses após o seu titular completar os 16 anos de idade.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37/2014 - Diário da República n.º 52/2014, Série I de 2014-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2014-571913), em vigor a partir de 2014-03-19

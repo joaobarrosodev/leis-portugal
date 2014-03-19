@@ -22,4 +22,6 @@
 
 11 - Os resultados das provas são produzidos no sistema central do IMT, I. P., e podem ser visualizados nos centros de exames.
 
-12 - Em caso de reprovação, é entregue ao examinado e enviado à escola de condução proponente cópia da folha referida no n.º 9, para efeito da ministração das unidades temáticas a aperfeiçoar.
+12 - Em caso de reprovação, é entregue ao examinando e enviado à escola de condução proponente cópia da folha referida no n.º 10 para efeito de identificação das unidades temáticas a aperfeiçoar.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37/2014 - Diário da República n.º 52/2014, Série I de 2014-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2014-571913), em vigor a partir de 2014-03-19

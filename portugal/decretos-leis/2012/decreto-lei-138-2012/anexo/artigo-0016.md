@@ -6,7 +6,7 @@
 
 a) Titulares das categorias AM, A1, A2, A, B1, B, BE e de licenças de condução: 30, 40, 50, 60, 65 e 70 anos e, posteriormente, de 2 em 2 anos;
 
-b) Titulares das categorias C1, C1E, C, CE e ainda das categorias B e BE se exercerem a condução de ambulâncias, veículos de bombeiros, de transporte de doentes, transporte escolar e de automóveis ligeiros de passageiros de aluguer: 25, 30, 35, 40, 45, 50, 55, 60, 65 e 70 anos e, posteriormente, de 2 em 2 anos;
+b) Titulares das categorias C1, C1E, C, CE e ainda das categorias B e BE se exercerem a condução de ambulâncias, de veículos de bombeiros, de transporte de doentes, de transporte escolar, de transporte coletivo de crianças e de automóveis ligeiros de passageiros de aluguer: 25, 30, 35, 40, 45, 50, 55, 60, 65 e 70 anos e, posteriormente, de 2 em 2 anos;
 
 c) Titulares das categorias D1, D1E, D e DE: 25, 30, 35, 40, 45, 50, 55, 60 e 65 anos.
 
@@ -19,3 +19,5 @@ c) Titulares das categorias D1, D1E, D e DE: 25, 30, 35, 40, 45, 50, 55, 60 e 65
 6 - As licenças especiais de condução têm validade correspondente à do título estrangeiro que lhe serviu de origem, até ao limite máximo de três anos.
 
 7 - A validade das cartas de condução das categorias D1, D1E, D e DE termina no dia anterior à data em que os seus titulares completem 65 anos de idade, não podendo ser revalidadas a partir dessa data.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37/2014 - Diário da República n.º 52/2014, Série I de 2014-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2014-571913), em vigor a partir de 2014-03-19

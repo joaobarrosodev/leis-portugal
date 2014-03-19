@@ -1,7 +1,9 @@
 ###### Artigo 8.º — Licença internacional de condução
 
-1 - A licença internacional de condução, constante do anexo n.º 7 da Convenção sobre Circulação Rodoviária de Viena, de 8 de novembro de 1968, ratificada pela Resolução da Assembleia da República n.º 107/2010, de 16 de julho, é emitida pelo IMT, I. P., ou pelo Automóvel Club de Portugal, nos termos do Decreto-Lei n.º 26 080, de 22 de novembro de 1935, aos condutores que a requeiram e sejam titulares de carta de condução nacional ou de outros Estados membros da União Europeia ou do espaço económico europeu.
+1 - As licenças internacionais de condução, constantes do anexo 10 da Convenção sobre Trânsito Rodoviário, de 23 de agosto de 1949, aprovada para adesão pelo Decreto-Lei n.º 39 904, de 13 de novembro de 1954, e do anexo n.º 7 da Convenção sobre Circulação Rodoviária de Viena, de 8 de novembro de 1968, ratificada pela Resolução da Assembleia da República n.º 107/2010, de 13 de setembro, são emitidas pelo IMT, I.P., ou pelo Automóvel Club de Portugal, nos termos do Decreto-Lei n.º 26080, de 22 de novembro de 1935, aos condutores titulares de carta de condução nacional ou emitida por outros Estados-membros da União Europeia ou do espaço económico europeu que a requeiram.
 
-2 - O modelo da licença internacional de condução consta do anexo III do presente Regulamento, do qual faz parte integrante.
+2 - Os modelos das licenças internacionais de condução constam do anexo III ao presente regulamento, do qual fazem parte integrante.
 
-3 - O período máximo de validade da licença internacional de condução é de um ano contado da data em que é emitida, sem prejuízo de lhe ser fixado um período mais curto sempre que o termo da validade da carta de condução que a suporta ocorra em data anterior.
+3 - O período máximo de validade de uma licença internacional de condução é de um ano contado da data em que é emitida, sem prejuízo de lhe ser fixado um período mais curto sempre que o termo da validade da carta de condução que a suporta ocorra em data anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37/2014 - Diário da República n.º 52/2014, Série I de 2014-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2014-571913), em vigor a partir de 2014-03-19

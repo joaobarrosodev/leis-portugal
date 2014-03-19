@@ -1,6 +1,6 @@
 ###### Artigo 19.º — Residência habitual
 
-1 - Para efeitos do disposto na alínea h) do n.º 1 do artigo anterior, considera-se «residência habitual» o Estado onde o candidato ou condutor viva durante pelo menos 185 dias por ano civil, em consequência de vínculos pessoais e profissionais ou, na falta destes últimos, em consequência apenas dos primeiros, desde que sejam indiciadores de uma relação estreita com aquele local, sem prejuízo do disposto nos números seguintes.
+1 - Para efeitos do disposto na alínea i) do n.º 1 do artigo anterior, considera-se «residência habitual» o Estado onde o candidato ou condutor viva durante pelo menos 185 dias por ano civil, em consequência de vínculos pessoais e profissionais ou, na falta destes últimos, em consequência apenas dos primeiros, desde que sejam indiciadores de uma relação estreita com aquele local, sem prejuízo do disposto nos números seguintes.
 
 2 - Se os vínculos profissionais do candidato ou titular da carta de condução se situarem em local diferente daquele em que tem os seus vínculos pessoais e, por esse motivo, residir alternadamente em vários locais situados em dois ou mais Estados, considera-se que a sua residência habitual se situa no local em que tem os vínculos pessoais desde que aí regresse regularmente.
 
@@ -9,3 +9,5 @@
 4 - A frequência de universidade ou escola noutro Estado não determina a obrigatoriedade de mudança de residência habitual.
 
 5 - No caso de candidato ou titular da carta de condução nacional, a residência habitual é a que consta do documento de identificação, devendo a mesma ser sempre coincidente com esta, sem prejuízo do disposto no n.º 2 do artigo 15.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37/2014 - Diário da República n.º 52/2014, Série I de 2014-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2014-571913), em vigor a partir de 2014-03-19

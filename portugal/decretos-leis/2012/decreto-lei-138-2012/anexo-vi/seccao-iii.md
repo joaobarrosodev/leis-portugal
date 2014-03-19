@@ -1,4 +1,4 @@
-#### Secção II — Inaptidão
+#### Secção III — Inaptidão
 
 1 - É considerado inapto no exame psicológico:
 
@@ -23,3 +23,5 @@ e) Comportamentos que traduzam atitudes inadaptadas e ou de risco face à segura
 f) Comportamentos que revelem a tendência para abusar de bebidas alcoólicas ou evidenciem dificuldade em dissociar o seu consumo da condução automóvel;
 
 g) Comportamentos que revelem a tendência para abusar de substâncias psicotrópicas ou evidenciem dificuldade em dissociar o seu consumo da condução automóvel.
+
+> Alterado pelo/a Anexo VI do/a [Decreto-Lei n.º 37/2014 - Diário da República n.º 52/2014, Série I de 2014-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2014-571913), em vigor a partir de 2014-04-01

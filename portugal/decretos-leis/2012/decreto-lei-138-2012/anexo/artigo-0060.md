@@ -1,24 +1,26 @@
 ###### Artigo 60.º — Causas de reprovação
 
-1 - Constitui causa de reprovação na prova prática a prática pelo candidato:
+1 - Constitui causa de reprovação na prova prática:
 
-a) Do exercício de condução de modo a pôr em causa a segurança imediata do veículo, dos seus passageiros ou dos outros utentes da via pública;
+a) O exercício da condução de modo a pôr em causa a segurança do veículo, dos seus passageiros ou de outros utentes da via pública;
 
 b) A prática de qualquer contraordenação grave ou muito grave;
 
-c) Embater em qualquer obstáculo de forma descontrolada;
+c) Embater, descontroladamente ou com violência, num obstáculo;
 
 d) A recusa ou desistência do candidato em realizar qualquer bloco de séries de manobras;
 
 e) A queda do ciclomotor ou do motociclo;
 
-f) A acumulação de 10 faltas durante a execução dos procedimentos iniciais da prova ou na realização das manobras previstas ou solicitadas pelo examinador de acordo com o programa de exame e a categoria de veículos a que o examinando se candidata;
+f) A acumulação do total de 10 faltas durante a prova;
 
-g) A acumulação de três faltas consecutivas na execução de um mesmo procedimento ou manobra prevista ou solicitada pelo examinador, de acordo com o programa de exame e a categoria de veículos a que o examinando se candidata;
+g) A acumulação de três faltas na execução do mesmo tipo de manobra ou em algum dos restantes procedimentos fixados para cada categoria de veículos;
 
 h) Deixar, por imperícia, parar o motor mais de três vezes;
 
 i) A necessidade de o examinador intervir nos comandos do veículo durante a prova.
+
+j) Instruções dadas ao candidato, pelo instrutor ou por outro candidato presente no veículo, através de palavras, sinais ou de qualquer outra forma.
 
 2 - Para efeitos do disposto nas alíneas f) e g) do número anterior, entende-se por «falta»:
 
@@ -28,4 +30,6 @@ b) Exceder o tempo limite de duração máxima estabelecida para execução das 
 
 3 - Caso ocorra uma causa de reprovação, a prova deve ser dada como finda pelo examinador, que o comunica ao examinado.
 
-4 - Se o examinando reprovar, o veículo de exame pode por ele ser conduzido até ao final do percurso, salvo se não quiser fazê-lo ou a causa de reprovação tenha posto em perigo a segurança rodoviária, caso em que é substituído pelo instrutor.
+4 - Na situação referida no número anterior, cabe ao examinador decidir se o veículo pode continuar a ser conduzido pelo candidato reprovado ou se este deve ser substituído pelo instrutor.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37/2014 - Diário da República n.º 52/2014, Série I de 2014-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2014-571913), em vigor a partir de 2014-03-19

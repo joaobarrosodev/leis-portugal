@@ -44,6 +44,8 @@
 
 [Artigo 16.º — Entrada em vigor](artigo-0016.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — [a que refere a alínea b) do artigo 1.º]](anexo/anexo.md)
 
 ## Título I — Títulos de condução
@@ -60,7 +62,7 @@
 
 [Artigo 5.º — Certificados emitidos pelas forças militares e de segurança](anexo/artigo-0005.md)
 
-[Artigo 6.º — Códigos das restrições](anexo/artigo-0006.md)
+[Artigo 6.º — Menções adicionais e restritivas](anexo/artigo-0006.md)
 
 [Artigo 7.º — Licenças de condução](anexo/artigo-0007.md)
 
@@ -112,7 +114,7 @@
 
 [Artigo 25.º — Competência para realizar a avaliação da aptidão física, mental e psicológica](anexo/artigo-0025.md)
 
-[Artigo 26.º — Modelos e equipamentos](anexo/artigo-0026.md)
+[Artigo 26.º — Modelos](anexo/artigo-0026.md)
 
 #### Secção II — Avaliação médica
 
@@ -218,34 +220,74 @@
 
 [Anexo I — Disposições relativas ao modelo da carta de condução da União Europeia (modelo e conteúdo da carta de condução da União Europeia)](anexo-i/anexo.md)
 
+[Secção A](anexo-i/seccao-a.md)
+
+[Secção B — Códigos harmonizados da União Europeia e códigos nacionais de restrições e adaptações](anexo-i/seccao-b.md)
+
 [Secção C — Dígitos identificadores dos serviços emissores de cartas de condução que precedem o número](anexo-i/seccao-c.md)
 
 [Secção D — Modelo de carta de condução da União Europeia](anexo-i/seccao-d.md)
 
 [Anexo II — Disposições relativas à licença de condução](anexo-ii/anexo.md)
 
+[Secção A](anexo-ii/seccao-a.md)
+
+[Secção B — Modelo da licença de condução](anexo-ii/seccao-b.md)
+
 [Anexo III — Disposições relativas à licença internacional de condução](anexo-iii/anexo.md)
+
+[Secção A](anexo-iii/seccao-a.md)
+
+[Secção B — Modelo da Licença Internacional de Condução](anexo-iii/seccao-b.md)
 
 [Anexo IV — (a que se referem os artigos 10.º a 12.º do Regulamento da Habilitação Legal para Conduzir)](anexo-iv/anexo.md)
 
-[Secção C — Autorização especial de condução](anexo-iv/seccao-c.md)
+#### Secção A — Licença especial de condução de ciclomotores
 
-[Anexo V — (a que se refere o artigo 23.º do Regulamento da Habilitação Legal para Conduzir)](anexo-v/anexo.md)
+#### Secção B — Licença especial de condução
+
+> Alterado pelo/a Anexo V do/a [Decreto-Lei n.º 37/2014 - Diário da República n.º 52/2014, Série I de 2014-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2016-75060359), em vigor a partir de 2014-04-01
+
+#### Secção C — Autorização especial de condução
+
+> Alterado pelo/a Anexo V do/a [Decreto-Lei n.º 37/2014 - Diário da República n.º 52/2014, Série I de 2014-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2014-571913), em vigor a partir de 2014-04-01
+
+[Anexo V — Normas mínimas relativas à aptidão física e mental para a condução de um veículo a motor](anexo-v/anexo.md)
 
 [Anexo VI — (a que se refere o artigo 23.º do Regulamento da Habilitação Legal para Conduzir)](anexo-vi/anexo.md)
 
-[Secção I — Quadros de avaliação](anexo-vi/seccao-i.md)
+#### Secção I — Quadros de avaliação
+
+> Alterado pelo/a Anexo VI do/a [Decreto-Lei n.º 37/2014 - Diário da República n.º 52/2014, Série I de 2014-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2014-571913), em vigor a partir de 2014-04-01
 
 [Secção II — Metodologia de aplicação](anexo-vi/seccao-ii.md)
 
-[Secção II — Inaptidão](anexo-vi/seccao-iii.md)
+[Secção III — Inaptidão](anexo-vi/seccao-iii.md)
 
 ## Anexo VII — (a que se refere o n.º 2 do artigo 35.º do Regulamento da Habilitação Legal para Conduzir)
 
 ## Parte I — Prova teórica
 
+#### Secção I — Categoria AM
+
+#### Secção II — Disposições comuns a todas as categorias de veículos com exceção da categoria AM
+
 ## Parte II — Prova prática
 
+[Secção I — Categorias AM](anexo-vii/seccao-i.md)
+
+[Secção II — Categorias A1, A2 e A](anexo-vii/seccao-ii.md)
+
+[Secção III — Categorias B1 e B](anexo-vii/seccao-iii.md)
+
+[Secção IV — Categoria BE](anexo-vii/seccao-iv.md)
+
+#### Secção V — Categorias C1, C C1E, CE, D1, D, D1E e DE
+
 ## Parte III — Veículos de exame
+
+[Secção I — Equipamento](anexo-vii/seccao-i-2.md)
+
+[Secção II — Características específicas dos veículos de exame](anexo-vii/seccao-ii-2.md)
 
 [Anexo VIII — (a que se refere o n.º 5 do artigo 37.º do Regulamento da Habilitação Legal para Conduzir)](anexo-viii/anexo.md)

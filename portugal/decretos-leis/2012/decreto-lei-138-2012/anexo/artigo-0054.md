@@ -1,10 +1,6 @@
 ###### Artigo 54.º — Prova para as categorias AM, A1, A2 e A
 
-1 - No início da prova para as categorias AM, A1, A2 ou A, o candidato deve:
-
-a) Demonstrar conhecimento e proceder à verificação do estado dos pneumáticos, sistema de travagem, sistema de direção, espelhos retrovisores, interruptor de paragem de emergência, corrente, níveis do óleo, luzes e avisador acústico, caso exista, de forma aleatória por indicação do examinador;
-
-b) Ajustar o capacete, bem como outro tipo de equipamento de proteção, como luvas, botas e vestuário, caso utilize.
+1 - No início da prova para as categorias AM, A1, A2 e A, o candidato deve demonstrar conhecimento ou proceder à verificação, de forma aleatória e por indicação do examinador, de três dos temas indicados nos pontos 1.1 a 1.2.6 da secção I ou nos pontos 1.1 a 1.2.9 da secção II da parte II do anexo VII, bem como obedecer aos procedimentos prévios constantes dos pontos 1.3 das duas secções, respetivamente.
 
 2 - Na parte da prova dedicada às manobras especiais, realizada em espaço destinado para o efeito, os candidatos às categorias A1, A2 e A devem executar sequencialmente uma série de cada um dos três blocos de manobras, só podendo passar ao bloco seguinte após realização integral da série que lhe coube no bloco precedente.
 
@@ -69,3 +65,5 @@ c) Inverter o sentido de marcha em espaço reduzido, descrevendo um «U»;
 d) Arrancar em rampa com, pelo menos, 8 % de inclinação;
 
 e) Estacionar o veículo, colocando-o no descanso.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37/2014 - Diário da República n.º 52/2014, Série I de 2014-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2014-571913), em vigor a partir de 2014-03-19

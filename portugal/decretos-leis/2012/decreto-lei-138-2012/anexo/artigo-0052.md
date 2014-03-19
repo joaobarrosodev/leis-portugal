@@ -8,6 +8,10 @@
 
 4 - Se as características do veículo de exame não permitirem o acompanhamento da prova, o mesmo é feito através de um outro veículo que circula à sua retaguarda, conduzido pelo instrutor, que transporta o examinador no banco da frente, reservando-se os restantes lugares para o segundo candidato e ou para o elemento de fiscalização do IMT, I. P.
 
-5 - Se o examinador não for transportado no veículo de exame, as orientações dos percursos e as manobras a realizar são transmitidas ao examinando através dos aparelhos referidos na alínea b) do n.º 2 do artigo 84.º do Código da Estrada.
+5 - Quando o candidato se apresente a exame em regime de autopropositura e se verifiquem as condições referidas no número anterior, o veículo que circula à retaguarda é conduzido por condutor indicado pelo candidato.
 
-6 - As manobras especiais, realizadas em espaço designado para o efeito, para as categorias A1, A2 e A, são acompanhadas pelo examinador fora do veículo.
+6 - Se o examinador não for transportado no veículo de exame, as orientações dos percursos e as manobras a realizar são transmitidas ao examinando através dos aparelhos referidos na alínea b) do n.º 2 do artigo 84.º do Código da Estrada.
+
+7 - As manobras especiais, realizadas em espaço designado para o efeito, para as categorias A1, A2 e A, são acompanhadas pelo examinador fora do veículo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37/2014 - Diário da República n.º 52/2014, Série I de 2014-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2014-571913), em vigor a partir de 2014-03-19

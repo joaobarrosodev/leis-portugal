@@ -22,4 +22,6 @@
 
 11 - As entidades autorizadas a realizar exames para obtenção de licenças de condução de tratores agrícolas estão dispensadas da obrigação referida nos n.os 1 a 3.
 
-12 - As provas teóricas e prática do exame de condução são realizadas no mesmo centro de exames, salvo se o candidato comprovar a alteração da sua residência.
+12 - As provas teórica e prática do exame de condução são realizadas no mesmo centro de exames, salvo nos casos em que o candidato comprove alteração de residência ou deslocação temporária de morada devido ao cumprimento de obrigações laborais ou frequência de estabelecimento de ensino.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37/2014 - Diário da República n.º 52/2014, Série I de 2014-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2014-571913), em vigor a partir de 2014-03-19

@@ -16,10 +16,16 @@ b) De candidatos a condutor que tenham sido titulares de carta ou licença de co
 
 c) Em sede de recurso interposto por examinando considerado Inapto em avaliação psicológica realizada nos termos do n.º 2;
 
-d) De candidatos ou condutores do grupo 1 mandados submeter a avaliação psicológica pela autoridade de saúde.
+d) De candidatos ou condutores dos grupos 1 e 2 mandados submeter a avaliação psicológica pela autoridade de saúde;
+
+e) De candidatos ou condutores considerados «aptos» com restrições impostas em avaliação psicológica anterior feita pelo IMT, I.P.
 
 4 - É exclusivamente realizada por junta médica, constituída para o efeito na região de saúde da área de residência do recorrente e cuja composição, atribuições e funcionamento são aprovados por despacho do membro do Governo responsável pela área da saúde, a avaliação médica necessária à análise do recurso interposto do resultado de Inapto obtido em avaliação feita por médico no exercício da sua profissão.
 
 5 - Caso o examinando seja considerado Apto com restrição que imponha prazo de avaliação médica ou psicológica mais curto, determinado por junta médica ou pelo IMT, I. P., a nova avaliação médica ou psicológica é realizada pela entidade que impôs aquela restrição.
 
-6 - Os condutores que solicitem a emissão de carta de condução, nos termos do artigo 5.º, podem apresentar atestado médico e certificado de avaliação psicológica emitidos por serviço competente da força militar ou de segurança a que pertençam.
+6 - Qualquer outra restrição imposta ao candidato ou condutor, por autoridade de saúde, por junta médica ou pelo IMT, I.P., só pode ser retirada após nova avaliação realizada pela entidade que a impôs.
+
+7 - Os condutores que solicitem a emissão de carta de condução, nos termos do artigo 5.º, podem apresentar atestado médico e certificado de avaliação psicológica emitidos por serviço competente da força militar ou de segurança a que pertençam.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37/2014 - Diário da República n.º 52/2014, Série I de 2014-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2014-571913), em vigor a partir de 2014-03-19
