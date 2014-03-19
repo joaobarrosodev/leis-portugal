@@ -18,10 +18,16 @@ d) As características técnicas e operacionais que provem que o veículo é com
 
 5 - O disposto nos n.os 3 a 5 do artigo 24.º aplica-se ao procedimento de autorizações complementares de entrada em serviço, previsto no presente artigo.
 
-6 - Todos os pedidos de autorização de entrada em serviço apresentados nos termos do presente artigo estão sujeitos a decisão do IMTT, I. P., que deve ser tomada o mais rapidamente possível, até:
+6 - O IMT, I. P., define, após consultar o requerente, o âmbito e o conteúdo das informações complementares, das análises de risco ou dos ensaios solicitados.
+
+7 - O gestor da infraestrutura, em consulta com o requerente, deve diligenciar no sentido de assegurar que os eventuais ensaios se realizem no prazo de 90 dias a contar da apresentação do pedido pelo requerente, devendo o IMT, I. P., se for caso disso, tomar medidas para assegurar a realização dos ensaios.
+
+8- Todos os pedidos de autorização de entrada em serviço apresentados nos termos do presente artigo estão sujeitos a decisão do IMTT, I. P., que deve ser tomada o mais rapidamente possível, até:
 
 a) 90 dias após a apresentação da documentação técnica referida no n.º 2;
 
 b) 40 dias após a prestação das informações complementares, ou da apresentação das análises de risco ou dos resultados dos ensaios solicitados pelo IMTT, I. P., nos termos do n.º 4;
 
 c) 40 dias a contar da apresentação dos resultados dos ensaios solicitados pelo IMTT, I. P., nos termos do n.º 4.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 41/2014 - Diário da República n.º 54/2014, Série I de 2014-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2014-571935), em vigor a partir de 2014-03-19

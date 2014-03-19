@@ -2,7 +2,7 @@
 
 1 - Na falta de casos específicos relevantes, o IMTT, I. P., pode não aplicar as ETI, nos termos do presente artigo, nos seguintes casos:
 
-a) A projectos de novos subsistemas, à renovação ou readaptação de subsistemas existentes ou a qualquer dos elementos contemplados no n.º 4 do artigo 2.º que se encontrem em estado avançado de desenvolvimento ou sejam objecto de contratos em execução aquando da publicação dessas ETI;
+a) A projetos de novos subsistemas, à renovação ou readaptação de subsistemas existentes ou a qualquer dos elementos contemplados no n.º 1 do artigo 1.º e no n.º 2 do artigo 3.º que se encontrem em estado avançado de desenvolvimento ou sejam objeto de contratos em execução quando da publicação dessas ETI.
 
 b) A projectos de renovação ou readaptação de subsistemas existentes, quando o gabarito, a bitola, a distância entre os eixos das vias ou a tensão eléctrica estabelecidos nessas ETI forem incompatíveis com os parâmetros do subsistema existente, entendendo-se por parâmetros fundamentais as condições regulamentares, técnicas ou operacionais determinantes a nível da interoperabilidade, especificadas nas ETI aplicáveis;
 
@@ -19,3 +19,5 @@ f) Aos veículos que têm proveniência ou destino em países terceiros cuja bit
 3 - No caso referido na alínea a) do n.º 1, o IMTT, I. P., transmite à Comissão Europeia, no prazo de um ano a contar da data de entrada em vigor de cada ETI, uma lista dos projectos em curso e que se encontram em estado de desenvolvimento avançado.
 
 4 - Para os efeitos do presente artigo, entende-se por projecto em fase avançada de desenvolvimento qualquer projecto cujo planeamento ou construção se encontre numa fase em que deixa de ser possível aceitar alterações do caderno de encargos, podendo esta impossibilidade ser de natureza jurídica, contratual, económica, financeira, social ou ambiental, e deve ser devidamente justificada.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 41/2014 - Diário da República n.º 54/2014, Série I de 2014-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2014-571935), em vigor a partir de 2014-03-19

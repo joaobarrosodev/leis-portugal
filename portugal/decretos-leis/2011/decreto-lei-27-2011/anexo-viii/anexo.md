@@ -20,6 +20,8 @@ c) Aptidão para redigir os certificados, as actas e os relatórios que constitu
 
 5 - Deve garantir-se a independência do pessoal encarregado das inspecções. A remuneração de cada agente não deve depender do número de inspecções que efectuar nem dos resultados destas.
 
-6 - O organismo deve subscrever um seguro de responsabilidade civil, salvo se esta estiver coberta pelo Estado ao abrigo do direito nacional ou se for o próprio Estado membro a efectuar directamente as verificações.
+6 - O organismo deve subscrever um seguro de responsabilidade civil.
 
 7 - O pessoal do organismo está sujeito a sigilo profissional em relação a todas as informações que obtiver no exercício das suas funções no âmbito do presente decreto-lei ou de qualquer disposição de direito nacional que lhe dê efeito (excepto em relação às autoridades administrativas competentes e aos organismos de investigação de acidentes do Estado em que exerce as suas actividades, bem como aos organismos responsáveis pela investigação de acidentes provocados por falhas dos componentes ou subsistemas de interoperabilidade verificados).
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 41/2014 - Diário da República n.º 54/2014, Série I de 2014-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2014-571935), em vigor a partir de 2014-03-19

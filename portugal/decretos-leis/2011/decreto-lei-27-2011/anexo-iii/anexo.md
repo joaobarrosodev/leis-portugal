@@ -40,6 +40,12 @@ Requisitos essenciais
 
 Se o cumprimento dessas características se revelar difícil nalgumas partes da rede, podem ser aplicadas soluções temporárias que garantam a compatibilidade futura.
 
+1.6. - Acessibilidade
+
+1.6.1. - Os subsistemas «infraestrutura» e «material circulante» devem ser acessíveis às pessoas com deficiência ou com mobilidade reduzida, a fim de lhes assegurar acesso em condições de igualdade com os demais, mediante a prevenção ou a remoção de barreiras e outras medidas apropriadas. Essas medidas devem abranger a conceção, a construção, a renovação, a adaptação, a manutenção e a exploração das partes pertinentes dos subsistemas a que o público tem acesso.
+
+1.6.2. - Os subsistemas «exploração» e «aplicações telemáticas para os serviços de passageiros» devem proporcionar a funcionalidade necessária que facilite às pessoas com deficiência ou com mobilidade reduzida o acesso em condições de igualdade com os demais, mediante a prevenção ou a remoção de barreiras e outras medidas apropriadas.
+
 2 - Requisitos específicos de cada subsistema:
 
 2.1 - Infra-estrutura:
@@ -51,6 +57,10 @@ Devem ser tomadas medidas para limitar os perigos corridos pelas pessoas, nomead
 As infra-estruturas acessíveis ao público devem ser concebidas e realizadas de forma a limitar os riscos para a segurança das pessoas (estabilidade, incêndio, acesso, evacuação, cais, etc.).
 
 Devem ser previstas disposições apropriadas que tenham em conta as condições específicas de segurança nos túneis e viadutos de grande comprimento.
+
+2.1.2. - Acessibilidade
+
+2.1.2.1. - Os subsistemas de infraestrutura a que o público tem acesso devem ser acessíveis às pessoas com deficiência ou com mobilidade reduzida, em conformidade com a subsecção 1.6.
 
 2.2 - Energia:
 
@@ -104,7 +114,9 @@ As características do material circulante devem permitir-lhe circular em todas 
 
 2.4.4 - Controlo. - Os comboios devem estar equipados de um aparelho de registo. Os dados recolhidos por este aparelho e o tratamento das informações devem ser harmonizados.
 
-2.5 - Manutenção:
+22.4.5. - Acessibilidade:
+
+2.4.5.1. - Os subsistemas de material circulante a que o público tem acesso devem ser acessíveis às pessoas com deficiência ou com mobilidade reduzida, em conformidade com a subsecção 1.6..5 - Manutenção:
 
 2.5.1 - Saúde e segurança. - As instalações técnicas e os processos utilizados nos centros devem garantir uma exploração segura do subsistema em causa e não constituir perigo para a saúde e a segurança.
 
@@ -122,6 +134,10 @@ As operações e periodicidade da manutenção, a formação e as qualificaçõe
 
 2.6.3 - Compatibilidade técnica. - O ajustamento das regras de exploração das redes e das qualificações dos maquinistas, do pessoal de bordo e do pessoal de gestão da circulação devem assegurar a eficácia operacional do sistema ferroviário, tendo em conta os diferentes requisitos dos serviços transfronteiriços e internos.
 
+2.6.4. - Acessibilidade:
+
+2.6.4.1. - Devem ser tomadas medidas adequadas a fim de assegurar que as regras de exploração proporcionem a funcionalidade necessária para garantir acessibilidade às pessoas com deficiência ou com mobilidade reduzida.
+
 2.7 - Instrumentos telemáticos ao serviço dos passageiros e do transporte de mercadorias:
 
 2.7.1 - Compatibilidade técnica. - Os requisitos essenciais no domínio dos instrumentos telemáticos garantem aos passageiros e aos clientes do sector de mercadorias uma qualidade mínima do serviço, especialmente em termos de compatibilidade técnica.
@@ -137,3 +153,9 @@ b) Um acesso fácil dos utilizadores às informações.
 2.7.3 - Saúde. - As interfaces de tais sistemas com os utilizadores devem respeitar as regras mínimas em matéria ergonómica e de protecção da saúde.
 
 2.7.4 - Segurança. - Devem assegurar-se níveis de integridade e fiabilidade suficientes para a armazenagem ou a transmissão de informações ligadas à segurança.
+
+2.7.5. - Acessibilidade
+
+2.7.5.1. - Devem ser tomadas medidas adequadas a fim de assegurar que os subsistemas de aplicações telemáticas para os serviços de passageiros proporcionem a funcionalidade necessária para garantir acessibilidade às pessoas com deficiência ou com mobilidade reduzida.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 41/2014 - Diário da República n.º 54/2014, Série I de 2014-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2014-571935), em vigor a partir de 2014-03-19
