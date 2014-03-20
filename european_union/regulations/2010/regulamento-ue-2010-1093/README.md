@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2010-12-15 | Regulamento (UE) n. o 1093/2010 do Parlamento Europeu e do Conselho, de 24 de Novembro de 2010 |
 | 2013-10-30 | REGULAMENTO (UE) N. o 1022/2013 |
+| 2014-03-20 | DIRETIVA 2014/17/UE |

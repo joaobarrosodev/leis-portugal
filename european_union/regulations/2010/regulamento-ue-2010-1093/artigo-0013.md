@@ -2,7 +2,7 @@
 
 1. O Parlamento Europeu e o Conselho podem formular objecções a uma norma técnica de regulamentação no prazo de três meses a contar da data de notificação da norma técnica de regulamentação adoptada pela Comissão. Por iniciativa do Parlamento Europeu ou do Conselho, este prazo é prorrogado por três meses.
 
-Caso a Comissão adopte uma norma técnica de regulamentação que seja idêntica ao projecto apresentado pela Autoridade, o período durante o qual o Parlamento Europeu e o Conselho podem formular objecções é de um mês a contar da data de notificação; por iniciativa do Parlamento Europeu ou do Conselho, este prazo é prorrogado por um mês.
+Caso a Comissão adote uma norma técnica de regulamentação que seja idêntica ao projeto apresentado pela Autoridade, o prazo durante o qual o Parlamento Europeu e o Conselho podem formular objeções é de um mês a contar da data de notificação. Por iniciativa do Parlamento Europeu ou do Conselho, esse prazo é prorrogado por um prazo inicial de um mês, renovável por igual período.
 
 2. Se, no termo do prazo referido no n.º 1, nem o Parlamento Europeu nem o Conselho tiverem formulado objecções à norma técnica de regulamentação, esta é publicada no *Jornal Oficial da União Europeia* e entra em vigor na data nela prevista.
 
