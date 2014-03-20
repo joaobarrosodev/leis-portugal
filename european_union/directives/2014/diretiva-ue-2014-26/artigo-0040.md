@@ -1,0 +1,3 @@
+###### Artigo 40.º — Relatório
+
+Até 10 de abril de 2021, a Comissão deve avaliar a aplicação da presente diretiva e apresentar ao Parlamento Europeu e ao Conselho um relatório sobre essa aplicação. Esse relatório deve incluir, nomeadamente, uma avaliação sobre o impacto da presente diretiva na evolução dos serviços transfronteiriços, na diversidade cultural, nas relações entre as organizações de gestão coletiva e os usuários e no funcionamento na União das organizações de gestão coletiva estabelecidas fora da União e, se necessário, sobre a necessidade de uma revisão. O relatório da Comissão deve ser acompanhado, se for caso disso, de uma proposta legislativa.

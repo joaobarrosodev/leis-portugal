@@ -1,0 +1,3 @@
+###### Artigo 17.º — Obrigações dos usuários
+
+Os Estados-Membros devem adotar disposições para garantir que os usuários comuniquem a uma organização de gestão coletiva, num prazo e sob um formato acordado ou pré-estabelecido, as informações pertinentes à sua disposição sobre a utilização dos direitos representados pela organização de gestão coletiva que sejam necessárias para a cobrança das receitas de direitos e para a distribuição e o pagamento dos montantes devidos aos titulares de direitos. Ao decidirem sobre o formato de comunicação destas informações, as organizações de gestão coletiva e os usuários devem ter em conta, tanto quanto possível, as normas voluntárias do setor.

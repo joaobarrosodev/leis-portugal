@@ -1,0 +1,9 @@
+###### Artigo 15.º — Deduções e pagamentos em acordos de representação
+
+1. Os Estados-Membros asseguram que uma organização de gestão coletiva não efetue outras deduções para além das respeitantes às comissões de gestão às receitas provenientes de direitos que gere ao abrigo de um acordo de representação ou a quaisquer rendimentos resultantes do investimento dessas receitas de direitos, a menos que a outra organização de gestão coletiva que é parte no acordo de representação autorize expressamente essas deduções.
+
+2. A organização de gestão coletiva deve distribuir e pagar diligente, regular e rigorosamente os montantes devidos a outras organizações de gestão coletiva.
+
+3. A organização de gestão coletiva deve efetuar essa distribuição e os pagamentos às outras organizações de gestão coletiva o mais rapidamente possível e, o mais tardar, no prazo de nove meses a contar do fim do exercício em que as receitas de direitos foram cobradas, salvo se razões objetivas, relacionadas, em particular, com a comunicação de informações pelos usuários, a identificação de direitos, os titulares de direitos ou o cruzamento de informações sobre as obras e outras prestações com os titulares, impedirem a organização de gestão coletiva de cumprir este prazo.
+
+A outra organização de gestão coletiva ou – se existirem – os respetivos membros que são entidades que representam titulares de direitos devem distribuir e pagar os montantes devidos aos titulares de direitos o mais rapidamente possível e, o mais tardar, no prazo de seis meses a contar do seu recebimento, salvo se razões objetivas, relacionadas, em particular, com a comunicação de informações pelos usuários, a identificação de direitos, os titulares de direitos ou o cruzamento de informações sobre as obras e outras prestações com os titulares de direitos, impedirem a organização de gestão coletiva ou, eventualmente, os seus membros de cumprirem este prazo.
