@@ -14,7 +14,7 @@ Ao alterar o Anexo I, Parte III, do presente regulamento nos casos mencionados n
 
 a) As alterações sejam efetuadas em conformidade com os requisitos estabelecidos no Regulamento (EU, Euratom) n.º 966/2012, incluindo a avaliação ex ante a que se refere o artigo 140.º, n.º 2, alínea f), desse regulamento, e
 
-b) As alterações abranjam unicamente: i) a alteração do patamar de financiamento da dívida subordinada, conforme referido no Anexo I, Parte III, pontos I.1.a e I.1.b, do presente regulamento, com vista à diversificação setorial e ao equilíbrio geográfico entre os Estados-Membros, em conformidade com o artigo 15.º; ii) a alteração do patamar de financiamento da dívida privilegiada, conforme referido no Anexo I, Parte III, ponto I.1.a, do presente regulamento, com vista à diversificação setorial e ao equilíbrio geográfico entre os Estados-Membros, em conformidade com o artigo 15.º; iii) a combinação com outras fontes de financiamento, conforme referido no Anexo I, Parte III, pontos I.3 e II.3; iv) a seleção das entidades encarregadas da execução, conforme referido no Anexo I, Parte III, pontos I.4 e II.4; e v) a partilha de tarifas, riscos e receitas, conforme referido no Anexo I, Parte III, pontos I.6 e II.6.
+b) As alterações abranjam unicamente:
 
 i) a alteração do patamar de financiamento da dívida subordinada, conforme referido no Anexo I, Parte III, pontos I.1.a e I.1.b, do presente regulamento, com vista à diversificação setorial e ao equilíbrio geográfico entre os Estados-Membros, em conformidade com o artigo 15.º;
 

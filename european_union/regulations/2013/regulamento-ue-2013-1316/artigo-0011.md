@@ -12,7 +12,7 @@
 
 a) Ações relativas a subvenções para estudos;
 
-b) Ações relativas a subvenções para obras: i) ferrovias e vias navegáveis interiores; ii) ações de apoio aos troços rodoviários transfronteiriços e, no caso dos Estados-Membros que não disponham de redes ferroviárias, à rede viária da RTE-T; iii) ações relativas a transportes terrestres, desenvolvimento e ligações a plataformas logísticas multimodais, incluindo ligações a portos interiores e marítimos e a aeroportos, incluindo aparelhos de mudança de via automáticos, e desenvolvimento dos portos, designadamente das capacidades dos serviços de quebra-gelo, bem como de pontos de interconexão, com especial destaque para as ligações ferroviárias, à exceção dos Estados-Membros em cujo território não exista rede ferroviária;
+b) Ações relativas a subvenções para obras:
 
 i) ferrovias e vias navegáveis interiores;
 
@@ -20,7 +20,7 @@ ii) ações de apoio aos troços rodoviários transfronteiriços e, no caso dos 
 
 iii) ações relativas a transportes terrestres, desenvolvimento e ligações a plataformas logísticas multimodais, incluindo ligações a portos interiores e marítimos e a aeroportos, incluindo aparelhos de mudança de via automáticos, e desenvolvimento dos portos, designadamente das capacidades dos serviços de quebra-gelo, bem como de pontos de interconexão, com especial destaque para as ligações ferroviárias, à exceção dos Estados-Membros em cujo território não exista rede ferroviária;
 
-c) Ações relativas a subvenções destinadas a sistemas e serviços de aplicações telemáticas: i) o ERTMS, os RIS, o sistema SESAR e oVTMIS; ii) outros sistemas de aplicações telemáticas; iii) ações de apoio ao desenvolvimento de autoestradas do mar;
+c) Ações relativas a subvenções destinadas a sistemas e serviços de aplicações telemáticas:
 
 i) o ERTMS, os RIS, o sistema SESAR e oVTMIS;
 
