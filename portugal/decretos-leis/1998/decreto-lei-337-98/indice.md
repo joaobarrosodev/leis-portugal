@@ -52,7 +52,7 @@
 
 [Artigo 25.º](artigo-0025.md)
 
-## ANEXO I — [(ver planta no documento original)](https://files.diariodarepublica.pt/1s/1998/11/254a00/57445753.pdf)
+[ANEXO I](anexo-i/anexo.md)
 
 ## ANEXO II — ESTATUTOS DA APS - ADMINISTRAÇÃO DO PORTO DE SINES, S. A.
 
