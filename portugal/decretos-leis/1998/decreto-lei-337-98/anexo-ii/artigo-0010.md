@@ -22,7 +22,7 @@ i) Deliberar sobre a realização de empréstimos ou outras operações financei
 
 j) Autorizar a concessão de subsídios a organismos oficiais ou privados cujas actividades interessam directa ou indirectamente à acção da APS, S. A., bem como a obras de carácter social e cultural;
 
-l) Deliberar sobre a criação de zonas francas ou de armazéns gerais francos na área do porto de Sines e apresentar as respectivas propostas aos ministérios competentes;
+l) Deliberar sobre a criação de zonas francas ou de armazéns gerais francos nas áreas dos portos de Sines, de Faro e de Portimão e apresentar as respetivas propostas aos ministérios competentes;
 
 m) Administrar o domínio público na sua área de jurisdição, atribuir licenças e concessões para a sua utilização e definir o interesse público do respectivo uso privativo para efeitos de concessão;
 
@@ -47,3 +47,5 @@ v) Representar a sociedade em juízo e fora dele, activa e passivamente, podendo
 x) Constituir mandatários da sociedade com os poderes que julgue convenientes;
 
 z) Exercer as demais competências que lhe sejam atribuídas por lei ou pela assembleia geral.
+
+> Alterado pelo/a [Decreto-Lei n.º 44/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2014-571959), publicado em 2014-03-20.
