@@ -1,3 +1,5 @@
 ###### Artigo 8.º
 
-A redefinição da área de jurisdição da APS, S. A., será efectuada tendo em conta a avaliação dos critérios e mecanismos que permitam ajustar as competências e as contrapartidas dos sectores envolvidos.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 95/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/95-2010-333868), publicado em 2010-07-29.
