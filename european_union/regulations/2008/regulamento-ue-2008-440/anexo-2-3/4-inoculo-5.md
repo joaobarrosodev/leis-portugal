@@ -1,0 +1,9 @@
+### 4. INÓCULO
+
+Origem:...
+
+Tratamento efectuado:...
+
+Pré-condicionamento, se o houver:...
+
+Concentrações das substâncias sólidas em suspensão na mistura reaccional:... ml/l
