@@ -6,11 +6,9 @@ a) «Agente químico»: qualquer elemento ou composto químico, só ou em mistur
 
 b) «Agente químico perigoso»:
 
-i) Qualquer agente químico classificado como substância perigosa de acordo com os critérios constantes do anexo VI da Directiva 67/548/CEE, quer a substância esteja ou não classificada ao abrigo dessa directiva, e que não faça parte das substâncias que só preenchem os critérios que as classificam como periogosas para o ambiente;
+i) qualquer agente químico que preencha os critérios para ser classificado como perigoso na acepção das classes de perigo físico e/ou para a saúde estabelecidas no Regulamento (CE) n.º 1272/2008 do Parlamento Europeu e do Conselho ([^19^](http://publications.europa.eu/resource/cellar/174b97f6-05ca-11e4-831f-01aa75ed71a1.0017.03/DOC_1#E0019)), quer o agente químico esteja ou não classificado ao abrigo desse Regulamento,
 
-ii) Qualquer agente químico classificado como preparado perigoso na acepção da Directiva 88/379/CEE, quer o preparado esteja ou não classificado ao abrigo dessa directiva, e que não faça parte dos preparados que só preenchem os critérios que os classificam como perigosos para o ambiente;
-
-iii) Qualquer agente químico que, embora não preencha os critérios que o classificam como perigoso nos termos das subalínea i) e ii) possa, devido às suas propriedades físico-químicas, químicas ou toxicológicas e à forma como é utilizado ou está presente no local de trabalho, apresentar riscos para a segurança e a saúde dos trabalhadores, incluindo qualquer agente químico que esteja sujeito a um valor-limite de exposição profissional nos termos do artigo 3.º
+iii) qualquer agente químico que, embora não preencha os critérios para ser classificado como perigoso nos termos da alínea b), subalínea i), do presente artigo, possa, devido às suas propriedades físico-químicas, químicas ou toxicológicas e à forma como é utilizado ou está presente no local de trabalho, apresentar riscos para a segurança e a saúde dos trabalhadores, incluindo qualquer agente químico que esteja sujeito a um valor-limite de exposição profissional por força do artigo 3.º
 
 c) «Actividade que envolva agentes químicos»: qualquer trabalho em que sejam utilizados agentes químicos, ou em que os agentes químicos se destinem a ser utilizados, em qualquer processo, incluindo a produção, o manuseamento, o armazenamento, o transporte ou a eliminação e tratamento, ou no decurso do qual esses agentes sejam produzidos;
 

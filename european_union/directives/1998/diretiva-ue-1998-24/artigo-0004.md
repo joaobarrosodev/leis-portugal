@@ -4,7 +4,7 @@
 
 — as suas propriedades perigosas,
 
-— a informação sobre segurança e saúde fornecida pelo fabricante (ou seja, as fichas de segurança pertinentes nos termos das Directivas 67/548/CEE e 88/379/CEE),
+— a informação sobre segurança e saúde fornecida pelo fabricante (ou seja, as fichas de dados de segurança pertinentes nos termos do Regulamento (CE) n.º 1907/2006 do Parlamento Europeu e do Conselho ([^20^](http://publications.europa.eu/resource/cellar/174b97f6-05ca-11e4-831f-01aa75ed71a1.0017.03/DOC_1#E0020))),
 
 — o nível, o tipo e a duração da exposição,
 
