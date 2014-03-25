@@ -1,36 +1,38 @@
 ### 3. Agentes químicos:
 
-a) Substâncias e preparados que, nos termos da Directiva 67/548/CEE do Conselho, de 27 de Junho de 1967, relativa à aproximação das disposições legislativas, regulamentares e administrativas respeitantes à classificação, embalagem e rotulagem das substâncias perigosas ([^7^](http://publications.europa.eu/resource/cellar/4443dbf4-dd4a-4d71-8bdb-8497ebf2681b.0019.03/DOC_1#E0007)), e da Directiva 88/379/CEE do Conselho, de 7 de Junho de 1988, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados-membros respeitantes à classificação, embalagem e rotulagem dos preparados perigosos ([^8^](http://publications.europa.eu/resource/cellar/4443dbf4-dd4a-4d71-8bdb-8497ebf2681b.0019.03/DOC_1#E0008)), são classificados como tóxicos (T), muito tóxicos (Tx), corrosivos (C) ou explosivos (E);
+a) Substâncias e misturas que preencham os critérios de classificação ao abrigo do Regulamento (CE) n.º 1272/2008 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/7fb9ddc2-05c9-11e4-831f-01aa75ed71a1.0017.03/DOC_1#E0007)) numa ou em várias das seguintes classes e categorias de perigo com uma ou várias das seguintes frases de perigo:
 
-b) Substâncias e preparados que, nos termos das Directivas 67/548/CEE e 88/379/CEE do Conselho, são classificados como nocivos (Xn) e qualificados por uma ou mais das seguintes frases referentes ao respectivo risco:
+— toxicidade aguda, categoria 1, 2 ou 3 (H300, H310, H330, H301, H311, H331),
 
-— perigo de efeitos irreversíveis muito graves (R39),
+— corrosão cutânea, categoria 1A, 1B ou 1C (H314),
 
-— possibilidade de efeitos irreversíveis (R40),
+— gás inflamável, categoria 1 ou 2 (H220, H221),
 
-— pode causar sensibilização por inalação (R42),
+— aerossóis inflamáveis, categoria 1(H222),
 
-— pode causar sensibilização por contacto com a pele (R43)
+— gás inflamável, categoria 1 ou 2 (H224, H225),
 
-— pode causar cancro (R45),
+— explosivos, categorias «explosivo instável», ou explosivos das divisões 1.1, 1.2, 1.3, 1.4 e 1.5 (H200, H201, H202, H203, H204, H205),
 
-— pode causar alterações genéticas hereditárias (R46),
+— substâncias e misturas auto-reativas, tipo A, B, C ou D (H240, H241, H242),
 
-— risco de efeitos graves para a saúde em caso de exposição prolongada (R48),
+— peróxidos orgânicos, tipo A ou B (H240, H241),
 
-— pode comprometer a fertilidade (R60),
+— toxicidade para órgãos-alvo específicos após exposição única, categoria 1 ou 2 (H370, H371),
 
-— risco, durante a gravidez, de efeitos nefastos para a criança (R61);
+— toxicidade para órgãos-alvo específicos após exposição repetida, categoria 1 ou 2 (H372, H373),
 
-c) Substâncias e preparados que, nos termos das Directivas 67/548/CEE e 88/379/CEE do Conselho, são classificados como irritantes (Xi) e qualificados por uma ou mais das seguintes frases referentes ao respectivo risco:
+— sensibilização respiratória, categoria 1, subcategoria 1A ou 1B (H334);
 
-— altamente inflamável (R12),
+— sensibilização cutânea, categoria 1, subcategoria 1A ou 1B (H317),
 
-— pode causar sensibilização por inalação (R42),
+— carcinogenicidade, categoria 1A, 1B ou 2 (H350, H350i, H351),
 
-— pode causer sensibilização por contacto com a pele (R43);
+— mutagenicidade em células germinativas, categoria 1A, 1B ou 2 (H340, H341),
 
-d) Substâncias e preparações a que se refere a alínea c) do artigo 2.º da Directiva 90/394/CEE do Conselho, de 28 de Junho de 1990, relativa à protecção dos trabalhadores contra riscos ligados à exposição a agentes cancerígenos durante o trabalho [sexta directiva especial na acepção do n.º 1 do artigo 16.º da Directiva 89/391/CEE ([^9^](http://publications.europa.eu/resource/cellar/4443dbf4-dd4a-4d71-8bdb-8497ebf2681b.0019.03/DOC_1#E0009))];
+— toxicidade reprodutiva, categoria 1A ou 1B (H360, H360F, H360FD, H360Fd, H360D, H360Df).
+
+d) As substâncias e misturas referidas no artigo 2.º, alínea a), subalínea ii) da Diretiva 2004/37/CE do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/7fb9ddc2-05c9-11e4-831f-01aa75ed71a1.0017.03/DOC_1#E0008)).
 
 e) Chumbo e seus compostos, na medida em que esses agentes sejam susceptíveis de ser absorvidos pelo organismo humano;
 

@@ -6,11 +6,11 @@ O CONSELHO DA UNIÃO EUROPEIA,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o seu artigo 118.ºA,
 
-Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/4443dbf4-dd4a-4d71-8bdb-8497ebf2681b.0019.03/DOC_1#E0001)),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/7fb9ddc2-05c9-11e4-831f-01aa75ed71a1.0017.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/4443dbf4-dd4a-4d71-8bdb-8497ebf2681b.0019.03/DOC_1#E0002)),
+Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/7fb9ddc2-05c9-11e4-831f-01aa75ed71a1.0017.03/DOC_1#E0002)),
 
-Deliberando nos termos do procedimento previsto no artigo 189.ºC do Tratado ([^3^](http://publications.europa.eu/resource/cellar/4443dbf4-dd4a-4d71-8bdb-8497ebf2681b.0019.03/DOC_1#E0003)),
+Deliberando nos termos do procedimento previsto no artigo 189.ºC do Tratado ([^3^](http://publications.europa.eu/resource/cellar/7fb9ddc2-05c9-11e4-831f-01aa75ed71a1.0017.03/DOC_1#E0003)),
 
 Considerando que o artigo 118.ºA do Tratado prevê que o Conselho adopte, por meio de directiva, prescrições mínimas destinadas a promover a melhoria, nomeadamente, das condições de trabalho, a fim de garantir um melhor nível de protecção da segurança e da saúde dos trabalhadores;
 
@@ -24,9 +24,9 @@ Considerando que a Carta Comunitária dos Direitos Sociais Fundamentais dos Trab
 
 Considerando que é conveniente ter em conta os princípios da Organização Internacional do Trabalho em matéria de protecção dos jovens no trabalho, incluindo os que se referem à idade mínima de admissão ao emprego ou ao trabalho;
 
-Considerando que, na sua resolução sobre o trabalho de menores ([^4^](http://publications.europa.eu/resource/cellar/4443dbf4-dd4a-4d71-8bdb-8497ebf2681b.0019.03/DOC_1#E0004)), o Parlamento Europeu, resume os aspectos do trabalho dos jovens, sublinhando designadamente os efeitos desse trabalho sobre a saúde, a segurança e o desenvolvimento físico e intelectual dos jovens, e insiste na necessidade de adoptar uma directiva que harmonize as legislações nacionais nesta matéria;
+Considerando que, na sua resolução sobre o trabalho de menores ([^4^](http://publications.europa.eu/resource/cellar/7fb9ddc2-05c9-11e4-831f-01aa75ed71a1.0017.03/DOC_1#E0004)), o Parlamento Europeu, resume os aspectos do trabalho dos jovens, sublinhando designadamente os efeitos desse trabalho sobre a saúde, a segurança e o desenvolvimento físico e intelectual dos jovens, e insiste na necessidade de adoptar uma directiva que harmonize as legislações nacionais nesta matéria;
 
-Considerando que a Directiva 89/391/CEE do Conselho, de 12 de Junho de 1989, relativa à aplicação de medidas destinadas a promover a melhoria da segurança e da saúde dos trabalhadores no trabalho ([^5^](http://publications.europa.eu/resource/cellar/4443dbf4-dd4a-4d71-8bdb-8497ebf2681b.0019.03/DOC_1#E0005)), dispõe, no seu artigo 15.º, que os grupos sujeitos a riscos especialmente sensíveis devem ser protegidos contra os perigos que os afectam especificamente;
+Considerando que a Directiva 89/391/CEE do Conselho, de 12 de Junho de 1989, relativa à aplicação de medidas destinadas a promover a melhoria da segurança e da saúde dos trabalhadores no trabalho ([^5^](http://publications.europa.eu/resource/cellar/7fb9ddc2-05c9-11e4-831f-01aa75ed71a1.0017.03/DOC_1#E0005)), dispõe, no seu artigo 15.º, que os grupos sujeitos a riscos especialmente sensíveis devem ser protegidos contra os perigos que os afectam especificamente;
 
 Considerando que as crianças e os adolescentes devem ser considerados um grupo sujeito a riscos específicos e que devem ser tomadas medidas no que respeita à sua saúde e segurança;
 

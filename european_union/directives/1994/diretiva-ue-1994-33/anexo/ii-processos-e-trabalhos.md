@@ -1,6 +1,6 @@
 ### II. Processos e trabalhos
 
-1. Processos e trabalhos constantes do anexo I da Directiva 90/394/CEE.
+1. Processos e trabalhos a que se refere o Anexo I da Diretiva 2004/37/CE.
 
 2. Trabalhos de fabrico e de manipulação de engenhos, artifícios ou objectos diversos que contenham explosivos.
 
