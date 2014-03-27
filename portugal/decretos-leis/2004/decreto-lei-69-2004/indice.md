@@ -2,6 +2,8 @@
 
 [Diploma](preambulo.md)
 
+[Anexo — (a que se refere o artigo 17.º)](anexo/anexo.md)
+
 ## Título I — Disposições gerais
 
 [Artigo 1.º — Objecto e âmbito](artigo-0001.md)
@@ -34,7 +36,7 @@
 
 [Artigo 13.º — Instrução do pedido](artigo-0013.md)
 
-[Artigo 14.º — Retirada da oferta](artigo-0014.md)
+[Artigo 14.º — Suspensão e retirada da oferta](artigo-0014.md)
 
 [Artigo 15.º — Assistência e colocação](artigo-0015.md)
 
@@ -49,6 +51,8 @@
 [Artigo 19.º — Divulgação](artigo-0019.md)
 
 [Artigo 20.º — Responsabilidade pelo conteúdo da informação](artigo-0020.md)
+
+[Artigo 20.º-A — Outros deveres de informação](artigo-0020-a.md)
 
 ## Título V — Disposições finais e transitórias
 

@@ -2,4 +2,6 @@
 
 1 - Têm capacidade para emitir papel comercial as sociedades comerciais ou civis sob a forma comercial, as cooperativas, as empresas públicas e as demais pessoas colectivas de direito público ou privado.
 
-2 - As entidades emitentes de papel comercial, com excepção das instituições de crédito, das sociedades financeiras, das empresas de seguros e das sociedades gestoras de fundos de pensões, não podem obter, com a emissão deste tipo de valor mobiliário, recursos financeiros superiores ao triplo dos seus capitais próprios ou, no caso de entidades que não estejam sujeitas à adopção do plano oficial de contabilidade, ao triplo do seu património líquido.
+2 - (revogado).
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 29/2014 - Diário da República n.º 39/2014, Série I de 2014-02-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2014-572638)

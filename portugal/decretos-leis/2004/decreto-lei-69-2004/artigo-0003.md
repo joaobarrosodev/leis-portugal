@@ -2,8 +2,10 @@
 
 Para efeitos do presente diploma, entende-se por:
 
-a) «Capitais próprios» o somatório do capital realizado, deduzidas as acções próprias, com as reservas, os resultados transitados e os ajustamentos de partes de capital em filiais e associadas;
+a) «Capitais próprios», o somatório do capital realizado, deduzidas as ações próprias, com as reservas, os resultados transitados e os ajustamentos em ativos financeiros;
 
 b) «Património líquido» a diferença entre o montante total líquido dos bens activos detidos e o total das responsabilidades assumidas e não liquidadas.
 
-c) «Fundos próprios» os montantes indicados no Aviso do Banco de Portugal n.º 12/92, de 29 de Dezembro, calculados nas condições aí estabelecidas;
+c) «Fundos próprios», os fundos próprios referidos na parte II e no capítulo 1 do título I da parte III do Regulamento (UE) n.º 575/2013, do Parlamento Europeu e do Conselho, de 26 de junho de 2013.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 29/2014 - Diário da República n.º 39/2014, Série I de 2014-02-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2014-572638), em vigor a partir de 2014-03-27
