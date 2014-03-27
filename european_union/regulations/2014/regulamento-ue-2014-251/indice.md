@@ -92,34 +92,114 @@
 
 [Artigo 37.º — Entrada em vigor](artigo-0037.md)
 
+## ANEXO I
+
+### DEFINIÇÕES, REQUISITOS E RESTRIÇÕES TÉCNICAS
+
+[1) Aromatização](anexo-i/1-aromatizacao.md)
+
+[2) Edulcoração](anexo-i/2-edulcoracao.md)
+
+[3) Adição de álcool](anexo-i/3-adicao-de-alcool.md)
+
+[4) Aditivos e coloração](anexo-i/4-aditivos-e-coloracao.md)
+
+[5) Adição de água](anexo-i/5-adicao-de-agua.md)
+
+## ANEXO II
+
+### DENOMINAÇÕES DE VENDA E DESIGNAÇÕES DOS PRODUTOS VITIVINÍCOLAS AROMATIZADOS
+
+### A. DENOMINAÇÕES DE VENDA E DESIGNAÇÕES DOS VINHOS AROMATIZADOS
+
+[1) Vinho aromatizado](anexo-ii/1-vinho-aromatizado.md)
+
+[2) Aperitivo à base de vinho](anexo-ii/2-aperitivo-a-base-de-vinho.md)
+
+[3) Vermute](anexo-ii/3-vermute.md)
+
+[4) Vinho aromatizado amargo](anexo-ii/4-vinho-aromatizado-amargo.md)
+
+[5) Vinho aromatizado à base de ovo](anexo-ii/5-vinho-aromatizado-a-base-de-ovo.md)
+
+[6) Väkevä viiniglögi/Starkvinsglögg](anexo-ii/6-vakeva-viiniglogi-starkvinsglogg.md)
+
+### B. DENOMINAÇÕES DE VENDA E DESIGNAÇÕES DAS BEBIDAS AROMATIZADAS À BASE DE VINHO
+
+[1) Bebida aromatizada à base de vinho](anexo-ii/1-bebida-aromatizada-a-base-de-vinho.md)
+
+[2) Bebida aromatizada aguardentada à base de vinho](anexo-ii/2-bebida-aromatizada-aguardentada-a-base-de-vinho.md)
+
+[3) Sangría/Sangria](anexo-ii/3-sangria-sangria.md)
+
+[4) Clarea](anexo-ii/4-clarea.md)
+
+[5) Zurra](anexo-ii/5-zurra.md)
+
+[6) Bitter soda](anexo-ii/6-bitter-soda.md)
+
+[7) Kalte Ente](anexo-ii/7-kalte-ente.md)
+
+[8) Glühwein](anexo-ii/8-gluhwein.md)
+
+[9) Viiniglögi/Vinglögg/Karštas vynas](anexo-ii/9-viiniglogi-vinglogg-karstas-vynas.md)
+
+[10) Maiwein](anexo-ii/10-maiwein.md)
+
+[11) Maitrank](anexo-ii/11-maitrank.md)
+
+[12) Pelin](anexo-ii/12-pelin.md)
+
+[13) Aromatizovaný dezert](anexo-ii/13-aromatizovany-dezert.md)
+
+### C. DENOMINAÇÕES DE VENDA E DESIGNAÇÕES DOS COCKTAILS AROMATIZADOS DE PRODUTOS VITIVINÍCOLAS
+
+[1) Cocktail aromatizado de produtos vitivinícolas](anexo-ii/1-cocktail-aromatizado-de-produtos-vitivinicolas.md)
+
+[2) Cocktail à base de vinho](anexo-ii/2-cocktail-a-base-de-vinho.md)
+
+[3) Cocktail aromatizado gaseificado à base de uva](anexo-ii/3-cocktail-aromatizado-gaseificado-a-base-de-uva.md)
+
+[4) Cocktail de vinho espumante](anexo-ii/4-cocktail-de-vinho-espumante.md)
+
+[ANEXO III](anexo-iii/anexo.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/0c9c77aa-b006-11e3-86f9-01aa75ed71a1.0020.03/DOC_1#ntc1-L_2014084PT.01001401-E0001) [JO C 43 de 15.2.2012, p. 67](http://publications.europa.eu/resource/oj/JOC_2012_043_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/0eb6d69e-fe27-11e3-831f-01aa75ed71a1.0016.02/DOC_1#src.E0001)) JO C 43 de 15.2.2012, p. 67.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/0c9c77aa-b006-11e3-86f9-01aa75ed71a1.0020.03/DOC_1#ntc2-L_2014084PT.01001401-E0002) Posição do Parlamento Europeu de 14 de janeiro de 2014 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 17 de fevereiro de 2014.
+> ([^2^](http://publications.europa.eu/resource/cellar/0eb6d69e-fe27-11e3-831f-01aa75ed71a1.0016.02/DOC_1#src.E0002)) Posição do Parlamento Europeu de 14 de janeiro de 2014 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 17 de fevereiro de 2014.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/0c9c77aa-b006-11e3-86f9-01aa75ed71a1.0020.03/DOC_1#ntc3-L_2014084PT.01001401-E0003) Regulamento (CEE) n.º 1601/91 do Conselho, de 10 de junho de 1991, que estabelece as regras gerais relativas à definição, designação e apresentação dos vinhos aromatizados, das bebidas aromatizadas à base de vinho e dos *cocktails* aromatizados de produtos vitivinícolas ([JO L 149 de 14.6.1991, p. 1](http://publications.europa.eu/resource/oj/JOL_1991_149_R_TOC)).
+> ([^3^](http://publications.europa.eu/resource/cellar/0eb6d69e-fe27-11e3-831f-01aa75ed71a1.0016.02/DOC_1#src.E0003)) Regulamento (CEE) n.º 1601/91 do Conselho, de 10 de junho de 1991, que estabelece as regras gerais relativas à definição, designação e apresentação dos vinhos aromatizados, das bebidas aromatizadas à base de vinho e dos *cocktails* aromatizados de produtos vitivinícolas (JO L 149 de 14.6.1991, p. 1).
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/0c9c77aa-b006-11e3-86f9-01aa75ed71a1.0020.03/DOC_1#ntc4-L_2014084PT.01001401-E0004) Regulamento (CE) n.º 122/94 da Comissão, de 25 de janeiro de 1994, que estabelece determinadas normas de execução do Regulamento (CEE) n.º 1601/91 do Conselho relativas à definição, designação e apresentação dos vinhos aromatizados, das bebidas aromatizadas à base de vinho e dos *cocktails* aromatizados de produtos vitivinícolas ([JO L 21 de 26.1.1994, p. 7](http://publications.europa.eu/resource/oj/JOL_1994_021_R_TOC)).
+> ([^4^](http://publications.europa.eu/resource/cellar/0eb6d69e-fe27-11e3-831f-01aa75ed71a1.0016.02/DOC_1#src.E0004)) Regulamento (CE) n.º 122/94 da Comissão, de 25 de janeiro de 1994, que estabelece determinadas normas de execução do Regulamento (CEE) n.º 1601/91 do Conselho relativas à definição, designação e apresentação dos vinhos aromatizados, das bebidas aromatizadas à base de vinho e dos *cocktails* aromatizados de produtos vitivinícolas (JO L 21 de 26.1.1994, p. 7).
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/0c9c77aa-b006-11e3-86f9-01aa75ed71a1.0020.03/DOC_1#ntc5-L_2014084PT.01001401-E0005) Regulamento (UE) n.º 1169/2011 do Parlamento Europeu e do Conselho, de 25 de outubro de 2011, relativo à prestação de informação aos consumidores sobre os géneros alimentícios, que altera os Regulamentos (CE) n.º 1924/2006 e (CE) n.º 1925/2006 do Parlamento Europeu e do Conselho e revoga a Diretiva 87/250/CEE da Comissão, a Diretiva 90/496/CEE do Conselho, a Diretiva 1999/10/CE da Comissão, a Diretiva 2000/13/CE do Parlamento Europeu e do Conselho, as Diretivas 2002/67/CE e 2008/5/CE da Comissão e o Regulamento (CE) n.º 608/2004 da Comissão ([JO L 304 de 22.11.2011, p. 18](http://publications.europa.eu/resource/oj/JOL_2011_304_R_TOC)).
+> ([^5^](http://publications.europa.eu/resource/cellar/0eb6d69e-fe27-11e3-831f-01aa75ed71a1.0016.02/DOC_1#src.E0005)) Regulamento (UE) n.º 1169/2011 do Parlamento Europeu e do Conselho, de 25 de outubro de 2011, relativo à prestação de informação aos consumidores sobre os géneros alimentícios, que altera os Regulamentos (CE) n.º 1924/2006 e (CE) n.º 1925/2006 do Parlamento Europeu e do Conselho e revoga a Diretiva 87/250/CEE da Comissão, a Diretiva 90/496/CEE do Conselho, a Diretiva 1999/10/CE da Comissão, a Diretiva 2000/13/CE do Parlamento Europeu e do Conselho, as Diretivas 2002/67/CE e 2008/5/CE da Comissão e o Regulamento (CE) n.º 608/2004 da Comissão (JO L 304 de 22.11.2011, p. 18).
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/0c9c77aa-b006-11e3-86f9-01aa75ed71a1.0020.03/DOC_1#ntc6-L_2014084PT.01001401-E0006) Regulamento (CE) n.º 1333/2008 do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008, relativo aos aditivos alimentares ([JO L 354 de 31.12.2008, p. 16](http://publications.europa.eu/resource/oj/JOL_2008_354_R_TOC)).
+> ([^6^](http://publications.europa.eu/resource/cellar/0eb6d69e-fe27-11e3-831f-01aa75ed71a1.0016.02/DOC_1#src.E0006)) Regulamento (CE) n.º 1333/2008 do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008, relativo aos aditivos alimentares (JO L 354 de 31.12.2008, p. 16).
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/0c9c77aa-b006-11e3-86f9-01aa75ed71a1.0020.03/DOC_1#ntc7-L_2014084PT.01001401-E0007) Regulamento (CE) n.º 1334/2008 do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008, relativo aos aromas e a determinados ingredientes alimentares com propriedades aromatizantes utilizados nos e sobre os géneros alimentícios e que altera o Regulamento (CEE) n.º 1601/91 do Conselho, os Regulamentos (CE) n.º 2232/96 e (CE) n.º 110/2008 e a Diretiva 2000/13/CE ([JO L 354 de 31.12.2008, p. 34](http://publications.europa.eu/resource/oj/JOL_2008_354_R_TOC)).
+> ([^7^](http://publications.europa.eu/resource/cellar/0eb6d69e-fe27-11e3-831f-01aa75ed71a1.0016.02/DOC_1#src.E0007)) Regulamento (CE) n.º 1334/2008 do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008, relativo aos aromas e a determinados ingredientes alimentares com propriedades aromatizantes utilizados nos e sobre os géneros alimentícios e que altera o Regulamento (CEE) n.º 1601/91 do Conselho, os Regulamentos (CE) n.º 2232/96 e (CE) n.º 110/2008 e a Diretiva 2000/13/CE (JO L 354 de 31.12.2008, p. 34).
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/0c9c77aa-b006-11e3-86f9-01aa75ed71a1.0020.03/DOC_1#ntc8-L_2014084PT.01001401-E0008) Regulamento (CE) n.º 834/2007 do Conselho, de 28 de junho de 2007, relativo à produção biológica e à rotulagem dos produtos biológicos e que revoga o Regulamento (CEE) n.º 2092/91 ([JO L 189 de 20.7.2007, p. 1](http://publications.europa.eu/resource/oj/JOL_2007_189_R_TOC)).
+> ([^8^](http://publications.europa.eu/resource/cellar/0eb6d69e-fe27-11e3-831f-01aa75ed71a1.0016.02/DOC_1#src.E0008)) Regulamento (CE) n.º 834/2007 do Conselho, de 28 de junho de 2007, relativo à produção biológica e à rotulagem dos produtos biológicos e que revoga o Regulamento (CEE) n.º 2092/91 (JO L 189 de 20.7.2007, p. 1).
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/0c9c77aa-b006-11e3-86f9-01aa75ed71a1.0020.03/DOC_1#ntc9-L_2014084PT.01001401-E0009) Regulamento (CE) n.º 110/2008 do Parlamento Europeu e do Conselho, de 15 de janeiro de 2008, relativo à definição, designação, apresentação, rotulagem e proteção das indicações geográficas das bebidas espirituosas e que revoga o Regulamento (CEE) n.º 1576/89 do Conselho ([JO L 39 de 13.2.2008, p. 16](http://publications.europa.eu/resource/oj/JOL_2008_039_R_TOC)).
+> ([^9^](http://publications.europa.eu/resource/cellar/0eb6d69e-fe27-11e3-831f-01aa75ed71a1.0016.02/DOC_1#src.E0009)) Regulamento (CE) n.º 110/2008 do Parlamento Europeu e do Conselho, de 15 de janeiro de 2008, relativo à definição, designação, apresentação, rotulagem e proteção das indicações geográficas das bebidas espirituosas e que revoga o Regulamento (CEE) n.º 1576/89 do Conselho (JO L 39 de 13.2.2008, p. 16).
 
-> [(^10^)](http://publications.europa.eu/resource/cellar/0c9c77aa-b006-11e3-86f9-01aa75ed71a1.0020.03/DOC_1#ntc10-L_2014084PT.01001401-E0010) Regulamento (UE) n.º 1151/2012 do Parlamento Europeu e do Conselho, de 21 de novembro de 2012, relativo aos regimes de qualidade dos produtos agrícolas e dos géneros alimentícios ([JO L 343 de 14.12.2012, p. 1](http://publications.europa.eu/resource/oj/JOL_2012_343_R_TOC)).
+> ([^10^](http://publications.europa.eu/resource/cellar/0eb6d69e-fe27-11e3-831f-01aa75ed71a1.0016.02/DOC_1#src.E0010)) Regulamento (UE) n.º 1151/2012 do Parlamento Europeu e do Conselho, de 21 de novembro de 2012, relativo aos regimes de qualidade dos produtos agrícolas e dos géneros alimentícios (JO L 343 de 14.12.2012, p. 1).
 
-> [(^11^)](http://publications.europa.eu/resource/cellar/0c9c77aa-b006-11e3-86f9-01aa75ed71a1.0020.03/DOC_1#ntc11-L_2014084PT.01001401-E0011) Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, que estabelece uma Organização Comum dos Mercados dos Produtos Agrícolas e que revoga os Regulamento (CEE) n.º 922/72, (CEE) n.º 234/79, (CE) n.º 1037/2001 e (CE) n.º 1234/2007 do Conselho ([JO L 347 de 20.12.2013, p. 671](http://publications.europa.eu/resource/oj/JOL_2013_347_R_TOC)).
+> ([^11^](http://publications.europa.eu/resource/cellar/0eb6d69e-fe27-11e3-831f-01aa75ed71a1.0016.02/DOC_1#src.E0011)) Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, que estabelece uma Organização Comum dos Mercados dos Produtos Agrícolas e que revoga os Regulamento (CEE) n.º 922/72, (CEE) n.º 234/79, (CE) n.º 1037/2001 e (CE) n.º 1234/2007 do Conselho (JO L 347 de 20.12.2013, p. 671).
 
-> [(^12^)](http://publications.europa.eu/resource/cellar/0c9c77aa-b006-11e3-86f9-01aa75ed71a1.0020.03/DOC_1#ntc12-L_2014084PT.01001401-E0012) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão ([JO L 55 de 28.2.2011, p. 13](http://publications.europa.eu/resource/oj/JOL_2011_055_R_TOC)).
+> ([^12^](http://publications.europa.eu/resource/cellar/0eb6d69e-fe27-11e3-831f-01aa75ed71a1.0016.02/DOC_1#src.E0012)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
 
-> [(^13^)](http://publications.europa.eu/resource/cellar/0c9c77aa-b006-11e3-86f9-01aa75ed71a1.0020.03/DOC_1#ntc13-L_2014084PT.01001401-E0013) Diretiva 2008/95/CE do Parlamento Europeu e do Conselho, de 22 de outubro de 2008, que aproxima as legislações dos Estados-Membros em matéria de marcas ([JO L 299 de 8.11.2008, p. 25](http://publications.europa.eu/resource/oj/JOL_2008_299_R_TOC)).
+> ([^13^](http://publications.europa.eu/resource/cellar/0eb6d69e-fe27-11e3-831f-01aa75ed71a1.0016.02/DOC_1#src.E0013)) Diretiva 2008/95/CE do Parlamento Europeu e do Conselho, de 22 de outubro de 2008, que aproxima as legislações dos Estados-Membros em matéria de marcas (JO L 299 de 8.11.2008, p. 25).
 
-> [(^14^)](http://publications.europa.eu/resource/cellar/0c9c77aa-b006-11e3-86f9-01aa75ed71a1.0020.03/DOC_1#ntc14-L_2014084PT.01001401-E0014) Regulamento (CE) n.º 207/2009 do Conselho, de 26 de fevereiro de 2009, sobre a marca comunitária ([JO L 78 de 24.3.2009, p. 1](http://publications.europa.eu/resource/oj/JOL_2009_078_R_TOC)).
+> ([^14^](http://publications.europa.eu/resource/cellar/0eb6d69e-fe27-11e3-831f-01aa75ed71a1.0016.02/DOC_1#src.E0014)) Regulamento (CE) n.º 207/2009 do Conselho, de 26 de fevereiro de 2009, sobre a marca comunitária (JO L 78 de 24.3.2009, p. 1).
 
-> [(^15^)](http://publications.europa.eu/resource/cellar/0c9c77aa-b006-11e3-86f9-01aa75ed71a1.0020.03/DOC_1#ntc15-L_2014084PT.01001401-E0015) Regulamento (CE) n.º 882/2004 do Parlamento Europeu e do Conselho, de 29 de abril de 2004, relativo aos controlos oficiais realizados para assegurar a verificação do cumprimento da legislação relativa aos alimentos para animais e aos géneros alimentícios e das normas relativas à saúde e ao bem-estar dos animais ([JO L 165 de 30.4.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_165_R_TOC)).
+> ([^15^](http://publications.europa.eu/resource/cellar/0eb6d69e-fe27-11e3-831f-01aa75ed71a1.0016.02/DOC_1#src.E0015)) Regulamento (CE) n.º 882/2004 do Parlamento Europeu e do Conselho, de 29 de abril de 2004, relativo aos controlos oficiais realizados para assegurar a verificação do cumprimento da legislação relativa aos alimentos para animais e aos géneros alimentícios e das normas relativas à saúde e ao bem-estar dos animais (JO L 165 de 30.4.2004, p. 1).
+
+> ([^16^](http://publications.europa.eu/resource/cellar/0eb6d69e-fe27-11e3-831f-01aa75ed71a1.0016.02/DOC_1#src.E0016)) Diretiva 2001/111/CE do Conselho, de 20 de dezembro de 2001, relativa a determinados açúcares destinados à alimentação humana (JO L 10 de 12.1.2002, p. 53).
+
+> ([^17^](http://publications.europa.eu/resource/cellar/0eb6d69e-fe27-11e3-831f-01aa75ed71a1.0016.02/DOC_1#src.E0017)) Diretiva 2001/110/CE do Conselho, de 20 de dezembro de 2001, relativa ao mel (JO L 10 de 12.1.2002, p. 47).
+
+> ([^18^](http://publications.europa.eu/resource/cellar/0eb6d69e-fe27-11e3-831f-01aa75ed71a1.0016.02/DOC_1#src.E0018)) Diretiva 2009/54/CE do Parlamento Europeu e do Conselho, de 18 de junho de 2009, relativa à exploração e à comercialização de águas minerais naturais (JO L 164 de 26.6.2009, p. 45).
+
+> ([^19^](http://publications.europa.eu/resource/cellar/0eb6d69e-fe27-11e3-831f-01aa75ed71a1.0016.02/DOC_1#src.E0019)) Diretiva 98/83/CE do Conselho, de 3 de novembro de 1998, relativa à qualidade da água destinada ao consumo humano (JO L 330 de 5.12.1998, p. 32).

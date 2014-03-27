@@ -14,7 +14,7 @@ O Estado-Membro, por meio de um procedimento nacional, assegura a publicação a
 
 a) Publica o documento único e o caderno de especificações, pelo menos, na Internet;
 
-b) Transmite à Comissão um pedido de proteção que contenha as seguintes informações: i) o nome e endereço do requerente, ii) o caderno de especificações referido no artigo 10.º, n.º 2, iii) o documento único a que se refere o artigo 10.º, n.º 1, alínea d), iv) a declaração do Estado-Membro em que este considera que o pedido apresentado pelo requerente preenche as condições exigidas, v) referência à publicação prevista na alínea a).
+b) Transmite à Comissão um pedido de proteção que contenha as seguintes informações:
 
 i) o nome e endereço do requerente,
 

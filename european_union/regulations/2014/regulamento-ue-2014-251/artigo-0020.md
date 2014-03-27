@@ -4,7 +4,7 @@
 
 2. As indicações geográficas protegidas ao abrigo do presente regulamento e os produtos vitivinícolas aromatizados que utilizam esses nomes protegidos de acordo com o caderno de especificações são protegidos contra:
 
-a) Qualquer utilização comercial direta ou indireta de um nome protegido: i) por produtos comparáveis não conformes com o caderno de especificações do nome protegido, ou ii) que procure tirar benefícios da reputação de uma indicação geográfica;
+a) Qualquer utilização comercial direta ou indireta de um nome protegido:
 
 i) por produtos comparáveis não conformes com o caderno de especificações do nome protegido, ou
 
