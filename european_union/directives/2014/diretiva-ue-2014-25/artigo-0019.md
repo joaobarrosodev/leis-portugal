@@ -1,0 +1,5 @@
+###### Artigo 19.º — Contratos e concursos de conceção adjudicados ou organizados para outros fins que não o exercício de uma atividade abrangida ou para exercício dessa atividade num país terceiro
+
+1. A presente diretiva não se aplica aos contratos celebrados pelas entidades adjudicantes para outros fins que não o exercício das atividades referidas nos artigos 8.o a 14.o, ou o exercício dessas atividades num país terceiro, em condições que não impliquem a exploração física de uma rede ou de uma área geográfica no território da União, nem aos concursos organizados com esses fins.
+
+2. As entidades adjudicantes notificam à Comissão, se tal lhes for solicitado, todas as atividades que considerem excluídas por força do n.o 1. A Comissão pode publicar periodicamente no *Jornal Oficial da União Europeia*, a título de informação, as listas das categorias de atividades que considera excluídas. Ao fazê-lo, a Comissão respeita o caráter comercial sensível que essas entidades adjudicantes aleguem aquando da comunicação das informações.

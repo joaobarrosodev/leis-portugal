@@ -1,0 +1,5 @@
+###### Artigo 39.º — Confidencialidade
+
+1. Salvo disposto em contrário na presente diretiva ou na legislação nacional a que a entidade adjudicante está sujeita, em especial a legislação relativa ao acesso à informação, e sem prejuízo das obrigações relativas à publicidade de contratos adjudicados e à informação aos candidatos e aos proponentes previstas nos artigos 70.o e 75.o da presente diretiva, a entidade adjudicante não pode divulgar as informações que lhe tenham sido comunicadas a título confidencial pelos operadores económicos, incluindo, nomeadamente, os segredos técnicos ou comerciais e os aspetos confidenciais das propostas.
+
+2. As entidades adjudicantes podem impor aos operadores económicos requisitos destinados a proteger a natureza confidencial das informações disponibilizadas por essas entidades ao longo de todo o processo de contratação, incluindo informações relacionadas com o funcionamento do sistema de qualificação, independentemente de terem ou não sido objeto de um anúncio relativo à existência de um sistema desse tipo utilizado como meio de abertura de concurso.
