@@ -1,0 +1,3 @@
+###### Artigo 24.º — Concessões reservadas
+
+Os Estados-Membros podem reservar-se o direito de participar em procedimentos de adjudicação de concessões a entidades e a operadores económicos cujo objetivo principal seja a integração social e profissional de pessoas com deficiência ou desfavorecidas, ou prever a execução dessas concessões no âmbito de programas de emprego protegido, desde que pelo menos 30 % dos empregados dessas entidades, operadores económicos ou programas sejam trabalhadores com deficiência ou desfavorecidos. O anúncio de concessão ou, no caso das concessões de serviços definidas no artigo 19.º, o anúncio de pré-informação deve fazer referência ao presente artigo.

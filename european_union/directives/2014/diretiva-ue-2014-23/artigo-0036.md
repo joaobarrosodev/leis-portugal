@@ -1,0 +1,9 @@
+###### Artigo 36.º — Requisitos técnicos e funcionais
+
+1. Os requisitos técnicos e funcionais definem as características exigidas para as obras ou os serviços objeto da concessão. Esses requisitos constam da documentação relativa à concessão.
+
+Essas características também podem incluir uma referência ao processo específico de produção ou execução das obras ou serviços solicitados, desde que estejam relacionados com o objeto do contrato e sejam proporcionais ao seu valor e aos seus objetivos. As características podem, por exemplo, incluir níveis de qualidade, níveis de desempenho ambiental e climático, uma conceção que preveja todos os requisitos (incluindo a acessibilidade por parte das pessoas com deficiência) e a avaliação da conformidade, o desempenho, a segurança ou as dimensões, a terminologia, os símbolos, os ensaios e métodos de ensaio, a marcação e rotulagem ou as instruções de utilização.
+
+2. A menos que o objeto do contrato o justifique, os requisitos técnicos e funcionais não podem fazer referência a determinado fabrico ou proveniência, a um procedimento específico que caracterize os produtos ou serviços prestados por determinado operador económico, ou a marcas comerciais, patentes, tipos ou modos de produção específicos que tenham por efeito favorecer ou eliminar determinadas empresas ou produtos. Essa referência é autorizada, a título excecional, no caso de não ser possível uma descrição suficientemente precisa e inteligível do objeto do contrato. Essa referência deve ser acompanhada da menção «ou equivalente».
+
+3. Uma autoridade adjudicante ou entidade adjudicante não pode excluir uma proposta com o fundamento de que as obras e serviços oferecidos não cumprem os requisitos técnicos e funcionais de referência, se o proponente demonstrar na sua proposta, por qualquer meio adequado, que as soluções por si propostas satisfazem de modo equivalente os requisitos técnicos e funcionais.
