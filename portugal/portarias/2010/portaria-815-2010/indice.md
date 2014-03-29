@@ -6,6 +6,8 @@
 
 [Artigo 2.º — Entrada em vigor](artigo-0002.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — REGULAMENTO DE GESTÃO DO FUNDO PORTUGUÊS DE APOIO AO INVESTIMENTO EM MOÇAMBIQUE
 
 [Artigo 1.º — Objecto](anexo/artigo-0001.md)
