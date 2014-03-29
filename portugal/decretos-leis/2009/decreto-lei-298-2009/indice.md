@@ -88,6 +88,8 @@
 
 [Artigo 34.º — Entrada em vigor](artigo-0034.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Tabela remuneratória para 2010](anexo-i/anexo.md)
 
 [Anexo II — Equiparações para efeitos de atribuição mensal do abono para despesas de representação](anexo-ii/anexo.md)

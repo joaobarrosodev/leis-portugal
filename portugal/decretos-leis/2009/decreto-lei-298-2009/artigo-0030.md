@@ -10,4 +10,8 @@ c) Em 2012 - (euro) 250;
 
 d) Em 2013 - (euro) 300.
 
-2 - A partir de 1 de Janeiro de 2014, o valor da comparticipação a que se refere a alínea d) do número anterior é actualizado anualmente em função dos meios financeiros disponíveis e da variação previsível do índice dos preços no consumidor (IPC), sem habitação.
+e) Em 2014 - (euro) 600.
+
+2 - A partir de 1 de janeiro de 2015, o valor da comparticipação a que se refere a alínea e) do número anterior é atualizado anualmente em função dos meios financeiros disponíveis e da variação previsível do índice dos preços no consumidor (IPC), sem habitação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 46/2014 - Diário da República n.º 58/2014, Série I de 2014-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2014-572122), em vigor a partir de 2014-03-29, produz efeitos a partir de 2014-01-01
