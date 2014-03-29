@@ -1,0 +1,13 @@
+###### Artigo 11.º — Deveres dos distribuidores
+
+1. Quando disponibilizam um componente de segurança para ascensores no mercado, os distribuidores devem agir com a devida diligência em relação aos requisitos da presente diretiva.
+
+2. Antes de disponibilizar no mercado um componente de segurança para ascensores, os distribuidores devem assegurar que o componente de segurança em causa ostenta a marcação CE, que vem acompanhado da declaração UE de conformidade, dos documentos requeridos e das instruções referidas no anexo I, ponto 6.1, numa língua que possa ser facilmente compreendida pelos utilizadores finais, de acordo com o que o decidir Estado-Membro em causa, e que o fabricante e o importador respeitaram os requisitos previstos no artigo 8.º, n.^os^ 5 e 6, e no artigo 10.º, n.º 3, respetivamente.
+
+Sempre que considere ou tenha motivos para crer que um componente de segurança para ascensores não está conforme com o artigo 5.º, n.º 2, o distribuidor não deve colocar o componente de segurança para ascensores no mercado até que este seja posto em conformidade. Além disso, sempre que o componente de segurança para ascensores apresentar um risco, o distribuidor deve informar do facto o fabricante ou o importador, bem como as autoridades de fiscalização do mercado.
+
+3. Enquanto um componente de segurança par ascensores estiver sob a responsabilidade do distribuidor, este garante que as condições da sua armazenagem ou transporte não prejudicam a sua conformidade com o artigo 5.º, n.º 2.
+
+4. Os distribuidores que considerem ou tenham motivos para crer que determinado componente de segurança para ascensores que disponibilizaram no mercado não está conforme à presente diretiva devem tomar imediatamente as medidas corretivas necessárias para assegurar a conformidade do componente de segurança para ascensores ou proceder à respetiva retirada ou recolha, se for esse o caso. Além disso, se o componente de segurança para ascensores apresentar um risco, os distribuidores devem informar imediatamente deste facto as autoridades nacionais competentes dos Estados-Membros em que disponibilizaram no mercado os componentes de segurança para ascensores, fornecendo detalhes, sobretudo no que se refere à não conformidade e às medidas corretivas aplicadas.
+
+5. Mediante pedido fundamentado da autoridade nacional competente, os distribuidores devem facultar toda a informação e a documentação necessárias, em papel ou em formato eletrónico, para demonstrar a conformidade de um componente de segurança para ascensores. Devem ainda cooperar com a referida autoridade, a pedido desta, em qualquer ação de eliminação dos riscos decorrentes de componentes de segurança para ascensores que tenham disponibilizado no mercado.

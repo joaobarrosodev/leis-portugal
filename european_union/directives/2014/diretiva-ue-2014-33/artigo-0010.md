@@ -1,0 +1,21 @@
+###### Artigo 10.º — Deveres dos importadores
+
+1. Os importadores apenas devem colocar no mercado componentes de segurança para ascensores que estejam conformes.
+
+2. Antes de colocarem um componente de segurança para ascensores no mercado, os importadores devem assegurar que o fabricante aplicou o procedimento de avaliação da conformidade adequado referido no artigo 15.º. Devem assegurar que o fabricante elaborou a documentação técnica, que o componente de segurança para ascensores ostenta a marcação CE, que vem acompanhado da declaração UE de conformidade e dos documentos requeridos, e que o fabricante respeitou os requisitos previstos no artigo 8.º, n.^os^ 5 e 6.
+
+Sempre que considere ou tenha motivos para crer que um componente de segurança para ascensores não está conforme com o artigo 5.º, n.º 2, o importador não deve colocar o componente de segurança para ascensores no mercado até que este seja posto em conformidade. Além disso, sempre que o componente de segurança para ascensores apresentar um risco, o importador deve informar do facto o fabricante e as autoridades de fiscalização do mercado.
+
+3. Os importadores devem indicar, no componente de segurança para ascensores, o seu nome, o nome comercial registado ou a marca registada e o endereço postal de contacto, ou, se tal não for possível, na embalagem ou num documento que o acompanhe. Os dados de contacto devem ser facultados numa língua facilmente compreensível pelos utilizadores finais e pelas autoridades de fiscalização do mercado.
+
+4. Os importadores devem assegurar que o componente de segurança para ascensores é acompanhado de instruções referidas no anexo I, ponto 6.1, numa língua que possa ser facilmente compreendida pelos consumidores e outros utilizadores finais, de acordo com o que o Estado-Membro em questão decidir.
+
+5. Enquanto um componente de segurança para ascensores estiver sob a responsabilidade do importador, este garante que as condições da sua armazenagem ou transporte não prejudicam a sua conformidade com os requisitos essenciais de saúde e de segurança previstos no artigo 5.º, n.º 2.
+
+6. Sempre que for considerado apropriado, atendendo ao risco apresentado por um componente de segurança para ascensores e tendo em vista a proteção da saúde e da segurança dos consumidores, os importadores devem realizar ensaios por amostragem de componentes de segurança para ascensores disponibilizados no mercado, investigar as reclamações contra componentes de segurança para ascensores não conformes e as recolhas de componentes de segurança para ascensores, conservando se necessário um registo das mesmas, e informar os distribuidores e os instaladores de quaisquer ações de controlo desta natureza.
+
+7. Os importadores que considerem ou tenham motivos para crer que determinado componente de segurança para ascensores que colocaram no mercado não está conforme à presente diretiva devem tomar imediatamente as medidas corretivas necessárias para assegurar a conformidade do componente de segurança para ascensores ou proceder à respetiva retirada ou recolha, se for esse o caso. Além disso, se o componente de segurança para ascensores apresentar um risco, os importadores devem informar imediatamente deste facto as autoridades nacionais competentes dos Estados-Membros em que disponibilizaram no mercado os componentes de segurança para ascensores, fornecendo detalhes, sobretudo no que se refere à não conformidade e às medidas corretivas aplicadas.
+
+8. Pelo prazo de 10 anos a contar da data de colocação no mercado do componente de segurança para ascensores, os importadores devem manter um exemplar da declaração UE de conformidade e, se for caso disso, a(s) decisão(ões) de aprovação à disposição das autoridades de fiscalização do mercado e assegurar que a documentação técnica pode ser facultada a essas autoridades, a pedido.
+
+9. Na sequência de pedido fundamentado da autoridade nacional competente, os importadores devem facultar toda a informação e a documentação, em papel ou em formato eletrónico, necessárias para demonstrar a conformidade do componente de segurança para ascensores, numa língua facilmente compreendida por essa autoridade. Devem ainda cooperar com a referida autoridade, a pedido desta, em qualquer ação de eliminação dos riscos decorrentes de componentes de segurança para ascensores que tenham colocado no mercado.

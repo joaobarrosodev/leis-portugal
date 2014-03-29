@@ -1,0 +1,9 @@
+###### Artigo 45.º — Transposição
+
+1. Os Estados-Membros adotam e publicam até 19 de abril de 2016 as disposições legislativas, regulamentares e administrativas necessárias para dar cumprimento ao artigo 2.º, pontos 4 a 21, aos artigos 7.º a 14.º, 17.º e 18.º, ao artigo 19.º, n.º 5, aos artigos 20.º a 44.º, ao artigo 45.º, n.º 1, aos artigos 47.º e 48.º e ao anexo II, parte A, alíneas f), k), l), m), ao anexo II, parte B, alíneas e), k), l) e m), ao anexo IV, parte A, pontos 2 e), 3 c), 3 d), 3 f), pontos 4 b) a e), e pontos 5 a 9, ao anexo IV, parte B, pontos 2 e), 3 c), 3 e), 3 h), pontos 4 c) a e), ponto 6, n.^os^ 2 a 4, e pontos 7 a 10, ao anexo V, ponto 3.2 b) e pontos 5 e 6, ao anexo VI, pontos 3.1 a) a c), ponto 3.3, n.^os^ 4 e 5, ponto 4.3 e ponto 7, ao anexo VII, pontos 3.1 a), b), d) e f), ponto 3.3, ponto 4.2, ponto 7, ao anexo VIII, ponto 3 c), e) e h) e ponto 4, ao anexo IX, pontos 3 a) a d), ao anexo X, pontos 3.1 a) e e), ponto 3.4, ponto 6, ao anexo XI, pontos 3.1 a), b), c) e e), pontos 3.3.4 e 3.3.5, pontos 3.4 e 3.5, ponto 5 b), ponto 6, ao anexo XII, ponto 3.1 a), ponto 3.3 e ponto 6. Os Estados-Membros comunicam imediatamente à Comissão o texto dessas disposições.
+
+Os Estados-Membros devem aplicar essas disposições a partir de 20 de abril de 2016.
+
+Quando os Estados-Membros adotarem essas disposições, estas devem incluir uma referência à presente diretiva ou ser acompanhadas dessa referência na publicação oficial. Essas disposições devem igualmente precisar que as referências feitas, nas disposições legislativas, regulamentares e administrativas em vigor, à diretiva revogada pela presente diretiva se consideram como sendo feitas à presente diretiva. As modalidades daquela referência e dessa menção incumbem aos Estados-Membros.
+
+2. Os Estados-Membros comunicam à Comissão o texto das principais disposições de direito nacional que tiverem aprovado nas matérias reguladas pela presente diretiva.
