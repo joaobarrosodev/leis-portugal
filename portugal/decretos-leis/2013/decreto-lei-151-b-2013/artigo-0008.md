@@ -4,9 +4,9 @@
 
 a) A Agência Portuguesa do Ambiente, I.P. (APA, I.P.), caso:
 
-i) O projeto a realizar esteja tipificado no anexo I, exceto no que se refere às instalações de pecuária intensiva previstas no ponto 23 e às pedreiras incluídas no ponto 18;
+i) O projeto a realizar esteja tipificado no anexo I, exceto no que se refere às instalações de pecuária intensiva previstas no ponto 23 e às pedreiras e aos projetos de extração de turfa incluídas no ponto 18;
 
-ii) O projeto a realizar esteja tipificado nas alíneas a) a e) do ponto 2, com exceção das pedreiras e dos projetos de extração de turfa incluídos na alínea a), nas alíneas a) a j) do ponto 3, e nas alíneas c) a n) do ponto 10 todas do anexo II;
+ii) O projeto a realizar esteja tipificado nas alíneas a) a e) do ponto 2, com exceção das pedreiras incluídas nas alíneas a) e b) e dos projetos de extração de turfa incluídos na alínea a), nas alíneas a) a j) do ponto 3, e nas alíneas c) a n) do ponto 10, todas do anexo II;
 
 iii) O projeto seja relativo a estabelecimento abrangido pelo regime de prevenção de acidentes graves;
 
@@ -53,3 +53,5 @@ o) Enviar à autoridade nacional de AIA as decisões de dispensa de procedimento
 p) Remeter à autoridade nacional de AIA as informações e os documentos que integram os procedimentos de AIA e de verificação da conformidade ambiental do projeto de execução;
 
 q) Promover, sempre que necessário, contactos com o proponente e entidades com responsabilidade em matérias relevantes para a AIA.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 47/2014 - Diário da República n.º 58/2014, Série I de 2014-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2014-572123), em vigor a partir de 2014-03-29

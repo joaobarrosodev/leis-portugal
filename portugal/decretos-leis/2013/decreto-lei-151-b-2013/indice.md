@@ -132,6 +132,8 @@
 
 [Artigo 52.º — Entrada em vigor](artigo-0052.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — [a que se refere a alínea a) do n.º 3 do artigo 1.º]](anexo-i/anexo.md)
 
 [Anexo II — (a que se refere a alínea b) do n.º 3 do artigo 1.º)](anexo-ii/anexo.md)

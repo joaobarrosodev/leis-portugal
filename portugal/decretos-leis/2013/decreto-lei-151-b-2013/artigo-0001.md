@@ -32,7 +32,7 @@ iii) Não estando fixado limiar para a tipologia em causa, tal alteração ou am
 
 c) Qualquer alteração ou ampliação de projetos incluídos no anexo I ou no anexo II, anteriormente sujeitos a AIA e já autorizados, executados ou em execução, que:
 
-i) Corresponda a um aumento de 20% do limiar e que seja considerada, com base em análise caso a caso nos termos do artigo 3.º, como suscetível de provocar impacte significativo no ambiente; ou
+i) Corresponda a um aumento igual ou superior a 20 % do limiar e que seja considerada, com base em análise caso a caso nos termos do artigo 3.º, como suscetível de provocar impacte significativo no ambiente; ou
 
 ii) Não estando fixado limiar para a tipologia em causa ou não se caracterizando a alteração ou ampliação por um aumento desse limiar, seja considerada, com base em análise caso a caso nos termos do artigo 3.º, como suscetível de provocar impacte significativo no ambiente.
 
@@ -43,3 +43,5 @@ ii) Não estando fixado limiar para a tipologia em causa ou não se caracterizan
 7 - O presente decreto-lei não se aplica a projetos destinados unicamente à defesa nacional, ou à proteção civil sempre que os membros do Governo responsáveis pelas áreas da defesa nacional ou da administração interna, respetivamente, reconheçam que o procedimento de AIA tem efeitos adversos sobre os objetivos desses projetos, sem prejuízo de a aprovação e execução dos mesmos ter em consideração o respetivo impacte ambiental.
 
 8 - Nos casos previstos nas subalíneas ii) e iii) das alíneas b) e nas alíneas c) dos n.os 3 e 4 e no n.º 5 a decisão de abertura de procedimento administrativo para avaliação da sujeição a AIA é notificada ao proponente.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 47/2014 - Diário da República n.º 58/2014, Série I de 2014-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2014-572123), em vigor a partir de 2014-03-29
