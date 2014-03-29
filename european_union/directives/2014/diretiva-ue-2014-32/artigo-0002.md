@@ -1,0 +1,5 @@
+###### Artigo 2.º — Âmbito
+
+1. A presente diretiva é aplicável aos instrumentos de medição definidos nos anexos III a XII relativos a instrumentos específicos (a seguir designados «anexos relativos a instrumentos específicos»), no que se refere a contadores de água (MI-001), contadores de gás e instrumentos de conversão de volume (MI-002), contadores de energia elétrica ativa (MI-003), contadores de energia térmica (MI-004), sistemas de medição contínua e dinâmica de quantidades de líquidos com exclusão da água (MI-005), instrumentos de pesagem de funcionamento automático (MI-006), taxímetros (MI-007), medidas materializadas (MI-008), instrumentos de medição de dimensões (MI-009) e analisadores de gases de escape (MI-010).
+
+2. A presente diretiva é uma diretiva específica no que se refere aos requisitos de proteção eletromagnética na aceção do artigo 2.º, n.º 3, da Diretiva 2014/30/UE do Parlamento Europeu e do Conselho [([^10])](http://publications.europa.eu/resource/cellar/cb24c6ac-b723-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntr10-L_2014096PT.01014901-E0010). Essa diretiva continua a aplicar-se no que diz respeito aos requisitos em matéria de emissões.
