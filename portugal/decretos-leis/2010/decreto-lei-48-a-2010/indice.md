@@ -114,6 +114,8 @@
 
 [Artigo 31.º — Dispensa de medicamentos](anexo-i/artigo-0031.md)
 
+[Anexo (a que se refere o n.º 2 do artigo 9.º e o n.º 5 do artigo 17.º) — Critérios de avaliação e reavaliação](anexo-a-que-se-refere-o-n-o-2-do-artigo-9-o-e-o-n-o-5-do-art/anexo.md)
+
 ## Anexo II — (a que se refere o artigo 8.º) Decreto-Lei n.º 195/2006, de 3 de Outubro Republicação
 
 [Artigo 1.º — Objecto](anexo-ii/artigo-0001.md)

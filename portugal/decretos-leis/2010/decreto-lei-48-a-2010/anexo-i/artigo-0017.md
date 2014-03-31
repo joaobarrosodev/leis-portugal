@@ -1,10 +1,10 @@
 ###### Artigo 17.º — Exclusão da comparticipação
 
-1 - A decisão sobre a exclusão de medicamentos da comparticipação deve fundamentar-se numa das seguintes razões:
+1 - Sem prejuízo da exclusão automática por efeito do disposto no n.º 4 do artigo 5.º, a decisão sobre a exclusão de medicamentos da comparticipação deve fundamentar-se numa das seguintes razões:
 
-a) Eficácia terapêutica não demonstrada por estudos publicados em revistas de referência ou apresentados pelo titular de autorização de introdução no mercado;
+a) Eficácia ou efetividade não demonstrada;
 
-b) Menor eficácia comparativa, relativamente aos medicamentos comparticipados utilizados com a mesma finalidade terapêutica, comprovada pela análise de estudos adequados publicados em revistas de referência ou apresentados pelo titular de autorização de introdução no mercado;
+b) Menor valor terapêutico, relativamente aos medicamentos comparticipados utilizados com a mesma finalidade terapêutica;
 
 c) Existência de dados de utilização que indiciem o seu uso fora das indicações em que foi reconhecido o preenchimento dos requisitos cumulativos do n.º 1 do artigo 4.º, no âmbito do processo de avaliação e decisão de comparticipação, tendo em consideração os dados epidemiológicos disponíveis;
 
@@ -15,5 +15,13 @@ e) Ter sido reclassificado como medicamento não sujeito a receita médica nos t
 2 - O medicamento comparticipado em relação ao qual se verifiquem práticas publicitárias contrárias aos deveres previstos no Decreto-Lei n.º 176/2006, de 30 de Agosto, deve ser excluído da comparticipação.
 
 3 - As embalagens de medicamentos excluídos da comparticipação existentes com o preço anterior podem ser utilizadas desde que remarcadas pelo titular da autorização de introdução no mercado na origem ou nas instalações de um distribuidor por grosso.
+
+4 - Cabe ao titular da autorização de introdução no mercado o ónus de, sempre que solicitado, provar o facto de o medicamento continuar a reunir os requisitos de comparticipação nos termos do presente regime.
+
+5 - Para efeito do disposto no n.º 1, o titular da autorização de introdução no mercado do medicamento deve, sempre que solicitado, demonstrar a eficácia ou efetividade relativa e o maior ou igual valor terapêutico comparativo, apresentando ao INFARMED, I.P., os elementos probatórios que constam do anexo ao presente regime, do qual faz parte integrante.
+
+6 - O incumprimento do disposto nos n.os 4 e 5 implica a exclusão do medicamento da comparticipação em todas as dosagens e apresentações.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 19/2014 - Diário da República n.º 25/2014, Série I de 2014-02-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-2014-570755), em vigor a partir de 2014-03-31
 
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 106-A/2010 - Diário da República n.º 192/2010, 1º Suplemento, Série I de 2010-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-a-2010-480967), em vigor a partir de 2010-10-02
