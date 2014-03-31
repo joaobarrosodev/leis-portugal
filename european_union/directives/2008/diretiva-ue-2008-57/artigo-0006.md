@@ -28,7 +28,7 @@ A lista das associações e organizações a consultar é elaborada pela Comiss�
 
 Para o efeito, os parceiros sociais devem ser consultados antes de o projecto de ETI ser submetido, para aprovação ou revisão, à apreciação do Comité referido no artigo 29.º
 
-Os parceiros sociais são consultados no âmbito do Comité de Diálogo Sectorial criado nos termos da Decisão 98/500/CE da Comissão, de 20 de Maio de 1998, relativa à criação de Comités de diálogo sectorial para promover o diálogo entre os parceiros sociais a nível europeu ([^18^](http://publications.europa.eu/resource/cellar/387fd247-cfd9-497f-9bb3-76717ce976d2.0018.03/DOC_1#E0018)). Aqueles devem dar parecer no prazo de três meses.
+Os parceiros sociais são consultados no âmbito do Comité de Diálogo Sectorial criado nos termos da Decisão 98/500/CE da Comissão, de 20 de Maio de 1998, relativa à criação de Comités de diálogo sectorial para promover o diálogo entre os parceiros sociais a nível europeu ([^18^](http://publications.europa.eu/resource/cellar/7f06e4f7-dd7f-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#E0018)). Aqueles devem dar parecer no prazo de três meses.
 
 9. Sempre que a revisão de uma ETI implicar alterações dos requisitos, a nova versão da ETI deve assegurar a compatibilidade com os subsistemas já em serviço de acordo com as anteriores versões das ETI.
 

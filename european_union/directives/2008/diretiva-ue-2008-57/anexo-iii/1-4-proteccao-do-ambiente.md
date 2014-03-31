@@ -6,6 +6,10 @@
 
 1.4.3. O material circulante e os sistemas de alimentação de energia devem ser concebidos e realizados para serem electromagneticamente compatíveis com as instalações, os equipamentos e as redes públicas ou privadas com as quais possa haver interferências.
 
-1.4.4. A exploração do sistema ferroviário deve respeitar os níveis regulamentares em matéria de poluição sonora.
+1.4.4. O projeto e a exploração do sistema ferroviário devem impedir que este origine um nível de ruído inadmissível:
+
+— nas zonas próximas da infraestrutura ferroviária, tal como definida no artigo 3.º da Diretiva 2012/34/UE, e
+
+— na cabina de condução.
 
 1.4.5. A exploração do sistema ferroviário não deve, em estado normal de manutenção, provocar, no solo, um nível de vibrações inadmissível para as actividades nas áreas próximas da infra-estrutura e em condições normais de manutenção.

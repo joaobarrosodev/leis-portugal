@@ -14,4 +14,4 @@ O processo técnico que acompanha a declaração CE de verificação deve conter
 
 — os certificados CE emitidos em conformidade com outras disposições regulamentares decorrentes do Tratado,
 
-— nos casos em que se exige integração segura, nos termos do Regulamento (CE) n.º 352/2009 da Comissão ([^19^](http://publications.europa.eu/resource/cellar/387fd247-cfd9-497f-9bb3-76717ce976d2.0018.03/DOC_1#E0019)), o requerente deve incluir no processo técnico o relatório do avaliador sobre a aplicação dos métodos de segurança comum para a avaliação dos riscos a que se refere o artigo 6.º, n.º 3, da Directiva 2004/49/CE.
+— nos casos em que se exige integração segura, nos termos do Regulamento (CE) n.º 352/2009 da Comissão ([^19^](http://publications.europa.eu/resource/cellar/7f06e4f7-dd7f-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#E0019)), o requerente deve incluir no processo técnico o relatório do avaliador sobre a aplicação dos métodos de segurança comum para a avaliação dos riscos a que se refere o artigo 6.º, n.º 3, da Directiva 2004/49/CE.
