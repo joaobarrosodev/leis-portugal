@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-09-01 | REGULAMENTO (UE) N. o 835/2011 e mais 1 ato |
 | 2012-12-03 | REGULAMENTO (UE) N. o 1058/2012 |
 | 2014-01-01 | REGULAMENTO (UE) N. o 1067/2013 |
+| 2014-04-01 | REGULAMENTO (UE) N. o 212/2014 |
