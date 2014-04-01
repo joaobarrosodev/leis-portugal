@@ -21,3 +21,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2011-04-01 | REGULAMENTO (UE) N. o 301/2011 |
 | 2012-04-01 | REGULAMENTO (UE) N. o 273/2012 |
 | 2013-04-01 | REGULAMENTO (UE) N. o 220/2013 |
+| 2014-04-01 | REGULAMENTO (UE) N. o 272/2014 |
