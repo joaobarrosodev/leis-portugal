@@ -14,14 +14,14 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/ad931d60-b63b-44ca-b139-21cde4fb00e0.0018.03/DOC_1#src.E0001)) JO L 206 de 9.6.2004, p. 37.
+> ([^1^](http://publications.europa.eu/resource/cellar/664ab60c-220b-46aa-8031-0c32fc2fd7b3.0018.02/DOC_1#src.E0001)) JO L 206 de 9.6.2004, p. 37.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/ad931d60-b63b-44ca-b139-21cde4fb00e0.0018.03/DOC_1#src.E0002)) JO L 152 de 24.6.2000, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1741/2004 (JO L 311 de 8.10.2004, p. 17).
+> ([^2^](http://publications.europa.eu/resource/cellar/664ab60c-220b-46aa-8031-0c32fc2fd7b3.0018.02/DOC_1#src.E0002)) JO L 152 de 24.6.2000, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1741/2004 (JO L 311 de 8.10.2004, p. 17).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/ad931d60-b63b-44ca-b139-21cde4fb00e0.0018.03/DOC_1#src.E0003)) JO L 145 de 29.6.1995, p. 35. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1081/2001 (JO L 149 de 2.6.2001, p. 17).
+> ([^3^](http://publications.europa.eu/resource/cellar/664ab60c-220b-46aa-8031-0c32fc2fd7b3.0018.02/DOC_1#src.E0003)) JO L 145 de 29.6.1995, p. 35. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1081/2001 (JO L 149 de 2.6.2001, p. 17).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/ad931d60-b63b-44ca-b139-21cde4fb00e0.0018.03/DOC_1#src.E0004)) JO L 260 de 31.10.1995, p. 33. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 406/2004 (JO L 67 de 5.3.2004, p. 10).
+> ([^4^](http://publications.europa.eu/resource/cellar/664ab60c-220b-46aa-8031-0c32fc2fd7b3.0018.02/DOC_1#src.E0004)) JO L 260 de 31.10.1995, p. 33. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 406/2004 (JO L 67 de 5.3.2004, p. 10).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/ad931d60-b63b-44ca-b139-21cde4fb00e0.0018.03/DOC_1#src.E0005)) JO L 114 de 26.4.2008, p. 3.
+> ([^5^](http://publications.europa.eu/resource/cellar/664ab60c-220b-46aa-8031-0c32fc2fd7b3.0018.02/DOC_1#src.E0005)) JO L 114 de 26.4.2008, p. 3.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/ad931d60-b63b-44ca-b139-21cde4fb00e0.0018.03/DOC_1#src.E0006)) JO L 228 de 1.9.2009, p. 3.
+> ([^6^](http://publications.europa.eu/resource/cellar/664ab60c-220b-46aa-8031-0c32fc2fd7b3.0018.02/DOC_1#src.E0006)) JO L 228 de 1.9.2009, p. 3.
