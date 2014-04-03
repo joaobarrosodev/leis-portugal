@@ -20,6 +20,8 @@
 
 [Artigo 9.º — Despesas](artigo-0009.md)
 
+[Artigo 9.º-A — Despesas com a atividade inspetiva](artigo-0009-a.md)
+
 [Artigo 10.º — Mapa de cargos de direcção](artigo-0010.md)
 
 [Artigo 11.º — Chefes de equipa multidisciplinares](artigo-0011.md)
