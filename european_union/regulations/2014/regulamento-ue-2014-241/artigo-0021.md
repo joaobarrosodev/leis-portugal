@@ -12,7 +12,7 @@ c) Qualquer reposição do valor do instrumento ou pagamento de cupões com base
 
 d) Qualquer reposição do valor deve ser efetuada de forma proporcional entre instrumentos de fundos próprios adicionais de nível 1 similares que tenham sido objeto de uma redução do valor;
 
-e) Montante máximo a atribuir à soma do aumento da reposição do valor do instrumento com o pagamento dos cupões com base no montante reduzido do capital deve ser igual ao lucro da instituição multiplicado pelo montante obtido pela divisão do montante determinado na subalínea i) pelo montante determinado na subalínea ii): (1) soma do montante nominal de todos os instrumentos de fundos próprios adicionais de nível 1 da instituição que tenham sido objeto de uma redução antes da redução de valor; (2) total dos fundos próprios de nível 1 da instituição;
+e) Montante máximo a atribuir à soma do aumento da reposição do valor do instrumento com o pagamento dos cupões com base no montante reduzido do capital deve ser igual ao lucro da instituição multiplicado pelo montante obtido pela divisão do montante determinado na subalínea 1) pelo montante determinado na subalínea 2):
 
 (1) soma do montante nominal de todos os instrumentos de fundos próprios adicionais de nível 1 da instituição que tenham sido objeto de uma redução antes da redução de valor;
 

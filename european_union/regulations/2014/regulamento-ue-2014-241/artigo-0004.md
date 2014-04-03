@@ -14,7 +14,7 @@ d) Na República Checa: instituições autorizadas como «*spořitelní a úvěr
 
 e) Na Dinamarca: instituições registadas como «*andelskasser*» ou «*sammenslutninger af andelskasser*» nos termos da Lei Dinamarquesa da Atividade Financeira;
 
-f) Na Finlândia: instituições registadas com um das seguintes formas: (1) «*Osuuspankki*» ou «*andelsbank*» nos termos da «*laki osuuspankeista ja muista osuuskuntamuotoisista luottolaitoksista*» ou da «*lag om andelsbanker och andra kreditinstitut i andelslagsform*»; (2) «*Muu osuuskuntamuotoinen luottolaitos*» ou «*annat kreditinstitut i andelslagsform*» nos termos da «*laki osuuspankeista ja muista osuuskuntamuotoisista luottolaitoksista*» ou «*lag om andelsbanker och andra kreditinstitut i andelslagsform*»; (3) «*Keskusyhteisö*» ou «*centralinstitutet*» nos termos da «*laki talletuspankkien yhteenliittymästä*» ou da «*lag om en sammanslutning av inlåningsbanker*»;
+f) Na Finlândia: instituições registadas com um das seguintes formas:
 
 (1) «*Osuuspankki*» ou «*andelsbank*» nos termos da «*laki osuuspankeista ja muista osuuskuntamuotoisista luottolaitoksista*» ou da «*lag om andelsbanker och andra kreditinstitut i andelslagsform*»;
 
@@ -30,7 +30,7 @@ i) Na Grécia: instituições registadas como «*Πιστωτικοί Συνετ
 
 j) Na Hungria: instituições registadas como «*Szövetkezeti hitelintézet*» nos termos da Lei CXII de 1996 relativa às Instituições de Crédito e às Empresas Financeiras;
 
-k) Em Itália: instituições registadas com um das seguintes formas: (1) «*Banche popolari*» a que se refere o Decreto Legislativo de 1 de setembro de 1993, n.º 385; (2) «*Banche di credito coperativo*» a que se refere o Decreto Legislativo de 1 de setembro de 1993, n.º 385; (3) «*Banche di garanzia collettiva dei fidi*» a que se refere o artigo 13.º do Decreto-Lei de 30 de setembro de 2003, n.º 269, convertido na Lei de 24 de novembro de 2003, n.º 326;
+k) Em Itália: instituições registadas com um das seguintes formas:
 
 (1) «*Banche popolari*» a que se refere o Decreto Legislativo de 1 de setembro de 1993, n.º 385;
 

@@ -24,7 +24,7 @@ j) Determinadas condições específicas que devem estar preenchidas antes de po
 
 k) As condições de concessão de uma dispensa temporária da dedução aos fundos próprios, de acordo com o artigo 79.º, n.º 2, do Regulamento (UE) n.º 575/2013;
 
-l) Os tipos de ativos que podem relacionar-se com as operações de uma entidade com objeto específico e os conceitos de mínimo e insignificante para efeitos da determinação dos fundos próprios principais de nível 1 e dos fundos próprios adicionais de nível 1 elegíveis emitidos por uma entidade com objeto específico que podem ser considerados de acordo com ao artigo 83.º, n.º 2, do Regulamento (UE) n.º 575/2013;
+l) Os tipos de ativos que podem relacionar-se com as operações de uma entidade com objeto específico e os conceitos de mínimo e insignificante para efeitos da determinação dos fundos próprios adicionais de nível 1 e dos fundos próprios de nível 2 elegíveis emitidos por uma entidade com objeto específico que podem ser considerados de acordo com ao artigo 83.º, n.º 2, do Regulamento (UE) n.º 575/2013;
 
 m) As condições pormenorizadas relativas aos ajustamentos aos fundos próprios ao abrigo das disposições transitórias, de acordo com o artigo 481.º, n.º 6, do Regulamento (UE) n.º 575/2013;
 

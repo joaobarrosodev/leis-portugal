@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2014-03-14 | Regulamento Delegado (UE) n. ° 241/2014 da Comissão, de 7 de janeiro de 2014 |
+| 2014-04-03 | leis-portugal (ato por identificar) |

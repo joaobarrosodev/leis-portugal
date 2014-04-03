@@ -10,7 +10,7 @@ b) Na Dinamarca: instituições registadas como «*Sparekasser*» nos termos da 
 
 c) Na Finlândia: instituições registadas como «*Säästöpankk*i» ou «*Sparbank*» nos termos da «*Säästöpankkilaki*» ou da «*Sparbankslag*»;
 
-d) Na Alemanha: instituições registadas como «*Sparkasse*» com as seguintes formas: (1) «*Sparkassengesetz für Baden-Württemberg (SpG)*»; (2) «*Gesetz über die öffentlichen Sparkassen (Sparkassengesetz – SpkG) in Bayern*»; (3) «*Gesetz über die Berliner Sparkasse und die Umwandlung der Landesbank Berlin – Girozentrale – in eine Aktiengesellschaft (Berliner Sparkassengesetz – SpkG)*»; (4) «*Brandenburgisches Sparkassengesetz (BbgSpkG)*»; (5) «*Sparkassengesetz für öffentlich-rechtliche Sparkassen im Lande Bremen (Bremisches Sparkassengesetz)*»; (6) «*Hessisches Sparkassengesetz*»; (7) «*Sparkassengesetz des Landes Mecklenburg-Vorpommern (SpkG)*»; (8) «*Niedersächsisches Sparkassengesetz (NSpG)*»; (9) «Sparkassengesetz Nordrhein-Westfalen (Sparkassengesetz – SpkG); (10) *Sparkassengesetz (SpkG) für Rheinland-Pfalz*»; (11) «*Saarländisches Sparkassengesetz (SSpG)*»; (12) «*Gesetz über die öffentlich-rechtlichen Kreditinstitute im Freistaat Sachsen und die Sachsen-Finanzgruppe*»; (13) «*Sparkassengesetz des Landes Sachsen-Anhalt (SpkG-LSA)*»; (14) «*Sparkassengesetz für das Land Schleswig-Holstein (Sparkassengesetz – SpkG)*»; (15) «*Thüringer Sparkassengesetz (ThürSpkG)*»;
+d) Na Alemanha: instituições registadas como «*Sparkasse*» com as seguintes formas:
 
 (1) «*Sparkassengesetz für Baden-Württemberg (SpG)*»;
 

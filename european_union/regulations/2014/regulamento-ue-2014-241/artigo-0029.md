@@ -6,13 +6,13 @@
 
 3. No caso de uma recompra de instrumentos de fundos próprios principais de nível 1, de fundos próprios adicionais de nível 1 ou de fundos próprios de nível 2 para efeitos de criação de mercado, as autoridades competentes podem conceder a sua autorização de acordo com os critérios estabelecidos no artigo 78.º do Regulamento (UE) n.º 575/2013 antes da aplicação das medidas previstas no artigo 77.º do mesmo para um certo montante predeterminado.
 
-a) No caso de instrumentos de fundos próprios principais de nível 1, esse montante não deve exceder o menor dos seguintes montantes: (1) 3 % do valor da emissão relevante; (2) 10 % do montante em que os fundos próprios principais de nível 1 excedem a soma dos requisitos de fundos próprios de nível 1 nos termos do artigo 92.º do Regulamento (UE) n.º 575/2013, dos requisitos específicos de fundos próprios referidos no artigo 104.º, n.º 1, alínea a), da Diretiva 2013/36/UE e do requisito combinado de reservas de fundos próprios definido no artigo 128.º, n.º 6, da mesma diretiva.
+a) No caso de instrumentos de fundos próprios principais de nível 1, esse montante não deve exceder o menor dos seguintes montantes:
 
 (1) 3 % do valor da emissão relevante;
 
 (2) 10 % do montante em que os fundos próprios principais de nível 1 excedem a soma dos requisitos de fundos próprios de nível 1 nos termos do artigo 92.º do Regulamento (UE) n.º 575/2013, dos requisitos específicos de fundos próprios referidos no artigo 104.º, n.º 1, alínea a), da Diretiva 2013/36/UE e do requisito combinado de reservas de fundos próprios definido no artigo 128.º, n.º 6, da mesma diretiva.
 
-b) No caso de instrumentos de fundos próprios adicionais de nível 1 ou de instrumentos de fundos próprios de nível 2, esse montante predeterminado não deve exceder o menor dos seguintes montantes: (1) 10 % do valor da emissão relevante; (2) ou 3 % do montante total dos instrumentos de fundos próprios adicionais de nível 1 ou de instrumentos de fundos próprios de nível 2, conforme o caso.
+b) No caso de instrumentos de fundos próprios adicionais de nível 1 ou de instrumentos de fundos próprios de nível 2, esse montante predeterminado não deve exceder o menor dos seguintes montantes:
 
 (1) 10 % do valor da emissão relevante;
 
