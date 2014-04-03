@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2013-04-22 | REGULAMENTO DE EXECUÇÃO (UE) N. o 872/2012 |
 | 2013-06-16 | REGULAMENTO (UE) N. o 545/2013 |
 | 2013-11-04 | REGULAMENTO (UE) N. o 985/2013 |
+| 2014-04-03 | Regulamento (UE) n. o 246/2014 |

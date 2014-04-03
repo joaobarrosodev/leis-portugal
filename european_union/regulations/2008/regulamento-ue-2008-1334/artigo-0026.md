@@ -4,7 +4,7 @@ O n.º 1 do artigo 2.º é alterado do seguinte modo:
 
 1. Na alínea a), o primeiro subtravessão do terceiro travessão passa a ter a seguinte redacção:
 
-«— substâncias aromatizantes e/ou preparações aromatizantes tal como definidas nas alíneas b) e d) do n.º 2 do artigo 3.º do Regulamento (CE) n.º 1334/2008 do Parlamento Europeu e do Conselho, de 16 de Dezembro de 2008, relativo aos aromas alimentares e a determinados ingredientes alimentares com propriedades aromatizantes utilizados nos e sobre os géneros alimentícios ([^19^](http://publications.europa.eu/resource/cellar/64df8a18-b40e-11e3-86f9-01aa75ed71a1.0018.03/DOC_1#E0019)), e/ou
+«— substâncias aromatizantes e/ou preparações aromatizantes tal como definidas nas alíneas b) e d) do n.º 2 do artigo 3.º do Regulamento (CE) n.º 1334/2008 do Parlamento Europeu e do Conselho, de 16 de Dezembro de 2008, relativo aos aromas alimentares e a determinados ingredientes alimentares com propriedades aromatizantes utilizados nos e sobre os géneros alimentícios ([^19^](http://publications.europa.eu/resource/cellar/3bcafd15-e1d1-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#E0019)), e/ou
 
 2. Na alínea b), o primeiro subtravessão do segundo travessão passa a ter a seguinte redacção:
 
