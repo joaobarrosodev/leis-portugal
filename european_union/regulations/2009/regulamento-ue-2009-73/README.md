@@ -25,3 +25,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2013-04-02 | REGULAMENTO DE EXECUÇÃO (UE) N. o 287/2013 |
 | 2013-07-01 | REGULAMENTO (UE) N. o 517/2013 e mais 1 ato |
 | 2014-01-01 | REGULAMENTO DE EXECUÇÃO (UE) N. o 929/2013 e mais 1 ato |
+| 2014-04-04 | Regulamento de Execução (UE) n. o 320/2014 |
