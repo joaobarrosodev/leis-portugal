@@ -26,8 +26,8 @@
 | Gioia Tauro | IT GIT 1 | P |  | HC, NHC-NT |  |
 | [▼M8](http://publications.europa.eu/resource/celex/32012D0197) |  |  |  |  |  |
 | La Spezia | IT SPE 1 | P |  | HC, NHC | U (*), E (*) |
-| [▼M11](http://publications.europa.eu/resource/celex/32013D0235) |  |  |  |  |  |
-| Livorno-Pisa | IT LIV 1 | P | Porto Commerciale | HC, NHC-NT |  |
+| [▼M15](http://publications.europa.eu/resource/celex/32014D0187) |  |  |  |  |  |
+| Livorno-Pisa | IT LIV 1 | P | Porto Commerciale | HC-T(FR), NHC-NT |  |
 | Sintemar (*) | HC (*), NHC (*) |  |  |  |  |
 | Lorenzini | HC, NHC-NT |  |  |  |  |
 | Terminal Darsena Toscana | HC, NHC |  |  |  |  |
@@ -49,7 +49,7 @@
 | Ravenna | IT RAN 1 | P | Sapir 1 | NHC-NT(6) |  |
 | TCR | HC-T(FR)(2), HC-NT(2), NHC-NT(2) |  |  |  |  |
 | Setramar | NHC-NT(4) |  |  |  |  |
-| Docks Cereali(*) | NHC-NT(*) |  |  |  |  |
+| Docks Cereali (*) | NHC-NT (*) |  |  |  |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32011D0394) ————— |  |  |  |  |  |
 | [▼M10](http://publications.europa.eu/resource/celex/32012D0762) |  |  |  |  |  |
 | Roma-Fiumicino | IT FCO 4 | A | Nuova Alitalia | HC(2), NHC-NT(2) | O(14) |
@@ -64,9 +64,11 @@
 | Torino-Caselle | IT CTI 4 | A |  | HC(2), NHC-NT(2) |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Trapani | IT TPS 1 | P |  | HC |  |
-| Trieste | IT TRS 1 | P | Hangar 69 | HC, NHC |  |
+| [▼M15](http://publications.europa.eu/resource/celex/32014D0187) |  |  |  |  |  |
+| Trieste | IT TRS 1 | P | Hangar 69 | HC, NHC-NT, NHC-T(CH) |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Venezia | IT VCE 4 | A |  | HC(2), NHC-T(CH)(2), NHC-NT(2) |  |
-| [▼M14](http://publications.europa.eu/resource/celex/32013D0491) |  |  |  |  |  |
+| [▼M15](http://publications.europa.eu/resource/celex/32014D0187) |  |  |  |  |  |
 | Venezia | IT VCE 1 | P |  | HC, NHC |  |
 | [▼M8](http://publications.europa.eu/resource/celex/32012D0197) |  |  |  |  |  |
 | Verona (*) | IT VRN 4 | A |  | HC(2) (*), NHC(2) (*) |  |

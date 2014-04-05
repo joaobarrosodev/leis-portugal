@@ -48,7 +48,9 @@
 
 [Страна: ФРАНЦИЯ – Země: FRANCIE – Land: FRANKRIG – Land: FRANKREICH – Riik: PRANTSUSMAA – Χώρα: ΓΑΛΛIΑ – Country: FRANCE – País: FRANCIA – Pays: FRANCE – ►M12 Zemlja: FRANCUSKA – ◄ Paese: FRANCIA – Valsts: FRANCIJA – Šalis: PRANCŪZIJA – Ország: FRANCIAORSZÁG – Pajjiż: FRANZA – Land: FRANKRIJK – Kraj: FRANCJA – País: FRANÇA – Țara: FRANȚA – Krajina: FRANCÚZSKO – Država: FRANCIJA – Maa: RANSKA – Land: FRANKRIKE](anexo-i/zeme-francie-land-frankrig-land-frankreich-riik-prantsusmaa.md)
 
-[Страна: ХЪРВАТИЯ — Země: CHORVATSKO — Land: KROATIEN — Land: KROATIEN — Riik: HORVAATIA — Χώρα: ΚΡΟΑΤΙΑ — Country: CROATIA — País: CROACIA — Pays: CROATIE — Zemlja: HRVATSKA — Paese: CROAZIA — Valsts: HORVĀTIJA — Šalis: KROATIJA — Ország: HORVÁTORSZÁG — Pajjiż: KROAZJA — Land: KROATIË — Kraj: CHORWACJA — País: CROÁCIA — Țara: CROAȚIA — Krajina: CHORVÁTSKO — Država: HRVAŠKA — Maa: KROATIA — Land: KROATIEN](anexo-i/texto.md)
+[Страна: Гренландия — Země: Grónsko — Land: Grønland — Land: GRÖNLAND — Riik: Gröönimaa — Χώρα: Γροινλανδία — Country: GREENLAND — País: Groenlandia — Pays: Groenland — Zemlja: Grenland — Paese: Groenlandia — Valsts: Grenlande — Šalis: Grenlandija — Ország: Grönland — Pajjiż: Greenland — Land: Groenland — Kraj: Grenlandia — País: Gronelândia — Țara: Groenlanda — Krajina: Grónsko — Država: Grenlandija — Maa: Grönlanti — Land: Grönland](anexo-i/texto.md)
+
+[Страна: ХЪРВАТИЯ — Země: CHORVATSKO — Land: KROATIEN — Land: KROATIEN — Riik: HORVAATIA — Χώρα: ΚΡΟΑΤΙΑ — Country: CROATIA — País: CROACIA — Pays: CROATIE — Zemlja: HRVATSKA — Paese: CROAZIA — Valsts: HORVĀTIJA — Šalis: KROATIJA — Ország: HORVÁTORSZÁG — Pajjiż: KROAZJA — Land: KROATIË — Kraj: CHORWACJA — País: CROÁCIA — Țara: CROAȚIA — Krajina: CHORVÁTSKO — Država: HRVAŠKA — Maa: KROATIA — Land: KROATIEN](anexo-i/texto-2.md)
 
 [Страна: ИТАЛИЯ – Země: ITÁLIE – Land: ITALIEN – Land: ITALIEN – Riik: ITAALIA – Χώρα: ΙΤΑΛIΑ – Country: ITALY – País: ITALIA – Pays: ITALIE – ►M12 Zemlja: ITALIJA – ◄ Paese: ITALIA – Valsts: ITĀLIJA – Šalis: ITALIJA – Ország: OLASZORSZÁG – Pajjiż: ITALJA – Land: ITALIË – Kraj: WŁOCHY – País: ITÁLIA – Țara: ITALIA – Krajina: TALIANSKO – Država: ITALIJA – Maa: ITALIA – Land: ITALIEN](anexo-i/zeme-italie-land-italien-land-italien-riik-itaalia-i-country.md)
 
@@ -334,7 +336,7 @@
 
 ### Страна: ЛИТВА – Šalis: LIETUVA – Země: LITVA – Ország: LITVÁNIA – Land: LITAUEN – Pajjiż: LITWANJA – Land: LITAUEN – Land: LITOUWEN – Riik: LEEDU – Kraj: LITWA – Χώρα: ΛΙΘΟΥΑΝIA – País: LITUÂNIA – Country: LITHUANIA – Țara: LITUANIA – País: LITUANIA – Krajina: LITVA – Pays: LITUANIE – [►M12](http://publications.europa.eu/resource/celex/32013R0519) Zemlja: LITVA – ◄ Država: LITVA – Paese: LITUANIA – Maa: LIETTUA – Valsts: LIETUVA – Land: LITAUEN
 
-[ЦЕНТРАЛНА ЕДИНИЦА – CENTRINIS VIENETAS – ÚSTŘEDNÍ JEDNOTKA – KÖZPONTI EGYSÉG – CENTRALENHED – UNITÀ ĊENTRALI – ZENTRALE EINHEIT – CENTRALE EENHEID – KESKASUTUS – JEDNOSTKA CENTRALNA – ΚΕΝΤΡΙΚΗ ΜΟΝΑΔΑ – UNIDADE CENTRAL – CENTRAL UNIT – UNITATE CENTRALĂ – UNIDAD CENTRAL – ÚSTREDNÁ JEDNOTKA – UNITÉ CENTRALE – ►M12 SREDIŠNJA JEDINICA – ◄GLAVNI URAD – UNITÀ CENTRALE – KESKUSYKSIKKÖ – CENTRĀLĀ VIENĪBA – CENTRALENHET](anexo-ii/centrinis-vienetas-ustredni-jednotka-kozponti-egyseg-central-14.md)
+[ЦЕНТРАЛНА ЕДИНИЦА – CENTRINIS VIENETAS – ÚSTŘEDNÍ JEDNOTKA – KÖZPONTI EGYSÉG – CENTRALENHED – UNITÀ ĊENTRALI – ZENTRALE EINHEIT – CENTRALE EENHEID – KESKASUTUS – JEDNOSTKA CENTRALNA – ΚΕΝΤΡΙΚΗ ΜΟΝΑΔΑ – UNIDADE CENTRAL – CENTRAL UNIT – UNITATE CENTRALĂ – UNIDAD CENTRAL – ÚSTREDNÁ JEDNOTKA – UNITÉ CENTRALE – ►M12 SREDIŠNJA JEDINICA – ◄ GLAVNI URAD – UNITÀ CENTRALE – KESKUSYKSIKKÖ – CENTRĀLĀ VIENĪBA – CENTRALENHET](anexo-ii/centrinis-vienetas-ustredni-jednotka-kozponti-egyseg-central-14.md)
 
 [ЛОКАЛНА ЕДИНИЦА – VIETINIAI VIENETAI – MÍSTNÍ JEDNOTKA – HELYI EGYSÉGEK – LOKALE ENHEDER – UNITÀ LOKALI – ÖRTLICHE EINHEITEN – LOKALE EENHEDEN – KOHALIK ASUTUS – JEDNOSTKA LOKALNA – ΤΟΠΙΚΕΣ ΜΟΝΑΔΕΣ – UNIDADES LOCAIS – LOCAL UNITS – UNITĂȚI LOCALE – UNIDADES LOCALES – MIESTNA JEDNOTKA – UNITÉS LOCALES – ►M12 LOKALNE JEDINICE – ◄ OBMOČNA ENOTA – UNITÀ LOCALI – PAIKALLISET YKSIKÖT – LOKĀLĀ VIENĪBA – LOKALA ENHETER](anexo-ii/vietiniai-vienetai-mistni-jednotka-helyi-egysegek-lokale-enh-8.md)
 
@@ -542,28 +544,28 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/0aa22ac4-ff8f-4368-9b7b-94178912d45d.0018.04/DOC_1#src.E0001)) JO L 224 de 18.8.1990, p. 29.
+> ([^1^](http://publications.europa.eu/resource/cellar/52283da2-fe29-11e3-831f-01aa75ed71a1.0014.02/DOC_1#src.E0001)) JO L 224 de 18.8.1990, p. 29.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/0aa22ac4-ff8f-4368-9b7b-94178912d45d.0018.04/DOC_1#src.E0002)) JO L 268 de 24.9.1991, p. 56.
+> ([^2^](http://publications.europa.eu/resource/cellar/52283da2-fe29-11e3-831f-01aa75ed71a1.0014.02/DOC_1#src.E0002)) JO L 268 de 24.9.1991, p. 56.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/0aa22ac4-ff8f-4368-9b7b-94178912d45d.0018.04/DOC_1#src.E0003)) JO L 24 de 30.1.1998, p. 9.
+> ([^3^](http://publications.europa.eu/resource/cellar/52283da2-fe29-11e3-831f-01aa75ed71a1.0014.02/DOC_1#src.E0003)) JO L 24 de 30.1.1998, p. 9.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/0aa22ac4-ff8f-4368-9b7b-94178912d45d.0018.04/DOC_1#src.E0004)) JO L 191 de 28.5.2004, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/52283da2-fe29-11e3-831f-01aa75ed71a1.0014.02/DOC_1#src.E0004)) JO L 191 de 28.5.2004, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/0aa22ac4-ff8f-4368-9b7b-94178912d45d.0018.04/DOC_1#src.E0005)) JO L 326 de 11.12.2001, p. 44.
+> ([^5^](http://publications.europa.eu/resource/cellar/52283da2-fe29-11e3-831f-01aa75ed71a1.0014.02/DOC_1#src.E0005)) JO L 326 de 11.12.2001, p. 44.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/0aa22ac4-ff8f-4368-9b7b-94178912d45d.0018.04/DOC_1#src.E0006)) JO L 146 de 13.6.2003, p. 1.
+> ([^6^](http://publications.europa.eu/resource/cellar/52283da2-fe29-11e3-831f-01aa75ed71a1.0014.02/DOC_1#src.E0006)) JO L 146 de 13.6.2003, p. 1.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/0aa22ac4-ff8f-4368-9b7b-94178912d45d.0018.04/DOC_1#src.E0007)) JO L 77 de 24.3.2009, p. 1.
+> ([^7^](http://publications.europa.eu/resource/cellar/52283da2-fe29-11e3-831f-01aa75ed71a1.0014.02/DOC_1#src.E0007)) JO L 77 de 24.3.2009, p. 1.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/0aa22ac4-ff8f-4368-9b7b-94178912d45d.0018.04/DOC_1#src.E0008)) JO L 38 de 12.2.1998, p. 10.
+> ([^8^](http://publications.europa.eu/resource/cellar/52283da2-fe29-11e3-831f-01aa75ed71a1.0014.02/DOC_1#src.E0008)) JO L 38 de 12.2.1998, p. 10.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/0aa22ac4-ff8f-4368-9b7b-94178912d45d.0018.04/DOC_1#src.E0009)) JO L 221 de 9.8.1991, p. 30.
+> ([^9^](http://publications.europa.eu/resource/cellar/52283da2-fe29-11e3-831f-01aa75ed71a1.0014.02/DOC_1#src.E0009)) JO L 221 de 9.8.1991, p. 30.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/0aa22ac4-ff8f-4368-9b7b-94178912d45d.0018.04/DOC_1#src.E0010)) JO L 159 de 17.6.2002, p. 27.
+> ([^10^](http://publications.europa.eu/resource/cellar/52283da2-fe29-11e3-831f-01aa75ed71a1.0014.02/DOC_1#src.E0010)) JO L 159 de 17.6.2002, p. 27.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/0aa22ac4-ff8f-4368-9b7b-94178912d45d.0018.04/DOC_1#src.E0011)) JO L 243 de 25.8.1992, p. 27.
+> ([^11^](http://publications.europa.eu/resource/cellar/52283da2-fe29-11e3-831f-01aa75ed71a1.0014.02/DOC_1#src.E0011)) JO L 243 de 25.8.1992, p. 27.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/0aa22ac4-ff8f-4368-9b7b-94178912d45d.0018.04/DOC_1#src.E0012)) JO L 8 de 14.1.2003, p. 44.
+> ([^12^](http://publications.europa.eu/resource/cellar/52283da2-fe29-11e3-831f-01aa75ed71a1.0014.02/DOC_1#src.E0012)) JO L 8 de 14.1.2003, p. 44.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/0aa22ac4-ff8f-4368-9b7b-94178912d45d.0018.04/DOC_1#src.E0013)) JO L 94 de 31.3.2004, p. 63.
+> ([^13^](http://publications.europa.eu/resource/cellar/52283da2-fe29-11e3-831f-01aa75ed71a1.0014.02/DOC_1#src.E0013)) JO L 94 de 31.3.2004, p. 63.

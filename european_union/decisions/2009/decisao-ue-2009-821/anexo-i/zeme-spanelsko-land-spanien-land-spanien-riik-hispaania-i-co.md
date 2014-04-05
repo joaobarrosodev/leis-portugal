@@ -42,8 +42,8 @@
 | [▼M11](http://publications.europa.eu/resource/celex/32013D0235) |  |  |  |  |  |
 | Las Palmas de Gran Canaria | ES LPA 1 | P | Productos | HC, NHC |  |
 | Animales (*) |  | U (*), E (*), O (*) |  |  |  |
-| [▼M14](http://publications.europa.eu/resource/celex/32013D0491) |  |  |  |  |  |
-| Madrid | ES MAD 4 | A | Iberia | HC-T(FR)(2), HC-NT(2), NHC(2) | U, E, O |
+| [▼M15](http://publications.europa.eu/resource/celex/32014D0187) |  |  |  |  |  |
+| Madrid | ES MAD 4 | A | Iberia | HC-T(FR)(2) (*), HC-NT(2) (*), NHC(2) | U, E, O |
 | Swissport | HC(2), NHC-T(CH)(2), NHC-NT(2) | O |  |  |  |
 | PER4 | HC-T(CH)(2) |  |  |  |  |
 | WFS: World Wide Flight Services | HC(2), NHC-T(CH)(2), NHC-NT | O |  |  |  |
@@ -61,7 +61,7 @@
 | Dique | NHC | U, E, O |  |  |  |
 | [▼M11](http://publications.europa.eu/resource/celex/32013D0235) |  |  |  |  |  |
 | Santander (*) | ES SDR 4 | A |  | HC(2) (*), NHC(2) (*) |  |
-| Santander (*) | ES SDR 1 | P |  | HC(*), NHC(*) |  |
+| Santander (*) | ES SDR 1 | P |  | HC (*), NHC (*) |  |
 | Santiago de Compostela (*) | ES SCQ 4 | A |  | HC(2) (*), NHC(2) (*) |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | San Sebastián (*) | ES EAS 4 | A |  | HC(2) (*), NHC(2) (*) |  |
@@ -71,10 +71,10 @@
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Tarragona | ES TAR 1 | P |  | HC, NHC |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32010D0617) |  |  |  |  |  |
-| Tenerife Norte(*) | ES TFN 4 | A |  | HC(2)(*) |  |
-| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
+| Tenerife Norte (*) | ES TFN 4 | A |  | HC(2) (*) |  |
+| [▼M15](http://publications.europa.eu/resource/celex/32014D0187) |  |  |  |  |  |
 | Tenerife Sur | ES TFS 4 | A | Productos | HC(2), NHC(2) |  |
-| Animales |  | U, E, O |  |  |  |
+| Animales |  | U (*), E (*), O |  |  |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32010D0617) |  |  |  |  |  |
 | Valencia | ES VLC 4 | A |  | HC(2), NHC(2) | O(10) |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
