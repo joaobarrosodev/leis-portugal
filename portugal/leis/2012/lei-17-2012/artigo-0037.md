@@ -32,7 +32,7 @@ m) Identificar em cada envio postal a respetiva denominação, enquanto prestado
 
 a) Comparticipar financeiramente para o fundo de compensação do serviço universal, nos termos do artigo 21.º;
 
-b) Dispor de um sistema de contabilidade que permita a separação de contas entre os serviços abrangidos pelo âmbito do serviço universal definido nos termos do artigo 12.º e os demais serviços compreendidos na sua atividade, quando comparticipem financeiramente para o fundo de compensação dos custos do serviço universal;
+b) Dispor de um sistema de contabilidade que permita a separação de contas entre os serviços abrangidos pelo âmbito do serviço universal definido nos termos do artigo 12.º, incluindo os serviços que, do ponto de vista do utilizador, sejam considerados serviços permutáveis com os serviços definidos no artigo 12.º, e os demais serviços compreendidos na sua atividade, quando comparticipem financeiramente para o fundo de compensação dos custos do serviço universal;
 
 c) Proceder, sem prejuízo do disposto na alínea c) do número anterior, à medição e publicitação dos níveis de qualidade de serviço efetivamente oferecidos, de acordo com os parâmetros e regras a definir pelo ICP-ANACOM, incluindo sobre a publicitação da qualidade de serviço praticada, e respeitando a periodicidade definida, quando esta obrigação lhes for imposta pelo ICP-ANACOM.
 
@@ -40,4 +40,4 @@ c) Proceder, sem prejuízo do disposto na alínea c) do número anterior, à med
 
 4 - Os prestadores de serviços postais são responsáveis pelo cumprimento integral e pontual das obrigações previstas na presente lei, ainda que, para o exercício da sua atividade, recorram a serviços de outras entidades.
 
-> Nota: [Artigo 7.º, Decreto-Lei n.º 4/2026 - Diário da República n.º 9/2026, Série I de 2026-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2026-1006464118) A alteração ao presente artigo aplica-se às contribuições financeiras relativas aos anos de 2025 e seguintes.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 16/2014 - Diário da República n.º 67/2014, Série I de 2014-04-04](https://diariodarepublica.pt/dr/detalhe/lei/16-2014-25344738), em vigor a partir de 2014-04-09
