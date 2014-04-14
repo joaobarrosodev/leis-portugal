@@ -104,8 +104,8 @@
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 1 000 | (1) (4) | Unicamente leite parcialmente desidratado com um resíduo seco inferior a 28 % |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 1 500 | (1) (4) | Unicamente leite parcialmente desidratado com um resíduo seco superior a 28 % |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 2 500 | (1) (4) | Unicamente leite em pó e leite em pó magro |  |
-| E 392 | Extractos de rosmaninho | 200 | (41) (46) | Unicamente leite em pó para máquinas de distribuição automática |  |
-| E 392 | Extractos de rosmaninho | 30 | (46) | Unicamente leite em pó para o fabrico de gelados |  |
+| E 392 | Extractos de [**►C6**](http://publications.europa.eu/resource/celex/32011R1129R%2803%29) alecrim**◄** | 200 | (41) (46) | Unicamente leite em pó para máquinas de distribuição automática |  |
+| E 392 | Extractos de [**►C6**](http://publications.europa.eu/resource/celex/32011R1129R%2803%29) alecrim**◄** | 30 | (46) | Unicamente leite em pó para o fabrico de gelados |  |
 | E 407 | Carragenina | *quantum satis* |  |  |  |
 | E 500(ii) | Hidrogenocarbonato de sódio | *quantum satis* |  |  |  |
 | E 501(ii) | Hidrogenocarbonato de potássio | *quantum satis* |  |  |  |
@@ -361,8 +361,8 @@
 | E 331 | Citratos de sódio | *quantum satis* |  | Excepto óleos virgens e azeites |  |
 | E 332 | Citratos de potássio | *quantum satis* |  | Excepto óleos virgens e azeites |  |
 | E 333 | Citratos de cálcio | *quantum satis* |  | Excepto óleos virgens e azeites |  |
-| E 392 | Extractos de rosmaninho | 30 | (41) (46) | Unicamente óleos vegetais (excepto óleos virgens e azeites) e gorduras em que o teor de ácidos gordos polinsaturados é superior a 15 % m/m dos ácidos gordos totais, para a utilização em produtos alimentares não sujeitos a tratamento térmico |  |
-| E 392 | Extractos de rosmaninho | 50 | (41) (46) | Unicamente óleo de peixe e óleo de algas; banhas, gorduras de bovinos, de aves de capoeira, de ovinos e de suínos; gorduras e óleos utilizados no fabrico, por profissionais, de géneros alimentícios submetidos a tratamento térmico; óleos e gorduras para fritura, com excepção do azeite e do óleo de bagaço de azeitona |  |
+| E 392 | Extractos de [**►C6**](http://publications.europa.eu/resource/celex/32011R1129R%2803%29) alecrim**◄** | 30 | (41) (46) | Unicamente óleos vegetais (excepto óleos virgens e azeites) e gorduras em que o teor de ácidos gordos polinsaturados é superior a 15 % m/m dos ácidos gordos totais, para a utilização em produtos alimentares não sujeitos a tratamento térmico |  |
+| E 392 | Extractos de [**►C6**](http://publications.europa.eu/resource/celex/32011R1129R%2803%29) alecrim**◄** | 50 | (41) (46) | Unicamente óleo de peixe e óleo de algas; banhas, gorduras de bovinos, de aves de capoeira, de ovinos e de suínos; gorduras e óleos utilizados no fabrico, por profissionais, de géneros alimentícios submetidos a tratamento térmico; óleos e gorduras para fritura, com excepção do azeite e do óleo de bagaço de azeitona |  |
 | E 471 | Mono e diglicéridos de ácidos gordos | 10 000 |  | Excepto óleos virgens e azeites |  |
 | E 472c | Ésteres cítricos de mono e diglicéridos de ácidos gordos | *quantum satis* |  | Unicamente para cozinhar e/ou fritar ou que se destinem à preparação de molhos |  |
 | E 900 | Dimetilpolissiloxano | 10 |  | Unicamente óleos e gorduras para fritura |  |
@@ -408,7 +408,7 @@
 | **02.3** | **Óleos vegetais para pulverização em utilizações culinárias** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 30 000 | (1) (4) | Unicamente emulsões aquosas em *spray* para revestimento de formas de padaria |  |
-| E 392 | Extractos de rosmaninho | 50 | (41) (46) | Unicamente gorduras e óleos utilizados no fabrico, por profissionais, de géneros alimentícios submetidos a tratamento térmico |  |
+| E 392 | Extractos de [**►C6**](http://publications.europa.eu/resource/celex/32011R1129R%2803%29) alecrim**◄** | 50 | (41) (46) | Unicamente gorduras e óleos utilizados no fabrico, por profissionais, de géneros alimentícios submetidos a tratamento térmico |  |
 | [▼M7](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 | E 551-559 | Dióxido de silício – silicatos | 30 000 | (1) | Unicamente produtos para untar formas Período de aplicação: até 31 de janeiro de 2014 |  |
 | E 551-553 | Dióxido de silício – silicatos | 30 000 | (1) | Unicamente produtos para untar formas Período de aplicação: a partir de 1 de fevereiro de 2014 |  |
@@ -1004,7 +1004,7 @@
 | Grupo I | Aditivos |  |  |  |  |
 | E 310-320 | Galatos, TBHQ e BHA | 200 | (1) (41) | Unicamente frutos de casca rija transformados |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 5 000 | (1), (4) | Unicamente matérias gordas para barrar, com excepção da manteiga |  |
-| E 392 | Extractos de rosmaninho | 200 | (41) (46) |  |  |
+| E 392 | Extractos de [**►C6**](http://publications.europa.eu/resource/celex/32011R1129R%2803%29) alecrim**◄** | 200 | (41) (46) |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
 | (41): Expresso em relação à matéria gorda |  |  |  |  |  |
@@ -1017,7 +1017,7 @@
 | E 220-228 | Dióxido de enxofre – sulfitos | 100 | (3) |  |  |
 | E 310-320 | Galatos, TBHQ e BHA | 25 | (1) | Unicamente batata desidratada |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 5 000 | (1) (4) | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Incluindo batata pré-frita congelada e ultracongelada**◄** |  |
-| E 392 | Extractos de rosmaninho | 200 | (46) | Unicamente produtos à base de batata desidratados |  |
+| E 392 | Extractos de [**►C6**](http://publications.europa.eu/resource/celex/32011R1129R%2803%29) alecrim**◄** | 200 | (46) | Unicamente produtos à base de batata desidratados |  |
 | E 426 | Hemicelulose de soja | 10 000 |  | Unicamente produtos à base de batata transformados e pré-embalados |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
@@ -1246,7 +1246,7 @@
 | E 297 | Ácido fumárico | 2 000 |  |  |  |
 | E 310-321 | Galatos, TBHQ, BHA e BHT | 400 | (1) |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | *quantum satis* | (1) (4) |  |  |
-| E 392 | Extractos de rosmaninho | 200 | (46) |  |  |
+| E 392 | Extractos de [**►C6**](http://publications.europa.eu/resource/celex/32011R1129R%2803%29) alecrim**◄** | 200 | (46) |  |  |
 | E 405 | Alginato de propilenoglicol | 5 000 |  |  |  |
 | E 416 | Goma *karaya* | 5 000 |  |  |  |
 | E 432-436 | Polissorbatos | 5 000 | (1) |  |  |
@@ -1344,7 +1344,7 @@
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 5 000 | (1) (4) |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 3 000 | (1) (4) | Unicamente coberturas (xaropes para panquecas, xaropes aromatizados para batidos de leite e gelados; produtos semelhantes) |  |
 | E 355-357 | Ácido adípico – adipatos | 2 000 | (1) | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente recheios e coberturas para padaria e pastelaria fina**◄** |  |
-| E 392 | Extractos de rosmaninho | 100 | (41) (46) | Unicamente molhos |  |
+| E 392 | Extractos de [**►C6**](http://publications.europa.eu/resource/celex/32011R1129R%2803%29) alecrim**◄** | 100 | (41) (46) | Unicamente molhos |  |
 | E 405 | Alginato de propilenoglicol | 1 500 |  |  |  |
 | E 405 | Alginato de propilenoglicol | 5 000 |  | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente recheios, coberturas e revestimentos para padaria e pastelaria fina e sobremesas**◄** |  |
 | E 416 | Goma *karaya* | 5 000 |  | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente recheios, coberturas e revestimentos para padaria e pastelaria fina e sobremesas**◄** |  |
@@ -1442,10 +1442,16 @@
 | **06.2.1** | **Farinhas** |  |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 2 500 | (1) (4) |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 20 000 | (1) (4) | Unicamente farinha autolevedante |  |
+| [▼M38](http://publications.europa.eu/resource/celex/32014R0298) |  |  |  |  |  |
+| E 450 (ix) | Di-hidrogenodifosfato de magnésio | 15 000 | (4)(81) | Unicamente farinha autolevedante |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 300 | Ácido ascórbico | *quantum satis* |  |  |  |
 | E 920 | L-Cisteína | *quantum satis* |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
+| [▼M38](http://publications.europa.eu/resource/celex/32014R0298) |  |  |  |  |  |
+| (81): O total de fosfatos não deve exceder o teor máximo para o E 338 - 452 |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **06.2.2** | **Amidos e féculas** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 50 | (3) | Excluindo os amidos e féculas utilizados em fórmulas para lactentes, fórmulas de transição e alimentos à base de cereais e alimentos para bebés |  |
@@ -1529,9 +1535,15 @@
 | Grupo I | Aditivos |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 2 000 | (1) (4) |  |  |
+| [▼M38](http://publications.europa.eu/resource/celex/32014R0298) |  |  |  |  |  |
+| E 450 (ix) | Di-hidrogenodifosfato de magnésio | 2 000 | (4)(81) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 426 | Hemicelulose de soja | 10 000 |  | Unicamente massas de tipo chinês (*noodles*) pré-embaladas e prontas a consumir, para venda a retalho |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
+| [▼M38](http://publications.europa.eu/resource/celex/32014R0298) |  |  |  |  |  |
+| (81): O total de fosfatos não deve exceder o teor máximo para o E 338 - 452 |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **06.6** | **Polmes** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
@@ -1546,12 +1558,17 @@
 | E 200-203 | Ácido sórbico – sorbatos | 2 000 | (1) (2) |  |  |
 | E 200-203 | Ácido sórbico – sorbatos | 2 000 | (1) (2) |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 12 000 | (1) (4) |  |  |
+| [▼M38](http://publications.europa.eu/resource/celex/32014R0298) |  |  |  |  |  |
+| E 450 (ix) | Di-hidrogenodifosfato de magnésio | 12 000 | (4)(81) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 900 | Dimetilpolissiloxano | 10 |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | (61): A quantidade total de E 104, E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
+| [▼M38](http://publications.europa.eu/resource/celex/32014R0298) |  |  |  |  |  |
+| (81): O total de fosfatos não deve exceder o teor máximo para o E 338 - 452 |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **06.7** | **[**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Cereais pré-cozinhados ou transformados**◄**** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
@@ -1574,6 +1591,9 @@
 | E 280-283 | Ácido propiónico – propionatos | 2 000 | (1) (6) | Unicamente pão com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄**, pão parcialmente cozido pré-embalado, pãezinhos e pão pita pré-embalados, *pølsebrød, boller* e *dansk flutes* pré-embalados |  |
 | E 280-283 | Ácido propiónico – propionatos | 1 000 | (1) (6) | Unicamente pão pré-embalado |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 20 000 | (1) (4) | Unicamente *soda bread* |  |
+| [▼M38](http://publications.europa.eu/resource/celex/32014R0298) |  |  |  |  |  |
+| E 450 (ix) | Di-hidrogenodifosfato de magnésio | 15 000 | (4)(81) | Unicamente massa de pizza (congelada ou refrigerada) e «tortilla» |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 481-482 | Estearoíl-2-lactilatos | 3 000 | (1) | Excepto produtos das categorias 7.1.1 e 7.1.2 |  |
 | E 483 | Tartarato de estearilo | 4 000 |  | Excepto produtos das categorias 7.1.1 e 7.1.2 |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
@@ -1633,7 +1653,10 @@
 | E 280-283 | Ácido propiónico – propionatos | 2 000 | (1) (6) | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente padaria e pastelaria fina pré-embalada (incluindo produtos de confeitaria à base de farinha) com uma atividade da água superior a 0,65**◄** |  |
 | E 310-320 | Galatos, TBHQ e BHA | 200 | (1) | Unicamente misturas para bolos |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 20 000 | (1) (4) |  |  |
-| E 392 | Extractos de rosmaninho | 200 | (41) (46) |  |  |
+| [▼M38](http://publications.europa.eu/resource/celex/32014R0298) |  |  |  |  |  |
+| E 450 (ix) | Di-hidrogenodifosfato de magnésio | 15 000 | (4)(81) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
+| E 392 | Extractos de [**►C6**](http://publications.europa.eu/resource/celex/32011R1129R%2803%29) alecrim**◄** | 200 | (41) (46) |  |  |
 | E 405 | Alginato de propilenoglicol | 2 000 |  |  |  |
 | E 426 | Hemicelulose de soja | 10 000 |  | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente Produtos de padaria e pastelaria fina pré-embalados destinados à venda a retalho**◄** |  |
 | E 432-436 | Polissorbatos | 3 000 | (1) |  |  |
@@ -1695,6 +1718,8 @@
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
 | [▼M7](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 | (76): Teor máximo para o alumínio proveniente de lacas de alumínio de E 120 cochonilha, ácido carmínico, carminas: 5 mg/kg. Não podem ser usadas outras lacas de alumínio. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
+| [▼M38](http://publications.europa.eu/resource/celex/32014R0298) |  |  |  |  |  |
+| (81): O total de fosfatos não deve exceder o teor máximo para o E 338 - 452 |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **08** | **Carne** |  |  |  |  |
 | **08.1** | **Carne não transformada** |  |  |  |  |
@@ -1760,12 +1785,12 @@
 | E 315 | Ácido eritórbico | 500 | (9) | Unicamente produtos curados e produtos em conserva |  |
 | E 316 | Eritorbato de sódio | 500 | (9) | Unicamente produtos curados e produtos em conserva |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 5 000 | (1) (4) |  |  |
-| E 392 | Extractos de rosmaninho | 100 | (46) | Unicamente enchidos secos |  |
+| E 392 | Extractos de [**►C6**](http://publications.europa.eu/resource/celex/32011R1129R%2803%29) alecrim**◄** | 100 | (46) | Unicamente enchidos secos |  |
 | [▼M26](http://publications.europa.eu/resource/celex/32013R0723) |  |  |  |  |  |
 | E 392 | Extratos de [**►C5**](http://publications.europa.eu/resource/celex/32013R0723R%2801%29) alecrim**◄** | 15 | (46) | Unicamente carne com um teor de gordura não superior a 10 %, exceto enchidos secos |  |
 | E 392 | Extratos de [**►C5**](http://publications.europa.eu/resource/celex/32013R0723R%2801%29) alecrim**◄** | 150 | (41) (46) | Unicamente carne com um teor de gordura superior a 10 %, exceto enchidos secos |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 392 | Extractos de rosmaninho | 150 | (46) | Unicamente carne desidratada |  |
+| E 392 | Extractos de [**►C6**](http://publications.europa.eu/resource/celex/32011R1129R%2803%29) alecrim**◄** | 150 | (46) | Unicamente carne desidratada |  |
 | E 553b | Talco | *quantum satis* |  | Tratamento da superfície de enchidos |  |
 | E 959 | Neo-hesperidina DC | 5 |  | Unicamente como intensificador de sabor |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
@@ -1813,8 +1838,8 @@
 | E 392 | Extratos de [**►C5**](http://publications.europa.eu/resource/celex/32013R0723R%2801%29) alecrim**◄** | 15 | (46) | Unicamente carne com um teor de gordura não superior a 10 %, exceto enchidos secos |  |
 | E 392 | Extratos de [**►C5**](http://publications.europa.eu/resource/celex/32013R0723R%2801%29) alecrim**◄** | 150 | (41) (46) | Unicamente carne com um teor de gordura superior a 10 %, exceto enchidos secos |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 392 | Extractos de rosmaninho | 100 | (46) | Unicamente enchidos secos |  |
-| E 392 | Extractos de rosmaninho | 150 | (46) | Unicamente carne desidratada |  |
+| E 392 | Extractos de [**►C6**](http://publications.europa.eu/resource/celex/32011R1129R%2803%29) alecrim**◄** | 100 | (46) | Unicamente enchidos secos |  |
+| E 392 | Extractos de [**►C6**](http://publications.europa.eu/resource/celex/32011R1129R%2803%29) alecrim**◄** | 150 | (46) | Unicamente carne desidratada |  |
 | E 427 | Goma de cássia | 1 500 |  |  |  |
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | 5 000 | (1), (41) | Excepto *foie gras, foie gras entier, blocs de foie gras, libamáj, libamáj egészben, libamáj tömbben* |  |
 | E 481-482 | Estearoíl-2-lactilatos | 4 000 | (1) | Unicamente produtos à base de carne picados e em cubos, em lata |  |
@@ -2153,7 +2178,7 @@
 | E 200-213 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos | 5 000 | (1) (2) | Unicamente ovos líquidos (claras, gemas ou ovos inteiros) |  |
 | E 234 | Nisina | 6,25 |  | Unicamente ovos líquidos pasteurizados (claras, gemas ou ovos inteiros) |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 10 000 | (1) (4) | Unicamente ovos líquidos (claras, gemas ou ovos inteiros) |  |
-| E 392 | Extractos de rosmaninho | 200 | (46) |  |  |
+| E 392 | Extractos de [**►C6**](http://publications.europa.eu/resource/celex/32011R1129R%2803%29) alecrim**◄** | 200 | (46) |  |  |
 | E 426 | Hemicelulose de soja | 10 000 |  | Unicamente ovoprodutos desidratados concentrados, congelados e ultracongelados |  |
 | E 475 | Ésteres de poliglicerol de ácidos gordos | 1 000 |  |  |  |
 | [▼M7](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
@@ -2400,7 +2425,7 @@
 | E 200-213 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos | 1 000 | (1) (2) |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 200 | (3) | Unicamente temperos à base de sumos de citrinos |  |
 | E 310-321 | Galatos, TBHQ, BHA e BHT | 200 | (1) (13) |  |  |
-| E 392 | Extractos de rosmaninho | 200 | (41) (46) |  |  |
+| E 392 | Extractos de [**►C6**](http://publications.europa.eu/resource/celex/32011R1129R%2803%29) alecrim**◄** | 200 | (41) (46) |  |  |
 | [▼M7](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 | E 551-559 | Dióxido de silício – silicatos | 30 000 | (1) | Unicamente temperos Período de aplicação: até 31 de janeiro de 2014 |  |
 | E 551-553 | Dióxido de silício – silicatos | 30 000 | (1) | Unicamente temperos Período de aplicação: a partir de 1 de fevereiro de 2014 |  |
@@ -2436,7 +2461,7 @@
 | E 200-213 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos | 1 000 | (1) (2) |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 250 | (3) | Excepto mostarda de Dijon |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 500 | (3) | Unicamente mostarda de Dijon |  |
-| E 392 | Extractos de rosmaninho | 100 | (41) (46) |  |  |
+| E 392 | Extractos de [**►C6**](http://publications.europa.eu/resource/celex/32011R1129R%2803%29) alecrim**◄** | 100 | (41) (46) |  |  |
 | E 950 | Acessulfame K | 350 |  |  |  |
 | E 951 | Aspartame | 350 |  |  |  |
 | E 954 | Sacarina e seus sais de Na, K e Ca | 320 | (52) |  |  |
@@ -2465,7 +2490,7 @@
 | E 310-320 | Galatos, TBHQ e BHA | 200 | (1) (13) | Unicamente sopas e caldos desidratados |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 3 000 | (1) (4) |  |  |
 | E 363 | Ácido succínico | 5 000 |  |  |  |
-| E 392 | Extractos de rosmaninho | 50 | (46) |  |  |
+| E 392 | Extractos de [**►C6**](http://publications.europa.eu/resource/celex/32011R1129R%2803%29) alecrim**◄** | 50 | (46) |  |  |
 | E 427 | Goma de cássia | 2 500 |  | Unicamente sopas e caldos desidratados |  |
 | E 432-436 | Polissorbatos | 1 000 | (1) | Unicamente sopas |  |
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | 2 000 | (1) |  |  |
@@ -2514,7 +2539,7 @@
 | E 310-320 | Galatos, TBHQ e BHA | 200 | (1) (13) |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 5 000 | (1) (4) |  |  |
 | E 385 | Etilenodiaminotetracetato de cálcio dissódico (EDTA de cálcio dissódico) | 75 |  | Unicamente molhos emulsionados |  |
-| E 392 | Extractos de rosmaninho | 100 | (41) (46) |  |  |
+| E 392 | Extractos de [**►C6**](http://publications.europa.eu/resource/celex/32011R1129R%2803%29) alecrim**◄** | 100 | (41) (46) |  |  |
 | E 427 | Goma de cássia | 2 500 |  |  |  |
 | E 405 | Alginato de propilenoglicol | 8 000 |  |  |  |
 | E 416 | Goma *karaya* | 10 000 |  | Unicamente molhos emulsionados |  |
@@ -3488,7 +3513,7 @@
 | E 220-228 | Dióxido de enxofre – sulfitos | 50 | (3) | Unicamente aperitivos à base de cereais ou de batata |  |
 | E 310-320 | Galatos, TBHQ e BHA | 200 | (1) | Unicamente aperitivos à base de cereais |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 5 000 | (1) (4) |  |  |
-| E 392 | Extractos de rosmaninho | 50 | (41) (46) |  |  |
+| E 392 | Extractos de [**►C6**](http://publications.europa.eu/resource/celex/32011R1129R%2803%29) alecrim**◄** | 50 | (41) (46) |  |  |
 | E 405 | Alginato de propilenoglicol | 3 000 |  | Unicamente aperitivos à base de cereais ou de batata |  |
 | E 416 | Goma *karaya* | 5 000 |  | Unicamente aperitivos à base de cereais ou de batata |  |
 | E 481-482 | Estearoíl-2-lactilatos | 2 000 | (1) | Unicamente aperitivos à base de cereais |  |
@@ -3534,7 +3559,7 @@
 | E 220-228 | Dióxido de enxofre – sulfitos | 50 | (3) | Unicamente frutos de casca rija marinados |  |
 | E 310-320 | Galatos, TBHQ e BHA | 200 | (1) (13) |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 5 000 | (1) (4) |  |  |
-| E 392 | Extractos de rosmaninho | 200 | (41) (46) |  |  |
+| E 392 | Extractos de [**►C6**](http://publications.europa.eu/resource/celex/32011R1129R%2803%29) alecrim**◄** | 200 | (41) (46) |  |  |
 | E 416 | Goma *karaya* | 10 000 |  | Unicamente revestimento para frutos de casca rija |  |
 | E 901 | Cera de abelhas (branca e amarela) | *quantum satis* |  | Unicamente como agente de revestimento |  |
 | E 902 | Cera de candelilha | *quantum satis* |  | Unicamente como agente de revestimento |  |
@@ -3654,7 +3679,7 @@
 | E 200-213 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos | 1 000 | (1) (2) | Unicamente produtos fornecidos em forma seca e que contenham preparações de vitamina A e de combinações de vitaminas A e D |  |
 | E 310-321 | Galatos, TBHQ, BHA e BHT | 400 | (1) |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | *quantum satis* |  |  |  |
-| E 392 | Extractos de rosmaninho | 400 | (46) |  |  |
+| E 392 | Extractos de [**►C6**](http://publications.europa.eu/resource/celex/32011R1129R%2803%29) alecrim**◄** | 400 | (46) |  |  |
 | E 405 | Alginato de propilenoglicol | 1 000 |  |  |  |
 | E 416 | Goma *karaya* | *quantum satis* |  |  |  |
 | E 426 | Hemicelulose de soja | 1 500 |  |  |  |
@@ -3694,6 +3719,8 @@
 | [▼M29](http://publications.europa.eu/resource/celex/32013R0816) |  |  |  |  |  |
 | E 1206 | Copolímero de metacrilato neutro | 200 000 |  |  |  |
 | E 1207 | Copolímero de metacrilato aniónico | 100 000 |  |  |  |
+| [▼M37](http://publications.europa.eu/resource/celex/32014R0264) |  |  |  |  |  |
+| E 1208 | Copolímero de acetato de vinilo-polivinilpirrolidona | 100 000 |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 1505 | Citrato trietílico | 3 500 |  | Unicamente em cápsulas e comprimidos |  |
 | E 1521 | Polietilenoglicol | 10 000 |  | Unicamente em cápsulas e comprimidos |  |
@@ -3727,7 +3754,7 @@
 | E 200-213 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos | 2 000 | (1) (2) |  |  |
 | E 310-321 | Galatos, TBHQ, BHA e BHT | 400 | (1) |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | *quantum satis* |  |  |  |
-| E 392 | Extractos de rosmaninho | 400 | (46) |  |  |
+| E 392 | Extractos de [**►C6**](http://publications.europa.eu/resource/celex/32011R1129R%2803%29) alecrim**◄** | 400 | (46) |  |  |
 | E 405 | Alginato de propilenoglicol | 1 000 |  |  |  |
 | E 416 | Goma *karaya* | *quantum satis* |  |  |  |
 | E 426 | Hemicelulose de soja | 1 500 |  |  |  |
@@ -3784,7 +3811,7 @@
 | E 160d | Licopeno | 30 |  |  |  |
 | E 310-321 | Galatos, TBHQ, BHA e BHT | 400 | (1) |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | *quantum satis* |  |  |  |
-| E 392 | Extractos de rosmaninho | 400 | (46) |  |  |
+| E 392 | Extractos de [**►C6**](http://publications.europa.eu/resource/celex/32011R1129R%2803%29) alecrim**◄** | 400 | (46) |  |  |
 | E 405 | Alginato de propilenoglicol | 1 000 |  |  |  |
 | E 416 | Goma *karaya* | *quantum satis* |  |  |  |
 | E 426 | Hemicelulose de soja | 1 500 |  |  |  |

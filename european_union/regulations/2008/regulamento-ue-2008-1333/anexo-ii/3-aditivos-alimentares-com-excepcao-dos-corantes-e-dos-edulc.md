@@ -9,10 +9,10 @@
 | E 200 | Ácido sórbico |
 | E 202 | Sorbato de potássio |
 | E 203 | Sorbato de cálcio |
-| E 210 | Ácido benzóico [(^1^)](http://publications.europa.eu/resource/cellar/07de0ae0-dd6e-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#E0046) |
-| E 211 | Benzoato de sódio [(^1^)](http://publications.europa.eu/resource/cellar/07de0ae0-dd6e-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#E0046) |
-| E 212 | Benzoato de potássio [(^1^)](http://publications.europa.eu/resource/cellar/07de0ae0-dd6e-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#E0046) |
-| E 213 | Benzoato de cálcio [(^1^)](http://publications.europa.eu/resource/cellar/07de0ae0-dd6e-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#E0046) |
+| E 210 | Ácido benzóico [(^1^)](http://publications.europa.eu/resource/cellar/565259f1-02d3-11e4-831f-01aa75ed71a1.0014.02/DOC_1#E0046) |
+| E 211 | Benzoato de sódio [(^1^)](http://publications.europa.eu/resource/cellar/565259f1-02d3-11e4-831f-01aa75ed71a1.0014.02/DOC_1#E0046) |
+| E 212 | Benzoato de potássio [(^1^)](http://publications.europa.eu/resource/cellar/565259f1-02d3-11e4-831f-01aa75ed71a1.0014.02/DOC_1#E0046) |
+| E 213 | Benzoato de cálcio [(^1^)](http://publications.europa.eu/resource/cellar/565259f1-02d3-11e4-831f-01aa75ed71a1.0014.02/DOC_1#E0046) |
 | E 214 | *p*-Hidroxibenzoato de etilo |
 | E 215 | *p*-Hidroxibenzoato de etilo sódico |
 | E 218 | *p*-Hidroxibenzoato de metilo |
@@ -35,7 +35,7 @@
 | E 252 | Nitrato de potássio |
 | E 260 | Ácido acético |
 | [▼M20](http://publications.europa.eu/resource/celex/32013R0025) |  |
-| E 261 | Acetatos de potássio [(^4^)](http://publications.europa.eu/resource/cellar/07de0ae0-dd6e-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#E0049) |
+| E 261 | Acetatos de potássio [(^4^)](http://publications.europa.eu/resource/cellar/565259f1-02d3-11e4-831f-01aa75ed71a1.0014.02/DOC_1#E0049) |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |
 | E 262 | Acetatos de sódio |
 | E 263 | Acetato de cálcio |
@@ -93,7 +93,7 @@
 | E 363 | Ácido succínico |
 | E 380 | Citrato triamónico |
 | E 385 | Etilenodiaminotetracetato de cálcio dissódico (EDTA de cálcio dissódico) |
-| E 392 | Extractos de rosmaninho |
+| E 392 | Extractos de [**►C6**](http://publications.europa.eu/resource/celex/32011R1129R%2803%29) alecrim**◄** |
 | E 400 | Ácido algínico |
 | E 401 | Alginato de sódio |
 | E 402 | Alginato de potássio |
@@ -205,9 +205,9 @@
 | E 554 | Silicato de alumínio e sódio |
 | E 555 | Silicato de alumínio e potássio |
 | [▼M7](http://publications.europa.eu/resource/celex/32012R0380) |  |
-| E 556 | Silicato de alumínio e cálcio [(^2^)](http://publications.europa.eu/resource/cellar/07de0ae0-dd6e-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#E0047) |
-| E 558 | Bentonite [(^3^)](http://publications.europa.eu/resource/cellar/07de0ae0-dd6e-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#E0048) |
-| E 559 | Silicato de alumínio (caulino) [(^3^)](http://publications.europa.eu/resource/cellar/07de0ae0-dd6e-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#E0048) |
+| E 556 | Silicato de alumínio e cálcio [(^2^)](http://publications.europa.eu/resource/cellar/565259f1-02d3-11e4-831f-01aa75ed71a1.0014.02/DOC_1#E0047) |
+| E 558 | Bentonite [(^3^)](http://publications.europa.eu/resource/cellar/565259f1-02d3-11e4-831f-01aa75ed71a1.0014.02/DOC_1#E0048) |
+| E 559 | Silicato de alumínio (caulino) [(^3^)](http://publications.europa.eu/resource/cellar/565259f1-02d3-11e4-831f-01aa75ed71a1.0014.02/DOC_1#E0048) |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |
 | E 570 | Ácidos gordos |
 | E 574 | Ácido glucónico |
@@ -268,6 +268,8 @@
 | [▼M29](http://publications.europa.eu/resource/celex/32013R0816) |  |
 | E 1206 | Copolímero de metacrilato neutro |
 | E 1207 | Copolímero de metacrilato aniónico |
+| [▼M37](http://publications.europa.eu/resource/celex/32014R0264) |  |
+| E 1208 | Copolímero de acetato de vinilo-polivinilpirrolidona. |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |
 | E 1404 | Amido oxidado |
 | E 1410 | Fosfato de monoamido |

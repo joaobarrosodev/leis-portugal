@@ -1,6 +1,6 @@
 ###### Artigo 23.º — Rotulagem de aditivos alimentares destinados à venda ao consumidor final
 
-1. Sem prejuízo do disposto na Directiva 2000/13/CE e na Directiva n.º 89/396/CEE, do Conselho de 14 de Junho de 1989, relativa às menções ou marcas que permitem identificar o lote ao qual pertence um género alimentício ([^32^](http://publications.europa.eu/resource/cellar/07de0ae0-dd6e-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#E0032)), e no Regulamento (CE) n.º 1829/2003, os aditivos alimentares comercializados separadamente ou misturados com outros aditivos e/ou com outros ingredientes alimentares destinados à venda ao consumidor final só podem ser comercializados se as suas embalagens contiverem as seguintes informações:
+1. Sem prejuízo do disposto na Directiva 2000/13/CE e na Directiva n.º 89/396/CEE, do Conselho de 14 de Junho de 1989, relativa às menções ou marcas que permitem identificar o lote ao qual pertence um género alimentício ([^32^](http://publications.europa.eu/resource/cellar/565259f1-02d3-11e4-831f-01aa75ed71a1.0014.02/DOC_1#E0032)), e no Regulamento (CE) n.º 1829/2003, os aditivos alimentares comercializados separadamente ou misturados com outros aditivos e/ou com outros ingredientes alimentares destinados à venda ao consumidor final só podem ser comercializados se as suas embalagens contiverem as seguintes informações:
 
 a) O nome e o número E estabelecidos no presente regulamento para cada aditivo alimentar ou uma denominação de venda que inclua o nome e o número E de cada aditivo alimentar;
 
