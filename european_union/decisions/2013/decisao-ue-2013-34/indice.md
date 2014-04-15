@@ -30,8 +30,8 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/7ee8ad50-05cd-11e4-831f-01aa75ed71a1.0014.03/DOC_1#src.E0001)) JO L 343 de 23.12.2011, p. 35.
+> ([^1^](http://publications.europa.eu/resource/cellar/efd1f3a1-fe11-11e3-831f-01aa75ed71a1.0014.02/DOC_1#src.E0001)) JO L 343 de 23.12.2011, p. 35.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/7ee8ad50-05cd-11e4-831f-01aa75ed71a1.0014.03/DOC_1#src.E0002)) JO L 141 de 27.5.2011, p. 17.
+> ([^2^](http://publications.europa.eu/resource/cellar/efd1f3a1-fe11-11e3-831f-01aa75ed71a1.0014.02/DOC_1#src.E0002)) JO L 141 de 27.5.2011, p. 17.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/7ee8ad50-05cd-11e4-831f-01aa75ed71a1.0014.03/DOC_1#src.E0003)) Decisão 2009/937/UE do Conselho, de 1 de dezembro de 2009, que adota o Regulamento Interno do Conselho (JO L 325 de 11.12.2009, p. 35).
+> ([^3^](http://publications.europa.eu/resource/cellar/efd1f3a1-fe11-11e3-831f-01aa75ed71a1.0014.02/DOC_1#src.E0003)) Decisão 2009/937/UE do Conselho, de 1 de dezembro de 2009, que adota o Regulamento Interno do Conselho (JO L 325 de 11.12.2009, p. 35).
