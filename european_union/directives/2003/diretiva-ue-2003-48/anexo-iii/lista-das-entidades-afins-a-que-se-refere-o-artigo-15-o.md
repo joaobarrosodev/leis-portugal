@@ -69,5 +69,3 @@ Banco de Desenvolvimento das Caraíbas
 3. Uma entidade pública desse tipo emitir títulos de dívida regularmente e em grande quantidade.
 
 4. O Estado em causa estar em condições de garantir que essa entidade pública não procederá ao reembolso antecipado no caso de existirem cláusulas de ressarcimento (*gross-up*).
-
----

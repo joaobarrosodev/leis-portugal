@@ -1,10 +1,10 @@
 ###### Artigo 10.º — Período de transição
 
-1. Durante um período de transição que terá início na data indicada nos n.^os^ 2 e 3 do artigo 17.º, e sob reserva do disposto no n.º 1 do artigo 13.º, a Bélgica, o Luxemburgo e a Áustria não estão obrigados a aplicar as disposições do capítulo II.
+1. Durante um período de transição que terá início na data indicada no artigo 17.º, n.^os^ 2 e 3, e sob reserva do disposto no artigo 13.º, n.º 1, o Luxemburgo e a Áustria não estão obrigados a aplicar as disposições do Capítulo II.
 
-No entanto, estes países têm o direito de receber informações dos outros Estados-Membros, em conformidade com o capítulo II.
+No entanto, estes Estados-Membros têm direito a receber informações dos outros Estados-Membros, nos termos do Capítulo II.
 
-Durante o período de transição, a presente directiva tem por objectivo garantir um nível mínimo de tributação efectiva dos rendimentos da poupança sob a forma de juros pagos num Estado-Membro a beneficiários efectivos que sejam pessoas singulares com residência fiscal num outro Estado-Membro.
+Durante o período de transição, a presente diretiva tem por objetivo garantir um nível mínimo de tributação efetiva dos rendimentos da poupança sob a forma de juros pagos num Estado-Membro a beneficiários efetivos que sejam pessoas singulares com residência fiscal noutro Estado-Membro.
 
 2. O período de transição termina no fim do primeiro ano fiscal completo a seguir àquele das seguintes datas que for mais tardia:
 
@@ -12,4 +12,4 @@ Durante o período de transição, a presente directiva tem por objectivo garant
 
 — data em que o Conselho acordar por unanimidade que os Estados Unidos da América estão obrigados a trocar informações a pedido, tal como definido no Acordo modelo da OCDE em relação a pagamentos de juros, na acepção da presente directiva, efectuados por agentes pagadores estabelecidos no seu território aos beneficiários efectivos residentes no território ao qual se aplica a presente directiva.
 
-3. No final do período de transição, a Bélgica, o Luxemburgo e a Áustria ficarão obrigados a aplicar as disposições do capítulo II e deixarão de aplicar uma retenção na fonte e a repartição das receitas previstas nos artigos 11.º e 12.º Se, durante o período de transição, a Bélgica, o Luxemburgo ou a Áustria decidirem aplicar as disposições do capítulo II, deixarão de aplicar a retenção na fonte e a repartição das receitas previstas nos artigos 11.º e 12.º
+3. No final do período de transição, o Luxemburgo e a Áustria ficam obrigados a aplicar as disposições do Capítulo II e deixam de aplicar a retenção na fonte e a repartição das receitas previstas nos artigos 11.º e 12.º. Se, durante o período de transição, o Luxemburgo ou a Áustria decidirem aplicar as disposições do Capítulo II, deixarão de aplicar a retenção na fonte e a repartição das receitas previstas nos artigos 11.º e 12.º.

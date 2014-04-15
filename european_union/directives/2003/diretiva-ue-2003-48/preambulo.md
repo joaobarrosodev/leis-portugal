@@ -6,11 +6,11 @@ O CONSELHO DA UNIÃO EUROPEIA,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o seu artigo 94.º,
 
-Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/698eca25-0585-4755-ac4b-eb9ced07ded4.0018.03/DOC_1#E0001)),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/45ea04bb-02b8-11e4-831f-01aa75ed71a1.0014.02/DOC_1#E0001)),
 
-Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/698eca25-0585-4755-ac4b-eb9ced07ded4.0018.03/DOC_1#E0002)),
+Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/45ea04bb-02b8-11e4-831f-01aa75ed71a1.0014.02/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/698eca25-0585-4755-ac4b-eb9ced07ded4.0018.03/DOC_1#E0003)),
+Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/45ea04bb-02b8-11e4-831f-01aa75ed71a1.0014.02/DOC_1#E0003)),
 
 (1) Os artigos 56.º a 60.º do Tratado garantem a livre circulação dos capitais.
 
@@ -34,13 +34,13 @@ Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publicatio
 
 (11) O agente pagador é o operador económico que paga ou atribui o pagamento de juros em proveito imediato do beneficiário efectivo.
 
-(12) Na definição das noções de pagamento de juros e de mecanismo do agente pagador, deve ser feita referência, se for caso disso, à Directiva 85/611/CEE do Conselho, de 20 de Dezembro de 1985, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento colectivo em valores mobiliários (OICVM) ([^4^](http://publications.europa.eu/resource/cellar/698eca25-0585-4755-ac4b-eb9ced07ded4.0018.03/DOC_1#E0004)).
+(12) Na definição das noções de pagamento de juros e de mecanismo do agente pagador, deve ser feita referência, se for caso disso, à Directiva 85/611/CEE do Conselho, de 20 de Dezembro de 1985, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento colectivo em valores mobiliários (OICVM) ([^4^](http://publications.europa.eu/resource/cellar/45ea04bb-02b8-11e4-831f-01aa75ed71a1.0014.02/DOC_1#E0004)).
 
 (13) O âmbito de aplicação da presente directiva deve ser limitado à tributação dos rendimentos da poupança sob a forma de pagamentos de juros gerados por créditos, excluindo nomeadamente as questões relacionadas com a tributação das pensões e das prestações de seguro.
 
 (14) O objectivo final que consiste em permitir uma tributação efectiva dos juros no Estado-Membro de residência fiscal do beneficiário efectivo pode ser alcançado através da troca de informações entre Estados-Membros relativas a esses pagamentos de juros.
 
-(15) A Directiva 77/799/CEE do Conselho, de 19 de Dezembro de 1977, relativa à assistência mútua das autoridades competentes dos Estados-Membros no domínio dos impostos directos e indirectos ([^5^](http://publications.europa.eu/resource/cellar/698eca25-0585-4755-ac4b-eb9ced07ded4.0018.03/DOC_1#E0005)), já constitui uma base para os Estados-Membros procederem à troca de informações para efeitos fiscais sobre os rendimentos abrangidos pela presente directiva, devendo continuar a aplicar-se a essa troca de informações, a par da presente directiva, sempre que esta última não derrogue o disposto na Directiva 77/799/CEE.
+(15) A Directiva 77/799/CEE do Conselho, de 19 de Dezembro de 1977, relativa à assistência mútua das autoridades competentes dos Estados-Membros no domínio dos impostos directos e indirectos ([^5^](http://publications.europa.eu/resource/cellar/45ea04bb-02b8-11e4-831f-01aa75ed71a1.0014.02/DOC_1#E0005)), já constitui uma base para os Estados-Membros procederem à troca de informações para efeitos fiscais sobre os rendimentos abrangidos pela presente directiva, devendo continuar a aplicar-se a essa troca de informações, a par da presente directiva, sempre que esta última não derrogue o disposto na Directiva 77/799/CEE.
 
 (16) A troca automática de informações entre Estados-Membros relativas aos pagamentos de juros abrangidos pela presente directiva permite uma tributação efectiva desses juros no Estado-Membro de residência fiscal do beneficiário efectivo, nos termos da legislação nacional desse Estado. Consequentemente, é necessário estabelecer que os Estados-Membros que troquem informações em aplicação da presente directiva deixam de poder recorrer à possibilidade, prevista no artigo 8.º da Directiva 77/799/CEE, de limitar a troca de informações.
 
