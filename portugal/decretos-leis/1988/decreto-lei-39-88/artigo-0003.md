@@ -1,17 +1,9 @@
 ###### Artigo 3.º
 
-- 1 - A distribuição, sob qualquer forma, nomeadamente o aluguer e venda, e a exibição pública de videogramas ficam dependentes da classificação a atribuir pela Comissão de Classificação de Espectáculos.
+1 - A distribuição, sob qualquer forma, nomeadamente o aluguer e venda, e a exibição pública de videogramas ficam dependentes da classificação a atribuir pela Comissão de Classificação de Espectáculos.
 
-2 - A classificação a que se refere o número anterior será atribuída a requerimento dos titulares dos direitos de exploração do videograma destinado a distribuição ou exibição pública.
+2 - (Revogado).
 
-3 - O requerimento, apresentado à DGEDA, será acompanhado de um exemplar do videograma a classificar, legendado ou dobrado em português e instruído com os seguintes elementos:
+3 - (Revogado).
 
-a) Título original e em português, ficha técnica e artística, resumo do conteúdo e nome do tradutor das legendas;
-
-b) Número de exemplares a distribuir;
-
-c) Data de produção e país de origem;
-
-d) Documentos comprovativos da titularidade dos direitos de exploração;
-
-e) Capa do videograma.
+> Alterado pelo/a Artigo 46.º do/a [Decreto-Lei n.º 23/2014 - Diário da República n.º 32/2014, Série I de 2014-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2014-572446), em vigor a partir de 2014-04-15

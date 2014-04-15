@@ -9,3 +9,5 @@
 4 - Os videogramas classificados de qualidade ficam isentos de taxa.
 
 5 - Os pagamentos das taxas referidas nos n.os 1, 2, e 3 e das etiquetas referidas no artigo 5.º é feito na Caixa Geral de Depósitos por meio de guia passada pela DGEDA, constituindo receita do Fundo de Fomento Cultural.
+
+> Revogado pelo/a Artigo 46.º do/a [Decreto-Lei n.º 23/2014 - Diário da República n.º 32/2014, Série I de 2014-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2014-572446), em vigor a partir de 2014-04-15
