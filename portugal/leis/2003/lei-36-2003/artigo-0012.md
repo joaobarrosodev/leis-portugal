@@ -1,19 +1,13 @@
 ###### Artigo 12.º — Correspondentes nacionais
 
-1 - De acordo com o disposto no artigo 12.º da Decisão EUROJUST, podem ser designados correspondentes nacionais da EUROJUST:
+1 - De acordo com o n.º 1 do artigo 12.º da Decisão EUROJUST são designados correspondentes nacionais da EUROJUST:
 
-a) A Procuradoria-Geral da República;
+a) Um magistrado do Ministério Público que exerça funções na divisão de apoio jurídico e cooperação judiciária da Procuradoria-Geral da República, designado pelo Procurador-Geral da República;
 
-b) As procuradorias-gerais distritais;
+b) O diretor do Departamento Central de Investigação e Ação Penal para as matérias relativas ao terrorismo.
 
-c) O Departamento Central de Investigação e Acção Penal;
+2 - Sem prejuízo dos contactos diretos entre o membro nacional e as autoridades judiciárias ou órgãos de polícia criminal competentes, nos termos do n.º 4 do artigo 9.º da Decisão EUROJUST e do disposto na presente lei, os correspondentes nacionais constituem pontos de contacto privilegiados do membro nacional.
 
-d) Os departamentos de investigação e acção penal nas sedes dos distritos judiciais;
+3 - A designação dos correspondentes nacionais é notificada à EUROJUST e ao Secretariado-Geral do Conselho.
 
-e) A Polícia Judiciária e demais órgãos de polícia criminal.
-
-2 - As funções de correspondente nacional são exercidas por quem for designado para o efeito.
-
-3 - O director do Departamento Central de Investigação e Acção Penal é o correspondente nacional para as matérias relacionadas com o terrorismo.
-
-4 - Sem prejuízo dos contactos directos entre o membro nacional e as autoridades judiciárias ou órgãos de polícia criminal competentes, nos termos do n.º 5 do artigo 9.º da Decisão EUROJUST e dos artigos 5.º e 6.º da presente lei, os correspondentes nacionais constituem pontos de contacto privilegiados do membro nacional.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 20/2014 - Diário da República n.º 74/2014, Série I de 2014-04-15](https://diariodarepublica.pt/dr/detalhe/lei/20-2014-25344018), em vigor a partir de 2014-04-16

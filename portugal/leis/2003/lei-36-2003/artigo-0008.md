@@ -1,31 +1,49 @@
-###### Artigo 8.º — Competências judiciárias em território nacional
+###### Artigo 8.º — Competências judiciárias do membro nacional
 
-1 - Nos termos do disposto no n.º 3 do artigo 9.º da Decisão EUROJUST, relativamente a crimes da competência da EUROJUST, o membro nacional pode exercer em território nacional as competências judiciárias referidas nos números seguintes.
+1 - Sem prejuízo do disposto na lei processual penal e relativamente a crimes da competência da EUROJUST, o membro nacional, na qualidade de autoridade judiciária, pode exercer em território nacional as competências judiciárias referidas nos números seguintes, agindo em conformidade com o direito interno.
 
-2 - Em caso de urgência ou perigo na demora para a aquisição e conservação dos meios de prova, o membro nacional da EUROJUST pode:
+2 - O membro nacional tem competências para:
 
-a) Informar os órgãos de polícia criminal, a fim de que sejam adoptadas as medidas cautelares e de polícia que o caso exigir, nos casos em que actuar de acordo com o disposto na subalínea i) da alínea a) do artigo 6.º da Decisão EUROJUST;
+a) Receber, transmitir, facilitar, dar seguimento e prestar informações suplementares relativamente à execução de pedidos de cooperação judiciária e decisões nesta matéria, nomeadamente no que se refere aos instrumentos que aplicam o princípio do reconhecimento mútuo, devendo informar imediatamente a autoridade judiciária nacional competente;
 
-b) Emitir pedidos complementares de auxílio judiciário para a prática de actos concretos, tácita ou genericamente compreendidos no pedido inicial, nos casos referidos na alínea g) do artigo 6.º da Decisão EUROJUST, ou quando participar em equipas de investigação conjuntas, nos termos do disposto no n.º 12 do artigo 13.º da Convenção elaborada pelo Conselho em conformidade com o artigo 34.º do Tratado da União Europeia, relativa ao auxílio judiciário mútuo em matéria penal entre os Estados membros da União Europeia, de 29 de Maio de 2000, em qualquer dos casos quando não for possível a intervenção em tempo útil do Ministério Público competente.
+b) Em caso de execução parcial ou inadequada de um pedido de cooperação judiciária, o membro nacional pode solicitar à autoridade judiciária competente que tome medidas suplementares com vista à execução plena do pedido.
 
-3 - O membro nacional comunica aos órgãos referidos no n.º 1 do artigo 5.º da presente lei ou ao Ministério Público competente, consoante os casos, de imediato ou no mais curto prazo, os actos praticados em conformidade com o disposto no número anterior.
+3 - Em concertação com a autoridade judiciária nacional competente ou a pedido desta e em função do caso concreto, o membro nacional tem competência para:
 
-4 - O membro nacional da EUROJUST pode ainda:
+a) Emitir e completar pedidos de cooperação judiciária e decisões nesta matéria, nomeadamente no que se refere aos instrumentos que aplicam o princípio do reconhecimento mútuo;
 
-a) Informar o Ministério Público competente sobre os actos cuja prática considere útil, tendo em vista a melhoria da coordenação das investigações e dos procedimentos penais e da cooperação entre as autoridades competentes;
+b) Executar, em território nacional, pedidos de cooperação judiciária e decisões nesta matéria, nomeadamente no que se refere aos instrumentos que aplicam o princípio do reconhecimento mútuo;
 
-b) Solicitar ao Ministério Público, aos órgãos de polícia criminal competentes e às autoridades administrativas as informações necessárias ao exercício das funções a que se refere a alínea b) do artigo 6.º da Decisão EUROJUST, nomeadamente as respeitantes a factos criminosos e seus agentes, à dimensão transnacional das actividades criminosas e das investigações, ao estado das investigações e dos processos e aos pedidos de cooperação judiciária internacional;
+c) No âmbito de uma investigação concreta, ordenar medidas de investigação consideradas necessárias em reunião de coordenação organizada pela EUROJUST com a participação das autoridades nacionais competentes;
 
-c) A pedido do Ministério Público competente, formular pedidos complementares de auxílio judiciário fora do contexto de urgência, nas condições e casos referidos na alínea b) do n.º 2;
+d) Autorizar e coordenar entregas controladas.
 
-d) Prestar apoio à definição de formas e métodos de intervenção concertada com autoridades de outros Estados membros e à preparação, acompanhamento e execução de pedidos de cooperação judiciária;
+4 - Em caso de urgência e quando não seja possível identificar ou contactar a autoridade judiciária nacional competente em tempo útil, o membro nacional pode:
 
-e) Receber e providenciar pelo cumprimento de pedidos de cooperação judiciária provenientes de autoridades de outros Estados membros relativos a informações sobre legislação e organização judiciária nacionais;
+a) Informar os órgãos de polícia criminal, a fim de que sejam adotadas as medidas cautelares e de polícia que o caso exigir, nos casos em que atuar de acordo com o disposto na subalínea i) da alínea a) do n.º 1 do artigo 6.º da Decisão EUROJUST;
 
-f) Aceder ao registo criminal e a quaisquer outros registos, nas mesmas condições em que os demais magistrados do Ministério Público o podem fazer, para efeitos do disposto no n.º 4 do artigo 9.º da Decisão EUROJUST;
+b) Emitir pedidos complementares de cooperação judiciária para a prática de atos concretos, tácita ou genericamente compreendidos no pedido inicial ou quando participar em equipas de investigação conjuntas;
 
-g) Exercer as demais funções que lhe forem atribuídas por lei ou convenção.
+c) Executar, em território nacional, pedidos de cooperação judiciária e decisões nesta matéria, nomeadamente no que se refere aos instrumentos que aplicam o princípio do reconhecimento mútuo;
 
-5 - O Ministério Público competente para o inquérito informa o membro nacional dos casos relativos a tipos de crime que, nos termos do disposto nos artigos 3.º e 4.º da Decisão EUROJUST, se inscrevem na esfera da competência da EUROJUST. O membro nacional mantém o Ministério Público informado sobre a actividade por si desenvolvida.
+d) Autorizar e coordenar entregas controladas.
 
-6 - O membro nacional da EUROJUST está sujeito às normas de processo penal relativas ao segredo de justiça.
+5 - Os atos praticados em conformidade com o número anterior são comunicados no mais curto prazo, sem exceder as 48 horas, à autoridade judiciária nacional competente.
+
+6 - O membro nacional da EUROJUST pode ainda:
+
+a) Informar o Ministério Público competente sobre os atos cuja prática considere útil, tendo em vista a melhoria da coordenação das investigações e dos procedimentos penais e da cooperação entre as autoridades competentes.
+
+b) Solicitar às autoridades judiciárias competentes, aos órgãos de polícia criminal competentes e às autoridades administrativas as informações necessárias ao exercício das funções a que se refere a alínea b) do n.º 1 do artigo 6.º da Decisão EUROJUST, nomeadamente as respeitantes a factos criminosos e seus agentes, à dimensão transnacional das atividades criminosas e das investigações, ao estado das investigações e dos processos e aos pedidos de cooperação judiciária internacional;
+
+c) Prestar apoio à definição de formas e métodos de intervenção concertada com autoridades de outros Estados membros e à preparação, acompanhamento e execução de pedidos de cooperação judiciária;
+
+d) Receber e providenciar pelo cumprimento de pedidos de cooperação judiciária provenientes de outros Estados membros relativos a informações sobre legislação e organização judiciária nacionais;
+
+e) Aceder ao registo criminal, registos de pessoas detidas, registos de investigação, registos de ADN e quaisquer outros registos que contenham informações necessárias ao desempenho das suas funções nas mesmas condições em que são facultadas ao Ministério Público enquanto autoridade judiciária, podendo para o efeito contactar diretamente as autoridades nacionais competentes;
+
+f) Exercer as demais funções que lhe forem atribuídas por lei ou convenção.
+
+7 - O membro nacional da EUROJUST, os adjuntos e os assistentes estão sujeitos às normas de processo penal relativas ao segredo de justiça.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 20/2014 - Diário da República n.º 74/2014, Série I de 2014-04-15](https://diariodarepublica.pt/dr/detalhe/lei/20-2014-25344018), em vigor a partir de 2014-04-16

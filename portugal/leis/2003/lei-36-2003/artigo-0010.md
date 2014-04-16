@@ -1,13 +1,15 @@
 ###### Artigo 10.º — Actuação em relação a autoridades judiciárias estrangeiras
 
-1 - De acordo com o disposto no n.º 3 do artigo 9.º da Decisão EUROJUST, o membro nacional da EUROJUST pode actuar em relação às autoridades judiciárias estrangeiras:
+1 - De acordo com no n.º 4 do artigo 9.º-A da Decisão EUROJUST, o membro nacional pode atuar em relação às autoridades judiciárias estrangeiras:
 
-a) Para efeitos de transmissão de pedidos de auxílio judiciário, nos casos referidos na alínea g) do artigo 6.º da Decisão EUROJUST;
+a) Para efeitos de transmissão de pedidos de cooperação judiciária e decisões nesta matéria, nomeadamente no que se refere aos instrumentos que aplicam o princípio do reconhecimento mútuo, nos termos do disposto no n.º 1 do artigo 9.º-B da Decisão EUROJUST;
 
-b) Para efeitos de emissão e transmissão de pedidos complementares de auxílio judiciário, nos termos da alínea b) do n.º 2 do artigo 8.º;
+b) Para efeitos de emissão e transmissão de pedidos complementares de cooperação judiciária e decisões nesta matéria, nomeadamente no que se refere aos instrumentos que aplicam o princípio do reconhecimento mútuo, nos termos da alínea a) do n.º 3 do artigo 8.º;
 
-c) Para efeitos de emissão e transmissão de pedidos complementares de cooperação judiciária, nos termos da alínea c) do n.º 4 do artigo 8.º;
+c) Para efeitos de emissão e transmissão de pedidos complementares de cooperação judiciária e decisões nesta matéria, nomeadamente no que se refere aos instrumentos que aplicam o princípio do reconhecimento mútuo, nos termos da alínea b) do n.º 5 do artigo 8.º;
 
-d) Para efeitos de recepção e cumprimento de pedidos de cooperação judiciária, nos termos da alínea e) do n.º 4 do artigo 8.º
+d) Para efeitos de receção e cumprimento de pedidos de cooperação judiciária e decisões nesta matéria, nomeadamente no que se refere aos instrumentos que aplicam o princípio do reconhecimento mútuo, nos termos do disposto na alínea b) do n.º 3 e na alínea c) do n.º 5 do artigo 8.º
 
-2 - Em caso de urgência, os pedidos de auxílio judiciário mútuo relativos a tipos de crimes que, nos termos dos artigos 3.º e 4.º da Decisão EUROJUST, se inscrevem na esfera de competência da EUROJUST podem ser efectuados através do membro nacional, em conformidade com o disposto no n.º 3 do artigo 9.º da Decisão EUROJUST e no n.º 4 do artigo 6.º da Convenção elaborada pelo Conselho em conformidade com o artigo 34.º do Tratado da União Europeia, relativa ao auxílio judiciário mútuo em matéria penal entre os Estados membros da União Europeia, de 29 de Maio de 2000.
+2 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 20/2014 - Diário da República n.º 74/2014, Série I de 2014-04-15](https://diariodarepublica.pt/dr/detalhe/lei/20-2014-25344018), em vigor a partir de 2014-04-16

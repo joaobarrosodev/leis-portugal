@@ -1,13 +1,11 @@
 ###### Artigo 5.º — Pedidos formulados pela EUROJUST quando actue por intermédio do membro nacional
 
-1 - Os pedidos a que se refere a alínea a) do artigo 6.º da Decisão EUROJUST são transmitidos:
+1 - Os pedidos a que se refere a alínea a) do n.º 1 do artigo 6.º da Decisão EUROJUST são transmitidos aos departamentos ou serviços do Ministério Público que forem competentes para a investigação dos crimes em causa.
 
-a) Ao Departamento Central de Investigação e Acção Penal e aos Departamentos de Acção e Investigação Penal nas sedes dos distritos judiciais, relativamente aos crimes da sua competência;
+2 - O magistrado do Ministério Público competente no departamento ou serviço a que alude o número anterior informa o membro nacional da sua decisão, justificando os casos de recusa.
 
-b) Às procuradorias-gerais distritais, nos restantes casos.
+3 - As decisões referidas no número anterior são transmitidas à EUROJUST através do membro nacional, devendo ser indicadas as razões da não aceitação do pedido.
 
-2 - Os órgãos e serviços a que se refere o número anterior informam o membro nacional da sua decisão.
+4 - A informação a que se refere a alínea b) do n.º 1 do artigo 6.º da Decisão EUROJUST é transmitida pelo membro nacional às autoridades judiciárias competentes.
 
-3 - A informação a que se refere a alínea b) do artigo 6.º da Decisão EUROJUST é transmitida aos órgãos e serviços referidos no n.º 1 ou ao Ministério Público competente, consoante os casos.
-
-4 - As cartas rogatórias e demais pedidos de auxílio judiciário mútuo a que se refere a alínea g) do artigo 6.º da Decisão EUROJUST são transmitidos directamente através do membro nacional da EUROJUST.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 20/2014 - Diário da República n.º 74/2014, Série I de 2014-04-15](https://diariodarepublica.pt/dr/detalhe/lei/20-2014-25344018), em vigor a partir de 2014-04-16

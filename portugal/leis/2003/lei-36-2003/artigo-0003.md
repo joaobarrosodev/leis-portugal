@@ -1,15 +1,17 @@
-###### Artigo 3.º — Nomeação e estatuto
+###### Artigo 3.º — Nomeação e local de trabalho do membro nacional, adjuntos e assistentes
 
-1 - O cargo de membro nacional da EUROJUST é exercido, em comissão de serviço, por um procurador-geral-adjunto.
+1 - O cargo de membro nacional da EUROJUST é exercido por um magistrado do Ministério Público, nomeado por despacho dos membros do Governo responsáveis pelas áreas dos negócios estrangeiros e da justiça, propondo o Procurador-Geral da República três magistrados do Ministério Público.
 
-2 - O membro nacional da EUROJUST é nomeado por despacho conjunto dos Ministros dos Negócios Estrangeiros e da Justiça, sob proposta do Procurador-Geral da República, ouvido o Conselho Superior do Ministério Público.
+2 - Os cargos de adjunto e assistente do membro nacional são exercidos por magistrados do Ministério Público, nomeados por despacho dos membros do Governo responsáveis pelas áreas dos negócios estrangeiros e da justiça, mediante proposta do membro nacional.
 
-3 - O adjunto e os assistentes do membro nacional são designados, em comissão de serviço, de entre magistrados do Ministério Público e licenciados em Direito, mediante proposta do membro nacional, devendo a escolha recair preferencialmente sobre os primeiros. É correspondentemente aplicável o disposto nos números anteriores.
+3 - Os mandatos do membro nacional, dos adjuntos e dos assistentes são exercidos em comissão de serviço, têm a duração de quatro anos, renováveis por idênticos períodos, e não determinam abertura de vaga no lugar de origem ou naquele para o qual, entretanto, o titular tenha sido nomeado.
 
-4 - Ao membro nacional e aos magistrados que o coadjuvam é aplicável o disposto no n.º 3 do artigo 139.º do Estatuto do Ministério Público.
+4 - O Conselho Superior do Ministério Público apenas pode recusar a autorização para os cargos de membro nacional da EUROJUST, de adjunto e de assistente, quando se verificar impedimento legal para o exercício dos respetivos cargos.
 
-5 - O disposto nos números anteriores, incluindo a fixação da remuneração do membro nacional, do adjunto e dos assistentes, e os demais aspectos relativos ao seu estatuto, é regulamentado em diploma próprio, tendo em consideração a natureza da EUROJUST e o acordo relativo à sede, celebrado entre a EUROJUST e o Estado membro de acolhimento.
+5 - O membro nacional tem o seu local de trabalho na sede da EUROJUST e os adjuntos e assistentes em território nacional ou na sede da EUROJUST, de acordo com as necessidades do serviço e o disposto na alínea b) do n.º 2 do artigo 2.º da Decisão EUROJUST.
 
-6 - O adjunto do membro nacional tem o seu local de trabalho em território nacional ou na sede da EUROJUST, de acordo com as necessidades do serviço.
+6 - As nomeações do membro nacional, dos adjuntos e dos assistentes são notificadas à EUROJUST e ao Secretariado-Geral do Conselho.
 
-7 - É subsidiariamente aplicável o disposto no Estatuto do Ministério Público, nomeadamente em matéria de incompatibilidades, deveres e direitos.
+7 - O membro nacional não pode ser afastado do cargo antes do final do mandato sem notificação prévia ao Conselho da União Europeia com indicação das razões que determinaram o afastamento.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 20/2014 - Diário da República n.º 74/2014, Série I de 2014-04-15](https://diariodarepublica.pt/dr/detalhe/lei/20-2014-25344018), em vigor a partir de 2014-04-16
