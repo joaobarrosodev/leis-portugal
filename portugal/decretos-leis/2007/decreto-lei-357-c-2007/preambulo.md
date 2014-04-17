@@ -19,7 +19,3 @@ Finalmente, importa enfatizar a criação de um tipo legal vocacionado especific
 Assim:
 
 No uso da autorização legislativa concedida pela Lei n.º 25/2007, de 18 de Julho, e nos termos das alíneas a) e b) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
-
-> Alterado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 18/2013 - Diário da República n.º 26/2013, Série I de 2013-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2013-258114), em vigor a partir de 2013-02-07
-
-> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 52/2010 - Diário da República n.º 102/2010, Série I de 2010-05-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2010-332702), em vigor a partir de 2010-05-27
