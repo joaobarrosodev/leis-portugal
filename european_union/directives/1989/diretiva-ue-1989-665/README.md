@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1989-12-30 | Directiva 89/665/CEE do Conselho, de 21 de Dezembro de 1989 |
 | 2008-01-09 | M1 e mais 1 ato |
+| 2014-04-17 | DIRETIVA 2014/23/UE |

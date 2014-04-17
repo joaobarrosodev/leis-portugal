@@ -34,22 +34,10 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/7008d844-aa45-4936-9ce2-6b86202e14ea.0018.03/DOC_1#src.E0001)) JO n.º C 230 de 28.8.1987, p. 6, e JO n.º C 15 de 19.1.1989, p. 8.
+> ([^1^](http://publications.europa.eu/resource/cellar/a6982287-7298-4880-8b42-dfea5d008a8d.0015.02/DOC_2#src.E0001)) Diretiva 2014/24/UE do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, relativa aos contratos públicos (JO L 94 de 28.3.2014, p. 65).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/7008d844-aa45-4936-9ce2-6b86202e14ea.0018.03/DOC_1#src.E0002)) JO n.º C 167 de 27.6.1988, p. 77, e JO n.º C 323 de 27.12.1989.
+> ([^2^](http://publications.europa.eu/resource/cellar/a6982287-7298-4880-8b42-dfea5d008a8d.0015.02/DOC_2#src.E0002)) Diretiva 2014/23/UE do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, relativa à adjudicação de contratos de concessão (JO L 94 de 28.3.2014, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/7008d844-aa45-4936-9ce2-6b86202e14ea.0018.03/DOC_1#src.E0003)) JO n.º C 347 de 22.12.1987, p. 23.
+> ([^3^](http://publications.europa.eu/resource/cellar/a6982287-7298-4880-8b42-dfea5d008a8d.0015.02/DOC_2#src.E0003)) JO L 185 de 16.8.1971, p. 15. Decisão alterada pela Decisão 77/63/CEE (JO L 13 de 15.1.1977, p. 15).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/7008d844-aa45-4936-9ce2-6b86202e14ea.0018.03/DOC_1#src.E0004)) JO n.º L 185 de 16.8.1971, p. 5.
-
-> ([^5^](http://publications.europa.eu/resource/cellar/7008d844-aa45-4936-9ce2-6b86202e14ea.0018.03/DOC_1#src.E0005)) JO n.º L 210 de 21.7.1989, p. 1.
-
-> ([^6^](http://publications.europa.eu/resource/cellar/7008d844-aa45-4936-9ce2-6b86202e14ea.0018.03/DOC_1#src.E0006)) JO n.º L 13 de 15.1.1977, p. 1.
-
-> ([^7^](http://publications.europa.eu/resource/cellar/7008d844-aa45-4936-9ce2-6b86202e14ea.0018.03/DOC_1#src.E0007)) JO n.º L 127 de 20.5.1988, p. 1.
-
-> ([^8^](http://publications.europa.eu/resource/cellar/7008d844-aa45-4936-9ce2-6b86202e14ea.0018.03/DOC_1#src.E0008)) JO L 134 de 30.4.2004, p. 114. Directiva com a última redacção que lhe foi dada pela Directiva 2006/97/CE do Conselho (JO L 363 de 20.12.2006, p. 107).
-
-> ([^9^](http://publications.europa.eu/resource/cellar/7008d844-aa45-4936-9ce2-6b86202e14ea.0018.03/DOC_1#src.E0009)) JO L 185 de 16.8.1971, p. 15. Decisão alterada pela Decisão 77/63/CEE (JO L 13 de 15.1.1977, p. 15).
-
-> ([^10^](http://publications.europa.eu/resource/cellar/7008d844-aa45-4936-9ce2-6b86202e14ea.0018.03/DOC_1#src.E0010)) JO L 184 de 17.7.1999, p. 23. Decisão alterada pela Decisão 2006/512/CE (JO L 200 de 22.7.2006, p. 11).
+> ([^4^](http://publications.europa.eu/resource/cellar/a6982287-7298-4880-8b42-dfea5d008a8d.0015.02/DOC_2#src.E0004)) JO L 184 de 17.7.1999, p. 23. Decisão alterada pela Decisão 2006/512/CE (JO L 200 de 22.7.2006, p. 11).

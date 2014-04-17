@@ -1,10 +1,12 @@
 ###### Artigo 3.º — Mecanismo de correcção
 
-1. A Comissão pode recorrer ao procedimento previsto nos n.^os^ 2 a 5 caso, antes de um contrato ser celebrado, considere que foi cometida uma violação grave do direito comunitário em matéria de contratos públicos no decurso de um procedimento de adjudicação de contratos abrangido pela Directiva 2004/18/CE.
+1. A Comissão pode recorrer ao procedimento previsto nos n.^os^ 2 a 5 caso, antes de um contrato ser celebrado, considere que foi cometida uma violação grave do direito da União em matéria de contratos públicos no decurso de um procedimento de adjudicação de contratos abrangido pela Diretiva 2014/24/UE ou pela Diretiva 2014/23/UE.
 
 2. A Comissão notifica o Estado-Membro em causa das razões pelas quais considera ter sido cometida uma violação grave e solicita a sua correcção através dos meios adequados.
 
-3. No prazo de 21 dias consecutivos a contar da recepção da notificação a que se refere o n.º 2, o Estado-Membro em causa deve comunicar à Comissão:
+3.
+
+No prazo de 21 dias consecutivos a contar da recepção da notificação a que se refere o n.º 2, o Estado-Membro em causa deve comunicar à Comissão:
 
 a) A confirmação de que a violação foi corrigida;
 
