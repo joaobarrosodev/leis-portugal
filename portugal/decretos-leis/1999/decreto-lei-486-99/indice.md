@@ -802,7 +802,7 @@
 
 [Artigo 259.º — Gestão de operações](anexo/artigo-0259.md)
 
-[Artigo 260.º — Minimização dos riscos](anexo/artigo-0260.md)
+[Artigo 260.º — Princípios gerais](anexo/artigo-0260.md)
 
 [Artigo 261.º — Margens e outras garantias](anexo/artigo-0261.md)
 
@@ -812,7 +812,7 @@
 
 [Artigo 264.º — Participantes](anexo/artigo-0264.md)
 
-[Artigo 265.º — Regras da contraparte central](anexo/artigo-0265.md)
+[Artigo 265.º — Registo de regras da contraparte central](anexo/artigo-0265.md)
 
 ### Capítulo II — Sistemas de liquidação
 

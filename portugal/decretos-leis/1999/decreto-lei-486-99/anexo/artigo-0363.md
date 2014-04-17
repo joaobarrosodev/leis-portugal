@@ -2,7 +2,7 @@
 
 1 - Estão sujeitas à supervisão prudencial da CMVM:
 
-a) As entidades gestoras de mercados regulamentados, de sistemas de negociação multilateral, de sistemas de liquidação, de câmara de compensação, de contraparte central e de sistemas centralizados de valores mobiliários;
+a) As entidades gestoras de mercados regulamentados, de sistemas de negociação multilateral, de sistemas de liquidação, de câmara de compensação, de sistemas centralizados de valores mobiliários e as contrapartes centrais;
 
 b) As instituições de investimento colectivo;
 
@@ -19,6 +19,8 @@ c) Controlo da idoneidade dos titulares dos órgãos de gestão, das pessoas que
 3 - Para efeitos do disposto no número anterior, as entidades referidas no n.º 1 são obrigadas a prestar à CMVM as informações que esta considere necessárias à verificação, nomeadamente, do seu grau de liquidez e de solvabilidade, dos riscos em que incorrem, incluindo o nível de exposição a diferentes tipos de instrumentos financeiros, das práticas de gestão e controlo dos riscos a que estão ou possam vir a estar sujeitas e das metodologias adoptadas na avaliação dos seus activos, em particular daqueles que não sejam transaccionados em mercados de elevada liquidez e transparência.
 
 4 - A CMVM, através de regulamento, concretiza o disposto nos números anteriores.
+
+> Alterado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 40/2014 - Diário da República n.º 54/2014, Série I de 2014-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2014-571934), em vigor a partir de 2014-04-17, produz efeitos a partir de 2014-04-17
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 211-A/2008 - Diário da República n.º 213/2008, Suplemento n.º 1, Série I de 2008-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/211-a-2008-626446), em vigor a partir de 2008-10-12
 

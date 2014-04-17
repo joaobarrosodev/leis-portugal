@@ -6,7 +6,7 @@ a) Banco de Portugal e Instituto de Seguros de Portugal;
 
 b) Entidades gestoras de mercados regulamentados e de sistemas de negociação multilateral;
 
-c) Entidades gestoras de sistemas de liquidação, de câmara de compensação, de contraparte central e de sistemas centralizados de valores mobiliários;
+c) Entidades gestoras de sistemas de liquidação, de câmara de compensação, de sistemas centralizados de valores mobiliários e contrapartes centrais;
 
 d) Autoridades intervenientes em processos de falência, de recuperação de empresa ou de saneamento das entidades referidas nas alíneas a) e b) do n.º 1 do artigo 359.º;
 
@@ -25,6 +25,8 @@ c) O Banco Central Europeu e o Sistema Europeu de Bancos Centrais;
 d) As autoridades de supervisão dos Estados membros da União Europeia ou as entidades que aí exerçam funções equivalentes às referidas no número anterior.
 
 3 - A CMVM pode ainda trocar informações com as autoridades de supervisão de Estados que não sejam membros da Comunidade Europeia e com as entidades que aí exerçam funções equivalentes às referidas no n.º 1, se, e na medida em que, for necessário para a supervisão dos mercados de instrumentos financeiros e para a supervisão, em base individual ou consolidada, de intermediários financeiros.
+
+> Alterado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 40/2014 - Diário da República n.º 54/2014, Série I de 2014-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2014-571934), em vigor a partir de 2014-04-17, produz efeitos a partir de 2014-04-17
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 18/2013 - Diário da República n.º 26/2013, Série I de 2013-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2013-258114), em vigor a partir de 2013-02-07, produz efeitos a partir de 2013-02-07
 

@@ -14,13 +14,15 @@ c) Entre (euro) 2500 e (euro) 500 000, quando sejam qualificadas como menos grav
 
 a) Instrumentos financeiros, ofertas públicas relativas a valores mobiliários, formas organizadas de negociação de instrumentos financeiros, sistemas de liquidação e compensação, contraparte central, intermediação financeira, sociedades de titularização de créditos, sociedades de capital de risco, fundos de capital de risco ou entidades legalmente habilitadas a administrar fundos de capital de risco, contratos de seguro ligados a fundos de investimento, contratos de adesão individual a fundos de pensões abertos e regime da informação e de publicidade relativa a qualquer destas matérias;
 
-b) Entidades gestoras de mercados regulamentados, de sistemas de negociação multilateral, de sistemas de liquidação, de câmara de compensação, de contraparte central, de sistemas centralizados de valores mobiliários ou sociedades gestoras de participações sociais nestas entidades.
+b) Entidades gestoras de mercados regulamentados, de sistemas de negociação multilateral, de sistemas de liquidação, de câmara de compensação, de sistemas centralizados de valores mobiliários, contrapartes centrais ou sociedades gestoras de participações sociais nestas entidades.
 
 4 - Se a lei ou o regulamento exigirem que dever seja cumprido num determinado prazo considera-se que existe incumprimento logo que o prazo fixado tenha sido ultrapassado.
 
 5 - Considera-se como não divulgada a informação cuja divulgação não tenha sido efectuada através dos meios adequados.
 
 6 - Sempre que uma lei ou um regulamento da CMVM alterar as condições ou termos de cumprimento de um dever constante de lei ou regulamento anterior, aplica-se a lei antiga aos factos ocorridos no âmbito da sua vigência e a lei nova aos factos posteriores, salvo se perante a identidade do facto houver lugar à aplicação do regime concretamente mais favorável.
+
+> Alterado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 40/2014 - Diário da República n.º 54/2014, Série I de 2014-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2014-571934), em vigor a partir de 2014-04-17, produz efeitos a partir de 2014-04-17
 
 > Alterado pelo/a Artigo 7.º do/a [Lei n.º 28/2009 - Diário da República n.º 117/2009, Série I de 2009-06-19](https://diariodarepublica.pt/dr/detalhe/lei/28-2009-494791), em vigor a partir de 2009-06-20
 

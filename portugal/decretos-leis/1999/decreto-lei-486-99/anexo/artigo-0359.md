@@ -2,7 +2,7 @@
 
 1 - No âmbito das actividades relativas a instrumentos financeiros, estão sujeitas à supervisão da CMVM, sem prejuízo das competências atribuídas a outras autoridades, as seguintes entidades:
 
-a) Entidades gestoras de mercados regulamentados, de sistemas de negociação multilateral, de sistemas de liquidação, de câmara de compensação ou contraparte central e de sistemas centralizados de valores mobiliários;
+a) Entidades gestoras de mercados regulamentados, de sistemas de negociação multilateral, de sistemas de liquidação, de câmara de compensação, de sistemas centralizados de valores mobiliários e contrapartes centrais;
 
 b) Intermediários financeiros e consultores para investimento;
 
@@ -27,6 +27,8 @@ k) Outras pessoas que exerçam, a título principal ou acessório, actividades r
 2 - As pessoas ou entidades que exerçam actividades de carácter transnacional ficam sujeitas à supervisão da CMVM sempre que essas actividades tenham alguma conexão relevante com mercados regulamentados, sistemas de negociação multilateral, operações ou instrumentos financeiros sujeitos à lei portuguesa.
 
 3 - As entidades sujeitas à supervisão da CMVM devem prestar-lhe toda a colaboração solicitada.
+
+> Alterado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 40/2014 - Diário da República n.º 54/2014, Série I de 2014-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2014-571934), em vigor a partir de 2014-04-17, produz efeitos a partir de 2014-04-17
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 18/2013 - Diário da República n.º 26/2013, Série I de 2013-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2013-258114), em vigor a partir de 2013-02-07, produz efeitos a partir de 2013-02-07
 

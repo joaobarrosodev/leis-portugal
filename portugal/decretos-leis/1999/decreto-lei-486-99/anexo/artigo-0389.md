@@ -14,7 +14,7 @@ c) A prestação de informação à CMVM que não seja completa, verdadeira, act
 
 a) Prática de factos referidos nos números anteriores, se os valores mobiliários ou os instrumentos financeiros a que a informação respeita não forem negociados em mercado regulamentado e se a operação tiver valor igual ou inferior ao limite máximo da coima prevista para as contra-ordenações graves;
 
-b) Envio às entidades gestoras de mercados regulamentados, de sistemas de negociação multilateral, de sistemas de liquidação, de câmara de compensação, de contraparte central e de sistemas centralizados de valores mobiliários de informação que não seja completa, verdadeira, actual, clara, objectiva e lícita;
+b) Envio às entidades gestoras de mercados regulamentados, de sistemas de negociação multilateral, de sistemas de liquidação, de câmara de compensação, de sistemas centralizados de valores mobiliários e às contrapartes centrais de informação que não seja completa, verdadeira, atual, clara, objetiva e lícita;
 
 c) Falta de envio, total ou parcial, de documentos ou de informações às entidades gestoras de mercados regulamentados;
 
@@ -33,6 +33,8 @@ b) Aprovação pela CMVM, quando exigida;
 c) Referência ao prospecto;
 
 d) Divulgação prévia de prospecto preliminar, em caso de recolha de intenções de investimento.
+
+> Alterado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 40/2014 - Diário da República n.º 54/2014, Série I de 2014-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2014-571934), em vigor a partir de 2014-04-17, produz efeitos a partir de 2014-04-17
 
 > Alterado pelo/a Artigo 7.º do/a [Lei n.º 28/2009 - Diário da República n.º 117/2009, Série I de 2009-06-19](https://diariodarepublica.pt/dr/detalhe/lei/28-2009-494791), em vigor a partir de 2009-06-20
 

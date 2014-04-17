@@ -12,7 +12,7 @@ c) Determinar que as pessoas responsáveis pelos locais onde se proceda à instr
 
 d) Requerer a colaboração de outras pessoas ou entidades, incluindo autoridades policiais, quando tal se mostre necessário ou conveniente ao exercício das suas funções, designadamente em caso de resistência a esse exercício ou em razão da especialidade técnica das matérias em causa;
 
-e) Substituir-se às entidades gestoras de mercados regulamentados, de sistemas de negociação multilateral, de sistemas de liquidação, de câmara de compensação, de contraparte central e de sistemas centralizados de valores mobiliários quando estas não adoptem as medidas necessárias à regularização de situações anómalas que ponham em causa o regular funcionamento do mercado, da actividade exercida ou os interesses dos investidores;
+e) Substituir-se às entidades gestoras de mercados regulamentados, de sistemas de negociação multilateral, de sistemas de liquidação, de câmara de compensação, de sistemas centralizados de valores mobiliários e às contrapartes centrais quando estas não adotem as medidas necessárias à regularização de situações anómalas que ponham em causa o regular funcionamento do mercado, da atividade exercida ou os interesses dos investidores;
 
 f) Substituir-se às entidades supervisionadas no cumprimento de deveres de informação.
 
@@ -21,6 +21,8 @@ g) Divulgar publicamente o facto de um emitente não estar a observar os seus de
 3 - Nas situações previstas no n.º 1 e nas alíneas a), b) e c) do n.º 2, as pessoas singulares ou colectivas em causa ficam sujeitas ao dever de não revelar a clientes ou a terceiros o teor ou a ocorrência do acto praticado.
 
 4 - Nos recursos das decisões tomadas pela CMVM, no exercício dos poderes de supervisão, presume-se, até prova em contrário, que a suspensão da eficácia determina grave lesão do interesse público.
+
+> Alterado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 40/2014 - Diário da República n.º 54/2014, Série I de 2014-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2014-571934), em vigor a partir de 2014-04-17, produz efeitos a partir de 2014-04-17
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 

@@ -8,4 +8,8 @@
 
 4 - Se os instrumentos financeiros objecto de garantia nos termos do presente artigo estiverem registados ou depositados em sistema centralizado situado ou a funcionar num Estado membro da Comunidade Europeia, a determinação dos direitos dos beneficiários da garantia rege-se pela legislação desse Estado membro, desde que a garantia tenha sido registada no mesmo sistema centralizado.
 
+5 - Se o operador do sistema de liquidação tiver constituído garantias em favor de outro operador no quadro de um sistema interoperável, os direitos do operador do sistema que constituiu as garantias não são afetados por um eventual processo de insolvência relativo ao operador do sistema que as recebeu.
+
+> Alterado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 40/2014 - Diário da República n.º 54/2014, Série I de 2014-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2014-571934), em vigor a partir de 2014-04-17, produz efeitos a partir de 2014-04-17
+
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01

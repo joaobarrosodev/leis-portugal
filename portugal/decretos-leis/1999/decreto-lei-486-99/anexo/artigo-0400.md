@@ -4,9 +4,11 @@ A violação de deveres não referidos nos artigos anteriores mas consagrados ne
 
 a) Contraordenação menos grave;
 
-b) Contraordenação grave, quando o agente seja intermediário financeiro ou qualquer das entidades gestoras a que se refere a alínea b) do n.º 3 do artigo 388.º, no exercício das respetivas atividades;
+b) Contraordenação grave, quando o agente seja intermediário financeiro ou qualquer das entidades a que se refere a alínea b) do n.º 3 do artigo 388.º, no exercício das respetivas atividades;
 
 c) Contra-ordenação muito grave, quando se trate de violação do dever de segredo sobre a actividade de supervisão da CMVM.
+
+> Alterado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 40/2014 - Diário da República n.º 54/2014, Série I de 2014-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2014-571934), em vigor a partir de 2014-04-17, produz efeitos a partir de 2014-04-17
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 18/2013 - Diário da República n.º 26/2013, Série I de 2013-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2013-258114), em vigor a partir de 2013-02-07, produz efeitos a partir de 2013-02-07
 

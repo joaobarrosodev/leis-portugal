@@ -1,12 +1,14 @@
 ###### Artigo 35.º — Constituição de fundos de garantia
 
-1 - As entidades gestoras de mercados regulamentados, de sistemas de negociação multilateral, de sistemas de liquidação, de câmara de compensação ou de contraparte central podem constituir ou promover a constituição de fundos de garantia.
+1 - As entidades gestoras de mercados regulamentados, de sistemas de negociação multilateral, de sistemas de liquidação e de câmara de compensação e as contrapartes centrais podem constituir ou promover a constituição de fundos de garantia.
 
 2 - Os fundos de garantia visam ressarcir os investidores não qualificados pelos danos sofridos em consequência da actuação de qualquer intermediário financeiro membro do mercado ou sistema, ou autorizado a receber e transmitir ordens para execução, e dos participantes naqueles sistemas.
 
 3 - A participação no fundo de garantia é facultativa, sem prejuízo do disposto no número seguinte.
 
 4 - As entidades gestoras referidas no n.º 1 podem deliberar que a participação no fundo por si constituído ou promovido seja obrigatória para os membros autorizados a executar ordens por conta de outrem e para os participantes nos sistemas.
+
+> Alterado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 40/2014 - Diário da República n.º 54/2014, Série I de 2014-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2014-571934), em vigor a partir de 2014-04-17, produz efeitos a partir de 2014-04-17
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 
