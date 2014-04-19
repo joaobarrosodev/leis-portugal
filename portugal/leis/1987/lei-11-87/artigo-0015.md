@@ -11,3 +11,5 @@
 5 - As espécies vegetais ameaçadas de extinção ou os exemplares botânicos isolados ou em grupo que, pelo seu potencial genético, porte, idade, raridade ou outra razão, o exijam serão objecto de protecção, a regulamentar em legislação especial.
 
 6 - O controle de colheita, o abate, a utilização e a comercialização de certas espécies vegetais e seus derivados, bem como a importação ou introdução de exemplares exóticos, serão objecto de legislação adequada.
+
+> Revogado pelo/a Artigo 24.º do/a [Lei n.º 19/2014 - Diário da República n.º 73/2014, Série I de 2014-04-14](https://diariodarepublica.pt/dr/detalhe/lei/19-2014-25344037), em vigor a partir de 2014-04-19

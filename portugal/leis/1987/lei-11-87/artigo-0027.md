@@ -39,3 +39,5 @@ q) A cartografia do ambiente e do território;
 r) A fixação de taxas a aplicar pela utilização de recursos naturais e componentes ambientais, bem como pela rejeição de efluentes.
 
 2 - Lei especial definirá as áreas e zonas de grande poluição onde se fará controle e se tomarão medidas permanentes que normalizem a qualidade do ambiente.
+
+> Revogado pelo/a Artigo 24.º do/a [Lei n.º 19/2014 - Diário da República n.º 73/2014, Série I de 2014-04-14](https://diariodarepublica.pt/dr/detalhe/lei/19-2014-25344037), em vigor a partir de 2014-04-19

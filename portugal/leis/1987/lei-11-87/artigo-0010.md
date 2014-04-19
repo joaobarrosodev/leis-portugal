@@ -31,3 +31,5 @@ e) As fábricas e estabelecimentos que evacuem águas degradadas directamente pa
 5 - Os organismos estatais que, de acordo com a lei, autorizam o funcionamento de empresas construídas sobre as águas e suas zonas de protecção só autorizarão a entrada em exploração e funcionamento destas empresas desde que se constate o respeito pelas normas legais concernentes à protecção das águas.
 
 6 - Os organismos responsáveis devem impor às fábricas e estabelecimentos que utilizam águas a sua descarga a jusante da captação depois de convenientemente tratadas.
+
+> Revogado pelo/a Artigo 24.º do/a [Lei n.º 19/2014 - Diário da República n.º 73/2014, Série I de 2014-04-14](https://diariodarepublica.pt/dr/detalhe/lei/19-2014-25344037), em vigor a partir de 2014-04-19

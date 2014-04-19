@@ -4,6 +4,8 @@
 
 ### Capítulo I — Princípios e objectivos
 
+> Revogado pelo/a Artigo 24.º do/a [Lei n.º 19/2014 - Diário da República n.º 73/2014, Série I de 2014-04-14](https://diariodarepublica.pt/dr/detalhe/lei/19-2014-25344037), em vigor a partir de 2014-04-19
+
 [Artigo 1.º — Âmbito](artigo-0001.md)
 
 [Artigo 2.º — Princípio geral](artigo-0002.md)
@@ -15,6 +17,8 @@
 [Artigo 5.º — Conceitos e definições](artigo-0005.md)
 
 ### Capítulo II — Componentes ambientais naturais
+
+> Revogado pelo/a Artigo 24.º do/a [Lei n.º 19/2014 - Diário da República n.º 73/2014, Série I de 2014-04-14](https://diariodarepublica.pt/dr/detalhe/lei/19-2014-25344037), em vigor a partir de 2014-04-19
 
 [Artigo 6.º — Componentes ambientais naturais](artigo-0006.md)
 
@@ -40,6 +44,8 @@
 
 ### Capítulo III — Componentes ambientais humanos
 
+> Revogado pelo/a Artigo 24.º do/a [Lei n.º 19/2014 - Diário da República n.º 73/2014, Série I de 2014-04-14](https://diariodarepublica.pt/dr/detalhe/lei/19-2014-25344037), em vigor a partir de 2014-04-19
+
 [Artigo 17.º — Componentes ambientais humanos](artigo-0017.md)
 
 [Artigo 18.º — Paisagem](artigo-0018.md)
@@ -62,6 +68,8 @@
 
 ### Capítulo IV — Instrumentos da política de ambiente
 
+> Revogado pelo/a Artigo 24.º do/a [Lei n.º 19/2014 - Diário da República n.º 73/2014, Série I de 2014-04-14](https://diariodarepublica.pt/dr/detalhe/lei/19-2014-25344037), em vigor a partir de 2014-04-19
+
 [Artigo 27.º — Instrumentos](artigo-0027.md)
 
 [Artigo 28.º — Conservação da Natureza](artigo-0028.md)
@@ -76,6 +84,8 @@
 
 ### Capítulo V — Licenciamento e situações de emergência
 
+> Revogado pelo/a Artigo 24.º do/a [Lei n.º 19/2014 - Diário da República n.º 73/2014, Série I de 2014-04-14](https://diariodarepublica.pt/dr/detalhe/lei/19-2014-25344037), em vigor a partir de 2014-04-19
+
 [Artigo 33.º — Licenciamento](artigo-0033.md)
 
 [Artigo 34.º — Declaração de zonas críticas e situações de emergência](artigo-0034.md)
@@ -86,6 +96,8 @@
 
 ### Capítulo VI — Organismos responsáveis
 
+> Revogado pelo/a Artigo 24.º do/a [Lei n.º 19/2014 - Diário da República n.º 73/2014, Série I de 2014-04-14](https://diariodarepublica.pt/dr/detalhe/lei/19-2014-25344037), em vigor a partir de 2014-04-19
+
 [Artigo 37.º — Competência do Governo e da administração regional e local](artigo-0037.md)
 
 [Artigo 38.º — Organismos responsáveis pela aplicação da presente lei](artigo-0038.md)
@@ -93,6 +105,8 @@
 [Artigo 39.º — Instituto Nacional do Ambiente](artigo-0039.md)
 
 ### Capítulo VII — Direitos e deveres dos cidadãos
+
+> Revogado pelo/a Artigo 24.º do/a [Lei n.º 19/2014 - Diário da República n.º 73/2014, Série I de 2014-04-14](https://diariodarepublica.pt/dr/detalhe/lei/19-2014-25344037), em vigor a partir de 2014-04-19
 
 [Artigo 40.º — Direitos e deveres dos cidadãos](artigo-0040.md)
 
@@ -106,6 +120,8 @@
 
 ### Capítulo VIII — Penalizações
 
+> Revogado pelo/a Artigo 24.º do/a [Lei n.º 19/2014 - Diário da República n.º 73/2014, Série I de 2014-04-14](https://diariodarepublica.pt/dr/detalhe/lei/19-2014-25344037), em vigor a partir de 2014-04-19
+
 [Artigo 45.º — Tutela judicial](artigo-0045.md)
 
 [Artigo 46.º — Crimes contra o ambiente](artigo-0046.md)
@@ -115,6 +131,8 @@
 [Artigo 48.º — Obrigatoriedade de remoção das causas da infracção e da reconstituição da situação anterior](artigo-0048.md)
 
 ### Capítulo IX — Disposições finais
+
+> Revogado pelo/a Artigo 24.º do/a [Lei n.º 19/2014 - Diário da República n.º 73/2014, Série I de 2014-04-14](https://diariodarepublica.pt/dr/detalhe/lei/19-2014-25344037), em vigor a partir de 2014-04-19
 
 [Artigo 49.º — Relatório e livro branco sobre o ambiente](artigo-0049.md)
 

@@ -9,3 +9,5 @@
 4 - Os cidadãos directamente ameaçados ou lesados no seu direito a um ambiente de vida humana sadio e ecologicamente equilibrado podem pedir, nos termos gerais de direito, a cessação das causas de violação e a respectiva indemnização.
 
 5 - Sem prejuízo do disposto nos números anteriores, é reconhecido às autarquias e aos cidadãos que sejam afectados pelo exercício de actividades susceptíveis de prejudicarem a utilização dos recursos do ambiente o direito às compensações por parte das entidades responsáveis pelos prejuízos causados.
+
+> Revogado pelo/a Artigo 24.º do/a [Lei n.º 19/2014 - Diário da República n.º 73/2014, Série I de 2014-04-14](https://diariodarepublica.pt/dr/detalhe/lei/19-2014-25344037), em vigor a partir de 2014-04-19

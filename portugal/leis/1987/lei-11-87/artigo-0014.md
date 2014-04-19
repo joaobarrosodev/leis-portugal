@@ -19,3 +19,5 @@ c) Exploração racional das nascentes de águas minerais e termais e determina�
 d) Adopção de medidas preventivas da degradação do ambiente resultante dos trabalhos de extracção de matéria-prima que possam pôr em perigo a estabilidade dos sistemas naturais e sociais;
 
 e) Recuperação obrigatória da paisagem quando da exploração do subsolo resulta alteração quer da topografia preexistente, quer de sistemas naturais notáveis ou importantes, com vista à integração harmoniosa da área sujeita à exploração na paisagem envolvente.
+
+> Revogado pelo/a Artigo 24.º do/a [Lei n.º 19/2014 - Diário da República n.º 73/2014, Série I de 2014-04-14](https://diariodarepublica.pt/dr/detalhe/lei/19-2014-25344037), em vigor a partir de 2014-04-19

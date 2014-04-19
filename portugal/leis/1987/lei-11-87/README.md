@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1987-04-07 | Lei n.º 11/87 |
 | 2003-02-19 | Lei n.º 13/2002 |
+| 2014-04-19 | Lei n.º 19/2014 |

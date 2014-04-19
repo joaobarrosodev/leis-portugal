@@ -17,3 +17,5 @@ c) Da aplicação de instrumentos fiscais e financeiros que incentivem a recicla
 5 - A descarga de resíduos e efluentes só pode ser efectuada em locais determinados para o efeito pelas entidades competentes e nas condições previstas na autorização concedida.
 
 6 - As autarquias locais, isoladamente ou em conjunto, poderão proceder à constituição de planos reguladores de descargas de resíduos e efluentes e sua recuperação paisagística.
+
+> Revogado pelo/a Artigo 24.º do/a [Lei n.º 19/2014 - Diário da República n.º 73/2014, Série I de 2014-04-14](https://diariodarepublica.pt/dr/detalhe/lei/19-2014-25344037), em vigor a partir de 2014-04-19

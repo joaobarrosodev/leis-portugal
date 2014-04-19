@@ -43,3 +43,5 @@ g) Dois representantes das universidades portuguesas que ministrem cursos no dom
 8 - O Instituto Nacional do Ambiente deverá ter delegações regionais.
 
 9 - O Governo, no prazo de 180 dias, estruturará a organização, funcionamento e competência, sob a forma de decreto-lei, do Instituto Nacional do Ambiente, na parte não prevista na presente lei, aprovará os respectivos quadros de pessoal e inscreverá no Orçamento do Estado as dotações necessárias ao seu funcionamento.
+
+> Revogado pelo/a Artigo 24.º do/a [Lei n.º 19/2014 - Diário da República n.º 73/2014, Série I de 2014-04-14](https://diariodarepublica.pt/dr/detalhe/lei/19-2014-25344037), em vigor a partir de 2014-04-19

@@ -17,3 +17,5 @@ f) Da procura do nível mais adequado de acção: implica que a execução das m
 g) De recuperação: devem ser tomadas medidas urgentes para limitar os processos degradativos nas áreas onde actualmente ocorrem e promover a recuperação desses áreas, tendo em conta os equilíbrios a estabelecer com as áreas limítrofes;
 
 h) Da responsabilização: aponta para a assunção pelos agentes das consequências, para terceiros, da sua acção, directa ou indirecta, sobre os recursos naturais.
+
+> Revogado pelo/a Artigo 24.º do/a [Lei n.º 19/2014 - Diário da República n.º 73/2014, Série I de 2014-04-14](https://diariodarepublica.pt/dr/detalhe/lei/19-2014-25344037), em vigor a partir de 2014-04-19

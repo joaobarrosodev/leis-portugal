@@ -23,3 +23,5 @@ g) Regulamentação e controle da utilização de substâncias que prejudiquem a
 h) Organização de lista ou listas de espécies animais e das biocenoses em que se integram, quando raras ou ameaçadas de extinção.
 
 4 - Os recursos animais, cinegéticos e piscícolas das águas interiores e da orla costeira marinha serão objecto de legislação especial que regulamente a sua valorização, fomento e usufruição, sendo prestada especial atenção ao material genético que venha a ser utilizado no desenvolvimento da silvicultura e da aquicultura.
+
+> Revogado pelo/a Artigo 24.º do/a [Lei n.º 19/2014 - Diário da República n.º 73/2014, Série I de 2014-04-14](https://diariodarepublica.pt/dr/detalhe/lei/19-2014-25344037), em vigor a partir de 2014-04-19
