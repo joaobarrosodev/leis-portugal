@@ -1,13 +1,13 @@
-###### Artigo 7.º — Capacidade de gestão patrimonial e financeira
+###### Artigo 7.º — Competências do conselho diretivo
 
-1 - A Fundação goza de autonomia financeira, devendo a sua acção estar subordinada às regras dos presentes Estatutos e da legislação aplicável.
+1 - Sem prejuízo das competências conferidas por lei ou que nele sejam delegadas ou subdelegadas, compete ao conselho diretivo, no âmbito da orientação e da gestão da FMB, F.P.:
 
-2 - A Fundação pode praticar todos os actos necessários à realização dos seus fins e à gestão do seu património, nos termos definidos nos presentes Estatutos.
+a) Definir a organização interna da FMB, F.P.;
 
-3 - O direito de usufruto sobre imóveis do Estado atribuído à Fundação é irrenunciável por parte desta.
+b) Proceder ao inventário anual do património a submeter ao fiscal único;
 
-4 - A Fundação não pode alienar ou onerar o direito de usufruto a que se refere a alínea a) do artigo 5.º
+2 - A FMB, F.P., é representada, designadamente, em juízo ou na prática de atos jurídicos, pelo presidente do conselho diretivo ou por mandatários especialmente designados.
 
-5 - Os investimentos da Fundação devem respeitar o critério da optimização da gestão do seu património, de acordo com os seus fins estatutários e, nomeadamente, com respeito pelas especificidades florestais existentes.
+3 - O conselho diretivo pode delegar competências em qualquer dos seus membros.
 
-6 - A Fundação pode fazer investimentos, negociar e contrair empréstimos, conceder garantias, bem como participar no capital de sociedades comerciais ou criar sociedades que sejam instrumento útil para a prossecução do objectivo de optimização da gestão do seu património, desde que necessárias ou úteis à prossecução dos seus fins estatutários, nos termos definidos nos presentes Estatutos.
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 58/2014 - Diário da República n.º 74/2014, Série I de 2014-04-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2014-25344019), em vigor a partir de 2014-04-20

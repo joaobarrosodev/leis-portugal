@@ -1,23 +1,5 @@
-###### Artigo 15.º — Composição do conselho geral
+###### Artigo 15.º — Despesas
 
-1 - O conselho geral é composto por 12 membros:
+Constituem despesas da FMB, F.P., as que resultem de encargos decorrentes da prossecução dos seus fins estatutários.
 
-a) Presidente do conselho de administração, que preside e tem voto de qualidade em caso de empate nas votações;
-
-b) Um membro designado pelo Ministério da Agricultura, do Desenvolvimento Rural e das Pescas;
-
-c) Um membro designado pelo Ministério da Economia e da Inovação;
-
-d) Um membro designado pelo Ministério das Finanças e da Administração Pública;
-
-e) Um membro designado pela Câmara Municipal da Mealhada;
-
-f) Um membro designado pelo Ministério da Cultura;
-
-g) Duas personalidades designadas pelo membro do Governo responsável pela área das florestas;
-
-h) Duas personalidades designadas pelo membro do Governo responsável pela área do turismo;
-
-i) Dois membros designados pelo conselho de fundadores.
-
-2 - No impedimento do presidente, este é substituído pelo membro do conselho geral que aquele tiver previamente designado.
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 58/2014 - Diário da República n.º 74/2014, Série I de 2014-04-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2014-25344019), em vigor a partir de 2014-04-20

@@ -1,31 +1,31 @@
-###### Artigo 10.º — Competência do conselho de administração
+###### Artigo 10.º — Conselho consultivo
 
-1 - Ao conselho de administração compete a gestão corrente da Fundação, dentro das linhas gerais definidas pelo conselho geral.
+1 - O conselho consultivo é o órgão de consulta, apoio e participação na definição das linhas gerais de atuação da FMB, F.P.
 
-2 - Compete designadamente ao conselho de administração:
+2 - O conselho consultivo tem a seguinte composição:
 
-a) Dirigir a actividade da Fundação em ordem à prossecução dos seus fins;
+a) Presidente do conselho diretivo, que preside e tem voto de qualidade em caso de empate nas votações;
 
-b) Definir a organização interna da Fundação;
+b) Um representante do membro do Governo responsável pela área das finanças;
 
-c) Preparar e aprovar os regulamentos necessários ao bom funcionamento da Fundação;
+c) Dois representantes do membro do Governo responsável pela área do turismo;
 
-d) Preparar e aprovar os planos de actividades e outros documentos que devam ser submetidos ao conselho geral;
+d) Dois representantes do membro do Governo responsável pela área das florestas;
 
-e) Preparar e aprovar o orçamento anual da Fundação a submeter ao conselho geral;
+e) Um representante do membro do Governo responsável pela área da cultura;
 
-f) Administrar o património da Fundação;
+f) Um representante da Câmara Municipal da Mealhada;
 
-g) Contrair empréstimos e conceder garantias;
+g) Um representante de cada pessoa singular ou coletiva, pública ou privada, que contribua ativamente para os fins da FMB, F.P.;
 
-h) Decidir sobre a atribuição de subsídios e as incorporações do património;
+h) Uma personalidade designada pela Universidade de Aveiro;
 
-i) Proceder ao inventário anual do património a submeter ao fiscal único;
+i) Uma personalidade designada pela Universidade de Coimbra.
 
-j) Preparar e aprovar o relatório e contas anuais para serem apreciados pelo fiscal único;
+3 - O presidente é substituído, nas suas faltas e impedimentos, pelo vogal do conselho diretivo.
 
-l) Representar a Fundação em juízo;
+4 - O vogal do conselho diretivo da FMB, F.P., tem assento no conselho consultivo, sem direito a voto.
 
-m) Celebrar protocolos com outras entidades, nos termos da alínea j) do n.º 2 do artigo 16.º dos presentes Estatutos.
+5 - O exercício de funções de membro do conselho consultivo não é remunerado, nem confere direito ao pagamento de despesas com as deslocações.
 
-3 - As deliberações do conselho de administração relativas à contracção de empréstimos e à concessão de garantias dependem de autorização prévia dos membros do Governo responsáveis pelas áreas das finanças e das florestas.
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 58/2014 - Diário da República n.º 74/2014, Série I de 2014-04-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2014-25344019), em vigor a partir de 2014-04-20

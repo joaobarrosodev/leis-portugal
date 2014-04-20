@@ -1,7 +1,9 @@
 ###### Artigo 5.º — Utilidade pública
 
-1 - À Fundação é reconhecida utilidade pública nos termos e para os efeitos do Decreto-Lei n.º 460/77, de 7 de Novembro, alterado pela Lei n.º 40/2007, de 24 de Agosto, e pelo Decreto-Lei n.º 391/2007, de 13 de Dezembro.
+1 - À FMB, F.P., é reconhecida utilidade pública nos termos e para os efeitos do Decreto-Lei n.º 460/77, de 7 de novembro, alterado pela Lei n.º 40/2007, de 24 de agosto, e pelo Decreto-Lei n.º 391/2007, de 13 de dezembro.
 
-2 - Os donativos concedidos à Fundação beneficiam do regime de benefícios fiscais que seja aplicável por disposição legal.
+2 - Os donativos concedidos à FMB, F.P., beneficiam do regime de benefícios fiscais que seja aplicável por disposição legal.
 
-3 - É concedido à Fundação o benefício da isenção do imposto municipal sobre as transmissões onerosas de imóveis (IMT) respeitante à transmissão do direito de usufruto previsto na alínea a) do artigo 5.º dos Estatutos publicados em anexo ao presente decreto-lei e que dele fazem parte integrante, sem dependência do reconhecimento previsto na alínea a) do n.º 7 do artigo 10.º do Código do Imposto Municipal sobre as Transmissões Onerosas de Imóveis.
+3 - [Revogado].
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 58/2014 - Diário da República n.º 74/2014, Série I de 2014-04-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2014-25344019), em vigor a partir de 2014-04-20

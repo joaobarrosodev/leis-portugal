@@ -1,9 +1,11 @@
-###### Artigo 5.º — Património
+###### Artigo 5.º — Órgãos
 
-O património da Fundação é constituído:
+São órgãos da FMB, F.P.:
 
-a) Pelo direito de usufruto constituído a favor da Fundação, pelo período de 30 anos, renováveis, sobre o património do Estado constante do anexo aos presentes Estatutos;
+a) O conselho diretivo;
 
-b) Por todos os contributos, em dinheiro ou em espécie, a título de dotação inicial, ordinários e extraordinários, que qualquer dos instituidores ou fundadores lhe concedam;
+b) O fiscal único;
 
-c) Pelos bens que a Fundação venha a adquirir por compra, doação, herança, legado ou por qualquer outro título.
+c) O conselho consultivo.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 58/2014 - Diário da República n.º 74/2014, Série I de 2014-04-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2014-25344019), em vigor a partir de 2014-04-20

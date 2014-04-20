@@ -1,25 +1,15 @@
-###### Artigo 6.º — Receitas
+###### Artigo 6.º — Composição e estatuto do conselho diretivo
 
-Constituem receitas da Fundação as provenientes de:
+1 - O conselho diretivo da FMB, F.P., é composto pelo presidente e por um vogal não executivo.
 
-a) As eventuais dotações anuais a atribuir pelo Estado e a inscrever no Orçamento do Estado pelo membro do Governo responsável pela área da agricultura, do desenvolvimento rural e das pescas;
+2 - O presidente do conselho diretivo é designado pela Câmara Municipal da Mealhada.
 
-b) Contribuições regulares ou extraordinárias que os fundadores, designadamente a Câmara Municipal da Mealhada, mecenas ou outras entidades lhe concedam;
+3 - O vogal não executivo é, por inerência, o presidente do conselho diretivo do Instituto da Conservação da Natureza e das Florestas, I.P., ou o membro do conselho diretivo deste instituto em que o presidente delegue.
 
-c) Alienação de bens imóveis do seu património privativo ou de direitos de que seja titular, desde que não afectos à prossecução do seu fim estatutário e após parecer favorável do conselho geral;
+4 - O mandato do presidente do conselho diretivo tem a duração de cinco anos, sendo renovável uma vez, por igual período.
 
-d) Actividades florestais, de turismo, culturais e desportivas;
+5 - O presidente do conselho diretivo exerce funções em regime de exclusividade, sendo remunerado de acordo com os montantes fixados para o cargo de direção superior de 1.º grau da Administração Pública.
 
-e) Direitos de que seja ou venha a ser detentora, designadamente no âmbito de contratos de gestão, cessão de exploração, arrendamento ou outros;
+6 - O vogal não executivo não é remunerado, nem aufere senhas de presença, sem prejuízo do direito ao pagamento de despesas com as deslocações, decorrentes das funções exercidas, nos termos previstos no regime jurídico do abono de ajudas de custo e transporte relativo às deslocações em serviço público da generalidade dos trabalhadores em funções públicas.
 
-f) Aplicações financeiras;
-
-g) Subscrições públicas;
-
-h) Venda de obras bibliográficas ou fonográficas, filmes, vídeos, CD-ROM, outros bens de consumo multimédia ou que utilizem tecnologias conhecidas ou ainda desconhecidas, diapositivos, postais, cartazes, gravuras, serigrafias, obras de arte ou reproduções, artigos de merchandising, bem como todo o tipo de produtos de sua produção ou de terceiros cuja venda esteja autorizada;
-
-i) Contrapartidas financeiras no âmbito de protocolos ou qualquer outro tipo de contratos com instituições nacionais ou estrangeiras;
-
-l) Prestação de serviços a terceiros;
-
-m) Quaisquer outros rendimentos ou valores que provenham da sua actividade ou que, por lei ou negócio jurídico, lhe devam pertencer.
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 58/2014 - Diário da República n.º 74/2014, Série I de 2014-04-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2014-25344019), em vigor a partir de 2014-04-20

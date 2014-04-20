@@ -1,5 +1,7 @@
-###### Artigo 18.º — Deliberações
+###### Artigo 18.º — Extinção
 
-1 - As decisões do conselho geral são tomadas por maioria absoluta dos votos, não se contando as abstenções.
+1 - A FMB, F.P., é instituída por tempo indeterminado.
 
-2 - No caso da alienação ou oneração de bens imóveis do património privativo da Fundação é necessária uma maioria de três quartos dos membros do conselho geral e parecer prévio vinculativo do conselho de fundadores para que a deliberação seja válida e produza efeitos.
+2 - A FMB, F.P., pode ser extinta nos termos aplicáveis à extinção de fundações públicas, revertendo o seu património para o Estado.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 58/2014 - Diário da República n.º 74/2014, Série I de 2014-04-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2014-25344019), em vigor a partir de 2014-04-20

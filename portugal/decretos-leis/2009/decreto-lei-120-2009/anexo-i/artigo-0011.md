@@ -1,19 +1,21 @@
-###### Artigo 11.º — Presidente do conselho de administração
+###### Artigo 11.º — Competências e funcionamento do conselho consultivo
 
-Compete ao presidente do conselho de administração:
+1 - Sem prejuízo das competências conferidas por lei, compete ao conselho consultivo:
 
-a) Zelar pelo correcto exercício das funções de serviço público delegadas na Fundação, pela execução das deliberações do conselho de administração, do conselho geral e do fiscal único;
+a) Pronunciar-se sobre as políticas gerais de funcionamento da FMB, F.P.;
 
-b) Submeter à avaliação dos membros do Governo responsáveis pelas áreas das finanças, das florestas e do turismo os assuntos que careçam da sua apreciação;
+b) Apreciar os relatórios de atividades que lhe sejam apresentados pelo conselho diretivo;
 
-c) Convocar reuniões conjuntas do conselho de administração, do conselho geral e do fiscal único sempre que julgar conveniente;
+c) Dar parecer sobre iniciativas específicas cujo projeto lhe seja apresentado para o efeito;
 
-d) Convocar, fixar a ordem de trabalhos e presidir ao conselho geral e exercer voto de qualidade em caso de empate nas votações;
+d) Dar parecer sobre as alterações aos Estatutos;
 
-e) Presidir ao conselho de administração, fixar a ordem de trabalhos, convocar e dirigir as reuniões do conselho de administração e exercer o voto de qualidade em caso de empate nas votações;
+e) Dar parecer sobre a organização interna da FMB, F.P.;
 
-f) Atribuir a cada membro do conselho de administração o pelouro, ou pelouros, que entenda competir-lhe;
+f) Dar parecer sobre a alienação ou oneração de bens imóveis que integrem o património privativo da FMB, F.P.;
 
-g) Representar a Fundação no plano nacional ou internacional;
+g) Dar parecer sobre os atos de gestão do património florestal da FMB, F.P.
 
-h) Desempenhar as demais competências que lhe são cometidas pelos presentes Estatutos.
+2 - No caso das alíneas f) e g) do número anterior, as deliberações são tomadas por uma maioria de dois terços dos membros do conselho consultivo.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 58/2014 - Diário da República n.º 74/2014, Série I de 2014-04-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2014-25344019), em vigor a partir de 2014-04-20
