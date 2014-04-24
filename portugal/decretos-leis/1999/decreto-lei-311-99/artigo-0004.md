@@ -1,18 +1,24 @@
 ###### Artigo 4.º — Âmbito material
 
-1 - A imobilização total das embarcações acompanhada da impossibilidade do inscrito marítimo exercer a sua actividade, de que decorra ausência parcial ou total de retribuição, constitui fundamento da atribuição de uma compensação salarial, desde que aquela se deva a:
+1 - A imobilização total das embarcações acompanhada da impossibilidade do inscrito marítimo exercer a sua atividade, de que decorra ausência parcial ou total de retribuição, constitui fundamento da atribuição de uma compensação salarial, desde que aquela se deva a:
 
-a) Catástrofe natural e imprevisível que origine falta de segurança na barra ou no mar, atestada pela autoridade pela autoridade competente, implicando o condicionamento ou encerramento daquela durante, pelo menos, 5 dias consecutivos ou 10 dias interpolados, num período de 30 dias.
+a) Condições adversas que originem falta de segurança na barra ou no mar, atestada pela autoridade competente, implicando, designadamente, o condicionamento ou o encerramento da barra, ou a interdição de saída para o mar de embarcações de pesca que operam a partir de portos, portinhos, varadouros e praias durante mais de três dias consecutivos ou durante sete dias interpolados, num período de 30 dias;
 
-b) Interdição de pescar por razões excepcionais de preservação de recursos, motivos de saúde pública ou defesa do ambiente, desde que não repetitivas a com a duração mínima de oito dias consecutivos;
+b) Interdição de pescar por razões excecionais de preservação de recursos, motivos de saúde pública ou defesa do ambiente, desde que não repetitivas, com a duração mínima de oito dias consecutivos;
 
-c) Impossibilidade do exercício da faina ditada pelas condicionantes decorrentes do carácter migratório das espécies e pela especialização da frota exclusivamente nessa actividade, nos termos da fundamentação e limites previstos na regulamentação comunitária.
+c) Impossibilidade do exercício da faina ditada pelas condicionantes decorrentes do carácter migratório das espécies e pela especialização da frota exclusivamente nessa atividade, nos termos da fundamentação e limites previstos na regulamentação comunitária.
 
 2 - A prova da ausência total ou parcial de rendimentos é feita:
 
-a) No caso dos armadores, pescadores apeados e apanhadores, mediante emissão de declaração por parte da DOCAPESCA de que não houve quaisquer vendas no período de referência;
+a) No caso dos armadores, pescadores apeados e apanhadores, mediante emissão de declaração por parte da Docapesca - Portos e Lotas, S.A., doravante designada por Docapesca, de que não houve quaisquer vendas no período de referência;
 
-b) No caso dos pescadores - mediante emissão por parte do armador respectivo de declaração de que constem a indicação do período de ausência e a razão para o não pagamento.
+b) No caso de pescadores e demais trabalhadores, mediante emissão, por parte do empregador, de declaração de que constem a razão e o período de ausência, total ou parcial, de retribuição.
+
+3 - A candidatura ao pagamento da compensação salarial deve ser apresentada no prazo máximo de 12 meses, a contar da data em que ocorre a impossibilidade de exercício da pesca nos termos do n.º 1.
+
+4 - Na contagem dos prazos previstos no n.º 1, são considerados os sábados, domingos e feriados.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 61/2014 - Diário da República n.º 79/2014, Série I de 2014-04-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/61-2014-25344003), em vigor a partir de 2014-04-24
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 46/2010 - Diário da República n.º 89/2010, Série I de 2010-05-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2010-613967), em vigor a partir de 2010-05-08, produz efeitos a partir de 2009-12-01
 

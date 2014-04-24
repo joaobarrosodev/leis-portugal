@@ -2,7 +2,7 @@
 
 [Diploma](preambulo.md)
 
-[Artigo 1.º — Criação e natureza](artigo-0001.md)
+[Artigo 1.º — Criação, natureza e funcionamento](artigo-0001.md)
 
 [Artigo 2.º — Atribuição](artigo-0002.md)
 
