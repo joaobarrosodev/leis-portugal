@@ -1,6 +1,6 @@
 ###### Artigo 66.º — Confidencialidade
 
-1. O Regulamento (CE) n.º 1049/2001 do Parlamento Europeu e do Conselho, de 30 de maio de 2001, relativo ao acesso do público aos documentos do Parlamento Europeu, do Conselho e da Comissão ([^50^](http://publications.europa.eu/resource/cellar/ec8058e3-d4a8-48a7-8a11-3924b1f680bf.0019.03/DOC_1#E0050)) e as regras do Conselho de Administração da Agência, adotadas nos termos do artigo 118.º, n.º 3, do Regulamento (CE) n.º 1907/2006, são aplicáveis, para fins do presente regulamento, aos documentos que se encontrem na posse da Agência.
+1. O Regulamento (CE) n.º 1049/2001 do Parlamento Europeu e do Conselho, de 30 de maio de 2001, relativo ao acesso do público aos documentos do Parlamento Europeu, do Conselho e da Comissão ([^37^](http://publications.europa.eu/resource/cellar/440f20d5-fe14-11e3-831f-01aa75ed71a1.0015.02/DOC_3#E0037)) e as regras do Conselho de Administração da Agência, adotadas nos termos do artigo 118.º, n.º 3, do Regulamento (CE) n.º 1907/2006, são aplicáveis, para fins do presente regulamento, aos documentos que se encontrem na posse da Agência.
 
 2. A Agência e as autoridades competentes recusam o acesso às informações se a sua divulgação prejudicar a proteção dos interesses comerciais, da privacidade ou da segurança das pessoas em causa.
 
@@ -44,4 +44,4 @@ l) Procedimentos a seguir e medidas a tomar em caso de perdas ou fugas;
 
 m) Primeiros socorros e conselhos médicos a prestar em caso de danos pessoais.
 
-4. Uma pessoa que apresente à Agência ou a uma autoridade competente informações relativas a uma substância ativa ou a um produto biocida para fins do presente regulamento pode solicitar que as informações previstas no artigo 67.º, n.º 3, não sejam disponibilizadas, indicando as razões pelas quais a divulgação da informação poderia prejudicar os seus interesses comerciais ou os de qualquer outra parte interessada.
+4. Uma pessoa que apresente à Agência ou a uma autoridade competente informações relativas a uma substância ativa ou a um produto biocida para fins do presente regulamento pode solicitar que as informações previstas no artigo 67.º, n.^os^ 3 e 4, não sejam disponibilizadas, indicando as razões pelas quais a divulgação da informação poderia prejudicar os seus interesses comerciais ou os de qualquer outra parte interessada.

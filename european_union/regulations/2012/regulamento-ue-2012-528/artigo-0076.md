@@ -22,6 +22,8 @@ i) Notificar as decisões tomadas pela Agência;
 
 j) Especificar os formatos e pacotes de aplicações informáticas para a apresentação de informações à Agência;
 
-k) Prestar apoio e assistência aos Estados-Membros, a fim de evitar a avaliação paralela de pedidos relativos aos mesmos produtos biocidas ou a produtos biocidas semelhantes, tal como referido no artigo 29.º, n.º 4.
+k) Prestar apoio e assistência aos Estados-Membros, a fim de evitar a avaliação paralela de pedidos relativos aos mesmos produtos biocidas ou a produtos biocidas semelhantes, tal como referido no artigo 29.º, n.º 4;
+
+l) prestar apoio e assistência aos Estados-Membros no que diz respeito às atividades de controlo e de controlo do cumprimento.
 
 2. O Secretariado põe à disposição do público na Internet, gratuitamente, as informações identificadas no artigo 67.º, a menos que um pedido apresentado ao abrigo do artigo 66.º, n.º 4, seja considerado justificado. A Agência disponibiliza outras informações, mediante pedido, nos termos do artigo 66.º.

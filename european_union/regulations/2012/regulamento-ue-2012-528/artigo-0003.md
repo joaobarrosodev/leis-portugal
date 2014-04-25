@@ -48,13 +48,19 @@ q) «Tipo de produto» um dos tipos de produtos especificados no Anexo V;
 
 r) «Produto biocida único» um produto biocida que não apresenta variações intencionais da percentagem das substâncias ativas ou não ativas que contém;
 
-s) «Família de produtos biocidas» um grupo de produtos biocidas com utilizações semelhantes, cujas substâncias ativas tenham as mesmas especificações e cuja composição apresente variações especificadas que não afetam adversamente o nível de risco nem reduzem significativamente a eficácia dos produtos;
+s) «Família de produtos biocidas», um grupo de produtos biocidas com:
+
+i) utilizações semelhantes;
+
+ii) as mesmas substâncias ativas;
+
+iii) uma composição semelhante que apresente variações especificadas; e
+
+iv) níveis de risco e de eficácia semelhantes;
 
 t) «Carta de acesso» um documento original, assinado pelo proprietário dos dados ou pelo seu representante, em que declara que os dados podem ser utilizados, em benefício de terceiros, pelas autoridades competentes, pela Agência ou pela Comissão, para efeito do presente regulamento;
 
 u) «Género alimentício» e «alimento para animais» género alimentício, conforme definido no artigo 2.º do Regulamento (CE) n.º 178/2002, e alimento para animais, conforme definido no artigo 3.º, n.º 4, desse mesmo regulamento;
-
-v) «Adjuvante tecnológico» qualquer substância abrangida pela definição constante do artigo 3.º, n.º 2, alínea b), do Regulamento (CE) n.º 1333/2008 ou do artigo 2.º, n.º 2, alínea h), do Regulamento (CE) n.º 1831/2003;
 
 w) «Equivalência técnica» a semelhança, no que diz respeito à composição química e ao perfil de perigo, entre uma substância produzida a partir de uma fonte diferente, ou a partir da mesma fonte de referência, mas após alteração do processo e/ou local de fabrico, em comparação com a substância proveniente da fonte de referência que foi objeto da avaliação de risco inicial, como previsto no artigo 54.º;
 
@@ -78,7 +84,7 @@ a-C) «Alteração importante» uma alteração de uma autorização existente q
 
 a-D) «Grupos vulneráveis» pessoas para as quais é necessária especial atenção no contexto da avaliação dos efeitos agudos e crónicos dos produtos biocidas na saúde. Incluem-se neste grupo as grávidas e lactantes, os fetos, os lactentes e as crianças, os idosos e, quando sujeitos a elevada exposição aos produtos biocidas a longo prazo, os trabalhadores e os residentes;
 
-a-E) «Pequenas e médias empresas» ou «PME» pequenas e médias empresas, conforme definidas na Recomendação 2003/361/CE da Comissão, de 6 de maio de 2003, relativa à definição de micro, pequenas e médias empresas ([^40^](http://publications.europa.eu/resource/cellar/ec8058e3-d4a8-48a7-8a11-3924b1f680bf.0019.03/DOC_1#E0040)).
+a-E) «Pequenas e médias empresas» ou «PME» pequenas e médias empresas, conforme definidas na Recomendação 2003/361/CE da Comissão, de 6 de maio de 2003, relativa à definição de micro, pequenas e médias empresas ([^27^](http://publications.europa.eu/resource/cellar/440f20d5-fe14-11e3-831f-01aa75ed71a1.0015.02/DOC_3#E0027)).
 
 2. Para efeitos do presente regulamento, as definições constantes do artigo 3.º do Regulamento (CE) n.º 1907/2006 são aplicáveis aos seguintes termos:
 
@@ -92,6 +98,6 @@ d) Investigação e desenvolvimento orientados para produtos e processos;
 
 e) Investigação e desenvolvimento científicos.
 
-3. A pedido de um Estado-Membro, a Comissão pode decidir, por meio de atos de execução, se uma substância é um nano material, tendo em conta, em particular, a Recomendação 2011/696/UE da Comissão, de 18 de outubro de 2011 sobre a definição de nano material ([^41^](http://publications.europa.eu/resource/cellar/ec8058e3-d4a8-48a7-8a11-3924b1f680bf.0019.03/DOC_1#E0041)), e se um determinado produto ou grupo de produtos é um produto biocida ou um artigo tratado, ou nenhum deles. Esses atos de execução são adotados pelo procedimento de exame a que se refere o artigo 82.º, n.º 3.
+3. A pedido de um Estado-Membro, a Comissão pode decidir, por meio de atos de execução, se uma substância é um nano material, tendo em conta, em particular, a Recomendação 2011/696/UE da Comissão, de 18 de outubro de 2011 sobre a definição de nano material ([^28^](http://publications.europa.eu/resource/cellar/440f20d5-fe14-11e3-831f-01aa75ed71a1.0015.02/DOC_3#E0028)), e se um determinado produto ou grupo de produtos é um produto biocida ou um artigo tratado, ou nenhum deles. Esses atos de execução são adotados pelo procedimento de exame a que se refere o artigo 82.º, n.º 3.
 
 4. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 83.º, a fim de adaptar a definição de nano material que figura no n.º 1, alínea z), do presente artigo ao progresso técnico e científico e tendo em conta a Recomendação 2011/696/UE.

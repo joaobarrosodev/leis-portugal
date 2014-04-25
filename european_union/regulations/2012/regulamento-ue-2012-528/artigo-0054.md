@@ -1,10 +1,10 @@
 ###### Artigo 54.º — Avaliação da equivalência técnica
 
-1. Caso seja necessário estabelecer a equivalência técnica de substâncias ativas, a pessoa que pretenda estabelecer a equivalência («requerente») apresenta um pedido à Agência e paga a taxa aplicável, nos termos do artigo 80.º, n.º 1.
+1. Caso seja necessário estabelecer a equivalência técnica de substâncias ativas, a pessoa que pretenda estabelecer a equivalência («requerente») apresenta um pedido à Agência.
 
 2. O requerente deve apresentar todos os dados de que a Agência necessita para avaliar a equivalência técnica.
 
-3. A Agência informa o requerente das taxas devidas por força do artigo 80.º, n.º 1, e indefere o pedido se o requerente não pagar as taxas no prazo de 30 dias. A Agência informa do facto o requerente e a autoridade competente de avaliação.
+3. A Agência informa o requerente das taxas devidas por força do artigo 80.º, n.º 1, e indefere o pedido se o requerente não pagar as taxas no prazo de 30 dias. A Agência informa do facto o requerente.
 
 4. Depois de dar ao requerente a oportunidade de apresentar observações, a Agência toma uma decisão no prazo de 90 dias a contar da receção do pedido, a que se refere o n.º 1, e transmite-a aos Estados-Membros e ao requerente.
 

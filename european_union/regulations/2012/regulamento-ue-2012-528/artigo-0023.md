@@ -4,7 +4,7 @@
 
 2. Os resultados da avaliação comparativa são enviados, sem demora, às autoridades competentes dos demais Estados-Membros e à Agência e, no caso da avaliação de um pedido de autorização da União, também à Comissão.
 
-3. A autoridade competente recetora ou, no caso de uma decisão relativa a um pedido de autorização da União, a Comissão proíbe ou restringe a disponibilização no mercado ou a utilização do produto biocida que contém uma substância ativa candidata a substituição caso a avaliação comparativa nos termos do Anexo VI (avaliação comparativa) demonstre que estão cumpridos os critérios seguintes:
+3. A autoridade competente recetora ou, no caso de uma decisão relativa a um pedido de autorização da União, a Comissão, proíbe ou restringe a disponibilização no mercado ou a utilização de um produto biocida que contenha uma substância ativa candidata a substituição, caso uma avaliação comparativa, efetuada de acordo com as notas técnicas de orientação referidas no artigo 24.º, demonstre que estão cumpridos os critérios seguintes:
 
 a) Para as utilizações especificadas no pedido, já existe outro produto biocida autorizado, ou um método não químico de controlo ou de prevenção, que globalmente apresenta um risco significativamente inferior para a saúde humana, para a saúde animal e para o ambiente, é suficientemente eficaz e não apresenta mais nenhumas desvantagens económicas ou práticas significativas;
 

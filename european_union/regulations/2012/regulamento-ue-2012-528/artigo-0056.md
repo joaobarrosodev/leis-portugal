@@ -1,6 +1,6 @@
 ###### Artigo 56.º — Investigação e desenvolvimento
 
-1. Não obstante o disposto no artigo 17.º, as experiências ou ensaios para fins de investigação ou de desenvolvimento que envolvam um produto biocida não autorizado ou uma substância ativa não aprovada exclusivamente destinada a utilização em produtos biocidas («experiências» ou «ensaios») só podem ser realizados nas condições estabelecidas no presente artigo.
+1. Não obstante o disposto no artigo 17.º, as experiências ou ensaios para fins de investigação científica ou investigação orientada para produtos e processos, ou de desenvolvimento, que envolvam um produto biocida não autorizado ou uma substância cativa não aprovada exclusivamente destinada a utilização em produtos biocidas («experiências» ou «ensaios») só podem ser realizados nas condições estabelecidas no presente artigo.
 
 As pessoas que realizem uma experiência ou ensaio devem elaborar e manter registos escritos que especifiquem a identidade do produto biocida ou da substância ativa, os dados constantes do rótulo, as quantidades fornecidas e os nomes e endereços dos destinatários do produto biocida ou da substância ativa, e elaborar um dossier que inclua todos os dados disponíveis sobre eventuais efeitos na saúde humana ou animal ou no ambiente. Devem ainda, se lhes for solicitado, disponibilizar essas informações à autoridade competente.
 

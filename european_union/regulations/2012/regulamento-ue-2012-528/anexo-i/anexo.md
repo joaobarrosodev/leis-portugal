@@ -19,10 +19,14 @@
 | Categoria 5 – Feromonas |  |  |  |
 | 222-226-0 | Oct-1-en3-ol |  |  |
 | Mistura | Feromona da traça da roupa |  |  |
-| Categoria 6 – Substâncias incluídas no Anexo I ou no Anexo IA da Diretiva 98/8/CE |  |  |  |
+| [▼M3](http://publications.europa.eu/resource/celex/32014R0334) |  |  |  |
+| Categoria 6 – Substâncias para as quais um Estado-Membro tenha validado um *dossier* da substância ativa, nos termos do artigo 7.º, n.º 3, do presente regulamento ou aceite esse *dossier*, nos termos do artigo 11.º, n.º 1, da Diretiva 98/8/CE |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32012R0528) |  |  |  |
 | 204-696-9 | Dióxido de carbono | Apenas para utilização em garrafas de gás prontas a usar, que funcionem conjuntamente com um dispositivo de armadilhagem |  |
 | 231-783-9 | Azoto (nitrogénio) | Apenas para utilização em quantidades limitadas em garrafas prontas a utilizar |  |
-| 250-753-6 | Acetato de (Z,E)-tetradeca 9,12-dienilo |  |  |
+| [▼C2](http://publications.europa.eu/resource/celex/32012R0528R%2808%29) |  |  |  |
+| Não disponível | Acetato de (9*Z*,12*E*)-tetradeca-9,12-dien-1-ilo |  | CAS: 30507-70-1 |
+| [▼B](http://publications.europa.eu/resource/celex/32012R0528) |  |  |  |
 | Categoria 7 – Outras |  |  |  |
 |  | Báculo vírus |  |  |
 | 215-108-5 | Bentonite |  |  |

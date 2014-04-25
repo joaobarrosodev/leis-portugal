@@ -2,7 +2,7 @@
 
 1. Os produtos biocidas que não sejam elegíveis para o processo de autorização simplificado, nos termos do artigo 25.º, só podem ser autorizados se estiverem preenchidas as seguintes condições:
 
-a) As substâncias ativas foram aprovadas para o tipo de produto em causa e estão preenchidas todas as condições especificadas para estas substâncias ativas;
+a) As substâncias ativas estão incluídas no anexo I ou foram aprovadas para o tipo de produto em causa e estão preenchidas todas as condições especificadas para estas substâncias ativas;
 
 b) Foi estabelecido, de acordo com os princípios comuns de avaliação de dossiers de produtos biocidas definidos no Anexo VI, que o produto biocida, quando utilizado de acordo com a autorização e tendo em conta os fatores referidos no n.º 2 do presente artigo, satisfaz os seguintes critérios:
 
@@ -26,7 +26,7 @@ c) É possível determinar, de acordo com os requisitos aplicáveis dos Anexos I
 
 d) As propriedades físicas e químicas do produto biocida foram determinadas e consideradas aceitáveis para uma utilização e transporte adequados do produto;
 
-e) Se for caso disso, foram estabelecidos limites máximos de resíduos para o géneros alimentícios e os alimentos para animais no que respeita às substâncias ativas contidas no produto biocida, nos termos do Regulamento (CEE) n.º 315/93 do Conselho, de 8 de fevereiro de 1993, que estabelece procedimentos comunitários para os contaminantes presentes nos géneros alimentícios ([^42^](http://publications.europa.eu/resource/cellar/ec8058e3-d4a8-48a7-8a11-3924b1f680bf.0019.03/DOC_1#E0042)), do Regulamento (CE) n.º 1935/2004 do Parlamento Europeu e do Conselho, de 27 de outubro de 2004, relativo aos materiais e objetos destinados a entrar em contacto com os alimentos ([^43^](http://publications.europa.eu/resource/cellar/ec8058e3-d4a8-48a7-8a11-3924b1f680bf.0019.03/DOC_1#E0043)), do Regulamento (CE) n.º 396/2005 do Parlamento Europeu e do Conselho, de 23 de fevereiro de 2005, relativo aos limites máximos de resíduos de pesticidas no interior e à superfície dos géneros alimentícios e dos alimentos para animais, de origem vegetal ou animal ([^44^](http://publications.europa.eu/resource/cellar/ec8058e3-d4a8-48a7-8a11-3924b1f680bf.0019.03/DOC_1#E0044)), do Regulamento (CE) n.º 470/2009 do Parlamento Europeu e do Conselho, de 6 de maio de 2009, que prevê procedimentos comunitários para o estabelecimento de limites máximos de resíduos de substâncias farmacologicamente ativas nos alimentos de origem animal ([^45^](http://publications.europa.eu/resource/cellar/ec8058e3-d4a8-48a7-8a11-3924b1f680bf.0019.03/DOC_1#E0045)) ou da Diretiva 2002/32/CE do Parlamento Europeu e do Conselho, de 7 de maio de 2002, relativa às substâncias indesejáveis nos alimentos para animais ([^46^](http://publications.europa.eu/resource/cellar/ec8058e3-d4a8-48a7-8a11-3924b1f680bf.0019.03/DOC_1#E0046)).
+e) se for caso disso, foram estabelecidos limites máximos de resíduos para o géneros alimentícios e os alimentos para animais no que respeita às substâncias ativas contidas num produto biocida, nos termos do Regulamento (CEE) n.º 315/93 do Conselho ([^29^](http://publications.europa.eu/resource/cellar/440f20d5-fe14-11e3-831f-01aa75ed71a1.0015.02/DOC_3#E0029)), do Regulamento (CE) n.º 396/2005 do Parlamento Europeu e do Conselho ([^30^](http://publications.europa.eu/resource/cellar/440f20d5-fe14-11e3-831f-01aa75ed71a1.0015.02/DOC_3#E0030)), do Regulamento (CE) n.º 470/2009 do Parlamento Europeu e do Conselho ([^31^](http://publications.europa.eu/resource/cellar/440f20d5-fe14-11e3-831f-01aa75ed71a1.0015.02/DOC_3#E0031)), ou da Diretiva 2002/32/CE do Parlamento Europeu e do Conselho ([^32^](http://publications.europa.eu/resource/cellar/440f20d5-fe14-11e3-831f-01aa75ed71a1.0015.02/DOC_3#E0032)), ou foram estabelecidos limites de migração específicos ou limites para o conteúdo residual de materiais destinados a entrar em contacto com os alimentos para essas substâncias ativas nos termos do Regulamento (CE) n.º 1935/2004 do Parlamento Europeu e do Conselho ([^33^](http://publications.europa.eu/resource/cellar/440f20d5-fe14-11e3-831f-01aa75ed71a1.0015.02/DOC_3#E0033));
 
 f) Quando forem utilizados nano materiais nesse produto, os riscos para a saúde humana, para a saúde animal e para o ambiente tenham sido avaliados separadamente.
 
@@ -56,7 +56,7 @@ a) Preencher os seguintes critérios de classificação da Diretiva 1999/45/CE:
 
 — tóxico para a reprodução das categorias 1 ou 2;
 
-b) Preencher os seguintes critérios de classificação do Regulamento (CE) n.º 1272/2008:
+b) preencher os seguintes critérios de acordo com o Regulamento (CE) n.º 1272/2008:
 
 — toxicidade aguda por via oral da categoria 1, 2 ou 3,
 
@@ -66,13 +66,15 @@ b) Preencher os seguintes critérios de classificação do Regulamento (CE) n.º
 
 — toxicidade aguda por via inalatória (vapores) da categoria 1 ou 2,
 
+— toxicidade para órgãos alvo específicos em resultado da exposição única ou repetida da categoria 1,
+
 — cancerígeno da categoria 1A ou 1B,
 
 — mutagéneo da categoria 1A ou 1B, ou
 
 — tóxico para a reprodução da categoria 1A ou 1B;
 
-c) Preencher os critérios de PBT ou mPmB nos termos do Anexo XIII do Regulamento (CE) n.º 1907/2006;
+c) consistir em, conter ou gerar uma substância que preencha os critérios de PBT ou mPmB nos termos do anexo XIII do Regulamento (CE) n.º 1907/2006;
 
 d) Apresentar propriedades perturbadoras do sistema endócrino; ou
 
@@ -82,11 +84,15 @@ e) Tiver efeitos neurotóxicos ou imunotóxicos no desenvolvimento.
 
 A utilização de produtos biocidas autorizados nos termos do presente número está sujeita a medidas apropriadas de redução dos riscos, a fim de garantir que a exposição dos seres humanos e do ambiente a esses produtos biocidas seja minimizada. A utilização de produtos biocidas autorizados nos termos do presente artigo é reservada aos Estados-Membros nos quais se verifique a condição referida no primeiro parágrafo.
 
-6. No caso de uma família de produtos biocidas, pode ser permitida a redução da percentagem de uma ou mais substâncias ativas e/ou a variação da percentagem de uma ou mais substâncias não ativas e/ou a substituição de uma ou mais substâncias não ativas por outras substâncias especificadas que apresentem um risco idêntico ou inferior. A classificação, as advertências de perigo e as recomendações de prudência para cada produto da família de produtos biocidas devem ser as mesmas (com exceção de uma família de produtos biocidas que inclua um concentrado para uso profissional e produtos prontos a utilizar obtidos por diluição do concentrado).
+6. A avaliação da família do produto biocida realizada de acordo com os princípios comuns previstos no Anexo VI deve ter em conta o risco máximo para a saúde humana e animal, e para o ambiente, e o nível mínimo de eficácia em toda a gama potencial de produtos dessa família do produto biocida.
 
-Uma família de produtos biocidas só pode ser autorizada se for previsível que todos os produtos biocidas que dela fazem parte, tendo em conta as variações permitidas referidas no primeiro parágrafo preenchem as condições previstas no n.º 1.
+Uma família de produtos biocidas só pode ser autorizada se:
 
-7. Se for caso disso, o potencial titular da autorização ou o seu representante solicitam a fixação de limites máximos de resíduos para as substâncias ativas contidas no produto biocida, nos termos do Regulamento (CEE) n.º 315/93, do Regulamento (CE) n.º 1935/2004, do Regulamento (CE) n.º 396/2005, do Regulamento (CE) n.º 470/2009 ou da Diretiva 2002/32/CE.
+a) o pedido identificar expressamente os riscos máximos para a saúde humana, a saúde animal e para o meio ambiente e o nível mínimo de eficácia em que se baseia a avaliação, bem como as variações permitidas na composição e nas utilizações referidas no artigo 3.º, n.º 1, alínea s), juntamente com as respetivas classificação, advertências de perigo e recomendações de prudência e com eventuais medidas de redução dos riscos; e
+
+b) se puder estabelecer-se, com base na avaliação referida no primeiro parágrafo do presente número, que todos os produtos biocidas que dela fazem parte preenchem as condições previstas no n.º 1.
+
+7. Se for caso disso, o potencial titular da autorização ou o seu representante solicitam a fixação de limites máximos de resíduos para as substâncias ativas contidas no produto biocida, nos termos do Regulamento (CEE) n.º 315/93, do Regulamento (CE) n.º 396/2005, do Regulamento (CE) n.º 470/2009 ou da Diretiva 2002/32/CE, ou a fixação de limites de migração específicos ou de limites para o conteúdo residual de materiais destinados a entrar em contacto com os alimentos para essas substâncias nos termos do Regulamento (CE) n.º 1935/2004.
 
 8. Se, no caso das substâncias ativas abrangidas pelo artigo 10.º, n.º 1, alínea a), do Regulamento (CE) n.º 470/2009, não tiver sido estabelecido um limite máximo de resíduos de acordo com o artigo 9.º do referido regulamento aquando da aprovação da substância ativa, ou se for necessário alterar um limite estabelecido nos termos do artigo 9.º do mesmo Regulamento, o limite máximo de resíduos é estabelecido ou alterado pelo procedimento previsto no artigo 10.º, n.º 1, alínea b), desse Regulamento.
 

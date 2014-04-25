@@ -1,6 +1,6 @@
 ###### Artigo 53.º — Comércio paralelo
 
-1. A pedido do requerente, a autoridade competente de um Estado-Membro («Estado-Membro de introdução») concede uma licença de comércio paralelo a um produto biocida autorizado noutro Estado-Membro («Estado-Membro de origem»), para fins da sua disponibilização no mercado e utilização no Estado-Membro de introdução, se determinar, ao abrigo do n.º 3, que o produto biocida é idêntico a um produto biocida já autorizado no Estado-Membro de introdução («produto de referência»).
+1. Não obstante o disposto no artigo 17.º, a pedido do requerente, a autoridade competente de um Estado-Membro («Estado-Membro de introdução») concede uma licença de comércio paralelo a um produto biocida autorizado noutro Estado-Membro («Estado-Membro de origem»), para fins da sua disponibilização no mercado e utilização no Estado-Membro de introdução, se determinar, ao abrigo do n.º 3, que o produto biocida é idêntico a um produto biocida já autorizado no Estado-Membro de introdução («produto de referência»).
 
 O requerente que tencione colocar um produto biocida no mercado do Estado-Membro de introdução apresenta o pedido de licença de comércio paralelo à autoridade competente do Estado-Membro de introdução.
 

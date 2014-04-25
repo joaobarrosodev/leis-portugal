@@ -18,7 +18,7 @@ b) O resumo das características do produto biocida a que se refere o artigo 20.
 
 4. O Estado-Membro de referência valida o pedido de acordo com o artigo 29.º, n.^os^ 2 e 3, e informa do facto o requerente e os Estados-Membros em causa.
 
-No prazo de 365 dias a contar da validação do pedido, o Estado-Membro de referência avalia o pedido, elabora um relatório de avaliação nos termos do artigo 30.º, n.º 3, e envia o seu relatório de avaliação, bem como o resumo das características do produto biocida, aos Estados-Membros em causa e ao requerente.
+No prazo de 365 dias a contar da validação do pedido, o Estado-Membro de referência avalia o pedido, elabora um relatório de avaliação nos termos do artigo 30.º, e envia o seu relatório de avaliação, bem como o resumo das características do produto biocida, aos Estados-Membros em causa e ao requerente.
 
 5. No prazo de 90 dias a contar da receção dos documentos referidos no n.º 4, e sem prejuízo do disposto nos artigos 35.º, 36.º e 37.º, os Estados-Membros em causa aprovam o resumo das características do produto biocida e registam a sua aprovação no Registo de Produtos Biocidas. O Estado-Membro de referência inscreve no Registo de Produtos Biocidas o resumo aprovado das características do produto biocida e o relatório de avaliação final, juntamente com os termos e condições impostas à disponibilização no mercado e à utilização do produto biocida.
 

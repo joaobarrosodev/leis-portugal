@@ -10,8 +10,8 @@ O período de proteção dos dados apresentados com vista à aprovação de uma 
 
 O período de proteção dos novos dados apresentados com vista à renovação ou revisão da aprovação de uma substância ativa caduca cinco anos a contar do primeiro dia do mês seguinte à data de adoção de uma decisão nos termos do artigo 14.º, n.º 4, relativa à renovação ou revisão.
 
-3. O período de proteção dos dados apresentados com vista à autorização de um produto biocida que contenha apenas substâncias ativas existentes caduca dez anos a contar do primeiro dia do mês seguinte à primeira decisão relativa à autorização do produto tomada de acordo com o artigo 30.º, n.º 4, o artigo 34.º, n.º 6, ou o artigo 44.º, n.º 4.
+3. O período de proteção dos dados apresentados com vista à autorização de um produto biocida que contenha apenas substâncias ativas existentes caduca dez anos a contar do primeiro dia do mês seguinte à primeira decisão relativa à autorização do produto tomada de acordo com os artigos 26.º, n.º 3, 30.º, n.º 1, 33.º, n.^os^ 3 e 4, 34.º, n.^os^ 6 e 7, 36.º, n.º 4, 37.º, n.^os^ 2 e 3, ou 44.º, n.º 5.
 
-O período de proteção dos dados apresentados com vista à autorização de um produto biocida que contenha uma nova substância ativa caduca quinze anos a contar do primeiro dia do mês seguinte à primeira decisão relativa à autorização do produto tomada de acordo com o artigo 30.º, n.º 4, o artigo 34.º, n.º 6, ou o artigo 44.º, n.º 4.
+O período de proteção dos dados apresentados com vista à autorização de um produto biocida que contenha uma substância ativa nova caduca 15 anos a contar do primeiro dia do mês seguinte à primeira decisão relativa à autorização do produto tomada de acordo com os artigos 26.º, n.º 3, 30.º, n.º 1, 33.º, n.^os^ 3 e 4, 34.º, n.^os^ 6 e 7, 36.º, n.º 4, 37.º, n.^os^ 2 e 3, ou 44.º, n.º 5.
 
 O período de proteção dos novos dados apresentados com vista à renovação ou alteração da autorização de um produto biocida caduca cinco anos a contar do primeiro dia do mês seguinte à decisão relativa à renovação ou alteração da autorização.

@@ -28,6 +28,6 @@ No prazo de 30 dias a contar da notificação da decisão da Comissão, o Estado
 
 3. Se a Comissão não adotar uma decisão nos termos do n.º 2 no prazo de 90 dias a contar da data em que recebeu a informação referida no segundo parágrafo do n.º 2, o Estado-Membro em causa pode aplicar a derrogação proposta nos termos do n.º 1.
 
-Enquanto o procedimento ao abrigo do presente artigo estiver em curso, a obrigação dos Estados-Membros de autorizar um produto biocida no prazo de dois anos a contar da data da aprovação, a que se refere primeiro parágrafo do artigo 89.º, n.º 3, será temporariamente suspensa.
+Enquanto o procedimento ao abrigo do presente artigo estiver em curso, a obrigação dos Estados-Membros de autorizar um produto biocida no prazo de três anos a contar da data da aprovação, a que se refere o artigo 89.º, n.º 3, primeiro parágrafo, é temporariamente suspensa.
 
 4. Em derrogação do disposto no artigo 32.º, n.º 2, qualquer Estado-Membro pode recusar-se a conceder autorizações para os tipos de produtos 15, 17 e 20, por motivos de bem-estar dos animais. Os Estados-Membros informam sem demora os demais Estados-Membros e a Comissão de qualquer decisão tomada a este respeito e da respetiva justificação.

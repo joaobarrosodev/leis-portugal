@@ -4,7 +4,7 @@
 
 2. Os artigos tratados só podem ser colocados no mercado se todas as substâncias ativas contidas nos produtos biocidas com que foram tratados ou que neles foram incorporados estiverem incluídas na lista elaborada ao abrigo do artigo 9.º, n.º 2, para o tipo de produto e utilização pertinentes, ou no Anexo I, e se se encontrarem preenchidas todas as condições ou restrições aí especificadas.
 
-3. A pessoa responsável pela colocação desse artigo tratado no mercado deve assegurar que o rótulo inclui a informação indicada no segundo parágrafo se:
+3. A pessoa responsável pela colocação de um artigo tratado no mercado deve assegurar que o rótulo inclui a informação indicada no segundo parágrafo se:
 
 — no caso de um artigo tratado que contenha um produto biocida, o fabricante desse artigo tratado efetuar uma alegação sobre as propriedades biocidas do artigo, ou
 
