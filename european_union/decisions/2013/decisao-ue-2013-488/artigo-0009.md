@@ -10,7 +10,7 @@
 
 a) As ICUE são, regra geral, transmitidas por meios eletrónicos protegidos por produtos criptográficos aprovados nos termos do artigo 10.º, n.º 6;
 
-b) Se não se utilizarem os meios referidos na alínea a), as ICUE são transportadas: i) em suporte eletrónico (por exemplo, chaves USB, CD, discos rígidos) protegido por produtos criptográficos aprovados nos termos do artigo 10.º, n.º 6, ou ii) em todos os demais casos, nas condições estipuladas pela autoridade de segurança competente, de acordo com as medidas de proteção pertinentes estabelecidas no Anexo III.
+b) Se não se utilizarem os meios referidos na alínea a), as ICUE são transportadas:
 
 i) em suporte eletrónico (por exemplo, chaves USB, CD, discos rígidos) protegido por produtos criptográficos aprovados nos termos do artigo 10.º, n.º 6, ou
 

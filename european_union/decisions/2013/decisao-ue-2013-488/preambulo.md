@@ -8,9 +8,7 @@ O CONSELHO DA UNIÃO EUROPEIA,
 
 Tendo em conta o Tratado sobre o Funcionamento da União Europeia, nomeadamente o artigo 240.º, n.º 3,
 
-Tendo em conta a Decisão 2009/937/UE do Conselho, de 1 de dezembro de 2009, que adota o seu Regulamento Interno [([^1])](http://publications.europa.eu/resource/cellar/d43001e3-356d-11e3-806a-01aa75ed71a1.0019.03/DOC_1#ntr1-L_2013274PT.01000101-E0001), nomeadamente o artigo 24.º,
-
-Considerando o seguinte:
+Tendo em conta a Decisão 2009/937/UE do Conselho, de 1 de dezembro de 2009, que adota o seu Regulamento Interno ([^1^](http://publications.europa.eu/resource/cellar/580979da-32e6-426b-a2a1-258333a3569a.0015.02/DOC_1#E0001)), nomeadamente o artigo 24.º,
 
 (1) A fim de desenvolver atividades do Conselho em todas as áreas que exijam o manuseamento de informações classificadas, é necessário criar um sistema geral de segurança para proteção dessas informações que abranja o Conselho, o seu Secretariado-Geral e os Estados-Membros.
 

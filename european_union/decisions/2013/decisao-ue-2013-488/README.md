@@ -12,3 +12,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2013-10-15 | eu:celex:32013D0488:por |
+| 2014-04-26 | Decisão do Conselho de 14 de abril de 2014 |
