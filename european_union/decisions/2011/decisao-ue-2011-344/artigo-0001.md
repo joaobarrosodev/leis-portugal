@@ -2,7 +2,7 @@
 
 1. A União Europeia coloca à disposição de Portugal um empréstimo no montante máximo de 26 mil milhões de EUR, com um prazo médio de vencimento não superior a 19,5 anos. O prazo de vencimento de cada uma das parcelas do empréstimo pode ir até 30 anos.
 
-2. A assistência financeira é disponibilizada durante três anos a contar do primeiro dia após a entrada em vigor da presente decisão.
+2. A assistência financeira é disponibilizada durante três anos e seis semanas a contar do primeiro dia após a entrada em vigor da presente decisão.
 
 3. A assistência financeira da União é disponibilizada pela Comissão a Portugal, no máximo, em 14 fracções. Cada fracção pode ser disponibilizada em uma ou várias parcelas. O prazo de maturidade das parcelas das primeira e segunda fracções pode exceder o prazo médio máximo de maturidade referido no n.º 1. Nesse caso, os prazos de maturidade das parcelas seguintes devem ser estabelecidos de modo a cumprir o prazo médio máximo de maturidade referido no n.º 1 uma vez pagas todas as fracções.
 

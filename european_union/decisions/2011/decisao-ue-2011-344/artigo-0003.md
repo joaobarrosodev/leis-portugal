@@ -90,7 +90,7 @@ i) Portugal deve continuar a melhorar a eficácia das suas políticas ativas de 
 
 j) Portugal deve continuar a aplicar as medidas estabelecidas nos seus planos de ação para melhorar a qualidade do ensino secundário e do ensino e da formação profissionais, nomeadamente o Governo deve apresentar planos para tornar o quadro de financiamento das escolas mais eficaz, e criar escolas profissionais de referência;
 
-k) Portugal deve concluir a aprovação das alterações setoriais necessárias para aplicar integralmente a Diretiva 2006/123/CE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/ec4f5a24-56ff-4a38-9fdd-427fa9cb2748.0018.03/DOC_1#E0002));
+k) Portugal deve concluir a aprovação das alterações setoriais necessárias para aplicar integralmente a Diretiva 2006/123/CE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/6e2dc5cf-fe27-11e3-831f-01aa75ed71a1.0014.02/DOC_1#E0002));
 
 l) O Governo deve apresentar ao Parlamento português os estatutos alterados das associações públicas profissionais;
 
@@ -112,56 +112,122 @@ t) Portugal deve garantir que o novo quadro legal e institucional das PPP é apl
 
 u) Portugal deve continuar a insistir nas medidas de luta contra a fraude e a evasão fiscais e a reforçar o cumprimento das obrigações fiscais pelos contribuintes
 
-8. Em conformidade com as especificações do Memorando de Entendimento, Portugal deve adotar as seguintes medidas em 2014:
+8. De acordo com as especificações do Memorando de Entendimento, Portugal deve adotar as seguintes medidas em 2014:
 
-a) O défice das administrações públicas não pode ser superior a 4 % do PIB em 2014. No cálculo deste défice não são tidos em conta os eventuais custos orçamentais das medidas de apoio à banca, no contexto da estratégia do Governo para o setor financeiro. Para alcançar este objetivo, Portugal deve apresentar medidas de consolidação no valor de 2,3 % do PIB, principalmente através da lei do orçamento de 2014. Essas medidas devem ser essencialmente de caráter permanente e orientadas para a poupança do lado das despesas;
+a) O défice das administrações públicas não pode exceder 4 % do PIB em 2014 e a acumulação de novos pagamentos em atraso deve cessar. No cálculo da meta para o défice, não são tidos em conta os eventuais custos orçamentais das medidas de apoio à banca, no contexto da estratégia do Governo para o setor financeiro. Para alcançar este objetivo, Portugal deve adotar medidas de consolidação equivalentes a 2,3 % do PIB, conforme definem a Lei do Orçamento de 2014 e a legislação de apoio adotada com este fim;
 
-b) O pacote de consolidação deverá basear-se nas medidas de redução da despesa que foram concebidas no âmbito do programa de reavaliação da despesa pública. No seu conjunto, o montante destas medidas deve ser equivalente a 1,8 % do PIB em 2014 e deve incluir:
+b) Para controlar eventuais derrapagens a nível das despesas, o Governo deve acompanhar de perto o respeito dos limites máximos de despesa por ministério, mediante a apresentação de relatórios mensais ao Conselho de Ministros;
 
-i) a limitação das despesas a nível da massa salarial do setor público, através da redução dos efetivos do setor público em conjugação com uma reorientação em favor de trabalhadores mais qualificados, nomeadamente através de um programa de requalificação e do programa de rescisões por mútuo acordo no setor público; maior convergência das regras laborais da função pública e do setor privado (incluindo o aumento do horário laboral e a redução dos direitos de férias) e a introdução de uma tabela salarial única, bem como a racionalização dos complementos salariais. As contribuições dos beneficiários para os sistemas especiais de seguro de saúde devem ser aumentadas, contribuindo assim para reforçar a equidade e a eficiência das despesas públicas;
+c) Até finais de março, Portugal deve definir e aplicar rapidamente as alterações previstas das condições de elegibilidade para as pensões de sobrevivência e elaborar a lei-quadro que regulará as condições de venda de licenças para jogos de azar em linha. Adicionalmente, deve também tomar medidas decisivas para concretizar a venda acordada de algumas concessões portuárias;
 
-ii) reformas do sistema de pensões através do aumento da idade legal de reforma *via* alterações ao fator de sustentabilidade; um alinhamento das regras aplicáveis no cálculo dos benefícios de pensão entre o regime de pensões dos funcionários públicos (CGA) e o regime geral de pensões, protegendo as prestações inferiores a um limiar mínimo; e uma racionalização das pensões de sobrevivência tanto na CGA como no regime geral de pensões nos casos em que estas são acumuladas com outras pensões;
+d) A reforma global do imposto sobre o rendimento das sociedades deve ser aplicada no âmbito da atual dotação orçamental, para respeitar os objetivos de consolidação orçamental;
 
-iii) poupanças nos consumos intermédios e nos programas de despesa de alguns ministérios. Tendo em conta os riscos de natureza política e legal, algumas dessas medidas podem ser substituídas, parcial ou totalmente, por outras de dimensão e qualidade equivalentes;
+e) A regra de manutenção («*standstill*») aplicável às despesas fiscais a nível central, regional ou local deve ser mantida. Os esforços para combater a evasão e a fraude fiscais, em relação a diversos tipos de impostos, devem ser intensificados, nomeadamente mediante o controlo do sistema de faturação eletrónica. Deve ser realizado até à décima segunda avaliação um estudo sobre a economia paralela no mercado da habitação, com vista a encontrar formas de reduzir a evasão ao imposto sobre as rendas;
 
-c) O programa de reavaliação da despesa pública deve ser complementado por outras medidas de caráter permanente do lado das receitas destinadas a melhorar a eficiência e a equidade da atual estrutura dos sistemas fiscais e de prestações sociais (no valor de 0,4 % do PIB). Em especial, deverá ser aumentada a tributação autónoma dos carros de função, e a fiscalidade associada ao ambiente e à saúde deverá ser melhorada através da introdução de um adicional sobre as viaturas ligeiras de passageiros a gasóleo e do aumento dos impostos especiais de consumo sobre o tabaco e as bebidas alcoólicas. Devem ser reduzidas as isenções concedidas aos fundos de investimento imobiliário e aos fundos de pensões, em sede de impostos sobre imóveis (IMI e IMT). Devem ser suprimidos os limites aplicáveis às contribuições para a segurança social dos membros dos órgãos sociais. Deve ser aplicada uma contribuição especial ao setor da energia para reduzir os rendimentos excessivos desse setor. Uma parte das receitas geradas por essa contribuição deverá ser utilizada para reduzir o défice tarifário. Devem ser vendidas licenças para jogos de azar por via eletrónica, com vista à regularização deste mercado, devendo esta atividade ser igualmente tributada. Deve ser introduzida uma taxa especial sobre o espetro utilizado pelos meios de comunicação social e a contribuição sobre o setor bancário deve ser aumentada. Além disso, deverá ser implementado um conjunto de medidas pontuais, que deverão mais do que compensar os custos decorrentes do pagamento das indemnizações relacionadas com o programa de rescisões por mútuo acordo no setor público. Essas medidas incluem a transferência do fundo de saúde dos CTT para a administração pública, a atribuição de uma concessão portuária e de outra concessão de operação de silos portuários, bem como dividendos especiais provenientes da venda de reservas excedentárias de petróleo de uma empresa pública;
+f) Caso se concretizem riscos adversos de natureza jurídica ou outros ligados à execução orçamental, Portugal deve aplicar medidas de compensação de elevada qualidade, a fim de cumprir a meta do défice;
 
-d) Portugal deve apresentar um relatório com os objetivos de:
+g) O Governo deve especificar as medidas necessárias para alcançar a meta do défice orçamental não superior a 2,5 % do PIB em 2015. Os planos pormenorizados devem constar do documento de estratégia orçamental de 2014, a publicar até ao final de abril de 2014, que deve igualmente especificar os limites máximos de despesas pelos ministérios responsáveis. Para cumprir o prescrito no quadro orçamental da União, esse documento deve também conter informações pormenorizadas sobre os planos orçamentais a médio prazo;
 
-i) identificar sobreposições de serviços e jurisdições e outras fontes de ineficiência entre os níveis central e local de governo; e
+h) A estratégia de consolidação para 2015 deve ser sustentada, entre outras, pelas seguintes medidas:
 
-ii) reorganizar a rede dos serviços descentralizados dos ministérios, principalmente através da rede de «Lojas do Cidadão» e de outras estratégias, incluindo a definição mais eficiente de áreas geográficas e a intensificação da utilização de serviços partilhados e de administração pública por via eletrónica;
+i) o Governo deve criar uma tabela salarial única em 2014, com vista à sua aplicação em 2015, e à racionalização e coerência da política de remunerações em todas as carreiras do setor público,
 
-e) Portugal deve prosseguir a reorganização e a racionalização da rede hospitalar através da especialização, concentração e redução da dimensão dos serviços hospitalares, da gestão e da operacionalização conjunta de hospitais, e assegurar a implementação do plano de ação plurianal para a reorganização dos serviços hospitalares;
+ii) a tabela única de suplementos salariais, cuja aplicação está prevista para 2014, deve revelar o seu pleno impacto orçamental em 2015,
 
-f) Portugal deve implementar um plano para criar um operador de serviços logísticos de gás e eletricidade;
+iii) devem ser tomadas novas medidas abrangentes integradas na reforma global do regime de pensões, destinadas a melhorar a sustentabilidade do regime a longo prazo. O comité para a reforma do regime de pensões, recentemente designado, deve definir as especificidades da reforma. A reforma deve incluir medidas a curto prazo, reforçando o vínculo entre direitos de pensão e critérios demográficos e económicos e, simultaneamente, respeitando princípios de progressividade, em conformidade com a decisão do Tribunal Constitucional sobre a convergência do regime de pensões dos funcionários públicos (CGA) com o regime geral de pensões. As especificidades conceptuais dessa reforma devem ser apresentadas por ocasião da décima segunda avaliação, com a entrega de um projeto de lei à Assembleia da República no primeiro semestre do ano. Devem ser especificadas novas medidas que garantam a sustentabilidade a longo prazo dos regimes de pensões. O Governo deve ainda assegurar que a idade da reforma, recentemente aumentada, é efetivamente aplicada aos beneficiários da CGA em 2014, e
 
-g) Portugal deve aplicar as medidas destinadas a melhorar o funcionamento do sistema de transportes;
+iv) até meados de abril devem ser definidas outras medidas para alcançar a meta de 2,5 % do PIB;
 
-h) Portugal deve avaliar o impacto do regime facultativo de contabilidade de caixa para o IVA;
+i) A estratégia orçamental de médio prazo deve apoiar-se noutras reformas apresentadas, nomeadamente, na proposta de reforma do Estado. Estas reformas devem visar a melhoria da eficiência do setor público e da qualidade dos seus serviços. Com base na primeira ronda de consultas com os parceiros sociais, os progressos desta agenda devem ser discutidos na décima segunda avaliação;
 
-i) Portugal deve realizar um levantamento e uma análise dos custos das regulamentações que mais impacto possam ter na atividade económica.
+j) Portugal deve publicar um relatório sobre as despesas fiscais no âmbito do orçamento de 2014, abrangendo as administrações centrais, regionais e locais;
 
-9. Com vista a restabelecer a confiança no setor financeiro, Portugal deve procurar manter um nível adequado de fundos próprios no seu setor bancário e assegurar um processo de desalavancagem ordenada, de acordo com os prazos previstos no Memorando de Entendimento. A este respeito, Portugal deve aplicar a estratégia para o setor bancário português acordada com a Comissão, o BCE e o FMI, de modo a preservar a estabilidade financeira. Em especial, Portugal deve:
+k) Portugal deve criar uma função de contabilidade no Ministério das Finanças, a fim de melhorar o quadro de comunicação de informações e de contabilidade do setor público até ao final de junho de 2014. No âmbito das suas incumbências, esta função deve assegurar uma adequada contabilização de créditos, despesas, ativos e passivos relativos a contas bancárias da administração pública, à dívida e às PPPs;
 
-a) Acompanhar a transição dos bancos para as novas regras em matéria de fundos próprios, tal como previstas no pacote da Diretiva Requisitos de Fundos Próprios IV (DRFP IV) e garantir que as reservas de capital continuam a ser adequadas às difíceis condições de mercado;
+l) A lei de controlo das autorizações deve ser plenamente aplicada em todas as entidades públicas, a fim de evitar a acumulação de novos pagamentos em atraso;
 
-b) Aconselhar os bancos a reforçar de forma sustentável a sua base de colateral;
+m) Portugal deve adotar medidas suplementares para reforçar o seu sistema de gestão das finanças públicas. Deve rever a Lei de Enquadramento Orçamental para que a legislação relevante da União esteja integralmente transposta até ao final de março. Portugal deve igualmente proceder a uma revisão mais abrangente da Lei de Enquadramento Orçamental para reduzir a fragmentação orçamental, limitando o número de entidades orçamentais erevendo a classificação das receitas próprias, racionalizar a estrutura das dotações orçamentais, reforçar a responsabilização e consolidar mais firmemente as finanças públicas numa perspetiva de médio prazo. Os aspetos essenciais e a estrutura da nova lei devem ser elaborados até ao final de abril de 2014. Portugal deve garantir que as medidas adotadas com vista à aplicação do novo quadro orçamental a nível da administração central são também aplicadas a nível regional e local;
 
-c) Assegurar uma desalavancagem equilibrada e ordenada do setor bancário, que continua a ser determinante para eliminar de forma duradoura os desequilíbrios de financiamento e reduzir a médio prazo a dependência do financiamento concedido pelo Eurossistema. Os planos de financiamento e capitalização dos bancos devem ser revistos trimestralmente;
+n) Portugal deve aplicar plenamente o novo quadro jurídico e institucional das PPP. A renegociação das PPP deve prosseguir em diversos setores, a fim de conter o seu impacto orçamental. A apresentação de relatórios anuais sobre as PPP deve proporcionar uma avaliação global dos riscos orçamentais decorrentes das PPP e concessões, a tempo da avaliação dos riscos para o orçamento. Na sequência da nova lei de enquadramento das empresas públicas e na sequência do reforço do papel do Ministério das Finanças enquanto acionista, uma unidade técnica responsável pelo controlo das empresas públicas deve ser provida de mais efetivos. O Governo deve prosseguir o seu programa de reestruturação global das empresas públicas, com o objetivo de manter e reforçar um equilíbrio operacional sustentável. Deve igualmente prosseguir as privatizações já em fase de preparação;
 
-d) Incentivar a diversificação das opções de financiamento para o setor empresarial, em especial as PME, através de uma série de medidas destinadas a melhorar o seu acesso ao mercado de capitais;
+o) Portugal deve prosseguir o programa de reformas para uma administração fiscal mais moderna e eficiente, em sintonia com as melhores práticas a nível internacional. Até março de 2014, deve anunciar a lista de 50 % de repartições locais das Finanças que devem ser encerradas até maio de 2014. Até à décima segunda avaliação, o número de efetivos afetos à auditoria na administração fiscal deve ser aumentado em, pelo menos, 30 % do total dos efetivos. Deve ser criado, no âmbito da administração fiscal, um novo Departamento de Apoio ao Contribuinte, reunindo os diversos serviços prestados aos contribuintes. A Unidade de Gestão de Riscos deve estar plenamente operacional no primeiro trimestre de 2014, centrando-se inicialmente em projetos destinados a melhorar o cumprimento das obrigações fiscais por parte dos trabalhadores por conta própria e das pessoas com grandes fortunas. A situação em termos de cumprimento das obrigações fiscais deve ser controlada em permanência. O quadro jurídico e regulamentar de combate ao branqueamento de capitais deve ser reforçado para combater mais eficazmente essa prática e a criminalidade a ela associada, incluindo os crimes fiscais;
 
-e) Prosseguir a racionalização do grupo estatal Caixa Geral de Depósitos;
+p) Portugal deve apresentar um relatório com os seguintes objetivos:
 
-f) Atribuir a gestão dos créditos do BPN atualmente detidos pela Parvalorem a empresas selecionadas por concurso com a incumbência de recuperar gradualmente os ativos; e assegurar que as filiais e os ativos transferidos para os outros dois veículos especiais estatais sejam cedidos dentro dos prazos;
+i) identificar sobreposições de serviços e jurisdições e outras fontes de ineficiência entre os níveis central e local de governo, e
 
-g) Com base nas propostas apresentadas, incentivar a diversificação das alternativas de financiamento para o setor empresarial, conceber e aplicar soluções que proporcionem ao setor empresarial fontes de financiamento alternativas ao crédito bancário tradicional. Ponderar as possibilidades de melhorar o desempenho e a administração das linhas de crédito atualmente garantidas pelo Estado com base nos resultados da recente auditoria externa e no plano apresentado;
+ii) reorganizar a rede dos serviços descentralizados dos ministérios, principalmente através das «Lojas do Cidadão» (balcões únicos de serviços administrativos e outros) e de outras estratégias, incluindo a definição mais eficiente das áreas geográficas e a intensificação da utilização de serviços partilhados e de administração pública por via eletrónica;
 
-h) Analisar os planos de recuperação dos bancos e emitir orientações relativas a estes planos para o sistema, bem como preparar planos de resolução com base nos relatórios apresentados pelos bancos. Apresentar ao Parlamento português as alterações necessárias à lei relativa à recapitalização, na sequência da Comunicação da Comissão sobre a aplicação, a partir de 1 de agosto de 2013, das regras em matéria de auxílios estatais às medidas de apoio aos bancos no contexto da crise financeira;
+q) Portugal deve continuar a aplicar uma estratégia de serviços partilhados na administração pública, em particular em matéria de gestão de recursos humanos e tecnologias da informação e comunicação;
 
-i) Aplicar o regime que permite que as instituições financeiras procedam à reestruturação da dívida das famílias sem recurso à via judicial, facilitar a reestruturação da dívida das empresas e pôr em prática um plano de ação destinado a aumentar a consciencialização do público para os instrumentos de reestruturação;
+r) Portugal deve prosseguir a execução de reformas da gestão dos recursos humanos na administração pública. Com base num inquérito e num relatório sobre suplementos salariais, o projeto de lei para uma tabela única de suplementos salariais deve ser apresentado até à décima segunda avaliação, com vista à sua execução até junho de 2014. A nova lei laboral da administração pública, que simplifica e compila as regras vigentes para o emprego no setor público segundo a estrutura do código do trabalho no setor privado, deve ser aprovada pela Assembleia da República até março de 2014;
 
-j) Elaborar relatórios trimestrais sobre a execução dos novos instrumentos de reestruturação. Com base no inquérito realizado recentemente, explorar alternativas para melhorar o êxito da recuperação das empresas que aderem ao Processo Especial de Revitalização (PER), para as empresas em situação financeira difícil e ao Sistema Extrajudicial de Recuperação de Empresas (SIREVE), para as empresas em situação económica difícil ou em insolvência iminente ou efetiva.
+s) Portugal deve garantir eficiência e eficácia no sistema de cuidados de saúde, continuando a utilizar os serviços de forma racional e a controlar as despesas, entre as quais a despesa pública com produtos farmacêuticos e assistência hospitalar, e eliminando os pagamentos em atraso;
+
+t) Portugal deve prosseguir a reorganização e a racionalização em curso na rede hospitalar, através da especialização, da concentração e da redistribuição dos serviços hospitalares, e assegurar a execução do plano de ação plurianual para a reorganização hospitalar;
+
+u) Portugal deve executar reformas destinadas a combater os elevados níveis de segmentação do mercado de trabalho;
+
+v) Portugal deve promover uma evolução da massa salarial coerente com os objetivos do incentivo à criação de emprego e da melhoria da competitividade das empresas, tendo em vista a correção dos desequilíbrios macroeconómicos. Durante a vigência do Programa, o aumento do salário mínimo só deve ter lugar se a evolução da economia e do mercado de trabalho o justificar;
+
+w) Portugal deve continuar a assegurar a eficácia das suas políticas ativas do mercado do trabalho, em consonância com os resultados do relatório de avaliação e com o plano de ação destinado a melhorar o funcionamento dos serviços públicos de emprego;
+
+x) Portugal deve continuar a aplicar as medidas estabelecidas nos seus planos de ação para melhorar a qualidade do ensino secundário e do ensino e formação profissional e aumentar a participação das empresas no sistema de ensino e formação profissional;
+
+y) Portugal deve aplicar um plano para criar um operador independente de serviços logísticos de gás e eletricidade;
+
+z) Portugal deve aplicar medidas adequadas para eliminar o défice tarifário no setor da energia e para assegurar a sustentabilidade do sistema nacional de eletricidade;
+
+aa) Portugal deve adotar medidas destinadas a melhorar o funcionamento do sistema de transportes; o plano estratégico do setor dos transportes para o período 2011-2015 deve ser executado integralmente, incluindo ações a longo prazo que assegurem eficiência e sustentabilidade;
+
+bb) Portugal deve prosseguir a transposição dos pacotes legislativos da UE no setor ferroviário;
+
+cc) Portugal deve continuar a aperfeiçoar o sistema de governação dos portos, a sua regulamentação económica e o seu funcionamento;
+
+dd) No setor dos serviços, Portugal deve continuar a eliminar os obstáculos à entrada, a flexibilizar os requisitos de autorização em vigor e a reduzir a carga administrativa;
+
+ee) Portugal deve concluir a adoção da legislação no setor da construção e as outras alterações setoriais necessárias para aplicar integralmente a Diretiva 2006/123/CE, apresentando-as à Assembleia da República, se necessário;
+
+ff) O Governo deve apresentar à Assembleia da República os estatutos alterados das associações profissionais;
+
+gg) Portugal deve melhorar o ambiente empresarial mediante a conclusão das reformas pendentes em matéria de redução dos encargos administrativos, designadamente tornando plenamente operacionais os balcões únicos previstos na Diretiva 2006/123/CE e na Diretiva 2005/36/CE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/6e2dc5cf-fe27-11e3-831f-01aa75ed71a1.0014.02/DOC_1#E0003)) e através de novas medidas de simplificação dos processos de licenciamento, da regulamentação e de outros encargos administrativos existentes na economia que constituem um entrave ao desenvolvimento das atividades económicas;
+
+hh) Na sequência da adoção das alterações à Lei n.º 6/2006, que aprova o novo regime do arrendamento urbano, e do decreto-lei que simplifica o procedimento administrativo para obras de renovação, Portugal deve proceder a uma avaliação global do funcionamento do mercado da habitação;
+
+ii) O Governo deve aprovar as alterações correspondentes dos estatutos das autoridades reguladoras nacionais e assegurar o funcionamento eficaz do modelo de financiamento da autoridade da concorrência;
+
+jj) Portugal deve avaliar o impacto do regime facultativo de contabilidade de caixa para o IVA;
+
+kk) Portugal deve prosseguir a execução do programa global destinado a combater os procedimentos de licenciamento, a regulamentação e outros encargos administrativos excessivos na economia.
+
+9. Com vista a restaurar a confiança no setor financeiro, Portugal deve procurar manter um nível adequado de fundos próprios no seu setor bancário e assegurar um processo de desalavancagem ordenada, de acordo com os prazos previstos no Memorando de Entendimento. A este respeito, Portugal deve aplicar a estratégia para o setor bancário português acordada com a Comissão, o BCE e o FMI, de forma a preservar a estabilidade financeira. Portugal deve, em especial:
+
+a) Assegurar que as reservas de capital dos bancos se mantêm adequadas e respeitam os novos requisitos de fundos próprios, previstos na Diretiva 2013/36/UE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/6e2dc5cf-fe27-11e3-831f-01aa75ed71a1.0014.02/DOC_1#E0004));
+
+b) Aconselhar os bancos portugueses a reforçarem de forma sustentável as suas reservas de garantias;
+
+c) Continuar empenhado em dar maior apoio ao sistema bancário, se necessário encorajando os bancos a procurarem soluções privadas enquanto estão disponíveis recursos do instrumento de apoio à solvência dos bancos, de acordo com as regras da União em matéria de auxílios estatais, com vista a apoiar os bancos viáveis, sob reserva de uma condicionalidade rigorosa;
+
+d) Assegurar uma desalavancagem equilibrada e ordenada do setor bancário, que é determinante para eliminar de forma duradoura os desequilíbrios de financiamento e reduzir a médio prazo a dependência do financiamento concedido pelo Eurosistema. Os planos de financiamento e capitalização dos bancos devem ser revistos trimestralmente;
+
+e) Continuar a reforçar a estrutura de supervisão do Banco de Portugal, otimizar os seus processos de supervisão e desenvolver e aplicar novas metodologias e instrumentos de supervisão. O Banco de Portugal deve rever as normas aplicáveis aos empréstimos de má qualidade, a fim de alcançar a convergência com os critérios previstos na norma técnica da Autoridade Bancária Europeia relevante, em consonância com o calendário fixado a nível da União;
+
+f) Continuar a controlar, trimestralmente, as potenciais necessidades de capital dos bancos, numa perspetiva de futuro em situações de esforço, inclusive através da integração do novo quadro centralizado dos testes de esforço no processo de controlo da qualidade, que permite uma análise dos principais fatores subjacentes aos resultados;
+
+g) Continuar a acompanhar de perto a aplicação das medidas acordadas no âmbito dos planos de reestruturação de bancos que tenham recebido apoio de capitais públicos;
+
+h) Garantir a eliminação tempestiva das filiais e dos ativos nos três veículos especiais estatais, inclusive através dos dois prestadores de serviços selecionados;
+
+i) Analisar os planos de recuperação dos bancos e emitir orientações para o sistema bancário sobre os planos de recuperação, em sintonia com as normas técnicas relevantes da Autoridade Bancária Europeia e com a diretiva da União aplicável à recuperação e resolução das instituições de crédito, e preparar planos de resolução com base nos relatórios apresentados pelos bancos;
+
+j) Elaborar relatórios trimestrais sobre a aplicação dos novos instrumentos de reestruturação; continuar a acompanhar a aplicação do enquadramento que permite às instituições financeiras efetuar uma reestruturação extrajudicial da dívida das famílias e flexibilizar a aplicação do enquadramento para a reestruturação da dívida das empresas. Preparar, em consulta com o Banco de Portugal, um plano estratégico destinado a tratar a questão do sobreendividamento das empresas e apoiar a reafetação de capital para os setores produtivos da economia, promovendo simultaneamente a estabilidade financeira;
+
+k) Continuar a acompanhar o elevado nível de endividamento do setor empresarial e das famílias através de relatórios trimestrais, bem como a aplicação do novo quadro de reestruturação da dívida, a fim de garantir o seu funcionamento mais eficaz possível;
+
+l) Com base nas propostas já apresentadas, incentivar a diversificação das alternativas de financiamento para o setor empresarial, conceber e aplicar soluções que proporcionem ao setor empresarial fontes de financiamento alternativas ao crédito bancário tradicional, através de um leque de medidas destinadas a melhorar o seu acesso ao mercado de capitais;
+
+m) Continuar a avaliar o impacto das melhorias registadas nos instrumentos de crédito com garantia estatal para taxas de juro reais; manter disponibilidade permanente para, se necessário, prosseguir políticas alternativas, com vista a assegurar que os empréstimos garantidos pelo Estado tenham preços competitivos e transparentes, em benefício dos utilizadores finais; comunicar regularmente os progressos realizados;
+
+n) Criar uma instituição financeira de desenvolvimento (IFD) destinada a racionalizar e centralizar a aplicação dos instrumentos financeiros apoiados pelos fundos estruturais e de Investimento europeus para o período de programação de 2014-2020. A IFD não pode aceitar depósitos ou outros fundos reembolsáveis provenientes do público, praticar a concessão de empréstimos diretos, investir na dívida pública ou conceder empréstimos ao Estado. O modelo de negócio e o regulamento interno da IFD devem ser concebidos por forma a evitar encargos ou riscos adicionais para o equilíbrio das finanças públicas.
 
 10. A fim de garantir a correta aplicação das condições do Programa e contribuir para a correção sustentável dos desequilíbrios, a Comissão deve continuar a prestar aconselhamento e orientações no que diz respeito às reformas orçamentais, estruturais e dos mercados financeiros. No âmbito da assistência a prestar a Portugal, a Comissão, juntamente com o FMI e em ligação com o BCE, deve analisar periodicamente a eficácia e o impacto socioeconómico das medidas acordadas e deve recomendar as correções necessárias, com vista a promover o crescimento e a criação de emprego, a assegurar a consolidação orçamental adequada e a minimizar os impactos sociais prejudiciais, em especial nos setores mais vulneráveis da sociedade portuguesa.
