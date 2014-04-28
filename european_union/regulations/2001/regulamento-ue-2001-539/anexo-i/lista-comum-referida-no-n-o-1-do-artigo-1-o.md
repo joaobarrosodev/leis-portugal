@@ -148,8 +148,6 @@ Micronésia
 
 Moçambique
 
-Moldávia
-
 Mongólia
 
 Namíbia

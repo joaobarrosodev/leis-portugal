@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2011-01-11 | REGULAMENTO (UE) N. o 1091/2010 e mais 1 ato |
 | 2013-10-18 | REGULAMENTO (UE) N. o 517/2013 e mais 1 ato |
 | 2014-01-09 | REGULAMENTO (UE) N. o 1289/2013 |
+| 2014-04-28 | Regulamento (UE) n. o 259/2014 |
