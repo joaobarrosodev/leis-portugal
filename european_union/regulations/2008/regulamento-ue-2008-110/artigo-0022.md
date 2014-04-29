@@ -4,7 +4,7 @@
 
 — uma ou várias autoridades competentes referidas no n.º 1 do artigo 24.º, e/ou
 
-— um ou vários organismos de controlo na acepção do artigo 2.º do Regulamento (CE) n.º 882/2004 do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, relativo aos controlos oficiais realizados para assegurar a verificação do cumprimento da legislação relativa aos alimentos para animais e aos géneros alimentícios e das normas relativas à saúde e ao bem-estar dos animais ([^11^](http://publications.europa.eu/resource/cellar/fb5dcda1-dd44-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#E0011)), actuando como organismos de certificação de produtos.
+— um ou vários organismos de controlo na acepção do artigo 2.º do Regulamento (CE) n.º 882/2004 do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, relativo aos controlos oficiais realizados para assegurar a verificação do cumprimento da legislação relativa aos alimentos para animais e aos géneros alimentícios e das normas relativas à saúde e ao bem-estar dos animais ([^11^](http://publications.europa.eu/resource/cellar/c47272a4-6af1-45e5-9a71-ed6a99771962.0014.02/DOC_1#E0011)), actuando como organismos de certificação de produtos.
 
 Não obstante a legislação nacional, os custos da verificação do cumprimento das especificações constantes da ficha técnica são suportados pelos operadores sujeitos a tais controlos.
 

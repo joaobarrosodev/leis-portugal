@@ -1,6 +1,6 @@
 ### 24. Akvavit ou aquavit
 
-a) Entende-se por *akvavit* ou *aquavit* uma bebida espirituosa com alcaravia e/ou sementes de endro, aromatizada com um destilado de ervas ou especiarias;
+a) Entende-se por *akvavit ou aquavit* uma bebida espirituosa aromatizada com alcaravia e/ou sementes de endro, produzida com álcool etílico de origem agrícola, aromatizada com um destilado de ervas ou especiarias;
 
 b) O título alcoométrico volúmico mínimo do *akvavit* ou *aquavit* é de 37,5 %;
 
