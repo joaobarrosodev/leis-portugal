@@ -1,0 +1,5 @@
+###### Artigo 22.º — Comunicação dos ingredientes de produtos à base de plantas para fumar
+
+1. Os Estados-Membros exigem que os fabricantes e importadores de produtos à base de plantas para fumar apresentem às autoridades competentes a lista de todos os ingredientes, e respetivas quantidades, utilizados no fabrico de tais produtos, por marca e por tipo. Os fabricantes ou importadores informam também as autoridades competentes dos Estados-Membros em causa quando a composição de um produto for alterada de forma que afete a informação apresentem em aplicação do presente artigo. A informação exigida ao abrigo do presente artigo deve ser apresentada antes da comercialização de um produto à base de plantas para fumar novo ou modificado.
+
+2. Os Estados-Membros asseguram que as informações fornecidas nos termos do n.º 1 sejam disponibilizadas ao público num sítio *web*. Os Estados-Membros têm na devida consideração a necessidade de proteger o sigilo comercial quando disponibilizarem ao público essas informações. Os operadores económicos especificam exatamente quais as informações que consideram constituir sigilo comercial.
