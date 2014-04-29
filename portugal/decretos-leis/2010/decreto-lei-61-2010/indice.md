@@ -40,4 +40,6 @@
 
 [Artigo 15.º — Norma revogatória](artigo-0015.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se referem os artigos 4.º e 5.º)](anexo/anexo.md)

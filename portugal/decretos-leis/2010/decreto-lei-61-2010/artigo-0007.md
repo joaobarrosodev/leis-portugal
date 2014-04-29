@@ -4,7 +4,7 @@
 
 a) À ASAE;
 
-b) À DGAIEC.
+b) À AT.
 
 2 - O disposto no número anterior não prejudica o exercício de poderes de fiscalização atribuídos por lei a outras entidades.
 
@@ -15,3 +15,5 @@ b) À DGAIEC.
 5 - A adopção de uma medida de salvaguarda deve igualmente ser notificada pelas entidades fiscalizadoras à Direcção-Geral das Actividades Económicas (DGAE).
 
 6 - As entidades fiscalizadoras podem solicitar a colaboração de quaisquer outras entidades, no âmbito das respectivas competências, sempre que o julguem necessário ao exercício das suas funções.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 62/2014 - Diário da República n.º 80/2014, Série I de 2014-04-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2014-25343717), em vigor a partir de 2014-04-29
