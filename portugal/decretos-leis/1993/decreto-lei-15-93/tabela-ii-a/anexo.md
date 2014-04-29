@@ -1,5 +1,7 @@
 ## TABELA II-A
 
+5 (2-aminopropil)indole.
+
 1-benzilpiperazina (1-benzil-1,4-diazacilohexano, N-benzilpiperazina ou, de forma menos precisa, benzilpiperazina ou BZP).
 
 Bufotenina - 5-hidroxi-N-N-dimetiltripptamina.
@@ -73,6 +75,8 @@ TMA - (mais ou menos)-3,4,5-trimetoxi-a-metilfeniletilamina.
 TMA-2 (2,4,5-trimetoxianfetamina)
 
 Os sais das substâncias indicadas nesta tabela, sempre que a existência de tais sais seja possível.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 22/2014 - Diário da República n.º 81/2014, Série I de 2014-04-28](https://diariodarepublica.pt/dr/detalhe/lei/22-2014-25343722), em vigor a partir de 2014-04-29
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 13/2012 - Diário da República n.º 61/2012, Série I de 2012-03-26](https://diariodarepublica.pt/dr/detalhe/lei/13-2012-553932), em vigor a partir de 2012-03-27
 

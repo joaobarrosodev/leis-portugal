@@ -22,6 +22,8 @@ Metanfetamina - (+)-2-metilamino-1-fenilpropano.
 
 Metanfetamina, racemato - (mais ou menos)-2-metilamina-1-fenilpropano.
 
+4-metilanfetamina
+
 Metilfenidato - éster metílico do ácido 2 fenil-2-(2-piperidil) acético.
 
 Tetraidrocanabinol - os seguintes isómeros: (Delta) 6a (10a), (Delta) 6a (7), (Delta) 7, (Delta) 8, (Delta) 9, (Delta) 10, (Delta) (11).
@@ -29,5 +31,7 @@ Tetraidrocanabinol - os seguintes isómeros: (Delta) 6a (10a), (Delta) 6a (7), (
 Zipeprol — a-(a-metoxibenzil)-4-(b-metoxifenetil)-1-piperazineetanol.
 
 Os derivados e sais das substâncias inscritas nesta tabela, sempre que a sua existência seja possível, assim como todos os preparados em que estas substâncias estejam associadas a outros compostos, qualquer que seja a acção destes.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 22/2014 - Diário da República n.º 81/2014, Série I de 2014-04-28](https://diariodarepublica.pt/dr/detalhe/lei/22-2014-25343722), em vigor a partir de 2014-04-29
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 69/2001 - Diário da República n.º 47/2001, Série I-A de 2001-02-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2001-385468), em vigor a partir de 2001-02-25
