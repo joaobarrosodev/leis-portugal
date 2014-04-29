@@ -12,6 +12,8 @@ c) Coimas e outras sanções pecuniárias, custas e outros encargos legais;
 
 d) Reposições de pagamentos indevidos efetuados por qualquer instituição do sistema de segurança social.
 
-3 - O processo de execução de dívidas à segurança social aplica-se ainda às situações de incumprimento relativas a dívidas, reembolsos, reposições e restituições de prestações de qualquer natureza pagas pelo Fundo de Garantia de Alimentos Devidos a Menores, pelo Fundo de Garantia Salarial e pelo Fundo de Socorro Social.
+3 - O processo de execução de dívidas à segurança social aplica-se igualmente às situações de incumprimento relativas à obrigação de reposição de prestações de qualquer natureza pagas por fundos cujo funcionamento ou gestão, estratégica ou operacional, tenham sido legalmente entregues a instituições do sistema de segurança social.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 63/2014 - Diário da República n.º 81/2014, Série I de 2014-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2014-25343726), em vigor a partir de 2014-04-29
 
 > Alterado pelo/a Artigo 18.º do/a [Lei n.º 64/2012 - Diário da República n.º 246/2012, Série I de 2012-12-20](https://diariodarepublica.pt/dr/detalhe/lei/64-2012-190201), em vigor a partir de 2012-12-21

@@ -10,6 +10,8 @@
 
 [Artigo 4.º — Órgãos de execução](artigo-0004.md)
 
+[Artigo 3.º-A — Competência para a instauração e instrução do processo](artigo-0003-a.md)
+
 [Artigo 5.º — Competência dos tribunais administrativos e tributários](artigo-0005.md)
 
 [Artigo 6.º — Legislação aplicável](artigo-0006.md)
