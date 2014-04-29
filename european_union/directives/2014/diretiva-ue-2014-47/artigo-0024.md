@@ -1,0 +1,5 @@
+###### Artigo 24.º — Relatórios
+
+1. Até 20 de maio de 2016, a Comissão apresenta ao Parlamento Europeu e ao Conselho um relatório sobre a aplicação e os efeitos da presente diretiva. O relatório deve analisar, nomeadamente, o seu efeito no que se refere ao aumento da segurança rodoviária, bem como os custos e os benefícios da eventual inclusão das categorias N1 e O2 no âmbito de aplicação da presente diretiva.
+
+2. Até 20 de maio de 2022, a Comissão apresenta ao Parlamento Europeu e ao Conselho um relatório sobre a aplicação e os efeitos da presente diretiva, nomeadamente no que se refere à eficácia e à harmonização dos sistemas de classificação por níveis de risco, em especial na definição de um perfil de risco comparável entre as diferentes empresas. O relatório deve ser acompanhado de uma avaliação de impacto pormenorizada que analise os custos e os benefícios em toda a União. A avaliação de impacto deve ser disponibilizada ao Parlamento Europeu e ao Conselho pelo menos seis meses antes da apresentação de qualquer proposta legislativa, se adequado, para incluir novas categorias no âmbito de aplicação da presente diretiva.
