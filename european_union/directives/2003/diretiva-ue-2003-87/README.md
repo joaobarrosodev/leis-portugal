@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-06-25 | DIRECTIVA 2009/29/CE |
 | 2013-07-01 | ►A1 |
 | 2013-12-19 | DECISÃO N. o 1359/2013/UE |
+| 2014-04-30 | REGULAMENTO (UE) N. o 421/2014 |
