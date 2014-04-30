@@ -1,0 +1,9 @@
+###### Artigo 2.º
+
+O presente regulamento entra em vigor na data da sua publicação no *Jornal Oficial da União Europeia*.
+
+O presente regulamento é aplicável a partir de 30 de abril de 2014.
+
+O presente regulamento é obrigatório em todos os seus elementos e diretamente aplicável em todos os Estados-Membros.
+
+---
