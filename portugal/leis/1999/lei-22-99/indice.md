@@ -26,4 +26,6 @@
 
 [Artigo 10.º — Pagamento de despesas](artigo-0010.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Boletim de inscrição para candidatos à bolsa de agentes eleitorais](anexo/anexo.md)
