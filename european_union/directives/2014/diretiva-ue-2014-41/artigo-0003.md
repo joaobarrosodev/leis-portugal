@@ -1,0 +1,3 @@
+###### Artigo 3.º — Âmbito de aplicação da DEI
+
+A DEI abrange qualquer medida de investigação, com exceção da criação de uma equipa de investigação conjunta e da obtenção de elementos de prova por essa equipa, tal como previsto no artigo 13.º da Convenção relativa ao auxílio judiciário mútuo em matéria penal entre os Estados-Membros da União Europeia ([^14^](http://publications.europa.eu/resource/cellar/ae635f5b-e1be-43cf-b843-62a1ee7a919f.0015.02/DOC_1#E0014)) («Convenção») e na Decisão-Quadro 2002/465/JAI do Conselho ([^15^](http://publications.europa.eu/resource/cellar/ae635f5b-e1be-43cf-b843-62a1ee7a919f.0015.02/DOC_1#E0015)), exceto para efeitos de aplicação, respetivamente, do artigo 13.º, n.º 8, da Convenção, e do artigo 1.º, n.º 8, dessa decisão-quadro.
