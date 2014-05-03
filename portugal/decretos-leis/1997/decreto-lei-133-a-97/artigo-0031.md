@@ -15,3 +15,5 @@ e) A manifesta degradação qualitativa dos cuidados e tratamentos prestados aos
 f) O impedimento das acções de fiscalização;
 
 g) A violação de quaisquer outras normas ou exigências legais.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 33/2014 - Diário da República n.º 44/2014, Série I de 2014-03-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2014-572157), em vigor a partir de 2014-05-03
