@@ -1,0 +1,3 @@
+###### Artigo 1.º — Objeto e âmbito de aplicação
+
+O presente regulamento estabelece normas detalhadas para os operadores das aeronaves de países terceiros referidas no artigo 4.º, n.º 1, alínea d), do Regulamento (CE) n.º 216/2008 que realizam operações de transporte aéreo comercial no território abrangido pelas disposições do Tratado, ou com partida ou destino no mesmo, nomeadamente as condições de emissão, manutenção, alteração, limitação, suspensão ou revogação dessas autorizações, as prerrogativas e responsabilidades dos seus titulares e as situações em que as operações devem, por motivos de segurança, ser proibidas, limitadas ou sujeitas a determinadas condições.
