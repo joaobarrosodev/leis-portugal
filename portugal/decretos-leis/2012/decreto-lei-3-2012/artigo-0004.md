@@ -40,6 +40,8 @@ r) Propor a celebração e colaborar na elaboração dos acordos bilaterais de s
 
 3 - O diretor-geral exerce ainda as competências previstas para os titulares de cargos de direção superior nos termos do estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado, aprovado pela Lei n.º 2/2004, de 15 de janeiro.
 
-4 - Compete ao subdirector-geral substituir o director-geral nas suas faltas e impedimentos e exercer as competências que por este lhe sejam delegadas ou subdelegadas.
+4 - Os subdiretores gerais exercem as competências que lhes sejam delegadas ou subdelegadas pelo diretor-geral, competindo a este designar o subdiretor geral que o substitui nas suas faltas e impedimentos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 69/2014 - Diário da República n.º 89/2014, Série I de 2014-05-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2014-25343754), em vigor a partir de 2014-05-10
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 162/2013 - Diário da República n.º 235/2013, Série I de 2013-12-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-2013-484376), em vigor a partir de 2013-12-05

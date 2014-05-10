@@ -6,6 +6,8 @@
 
 [Artigo 2.º — Missão e atribuições](artigo-0002.md)
 
+[Artigo 2.º-A — Competências do Centro Nacional de Cibergurança](artigo-0002-a.md)
+
 [Artigo 3.º — Órgãos](artigo-0003.md)
 
 [Artigo 3.º-A — Recrutamento e provimento](artigo-0003-a.md)
@@ -15,6 +17,8 @@
 [Artigo 5.º — Tipo de organização interna](artigo-0005.md)
 
 [Artigo 6.º — Mapa de pessoal e recrutamento](artigo-0006.md)
+
+[Artigo 6.º-A — Exercício de funções no Centro Nacional de Cibersegurança](artigo-0006-a.md)
 
 [Artigo 7.º — Direitos, deveres e incompatibilidades](artigo-0007.md)
 
@@ -27,6 +31,8 @@
 [Artigo 11.º — Receitas](artigo-0011.md)
 
 [Artigo 12.º — Despesas](artigo-0012.md)
+
+[Artigo 12.º-A — Dispensa de parecer prévio e de publicitação](artigo-0012-a.md)
 
 [Artigo 13.º — Mapa de cargos de direcção](artigo-0013.md)
 
