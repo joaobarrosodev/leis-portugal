@@ -82,6 +82,8 @@
 
 [Artigo 35.º — Entrada em vigor](artigo-0035.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Conteúdo da formação a que se refere o artigo 10.º](anexo-i/anexo.md)
 
 [Anexo II — Formação de qualificação inicial comum prevista na alínea a) do n.º 1 do artigo 6.º](anexo-ii/anexo.md)

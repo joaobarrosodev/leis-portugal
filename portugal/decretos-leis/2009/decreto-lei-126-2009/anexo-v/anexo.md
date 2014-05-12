@@ -10,11 +10,11 @@ Os métodos de verificação das características físicas das cartas destinados
 
 A página 1 contém:
 
-a) As menções «Carta de qualificação de motorista» e «República Portuguesa» impressas em caracteres maiúsculos;
+a) As menções «Carta de qualificação de motorista» e «República Portuguesa» impressas em carateres maiúsculos;
 
-b) A letra «P» em maiúscula, como sinal distintivo de Portugal, impressa em negativo num rectângulo azul rodeado por 12 estrelas amarelas;
+b) A letra «P» em maiúscula, como sinal distintivo de Portugal, impressa em negativo num retângulo azul rodeado por 12 estrelas amarelas;
 
-c) As siglas distintivas dos Estados membros emissores são as seguintes:
+c) As seguintes siglas distintivas dos Estados-Membros emissores:
 
 B: Bélgica;
 
@@ -33,6 +33,8 @@ GR: Grécia;
 E: Espanha;
 
 F: França;
+
+HR: Croácia;
 
 IRL: Irlanda;
 
@@ -100,9 +102,9 @@ b) Número de série;
 
 8 - Residência, domicílio ou endereço postal (menção facultativa);
 
-9 - (Sub)categorias de veículos para as quais o motorista satisfaz as obrigações de qualificação inicial e de formação contínua;
+9 - Categorias de veículos para as quais o motorista satisfaz as obrigações de qualificação inicial e de formação contínua;
 
-e) A menção «Modelo das Comunidades Europeias» e a menção «Carta de qualificação de motorista» nas outras línguas da Comunidade, impressa, a azul a fim de constituir o trama de fundo da carta:
+e) A menção «Modelo das Comunidades Europeias» e a menção «Carta de qualificação de motorista» nas demais línguas da Comunidade, impressa, a azul a fim de constituir o trama de fundo da carta:
 
 (ver documento original)
 
@@ -116,15 +118,15 @@ A página 2 contém:
 
 a):
 
-9 - As (sub)categorias de veículos para as quais o motorista satisfaz as obrigações de qualificação inicial e de formação contínua;
+10 - As categorias de veículos para as quais o motorista satisfaz as obrigações de qualificação inicial e de formação contínua;
 
-10 - O código comunitário «95 - Motorista titular de um CAM que satisfaz a obrigação de aptidão profissional prevista no artigo 3.º até (por exemplo: 95.01.01. 2012)», previsto no artigo 10.º da Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0059" title="Link para Directiva da Comunidade Europeia">2003/59/CE</a>, do Parlamento Europeu e do Conselho, de 15 de Julho;
+11 - O código comunitário «95 - Motorista titular de um CAM que satisfaz a obrigação de aptidão profissional prevista no artigo 3.º até (por exemplo: 95.01.01. 2012)», previsto no artigo 10.º da Diretiva n.º 2003/59/CE, do Parlamento Europeu e do Conselho, de 15 de julho;
 
-11 - Um espaço reservado para a eventual inscrição das menções indispensáveis à gestão ou relativas à segurança rodoviária (menção facultativa). No caso de a menção dizer respeito a uma rubrica definida no presente anexo, essa menção deve ser precedida do número da rubrica correspondente;
+12 - Um espaço reservado para a eventual inscrição das menções indispensáveis à gestão ou relativas à segurança rodoviária (menção facultativa). No caso de a menção dizer respeito a uma rubrica definida no presente anexo, essa menção deve ser precedida do número da rubrica correspondente;
 
 b) Uma explicação das rubricas numeradas que surgem nas faces 1 e 2 da carta [pelo menos as rubricas 1, 2, 3, 4a), 4b), 4c), 5a), 5b) e 10].
 
-3 - Segurança, incluindo a protecção de dados. - Os diferentes elementos constitutivos da carta destinam-se a excluir qualquer falsificação ou manipulação e a detectar qualquer tentativa deste tipo.
+3 - Segurança, incluindo a proteção de dados. - Os diferentes elementos constitutivos da carta destinam-se a excluir qualquer falsificação ou manipulação e a detetar qualquer tentativa deste tipo.
 
 O nível de segurança da carta é, pelo menos, comparável ao nível de segurança da carta de condução.
 
@@ -141,3 +143,5 @@ Face 1
 Face 2
 
 (ver documento original)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 65/2014 - Diário da República n.º 87/2014, Série I de 2014-05-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2014-25343743), em vigor a partir de 2014-05-12
