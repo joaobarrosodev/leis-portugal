@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2014-03-17 | Regulamento (UE) n. ° 269/2014 do Conselho, de 17 de março de 2014 |
 | 2014-03-21 | Regulamento de Execução (UE) n. o 284/2014 |
+| 2014-05-12 | Regulamento de Execução (UE) n. o 433/2014 e mais 2 atos |

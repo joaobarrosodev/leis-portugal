@@ -6,7 +6,7 @@ O CONSELHO DA UNIÃO EUROPEIA,
 
 Tendo em conta o Tratado sobre o Funcionamento da União Europeia, nomeadamente o artigo 215.º,
 
-Tendo em conta a Decisão 2014/145/PESC de 17 de março de 2014 que impõe medidas restritivas no que diz respeito a ações que comprometam ou ameacem a integridade territorial, a soberania e a independência da Ucrânia ([^1^](http://publications.europa.eu/resource/cellar/daa1995d-e1c4-11e3-8cd4-01aa75ed71a1.0015.02/DOC_1#E0001)),
+Tendo em conta a Decisão 2014/145/PESC de 17 de março de 2014 que impõe medidas restritivas no que diz respeito a ações que comprometam ou ameacem a integridade territorial, a soberania e a independência da Ucrânia ([^1^](http://publications.europa.eu/resource/cellar/433ed979-0847-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#E0001)),
 
 Tendo em conta a proposta conjunta da Alta Representante da União Europeia para os Negócios Estrangeiros e a Política de Segurança e da Comissão Europeia,
 
@@ -26,7 +26,7 @@ Tendo em conta a proposta conjunta da Alta Representante da União Europeia para
 
 (8) O procedimento de alteração da lista constante do anexo I do presente regulamento deverá comportar a obrigação de comunicar às pessoas singulares ou coletivas, entidades ou organismos designados os motivos da sua inclusão na lista, de modo a dar-lhes a oportunidade de apresentarem as suas observações. Caso sejam apresentadas observações ou novos elementos de prova substanciais, o Conselho deverá proceder à reapreciação da sua decisão em função dessas observações e informar em conformidade a pessoa, entidade ou organismo em causa.
 
-(9) Para efeitos da aplicação do presente regulamento e a fim de criar a máxima segurança jurídica na União, deverão ser divulgados os nomes e outros dados pertinentes das pessoas singulares e coletivas, entidades e organismos cujos fundos e recursos económicos devam ser congelados em conformidade com o presente regulamento. Qualquer tratamento de dados pessoais deve respeitar o disposto no Regulamento (CE) n.º 45/2001 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/daa1995d-e1c4-11e3-8cd4-01aa75ed71a1.0015.02/DOC_1#E0002)) e na Diretiva 95/46/CE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/daa1995d-e1c4-11e3-8cd4-01aa75ed71a1.0015.02/DOC_1#E0003)).
+(9) Para efeitos da aplicação do presente regulamento e a fim de criar a máxima segurança jurídica na União, deverão ser divulgados os nomes e outros dados pertinentes das pessoas singulares e coletivas, entidades e organismos cujos fundos e recursos económicos devam ser congelados em conformidade com o presente regulamento. Qualquer tratamento de dados pessoais deve respeitar o disposto no Regulamento (CE) n.º 45/2001 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/433ed979-0847-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#E0002)) e na Diretiva 95/46/CE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/433ed979-0847-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#E0003)).
 
 (10) A fim de garantir a eficácia das medidas nele previstas, o presente regulamento deverá entrar em vigor imediatamente,
 

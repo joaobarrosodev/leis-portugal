@@ -1,6 +1,6 @@
 ###### Artigo 3.º
 
-1. O anexo I enumera as pessoas singulares que, nos termos do artigo 2.º da Decisão 2014/145/PESC, foram identificadas pelo Conselho como sendo responsáveis por ações que comprometem ou ameaçam a integridade territorial, a soberania e a independência da Ucrânia, bem como as pessoas singulares ou coletivas, entidades ou organismos a elas associados.
+1. O Anexo I inclui as pessoas singulares responsáveis por ações ou políticas, ou que apoiem ativamente ou apliquem tais ações ou políticas, as quais comprometam ou ameacem a integridade territorial, a soberania e a independência da Ucrânia, ou a estabilidade ou segurança no país, ou obstruam o trabalho desenvolvido pelas organizações internacionais na Ucrânia, bem como as pessoas singulares ou coletivas, entidades ou organismos a elas associadas, ou ainda as pessoas coletivas, entidades ou organismos presentes na Crimeia ou em Sebastopol cujo direito de propriedade tenha sido transferido ao arrepio da legislação ucraniana, ou as pessoas coletivas, entidades ou organismos que tenham beneficiado dessa transferência.
 
 2. O Anexo I indica os motivos que justificam a inclusão na lista das pessoas singulares ou coletivas, entidades e organismos em causa.
 
