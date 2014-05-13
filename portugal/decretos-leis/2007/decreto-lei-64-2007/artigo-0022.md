@@ -4,4 +4,6 @@
 
 2 - Com o requerimento de substituição devem ser apresentados os documentos comprovativos da alteração.
 
-3 - O pedido de substituição é indeferido se as alterações não respeitarem as condições de instalação e de funcionamento legalmente estabelecidas.
+3 - O pedido de substituição é indeferido se as alterações não respeitarem as condições referidas no artigo 12.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 33/2014 - Diário da República n.º 44/2014, Série I de 2014-03-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2014-572157), em vigor a partir de 2014-05-13

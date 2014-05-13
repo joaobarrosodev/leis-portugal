@@ -14,7 +14,9 @@
 
 [Artigo 5.º — Regulamentação específica](artigo-0005.md)
 
-### Capítulo II — Licenciamento ou autorização da construção
+### Capítulo II — Licenciamento da construção e autorização de utilização
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 33/2014 - Diário da República n.º 44/2014, Série I de 2014-03-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2014-572157)
 
 [Artigo 6.º — Condições de instalação dos estabelecimentos](artigo-0006.md)
 
@@ -26,15 +28,17 @@
 
 [Artigo 10.º — Licença ou autorização de utilização](artigo-0010.md)
 
-### Capítulo III — Licenciamento da actividade
+### Capítulo III — Licenciamento do funcionamento
 
-[Artigo 11.º — Âmbito](artigo-0011.md)
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 33/2014 - Diário da República n.º 44/2014, Série I de 2014-03-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2014-572157)
 
-[Artigo 12.º — Concessão da licença](artigo-0012.md)
+[Artigo 11.º — Início da atividade](artigo-0011.md)
 
-[Artigo 13.º — Legitimidade para requerer o licenciamento](artigo-0013.md)
+[Artigo 12.º — Condições para a concessão da licença](artigo-0012.md)
 
-[Artigo 14.º — Impedimentos](artigo-0014.md)
+[Artigo 13.º — Impedimentos](artigo-0013.md)
+
+[Artigo 14.º — Legitimidade para requerer o licenciamento](artigo-0014.md)
 
 [Artigo 15.º — Requerimento](artigo-0015.md)
 
@@ -58,7 +62,7 @@
 
 [Artigo 24.º — Denominação dos estabelecimentos](artigo-0024.md)
 
-[Artigo 25.º — Contratos de alojamento e prestação de serviços](artigo-0025.md)
+[Artigo 25.º — Contratos de prestação de serviços](artigo-0025.md)
 
 [Artigo 26.º — Regulamento interno](artigo-0026.md)
 
@@ -68,7 +72,7 @@
 
 [Artigo 29.º — Taxas](artigo-0029.md)
 
-[Artigo 30.º — Outras obrigações das entidades gestoras](artigo-0030.md)
+[Artigo 30.º — Obrigações específicas das entidades gestoras](artigo-0030.md)
 
 ### Capítulo V — Avaliação e fiscalização
 
@@ -94,7 +98,9 @@
 
 [Artigo 39.º — Condições da celebração de acordos de cooperação](artigo-0039.md)
 
-### Capítulo VIII — Disposições finais e transitórias
+### Capítulo VIII — Regime sancionatório
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 33/2014 - Diário da República n.º 44/2014, Série I de 2014-03-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2014-572157), em vigor a partir de 2014-05-13
 
 [Artigo 40.º — Publicidade dos actos](artigo-0040.md)
 
@@ -113,5 +119,31 @@
 [Artigo 47.º — Norma revogatória](artigo-0047.md)
 
 [Artigo 48.º — Entrada em vigor](artigo-0048.md)
+
+### Capítulo IX — Disposições finais e transitórias
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 33/2014 - Diário da República n.º 44/2014, Série I de 2014-03-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2014-572157), em vigor a partir de 2014-05-13
+
+[Artigo 39.º-A — Contraordenações](artigo-0039-a.md)
+
+[Artigo 39.º-B — Infrações muito graves](artigo-0039-b.md)
+
+[Artigo 39.º-C — Infrações graves](artigo-0039-c.md)
+
+[Artigo 39.º-D — Infrações leves](artigo-0039-d.md)
+
+[Artigo 39.º-E — Coimas](artigo-0039-e.md)
+
+[Artigo 39.º-F — Negligência e tentativa](artigo-0039-f.md)
+
+[Artigo 39.º-G — Limites máximos e mínimos das coimas](artigo-0039-g.md)
+
+[Artigo 39.º-H — Sanções acessórias](artigo-0039-h.md)
+
+[Artigo 39.º-I — Determinação da medida da coima](artigo-0039-i.md)
+
+[Artigo 39.º-J — Destino das coimas](artigo-0039-j.md)
+
+[Artigo 39.º-K — Regime processual](artigo-0039-k.md)
 
 [Assinatura](assinatura.md)

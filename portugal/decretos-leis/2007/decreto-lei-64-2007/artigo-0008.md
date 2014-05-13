@@ -4,11 +4,11 @@
 
 a) As condições de localização do estabelecimento;
 
-b) O cumprimento das normas estabelecidas no presente decreto-lei e das condições definidas nos termos do artigo 5.º;
+b) O cumprimento das normas estabelecidas no presente decreto-lei e nos diplomas específicos e instrumentos regulamentares respeitantes às condições de instalação dos estabelecimentos;
 
 c) A adequação, do ponto de vista funcional e formal, das instalações projectadas ao uso pretendido;
 
-d) A lotação máxima do estabelecimento.
+d) A capacidade do estabelecimento..
 
 2 - O parecer da Autoridade Nacional de Protecção Civil incide sobre a verificação do cumprimento das regras de segurança contra riscos de incêndio das instalações ou do edifício.
 
@@ -21,5 +21,7 @@ d) A lotação máxima do estabelecimento.
 6 - O prazo previsto no número anterior pode ser prorrogado, uma só vez, por igual período, em condições excepcionais e devidamente fundamentadas.
 
 7 - Considera-se haver concordância das entidades consultadas se os respectivos pareceres não forem recebidos dentro do prazo fixado nos números anteriores.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 33/2014 - Diário da República n.º 44/2014, Série I de 2014-03-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2014-572157), em vigor a partir de 2014-05-13
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 99/2011 - Diário da República n.º 187/2011, Série I de 2011-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2011-671204), em vigor a partir de 2011-10-03

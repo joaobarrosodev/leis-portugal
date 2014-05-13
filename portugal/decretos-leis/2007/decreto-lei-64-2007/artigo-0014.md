@@ -1,9 +1,5 @@
-###### Artigo 14.º — Impedimentos
+###### Artigo 14.º — Legitimidade para requerer o licenciamento
 
-1 - Não podem exercer funções, a qualquer título, nos estabelecimentos as pessoas relativamente às quais se verifique algum dos seguintes impedimentos:
+Podem requerer o licenciamento do funcionamento para uma resposta social, as pessoas singulares e coletivas que pretendam desenvolver as respostas sociais referidas no artigo 4.º, independentemente do título de utilização das instalações a elas afetas, desde que seja observado o disposto no artigo anterior.
 
-a) Terem sido interditadas do exercício das actividades em qualquer estabelecimento abrangido pelo presente decreto-lei;
-
-b) Terem sido condenadas, por sentença transitada em julgado, qualquer que tenha sido a natureza do crime, nos casos em que tenha sido decretada a interdição de profissão relacionada com a actividade de estabelecimentos de idêntica natureza.
-
-2 - Tratando-se de pessoa colectiva, os impedimentos aplicam-se às pessoas dos administradores, sócios gerentes, gerentes ou membros dos órgãos sociais das instituições.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 33/2014 - Diário da República n.º 44/2014, Série I de 2014-03-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2014-572157), em vigor a partir de 2014-05-13
