@@ -2,7 +2,7 @@
 
 1 - Os membros do Conselho do Ensino Superior Militar:
 
-a) São nomeados para um mandato de dois anos, renovável, até um máximo de dois mandatos;
+a) São nomeados para um mandato de dois anos, renovável, sem prejuízo da faculdade de exoneração a todo o tempo;
 
 b) Podem solicitar a suspensão do mandato, até ao máximo de seis meses, devendo, para o efeito, apresentar o respectivo pedido, devidamente fundamentado, ao presidente do Conselho do Ensino Superior Militar.
 
@@ -15,3 +15,5 @@ a) Deixem de ser reconhecidos como seus representantes pelas entidades que os de
 b) Não cumpram os deveres de participação assídua inerentes ao mandato que exercem;
 
 c) Renunciem ao mandato, devendo informar as entidades que os nomearam.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 100/2014 - Diário da República n.º 90/2014, Série I de 2014-05-12](https://diariodarepublica.pt/dr/detalhe/portaria/100-2014-25343685), em vigor a partir de 2014-05-13
