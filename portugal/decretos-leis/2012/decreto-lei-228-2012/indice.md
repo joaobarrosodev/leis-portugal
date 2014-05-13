@@ -32,6 +32,8 @@
 
 [Artigo 15.º — Entrada em vigor](artigo-0015.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se refere o n.º 4 do artigo 1.º)](anexo-i/anexo.md)
 
 [Anexo II — (a que se refere o artigo 11.º)](anexo-ii/anexo.md)

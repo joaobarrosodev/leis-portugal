@@ -1,23 +1,35 @@
 ###### Artigo 2.º — Missão e atribuições
 
-1 - As CCDR têm por missão executar as políticas de ambiente, de ordenamento do território e cidades e de desenvolvimento regional, ao nível das suas respetivas áreas geográficas de atuação, e apoiar tecnicamente as autarquias locais e as suas associações.
+1 - As CCDR têm por missão assegurar a coordenação e a articulação das diversas políticas sectoriais de âmbito regional, bem como executar as políticas de ambiente, de ordenamento do território e cidades, e apoiar tecnicamente as autarquias locais e as suas associações, ao nível das respetivas áreas geográficas de atuação.
 
 2 - As CCDR prosseguem, no âmbito das circunscrições territoriais respetivas, as seguintes atribuições:
 
-a) Contribuir para a definição das bases gerais da política de desenvolvimento regional, no âmbito da política de desenvolvimento económico e social do País, dinamizando e participando nos processos de planeamento estratégico de base territorial, bem como fomentar parcerias entre agentes regionais e elaborar programas integrados visando a coesão e a competitividade territoriais;
+a) Contribuir para a definição da política de desenvolvimento regional no quadro da política de desenvolvimento económico e social do País, dinamizando e participando nos processos de planeamento estratégico de base territorial, bem como fomentar parcerias entre agentes regionais, desenvolver estudos de articulação de políticas setoriais no espaço regional e elaborar programas integrados visando a coesão e a competitividade territoriais;
 
-b) Executar, avaliar e fiscalizar, ao nível regional, as políticas de ambiente e de ordenamento do território, articulando-se, para o efeito, com os outros serviços e organismos do MAMAOT;
+b) Assegurar a articulação entre instituições da administração direta do Estado, autarquias locais e entidades equiparadas e dinamizar a cooperação inter-regional transfronteiriça, contribuindo para a integração europeia do espaço regional e para o reforço da sua competitividade, com base em estratégias de desenvolvimento sustentável de níveis regional e local;
 
-c) Garantir a elaboração, acompanhamento e avaliação dos instrumentos de gestão territorial e assegurar a sua articulação com o Programa Nacional da Política de Ordenamento do Território;
+c) Promover e garantir uma adequada articulação intersetorial entre os serviços desconcentrados de âmbito regional, em termos de concertação estratégica e de planeamento das intervenções de natureza ambiental, económica e social, numa ótica de desenvolvimento regional;
 
-d) Assegurar o cumprimento das responsabilidades de gestão que lhe estão confiadas no âmbito da política de coesão e de outras políticas da União Europeia;
+d) Apoiar tecnicamente as autarquias locais e as suas associações;
 
-e) Dinamizar a cooperação inter-regional e transfronteiriça e assegurar a articulação entre instituições da administração direta do Estado, autarquias locais e entidades equiparadas, contribuindo para a integração europeia do espaço regional e para o reforço da sua competitividade interna e externa com base em estratégias de desenvolvimento sustentável de níveis regional e local;
+e) Executar, avaliar e fiscalizar, ao nível regional, as políticas de ambiente e de ordenamento do território;
 
-f) Apoiar tecnicamente as autarquias locais e as suas associações, em articulação com a Direção-Geral das Autarquias Locais;
+f) Garantir a elaboração, acompanhamento e avaliação dos instrumentos de gestão territorial, assegurando a sua articulação com os instrumentos de gestão territorial de âmbito nacional e regional;
 
-g) Promover e garantir uma adequada articulação intersectorial entre os serviços desconcentrados de âmbito regional, em termos de concertação estratégica e de planea-mento das intervenções de natureza ambiental, económica e social, numa ótica de desenvolvimento regional;
+g) Assegurar o cumprimento das responsabilidades de gestão que lhes sejam confiadas no âmbito da política de coesão da União Europeia em Portugal;
 
-h) Dinamizar e promover, na respetiva região, as necessárias políticas públicas com o objetivo de contribuir para a sua competitividade económica e social.
+h) Dinamizar e promover, na respetiva região, as necessárias políticas públicas com o objetivo de contribuir para a sua competitividade económica e social e para a sustentabilidade.
 
-3 - As CCDR integram a rede de pontos focais do Observatório do Ordenamento do Território e do Urbanismo e participam no desenvolvimento do Sistema Nacional de Informação Territorial.
+3 - A CCDR Norte tem, ainda, por missão proteger, conservar e valorizar, bem como divulgar e promover, a «Paisagem Cultural Evolutiva e Viva do Alto Douro Vinhateiro», abrangendo territorialmente a área da Região Demarcada do Douro, prosseguindo as seguintes atribuições:
+
+a) Zelar pela manutenção dos atributos que conferem integridade e autenticidade à «Paisagem Cultural Evolutiva e Viva do Alto Douro Vinhateiro» como Património Mundial, com vista a preservar o seu valor universal excecional, bem como a salvaguardar os valores paisagísticos, ambientais e culturais em presença, em articulação com os municípios e com as demais entidades públicas territorialmente competentes;
+
+b) Participar no estudo e no desenvolvimento de políticas públicas para o Alto Douro Vinhateiro consonantes com as exigências da Convenção para a Proteção do Património Mundial, Cultural e Natural, adotada pela Conferência Geral da Organização das Nações Unidas para a Educação, Ciência e Cultura (UNESCO) e aprovada, para adesão, pelo Decreto n.º 49/79, de 6 de junho;
+
+c) Promover a articulação e coordenação entre as entidades das administrações central e local com competências na Região do Douro;
+
+d) Dinamizar ações para o desenvolvimento integrado da Região;
+
+e) Estimular a participação e a iniciativa da sociedade civil.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 68/2014 - Diário da República n.º 88/2014, Série I de 2014-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2014-25343749), em vigor a partir de 2014-05-13

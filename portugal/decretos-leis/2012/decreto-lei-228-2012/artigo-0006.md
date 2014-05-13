@@ -6,7 +6,7 @@
 
 3 - O conselho de coordenação intersectorial pode, em razão das matérias a tratar, chamar a participar nos seus trabalhos entidades externas ao conselho.
 
-4 - Os membros do conselho de coordenação intersectorial são designados, sob proposta dos respetivos membros do Governo, pelo membro do Governo de que dependem as CCDR.
+4 - Os membros do conselho de coordenação intersectorial são designados, sob proposta dos respetivos membros do Governo, pelos membros do Governo responsáveis pelas áreas do desenvolvimento regional, do ambiente e do ordenamento do território.
 
 5 - Compete ao conselho de coordenação intersectorial:
 
@@ -27,3 +27,5 @@ g) Propor medidas de racionalização da administração desconcentrada, bem com
 h) Aprovar o respetivo regulamento de funcionamento.
 
 6 - A participação no conselho de coordenação intersectorial não é remunerada.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 68/2014 - Diário da República n.º 88/2014, Série I de 2014-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2014-25343749), em vigor a partir de 2014-05-13

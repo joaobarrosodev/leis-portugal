@@ -28,7 +28,7 @@ k) Até duas individualidades de reconhecido mérito na região, indicados sob p
 
 3 - Participam no conselho regional, sem direito de voto, o presidente da CCDR e os membros do conselho de coordenação intersectorial.
 
-4 - A designação dos membros do conselho regional é efetuada por despacho do membro do Governo de que dependem as CCDR.
+4 - A designação dos membros do conselho regional é efetuada por despacho dos membros do Governo responsáveis pelas áreas do desenvolvimento regional, do ambiente e do ordenamento do território.
 
 5 - Considera-se constituído o conselho regional quando se encontrar designada metade dos membros com direito de voto.
 
@@ -63,3 +63,5 @@ l) Pronunciar-se sobre as medidas de descentralização e desconcentração admi
 m) Eleger os representantes das autarquias locais da área de atuação da respetiva CCDR para o Conselho Económico e Social, de acordo com a alínea l) do n.º 1 do artigo 3.º da Lei n.º 108/91, de 17 de agosto, alterada pelas Leis n.os 80/98, de 24 de novembro, 128/99, de 20 de agosto, 12/2003, de 20 de maio, e 37/2004, de 13 de agosto.
 
 8 - A participação no conselho regional não é remunerada.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 68/2014 - Diário da República n.º 88/2014, Série I de 2014-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2014-25343749), em vigor a partir de 2014-05-13

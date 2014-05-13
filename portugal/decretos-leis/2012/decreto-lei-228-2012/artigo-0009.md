@@ -22,4 +22,6 @@ h) Quaisquer outras receitas que por lei, contrato ou outro título lhes sejam a
 
 3 - As receitas referidas no número anterior obedecem ao regime de tesouraria do Estado e são consignadas à realização de despesas das CCDR durante a execução do orçamento do ano a que respeitam, podendo os saldos não utilizados transitar para o ano seguinte, nos termos do decreto-lei de execução orçamental anual.
 
-4 - O elenco dos serviços prestados pelas CCDR, referidos na alínea b) do n.º 2, bem como o montante das taxas a cobrar pela sua prestação, é definido por portaria dos membros do Governo responsáveis pela área das finanças e de que dependem as CCDR.
+4 - O elenco dos serviços prestados pelas CCDR, referidos na alínea b) do n.º 2, bem como o montante das taxas a cobrar pela sua prestação, é definido por portaria dos membros do Governo responsáveis pelas áreas das finanças, do desenvolvimento regional, do ambiente e do ordenamento do território.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 68/2014 - Diário da República n.º 88/2014, Série I de 2014-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2014-25343749), em vigor a partir de 2014-05-13
