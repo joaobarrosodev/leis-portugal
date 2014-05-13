@@ -1,0 +1,11 @@
+###### Artigo 8.º — Rede de Espaços do Cidadão
+
+1 - Os Espaços do Cidadão constituem-se em Rede, cuja coordenação e gestão global compete à AMA, I. P.
+
+2 - A AMA, I. P., desenvolve e mantém uma plataforma online gratuita, disponível também em equipamentos móveis, onde se identificam e georreferenciam todos os Espaços do Cidadão e os serviços e organismos do Estado.
+
+3 - A plataforma referida no número anterior inclui a informação atualizada sobre os atos que o cidadão ou o agente económico pode em concreto realizar nos locais nela identificados, bem como outras informações relevantes tais como horários e contactos.
+
+4 - Na plataforma deve constar informação atualizada relativamente ao portal ou sítio na Internet onde os atos referidos no número anterior podem ser realizados autónoma e digitalmente pelo cidadão ou agente económico.
+
+5 - Em cada Espaço do Cidadão é sempre identificado, de forma visível para os utentes, o conjunto de atos que nele podem ser praticados, bem como os locais mais próximos onde se possam realizar aqueles que nele não estejam disponíveis.
