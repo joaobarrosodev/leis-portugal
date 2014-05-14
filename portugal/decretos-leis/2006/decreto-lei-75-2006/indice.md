@@ -10,7 +10,7 @@
 
 [Artigo 4.º — Medidas de segurança](artigo-0004.md)
 
-[Artigo 5.º — EP - Estradas de Portugal, E. P. E.](artigo-0005.md)
+[Artigo 5.º — Autoridade administrativa](artigo-0005.md)
 
 [Artigo 6.º — Poderes da autoridade administrativa](artigo-0006.md)
 
@@ -49,6 +49,8 @@
 [Artigo 23.º — Aplicação gradual](artigo-0023.md)
 
 [Artigo 24.º — Entrada em vigor](artigo-0024.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I](anexo-i/anexo.md)
 
