@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 79/2014
+
+Aprova o regime jurídico da habilitação profissional para a docência na educação pré-escolar e nos ensinos básico
+
+- Identificador: `pt:dre:25344769:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2014-73250886)
+- Registo no leis-portugal: `data/portugal/decretos-leis/2014/decreto-lei-79-2014.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2014-05-14 | Decreto-Lei n.º 79/2014 |
