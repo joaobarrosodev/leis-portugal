@@ -10,8 +10,10 @@ b) O ICP - Autoridade Nacional de Comunicações;
 
 c) O Instituto Nacional de Aviação Civil, I.P.;
 
-d) O Instituto da Mobilidade e dos Transportes, I.P., nas suas atribuições em matéria de regulação, de promoção e defesa da concorrência no âmbito dos transportes terrestres, fluviais e marítimos.
+d) (Revogada).
 
 2 - As entidades referidas nas alíneas b) e c) do número anterior são objeto de redenominação, passando a designar-se Autoridade Nacional de Comunicações e Autoridade Nacional da Aviação Civil, respetivamente, ao abrigo e nos termos do disposto no artigo 4.º da Lei n.º 67/2013, de 28 de agosto.
 
 3 - A entidade referida na alínea d) do número anterior é objeto de reestruturação, sucedendo-lhe a Autoridade da Mobilidade e dos Transportes nas suas atribuições em matéria de regulação, de promoção e defesa da concorrência no âmbito dos transportes terrestres, fluviais e marítimos, ao abrigo e nos termos do disposto no artigo 4.º da Lei n.º 67/2013, de 28 de agosto.
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 78/2014 - Diário da República n.º 92/2014, Série I de 2014-05-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2014-25344768), em vigor a partir de 2014-05-15

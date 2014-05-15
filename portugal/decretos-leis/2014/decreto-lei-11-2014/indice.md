@@ -60,6 +60,8 @@
 
 [Artigo 23.º — ICP - Autoridade Nacional de Comunicações](artigo-0023.md)
 
+[Artigo 23.º-B](artigo-0023-b.md)
+
 #### Secção IV — Outras estruturas
 
 [Artigo 24.º — Conselho Nacional para o Empreendedorismo e a Inovação](artigo-0024.md)
@@ -93,6 +95,8 @@
 [Artigo 37.º — Norma revogatória](artigo-0037.md)
 
 [Artigo 38.º — Entrada em vigor](artigo-0038.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — (a que se refere o artigo 30.º)](anexo-i/anexo.md)
 
