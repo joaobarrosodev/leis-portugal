@@ -1,25 +1,31 @@
 ###### Artigo 5.º
 
-1. No caso de projectos que, em conformidade com o disposto no artigo 4.º, devem ser submetidos a uma avaliação de impacto no ambiente, nos termos do presente artigo e dos artigos 6.º a 10.º, os Estados-Membros adoptarão as medidas necessárias para assegurar que o dono da obra forneça, de uma forma adequada, as informações especificadas no anexo IV, na medida em que:
+1. Caso seja necessária uma avaliação de impacto ambiental, o dono da obra elabora e apresenta um estudo de impacto ambiental. As informações a fornecer pelo dono da obra devem incluir, pelo menos:
 
-a) Os Estados-Membros considerem que essas informações são adequadas a uma determinada fase do processo de aprovação e às características específicas de um projecto determinado ou de um tipo de projecto e dos elementos do ambiente que possam ser afectados;
+a) Uma descrição do projeto, incluindo as informações relativas à sua localização, conceção, dimensões e outras características relevantes do projeto;
 
-b) Os Estados-Membros considerem que pode exigir-se razoavelmente que um dono da obra reúna essas informações, atendendo, nomeadamente, aos conhecimentos e aos métodos de avaliação existentes.
+b) Uma descrição dos potenciais efeitos significativos do projeto no ambiente;
 
-2. Os Estados-Membros adoptarão as medidas necessárias para garantir que, se o dono da obra o solicitar antes de apresentar um pedido de aprovação, a autoridade competente dê um parecer sobre as informações a fornecer pelo dono da obra de acordo com o disposto no n.º 1. A autoridade competente consultará o dono da obra e as autoridades referidas no artigo 6.º, n.º 1, antes de dar o seu parecer. O facto de a referida autoridade ter dado um parecer nos termos do presente número não obsta a que solicite posteriormente ao dono da obra informações complementares.
+c) Uma descrição das características do projeto e/ou das medidas previstas para evitar, prevenir ou reduzir e, se possível, compensar os potenciais efeitos negativos significativos no ambiente;
 
-Os Estados-Membros poderão igualmente requerer o parecer das autoridades competentes, independentemente do facto de o dono da obra o ter ou não solicitado.
+d) Uma descrição das alternativas razoáveis estudadas pelo dono da obra, que são relevantes para o projeto e para as suas características específicas, e a indicação das principais razões para a opção escolhida, tendo em conta os efeitos do projeto no ambiente;
 
-3. As informações a fornecer pelo dono da obra nos termos do disposto no n.º 1 devem incluir, pelo menos:
+e) Um resumo não técnico das informações referidas nas alíneas a) a d); e
 
-a) Uma descrição do projecto incluindo as informações relativas à sua localização, à sua concepção e às suas dimensões;
+f) Quaisquer informações suplementares especificadas no Anexo IV relevantes para as características específicas de um determinado projeto ou tipo de projeto e para os elementos ambientais suscetíveis de serem afetados.
 
-b) Uma descrição das medidas previstas para evitar, reduzir e, se possível, compensar os efeitos negativos significativos;
+Caso seja emitido um parecer nos termos do n.º 2, o relatório de avaliação do impacto ambiental baseia-se nesse parecer, e inclui as informações que possam com razoabilidade ser exigidas para se formar uma conclusão fundamentada sobre os efeitos significativos do projeto no ambiente, tendo em conta os conhecimentos e os métodos de avaliação atuais. Para evitar a duplicação das avaliações, o dono da obra deve, na elaboração do relatório de avaliação de impacto ambiental, ter em conta os resultados de outras avaliações pertinentes disponíveis ao abrigo da legislação da União ou da legislação nacional.
 
-c) Os dados necessários para identificar e avaliar os principais impactos que o projecto possa ter no ambiente;
+2. Se solicitado pelo dono da obra, as autoridades competentes, tendo em conta as informações fornecidas pelo próprio, em especial, sobre as características específicas do projeto, incluindo a sua localização e capacidade técnica, e o seu provável impacto no ambiente, deve emitir um parecer sobre o âmbito e o nível de pormenor das informações a incluir pelo dono da obra no relatório de avaliação do impacto ambiental, nos termos do n.º 1 do presente artigo. Antes de emitir o seu parecer, a autoridade competente consulta as autoridades referidas no artigo 6.º, n.º 1.
 
-d) Um resumo das principais soluções alternativas estudadas pelo dono da obra e a indicação das principais razões da sua escolha, atendendo aos efeitos no ambiente;
+Os Estados-Membros também podem requerer o parecer das autoridades competentes tal como referido no primeiro parágrafo, independentemente do facto de o dono da obra o ter ou não solicitado.
 
-e) Um resumo não técnico das informações referidas nas alíneas a) a d).
+3. A fim de assegurar a exaustividade e qualidade dos relatórios de avaliação do impacto ambiental:
+
+a) O dono da obra assegura que o relatório de avaliação do impacto ambiental é preparado por peritos competentes;
+
+b) A autoridade competente assegura que dispõe de peritos suficientes, ou tem possibilidade de recorrer, se necessário, a peritos, para examinar o relatório de avaliação do impacto ambiental; e
+
+c) Se necessário, a autoridade competente solicita informações suplementares ao dono da obra, nos termos do Anexo IV, que sejam diretamente relevantes para formar a sua conclusão fundamentada sobre os efeitos significativos do projeto no ambiente.
 
 4. Sempre que o considerem necessário, os Estados-Membros providenciam para que as autoridades que possuem informações relevantes, em especial atendendo ao artigo 3.º, as coloquem à disposição do dono da obra.

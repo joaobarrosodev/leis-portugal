@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2012-01-28 | Directiva 2011/92/UE do Parlamento Europeu e do Conselho, de 13 de dezembro de 2011 |
+| 2014-05-15 | DIRETIVA 2014/52/UE |

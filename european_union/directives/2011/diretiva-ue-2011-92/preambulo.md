@@ -14,15 +14,13 @@ Tendo em conta a proposta da Comissão Europeia,
 
 Após transmissão do projecto de acto legislativo aos parlamentos nacionais,
 
-Tendo em conta o parecer do Comité Económico e Social Europeu [([^1])](http://publications.europa.eu/resource/cellar/be4cf6c3-7d72-47e2-a8ea-1526a597255a.0013.02/DOC_1#ntr1-L_2012026PT.01000101-E0001),
+Tendo em conta o parecer do Comité Económico e Social Europeu ([^1^](http://publications.europa.eu/resource/cellar/e3348586-8603-4308-aa95-8c9dedd031d4.0014.02/DOC_2#E0001)),
 
 Após consulta ao Comité das Regiões,
 
-Deliberando de acordo com o processo legislativo ordinário [([^2])](http://publications.europa.eu/resource/cellar/be4cf6c3-7d72-47e2-a8ea-1526a597255a.0013.02/DOC_1#ntr2-L_2012026PT.01000101-E0002),
+Deliberando de acordo com o processo legislativo ordinário ([^2^](http://publications.europa.eu/resource/cellar/e3348586-8603-4308-aa95-8c9dedd031d4.0014.02/DOC_2#E0002)),
 
-Considerando o seguinte:
-
-(1) A Directiva 85/337/CEE do Conselho, de 27 de Junho de 1985, relativa à avaliação dos efeitos de determinados projectos públicos e privados no ambiente [([^3])](http://publications.europa.eu/resource/cellar/be4cf6c3-7d72-47e2-a8ea-1526a597255a.0013.02/DOC_1#ntr3-L_2012026PT.01000101-E0003) foi por várias vezes alterada de modo substancial [([^4])](http://publications.europa.eu/resource/cellar/be4cf6c3-7d72-47e2-a8ea-1526a597255a.0013.02/DOC_1#ntr4-L_2012026PT.01000101-E0004), sendo conveniente, por uma questão de lógica e clareza, proceder à sua codificação.
+(1) A Directiva 85/337/CEE do Conselho, de 27 de Junho de 1985, relativa à avaliação dos efeitos de determinados projectos públicos e privados no ambiente ([^3^](http://publications.europa.eu/resource/cellar/e3348586-8603-4308-aa95-8c9dedd031d4.0014.02/DOC_2#E0003)) foi por várias vezes alterada de modo substancial ([^4^](http://publications.europa.eu/resource/cellar/e3348586-8603-4308-aa95-8c9dedd031d4.0014.02/DOC_2#E0004)), sendo conveniente, por uma questão de lógica e clareza, proceder à sua codificação.
 
 (2) Nos termos do artigo 191.º do Tratado sobre o Funcionamento da União Europeia, a politica da União no domínio do ambiente basear-se-á nos princípios da precaução e da acção preventiva, da correcção, prioritariamente na fonte, dos danos causados ao ambiente e do poluidor-pagador. O impacto no ambiente de todos os processos técnicos de planificação e de decisão deverá ser tido em conta, no mais breve prazo.
 
@@ -46,7 +44,7 @@ Considerando o seguinte:
 
 (12) Para os projectos que ficam sujeitos a uma avaliação, deverão ser prestadas determinadas informações mínimas relativas ao projecto e aos seus efeitos.
 
-(13) É conveniente estabelecer um procedimento que permita ao dono da obra obter um parecer das autoridades competentes sobre o conteúdo e o alcance das informações a elaborar e a prestar com vista à avaliação. No âmbito deste processo, os Estados-Membros podem exigir que o dono da obra forneça, nomeadamente, alternativas para os projectos relativamente aos quais tenciona apresentar um pedido.
+(13) [**►C1**](http://publications.europa.eu/resource/celex/32011L0092R%2801%29) É conveniente estabelecer um procedimento que permita ao dono da obra obter um parecer das autoridades competentes sobre o conteúdo e o alcance das informações a precisar e a prestar com vista à avaliação**◄**. No âmbito deste processo, os Estados-Membros podem exigir que o dono da obra forneça, nomeadamente, alternativas para os projectos relativamente aos quais tenciona apresentar um pedido.
 
 (14) Os efeitos de um projecto no ambiente deverão ser avaliados para proteger a saúde humana, para contribuir através de um ambiente melhor para a qualidade de vida, para garantir a manutenção da diversidade das espécies e para conservar a capacidade de reprodução do ecossistema enquanto recurso fundamental da vida.
 

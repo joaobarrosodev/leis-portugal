@@ -1,3 +1,3 @@
 ###### Artigo 8.º
 
-Os resultados das consultas e as informações obtidas nos termos dos artigos 5.º, 6.º e 7.º serão tomados em consideração no âmbito do processo de aprovação.
+Os resultados das consultas e as informações obtidas por força dos artigos 5.º a 7.º devem ser tomados em devida consideração no âmbito do processo de aprovação.

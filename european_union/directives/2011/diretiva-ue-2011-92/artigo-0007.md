@@ -16,6 +16,8 @@ a) Providenciar para que as informações referidas nos n.^os^ 1 e 2 sejam, num 
 
 b) Assegurar que, antes de a aprovação do projecto ser concedida, as autoridades referidas no artigo 6.º, n.º 1, e o público em causa tenham a possibilidade de apresentar, num prazo razoável, o seu parecer sobre as informações fornecidas à autoridade competente do Estado-Membro em cujo território se prevê a realização do projecto.
 
-4. Os Estados-Membros em causa deverão consultar-se reciprocamente, designadamente sobre os potenciais efeitos transfronteiriços do projecto e sobre as medidas previstas para reduzir ou eliminar esses efeitos e fixarão um prazo razoável para o período de consultas.
+4. Os Estados-Membros em causa devem consultar-se reciprocamente, designadamente sobre os potenciais efeitos transfronteiriços do projeto e sobre as medidas previstas para reduzir ou eliminar esses efeitos e fixam um prazo razoável para o período de consultas.
 
-5. As regras de execução das disposições do presente artigo podem ser estabelecidas pelo Estado-Membro em causa e devem permitir ao público em causa no território do Estado-Membro afectado participar efectivamente nos processos de tomada de decisão no domínio do ambiente a que se refere o artigo 2.º, n.º 2.
+Essas consultas podem ser efetuadas através de um organismo conjunto adequado
+
+5. As disposições de execução do disposto nos números 1 a 4 do presente artigo, incluindo o estabelecimento de prazos para as consultas, são determinadas pelos Estados-Membros em causa, com base nas disposições e prazos referidos no artigo 6.º, n.^os^ 5 a 7, e devem ser de molde a permitir que o público em causa do território do Estado-Membro afetado participe efetivamente nos processos de tomada de decisões ambientais a que se refere o artigo 2.º, n.º 2, relativos ao projeto.
