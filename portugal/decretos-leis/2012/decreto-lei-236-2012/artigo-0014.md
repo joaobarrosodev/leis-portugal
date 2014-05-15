@@ -6,7 +6,7 @@ a) À liquidação e cobrança, voluntária ou coerciva, de taxas e tarifas que 
 
 b) Ao desencadear dos procedimentos sancionatórios em caso de infrações administrativas cuja apreciação seja da sua competência, adotando as necessárias medidas provisórias e aplicando as devidas sanções;
 
-c) À proposta de aplicação de sanções contratuais previstas nos contratos de concessão e de subconcessão da infraestrutura rodoviária;
+c) [Revogada]
 
 d) À execução coerciva das demais decisões de autoridade;
 
@@ -41,3 +41,5 @@ f) Fiscalizar a aplicação das leis e regulamentos e demais normas aplicáveis 
 6 - Constitui contraordenação, punida com coima com o mínimo de (euro) 1000 e com o máximo previsto na lei geral, a resistência a ações de fiscalização referidas no n.º 2.
 
 7 - O IMT, I. P., procede à publicação, na sua página eletrónica, das sanções aplicadas no âmbito dos procedimentos a que se refere o número anterior.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 77/2014 - Diário da República n.º 92/2014, Série I de 2014-05-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2014-25344767), em vigor a partir de 2014-05-15

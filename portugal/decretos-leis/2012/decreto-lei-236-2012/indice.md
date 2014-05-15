@@ -8,7 +8,7 @@
 
 [Artigo 3.º — Missão e atribuições](artigo-0003.md)
 
-[Artigo 4.º — Entidades sujeitas à jurisdição do IMT, I. P., em matéria de infraestruturas rodoviárias](artigo-0004.md)
+[Artigo 4.º — Sistema de identificação eletrónica de veículos](artigo-0004.md)
 
 [Artigo 5.º — Órgãos](artigo-0005.md)
 

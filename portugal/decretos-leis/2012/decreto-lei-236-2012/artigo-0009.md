@@ -49,3 +49,5 @@ t) Regular a atividade da cabotagem insular, no quadro dos requisitos e obrigaç
 u) Definir os requisitos gerais base relativos ao transporte marítimo, nomeadamente para o acesso e manutenção na atividade de armador, de operador de transporte marítimo e de agente de navegação;
 
 v) Exercer os demais poderes legalmente previstos de licenciamento, de autorização e de certificação como entidade reguladora no setor marítimo-portuário, na sua vertente económica.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 77/2014 - Diário da República n.º 92/2014, Série I de 2014-05-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2014-25344767), em vigor a partir de 2014-05-15

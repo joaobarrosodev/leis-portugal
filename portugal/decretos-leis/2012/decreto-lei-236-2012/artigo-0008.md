@@ -25,3 +25,5 @@ h) Apreciar e decidir sobre reclamações dos operadores em relação ao gestor 
 i) Colaborar com os órgãos de defesa da concorrência, e, em particular, proceder à identificação de comportamentos de empresas e entidades sujeitas aos seus poderes de regulação que sejam suscetíveis de infringir o disposto na lei de defesa da concorrência em matéria de práticas proibidas, promovendo a organização e instrução dos respetivos processos e verificando o cumprimento das decisões neles proferidas;
 
 j) Exercer, na qualidade de entidade reguladora ferroviária, os poderes de representação que, como tal, lhe estão consagrados nos termos da legislação comunitária aplicável.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 77/2014 - Diário da República n.º 92/2014, Série I de 2014-05-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2014-25344767), em vigor a partir de 2014-05-15
