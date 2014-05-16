@@ -14,7 +14,7 @@ d) Os rendimentos de bens próprios e os provenientes da sua atividade;
 
 e) Os subsídios, subvenções, comparticipações, doações e legados concedidos por quaisquer entidades;
 
-f) Os valores previstos em contratos-programa anuais e plurianuais celebrados com o MEE, com outros ministérios ou com outras entidades para a execução de funções determinadas;
+f) Os valores previstos em contratos-programa anuais e plurianuais celebrados com o ME, com outros ministérios ou com outras entidades para a execução de funções determinadas;
 
 g) As quantias cobradas pela participação no SPQ de entidades públicas, mistas ou privadas;
 
@@ -25,3 +25,5 @@ i) O produto de taxas, multas, coimas e outros valores de natureza pecuniária q
 j) Quaisquer outras receitas que lhe sejam atribuídas por lei, contrato ou outro título.
 
 3 - Os saldos das receitas referidas no número anterior, verificados no final de cada ano, transitam para o ano seguinte, nos termos previstos no decreto-lei de execução orçamental anual.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 80/2014 - Diário da República n.º 93/2014, Série I de 2014-05-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2014-25343675), em vigor a partir de 2014-05-16

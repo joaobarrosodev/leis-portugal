@@ -38,16 +38,20 @@ o) Promover o ajustamento da legislação nacional às normas nacionais, europei
 
 p) Assegurar o cumprimento dos procedimentos das diretivas comunitárias no que diz respeito à qualificação, notificação à Comissão Europeia e manutenção atualizada da base de dados europeia dos organismos notificados no âmbito de cada diretiva;
 
-q) Acompanhar iniciativas e programas comunitários que tenham implicações no seu âmbito de atividade;
+q) Licenciar cisternas e equipamentos sob pressão, promover e participar na elaboração do enquadramento legislativo e regulamentar sobre estas matérias, bem como realizar vistorias de funcionamento em instalações de produção de vapor e os exames necessários a candidatos à profissão de fogueiro;
 
-r) Gerir o Laboratório Nacional de Metrologia (LNM), nas suas componentes científica e aplicada, assegurando a realização, manutenção e desenvolvimento dos padrões nacionais das unidades de medida e a sua rastreabilidade ao Sistema Internacional (SI), promovendo a disseminação dos valores das unidades SI no território nacional;
+r) Acompanhar iniciativas e programas comunitários que tenham implicações no seu âmbito de atividade;
 
-s) Assegurar e gerir o sistema de controlo metrológico legal dos instrumentos de medição, reconhecer entidades competentes para o exercício delegado desse controlo, sempre que tal se revele necessário para garantir a efetiva cobertura a nível nacional, e coordenar a rede constituída por aquelas entidades;
+s) Gerir o Laboratório Nacional de Metrologia (LNM), nas suas componentes científica e aplicada, assegurando a realização, manutenção e desenvolvimento dos padrões nacionais das unidades de medida e a sua rastreabilidade ao Sistema Internacional (SI), promovendo a disseminação dos valores das unidades SI no território nacional;
 
-t) Assegurar a implementação, articulação e inventariação de cadeias hierarquizadas de padrões de medida, promover o estabelecimento de redes de laboratórios metrológicos acreditados e a realização de comparações interlaboratoriais nacionais;
+t) Assegurar e gerir o sistema de controlo metrológico legal dos instrumentos de medição, reconhecer entidades competentes para o exercício delegado desse controlo, sempre que tal se revele necessário para garantir a efetiva cobertura a nível nacional, e coordenar a rede constituída por aquelas entidades;
 
-u) Assegurar a representação de Portugal como membro das organizações de metrologia europeias e internacionais e as obrigações daí decorrentes, nomeadamente a participação nos respetivos trabalhos, a comparação de padrões, a rastreabilidade ao SI e em projetos de investigação e desenvolvimento;
+u) Assegurar a implementação, articulação e inventariação de cadeias hierarquizadas de padrões de medida, promover o estabelecimento de redes de laboratórios metrológicos acreditados e a realização de comparações interlaboratoriais nacionais;
 
-v) Gerir o Museu de Metrologia e promover a recolha, preservação, estudo e divulgação do espólio metrológico com interesse histórico.
+v) Assegurar a representação de Portugal como membro das organizações de metrologia europeias e internacionais e as obrigações daí decorrentes, nomeadamente a participação nos respetivos trabalhos, a comparação de padrões, a rastreabilidade ao SI e em projetos de investigação e desenvolvimento;
 
-4 - Para prossecução das suas atribuições, o IPQ, I. P., deve promover a articulação e colaboração com os serviços e organismos do MEE e de outros ministérios nas respetivas áreas de atuação, bem como com outras entidades nacionais e internacionais, de natureza pública ou privada.
+x) Gerir o Museu de Metrologia e promover a recolha, preservação, estudo e divulgação do espólio metrológico com interesse histórico.
+
+4 - Para prossecução das suas atribuições, o IPQ, I. P., deve promover a articulação e colaboração com os serviços e organismos do ME e de outros ministérios nas respetivas áreas de atuação, bem como com outras entidades nacionais e internacionais, de natureza pública ou privada.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 80/2014 - Diário da República n.º 93/2014, Série I de 2014-05-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2014-25343675), em vigor a partir de 2014-05-16
