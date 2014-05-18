@@ -30,6 +30,8 @@
 
 [Artigo 11.º — Linhas de atendimento telefónico](artigo-0011.md)
 
+[Artigo 11.º-A — Linha do Cidadão](artigo-0011-a.md)
+
 [Artigo 12.º — Encaminhamento de utentes e correspondência](artigo-0012.md)
 
 [Artigo 13.º — Formalidades administrativas](artigo-0013.md)
@@ -50,7 +52,7 @@
 
 [Artigo 20.º — Restituição de documentos](artigo-0020.md)
 
-[Artigo 21.º — Remessa postal de documentos](artigo-0021.md)
+[Artigo 21.º — Remessa de documentos](artigo-0021.md)
 
 [Artigo 22.º — Comunicações escritas na Administração](artigo-0022.md)
 
@@ -60,7 +62,7 @@
 
 [Artigo 25.º — Comunicações informáticas](artigo-0025.md)
 
-[Artigo 26.º — Correio electrónico](artigo-0026.md)
+[Artigo 26.º — Correio eletrónico e balcão único eletrónico](artigo-0026.md)
 
 ### Capítulo IV — Simplificação de procedimentos
 
@@ -68,7 +70,9 @@
 
 [Artigo 28.º — Certificação multiuso](artigo-0028.md)
 
-[Artigo 29.º — Respostas sem franquia](artigo-0029.md)
+[Artigo 28.º-A — Dispensa de apresentação de documentos](artigo-0028-a.md)
+
+[Artigo 29.º — Respostas por meios eletrónicos e via postal sem franquia](artigo-0029.md)
 
 [Artigo 30.º — Meios automáticos de pagamento](artigo-0030.md)
 
@@ -84,13 +88,17 @@
 
 ### Capítulo V — Mecanismos de audição e participação
 
-[Artigo 36.º — Sugestões dos utentes](artigo-0036.md)
+[Artigo 35.º-A — Sistema de elogios, sugestões e reclamações dos utentes](artigo-0035-a.md)
 
-[Artigo 37.º — Sugestões dos funcionários](artigo-0037.md)
+[Artigo 36.º — Elogios e sugestões dos utentes](artigo-0036.md)
+
+[Artigo 37.º — Sugestões dos trabalhadores](artigo-0037.md)
 
 [Artigo 38.º — Reclamações](artigo-0038.md)
 
 [Artigo 39.º — Obrigatoriedade de resposta](artigo-0039.md)
+
+[Artigo 39.º-A — Avaliação pelos utentes](artigo-0039-a.md)
 
 ### Capítulo VI — Instrumentos de apoio à gestão
 
@@ -110,15 +118,17 @@
 
 ### Capítulo VII — Divulgação de informação administrativa
 
-[Artigo 47.º — Sistema interdepartamental de informação administrativa](artigo-0047.md)
+[Artigo 47.º — Portais e sítios na Internet da Administração Pública](artigo-0047.md)
 
-[Artigo 48.º — Meios de divulgação multimedia](artigo-0048.md)
+[Artigo 48.º — Meios de divulgação](artigo-0048.md)
 
-[Artigo 49.º — Apontador universal](artigo-0049.md)
+[Artigo 49.º — Sistema de pesquisa online de informação pública](artigo-0049.md)
 
 ### Capítulo VIII — Disposições finais
 
 [Artigo 50.º — Prevalência](artigo-0050.md)
+
+[Artigo 50.º-A — Referências a trabalhadores em funções públicas](artigo-0050-a.md)
 
 [Artigo 51.º — Pessoal dirigente](artigo-0051.md)
 

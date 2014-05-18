@@ -1,13 +1,19 @@
 ###### Artigo 32.º — Dispensa dos originais dos documentos
 
-1 - Para a instrução de processos administrativos graciosos é suficiente a simples fotocópia de documento autêntico ou autenticado.
+1 - Para a instrução de procedimentos administrativos é suficiente a cópia simples, em suporte digital ou de papel, de documento autêntico ou autenticado, sem prejuízo do número seguinte.
 
-2 - Sem prejuízo da obrigatória recepção da fotocópia a que alude o número anterior, quando haja dúvidas fundadas acerca do seu conteúdo ou autenticidade, pode ser exigida a exibição de original ou documento autenticado para conferência, devendo para o efeito ser fixado um prazo razoável não inferior a cinco dias úteis.
+2 - Pode ser exigida a exibição de original ou documento autenticado nos casos em que tal resulte de lei especial ou, para conferência, quando haja dúvidas fundadas acerca do conteúdo ou autenticidade da cópia simples, devendo para o efeito ser fixado um prazo razoável não inferior a cinco dias úteis.
 
-3 - No caso previsto no número anterior, o funcionário apõe a sua rubrica na fotocópia, declarando a sua conformidade com o original.
+3 - No caso previsto no número anterior, o trabalhador em funções públicas declara a sua conformidade com o original, mediante aposição da sua rubrica na cópia simples ou mediante declaração em documento autónomo.
 
-4 - Se o documento autêntico ou autenticado constar de arquivo de serviço público, o dirigente competente aporá a sua assinatura na respectiva fotocópia declarando a sua conformidade com o original.
+4 - Se o documento autêntico ou autenticado constar de arquivo de serviço público, a conformidade da respetiva cópia simples com o original decorre:
 
-5 - As fotocópias de documentos reconhecidos nos termos dos números anteriores não produzem fé pública.
+a) Automaticamente, de menção expressa no próprio documento, quando este seja originariamente digital; ou
+
+b) De declaração de conformidade do dirigente competente do respetivo arquivo, através de assinatura na cópia simples, ou em documento autónomo.
+
+5 - As cópias simples de documentos, reconhecidas nos termos dos números anteriores, não produzem fé pública.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 73/2014 - Diário da República n.º 91/2014, Série I de 2014-05-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2014-25343691), em vigor a partir de 2014-05-18
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 29/2000 - Diário da República n.º 61/2000, Série I-A de 2000-03-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2000-410918), em vigor a partir de 2000-05-01
