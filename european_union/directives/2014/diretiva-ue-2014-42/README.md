@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2014-04-29 | Diretiva 2014/42/UE do Parlamento Europeu e do Conselho, de 3 de abril de 2014 |
+| 2014-05-19 | leis-portugal (ato por identificar) |

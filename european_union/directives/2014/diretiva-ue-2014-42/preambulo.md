@@ -10,13 +10,11 @@ Tendo em conta a proposta da Comissão Europeia,
 
 Após transmissão do projeto de ato legislativo aos parlamentos nacionais,
 
-Tendo em conta o parecer do Comité Económico e Social Europeu [([^1])](http://publications.europa.eu/resource/cellar/982608a8-cf66-11e3-b682-01aa75ed71a1.0018.04/DOC_1#ntr1-L_2014127PT.01003901-E0001),
+Tendo em conta o parecer do Comité Económico e Social Europeu ([^1^](http://publications.europa.eu/resource/cellar/1cf7ef70-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité das Regiões [([^2])](http://publications.europa.eu/resource/cellar/982608a8-cf66-11e3-b682-01aa75ed71a1.0018.04/DOC_1#ntr2-L_2014127PT.01003901-E0002),
+Tendo em conta o parecer do Comité das Regiões ([^2^](http://publications.europa.eu/resource/cellar/1cf7ef70-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#E0002)),
 
-Deliberando de acordo com o processo legislativo ordinário [([^3])](http://publications.europa.eu/resource/cellar/982608a8-cf66-11e3-b682-01aa75ed71a1.0018.04/DOC_1#ntr3-L_2014127PT.01003901-E0003),
-
-Considerando o seguinte:
+Deliberando de acordo com o processo legislativo ordinário ([^3^](http://publications.europa.eu/resource/cellar/1cf7ef70-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#E0003)),
 
 (1) A criminalidade internacional organizada, incluindo organizações criminosas do tipo máfia, tem por principal objetivo o lucro. Por conseguinte, as autoridades competentes deverão dispor dos meios necessários para detetar, congelar, administrar e decidir a perda dos produtos do crime. Todavia, para prevenir eficazmente e combater a criminalidade organizada haverá que neutralizar os produtos do crime, alargando, em certos casos, as ações desenvolvidas a quaisquer bens que resultem de atividades de natureza criminosa.
 
@@ -30,7 +28,7 @@ Considerando o seguinte:
 
 (6) O Programa de Estocolmo e as conclusões do Conselho «Justiça e Assuntos Internos» sobre a perda e a recuperação de ativos, adotadas em junho de 2010, sublinham a importância de maior eficácia na identificação, perda e reutilização de bens de origem criminosa.
 
-(7) O quadro jurídico em vigor na União em matéria de congelamento, apreensão e perda de ativos é constituído pelos seguintes atos jurídicos: Ação Comum 98/699/JAI [([^4])](http://publications.europa.eu/resource/cellar/982608a8-cf66-11e3-b682-01aa75ed71a1.0018.04/DOC_1#ntr4-L_2014127PT.01003901-E0004), Decisão-Quadro 2001/500/JAI do Conselho [([^5])](http://publications.europa.eu/resource/cellar/982608a8-cf66-11e3-b682-01aa75ed71a1.0018.04/DOC_1#ntr5-L_2014127PT.01003901-E0005), Decisão-Quadro 2003/577/JAI do Conselho [([^6])](http://publications.europa.eu/resource/cellar/982608a8-cf66-11e3-b682-01aa75ed71a1.0018.04/DOC_1#ntr6-L_2014127PT.01003901-E0006), Decisão-Quadro 2005/212/JAI do Conselho [([^7])](http://publications.europa.eu/resource/cellar/982608a8-cf66-11e3-b682-01aa75ed71a1.0018.04/DOC_1#ntr7-L_2014127PT.01003901-E0007) e Decisão-Quadro 2006/783/JAI do Conselho [([^8])](http://publications.europa.eu/resource/cellar/982608a8-cf66-11e3-b682-01aa75ed71a1.0018.04/DOC_1#ntr8-L_2014127PT.01003901-E0008).
+(7) O quadro jurídico em vigor na União em matéria de congelamento, apreensão e perda de ativos é constituído pelos seguintes atos jurídicos: Ação Comum 98/699/JAI ([^4^](http://publications.europa.eu/resource/cellar/1cf7ef70-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#E0004)), Decisão-Quadro 2001/500/JAI do Conselho ([^5^](http://publications.europa.eu/resource/cellar/1cf7ef70-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#E0005)), Decisão-Quadro 2003/577/JAI do Conselho ([^6^](http://publications.europa.eu/resource/cellar/1cf7ef70-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#E0006)), Decisão-Quadro 2005/212/JAI do Conselho ([^7^](http://publications.europa.eu/resource/cellar/1cf7ef70-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#E0007)) e Decisão-Quadro 2006/783/JAI do Conselho ([^8^](http://publications.europa.eu/resource/cellar/1cf7ef70-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#E0008)).
 
 (8) Conclui-se dos relatórios da Comissão sobre a aplicação das Decisões-Quadro 2003/577/JAI, 2005/212/JAI e 2006/783/JAI que os regimes vigentes de perda alargada e de reconhecimento mútuo das decisões de congelamento e de perda não são plenamente eficazes. A perda é dificultada pelas diferenças existentes entre os direitos dos Estados-Membros.
 
@@ -96,7 +94,7 @@ Considerando o seguinte:
 
 (39) Deverão ser instituídas garantias específicas a fim de assegurar que, regra geral, as decisões de perda sejam fundamentadas, a não ser que, em processos penais simplificados relativos a casos de menor gravidade, a pessoa em causa tenha renunciado ao direito de obter uma fundamentação.
 
-(40) A presente diretiva deverá ser executada tendo em conta o disposto na Diretiva 2010/64/UE do Parlamento Europeu e do Conselho [([^9])](http://publications.europa.eu/resource/cellar/982608a8-cf66-11e3-b682-01aa75ed71a1.0018.04/DOC_1#ntr9-L_2014127PT.01003901-E0009), na Diretiva 2012/13/UE do Parlamento Europeu e do Conselho [([^10])](http://publications.europa.eu/resource/cellar/982608a8-cf66-11e3-b682-01aa75ed71a1.0018.04/DOC_1#ntr10-L_2014127PT.01003901-E0010) e na Diretiva 2013/48/UE do Parlamento Europeu e do Conselho [([^11])](http://publications.europa.eu/resource/cellar/982608a8-cf66-11e3-b682-01aa75ed71a1.0018.04/DOC_1#ntr11-L_2014127PT.01003901-E0011) relativamente aos direitos processuais em processo penal.
+(40) A presente diretiva deverá ser executada tendo em conta o disposto na Diretiva 2010/64/UE do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/1cf7ef70-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#E0009)), na Diretiva 2012/13/UE do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/1cf7ef70-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#E0010)) e na Diretiva 2013/48/UE do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/1cf7ef70-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#E0011)) relativamente aos direitos processuais em processo penal.
 
 (41) Atendendo a que o objetivo da presente diretiva, a saber, facilitar a perda de bens em matéria penal, não pode ser suficientemente alcançado pelos Estados-Membros, mas pode ser mais bem alcançado ao nível da União, a União pode tomar medidas, em conformidade com o princípio da subsidiariedade consagrado no artigo 5.º do Tratado da União Europeia (TUE). Em conformidade com o princípio da proporcionalidade consagrado no mesmo artigo, a presente diretiva não excede o necessário para alcançar esse objetivo.
 
