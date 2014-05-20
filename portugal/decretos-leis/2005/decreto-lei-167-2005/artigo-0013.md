@@ -1,14 +1,16 @@
 ###### Artigo 13.º — Descontos obrigatórios
 
-1 - A remuneração base dos beneficiários titulares, no ativo, na reserva ou na pré-aposentação, e dos beneficiários extraordinários fica sujeita ao desconto de 2,50%.
+1 - A remuneração base dos beneficiários titulares, no ativo, na reserva ou na pré-aposentação, e dos beneficiários extraordinários, fica sujeita ao desconto de 3,50 %.
 
-2 - As pensões de aposentação e reforma dos beneficiários titulares e extraordinários, quando o seu montante for igual ou superior ao valor correspondente a uma vez e meia a retribuição mínima mensal garantida, ficam imediatamente sujeitas ao desconto de 2,50%.
+2 - As pensões de aposentação e reforma dos beneficiários titulares e extraordinários, quando o seu montante for igual ou superior ao valor correspondente a uma vez e meia a retribuição mínima mensal garantida, ficam imediatamente sujeitas ao desconto de 3,50 %.
 
 3 - Quando da aplicação da percentagem prevista no número anterior resultar pensão de valor inferior à retribuição mínima mensal garantida, esta fica isenta de desconto.
 
 4 - Os descontos referidos nos n.os 1 e 2 constituem receita do IASFA.
 
 5 - O suplemento de condição militar integra o conceito de remuneração base a que se refere o n.º 1.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 30/2014 - Diário da República n.º 95/2014, Série I de 2014-05-19](https://diariodarepublica.pt/dr/detalhe/lei/30-2014-25343710), em vigor a partir de 2014-05-20
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 105/2013 - Diário da República n.º 145/2013, Série I de 2013-07-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2013-498702), em vigor a partir de 2013-07-31
 
