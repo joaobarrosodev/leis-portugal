@@ -1,0 +1,5 @@
+###### Artigo 104.º — Confidencialidade
+
+1. Os Estados-Membros e a Comissão devem tomar todas as medidas necessárias para assegurar a confidencialidade das informações comunicadas ou obtidas durante os controlos no local ou no âmbito das ações de apuramento das contas efetuadas em execução do presente regulamento.
+
+2. São aplicáveis às informações referidas no n.º 1 do presente artigo os princípios referidos no artigo 8.º do Regulamento (Euratom, CE) n.º 2185/96 do Conselho ([^21^](http://publications.europa.eu/resource/cellar/bb8d944c-cc80-40f5-8f30-0a505538682d.0017.02/DOC_1#E0021)).
