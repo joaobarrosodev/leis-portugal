@@ -24,19 +24,25 @@
 
 [Artigo 8.º — Beneficiários](artigo-0008.md)
 
-[Artigo 9.º — Financiamento](artigo-0009.md)
-
 #### Secção II — Financiamento
+
+[Artigo 9.º — Financiamento](artigo-0009.md)
 
 [Artigo 10.º — Taxas](artigo-0010.md)
 
+[Artigo 10.º-A — Auditorias e revisão da liquidação](artigo-0010-a.md)
+
 [Artigo 11.º — Liquidação](artigo-0011.md)
 
-[Artigo 12.º — Infrações](artigo-0012.md)
+[Artigo 11.º-A — Cobrança coerciva](artigo-0011-a.md)
+
+[Artigo 12.º — Infrações e coimas](artigo-0012.md)
+
+[Artigo 12.º-A — Transferência por conta dos resultados líquidos do ICP-ANACOM](artigo-0012-a.md)
 
 [Artigo 13.º — Consignação de receitas](artigo-0013.md)
 
-[Artigo 14.º](artigo-0014.md)
+[Artigo 14.º — Investimento dos operadores de televisão no fomento e desenvolvimento da arte cinematográfica e do setor audiovisual](artigo-0014.md)
 
 [Artigo 15.º — Investimento do setor da distribuição na produção cinematográfica e audiovisual](artigo-0015.md)
 
@@ -81,3 +87,5 @@
 [Artigo 29.º — Regulamentação](artigo-0029.md)
 
 [Artigo 30.º — Entrada em vigor](artigo-0030.md)
+
+[Assinatura](assinatura.md)

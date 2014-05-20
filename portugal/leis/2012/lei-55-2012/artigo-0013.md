@@ -15,3 +15,7 @@ a) 80 % destina-se ao apoio à arte cinematográfica;
 b) 20 % destina-se ao apoio à produção audiovisual e multimédia.
 
 4 - A percentagem prevista na alínea b) do número anterior será aumentada em cada ano civil em 5 % até ao limite máximo de 30 %, mediante a verificação do grau de execução financeira dos concursos do programa de apoio ao audiovisual e multimédia e do número de espectadores das obras apoiadas, tal como definidos em diploma regulamentar à presente lei.
+
+5 - O montante resultante da aplicação do disposto no artigo anterior constitui receita própria do ICA, I. P.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 28/2014 - Diário da República n.º 95/2014, Série I de 2014-05-19](https://diariodarepublica.pt/dr/detalhe/lei/28-2014-25343708), em vigor a partir de 2014-05-20, produz efeitos a partir de 2014-01-01
