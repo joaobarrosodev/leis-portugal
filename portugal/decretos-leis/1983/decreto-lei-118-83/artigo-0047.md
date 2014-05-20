@@ -1,10 +1,12 @@
 ###### Artigo 47.º — Descontos nas pensões
 
-1 - As pensões de aposentação e de reforma dos beneficiários titulares, quando o seu montante for superior ao valor correspondente à retribuição mínima mensal garantida, ficam sujeitas ao desconto de 2,50 %.
+1 - As pensões de aposentação e de reforma dos beneficiários titulares, quando o seu montante for superior ao valor correspondente à retribuição mínima mensal garantida, ficam sujeitas ao desconto de 3,50 %.
 
 2 - Quando da aplicação da percentagem prevista no número anterior resultar pensão de valor inferior à retribuição mínima mensal garantida, esta fica isenta de desconto.
 
 > Nota: [Artigo 5.º, Decreto-Lei n.º 105/2013 - Diário da República n.º 145/2013, Série I de 2013-07-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2013-498702) As percentagens referidas no n.º 1 do artigo 46.º e no n.º 1 do artigo 47.º do Decreto-Lei n.º 118/83, de 25 de fevereiro, na redação dada pelo presente decreto-lei, são até 31 de dezembro de 2013, de 2,25%.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 30/2014 - Diário da República n.º 95/2014, Série I de 2014-05-19](https://diariodarepublica.pt/dr/detalhe/lei/30-2014-25343710), em vigor a partir de 2014-05-20
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 105/2013 - Diário da República n.º 145/2013, Série I de 2013-07-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2013-498702), em vigor a partir de 2013-07-31
 
