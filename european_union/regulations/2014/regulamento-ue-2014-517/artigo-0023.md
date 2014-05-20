@@ -1,0 +1,3 @@
+###### Artigo 23.º — Fórum de consulta
+
+A Comissão assegura, na aplicação do presente regulamento, uma participação equilibrada de representantes dos Estados-Membros e da sociedade civil, incluindo organizações ambientais, representantes de fabricantes, operadores e pessoas certificadas. Para o efeito, estabelece um fórum de consulta onde estas partes podem encontrar-se e que faculta aconselhamento e experiências especializadas à Comissão sobre a aplicação do presente regulamento, nomeadamente no que diz respeito à disponibilidade de alternativas aos gases fluorados com efeito de estufa, incluindo os aspetos ambientais, técnicos, económicos e de segurança da sua utilização. O regulamento do fórum de consulta é estabelecido pela Comissão e é publicado.
