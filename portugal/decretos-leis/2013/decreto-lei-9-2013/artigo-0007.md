@@ -13,3 +13,5 @@ d) As omissões e inexatidões de informações referidas no artigo 3.º são pu
 e) A falsidade das informações referidas no artigo 3.º é punida com coima de (euro) 10 000.
 
 2 - A negligência é punível, sendo os limites mínimos e máximos das coimas reduzidos para metade.
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 28/2014 - Diário da República n.º 95/2014, Série I de 2014-05-19](https://diariodarepublica.pt/dr/detalhe/lei/28-2014-25343708), em vigor a partir de 2014-05-20
