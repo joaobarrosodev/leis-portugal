@@ -1,0 +1,3 @@
+###### Artigo 10.º — Obrigação de transmissão das notas e moedas de euro contrafeitas para efeitos de análise e deteção de contrafações
+
+Os Estados-Membros devem garantir que, durante o processo penal, o centro nacional de análise e o centro nacional de análise de moeda sejam autorizados a examinar sem demora as notas e moedas de euro que se suspeite serem contrafeitas para efeitos de análise, identificação e deteção de outras contrafações. As autoridades competentes devem transmitir sem demora as amostras necessárias, e o mais tardar logo que seja proferida uma decisão final no processo penal.
