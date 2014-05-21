@@ -4,18 +4,22 @@
 
 2 - O IAPMEI, I.P., dispõe ainda das seguintes receitas próprias:
 
-a) O produto da venda de bens e serviços;
+a) O produto das taxas, coimas ou outros valores de natureza pecuniária que lhe esteja consignado;
 
-b) Os rendimentos de bens próprios e os provenientes da sua atividade;
+b) O produto da venda de bens e serviços;
 
-c) O produto da venda de bens próprios e da constituição de direitos sobre eles;
+c) Os rendimentos de bens próprios e os provenientes da sua atividade;
 
-d) O produto de aplicações financeiras no Tesouro;
+d) O produto da venda de bens próprios e da constituição de direitos sobre eles;
 
-e) Os subsídios, donativos ou comparticipações atribuídos por quaisquer entidades;
+e) O produto de aplicações financeiras no Tesouro;
 
-f) Os reembolsos de empréstimos concedidos, bem como os respetivos juros e comissões;
+f) Os subsídios, donativos ou comparticipações atribuídos por quaisquer entidades;
 
-g) Quaisquer outras receitas que lhe sejam atribuídas por lei, contrato ou outro título.
+g) Os reembolsos de empréstimos concedidos, bem como os respetivos juros e comissões;
+
+h) Quaisquer outras receitas que lhe sejam atribuídas por lei, contrato ou outro título.
 
 3 - Os saldos das receitas referidas no número anterior, verificados no final de cada ano, transitam para o ano seguinte, nos termos previstos no decreto-lei de execução orçamental anual.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 82/2014 - Diário da República n.º 96/2014, Série I de 2014-05-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2014-25343697), em vigor a partir de 2014-05-21

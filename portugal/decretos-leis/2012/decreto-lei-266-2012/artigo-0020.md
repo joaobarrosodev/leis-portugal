@@ -65,3 +65,5 @@ j) Assegurar o enquadramento, promoção e articulação dos instrumentos de din
 k) Colaborar com os serviços, organismos e demais entidades competentes da Administração Pública na preparação de legislação relativa à regulação e regulamentação da atividade empresarial, nomeadamente a que tenha impacte nas PME.
 
 3 - O IAPMEI, I.P. é dirigido por um conselho diretivo, constituído por um presidente, por dois vogais com funções executivas e por um vogal não executivo.»
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 82/2014 - Diário da República n.º 96/2014, Série I de 2014-05-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2014-25343697), em vigor a partir de 2014-05-21
