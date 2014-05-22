@@ -1,0 +1,7 @@
+###### Artigo 4.º — Prestação de informações sobre a conformidade das combinações de equipamentos de rádio e software
+
+1. Os fabricantes de equipamentos de rádio e de *software* que permitam utilizar os equipamentos de rádio para os fins a que se destinam devem prestar informações aos Estados-Membros e à Comissão sobre a conformidade das combinações de equipamentos de rádio e *software* previstas com os requisitos essenciais previstos no artigo 3.º. Essas informações devem resultar de uma avaliação da conformidade realizada nos termos do artigo 17.º, e devem ser prestadas sob forma de uma declaração de conformidade que inclua os elementos constantes do anexo VI. Dependendo das combinações específicas de equipamento de rádio e de *software*, as informações devem identificar com precisão o equipamento de rádio e o *software* que foram avaliados, e devem ser permanentemente atualizadas.
+
+2. A Comissão fica habilitada a adotar atos delegados, nos termos do artigo 44.º, que especifiquem as categorias ou classes de equipamentos de rádio abrangidas por cada um dos requisitos estabelecidos no n.º 1 do presente artigo.
+
+3. A Comissão adota atos de execução para estabelecer as regras operacionais para disponibilizar as informações sobre conformidade relativas às categorias e classes especificadas pelos atos delegados adotados nos termos do n.º 2 do presente artigo. Esses atos de execução são adotados pelo procedimento de exame a que se refere o artigo 45.º, n.º 3.
