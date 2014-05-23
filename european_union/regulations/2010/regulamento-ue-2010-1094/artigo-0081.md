@@ -2,7 +2,7 @@
 
 1. Até 2 de Janeiro de 2014 e, em seguida, de três em três anos, a Comissão publica um relatório geral sobre a experiência adquirida com o funcionamento da Autoridade e com os procedimentos estabelecidos no presente regulamento. Esse relatório deve avaliar, nomeadamente:
 
-a) O grau de convergência das práticas de supervisão alcançado pelas autoridades competentes: i) O grau de convergência da independência funcional das autoridades competentes e das normas correspondentes ao governo das empresas, ii) O grau de imparcialidade, objectividade e autonomia da Autoridade;
+a) O grau de convergência das práticas de supervisão alcançado pelas autoridades competentes:
 
 i) O grau de convergência da independência funcional das autoridades competentes e das normas correspondentes ao governo das empresas,
 

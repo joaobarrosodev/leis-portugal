@@ -4,7 +4,7 @@
 
 2. A pedido de uma ou mais autoridades competentes, do Parlamento Europeu, do Conselho, da Comissão ou do Grupo de Interessados relevante, ou por sua própria iniciativa, e após informação à autoridade competente em questão, a Autoridade pode investigar a alegada violação ou não aplicação da legislação da União.
 
-Sem prejuízo das competências definidas no artigo 35.º, a autoridade competente fornece sem demora à Autoridade toda a informação que esta considere necessária para a sua investigação.
+Sem prejuízo das competências definidas no artigo 35.º, a autoridade competente fornece sem demora à Autoridade toda a informação que esta considere necessária para a sua investigação, nomeadamente no que diz respeito ao modo como os atos a que se refere o artigo 1.º, n.º 2, são aplicados de acordo com o direito da União.
 
 3. A Autoridade pode, no prazo de dois meses a contar do lançamento da sua investigação, endereçar à autoridade competente em questão uma recomendação em que defina as medidas necessárias para dar cumprimento à legislação da União.
 
