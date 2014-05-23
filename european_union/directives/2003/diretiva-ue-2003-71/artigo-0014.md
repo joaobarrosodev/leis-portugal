@@ -28,4 +28,8 @@ Os Estados-Membros devem exigir que os emitentes ou as pessoas responsáveis pel
 
 7. No caso de o prospecto ser disponibilizado sob forma electrónica, uma versão em suporte de papel deve, não obstante, ser entregue gratuitamente ao investidor, a pedido deste, pelo emitente, pelo oferente, pela pessoa que solicita a admissão à negociação ou pelos intermediários financeiros responsáveis pela colocação ou venda dos valores mobiliários.
 
-8. A fim de ter em conta a evolução técnica dos mercados financeiros e especificar os requisitos previstos no presente artigo, a Comissão adopta, por meio de actos delegados nos termos do artigo 24.º-A e nas condições dos artigos 24.º-B e 24.º-C, medidas relativas ao disposto nos n.^os^ 1 a 4 do presente artigo.
+8. A fim de garantir uma harmonização coerente relativamente ao presente artigo, a ESMA elaborar projetos de normas técnicas de regulamentação destinadas a especificar as disposições relativas à publicação do prospeto contidas nos n.^os^ 1 a 4.
+
+A ESMA apresenta à Comissão esses projetos de normas técnicas de regulamentação até 1 de julho de 2015.
+
+A Comissão fica habilitada a adotar as normas técnicas de regulamentação referidas no primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.

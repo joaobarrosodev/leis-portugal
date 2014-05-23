@@ -30,7 +30,7 @@ b) Valores mobiliários não representativos de capital emitidos de forma contí
 
 i) quando os montantes resultantes da emissão dos referidos valores mobiliários, em conformidade com a legislação nacional, são investidos em activos que asseguram uma cobertura suficiente das responsabilidades resultantes dos valores mobiliários até à respectiva data de vencimento, e
 
-ii) quando, em caso de falência da respectiva instituição de crédito, os referidos montantes se destinarem, a título prioritário, a reembolsar o capital e os juros vincendos, sem prejuízo do disposto na Directiva 2001/24/CE do Parlamento Europeu e do Conselho, de 4 de Abril de 2001, relativa ao saneamento e à liquidação das instituições de crédito ([^20^](http://publications.europa.eu/resource/cellar/6849de3a-b40e-11e3-86f9-01aa75ed71a1.0018.04/DOC_1#E0020)).
+ii) quando, em caso de falência da respectiva instituição de crédito, os referidos montantes se destinarem, a título prioritário, a reembolsar o capital e os juros vincendos, sem prejuízo do disposto na Directiva 2001/24/CE do Parlamento Europeu e do Conselho, de 4 de Abril de 2001, relativa ao saneamento e à liquidação das instituições de crédito ([^20^](http://publications.europa.eu/resource/cellar/c5ded55f-5617-4189-9381-494eae56e393.0014.02/DOC_1#E0020)).
 
 5. A fim de ter em conta a evolução técnica dos mercados financeiros e especificar os requisitos previstos no presente artigo, a Comissão adopta, por meio de actos delegados nos termos do artigo 24.º-A e nas condições dos artigos 24.º-B e 24.º-C, medidas sobre o seguinte:
 

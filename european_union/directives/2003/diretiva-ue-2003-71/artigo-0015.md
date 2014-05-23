@@ -12,4 +12,8 @@
 
 6. A autoridade competente do Estado-Membro de origem deve ser dotada dos poderes para fiscalizar a observância, na actividade de publicidade respeitante a uma oferta pública de valores mobiliários ou uma admissão à negociação num mercado regulamentado, dos princípios referidos nos n.^os^ 2 a 5.
 
-7. A fim de ter em conta a evolução técnica dos mercados financeiros e especificar os requisitos previstos no presente artigo, a Comissão adopta, por meio de actos delegados nos termos do artigo 24.º-A e nas condições dos artigos 24.º-B e 24.º-C, medidas relativas à difusão de anúncios que divulguem a intenção de realizar uma oferta pública de valores mobiliários ou de solicitar a respectiva admissão à negociação num mercado regulamentado, em especial antes de o prospecto ter sido colocado à disposição do público ou antes do início da subscrição, e no que se refere ao disposto no n.º 4 do presente artigo.
+7. A fim de garantir uma harmonização coerente relativamente ao presente artigo, a ESMA elabora projetos de normas técnicas de regulamentação destinadas a especificar as disposições relativas à divulgação de anúncios respeitantes a uma oferta pública de valores mobiliários ou a uma admissão à negociação num mercado regulamentado, nomeadamente antes de o prospeto ser colocado à disposição do público ou antes do início da subscrição, bem como para especificar as disposições previstas no n.º 4.
+
+A ESMA apresenta à Comissão esses projetos de normas técnicas de regulamentação até 1 de julho de 2015.
+
+A Comissão fica habilitada a adotar as normas técnicas de regulamentação referidas no primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.

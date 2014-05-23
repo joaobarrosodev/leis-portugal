@@ -4,4 +4,8 @@
 
 2. Quando as informações forem inseridas mediante remissão, deve ser apresentada uma lista de remissões, a fim de permitir aos investidores identificarem facilmente elementos de informação específicos.
 
-3. A fim de ter em conta a evolução técnica dos mercados financeiros e especificar os requisitos previstos no presente artigo, a Comissão adopta, por meio de actos delegados nos termos do artigo 24.º-A e nas condições dos artigos 24.º-B e 24.º-C, medidas relativas à informação a inserir mediante remissão.
+3. A fim de garantir uma harmonização coerente relativamente ao presente artigo, a ESMA elabora projetos de normas técnicas de regulamentação destinadas a especificar a informação a inserir mediante remissão.
+
+A ESMA apresenta à Comissão esses projetos de normas técnicas de regulamentação até 1 de julho de 2015.
+
+A Comissão fica habilitada a adotar as normas técnicas de regulamentação referidas no primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.

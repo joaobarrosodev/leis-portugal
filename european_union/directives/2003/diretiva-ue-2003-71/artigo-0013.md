@@ -24,4 +24,8 @@ A fim de assegurar condições uniformes de aplicação da presente directiva e 
 
 Os Estados-Membros devem assegurar que as respectivas disposições nacionais no que se refere à responsabilidade das autoridades competentes sejam aplicáveis apenas à aprovação dos prospectos concedida pela respectiva autoridade ou autoridades competentes.
 
-7. A fim de ter em conta a evolução técnica dos mercados financeiros e especificar os requisitos previstos no presente artigo, a Comissão adopta, por meio de actos delegados nos termos do artigo 24.º-A e nas condições dos artigos 24.º-B e 24.º-C, medidas relativas às condições nas quais os prazos podem ser adaptados.
+7. A fim de garantir uma harmonização coerente relativamente à aprovação dos prospetos, a ESMA elabora projetos de normas técnicas de regulamentação destinadas a especificar os procedimentos de aprovação dos prospetos e as condições segundo as quais os prazos podem ser adaptados.
+
+A ESMA apresenta à Comissão esses projetos de normas técnicas de regulamentação até 1 de julho de 2015.
+
+A Comissão fica habilitada a adotar as normas técnicas de regulamentação referidas no primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.
