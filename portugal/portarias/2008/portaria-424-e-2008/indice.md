@@ -28,9 +28,9 @@
 
 [Artigo 7.º — Decisão e formalização dos apoios](anexo/artigo-0007.md)
 
-[Artigo 6.º — Candidaturas](anexo/artigo-0006.md)
-
 [Artigo 8.º — Pagamento dos apoios](anexo/artigo-0008.md)
+
+[Artigo 6.º — Candidaturas](anexo/artigo-0006.md)
 
 [Artigo 9.º — Obrigações dos beneficiários](anexo/artigo-0009.md)
 
