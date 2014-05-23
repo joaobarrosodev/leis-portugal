@@ -1,8 +1,8 @@
 ###### Artigo 13.º — Objecções às normas técnicas de regulamentação
 
-1. O Parlamento Europeu e o Conselho podem formular objecções a uma norma técnica de regulamentação no prazo de três meses a contar da data de notificação da norma técnica de regulamentação adoptada pela Comissão. Por iniciativa do Parlamento Europeu ou do Conselho, este prazo é prorrogado por três meses.
+1. O Parlamento Europeu e o Conselho podem formular objeções a uma norma técnica de regulamentação no prazo de três meses a contar da data de notificação da norma técnica de regulamentação adotada pela Comissão. Por iniciativa do Parlamento Europeu ou do Conselho, esse prazo é prorrogado por três meses.
 
-Caso a Comissão adopte uma norma técnica de regulamentação que seja idêntica ao projecto apresentado pela Autoridade, o período durante o qual o Parlamento Europeu e o Conselho podem formular objecções é de um mês a contar da data de notificação. Por iniciativa do Parlamento Europeu ou do Conselho, este prazo é prorrogado por um mês.
+Caso a Comissão adote uma norma técnica de regulamentação que seja idêntica ao projeto apresentado pela autoridade, o período durante o qual o Parlamento Europeu e o Conselho podem formular objeções é de um mês a contar da data de notificação. Por iniciativa do Parlamento Europeu ou do Conselho, este prazo é prorrogado por um mês. O referido prazo alargado pode ser prorrogado por mais um mês por iniciativa do Parlamento Europeu ou do Conselho.
 
 2. Se, no termo do prazo referido no n.º 1, nem o Parlamento Europeu nem o Conselho tiverem formulado objecções à norma técnica de regulamentação, esta é publicada no *Jornal Oficial da União Europeia* e entra em vigor na data nela prevista.
 
