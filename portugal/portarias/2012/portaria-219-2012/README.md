@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2013-12-31 | leis-portugal (ato por identificar) |
+| 2014-05-23 | Portaria n.º 109/2014 |
