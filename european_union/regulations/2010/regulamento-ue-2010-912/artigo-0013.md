@@ -4,13 +4,13 @@
 
 2. As despesas da Agência incluem as despesas com pessoal, as despesas administrativas e de infra-estrutura, os custos operacionais e as despesas relacionadas com o funcionamento do Comité de Acreditação de Segurança, incluindo os órgãos a que se refere o n.º 11 do artigo 11.º, e com os contratos e acordos celebrados pela Agência para cumprir as atribuições que lhe são confiadas.
 
-3. O Director Executivo elabora um projecto de previsão das receitas e despesas da Agência para o exercício seguinte e envia-o ao Conselho de Administração, juntamente com um projecto de quadro de pessoal.
+3. O Diretor Executivo elabora, em estreita colaboração com o Presidente do Comité de Acreditação de Segurança relativamente às atividades abrangidas pelo Capítulo III, um projeto de mapa previsional das receitas e das despesas da Agência para o exercício financeiro seguinte, tornando clara a distinção entre os elementos do projeto de mapa previsional que dizem respeito às atividades de acreditação de segurança e as outras atividades da Agência. O Presidente do Comité de Acreditação de Segurança pode fazer uma declaração escrita sobre esse projeto e o Diretor Executivo envia o projeto de mapa previsional e a declaração ao Conselho de Administração e ao Comité de Acreditação de Segurança, acompanhado de um projeto de quadro de pessoal.
 
 4. As receitas e as despesas devem ser equilibradas.
 
-5. O Conselho de Administração apresenta anualmente, com base no projecto de previsão das receitas e despesas, um mapa previsional das receitas e despesas da Agência para o exercício financeiro seguinte.
+5. Anualmente, o Conselho de Administração, com base no projeto de mapa previsional das receitas e das despesas e em estreita concertação com o Comité de Acreditação de Segurança relativamente às atividades abrangidas pelo Capítulo III, elabora o mapa previsional das receitas e das despesas da Agência para o exercício financeiro seguinte.
 
-6. Esse mapa previsional, que deve incluir um projecto de quadro de pessoal acompanhado do programa de trabalho provisório, é transmitido, até 31 de Março, pelo Conselho de Administração à Comissão e aos países terceiros com os quais a União tenha celebrado acordos nos termos do artigo 23.º.
+6. O Conselho de Administração deve, até 31 de março, transmitir o mapa previsional, que deve incluir um projeto de quadro de pessoal acompanhado do programa anual de trabalho provisório, à Comissão e aos países terceiros ou organizações internacionais com os quais a União tenha celebrado acordos nos termos do artigo 23.º, n.º 1.
 
 7. O mapa previsional é enviado pela Comissão ao Parlamento Europeu e ao Conselho (a seguir designados «autoridade orçamental») juntamente com o projecto de orçamento geral da União Europeia.
 

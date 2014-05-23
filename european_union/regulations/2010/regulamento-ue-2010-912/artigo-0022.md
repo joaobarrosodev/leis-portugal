@@ -1,3 +1,5 @@
-###### Artigo 22.º — Regras de segurança
+###### Artigo 22.º — Regras de segurança relativas à proteção das informações classificadas ou sensíveis
 
-A Agência aplica os princípios de segurança constantes da Decisão 2001/844/CE, CECA, Euratom da Comissão. Estão abrangidas, nomeadamente, as disposições relativas ao intercâmbio, tratamento e armazenamento de informações classificadas.
+1. No que respeita à proteção das informações classificadas da União, a Agência aplica as regras de segurança estabelecidas pela Comissão.
+
+2. A Agência pode estabelecer, no seu regulamento interno, disposições aplicáveis ao tratamento de informações não classificadas mas sensíveis. Tais disposições abrangerão, nomeadamente, o intercâmbio, tratamento e armazenamento das referidas informações.

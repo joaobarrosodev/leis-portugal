@@ -18,4 +18,4 @@
 
 9. O Director Executivo comunica ao Parlamento Europeu, a pedido deste, nos termos do n.º 3 do artigo 146.º do Regulamento (CE, Euratom) n.º 1605/2002, todas as informações necessárias ao bom desenrolar do processo de quitação relativo ao exercício em causa.
 
-10. O Parlamento Europeu, por recomendação do Conselho deliberando por maioria qualificada, dá, antes de 30 de Abril do ano N + 2, quitação ao Director Executivo quanto à execução do orçamento do exercício N.
+10. Antes de 30 de abril do ano N + 2, o Parlamento Europeu, por recomendação do Conselho deliberando por maioria qualificada, dá quitação ao Diretor Executivo quanto à execução do orçamento do exercício N, com exceção da parte da execução do orçamento que decorre das tarefas que, se for caso disso, são confiadas à Agência ao abrigo do artigo 14.º, n.º 2, do Regulamento (UE) n.º 1285/2013, à qual se aplica o procedimento referido nos artigos 164.º e 165.º do Regulamento (UE, Euratom) n.º 966/2012 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/7e641a77-ae46-44cb-8f0f-a309632c438d.0016.02/DOC_1#E0012)).

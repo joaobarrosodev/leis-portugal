@@ -1,5 +1,5 @@
-###### Artigo 23.º — Participação de países terceiros
+###### Artigo 23.º — Participação de países terceiros e de organizações internacionais
 
-1. A Agência está aberta à participação de países terceiros que tenham celebrado acordos para o efeito com a União Europeia.
+1. A Agência está aberta à participação de países terceiros e de organizações internacionais. Essa participação e as respetivas condições são estabelecidas num acordo entre a União Europeia e esse país terceiro ou essa organização internacional, de acordo com o procedimento previsto no artigo 218.º do Tratado sobre o Funcionamento da União Europeia.
 
-2. Nos termos das disposições aplicáveis de tais acordos, são celebrados convénios que determinem, nomeadamente, a natureza, o âmbito e o modo de participação desses países nos trabalhos da Agência, incluindo disposições relativas à participação nas iniciativas desenvolvidas pela Agência, às contribuições financeiras e ao pessoal.
+2. De acordo com as disposições aplicáveis desses acordos, são desenvolvidas modalidades práticas relativas à participação de países terceiros ou de organizações internacionais nos trabalhos da Agência, incluindo disposições relativas à sua participação nas iniciativas desenvolvidas pela Agência, às contribuições financeiras e ao pessoal.
