@@ -8,4 +8,4 @@ b) Para as organizações que prestam serviços de navegação aérea no espaço
 
 c) Para as organizações que prestam serviços de navegação aérea pan-europeus no espaço aéreo do território a que se aplica o Tratado, a Agência.
 
-2. A autoridade competente para a supervisão da segurança é determinada em conformidade com o artigo 3.º do Regulamento de Execução (UE) n.º 1034/2011 [([^11])](http://publications.europa.eu/resource/cellar/1f0e9fe6-c265-4fdc-9585-d1041bc36970.0022.03/DOC_1#ntr11-L_2011271PT.01002301-E0011).
+2. A autoridade competente para a supervisão da segurança é determinada em conformidade com o artigo 3.º do Regulamento de Execução (UE) n.º 1034/2011 ([^11^](http://publications.europa.eu/resource/cellar/26e25233-396e-48d6-996b-e25872baa738.0015.02/DOC_1#E0011)).
