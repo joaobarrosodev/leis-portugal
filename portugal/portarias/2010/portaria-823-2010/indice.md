@@ -34,9 +34,13 @@
 
 [Artigo 16.º — Adiantamentos](artigo-0016.md)
 
+[Artigo 16.º-A — Correções financeiras](artigo-0016-a.md)
+
 [Artigo 17.º — Obrigações dos beneficiários](artigo-0017.md)
 
 [Artigo 18.º — Responsabilidade dos beneficiários dos apoios nas candidaturas conjuntas](artigo-0018.md)
+
+[Artigo 18.º-A — Alteração dos projetos aprovados](artigo-0018-a.md)
 
 [Artigo 19.º — Cobertura orçamental](artigo-0019.md)
 
