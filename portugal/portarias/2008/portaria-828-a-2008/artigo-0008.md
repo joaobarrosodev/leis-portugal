@@ -8,7 +8,7 @@ b) Informar os agentes económico-sociais e a população em geral relativamente
 
 c) Assegurar os meios humanos, financeiros e materiais indispensáveis à boa execução das operações;
 
-d) Assegurar, uma adequada separação das funções, nomeadamente entre a análise das candidaturas e a análise dos pedidos de pagamento;
+d) Assegurar uma adequada separação das funções, nomeadamente mediante a afectação de diferentes colaboradores à análise das candidaturas, às verificações administrativas dos pedidos de pagamento e às verificações no local;
 
 e) Cumprir os normativos legais em matéria de contratação pública relativamente à execução das operações, sempre que aplicáveis;
 
@@ -19,3 +19,5 @@ g) Dispor de contabilidade organizada, bem como de uma contabilidade analítica 
 h) Contribuir para a coerência e a fiabilidade do sistema de informação do PROMAR, através de uma correcta e atempada disponibilização da informação solicitada pelas entidades competentes;
 
 i) Assegurar a conservação dos registos contabilísticos, bem como dos respectivos documentos de suporte, até três anos após o pagamento pela Comissão Europeia do saldo final do PROMAR.
+
+> Alterado pelo/a [Portaria n.º 1237/2010](https://diariodarepublica.pt/dr/detalhe/portaria/1237-2010-306892), publicado em 2010-12-13.

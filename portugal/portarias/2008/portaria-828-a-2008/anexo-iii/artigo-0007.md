@@ -8,7 +8,7 @@ a) Obras de adaptação ou remodelação das instalações dos grupos;
 
 b) Compra ou locação de equipamentos administrativos novos, designadamente mobiliário de escritório, software e equipamento informático;
 
-c) Equipamentos de som e imagem, desde que adquiridos até 31 de Dezembro de 2011, sujeitos a autorização prévia das DRAP correspondentes;
+c) Equipamentos de som e imagem, desde que adquiridos até 31 de Dezembro de 2011;
 
 d) Aluguer de curto prazo de viaturas ligeiras;
 
@@ -33,3 +33,5 @@ n) Despesas com comunicações, água, electricidade, rendas e outras indispens�
 o) Despesas com a aquisição de serviços, designadamente serviços de assessoria e consultoria em áreas específicas, de elaboração de estudos de mercado ou de impacte estratégico;
 
 p) O imposto sobre o valor acrescentado (IVA) não recuperável sempre que este seja definitivamente suportado pelo promotor, a demonstrar por certidão da repartição de finanças.
+
+> Alterado pelo/a [Portaria n.º 1237/2010](https://diariodarepublica.pt/dr/detalhe/portaria/1237-2010-306892), publicado em 2010-12-13.

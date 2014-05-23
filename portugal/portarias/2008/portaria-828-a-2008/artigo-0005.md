@@ -1,6 +1,6 @@
 ###### Artigo 5.º — Atribuições dos grupos
 
-Aos grupos reconhecidos compete a gestão da medida do eixo n.º 4 do PROMAR, de acordo com a regulamentação comunitária e nacional aplicável e nos termos definidos nos regulamentos de aplicação do anexo iii, na qualidade de organismos intermédios, como previsto no n.º 2 do artigo 9.º do Decreto-Lei n.º 80/2008, de 16 de Maio, nomeadamente:
+1 - Sem prejuízo do disposto no número seguinte, compete aos grupos de acção costeira, enquanto organismos intermédios encarregues da gestão da medida do eixo n.º 4 do PROMAR, o desempenho, de acordo com o disposto no anexo iii do presente diploma, das seguintes atribuições:
 
 a) Recepção e análise das candidaturas, nomeadamente a verificação das condições de acesso, a elegibilidade das operações de acordo com os objectivos previstos na respectiva estratégia e nos regulamentos aprovados, a elegibilidade das despesas e o enquadramento nos critérios de selecção;
 
@@ -11,3 +11,7 @@ c) Verificar e confirmar a regularidade dos pedidos de reembolso dos beneficiár
 d) Acompanhar a execução material e financeira dos projectos aprovados;
 
 e) Manter actualizado o sistema de informação da autoridade de gestão com os dados relativos aos projectos apresentados e à sua execução material e financeira.
+
+2 - Caso as candidaturas sejam apresentadas pelo parceiro gestor ou por membro do órgão de administração de algum dos grupos, as atribuições elencadas no número anterior serão exercidas pelas competentes direcções regionais de agricultura e pescas, adiante designadas abreviadamente por DRAP.
+
+> Alterado pelo/a [Portaria n.º 1237/2010](https://diariodarepublica.pt/dr/detalhe/portaria/1237-2010-306892), publicado em 2010-12-13.

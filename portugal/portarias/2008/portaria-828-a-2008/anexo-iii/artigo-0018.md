@@ -6,4 +6,6 @@
 
 3 - Os pedidos de alteração à decisão devem ser formalizados mediante a apresentação de nota justificativa, com a síntese das alterações solicitadas e informação detalhada das rubricas que se pretendem alterar.
 
-4 - As alterações previstas no n.º 2 são objecto de decisão pelas DRAP.
+4 - As alterações previstas no n.º 2 são objecto de decisão pelo gestor.
+
+> Alterado pelo/a [Portaria n.º 1237/2010](https://diariodarepublica.pt/dr/detalhe/portaria/1237-2010-306892), publicado em 2010-12-13.
