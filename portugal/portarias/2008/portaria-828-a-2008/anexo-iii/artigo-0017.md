@@ -10,8 +10,14 @@ c) Assegurar as demais componentes do financiamento, cumprindo, pontualmente, as
 
 2 - No caso dos projectos apresentados no âmbito das alíneas a) a c) do artigo 2.º:
 
-a) Iniciar a execução dos projectos até 90 dias a contar da data da outorga do competente contrato com o IFAP e completar essa execução até dois anos a contar dessa data;
+a) Iniciar a execução dos projetos até 180 dias a contar da data da receção de um exemplar do contrato de atribuição do apoio outorgado pelo IFAP, e concluir essa execução até 2 anos a contar da mesma data, salvo se outro prazo for estabelecido naquele contrato;
 
-b) Manter integralmente os requisitos da atribuição dos apoios, designadamente os constantes do projecto, não alterando, nem modificando o mesmo, sem prévia autorização do grupo;
+b) Manter integralmente os requisitos da atribuição dos apoios, designadamente os constantes do projeto, não alterando o mesmo, sem prévia autorização do gestor, ou do competente organismo intermédio quando se trate de alterações técnicas simplificadas;
 
-c) Poderão ser fixadas por parte dos grupos obrigações adicionais que deverão constar do articulado do regulamento específico.
+c) (Revogada.)
+
+3 - Os prazos previstos na alínea a) do número anterior apenas poderão ser prorrogados por decisão do gestor, a requerimento do promotor, em casos devidamente justificados e quando a impossibilidade do seu cumprimento ou incumprimento objectivamente verificado não se deva a motivos imputáveis ao promotor.
+
+4 - Poderão ser fixadas por parte dos grupos obrigações adicionais que deverão constar do articulado do regulamento específico.
+
+> Alterado pelo/a [Portaria n.º 317/2013](https://diariodarepublica.pt/dr/detalhe/portaria/317-2013-502868), publicado em 2013-10-22.
