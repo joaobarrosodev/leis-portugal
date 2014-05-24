@@ -4,8 +4,20 @@
 
 2 - Os autos de contra-ordenação são remetidos à autoridade competente para a instrução do processo, no prazo máximo de cinco dias, após a ocorrência do facto ilícito.
 
-3 - A instrução dos processos de contra-ordenação compete à Autoridade Florestal Nacional, excepto as alíneas a), b), c), d), o) e p) do n.º 2 do artigo 38.º, que competem às câmaras municipais.
+3 - A instrução dos processos relativos às contraordenações previstas no n.º 2 do artigo 38.º compete:
 
-4 - Compete ao presidente da Autoridade Florestal Nacional e ao presidente da câmara municipal, consoante o caso, a aplicação das coimas previstas no artigo 38.º, bem como as respectivas sanções acessórias, das quais deve ser dado conhecimento às autoridades autuantes.
+a) À entidade autuante, de entre as referidas no artigo 37.º, nas situações previstas nas alíneas a), b), c), d), o) e p) do n.º 2 do artigo 38.º;
+
+b) Ao Instituto da Conservação da Natureza e das Florestas, I.P., nos restantes casos.
+
+4 - A aplicação das coimas previstas no presente decreto-lei, bem como das sanções acessórias, das quais deve ser dado conhecimento às autoridades autuantes, compete às seguintes entidades:
+
+a) Ao secretário-geral do Ministério da Administração Interna, nos casos a que se refere a alínea a) do número anterior;
+
+b) Ao conselho diretivo do Instituto da Conservação da Natureza e das Florestas, I.P., nos casos a que se refere a alínea b) do número anterior.
+
+5 - As competências previstas nos n.ºs 3 e 4 podem ser delegadas, nos termos da lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 83/2014 - Diário da República n.º 99/2014, Série I de 2014-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2014-25345886), em vigor a partir de 2014-05-24
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 17/2009 - Diário da República n.º 9/2009, Série I de 2009-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2009-397360), em vigor a partir de 2009-02-13
