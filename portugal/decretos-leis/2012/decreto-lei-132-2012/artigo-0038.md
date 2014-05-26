@@ -8,14 +8,16 @@ a) As que subsistam ao procedimento da reserva de recrutamento, após 31 de deze
 
 b) Os horários inferiores a oito horas letivas, desde que não sejam utilizados para completamento;
 
-c) As que resultem de horários não ocupados na reserva de recrutamento;
+c) As que resultem de horários não ocupados na reserva de recrutamento e na bolsa da contratação de escola;
 
 d) As resultantes de duas não aceitações, referentes ao mesmo horário, nas colocações da reserva de recrutamento.
 
 3 - Consideram-se ainda necessidades temporárias as necessidades de serviço a prestar por formadores ou técnicos especializados, nas áreas de natureza profissional, tecnológica, vocacional ou artística dos ensinos básico e secundário que não se enquadrem nos grupos de recrutamento a que se refere o Decreto-Lei n.º 27/2006, de 10 de fevereiro.
 
-4 - Aos docentes colocados ao abrigo do concurso de contratação de escola é aplicado o disposto nos n.os 3 a 5 do artigo 33.º, de modo a garantir a continuidade pedagógica.
+4 - Aos docentes colocados ao abrigo da contratação de escola é aplicado o disposto no artigo 42.º
 
-5 - Para efeitos do número anterior, considera-se horário anual aquele que decorre apenas da 1.ª colocação.
+5 - (Revogado).
 
 6 - O presente procedimento é aplicável às escolas portuguesas no estrangeiro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 83-A/2014 - Diário da República n.º 99/2014, 1º Suplemento, Série I de 2014-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-a-2014-25345121), em vigor a partir de 2014-05-26

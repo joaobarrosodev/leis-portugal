@@ -1,9 +1,11 @@
 ###### Artigo 31.º — Lista da mobilidade interna
 
-1 - Terminada a verificação dos requisitos de admissão ao procedimento da mobilidade interna, são publicitadas, na página da Internet da Direção-Geral da Administração Escolar, as listas provisórias dos candidatos admitidos e excluídos.
+1 -  As listas definitivas de exclusão, de colocação dos candidatos e de candidatos não colocados são homologadas pelo diretor-geral da Administração Escolar, sendo as listas publicitadas na página na Internet da Direção-Geral da Administração Escolar, cabendo recurso hierárquico elaborado em formulário eletrónico sem efeito suspensivo, a apresentar no prazo de cinco dias úteis ao membro do Governo competente.
 
-2 - Das listas provisórias cabe reclamação, nos termos dos n.os 2 a 6 do artigo 14.º
+2 - (Revogado).
 
-3 - As listas definitivas de ordenação, de exclusão, de colocação e de candidatos não colocados são homologadas pelo diretor-geral, sendo as de ordenação, de exclusão e de colocação publicitadas na página da Internet da Direção-Geral da Administração Escolar.
+3 - (Revogado).
 
-4 - Das listas definitivas de colocação, de ordenação e de exclusão pode ser interposto recurso hierárquico elaborado em formulário eletrónico, sem efeito suspensivo, a apresentar no prazo de cinco dias úteis ao membro do Governo competente.
+4 - (Revogado).
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 83-A/2014 - Diário da República n.º 99/2014, 1º Suplemento, Série I de 2014-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-a-2014-25345121), em vigor a partir de 2014-05-26

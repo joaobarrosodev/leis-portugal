@@ -6,10 +6,12 @@
 
 3 - Os candidatos ao concurso externo que não obtiveram colocação mantêm a posição relativa de ordenação da lista dos candidatos não colocados naquele concurso.
 
-4 - Os candidatos na situação de licença sem vencimento de longa duração referidos no n.º 2 do artigo 22.º que não tenham obtido colocação no concurso interno mas que pretendam ser colocados em regime de contrato devem indicar, para efeitos de graduação e ordenação ao concurso de contratação inicial, os elementos identificados nas alíneas a) a c) do n.º 1 do artigo 7.º
+4 - Os candidatos na situação de licença sem vencimento de longa duração podem ser opositores ao concurso externo e aos concursos de contratação.
 
 5 - A ordenação dos candidatos à contratação inicial a que se refere o n.º 2 é feita de acordo com as prioridades fixadas para o concurso externo, com a respetiva graduação nos termos do artigo 11.º, e tendo em conta as preferências indicadas.
 
 6 - Os verbetes, contendo a transcrição informática das preferências manifestadas, são disponibilizados aos candidatos por via eletrónica.
 
 7 - O disposto nos n.os 2 a 7 do artigo 14.º é aplicável, com as devidas adaptações, a este concurso.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 83-A/2014 - Diário da República n.º 99/2014, 1º Suplemento, Série I de 2014-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-a-2014-25345121), em vigor a partir de 2014-05-26

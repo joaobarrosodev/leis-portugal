@@ -22,12 +22,18 @@ d) Formulação das preferências por agrupamentos de escolas ou escolas não ag
 
 a) O registo biográfico do candidato, confirmado pelo órgão de direção do agrupamento de escolas ou escola não agrupada onde aquele exerce funções, tendo em consideração a última lista de antiguidade publicada;
 
-b) O disposto no Decreto-Lei n.º 553/80, de 21 de novembro, alterado pelos Decretos-Leis n.os 75/86, de 23 de abril, e 484/88, de 29 de dezembro, pela Lei n.º 30/2006, de 11 de julho, e pelos Decretos-Leis n.os 138-C/2010, de 28 de dezembro, e 169/85, de 20 de maio, alterado pelos Decretos-Leis n.os 17/88, de 21 de janeiro, e 57/89, de 22 de fevereiro, para os candidatos provenientes do ensino particular e cooperativo;
+b) O disposto no Decreto-Lei n.º 152/2013, de 4 de novembro, para os candidatos provenientes do ensino particular e cooperativo;
 
 c) A apresentação da fotocópia simples da declaração emitida pela entidade onde o serviço foi prestado, ou pelo serviço com competência para o certificar, para os candidatos com tempo de serviço docente, prestado até 31 de agosto do ano imediatamente anterior à data de abertura do concurso, relevante para efeitos de graduação e que não possa ser apurado através do registo biográfico.
 
-7 - A informação recolhida através do formulário eletrónico de anos anteriores pode ser parcialmente recuperada pelo candidato no ato da candidatura.
+7 - Aos candidatos ao concurso externo que se encontrem a completar um dos limites previstos no n.º 2 do artigo 42.º, para efeitos de candidatura, o tempo de serviço é contado até ao dia 31 de agosto desse ano.
 
-8 - O número de candidato de acesso aos formulários eletrónicos mantém-se inalterado de um ano para o outro.
+8 - No caso dos candidatos referidos no número anterior não completarem os limites previstos no n.º 2 do artigo 42.º, a candidatura ao concurso externo é nula, mantendo-se a candidatura apresentada para efeitos da 2.ª prioridade do concurso externo e do concurso para satisfação de necessidades temporárias, nos termos do n.º 7 do artigo 5.º
 
-9 - A falta de habilitação determina a exclusão da candidatura ou a nulidade da colocação e da subsequente relação jurídica de emprego público, a declarar pelo diretor-geral da Administração Escolar.
+9 - A informação recolhida através do formulário eletrónico de anos anteriores pode ser parcialmente recuperada pelo candidato no ato da candidatura.
+
+10 - O número de candidato de acesso aos formulários eletrónicos mantém-se inalterado de um ano para o outro.
+
+11 - A falta de habilitação determina a exclusão da candidatura ou a nulidade da colocação e da subsequente relação jurídica de emprego público, a declarar pelo diretor-geral da Administração Escolar.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 83-A/2014 - Diário da República n.º 99/2014, 1º Suplemento, Série I de 2014-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-a-2014-25345121), em vigor a partir de 2014-05-26

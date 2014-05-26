@@ -2,9 +2,9 @@
 
 1 - Para a satisfação das necessidades referidas no artigo anterior, os agrupamentos de escolas ou escolas não agrupadas acedem a uma aplicação informática disponibilizada pela Direção-Geral da Administração Escolar, introduzindo o respetivo grupo de recrutamento, o número de horas do horário e a duração prevista da colocação.
 
-2 - Os candidatos são selecionados respeitando as alíneas a), b), d) e e) do artigo 26.º e a ordenação das suas preferências manifestadas nos termos do presente diploma.
+2 - Os candidatos são selecionados respeitando as alíneas a), d) e e) do artigo 26.º e a ordenação das suas preferências manifestadas nos termos do presente diploma.
 
-3 - No âmbito da reserva de recrutamento, os docentes referidos nas alíneas a) e b) do n.º 1 do artigo 28.º podem ser colocados em horários completos e incompletos, de duração igual ou inferior a um ano escolar, até ao final do correspondente ano letivo.
+3 - No âmbito da reserva de recrutamento, os docentes referidos na alínea a) do n.º 1 do artigo 28.º podem ser colocados em horários completos e incompletos, de duração igual ou inferior a um ano escolar, até ao final do correspondente ano letivo.
 
 4 - A colocação de candidatos à contratação através do procedimento previsto neste artigo termina em 31 de dezembro.
 
@@ -23,3 +23,5 @@
 11 - Na ausência de aceitação ou apresentação considera-se a colocação sem efeito, aplicando-se o disposto no artigo 18.º, com as necessárias adaptações.
 
 12 - Da colocação pode ser interposto recurso hierárquico, elaborado em formulário eletrónico, sem efeito suspensivo, a apresentar no prazo de cinco dias úteis ao membro do Governo competente.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 83-A/2014 - Diário da República n.º 99/2014, 1º Suplemento, Série I de 2014-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-a-2014-25345121), em vigor a partir de 2014-05-26

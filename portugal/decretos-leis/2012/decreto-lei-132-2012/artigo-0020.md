@@ -4,6 +4,8 @@
 
 2 - O concurso interno realiza-se com recuperação automática de vagas, de modo a que cada candidato não seja ultrapassado em qualquer das suas preferências por outro candidato com menor graduação, na mesma prioridade.
 
-3 - As vagas que excedam as necessidades permanentes dos respetivos agrupamentos de escolas ou escola não agrupada não são objeto de recuperação nos termos do n.º 1.
+3 - As vagas que excedam as necessidades permanentes dos respetivos agrupamentos de escolas ou escola não agrupada e dos quadros de zona pedagógica não são objeto de recuperação nos termos do n.º 1.
 
-4 - Os candidatos aos concursos interno e externo podem indicar, de entre as suas preferências, os agrupamentos de escolas ou escolas não agrupadas em que pretendem ser colocados, independentemente de naqueles existirem vagas a ocupar à data de abertura do concurso.
+4 - Os candidatos aos concursos interno e externo podem indicar, de entre as suas preferências, os agrupamentos de escolas ou escolas não agrupadas em que pretendem ser colocados e os quadros de zona pedagógica, independentemente de naqueles existirem vagas a ocupar à data de abertura do concurso.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 83-A/2014 - Diário da República n.º 99/2014, 1º Suplemento, Série I de 2014-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-a-2014-25345121), em vigor a partir de 2014-05-26

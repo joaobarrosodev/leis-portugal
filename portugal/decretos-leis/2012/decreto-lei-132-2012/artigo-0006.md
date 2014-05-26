@@ -1,6 +1,12 @@
 ###### Artigo 6.º — Abertura dos concursos
 
-1 - Sem prejuízo do disposto no número seguinte, a abertura dos concursos de seleção e recrutamento de pessoal docente obedece a uma periodicidade quadrienal.
+1 - Sem prejuízo do disposto no número seguinte, a abertura dos concursos do pessoal docente obedece à seguinte periodicidade:
+
+a) Anual para o concurso externo;
+
+b) Quadrienal para o concurso interno;
+
+c) O prazo previsto na alínea anterior pode ser antecipado por despacho do membro do Governo responsável pela área da educação, caso se verifique a necessidade de proceder a um reajustamento na afetação de docentes às necessidades dos agrupamentos de escolas e escolas não agrupadas.
 
 2 - Para efeitos de preenchimento dos horários que surjam em resultado da variação de necessidades temporárias são abertos anualmente os seguintes concursos:
 
@@ -12,7 +18,7 @@ c) Reserva de recrutamento;
 
 d) Contratação de escola.
 
-3 - A colocação de docentes de carreira dos agrupamentos de escolas ou escolas não agrupadas referidos na alínea a) do número anterior mantém-se até ao limite de quatro anos, de modo a garantir a continuidade pedagógica, desde que no agrupamento de escolas ou escola não agrupada em que o docente tenha sido colocado até ao final do primeiro período em horário anual, completo ou incompleto, subsista componente letiva com a duração mínima de seis horas.
+3 - A colocação de docentes de carreira referidos na alínea a) do número anterior, mantém-se até ao primeiro concurso interno que vier a ter lugar, desde que no agrupamento de escolas ou escola não agrupada onde o docente tenha sido colocado até ao final do primeiro período em horário anual completo ou incompleto, subsista componente letiva com a duração mínima de seis horas.
 
 4 - A abertura dos concursos referidos nas alíneas a) a c) do n.º 2 obedece ao princípio da unidade, traduzido na apresentação de uma única candidatura, aplicável a todos os grupos de recrutamento e a todos os momentos do concurso.
 
@@ -41,3 +47,5 @@ h) Obrigatoriedade de utilização de formulários eletrónicos em todas as etap
 i) Motivos de exclusão da candidatura;
 
 j) Campos inalteráveis nos procedimentos correspondentes ao aperfeiçoamento da candidatura.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 83-A/2014 - Diário da República n.º 99/2014, 1º Suplemento, Série I de 2014-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-a-2014-25345121), em vigor a partir de 2014-05-26

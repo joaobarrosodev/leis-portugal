@@ -1,11 +1,25 @@
-###### Artigo 40.º — Seleção de candidatos
+###### Artigo 40.º — Bolsa de contratação de escola
 
-1 - Terminado o procedimento de seleção, o órgão de direção aprova e publicita a lista final ordenada do concurso na página da Internet do respetivo agrupamento de escolas ou escola não agrupada e em local visível da escola ou da sede do agrupamento.
+1 - Os agrupamentos de escolas ou escolas não agrupadas com contrato de autonomia e a escolas portuguesas no estrangeiro constituem, através dos procedimentos da contratação de escola, uma bolsa de contratação.
 
-2 - A decisão é igualmente comunicada aos candidatos através da aplicação eletrónica da Direção-Geral da Administração Escolar.
+2 - Terminado o procedimento de seleção, o órgão de direção das escolas aprova e publicita a lista ordenada do concurso na página na Internet do respetivo agrupamento de escolas ou escola não agrupada, em local visível da escola ou da sede do agrupamento.
 
-3 - A aceitação da colocação pelo candidato efetua-se, por via da aplicação referida no número anterior, até ao 1.º dia útil seguinte ao da sua comunicação.
+3 - Os candidatos que constam na lista graduada integram a bolsa de contratação daquela escola ou agrupamento de escolas, com vista à satisfação das necessidades temporárias surgidas ao longo daquele ano escolar através da celebração de contratos a termo resolutivo, nos termos do n.º 2 do artigo 33.º
 
-4 - A apresentação é realizada no agrupamento de escolas ou escola não agrupada até ao 2.º dia útil seguinte ao da comunicação da colocação.
+4 - A bolsa de contratação tem a duração de um ano letivo.
 
-5 - O não cumprimento dos prazos referidos nos números anteriores determina a anulação da colocação.
+5 - A satisfação das necessidades docentes é feita prioritariamente pelos docentes de carreira e, subsidiariamente, pelos docentes que se encontram na bolsa de contratação, por ordem decrescente da lista graduada.
+
+6 - A colocação dos docentes constantes na bolsa de contratação de escola é comunicada aos candidatos através da aplicação eletrónica da Direção-Geral da Administração Escolar.
+
+7 - Os candidatos cuja colocação caduque regressam à bolsa de contratação para efeitos de nova colocação.
+
+8 - O regresso à bolsa de contratação fica sujeito à manifestação do interesse do próprio.
+
+9 - A abertura dos procedimentos destinados à constituição da bolsa de contratação é feita durante o mês de julho.
+
+10 - À bolsa de contratação de escola é aplicado o disposto nos n.os 15 a 19 do artigo anterior.
+
+11 - Para efeitos do disposto no n.º 2 do artigo 42.º, releva o contrato que resulta da colocação na primeira bolsa de contratação de escola, em horário completo e com termo a 31 de agosto.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 83-A/2014 - Diário da República n.º 99/2014, 1º Suplemento, Série I de 2014-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-a-2014-25345121), em vigor a partir de 2014-05-26
