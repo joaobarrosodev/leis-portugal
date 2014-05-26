@@ -108,13 +108,13 @@
 
 [Artigo 39.º — Abertura do procedimento e critérios de seleção](artigo-0039.md)
 
-[Artigo 40.º — Seleção de candidatos](artigo-0040.md)
+[Artigo 40.º — Bolsa de contratação de escola](artigo-0040.md)
 
 [Artigo 41.º — Documentos](artigo-0041.md)
 
 #### Secção VI — Contrato
 
-[Artigo 42.º — Do contrato](artigo-0042.md)
+[Artigo 42.º — Contrato a termo resolutivo](artigo-0042.md)
 
 [Artigo 43.º — Retribuição](artigo-0043.md)
 
