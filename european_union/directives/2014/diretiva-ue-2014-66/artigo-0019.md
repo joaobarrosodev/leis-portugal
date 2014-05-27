@@ -1,0 +1,13 @@
+###### Artigo 19.º — Membros da família
+
+1. A Diretiva 2003/86/CE é aplicável no primeiro Estado-Membro e nos segundos Estados-Membros que autorizem os trabalhadores transferidos dentro da empresa a permanecer e trabalhar no seu território nos termos do artigo 22.º da presente diretiva, com as derrogações estabelecidas no presente artigo.
+
+2. Em derrogação do artigo 3.º, n.º 1, e do artigo 8.º da Diretiva 2003/86/CE, o reagrupamento familiar nos Estados-Membros não fica subordinado ao requisito de o titular da autorização emitida por esses Estados-Membros ao abrigo da presente diretiva ter perspetivas razoáveis de obter o direito de residência permanente e ter um período mínimo de residência.
+
+3. Em derrogação do artigo 4.º, n.º 1, terceiro parágrafo, e do artigo 7.º, n.º 2, da Diretiva 2003/86/CE, as medidas de integração referidas nessas disposições só podem ser aplicadas pelos Estados-Membros depois de concedido o reagrupamento familiar aos interessados.
+
+4. Em derrogação do artigo 5.º, n.º 4, primeiro parágrafo, da Diretiva 2003/86/CE, as autorizações de residência para os membros da família são concedidas pelos Estados-Membros, se estiverem preenchidas as condições para o reagrupamento familiar no prazo de 90 dias a contar da data em que o processo completo é apresentado. A autoridade competente do Estado-Membro trata o pedido de autorização de residência para os membros da família do trabalhadortransferido dentro da empresa em simultâneo com o pedido de autorização para o dito trabalhador ou a autorização de mobilidade de longo prazo, nos casos em que é apresentado ao mesmo tempo o pedido de autorização de residência para os membros da família do trabalhador transferido dentro da empresa. São aplicáveis as garantias processuais previstas no artigo 15.º.
+
+5. Em derrogação do artigo 13.º, n.º 2, da Diretiva 2003/86/CE, o prazo de validade das autorizações de residência dos membros de família num Estado-Membro termina, regra geral, na data em que expira a autorização para trabalhador transferido dentro da empresa ou a autorização de mobilidade de longo prazo emitida por esse Estado-Membro.
+
+6. Em derrogação do artigo 14.º, n.º 2, da Diretiva 2003/86/CE e sem prejuízo do princípio da preferência pelos cidadãos da União expresso nas pertinentes disposições dos correspondentes Atos de Adesão, os membros da família do trabalhador transferido dentro da empresa que beneficiam do reagrupamento familiar têm direito a ter acesso a emprego e atividade profissional por conta própria no território do Estado-Membro que emitiu a autorização de residência para os membros da família.
