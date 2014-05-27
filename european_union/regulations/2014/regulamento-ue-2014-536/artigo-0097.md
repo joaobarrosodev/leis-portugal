@@ -1,0 +1,3 @@
+###### Artigo 97.º — Reexame
+
+No prazo de cinco anos após a data fixada no artigo 99.º, segundo parágrafo, e, posteriormente, de cinco em cinco anos, a Comissão deve apresentar ao Parlamento Europeu e ao Conselho um relatório sobre a aplicação do presente regulamento. Esse relatório deve incluir uma avaliação do impacto da aplicação do regulamento na evolução científica e tecnológica, informação exaustiva sobre os diferentes tipos de ensaios clínicos autorizados nos termos do presente regulamento e as medidas a adotar para manter a competitividade da investigação clínica europeia. A Comissão apresenta ainda, se adequado, uma proposta legislativa baseada nesse relatório, a fim de atualizar as disposições previstas no presente regulamento.

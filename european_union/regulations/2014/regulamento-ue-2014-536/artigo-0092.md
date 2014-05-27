@@ -1,0 +1,3 @@
+###### Artigo 92.º — Medicamentos experimentais, outros medicamentos e procedimentos, sem custos para o sujeito do ensaio
+
+Sem prejuízo da competência dos Estados-Membros em matéria de definição das respetivas políticas de saúde e de organização e prestação de serviços de saúde e cuidados médicos, os custos dos medicamentos experimentais, dos medicamentos auxiliares, dos dispositivos médicos utilizados para a administração destes, bem como dos procedimentos especificamente exigidos pelo protocolo não devem ser suportados pelo sujeito do ensaio, salvo disposição em contrário no direito do Estado-Membro em causa.

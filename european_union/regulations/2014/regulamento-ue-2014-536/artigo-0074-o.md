@@ -1,0 +1,7 @@
+###### Artigo 74.º.º — Representante legal do promotor na União
+
+1. Quando o promotor de um ensaio clínico não estiver estabelecido na União, deve garantir que exista um representante legal, seja ele uma pessoa singular ou coletiva, estabelecido na União. Esse representante legal é responsável por assegurar o cumprimento das obrigações do promotor nos termos do presente regulamento, devendo ainda ser o destinatário de todas as comunicações com o promotor previstas no presente regulamento. Qualquer comunicação com esse representante legal deve ser considerada como comunicação com o promotor.
+
+2. Os Estados-Membros podem decidir não aplicar o n.º 1 no que se refere aos ensaios clínicos a conduzir unicamente nos respetivos territórios, ou nestes e no território de um país terceiro, desde que garantam que o promotor estabelece pelo menos uma pessoa de contacto nos respetivos territórios relativamente a esse ensaio clínico, que deve ser o destinatário de todas as comunicações com o promotor, tal como previsto no presente regulamento.
+
+3. No que respeita a ensaios clínicos conduzidos em mais de um Estado-Membro, todos os Estados-Membros podem optar por não aplicar o n.º 1, desde que garantam que o promotor estabelece pelo menos uma pessoa de contacto na União relativamente a esse ensaio clínico, que deve ser o destinatário de todas as comunicações com o promotor, tal como previsto no presente regulamento.
