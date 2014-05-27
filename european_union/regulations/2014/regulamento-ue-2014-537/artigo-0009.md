@@ -1,0 +1,3 @@
+###### Artigo 9.º — Normas internacionais de auditoria
+
+A Comissão fica habilitada a adotar, através de atos delegados nos termos do artigo 39.º, as normas internacionais de auditoria referidas no artigo 26.º da Diretiva 2006/43/CE no domínio da prática da auditoria e da independência e do controlo de qualidade interno dos revisores oficiais de contas e das sociedades de revisores oficiais de contas, para efeitos da sua aplicação na União, desde que estas cumpram os requisitos do artigo 26.º, n.º 3, alíneas a), b) e c), da Diretiva 2006/43/CE e não alterem os requisitos do presente regulamento nem complementem nenhum dos seus requisitos, exceto os enunciados nos artigos 7.º, 8.º e 18.º do presente regulamento.

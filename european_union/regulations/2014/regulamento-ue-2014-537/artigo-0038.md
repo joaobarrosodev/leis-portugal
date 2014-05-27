@@ -1,0 +1,3 @@
+###### Artigo 38.º — Divulgação de informações transferidas para países terceiros
+
+As autoridades competentes dos Estados-Membros exigem que as informações confidenciais por elas comunicadas a uma autoridade competente de um país terceiro só possam ser divulgadas por essa autoridade competente a terceiros ou a outras autoridades com o prévio acordo expresso da autoridade competente que transmitiu as informações, nos termos do seu direito nacional e desde que as informações sejam divulgadas unicamente para os fins para os quais essa autoridade competente do Estado-Membro tenha dado o seu acordo, ou se a respetiva divulgação for exigida por força do direito da União ou do direito nacional ou for necessária no âmbito de um processo judicial no referido país terceiro.

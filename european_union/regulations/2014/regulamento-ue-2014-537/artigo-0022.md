@@ -1,0 +1,3 @@
+###### Artigo 22.º — Sigilo profissional em relação às autoridades competentes
+
+A obrigação de sigilo profissional é aplicável a todas as pessoas que sejam ou tenham sido empregadas das autoridades competentes ou de qualquer autoridade ou órgão em que tenham sido delegadas funções nos termos do artigo 24.º do presente regulamento, ou que tenham sido contratadas, na qualidade de independentes, por essas autoridades ou órgãos, ou que estejam ou tenham estado envolvidas na sua governação. As informações abrangidas pelo sigilo profissional não podem ser divulgadas a qualquer outra pessoa ou autoridade, salvo por força das obrigações previstas no presente regulamento, ou na lei, nos regulamentos ou nos procedimentos administrativos de um Estado-Membro.

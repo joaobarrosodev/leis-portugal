@@ -1,0 +1,3 @@
+###### Artigo 19.º — Destituição e renúncia dos revisores oficiais de contas ou das sociedades de revisores oficiais de contas
+
+Sem prejuízo do disposto no artigo 38.º, n.º 1, da Diretiva 2006/43/CE, qualquer autoridade competente designada por um Estado-Membro, nos termos do artigo 20.º, n.º 2, do presente regulamento, transmite à autoridade competente referida no artigo 20.º, n.º 1, a informação relativa à destituição ou renúncia do revisor oficial de contas ou da sociedade de revisores oficiais de contas durante o mandato e à explicação adequada das razões que motivaram tal destituição ou renúncia.
