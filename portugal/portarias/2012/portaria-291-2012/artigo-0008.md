@@ -2,7 +2,7 @@
 
 1 - Os pedidos de licenciamento devem ser instruídos com os seguintes documentos:
 
-a) Cópia autenticada do cartão de identificação de pessoa coletiva ou no caso de pessoa singular do bilhete de identidade do requerente e do respetivo cartão de contribuinte;
+a) Cópia autenticada do cartão de identificação de pessoa coletiva ou no caso de pessoa singular do documento de identificação do requerente e do respetivo cartão de contribuinte;
 
 b) Declaração de compromisso de entrega da relação nominal do pessoal e respetivo mapa com a distribuição pelos diferentes grupos profissionais, no prazo máximo de 60 dias a contar da data da licença de funcionamento;
 
@@ -12,11 +12,11 @@ d) Autorização de utilização para comércio ou serviços ou indústria ou ou
 
 e) Certificado da Autoridade Nacional de Proteção Civil ou equivalente que comprove o cumprimento do regulamento de segurança contra incêndios;
 
-f) Certidão atualizada do registo comercial.
+f) Certidão atualizada do registo comercial ou código de acesso à certidão permanente.
 
 2 - A unidade deverá dispor em arquivo da seguinte documentação:
 
-a) Cópia do contrato com entidade certificada para a gestão de resíduos hospitalares;
+a) Cópia do contrato ou do extrato do contrato com entidade certificada para a gestão de resíduos hospitalares;
 
 b) Relatório com os resultados das medições de isolamento dos pavimentos antiestáticos ou documento com as caraterísticas técnicas deste pavimento.
 
@@ -33,3 +33,5 @@ d) Documento comprovativo do controlo sanitário da água;
 e) Certificação das instalações de gases medicinais;
 
 f) Certificado energético das instalações de climatização.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 111/2014 - Diário da República n.º 99/2014, Série I de 2014-05-23](https://diariodarepublica.pt/dr/detalhe/portaria/111-2014-25345887), em vigor a partir de 2012-09-28
