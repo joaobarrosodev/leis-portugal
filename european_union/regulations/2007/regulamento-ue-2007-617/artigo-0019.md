@@ -1,0 +1,3 @@
+###### Artigo 19.º — Despesas no domínio da ação climática e da biodiversidade
+
+Será efetuada uma estimativa anual da despesa global relacionada com a ação climática e a biodiversidade com base nos documentos de programação indicativos aprovados. O financiamento atribuído a título do FED é objeto de um sistema de acompanhamento anual baseado na metodologia da OCDE («marcadores do Rio»), sem excluir o uso de metodologias mais precisas sempre que disponíveis, integradas na metodologia existente para a gestão do desempenho dos programas da União, a fim de quantificar as despesas relacionadas com a ação climática e a biodiversidade a nível dos programas de ação e das medidas individuais e especiais referidas no artigo 9.º, e registado nas avaliações e nos relatórios anuais.

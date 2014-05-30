@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2007-06-13 | Regulamento (CE) n. o 617/2007 do Conselho, de 14 de Maio de 2007 |
+| 2014-05-30 | REGULAMENTO (UE) N. o 566/2014 |

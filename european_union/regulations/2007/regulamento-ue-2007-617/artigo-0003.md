@@ -1,9 +1,19 @@
-###### Artigo 3.º — Atribuição de recursos
+###### Artigo 3.º — Quadro geral de afetação dos fundos
 
-1. No início dos processos de programação, a Comissão, com base nas necessidades e em conformidade com os critérios de resultados identificados nos artigos 3.º, 9.º e 12.º do anexo IV do Acordo de Parceria ACP-CE, determina a dotação financeira indicativa plurianual para cada Estado e região ACP e para a dotação intra-ACP em que assenta o processo de programação, dentro dos limites fixados no artigo 2.º do Acordo Interno. Estes critérios são normalizados, objectivos e transparentes.
+1. A Comissão determina a dotação indicativa plurianual para cada Estado e região ACP e para a cooperação intra-ACP com base nos critérios previstos nos artigos 3.º, 9.º e 12.º-C do anexo IV do Acordo de Parceria ACP-UE, dentro dos limites financeiros fixados no artigo 2.º do Acordo Interno entre os Representantes dos Governos dos Estados-Membros, reunidos no Conselho, relativo ao financiamento da ajuda concedida pela Comunidade no âmbito do quadro financeiro plurianual para o período 2008-2013 em conformidade com o Acordo de Parceria ACP-CE, bem como à concessão de assistência financeira aos países e territórios ultramarinos aos quais se aplica a Parte IV do Tratado CE ([^15^](http://publications.europa.eu/resource/cellar/93d0a897-9432-4adf-95bc-4abdc50b6a2a.0014.02/DOC_1#E0015)) («Acordo Interno»).
 
-2. No que respeita à dotação indicativa nacional, os recursos incluem um montante programável, incluindo uma parcela de incentivo atribuída com base em critérios em matéria de governação respeitando os princípios de governação aprovados pelo Conselho em 16 de Outubro de 2006, e uma dotação para necessidades imprevistas, como refere a alínea b) do n.º 2 do artigo 3.º do anexo IV do Acordo de Parceria ACP-CE.
+2. No que respeita às dotações indicativas nacionais, deve ser seguida uma abordagem diferenciada, a fim de garantir que os países parceiros beneficiam de uma cooperação específica e adaptada que tenha por base:
 
-3. O Comité do FED a que se refere o artigo 11.º dá parecer, em conformidade com o procedimento de gestão previsto no n.º 3 do artigo 11.º, sobre o método utilizado na aplicação dos critérios gerais de atribuição de recursos apresentado pela Comissão.
+a) As suas necessidades;
 
-As dotações consolidadas por país e região devem ser congruentes com os montantes fixados no artigo 2.º do Acordo Interno. São integradas nos documentos de estratégia por país e regionais e nos programas indicativos plurianuais e aprovadas pela Comissão em conformidade com o procedimento de gestão previsto no n.º 3 do artigo 11.º Os recursos destinados a programas e acções especiais de apoio referidos no n.º 7 do artigo 4.º são igualmente aprovados pela Comissão em conformidade com o procedimento de gestão previsto no n.º 3 do artigo 11.º
+b) As suas capacidades para gerar e aceder a recursos financeiros, bem como as suas capacidades de absorção;
+
+c) Os seus compromissos e desempenho; e
+
+d) O impacto potencial da ajuda da União.
+
+No processo de afetação de recursos, deve ser dada prioridade aos países mais necessitados, nomeadamente os países menos desenvolvidos, os países de baixo rendimento e os países em situação de crise, pós-crise, fragilidade e vulnerabilidade.
+
+A União adapta a sua assistência por meio de medidas dinâmicas, orientadas para os resultados e específicas por país, nos termos do artigo 7.º, n.º 2, de acordo com a situação e empenhamento e progressos do país em matéria de boa governação, direitos humanos, democracia, Estado de direito e a sua capacidade de realizar reformas e satisfazer as exigências e necessidades da população.
+
+3. O Comité do Fundo Europeu de Desenvolvimento criado pelo artigo 8.º do Acordo Interno («Comité do FED») procede a uma troca de pontos de vista sobre o método para determinar a dotação indicativa plurianual referida no n.º 1 do presente artigo.
