@@ -6,6 +6,8 @@
 
 a) Cópia do comprovativo da declaração anual da Informação Empresarial Simplificada (IES);
 
-b) Declaração emitida pelo Instituto de Apoio às Pequenas e Médias Empresas e à Inovação, I. P.; ou
+b) (Revogada).
 
 c) Cópia do comprovativo da declaração de rendimentos modelo 3 para efeito de IRS, acompanhada de cópia do rosto do Relatório Único respeitante à Informação sobre Emprego e Condições de Trabalho (ECT) devidamente entregue.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 115/2014 - Diário da República n.º 103/2014, Série I de 2014-05-29](https://diariodarepublica.pt/dr/detalhe/portaria/115-2014-25345956), em vigor a partir de 2014-05-30
