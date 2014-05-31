@@ -6,8 +6,10 @@
 
 3 - Os medicamentos abrangidos pelo presente diploma que se encontrem nos distribuidores grossistas e nas farmácias marcados com o preço antigo, no dia anterior ao da entrada em vigor dos novos preços, podem ser escoados com aquele preço:
 
-a) Pelo prazo de 30 dias, contados a partir dessa data, no caso dos distribuidores grossistas;
+a) Pelo prazo de 90 dias, contados a partir dessa data, no caso dos distribuidores grossistas;
 
-b) Pelo prazo de 60 dias, contados a partir da mesma data, no caso das farmácias.
+b) Pelo prazo de 120 dias, a partir dessa data, no caso das farmácias.
 
 4 - É permitida a remarcação de preços pela indústria nas instalações das farmácias ou dos distribuidores grossistas
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 87-A/2014 - Diário da República n.º 104/2014, 2º Suplemento, Série I de 2014-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-a-2014-25345143), em vigor a partir de 2014-05-31, produz efeitos a partir de 2014-03-31
