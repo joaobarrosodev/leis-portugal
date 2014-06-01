@@ -6,15 +6,15 @@
 
 ### DISPOSIÇÃO GERAL
 
-[Artigo 1.º](artigo-0001.md)
+[Artigo 1.º — Definições](artigo-0001.md)
 
 ## CAPÍTULO II
 
 ### OBRIGAÇÕES DAS AUTORIDADES COMPETENTES E DOS OPERADORES DE EMPRESAS DO SECTOR ALIMENTAR
 
-[Artigo 2.º](artigo-0002.md)
+[Artigo 2.º — Amostragem de carcaças](artigo-0002.md)
 
-[Artigo 3.º](artigo-0003.md)
+[Artigo 3.º — Derrogações](artigo-0003.md)
 
 [Artigo 4.º](artigo-0004.md)
 
@@ -24,25 +24,23 @@
 
 [Artigo 7.º](artigo-0007.md)
 
-[Artigo 8.º](artigo-0008.md)
+[Artigo 8.º — Reconhecimento oficial de explorações que aplicam condições de habitação controladas](artigo-0008.md)
 
-[Artigo 9.º](artigo-0009.md)
+[Artigo 9.º — Obrigação de informação por parte dos operadores de empresas do setor alimentar](artigo-0009.md)
 
-[Artigo 10.º](artigo-0010.md)
+[Artigo 10.º — Auditorias às explorações oficialmente reconhecidas como aplicando condições de habitação controladas](artigo-0010.md)
 
-[Artigo 11.º](artigo-0011.md)
+[Artigo 11.º — Programas de vigilância](artigo-0011.md)
 
-[Artigo 12.º](artigo-0012.md)
+[Artigo 12.º — Retirada do reconhecimento oficial de explorações que aplicam condições de habitação controladas](artigo-0012.md)
 
 ## CAPÍTULO III
 
 ### IMPORTAÇÕES
 
-[Artigo 13.º](artigo-0013.md)
+[Artigo 13.º — Requisitos sanitários para a importação](artigo-0013.md)
 
-[Artigo 14.º](artigo-0014.md)
-
-[Artigo 15.º](artigo-0015.md)
+[Artigo 15.º — Documentação](artigo-0015.md)
 
 ## CAPÍTULO IV
 
@@ -73,6 +71,8 @@
 [II. Grupos com menos de 100 g](anexo-i/ii-grupos-com-menos-de-100-g.md)
 
 [III. Resultados positivos ou duvidosos](anexo-i/iii-resultados-positivos-ou-duvidosos.md)
+
+[IV. Procedimento de limpeza e descontaminação após resultado positivo ou duvidoso.](anexo-i/iv-procedimento-de-limpeza-e-descontaminacao-apos-resultado.md)
 
 ### CAPÍTULO II
 
@@ -138,11 +138,13 @@
 
 ### 3. Procedimento
 
-[I. Para grupos completos de amostras (100 g de amostras de cada vez) tem de ser seguido o procedimento definido no capítulo I, n.º 3, ponto I, alíneas a) a i). Além disso, deve ser aplicado o seguinte procedimento:](anexo-i/i-para-grupos-completos-de-amostras-100-g-de-amostras-de-cad.md)
+[I. Para grupos completos de amostras (100 g de amostras de cada vez)](anexo-i/i-para-grupos-completos-de-amostras-100-g-de-amostras-de-cad.md)
 
 [II. Grupos de menos de 100 g, tal como estipulado no capítulo I, n.º 3, ponto II.](anexo-i/ii-grupos-de-menos-de-100-g-tal-como-estipulado-no-capitulo.md)
 
 [III. Resultados positivos ou duvidosos](anexo-i/iii-resultados-positivos-ou-duvidosos-2.md)
+
+[IV. Procedimento de limpeza e descontaminação após resultado positivo ou duvidoso.](anexo-i/iv-procedimento-de-limpeza-e-descontaminacao-apos-resultado-2.md)
 
 ### CAPÍTULO III
 
@@ -170,28 +172,32 @@
 
 ## ANEXO IV
 
-[Condições pormenorizadas para explorações indemnes de triquinas e regiões com um risco negligenciável de ocorrência de triquinas](anexo-iv/condicoes-pormenorizadas-para-exploracoes-indemnes-de-triqui.md)
-
 ### CAPÍTULO I
 
-[OBRIGAÇÕES DOS OPERADORES DE EMPRESAS DO SECTOR ALIMENTAR](anexo-iv/obrigacoes-dos-operadores-de-empresas-do-sector-alimentar.md)
+[RECONHECIMENTO OFICIAL DE UMA EXPLORAÇÃO OU UM COMPARTIMENTO QUE APLICAM CONDIÇÕES DE HABITAÇÃO CONTROLADAS](anexo-iv/reconhecimento-oficial-de-uma-exploracao-ou-um-compartimento.md)
 
 ### CAPÍTULO II
 
-[OBRIGAÇÕES DAS AUTORIDADES COMPETENTES](anexo-iv/obrigacoes-das-autoridades-competentes.md)
+[NOTIFICAÇÃO DA SITUAÇÃO RELATIVA ÀS TRIQUINAS](anexo-iv/notificacao-da-situacao-relativa-as-triquinas.md)
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/3de40d6c-eaa3-48ba-8613-f1f30879f7af.0018.03/DOC_1#src.E0001)) JO L 139 de 30.4.2004, p. 206 (rectificação: JO L 226 de 25.6.2004, p. 83).
+> ([^1^](http://publications.europa.eu/resource/cellar/f950a76b-fc81-11e3-831f-01aa75ed71a1.0014.02/DOC_1#src.E0001)) JO L 139 de 30.4.2004, p. 206 (rectificação: JO L 226 de 25.6.2004, p. 83).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/3de40d6c-eaa3-48ba-8613-f1f30879f7af.0018.03/DOC_1#src.E0002)) JO L 139 de 30.4.2004, p. 55 (rectificação: JO L 226 de 25.6.2004, p. 22).
+> ([^2^](http://publications.europa.eu/resource/cellar/f950a76b-fc81-11e3-831f-01aa75ed71a1.0014.02/DOC_1#src.E0002)) JO L 139 de 30.4.2004, p. 55 (rectificação: JO L 226 de 25.6.2004, p. 22).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/3de40d6c-eaa3-48ba-8613-f1f30879f7af.0018.03/DOC_1#src.E0003)) JO L 165 de 30.4.2004, p. 1 (rectificação: JO L 191 de 28.5.2004, p. 1).
+> ([^3^](http://publications.europa.eu/resource/cellar/f950a76b-fc81-11e3-831f-01aa75ed71a1.0014.02/DOC_1#src.E0003)) JO L 165 de 30.4.2004, p. 1 (rectificação: JO L 191 de 28.5.2004, p. 1).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/3de40d6c-eaa3-48ba-8613-f1f30879f7af.0018.03/DOC_1#src.E0004)) JO L 26 de 31.1.1977, p. 67.
+> ([^4^](http://publications.europa.eu/resource/cellar/f950a76b-fc81-11e3-831f-01aa75ed71a1.0014.02/DOC_1#src.E0004)) JO L 26 de 31.1.1977, p. 67.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/3de40d6c-eaa3-48ba-8613-f1f30879f7af.0018.03/DOC_1#src.E0005)) JO L 157 de 30.4.2004, p. 33 (rectificação: JO L 195 de 2.6.2004, p. 12).
+> ([^5^](http://publications.europa.eu/resource/cellar/f950a76b-fc81-11e3-831f-01aa75ed71a1.0014.02/DOC_1#src.E0005)) JO L 157 de 30.4.2004, p. 33 (rectificação: JO L 195 de 2.6.2004, p. 12).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/3de40d6c-eaa3-48ba-8613-f1f30879f7af.0018.03/DOC_1#src.E0006)) JO L 325 de 12.12.2003, p. 31.
+> ([^6^](http://publications.europa.eu/resource/cellar/f950a76b-fc81-11e3-831f-01aa75ed71a1.0014.02/DOC_1#src.E0006)) JO L 325 de 12.12.2003, p. 31.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/3de40d6c-eaa3-48ba-8613-f1f30879f7af.0018.03/DOC_1#src.E0007)) JO L 35 de 8.2.2005, p. 1.
+> ([^7^](http://publications.europa.eu/resource/cellar/f950a76b-fc81-11e3-831f-01aa75ed71a1.0014.02/DOC_1#src.E0007)) JO L 35 de 8.2.2005, p. 1.
+
+> ([^8^](http://publications.europa.eu/resource/cellar/f950a76b-fc81-11e3-831f-01aa75ed71a1.0014.02/DOC_1#src.E0008)) JO L 300 de 14.11.2009, p. 1.
+
+> ([^9^](http://publications.europa.eu/resource/cellar/f950a76b-fc81-11e3-831f-01aa75ed71a1.0014.02/DOC_1#src.E0009)) JO L 54 de 26.2.2011, p. 1.
+
+> ([^10^](http://publications.europa.eu/resource/cellar/f950a76b-fc81-11e3-831f-01aa75ed71a1.0014.02/DOC_1#src.E0010)) JO L 28 de 3.2.2000, p. 50.

@@ -6,7 +6,7 @@ b) Quando o misturador estiver ligado, iniciar-se-á o aquecimento;
 
 c) Antes do início da operação, a válvula do fundo, localizada por baixo da câmara de reacção, deverá ser aberta e fechada;
 
-d) Juntar, em seguida, um número de amostras não superior a 35, aproximadamente de 1 grama cada uma (a uma temperatura de 25 a 30 ºC), colhidas de cada uma das amostras individuais, de acordo com o processo referido no ponto 2. Certificar-se de que são retiradas as partes maiores dos tendões, visto poderem entupir o filtro de membrana;
+d) Juntar, em seguida, um número de amostras não superior a 35, aproximadamente de 1 grama cada uma (a uma temperatura de 25 a 30 °C), colhidas de cada uma das amostras individuais, de acordo com o processo referido no ponto 2. Certificar-se de que são retiradas as partes maiores dos tendões, visto poderem entupir o filtro de membrana;
 
 e) Verter água até à extremidade de uma câmara de líquidos ligada ao misturador (aproximadamente 400 ml);
 

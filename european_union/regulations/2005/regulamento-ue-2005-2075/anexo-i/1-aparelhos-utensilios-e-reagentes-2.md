@@ -20,7 +20,7 @@ i) funis com diâmetro interno de pelo menos 12 cm, destinados a receber as pene
 
 j) provetas graduadas de 100 ml em vidro,
 
-k) um termómetro com uma precisão de 0,5 ºC na gama de 1 a 100 ºC,
+k) um termómetro com uma precisão de 0,5 °C na gama de 1 a 100 °C,
 
 l) um vibrador, por exemplo uma máquina de barbear eléctrica sem cabeça,
 

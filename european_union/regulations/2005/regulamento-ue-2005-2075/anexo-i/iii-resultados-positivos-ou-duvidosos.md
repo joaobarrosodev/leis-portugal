@@ -6,4 +6,4 @@ Se forem detectadas triquinas numa amostra combinada de cinco suínos, devem ser
 
 As amostras de parasitas devem ser mantidas em álcool etílico a 90 % para conservação e identificação a nível da espécie no laboratório comunitário ou nacional de referência.
 
-Após a colheita do parasita, os fluidos positivos (fluido de digestão, fluido sobrenadante, resíduos de lavagem, etc.) devem ser descontaminados por aquecimento a, pelo menos, 60 ºC.
+Após a colheita do parasita, os fluidos positivos (fluido de digestão, fluido sobrenadante, resíduos de lavagem, etc.) devem ser descontaminados por aquecimento a, pelo menos, 60 °C.

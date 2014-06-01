@@ -38,7 +38,7 @@ o) Ácido clorídrico a 25 %.
 
 p) Pepsina, em concentração 1:10 000 NF (*US National Formulary*) correspondendo a 1:12 500 BP (*British Pharmacopoeia*) e a 2 000 FIP (*Fédération internationale de pharmacie*), ou pepsina líquida estabilizada com, pelo menos, 660 unidades da Farmacopeia Europeia/ml.
 
-q) Água da torneira aquecida a uma temperatura entre 46 e 48 ºC.
+q) Água da torneira aquecida a uma temperatura entre 46 e 48 °C.
 
 r) Uma balança com uma precisão de, pelo menos, 0,1 g.
 
@@ -46,6 +46,6 @@ s) Tabuleiros de metal com uma capacidade de 10 a 15 litros para recolher os res
 
 t) Pipetas de diferentes tamanhos (1, 10 e 25 ml) e suportes de pipetas.
 
-u) Um termómetro com uma precisão de 0,5 ºC na gama de 1 a 100 ºC.
+u) Um termómetro com uma precisão de 0,5 °C na gama de 1 a 100 °C.
 
 v) Sifão para água da torneira.

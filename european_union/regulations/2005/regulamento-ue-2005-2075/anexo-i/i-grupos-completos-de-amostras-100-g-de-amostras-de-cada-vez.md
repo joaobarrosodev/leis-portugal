@@ -1,6 +1,6 @@
 ### I. Grupos completos de amostras (100 g de amostras de cada vez)
 
-a) Adicionar 16 ± 0,5 ml de ácido clorídrico para dentro de um copo de 3 litros contendo 2,0 litros de água da torneira, pré-aquecida a 46-48 ºC; colocar uma vareta agitadora no copo, colocar o copo na placa pré-aquecida e iniciar o processo de agitação.
+a) Adicionar 16 ± 0,5 ml de ácido clorídrico para dentro de um copo de 3 litros contendo 2,0 litros de água da torneira, pré-aquecida a 46-48 °C; colocar uma vareta agitadora no copo, colocar o copo na placa pré-aquecida e iniciar o processo de agitação.
 
 b) Adicionar 10 ± 0,2 g de pepsina ou 30 ± 0,5 ml de pepsina líquida.
 
@@ -12,7 +12,7 @@ e) Mergulhar várias vezes o dispositivo de triturar do misturador no fluido de 
 
 f) Cobrir o copo com folha de alumínio.
 
-g) Regular o agitador magnético de forma a que possa manter durante todo o período de funcionamento uma temperatura constante de 44 a 46 ºC. No decurso do processo de agitação, o fluido de digestão deve rodar a uma velocidade suficientemente elevada para formar um profundo turbilhão sem provocar salpicos.
+g) Regular o agitador magnético de forma a que possa manter durante todo o período de funcionamento uma temperatura constante de 44 a 46 °C. No decurso do processo de agitação, o fluido de digestão deve rodar a uma velocidade suficientemente elevada para formar um profundo turbilhão sem provocar salpicos.
 
 h) O fluido de digestão é agitado até que as partículas de carne desapareçam (cerca de 30 minutos). O agitador é, então, desligado e o fluido de digestão é filtrado através da peneira para o funil de sedimentação. Podem ser necessários períodos de digestão mais longos (não superiores a 60 minutos) na transformação de determinados tipos de carne (língua, caça, etc.).
 
