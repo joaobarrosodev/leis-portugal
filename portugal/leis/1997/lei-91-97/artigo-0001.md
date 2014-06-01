@@ -1,5 +1,5 @@
 ###### Artigo 1.º — Objecto e âmbito
 
-1 - A presente lei tem por objecto a definição das bases gerais a que obedece o estabelecimento, gestão e exploração de redes de telecomunicações e a prestação de serviços de telecomunicações.
+(Revogado.)
 
-2 - O disposto na presente lei não se aplica aos serviços de telecomunicações de difusão.
+> Revogado pelo/a [Lei n.º 5/2004](https://diariodarepublica.pt/dr/detalhe/lei/5-2004-581061), publicado em 2004-02-10, com efeitos a partir de 2004-02-11.
