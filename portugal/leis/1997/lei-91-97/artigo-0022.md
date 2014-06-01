@@ -1,6 +1,6 @@
 ###### Artigo 22.º — Norma revogatória
 
-É revogada a [Lei n.º 88/89](https://diariodarepublica.pt/dr/detalhe/lei/88-1989-547200), de 11 de Setembro.
+(Revogado.)
 
 Aprovada em 3 de Julho de 1997.
 
