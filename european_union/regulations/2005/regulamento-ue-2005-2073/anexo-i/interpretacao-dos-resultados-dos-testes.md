@@ -2,7 +2,7 @@
 
 Os limites indicados referem-se a cada unidade de amostra testada, salvo no caso dos testes de *E. coli* em moluscos bivalves vivos e equinodermes, tunicados e gastrópodes vivos, em que o limite se refere a uma amostra colectiva.
 
-Os resultados dos testes revelam a qualidade microbiológica do lote testado ([^17^](http://publications.europa.eu/resource/cellar/03d18bf2-20d8-4a29-829a-dfd795bc4f15.0017.03/DOC_1#E0040)).
+Os resultados dos testes revelam a qualidade microbiológica do lote testado ([^7^](http://publications.europa.eu/resource/cellar/835444dc-fc83-11e3-831f-01aa75ed71a1.0013.02/DOC_3#E0030)).
 
 *L. monocytogenes* em alimentos prontos para consumo destinados a lactentes e a fins medicinais específicos:
 
@@ -40,14 +40,22 @@ Enterotoxinas estafilocócicas em produtos lácteos:
 
 — insatisfatória, se for detectada a presença da bactéria em qualquer uma das unidades da amostra.
 
-Histamina em produtos da pesca de espécies de peixes associadas a um elevado teor de histidina:
+Histamina em produtos da pesca:
 
-— satisfatória, se forem cumpridos os seguintes requisitos
+Histamina em produtos da pesca de espécies de peixes associadas a um elevado teor de histidina, exceto o molho de peixe produzido por fermentação de produtos da pesca:
+
+— satisfatória, se forem cumpridos os seguintes requisitos:
 
 1. o valor médio observado é ≤ m
 
 2. um máximo de c/n valores observados situa-se entre m e M
 
-3. nenhum dos valores observados excede o limite M.
+3. nenhum dos valores observados excede o limite,
 
 — insatisfatória, se o valor médio observado exceder m ou mais do que c/n valores estiverem entre m e M ou se um ou mais dos valores observados for > M.
+
+Histamina em molho de peixe produzido por fermentação de produtos da pesca:
+
+— satisfatória, se o valor observado for ≤ ao limite,
+
+— insatisfatória, se o valor observado for > ao limite.
