@@ -36,4 +36,6 @@ c) O incumprimento da obrigação de comunicação de dados prevista nos n.os 2,
 
 4 - Em função da natureza e da gravidade da infracção, a autoridade competente para a aplicação da coima pode determinar a aplicação de sanções acessórias, nos termos da lei geral.
 
+> Revogado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 85/2014 - Diário da República n.º 101/2014, Série I de 2014-05-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2014-25345968), em vigor a partir de 2014-06-01
+
 > Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 152/2005 - Diário da República n.º 167/2005, Série I-A de 2005-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-2005-248263), em vigor a partir de 2005-09-05
