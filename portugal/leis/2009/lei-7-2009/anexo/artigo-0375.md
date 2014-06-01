@@ -8,7 +8,7 @@ b) Tenha sido ministrada formação profissional adequada às modificações do 
 
 c) Tenha sido facultado ao trabalhador, após a formação, um período de adaptação de, pelo menos, 30 dias, no posto de trabalho ou fora dele sempre que o exercício de funções naquele posto seja susceptível de causar prejuízos ou riscos para a segurança e saúde do trabalhador, de outros trabalhadores ou de terceiros;
 
-d) (Revogada).
+d) Não exista na empresa outro posto de trabalho disponível e compatível com a categoria profissional do trabalhador;
 
 e) (Revogada).
 
@@ -37,5 +37,7 @@ b) Caso não tenha havido modificações no posto de trabalho, desde que seja cu
 7 - O despedimento só pode ter lugar desde que sejam postos à disposição do trabalhador a compensação devida, os créditos vencidos e os exigíveis por efeito da cessação do contrato de trabalho, até ao termo do prazo de aviso prévio.
 
 8 - Constitui contra-ordenação grave a violação do disposto neste artigo.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 27/2014 - Diário da República n.º 88/2014, Série I de 2014-05-08](https://diariodarepublica.pt/dr/detalhe/lei/27-2014-25343748), em vigor a partir de 2014-06-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 23/2012 - Diário da República n.º 121/2012, Série I de 2012-06-25](https://diariodarepublica.pt/dr/detalhe/lei/23-2012-178501), em vigor a partir de 2012-08-01

@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-09-03 | Lei n.º 47/2012 |
 | 2013-01-29 | Lei n.º 11/2013 |
 | 2013-10-01 | Lei n.º 69/2013 |
+| 2014-06-01 | Lei n.º 27/2014 |
