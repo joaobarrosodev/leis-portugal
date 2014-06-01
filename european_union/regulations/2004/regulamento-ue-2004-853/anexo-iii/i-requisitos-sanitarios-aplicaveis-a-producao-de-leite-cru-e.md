@@ -14,9 +14,9 @@ e) Em relação aos quais, em caso de administração de substâncias ou produto
 
 a) Em especial, no tocante à brucelose, o leite cru e o colostro devem provir de:
 
-i) vacas ou búfalas pertencentes a um efectivo que, na acepção da Directiva 64/432/CEE ([^27^](http://publications.europa.eu/resource/cellar/8d223ddc-b40e-11e3-86f9-01aa75ed71a1.0018.03/DOC_1#E0027)), esteja indemne ou oficialmente indemne de brucelose,
+i) vacas ou búfalas pertencentes a um efectivo que, na acepção da Directiva 64/432/CEE ([^29^](http://publications.europa.eu/resource/cellar/08a60aa2-fe13-11e3-831f-01aa75ed71a1.0014.02/DOC_2#E0029)), esteja indemne ou oficialmente indemne de brucelose,
 
-ii) ovelhas ou cabras pertencentes a uma exploração oficialmente indemne ou indemne de brucelose, na acepção da Directiva 91/68/CEE ([^28^](http://publications.europa.eu/resource/cellar/8d223ddc-b40e-11e3-86f9-01aa75ed71a1.0018.03/DOC_1#E0028)), ou
+ii) ovelhas ou cabras pertencentes a uma exploração oficialmente indemne ou indemne de brucelose, na acepção da Directiva 91/68/CEE ([^30^](http://publications.europa.eu/resource/cellar/08a60aa2-fe13-11e3-831f-01aa75ed71a1.0014.02/DOC_2#E0030)), ou
 
 iii) fêmeas de outras espécies pertencentes, no caso de espécies sensíveis à brucelose, a efectivos examinados regularmente para detecção dessa doença ao abrigo de um plano de controlo aprovado pela autoridade competente.
 

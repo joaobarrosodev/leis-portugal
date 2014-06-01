@@ -1,4 +1,4 @@
-#### CAPÍTULO VI: ABATE DE EMERGÊNCIA FORA DO MATADOURO
+### CAPÍTULO VI: ABATE DE EMERGÊNCIA FORA DO MATADOURO
 
 Os operadores das empresas do sector alimentar devem garantir que a carne de ungulados domésticos que tenham sido submetidos a abate de emergência fora do matadouro só possa ser utilizada para consumo humano se satisfizer todos os seguintes requisitos.
 
@@ -17,5 +17,3 @@ Os operadores das empresas do sector alimentar devem garantir que a carne de ung
 7. O animal abatido deve ter sido declarado próprio para consumo humano na sequência de uma inspecção *post mortem* levada a cabo no matadouro em conformidade com o Regulamento (CE) n.º 854/2004, incluindo quaisquer análises adicionais exigidas em caso de abate de emergência.
 
 8. Os operadores das empresas do sector alimentar deverão cumprir todas as instruções que o veterinário oficial possa dar na sequência da inspecção *post mortem* no que se refere à utilização da carne.
-
-9. Os operadores das empresas do sector alimentar não podem colocar no mercado carne de animais que tenham sido sujeitos a abate de emergência, salvo se esta ostentar uma marca especial que não possa ser confundida nem com a marca sanitária prevista no Regulamento (CE) n.º 854/2004, nem com a marca de identificação prevista na secção I do anexo II do presente regulamento. Essa carne só pode ser colocada no mercado no Estado-Membro em que seja efectuado o abate e de acordo com a legislação nacional.

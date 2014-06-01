@@ -21,7 +21,7 @@ d) Até à extracção das gorduras, ser transportadas e armazenadas em boas con
 |  | Ruminantes | Suínos | Outras gorduras animais |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Sebo comestível | Sebo para refinação | Gorduras comestíveis | Banha e outras gorduras para renação | Cestíveis | Para refinação |  |  |  |
-| Primeira extracção [(^1^)](http://publications.europa.eu/resource/cellar/8d223ddc-b40e-11e3-86f9-01aa75ed71a1.0018.03/DOC_1#E0035) | Outra | Banha [(^2^)](http://publications.europa.eu/resource/cellar/8d223ddc-b40e-11e3-86f9-01aa75ed71a1.0018.03/DOC_1#E0036) | Outra |  |  |  |  |  |
+| Primeira extracção [(^1^)](http://publications.europa.eu/resource/cellar/08a60aa2-fe13-11e3-831f-01aa75ed71a1.0014.02/DOC_2#E0037) | Outra | Banha [(^2^)](http://publications.europa.eu/resource/cellar/08a60aa2-fe13-11e3-831f-01aa75ed71a1.0014.02/DOC_2#E0038) | Outra |  |  |  |  |  |
 | Ácidos gordos livres (m/m % de ácido oleico), no máximo | 0,75 | 1,25 | 3,0 | 0,75 | 1,25 | 2,0 | 1,25 | 3,0 |
 | Peróxido, no máximo | 4 meq/kg | 4 meq/kg | 6 meq/kg | 4 meq/kg | 4 meq/kg | 6 meq/kg | 4 meq/kg | 10 meq/kg |
 | Impurezas insolúveis totais | 0,15 %, no máximo | 0,5 %, no máximo |  |  |  |  |  |  |
