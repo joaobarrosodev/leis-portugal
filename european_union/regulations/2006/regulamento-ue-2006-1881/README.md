@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-12-03 | REGULAMENTO (UE) N. o 1058/2012 |
 | 2014-01-01 | REGULAMENTO (UE) N. o 1067/2013 |
 | 2014-04-01 | REGULAMENTO (UE) N. o 212/2014 |
+| 2014-06-02 | M15 e mais 1 ato |
