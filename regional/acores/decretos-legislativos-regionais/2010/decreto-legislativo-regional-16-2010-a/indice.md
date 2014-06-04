@@ -4,7 +4,7 @@
 
 [Artigo 1.º — Objecto](artigo-0001.md)
 
-[Artigo 2.º — Objecto social da Sociedade de Gestão Ambiental e Conservação da Natureza, S. A. - AZORINA, S. A.](artigo-0002.md)
+[Artigo 2.º — Objeto social da Sociedade de Gestão Ambiental e Conservação da Natureza, S. A. - AZORINA, S. A.](artigo-0002.md)
 
 [Artigo 3.º — Património](artigo-0003.md)
 
@@ -38,7 +38,7 @@
 
 [Artigo 2.º — Sede](anexo/artigo-0002.md)
 
-[Artigo 3.º — Objecto social](anexo/artigo-0003.md)
+[Artigo 3.º — Objeto social da Sociedade de Gestão Ambiental e Conservação da Natureza, S. A. - AZORINA, S. A.](anexo/artigo-0003.md)
 
 ### Capítulo II — Capital social, obrigações e prestações suplementares
 

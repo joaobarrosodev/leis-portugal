@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2010-04-12 | Decreto Legislativo Regional n.º 16/2010/A |
 | 2011-11-16 | Decreto Legislativo Regional n.º 27/2011/A |
+| 2014-06-04 | Decreto Legislativo Regional n.º 7/2014/A |
