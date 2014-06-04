@@ -2,9 +2,9 @@
 
 1 - A repartição de quotas efectuada nos termos da presente Portaria não é constitutiva de direitos, podendo a todo o tempo ser alterada ou retirada, em resultado de decisões nacionais ou comunitárias, no âmbito da conservação dos recursos.
 
-2 - Por despacho do Diretor-geral da DGRM, as quotas das embarcações constantes dos Anexos I e II à presente Portaria que sejam definitivamente retiradas da frota de pesca com recurso a ajuda pública, são repartidas pelas restantes embarcações constantes do mesmo Anexo que a embarcação retirada da frota, de acordo com a chave de repartição no mesmo prevista.
+2 - Por despacho do Diretor-geral da DGRM, as quotas das embarcações constantes dos Anexos I e II à presente Portaria que sejam definitivamente retiradas da frota de pesca com recurso a ajuda pública, são repartidas equitativamente pelas restantes embarcações constantes do mesmo anexo que a embarcação retirada da frota.
 
-3 - Por despacho do Diretor-geral da DGRM, as quotas das embarcações constantes dos Anexos I e II que sejam definitivamente retiradas da frota de pesca sem recurso a ajuda pública e sem que sejam construídas outras em sua substituição, podem ser transferidas para outras embarcações licenciadas para a mesma arte, constantes dos mesmos Anexos que a embarcação retirada da frota e pertencentes ao mesmo proprietário ou armador.
+3 - Por despacho do Diretor-geral da DGRM, sempre que as quotas detidas pelas embarcações constantes dos Anexos I e II não tenham sido objeto de transferência nos termos do n.º 2 do artigo 5.º ou as embarcações em causa não tenham sido licenciadas para o exercício da pesca, as respetivas quotas são repartidas equitativamente pelas restantes embarcações do mesmo anexo, exceto se o armador tiver informado a DGRM, o mais tardar até 31 de março, da sua intenção de licenciar a embarcação para o ano em causa ou de a mesma estar integrada num sistema de gestão conjunta nos termos do artigo 4.º
 
 4 - Por despacho do Diretor-geral da DGRM, sempre que, à data de 31 de outubro de cada ano, a taxa de utilização da quota de espadarte relativa ao Oceano Atlântico a Norte ou a Sul de 5 º N for inferior a 70 %, a pesca desta espécie pode ser aberta a todas as embarcações licenciadas para operar em cada área com palangre de superfície.
 
@@ -13,3 +13,5 @@
 6 - Para efeitos do disposto no número anterior, e sem prejuízo da transferência de quotas prevista no artigo 5.º, as organizações de produtores ou associações de profissionais da pesca comunicam à DGRM a identificação das embarcações cujas capturas determinaram o exceder da quota sujeita a gestão conjunta por aquelas, bem como o volume de capturas em excesso.
 
 7 - As embarcações referidas no número anterior, caso saiam da gestão conjunta, ficam obrigadas a compensar a organização de produtores ou associação de profissionais, no ano ou anos seguintes, nas condições fixadas por despacho do Diretor-geral da DGRM.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 119/2014 - Diário da República n.º 106/2014, Série I de 2014-06-03](https://diariodarepublica.pt/dr/detalhe/portaria/119-2014-25345928), em vigor a partir de 2014-06-04
