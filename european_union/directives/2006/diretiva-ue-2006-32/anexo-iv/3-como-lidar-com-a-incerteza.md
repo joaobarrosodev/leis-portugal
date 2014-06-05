@@ -1,6 +1,6 @@
 ### 3. Como lidar com a incerteza
 
-Todos os métodos enumerados no ponto 2 podem implicar um certo grau de incerteza. A incerteza poderá resultar de ([^19^](http://publications.europa.eu/resource/cellar/669c27d7-d46f-4915-8d3f-1b80d0c5743e.0018.03/DOC_1#E0022)):
+Todos os métodos enumerados no ponto 2 podem implicar um certo grau de incerteza. A incerteza poderá resultar de ([^15^](http://publications.europa.eu/resource/cellar/4ca36a1b-fc83-11e3-831f-01aa75ed71a1.0014.02/DOC_1#E0022)):
 
 a) Erros da instrumentação: estes ocorrem normalmente devido a erros nas especificações fornecidas pelo fabricante do produto;
 
