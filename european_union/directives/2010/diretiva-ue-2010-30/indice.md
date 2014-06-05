@@ -40,20 +40,26 @@
 
 [Artigo 19.º — Destinatários](artigo-0019.md)
 
+## ANEXO I
+
+[PARTE A](anexo-i/parte-a.md)
+
+[PARTE B](anexo-i/parte-b.md)
+
+[ANEXO II](anexo-ii/anexo.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/679fb9fa-c6ea-4366-8a52-eed017a9a227.0018.02/DOC_1#ntc1-L_2010153PT.01000101-E0001) [JO C 228 de 22.9.2009, p. 90](http://publications.europa.eu/resource/oj/JOC_2009_228_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/84c735cd-fc83-11e3-831f-01aa75ed71a1.0015.02/DOC_1#src.E0001)) JO C 228 de 22.9.2009, p. 90.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/679fb9fa-c6ea-4366-8a52-eed017a9a227.0018.02/DOC_1#ntc2-L_2010153PT.01000101-E0002) Posição do Parlamento Europeu, de 5 de Maio de 2009 (ainda não publicada no Jornal Oficial), posição do Conselho em primeira leitura, de 14 de Abril de 2010 (ainda não publicada no Jornal Oficial), posição do Parlamento Europeu, de 18 de Maio de 2010 (ainda não publicada no Jornal Oficial).
+> ([^2^](http://publications.europa.eu/resource/cellar/84c735cd-fc83-11e3-831f-01aa75ed71a1.0015.02/DOC_1#src.E0002)) Posição do Parlamento Europeu, de 5 de Maio de 2009 (ainda não publicada no Jornal Oficial), posição do Conselho em primeira leitura, de 14 de Abril de 2010 (ainda não publicada no Jornal Oficial), posição do Parlamento Europeu, de 18 de Maio de 2010 (ainda não publicada no Jornal Oficial).
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/679fb9fa-c6ea-4366-8a52-eed017a9a227.0018.02/DOC_1#ntc3-L_2010153PT.01000101-E0003) [JO L 297 de 13.10.1992, p. 16](http://publications.europa.eu/resource/oj/JOL_1992_297_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/84c735cd-fc83-11e3-831f-01aa75ed71a1.0015.02/DOC_1#src.E0003)) JO L 297 de 13.10.1992, p. 16.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/679fb9fa-c6ea-4366-8a52-eed017a9a227.0018.02/DOC_1#ntc4-L_2010153PT.01000101-E0004) Ver Anexo I, Parte A.
+> ([^4^](http://publications.europa.eu/resource/cellar/84c735cd-fc83-11e3-831f-01aa75ed71a1.0015.02/DOC_1#src.E0004)) Ver Anexo I, Parte A.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/679fb9fa-c6ea-4366-8a52-eed017a9a227.0018.02/DOC_1#ntc5-L_2010153PT.01000101-E0005) [JO L 285 de 31.10.2009, p. 10](http://publications.europa.eu/resource/oj/JOL_2009_285_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/84c735cd-fc83-11e3-831f-01aa75ed71a1.0015.02/DOC_1#src.E0005)) JO L 285 de 31.10.2009, p. 10.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/679fb9fa-c6ea-4366-8a52-eed017a9a227.0018.02/DOC_1#ntc6-L_2010153PT.01000101-E0006) [JO L 218 de 13.8.2008, p. 30](http://publications.europa.eu/resource/oj/JOL_2008_218_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/84c735cd-fc83-11e3-831f-01aa75ed71a1.0015.02/DOC_1#src.E0006)) JO L 218 de 13.8.2008, p. 30.
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/679fb9fa-c6ea-4366-8a52-eed017a9a227.0018.02/DOC_1#ntc7-L_2010153PT.01000101-E0007) [JO C 321 de 31.12.2003, p. 1](http://publications.europa.eu/resource/oj/JOC_2003_321_R_TOC).
-
-> [(^8^)](http://publications.europa.eu/resource/cellar/679fb9fa-c6ea-4366-8a52-eed017a9a227.0018.02/DOC_1#ntc8-L_2010153PT.01000101-E0008) [JO L 134 de 30.4.2004, p. 114](http://publications.europa.eu/resource/oj/JOL_2004_134_R_TOC).
+> ([^7^](http://publications.europa.eu/resource/cellar/84c735cd-fc83-11e3-831f-01aa75ed71a1.0015.02/DOC_1#src.E0007)) JO C 321 de 31.12.2003, p. 1.
