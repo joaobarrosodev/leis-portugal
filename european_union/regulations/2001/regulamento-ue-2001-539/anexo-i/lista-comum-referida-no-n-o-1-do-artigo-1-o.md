@@ -52,8 +52,6 @@ Chade
 
 China
 
-Colômbia
-
 Comores
 
 Congo (República do)
@@ -66,11 +64,7 @@ Costa do Marfim
 
 Cuba
 
-Domínica
-
 Egipto
-
-Emiratos Árabes Unidos
 
 Equador
 
@@ -89,8 +83,6 @@ Gâmbia
 Gana
 
 Geórgia
-
-Granada
 
 Guiana
 
@@ -140,19 +132,13 @@ Mali
 
 Marrocos
 
-Marshall (Ilhas)
-
 Mauritânia
-
-Micronésia
 
 Moçambique
 
 Mongólia
 
 Namíbia
-
-Nauru
 
 Nepal
 
@@ -162,19 +148,13 @@ Nigéria
 
 Omã
 
-Palau
-
 Papuásia-Nova Guiné
 
 Paquistão
 
-Peru
-
 Quénia
 
 Quirguizistão
-
-Quiribati
 
 República Centro Africana
 
@@ -184,15 +164,7 @@ Ruanda
 
 Rússia
 
-Salomão (Ilhas)
-
-Samoa Ocidental
-
-Santa Lúcia
-
 São Tomé e Príncipe
-
-São Vicente e Granadinas
 
 Senegal
 
@@ -208,6 +180,8 @@ Suazilândia
 
 Sudão
 
+Sudão do Sul
+
 Suriname
 
 Tailândia
@@ -216,13 +190,7 @@ Tajiquistão
 
 Tanzânia
 
-Timor-Leste
-
 Togo
-
-Tonga
-
-Trindade e Tobago
 
 Tunísia
 
@@ -230,15 +198,11 @@ Turquemenistão
 
 Turquia
 
-Tuvalu
-
 Ucrânia
 
 Uganda
 
 Usbequistão
-
-Vanuatu
 
 Vietname
 
@@ -251,13 +215,3 @@ Zimbabué
 Autoridade Palestiniana
 
 Kosovo, na acepção da Resolução 1244 do Conselho de Segurança das Nações Unidas, de 10 de Junho de 1999
-
-3. CIDADÃOS BRITÂNICOS QUE NÃO SEJAM NACIONAIS DO REINO UNIDO DA GRÃ-BRETANHA E DA IRLANDA DO NORTE NA ACEPÇÃO DO DIREITO COMUNITÁRIO:
-
-Cidadãos dos territórios britânicos ultramarinos que não tenham direito de residência no Reino Unido
-
-Cidadãos britânicos dos territórios ultramarinos
-
-Súbditos britânicos que não tenham direito de residência no Reino Unido
-
-Pessoas protegidas pelo Reino Unido.
