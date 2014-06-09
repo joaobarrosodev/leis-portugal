@@ -69,3 +69,49 @@ b) campos magnéticos situados até 1 m de distância das superfícies externas 
 33. Chumbo em soldas sobre placas de circuito impresso de alta densidade utilizadas em dispositivos médicos móveis, que não sejam desfibrilhadores portáteis de emergência, das classes IIa e IIb da Diretiva 93/42/CEE. A isenção caduca em 30 de junho de 2016 no que se refere aos equipamentos da classe IIa e em 31 de dezembro de 2020 no que se refere aos equipamentos da classe IIb
 
 34. Chumbo como ativador do pó fluorescente de lâmpadas de descarga, utilizadas para fotoaférese extracorpórea com substâncias fosforescentes à base de BSP (BaSi2O5:Pb). Caduca em 22 de julho de 2021
+
+35. Mercúrio, numa quantidade não superior a 5 mg por lâmpada, em lâmpadas fluorescentes de cátodo frio para retroiluminação de ecrãs de cristais líquidos utilizados em instrumentos industriais de monitorização e controlo colocados no mercado antes de 22 de julho de 2017.
+
+36. Chumbo utilizado em sistemas de conexão por pinos conformes, diversos do tipo C-press, para instrumentos industriais de monitorização e controlo.
+
+37. Chumbo em elétrodos de platina platinada utilizados para medições de condutividade, pelo menos, numa das seguintes condições:
+
+a) Medições numa gama vasta de condutividades, que abranja mais de uma ordem de grandeza (por exemplo, de 0,1 mS/m a 5 mS/m), em aplicações laboratoriais com concentrações desconhecidas;
+
+b) [**►C7**](http://publications.europa.eu/resource/celex/32014L0073R%2801%29) Medições de soluções, se for necessária uma precisão de ± 1 % da gama de amostragem e uma elevada resistência do elétrodo à corrosão, em qualquer dos seguintes meios:**◄**
+
+i) soluções com acidez < pH 1;
+
+ii) soluções com alcalinidade > pH 13;
+
+iii) soluções corrosivas de gases halogénios;
+
+c) Medições de condutividades superiores a 100 mS/m, efetuadas com instrumentos portáteis.
+
+38. Chumbo em soldas de interfaces de [**►C5**](http://publications.europa.eu/resource/celex/32014L0071R%2801%29) elementos empilhados**◄** de grande superfície, com mais de 500 interconexões por interface, utilizados em detetores de raios X para tomografia computorizada e em sistemas de raios X.
+
+39. Chumbo em placas de microcanais (PMC) utilizadas em equipamentos que possuam, pelo menos, uma das seguintes propriedades:
+
+a) [**►C4**](http://publications.europa.eu/resource/celex/32014L0070R%2801%29) dimensão compacta do detetor de eletrões ou iões, se o espaço para o detetor for limitado a um máximo de 3 mm/PMC (espessura do detetor + espaço para instalação da PMC), num total máximo de 6 mm, e for científica e tecnicamente impraticável um desenho alternativo que proporcione mais espaço para o detetor;**◄**
+
+b) resolução espacial bidimensional para deteção de eletrões ou iões, caso se verifique pelo menos uma das seguintes condições:
+
+i) tempo de resposta inferior a 25 ns;
+
+ii) área de deteção de amostras superior a 149 mm^2^;
+
+iii) fator multiplicador superior a 1,3 × 10^3^;
+
+c) Tempo de resposta inferior a 5 ns na deteção de eletrões ou iões;
+
+d) Área de deteção de amostras superior a 314 mm^2^, para a deteção de eletrões ou iões;
+
+e) Fator multiplicador superior a 4,0 × 10^7^.
+
+a) 21 de julho de 2021, no respeitante aos dispositivos médicos e aos instrumentos de monitorização e controlo;
+
+b) 21 de julho de 2023, no respeitante aos dispositivos médicos de diagnóstico *in vitro*;
+
+c) 21 de julho de 2024, no respeitante aos instrumentos industriais de monitorização e controlo
+
+40. Chumbo em materiais cerâmicos dielétricos de condensadores com tensão nominal inferior a 125 V CA ou 250 V CC para instrumentos industriais de monitorização e controlo.

@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2011-07-21 | leis-portugal (ato por identificar) |
 | 2013-01-07 | DIRETIVA DELEGADA 2012/50/UE e mais 1 ato |
 | 2014-01-29 | DIRETIVA DELEGADA 2014/1/UE e mais 15 atos |
+| 2014-06-09 | DIRETIVA DELEGADA 2014/69/UE e mais 7 atos |
