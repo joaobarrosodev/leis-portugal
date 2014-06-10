@@ -10,6 +10,8 @@
 
 [Artigo 4.º — Entrada em vigor](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — ESTATUTOS DO INSTITUTO NACIONAL DE ESTATÍSTICA, I.P.
 
 [Artigo 1.º — Estrutura](anexo/artigo-0001.md)
