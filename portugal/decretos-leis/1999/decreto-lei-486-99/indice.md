@@ -62,6 +62,8 @@
 
 [Artigo 9.º — Registo de auditores](anexo/artigo-0009.md)
 
+[Artigo 9.º-A — Deveres dos auditores](anexo/artigo-0009-a.md)
+
 [Artigo 10.º — Responsabilidade dos auditores](anexo/artigo-0010.md)
 
 [Artigo 11.º — Normalização de informação](anexo/artigo-0011.md)
