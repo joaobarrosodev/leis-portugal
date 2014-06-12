@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2014-05-23 | Diretiva 2014/61/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014 |
+| 2014-06-12 | leis-portugal (ato por identificar) |

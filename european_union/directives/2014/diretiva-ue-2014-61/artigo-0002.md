@@ -4,9 +4,9 @@ Para efeitos da presente diretiva, são aplicáveis as definições que figuram 
 
 São igualmente aplicáveis as seguintes definições:
 
-1) «Operador de rede», uma empresa que fornece ou está autorizada a fornecer redes de comunicações públicas, bem como uma empresa que fornece uma infraestrutura física destinada à prestação: a) De um serviço de produção, transporte ou distribuição de: i) gás, ii) eletricidade, incluindo a iluminação pública, iii) aquecimento, iv) água, incluindo a eliminação ou o tratamento de águas residuais e esgotos e sistemas de drenagem; b) De serviços de transporte, incluindo caminhos de ferro, estradas, portos e aeroportos;
+1) «Operador de rede», uma empresa que fornece ou está autorizada a fornecer redes de comunicações públicas, bem como uma empresa que fornece uma infraestrutura física destinada à prestação:
 
-a) De um serviço de produção, transporte ou distribuição de: i) gás, ii) eletricidade, incluindo a iluminação pública, iii) aquecimento, iv) água, incluindo a eliminação ou o tratamento de águas residuais e esgotos e sistemas de drenagem;
+a) De um serviço de produção, transporte ou distribuição de:
 
 i) gás,
 
@@ -18,7 +18,7 @@ iv) água, incluindo a eliminação ou o tratamento de águas residuais e esgoto
 
 b) De serviços de transporte, incluindo caminhos de ferro, estradas, portos e aeroportos;
 
-2) «Infraestrutura física», um elemento de uma rede que se destina a alojar outros elementos de rede sem se tornar, ele próprio, um elemento ativo da rede, como condutas, mastros, tubagens, caixas e câmaras de visita, armários, edifícios ou entradas de edifícios, instalações de antenas, torres e postes; os cabos, incluindo a fibra escura, bem como os elementos de rede efetivamente utilizados para o fornecimento de água destinada ao consumo humano, tal como definida no artigo 2.º, ponto 1, da Diretiva 98/83/CE do Conselho [([^13])](http://publications.europa.eu/resource/cellar/09f3d788-e23b-11e3-8cd4-01aa75ed71a1.0018.03/DOC_1#ntr13-L_2014155PT.01000101-E0013), não são infraestruturas físicas na aceção da presente diretiva;
+2) «Infraestrutura física», um elemento de uma rede que se destina a alojar outros elementos de rede sem se tornar, ele próprio, um elemento ativo da rede, como condutas, mastros, tubagens, caixas e câmaras de visita, armários, edifícios ou entradas de edifícios, instalações de antenas, torres e postes; os cabos, incluindo a fibra escura, bem como os elementos de rede efetivamente utilizados para o fornecimento de água destinada ao consumo humano, tal como definida no artigo 2.º, ponto 1, da Diretiva 98/83/CE do Conselho ([^13^](http://publications.europa.eu/resource/cellar/99310cf6-010d-4f76-9ef9-14167a7d5b1d.0001.02/DOC_1#E0013)), não são infraestruturas físicas na aceção da presente diretiva;
 
 3) «Rede de comunicações eletrónicas de elevado débito», uma rede de comunicações eletrónicas que pode fornecer serviços de acesso em banda larga com débitos de, no mínimo, 30 Mbps.;
 
@@ -26,7 +26,7 @@ b) De serviços de transporte, incluindo caminhos de ferro, estradas, portos e a
 
 5) «Organismo público», uma entidade estatal nacional, regional ou local, um organismo de direito público ou uma associação formada por uma ou mais dessas entidades ou por um ou mais organismos de direito público;
 
-6) «Organismo de direito público», um organismo que reúna todas as características seguintes: a) Criado para satisfazer especificamente necessidades de interesse geral, sem caráter industrial ou comercial; b) Dotado de personalidade jurídica; e c) Financiado total ou maioritariamente pelo Estado, por entidades regionais ou locais ou por outros organismos de direito público, ou cuja gestão seja supervisionada por essas entidades ou organismos, ou em cujos órgãos de administração, direção ou supervisão mais de metade dos membros sejam designados pelo Estado, por entidades locais ou regionais ou por outros organismos de direito público;
+6) «Organismo de direito público», um organismo que reúna todas as características seguintes:
 
 a) Criado para satisfazer especificamente necessidades de interesse geral, sem caráter industrial ou comercial;
 
