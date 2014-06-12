@@ -1,0 +1,3 @@
+###### Artigo 24.º — Decisão de prestar apoio financeiro
+
+A decisão de prestar apoio financeiro intragrupo em conformidade com o acordo é tomada pelo órgão de administração da entidade do grupo que presta o apoio financeiro. Essa decisão deve ser fundamentada e deve indicar o objetivo do apoio financeiro proposto. A decisão deve indicar, em especial, de que forma a prestação do apoio financeiro dá cumprimento às condições previstas no artigo 23.º, n.º 1. A decisão de aceitar apoio financeiro intragrupo nos termos do acordo é tomada pelo órgão de administração da entidade do grupo que recebe o apoio financeiro.

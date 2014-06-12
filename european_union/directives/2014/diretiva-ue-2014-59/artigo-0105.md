@@ -1,0 +1,3 @@
+###### Artigo 105.º — Meios alternativos de financiamento
+
+Os Estados-Membros asseguram que os mecanismos de financiamento sob a sua jurisdição estejam habilitados a contrair empréstimos ou outras formas de apoio junto de instituições, de instituições financeiras ou de outros terceiros caso as contribuições cobradas nos termos do artigo 103.º não sejam suficientes para cobrir as perdas, os custos ou outras despesas decorrentes da utilização dos mecanismos de financiamento, e as contribuições extraordinárias *ex post* previstas no artigo 104.º não estejam imediatamente acessíveis ou não sejam suficientes.
