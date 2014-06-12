@@ -1,0 +1,11 @@
+###### Artigo 67.º — Designação das autoridades competentes
+
+1. Cada Estado-Membro designa as autoridades competentes que devem desempenhar cada uma das funções previstas nas diferentes disposições do Regulamento (UE) n.º 600/2014 e na presente diretiva. Os Estados-Membros informam a Comissão, a ESMA e as autoridades competentes dos demais Estados-Membros da identidade das autoridades competentes responsáveis pelo exercício de cada uma destas funções, bem como de qualquer repartição das mesmas.
+
+2. As autoridades competentes referidas no n.º 1 são autoridades públicas, sem prejuízo da possibilidade de delegação de funções noutras entidades, quando tal seja expressamente previsto no artigo 29.º, n.º 4.
+
+Nenhuma delegação de funções em entidades diferentes das autoridades referidas no n.º 1 pode envolver o exercício de autoridade pública, ou a utilização de poderes discricionários de julgamento. Os Estados-Membros exigem que, antes de proceder à delegação, as autoridades competentes tomam todas as precauções razoáveis para assegurar que a entidade em quem são delegadas funções dispõe da capacidade e recursos necessários para executar efetivamente todas as funções e que tal delegação apenas possa ser feita, caso para o exercício das funções a delegar, tenha sido elaborado um quadro claramente definido e documentado em que sejam descritas as funções a exercer e as condições em que deverão ser exercidas. Estas condições incluem uma cláusula que obrigue a entidade em questão a agir e a estar organizada por forma a evitar conflitos de interesses e por forma que as informações obtidas no exercício das funções delegadas não sejam utilizadas de modo desleal ou com o intuito de impedir a concorrência. A responsabilidade final pela supervisão do cumprimento da presente diretiva e das suas normas de execução cabe sempre à autoridade ou autoridades competentes designadas nos termos do n.º 1.
+
+Os Estados-Membros notificam à Comissão, à ESMA e às autoridades competentes dos demais Estados-Membros todas as disposições acordadas em matéria de delegação de funções, incluindo as condições precisas a que esta deve obedecer.
+
+3. A ESMA publica no seu sítio *web* e mantém atualizada uma lista das autoridades competentes a que se referem os n.^os^ 1 e 2.

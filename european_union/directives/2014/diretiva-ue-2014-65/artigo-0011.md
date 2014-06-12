@@ -1,0 +1,25 @@
+###### Artigo 11.º — Notificação das aquisições propostas
+
+1. Os Estados-Membros exigem que a pessoa singular ou coletiva («adquirente potencial») que, individualmente ou em concertação, pretenda adquirir ou aumentar direta ou indiretamente uma participação qualificada numa empresa de investimento de modo a que a sua percentagem de direitos de voto ou de participação no capital atinja ou exceda os limiares de 20 %, 30 % ou 50 % ou que a empresa de investimento se transforme em sua filial («proposta de aquisição») comunique previamente, às autoridades competentes da empresa de investimento em que pretende adquirir ou aumentar uma participação qualificada, o montante dessa participação e as informações relevantes a que se refere o artigo 13.º, n.º 4.
+
+Os Estados-Membros exigem que qualquer pessoa singular ou coletiva que tenha tomado a decisão de deixar de deter, direta ou indiretamente, uma participação qualificada numa empresa de investimento comunique previamente por escrito o facto às autoridades competentes, indicando o montante previsto da sua participação. A referida pessoa singular ou coletiva comunica igualmente às autoridades competentes a sua decisão de diminuir a respetiva participação qualificada de modo que a sua percentagem de direitos de voto ou de participação no capital passe a ser inferior aos limiares de 20 %, 30 % ou 50 % ou que a empresa de investimento deixe de ser sua filial.
+
+Os Estados-Membros não são obrigados a aplicar o limiar de 30 % caso apliquem, nos termos do artigo 9.º, n.º 3, alínea a), da Diretiva 2004/109/CE, um limiar de um terço.
+
+Para determinar se são cumpridos os critérios de participação qualificada referidos no artigo 10.º e no presente artigo, os Estados-Membros não têm em conta os direitos de voto ou as ações que empresas de investimento ou instituições de crédito possam deter como resultado da tomada firme de instrumentos financeiros e/ou da colocação de instrumentos financeiros com garantia referidos no do anexo I, secção A, ponto 6, desde que, por um lado, esses direitos de voto não sejam exercidos ou de outra forma utilizados para intervir na gestão do emitente e, por outro, sejam cedidos no prazo de um ano a contar da aquisição.
+
+2. As autoridades competentes consultam-se mutuamente ao procederem à avaliação da aquisição nos termos do artigo 13.º, n.º 1, («avaliação») caso o adquirente potencial corresponda a um dos seguintes tipos de entidades:
+
+a) Instituição de crédito, empresa de seguros, empresa de resseguros, empresa de investimento ou sociedade de gestão de OICVM autorizada noutro Estado-Membro ou num sector diferente daquele em que a aquisição é proposta;
+
+b) Empresa-mãe de uma instituição de crédito, empresa de seguros, empresa de resseguros, empresa de investimento ou sociedade de gestão de OICVM autorizada noutro Estado-Membro ou num setor diferente daquele em que a aquisição é proposta; ou
+
+c) Pessoa singular ou coletiva que controla uma instituição de crédito, empresa de seguros, empresa de resseguros, empresa de investimento ou sociedade de gestão de OICVM autorizada noutro Estado-Membro ou num setor diferente daquele em que a aquisição é proposta.
+
+As autoridades competentes trocam entre si, sem demora injustificada, todas as informações essenciais ou relevantes para a avaliação da aquisição. Para esse efeito, as autoridades competentes comunicam entre si todas as informações relevantes, a pedido, e todas as informações essenciais, por iniciativa própria. Na decisão da autoridade competente que tenha autorizado a empresa de investimento objeto da proposta de aquisição são indicadas as eventuais observações ou reservas expressas pela autoridade competente responsável pelo adquirente potencial.
+
+3. Os Estados-Membros exigem às empresas de investimento que tenham conhecimento da aquisição ou da alienação de participações no seu capital, que levem a que essas participações excedam ou passem a situar-se aquém dos limiares referidos no n.º 1, primeiro parágrafo, que informem sem demora a autoridade competente de tal facto.
+
+As empresas de investimento comunicam igualmente à autoridade competente, pelo menos uma vez por ano, a identidade dos acionistas ou sócios que possuem participações qualificadas, bem como o montante dessas participações, tal como constam, nomeadamente, das informações prestadas nas assembleias gerais anuais dos acionistas ou sócios ou das informações prestadas por força das disposições aplicáveis às sociedades cujos valores mobiliários são admitidos à negociação num mercado regulamentado.
+
+4. Os Estados-Membros exigem às autoridades competentes que tomem medidas similares às referidas no artigo 10.º, n.º 3, no que diz respeito às pessoas que não cumpram a obrigação de informação prévia relativamente à aquisição ou aumento de uma participação qualificada. Se, não obstante a oposição da autoridade competente, tal participação for adquirida, os Estados-Membros, independentemente da aplicação de outras sanções, determinam quer a suspensão do exercício dos direitos de voto correspondentes, quer a nulidade dos votos expressos ou a anulabilidade destes.

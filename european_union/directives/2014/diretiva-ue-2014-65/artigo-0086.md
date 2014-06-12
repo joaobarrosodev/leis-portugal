@@ -1,0 +1,25 @@
+###### Artigo 86.º — Medidas cautelares a tomar pelos Estados-Membros de acolhimento
+
+1. Se a autoridade competente do Estado-Membro de acolhimento tiver motivos claros e demonstráveis para crer que uma empresa de investimento, que opera no seu território ao abrigo da livre prestação de serviços, infringe as obrigações decorrentes das disposições adotadas em conformidade com a presente diretiva ou que uma empresa de investimento que tem uma sucursal no seu território infringe as obrigações decorrentes das disposições adotadas em conformidade com a presente diretiva que não conferem poderes à autoridade competente do Estado-Membro de acolhimento, notifica desse facto a autoridade competente do Estado-Membro de origem.
+
+Se, apesar das medidas tomadas pela autoridade competente do Estado-Membro de origem ou em virtude do caráter inadequado dessas medidas, a empresa de investimento continuar a agir de forma claramente prejudicial aos interesses dos investidores do Estado-Membro de acolhimento ou ao funcionamento ordenado dos mercados, são aplicáveis as seguintes medidas:
+
+a) Após informar a autoridade competente do Estado-Membro de origem, a autoridade competente do Estado-Membro de acolhimento toma todas as medidas adequadas que se revelem necessárias para proteger os investidores e o bom funcionamento dos mercados. Tal inclui a possibilidade de impedir que as empresas de investimento infratoras iniciem novas transações nos seus territórios. A Comissão e a ESMA devem ser informadas dessas medidas sem demora injustificada; e
+
+b) A autoridade competente do Estado-Membro de acolhimento pode remeter a questão para a ESMA, que pode agir no exercício das competências que lhe são conferidas pelo artigo 19.º do Regulamento (UE) n.º 1095/2010.
+
+2. Se as autoridades competentes de um Estado-Membro de acolhimento verificarem que uma empresa de investimento que tem uma sucursal no seu território, infringe as disposições legais ou regulamentares adotadas por esse Estado-Membro nos termos do disposto na presente diretiva que conferem poderes às autoridades competentes do Estado-Membro de acolhimento, exigem que a empresa de investimento em causa ponha fim a essa situação irregular.
+
+Caso a empresa de investimento em causa não tome as medidas necessárias, as autoridades competentes do Estado-Membro de acolhimento tomam todas as medidas adequadas para assegurar que a empresa de investimento em causa ponha termo à sua situação irregular. A natureza dessas medidas é comunicada às autoridades competentes do Estado-Membro de origem.
+
+Se, apesar das medidas tomadas pelo Estado-Membro de acolhimento, a empresa de investimento persistir na violação das disposições legais ou regulamentares referidas no primeiro parágrafo em vigor no Estado-Membro de acolhimento, a autoridade competente do Estado-Membro de acolhimento deve tomar, após informar a autoridade competente do Estado-Membro de origem, todas as medidas adequadas que se revelem necessárias para proteger os investidores e o bom funcionamento dos mercados. A Comissão e a ESMA são informadas dessas medidas sem demora injustificada.
+
+Além disso, a autoridade competente do Estado-Membro de acolhimento pode remeter a questão para a ESMA, que pode agir no exercício das competências que lhe são conferidas pelo artigo 19.º do Regulamento (UE) n.º 1095/2010.
+
+3. Caso a autoridade competente do Estado-Membro de acolhimento de um mercado regulamentado, MTF ou OTF tenha motivos claros e demonstráveis para acreditar que o referido mercado regulamentado, MTF ou OTF infringe as obrigações decorrentes das disposições adotadas nos termos da presente diretiva, deve transmitir essas conclusões à autoridade competente do Estado-Membro de origem do mercado regulamentado, MTF ou OTF.
+
+Se, apesar das medidas tomadas pela autoridade competente do Estado-Membro de origem ou em virtude do carácter inadequado dessas medidas, o referido mercado regulamentado ou o MTF ou OTF continuar a agir de forma claramente prejudicial aos interesses dos investidores do Estado-Membro de acolhimento ou ao funcionamento ordenado dos mercados, a autoridade competente do Estado-Membro de acolhimento deve tomar, após informar a autoridade competente do Estado-Membro de origem, todas as medidas adequadas que se revelem necessárias para proteger os investidores e o bom funcionamento dos mercados, incluindo a possibilidade de impedir que o referido mercado regulamentado ou o MTF ou OTF ponha as suas estruturas à disposição de membros ou participantes remotos estabelecidos no Estado-Membro de acolhimento. A Comissão e a ESMA são informadas dessas medidas sem demora injustificada.
+
+Além disso, a autoridade competente do Estado-Membro de acolhimento pode remeter a questão para a ESMA, que pode agir no exercício das competências que lhe são conferidas pelo artigo 19.º do Regulamento (UE) n.º 1095/2010.
+
+4. Qualquer medida adotada nos termos dos n.^os^ 1, 2 ou 3 que envolva sanções ou restrições às atividades de uma empresa de investimento ou de um mercado regulamentado deve ser devidamente justificada e comunicada à empresa de investimento em causa.

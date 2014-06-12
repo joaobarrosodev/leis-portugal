@@ -1,0 +1,3 @@
+###### Artigo 56.º — Lista de mercados regulamentados
+
+Cada Estado-Membro redige uma lista dos mercados regulamentados relativamente aos quais constitui o Estado-Membro de origem e transmiti-la aos demais Estados-Membros e à ESMA. É feita uma comunicação semelhante relativamente a qualquer alteração verificada nessa lista. A ESMA deve publicar no seu sítio *web* uma lista de todos os mercados regulamentados e mantém-na atualizada. Essa lista deve conter o código único de identificação dos mercados regulamentados, criado pela ESMA em conformidade com o artigo 65.º, n.º 6, para utilização nos relatórios, nos termos do artigo 65.º, n.º 1, alínea g), e n.º 2, alínea g), da presente diretiva e dos artigos 6.º, 10.º e 26.º do Regulamento (UE) n.º 600/2014.
