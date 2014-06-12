@@ -13,3 +13,5 @@
 6 - Durante a execução da rede piloto da mobilidade eléctrica, são equiparados a veículos eléctricos o automóvel, o motociclo, o ciclomotor, o triciclo ou o quadriciclo que disponha de um motor com uma autonomia de origem, em modo exclusivamente eléctrico, superior a 20 km e cuja bateria seja carregada mediante ligação à rede de mobilidade eléctrica ou a uma fonte de electricidade externa.
 
 7 - A execução da rede piloto da mobilidade eléctrica é regulamentada por portaria dos membros do Governo responsáveis pelas áreas da energia e dos transportes.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 90/2014 - Diário da República n.º 111/2014, Série I de 2014-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2014-25676885), em vigor a partir de 2014-06-12

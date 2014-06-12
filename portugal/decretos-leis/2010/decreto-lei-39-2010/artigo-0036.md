@@ -15,3 +15,5 @@ d) Identificação das necessidades de regulação das actividades previstas no 
 e) Identificação das oportunidades de desenvolvimento tecnológico e de criação de valor acrescentado para as empresas baseadas em investigação e desenvolvimento, em cooperação com o sistema científico e tecnológico nacional;
 
 f) Definição de acções adequadas a satisfazer as necessidades referidas na alínea anterior, incluindo prazos de concretização e entidades envolvidas.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 90/2014 - Diário da República n.º 111/2014, Série I de 2014-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2014-25676885), em vigor a partir de 2014-06-12

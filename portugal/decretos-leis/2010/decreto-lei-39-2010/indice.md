@@ -4,7 +4,7 @@
 
 ### Capítulo I — Disposições gerais
 
-[Artigo 1.º — Objecto](artigo-0001.md)
+[Artigo 1.º — Objeto e âmbito territorial](artigo-0001.md)
 
 [Artigo 2.º — Rede de mobilidade eléctrica](artigo-0002.md)
 
@@ -22,17 +22,17 @@
 
 [Artigo 7.º — Regime de exercício da comercialização de electricidade para a mobilidade eléctrica](artigo-0007.md)
 
-[Artigo 8.º — Licença de comercialização](artigo-0008.md)
+[Artigo 8.º — Registo de comercialização de eletricidade para a mobilidade elétrica](artigo-0008.md)
 
-[Artigo 9.º — Transmissão da licença de comercialização](artigo-0009.md)
+[Artigo 9.º — Transmissão do registo de comercialização de eletricidade para a mobilidade elétrica](artigo-0009.md)
 
-[Artigo 10.º — Caducidade e revogação da licença de comercialização](artigo-0010.md)
+[Artigo 10.º — Caducidade e revogação do registo de comercialização de eletricidade para a mobilidade elétrica](artigo-0010.md)
 
-[Artigo 11.º — Deveres do comercializador de electricidade para a mobilidade eléctrica](artigo-0011.md)
+[Artigo 11.º — Deveres do detentor do registo de comercialização de eletricidade para a mobilidade elétrica](artigo-0011.md)
 
 [Artigo 12.º — Deveres de informação do comercializador de electricidade para a mobilidade eléctrica](artigo-0012.md)
 
-[Artigo 13.º — Direitos do comercializador de electricidade para a mobilidade eléctrica](artigo-0013.md)
+[Artigo 13.º — Direitos do detentor do registo de comercialização de eletricidade para a mobilidade elétrica](artigo-0013.md)
 
 #### Secção II — Operação de pontos de carregamento
 
@@ -50,25 +50,25 @@
 
 #### Secção III — Gestão de operações da rede de mobilidade eléctrica
 
-[Artigo 20.º — Estrutura da sociedade gestora de operações](artigo-0020.md)
+[Artigo 20.º — Atividade de gestão da rede de mobilidade elétrica](artigo-0020.md)
 
-[Artigo 21.º — Atribuições da sociedade gestora de operações](artigo-0021.md)
+[Artigo 21.º — Atribuições da entidade gestora da rede de mobilidade elétrica](artigo-0021.md)
 
-[Artigo 22.º — Organização da sociedade gestora de operações](artigo-0022.md)
+[Artigo 22.º — Organização da entidade gestora da rede de mobilidade elétrica](artigo-0022.md)
 
-[Artigo 23.º — Deveres da sociedade gestora de operações](artigo-0023.md)
+[Artigo 23.º — Deveres da entidade gestora da rede de mobilidade elétrica](artigo-0023.md)
 
-[Artigo 24.º — Direitos da sociedade gestora de operações](artigo-0024.md)
+[Artigo 24.º — Direitos da entidade gestora da rede de mobilidade elétrica](artigo-0024.md)
 
 ### Capítulo III — Pontos de carregamento
 
-[Artigo 25.º — Pontos de carregamento em local público de acesso público](artigo-0025.md)
+[Artigo 25.º — Pontos de carregamento em local público](artigo-0025.md)
 
 [Artigo 26.º — Pontos de carregamento em local privado de acesso público](artigo-0026.md)
 
 [Artigo 27.º — Pontos de carregamento de acesso privativo](artigo-0027.md)
 
-[Artigo 28.º — Pontos de carregamento em edifícios novos](artigo-0028.md)
+[Artigo 28.º — Pontos de carregamento em novas operações urbanísticas](artigo-0028.md)
 
 [Artigo 29.º — Pontos de carregamento em edifícios existentes](artigo-0029.md)
 
@@ -138,6 +138,12 @@
 
 [Artigo 56.º — Aplicação da lei no tempo e direito transitório sobre desmaterialização de actos e procedimentos](artigo-0056.md)
 
+[Artigo 57.º — Regiões Autónomas](artigo-0057.md)
+
 [Assinatura](assinatura.md)
 
-[Anexo — (a que se refere o n.º 2 do artigo 55.º)](anexo-ii/anexo.md)
+## Anexo I
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 90/2014 - Diário da República n.º 111/2014, Série I de 2014-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2014-25676885), em vigor a partir de 2014-06-10
+
+[Anexo II — (a que se refere o n.º 2 do artigo 55.º)](anexo-ii/anexo.md)

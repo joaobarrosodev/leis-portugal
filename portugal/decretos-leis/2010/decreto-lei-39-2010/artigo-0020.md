@@ -1,7 +1,9 @@
-###### Artigo 20.º — Estrutura da sociedade gestora de operações
+###### Artigo 20.º — Atividade de gestão da rede de mobilidade elétrica
 
-1 - A actividade de gestão de operações da rede de mobilidade eléctrica é exercida por sociedade gestora constituída sob a forma de sociedade anónima, cujo capital social é maioritariamente detido pela entidade concessionária da rede nacional de distribuição de electricidade.
+1 - A atividade de gestão da rede de mobilidade elétrica é exercida por entidade a indicar pelo membro do Governo responsável pela área da energia.
 
-2 - As entidades públicas e privadas que desenvolvam actividades relacionadas com a mobilidade eléctrica podem adquirir ou subscrever, em condições de mercado, uma participação individual não superior, respectivamente, a 10 % e a 5 % do capital da entidade a que faz referência o número anterior.
+2 - [Revogado].
 
-3 - A participação das entidades referidas no número anterior não pode, no seu conjunto, ser superior a 49 % do capital da sociedade prevista no n.º 1.
+3 - [Revogado].
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 90/2014 - Diário da República n.º 111/2014, Série I de 2014-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2014-25676885), em vigor a partir de 2014-06-12

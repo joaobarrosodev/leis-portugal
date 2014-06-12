@@ -1,7 +1,9 @@
-###### Artigo 24.º — Direitos da sociedade gestora de operações
+###### Artigo 24.º — Direitos da entidade gestora da rede de mobilidade elétrica
 
-Constituem direitos da sociedade gestora de operações da rede de mobilidade eléctrica, designadamente:
+Constituem direitos da entidade gestora da rede de mobilidade elétrica, designadamente:
 
 a) O exercício da respectiva actividade, nos termos da legislação e da regulamentação aplicáveis;
 
-b) O recebimento de remuneração que assegure, exclusivamente através e com dependência do pagamento das contrapartidas suportadas pelos utilizadores de veículos eléctricos, o equilíbrio económico e financeiro da actividade, em condições de uma gestão eficiente, calculado para um horizonte temporal não inferior a 15 anos, de acordo com um modelo de retorno sobre a base de activos relevantes e de adequação da remuneração aos custos, que pode não se verificar durante a execução da rede piloto de mobilidade eléctrica, nos termos do Regulamento da Mobilidade Eléctrica a aprovar pela ERSE.
+b) O recebimento de remuneração que assegure, através e com dependência do pagamento das contrapartidas suportadas pelos utilizadores de veículos elétricos, operadores de pontos de carregamento e operadores detentores do registo de comercialização de eletricidade para a mobilidade elétrica, o equilíbrio económico e financeiro da atividade, em condições de uma gestão eficiente, calculado para um horizonte temporal não inferior a 15 anos, de acordo com um modelo de retorno sobre a base de ativos relevantes e de adequação da remuneração aos custos, nos termos do Regulamento da Mobilidade Elétrica aprovado pela ERSE.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 90/2014 - Diário da República n.º 111/2014, Série I de 2014-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2014-25676885), em vigor a partir de 2014-06-12

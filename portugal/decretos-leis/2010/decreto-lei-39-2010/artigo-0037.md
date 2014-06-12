@@ -4,13 +4,13 @@
 
 2 - Incumbe ao GAMEP:
 
-a) Coordenar a execução da rede piloto da mobilidade eléctrica, promovendo a articulação entre a administração central e os municípios e dirigindo as orientações adequadas aos diversos agentes relacionados com a mobilidade eléctrica;
+a) Coordenar a dinamização da rede de mobilidade elétrica, promovendo a articulação entre a administração central e os municípios e dirigindo as orientações adequadas aos diversos agentes relacionados com a mobilidade elétrica;
 
-b) Mediante despacho favorável da respectiva tutela, aprovar os planos municipais para a mobilidade eléctrica e autorizar a integração de novos municípios na rede piloto da mobilidade eléctrica;
+b) [Revogada];
 
-c) Preparar a fase de consolidação e crescimento da rede de mobilidade eléctrica, designadamente elaborando a proposta de estratégia nacional para a mobilidade eléctrica, garantindo o envolvimento do sistema científico e tecnológico nacional, através da participação em programas de investigação e desenvolvimento industrialmente orientados;
+c) Promover a rede de mobilidade elétrica, designadamente através da implementação e da definição de proposta de estratégia nacional para a mobilidade elétrica;
 
-d) Organizar iniciativas destinadas à divulgação do modelo organizativo e do desenvolvimento da rede piloto da mobilidade eléctrica, incluindo a nível internacional;
+d) Organizar iniciativas destinadas à divulgação do modelo organizativo e do desenvolvimento da rede da mobilidade elétrica, incluindo a nível internacional;
 
 e) Promover o envolvimento da indústria nacional no desenvolvimento de soluções de carregamento de baterias e de construção de veículos eléctricos;
 
@@ -38,6 +38,8 @@ g) Apresentar relatórios trimensais sobre a execução das acções do GAMEP ao
 
 5 - O GAMEP é apoiado por um conselho consultivo, cujo funcionamento e composição são definidos por despacho do membro do Governo responsável pela área da energia.
 
-6 - O conselho consultivo do GAMEP integra um representante do Ministério do Ambiente e Ordenamento do Território e é constituído por um número máximo de 10 elementos com actividade não remunerada.
+6 - O conselho consultivo é constituído por um número máximo de 10 elementos, que integra um representante da DGEG, da ERSE, da Direção-Geral do Território, do IMT, I. P., da Associação Nacional de Municípios Portugueses, e representantes de diversos agentes do setor, designadamente, operadores de pontos de carregamento, operadores detentores de registo de comercialização de eletricidade para a mobilidade elétrica, construtores de automóveis, veículos elétricos, operadores de estacionamento e associações de consumidores, com atividade não remunerada.
 
 7 - O apoio logístico e administrativo do GAMEP é assegurado através da DGEG.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 90/2014 - Diário da República n.º 111/2014, Série I de 2014-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2014-25676885), em vigor a partir de 2014-06-12
