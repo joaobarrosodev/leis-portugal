@@ -29,3 +29,5 @@ j) Todos os seguros destinados a cobrir a responsabilidade do investigador e do 
 l) Os montantes e as modalidades de retribuição ou compensação eventuais dos investigadores e dos participantes nas investigações clínicas e os elementos pertinentes de qualquer contrato financeiro previsto entre o fabricante enquanto promotor e o centro de investigação;
 
 m) As modalidades de recrutamento dos participantes.
+
+> Revogado pelo/a Artigo 54.º do/a [Lei n.º 21/2014 - Diário da República n.º 75/2014, Série I de 2014-04-16](https://diariodarepublica.pt/dr/detalhe/lei/21-2014-25344024), em vigor a partir de 2014-06-15

@@ -25,3 +25,5 @@
 12 - O fabricante ou o seu mandatário devem manter o relatório referido no n.º 25 do anexo xvi do presente decreto-lei, do qual faz parte integrante, à disposição da autoridade competente.
 
 13 - À realização da investigação clínica de dispositivos aplicam-se os princípios éticos constantes do regime jurídico dos ensaios clínicos de medicamentos de uso humano com as adaptações do presente capítulo.
+
+> Revogado pelo/a Artigo 54.º do/a [Lei n.º 21/2014 - Diário da República n.º 75/2014, Série I de 2014-04-16](https://diariodarepublica.pt/dr/detalhe/lei/21-2014-25344024), em vigor a partir de 2014-06-15

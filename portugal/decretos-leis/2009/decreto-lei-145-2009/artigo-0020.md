@@ -15,3 +15,5 @@ c) Comunicar à autoridade competente, no prazo mais curto possível, a continua
 d) Informar o responsável pela unidade de saúde da continuação da utilização do dispositivo;
 
 e) Notificar à autoridade competente os acontecimentos adversos que ocorram no decurso da utilização do dispositivo.
+
+> Revogado pelo/a Artigo 54.º do/a [Lei n.º 21/2014 - Diário da República n.º 75/2014, Série I de 2014-04-16](https://diariodarepublica.pt/dr/detalhe/lei/21-2014-25344024), em vigor a partir de 2014-06-15

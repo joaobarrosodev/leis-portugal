@@ -23,3 +23,5 @@ b) Proceder à selagem dos locais das instalações do fabricante ou do centro d
 4 - O relatório referido no número anterior é colocado à disposição da entidade inspeccionada, salvo na parte que contenha informações confidenciais.
 
 5 - Mediante a apresentação de pedido fundamentado, a autoridade competente pode ainda disponibilizar o relatório da inspecção às autoridades competentes de outros Estados membros e à Comissão Europeia ou à comissão de ética competente.
+
+> Revogado pelo/a Artigo 54.º do/a [Lei n.º 21/2014 - Diário da República n.º 75/2014, Série I de 2014-04-16](https://diariodarepublica.pt/dr/detalhe/lei/21-2014-25344024), em vigor a partir de 2014-06-15

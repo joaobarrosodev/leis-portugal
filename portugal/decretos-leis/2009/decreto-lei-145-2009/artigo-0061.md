@@ -26,29 +26,29 @@ l) A ausência de rotulagem e instruções de utilização redigidas em língua 
 
 m) A realização de investigação clínica sem aplicação dos procedimentos referidos nos anexos viii, xv e xvi do presente decreto-lei do presente decreto-lei, do qual faz parte integrante;
 
-n) A utilização de dispositivos médicos em investigação clínica fora das condições previstas no presente decreto-lei;
+n) (Revogada);
 
-o) O incumprimento do dever de notificação à autoridade competente previsto no n.º 2 do artigo 12.º;
+o) (Revogada);
 
-p) A realização de investigação clínica quando a autoridade competente tenha emitido decisão em contrário;
+p) (Revogada);
 
-q) A realização de investigação clínica em desconformidade com os termos em que a mesma foi concedida;
+q) (Revogada);
 
-r) A realização da investigação sem o parecer favorável da comissão de ética para a saúde competente ou em desconformidade com o referido parecer;
+r) (Revogada);
 
-s) A emissão de parecer pela comissão de ética para saúde em desconformidade com o disposto nos n.os 2 e 3 do artigo 14.º;
+s) (Revogada);
 
-t) O incumprimento da obrigação de notificação prevista no n.º 1 do artigo 16.º e a falta ou insuficiência de justificação em caso de antecipação do término;
+t) (Revogada);
 
-u) O incumprimento do disposto nos artigos 17.º, 18.º, 19.º e 20.º;
+u) (Revogada);
 
-v) A realização ou continuação da investigação clínica em centro de ensaio não dotado dos meios materiais e humanos adequados;
+v) (Revogada);
 
-x) A continuação da investigação clínica cuja suspensão ou interrupção haja sido determinada pela autoridade competente;
+x) (Revogada);
 
-z) A violação dos deveres de confidencialidade e de protecção dos dados pessoais dos participantes na investigação;
+z) (Revogada);
 
-aa) A realização da investigação clínica sem que o participante tenha sido previamente informado dos seus objectivos, riscos, inconvenientes da investigação e condições em que este é realizado ou prestado o consentimento livre e esclarecido;
+aa) (Revogada);
 
 bb) O incumprimento ou o cumprimento defeituoso pelo organismo notificado das obrigações que lhe incumbem por força do disposto no artigo 22.º;
 
@@ -83,5 +83,7 @@ qq) O incumprimento do disposto no presente decreto-lei relativamente ao exercí
 rr) O incumprimento do disposto nos artigos 67.º e 68.º
 
 2 - A negligência e a tentativa são puníveis, sendo os montantes mínimos e máximos da coima reduzidos a metade dos valores fixados nos números anteriores.
+
+> Alterado pelo/a Artigo 54.º do/a [Lei n.º 21/2014 - Diário da República n.º 75/2014, Série I de 2014-04-16](https://diariodarepublica.pt/dr/detalhe/lei/21-2014-25344024), em vigor a partir de 2014-06-15
 
 > Rectificado pelo/a [Declaração de Rectificação n.º 60-A/2009 - Diário da República n.º 157/2009, Suplemento n.º 1, Série I de 2009-08-14](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/60-a-2009-293320), em vigor a partir de 2010-03-21

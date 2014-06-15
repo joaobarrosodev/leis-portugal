@@ -34,6 +34,8 @@
 
 ### Capítulo V — Investigação clínica
 
+> Revogado pelo/a Artigo 54.º do/a [Lei n.º 21/2014 - Diário da República n.º 75/2014, Série I de 2014-04-16](https://diariodarepublica.pt/dr/detalhe/lei/21-2014-25344024), em vigor a partir de 2014-06-15
+
 [Artigo 12.º — Procedimento](artigo-0012.md)
 
 [Artigo 13.º — Comissão de ética para saúde](artigo-0013.md)
