@@ -1,17 +1,29 @@
 ###### Artigo 26.º — Normas de auditoria
 
-1. Os Estados-Membros devem exigir que os revisores oficiais de contas e as sociedades de revisores oficiais de contas realizem as revisões legais das contas de acordo com as normas internacionais de auditoria aprovadas pela Comissão [**►M1**](http://publications.europa.eu/resource/celex/32008L0030) pelo procedimento de regulamentação com controlo a que se refere o n.º 2-A do artigo 48.º **◄**. Os Estados-Membros podem aplicar uma norma nacional de auditoria enquanto a Comissão não tiver adoptado uma norma internacional de auditoria acerca da mesma matéria. As normas internacionais de auditoria adoptadas devem ser publicadas na íntegra nas línguas oficiais da Comunidade no *Jornal Oficial da União Europeia*.
+1. Os Estados-Membros exigem que os revisores oficiais de contas e as sociedades de revisores oficiais de contas realizem as revisões legais das contas de acordo com as normas internacionais de auditoria adotadas pela Comissão nos termos do n.º 3.
 
-2. A Comissão pode decidir[**►M1**](http://publications.europa.eu/resource/celex/32008L0030) —————º—————º—————**◄** sobre a aplicabilidade das normas internacionais de auditoria na Comunidade. A Comissão só adoptará normas internacionais de auditoria para efeitos de aplicação na Comunidade, se:
+Os Estados-Membros podem aplicar normas, procedimentos ou requisitos nacionais de auditoria, enquanto a Comissão não tiver adotado uma norma internacional de auditoria sobre a mesma matéria.
 
-a) Tiverem sido elaboradas com base num processo adequado, sob supervisão pública e num quadro de transparência e forem geralmente aceites a nível internacional;
+2. Para efeitos do n.º 1, entende-se por «normas internacionais de auditoria» as Normas Internacionais de Auditoria (ISA), a Norma Internacional sobre Controlo de Qualidade 1 (ISQC 1) e outras normas conexas emitidas pela Federação Internacional dos Contabilistas (IFAC) através do International Auditing and Assurance Standards Board (IAASB), na medida em que sejam relevantes para a revisão legal de contas.
 
-b) Contribuírem para um elevado nível de credibilidade e qualidade das contas anuais ou consolidadas, em conformidade com os princípios estabelecidos no n.º 3 do artigo 2.º da Directiva 78/660/CEE e no n.º 3 do artigo 16.º da Directiva 83/349/CEE; e
+3. A Comissão fica habilitada a adotar através de atos delegados, nos termos do artigo 48.º-A, as normas internacionais de auditoria a que se refere o n.º 1 no domínio da prática de revisão ou auditoria, da independência e do controlo de qualidade interno dos revisores oficiais de contas e das sociedades de revisores oficiais de contas para efeitos da aplicação dessas normas na União.
 
-c) Forem conducentes ao interesse público europeu.
+A Comissão só pode adotar as normas internacionais de auditoria se tais normas:
 
-As medidas referidas no primeiro parágrafo, que têm por objecto alterar elementos não essenciais da presente directiva, completando-a, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2-A do artigo 48.º
+a) Tiverem sido elaboradas através de um processo adequado, sob supervisão pública e com transparência e forem geralmente aceites a nível internacional;
 
-3. Os Estados-Membros só podem impor procedimentos ou requisitos em matéria de auditoria, para além ou, em casos excepcionais, aquém das normas internacionais de auditoria caso decorram de requisitos legais nacionais específicos quanto ao âmbito da revisão legal de contas. Os Estados-Membros devem assegurar que esses procedimentos ou requisitos de revisão ou auditoria satisfazem as condições definidas nas alíneas b) e c) do n.º 2 e devem comunicar os mesmos à Comissão e aos outros Estados-Membros antes da sua adopção. Em casos excepcionais de eliminação de partes de uma norma internacional de auditoria, os Estados-Membros devem comunicar os seus requisitos legais nacionais específicos, assim como a fundamentação para os manter, à Comissão e aos outros Estados-Membros pelo menos seis meses antes da sua adopção a nível nacional ou, em caso de requisitos já existentes na altura em que é aprovada uma norma internacional de auditoria, no prazo máximo de três meses após a adopção dessa norma internacional de auditoria.
+b) Contribuírem para um elevado nível de credibilidade e qualidade das demonstrações financeiras anuais ou consolidadas, de acordo com os princípios estabelecidos no artigo 4.º, n.º 3, da Diretiva 2013/34/CE;
 
-4. Os Estados-Membros podem impor requisitos adicionais relativamente à revisão legal das contas anuais e consolidadas durante um período que expira em 29 Junho de 2010.
+c) Contribuírem para o interesse público da União; e
+
+d) Não alterarem qualquer dos requisitos da presente diretiva nem complementarem qualquer dos seus requisitos para além dos estabelecidos no Capítulo IV e nos artigos 27.º e 28.º.
+
+4. Não obstante o n.º 1, segundo parágrafo, os Estados-Membros só podem impor procedimentos ou requisitos de revisão ou auditoria para além das normas internacionais de auditoria adotadas pela Comissão:
+
+a) Se esses procedimentos ou requisitos de revisão ou auditoria forem necessários para dar cumprimento a requisitos legais nacionais relacionados com o âmbito de aplicação da revisão legal de contas; ou
+
+b) Na medida do necessário para reforçar a credibilidade e a qualidade das demonstrações financeiras.
+
+Os Estados-Membros comunicam os procedimentos e requisitos de revisão ou auditoria à Comissão pelo menos três meses antes da entrada em vigor destes ou, no caso de requisitos já existentes à data da adoção de uma norma internacional de auditoria, no prazo máximo de três meses a contar da adoção da norma internacional de auditoria em questão.
+
+5. Caso um Estado-Membro exija a revisão legal das contas das pequenas empresas, pode prever que a aplicação das normas de auditoria a que se refere o n.º 1 seja proporcionada à escala e à complexidade das atividades dessas empresas. Os Estados-Membros podem tomar medidas para garantir a aplicação proporcional das normas de auditoria à revisão legal de contas das pequenas empresas.

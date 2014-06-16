@@ -1,0 +1,7 @@
+###### Artigo 3.º-A — Reconhecimento das sociedades de revisores oficiais de contas
+
+1. Em derrogação do artigo 3.º, n.º 1, uma sociedade de revisores oficiais de contas que seja aprovada num Estado-Membro fica habilitada a efetuar revisões legais de contas noutro Estado-Membro, desde que o sócio principal que realiza a revisão legal de contas em nome da sociedade de revisores oficiais de contas cumpra o artigo 3.º, n.º 4, alínea a), no Estado-Membro de acolhimento.
+
+2. Uma sociedade de revisores oficiais de contas que pretenda efetuar revisões legais de contas num Estado-Membro diferente do seu Estado-Membro de origem deve registar-se junto da autoridade competente do Estado-Membro de acolhimento nos termos dos artigos 15.º e 17.º.
+
+3. A autoridade competente do Estado-Membro de acolhimento procede ao registo da sociedade de revisores oficiais de contas quando se tiver certificado de que essa sociedade está registada junto da autoridade competente do Estado-Membro de origem. Caso o Estado-Membro de acolhimento pretenda basear-se num certificado comprovativo do registo da sociedade de revisores oficiais de contas no Estado-Membro de origem, a autoridade competente do Estado-Membro de acolhimento pode exigir que o certificado emitido pela autoridade competente do Estado-Membro de origem não tenha sido emitido há mais de três meses. A autoridade competente do Estado-Membro de acolhimento informa a autoridade competente do Estado-Membro de origem do registo da sociedade de revisores oficiais de contas do Estado-Membro de origem.

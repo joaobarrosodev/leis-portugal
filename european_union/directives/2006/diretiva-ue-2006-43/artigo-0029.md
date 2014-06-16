@@ -2,7 +2,7 @@
 
 1. Cada Estado-Membro deve assegurar que todos os revisores oficiais de contas e sociedades de revisores oficiais de contas se encontram sujeitos a um sistema de controlo de qualidade, que respeite, pelo menos, os seguintes critérios:
 
-a) O sistema de controlo de qualidade deve ser organizado de modo que seja independente dos revisores oficiais de contas e sociedades de revisores oficiais de contas objecto de controlo e que esteja sujeito a supervisão pública descrita no capítulo VIII;
+a) O sistema de controlo de qualidade é organizado de modo que seja independente dos revisores oficiais de contas e das sociedades de revisores oficiais de contas, objeto de verificação, e esteja sujeito a supervisão pública;
 
 b) O financiamento do sistema de controlo de qualidade deve estar garantido e deve ser isento de qualquer eventual influência indevida por parte de revisores oficiais de contas ou de sociedades de revisores oficiais de contas;
 
@@ -16,12 +16,22 @@ f) O âmbito das verificações do controlo de qualidade, apoiado por um teste a
 
 g) A verificação do controlo de qualidade deve permitir a elaboração de um relatório que contenha as principais conclusões dessa verificação;
 
-h) As verificações do controlo de qualidade devem decorrer, pelo menos, com uma periodicidade de seis anos;
+h) As verificações do controlo de qualidade são efetuadas com base numa análise dos riscos e, no caso de revisores oficiais de contas e de sociedades de revisores oficiais de contas que realizem revisões legais de contas tal como definidas no artigo 2.º, n.º 1, alínea a), pelo menos de seis em seis anos;
 
 i) Os resultados globais do sistema de controlo de qualidade devem ser publicados numa base anual;
 
-j) O revisor oficial de contas ou a sociedade de revisores oficiais de contas deve acompanhar, num prazo razoável, as recomendações formuladas, aquando do termo da verificação de qualidade.
+j) O revisor oficial de contas ou a sociedade de revisores oficiais de contas deve acompanhar, num prazo razoável, as recomendações formuladas, aquando do termo da verificação de qualidade;
+
+k) As verificações de controlo de qualidade são adequadas e proporcionadas, tendo em conta a escala e a complexidade da atividade do revisor oficial de contas ou da sociedade de revisores oficiais de contas ou objeto de verificação.
 
 Se não for dado seguimento às recomendações referidas na alínea j), o revisor oficial de contas ou a sociedade de revisores oficiais de contas ficam sujeitos às medidas ou sanções disciplinares previstas no artigo 30.º, se aplicáveis.
 
-2. A Comissão pode aprovar[**►M1**](http://publications.europa.eu/resource/celex/32008L0030) —————º—————º—————**◄** medidas de execução a fim de reforçar a confiança pública na função de revisão legal das contas e de assegurar uma aplicação uniforme das alíneas a), b) e e) a j) do n.º 1.[**►M1**](http://publications.europa.eu/resource/celex/32008L0030) Estas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, completando-a, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2-A do artigo 48.º **◄**
+2. Para efeitos do n.º 1, alínea e), são aplicáveis à seleção das pessoas que realizam as verificações de controlo de qualidade pelo menos os seguintes critérios:
+
+a) Essas pessoas têm formação profissional adequada e experiência relevante nos domínios da revisão legal de contas e da informação financeira, juntamente com uma formação específica em matéria de verificação do controlo de qualidade;
+
+b) Uma pessoa não pode ser autorizada a exercer as funções de verificação no quadro de uma verificação do de controlo de qualidade de um revisor oficial de contas ou de uma sociedade de revisores oficiais de contas antes de decorridos pelo menos três anos desde que deixou de ser sócia ou empregada desse revisor oficial de contas ou dessa sociedade de revisores oficiais de contas ou de estar de alguma outra forma associada a esse revisor oficial de contas ou a essa sociedade de revisores oficiais de contas;
+
+c) As pessoas que realizam as verificações de controlo de qualidade declaram a inexistência de conflitos de interesses entre si e os revisores oficiais de contas e as sociedades de revisores oficiais de contas a verificar.
+
+3. Para efeitos do n.º 1, alínea k), os Estados-Membros exigem às autoridades competentes que, quando procedam a verificações de controlo de qualidade da revisão legal de contas anuais ou consolidadas de pequenas e médias empresas, tenham em conta que as normas de auditoria adotadas nos termos do artigo 26.º se destinam a ser aplicadas de forma proporcionada à escala e à complexidade das atividades da entidade auditada.

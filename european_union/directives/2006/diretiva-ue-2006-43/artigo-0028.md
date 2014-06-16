@@ -1,21 +1,33 @@
-###### Artigo 28.º — Relatório de auditoria
+###### Artigo 28.º — Relatório de auditoria ou certificação legal das contas
 
-1. O relatório de auditoria ou certificação legal das contas inclui:
+1. Os revisores oficiais de contas ou as sociedades de revisores oficiais de contas apresentam os resultados da revisão legal de contas num relatório de auditoria ou certificação legal das contas. O relatório é elaborado de acordo com os requisitos das normas de auditoria adotadas pela União ou pelo Estado-Membro em causa, a que se refere o artigo 26.º.
 
-a) Uma introdução que identifique, no mínimo, as demonstrações financeiras sujeitas a revisão legal de contas, bem como a estrutura de relato financeiro utilizada na sua elaboração;
+2. O relatório de auditoria ou certificação legal das contas é elaborado por escrito e:
 
-b) Uma descrição do âmbito da revisão legal de contas que identifique, no mínimo, as normas de auditoria segundo as quais a revisão legal de contas foi realizada;
+a) Identifica a entidade cujas demonstrações financeiras anuais ou consolidadas foram objeto de revisão legal de contas, especifica as demonstrações financeiras anuais ou consolidadas e a data e o período a que dizem respeito, e identifica a estrutura de relato financeiro utilizada na sua elaboração;
 
-c) Uma opinião de auditoria, que pode ser emitida sem reservas, com reservas ou com opinião adversa, da qual deve constar claramente o parecer do revisor oficial de contas sobre:
+b) Inlcui uma descrição do âmbito da revisão legal de contas que deve identificar, no mínimo, as normas de auditoria segundo as quais foi realizada a revisão legal de contas;
 
-i) a questão de saber se as demonstrações financeiras anuais dão ou não uma imagem verdadeira e apropriada, de acordo com a estrutura de relato financeiro aplicável, e
+c) Inclui uma opinião de auditoria, que pode ser emitida com ou sem reservas, ou constituir uma opinião adversa, e apresenta claramente a opinião do revisor oficial de contas ou da sociedade de revisores oficiais de contas sobre:
+
+i) a questão de saber se as demonstrações financeiras anuais dão uma imagem verdadeira e apropriada, de acordo com a estrutura de relato financeiro aplicável, e
 
 ii) se for caso disso, a questão de saber se as demonstrações financeiras anuais cumprem os requisitos legais aplicáveis.
 
-d) Uma referência a questões para as quais o revisor oficial de contas tenha chamado claramente a atenção sem emitir reservas na opinião de auditoria;
+d) Faz referência a quaisquer outras questões para as quais o revisor oficial de contas ou a sociedade de revisores oficiais de contas tenham chamado claramente a atenção sem emitir reservas na opinião de auditoria;
 
-e) O parecer e a declaração a que se refere o artigo 34.º, n.º 1, segundo parágrafo, da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho de 26 de junho de 2013 relativa às demonstrações financeiras anuais, às demonstrações financeiras consolidadas e aos relatórios conexos de certas formas de empresas,que altera a Diretiva 2006/43/CE do Parlamento Europeu e do Conselho e revoga as Diretivas 78/660/CEE e 83/349/CEE do Conselho ([^20^](http://publications.europa.eu/resource/cellar/7da580cb-1615-4944-bebb-0e01356d8cf0.0018.03/DOC_1#E0020)).
+e) Inclui um parecer e uma declaração, ambos baseados nos trabalhos realizados durante a revisão ou auditoria, tal como referido no artigo 34.º, n.º 1, segundo parágrafo, da Diretiva 2013/34/UE;
 
-2. O relatório de auditoria é assinado e datado pelo revisor oficial de contas. Quando uma sociedade de revisores oficiais de contas realizar a revisão legal das contas, o relatório de auditoria ou certificação legal das contas deve ostentar pelo menos a assinatura do revisor ou dos revisores oficiais de contas que realizaram a revisão legal das contas por conta da sociedade de revisores oficiais de contas. Em casos excecionais, os Estados-Membros podem dispor que tal assinatura ou assinaturas não sejam divulgadas ao público, se a sua divulgação puder ocasionar uma ameaça iminente e significativa para a segurança pessoal de qualquer pessoa. Em todo o caso, a identidade da(s) pessoa(s) envolvida(s) deve ser conhecida das autoridades competentes relevantes.
+f) Contém uma declaração sobre qualquer incerteza material relacionada com acontecimentos ou condições que possam lançar dúvidas significativas sobre a capacidade da entidade para dar continuidade às suas atividades;
 
-3. O relatório de auditoria sobre as demonstrações financeiras consolidadas deve cumprir os requisitos estabelecidos nos n.^os^ 1 e 2. Quando o revisor oficial de contas ou a sociedade de revisores oficiais de contas informarem sobre a coerência do relatório de gestão e das demonstrações financeiras, tal como exigido pelo n.º 1, alínea e), devem ter em conta as demonstrações financeiras consolidadas e o relatório de gestão consolidado. Quando se juntarem as demonstrações financeiras anuais da empresa-mãe às demonstrações financeiras consolidadas, podem juntar-se também os relatórios de auditoria exigidos pelo presente artigo.
+g) Identifica o local onde está estabelecido o revisor oficial de contas ou a sociedade de revisores oficiais de contas.
+
+Os Estados-Membros podem estabelecer requisitos adicionais em relação ao conteúdo do relatório de auditoria ou certificação legal das contas.
+
+3. Quando a revisão legal de contas tiver sido realizada por mais de um revisor oficial de contas ou mais de uma sociedade de revisores oficiais de contas, esses revisores oficiais de contas ou essas sociedades de revisores oficiais de contas chegam a acordo sobre os resultados da revisão legal de contas e apresentam um relatório e uma opinião conjuntos. Em caso de desacordo, cada revisor oficial de contas ou cada sociedade de revisores oficiais de contas apresenta a sua opinião num parágrafo diferente do relatório de auditoria ou certificação legal das contas, e expõe os motivos de desacordo.
+
+4. O relatório de auditoria ou certificação legal das contas é assinado e datado pelo revisor oficial de contas. Quando a revisão legal de contas for realizada por uma sociedade de revisores oficiais de contas, o relatório de auditoria ou certificação legal das contas ostenta pelo menos a assinatura do revisor ou revisores oficiais de contas que realizaram a revisão legal de contas por conta da sociedade de revisores oficiais de contas. Em caso de contratação simultânea de mais de um revisor oficial de contas ou de mais de uma sociedade de revisores oficiais de contas, o relatório de auditoria ou certificação legal das contas é assinado por todos os revisores oficiais de contas ou pelo menos pelos revisores oficiais de contas que realizaram a revisão legal de contas por conta de cada uma das sociedades de revisores oficiais de contas. Em casos excecionais, os Estados-Membros podem dispor que tal assinatura ou assinaturas não tenham que ser divulgadas ao público, se a sua divulgação puder ocasionar uma ameaça iminente e significativa para a segurança pessoal de qualquer pessoa.
+
+Em qualquer caso, a identidade da pessoa ou das pessoas envolvidas é do conhecimento das autoridades competentes relevantes.
+
+5. O relatório do revisor oficial de contas ou da sociedade de revisores oficiais de contas sobre as demonstrações financeiras consolidadas cumpre os requisitos estabelecidos nos n.^os^ 1 a 4. Na comunicação sobre a coerência entre o relatório de gestão e as demonstrações financeiras exigida no n.º 2, alínea e), o revisor oficial de contas ou a sociedade de revisores oficiais de contas têm em conta as demonstrações financeiras consolidadas e o relatório de gestão consolidado. Quando as demonstrações financeiras anuais da empresa-mãe são juntas às demonstrações financeiras consolidadas, podem juntar-se os relatórios dos revisores oficiais de contas ou das sociedades de revisores oficiais de contas exigidos pelo presente artigo.

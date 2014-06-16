@@ -1,8 +1,8 @@
 ###### Artigo 47.º — Cooperação com as autoridades competentes de países terceiros
 
-1. Os Estados-Membros podem autorizar a transferência para as autoridades competentes de um país terceiro dos documentos de trabalho de revisão ou auditoria ou de outros documentos detidos pelos revisores oficiais de contas ou pelas sociedades de revisores oficiais de contas por si aprovados, desde que:
+1. Os Estados-Membros podem autorizar a transferência para as autoridades competentes de um país terceiro dos documentos de trabalho de revisão ou auditoria ou de outros documentos detidos pelos revisores oficiais de contas ou pelas sociedades de revisores oficiais de contas por si aprovados, bem como dos relatórios de inspeção ou de investigação relacionados com as revisões ou auditorias em causa, desde que:
 
-a) Esses documentos de trabalho de revisão ou auditoria ou outros documentos se relacionem com a revisão ou auditoria de sociedades que tenham emitido valores mobiliários nesse país terceiro ou façam parte de um grupo que publica contas consolidadas legais nesse país terceiro;
+a) Esses documentos de trabalho de revisão ou auditoria ou outros documentos estejam relacionados com a revisão ou auditoria de entidades que tenham emitido valores mobiliários nesse país terceiro ou façam parte de um grupo obrigado a publicar demonstrações financeiras consolidadas nesse país terceiro;
 
 b) A transferência seja realizada através das autoridades competentes do país de origem para as autoridades competentes desse país terceiro e a seu pedido;
 
@@ -18,17 +18,21 @@ a) As autoridades competentes apresentem as razões que motivam o pedido dos doc
 
 b) As pessoas empregadas ou anteriormente empregadas pelas autoridades competentes do país terceiro que recebem as informações estejam sujeitas às obrigações de sigilo profissional;
 
+b-A) A proteção dos interesses comerciais da entidade auditada, incluindo a sua propriedade industrial e intelectual não seja comprometida;
+
 c) As autoridades competentes do país terceiro possam utilizar os documentos de trabalho de revisão ou auditoria e outros documentos unicamente para efeitos do exercício das suas funções de supervisão pública, de controlo de qualidade e de inspecção, que respeitem os requisitos equivalentes aos previstos nos artigos 29.º, 30.º e 32.º;
 
 d) Possa ser recusado o pedido de uma autoridade competente de um país terceiro relativamente aos documentos de trabalho de revisão ou auditoria ou a outros documentos detidos pelo revisor oficial de contas ou pela sociedade de revisores oficiais de contas, quando:
 
 — a apresentação desses documentos de trabalho ou de outros documentos afecte de modo negativo a soberania, a segurança ou a ordem pública da Comunidade ou do Estado-Membro requerido; ou
 
-— já tiverem sido iniciados processos judiciais relativamente às mesmas medidas e contra as mesmas pessoas, perante as autoridades do Estado-Membro requerido.
+— já tiverem sido instaurados processos judiciais relativamente às mesmas ações e contra as mesmas pessoas perante as autoridades do Estado-Membro requerido, ou
 
-3. A fim de assegurar a aplicação uniforme da alínea c) do n.º 1, o carácter adequado nela referido é apreciado pela Comissão em cooperação com os Estados-Membros e objecto de decisão pela Comissão pelo procedimento de regulamentação a que se refere o n.º 2 do artigo 48.º. Os Estados-Membros tomam as medidas necessárias para dar cumprimento à decisão da Comissão.
+— já tiver sido proferida sentença transitada em julgado nas mesmas ações e em relação aos mesmos revisores oficiais de contas ou às mesmas sociedades de revisores oficiais de contas pelas autoridades competentes do Estado-Membro requerido.
 
-A apreciação da referida adequação baseia-se nos requisitos previstos no artigo 36.º ou em resultados funcionais globalmente equivalentes. As medidas tomadas neste contexto, que têm por objecto alterar elementos não essenciais da presente directiva, completando-a, e visam facilitar a cooperação entre as autoridades competentes, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2-A do artigo 48.º
+3. A fim de facilitar a cooperação, a Comissão fica habilitada a decidir sobre a adequação a que se refere o n.º 1, alínea c), do presente artigo através de atos de execução. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 48.º, n.º 2. Os Estados-Membros tomam as medidas necessárias para dar cumprimento à decisão da Comissão.
+
+A Comissão fica habilitada a adotar atos delegados nos termos do artigo 48.º-A a fim de estabelecer os critérios gerais de adequação com base nos quais avalia se as autoridades competentes de países terceiros podem ser reconhecidas como adequadas para cooperar com as autoridades competentes dos Estados-Membros na troca de documentos de trabalho de revisão ou auditoria ou de outros documentos detidos pelos revisores oficiais de contas e pelas sociedades de revisores oficiais de contas. Esses critérios gerais de adequação baseiam-se nos requisitos estabelecidos no artigo 36.º ou em resultados funcionais globalmente equivalentes relativos a uma troca direta de documentos de trabalho de revisão ou auditoria ou de outros documentos detidos pelos revisores oficiais de contas ou pelas sociedades de revisores oficiais de contas.
 
 4. Em casos excepcionais e em derrogação do n.º 1, os Estados-Membros podem autorizar os revisores oficiais de contas e as sociedades de revisores oficiais de contas por si aprovados a transferirem os documentos de trabalho de revisão ou auditoria e outros documentos directamente para as autoridades competentes de um país terceiro, desde que:
 
@@ -41,7 +45,5 @@ c) Existam acordos de colaboração com as autoridades competentes desse país t
 d) As autoridades competentes requerentes do país terceiro informem antecipadamente as autoridades competentes do país de origem do revisor oficial de contas ou da sociedade de revisores oficiais de contas de cada pedido directo de informações, apresentando a respectiva justificação;
 
 e) Sejam respeitadas as condições referidas no n.º 2.
-
-5. A Comissão pode especificar os casos excepcionais a que se refere o n.º 4 do presente artigo[**►M1**](http://publications.europa.eu/resource/celex/32008L0030) —————º—————º—————**◄** a fim de facilitar a cooperação entre as autoridades competentes e assegurar a aplicação uniforme do n.º 4 do presente artigo.[**►M1**](http://publications.europa.eu/resource/celex/32008L0030) Esta medida, que tem por objecto alterar elementos não essenciais da presente directiva, completando-a, é aprovada pelo procedimento de regulamentação com controlo a que se refere o n.º 2-A do artigo 48.º **◄**
 
 6. Os Estados-Membros devem comunicar à Comissão os acordos de colaboração referidos nos n.^os^ 1 e 4.
