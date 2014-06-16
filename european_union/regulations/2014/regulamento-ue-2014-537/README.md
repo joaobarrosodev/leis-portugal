@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2014-05-27 | Regulamento (UE) n. °537/2014 do Parlamento Europeu e do Conselho, de 16 de abril de 2014 |
+| 2014-06-16 | leis-portugal (ato por identificar) |

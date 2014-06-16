@@ -4,11 +4,11 @@
 
 a) Durante o período compreendido entre o início do período auditado e a emissão do relatório de auditoria ou certificação legal das contas; e
 
-b) Durante o exercício financeiro imediatamente anterior ao período referido na alínea i) em relação aos serviços enumerados no segundo parágrafo, alínea g).
+b) Durante o exercício financeiro imediatamente anterior ao período referido na alínea a) em relação aos serviços enumerados no segundo parágrafo, alínea e).
 
 Para efeitos do presente artigo, entende-se por «serviços distintos da auditoria proibidos»:
 
-a) Serviços de assessoria fiscal relativos: i) à elaboração de declarações fiscais, ii) aos impostos sobre os salários, iii) aos direitos aduaneiros, iv) à identificação de subsídios públicos e incentivos fiscais, exceto se o apoio do revisor oficial de contas ou da sociedade de revisores oficiais de contas relativamente a esses serviços for exigido por lei, v) ao apoio em matéria de inspeções das autoridades tributárias, exceto se o apoio do revisor oficial de contas ou da sociedade de revisores oficiais de contas em relação a tais inspeções for exigido por lei, vi) ao cálculo dos impostos diretos e indiretos e dos impostos diferidos, vii) à prestação de aconselhamento fiscal;
+a) Serviços de assessoria fiscal relativos:
 
 i) à elaboração de declarações fiscais,
 
@@ -34,7 +34,7 @@ e) A conceção e aplicação de procedimentos de controlo interno ou de gestão
 
 f) Os serviços de avaliação, incluindo avaliações relativas a serviços atuariais ou serviços de apoio a processos litigiosos;
 
-g) Os serviços jurídicos, em matéria de: i) prestação de aconselhamento geral, ii) negociação em nome da entidade auditada, e iii) exercício de funções de representação no quadro da resolução de litígios;
+g) Os serviços jurídicos, em matéria de:
 
 i) prestação de aconselhamento geral,
 
@@ -48,9 +48,9 @@ i) Os serviços associados ao financiamento, à estrutura e afetação do capita
 
 j) A promoção, negociação ou tomada firme de ações na entidade auditada;
 
-k) Os serviços em matéria de recursos humanos referentes: i) aos cargos de direção suscetíveis de exercer influência significativa sobre a preparação dos registos contabilísticos ou das demonstrações financeiras objeto de revisão legal de contas, quando esses serviços envolverem: — a seleção ou procura de candidatos para tais cargos, — a realização de verificações das referências dos candidatos para tais cargos, ii) à configuração da estrutura da organização, e iii) ao controlo dos custos.
+k) Os serviços em matéria de recursos humanos referentes:
 
-i) aos cargos de direção suscetíveis de exercer influência significativa sobre a preparação dos registos contabilísticos ou das demonstrações financeiras objeto de revisão legal de contas, quando esses serviços envolverem: — a seleção ou procura de candidatos para tais cargos, — a realização de verificações das referências dos candidatos para tais cargos,
+i) aos cargos de direção suscetíveis de exercer influência significativa sobre a preparação dos registos contabilísticos ou das demonstrações financeiras objeto de revisão legal de contas, quando esses serviços envolverem:
 
 — a seleção ou procura de candidatos para tais cargos,
 

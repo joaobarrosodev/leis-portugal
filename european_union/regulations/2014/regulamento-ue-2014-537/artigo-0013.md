@@ -10,7 +10,7 @@ Os revisores oficiais de contas e as sociedades de revisores oficiais de contas 
 
 a) Uma descrição da estrutura jurídica e de propriedade da sociedade de revisores oficiais de contas;
 
-b) Se o revisor oficial de contas ou a sociedade de revisores oficiais de contas for membro de uma rede: i) uma descrição da rede e das suas disposições jurídicas e estruturais, ii) o nome de cada revisor oficial de contas que exerce a título individual ou de cada sociedade de revisores oficiais de contas membro da rede, iii) os países onde cada revisor oficial de contas que exercem a título individual ou cada sociedade de revisores oficiais de contas membro da rede estão habilitados a exercer na qualidade de revisor oficial de contas ou onde têm a sua sede estatutária, administração central ou estabelecimento principal, iv) o volume de negócios total realizado pelos revisores oficiais de contas que exercem a título individual e das sociedades de revisores oficiais de contas membros da rede, resultante da revisão legal das demonstrações financeiras anuais e consolidadas;
+b) Se o revisor oficial de contas ou a sociedade de revisores oficiais de contas for membro de uma rede:
 
 i) uma descrição da rede e das suas disposições jurídicas e estruturais,
 
@@ -36,7 +36,7 @@ i) Informações sobre a base remuneratória dos sócios nas sociedades de revis
 
 j) Uma descrição da política seguida pelo revisor oficial de contas ou pela sociedade de revisores oficiais de contas no que diz respeito à rotação dos sócios principais e do pessoal, em conformidade com o artigo 17.º, n.º 7;
 
-k) Caso não sejam divulgadas na sua demonstração financeira, na aceção do artigo 4.º, n.º 2, da Diretiva 2013/34/UE, informações sobre o volume de negócios total do revisor oficial de contas ou da sociedade de revisores oficiais de contas repartido pelas seguintes categorias: i) receitas provenientes da revisão legal de demonstrações financeiras anuais e consolidadas de entidades de interesse público e de entidades pertencentes a um grupo de entidades cuja empresa-mãe seja uma entidade de interesse público, ii) receitas provenientes da revisão legal de demonstrações financeiras anuais e consolidadas de outras entidades, iii) receitas provenientes de serviços autorizados distintos da auditoria prestados a entidades auditadas pelo revisor oficial de contas ou pela sociedade de revisores oficiais de contas, e iv) receitas provenientes de serviços distintos da auditoria prestados a outras entidades.
+k) Caso não sejam divulgadas na sua demonstração financeira, na aceção do artigo 4.º, n.º 2, da Diretiva 2013/34/UE, informações sobre o volume de negócios total do revisor oficial de contas ou da sociedade de revisores oficiais de contas repartido pelas seguintes categorias:
 
 i) receitas provenientes da revisão legal de demonstrações financeiras anuais e consolidadas de entidades de interesse público e de entidades pertencentes a um grupo de entidades cuja empresa-mãe seja uma entidade de interesse público,
 

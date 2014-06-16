@@ -36,7 +36,7 @@ n) Em relação à revisão legal de demonstrações financeiras consolidadas, s
 
 o) A indicação se a entidade auditada prestou todas as explicações e todos os documentos solicitados;
 
-p) A indicação de: i) eventuais dificuldades significativas encontradas no decurso da revisão legal de contas, ii) eventuais questões significativas decorrentes da revisão legal de contas que foram discutidas ou objeto de correspondência com a direção, e iii) outros assuntos eventuais decorrentes da revisão legal de contas que, segundo o juízo profissional do auditor, sejam significativos para a supervisão do processo de relato financeiro.
+p) A indicação de:
 
 i) eventuais dificuldades significativas encontradas no decurso da revisão legal de contas,
 

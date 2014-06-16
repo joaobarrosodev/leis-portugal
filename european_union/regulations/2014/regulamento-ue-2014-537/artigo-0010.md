@@ -8,7 +8,7 @@ a) A indicação da pessoa ou o órgão que nomeou o(s) revisor(es) oficial(ais)
 
 b) A indicação da a data da nomeação e o período total do mandato ininterrupto, incluindo renovações e reconduções anteriores do(s) revisor(es) oficial(ais) de contas ou da(s) sociedade(s) de revisores oficiais de contas;
 
-c) A divulgação, em apoio do parecer de auditoria, dos elementos seguintes: i) uma descrição dos riscos de distorção material mais significativos identificados, incluindo os riscos apurados de distorção material devido a fraude, ii) uma síntese da resposta do revisor a esses riscos, e iii) Se relevante, as observações fundamentais que possam ter surgido em relação a esses riscos. Caso seja relevante para as informações supramencionadas facultadas no relatório de auditoria ou certificação legal das contas no que se refere a cada risco avaliado de distorção material, tal relatório inclui uma referência clara às divulgações relevantes incluídas nas demonstrações financeiras.
+c) A divulgação, em apoio do parecer de auditoria, dos elementos seguintes:
 
 i) uma descrição dos riscos de distorção material mais significativos identificados, incluindo os riscos apurados de distorção material devido a fraude,
 
