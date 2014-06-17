@@ -2,7 +2,7 @@
 
 [preambulo](preambulo.md)
 
-[Artigo 1.º — Objecto](artigo-0001.md)
+[Artigo 1.º — Objeto](artigo-0001.md)
 
 [Artigo 2.º — Participação dos Estados-Membros](artigo-0002.md)
 
@@ -22,16 +22,28 @@
 
 [Artigo 10.º — Destinatários](artigo-0010.md)
 
+[ANEXO I](anexo-i/anexo.md)
+
+## ANEXO II
+
+### CONDIÇÕES DA EXPERIÊNCIA
+
+[1. Condições relativas às sementes das espécies referidas no artigo 1.º](anexo-ii/1-condicoes-relativas-as-sementes-das-especies-referidas-no.md)
+
+[2. Condições relativas às misturas objecto da experiência](anexo-ii/2-condicoes-relativas-as-misturas-objecto-da-experiencia.md)
+
+[3. Informações a registar](anexo-ii/3-informacoes-a-registar.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/481e60f2-af18-46ee-8a4f-b113b12548a5.0018.03/DOC_1#ntc1-L_2009040PT.01002601-E0001) [JO 125 de 11.7.1966, p. 2298/66](http://publications.europa.eu/resource/oj/JOP_1966_125_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/6c953548-936a-4e24-bea6-8508bf8e1418.0015.02/DOC_1#src.E0001)) JO 125 de 11.7.1966, p. 2298/66.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/481e60f2-af18-46ee-8a4f-b113b12548a5.0018.03/DOC_1#ntc2-L_2009040PT.01002601-E0002) [JO 125 de 11.7.1966, p. 2309/66](http://publications.europa.eu/resource/oj/JOP_1966_125_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/6c953548-936a-4e24-bea6-8508bf8e1418.0015.02/DOC_1#src.E0002)) JO 125 de 11.7.1966, p. 2309/66.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/481e60f2-af18-46ee-8a4f-b113b12548a5.0018.03/DOC_1#ntc3-L_2009040PT.01002601-E0003) [JO L 193 de 20.7.2002, p. 33](http://publications.europa.eu/resource/oj/JOL_2002_193_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/6c953548-936a-4e24-bea6-8508bf8e1418.0015.02/DOC_1#src.E0003)) JO L 193 de 20.7.2002, p. 33.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/481e60f2-af18-46ee-8a4f-b113b12548a5.0018.03/DOC_1#ntc4-L_2009040PT.01002601-E0004) [JO L 193 de 20.7.2002, p. 74](http://publications.europa.eu/resource/oj/JOL_2002_193_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/6c953548-936a-4e24-bea6-8508bf8e1418.0015.02/DOC_1#src.E0004)) JO L 193 de 20.7.2002, p. 74.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/481e60f2-af18-46ee-8a4f-b113b12548a5.0018.03/DOC_1#ntc5-L_2009040PT.01002601-E0005) [JO L 193 de 20.7.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_193_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/6c953548-936a-4e24-bea6-8508bf8e1418.0015.02/DOC_1#src.E0005)) JO L 193 de 20.7.2002, p. 1.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/481e60f2-af18-46ee-8a4f-b113b12548a5.0018.03/DOC_1#ntc6-L_2009040PT.01002601-E0006) [JO L 116 de 22.4.2004, p. 39](http://publications.europa.eu/resource/oj/JOL_2004_116_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/6c953548-936a-4e24-bea6-8508bf8e1418.0015.02/DOC_1#src.E0006)) JO L 116 de 22.4.2004, p. 39.
