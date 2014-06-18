@@ -98,7 +98,7 @@
 
 [Artigo 32.º — Dispensa dos originais dos documentos](anexo/artigo-0032.md)
 
-[Artigo 33.º — Substituição do atestado de residência pelo cartão de eleitor](anexo/artigo-0033.md)
+[Artigo 33.º — Substituição do atestado de residência pelo cartão de cidadão](anexo/artigo-0033.md)
 
 [Artigo 34.º — Atestados emitidos pelas juntas de freguesia](anexo/artigo-0034.md)
 

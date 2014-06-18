@@ -1,4 +1,4 @@
-###### Artigo 33.º — Substituição do atestado de residência pelo cartão de eleitor
+###### Artigo 33.º — Substituição do atestado de residência pelo cartão de cidadão
 
 1 - O atestado de residência para instrução de processos administrativos, quando legalmente exigido, é substituído pela apresentação do cartão de cidadão ou de quaisquer outros elementos que sejam adequados a demonstrar inequivocamente a residência do cidadão.
 
@@ -7,3 +7,5 @@
 3 - No caso de envio de documentação por via eletrónica ou através dos serviços de correio, o interessado deve juntar ao processo cópia de documento de identificação civil.
 
 4 - Em caso de dúvida quanto à veracidade das declarações, os serviços devem promover oficiosamente a confirmação dos dados relativos à residência, junto das juntas de freguesia respetivas.
+
+> Alterado pelo/a [Declaração de Retificação n.º 30/2014](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/30-2014-25676916), publicado em 2014-06-18.
